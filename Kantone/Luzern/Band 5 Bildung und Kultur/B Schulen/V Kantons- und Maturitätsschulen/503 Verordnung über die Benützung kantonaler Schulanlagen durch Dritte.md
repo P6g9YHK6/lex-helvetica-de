@@ -3,34 +3,32 @@ canton: "LU"
 nr: "503"
 title: "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte"
 link: "https://srl.lu.ch/app/de/texts_of_law/503"
-version_date: "2004-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "1995-11-24"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-Verordnung über die Benützung kantonaler Schulanlagen durch Dritte
+# Verordnung über die Benützung kantonaler Schulanlagen durch Dritte
 
-\* vom 24. November 1995
+vom 24. November 1995<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 199 3<sup>1</sup> ,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 199 3 <sup>1</sup>   ,
 
 auf Antrag des Erziehungs- und Kulturdepartementes und des Baudepartementes,
 
 beschliesst:
 
-# § 1 Grundsatz und Geltungsbereich <a id="art-1"></a>
-
-<sup>2</sup>
+## § 1 <sup>2</sup> Grundsatz und Geltungsbereich <a id="art-1"></a>
 
 <sup>1</sup> Die Räume, Aussenanlagen und Einrichtungen kantonaler Schulanlagen stehen Dritten auf Gesuch hin nach einheitlichen Grundsätzen zur Verfügung.
 
 <sup>2</sup> Als Dritte gelten alle Personen, die kantonale Schulanlagen nicht für die vorgesehenen Schulzwecke nutzen.
 
-<sup>3</sup> Werden Schulanlagen durch kantonale Amtsstellen und Organe benützt, richten sich die Ansätze für die Benützung nach den Vorgaben des Amtes für Hochbauten und Immobilien.
+<sup>3</sup> Werden Schulanlagen durch kantonale Amtsstellen und Organe benützt, richten sich die Ansätze für die Benützung nach den Vorgaben der Dienststelle Immobilien <sup>2a</sup>   .
 
 ## § 2 Bewilligungskriterien <a id="art-2"></a>
 
@@ -50,15 +48,13 @@ a.    Bevorzugt werden natürliche und juristische Personen, welche die Anlagen 
 
 b.   An zweiter Stelle werden natürliche und juristische Personen berücksichtigt, welche die Anlagen für kommerziell ausgerichtete Veranstaltungen benützen.
 
-## § 3 Gesuche <a id="art-3"></a>
-
-<sup>3</sup>
+## § 3 <sup>3</sup> Gesuche <a id="art-3"></a>
 
 Gesuche um Benützung kantonaler Schulanlagen sind an die zuständige Schulleitung zu richten.
 
 ## § 4 Bewilligung <a id="art-4"></a>
 
-Die zuständige Schulleitung entscheidet schriftlich über die Benützung von Schulanlagen durch Dritte und legt die Gebühren fest.
+<sup>1</sup> Die zuständige Schulleitung entscheidet schriftlich über die Benützung von Schulanlagen durch Dritte und legt die Gebühren fest.
 
 <sup>2</sup> Mit dem zustimmenden Entscheid sind der gesuchstellenden Person Weisungen und Bedingungen für die Benützung der kantonalen Schulanlagen in schriftlicher Form abzugeben.
 
@@ -92,11 +88,11 @@ c.    Die Schulleitung übergibt die Anlagen einer vom benützungsberechtigten D
 
 <sup>1</sup> Sofern mit der Benützung kantonaler Schulanlagen gewinnbringende Einnahmen erzielt werden, sind Zuschläge zur Gebühr gemäss Anhang 1 zu entrichten.
 
-Umfangreiche Vorbereitungs- und Abräumarbeiten, Apparatebedienung, die Anwesenheit des Hauswarts nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden nach Zeitaufwand in Rechnung gestellt.
+<sup>2</sup> Umfangreiche Vorbereitungs- und Abräumarbeiten, Apparatebedienung, die Anwesenheit des Hauswarts nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden nach Zeitaufwand in Rechnung gestellt.
 
 ## § 9 Gebührenerlass <a id="art-9"></a>
 
-Sportvereine, kulturelle Vereine und gemeinnützige Organisationen haben für die Dauerbenützung kantonaler Schulanlagen reduzierte Gebühren gemäss Anhang 2 zu entrichten, wenn sie durch die Benützung keine Gewinne erzielen<sup>4</sup>.
+<sup>1</sup> Sportvereine, kulturelle Vereine und gemeinnützige Organisationen haben für die Dauerbenützung kantonaler Schulanlagen reduzierte Gebühren gemäss Anhang 2 zu entrichten, wenn sie durch die Benützung keine Gewinne erzielen. <sup>4</sup>
 
 <sup>2</sup> Organisationen für Jugendsport und Jugendkultur sowie von Kulturschaffenden kann auf Gesuch hin die Entrichtung von Gebühren erlassen werden, wenn keine Gewinne erzielt werden.
 
@@ -106,57 +102,57 @@ Die zuständige Schulleitung erhebt die Gebühren.
 
 ## § 11 Indexierung <a id="art-11"></a>
 
-<sup>1</sup> Die Gebührenansätze entsprechen einem Indexstand von 102,9 Punkten per Ende Oktober 2003 gemäss Landesindex der Konsumentenpreise (Stand Mai 2000 = 100 Punkte<sup>5</sup>).
+<sup>1</sup> Die Gebührenansätze entsprechen einem Indexstand von 102,9 Punkten per Ende Oktober 2003 gemäss Landesindex der Konsumentenpreise (Stand Mai 2000 = 100 Punkte). <sup>5</sup>
 
 <sup>2</sup> Wenn sich der Index um fünf Punkte verändert, werden die Ansätze auf den folgenden 1. August der Teuerung angepasst, wobei die Ansätze jeweils auf die nächsten fünf Franken aufgerundet werden.
 
-<sup>3</sup> Das Amt für Hochbauten und Immobilien weist die Schulleitungen schriftlich auf einen Anpassungsbedarf bei den Gebühren hin<sup>5</sup>.
+<sup>3</sup> Die Dienststelle Immobilien weist die Schulleitungen schriftlich auf einen Anpassungsbedarf bei den Gebühren hin. <sup>5</sup>
 
 ## § 12 Rechtsmittel <a id="art-12"></a>
 
-<sup>1</sup> Gegen Entscheide der Schulleitung über die Benützung von Schulanlagen durch Dritte kann innert 20 Tagen nach den Vorschriften des Verwaltungsrechtspflegegesetzes<sup>6</sup>  beim Finanzdepartement<sup>7</sup>  schriftlich und begründet Beschwerde geführt werden. Das Finanzdepartement<sup>7</sup>  entscheidet endgültig.
+<sup>1</sup> Gegen Entscheide der Schulleitung über die Benützung von Schulanlagen durch Dritte kann innert 20 Tagen nach den Vorschriften des Verwaltungsrechtspflegegesetzes <sup>6</sup>    beim Finanzdepartement <sup>7</sup>    schriftlich und begründet Beschwerde geführt werden. Das Finanzdepartement <sup>7</sup>    entscheidet endgültig.
 
-<sup>2</sup> Entscheide über die Gebührenfestsetzung sind gemäss den § 22 und 27 des Gebührengesetzes<sup>8</sup>  anfechtbar.
+<sup>2</sup> Entscheide über die Gebührenfestsetzung sind gemäss den § 22 und 27 des Gebührengesetzes <sup>8</sup>    anfechtbar.
 
 ## § 13 Aufhebung eines Erlasses <a id="art-13"></a>
 
-Das Reglement über die Benützung von Räumen und Einrichtungen der Kantonsschulen sowie der kantonalen Seminarien durch Vereine, Gesellschaften usw. vom 9. Oktober 1975<sup>9</sup>  wird aufgehoben.
+Das Reglement über die Benützung von Räumen und Einrichtungen der Kantonsschulen sowie der kantonalen Seminarien durch Vereine, Gesellschaften usw. vom 9. Oktober 1975 <sup>9</sup>    wird aufgehoben.
 
 ## der HSW Luzern
 
-## 12
-
-## **
+## 12 **
 
 ## 13
 
 ### § 14 Inkrafttreten <a id="art-14"></a>
 
-Die Verordnung tritt am 1. Januar 1996 in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Januar 1996 in Kraft. Sie ist zu veröffentlichen. Luzern, 24. November 1995
 
-Luzern, 24. November 1995 Im Namen des Regierungsrates
+Im Namen des Regierungsrates
 
 Der Schultheiss: Fässler
 
 Der Staatsschreiber: Baumeler * G 1995 454
 
-SRL Nr. 680
+1 SRL Nr. 680
 
-<sup>2</sup> Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
+2 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
 
-<sup>3</sup> Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
+2a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 1 und 11 die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 
-<sup>4</sup> Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
+3 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
 
-<sup>5</sup> Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
+4 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
 
-<sup>6</sup> SRL Nr. 40
+5 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
 
-<sup>7</sup> Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde die Bezeichnung «Baudepartement» durch «Finanzdepartement» ersetzt.
+6 SRL Nr. 40
 
-<sup>8</sup> SRL Nr. 680
+7 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde die Bezeichnung «Baudepartement» durch «Finanzdepartement» ersetzt.
 
-<sup>9</sup> Das Reglement (SRL Nr. 503) wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert. Anhang 1 <sup>10</sup>
+8 SRL Nr. 680
+
+9 Das Reglement (SRL Nr. 503) wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert. Anhang 1 <sup>10</sup>
 
 Gebührentarif für die Benützung kantonaler Schulanlagen
 
@@ -379,9 +375,7 @@ Informatik
 
 Eine Lektion dauert 45 Minuten. Für die Benützung der Räume und zusätzlicher Geräte während mehrerer Lektionen sowie ausserhalb der Unterrichtszeiten können reduzierte Ansätze vereinbart werden.
 
-Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
-
-plus 7,6% MwSt Anhang 4 <sup>13</sup>
+Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413). plus 7,6% MwSt Anhang 4 <sup>13</sup>
 
 der HTA Luzern
 

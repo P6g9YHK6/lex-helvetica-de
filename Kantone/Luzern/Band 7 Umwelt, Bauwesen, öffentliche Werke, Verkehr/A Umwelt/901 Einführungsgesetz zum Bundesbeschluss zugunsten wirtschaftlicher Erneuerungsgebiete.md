@@ -3,7 +3,7 @@ canton: "LU"
 nr: "901"
 title: "Einführungsgesetz zum Bundesbeschluss zugunsten wirtschaftlicher Erneuerungsgebiete vom 6. Oktober 1995"
 link: "https://www.lexfind.ch/fe/de/tol/10889"
-version_date: "2004-04-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 in_force_since: "2004-04-01"
 source_format: "pdf"
@@ -47,7 +47,7 @@ c.    die Gewährung von Steuererleichterungen nach Massgabe der regionalwirtsch
 
 <sup>2</sup> Der Entscheid kann mit Auflagen und Bedingungen verbunden werden.
 
-## § 5 <sup>3</sup> <a id="art-5"></a>
+## § 5 <sup>3</sup> Verfahren <a id="art-5"></a>
 
 <sup>1</sup> Gesuche nach Artikel 7 des Bundesbeschlusses zugunsten wirtschaftlicher Erneuerungsgebiete <sup>4</sup>    sind mit den nach den Bundesvorschriften erforderlichen Unterlagen der vom Regierungsrat als zuständig bezeichneten Dienststelle einzureichen.
 
@@ -57,7 +57,7 @@ c.    die Gewährung von Steuererleichterungen nach Massgabe der regionalwirtsch
 
 ## § 6 Vollzug <a id="art-6"></a>
 
-<sup>1</sup> Die kantonale Steuerverwaltung verfügt nach dem Entscheid des Eidgenössischen Volkswirtschaftsdepartementes die Steuererleichterungen bei der direkten Bundessteuer.
+<sup>1</sup> Die Dienststelle Steuern des Kantons <sup>4a</sup>    verfügt nach dem Entscheid des Eidgenössischen Volkswirtschaftsdepartementes die Steuererleichterungen bei der direkten Bundessteuer.
 
 <sup>2</sup> Im Übrigen trifft die zuständige Dienststelle die erforderlichen Anordnungen und Massnahmen und überwacht insbesondere die Verwendung der staatlichen Mittel. <sup>5</sup>
 
@@ -86,6 +86,8 @@ Der Staatsschreiber: Viktor Baumeler * K 1998 1687 und G 1998 299
 3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 148).
 
 4 SR 951.93
+
+4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 
 5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 148).
 

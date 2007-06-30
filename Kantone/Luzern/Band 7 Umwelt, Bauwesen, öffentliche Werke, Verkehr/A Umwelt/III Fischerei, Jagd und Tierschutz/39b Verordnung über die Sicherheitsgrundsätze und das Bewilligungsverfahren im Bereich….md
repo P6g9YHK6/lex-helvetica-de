@@ -3,29 +3,25 @@ canton: "LU"
 nr: "39b"
 title: "Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches"
 link: "https://www.lexfind.ch/fe/de/tol/10172"
-version_date: "1996-05-15"
+version_date: "2007-07-01"
 type: "Verordnung"
 in_force_since: "1996-05-15"
 source_format: "pdf"
 ---
 
-Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches
+# Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches
 
-\* vom 23. April 1996
+vom 23. April 1996<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 25 Absatz 2 des Gesetzes über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995
-
-<sup>1</sup> sowie § 7 Absatz 2 des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 ,
-
-<sup>2</sup>
+gestützt auf § 25 Absatz 2 des Gesetzes über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995 <sup>1</sup>    sowie § 7 Absatz 2 des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 <sup>2</sup>   ,
 
 auf Antrag des Finanz- und des Justizdepartementes,
 
 beschliesst:
 
-# § 1 Gegenstand und Zweck <a id="art-1"></a>
+## § 1 Gegenstand und Zweck <a id="art-1"></a>
 
 <sup>1</sup> Die Verordnung bestimmt
 
@@ -43,17 +39,35 @@ b.   das Bewilligungsverfahren für die Errichtung von Anschlüssen zu kantonsin
 
 ## § 3 Begriffe <a id="art-3"></a>
 
-<sup>1</sup> Die folgenden Begriffe bedeuten: Gemeinwesen handeln, sowie private Personen, soweit ihnen
+<sup>1</sup> Die folgenden Begriffe bedeuten:
+
+Anbieter                        Inhaber oder Betreiber eines Informationssystems
+
+Endbenutzer                 alle Mitarbeiterinnen und Mitarbeiter der Netzbenutzer
+
+Informationssystem     EDV-System zur Bearbeitung und Speicherung von Daten und
+
+Programmen
+
+Integrität                       Unversehrtheit von Informationen und Programmen
+
+LUnet                           Datenkommunikationsnetz des Kantons Luzern Netzbetreiber                Stelle, die den täglichen Betrieb eines Netzes sicherstellt
+
+Netzbenutzer                Organ mit einer Anschlussbewilligung
+
+Organe                          Behörden, Dienststellen und Verwaltungseinheiten, die für ein
+
+Gemeinwesen handeln, sowie private Personen, soweit ihnen
 
 öffentliche Aufgaben übertragen sind
 
-Verfügbarkeit             Betriebszustand, in dem Informationen und Dienstleistungen
+Verfügbarkeit                Betriebszustand, in dem Informationen und Dienstleistungen
 
 zugänglich sind
 
-Vertraulichkeit           Schutz sensitiver Informationen vor unberechtigtem Zugriff
+Vertraulichkeit              Schutz sensitiver Informationen vor unberechtigtem Zugriff
 
-<sup>2</sup> Im übrigen gelten die Begriffsbestimmungen der Verordnung zum Bundesgesetz über den Datenschutz vom 14. Juni 1993<sup>3</sup> .
+<sup>2</sup> Im übrigen gelten die Begriffsbestimmungen der Verordnung zum Bundesgesetz über den Datenschutz vom 14. Juni 1993 <sup>3</sup>   .
 
 ## § 4 Grundsätze <a id="art-4"></a>
 
@@ -63,7 +77,7 @@ Vertraulichkeit           Schutz sensitiver Informationen vor unberechtigtem Zug
 
 <sup>3</sup> Der ausgewiesene Datenkommunikationsbedarf der kantonalen Organe wird grundsätzlich über LUnet abgewickelt. Ausnahmen richten sich nach § 10 Absatz 3 dieser Verordnung.
 
-<sup>4</sup> Jedes Datenkommunikationsvorhaben ist gemäss den §§ 13–18 der Informatikverordnung vom 22. Januar 1993<sup>4</sup>  projektmässig abzuwickeln.
+<sup>4</sup> Jedes Datenkommunikationsvorhaben ist gemäss den §§ 13–18 der Informatikverordnung vom 22. Januar 1993 <sup>4</sup>    projektmässig abzuwickeln.
 
 ## § 5 LUnet <a id="art-5"></a>
 
@@ -79,7 +93,7 @@ Vertraulichkeit           Schutz sensitiver Informationen vor unberechtigtem Zug
 
 ## § 7 Risikobeurteilung <a id="art-7"></a>
 
-Bei jedem Datenkommunikationsvorhaben zwischen Organen sind das damit verbundene Risiko und die zu ergreifenden angemessenen Sicherheitsmassnahmen zu beurteilen.
+<sup>1</sup> Bei jedem Datenkommunikationsvorhaben zwischen Organen sind das damit verbundene Risiko und die zu ergreifenden angemessenen Sicherheitsmassnahmen zu beurteilen.
 
 <sup>2</sup> Bei der Beurteilung arbeiten die angehenden Netzbenutzer und Anbieter nach Bedarf mit dem Netzbetreiber und dem kantonalen Datenschutzbeauftragten zusammen.
 
@@ -95,7 +109,7 @@ c.    die Wirksamkeit der bereits eingerichteten oder der noch einzurichtenden S
 
 <sup>1</sup> Gestützt auf die Risikobeurteilung treffen die angehenden Netzbenutzer die angemessenen Sicherheitsvorkehrungen.
 
-<sup>2</sup> Die Organisations- und Informatikdienste beraten die Organisations- und Informatikbeauftragten, den kantonalen Datenschutzbeauftragten sowie die kantonalen und kommunalen Organe auf Verlangen bei Fragen organisatorischer und technischer Natur.
+<sup>2</sup> Die Dienststelle Informatik und Dienste <sup>4a</sup>    berät die Organisations- und Informatikbeauftragten, den kantonalen Datenschutzbeauftragten sowie die kantonalen und kommunalen Organe auf Verlangen bei Fragen organisatorischer und technischer Natur.
 
 ## § 9 Koordination durch die Organisations- und Informatikbeauftragten <a id="art-9"></a>
 
@@ -111,7 +125,7 @@ c.    die Wirksamkeit der bereits eingerichteten oder der noch einzurichtenden S
 
 <sup>3</sup> Die in Absatz 2 genannten Anschlüsse und Verbindungen kantonaler Organe, die nicht über LUnet abgewickelt werden sollen, bedürfen einer Ausnahmebewilligung des Regierungsrates. Das Fachgremium ist anzuhören.
 
-Datenkommunikationsvorhaben unter Gemeinden, welche über LUnet abgewickelt werden sollen, bedürfen einer Bewilligung der betroffenen Gemeindebehörden.
+<sup>4</sup> Datenkommunikationsvorhaben unter Gemeinden, welche über LUnet abgewickelt werden sollen, bedürfen einer Bewilligung der betroffenen Gemeindebehörden.
 
 <sup>5</sup> Die Bewilligungsbehörden stellen dem Netzbetreiber und dem kantonalen Datenschutzbeauftragten je eine Kopie der Bewilligung zu.
 
@@ -125,7 +139,7 @@ Datenkommunikationsvorhaben unter Gemeinden, welche über LUnet abgewickelt werd
 
 <sup>4</sup> Der Netzbetreiber kann Einschränkungen in der Nutzung festlegen, um die allgemeine Verfügbarkeit sicherzustellen. Diese werden in der Anschlussvereinbarung umschrieben.
 
-<sup>5</sup> Der Netzbenutzer und der Anbieter sind vorbehältlich besonderer Vereinbarungen verantwortlich für die Integrität und Vertraulichkeit beim Einsatz ihrer Informatikmittel. Der Anbieter sorgt für die Zugangs-, Bekanntgabe-, Speicher-, Benutzer-, Zugriffs- und Eingabekontrolle. Es gelten die Vorschriften des § 11 Absätze 2 und 3 der Informatikverordnung<sup>5</sup> . Der Netzbenutzer lässt die Endbenutzer so ausbilden, dass sie ihre Verantwortung im Sicherheitsbereich wahrnehmen können.
+<sup>5</sup> Der Netzbenutzer und der Anbieter sind vorbehältlich besonderer Vereinbarungen verantwortlich für die Integrität und Vertraulichkeit beim Einsatz ihrer Informatikmittel. Der Anbieter sorgt für die Zugangs-, Bekanntgabe-, Speicher-, Benutzer-, Zugriffs- und Eingabekontrolle. Es gelten die Vorschriften des § 11 Absätze 2 und 3 der Informatikverordnung <sup>5</sup>   . Der Netzbenutzer lässt die Endbenutzer so ausbilden, dass sie ihre Verantwortung im Sicherheitsbereich wahrnehmen können.
 
 ## § 12 Überwachung des täglichen Betriebs und der Sicherheitsgrundsätze <a id="art-12"></a>
 
@@ -139,7 +153,7 @@ Datenkommunikationsvorhaben unter Gemeinden, welche über LUnet abgewickelt werd
 
 <sup>2</sup> Die nachträgliche Bewilligung ist innerhalb von 24 Monaten nach Inkrafttreten dieser Verordnung einzuholen, ansonsten die Berechtigung zur Datenkommunikation entfällt.
 
-Aufwendungen für die Überführung von Datenkommunikationsverbindungen auf LUnet sind im Informatikbudget einzustellen.
+<sup>3</sup> Aufwendungen für die Überführung von Datenkommunikationsverbindungen auf LUnet sind im Informatikbudget einzustellen.
 
 ## § 14 Inkrafttreten <a id="art-14"></a>
 
@@ -153,26 +167,14 @@ Der Schultheiss: Fellmann
 
 Der Staatsschreiber: Baumeler * G 1996 65
 
-<sup>1</sup> SRL Nr. 20
+1 SRL Nr. 20
 
-<sup>2</sup> SRL Nr. 38
+2 SRL Nr. 38
 
-<sup>3</sup> SR 235.11
+3 SR 235.11
 
-4–5 SRL Nr. 39
+4 SRL Nr. 39
 
-Anbieter Inhaber oder Betreiber eines Informationssystems
+4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Organisations- und Informatikdienste» durch «Dienststelle Informatik und Dienste» ersetzt.
 
-Endbenutzer alle Mitarbeiterinnen und Mitarbeiter der Netzbenutzer
-
-Informationssystem EDV-System zur Bearbeitung und Speicherung von Daten und
-
-Integrität Unversehrtheit von Informationen und Programmen
-
-LUnet Datenkommunikationsnetz des Kantons Luzern
-
-Netzbetreiber Stelle, die den täglichen Betrieb eines Netzes sicherstellt
-
-Netzbenutzer Organ mit einer Anschlussbewilligung
-
-Organe Behörden, Dienststellen und Verwaltungseinheiten, die für ein
+5 SRL Nr. 39

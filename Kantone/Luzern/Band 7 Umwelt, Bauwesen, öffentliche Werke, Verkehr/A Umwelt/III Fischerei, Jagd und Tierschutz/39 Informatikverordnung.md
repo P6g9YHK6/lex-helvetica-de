@@ -3,7 +3,7 @@ canton: "LU"
 nr: "39"
 title: "Informatikverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/32242"
-version_date: "2003-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -67,7 +67,7 @@ Für die Bearbeitung von Informatikprojekten ist jeweils eine Projektorganisatio
 
 ### § 8 Leistungserbringer und -bezüger <a id="art-8"></a>
 
-<sup>1</sup> Leistungserbringer sind in erster Linie die Organisations- und Informatik-Dienste. Weitere Leistungserbringer sind andere interne oder externe Dienstleister.
+<sup>1</sup> Leistungserbringer ist in erster Linie die Dienststelle Informatik und Dienste <sup>2a</sup>  . Weitere Leistungserbringer sind andere interne oder externe Dienstleister.
 
 <sup>2</sup> Leistungsbezüger sind die Departemente, die Staatskanzlei, die Gerichte, die Dienststellen und Dritte.
 
@@ -78,6 +78,8 @@ Für die Bearbeitung von Informatikprojekten ist jeweils eine Projektorganisatio
 Die einzelnen Departemente, die Staatskanzlei, das Obergericht und das Verwaltungsgericht beantragen die Voranschlagskredite (Laufende Rechnung und Investitionsrechnung) und die Sonderkredite.
 
 ## III. Organisation
+
+1\. Regierungsrat
 
 ### § 10 Zuweisung zur Konzern-Informatik <a id="art-10"></a>
 
@@ -97,7 +99,7 @@ a.    Mitglieder mit Stimmrecht:
 
 b.   Mitglieder mit beratender Funktion:
 
-–    der Vorsteher oder die Vorsteherin der Organisations- und Informatik-Dienste,
+–    der Vorsteher oder die Vorsteherin der Dienststelle Informatik und Dienste,
 
 –    der oder die Datenschutzbeauftragte.
 
@@ -145,9 +147,11 @@ b.   betreffend Konzern-Informatik:
 
 –    Beantragung der Voranschlagskredite (Laufende Rechnung und Investitionsrechnung) und der Sonderkredite mit Umlagerung auf die Departemente, die Staatskanzlei, das Obergericht und das Verwaltungsgericht oder mit Weiterverrechnung an Dritte,
 
-c.    betreffend Organisations- und Informatik-Dienste:
+c.    betreffend Dienststelle Informatik und Dienste:
 
 –    Empfehlung für deren Leistungsauftrag.
+
+<sup>3.</sup> Informatikgesamtverantwortlicher oder -verantwortliche
 
 ### § 14 Funktion und Zuständigkeit <a id="art-14"></a>
 
@@ -173,15 +177,13 @@ b.   betreffend Konzern-Informatik:
 
 –    Durchführung des Informatik-Controllings gemäss den Controlling-Vorgaben der Informatikkommission.
 
-<sup>4.</sup> Organisations- und Informatik-Dienste
+<sup>4.</sup> Dienststelle Informatik und Dienste
 
 ### § 15 Funktion und Zuständigkeit <a id="art-15"></a>
 
-<sup>1</sup> Die Organisations- und Informatik-Dienste (OID) erbringen im Rahmen ihres Leistungsauftrags Organisations- und Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
+<sup>1</sup> Die Dienststelle Informatik und Dienste erbringt im Rahmen ihres Leistungsauftrags Organisations- und Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
 
-<sup>2</sup> Insbesondere erbringen sie ihre Dienstleistungen im Rahmen von Leistungsvereinbarungen und stellen für den Informatikbetrieb Infrastrukturen und personelle Ressourcen bereit.
-
-<sup>5.</sup> Organisations- und Informatikbeauftragte
+<sup>2</sup> Insbesondere erbringt sie ihre Dienstleistungen im Rahmen von Leistungsvereinbarungen und stellt für den Informatikbetrieb Infrastrukturen und personelle Ressourcen bereit.
 
 ### § 16 Organisation <a id="art-16"></a>
 
@@ -253,4 +255,4 @@ Der Schultheiss: Ulrich Fässler
 
 Der Staatsschreiber: Viktor Baumeler
 
-3\. Informatikgesamtverantwortlicher oder -verantwortliche
+5\. Organisations- und Informatikbeauftragte

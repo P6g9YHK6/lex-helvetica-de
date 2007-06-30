@@ -3,7 +3,7 @@ canton: "LU"
 nr: "400"
 title: "Erziehungsgesetz"
 link: "https://www.lexfind.ch/fe/de/tol/10163"
-version_date: "2006-08-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 in_force_since: "2006-08-01"
 source_format: "pdf"
@@ -15,9 +15,9 @@ vom 28. Oktober 1953<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf § 3 der Staatsverfassung <sup>1</sup>  ,
+gestützt auf § 3 der Staatsverfassung <sup>1</sup>   ,
 
-auf den Vorschlag des Regierungsrates <sup>2</sup>   und den Bericht einer Kommission,
+auf den Vorschlag des Regierungsrates <sup>2</sup>    und den Bericht einer Kommission,
 
 beschliesst:
 
@@ -45,9 +45,9 @@ III. Berufliches Bildungswesen
 
 ## § 35 <sup>60</sup> <a id="art-35"></a>
 
-§§ 36-36e <sup>62</sup>
+<sup>2.</sup> Gewerblich-industrielles, kaufmännisches und hauswirtschaftliches Bildungswesen <sup>61</sup>
 
-3\. Landwirtschaftliches Bildungswesen <sup>67</sup>
+§§ 36-36e <sup>62</sup> 3. Landwirtschaftliches Bildungswesen <sup>67</sup>
 
 ## § 37 <sup>68</sup> <a id="art-37"></a>
 
@@ -83,15 +83,13 @@ V. Wissenschaftliche Bildungsanstalten <sup>81</sup>
 
 <sup>2.</sup> Technikum und Höhere Wirtschafts- und Verwaltungsschule <sup>102</sup>
 
-§§ 47 <sup>und</sup> 47a <sup>103</sup> 3. Kantonsschulen <sup>105</sup>
-
-§§ 48 <sup>und</sup> 49 <sup>106</sup>
+§§ 47 <sup>und</sup> 47a <sup>103</sup> §§ 48 <sup>und</sup> 49 <sup>106</sup>
 
 Zwischentitel <sup>110</sup>
 
 §§ 50 – 5 4 <sup>111</sup>
 
-## § 54a <sup>und</sup> 54b <sup>115</sup> <a id="art-54a"></a> <a id="art-54b"></a>
+§§ 54a <sup>und</sup> 54b <sup>115</sup>
 
 ## § 55 <sup>117a</sup> <a id="art-55"></a>
 
@@ -101,9 +99,7 @@ Zwischentitel <sup>110</sup>
 
 VI. Weitere Institutionen für Bildung und Kultur, Sportförderung <sup>120</sup>
 
-## § 57 <sup>120a</sup> <a id="art-57"></a>
-
-Zentralbibliothek
+## § 57 <sup>120a</sup> Zentralbibliothek <a id="art-57"></a>
 
 Der Staat unterhält eine Zentralbibliothek.
 
@@ -125,9 +121,9 @@ Der Staat fördert die Wissenschaft. Die vom Grossen Rat zu diesem Zweck bewilli
 
 ## § 58 <sup>ter</sup><sup>125</sup> <a id="art-58ter"></a>
 
-Dritter Teil: Kindergärten §§ 59 –59c <sup>126</sup>
+Dritter Teil: Kindergärten
 
-Vierter Teil: Privatunterricht
+§§ 59 –59c <sup>126</sup> Vierter Teil: Privatunterricht
 
 I. Volksschulen <sup>130</sup>
 
@@ -163,7 +159,9 @@ Absatz 2 <sup>144</sup>
 
 §§ 72–77 <sup>148</sup>
 
-§§ 78 <sup>und</sup> 79 <sup>162</sup> § 80 <sup>163</sup>
+§§ 78 <sup>und</sup> 79 <sup>162</sup>
+
+## § 80 <sup>163</sup> <a id="art-80"></a>
 
 Zwischentitel <sup>163a</sup>
 
@@ -199,7 +197,9 @@ Siebenter Teil: Aufsichtsbehörden
 
 I. Volksschulen
 
-§§ 104–117 <sup>208</sup> II. Sonderschulheime <sup>232</sup>
+§§ 104–117 <sup>208</sup>
+
+II. Sonderschulheime <sup>232</sup>
 
 ## § 118 <sup>233</sup> <a id="art-118"></a>
 
@@ -239,9 +239,7 @@ VI. Gesamtes Erziehungswesen
 
 ## § 127 <sup>245</sup> <a id="art-127"></a>
 
-Achter Teil: Schulverwaltung
-
-I. Volksschulen
+Achter Teil: Schulverwaltung I. Volksschulen
 
 ## § 128 <sup>246</sup> <a id="art-128"></a>
 
@@ -275,7 +273,7 @@ II. Berufsschulen
 
 Zwischentitel <sup>269</sup>
 
-((§ 140 <sup>270</sup>              Staatsbeiträge
+((§ 140 <sup>270</sup>               Staatsbeiträge
 
 <sup>1</sup> Der Staat leistet Beiträge an Einrichtungen und Veranstaltungen der dem Bundesgesetz unterstehenden Berufsbildung.
 
@@ -285,11 +283,11 @@ Zwischentitel <sup>269</sup>
 
 <sup>4</sup> An Einrichtungen und Veranstaltungen der übrigen Berufsbildung können Beiträge nach Massgabe der vom Grossen Rat im Voranschlag beschlossenen Kredite gewährt werden. <sup>270</sup>
 
-<sup>5</sup> Der Regierungsrat regelt das Nähere durch Verordnung. <sup>271</sup>   ))
+<sup>5</sup> Der Regierungsrat regelt das Nähere durch Verordnung. <sup>271</sup>    ))
 
 III. Kantonale Unterrichtsanstalten und Sammlungen <sup>272</sup>
 
-Z   § 141  Staatliche Kostentragung
+Z    § 141      Staatliche Kostentragung
 
 <sup>1</sup> Die Kosten der staatlichen Sonderschulheime, der staatlichen Berufs- und Fachschulen und der staatlichen wissenschaftlichen Bildungsanstalten und Sammlungen trägt der Staat, soweit sie nicht durch den Ertrag vorhandener Stiftungen, durch Bundes- und anderweitige Beiträge gedeckt sind.  <sup>273</sup>
 
@@ -301,7 +299,7 @@ Absatz 3 <sup>276</sup>
 
 Neunter Teil: Gesundheitspflege
 
-V   § 142  Schulärztlicher Dienst und Schulzahnpflege <sup>278</sup>
+V    § 142     Schulärztlicher Dienst und Schulzahnpflege <sup>278</sup>
 
 <sup>1</sup> Die Schulpflegen wählen für die Volksschulen Schulärzte auf eine Amtsdauer von vier Jahren.
 
@@ -309,17 +307,13 @@ V   § 142  Schulärztlicher Dienst und Schulzahnpflege <sup>278</sup>
 
 <sup>3</sup> Alles Nähere und die Organisation der Schulgesundheitspflege in den Kindergärten, Privatschulen, Sonderschulheimen, Berufs- und Fachschulen sowie den wissenschaftlichen Bildungsanstalten werden durch Verordnung geregelt. <sup>278</sup>
 
-<sup>4</sup> Über die obligatorische Schulzahnpflege besteht ein besonderes Gesetz. Zwischentitel <sup>280</sup>
+<sup>4</sup> Über die obligatorische Schulzahnpflege besteht ein besonderes Gesetz.
 
-§ 143 <sup>und</sup>144 <sup>280</sup>
+Zwischentitel <sup>280</sup>
 
-Elfter Teil: Lehrmittelverlag, didaktische Zentren <sup>281</sup>
+§ 143 <sup>und</sup>144 <sup>280</sup> Elfter Teil: Lehrmittelverlag, didaktische Zentren <sup>281</sup>
 
-## § 145 Lehrmittelverlag <sup>282</sup> <a id="art-145"></a>
-
-<sup>1</sup> Für die Beschaffung und Abgabe von Lehrmitteln und Schulmaterialien unterhält der Staat den kantonalen Lehrmittelverlag als Zentralstelle. Es kann ihm auch die Beschaffung und Abgabe von Büromaterialien für die Staatsverwaltung übertragen werden.
-
-Absatz 2 <sup>283</sup>
+## § 145 <sup>282</sup> <a id="art-145"></a>
 
 ## § 145a <sup>283a</sup> <a id="art-145a"></a>
 
@@ -341,11 +335,13 @@ Dreizehnter Teil: Übergangs- und Schlussbestimmungen
 
 ## § 153<sup>bis</sup> <sup>und</sup> 154 <sup>298a</sup> <a id="art-153bis"></a>
 
-S   § 155  Inkrafttreten
+S    § 155     Inkrafttreten
 
 <sup>1</sup> Das Gesetz tritt auf den 15. April 1954 in Kraft. Die Bestimmungen über die Schulkreise (§§ 6 und 48), die Amtsdauer der Lehrer und die nächsten Wahlen (§ 72), die Wahlkörper (§§ 85–87) und das Wahlverfahren (§§ 88 ff.) treten am 1. Januar 1954 in Kraft.
 
-<sup>2</sup> Das Gesetz ist zu veröffentlichen <sup>310</sup>  . Luzern, 28. Oktober 1953
+<sup>2</sup> Das Gesetz ist zu veröffentlichen <sup>310</sup>   .
+
+Luzern, 28. Oktober 1953
 
 Im Namen des Grossen Rates
 
@@ -603,9 +599,7 @@ Q Aufgehoben für die Volksschule durch das Gesetz über die Volksschulbildung v
 
 281 Fassung gemäss Änderung vom 3. Juli 1984, in Kraft seit dem 1. August 1985 (G 1984 85).
 
-282 Fassung gemäss Änderung vom 21. Januar 1991, in Kraft seit dem 1. August 1991 (G 1991 93).
-
-283 Aufgehoben durch Änderung vom 21. Januar 1991, in Kraft seit dem 1. August 1991 (G 1991 93).
+282 Aufgehoben gemäss Änderung vom 19. März 2007 des Gesetzes über die Volksschulbildung, in Kraft seit dem 1. Juli 2007 (G 2007 171).
 
 283a Aufgehoben durch das Gesetz über die Volksschulbildung vom 22. März 1999 (G 1999 429), in Kraft seit dem 1. Januar 2000.
 
@@ -812,4 +806,7 @@ Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
 
 ## § 58 <a id="art-58-2"></a>
 
-2\. Gewerblich-industrielles, kaufmännisches und hauswirtschaftliches Bildungswesen 61
+| 47. | Gesetz über die | 19. 3. 07 | K 2007 802 | G 2007 171 | § 145 | aufgehoben |
+|---|---|---|---|---|---|---|
+
+Volksschulbildung, Änderung

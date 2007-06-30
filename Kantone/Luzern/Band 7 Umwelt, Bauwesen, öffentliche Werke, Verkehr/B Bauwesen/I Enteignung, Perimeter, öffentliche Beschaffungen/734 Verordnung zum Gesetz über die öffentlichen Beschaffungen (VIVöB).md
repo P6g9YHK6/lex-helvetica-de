@@ -4,7 +4,7 @@ nr: "734"
 title: "Verordnung zum Gesetz über die öffentlichen Beschaffungen"
 short: "VIVöB"
 link: "https://srl.lu.ch/app/de/texts_of_law/734"
-version_date: "2004-11-30"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2022-11-22"
 in_force_since: "2004-11-30"
@@ -171,11 +171,11 @@ k.   besondere Bedingungen betreffend Varianten, Teilangebote und Bildung von Lo
 
 l.    Ort und Zeitpunkt einer allfälligen Begehung,
 
-m.  Ort und Zeitpunkt der Offertöffnung, Hinweis auf die Teilnahmeberechtigung im offenen und im selektiven Verfahren,
+m.  Ort und Zeitpunkt der Offertöffnung, Hinweis auf die Teilnahmeberechtigung im offenen und im selektiven Verfahren, n.   die Stelle, wo zusätzliche Auskünfte verlangt werden können,
 
-n.   die Stelle, wo zusätzliche Auskünfte verlangt werden können,
+o.   Ort und Frist für die Einreichung der Angebote oder der Anträge auf Teilnahme im selektiven Verfahren,
 
-o.   Ort und Frist für die Einreichung der Angebote oder der Anträge auf Teilnahme im selektiven Verfahren, p.   die Zahlungsbedingungen.
+p.   die Zahlungsbedingungen.
 
 <sup>2</sup> Anbieterinnen mit Wohnsitz oder Sitz im Ausland können aufgefordert werden, ein Zustellungsdomizil in der Schweiz zu bezeichnen.
 
@@ -265,11 +265,7 @@ Anbieterinnen haben keinen Anspruch auf eine Vergütung für die Ausarbeitung de
 
 ## § 21 Widerruf des Zuschlags <a id="art-21"></a>
 
-Auf den Widerruf eines Zuschlags durch die Auftraggeberin sind sinngemäss die Bestimmungen über den Ausschluss vom Verfahren anwendbar.
-
-<sup>4.</sup> Spezielle Wettbewerbe
-
-a. Allgemeine Bestimmungen
+Auf den Widerruf eines Zuschlags durch die Auftraggeberin sind sinngemäss die Bestimmungen über den Ausschluss vom Verfahren anwendbar. a. Allgemeine Bestimmungen
 
 ## § 22 Zweck <a id="art-22"></a>
 
@@ -341,7 +337,9 @@ III. Vergabeverfahren nach internationalem und interkantonalem Recht
 
 <sup>1</sup> Für den interkantonalen Bereich gelten nebst den Bestimmungen des öBG die §§ 1–30 und die §§ 38–41 dieser Verordnung.
 
-<sup>2</sup> Im internationalen Bereich (Staatsvertragsbereich) unterstehen den Bestimmungen des dritten Teils des öBG als Auftraggeberinnen folgende Beschaffungsstellen: a.    Kantone, Gemeinden sowie Einrichtungen des öffentlichen Rechts auf kantonaler und kommunaler Ebene, mit Ausnahme ihrer kommerziellen oder industriellen Tätigkeiten,
+<sup>2</sup> Im internationalen Bereich (Staatsvertragsbereich) unterstehen den Bestimmungen des dritten Teils des öBG als Auftraggeberinnen folgende Beschaffungsstellen:
+
+a.    Kantone, Gemeinden sowie Einrichtungen des öffentlichen Rechts auf kantonaler und kommunaler Ebene, mit Ausnahme ihrer kommerziellen oder industriellen Tätigkeiten,
 
 b.   Behörden sowie öffentliche und private Unternehmen, die mit ausschliesslichen oder besonderen Rechten ausgestattet sind, jeweils in den Sektoren Wasser-, Energie- und Verkehrsversorgung sowie Telekommunikation, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeiten in diesen Bereichen vergeben,
 
@@ -377,7 +375,9 @@ Die freihändige Vergabe gemäss § 6 Absatz 2c ist bloss zulässig für Bauleis
 
 a.    verlangte Leistung,
 
-b.   Frist für die Einreichung der Angebote oder der Anträge auf Teilnahme am selektiven Verfahren, c.    die Bezugsstelle der Ausschreibungsunterlagen.
+b.   Frist für die Einreichung der Angebote oder der Anträge auf Teilnahme am selektiven Verfahren,
+
+c.    die Bezugsstelle der Ausschreibungsunterlagen.
 
 ## § 35 <sup>18</sup> <a id="art-35"></a>
 
@@ -415,15 +415,15 @@ IV. Schlussbestimmungen
 
 ## § 38 Statistik und Archivierung <sup>20</sup> <a id="art-38"></a>
 
-<sup>1</sup> Jede Auftraggeberin führt über ihre Vergaben ab 20000 Franken fortlaufend eine jährliche Statistik gemäss einem Muster, das sie beim Bau-, Umwelt- und Wirtschaftsdepartement <sup>21</sup>    beziehen kann. Die Statistik hat die folgenden Angaben über die Vergaben zu enthalten:
-
-a.    Datum,
+<sup>1</sup> Jede Auftraggeberin führt über ihre Vergaben ab 20000 Franken fortlaufend eine jährliche Statistik gemäss einem Muster, das sie beim Bau-, Umwelt- und Wirtschaftsdepartement <sup>21</sup>    beziehen kann. Die Statistik hat die folgenden Angaben über die Vergaben zu enthalten: a.    Datum,
 
 b.   Projektname,
 
 c.    Namen der verantwortlichen internen Projektleitung,
 
-d.   mit dem Verfahren betraute externe Beteiligte, e.    berücksichtigte Anbieterinnen,
+d.   mit dem Verfahren betraute externe Beteiligte,
+
+e.    berücksichtigte Anbieterinnen,
 
 f.    Art der Leistung,
 
@@ -433,7 +433,7 @@ h.   Verfahrensart.
 
 <sup>2</sup> Diese Statistik ist öffentlich und kann bei der Auftraggeberin oder der von ihr bezeichneten Stelle jederzeit eingesehen werden. Nach Ablauf von drei Jahren muss die Statistik nicht mehr aufbewahrt werden.
 
-<sup>3</sup> Auf Aufforderung des Interkantonalen Organs gemäss Artikel 4 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994/15. März 2001 <sup>22</sup>    erstellen die im Staatsvertragsbereich verpflichteten Auftraggeberinnen über die meldepflichtigen Aufträge gesondert eine jährliche Statistik und stellen sie dem Amt für Statistik zu. Dieses leitet sie dem Interkantonalen Organ zuhanden des Bundes weiter. <sup>20</sup>
+<sup>3</sup> Auf Aufforderung des Interkantonalen Organs gemäss Artikel 4 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994/15. März 2001 <sup>22</sup>    erstellen die im Staatsvertragsbereich verpflichteten Auftraggeberinnen über die meldepflichtigen Aufträge gesondert eine jährliche Statistik und stellen sie der Dienststelle Statistik <sup>22a</sup>    zu. Diese leitet sie dem Interkantonalen Organ zuhanden des Bundes weiter. <sup>20</sup>
 
 <sup>4</sup> Die Vergabeakten sind nach Abschluss des Verfahrens während dreier Jahre aufzubewahren. <sup>20</sup>
 
@@ -509,11 +509,11 @@ Der Staatsschreiber: Viktor Baumeler * G 1998 493; Abkürzung öBV
 
 22 G 2004 484 (SRL Nr. 733a)
 
+22a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+
 23 V XVIII 694 (SRL Nr. 734)
 
-24 G 1997 177 (SRL Nr. 733b)
-
-25 K 1998 2610. Das Gesetz über die öffentlichen Beschaffungen (SRL Nr. 733) trat nach unbenütztem Ablauf der Referendumsfrist am 23. Dezember 1998 am 1. Januar 1999 in Kraft. Anhang 1 <sup>1</sup>
+24 G 1997 177 (SRL Nr. 733b) 25 K 1998 2610. Das Gesetz über die öffentlichen Beschaffungen (SRL Nr. 733) trat nach unbenütztem Ablauf der Referendumsfrist am 23. Dezember 1998 am 1. Januar 1999 in Kraft. Anhang 1 <sup>1</sup>
 
 Dienstleistungen (§ 1a Absatz 2)
 
@@ -553,7 +553,7 @@ Dienstleistungen (§ 1a Absatz 2)
 
 18\. Abfall- und Abwasserbeseitigung; sanitäre und ähnliche Dienstleistungen
 
-<sup>1</sup> Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 498). Anhang 2 <sup>1</sup>
+Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 Anhang 2 <sup>1</sup>
 
 Ausschreibung von Wettbewerben (§ 26 Absatz 2)
 
@@ -665,9 +665,9 @@ eines besonderen oder
 
 ausschliesslichen Rechts tätige private Unternehmen im Bereich der Telekommunikation
 
-<sup>1</sup> Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 498).
+<sup>1</sup> Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004
 
-SR 0.632.231.422
+<sup>2</sup> SR 0.632.231.422
 
 <sup>3</sup> SR 0.172.052.68 Tabelle der Änderungen der Verordnung zum Gesetz über die öffentlichen Beschaffungen vom 7. Dezember 1998 (G 1998 493)
 

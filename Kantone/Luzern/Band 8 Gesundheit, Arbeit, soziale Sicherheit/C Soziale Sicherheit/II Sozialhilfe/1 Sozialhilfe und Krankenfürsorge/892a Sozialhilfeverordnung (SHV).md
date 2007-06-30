@@ -4,7 +4,7 @@ nr: "892a"
 title: "Sozialhilfeverordnung"
 short: "SHV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892a"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2005-07-01"
@@ -435,15 +435,15 @@ b. Vereinfachtes Verfahren
 
 <sup>2.</sup> Zuständigkeiten
 
-### § 44 <sup>38</sup> Kantonales Amt für Hochbauten und Immobilien <sup>39</sup> <a id="art-44"></a>
+### § 44 <sup>38</sup> Kantonale Dienststelle Immobilien <sup>39</sup> <a id="art-44"></a>
 
-<sup>1</sup> Das kantonale Amt für Hochbauten und Immobilien begutachtet das angemeldete Projekt, das Vorprojekt und das definitive Projekt, ermittelt die anrechenbaren Baukosten und prüft die Bauabrechnung. Es kann verwaltungsexterne Baufachleute beiziehen.
+<sup>1</sup> Die kantonale Dienststelle Immobilien <sup>39</sup>    begutachtet das angemeldete Projekt, das Vorprojekt und das definitive Projekt, ermittelt die anrechenbaren Baukosten und prüft die Bauabrechnung. Sie kann verwaltungsexterne Baufachleute beiziehen.
 
 <sup>2</sup> Begutachtet werden insbesondere der Standort, das Konzept, das Raumprogramm und die Einrichtungen.
 
 <sup>3</sup> Die Kosten der Begutachtung gehen zu Lasten der Trägerschaft des Heims.
 
-<sup>4</sup> Das kantonale Amt für Hochbauten und Immobilien erstattet dem Kantonalen Sozialamt Bericht.
+<sup>4</sup> Die kantonale Dienststelle Immobilien <sup>39</sup>    erstattet dem Kantonalen Sozialamt Bericht.
 
 ### § 45 Gesundheits- und Sozialdepartement <a id="art-45"></a>
 
@@ -609,7 +609,7 @@ Absatz 3 <sup>53</sup>
 
 ### § 58c <sup>54</sup> Rechnungsstellung <a id="art-58c"></a>
 
-<sup>1</sup> Das Kantonale Sozialamt erstellt in Zusammenarbeit mit dem Amt für Statistik eine Übersicht über die Beiträge des Lastenausgleichspools. Diese ist den Gemeinden bis 30. September des Abrechnungsjahres zuzustellen.
+<sup>1</sup> Das Kantonale Sozialamt erstellt in Zusammenarbeit mit der Dienststelle Statistik <sup>54a</sup>    eine Übersicht über die Beiträge des Lastenausgleichspools. Diese ist den Gemeinden bis 30. September des Abrechnungsjahres zuzustellen.
 
 <sup>2</sup> Das Finanzdepartement stellt den Gemeinden bis 30. November des Abrechnungsjahres Rechnung für die zu leistenden Beiträge an den Lastenausgleichspool. Die Rechnung ist bis 20. Dezember zu begleichen.
 
@@ -617,7 +617,7 @@ Absatz 3 <sup>53</sup>
 
 X. Übergangs- und Schlussbestimmungen
 
-### § 59 <sup>54a</sup> <a id="art-59"></a>
+### § 59 <sup>54b</sup> <a id="art-59"></a>
 
 ### § 60 Weisungen und Formulare <a id="art-60"></a>
 
@@ -735,7 +735,7 @@ Der Staatsschreiber: Baumeler * G 1990 471
 
 38 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 366).
 
-39 Gemäss Änderung vom 23. September 2003 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde die Bezeichnung «Hochbauamt» durch «Amt für Hochbauten und Immobilien» ersetzt.
+39 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 
 40 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 
@@ -765,7 +765,9 @@ Der Staatsschreiber: Baumeler * G 1990 471
 
 54 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
 
-54a Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+54a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+
+54b Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 
 55 Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 

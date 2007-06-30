@@ -4,7 +4,7 @@ nr: "890"
 title: "Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 short: "AVAHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/890"
-version_date: "2004-04-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "2000-01-18"
 in_force_since: "2004-04-01"
@@ -89,7 +89,7 @@ Zusätzlich zu den in Artikel 19 des Bundesgesetzes genannten Feiertagen besteht
 
 <sup>1</sup> Die Bürgergemeinden tragen die Hälfte der Kosten für arbeitsmarktliche Massnahmen gemäss Artikel 72c Absatz 1 des Bundesgesetzes. Besteht keine Bürgergemeinde, trägt die Einwohnergemeinde die Kosten.
 
-<sup>2</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahrs gemäss den Erhebungen des Amtes für Statistik des Kantons Luzern auf der Grundlage des Gesetzes über die Bevölkerungsstatistik vom 23. Juni 1986 <sup>9</sup>   .
+<sup>2</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahrs gemäss den Erhebungen der Dienststelle Statistik <sup>8a</sup>    des Kantons Luzern auf der Grundlage des Gesetzes über die Bevölkerungsstatistik vom 23. Juni 1986 <sup>9</sup>   .
 
 II. Arbeitslosenhilfsfonds
 
@@ -107,7 +107,7 @@ c.    die Integration ausgesteuerter Arbeitnehmerinnen und Arbeitnehmer zu förd
 
 <sup>3</sup> Auf Beiträge besteht kein Anspruch.
 
-## § 10 <sup>10</sup> Ausrichtung von Beiträgen <a id="art-10"></a>
+## § 10 <sup>10</sup> <a id="art-10"></a>
 
 Über die Ausrichtung von Beiträgen aus dem Arbeitslosenhilfsfonds entscheidet der Regierungsrat.
 
@@ -200,6 +200,8 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 153 und G 2000 144
 7 SR 837.02. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
+
+8a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 3 und 4 die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
 
 9 SRL Nr. 7a
 
