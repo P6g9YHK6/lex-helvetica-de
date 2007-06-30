@@ -4,7 +4,7 @@ nr: "756"
 title: "Strassenverordnung"
 short: "StrV"
 link: "https://srl.lu.ch/app/de/texts_of_law/756"
-version_date: "2004-04-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "1996-01-19"
 in_force_since: "2004-04-01"
@@ -178,9 +178,9 @@ V. Staatsbeiträge
 
 <sup>1</sup> Der Anteil der Gemeinden aus der leistungsabhängigen Schwerverkehrsabgabe nach § 83b Absatz 4 des Strassengesetzes wird zu drei Vierteln nach deren Einwohnerzahl und zu einem Viertel nach deren Fläche auf die Einwohnergemeinden aufgeteilt.
 
-<sup>2</sup> Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss den letzten Erhebungen des Amtes für Statistik des Kantons Luzern. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher Vermessung. <sup>14</sup>
+<sup>2</sup> Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss den letzten Erhebungen der Dienststelle Statistik <sup>13a</sup>   des Kantons Luzern. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher Vermessung. <sup>14</sup>
 
-<sup>3</sup> Das Amt für Statistik des Kantons Luzern berechnet die Aufteilung des Gemeindeanteils auf die Gemeinden.
+<sup>3</sup> Die Dienststelle Statistik <sup>13a</sup>   des Kantons Luzern berechnet die Aufteilung des Gemeindeanteils auf die Gemeinden.
 
 <sup>4</sup> Die Dienststelle Verkehr und Infrastruktur zahlt den Einwohnergemeinden ihre Anteile bis Ende März jenes Jahres aus, in dem der Bund dem Kanton den Anteil aus dem vorangehenden Rechnungsjahr zuweist. <sup>14</sup>
 
@@ -290,7 +290,7 @@ IX. Übertragung von Aufgaben beim Bau von Kantonsstrassen an die Gemeinden
 
 <sup>3</sup> Für den Baubeschluss gilt § 46 des Strassengesetzes. Das Projektbewilligungsverfahren richtet sich nach den §§ 67–71 und 72 des Strassengesetzes.
 
-X. Nationalstrassen <sup>26</sup> § 13a <sup>27</sup>  <sup>Eigentum</sup>
+X. Nationalstrassen <sup>26</sup> § 13a <sup>27</sup>       <sup>Eigentum</sup>
 
 Die Nationalstrassen stehen im Eigentum des Kantons.
 
@@ -316,7 +316,7 @@ Die Nationalstrassen stehen im Eigentum des Kantons.
 
 ## § 13e <sup>35</sup> <sup>Landerwerb</sup> <a id="art-13e"></a>
 
-<sup>1</sup> Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben, soweit eine Einigung über angemessene Erwerbsbedingungen erzielt werden kann. Das Amt für Hochbauten und Immobilien arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
+<sup>1</sup> Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben, soweit eine Einigung über angemessene Erwerbsbedingungen erzielt werden kann. Die Dienststelle Immobilien <sup>35a</sup>   arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
 
 <sup>2</sup> Verfügt der Regierungsrat die Durchführung eines Landumlegungsverfahrens (Art. 36 des Bundesgesetzes über die Nationalstrassen), finden in Ergänzung zu den bundesrechtlichen Vorschriften die §§ 86 ff. des Planungs- und Baugesetzes zur Landumlegung sinngemäss Anwendung. Die Dienststelle Verkehr und Infrastruktur nimmt die im Planungs- und Baugesetz dem Gemeinderat übertragenen Aufgaben und Befugnisse wahr.
 
@@ -408,6 +408,8 @@ Der Schultheiss: Fellmann Der Staatsschreiber: Baumeler * K 1996 163 und G 1996 
 
 13 Eingefügt durch Änderung vom 16. April 2002, in Kraft seit dem 1. Januar 2002 (G 2002 104).
 
+13a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+
 14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
 15 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219), wurde die Sachüberschrift aufgehoben.
@@ -442,13 +444,15 @@ Der Schultheiss: Fellmann Der Staatsschreiber: Baumeler * K 1996 163 und G 1996 
 
 30 SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-31 SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-32 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+31 SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 32 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 33 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
-34 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219). 35 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+34 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+
+35 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+
+35a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 
 36 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
