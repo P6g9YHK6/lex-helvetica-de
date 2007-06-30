@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [321](321%20Gesetz%20betreffend%20den%20Strafprozess%20%28Strafprozessordnung%29.md) | Gesetz betreffend den Strafprozess | Strafprozessordnung | 2005-01-01 | 2007-01-01 |
+| [321](321%20Gesetz%20betreffend%20den%20Strafprozess%20%28Strafprozessordnung%29.md) | Gesetz betreffend den Strafprozess | Strafprozessordnung | 2005-01-01 | 2007-07-01 |
 | [321.1](321.1%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20im%20%C3%9Cbertretungsstrafrecht%20des%20Bundes.md) | Verordnung über die Zuständigkeit im Übertretungsstrafrecht des Bundes |  | 2005-01-01 | 2005-01-01 |
 | [321.2](321.2%20Verordnung%20%C3%BCber%20das%20kantonalrechtliche%20Ordnungsbussenverfahren%20%28KOBV%29.md) | Verordnung über das kantonalrechtliche Ordnungsbussenverfahren | KOBV | 2003-08-01 | 2003-08-01 |
 | [321.3](321.3%20Verordnung%20des%20Obergerichts%20%C3%BCber%20den%20Einsatz%20des%20Einzelrichters%20als%20Haftrichter%20%28Haftrichterverordnung%29.md) | Verordnung des Obergerichts über den Einsatz des Einzelrichters als Haftrichter | Haftrichterverordnung | 2007-01-01 | 2007-01-01 |
