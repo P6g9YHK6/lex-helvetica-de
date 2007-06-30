@@ -19,4 +19,4 @@
 | [421.2](421.2%20Landratsbeschluss%20betreffend%20die%20Verwaltung%20der%20basellandschaftlichen%20Rheinhafenanlagen.md) | Landratsbeschluss betreffend die Verwaltung der basellandschaftlichen Rheinhafenanlagen |  | 1971-07-01 | 1971-07-01 |
 | [421.21](421.21%20Regierungsratsbeschluss%20%C3%BCber%20das%20Verfahren%20beim%20Ausgleich%20von%20Mehrkosten%20der%20Schiffahrt%20nach%E2%80%A6.md) | Regierungsratsbeschluss über das Verfahren beim Ausgleich von Mehrkosten der Schiffahrt nach den basellandschaftlichen Rheinhäfen |  | 1965-11-23 | 1965-11-23 |
 | [425.11](425.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Baubewilligungen.md) | Verordnung über die Gebühren für Baubewilligungen |  | 2004-10-01 | 2007-03-01 |
-| [427.11](427.11%20Verordnung%20%C3%BCber%20Bewilligungsgeb%C3%BChren%20f%C3%BCr%20Abfallanlagen.md) | Verordnung über Bewilligungsgebühren für Abfallanlagen |  | 1997-01-01 | 1997-01-01 |
+| [427.11](427.11%20Verordnung%20%C3%BCber%20Bewilligungs-%20und%20Kontrollgeb%C3%BChren%20im%20Abfallwesen.md) | Verordnung über Bewilligungs- und Kontrollgebühren im Abfallwesen |  | 1997-01-01 | 2007-07-01 |
