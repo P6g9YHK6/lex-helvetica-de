@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [60](60%20Verordnung%20%C3%BCber%20die%20Ausbildung%20zum%20Gemeindeschreiber%20oder%20zur%20Gemeindeschreiberin.md) | Verordnung über die Ausbildung zum Gemeindeschreiber oder zur Gemeindeschreiberin |  | 2005-01-01 | 2005-01-01 |
+| [60](60%20Verordnung%20%C3%BCber%20die%20Erteilung%20des%20F%C3%A4higkeitszeugnisses%20als%20Gemeindeschreiber%20oder%20als%E2%80%A6.md) | Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin |  | 2005-01-01 | 2007-07-01 ([LU 2007-29](https://srl.lu.ch/api/de/change_documents/file_dictionaries/804/pdf_file)) |
 | [61](61%20Verordnung%20%C3%BCber%20die%20Pr%C3%BCfung%20der%20Grundbuchverwalter.md) | Verordnung über die Prüfung der Grundbuchverwalter |  | 2005-03-01 | 2005-03-01 ([LU 2005-3](https://srl.lu.ch/api/de/change_documents/file_dictionaries/977/pdf_file)) |
 | [64](64%20Verordnung%20%C3%BCber%20die%20Pr%C3%BCfung%20der%20Betreibungs-%20und%20Konkursbeamten%20sowie%20der%20Sachwalter.md) | Verordnung über die Prüfung der Betreibungs- und Konkursbeamten sowie der Sachwalter |  | 2005-03-01 | 2005-03-01 ([LU 2005-5](https://srl.lu.ch/api/de/change_documents/file_dictionaries/979/pdf_file)) |
