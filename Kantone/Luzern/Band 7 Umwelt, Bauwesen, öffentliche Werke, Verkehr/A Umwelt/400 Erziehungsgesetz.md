@@ -3,7 +3,7 @@ canton: "LU"
 nr: "400"
 title: "Erziehungsgesetz"
 link: "https://www.lexfind.ch/fe/de/tol/10163"
-version_date: "2006-08-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 in_force_since: "2006-08-01"
 source_format: "pdf"
@@ -95,7 +95,7 @@ source_format: "pdf"
 
 ### §§ 50 – 5 4 111
 
-#### § 54a und 54b 115 <a id="art-54a"></a>
+### §§ 54a und 54b 115
 
 ### § 55 117a <a id="art-55"></a>
 
@@ -105,7 +105,7 @@ source_format: "pdf"
 
 ### VI. Weitere Institutionen für Bildung und Kultur, Sportförderung 120
 
-§ 57 120a Zentralbibliothek
+§ 57 120a         Zentralbibliothek
 
 ### Der Staat unterhält eine Zentralbibliothek.
 
@@ -159,7 +159,7 @@ Gemeinde- und Regionalbibliotheken
 
 ### I. Gemeinsame Bestimmungen
 
-§ 67 143   Arbeitsverhältnis 143a
+§ 67 143          Arbeitsverhältnis 143a
 
 ### Absatz 1 143b
 
@@ -187,7 +187,7 @@ Gemeinde- und Regionalbibliotheken
 
 ### §§ 93 und 94 194
 
-§ 95 197   Staatsbeiträge
+§ 95 197          Staatsbeiträge
 
 ### Absätze 1 und 2 198
 
@@ -287,15 +287,13 @@ Gemeinde- und Regionalbibliotheken
 
 ### Zwischentitel 269
 
-((§ 140 270             Staatsbeiträge
+((§ 140 270              Staatsbeiträge
 
 #### 1 Der Staat leistet Beiträge an Einrichtungen und Veranstaltungen der dem Bundesgesetz unterstehenden Berufsbildung.
 
-#### 2 An die Aufwendungen für Bauten für Berufsschulen und Einführungskurse einschliesslich deren Erstausstattung sowie an Mietkosten leistet der Staat einen Beitrag von 30 Prozent der vom Bundesamt für
+#### 2 An die Aufwendungen für Bauten für Berufsschulen und Einführungskurse einschliesslich deren Erstausstattung sowie an Mietkosten leistet der Staat einen Beitrag von 30 Prozent der vom Bundesamt für Industrie, Gewerbe und Arbeit (BIGA) anerkannten Kosten. 271 
 
-### Industrie, Gewerbe und Arbeit (BIGA) anerkannten Kosten. 271
-
-#### 3 An die Aufwendungen für Besoldungen und allgemeine Weiterbildung im Bereich der beruflichen Aus- und Weiterbildung leistet der Staat Beiträge. 271a
+#### 3 An die Aufwendungen für Besoldungen und allgemeine Weiterbildung im Bereich der beruflichen Aus- und Weiterbildung leistet der Staat Beiträge. 271a 
 
 #### 4 An Einrichtungen und Veranstaltungen der übrigen Berufsbildung können Beiträge nach Massgabe der vom Grossen Rat im Voranschlag beschlossenen Kredite gewährt werden. 270 
 
@@ -303,7 +301,7 @@ Gemeinde- und Regionalbibliotheken
 
 ### III. Kantonale Unterrichtsanstalten und Sammlungen 272
 
-Z  § 141  Staatliche Kostentragung
+Z   § 141      Staatliche Kostentragung
 
 #### 1 Die Kosten der staatlichen Sonderschulheime, der staatlichen Berufs- und Fachschulen und der staatlichen wissenschaftlichen Bildungsanstalten und Sammlungen trägt der Staat, soweit sie nicht durch den Ertrag vorhandener Stiftungen, durch Bundes- und anderweitige Beiträge gedeckt sind. 273 
 
@@ -315,7 +313,7 @@ Z  § 141  Staatliche Kostentragung
 
 ## Neunter Teil: Gesundheitspflege
 
-V  § 142  Schulärztlicher Dienst und Schulzahnpflege 278
+V   § 142     Schulärztlicher Dienst und Schulzahnpflege 278
 
 ### 1 Die Schulpflegen wählen für die Volksschulen Schulärzte auf eine Amtsdauer von vier Jahren.
 
@@ -331,11 +329,7 @@ V  § 142  Schulärztlicher Dienst und Schulzahnpflege 278
 
 ## Elfter Teil: Lehrmittelverlag, didaktische Zentren 281
 
-### § 145 Lehrmittelverlag 282 <a id="art-145"></a>
-
-### 1 Für die Beschaffung und Abgabe von Lehrmitteln und Schulmaterialien unterhält der Staat den kantonalen Lehrmittelverlag als Zentralstelle. Es kann ihm auch die Beschaffung und Abgabe von Büromaterialien für die Staatsverwaltung übertragen werden.
-
-### Absatz 2 283
+### § 145 282 <a id="art-145"></a>
 
 ### § 145a 283a <a id="art-145a"></a>
 
@@ -357,7 +351,7 @@ V  § 142  Schulärztlicher Dienst und Schulzahnpflege 278
 
 #### § 153<sup>bis</sup> und 154 298a <a id="art-153bis"></a>
 
-S  § 155  Inkrafttreten
+S   § 155     Inkrafttreten
 
 #### 1 Das Gesetz tritt auf den 15. April 1954 in Kraft. Die Bestimmungen über die Schulkreise (§§ 6 und 48), die Amtsdauer der Lehrer und die nächsten Wahlen (§ 72), die Wahlkörper (§§ 85–87) und das Wahlverfahren (§§ 88 ff.) treten am 1. Januar 1954 in Kraft.
 
@@ -623,9 +617,7 @@ Q Aufgehoben für die Volksschule durch das Gesetz über die Volksschulbildung v
 
 281 Fassung gemäss Änderung vom 3. Juli 1984, in Kraft seit dem 1. August 1985 (G 1984 85).
 
-282 Fassung gemäss Änderung vom 21. Januar 1991, in Kraft seit dem 1. August 1991 (G 1991 93).
-
-283 Aufgehoben durch Änderung vom 21. Januar 1991, in Kraft seit dem 1. August 1991 (G 1991 93).
+282 Aufgehoben gemäss Änderung vom 19. März 2007 des Gesetzes über die Volksschulbildung, in Kraft seit dem 1. Juli 2007 (G 2007 171).
 
 283a Aufgehoben durch das Gesetz über die Volksschulbildung vom 22. März 1999 (G 1999 429), in Kraft seit dem 1. Januar 2000.
 
@@ -885,3 +877,8 @@ Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
 |---|---|---|---|---|---|
 
 54a und 54b, 58<sup>ter</sup>, 64–66, Berufsbildung und die Weiterbildung 67 Absatz 2, 95 Absatz 4, 119, 126 und 127, 138–140, 146–147<sup>bis</sup>, 149, 150<sup>bis</sup>–152, 153<sup>bis</sup> und 154 § 58
+
+| 47. | Gesetz über die | 19. 3. 07 | K 2007 802 | G 2007 171 | § 145 | aufgehoben |
+|---|---|---|---|---|---|---|
+
+Volksschulbildung, Änderung

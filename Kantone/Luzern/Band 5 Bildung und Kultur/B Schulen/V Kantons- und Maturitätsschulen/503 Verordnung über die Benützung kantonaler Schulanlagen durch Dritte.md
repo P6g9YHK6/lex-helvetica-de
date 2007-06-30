@@ -3,7 +3,7 @@ canton: "LU"
 nr: "503"
 title: "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte"
 link: "https://srl.lu.ch/app/de/texts_of_law/503"
-version_date: "2004-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "1995-11-24"
 in_force_since: "2004-01-01"
@@ -12,43 +12,27 @@ source_format: "pdf"
 
 # Verordnung über die Benützung kantonaler Schulanlagen durch Dritte
 
-\*
-
-## vom 24. November 1995
+## vom 24. November 1995*
 
 ## Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 199 3 ,
-
-1
+## gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 199 3 1 ,
 
 ## auf Antrag des Erziehungs- und Kulturdepartementes und des Baudepartementes,
 
 ## beschliesst:
 
-### § 1 Grundsatz und Geltungsbereich 2 <a id="art-1"></a>
+§ 1 2             Grundsatz und Geltungsbereich
 
-## Die Räume, Aussenanlagen und Einrichtungen kantonaler Schulanlagen stehen Dritten auf Gesuch hin nach
+### 1 Die Räume, Aussenanlagen und Einrichtungen kantonaler Schulanlagen stehen Dritten auf Gesuch hin nach einheitlichen Grundsätzen zur Verfügung.
 
-<sup>1</sup>
+### 2 Als Dritte gelten alle Personen, die kantonale Schulanlagen nicht für die vorgesehenen Schulzwecke nutzen.
 
-## einheitlichen Grundsätzen zur Verfügung.
+### 3 Werden Schulanlagen durch kantonale Amtsstellen und Organe benützt, richten sich die Ansätze für die Benützung nach den Vorgaben der Dienststelle Immobilien 2a .
 
-## Als Dritte gelten alle Personen, die kantonale Schulanlagen nicht für die vorgesehenen Schulzwecke nutzen.
+#### § 2 Bewilligungskriterien <a id="art-2"></a>
 
-<sup>2</sup>
-
-## Werden Schulanlagen durch kantonale Amtsstellen und Organe benützt, richten sich die Ansätze für die
-
-<sup>3</sup>
-
-## Benützung nach den Vorgaben des Amtes für Hochbauten und Immobilien.
-
-### § 2 Bewilligungskriterien <a id="art-2"></a>
-
-## Dritten kann die Benützung kantonaler Schulanlagen auf Gesuch hin bewilligt werden, wenn
-
-<sup>1</sup>
+### 1 Dritten kann die Benützung kantonaler Schulanlagen auf Gesuch hin bewilligt werden, wenn
 
 ## a. dadurch der Schulbetrieb nicht gestört oder erheblich beeinträchtigt wird,
 
@@ -56,45 +40,29 @@ source_format: "pdf"
 
 ## c. die gesuchstellenden Personen für eine sachgemässe Benützung Gewähr bieten.
 
-## Ein Rechtsanspruch auf die Bewilligung besteht nicht.
+### 2 Ein Rechtsanspruch auf die Bewilligung besteht nicht.
 
-<sup>2</sup>
-
-## Es gelten des weitern folgende Grundsätze:
-
-<sup>3</sup>
+### 3 Es gelten des weitern folgende Grundsätze:
 
 ## a. Bevorzugt werden natürliche und juristische Personen, welche die Anlagen für soziale, kulturelle, sportliche oder andere ideelle Zwecke benützen.
 
 ## b. An zweiter Stelle werden natürliche und juristische Personen berücksichtigt, welche die Anlagen für kommerziell ausgerichtete Veranstaltungen benützen.
 
-### § 3 Gesuche 3 <a id="art-3"></a>
+§ 3 3             Gesuche
 
 ## Gesuche um Benützung kantonaler Schulanlagen sind an die zuständige Schulleitung zu richten.
 
 ### § 4 Bewilligung <a id="art-4"></a>
 
-## Die zuständige Schulleitung entscheidet schriftlich über die Benützung von Schulanlagen durch Dritte und legt die Gebühren fest.
+### 1 Die zuständige Schulleitung entscheidet schriftlich über die Benützung von Schulanlagen durch Dritte und legt die Gebühren fest.
 
-## Mit dem zustimmenden Entscheid sind der gesuchstellenden Person Weisungen und Bedingungen für die
+### 2 Mit dem zustimmenden Entscheid sind der gesuchstellenden Person Weisungen und Bedingungen für die Benützung der kantonalen Schulanlagen in schriftlicher Form abzugeben.
 
-<sup>2</sup>
+#### § 5 Rechte und Pflichten der benützungsberechtigten Dritten <a id="art-5"></a>
 
-## Benützung der kantonalen Schulanlagen in schriftlicher Form abzugeben.
+### 1 Die benützungsberechtigten Dritten haben das Recht, die kantonalen Schulanlagen im Rahmen des Entscheids der Schulleitung zu benützen.
 
-### § 5 Rechte und Pflichten der benützungsberechtigten Dritten <a id="art-5"></a>
-
-## Die benützungsberechtigten Dritten haben das Recht, die kantonalen Schulanlagen im Rahmen des
-
-<sup>1</sup>
-
-## Entscheids der Schulleitung zu benützen.
-
-## Sie haben neben der Hausordnung und andern schriftlichen Weisungen insbesondere folgende Vorschriften
-
-<sup>2</sup>
-
-## einzuhalten:
+### 2 Sie haben neben der Hausordnung und andern schriftlichen Weisungen insbesondere folgende Vorschriften einzuhalten:
 
 ## a. Die Anlagen dürfen nur im bewilligten Zeitraum benützt werden.
 
@@ -104,111 +72,53 @@ source_format: "pdf"
 
 ### § 6 Haftung und Versicherung <a id="art-6"></a>
 
-## Die benützungsberechtigten Dritten haften für alle Schäden, die durch unsachgemässe Benützung der
+### 1 Die benützungsberechtigten Dritten haften für alle Schäden, die durch unsachgemässe Benützung der kantonalen Schulanlagen entstehen.
 
-<sup>1</sup>
+### 2 Benützungsberechtigte Dritte, die kantonale Schulanlagen benützen, haben eine Haftpflichtversicherung abzuschliessen und die Schulleitung darüber in Kenntnis zu setzen.
 
-## kantonalen Schulanlagen entstehen.
+### 3 Der Kanton haftet weder für Personenschäden noch für Sach- oder Diebstahlschäden, die den benützungsberechtigten und andern Dritten entstehen.
 
-## Benützungsberechtigte Dritte, die kantonale Schulanlagen benützen, haben eine Haftpflichtversicherung
+#### § 7 Gebühren <a id="art-7"></a>
 
-<sup>2</sup>
+### 1 Die Benützung kantonaler Schulanlagen ist gebührenpflichtig.
 
-## abzuschliessen und die Schulleitung darüber in Kenntnis zu setzen.
+### 2 Die Gebühren sind in den Anhängen zu dieser Verordnung festgelegt.
 
-## Der Kanton haftet weder für Personenschäden noch für Sach- oder Diebstahlschäden, die den
+#### § 8 Gebührenzuschläge <a id="art-8"></a>
 
-<sup>3</sup>
+### 1 Sofern mit der Benützung kantonaler Schulanlagen gewinnbringende Einnahmen erzielt werden, sind Zuschläge zur Gebühr gemäss Anhang 1 zu entrichten.
 
-## benützungsberechtigten und andern Dritten entstehen.
+### 2 Umfangreiche Vorbereitungs- und Abräumarbeiten, Apparatebedienung, die Anwesenheit des Hauswarts
 
-### § 7 Gebühren <a id="art-7"></a>
-
-## Die Benützung kantonaler Schulanlagen ist gebührenpflichtig.
-
-<sup>1</sup>
-
-## Die Gebühren sind in den Anhängen zu dieser Verordnung festgelegt.
-
-<sup>2</sup>
-
-### § 8 Gebührenzuschläge <a id="art-8"></a>
-
-## Sofern mit der Benützung kantonaler Schulanlagen gewinnbringende Einnahmen erzielt werden, sind
-
-<sup>1</sup>
-
-## Zuschläge zur Gebühr gemäss Anhang 1 zu entrichten.
-
-## Umfangreiche Vorbereitungs- und Abräumarbeiten, Apparatebedienung, die Anwesenheit des Hauswarts nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden nach Zeitaufwand in Rechnung gestellt.
+## nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden nach Zeitaufwand in Rechnung gestellt.
 
 ### § 9 Gebührenerlass <a id="art-9"></a>
 
-## Sportvereine, kulturelle Vereine und gemeinnützige Organisationen haben für die Dauerbenützung kantonaler Schulanlagen reduzierte Gebühren gemäss Anhang 2 zu entrichten, wenn sie durch die Benützung keine Gewinne erzielen. 
+### 1 Sportvereine, kulturelle Vereine und gemeinnützige Organisationen haben für die Dauerbenützung kantonaler Schulanlagen reduzierte Gebühren gemäss Anhang 2 zu entrichten, wenn sie durch die Benützung keine Gewinne erzielen. 4 
 
-4
+### 2 Organisationen für Jugendsport und Jugendkultur sowie von Kulturschaffenden kann auf Gesuch hin die Entrichtung von Gebühren erlassen werden, wenn keine Gewinne erzielt werden.
 
-## Organisationen für Jugendsport und Jugendkultur sowie von Kulturschaffenden kann auf Gesuch hin die
-
-<sup>2</sup>
-
-## Entrichtung von Gebühren erlassen werden, wenn keine Gewinne erzielt werden.
-
-### § 10 Gebührenerhebung <a id="art-10"></a>
+#### § 10 Gebührenerhebung <a id="art-10"></a>
 
 ## Die zuständige Schulleitung erhebt die Gebühren.
 
 ### § 11 Indexierung <a id="art-11"></a>
 
-## Die Gebührenansätze entsprechen einem Indexstand von 102,9 Punkten per Ende Oktober 2003 gemäss
+### 1 Die Gebührenansätze entsprechen einem Indexstand von 102,9 Punkten per Ende Oktober 2003 gemäss Landesindex der Konsumentenpreise (Stand Mai 2000 = 100 Punkte). 5 
 
-<sup>1</sup>
+### 2 Wenn sich der Index um fünf Punkte verändert, werden die Ansätze auf den folgenden 1. August der Teuerung angepasst, wobei die Ansätze jeweils auf die nächsten fünf Franken aufgerundet werden.
 
-## Landesindex der Konsumentenpreise (Stand Mai 2000 = 100 Punkte).
-
-5
-
-## Wenn sich der Index um fünf Punkte verändert, werden die Ansätze auf den folgenden 1. August der
-
-<sup>2</sup>
-
-## Teuerung angepasst, wobei die Ansätze jeweils auf die nächsten fünf Franken aufgerundet werden.
-
-## Das Amt für Hochbauten und Immobilien weist die Schulleitungen schriftlich auf einen Anpassungsbedarf
-
-<sup>3</sup>
-
-## bei den Gebühren hin.
-
-5
-
-### 7
-
-### 8
+### 3 Die Dienststelle Immobilien weist die Schulleitungen schriftlich auf einen Anpassungsbedarf bei den Gebühren hin. 5 
 
 #### § 12 Rechtsmittel <a id="art-12"></a>
 
-## Gegen Entscheide der Schulleitung über die Benützung von Schulanlagen durch Dritte kann innert 20 Tagen
+### 1 Gegen Entscheide der Schulleitung über die Benützung von Schulanlagen durch Dritte kann innert 20 Tagen nach den Vorschriften des Verwaltungsrechtspflegegesetzes 6 beim Finanzdepartement 7 schriftlich und begründet Beschwerde geführt werden. Das Finanzdepartement 7 entscheidet endgültig.
 
-<sup>1</sup>
+### 2 Entscheide über die Gebührenfestsetzung sind gemäss den § 22 und 27 des Gebührengesetzes 8 anfechtbar.
 
-## nach den Vorschriften des Verwaltungsrechtspflegegesetzes beim Finanzdepartement schriftlich und
+#### § 13 Aufhebung eines Erlasses <a id="art-13"></a>
 
-6
-
-## begründet Beschwerde geführt werden. Das Finanzdepartement entscheidet endgültig.
-
-7
-
-## Entscheide über die Gebührenfestsetzung sind gemäss den § 22 und 27 des Gebührengesetzes anfechtbar.
-
-<sup>2</sup>
-
-### § 13 Aufhebung eines Erlasses <a id="art-13"></a>
-
-## Das Reglement über die Benützung von Räumen und Einrichtungen der Kantonsschulen sowie der kantonalen Seminarien durch Vereine, Gesellschaften usw. vom 9. Oktober 1975 wird aufgehoben.
-
-9
+## Das Reglement über die Benützung von Räumen und Einrichtungen der Kantonsschulen sowie der kantonalen Seminarien durch Vereine, Gesellschaften usw. vom 9. Oktober 1975 9 wird aufgehoben.
 
 ### § 14 Inkrafttreten <a id="art-14"></a>
 
@@ -224,9 +134,11 @@ source_format: "pdf"
 
 \* G 1995 454
 
-SRL Nr. 680
+1 SRL Nr. 680
 
 2 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
+
+2a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 1 und 11 die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 
 3 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
 

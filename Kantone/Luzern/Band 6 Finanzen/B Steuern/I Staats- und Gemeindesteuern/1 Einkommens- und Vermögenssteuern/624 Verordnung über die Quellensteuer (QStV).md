@@ -4,7 +4,7 @@ nr: "624"
 title: "Verordnung über die Quellensteuer"
 short: "QStV"
 link: "https://srl.lu.ch/app/de/texts_of_law/624"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2020-06-30"
 in_force_since: "2001-01-01"
@@ -133,31 +133,35 @@ source_format: "pdf"
 
 ### 1 Verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, die beide hauptberuflich in der Schweiz erwerbstätig sind, sind verpflichtet, ihren Arbeitgebern Kenntnis von der Erwerbstätigkeit ihres Ehegatten zu geben. Dies gilt sinngemäss auch für Personen, die in rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft leben. 15 
 
-### 2 Das Amt für Migration hat der Steuerverwaltung neu zugezogene erwerbstätige ausländische Personen zu melden. 16 
+### 2 Das Amt für Migration hat der Dienststelle Steuern 15a neu zugezogene erwerbstätige ausländische Personen zu melden. 16 
 
-### 3 Die Gemeindekanzleien haben der Steuerverwaltung An- und Abmeldung sowie Zivilstandsänderungen erwerbstätiger ausländischer Personen ohne Niederlassungsbewilligung zu melden. 16 
+### 3 Die Gemeindekanzleien haben der Dienststelle Steuern 15a An- und Abmeldung sowie Zivilstandsänderungen erwerbstätiger ausländischer Personen ohne Niederlassungsbewilligung zu melden. 16
 
 #### § 15 Veranlagungsbehörde <a id="art-15"></a>
 
-### 1 Die Durchführung der Quellenbesteuerung obliegt unter Vorbehalt von Absatz 2 der kantonalen Steuerverwaltung in Zusammenarbeit mit dem Schuldner der steuerbaren Leistung.
+### 1 Die Durchführung der Quellenbesteuerung obliegt unter Vorbehalt von Absatz 2 der Dienststelle Steuern des Kantons in Zusammenarbeit mit dem Schuldner der steuerbaren Leistung.
 
 ### 2 Die Veranlagung der Quellensteuer gemäss § 110 StG obliegt der ordentlichen Veranlagungsbehörde. 17
 
-### 3 Die Veranlagung gemäss § 122 Absatz 1 StG wird von der kantonalen Steuerverwaltung vorgenommen. 17
+### 3 Die Veranlagung gemäss § 122 Absatz 1 StG wird von der Dienststelle Steuern des Kantons vorgenommen.
+
+17
 
 #### § 16 Steuerbezug <a id="art-16"></a>
 
-### 1 Die kantonale Steuerverwaltung bezieht die von ihr gemäss § 15 Absätze 1 und 3 veranlagten Steuern.
+### 1 Die Dienststelle Steuern des Kantons bezieht die von ihr gemäss § 15 Absätze 1 und 3 veranlagten Steuern.
 
 ### 2 Die Bezugsbehörde gemäss § 189 StG bezieht die Quellensteuer gemäss § 110 StG. 18
 
 #### § 17 Erlass <a id="art-17"></a>
 
-## Die Steuerverwaltung kann Schuldnern der steuerbaren Leistung, die den Steuerabzug gutgläubig nicht oder nicht richtig vorgenommen haben, die Nachzahlung der Steuer ganz oder teilweise erlassen, wenn deren Überwälzung auf die Steuerpflichtigen nicht mehr möglich ist.
+## Die Dienststelle Steuern kann Schuldnern der steuerbaren Leistung, die den Steuerabzug gutgläubig nicht oder nicht richtig vorgenommen haben, die Nachzahlung der Steuer ganz oder teilweise erlassen, wenn deren
+
+## Überwälzung auf die Steuerpflichtigen nicht mehr möglich ist.
 
 § 18 19            Rückerstattung der Kirchensteuer
 
-### 1 Gehört die steuerpflichtige Person keiner staatlich anerkannten Kirchgemeinde an und erfolgte der Steuerabzug versehentlich mit der Kirchensteuer, erstattet die kantonale Steuerverwaltung auf Gesuch hin die im Steuerabzug enthaltene Kirchensteuer zurück. § 118 Absatz 1 StG gilt sinngemäss.
+### 1 Gehört die steuerpflichtige Person keiner staatlich anerkannten Kirchgemeinde an und erfolgte der Steuerabzug versehentlich mit der Kirchensteuer, erstattet die Dienststelle Steuern des Kantons auf Gesuch hin die im Steuerabzug enthaltene Kirchensteuer zurück. § 118 Absatz 1 StG gilt sinngemäss.
 
 ### 2 Die Rückerstattung bei Familien, deren Mitglieder verschiedenen Konfessionen angehören, richtet sich nach § 240 Absatz 2 StG.
 
@@ -167,23 +171,23 @@ source_format: "pdf"
 
 ### 1 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 4 Prozent des abgelieferten Steuerbetrags.
 
-### 2 Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann die kantonale Steuerverwaltung die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung von der kantonalen Steuerverwaltung eine Schätzung vorgenommen werden, entfällt die Bezugsprovision.
+### 2 Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann die Dienststelle Steuern des Kantons die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung von der Dienststelle Steuern des Kantons eine Schätzung vorgenommen werden, entfällt die Bezugsprovision.
 
 ## Absatz 3 20
 
 § 20 21            Ausserkantonale Steuerpflicht
 
-## Die kantonale Steuerverwaltung kann dem Schuldner oder der Schuldnerin der steuerbaren Leistung im Einvernehmen mit dem gemäss § 116 StG berechtigten Kanton gestatten, für nicht im Kanton Luzern steuerpflichtige Personen die Steuer nach den Bestimmungen des berechtigten Kantons zu erheben und sie diesem direkt zu überweisen.
+## Die Dienststelle Steuern des Kantons kann dem Schuldner oder der Schuldnerin der steuerbaren Leistung im Einvernehmen mit dem gemäss § 116 StG berechtigten Kanton gestatten, für nicht im Kanton Luzern steuerpflichtige Personen die Steuer nach den Bestimmungen des berechtigten Kantons zu erheben und sie diesem direkt zu überweisen.
 
 ### § 21 Ausserkantonale Steuerschuldner <a id="art-21"></a>
 
-### 1 Erhebt ein ausserkantonaler Schuldner der steuerbaren Leistung die Steuer gemäss dieser Verordnung und überweist er die Steuer direkt der kantonalen Steuerverwaltung, kann er eine Bezugsprovision gemäss dem Ansatz des betreffenden Kantons geltend machen.
+### 1 Erhebt ein ausserkantonaler Schuldner der steuerbaren Leistung die Steuer gemäss dieser Verordnung und überweist er die Steuer direkt der Dienststelle Steuern des Kantons, kann er eine Bezugsprovision gemäss dem Ansatz des betreffenden Kantons geltend machen.
 
-### 2 Verletzt er seine Verfahrenspflichten, kann die kantonale Steuerverwaltung die Bezugsprovision herabsetzen.
+### 2 Verletzt er seine Verfahrenspflichten, kann die Dienststelle Steuern des Kantons die Bezugsprovision herabsetzen.
 
 § 22 22            Abrechnung
 
-### 1 Die kantonale Steuerverwaltung erstellt auf das Ende jedes Kalenderjahres eine Abrechnung über die Quellensteuererträge und setzt die Höhe des Anteils jedes anspruchsberechtigten Gemeinwesens gemäss den folgenden Richtlinien fest:
+### 1 Die Dienststelle Steuern des Kantons erstellt auf das Ende jedes Kalenderjahres eine Abrechnung über die Quellensteuererträge und setzt die Höhe des Anteils jedes anspruchsberechtigten Gemeinwesens gemäss den folgenden Richtlinien fest:
 
 ### 1. Für die Ausscheidung der Gemeindesteueranteile ist die jeweilige Wohnsitzdauer des Arbeitnehmers massgebend.
 
@@ -195,7 +199,7 @@ source_format: "pdf"
 
 ### 5. Im Übrigen werden die Anteile der einzelnen Gemeinwesen untereinander im Verhältnis der beschlossenen Steuereinheiten festgelegt.
 
-### 2 Die kantonale Steuerverwaltung leistet quartalsweise provisorische Akontozahlungen an die anspruchsberechtigten Gemeinwesen.
+### 2 Die Dienststelle Steuern des Kantons leistet quartalsweise provisorische Akontozahlungen an die anspruchsberechtigten Gemeinwesen.
 
 ## IV. Schlussbestimmungen
 
@@ -250,6 +254,8 @@ source_format: "pdf"
 14 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 
 15 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+15a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 14–22 die Bezeichnungen «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
 
 16 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 

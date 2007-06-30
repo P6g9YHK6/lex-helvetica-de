@@ -3,7 +3,7 @@ canton: "LU"
 nr: "602"
 title: "Verordnung über den Finanzhaushalt der Gemeinden"
 link: "https://www.lexfind.ch/fe/de/tol/9816"
-version_date: "2005-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -123,7 +123,9 @@ source_format: "pdf"
 
 ### 1 Das Verwaltungsvermögen ist innerhalb der Nutzungsdauer mit gleichmässigen linearen Abschreibungen planmässig auf Null abzuschreiben.
 
-### 2 Grund und Boden sind nicht abzuschreiben. Sind Grund und Boden klar überbewertet, sind sie höchstens bis auf den Verkehrswert abzuschreiben.
+### 2 Grund und Boden sind nicht abzuschreiben. Sind Grund und Boden klar überbewertet, sind sie höchstens bis
+
+## auf den Verkehrswert abzuschreiben.
 
 ### 3 Beim Verwaltungsvermögen können in der Finanzbuchhaltung zusätzliche Abschreibungen vorgenommen werden. Diese sind separat auszuweisen.
 
@@ -203,7 +205,9 @@ source_format: "pdf"
 
 ## Die Abgrenzungen sind in der Regel bereits in der Finanzbuchhaltung vorzunehmen:
 
-## a. Zeitliche Abgrenzungen: Diese sind mit transitorischen Buchungen in der Finanzbuchhaltung beim Jahresabschluss vorzunehmen. Die Abrechnungsperiode für den Jahresabschluss soll ein volles Jahr ausweisen.
+## a. Zeitliche Abgrenzungen: Diese sind mit transitorischen Buchungen in der Finanzbuchhaltung beim
+
+## Jahresabschluss vorzunehmen. Die Abrechnungsperiode für den Jahresabschluss soll ein volles Jahr ausweisen.
 
 ## b. Sachliche Abgrenzungen: Beim Jahresabschluss sollen Kosten und Erlöse so bereinigt werden, dass keine sachfremden Posten in die Kore einfliessen. Alle Posten, die kostenrechnerisch zu berücksichtigen sind und in der Finanzbuchhaltung nicht erfasst werden, sind abzugrenzen.
 
@@ -249,9 +253,7 @@ source_format: "pdf"
 
 ## b. festverzinsliche Wertpapiere, Aktien, Anteilscheine und Darlehen in der Regel zum Nominalwert,
 
-## c. unüberbaute Liegenschaften zum Erwerbspreis inklusive Erschliessungskosten, jedoch höchstens zum
-
-## Verkehrswert,
+## c. unüberbaute Liegenschaften zum Erwerbspreis inklusive Erschliessungskosten, jedoch höchstens zum Verkehrswert,
 
 ## d. überbaute Liegenschaften zum Erwerbspreis, jedoch höchstens zum Verkehrswert,
 
@@ -271,7 +273,7 @@ source_format: "pdf"
 
 #### § 27 Finanzstatistik <a id="art-27"></a>
 
-## Die Gemeinden stellen sicher, dass die notwendigen finanzstatistischen Angaben, wie Artengliederung, funktionale Gliederung und Finanzkennzahlen, nach den Vorgaben des Amtes für Statistik aus der Finanzbuchhaltung und der Kore erstellt werden können.
+## Die Gemeinden stellen sicher, dass die notwendigen finanzstatistischen Angaben, wie Artengliederung, funktionale Gliederung und Finanzkennzahlen, nach den Vorgaben der Dienststelle Statistik 2a aus der Finanzbuchhaltung und der Kore erstellt werden können.
 
 ### § 28 Finanzkennzahlen <a id="art-28"></a>
 
@@ -327,7 +329,9 @@ source_format: "pdf"
 
 ## a. Das aktivierte und abzuschreibende Verwaltungsvermögen wird in der Finanzbuchhaltung jährlich, linear und innerhalb der verbleibenden Nutzungsdauer planmässig auf Null abgeschrieben.
 
-## b. Alle Objekte inklusive Grund und Boden, deren Nutzungsdauer noch nicht abgelaufen ist, müssen in die Anlagebuchhaltung aufgenommen werden. Sie sind in der Kostenrechnung entsprechend der verbleibenden Nutzungsdauer kalkulatorisch abzuschreiben und kalkulatorisch zu verzinsen. Grund und Boden sind nicht abzuschreiben, jedoch zu verzinsen.
+## b. Alle Objekte inklusive Grund und Boden, deren Nutzungsdauer noch nicht abgelaufen ist, müssen in die Anlagebuchhaltung aufgenommen werden. Sie sind in der Kostenrechnung entsprechend der verbleibenden Nutzungsdauer kalkulatorisch abzuschreiben und kalkulatorisch zu verzinsen. Grund und Boden sind nicht
+
+## abzuschreiben, jedoch zu verzinsen.
 
 ### 2 Die bisherigen Ausnahmebewilligungen nach § 68 Absatz 5 des Gemeindegesetzes in der Fassung vom 9. Oktober 1962 4 werden hinfällig. Für die Neubeurteilung gilt § 3 sinngemäss.
 
@@ -348,6 +352,8 @@ source_format: "pdf"
 1 SRL Nr. 150
 
 2 SRL Nr. 150. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
 
 3 G 1989 241 (SRL Nr. 602)
 

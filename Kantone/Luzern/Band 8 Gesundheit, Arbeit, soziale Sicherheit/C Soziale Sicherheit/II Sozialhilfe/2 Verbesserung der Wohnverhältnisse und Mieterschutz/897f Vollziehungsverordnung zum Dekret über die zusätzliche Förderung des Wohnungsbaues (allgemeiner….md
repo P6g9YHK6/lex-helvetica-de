@@ -4,7 +4,7 @@ nr: "897f"
 title: "Vollziehungsverordnung zum Dekret über die zusätzliche Förderung des Wohnungsbaues (allgemeiner Wohnungsbau und Bau von Alterswohnungen)"
 short: "allgemeiner Wohnungsbau und Bau von Alterswohnungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/897f"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "1959-12-21"
 in_force_since: "2003-10-01"
@@ -71,7 +71,7 @@ source_format: "pdf"
 
 § 7<sup>bis</sup>6                              Anpassung der Höchstansätze
 
-## Die Höchstansätze für Einkommen und Vermögen gemäss den §§ 6 und 7 gelten für den Stand des Landesindexes für Konsumentenpreise von 127,1 Punkten. Bei einer Veränderung dieses Indexes um 10 Prozent sind die Einkommens- und Vermögensgrenzen von dem kantonalen Amt für Hochbauten und Immobilien 7 entsprechend anzupassen.
+## Die Höchstansätze für Einkommen und Vermögen gemäss den §§ 6 und 7 gelten für den Stand des Landesindexes für Konsumentenpreise von 127,1 Punkten. Bei einer Veränderung dieses Indexes um 10 Prozent sind die Einkommens- und Vermögensgrenzen von der kantonalen Dienststelle Immobilien 7 entsprechend anzupassen.
 
 ### § 8 Kosten der Wohnungen <a id="art-8"></a>
 
@@ -149,7 +149,7 @@ source_format: "pdf"
 
 ### 1 Die Kapitalzinszuschüsse werden dem jeweiligen Eigentümer der betreffenden Liegenschaft ausbezahlt.
 
-### 2 Die Abtretung des Anspruches auf die zugesicherte Hilfe bedarf der schriftlichen Zustimmung des kantonalen Amtes für Hochbauten und Immobilien. Diese Zustimmung darf nur erteilt werden, sofern der Zessionar sich verpflichtet, die Leistungen nur für Zins- und Amortisationszahlungen zu verwenden.
+### 2 Die Abtretung des Anspruches auf die zugesicherte Hilfe bedarf der schriftlichen Zustimmung der kantonalen Dienststelle Immobilien. Diese Zustimmung darf nur erteilt werden, sofern der Zessionar sich verpflichtet, die Leistungen nur für Zins- und Amortisationszahlungen zu verwenden.
 
 ### 3 Die Verrechnung zugesicherter Leistungen des Kantons, der Gemeinden und Dritter ist unzulässig.
 
@@ -157,15 +157,15 @@ source_format: "pdf"
 
 ### § 16 Mietzinsfestsetzung <a id="art-16"></a>
 
-### 1 Die Gesuche um Genehmigung der Mietzinsfestsetzung oder -erhöhung sind dem kantonalen Amt für Hochbauten und Immobilien einzureichen.
+### 1 Die Gesuche um Genehmigung der Mietzinsfestsetzung oder -erhöhung sind der kantonalen Dienststelle Immobilien einzureichen.
 
-### 2 Die Mietzinse sind so festzusetzen, dass sie, nach Abzug der von den Gemeinwesen zugesicherten Leistungen, die tatsächliche Verzinsung des Fremdkapitals und die Verzinsung der investierten eigenen Mittel in normalem Umfang zum Ansatz der Luzerner Kantonalbank für die 1. Hypothek sowie in der Regel einen Zuschlag von höchstens 2 Prozent der auf Grund der Abrechnung genehmigten Bruttoanlagekosten, abzüglich Landwert, decken. Nachträgliche, wertvermehrende Aufwendungen, die ohne schriftliche Bewilligung des kantonalen Amtes für Hochbauten und Immobilien vorgenommen wurden, werden bei der Genehmigung der Festsetzung oder Erhöhung der Mietzinse nicht berücksichtigt.
+### 2 Die Mietzinse sind so festzusetzen, dass sie, nach Abzug der von den Gemeinwesen zugesicherten Leistungen, die tatsächliche Verzinsung des Fremdkapitals und die Verzinsung der investierten eigenen Mittel in normalem Umfang zum Ansatz der Luzerner Kantonalbank für die 1. Hypothek sowie in der Regel einen Zuschlag von höchstens 2 Prozent der auf Grund der Abrechnung genehmigten Bruttoanlagekosten, abzüglich Landwert, decken. Nachträgliche, wertvermehrende Aufwendungen, die ohne schriftliche Bewilligung der kantonalen Dienststelle Immobilien vorgenommen wurden, werden bei der Genehmigung der Festsetzung oder Erhöhung der Mietzinse nicht berücksichtigt.
 
-### 3 Das kantonale Amt für Hochbauten und Immobilien ist befugt, bei der Mietzinsfestsetzung den Zuschlag für Gebäudeunterhalt, öffentliche Abgaben und Altersentwertung nach den jeweils gültigen Ansätzen der eidgenössischen Bestimmungen je nach dem Alter der Gebäude zu berücksichtigen, sofern die Wohnungen fachgemäss unterhalten werden. 9 
+### 3 Die kantonale Dienststelle Immobilien ist befugt, bei der Mietzinsfestsetzung den Zuschlag für Gebäudeunterhalt, öffentliche Abgaben und Altersentwertung nach den jeweils gültigen Ansätzen der eidgenössischen Bestimmungen je nach dem Alter der Gebäude zu berücksichtigen, sofern die Wohnungen fachgemäss unterhalten werden. 9 
 
 #### § 17 Beginn der Arbeiten <a id="art-17"></a>
 
-### 1 Mit der Bauausführung darf erst begonnen werden, wenn über das Beitragsgesuch entschieden ist. In Ausnahmefällen kann das kantonale Amt für Hochbauten und Immobilien die Bewilligung zur vorzeitigen Inangriffnahme der Arbeiten erteilen.
+### 1 Mit der Bauausführung darf erst begonnen werden, wenn über das Beitragsgesuch entschieden ist. In Ausnahmefällen kann die kantonale Dienststelle Immobilien die Bewilligung zur vorzeitigen Inangriffnahme der Arbeiten erteilen.
 
 ### 2 Die Zusicherung verfällt, wenn die Bauausführung nicht innerhalb von sechs Monaten seit der Zusicherung der Wohnbauhilfe in Angriff genommen und ohne Unterbruch weitergeführt wird.
 
@@ -177,13 +177,13 @@ source_format: "pdf"
 
 #### § 19 Vergebung der Arbeiten <a id="art-19"></a>
 
-### 1 Die Arbeiten und Lieferungen sind nach wirtschaftlichen Grundsätzen und zu angemessenen Konkurrenzpreisen an ausgewiesene Handwerker, Unternehmer und Lieferanten der betreffenden Fachgebiete zu vergeben, die die Arbeitsbedingungen der geltenden Gesamtarbeitsverträge einhalten. Abmachungen über die Ausführung in Regie oder zu Pauschalpreisen bedürfen der Genehmigung des kantonalen Amtes für Hochbauten und Immobilien, das sie nur erteilt, wenn nach Prüfung der Unterlagen Gewähr dafür besteht, dass dadurch die Bauausführung nicht verteuert wird.
+### 1 Die Arbeiten und Lieferungen sind nach wirtschaftlichen Grundsätzen und zu angemessenen Konkurrenzpreisen an ausgewiesene Handwerker, Unternehmer und Lieferanten der betreffenden Fachgebiete zu vergeben, die die Arbeitsbedingungen der geltenden Gesamtarbeitsverträge einhalten. Abmachungen über die Ausführung in Regie oder zu Pauschalpreisen bedürfen der Genehmigung der kantonalen Dienststelle Immobilien, die sie nur erteilt, wenn nach Prüfung der Unterlagen Gewähr dafür besteht, dass dadurch die Bauausführung nicht verteuert wird.
 
 ### 2 Vorschriften irgendwelcher Art, die den Bauherrn verpflichten, die Vergebung der Arbeiten auf ortsansässige oder bestimmte Handwerker, Unternehmer und Lieferanten zu beschränken, sind unzulässig.
 
 #### § 20 Änderung der Projekte und ausgeführten Bauten <a id="art-20"></a>
 
-## Bauherrschaft und Bauleitung sind verpflichtet, die Bauten nach den genehmigten Projektunterlagen auszuführen. Die nachträgliche Änderung der Projekte und der ausgeführten Bauten bedarf der schriftlichen Zustimmung des kantonalen Amtes für Hochbauten und Immobilien. Diese Zustimmung darf nur erteilt werden, wenn die Voraussetzungen und Bedingungen für die Gewährung der Wohnbauhilfe nach wie vor erfüllt bleiben.
+## Bauherrschaft und Bauleitung sind verpflichtet, die Bauten nach den genehmigten Projektunterlagen auszuführen. Die nachträgliche Änderung der Projekte und der ausgeführten Bauten bedarf der schriftlichen Zustimmung der kantonalen Dienststelle Immobilien. Diese Zustimmung darf nur erteilt werden, wenn die Voraussetzungen und Bedingungen für die Gewährung der Wohnbauhilfe nach wie vor erfüllt bleiben.
 
 ### § 21 Bewohnung und Untermiete <a id="art-21"></a>
 
@@ -229,9 +229,9 @@ source_format: "pdf"
 
 ### § 27 Meldepflicht <a id="art-27"></a>
 
-### 1 Die Eigentümer sind verpflichtet, Zweckentfremdungen der kantonalen Liegenschaftsverwaltung unverzüglich zu melden.
+### 1 Die Eigentümer sind verpflichtet, Zweckentfremdungen der kantonalen Dienststelle Immobilien unverzüglich zu melden.
 
-### 2 Der Erwerber eines Wohnungsbaues ist verpflichtet, den Eigentumsübergang dem kantonalen Amt für Hochbauten und Immobilien zu melden.
+### 2 Der Erwerber eines Wohnungsbaues ist verpflichtet, den Eigentumsübergang der kantonalen Dienststelle Immobilien zu melden.
 
 ### 3 Weniger als 30 Tage vor Ende des Kalenderhalbjahres erstattete Meldungen werden erst auf Ende des nächsten Kalenderhalbjahres berücksichtigt.
 
@@ -257,7 +257,7 @@ source_format: "pdf"
 
 ## – bei juristischen Personen: Statuten.
 
-### 2 Das kantonale Amt für Hochbauten und Immobilien ist berechtigt, allfällig weitere zur Beurteilung der Beitragsberechtigung des Gesuchstellers und des Bauvorhabens notwendige Unterlagen einzuverlangen.
+### 2 Die kantonale Dienststelle Immobilien ist berechtigt, allfällig weitere zur Beurteilung der Beitragsberechtigung des Gesuchstellers und des Bauvorhabens notwendige Unterlagen einzuverlangen.
 
 ### 3 Zur grundsätzlichen Vorabklärung soll vorgängig der Gesuchseingabe eine Vorprüfung des Projekts erfolgen. Hiezu sind die Projektpläne 1:100 (mit eingezeichneter Möblierung), der Situationsplan, die kubische Berechnung und ein approximativer Kostenvoranschlag einzureichen.
 
@@ -269,21 +269,23 @@ source_format: "pdf"
 
 ### 1 Der Gemeinderat hat die eingegangenen Gesuche auf ihr Bedürfnis und die Unterlagen auf deren formelle Richtigkeit zu prüfen. Gesuche, die die formellen Voraussetzungen dieser Verordnung nicht erfüllen, sind an den Gesuchsteller zur Vervollständigung zurückzuweisen.
 
-### 2 Der Gemeinderat leitet die Gesuche nach Prüfung und Beschlussfassung unter Beilage der schriftlichen Erklärung bezüglich Übernahme der Gemeindeleistungen an das kantonale Amt für Hochbauten und Immobilien weiter. Der Gemeinderat hat nicht nur die empfohlenen, sondern alle eingereichten Gesuche weiterzuleiten.
+### 2 Der Gemeinderat leitet die Gesuche nach Prüfung und Beschlussfassung unter Beilage der schriftlichen Erklärung bezüglich Übernahme der Gemeindeleistungen an die kantonale Dienststelle Immobilien weiter. Der Gemeinderat hat nicht nur die empfohlenen, sondern alle eingereichten Gesuche weiterzuleiten.
 
 #### § 30 Beitragszusicherung und Annahmeerklärung <a id="art-30"></a>
 
 ## Absatz 1 12
 
-### 2 Die Verfügung über die gesamten zugesicherten Leistungen der Gemeinwesen wird dem Gesuchsteller durch das kantonale Amt für Hochbauten und Immobilien schriftlich eröffnet. Der Gesuchsteller hat diesem innert Monatsfrist seit Eingang der Verfügung Mitteilung zu machen, ob er die an die Zusicherung der Wohnbauhilfe geknüpften Bedingungen annehmen will oder nicht.
+### 2 Die Verfügung über die gesamten zugesicherten Leistungen der Gemeinwesen wird dem Gesuchsteller
 
-#### § 31 Bauabrechnung <a id="art-31"></a>
+## durch die kantonale Dienststelle Immobilien schriftlich eröffnet. Der Gesuchsteller hat dieser innert Monatsfrist seit Eingang der Verfügung Mitteilung zu machen, ob er die an die Zusicherung der Wohnbauhilfe geknüpften Bedingungen annehmen will oder nicht.
 
-### 1 Nach Bauvollendung hat die Bauherrschaft dem kantonalen Amt für Hochbauten und Immobilien eine von ihr und vom Bauleiter unterzeichnete detaillierte Bauabrechnung mit den visierten Originalrechnungsbelegen, Quittungen, Verträgen, Kaufsurkunden sowie der Mieterliste einzureichen. Die Aufwendungen sind in der Bauabrechnung nach Arbeitsgattungen zusammenzustellen; allfällige Rückvergütungen und Abzüge sind von den Gesamtbeträgen abzuziehen.
+### § 31 Bauabrechnung <a id="art-31"></a>
+
+### 1 Nach Bauvollendung hat die Bauherrschaft der kantonalen Dienststelle Immobilien eine von ihr und vom Bauleiter unterzeichnete detaillierte Bauabrechnung mit den visierten Originalrechnungsbelegen, Quittungen, Verträgen, Kaufsurkunden sowie der Mieterliste einzureichen. Die Aufwendungen sind in der Bauabrechnung nach Arbeitsgattungen zusammenzustellen; allfällige Rückvergütungen und Abzüge sind von den Gesamtbeträgen abzuziehen.
 
 ### 2 Bezieht sich die Wohnbauhilfe auf mehrere selbständige Bauten, so ist über jeden Wohnbau getrennt abzurechnen, auch wenn er im Grundbuch nicht als selbständige Liegenschaft erscheint.
 
-### 3 Das kantonale Amt für Hochbauten und Immobilien prüft die Bauabrechnungen auf ihre Richtigkeit und ermittelt die endgültigen Anlagekosten.
+### 3 Die kantonale Dienststelle Immobilien prüft die Bauabrechnungen auf ihre Richtigkeit und ermittelt die endgültigen Anlagekosten.
 
 #### § 32 Auszahlung <a id="art-32"></a>
 
@@ -299,7 +301,7 @@ source_format: "pdf"
 
 #### § 33 Kontrolle durch die Gemeinden <a id="art-33"></a>
 
-## Die Einkommens- und Vermögensverhältnisse der Bewohner der durch Wohnbauhilfe begünstigten Wohnbauten sind alle zwei Jahre durch den Gemeinderat zu prüfen. Das Prüfungsergebnis ist jeweils an das kantonale Amt für Hochbauten und Immobilien weiterzuleiten.
+## Die Einkommens- und Vermögensverhältnisse der Bewohner der durch Wohnbauhilfe begünstigten Wohnbauten sind alle zwei Jahre durch den Gemeinderat zu prüfen. Das Prüfungsergebnis ist jeweils an die kantonale Dienststelle Immobilien weiterzuleiten.
 
 ## IV. Sanktionen und Strafbestimmungen
 
@@ -323,7 +325,7 @@ source_format: "pdf"
 
 ### § 36 Vollzug <a id="art-36"></a>
 
-## Mit dem Vollzug des Dekretes und dieser Verordnung werden das kantonale Finanzdepartement und das ihm unterstellte kantonale Amt für Hochbauten und Immobilien beauftragt.
+## Mit dem Vollzug des Dekretes und dieser Verordnung werden das kantonale Finanzdepartement und die ihm unterstellte kantonale Dienststelle Immobilien beauftragt.
 
 ### Art der Änderung
 
@@ -355,7 +357,7 @@ source_format: "pdf"
 
 6 Eingefügt gemäss Änderung vom 16. April 1973, in Kraft seit dem 1. Mai 1973 (V XVIII 651).
 
-7 Gemäss Änderung vom 23. September 2003 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde in den §§ 7<sup>bis</sup>, 15–17, 19, 20, 27–31, 33 und 36 die Bezeichnung «Liegenschaftsverwaltung» durch «Amt für Hochbauten und Immobilien» ersetzt.
+7 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 7<sup>bis</sup>, 15–17, 19, 20, 27–31, 33 und 36 die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 
 9 Eingefügt durch Änderung vom 16. April 1973, in Kraft seit dem 1. Mai 1973 (V XVIII 651).
 

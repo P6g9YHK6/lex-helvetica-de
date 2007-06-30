@@ -4,7 +4,7 @@ nr: "892a"
 title: "Sozialhilfeverordnung"
 short: "SHV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892a"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2005-07-01"
@@ -457,15 +457,15 @@ Beschäftigungsumfang <sup>Einkommens-Freibetrag</sup> (100 Prozent = 180 oder m
 
 ### 2. Zuständigkeiten
 
-§ 44 38         Kantonales Amt für Hochbauten und Immobilien 39
+§ 44 38         Kantonale Dienststelle Immobilien 39
 
-### 1 Das kantonale Amt für Hochbauten und Immobilien begutachtet das angemeldete Projekt, das Vorprojekt und das definitive Projekt, ermittelt die anrechenbaren Baukosten und prüft die Bauabrechnung. Es kann verwaltungsexterne Baufachleute beiziehen.
+### 1 Die kantonale Dienststelle Immobilien 39 begutachtet das angemeldete Projekt, das Vorprojekt und das definitive Projekt, ermittelt die anrechenbaren Baukosten und prüft die Bauabrechnung. Sie kann verwaltungsexterne Baufachleute beiziehen.
 
 ### 2 Begutachtet werden insbesondere der Standort, das Konzept, das Raumprogramm und die Einrichtungen.
 
 ### 3 Die Kosten der Begutachtung gehen zu Lasten der Trägerschaft des Heims.
 
-### 4 Das kantonale Amt für Hochbauten und Immobilien erstattet dem Kantonalen Sozialamt Bericht.
+### 4 Die kantonale Dienststelle Immobilien 39 erstattet dem Kantonalen Sozialamt Bericht.
 
 #### § 45 Gesundheits- und Sozialdepartement <a id="art-45"></a>
 
@@ -639,7 +639,7 @@ Beschäftigungsumfang <sup>Einkommens-Freibetrag</sup> (100 Prozent = 180 oder m
 
 § 58c 54       Rechnungsstellung
 
-### 1 Das Kantonale Sozialamt erstellt in Zusammenarbeit mit dem Amt für Statistik eine Übersicht über die Beiträge des Lastenausgleichspools. Diese ist den Gemeinden bis 30. September des Abrechnungsjahres zuzustellen.
+### 1 Das Kantonale Sozialamt erstellt in Zusammenarbeit mit der Dienststelle Statistik 54a eine Übersicht über die Beiträge des Lastenausgleichspools. Diese ist den Gemeinden bis 30. September des Abrechnungsjahres zuzustellen.
 
 ### 2 Das Finanzdepartement stellt den Gemeinden bis 30. November des Abrechnungsjahres Rechnung für die zu leistenden Beiträge an den Lastenausgleichspool. Die Rechnung ist bis 20. Dezember zu begleichen.
 
@@ -647,7 +647,7 @@ Beschäftigungsumfang <sup>Einkommens-Freibetrag</sup> (100 Prozent = 180 oder m
 
 ## X. Übergangs- und Schlussbestimmungen
 
-## § 59 54a <a id="art-59"></a>
+## § 59 54b <a id="art-59"></a>
 
 ### § 60 Weisungen und Formulare <a id="art-60"></a>
 
@@ -769,7 +769,7 @@ Beschäftigungsumfang <sup>Einkommens-Freibetrag</sup> (100 Prozent = 180 oder m
 
 38 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 366).
 
-39 Gemäss Änderung vom 23. September 2003 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde die Bezeichnung «Hochbauamt» durch «Amt für Hochbauten und Immobilien» ersetzt.
+39 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 
 40 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 
@@ -799,7 +799,9 @@ Beschäftigungsumfang <sup>Einkommens-Freibetrag</sup> (100 Prozent = 180 oder m
 
 54 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
 
-54a Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+54a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+
+54b Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 
 55 Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 

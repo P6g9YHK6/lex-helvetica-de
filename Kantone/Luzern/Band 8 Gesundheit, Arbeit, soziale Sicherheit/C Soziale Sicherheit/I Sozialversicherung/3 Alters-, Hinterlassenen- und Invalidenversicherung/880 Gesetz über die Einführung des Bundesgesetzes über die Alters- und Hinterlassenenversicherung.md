@@ -4,7 +4,7 @@ nr: "880"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung"
 short: "Gesetz über das Sozialversicherungszentrum; SoVZG"
 link: "https://srl.lu.ch/app/de/texts_of_law/880"
-version_date: "2003-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "2018-09-10"
 in_force_since: "2003-01-01"
@@ -53,7 +53,9 @@ source_format: "pdf"
 
 ### § 6 Aufsicht des Kantons <a id="art-6"></a>
 
-### 1 Kantonale Oberaufsichtsbehörde ist der Regierungsrat. Er wählt die Mitglieder der Aufsichtskommission und entscheidet über Beschwerden nach § 70 Absatz 2 des Personalgesetzes 4 . 4a 
+### 1 Kantonale Oberaufsichtsbehörde ist der Regierungsrat. Er wählt die Mitglieder der Aufsichtskommission
+
+## und entscheidet über Beschwerden nach § 70 Absatz 2 des Personalgesetzes 4 . 4a
 
 ### 2 Die dem Kanton zustehende Aufsicht in Verwaltungsangelegenheiten der Ausgleichskasse obliegt der Aufsichtskommission.
 
@@ -89,7 +91,9 @@ source_format: "pdf"
 
 ### 3 Die einzelnen Einwohnergemeinden haften dem Kanton und der Ausgleichskasse für Schäden, welche das Personal ihrer AHV-Zweigstelle durch strafbare Handlungen oder durch absichtliche oder grobfahrlässige Missachtung der Vorschriften verursacht hat.
 
-### 4 Die Organe und das Personal der Ausgleichskasse und der AHV-Zweigstellen haften persönlich für Schäden, die sie dem Kanton, der Einwohnergemeinde oder der Ausgleichskasse widerrechtlich und vorsätzlich oder grobfahrlässig verursacht haben.
+### 4 Die Organe und das Personal der Ausgleichskasse und der AHV-Zweigstellen haften persönlich für Schäden, die sie dem Kanton, der Einwohnergemeinde oder der Ausgleichskasse widerrechtlich und
+
+## vorsätzlich oder grobfahrlässig verursacht haben.
 
 ### 5 Soweit das Bundesrecht keine Regelung enthält, richten sich Zuständigkeit und Verfahren nach dem Haftungsgesetz vom 13. September 1988 5 .
 
@@ -229,7 +233,7 @@ source_format: "pdf"
 
 ### 1 Die Leistungen des Kantons an den Bund im Sinn des Bundesgesetzes werden zu 72,5 Prozent von den Einwohnergemeinden mitgetragen. 8a 
 
-### 2 Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen des Amtes für Statistik des Kantons Luzern. 8b 
+### 2 Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Dienststelle Statistik 8b des Kantons Luzern. 8c 
 
 ### 3 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
@@ -285,7 +289,9 @@ source_format: "pdf"
 
 8a Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
-8b Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 269).
+8b Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+
+8c Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 269).
 
 9 G XIV 147 (SRL Nr. 880)
 

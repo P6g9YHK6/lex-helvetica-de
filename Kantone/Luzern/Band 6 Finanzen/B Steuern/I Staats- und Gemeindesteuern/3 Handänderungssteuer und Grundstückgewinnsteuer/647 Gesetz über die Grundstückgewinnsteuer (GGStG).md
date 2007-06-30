@@ -4,7 +4,7 @@ nr: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 short: "GGStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/647"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "1961-10-31"
 in_force_since: "2005-01-01"
@@ -295,9 +295,9 @@ b. Zuschläge für Aufwendungen
 
 ### 1 Gegen die Veranlagung kann bei der Veranlagungsbehörde innert 30 Tagen nach Zustellung schriftlich Einsprache erhoben werden. Die Bestimmungen von § 154 des Steuergesetzes gelten sinngemäss.
 
-### 2 Einspracheberechtigt sind der Veräusserer, die kantonale Steuerverwaltung, der Regierungsstatthalter sowie
+### 2 Einspracheberechtigt sind der Veräusserer, die Dienststelle Steuern des Kantons 40a , der
 
-## der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer übernommen hat.
+## Regierungsstatthalter sowie der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer übernommen hat.
 
 ### 3 Wird das gesetzliche Pfandrecht beansprucht, ist auch der Grundeigentümer einspracheberechtigt.
 
@@ -305,7 +305,7 @@ b. Zuschläge für Aufwendungen
 
 ### 1 Liegen Grundstücke, welche eine wirtschaftliche Einheit bilden, in mehreren Gemeinden, ist die Veranlagung und der Bezug von jener Gemeinde vorzunehmen, in welcher der wertmässig grösste Teil liegt.
 
-### 2 Sind die Gemeinden uneinig über die Zuständigkeit zur Veranlagung, entscheidet darüber die kantonale Steuerverwaltung endgültig.
+### 2 Sind die Gemeinden uneinig über die Zuständigkeit zur Veranlagung, entscheidet darüber die Dienststelle Steuern des Kantons endgültig.
 
 ### 3 Der Steuerertrag wird im Verhältnis der auf die einzelnen Grundstücke entfallenden Steuern unter die Gemeinden verteilt.
 
@@ -313,7 +313,7 @@ b. Zuschläge für Aufwendungen
 
 § 30 42            Aufsicht über den Vollzug
 
-### 1 Die kantonale Steuerverwaltung leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Grundstückgewinnsteuerwesen aus.
+### 1 Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Grundstückgewinnsteuerwesen aus.
 
 ### 2 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
 
@@ -327,9 +327,7 @@ b. Zuschläge für Aufwendungen
 
 ### 2 Nach Ablauf der Einsprachefrist ist der Steuerbetrag nach einem vom Regierungsrat festzusetzenden Zinssatz zu verzinsen. Einsprache und Verwaltungsgerichtsbeschwerde hemmen den Zinsenlauf nicht.
 
-### 3 Ist sechs Monate nach der steuerbegründenden Veräusserung keine Veranlagung ergangen, wird eine
-
-## Akontozahlung nach dem mutmasslich geschuldeten Steuerbetrag in Rechnung gestellt. Die Bestimmungen des Steuergesetzes über die Akontozahlung und die Verzinsung gelten sinngemäss.
+### 3 Ist sechs Monate nach der steuerbegründenden Veräusserung keine Veranlagung ergangen, wird eine Akontozahlung nach dem mutmasslich geschuldeten Steuerbetrag in Rechnung gestellt. Die Bestimmungen des Steuergesetzes über die Akontozahlung und die Verzinsung gelten sinngemäss.
 
 § 31a 44         Zahlungserleichterungen und Erlass
 
@@ -471,7 +469,7 @@ d. Befristung
 
 § 48 67         Beschwerde an das Bundesgericht
 
-## Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 67a können die betroffene Person, die kantonale Steuerverwaltung und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
+## Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 67a können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
 
 ### 9. Aufteilung des Steuerertrags 68
 
@@ -613,6 +611,8 @@ d. Befristung
 
 40 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
+40a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 28–30 und 48 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
+
 41 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 42 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
@@ -633,7 +633,9 @@ d. Befristung
 
 50 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz neu gefasst sowie Ziffer 4 eingefügt.
 
-51 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95). 52 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz sowie Ziffer 3 neu gefasst.
+51 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95).
+
+52 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz sowie Ziffer 3 neu gefasst.
 
 53 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95).
 
@@ -681,9 +683,7 @@ d. Befristung
 
 73 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
 
-74 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 49 durch Änderung der Paragraphierung zu § 52.
-
-75 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+74 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 49 durch Änderung der Paragraphierung zu § 52. 75 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 76 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 50 durch Änderung der Paragraphierung zu § 53.
 

@@ -4,7 +4,7 @@ nr: "734"
 title: "Verordnung zum Gesetz über die öffentlichen Beschaffungen"
 short: "VIVöB"
 link: "https://srl.lu.ch/app/de/texts_of_law/734"
-version_date: "2004-11-30"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2022-11-22"
 in_force_since: "2004-11-30"
@@ -25,7 +25,7 @@ source_format: "pdf"
 
 ## I. Allgemeine Bestimmungen
 
-§ 1 2         Unterstellte Auftraggeberinnen
+§ 1 2             Unterstellte Auftraggeberinnen
 
 ## Zusätzlich zu den in § 1 Absatz 2 des Gesetzes über die öffentlichen Beschaffungen vom 19. Oktober 199 8 3 (öBG) genannten Auftraggeberinnen unterstehen dem Gesetz folgende Beschaffungsstellen:
 
@@ -33,7 +33,7 @@ source_format: "pdf"
 
 ## b. weitere Auftraggeberinnen, soweit sie Aufträge vergeben, die zu mehr als 50 Prozent der Gesamtkosten mit öffentlichen Geldern subventioniert werden.
 
-§ 1a 4       Lieferungen, Dienstleistungen, Bauten
+§ 1a 4           Lieferungen, Dienstleistungen, Bauten
 
 ### 1 Lieferungen sind Beschaffungen beweglicher Güter, insbesondere durch Kauf, Leasing, Miete, Pacht oder Mietkauf.
 
@@ -45,7 +45,9 @@ source_format: "pdf"
 
 ### 1 Der Wert einer Beschaffung entspricht dem geschätzten Wert eines einzelnen Auftrags für eine Lieferung, Dienstleistung oder Baute. Bei der Berechnung ist jede Art der Vergütung, ausgenommen die Mehrwertsteuer, zu berücksichtigen.
 
-### 2 Können Organisationseinheiten eines Gemeinwesens selbständig Lieferungen, Dienstleistungen oder Bauten beschaffen, ist der nach Absatz 1 berechnete Wert pro Organisationseinheit massgebend.
+### 2 Können Organisationseinheiten eines Gemeinwesens selbständig Lieferungen, Dienstleistungen oder Bauten
+
+## beschaffen, ist der nach Absatz 1 berechnete Wert pro Organisationseinheit massgebend.
 
 ### 3 Eine Beschaffung darf nicht aufgeteilt werden in der Absicht, die Vergabevorschriften zu umgehen. Bei Hochbauten ist in der Regel von einer dreistelligen Baukostenplan(BKP)-Position auszugehen.
 
@@ -73,7 +75,7 @@ source_format: "pdf"
 
 ### 1. Verfahrensarten und Wahl des Verfahrens
 
-§ 5 6         Einladungsverfahren
+§ 5 6             Einladungsverfahren
 
 ## Eine öffentliche Beschaffung kann gemäss § 8 Unterabsatz a öBG im Einladungsverfahren erfolgen, wenn der geschätzte Wert folgende Schwellenwerte nicht erreicht:
 
@@ -145,7 +147,7 @@ source_format: "pdf"
 
 8  .
 
-§ 8 9         Ausschreibungsunterlagen
+§ 8 9             Ausschreibungsunterlagen
 
 ### 1 In den Ausschreibungsunterlagen sind in deutscher Sprache mindestens aufzuführen:
 
@@ -197,15 +199,17 @@ source_format: "pdf"
 
 ### 2 Die Eignungskriterien und die erforderlichen Nachweise sind in der Ausschreibung oder in den Ausschreibungsunterlagen bekannt zu geben.
 
-§ 11 10     Angebote und Anträge auf Teilnahme
+§ 11 10         Angebote und Anträge auf Teilnahme
 
 ### 1 Die Anbieterinnen haben ihre Angebote und Anträge auf Teilnahme im selektiven Verfahren schriftlich, vollständig, unterzeichnet, in verschlossenem Umschlag und fristgerecht in deutscher oder in einer der verlangten Sprachen einzureichen. Die Angebote sind auf dem Zustellumschlag als solche zu bezeichnen.
 
 ### 2 Angebote und Anträge auf Teilnahme im selektiven Verfahren gelten als fristgerecht eingereicht, wenn sie bis zum festgelegten Zeitpunkt bei der bezeichneten Stelle eintreffen. 
 
-### 3 Angebote haben bei der Endsumme den Nettopreis (nach Abzug von Rabatten, Skonti usw.) in Schweizer Franken oder in einer der verlangten Währungen zu enthalten.
+### 3 Angebote haben bei der Endsumme den Nettopreis (nach Abzug von Rabatten, Skonti usw.) in Schweizer
 
-#### § 12 Teilangebote und Varianten <a id="art-12"></a>
+## Franken oder in einer der verlangten Währungen zu enthalten.
+
+### § 12 Teilangebote und Varianten <a id="art-12"></a>
 
 ## Teilangebote und Varianten sind zulässig, sofern diese Möglichkeit in den Ausschreibungsunterlagen nicht eingeschränkt oder ausgeschlossen wird. Sie sind auf gut 
 
@@ -237,9 +241,11 @@ source_format: "pdf"
 
 ### 3 Wenn eine Anbieterin in einem offenen oder in einem selektiven Verfahren an der Offertöffnung teilnimmt, wird ihr das Offertöffnungsprotokoll auf Wunsch kostenlos ausgehändigt. Im Einladungsverfahren wird es den beteiligten Anbieterinnen kostenlos zugestellt.
 
-### 4 In den übrigen Fällen können die Anbieterinnen, die ein Angebot eingereicht haben, auf eigene Kosten ein Offertöffnungsprotokoll verlangen. Die interessierten paritätischen Berufskommissionen können das Offertöffnungsprotokoll im Einzelfall verlangen.
+### 4 In den übrigen Fällen können die Anbieterinnen, die ein Angebot eingereicht haben, auf eigene Kosten ein
 
-#### § 17 Prüfung der Angebote <a id="art-17"></a>
+## Offertöffnungsprotokoll verlangen. Die interessierten paritätischen Berufskommissionen können das Offertöffnungsprotokoll im Einzelfall verlangen.
+
+### § 17 Prüfung der Angebote <a id="art-17"></a>
 
 ### 1 Die eingereichten Angebote sind nach den festgelegten Kriterien zu prüfen und miteinander zu vergleichen.
 
@@ -271,9 +277,9 @@ source_format: "pdf"
 
 ### 4. Spezielle Wettbewerbe
 
-a. Allgemeine Bestimmungen
+## a. Allgemeine Bestimmungen
 
-#### § 22 Zweck <a id="art-22"></a>
+### § 22 Zweck <a id="art-22"></a>
 
 ## Spezielle Wettbewerbe wie Planungs- und Gesamtleistungswettbewerbe dienen der Auftraggeberin zur Evaluation verschiedener Lösungen, insbesondere im konzeptionellen, gestalterischen, ökologischen, wirtschaftlichen oder technischen Bereich.
 
@@ -287,9 +293,9 @@ a. Allgemeine Bestimmungen
 
 ### 2 Die übrigen Bestimmungen des öBG und dieser Verordnung gelten für die speziellen Wettbewerbe insoweit, als sie den Bestimmungen dieses Abschnitts der Verordnung nicht widersprechen.
 
-b. Planungs- und Gesamtleistungswettbewerbe
+## b. Planungs- und Gesamtleistungswettbewerbe
 
-#### § 25 Wettbewerbsarten <a id="art-25"></a>
+### § 25 Wettbewerbsarten <a id="art-25"></a>
 
 ### 1 Planungswettbewerbe können durchgeführt werden zur Erarbeitung von Lösungsvorschlägen
 
@@ -339,9 +345,11 @@ b. Planungs- und Gesamtleistungswettbewerbe
 
 ## III. Vergabeverfahren nach internationalem und interkantonalem Recht
 
-§ 31 15     Anwendungsbereich
+§ 31 15         Anwendungsbereich
 
-### 1 Für den interkantonalen Bereich gelten nebst den Bestimmungen des öBG die §§ 1–30 und die §§ 38–41 dieser Verordnung.
+### 1 Für den interkantonalen Bereich gelten nebst den Bestimmungen des öBG die §§ 1–30 und die §§ 38–41
+
+## dieser Verordnung.
 
 ### 2 Im internationalen Bereich (Staatsvertragsbereich) unterstehen den Bestimmungen des dritten Teils des öBG als Auftraggeberinnen folgende Beschaffungsstellen:
 
@@ -405,7 +413,7 @@ b. Planungs- und Gesamtleistungswettbewerbe
 
 ## Die Auftraggeberin veröffentlicht den Zuschlag spätestens 72 Tage nach dessen Erteilung mindestens im Luzerner Kantonsblatt mit den Angaben gemäss § 17 Unterabsätze a–f öBG.
 
-§ 37a 19   Bericht über Vergaben
+§ 37a 19       Bericht über Vergaben
 
 ## Die Auftraggeberin erstellt über jeden freihändig oder im Einladungsverfahren vergebenen Auftrag einen Bericht. Dieser enthält
 
@@ -441,7 +449,7 @@ b. Planungs- und Gesamtleistungswettbewerbe
 
 ### 2 Diese Statistik ist öffentlich und kann bei der Auftraggeberin oder der von ihr bezeichneten Stelle jederzeit eingesehen werden. Nach Ablauf von drei Jahren muss die Statistik nicht mehr aufbewahrt werden.
 
-### 3 Auf Aufforderung des Interkantonalen Organs gemäss Artikel 4 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994/15. März 2001 22 erstellen die im Staatsvertragsbereich verpflichteten Auftraggeberinnen über die meldepflichtigen Aufträge gesondert eine jährliche Statistik und stellen sie dem Amt für Statistik zu. Dieses leitet sie dem Interkantonalen Organ zuhanden des Bundes weiter. 20 
+### 3 Auf Aufforderung des Interkantonalen Organs gemäss Artikel 4 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994/15. März 2001 22 erstellen die im Staatsvertragsbereich verpflichteten Auftraggeberinnen über die meldepflichtigen Aufträge gesondert eine jährliche Statistik und stellen sie der Dienststelle Statistik 22a zu. Diese leitet sie dem Interkantonalen Organ zuhanden des Bundes weiter. 20 
 
 ### 4 Die Vergabeakten sind nach Abschluss des Verfahrens während dreier Jahre aufzubewahren. 20
 
@@ -521,11 +529,11 @@ b. Planungs- und Gesamtleistungswettbewerbe
 
 22 G 2004 484 (SRL Nr. 733a)
 
+22a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+
 23 V XVIII 694 (SRL Nr. 734)
 
-24 G 1997 177 (SRL Nr. 733b)
-
-25 K 1998 2610. Das Gesetz über die öffentlichen Beschaffungen (SRL Nr. 733) trat nach unbenütztem Ablauf der Referendumsfrist am 23. Dezember 1998 am 1. Januar 1999 in Kraft. Anhang 1 <sup>1</sup>
+24 G 1997 177 (SRL Nr. 733b) 25 K 1998 2610. Das Gesetz über die öffentlichen Beschaffungen (SRL Nr. 733) trat nach unbenütztem Ablauf der Referendumsfrist am 23. Dezember 1998 am 1. Januar 1999 in Kraft. Anhang 1 <sup>1</sup>
 
 ## Dienstleistungen (§ 1a Absatz 2)
 
@@ -565,7 +573,9 @@ b. Planungs- und Gesamtleistungswettbewerbe
 
 ### 18. Abfall- und Abwasserbeseitigung; sanitäre und ähnliche Dienstleistungen
 
-### 1 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 498).
+### 1 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004
+
+## 498).
 
 Anhang 2 <sup>1</sup>
 

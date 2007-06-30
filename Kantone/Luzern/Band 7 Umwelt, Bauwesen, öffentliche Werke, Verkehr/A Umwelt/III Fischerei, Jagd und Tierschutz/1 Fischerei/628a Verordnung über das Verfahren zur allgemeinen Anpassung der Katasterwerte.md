@@ -3,7 +3,7 @@ canton: "LU"
 nr: "628a"
 title: "Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte"
 link: "https://www.lexfind.ch/fe/de/tol/9782"
-version_date: "1976-10-15"
+version_date: "2007-07-01"
 type: "Verordnung"
 in_force_since: "1976-10-15"
 source_format: "pdf"
@@ -11,155 +11,101 @@ source_format: "pdf"
 
 # Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte
 
-\*
+## vom 4. Oktober 1976*
 
-## vom 4. Oktober 1976
+## Der Regierungsrat des Kantons Luzern,
 
-Der Regierungsrat des Kantons Luzern,
+## gestützt auf § 28 Abs. 1 des Schatzungsgesetzes vom 27. Juni 1961 1 und § 3 Abs. 1 des Dekretes über eine allgemeine Anpassung der Katasterwerte vom 5. Juli 1976 2 ,
 
-gestützt auf § 28 Abs. 1 des Schatzungsgesetzes vom 27. Juni 1961  und § 3 Abs. 1 des Dekretes über eine allgemeine 1
+## auf den Antrag des Finanzdepartementes,
 
-## Anpassung der Katasterwerte vom 5. Juli 1976 ,
-
-2
-
-auf den Antrag des Finanzdepartementes,
-
-beschliesst:
+## beschliesst:
 
 ### § 1 Organisation <a id="art-1"></a>
 
-## Die Durchführung der allgemeinen Anpassung der Katasterwerte der nichtlandwirtschaftlichen Grundstücke
+### 1 Die Durchführung der allgemeinen Anpassung der Katasterwerte der nichtlandwirtschaftlichen Grundstücke wird dem Schatzungsamt übertragen.
 
-<sup>1</sup>
+### 2 Die Gemeindekanzleien haben nach den Vorschriften dieser Verordnung mitzuwirken.
 
-## wird dem Schatzungsamt übertragen.
+### 3 Der Dienststelle Steuern 2a obliegt die Aufsicht.
 
-## Die Gemeindekanzleien haben nach den Vorschriften dieser Verordnung mitzuwirken.
+#### § 2 Grundlage der Zuschlagsberechnung <a id="art-2"></a>
 
-<sup>2</sup>
+### 1 Für die allgemeine Anpassung sind die am 1. Oktober 1976 geltenden Katasterwerte massgebend.
 
-## Der Steuerverwaltung obliegt die Aufsicht.
+### 2 Vorbehalten bleiben die Vorschriften über das Inkrafttreten der revidierten und berichtigten Katasterwerte (§ 9 Abs. 2 und § 10 Abs. 2 des Schatzungsgesetzes 3 ).
 
-<sup>3</sup>
+#### § 3 Erstinstanzlicher Entscheid: a. Zuständigkeit <a id="art-3"></a>
 
-### § 2 Grundlage der Zuschlagsberechnung <a id="art-2"></a>
-
-## Für die allgemeine Anpassung sind die am 1. Oktober 1976 geltenden Katasterwerte massgebend.
-
-<sup>1</sup>
-
-## Vorbehalten bleiben die Vorschriften über das Inkrafttreten der revidierten und berichtigten Katasterwerte
-
-<sup>2</sup>
-
-## (§ 9 Abs. 2 und § 10 Abs. 2 des Schatzungsgesetzes ).
-
-3
-
-### § 3 Erstinstanzlicher Entscheid: a. Zuständigkeit <a id="art-3"></a>
-
-Über die Anpassung der Katasterwerte entscheidet erstinstanzlich das Schatzungsamt.
+## Über die Anpassung der Katasterwerte entscheidet erstinstanzlich das Schatzungsamt.
 
 ### § 4 <a id="art-4"></a>
 
 b. Eröffnung
 
-## Der Entscheid über die Erhöhung des Katasterwertes ist dem Gemeinderat und den einspracheberechtigten
+### 1 Der Entscheid über die Erhöhung des Katasterwertes ist dem Gemeinderat und den einspracheberechtigten Grundeigentümern durch eine Schatzungsanzeige zu eröffnen.
 
-<sup>1</sup>
+### 2 Das Schatzungsamt übermittelt die Schatzungsanzeigen an die zuständige Gemeindekanzlei zuhanden des Gemeinderates und der Grundeigentümer.
 
-## Grundeigentümern durch eine Schatzungsanzeige zu eröffnen.
+### 3 Die Gemeindekanzlei besorgt die Zustellung an die einspracheberechtigten Grund-
 
-## Das Schatzungsamt übermittelt die Schatzungsanzeigen an die zuständige Gemeindekanzlei zuhanden des
+## eigentümer unter Verwendung des vom Schatzungsamt gelieferten Formulars.
 
-<sup>2</sup>
+### § 5 Einsprache: a. Frist und Einreichungsstelle <a id="art-5"></a>
 
-## Gemeinderates und der Grundeigentümer.
-
-## Die Gemeindekanzlei besorgt die Zustellung an die einspracheberechtigten Grundeigentümer unter
-
-<sup>3</sup>
-
-## Verwendung des vom Schatzungsamt gelieferten Formulars.
-
-### § 5 <a id="art-5"></a>
-
-Einsprache: a. Frist und Einreichungsstelle Der Gemeinderat und der Grundeigentümer können gegen den Schatzungsentscheid innert 20 Tagen seit der Zustellung beim Schatzungsamt schriftlich Einsprache erheben.
+## Der Gemeinderat und der Grundeigentümer können gegen den Schatzungsentscheid innert 20 Tagen seit der Zustellung beim Schatzungsamt schriftlich Einsprache erheben.
 
 ### § 6 <a id="art-6"></a>
 
 b. Form und Inhalt
 
-## Die Einsprache muss einen Antrag und eine Begründung enthalten. Mit der Einsprache kann geltend
+### 1 Die Einsprache muss einen Antrag und eine Begründung enthalten. Mit der Einsprache kann geltend gemacht werden, dass die Voraussetzungen für den Zuschlag nach § 1 des Dekretes 4 fehlen bzw. gegeben sind.
 
-<sup>1</sup>
+### 2 Der Grundeigentümer kann an Stelle des Zuschlages die Neufestsetzung des Katasterwertes verlangen.
 
-## gemacht werden, dass die Voraussetzungen für den Zuschlag nach § 1 des Dekretes fehlen bzw. gegeben
-
-4
-
-## sind.
-
-## Der Grundeigentümer kann an Stelle des Zuschlages die Neufestsetzung des Katasterwertes verlangen.
-
-<sup>2</sup>
-
-### § 7 <a id="art-7"></a>
+#### § 7 <a id="art-7"></a>
 
 c. Vernehmlassung
 
-## Das Schatzungsamt unterbreitet die Einsprache des Grundeigentümers dem Gemeinderat zur
+### 1 Das Schatzungsamt unterbreitet die Einsprache des Grundeigentümers dem Gemeinderat zur Stellungnahme.
 
-<sup>1</sup>
+### 2 Das Schatzungsamt gibt dem Grundeigentümer Gelegenheit zur Stellungnahme, wenn der Gemeinderat Einsprache erhoben hat.
 
-## Stellungnahme.
-
-## Das Schatzungsamt gibt dem Grundeigentümer Gelegenheit zur Stellungnahme, wenn der Gemeinderat
-
-<sup>2</sup>
-
-## Einsprache erhoben hat.
-
-### § 8 <a id="art-8"></a>
+#### § 8 <a id="art-8"></a>
 
 d. Einspracheentscheid
 
-Das Schatzungsamt erlässt den Einspracheentscheid und stellt ihn den Einspracheberechtigten zu.
+## Das Schatzungsamt erlässt den Einspracheentscheid und stellt ihn den Einspracheberechtigten zu.
 
 ### § 9 Verwaltungsgerichtsbeschwerde <a id="art-9"></a>
 
-Die Einspracheberechtigten können innert 20 Tagen seit der Eröffnung beim Verwaltungsgericht Beschwerde erheben. Wurde der angefochtene Entscheid im Einspracheverfahren bestätigt, so steht das Beschwerderecht nur dem Einsprecher zu.
+## Die Einspracheberechtigten können innert 20 Tagen seit der Eröffnung beim Verwaltungsgericht Beschwerde erheben. Wurde der angefochtene Entscheid im Einspracheverfahren bestätigt, so steht das Beschwerderecht nur dem Einsprecher zu.
 
 ### § 10 Neufestsetzung <a id="art-10"></a>
 
-## Verlangt der Grundeigentümer in der Einsprache an Stelle des Pauschalzuschlages die Neufestsetzung, so
+### 1 Verlangt der Grundeigentümer in der Einsprache an Stelle des Pauschalzuschlages die Neufestsetzung, so sorgt das Schatzungsamt für deren beförderliche Durchführung im ordentlichen Schatzungsverfahren.
 
-<sup>1</sup>
+### 2 Ergibt sich aus den Akten, dass der Katasterwert auf der bisherigen Höhe zu belassen ist, so kann das Schatzungsamt auf Grund der Akten ohne Augenschein entscheiden.
 
-## sorgt das Schatzungsamt für deren beförderliche Durchführung im ordentlichen Schatzungsverfahren.
+#### § 11 Inkrafttreten <a id="art-11"></a>
 
-## Ergibt sich aus den Akten, dass der Katasterwert auf der bisherigen Höhe zu belassen ist, so kann das
+## Diese Verordnung tritt am 15. Oktober 1976 in Kraft und ersetzt die Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte vom 8. Februar 1965 5 . Sie ist zu veröffentlichen.
 
-<sup>2</sup>
+## Luzern, 4. Oktober 1976
 
-## Schatzungsamt auf Grund der Akten ohne Augenschein entscheiden.
+## Im Namen des Regierungsrates
 
-### § 11 Inkrafttreten <a id="art-11"></a>
+## Der Schultheiss: i. V. Muheim
 
-Diese Verordnung tritt am 15. Oktober 1976 in Kraft und ersetzt die Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte vom 8. Februar 1965 . Sie ist zu veröffentlichen. 5
+## Der Staatsschreiber-Stellvertreter: Buchs
 
-Luzern, 4. Oktober 1976
-
-Im Namen des Regierungsrates
-
-Der Schultheiss: i. V. Muheim
-
-Der Staatsschreiber-Stellvertreter: Buchs * G 1976 204
+\* G 1976 204
 
 1 SRL Nr. 626
 
 2 SRL Nr. 628
+
+2a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Steuerverwaltung» durch «Dienststelle Steuern» ersetzt.
 
 3 SRL Nr. 626
 

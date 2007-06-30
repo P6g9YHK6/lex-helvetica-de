@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -41,7 +41,7 @@ source_format: "pdf"
 
 ### 3 Die Dienststellen und die Gerichte treffen die notwendigen Massnahmen.
 
-### 4 Das Personalamt unterstützt die zuständigen Stellen bei der Umsetzung des Personalcontrollings. Es ist für die Weiterentwicklung des Personalcontrolling-Konzeptes nach den Vorgaben des Regierungsrates zuständig.
+### 4 Die Dienststelle Personal 3a unterstützt die zuständigen Stellen bei der Umsetzung des Personalcontrollings. Sie ist für die Weiterentwicklung des Personalcontrolling-Konzeptes nach den Vorgaben des Regierungsrates zuständig.
 
 ### 5 Die Personalorganisationen sind gemäss § 61 des Personalgesetzes in das Personalcontrolling einzubeziehen.
 
@@ -105,7 +105,7 @@ source_format: "pdf"
 
 ## Assistentinnen und Assistenten an den Hochschulen werden befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt. Dieses kann nach einer Funktionsänderung für maximal fünf Jahre verlängert werden.
 
-§ 9a 6          Befristete Anstellungen an Fachhochschulen
+§ 9a 6           Befristete Anstellungen an Fachhochschulen
 
 ## Auf befristete nebenamtliche Arbeitsverhältnisse von Lehrpersonen an Fachhochschulen ist § 9 Absatz 2 des Personalgesetzes nicht anwendbar.
 
@@ -117,7 +117,7 @@ source_format: "pdf"
 
 ### § 11 Grundsatz <a id="art-11"></a>
 
-### 1 Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Das Personalamt errechnet unter Berücksichtigung der allgemeinen wöchentlichen Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit.
+### 1 Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Die Dienststelle Personal errechnet unter Berücksichtigung der allgemeinen wöchentlichen Arbeitszeit und der arbeitsfreien Tage die jährliche Soll- Arbeitszeit.
 
 ### 2 Die Angestellten können im Rahmen der Bestimmungen dieser Verordnung ihre Arbeitszeit flexibel gestalten. Sie haben dabei die Erfüllung des Leistungsauftrags und die Kundenbedürfnisse zu berücksichtigen. Vorbehalten bleiben die Bestimmungen gemäss § 12 sowie Weisungen der vorgesetzten Person zur Gewährleistung des Dienstbetriebs.
 
@@ -179,11 +179,9 @@ source_format: "pdf"
 
 ### 1 Private Abwesenheiten sind nicht an die Arbeitszeit anzurechnen. Vorbehalten bleiben unaufschiebbare private Verpflichtungen nach § 42 Absatz 1.
 
-### 2 Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei
+### 2 Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,4 Stunden und pro Halbtag 4,2 Stunden angerechnet.
 
-## Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,4 Stunden und pro Halbtag 4,2 Stunden angerechnet.
-
-### § 17 Überstunden <a id="art-17"></a>
+#### § 17 Überstunden <a id="art-17"></a>
 
 ### 1 Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder bei Schichtarbeit auf Anordnung der vorgesetzten Person über die persönliche Arbeitsverpflichtung hinaus geleistet wird. Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
 
@@ -213,9 +211,7 @@ source_format: "pdf"
 
 ### 1 Die Angestellten haben über die geleisteten Arbeitsstunden eine Arbeitszeitkontrolle zu führen.
 
-### 2 Die Organisation und die Überwachung der Arbeitszeitkontrolle werden von der Vorsteherin oder dem
-
-## Vorsteher der Dienststelle oder vom Gericht festgelegt.
+### 2 Die Organisation und die Überwachung der Arbeitszeitkontrolle werden von der Vorsteherin oder dem Vorsteher der Dienststelle oder vom Gericht festgelegt.
 
 ## IV. Arbeitsverhinderung
 
@@ -233,7 +229,7 @@ source_format: "pdf"
 
 ### 3 Bestehen begründete Zweifel, dass die oder der Angestellte arbeitsunfähig ist, kann die zuständige Behörde jederzeit die Einreichung eines Arztzeugnisses verlangen.
 
-### 4 Wird nach der Beendigung oder Umgestaltung eine Entschädigung gemäss § 24 ausgerichtet, hat die oder der ehemalige Angestellte jeweils bis zum 5. des Kalendermonats dem Personalamt oder gegebenenfalls der zuständigen Stelle gemäss § 61 unaufgefordert ein Arztzeugnis einzureichen. In besonderen Fällen kann darauf verzichtet werden.
+### 4 Wird nach der Beendigung oder Umgestaltung eine Entschädigung gemäss § 24 ausgerichtet, hat die oder der ehemalige Angestellte jeweils bis zum 5. des Kalendermonats der Dienststelle Personal oder gegebenenfalls der zuständigen Stelle gemäss § 61 unaufgefordert ein Arztzeugnis einzureichen. In besonderen Fällen kann darauf verzichtet werden.
 
 ### 5 Leistungen sowie jede Leistungsänderung von in- und ausländischen Sozialversicherungen sind der zuständigen Behörde bei deren Ankündigung oder Vollzug unverzüglich zu melden.
 
@@ -243,7 +239,9 @@ source_format: "pdf"
 
 ### 2 Die zuständige Behörde kann jederzeit die Untersuchung der oder des Angestellten durch eine vom Gemeinwesen bezeichnete Vertrauensärztin oder einen Vertrauensarzt anordnen. Dies gilt auch nach der Beendigung des Arbeitsverhältnisses, solange eine Entschädigung gemäss § 24 ausgerichtet wird.
 
-### 3 Die Angestellten können in begründeten Fällen eine vertrauensärztliche Untersuchung verlangen oder die vom Gemeinwesen bezeichnete Vertrauensärztin oder den Vertrauensarzt ablehnen.
+### 3 Die Angestellten können in begründeten Fällen eine vertrauensärztliche Untersuchung verlangen oder die
+
+## vom Gemeinwesen bezeichnete Vertrauensärztin oder den Vertrauensarzt ablehnen.
 
 ### 4 Die Kosten für die Untersuchung werden vom Gemeinwesen getragen.
 
@@ -277,7 +275,7 @@ source_format: "pdf"
 
 ### § 27 Abtretung Leistungen Dritter <a id="art-27"></a>
 
-## Während der Dauer der Fortzahlung der Besoldung sowie der Ausrichtung einer Entschädigung gemäss § 24 fallen Taggeld- und Rentenleistungen in- und ausländischer Sozialversicherer an das Gemeinwesen und werden, sofern sie bereits ausbezahlt worden sind, mit dem Lohn verrechnet. Die Angestellten sind verpflichtet, entsprechende Ansprüche geltend zu machen und das Personalamt oder gegebenenfalls die Stelle gemäss § 61 umgehend darüber zu informieren.
+## Während der Dauer der Fortzahlung der Besoldung sowie der Ausrichtung einer Entschädigung gemäss § 24 fallen Taggeld- und Rentenleistungen in- und ausländischer Sozialversicherer an das Gemeinwesen und werden, sofern sie bereits ausbezahlt worden sind, mit dem Lohn verrechnet. Die Angestellten sind verpflichtet, entsprechende Ansprüche geltend zu machen und die Dienststelle Personal oder gegebenenfalls die Stelle gemäss § 61 umgehend darüber zu informieren.
 
 ### § 28 Abschluss einer Versicherung <a id="art-28"></a>
 
@@ -311,9 +309,11 @@ source_format: "pdf"
 
 ### 1 Die Angestellten haben der Vorsteherin oder dem Vorsteher der Dienststelle oder dem Gericht Dauer und Zeitpunkt der Dienstleistung zu melden, sobald sie bekannt sind.
 
-### 2 Können die Angestellten den Zeitpunkt der Dienstleistung beeinflussen, legen sie ihn im Einvernehmen mit der Vorsteherin oder dem Vorsteher der Dienststelle oder mit dem Gericht fest.
+### 2 Können die Angestellten den Zeitpunkt der Dienstleistung beeinflussen, legen sie ihn im Einvernehmen mit
 
-#### § 31 Besoldungsanspruch <a id="art-31"></a>
+## der Vorsteherin oder dem Vorsteher der Dienststelle oder mit dem Gericht fest.
+
+### § 31 Besoldungsanspruch <a id="art-31"></a>
 
 ### 1 Die Angestellten haben während der Zeit der Dienstleistungen Anspruch auf besoldeten Urlaub.
 
@@ -383,9 +383,11 @@ source_format: "pdf"
 
 ### 2 Ein Ferienbezug muss in der Regel mindestens eine Woche dauern. In der Regel können höchstens fünf Ferientage tage- oder halbtageweise bezogen werden.
 
-### 3 Die zuständige Behörde legt den Bezug der Ferien der Angestellten fest. Die Wünsche der Angestellten sind zu berücksichtigen, soweit es ohne Beeinträchtigung des geordneten Dienstbetriebes möglich ist. Eltern schulpflichtiger Kinder haben für die Zeit der Schulferien ein Vorrecht auf Ferienbezug.
+### 3 Die zuständige Behörde legt den Bezug der Ferien der Angestellten fest. Die Wünsche der Angestellten sind
 
-#### § 37 Krankheit oder Unfall während der Ferien <a id="art-37"></a>
+## zu berücksichtigen, soweit es ohne Beeinträchtigung des geordneten Dienstbetriebes möglich ist. Eltern schulpflichtiger Kinder haben für die Zeit der Schulferien ein Vorrecht auf Ferienbezug.
+
+### § 37 Krankheit oder Unfall während der Ferien <a id="art-37"></a>
 
 ## Ferientage können nachbezogen werden, wenn die oder der Angestellte mit einem Arztzeugnis Krankheits- oder Unfalltage ausweisen kann, die Ferientage wegen der Krankheit oder des Unfalls nicht gemäss ihrem Zweck bezogen werden konnten und kein grobes Selbstverschulden vorliegt.
 
@@ -417,7 +419,9 @@ source_format: "pdf"
 
 ### 1 Die Angestellten haben bei folgenden Ereignissen Anspruch auf einen besoldeten Urlaub:
 
-## a. eigene zivile und kirchliche Trauung oder Eintragung der Partnerschaft insgesamt 3 Arbeitstage10a 
+## a. eigene zivile und kirchliche Trauung oder
+
+## Eintragung der Partnerschaft insgesamt 3 Arbeitstage10a
 
 ## b. Todesfall im eigenen Haushalt und in der Familie 3 Arbeitstage
 
@@ -459,7 +463,7 @@ source_format: "pdf"
 
 ## VII. Elternschaft
 
-§ 44 11        Mutterschaftsurlaub
+§ 44 11         Mutterschaftsurlaub
 
 ### 1 Die Angestellte hat Anspruch auf einen besoldeten Mutterschaftsurlaub von insgesamt 16 Wochen, der frühestens zwei Wochen vor der Geburt beginnt. Wird die Tätigkeit wegen schwangerschaftsbedingter Beschwerden früher niedergelegt, werden die letzten zwei Wochen der Abwesenheit vor der Geburt an den Mutterschaftsurlaub angerechnet. Die Besoldung richtet sich nach dem Beschäftigungsgrad bei Antritt des Urlaubs. 
 
@@ -477,15 +481,21 @@ source_format: "pdf"
 
 ### 7 Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz § 33 dieser Verordnung. 
 
-#### § 45 Vaterschaftsurlaub <a id="art-45"></a>
+### 8 Die Angestellte hat Anspruch auf 6 Monate unbesoldeten Urlaub unmittelbar anschliessend an den
 
-## Der Angestellte hat bei der Geburt eines eigenen Kindes Anspruch auf einen besoldeten Urlaub von einer Woche, welcher innert acht Wochen nach der Geburt bezogen werden muss.
+## besoldeten Mutterschaftsurlaub gemäss Absatz 1. 12a
 
-### § 46 Urlaub bei Begründung eines Pflegekind-Verhältnisses <a id="art-46"></a>
+§ 45 12b        Vaterschaftsurlaub
 
-## Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine spätere Adoption für ein nicht
+### 1 Der Angestellte hat bei der Geburt eines eigenen Kindes Anspruch auf einen besoldeten Vaterschaftsurlaub von einer Woche, welcher innert acht Wochen nach der Geburt bezogen werden muss. 
 
-## schulpflichtiges Kind kann die zuständige Behörde der oder dem Angestellten einen besoldeten Urlaub von maximal acht Wochen ab dem Zeitpunkt der Aufnahme des Kindes gewähren. Arbeiten beide Elternteile beim Kanton, kann ihnen für das gleiche Kind insgesamt nur ein Urlaub von maximal acht Wochen gewährt werden.
+### 2 Im ersten Lebensjahr des Kindes hat der Angestellte Anspruch auf 4 Wochen unbesoldeten Vaterschaftsurlaub.
+
+### 3 Der Zeitpunkt des Bezugs ist mit der zuständigen Behörde frühzeitig festzulegen.
+
+#### § 46 Urlaub bei Begründung eines Pflegekind-Verhältnisses <a id="art-46"></a>
+
+## Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine spätere Adoption für ein nicht schulpflichtiges Kind kann die zuständige Behörde der oder dem Angestellten einen besoldeten Urlaub von maximal acht Wochen ab dem Zeitpunkt der Aufnahme des Kindes gewähren. Arbeiten beide Elternteile beim Kanton, kann ihnen für das gleiche Kind insgesamt nur ein Urlaub von maximal acht Wochen gewährt werden.
 
 ## VIII. Nebenbeschäftigung
 
@@ -519,9 +529,7 @@ source_format: "pdf"
 
 #### § 49 Ausübung öffentlicher Ämter <a id="art-49"></a>
 
-### 1 Angestellten, denen die Nebenbeschäftigung in einem oder mehreren öffentlichen Ämtern bewilligt wurde,
-
-## haben Anspruch auf einen Urlaub von maximal 15 Arbeitstagen pro Kalenderjahr, welcher in der Regel teilweise oder ganz besoldet ist.
+### 1 Angestellten, denen die Nebenbeschäftigung in einem oder mehreren öffentlichen Ämtern bewilligt wurde, haben Anspruch auf einen Urlaub von maximal 15 Arbeitstagen pro Kalenderjahr, welcher in der Regel teilweise oder ganz besoldet ist.
 
 ### 2 Zusätzliche Urlaubstage für öffentliche Ämter werden nicht besoldet.
 
@@ -545,7 +553,9 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ### 1 Der Regierungsrat sorgt durch geeignete präventive Massnahmen für den Schutz der Angestellten vor sexueller Belästigung und für die Wahrung ihrer Rechte in Konfliktsituationen.
 
-### 2 Das Personalamt und die Stellen gemäss § 61 beraten und unterstützen Angestellte, vorgesetzte Personen und andere Betroffene. Sie vermitteln Hilfeleistungen, welche die Betroffenen bei der Wahrnehmung ihrer Rechte unterstützen.
+### 2 Die Dienststelle Personal und die Stellen gemäss § 61 beraten und unterstützen Angestellte, vorgesetzte Personen und andere Betroffene. Sie vermitteln Hilfeleistungen, welche die Betroffenen bei der
+
+## Wahrnehmung ihrer Rechte unterstützen.
 
 ## X. Personalhilfsfonds
 
@@ -553,11 +563,11 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ### 1 Der Personalhilfsfonds wird durch Einlagen im Rahmen des Staatsvoranschlags geäufnet.
 
-### 2 Der Regierungsrat wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je einer Vertretung des Personalamtes und der Personalorganisationen sowie einer Vertretung der zuständigen Behörde. Die Personalorganisationen haben für die Wahl ihrer Vertretung ein Vorschlagsrecht.
+### 2 Der Regierungsrat wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je einer Vertretung der Dienststelle Personal und der Personalorganisationen sowie einer Vertretung der zuständigen Behörde. Die Personalorganisationen haben für die Wahl ihrer Vertretung ein Vorschlagsrecht.
 
 ### 3 Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche um Leistungen bis
 
-### 30000 Franken entscheidet das Personalamt, bis 100000 Franken das Finanzdepartement und über höhere Leistungen der Regierungsrat. Die Entscheide werden vom Personalamt vollzogen.
+### 30000 Franken entscheidet die Dienststelle Personal, bis 100000 Franken das Finanzdepartement und über höhere Leistungen der Regierungsrat. Die Entscheide werden von der Dienststelle Personal vollzogen.
 
 #### § 54 Leistungen des Personalhilfsfonds <a id="art-54"></a>
 
@@ -565,11 +575,11 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ### 2 Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs, nach der wirtschaftlichen Lage der Gesuchstellerin oder des Gesuchstellers, nach den persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach den zukünftigen Erwerbsmöglichkeiten.
 
-## XI. Personalamt
+## XI. Dienststelle Personal
 
 ### § 55 Aufgaben <a id="art-55"></a>
 
-### 1 Das Personalamt betreut als Stabsstelle das Personalwesen des Kantons. Es wirkt auf den rechtsgleichen und wirtschaftlichen Vollzug des Personalrechts hin und nimmt insbesondere folgende Aufgaben wahr, soweit diese nicht in die Zuständigkeit einer anderen Stelle fallen:
+### 1 Die Dienststelle Personal betreut als Stabsstelle das Personalwesen des Kantons. Sie wirkt auf den rechtsgleichen und wirtschaftlichen Vollzug des Personalrechts hin und nimmt insbesondere folgende Aufgaben wahr, soweit diese nicht in die Zuständigkeit einer anderen Stelle fallen:
 
 ## a. die Vorbereitung der rechtsetzenden Erlasse und Weisungen auf dem Gebiet des Personalwesens,
 
@@ -599,27 +609,31 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ## n. die Berechnung der jährlichen Soll-Arbeitszeit.
 
-### 2 Weitere Aufgaben können sich aus dem vom Regierungsrat genehmigtem Leistungsauftrag des Personalamtes ergeben.
+### 2 Weitere Aufgaben können sich aus dem vom Regierungsrat genehmigtem Leistungsauftrag der Dienststelle Personal ergeben.
 
 #### § 56 Chancengleichheit von Frau und Mann <a id="art-56"></a>
 
-## Das Personalamt fördert und sichert die berufliche Chancengleichheit von Frau und Mann und die Vereinbarkeit von Beruf und Familie. Es bereitet entsprechende Erlasse vor und trifft die erforderlichen Massnahmen. Es berät die mit der Personalführung betrauten Stellen und die Angestellten in diesen Fragen.
+## Die Dienststelle Personal fördert und sichert die berufliche Chancengleichheit von Frau und Mann und die Vereinbarkeit von Beruf und Familie. Sie bereitet entsprechende Erlasse vor und trifft die erforderlichen Massnahmen. Sie berät die mit der Personalführung betrauten Stellen und die Angestellten in diesen Fragen.
 
-### § 57 Informationsanspruch des Personalamtes <a id="art-57"></a>
+### § 57 Informationsanspruch der Dienststelle Personal <a id="art-57"></a>
 
-### 1 Die Angestellten und die mit der Personalführung betrauten Stellen haben dem Personalamt alle für die Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen.
+### 1 Die Angestellten und die mit der Personalführung betrauten Stellen haben der Dienststelle Personal alle für die Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
-### 2 Das Personalamt regelt das Meldewesen durch Wegleitungen und verkehrt mit allen Stellen direkt.
+### 2 Die Dienststelle Personal regelt das Meldewesen durch Wegleitungen und verkehrt mit allen Stellen direkt.
 
-#### § 58 Mitwirkung des Personalamtes bei der Einstellung von Angestellten <a id="art-58"></a>
+#### § 58 <a id="art-58"></a>
 
-### 1 Das Personalamt unterstützt die zuständigen Behörden bei der Suche und bei der Einstellung geeigneter Mitarbeiterinnen und Mitarbeiter.
+Mitwirkung der Dienststelle Personal bei der Einstellung von Angestellten
 
-### 2 Es führt die öffentlichen Ausschreibungen durch, begleitet in der Regel die Anstellungsgespräche und bereitet die Wahlurkunden und die öffentlich-rechtlichen Verträge vor.
+### 1 Die Dienststelle Personal unterstützt die zuständigen Behörden bei der Suche und bei der Einstellung geeigneter Mitarbeiterinnen und Mitarbeiter.
 
-#### § 59 Stellungnahme des Personalamtes vor personalrechtlichen Entscheiden <a id="art-59"></a>
+### 2 Sie führt die öffentlichen Ausschreibungen durch, begleitet in der Regel die Anstellungsgespräche und bereitet die Wahlurkunden und die öffentlich-rechtlichen Verträge vor.
 
-### 1 Die zuständige Behörde holt vor dem Erlass der folgenden Entscheide die Stellungnahme des Personalamtes ein:
+#### § 59 <a id="art-59"></a>
+
+Stellungnahme der Dienststelle Personal vor personalrechtlichen Entscheiden
+
+### 1 Die zuständige Behörde holt vor dem Erlass der folgenden Entscheide die Stellungnahme der Dienststelle Personal ein:
 
 ## a. Wahl, einschliesslich Festlegung der wesentlichen Bestandteile des Arbeitsverhältnisses gemäss § 12 Absatz 2 des Personalgesetzes,
 
@@ -635,21 +649,21 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ### 2 Dienststellen und erstinstanzliche Zivil- und Strafgerichte können von der Stellungnahme zu den Entscheiden gemäss Absatz 1a, b und e nur mit Zustimmung des zuständigen Departements oder der Staatskanzlei beziehungsweise des obersten Gerichtes abweichen.
 
-### 3 Die zuständige Behörde holt vor der Begründung einer Anstellung durch öffentlich-rechtlichen Vertrag die Stellungnahme des Personalamtes ein.
+### 3 Die zuständige Behörde holt vor der Begründung einer Anstellung durch öffentlich-rechtlichen Vertrag die Stellungnahme der Dienststelle Personal ein.
 
 #### § 60 Lehrverhältnisse <a id="art-60"></a>
 
-## Das Personalamt schliesst die Lehrverträge mit den Auszubildenden ab.
+## Die Dienststelle Personal schliesst die Lehrverträge mit den Auszubildenden ab.
 
 ### § 61 Dezentrale Aufgabenerfüllung <a id="art-61"></a>
 
 ### 1 Die kantonalen Spitäler und das Amt für Volksschulbildung bearbeiten im Rahmen ihres Leistungsauftrages einzelne Bereiche der Personalverwaltung direkt.
 
-### 2 Einzelne Aufgaben des Personalamtes können durch Regierungsratsbeschluss Dienststellen zum Vollzug übertragen werden.
+### 2 Einzelne Aufgaben der Dienststelle Personal können durch Regierungsratsbeschluss Dienststellen zum Vollzug übertragen werden.
 
-### 3 Das Personalamt ist weisungsberechtigt.
+### 3 Die Dienststelle Personal ist weisungsberechtigt.
 
-§ 61a 14 Auslagerung von Informatikdienstleistungen a. Zulässigkeit
+§ 61a 14   Auslagerung von Informatikdienstleistungen a. Zulässigkeit
 
 ### 1 Die Auslagerung von Informatikdienstleistungen, welche das Personalinformationssystem betreffen, ist zulässig, sofern die Vorschriften über den Datenschutz sowie die Bestimmungen dieser Verordnung und der Informatikverordnung vom 10. Dezember 2002 15 eingehalten werden. Die finanzrechtlichen Vorschriften bleiben vorbehalten.
 
@@ -675,21 +689,21 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ## j. Archivierung.
 
-### 3 Das Personalamt stellt durch organisatorische oder technische Massnahmen sowie vertraglich sicher, dass die staatliche Aufgabenerfüllung auch dann ohne wesentliche Beeinträchtigung gewährleistet ist, wenn der Auftragnehmer Abmachungen nicht einhält oder die Geschäftstätigkeit einstellt.
+### 3 Die Dienststelle Personal stellt durch organisatorische oder technische Massnahmen sowie vertraglich sicher, dass die staatliche Aufgabenerfüllung auch dann ohne wesentliche Beeinträchtigung gewährleistet ist, wenn der Auftragnehmer Abmachungen nicht einhält oder die Geschäftstätigkeit einstellt.
 
 ### 4 Die Auslagerung bedarf der Genehmigung des Regierungsrates.
 
-§ 61b 16 b. Pflichten des Auftragnehmers
+§ 61b 16   b. Pflichten des Auftragnehmers
 
-### 1 Dem Auftragnehmer einschliesslich dessen Mitarbeitenden und Hilfspersonen sind die Amts-, Berufs- und besonderen Geheimhaltungspflichten sowie die Pflichten zum Datenschutz und zur Informatiksicherheit zu übertragen, an welche das Personalamt gebunden ist.
+### 1 Dem Auftragnehmer einschliesslich dessen Mitarbeitenden und Hilfspersonen sind die Amts-, Berufs- und besonderen Geheimhaltungspflichten sowie die Pflichten zum Datenschutz und zur Informatiksicherheit zu übertragen, an welche die Dienststelle Personal gebunden ist.
 
-### 2 Das Personalamt hat dafür zu sorgen, dass ihm und den von ihm beauftragten Personen, dem Beauftragten für den Datenschutz sowie der Finanzkontrolle Zutritt zu den Räumen und Anlagen, die erforderlichen Zugriffsrechte auf die entsprechenden Daten sowie eine angemessene Unterstützung gewährt werden.
+### 2 Die Dienststelle Personal hat dafür zu sorgen, dass ihr und den von ihr beauftragten Personen, dem Beauftragten für den Datenschutz sowie der Finanzkontrolle Zutritt zu den Räumen und Anlagen, die erforderlichen Zugriffsrechte auf die entsprechenden Daten sowie eine angemessene Unterstützung gewährt werden.
 
-§ 61c 17      c. Kontrollrechte der betroffenen Person
+§ 61c 17       c. Kontrollrechte der betroffenen Person
 
-### 1 Als Inhaber der Datensammlung gilt das Personalamt.
+### 1 Als Inhaber der Datensammlung gilt die Dienststelle Personal.
 
-### 2 Die betroffene Person hat ihre Kontrollrechte gemäss Datenschutzrecht beim Personalamt geltend zu machen. Der Auftragnehmer ist nicht befugt, solche Begehren materiell zu bearbeiten.
+### 2 Die betroffene Person hat ihre Kontrollrechte gemäss Datenschutzrecht bei der Dienststelle Personal geltend zu machen. Der Auftragnehmer ist nicht befugt, solche Begehren materiell zu bearbeiten.
 
 ## XII. Beurteilungs- und Fördergespräch
 
@@ -709,9 +723,7 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 #### § 64 Rechtsschutz gegen die Beurteilung <a id="art-64"></a>
 
-### 1 Die Angestellten können eine Unterredung mit der Vorsteherin oder dem Vorsteher der Dienststelle oder mit dem vom Gericht bezeichneten Organ verlangen, wenn sie mit der Beurteilung durch die vorgesetzte Person nicht einverstanden sind. Hat die Vorsteherin oder der Vorsteher der Dienststelle die Beurteilung
-
-## selber erstellt, können sich die Angestellten an die Vorsteherin oder den Vorsteher des Departements wenden.
+### 1 Die Angestellten können eine Unterredung mit der Vorsteherin oder dem Vorsteher der Dienststelle oder mit dem vom Gericht bezeichneten Organ verlangen, wenn sie mit der Beurteilung durch die vorgesetzte Person nicht einverstanden sind. Hat die Vorsteherin oder der Vorsteher der Dienststelle die Beurteilung selber erstellt, können sich die Angestellten an die Vorsteherin oder den Vorsteher des Departements wenden.
 
 ### 2 Die Beurteilung kann nicht selbständig angefochten werden. Sie wird von der Rechtsmittelinstanz geprüft, wenn der Entscheid angefochten wird, dem die Beurteilung zugrunde liegt.
 
@@ -719,9 +731,9 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ### 1 Die Vorgesetztenbeurteilung ist ein Instrument der Führungsentwicklung und soll der vorgesetzten Person helfen, ihre Führungsarbeit zu verbessern.
 
-### 2 Das Personalamt berät und unterstützt die Departemente, die Dienststellen und die Gerichte bei der Erarbeitung und Einführung von Instrumenten, die es den Angestellten erlauben, das Führungsverhalten der ihnen direkt vorgesetzten Personen periodisch zu beurteilen.
+### 2 Die Dienststelle Personal berät und unterstützt die Departemente, die Dienststellen und die Gerichte bei der Erarbeitung und Einführung von Instrumenten, die es den Angestellten erlauben, das Führungsverhalten der ihnen direkt vorgesetzten Personen periodisch zu beurteilen.
 
-### 3 Bei der Auswertung der Beurteilung sowie bei der Planung und Durchführung von Verbesserungsmassnahmen wirkt das Personalamt beratend mit.
+### 3 Bei der Auswertung der Beurteilung sowie bei der Planung und Durchführung von Verbesserungsmassnahmen wirkt die Dienststelle Personal beratend mit.
 
 ### 4 Die Vorsteherinnen und Vorsteher von Departementen und Dienststellen sowie die Gerichte können die Vorgesetztenbeurteilung nach einer Einführungsphase für obligatorisch erklären.
 
@@ -745,9 +757,7 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 #### § 67 Form der personalrechtlichen Entscheide <a id="art-67"></a>
 
-### 1 Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 19 sind auf den Erlass, die Ausfertigung
-
-## und die Eröffnung der personalrechtlichen Entscheide anzuwenden.
+### 1 Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 19 sind auf den Erlass, die Ausfertigung und die Eröffnung der personalrechtlichen Entscheide anzuwenden.
 
 ### 2 Personalrechtliche Entscheide sind nach § 110 des Gesetzes über die Verwaltungsrechtspflege auszufertigen. Entscheide über die Beendigung oder die Umgestaltung eines Arbeitsverhältnisses von Amtes wegen sind sachlich hinreichend zu begründen.
 
@@ -767,13 +777,15 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ### § 70 Zusammensetzung, Wahl und Verfahrensleitung <a id="art-70"></a>
 
-### 1 Der Regierungsrat wählt für das Präsidium zwei Mitglieder sowie aus dem Kreis der Angestellten sechs Mitglieder der Schlichtungsstelle. Drei Mitglieder aus dem Kreis der Angestellten werden auf Vorschlag der Personalorganisationen gewählt. Die Amtsdauer beträgt vier Jahre.
+### 1 Der Regierungsrat wählt für das Präsidium zwei Mitglieder sowie aus dem Kreis der Angestellten sechs Mitglieder der Schlichtungsstelle. Drei Mitglieder aus dem Kreis der Angestellten werden auf Vorschlag der
+
+## Personalorganisationen gewählt. Die Amtsdauer beträgt vier Jahre.
 
 ### 2 Die Schlichtungsstelle amtet in Dreierbesetzung, bestehend aus einer Präsidentin oder einem Präsidenten und zwei Mitgliedern aus dem Kreis der Angestellten, wovon ein Mitglied eine Vorgesetztenfunktion ausübt. Beide Geschlechter sind vertreten.
 
 ### 3 Die Präsidentin oder der Präsident leitet das Verfahren.
 
-### 4 Das Personalamt führt das Sekretariat der Schlichtungsstelle. Dieses nimmt mit beratender Stimme an den Verhandlungen der Schlichtungsstelle teil.
+### 4 Die Dienststelle Personal führt das Sekretariat der Schlichtungsstelle. Dieses nimmt mit beratender Stimme an den Verhandlungen der Schlichtungsstelle teil.
 
 #### § 71 Einleitung des Verfahrens <a id="art-71"></a>
 
@@ -837,7 +849,9 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ## k. § 35 Anteilsmässiger Ferienanspruch.
 
-### 3 Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste sinngemäss Anwendung:
+### 3 Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der
+
+## schulischen Dienste sinngemäss Anwendung:
 
 ## a. § 36 Ferienbezug,
 
@@ -853,15 +867,13 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 #### § 76 Berechnung der Soll-Arbeitszeit <a id="art-76"></a>
 
-## Für die Festsetzung der Besoldung der Lehrpersonen und der Fachpersonen der schulischen Dienste, die nicht ein volles Schuljahr im Einsatz stehen, errechnet das Amt für Volksschulbildung unter Berücksichtigung der wöchentlichen Unterrichtsverpflichtung der entsprechenden Lehrpersonenkategorie,
-
-## des Ferienanspruchs und der arbeitsfreien Tage eine jährliche Soll-Arbeitszeit.
+## Für die Festsetzung der Besoldung der Lehrpersonen und der Fachpersonen der schulischen Dienste, die nicht ein volles Schuljahr im Einsatz stehen, errechnet das Amt für Volksschulbildung unter Berücksichtigung der wöchentlichen Unterrichtsverpflichtung der entsprechenden Lehrpersonenkategorie, des Ferienanspruchs und der arbeitsfreien Tage eine jährliche Soll-Arbeitszeit.
 
 ### § 77 Arbeitszeit und Unterrichtsverpflichtung <a id="art-77"></a>
 
 ### 1 Die Arbeitszeit der Lehrpersonen besteht aus der Unterrichtszeit, der vorgegebenen Arbeitszeit ausserhalb des Unterrichts, der vereinbarten Arbeitszeit ausserhalb des Unterrichts und der frei gestaltbaren Arbeitszeit ausserhalb des Unterrichts.
 
-### 2 Die Jahresarbeitszeit einer Lehrperson im Vollamt entspricht der vom Personalamt errechneten jährlichen Soll-Arbeitszeit.
+### 2 Die Jahresarbeitszeit einer Lehrperson im Vollamt entspricht der von der Dienststelle Personal errechneten jährlichen Soll-Arbeitszeit.
 
 ### 3 Im Anhang 1 zu dieser Verordnung wird der Rahmen der ordentlichen wöchentlichen Zahl der Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu leisten sind, pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärstufe kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen, die auf diesen Vorgaben basieren. 22 
 
@@ -883,11 +895,9 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ### 3 Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. 23 
 
-### 4 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen vom 23. März 1999 24 , darf die
+### 4 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen vom 23. März 1999 24 , darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. 23 
 
-## zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. 23 
-
-### § 80 Entlastungen <a id="art-80"></a>
+#### § 80 Entlastungen <a id="art-80"></a>
 
 ### 1 Lehrpersonen, die neben ihrer Unterrichtstätigkeit zusätzlich zum Berufsauftrag gemäss § 77 Absatz 1 Aufgaben im Dienst der Schule übernehmen, können durch Verfügung der zuständigen Behörde in ihrer wöchentlichen Unterrichtszeit entsprechend entlastet werden.
 
@@ -967,6 +977,8 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 3 Fassung des Ingresses gemäss Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
 
+3a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 2, 11, 21, 27, 52, 53, 55–61c, 65, 70 und 77 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
+
 4 Fassung gemäss Änderung vom 9. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 391).
 
 5 SRL Nr. 73a. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
@@ -986,6 +998,10 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 11 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. Juli 2005 (G 2005 127).
 
 12 SR 834.1 (AS 2005 1429)
+
+12a Eingefügt durch Änderung vom 15. Mai 2007, in Kraft seit dem 1. Juli 2007 (G 2007 57).
+
+12b Fassung gemäss Änderung vom 15. Mai 2007, in Kraft seit dem 1. Juli 2007 (G 2007 57).
 
 13 SR 822.11
 
@@ -1009,7 +1025,9 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 23 Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3 und 4 wurden eingefügt.
 
-24 SRL Nr. 74 25 SRL Nr. 497
+24 SRL Nr. 74
+
+25 SRL Nr. 497
 
 26 SRL Nr. 854a
 
@@ -1179,3 +1197,4 @@ eingefügt
 
 | 7. | Änderung | 1. 12. 06 | — | G 2006 377 | § 41 | geändert |
 |---|---|---|---|---|---|---|
+| 8. | Änderung | 15. 5. 07 | — | G 2007 57 | §§ 44, 45 | geändert |
