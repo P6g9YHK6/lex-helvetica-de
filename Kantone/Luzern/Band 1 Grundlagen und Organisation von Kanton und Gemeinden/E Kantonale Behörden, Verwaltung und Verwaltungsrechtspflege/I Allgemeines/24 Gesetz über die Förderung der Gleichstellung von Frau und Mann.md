@@ -3,181 +3,113 @@ canton: "LU"
 nr: "24"
 title: "Gesetz über die Förderung der Gleichstellung von Frau und Mann"
 link: "https://srl.lu.ch/app/de/texts_of_law/24"
-version_date: "1995-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "1994-09-13"
 in_force_since: "1995-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
 # Gesetz über die Förderung der Gleichstellung von Frau und Mann
 
-\*
-
-## vom 13. September 1994
+vom 13.09.1994 (Stand 01.07.2007)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1993 , 1
+nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1993[^preamble-1],
 
 beschliesst:
 
-## I. Allgemeines
+[^preamble-1]: GR 1993 1385
 
-### § 1 <a id="art-1"></a>
+## 1 Allgemeines
 
-Zweck
+### § 1 Zweck <a id="art-1"></a>
 
-Das Gesetz bezweckt die Förderung der Gleichstellung von Frau und Mann.
+<sup>1</sup> Das Gesetz bezweckt die Förderung der Gleichstellung von Frau und Mann.
 
-### § 2 <a id="art-2"></a>
+### § 2 Grundsatz <a id="art-2"></a>
 
-Grundsatz
+<sup>1</sup> Alle staatlichen Behörden und Organe haben bei ihrer Tätigkeit den Grundsatz der Gleichstellung von Frau und Mann zu beachten.
 
-Alle staatlichen Behörden und Organe haben bei ihrer Tätigkeit den Grundsatz der Gleichstellung von Frau und Mann zu beachten.
+## 2 Büro für die Gleichstellung von Frau und Mann
 
-## II. Büro für die Gleichstellung von Frau und Mann
+### § 3 Büro <a id="art-3"></a>
 
-### § 3 <a id="art-3"></a>
+<sup>1</sup> Zur Verwirklichung der rechtlichen und tatsächlichen Gleichstellung von Frau und Mann wird ein Büro für die Gleichstellung von Frau und Mann geschaffen.
 
-Büro
+### § 4 Zielsetzungen <a id="art-4"></a>
 
-Zur Verwirklichung der rechtlichen und tatsächlichen Gleichstellung von Frau und Mann wird ein Büro für die Gleichstellung von Frau und Mann geschaffen.
+<sup>1</sup> Das Büro fördert im Kanton und in den Gemeinden die Gleichstellung von Frau und Mann in allen Lebensbereichen und setzt sich für die Beseitigung jeglicher Form von direkter oder indirekter Diskriminierung ein.
 
-### § 4 <a id="art-4"></a>
+<sup>2</sup> Es tritt insbesondere für die Gleichstellung ein
 
-Zielsetzungen
+- a. bei der Vorbereitung von Erlassen und Massnahmen des Kantons und der Gemeinden,
+- b. bei den Auftragserteilungen und der Ausrichtung von Staatsbeiträgen durch den Kanton,
+- c. im gesellschaftlichen, familiären, öffentlichen und wirtschaftlichen Bereich.
 
-## Das Büro fördert im Kanton und in den Gemeinden die Gleichstellung von Frau und Mann in allen
+### § 5 Aufgaben <a id="art-5"></a>
 
-<sup>1</sup>
+<sup>1</sup> Das Büro hat namentlich folgende Aufgaben:
 
-## Lebensbereichen und setzt sich für die Beseitigung jeglicher Form von direkter oder indirekter Diskriminierung ein.
+- a. Es ist Anlaufstelle in Gleichstellungsfragen für Behörden, Organisationen, Unternehmen und Private, berät sie und unterbreitet ihnen Empfehlungen und Vorschläge.
+- b. Es fördert und sichert die Gleichstellung und Chancengleichheit von Frau und Mann durch Ausarbeitung und Realisierung besonderer Förderungsprogramme und -massnahmen.
+- c. Es unterstützt die Dienststelle Personal[^art_5-1] bei der Verwirklichung der Gleichstellung in der kantonalen Verwaltung.
+- d. Es berät den Regierungsrat, die Departemente, die Dienststellen und die Gemeinden bei Auftragserteilungen.
+- e. Es führt eine Dokumentationsstelle.
+- f. Es unterstützt die Arbeit der im Kanton wirkenden Organisationen und arbeitet auf allen Ebenen mit Institutionen zusammen, die sich für die Gleichstellung von Frau und Mann einsetzen.
+- g. Es leistet Öffentlichkeitsarbeit.
+- h. Es erstattet der Kommission Bericht über seine Tätigkeit und informiert die Öffentlichkeit regelmässig über seine Arbeit sowie über den Stand der tatsächlichen Gleichstellung von Frau und Mann im Kanton Luzern.
 
-## Es tritt insbesondere für die Gleichstellung ein
+[^art_5-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
 
-<sup>2</sup>
+### § 6 Kompetenzen <a id="art-6"></a>
 
-a.    bei der Vorbereitung von Erlassen und Massnahmen des Kantons und der Gemeinden,
+<sup>1</sup> Das Büro verfügt zur Erfüllung seiner Aufgaben über folgende Kompetenzen:
 
-b.   bei den Auftragserteilungen und der Ausrichtung von Staatsbeiträgen durch den Kanton,
+- a. Es ist anzuhören bei der Zusammensetzung von kantonalen ausserparlamentarischen Kommissionen und Arbeitsgruppen, die sich mit gleichstellungsrelevanten Themen beschäftigen.
+- b. Es ist in die Vernehmlassungsverfahren zu kantonalen Erlassen und Massnahmen einzubeziehen, die sich auf die Gleichstellung von Frau und Mann auswirken oder auswirken können.
+- c. Es kann von den kantonalen Stellen im Rahmen der datenschutzrechtlichen Bestimmungen die für die Erfüllung seiner Aufgaben notwendigen Auskünfte verlangen.
+- d. Es kann öffentlichen oder privaten Institutionen, die Projekte für die Verwirklichung der Gleichstellung von Frau und Mann durchführen, im Rahmen der verfügbaren Kredite der bestehenden Finanzordnung Finanzhilfen gewähren.
 
-c.    im gesellschaftlichen, familiären, öffentlichen und wirtschaftlichen Bereich.
+### § 7 Gebühren <a id="art-7"></a>
 
-### § 5 <a id="art-5"></a>
+<sup>1</sup> Das Büro kann für Gutachten und Berichte sowie für ausführliche Beratungstätigkeit Gebühren verlangen.
 
-Aufgaben
+<sup>2</sup> Die Gebühr richtet sich nach dem Gebührenrecht für die Staatsverwaltung.
 
-Das Büro hat namentlich folgende Aufgaben:
+## 3 Kommission für die Gleichstellung von Frau und Mann
 
-a.    Es ist Anlaufstelle in Gleichstellungsfragen für Behörden, Organisationen, Unter-nehmen und Private, berät sie und unterbreitet ihnen Empfehlungen und Vorschläge.
+### § 8 Wahl und Zusammensetzung <a id="art-8"></a>
 
-b.   Es fördert und sichert die Gleichstellung und Chancengleichheit von Frau und Mann durch Ausarbeitung und Realisierung besonderer Förderungsprogramme und -massnahmen.
+<sup>1</sup> Der Regierungsrat wählt eine Kommission von 9–13 Mitgliedern und bestimmt die Präsidentin oder den Präsidenten.
 
-c.    Es unterstützt das Personalamt bei der Verwirklichung der Gleichstellung in der kantonalen Verwaltung.
+<sup>2</sup> Die Kommission setzt sich aus Vertreterinnen und Vertretern von Organisationen, Gruppierungen und Institutionen sowie Einzelpersonen zusammen, die sich mit Gleichstellungsfragen befassen und politisch sowie gesellschaftlich ein möglichst breites Spektrum repräsentieren.
 
-d.   Es berät den Regierungsrat, die Departemente, die Dienststellen und die Gemeinden bei Auftragserteilungen. e.    Es führt eine Dokumentationsstelle.
+<sup>3</sup> Eine Vertretung des Büros nimmt mit beratender Stimme an den Sitzungen der Kommission teil und kann Anträge stellen.
 
-f.    Es unterstützt die Arbeit der im Kanton wirkenden Organisationen und arbeitet auf allen Ebenen mit Institutionen zusammen, die sich für die Gleichstellung von Frau und Mann einsetzen.
+### § 9 Amtsdauer <a id="art-9"></a>
 
-g.    Es leistet Öffentlichkeitsarbeit.
+<sup>1</sup> Die Amtsdauer der Kommissionsmitglieder beträgt vier Jahre.
 
-h.   Es erstattet der Kommission Bericht über seine Tätigkeit und informiert die Öffentlichkeit regelmässig über seine Arbeit sowie über den Stand der tatsächlichen Gleichstellung von Frau und Mann im Kanton Luzern.
+<sup>2</sup> Die Wiederwahl ist zweimal möglich.
 
-### § 6 <a id="art-6"></a>
+### § 10 Aufgaben <a id="art-10"></a>
 
-Kompetenzen
+<sup>1</sup> Die Kommission berät, unterstützt und begleitet das Büro in seiner Tätigkeit.
 
-Das Büro verfügt zur Erfüllung seiner Aufgaben über folgende Kompetenzen:
+<sup>2</sup> Sie kann selbständig zu Gleichstellungsfragen Stellung nehmen und leistet Öffentlichkeitsarbeit.
 
-a.    Es ist anzuhören bei der Zusammensetzung von kantonalen ausserparlamentarischen Kommissionen und Arbeitsgruppen, die sich mit gleichstellungsrelevanten Themen beschäftigen.
+## 4 Schlussbestimmungen
 
-b.   Es ist in die Vernehmlassungsverfahren zu kantonalen Erlassen und Massnahmen einzubeziehen, die sich auf die Gleichstellung von Frau und Mann auswirken oder auswirken können.
+### § 11 Verordnung des Regierungsrates <a id="art-11"></a>
 
-c.    Es kann von den kantonalen Stellen im Rahmen der datenschutzrechtlichen Bestimmungen die für die Erfüllung seiner Aufgaben notwendigen Auskünfte verlangen.
+<sup>1</sup> Der Regierungsrat erlässt in einer Verordnung die Ausführungsbestimmungen, insbesondere zum Aufgabenbereich des Büros und zu Wahl, Zusammensetzung und Organisation der Kommission.
 
-d.   Es kann öffentlichen oder privaten Institutionen, die Projekte für die Verwirklichung der Gleichstellung von Frau und Mann durchführen, im Rahmen der verfügbaren Kredite der bestehenden Finanzordnung Finanzhilfen gewähren.
+### § 12 Inkrafttreten <a id="art-12"></a>
 
-### § 7 <a id="art-7"></a>
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt dem fakultativen Referendum[^art_12-1].
 
-Gebühren
+[^art_12-1]: Die Referendumsfrist lief am 18. November 1994 unbenützt ab (K 1994 3278).
 
-## Das Büro kann für Gutachten und Berichte sowie für ausführliche Beratungstätigkeit Gebühren verlangen.
-
-<sup>1</sup>
-
-## Die Gebühr richtet sich nach dem Gebührenrecht für die Staatsverwaltung.
-
-<sup>2</sup>
-
-## III. Kommission für die Gleichstellung von Frau und Mann
-
-### § 8 <a id="art-8"></a>
-
-Wahl und Zusammensetzung
-
-## Der Regierungsrat wählt eine Kommission von 9–13 Mitgliedern und bestimmt die Präsidentin oder den
-
-<sup>1</sup>
-
-## Präsidenten.
-
-## Die Kommission setzt sich aus Vertreterinnen und Vertretern von Organisationen, Gruppierungen und
-
-<sup>2</sup>
-
-## Institutionen sowie Einzelpersonen zusammen, die sich mit Gleichstellungsfragen befassen und politisch sowie gesellschaftlich ein möglichst breites Spektrum repräsentieren.
-
-## Eine Vertretung des Büros nimmt mit beratender Stimme an den Sitzungen der Kommission teil und kann
-
-<sup>3</sup>
-
-## Anträge stellen.
-
-### § 9 <a id="art-9"></a>
-
-Amtsdauer
-
-## Die Amtsdauer der Kommissionsmitglieder beträgt vier Jahre.
-
-<sup>1</sup>
-
-## Die Wiederwahl ist zweimal möglich.
-
-<sup>2</sup>
-
-### § 10 <a id="art-10"></a>
-
-Aufgaben
-
-## Die Kommission berät, unterstützt und begleitet das Büro in seiner Tätigkeit.
-
-## Sie kann selbständig zu Gleichstellungsfragen Stellung nehmen und leistet Öffentlichkeitsarbeit.
-
-<sup>2</sup>
-
-## IV. Schlussbestimmungen
-
-### § 11 <a id="art-11"></a>
-
-Verordnung des Regierungsrates
-
-Der Regierungsrat erlässt in einer Verordnung die Ausführungsbestimmungen, insbesondere zum Aufgabenbereich des Büros und zu Wahl, Zusammensetzung und Organisation der Kommission.
-
-### § 12 <a id="art-12"></a>
-
-Inkrafttreten
-
-Das Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt dem fakultativen Referendum . 2
-
-Luzern, 13. September 1994
-
-Im Namen des Grossen Rates
-
-Der Präsident: Anton F. Steffen
-
-Der Staatsschreiber:Viktor Baumeler * K 1994 2587 und G 1994 401
-
-G 1993 1385
-
-2 Die Referendumsfrist lief am 18. November 1994 unbenützt ab (K 1994 3278).
+K 1994 2587 | G 1994 401
