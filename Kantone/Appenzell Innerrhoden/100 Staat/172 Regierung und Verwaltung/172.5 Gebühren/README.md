@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.510](172.510%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20kantonalen%20Verwaltung%20%28GebV%29.md) | Verordnung über die Gebühren der kantonalen Verwaltung | GebV | 2006-01-01 | 2007-02-26 |
+| [172.510](172.510%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20kantonalen%20Verwaltung%20%28GebV%29.md) | Verordnung über die Gebühren der kantonalen Verwaltung | GebV | 2006-01-01 | 2007-07-01 |
