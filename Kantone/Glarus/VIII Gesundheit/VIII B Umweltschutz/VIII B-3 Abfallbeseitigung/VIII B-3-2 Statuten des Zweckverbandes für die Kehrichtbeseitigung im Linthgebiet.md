@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII B/3/2"
 title: "Statuten des Zweckverbandes für die Kehrichtbeseitigung im Linthgebiet"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.3.2"
-version_date: "1995-09-26"
+version_date: "2007-07-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2023-11-27"
 in_force_since: "1995-09-26"
@@ -12,11 +12,7 @@ source_format: "lexwork"
 
 # Statuten des Zweckverbandes für die Kehrichtbeseitigung im Linthgebiet
 
-Vom 04.05.1994 (Stand 26.09.1995)
-
-(Genehmigt vom Regierungsrat am 4. September 1995)
-
-Wo in den Bestimmungen dieser Statuten die männliche Bezeichnung verwendet wird, gilt die betreffende Formulierung auch für Frauen.
+Vom 26.06.2006 (Stand 01.07.2007)
 
 ## 1. Zusammenschluss und Aufgabe
 
@@ -24,29 +20,31 @@ Wo in den Bestimmungen dieser Statuten die männliche Bezeichnung verwendet wird
 
 #### Art. 1 Verbandsbildung <a id="art-1"></a>
 
-<sup>1</sup> Die angeschlossenen Gemeinden der Kantone Glarus (Betschwanden, Bilten, Braunwald, Diesbach, Elm, Ennenda, Engi, Filzbach, Glarus, Hätzingen, Haslen, Leuggelbach, Linthal, Luchsingen, Matt, Mitlödi, Mollis, Mühlehorn, Näfels, Netstal, Nidfurn, Niederurnen, Oberurnen, Obstalden, Riedern, Rüti, Schwanden, Schwändi, Sool), Schwyz (Alpthal, Altendorf, Bezirk Einsiedeln, Feusisberg, Freienbach, Galgenen, Innerthal, Lachen, Oberiberg, Reichenburg, Schübelbach, Tuggen, Unteriberg, Vorderthal, Wangen, Wollerau) und St. Gallen (Amden, Benken, Ernetschwil, Eschenbach, Goldingen, Gommiswald, Kaltbrunn, Rieden, Schänis, Schmerikon, St. Gallenkappel, Uznach, Weesen) bilden unter der Bezeichnung «Zweckverband für die Kehrichtbeseitigung im Linthgebiet» (nachfolgend «Verband» genannt) auf unbestimmte Dauer einen Zweckverband mit eigener Rechtspersönlichkeit.
+<sup>1</sup> Die angeschlossenen Gemeinden der Kantone Glarus (Betschwanden, Bilten, Braunwald, Elm, Ennenda, Engi, Filzbach, Glarus, Haslen, Linthal, Luchsingen, Matt, Mitlödi, Mollis, Mühlehorn, Näfels, Netstal, Niederurnen, Oberurnen, Obstalden, Riedern, Rüti, Schwanden, Schwändi, Sool), Schwyz (Alpthal, Altendorf, Bezirk Einsiedeln, Feusisberg, Freienbach, Galgenen, Innerthal, Lachen, Oberiberg, Reichenburg, Schübelbach, Tuggen, Unteriberg, Vorderthal, Wangen, Wollerau) und St. Gallen (Amden, Benken, Ernetschwil, Eschenbach, Goldingen, Gommiswald, Kaltbrunn, Rieden, Schänis, Schmerikon, St. Gallenkappel, Uznach, Weesen) bilden unter der Bezeichnung «Zweckverband für die Kehrichtbeseitigung im Linthgebiet» (nachfolgend «Verband» genannt) auf unbestimmte Dauer einen Zweckverband mit eigener Rechtspersönlichkeit.
 
 #### Art. 2 Sitz <a id="art-2"></a>
 
 <sup>1</sup> Der Sitz des Verbandes befindet sich in Niederurnen.
 
-### 1.2. Aufgabe des Verbandes
+### 1.2. Aufgaben des Verbandes
 
 #### Art. 3 Zweck <a id="art-3"></a>
 
-<sup>1</sup> Der Verband bezweckt den gemeinsamen Bau und Betrieb von Einrichtungen zur umweltgerechten Abfallbehandlung, im Besonderen einer zentralen Abfallverbrennungs- und Klärschlamm-Entsorgungsanlage. Er stellt die Entsorgung der anfallenden Reststoffe nach Massgabe der gesetzlichen Bestimmungen sicher.
+<sup>1</sup> Der Verband bezweckt die umweltgerechte und nachhaltige Behandlung und Entsorgung von Abfällen. Er betreibt die dafür notwendigen Einrichtungen.
 
 #### Art. 4 Aufgabenerfüllung <a id="art-4"></a>
 
-<sup>1</sup> Die Abgeordnetenversammlung legt fest, welche Abfälle angeliefert und verwertet werden können.
+<sup>1</sup> Der Verband ist im Rahmen der gesetzlichen Bestimmungen zur Annahme von brennbaren Abfällen aus dem Verbandsgebiet verpflichtet. Er kann Abfälle von Dritten annehmen.
 
-<sup>2</sup> Der Verband ist zur Abnahme von Abfällen gemäss Absatz 1 aus dem Verbandsgebiet verpflichtet. Einzelheiten und Vorbehalte werden, gestützt auf die Artikel 11 und 40 der Technischen Verordnung über Abfälle (TVA), im Anhang 1 festgelegt.
+<sup>2</sup> Der Verband ist verpflichtet, Klärschlamm aus dem Verbandsgebiet anzunehmen, soweit dies technisch möglich ist.
+
+<sup>3</sup> Der Verband stellt die ökologische und ökonomische Nutzung der durch die Abfallbehandlung anfallenden Energie sowie die umweltgerechte und nachhaltige Entsorgung der Rückstände sicher.
 
 #### Art. 5 Transport <a id="art-5"></a>
 
-<sup>1</sup> Das Einsammeln und der Transport des Abfalls haben mit dazu geeigneten Fahrzeugen zu erfolgen und sind Sache der Verbandsgemeinden. Die Betriebskommission stellt hierüber Vorschriften auf.
+<sup>1</sup> Die Anlieferung des Abfalls hat mit dazu geeigneten Fahrzeugen zu erfolgen. Der Transport ist Sache der Anlieferer (Gemeinden und Private).
 
-<sup>2</sup> Die Betriebskommission sorgt für einen angemessenen Transportkostenausgleich.
+<sup>2</sup> Die Betriebskommission sorgt für einen angemessenen Transportkostenausgleich zwischen den Verbandsgemeinden.
 
 ## 2. Organisation
 
@@ -69,7 +67,7 @@ Wo in den Bestimmungen dieser Statuten die männliche Bezeichnung verwendet wird
 
 <sup>1</sup> Den Verbandsgemeinden stehen folgende Befugnisse zu:
 
-- a. Beschlussfassung über neue einmalige und neue wiederkehrende Ausgaben gemäss Anhang 2 dieser Statuten;
+- a. Finanzbefugnisse gemäss Anhang dieser Statuten;
 - b. Zustimmung zu Änderungen dieser Statuten gemäss Artikel 31;
 - c. Auflösung des Verbandes gemäss Artikel 30;
 - d. Wahl des Abgeordneten gemäss Artikel 10.
@@ -84,30 +82,30 @@ Wo in den Bestimmungen dieser Statuten die männliche Bezeichnung verwendet wird
 
 <sup>1</sup> Die Abgeordnetenversammlung setzt sich aus den Vertretern der Verbandsgemeinden zusammen. Jede Verbandsgemeinde stellt einen Abgeordneten und für jeden Abgeordneten einen Ersatz.
 
-<sup>2</sup> Jeder Abgeordnete hat auf 2000 Gemeindeeinwohner oder einen Bruchteil davon je eine Stimme. Massgebend ist die jeweils neueste eidgenössische Volkszählung.
+<sup>2</sup> Jeder Abgeordnete hat auf 2000 Gemeindeeinwohner oder einen Bruchteil davon je eine Stimme. Massgebend ist die jeweils neueste eidgenössische Volkszählung. Artikel 28 bleibt vorbehalten.
 
 #### Art. 10 Wahl <a id="art-10"></a>
 
 <sup>1</sup> Die Wahl des Abgeordneten und dessen Ersatzes ist Sache der Verbandsgemeinden.
 
-#### Art. 11 Obliegenheiten <a id="art-11"></a>
+#### Art. 11 Kompetenzen <a id="art-11"></a>
 
 <sup>1</sup> Der Abgeordnetenversammlung stehen nebst den in diesen Statuten speziell aufgeführten Befugnissen folgende Kompetenzen zu:
 
-- a. die Wahl des Verbandspräsidenten, von zwei Verbands-Vizepräsidenten und des Verbands-Aktuars. Der Aktuar hat beratende Funktion;
+- a. die Wahl des Verbandspräsidenten und von zwei Verbands-Vizepräsidenten aus je einem Verbandskanton;
 - b. die Wahl der Mitglieder der Betriebskommission;
 - c. die Wahl der Mitglieder der Rechnungsprüfungskommission und deren Ersatzleute;
 - d. die Oberaufsicht über die Verwaltung des Verbandes sowie über den Bau und Betrieb der Anlage;
 - e. die Beschlussfassung über den Voranschlag;
-- f. die Beschlussfassung über neue einmalige und neue wiederkehrende Ausgaben sowie über Nachtragskredite, unter Vorbehalt von Artikel 7 Buchstabe a, gemäss Anhang 2 dieser Statuten;
-- g. die Abnahme der Betriebsrechnung und des Geschäftsberichtes der Betriebskommission sowie des Berichtes der Rechnungsprüfungskommission;
+- f. die Beschlussfassung über Ausgaben und Kredite unter Vorbehalt von Artikel 7 Buchstabe a, gemäss Anhang dieser Statuten;
+- g. die Beschlussfassung über die Jahresrechnung;
 - h. die Abnahme der Bauabrechnungen;
-- i. die Erteilung der generellen Prozessvollmacht an die Betriebskommission. Bei Ausübung dieses Rechtes ist der Abgeordnetenversammlung jeweils Bericht zu erstatten;
-- k. die Beschlussfassung über Statutenänderungen unter Vorbehalt von Artikel 31;
-- l. die Festsetzung der Berechnungsgrundlagen für den Bau- und Betriebskostenverteiler für Verbandsgemeinden und Privatanlieferer im Rahmen der Artikel 25 und 26;
+- i. die Abnahme der Geschäftsberichte von Präsidium und Betriebsleitung;
+- k. die Beschlussfassung über Statutenänderungen im Rahmen von Artikel 31;
+- l. die Festsetzung von Finanzierungsgrundsätzen;
 - m. der Erlass von Vorschriften, soweit dafür nicht ein anderes Organ zuständig ist;
-- n. der Abschluss von Abfall-Lieferverträgen gestützt auf die Artikel 3 und 4;
-- o. der Entscheid über die Entlassung von Gemeinden aus der Mitgliedschaft gemäss Artikel 29;
+- n. der Abschluss von Abfall-Lieferverträgen im Rahmen der Verbrennungskapazität der Anlage mit einer festen Dauer von mehr als zehn Jahren;
+- o. der Entscheid über Folgen des Austritts einer Gemeinde aus dem Verband im Sinne von Artikel 29 Absatz 2;
 - p. die Beschlussfassung über die Auflösung des Verbandes unter Vorbehalt von Artikel 30.
 
 #### Art. 12 Einberufung <a id="art-12"></a>
@@ -124,25 +122,36 @@ Wo in den Bestimmungen dieser Statuten die männliche Bezeichnung verwendet wird
 
 <sup>1</sup> Die Abgeordnetenversammlung ist beschlussfähig, wenn die Mehrheit der Verbandsgemeinden vertreten ist.
 
-<sup>2</sup> Wahlen erfolgen mit einfachem Mehr der Stimmen. Dasselbe gilt für Abstimmungen unter Vorbehalt der Beschlussfassungen über neue Ausgaben gemäss Anhang 2, über Statutenänderungen gemäss Artikel 31 sowie über die Auflösung des Verbandes gemäss Artikel 30.
+<sup>2</sup> Wahlen erfolgen mit einfachem Mehr der Stimmen. Dasselbe gilt für Abstimmungen unter Vorbehalt der Beschlussfassungen über Ausgaben und Kredite gemäss Anhang, über Statutenänderungen gemäss Artikel 31 sowie über die Auflösung des Verbandes gemäss Artikel 30.
 
 <sup>3</sup> Die Wahlen und Abstimmungen erfolgen offen.
 
-<sup>4</sup> Bei Abstimmungen gibt im Falle der Stimmengleichheit der Vorsitzende den Stichentscheid. Bei Stimmengleichheit in Wahlen entscheidet das Los.
+<sup>4</sup> Bei Stimmengleichheit hat der Versammlungsleiter bei Abstimmungen den Stichentscheid, bei Wahlen zieht er das Los.
 
 ### 2.4. Betriebskommission
 
 #### Art. 14 Zusammensetzung <a id="art-14"></a>
 
-<sup>1</sup> Die Betriebskommission besteht aus elf Mitgliedern. Sie setzt sich wie folgt zusammen: Aus einem Kanton werden der Verbandspräsident und drei weitere Mitglieder und aus den anderen zwei Kantonen je ein Verbands-Vizepräsident und zwei weitere Mitglieder gewählt. Ein Mandat fällt zusätzlich der Standortgemeinde zu. Aus der gleichen Gemeinde soll in der Regel nur ein Mitglied stammen.
+<sup>1</sup> Die Betriebskommission setzt sich wie folgt zusammen:
 
-<sup>2</sup> Das Präsidium obliegt dem Verbandspräsidenten und das Aktuariat dem Verbandsaktuar. Der Aktuar hat beratende Funktion und kein Stimmrecht. Im Übrigen konstituiert sich die Betriebskommission selbst.
+- a. der Verbandspräsident und die Verbands-Vizepräsidenten haben von Amtes wegen Einsitz in der Betriebskommission;
+- b. aus dem Kanton des Verbandspräsidenten werden drei weitere Mitglieder gewählt, aus den Kantonen der Vizepräsidenten je zwei weitere Mitglieder;
+- c. ein Mandat fällt zusätzlich der Standortgemeinde zu;
+- d. aus der gleichen Gemeinde soll in der Regel nur ein Mitglied stammen.
 
-<sup>3</sup> In dringenden Fällen oder zur Vorberatung von Vorlagen tagt ein Ausschuss, bestehend aus dem Verbandspräsidenten, den beiden Verbands-Vizepräsidenten und dem Verbandsaktuar. Er orientiert die Betriebskommission an der nächsten Sitzung.
+<sup>2</sup> Regionen, Zweckverbände oder andere öffentlich-rechtliche Organisationen, mit welchen Abfall-Lieferverträge für eine feste Dauer von mehr als zehn Jahren bestehen, haben für die Vertragsdauer Anspruch auf einen Sitz mit beratender Stimme in der Betriebskommission (kein Stimmrecht). Die Wahl erfolgt durch die Abgeordnetenversammlung. Die Vertragspartner haben das Recht, der Abgeordnetenversammlung Wahlvorschläge zu unterbreiten.
 
-<sup>4</sup> Der Betriebsleiter ist zu den Sitzungen mit beratender Stimme beizuziehen, desgleichen der Rechnungsführer zur Behandlung von Finanzgeschäften.
+Die Betriebskommissionsmitglieder aus den Verbandsgemeinden müssen immer die Mehrheit der Kommission bilden; der Sitzanspruch der Vertragspartner ist insofern beschränkt. Massgeblich für die Frage des Sitzanspruchs ist der Zeitpunkt des Vertragsabschlusses.
 
-<sup>5</sup> Die Mitglieder der Betriebskommission können nicht gleichzeitig Mitglieder der Abgeordnetenversammlung sein. Sie stimmen an der Abgeordnetenversammlung, mit Ausnahme des Vorsitzenden beim Stichentscheid gemäss Artikel 13 Absatz 4, nicht mit.
+<sup>3</sup> Die Betriebskommission wird vom Verbandspräsidenten präsidiert. Mit Ausnahme des Präsidenten und der Vizepräsidenten konstituiert sie sich selber. Sie wählt einen Aktuar und einen Rechnungsführer. Als Rechnungsführer kann auch ein Mitglied der Betriebskommission gewählt werden.
+
+<sup>4</sup> In dringenden Fällen tagt ein Ausschuss, bestehend aus dem Verbandspräsidenten und den beiden Verbands-Vizepräsidenten. Der Ausschuss kann den Aktuar beiziehen. Der Ausschuss orientiert die Betriebskommission an der nächsten Sitzung.
+
+<sup>5</sup> Die Betriebskommission kann Kommissionen bilden.
+
+<sup>6</sup> Der Betriebsleiter und der Aktuar nehmen an den Sitzungen mit beratender Stimme teil. Soweit die Betriebskommission den Rechnungsführer beizieht, hat dieser ebenfalls beratende Stimme. Soweit es sich beim Rechnungsführer um ein Mitglied der Betriebskommission handelt, hat dieser volles Stimmrecht.
+
+<sup>7</sup> Die Mitglieder der Betriebskommission können nicht gleichzeitig Mitglieder der Abgeordnetenversammlung sein.
 
 #### Art. 15 Einberufung und Beschlussfassung <a id="art-15"></a>
 
@@ -152,34 +161,33 @@ Wo in den Bestimmungen dieser Statuten die männliche Bezeichnung verwendet wird
 - b. auf Begehren von mindestens drei Mitgliedern;
 - c. auf Verlangen einer Verbandsgemeinde innert zwei Monaten.
 
-<sup>2</sup> Die Betriebskommission ist beschlussfähig, wenn mindestens sechs Mitglieder anwesend sind.
+<sup>2</sup> Die Betriebskommission ist beschlussfähig, wenn die Mehrheit der stimmberechtigten Mitglieder anwesend ist.
 
 <sup>3</sup> Bei Stimmengleichheit ist der Antrag angenommen, für den der Präsident gestimmt hat.
 
-<sup>4</sup> Der Ausschuss ist befugt, in dringenden Fällen Entscheide zur Aufrechterhaltung des Betriebes vorzunehmen.
+<sup>4</sup> Der Ausschuss ist befugt, in dringenden Fällen Entscheide zur Aufrechterhaltung des Betriebes zu treffen.
 
 #### Art. 16 Aufgaben und Befugnisse <a id="art-16"></a>
 
-<sup>1</sup> Der Betriebskommission obliegen ausser den ihr durch diese Statuten im einzelnen übertragenen Aufgaben:
+<sup>1</sup> Der Betriebskommission obliegen ausser den ihr durch diese Statuten im Einzelnen übertragenen Aufgaben:
 
 - a. die Beschlussfassung über die mit dem Voranschlag genehmigten Ausgaben;
 - b. die Beschlussfassung über Ausgaben ausserhalb des Voranschlages, welche die zwingende Folge von Bestimmungen dieser Statuten oder besonderer Beschlüsse der Abgeordnetenversammlung, gesetzlicher Vorschriften und richterlicher Urteile sind;
 - c. die Aufsicht über den Bau und Betrieb der Anlage;
-- d. die Vergebung von Arbeiten und Lieferungen;
-- e. die Beschlussfassung über neue einmalige und neue wiederkehrende Ausgaben gemäss Anhang 2 dieser Statuten;
-- f. die Wahl, Versicherung und Entschädigung des Betriebsleiters, des ständigen Personals und des Rechnungsführers im Rahmen der Verordnung über die Besoldung der Staatsbediensteten des Kantons Glarus[^art_16-1] und des Reglementes über die Taggelder und Reiseentschädigungen der kantonalen Beamten und Angestellten[^art_16-2];
-- g. die Entschädigung des Präsidenten, des Aktuars und der Mitglieder der Betriebskommission im Rahmen des Voranschlages;
-- h. die Ausführung der Beschlüsse der Abgeordnetenversammlung;
-- i. die Vorbereitung der Abgeordnetenversammlung und deren Geschäfte;
-- k. der Abschluss von Verträgen, die nicht in die Kompetenz des Betriebsleiters fallen und soweit nicht die Abgeordnetenversammlung zuständig ist;
-- l. der freihändige oder zwangsrechtliche Erwerb von Grund und Rechten im Rahmen genehmigter Bauprojekte;
-- m. die Bestimmung der Modalitäten für Fremdfinanzierungen;
-- n. die Erhebung von gerichtlichen Klagen und die Erledigung derartiger Prozesse durch Abstand oder Vergleich unter Vorbehalt von Artikel 11 Buchstabe i;
-- o. der Erlass von Pflichtenheften für das Personal, technischen Reglementen, Betriebsordnung und Ähnlichem;
-- p. alle weiteren Aufgaben, für die kein anderes Organ zuständig ist.
-
-[^art_16-1]: GS [II C/2/1](https://gesetze.gl.ch/data/II-C.2.1/de)
-[^art_16-2]: GS [II C/2/2](https://gesetze.gl.ch/data/II-C.2.2/de)
+- d. die Vergabe von Arbeiten und Lieferungen;
+- e. die Beschlussfassung über neue einmalige und neue wiederkehrende Ausgaben gemäss Anhang dieser Statuten;
+- f. die Anstellung des Personals, des Aktuars und des Rechnungsführers; die Anstellung erfolgt durch privatrechtliche Verträge;
+- g. die Entschädigung des Präsidenten und der Mitglieder der Betriebskommission im Rahmen des Voranschlags;
+- h. die Vorbereitung der Abgeordnetenversammlung und deren Geschäfte;
+- i. die Ausführung der Beschlüsse der Abgeordnetenversammmlung;
+- k. der Abschluss von Abfall-Lieferverträgen und von Zusammenarbeitsverträgen im Rahmen der Zielsetzungen des Verbandes und der Kapazität der Anlagen, vorbehältlich der Kompetenz der Abgeordnetenversammlung gemäss Artikel 11 Buchstabe n;
+- l. die Festlegung der im Rahmen von Artikel 4 anzunehmenden Stoffe und der Modalitäten der Anlieferung und Kontrolle;
+- m. der Abschluss von Verträgen, die nicht in die Kompetenz des Betriebsleiters fallen und soweit nicht die Abgeordnetenversammlung zuständig ist;
+- n. der freihändige oder zwangsrechtliche Erwerb von Grund und Rechten im Rahmen genehmigter Bauprojekte;
+- o. die Bestimmung der Modalitäten für Fremdfinanzierungen;
+- p. das Führen von Prozessen und von Verfahren für den Verband in privat- und öffentlich-rechtlichen Angelegenheiten;
+- q. der Erlass von Pflichtenheften für das Personal, technischen Reglementen, Betriebsordnung und Ähnlichem;
+- r. alle weiteren Aufgaben, für die kein anderes Organ zuständig ist.
 
 #### Art. 17 Betriebsleiter <a id="art-17"></a>
 
@@ -187,19 +195,21 @@ Wo in den Bestimmungen dieser Statuten die männliche Bezeichnung verwendet wird
 
 #### Art. 18 Präsident, Zeichnungsberechtigung <a id="art-18"></a>
 
-<sup>1</sup> Der Präsident vertritt den Verband nach aussen. Er leitet die Verhandlungen der Abgeordnetenversammlung und der Betriebskommission. Der Präsident oder die Vizepräsidenten zeichnen für den Verband mit dem Aktuar oder dem Betriebsleiter kollektiv zu zweien.
+<sup>1</sup> Der Präsident vertritt den Verband nach aussen. Er leitet die Verhandlungen der Abgeordnetenversammlung und der Betriebskommission.
+
+<sup>2</sup> Für den Verband zeichnen kollektiv zu zweien: Der Präsident mit dem Aktuar oder dem Betriebsleiter; jeder Vizepräsident mit dem Aktuar oder dem Betriebsleiter.
 
 ### 2.5. Rechnungsprüfungskommission
 
 #### Art. 19 Zusammensetzung <a id="art-19"></a>
 
-<sup>1</sup> Die Rechnungsprüfungskommission besteht aus drei Mitgliedern und drei Ersatzmitgliedern. Aus jedem Kanton stammen je ein Mitglied und Ersatzmitglied. Diese dürfen nicht der Betriebskommission angehören. Die Mitglieder müssen über gute Kenntnisse auf dem Gebiet des Rechnungswesens verfügen.
+<sup>1</sup> Die Rechnungsprüfungskommission besteht aus drei fachkundigen Mitgliedern und drei Ersatzmitgliedern. Jeder Verbandskanton stellt ein Mitglied und ein Ersatzmitglied. Die Mitglieder der Rechnungsprüfungskommission und die Ersatzmitglieder dürfen nicht der Betriebskommission angehören.
 
 #### Art. 20 Aufgabe <a id="art-20"></a>
 
-<sup>1</sup> Die Rechnungsprüfungskommission prüft zuhanden der Abgeordnetenversammlung Voranschlag und Jahresrechnung sowie Bauabrechnungen auf Gesetzmässigkeit und Richtigkeit nach den anerkannten Revisionsgrundsätzen.
+<sup>1</sup> Die Rechnungsprüfungskommission prüft zuhanden der Abgeordnetenversammlung Voranschlag und Jahresrechnung sowie Bauabrechnungen auf Gesetzmässigkeit und Richtigkeit nach anerkannten Revisionsgrundsätzen und gibt der Abgeordnetenversammlung eine Empfehlung für die Beschlussfassung im Sinne von Artikel 11 Buchstabe g ab.
 
-<sup>2</sup> Die Rechnungsprüfungskommission kann nach Rücksprache mit der Betriebskommission und im Einvernehmen mit der Abgeordnetenversammlung zusätzlich eine Revisionsgesellschaft beiziehen.
+<sup>2</sup> Die Rechnungsprüfungskommission kann im Rahmen der im Voranschlag bewilligten Mittel eine externe Revisionsstelle beiziehen.
 
 ## 3. Finanzwesen
 
@@ -213,7 +223,7 @@ Wo in den Bestimmungen dieser Statuten die männliche Bezeichnung verwendet wird
 
 ### Art. 22 Rechnungsjahr <a id="art-22"></a>
 
-<sup>1</sup> Das Rechnungsjahr dauert vom 1. Juli–30. Juni.
+<sup>1</sup> Das Rechnungsjahr dauert vom 1. Juli bis 30. Juni.
 
 ### Art. 23 Krediterteilung <a id="art-23"></a>
 
@@ -232,56 +242,45 @@ Wo in den Bestimmungen dieser Statuten die männliche Bezeichnung verwendet wird
 
 ### Art. 24 Finanzierung <a id="art-24"></a>
 
-<sup>1</sup> Der Verband deckt die Nettoausgaben für bauliche Investitionen durch:
+<sup>1</sup> Die aus den Investitionen und aus dem Betrieb der Anlagen sich ergebenden Kosten werden über verursachergerechte Gebühren finanziert. Der Finanzhaushalt ist mittelfristig ausgeglichen zu gestalten.
 
-- a. Eigenfinanzierung;
-- b. Betriebs- und Baukostenbeiträge gemäss den Artikeln 25 und 26;
-- c. Fremdfinanzierung.
+<sup>2</sup> Die Abgeordnetenversammlung legt im Rahmen der Genehmigung des Voranschlags die Finanzierungsgrundsätze fest. Für Investitionen sind Finanzierungspläne vorzulegen.
 
-### Art. 25 Baukosten <a id="art-25"></a>
+<sup>3</sup> Die Festlegung der Gebührenansätze obliegt im Rahmen der von der Abgeordnetenversammlung festgelegten Finanzierungsgrundsätze und des genehmigten Voranschlags der Betriebskommission.
 
-<sup>1</sup> Die Investitionskosten werden, nach Abzug von Bundes-, Kantons- und anderen Beiträgen, wie folgt in Rechnung gestellt:
-
-- a. für die Abfallverbrennungsanlage: den Verbandsgemeinden und Privatanlieferern als Teil der gesamten Betriebskosten gemäss Artikel 26 Absatz 1 Buchstabe a;
-- b. für die Klärschlamm-Entsorgungsanlage: nach Zahl der Einwohner, deren Abwasser einer im Verbandsgebiet liegenden Abwasserreinigungsanlage zugeführt wird. Massgebend ist die Einwohnerzahl am 1. Januar jenes Jahres, in welchem die Anlage in Betrieb genommen wird. Die Rechnungsstellung erfolgt an die Betreiber der Abwasserreinigungsanlagen.
-
-### Art. 26 Betriebskosten <a id="art-26"></a>
-
-<sup>1</sup> Die sich aus dem Betrieb der Abfallverbrennungs- bzw. Klärschlamm-Entsorgungsanlage ergebenden Kosten umfassen:
-
-- a. den Kapitaldienst (Amortisation und Verzinsung) für die Abfallverbrennungsanlage gemäss Artikel 25 Buchstabe a;
-- b. alle Betriebsaufwendungen, bestehend aus dem Personal- und Sachaufwand inkl. Reststoffbewirtschaftung, Energienutzung usw.
-
-<sup>2</sup> Die Nettobetriebskosten gemäss Absatz 1 werden den Verbandsgemeinden und Privatanlieferern bzw. den Betreibern der Abwasserreinigungsanlage wie folgt belastet:
-
-- a. für die Abfallverbrennungsanlage: nach Tonnen der angelieferten Abfallmenge;
-- b. für die Klärschlamm-Entsorgungsanlage: nach Tonnen der angelieferten Klärschlammmenge. Zur Abgeltung der Bereitschaftskosten wird ein Anteil unabhängig von der Klärschlamm-Anlieferung nach Einwohnerzahl gemäss Artikel 25 Buchstabe b in Rechnung gestellt.
-
-<sup>3</sup> Die Verbandsgemeinden und Privatanlieferer bzw. die Betreiber der Abwasserreinigungsanlagen haben aufgrund der Abfall- bzw. Klärschlammmengen monatliche Zahlungen zu leisten. Die Zahlungsfrist beträgt 30 Tage.
-
-### Art. 27 Verzicht auf Abgaben <a id="art-27"></a>
+### Art. 25 Verzicht auf Abgaben <a id="art-25"></a>
 
 <sup>1</sup> Die Standortgemeinde verzichtet gegenüber dem Verband auf die Erhebung aller Abgaben, von denen öffentlich-rechtliche Körperschaften befreit sind.
 
 ## 4. Rechtsschutz und Aufsicht
 
-### Art. 28 Rechtsschutz <a id="art-28"></a>
+### Art. 26 Rechtsschutz und Aufsicht <a id="art-26"></a>
 
-<sup>1</sup> Der Rechtsschutz und die Aufsicht über den Verband richten sich nach den Bestimmungen der interkantonalen Vereinbarung über den Zweckverband für die Kehrichtbeseitigung im Linthgebiet der Kantone Glarus, Schwyz und St. Gallen.
+<sup>1</sup> Der Rechtsschutz und die Aufsicht über den Verband richten sich nach den Bestimmungen der Interkantonalen Vereinbarung über den Zweckverband für die Kehrichtbeseitigung im Linthgebiet der Kantone Glarus, Schwyz und St. Gallen[^art_26-1].
 
-## 5. Kündigungs- und Liquidationsbestimmungen
+[^art_26-1]: GS [VIII B/3/1](https://gesetze.gl.ch/data/VIII-B.3.1/de)
 
-### 5.1. Austritt aus dem Verband
+## 5. Übergangs-, Kündigungs- und Liquidationsbestimmungen
 
-#### Art. 29 <a id="art-29"></a>
+### Art. 27 Finanzierung bestehender Klärschlammentsorgungsanlagen <a id="art-27"></a>
 
-<sup>1</sup> Eine Verbandsgemeinde kann, unter Vorbehalt von Artikel 11 Buchstabe o, in begründeten Fällen und unter Einhaltung einer Kündigungsfrist von zwei Jahren aus dem Verband austreten.
+<sup>1</sup> Die Amortisation der bestehenden Klärschlammentsorgungsanlagen wird gemäss genehmigtem Finanzierungsplan weitergeführt. Die vorzeitige Amortisation durch die Vertragspartner ist möglich.
+
+### Art. 28 Zusammenschluss von Gemeinden <a id="art-28"></a>
+
+<sup>1</sup> Die Stimmrechtsverhältnisse der Verbandsgemeinden werden durch Gemeindefusionen, die nach dem 1. Juli 2007 stattfinden, nicht verändert.
+
+<sup>2</sup> Bei der Zusammenlegung von Gemeinden gehen die Abgeordnetenstimmen der fusionierenden Gemeinden im bisherigen Umfang auf das neue Gemeinwesen über.
+
+<sup>3</sup> Ebenso bleiben den neuen Gemeinwesen die Gemeindestimmen der fusionierenden Gemeinden erhalten.
+
+### Art. 29 Austritt <a id="art-29"></a>
+
+<sup>1</sup> Eine Verbandsgemeinde kann in begründeten Fällen und unter Einhaltung einer Kündigungsfrist von zwei Jahren aus dem Verband austreten.
 
 <sup>2</sup> Die austretende Verbandsgemeinde hat keinen Anspruch auf einen Anteil am Verbandsvermögen. Sie haftet für rechtskräftig eingegangene Verpflichtungen des Verbandes, die während ihrer Mitgliedschaft entstanden sind.
 
-### 5.2. Auflösung
-
-#### Art. 30 <a id="art-30"></a>
+### Art. 30 Auflösung <a id="art-30"></a>
 
 <sup>1</sup> Der Verband kann aufgelöst werden, wenn seine Aufgaben erfüllt sind oder anderweitig wahrgenommen werden.
 
@@ -290,74 +289,57 @@ Wo in den Bestimmungen dieser Statuten die männliche Bezeichnung verwendet wird
 <sup>3</sup> Im Auflösungsbeschluss sind zu regeln:
 
 - a. die Verwendung des Verbandsvermögens;
-- b. die Haftung der Verbandsgemeinden für die Verpflichtungen des Verbandes. Die Liquidationsanteile der Verbandsgemeinden sind entsprechend ihrer Beteiligung an den Bau- und Anschaffungskosten festzusetzen.
+- b. die Haftung der Verbandsgemeinden für die Verpflichtungen des Verbandes.
 
-## 6. Schluss- und Übergangsbestimmungen
+<sup>4</sup> Die Liquidationsanteile bzw. die Haftungsquoten der Verbandsgemeinden sind auf Grund der von diesen in den zehn Jahren vor der Auflösung angelieferten Abfallmengen anteilmässig festzulegen.
 
-### Art. 31 Abänderung der Verbandsstatuten <a id="art-31"></a>
+## 6. Schlussbestimmungen
 
-<sup>1</sup> Die Änderung dieser Statuten bedarf der Zustimmung von zwei Dritteln der Abgeordnetenstimmen sowie von zwei Dritteln der Verbandsgemeinden.
+### Art. 31 Statutenänderung <a id="art-31"></a>
 
-### Art. 32 Inkrafttreten <a id="art-32"></a>
+<sup>1</sup> Die Änderung dieser Statuten bedarf der Zustimmung von zwei Dritteln der Abgeordnetenstimmen sowie von zwei Dritteln der Verbandsgemeinden. Vorbehalten bleibt Absatz 2.
 
-<sup>1</sup> Diese neuen Statuten ersetzen die bisherigen Statuten des Verbandes vom 26. Januar 1974 und treten nach rechtskräftiger Beschlussfassung durch die Abgeordnetenversammlung und zwei Drittel der Verbandsgemeinden sowie der Genehmigung durch die zuständigen Behörden der Kantone Glarus, Schwyz und St. Gallen in Kraft.[^art_32-1]
+<sup>2</sup> Soweit sich durch eine Fusion von Verbandsgemeinden eine Änderung der Zusammensetzung des Verbandes ergibt, wird Artikel 1 der Statuten durch einfachen Beschluss der Abgeordnetenversammlung angepasst.
 
-[^art_32-1]: Die Statuten wurden genehmigt vom Regierungsrat des Kantons Glarus am 4. September 1995 vom Baudepartement des Kantons St.Gallen am 20. September 1995 vom Regierungsrat des Kantons Schwyz am 26. September 1995
+### Art. 32 Inkrafttreten, Vollzug <a id="art-32"></a>
 
-## A1. Anhang 1: Abfall-Annahmeliste
+<sup>1</sup> Diese Statuten ersetzen die Statuten vom 4. Mai 1994.
 
-### Art. A1-1
+<sup>2</sup> Sie treten nach der Genehmigung von zwei Dritteln der Abgeordnetenstimmen und zwei Dritteln der Verbandsgemeinden[^art_32-1], ferner nach der Genehmigung durch die Regierungsräte der Kantone Glaus und Schwyz sowie durch das Baudepartement des Kantons St. Gallen in Kraft[^art_32-2].
 
-<sup>1</sup> Der Verband ist, soweit sich seine Anlagen dazu eignen, verpflichtet,in der Kehrichtverbrennungsanlage Niederurnen folgende Abfälle anzunehmen:
+<sup>3</sup> Diese Statuten werden ab 1. Juli 2007 angewendet.
 
-- a. Siedlungsabfälle gemäss Artikel 3 TVA;
-- b. brennbare Abfälle aus Industrie, Gewerbe und von Baustellen, soweit sie keine Sonderabfälle gemäss Verordnung über den Verkehr mit Sonderabfällen (VVS) sind;
-- c. Sonderabfälle gemäss VVS, deren Annahme von der zuständigen Amtsstelle des Kantons Glarus, gestützt auf Artikel 40 TVA, bewilligt wurde.
+[^art_32-1]: Alle 54 Verbandsgemeinden haben im Zeitraum Oktober 2006 bis März 2007 diesen Statuten zugestimmt.
+[^art_32-2]: Die Statuten wurden genehmigt vom Baudepartement des Kantons St. Gallen am 22. Mai 2007, vom Regierungsrat des Kantons Glarus am 12. Juni 2007, vom Regierungsrat des Kantons Schwyz am 27. Juni 2007.
 
-<sup>2</sup> Der Verband ist verpflichtet, entwässerten Klärschlamm zur Entsorgung zu übernehmen, sobald sich seine Anlagen dazu eignen. Die Finanzierung der Bau- und Betriebskosten obliegt den ARA-Betreibern.
+## A1. Anhang 1: Finanzbefugnisse der Verbandsorgane
 
-<sup>3</sup> Von der Annahme ausgeschlossen sind nichtbrennbare Abfälle, starke Gifte, explosive und besonders feuergefährliche Stoffe sowie alle die Gesundheit des Betriebspersonals und den Bestand der Anlage gefährdenden Materialien.
+### Art. A1-1 Finanzbefugnisse der Verbandsorgane
 
-<sup>4</sup> Die Betriebsleitung kann die Übernahme von Materialien und Stoffen, die sich ohne grossen Aufwand wiederverwenden oder wiederverwerten lassen, verweigern.
+<sup>1</sup> Neue Ausgaben:
 
-<sup>5</sup> Die Betriebsleitung kann auf Kosten des Anlieferers Analysen von Abfällen und Sonderabfällen verlangen oder selbst durchführen.
+| Gegenstand | Betriebskommission (brutto, Fr.) | Abgeordnetenversammlung (brutto, Fr.) | Verbandsgemeinden (brutto, Fr.) |
+|---|---|---|---|
+| einmalige pro Jahr | bis 500 000 | über 500 000 bis 7 000 000 | über 7 000 000 |
+| wiederkehrende pro Fall | bis 20 000 | über 20 000 bis 200 000 | über 200 000 |
 
-## A2. Anhang 2: Finanzbefugnisse
+<sup>2</sup> Gebundene Ausgaben:
 
-### Art. A2-1
+| Gegenstand | Betriebskommission (brutto, Fr.) | Abgeordnetenversammlung (brutto, Fr.) |
+|---|---|---|
+| gebundene Ausgaben gemäss Art. 23 der Statuten/Nachtragskredite | wenn nicht im Budget: abschliessend | durch Genehmigung des Budgets |
 
-<sup>1</sup> Neue Ausgaben (brutto, Fr.):
+<sup>3</sup> Zusatzkredite:
 
-- a. einmalige pro Jahr:
-  - 1. Betriebskommission: bis 500'000;
-  - 2. Abgeordnetenversammlung: über 500'000 bis 3'000'000, bei über 2'000'000 2/3 der Stimmen erforderlich;
-  - 3. Verbandsgemeinden: über 3'000'000, Zustimmung von 2/3 der Verbandsgemeinden erforderlich.
-- b. wiederkehrende pro Fall:
-  - 1. Betriebskommission: bis 20'000;
-  - 2. Abgeordnetenversammlung: über 20'000 bis 100'000;
-  - 3. Verbandsgemeinden: über 100'000, Zustimmung von 2/3 der Verbandsgemeinden erforderlich.
+| Gegenstand | Betriebskommission (brutto, Fr.) | Abgeordnetenversammlung (brutto, Fr.) | Verbandsgemeinden (brutto, Fr.) |
+|---|---|---|---|
+| teuerungsbedingte | abschliessend |  |  |
+| nicht teuerungsbedingte | bis 20 % des ursprünglichen Kredites, jedoch maximal 500 000 | bis maximal 2 000 000, soweit nicht die Betriebskommission abschliessend zuständig ist | soweit nicht die Betriebskommission oder die Abgeordnetenversammlung abschliessend zuständig ist |
 
-<sup>2</sup> Gebundene Ausgaben gemäss Artikel 23 der Statuten (brutto, Fr.):
-
-- a. Betriebskommission:
-  - 1. im Rahmen des Budgets;
-  - 2. wenn nicht im Budget: abschliessend.
-- b. Abgeordnetenversammlung: durch Genehmigung des Budgets.
-
-<sup>3</sup> Nachtragskredite (brutto, Fr.):
-
-- a. teuerungsbedingte: Betriebskommission abschliessend
-- b. nicht teuerungsbedingte:
-  - 1. Betriebskommission: bis 20 Prozent des ursprünglichen Kredites, jedoch maximal 500'000;
-  - 2. Abgeordnetenversammlung: bis maximal 1'000'000, soweit nicht die Betriebskommission abschliessend zuständig ist;
-  - 3. Verbandsgemeinden: soweit nicht die Betriebskommission oder die Abgeordnetenversammlung abschliessend zuständig ist.
-
-Genehmigt an der Abgeordnetenversammlung vom 4. Mai 1994.
-
-SBE VI/2 106
+SBE 2024 20
 
 ## Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 04.05.1994 | 26.09.1995 | Erlass | Erstfassung | SBE VI/2 106 |
+| 26.06.2006 | 01.07.2007 | Erlass | Erstfassung | SBE 2024 20 |
