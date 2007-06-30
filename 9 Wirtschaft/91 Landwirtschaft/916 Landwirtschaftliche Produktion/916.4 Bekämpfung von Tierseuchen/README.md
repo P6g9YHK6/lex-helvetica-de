@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20tierischen%20Nebenprodukten%20%28VTNP%29.md) | Verordnung vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten (VTNP) | VTNP | 2004-07-01 | 2007-07-01 ([AS 2007 2711](https://fedlex.data.admin.ch/eli/oc/2007/358)) |
 | [916.443.10](916.443.10%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29.md) | Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 2007-05-01 | 2007-07-01 ([AS 2007 1847](https://fedlex.data.admin.ch/eli/oc/2007/269)) |
 | [916.443.106](916.443.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kontrolle%20der%20Ein-%20und%20Durchfuhr%20von%20Tieren%E2%80%A6%20%28EDAV-Kontrollverordnung%29.md) | Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung) |  | 2007-07-01 | 2007-07-01 ([AS 2007 2717](https://fedlex.data.admin.ch/eli/oc/2007/359)) |
+| [916.443.12](916.443.12%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Durchfuhr%20von%20Tieren%20aus%20Drittstaaten%20im%20Luftverkehr%20%28EDTV%29.md) | Verordnung vom 18. April 2007 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr (EDTV) | EDTV | 2007-07-01 | 2007-07-01 ([AS 2007 2743](https://fedlex.data.admin.ch/eli/oc/2007/360)) |
 | [916.443.40](916.443.40%20Verordnung%20des%20BVET%20%281-06%29%20%C3%BCber%20vor%C3%BCbergehende%20Massnahmen%20an%20der%20Grenze%20zur%20Bek%C3%A4mpfung%E2%80%A6.md) | Verordnung des BVET (1/06) vom 16. März 2006 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest |  | 2006-04-04 | 2007-03-06 ([AS 2007 583](https://fedlex.data.admin.ch/eli/oc/2007/114)) |
 | [916.443.41](916.443.41%20Verordnung%20des%20BVET%20%282-06%29%20%C3%BCber%20vor%C3%BCbergehende%20Massnahmen%20bei%20der%20Ein-%20und%20Durchfuhr%E2%80%A6.md) | Verordnung des BVET (2/06) vom 16. März 2006 über vorübergehende Massnahmen bei der Ein- und Durchfuhr von Nutzgeflügel und von diesem stammenden Produkten aus Frankreich und den Niederlanden |  | 2006-04-04 | 2006-04-04 ([AS 2006 1087](https://fedlex.data.admin.ch/eli/oc/2006/193)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2007-04-01 ([AS 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
