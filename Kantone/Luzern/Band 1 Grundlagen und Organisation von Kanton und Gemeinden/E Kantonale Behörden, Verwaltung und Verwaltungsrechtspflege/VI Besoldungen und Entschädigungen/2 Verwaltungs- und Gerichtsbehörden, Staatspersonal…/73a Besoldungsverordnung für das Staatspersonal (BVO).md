@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -17,7 +17,7 @@ vom 24. September 2002<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 33, 34, 35 Absatz 1, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001 <sup>1</sup>   und § 3 der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 <sup>2</sup>  ,
+gestützt auf die §§ 25 Absatz 4, 27, 32, 33, 34, 35 Absatz 1, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001 <sup>1</sup>    und § 3 der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 <sup>2</sup>   ,
 
 auf Antrag des Finanzdepartementes,
 
@@ -41,7 +41,7 @@ I. Allgemeine Bestimmungen
 
 ## § 3 <sup>Abrechnungen</sup> <a id="art-3"></a>
 
-<sup>1</sup> Werden der Lohn, die Vergütungen oder die Spesen aufgrund der tatsächlich entstandenen Aufwendungen berechnet, hat die oder der Angestellte die entsprechenden Abrechnungen und Belege nach den Weisungen der zuständigen Behörde spätestens sechs Monate nach der Aufwendung einzureichen. § 17 der Personalverordnung <sup>3</sup>   bleibt vorbehalten.
+<sup>1</sup> Werden der Lohn, die Vergütungen oder die Spesen aufgrund der tatsächlich entstandenen Aufwendungen berechnet, hat die oder der Angestellte die entsprechenden Abrechnungen und Belege nach den Weisungen der zuständigen Behörde spätestens sechs Monate nach der Aufwendung einzureichen. § 17 der Personalverordnung <sup>3</sup>    bleibt vorbehalten.
 
 <sup>2</sup> Die vorgesetzte Person prüft die Abrechnungen und leitet sie mit ihrem Antrag an die zuständige Behörde weiter.
 
@@ -87,7 +87,7 @@ II. Besoldungen
 
 <sup>5</sup> Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren berufliche Tätigkeit gemäss § 3 der Besoldungsordnung nicht einer Lohnklasse zugeordnet ist.
 
-<sup>6</sup> Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Das Personalamt erlässt Weisungen dazu.
+<sup>6</sup> Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal <sup>3a</sup>    erlässt Weisungen dazu.
 
 ## § 7 <sup>Lohnband</sup> <a id="art-7"></a>
 
@@ -107,7 +107,7 @@ b.   frühere berufliche Erfahrung bei Wiedereinstieg in den Beruf,
 
 c.    ausserberufliche Erfahrung wie namentlich aus Familienarbeit oder Freiwilligenarbeit.
 
-<sup>3</sup> Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre in Lohnklassen unterhalb der für die Funktion vorgesehenen Lohnklasse eingereiht werden. <sup>3a</sup>
+<sup>3</sup> Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre in Lohnklassen unterhalb der für die Funktion vorgesehenen Lohnklasse eingereiht werden. <sup>3b</sup>
 
 ## § 9 <sup>Überprüfung der Lohnfestlegung</sup> <a id="art-9"></a>
 
@@ -163,7 +163,7 @@ IV. Vergütungen
 
 <sup>2</sup> Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen zusprechen.
 
-<sup>3</sup> Die Departemente, die Staatskanzlei und die Gerichte können Vergütungen für gleichartige Tätigkeiten von Gruppen von Angestellten durch Weisung festlegen. Zuvor ist die Stellungnahme des Personalamtes einzuholen.
+<sup>3</sup> Die Departemente, die Staatskanzlei und die Gerichte können Vergütungen für gleichartige Tätigkeiten von Gruppen von Angestellten durch Weisung festlegen. Zuvor ist die Stellungnahme der Dienststelle Personal einzuholen.
 
 ## § 17 <sup>Vergütung für Überstunden</sup> <a id="art-17"></a>
 
@@ -209,11 +209,11 @@ V. Spesenersatz
 
 <sup>1</sup> Die Angestellten haben nach Massgabe der nachfolgenden Bestimmungen Anspruch auf Ersatz der Spesen, die sie zur Erfüllung ihrer Dienstpflicht notwendigerweise tätigen müssen. Die Spesen werden grundsätzlich aufgrund der tatsächlichen, abgerechneten Auslagen vergütet.
 
-<sup>2</sup> Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch Weisung einen pauschalen Spesenersatz festlegen. Zuvor ist die Stellungnahme des Personalamtes einzuholen.
+<sup>2</sup> Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch Weisung einen pauschalen Spesenersatz festlegen. Zuvor ist die Stellungnahme der Dienststelle Personal einzuholen.
 
 <sup>3</sup> Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spesenersatz zusprechen.
 
-<sup>4</sup> Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Das Personalamt erlässt dazu eine Wegleitung.
+<sup>4</sup> Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die Dienststelle Personal erlässt dazu eine Wegleitung.
 
 ## § 23 <sup>Ersatz der Kosten für die öffentlichen Verkehrsmittel</sup> <a id="art-23"></a>
 
@@ -291,7 +291,7 @@ VI. Bewertung und Verrechnung von Naturalleistungen
 
 ## § 31 <sup>Mietwert der Dienstwohnung</sup> <a id="art-31"></a>
 
-Das Personalamt legt nach Rücksprache mit dem kantonalen Amt für Hochbauten und Immobilien <sup>4a</sup>   den Mietwert der Dienstwohnungen periodisch fest. Es berücksichtigt den Marktwert und allfällige Nachteile, die mit der Benützung der Dienstwohnung verbunden sind.
+Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien <sup>4a</sup>    den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den Marktwert und allfällige Nachteile, die mit der Benützung der Dienstwohnung verbunden sind.
 
 VII. Verschiedenes
 
@@ -319,7 +319,7 @@ Die bis zum 31. Dezember 1989 anrechenbaren Dienstjahre werden nach dem bis zu d
 
 <sup>1</sup> Stirbt eine Angestellte oder ein Angestellter, wird die Besoldung mit den Sozialzulagen für den Sterbemonat, mindestens aber 5000 Franken ausgerichtet. Bei Angestellten im Teilpensum bemisst sich diese Leistung nach dem Beschäftigungsgrad.
 
-<sup>2</sup> Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten. <sup>4b</sup>
+<sup>2</sup> Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten.<sup>4b</sup>
 
 ## § 36 <sup>Bezug der Sozialversicherungsprämien</sup> <a id="art-36"></a>
 
@@ -331,7 +331,7 @@ Die Prämien für die Nichtberufsunfallversicherung werden von den Angestellten 
 
 ## § 38 <sup>Abtretung und Verpfändung von Besoldungsforderungen</sup> <a id="art-38"></a>
 
-<sup>1</sup> Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 <sup>5</sup>   unpfändbaren Betrag fest.
+<sup>1</sup> Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 <sup>5</sup>    unpfändbaren Betrag fest.
 
 <sup>2</sup> Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung anderer Verbindlichkeiten sind nichtig.
 
@@ -345,11 +345,15 @@ VIII. Schlussbestimmungen
 
 ## § 40 <sup>Aufhebung eines Erlasses</sup> <a id="art-40"></a>
 
-Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989 <sup>6</sup>   wird aufgehoben.
+Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989 <sup>6</sup>    wird aufgehoben.
 
 ## Anhang 1
 
 ## Anhang 3
+
+## 1
+
+## 2
 
 ### § 41 <sup>Inkrafttreten</sup> <a id="art-41"></a>
 
@@ -371,13 +375,15 @@ Der Staatsschreiber: Viktor Baumeler * G 2002 379
 
 3 G 2002 342 (SRL Nr. 52). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-3a Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 415).
+3a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
+
+3b Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 415).
 
 4 SRL Nr. 885. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-4a Gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 23. September 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde die Bezeichnung «Liegenschaftsverwaltung» durch «Amt für Hochbauten und Immobilien» ersetzt.
+4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 
-4b Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2007 377).
+4b Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
 5 SR 281.1
 
@@ -2372,7 +2378,7 @@ Finanzdepartement
 - Vizepräsident oder Vizepräsidentin der Fr.   70.–/Stunde Schlichtungsstelle
 - Mitglieder der Schlichtungsstelle Fr.   60.–/Stunde
 
-Justiz-, Gemeinde- und Kulturdepartement
+Justiz- und Sicherheitsdepartement <sup>1</sup>
 
 - Präsident oder Präsidentin der Fr.   80.–/Stunde Schlichtungsbehörde
 - Vizepräsident oder Vizepräsidentin der Fr.   70.–/Stunde Schlichtungsbehörde – Mitglieder der Schlichtungsbehörde
@@ -2387,15 +2393,17 @@ Gesundheits- und Sozialdepartement
 - Amtstierarzt oder Amtstierärztin und deren Fr.   90.–/Stunde Stellvertretung für amtliche Tätigkeiten und Sitzungen
 - Schatzungsexperte oder Fr.   50.–/Stunde Schatzungsexpertin in der Tierseuchenbekämpfung
 - Bieneninspektor oder Bieneninspektorin Fr.   40.–/Stunde für amtliche Tätigkeiten inklusive Sitzungen mit Ausnahme des Ausstellens von Verkehrsscheinen
+- Präsident oder Präsidentin der Fr.   80.–/Stunde <sup>2</sup> Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen Fr.   60.–/Stunde <sup>2</sup>
+- Mitglieder der Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen
 
-Wirtschaftsdepartement
+Bau-, Umwelt- und Wirtschaftsdepartement <sup>1</sup>
 
 - Viehwirtschaftsberater oder Fr.   45.–/Stunde Viehwirtschaftsberaterin
 - Präsident oder Präsidentin der Fr.   60.–/Stunde Bodenrechtskommission
 - Mitglieder der Bodenrechtskommission Fr.   50.–/Stunde
-- Sekretär oder Sekretärin der Fr.   55.–/Stunde Bodenrechtskommission sowie deren Stellvertretung
-- Präsident oder Präsidentin der Fr.   60.–/Stunde Kostenverteilerkommission für Landzusammenlegungen
-- Sekretär oder Sekretärin der Fr.   55.–/Stunde Kostenverteilerkommission für Landzusammenlegungen – Sekretär oder Sekretärin der Fr.   55.–/Stunde Schätzungskommission für die Zusammenlegung von Land und Wald
+- Sekretär oder Sekretärin der Fr.   55.–/Stunde Bodenrechtskommission sowie deren Stellvertretung – Präsident oder Präsidentin der Kostenverteilerkommission für Landzusammenlegungen
+- Sekretär oder Sekretärin der Fr.   55.–/Stunde Kostenverteilerkommission für Landzusammenlegungen
+- Sekretär oder Sekretärin der Fr.   55.–/Stunde Schätzungskommission für die Zusammenlegung von Land und Wald
 
 Gerichte
 
@@ -2413,12 +2421,14 @@ Gerichte
 - Mitglieder der Jugendgerichte, die nicht Fr.   65.–/Stunde vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören
 - Ersatzmitglieder der Jugendgerichte, die Fr.   65.–/Stunde nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören
 - Vizepräsident oder Vizepräsidentin des Fr.   75.–/Stunde Arbeitsgerichts
-- Fachrichter oder Fachrichterin des Fr.   65.–/Stunde Arbeitsgerichts
-- Mitglieder der kantonalen Fr. 100.–/Stunde Schätzungskommission nach Enteignungsgesetz
-- Sekretär oder Sekretärin der kantonalen Fr.   65.–/Stunde Schätzungskommission nach Enteignungsgesetz – Präsident oder Präsidentin der Kommission für bäuerliches Erbrecht
+- Fachrichter oder Fachrichterin des Fr.   65.–/Stunde Arbeitsgerichts – Mitglieder der kantonalen Fr. 100.–/Stunde Schätzungskommission nach Enteignungsgesetz
+- Sekretär oder Sekretärin der kantonalen Fr.   65.–/Stunde Schätzungskommission nach Enteignungsgesetz
+- Präsident oder Präsidentin der Fr.   60.–/Stunde Kommission für bäuerliches Erbrecht
 - Mitglieder der Kommission für Fr.   50.–/Stunde bäuerliches Erbrecht
 
-Die Erhaltung der Kaufkraft dieser Lohnansätze wird aufgrund des Indexstandes November 2002 gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100) berechnet. Anhang 4
+Die Erhaltung der Kaufkraft dieser Lohnansätze wird aufgrund des Indexstandes November 2002 gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100) berechnet.
+
+Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). Anhang 4
 
 Vergütungen für besondere Arbeitsleistungen gemäss § 2 1 der Besoldungsverordnung
 
@@ -2471,6 +2481,7 @@ Kommissionen mit beratender Tätigkeit Fr. 40.–/Stunde Kommissionen mit Entsch
 | 3. | Änderung | 22. 11. 05 | — | G 2005 415 | § 8 | geändert |
 | 4. | Änderung | 11. 4. 06 | — | G 2006 91 | § 1 | geändert |
 | 5. | Änderung | 1. 12. 06 | — | G 2006 377 | § 35 | geändert |
+| 6. | Änderung | 14. 10. 08 | — | G 2008 375 | §§ 15, 32, Anhang 3 | geändert |
 
 2\. Umschreibung der Funktionen
 

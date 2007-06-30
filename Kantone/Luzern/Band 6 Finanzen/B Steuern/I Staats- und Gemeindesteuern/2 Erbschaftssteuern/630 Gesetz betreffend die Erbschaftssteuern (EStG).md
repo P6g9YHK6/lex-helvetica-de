@@ -4,7 +4,7 @@ nr: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 short: "EStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/630"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "1908-05-27"
 in_force_since: "2002-01-01"
@@ -157,7 +157,7 @@ c.    im Falle von § 2c am letzten luzernischen Wohnsitz des Erblassers oder, w
 
 <sup>2</sup> Gegen die Veranlagung des Gemeinderates ist die Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen seinen Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
 
-<sup>3</sup> Der Gemeinderat hat die Veranlagungs- und die Einspracheentscheide auch der kantonalen Steuerverwaltung und dem Regierungsstatthalter zuzustellen. Diese sind zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt. <sup>13</sup>
+<sup>3</sup> Der Gemeinderat hat die Veranlagungs- und die Einspracheentscheide auch der Dienststelle Steuern des Kantons <sup>12a</sup>    und dem Regierungsstatthalter zuzustellen. Diese sind zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt. <sup>13</sup>
 
 <sup>4</sup> Die Rechtsmittelfristen betragen 30 Tage.
 
@@ -165,7 +165,7 @@ c.    im Falle von § 2c am letzten luzernischen Wohnsitz des Erblassers oder, w
 
 <sup>1</sup> Der Regierungsrat erlässt die zur Vollziehung dieses Gesetzes dienenden Verordnungen.
 
-<sup>2</sup> Die kantonale Steuerverwaltung leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Erbschaftssteuerwesen aus. <sup>14</sup>
+<sup>2</sup> Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Erbschaftssteuerwesen aus. <sup>14</sup>
 
 <sup>3</sup> Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare. <sup>14</sup>
 
@@ -212,6 +212,8 @@ Die Sekretäre: C. Fischer, Frz. Jos. Lang * G IX 50
 11 Aufgehoben durch § 1 des G über den Gebührenbezug vom 15. Mai 1945, in Kraft seit dem 1. Juli 1945 (SRL Nr. 680).
 
 12 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40).
+
+12a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 15 und 16 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 
 13 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
