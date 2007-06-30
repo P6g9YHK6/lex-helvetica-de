@@ -2,12 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [641.411](641.411%20Bundesgesetz%20%C3%BCber%20die%20Biersteuer%20%28Biersteuergesetz%2C%20BStG%29.md) | Bundesgesetz vom 6. Oktober 2006 über die Biersteuer (Biersteuergesetz, BStG) | BStG | 2007-07-01 | 2007-07-01 ([AS 2007 2895](https://fedlex.data.admin.ch/eli/oc/2007/385)) |
-| [641.411.1](641.411.1%20Vollziehungsverordnung%20zum%20Bundesratsbeschluss%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Getr%C3%A4nkesteuer.md) | Vollziehungsverordnung vom 27. November 1934 zum Bundesratsbeschluss vom 4. August 1934 über die eidgenössische Getränkesteuer |  | 1935-01-01 | 2007-05-01 ([AS 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
-| [641.413](641.413%20Verordnung%20%C3%BCber%20den%20Ansatz%20der%20Biersteuer.md) | Verordnung vom 25. November 1998 über den Ansatz der Biersteuer |  | 1999-01-01 | 2002-01-01 ([AS 2001 3381](https://fedlex.data.admin.ch/eli/oc/2001/505)) |
+| [641.411.1](641.411.1%20Verordnung%20%C3%BCber%20die%20Biersteuer%20%28Biersteuerverordnung%2C%20BStV%29.md) | Verordnung vom 15. Juni 2007 über die Biersteuer (Biersteuerverordnung, BStV) | BStV | 2007-07-01 | 2007-07-01 ([AS 2007 2909](https://fedlex.data.admin.ch/eli/oc/2007/386)) |
