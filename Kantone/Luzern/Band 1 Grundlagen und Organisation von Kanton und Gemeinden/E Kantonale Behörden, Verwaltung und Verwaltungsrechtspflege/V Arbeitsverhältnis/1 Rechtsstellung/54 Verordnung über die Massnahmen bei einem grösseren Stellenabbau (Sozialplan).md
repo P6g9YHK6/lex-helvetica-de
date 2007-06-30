@@ -4,7 +4,7 @@ nr: "54"
 title: "Verordnung über die Massnahmen bei einem grösseren Stellenabbau"
 short: "Sozialplan"
 link: "https://srl.lu.ch/app/de/texts_of_law/54"
-version_date: "2004-03-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2004-02-10"
 in_force_since: "2004-03-01"
@@ -49,7 +49,9 @@ Der Regierungsrat beschliesst jeweils bei Umstrukturierungen oder Reorganisation
 
 Der Sozialplan findet keine Anwendung, wenn die Betroffenen
 
-a.    in einem befristeten Arbeitsverhältnis stehen; davon ausgenommen sind Lehrpersonen und Fachpersonen der schulischen Dienste, die länger als fünf Jahre ununterbrochen in einem befristeten Arbeitsverhältnis oder Lehrauftrag mit mindestens einem 25-Prozent-Pensum gearbeitet haben, b.   sich bei einem Stellenverlust nicht bei der zuständigen kantonalen Amtsstelle für Arbeitslose anmelden und sich nicht im Sinne der Erlasse zur Arbeitslosenversicherung aktiv bemühen, eine neue Stelle zu finden oder sich neu zu orientieren,
+a.    in einem befristeten Arbeitsverhältnis stehen; davon ausgenommen sind Lehrpersonen und Fachpersonen der schulischen Dienste, die länger als fünf Jahre ununterbrochen in einem befristeten Arbeitsverhältnis oder Lehrauftrag mit mindestens einem 25-Prozent-Pensum gearbeitet haben,
+
+b.   sich bei einem Stellenverlust nicht bei der zuständigen kantonalen Amtsstelle für Arbeitslose anmelden und sich nicht im Sinne der Erlasse zur Arbeitslosenversicherung aktiv bemühen, eine neue Stelle zu finden oder sich neu zu orientieren,
 
 c.    eine zumutbare Arbeitsstelle im Sinne der Erlasse zur Arbeitslosenversicherung beim Kanton oder bei Dritten ausschlagen oder
 
@@ -81,11 +83,11 @@ Zur Erhaltung der Beschäftigung ist die Reduktion der Arbeitspensen zu fördern
 
 <sup>1</sup> Für den Ersatz von austretenden Angestellten und für die Besetzung neu geschaffener Stellen gilt ein besonderes Bewilligungsverfahren. Der Regierungsrat legt fest, für welche Organisationseinheiten und Funktionsbereiche dieses Verfahren zur Anwendung kommt.
 
-<sup>2</sup> Als Bewilligungsorgan wird die Konferenz der Departementssekretäre, erweitert durch eine Vertreterin oder einen Vertreter der obersten Gerichte, eingesetzt. Das Personalamt nimmt mit beratender Stimme an dessen Sitzungen teil.
+<sup>2</sup> Als Bewilligungsorgan wird die Konferenz der Departementssekretäre, erweitert durch eine Vertreterin oder einen Vertreter der obersten Gerichte, eingesetzt. Die Dienststelle Personal <sup>1a</sup>    nimmt mit beratender Stimme an dessen Sitzungen teil.
 
 <sup>3</sup> Vor der Stellenbesetzung mit einer externen Bewerberin oder einem externen Bewerber muss der Nachweis erbracht werden, dass intern keine geeigneten Angestellten gefunden werden konnten.
 
-<sup>4</sup> Das Personalamt erlässt die notwendigen Weisungen.
+<sup>4</sup> Die Dienststelle Personal <sup>1a</sup>    erlässt die notwendigen Weisungen.
 
 <sup>5</sup> Der Regierungsrat kann in besonderen Fällen den zuständigen Departementen, der Staatskanzlei und den obersten Gerichten die Befugnis erteilen, besondere Weisungen zu erlassen und darin ein eigenes Bewilligungsorgan zu bezeichnen. <sup>2</sup>
 
@@ -101,7 +103,7 @@ Der internen Stellenvermittlung dient die zentrale interne Stellenbewirtschaftun
 
 <sup>2</sup> Während der Stellensuche oder der Zeit der beruflichen Neuorientierung haben die Betroffenen Anspruch auf persönliche Betreuung und Beratung.
 
-<sup>3</sup> Die Bereichspersonalleiterinnen und -leiter des Personalamtes oder die zuständigen Personaldienste stehen den Betroffenen als erste Anlaufstellen zur Verfügung. Das Personalamt bezeichnet geeignete Beratungsstellen und Beratungspersonen.
+<sup>3</sup> Die Bereichspersonalleiterinnen und -leiter der Dienststelle Personal oder die zuständigen Personaldienste stehen den Betroffenen als erste Anlaufstellen zur Verfügung. Die Dienststelle Personal bezeichnet geeignete Beratungsstellen und Beratungspersonen.
 
 ## § 11 Qualifizierungsmassnahmen <a id="art-11"></a>
 
@@ -114,6 +116,8 @@ Der internen Stellenvermittlung dient die zentrale interne Stellenbewirtschaftun
 <sup>1</sup> Der finanzielle Beitrag für die Massnahmen gemäss den §§ 10 und 11 beträgt pro Angestellte oder Angestellten maximal 40000 Franken.
 
 <sup>2</sup> Für die Stellensuche sowie für die Teilnahme an Aus- oder Weiterbildungen beziehungsweise Umschulungen ist den Angestellten besoldeter Urlaub zu gewähren.
+
+<sup>4.</sup> Geldwerte Leistungen
 
 ## § 13 Abfindung <a id="art-13"></a>
 
@@ -173,17 +177,17 @@ Für die übrigen Sozialmassnahmen im Zusammenhang mit der Umsetzung des Sozialp
 
 –    zwei Vertreterinnen oder Vertreter der Personalorganisationen,
 
-–    Vorsteherin oder Vorsteher des Personalamtes.
+–    Vorsteherin oder Vorsteher der Dienststelle Personal.
 
-<sup>3</sup> Den Vorsitz des Begutachtungsgremiums hat die Vorsteherin oder der Vorsteher des Personalamtes inne.
+<sup>3</sup> Den Vorsitz des Begutachtungsgremiums hat die Vorsteherin oder der Vorsteher der Dienststelle Personal inne.
 
 <sup>4</sup> Das Begutachtungsgremium tritt nach Bedarf zusammen.
 
 ## § 22 Aufgaben des Begutachtungsgremiums <a id="art-22"></a>
 
-Das Begutachtungsgremium hat folgende Aufgaben:
+Das Begutachtungsgremium hat folgende Aufgaben: a.    Stellungnahme zuhanden des Regierungsrates über die Anwendung des Sozialplans gemäss § 3 sowie das besondere Bewilligungsverfahren bei Stellenbesetzungen gemäss § 8,
 
-a.    Stellungnahme zuhanden des Regierungsrates über die Anwendung des Sozialplans gemäss § 3 sowie das besondere Bewilligungsverfahren bei Stellenbesetzungen gemäss § 8, b.   Antragstellung an den Regierungsrat in Härtefällen gemäss § 18,
+b.   Antragstellung an den Regierungsrat in Härtefällen gemäss § 18,
 
 c.    Stellungnahme im konkreten Einzelfall zuhanden der zuständigen Behörde gemäss § 20,
 
@@ -193,7 +197,7 @@ IV. Schlussbestimmungen
 
 ## § 23 Finanzierung <a id="art-23"></a>
 
-<sup>1</sup> Die Kosten für die Massnahmen des Sozialplans sind durch das Personalamt zu budgetieren.
+<sup>1</sup> Die Kosten für die Massnahmen des Sozialplans sind durch die Dienststelle Personal zu budgetieren.
 
 <sup>2</sup> Für nicht budgetierte Massnahmen des Sozialplans sind Nachtragskredite gemäss Finanzhaushaltgesetz vom 13. September 1977 <sup>9</sup>    anzubegehren. Zuständigkeit und Verfahren richten sich nach den §§ 12 und 13 des Finanzhaushaltgesetzes.
 
@@ -210,6 +214,8 @@ Der Schultheiss: Kurt Meyer
 Der Staatsschreiber: Viktor Baumeler * G 2004 47
 
 1 SRL Nr. 51
+
+1a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 8, 10, 21 und 23 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
 
 2 Eingefügt durch Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
 

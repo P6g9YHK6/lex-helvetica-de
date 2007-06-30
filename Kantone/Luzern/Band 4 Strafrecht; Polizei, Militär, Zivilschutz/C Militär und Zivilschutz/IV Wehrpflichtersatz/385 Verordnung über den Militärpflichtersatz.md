@@ -3,7 +3,7 @@ canton: "LU"
 nr: "385"
 title: "Verordnung über den Militärpflichtersatz"
 link: "https://srl.lu.ch/app/de/texts_of_law/385"
-version_date: "2003-07-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2007-10-30"
 in_force_since: "2003-07-01"
@@ -26,9 +26,9 @@ I. Allgemeine Bestimmungen
 
 ## § 1 Vollzugsbehörde <a id="art-1"></a>
 
-<sup>1</sup> Das Amt für Militär und Zivilschutz <sup>3</sup>    vollzieht unter Mitwirkung der Steuerbehörden und der Sektionschefs das Bundesgesetz über den Militärpflichtersatz.
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug <sup>3</sup>    vollzieht unter Mitwirkung der Steuerbehörden und der Sektionschefs das Bundesgesetz über den Militärpflichtersatz.
 
-<sup>2</sup> Es entscheidet über Einsprachen gegen Veranlagungsverfügungen und über Einsprachen gegen Verfügungen über Ersatzbefreiung oder -ermässigung (Art. 30 des Bundesgesetzes).
+<sup>2</sup> Sie entscheidet über Einsprachen gegen Veranlagungsverfügungen und über Einsprachen gegen Verfügungen über Ersatzbefreiung oder -ermässigung (Art. 30 des Bundesgesetzes).
 
 ## § 2 Aufsichtsbehörde <a id="art-2"></a>
 
@@ -48,19 +48,19 @@ II. Veranlagungsverfahren
 
 ## § 5 Veranlagungsbehörde <a id="art-5"></a>
 
-<sup>1</sup> Die Veranlagung ist unter Mitwirkung der Steuerbehörden durch das Amt für Militär und Zivilschutz vorzunehmen.
+<sup>1</sup> Die Veranlagung ist unter Mitwirkung der Steuerbehörden durch die Dienststelle Militär, Zivilschutz und Justizvollzug vorzunehmen.
 
-<sup>2</sup> Für die Veranlagung der Ersatzpflichtigen im Inland treffen die Sektionschefs nach Weisung des Amtes für Militär und Zivilschutz die nötigen Vorarbeiten. Das Amt für Militär und Zivilschutz kann den Sektionschefs periodisch die Veranlagung der Ersatzpflichtigen in ihrer Sektion oder einzelner Fälle unter seiner Aufsicht übertragen.
+<sup>2</sup> Für die Veranlagung der Ersatzpflichtigen im Inland treffen die Sektionschefs nach Weisung der Dienststelle Militär, Zivilschutz und Justizvollzug die nötigen Vorarbeiten. Die Dienststelle Militär, Zivilschutz und Justizvollzug kann den Sektionschefs periodisch die Veranlagung der Ersatzpflichtigen in ihrer Sektion oder einzelner Fälle unter ihrer Aufsicht übertragen.
 
 ## § 6 Register der Ersatzpflichtigen im Inland <a id="art-6"></a>
 
 <sup>1</sup> Das Register für das Inland (Art. 24 der eidg. Vollziehungsverordnung) ist sektionsweise durch die Sektionschefs zu führen und von diesen zu Beginn jedes Veranlagungsjahres mit der Stammkontrolle zu vergleichen.
 
-<sup>2</sup> Das Amt für Militär und Zivilschutz übt anhand eines Doppels der Registerkarten die Kontrolle aus. Beim Sektionschef von Luzern erfolgt diese Kontrolle anhand des Originalregisters.
+<sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug übt anhand eines Doppels der Registerkarten die Kontrolle aus. Beim Sektionschef von Luzern erfolgt diese Kontrolle anhand des Originalregisters.
 
 ## § 7 Register der landesabwesenden Wehrpflichtigen <a id="art-7"></a>
 
-Das Register über die im Kanton heimatberechtigten Wehrpflichtigen, die bei einem Konsulat militärisch angemeldet sind oder im Ausland Wohnsitz haben (Art. 25 der eidg. Vollziehungsverordnung), wird durch das Amt für Militär und Zivilschutz geführt.
+Das Register über die im Kanton heimatberechtigten Wehrpflichtigen, die bei einem Konsulat militärisch angemeldet sind oder im Ausland Wohnsitz haben (Art. 25 der eidg. Vollziehungsverordnung), wird durch die Dienststelle Militär, Zivilschutz und Justizvollzug geführt.
 
 ## § 8 Ermittlung der Steuerfaktoren <a id="art-8"></a>
 
@@ -82,7 +82,7 @@ b.   die Eröffnung sowie das Ergebnis eines Nachsteuerverfahrens für die Wehr-
 
 ## § 10 Akteneinsicht <a id="art-10"></a>
 
-Die Gemeinde-Steuerämter und die kantonale Steuerverwaltung gewähren der Veranlagungsbehörde insbesondere bei den besondern Fällen nach § 9 dieser Verordnung sowie bei Einsprachen gegen Veranlagungsverfügungen für die Ersatzabgabe Akteneinsicht.
+Die Gemeinde-Steuerämter und die Dienststelle Steuern des Kantons <sup>9</sup>    gewähren der Veranlagungsbehörde insbesondere bei den besondern Fällen nach § 9 dieser Verordnung sowie bei Einsprachen gegen Veranlagungsverfügungen für die Ersatzabgabe Akteneinsicht.
 
 ## § 11 Veranlagung unter Vorbehalt <a id="art-11"></a>
 
@@ -98,13 +98,13 @@ III. Bezugsverfahren
 
 a.    für die Ersatzabgaben der Ersatzpflichtigen im Inland (Art. 24 der eidg. Vollziehungsverordnung) der Sektionschef am Ort der inländischen Anmeldung,
 
-b.   für die Ersatzabgaben der landesabwesenden Wehrpflichtigen (Art. 25 der eidg. Vollziehungsverordnung) das Amt für Militär und Zivilschutz.
+b.   für die Ersatzabgaben der landesabwesenden Wehrpflichtigen (Art. 25 der eidg. Vollziehungsverordnung) die Dienststelle Militär, Zivilschutz und Justizvollzug.
 
 <sup>2</sup> Der Bezugsbehörde obliegen alle Aufgaben des Bezugsverfahrens, soweit sie nicht im Bundesgesetz, in der eidg. Vollziehungsverordnung oder in dieser Verordnung ausdrücklich einer andern Behörde vorbehalten sind.
 
 ## § 13 Besondere Massnahmen <a id="art-13"></a>
 
-<sup>1</sup> Das Amt für Militär und Zivilschutz ist zuständig:
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug ist zuständig:
 
 a.    für die Veranlassung von Sicherstellungsverfügungen und Arrestbefehlen (Art. 36 des Bundesgesetzes und Art. 58 und 59 der eidg. Vollziehungsverordnung),
 
@@ -114,15 +114,15 @@ c.    für die Einleitung der Schuld- oder Arrestbetreibung gegen Ersatzpflichti
 
 d.   für die Erteilung von Weisungen betreffend Passsperre (Art. 35 des Bundesgesetzes und Art. 56 Abs. 1 und 2 der eidg. Vollziehungsverordnung).
 
-<sup>2</sup> Die Sektionschefs reichen dem Amt für Militär und Zivilschutz unter Beilage aller Unterlagen ihre Anträge ein, sobald Massnahmen im Sinne von Abs. 1 notwendig sind.
+<sup>2</sup> Die Sektionschefs reichen der Dienststelle Militär, Zivilschutz und Justizvollzug unter Beilage aller Unterlagen ihre Anträge ein, sobald Massnahmen im Sinne von Abs. 1 notwendig sind.
 
 ## § 14 Meldung von Erbfällen <a id="art-14"></a>
 
-<sup>1</sup> Die Gemeindekanzleien (Teilungsämter) melden dem Amt für Militär und Zivilschutz jeden in der Gemeinde eingetretenen Erbfall, bei dem einem im wehrpflichtigen Alter stehenden Landesabwesenden in der Schweiz liegendes Vermögen anfällt, sobald die Erben ermittelt sind (Art. 15 Abs. 2 der eidg. Vollziehungsverordnung).
+<sup>1</sup> Die Gemeindekanzleien (Teilungsämter) melden der Dienststelle Militär, Zivilschutz und Justizvollzug jeden in der Gemeinde eingetretenen Erbfall, bei dem einem im wehrpflichtigen Alter stehenden Landesabwesenden in der Schweiz liegendes Vermögen anfällt, sobald die Erben ermittelt sind (Art. 15 Abs. 2 der eidg. Vollziehungsverordnung).
 
 <sup>2</sup> Im Meldeformular sind die Personalien des erbberechtigten Landesabwesenden und des Erblassers sowie Angaben über die vorhandenen Aktiven des Nachlasses und deren Standorte zu erstatten.
 
-<sup>3</sup> Das Amt für Militär und Zivilschutz leitet die Meldungen über erbberechtigte Landesabwesende im wehrpflichtigen Alter, die nicht im Kanton Luzern heimatberechtigt sind, an die Militärpflichtersatzverwaltung des Heimatkantons weiter.
+<sup>3</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug leitet die Meldungen über erbberechtigte Landesabwesende im wehrpflichtigen Alter, die nicht im Kanton Luzern heimatberechtigt sind, an die Militärpflichtersatzverwaltung des Heimatkantons weiter.
 
 ## § 15 Zustellung und Aushändigung von Ausweispapieren für das Ausland <a id="art-15"></a>
 
@@ -132,11 +132,11 @@ d.   für die Erteilung von Weisungen betreffend Passsperre (Art. 35 des Bundesg
 
 ## § 16 Erlassgesuche <a id="art-16"></a>
 
-Gesuche um Erlass von Ersatzabgaben, Mahngebühren, Bussen und Kosten (Art. 37 Abs. 2 des Bundesgesetzes) sind von Ersatzpflichtigen mit Wohnsitz im Inland schriftlich begründet und unter Beilage des Beweismaterials beim zuständigen Sektionschef einzureichen. Der Sektionschef leitet das Gesuch nach Abklärung der persönlichen und finanziellen Verhältnisse des Ersatzpflichtigen mit seinem Bericht und Antrag an das Amt für Militär und Zivilschutz, das darüber entscheidet.
+Gesuche um Erlass von Ersatzabgaben, Mahngebühren, Bussen und Kosten (Art. 37 Abs. 2 des Bundesgesetzes) sind von Ersatzpflichtigen mit Wohnsitz im Inland schriftlich begründet und unter Beilage des Beweismaterials beim zuständigen Sektionschef einzureichen. Der Sektionschef leitet das Gesuch nach Abklärung der persönlichen und finanziellen Verhältnisse des Ersatzpflichtigen mit seinem Bericht und Antrag an die Dienststelle Militär, Zivilschutz und Justizvollzug, die darüber entscheidet.
 
 ## § 17 Rückerstattung der Ersatzabgabe bei Dienstnachholung <a id="art-17"></a>
 
-Gesuche um Rückerstattung der Ersatzabgabe bei Dienstnachholung sind schriftlich beim Sektionschef, der für die Anmeldung zuständig ist, einzureichen. Diese sind unter Beilage des Dienstbüchleins an das Amt für Militär und Zivilschutz weiterzuleiten. Bei Dienstnachholungen, welche den Militärpflichtersatzbehörden auf andere Weise zur Kenntnis gelangen, ist die Rückerstattung von Amtes wegen zu prüfen.
+Gesuche um Rückerstattung der Ersatzabgabe bei Dienstnachholung sind schriftlich beim Sektionschef, der für die Anmeldung zuständig ist, einzureichen. Diese sind unter Beilage des Dienstbüchleins an die Dienststelle Militär, Zivilschutz und Justizvollzug weiterzuleiten. Bei Dienstnachholungen, welche den Militärpflichtersatzbehörden auf andere Weise zur Kenntnis gelangen, ist die Rückerstattung von Amtes wegen zu prüfen.
 
 ## § 18 Kostenlose Amtshilfe <a id="art-18"></a>
 
@@ -144,15 +144,15 @@ Die Mitwirkung der Behörden und Organe des Kantons und der Gemeinden für den M
 
 ## § 19 Strafvollzug <a id="art-19"></a>
 
-<sup>1</sup> Das Amt für Militär und Zivilschutz überweist Straffälle, in denen es die Voraussetzungen der Verhängung einer Freiheitsstrafe als gegeben erachtet, dem zuständigen Amtsstatthalteramt.
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug überweist Straffälle, in denen sie die Voraussetzungen der Verhängung einer Freiheitsstrafe als gegeben erachtet, dem zuständigen Amtsstatthalteramt.
 
-<sup>2</sup> Zur gerichtlichen Beurteilung von Bussenverfügungen des Amtes für Militär und Zivilschutz im Sinne von Art. 44 Abs. 4 des Bundesgesetzes ist das Amtsgericht zuständig.
+<sup>2</sup> Zur gerichtlichen Beurteilung von Bussenverfügungen der Dienststelle Militär, Zivilschutz und Justizvollzug im Sinne von Art. 44 Abs. 4 des Bundesgesetzes ist das Amtsgericht zuständig.
 
 ## § 20 Nachveranlagung <a id="art-20"></a>
 
-<sup>1</sup> Das Amt für Militär und Zivilschutz hat nicht erhobene, zu Unrecht zurückerstattete oder erlassene Ersatzabgaben ohne Rücksicht auf die Strafbarkeit vom Ersatzpflichtigen aufgrund eines neuen Veranlagungsverfahrens zu erheben (Art. 41 Abs. 5 des Bundesgesetzes).
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug hat nicht erhobene, zu Unrecht zurückerstattete oder erlassene Ersatzabgaben ohne Rücksicht auf die Strafbarkeit vom Ersatzpflichtigen aufgrund eines neuen Veranlagungsverfahrens zu erheben (Art. 41 Abs. 5 des Bundesgesetzes).
 
-<sup>2</sup> Die Veranlagung kann in Verbindung mit der durch das Amt für Militär und Zivilschutz durchzuführenden Strafuntersuchung gemäss Art. 44 Abs. 2 des Bundesgesetzes erfolgen. Für die Ermittlung der Einkommensgrundlagen stehen jedoch nur die Massnahmen des ordentlichen Veranlagungsverfahrens zur Verfügung (Art. 26 und 27 des Bundesgesetzes).
+<sup>2</sup> Die Veranlagung kann in Verbindung mit der durch die Dienststelle Militär, Zivilschutz und Justizvollzug durchzuführenden Strafuntersuchung gemäss Art. 44 Abs. 2 des Bundesgesetzes erfolgen. Für die Ermittlung der Einkommensgrundlagen stehen jedoch nur die Massnahmen des ordentlichen Veranlagungsverfahrens zur Verfügung (Art. 26 und 27 des Bundesgesetzes).
 
 <sup>3</sup> In jedem Falle haben Bussenverfügungen und Überweisungen an die Strafverfolgungsbehörden gemäss Art. 44 Abs. 2 des Bundesgesetzes erst zu erfolgen, wenn über die Ersatzpflicht und die Bemessung der Ersatzabgabe eine rechtskräftige Verfügung oder Entscheidung vorliegt (Art. 63 Abs. 2 der eidg. Vollziehungsverordnung).
 
@@ -160,13 +160,13 @@ V. Schlussbestimmungen
 
 ## § 21 Aufhebung bisherigen Rechts <a id="art-21"></a>
 
-Mit dieser Verordnung wird die Verordnung vom 8. Juni 1961 über den Vollzug des Bundesgesetzes vom 12. Juni 1959 über den Militärpflichtersatz und die eidgenössische Vollziehungsverordnung vom 14. Dezember 1959 zum Bundesgesetz über den Militärpflichtersatz <sup>9</sup>    aufgehoben.
+Mit dieser Verordnung wird die Verordnung vom 8. Juni 1961 über den Vollzug des Bundesgesetzes vom 12. Juni 1959 über den Militärpflichtersatz und die eidgenössische Vollziehungsverordnung vom 14. Dezember 1959 zum Bundesgesetz über den Militärpflichtersatz <sup>10</sup>    aufgehoben.
 
 ## § 22 Inkrafttreten <a id="art-22"></a>
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 1980 in Kraft und ist erstmals auf das Ersatzjahr 1979 anwendbar. Sie ist zu veröffentlichen.
+Diese Verordnung tritt rückwirkend auf den 1. Januar 1980 in Kraft und ist erstmals auf das Ersatzjahr 1979 anwendbar. Sie ist zu veröffentlichen. Luzern, 17. März 1980
 
-Luzern, 17. März 1980 Im Namen des Regierungsrates
+Im Namen des Regierungsrates
 
 Der Schultheiss: Mugglin
 
@@ -176,7 +176,7 @@ Der Staatsschreiber: Schwegler * G 1980 54
 
 2 SR 661. 1. Änderung: AS 1979 1740
 
-3 Gemäss Änderung vom 11. Juni 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 1, 5–7, 12–14, 16, 17, 19 und 20 die Bezeichnung «Amt für Militärpflichtersatz» durch «Amt für Militär und Zivilschutz» ersetzt.
+3 Gemäss Änderung vom 17. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 1, 5–7, 12–14, 16, 17, 19 und 20 die Bezeichnung «Amt für Militär und Zivilschutz» durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt.
 
 4 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
@@ -188,4 +188,6 @@ Der Staatsschreiber: Schwegler * G 1980 54
 
 8 SRL Nr. 46
 
-9 V XVI 238
+9 Gemäss Änderung vom 17. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
+
+10  V XVI 238

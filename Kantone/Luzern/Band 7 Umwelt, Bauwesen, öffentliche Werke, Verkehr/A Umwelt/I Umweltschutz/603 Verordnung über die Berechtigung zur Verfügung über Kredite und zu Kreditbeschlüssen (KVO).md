@@ -4,7 +4,7 @@ nr: "603"
 title: "Verordnung über die Berechtigung zur Verfügung über Kredite und zu Kreditbeschlüssen"
 short: "KVO"
 link: "https://www.lexfind.ch/fe/de/tol/9815"
-version_date: "2004-11-30"
+version_date: "2007-07-01"
 type: "Verordnung"
 in_force_since: "2004-11-30"
 source_format: "pdf"
@@ -114,13 +114,13 @@ b.   unter Fr. 250000.– die Departemente.
 
 <sup>1</sup> Zuständig für die Vergabe von Bauarbeiten des Baunebengewerbes sind im Einzelfall
 
-a.    unter Fr. 150000.– das Amt für Hochbauten und Immobilien und die Dienststelle Verkehr und Infrastruktur,
+a.    unter Fr. 150000.– die Dienststelle Immobilien <sup>16a</sup>    und die Dienststelle Verkehr und Infrastruktur,
 
 b.   unter Fr. 250000.– das Bau-, Umwelt- und Wirtschaftsdepartement und das Finanzdepartement.
 
 <sup>2</sup> Zuständig für die Vergabe von Bauarbeiten des Bauhauptgewerbes sind im Einzelfall
 
-a.    unter Fr. 300000.– das Amt für Hochbauten und Immobilien und die Dienststelle Verkehr und Infrastruktur,
+a.    unter Fr. 300000.– die Dienststelle Immobilien <sup>16a</sup>    und die Dienststelle Verkehr und Infrastruktur,
 
 b.   unter Fr. 500000.– das Bau-, Umwelt- und Wirtschaftsdepartement und das Finanzdepartement.
 
@@ -134,9 +134,9 @@ Zuständig für den Erwerb und die Veräusserung von Land bis zum Preis von Fr. 
 
 ## § 12 <sup>19</sup> Sonstige Verpflichtungen des Staates <a id="art-12"></a>
 
-Zuständig für sonstige Verpflichtungen im Einzelfall sind a.    bis zu Fr.   50 000.– die Dienststellen,
+Zuständig für sonstige Verpflichtungen im Einzelfall sind
 
-b.   bis zu Fr. 200 000.– die kantonalen Spitäler <sup>20</sup>   ,
+a.    bis zu Fr.   50 000.– die Dienststellen, b.   bis zu Fr. 200 000.– die kantonalen Spitäler <sup>20</sup>   ,
 
 Unterabsatz c <sup>21</sup>
 
@@ -170,9 +170,9 @@ IV. Schlussbestimmungen
 
 Folgende Erlasse werden geändert:
 
-a.    Vollzugsverordnung zum Armengesetz vom 11. Dezember 1978 <sup>28</sup> § 16 Absatz 2 wird aufgehoben;
+a.    Vollzugsverordnung zum Armengesetz vom 11. Dezember 1978 <sup>28</sup>
 
-b.   Verordnung zum Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten vom 24. April 1972 <sup>29</sup>
+§ 16 Absatz 2 wird aufgehoben; b.   Verordnung zum Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten vom 24. April 1972 <sup>29</sup>
 
 § 5 wird aufgehoben;
 
@@ -210,9 +210,9 @@ Die Verordnung tritt am 1. April 1989 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 24. Februar 1989
 
-Im Namen des Regierungsrates Der Schultheiss: Bühler
+Im Namen des Regierungsrates
 
-Der Staatsschreiber: Baumeler * G 1989 66. Fassung des Titels gemäss Änderung vom 22. August 1995, in Kraft seit dem 1. Oktober 1995 (G 1995 349).
+Der Schultheiss: Bühler Der Staatsschreiber: Baumeler * G 1989 66. Fassung des Titels gemäss Änderung vom 22. August 1995, in Kraft seit dem 1. Oktober 1995 (G 1995 349).
 
 1 SRL Nr. 600
 
@@ -246,6 +246,8 @@ Der Staatsschreiber: Baumeler * G 1989 66. Fassung des Titels gemäss Änderung 
 
 16 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
 
+16a  Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
+
 17 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
 
 18 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
@@ -258,11 +260,11 @@ Der Staatsschreiber: Baumeler * G 1989 66. Fassung des Titels gemäss Änderung 
 
 22 Gemäss Änderung vom 7. Januar 1997, in Kraft seit dem 1. Februar 1997 (G 1997 23), wurde Unterabsatz c eingefügt , die bisherigen Unterabsätze c und d wurden neu zu den Unterabsätzen d und e.
 
-23 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
+23 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507). 24 Eingefügt durch Änderung vom 22. August 1995, in Kraft seit dem 1. Oktober 1995 (G 1995 349).
 
-24 Eingefügt durch Änderung vom 22. August 1995, in Kraft seit dem 1. Oktober 1995 (G 1995 349).
+25 SRL Nr. 600
 
-25 SRL Nr. 600 26 Der Titel «III. Verfahren bei der Vergebung von Arbeiten, Dienstleistungen und Lieferungen» wurde durch Änderung vom 7. Dezember 1998, in Kraft seit dem 1. Januar 1999 (G 1998 489), aufgehoben.
+26 Der Titel «III. Verfahren bei der Vergebung von Arbeiten, Dienstleistungen und Lieferungen» wurde durch Änderung vom 7. Dezember 1998, in Kraft seit dem 1. Januar 1999 (G 1998 489), aufgehoben.
 
 27 Aufgehoben durch Änderung vom 7. Dezember 1998, in Kraft seit dem 1. Januar 1999 (G 1998 489).
 

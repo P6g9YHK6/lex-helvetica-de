@@ -4,7 +4,7 @@ nr: "370"
 title: "Gesetz über zivile Schutzmassnahmen"
 short: "BSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/370"
-version_date: "2004-07-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "2007-06-19"
 in_force_since: "2004-07-01"
@@ -109,7 +109,9 @@ Kanton, Gemeinden, Betriebe und Private tragen die Kosten der von ihnen durchgef
 
 <sup>2</sup> Die Kosten der Vorbereitung, Durchführung und Auswertung von Grund- und Weiterbildungskursen für Vorgesetzte und Spezialisten, von Schulungskursen für höhere Funktionäre sowie die Schulung von haupt- und nebenamtlichen Instruktoren trägt der Kanton.
 
-<sup>3</sup> Für freiwillige Instruktionsdienste ist die Bewilligung des Amtes für Militär und Zivilschutz <sup>6</sup>    einzuholen, welches auch über die Kostentragung entscheidet.
+<sup>3</sup> Für freiwillige Instruktionsdienste ist die Bewilligung der Dienststelle Militär, Zivilschutz und Justizvollzug
+
+<sup>6</sup> einzuholen, welche auch über die Kostentragung entscheidet.
 
 ## § 13 Bau und Ausrüstung <a id="art-13"></a>
 
@@ -247,7 +249,7 @@ Der Staatsschreiber: Franz Schwegler * G 1987 126
 
 5 Departementsbezeichnung in den §§ 9 und 19 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-6 Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+6 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Militär und Zivilschutz» durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt.
 
 7 SRL Nr. 740
 

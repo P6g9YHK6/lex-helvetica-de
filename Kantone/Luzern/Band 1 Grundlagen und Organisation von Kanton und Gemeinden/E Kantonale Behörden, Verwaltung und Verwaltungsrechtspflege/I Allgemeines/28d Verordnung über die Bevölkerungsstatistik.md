@@ -3,7 +3,7 @@ canton: "LU"
 nr: "28d"
 title: "Verordnung über die Bevölkerungsstatistik"
 link: "https://srl.lu.ch/app/de/texts_of_law/28d"
-version_date: "2007-04-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2007-04-01"
@@ -82,7 +82,7 @@ c.    Ausländerinnen und Ausländer mit Niederlassungs- oder Jahresaufenthaltsb
 
 ## § 3 Durchführung der Bevölkerungsstatistik <a id="art-3"></a>
 
-<sup>1</sup> Das Amt für Statistik führt als zentrale Statistikstelle des Kantons Luzern die Bevölkerungsstatistik. Es stützt sich dabei auf
+<sup>1</sup> Die Dienststelle Statistik <sup>1a</sup> führt als zentrale Statistikstelle des Kantons Luzern die Bevölkerungsstatistik. Sie stützt sich dabei auf
 
 a.    die Einwohnerkontrollen der Gemeinden,
 
@@ -90,13 +90,13 @@ b.   die eidgenössischen Bevölkerungsstatistiken,
 
 c.    das Zentrale Ausländerregister des Bundes.
 
-<sup>2</sup> Das Amt für Statistik ordnet die einzelnen Erhebungen an.
+<sup>2</sup> Die Dienststelle Statistik <sup>1a</sup> ordnet die einzelnen Erhebungen an.
 
-<sup>3</sup> Die Gemeinden übermitteln dem Amt für Statistik die angeforderten Daten. Die Übermittlung erfolgt elektronisch über die vom Amt für Statistik definierten Schnittstellen.
+<sup>3</sup> Die Gemeinden übermitteln der Dienststelle Statistik <sup>1a</sup> die angeforderten Daten. Die Übermittlung erfolgt elektronisch über die von der Dienststelle Statistik <sup>1a</sup>    definierten Schnittstellen.
 
 ## § 4 Kosten <a id="art-4"></a>
 
-Die Gemeinden tragen die bei ihnen entstehenden Kosten für die Durchführung der angeordneten Erhebungen und für die Datenübermittlungen an das Amt für Statistik.
+Die Gemeinden tragen die bei ihnen entstehenden Kosten für die Durchführung der angeordneten Erhebungen und für die Datenübermittlungen an die Dienststelle Statistik.
 
 ## § 5 Aufhebung bisherigen Rechts <a id="art-5"></a>
 
@@ -115,6 +115,8 @@ Schultheiss: Yvonne Schärli-Gerig
 Staatsschreiber: Viktor Baumeler * G 2007 28
 
 1 SRL Nr. 28a
+
+1a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 3 und 4 die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
 
 2 G 1986 117 (SRL Nr. 7a)
 

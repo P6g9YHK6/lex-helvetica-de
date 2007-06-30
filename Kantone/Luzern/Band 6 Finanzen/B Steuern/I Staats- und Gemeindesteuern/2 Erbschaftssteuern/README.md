@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [630](630%20Gesetz%20betreffend%20die%20Erbschaftssteuern%20%28EStG%29.md) | Gesetz betreffend die Erbschaftssteuern | EStG | 2002-01-01 | 2007-01-01 |
+| [630](630%20Gesetz%20betreffend%20die%20Erbschaftssteuern%20%28EStG%29.md) | Gesetz betreffend die Erbschaftssteuern | EStG | 2002-01-01 | 2007-07-01 |
 | [631](631%20Verordnung%20%C3%BCber%20die%20Vollziehung%20des%20Gesetzes%20betreffend%20die%20Erbschaftssteuern.md) | Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern |  | 2001-01-01 | 2003-07-01 |
 | [632](632%20Verordnung%20betreffend%20Mitteilung%20von%20Erbschaftsf%C3%A4llen.md) | Verordnung betreffend Mitteilung von Erbschaftsfällen |  | 1910-01-01 | 1910-01-01 |
 | [807](807%20Verordnung%20f%C3%BCr%20das%20Ausbildungszentrum%20f%C3%BCr%20Gesundheitsberufe%20des%20Kantons%20Luzern.md) | Verordnung für das Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2005-10-01 | 2006-08-01 |
