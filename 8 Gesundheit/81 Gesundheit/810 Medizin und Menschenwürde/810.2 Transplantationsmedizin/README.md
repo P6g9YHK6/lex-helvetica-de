@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [810.21](810.21%20Bundesgesetz%20%C3%BCber%20die%20Transplantation%20von%20Organen%2C%20Geweben%20und%20Zellen%20%28Transplantationsgesetz%29.md) | Bundesgesetz vom 8. Oktober 2004 über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) |  | 2007-07-01 | 2007-07-01 ([AS 2007 1935](https://fedlex.data.admin.ch/eli/oc/2007/279)) |
 | [810.211](810.211%20Verordnung%20%C3%BCber%20die%20Transplantation%20von%20menschlichen%20Organen%2C%20Geweben%E2%80%A6%20%28Transplantationsverordnung%29.md) | Verordnung vom 16. März 2007 über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung) |  | 2007-07-01 | 2007-07-01 ([AS 2007 1961](https://fedlex.data.admin.ch/eli/oc/2007/280)) |
+| [810.212.4](810.212.4%20Verordnung%20%C3%BCber%20die%20Zuteilung%20von%20Organen%20zur%20Transplantation%20%28Organzuteilungsverordnung%29.md) | Verordnung vom 16. März 2007 über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung) |  | 2007-07-01 | 2007-07-01 ([AS 2007 1995](https://fedlex.data.admin.ch/eli/oc/2007/281)) |
