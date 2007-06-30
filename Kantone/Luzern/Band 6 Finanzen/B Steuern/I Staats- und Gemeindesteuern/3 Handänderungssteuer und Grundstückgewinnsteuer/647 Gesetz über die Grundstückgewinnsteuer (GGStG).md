@@ -4,7 +4,7 @@ nr: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 short: "GGStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/647"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "1961-10-31"
 in_force_since: "2005-01-01"
@@ -289,7 +289,7 @@ Absätze 3–5 <sup>37</sup>
 
 <sup>1</sup> Gegen die Veranlagung kann bei der Veranlagungsbehörde innert 30 Tagen nach Zustellung schriftlich Einsprache erhoben werden. Die Bestimmungen von § 154 des Steuergesetzes gelten sinngemäss.
 
-<sup>2</sup> Einspracheberechtigt sind der Veräusserer, die kantonale Steuerverwaltung, der Regierungsstatthalter sowie der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer übernommen hat.
+<sup>2</sup> Einspracheberechtigt sind der Veräusserer, die Dienststelle Steuern des Kantons <sup>40a</sup>   , der Regierungsstatthalter sowie der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer übernommen hat.
 
 <sup>3</sup> Wird das gesetzliche Pfandrecht beansprucht, ist auch der Grundeigentümer einspracheberechtigt.
 
@@ -297,7 +297,7 @@ Absätze 3–5 <sup>37</sup>
 
 <sup>1</sup> Liegen Grundstücke, welche eine wirtschaftliche Einheit bilden, in mehreren Gemeinden, ist die Veranlagung und der Bezug von jener Gemeinde vorzunehmen, in welcher der wertmässig grösste Teil liegt.
 
-<sup>2</sup> Sind die Gemeinden uneinig über die Zuständigkeit zur Veranlagung, entscheidet darüber die kantonale Steuerverwaltung endgültig.
+<sup>2</sup> Sind die Gemeinden uneinig über die Zuständigkeit zur Veranlagung, entscheidet darüber die Dienststelle Steuern des Kantons endgültig.
 
 <sup>3</sup> Der Steuerertrag wird im Verhältnis der auf die einzelnen Grundstücke entfallenden Steuern unter die Gemeinden verteilt.
 
@@ -305,7 +305,7 @@ Absätze 3–5 <sup>37</sup>
 
 ## § 30 <sup>42</sup> Aufsicht über den Vollzug <a id="art-30"></a>
 
-<sup>1</sup> Die kantonale Steuerverwaltung leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Grundstückgewinnsteuerwesen aus.
+<sup>1</sup> Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Grundstückgewinnsteuerwesen aus.
 
 <sup>2</sup> Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
 
@@ -455,7 +455,7 @@ Absatz 3 <sup>66a</sup>
 
 ## § 48 <sup>67</sup> Beschwerde an das Bundesgericht <a id="art-48"></a>
 
-Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 <sup>67a</sup>    können die betroffene Person, die kantonale Steuerverwaltung und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
+Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 <sup>67a</sup>    können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
 
 <sup>9.</sup> Aufteilung des Steuerertrags <sup>68</sup>
 
@@ -597,6 +597,8 @@ Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Gru
 
 40 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
+40a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 28–30 und 48 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
+
 41 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 42 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
@@ -617,7 +619,9 @@ Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Gru
 
 50 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz neu gefasst sowie Ziffer 4 eingefügt.
 
-51 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95). 52 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz sowie Ziffer 3 neu gefasst.
+51 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95).
+
+52 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz sowie Ziffer 3 neu gefasst.
 
 53 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95).
 
@@ -665,9 +669,7 @@ Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Gru
 
 73 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
 
-74 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 49 durch Änderung der Paragraphierung zu § 52.
-
-75 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+74 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 49 durch Änderung der Paragraphierung zu § 52. 75 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 76 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 50 durch Änderung der Paragraphierung zu § 53.
 

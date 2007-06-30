@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -151,7 +151,7 @@ III. Steuerveranlagung
 
 IV. Strafbestimmungen
 
-<sup>2</sup> Der Erwerber, der Regierungsstatthalter und die kantonale Steuerverwaltung sind zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt. <sup>22</sup>
+<sup>2</sup> Der Erwerber, der Regierungsstatthalter und die Dienststelle Steuern des Kantons <sup>22a</sup> sind zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt. <sup>22</sup>
 
 <sup>3</sup> Die Rechtsmittelfristen betragen 30 Tage.
 
@@ -215,7 +215,7 @@ VIII. Aufsicht
 
 ## § 26 <sup>29</sup> Aufsicht über den Vollzug <a id="art-26"></a>
 
-<sup>1</sup> Die kantonale Steuerverwaltung leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Handänderungssteuerwesen aus.
+<sup>1</sup> Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Handänderungssteuerwesen aus.
 
 <sup>2</sup> Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
 
@@ -315,13 +315,15 @@ Der Staatsschreiber: Franz Schwegler * G 1983 151
 
 22 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
+22a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 18 und 26 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
+
 23 Aufgehoben durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
 
-24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
 
-25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+26 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
-26 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 27 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+27 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 28 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 

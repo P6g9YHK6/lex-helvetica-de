@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2006-08-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -17,7 +17,7 @@ vom 22. März 1999<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 <sup>1</sup>  ,
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 <sup>1</sup>   ,
 
 beschliesst:
 
@@ -33,7 +33,9 @@ Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet:
 
 ## § 3 Grundsatz <a id="art-3"></a>
 
-Die öffentliche Volksschule ist politisch und konfessionell neutral. II. Bildungsziele
+Die öffentliche Volksschule ist politisch und konfessionell neutral.
+
+II. Bildungsziele
 
 ## § 4 Allgemeines Bildungsziel <a id="art-4"></a>
 
@@ -67,7 +69,7 @@ III. Gliederung der Volksschule
 
 ## § 6 Übersicht <a id="art-6"></a>
 
-<sup>1</sup> Die Volksschule gliedert sich wie folgt <sup>1a</sup>  :
+<sup>1</sup> Die Volksschule gliedert sich wie folgt <sup>1a</sup>   :
 
 <sup>2</sup> Die Real- und die Sekundarschule werden in der Regel getrennt geführt; sie können auch organisatorisch eng verknüpft (kooperativ) oder zu einem gemeinsamen Schultyp verbunden (integriert) geführt werden.
 
@@ -131,7 +133,9 @@ d.   nach Bedarf eine Sonderschule, ein Förderangebot oder einen schulischen Di
 
 ## § 11 Besuch der Volksschule <a id="art-11"></a>
 
-<sup>1</sup> Kinder und Jugendliche haben im Rahmen der Rechtsordnung das Recht und die Pflicht a.    während eines Jahres einen öffentlichen oder privaten Kindergarten zu besuchen,
+<sup>1</sup> Kinder und Jugendliche haben im Rahmen der Rechtsordnung das Recht und die Pflicht
+
+a.    während eines Jahres einen öffentlichen oder privaten Kindergarten zu besuchen,
 
 b.   die Primarstufe und die Sekundarstufe I entweder in der öffentlichen oder in einer privaten Volksschule zu besuchen oder mit Privatunterricht zu absolvieren.
 
@@ -161,7 +165,9 @@ b.   die Primarstufe und die Sekundarstufe I entweder in der öffentlichen oder 
 
 ## § 14 Schulaustritt <a id="art-14"></a>
 
-<sup>1</sup> Lernende treten aus der Schule aus, wenn a.    die Sekundarstufe I während mindestens dreier Jahre besucht wurde oder
+<sup>1</sup> Lernende treten aus der Schule aus, wenn
+
+a.    die Sekundarstufe I während mindestens dreier Jahre besucht wurde oder
 
 b.   das 18. Altersjahr vollendet ist.
 
@@ -211,7 +217,7 @@ V. Erziehungsberechtigte
 
 ## § 18 Begriff <a id="art-18"></a>
 
-Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des Schweizerischen Zivilgesetzbuchs <sup>2</sup>   berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten.
+Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des Schweizerischen Zivilgesetzbuchs <sup>2</sup>    berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten.
 
 ## § 19 Mitwirkung <a id="art-19"></a>
 
@@ -303,7 +309,9 @@ VI. Lehrpersonen und Fachpersonen der schulischen Dienste
 
 <sup>1</sup> Die Lehrpersonen arbeiten mit den Lernenden, den Erziehungsberechtigten, den andern Lehrpersonen, der Schulleitung, den schulischen Diensten sowie den Behörden und Amtsstellen zusammen.
 
-<sup>2</sup> Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der Zusammenarbeit wie die Lehrpersonen. VII. Organisation
+<sup>2</sup> Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der Zusammenarbeit wie die Lehrpersonen.
+
+VII. Organisation
 
 ## § 29 Aufgaben <a id="art-29"></a>
 
@@ -399,7 +407,9 @@ d.   regelt die Sicherung und Entwicklung der Schulqualität,
 
 e.    regelt die aufsichtsrechtlichen Massnahmen,
 
-f.    legt für die Klassenorganisation Mindest- und Höchstzahlen fest, g.    legt Grundsätze für den Schulbetrieb fest,
+f.    legt für die Klassenorganisation Mindest- und Höchstzahlen fest,
+
+g.    legt Grundsätze für den Schulbetrieb fest,
 
 h.   bewilligt zeitlich und örtlich beschränkte Schulversuche und legt allenfalls notwendige Abweichungen von diesem Gesetz und seinen Folgeerlassen in Versuchsanordnungen fest,
 
@@ -475,7 +485,9 @@ d.   in Bibliotheksfragen.
 
 <sup>2</sup> Der Kommission gehören mindestens neun Mitglieder aller Bildungsstufen aus den Bereichen Unterrichtspraxis und Erziehungswissenschaften sowie aus den Kreisen der Aufsichtsorgane, der Erziehungsberechtigten und der abnehmenden Schulen und Institutionen an.
 
-<sup>3</sup> Der Regierungsrat regelt die einzelnen Aufgaben in einer Verordnung und durch Beschlüsse. IX. Organe der Gemeinden
+<sup>3</sup> Der Regierungsrat regelt die einzelnen Aufgaben in einer Verordnung und durch Beschlüsse.
+
+IX. Organe der Gemeinden
 
 ## § 44 Organisation <a id="art-44"></a>
 
@@ -511,7 +523,9 @@ c.    erstellt seine mehrjährige Sach- und Finanzplanung, seine Kreditanträge 
 
 d.   sorgt für Erstellung, Betrieb, Ausrüstung und Unterhalt der Anlagen für das kommunale Volksschulangebot,
 
-e.    prüft die Einhaltung des Voranschlags für die Volksschule im Sinne der Rechtskontrolle, f.    genehmigt die von der Schulpflege mit weiteren Anbietern abgeschlossenen Verträge.
+e.    prüft die Einhaltung des Voranschlags für die Volksschule im Sinne der Rechtskontrolle,
+
+f.    genehmigt die von der Schulpflege mit weiteren Anbietern abgeschlossenen Verträge.
 
 ## § 47 Schulpflege <a id="art-47"></a>
 
@@ -570,6 +584,14 @@ Die Gemeinden
 a.    wirken bei der Planung und der Vorbereitung aller wichtigen Entscheidungen nach diesem Gesetz mit finanziellen und organisatorischen Auswirkungen auf die Gemeinden mit,
 
 b.   unterbreiten Vorschläge für die Schulkreiseinteilung und die Schulorte bei regionalen Volksschulangeboten.
+
+## § 49a <sup>2a</sup> Lehrmittel und Schulmaterial <a id="art-49a"></a>
+
+<sup>1</sup> Der Kanton sorgt für die kostengünstige Beschaffung und Abgabe der Lehrmittel und der Schulmaterialien.
+
+<sup>2</sup> Der Regierungsrat kann zu diesem Zweck ein Unternehmen gründen, sich an einem bestehenden Unternehmen finanziell beteiligen oder Verträge abschliessen.
+
+<sup>3</sup> Er wird ermächtigt, die für die Verselbständigung des Lehrmittelverlages, für den Zusammenschluss mit anderen Lehrmittelverlagen, für die Beteiligung an einem neuen Lehrmittel-Unternehmen oder für andere Verträge erforderlichen Mittel in eigener Kompetenz zu sprechen.
 
 ## § 50 Interessenvertretung <a id="art-50"></a>
 
@@ -667,7 +689,7 @@ XIII. Finanzen
 
 ## § 62 <sup>3a</sup> Kantonsbeiträge <a id="art-62"></a>
 
-<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Zusätzlich wird der Betrag ausgerichtet, welcher im Sinn von § 10 Absatz 2a des Gesetzes über den Finanzausgleich vom 5. März 2002 <sup>4</sup>   dem Ausgleich höherer Bildungslasten dient.
+<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Zusätzlich wird der Betrag ausgerichtet, welcher im Sinn von § 10 Absatz 2a des Gesetzes über den Finanzausgleich vom 5. März 2002 <sup>4</sup>    dem Ausgleich höherer Bildungslasten dient.
 
 <sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in der Form von pauschalen Pro-Kopf-Beiträgen für Lernende der Kindergartenstufe, der Primarstufe und der Sekundarstufe I sowie für Lernende fremder Sprache. Den Trägerinnen von kommunalen Sonderschulen richtet er seinen Anteil in Form von Beiträgen pro Lernende oder Lernenden und pro Schultag aus.
 
@@ -689,23 +711,23 @@ XIV. Disziplinar-, Straf- und Rechtsmittelbestimmungen
 
 <sup>1</sup> Gegen Entscheide der Lehrpersonen und der Fachpersonen der schulischen Dienste, der Schulleitung, der Leitung von Förderangeboten, der Leitung schulischer Dienste und der Schulpflege kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden.
 
-<sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege <sup>5</sup>   nicht ausschliesst.
+<sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege <sup>5</sup>    nicht ausschliesst.
 
-<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspfleg e <sup>5</sup>  .
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspfleg e <sup>5</sup>   .
 
 XV. Schlussbestimmungen
 
 ## § 65 Aufhebung des Erziehungsgesetzes <a id="art-65"></a>
 
-<sup>1</sup> Das Erziehungsgesetz vom 28. Oktober 1953 <sup>6</sup>   wird aufgehoben.
+<sup>1</sup> Das Erziehungsgesetz vom 28. Oktober 1953 <sup>6</sup>    wird aufgehoben.
 
-<sup>2</sup> Der Regierungsrat bestimmt, welche Teile des Erziehungsgesetzes <sup>6</sup>   weiter gelten, falls dieses Gesetz nicht zusammen mit den übrigen Bereichsgesetzen in Kraft tritt.
+<sup>2</sup> Der Regierungsrat bestimmt, welche Teile des Erziehungsgesetzes <sup>6</sup>    weiter gelten, falls dieses Gesetz nicht zusammen mit den übrigen Bereichsgesetzen in Kraft tritt.
 
 <sup>3</sup> Besondere Bestimmungen in den übrigen Bereichsgesetzen bleiben vorbehalten.
 
 ## § 66 Änderung des Gemeindegesetzes <a id="art-66"></a>
 
-Das Gemeindegesetz vom 9. Oktober 1962 <sup>7</sup>   wird wie folgt geändert:
+Das Gemeindegesetz vom 9. Oktober 1962 <sup>7</sup>    wird wie folgt geändert:
 
 § 2 Absatz 1a Ziffer 4 (neu) sowie 1b Ziffer 2
 
@@ -723,7 +745,7 @@ b.   Rechtsetzung
 
 <sup>1</sup> Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den Bestimmungen des Gesetzes über die Volksschulbildung.
 
-<sup>2</sup> Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes <sup>8</sup>   alle vier Jahre, zusammen mit den übrigen Gemeindebehörden.
+<sup>2</sup> Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes <sup>8</sup>    alle vier Jahre, zusammen mit den übrigen Gemeindebehörden.
 
 <sup>3</sup> Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen an.
 
@@ -735,9 +757,7 @@ b.   Rechtsetzung
 
 <sup>3</sup> Bei der erstmaligen Festlegung der Kantonsbeiträge an die Gemeinden nach neuem Finanzierungssystem gemäss § 62 dieses Gesetzes dürfen die Abweichungen gegenüber dem bisher geltenden System nicht mehr als 10 Prozent betragen.
 
-## § 67a <sup>8a</sup> <a id="art-67a"></a>
-
-Übergangsbestimmung zu § 62
+## § 67a <sup>8a</sup> Übergangsbestimmung zu § 62 <a id="art-67a"></a>
 
 <sup>1</sup> Die Staatsbeiträge an die Betriebskosten basieren auf dem Beitragsvolumen für das Jahr 2002. Diese Summe wird vom Regierungsrat ab 2003 nach Verhandlungen mit dem Verband Luzerner Gemeinden jährlich an die Kostenentwicklung im Volksschulwesen angepasst.
 
@@ -765,6 +785,8 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 745 und G 1999 429; Abkürzung VBG
 
 2 SR 210
 
+2a Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 171).
+
 3 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
 3a Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
@@ -787,4 +809,9 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 745 und G 1999 429; Abkürzung VBG
 |---|---|---|---|---|---|
 | Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
 | 1.  Gesetz über den Finanzausgleich | 5. 3. 02 | K 2002 549 | G 2002 257 | §§ 60, 62 § 67a | geändert eingefügt |
-| 2.  Gesetz über die Berufsbildung und die Weiterbildung | 12. 9. 05 | K 2005 2243 | G 2006 97 | §§ 6, 10 | geändert |
+| 2.  Gesetz über die | 12. 9. 05 | K 2005 2243 | G 2006 97 | §§ 6, 10 | geändert |
+
+Berufsbildung und die Weiterbildung
+
+| 3. | Änderung | 19. 3. 07 | K 2007 802 | G 2007 171 | § 49a | eingefügt |
+|---|---|---|---|---|---|---|

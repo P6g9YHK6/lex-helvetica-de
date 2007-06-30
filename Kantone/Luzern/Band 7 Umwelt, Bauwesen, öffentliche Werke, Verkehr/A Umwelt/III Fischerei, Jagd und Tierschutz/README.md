@@ -15,7 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [39](39%20Informatikverordnung.md) | Informatikverordnung |  | 2003-01-01 | 2003-01-01 |
+| [39](39%20Informatikverordnung.md) | Informatikverordnung |  | 2003-01-01 | 2007-07-01 |
 | [170](170%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Eich%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Eich mit ihrer Einwohnergemeinde |  | 1985-09-17 | 1985-09-17 |
 | [172](172%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Buchs%2C%20B%C3%BCron%20und%20Gettnau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinden Buchs, Büron und Gettnau mit ihrer Einwohnergemeinde |  | 1980-03-03 | 1980-03-03 |
 | [173](173%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Pfaffnau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Pfaffnau mit ihrer Einwohnergemeinde |  | 1984-11-27 | 1984-11-27 |
@@ -25,8 +25,8 @@
 | [177](177%20Gesetz%20%C3%BCber%20die%20Korporationsgemeinden.md) | Gesetz über die Korporationsgemeinden |  | 2005-01-01 | 2005-01-01 |
 | [207](207%20Verordnung%20%C3%BCber%20die%20f%C3%BCrsorgerische%20Freiheitsentziehung%20%28VoFFE%29.md) | Verordnung über die fürsorgerische Freiheitsentziehung | VoFFE | 2004-01-01 | 2005-01-01 |
 | [209](209%20Gesetz%20%C3%BCber%20die%20Betreuung%20Erwachsener%20%28BetrG%29.md) | Gesetz über die Betreuung Erwachsener | BetrG | 2002-01-01 | 2002-01-01 |
-| [372](372%20Verordnung%20%C3%BCber%20zivile%20Schutzmassnahmen.md) | Verordnung über zivile Schutzmassnahmen |  | 2006-01-01 | 2007-01-01 |
-| [374](374%20Verordnung%20%C3%BCber%20die%20Bestellung%20und%20die%20T%C3%A4tigkeit%20der%20Vertrauens%C3%A4rzte%20im%20Zivilschutz.md) | Verordnung über die Bestellung und die Tätigkeit der Vertrauensärzte im Zivilschutz |  | 1994-01-01 | 1994-01-01 |
+| [372](372%20Verordnung%20%C3%BCber%20zivile%20Schutzmassnahmen%20--%20372a.md) | Verordnung über zivile Schutzmassnahmen --> 372a |  | 2006-01-01 | 2007-07-01 |
+| [374](374%20Verordnung%20%C3%BCber%20die%20Bestellung%20und%20die%20T%C3%A4tigkeit%20der%20Vertrauens%C3%A4rzte%20im%20Zivilschutz.md) | Verordnung über die Bestellung und die Tätigkeit der Vertrauensärzte im Zivilschutz |  | 1994-01-01 | 2007-07-01 |
 | [746](746%20Kaminfegertarif.md) | Kaminfegertarif |  | 1996-03-01 | 2007-01-01 |
 | [170b](170b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Mauensee%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Mauensee mit ihrer Einwohnergemeinde |  | 1989-11-28 | 1989-11-28 |
 | [171a](171a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Pfeffikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Pfeffikon mit ihrer Einwohnergemeinde |  | 1988-09-13 | 1988-09-13 |
@@ -59,7 +59,7 @@
 | [176f](176f%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Romoos%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Romoos mit ihrer Einwohnergemeinde |  | 1995-11-21 | 1995-11-21 |
 | [176g](176g%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Marbach%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Marbach mit ihrer Einwohnergemeinde |  | 1997-06-24 | 1997-06-24 |
 | [38c](38c%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20Informatikmitteln%20am%20Arbeitsplatz%20--%2026c.md) | Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz --> 26c |  | 2003-01-01 | 2003-01-01 |
-| [39b](39b%20Verordnung%20%C3%BCber%20die%20Sicherheitsgrunds%C3%A4tze%20und%20das%20Bewilligungsverfahren%20im%20Bereich%E2%80%A6.md) | Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches |  | 1996-05-15 | 1996-05-15 |
+| [39b](39b%20Verordnung%20%C3%BCber%20die%20Sicherheitsgrunds%C3%A4tze%20und%20das%20Bewilligungsverfahren%20im%20Bereich%E2%80%A6.md) | Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches |  | 1996-05-15 | 2007-07-01 |
 | [740b](740b%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20Dienstb%C3%BCchleins%20f%C3%BCr%20die%20Feuerwehren%20des%20Kantons%20Luzern.md) | Beschluss über die Einführung eines Dienstbüchleins für die Feuerwehren des Kantons Luzern |  | 1946-05-26 | 1946-05-26 |
 | [740c](740c%20Verordnung%20%C3%BCber%20die%20Einteilung%20der%20Kaminfegerkreise.md) | Verordnung über die Einteilung der Kaminfegerkreise |  | 2005-01-01 | 2007-01-01 |
 | [742a](742a%20Verordnung%20%C3%BCber%20feuerpolizeiliche%20Kontrollen%20in%20Hotels%2C%20Gasth%C3%A4usern%20und%20Pensionen.md) | Verordnung über feuerpolizeiliche Kontrollen in Hotels, Gasthäusern und Pensionen |  | 1978-01-01 | 2003-07-01 |
