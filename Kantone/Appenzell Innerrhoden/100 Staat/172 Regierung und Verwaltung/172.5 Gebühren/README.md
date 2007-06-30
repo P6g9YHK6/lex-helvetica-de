@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.510](172.510%20Geb%C3%BChrenverordnung%20%28GebV%29.md) | Gebührenverordnung | GebV | 2006-01-01 | 2007-02-26 |
+| [172.510](172.510%20Geb%C3%BChrenverordnung%20%28GebV%29.md) | Gebührenverordnung | GebV | 2006-01-01 | 2007-07-01 |
