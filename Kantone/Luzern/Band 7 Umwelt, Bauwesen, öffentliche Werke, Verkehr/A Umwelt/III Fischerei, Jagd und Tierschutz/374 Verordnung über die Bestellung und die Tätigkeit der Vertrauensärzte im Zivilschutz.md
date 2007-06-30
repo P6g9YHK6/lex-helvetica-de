@@ -3,7 +3,7 @@ canton: "LU"
 nr: "374"
 title: "Verordnung über die Bestellung und die Tätigkeit der Vertrauensärzte im Zivilschutz"
 link: "https://www.lexfind.ch/fe/de/tol/10200"
-version_date: "1994-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 in_force_since: "1994-01-01"
 source_format: "pdf"
@@ -23,7 +23,7 @@ beschliesst:
 
 ## § 1 Vertrauensärzte <a id="art-1"></a>
 
-Das kantonale Amt für Militär und Zivilschutz <sup>3</sup>    bezeichnet im Einvernehmen mit dem Kantonsarzt zehn Vertrauensärzte der Gemeinden. Sie sind zugleich auch die Kursärzte der vier regionalen Ausbildungszentren Blattig, Hitzkirch, Schötz und Schüpfheim und des kantonalen Zivilschutzausbildungszentrums Sempach. Zudem ist der zum Einsatz kommende UC-Vorsitzende der militärischen Aushebung Vertrauensarzt des Zivilschutzes.
+Die kantonale Dienststelle Militär, Zivilschutz und Justizvollzug <sup>3</sup>    bezeichnet im Einvernehmen mit dem Kantonsarzt zehn Vertrauensärzte der Gemeinden. Sie sind zugleich auch die Kursärzte der vier regionalen Ausbildungszentren Blattig, Hitzkirch, Schötz und Schüpfheim und des kantonalen Zivilschutzausbildungszentrums Sempach. Zudem ist der zum Einsatz kommende UC-Vorsitzende der militärischen Aushebung Vertrauensarzt des Zivilschutzes.
 
 ## § 2 Aufgaben der Vertrauensärzte <a id="art-2"></a>
 
@@ -49,7 +49,7 @@ Für die Beurteilung der Tauglichkeit zum Schutzdienst gelten die Weisungen und 
 
 <sup>3</sup> Der Vorsitzende kann Spezialärzte als Berater zuziehen und von diesen Gutachten einholen.
 
-<sup>4</sup> Das kantonale Amt für Militär und Zivilschutz besorgt das Sekretariat der Zivilschutzuntersuchungskommission.
+<sup>4</sup> Die kantonale Dienststelle Militär, Zivilschutz und Justizvollzug besorgt das Sekretariat der Zivilschutzuntersuchungskommission.
 
 ## § 5 Entschädigung <a id="art-5"></a>
 
@@ -57,7 +57,7 @@ Für die Beurteilung der Tauglichkeit zum Schutzdienst gelten die Weisungen und 
 
 <sup>2</sup> Die Berechnung der Kosten für die Tätigkeiten der Kursärzte in den Ausbildungszentren und für die Dienstanlässe in den Gemeinden erfolgt nach den Vorschriften des Bundesamtes für Zivilschutz.
 
-<sup>3</sup> Das kantonale Amt für Militär und Zivilschutz erstellt einen Auszug der einschlägigen Positionen des SUVA-Tarifs.
+<sup>3</sup> Die kantonale Dienststelle Militär, Zivilschutz und Justizvollzug erstellt einen Auszug der einschlägigen Positionen des SUVA-Tarifs.
 
 ## § 6 Kostentragung <a id="art-6"></a>
 
@@ -89,7 +89,7 @@ Der Staatsschreiber: Baumeler * G 1993 307
 
 2 SRL Nr. 370
 
-3 Gemäss Änderung vom 11. Juni 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 1, 4 und 5 die Bezeichnung «Amt für Zivilschutz» durch «Amt für Militär und Zivilschutz» ersetzt.
+3 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 1, 4 und 5 die Bezeichnung «Amt für Militär und Zivilschutz» durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt.
 
 4 SR 520.11
 

@@ -3,55 +3,97 @@ canton: "LU"
 nr: "262a"
 title: "Reglement über die Information durch die Zivil- und Strafgerichte"
 link: "https://www.lexfind.ch/fe/de/tol/10471"
-version_date: "2005-02-01"
+version_date: "2007-07-01"
 type: "Reglement"
 in_force_since: "2005-02-01"
 source_format: "pdf"
 ---
 
-# Reglement über die Information durch die Zivil- und Strafgerichte
+SRL-Nummer 262a
 
-vom 26. November 2004<sup>*</sup>
+Titel Reglement über die Information durch die Zivil- und Strafgerichte
+
+Abkürzung
+
+Datum 26. November 2004
+
+Inkrafttreten 1. Februar 2005
+
+Fundstelle G 2004 601
+
+# Tabelle (18KB)
+
+Änderungen
+
+| Rechtstext | HTML | PDF (119KB) |
+|---|---|---|
+
+Tabelle der Änderungen des Reglements über die Information durch die Zivil- und Strafgerichte vom 26. November 2004 (G 2004 601)
+
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Änderung 22. 6. 07 | — | G 2007 232 §§ 5, 23 | aufgehoben |
+| §§ 15–17, 19, 20, 22 | geändert |
+
+## SRL Nr. 262a
+
+## Reglement über die Information durch die Zivil- und Strafgerichte 
+
+## vom 26. November 2004*
 
 Das Obergericht des Kantons Luzern,
 
-gestützt auf § 1 des Gesetzes über die Gerichtsorganisation vom 28. Januar 1913 <sup>1</sup>   ,
+gestützt auf § 1 des Gesetzes über die Gerichtsorganisation vom 28. Januar 1913[^vom_26_november_2004-1],
 
 beschliesst:
 
-I. Allgemeines
+[^vom_26_november_2004-1]: SRL Nr. 260
 
-## § 1 Zweck und Geltungsbereich <a id="art-1"></a>
+## I. Allgemeines
+
+### § 1 Zweck und Geltungsbereich <a id="art-1"></a>
 
 <sup>1</sup> Dieses Reglement regelt die Information und die Akteneinsicht Dritter in hängigen Verfahren vor dem Obergericht und den ihm unterstellten Gerichten.
 
-<sup>2</sup> In abgeschlossenen Verfahren richtet sich das Einsichtsrecht nach der Verordnung des Obergerichts über die Verwaltung und Aufbewahrung von gerichtlichen Akten vom 19. Dezember 2003 <sup>2</sup>   . Protokollbände bei den Gerichten gelten als Teil des Gerichtsarchivs. Für Gerichtsakten, die an das Staatsarchiv abgeliefert worden sind, gilt das Gesetz über das Archivwesen vom 16. Juni 2003 <sup>3</sup>   .
+<sup>2</sup> In abgeschlossenen Verfahren richtet sich das Einsichtsrecht nach der Verordnung des Obergerichts über die Verwaltung und Aufbewahrung von gerichtlichen Akten vom 19. Dezember 2003[^art_1-1]. Protokollbände bei den Gerichten gelten als Teil des Gerichtsarchivs. Für Gerichtsakten, die an das Staatsarchiv abgeliefert worden sind, gilt das Gesetz über das Archivwesen vom 16. Juni 2003[^art_1-2].
 
-## § 2 Begriffe <a id="art-2"></a>
+[^art_1-1]: SRL Nr. 262
+[^art_1-2]: SRL Nr. 585
+
+### § 2 Begriffe <a id="art-2"></a>
 
 - a. Dritte
 
-Als Dritte gelten Personen und Behörden, die am Verfahren nicht als Partei beziehungsweise Partei- oder Behördenvertreter beteiligt sind.
+Als Dritte gelten Personen und Behörden, die am Verfahren nicht als Partei beziehungsweise Partei- oder Behördenvertreter beteiligt sind. 2
 
-## § 3 b. Akten <a id="art-3b"></a>
+### § 3 <a id="art-3"></a>
+
+- b. Akten
 
 Akten sind amtliche Aufzeichnungen sowie Gegenstände, die in einem Verfahren entgegengenommen, beigezogen oder erstellt worden sind.
 
-## § 4 c. Verfahren mit öffentlicher Verhandlung <a id="art-4c"></a>
+### § 4 <a id="art-4"></a>
 
-Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen gestützt auf Artikel 6 Ziffer 1 EMR K
+- c. Verfahren mit öffentlicher Verhandlung
 
-<sup>4</sup> , Artikel 14 Ziffer 1 IPBPR <sup>5</sup>   , Artikel 30 Absatz 3 Satz 1 BV <sup>6</sup>    sowie eidgenössisches oder kantonales Verfahrensrecht eine mündliche Verhandlung durchzuführen ist und die Öffentlichkeit nicht im Einklang mit diesen Bestimmungen ausgeschlossen wird.
+Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen gestützt auf Artikel 6 Ziffer 1 EMRK[^art_4-1], Artikel 14 Ziffer 1 IPBPR[^art_4-2], Artikel 30 Absatz 3 Satz 1 BV[^art_4-3] sowie eidgenössisches oder kantonales Verfahrensrecht eine mündliche Verhandlung durchzuführen ist und die Öffentlichkeit nicht im Einklang mit diesen Bestimmungen ausgeschlossen wird.
 
-## § 5 d. Verfahren mit öffentlicher Urteilsverkündung <a id="art-5d"></a>
+[^art_4-1]: SR 0.101. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^art_4-2]: SR 0.103.2, auch UNO-Pakt II genannt. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^art_4-3]: SR 101. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-Als Verfahren mit öffentlicher Urteilsverkündung gelten Verfahren, in denen der Entscheid nach den in § 4 genannten Bestimmungen öffentlich zu verkünden ist.
+### § 5[^art_5-1] <a id="art-5"></a>
 
-## § 6 e. Entscheid <a id="art-6e"></a>
+[^art_5-1]: Aufgehoben durch Änderung vom 22. Juni 2007, in Kraft seit dem 1. Juli 2007 (G 2007 232).
+
+### § 6 <a id="art-6"></a>
+
+- e. Entscheid
 
 Als Entscheid gilt das Dispositiv (Entscheidanschrift/Rubrum und Rechtsspruch), soweit es dieses Reglement nicht anders bestimmt.
 
-## § 7 Akteneinsicht <a id="art-7"></a>
+### § 7 Akteneinsicht <a id="art-7"></a>
 
 - a. Recht auf Akteneinsicht
 
@@ -59,19 +101,25 @@ Als Entscheid gilt das Dispositiv (Entscheidanschrift/Rubrum und Rechtsspruch), 
 
 <sup>2</sup> Aus besonderen Gründen kann auch in anderen Verfahren bzw. Verfahrensabschnitten unter Vorbehalt der nachfolgenden Bestimmungen Akteneinsicht gewährt werden.
 
-## § 8 b. Entscheid über Akteneinsicht <a id="art-8b"></a>
+### § 8 <a id="art-8"></a>
+
+- b. Entscheid über Akteneinsicht
 
 <sup>1</sup> Über Gesuche betreffend Akteneinsicht entscheidet die zuständige Abteilungspräsidentin beziehungsweise der zuständige Abteilungspräsident des jeweiligen Gerichts.
 
-<sup>2</sup> Über die Bewilligung der Akteneinsicht und deren Umfang wird unter Berücksichtigung des Anspruchs der Öffentlichkeit auf Information einerseits und der Rechte der Beteiligten sowie Dritter an der Geheimhaltung anderseits im Einzelfall entschieden.
+<sup>2</sup> Über die Bewilligung der Akteneinsicht und deren Umfang wird unter Berücksichtigung des Anspruchs der Öffentlichkeit auf Information einerseits und der Rechte der Beteiligten sowie Dritter an der Geheimhaltung anderseits im Einzelfall entschieden. 3
 
-## § 9 c. Kosten <a id="art-9c"></a>
+### § 9 <a id="art-9"></a>
 
-Für Dienstleistungen im Zusammenhang mit dem Akteneinsichtsrecht Dritter kann eine Gebühr nach § 43 der Kostenverordnung vom 6. November 2003 <sup>7</sup>    erhoben werden.
+- c. Kosten
 
-II. Akteneinsicht durch Gerichte und Behörden
+Für Dienstleistungen im Zusammenhang mit dem Akteneinsichtsrecht Dritter kann eine Gebühr nach § 43 der Kostenverordnung vom 6. November 2003 [^art_9-1]erhoben werden.
 
-## § 10 Inländische Gerichte und Behörden <a id="art-10"></a>
+[^art_9-1]: SRL Nr. 265
+
+## II. Akteneinsicht durch Gerichte und Behörden
+
+### § 10 Inländische Gerichte und Behörden <a id="art-10"></a>
 
 - a. Akteneinsicht
 
@@ -81,19 +129,21 @@ II. Akteneinsicht durch Gerichte und Behörden
 
 <sup>3</sup> Das Gesuch ist schriftlich einzureichen. Darin ist darzulegen, dass die Voraussetzungen von Absatz 1 oder 2 erfüllt sind, insbesondere worin das sachliche Interesse besteht.
 
-## § 11 b. Amts- und Rechtshilfe; Mitteilung rechtskräftiger Entscheide <a id="art-11b"></a>
+### § 11 <a id="art-11"></a>
+
+- b. Amts- und Rechtshilfe; Mitteilung rechtskräftiger Entscheide
 
 Die Amts- und Rechtshilfe sowie die Mitteilung rechtskräftiger Entscheide an Gerichte und Behörden richtet sich nach den hierfür anwendbaren gesetzlichen Bestimmungen.
 
-## § 12 Ausländische Gerichte und Behörden <a id="art-12"></a>
+### § 12 Ausländische Gerichte und Behörden <a id="art-12"></a>
 
 <sup>1</sup> Gesuche ausländischer Gerichte und Behörden um Überlassung von Akten, Akteneinsicht oder die Erteilung von Auskünften betreffend gerichtliche Verfahren sind gemäss den bundesrechtlichen Vorschriften beziehungsweise gemäss den Bestimmungen der anwendbaren Staatsverträge über die internationale Rechtshilfe zu behandeln und in dem hierfür vorgesehenen Verfahren zu erledigen.
 
-<sup>2</sup> Sofern gemäss den genannten Bestimmungen die Gewährung von Rechtshilfe für den betreffenden Fall nicht vorgesehen ist, ist jede Auskunft sowie Überlassung von Akten oder Akteneinsicht zu verweigern.
+<sup>2</sup> Sofern gemäss den genannten Bestimmungen die Gewährung von Rechtshilfe für den betreffenden Fall nicht vorgesehen ist, ist jede Auskunft sowie Überlassung von Akten oder Akteneinsicht zu verweigern. 4
 
-III. Akteneinsicht durch Privatpersonen
+## III. Akteneinsicht durch Privatpersonen
 
-## § 13 Im Allgemeinen <a id="art-13"></a>
+### § 13 Im Allgemeinen <a id="art-13"></a>
 
 <sup>1</sup> In Verfahren, in denen das Urteil unmittelbar nach einer öffentlichen Verhandlung mündlich eröffnet worden ist, sowie in Verfahren, in denen die Öffentlichkeit im Einklang mit Artikel 6 Ziffer 1 EMRK, Artikel 14 Ziffer 1 IPBPR und Artikel 30 Absatz 3 BV von der Verhandlung ausgeschlossen wird, wird Privatpersonen vorbehältlich § 14 keine Akteneinsicht gewährt.
 
@@ -101,45 +151,52 @@ III. Akteneinsicht durch Privatpersonen
 
 <sup>3</sup> Der Entscheid über eine allfällige Anonymisierung richtet sich nach § 8 Absatz 2.
 
-## § 14 Im Besonderen <a id="art-14"></a>
+### § 14 Im Besonderen <a id="art-14"></a>
 
 <sup>1</sup> Privatpersonen kann auf Gesuch Einsicht in begründete Entscheide gewährt werden, soweit sie dafür ein wissenschaftliches oder sonst schutzwürdiges Interesse, insbesondere beruflicher Art, glaubhaft machen und soweit durch die Einsichtnahme keine Rechte oder überwiegenden Interessen der Parteien oder Dritter verletzt werden. Unter den gleichen Voraussetzungen kann ausnahmsweise Einsicht in weitere Akten gewährt werden.
 
 <sup>2</sup> Unter den gleichen Voraussetzungen können Privatpersonen zu wissenschaftlichen oder zu schutzwürdigen beruflichen Zwecken Kopien von begründeten Entscheiden und ausnahmsweise von weiteren Akten, in der Regel in anonymisierter Form, abgegeben werden.
 
-IV. Information der Medien
+## IV. Information der Medien
 
-## § 15 Verzeichnis der Medienschaffenden <a id="art-15"></a>
+### § 15[^art_15-1] Verzeichnis der Medienschaffenden <a id="art-15"></a>
 
 - a. Anspruch auf Eintragung
 
-<sup>1</sup> Das Obergericht führt ein Verzeichnis der Medienschaffenden.
+<sup>1</sup> Das Obergericht führt ein Verzeichnis der akkreditierten Medienschaffenden.
 
-<sup>2</sup> In das Verzeichnis können sich eintragen lassen
-
-a.    Medienunternehmen beziehungsweise deren Redaktionen,
-
-b.   Journalistinnen und Journalisten, welche die Voraussetzungen für die Eintragung in ein anerkanntes Berufsregister erfüllen,
+<sup>2</sup> In das Verzeichnis können sich eintragen lassen a. Medienunternehmen (unter Bezeichnung einer verantwortlichen Person), b. Journalistinnen und Journalisten, welche die Voraussetzungen für die Eintragung in ein anerkanntes Berufsregister erfüllen, 5
 
 die regelmässig über die Rechtspflege der Luzerner Gerichte Bericht erstatten wollen.
 
-<sup>3</sup> Medienschaffende müssen sich entsprechend ausweisen können (z.B. mit Presseausweis).
+<sup>3</sup> Medienschaffende müssen sich entsprechend ausweisen können (z.B. mit Ausweis für Medienschaffende).
 
-## § 16 b. Anforderungen an die Berichterstattung <a id="art-16b"></a>
+[^art_15-1]: Fassung gemäss Änderung vom 22. Juni 2007, in Kraft seit dem 1. Juli 2007 (G 2007 232).
+
+### § 16 <a id="art-16"></a>
+
+- b. Anforderungen an die Berichterstattung
 
 <sup>1</sup> Die Berichterstattung soll in sachlicher, angemessener Weise erfolgen und auf die schutzwürdigen Interessen der Prozessparteien gebührend Rücksicht nehmen. Insbesondere ist jede Art von Vorverurteilung, unnötiger Blossstellung oder suggestiver Berichterstattung zu vermeiden.
 
-<sup>2</sup> Die Nennung der Prozessparteien oder anderer Beteiligter sowie deren Abbildung darf nur im Einklang mit dem Bundesgesetz über den Datenschutz vom 19. Juni 1992 <sup>8</sup>    erfolgen.
+<sup>2</sup> Die Nennung der Prozessparteien oder anderer Beteiligter sowie deren Abbildung darf nur im Einklang mit dem Bundesgesetz über den Datenschutz vom 19. Juni 1999 [^art_16-1]erfolgen.
 
-<sup>3</sup> Das Obergericht kann Medienschaffende und Medienunternehmen aus dem Verzeichnis streichen, die sich nicht an die Anforderungen an die Berichterstattung halten.
+<sup>3</sup> Das Obergericht kann Medienschaffende und Medienunternehmen aus dem Verzeichnis der akkreditierten Medienschaffenden streichen, die sich nicht an die Anforderungen an die Berichterstattung halten.[^art_16-2]
 
-## § 17 c. Dienstleistungen für Medienschaffende <a id="art-17c"></a>
+[^art_16-1]: SR 235.1
+[^art_16-2]: Fassung gemäss Änderung vom 22. Juni 2007, in Kraft seit dem 1. Juli 2007 (G 2007 232).
 
-<sup>1</sup> Wer im Verzeichnis eingetragen ist, hat über die allgemeinen Rechte hinaus Anspruch auf die sich aus den §§ 18 bis 23 ergebenden Leistungen.
+### § 17[^art_17-1] <a id="art-17"></a>
 
-<sup>2</sup> In dringenden Fällen oder im Hinblick auf ein einzelnes Verfahren können die Leistungen auch Medienschaffenden gewährt werden, welche nicht im Verzeichnis eingetragen sind, aber die Voraussetzungen von § 15 Absatz 2 erfüllen.
+- c. Dienstleistungen für Medienschaffende
 
-## § 18 Auskunfterteilung <a id="art-18"></a>
+<sup>1</sup> Wer im Verzeichnis eingetragen ist, hat über die allgemeinen Rechte hinaus Anspruch auf die sich aus den §§ 18 bis 22 ergebenden Leistungen.
+
+<sup>2</sup> In dringenden Fällen oder im Hinblick auf ein einzelnes Verfahren können die Leistungen auch Medienschaffenden gewährt werden, welche nicht im Verzeichnis eingetragen sind, aber die Voraussetzungen für die Eintragung in ein anerkanntes Berufsregister erfüllen.
+
+[^art_17-1]: Fassung gemäss Änderung vom 22. Juni 2007, in Kraft seit dem 1. Juli 2007 (G 2007 232).
+
+### § 18 Auskunfterteilung <a id="art-18"></a>
 
 - a. Medienbeauftragte
 
@@ -147,76 +204,67 @@ die regelmässig über die Rechtspflege der Luzerner Gerichte Bericht erstatten 
 
 <sup>2</sup> Diese sind für den Kontakt mit den Medienschaffenden zuständig.
 
-<sup>3</sup> Sie erteilen Auskünfte allgemeiner Natur und leiten andere Anfragen an die zuständigen Stellen weiter.
+<sup>3</sup> Sie erteilen Auskünfte allgemeiner Natur und leiten andere Anfragen an die zuständigen Stellen weiter. 6
 
-## § 19 b. Gerichtskanzlei <a id="art-19b"></a>
+### § 19 <a id="art-19"></a>
+
+- b. Gerichtskanzlei
 
 <sup>1</sup> Die Gerichtskanzlei erteilt Auskunft über Gegenstand, Ort und Zeit öffentlicher Verhandlungen.
 
-<sup>2</sup> Sie erstellt zu diesem Zweck ein Verzeichnis mit den Namen der Parteien, das in der Kanzlei aufliegt und den Medienschaffenden auf Wunsch zugestellt wird.
+<sup>2</sup> Die Bekanntmachung der öffentlichen Verhandlungen erfolgt: a. im Internet (www.gerichte.lu.ch) oder b. durch ein Verzeichnis mit den Namen der Parteien, das in der Kanzlei aufliegt und den Medienschaffenden auf Wunsch zugestellt wird.[^art_19-1]
 
-## § 20 Akteneinsicht <a id="art-20"></a>
+[^art_19-1]: Fassung gemäss Änderung vom 22. Juni 2007, in Kraft seit dem 1. Juli 2007 (G 2007 232).
+
+### § 20 Akteneinsicht <a id="art-20"></a>
 
 - a. In Verfahren mit öffentlicher Verhandlung
 
-<sup>1</sup> In Verfahren mit öffentlicher Verhandlung gestattet der Abteilungspräsident oder die Abteilungspräsidentin den Medienschaffenden auf Anfrage, im Hinblick auf die Berichterstattung vor oder nach der Verhandlung Einsicht in die Akten zu nehmen nach Massgabe folgender Bestimmungen:
+<sup>1</sup> In Verfahren mit öffentlicher Verhandlung gestattet der Abteilungspräsident oder die Abteilungspräsidentin den akkreditierten Medienschaffenden auf Anfrage, im Hinblick auf die Berichterstattung vor oder nach der Verhandlung Einsicht in die Akten zu nehmen nach Massgabe folgender Bestimmungen:
 
-<sup>1.</sup> in Zivilsachen mit Zustimmung aller Parteien und nur, soweit dadurch keine Rechte oder überwiegenden Interessen Dritter verletzt werden; die Zustimmung der Parteien ist vom Medienschaffenden beizubringen,
-
-2\.   in Strafsachen in die Anklage oder in den Strafantrag.
+<sup>1.</sup> in Zivilsachen mit Zustimmung aller Parteien und nur, soweit dadurch keine Rechte oder überwiegenden Interessen Dritter verletzt werden; die Zustimmung der Parteien ist vom Medienschaffenden beizubringen, 2. in Strafsachen in die Anklage oder in den Strafantrag.[^art_20-1]
 
 <sup>2</sup> Das Aktenstudium durch das Gericht und durch die Parteien und ihre Vertreterinnen und Vertreter darf durch die Einsichtnahme der Medienschaffenden nicht beeinträchtigt werden.
 
-## § 21 b. In Verfahren ohne öffentliche Verhandlung <a id="art-21b"></a>
+[^art_20-1]: Fassung gemäss Änderung vom 22. Juni 2007, in Kraft seit dem 1. Juli 2007 (G 2007 232).
+
+### § 21 <a id="art-21"></a>
+
+- b. In Verfahren ohne öffentliche Verhandlung
 
 In Verfahren ohne öffentliche Verhandlung entscheidet der für den Fall zuständige Abteilungspräsident beziehungsweise die zuständige Abteilungspräsidentin nach Massgabe von § 8 Absatz 2 darüber, ob und in welchem Umfang Akteneinsicht für die Berichterstattung gewährt wird.
 
-## § 22 c. In Verfahren mit öffentlicher Urteilsverkündung <a id="art-22c"></a>
+### § 22[^art_22-1] Bekanntgabe von Entscheiden <a id="art-22"></a>
 
-<sup>1</sup> In Verfahren mit öffentlicher Urteilsverkündung, die in der Öffentlichkeit auf besonderes Interesse stossen, kann der Entscheid mit kurzer Begründung auf Anweisung des Abteilungspräsidenten beziehungsweise der Abteilungspräsidentin den Medien bekannt gegeben werden. Der vollständig begründete Entscheid wird den Medien auf Anfrage zugestellt.
+<sup>1</sup> In Verfahren mit öffentlicher Verhandlung wird den akkreditierten Medienschaffenden das Entscheidsdispositiv in geeigneter Form bekannt gegeben.
 
-<sup>2</sup> Der Entscheid über eine allfällige Anonymisierung (Eliminierung von Namen und/oder Teilen des Entscheides) richtet sich nach § 8 Absatz 2.
+<sup>2</sup> Der Entscheid mit Begründung kann den akkreditierten Medienschaffenden auf Anweisung des Abteilungspräsidenten beziehungsweise der Abteilungspräsidentin in geeigneter Form (z. B. in einem codegeschützten Medienraum im Internet) bekannt gegeben werden. Dies gilt unter Wahrung der Interessen der Geschädigten auch für 7
 
-## § 23 d. In Verfahren ohne öffentliche Urteilsverkündung <a id="art-23d"></a>
+Verfahren, in denen die Öffentlichkeit gemäss Artikel 5 Absatz 3 des Opferhilfegesetzes (OHG)[^art_22-2] ausgeschlossen wurde.
 
-In Verfahren ohne öffentliche Urteilsverkündung, die in der Öffentlichkeit auf besonderes Interesse stossen, kann der Entscheid mit Begründung auf Anweisung des Abteilungspräsidenten beziehungsweise der Abteilungspräsidentin in einer mit dem Amtsgeheimnis vereinbaren Form den Medien bekannt gegeben werden. Dies gilt unter Wahrung der Interessen der Geschädigten auch für Verfahren, in denen die Öffentlichkeit gemäss Artikel 5 Absatz 3 des Opferhilfegesetzes (OHG) <sup>9</sup>    ausgeschlossen wurde.
+<sup>3</sup> Der Entscheid über eine allfällige Anonymisierung (Eliminierung von Namen und/oder Teilen des Entscheides) richtet sich nach § 8 Absatz 2.
 
-V. Publikationen
+[^art_22-1]: Fassung gemäss Änderung vom 22. Juni 2007, in Kraft seit dem 1. Juli 2007 (G 2007 232).
+[^art_22-2]: SR 312.5
 
-## § 24 Fachpublikationen <a id="art-24"></a>
+### § 23[^art_23-1] <a id="art-23"></a>
+
+[^art_23-1]: Aufgehoben durch Änderung vom 22. Juni 2007, in Kraft seit dem 1. Juli 2007 (G 2007 232).
+
+## V. Publikationen
+
+### § 24 Fachpublikationen <a id="art-24"></a>
 
 <sup>1</sup> Über die Publikation von Gerichtsentscheiden in den Luzerner Gerichts- und Verwaltungsentscheiden (LGVE) entscheidet das Obergericht, über sonstige Publikationen von Gerichtsentscheiden das zuständige Gericht.
 
 <sup>2</sup> Die Gerichte regeln die interne Zuständigkeit.
 
-VI. Schlussbestimmung
+## VI. Schlussbestimmung
 
-## § 25 Inkrafttreten <a id="art-25"></a>
+### § 25 Inkrafttreten <a id="art-25"></a>
 
 Das Reglement tritt am 1. Februar 2005 in Kraft. Es ist zu veröffentlichen.
 
 Luzern, 26. November 2004
 
-Im Namen des Obergerichts
-
-Der Präsident: Stephan Wey
-
-Der Kanzleichef: Marco Meier * G 2004 601
-
-1 SRL Nr. 260
-
-2 SRL Nr. 262
-
-3 SRL Nr. 585
-
-4 SR 0.101. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-
-5 SR 0.103.2, auch UNO-Pakt II genannt. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-
-6 SR 101. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-7 SRL Nr. 265
-
-8 SR 235.1
-
-9 SR 312.5
+Im Namen des Obergerichts Der Präsident: Stephan Wey Der Kanzleichef: Marco Meier

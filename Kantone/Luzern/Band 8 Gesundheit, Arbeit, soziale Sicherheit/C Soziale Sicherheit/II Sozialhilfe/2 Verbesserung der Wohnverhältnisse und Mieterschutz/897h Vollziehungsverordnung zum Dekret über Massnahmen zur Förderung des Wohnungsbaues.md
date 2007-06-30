@@ -3,7 +3,7 @@ canton: "LU"
 nr: "897h"
 title: "Vollziehungsverordnung zum Dekret über Massnahmen zur Förderung des Wohnungsbaues"
 link: "https://srl.lu.ch/app/de/texts_of_law/897h"
-version_date: "2003-10-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "1966-05-31"
 in_force_since: "2001-01-01"
@@ -52,7 +52,7 @@ d.   Mansarden ausserhalb des Wohnungsabschlusses.
 
 a.    68 000 Franken für die Dreizimmerwohnung im Wirtschaftsraum Luzern mit den Gemeinden Luzern, Ebikon, Emmen, Littau, Kriens, Horw und Meggen;
 
-b.   60 000 Franken für die Dreizimmerwohnung in allen anderen Gemeinden. Das kantonale Amt für Hochbauten und Immobilien <sup>6</sup>    ist befugt, bei besonderen Verhältnissen und im Einzelfall Überschreitungen bis zur Limite von lit. a zuzulassen.
+b.   60 000 Franken für die Dreizimmerwohnung in allen anderen Gemeinden. Die kantonale Dienststelle Immobilien <sup>6</sup>    ist befugt, bei besonderen Verhältnissen und im Einzelfall Überschreitungen bis zur Limite von lit. a zuzulassen.
 
 <sup>2</sup> Für jedes weitere Zimmer erhöht sich die Kostengrenze um 10 000 Franken. Bei Ein- und Zweizimmerwohnungen vermindert sich die Kostengrenze entsprechend.
 
@@ -86,7 +86,7 @@ b.   60 000 Franken für die Dreizimmerwohnung in allen anderen Gemeinden. Das k
 
 ## § 7 Festsetzung der Mietzinse <a id="art-7"></a>
 
-<sup>1</sup> Alle Gesuche um Genehmigung der Mietzinsfestsetzung sind dem kantonalen Amt für Hochbauten und Immobilien zu unterbreiten.
+<sup>1</sup> Alle Gesuche um Genehmigung der Mietzinsfestsetzung sind der kantonalen Dienststelle Immobilien zu unterbreiten.
 
 <sup>2</sup> Als landesüblich im Sinne von Artikel 21 Absatz 2 der Vollzugsverordnung II gelten die jeweiligen Ansätze der Luzerner Kantonalbank.
 
@@ -98,25 +98,25 @@ b.   60 000 Franken für die Dreizimmerwohnung in allen anderen Gemeinden. Das k
 
 <sup>1</sup> Die Gemeinden haben die Erhaltung des Zweckes der Wohnbauhilfe im Einzelfall zu überwachen. Sie haben gemäss Artikel 25 der Vollzugsverordnung II mindestens alle zwei Jahre die Einkommens- und Vermögensverhältnisse der Bewohner der begünstigten Wohnbauten zu überprüfen.
 
-<sup>2</sup> Das Prüfungsergebnis ist jeweils an das kantonale Amt für Hochbauten und Immobilien weiterzuleiten. Gemeinden, die der Kontrollpflicht für diese oder frühere Wohnbauaktionen nicht oder ungenügend nachkommen, können von der Beteiligung an der Wohnbauaktion ausgeschlossen werden.
+<sup>2</sup> Das Prüfungsergebnis ist jeweils an die kantonale Dienststelle Immobilien weiterzuleiten. Gemeinden, die der Kontrollpflicht für diese oder frühere Wohnbauaktionen nicht oder ungenügend nachkommen, können von der Beteiligung an der Wohnbauaktion ausgeschlossen werden.
 
-<sup>3</sup> Bei Feststellung einer Zweckentfremdung trifft das kantonale Amt für Hochbauten und Immobilien die Massnahmen gemäss Artikel 24 der Vollzugsverordnung II und erstattet gegebenenfalls Meldung an das Eidg. Büro für Wohnungsbau.
+<sup>3</sup> Bei Feststellung einer Zweckentfremdung trifft die kantonale Dienststelle Immobilien die Massnahmen gemäss Artikel 24 der Vollzugsverordnung II und erstattet gegebenenfalls Meldung an das Eidg. Büro für Wohnungsbau.
 
 ## § 9 Bürgschaft und Kapitalbeschaffung <a id="art-9"></a>
 
-Wird im Sinne von § 7 Absatz 3 des Dekretes <sup>8</sup>    die Bürgschaft des Bundes oder werden vom Bund Darlehen für die Finanzierung bestimmter Projekte beansprucht, sind hiefür die einschlägigen Bestimmungen der bundesrätlichen Vollzugsverordnung II massgebend. Die in diesem Zusammenhang vom Kanton zu erfüllenden Aufgaben sind dem kantonalen Amt für Hochbauten und Immobilien übertragen.
+Wird im Sinne von § 7 Absatz 3 des Dekretes <sup>8</sup>    die Bürgschaft des Bundes oder werden vom Bund Darlehen für die Finanzierung bestimmter Projekte beansprucht, sind hiefür die einschlägigen Bestimmungen der bundesrätlichen Vollzugsverordnung II massgebend. Die in diesem Zusammenhang vom Kanton zu erfüllenden Aufgaben sind der kantonalen Dienststelle Immobilien übertragen.
 
 II. Verfahren, Abrechnung und Zuständigkeit
 
 ## § 10 Vorabklärung <a id="art-10"></a>
 
-Vorgängig der definitiven Gesuchseingabe sollen zur Vorabklärung, ob für ein Bauvorhaben grundsätzlich die Wohnbauhilfe in Betracht kommt, unter Verwendung des amtlichen Formulars des kantonalen Amtes für Hochbauten und Immobilien, die Unterlagen gemäss Artikel 38 der Vollzugsverordnung II eingereicht werden.
+Vorgängig der definitiven Gesuchseingabe sollen zur Vorabklärung, ob für ein Bauvorhaben grundsätzlich die Wohnbauhilfe in Betracht kommt, unter Verwendung des amtlichen Formulars der kantonalen Dienststelle Immobilien, die Unterlagen gemäss Artikel 38 der Vollzugsverordnung II eingereicht werden.
 
 ## § 11 Definitive Gesuche <a id="art-11"></a>
 
-<sup>1</sup> Die Beitragsgesuche sind im Sinne von Artikel 39 der Vollzugsverordnung II auf amtlichem Formular dem Gemeinderat einzureichen. Die Unterlagen müssen mindestens zwei Monate vor dem vorgesehenen Baubeginn im Besitze des kantonalen Amtes für Hochbauten und Immobilien sein.
+<sup>1</sup> Die Beitragsgesuche sind im Sinne von Artikel 39 der Vollzugsverordnung II auf amtlichem Formular dem Gemeinderat einzureichen. Die Unterlagen müssen mindestens zwei Monate vor dem vorgesehenen Baubeginn im Besitze der kantonalen Dienststelle Immobilien sein.
 
-<sup>2</sup> Das kantonale Amt für Hochbauten und Immobilien ist berechtigt, allfällig weitere zur Beurteilung der Beitragsberechtigung des Gesuchstellers und des Bauvorhabens notwendige Unterlagen einzuverlangen.
+<sup>2</sup> Die kantonale Dienststelle Immobilien ist berechtigt, allfällig weitere zur Beurteilung der Beitragsberechtigung des Gesuchstellers und des Bauvorhabens notwendige Unterlagen einzuverlangen.
 
 <sup>3</sup> Sofern in einer Gemeinde die Gesuche das zugeteilte Wohnungskontingent übersteigen, wird zur Auswahl der geeigneten Bauprojekte das Verfahren nach § 10 angewendet. Bei annähernd gleichen Vorzügen werden jene Bauprojekte berücksichtigt, die im Verhältnis zu den dafür aufzuwendenden Mitteln besser geeignet sind, das mit der Aktion verfolgte Ziel zu erreichen.
 
@@ -124,25 +124,23 @@ Vorgängig der definitiven Gesuchseingabe sollen zur Vorabklärung, ob für ein 
 
 <sup>1</sup> Der Gemeinderat hat die eingegangenen Gesuche auf ihr Bedürfnis und die Unterlagen auf deren formelle Richtigkeit zu prüfen. Gesuche, die die formellen Voraussetzungen dieser Verordnung nicht erfüllen, sind an den Gesuchsteller zur Vervollständigung zurückzuweisen.
 
-<sup>2</sup> Der Gemeinderat leitet die Gesuche nach Prüfung und Beschlussfassung unter Beilage der schriftlichen Erklärung bezüglich Übernahme der Gemeindeleistungen an das kantonale Amt für Hochbauten und Immobilien weiter. Der Gemeinderat hat nicht nur die empfohlenen, sondern alle eingereichten Gesuche weiterzuleiten.
+<sup>2</sup> Der Gemeinderat leitet die Gesuche nach Prüfung und Beschlussfassung unter Beilage der schriftlichen Erklärung bezüglich Übernahme der Gemeindeleistungen an die kantonale Dienststelle Immobilien weiter. Der Gemeinderat hat nicht nur die empfohlenen, sondern alle eingereichten Gesuche weiterzuleiten.
 
 ## § 13 Beitragszusicherung und Annahmeerklärung <a id="art-13"></a>
 
 Absatz 1 <sup>9</sup>
 
-<sup>2</sup> Die Verfügung über die gesamten zugesicherten Leistungen der Gemeinwesen wird dem Gesuchsteller durch das kantonale Amt für Hochbauten und Immobilien schriftlich eröffnet. Der Gesuchsteller hat diesem innert Monatsfrist seit Eingang der Verfügung Mitteilung zu machen, ob er die an die Zusicherung der Wohnbauhilfe geknüpften Bedingungen annehmen will oder nicht.
+<sup>2</sup> Die Verfügung über die gesamten zugesicherten Leistungen der Gemeinwesen wird dem Gesuchsteller durch die kantonale Dienststelle Immobilien schriftlich eröffnet. Der Gesuchsteller hat dieser innert Monatsfrist seit Eingang der Verfügung Mitteilung zu machen, ob er die an die Zusicherung der Wohnbauhilfe geknüpften Bedingungen annehmen will oder nicht.
 
 ## § 14 Bauabrechnung <a id="art-14"></a>
 
-<sup>1</sup> Nach Bauvollendung hat die Bauherrschaft im Sinne von Artikel 46 der Vollzugsverordnung II dem kantonalen Amt für Hochbauten und Immobilien eine von ihr und vom Bauleiter unterzeichnete Bauabrechnung einzureichen.
+<sup>1</sup> Nach Bauvollendung hat die Bauherrschaft im Sinne von Artikel 46 der Vollzugsverordnung II der kantonalen Dienststelle Immobilien eine von ihr und vom Bauleiter unterzeichnete Bauabrechnung einzureichen.
 
-<sup>2</sup> Das kantonale Amt für Hochbauten und Immobilien prüft die Bauabrechnungen auf ihre Richtigkeit und ermittelt die endgültigen Anlagekosten.
-
-III. Schlussbestimmungen
+<sup>2</sup> Die kantonale Dienststelle Immobilien prüft die Bauabrechnungen auf ihre Richtigkeit und ermittelt die endgültigen Anlagekosten. III. Schlussbestimmungen
 
 ## § 15 Vollzug <a id="art-15"></a>
 
-Mit dem Vollzug des Dekretes <sup>10</sup>    und dieser Verordnung werden das kantonale Finanzdepartement und das ihm unterstellte kantonale Amt für Hochbauten und Immobilien beauftragt.
+Mit dem Vollzug des Dekretes <sup>10</sup>    und dieser Verordnung werden das kantonale Finanzdepartement und die ihm unterstellte kantonale Dienststelle Immobilien beauftragt.
 
 ## § 16 Inkrafttreten <a id="art-16"></a>
 
@@ -166,7 +164,7 @@ Der Staatsschreiber: Krieger * V XVII 112
 
 5 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 1 und 15 die Bezeichnung «Baudepartement» durch «Finanzdepartement» ersetzt.
 
-6 Gemäss Änderung vom 23. September 2003 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde in den §§ 3 und 7–15 die Bezeichnung «Liegenschaftsverwaltung» durch «Amt für Hochbauten und Immobilien» ersetzt.
+6 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 3 und 7–15 die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 
 7 Eingefügt durch Änderung vom 16. April 1973, in Kraft seit dem 1. Mai 1973 (V XVIII 653).
 
