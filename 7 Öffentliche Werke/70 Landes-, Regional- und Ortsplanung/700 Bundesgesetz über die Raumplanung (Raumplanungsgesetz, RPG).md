@@ -3,8 +3,8 @@ sr: "700"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070701/de"
+version_date: "2007-07-01"
 type: "Bundesgesetz"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Raumplanungsgesetz, RPG)[^raumplanungsgesetz_rpg_1-1]
 
-vom 22. Juni 1979 (Stand am 13. Juni 2006)
+vom 22. Juni 1979 (Stand am 1. Juli 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -140,7 +140,11 @@ Richtpläne zeigen mindestens
 
 <sup>1</sup> Die Kantone ordnen Zuständigkeit und Verfahren.
 
-<sup>2</sup> Sie regeln, wie die Gemeinden und andere Träger raumwirksamer Aufgaben beim Erarbeiten der Richtpläne mitwirken.
+<sup>2</sup> Sie regeln, wie die Gemeinden, andere Träger raumwirksamer Aufgaben sowie die beschwerdeberechtigten Umwelt-, Natur- und Heimatschutzorganisationen nach Artikel 55 des Umweltschutzgesetzes vom 7. Oktober 1983[^art_10-1] und nach Artikel 12 des Bundesgesetzes vom 1. Juli 1966[^art_10-2] über den Natur- und Heimatschutz beim Erarbeiten der Richtpläne mitwirken.[^art_10-3]
+
+[^art_10-1]: SR 814.01 
+[^art_10-2]: SR 451 
+[^art_10-3]: Fassung gemäss Ziff. II 2 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391) 
 
 #### Art. 11 Genehmigung des Bundesrates <a id="art-11"></a>
 
@@ -338,7 +342,7 @@ Kantonalrechtliche Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
 <sup>3</sup> Bewilligungen nach den Absätzen 1 und 2 dürfen nur erteilt werden, wenn:
 
 - a. die Baute oder Anlage für den bisherigen Zweck nicht mehr benötigt wird, für die vorgesehene Nutzung geeignet ist und keine Ersatzbaute zur Folge hat, die nicht notwendig ist;
-- b. die äussere Erscheinung und die bauliche Grundstruktur im wesentlichen unverändert bleiben;
+- b. die äussere Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben;
 - c. höchstens eine geringfügige Erweiterung der bestehenden Erschliessung notwendig ist und sämtliche Infrastrukturkosten, die im Zusammenhang mit der vollständigen Zweckänderung der Bauten und Anlagen anfallen, auf deren Eigentümer überwälzt werden;
 - d. die landwirtschaftliche Bewirtschaftung des umliegenden Grundstücks nicht gefährdet ist;
 - e. keine überwiegenden Interessen entgegenstehen.

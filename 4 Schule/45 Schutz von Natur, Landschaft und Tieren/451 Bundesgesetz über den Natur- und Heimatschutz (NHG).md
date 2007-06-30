@@ -3,8 +3,8 @@ sr: "451"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070701/de"
+version_date: "2007-07-01"
 type: "Bundesgesetz"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (NHG)[^nhg_1-1]
 
-vom 1. Juli 1966 (Stand am 13. Juni 2006)
+vom 1. Juli 1966 (Stand am 1. Juli 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -168,58 +168,110 @@ Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4 des Militä
 [^art_11-1]: SR 510.10 
 [^art_11-2]: Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (SR 510.10). 
 
-### Beschwerderecht der Gemeinden und Organisationen
+### Beschwerderecht der Gemeinden und der Organisationen
+
+### 1. Beschwerdeberechtigung
 
 #### Art. 12[^art_12-1] <a id="art-12"></a>
 
-<sup>1</sup> Den Gemeinden sowie den gesamtschweizerischen Organisationen, die sich dem Naturschutz, dem Heimatschutz, der Denkmalpflege oder verwandten, rein ideellen Zielen widmen und mindestens seit zehn Jahren bestehen, steht das Beschwerderecht zu, soweit gegen kantonale Verfügungen oder gegen Verfügungen von Bundesbehörden letztinstanzlich die Beschwerde an das Bundesverwaltungsgericht oder an das Bundesgericht zulässig ist.[^art_12-2]
+<sup>1</sup> Gegen Verfügungen der kantonalen Behörden oder der Bundesbehörden steht das Beschwerderecht zu:
 
-<sup>2</sup> Der Bundesrat bezeichnet die zur Beschwerde berechtigten Organisationen.
+- a. den Gemeinden;
+- b. den Organisationen, die sich dem Naturschutz, dem Heimatschutz, der Denkmalpflege oder verwandten Zielen widmen, unter folgenden Voraussetzungen:
+- 1. Die Organisation ist gesamtschweizerisch tätig.
+- 2. Sie verfolgt rein ideelle Zwecke; allfällige wirtschaftliche Tätigkeiten müssen der Erreichung der ideellen Zwecke dienen.
 
-<sup>3</sup> Die Gemeinden und Organisationen sind auch berechtigt:
+<sup>2</sup> Das Beschwerderecht steht den Organisationen nur für Rügen in Rechtsbereichen zu, die seit mindestens zehn Jahren Gegenstand ihres statutarischen Zwecks bilden.
 
-- a. die Rechtsmittel des kantonalen Rechts zu ergreifen;
-- b. Einsprachen und Begehren nach den Artikeln 9, 35 und 55 des Bundesgesetzes vom 20. Juni 1930[^art_12-3] über die Enteignung (EntG) geltend zu machen.
+<sup>3</sup> Der Bundesrat bezeichnet die zur Beschwerde berechtigten Organisationen.
 
-<sup>4</sup> Die Beschwerde gegen den Entscheid über die Gewährung eines Bundesbeitrages ist unzulässig, wenn über die Planung, das Werk oder die Anlage bereits anderweitig in Erfüllung einer Bundesaufgabe mit einer Verfügung nach Absatz 1 entschieden worden ist.
+<sup>4</sup> Zuständig für die Beschwerdeerhebung ist das oberste Exekutivorgan der Organisation.
 
-<sup>5</sup> Die Beschwerde gegen den Entscheid über die Gewährung eines Bundesbeitrages ist ausserdem unzulässig, wenn die Gemeinden und Organisationen in einem kantonalen Verfahren über die Planung, das Werk oder die Anlage gegen den ersten nach Artikel 12a Absatz 1 eröffneten Entscheid, der ihren Anliegen nicht entsprochen hat, kein Rechtsmittel ergriffen haben, obschon sie dazu berechtigt gewesen wären.
+<sup>5</sup> Die Organisationen können ihre rechtlich selbständigen kantonalen und überkantonalen Unterorganisationen für deren örtliches Tätigkeitsgebiet generell zur Erhebung von Einsprachen und im Einzelfall zur Erhebung von Beschwerden ermächtigen.
 
-[^art_12-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
-[^art_12-2]: Fassung gemäss Anhang Ziff. 43 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
-[^art_12-3]: SR 711 
+[^art_12-1]: Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst. b Ziff. 2 tritt am 1. Juli 2010 in Kraft (siehe Ziff. III Abs. 3 der genannten Änd.). 
 
-### Eröffnung der Verfügung und Verfahrenseintritt
+### 2. Unzulässige Beschwerden gegen den Entscheid über die Gewährung
 
 #### Art. 12a[^art_12a-1] <a id="art-12a"></a>
 
-<sup>1</sup> Besteht in einem Verfahren ein Beschwerderecht nach Artikel 12 Absatz 1, so eröffnet die Behörde ihre Verfügung den Gemeinden und Organisationen durch schriftliche Mitteilung oder durch Veröffentlichung im Bundesblatt oder im kantonalen Publikationsorgan. Die öffentliche Auflage dauert in der Regel 30 Tage.[^art_12a-2]
+Die Beschwerde gegen den Entscheid über die Gewährung eines Bundesbeitrages ist unzulässig, wenn über die Planung, das Werk oder die Anlage bereits anderweitig in Erfüllung einer Bundesaufgabe mit einer Verfügung nach Artikel 12 Absatz 1 entschieden worden ist.
 
-<sup>2</sup> Sieht das Bundesrecht oder das kantonale Recht vor, dass vor dem Erlass der Verfügung ein Einspracheverfahren durchgeführt wird, so sind Gemeinden und Organisationen nur beschwerdebefugt, wenn sie sich an diesem Einspracheverfahren als Partei beteiligt haben. In diesem Fall ist das Gesuch nach den Vorschriften von Absatz 1 zu veröffentlichen.
+[^art_12a-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121). Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). 
 
-<sup>3</sup> Gemeinden und Organisationen, die kein Rechtsmittel ergriffen haben, können sich am weiteren Verfahren nur noch als Partei beteiligen, wenn die Verfügung zugunsten einer anderen Partei geändert wird und sie dadurch beschwert werden.
-
-<sup>4</sup> Wird über das Vorhaben im Verfahren nach EntG[^art_12a-3] entschieden, so sind die Absätze 1 und 3 nicht anwendbar.
-
-[^art_12a-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
-[^art_12a-2]: Zweiter Satz eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591). 
-[^art_12a-3]: SR 711 
-
-### Beschwerderecht der Kantone und des zuständigen Bundesamtes
+### 3. Eröffnung der Verfügung
 
 #### Art. 12b[^art_12b-1] <a id="art-12b"></a>
+
+<sup>1</sup> Die Behörde eröffnet den Gemeinden und Organisationen ihre Verfügungen nach Artikel 12 Absatz 1 durch schriftliche Mitteilung oder durch Veröffentlichung im Bundesblatt oder im kantonalen Publikationsorgan. Die öffentliche Auflage dauert in der Regel 30 Tage.
+
+<sup>2</sup> Sieht das Bundesrecht oder das kantonale Recht ein Einspracheverfahren vor, so sind auch die Gesuche nach Absatz 1 zu veröffentlichen.
+
+[^art_12b-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121). Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). 
+
+### 4. Verlust der Beschwerdelegitimation
+
+#### Art. 12c[^art_12c-1] <a id="art-12c"></a>
+
+<sup>1</sup> Gemeinden und Organisationen, die kein Rechtsmittel ergriffen haben, können sich am weiteren Verfahren nur noch als Partei beteiligen, wenn sie durch eine Änderung der Verfügung beschwert sind. Für Enteignungen gilt das Bundesgesetz vom 20. Juni 1930[^art_12c-2] über die Enteignung.
+
+<sup>2</sup> Hat sich eine Gemeinde oder eine Organisation an einem Einspracheverfahren nach Bundesrecht oder kantonalem Recht nicht beteiligt, so kann sie keine Beschwerde mehr erheben.
+
+<sup>3</sup> Hat eine Organisation gegen einen Nutzungsplan mit Verfügungscharakter zulässige Rügen nicht erhoben oder sind die Rügen rechtskräftig abgelehnt worden, so darf die Organisation diese Rügen in einem nachfolgenden Verfahren nicht mehr vorbringen.
+
+<sup>4</sup> Die Absätze 2 und 3 gelten auch für Einsprachen und Beschwerden nach kantonalem Recht gegen Nutzungspläne.
+
+[^art_12c-1]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). 
+[^art_12c-2]: SR 711 
+
+### 5. Vereinbarungen zwischen Gesuchstellern und Organisationen
+
+#### Art. 12d[^art_12d-1] <a id="art-12d"></a>
+
+<sup>1</sup> Treffen Gesuchsteller und Organisation Vereinbarungen über Verpflichtungen, die Belange des öffentlichen Rechts betreffen, so gelten diese ausschliesslich als gemeinsame Anträge an die Behörde. Diese berücksichtigt das Ergebnis in ihrer Verfügung oder ihrem Entscheid. Sie verzichtet darauf, wenn es Mängel nach Artikel 49 des Bundesgesetzes vom 20. Dezember 1968[^art_12d-2] über das Verwaltungsverfahren aufweist.
+
+<sup>2</sup> Vereinbarungen zwischen Gesuchstellern und Organisationen über finanzielle oder andere Leistungen sind nicht zulässig, soweit diese bestimmt sind für:
+
+- a. die Durchsetzung von Verpflichtungen des öffentlichen Rechts, insbesondere behördlicher Auflagen;
+- b. Massnahmen, die das öffentliche Recht nicht vorsieht oder die in keinem Zusammenhang mit dem Vorhaben stehen;
+- c. die Abgeltung eines Rechtsmittelverzichts oder eines anderen prozessualen Verhaltens.
+
+<sup>3</sup> Die Rechtsmittelbehörde tritt auf eine Beschwerde nicht ein, wenn diese rechtsmissbräuchlich ist oder die Organisation unzulässige Leistungen im Sinne von Absatz 2 gefordert hat.
+
+[^art_12d-1]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). 
+[^art_12d-2]: SR 172.021 
+
+### 6. Vorzeitiger Baubeginn
+
+#### Art. 12e[^art_12e-1] <a id="art-12e"></a>
+
+Mit Bauarbeiten kann vor Abschluss des Verfahrens begonnen werden, soweit der Ausgang des Verfahrens die Arbeiten nicht beeinflussen kann.
+
+[^art_12e-1]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). 
+
+### 7. Verfahrenskosten
+
+#### Art. 12f [^art_12f-1] <a id="art-12f"></a>
+
+Unterliegt die Organisation im Verfahren, so werden ihr für die Beschwerdeführung vor Bundesbehörden die Kosten auferlegt.
+
+[^art_12f-1]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). 
+
+#### Beschwerderecht der Kantone und des zuständigen Bundesamtes
+
+##### Art. 12g[^art_12g-1] <a id="art-12g"></a>
 
 <sup>1</sup> Die Kantone sind zur Beschwerde gegen Verfügungen von Bundesbehörden nach Artikel 12 Absatz 1 berechtigt.
 
 <sup>2</sup> Das zuständige Bundesamt ist zur Beschwerde gegen kantonale Verfügungen nach Artikel 12 Absatz 1 berechtigt; es kann die Rechtsmittel des eidgenössischen und kantonalen Rechts ergreifen.
 
-[^art_12b-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
+[^art_12g-1]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). 
 
 ## 2. Abschnitt: Unterstützung von Naturschutz, Heimatschutz und Denkmalpflege durch den Bund und eigene Massnahmen des Bundes[^2_abschnitt-1] 
 
 [^2_abschnitt-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
-### Beiträge zur Erhaltung von schützenswerten Objekten
+### Beiträge zur Erhaltung von
 
 #### Art. 13 <a id="art-13"></a>
 
@@ -391,17 +443,21 @@ Das Sammeln wildwachsender Pflanzen und das Fangen frei lebender Tiere zu Erwerb
 
 <sup>2</sup> Die Kantone können solche Verbote für weitere Arten erlassen.
 
-<sup>3</sup> Der Bundesrat kann zudem aus Gründen des Artenschutzes die Pro-duktion, das Inverkehrbringen sowie die Ein-, Aus- und Durchfuhr von Pflanzen oder pflanzlichen Erzeugnissen an Bedingungen knüpfen, einschränken oder verbieten.<sup>60</sup>
+<sup>3</sup> Der Bundesrat kann zudem aus Gründen des Artenschutzes die Pro-duktion, das Inverkehrbringen sowie die Ein-, Aus- und Durchfuhr von Pflanzen oder pflanzlichen Erzeugnissen an Bedingungen knüpfen, einschränken oder verbieten.[^art_20-2]
 
 [^art_20-1]: Fassung des zweiten Satzes gemäss Anhang Ziff. 2 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (SR 814.91). 
+[^art_20-2]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 
 
 ### Ufervegetation
 
-#### Art. 21<sup>61</sup> <a id="art-21"></a>
+#### Art. 21[^art_21-1] <a id="art-21"></a>
 
 <sup>1</sup> Die Ufervegetation (Schilf- und Binsenbestände, Auenvegetationen sowie andere natürliche Pflanzengesellschaften im Uferbereich) darf weder gerodet noch überschüttet noch auf andere Weise zum Absterben gebracht werden.
 
-<sup>2</sup> Soweit es die Verhältnisse erlauben, sorgen die Kantone dafür, dass dort, wo sie fehlt, Ufervegetation angelegt wird oder zumindest die Voraussetzungen für deren Gedeihen geschaffen werden.<sup>62</sup>
+<sup>2</sup> Soweit es die Verhältnisse erlauben, sorgen die Kantone dafür, dass dort, wo sie fehlt, Ufervegetation angelegt wird oder zumindest die Voraussetzungen für deren Gedeihen geschaffen werden.[^art_21-2]
+
+[^art_21-1]: Fassung gemäss Art. 66 Ziff. 1 des Umweltschutzgesetzes vom 7. Okt. 1983, in Kraft seit 1. Jan. 1985 (SR 814.01). 
+[^art_21-2]: Eingefügt durch Art. 75 Ziff. 2 des Gewässerschutzgesetzes vom 24. Jan. 1991 (SR 814.20). Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
 ### Ausnahmebewilligungen
 
@@ -409,20 +465,15 @@ Das Sammeln wildwachsender Pflanzen und das Fangen frei lebender Tiere zu Erwerb
 
 <sup>1</sup> Die zuständige kantonale Behörde kann für das Sammeln und Ausgraben geschützter Pflanzen und das Fangen von Tieren zu wissenschaftlichen sowie zu Lehr- und Heilzwecken in bestimmten Gebieten Ausnahmen gestatten.
 
-<sup>2</sup> Sie kann die Beseitigung der Ufervegetation in den durch die Wasserbaupolizei- oder Gewässerschutzgesetzgebung erlaubten Fällen für standortgebundene Vorhaben bewilligen.<sup>63</sup>
+<sup>2</sup> Sie kann die Beseitigung der Ufervegetation in den durch die Wasserbaupolizei- oder Gewässerschutzgesetzgebung erlaubten Fällen für standortgebundene Vorhaben bewilligen.[^art_22-1]
 
-<sup>3</sup> Begründet ein anderer Erlass die Zuständigkeit einer Bundesbehörde zum Entscheid über ein Vorhaben, so erteilt diese Behörde die Ausnahmebewilligung. ...[^art_22-1].[^art_22-2]
+<sup>3</sup> Begründet ein anderer Erlass die Zuständigkeit einer Bundesbehörde zum Entscheid über ein Vorhaben, so erteilt diese Behörde die Ausnahmebewilligung. ...[^art_22-2].[^art_22-3]
 
-[^art_22-1]: Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). 
-[^art_22-2]: Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (SR 510.10). 
+[^art_22-1]: Fassung gemäss Art. 75 Ziff. 2 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft seit 1. Nov. 1992 (SR 814.20). 
+[^art_22-2]: Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). 
+[^art_22-3]: Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (SR 510.10). 
 
 ### Fremde Tier- und Pflanzenarten: Bewilligungspflicht
-
-### 60 Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 61 Fassung gemäss Art. 66 Ziff. 1 des Umweltschutzgesetzes vom 7. Okt. 1983, in Kraft seit
-
-### 1. Jan. 1985 (SR 814.01). 62 Eingefügt durch Art. 75 Ziff. 2 des Gewässerschutzgesetzes vom 24. Jan. 1991 (SR 814.20). Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit
-
-### 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 63 Fassung gemäss Art. 75 Ziff. 2 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft seit 1. Nov. 1992 (SR 814.20).
 
 #### Art. 23[^art_23-1] <a id="art-23"></a>
 
@@ -430,9 +481,9 @@ Das Ansiedeln von Tieren und Pflanzen landes- oder standortfremder Arten, Untera
 
 [^art_23-1]: Fassung gemäss Art. 27 Ziff. 2 des Jagdgesetzes vom 20. Juni 1986, in Kraft seit 1. April 1988 (SR 922.0). 
 
-### Abschnitt 3a:[^abschnitt_3a_67-1]
+### Abschnitt 3a:[^abschnitt_3a_70-1]
 
-[^abschnitt_3a_67-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
+[^abschnitt_3a_70-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
 ### Moore und Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung 
 
@@ -480,9 +531,9 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 - c. Massnahmen zum Schutz von Menschen vor Naturereignissen;
 - d. die für die Anwendung der Buchstaben a–c notwendigen Infrastrukturanlagen.
 
-## 4. Abschnitt: Strafbestimmungen[^4_abschnitt_strafbestimmungen68-1]
+## 4. Abschnitt: Strafbestimmungen[^4_abschnitt_strafbestimmungen71-1]
 
-[^4_abschnitt_strafbestimmungen68-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
+[^4_abschnitt_strafbestimmungen71-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
 
 ### Vergehen
 
@@ -490,8 +541,7 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 <sup>1</sup> Mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich und ohne Berechtigung:
 
-- a.[^art_24-2] ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte Naturlandschaft oder ein geschütztes Biotop zerstört oder schwer beschädigt;
-- b. Ufervegetation im Sinne von Artikel 21 rodet, überschüttet oder auf andere Weise zum Absterben bringt;
+- a.[^art_24-2] ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte Naturlandschaft oder ein geschütztes Biotop zerstört oder schwer beschädigt; b. Ufervegetation im Sinne von Artikel 21 rodet, überschüttet oder auf andere Weise zum Absterben bringt;
 - c.[^art_24-3] im Boden enthaltene Naturkörper oder Altertümer von wissenschaftlichem Wert[^art_24-4] (Art. 724 Abs. 1 ZGB[^art_24-5] zerstört oder schwer beschädigt;
 - d.[^art_24-6] Pflanzen oder pflanzliche Erzeugnisse nach den Anhängen I– III des Übereinkommens vom 3. März 1973[^art_24-7] über den inter-nationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen entgegen dem Abkommen ein- oder ausführt, durch das Land befördert oder in Besitz nimmt.
 
@@ -518,7 +568,7 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer:
 [^art_24a-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
 [^art_24a-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 
 
-### Anwendung auf juristische Personen und Handelsgesellschaften
+### Anwendung auf juristische
 
 #### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
@@ -529,16 +579,13 @@ Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^art_24b-2] über das 
 
 ### Einziehung
 
-#### Art. 24c[^art_24c-1] <a id="art-24c"></a>
+#### Art. 24c<sup>83</sup> <a id="art-24c"></a>
 
-Artikel 58 des Strafgesetzbuches[^art_24c-2] über die Einziehung unrechtmässig erlangter Gegenstände und Vermögensvorteile ist anwendbar.
-
-[^art_24c-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
-[^art_24c-2]: SR 311.0. Heute: Art. 69. 
+Artikel 58 des Strafgesetzbuches<sup>84</sup> über die Einziehung unrechtmässig erlangter Gegenstände und Vermögensvorteile ist anwendbar.
 
 ### Strafverfolgung
 
-#### Art. 24d<sup>82</sup> <a id="art-24d"></a>
+#### Art. 24d<sup>85</sup> <a id="art-24d"></a>
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
@@ -549,6 +596,8 @@ Artikel 58 des Strafgesetzbuches[^art_24c-2] über die Einziehung unrechtmässig
 [^art_24d-3]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 
 
 ### Wiederherstellung des rechtmässigen Zustandes
+
+### 83 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 84 SR 311.0. Heute: Art. 69. 85 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445).
 
 #### Art. 24e[^art_24e-1] <a id="art-24e"></a>
 
@@ -568,8 +617,6 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^organisation-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155 1174; BBl 1993 II 1445). 
 
-### 82 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445).
-
 #### Art. 25[^art_25-1] <a id="art-25"></a>
 
 <sup>1</sup> Der Bundesrat bestellt eine oder mehrere beratende Kommissionen für den Naturschutz, den Heimatschutz und die Denkmalpflege.
@@ -588,9 +635,9 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^art_25a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155 1174; BBl 1993 II 1445). 
 
-## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen91-1]
+## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen94-1]
 
-[^6_abschnitt_schlussbestimmungen91-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
+[^6_abschnitt_schlussbestimmungen94-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
 ### Wiederherstellung von Mooren und Moorlandschaften
 
