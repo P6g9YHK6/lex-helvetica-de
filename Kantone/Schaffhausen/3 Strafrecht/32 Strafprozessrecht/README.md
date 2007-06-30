@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [320.100](320.100%20Strafprozessordnung%20f%C3%BCr%20den%20Kanton%20Schaffhausen.md) | Strafprozessordnung für den Kanton Schaffhausen |  | 2005-04-01 | 2007-04-01 |
+| [320.100](320.100%20Strafprozessordnung%20f%C3%BCr%20den%20Kanton%20Schaffhausen.md) | Strafprozessordnung für den Kanton Schaffhausen |  | 2005-04-01 | 2007-07-01 |
 | [320.111](320.111%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Archivierung%20der%20Akten%20im%20Strafverfahren.md) | Verordnung des Obergerichts über die Archivierung der Akten im Strafverfahren |  | 1988-09-01 | 1988-09-01 |
 | [320.300](320.300%20Gesetz%20%C3%BCber%20die%20Jugendstrafrechtspflege.md) | Gesetz über die Jugendstrafrechtspflege |  | 2005-01-01 | 2007-01-01 |
 | [320.411](320.411%20Verordnung%20%C3%BCber%20die%20erkennungsdienstliche%20Behandlung%20von%20Personen.md) | Verordnung über die erkennungsdienstliche Behandlung von Personen |  | 1988-09-01 | 2007-06-01 |
