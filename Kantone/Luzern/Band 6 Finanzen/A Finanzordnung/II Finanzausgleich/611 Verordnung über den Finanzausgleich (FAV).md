@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2006-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -29,13 +29,13 @@ source_format: "pdf"
 
 ## I. Grundlagen
 
-### § 1 <a id="art-1"></a>
+§ 1 2            Zuständigkeit
 
-Zuständigkeit
+### 1 Das Finanzdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März
 
-### 1 Das Justiz-, Gemeinde- und Kulturdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März 2002 2 (Gesetz).
+### 2002 3 (Gesetz). Bei Gemeindefusionen ist das Justiz- und Sicherheitsdepartement zuständig.
 
-### 2 Das Amt für Statistik berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau, den Lastenausgleich und die Übergangsregelung, zuhanden des Justiz-, Gemeinde- und Kulturdepartementes. Es wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an.
+### 2 Die Dienststelle Statistik berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau, den Lastenausgleich und die Übergangsregelung, zuhanden des Finanzdepartementes und des Justiz- und Sicherheitsdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an.
 
 #### § 2 <a id="art-2"></a>
 
@@ -57,7 +57,7 @@ Ressourcenpotenzial
 
 ### 2 Die Regierungsstatthalterin oder der Regierungsstatthalter überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
 
-### 3 Das Justiz-, Gemeinde- und Kulturdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.
+### 3 Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen. 4
 
 #### § 4 <a id="art-4"></a>
 
@@ -99,9 +99,9 @@ Berechnung und Verteilung
 
 Bildungslasten
 
-### 1 Für die Berechnung des Bildungslastenausgleichs werden die Zahl der Schülerinnen und Schüler in der Wohngemeinde in der Regel gemäss eidgenössischer Zählung am Stichtag des zweiten Jahres vor dem Bezugsjahr, die Bevölkerungszahlen nach kantonaler Bevölkerungsstatistik (ständige Wohnbevölkerung) sowie der Ressourcenindex des dritten bis fünften Jahres vor dem Bezugsjahr berücksichtigt. 3 
+### 1 Für die Berechnung des Bildungslastenausgleichs werden die Zahl der Schülerinnen und Schüler in der Wohngemeinde in der Regel gemäss eidgenössischer Zählung am Stichtag des zweiten Jahres vor dem Bezugsjahr, die Bevölkerungszahlen nach kantonaler Bevölkerungsstatistik (ständige Wohnbevölkerung) sowie der Ressourcenindex des dritten bis fünften Jahres vor dem Bezugsjahr berücksichtigt. 5 
 
-### 2 Der Anteil der Schülerinnen und Schüler in der obligatorischen Schulpflicht an der Wohnbevölkerung wird als Index der Schüler-Intensität berechnet. Der kantonale Mittelwert wird dabei als Basiswert verwendet und gleich 100 gesetzt. 3 
+### 2 Der Anteil der Schülerinnen und Schüler in der obligatorischen Schulpflicht an der Wohnbevölkerung wird als Index der Schüler-Intensität berechnet. Der kantonale Mittelwert wird dabei als Basiswert verwendet und gleich 100 gesetzt. 5 
 
 ### 3 Der Anteil der einzelnen Gemeinden am Bildungslastenausgleich bemisst sich nach der mit dem Index der Schüler-Intensität gewichteten Bevölkerungszahl.
 
@@ -167,19 +167,15 @@ Grundsatz
 
 ## Sonderbeiträge sind so einzusetzen, dass die gesuchstellenden Gemeinden dadurch auf Dauer wirksam und nachhaltig gestärkt werden. Sie können in der Regel nur als einmalige Beiträge ausgerichtet werden.
 
-### § 12 <a id="art-12"></a>
+§ 12 6          Gesuche
 
-Gesuche
+### 1 Die Gesuche der Gemeinden sind beim zuständigen Departement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten.
 
-### 1 Die Gesuche der Gemeinden sind beim Justiz-, Gemeinde- und Kulturdepartement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten.
+### 2 Das Departement prüft unter Mitwirkung der Regierungsstatthalterin oder des Regierungsstatthalters des entsprechenden Amtes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
 
-### 2 Das Justiz-, Gemeinde- und Kulturdepartement prüft unter Mitwirkung des Finanzdepartementes und der Regierungsstatthalterin oder des Regierungsstatthalters des entsprechenden Amtes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
+§ 13 7          Prüfung der Wirkung
 
-#### § 13 <a id="art-13"></a>
-
-Prüfung der Wirkung
-
-## Nach spätestens vier Jahren überprüft das Justiz-, Gemeinde- und Kulturdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
+## Nach spätestens vier Jahren überprüft das Finanzdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
 
 ## V. Mitwirkung der Gemeinden
 
@@ -239,7 +235,7 @@ Berechnung
 
 ## d. die Bewertungsdifferenzen beim übrigen Verwaltungsvermögen nach Absatz 4.
 
-### 3 Falls einzelne unter Absatz 2b aufgeführte Investitionen bis im Jahr 2008 nicht erstellt sind, wird die Zahlung für die Entschuldung im Jahr 2008 entsprechend korrigiert. Eine Restanz von den für den Schuldenabbau bewilligten 70 Millionen Franken wird auf die übrigen Gemeinden, die Beiträge zum Abbau von Schulden erhalten, aufgeteilt. Der Regierungsrat kann die Frist in begründeten Fällen verlängern. 4 
+### 3 Falls einzelne unter Absatz 2b aufgeführte Investitionen bis im Jahr 2008 nicht erstellt sind, wird die Zahlung für die Entschuldung im Jahr 2008 entsprechend korrigiert. Eine Restanz von den für den Schuldenabbau bewilligten 70 Millionen Franken wird auf die übrigen Gemeinden, die Beiträge zum Abbau von Schulden erhalten, aufgeteilt. Der Regierungsrat kann die Frist in begründeten Fällen verlängern. 8 
 
 ### 4 Verwaltungsvermögen, das ganz oder teilweise durch verursachergerechte Gebühren oder Taxen finanziert wird, ist dem Finanzvermögen wie folgt zuzurechnen:
 
@@ -283,7 +279,7 @@ Berechnung
 
 ### topografischer Lastenaus- = gleich für die Gemeinde i
 
-### ausgleichsberechtigte und mit dem Index der Schüler- Intensität gewichtete Wohn- = bevölkerung der Gemeinde i, wenn RIi  100 oder SINTIi  100
+### ausgleichsberechtigte und mit dem Index der Schüler- Intensität gewichtete Wohn- = bevölkerung der Gemeinde i, wenn 90  RIi  100 und SINTIi  100 ausgleichsberechtigte und mit dem Index der Schüler- Intensität gewichtete Wohn- = bevölkerung der Gemeinde i, wenn RIi  100 oder SINTIi  100
 
 ### Bildungslastenausgleich = für die Gemeinde i
 
@@ -321,11 +317,19 @@ Inkrafttreten
 
 1 SRL Nr. 610 (G 2002 257)
 
-2 SRL Nr. 610. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 
-3 Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
+3 SRL Nr. 610. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-4 Fassung gemäss Änderung vom 15. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 377). Anhang 1
+4 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+
+5 Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
+
+6 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+
+7 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+
+8 Fassung gemäss Änderung vom 15. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 377). Anhang 1
 
 Mindestausstattung (§ 4 Abs. 1)
 
@@ -337,11 +341,13 @@ BJ–j
 
 <sup>5</sup> tonaler Bevölkerungsstatistik
 
-## MWB<sup>i</sup> <sup>1</sup>
+## MWB<sup>i</sup> [^mwbi_1-1]
 
 \= = im Durchschnitt der Werte j=<sup>3</sup> des fünften bis dritten Jahres vor dem Bezugsjahr BJ
 
 Mindestausstattung der
+
+[^mwbi_1-1]: Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
 
 ## MA<sup>i</sup> = 95 – (4  (MWB<sup>i</sup> – 500) / 500)
 
@@ -417,7 +423,9 @@ gemäss eidgenössischer Volkszählung (VZ)
 
 ## LWB<sup>i</sup>
 
-im Landwirtschaftsgebiet in i=<sup>1</sup>
+im Landwirtschaftsgebiet in i=[^lwbi-1]
+
+[^lwbi-1]: Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
 
 ## ALWB 100
 
@@ -427,9 +435,11 @@ im Landwirtschaftsgebiet in i=<sup>1</sup>
 
 ## WB<sup>i</sup> gemäss eidgenössischer
 
-Volkszählung (VZ) i=<sup>1</sup>
+Volkszählung (VZ) i=[^wbi_gemäss_eidgenössischer-1]
 
 Index Höhenmedian der
+
+[^wbi_gemäss_eidgenössischer-1]: Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
 
 ## HM<sup>i</sup> HMI<sup>i</sup> HM <sup>k</sup> 100
 
@@ -493,11 +503,13 @@ gesprochener Gesamtkredit in Franken für den topografischen Lastenaus-
 
 ## AFB<sup>i</sup> MWBB<sup>i</sup>
 
-Anhang 3
+Anhang 3 [^afbi_mwbbi-1]
 
 Bildungslastenausgleich (§ 6)
 
 ständige Wohnbevölkerung der Gemeinde i am Jahresende des dritten Jahres BJ–<sup>3</sup>
+
+[^afbi_mwbbi-1]: Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
 
 ## SWB<sup>i</sup>
 
@@ -529,37 +541,42 @@ BJ–<sup>3</sup>
 
 Schüler-Intensität der
 
-## SINT<sup>i</sup> 100
+## SINT<sup>i</sup>
 
-\= = BJ–<sup>3</sup> Gemeinde i
+| = | 100 | = |
+|---|---|---|
+| BJ–3 | Gemeinde i |
 
 ## SWB<sup>i</sup>
 
 <sup>107</sup>
 
-## BJ–<sup>2</sup> + SCHAK<sup>i</sup> (SCH<sup>i</sup> <sup>BJ–</sup><sup>3</sup>)
+## BJ–<sup>2</sup> + SCHAK<sup>i</sup> (SCH<sup>i</sup> <sup>BJ–</sup><sup>3</sup>)
 
-Schüler-Intensität im i=i
+Schüler-Intensität im
 
-## SINT 100
+## SINT <sup>i=i</sup>
 
-\= =
+| = | 100 | = |
+|---|---|---|
+| 107 | Kantonsmittel |
 
-<sup>107</sup> Kantonsmittel
-
-## SWB<sup>i</sup> <sup>BJ–</sup><sup>3</sup>
+## SWB<sup>i</sup> <sup>BJ–</sup><sup>3</sup>
 
 i=i
 
-## SINT<sup>i</sup> Index der Schüler-Intensität SINTI<sup>i</sup> 100
+## SINT<sup>i</sup> Index der Schüler-Intensität SINTI<sup>i</sup>
 
-\= = der Gemeinde i
+| = | 100 | = |
+|---|---|---|
+
+der Gemeinde i
 
 ## SINT
 
 mit dem Index der Schüler-
 
-BJ–<sup>3</sup>  SINTI<sup>i</sup>  Intensität gewichtete ständige
+BJ–<sup>3</sup>  SINTI<sup>i</sup>  Intensität gewichtete ständige
 
 <sup>1</sup>
 
@@ -573,13 +590,11 @@ ausgleichsberechtigte und mit dem Index der Schüler- Intensität gewichtete Woh
 
 ## BB<sup>i</sup> = BG<sup>i</sup> – SWB<sup>i</sup>
 
-\= bevölkerung der Gemeinde i, wenn RI<sup>i</sup>  90 und SINTI<sup>i</sup>  100
+## BJ–<sup>3</sup>)(1–(RI<sup>i</sup>–90) /10)
 
-ausgleichsberechtigte und mit dem Index der Schüler- Intensität gewichtete Wohn-
+\= (BG<sup>i</sup> –SWB<sup>i</sup>
 
-## BJ–<sup>3</sup>)(1–(RI<sup>i</sup>–90)/10)
-
-\= (BG<sup>i</sup> –SWB<sup>i</sup> = 0
+\= 0
 
 gesprochener Gesamtkredit in Franken für den Bildungslastenausgleich im
 
@@ -587,11 +602,11 @@ gesprochener Gesamtkredit in Franken für den Bildungslastenausgleich im
 
 \= Bezugsjahr (für die Gemeinden insgesamt)
 
-## BB<sup>i</sup> BLA<sup>i</sup> = BLA 
+## BB<sup>i</sup> BLA<sup>i</sup> = BLA 
 
 <sup>107</sup>
 
-## BB<sup>i</sup>
+## BB<sup>i</sup>
 
 Anhang 4
 
@@ -933,3 +948,6 @@ Tabelle der Änderungen der Verordnung über den Finanzausgleich vom 3. Dezember
 | Seite | Seite |
 | 1. | Änderung | 10. 6. 03 | — | G 2003 215 | § 6, Anhang 3 | geändert |
 | 2. | Änderung | 15. 11. 05 | — | G 2005 377 | § 16 | geändert |
+| 3. | Verordnung über | 16. 3.07 | — | G 2007 33 | §§ 1, 3, 12, 13 | geändert |
+
+die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, Änderung

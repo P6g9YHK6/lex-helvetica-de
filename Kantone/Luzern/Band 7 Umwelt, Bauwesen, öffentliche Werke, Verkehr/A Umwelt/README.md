@@ -26,11 +26,11 @@
 | [316](316%20Verordnung%20zur%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20das%20automatisierte%20Strafregister.md) | Verordnung zur eidgenössischen Verordnung über das automatisierte Strafregister |  | 2003-07-01 | 2007-01-01 |
 | [318](318%20Grossratsbeschluss%20%C3%BCber%20die%20Errichtung%20eines%20kantonalen%20Untersuchungsrichteramtes.md) | Grossratsbeschluss über die Errichtung eines kantonalen Untersuchungsrichteramtes |  | 1998-07-01 | 1998-07-01 |
 | [319](319%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20kantonalen%20Untersuchungsrichterinnen%20und%20-richter.md) | Grossratsbeschluss über die Zahl der kantonalen Untersuchungsrichterinnen und -richter |  | 2004-12-01 | 2004-12-01 |
-| [329](329%20Verordnung%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20%C3%9Cberstellung%20verurteilter%20Personen.md) | Verordnung zum Übereinkommen über die Überstellung verurteilter Personen |  | 2005-01-01 | 2005-01-01 |
+| [329](329%20Verordnung%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20%C3%9Cberstellung%20verurteilter%20Personen.md) | Verordnung zum Übereinkommen über die Überstellung verurteilter Personen |  | 2005-01-01 | 2007-07-01 |
 | [337](337%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Untersuchungshaft.md) | Verordnung über die Kosten der Untersuchungshaft |  | 1978-10-01 | 1978-10-01 |
-| [400](400%20Erziehungsgesetz.md) | Erziehungsgesetz |  | 2006-08-01 | 2006-08-01 |
+| [400](400%20Erziehungsgesetz.md) | Erziehungsgesetz |  | 2006-08-01 | 2007-07-01 |
 | [404](404%20Verordnung%20%C3%BCber%20die%20Kommission%20f%C3%BCr%20Jugendfragen%20%282002%29.md) | Verordnung über die Kommission für Jugendfragen |  | 2002-01-01 | 2003-07-01 |
-| [901](901%20Einf%C3%BChrungsgesetz%20zum%20Bundesbeschluss%20zugunsten%20wirtschaftlicher%20Erneuerungsgebiete.md) | Einführungsgesetz zum Bundesbeschluss zugunsten wirtschaftlicher Erneuerungsgebiete vom 6. Oktober 1995 |  | 2004-04-01 | 2004-04-01 |
+| [901](901%20Einf%C3%BChrungsgesetz%20zum%20Bundesbeschluss%20zugunsten%20wirtschaftlicher%20Erneuerungsgebiete.md) | Einführungsgesetz zum Bundesbeschluss zugunsten wirtschaftlicher Erneuerungsgebiete vom 6. Oktober 1995 |  | 2004-04-01 | 2007-07-01 |
 | [305a](305a%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-07-06 | 1994-07-06 |
 | [309a](309a%20Reglement%20%C3%BCber%20den%20Pikettdienst%20der%20Amtsstatthalter%C3%A4mter%20und%20des%20kantonalen%E2%80%A6.md) | Reglement über den Pikettdienst der Amtsstatthalterämter und des kantonalen Untersuchungsrichteramtes |  | 1999-02-01 | 1999-02-01 |
 | [400f](400f%20Verordnung%20%C3%BCber%20die%20Kommission%20f%C3%BCr%20Erziehungs-%20und%20Bildungsfragen.md) | Verordnung über die Kommission für Erziehungs- und Bildungsfragen |  | 2001-11-15 | 2003-07-01 |

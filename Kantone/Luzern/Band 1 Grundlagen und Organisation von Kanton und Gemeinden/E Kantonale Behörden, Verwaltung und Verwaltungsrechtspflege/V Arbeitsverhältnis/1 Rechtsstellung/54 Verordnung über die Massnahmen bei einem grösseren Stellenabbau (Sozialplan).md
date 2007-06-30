@@ -4,7 +4,7 @@ nr: "54"
 title: "Verordnung über die Massnahmen bei einem grösseren Stellenabbau"
 short: "Sozialplan"
 link: "https://srl.lu.ch/app/de/texts_of_law/54"
-version_date: "2004-03-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2004-02-10"
 in_force_since: "2004-03-01"
@@ -57,7 +57,9 @@ Ausschluss
 
 ## Der Sozialplan findet keine Anwendung, wenn die Betroffenen
 
-## a. in einem befristeten Arbeitsverhältnis stehen; davon ausgenommen sind Lehrpersonen und Fachpersonen der schulischen Dienste, die länger als fünf Jahre ununterbrochen in einem befristeten Arbeitsverhältnis oder Lehrauftrag mit mindestens einem 25-Prozent-Pensum gearbeitet haben,
+## a. in einem befristeten Arbeitsverhältnis stehen; davon ausgenommen sind Lehrpersonen und Fachpersonen der schulischen Dienste, die länger als fünf Jahre ununterbrochen in einem befristeten Arbeitsverhältnis oder
+
+## Lehrauftrag mit mindestens einem 25-Prozent-Pensum gearbeitet haben,
 
 ## b. sich bei einem Stellenverlust nicht bei der zuständigen kantonalen Amtsstelle für Arbeitslose anmelden und sich nicht im Sinne der Erlasse zur Arbeitslosenversicherung aktiv bemühen, eine neue Stelle zu finden oder sich neu zu orientieren,
 
@@ -97,13 +99,11 @@ Stellenbesetzung
 
 ### 1 Für den Ersatz von austretenden Angestellten und für die Besetzung neu geschaffener Stellen gilt ein besonderes Bewilligungsverfahren. Der Regierungsrat legt fest, für welche Organisationseinheiten und Funktionsbereiche dieses Verfahren zur Anwendung kommt.
 
-### 2 Als Bewilligungsorgan wird die Konferenz der Departementssekretäre, erweitert durch eine Vertreterin oder einen Vertreter der obersten Gerichte, eingesetzt. Das Personalamt nimmt mit beratender Stimme an dessen Sitzungen teil.
+### 2 Als Bewilligungsorgan wird die Konferenz der Departementssekretäre, erweitert durch eine Vertreterin oder einen Vertreter der obersten Gerichte, eingesetzt. Die Dienststelle Personal 1a nimmt mit beratender Stimme an dessen Sitzungen teil.
 
-### 3 Vor der Stellenbesetzung mit einer externen Bewerberin oder einem externen Bewerber muss der Nachweis
+### 3 Vor der Stellenbesetzung mit einer externen Bewerberin oder einem externen Bewerber muss der Nachweis erbracht werden, dass intern keine geeigneten Angestellten gefunden werden konnten.
 
-## erbracht werden, dass intern keine geeigneten Angestellten gefunden werden konnten.
-
-### 4 Das Personalamt erlässt die notwendigen Weisungen.
+### 4 Die Dienststelle Personal 1a erlässt die notwendigen Weisungen.
 
 ### 5 Der Regierungsrat kann in besonderen Fällen den zuständigen Departementen, der Staatskanzlei und den obersten Gerichten die Befugnis erteilen, besondere Weisungen zu erlassen und darin ein eigenes Bewilligungsorgan zu bezeichnen. 2 
 
@@ -123,7 +123,7 @@ Beratung und Betreuung
 
 ### 2 Während der Stellensuche oder der Zeit der beruflichen Neuorientierung haben die Betroffenen Anspruch auf persönliche Betreuung und Beratung.
 
-### 3 Die Bereichspersonalleiterinnen und -leiter des Personalamtes oder die zuständigen Personaldienste stehen den Betroffenen als erste Anlaufstellen zur Verfügung. Das Personalamt bezeichnet geeignete Beratungsstellen und Beratungspersonen.
+### 3 Die Bereichspersonalleiterinnen und -leiter der Dienststelle Personal oder die zuständigen Personaldienste stehen den Betroffenen als erste Anlaufstellen zur Verfügung. Die Dienststelle Personal bezeichnet geeignete Beratungsstellen und Beratungspersonen.
 
 #### § 11 <a id="art-11"></a>
 
@@ -153,7 +153,7 @@ Abfindung
 
 ### 2 Angestellte, die im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 62. Altersjahr vollendet haben, haben keinen Anspruch auf eine Abfindung.
 
-§ 14 5      Vorzeitige Pensionierung
+§ 14 5          Vorzeitige Pensionierung
 
 ### 1 Für Angestellte, die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses das 58. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss § 45 Absatz 2 der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 6 . Diese soll die Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen, welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er oder sie bis zum 62. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung darf die Summe von zwölf Monatslöhnen nicht übersteigen. Auf Wunsch der oder des Angestellten kann diese Leistung auch als Abfindung gemäss §
 
@@ -183,9 +183,7 @@ Kompensationszahlungen
 
 Umzugskosten
 
-## Ist für den Antritt der neuen Stelle ein Wohnortswechsel erforderlich, werden die direkten Umzugskosten im
-
-## Umfang von maximal 4000 Franken übernommen. Der Umzug muss nach dem Zeitpunkt des Beschlusses des Regierungsrates über die Anwendung des Sozialplans und spätestens ein Jahr nach dem Wechsel des Arbeitsortes erfolgen.
+## Ist für den Antritt der neuen Stelle ein Wohnortswechsel erforderlich, werden die direkten Umzugskosten im Umfang von maximal 4000 Franken übernommen. Der Umzug muss nach dem Zeitpunkt des Beschlusses des Regierungsrates über die Anwendung des Sozialplans und spätestens ein Jahr nach dem Wechsel des Arbeitsortes erfolgen.
 
 ### § 18 <a id="art-18"></a>
 
@@ -223,9 +221,9 @@ Begutachtungsgremium
 
 ## – zwei Vertreterinnen oder Vertreter der Personalorganisationen,
 
-## – Vorsteherin oder Vorsteher des Personalamtes.
+## – Vorsteherin oder Vorsteher der Dienststelle Personal.
 
-### 3 Den Vorsitz des Begutachtungsgremiums hat die Vorsteherin oder der Vorsteher des Personalamtes inne.
+### 3 Den Vorsitz des Begutachtungsgremiums hat die Vorsteherin oder der Vorsteher der Dienststelle Personal inne.
 
 ### 4 Das Begutachtungsgremium tritt nach Bedarf zusammen.
 
@@ -249,7 +247,7 @@ Aufgaben des Begutachtungsgremiums
 
 Finanzierung
 
-### 1 Die Kosten für die Massnahmen des Sozialplans sind durch das Personalamt zu budgetieren.
+### 1 Die Kosten für die Massnahmen des Sozialplans sind durch die Dienststelle Personal zu budgetieren.
 
 ### 2 Für nicht budgetierte Massnahmen des Sozialplans sind Nachtragskredite gemäss Finanzhaushaltgesetz vom
 
@@ -272,6 +270,8 @@ Inkrafttreten
 \* G 2004 47
 
 1 SRL Nr. 51
+
+1a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 8, 10, 21 und 23 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
 
 2 Eingefügt durch Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
 

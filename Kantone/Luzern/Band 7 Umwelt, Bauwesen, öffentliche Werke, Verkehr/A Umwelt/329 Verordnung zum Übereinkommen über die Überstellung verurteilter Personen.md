@@ -3,92 +3,87 @@ canton: "LU"
 nr: "329"
 title: "Verordnung zum Übereinkommen über die Überstellung verurteilter Personen"
 link: "https://www.lexfind.ch/fe/de/tol/10252"
-version_date: "2005-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung zum Übereinkommen über die Überstellung verurteilter Personen
+SRL-Nummer 329
+
+Titel Verordnung zum Übereinkommen über die Überstellung verurteilter Personen
+
+Abkürzung
+
+Datum 7. Dezember 2004
+
+Inkrafttreten 1. Januar 2005
+
+Fundstelle G 2004 563
+
+Änderungen
+
+| Rechtstext | HTML | PDF (87KB) |
+|---|---|---|
+
+# SRL Nr. 329
+
+## Verordnung zum Übereinkommen über die Überstellung verurteilter Personen 
 
 ## vom 7. Dezember 2004*
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 289 Absatz 1 des Gesetzes über die Strafprozessordnung 1 ,
+gestützt auf § 289 Absatz 1 des Gesetzes über die Strafprozessordnung[^vom_7_dezember_2004-1], auf Antrag des Justiz- und Sicherheitsdepartementes,
 
-## auf Antrag des Justiz- und Sicherheitsdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_7_dezember_2004-1]: SRL Nr. 305
 
 ### § 1 <a id="art-1"></a>
 
 Zuständige Behörden
 
-## Das Übereinkommen über die Überstellung verurteilter Personen vom 21. März 1983 2 sowie das Zusatzprotokoll dazu 3 vollziehen
+Das Übereinkommen über die Überstellung verurteilter Personen vom 21. März 1983[^art_1-1] sowie das Zusatzprotokoll dazu[^art_1-2] vollziehen a. die Anstalt, in welcher die verurteilte Person inhaftiert ist, b. die Dienststelle Militär, Zivilschutz und Justizvollzug[^art_1-3].
 
-## a. die Anstalt, in welcher die verurteilte Person inhaftiert ist,
+[^art_1-1]: SR 0.343
+[^art_1-2]: SR 0.343.1
+[^art_1-3]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 1–3 die Bezeichnung «Vollzugs- und Bewährungsdienste» durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt. 
 
-## b. die Vollzugs- und Bewährungsdienste.
+### Nr. 329
 
-### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
-Anstalt
+2
 
-## Die Leitung der Anstalt
+### Dienststelle Militär, Zivilschutz und Justizvollzug
 
-## a. unterrichtet die verurteilte Person über den wesentlichen Inhalt des Abkommens und gibt ihr ein Merkblatt ab,
+### Überstellung in ihren Heimatstaat oder andere Gründe, welche die Strafvollstreckung im Heimatstaat erlauben,
 
-## b. nimmt den Wunsch der verurteilten Person um Überstellung in ihr Heimatland entgegen und erstellt darüber zuhanden der Vollzugs- und Bewährungsdienste ein Protokoll.
+### such um Überstellung, falls übersetzen, Zustimmung der verurteilten Person oder ihres gesetzlichen Vertreters oder ihrer gesetzlichen Vertreterin in einem Protokoll fest, sofern diese zwingend erforderlich ist, wenn eine Person schweizerischer Nationalität die Überstellung in die Schweiz
 
-### § 3 <a id="art-3"></a>
+### wünscht.
 
-Vollzugs- und Bewährungsdienste
+#### § 3 <a id="art-3"></a>
 
-### 1 Die Vollzugs- und Bewährungsdienste sind für den Verkehr mit dem Bundesamt für Justiz zuständig.
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug ist für den Verkehr mit dem Bundesamt für Justiz zuständig.
 
-### 2 Die Vollzugs- und Bewährungsdienste
+<sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug a. übermittelt dem Bundesamt für Justiz den Wunsch einer verurteilten Person um
 
-## a. übermitteln dem Bundesamt für Justiz den Wunsch einer verurteilten Person um Überstellung in ihren Heimatstaat oder andere Gründe, welche die Strafvollstreckung im Heimatstaat erlauben,
+b. erklärt, ob sie der Überstellung zustimmt, c. stellt gegebenenfalls ohne Zustimmung der verurteilten Person von sich aus ein Ge-
 
-## b. erklären, ob sie der Überstellung zustimmen,
+d. beschafft die für die Überstellung erforderlichen Unterlagen und lässt sie nötigen-
 
-## c. stellen gegebenenfalls ohne Zustimmung der verurteilten Person von sich aus ein Gesuch um Überstellung,
+e. hält vor dem Entscheid über die Überstellung durch das Bundesamt für Justiz die
 
-## d. beschaffen die für die Überstellung erforderlichen Unterlagen und lassen sie nötigenfalls übersetzen,
+f. informiert über die Art und Dauer der in der Schweiz zu vollziehenden Sanktion,
 
-## e. halten vor dem Entscheid über die Überstellung durch das Bundesamt für Justiz die Zustimmung der verurteilten Person oder ihres gesetzlichen Vertreters oder ihrer gesetzlichen Vertreterin in einem Protokoll fest, sofern diese zwingend erforderlich ist,
+### Aufhebung eines Erlasses
 
-## f. informieren über die Art und Dauer der in der Schweiz zu vollziehenden Sanktion, wenn eine Person
+#### § 4 <a id="art-4"></a>
 
-## schweizerischer Nationalität die Überstellung in die Schweiz wünscht.
+Die Verordnung zum Übereinkommen über die Überstellung verurteilter Personen vom 5. Juli 1988[^art_4-1] wird aufgehoben.
 
-### § 4 <a id="art-4"></a>
+[^art_4-1]: G 1988 119 (SRL Nr. 329)
 
-Aufhebung eines Erlasses
-
-## Die Verordnung zum Übereinkommen über die Überstellung verurteilter Personen vom 5. Juli 1988 4 wird aufgehoben.
-
-### § 5 <a id="art-5"></a>
-
-Inkrafttreten
-
-## Die Verordnung tritt am 1. Januar 2005 in Kraft. Sie ist zu veröffentlichen.
-
-## Luzern, 7. Dezember 2004
-
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Kurt Meyer
-
-## Der Staatsschreiber: Viktor Baumeler
-
-\* G 2004 563
-
-1 SRL Nr. 305
-
-2 SR 0.343
-
-3 SR 0.343.1
-
-4 G 1988 119 (SRL Nr. 329)
+#### § 5 <a id="art-5"></a>
