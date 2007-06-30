@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [752.5](752.5%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Sarneraa%20in%20Sarnen%20und%20Alpnach%20%28Kraftwerk%20Sarneraa%29.md) | Konzession zur Ausnützung der Wasserkraft der Sarneraa in Sarnen und Alpnach (Kraftwerk Sarneraa) |  | 2006-04-06 | 2006-04-06 |
 | [752.51](752.51%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Lungerersees%20sowie%20der%20Kleinen%20und%20Grossen%20Melchaa.md) | Konzession zur Ausnützung der Wasserkräfte des Lungerersees sowie der Kleinen und Grossen Melchaa |  | 1982-07-01 | 1982-07-01 ([OW OGS 1983, 102 - LB XVIII, 237](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2205/pdf_file)) |
 | [752.52](752.52%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Sarneraa%20in%20Sarnen%20und%20Alpnach%20%28Kraftwerk%20Sarneraa%29.md) | Konzession zur Ausnützung der Wasserkraft der Sarneraa in Sarnen und Alpnach (Kraftwerk Sarneraa) |  | 2007-01-01 | 2007-01-01 ([OW OGS 2006, 038 - ABl 2006, 691](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/876/pdf_file)) |
+| [752.53](752.53%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20T%C3%A4tschbaches%20in%20Engelberg.md) | Konzession zur Ausnützung der Wasserkraft des Tätschbaches in Engelberg |  | 2007-07-01 | 2007-07-01 ([OW OGS 2007, 046 - ABl 2007, 1236](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/979/pdf_file)) |
