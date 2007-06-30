@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070301/de"
-version_date: "2007-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070701/de"
+version_date: "2007-07-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 20. Februar 2007)
+vom 18. Dezember 1987 (Stand am 1. Juli 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -199,15 +199,19 @@ Vorbehalten bleiben Bestimmungen des schweizerischen Rechts, die wegen ihres bes
 
 [^art_20-1]: SR 210 
 
-#### II. Sitz und Niederlassung von Gesellschaften
+#### II. Sitz und Niederlassung von Gesellschaften und Trusts
 
-##### Art. 21 <a id="art-21"></a>
+##### Art. 21[^art_21-1] <a id="art-21"></a>
 
-<sup>1</sup> Bei Gesellschaften gilt der Sitz als Wohnsitz.
+<sup>1</sup> Bei Gesellschaften und bei Trusts nach Artikel 149a gilt der Sitz als Wohnsitz.
 
 <sup>2</sup> Als Sitz einer Gesellschaft gilt der in den Statuten oder im Gesellschaftsvertrag bezeichnete Ort. Fehlt eine solche Bezeichnung, so gilt als Sitz der Ort, an dem die Gesellschaft tatsächlich verwaltet wird.
 
-<sup>3</sup> Die Niederlassung einer Gesellschaft befindet sich in dem Staat, in dem sie ihren Sitz oder eine Zweigniederlassung hat.
+<sup>3</sup> Als Sitz eines Trusts gilt der in den Bestimmungen des Trusts schriftlich oder in anderer Form durch Text nachweisbar bezeichnete Ort seiner Verwaltung. Fehlt eine solche Bezeichnung, so gilt als Sitz der tatsächliche Ort seiner Verwaltung.
+
+<sup>4</sup> Die Niederlassung einer Gesellschaft oder eines Trusts befindet sich in dem Staat, in dem der Sitz liegt, oder in einem der Staaten, in dem sich eine Zweigniederlassung befindet.
+
+[^art_21-1]: Fassung gemäss Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551). 
 
 #### III. Staatsangehörigkeit
 
@@ -290,8 +294,7 @@ Eine nach den Artikeln 25–27 anerkannte Entscheidung wird auf Begehren der int
 <sup>1</sup> Das Begehren auf Anerkennung oder Vollstreckung ist an die zuständige Behörde des Kantons zu richten, in dem die ausländische Entscheidung geltend gemacht wird. Dem Begehren sind beizulegen:
 
 - a. eine vollständige und beglaubigte Ausfertigung der Entscheidung;
-- b. eine Bestätigung, dass gegen die Entscheidung kein ordentliches Rechtsmittel mehr geltend gemacht werden kann oder dass sie endgültig ist, und
-- c. im Falle eines Abwesenheitsurteils eine Urkunde, aus der hervorgeht, dass die unterlegene Partei gehörig und so rechtzeitig geladen worden ist, dass sie die Möglichkeit gehabt hatte, sich zu verteidigen.
+- b. eine Bestätigung, dass gegen die Entscheidung kein ordentliches Rechtsmittel mehr geltend gemacht werden kann oder dass sie endgültig ist, und c. im Falle eines Abwesenheitsurteils eine Urkunde, aus der hervorgeht, dass die unterlegene Partei gehörig und so rechtzeitig geladen worden ist, dass sie die Möglichkeit gehabt hatte, sich zu verteidigen.
 
 <sup>2</sup> Im Anerkennungs- und Vollstreckungsverfahren ist die Partei, die sich dem Begehren widersetzt, anzuhören; sie kann ihre Beweismittel geltend machen.
 
@@ -379,7 +382,7 @@ Die Handlungsfähigkeit untersteht dem Recht am Wohnsitz. Ein Wechsel des Wohnsi
 
 Eine im Ausland erfolgte Namensänderung wird in der Schweiz anerkannt, wenn sie im Wohnsitz- oder im Heimatstaat des Gesuchstellers gültig ist.
 
-#### 4. Eintragung in die Zivilstands-
+#### 4. Eintragung in die Zivilstandsregister
 
 ##### Art. 40 <a id="art-40"></a>
 
@@ -643,9 +646,9 @@ Haben die Ehegatten keinen Wohnsitz in der Schweiz und ist einer von ihnen Schwe
 - b. wenn der beklagte Ehegatte sich der Zuständigkeit des ausländischen Gerichts vorbehaltlos unterworfen hat, oder
 - c. wenn der beklagte Ehegatte mit der Anerkennung der Entscheidung in der Schweiz einverstanden ist.
 
-#### Kapitel 3a:[^kapitel_3a_12_eingetragene_partnerschaft-1] Eingetragene Partnerschaft
+#### Kapitel 3a:[^kapitel_3a_13_eingetragene_partnerschaft-1] Eingetragene Partnerschaft
 
-[^kapitel_3a_12_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231). 
+[^kapitel_3a_13_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231). 
 
 ##### I. Anwendung des dritten Kapitels
 
@@ -1505,6 +1508,71 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 - e. wenn sie Ansprüche aus ungerechtfertigter Bereicherung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte, oder
 - f. wenn sie Ansprüche aus unerlaubter Handlung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
+## 9a. Kapitel:[^9a_kapitel_24_trusts-1] Trusts
+
+[^9a_kapitel_24_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551). 
+
+### I. Begriff
+
+#### Art. 149a <a id="art-149a"></a>
+
+Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des Haager Übereinkommens vom 1. Juli 1985[^art_149a-1] über das auf Trusts anzuwendende Recht und über ihre Anerkennung, unabhängig davon, ob sie im Sinne von Artikel 3 des Übereinkommens schriftlich nachgewiesen sind.
+
+[^art_149a-1]: SR 0.221.371 
+
+### II. Zuständigkeit
+
+#### Art. 149b <a id="art-149b"></a>
+
+<sup>1</sup> In trustrechtlichen Angelegenheiten ist die Gerichtsstandswahl gemäss den Bestimmungen des Trusts massgebend. Die Wahl oder eine Ermächtigung dazu in den Bestimmungen ist nur zu beachten, wenn sie schriftlich erfolgt ist oder in einer anderen Form, die ihren Nachweis durch Text ermöglicht. Ist nichts anderes bestimmt, so ist das bezeichnete Gericht ausschliesslich zuständig. Artikel 5 Absatz 2 gilt sinngemäss.
+
+<sup>2</sup> Das bezeichnete Gericht darf seine Zuständigkeit nicht ablehnen, wenn:
+
+- a. eine Partei, der Trust oder ein Trustee Wohnsitz, gewöhnlichen Aufenthalt oder eine Niederlassung im Kanton dieses Gerichts hat, oder
+- b. ein Grossteil des Trustvermögens sich in der Schweiz befindet.
+
+<sup>3</sup> Fehlt eine gültige Gerichtsstandswahl oder ist nach ihr das bezeichnete Gericht nicht ausschliesslich zuständig, so sind die schweizerischen Gerichte zuständig:
+
+- a. am Wohnsitz oder, wenn ein solcher fehlt, am gewöhnlichen Aufenthalt der beklagten Partei;
+- b. am Sitz des Trusts; oder
+- c. für Klagen aufgrund der Tätigkeit einer Niederlassung in der Schweiz, am Ort dieser Niederlassung.
+
+<sup>4</sup> Bei Streitigkeiten über die Verantwortlichkeit infolge öffentlicher Ausgabe von Beteiligungspapieren und Anleihen kann ausserdem bei den schweizerischen Gerichten am Ausgabeort geklagt werden. Diese Zuständigkeit kann durch eine Gerichtsstandswahl nicht ausgeschlossen werden.
+
+### III. Anwendbares Recht
+
+#### Art. 149c <a id="art-149c"></a>
+
+<sup>1</sup> Für das auf Trusts anwendbare Recht gilt das Haager Übereinkommen vom 1. Juli 1985[^art_149c-1] über das auf Trusts anzuwendende Recht und über ihre Anerkennung.
+
+<sup>2</sup> Das vom Übereinkommen bezeichnete anwendbare Recht ist auch dort massgebend, wo nach Artikel 5 des Übereinkommens dieses nicht anzuwenden ist oder wo nach Artikel 13 des Übereinkommens keine Verpflichtung zur Anerkennung eines Trusts besteht.
+
+[^art_149c-1]: SR 0.221.371 
+
+### IV. Besondere Vorschriften betreffend Publizität
+
+#### Art. 149d <a id="art-149d"></a>
+
+<sup>1</sup> Bei Trustvermögen, das auf den Namen von Trustees im Grundbuch, im Schiffsregister oder im Luftfahrzeugbuch eingetragen ist, kann auf das Trustverhältnis durch eine Anmerkung hingewiesen werden.
+
+<sup>2</sup> Trustverhältnisse, die in der Schweiz registrierte Immaterialgüterrechte betreffen, werden auf Antrag im jeweiligen Register eingetragen.
+
+<sup>3</sup> Ein nicht angemerktes oder eingetragenes Trustverhältnis ist gutgläubigen Dritten gegenüber unwirksam.
+
+### V. Ausländische Entscheidungen
+
+#### Art. 149e <a id="art-149e"></a>
+
+<sup>1</sup> Ausländische Entscheidungen in trustrechtlichen Angelegenheiten werden in der Schweiz anerkannt, wenn:
+
+- a. sie von einem nach Artikel 149b Absatz 1 gültig bezeichneten Gericht getroffen worden sind;
+- b. sie im Staat ergangen sind, in dem die beklagte Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder ihre Niederlassung hatte;
+- c. sie im Staat ergangen sind, in dem der Trust seinen Sitz hatte;
+- d. sie im Staat ergangen sind, dessen Recht der Trust untersteht, oder
+- e. sie im Staat anerkannt werden, in dem der Trust seinen Sitz hat, und die beklagte Partei ihren Wohnsitz nicht in der Schweiz hatte.
+
+<sup>2</sup> Für ausländische Entscheidungen über Ansprüche aus öffentlicher Ausgabe von Beteiligungspapieren und Anleihen aufgrund von Prospekten, Zirkularen und ähnlichen Bekanntmachungen gilt sinngemäss Artikel 165 Absatz 2.
+
 ## 10. Kapitel: Gesellschaftsrecht
 
 ### I. Begriffe
@@ -2113,7 +2181,7 @@ Es werden aufgehoben:
 - d. Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^i_aufhebung_des_geltenden_bundesrechts-3];
 - e. Artikel 30 des Bundesgesetzes vom 26. September 1890[^i_aufhebung_des_geltenden_bundesrechts-4] betreffend den Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 - f. Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 1900[^i_aufhebung_des_geltenden_bundesrechts-5] betreffend die gewerblichen Muster und Modelle;
-- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>60</sup> über den Schutz von Pflanzenzüchtungen.
+- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>64</sup> über den Schutz von Pflanzenzüchtungen.
 
 [^i_aufhebung_des_geltenden_bundesrechts-1]: [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1] 
 [^i_aufhebung_des_geltenden_bundesrechts-2]: SR 220 
@@ -2165,15 +2233,15 @@ Art. 85 Bst. c
 
 [^1_bundesrechtspflegegesetz_vom_16_dezemb-1]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1] 
 
-##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195462_betref-1] betreffend die Erfindungspatente
+##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195466_betref-1] betreffend die Erfindungspatente
 
 Art. 75 Abs. 1 Bst. b
 
 …
 
-[^2_bundesgesetz_vom_25_juni_195462_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^2_bundesgesetz_vom_25_juni_195466_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
-##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>63</sup>
+##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>67</sup>
 
 Art. 2 Abs. 2
 
