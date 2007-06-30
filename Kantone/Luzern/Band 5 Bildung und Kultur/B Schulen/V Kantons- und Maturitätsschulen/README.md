@@ -11,7 +11,7 @@
 | [500](500%20Konkordat%20betreffend%20den%20Besuch%20der%20Kantonsschulen%20und%20Seminarien%20des%20Kantons%20Luzern%20durch%20Sch%C3%BCler%E2%80%A6.md) | Konkordat betreffend den Besuch der Kantonsschulen und Seminarien des Kantons Luzern durch Schüler aus den Kantonen Obwalden und Nidwalden |  | 1986-08-12 | 1986-08-12 |
 | [501](501%20Gesetz%20%C3%BCber%20die%20Gymnasialbildung%20%28GymBG%29.md) | Gesetz über die Gymnasialbildung | GymBG | 2001-08-01 | 2001-08-01 |
 | [502](502%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Gymnasialbildung%20%28GymBV%29.md) | Verordnung zum Gesetz über die Gymnasialbildung | GymBV | 2005-10-01 | 2005-10-01 |
-| [503](503%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20kantonaler%20Schulanlagen%20durch%20Dritte.md) | Verordnung über die Benützung kantonaler Schulanlagen durch Dritte |  | 2004-01-01 | 2004-01-01 |
+| [503](503%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20kantonaler%20Schulanlagen%20durch%20Dritte.md) | Verordnung über die Benützung kantonaler Schulanlagen durch Dritte |  | 2004-01-01 | 2007-07-01 |
 | [506](506%20Reglement%20f%C3%BCr%20die%20Maturit%C3%A4tspr%C3%BCfungen%20im%20Kanton%20Luzern.md) | Reglement für die Maturitätsprüfungen im Kanton Luzern |  | 2006-10-01 | 2006-10-01 |
 | [509](509%20Reglement%20f%C3%BCr%20das%20Lehrdiplom%20f%C3%BCr%20Sprachunterricht.md) | Reglement für das Lehrdiplom für Sprachunterricht |  | 1989-04-15 | 1989-04-15 |
 | [511](511%20Reglement%20%C3%BCber%20die%20Handelsmittelschulen%20des%20Kantons%20Luzern.md) | Reglement über die Handelsmittelschulen des Kantons Luzern |  | 2005-08-01 | 2005-08-01 |

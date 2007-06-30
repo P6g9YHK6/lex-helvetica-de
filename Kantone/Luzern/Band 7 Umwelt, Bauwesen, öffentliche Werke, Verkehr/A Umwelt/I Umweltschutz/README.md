@@ -23,8 +23,8 @@
 | [412](412%20Verordnung%20%C3%BCber%20die%20Beurteilung%20der%20Lernenden%20in%20der%20Volksschule%20und%20%C3%BCber%20die%20%C3%9Cbertrittsverfahren.md) | Verordnung über die Beurteilung der Lernenden in der Volksschule und über die Übertrittsverfahren |  | 2005-08-01 | 2005-08-01 |
 | [415](415%20Beschluss%20%C3%BCber%20die%20Beitr%C3%A4ge%20im%20Sonderschulwesen.md) | Beschluss über die Beiträge im Sonderschulwesen |  | 2006-08-01 | 2006-08-01 |
 | [416](416%20Verordnung%20%C3%BCber%20die%20kantonale%20Sportf%C3%B6rderung.md) | Verordnung über die kantonale Sportförderung |  | 2006-01-01 | 2006-01-01 |
-| [602](602%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden.md) | Verordnung über den Finanzhaushalt der Gemeinden |  | 2005-01-01 | 2005-01-01 |
-| [603](603%20Verordnung%20%C3%BCber%20die%20Berechtigung%20zur%20Verf%C3%BCgung%20%C3%BCber%20Kredite%20und%20zu%20Kreditbeschl%C3%BCssen%20%28KVO%29.md) | Verordnung über die Berechtigung zur Verfügung über Kredite und zu Kreditbeschlüssen | KVO | 2004-11-30 | 2004-11-30 |
+| [602](602%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden.md) | Verordnung über den Finanzhaushalt der Gemeinden |  | 2005-01-01 | 2007-07-01 |
+| [603](603%20Verordnung%20%C3%BCber%20die%20Berechtigung%20zur%20Verf%C3%BCgung%20%C3%BCber%20Kredite%20und%20zu%20Kreditbeschl%C3%BCssen%20%28KVO%29.md) | Verordnung über die Berechtigung zur Verfügung über Kredite und zu Kreditbeschlüssen | KVO | 2004-11-30 | 2007-07-01 |
 | [700](700%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28EGUSG%29.md) | Einführungsgesetz zum Bundesgesetz über den Umweltschutz | EGUSG | 2002-01-01 | 2007-01-01 |
 | [701](701%20Umweltschutzverordnung%20%28USV%29.md) | Umweltschutzverordnung | USV | 2006-01-01 | 2007-01-01 |
 | [702](702%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser%20%28EGGSchG%29.md) | Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | EGGSchG | 2003-07-01 | 2007-01-01 |
@@ -38,7 +38,7 @@
 | [260a](260a%20Gesetz%20%C3%BCber%20die%20Zivilprozessordnung%20%28ZPO%29.md) | Gesetz über die Zivilprozessordnung | ZPO | 2004-01-01 | 2007-01-01 |
 | [260c](260c%20Grossratsbeschluss%20%C3%BCber%20die%20Anwendung%20des%20summarischen%20Verfahrens%20bei%20bundesrechtlichen%E2%80%A6%20%28GRB%20SV%29.md) | Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten | GRB SV | 2002-02-01 | 2007-01-01 |
 | [260d](260d%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1995-01-10 | 1995-01-10 |
-| [262a](262a%20Reglement%20%C3%BCber%20die%20Information%20durch%20die%20Zivil-%20und%20Strafgerichte.md) | Reglement über die Information durch die Zivil- und Strafgerichte |  | 2005-02-01 | 2005-02-01 |
+| [262a](262a%20Reglement%20%C3%BCber%20die%20Information%20durch%20die%20Zivil-%20und%20Strafgerichte.md) | Reglement über die Information durch die Zivil- und Strafgerichte |  | 2005-02-01 | 2007-07-01 |
 | [263a](263a%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20die%20Schlichtungsbeh%C3%B6rde%20f%C3%BCr%20Miete%20und%20Pacht.md) | Geschäftsordnung für die Schlichtungsbehörde für Miete und Pacht |  | 1997-07-01 | 2003-07-01 |
 | [266a](266a%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20das%20Kriminalgericht%20des%20Kantons%20Luzern.md) | Geschäftsordnung für das Kriminalgericht des Kantons Luzern |  | 2001-01-01 | 2001-01-01 |
 | [267a](267a%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20Kriminalrichterinnen%20und%20-richter%20sowie%20der%20Ersatzmitglieder%E2%80%A6.md) | Grossratsbeschluss über die Zahl der Kriminalrichterinnen und -richter sowie der Ersatzmitglieder des Kriminalgerichts |  | 2005-10-01 | 2005-10-01 |

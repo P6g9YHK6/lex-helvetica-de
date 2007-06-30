@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -37,11 +37,11 @@ I. Allgemeine Bestimmungen
 
 ## § 2 Abschreibungen und Rückstellungen <a id="art-2"></a>
 
-<sup>1</sup> Die kantonale Steuerverwaltung erlässt für einzelne Gegenstände oder ganze Gruppen von Bestandteilen des Geschäftsvermögens Richtlinien für die Bemessung der Abschreibungen, welche die erfahrungsgemässe Wertverminderung berücksichtigen. Der steuerpflichtigen Person bleibt im Einzelfall der Nachweis einer weitergehenden Wertverminderung vorbehalten.
+<sup>1</sup> Die Dienststelle Steuern des Kantons <sup>4a</sup>    erlässt für einzelne Gegenstände oder ganze Gruppen von Bestandteilen des Geschäftsvermögens Richtlinien für die Bemessung der Abschreibungen, welche die erfahrungsgemässe Wertverminderung berücksichtigen. Der steuerpflichtigen Person bleibt im Einzelfall der Nachweis einer weitergehenden Wertverminderung vorbehalten.
 
 <sup>2</sup> Preissteigerungen von Anlagegütern kann durch beschleunigte Abschreibung angemessen Rechnung getragen werden.
 
-<sup>3</sup> Die kantonale Steuerverwaltung erlässt Richtlinien über die Bemessung der steuerlich zulässigen Rückstellungen.
+<sup>3</sup> Die Dienststelle Steuern des Kantons <sup>4a</sup>    erlässt Richtlinien über die Bemessung der steuerlich zulässigen Rückstellungen.
 
 ## § 3 Bewertung des Warenlagers <a id="art-3"></a>
 
@@ -231,19 +231,21 @@ IV. Verfahren
 
 a.    Wer Veranlagungen vornimmt, verfügt über eine qualifizierte Ausbildung, vertiefte steuerrechtliche Kenntnisse sowie mehrjährige Erfahrung und Bewährung in der Steuerveranlagung.
 
-b.   Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen tätig sein. Kann eine Einwohnergemeinde keine Person hauptamtlich im Steuerwesen beschäftigen, reicht ein kleineres Pensum aus, sofern die als Veranlagungsbehörde zu wählende Person erhöhten fachlichen Anforderungen genügt. Die kantonale Steuerverwaltung ist vor der Anstellung anzuhören.
+b.   Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen tätig sein. Kann eine Einwohnergemeinde keine Person hauptamtlich im Steuerwesen beschäftigen, reicht ein kleineres Pensum aus, sofern die als Veranlagungsbehörde zu wählende Person erhöhten fachlichen Anforderungen genügt. Die Dienststelle Steuern des Kantons ist vor der Anstellung anzuhören.
 
 c.    Die Stellvertretung ist gewährleistet.
 
-d.   Für den Datenaustausch und die Datenbearbeitung werden die von der kantonalen Steuerverwaltung definierten Anforderungen erfüllt. <sup>12a</sup>
+d.   Für den Datenaustausch und die Datenbearbeitung werden die von der Dienststelle Steuern des Kantons definierten Anforderungen erfüllt. <sup>12a</sup>
 
-<sup>3</sup> Wird dem Gesuch der Einwohnergemeinde entsprochen, bezeichnet die kantonale Steuerverwaltung die Einwohnergemeinde als Veranlagungskreis und wählt mindestens eine Person zur Veranlagungsbehörde. <sup>12a</sup>
+<sup>3</sup> Wird dem Gesuch der Einwohnergemeinde entsprochen, bezeichnet die Dienststelle Steuern des Kantons die Einwohnergemeinde als Veranlagungskreis und wählt mindestens eine Person zur Veranlagungsbehörde.
 
-<sup>4</sup> Die kantonale Steuerverwaltung bestimmt, inwieweit bestimmte Personenkategorien (Pauschalierte usw.) nicht von der Einwohnergemeinde veranlagt werden. Für die Einkünfte aus Land- und Forstwirtschaft ist ein Einschätzungsvorschlag gemäss § 125 Absatz 1 StG zuhanden der kantonalen Steuerverwaltung auszuarbeiten.
+<sup>12a</sup>
+
+<sup>4</sup> Die Dienststelle Steuern des Kantons bestimmt, inwieweit bestimmte Personenkategorien (Pauschalierte usw.) nicht von der Einwohnergemeinde veranlagt werden. Für die Einkünfte aus Land- und Forstwirtschaft ist ein Einschätzungsvorschlag gemäss § 125 Absatz 1 StG zuhanden der Dienststelle Steuern des Kantons auszuarbeiten.
 
 <sup>5</sup> Wollen sich mehrere Einwohnergemeinden zu einem Veranlagungskreis zusammenschliessen, gelten die Bestimmungen der Absätze 1–4 sinngemäss.
 
-<sup>6</sup> Für kleinere Gemeinden und für Stellvertretungen besteht ein Personalpool aus Personen, die durch die kantonale Steuerverwaltung als Veranlagungsbehörde gewählt werden. <sup>12a</sup>
+<sup>6</sup> Für kleinere Gemeinden und für Stellvertretungen besteht ein Personalpool aus Personen, die durch die Dienststelle Steuern des Kantons als Veranlagungsbehörde gewählt werden. <sup>12a</sup>
 
 ## § 26 Steuerkommission <a id="art-26"></a>
 
@@ -251,7 +253,7 @@ d.   Für den Datenaustausch und die Datenbearbeitung werden die von der kantona
 
 <sup>2</sup> Die Steuerkommission trifft ihren Entscheid mit einfacher Stimmenmehrheit. Ergibt sich bei Abstimmungen keine Stimmenmehrheit, zählt die Stimme des Präsidiums doppelt.
 
-<sup>3</sup> Die Sekretariatsarbeiten der Steuerkommissionen werden durch die Einwohnergemeinden oder die kantonale Steuerverwaltung besorgt.
+<sup>3</sup> Die Sekretariatsarbeiten der Steuerkommissionen werden durch die Einwohnergemeinden oder die Dienststelle Steuern des Kantons besorgt.
 
 <sup>2.</sup> Steuerveranlagung
 
@@ -291,9 +293,9 @@ d.   Für den Datenaustausch und die Datenbearbeitung werden die von der kantona
 
 ## § 31 Steuerwertmeldungen <a id="art-31"></a>
 
-Steuerwertmeldungen an ausserkantonale Steuerbehörden sind der kantonalen Steuerverwaltung zur Weiterleitung einzureichen.
+Steuerwertmeldungen an ausserkantonale Steuerbehörden sind der Dienststelle Steuern des Kantons zur Weiterleitung einzureichen. V. Inventar
 
-## § 32 V. Inventar <a id="art-32"></a>
+## § 32 <a id="art-32"></a>
 
 Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer <sup>13</sup>    sinngemäss.
 
@@ -349,13 +351,13 @@ Nur teilweise eingebrachte Steuerbeträge sind auf den Staat und die anspruchsbe
 
 a.    bis 5000 Franken die Einwohnergemeinde,
 
-b.   bei mehr als 5000 Franken die kantonale Steuerverwaltung,
+b.   bei mehr als 5000 Franken die Dienststelle Steuern des Kantons ,
 
 c.    bei mehr als 20000 Franken das Finanzdepartement.
 
 <sup>2</sup> Wird ein Gesuch um Erlass von Staats- und Gemeindesteuern für mehrere Steuerperioden gestellt, richtet sich die Zuständigkeit nach den auf die einzelnen Steuerperioden entfallenden Beträgen ohne Zinsen. Sind nach Absatz 1 verschiedene Erlassbehörden zuständig, entscheidet die nach dem höchsten Betrag einer Steuerperiode zuständige Behörde über das Gesuch.
 
-<sup>3</sup> Die kantonale Steuerverwaltung entscheidet abweichend von Absatz 1a über Erlassgesuche von juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft sowie über Gesuche um Erlass der Quellensteuer mit Ausnahme der Quellensteuer nach § 110 StG.
+<sup>3</sup> Die Dienststelle Steuern des Kantons entscheidet abweichend von Absatz 1a über Erlassgesuche von juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft sowie über Gesuche um Erlass der Quellensteuer mit Ausnahme der Quellensteuer nach § 110 StG.
 
 ## § 42 Erlassentscheid <a id="art-42"></a>
 
@@ -449,11 +451,11 @@ Folgende Erlasse werden aufgehoben:
 
 a.    Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986 <sup>14</sup>   ,
 
-b.   Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990 <sup>15</sup>   ,
+b.   Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990 <sup>15</sup>   , c.    Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992 <sup>16</sup>
 
-c.    Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992 <sup>16</sup>   , d.   Vollzugsverordnung zum Steuergesetz vom 7. April 1975 <sup>17</sup>
+d.   Vollzugsverordnung zum Steuergesetz vom 7. April 1975 <sup>17</sup>
 
-e.    Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961 <sup>18</sup>
+e.    Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961 <sup>18</sup>   ,
 
 f.    Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom 9. September 1986 <sup>19</sup>   ,
 
@@ -489,9 +491,9 @@ III. Inkrafttreten
 
 ## § 55 <a id="art-55"></a>
 
-Die Verordnung tritt am 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen. Luzern, 12. Dezember 2000
 
-Luzern, 12. Dezember 2000 Im Namen des Regierungsrates
+Im Namen des Regierungsrates
 
 Der Schultheiss: Max Pfister
 
@@ -504,6 +506,8 @@ Der Staatsschreiber: Viktor Baumeler * G 2000 430
 3 SRL Nr. 647
 
 4 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+
+4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 2, 25, 26, 31 und 41 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 
 5 SR 642.118.3
 
@@ -545,7 +549,9 @@ Der Staatsschreiber: Viktor Baumeler * G 2000 430
 
 20 V XIV 900 (SRL Nr. 661)
 
-21 Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet. 22 SRL Nr. 210
+21 Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
+
+22 SRL Nr. 210
 
 23 SRL Nr. 575a
 

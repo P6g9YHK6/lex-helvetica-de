@@ -4,7 +4,7 @@ nr: "880"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung"
 short: "Gesetz über das Sozialversicherungszentrum; SoVZG"
 link: "https://srl.lu.ch/app/de/texts_of_law/880"
-version_date: "2003-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "2018-09-10"
 in_force_since: "2003-01-01"
@@ -165,6 +165,8 @@ c.    vertritt die Ausgleichskasse nach aussen und verkehrt direkt mit den Bunde
 
 <sup>2</sup> Für personalrechtliche Entscheide, die nicht dem Regierungsrat oder der Aufsichtskommission vorbehalten sind, ist der Direktor oder die Direktorin zuständig.
 
+<sup>4.</sup> AHV-Zweigstellen
+
 ## § 16 Errichtung und Kostenbeitrag <a id="art-16"></a>
 
 <sup>1</sup> Jede Einwohnergemeinde errichtet eine AHV-Zweigstelle im Sinn von Artikel 65 Absatz 2 AHVG, die fachlich der direkten Aufsicht und dem Weisungsrecht der Ausgleichskasse untersteht.
@@ -225,7 +227,7 @@ III. Leistungen des Kantons an die Alters- und Hinterlassenenversicherung
 
 <sup>1</sup> Die Leistungen des Kantons an den Bund im Sinn des Bundesgesetzes werden zu 72,5 Prozent von den Einwohnergemeinden mitgetragen. <sup>8a</sup>
 
-<sup>2</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen des Amtes für Statistik des Kantons Luzern. <sup>8b</sup>
+<sup>2</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Dienststelle Statistik <sup>8b</sup>    des Kantons Luzern. <sup>8c</sup>
 
 <sup>3</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
@@ -279,7 +281,9 @@ Der Staatsschreiber: Viktor Baumeler * K 1992 2005 und G 1992 309
 
 8a Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
-8b Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 269).
+8b Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+
+8c Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 269).
 
 9 G XIV 147 (SRL Nr. 880)
 
