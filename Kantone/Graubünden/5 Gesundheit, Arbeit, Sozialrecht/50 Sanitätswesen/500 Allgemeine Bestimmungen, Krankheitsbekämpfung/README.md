@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [500.010](500.010%20Verordnung%20zum%20Gesundheitsgesetz%20%28VOzGesG%29.md) | Verordnung zum Gesundheitsgesetz | VOzGesG | 2006-04-01 | 2006-04-01 |
 | [500.040](500.040%20Reglement%20f%C3%BCr%20die%20Sanit%C3%A4tskommission.md) | Reglement für die Sanitätskommission |  | 1994-09-01 | 2007-01-01 |
 | [500.050](500.050%20Reglement%20f%C3%BCr%20die%20kantonale%20Psychiatriekommission.md) | Reglement für die kantonale Psychiatriekommission |  | 1997-01-01 | 2007-01-01 |
-| [500.060](500.060%20Reglement%20f%C3%BCr%20die%20Drogenkommission.md) | Reglement für die Drogenkommission |  | 1997-03-01 | 2007-01-01 |
 | [500.100](500.100%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Gesundheitsbereich.md) | Verordnung über die Gebühren im Gesundheitsbereich |  | 2004-01-01 | 2007-01-01 |
 | [500.200](500.200%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%E2%80%A6.md) | Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970 und zu den dazu erlassenen eidgenössischen Verordnungen |  | 1995-02-28 | 2007-01-01 |
 | [500.330](500.330%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentlichen%20B%C3%A4der%20und%20Whirlpools.md) | Verordnung über die öffentlichen Bäder und Whirlpools |  | 1998-12-01 | 1998-12-01 |
