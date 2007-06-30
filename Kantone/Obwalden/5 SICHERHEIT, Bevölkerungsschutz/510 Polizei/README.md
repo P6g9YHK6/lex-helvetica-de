@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [510.112](510.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Kosten%20f%C3%BCr%20Polizeidienste%20%28AB%20KfP%29.md) | Ausführungsbestimmungen über Kosten für Polizeidienste | AB KfP | 2006-01-01 | 2006-01-01 |
 | [510.114](510.114%20Verwaltungsvereinbarung%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Polizeiaufgaben%20im%20Gebiet%20der%20Luftseilbahn%E2%80%A6.md) | Verwaltungsvereinbarung über die Übernahme der Polizeiaufgaben im Gebiet der Luftseilbahn Sörenberg–Brienzer Rothorn AG |  | 1994-03-01 | 1994-03-01 ([OW OGS 1995, 008 - LB XXIII, 034](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1405/pdf_file)) |
 | [510.115](510.115%20Vereinbarung%20betreffend%20die%20%C3%9Cbernahme%20der%20Seepolizeikontrollen%20auf%20dem%20Alpnachersee.md) | Vereinbarung betreffend die Übernahme der Seepolizeikontrollen auf dem Alpnachersee |  | 2002-01-01 | 2002-01-01 |
+| [510.116](510.116%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit.md) | Ausführungsbestimmungen zum Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit |  | 2007-07-01 | 2007-07-01 |
 | [510.2](510.2%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Zentralschweiz%20%28Polizeikonkordat%20Zentralschweiz%29.md) | Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz | Polizeikonkordat Zentralschweiz | 1980-02-27 | 1980-02-27 |
 | [510.21](510.21%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1979-03-01 | 1979-03-01 |
 | [510.211](510.211%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Zentralschweiz.md) | Ausführungsbestimmungen zum Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1982-05-11 | 1982-05-11 |
