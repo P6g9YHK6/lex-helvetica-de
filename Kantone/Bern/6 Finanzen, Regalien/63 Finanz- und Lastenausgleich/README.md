@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [632](632%20Lastenausgleich/) | Lastenausgleich | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="632%20Lastenausgleich/632.1%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Rahmenvereinbarung%E2%80%A6%20%28Rahmenvereinbarung%2C%20IRV%29.md">632.1</a> Grossratsbeschluss betreffend den Beitritt zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung, IRV)</details> |
 
 ## Erlasse
 
