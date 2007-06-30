@@ -24,4 +24,4 @@
 | [454](454%20Bundesgesetz%20%C3%BCber%20den%20Schweizerischen%20Nationalpark%20im%20Kanton%20Graub%C3%BCnden%20%28Nationalparkgesetz%29.md) | Bundesgesetz vom 19. Dezember 1980 über den Schweizerischen Nationalpark im Kanton Graubünden (Nationalparkgesetz) |  | 1981-04-15 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [455](455%20Tierschutzgesetz%20%28TSchG%29%20%281978%29.md) | Tierschutzgesetz vom 9. März 1978 (TSchG) | TSchG | 1981-07-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [455](455%20Tierschutzgesetz%20%28TSchG%29.md) | Tierschutzgesetz vom 16. Dezember 2005 (TSchG) | TSchG | 2008-09-01 | 2006-05-02 ([AS 2006 1423](https://fedlex.data.admin.ch/eli/oc/2006/240)) |
-| [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 27. Mai 1981 (TSchV) | TSchV | 1981-07-01 | 2006-05-02 ([AS 2006 1427](https://fedlex.data.admin.ch/eli/oc/2006/242)) |
+| [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 27. Mai 1981 (TSchV) | TSchV | 1981-07-01 | 2007-07-01 ([AS 2007 1847](https://fedlex.data.admin.ch/eli/oc/2007/269)) |
