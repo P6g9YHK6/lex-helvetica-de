@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [321](321%20Strafprozessordnung%20%28StPO%29.md) | Strafprozessordnung | StPO | 2005-01-01 | 2007-01-01 |
+| [321](321%20Strafprozessordnung%20%28StPO%29.md) | Strafprozessordnung | StPO | 2005-01-01 | 2007-07-01 |
 | [321.1](321.1%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20der%20Gemeinden%20im%20%C3%9Cbertretungsstrafrecht.md) | Verordnung über die Zuständigkeit der Gemeinden im Übertretungsstrafrecht |  | 2005-01-01 | 2005-01-01 |
 | [321.2](321.2%20Kantonale%20Ordnungsbussenverordnung%20%28KOBV%29.md) | Kantonale Ordnungsbussenverordnung | KOBV | 2003-08-01 | 2003-08-01 |
 | [321.3](321.3%20Verordnung%20%C3%BCber%20den%20Einsatz%20des%20Einzelgerichts%20als%20Zwangsmassnahmengericht%E2%80%A6%20%28Haftrichterverordnung%29.md) | Verordnung über den Einsatz des Einzelgerichts als Zwangsmassnahmengericht in Haftsachen | Haftrichterverordnung | 2007-01-01 | 2007-01-01 |
