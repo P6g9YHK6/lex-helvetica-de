@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [614.100](614.100%20Reglement%20betreffend%20das%20kantonale%20Finanzinspektorat%20%28RKFI%29.md) | Reglement betreffend das kantonale Finanzinspektorat | RKFI | 1995-09-29 | 1995-09-29 |
 | [616.1](616.1%20Subventionsgesetz%20%28SubG%29.md) | Subventionsgesetz | SubG | 1996-05-01 | 1996-05-01 |
 | [616.100](616.100%20Subventionsverordnung.md) | Subventionsverordnung |  | 1996-05-01 | 1996-05-01 |
+| [616.200](616.200%20Grundreglement%20betreffend%20die%20Berechnung%20der%20abgestuften%20Subventionierung.md) | Grundreglement betreffend die Berechnung der abgestuften Subventionierung |  | 2007-07-01 | 2007-07-01 |
