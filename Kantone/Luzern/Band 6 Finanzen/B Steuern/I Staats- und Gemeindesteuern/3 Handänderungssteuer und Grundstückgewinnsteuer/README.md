@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -16,15 +16,11 @@
 | [227](227%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%20im%20Kanton%20Luzern.md) | Verordnung über die Kosten der Einführung des eidgenössischen Grundbuches im Kanton Luzern |  | 1972-12-02 | 1972-12-02 |
 | [230](230%20Reglement%20f%C3%BCr%20das%20Grundbuchinspektorat%20des%20Kantons%20Luzern.md) | Reglement für das Grundbuchinspektorat des Kantons Luzern |  | 2006-01-01 | 2006-01-01 |
 | [231](231%20Reglement%20%C3%BCber%20die%20Anstellung%20des%20Hilfspersonals%20auf%20den%20Grundbuch%C3%A4mtern.md) | Reglement über die Anstellung des Hilfspersonals auf den Grundbuchämtern |  | 1990-01-01 | 1990-01-01 |
-| [455](455%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20H%C3%B6heren%20Fachschule%20im%20Sozialbereich%20Zentralschweiz.md) | Reglement über die Diplomierung an der Höheren Fachschule im Sozialbereich Zentralschweiz |  | 2000-06-01 | 2000-06-01 |
 | [457](457%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20H%C3%B6heren%20Fachschule%20f%C3%BCr%20Sozialp%C3%A4dagogik%20Luzern.md) | Reglement über die Diplomierung an der Höheren Fachschule für Sozialpädagogik Luzern |  | 2006-08-01 | 2006-08-01 |
-| [460](460%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20an%20der%20Kirchenmusikabteilung%20der%20Akademie%20f%C3%BCr%20Schul%E2%80%A6.md) | Reglement für die Diplomprüfungen an der Kirchenmusikabteilung der Akademie für Schul- und Kirchenmusik Luzern |  | 1985-09-01 | 1985-09-01 |
-| [461](461%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20an%20der%20Schulmusikabteilung%20der%20Akademie%20f%C3%BCr%20Schul%E2%80%A6.md) | Reglement für die Diplomprüfungen an der Schulmusikabteilung der Akademie für Schul- und Kirchenmusik Luzern |  | 1983-04-14 | 1983-04-14 |
-| [463](463%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20am%20Rhythmikseminar%20des%20Konservatoriums%20Luzern.md) | Reglement für die Diplomprüfungen am Rhythmikseminar des Konservatoriums Luzern |  | 1992-08-01 | 1992-08-01 |
 | [466](466%20Reglement%20%C3%BCber%20die%20Diplomierung%20beim%20Schweizerischen%20Musikp%C3%A4dagogischen%20Verband%20in%20Luzern.md) | Reglement über die Diplomierung beim Schweizerischen Musikpädagogischen Verband in Luzern |  | 1999-06-30 | 1999-06-30 |
 | [467](467%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20Akademie%20f%C3%BCr%20Erwachsenenbildung%20in%20Luzern.md) | Reglement über die Diplomierung an der Akademie für Erwachsenenbildung in Luzern |  | 1993-12-01 | 1993-12-01 |
-| [645](645%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HStG%29.md) | Gesetz über die Handänderungssteuer | HStG | 2005-01-01 | 2007-01-01 |
-| [647](647%20Gesetz%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20%28GGStG%29.md) | Gesetz über die Grundstückgewinnsteuer | GGStG | 2005-01-01 | 2007-01-01 |
+| [645](645%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HStG%29.md) | Gesetz über die Handänderungssteuer | HStG | 2005-01-01 | 2007-07-01 |
+| [647](647%20Gesetz%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20%28GGStG%29.md) | Gesetz über die Grundstückgewinnsteuer | GGStG | 2005-01-01 | 2007-07-01 |
 | [820](820%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20kantonalen%20Spit%C3%A4ler%20%28Spitalverordnung%29.md) | Verordnung über die Organisation und die Aufgaben der kantonalen Spitäler | Spitalverordnung | 2006-04-01 | 2006-04-01 |
 | [821](821%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20des%20kantonalen%20Spitals%20Sursee-Wolhusen.md) | Reglement für die Aufsichtskommission des kantonalen Spitals Sursee-Wolhusen |  | 1999-07-01 | 1999-07-01 |
 | [823](823%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patienten%20und%20Patientinnen%E2%80%A6%20%28Patientenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Patienten und Patientinnen der kantonalen Spitäler | Patientenverordnung | 2005-01-01 | 2007-01-01 |

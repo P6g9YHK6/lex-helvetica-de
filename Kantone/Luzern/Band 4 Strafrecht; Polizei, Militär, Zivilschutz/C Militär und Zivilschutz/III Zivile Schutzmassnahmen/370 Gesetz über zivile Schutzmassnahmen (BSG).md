@@ -4,7 +4,7 @@ nr: "370"
 title: "Gesetz über zivile Schutzmassnahmen"
 short: "BSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/370"
-version_date: "2004-07-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "2007-06-19"
 in_force_since: "2004-07-01"
@@ -17,13 +17,15 @@ vom 23. März 1987<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Art. 9 des Bundesgesetzes über den Zivilschutz vom 23. März 1962 <sup>1</sup>  , Art. 18 des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz vom 4. Oktober 1963 <sup>2</sup>   und Art. 4 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966 <sup>3</sup>  ,
+gestützt auf Art. 9 des Bundesgesetzes über den Zivilschutz vom 23. März 1962 [^preface-1]  , Art. 18 des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz vom 4. Oktober 1963 <sup>2</sup>   und Art. 4 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966 <sup>3</sup>  ,
 
 nach Einsicht in die Botschaft des Regierungsrates vom 12. September 1986 <sup>4</sup>  ,
 
 beschliesst:
 
 I. Allgemeines
+
+[^preface-1]: An die Kosten für die Erstellung und Ausrüstung von Anlagen der Schutzorganisationen, für geschützte Operationsstellen und Pflegeräume der Spitäler, für die Errichtung von Notspitälern, öffentlicher
 
 # § 1 <sup>Inhalt</sup> <a id="art-1"></a>
 
@@ -109,11 +111,7 @@ Kanton, Gemeinden, Betriebe und Private tragen die Kosten der von ihnen durchgef
 
 <sup>2</sup> Die Kosten der Vorbereitung, Durchführung und Auswertung von Grund- und Weiterbildungskursen für Vorgesetzte und Spezialisten, von Schulungskursen für höhere Funktionäre sowie die Schulung von haupt- und nebenamtlichen Instruktoren trägt der Kanton.
 
-<sup>3</sup> Für freiwillige Instruktionsdienste ist die Bewilligung des Amtes für Militär und Zivilschutz <sup>6</sup>   einzuholen, welches auch über die Kostentragung entscheidet.
-
-## § 13 <sup>Bau und Ausrüstung</sup> <a id="art-13"></a>
-
-<sup>1</sup> An die Kosten für die Erstellung und Ausrüstung von Anlagen der Schutzorganisationen, für geschützte Operationsstellen und Pflegeräume der Spitäler, für die Errichtung von Notspitälern, öffentlicher Schutzräume sowie der Ausbildungszentren leistet der Kanton Beiträge. Diese betragen die Hälfte der nach Abzug des Bundesbeitrages verbleibenden Kosten.
+<sup>3</sup> Für freiwillige Instruktionsdienste ist die Bewilligung der Dienststelle Militär, Zivilschutz und Justizvollzug Schutzräume sowie der Ausbildungszentren leistet der Kanton Beiträge. Diese betragen die Hälfte der nach Abzug des Bundesbeitrages verbleibenden Kosten.
 
 <sup>2</sup> Werden Anlagen des Zivilschutzes einem anderen Verwendungszweck zugeführt oder genügen sie durch bauliche Veränderungen den Mindestanforderungen nicht mehr, müssen die Kantonsbeiträge in dem Masse zurückerstattet werden, als dies auch für die Bundesbeiträge verlangt wird. Die Rückerstattungspflicht entfällt nach 25 Jahren.
 
@@ -247,7 +245,7 @@ Der Staatsschreiber: Franz Schwegler * G 1987 126
 
 5 Departementsbezeichnung in den §§ 9 und 19 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-6 Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+6 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Militär und Zivilschutz» durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt.
 
 7 SRL Nr. 740
 
@@ -258,3 +256,5 @@ Der Staatsschreiber: Franz Schwegler * G 1987 126
 10 G XVI 623
 
 11 Dieses Gesetz wurde am 28. März 1987 im Kantonsblatt veröffentlicht (K 1987 480). Die Referendumsfrist lief am 27. Mai 1987 unbenützt ab.
+
+<sup>6</sup> einzuholen, welche auch über die Kostentragung entscheidet. § 13 Bau und Ausrüstung
