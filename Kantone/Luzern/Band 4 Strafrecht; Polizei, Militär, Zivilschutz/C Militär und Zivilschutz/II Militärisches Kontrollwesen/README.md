@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [364](364%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20im%20milit%C3%A4rischen%20Disziplinarstrafrecht%20%28Zust%C3%A4ndigkeitsordnung%29.md) | Verordnung über die Zuständigkeit im militärischen Disziplinarstrafrecht | Zuständigkeitsordnung | 2004-07-01 | 2004-07-01 |
+| [364](364%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20im%20milit%C3%A4rischen%20Disziplinarstrafrecht%20%28Zust%C3%A4ndigkeitsordnung%29.md) | Verordnung über die Zuständigkeit im militärischen Disziplinarstrafrecht | Zuständigkeitsordnung | 2004-07-01 | 2007-07-01 |
