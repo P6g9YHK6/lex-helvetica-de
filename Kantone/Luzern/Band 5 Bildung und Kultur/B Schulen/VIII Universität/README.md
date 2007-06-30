@@ -15,7 +15,7 @@
 | [545](545%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20und%20die%20Gesundheitserziehung%20an%20den%20Schulen.md) | Verordnung über den schulärztlichen Dienst und die Gesundheitserziehung an den Schulen |  | 1993-08-01 | 2003-07-01 |
 | [546](546%20Gesetz%20%C3%BCber%20die%20Schulzahnpflege.md) | Gesetz über die Schulzahnpflege |  | 2005-01-01 | 2005-01-01 |
 | [539a](539a%20Personalverordnung%20der%20Universit%C3%A4t%20Luzern.md) | Personalverordnung der Universität Luzern |  | 2006-01-01 | 2006-01-01 |
-| [539c](539c%20Statut%20der%20Universit%C3%A4t%20Luzern%20%28Universit%C3%A4tsstatut%29.md) | Statut der Universität Luzern | Universitätsstatut | 2005-10-01 | 2007-01-01 |
+| [539c](539c%20Statut%20der%20Universit%C3%A4t%20Luzern%20%28Universit%C3%A4tsstatut%29.md) | Statut der Universität Luzern | Universitätsstatut | 2005-10-01 | 2007-07-01 ([LU 2007-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/807/pdf_file)) |
 | [539d](539d%20Berufungsreglement%20der%20Universit%C3%A4t%20Luzern.md) | Berufungsreglement der Universität Luzern |  | 2006-11-01 | 2006-11-01 ([LU 2006-50](https://srl.lu.ch/api/de/change_documents/file_dictionaries/935/pdf_file)) |
 | [539e](539e%20Rahmenreglement%20f%C3%BCr%20die%20Institute%20der%20Universit%C3%A4t%20Luzern.md) | Rahmenreglement für die Institute der Universität Luzern |  | 2003-07-01 | 2006-10-01 ([LU 2006-78](https://srl.lu.ch/api/de/change_documents/file_dictionaries/964/pdf_file)) |
 | [539f](539f%20Habilitationsordnung%20der%20Universit%C3%A4t%20Luzern.md) | Habilitationsordnung der Universität Luzern |  | 2003-10-01 | 2003-10-01 |
