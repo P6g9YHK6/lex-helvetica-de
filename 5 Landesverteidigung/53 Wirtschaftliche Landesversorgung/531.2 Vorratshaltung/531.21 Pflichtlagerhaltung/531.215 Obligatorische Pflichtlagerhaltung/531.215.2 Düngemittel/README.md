@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [531.215.25](531.215.25%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20D%C3%BCngern%20und%20zu%20D%C3%BCngzwecken%20bestimmten%20Produkten.md) | Verordnung vom 16. März 1992 über die Pflichtlagerhaltung von Düngern und zu Düngzwecken bestimmten Produkten |  | 1992-05-01 | 2007-01-01 ([AS 2006 2995](https://fedlex.data.admin.ch/eli/oc/2006/464)) |
+| [531.215.25](531.215.25%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20D%C3%BCnger%20%28D%C3%BCngerpflichtlagerverordnung%29.md) | Verordnung vom 4. April 2007 über die Pflichtlagerhaltung von Dünger (Düngerpflichtlagerverordnung) |  | 2007-07-01 | 2007-07-01 ([AS 2007 2257](https://fedlex.data.admin.ch/eli/oc/2007/314)) |
