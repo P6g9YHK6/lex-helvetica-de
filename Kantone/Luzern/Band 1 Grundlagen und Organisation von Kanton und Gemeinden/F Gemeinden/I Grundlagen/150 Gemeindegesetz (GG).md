@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -17,9 +17,9 @@ vom 4. Mai 2004<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 87–89 der Staatsverfassung vom 29. Januar 1875 <sup>1</sup>  ,
+gestützt auf die §§ 87–89 der Staatsverfassung vom 29. Januar 1875 <sup>1</sup>   ,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 <sup>2</sup>  ,
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 <sup>2</sup>   ,
 
 beschliesst:
 
@@ -113,7 +113,7 @@ d.   Kenntnisnahme von allfälligen Planungsberichten,
 
 e.    Kenntnisnahme von allfälligen Leitbildern.
 
-<sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988 <sup>3</sup>   durchzuführen.
+<sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988 <sup>3</sup>    durchzuführen.
 
 ## § 10 Wahlen und Sachgeschäfte <a id="art-10"></a>
 
@@ -258,7 +258,7 @@ Der Gemeinderat erstellt jährlich einen Finanz- und Aufgabenplan gemäss § 73 
 
 ## § 21 Aufgaben, Mitgliederzahl <a id="art-21"></a>
 
-<sup>1</sup> Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999 <sup>4</sup>  .
+<sup>1</sup> Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999 <sup>4</sup>   .
 
 <sup>2</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Mitgliederzahl der Schulpflege.
 
@@ -280,7 +280,7 @@ a. Rechnungsprüfungsorgan
 
 <sup>2</sup> Die Rechnungskommission amtet als Kollegialbehörde. Sie kann einzelne Prüfungsaufgaben Ausschüssen oder, gestützt auf einen Beschluss der Stimmberechtigten oder des Gemeinderates, Dritten übertragen.
 
-<sup>3</sup> Beauftragen die Stimmberechtigten eine externe Revisionsstelle mit der Rechnungsprüfung, gelten für diese sinngemäss die Bestimmungen des schweizerischen Obligationenrechts <sup>5</sup>   über die Aktiengesellschaft.
+<sup>3</sup> Beauftragen die Stimmberechtigten eine externe Revisionsstelle mit der Rechnungsprüfung, gelten für diese sinngemäss die Bestimmungen des schweizerischen Obligationenrechts <sup>5</sup>    über die Aktiengesellschaft.
 
 ## § 24 Aufgaben <a id="art-24"></a>
 
@@ -360,7 +360,7 @@ c. Gemeindearchiv
 
 ## § 33 Sicherung und Benutzung des Archivguts <a id="art-33"></a>
 
-Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003 <sup>6</sup>  .
+Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003 <sup>6</sup>   .
 
 <sup>7.</sup> Gemeinsame Bestimmungen
 
@@ -394,7 +394,7 @@ d.   im Gemeindeparlament mit einem Amt im Gemeinderat.
 
 ## § 37 Ausstand <a id="art-37"></a>
 
-<sup>1</sup> Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>7</sup>   auch für
+<sup>1</sup> Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>7</sup>    auch für
 
 a.    das Gemeindeparlament,
 
@@ -460,7 +460,7 @@ Ist es dem Gemeinderat nicht möglich, eine Gemeindeinitiative fristgemäss zu b
 
 ## § 43 Vorgehen in Gemeinden mit Gemeindeparlament <a id="art-43"></a>
 
-In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976 <sup>8</sup>  .
+In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976 <sup>8</sup>   .
 
 IV. Übertragung von Aufgaben, Zusammenarbeit
 
@@ -550,7 +550,7 @@ b.   die Befugnis des Gemeindeverbands, Entscheide im Sinn des Gesetzes über di
 
 <sup>3</sup> Sofern die Stimmberechtigten Organ sind, ist in den Statuten das Initiativ- und Referendumsrecht gegen Beschlüsse der Delegiertenversammlung vorzusehen und zu regeln.
 
-<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches <sup>9</sup>   über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
+<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches <sup>9</sup>    über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
 
 ## § 52 Gründung und nachträglicher Beitritt <a id="art-52"></a>
 
@@ -674,7 +674,7 @@ Die in der Verfassung vorgesehenen Mitwirkungsrechte des Kantons bleiben vorbeha
 
 ## § 67 Begriff <a id="art-67"></a>
 
-Bei Veränderungen im Gemeindegebiet werden Gemeindegrenzen neu verlegt, ohne dass Gemeinden neu gegründet oder aufgelöst werden. Vorbehalten bleiben die Bestimmungen zur Grenzbereinigung gemäss Geoinformationsgesetz vom 8. September 2003 <sup>10</sup>  .
+Bei Veränderungen im Gemeindegebiet werden Gemeindegrenzen neu verlegt, ohne dass Gemeinden neu gegründet oder aufgelöst werden. Vorbehalten bleiben die Bestimmungen zur Grenzbereinigung gemäss Geoinformationsgesetz vom 8. September 2003 <sup>10</sup>   .
 
 ## § 68 Verfahren <a id="art-68"></a>
 
@@ -920,9 +920,9 @@ f. Finanzkennzahlen und Gemeindefinanzstatistik
 
 ## § 92 Gemeindefinanzstatistik <a id="art-92"></a>
 
-<sup>1</sup> Das Amt für Statistik berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
+<sup>1</sup> Die Dienststelle Statistik <sup>10a</sup>    berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
 
-<sup>2</sup> Die Gemeinden sind verpflichtet, dem Amt für Statistik die dafür notwendigen Daten zu übermitteln.
+<sup>2</sup> Die Gemeinden sind verpflichtet, der Dienststelle Statistik <sup>10a</sup>    die dafür notwendigen Daten zu übermitteln.
 
 <sup>3.</sup> Verfahren
 
@@ -950,9 +950,7 @@ Der Gemeinderat legt die Rechnung jährlich spätestens im Juni zur Genehmigung 
 
 <sup>1</sup> Wird die Rechnung nicht genehmigt, legt der Gemeinderat eine bereinigte und vom Rechnungsprüfungsorgan erneut geprüfte Rechnung vor.
 
-<sup>2</sup> Wird die Genehmigung wiederum verweigert, unterbreitet der Gemeinderat die Rechnung dem Regierungsrat zur Genehmigung.
-
-c. Rechnungsablage über Sonder- und Zusatzkredite
+<sup>2</sup> Wird die Genehmigung wiederum verweigert, unterbreitet der Gemeinderat die Rechnung dem Regierungsrat zur Genehmigung. c. Rechnungsablage über Sonder- und Zusatzkredite
 
 ## § 97 Abrechnungspflicht und Genehmigung <a id="art-97"></a>
 
@@ -982,9 +980,9 @@ VII. Kantonale Aufsicht
 
 ## § 100 Geltungsbereich <a id="art-100"></a>
 
-<sup>1</sup> Der kantonalen Aufsicht unterstehen:
+<sup>1</sup> Der kantonalen Aufsicht unterstehen: a.    die Gemeinden, ausgenommen Kirchgemeinden, die einer Landeskirche unterstellt sind,
 
-a.    die Gemeinden, ausgenommen Kirchgemeinden, die einer Landeskirche unterstellt sind, b.   die Gemeindeverbände.
+b.   die Gemeindeverbände.
 
 <sup>2</sup> Die Vorschriften über die Gemeindeorgane gelten sinngemäss für die Verbandsorgane.
 
@@ -1020,9 +1018,7 @@ a.    Weisungen an ein Gemeindeorgan, ausgenommen an die Stimmberechtigten,
 
 b.   die ersatzweise Anordnung eines Beschlusses oder einer Handlung eines Gemeindeorgans,
 
-c.    die Amtsenthebung,
-
-d.   der Entzug der Selbstverwaltung und die Einsetzung einer kantonalen Verwaltung, deren Aufgaben vom Regierungsrat umschrieben werden.
+c.    die Amtsenthebung, d.   der Entzug der Selbstverwaltung und die Einsetzung einer kantonalen Verwaltung, deren Aufgaben vom Regierungsrat umschrieben werden.
 
 ## § 104 Aufsichtsorgane, Zuständigkeiten <a id="art-104"></a>
 
@@ -1086,7 +1082,7 @@ VIII. Schlussbestimmungen
 
 <sup>2</sup> Kommt eine Gemeinde dieser Verpflichtung nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen und Regelungen. Der Gemeinderat ist vor entsprechenden Anordnungen anzuhören. Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist unzulässig.
 
-<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962 <sup>11</sup>  . Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
+<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962 <sup>11</sup>   . Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
 
 ## § 111 Landeskirchen <a id="art-111"></a>
 
@@ -1112,35 +1108,35 @@ Für die Einführung der Anlagebuchhaltung gemäss § 88 und des Kostenausweises
 
 ## § 115 Aufhebung eines Erlasses <a id="art-115"></a>
 
-Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003 <sup>12</sup>   wird aufgehoben.
+Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003 <sup>12</sup>    wird aufgehoben.
 
 ## § 116 Änderung von Erlassen <a id="art-116"></a>
 
-Folgende Erlasse werden gemäss Anhang 1 <sup>13</sup>   geändert:
+Folgende Erlasse werden gemäss Anhang 1 <sup>13</sup>    geändert:
 
-a.    Bürgerrechtsgesetz vom 21. November 1994 <sup>14</sup>  ,
+a.    Bürgerrechtsgesetz vom 21. November 1994 <sup>14</sup>   ,
 
-b.   Stimmrechtsgesetz vom 25. Oktober 1988 <sup>15</sup>  ,
+b.   Stimmrechtsgesetz vom 25. Oktober 1988 <sup>15</sup>   ,
 
-c.    Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>16</sup>  ,
+c.    Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>16</sup>   ,
 
-d.   Gemeindegesetz vom 9. Oktober 1962 <sup>17</sup>  ,
+d.   Gemeindegesetz vom 9. Oktober 1962 <sup>17</sup>   ,
 
-e.    Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>18</sup>  ,
+e.    Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>18</sup>   ,
 
-f.    Beurkundungsgesetz vom 18. September 1973 <sup>19</sup>  ,
+f.    Beurkundungsgesetz vom 18. September 1973 <sup>19</sup>   ,
 
-g.    Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>20</sup>  ,
+g.    Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>20</sup>   ,
 
-h.   Gesetz über die Volksschulbildung vom 22. März 1999 <sup>21</sup>  ,
+h.   Gesetz über die Volksschulbildung vom 22. März 1999 <sup>21</sup>   ,
 
-i.    Gesetz über die Schulzahnpflege vom 15. Mai 1946 <sup>22</sup>  ,
+i.    Gesetz über die Schulzahnpflege vom 15. Mai 1946 <sup>22</sup>   ,
 
-j.    Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 <sup>23</sup>  ,
+j.    Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 <sup>23</sup>   ,
 
-k.   Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996 <sup>24</sup>  ,
+k.   Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996 <sup>24</sup>   ,
 
-l.    Sozialhilfegesetz vom 24. Oktober 1989 <sup>25</sup>  .
+l.    Sozialhilfegesetz vom 24. Oktober 1989 <sup>25</sup>   .
 
 ## § 117 Inkrafttreten <a id="art-117"></a>
 
@@ -1176,6 +1172,8 @@ Der Staatsschreiber: Viktor Baumeler * K 2004 1205 und G 2004 381
 
 10 SRL Nr. 29
 
+10a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+
 11 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 12 G 2003 265 (SRL Nr. 156)
@@ -1202,11 +1200,11 @@ Der Staatsschreiber: Viktor Baumeler * K 2004 1205 und G 2004 381
 
 23 SRL Nr. 770
 
-24 SRL Nr. 775
+24 SRL Nr. 775 25 SRL Nr. 892
 
-25 SRL Nr. 892
+26 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202).
 
-26 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202). 27 Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859). Anhang <sup>1</sup>
+27 Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859). Anhang <sup>1</sup>
 
 Die Einwohnergemeinden des Kantons Luzern (§ 3)
 
