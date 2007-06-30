@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2006-08-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -115,7 +115,9 @@ Förderangebote
 
 ## 2 In den Förderangeboten werden die schulischen Anforderungen auf die individuellen Voraussetzungen der Lernenden ausgerichtet.
 
-## 3 Die Förderangebote umfassen den Spezialunterricht, die Spezialklassen und weitere Massnahmen zur Förderung der Durchlässigkeit, zur Unterstützung der Integration in die Schulen und zur Gewährleistung der bestmöglichen Ausbildung.
+## 3 Die Förderangebote umfassen den Spezialunterricht, die Spezialklassen und weitere Massnahmen zur
+
+## Förderung der Durchlässigkeit, zur Unterstützung der Integration in die Schulen und zur Gewährleistung der bestmöglichen Ausbildung.
 
 ## 4 Der Regierungsrat regelt die Förderangebote in einer Verordnung.
 
@@ -163,7 +165,9 @@ Besuch der Volksschule
 
 ## 2 Sie haben die Schule gemäss den in Lehrplänen festgehaltenen Anforderungen zu besuchen und abzuschliessen.
 
-## 3 Die Schulpflege kann Lernende vom obligatorischen Besuch des Kindergartens in Ausnahmefällen dispensieren.
+## 3 Die Schulpflege kann Lernende vom obligatorischen Besuch des Kindergartens in Ausnahmefällen
+
+## dispensieren.
 
 ## 4 Der Regierungsrat regelt die Einzelheiten des Schulbesuchs, insbesondere die Aufnahmebedingungen, in Reglementen.
 
@@ -203,7 +207,9 @@ Schulaustritt
 
 ## a. auf Gesuch hin bewilligen oder
 
-## b. ihn verfügen, insbesondere nach dem Besuch von neun Schuljahren an der Primar- und der Sekundarstufe I.
+## b. ihn verfügen, insbesondere nach dem Besuch von neun Schuljahren an der Primar- und der
+
+## Sekundarstufe I.
 
 ### § 15 <a id="art-15"></a>
 
@@ -375,7 +381,9 @@ Aufgaben
 
 ## 1 Der Kanton trägt die Gesamtverantwortung für die Volksschule, die aus dem kantonalen und dem kommunalen Volksschulangebot besteht.
 
-## 2 Das kommunale Volksschulangebot ist eine gemeinsame Aufgabe des Kantons und der Gemeinden (Verbundaufgabe).
+## 2 Das kommunale Volksschulangebot ist eine gemeinsame Aufgabe des Kantons und der Gemeinden
+
+## (Verbundaufgabe).
 
 ## 3 Der Kanton setzt die von der Volksschule zu erreichenden Ziele fest und kontrolliert sie, sorgt für ein in allen Gemeinden vergleichbares, gutes Volksschulangebot, entwickelt das Bildungssystem laufend weiter und legt die Anstellungsbedingungen und die Besoldung der Lehrpersonen und der Fachpersonen der schulischen Dienste fest.
 
@@ -405,9 +413,7 @@ Kommunales Volksschulangebot der Gemeinde
 
 Leistungsaufträge
 
-## 1 Die Leistungsaufträge umschreiben für alle kantonalen und kommunalen Volksschulangebote die zu
-
-## erbringenden Leistungen und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und die Kontrollrechte der Trägerschaft.
+## 1 Die Leistungsaufträge umschreiben für alle kantonalen und kommunalen Volksschulangebote die zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und die Kontrollrechte der Trägerschaft.
 
 ## 2 Die Schulpflegen legen die Leistungsaufträge für das kommunale Volksschulangebot fest, welche vom Gemeinderat zu genehmigen sind.
 
@@ -447,7 +453,9 @@ Schulkreise und Schulorte
 
 ## 4 Die Lernenden besuchen den öffentlichen Kindergarten und die öffentliche Primarschule in der Regel an ihrem Wohnort.
 
-## 5 Wird der Besuch des Unterrichts ausserhalb des Wohnorts beabsichtigt, kann die Schulpflege beim Vorliegen spezieller Gründe und nach Anhören der Schulpflege des Wohnortes die Aufnahme in ihren Primarschulkreis bewilligen.
+## 5 Wird der Besuch des Unterrichts ausserhalb des Wohnorts beabsichtigt, kann die Schulpflege beim Vorliegen spezieller Gründe und nach Anhören der Schulpflege des Wohnortes die Aufnahme in ihren
+
+## Primarschulkreis bewilligen.
 
 ## 6 Der Regierungsrat legt auf Vorschlag des Gemeinderates und der Schulpflege die Schulkreise und Schulorte (regionale Schulzentren) für die Sekundarstufe I, die Sonderschulen, die Förderangebote und die schulischen Dienste fest.
 
@@ -491,7 +499,9 @@ Regierungsrat
 
 ## i. arbeitet mit anderen Kantonen im Rahmen von regionalen und schweizerischen Konferenzen zusammen,
 
-## k. kann eine Gemeinde unter Wahrung ihrer Mitwirkungsrechte dazu verpflichten, das kommunale Volksschulangebot für eine oder mehrere andere Gemeinden gegen Entschädigung der vollen Kosten zu erbringen,
+## k. kann eine Gemeinde unter Wahrung ihrer Mitwirkungsrechte dazu verpflichten, das kommunale Volksschulangebot für eine oder mehrere andere Gemeinden gegen Entschädigung der vollen Kosten zu
+
+## erbringen,
 
 ## l. bezeichnet die für die Volksschulbildung zuständigen Dienststellen.
 
@@ -627,7 +637,9 @@ Schulpflege
 
 ## 1 Die Schulpflege
 
-## a. legt die Ausgestaltung und die Organisation des vom Gemeinderat festgelegten kommunalen Volksschulangebots der Gemeinde im Rahmen der kantonalen Vorgaben und des Voranschlags auf Antrag der Schulleitung fest,
+## a. legt die Ausgestaltung und die Organisation des vom Gemeinderat festgelegten kommunalen Volksschulangebots der Gemeinde im Rahmen der kantonalen Vorgaben und des Voranschlags auf Antrag
+
+## der Schulleitung fest,
 
 ## b. legt die Leistungsaufträge mit den zu erreichenden Zielen fest,
 
@@ -684,6 +696,14 @@ Mitwirkung
 ## a. wirken bei der Planung und der Vorbereitung aller wichtigen Entscheidungen nach diesem Gesetz mit finanziellen und organisatorischen Auswirkungen auf die Gemeinden mit,
 
 ## b. unterbreiten Vorschläge für die Schulkreiseinteilung und die Schulorte bei regionalen Volksschulangeboten.
+
+§ 49a 2a       Lehrmittel und Schulmaterial
+
+## 1 Der Kanton sorgt für die kostengünstige Beschaffung und Abgabe der Lehrmittel und der Schulmaterialien.
+
+## 2 Der Regierungsrat kann zu diesem Zweck ein Unternehmen gründen, sich an einem bestehenden Unternehmen finanziell beteiligen oder Verträge abschliessen.
+
+## 3 Er wird ermächtigt, die für die Verselbständigung des Lehrmittelverlages, für den Zusammenschluss mit anderen Lehrmittelverlagen, für die Beteiligung an einem neuen Lehrmittel-Unternehmen oder für andere Verträge erforderlichen Mittel in eigener Kompetenz zu sprechen.
 
 ### § 50 <a id="art-50"></a>
 
@@ -799,11 +819,13 @@ Abgeltung zwischen Gemeinden
 
 ## 1 Für Lernende, die das kommunale Volksschulangebot (Kindergarten- und Primarstufe) ausserhalb des Primarschulkreises besuchen, entrichten die Wohnortsgemeinden den Standortgemeinden Beiträge, die untereinander vereinbart werden.
 
-## 2 Für den Besuch von regionalen Schulzentren (Sekundarstufe I, Sonderschule), von Förderangeboten und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern der Förderangebote und der schulischen Dienste Beiträge, die untereinander vereinbart werden.
+## 2 Für den Besuch von regionalen Schulzentren (Sekundarstufe I, Sonderschule), von Förderangeboten und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern der
+
+## Förderangebote und der schulischen Dienste Beiträge, die untereinander vereinbart werden.
 
 ## 3 Der Regierungsrat legt die Höhe der Abgeltung fest, sofern sich die Wohnortsgemeinde und die Standortgemeinde oder die Träger der Förderangebote und der schulischen Dienste nicht einigen können.
 
-§ 62 3a    Kantonsbeiträge
+§ 62 3a         Kantonsbeiträge
 
 ## 1 Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Zusätzlich wird der Betrag ausgerichtet, welcher im Sinn von § 10 Absatz 2a des Gesetzes über den Finanzausgleich vom 5. März 2002 4 dem Ausgleich höherer Bildungslasten dient.
 
@@ -871,7 +893,9 @@ Aufhebung des Erziehungsgesetzes
 
 ## 2 Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes 8 alle vier Jahre, zusammen mit den übrigen Gemeindebehörden.
 
-## 3 Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen an.
+## 3 Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen
+
+## an.
 
 ### § 67 <a id="art-67"></a>
 
@@ -883,7 +907,7 @@ Aufhebung des Erziehungsgesetzes
 
 ## 3 Bei der erstmaligen Festlegung der Kantonsbeiträge an die Gemeinden nach neuem Finanzierungssystem gemäss § 62 dieses Gesetzes dürfen die Abweichungen gegenüber dem bisher geltenden System nicht mehr als 10 Prozent betragen.
 
-§ 67a 8a Übergangsbestimmung zu § 62
+§ 67a 8a       Übergangsbestimmung zu § 62
 
 ## 1 Die Staatsbeiträge an die Betriebskosten basieren auf dem Beitragsvolumen für das Jahr 2002. Diese Summe wird vom Regierungsrat ab 2003 nach Verhandlungen mit dem Verband Luzerner Gemeinden jährlich an die Kostenentwicklung im Volksschulwesen angepasst.
 
@@ -915,6 +939,8 @@ Inkrafttreten
 
 2 SR 210
 
+2a Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 171).
+
 3 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
 3a Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
@@ -942,3 +968,6 @@ Inkrafttreten
 | 2. | Gesetz über die | 12. 9. 05 | K 2005 2243 | G 2006 97 | §§ 6, 10 | geändert |
 
 Berufsbildung und die Weiterbildung
+
+| 3. | Änderung | 19. 3. 07 | K 2007 802 | G 2007 171 | § 49a | eingefügt |
+|---|---|---|---|---|---|---|
