@@ -4,7 +4,7 @@ nr: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/866a"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "1995-12-12"
 in_force_since: "2002-06-01"
@@ -107,9 +107,9 @@ source_format: "pdf"
 
 ## Liegt der gesamte Anspruch auf Prämienverbilligung unter 300 Franken, wird der Betrag nicht ausbezahlt. Dies gilt auch bei einem Gesamtanspruch im Sinn von § 5 Absatz 2 des Prämienverbilligungsgesetzes.
 
-§ 7a 25         Meldung an die kantonale Steuerverwaltung
+§ 7a 25         Meldung an die Dienststelle Steuern des Kantons 25a
 
-## Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 26 meldet die Ausgleichskasse der kantonalen Steuerverwaltung diejenigen Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
+## Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 26 meldet die Ausgleichskasse der Dienststelle Steuern des Kantons 25a diejenigen Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
 
 ## V. Schlussbestimmungen
 
@@ -185,7 +185,7 @@ source_format: "pdf"
 
 25 Eingefügt durch Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
 
-26 SR 642.11 Tabelle der Änderungen der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 (G 1995 502)
+25a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 26 SR 642.11 Tabelle der Änderungen der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 (G 1995 502)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|

@@ -4,7 +4,7 @@ nr: "370"
 title: "Gesetz über zivile Schutzmassnahmen"
 short: "BSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/370"
-version_date: "2004-07-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "2007-06-19"
 in_force_since: "2004-07-01"
@@ -43,9 +43,11 @@ source_format: "pdf"
 
 ### 1 Die Gemeinden sind für die Erfüllung der ihnen durch Bundesrecht und kantonales Recht übertragenen Aufgaben auf ihrem Gebiet verantwortlich. Sie treffen die erforderlichen Massnahmen für den Zivilschutz und für den Kulturgüterschutz. Sie organisieren eine Katastrophenhilfe und stellen die notwendigen Mittel bereit. Der Regierungsrat kann den Gemeinden dafür Fristen setzen.
 
-### 2 Kommt eine Gemeinde ihren Verpflichtungen nicht nach, trifft der Regierungsrat auf Kosten der Gemeinde die notwendigen Massnahmen.
+### 2 Kommt eine Gemeinde ihren Verpflichtungen nicht nach, trifft der Regierungsrat auf Kosten der Gemeinde
 
-#### § 4 Zivilschutz und Feuerwehr <a id="art-4"></a>
+## die notwendigen Massnahmen.
+
+### § 4 Zivilschutz und Feuerwehr <a id="art-4"></a>
 
 ## Zivilschutz und Feuerwehr sind im Kanton und in den Gemeinden zu koordinieren. Das gilt insbesondere für die Bereitstellung und den Einsatz der Mittel.
 
@@ -79,7 +81,9 @@ source_format: "pdf"
 
 #### § 8 Spitäler <a id="art-8"></a>
 
-### 1 Der Regierungsrat kann die Spitäler verpflichten, geschützte Operationsstellen und Pflegeräume nach Massgabe der sanitätsdienstlichen Bedürfnisse einzurichten. 
+### 1 Der Regierungsrat kann die Spitäler verpflichten, geschützte Operationsstellen und Pflegeräume nach
+
+## Massgabe der sanitätsdienstlichen Bedürfnisse einzurichten.
 
 ### 2 In Gemeinden ohne Spitäler kann er den Ausbau von Sanitätshilfsstellen zu Notspitälern vorschreiben.
 
@@ -109,11 +113,15 @@ source_format: "pdf"
 
 ### 2 Die Kosten der Vorbereitung, Durchführung und Auswertung von Grund- und Weiterbildungskursen für Vorgesetzte und Spezialisten, von Schulungskursen für höhere Funktionäre sowie die Schulung von haupt- und nebenamtlichen Instruktoren trägt der Kanton.
 
-### 3 Für freiwillige Instruktionsdienste ist die Bewilligung des Amtes für Militär und Zivilschutz 6 einzuholen, welches auch über die Kostentragung entscheidet.
+### 3 Für freiwillige Instruktionsdienste ist die Bewilligung der Dienststelle Militär, Zivilschutz und Justizvollzug
+
+### 6 einzuholen, welche auch über die Kostentragung entscheidet.
 
 #### § 13 Bau und Ausrüstung <a id="art-13"></a>
 
-### 1 An die Kosten für die Erstellung und Ausrüstung von Anlagen der Schutzorganisationen, für geschützte Operationsstellen und Pflegeräume der Spitäler, für die Errichtung von Notspitälern, öffentlicher Schutzräume sowie der Ausbildungszentren leistet der Kanton Beiträge. Diese betragen die Hälfte der nach Abzug des Bundesbeitrages verbleibenden Kosten.
+### 1 An die Kosten für die Erstellung und Ausrüstung von Anlagen der Schutzorganisationen, für geschützte Operationsstellen und Pflegeräume der Spitäler, für die Errichtung von Notspitälern, öffentlicher
+
+## Schutzräume sowie der Ausbildungszentren leistet der Kanton Beiträge. Diese betragen die Hälfte der nach Abzug des Bundesbeitrages verbleibenden Kosten.
 
 ### 2 Werden Anlagen des Zivilschutzes einem anderen Verwendungszweck zugeführt oder genügen sie durch bauliche Veränderungen den Mindestanforderungen nicht mehr, müssen die Kantonsbeiträge in dem Masse zurückerstattet werden, als dies auch für die Bundesbeiträge verlangt wird. Die Rückerstattungspflicht entfällt nach 25 Jahren.
 
@@ -185,7 +193,9 @@ source_format: "pdf"
 
 ### § 26 Kantonsbeiträge <a id="art-26"></a>
 
-### 1 An die Kosten baulicher und nichtbaulicher Schutzmassnahmen leistet der Kanton einen Beitrag, soweit auch der Bund einen solchen leistet.
+### 1 An die Kosten baulicher und nichtbaulicher Schutzmassnahmen leistet der Kanton einen Beitrag, soweit
+
+## auch der Bund einen solchen leistet.
 
 ### 2 Der Beitrag beträgt die Hälfte der nach Abzug des Bundesbeitrages verbleibenden Kosten.
 
@@ -223,7 +233,9 @@ source_format: "pdf"
 
 ### § 29 Aufhebung bisherigen Rechts <a id="art-29"></a>
 
-## Das Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz und über die baulichen Massnahmen im Zivilschutz vom 19. September 1967 9 sowie der Grossratsbeschluss über die Kostenbeiträge im Zivilschutz vom 26. Januar 1965 10 werden aufgehoben.
+## Das Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz und über die baulichen Massnahmen im Zivilschutz vom 19. September 1967 9 sowie der Grossratsbeschluss über die Kostenbeiträge im Zivilschutz
+
+## vom 26. Januar 1965 10 werden aufgehoben.
 
 ### § 30 Inkrafttreten <a id="art-30"></a>
 
@@ -249,7 +261,7 @@ source_format: "pdf"
 
 5 Departementsbezeichnung in den §§ 9 und 19 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-6 Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+6 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Militär und Zivilschutz» durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt.
 
 7 SRL Nr. 740
 

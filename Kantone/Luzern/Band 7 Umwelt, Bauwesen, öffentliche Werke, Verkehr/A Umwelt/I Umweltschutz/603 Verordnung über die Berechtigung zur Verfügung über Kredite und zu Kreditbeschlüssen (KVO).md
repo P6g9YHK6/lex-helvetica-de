@@ -4,7 +4,7 @@ nr: "603"
 title: "Verordnung über die Berechtigung zur Verfügung über Kredite und zu Kreditbeschlüssen"
 short: "KVO"
 link: "https://www.lexfind.ch/fe/de/tol/9815"
-version_date: "2004-11-30"
+version_date: "2007-07-01"
 type: "Verordnung"
 in_force_since: "2004-11-30"
 source_format: "pdf"
@@ -40,7 +40,7 @@ source_format: "pdf"
 
 ### 2 Sie gilt nicht für Anstalten mit eigener Rechtspersönlichkeit.
 
-§ 3 4            Begriffe
+§ 3 4                  Begriffe
 
 ## Im Sinn dieser Verordnung bedeutet
 
@@ -54,7 +54,7 @@ source_format: "pdf"
 
 ### 2 Das gilt auch dann, wenn die Verfügung zu Lasten von Sonderrechnungen, Rückstellungen, Spezialfinanzierungen oder Fonds geht.
 
-§ 5 6            Unterschriftsberechtigung
+§ 5 6                  Unterschriftsberechtigung
 
 ### 1 Die Unterschriftsberechtigung richtet sich nach den Bestimmungen der Organisationsverordnung 7 .
 
@@ -76,7 +76,7 @@ source_format: "pdf"
 
 ## b. die unteren Gerichte wie eine Dienststelle.
 
-§ 7 9         Besondere Zuständigkeiten
+§ 7 9             Besondere Zuständigkeiten
 
 ### 1 Über bewilligte Kredite für gebundene Ausgaben, die im Verfahren über die öffentlichen Beschaffungen zu tätigen sind, und über bewilligte Kredite für freibestimmbare Ausgaben verfügen die Departemente und Dienststellen im Rahmen der Zuständigkeitsordnung gemäss den §§ 8–13.
 
@@ -86,7 +86,7 @@ source_format: "pdf"
 
 ### 4 Vorbehalten bleiben besondere Anordnungen im Einzelfall.
 
-§ 8 10          Zusicherung von Staatsbeiträgen
+§ 8 10                Zusicherung von Staatsbeiträgen
 
 ## Einmalige oder wiederkehrende Staatsbeiträge werden im Einzelfall zugesichert
 
@@ -102,7 +102,7 @@ source_format: "pdf"
 
 ### 22 Gesetz über den Schutz der Kulturdenkmäler 14 ).
 
-§ 9 15       Vergabe von Lieferungen und Dienstleistungen
+§ 9 15           Vergabe von Lieferungen und Dienstleistungen
 
 ### 1 Zuständig für die Vergabe von Lieferungen sind im Einzelfall
 
@@ -116,29 +116,29 @@ source_format: "pdf"
 
 ## b. unter Fr. 250000.– die Departemente.
 
-§ 10 16     Vergabe von Bauarbeiten
+§ 10 16         Vergabe von Bauarbeiten
 
 ### 1 Zuständig für die Vergabe von Bauarbeiten des Baunebengewerbes sind im Einzelfall
 
-## a. unter Fr. 150000.– das Amt für Hochbauten und Immobilien und die Dienststelle Verkehr und Infrastruktur,
+## a. unter Fr. 150000.– die Dienststelle Immobilien 16a und die Dienststelle Verkehr und Infrastruktur,
 
 ## b. unter Fr. 250000.– das Bau-, Umwelt- und Wirtschaftsdepartement und das Finanzdepartement.
 
 ### 2 Zuständig für die Vergabe von Bauarbeiten des Bauhauptgewerbes sind im Einzelfall
 
-## a. unter Fr. 300000.– das Amt für Hochbauten und Immobilien und die Dienststelle Verkehr und Infrastruktur,
+## a. unter Fr. 300000.– die Dienststelle Immobilien 16a und die Dienststelle Verkehr und Infrastruktur,
 
 ## b. unter Fr. 500000.– das Bau-, Umwelt- und Wirtschaftsdepartement und das Finanzdepartement.
 
-§ 11 17     Landerwerb und -veräusserung
+§ 11 17         Landerwerb und -veräusserung
 
 ## Zuständig für den Erwerb und die Veräusserung von Land bis zum Preis von Fr. 100000.– im Einzelfall ist das Finanzdepartement.
 
-§ 11a 18   Informatikprojekte
+§ 11a 18       Informatikprojekte
 
 ## § 9 gilt auch für Informatikprojekte, die den Vorschriften über die öffentlichen Beschaffungen nicht oder nur teilweise unterstehen, insbesondere für die Beschaffung von Lizenzen. Der Wert solcher Beschaffungen ist mit dem Beschaffungswert gemäss § 9 zusammenzurechnen. <a id="art-9"></a>
 
-§ 12 19       Sonstige Verpflichtungen des Staates
+§ 12 19             Sonstige Verpflichtungen des Staates
 
 ## Zuständig für sonstige Verpflichtungen im Einzelfall sind
 
@@ -152,13 +152,13 @@ source_format: "pdf"
 
 ## e. bis zu Fr. 300 000.– das Gesundheits- und Sozialdepartement im Aufgabenbereich der kantonalen Spitäler 20 <sup>,</sup>22 .
 
-§ 13 23     Massgebende Höhe der Zahlungsverpflichtung
+§ 13 23         Massgebende Höhe der Zahlungsverpflichtung
 
 ### 1 Die für die Zuständigkeit massgebende Höhe der Zahlungsverpflichtung entspricht dem Gesamtbetrag. Zuzurechnen sind die Kosten, die in der Verwaltung selbst anfallen und intern verrechnet werden. Nicht zuzurechnen sind die sich aus einer Investition ergebenden Betriebskosten.
 
 ### 2 Die massgebende Höhe der Zahlungsverpflichtung bei öffentlichen Beschaffungen und Informatikprojekten entspricht dem Wert einer Beschaffung gemäss den Vorschriften über das öffentliche Beschaffungswesen. Bei gemischten öffentlichen Beschaffungen ist bezüglich der Zuständigkeit der tiefere Wert gemäss den §§ 9 und 10 massgebend.
 
-§ 13a 24    Kreditbeschlüsse der Departemente
+§ 13a 24          Kreditbeschlüsse der Departemente
 
 ### 1 Die Departemente sind befugt, im Rahmen des Gesamtbetrags nach § 13 Absatz 1c des Finanzhaushaltgesetzes 25 für freibestimmbaren, nicht voraussehbaren Aufwand und für freibestimmbare, nicht voraussehbare Ausgaben gesamthaft für einen Betrag bis je 0,2 Promille des Ertrags einer Einheit der Staatssteuer Kredite zu beschliessen.
 
@@ -260,6 +260,8 @@ source_format: "pdf"
 
 16 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
 
+16a  Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
+
 17 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
 
 18 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
@@ -272,11 +274,11 @@ source_format: "pdf"
 
 22 Gemäss Änderung vom 7. Januar 1997, in Kraft seit dem 1. Februar 1997 (G 1997 23), wurde Unterabsatz c eingefügt , die bisherigen Unterabsätze c und d wurden neu zu den Unterabsätzen d und e.
 
-23 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507).
+23 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 507). 24 Eingefügt durch Änderung vom 22. August 1995, in Kraft seit dem 1. Oktober 1995 (G 1995 349).
 
-24 Eingefügt durch Änderung vom 22. August 1995, in Kraft seit dem 1. Oktober 1995 (G 1995 349).
+25 SRL Nr. 600
 
-25 SRL Nr. 600 26 Der Titel «III. Verfahren bei der Vergebung von Arbeiten, Dienstleistungen und Lieferungen» wurde durch Änderung vom 7. Dezember 1998, in Kraft seit dem 1. Januar 1999 (G 1998 489), aufgehoben.
+26 Der Titel «III. Verfahren bei der Vergebung von Arbeiten, Dienstleistungen und Lieferungen» wurde durch Änderung vom 7. Dezember 1998, in Kraft seit dem 1. Januar 1999 (G 1998 489), aufgehoben.
 
 27 Aufgehoben durch Änderung vom 7. Dezember 1998, in Kraft seit dem 1. Januar 1999 (G 1998 489).
 

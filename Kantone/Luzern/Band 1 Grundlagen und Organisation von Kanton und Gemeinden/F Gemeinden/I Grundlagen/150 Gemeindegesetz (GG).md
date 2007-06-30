@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -957,9 +957,9 @@ Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgabe
 
 #### § 92 Gemeindefinanzstatistik <a id="art-92"></a>
 
-### 1 Das Amt für Statistik berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
+### 1 Die Dienststelle Statistik 10a berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
 
-### 2 Die Gemeinden sind verpflichtet, dem Amt für Statistik die dafür notwendigen Daten zu übermitteln.
+### 2 Die Gemeinden sind verpflichtet, der Dienststelle Statistik 10a die dafür notwendigen Daten zu übermitteln.
 
 ### 3. Verfahren
 
@@ -1221,6 +1221,8 @@ Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin
 
 10 SRL Nr. 29
 
+10a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+
 11 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 12 G 2003 265 (SRL Nr. 156)
@@ -1247,11 +1249,11 @@ Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin
 
 23 SRL Nr. 770
 
-24 SRL Nr. 775
+24 SRL Nr. 775 25 SRL Nr. 892
 
-25 SRL Nr. 892
+26 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202).
 
-26 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202). 27 Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).
+27 Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).
 
 ## Anhang 1
 

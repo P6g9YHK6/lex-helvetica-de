@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2003-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -43,7 +43,9 @@ source_format: "pdf"
 
 ### 4 Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen und die Fachpersonen der schulischen Dienste, sie gilt jedoch für die an den Zusatzangeboten der Volksschulen tätigen Angestellten. Die §§ 65, 68, 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden.
 
-### 5 Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss anzuwenden.
+### 5 Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses
+
+## Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss anzuwenden.
 
 ### 6 Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Gesundheitsgesetzes 2 und des Bildungsrechts, bleiben vorbehalten.
 
@@ -153,11 +155,9 @@ source_format: "pdf"
 
 ### 3 Während der ersten drei Monate der Probezeit beträgt die Beendigungsfrist beiderseits sieben Tage.
 
-### 4 Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig
+### 4 Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht verlängert sich die Probezeit entsprechend.
 
-## übernommenen gesetzlichen Pflicht verlängert sich die Probezeit entsprechend.
-
-### § 11 Wahl auf Amtsdauer <a id="art-11"></a>
+#### § 11 Wahl auf Amtsdauer <a id="art-11"></a>
 
 ## Die von gesetzgebenden Organen gewählten Angestellten werden für eine Amtsdauer von vier Jahren gewählt.
 
@@ -453,9 +453,7 @@ Auflösung oder Umgestaltung des Arbeitsverhältnisses infolge dauernder Arbeits
 
 ### 1 Die Angestellten erhalten nach 10 und 15 Dienstjahren 5 Arbeitstage, nach 20, 25 und 35 Dienstjahren 10 Arbeitstage sowie nach 30 und 40 Dienstjahren 20 Arbeitstage besoldeten Urlaub. In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen in Form von Geld ausgerichtet werden.
 
-### 2 Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das Arbeitsverhältnis
-
-## unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
+### 2 Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
 
 ### 3 Bei Teilzeitbeschäftigung, Beendigung oder Nichterneuerung des Arbeitsverhältnisses wegen Arbeitsunfähigkeit und beim Altersrücktritt besteht ein anteilsmässiger Anspruch auf das Dienstaltersgeschenk.
 
@@ -493,9 +491,7 @@ Ferien, Urlaub, Mutterschaft, öffentliche Dienstleistungen, Krankheit und Unfal
 
 ## c. den Anspruch der Mitarbeiterinnen auf besoldeten Urlaub vor und nach der Geburt eines Kindes,
 
-## d. die Rechte und Pflichten sowie den Anspruch auf Lohnzahlung bei Krankheit und Unfall, bei
-
-## öffentlichen Dienstleistungen und bei humanitären Einsätzen.
+## d. die Rechte und Pflichten sowie den Anspruch auf Lohnzahlung bei Krankheit und Unfall, bei öffentlichen Dienstleistungen und bei humanitären Einsätzen.
 
 ### § 48 Wohnsitz <a id="art-48"></a>
 
@@ -575,17 +571,17 @@ Ferien, Urlaub, Mutterschaft, öffentliche Dienstleistungen, Krankheit und Unfal
 
 ## Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwicklung und die Weiterbildung der Angestellten.
 
-### 2. Personalamt
+### 2. Dienststelle Personal 3a
 
 #### § 59 Aufgaben <a id="art-59"></a>
 
-### 1 Das Personalamt betreut als Stabsstelle das Personalwesen des Kantons.
+### 1 Die Dienststelle Personal 3a betreut als Stabsstelle das Personalwesen des Kantons.
 
-### 2 Es wirkt im Rahmen seiner Befugnisse auf die rechtsgleiche Anwendung des Personalrechts hin.
+### 2 Sie wirkt im Rahmen ihrer Befugnisse auf die rechtsgleiche Anwendung des Personalrechts hin.
 
-### 3 Es verkehrt direkt mit allen Verwaltungs- und Gerichtsbehörden.
+### 3 Sie verkehrt direkt mit allen Verwaltungs- und Gerichtsbehörden.
 
-### 4 Es unterstützt die Dienststellen durch Beratung und weitere Dienstleistungen.
+### 4 Sie unterstützt die Dienststellen durch Beratung und weitere Dienstleistungen.
 
 ### 5 Der Regierungsrat regelt das Nähere.
 
@@ -695,7 +691,9 @@ Ferien, Urlaub, Mutterschaft, öffentliche Dienstleistungen, Krankheit und Unfal
 
 #### § 69 Schlichtungsstelle <a id="art-69"></a>
 
-### 1 Die Schlichtungsstelle behandelt auf Gesuch der oder des Angestellten oder der zuständigen Behörde sämtliche Streitigkeiten aus einem Arbeitsverhältnis.
+### 1 Die Schlichtungsstelle behandelt auf Gesuch der oder des Angestellten oder der zuständigen Behörde
+
+## sämtliche Streitigkeiten aus einem Arbeitsverhältnis.
 
 ### 2 Sie versucht, zwischen den am Verfahren Beteiligten eine Einigung zu erzielen. Gelingt dies nicht, stellt sie dies schriftlich fest und kann Empfehlungen abgeben.
 
@@ -739,9 +737,7 @@ Gerichtliche Entscheide über Beschwerden gegen die Umgestaltung oder die Beendi
 
 #### § 75 Klage <a id="art-75"></a>
 
-## Im Klageverfahren beurteilt das Verwaltungsgericht Vermögensansprüche aus öffentlich-rechtlichen Arbeitsverhältnissen sowie Streitsachen aus öffentlichen Arbeitsverhältnissen, die mit öffentlich-rechtlichem
-
-## Vertrag begründet worden sind.
+## Im Klageverfahren beurteilt das Verwaltungsgericht Vermögensansprüche aus öffentlich-rechtlichen Arbeitsverhältnissen sowie Streitsachen aus öffentlichen Arbeitsverhältnissen, die mit öffentlich-rechtlichem Vertrag begründet worden sind.
 
 ## X. Übergangs- und Schlussbestimmungen
 
@@ -837,6 +833,8 @@ Gerichtliche Entscheide über Beschwerden gegen die Umgestaltung oder die Beendi
 
 3 SRL Nr. 885
 
+3a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
+
 4 SR 831.40
 
 5 SR 832.20
@@ -877,11 +875,11 @@ Gerichtliche Entscheide über Beschwerden gegen die Umgestaltung oder die Beendi
 
 23 SRL Nr. 400
 
-24 SRL Nr. 740
+24 SRL Nr. 740 25 SRL Nr. 880
 
-25 SRL Nr. 880
+26 SRL Nr. 882
 
-26 SRL Nr. 882 27 SRL Nr. 892
+27 SRL Nr. 892
 
 28 Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das Staatspersonal (inkl. Lehrpersonen der Schulen im Gesundheitswesen und im landwirtschaftlichen Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2003 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2003 (K 2002 2587).
 

@@ -1,9 +1,9 @@
 ---
 canton: "LU"
 nr: "372"
-title: "Verordnung über zivile Schutzmassnahmen"
+title: "Verordnung über zivile Schutzmassnahmen --> 372a"
 link: "https://www.lexfind.ch/fe/de/tol/32905"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -29,17 +29,17 @@ source_format: "pdf"
 
 ## Das Justiz- und Sicherheitsdepartement 2 ist zuständig für alle Entscheide und Massnahmen, die nicht einer andern Instanz zugewiesen sind.
 
-### § 2 Amt für Militär und Zivilschutz 3 <a id="art-2"></a>
+### § 2 Dienststelle Militär, Zivilschutz und Justizvollzug 3 <a id="art-2"></a>
 
-### 1 Das Amt für Militär und Zivilschutz 3 ist Leitungs- und Vollzugsorgan. Es kontrolliert die Massnahmen der Gemeinden, Betriebe und Privaten.
+### 1 Die Dienststelle Militär, Zivilschutz und Justizvollzug 3 ist Leitungs- und Vollzugsorgan. Sie kontrolliert die Massnahmen der Gemeinden, Betriebe und Privaten.
 
-### 2 Es ist die fachlich vorgesetzte Dienststelle für die Ortschefs, Zivilschutzstellenleiter und die regionalen Ausbildungschefs.
+### 2 Sie ist die fachlich vorgesetzte Dienststelle für die Ortschefs, Zivilschutzstellenleiter und die regionalen Ausbildungschefs.
 
-### 3 Es vollzieht die eidgenössische Zivilschutzverordnung (ZSV) 4 und die eidgenössische Schutzbautenverordnung (BMV) 5 , soweit der Vollzug nicht Sache des Bundes oder der Gemeinden ist.
+### 3 Sie vollzieht die eidgenössische Zivilschutzverordnung (ZSV) 4 und die eidgenössische Schutzbautenverordnung (BMV) 5 , soweit der Vollzug nicht Sache des Bundes oder der Gemeinden ist.
 
-### 4 Es kann Weisungen administrativer, organisatorischer und technischer Art erlassen.
+### 4 Sie kann Weisungen administrativer, organisatorischer und technischer Art erlassen.
 
-### 5 In die Zuständigkeit des Amtes fallen die folgenden Entscheide:
+### 5 In die Zuständigkeit der Dienststelle fallen die folgenden Entscheide:
 
 ## a. Bezeichnung grösserer Gemeinden als Leitgemeinden mit Dienstleistungsfunktionen gegenüber kleineren Anschlussgemeinden ohne die erforderliche Infrastruktur gemäss Artikel 17 Bundesgesetz über den Zivilschutz (ZSG) 6 ,
 
@@ -71,9 +71,9 @@ source_format: "pdf"
 
 #### § 3 Ausbildungskonzept <a id="art-3"></a>
 
-### 1 Das Amt für Militär und Zivilschutz stellt ein langfristiges Ausbildungskonzept auf, das die Ausbildungsziele sowie den Umfang und die Durchführung der Ausbildung im kantonalen, regionalen und kommunalen Bereich festhält.
+### 1 Die Dienststelle Militär, Zivilschutz und Justizvollzug stellt ein langfristiges Ausbildungskonzept auf, das die Ausbildungsziele sowie den Umfang und die Durchführung der Ausbildung im kantonalen, regionalen und kommunalen Bereich festhält.
 
-### 2 Die Gemeinden und Regionen legen ihre Ausbildungsprogramme im Rahmen des kantonalen Ausbildungskonzeptes fest. Diese sind über den regionalen Ausbildungschef dem Amt für Militär und Zivilschutz zur Genehmigung vorzulegen. Vom Konzept darf nur mit Zustimmung des Amtes für Militär und Zivilschutz abgewichen werden.
+### 2 Die Gemeinden und Regionen legen ihre Ausbildungsprogramme im Rahmen des kantonalen Ausbildungskonzeptes fest. Diese sind über den regionalen Ausbildungschef der Dienststelle Militär, Zivilschutz und Justizvollzug zur Genehmigung vorzulegen. Vom Konzept darf nur mit Zustimmung der Dienststelle Militär, Zivilschutz und Justizvollzug abgewichen werden.
 
 #### § 4 Zuständigkeit für die Ausbildung <a id="art-4"></a>
 
@@ -81,13 +81,13 @@ source_format: "pdf"
 
 ### 2 Die Gemeinden bilden die übrigen Angehörigen der Zivilschutzorganisation aus und führen insbesondere die Einführungskurse für neu eingeteilte Zivilschutzpflichtige gemäss Artikel 53 Absatz 1 ZSG und die Übungen und Rapporte gemäss Artikel 54 ZSG durch.
 
-### 3 Die Betriebe bilden die übrigen Angehörigen der Betriebsschutzorganisationen aus. Die Gemeinden können diese Ausbildung im Einvernehmen mit dem Amt für Militär und Zivilschutz selbst durchführen. Die Kosten können den Betrieben belastet werden.
+### 3 Die Betriebe bilden die übrigen Angehörigen der Betriebsschutzorganisationen aus. Die Gemeinden können diese Ausbildung im Einvernehmen mit der Dienststelle Militär, Zivilschutz und Justizvollzug selbst durchführen. Die Kosten können den Betrieben belastet werden.
 
 #### § 5 Ausbildung durch den Kanton <a id="art-5"></a>
 
-### 1 Das Amt für Militär und Zivilschutz führt die Ausbildung, für die der Kanton zuständig ist, durch.
+### 1 Die Dienststelle Militär, Zivilschutz und Justizvollzug führt die Ausbildung, für die der Kanton zuständig ist, durch.
 
-### 2 Es ermittelt bei den Gemeinden die jährlichen Ausbildungsbedürfnisse und legt die Instruktionsdienste fest.
+### 2 Sie ermittelt bei den Gemeinden die jährlichen Ausbildungsbedürfnisse und legt die Instruktionsdienste fest.
 
 ### 3 Die Ausbildung findet in der Regel im kantonalen Ausbildungszentrum statt. Im Einvernehmen mit den Gemeinden und auf Kosten des Kantons können sie auch auf regionalen Ausbildungszentren durchgeführt werden.
 
@@ -97,9 +97,9 @@ source_format: "pdf"
 
 ### 2 Vorbereitung, Durchführung und Auswertung von Übungen und Rapporten erfolgen in der Regel in der Gemeinde.
 
-### 3 Zusätzliche, über das Ausbildungskonzept hinausgehende Dienstanlässe bedürfen der Bewilligung durch das Amt für Militär und Zivilschutz. Die Bewilligung kann verweigert werden, wenn die Notwendigkeit nicht ausgewiesen ist.
+### 3 Zusätzliche, über das Ausbildungskonzept hinausgehende Dienstanlässe bedürfen der Bewilligung durch die Dienststelle Militär, Zivilschutz und Justizvollzug. Die Bewilligung kann verweigert werden, wenn die Notwendigkeit nicht ausgewiesen ist.
 
-### 4 Das Amt für Militär und Zivilschutz ist befugt, im Einvernehmen mit dem Justiz- und Sicherheitsdepartement örtliche und überörtliche Übungen, allenfalls unter Mitwirkung von Luftschutztruppen, anzuordnen.
+### 4 Die Dienststelle Militär, Zivilschutz und Justizvollzug ist befugt, im Einvernehmen mit dem Justiz- und Sicherheitsdepartement örtliche und überörtliche Übungen, allenfalls unter Mitwirkung von Luftschutztruppen, anzuordnen.
 
 #### § 7 Ausbildung durch die Betriebe <a id="art-7"></a>
 
@@ -113,7 +113,9 @@ source_format: "pdf"
 
 ### 2 Die Ausbildungsregion See umfasst die Trägergemeinde Luzern mit den Anschlussgemeinden Greppen, Horw, Kriens, Littau, Malters, Meggen, Schwarzenberg, Vitznau und Weggis.
 
-### 3 Die Ausbildungsregion Süd umfasst die Trägergemeinde Schüpfheim mit den Anschlussgemeinden Doppleschwand, Entlebuch, Escholzmatt, Flühli, Hasle, Marbach, Romoos, Werthenstein und Wolhusen.
+### 3 Die Ausbildungsregion Süd umfasst die Trägergemeinde Schüpfheim mit den Anschlussgemeinden
+
+## Doppleschwand, Entlebuch, Escholzmatt, Flühli, Hasle, Marbach, Romoos, Werthenstein und Wolhusen.
 
 ### 4 Die Ausbildungsregion West umfasst die Trägergemeinde Schötz mit den Anschlussgemeinden Alberswil, Altbüron, Altishofen, Büron, Buttisholz, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Fischbach, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hergiswil, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Reiden, Roggliswil, Ruswil, Schenkon, Schlierbach, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Wikon, Willisau, Winikon und Zell. 8 
 
@@ -127,7 +129,7 @@ source_format: "pdf"
 
 ### § 10 Leitung und Ausbildung <a id="art-10"></a>
 
-### 1 Die Leitung des regionalen Ausbildungszentrums obliegt einem von den Gemeinden ernannten regionalen Ausbildungschef. Fachtechnisch untersteht der regionale Ausbildungschef dem kantonalen Amt für Militär und Zivilschutz.
+### 1 Die Leitung des regionalen Ausbildungszentrums obliegt einem von den Gemeinden ernannten regionalen Ausbildungschef. Fachtechnisch untersteht der regionale Ausbildungschef der kantonalen Dienststelle Militär, Zivilschutz und Justizvollzug.
 
 ### 2 In den regionalen Ausbildungszentren bilden haupt- oder nebenamtliche Instruktoren die Zivilschutzpflichtigen aus.
 
@@ -173,9 +175,7 @@ source_format: "pdf"
 
 ### 2 Die Personalzuteilungen der Gemeinden richten sich soweit möglich nach der einer Anlage zugewiesenen Anzahl Einwohner.
 
-### 3 Das kantonale Amt für Militär und Zivilschutz überwacht die Zuteilung des Personals und trifft nach
-
-## Rücksprache mit den Ortschefs die notwendigen Anordnungen.
+### 3 Die kantonale Dienststelle Militär, Zivilschutz und Justizvollzug überwacht die Zuteilung des Personals und trifft nach Rücksprache mit den Ortschefs die notwendigen Anordnungen.
 
 ### 5. Verschiedene Bestimmungen
 
@@ -185,15 +185,15 @@ source_format: "pdf"
 
 ### § 18 Erstellung gemeinsamer Schutzräume <a id="art-18"></a>
 
-### 1 Der Gemeinderat kann anordnen, dass gemeinsame Schutzräume (Sammelschutzräume) erstellt werden (Artikel 2 Absatz 4 BMG). Anstelle des Gemeinderates kann das Amt für Militär und Zivilschutz diese Anordnung treffen.
+### 1 Der Gemeinderat kann anordnen, dass gemeinsame Schutzräume (Sammelschutzräume) erstellt werden (Artikel 2 Absatz 4 BMG). Anstelle des Gemeinderates kann die Dienststelle Militär, Zivilschutz und Justizvollzug diese Anordnung treffen.
 
 ### 2 Der Gemeinderat hat in den Baubewilligungen entsprechende Verfügungen zu erlassen und, soweit notwendig, das Verhältnis unter den beteiligten Hauseigentümern, insbesondere die Kostenaufteilung für Bau und Ausrüstung, zu regeln.
 
 ### 3 Der Gemeinderat hat die Rechte und Pflichten über den Sammelschutzraum auf Kosten der Beteiligten im Grundbuch anmerken zu lassen.
 
-§ 18a 10      Daten-Abrufverfahren
+§ 18a 10       Daten-Abrufverfahren
 
-### 1 Die Gemeinden können dem Amt für Militär und Zivilschutz mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für die Erfüllung seiner Aufgaben erforderlichen Daten bei den Einwohnerkontrollen elektronisch abzurufen. 
+### 1 Die Gemeinden können der Dienststelle Militär, Zivilschutz und Justizvollzug mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für die Erfüllung ihrer Aufgaben erforderlichen Daten bei den Einwohnerkontrollen elektronisch abzurufen. 
 
 ### 2 Der Zugriff kann auf folgende Daten eingeräumt werden:
 
@@ -227,17 +227,15 @@ source_format: "pdf"
 
 #### § 19 Befreiung, Dispensation und Beurlaubung <a id="art-19"></a>
 
-### 1 Für die Befreiung von der Schutzdienstleistung für öffentliche Aufgaben gemäss Artikel 44 ZSV und für die Dispensation von der Schutzdienstleistung im aktiven Dienst gemäss Artikel 46 ZSV ist das Amt für Militär und Zivilschutz zuständig.
+### 1 Für die Befreiung von der Schutzdienstleistung für öffentliche Aufgaben gemäss Artikel 44 ZSV und für die Dispensation von der Schutzdienstleistung im aktiven Dienst gemäss Artikel 46 ZSV ist die Dienststelle Militär, Zivilschutz und Justizvollzug zuständig.
 
-### 2 Das Amt für Militär und Zivilschutz erlässt Richtlinien an die Gemeinden über befristete Beurlaubungen im aktiven Dienst.
+### 2 Die Dienststelle Militär, Zivilschutz und Justizvollzug erlässt Richtlinien an die Gemeinden über befristete Beurlaubungen im aktiven Dienst.
 
 #### § 20 Strafbestimmung <a id="art-20"></a>
 
-### 1 Der Gemeinderat oder das Amt für Militär und Zivilschutz verwarnen im Sinne von Artikel 84 Absatz 1 und
+### 1 Der Gemeinderat oder die Dienststelle Militär, Zivilschutz und Justizvollzug verwarnen im Sinne von Artikel 84 Absatz 1 und 85 Absatz 2 ZSG bzw. Artikel 16 BMG.
 
-### 85 Absatz 2 ZSG bzw. Artikel 16 BMG.
-
-### 2 Widerhandlungen gegen das Zivilschutzrecht und Verwarnungen sind vom Gemeinderat dem Amt für Militär und Zivilschutz mitzuteilen. Das Amt kann über die Verwarnung hinaus Strafanzeige stellen.
+### 2 Widerhandlungen gegen das Zivilschutzrecht und Verwarnungen sind vom Gemeinderat der Dienststelle Militär, Zivilschutz und Justizvollzug mitzuteilen. Die Dienststelle kann über die Verwarnung hinaus Strafanzeige stellen.
 
 ## II. Kulturgüterschutz
 
@@ -251,7 +249,7 @@ source_format: "pdf"
 
 #### § 22 Fachstelle <a id="art-22"></a>
 
-### 1 Das kantonale Amt für Militär und Zivilschutz ist die Fachstelle für Kulturgüterschutz. Es vollzieht die Kulturgüterschutzverordnung 12 , soweit der Vollzug nicht Sache des Bundes oder der Gemeinden ist.
+### 1 Die kantonale Dienststelle Militär, Zivilschutz und Justizvollzug ist die Fachstelle für Kulturgüterschutz. Sie vollzieht die Kulturgüterschutzverordnung 12 , soweit der Vollzug nicht Sache des Bundes oder der Gemeinden ist.
 
 ### 2 Das Bundesgesetz über die baulichen Massnahmen ist anwendbar.
 
@@ -261,15 +259,15 @@ source_format: "pdf"
 
 ### § 24 Gliederung und Sollbestand <a id="art-24"></a>
 
-## Das Amt für Militär und Zivilschutz legt die Gliederung und den Sollbestand der Kulturgüterschutzformationen fest und kann deren Ergänzung mit anderen Schutzdienstpflichtigen anordnen.
+## Die Dienststelle Militär, Zivilschutz und Justizvollzug legt die Gliederung und den Sollbestand der Kulturgüterschutzformationen fest und kann deren Ergänzung mit anderen Schutzdienstpflichtigen anordnen.
 
 ### § 25 Aufklärung <a id="art-25"></a>
 
-## Das Amt für Militär und Zivilschutz sorgt in Zusammenarbeit mit der Kulturgüterkommission, der Denkmalpflege und den Gemeinden für die Aufklärung der Bevölkerung über Sinn und Zweck des Kulturgüterschutzes.
+## Die Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in Zusammenarbeit mit der Kulturgüterkommission, der Denkmalpflege und den Gemeinden für die Aufklärung der Bevölkerung über Sinn und Zweck des Kulturgüterschutzes.
 
 ### § 26 Beitragsgesuche <a id="art-26"></a>
 
-## Beitragsgesuche für Kantons- oder Bundesbeiträge sind an das Amt für Militär und Zivilschutz zu richten.
+## Beitragsgesuche für Kantons- oder Bundesbeiträge sind an die Dienststelle Militär, Zivilschutz und Justizvollzug zu richten.
 
 ## III. Schlussbestimmungen
 
@@ -281,11 +279,11 @@ source_format: "pdf"
 
 ## b. die Verordnung über die Ausbildungsregionen des Zivilschutzes im Kanton Luzern vom 12. Januar 1970
 
-14 ,
+14  ,
 
 ## c. die Verordnung über die Unterstellung der Gemeinden unter die Zivilschutzpflicht vom 12. Januar 1970
 
-15 ,
+15  ,
 
 ## d. die Verordnung über die Hauswehren vom 8. Oktober 1951 16 .
 
@@ -307,7 +305,7 @@ source_format: "pdf"
 
 2 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 1, 6, 8, 11 und 12 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 
-3 Gemäss Änderung vom 11. Juni 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 2–6, 10, 16, 18–20, 22 und 24–26 die Bezeichnung «Amt für Zivilschutz» durch «Amt für Militär und Zivilschutz» ersetzt.
+3 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 2–6, 10, 16, 18–20, 22 und 24–26 die Bezeichnung «Amt für Militär und Zivilschutz» durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt.
 
 4 SR 520.11. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 

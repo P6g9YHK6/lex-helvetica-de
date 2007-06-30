@@ -4,7 +4,7 @@ nr: "756"
 title: "Strassenverordnung"
 short: "StrV"
 link: "https://srl.lu.ch/app/de/texts_of_law/756"
-version_date: "2004-04-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "1996-01-19"
 in_force_since: "2004-04-01"
@@ -73,7 +73,7 @@ source_format: "pdf"
 
 ## II. Strassenklassen 9
 
-§ 1a 10     Gemeindestrassen
+§ 1a 10         Gemeindestrassen
 
 ### 1 Die Gemeinden können die Gemeindestrassen in einem Reglement in höchstens drei Klassen einteilen.
 
@@ -165,13 +165,13 @@ source_format: "pdf"
 
 ### 3 Ein Staatsbeitrag wird nur ausgerichtet, wenn die Baukosten mindestens 20000 Franken betragen.
 
-§ 8a 13     Anteil der Gemeinden aus der leistungsabhängigen Schwerverkehrsabgabe
+§ 8a 13         Anteil der Gemeinden aus der leistungsabhängigen Schwerverkehrsabgabe
 
 ### 1 Der Anteil der Gemeinden aus der leistungsabhängigen Schwerverkehrsabgabe nach § 83b Absatz 4 des Strassengesetzes wird zu drei Vierteln nach deren Einwohnerzahl und zu einem Viertel nach deren Fläche auf die Einwohnergemeinden aufgeteilt.
 
-### 2 Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss den letzten Erhebungen des Amtes für Statistik des Kantons Luzern. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher Vermessung. 14 
+### 2 Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss den letzten Erhebungen der Dienststelle Statistik 13a des Kantons Luzern. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher Vermessung. 14 
 
-### 3 Das Amt für Statistik des Kantons Luzern berechnet die Aufteilung des Gemeindeanteils auf die Gemeinden.
+### 3 Die Dienststelle Statistik 13a des Kantons Luzern berechnet die Aufteilung des Gemeindeanteils auf die Gemeinden.
 
 ### 4 Die Dienststelle Verkehr und Infrastruktur zahlt den Einwohnergemeinden ihre Anteile bis Ende März jenes
 
@@ -225,9 +225,9 @@ source_format: "pdf"
 
 ## i. Plan über die Kunstbauten.
 
-### 3 Bei Kantonsstrassen holt die Dienststelle Verkehr und Infrastruktur vor der öffentlichen Auflage des Strassenprojektes oder vor der Einleitung des vereinfachten Projektbewilligungsverfahrens gemäss § 72 des Strassengesetzes die Stellungnahmen der betroffenen Gemeinden und der interessierten kantonalen Dienststellen ein. 19
+### 3 Bei Kantonsstrassen holt die Dienststelle Verkehr und Infrastruktur vor der öffentlichen Auflage des Strassenprojektes oder vor der Einleitung des vereinfachten Projektbewilligungsverfahrens gemäss § 72 des Strassengesetzes die Stellungnahmen der betroffenen Gemeinden und der interessierten kantonalen Dienststellen ein. 19 
 
-§ 10a 20                 Kantonale Leit- oder Entscheidsbehörde
+§ 10a 20       Kantonale Leit- oder Entscheidsbehörde
 
 ## Kantonale Behörde im Sinn der §§ 66a Absatz 2b und 71b Absatz 2b des Strassengesetzes ist
 
@@ -235,15 +235,15 @@ source_format: "pdf"
 
 ## b. die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in den übrigen Fällen.
 
-§ 10b 21  Koordination
+§ 10b 21       Koordination
 
 ## Ist der Entscheid des Gemeinderates nach § 66 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1 des Strassengesetzes mit weiteren Bewilligungen oder Verfügungen in der gleichen Sache zu koordinieren, finden die Vorschriften in § 65 der Planungs- und Bauverordnung vom 27. November 2001 22 sinngemäss Anwendung.
 
-§ 10c 23  Einsprachen
+§ 10c 23       Einsprachen
 
 ## Die Bewilligungsbehörde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.
 
-§ 10d 24  Vereinfachtes Projektbewilligungsverfahren
+§ 10d 24       Vereinfachtes Projektbewilligungsverfahren
 
 ### 1 Wenn keine wesentlichen öffentlichen oder privaten Interessen dagegen sprechen, kann im vereinfachten Projektbewilligungsverfahren nach § 72 des Strassengesetzes entschieden werden über
 
@@ -289,17 +289,17 @@ source_format: "pdf"
 
 ## X. Nationalstrassen 26
 
-§ 13a 27  Eigentum
+§ 13a 27       Eigentum
 
 ## Die Nationalstrassen stehen im Eigentum des Kantons.
 
-§ 13b 28  Bauliche Massnahmen innerhalb von Projektierungszonen
+§ 13b 28       Bauliche Massnahmen innerhalb von Projektierungszonen
 
 ### 1 Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 1989 29 , im Strassengesetz, im Weggesetz vom 23. Oktober 1990 30 oder im Wasserbaugesetz vom 30. Januar 1979 31 sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht unterstellten Verfügungen über das Grundeigentum.
 
 ### 2 Bei widerrechtlichen baulichen Massnahmen innerhalb der Projektierungszonen sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 32 für die Wiederherstellung des rechtmässigen Zustandes.
 
-§ 13c 33  Generelle Projekte
+§ 13c 33       Generelle Projekte
 
 ### 1 Die Gemeinden haben das generelle Projekt während 30 Tagen öffentlich aufzulegen. Die Auflage ist öffentlich bekannt zu machen. Den betroffenen Grundeigentümerinnen und -eigentümern ist Gelegenheit zu geben, sich während der Auflagefrist vernehmen zu lassen.
 
@@ -307,15 +307,15 @@ source_format: "pdf"
 
 ### 3 Der Regierungsrat unterbreitet seine Vorschläge unter Beilage der Stellungnahmen der Gemeinden dem zuständigen Bundesamt.
 
-§ 13d 34  Bauliche Massnahmen innerhalb von Nationalstrassenbaulinien
+§ 13d 34       Bauliche Massnahmen innerhalb von Nationalstrassenbaulinien
 
 ### 1 Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Nationalstrassenbaulinien finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz, im Strassengesetz, im Weggesetz oder im Wasserbaugesetz sinngemäss Anwendung.
 
 ### 2 Bei widerrechtlichen baulichen Massnahmen innerhalb der Nationalstrassenbaulinien sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustandes.
 
-§ 13e 35  Landerwerb
+§ 13e 35       Landerwerb
 
-### 1 Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben, soweit eine Einigung über angemessene Erwerbsbedingungen erzielt werden kann. Das Amt für Hochbauten und Immobilien arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
+### 1 Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben, soweit eine Einigung über angemessene Erwerbsbedingungen erzielt werden kann. Die Dienststelle Immobilien 35a arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
 
 ### 2 Verfügt der Regierungsrat die Durchführung eines Landumlegungsverfahrens (Art. 36 des Bundesgesetzes über die Nationalstrassen), finden in Ergänzung zu den bundesrechtlichen Vorschriften die §§ 86 ff. des
 
@@ -323,7 +323,7 @@ source_format: "pdf"
 
 ### 3 Sofern das für den Bau der Nationalstrassen erforderliche Land weder freihändig noch im Landumlegungsverfahren erworben werden kann, ist es zu enteignen.
 
-§ 13f 36    Unterhalt, Betrieb
+§ 13f 36        Unterhalt, Betrieb
 
 ### 1 Der Regierungsrat kann zur Gewährleistung eines raschen und wirtschaftlichen Einsatzes der vorhandenen Unterhalts- und Betriebsmittel mit andern Kantonen Vereinbarungen treffen.
 
@@ -331,13 +331,13 @@ source_format: "pdf"
 
 ### 3 Bei widerrechtlichen baulichen Umgestaltungen im Bereich der Nationalstrassen sorgt die Behörde, die dafür nach den in Absatz 2 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustandes.
 
-§ 13g 37  Nebenanlagen
+§ 13g 37       Nebenanlagen
 
 ### 1 Für den Bau, die Erweiterung und den Betrieb von Nebenanlagen auf Strassengebiet (Tankstellen, Versorgungs-, Verpflegungs- und Beherbergungsbetriebe sowie die dazugehörigen Parkplätze) bedarf es einer Konzession des Regierungsrates.
 
 ### 2 In der Konzessionsurkunde sind die erforderlichen Bedingungen und Auflagen sowie die Konzessionsgebühren festzulegen.
 
-§ 13h 38  Ergänzendes Recht
+§ 13h 38       Ergänzendes Recht
 
 ## Soweit dem Bundesgesetz über die Nationalstrassen, den Ausführungsvorschriften des Bundes und dieser Verordnung keine Bestimmung entnommen werden kann, findet das Strassengesetz sinngemäss Anwendung.
 
@@ -413,6 +413,8 @@ source_format: "pdf"
 
 13 Eingefügt durch Änderung vom 16. April 2002, in Kraft seit dem 1. Januar 2002 (G 2002 104).
 
+13a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+
 14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
 15 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219), wurde die Sachüberschrift aufgehoben.
@@ -447,13 +449,15 @@ source_format: "pdf"
 
 30 SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-31 SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-32 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+31 SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 32 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 33 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
-34 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219). 35 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+34 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+
+35 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+
+35a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 
 36 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 

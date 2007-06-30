@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -89,7 +89,7 @@ source_format: "pdf"
 
 ### 5 Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren berufliche Tätigkeit gemäss § 3 der Besoldungsordnung nicht einer Lohnklasse zugeordnet ist.
 
-### 6 Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Das Personalamt erlässt Weisungen dazu.
+### 6 Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal 3a erlässt Weisungen dazu.
 
 #### § 7 Lohnband <a id="art-7"></a>
 
@@ -109,7 +109,7 @@ source_format: "pdf"
 
 ## c. ausserberufliche Erfahrung wie namentlich aus Familienarbeit oder Freiwilligenarbeit.
 
-### 3 Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre in Lohnklassen unterhalb der für die Funktion vorgesehenen Lohnklasse eingereiht werden. 3a 
+### 3 Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre in Lohnklassen unterhalb der für die Funktion vorgesehenen Lohnklasse eingereiht werden. 3b 
 
 #### § 9 Überprüfung der Lohnfestlegung <a id="art-9"></a>
 
@@ -167,7 +167,7 @@ source_format: "pdf"
 
 ### 2 Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen zusprechen.
 
-### 3 Die Departemente, die Staatskanzlei und die Gerichte können Vergütungen für gleichartige Tätigkeiten von Gruppen von Angestellten durch Weisung festlegen. Zuvor ist die Stellungnahme des Personalamtes einzuholen.
+### 3 Die Departemente, die Staatskanzlei und die Gerichte können Vergütungen für gleichartige Tätigkeiten von Gruppen von Angestellten durch Weisung festlegen. Zuvor ist die Stellungnahme der Dienststelle Personal einzuholen.
 
 #### § 17 Vergütung für Überstunden <a id="art-17"></a>
 
@@ -217,11 +217,11 @@ source_format: "pdf"
 
 ### 1 Die Angestellten haben nach Massgabe der nachfolgenden Bestimmungen Anspruch auf Ersatz der Spesen, die sie zur Erfüllung ihrer Dienstpflicht notwendigerweise tätigen müssen. Die Spesen werden grundsätzlich aufgrund der tatsächlichen, abgerechneten Auslagen vergütet.
 
-### 2 Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch Weisung einen pauschalen Spesenersatz festlegen. Zuvor ist die Stellungnahme des Personalamtes einzuholen.
+### 2 Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch Weisung einen pauschalen Spesenersatz festlegen. Zuvor ist die Stellungnahme der Dienststelle Personal einzuholen.
 
 ### 3 Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spesenersatz zusprechen.
 
-### 4 Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Das Personalamt erlässt dazu eine Wegleitung.
+### 4 Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die Dienststelle Personal erlässt dazu eine Wegleitung.
 
 #### § 23 Ersatz der Kosten für die öffentlichen Verkehrsmittel <a id="art-23"></a>
 
@@ -305,7 +305,7 @@ source_format: "pdf"
 
 ### § 31 Mietwert der Dienstwohnung <a id="art-31"></a>
 
-## Das Personalamt legt nach Rücksprache mit dem kantonalen Amt für Hochbauten und Immobilien 4a den Mietwert der Dienstwohnungen periodisch fest. Es berücksichtigt den Marktwert und allfällige Nachteile, die mit der Benützung der Dienstwohnung verbunden sind.
+## Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien 4a den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den Marktwert und allfällige Nachteile, die mit der Benützung der Dienstwohnung verbunden sind.
 
 ## VII. Verschiedenes
 
@@ -333,7 +333,7 @@ source_format: "pdf"
 
 ### 1 Stirbt eine Angestellte oder ein Angestellter, wird die Besoldung mit den Sozialzulagen für den Sterbemonat, mindestens aber 5000 Franken ausgerichtet. Bei Angestellten im Teilpensum bemisst sich diese Leistung nach dem Beschäftigungsgrad.
 
-### 2 Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten. 4b 
+### 2 Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten.4b 
 
 #### § 36 Bezug der Sozialversicherungsprämien <a id="art-36"></a>
 
@@ -391,13 +391,15 @@ source_format: "pdf"
 
 3 G 2002 342 (SRL Nr. 52). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-3a Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 415).
+3a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
+
+3b Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 415).
 
 4 SRL Nr. 885. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-4a Gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 23. September 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde die Bezeichnung «Liegenschaftsverwaltung» durch «Amt für Hochbauten und Immobilien» ersetzt.
+4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 
-4b Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2007 377).
+4b Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
 5 SR 281.1
 
@@ -2246,23 +2248,25 @@ Anhang 3
 
 ## Finanzdepartement – Präsident oder Präsidentin der Fr. 80.–/Stunde Steuerkommission für die Veranlagung der juristischen Personen und der Kollektiv- und Kommanditgesellschafter/- gesellschafterinnen – Mitglieder der Steuerkommission für die Fr. 60.–/Stunde Veranlagung der juristischen Personen und der Kollektiv- und Kommanditgesellschafter/- gesellschafterinnen – Präsident oder Präsidentin der Fr. 80.–/Stunde Steuerkommission für die Veranlagung der Selbständigerwerbenden (ohne Landwirtschaft) – Mitglieder der Steuerkommission für die Fr. 60.–/Stunde Veranlagung der Selbständigerwerbenden (ohne Landwirtschaft) – Einschätzerinnen und Einschätzer für die Fr. 50.–/Stunde Veranlagung der natürlichen Personen – Schätzer oder Schätzerin für die Fr. 45.–/Stunde Schatzung des unbeweglichen Vermögens – Schätzer oder Schätzerin mit Fr. 50.–/Stunde Sonderaufträgen für die Schatzung des unbeweglichen Vermögens – Schätzer oder Schätzerin für komplexe Fr. 60.–/Stunde Schatzungen des unbeweglichen Vermögens – Präsident oder Präsidentin der Fr. 80.–/Stunde Schlichtungsstelle – Vizepräsident oder Vizepräsidentin der Fr. 70.–/Stunde Schlichtungsstelle – Mitglieder der Schlichtungsstelle Fr. 60.–/Stunde
 
-## Justiz-, Gemeinde- und Kulturdepartement – Präsident oder Präsidentin der Fr. 80.–/Stunde Schlichtungsbehörde – Vizepräsident oder Vizepräsidentin der Fr. 70.–/Stunde Schlichtungsbehörde
+## Justiz- und Sicherheitsdepartement 1 – Präsident oder Präsidentin der Fr. 80.–/Stunde Schlichtungsbehörde – Vizepräsident oder Vizepräsidentin der Fr. 70.–/Stunde Schlichtungsbehörde
 
 ## – Mitglieder der Schlichtungsbehörde Fr. 60.–/Stunde – Präsident oder Präsidentin des Fr. 80.–/Stunde Einigungsamtes – Vizepräsident oder Vizepräsidentin und Fr. 60.–/Stunde Mitglieder des Einigungsamtes
 
-## Gesundheits- und Sozialdepartement – Amtsarzt oder Amtsärztin sowie deren Fr. 90.–/Stunde Stellvertretung für das Erstellen des Jahresberichts und die Teilnahme an Sitzungen – Mitglieder der Fachkommission gemäss Fr. 70.–/Stunde Psychotherapeutenverordnung, die nebst der Kommissionstätigkeit nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) – Präsident oder Präsidentin und Mitglieder Fr. 75.–/Stunde des Sanitätsrates, die nebst dieser Tätigkeit nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) – Amtstierarzt oder Amtstierärztin und deren Fr. 90.–/Stunde Stellvertretung für amtliche Tätigkeiten und Sitzungen – Schatzungsexperte oder Fr. 50.–/Stunde Schatzungsexpertin in der Tierseuchenbekämpfung – Bieneninspektor oder Bieneninspektorin Fr. 40.–/Stunde für amtliche Tätigkeiten inklusive Sitzungen mit Ausnahme des Ausstellens von Verkehrsscheinen
+## Gesundheits- und Sozialdepartement – Amtsarzt oder Amtsärztin sowie deren Fr. 90.–/Stunde Stellvertretung für das Erstellen des Jahresberichts und die Teilnahme an Sitzungen – Mitglieder der Fachkommission gemäss Fr. 70.–/Stunde Psychotherapeutenverordnung, die nebst der Kommissionstätigkeit nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) – Präsident oder Präsidentin und Mitglieder Fr. 75.–/Stunde des Sanitätsrates, die nebst dieser Tätigkeit nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) – Amtstierarzt oder Amtstierärztin und deren Fr. 90.–/Stunde Stellvertretung für amtliche Tätigkeiten und Sitzungen – Schatzungsexperte oder Fr. 50.–/Stunde Schatzungsexpertin in der Tierseuchenbekämpfung – Bieneninspektor oder Bieneninspektorin Fr. 40.–/Stunde für amtliche Tätigkeiten inklusive Sitzungen mit Ausnahme des Ausstellens von Verkehrsscheinen – Präsident oder Präsidentin der Fr. 80.–/Stunde 2 Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen Fr. 60.–/Stunde 2 – Mitglieder der Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen
 
-## Wirtschaftsdepartement – Viehwirtschaftsberater oder Fr. 45.–/Stunde Viehwirtschaftsberaterin – Präsident oder Präsidentin der Fr. 60.–/Stunde Bodenrechtskommission – Mitglieder der Bodenrechtskommission Fr. 50.–/Stunde – Sekretär oder Sekretärin der Fr. 55.–/Stunde Bodenrechtskommission sowie deren Stellvertretung – Präsident oder Präsidentin der Fr. 60.–/Stunde Kostenverteilerkommission für Landzusammenlegungen
+## Bau-, Umwelt- und Wirtschaftsdepartement 1 – Viehwirtschaftsberater oder Fr. 45.–/Stunde Viehwirtschaftsberaterin – Präsident oder Präsidentin der Fr. 60.–/Stunde Bodenrechtskommission – Mitglieder der Bodenrechtskommission Fr. 50.–/Stunde – Sekretär oder Sekretärin der Fr. 55.–/Stunde Bodenrechtskommission sowie deren Stellvertretung
 
-## – Sekretär oder Sekretärin der Fr. 55.–/Stunde Kostenverteilerkommission für Landzusammenlegungen
+## – Präsident oder Präsidentin der Fr. 60.–/Stunde Kostenverteilerkommission für Landzusammenlegungen – Sekretär oder Sekretärin der Fr. 55.–/Stunde Kostenverteilerkommission für Landzusammenlegungen – Sekretär oder Sekretärin der Fr. 55.–/Stunde Schätzungskommission für die Zusammenlegung von Land und Wald
 
-## – Sekretär oder Sekretärin der Fr. 55.–/Stunde Schätzungskommission für die Zusammenlegung von Land und Wald
+## Gerichte – Ersatzrichter oder Ersatzrichterin des Fr. 100.–/Stunde Obergerichts – Mitglieder der Aufsichtsbehörde über Fr. 100.–/Stunde die Rechtsanwälte – Ersatzmitglieder der Aufsichtsbehörde Fr. 100.–/Stunde über die Rechtsanwälte – Mitglieder der Aufsichtsbehörde über Fr. 100.–/Stunde die Urkundspersonen – Ersatzmitglieder der Aufsichtsbehörde Fr. 100.–/Stunde über die Urkundspersonen – nebenamtlicher Fachrichter oder Fr. 100.–/Stunde nebenamtliche Fachrichterin des Verwaltungsgerichts – Ersatzrichter oder Ersatzrichterin des Fr. 100.–/Stunde Verwaltungsgerichts – Ersatzrichter oder Ersatzrichterin des Fr. 65.–/Stunde Kriminalgerichts – Ersatzrichter oder Ersatzrichterin der Fr. 65.–/Stunde Amtsgerichte – Mitglieder des Ausschusses für Fr. 65.–/Stunde Kündigungsschutz, die nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören – Ersatzmitglieder des Ausschusses für Fr. 65.–/Stunde Kündigungsschutz, die nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören – Mitglieder der Jugendgerichte, die nicht Fr. 65.–/Stunde vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören – Ersatzmitglieder der Jugendgerichte, die Fr. 65.–/Stunde nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören – Vizepräsident oder Vizepräsidentin des Fr. 75.–/Stunde Arbeitsgerichts – Fachrichter oder Fachrichterin des Fr. 65.–/Stunde Arbeitsgerichts
 
-## Gerichte – Ersatzrichter oder Ersatzrichterin des Fr. 100.–/Stunde Obergerichts – Mitglieder der Aufsichtsbehörde über Fr. 100.–/Stunde die Rechtsanwälte – Ersatzmitglieder der Aufsichtsbehörde Fr. 100.–/Stunde über die Rechtsanwälte – Mitglieder der Aufsichtsbehörde über Fr. 100.–/Stunde die Urkundspersonen – Ersatzmitglieder der Aufsichtsbehörde Fr. 100.–/Stunde über die Urkundspersonen – nebenamtlicher Fachrichter oder Fr. 100.–/Stunde nebenamtliche Fachrichterin des Verwaltungsgerichts – Ersatzrichter oder Ersatzrichterin des Fr. 100.–/Stunde Verwaltungsgerichts – Ersatzrichter oder Ersatzrichterin des Fr. 65.–/Stunde Kriminalgerichts – Ersatzrichter oder Ersatzrichterin der Fr. 65.–/Stunde Amtsgerichte – Mitglieder des Ausschusses für Fr. 65.–/Stunde Kündigungsschutz, die nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören – Ersatzmitglieder des Ausschusses für Fr. 65.–/Stunde Kündigungsschutz, die nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören – Mitglieder der Jugendgerichte, die nicht Fr. 65.–/Stunde vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören – Ersatzmitglieder der Jugendgerichte, die Fr. 65.–/Stunde nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören – Vizepräsident oder Vizepräsidentin des Fr. 75.–/Stunde Arbeitsgerichts – Fachrichter oder Fachrichterin des Fr. 65.–/Stunde Arbeitsgerichts – Mitglieder der kantonalen Fr. 100.–/Stunde Schätzungskommission nach Enteignungsgesetz – Sekretär oder Sekretärin der kantonalen Fr. 65.–/Stunde Schätzungskommission nach Enteignungsgesetz
-
-## – Präsident oder Präsidentin der Fr. 60.–/Stunde Kommission für bäuerliches Erbrecht – Mitglieder der Kommission für Fr. 50.–/Stunde bäuerliches Erbrecht
+## – Mitglieder der kantonalen Fr. 100.–/Stunde Schätzungskommission nach Enteignungsgesetz – Sekretär oder Sekretärin der kantonalen Fr. 65.–/Stunde Schätzungskommission nach Enteignungsgesetz – Präsident oder Präsidentin der Fr. 60.–/Stunde Kommission für bäuerliches Erbrecht – Mitglieder der Kommission für Fr. 50.–/Stunde bäuerliches Erbrecht
 
 ## Die Erhaltung der Kaufkraft dieser Lohnansätze wird aufgrund des Indexstandes November 2002 gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100) berechnet.
+
+### 1 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+
+### 2 Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375).
 
 Anhang 4
 
@@ -2315,3 +2319,4 @@ Tabelle der Änderungen der Besoldungsverordnung für das Staatspersonal vom 24.
 | 3. | Änderung | 22. 11. 05 | — | G 2005 415 | § 8 | geändert |
 | 4. | Änderung | 11. 4. 06 | — | G 2006 91 | § 1 | geändert |
 | 5. | Änderung | 1. 12. 06 | — | G 2006 377 | § 35 | geändert |
+| 6. | Änderung | 14. 10. 08 | — | G 2008 375 | §§ 15, 32, Anhang 3 | geändert |

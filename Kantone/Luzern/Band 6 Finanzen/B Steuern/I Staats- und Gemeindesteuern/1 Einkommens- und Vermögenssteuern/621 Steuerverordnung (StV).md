@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -37,11 +37,11 @@ source_format: "pdf"
 
 #### § 2 Abschreibungen und Rückstellungen <a id="art-2"></a>
 
-### 1 Die kantonale Steuerverwaltung erlässt für einzelne Gegenstände oder ganze Gruppen von Bestandteilen des Geschäftsvermögens Richtlinien für die Bemessung der Abschreibungen, welche die erfahrungsgemässe Wertverminderung berücksichtigen. Der steuerpflichtigen Person bleibt im Einzelfall der Nachweis einer weitergehenden Wertverminderung vorbehalten.
+### 1 Die Dienststelle Steuern des Kantons 4a erlässt für einzelne Gegenstände oder ganze Gruppen von Bestandteilen des Geschäftsvermögens Richtlinien für die Bemessung der Abschreibungen, welche die erfahrungsgemässe Wertverminderung berücksichtigen. Der steuerpflichtigen Person bleibt im Einzelfall der Nachweis einer weitergehenden Wertverminderung vorbehalten.
 
 ### 2 Preissteigerungen von Anlagegütern kann durch beschleunigte Abschreibung angemessen Rechnung getragen werden.
 
-### 3 Die kantonale Steuerverwaltung erlässt Richtlinien über die Bemessung der steuerlich zulässigen Rückstellungen.
+### 3 Die Dienststelle Steuern des Kantons 4a erlässt Richtlinien über die Bemessung der steuerlich zulässigen Rückstellungen.
 
 #### § 3 Bewertung des Warenlagers <a id="art-3"></a>
 
@@ -239,19 +239,21 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit
 
 ## a. Wer Veranlagungen vornimmt, verfügt über eine qualifizierte Ausbildung, vertiefte steuerrechtliche Kenntnisse sowie mehrjährige Erfahrung und Bewährung in der Steuerveranlagung.
 
-## b. Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen tätig sein. Kann eine Einwohnergemeinde keine Person hauptamtlich im Steuerwesen beschäftigen, reicht ein kleineres Pensum aus, sofern die als Veranlagungsbehörde zu wählende Person erhöhten fachlichen Anforderungen genügt. Die kantonale Steuerverwaltung ist vor der Anstellung anzuhören. 
+## b. Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen tätig sein. Kann eine Einwohnergemeinde keine Person hauptamtlich im Steuerwesen beschäftigen, reicht ein kleineres Pensum aus, sofern die als Veranlagungsbehörde zu wählende Person erhöhten fachlichen Anforderungen genügt. Die Dienststelle Steuern des Kantons ist vor der Anstellung anzuhören. 
 
 ## c. Die Stellvertretung ist gewährleistet.
 
-## d. Für den Datenaustausch und die Datenbearbeitung werden die von der kantonalen Steuerverwaltung definierten Anforderungen erfüllt. 12a 
+## d. Für den Datenaustausch und die Datenbearbeitung werden die von der Dienststelle Steuern des Kantons definierten Anforderungen erfüllt. 12a 
 
-### 3 Wird dem Gesuch der Einwohnergemeinde entsprochen, bezeichnet die kantonale Steuerverwaltung die Einwohnergemeinde als Veranlagungskreis und wählt mindestens eine Person zur Veranlagungsbehörde. 12a 
+### 3 Wird dem Gesuch der Einwohnergemeinde entsprochen, bezeichnet die Dienststelle Steuern des Kantons die Einwohnergemeinde als Veranlagungskreis und wählt mindestens eine Person zur Veranlagungsbehörde.
 
-### 4 Die kantonale Steuerverwaltung bestimmt, inwieweit bestimmte Personenkategorien (Pauschalierte usw.) nicht von der Einwohnergemeinde veranlagt werden. Für die Einkünfte aus Land- und Forstwirtschaft ist ein Einschätzungsvorschlag gemäss § 125 Absatz 1 StG zuhanden der kantonalen Steuerverwaltung auszuarbeiten.
+12a
+
+### 4 Die Dienststelle Steuern des Kantons bestimmt, inwieweit bestimmte Personenkategorien (Pauschalierte usw.) nicht von der Einwohnergemeinde veranlagt werden. Für die Einkünfte aus Land- und Forstwirtschaft ist ein Einschätzungsvorschlag gemäss § 125 Absatz 1 StG zuhanden der Dienststelle Steuern des Kantons auszuarbeiten.
 
 ### 5 Wollen sich mehrere Einwohnergemeinden zu einem Veranlagungskreis zusammenschliessen, gelten die Bestimmungen der Absätze 1–4 sinngemäss.
 
-### 6 Für kleinere Gemeinden und für Stellvertretungen besteht ein Personalpool aus Personen, die durch die kantonale Steuerverwaltung als Veranlagungsbehörde gewählt werden. 12a 
+### 6 Für kleinere Gemeinden und für Stellvertretungen besteht ein Personalpool aus Personen, die durch die Dienststelle Steuern des Kantons als Veranlagungsbehörde gewählt werden. 12a 
 
 #### § 26 Steuerkommission <a id="art-26"></a>
 
@@ -259,7 +261,7 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit
 
 ### 2 Die Steuerkommission trifft ihren Entscheid mit einfacher Stimmenmehrheit. Ergibt sich bei Abstimmungen keine Stimmenmehrheit, zählt die Stimme des Präsidiums doppelt.
 
-### 3 Die Sekretariatsarbeiten der Steuerkommissionen werden durch die Einwohnergemeinden oder die kantonale Steuerverwaltung besorgt.
+### 3 Die Sekretariatsarbeiten der Steuerkommissionen werden durch die Einwohnergemeinden oder die Dienststelle Steuern des Kantons besorgt.
 
 ### 2. Steuerveranlagung
 
@@ -299,7 +301,7 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit
 
 #### § 31 Steuerwertmeldungen <a id="art-31"></a>
 
-## Steuerwertmeldungen an ausserkantonale Steuerbehörden sind der kantonalen Steuerverwaltung zur Weiterleitung einzureichen.
+## Steuerwertmeldungen an ausserkantonale Steuerbehörden sind der Dienststelle Steuern des Kantons zur Weiterleitung einzureichen.
 
 ## V. Inventar
 
@@ -359,13 +361,13 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit
 
 ## a. bis 5000 Franken die Einwohnergemeinde,
 
-## b. bei mehr als 5000 Franken die kantonale Steuerverwaltung,
+## b. bei mehr als 5000 Franken die Dienststelle Steuern des Kantons ,
 
 ## c. bei mehr als 20000 Franken das Finanzdepartement.
 
 ### 2 Wird ein Gesuch um Erlass von Staats- und Gemeindesteuern für mehrere Steuerperioden gestellt, richtet sich die Zuständigkeit nach den auf die einzelnen Steuerperioden entfallenden Beträgen ohne Zinsen. Sind nach Absatz 1 verschiedene Erlassbehörden zuständig, entscheidet die nach dem höchsten Betrag einer Steuerperiode zuständige Behörde über das Gesuch.
 
-### 3 Die kantonale Steuerverwaltung entscheidet abweichend von Absatz 1a über Erlassgesuche von juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft sowie über Gesuche um Erlass der Quellensteuer mit Ausnahme der Quellensteuer nach § 110 StG.
+### 3 Die Dienststelle Steuern des Kantons entscheidet abweichend von Absatz 1a über Erlassgesuche von juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft sowie über Gesuche um Erlass der Quellensteuer mit Ausnahme der Quellensteuer nach § 110 StG.
 
 #### § 42 Erlassentscheid <a id="art-42"></a>
 
@@ -399,9 +401,7 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit
 
 #### § 45 Land- oder forstwirtschaftliche Grundstücke <a id="art-45"></a>
 
-## Das Einkommen aus land- oder forstwirtschaftlichen Grundstücken, die sich in mehreren Gemeinden
-
-## befinden, ist im Verhältnis der Steuerwerte zu verteilen, sofern diese auf Ertragswertschatzungen beruhen.
+## Das Einkommen aus land- oder forstwirtschaftlichen Grundstücken, die sich in mehreren Gemeinden befinden, ist im Verhältnis der Steuerwerte zu verteilen, sofern diese auf Ertragswertschatzungen beruhen.
 
 ### § 46 Einzelfirmen <a id="art-46"></a>
 
@@ -431,11 +431,9 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit
 
 ### 1 Die Ausscheidung der Steueranteile an die anspruchsberechtigten Gemeinden ist Sache der Einwohnergemeinde am Wohnsitz der steuerpflichtigen Person.
 
-### 2 Bei juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft erfolgt die
+### 2 Bei juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft erfolgt die Ausscheidung durch die Veranlagungsbehörde.
 
-## Ausscheidung durch die Veranlagungsbehörde.
-
-### § 50 Eröffnung <a id="art-50"></a>
+#### § 50 Eröffnung <a id="art-50"></a>
 
 ### 1 Der Entscheid über die Steuerausscheidung ist der steuerpflichtigen Person sowie den anteilsberechtigten Gemeinden unter Hinweis auf das Einspracherecht schriftlich zu eröffnen.
 
@@ -531,6 +529,8 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit
 
 4 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
 
+4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 2, 25, 26, 31 und 41 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
+
 5 SR 642.118.3
 
 6 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
@@ -571,7 +571,9 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit
 
 20 V XIV 900 (SRL Nr. 661)
 
-21 Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet. 22 SRL Nr. 210
+21 Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
+
+22 SRL Nr. 210
 
 23 SRL Nr. 575a
 

@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2006-04-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -104,7 +104,7 @@ source_format: "pdf"
 
 ## b. Finanzaufsicht über die Gemeinden,
 
-## c. rechtsetzende Vorarbeiten im Finanzausgleich,
+## c. Finanzausgleich, 2a
 
 ## d. Erhebung von Steuern,
 
@@ -170,7 +170,7 @@ source_format: "pdf"
 
 ## f. allgemeine Gemeindefragen sowie das Gemeindewesen, soweit nicht andere Departemente zuständig sind,
 
-## g. Durchführung des Finanzausgleichs,
+## g. Gemeindeförderung, 3a
 
 ## h. Organisation und Durchführung von Wahlen und Abstimmungen,
 
@@ -330,25 +330,17 @@ source_format: "pdf"
 
 ## administrativ zugeordnet: Informatikgesamtverantwortlicher oder -verantwortliche
 
-### 2. Personalamt
+### 2. Dienststelle Finanzen
 
-### 3. Finanzverwaltung; Leitung: Finanzverwalter oder -verwalterin
+### 3. Dienststelle Personal
 
-### 4. Amt für Finanzdienstleistungen
+### 4. Dienststelle Immobilien
 
-### 5. Organisations- und Informatikdienste
+### 5. Dienststelle Steuern
 
-### 6. Amt für Statistik; Leitung: Kantonsstatistiker oder -statistikerin
+### 6. Dienststelle Informatik und Dienste
 
-### 7. Kantonale Steuerverwaltung
-
-### 8. Amt für Hochbauten und Immobilien; Leitung: Kantonsbaumeister oder
-
-## -baumeisterin 9
-
-### 9. Lehrmittelverlag, Drucksachen- und Materialzentrale
-
-## Ziffer 10 9
+### 7. Dienststelle Statistik 9
 
 ## d. Gesundheits- und Sozialdepartement
 
@@ -430,13 +422,9 @@ source_format: "pdf"
 
 ### 7. Strassenverkehrsamt
 
-### 8. Amt für Militär und Zivilschutz
+### 8. Dienststelle Militär, Zivilschutz und Justizvollzug 11
 
-### 9. Vollzugs- und Bewährungsdienste 11
-
-### 10. Haft- und Untersuchungsgefängnis Grosshof; Leitung: Direktor oder Direktorin 11
-
-### 11. Strafanstalt Wauwilermoos; Leitung: Direktor oder Direktorin 11
+## Ziffern 9–11 11
 
 ## Dienstaufsicht:
 
@@ -484,7 +472,11 @@ source_format: "pdf"
 
 2 SRL Nr. 20
 
+2a Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+
 3 Gemäss Änderung vom 21. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 637), wurde ein neuer Unterabsatz f eingefügt. Die bisherigen Unterabsätze f–l wurden neu zu den Unterabsätzen g–m.
+
+3a Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 
 4 Fassung gemäss Änderung der Verordnung über die Stiftungsaufsicht vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
 
@@ -496,7 +488,7 @@ source_format: "pdf"
 
 8 Aufgehoben durch Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 484).
 
-9 Gemäss Änderung vom 23. September 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde Ziffer 8 neu gefasst und Ziffer 10 aufgehoben.
+9 Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 
 9a Fassung gemäss Änderung vom 17. Februar 2006, in Kraft seit dem 1. Januar 2006 (G 2006 37).
 
@@ -504,7 +496,7 @@ source_format: "pdf"
 
 10a Fassung gemäss Änderung der Spitalverordnung vom 24. Januar 2006, in Kraft seit dem 1. April 2006 (G 2006 25).
 
-11 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 558).
+11 Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben.
 
 12 Aufgehoben durch Änderung der Verordnung über die Stiftungsaufsicht vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
 
@@ -540,3 +532,4 @@ die Stiftungsaufsicht, Änderung
 
 | 12. | Änderung | 17. 2. 06 | — | G 2006 37 | § 8 | geändert |
 |---|---|---|---|---|---|---|
+| 13. | Änderung | 16. 3. 07 | — | G 2007 33 | §§ 4, 6, 8 | geändert |
