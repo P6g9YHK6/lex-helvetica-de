@@ -3,137 +3,95 @@ canton: "LU"
 nr: "60"
 title: "Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin"
 link: "https://srl.lu.ch/app/de/texts_of_law/60"
-version_date: "2005-01-01"
+version_date: "2007-07-01"
 type: "Verordnung"
 adopted: "2007-06-05"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung über die Ausbildung zum Gemeindeschreiber oder zur Gemeindeschreiberin
+# Nr. 60 Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin 
 
-## vom 18. September 2001*
+## vom 5. Juni 2007* (Stand 1. Juli 2007)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 31 Absatz 3 des Gemeindegesetzes vom 4. Mai 2004 1 , 2
+gestützt auf § 31 Absatz 3 des Gemeindegesetzes vom 4. Mai 2004[^vom_5_juni_2007_stand_1_juli_2007-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
-## auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_5_juni_2007_stand_1_juli_2007-1]: SRL Nr. 150
 
 ### § 1 <a id="art-1"></a>
 
-Anerkannte Lehrgänge
+Grundsatz
 
-## Das Fähigkeitszeugnis als Gemeindeschreiber oder Gemeindeschreiberin kann erlangen, wer den Lehrgang Verwaltungsmanagement, Fachrichtung Recht, des Vereins Verwaltungsweiterbildung Zentralschweiz (VWBZ) oder eine vergleichbare, vom Regierungsrat anerkannte Ausbildung erfolgreich abgeschlossen und mindestens während eines Jahres auf einer Gemeinde- oder Kantonsverwaltung gearbeitet hat.
+<sup>1</sup> Das Fähigkeitszeugnis als Gemeindeschreiber oder Gemeindeschreiberin kann erlangen, wer am Institut für Betriebs- und Regionalökonomie der Hochschule für Wirtschaft Luzern das Basismodul und das Fachmodul Recht des Lehrgangs Verwaltungswirtschaft sowie den Lehrgang Verwaltungsmanagement unter der Trägerschaft des Vereins Verwaltungsweiterbildung Zentralschweiz (VWBZ) oder eine vergleichbare, vom Regierungsrat anerkannte Ausbildung erfolgreich abgeschlossen und während mindestens eines Jahres auf einer Gemeinde-, Stadt- oder Kantonsverwaltung gearbeitet hat.
+
+<sup>2</sup> Das Fähigkeitszeugnis wird vom Regierungsrat erteilt.
 
 ### § 2 <a id="art-2"></a>
 
-Mindestinhalte der Ausbildung
+2
 
-## Das Ausbildungsprogramm der Trägerschaft der anerkannten Ausbildung zum Gemeindeschreiber oder zur Gemeindeschreiberin hat mindestens die folgenden Ausbildungsinhalte zu umfassen:
+c. gemeinderelevante Auswahl aus
 
-## a. Prinzipien des schweizerischen Bundesstaates, Staats- und Gemeinderecht (inkl. Grundrechte, politische Rechte, Stimmrecht),
+- dem Obligationenrecht,
+- dem Zivilrecht,
+- dem Steuerrecht,
+- dem Sozialhilferecht,
+- dem Raumplanungs- und Baurecht, dem Strassenrecht, dem Umweltschutzrecht, dem Perimeterrecht und dem öffentlichen Beschaffungswesen,
 
-## b. Volkswirtschaftslehre, Finanz- und Steuersysteme (inkl. Sondersteuern),
-
-## c. Betriebswirtschaftslehre der Verwaltung,
-
-## d. Führung, Organisation und Personalmanagement,
-
-## e. Verwaltungsrecht und Verwaltungsrechtspflege,
-
-## f. gemeinderelevante Auswahl aus
-
-## – dem Zivilgesetzbuch,
-
-## – dem Sozialhilfe-, dem Sozialversicherungs- und dem Opferhilferecht,
-
-## – dem Raumplanungs- und Baurecht, dem Strassenrecht und dem Umweltschutzrecht.
+d. wirtschaftliche und politische Grundlagen des staatlichen Handelns, e. Public Management, f. Entwicklung des eigenen Führungsverständnisses, g. interne und externe Kommunikation, h. Personalmanagement.
 
 ### § 3 <a id="art-3"></a>
 
 Mindestanforderungen an die Prüfung
 
-### 1 Die Prüfung richtet sich nach dem Prüfungsreglement der Trägerschaft der anerkannten Ausbildung und hat folgende Mindestanforderungen zu erfüllen:
+<sup>1</sup> Die Prüfung richtet sich nach dem Prüfungsreglement der Trägerschaft der anerkannten Ausbildung und hat folgende Mindestanforderungen zu erfüllen: a. In jedem Fachbereich gemäss § 2 ist ein genügender Leistungsnachweis zu erbringen. b. Leistungsnachweise werden durch ausreichende Unterrichtspräsenz, durch mündliche oder schriftliche Prüfungen, durch Fachberichte und Fachreferate sowie durch eine Abschlussarbeit (Diplomarbeit) erbracht. c. Wird die Abschlussarbeit in Gruppen verfasst, muss die Leistung der einzelnen Mitglieder erkennbar und bewertbar sein.
 
-## a. In jedem Fach gemäss § 2 ist ein genügender Leistungsnachweis zu erbringen.
+<sup>2</sup> Gegen Entscheide im Zusammenhang mit der Prüfung kann, soweit es um die Erlangung des Fähigkeitszeugnisses als Gemeindeschreiber oder Gemeindeschreiberin geht, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege<sup>2</sup>  schriftlich und begründet beim Justiz- und Sicherheitsdepartement Verwaltungsbeschwerde geführt werden. Die Beschwerdefrist beträgt 20 Tage.
 
-## b. Leistungsnachweise werden durch ausreichende Unterrichtspräsenz, durch mündliche oder schriftliche Prüfungen sowie durch eine Abschlussarbeit erbracht.
-
-## c. Wird die Abschlussarbeit in Gruppen verfasst, muss die Leistung der einzelnen Mitglieder erkennbar und
-
-## bewertbar sein.
-
-## d. Für jedes Fach wird eine Fachnote erteilt, welche sich aus dem Durchschnitt der einzelnen Leistungsnachweise errechnet.
-
-### 2 Gegen Entscheide im Zusammenhang mit der Prüfung kann, soweit es um die Erlangung des Fähigkeitszeugnisses als Gemeindeschreiberin oder Gemeindeschreiber geht, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 3 schriftlich und begründet beim Justiz- und Sicherheitsdepartement 4 Verwaltungsbeschwerde geführt werden. Die Beschwerdefrist beträgt 20 Tage.
+### 3
 
 #### § 4 <a id="art-4"></a>
 
 Wahl und Zusammensetzung der Prüfungskommission
 
-### 1 Der Regierungsrat wählt nach Anhörung der Gemeinden zur Begleitung der Prüfung eine Prüfungskommission sowie deren Präsidentin oder Präsidenten. Rund ein Drittel der Kommissionsmitglieder sollen amtierende Gemeindeschreiberinnen und Gemeindeschreiber sein.
+<sup>1</sup> Der Regierungsrat wählt nach Anhörung der Gemeinden zur Begleitung der Ausbildungen und der Prüfungen eine Prüfungskommission sowie deren Präsidenten oder Präsidentin. Rund ein Drittel der Kommissionsmitglieder sollen amtierende Gemeindeschreiberinnen und Gemeindeschreiber oder Verwaltungsfachleute mit Fähigkeitszeugnis als Gemeindeschreiber oder Gemeindeschreiberin sein.
 
-### 2 Die Kommission konstituiert sich mit Ausnahme des Präsidenten oder der Präsidentin selbst.
+<sup>2</sup> Die Kommission konstituiert sich mit Ausnahme des Präsidenten oder der Präsidentin selbst.
 
-### 3 Das Sekretariat besorgt das Amt für Gemeinden des Kantons Luzern.
+<sup>3</sup> Das Sekretariat besorgt das Amt für Gemeinden des Kantons Luzern.
+
+<sup>2</sup> <sup>SRL Nr. 40</sup>
+
+### Aufgaben der Prüfungskommission
 
 #### § 5 <a id="art-5"></a>
 
-Aufgaben der Prüfungskommission
+<sup>1</sup> Die Prüfungskommission begutachtet die Ausbildungsprogramme und die Prüfungspläne der anerkannten Ausbildungen.
 
-### 1 Die Prüfungskommission begutachtet die Ausbildungsprogramme und die Prüfungspläne der anerkannten Ausbildungen.
+<sup>2</sup> Sie stellt dem Regierungsrat Antrag, wenn sie die Ausbildungsprogramme oder die Prüfungspläne als nicht mehr ausreichend betrachtet, um das Fähigkeitszeugnis als Gemeindeschreiber oder Gemeindeschreiberin zu erlangen.
 
-### 2 Sie stellt dem Regierungsrat Antrag, wenn sie die Ausbildungsprogramme oder die Prüfungspläne als nicht mehr ausreichend betrachtet, um das Fähigkeitszeugnis als Gemeindeschreiber oder Gemeindeschreiberin zu erlangen.
+<sup>3</sup> Schriftliche und mündliche Prüfungen sowie allfällige Abschlussarbeiten können von einem Kommissionsmitglied begleitet werden.
 
-### 3 Schriftliche und mündliche Prüfungen sowie allfällige Abschlussarbeiten können von einem Kommissionsmitglied begleitet werden.
+<sup>4</sup> Die Prüfungskommission stellt dem Regierungsrat Antrag auf Erteilung der Fähigkeitszeugnisse.
 
-### 4 Die Prüfungskommission stellt dem Regierungsrat Antrag auf Erteilung der Fähigkeitszeugnisse.
+### Aufhebung bisherigen Rechts wird aufgehoben.
 
 #### § 6 <a id="art-6"></a>
 
-Aufhebung bisherigen Rechts
+Die Verordnung über die Ausbildung zum Gemeindeschreiber oder zur Gemeindeschreiberin vom 18. September 2001[^art_6-1]
 
-## Das Reglement über die Erteilung des Fähigkeitszeugnisses für Gemeindeschreiber vom 12. August 1974 5 wird aufgehoben.
+[^art_6-1]: G 2001 303 (SRL Nr. 60)
 
-### § 7 <a id="art-7"></a>
+### Übergangsbestimmung
 
-Übergangsbestimmung
+#### § 7 <a id="art-7"></a>
 
-## Wer vor dem 31. Dezember 2001 zur Gemeindeschreiberprüfung angetreten ist, diese jedoch nicht bestanden hat, kann die Prüfung nach den Bestimmungen des Reglements über die Erteilung des Fähigkeitszeugnisses für Gemeindeschreiber vom 12. August 1974 6 bis spätestens Ende des Jahres 2002 wiederholen.
+<sup>1</sup> Das Fähigkeitszeugnis kann auch erlangen, wer das Übergangsmodul Recht und den Lehrgang Verwaltungsmanagement erfolgreich abgeschlossen hat.
 
-### § 8 <a id="art-8"></a>
+<sup>2</sup> Wer den bisher erforderlichen Lehrgang Verwaltungswirtschaft erfolgreich absolviert hat, kann das Fähigkeitszeugnis erlangen, sofern zusätzlich das Fachmodul Recht des Lehrgangs Verwaltungswirtschaft und der Lehrgang Verwaltungsmanagement erfolgreich abgeschlossen werden.
 
-Inkrafttreten
-
-## Die Verordnung tritt am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
-
-## Luzern, 18. September 2001
-
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Anton Schwingruber
-
-## Der Staatsschreiber: Viktor Baumeler
-
-\* G 2001 303
-
-1 SRL Nr. 150
-
-2 Fassung des Ingresses gemäss Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608).
-
-3 SRL Nr. 40
-
-4 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-
-5 V XVIII 891 (SRL Nr. 60)
-
-6 V XVIII 891 (SRL Nr. 60 alt) Tabelle der Änderungen der Verordnung über die Ausbildung zum Gemeindeschreiber oder zur Gemeindeschreiberin vom 18. September 2001 (G 2001 303)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 14. 12. 04 | — | G 2004 608 | Ingress | geändert |
+#### § 8 <a id="art-8"></a>
