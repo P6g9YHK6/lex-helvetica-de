@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.812.101](0.812.101%20%C3%9Cbereinkommen%20zur%20gegenseitigen%20Anerkennung%20von%20Inspektionen%20betreffend%20die%20Herstellung%E2%80%A6%20%281970%29.md) | Übereinkommen vom 8. Oktober 1970 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte |  | 1973-02-28 | 2005-12-15 ([AS 1973 754](https://fedlex.data.admin.ch/eli/oc/1973/754_755_755)) |
+| [0.812.101.925.4](0.812.101.925.4%20Briefwechsel%20zwischen%20dem%20Bureau%20of%20Pharmaceutical%20Affairs%2C%20Department%20of%20Health%20%28BPA-DOH%29%E2%80%A6%20%282007%29.md) | Briefwechsel vom 8. Februar/4. Juli 2007 zwischen dem Bureau of Pharmaceutical Affairs, Department of Health (BPA/DOH) in Taipei und Swissmedic, Schweizerisches Heilmittelinstitut beim Eidgenössischen Departement des Innern, betreffend Informationsaustausch im Bereich der Medizinprodukte, insbesondere in Bezug auf Anforderungen an Qualitätsmanagement-systeme (QMS) und Audits von QMS |  | 2007-07-04 | 2007-07-04 ([AS 2007 3951](https://fedlex.data.admin.ch/eli/oc/2007/527)) |
 | [0.812.101.945.4](0.812.101.945.4%20Abkommen%20mit%20Italien%20%C3%BCber%20den%20Heilmittelhandel%20%281936%29.md) | Abkommen vom 20. Juni 1936 zwischen der Schweiz und Italien über den Heilmittelhandel |  | 1939-05-01 | 1939-05-01 ([AS 55 528](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
 | [0.812.101.951.4](0.812.101.951.4%20Notenaustausch%20mit%20Liechtenstein%20betreffend%20die%20Geltung%20der%20schweizerischen%E2%80%A6%20%282001%29.md) | Notenaustausch vom 11. Dezember 2001 zwischen der Schweiz und Liechtenstein betreffend die Geltung der schweizerischen Heilmittelgesetzgebung in Liechtenstein |  | 2002-01-01 | 2006-06-01 ([AS 2006 2729](https://fedlex.data.admin.ch/eli/oc/2006/421)) |
 | [0.812.101.951.41](0.812.101.951.41%20Erg%C3%A4nzungsvereinbarung%20zum%20Notenaustausch%20betreffend%20die%20Geltung%20der%20schweizerischen%E2%80%A6%20%282006%29.md) | Ergänzungsvereinbarung vom 23. Mai 2006 zum Notenaustausch betreffend die Geltung der schweizerischen Heilmittelgesetzgebung in Liechtenstein vom 11. Dezember 2001 über die Zulassung von Arzneimitteln mit neuen Wirkstoffen |  | 2006-06-01 | 2006-06-01 ([AS 2006 2729](https://fedlex.data.admin.ch/eli/oc/2006/421)) |
