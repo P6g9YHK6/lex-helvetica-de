@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [550.2](550.2%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Westschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Westschweiz |  | 1990-06-20 | 1990-06-20 |
 | [550.3](550.3%20Konkordat%20%C3%BCber%20die%20Sicherheitsunternehmen.md) | Konkordat über die Sicherheitsunternehmen |  | 2004-07-01 | 2004-07-01 |
 | [550.300](550.300%20Reglement%20betreffend%20die%20Sicherheitsunternehmen.md) | Reglement betreffend die Sicherheitsunternehmen |  | 1999-10-01 | 1999-10-01 |
+| [550.5](550.5%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit.md) | Ausführungsgesetz zum Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit |  | 2007-07-06 | 2007-07-06 |
 | [550.7](550.7%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2006-11-09 | 2006-11-09 ([VS RO/AGS 2025-079](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2844/pdf_file)) |
