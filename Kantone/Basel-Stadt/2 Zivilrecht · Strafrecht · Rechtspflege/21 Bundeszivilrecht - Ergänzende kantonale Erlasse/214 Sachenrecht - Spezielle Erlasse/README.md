@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [214.200](214.200%20Reglement%20%C3%BCber%20die%20Behandlung%20von%20Fundsachen%20%28Fundsachenverordnung%29.md) | Reglement über die Behandlung von Fundsachen | Fundsachenverordnung | 1985-04-25 | 1985-04-25 |
+| [214.200](214.200%20Verordnung%20%C3%BCber%20die%20Behandlung%20von%20Fundsachen%20%28Fundsachenverordnung%29.md) | Verordnung über die Behandlung von Fundsachen | Fundsachenverordnung | 1985-04-25 | 2007-07-08 |
 | [214.300](214.300%20Gesetz%20betreffend%20Grundbuchverwaltung%20und%20Vermessungswesen%20%28KGeoIG%29.md) | Gesetz betreffend Grundbuchverwaltung und Vermessungswesen | KGeoIG | 2001-07-15 | 2001-07-15 |
 | [214.310](214.310%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28VOGB%29.md) | Verordnung über das Grundbuch | VOGB | 2004-04-15 | 2006-10-21 |
 | [214.320](214.320%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VOAV%29.md) | Verordnung über die amtliche Vermessung | VOAV | 2003-12-21 | 2003-12-21 |
