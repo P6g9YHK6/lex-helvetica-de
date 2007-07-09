@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 163](https://img.shields.io/badge/Erlasse-163-A3261F)
+![Erlasse: 164](https://img.shields.io/badge/Erlasse-164-A3261F)
 
 ## Bereiche
 
@@ -127,6 +127,7 @@
 | [0.142.115.659](0.142.115.659%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Moldau%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%282003%29.md) | Abkommen vom 6. November 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Moldau über die Rückübernahme von Personen mit unbefugtem Aufenthalt |  | 2004-06-01 | 2004-06-01 ([AS 2004 2783](https://fedlex.data.admin.ch/eli/oc/2004/344)) |
 | [0.142.115.677](0.142.115.677%20Abkommen%20mit%20der%20Regierung%20S.D.%20dem%20F%C3%BCrsten%20von%20Monaco%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281996%29.md) | Abkommen vom 25. März 1996 zwischen dem Schweizerischen Bundesrat und der Regierung S.D. dem Fürsten von Monaco über den Austausch von Stagiaires |  | 1996-03-25 | 1996-03-25 ([AS 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
 | [0.142.115.731](0.142.115.731%20Notenaustausch%20mit%20Montenegro%20zur%20Best%C3%A4tigung%20der%20Weitergeltung%20des%20Niederlassungs%E2%80%A6%20%282007%29.md) | Notenaustausch vom 29. Juni/10. Juli 2007 zwischen der Schweiz und Montenegro zur Bestätigung der Weitergeltung des Niederlassungs- und Konsularvertrages vom 16. Februar 1888 zwischen der Schweiz und Serbien |  | 2007-07-10 | 2007-07-10 ([AS 2008 1735](https://fedlex.data.admin.ch/eli/oc/2008/249)) |
+| [0.142.115.739](0.142.115.739%20Notenaustausch%20mit%20Montenegro%20zur%20Best%C3%A4tigung%20der%20Weitergeltung%20des%20Abkommens%E2%80%A6%20%282007%29.md) | Notenaustausch vom 29. Juni/10. Juli 2007 zwischen der Schweiz und Montenegro zur Bestätigung der Weitergeltung des Abkommens vom 3. Juli 1997 zwischen dem Schweizerischen Bundesrat und der Bundesregierung der Bundesrepublik Jugoslawien über die Rückführung und Rückübernahme von ausreisepflichtigen schweizerischen und jugoslawischen Staatsangehörigen |  | 2007-07-10 | 2007-07-10 ([AS 2008 1737](https://fedlex.data.admin.ch/eli/oc/2008/250)) |
 | [0.142.115.772](0.142.115.772%20Notenaustausch%20mit%20Namibia%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20eines%E2%80%A6%20%281995%29.md) | Notenaustausch vom 31. August/18. September 1995 zwischen der Schweiz und Namibia über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1995-10-18 | 1995-10-18 ([AS 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.981](0.142.115.981%20Vertrag%20%C3%BCber%20Spitzbergen%20%28mit%20Beilage%29.md) | Vertrag vom 9. Februar 1920 über Spitzbergen (mit Beilage) |  | 1925-06-30 | 2001-01-26 ([AS 2001 264](https://fedlex.data.admin.ch/eli/oc/2001/54)) |
 | [0.142.115.987](0.142.115.987%20Vereinbarung%20mit%20Norwegen%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281986%29.md) | Vereinbarung vom 14. August 1986 zwischen der Schweiz und Norwegen über den Austausch von Stagiaires |  | 1986-08-14 | 1986-08-14 ([AS 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
