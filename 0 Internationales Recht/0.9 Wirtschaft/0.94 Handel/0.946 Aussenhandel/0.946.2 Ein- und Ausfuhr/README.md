@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
+![Erlasse: 110](https://img.shields.io/badge/Erlasse-110-A3261F)
 
 ## Erlasse
 
@@ -84,6 +84,7 @@
 | [0.946.295.581](0.946.295.581%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20die%20F%C3%B6rderung%20und%20den%20Schutz%20von%20Investitionen%20sowie%E2%80%A6%20%281976%29.md) | Abkommen vom 9. September 1976 über den Handelsverkehr, die Förderung und den Schutz von Investitionen sowie die wirtschaftliche und technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Islamischen Republik Mauretanien |  | 1978-05-30 | 1978-05-30 ([AS 1978 1197](https://fedlex.data.admin.ch/eli/oc/1978/1197_1197_1197)) |
 | [0.946.295.631](0.946.295.631%20Handelsabkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Mexiko%20%281950%29.md) | Handelsabkommen vom 2. September 1950 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Mexiko |  | 1950-09-02 | 1950-09-02 ([AS 1950 883](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
 | [0.946.295.651](0.946.295.651%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Moldau%20%281995%29.md) | Abkommen vom 30. November 1995 über Handel und wirtschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Moldau |  | 1996-09-01 | 1996-09-01 ([AS 1996 2538](https://fedlex.data.admin.ch/eli/oc/1996/2538_2538_2538)) |
+| [0.946.295.734](0.946.295.734%20Notenaustausch%20mit%20Montenegro%20zur%20Best%C3%A4tigung%20der%20Weitergeltung%20des%20Abkommens%20%C3%BCber%20Handel%E2%80%A6%20%282007%29.md) | Notenaustausch vom 29. Juni/10. Juli 2007 zwischen der Schweiz und Montenegro zur Bestätigung der Weitergeltung des Abkommens vom 21. November 2001 über Handel und wirtschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Jugoslawien |  | 2007-07-10 | 2007-07-10 ([AS 2008 1755](https://fedlex.data.admin.ch/eli/oc/2008/258)) |
 | [0.946.295.741](0.946.295.741%20Abkommen%20mit%20der%20Volksrepublik%20Mosambik%20%C3%BCber%20den%20Handelsverkehr%20und%20die%20wirtschaftliche%E2%80%A6%20%281979%29.md) | Abkommen vom 22. Oktober 1979 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Mosambik über den Handelsverkehr und die wirtschaftliche Zusammenarbeit |  | 1980-09-30 | 1980-09-30 ([AS 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
 | [0.946.295.891](0.946.295.891%20Abkommen%20%C3%BCber%20den%20Handel%2C%20die%20Investitionen%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Abkommen vom 28. März 1962 über den Handel, die Investitionen und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Niger (mit Briefwechsel) |  | 1962-11-17 | 1962-11-17 ([AS 1963 45](https://fedlex.data.admin.ch/eli/oc/1963/45_45_45)) |
 | [0.946.296.142](0.946.296.142%20Handelsvereinbarung%20mit%20Neuseeland%20%281938%29.md) | Handelsvereinbarung vom 5. Mai 1938 zwischen der Schweiz und Neuseeland |  | 1938-05-05 | 1938-05-05 ([AS 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
