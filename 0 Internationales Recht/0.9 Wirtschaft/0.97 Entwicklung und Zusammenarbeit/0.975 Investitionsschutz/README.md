@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
+![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
 
 ## Erlasse
 
@@ -62,6 +62,7 @@
 | [0.975.256.3](0.975.256.3%20Abkommen%20mit%20den%20Vereinigten%20Mexikanischen%20Staaten%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%E2%80%A6%20%281995%29.md) | Abkommen vom 10. Juli 1995 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten über die Förderung und den gegenseitigen Schutz von Investitionen (mit Anhängen und Prot.) |  | 1996-03-14 | 1996-03-14 ([AS 2012 681](https://fedlex.data.admin.ch/eli/oc/2012/103)) |
 | [0.975.256.5](0.975.256.5%20Abkommen%20mit%20der%20Republik%20Moldau%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281995%29.md) | Abkommen vom 30. November 1995 zwischen der Schweizerischen Eidgenossenschaft und der Republik Moldau über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1996-11-29 | 1996-11-29 ([AS 1998 2595](https://fedlex.data.admin.ch/eli/oc/1998/2595_2595_2595)) |
 | [0.975.257.2](0.975.257.2%20Abkommen%20mit%20der%20Mongolei%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%20von%20Investitionen%20%281997%29.md) | Abkommen vom 29. Januar 1997 zwischen der Schweizerischen Eidgenossenschaft und der Mongolei über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1999-09-09 | 1999-09-09 ([AS 2001 2475](https://fedlex.data.admin.ch/eli/oc/2001/363)) |
+| [0.975.257.3](0.975.257.3%20Abkommen%20mit%20Serbien%20und%20Montenegro%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%282005%29.md) | Abkommen vom 7. Dezember 2005 zwischen der Schweizerischen Eidgenossenschaft und Serbien und Montenegro über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2007-07-11 | 2007-07-11 ([AS 2007 3957](https://fedlex.data.admin.ch/eli/oc/2007/529)) |
 | [0.975.257.4](0.975.257.4%20Abkommen%20mit%20der%20Republik%20Mosambik%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%282002%29.md) | Abkommen vom 29. November 2002 zwischen der Schweizerischen Eidgenossenschaft und der Republik Mosambik über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2004-07-29 | 2004-07-29 ([AS 2005 1013](https://fedlex.data.admin.ch/eli/oc/2005/121)) |
 | [0.975.257.7](0.975.257.7%20Abkommen%20mit%20der%20Republik%20Namibia%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 1. August 1994 zwischen der Schweizerischen Eidgenossenschaft und der Republik Namibia über die Förderung und den gegenseitigen Schutz von Investitionen (mit Prot.) |  | 2000-04-26 | 2000-04-26 ([AS 2003 1551](https://fedlex.data.admin.ch/eli/oc/2003/243)) |
 | [0.975.258.5](0.975.258.5%20Abkommen%20mit%20der%20Republik%20Nicaragua%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281998%29.md) | Abkommen vom 30. November 1998 zwischen der Schweizerischen Eidgenossenschaft und der Republik Nicaragua über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2000-05-02 | 2000-05-02 ([AS 2001 2317](https://fedlex.data.admin.ch/eli/oc/2001/337)) |
