@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [734.42](734.42%20Verordnung%20%C3%BCber%20elektrische%20Anlagen%20von%20Bahnen%20%28VEAB%29.md) | Verordnung vom 5. Dezember 1994 über elektrische Anlagen von Bahnen (VEAB) | VEAB | 1995-01-01 | 2000-03-01 ([AS 2000 741](https://fedlex.data.admin.ch/eli/oc/2000/124)) |
 | [734.5](734.5%20Verordnung%20%C3%BCber%20die%20elektromagnetische%20Vertr%C3%A4glichkeit%20%28VEMV%29.md) | Verordnung vom 9. April 1997 über die elektromagnetische Verträglichkeit (VEMV) | VEMV | 1997-05-01 | 2001-01-01 ([AS 2000 3012](https://fedlex.data.admin.ch/eli/oc/2000/546)) |
 | [734.6](734.6%20Verordnung%20%C3%BCber%20Ger%C3%A4te%20und%20Schutzsysteme%20zur%20Verwendung%20in%20explosionsgef%C3%A4hrdeten%20Bereichen%20%28VGSEB%29.md) | Verordnung vom 2. März 1998 über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen (VGSEB) | VGSEB | 1998-04-01 | 2000-03-01 ([AS 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
+| [734.7](734.7%20Bundesgesetz%20%C3%BCber%20die%20Stromversorgung%20%28Stromversorgungsgesetz%2C%20StromVG%29.md) | Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG) | StromVG | 2007-07-15 | 2007-07-15 ([AS 2007 3425](https://fedlex.data.admin.ch/eli/oc/2007/418)) |
