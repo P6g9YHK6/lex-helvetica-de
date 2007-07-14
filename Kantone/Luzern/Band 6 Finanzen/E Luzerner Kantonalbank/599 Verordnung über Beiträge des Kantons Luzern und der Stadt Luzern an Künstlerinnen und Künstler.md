@@ -3,218 +3,224 @@ canton: "LU"
 nr: "599"
 title: "Verordnung über Beiträge des Kantons Luzern und der Stadt Luzern an Künstlerinnen und Künstler"
 link: "https://www.lexfind.ch/fe/de/tol/9826"
-version_date: "2003-07-01"
+version_date: "2007-07-15"
 type: "Verordnung"
 in_force_since: "2003-07-01"
 source_format: "pdf"
 ---
 
-# Verordnung über Beiträge des Kantons Luzern und der Stadt Luzern an Künstlerinnen und Künstler
+# Nr. 599 Verordnung über Beiträge des Kantons Luzern und der Stadt Luzern an Künstlerinnen und Künstler
 
-## vom 23. Mai 1995*
+## vom 23. Mai 1995 (Stand 15. Juli 2007)
 
-## Der Regierungsrat des Kantons Luzern
+Der Regierungsrat des Kantons Luzern und der Stadtrat von Luzern,
 
-## und
+gestützt auf § 6 des Kulturförderungsgesetzes vom 13. September 1994[^vom_23_mai_1995_stand_15_juli_2007-1] und auf Artikel 40 Ziffer 2 der Gemeindeordnung der Stadt Luzern vom 7. Februar 1971, auf Antrag des Erziehungsdepartementes und der Direktion für Allgemeine Verwaltung,
 
-## der Stadtrat von Luzern,
+beschliessen:
 
-## gestützt auf § 6 des Kulturförderungsgesetzes vom 13. September 1994 1 und auf Artikel 40 Ziffer 2 der Gemeindeordnung der Stadt Luzern vom 7. Februar 1971,
+[^vom_23_mai_1995_stand_15_juli_2007-1]: SRL Nr. 402 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 1995 194 
 
-## auf Antrag des Erziehungsdepartementes und der Direktion für Allgemeine Verwaltung,
+### 1 Zweck
 
-## beschliessen:
+#### §
 
-## I. Zweck
+1 Grundsatz
 
-### § 1 Grundsatz <a id="art-1"></a>
+<sup>1</sup> Der Kanton Luzern und die Stadt Luzern fördern gemeinsam Künstlerinnen und Künstler durch Beiträge, die jährlich im Rahmen von Wettbewerben vergeben werden.
 
-### 1 Der Kanton Luzern und die Stadt Luzern fördern gemeinsam Künstlerinnen und Künstler durch Beiträge, die jährlich im Rahmen von Wettbewerben vergeben werden.
+<sup>2</sup> Die verschiedenen künstlerischen Sparten sind angemessen zu berücksichtigen.
 
-### 2 Die verschiedenen künstlerischen Sparten sind angemessen zu berücksichtigen.
+### 2 Organisation
 
-## II. Organisation
+#### §
 
-### § 2 Wettbewerbskommission <a id="art-2"></a>
+2 Wettbewerbskommission
 
-### 1 Die Wettbewerbskommission hat elf Mitglieder.
+<sup>1</sup> Die Wettbewerbskommission hat elf Mitglieder.
 
-### 2 Der Regierungsrat wählt sechs und der Stadtrat drei Mitglieder für eine ordentliche Amtsdauer von vier Jahren. Eine einmalige Wiederwahl ist möglich.
+<sup>2</sup> Der Regierungsrat wählt sechs und der Stadtrat drei Mitglieder für eine ordentliche Amtsdauer von vier Jahren. Eine einmalige Wiederwahl ist möglich. 2
 
-### 3 Die Kulturbeauftragten von Stadt und Kanton gehören der Wettbewerbskommission von Amtes wegen an.
+<sup>3</sup> Die Kulturbeauftragten von Stadt und Kanton gehören der Wettbewerbskommission von Amtes wegen an.
 
-### 4 Regierungsrat und Stadtrat wählen gemeinsam die Vorsitzende oder den Vorsitzenden der Wettbewerbskommission.
+<sup>4</sup> Regierungsrat und Stadtrat wählen gemeinsam die Vorsitzende oder den Vorsitzenden der Wettbewerbskommission.
 
-#### § 3 Aufgaben der Wettbewerbskommission <a id="art-3"></a>
+#### §
 
-## Die Wettbewerbskommission
+3 Aufgaben der Wettbewerbskommission
 
-## a. bezeichnet die künstlerischen Sparten, in welchen die Wettbewerbe ausgeschrieben werden,
+<sup>1</sup> Die Wettbewerbskommission a. bezeichnet die künstlerischen Sparten, in welchen die Wettbewerbe ausgeschrieben werden, b. bestimmt die Kommissionsausschüsse und wählt deren Mitglieder und Vorsitzende, c. beantragt die Wahl der Jurymitglieder, d. schreibt die Wettbewerbe aus und führt sie durch, e. erlässt Weisungen für die Durchführung der Wettbewerbe, f. verwaltet den Wettbewerbsfonds, g. bestimmt in Absprache mit den Ausschüssen die für die Durchführung der Wettbewerbe in den einzelnen künstlerischen Sparten verfügbaren Beträge, h. organisiert die Übergabefeiern.
 
-## b. bestimmt die Kommissionsausschüsse und wählt deren Mitglieder und Vorsitzende,
+#### §
 
-## c. beantragt die Wahl der Jurymitglieder,
+4 Kommissionsausschüsse
 
-## d. schreibt die Wettbewerbe aus und führt sie durch,
+<sup>1</sup> Einem Kommissionsausschuss gehören mindestens zwei Mitglieder der Wettbewerbskommission und eine bis drei weitere Fachpersonen an.
 
-## e. erlässt Weisungen für die Durchführung der Wettbewerbe,
+<sup>2</sup> Eine Fachperson darf höchstens vier Jahre hintereinander dem gleichen Ausschuss angehören.
 
-## f. verwaltet den Wettbewerbsfonds,
+<sup>3</sup> Eines der beiden Ausschuss-Mitglieder, die der Wettbewerbskommission angehören, wird von der Wettbewerbskommission mit dem Ausschuss-Vorsitz betraut und begleitet die Arbeit der Jury.
 
-## g. bestimmt in Absprache mit den Ausschüssen die für die Durchführung der Wettbewerbe in den einzelnen künstlerischen Sparten verfügbaren Beträge,
+#### §
 
-## h. organisiert die Übergabefeiern.
+5 Aufgaben der Kommissionsausschüsse
 
-### § 4 Kommissionsausschüsse <a id="art-4"></a>
+<sup>1</sup> Die Kommissionsausschüsse bearbeiten die fachlichen Fragen, die sich bei der Durchführung der Wettbewerbe stellen.
 
-### 1 Einem Kommissionsausschuss gehören mindestens zwei Mitglieder der Wettbewerbskommission und eine bis drei weitere Fachpersonen an.
+<sup>2</sup> Sie stellen der Wettbewerbskommission Antrag a. für die Wahl der Jurymitglieder, b. für die Ausschreibung und Durchführung der Wettbewerbe, c. für Weisungen zur Durchführung der Wettbewerbe, d. auf Bewilligung der zur Durchführung der Wettbewerbe in den einzelnen künstlerischen Sparten erforderlichen Beträge. 3
 
-### 2 Eine Fachperson darf höchstens vier Jahre hintereinander dem gleichen Ausschuss angehören.
+#### §
 
-### 3 Eines der beiden Ausschuss-Mitglieder, die der Wettbewerbskommission angehören, wird von der Wettbewerbskommission mit dem Ausschuss-Vorsitz betraut und begleitet die Arbeit der Jury.
+6 Zusammensetzung und Aufgabe der Jurys
 
-#### § 5 Aufgaben der Kommissionsausschüsse <a id="art-5"></a>
+<sup>1</sup> Regierungsrat und Stadtrat wählen auf Antrag der Wettbewerbskommission die Jurys für die einzelnen künstlerischen Sparten.
 
-### 1 Die Kommissionsausschüsse bearbeiten die fachlichen Fragen, die sich bei der Durchführung der Wettbewerbe stellen.
+<sup>2</sup> Die Jurys bestehen aus drei oder fünf Mitgliedern. Künstlerinnen und Künstler sowie Persönlichkeiten aus der Kulturvermittlung, der Kulturwissenschaft und der Kulturpädagogik sollen darin in einem ausgewogenen Verhältnis vertreten sein. Die Mehrheit der Mitglieder soll ihren Wirkungsort ausserhalb des Kantons Luzern haben.
 
-### 2 Sie stellen der Wettbewerbskommission Antrag
+<sup>3</sup> Eine Person darf in der Regel höchstens zweimal hintereinander der Jury einer Sparte angehören. Nach einmaligem Pausieren ist eine erneute Wahl möglich.
 
-## a. für die Wahl der Jurymitglieder,
+<sup>4</sup> Die Jurys konstituieren sich selber.
 
-## b. für die Ausschreibung und Durchführung der Wettbewerbe,
+<sup>5</sup> Die Jurys beurteilen die Wettbewerbsarbeiten und sprechen die Werkbeiträge zu.
 
-## c. für Weisungen zur Durchführung der Wettbewerbe,
+#### §
 
-## d. auf Bewilligung der zur Durchführung der Wettbewerbe in den einzelnen künstlerischen Sparten erforderlichen Beträge.
+7 Geschäftsstelle
 
-### § 6 Zusammensetzung und Aufgabe der Jurys <a id="art-6"></a>
+<sup>1</sup> Geschäftsstelle ist die Abteilung Kultur- und Jugendförderung des Bildungs- und Kulturdepartementes[^x-1].
 
-### 1 Regierungsrat und Stadtrat wählen auf Antrag der Wettbewerbskommission die Jurys für die einzelnen künstlerischen Sparten.
+[^x-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
 
-### 2 Die Jurys bestehen aus drei oder fünf Mitgliedern. Künstlerinnen und Künstler sowie Persönlichkeiten aus
+### 3 Wettbewerbe und Beiträge
 
-## der Kulturvermittlung, der Kulturwissenschaft und der Kulturpädagogik sollen darin in einem ausgewogenen Verhältnis vertreten sein. Die Mehrheit der Mitglieder soll ihren Wirkungsort ausserhalb des Kantons Luzern haben.
+#### §
 
-### 3 Eine Person darf in der Regel höchstens zweimal hintereinander der Jury einer Sparte angehören. Nach einmaligem Pausieren ist eine erneute Wahl möglich.
+8 Werkbeiträge
 
-### 4 Die Jurys konstituieren sich selber.
+<sup>1</sup> Im Rahmen der Wettbewerbe werden Werkbeiträge vergeben.
 
-### 5 Die Jurys beurteilen die Wettbewerbsarbeiten und sprechen die Werkbeiträge zu.
+<sup>2</sup> Ein Werkbeitrag soll eine spürbare finanzielle Hilfe bieten, um ein Werk auszuarbeiten oder die künstlerische Tätigkeit weiterzuentwickeln. Er beträgt in der Regel mindestens 15 000 Franken und höchstens 30 000 Franken. *
 
-#### § 7 Geschäftsstelle <a id="art-7"></a>
+#### §
 
-## Geschäftsstelle ist die Abteilung Kultur und Jugendförderung des Bildungs- und Kulturdepartementes 2 .
+9 Teilnahmeberechtigung
 
-## III. Wettbewerbe und Beiträge
+<sup>1</sup> Am Wettbewerb können teilnehmen a. Personen, die seit mindestens zwei Jahren ununterbrochen im Kanton Luzern wohnen, oder b. Personen, die durch ihr Werk, ihre Tätigkeit oder in anderer Weise mit dem künstlerischen Leben im Kanton Luzern in besonderer Beziehung stehen.
 
-### § 8 Werkbeiträge <a id="art-8"></a>
+<sup>2</sup> Von der Teilnahme am Wettbewerb ausgeschlossen sind Personen, die in einer Grundausbildung der entsprechenden Sparte stehen. *
 
-### 1 Im Rahmen der Wettbewerbe werden Werkbeiträge vergeben.
+<sup>3</sup> Die Teilnahme am Wettbewerb unter einem Decknamen ist unzulässig. 4
 
-### 2 Ein Werkbeitrag soll eine spürbare finanzielle Hilfe bieten, um ein Werk auszuarbeiten oder die künstlerische Tätigkeit weiterzuentwickeln. Er beträgt in der Regel mindestens 8000 Franken und höchstens
+<sup>4</sup> Die Mitglieder der Wettbewerbskommission, der Ausschüsse oder der Jurys sind von der Teilnahme am Wettbewerb ausgeschlossen.
 
-### 30000 Franken.
+<sup>5</sup> Die Wettbewerbskommission kann in ihren Weisungen für bestimmte Sparten weitere Teilnahmebedingungen festlegen.
 
-#### § 9 Teilnahmeberechtigung <a id="art-9"></a>
+#### §
 
-### 1 Am Wettbewerb können teilnehmen
+10 Künstlergruppen
 
-## a. Personen, die seit mindestens zwei Jahren ununterbrochen im Kanton Luzern wohnen, oder
+<sup>1</sup> Künstlergruppen sind teilnahmeberechtigt, sofern ihr Arbeits- und Produktionsstandort seit mindestens zwei Jahren zur Hauptsache im Kanton Luzern liegt.
 
-## b. Personen, die durch ihr Werk, ihre Tätigkeit oder in anderer Weise mit dem künstlerischen Leben im Kanton Luzern in besonderer Beziehung stehen.
+#### §
 
-### 2 Von der Teilnahme am Wettbewerb ausgeschlossen sind Personen, die in einer Grund- oder Fachausbildung stehen.
+11 Begründung der Teilnahmeberechtigung
 
-### 3 Die Teilnahme am Wettbewerb unter einem Decknamen ist unzulässig.
+<sup>1</sup> Die Teilnahmeberechtigung ist in den eingereichten Wettbewerbsunterlagen zu begründen.
 
-### 4 Die Mitglieder der Wettbewerbskommission, der Ausschüsse oder der Jurys sind von der Teilnahme am Wettbewerb ausgeschlossen.
+#### §
 
-### 5 Die Wettbewerbskommission kann in ihren Weisungen für bestimmte Sparten weitere Teilnahmebedingungen festlegen.
+12 Entscheid über die Teilnahmeberechtigung
 
-#### § 10 Künstlergruppen <a id="art-10"></a>
+<sup>1</sup> Im Zweifelsfall entscheidet der zuständige Kommissionsausschuss zusammen mit dem oder der Vorsitzenden der Wettbewerbskommission über die Teilnahmeberechtigung.
 
-## Künstlergruppen sind teilnahmeberechtigt, sofern ihr Arbeits- und Produktionsstandort seit mindestens zwei Jahren zur Hauptsache im Kanton Luzern liegt.
+#### §
 
-### § 11 Begründung der Teilnahmeberechtigung <a id="art-11"></a>
+13 Zusprache der Werkbeiträge
 
-## Die Teilnahmeberechtigung ist in den eingereichten Wettbewerbsunterlagen zu begründen.
+<sup>1</sup> Die Jurys sprechen die Werkbeiträge mit einfachem Mehr zu. Bei Stimmengleichheit hat der oder die Vorsitzende den Stichentscheid.
 
-### § 12 Entscheid über die Teilnahmeberechtigung <a id="art-12"></a>
+<sup>2</sup> Für besondere Fragen können die Jurys zusätzliche Fachleute beiziehen.
 
-## Im Zweifelsfall entscheidet der zuständige Kommissionsausschuss zusammen mit dem oder der Vorsitzenden der Wettbewerbskommission über die Teilnahmeberechtigung.
+<sup>3</sup> Die Vorsitzenden der Kommissionsausschüsse nehmen an den Sitzungen der Jury mit beratender Stimme teil.
 
-### § 13 Zusprache der Werkbeiträge <a id="art-13"></a>
+<sup>4</sup> Die Zusprachen der Jurys sind nicht anfechtbar.
 
-### 1 Die Jurys sprechen die Werkbeiträge mit einfachem Mehr zu. Bei Stimmengleichheit hat der oder die Vorsitzende den Stichentscheid.
+<sup>5</sup> Die Jurys begründen die Zusprachen mit je einer schriftlichen Laudatio.
 
-### 2 Für besondere Fragen können die Jurys zusätzliche Fachleute beiziehen.
+#### §
 
-### 3 Die Vorsitzenden der Kommissionsausschüsse nehmen an den Sitzungen der Jury mit beratender Stimme teil.
+14 Gastbeiträge
 
-### 4 Die Zusprachen der Jurys sind nicht anfechtbar.
+<sup>1</sup> Gastbeiträge können auf Antrag der Jurys ausserhalb des Wettbewerbs Personen zugesprochen werden, die mit ihrem Werk, ihrer Tätigkeit oder sonstwie zum kulturellen Leben des Kantons Luzern in besonderer Weise beitragen.
 
-### 5 Die Jurys begründen die Zusprachen mit je einer schriftlichen Laudatio.
+<sup>2</sup> Ein Gastbeitrag beträgt höchstens 15 000 Franken.
 
-#### § 14 Gastbeiträge <a id="art-14"></a>
+<sup>3</sup> Pro Jahr darf insgesamt höchstens ein Gastbeitrag ausgerichtet werden.
 
-### 1 Gastbeiträge können auf Antrag der Jurys ausserhalb des Wettbewerbs Personen zugesprochen werden, die mit ihrem Werk, ihrer Tätigkeit oder sonstwie zum kulturellen Leben des Kantons Luzern in besonderer Weise beitragen.
+<sup>4</sup> Über die Vergabe eines Gastbeitrags entscheidet die Wettbewerbskommission mit einfachem Mehr. Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid. 5
 
-### 2 Ein Gastbeitrag beträgt höchstens 15000 Franken.
+#### §
 
-### 3 Pro Jahr darf insgesamt höchstens ein Gastbeitrag ausgerichtet werden.
+15 Ausschluss eines Rechtsanspruchs
 
-### 4 Über die Vergabe eines Gastbeitrags entscheidet die Wettbewerbskommission mit einfachem Mehr. Bei
+<sup>1</sup> Es besteht kein Rechtsanspruch auf Werk- oder Gastbeiträge.
 
-## Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid.
+### 4 Finanzierung
 
-### § 15 Ausschluss eines Rechtsanspruchs <a id="art-15"></a>
+#### §
 
-## Es besteht kein Rechtsanspruch auf Werk- oder Gastbeiträge.
+16 Wettbewerbsfonds
 
-## IV. Finanzierung
+<sup>1</sup> Es besteht ein Wettbewerbsfonds, der von Kanton und Stadt mit jährlich mindestens insgesamt 216 666 Franken gespeist wird.
 
-### § 16 Wettbewerbsfonds <a id="art-16"></a>
+<sup>2</sup> Der Wettbewerbsfonds wird zu 60 Prozent vom Kanton Luzern und zu 40 Prozent von der Stadt Luzern gespeist.
 
-### 1 Es besteht ein Wettbewerbsfonds, der von Kanton und Stadt mit jährlich mindestens insgesamt 21 6666 Franken gespeist wird.
+<sup>3</sup> Vorbehalten bleibt die Bewilligung der erforderlichen Kredite in den Voranschlägen des Kantons Luzern und der Stadt Luzern.
 
-### 2 Der Wettbewerbsfonds wird zu 60 Prozent vom Kanton Luzern und zu 40 Prozent von der Stadt Luzern gespeist.
+<sup>4</sup> Aus dem Wettbewerbsfonds werden die Beiträge und die übrigen Aufwendungen im Zusammenhang mit der Durchführung der Wettbewerbe bestritten.
 
-### 3 Vorbehalten bleibt die Bewilligung der erforderlichen Kredite in den Voranschlägen des Kantons Luzern und der Stadt Luzern.
+<sup>5</sup> Nicht ausgeschöpfte Mittel werden zweckgebunden zurückgestellt.
 
-### 4 Aus dem Wettbewerbsfonds werden die Beiträge und die übrigen Aufwendungen im Zusammenhang mit der Durchführung der Wettbewerbe bestritten.
+<sup>6</sup> Fondseinlagen Dritter sind zulässig.
 
-### 5 Nicht ausgeschöpfte Mittel werden zweckgebunden zurückgestellt.
+#### §
 
-### 6 Fondseinlagen Dritter sind zulässig.
+17 Entschädigungen
 
-#### § 17 Entschädigungen <a id="art-17"></a>
+<sup>1</sup> Die Mitglieder der Wettbewerbskommission und der Ausschüsse werden nach der Verordnung über Vergütungen im Erziehungswesen des Kantons Luzern[^x-2] aus dem Wettbewerbsfonds entschädigt.
 
-## Die Mitglieder der Wettbewerbskommission und der Ausschüsse werden nach der Verordnung über Vergütungen im Erziehungswesen des Kantons Luzern 3 aus dem Wettbewerbsfonds entschädigt.
+[^x-2]: SRL Nr. 91
 
-## V. Schlussbestimmungen
+### 5 Schlussbestimmungen
 
-### § 18 Aufhebung bisherigen Rechts <a id="art-18"></a>
+#### §
 
-## Das Reglement über Beiträge an Kulturschaffende durch den Kanton Luzern und die Stadt Luzern vom 2. Mai 1989 4 wird aufgehoben.
+18 Aufhebung bisherigen Rechts
 
-### § 19 Inkrafttreten <a id="art-19"></a>
+<sup>1</sup> Das Reglement über Beiträge an Kulturschaffende durch den Kanton Luzern und die Stadt Luzern vom 2. Mai 1989[^x-3] wird aufgehoben.
 
-## Die Verordnung tritt am 1. Juli 1995 in Kraft. Sie ist zu veröffentlichen.
+[^x-3]: G 1989 230 (SRL Nr. 599)
 
-## Luzern, 23. Mai 1995 Luzern, den 24. Mai 1995
+#### §
 
-## Im Namen des Regierungsrates Im Namen des Stadtrates von Luzern
+19 Inkrafttreten
 
-## Der Schultheiss: Fässler Der Stadtpräsident: Kurzmeyer
+<sup>1</sup> Die Verordnung tritt am 1. Juli 1995 in Kraft. Sie ist zu veröffentlichen. 6
 
-## Der Staatsschreiber: Baumeler Der Stadtschreiber: Göpfert
+Änderungstabelle - nach Paragraf
 
-\* G 1995 194
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 23.05.1995 | 01.07.1995 | Erstfassung | G 1995 194 |
+| § 8 Abs. 2 | 03.07.2007 | 15.07.2007 | geändert | G 2007 284 |
+| § 9 Abs. 2 | 03.07.2007 | 15.07.2007 | geändert | G 2007 284 |
 
-1 SRL Nr. 402
+7
 
-2 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+Änderungstabelle - nach Beschlussdatum
 
-3 SRL Nr. 91
-
-4 G 1989 230 (SRL Nr. 599)
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 23.05.1995 | 01.07.1995 | Erlass | Erstfassung | G 1995 194 |
+| 03.07.2007 | 15.07.2007 | § 8 Abs. 2 | geändert | G 2007 284 |
+| 03.07.2007 | 15.07.2007 | § 9 Abs. 2 | geändert | G 2007 284 |
