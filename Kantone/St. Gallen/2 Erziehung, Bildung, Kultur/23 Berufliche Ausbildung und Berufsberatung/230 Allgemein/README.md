@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [230.3](230.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung) |  | 2006-08-01 | 2006-08-01 |
 | [230.30](230.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20ge%C3%A4nderten%20Interkantonalen%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Regierungsbeschluss über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung) |  | 2006-01-04 | 2006-01-04 |
 | [230.31](230.31%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung) | Diplomanerkennungsvereinbarung | 2007-05-11 | 2007-05-11 |
+| [230.311](230.311%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4tsanerkennungsreglement%2C%20MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen (Maturitätsanerkennungsreglement) | MAR | 2007-08-01 | 2007-08-01 |
 | [230.313](230.313%20Reglement%20%C3%BCber%20die%20Erg%C3%A4nzungspr%C3%BCfung%20f%C3%BCr%20die%20Zulassung%20von%20Inhaberinnen%20und%20Inhabern%20eines%E2%80%A6.md) | Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen |  | 2004-04-01 | 2004-04-01 |
 | [230.327](230.327%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Zusatzausbildungen%20f%C3%BCr%20den%20Lehrberuf.md) | Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf |  | 2007-03-01 | 2007-03-01 |
 | [230.328](230.328%20Richtlinien%20f%C3%BCr%20Weiterbildungsmaster%20%28MAS%29%20in%20der%20Lehrerinnen-%20und%20Lehrerbildung.md) | Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung |  | 2007-03-01 | 2007-03-01 |
