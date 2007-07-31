@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2006-08-01"
+version_date: "2007-08-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -143,7 +143,7 @@ source_format: "pdf"
 
 ### § 10 Besoldung der Stellvertreterinnen und Stellvertreter <a id="art-10"></a>
 
-### 1 Ein Stellvertretungsauftrag ist ein Einsatz für eine an der Arbeitsleistung verhinderte Lehrperson. Bei Stellvertretungsaufträgen, die bis zu vier Monate dauern, richtet sich die Einreihung nach den Absätzen 2 und 3. Bei Stellvertretungsaufträgen, die länger als vier Monate dauern, richtet sich die Einreihung nach § 6. 
+### 1 Ein Stellvertretungsauftrag ist ein Einsatz für eine an der Arbeitsleistung verhinderte Lehrperson. Bei Stellvertretungsaufträgen, die bis zu vier Monate dauern, richtet sich die Einreihung nach den Absätzen 2 und 3. Bei Stellvertretungsaufträgen, die länger als vier Monate dauern, richtet sich die Einreihung nach § 6.
 
 ### 2 Stellvertreterinnen und Stellvertreter mit entsprechendem Lehrdiplom oder der Funktion entsprechender Ausbildung werden eine Lohnklasse, Stellvertreterinnen und Stellvertreter, die über ein Lehrdiplom, aber nicht über die Ausbildung gemäss Funktionsumschreibung verfügen, drei Lohnklassen unterhalb der Lohnklasse der entsprechenden Funktion eingereiht. 
 
@@ -241,9 +241,11 @@ Funktionsgruppe D; Lohnklasse 16 Aufgaben:
 
 ## – Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz: 1
+Fachkompetenz:
 
 ## – Lehrdiplom für den Kindergarten oder Lehrdiplom für den Kindergarten und die Unterstufe der Primarschule
+
+### 2. Strich 1
 
 Lehrperson für die Primarschule
 
@@ -267,9 +269,11 @@ Funktionsgruppe D; Lohnklasse 17 Aufgaben:
 
 ## – Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz: 2
+Fachkompetenz:
 
 ## – Lehrdiplom für die Primarschule oder Lehrdiplom für die Primarstufe (1.–6. Klasse) oder Lehrdiplom für den Kindergarten und die Unterstufe der Primarschule (Einsatz an der 1. und 2. Klasse) oder Lehrdiplom für den Fachbereich (Einsatz im Fachbereich)
+
+### 2. Strich 2
 
 Lehrperson für die Kleinklassen / Sonderschulen auf Primar- und Kindergartenstufe
 
@@ -293,13 +297,15 @@ Funktionsgruppe D; Lohnklasse 19 Aufgaben:
 
 ## – Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz: 3
+Fachkompetenz:
 
 ## – Lehrdiplom für die Primarschule oder Lehrdiplom für den Fachbereich (Einsatz im Fachbereich)
 
 ## und
 
 ## – Zusatzausbildung in Schulischer Heilpädagogik
+
+### 3. Strich 3
 
 Lehrperson für die Sekundarstufe I der Volksschule Lehrperson II für das Untergymnasium
 
@@ -325,15 +331,15 @@ Funktionsgruppe D; Lohnklasse 21 Aufgaben:
 
 ## – Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz: 4
+Fachkompetenz:
 
 ## – Lehrdiplom für die Sekundarstufe I oder Lehrdiplom für den Fachbereich (Einsatz im Fachbereich)
 
 ## – im Sonderschulbereich und Werkschulbereich zusätzlich eine Ausbildung in Schulischer Heilpädagogik
 
-Lehrperson für Integrative Förderung auf Primar- und Kindergartenstufe (gemäss Verordnung über die Förderangebote der Volksschule)
+### 3. Strich 4
 
-Funktionsgruppe D; Lohnklasse 19 Aufgaben:
+Lehrperson für Integrative Förderung auf Primar- und Kindergartenstufe (gemäss Verordnung über die Förderangebote der Volksschule) Funktionsgruppe D; Lohnklasse 19
 
 ## Unterrichten von Lernenden mit besonderem Förderbedarf und Arbeiten mit Klassen im Teamteaching, in Gruppen- oder Einzelunterricht
 
@@ -459,7 +465,9 @@ Fachkompetenz:
 
 ## – eine berufsfeldbezogene Weiterbildung im Umfang eines Nachdiplomkurses
 
-Schulpsychologin/Schulpsychologe Funktionsgruppe D; Lohnklasse 23
+Schulpsychologin/Schulpsychologe
+
+Funktionsgruppe D; Lohnklasse 23 Aufgaben:
 
 ## Erfassen, Abklären und Beurteilen von Lernenden
 
@@ -499,7 +507,9 @@ Funktionsgruppe D; Lohnklasse 19 Aufgaben:
 
 ## – fallbezogenes Administrieren
 
-## – Beraten und Informieren der Erziehungsberechtigten, der Spielgruppen und Kindergärten, der Öffentlichkeit und von Fachstellen (inkl. Prävention)
+## – Beraten und Informieren der Erziehungsberechtigten, der Spielgruppen und Kindergärten, der
+
+## Öffentlichkeit und von Fachstellen (inkl. Prävention)
 
 ## – Zusammenarbeiten mit Lehrpersonen der Kindergartenstufe, Erziehungsberechtigten, schulischen Diensten und Amtsstellen
 
@@ -537,7 +547,9 @@ Fachkompetenz:
 
 ## – gewisse Praxiskenntnisse im Umgang mit Menschen mit einer Behinderung
 
-Lehrperson I für das Untergymnasium Funktionsgruppe D; Lohnklasse 24
+Lehrperson I für das Untergymnasium
+
+Funktionsgruppe D; Lohnklasse 24 Aufgaben:
 
 ## Unterrichten und Führen von Lernenden in der Regel im Klassenunterricht
 
@@ -585,13 +597,13 @@ Funktionsgruppe D; Lohnklasse 22 Aufgaben:
 
 ## – Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz: 5
+Fachkompetenz:
 
 ## – Lehrdiplom für die Sekundarstufe I
 
 ## und
 
-## – Weiterbildung in Beratung und Coaching im Umfang eines Nachdiplomkurses
+## – Weiterbildung in Beratung und Coaching im Umfang eines Nachdiplomkurses 5
 
 Lehrperson für das Obergymnasium und das Kurzzeitgymnasium
 
@@ -653,43 +665,9 @@ Fachkompetenz:
 
 ## – Weiterbildung im Bereich der Erwachsenenbildung
 
-Lehrperson an Seminaren
+## Funktion «Lehrperson an Seminaren» 6
 
-Funktionsgruppe C; Lohnklasse 24 Aufgaben:
-
-## Unterrichten und Führen von Lernenden in der Regel im Klassenunterricht
-
-## – Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
-
-## – Beraten und Begleiten der Lernenden
-
-## – Vorbereiten der Lernenden auf die Berufstätigkeit
-
-## – Beurteilen der Lernenden
-
-## – Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten, Schulen der Zielstufe und Amtsstellen
-
-## – Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
-
-## – Mitarbeiten und Examinieren bei Diplomprüfungen
-
-## – Entwickeln und Evaluieren der eigenen Schule
-
-## – Evaluieren der eigenen Tätigkeit
-
-## – Sichweiterbilden in allen Tätigkeitsbereichen
-
-Fachkompetenz:
-
-## – Hochschulabschluss und Diplom für das Höhere Lehramt oder eine andere fachliche und pädagogische Ausbildung mit gleichem Niveau
-
-## oder
-
-## – Lehrdiplom für die Volksschule und/oder die Sekundarstufe II und fachdidaktische Weiterbildung
-
-Lehrperson für die Berufsfachschule, die Berufsmittelschule und die Fachmittelschule
-
-Funktionsgruppe C; Lohnklasse 24 Aufgaben:
+Lehrperson für die Berufsfachschule, die Berufsmittelschule und die Fachmittelschule Funktionsgruppe C; Lohnklasse 24
 
 ## Unterrichten und Führen von Lernenden in der Regel im Klassenunterricht
 
@@ -719,7 +697,7 @@ Fachkompetenz:
 
 ## – Lehrbefähigung für die Sekundarstufe II oder berufspädagogische Zusatzausbildung
 
-Lehrperson für Instrumentalunterricht und Sologesang an Gymnasien, Seminaren und Fachmittelschulen
+Lehrperson für Instrumentalunterricht und Sologesang an Gymnasien und Fachmittelschulen 7
 
 Funktionsgruppe C/D; Lohnklasse 21 Aufgaben:
 
@@ -777,7 +755,9 @@ Funktionsgruppe B; Lohnklasse 26 Aufgaben:
 
 Fachkompetenz:
 
-## – Lehrdiplom staatlich anerkannter Musikberufsschulen (Hochschulen/Fachhochschulen) oder Lehrdiplom des Schweizerischen Musikpädagogischen Verbandes (SMPV)
+## – Lehrdiplom staatlich anerkannter Musikberufsschulen (Hochschulen/Fachhochschulen) oder Lehrdiplom
+
+## des Schweizerischen Musikpädagogischen Verbandes (SMPV)
 
 ## und
 
@@ -815,9 +795,7 @@ Fachkompetenz:
 
 ## – erwachsenenbildnerische, fachdidaktische oder fachwissenschaftliche bzw. fachliche Weiterbildung
 
-Dozierende/Dozierender an Fachhochschulen Assistenzprofessorin/Assistenzprofessor an der Universität
-
-Funktionsgruppe B; Lohnklasse 28 Aufgaben:
+Dozierende/Dozierender an Fachhochschulen Assistenzprofessorin/Assistenzprofessor an der Universität Funktionsgruppe B; Lohnklasse 28
 
 ## Unterrichten und Führen von Erwachsenen mit Sekundarstufe-II-Abschluss in grösseren Lerngruppen auf Diplomstufe und in der Weiterbildung
 
@@ -859,9 +837,7 @@ Funktionsgruppe B; Lohnklasse 31 Aufgaben:
 
 ## Vertreten des Fachs in Lehre, Forschung und Dienstleistung
 
-–    Lehren und Forschen im Fachgebiet
-
-–    Beraten und Begleiten der Studierenden
+–    Lehren und Forschen im Fachgebiet –    Beraten und Begleiten der Studierenden
 
 –    Anbieten von Dienstleistungen im Fachgebiet für die Öffentlichkeit
 
@@ -881,7 +857,9 @@ Fachkompetenz:
 
 ## und
 
-–    didaktische Qualifikation im Hochschulbereich Schulleiterin/Schulleiter
+–    didaktische Qualifikation im Hochschulbereich
+
+Schulleiterin/Schulleiter
 
 Funktionsgruppe A; Lohnklassen 22–35, individuelle Festlegung Aufgaben:
 
@@ -903,9 +881,11 @@ Fachkompetenz:
 
 ## – Nachdiplomstudium Schulleitung
 
-## Bei der Einreihung werden die Schulstufe, die Grösse der zu leitenden Schule, die Komplexität der Aufgaben und das Schulleitungsmodell berücksichtigt.
+## Bei der Einreihung werden die Schulstufe, die Grösse der zu leitenden Schule, die Komplexität der Aufgaben
 
-## Beträgt der Anteil der Schulleitungsfunktion an den Volksschulen mindestens 75 Prozent eines Vollpensums, wird die Schulleitungstätigkeit und die Lehrtätigkeit gemäss Einreihung als Schulleiterin oder Schulleiter besoldet. 6
+## und das Schulleitungsmodell berücksichtigt.
+
+## Beträgt der Anteil der Schulleitungsfunktion an den Volksschulen mindestens 75 Prozent eines Vollpensums, wird die Schulleitungstätigkeit und die Lehrtätigkeit gemäss Einreihung als Schulleiterin oder Schulleiter besoldet. 8 
 
 Lehrperson im Weiterbildungsbereich
 
@@ -931,6 +911,22 @@ Fachkompetenz:
 
 ## – abhängig vom Unterrichtsfach und -niveau des Kurses/Lehrganges
 
+### 1 Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+
+### 2 Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+
+### 3 Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+
+### 4 Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+
+### 5 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+
+### 6 Aufgehoben durch Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 175).
+
+### 7 Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 175).
+
+### 8 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
+
 ## Anhang 2
 
 ## Funktionszulagen und besondere Entschädigungen
@@ -945,9 +941,7 @@ Fachkompetenz:
 
 ## Die Funktionszulagen betragen für:
 
-## Sonderfunktionen an Kantonsschulen
-
-## und Seminaren pro Klasse und Jahr Fr. 1350.–
+## Sonderfunktionen an Kantonsschulen pro Klasse und Jahr Fr. 1350.– 1
 
 ## Sonderfunktionen an Berufsfachschulen pro Klasse und Jahr Fr. 675.–
 
@@ -959,6 +953,8 @@ Fachkompetenz:
 
 ## Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht zugemutet werden kann. Das Amt für Volksschulbildung erlässt Weisungen.
 
+### 1 Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G2007 175)
+
 Tabelle der Änderungen der Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 17. Juni 2005 (G 2005 153)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
@@ -966,3 +962,4 @@ Tabelle der Änderungen der Besoldungsverordnung für die Lehrpersonen und die F
 | Änderung | Jahrgang | Jahrgang | Änderung |
 | Seite | Seite |
 | 1. | Änderung | 11. 4. 06 | — | G 2006 94 | Anhang 1 | geändert |
+| 2. | Änderung | 29. 5. 07 | — | G 2007 175 | Anhänge 1 und 2 | geändert |

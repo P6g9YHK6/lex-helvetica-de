@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2007-07-01"
+version_date: "2007-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -895,7 +895,7 @@ Stellungnahme der Dienststelle Personal vor personalrechtlichen Entscheiden
 
 ### 3 Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. 23 
 
-### 4 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen vom 23. März 1999 24 , darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. 23 
+### 4 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005 24 , darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. 24a 
 
 #### § 80 Entlastungen <a id="art-80"></a>
 
@@ -1027,6 +1027,8 @@ Stellungnahme der Dienststelle Personal vor personalrechtlichen Entscheiden
 
 24 SRL Nr. 74
 
+24a Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
+
 25 SRL Nr. 497
 
 26 SRL Nr. 854a
@@ -1045,7 +1047,7 @@ Stellungnahme der Dienststelle Personal vor personalrechtlichen Entscheiden
 
 ## Die wöchentliche Unterrichtsverpflichtung beträgt für
 
-## – Lehrpersonen für den Kindergarten 29 Lektionen zu 45 Minuten – Lehrpersonen für die Primarstufe 29 Lektionen zu 45 (inkl. Lehrpersonen für die Minuten Kleinklassen und Sonderschulen) – Lehrpersonen für die Sekundarstufe 28 Lektionen zu 45 I (inkl. Lehrpersonen für die Werk- Minuten und Sonderschulen) – Lehrpersonen für das Fach Sport 29 Lektionen zu 45 Minuten – Lehrpersonen in Halbklassen-, 29 Lektionen zu 45 Minuten 2 Gruppen- und Einzelunterricht für die Fächer Technisches Gestalten und Hauswirtschaft – Lehrpersonen in Halbklassen-, 29 Lektionen zu 45 Gruppen- und Einzelunterricht Minuten – Lehrpersonen für Integrative 29 Lektionen zu 45 Förderung auf Primar- und Minuten Kindergartenstufe und auf Sekundarstufe I – Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.
+## – Lehrpersonen für den Kindergarten 29 Lektionen zu 45 Minuten – Lehrpersonen für die Primarstufe 29 Lektionen zu 45 (inkl. Lehrpersonen für die Minuten Kleinklassen und Sonderschulen) – Lehrpersonen für die Sekundarstufe 28 Lektionen zu 45 I (inkl. Lehrpersonen für die Werk- Minuten und Sonderschulen) – Lehrpersonen für das Fach Sport 29 Lektionen zu 45 Minuten – Lehrpersonen in 29 Lektionen zu 45 Minuten 2 Halbklassenunterricht für die Fächer Technisches Gestalten und Hauswirtschaft – Lehrpersonen in Gruppen- und 29 Lektionen zu 45 Einzelunterricht Minuten 2 – Lehrpersonen für Integrative 29 Lektionen zu 45 Förderung auf Primar- und Minuten Kindergartenstufe und auf Sekundarstufe I – Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.
 
 ## Entlastung für Klassenlehrpersonen 1 Lektion pro Woche
 
@@ -1063,7 +1065,11 @@ Stellungnahme der Dienststelle Personal vor personalrechtlichen Entscheiden
 
 ## Die wöchentliche Unterrichtsverpflichtung beträgt für
 
-## – Lehrpersonen in den Fächern 33<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Instrumentalunterricht und Minuten Sologesang an Gymnasien – Lehrpersonen in den Fächern 31<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Instrumentalunterricht und Minuten Sologesang an Seminaren, an Gymnasien mit Schwerpunkt-, Ergänzungs- oder Grundlagenfach Musik im Hinblick auf die Musikmatura – Lehrpersonen für den Unterricht in 27<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Brückenangeboten Minuten – Lehrpersonen für das Fach Sport an 25<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Gymnasien, Fachmittelschulen und Minuten Berufsfachschulen – Lehrpersonen für die Fächer Sport 24<sup>1</sup>/<sup>2</sup> Lektionen zu 45 und Werken an Seminaren Minuten – Lehrpersonen an Berufsfachschulen 24<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten – Lehrpersonen an 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Berufsmittelschulen Minuten – Lehrpersonen an Fachmittelschulen 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten – Lehrpersonen an Gymnasien 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten – Lehrpersonen an Seminaren für 22<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Primarlehrpersonen Minuten – Lehrpersonen an der 20<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Maturitätsschule für Erwachsene Minuten
+## – Lehrpersonen in den Fächern 33<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Instrumentalunterricht und Minuten Sologesang an Gymnasien – Lehrpersonen in den Fächern 31<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Instrumentalunterricht und Minuten 5 Sologesang an Gymnasien mit Schwerpunkt-, Ergänzungs- oder Grundlagenfach Musik im Hinblick auf die Musikmatura – Lehrpersonen für den Unterricht in 28 Lektionen zu 45 Minuten 5 Brückenangeboten – Lehrpersonen für das Fach Sport an 25<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Gymnasien, Fachmittelschulen und Minuten Berufsfachschulen
+
+### 5. Strich 5 – Lehrpersonen an Berufsfachschulen 24<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten – Lehrpersonen an 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Berufsmittelschulen Minuten – Lehrpersonen an Fachmittelschulen 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten – Lehrpersonen an Gymnasien 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten
+
+### 10. Strich 5 – Lehrpersonen an der 20<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Maturitätsschule für Erwachsene Minuten
 
 ## Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
@@ -1087,11 +1093,13 @@ Stellungnahme der Dienststelle Personal vor personalrechtlichen Entscheiden
 
 ### 1 Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
 
-### 2 Eingefügt durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+### 2 Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
 
 ### 3 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 
 ### 4 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+
+### 5 Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173), wurden die Striche 2 und 3 neu gefasst und die Striche 5 und 10 aufgehoben.
 
 Anhang 2
 
@@ -1198,3 +1206,4 @@ eingefügt
 | 7. | Änderung | 1. 12. 06 | — | G 2006 377 | § 41 | geändert |
 |---|---|---|---|---|---|---|
 | 8. | Änderung | 15. 5. 07 | — | G 2007 57 | §§ 44, 45 | geändert |
+| 9. | Änderung | 29. 5. 07 | — | G 2007 173 | § 79, Anhang 1 | geändert |
