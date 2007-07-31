@@ -3,7 +3,7 @@ canton: "LU"
 nr: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/438"
-version_date: "2006-08-01"
+version_date: "2007-08-01"
 type: "Reglement"
 adopted: "2004-12-14"
 in_force_since: "2006-08-01"
@@ -16,7 +16,7 @@ vom 14. Dezember 2004<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 <sup>1</sup>  , <sup>1a</sup>
+gestützt auf §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 <sup>1</sup>   , <sup>1a</sup>
 
 auf Antrag des Bildungs- und Kulturdepartementes,
 
@@ -44,11 +44,11 @@ b.   mit dem Fachmaturitätszeugnis oder dem Berufsmaturitätszeugnis unter Vorb
 
 ## § 2 <sup>3</sup> Fachmittelschulangebot <a id="art-2"></a>
 
-Im Kanton Luzern bestehen Fachmittelschulen in Sursee und Baldegg (Träger: Kanton Luzern) und Luzern (Trägerin: Stadt Luzern).
+Der Kanton Luzern führt Fachmittelschulen in Baldegg, Luzern und Sursee.
 
 ## § 3 Rechtsverweis <a id="art-3"></a>
 
-<sup>1</sup> Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren <sup>4</sup>   (EDK-Reglement). Wo es die Abschlüsse erfordern, kommt das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 <sup>5</sup>   zur Anwendung.
+<sup>1</sup> Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren <sup>4</sup>    (EDK-Reglement). Wo es die Abschlüsse erfordern, kommt das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 <sup>5</sup>    zur Anwendung.
 
 Absatz 2 <sup>6</sup>
 
@@ -155,9 +155,7 @@ IV. Aufnahme und Promotion
 
 a.    ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium,
 
-b.   ein bestandenes Aufnahmeverfahren an eine Berufmaturitätsschule oder
-
-c.    das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch und Englisch sowie Mathematik.
+b.   ein bestandenes Aufnahmeverfahren an eine Berufmaturitätsschule oder c.    das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch und Englisch sowie Mathematik.
 
 <sup>2</sup> Die Aufnahme in die Ausbildung mit Ziel Berufsmaturität Gesundheit und Soziales hängt zudem davon ab, ob genügend praktische Ausbildungsplätze vorhanden sind.
 
@@ -165,9 +163,7 @@ c.    das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch 
 
 <sup>4</sup> Die Schulleitung entscheidet über die Aufnahme. <sup>10</sup>
 
-## § 16a <sup>11</sup> <a id="art-16a"></a>
-
-Beschränkte Platzzahl
+## § 16a <sup>11</sup> Beschränkte Platzzahl <a id="art-16a"></a>
 
 <sup>1</sup> Bei beschränkter Platzzahl sind für die Aufnahme folgende Kriterien massgebend:
 
@@ -177,9 +173,7 @@ b.   Rangierung in der Aufnahmeprüfung.
 
 <sup>2</sup> Bei beschränkter Platzzahl an einer Schule kann das Bildungs- und Kulturdepartement Lernende einer anderen Schule im Kanton Luzern mit entsprechendem Fachmittelschulangebot zuteilen.
 
-## § 16b <sup>12</sup> <a id="art-16b"></a>
-
-Ausserordentliche Aufnahme
+## § 16b <sup>12</sup> Ausserordentliche Aufnahme <a id="art-16b"></a>
 
 Die Aufnahme von Lernenden aus anderen Mittelschulen und ausserkantonalen Fachmittelschulen ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung, eine Eignungsabklärung durch den Schulpsychologischen Dienst oder beides anordnen. Die Aufnahme erfolgt probeweise für ein Semester.
 
@@ -195,7 +189,9 @@ Die Aufnahme von Lernenden aus anderen Mittelschulen und ausserkantonalen Fachmi
 
 ## § 18 Definitive Promotion <a id="art-18"></a>
 
-Lernende werden definitiv promoviert, wenn ihr Zeugnis a.    einen Durchschnitt von mindestens 4,0,
+Lernende werden definitiv promoviert, wenn ihr Zeugnis
+
+a.    einen Durchschnitt von mindestens 4,0,
 
 b.   höchstens drei ungenügende Noten und
 
@@ -205,7 +201,7 @@ c.    nicht mehr als zwei Mangelpunkte aufweist.
 
 <sup>1</sup> Wer die Voraussetzungen für die definitive Promotion nicht erfüllt, wird provisorisch promoviert.
 
-<sup>2</sup> Wer provisorisch promoviert wird, muss im folgenden Semester die Bedingungen der definitiven Promotion erfüllen. Andernfalls muss das Schuljahr wiederholt werden. § 20 bleibt vorbehalten.
+<sup>2</sup> Wer provisorisch promoviert wird, muss im folgenden Semester die Bedingungen für die definitive Promotion erfüllen. Andernfalls müssen die beiden vorausgegangenen Semester wiederholt werden, wobei das erste Semester nach der Rückversetzung als Probezeit gilt.  § 20 bleibt vorbehalten. <sup>12a</sup>
 
 <sup>3</sup> Aus wichtigen Gründen kann die Klassenkonferenz das Provisorium um längstens ein Semester verlängern.
 
@@ -247,9 +243,9 @@ Zu den Abschlussprüfungen werden Lernende zugelassen, die im dritten Studienjah
 
 <sup>2</sup> Eine zweite Wiederholung ist ausgeschlossen.
 
-## § 25 Betrug <a id="art-25"></a>
+## § 25 Unredlichkeiten <sup>12b</sup> <a id="art-25"></a>
 
-<sup>1</sup> Bei Unredlichkeiten an der Abschlussprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Berufs- und Fachmaturitätskommission als nicht bestanden erklärt.
+<sup>1</sup> Bei Verstoss gegen Prüfungsvorschriften und bei betrügerischen Handlungen an der Diplomprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Berufs- und Fachmaturitätskommission als nicht bestanden erklärt. <sup>12b</sup>
 
 <sup>2</sup> Die Berufs- und Fachmaturitätskommission entscheidet auf Antrag der Schulleitung, ob die Prüfung wiederholt werden kann.
 
@@ -261,9 +257,7 @@ Zu den Abschlussprüfungen werden Lernende zugelassen, die im dritten Studienjah
 
 <sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst neun Noten, nämlich in
 
-a.    Deutsch,
-
-b.   Französisch oder Italienisch,
+a.    Deutsch, b.   Französisch oder Italienisch,
 
 c.    Englisch,
 
@@ -307,7 +301,7 @@ d.   drei Fächer aus je einem der Lernbereiche
 
 –    Sozialwissenschaften und
 
-–    Musik, Bildnerisches Gestalten/Technisches Gestalten, Sport. <sup>14</sup>
+–    Musik, Bildnerisches Gestalten/Technisches Gestalten, Sport <sup>14</sup>   .
 
 <sup>2</sup> Von den Fächern gemäss Unterabsatz d sind eines oder zwei Fächer berufsfeldbezogen.
 
@@ -381,17 +375,17 @@ f.    das Thema und die Bewertung der Fachmaturitätsarbeit.
 
 <sup>3</sup> In der Ausbildungszeit ist die praktische Ausbildung mit eingeschlossen.
 
-<sup>4</sup> Der Abschluss mit Berufsmatura richtet sich nach dem Reglement über die Berufsmaturität im Kanton Luzern <sup>15</sup>  .
+<sup>4</sup> Der Abschluss mit Berufsmatura richtet sich nach dem Reglement über die Berufsmaturität im Kanton Luzern <sup>15</sup>   .
 
 VI. Schlussbestimmungen
 
 ## § 34 Kosten <a id="art-34"></a>
 
-Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern <sup>16</sup>  .
+Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern <sup>16</sup>   .
 
 ## § 35 Rechtsmittel <a id="art-35"></a>
 
-<sup>1</sup> Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann gemäss den Bestimmungen des Erziehungsgesetzes <sup>17</sup>   (§§ 146 ff.) beim Bildungs- und Kulturdepartement schriftlich und begründet Beschwerde geführt werden.
+<sup>1</sup> Gegen Verfügungen und Entscheide nach diesem Reglement kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung <sup>17</sup>    schriftlich und begründet Beschwerde geführt werden. <sup>18</sup>
 
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
@@ -409,11 +403,11 @@ Der Staatsschreiber: Viktor Baumeler * G 2004 612
 
 1 SRL Nr. 430
 
-1a Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
+1a Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
 
 2 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
 
-3 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
+3 Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
 
 4 vgl. www.edk.ch, Sammlung der Rechtsgrundlagen, 4.3.1.2
 
@@ -433,6 +427,10 @@ Der Staatsschreiber: Viktor Baumeler * G 2004 612
 
 12 Eingefügt durch Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
 
+12a Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
+
+12b Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
+
 13 Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
 
 14 Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
@@ -441,7 +439,9 @@ Der Staatsschreiber: Viktor Baumeler * G 2004 612
 
 16 SRL Nr. 544
 
-17 SRL Nr. 400 Tabelle der Änderungen des Reglements über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 (G 2004 612)
+<sup>17</sup> SRL Nr. 430
+
+18 Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221). Tabelle der Änderungen des Reglements über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 (G 2004 612)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -454,3 +454,6 @@ Der Staatsschreiber: Viktor Baumeler * G 2004 612
 |---|---|---|---|---|---|---|
 
 ## § 16b eingefügt <a id="art-16b-2"></a>
+
+| 3. | Änderung | 3. 7. 07 | — | G 2007 221 | Ingress, §§ 2, 19, 25, 35 | geändert |
+|---|---|---|---|---|---|---|
