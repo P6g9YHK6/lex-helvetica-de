@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [740.1](740.1%20Gesetz%20%C3%BCber%20den%20Wasserbau%20und%20die%20Wassernutzung%20%28Wasserbaugesetz%29.md) | Gesetz über den Wasserbau und die Wassernutzung | Wasserbaugesetz | 2006-01-01 | 2007-01-01 |
 | [740.11](740.11%20Wasserbauverordnung%20%28WBV%29.md) | Wasserbauverordnung | WBV | 2002-01-01 | 2002-01-01 |
+| [740.2](740.2%20Gesetz%20%C3%BCber%20die%20Regelung%20der%20Abflussverh%C3%A4ltnisse%20des%20Sarnersees%20zur%20Hochwassersicherheit%E2%80%A6.md) | Gesetz über die Regelung der Abflussverhältnisse des Sarnersees zur Hochwassersicherheit des Sarneraatals |  | 2007-08-01 | 2007-08-01 ([OW OGS 2007, 028 - ABl 2007, 935](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/961/pdf_file)) |
