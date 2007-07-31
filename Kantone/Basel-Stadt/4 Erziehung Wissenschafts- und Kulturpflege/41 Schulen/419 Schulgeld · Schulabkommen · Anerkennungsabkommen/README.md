@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [419.550](419.550%20Regierungsratsbeschluss%20betreffend%20Genehmigung%20des%20Regionalen%20Schulabkommens%20%C3%BCber%20die%20Finanzierung%E2%80%A6.md) | Regierungsratsbeschluss betreffend Genehmigung des Regionalen Schulabkommens über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe |  | 2001-01-01 | 2005-07-01 |
 | [419.670](419.670%20Grossratsbeschluss%20betreffend%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Einf%C3%BChrung%E2%80%A6%20%28FEUV%29.md) | Grossratsbeschluss betreffend Interkantonale Vereinbarung über die Einführung des Französischunterrichts ab dem 3. und des Englischunterrichts ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des Fremdsprachenunterrichts (FEUV) | FEUV | 2006-11-02 | 2006-11-02 |
 | [419.700](419.700%20Grossratsbeschluss%20betreffend%20Genehmigung%20des%20Regionalen%20Schulabkommens%202000%E2%80%A6%20%28RSA%202009%29.md) | Grossratsbeschluss betreffend Genehmigung des Regionalen Schulabkommens 2000 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich über die gegenseitige Aufnahme von Auszubildenden | RSA 2009 | 2000-08-01 | 2005-08-01 |
+| [419.750](419.750%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2007-08-01 | 2007-08-01 |
 | [419.800](419.800%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2001-05-24 | 2001-05-24 |
 | [419.900](419.900%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2005-06-16 |
 | [419.901](419.901%20Verordnung%20der%20SDK%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Ausbildungsabschl%C3%BCsse%20im%20Gesundheitswesen%E2%80%A6.md) | Verordnung der SDK über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz | Anerkennungsverordnung Inland (AVO Inland | 1999-07-01 | 1999-07-01 |
