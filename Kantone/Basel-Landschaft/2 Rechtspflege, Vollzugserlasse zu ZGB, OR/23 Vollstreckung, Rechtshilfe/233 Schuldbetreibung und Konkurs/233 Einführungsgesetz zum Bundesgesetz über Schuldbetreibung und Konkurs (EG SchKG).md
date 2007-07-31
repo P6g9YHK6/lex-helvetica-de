@@ -4,12 +4,31 @@ nr: "233"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EG SchKG"
 link: "https://bl.clex.ch/app/de/texts_of_law/233"
-version_date: "2005-08-01"
+version_date: "2007-08-01"
 type: "Gesetz"
 adopted: "1996-09-19"
 in_force_since: "2005-08-01"
 source_format: "pdf"
 ---
+
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+| Erlasstitel | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) |
+|---|---|
+| SGS-Nr. | 233 |
+| GS-Nr. | 32.753 |
+| Erlassdatum | 19. September 1996 (LRV 1996-092) |
+| In Kraft seit | 1. Februar 1997 |
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 16.11.2006 | 36.213 | 01.08.2007 | LRV 2005-052 |
+| 11.11.2004 | 35.614 | 01.08.2005 | LRV 2004-126 |
+| 22.02.2001 | 34.193 | 01.04.2002 | LRV 2000-090 |
 
 1
 
@@ -28,7 +47,19 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ### § 1 Betreibungs- und Konkurskreise <a id="art-1"></a>
 
-<sup>1</sup> Der Kanton ist in die folgenden sechs Betreibungs- und Konkurskreise eingeteilt: a. Arlesheim b. Binningen c. Laufen d. Liestal e. Sissach f. Waldenburg
+<sup>1</sup> Der Kanton ist in die folgenden sechs Betreibungs- und Konkurskreise eingeteilt:
+
+a. Arlesheim
+
+b. Binningen
+
+c. Laufen
+
+d. Liestal
+
+e. Sissach
+
+f. Waldenburg
 
 <sup>2</sup> Die Betreibungs- und Konkurskreise entsprechen den Bezirksschreiberei- Bezirken.
 
@@ -38,15 +69,17 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann innerhalb des Bezirksschreiberei-Bezirkes das Betreibungs- und das Konkursamt zusammenlegen.
 
+<sup>3</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Verwahrung, Versteigerung und Verwertung von Fahrnisgegenständen aus Pfändungs- und Konkursmassen, soweit diese nicht durch die Betreibungs- und Konkursämter durchgeführt werden. Das Nähere regelt der Regierungsrat.[^art_2-1] 2
+
+[^art_2-1]: Ergänzung vom 16. November 2006 (GS 36.213), in Kraft seit 1. August 2007.
+
 ### § 2a[^art_2a-1] Elektronische Führung der Register und Zugriffe <a id="art-2a"></a>
 
 <sup>1</sup> Die Betreibungs- und Konkursämter führen ihre Register elektronisch.
 
 <sup>2</sup> Der Regierungsrat regelt den elektronischen Zugriff auf die Protokolle und Register der Betreibungs- und Konkursämter.
 
-<sup>3</sup> Behörden erhalten Zugriff, sofern sie dies zur Erfüllung ihrer gesetzlichen 2
-
-Aufgaben benötigen.
+<sup>3</sup> Behörden erhalten Zugriff, sofern sie dies zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
 [^art_2a-1]: Ergänzung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
 
@@ -72,20 +105,38 @@ Die administrative Aufsichtsbehörde kann auf Gesuch des örtlich zuständigen A
 
 <sup>4</sup> Wenn der Kanton für Schäden, welche Private verursacht haben, haftbar gemacht wird, kann er bei Vorliegen eines Verschuldens vollumfänglich auf diese Regress nehmen. Der Regressanspruch verjährt nach einem Jahr ab Kenntnis des Schadens, längstens nach zehn Jahren seit Schadenszufügung.
 
-<sup>5</sup> Regressklagen sind beim Bezirksgericht Liestal einzureichen. Im Übrigen gilt die Zivilprozessordnung[^art_5-2].
+<sup>5</sup> Regressklagen sind beim Bezirksgericht Liestal einzureichen. Im Übrigen gilt
+
+<sup>3</sup> die Zivilprozessordnung . 3
 
 [^art_5-1]: Fassung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-[^art_5-2]: GS 22.34, SGS 221
 
 ### § 6 Aufsichtsbehörde <a id="art-6"></a>
 
-<sup>1</sup> Die Aufsicht über die Betreibungs- und Konkursämter nach Artikel 13 SchKG üben aus: 3
+<sup>1</sup> Die Aufsicht über die Betreibungs- und Konkursämter nach Artikel 13 SchKG üben aus:
 
-a. der Regierungsrat als administrative Aufsichtsbehörde; b. die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts als Rechtsmittelbehörde.[^art_6-1]
+a. der Regierungsrat als administrative Aufsichtsbehörde;
 
-<sup>2</sup> Der Regierungsrat ist als administrative Aufsichtsbehörde zuständig für: a. Erstinstanzliche Entscheide, die das Bundesrecht der Aufsichtsbehörde überträgt; b. Entscheide über Zuweisung von Verfahren an ein anderes Amt (§ 3 Absatz 2 und § 4 dieses Gesetzes) und über streitige Ausstandsbegehren (§ 3 Absatz 3 dieses Gesetzes); c. Entscheide über aufsichtsrechtliche Anzeigen und über Disziplinarmassnahmen; d. Erlass von Weisungen; e. Durchführung von Inspektionen.
+b. die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts als Rechtsmittelbehörde.[^art_6-1]
 
-<sup>3</sup> Die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts ist als Rechtsmittelbehörde zuständig für:[^art_6-2] a. Beurteilung von Beschwerden nach Artikel 17 SchKG; b.[^art_6-3] Beurteilung von Beschwerden gegen Entscheide des Regierungsrates als administrative Aufsichtsbehörde gemäss § 6 Absatz 2 Buchstaben a und b dieses Gesetzes sowie gegen solche gemäss § 6 Buchstabe c dieses Gesetzes, die eine Disziplinarmassnahme aussprechen. Gegen die übrigen Entscheide des Regierungsrates gemäss § 6 Absatz 2 Buchstabe c ist die Beschwerde an das Kantonsgericht, Abteilung Zivil- und Strafrecht, nicht zulässig.
+<sup>2</sup> Der Regierungsrat ist als administrative Aufsichtsbehörde zuständig für:
+
+a. Erstinstanzliche Entscheide, die das Bundesrecht der Aufsichtsbehörde überträgt;
+
+b. Entscheide über Zuweisung von Verfahren an ein anderes Amt (§ 3 Absatz 2 und § 4 dieses Gesetzes) und über streitige Ausstandsbegehren (§ 3 Absatz 3 dieses Gesetzes);
+
+c. Entscheide über aufsichtsrechtliche Anzeigen und über Disziplinarmassnahmen;
+
+d. Erlass von Weisungen;
+
+e. Durchführung von Inspektionen.
+
+<sup>3</sup> Die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts ist als Rechtsmittelbehörde zuständig für:[^art_6-2]
+
+a. Beurteilung von Beschwerden nach Artikel 17 SchKG;
+
+| b.[^art_6-3] | Beurteilung von Beschwerden gegen Entscheide des Regierungsrates als administrative Aufsichtsbehörde gemäss § 6 Absatz 2 Buchstaben a und b dieses Gesetzes sowie gegen solche gemäss § 6 Buchstabe c dieses Gesetzes, die eine Disziplinarmassnahme aussprechen. Gegen die übrigen Entscheide des Regierungsrates gemäss § 6 Absatz 2 Buchstabe c ist die Beschwerde an das Kantonsgericht, Abteilung Zivil- und Strafrecht, nicht zulässig. |
+|---|---|
 
 <sup>4</sup> Kantonsgericht und Regierungsrat übermitteln einander ihre Entscheide.[^art_6-4]
 
@@ -106,7 +157,9 @@ Depositenanstalt nach Artikel 24 SchKG[^art_7-2] ist jedes dem Bankengesetz[^art
 
 ### § 8 Unvereinbarkeit <a id="art-8"></a>
 
-Leitung und Personal des Betreibungsamtes und des Konkursamtes dürfen nicht Mitglieder der Verwaltungsorgane von Kreditinstituten, Inkasso-Organisationen oder ähnlichen Institutionen sein. 4
+Leitung und Personal des Betreibungsamtes und des Konkursamtes dürfen nicht 4
+
+Mitglieder der Verwaltungsorgane von Kreditinstituten, Inkasso-Organisationen oder ähnlichen Institutionen sein.
 
 ### § 8a[^art_8a-1] Faksimileunterschrift <a id="art-8a"></a>
 
@@ -118,7 +171,11 @@ Für die Unterzeichnung von Protokollen, Urkunden und Verfügungen können Faksi
 
 <sup>1</sup> Die Betreibungsurkunden werden durch die Post oder das Betreibungsamt zugestellt.
 
-<sup>2</sup> Gelingt diese Zustellung nicht, so wird sie ersetzt durch: a. polizeiliche Zustellung der Betreibungsurkunden oder b. polizeiliche Zuführung der Schuldnerin oder des Schuldners auf das Betreibungsamt zur Aushändigung der Urkunde.
+<sup>2</sup> Gelingt diese Zustellung nicht, so wird sie ersetzt durch:
+
+a. polizeiliche Zustellung der Betreibungsurkunden oder
+
+b. polizeiliche Zuführung der Schuldnerin oder des Schuldners auf das Betreibungsamt zur Aushändigung der Urkunde.
 
 <sup>3</sup> In letzter Line erfolgt die Zustellung durch Publikation im Amtsblatt.
 
@@ -132,16 +189,25 @@ Das Betreibungsamt führt kein eigenes Handelsregisterverzeichnis nach Artikel 1
 
 ### § 11[^art_11-1] Beschwerdeverfahren <a id="art-11"></a>
 
-<sup>1</sup> Soweit das Bundesrecht keine Regelung vorsieht, richtet sich das Beschwerdeverfahren vor dem Kantonsgericht nach dem Verwaltungsverfahrensgesetz vom 13. Juni 1988[^art_11-2].
+<sup>1</sup> Soweit das Bundesrecht keine Regelung vorsieht, richtet sich das Beschwerdeverfahren vor dem Kantonsgericht nach dem Verwaltungsverfahrensgesetz vom
+
+<sup>4</sup> 13. Juni 1988 .
 
 <sup>2</sup> Die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts kann die Beschwerdeentscheide im Zirkulationsverfahren treffen.
 
 [^art_11-1]: Fassung vom 22. Februar 2001 (GS 34.193), in Kraft seit 1. April 2002.
-[^art_11-2]: GS 29.677, SGS 175
 
 ### § 12 Verwaltungsverfügungen als Rechtsöffnungstitel <a id="art-12"></a>
 
-Die Verfügungen folgender Behörden, die Private zu einer Geldzahlung oder Sicherheitsleistung verpflichten, sind einem Urteil gleichgestellt (Artikel 80 SchKG): a. Verfügungen von kantonalen Behörden; b. Verfügungen von Gemeindebehörden; c. Verfügungen öffentlich-rechtlicher Körperschaften; d. Verfügungen ausserkantonaler Behörden, soweit interkantonale Abkommen dies vorsehen. 5
+Die Verfügungen folgender Behörden, die Private zu einer Geldzahlung oder Sicherheitsleistung verpflichten, sind einem Urteil gleichgestellt (Artikel 80 SchKG):
+
+a. Verfügungen von kantonalen Behörden;
+
+b. Verfügungen von Gemeindebehörden;
+
+c. Verfügungen öffentlich-rechtlicher Körperschaften; 5
+
+d. Verfügungen ausserkantonaler Behörden, soweit interkantonale Abkommen dies vorsehen.
 
 ### § 13 Gepfändete Liegenschaft in einer Katastergemeinde <a id="art-13"></a>
 
@@ -155,7 +221,7 @@ Die Verfügungen folgender Behörden, die Private zu einer Geldzahlung oder Sich
 
 ## Personen bei Konkurseinstellung
 
-<sup>1</sup> Zuständige Behörde nach Artikel 230a SchKG[^personen_bei_konkurseinstellung-1] ist für Liegenschaften die Bau- und Umweltschutzdirektion, ansonsten die Justiz-, Polizei- und Mi-litärdirektion.
+<sup>1</sup> Zuständige Behörde nach Artikel 230a SchKG[^personen_bei_konkurseinstellung-1] ist für Liegenschaften die Bau- und Umweltschutzdirektion, ansonsten die Justiz-, Polizei- und Militärdirektion.
 
 <sup>2</sup> Dem Staat übertragene Vermögenswerte werden der laufenden Rechnung der Finanz- und Kirchendirektion gutgeschrieben.
 
@@ -163,9 +229,7 @@ Die Verfügungen folgender Behörden, die Private zu einer Geldzahlung oder Sich
 
 ### § 14 Richterliche Zuständigkeiten und Verfahren <a id="art-14"></a>
 
-Für die richterlichen Zuständigkeiten und Verfahren gilt die Zivilprozessordnung[^art_14-1].
-
-[^art_14-1]: GS 22.34, SGS 221
+<sup>3</sup> Für die richterlichen Zuständigkeiten und Verfahren gilt die Zivilprozessordnung .
 
 ## C. Schlussbestimmungen
 
@@ -184,9 +248,11 @@ Das Gesetz vom 31. August 1891[^art_16-1] betreffend Einführung des Bundesgeset
 
 ### § 17 Inkrafttreten <a id="art-17"></a>
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^art_17-1].
+<sup>1</sup> [^art_17-1] Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
 
-<sup>2</sup> Das Gesetz bedarf der Genehmigung des Bundes[^art_17-2].
+<sup>2</sup> [^art_17-2] Das Gesetz bedarf der Genehmigung des Bundes .
 
 [^art_17-1]: Vom Regierungsrat am 28. Januar 1997 auf den 1. Februar 1997 in Kraft gesetzt.
 [^art_17-2]: Vom Bund genehmigt am 21. Januar 1997
+
+<sup>4</sup> GS 29.677, SGS 175
