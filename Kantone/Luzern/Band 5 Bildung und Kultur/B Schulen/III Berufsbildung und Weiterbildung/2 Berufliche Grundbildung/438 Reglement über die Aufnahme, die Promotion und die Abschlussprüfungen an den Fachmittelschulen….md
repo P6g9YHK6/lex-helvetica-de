@@ -3,7 +3,7 @@ canton: "LU"
 nr: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/438"
-version_date: "2006-08-01"
+version_date: "2007-08-01"
 type: "Reglement"
 adopted: "2004-12-14"
 in_force_since: "2006-08-01"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 1 , 1a 
+## gestützt auf §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 1 , 1a 
 
 ## auf Antrag des Bildungs- und Kulturdepartementes,
 
@@ -44,17 +44,17 @@ Grundsätze
 
 ## b. mit dem Fachmaturitätszeugnis oder dem Berufsmaturitätszeugnis unter Vorbehalt der entsprechenden Aufnahmebedingungen den Zugang zu den entsprechenden Fachhochschulen.
 
-§ 2 3        Fachmittelschulangebot
+§ 2 3             Fachmittelschulangebot
 
-## Im Kanton Luzern bestehen Fachmittelschulen in Sursee und Baldegg (Träger: Kanton Luzern) und Luzern (Trägerin: Stadt Luzern).
+## Der Kanton Luzern führt Fachmittelschulen in Baldegg, Luzern und Sursee.
 
 ### § 3 <a id="art-3"></a>
 
 Rechtsverweis
 
-### 1 Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Schweizerischen Konferenz
+### 1 Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des Reglementes über
 
-## der kantonalen Erziehungsdirektoren 4 (EDK-Reglement). Wo es die Abschlüsse erfordern, kommt das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 5 zur Anwendung.
+## die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren 4 (EDK-Reglement). Wo es die Abschlüsse erfordern, kommt das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 5 zur Anwendung.
 
 ## Absatz 2 6
 
@@ -194,15 +194,13 @@ Aufnahme
 
 ## c. das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch und Englisch sowie Mathematik.
 
-### 2 Die Aufnahme in die Ausbildung mit Ziel Berufsmaturität Gesundheit und Soziales hängt zudem davon ab,
-
-## ob genügend praktische Ausbildungsplätze vorhanden sind.
+### 2 Die Aufnahme in die Ausbildung mit Ziel Berufsmaturität Gesundheit und Soziales hängt zudem davon ab, ob genügend praktische Ausbildungsplätze vorhanden sind.
 
 ### 3 Die Aufnahme in den Studiengang Musik ist provisorisch. Die definitive Aufnahme hängt vom Bestehen einer Eignungsabklärung ab, welche in der Regel im zweiten Semester des ersten Schuljahres durchgeführt wird. Bei Nichtbestehen dieser Eignungsabklärung ist ein Wechsel in einen anderen Studiengang möglich. Die Eignungsabklärung kann nicht wiederholt werden. 10 
 
 ### 4 Die Schulleitung entscheidet über die Aufnahme. 10
 
-§ 16a 11 Beschränkte Platzzahl
+§ 16a 11       Beschränkte Platzzahl
 
 ### 1 Bei beschränkter Platzzahl sind für die Aufnahme folgende Kriterien massgebend:
 
@@ -212,7 +210,7 @@ Aufnahme
 
 ### 2 Bei beschränkter Platzzahl an einer Schule kann das Bildungs- und Kulturdepartement Lernende einer anderen Schule im Kanton Luzern mit entsprechendem Fachmittelschulangebot zuteilen.
 
-§ 16b 12 Ausserordentliche Aufnahme
+§ 16b 12       Ausserordentliche Aufnahme
 
 ## Die Aufnahme von Lernenden aus anderen Mittelschulen und ausserkantonalen Fachmittelschulen ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung, eine Eignungsabklärung durch den Schulpsychologischen Dienst oder beides anordnen. Die Aufnahme erfolgt probeweise für ein Semester.
 
@@ -246,7 +244,7 @@ Provisorische Promotion
 
 ### 1 Wer die Voraussetzungen für die definitive Promotion nicht erfüllt, wird provisorisch promoviert.
 
-### 2 Wer provisorisch promoviert wird, muss im folgenden Semester die Bedingungen der definitiven Promotion erfüllen. Andernfalls muss das Schuljahr wiederholt werden. § 20 bleibt vorbehalten.
+### 2 Wer provisorisch promoviert wird, muss im folgenden Semester die Bedingungen für die definitive Promotion erfüllen. Andernfalls müssen die beiden vorausgegangenen Semester wiederholt werden, wobei das erste Semester nach der Rückversetzung als Probezeit gilt. § 20 bleibt vorbehalten. 12a 
 
 ### 3 Aus wichtigen Gründen kann die Klassenkonferenz das Provisorium um längstens ein Semester verlängern.
 
@@ -274,7 +272,9 @@ Abschlussprüfungen
 
 ### 1 Die schulischen Abschlussprüfungen finden nach drei Jahren statt. Sie sind auch Teil der Fach- und der Berufsmaturität.
 
-### 2 Höchstens drei Prüfungsfächer können vorher, frühestens Ende des vierten Semesters abgeschlossen werden. Die Berufs- und Fachmaturitätskommission legt die vorgängig abzuschliessenden Prüfungsfächer fest.
+### 2 Höchstens drei Prüfungsfächer können vorher, frühestens Ende des vierten Semesters abgeschlossen werden. Die Berufs- und Fachmaturitätskommission legt die vorgängig abzuschliessenden Prüfungsfächer
+
+## fest.
 
 ### 3 In den Prüfungen wird im Wesentlichen der Unterrichtsstoff der beiden letzten Jahre geprüft.
 
@@ -300,9 +300,9 @@ Wiederholung der Abschlussprüfung
 
 #### § 25 <a id="art-25"></a>
 
-Betrug
+Unredlichkeiten 12b
 
-### 1 Bei Unredlichkeiten an der Abschlussprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Berufs- und Fachmaturitätskommission als nicht bestanden erklärt.
+### 1 Bei Verstoss gegen Prüfungsvorschriften und bei betrügerischen Handlungen an der Diplomprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Berufs- und Fachmaturitätskommission als nicht bestanden erklärt. 12b 
 
 ### 2 Die Berufs- und Fachmaturitätskommission entscheidet auf Antrag der Schulleitung, ob die Prüfung wiederholt werden kann.
 
@@ -326,9 +326,7 @@ Abschluss mit Fachmittelschulausweis
 
 ## e. den drei Lernbereichen Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie und Wirtschaft) sowie Musische Aktivitäten und Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem Gestalten/Technischem Gestalten und Sport), 13 
 
-## f. einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss den Unterabsätzen a bis e (z.B. Pädagogische Psychologie, Religionskunde, Ethik,
-
-## Philosophie, berufsfeldbezogene Sozialwissenschaften oder berufsfeldbezogene Naturwissenschaften),
+## f. einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss den Unterabsätzen a bis e (z.B. Pädagogische Psychologie, Religionskunde, Ethik, Philosophie, berufsfeldbezogene Sozialwissenschaften oder berufsfeldbezogene Naturwissenschaften),
 
 ## g. einer selbständigen Arbeit.
 
@@ -368,7 +366,7 @@ Abschlussprüfung
 
 ## – Sozialwissenschaften und
 
-## – Musik, Bildnerisches Gestalten/Technisches Gestalten, Sport. 14
+## – Musik, Bildnerisches Gestalten/Technisches Gestalten, Sport 14 .
 
 ### 2 Von den Fächern gemäss Unterabsatz d sind eines oder zwei Fächer berufsfeldbezogen.
 
@@ -466,7 +464,7 @@ Kosten
 
 Rechtsmittel
 
-### 1 Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann gemäss den Bestimmungen des Erziehungsgesetzes 17 (§§ 146 ff.) beim Bildungs- und Kulturdepartement schriftlich und begründet Beschwerde geführt werden.
+### 1 Gegen Verfügungen und Entscheide nach diesem Reglement kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung 17 schriftlich und begründet Beschwerde geführt werden. 18 
 
 ### 2 Die Beschwerdefrist beträgt 20 Tage.
 
@@ -488,11 +486,11 @@ Inkraftsetzung
 
 1 SRL Nr. 430
 
-1a Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
+1a Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
 
 2 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
 
-3 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
+3 Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
 
 4 vgl. www.edk.ch, Sammlung der Rechtsgrundlagen, 4.3.1.2
 
@@ -512,6 +510,10 @@ Inkraftsetzung
 
 12 Eingefügt durch Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
 
+12a Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
+
+12b Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
+
 13 Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
 
 14 Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
@@ -520,7 +522,9 @@ Inkraftsetzung
 
 16 SRL Nr. 544
 
-17 SRL Nr. 400 Tabelle der Änderungen des Reglements über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 (G 2004 612)
+### 17 SRL Nr. 430
+
+18 Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221). Tabelle der Änderungen des Reglements über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 (G 2004 612)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -528,13 +532,16 @@ Inkraftsetzung
 | Seite | Seite |
 | 1. | Änderung | 7. 6. 05 | — | G 2005 129 | §§ 1–4, 6, 15, 16 | geändert |
 
-### § 16a <a id="art-16a"></a>
+#### § 16a <a id="art-16a"></a>
 
 eingefügt
 
 | 2. | Änderung | 13. 6. 06 | — | G 2006 141 | Ingress, §§ 3, 26, 28 | geändert |
 |---|---|---|---|---|---|---|
 
-### § 16b <a id="art-16b"></a>
+#### § 16b <a id="art-16b"></a>
 
 eingefügt
+
+| 3. | Änderung | 3. 7. 07 | — | G 2007 221 | Ingress, §§ 2, 19, 25, 35 | geändert |
+|---|---|---|---|---|---|---|
