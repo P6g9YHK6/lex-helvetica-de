@@ -4,7 +4,7 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2007-01-01"
+version_date: "2007-08-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
@@ -358,12 +358,12 @@ tanz angehört. Sie kann ganz oder teilweise der unterliegenden Gegenpartei aufe
 
 <sup>4</sup> Die nach dem Kostendeckungsprinzip berechnete Gebührenhöhe kann innerhalb des Gebührenrahmens, unter Berücksichtigung des privaten sowie des öffentlichen Interesses an der Verwaltungshandlung, erhöht oder ermässigt werden. In ausserordentlichen Fällen kann eine Gebühr erhoben werden, die den Gebührenrahmen um höchstens die Hälfte überschreitet.
 
-<sup>5</sup> Aufwandgebühren und Auslagen können ganz oder teilweise erlassen werden, wenn ein finanzieller Härtefall vorliegt, oder wenn diese unter Würdigung der gesamten Umstände als zu hoch erscheinen.[^art_24-1]
+<sup>5</sup> Aufwandgebühren und Auslagen über 500 Fr. können bis maximal auf diesen Betrag erlassen werden, wenn ein finanzieller Härtefall vorliegt oder wenn diese unter Würdigung der gesamten Umstände als zu hoch erscheinen.[^art_24-1]
 
-<sup>6</sup> Promillegebühren können ganz oder teilweise erlassen werden, wenn ein finanzieller Härtefall vorliegt.[^art_24-2]
+<sup>6</sup> Das Gesuch muss innert 60 Tagen seit Erlass der Verfügung, bei Weiterzug innert 30 Tagen seit Rechtskraft der Verfügung gestellt werden.[^art_24-2]
 
-[^art_24-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
-[^art_24-2]: Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
+[^art_24-1]: Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
+[^art_24-2]: Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
 
 ## C. Erstinstanzliches Verfahren
 

@@ -4,12 +4,14 @@ nr: "700"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://bl.clex.ch/app/de/texts_of_law/700"
-version_date: "2006-10-01"
+version_date: "2007-08-01"
 type: "Gesetz"
 adopted: "1996-11-28"
 in_force_since: "2006-07-01"
 source_format: "pdf"
 ---
+
+1
 
 # Polizeigesetz (PolG)
 
@@ -431,13 +433,17 @@ a. die Voraussetzungen der Verwertung vorliegen und die Aufwendungen für die Au
 
 b. die Vernichtung zur Abwehr einer unmittelbar drohenden Gefahr für die öffentliche Sicherheit und Ordnung erforderlich erscheint.
 
+<sup>3</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Verwahrung, Versteigerung, Verwertung und Entsorgung von sichergestellten Sachen. Das Nähere regelt der Regierungsrat.[^art_33-1]
+
+[^art_33-1]: Ergänzung vom 16. November (GS 36.214), in Kraft seit 1. August 2007.
+
 ### § 34 Herausgabe sichergestellter Sachen oder des Erlöses <a id="art-34"></a>
 
-<sup>1</sup> Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, ist die Sache an die berechtigte Person herauszugeben.
+<sup>1</sup> Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, ist die Sache an die berechtigte Person herauszugeben. 12
 
-<sup>2</sup> Erheben mehrere Personen Anspruch auf die herauszugebende Sache oder ist die Berechtigung sonst zweifelhaft, gewährt die Polizei den Ansprecherinnen und Ansprechern eine Frist zur Erwirkung eines richterlichen Entscheids auf Herausgabe. 12
+Erheben mehrere Personen Anspruch auf die herauszugebende Sache oder ist die Berechtigung sonst zweifelhaft, gewährt die Polizei den Ansprecherinnen und Ansprechern eine Frist zur Erwirkung eines richterlichen Entscheids auf Herausgabe.
 
-Nach unbenutztem Ablauf der Frist wird die Verwahrung aufgehoben und die Sache jener Person zurückgegeben, bei der sie sichergestellt worden ist.
+<sup>3</sup> Nach unbenutztem Ablauf der Frist wird die Verwahrung aufgehoben und die Sache jener Person zurückgegeben, bei der sie sichergestellt worden ist.
 
 <sup>4</sup> Sind die Sachen verwertet worden, so ist der Erlös herauszugeben.
 
@@ -467,7 +473,7 @@ c. die Zielpersonen in Räumen beobachtet werden, die nicht öffentlich zugängl
 
 <sup>5</sup> Die Anordnung einer Observation ist zulässig, wenn:
 
-a. die Schwere der Straftat, der vorzubeugen ist, diese Massnahme rechtfertigt und
+a. die Schwere der Straftat, der vorzubeugen ist, diese Massnahme rechtfertigt und 13
 
 b. andere Massnahmen erfolglos geblieben sind oder weniger eingreifende Massnahmen wahrscheinlich nicht ausreichen.
 
@@ -475,9 +481,7 @@ b. andere Massnahmen erfolglos geblieben sind oder weniger eingreifende Massnahm
 
 ### § 37 Aktenmässige Erfassung und Mitteilungspflicht <a id="art-37"></a>
 
-13
-
-Die wesentlichen Aspekte der Observation, insbesondere deren Dauer, der observierte Personenkreis und die dabei gemachten Feststellungen werden aktenmässig erfasst.
+<sup>1</sup> Die wesentlichen Aspekte der Observation, insbesondere deren Dauer, der observierte Personenkreis und die dabei gemachten Feststellungen werden aktenmässig erfasst.
 
 <sup>2</sup> Die betroffenen Personen sind über die Massnahme der Observation zu unterrichten, sobald dies ohne Gefährdung des Zwecks der Massnahme geschehen kann.
 
@@ -509,9 +513,11 @@ c. sich töten oder schwer verletzen wird.
 
 ### § 41 Schusswaffengebrauch <a id="art-41"></a>
 
-<sup>1</sup> Die Polizei hat, wenn andere verfügbare Mittel nicht ausreichen, in einer den Umständen angemessenen Weise von der Schusswaffe Gebrauch zu machen, wenn:
+<sup>1</sup> Die Polizei hat, wenn andere verfügbare Mittel nicht ausreichen, in einer den 14
 
-a. sie mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen wird, 14
+Umständen angemessenen Weise von der Schusswaffe Gebrauch zu machen, wenn:
+
+a. sie mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen wird,
 
 b. andere Personen mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden,
 
@@ -536,13 +542,13 @@ IV. Rechtsschutz
 
 <sup>2</sup> Der Lauf der Beschwerdefrist und die Beschwerdeerhebung haben keine aufschiebende Wirkung.
 
-<sup>3</sup> Die Bestimmungen des Verwaltungsverfahrensgesetzes gelten sinngemäss.
+<sup>3</sup> Die Bestimmungen des Verwaltungsverfahrensgesetzes gelten sinngemäss. 15
 
 ### § 42a[^art_42a-1] Beschwerde beim Bezirksgerichtspräsidium <a id="art-42a"></a>
 
-<sup>1</sup> Die mit einer Wegweisung und einem Betretungsverbot belegte Person kann innert fünf Tagen seit Eröffnung der Verfügung beim Bezirksgerichtspräsidium schriftlich und begründet Beschwerde erheben. 15
+<sup>1</sup> Die mit einer Wegweisung und einem Betretungsverbot belegte Person kann innert fünf Tagen seit Eröffnung der Verfügung beim Bezirksgerichtspräsidium schriftlich und begründet Beschwerde erheben.
 
-Die Beschwerde ist beim Bezirksgerichtspräsidium einzureichen, in dessen Bezirk die mit der Wegweisung und dem Betretungsverbot belegte Wohnung oder das Haus liegt.
+<sup>2</sup> Die Beschwerde ist beim Bezirksgerichtspräsidium einzureichen, in dessen Bezirk die mit der Wegweisung und dem Betretungsverbot belegte Wohnung oder das Haus liegt.
 
 <sup>3</sup> Der Lauf der Beschwerdefrist und die Beschwerdeerhebung haben keine aufschiebende Wirkung.
 
@@ -559,7 +565,7 @@ Die Beschwerde ist beim Bezirksgerichtspräsidium einzureichen, in dessen Bezirk
 
 ## F. Bearbeiten von Personendaten
 
-### 2
+### 3
 
 #### § 43 Grundsatz <a id="art-43"></a>
 
@@ -573,9 +579,11 @@ Das Bearbeiten von Personendaten durch die Polizei richtet sich unter Vorbehalt 
 
 #### § 45 Aufbewahrung <a id="art-45"></a>
 
-<sup>1</sup> Der Regierungsrat erlässt Bestimmungen über die Aufbewahrungsdauer von Personendaten bei der Polizei.
+<sup>1</sup> Der Regierungsrat erlässt Bestimmungen über die Aufbewahrungsdauer von 16
 
-<sup>2</sup> ...[^art_45-1] 16
+Personendaten bei der Polizei.
+
+<sup>2</sup> …[^art_45-1]
 
 [^art_45-1]: Aufgehoben am 11. Mai 2006 (GS 35.948), mit Wirkung ab 1. Oktober 2006.
 
@@ -613,17 +621,15 @@ c. die Tätigkeit als Privatdetektivin oder als Privatdetektiv.
 
 ### § 49 Voraussetzungen der Bewilligungserteilung <a id="art-49"></a>
 
-<sup>1</sup> Die Bewilligung wird Schweizerinnen und Schweizern und ausländischen Personen mit Grenzgänger-, Jahresaufenthalts- oder Niederlassungsbewilligung erteilt, soweit sie handlungsfähig und gut beleumundet sind.
+<sup>1</sup> Die Bewilligung wird Schweizerinnen und Schweizern und ausländischen Personen mit Grenzgänger-, Jahresaufenthalts- oder Niederlassungsbewilligung erteilt, soweit sie handlungsfähig und gut beleumundet sind. 17
 
-<sup>2</sup> Gleichwertige auswärtige Bewilligungen werden auf Gesuch hin anerkannt.
+Gleichwertige auswärtige Bewilligungen werden auf Gesuch hin anerkannt.
 
 <sup>3</sup> Bei juristischen Personen ist eine verantwortliche Person in leitender Stellung zu bezeichnen, welche die Voraussetzungen der Bewilligung erfüllt.
 
 ### § 50 Zusammenarbeit mit der Polizei <a id="art-50"></a>
 
-17
-
-Überschneidet sich die Tätigkeit mit Aufgaben der Polizei, sind die Bewilligungsinhaber und Bewilligungsinhaberinnen verpflichtet:
+<sup>1</sup> Überschneidet sich die Tätigkeit mit Aufgaben der Polizei, sind die Bewilligungsinhaber und Bewilligungsinhaberinnen verpflichtet:
 
 a. der Polizei Auskunft über getroffene und geplante Massnahmen zu erteilen;
 
@@ -655,13 +661,13 @@ b. der Inhaber oder die Inhaberin oder deren Organe bei der Ausübung ihrer Tät
 
 <sup>1</sup> Die zuständige Behörde kann Gesuche um Vollzugshilfe schriftlich bei der Polizei stellen. Der Zweck und die Rechtsgrundlage der verlangten Massnahme sind darzulegen.
 
-<sup>2</sup> In dringenden Fällen kann das Gesuch mündlich gestellt werden. Es ist unverzüglich schriftlich zu bestätigen.
+In dringenden Fällen kann das Gesuch mündlich gestellt werden. Es ist un- 18
+
+verzüglich schriftlich zu bestätigen.
 
 <sup>3</sup> Die Staatsanwaltschaft und die Statthalterämter können die polizeiliche Vollzugshilfe ohne schriftliches Gesuch beanspruchen.
 
-<sup>4</sup> Die Rechtmässigkeit der Massnahme, für die Vollzugshilfe geleistet werden soll, richtet sich nach dem für die ersuchende Behörde geltenden Recht, und die 18
-
-Durchführung der Massnahme nach dem für die Polizeiorgane geltenden Recht.
+<sup>4</sup> Die Rechtmässigkeit der Massnahme, für die Vollzugshilfe geleistet werden soll, richtet sich nach dem für die ersuchende Behörde geltenden Recht, und die Durchführung der Massnahme nach dem für die Polizeiorgane geltenden Recht.
 
 <sup>5</sup> Vollzugshilfe darf nur soweit geleistet werden, als sie erforderlich ist.
 
@@ -693,7 +699,9 @@ b. vom Verursacher oder von der Verursacherin ausserordentlicher Aufwendungen, d
 
 ### § 56 Änderung des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) <a id="art-56"></a>
 
-Das Gesetz vom 28. Mai 1970[^art_56-1] über die Organisation und die Verwaltung der Gemeinden) wird wie folgt geändert: ...[^art_56-2] 19
+19
+
+Das Gesetz vom 28. Mai 1970[^art_56-1] über die Organisation und die Verwaltung der Gemeinden) wird wie folgt geändert: ...[^art_56-2]
 
 [^art_56-1]: GS 24.293, SGS 180
 [^art_56-2]: GS 32.793
@@ -711,4 +719,4 @@ Der Regierungsrat bestimmt das Inkrafttreten[^art_58-1] dieses Gesetzes.
 
 [^art_58-1]: Vom Regierungsrat am 18. März 1997 auf den 1. Januar 1998 in Kraft gesetzt.
 
-<sup>2</sup> GS 30.625, SGS 162
+<sup>3</sup> GS 30.625, SGS 162
