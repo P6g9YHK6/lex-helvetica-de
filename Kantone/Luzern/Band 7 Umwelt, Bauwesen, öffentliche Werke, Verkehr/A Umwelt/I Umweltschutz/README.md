@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [273](273%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Konkordat über die Vollstreckung von Zivilurteilen |  | 1979-01-09 | 1979-01-09 |
 | [274](274%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1902-09-20 | 1902-09-20 |
 | [360](360%20Beschluss%20%C3%BCber%20die%20Neuumschreibung%20der%20Rekrutierungskreise%20des%20Kantons%20Luzern.md) | Beschluss über die Neuumschreibung der Rekrutierungskreise des Kantons Luzern |  | 1952-07-01 | 1952-07-01 |
-| [412](412%20Verordnung%20%C3%BCber%20die%20Beurteilung%20der%20Lernenden%20in%20der%20Volksschule%20und%20%C3%BCber%20die%20%C3%9Cbertrittsverfahren.md) | Verordnung über die Beurteilung der Lernenden in der Volksschule und über die Übertrittsverfahren |  | 2005-08-01 | 2005-08-01 |
 | [415](415%20Beschluss%20%C3%BCber%20die%20Beitr%C3%A4ge%20im%20Sonderschulwesen.md) | Beschluss über die Beiträge im Sonderschulwesen |  | 2006-08-01 | 2006-08-01 |
 | [416](416%20Verordnung%20%C3%BCber%20die%20kantonale%20Sportf%C3%B6rderung.md) | Verordnung über die kantonale Sportförderung |  | 2006-01-01 | 2006-01-01 |
 | [602](602%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden.md) | Verordnung über den Finanzhaushalt der Gemeinden |  | 2005-01-01 | 2007-07-01 |
