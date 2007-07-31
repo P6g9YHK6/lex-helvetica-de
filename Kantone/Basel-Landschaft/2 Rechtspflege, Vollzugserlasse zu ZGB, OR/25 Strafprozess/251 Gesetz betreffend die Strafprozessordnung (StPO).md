@@ -4,7 +4,7 @@ nr: "251"
 title: "Gesetz betreffend die Strafprozessordnung"
 short: "StPO"
 link: "https://www.lexfind.ch/fe/de/tol/2819"
-version_date: "2007-01-01"
+version_date: "2007-08-01"
 type: "Gesetz"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -90,7 +90,7 @@ ohne Gefahr des Verzuges nicht unterlassen werden können.
 |---|---|---|---|
 | Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007. | Ergänzung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007. |
 
-78 - 1.1.2007 3 4
+79 - 1.9.2007 3 4
 
 Zuständigkeit überschreitet, weist es den Fall an das zuständige Gericht. sicht über das Verfahren vor der Untersuchungsbehörde und vor der Anklagebehörde aus.<sup>1</sup>
 
@@ -145,14 +145,11 @@ gemäss Artikel 63 StGB oder andere Massnahmen gemäss den Artikeln
 | 6 | Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF), SR 780.1. | 3 | Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. |
 | Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. | Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007. |
 
-78 - 1.1.2007 5 6
+79 - 1.9.2007 5 6
 
 ### Strafverfolgung
 
-| c. | den Erlass von Strafbefehlen bei Verstössen gegen Verbote gemäss den | B. |
-|---|---|---|
-
-§§ 247 ff. des Gesetzes betreffend die Zivilprozessordnung (ZPO)<sup>1</sup>.
+den Erlass von Strafbefehlen bei Verstössen gegen Verbote gemäss den B. §§ 247 ff. des Gesetzes betreffend die Zivilprozessordnung (ZPO)<sup>1</sup>.
 
 | 2 Im Falle der Nichtbewährung gemäss Artikel 46 StGB darf die gesamte | I. | Grundsätze |
 |---|---|---|
@@ -187,29 +184,27 @@ che Verwirkungsfrist danach zu befragen, ob sie, gegebenenfalls vorsorglich, b. 
 
 <sup>2</sup> Der Strafantrag gilt vorbehältlich einer gegenteiligen Willensäusserung der sche Kenntnisse erfordert. berechtigten Person für alle in Frage kommenden Antragsdelikte.
 
-<sup>3</sup> Der Strafantrag ist in der Regel schriftlich zu stellen und von der berechtigten
+<sup>3</sup> Als Straftaten im Bereich des organisierten Verbrechens gelten solche:
 
-<sup>3</sup> Als Straftaten im Bereich des organisierten Verbrechens gelten solche: Person zu unterzeichnen. a. an denen kriminelle Organisationen im Sinne von Artikel 260<sup>ter</sup> StGB
+<sup>3</sup> Der Strafantrag ist in der Regel schriftlich zu stellen und von der berechtigten an denen kriminelle Organisationen im Sinne von Artikel 260<sup>ter</sup> StGB a. Person zu unterzeichnen. beteiligt sind, oder
 
-<sup>4</sup> Die Strafverfolgung setzt erst ein, wenn der Strafantrag bei den Strafverfolbeteiligt sind, oder gungsbehörden gestellt worden ist. Die notwendigen Vorkehren zur Ermittlung b. die der Unterstützung krimineller Organisationen dienen. des Sachverhalts und der Täterschaft sowie sichernde Massnahmen nach §
+<sup>4</sup> Die Strafverfolgung setzt erst ein, wenn der Strafantrag bei den Strafverfolb. die der Unterstützung krimineller Organisationen dienen. gungsbehörden gestellt worden ist. Die notwendigen Vorkehren zur Ermittlung
 
-<sup>4</sup> Das Besondere Untersuchungsrichteramt hat innerhalb seines Zuständig- 122 werden unabhängig davon umgehend getroffen. keitsbereichs dieselben Rechte und Pflichten wie die Statthalterämter und die Staatsanwaltschaft.
+<sup>4</sup> Das Besondere Untersuchungsrichteramt hat innerhalb seines Zuständigdes Sachverhalts und der Täterschaft sowie sichernde Massnahmen nach § keitsbereichs dieselben Rechte und Pflichten wie die Statthalterämter und die 122 werden unabhängig davon umgehend getroffen. Staatsanwaltschaft.
 
-II. Verfahrensarten
+### Verfahren
 
-#### § 9 Verfahren <a id="art-9"></a>
+#### § 9 II. Verfahrensarten <a id="art-9"></a>
 
-<sup>1</sup> Die Statthalterämter orientieren das Besondere Untersuchungsrichteramt
+<sup>1</sup> Die Statthalterämter orientieren das Besondere Untersuchungsrichteramt umgehend über Strafhandlungen gemäss § 8.
 
 ### Öffentliche Klage
 
 #### § 12 <a id="art-12"></a>
 
-umgehend über Strafhandlungen gemäss § 8.
+<sup>2</sup> Die Statthalterämter und das Besondere Untersuchungsrichteramt verständi-
 
-<sup>1</sup> Auf öffentliche Klage hin, die durch die Staatsanwaltschaft erhoben wird,
-
-<sup>2</sup> Die Statthalterämter und das Besondere Untersuchungsrichteramt verständibeurteilt das Gericht alle Straftaten, die in diesem Gesetz nicht ausdrücklich gen sich im Einzelfall über die Zuständigkeit für die Durchführung der Strafder Verfolgung durch die Privatklage vorbehalten oder durch Strafbefehl untersuchung. Kommt keine Einigung zustande, entscheidet das Präsidium erledigt worden sind. des Verfahrensgerichts in Strafsachen endgültig.
+<sup>1</sup> Auf öffentliche Klage hin, die durch die Staatsanwaltschaft erhoben wird, gen sich im Einzelfall über die Zuständigkeit für die Durchführung der Strafbeurteilt das Gericht alle Straftaten, die in diesem Gesetz nicht ausdrücklich untersuchung. Kommt keine Einigung zustande, entscheidet das Präsidium der Verfolgung durch die Privatklage vorbehalten oder durch Strafbefehl des Verfahrensgerichts in Strafsachen endgültig. erledigt worden sind.
 
 <sup>2</sup> Die Staatsanwaltschaft ist, wenn die gesetzlichen Voraussetzungen erfüllt sind, zur Anklageerhebung verpflichtet.
 
@@ -217,7 +212,7 @@ umgehend über Strafhandlungen gemäss § 8.
 
 <sup>1</sup> <sup>GS 22.34, SGS 221</sup> Ergänzung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007 7 8
+79 - 1.9.2007 7 8
 
 <sup>1</sup> Auf Privatklage hin beurteilt das Strafgerichtspräsidium ohne Mitwirkung der angeschuldigte Person zu Beginn des untersuchungsrichterlichen Verfahrens, Staatsanwaltschaft Ehrverletzungen (Artikel 173–178 StGB). spätestens jedoch zu Beginn der ersten Einvernahme vor dem Statthalteramt in verständlicher Form hinzuweisen. Dieser Hinweis ist in das Protokoll auf-
 
@@ -264,7 +259,7 @@ trächtigungen oder wegen ihrer Jugend oder Unerfahrenheit nicht in der
 
 <sup>3</sup> Auf das Recht zum Beizug von Verteidigerinnen und Verteidigern ist die Verteidigung das Mandat ab, gibt ihr das Präsidium des Verfahrensgerichts in Strafsachen oder das Präsidium des Gerichts, an das der Fall überwiesen SR 312.5
 
-78 - 1.1.2007 9 10
+79 - 1.9.2007 9 10
 
 wurde, eine Verteidigung bei. Den Wünschen der angeschuldigten Person ist Verteidigung ein. nach Möglichkeit Rechnung zu tragen.
 
@@ -334,7 +329,7 @@ che Vertreterin oder den gesetzlichen Vertreter nicht hinreichend gewahrt
 
 SR 312.5 <sup>Ergänzung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.</sup>
 
-78 - 1.1.2007 11 12
+79 - 1.9.2007 11 12
 
 <sup>4</sup> Gegen die Ablehnung der provisorischen Einstellung ist kein Rechtsmittel Allen mit einem Strafverfahren befassten Behörden ist es untersagt, aus den gegeben. Akten einer hängigen Untersuchung Mitteilungen an Drittpersonen zu machen. Vorbehalten bleiben die Fälle, in denen
 
@@ -398,7 +393,7 @@ Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
 
 <sup>2</sup> <sup>SGS 170</sup> Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup>
 
-78 - 1.1.2007 13 14
+79 - 1.9.2007 13 14
 
 lichkeit der Verfahrenskosten von vornherein ausserhalb jeder Möglichkeit steht. III. Verfahrenskosten
 
@@ -458,15 +453,11 @@ Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
 |---|---|---|---|
 | Ergänzung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. | Ergänzung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. |
 
-78 - 1.1.2007 15 16
+79 - 1.9.2007 15 16
 
-| 2 Aussagen sind in der Regel in direkter Rede zu protokollieren. In entschei- | e. | der Antrag offensichtlich zur Verfolgung anderweitiger, privater Interessen |
-|---|---|---|
-| denden Bereichen sollen auch die gestellten Fragen protokolliert werden. | gestellt wird. |
-| 3 Die einvernommene Person hat das Protokoll durchzulesen und dessen | 3 Abgelehnte Beweisanträge können im gerichtlichen Verfahren wiederholt |
-| Richtigkeit unterschriftlich zu bestätigen. Weigert sie sich, wird dies fest- | werden. |
+<sup>2</sup> Aussagen sind in der Regel in direkter Rede zu protokollieren. In entscheidenden Bereichen sollen auch die gestellten Fragen protokolliert werden. gestellt wird.
 
-gehalten. Ist eine Übersetzerin oder ein Übersetzer beigezogen worden, unterzeichnet auch sie oder er das Protokoll.
+<sup>3</sup> Die einvernommene Person hat das Protokoll durchzulesen und dessen <sup>3</sup> Abgelehnte Beweisanträge können im gerichtlichen Verfahren wiederholt Richtigkeit unterschriftlich zu bestätigen. Weigert sie sich, wird dies fest- werden. gehalten. Ist eine Übersetzerin oder ein Übersetzer beigezogen worden, unterzeichnet auch sie oder er das Protokoll.
 
 ### Teilnahmerechte, Termine und Verschiebung, Ungültigkeit
 
@@ -517,7 +508,7 @@ Einvernahmen von Zeuginnen, Zeugen, Auskunftspersonen und sachver-
 
 <sup>4</sup> Sofern die Mitteilung des Ausschlusses Gefahren für den Untersuchungsb. der Beweis offensichtlich nicht erforderlich ist; zweck, das Opfer oder andere Verfahrensbeteiligte oder die öffentliche Ordc. das Beweismittel offensichtlich ungeeignet oder unerreichbar ist; nung hervorruft, können die Mitteilung sowie die Vorkehren nach Absatz 3 d. der Antrag offensichtlich zum Zweck der Prozessverschleppung gestellt auch nachträglich erfolgen. Beides ist unverzüglich nachzuholen, sobald die wird;
 
-78 - 1.1.2007 17 18
+79 - 1.9.2007 17 18
 
 Gefahr ausreichend gebannt erscheint.<sup>1</sup> Angeschuldigte Person, Mitbeteiligte
 
@@ -592,7 +583,7 @@ teil für das Verfahren zu befürchten ist.
 
 SR 312.5
 
-78 - 1.1.2007 19 20
+79 - 1.9.2007 19 20
 
 Mehrere angeschuldigte Personen werden in der Regel getrennt einvernom- und auf das Zeugnisverweigerungsrecht, sofern dieses in Frage kommt, sowie men. Die Verfahrensleitung kann sie einander oder anderen Verfahrensbeteilig- auf die Straffolgen der falschen Zeugenaussage (Artikel 307 StGB) und der ten gegenüberstellen. unberechtigten Zeugnisverweigerung (§ 56) aufmerksam zu machen.
 
@@ -652,7 +643,7 @@ Fragen, die sich auf ein strafrechtlich geschütztes Geheimnis beziehen;
 
 <sup>3</sup> <sup>SR 312.5</sup> Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007 21 22
+79 - 1.9.2007 21 22
 
 h.<sup>1</sup> Inhaberinnen und Inhaber vormundschaftlicher Mandate über die ange-
 
@@ -709,7 +700,7 @@ Ergänzung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
 
 <sup>2</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup> Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup>
 
-78 - 1.1.2007 23 24
+79 - 1.9.2007 23 24
 
 <sup>2</sup> Als sachverständige Person kann nur ernannt werden, wer die erforderlichen Ordnungsbusse gemäss § 26 Absatz 3 auferlegen. Gleichzeitig ist ihr eine Fachkenntnisse besitzt und nicht als Richterin oder Richter abgelehnt werden letzte Frist zu setzen, nach deren unbenutztem Ablauf sie den Folgen der könnte. unberechtigten Zeugnisverweigerung unterliegt.
 
@@ -770,7 +761,7 @@ schau an Ort und Stelle. Sie oder er hält die Umstände fest, unter denen der
 
 <sup>2</sup> Hält die sachverständige Person die Frist nicht ein und bringt sie dafür keine <sup>2</sup> Medizinalpersonen, welche die verstorbene Person in der dem Tod unmittelgenügenden Entschuldigungsgründe vor, kann ihr die Verfahrensleitung eine bar vorangegangenen Zeit behandelt haben, sollen in der Regel nicht als
 
-78 - 1.1.2007 25 26
+79 - 1.9.2007 25 26
 
 ### Vorladung, Vorführung
 
@@ -837,7 +828,7 @@ VI. Zwangsmassnahmen
 
 ### Vorläufige Festnahme, Festhalten durch Privatpersonen 2.
 
-78 - 1.1.2007 27 28
+79 - 1.9.2007 27 28
 
 ren eröffnet worden ist und aufgrund konkreter Indizien ernsthaft zu befürchten ist, sie werde die Freiheit benützen:
 
@@ -915,7 +906,7 @@ Buchstaben a–c ausreichend begegnet werden kann.
 
 Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
 
-78 - 1.1.2007 29 30
+79 - 1.9.2007 29 30
 
 Verbindung mit der zu überwachenden Person ist zulässig. befehls auszuhändigen.
 
@@ -984,7 +975,7 @@ werden kann (§ 85);
 
 <sup>3</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007. <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup>
 
-78 - 1.1.2007 31 32
+79 - 1.9.2007 31 32
 
 <sup>3</sup> Weist ein Statthalteramt, die Staatsanwaltschaft oder das Besondere Unter- <sup>1</sup> Verhaftete Personen werden im Bezirksgefängnis untergebracht, ausnahmssuchungsrichteramt das Gesuch ab, kann die verhaftete Person innert 5 weise und nur für kurze Zeit auf einem Polizeiposten. Zeit, Ort und Umstände Tagen seit Eröffnung schriftlich und begründet beim Präsidium des Verfah- der Verhaftung werden protokolliert. rensgerichts in Strafsachen dagegen Beschwerde erheben. Die Beschwerde
 
@@ -1034,7 +1025,7 @@ vor Ablauf der Haftdauer beim Verfahrensgericht in Strafsachen den Antrag auf
 
 <sup>1</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> Ergänzung bzw. Berichtigung vom 25. August 2004 (GS 35.231), in Kraft seit 1. Januar 2004.
 
-78 - 1.1.2007 33 34
+79 - 1.9.2007 33 34
 
 entgegenstehen. Vor einer Verlegung in eine Massnahmevollzugsanstalt holt sie das Einverständnis der Staatsanwaltschaft und des Präsidiums des in der
 
@@ -1084,7 +1075,7 @@ mehr statt.<sup>2</sup> § 92
 
 <sup>1</sup> <sup>Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.</sup> Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007 35 36
+79 - 1.9.2007 35 36
 
 ### Durchsuchung von Sachen, Beschlagnahme
 
@@ -1138,209 +1129,219 @@ Gewaltsame Durchsuchung beschränkungen sichergestellt werden. Betrifft die Verf
 
 Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. <sup>Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.</sup>
 
-78 - 1.1.2007 37 38
+79 - 1.9.2007 37 38
 
-Vollstreckung eines Strafurteils aus andern Gründen geboten, kann von ihrem richterliche Behörde gemäss Artikel 4 Absatz 6 BÜPF: das Präsidium des Vermögen so viel beschlagnahmt werden, als zur Deckung der Verfahrens- Verfahrensgerichts in Strafsachen; kosten, einer allfälligen Busse und von allfälligen Schadenersatz- und Genuge. verantwortliche Behörde gemäss Artikel 8 Absätze 1-3 und Artikel 9 tuungsforderungen voraussichtlich erforderlich ist. Absatz 3 BÜPF: die Statthalterämter und das Besondere Untersuchungsrichteramt.
+Vollstreckung eines Strafurteils aus andern Gründen geboten, kann von ihrem anordnende Behörde nach Artikel 6 Buchstabe a Ziffer 4 BÜPF: die Statt- Vermögen so viel beschlagnahmt werden, als zur Deckung der Verfahrens- halterämter oder das Besondere Untersuchungsrichteramt; kosten, einer allfälligen Busse und von allfälligen Schadenersatz- und Genugb. genehmigende Behörde nach Artikel 7 Absatz 1 Buchstabe c BÜPF: das tuungsforderungen voraussichtlich erforderlich ist. Präsidium des Verfahrensgerichts in Strafsachen;
 
-#### § 101 Verzeichnis, Verwahrung und Verwaltung <a id="art-101"></a>
+- c. Beschwerdeinstanz gemäss Artikel 10 Absatz 5 Buchstabe c BÜPF: die
 
-#### § 103 Einsatz technischer Überwachungsgeräte: Voraussetzungen<sup>1</sup> <a id="art-103"></a>
+#### § 101 <a id="art-101"></a>
 
-<sup>1</sup> Über die beschlagnahmten Gegenstände und Vermögenswerte wird ein Verzeichnis erstellt. Die bisherige Inhaberin oder der bisherige Inhaber hat das
+Verzeichnis, Verwahrung und Verwaltung Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts; d. richterliche Behörde gemäss Artikel 4 Absatz 6 BÜPF: das Präsidium des
 
-<sup>1</sup> Die Verfahrensleitung kann den Einsatz technischer Überwachungsgeräte Verzeichnis zu unterschreiben und erhält ein Doppel. (Artikel 179bis ff. StGB) anordnen, wenn:<sup>2</sup>
+<sup>1</sup> Über die beschlagnahmten Gegenstände und Vermögenswerte wird ein Verzeichnis erstellt. Die bisherige Inhaberin oder der bisherige Inhaber hat das Verfahrensgerichts in Strafsachen; Verzeichnis zu unterschreiben und erhält ein Doppel. e. verantwortliche Behörde gemäss Artikel 8 Absätze 1-3 und Artikel 9
+
+<sup>2</sup> Die beschlagnahmten Gegenstände und Vermögenswerte werden sicher Absatz 3 BÜPF: die Statthalterämter und das Besondere Untersuchungsverwahrt und verwaltet. richteramt.
+
+<sup>3</sup> Droht ihre Zerstörung oder erhebliche Entwertung oder ist ihre Verwahrung
+
+| mit unverhältnismässigem Aufwand verbunden, so ist, wenn damit keine | § 103 | Einsatz technischer Überwachungsgeräte: Voraussetzungen1 |
+|---|---|---|
+
+Beeinträchtigung des Verfahrens verbunden ist, im Rahmen der Verwaltung
+
+<sup>1</sup> Die Verfahrensleitung kann den Einsatz technischer Überwachungsgeräte eine Verwertung zulässig.<sup>1</sup> (Artikel 179bis ff. StGB) anordnen, wenn:<sup>2</sup>
 
 - a.<sup>3</sup> eine Straftat verfolgt wird, deren Schwere oder Eigenart den Eingriff recht-
-
-<sup>2</sup> Die beschlagnahmten Gegenstände und Vermögenswerte werden sicher verwahrt und verwaltet. fertigt,
-
-<sup>3</sup> Droht ihre Zerstörung oder erhebliche Entwertung oder ist ihre Verwahrung b. bestimmte Tatsachen den Verdacht erwecken, dass die zu überwachende mit unverhältnismässigem Aufwand verbunden, so ist, wenn damit keine Person die Tat begangen oder daran teilgenommen hat, und Beeinträchtigung des Verfahrens verbunden ist, im Rahmen der Verwaltung c. die notwendigen Ermittlungen ohne die Überwachung wesentlich erschwert eine Verwertung zulässig.<sup>1</sup> würden oder andere Untersuchungshandlungen erfolglos geblieben sind oder weniger eingreifende Massnahmen wahrscheinlich nicht ausreichen.
 
 ### Aufhebung der Beschlagnahme, Entscheid über die weitere
 
 #### § 102 <a id="art-102"></a>
 
-<sup>2</sup> Die Anordnung ist zu begründen und bedarf der Genehmigung durch das
+fertigt,
 
 ### Verwendung
 
-Präsidium des Verfahrensgerichts in Strafsachen.
+- b. bestimmte Tatsachen den Verdacht erwecken, dass die zu überwachende
 
-<sup>1</sup> Die Beschlagnahme ist aufzuheben, sobald sie für das Verfahren nicht mehr notwendig ist, spätestens jedoch mit der Beendigung des Verfahrens.
+<sup>1</sup> Die Beschlagnahme ist aufzuheben, sobald sie für das Verfahren nicht mehr Person die Tat begangen oder daran teilgenommen hat, und notwendig ist, spätestens jedoch mit der Beendigung des Verfahrens. c. die notwendigen Ermittlungen ohne die Überwachung wesentlich erschwert
+
+<sup>2</sup> Die für die Beendigung des Verfahrens zuständige Behörde entscheidet über würden oder andere Untersuchungshandlungen erfolglos geblieben sind die weitere Verwendung der beschlagnahmten Sachen. oder weniger eingreifende Massnahmen wahrscheinlich nicht ausreichen.
+
+<sup>3</sup> Die Verfahrensleitung beauftragt die Justiz-, Polizei- und Militärdirektion mit <sup>2</sup> Die Anordnung ist zu begründen und bedarf der Genehmigung durch das der Verwahrung, Versteigerung, Verwertung und Entsorgung von beschlag- Präsidium des Verfahrensgerichts in Strafsachen. nahmten oder eingezogenen Gütern. Ein allfälliger Verwertungserlös ist nach Abzug der Lager- und Verwertungskosten der Verfahrensleitung zurückzuer-
 
 #### § 104 Überwachung von Drittpersonen <a id="art-104"></a>
 
-<sup>2</sup> Die für die Beendigung des Verfahrens zuständige Behörde entscheidet über
+statten. Das Nähere regelt der Regierungsrat.<sup>2</sup>
 
-<sup>1</sup> Sind die Voraussetzungen gemäss § 103 erfüllt, so können Drittpersonen die weitere Verwendung der beschlagnahmten Sachen. überwacht werden, wenn aufgrund bestimmter Tatsachen angenommen werden muss, dass sie für die angeschuldigte oder verdächtige Person bestimmte oder von ihr herrührende Mitteilungen entgegennehmen oder weitergeben.
+<sup>1</sup> Sind die Voraussetzungen gemäss § 103 erfüllt, so können Drittpersonen überwacht werden, wenn aufgrund bestimmter Tatsachen angenommen werden muss, dass sie für die angeschuldigte oder verdächtige Person bestimmte
 
 #### 7. Überwachung des Post- und Fernmeldeverkehrs, Einsatz
 
-<sup>2</sup> Ausgenommen sind Drittpersonen, die gemäss § 54 Absatz 1 Buchstabe e
+oder von ihr herrührende Mitteilungen entgegennehmen oder weitergeben.
 
 ### technischer Überwachungsgeräte
 
-das Zeugnis verweigern dürfen.
+<sup>2</sup> Ausgenommen sind Drittpersonen, die gemäss § 54 Absatz 1 Buchstabe e das Zeugnis verweigern dürfen.
+
+#### § 102a<sup>3</sup> Überwachung des Post- und Fernmeldeverkehrs: zuständige <a id="art-102a"></a>
 
 <sup>3</sup> ...<sup>4</sup>
 
-#### § 102a<sup>2</sup> Überwachung des Post- und Fernmeldeverkehrs: zuständige Behörden <a id="art-102a"></a>
-
-#### § 105 Verfahren <a id="art-105"></a>
+### Behörden
 
 Die zuständigen Behörden gemäss dem Bundesgesetz betreffend die Überwa-
 
-<sup>1</sup> Die Verfahrensleitung reicht dem Präsidium des Verfahrensgerichts in Strafchung des Post- und Fernmeldeverkehrs sind: sachen innert 24 Stunden eine Abschrift der Verfügung samt den Akten und a. anordnende Behörde nach Artikel 6 Buchstabe a Ziffer 4 BÜPF: die Statteiner kurzen Begründung zur Genehmigung ein. halterämter oder das Besondere Untersuchungsrichteramt;
+### Verfahren
 
-<sup>2</sup> Das Präsidium entscheidet anhand der Begründung und der Akten innert 5 b. genehmigende Behörde nach Artikel 7 Absatz 1 Buchstabe c BÜPF: das Arbeitstagen über die Zulässigkeit der Verfügung. Sie wird aufgehoben bei Präsidium des Verfahrensgerichts in Strafsachen; Feststellung einer Rechtsverletzung, einschliesslich Überschreitung oder c. Beschwerdeinstanz gemäss Artikel 10 Absatz 5 Buchstabe c BÜPF: die Missbrauch des Ermessens. Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts;
+#### § 105 <a id="art-105"></a>
 
-<sup>1</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
+chung des Post- und Fernmeldeverkehrs sind:
 
-<sup>2</sup>
+<sup>1</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007. <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup>
 
-| 1 | Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007. | 3 | Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. |
+<sup>1</sup> <sup>2</sup>
+
+| 2 | Ergänzung vom 16. November 2006 (GS 36.213), in Kraft seit 1. August 2007. | 3 | Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. |
 |---|---|---|---|
 | Ergänzung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. | Aufgehoben am 22. Mai 2003 (GS 34.1272), mit Wirkung ab 1. Januar 2004. |
 
-78 - 1.1.2007 39 40
+79 - 1.9.2007 39 40
+
+<sup>1</sup> Die Verfahrensleitung reicht dem Präsidium des Verfahrensgerichts in Straf- <sup>1</sup> Die Verfahrensleitung sichtet die eingegangenen Überwachungsergebnisse sachen innert 24 Stunden eine Abschrift der Verfügung samt den Akten und und entscheidet über deren weitere Verwendung. Aufzeichnungen, die für die einer kurzen Begründung zur Genehmigung ein. Untersuchung nicht notwendig sind oder aus dem Verkehr mit Personen herrühren, die gemäss § 54 Absatz 1 Buchstabe e zeugnisverweigerungs-
+
+<sup>2</sup> Das Präsidium entscheidet anhand der Begründung und der Akten innert 5 berechtigt sind, dürfen im Verfahren nicht verwendet werden. Arbeitstagen über die Zulässigkeit der Verfügung. Sie wird aufgehoben bei Feststellung einer Rechtsverletzung, einschliesslich Überschreitung oder <sup>2</sup> Ist die Verwendung zulässig, so werden Überwachungsergebnisse, die als Missbrauch des Ermessens. Beweismittel dienen, zu den Akten genommen. Überwachungsergebnisse, die lediglich als Fahndungshilfe dienen, sind gesondert unter Verschluss zu halten
 
 <sup>3</sup> Der Entscheid des Präsidiums ist summarisch zu begründen. und spätestens nach Eintritt der Verfolgungsverjährung zu vernichten.
 
-<sup>4</sup> Das Präsidium sorgt dafür, dass die Überwachung nach Ablauf der Frist oder <sup>3</sup> Die Aufzeichnungen sind gesondert unter Verschluss zu halten und nach bei Aufhebung der Anordnung eingestellt wird. Abschluss des Verfahrens zu vernichten, sofern nicht im Einstellungsbeschluss oder im Endurteil etwas anderes verfügt wird.
+<sup>4</sup> Das Präsidium sorgt dafür, dass die Überwachung nach Ablauf der Frist oder
 
-<sup>5</sup> Das Genehmigungsverfahren ist auch gegenüber Betroffenen geheim.
+<sup>3</sup> Die Aufzeichnungen sind gesondert unter Verschluss zu halten und nach bei Aufhebung der Anordnung eingestellt wird. Abschluss des Verfahrens zu vernichten, sofern nicht im Einstellungsbe-
+
+<sup>5</sup> Das Genehmigungsverfahren ist auch gegenüber Betroffenen geheim. schluss oder im Endurteil etwas anderes verfügt wird.
+
+### Dauer der Überwachung
+
+#### § 106 <a id="art-106"></a>
 
 #### § 109 Zufallsfunde <a id="art-109"></a>
 
-#### § 106 Dauer der Überwachung <a id="art-106"></a>
+<sup>1</sup> Die Verfügung, mit der die Überwachung angeordnet worden ist, bleibt höch- Ergeben sich aus einer Überwachung Hinweise auf bisher nicht bekannte stens 3 Monate in Kraft; sie kann jeweils um weitere 3 Monate verlängert Straftaten, so können diese mit nachträglicher Genehmigung des Präsidiums werden. des Verfahrensgerichts in Strafsachen verfolgt werden, wenn auch bezüglich
 
-Ergeben sich aus einer Überwachung Hinweise auf bisher nicht bekannte
+<sup>2</sup> Die Verlängerungsverfügung ist dem Präsidium des Verfahrensgerichts in dieser Taten die Voraussetzungen der Überwachung gemäss § 103 erfüllt sind. Strafsachen samt den Akten und der Begründung innert 10 Tagen vor Ablauf der Frist zur Genehmigung einzureichen.
 
-<sup>1</sup> Die Verfügung, mit der die Überwachung angeordnet worden ist, bleibt höch- Straftaten, so können diese mit nachträglicher Genehmigung des Präsidiums stens 3 Monate in Kraft; sie kann jeweils um weitere 3 Monate verlängert des Verfahrensgerichts in Strafsachen verfolgt werden, wenn auch bezüglich werden. dieser Taten die Voraussetzungen der Überwachung gemäss § 103 erfüllt sind.
+<sup>3</sup> Die Verfahrensleitung stellt die Überwachung ein, sobald sie nicht mehr
 
-<sup>2</sup> Die Verlängerungsverfügung ist dem Präsidium des Verfahrensgerichts in Strafsachen samt den Akten und der Begründung innert 10 Tagen vor Ablauf der Frist zur Genehmigung einzureichen.
+#### 8. Einsatz von V-Personen
 
-| 3 Die Verfahrensleitung stellt die Überwachung ein, sobald sie nicht mehr | 8. | Einsatz von V-Personen |
-|---|---|---|
+notwendig ist oder die Verfügung, mit der sie angeordnet worden ist, aufgehoben wird oder abgelaufen ist.
 
-notwendig ist oder die Verfügung, mit der sie angeordnet worden ist, aufgehoben wird oder abgelaufen ist. Anordnung, Genehmigung des Einsatzes und
+##### § 110 Anordnung, Genehmigung des Einsatzes und Vertraulichkeitszusage <a id="art-110"></a>
 
-#### § 110 Vertraulichkeitszusage <a id="art-110"></a>
+##### § 107 Mitteilungspflicht <a id="art-107"></a>
 
-#### § 107 <a id="art-107"></a>
+<sup>1</sup> Als V-Person im Sinne dieses Gesetzes gilt, wer:
 
-Mitteilungspflicht <sup>1</sup> Als V-Person im Sinne dieses Gesetzes gilt, wer:
+<sup>1</sup> Spätestens nach Abschluss der Untersuchung ist den betroffenen Personen a. aufgrund eines besonderen Auftrages im Rahmen der Strafverfolgung zur mitzuteilen, dass die Massnahme des Einsatzes technischer Überwachungs- Aufklärung eines schweren Vergehens oder Verbrechens eingesetzt wird, geräte gegen sie ergriffen worden ist.<sup>1</sup> und
 
-| 1 Spätestens nach Abschluss der Untersuchung ist den betroffenen Personen | a. | aufgrund eines besonderen Auftrages im Rahmen der Strafverfolgung zur |
-|---|---|---|
-| mitzuteilen, dass die Massnahme des Einsatzes technischer Überwachungs- | Aufklärung eines schweren Vergehens oder Verbrechens eingesetzt wird, |
-| geräte gegen sie ergriffen worden ist.1 | und |
-| 2 Die Mitteilung kann jedoch mit Zustimmung des Präsidiums des Verfahrens- | b. | konkretisierend auf das Handlungsgeschehen einwirkt, ohne gegenüber |
-| gerichts in Strafsachen unterbleiben, wenn für ein laufendes oder ein un- | Dritten Identität und Funktion offen zu legen. |
-| mittelbar bevorstehendes Strafverfahren schwere Nachteile, die den Verzicht | 2 Die Verfahrensleitung kann den Einsatz von V-Personen anordnen. Die |
+<sup>2</sup> Die Mitteilung kann jedoch mit Zustimmung des Präsidiums des Verfahrensb. konkretisierend auf das Handlungsgeschehen einwirkt, ohne gegenüber gerichts in Strafsachen unterbleiben, wenn für ein laufendes oder ein un- Dritten Identität und Funktion offen zu legen. mittelbar bevorstehendes Strafverfahren schwere Nachteile, die den Verzicht
 
-auf die Mitteilung überwiegen, zu befürchten wären. Anordnung ist zu begründen und bedarf der Genehmigung durch das Präsidium
+<sup>2</sup> Die Verfahrensleitung kann den Einsatz von V-Personen anordnen. Die auf die Mitteilung überwiegen, zu befürchten wären. Anordnung ist zu begründen und bedarf der Genehmigung durch das Präsidium
 
 <sup>3</sup> Die Verfahrensleitung informiert das Präsidium des Verfahrensgerichts in des Verfahrensgerichts in Strafsachen. Strafsachen über den Abschluss des Einsatzes technischer Überwachungs-
 
-<sup>3</sup> Die Anordnung bleibt höchstens 3 Monate in Kraft. Sie kann durch die Vergeräte.<sup>2</sup> fahrensleitung in begründeten Fällen um jeweils höchstens drei Monate verlängert werden. Die Verlängerung bedarf der Genehmigung durch das Präsidium des Verfahrensgerichts in Strafsachen.
+<sup>3</sup> Die Anordnung bleibt höchstens 3 Monate in Kraft. Sie kann durch die Vergeräte.<sup>2</sup> fahrensleitung in begründeten Fällen um jeweils höchstens drei Monate verlängert werden. Die Verlängerung bedarf der Genehmigung durch das Präsidium
 
-#### § 108<sup>3</sup> Verwendung der Überwachungsergebnisse <a id="art-108"></a>
+##### § 108<sup>3</sup> Verwendung der Überwachungsergebnisse <a id="art-108"></a>
 
-<sup>4</sup> Die Genehmigung kann auf begründeten Antrag der Verfahrensleitung mit der
+des Verfahrensgerichts in Strafsachen.
 
-<sup>1</sup> Die Verfahrensleitung sichtet die eingegangenen Überwachungsergebnisse Vertraulichkeitszusage verbunden werden. Die Vertraulichkeit wird zugesagt, und entscheidet über deren weitere Verwendung. Aufzeichnungen, die für die wenn zureichende Gründe zur Befürchtung Anlass geben, dass der V-Person Untersuchung nicht notwendig sind oder aus dem Verkehr mit Personen oder Dritten bei Bekanntwerden der wahren Identität schwerwiegende Nachteile herrühren, die gemäss § 54 Absatz 1 Buchstabe e zeugnisverweigerungsdrohen. berechtigt sind, dürfen im Verfahren nicht verwendet werden.
-
-<sup>5</sup> Durch die Vertraulichkeitszusage wird die wahre Identität der V-Person auch
-
-<sup>2</sup> Ist die Verwendung zulässig, so werden Überwachungsergebnisse, die als nach Abschluss eines Einsatzes geheimgehalten, insbesondere im gericht- Beweismittel dienen, zu den Akten genommen. Überwachungsergebnisse, die lichen Verfahren und in den Verfahrensakten. lediglich als Fahndungshilfe dienen, sind gesondert unter Verschluss zu halten
-
-<sup>6</sup> Ungeachtet der Vertraulichkeitszusage teilt das Präsidium des Verfahrens- Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. gerichts in Strafsachen die wahre Identität dem Strafgerichtspräsidium bezie-
+<sup>4</sup> Die Genehmigung kann auf begründeten Antrag der Verfahrensleitung mit der Vertraulichkeitszusage verbunden werden. Die Vertraulichkeit wird zugesagt, Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
 
 <sup>1</sup>
 
-<sup>2</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> hungsweise dem Präsidium der Abteilung Zivil- und Strafrecht des Kantons- Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
+| 2 | Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. | wenn zureichende Gründe zur Befürchtung Anlass geben, dass der V-Person |
+|---|---|---|
 
-78 - 1.1.2007 41 42
+Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
 
-gerichts auf Anfrage hin mit.<sup>1</sup> Diese sind ihrerseits gebunden an die Vertrau- die Voraussetzungen des Einsatzes nicht mehr erfüllt sind; lichkeitszusage gegenüber Dritten, eingeschlossen die Richterinnen und b. die V-Personen die Grenzen des zulässigen Einsatzes überschritten Richter. haben;
+79 - 1.9.2007 41 42
+
+oder Dritten bei Bekanntwerden der wahren Identität schwerwiegende Nachteile den Tatentschluss der verdächtigten Person hervorzurufen; drohen. b. den bestehenden Tatentschluss zu erweitern.
+
+<sup>5</sup> Durch die Vertraulichkeitszusage wird die wahre Identität der V-Person auch
+
+<sup>2</sup> Überschreiten die V-Personen die Schranken des zulässigen Verhaltens, so nach Abschluss eines Einsatzes geheimgehalten, insbesondere im gerichtdürfen die dadurch unmittelbar gewonnenen Erkenntnisse nicht zum Nachteil lichen Verfahren und in den Verfahrensakten. der angeschuldigten Person verwendet werden.
+
+<sup>6</sup> Ungeachtet der Vertraulichkeitszusage teilt das Präsidium des Verfahrensgerichts in Strafsachen die wahre Identität dem Strafgerichtspräsidium bezie-
+
+##### § 114 Abbruch des Einsatzes der V-Person <a id="art-114"></a>
+
+hungsweise dem Präsidium der Abteilung Zivil- und Strafrecht des Kantons- Die Verfahrensleitung bricht den Einsatz von V-Personen unverzüglich ab, gerichts auf Anfrage hin mit.<sup>1</sup> Diese sind ihrerseits gebunden an die Vertrauwenn: lichkeitszusage gegenüber Dritten, eingeschlossen die Richterinnen und a. die Voraussetzungen des Einsatzes nicht mehr erfüllt sind; Richter. b. die V-Personen die Grenzen des zulässigen Einsatzes überschritten haben;
+
+##### § 111 Voraussetzungen des Einsatzes <a id="art-111"></a>
 
 - c. die V-Personen in schwerwiegender Weise von den Instruktionen abgewi-
 
-#### § 111 Voraussetzungen des Einsatzes chen sind. <a id="art-111"></a>
+<sup>1</sup> Der Einsatz von V-Personen ist zulässig, wenn: chen sind. a. die Schwere oder Eigenart der Straftat, für die Tatverdacht besteht, diese Massnahme rechtfertigt, und
 
-<sup>1</sup> Der Einsatz von V-Personen ist zulässig, wenn:
+### Mitteilungspflicht
 
-#### § 115 Mitteilungspflicht <a id="art-115"></a>
+#### § 115 <a id="art-115"></a>
 
-a. die Schwere oder Eigenart der Straftat, für die Tatverdacht besteht, diese Massnahme rechtfertigt, und <sup>1</sup> Spätestens nach Abschluss der Untersuchung ist den betroffenen Personen
+b. andere Untersuchungshandlungen erfolglos geblieben sind oder weniger
 
-| b. | andere Untersuchungshandlungen erfolglos geblieben sind oder weniger | mitzuteilen, dass die Massnahme des Einsatzes von V-Personen gegen sie |
-|---|---|---|
-| eingreifende Massnahmen wahrscheinlich nicht ausreichen. | ergriffen worden ist. |
-| 2 Die Straftat wiegt insbesondere schwer, wenn es sich um Verbrechen handelt | 2 Die Mitteilung kann jedoch mit Zustimmung des Präsidiums des Verfahrens- |
-| und Anhaltspunkte dafür bestehen, dass sie Bezüge zur organisierten Krimi- | gerichts in Strafsachen unterbleiben, wenn für ein laufendes oder ein un- |
-| nalität aufweist. | mittelbar bevorstehendes Strafverfahren schwere Nachteile, die den Verzicht |
+<sup>1</sup> Spätestens nach Abschluss der Untersuchung ist den betroffenen Personen eingreifende Massnahmen wahrscheinlich nicht ausreichen. mitzuteilen, dass die Massnahme des Einsatzes von V-Personen gegen sie
+
+<sup>2</sup> Die Straftat wiegt insbesondere schwer, wenn es sich um Verbrechen handelt ergriffen worden ist. und Anhaltspunkte dafür bestehen, dass sie Bezüge zur organisierten Krimi-
+
+<sup>2</sup> Die Mitteilung kann jedoch mit Zustimmung des Präsidiums des Verfahrensnalität aufweist. gerichts in Strafsachen unterbleiben, wenn für ein laufendes oder ein unmittelbar bevorstehendes Strafverfahren schwere Nachteile, die den Verzicht
+
+#### § 112 Instruktion, Begleitung und Überwachung des Einsatzes von <a id="art-112"></a>
 
 auf die Mitteilung überwiegen, zu befürchten wären.
 
-<sup>3</sup> Die Verfahrensleitung informiert das Präsidium des Verfahrensgerichts in
-
-### Instruktion, Begleitung und Überwachung des Einsatzes von
-
-#### § 112 <a id="art-112"></a>
-
-Strafsachen über den Abschluss des Einsatzes der V-Person.
-
 ### V-Personen
 
-<sup>1</sup> Die Verfahrensleitung instruiert, begleitet und überwacht die V-Personen.
+<sup>3</sup> Die Verfahrensleitung informiert das Präsidium des Verfahrensgerichts in
 
-### Zufallsfunde
+<sup>1</sup> Die Verfahrensleitung instruiert, begleitet und überwacht die V-Personen. Strafsachen über den Abschluss des Einsatzes der V-Person.
 
-#### § 116 <a id="art-116"></a>
+<sup>2</sup> Die V-Personen berichten der Verfahrensleitung regelmässig über ihren Einsatz und über ihre Feststellungen.
 
-<sup>2</sup> Die V-Personen berichten der Verfahrensleitung regelmässig über ihren Einsatz und über ihre Feststellungen. Werden den V-Personen bei der ordnungsgemässen Auftragserfüllung andere Straftaten als die in der Anordnung aufgeführten bekannt, so können diese mit
+#### § 116 Zufallsfunde <a id="art-116"></a>
 
-<sup>3</sup> Den V-Personen dürfen keine Erfolgsprämien ausgerichtet werden. nachträglicher Genehmigung des Präsidiums des Verfahrensgerichts in Straf-
+<sup>3</sup> Den V-Personen dürfen keine Erfolgsprämien ausgerichtet werden. Werden den V-Personen bei der ordnungsgemässen Auftragserfüllung andere
 
-<sup>4</sup> Der Einsatz der V-Personen, insbesondere Instruktion, Berichterstattung und sachen verfolgt werden, wenn auch bezüglich dieser Straftaten die Vorausset- Überwachung, werden aktenmässig festgehalten. zungen des Einsatzes von V-Personen gemäss § 111 erfüllt waren.
+<sup>4</sup> Der Einsatz der V-Personen, insbesondere Instruktion, Berichterstattung und Straftaten als die in der Anordnung aufgeführten bekannt, so können diese mit Überwachung, werden aktenmässig festgehalten. nachträglicher Genehmigung des Präsidiums des Verfahrensgerichts in Straf-
 
-<sup>5</sup> Die Akten über nichtbeschuldigte Personen werden vernichtet, wenn sie für das Verfahren nicht mehr benötigt werden, spätestens jedoch mit rechts-
+<sup>5</sup> Die Akten über nichtbeschuldigte Personen werden vernichtet, wenn sie für sachen verfolgt werden, wenn auch bezüglich dieser Straftaten die Voraussetdas Verfahren nicht mehr benötigt werden, spätestens jedoch mit rechtszungen des Einsatzes von V-Personen gemäss § 111 erfüllt waren. kräftigem Abschluss des Verfahrens.
 
 #### § 117 Einvernahme als Zeugin oder Zeuge <a id="art-117"></a>
 
-kräftigem Abschluss des Verfahrens.
-
-<sup>1</sup> Die angeschuldigte Person hat das Recht, die V-Personen vor Gericht als Zeuginnen oder Zeugen befragen zu lassen.
-
 #### § 113 Unzulässiges Verhalten der V-Person <a id="art-113"></a>
 
-<sup>2</sup> Das Gericht trifft die für den Schutz der V-Personen und für die Einhaltung
+<sup>1</sup> Die angeschuldigte Person hat das Recht, die V-Personen vor Gericht als
 
-<sup>1</sup> Die V-Personen dürfen keine Aktivitäten entfalten, die geeignet sind: der Vertraulichkeitszusage erforderlichen Massnahmen. Es kann zu diesem a. den Tatentschluss der verdächtigten Person hervorzurufen; Zweck: b. den bestehenden Tatentschluss zu erweitern. a. auf die Bekanntgabe der Personalien der V-Personen verzichten;
+<sup>1</sup> Die V-Personen dürfen keine Aktivitäten entfalten, die geeignet sind: Zeuginnen oder Zeugen befragen zu lassen.
 
-<sup>2</sup> Überschreiten die V-Personen die Schranken des zulässigen Verhaltens, so b. die Öffentlichkeit für die Befragung der V-Personen auschliessen; dürfen die dadurch unmittelbar gewonnenen Erkenntnisse nicht zum Nachteil c. durch geeignete Massnahmen wie optische Abschirmung oder Stimmender angeschuldigten Person verwendet werden. verzerrung die Identität der V-Personen verbergen.
+<sup>2</sup> Das Gericht trifft die für den Schutz der V-Personen und für die Einhaltung der Vertraulichkeitszusage erforderlichen Massnahmen. Es kann zu diesem Zweck: Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
+
+79 - 1.9.2007 43 44
+
+auf die Bekanntgabe der Personalien der V-Personen verzichten; <sup>1</sup> Die Parteien können gegen Verfügungen der Verfahrensleitung im Untersuchungsverfahren und im Anklageverfahren, durch die ihnen ein nicht wiedergutb. die Öffentlichkeit für die Befragung der V-Personen auschliessen; zumachender Nachteil droht, innert 10 Tagen seit Eröffnung Beschwerde c. durch geeignete Massnahmen wie optische Abschirmung oder Stimmenerheben. Für die Beschwerde gegen den Haftbefehl und für die Beschwerde verzerrung die Identität der V-Personen verbergen. gegen das abgewiesene Haftentlassungsgesuch gelten die §§ 81 und 85.
 
 <sup>3</sup> Bei Vorliegen der Vertraulichkeitszusage ist in jedem Fall auf die Bekannt-
 
-#### § 114 Abbruch des Einsatzes der V-Person <a id="art-114"></a>
+<sup>2</sup> Die Zuständigkeit für die Beurteilung der Beschwerde richtet sich nach § 6. gabe der Personalien der V-Personen zu verzichten.
 
-gabe der Personalien der V-Personen zu verzichten. Die Verfahrensleitung bricht den Einsatz von V-Personen unverzüglich ab,
+<sup>3</sup> Die Beschwerde hat nur aufschiebende Wirkung, wenn dies von der Be-
 
-<sup>4</sup> In den Fällen von Absatz 2 vergewissert sich das Präsidium des Strafgewenn: richts beziehungsweise das Präsidium der Abteilung Zivil- und Strafrecht des
-
-Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
-
-78 - 1.1.2007 43 44
-
-Kantonsgerichts, dass die V-Person glaubwürdig ist.<sup>1</sup> weitere vorsorgliche Massnahmen anordnen.
+<sup>4</sup> In den Fällen von Absatz 2 vergewissert sich das Präsidium des Strafgeschwerdeinstanz auf Antrag oder von Amtes wegen angeordnet wird; sie kann richts beziehungsweise das Präsidium der Abteilung Zivil- und Strafrecht des weitere vorsorgliche Massnahmen anordnen. Kantonsgerichts, dass die V-Person glaubwürdig ist.<sup>1</sup>
 
 <sup>4</sup> Die Beschwerdeinstanz entscheidet raschmöglichst; soweit nötig trifft sie vorsorgliche Massnahmen für die Dauer des Beschwerdeverfahrens.<sup>1</sup> Ihr
 
-### Akteneinsichtsrecht
-
-#### § 118 <a id="art-118"></a>
+#### § 118 Akteneinsichtsrecht <a id="art-118"></a>
 
 Entscheid ist endgültig; vorbehalten bleiben besondere Bestimmungen.
 
@@ -1350,50 +1351,46 @@ Entscheid ist endgültig; vorbehalten bleiben besondere Bestimmungen.
 
 <sup>2</sup> Die Akteneinsicht wird verweigert oder eingeschränkt, soweit dies aufgrund weiteren Verfahrens nach Bedarf nachgeführt. der Vertraulichkeitszusage, eines überwiegenden öffentlichen Interesses oder eines überwiegenden Interesses einer Drittperson oder der V-Person erforder-
 
-### lich erscheint. § 121 Recht und Pflicht zur Anzeige
+#### § 121 Recht und Pflicht zur Anzeige <a id="art-121"></a>
 
-<sup>3</sup> Die Verfahrensleitung ist für die Gewährung der Akteneinsicht zuständig. <sup>1</sup> Jede Person ist berechtigt und die Mitglieder, Mitarbeiterinnen und Mitarbeiter der kantonalen und kommunalen Behörden sind in ihrem Zuständigkeitsbereich verpflichtet, konkrete Anzeichen, die auf eine strafbare Handlung oder deren Täterschaft hindeuten, dem Statthalteramt mitzuteilen. Erfolgt die Mitteilung
+lich erscheint.
 
-## Zweiter Teil: Die einzelnen Strafverfahren
+<sup>1</sup> Jede Person ist berechtigt und die Mitglieder, Mitarbeiterinnen und Mitarbeiter
 
-an ein Polizeiorgan, leitet es diese unverzüglich an das Statthalteramt weiter.
+<sup>3</sup> Die Verfahrensleitung ist für die Gewährung der Akteneinsicht zuständig. der kantonalen und kommunalen Behörden sind in ihrem Zuständigkeitsbereich verpflichtet, konkrete Anzeichen, die auf eine strafbare Handlung oder deren Täterschaft hindeuten, dem Statthalteramt mitzuteilen. Erfolgt die Mitteilung
+
+## Zweiter Teil: Die einzelnen Strafverfahren an ein Polizeiorgan, leitet es diese unverzüglich an das Statthalteramt weiter.
 
 <sup>2</sup> Von der Anzeigepflicht sind ausgenommen:
 
-| A. | Verfahren auf öffentliche Klage | a.2 Personen, denen ein Zeugnisverweigerungsrecht gemäss § 54 Absatz 1 |
+- a.<sup>2</sup> Personen, denen ein Zeugnisverweigerungsrecht gemäss § 54 Absatz 1
+
+### A. Verfahren auf öffentliche Klage
+
+Buchstaben a-f oder h zusteht; Untersuchungsverfahren
+
+| I. | b. | Personen, deren amtliche Tätigkeit ein besonderes Vertrauensverhältnis |
 |---|---|---|
 
-Buchstaben a-f oder h zusteht; I. Untersuchungsverfahren b. Personen, deren amtliche Tätigkeit ein besonderes Vertrauensverhältnis zu einer an der Straftat beteiligten oder von ihr betroffenen Person voraus-
+zu einer an der Straftat beteiligten oder von ihr betroffenen Person voraussetzt;
 
-### 1. Allgemeines
+#### 1. Allgemeines
 
-setzt;
+- c.<sup>3</sup> Inhaberinnen und Inhaber vormundschaftlicher Mandate über die angeschuldigte Person, Mitglieder der vormundschaftlichen Behörden und
 
-- c.<sup>3</sup> Inhaberinnen und Inhaber vormundschaftlicher Mandate über die ange-
+##### § 119 Untersuchungsorgane, Zweck der Untersuchung <a id="art-119"></a>
 
-#### § 119 Untersuchungsorgane, Zweck der Untersuchung <a id="art-119"></a>
+Mitarbeitende der Amtsvormundschaften;
 
-schuldigte Person, Mitglieder der vormundschaftlichen Behörden und
+<sup>1</sup> Die Verfahrensleitung führt das Untersuchungsverfahren unter Beteiligung der d.<sup>4</sup> im Rahmen von Mandaten gemäss Buchstabe c beigezogene Hilfsperso- Parteien und unter Aufsicht des Verfahrensgerichts in Strafsachen durch. nen.
 
-<sup>1</sup> Die Verfahrensleitung führt das Untersuchungsverfahren unter Beteiligung der Mitarbeitende der Amtsvormundschaften; d.<sup>4</sup> im Rahmen von Mandaten gemäss Buchstabe c beigezogene Hilfsperso- Parteien und unter Aufsicht des Verfahrensgerichts in Strafsachen durch.
+<sup>2</sup> Sie forscht mit allen ihr verfügbaren Mitteln den in Frage stehenden Hand-
 
-<sup>2</sup> Sie forscht mit allen ihr verfügbaren Mitteln den in Frage stehenden Hand- nen. lungen und deren Täterschaft nach und trifft die erforderlichen Verfügungen.
+<sup>3</sup> Bei Übertretungen können die Mitglieder, Mitarbeiterinnen und Mitarbeiter von lungen und deren Täterschaft nach und trifft die erforderlichen Verfügungen. Behörden von einer Anzeige absehen, wenn das Verschulden der Täterschaft
 
-<sup>3</sup> Bei Übertretungen können die Mitglieder, Mitarbeiterinnen und Mitarbeiter von
+<sup>3</sup> Der Sachverhalt ist soweit zu ermitteln, dass entweder ein gerichtlicher besonders gering ist und die Folgen der Tat unbedeutend sind. Entscheid erfolgen oder das Verfahren eingestellt werden kann.
 
-<sup>3</sup> Der Sachverhalt ist soweit zu ermitteln, dass entweder ein gerichtlicher Behörden von einer Anzeige absehen, wenn das Verschulden der Täterschaft Entscheid erfolgen oder das Verfahren eingestellt werden kann. besonders gering ist und die Folgen der Tat unbedeutend sind.
-
-#### § 120 Beschwerderecht, Beschwerdeverfahren § 122 Polizeiliche Erhebungen <a id="art-120"></a>
-
-<sup>1</sup> Die Organe der Polizei Basel-Landschaft haben bei strafbaren Handlungen
-
-<sup>1</sup> Die Parteien können gegen Verfügungen der Verfahrensleitung im Untersuchungsverfahren und im Anklageverfahren, durch die ihnen ein nicht wiedergut- und bei Vorfällen, bei denen solche vermutet werden, unverzüglich die Spuren zumachender Nachteil droht, innert 10 Tagen seit Eröffnung Beschwerde festzustellen und zu sichern sowie alle Massnahmen zu treffen, die ohne erheben. Für die Beschwerde gegen den Haftbefehl und für die Beschwerde Gefahr nicht aufgeschoben werden können. gegen das abgewiesene Haftentlassungsgesuch gelten die §§ 81 und 85.
-
-<sup>2</sup> Die Organe der Polizei Basel-Landschaft können von der Verfahrensleitung mit weiteren Ermittlungen beauftragt werden. In diesem Fall stehen den Ver-
-
-<sup>2</sup> Die Zuständigkeit für die Beurteilung der Beschwerde richtet sich nach § 6.
-
-<sup>3</sup> Die Beschwerde hat nur aufschiebende Wirkung, wenn dies von der Beschwerdeinstanz auf Antrag oder von Amtes wegen angeordnet wird; sie kann
+##### § 120 Beschwerderecht, Beschwerdeverfahren <a id="art-120"></a>
 
 <sup>1</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
 
@@ -1401,95 +1398,118 @@ schuldigte Person, Mitglieder der vormundschaftlichen Behörden und
 
 <sup>3</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. <sup>Ergänzung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup>
 
-78 - 1.1.2007 45 46
+79 - 1.9.2007 45 46
 
-### Durchführung der Untersuchung
+### Polizeiliche Erhebungen
 
-fahrensbeteiligten gegenüber den Polizeiorganen dieselben Rechte zu wie 2. gegenüber den Untersuchungsbehörden; darauf sind sie in verständlicher Weise aufmerksam zu machen.
+#### § 122 <a id="art-122"></a>
 
-#### § 126 Eröffnung des Untersuchungsverfahrens <a id="art-126"></a>
+wenn die Untersuchung durch die Akteneinsicht ernsthaft gefährdet wäre.
+
+<sup>1</sup> Die Organe der Polizei Basel-Landschaft haben bei strafbaren Handlungen <sup>3</sup> Nach der Mitteilung der Verfahrensleitung an die Parteien, dass die wesentli- und bei Vorfällen, bei denen solche vermutet werden, unverzüglich die Spuren chen Untersuchungshandlungen vorgenommen sind (§ 130 Absatz 1), hat die festzustellen und zu sichern sowie alle Massnahmen zu treffen, die ohne angeschuldigte Person volles Akteneinsichtsrecht. Der Zivilpartei und dem Gefahr nicht aufgeschoben werden können. Opfer steht es soweit zu, als dies für die Ausübung ihrer Verfahrensrechte erforderlich ist.
+
+<sup>2</sup> Die Organe der Polizei Basel-Landschaft können von der Verfahrensleitung mit weiteren Ermittlungen beauftragt werden. In diesem Fall stehen den Verfahrensbeteiligten gegenüber den Polizeiorganen dieselben Rechte zu wie gegenüber den Untersuchungsbehörden; darauf sind sie in verständlicher
+
+#### 2. Durchführung der Untersuchung
+
+Weise aufmerksam zu machen.
+
+##### § 126 Eröffnung des Untersuchungsverfahrens <a id="art-126"></a>
+
+##### § 123 Amtshilfe <a id="art-123"></a>
 
 <sup>1</sup> Ergeben sich genügend Anhaltspunkte für einen hinreichenden Verdacht der
 
-#### § 123 <a id="art-123"></a>
+<sup>1</sup> Die Verfahrensleitung kann zur Vornahme von Untersuchungshandlungen Täter- oder Teilnehmerschaft einer oder mehrerer bestimmter Personen, kantonale Verwaltungsstellen und Gemeindeorgane beiziehen. Diese Behörden eröffnet das Statthalteramt gegen die verdächtigten Personen das Untersusind zur Mithilfe verpflichtet. chungsverfahren.
 
-Amtshilfe Täter- oder Teilnehmerschaft einer oder mehrerer bestimmter Personen, eröffnet das Statthalteramt gegen die verdächtigten Personen das Untersu-
+<sup>2</sup> In einfachen Fällen kann den Polizeiorganen, kantonalen Verwaltungsstellen
 
-<sup>1</sup> Die Verfahrensleitung kann zur Vornahme von Untersuchungshandlungen chungsverfahren. kantonale Verwaltungsstellen und Gemeindeorgane beiziehen. Diese Behörden sind zur Mithilfe verpflichtet. <sup>2</sup> Die Eröffnung des Untersuchungsverfahrens soll schriftlich erfolgen und ist Voraussetzung für die Anordnung von Zwangsmassnahmen gegenüber der
+<sup>2</sup> Die Eröffnung des Untersuchungsverfahrens soll schriftlich erfolgen und ist oder Gemeindeorganen die Durchführung von Befragungen zur Abklärung des Voraussetzung für die Anordnung von Zwangsmassnahmen gegenüber der Sachverhalts übertragen werden, soweit diese nicht unter gesetzlicher Wahrbetroffenen Person. heitspflicht erfolgen.
 
-<sup>2</sup> In einfachen Fällen kann den Polizeiorganen, kantonalen Verwaltungsstellen betroffenen Person. oder Gemeindeorganen die Durchführung von Befragungen zur Abklärung des Sachverhalts übertragen werden, soweit diese nicht unter gesetzlicher Wahr- <sup>3</sup> Sie kann mit der Anordnung von Zwangsmassnahmen verbunden werden. heitspflicht erfolgen.
+<sup>3</sup> Sie kann mit der Anordnung von Zwangsmassnahmen verbunden werden.
 
-<sup>4</sup> Gegen die Eröffnung des Untersuchungsverfahrens ist kein Rechtsmittel gegeben.
+<sup>4</sup> Gegen die Eröffnung des Untersuchungsverfahrens ist kein Rechtsmittel
 
-#### § 124<sup>1</sup> Mitwirkung von Verwaltungsbehörden <a id="art-124"></a>
+##### § 124<sup>1</sup> Mitwirkung von Verwaltungsbehörden <a id="art-124"></a>
 
-| 1 Erstattet eine Verwaltungsbehörde Anzeige, so hat sie zuvor in ihrem Zu- | § 127 | Mitteilung der Verfahrenseröffnung |
+gegeben.
+
+<sup>1</sup> Erstattet eine Verwaltungsbehörde Anzeige, so hat sie zuvor in ihrem Zuständigkeitsbereich alle Beweise zu erheben und zu sichern, bei denen Gefahr
+
+##### § 127 Mitteilung der Verfahrenseröffnung <a id="art-127"></a>
+
+im Verzug ist.
+
+<sup>1</sup> Die Eröffnung des Untersuchungsverfahrens wird den Parteien mitgeteilt,
+
+<sup>2</sup> Das Statthalteramt klärt den Sachverhalt in Zusammenarbeit mit der zuwenn und solange dadurch keine Flucht- oder Kollusionsgefahr hervorgerufen ständigen Verwaltungsbehörde ab. wird. Die Mitteilung an die anderen Parteien erfolgt in der Regel nicht vor der
+
+<sup>3</sup> Wenn die Verwaltungsbehörde erklärt, sich am Verfahren beteiligen zu Mitteilung an die verdächtigte Person. wollen, kann sie Beweismassnahmen beantragen und erhält vor Abschluss der
+
+<sup>2</sup> ...<sup>1</sup> Untersuchung Gelegenheit, sich zum Ergebnis zu äussern. Im Anklage- und
+
+<sup>3</sup> Die Mitteilung über die Eröffnung des Untersuchungsverfahrens enthält: Gerichtsverfahren kommen ihr dieselben Informationsrechte zu wie der Zivila. die Personalien der verdächtigten Person, soweit sie bekannt sind, sowie partei. Allfällige Mitwirkungs- und Antragsrechte nimmt sie über die Staatsjede andere Bezeichnung, die geeignet ist, sie kenntlich zu machen; anwaltschaft wahr. b. die Anschuldigung, derer sie verdächtigt wird;
+
+- c. den Hinweis auf das Recht der verdächtigten Person zum Beizug einer
+
+### Akteneinsicht
+
+#### § 125 <a id="art-125"></a>
+
+Verteidigung ihrer Wahl;
+
+<sup>1</sup> Die Verfahrensleitung gewährt den Parteien auf Antrag Akteneinsicht. Vord.<sup>2</sup> das Datum der Mitteilung und die Bezeichnung der zuständigen Behörde. behalten bleibt § 118. e. ...<sup>3</sup>
+
+<sup>2</sup> Sie kann das Akteneinsichtsrecht auf anwaltliche Parteivertretungen beschränken, mit Auflagen versehen, gänzlich verweigern oder wieder entziehen,
+
+Aufgehoben am 22. Mai 2003 (GS 34.1272), mit Wirkung ab 1. Januar 2004.
+
+<sup>1</sup>
+
+<sup>2</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. <sup>Aufgehoben am 22. Mai 2003 (GS 34.1272), mit Wirkung ab 1. Januar 2004.</sup>
+
+79 - 1.9.2007 47 48
+
+<sup>4</sup> Die bei der Eröffnung des Untersuchungsverfahrens festgehaltenen Sachverhalte und Anschuldigungen sind für das weitere Verfahren nicht bindend.
+
+#### § 130 Abschluss des Untersuchungsverfahrens <a id="art-130"></a>
+
+<sup>1</sup> Erachtet die Verfahrensleitung die wesentlichen Untersuchungshandlungen
+
+#### § 128 <a id="art-128"></a>
+
+Verzicht auf die Verfahrenseröffnung als vorgenommen, teilt sie dies den Parteien mit.
+
+<sup>1</sup> <sup>1</sup> Die Verfahrensleitung verzichtet auf die Eröffnung des Untersuchungs- <sup>2</sup> Sie schliesst das Untersuchungsverfahren und verfahrens, wenn: a. erlässt einen Strafbefehl, oder a. keine ausreichenden Anhaltspunkte nach § 126 Absatz 1 vorliegen b. übermittelt die Akten an die Staatsanwaltschaft zur Erhebung der Anklage
+
+| b. | kein gültiger Strafantrag vorliegt; | oder Einstellung des Verfahrens. In komplizierten oder umfangreichen |
 |---|---|---|
 
-ständigkeitsbereich alle Beweise zu erheben und zu sichern, bei denen Gefahr
+Fällen, oder wenn es anderweitig geboten scheint, verfasst sie einen c. aufgrund bereits eingetretener oder unmittelbar bevorstehender Verjährung Schlussbericht. keine Aussicht auf eine materielle Beurteilung besteht; d. feststeht, dass derselbe Sachverhalt bereits Gegenstand eines früheren Verfahrens gewesen ist und keine neuen Tatsachen aufgetreten sind;
 
-<sup>1</sup> Die Eröffnung des Untersuchungsverfahrens wird den Parteien mitgeteilt, im Verzug ist. wenn und solange dadurch keine Flucht- oder Kollusionsgefahr hervorgerufen
+| e. | offensichtlich keine Straftat begangen wurde; | II. | Strafbefehlsverfahren |
+|---|---|---|---|
+| f. | die angeschuldigte Person gestorben ist. |
 
-<sup>2</sup> Das Statthalteramt klärt den Sachverhalt in Zusammenarbeit mit der zu- wird. Die Mitteilung an die anderen Parteien erfolgt in der Regel nicht vor der ständigen Verwaltungsbehörde ab. Mitteilung an die verdächtigte Person.
+g.<sup>2</sup> Gründe im Sinne der Artikel 52 - 54 StGB vorliegen;
 
-<sup>3</sup> Wenn die Verwaltungsbehörde erklärt, sich am Verfahren beteiligen zu <sup>2</sup> ...<sup>1</sup> wollen, kann sie Beweismassnahmen beantragen und erhält vor Abschluss der
-
-<sup>3</sup> Die Mitteilung über die Eröffnung des Untersuchungsverfahrens enthält: Untersuchung Gelegenheit, sich zum Ergebnis zu äussern. Im Anklage- und a. die Personalien der verdächtigten Person, soweit sie bekannt sind, sowie Gerichtsverfahren kommen ihr dieselben Informationsrechte zu wie der Ziviljede andere Bezeichnung, die geeignet ist, sie kenntlich zu machen; partei. Allfällige Mitwirkungs- und Antragsrechte nimmt sie über die Staatsb. die Anschuldigung, derer sie verdächtigt wird; anwaltschaft wahr. c. den Hinweis auf das Recht der verdächtigten Person zum Beizug einer Verteidigung ihrer Wahl;
-
-#### § 125 Akteneinsicht <a id="art-125"></a>
-
-- d.<sup>2</sup> das Datum der Mitteilung und die Bezeichnung der zuständigen Behörde.
-
-<sup>1</sup> Die Verfahrensleitung gewährt den Parteien auf Antrag Akteneinsicht. Vor- ...<sup>3</sup>
-
-- e.
-
-behalten bleibt § 118.
-
-<sup>4</sup> Die bei der Eröffnung des Untersuchungsverfahrens festgehaltenen Sach-
-
-<sup>2</sup> Sie kann das Akteneinsichtsrecht auf anwaltliche Parteivertretungen beverhalte und Anschuldigungen sind für das weitere Verfahren nicht bindend. schränken, mit Auflagen versehen, gänzlich verweigern oder wieder entziehen, wenn die Untersuchung durch die Akteneinsicht ernsthaft gefährdet wäre.
-
-#### § 128 Verzicht auf die Verfahrenseröffnung <a id="art-128"></a>
-
-<sup>3</sup> Nach der Mitteilung der Verfahrensleitung an die Parteien, dass die wesentli-
-
-<sup>1</sup> <sup>4</sup> Die Verfahrensleitung verzichtet auf die Eröffnung des Untersuchungschen Untersuchungshandlungen vorgenommen sind (§ 130 Absatz 1), hat die verfahrens, wenn: angeschuldigte Person volles Akteneinsichtsrecht. Der Zivilpartei und dem Opfer steht es soweit zu, als dies für die Ausübung ihrer Verfahrensrechte erforderlich ist.
-
-<sup>1</sup> <sup>Aufgehoben am 22. Mai 2003 (GS 34.1272), mit Wirkung ab 1. Januar 2004.</sup> Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
-
-<sup>2</sup>
-
-<sup>3</sup> <sup>Aufgehoben am 22. Mai 2003 (GS 34.1272), mit Wirkung ab 1. Januar 2004.</sup> Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup>
-
-78 - 1.1.2007 47 48
-
-| keine ausreichenden Anhaltspunkte nach § 126 Absatz 1 vorliegen | b. | übermittelt die Akten an die Staatsanwaltschaft zur Erhebung der Anklage |
-|---|---|---|
-
-oder Einstellung des Verfahrens. In komplizierten oder umfangreichen b. kein gültiger Strafantrag vorliegt; Fällen, oder wenn es anderweitig geboten scheint, verfasst sie einen c. aufgrund bereits eingetretener oder unmittelbar bevorstehender Verjährung Schlussbericht. keine Aussicht auf eine materielle Beurteilung besteht; d. feststeht, dass derselbe Sachverhalt bereits Gegenstand eines früheren Verfahrens gewesen ist und keine neuen Tatsachen aufgetreten sind; Strafbefehlsverfahren II. e. offensichtlich keine Straftat begangen wurde; f. die angeschuldigte Person gestorben ist.
-
-| g.1 Gründe im Sinne der Artikel 52 - 54 StGB vorliegen; | § 131 | Grundsatz |
-|---|---|---|
+#### § 131 Grundsatz <a id="art-131"></a>
 
 <sup>1</sup> Ergibt die Untersuchung, dass die Voraussetzungen für den Erlass eines
 
 <sup>2</sup> Der Verzicht auf die Eröffnung des Untersuchungsverfahrens ergeht durch Strafbefehls vorliegen (§ 7 Buchstaben b und c), setzt die Statthalterin oder Verfügung und wird den Parteien und der Staatsanwaltschaft eröffnet. Die der Statthalter im Strafbefehl eine der Schwere der Verfehlung entsprechende Verfügung enthält: Strafe sowie allfällige Nebenstrafen, andere Massnahmen oder Weisungen a. alle Angaben gemäss § 127 Absatz 3; fest. b. den Grund für den Verzicht;
 
-<sup>2</sup> Im Strafbefehlsverfahren können privatrechtliche Ansprüche an die Zivilc. die Kostenregelung in sinngemässer Anwendung der §§ 30 ff.; gerichtsbarkeit verwiesen werden, wenn sich die Beurteilungsgrundlagen nicht
+<sup>2</sup> Im Strafbefehlsverfahren können privatrechtliche Ansprüche an die Zivilc. die Kostenregelung in sinngemässer Anwendung der §§ 30 ff.; gerichtsbarkeit verwiesen werden, wenn sich die Beurteilungsgrundlagen nicht d. den Hinweis, dass die Akten während der Einsprachefrist bei der Kanzlei einwandfrei aus dem Beweisverfahren ergeben oder aus anderen Gründen kein der Staatsanwaltschaft zur Einsicht aufliegen; sofortiger Entscheid möglich ist. e. die Rechtsmittelbelehrung.
 
-| d. | den Hinweis, dass die Akten während der Einsprachefrist bei der Kanzlei | einwandfrei aus dem Beweisverfahren ergeben oder aus anderen Gründen kein |
-|---|---|---|
+<sup>3</sup> Die Parteien und die Staatsanwaltschaft können gegen die Verfügung innert
 
-der Staatsanwaltschaft zur Einsicht aufliegen; sofortiger Entscheid möglich ist. e. die Rechtsmittelbelehrung.
-
-<sup>3</sup> Die Parteien und die Staatsanwaltschaft können gegen die Verfügung innert Persönliche Befragung
-
-#### § 132 <a id="art-132"></a>
+#### § 132 Persönliche Befragung <a id="art-132"></a>
 
 10 Tagen seit Eröffnung Beschwerde erheben. Die Zuständigkeit für die Beur- Eine persönliche Befragung der angeschuldigten Person durch das Statthalterteilung der Beschwerde richtet sich nach § 6. amt sowie eine Abklärung der persönlichen Verhältnisse muss vorgenommen werden, wenn:
 
-#### § 129 Zusammenlegung und Trennung von Verfahren <a id="art-129"></a>
+### Zusammenlegung und Trennung von Verfahren
+
+#### § 129 <a id="art-129"></a>
 
 - a. eine Freiheitsstrafe ausgefällt werden soll;
 
@@ -1506,269 +1526,274 @@ Mehrere Untersuchungen gegen dieselbe angeschuldigte Person wegen b. der Sachver
 - b. eine kurze Schilderung des Sachverhalts;
 - c. die angewendeten Gesetzesbestimmungen;
 
-### Abschluss des Untersuchungsverfahrens
+<sup>1</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> Ergänzung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.
 
-#### § 130 <a id="art-130"></a>
+79 - 1.9.2007 49 50
 
-- d.<sup>1</sup> die ausgesprochene Strafe, Nebenstrafen, andere Massnahmen und
+d.<sup>1</sup> die ausgesprochene Strafe, Nebenstrafen, andere Massnahmen und leitung gemäss § 130 Absatz 2 Buchstabe b. Die Staatsanwaltschaft kann den gegebenenfalls eine kurze Begründung im Sinne von Artikel 41 StGB; Strafbefehl, wenn nötig mit Ergänzungen, als Anklageschrift an das Gericht weiterleiten<sup>1</sup>. e. allfällige Weisungen bei Gewährung des bedingten Strafvollzugs;
 
-<sup>1</sup> Erachtet die Verfahrensleitung die wesentlichen Untersuchungshandlungen gegebenenfalls eine kurze Begründung im Sinne von Artikel 41 StGB; als vorgenommen, teilt sie dies den Parteien mit. e. allfällige Weisungen bei Gewährung des bedingten Strafvollzugs;
+<sup>3</sup> Die Einsprache kann bis zum Beginn der Hauptverhandlung vor dem Straff. den Entscheid über die Anrechnung von Untersuchungshaft; gerichtspräsidium zurückgezogen werden. Erscheint die Einsprecherin oder g. den Entscheid über die Vollstreckbarkeit bedingter Vorstrafen; der Einsprecher auf die Vorladung hin ohne genügende Entschuldigung nicht h. den Entscheid über die beschlagnahmten Gegenstände; zur Verhandlung, so gilt die Einsprache als zurückgezogen. Das Strafgerichtsi. den Entscheid über Sicherheitsleistungen; präsidium auferlegt ihr oder ihm die Kosten des Einspracheverfahrens. k. den Entscheid über zivilrechtliche Ansprüche;
 
-<sup>2</sup> Sie schliesst das Untersuchungsverfahren und f. den Entscheid über die Anrechnung von Untersuchungshaft; a. erlässt einen Strafbefehl, oder g. den Entscheid über die Vollstreckbarkeit bedingter Vorstrafen;
+<sup>4</sup> Wurde innert Frist keine gültige Einsprache erhoben oder die Einsprache
 
-Ergänzung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007. <sup>Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.</sup>
+| l. | den Entscheid über die Gebühren und Verfahrenskosten; | zurückgezogen, wird der Strafbefehl zum rechtskräftigen und vollstreckbaren |
+|---|---|---|
+| m. die Rechtsmittelbelehrung; | Urteil. |
+| n. | den Hinweis, dass das zuständige Gericht im Falle einer Einsprache den |
 
-78 - 1.1.2007 49 50
+Fall frei prüft und in keiner Weise an den Strafbefehl gebunden ist;
 
-| h. | den Entscheid über die beschlagnahmten Gegenstände; | zur Verhandlung, so gilt die Einsprache als zurückgezogen. Das Strafgerichts- |
+| o. | den Hinweis, dass die Akten während der Einsprachefrist bei der Kanzlei | III. Beschlussfassung durch die Staatsanwaltschaft |
 |---|---|---|
 
-präsidium auferlegt ihr oder ihm die Kosten des Einspracheverfahrens. i. den Entscheid über Sicherheitsleistungen;
+des Statthalteramts oder, in den Fällen gemäss § 134 Absatz 1 Buchstabe c, bei jener der Staatsanwaltschaft zur Einsicht aufliegen.
 
-<sup>4</sup> Wurde innert Frist keine gültige Einsprache erhoben oder die Einsprache k. den Entscheid über zivilrechtliche Ansprüche; zurückgezogen, wird der Strafbefehl zum rechtskräftigen und vollstreckbaren l. den Entscheid über die Gebühren und Verfahrenskosten; Urteil. m. die Rechtsmittelbelehrung; n. den Hinweis, dass das zuständige Gericht im Falle einer Einsprache den Fall frei prüft und in keiner Weise an den Strafbefehl gebunden ist; III. Beschlussfassung durch die Staatsanwaltschaft o. den Hinweis, dass die Akten während der Einsprachefrist bei der Kanzlei des Statthalteramts oder, in den Fällen gemäss § 134 Absatz 1 Buch-
+##### § 135 Ergänzung der Untersuchung, Beschlussfassung <a id="art-135"></a>
 
-#### § 135 Ergänzung der Untersuchung, Beschlussfassung <a id="art-135"></a>
+<sup>2</sup> Die festgesetzten Sanktionen werden kurz begründet, soweit dies für das
 
-stabe c, bei jener der Staatsanwaltschaft zur Einsicht aufliegen.
+<sup>1</sup> Die Staatsanwaltschaft prüft die eingegangenen Akten. Hält sie die in der Verständnis der getroffenen Anordnung notwendig ist.<sup>2</sup> Untersuchung getroffenen Feststellungen für nicht ausreichend, um einen
 
-<sup>1</sup> Die Staatsanwaltschaft prüft die eingegangenen Akten. Hält sie die in der
+<sup>3</sup> Der Strafbefehl wird eröffnet: Beschluss im Sinne von Absatz 3 fassen zu können, kann sie von sich aus die Ergänzung der Untersuchung vornehmen oder damit das Statthalteramt a. der angeschuldigten Person; beauftragen. b. dem Opfer und der Zivilpartei, wenn sie sich bereits vorher am Verfahren beteiligt haben und der Strafbefehl ihre zivilrechtlichen Ansprüche betrifft <sup>2</sup> Bis zur Beschlussfassung oder Antragstellung nimmt die Staatsanwaltschaft oder sich auf deren Beurteilung auswirken kann; jede Eingabe der Parteien zu den Akten. Sie kann den Parteien eine Frist zur Einreichung von Eingaben und zur Stellung von Anträgen einräumen. c. der Staatsanwaltschaft zusammen mit den Verfahrensakten, wenn der
 
-<sup>2</sup> Die festgesetzten Sanktionen werden kurz begründet, soweit dies für das Verständnis der getroffenen Anordnung notwendig ist.<sup>1</sup> Untersuchung getroffenen Feststellungen für nicht ausreichend, um einen Beschluss im Sinne von Absatz 3 fassen zu können, kann sie von sich aus
+<sup>3</sup> Erachtet die Staatsanwaltschaft die Untersuchung als vollständig, erhebt sie, Strafbefehl wegen eines Verbrechens oder Vergehens ergangen ist oder mit ihm eine Freiheitsstrafe ausgesprochen worden ist. wenn nicht das abgekürzte Verfahren durchgeführt wird, Anklage beim zuständigen Gericht oder sie stellt das Verfahren ein.
 
-<sup>3</sup> Der Strafbefehl wird eröffnet: die Ergänzung der Untersuchung vornehmen oder damit das Statthalteramt a. der angeschuldigten Person; beauftragen. b. dem Opfer und der Zivilpartei, wenn sie sich bereits vorher am Verfahren
+##### § 134 Einsprache <a id="art-134"></a>
 
-<sup>2</sup> Bis zur Beschlussfassung oder Antragstellung nimmt die Staatsanwaltschaft beteiligt haben und der Strafbefehl ihre zivilrechtlichen Ansprüche betrifft jede Eingabe der Parteien zu den Akten. Sie kann den Parteien eine Frist zur oder sich auf deren Beurteilung auswirken kann; Einreichung von Eingaben und zur Stellung von Anträgen einräumen. c. der Staatsanwaltschaft zusammen mit den Verfahrensakten, wenn der
+##### § 136 Einstellung des Verfahrens <a id="art-136"></a>
 
-<sup>3</sup> Erachtet die Staatsanwaltschaft die Untersuchung als vollständig, erhebt sie, Strafbefehl wegen eines Verbrechens oder Vergehens ergangen ist oder wenn nicht das abgekürzte Verfahren durchgeführt wird, Anklage beim zumit ihm eine Freiheitsstrafe ausgesprochen worden ist. ständigen Gericht oder sie stellt das Verfahren ein.
+<sup>1</sup> Gegen den Strafbefehl können innert 10 Tagen seit Eröffnung schriftlich Einsprache beim Statthalteramt erheben: <sup>1</sup> Die Staatsanwaltschaft kann das Verfahren oder Teile davon einstellen, wenn: a. die angeschuldigte Person; a. ein Grund nach § 128 Absatz 1 vorliegt; b. das Opfer und die Zivilpartei, wenn sie sich bereits vorher am Verfahren b. mit grösster Wahrscheinlichkeit eine Verurteilung aus tatsächlichen oder beteiligt haben und soweit der Strafbefehl ihre zivilrechtlichen Ansprüche betrifft oder sich auf deren Beurteilung auswirken kann; rechtlichen Gründen nicht zu erwarten ist; ...<sup>2</sup>
 
-### Einsprache
+| c. | die Staatsanwaltschaft gegen Strafbefehle wegen Verbrechen oder Ver- | c. |
+|---|---|---|
 
-#### § 134 Einstellung des Verfahrens <a id="art-134"></a>
+gehen und solche, mit denen eine Freiheitsstrafe ausgesprochen wird.
 
-#### § 136 <a id="art-136"></a>
+<sup>2</sup> Wird gegen den Strafbefehl Einsprache erhoben, verfährt die Verfahrens-
 
-<sup>1</sup> Gegen den Strafbefehl können innert 10 Tagen seit Eröffnung schriftlich
-
-<sup>1</sup> Die Staatsanwaltschaft kann das Verfahren oder Teile davon einstellen, Einsprache beim Statthalteramt erheben: wenn: a. die angeschuldigte Person; a. ein Grund nach § 128 Absatz 1 vorliegt; b. das Opfer und die Zivilpartei, wenn sie sich bereits vorher am Verfahren b. mit grösster Wahrscheinlichkeit eine Verurteilung aus tatsächlichen oder beteiligt haben und soweit der Strafbefehl ihre zivilrechtlichen Ansprüche rechtlichen Gründen nicht zu erwarten ist; betrifft oder sich auf deren Beurteilung auswirken kann; ...<sup>1</sup>
-
-- c.
-
-c. die Staatsanwaltschaft gegen Strafbefehle wegen Verbrechen oder Verd.<sup>2</sup> in Verfahren gemäss Artikel 49 StGB die neu in Frage stehenden Straftagehen und solche, mit denen eine Freiheitsstrafe ausgesprochen wird. ten gegenüber den zur Anklage gelangenden oder bereits beurteilten nicht
-
-<sup>2</sup> Wird gegen den Strafbefehl Einsprache erhoben, verfährt die Verfahrensins Gewicht fallen; leitung gemäss § 130 Absatz 2 Buchstabe b. Die Staatsanwaltschaft kann den e. sonstwie das öffentliche Interesse mit anderen Massnahmen besser Strafbefehl, wenn nötig mit Ergänzungen, als Anklageschrift an das Gericht gewahrt werden kann als durch ein Strafverfahren. weiterleiten<sup>2</sup>.
-
-<sup>2</sup> Die Staatsanwaltschaft eröffnet ihren Beschluss den Parteien. Diese können
-
-<sup>3</sup> Die Einsprache kann bis zum Beginn der Hauptverhandlung vor dem Strafdagegen innert 10 Tagen seit Eröffnung Beschwerde erheben. Die Zuständiggerichtspräsidium zurückgezogen werden. Erscheint die Einsprecherin oder keit für die Beurteilung der Beschwerde richtet sich nach § 6. der Einsprecher auf die Vorladung hin ohne genügende Entschuldigung nicht
-
-| 1 | Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. | 1 | Aufgehoben am 21. April 2005 (GS 35.1099), mit Wirkung ab 1. Januar 2007. |
+| 1 | Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007. | 1 | Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. |
 |---|---|---|---|
-| Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. | Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007. |
+| Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. | Aufgehoben am 21. April 2005 (GS 35.1099), mit Wirkung ab 1. Januar 2007. |
 
-78 - 1.1.2007 51 52
+79 - 1.9.2007 51 52
 
-- d.<sup>2</sup> das vorgesehene Strafmass und gegebenenfalls eine kurze Begründung im Sinne von Artikel 41 StGB;
+d.<sup>3</sup> in Verfahren gemäss Artikel 49 StGB die neu in Frage stehenden Strafta- Form eines Entwurfs des Urteilsdispositivs aus und eröffnet diese den Parteiten gegenüber den zur Anklage gelangenden oder bereits beurteilten nicht en. ins Gewicht fallen;
+
+<sup>2</sup> Die Anklageschrift enthält insbesondere: e. sonstwie das öffentliche Interesse mit anderen Massnahmen besser a. die Bezeichnung der Parteien und ihrer Vertretungen; gewahrt werden kann als durch ein Strafverfahren. b. die Beschreibung der strafbaren Handlungen, die der angeklagten Person
+
+<sup>2</sup> Die Staatsanwaltschaft eröffnet ihren Beschluss den Parteien. Diese können zur Last gelegt werden; dagegen innert 10 Tagen seit Eröffnung Beschwerde erheben. Die Zuständigc. die Angabe der Gesetzesbestimmungen, nach denen die unter Anklage keit für die Beurteilung der Beschwerde richtet sich nach § 6. gestellten Handlungen strafbar sind;
+
+- d.<sup>1</sup> das vorgesehene Strafmass und gegebenenfalls eine kurze Begründung im Sinne von Artikel 41 StGB;
 
 IV. Abgekürztes Verfahren e. allfällige Weisungen bei Gewährung des bedingten Strafvollzugs;
 
-#### § 137<sup>1</sup> <a id="art-137"></a>
+- f. allfällige Nebenstrafen oder Massnahmen;
 
-| Grundsatz | f. | allfällige Nebenstrafen oder Massnahmen; |
-|---|---|---|
-| 1 Die angeschuldigte Person kann bei der Verfahrensleitung in jedem Verfah- | g. | allfällige Sicherheitsleistungen; |
+##### § 137<sup>2</sup> Grundsatz <a id="art-137"></a>
 
-rensstadium bis vor die Erhebung der Anklage das abgekürzte Verfahren h. die Regelung über die Vollstreckbarkeit allfälliger bedingt vollziehbarer beantragen. Vorstrafen;
+- g. allfällige Sicherheitsleistungen;
 
-<sup>2</sup> Die Verfahrensleitung übermittelt den Antrag samt einer Stellungnahme i. die Regelung über allfällige zivilrechtliche Ansprüche; unverzüglich der Staatsanwaltschaft. Diese kann dem Antrag stattgeben, k. die Gebühren und Verfahrenskosten; wenn l.<sup>2</sup> den Hinweis, dass die Parteien sowie in Bundesstrafsachen die Bundesa. der der angeschuldigten Person zur Last gelegte Sachverhalt, soweit er für anwaltschaft unwiderruflich dem abgekürzten Verfahren zugestimmt und die rechtliche Beurteilung der Tat und die Festlegung der Sanktion erhebauf Rechtsmittel verzichtet haben. lich ist, unbestritten ist, und b. allfällige privatrechtliche Ansprüche von Zivilparteien anerkannt oder durch
+<sup>1</sup> Die angeschuldigte Person kann bei der Verfahrensleitung in jedem Verfahh. die Regelung über die Vollstreckbarkeit allfälliger bedingt vollziehbarer rensstadium bis vor die Erhebung der Anklage das abgekürzte Verfahren Vorstrafen; beantragen. i. die Regelung über allfällige zivilrechtliche Ansprüche;
 
-#### § 140<sup>3</sup> Eröffnung der Anklageschrift, Zustimmung <a id="art-140"></a>
+<sup>2</sup> Die Verfahrensleitung übermittelt den Antrag samt einer Stellungnahme k. die Gebühren und Verfahrenskosten; unverzüglich der Staatsanwaltschaft. Diese kann dem Antrag stattgeben, l.<sup>2</sup> den Hinweis, dass die Parteien sowie in Bundesstrafsachen die Bundeswenn anwaltschaft unwiderruflich dem abgekürzten Verfahren zugestimmt und a. der der angeschuldigten Person zur Last gelegte Sachverhalt, soweit er für auf Rechtsmittel verzichtet haben. die rechtliche Beurteilung der Tat und die Festlegung der Sanktion erheblich ist, unbestritten ist, und
 
-Vergleich erledigt sind.
+##### § 140<sup>3</sup> Eröffnung der Anklageschrift, Zustimmung <a id="art-140"></a>
 
-<sup>1</sup> Die Anklageschrift wird den Parteien und in Bundesstrafsachen der Bundes-
+b. allfällige privatrechtliche Ansprüche von Zivilparteien anerkannt oder durch
 
-<sup>3</sup> Der Entscheid der Staatsanwaltschaft wird nicht begründet und ist nicht anwaltschaft eröffnet. anfechtbar.
+<sup>1</sup> Die Anklageschrift wird den Parteien und in Bundesstrafsachen der Bundes- Vergleich erledigt sind. anwaltschaft eröffnet.
 
-<sup>2</sup> Die angeschuldigte Person hat innert 10 Tagen seit Eröffnung schriftlich zu erklären, ob sie der Anklageschrift zustimmt oder nicht. Eine Zustimmung
+<sup>3</sup> Der Entscheid der Staatsanwaltschaft wird nicht begründet und ist nicht
+
+<sup>2</sup> Die angeschuldigte Person hat innert 10 Tagen seit Eröffnung schriftlich zu anfechtbar. erklären, ob sie der Anklageschrift zustimmt oder nicht. Eine Zustimmung muss ausdrücklich als unwiderruflich bezeichnet werden und einen Verzicht
 
 ### Ankündigung
 
 #### § 138 <a id="art-138"></a>
 
-muss ausdrücklich als unwiderruflich bezeichnet werden und einen Verzicht
+auf Rechtsmittel enthalten.
 
-<sup>1</sup> Entscheidet sich die Staatsanwaltschaft für das abgekürzte Verfahren, teilt auf Rechtsmittel enthalten. sie dies den Parteien mit und setzt den Zivilparteien für die Anmeldung ihrer
+<sup>1</sup> Entscheidet sich die Staatsanwaltschaft für das abgekürzte Verfahren, teilt
 
-<sup>3</sup> Die übrigen Parteien sowie in Bundesstrafsachen die Bundesanwaltschaft Forderungen eine Frist von 10 Tagen. Forderungen, die nicht innert Frist können innert 10 Tagen seit Eröffnung schriftlich ihre Ablehnung der Anklaangemeldet werden, müssen vor den Zivilgerichten geltend gemacht werden. geschrift erklären. Erfolgt keine solche Erklärung, gilt dies als Zustimmung.
+<sup>3</sup> Die übrigen Parteien sowie in Bundesstrafsachen die Bundesanwaltschaft sie dies den Parteien mit und setzt den Zivilparteien für die Anmeldung ihrer können innert 10 Tagen seit Eröffnung schriftlich ihre Ablehnung der Ankla- Forderungen eine Frist von 10 Tagen. Forderungen, die nicht innert Frist geschrift erklären. Erfolgt keine solche Erklärung, gilt dies als Zustimmung. angemeldet werden, müssen vor den Zivilgerichten geltend gemacht werden.
 
-<sup>2</sup> In Bundesstrafsachen verständigt sich die Staatsanwaltschaft mit der Bun-
+<sup>4</sup> Stimmen alle Beteiligten gemäss den Absätzen 2 und 3 zu, wird die Ankla-
 
-<sup>4</sup> Stimmen alle Beteiligten gemäss den Absätzen 2 und 3 zu, wird die Ankladesanwaltschaft. geschrift samt den Verfahrensakten und Zustimmungserklärungen an das zuständige Gericht weitergeleitet. Andernfalls wird das ordentliche Verfahren weitergeführt.
+<sup>2</sup> In Bundesstrafsachen verständigt sich die Staatsanwaltschaft mit der Bungeschrift samt den Verfahrensakten und Zustimmungserklärungen an das desanwaltschaft. zuständige Gericht weitergeleitet. Andernfalls wird das ordentliche Verfahren weitergeführt.
 
 #### § 139 Anklageschrift <a id="art-139"></a>
 
-<sup>1</sup> Die Staatsanwaltschaft arbeitet aufgrund der Akten die Anklageschrift in Form eines Entwurfs des Urteilsdispositivs aus und eröffnet diese den Partei- Gerichtsverfahren
+<sup>1</sup> Die Staatsanwaltschaft arbeitet aufgrund der Akten die Anklageschrift in
+
+Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.
+
+<sup>1</sup>
+
+| 1 | Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007. | 2 | Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. |
+|---|---|---|---|
+| Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. | Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. |
+
+79 - 1.9.2007 53 54
+
+### Gerichtsverfahren
 
 #### § 141 <a id="art-141"></a>
 
-en.
+die Angabe der Gesetzesbestimmungen, nach denen die unter Anklage gestellten Handlungen strafbar sind;
 
-<sup>1</sup> Das gerichtliche Bestätigungsverfahren erfolgt in öffentlicher Verhandlung.
+<sup>1</sup> Das gerichtliche Bestätigungsverfahren erfolgt in öffentlicher Verhandlung. d. den Hinweis, dass gegen die Erhebung der Anklage kein Rechtsmittel
 
-<sup>2</sup> Die Anklageschrift enthält insbesondere:
+<sup>2</sup> Auf die Durchführung einer Parteiverhandlung kann verzichtet werden. Das gegeben ist, sondern das in der Hauptsache zuständige Gericht deren Urteil wird in jedem Fall öffentlich verkündet.<sup>1</sup> Zulässigkeit als Eintretensfrage prüft.
 
-<sup>2</sup> Auf die Durchführung einer Parteiverhandlung kann verzichtet werden. Das
+<sup>3</sup> Das Gericht entscheidet ohne weitere Beweismassnahmen, im Falle einer
 
-| a. | die Bezeichnung der Parteien und ihrer Vertretungen; | Urteil wird in jedem Fall öffentlich verkündet.4 |
-|---|---|---|
-| b. | die Beschreibung der strafbaren Handlungen, die der angeklagten Person | 3 Das Gericht entscheidet ohne weitere Beweismassnahmen, im Falle einer |
+<sup>4</sup> Die Anklageschrift kann bezüglich des gleichen Sachverhalts einen Haupt- Parteiverhandlung aber nach Anhörung der Parteien, in der Regel innert eines und einen Eventualantrag enthalten. Monats seit Eingang der Akten.
 
-zur Last gelegt werden; Parteiverhandlung aber nach Anhörung der Parteien, in der Regel innert eines Monats seit Eingang der Akten. c. die Angabe der Gesetzesbestimmungen, nach denen die unter Anklage gestellten Handlungen strafbar sind;
+### Gerichtsentscheid
 
-<sup>1</sup> <sup>Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.</sup> Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
+#### § 142 VI. Hauptverfahren <a id="art-142"></a>
 
-<sup>2</sup>
+<sup>1</sup> Das Gericht befindet frei darüber, ob das abgekürzte Verfahren rechtmässig und angebracht ist, und ob die Anklage sowie die vorgeschlagene Sanktion in
 
-<sup>3</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup>
+### Vorbereitung der Hauptverhandlung, Beweisliste
 
-78 - 1.1.2007 53 54
-
-Gerichtsentscheid VI. Hauptverfahren
-
-#### § 142 <a id="art-142"></a>
-
-<sup>1</sup> Das Gericht befindet frei darüber, ob das abgekürzte Verfahren rechtmässig
-
-| und angebracht ist, und ob die Anklage sowie die vorgeschlagene Sanktion in | § 144 | Vorbereitung der Hauptverhandlung, Beweisliste |
-|---|---|---|
+#### § 144 <a id="art-144"></a>
 
 tatsächlicher und rechtlicher Hinsicht zutreffen.
 
 <sup>1</sup> Nach Eingang der Anklageschrift trifft das Strafgerichtspräsidium so rasch
 
-<sup>2</sup> Bestätigt das Gericht die Anklageschrift, wird diese zum Urteil. Der Gerichts- als möglich alle für die Durchführung der Hauptverhandlung nötigen Anordnunentscheid wird zusammen mit der Anklageschrift innert 10 Arbeitstagen den gen. Parteien zugestellt.
+<sup>2</sup> Bestätigt das Gericht die Anklageschrift, wird diese zum Urteil. Der Gerichtsentscheid wird zusammen mit der Anklageschrift innert 10 Arbeitstagen den als möglich alle für die Durchführung der Hauptverhandlung nötigen Anordnun- Parteien zugestellt. gen.
 
-<sup>2</sup> In Haftfällen prüft das Strafgerichtspräsidium zuerst, ob die Haft den gesetzli-
+<sup>3</sup> Bestätigt es die Anklageschrift nicht, gehen die Akten zurück an die Staats- <sup>2</sup> In Haftfällen prüft das Strafgerichtspräsidium zuerst, ob die Haft den gesetzlianwaltschaft zur Durchführung des ordentlichen Verfahrens. Die Zustim- chen Bestimmungen entspricht und ob sie noch verhältnismässig ist (§§ 77 ff.). Es entscheidet innert 5 Arbeitstagen über die weitere Inhaftierung.<sup>1</sup> mungserklärungen und allfällige weitere Zugeständnisse, welche die Parteien im Hinblick auf das abgekürzte Verfahren gemacht haben, werden damit
 
-<sup>3</sup> Bestätigt es die Anklageschrift nicht, gehen die Akten zurück an die Staats- chen Bestimmungen entspricht und ob sie noch verhältnismässig ist (§§ 77 ff.). Es entscheidet innert 5 Arbeitstagen über die weitere Inhaftierung.<sup>1</sup> anwaltschaft zur Durchführung des ordentlichen Verfahrens. Die Zustimmungserklärungen und allfällige weitere Zugeständnisse, welche die Parteien
+<sup>3</sup> Das Strafgerichtspräsidium erstellt ein Verzeichnis der zur Verhandlung gegenstandslos. vorzuladenden Parteien, Zeuginnen, Zeugen, Auskunftspersonen und sachver-
 
-<sup>3</sup> Das Strafgerichtspräsidium erstellt ein Verzeichnis der zur Verhandlung im Hinblick auf das abgekürzte Verfahren gemacht haben, werden damit vorzuladenden Parteien, Zeuginnen, Zeugen, Auskunftspersonen und sachvergegenstandslos. ständigen Personen.
+<sup>4</sup> Der Entscheid wird sofort mündlich eröffnet und kurz begründet.<sup>2</sup> ständigen Personen.
 
-<sup>4</sup> Der Entscheid wird sofort mündlich eröffnet und kurz begründet.<sup>1</sup>
+<sup>5</sup> Gegen den Entscheid ist kein Rechtsmittel gegeben. <sup>4</sup> Es bestimmt weiter, welche Aktenstücke in der Hauptverhandlung verlesen und welche dem Gericht bereits vor der Hauptverhandlung zur Kenntnis gebracht werden sollen. Diese Beweisliste wird den Parteien mitgeteilt.
 
-<sup>4</sup> Es bestimmt weiter, welche Aktenstücke in der Hauptverhandlung verlesen
+V. Anklage
 
-<sup>5</sup> Gegen den Entscheid ist kein Rechtsmittel gegeben. und welche dem Gericht bereits vor der Hauptverhandlung zur Kenntnis gebracht werden sollen. Diese Beweisliste wird den Parteien mitgeteilt.
+#### § 145 Beweisanträge und andere schriftliche Eingaben <a id="art-145"></a>
 
-### Beweisanträge und andere schriftliche Eingaben
-
-#### § 145 V. Anklage <a id="art-145"></a>
-
-<sup>1</sup> Innert einer vom Strafgerichtspräsidium festzusetzenden Frist können die Parteien Anträge auf Ergänzung der Beweisliste stellen, Einwendungen gegen
+<sup>1</sup> Innert einer vom Strafgerichtspräsidium festzusetzenden Frist können die
 
 ### Erhebung der Anklage, Inhalt der Anklageschrift
 
 #### § 143 <a id="art-143"></a>
 
-die Anklageerhebung oder die dem Gericht vor der Verhandlung zu unter-
+Parteien Anträge auf Ergänzung der Beweisliste stellen, Einwendungen gegen
 
-<sup>1</sup> Ergibt die Untersuchung den hinreichenden Verdacht, dass die angeschuldigbreitenden Schriftstücke anbringen oder andere schriftliche Eingaben wie te Person eine Straftat begangen hat, erhebt die Staatsanwaltschaft Anklage. namentlich eine Verteidigungsschrift einreichen.
+<sup>1</sup> Ergibt die Untersuchung den hinreichenden Verdacht, dass die angeschuldigdie Anklageerhebung oder die dem Gericht vor der Verhandlung zu unterte Person eine Straftat begangen hat, erhebt die Staatsanwaltschaft Anklage. breitenden Schriftstücke anbringen oder andere schriftliche Eingaben wie
 
-<sup>2</sup> Die Erhebung der Anklage erfolgt durch Zustellung der Anklageschrift samt
+<sup>2</sup> Die Erhebung der Anklage erfolgt durch Zustellung der Anklageschrift samt namentlich eine Verteidigungsschrift einreichen. Verfahrensakten an das zuständige Gericht. Die angeklagte Person erhält eine
 
-<sup>2</sup> Das Strafgerichtspräsidium lehnt den Beweisantrag ab, wenn: Verfahrensakten an das zuständige Gericht. Die angeklagte Person erhält eine a. das Beweismittel oder das Beweisthema unzulässig ist; Kopie der Anklageschrift. b. der Beweis offensichtlich nicht erforderlich ist;
+<sup>2</sup> Das Strafgerichtspräsidium lehnt den Beweisantrag ab, wenn: Kopie der Anklageschrift. a. das Beweismittel oder das Beweisthema unzulässig ist;
 
-<sup>3</sup> Die Anklageschrift enthält: c. das Beweismittel offensichtlich ungeeignet oder unerreichbar ist; a. die Bezeichnung der Parteien und ihrer Vertretungen; d. der Antrag offensichtlich zum Zweck der Prozessverschleppung gestellt b. die Beschreibung der strafbaren Handlungen, die der angeklagten Person wird; zur Last gelegt werden; e. der Antrag offensichtlich zur Verfolgung anderweitiger, privater Interessen c. die Angabe der Gesetzesbestimmungen, nach denen die unter Anklage gestellt wird. gestellten Handlungen strafbar sind;
+<sup>3</sup> Die Anklageschrift enthält: b. der Beweis offensichtlich nicht erforderlich ist; a. die Bezeichnung der Parteien und ihrer Vertretungen; c. das Beweismittel offensichtlich ungeeignet oder unerreichbar ist; b. die Beschreibung der strafbaren Handlungen, die der angeklagten Person d. der Antrag offensichtlich zum Zweck der Prozessverschleppung gestellt zur Last gelegt werden; wird;
 
-<sup>3</sup> Der Entscheid über abgelehnte Beweisanträge ist nicht anfechtbar, die d. den Hinweis, dass gegen die Erhebung der Anklage kein Rechtsmittel Anträge können aber in der Hauptverhandlung dem Gericht erneut gestellt gegeben ist, sondern das in der Hauptsache zuständige Gericht deren werden. Zulässigkeit als Eintretensfrage prüft.
+<sup>1</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup>
 
-<sup>4</sup> Die Anklageschrift kann bezüglich des gleichen Sachverhalts einen Haupt-
+79 - 1.9.2007 55 56
 
-#### § 146 Prozessvoraussetzungen <a id="art-146"></a>
+<sup>1</sup> Ergibt sich vor der Hauptverhandlung der Verdacht, dass die angeklagte gestellt wird. Person strafbare Handlungen begangen habe, die in der Anklageschrift nicht berücksichtigt sind, führt das Statthalteramt auf Veranlassung des Straf-
 
-und einen Eventualantrag enthalten.
+<sup>3</sup> Der Entscheid über abgelehnte Beweisanträge ist nicht anfechtbar, die gerichtspräsidiums oder der Staatsanwaltschaft die erforderlichen Untersu- Anträge können aber in der Hauptverhandlung dem Gericht erneut gestellt chungen durch. Das Gerichtsverfahren wird aufgeschoben, bis feststeht, ob werden. eine zusätzliche Anklage erhoben wird.
 
-<sup>1</sup> Das Strafgerichtspräsidium prüft die Prozessvoraussetzungen sowie Mängel und Hindernisse des Verfahrens von Amtes wegen in jedem Verfahrensstadi-
+<sup>2</sup> Liegt Gefahr im Verzug, kann das Strafgerichtspräsidium die dringendsten
 
-- um.
+### Prozessvoraussetzungen
 
-Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004. <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup>
+#### § 146 <a id="art-146"></a>
 
-78 - 1.1.2007 55 56
+Beweiserhebungen selbst vornehmen oder das Verfahren zu Ende führen und
 
-<sup>2</sup> Die Parteien können jederzeit entsprechende Anträge stellen. Die im Untersuchungsverfahren für die Beweiserhebung geltenden Bestimmungen sind sinngemäss auch für allfällige nach der Anklageerhebung vorzunehmende Ergänzungen der Untersuchung sowie für die Verhandlungen vor den
-
-### Bestellung der Verteidigung
-
-#### § 147 <a id="art-147"></a>
-
-Gerichten anwendbar.
-
-<sup>1</sup> Hat die angeklagte Person noch keine Verteidigung und erachtet das Strafgerichtspräsidium nach der Lage der Akten die Voraussetzungen für die
-
-#### § 151 Ausstellung der Beurteilung <a id="art-151"></a>
-
-Bestellung einer solchen als gegeben, informiert es die angeklagte Person über diese Möglichkeit. In den Fällen notwendiger Verteidigung verfährt das Ergibt sich nach Eingang der Akten und der Anklageschrift der Verdacht, dass Strafgerichtspräsidium gemäss § 18. ausser der angeklagten Person noch andere Personen an der strafbaren Handlung teilgenommen haben, bestimmt das Strafgerichtspräsidium, ob die
-
-<sup>2</sup> Die angeklagte Person kann auch von sich aus die Bestellung einer notwen- Beurteilung der bereits angeklagten Person auszustellen sei. digen oder unentgeltlichen Verteidigung beantragen.
-
-<sup>3</sup> Gegen die Abweisung des Antrags auf Bestellung einer notwendigen oder
-
-#### § 152 Neue Verdachtsgründe in der Hauptverhandlung <a id="art-152"></a>
-
-unentgeltlichen Verteidigung kann innert 10 Tagen Beschwerde erhoben werden. Die Zuständigkeit für die Beurteilung der Beschwerde richtet sich nach Ergeben sich im Verlauf der Hauptverhandlung Verdachtsgründe im Sinne von § 5. § 149 und § 151, verfährt das Gericht gemäss diesen Bestimmungen.
-
-### Ergänzung der Untersuchung, Rückweisung
-
-#### § 148 <a id="art-148"></a>
-
-#### § 153 Vorladung zur Hauptverhandlung <a id="art-153"></a>
-
-<sup>1</sup> Erachtet das Strafgerichtspräsidium die in der Untersuchung getroffenen
-
-<sup>1</sup> Das Strafgerichtspräsidium bestimmt unter billiger Rücksichtnahme auf die Feststellungen als nicht ausreichend, um den ununterbrochenen Fortgang der Verfügbarkeit der Parteivertretungen den Tag der Hauptverhandlung. Hauptverhandlung zu sichern, oder stellen die Parteien in diesem Sinne
-
-<sup>2</sup> Die Vorladungen sind wenigstens 21 Tage vor der Verhandlung zuzustellen. Anträge, die das Strafgerichtspräsidium für begründet hält, kann es von sich Das Strafgerichtspräsidium kann die Frist verkürzen, wenn es die Umstände aus die Ergänzung der Untersuchung vornehmen oder damit das Statthalterrechtfertigen. amt beauftragen.
-
-<sup>3</sup> Terminverschiebungsgesuche von Parteien, Zeuginnen, Zeugen und Aus-
-
-<sup>2</sup> Ergibt die Ergänzungsuntersuchung erhebliche Zweifel darüber, ob bei Kenntkunftspersonen können abgewiesen werden, wenn diese offensichtlich der nis der neuen Untersuchungsergebnisse Anklage erhoben worden wäre, weist Verfahrensverzögerung dienen oder wenn keine erheblichen und unzumutbaren das Strafgerichtspräsidium die Akten an die Staatsanwaltschaft zu neuer Nachteile für den Fall der Aufrechterhaltung des Termins nachgewiesen Beschlussfassung zurück, sofern die angeklagte Person nicht innert einer ihr werden können. gesetzten Frist die richterliche Beurteilung verlangt.
-
-#### § 154 Verzicht auf die Hauptverhandlung <a id="art-154"></a>
-
-#### § 149 Zusätzliche Anklage <a id="art-149"></a>
-
-<sup>1</sup> Hat das Gericht nur ein Prozessurteil auszusprechen, kann das Strafge-
-
-<sup>1</sup> Ergibt sich vor der Hauptverhandlung der Verdacht, dass die angeklagte richtspräsidium auf die Durchführung einer Parteiverhandlung verzichten, wenn Person strafbare Handlungen begangen habe, die in der Anklageschrift nicht nicht die angeklagte Person oder die Staatsanwaltschaft ausdrücklich einen berücksichtigt sind, führt das Statthalteramt auf Veranlassung des Strafgegenteiligen Antrag stellt. gerichtspräsidiums oder der Staatsanwaltschaft die erforderlichen Untersu-
-
-<sup>2</sup> Das Opfer und die Zivilpartei erhalten Gelegenheit zur Stellungnahme. chungen durch. Das Gerichtsverfahren wird aufgeschoben, bis feststeht, ob eine zusätzliche Anklage erhoben wird.
-
-#### § 155 Aktenzirkulation <a id="art-155"></a>
-
-<sup>2</sup> Liegt Gefahr im Verzug, kann das Strafgerichtspräsidium die dringendsten Beweiserhebungen selbst vornehmen oder das Verfahren zu Ende führen und <sup>1</sup> Das Strafgerichtspräsidium kann zur Vorbereitung der Hauptverhandlung Aktenstücke, die für eine nur mündliche Erörterung ungeeignet erscheinen, bei die erforderliche neue Untersuchung in ein besonderes Verfahren verweisen. den Richterinnen und Richtern in Zirkulation setzen.
-
-<sup>2</sup> Bei zweigeteilter Hauptverhandlung (§ 158) ist die Zirkulation von Akten zur
+<sup>1</sup> Das Strafgerichtspräsidium prüft die Prozessvoraussetzungen sowie Mängel die erforderliche neue Untersuchung in ein besonderes Verfahren verweisen. und Hindernisse des Verfahrens von Amtes wegen in jedem Verfahrensstadium.
 
 #### § 150 Beweiserhebungen nach Erhebung der Anklage <a id="art-150"></a>
 
-78 - 1.1.2007 57 58
+<sup>2</sup> Die Parteien können jederzeit entsprechende Anträge stellen. Die im Untersuchungsverfahren für die Beweiserhebung geltenden Bestimmungen sind sinngemäss auch für allfällige nach der Anklageerhebung vorzuneh-
 
-Person oder von Akten, die ganz oder teilweise die subjektive Seite der Tat und über die Frage der Rechtswidrigkeit vorweg zu verhandeln und zu ent- oder die Persönlichkeit der angeklagten Person betreffen, erst zulässig, wenn scheiden sei. Diese Anordnungen kann es treffen: im ersten Teil der Hauptverhandlung ein Schuldspruch ergangen ist. a. von sich aus nach Anhörung der Parteien;
+#### § 147 Bestellung der Verteidigung <a id="art-147"></a>
 
-- b. auf begründeten Antrag der angeklagten Person im Rahmen der Vor-
+mende Ergänzungen der Untersuchung sowie für die Verhandlungen vor den
+
+<sup>1</sup> Hat die angeklagte Person noch keine Verteidigung und erachtet das Straf- Gerichten anwendbar. gerichtspräsidium nach der Lage der Akten die Voraussetzungen für die Bestellung einer solchen als gegeben, informiert es die angeklagte Person
+
+#### § 151 Ausstellung der Beurteilung <a id="art-151"></a>
+
+über diese Möglichkeit. In den Fällen notwendiger Verteidigung verfährt das Ergibt sich nach Eingang der Akten und der Anklageschrift der Verdacht, dass Strafgerichtspräsidium gemäss § 18. ausser der angeklagten Person noch andere Personen an der strafbaren
+
+<sup>2</sup> Die angeklagte Person kann auch von sich aus die Bestellung einer notwen- Handlung teilgenommen haben, bestimmt das Strafgerichtspräsidium, ob die digen oder unentgeltlichen Verteidigung beantragen. Beurteilung der bereits angeklagten Person auszustellen sei.
+
+<sup>3</sup> Gegen die Abweisung des Antrags auf Bestellung einer notwendigen oder unentgeltlichen Verteidigung kann innert 10 Tagen Beschwerde erhoben
+
+#### § 152 Neue Verdachtsgründe in der Hauptverhandlung <a id="art-152"></a>
+
+werden. Die Zuständigkeit für die Beurteilung der Beschwerde richtet sich nach
+
+#### § 5. <a id="art-5-2"></a>
+
+Ergeben sich im Verlauf der Hauptverhandlung Verdachtsgründe im Sinne von § 149 und § 151, verfährt das Gericht gemäss diesen Bestimmungen.
+
+#### § 148 Ergänzung der Untersuchung, Rückweisung <a id="art-148"></a>
+
+#### § 153 Vorladung zur Hauptverhandlung <a id="art-153"></a>
+
+<sup>1</sup> Erachtet das Strafgerichtspräsidium die in der Untersuchung getroffenen Feststellungen als nicht ausreichend, um den ununterbrochenen Fortgang der <sup>1</sup> Das Strafgerichtspräsidium bestimmt unter billiger Rücksichtnahme auf die Hauptverhandlung zu sichern, oder stellen die Parteien in diesem Sinne Verfügbarkeit der Parteivertretungen den Tag der Hauptverhandlung. Anträge, die das Strafgerichtspräsidium für begründet hält, kann es von sich
+
+<sup>2</sup> Die Vorladungen sind wenigstens 21 Tage vor der Verhandlung zuzustellen. aus die Ergänzung der Untersuchung vornehmen oder damit das Statthalter- Das Strafgerichtspräsidium kann die Frist verkürzen, wenn es die Umstände amt beauftragen. rechtfertigen.
+
+<sup>2</sup> Ergibt die Ergänzungsuntersuchung erhebliche Zweifel darüber, ob bei Kennt-
+
+<sup>3</sup> Terminverschiebungsgesuche von Parteien, Zeuginnen, Zeugen und Ausnis der neuen Untersuchungsergebnisse Anklage erhoben worden wäre, weist kunftspersonen können abgewiesen werden, wenn diese offensichtlich der das Strafgerichtspräsidium die Akten an die Staatsanwaltschaft zu neuer Verfahrensverzögerung dienen oder wenn keine erheblichen und unzumutbaren Beschlussfassung zurück, sofern die angeklagte Person nicht innert einer ihr Nachteile für den Fall der Aufrechterhaltung des Termins nachgewiesen gesetzten Frist die richterliche Beurteilung verlangt. werden können.
+
+### Zusätzliche Anklage
+
+#### § 149 Verzicht auf die Hauptverhandlung <a id="art-149"></a>
+
+#### § 154 <a id="art-154"></a>
+
+79 - 1.9.2007 57 58
+
+<sup>1</sup> Hat das Gericht nur ein Prozessurteil auszusprechen, kann das Strafge- <sup>4</sup> Das Strafgerichtspräsidium kann Personen, die der Vorladung ohne genügenrichtspräsidium auf die Durchführung einer Parteiverhandlung verzichten, wenn de Entschuldigung keine Folge leisten, eine Ordnungsbusse bis zu 1’000 nicht die angeklagte Person oder die Staatsanwaltschaft ausdrücklich einen Franken und die durch ihr Ausbleiben verursachten Verfahrenskosten aufgegenteiligen Antrag stellt. erlegen. Überdies kann sofort oder auf einen späteren Termin die zwangsweise Vorführung angeordnet werden.
+
+<sup>2</sup> Das Opfer und die Zivilpartei erhalten Gelegenheit zur Stellungnahme.
+
+<sup>5</sup> Daneben richten sich die Folgen des Ausbleibens der angeklagten Person nach § 197.
+
+### Aktenzirkulation
+
+#### § 155 <a id="art-155"></a>
+
+<sup>1</sup> Das Strafgerichtspräsidium kann zur Vorbereitung der Hauptverhandlung
+
+#### § 158 Möglichkeit zur Zweiteilung der Hauptverhandlung <a id="art-158"></a>
+
+Aktenstücke, die für eine nur mündliche Erörterung ungeeignet erscheinen, bei den Richterinnen und Richtern in Zirkulation setzen. <sup>1</sup> Ist der Sachverhalt in objektiver oder subjektiver Hinsicht bestritten, kann das Strafgerichtspräsidium anordnen, dass über die Erfüllung des Tatbestands
+
+<sup>2</sup> Bei zweigeteilter Hauptverhandlung (§ 158) ist die Zirkulation von Akten zur und über die Frage der Rechtswidrigkeit vorweg zu verhandeln und zu ent- Person oder von Akten, die ganz oder teilweise die subjektive Seite der Tat scheiden sei. Diese Anordnungen kann es treffen: oder die Persönlichkeit der angeklagten Person betreffen, erst zulässig, wenn
+
+| im ersten Teil der Hauptverhandlung ein Schuldspruch ergangen ist. | a. | von sich aus nach Anhörung der Parteien; |
+|---|---|---|
+| b. | auf begründeten Antrag der angeklagten Person im Rahmen der Vor- |
+
+bereitung der Hauptverhandlung, wenn diese ein schutzwürdiges Interesse
+
+### Vorladung einer Vertretung der Untersuchungsbehörde und
 
 #### § 156 <a id="art-156"></a>
 
-Vorladung einer Vertretung der Untersuchungsbehörde und bereitung der Hauptverhandlung, wenn diese ein schutzwürdiges Interesse
+nachweist.
 
-### von Verwaltungsstellen nachweist.
+### von Verwaltungsstellen
 
-<sup>2</sup> Gegen diese Anordnung oder den Verzicht darauf ist die Beschwerde ausge- Das Strafgerichtspräsidium kann zur Klärung von Sachfragen eine Vertretung der Untersuchungsbehörde oder einer sachzuständigen Verwaltungsstelle zur schlossen. Hauptverhandlung vorladen.
+<sup>2</sup> Gegen diese Anordnung oder den Verzicht darauf ist die Beschwerde ausge- Das Strafgerichtspräsidium kann zur Klärung von Sachfragen eine Vertretung schlossen. der Untersuchungsbehörde oder einer sachzuständigen Verwaltungsstelle zur Hauptverhandlung vorladen. <sup>3</sup> Bei Zweiteilung der Hauptverhandlung werden zunächst nur jene Beweise erhoben, die für die Beurteilung der Erfüllung des Tatbestands und die Beurteilung der Rechtswidrigkeit wesentlich sind, unter Vorbehalt der Schuldfähig-
 
-<sup>3</sup> Bei Zweiteilung der Hauptverhandlung werden zunächst nur jene Beweise erhoben, die für die Beurteilung der Erfüllung des Tatbestands und die Beurteilung der Rechtswidrigkeit wesentlich sind, unter Vorbehalt der Schuldfähig-
+### Pflicht zum Erscheinen vor Gericht, Ausnahmen, Folgen des
 
-#### § 157 Pflicht zum Erscheinen vor Gericht, Ausnahmen, Folgen des <a id="art-157"></a>
+#### § 157 <a id="art-157"></a>
 
 keit und unter Weglassung aller lediglich für die Bestimmung der Sanktion
 
@@ -1782,13 +1807,15 @@ erheblichen Umstände wie persönliche Verhältnisse und Vorstrafen.
 
 <sup>2</sup> Die angeklagte Person kann auf ihr Begehren und mit Zustimmung der
 
-<sup>5</sup> Das Verfahren wird mit der Verhandlung über die Folgen des Schuld- oder Staatsanwaltschaft vom Strafgerichtspräsidium ausnahmsweise von der Freispruchs fortgesetzt, nötigenfalls unter Einbezug der Frage der Schuldfähig- Pflicht zum Erscheinen in der Hauptverhandlung dispensiert werden, wenn keit der angeklagten Person. besondere Umstände vorliegen und nicht zu befürchten ist, dass durch ihre Abwesenheit kein zuverlässiges Ergebnis erreicht wird. <sup>6</sup> Gegen den Teilentscheid gemäss Absatz 4 kann nicht separat, sondern erst nach Erlass des ganzen Urteils ein Rechtsmittel erhoben werden.
+<sup>5</sup> Das Verfahren wird mit der Verhandlung über die Folgen des Schuld- oder Staatsanwaltschaft vom Strafgerichtspräsidium ausnahmsweise von der Freispruchs fortgesetzt, nötigenfalls unter Einbezug der Frage der Schuldfähig- Pflicht zum Erscheinen in der Hauptverhandlung dispensiert werden, wenn keit der angeklagten Person. besondere Umstände vorliegen und nicht zu befürchten ist, dass durch ihre
 
-<sup>3</sup> Die Staatsanwaltschaft kann auf ihr Begehren vom Strafgerichtspräsidium von der Pflicht zum Erscheinen vor der Einzelrichterin oder dem Einzelrichter und vor dem Dreiergericht dispensiert werden. Das Dispensationsgesuch ist Verhandlungsleitung, Besetzung des Gerichts, Protokoll
+<sup>6</sup> Gegen den Teilentscheid gemäss Absatz 4 kann nicht separat, sondern erst Abwesenheit kein zuverlässiges Ergebnis erreicht wird. nach Erlass des ganzen Urteils ein Rechtsmittel erhoben werden.
 
-#### § 159 <a id="art-159"></a>
+<sup>3</sup> Die Staatsanwaltschaft kann auf ihr Begehren vom Strafgerichtspräsidium von der Pflicht zum Erscheinen vor der Einzelrichterin oder dem Einzelrichter
 
-zusammen mit der Anklageschrift einzureichen und hat einen schriftlichen
+#### § 159 Verhandlungsleitung, Besetzung des Gerichts, Protokoll <a id="art-159"></a>
+
+und vor dem Dreiergericht dispensiert werden. Das Dispensationsgesuch ist zusammen mit der Anklageschrift einzureichen und hat einen schriftlichen
 
 <sup>1</sup> Das Strafgerichtspräsidium eröffnet und leitet die Hauptverhandlung. Über Antrag zu enthalten, nach welchen Gesetzesbestimmungen die angeklagte Einwendungen gegen die Verhandlungsleitung entscheidet das Gericht ohne Person zu verurteilen und welche Sanktion zu verhängen sei. Bei Einsprache Mitwirkung des Präsidiums. der angeschuldigten Person gegen den Strafbefehl ist die Staatsanwaltschaft
 
@@ -1796,92 +1823,80 @@ zusammen mit der Anklageschrift einzureichen und hat einen schriftlichen
 
 <sup>3</sup> Das Strafgerichtspräsidium kann im voraus die nötige Anzahl zusätzlicher
 
-<sup>4</sup> Das Strafgerichtspräsidium kann Personen, die der Vorladung ohne genügen- Richterinnen und Richter bestimmen. Diese nehmen an der Verhandlung teil de Entschuldigung keine Folge leisten, eine Ordnungsbusse bis zu 1’000 und ersetzen die eventuell ausfallenden Richterinnen und Richter. Franken und die durch ihr Ausbleiben verursachten Verfahrenskosten auf-
+79 - 1.9.2007 59 60
 
-<sup>4</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber führt über die Haupterlegen. Überdies kann sofort oder auf einen späteren Termin die zwangsweise verhandlung ein Protokoll. Dieses enthält den wesentlichen Inhalt der Aus- Vorführung angeordnet werden. sagen der einvernommenen Personen, die Anträge der Parteien, die Bezeich-
+Richterinnen und Richter bestimmen. Diese nehmen an der Verhandlung teil Verteidigungsschrift vor, kann sich die angeklagte Person kurz zur Ankla- und ersetzen die eventuell ausfallenden Richterinnen und Richter. geschrift äussern.
 
-<sup>5</sup> Daneben richten sich die Folgen des Ausbleibens der angeklagten Person nung der verlesenen Aktenstücke und die Angaben über die Erfüllung der nach § 197. gesetzlichen Formvorschriften.
+<sup>4</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber führt über die Haupt- <sup>3</sup> Anschliessend stellt das Strafgerichtspräsidium die persönlichen Verhältverhandlung ein Protokoll. Dieses enthält den wesentlichen Inhalt der Aus- nisse der angeklagten Person fest und befragt sie einlässlich über die gegen sagen der einvernommenen Personen, die Anträge der Parteien, die Bezeich- sie erhobenen Anschuldigungen. Für die Bekanntgabe der Vorstrafen gilt § 166 nung der verlesenen Aktenstücke und die Angaben über die Erfüllung der Absatz 4. gesetzlichen Formvorschriften.
 
 <sup>5</sup> Neben dem schriftlichen Protokoll kann die Verhandlung in besonderen Fällen
 
-#### § 158 Möglichkeit zur Zweiteilung der Hauptverhandlung <a id="art-158"></a>
+#### § 162 Befragung von Zeuginnen, Zeugen, Auskunftspersonen und <a id="art-162"></a>
 
 mit Ton- und Bildaufzeichnungsgeräten aufgenommen werden.
 
-<sup>1</sup> Ist der Sachverhalt in objektiver oder subjektiver Hinsicht bestritten, kann das Strafgerichtspräsidium anordnen, dass über die Erfüllung des Tatbestands
+### sachverständigen Personen
 
-#### § 160 Öffentlichkeit <a id="art-160"></a>
+<sup>1</sup> Zeuginnen, Zeugen, Auskunftspersonen und sachverständige Personen
 
-78 - 1.1.2007 59 60
+#### § 160 <a id="art-160"></a>
+
+Öffentlichkeit werden in der vom Strafgerichtspräsidium festgesetzten Reihenfolge einzeln aufgerufen und nach der Ermahnung zur Wahrheit sowie dem Hinweis auf die
 
 <sup>1</sup> Die Verhandlungen des Strafgerichts sind mit Ausnahme der Urteilsberatun- Strafbarkeit falschen Zeugnisses respektive falschen Gutachtens befragt. gen und -abstimmungen öffentlich. Die Öffentlichkeit ist gewährleistet, solange Nötigenfalls sind sie mit der angeklagten Person oder unter sich zu kon- Platz im Gerichtssaal vorhanden ist. frontieren.
 
-<sup>2</sup> Das Strafgerichtspräsidium kann vor oder während der Verhandlung die <sup>2</sup> Das Strafgerichtspräsidium kann anordnen, dass sachverständige Personen Öffentlichkeit mit oder ohne Einschluss der Medienvertreterinnen und -vertreter von Beginn an in der Hauptverhandlung anwesend sind. ausschliessen, wenn und soweit
+<sup>2</sup> Das Strafgerichtspräsidium kann vor oder während der Verhandlung die
 
-<sup>3</sup> Das Strafgerichtspräsidium kann von sich aus oder auf Antrag der Parteien
+<sup>2</sup> Das Strafgerichtspräsidium kann anordnen, dass sachverständige Personen Öffentlichkeit mit oder ohne Einschluss der Medienvertreterinnen und -vertreter von Beginn an in der Hauptverhandlung anwesend sind. ausschliessen, wenn und soweit
 
-| a. | bei medizinischen Gutachten oder anderen Erhebungen zur Person, wel- | anordnen, dass Aussagen von Zeuginnen, Zeugen, Auskunftspersonen und |
-|---|---|---|
-| che die Intim- oder Privatsphäre der angeklagten Person in schwerwiegen- | sachverständigen Personen verlesen und im Protokoll von diesen unterzeich- |
-| der Weise tangieren, deren Persönlichkeitsrechte gewahrt bleiben sollen; | net werden. |
-| b. | erhebliche Interessen des Persönlichkeitsschutzes des Opfers oder von |
-
-Dritten es erfordern;
+<sup>3</sup> Das Strafgerichtspräsidium kann von sich aus oder auf Antrag der Parteien a. bei medizinischen Gutachten oder anderen Erhebungen zur Person, welanordnen, dass Aussagen von Zeuginnen, Zeugen, Auskunftspersonen und che die Intim- oder Privatsphäre der angeklagten Person in schwerwiegensachverständigen Personen verlesen und im Protokoll von diesen unterzeichder Weise tangieren, deren Persönlichkeitsrechte gewahrt bleiben sollen; net werden. b. erhebliche Interessen des Persönlichkeitsschutzes des Opfers oder von Dritten es erfordern;
 
 #### § 163 Fragerecht <a id="art-163"></a>
 
-c. dies im Interesse der Wahrheitsfindung notwendig ist; Die Parteien, die Richterinnen und Richter sowie die Gerichtsschreiber und
+c. dies im Interesse der Wahrheitsfindung notwendig ist; Die Parteien, die Richterinnen und Richter sowie die Gerichtsschreiber und d. damit die Verbreitung krimineller Praktiken verhindert werden soll; Gerichtsschreiberinnen können durch das Strafgerichtspräsidium der angeklage. die Sicherheit der im Gerichtssaal anwesenden Personen nicht anders ten Person sowie den Zeuginnen, Zeugen, Auskunftspersonen und sachvergewährleistet werden kann. ständigen Personen Fragen stellen lassen oder mit Erlaubnis des Strafge-
 
-| d. | damit die Verbreitung krimineller Praktiken verhindert werden soll; | Gerichtsschreiberinnen können durch das Strafgerichtspräsidium der angeklag- |
-|---|---|---|
+<sup>3</sup> Ton- und Bildaufnahmen sind während den Verhandlungen untersagt. Vorrichtspräsidiums selbst stellen. behalten bleiben ein abweichender Beschluss des Gerichts sowie § 159 Absatz 5.
 
-ten Person sowie den Zeuginnen, Zeugen, Auskunftspersonen und sachvere. die Sicherheit der im Gerichtssaal anwesenden Personen nicht anders ständigen Personen Fragen stellen lassen oder mit Erlaubnis des Strafgegewährleistet werden kann. richtspräsidiums selbst stellen.
+#### § 164 Unterbrechung der Verhandlung <a id="art-164"></a>
 
-<sup>3</sup> Ton- und Bildaufnahmen sind während den Verhandlungen untersagt. Vorbehalten bleiben ein abweichender Beschluss des Gerichts sowie § 159
+<sup>4</sup> Im Einverständnis mit dem Gericht und den Parteien kann das Strafgerichts-
 
-### Absatz 5. § 164 Unterbrechung der Verhandlung
+<sup>1</sup> Die Hauptverhandlung ist wenn möglich ohne Unterbrechung zu Ende zu präsidium ausnahmsweise einzelne Personen zu nichtöffentlichen Verhandführen. Über Anträge auf Unterbrechung entscheidet das Gericht. lungen zulassen.
 
-<sup>4</sup> Im Einverständnis mit dem Gericht und den Parteien kann das Strafgerichts- <sup>1</sup> Die Hauptverhandlung ist wenn möglich ohne Unterbrechung zu Ende zu präsidium ausnahmsweise einzelne Personen zu nichtöffentlichen Verhand- führen. Über Anträge auf Unterbrechung entscheidet das Gericht. lungen zulassen.
-
-<sup>2</sup> Muss die Hauptverhandlung unterbrochen werden und kann sie nicht spätestens am 21. Tag nach der Unterbrechung fortgesetzt werden, muss sie neu begonnen werden.
+<sup>2</sup> Muss die Hauptverhandlung unterbrochen werden und kann sie nicht spätestens am 21. Tag nach der Unterbrechung fortgesetzt werden, muss sie neu
 
 #### § 161 Befragung der angeklagten Person <a id="art-161"></a>
 
-<sup>3</sup> Mit Zustimmung der Parteien kann auf die Wiederholung der ersten Verhand-
+begonnen werden.
 
-<sup>1</sup> Zu Beginn der Hauptverhandlung stellt das Strafgerichtspräsidium die Persolung ganz oder teilweise verzichtet und diese durch die Verlesung des Protonalien der angeklagten Person fest. Dazu befragt sie diese über Namen, Alter, kolls ersetzt werden. Zivilstand, Heimat, Beruf und Wohnort.
+<sup>1</sup> Zu Beginn der Hauptverhandlung stellt das Strafgerichtspräsidium die Perso-
 
-<sup>2</sup> Danach wird die Anklageschrift und gegebenenfalls die Verteidigungsschrift
+<sup>3</sup> Mit Zustimmung der Parteien kann auf die Wiederholung der ersten Verhandnalien der angeklagten Person fest. Dazu befragt sie diese über Namen, Alter, lung ganz oder teilweise verzichtet und diese durch die Verlesung des Proto- Zivilstand, Heimat, Beruf und Wohnort. kolls ersetzt werden.
 
-| verlesen, wenn sie nicht bereits in Zirkulation gesetzt worden sind. Liegt keine | § 165 | Unmittelbarkeit der Beweise, Ausnahmen |
+<sup>2</sup> Danach wird die Anklageschrift und gegebenenfalls die Verteidigungsschrift verlesen, wenn sie nicht bereits in Zirkulation gesetzt worden sind. Liegt keine
+
+### Unmittelbarkeit der Beweise, Ausnahmen
+
+#### § 165 <a id="art-165"></a>
+
+79 - 1.9.2007 61 62
+
+<sup>1</sup> Das Gericht nimmt in der Verhandlung unmittelbar die für sein Urteil wesentli- anwalt das Wort zur Begründung des Antrags. Zur Zivilklage wird nicht Stelchen Beweiserhebungen vor. Es sind jedoch folgende Ausnahmen möglich: lung genommen.
+
+| a. | in Zirkulation gesetzte Akten müssen nicht mehr verlesen werden; | 2 Die Staatsanwältin oder der Staatsanwalt hat den Antrag auf die in der |
 |---|---|---|
 
-Verteidigungsschrift vor, kann sich die angeklagte Person kurz zur Ankla-
+Hauptverhandlung gewonnene Überzeugung zu gründen und nach den Vorb. zur Abklärung von minderwichtigen Umständen können die entsprechenschriften über den Inhalt des Urteils zu stellen. den Stellen der Akten verlesen werden; c. die Aussagen von Zeuginnen, Zeugen, Auskunftspersonen und sachverständigen Personen können verlesen werden, wenn deren Erscheinen an Vortrag der Zivilpartei
 
-<sup>1</sup> Das Gericht nimmt in der Verhandlung unmittelbar die für sein Urteil wesentligeschrift äussern. chen Beweiserhebungen vor. Es sind jedoch folgende Ausnahmen möglich:
-
-<sup>3</sup> Anschliessend stellt das Strafgerichtspräsidium die persönlichen Verhälta. in Zirkulation gesetzte Akten müssen nicht mehr verlesen werden; nisse der angeklagten Person fest und befragt sie einlässlich über die gegen b. zur Abklärung von minderwichtigen Umständen können die entsprechensie erhobenen Anschuldigungen. Für die Bekanntgabe der Vorstrafen gilt § 166 den Stellen der Akten verlesen werden; Absatz 4. c. die Aussagen von Zeuginnen, Zeugen, Auskunftspersonen und sachverständigen Personen können verlesen werden, wenn deren Erscheinen an
-
-#### § 162 Befragung von Zeuginnen, Zeugen, Auskunftspersonen und <a id="art-162"></a>
+#### § 168 <a id="art-168"></a>
 
 der Hauptverhandlung nicht zwingend notwendig erscheint oder mit un-
 
-### sachverständigen Personen
+<sup>1</sup> Nach der Staatsanwaltschaft erhält die Zivilpartei oder ihre Vertretung das verhältnismässig hohen Kosten verbunden gewesen wäre; Wort zur Begründung der Zivilklage. d. macht eine angeklagte Person, eine Zeugin, ein Zeuge, eine Auskunfts-
 
-verhältnismässig hohen Kosten verbunden gewesen wäre;
+<sup>2</sup> Die Zivilpartei kann vor oder während der Hauptverhandlung einen kurzen person oder eine sachverständige Person in der Hauptverhandlung Anschriftlichen und begründeten Antrag zu den Akten geben. Der Antrag darf sich gaben, die ihrer Aussage im Untersuchungsverfahren wesentlich widernicht auf die Sanktionsfrage beziehen. sprechen, soll die protokollierte Aussage verlesen und die einvernommene
 
-<sup>1</sup> Zeuginnen, Zeugen, Auskunftspersonen und sachverständige Personen werden in der vom Strafgerichtspräsidium festgesetzten Reihenfolge einzeln aufgerufen und nach der Ermahnung zur Wahrheit sowie dem Hinweis auf die
-
-78 - 1.1.2007 61 62
-
-macht eine angeklagte Person, eine Zeugin, ein Zeuge, eine Auskunfts- <sup>2</sup> Die Zivilpartei kann vor oder während der Hauptverhandlung einen kurzen person oder eine sachverständige Person in der Hauptverhandlung An- schriftlichen und begründeten Antrag zu den Akten geben. Der Antrag darf sich gaben, die ihrer Aussage im Untersuchungsverfahren wesentlich wider- nicht auf die Sanktionsfrage beziehen. sprechen, soll die protokollierte Aussage verlesen und die einvernommene
-
-<sup>3</sup> Wird der schriftliche Antrag rechtzeitig vor der Hauptverhandlung in doppelter Person zu einer Erklärung über den Widerspruch veranlasst werden; Ausfertigung eingereicht, so ist er der angeklagten Person beziehungsweise
-
-| e. | ferner können verlesen werden alle Bescheinigungen über amtliche Wahr- | ihrer Vertretung zur Kenntnisnahme zuzustellen. |
-|---|---|---|
-
-nehmungen wie Zivilstandsurkunden, Leumundsberichte usw., sowie die im Untersuchungsverfahren aufgenommenen Protokolle über Berichte,
+<sup>3</sup> Wird der schriftliche Antrag rechtzeitig vor der Hauptverhandlung in doppelter Person zu einer Erklärung über den Widerspruch veranlasst werden; Ausfertigung eingereicht, so ist er der angeklagten Person beziehungsweise e. ferner können verlesen werden alle Bescheinigungen über amtliche Wahrihrer Vertretung zur Kenntnisnahme zuzustellen. nehmungen wie Zivilstandsurkunden, Leumundsberichte usw., sowie die im Untersuchungsverfahren aufgenommenen Protokolle über Berichte,
 
 #### § 169 Vortrag der Verteidigung, Replik und Duplik <a id="art-169"></a>
 
@@ -1925,27 +1940,29 @@ angeklagte Person respektive ihre Verteidigung das Recht zur Duplik.
 
 Gelegenheit erhielt, sich dagegen zu verteidigen. Vorbehalten bleibt das
 
-<sup>1</sup> Zuerst erteilt das Strafgerichtspräsidium der Staatsanwältin oder dem Staats- Verfahren gegen Abwesende (§ 197 Absatz 3 letzter Satz). anwalt das Wort zur Begründung des Antrags. Zur Zivilklage wird nicht Stellung genommen.
+<sup>1</sup> Zuerst erteilt das Strafgerichtspräsidium der Staatsanwältin oder dem Staats-
 
-#### § 171 Inhalt des Urteils <a id="art-171"></a>
+79 - 1.9.2007 63 64
 
-<sup>2</sup> Die Staatsanwältin oder der Staatsanwalt hat den Antrag auf die in der
+### Urteilsverkündung
 
-<sup>1</sup> Das Urteil in der Hauptsache lautet auf Freispruch oder Schuldigerklärung mit Hauptverhandlung gewonnene Überzeugung zu gründen und nach den Vor- oder ohne Rechtsfolge. schriften über den Inhalt des Urteils zu stellen.
+Verfahren gegen Abwesende (§ 197 Absatz 3 letzter Satz). § 174
 
-<sup>2</sup> Liegen im Zeitpunkt der Beurteilung die Voraussetzungen der Strafverfolgung nicht vor, ist im Urteil darauf zu erkennen, dass dem Verfahren keine weitere
+<sup>1</sup> Sobald das Urteil gefällt ist, wird es den Parteien in öffentlicher Sitzung verkündet. Der Zivilpartei ist die Anwesenheit freigestellt.
 
-#### § 168 Vortrag der Zivilpartei <a id="art-168"></a>
+### Inhalt des Urteils
 
-Folge gegeben werde.
+#### § 171 <a id="art-171"></a>
 
-<sup>1</sup> Nach der Staatsanwaltschaft erhält die Zivilpartei oder ihre Vertretung das Wort zur Begründung der Zivilklage.
+<sup>2</sup> Das Strafgerichtspräsidium begründet das Urteil mündlich und belehrt die
 
-78 - 1.1.2007 63 64
+<sup>1</sup> Das Urteil in der Hauptsache lautet auf Freispruch oder Schuldigerklärung mit Parteien über die Rechtsmittel. oder ohne Rechtsfolge.
 
-### Haftentlassung, Wiederverhaftung Urteilsdispositiv
+<sup>3</sup> ...<sup>1</sup>
 
-#### § 172 § 175 <a id="art-172"></a>
+<sup>2</sup> Liegen im Zeitpunkt der Beurteilung die Voraussetzungen der Strafverfolgung nicht vor, ist im Urteil darauf zu erkennen, dass dem Verfahren keine weitere <sup>4</sup> Den vom Erscheinen an der Hauptverhandlung dispensierten Parteien wird Folge gegeben werde. das Urteil samt Rechtsmittelbelehrung schriftlich zugestellt.
+
+#### § 172 Haftentlassung, Wiederverhaftung § 175 Urteilsdispositiv <a id="art-172"></a>
 
 <sup>1</sup> Wird die in Haft befindliche angeklagte Person freigesprochen, ist sie sofort <sup>1</sup> Das Urteil wird den Parteien innert 10 Arbeitstagen seit der Verkündung im aus der Haft zu entlassen, wenn sie nicht wegen eines anderen Verfahrens in Dispositiv zugestellt. Haft belassen wird oder sich im Straf- und Massnahmenvollzug befindet.
 
@@ -1953,16 +1970,24 @@ Folge gegeben werde.
 
 <sup>2</sup> Die Staatsanwaltschaft kann, wenn sie gegen den Freispruch oder gegen die a. die Bezeichnung des Gerichts, die Namen der mitwirkenden Richterinnen Gewährung des bedingten Strafvollzugs ein Rechtsmittel ergreifen will, die und Richter sowie den Ort und den Tag der Verhandlung; Wiederverhaftung der angeklagten Person anordnen, falls ein Haftgrund beb. die Bezeichnung der Parteien und ihrer Vertretungen; steht. Wird diese Anordnung nicht innert einer Frist von 2 Arbeitstagen vom c. die Beschreibung der strafbaren Handlungen, die Gegenstand der Beur- Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts bestätigt, so teilung waren, unter Angabe der angewendeten Gesetzesbestimmungen; fällt sie dahin und die Haftentlassung ist endgültig.<sup>1</sup> d. die Angabe der ausgefällten Strafe und allfälliger Nebenstrafen oder Mass-
 
-<sup>3</sup> Das Präsidium des urteilenden Gerichts kann die sofortige Verhaftung der nahmen; angeklagten Person anordnen, wenn diese zu einer unbedingten Freiheitsstrafe e. das Urteil über die Zivilklage oder die Ablehnung ihrer Beurteilung; verurteilt worden ist und die Gefahr besteht, dass sie sich durch Flucht dem f. das Urteil über die Prozesskosten; Strafvollzug entzieht. Es kann eine bestehende Haft verlängern bis zum Entscheid des Präsidiums der Abteilung Zivil- und Strafrecht des Kantonsg. eine allfällige Entscheidung über die Entschädigung an die angeklagte gerichts gemäss § 144 Absatz 2 in Verbindung mit § 185 Absatz 1.<sup>2</sup> Person; h. die Unterschrift des Gerichtspräsidiums und der Gerichtsschreiberin oder des Gerichtsschreibers;
+<sup>3</sup> Das Präsidium des urteilenden Gerichts kann die sofortige Verhaftung der nahmen; angeklagten Person anordnen, wenn diese zu einer unbedingten Freiheitsstrafe e. das Urteil über die Zivilklage oder die Ablehnung ihrer Beurteilung; verurteilt worden ist und die Gefahr besteht, dass sie sich durch Flucht dem f. das Urteil über die Prozesskosten; Strafvollzug entzieht. Es kann eine bestehende Haft verlängern bis zum
 
-#### § 173 Beurteilung der Zivilklage <a id="art-173"></a>
+| Entscheid des Präsidiums der Abteilung Zivil- und Strafrecht des Kantons- | g. | eine allfällige Entscheidung über die Entschädigung an die angeklagte |
+|---|---|---|
 
-- i. die Rechtsmittelbelehrung.
+gerichts gemäss § 144 Absatz 2 in Verbindung mit § 185 Absatz 1.<sup>2</sup> Person;
+
+- h. die Unterschrift des Gerichtspräsidiums und der Gerichtsschreiberin oder
+
+#### § 173 <a id="art-173"></a>
+
+Beurteilung der Zivilklage des Gerichtsschreibers; i. die Rechtsmittelbelehrung.
 
 <sup>1</sup> Die Beurteilung der Zivilansprüche des Opfers richtet sich nach den Bestimmungen des Opferhilfegesetzes (OHG)<sup>3</sup>.
 
-| 2 Fällt der Sachverhalt nicht in den Geltungsbereich des Opferhilfegesetzes, | § 176 | Schriftliche Urteilsbegründung |
-|---|---|---|
+<sup>2</sup> Fällt der Sachverhalt nicht in den Geltungsbereich des Opferhilfegesetzes, Schriftliche Urteilsbegründung
+
+#### § 176 <a id="art-176"></a>
 
 kann die Zivilpartei für Teile ihrer Ansprüche oder auch im Grundsatz an das
 
@@ -1970,368 +1995,366 @@ kann die Zivilpartei für Teile ihrer Ansprüche oder auch im Grundsatz an das
 
 <sup>3</sup> Die Geltendmachung eines zivilrechtlichen Anspruchs im Strafverfahren gilt tei appelliert, wird die schriftliche Begründung auf den bestrittenen Zivil- als Klage und bewirkt die Unterbrechung der Verjährung. punkt beschränkt.
 
-<sup>2</sup> Das Strafgericht kann auch in anderen Fällen die schriftliche Ausfertigung der
+<sup>2</sup> Das Strafgericht kann auch in anderen Fällen die schriftliche Ausfertigung der Urteilsbegründung beschliessen. Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
 
-#### § 174 Urteilsverkündung <a id="art-174"></a>
+<sup>1</sup>
 
-Urteilsbegründung beschliessen.
+<sup>2</sup> <sup>Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.</sup> SR 312.5 <sup>Aufgehoben am 23. Juni 2005 (GS 35.657), mit Wirkung ab 1. Januar 2006.</sup>
 
-<sup>1</sup> Sobald das Urteil gefällt ist, wird es den Parteien in öffentlicher Sitzung
+79 - 1.9.2007 65 66
 
-<sup>3</sup> Das schriftlich begründete Urteil enthält zusätzlich zu den Angaben des verkündet. Der Zivilpartei ist die Anwesenheit freigestellt. Dispositivs:
+<sup>3</sup> Das schriftlich begründete Urteil enthält zusätzlich zu den Angaben des <sup>3</sup> Die schriftliche Erklärung kann entweder nur die Appellation enthalten, so Dispositivs: dass angenommen wird, die appellierende Person halte an dem in der Hauptverhandlung des Strafgerichts eingenommenen Standpunkt fest, oder sie kann a. den Gegenstand der Anklage; auch Anträge und eine kurze Begründung enthalten. b. die Tatsachen, die der Beurteilung der Schuldfrage zugrunde liegen, und deren rechtliche Würdigung;
 
-<sup>2</sup> Das Strafgerichtspräsidium begründet das Urteil mündlich und belehrt die a. den Gegenstand der Anklage; Parteien über die Rechtsmittel. b. die Tatsachen, die der Beurteilung der Schuldfrage zugrunde liegen, und
+#### § 179 Appellation gegen Urteilserwägungen <a id="art-179"></a>
 
-<sup>3</sup> ...<sup>4</sup> deren rechtliche Würdigung;
+c. die Gründe der Strafzumessung, der angeordneten Massnahmen und der ausgesprochenen Nebenstrafen; Das Recht zur Appellation steht der angeklagten Person auch dann zu, wenn sie sich durch die schriftlichen Urteilserwägungen der ersten Instanz bed. die Verteilung der zusätzlichen, durch die Ausfertigung der schriftlichen schwert fühlt. In diesem Fall beginnt die Appellationsfrist nach der Zustellung Urteilsbegründung entstandenen Kosten. Die Staatsanwaltschaft ist von des schriftlich begründeten Urteils. der Kostentragung befreit.
 
-<sup>4</sup> Den vom Erscheinen an der Hauptverhandlung dispensierten Parteien wird c. die Gründe der Strafzumessung, der angeordneten Massnahmen und der das Urteil samt Rechtsmittelbelehrung schriftlich zugestellt. ausgesprochenen Nebenstrafen;
+<sup>4</sup> Die schriftliche Urteilsbegründung wird im Falle von Absatz 1 Buchstabe a
 
-- d. die Verteilung der zusätzlichen, durch die Ausfertigung der schriftlichen Urteilsbegründung entstandenen Kosten. Die Staatsanwaltschaft ist von
+| der beurteilten Person, der Staatsanwaltschaft und dem Opfer gemäss Opfer- | § 180 | Appellation bei Tod der angeklagten Person |
+|---|---|---|
 
-<sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup> Fassung vom 22. Mai 2003 (GS 34.1272), in Kraft seit 1. Januar 2004.
+hilfegesetz (OHG)<sup>1</sup> zugestellt, den übrigen Parteien nur, wenn sie ein Rechts- Stirbt die angeklagte Person während der Appellationsfrist, wird dem Verfahren mittel erhoben haben. gegen sie keine weitere Folge gegeben und allfällige Zivilparteien werden auf den Zivilweg verwiesen.
 
-<sup>2</sup> der Kostentragung befreit.
+Appellationsverfahren
 
-<sup>3</sup> <sup>SR 312.5</sup> Aufgehoben am 23. Juni 2005 (GS 35.657), mit Wirkung ab 1. Januar 2006.
+### VII. § 181 Rechtskraft der Urteile
 
-78 - 1.1.2007 65 66
-
-### Appellation bei Tod der angeklagten Person
-
-<sup>4</sup> Die schriftliche Urteilsbegründung wird im Falle von Absatz 1 Buchstabe a § 180 der beurteilten Person, der Staatsanwaltschaft und dem Opfer gemäss Opfer- Stirbt die angeklagte Person während der Appellationsfrist, wird dem Verfahren hilfegesetz (OHG)<sup>1</sup> zugestellt, den übrigen Parteien nur, wenn sie ein Rechtsgegen sie keine weitere Folge gegeben und allfällige Zivilparteien werden auf mittel erhoben haben. den Zivilweg verwiesen.
-
-#### § 181 Rechtskraft der Urteile <a id="art-181"></a>
-
-Appellationsverfahren VII. Die Urteile des Strafgerichts werden rechtskräftig mit dem unbenützten Ablauf der Appellationsfrist, mit dem Rückzug der Appellation sowie mit dem Verzicht
+Die Urteile des Strafgerichts werden rechtskräftig mit dem unbenützten Ablauf
 
 #### § 177 <a id="art-177"></a>
 
-Recht zur Appellation, Appellationsinstanzen auf diese. Die Rechtskraft der Urteile wird in diesen Fällen auf den Tag der Ausfällung des Urteils bezogen.
+Recht zur Appellation, Appellationsinstanzen der Appellationsfrist, mit dem Rückzug der Appellation sowie mit dem Verzicht auf diese. Die Rechtskraft der Urteile wird in diesen Fällen auf den Tag der
 
-<sup>1</sup> Gegen jedes Urteil des Strafgerichts kann die Appellation erklärt werden. Hierzu berechtigt sind:
+<sup>1</sup> Gegen jedes Urteil des Strafgerichts kann die Appellation erklärt werden. Ausfällung des Urteils bezogen. Hierzu berechtigt sind: a. die angeklagte Person oder, wenn sie handlungsunfähig ist, ihre gesetzli-
 
-| a. | die angeklagte Person oder, wenn sie handlungsunfähig ist, ihre gesetzli- | § 182 | Prüfung der Gültigkeit der Appellation, Mitteilung an die |
-|---|---|---|---|
+### che Vertretung; § 182 Prüfung der Gültigkeit der Appellation, Mitteilung an die Parteien, Endgültigkeit des Verzichts oder Rückzugs
 
-### che Vertretung; Parteien, Endgültigkeit des Verzichts oder Rückzugs
+b. die Staatsanwaltschaft;
 
-<sup>1</sup> Das Strafgerichtspräsidium prüft die Gültigkeit der eingegangenen Appellatib. die Staatsanwaltschaft; on. Hält es diese für ungültig, weist es die Appellation sofort zurück und teilt c. die bereits zuvor am Verfahren beteiligte Zivilpartei bezüglich ihrer zivildies der appellierenden Partei samt Begründung mit. rechtlichen Ansprüche, wenn im Strafgerichtsurteil materiell darüber entschieden worden ist und die Voraussetzungen für die Appellation in Zivil- <sup>2</sup> Die appellierende Partei kann innert 10 Tagen seit Erhalt der begründeten sachen erfüllt sind, oder wenn sie im Strafgerichtsurteil mit Prozesskosten Zurückweisung der Appellation bei der Dreierkammer der Abteilung Zivil- und belastet worden ist. Strafrecht des Kantonsgerichts die Gültigerklärung der Appellation beantragen.<sup>1</sup> Die Dreierkammer entscheidet ohne weitere Anhörung der Parteien.
+<sup>1</sup> Das Strafgerichtspräsidium prüft die Gültigkeit der eingegangenen Appellatic. die bereits zuvor am Verfahren beteiligte Zivilpartei bezüglich ihrer zivilon. Hält es diese für ungültig, weist es die Appellation sofort zurück und teilt rechtlichen Ansprüche, wenn im Strafgerichtsurteil materiell darüber entdies der appellierenden Partei samt Begründung mit. schieden worden ist und die Voraussetzungen für die Appellation in Zivilsachen erfüllt sind, oder wenn sie im Strafgerichtsurteil mit Prozesskosten <sup>2</sup> Die appellierende Partei kann innert 10 Tagen seit Erhalt der begründeten belastet worden ist. Zurückweisung der Appellation bei der Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts die Gültigerklärung der Appellation be-
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Opferhilfegesetzes (OHG)<sup>2</sup>.
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Opferhilfegesetzes (OHG)<sup>2</sup>. antragen.<sup>1</sup> Die Dreierkammer entscheidet ohne weitere Anhörung der Parteien.
 
-<sup>3</sup> Hält das Strafgerichtspräsidium die Appellation für gültig, teilt sie dies den
+<sup>3</sup> Die Zuständigkeit für die Beurteilung der Appellation richtet sich nach § 5.
 
-<sup>3</sup> Die Zuständigkeit für die Beurteilung der Appellation richtet sich nach § 5. anderen am Verfahren beteiligten Parteien sofort schriftlich mit.
-
-<sup>4</sup> Ist auf das Recht zur Appellation ausdrücklich schriftlich verzichtet oder die
+<sup>3</sup> Hält das Strafgerichtspräsidium die Appellation für gültig, teilt sie dies den anderen am Verfahren beteiligten Parteien sofort schriftlich mit.
 
 #### § 178 Appellationsfrist, Inhalt der Appellation <a id="art-178"></a>
 
-Appellation schriftlich zurückgezogen worden, kann diese Erklärung nicht mehr
+<sup>4</sup> Ist auf das Recht zur Appellation ausdrücklich schriftlich verzichtet oder die
 
-<sup>1</sup> Die Appellationserklärung ist innert 10 Tagen seit Zustellung des Urteilswiderrufen werden. dispositivs schriftlich beim Strafgericht einzureichen.
+<sup>1</sup> Die Appellationserklärung ist innert 10 Tagen seit Zustellung des Urteils- Appellation schriftlich zurückgezogen worden, kann diese Erklärung nicht mehr dispositivs schriftlich beim Strafgericht einzureichen. widerrufen werden.
 
-<sup>2</sup> Eine fristgemäss bei einer unzuständigen Instanz eingereichte Appellation ist
+<sup>2</sup> Eine fristgemäss bei einer unzuständigen Instanz eingereichte Appellation ist von Amtes wegen an das Strafgericht weiterzuleiten.
 
-#### § 183 Anschlussappellation <a id="art-183"></a>
+### Anschlussappellation
 
-von Amtes wegen an das Strafgericht weiterzuleiten.
+#### § 183 <a id="art-183"></a>
 
-<sup>1</sup> Die durch die Appellation belastete Partei kann innert 5 Tagen seit der
+<sup>1</sup> <sup>SR 312.5</sup> SR 312.5 <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup>
 
-<sup>3</sup> Die schriftliche Erklärung kann entweder nur die Appellation enthalten, so Mitteilung des Strafgerichtspräsidiums über die Ergreifung der Appellation die dass angenommen wird, die appellierende Person halte an dem in der Haupt- Anschlussappellation erklären. Für die Anschlussappellation gelten im übrigen verhandlung des Strafgerichts eingenommenen Standpunkt fest, oder sie kann sinngemäss die Bestimmungen über die Hauptappellation. auch Anträge und eine kurze Begründung enthalten.
+79 - 1.9.2007 67 68
 
-<sup>2</sup> Wird die Hauptappellation zurückgezogen oder ungültig erklärt, fällt die Anschlussappellation dahin.
+<sup>1</sup> Die durch die Appellation belastete Partei kann innert 5 Tagen seit der dung und von Anträgen über die in der Verhandlung vorzunehmenden Beweis- Mitteilung des Strafgerichtspräsidiums über die Ergreifung der Appellation die erhebungen verlangen, die der Gegenpartei zur Stellungnahme zuzustellen sind.<sup>1</sup> Anschlussappellation erklären. Für die Anschlussappellation gelten im übrigen sinngemäss die Bestimmungen über die Hauptappellation.
 
-### Appellation gegen Urteilserwägungen
+<sup>3</sup> Es setzt sämtliche Akten bei den Richterinnen und Richtern in Umlauf oder
 
-#### § 179 <a id="art-179"></a>
+<sup>2</sup> Wird die Hauptappellation zurückgezogen oder ungültig erklärt, fällt die kann in einfachen Fällen anordnen, dass sie in der Verhandlung vor der Be- Anschlussappellation dahin. gründung der Parteianträge verlesen werden.
 
-Das Recht zur Appellation steht der angeklagten Person auch dann zu, wenn
+<sup>4</sup> Die Staatsanwaltschaft ist von der Pflicht zum Erscheinen in der Hauptverhandlung dispensiert, wenn sie es bereits vor der ersten Instanz war und
 
-### Aktenüberweisung an das Kantonsgericht
+#### § 184<sup>1</sup> Aktenüberweisung an das Kantonsgericht <a id="art-184"></a>
 
-#### § 184<sup>2</sup> <a id="art-184"></a>
+das Präsidium nicht ihr Erscheinen verlangt.<sup>2</sup> Das Strafgerichtspräsidium leitet die Akten mit den zulässig erklärten Appellationen beförderlich an das Kantonsgericht weiter.
 
-sie sich durch die schriftlichen Urteilserwägungen der ersten Instanz be- Das Strafgerichtspräsidium leitet die Akten mit den zulässig erklärten Appellaschwert fühlt. In diesem Fall beginnt die Appellationsfrist nach der Zustellung tionen beförderlich an das Kantonsgericht weiter. des schriftlich begründeten Urteils.
+#### § 188 Beweiserhebung vor dem Kantonsgericht<sup>3</sup> <a id="art-188"></a>
 
-| 1 | SR 312.5 | 1 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. |
-|---|---|---|---|
-| SR 312.5 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. |
+<sup>1</sup> Im Verfahren vor dem Kantonsgericht werden Beweise nur soweit erhoben,
 
-78 - 1.1.2007 67 68
+#### § 185<sup>2</sup> Verfahren vor dem Kantonsgericht <a id="art-185"></a>
 
-### Verfahren vor dem Kantonsgericht Beweiserhebung vor dem Kantonsgericht<sup>1</sup>
+als sie das Gericht zur Ermittlung des relevanten Sachverhalts und zum
 
-#### § 185<sup>1</sup> § 188 <a id="art-185"></a>
+<sup>1</sup> Für das Verfahren vor dem Kantonsgericht gelten die Vorschriften über das Entscheid über die Appellation als erforderlich erachtet.<sup>4</sup> In bezug auf die Verfahren vor der ersten Instanz, mit den nachstehenden Abweichungen. Zivilklage erhebt das Gericht die von den Parteien beantragten Beweise, die
 
-<sup>1</sup> Für das Verfahren vor dem Kantonsgericht gelten die Vorschriften über das <sup>1</sup> Im Verfahren vor dem Kantonsgericht werden Beweise nur soweit erhoben, Verfahren vor der ersten Instanz, mit den nachstehenden Abweichungen. als sie das Gericht zur Ermittlung des relevanten Sachverhalts und zum Entscheid über die Appellation als erforderlich erachtet.<sup>2</sup> In bezug auf die
+<sup>2</sup> Richtet sich die Appellation gegen die schriftlichen Urteilserwägungen des es für erheblich hält. Strafgerichts oder gegen den Kostenentscheid, entscheidet das Kantons-
 
-<sup>2</sup> Richtet sich die Appellation gegen die schriftlichen Urteilserwägungen des Zivilklage erhebt das Gericht die von den Parteien beantragten Beweise, die Strafgerichts oder gegen den Kostenentscheid, entscheidet das Kantonses für erheblich hält. gericht nach Anhörung der Gegenpartei ohne mündliche Verhandlung.
+<sup>2</sup> Das Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts kann gericht nach Anhörung der Gegenpartei ohne mündliche Verhandlung. anordnen, dass einzelne Beweisergänzungen oder die Wiederholung einzelner Teile der Beweiserhebung in der Hauptverhandlung vorgenommen werden.<sup>5</sup>
 
-<sup>2</sup> Das Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts kann anordnen, dass einzelne Beweisergänzungen oder die Wiederholung einzelner
+#### § 186<sup>3</sup> Kostenvorschuss <a id="art-186"></a>
 
-#### § 186<sup>2</sup> Kostenvorschuss <a id="art-186"></a>
+<sup>3</sup> Es kann diesen Vorentscheid durch das Gericht fällen lassen, welches den
 
-Teile der Beweiserhebung in der Hauptverhandlung vorgenommen werden.<sup>3</sup>
-
-<sup>1</sup> Das Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts kann
-
-<sup>3</sup> Es kann diesen Vorentscheid durch das Gericht fällen lassen, welches den von der appellierenden Partei die Bezahlung eines Kostenvorschusses innert endgültigen Entscheid über diese Verfahrensfrage in der Regel erst trifft, wenn einer angemessenen Frist verlangen, verbunden mit der Androhung, dass bei sämtliche Parteien in der Hauptverhandlung angehört worden sind.<sup>4</sup> Nichtleistung des Kostenvorschusses auf die Appellation nicht eingetreten werde.
+<sup>1</sup> Das Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts kann endgültigen Entscheid über diese Verfahrensfrage in der Regel erst trifft, wenn von der appellierenden Partei die Bezahlung eines Kostenvorschusses innert sämtliche Parteien in der Hauptverhandlung angehört worden sind.<sup>6</sup> einer angemessenen Frist verlangen, verbunden mit der Androhung, dass bei Nichtleistung des Kostenvorschusses auf die Appellation nicht eingetreten
 
 ### Beweisanträge
 
 #### § 189 <a id="art-189"></a>
 
-<sup>2</sup> Kein Kostenvorschuss kann verlangt werden, wenn die Staatsanwaltschaft
+werde.
 
-<sup>1</sup> Das Präsidium erteilt zuerst den Parteien das Wort über die in der Verhandappelliert hat, oder wenn das Kantonsgericht der appellierenden Partei die lung zu erhebenden Beweise.<sup>5</sup> unentgeltliche Rechtspflege gewährt hat.
+<sup>1</sup> Das Präsidium erteilt zuerst den Parteien das Wort über die in der Verhand-
 
-<sup>2</sup> Das Gericht entscheidet über die Anträge und führt die Beweiserhebung durch.
+<sup>2</sup> Kein Kostenvorschuss kann verlangt werden, wenn die Staatsanwaltschaft lung zu erhebenden Beweise.<sup>7</sup> appelliert hat, oder wenn das Kantonsgericht der appellierenden Partei die
 
-#### § 187 Vorbereitung der Hauptverhandlung <a id="art-187"></a>
+<sup>2</sup> Das Gericht entscheidet über die Anträge und führt die Beweiserhebung unentgeltliche Rechtspflege gewährt hat. durch.
 
 <sup>3</sup> Können Beweise nicht in der gleichen Verhandlung erhoben werden, kann
 
-<sup>1</sup> Das Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts trifft hiefür eine neue Verhandlung angesetzt werden. nach Empfang der Akten alle für die Durchführung der Hauptverhandlung nötigen Anordnungen. Es bestimmt unter angemessener Rücksichtnahme auf die Verfügbarkeit der Parteivertretungen den Verhandlungstag und gibt den Parteivorträge
+#### § 187 Vorbereitung der Hauptverhandlung <a id="art-187"></a>
+
+hiefür eine neue Verhandlung angesetzt werden.
+
+<sup>1</sup> Das Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts trifft nach Empfang der Akten alle für die Durchführung der Hauptverhandlung
+
+### Parteivorträge
 
 #### § 190 <a id="art-190"></a>
 
-Parteien Gelegenheit, vor der Verhandlung von den Akten und den von ihm
+nötigen Anordnungen. Es bestimmt unter angemessener Rücksichtnahme auf
 
-<sup>1</sup> Nach der gerichtlichen Beweiserhebung erhalten die appellierenden Parteien getroffenen Anordnungen Kenntnis zu nehmen.<sup>3</sup> das Wort zur Begründung der Appellation. Befindet sich unter ihnen die Staats-
+<sup>1</sup> Nach der gerichtlichen Beweiserhebung erhalten die appellierenden Parteien die Verfügbarkeit der Parteivertretungen den Verhandlungstag und gibt den Parteien Gelegenheit, vor der Verhandlung von den Akten und den von ihm das Wort zur Begründung der Appellation. Befindet sich unter ihnen die Staatsgetroffenen Anordnungen Kenntnis zu nehmen.<sup>4</sup>
 
-<sup>2</sup> Das Präsidium kann die Einreichung einer schriftlichen Appellationsbegrünanwaltschaft, spricht sie vor den übrigen. dung und von Anträgen über die in der Verhandlung vorzunehmenden Beweis-
+<sup>2</sup> Das Präsidium kann die Einreichung einer schriftlichen Appellationsbegrün- <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup>
 
-<sup>2</sup> Danach erhalten die übrigen Parteien das Wort. erhebungen verlangen, die der Gegenpartei zur Stellungnahme zuzustellen
+<sup>1</sup>
 
-<sup>3</sup> Ein zweites Wortbegehren ist nur ausnahmsweise zulässig. sind.<sup>4</sup>
+<sup>2</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup> Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
+
+<sup>3</sup>
+
+| 1 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | 4 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. |
+|---|---|---|---|
+| Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. |
+| 2 | 5 |
+| 3 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | 6 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. |
+| Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. |
+
+79 - 1.9.2007 69 70
+
+### Untersuchungsverfahren gegen Abwesende
+
+anwaltschaft, spricht sie vor den übrigen. § 194
+
+<sup>2</sup> Danach erhalten die übrigen Parteien das Wort. <sup>1</sup> Das Untersuchungsverfahren gegen eine abwesende angeschuldigte Person ist, soweit möglich, in der gleichen Vollständigkeit durchzuführen, wie wenn
+
+<sup>3</sup> Ein zweites Wortbegehren ist nur ausnahmsweise zulässig. sie anwesend wäre. Insbesondere sind die wesentlichen Beweise zu erheben.
 
 <sup>4</sup> Das letzte Wort steht immer der angeklagten Person persönlich zu.
 
-<sup>3</sup> Es setzt sämtliche Akten bei den Richterinnen und Richtern in Umlauf oder kann in einfachen Fällen anordnen, dass sie in der Verhandlung vor der Be-
+<sup>2</sup> Ist die Anwesenheit der angeschuldigten Person für die Durchführung der Untersuchung unerlässlich, wird das Verfahren sistiert, bis die angeschuldigte
 
-### Urteilsfällung
+#### § 191 Urteilsfällung <a id="art-191"></a>
 
-gründung der Parteianträge verlesen werden. § 191
+Person sich stellt oder beigebracht werden kann.
 
-<sup>4</sup> Die Staatsanwaltschaft ist von der Pflicht zum Erscheinen in der Haupt- <sup>1</sup> Das Kantonsgericht fällt im Anschluss an die Parteivorträge in geheimer Beratung sein Urteil.<sup>6</sup> verhandlung dispensiert, wenn sie es bereits vor der ersten Instanz war und das Präsidium nicht ihr Erscheinen verlangt.<sup>5</sup>
+<sup>1</sup> Das Kantonsgericht fällt im Anschluss an die Parteivorträge in geheimer Beratung sein Urteil.<sup>1</sup>
 
-<sup>2</sup> Ausnahmsweise kann es in der Beratung noch auf weitere Beweisergänzungen zurückkommen; in diesem Fall gilt § 189 sinngemäss.
+#### § 195 Voraussetzung der Anklageerhebung <a id="art-195"></a>
 
-<sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup> Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup>
+<sup>2</sup> Ausnahmsweise kann es in der Beratung noch auf weitere Beweisergän- Gegen eine abwesende Person kann nur Anklage erhoben werden, wenn die zungen zurückkommen; in diesem Fall gilt § 189 sinngemäss. Erkenntnisse des Untersuchungsverfahrens Gewähr für ein zuverlässiges Ergebnis in der Hauptverhandlung bieten, auch wenn die angeschuldigte
 
-<sup>1</sup> <sup>2</sup>
+#### § 192 Inhalt des Urteils <a id="art-192"></a>
 
-| 2 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | 3 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. |
-|---|---|---|---|
-| Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. |
-| 3 | 4 |
-| 4 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | 5 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. |
-| Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. |
+Person nicht anwesend ist.
 
-78 - 1.1.2007 69 70
+<sup>1</sup> Das Kantonsgericht stellt in seinem Urteil fest, ob das Urteil des Strafgerichts ganz oder teilweise abzuändern oder ob es zu bestätigen sei.<sup>2</sup>
 
-### Inhalt des Urteils Öffentliche Vorladung
+#### § 196 Öffentliche Vorladung <a id="art-196"></a>
 
-#### § 192 § 196 <a id="art-192"></a>
+<sup>2</sup> Gegenüber den Anträgen der Parteien ist das Kantonsgericht frei. Es darf
 
-<sup>1</sup> Das Kantonsgericht stellt in seinem Urteil fest, ob das Urteil des Strafge- <sup>1</sup> Ist gegen eine abwesende Person Anklage erhoben worden und kann ihr richts ganz oder teilweise abzuändern oder ob es zu bestätigen sei.<sup>1</sup> Erscheinen vor dem Gericht nicht herbeigeführt werden oder flüchtet sie nach der Anklageerhebung, so wird sie im Amtsblatt öffentlich zur Hauptverhand-
+<sup>1</sup> Ist gegen eine abwesende Person Anklage erhoben worden und kann ihr jedoch das Urteil des Strafgerichts nicht zu Ungunsten der angeklagten Per- Erscheinen vor dem Gericht nicht herbeigeführt werden oder flüchtet sie nach son abändern, wenn nur sie dagegen appelliert hat, oder wenn die Staatsder Anklageerhebung, so wird sie im Amtsblatt öffentlich zur Hauptverhandanwaltschaft ihre Appellation ausdrücklich zu Gunsten der angeklagten Person lung vorgeladen. ergriffen hat.<sup>3</sup>
 
-<sup>2</sup> Gegenüber den Anträgen der Parteien ist das Kantonsgericht frei. Es darf lung vorgeladen. jedoch das Urteil des Strafgerichts nicht zu Ungunsten der angeklagten Per-
+<sup>2</sup> Die öffentliche Vorladung enthält die Bezeichnung der vorgeladenen Person,
 
-<sup>2</sup> Die öffentliche Vorladung enthält die Bezeichnung der vorgeladenen Person, son abändern, wenn nur sie dagegen appelliert hat, oder wenn die Staatsanwaltschaft ihre Appellation ausdrücklich zu Gunsten der angeklagten Person den Gegenstand der Anklage, Zeit und Ort der Hauptverhandlung sowie den ergriffen hat.<sup>2</sup> Hinweis, dass das Urteil auch bei Abwesenheit der angeklagten Person gefällt wird.
+<sup>3</sup> Bei Milderung des erstinstanzlichen Urteils sind der angeklagten Person die den Gegenstand der Anklage, Zeit und Ort der Hauptverhandlung sowie den Kosten des Verfahrens vor dem Kantonsgericht mindestens teilweise zu Hinweis, dass das Urteil auch bei Abwesenheit der angeklagten Person gefällt erlassen. Das gleiche gilt, wenn nur die Staatsanwaltschaft zu Ungunsten der wird. angeklagten Person appelliert hat und das Urteil bestätigt oder gemildert wird.<sup>4</sup>
 
-<sup>3</sup> Bei Milderung des erstinstanzlichen Urteils sind der angeklagten Person die Kosten des Verfahrens vor dem Kantonsgericht mindestens teilweise zu <sup>3</sup> Stellt sich die angeklagte Person, wird sie festgenommen oder wird ihre erlassen. Das gleiche gilt, wenn nur die Staatsanwaltschaft zu Ungunsten der Auslieferung herbeigeführt, so wird sie im ordentlichen Verfahren beurteilt. angeklagten Person appelliert hat und das Urteil bestätigt oder gemildert wird.<sup>3</sup> Vorbehalten bleiben die Fälle, in denen ein anderer Kanton oder Staat zur Übernahme des Strafverfahrens veranlasst werden kann.
+<sup>3</sup> Stellt sich die angeklagte Person, wird sie festgenommen oder wird ihre
 
-<sup>4</sup> Analog können die Anwaltskosten des zweitinstanzlichen Verfahrens vergütet werden.
+<sup>4</sup> Analog können die Anwaltskosten des zweitinstanzlichen Verfahrens vergü- Auslieferung herbeigeführt, so wird sie im ordentlichen Verfahren beurteilt. tet werden. Vorbehalten bleiben die Fälle, in denen ein anderer Kanton oder Staat zur Übernahme des Strafverfahrens veranlasst werden kann.
+
+VIII. Verfahren gegen Abwesende
 
 #### § 197 Hauptverhandlung vor dem Strafgericht bei Abwesenheit der angeklagten Person <a id="art-197"></a>
 
-<sup>1</sup> Bleibt die angeklagte Person trotz ordnungsgemässer Vorladung aus und Verfahren gegen Abwesende VIII. kann sie nicht unverzüglich vorgeführt werden, wird die Hauptverhandlung in ihrer Abwesenheit durchgeführt, wenn aufgrund der Akten ein zuverlässiges
-
 #### § 193 Fahndung und Aufenthaltserforschung <a id="art-193"></a>
 
-Ergebnis erwartet werden kann. Ist der Aufenthalt der angeklagten Person unbekannt, kann die zuständige
+<sup>1</sup> Bleibt die angeklagte Person trotz ordnungsgemässer Vorladung aus und Ist der Aufenthalt der angeklagten Person unbekannt, kann die zuständige kann sie nicht unverzüglich vorgeführt werden, wird die Hauptverhandlung in Behörde die Polizei mit der Fahndung oder der Erforschung des Aufenthalts ihrer Abwesenheit durchgeführt, wenn aufgrund der Akten ein zuverlässiges beauftragen. Die Fahndung bleibt bestehen, bis die angeklagte Person sich Ergebnis erwartet werden kann. stellt oder beigebracht werden kann.
 
-<sup>2</sup> Hat die angeklagte Person eine Verteidigung, kann diese am Verfahren Behörde die Polizei mit der Fahndung oder der Erforschung des Aufenthalts teilnehmen. beauftragen. Die Fahndung bleibt bestehen, bis die angeklagte Person sich
+<sup>2</sup> Hat die angeklagte Person eine Verteidigung, kann diese am Verfahren teilnehmen.
 
-<sup>3</sup> Das Strafgerichtspräsidium lässt die für das Verfahren wesentlichen Schriftstellt oder beigebracht werden kann. stücke verlesen. Nach der Einvernahme von Zeuginnen, Zeugen, Auskunftspersonen und sachverständigen Personen und nach Anhörung der Parteien mit
+<sup>3</sup> Das Strafgerichtspräsidium lässt die für das Verfahren wesentlichen Schriftstücke verlesen. Nach der Einvernahme von Zeuginnen, Zeugen, Auskunfts-
 
-#### § 194 Untersuchungsverfahren gegen Abwesende <a id="art-194"></a>
+<sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup> personen und sachverständigen Personen und nach Anhörung der Parteien mit Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
 
-ihren Anträgen wird das Urteil auf Grundlage der Akten gefällt und verkündet.
+<sup>2</sup>
 
-<sup>1</sup> Das Untersuchungsverfahren gegen eine abwesende angeschuldigte Person § 170 Absatz 4 ist nicht anwendbar. ist, soweit möglich, in der gleichen Vollständigkeit durchzuführen, wie wenn sie anwesend wäre. Insbesondere sind die wesentlichen Beweise zu erheben.
-
-#### § 198 Zustellung und Veröffentlichung des Urteils <a id="art-198"></a>
-
-<sup>2</sup> Ist die Anwesenheit der angeschuldigten Person für die Durchführung der Das Urteil wird der angeklagten Person, sofern sie erreichbar ist, sofort zu- Untersuchung unerlässlich, wird das Verfahren sistiert, bis die angeschuldigte gestellt, wenn nötig durch Inanspruchnahme auswärtiger Behörden. Andern- Person sich stellt oder beigebracht werden kann. falls wird es im Amtsblatt veröffentlicht.
-
-#### § 195 Voraussetzung der Anklageerhebung Neubeurteilung <a id="art-195"></a>
-
-#### § 199 Gegen eine abwesende Person kann nur Anklage erhoben werden, wenn die <a id="art-199"></a>
-
-<sup>1</sup> Die in Abwesenheit beurteilte Person kann innert 10 Tagen seit Kenntnis- Erkenntnisse des Untersuchungsverfahrens Gewähr für ein zuverlässiges nahme des Urteils eine Neubeurteilung verlangen, sofern sie glaubhaft macht, Ergebnis in der Hauptverhandlung bieten, auch wenn die angeschuldigte dass sie unverschuldet die Vorladung nicht erhalten hat oder unverschuldet Person nicht anwesend ist. durch ein plötzlich eingetretenes, unabwendbares Hindernis nicht in der Lage war, ihr Folge zu leisten. Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
-
-<sup>1</sup>
-
-| 2 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | 2 Konnte einer angeklagten Person, die öffentlich vorgeladen war, das Urteil |
+| 3 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | ihren Anträgen wird das Urteil auf Grundlage der Akten gefällt und verkündet. |
 |---|---|---|
 
 Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
 
-78 - 1.1.2007 71 72
+79 - 1.9.2007 71 72
 
-nicht persönlich zugestellt werden, wird dies nachgeholt, sobald sie erreichbar wenn durch eine strafbare Handlung auf das Ergebnis des Strafverfahrens ist. Sie kann unter den Voraussetzungen von Absatz 1 eine Neubeurteilung eingewirkt worden ist, was in der Regel durch ein Strafurteil festgestellt verlangen. sein muss;
+§ 170 Absatz 4 ist nicht anwendbar. Hindernis nicht in der Lage war, ihr Folge zu leisten.<sup>1</sup>
 
-| 3 Die Neubeurteilung erfolgt im ordentlichen Verfahren. | b. | wenn später ein Strafurteil ausgefällt wird, das mit dem früheren in unver- |
-|---|---|---|
+<sup>3</sup> Hat die Staatsanwaltschaft gegen das Urteil des Strafgerichts die Appellation erklärt und erscheint die angeklagte Person nicht zur Verhandlung vor dem
 
-träglichem Widerspruch steht;
+### Zustellung und Veröffentlichung des Urteils
 
-- c. wenn Tatsachen oder Beweismittel vorliegen, die dem urteilenden Gericht
+#### § 198 <a id="art-198"></a>
+
+Kantonsgericht, wird analog § 197 verfahren.<sup>2</sup> Das Urteil wird der angeklagten Person, sofern sie erreichbar ist, sofort zugestellt, wenn nötig durch Inanspruchnahme auswärtiger Behörden. Andernfalls wird es im Amtsblatt veröffentlicht. IX. Wiederaufnahme des Verfahrens
+
+#### § 199 Neubeurteilung Voraussetzungen, Zuständigkeit <a id="art-199"></a>
+
+#### § 202 <a id="art-202"></a>
+
+<sup>1</sup> Die in Abwesenheit beurteilte Person kann innert 10 Tagen seit Kenntnis-
+
+<sup>1</sup> Gegen alle rechtskräftigen Endurteile und Einstellungsbeschlüsse kann die nahme des Urteils eine Neubeurteilung verlangen, sofern sie glaubhaft macht, dass sie unverschuldet die Vorladung nicht erhalten hat oder unverschuldet Wiederaufnahme des Verfahrens verlangt werden, wenn: durch ein plötzlich eingetretenes, unabwendbares Hindernis nicht in der Lage a. wenn durch eine strafbare Handlung auf das Ergebnis des Strafverfahrens war, ihr Folge zu leisten. eingewirkt worden ist, was in der Regel durch ein Strafurteil festgestellt
+
+<sup>2</sup> Konnte einer angeklagten Person, die öffentlich vorgeladen war, das Urteil sein muss; nicht persönlich zugestellt werden, wird dies nachgeholt, sobald sie erreichbar b. wenn später ein Strafurteil ausgefällt wird, das mit dem früheren in unverist. Sie kann unter den Voraussetzungen von Absatz 1 eine Neubeurteilung träglichem Widerspruch steht; verlangen. c. wenn Tatsachen oder Beweismittel vorliegen, die dem urteilenden Gericht
+
+<sup>3</sup> Die Neubeurteilung erfolgt im ordentlichen Verfahren. zur Zeit des früheren Verfahrens nicht bekannt gewesen sind und die allein oder zusammen mit den früher festgestellten Tatsachen geeignet sind, den Freispruch oder eine wesentlich geringere Bestrafung der verurteilten
 
 #### § 200 Vorentscheid, Beschwerde <a id="art-200"></a>
 
-zur Zeit des früheren Verfahrens nicht bekannt gewesen sind und die allein
+Person herbeizuführen;
 
-<sup>1</sup> Für die Beurteilung des Gesuches um Neubeurteilung ist die Instanz zu- oder zusammen mit den früher festgestellten Tatsachen geeignet sind, ständig, die das Urteil gefällt hat. Sie kann ihren Entscheid in einem Vorden Freispruch oder eine wesentlich geringere Bestrafung der verurteilten verfahren treffen. Person herbeizuführen;
+<sup>1</sup> Für die Beurteilung des Gesuches um Neubeurteilung ist die Instanz zud. wenn die freigesprochene Person oder diejenige, gegen die ein Strafständig, die das Urteil gefällt hat. Sie kann ihren Entscheid in einem Vorverfahren eingestellt worden ist, später ein glaubwürdiges Geständnis verfahren treffen. ablegt, oder wenn andere, zur Zeit des früheren Verfahrens nicht bekannte
 
-<sup>2</sup> Gegen den Entscheid über die Neubeurteilung können die verurteilte Person d. wenn die freigesprochene Person oder diejenige, gegen die ein Straf- und die Staatsanwaltschaft innert 10 Tagen seit Eröffnung Beschwerde erheverfahren eingestellt worden ist, später ein glaubwürdiges Geständnis ben. Die Zuständigkeit für die Beurteilung der Beschwerde richtet sich nach § ablegt, oder wenn andere, zur Zeit des früheren Verfahrens nicht bekannte 5. Tatsachen oder Beweismittel vorliegen, die geeignet sind, eine Verurteilung herbeizuführen;
+<sup>2</sup> Gegen den Entscheid über die Neubeurteilung können die verurteilte Person Tatsachen oder Beweismittel vorliegen, die geeignet sind, eine Verurtei- und die Staatsanwaltschaft innert 10 Tagen seit Eröffnung Beschwerde erhelung herbeizuführen; ben. Die Zuständigkeit für die Beurteilung der Beschwerde richtet sich nach § e. wenn die Durchsetzung eines für die Schweiz verbindlichen Entscheids 5. einer internationalen Behörde die Neubeurteilung notwendig macht.
+
+<sup>2</sup> Die Wiederaufnahme des Verfahrens erfolgt durch die Instanz, die den
 
 #### § 201 Abwesenheit in der Appellationsverhandlung <a id="art-201"></a>
 
-- e. wenn die Durchsetzung eines für die Schweiz verbindlichen Entscheids
+aufzuhebenden Entscheid erlassen hat.
 
-<sup>1</sup> Erscheint die appellierende Person, die ordentlich oder öffentlich vorgeladen einer internationalen Behörde die Neubeurteilung notwendig macht. worden ist, nicht zum festgesetzten Zeitpunkt zur Verhandlung vor dem
+<sup>1</sup> Erscheint die appellierende Person, die ordentlich oder öffentlich vorgeladen worden ist, nicht zum festgesetzten Zeitpunkt zur Verhandlung vor dem
 
-<sup>2</sup> Die Wiederaufnahme des Verfahrens erfolgt durch die Instanz, die den Kantonsgericht, wird Verzicht auf die Appellation angenommen.<sup>1</sup> Auf diese aufzuhebenden Entscheid erlassen hat. Folge ist sie in der Vorladung hinzuweisen.
+#### § 203 Legitimation, Gesuch <a id="art-203"></a>
+
+Kantonsgericht, wird Verzicht auf die Appellation angenommen.<sup>1</sup> Auf diese
+
+<sup>1</sup> Die Wiederaufnahme des Verfahrens kann von allen Parteien verlangt wer- Folge ist sie in der Vorladung hinzuweisen. den, von der Zivilpartei jedoch nur im Zivilpunkt.
 
 <sup>2</sup> Die appellierende Person kann innert 10 Tagen seit Kenntnisnahme des
 
-### Legitimation, Gesuch
+<sup>2</sup> Ist die beurteilte Person gestorben, können an ihrer Stelle die Angehörigen Urteils verlangen, dass die Appellation vom Kantonsgericht zu behandeln sei, sofern sie glaubhaft macht, dass sie unverschuldet die Vorladung nicht erhal- und Erben das Gesuch stellen. ten hat oder unverschuldet durch ein plötzlich eingetretenes, unabwendbares <sup>3</sup> Die Staatsanwaltschaft kann das Gesuch auch zu Gunsten einer beurteilten
 
-#### § 203 <a id="art-203"></a>
+<sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup> Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup>
 
-Urteils verlangen, dass die Appellation vom Kantonsgericht zu behandeln sei,
+79 - 1.9.2007 73 74
 
-<sup>1</sup> Die Wiederaufnahme des Verfahrens kann von allen Parteien verlangt wersofern sie glaubhaft macht, dass sie unverschuldet die Vorladung nicht erhalden, von der Zivilpartei jedoch nur im Zivilpunkt. ten hat oder unverschuldet durch ein plötzlich eingetretenes, unabwendbares
+Person stellen. <sup>1</sup> Gegen ablehnende Wiederaufnahmeentscheide, mit Ausnahme solcher des Kantonsgerichts, kann innert 10 Tagen seit Eröffnung Beschwerde erhoben
 
-<sup>2</sup> Ist die beurteilte Person gestorben, können an ihrer Stelle die Angehörigen Hindernis nicht in der Lage war, ihr Folge zu leisten.<sup>2</sup> und Erben das Gesuch stellen.
+<sup>4</sup> Die Wiederaufnahme des Verfahrens zu Ungunsten einer beurteilten Person werden.<sup>1</sup> kann nur verlangt werden, wenn sie noch lebt und das Recht auf Strafverfolgung nicht verjährt ist. Ausgenommen ist der Fall, dass eine andere Person <sup>2</sup> Die Zuständigkeit für die Beurteilung der Beschwerde richtet sich nach § 5. wegen der in Frage stehenden Tat verurteilt worden ist.
 
-<sup>3</sup> Hat die Staatsanwaltschaft gegen das Urteil des Strafgerichts die Appellation
+<sup>3</sup> In den Fällen von § 204 Absatz 3 ist kein Rechtsmittel gegeben.
 
-<sup>3</sup> Die Staatsanwaltschaft kann das Gesuch auch zu Gunsten einer beurteilten erklärt und erscheint die angeklagte Person nicht zur Verhandlung vor dem Kantonsgericht, wird analog § 197 verfahren.<sup>3</sup> Person stellen.
-
-<sup>4</sup> Die Wiederaufnahme des Verfahrens zu Ungunsten einer beurteilten Person kann nur verlangt werden, wenn sie noch lebt und das Recht auf Strafverfolgung nicht verjährt ist. Ausgenommen ist der Fall, dass eine andere Person IX. Wiederaufnahme des Verfahrens wegen der in Frage stehenden Tat verurteilt worden ist.
-
-<sup>5</sup> Das Gesuch um Wiederaufnahme ist schriftlich mit Begründung und unter
-
-### Voraussetzungen, Zuständigkeit
-
-#### § 202 Angabe der Beweismittel, welche die Berechtigung der Wiederaufnahme <a id="art-202"></a>
-
-<sup>1</sup> Gegen alle rechtskräftigen Endurteile und Einstellungsbeschlüsse kann die belegen, einzureichen. Soweit die Beweise für die gesuchstellende Person Wiederaufnahme des Verfahrens verlangt werden, wenn: erreichbar sind, sind sie dem Gesuch beizulegen.
-
-#### § 204 Beweiserhebung, Entscheid über die Zulassung des Gesuchs, Aufschiebende Wirkung <a id="art-204"></a>
-
-<sup>1</sup> Die zuständige Instanz kann die beantragten Beweise von sich aus erheben Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
-
-<sup>1</sup>
-
-| 2 | Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. | oder ein Statthalteramt damit beauftragen. Die sofortige Beweiserhebung kann |
-|---|---|---|
-
-Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
-
-78 - 1.1.2007 73 74
-
-bis nach Anhörung der andern am Verfahren beteiligten Parteien verschoben ff. StGB stellen kann. Die Privatklage gilt als Strafantrag.<sup>1</sup> werden.
-
-<sup>2</sup> Die Privatklage ist schriftlich oder mündlich beim Friedensrichteramt einzurei-
-
-<sup>2</sup> Nach Abschluss der Beweiserhebungen entscheidet die zuständige Instanz chen. Die örtliche Zuständigkeit richtet sich sinngemäss nach § 2. nach Anhörung der Parteien und ohne mündliche Verhandlung über die Zulas-
-
-<sup>3</sup> Für das Verfahren vor dem Friedensrichteramt gelten sinngemäss die §§ 87 - sung oder Abweisung des Gesuchs; es kann ein doppelter Schriftenwechsel 93<sup>bis</sup> der Zivilprozessordnung<sup>2</sup>. Kommt kein Vergleich zu Stande, leitet die angeordnet werden. Zugleich ist zu entscheiden, ob die Vollstreckung eines Friedensrichterin oder der Friedensrichter den Akzessschein von Amtes wegen Urteils aufzuschieben oder zu unterbrechen sei. an das Strafgerichtspräsidium weiter.
-
-<sup>3</sup> Sind die im Gesuch geltend gemachten Tatsachen oder Beweismittel schon
-
-<sup>4</sup> Das Rechtsbegehren kann allgemein auf Ehrverletzung oder auf einen der im rechtskräftigen Urteil oder Einstellungsbeschluss gewürdigt worden, ist die besonderen Ehrverletzungstatbestände des Schweizerischen Strafgesetz- Wiederaufnahme aufgrund der gleichen Vorbringen schon früher abgelehnt buchs lauten. Trifft letzteres zu oder schränkt die klagende Partei während des worden oder sind die geltend gemachten Wiederaufnahmegründe offensichtlich Verfahrens die allgemeine Ehrverletzungsklage auf einen besonderen Ehrungenügend, wird die Wiederaufnahme ohne weiteres Verfahren abgelehnt. verletzungstatbestand ein, darf die beklagte Partei nicht wegen eines schwereren Tatbestands verurteilt werden.
-
-#### § 205 <a id="art-205"></a>
-
-Verfahren bei Wiederaufnahme <sup>5</sup> Über eine Privatklage der beklagten Partei gegen die klagende Partei (Widerklage) wird, wenn tunlich, in der gleichen Verhandlung entschieden.
-
-<sup>1</sup> Nach der Zulassung des Wiederaufnahmegesuchs ist in den Fällen, in denen ein rechtskräftiges Urteil ergangen ist, durch das zuständige Gericht eine mündliche Verhandlung anzuordnen. Für deren Durchführung gelten die Be-
-
-#### § 208 Zivilklage <a id="art-208"></a>
-
-stimmungen über das ordentliche Verfahren.
-
-<sup>1</sup> Die Zivilklage ist im mündlichen Verfahren bei der Protokollierung der Partei-
-
-<sup>2</sup> In den Fällen, in denen das wieder aufzunehmende Verfahren anderweitig vorträge und im schriftlichen Verfahren gleichzeitig mit der Einreichung der beendet worden ist, erfolgt eine Überweisung an die Staatsanwaltschaft. schriftlichen Privatklage geltend zu machen.
-
-<sup>3</sup> Wird das Verfahren in einer Strafsache wieder aufgenommen, ist auch über
-
-<sup>2</sup> Ausnahmsweise kann im Urteil die Zivilpartei ganz oder teilweise auf den die Zivilklage neu zu entscheiden. Die Zivilpartei wird im Wiederaufnahme- Zivilweg verwiesen werden. verfahren angehört. Für die Wiederaufnahme des Verfahrens über die Zivil-
-
-<sup>3</sup> Im übrigen gilt § 173. klage allein gelten die Vorschriften über die Revision von Zivilurteilen.
-
-#### § 209 Verweigerung der Anhandnahme der Privatklage <a id="art-209"></a>
-
-#### § 206 Rechtsmittel gegen Ablehnung <a id="art-206"></a>
-
-Erachtet sich das Strafgerichtspräsidium zur Behandlung der Privatklage als
-
-<sup>1</sup> Gegen ablehnende Wiederaufnahmeentscheide, mit Ausnahme solcher des nicht zuständig, verweigert es die Anhandnahme. Kantonsgerichts, kann innert 10 Tagen seit Eröffnung Beschwerde erhoben werden.<sup>1</sup>
-
-#### § 210 Beschwerde <a id="art-210"></a>
-
-<sup>2</sup> Die Zuständigkeit für die Beurteilung der Beschwerde richtet sich nach § 5.
-
-<sup>1</sup> Die Parteien können gegen Verfügungen des Strafgerichtspräsidiums, durch
-
-<sup>3</sup> In den Fällen von § 204 Absatz 3 ist kein Rechtsmittel gegeben. die ihnen ein nicht wiedergutzumachender Nachteil droht, innert 10 Tagen seit ihrer Eröffnung Beschwerde erheben.
-
-<sup>2</sup> Die Zuständigkeit für die Beurteilung der Beschwerde richtet sich nach § 5.
+<sup>5</sup> Das Gesuch um Wiederaufnahme ist schriftlich mit Begründung und unter Angabe der Beweismittel, welche die Berechtigung der Wiederaufnahme belegen, einzureichen. Soweit die Beweise für die gesuchstellende Person
 
 ### B. Verfahren auf Privatklage
 
-Für das Verfahren ist § 120 Absätze 3–5 anwendbar.
+erreichbar sind, sind sie dem Gesuch beizulegen.
 
 #### § 207 Legitimation zur Privatklage, Rechtsbegehren, Widerklage <a id="art-207"></a>
 
-#### § 211 Kostenhaftung und Kostenvorschüsse <a id="art-211"></a>
+#### § 204 Beweiserhebung, Entscheid über die Zulassung des <a id="art-204"></a>
 
 <sup>1</sup> Zur Privatklage ist berechtigt, wer einen Strafantrag im Sinne der Artikel 30
 
+### Gesuchs, Aufschiebende Wirkung
+
+- ff. StGB stellen kann. Die Privatklage gilt als Strafantrag.<sup>2</sup>
+
+<sup>1</sup> Die zuständige Instanz kann die beantragten Beweise von sich aus erheben
+
+<sup>2</sup> Die Privatklage ist schriftlich oder mündlich beim Friedensrichteramt einzurei- oder ein Statthalteramt damit beauftragen. Die sofortige Beweiserhebung kann chen. Die örtliche Zuständigkeit richtet sich sinngemäss nach § 2. bis nach Anhörung der andern am Verfahren beteiligten Parteien verschoben
+
+<sup>3</sup> Für das Verfahren vor dem Friedensrichteramt gelten sinngemäss die §§ 87 - werden. 93<sup>bis</sup> der Zivilprozessordnung<sup>3</sup>. Kommt kein Vergleich zu Stande, leitet die
+
+<sup>2</sup> Nach Abschluss der Beweiserhebungen entscheidet die zuständige Instanz Friedensrichterin oder der Friedensrichter den Akzessschein von Amtes wegen nach Anhörung der Parteien und ohne mündliche Verhandlung über die Zulasan das Strafgerichtspräsidium weiter. sung oder Abweisung des Gesuchs; es kann ein doppelter Schriftenwechsel
+
+<sup>4</sup> Das Rechtsbegehren kann allgemein auf Ehrverletzung oder auf einen der angeordnet werden. Zugleich ist zu entscheiden, ob die Vollstreckung eines besonderen Ehrverletzungstatbestände des Schweizerischen Strafgesetz- Urteils aufzuschieben oder zu unterbrechen sei. buchs lauten. Trifft letzteres zu oder schränkt die klagende Partei während des
+
+<sup>3</sup> Sind die im Gesuch geltend gemachten Tatsachen oder Beweismittel schon Verfahrens die allgemeine Ehrverletzungsklage auf einen besonderen Ehrim rechtskräftigen Urteil oder Einstellungsbeschluss gewürdigt worden, ist die verletzungstatbestand ein, darf die beklagte Partei nicht wegen eines schwere- Wiederaufnahme aufgrund der gleichen Vorbringen schon früher abgelehnt ren Tatbestands verurteilt werden. worden oder sind die geltend gemachten Wiederaufnahmegründe offensichtlich
+
+<sup>5</sup> Über eine Privatklage der beklagten Partei gegen die klagende Partei (Widerungenügend, wird die Wiederaufnahme ohne weiteres Verfahren abgelehnt. klage) wird, wenn tunlich, in der gleichen Verhandlung entschieden.
+
+#### § 205 Verfahren bei Wiederaufnahme <a id="art-205"></a>
+
+#### § 208 Zivilklage <a id="art-208"></a>
+
+<sup>1</sup> Nach der Zulassung des Wiederaufnahmegesuchs ist in den Fällen, in denen
+
+<sup>1</sup> Die Zivilklage ist im mündlichen Verfahren bei der Protokollierung der Parteiein rechtskräftiges Urteil ergangen ist, durch das zuständige Gericht eine vorträge und im schriftlichen Verfahren gleichzeitig mit der Einreichung der mündliche Verhandlung anzuordnen. Für deren Durchführung gelten die Beschriftlichen Privatklage geltend zu machen. stimmungen über das ordentliche Verfahren.
+
+<sup>2</sup> Ausnahmsweise kann im Urteil die Zivilpartei ganz oder teilweise auf den
+
+<sup>2</sup> In den Fällen, in denen das wieder aufzunehmende Verfahren anderweitig Zivilweg verwiesen werden. beendet worden ist, erfolgt eine Überweisung an die Staatsanwaltschaft.
+
+<sup>3</sup> Im übrigen gilt § 173.
+
+<sup>3</sup> Wird das Verfahren in einer Strafsache wieder aufgenommen, ist auch über die Zivilklage neu zu entscheiden. Die Zivilpartei wird im Wiederaufnahmeverfahren angehört. Für die Wiederaufnahme des Verfahrens über die Zivil-
+
+#### § 209 Verweigerung der Anhandnahme der Privatklage <a id="art-209"></a>
+
+klage allein gelten die Vorschriften über die Revision von Zivilurteilen.
+
+Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
+
+<sup>1</sup>
+
+#### § 206 Rechtsmittel gegen Ablehnung <a id="art-206"></a>
+
+<sup>2</sup> <sup>Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.</sup> GS 22.34, SGS 221
+
+79 - 1.9.2007 75 76
+
+Erachtet sich das Strafgerichtspräsidium zur Behandlung der Privatklage als <sup>1</sup> Im Privatklageverfahren sind Durchsuchungen von Räumlichkeiten und nicht zuständig, verweigert es die Anhandnahme. Beschlagnahmen nur ausnahmsweise, Verhaftungen nur beim Vorliegen aussergewöhnlicher Umstände, sowie alle anderen Zwangsmassnahmen nur in dringenden Fällen zulässig.
+
+#### § 210 Beschwerde <a id="art-210"></a>
+
+<sup>2</sup> Die Anordnung von Zwangsmassnahmen ist beim Strafgerichtspräsidium zu
+
+<sup>1</sup> Die Parteien können gegen Verfügungen des Strafgerichtspräsidiums, durch beantragen, welches das Statthalteramt mit der Durchführung beauftragt. die ihnen ein nicht wiedergutzumachender Nachteil droht, innert 10 Tagen seit
+
+<sup>3</sup> Liegen die Voraussetzungen für die vorsorgliche Beweiserhebung vor, trifft ihrer Eröffnung Beschwerde erheben. das Strafgerichtspräsidium auf Antrag der interessierten Partei die entspre-
+
+<sup>2</sup> Die Zuständigkeit für die Beurteilung der Beschwerde richtet sich nach § 5. chende Anordnung. Für das Verfahren ist § 120 Absätze 3–5 anwendbar.
+
+<sup>4</sup> Bei unbekannter Täterschaft beauftragt das Strafgerichtspräsidium die Polizei mit der Ermittlung der Täterschaft.
+
+#### § 211 Kostenhaftung und Kostenvorschüsse <a id="art-211"></a>
+
 <sup>1</sup> Die klagende Partei haftet für die Kosten. Das Strafgerichtspräsidium kann
 
-<sup>1</sup> <sup>Fassung vom 21. April 2005 (GS 35.1099), in Kraft seit 1. Januar 2007.</sup> Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. <sup>GS 22.34, SGS 221</sup>
+#### § 214 Vorladung, Folgen des Ausbleibens von der <a id="art-214"></a>
 
-78 - 1.1.2007 75 76
+sie in jedem Verfahrensstadium zur Leistung angemessener Kostenvorschüs-
 
-sie in jedem Verfahrensstadium zur Leistung angemessener Kostenvorschüs- Hauptverhandlung se innert Frist verpflichten.
+### Hauptverhandlung
+
+se innert Frist verpflichten.
 
 <sup>1</sup> Für die Zustellung und die Form der Vorladungen gelten § 28 und § 71.
 
 <sup>2</sup> Leistet die klagende Partei einen dieser Vorschüsse nicht innert der gesetz-
 
-<sup>2</sup> Erscheint die klagende Partei auf die Vorladung hin ohne genügende Entten oder gegebenenfalls verlängerten Frist, setzt ihr das Strafgerichtspräsidischuldigung nicht zur Verhandlung, wird Verzicht auf die Weiterbehandlung der um unter Auferlegung der entstandenen Kosten eine letzte kurze Nachfrist an. Klage angenommen und dem Verfahren keine weitere Folge gegeben. Deren Nichteinhaltung gilt als Verzicht auf die Klage oder auf das beantragte
+<sup>2</sup> Erscheint die klagende Partei auf die Vorladung hin ohne genügende Entten oder gegebenenfalls verlängerten Frist, setzt ihr das Strafgerichtspräsidischuldigung nicht zur Verhandlung, wird Verzicht auf die Weiterbehandlung der um unter Auferlegung der entstandenen Kosten eine letzte kurze Nachfrist an. Klage angenommen und dem Verfahren keine weitere Folge gegeben. Deren Nichteinhaltung gilt als Verzicht auf die Klage oder auf das beantragte Beweismittel. Auf diese Folge ist bei der Anordnung der Nachfrist ausdrücklich <sup>3</sup> Erscheint die beklagte Partei auf Vorladung hin nicht zur Verhandlung, urteilt hinzuweisen. das Strafgerichtspräsidium aufgrund der Akten. Auf diese Rechtsfolge ist die beklagte Partei in der Vorladung hinzuweisen.
 
-<sup>3</sup> Erscheint die beklagte Partei auf Vorladung hin nicht zur Verhandlung, urteilt Beweismittel. Auf diese Folge ist bei der Anordnung der Nachfrist ausdrücklich das Strafgerichtspräsidium aufgrund der Akten. Auf diese Rechtsfolge ist die hinzuweisen. beklagte Partei in der Vorladung hinzuweisen.
+<sup>3</sup> Die beklagte Partei hat für die von ihr beantragten Beweismittel in gleicher Form und mit gleicher Rechtswirkung Kostenvorschüsse zu leisten. <sup>4</sup> Das Strafgerichtspräsidium kann Zeuginnen, Zeugen, Auskunftspersonen und sachverständigen Personen, die der Vorladung ohne genügende Entschuldigung keine Folge leisten, eine Ordnungsbusse bis zu 1’000 Franken
 
-<sup>3</sup> Die beklagte Partei hat für die von ihr beantragten Beweismittel in gleicher
+#### § 212 Verfahren vor dem Strafgerichtspräsidium <a id="art-212"></a>
 
-<sup>4</sup> Das Strafgerichtspräsidium kann Zeuginnen, Zeugen, Auskunftspersonen Form und mit gleicher Rechtswirkung Kostenvorschüsse zu leisten. und sachverständigen Personen, die der Vorladung ohne genügende Entschuldigung keine Folge leisten, eine Ordnungsbusse bis zu 1’000 Franken
+und die durch ihr Ausbleiben verursachten Verfahrenskosten auferlegen.
 
-#### § 212 <a id="art-212"></a>
-
-Verfahren vor dem Strafgerichtspräsidium und die durch ihr Ausbleiben verursachten Verfahrenskosten auferlegen. Überdies kann es Zeuginnen und Zeugen polizeilich vorführen zu lassen.
-
-<sup>1</sup> Nach Eingang des Akzessscheines lädt das Strafgerichtspräsidium die Parteien zu einer ersten Verhandlung vor und versucht, eine Einigung herbeizuführen.
+<sup>1</sup> Nach Eingang des Akzessscheines lädt das Strafgerichtspräsidium die Überdies kann es Zeuginnen und Zeugen polizeilich vorführen zu lassen. Parteien zu einer ersten Verhandlung vor und versucht, eine Einigung herbeizuführen.
 
 #### § 215 Fristen, Folgen der Nichteinhaltung <a id="art-215"></a>
 
@@ -2347,103 +2370,87 @@ Verfahren vor dem Strafgerichtspräsidium und die durch ihr Ausbleiben verursach
 
 <sup>4</sup> Bei Durchführung des schriftlichen Verfahrens stellt das Strafgerichtspräsidischluss erklärt; die beklagte Partei kann im Verfahren, unter Vorbehalt allfälum die Privatklage der beklagten Partei zur Beantwortung innert Frist zu und liger Rechtsmittel, keine Anträge mehr stellen. ordnet gegebenenfalls einen weiteren Schriftenwechsel an.
 
-### Aktenschluss, Beweisliste
-
-#### § 216 Zwangsmassnahmen <a id="art-216"></a>
+#### § 216 Aktenschluss, Beweisliste Zwangsmassnahmen <a id="art-216"></a>
 
 #### § 213 <a id="art-213"></a>
 
-<sup>1</sup> Das Strafgerichtspräsidium erklärt nach der Protokollierung der Parteivorträge
+79 - 1.9.2007 77 78
 
-<sup>1</sup> Im Privatklageverfahren sind Durchsuchungen von Räumlichkeiten und (mündliches Verfahren) oder nach der Durchführung des Schriftenwechsels Beschlagnahmen nur ausnahmsweise, Verhaftungen nur beim Vorliegen (schriftliches Verfahren) den Aktenschluss. aussergewöhnlicher Umstände, sowie alle anderen Zwangsmassnahmen nur
+<sup>1</sup> Das Strafgerichtspräsidium erklärt nach der Protokollierung der Parteivorträge lierende Partei. (mündliches Verfahren) oder nach der Durchführung des Schriftenwechsels
 
-<sup>2</sup> Es erlässt die Beweisliste und stellt sie den Parteien zu. Zum Erlass der in dringenden Fällen zulässig. Beweisliste kann es eine mündliche Verhandlung anordnen. Diese wird durch-
+<sup>6</sup> Im übrigen gelten sinngemäss die Bestimmungen über die Appellation im (schriftliches Verfahren) den Aktenschluss. Verfahren auf öffentliche Klage.
 
-<sup>2</sup> Die Anordnung von Zwangsmassnahmen ist beim Strafgerichtspräsidium zu geführt, auch wenn eine Partei ausbleibt, es sei denn, sie bringe für ihr Nichtbeantragen, welches das Statthalteramt mit der Durchführung beauftragt. erscheinen hinreichende Entschuldigungsgründe vor.
+<sup>2</sup> Es erlässt die Beweisliste und stellt sie den Parteien zu. Zum Erlass der Beweisliste kann es eine mündliche Verhandlung anordnen. Diese wird durch-
 
-<sup>3</sup> Liegen die Voraussetzungen für die vorsorgliche Beweiserhebung vor, trifft
+#### § 220 Appellationsverfahren <a id="art-220"></a>
 
-<sup>3</sup> Das Strafgerichtspräsidium bestimmt unter billiger Rücksichtnahme auf die das Strafgerichtspräsidium auf Antrag der interessierten Partei die entspre- Verfügbarkeit der Parteivertretungen den Tag der Hauptverhandlung. chende Anordnung.
+geführt, auch wenn eine Partei ausbleibt, es sei denn, sie bringe für ihr Nicht-
 
-<sup>4</sup> Bei unbekannter Täterschaft beauftragt das Strafgerichtspräsidium die
+<sup>1</sup> Das Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts setzt erscheinen hinreichende Entschuldigungsgründe vor. die eingegangenen Akten bei den Richterinnen und Richtern in Umlauf und hört
+
+<sup>3</sup> Das Strafgerichtspräsidium bestimmt unter billiger Rücksichtnahme auf die die Parteien in einer mündlichen Verhandlung an.<sup>1</sup> Es kann vor der Verhand- Verfügbarkeit der Parteivertretungen den Tag der Hauptverhandlung. lung einen einfachen oder doppelten Schriftenwechsel anordnen.
+
+<sup>2</sup> Neue Tatsachen und Beweismittel werden nur berücksichtigt, wenn sie sich
 
 #### § 217 Neue Tatsachen und Beweismittel vor der Hauptverhandlung <a id="art-217"></a>
 
-Polizei mit der Ermittlung der Täterschaft. Neue Tatsachen und Beweismittel, die einer Partei nach Erlass der Beweisliste, aber noch vor der Hauptverhandlung bekannt geworden sind, können von
+seit der erstinstanzlichen Verhandlung zugetragen haben oder den Parteien Neue Tatsachen und Beweismittel, die einer Partei nach Erlass der Beweislis- erst danach zur Kenntnis gelangt sind, und wenn sie für die Beurteilung erhebte, aber noch vor der Hauptverhandlung bekannt geworden sind, können von lich sind. ihr spätestens bis zu Beginn der Hauptverhandlung vorgebracht werden. Sie
 
-### Vorladung, Folgen des Ausbleibens von der
+<sup>3</sup> Für das Urteil, seine Verkündung und seine Ausfertigung gelten die Besind zu berücksichtigen, wenn sie für die Beurteilung erheblich sind. stimmungen über die Appellation im Verfahren auf öffentliche Klage.
 
-#### § 214 <a id="art-214"></a>
+### Hauptverhandlung
 
-78 - 1.1.2007 77 78
+#### § 218 <a id="art-218"></a>
 
-ihr spätestens bis zu Beginn der Hauptverhandlung vorgebracht werden. Sie lich sind. sind zu berücksichtigen, wenn sie für die Beurteilung erheblich sind.
+#### § 221 Abwesenheit im Appellationsfall <a id="art-221"></a>
 
-<sup>3</sup> Für das Urteil, seine Verkündung und seine Ausfertigung gelten die Bestimmungen über die Appellation im Verfahren auf öffentliche Klage.
+<sup>1</sup> Für die Durchführung der Hauptverhandlung und das Urteil gelten sinngemäss
 
-#### § 218 Hauptverhandlung <a id="art-218"></a>
+<sup>1</sup> Erscheint die appellierende Partei trotz Androhung eines Versäumnisurteils die Bestimmungen des Verfahrens auf öffentliche Klage. nicht vor dem Kantonsgericht, ohne dass sie für ihr Nichterscheinen ein
 
-| 1 Für die Durchführung der Hauptverhandlung und das Urteil gelten sinngemäss | § 221 | Abwesenheit im Appellationsfall |
-|---|---|---|
-| die Bestimmungen des Verfahrens auf öffentliche Klage. | 1 Erscheint die appellierende Partei trotz Androhung eines Versäumnisurteils |
-| 2 Gerichtskundige Tatsachen sind zu berücksichtigen, auch wenn sie von den | nicht vor dem Kantonsgericht, ohne dass sie für ihr Nichterscheinen ein |
-| Parteien nicht angerufen wurden. | unverschuldetes, plötzlich eingetretenes und unabwendbares Hindernis glaub- |
+<sup>2</sup> Gerichtskundige Tatsachen sind zu berücksichtigen, auch wenn sie von den unverschuldetes, plötzlich eingetretenes und unabwendbares Hindernis glaub- Parteien nicht angerufen wurden. haft machen kann, wird die Appellation als durch Verzicht dahingefallen erklärt.<sup>2</sup>
 
-haft machen kann, wird die Appellation als durch Verzicht dahingefallen
+<sup>3</sup> Nach Abschluss des Beweisverfahrens erhält die klagende Partei und anschliessend die beklagte Partei das Wort; einem zweiten Wortbegehren wird <sup>2</sup> Bleibt unter den gleichen Voraussetzungen die Gegenpartei aus, urteilt das nur ausnahmsweise entsprochen. Gericht auf Grund der Akten.
 
-<sup>3</sup> Nach Abschluss des Beweisverfahrens erhält die klagende Partei und anerklärt.<sup>1</sup> schliessend die beklagte Partei das Wort; einem zweiten Wortbegehren wird
-
-<sup>2</sup> Bleibt unter den gleichen Voraussetzungen die Gegenpartei aus, urteilt das nur ausnahmsweise entsprochen. Gericht auf Grund der Akten.
-
-<sup>3</sup> Ist eine der Parteien nicht in der Lage, das Gericht vom unverschuldeten,
+<sup>3</sup> Ist eine der Parteien nicht in der Lage, das Gericht vom unverschuldeten, plötzlich eingetretenen und unabwendbaren Hindernis in Kenntnis zu setzen,
 
 #### § 219 Recht zur Appellation <a id="art-219"></a>
 
-plötzlich eingetretenen und unabwendbaren Hindernis in Kenntnis zu setzen,
+kann sie innert einer Frist von 10 Tagen nach Zustellung des Entscheids beim
 
-<sup>1</sup> Gegen das Urteil des Strafgerichtspräsidiums im Verfahren auf Privatklage kann sie innert einer Frist von 10 Tagen nach Zustellung des Entscheids beim können die Parteien innert 10 Tagen seit Zustellung des Urteilsdispositivs Gericht ein Gesuch um Wiedereinsetzung in den früheren Stand einreichen schriftlich die Appellation erklären. (§ 29).
+<sup>1</sup> Gegen das Urteil des Strafgerichtspräsidiums im Verfahren auf Privatklage Gericht ein Gesuch um Wiedereinsetzung in den früheren Stand einreichen können die Parteien innert 10 Tagen seit Zustellung des Urteilsdispositivs (§ 29). schriftlich die Appellation erklären.
 
 <sup>2</sup> Die Zuständigkeit für die Beurteilung der Appellation richtet sich nach § 5.
 
-<sup>3</sup> Die Appellationserklärung ist beim Strafgerichtspräsidium einzureichen. Sie
-
 #### § 222 Kostenentscheid <a id="art-222"></a>
 
-wird unverzüglich der Gegenpartei mitgeteilt.
+<sup>3</sup> Die Appellationserklärung ist beim Strafgerichtspräsidium einzureichen. Sie
 
-<sup>1</sup> Wird die Klage abgewiesen oder vor der Urteilsverkündung zurückgezogen,
+<sup>1</sup> Wird die Klage abgewiesen oder vor der Urteilsverkündung zurückgezogen, wird unverzüglich der Gegenpartei mitgeteilt. trägt die klagende Partei die Kosten des Verfahrens. Im Falle der Verurteilung
 
-<sup>4</sup> Die Gegenpartei kann sich der Appellation innert 5 Tagen seit Mitteilung trägt die klagende Partei die Kosten des Verfahrens. Im Falle der Verurteilung anschliessen. Für die Anschlussappellation gilt dasselbe wie für die Hauptträgt sie die beklagte Partei. appellation.
+<sup>4</sup> Die Gegenpartei kann sich der Appellation innert 5 Tagen seit Mitteilung trägt sie die beklagte Partei. anschliessen. Für die Anschlussappellation gilt dasselbe wie für die Haupt-
 
-<sup>2</sup> Das Gericht kann, wenn besondere Verhältnisse es rechtfertigen, eine andere
+<sup>2</sup> Das Gericht kann, wenn besondere Verhältnisse es rechtfertigen, eine andere appellation. Kostenverteilung vornehmen; ebenso kann es einer Partei zu Lasten der
 
-<sup>5</sup> Innert der Appellationsfrist hat die appellierende Partei einen Kostenvor- Kostenverteilung vornehmen; ebenso kann es einer Partei zu Lasten der schuss in der Höhe der ihr im Verfahren vor der ersten Instanz auferlegten Gegenpartei eine Prozessentschädigung zusprechen. Kosten sowie der mutmasslichen Kosten der zweiten Instanz zu hinterlegen, sonst ist die Appellation ungültig. Dasselbe gilt für die anschlussweise appel-
+<sup>5</sup> Innert der Appellationsfrist hat die appellierende Partei einen Kostenvor- Gegenpartei eine Prozessentschädigung zusprechen. schuss in der Höhe der ihr im Verfahren vor der ersten Instanz auferlegten Kosten sowie der mutmasslichen Kosten der zweiten Instanz zu hinterlegen, sonst ist die Appellation ungültig. Dasselbe gilt für die anschlussweise appel-
 
-#### § 223 Wiederaufnahme des Verfahrens <a id="art-223"></a>
+<sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.</sup> Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
 
-lierende Partei.
+79 - 1.9.2007 79 80
 
-<sup>6</sup> Im übrigen gelten sinngemäss die Bestimmungen über die Appellation im Für die Wiederaufnahme des Verfahrens sind die §§ 202 ff. sinngemäss Verfahren auf öffentliche Klage. anwendbar.
+### Wiederaufnahme des Verfahrens Aufhebung bisherigen Rechts
 
-### Appellationsverfahren
+#### § 223 § 234 <a id="art-223"></a>
 
-#### § 220 <a id="art-220"></a>
+Das Gesetz vom 30. Oktober 1941<sup>1</sup> betreffend die Strafprozessordnung (StPO) Für die Wiederaufnahme des Verfahrens sind die §§ 202 ff. sinngemäss anwendbar. wird aufgehoben.
 
-<sup>1</sup> Das Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts setzt Dritter Teil<sup>2</sup> die eingegangenen Akten bei den Richterinnen und Richtern in Umlauf und hört die Parteien in einer mündlichen Verhandlung an.<sup>1</sup> Es kann vor der Verhand-
+#### § 235 Inkrafttreten <a id="art-235"></a>
 
-### §§ 224 - 228<sup>3</sup>
+### Dritter Teil<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes<sup>2</sup>.
 
-lung einen einfachen oder doppelten Schriftenwechsel anordnen.
+### §§ 224 - 228<sup>2</sup>
 
-<sup>2</sup> Neue Tatsachen und Beweismittel werden nur berücksichtigt, wenn sie sich seit der erstinstanzlichen Verhandlung zugetragen haben oder den Parteien erst danach zur Kenntnis gelangt sind, und wenn sie für die Beurteilung erheb- Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002.
-
-<sup>1</sup>
-
-<sup>2</sup> <sup>Aufgehoben am 21. April 2005 (GS 35.1099), mit Wirkung ab 1. Januar 2007.</sup> Fassung vom 22. Februar 2001 (GS 34.197), in Kraft seit 1. April 2002. <sup>Aufgehoben am 21. April 2005 (GS 35.1099), mit Wirkung ab 1. Januar 2007.</sup>
-
-78 - 1.1.2007 79
-
-#### § 229<sup>1</sup> <a id="art-229"></a>
+#### § 229<sup>3</sup> <a id="art-229"></a>
 
 ## Vierter Teil: Schlussbestimmungen
 
@@ -2451,44 +2458,38 @@ lung einen einfachen oder doppelten Schriftenwechsel anordnen.
 
 Die am Tage des Inkrafttretens dieses Gesetzes hängigen Strafuntersuchungen werden nach den Bestimmungen dieses Gesetzes weitergeführt. Vor Gericht hängige Fälle werden nach bisherigem Recht abgeschlossen.
 
-### § 231 Änderung des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches<sup>2</sup> <a id="art-231"></a>
+### Änderung des Gesetzes betreffend die Einführung des
 
-...<sup>3</sup>
+#### § 231 Schweizerischen Strafgesetzbuches<sup>4</sup> <a id="art-231"></a>
 
-### § 232 Änderung des Gesetzes betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz)<sup>4</sup> <a id="art-232"></a>
+...<sup>5</sup>
 
-... <sup>5</sup>
-
-### § 233 Änderung des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)<sup>6</sup> <a id="art-233"></a>
+#### § 232 Änderung des Gesetzes betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz)<sup>6</sup> <a id="art-232"></a>
 
 ... <sup>7</sup>
 
-### Aufhebung bisherigen Rechts
+#### § 233 Änderung des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)<sup>8</sup> <a id="art-233"></a>
 
-#### § 234 <a id="art-234"></a>
+... <sup>9</sup>
 
-Das Gesetz vom 30. Oktober 1941<sup>8</sup> betreffend die Strafprozessordnung (StPO) wird aufgehoben.
-
-#### § 235 Inkrafttreten <a id="art-235"></a>
-
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes<sup>9</sup>.
-
-Aufgehoben am 22. Februar 2001 (GS 34.197), mit Wirkung ab 1. April 2002.
+Aufgehoben am 21. April 2005 (GS 35.1099), mit Wirkung ab 1. Januar 2007.
 
 <sup>1</sup>
 
-<sup>2</sup> <sup>GS 18.592, SGS 241</sup> GS 33.895
+<sup>2</sup> <sup>Aufgehoben am 21. April 2005 (GS 35.1099), mit Wirkung ab 1. Januar 2007.</sup> Aufgehoben am 22. Februar 2001 (GS 34.197), mit Wirkung ab 1. April 2002.
 
 <sup>3</sup>
 
-<sup>4</sup> <sup>GS 18.672, SGS 170</sup> GS 33.896
+<sup>4</sup> <sup>GS 18.592, SGS 241</sup> GS 33.895
 
 <sup>5</sup>
 
-<sup>6</sup> <sup>GS 24.293, SGS 180</sup> GS 33.897
+<sup>6</sup> <sup>GS 18.672, SGS 170</sup> GS 33.896
 
 <sup>7</sup>
 
-<sup>8</sup> <sup>GS 18.609, SGS 251</sup> Vom Regierungsrat auf den 1. Januar 2000 in Kraft gesetzt.
+| 8 | GS 24.293, SGS 180 | 1 | GS 18.609, SGS 251 |
+|---|---|---|---|
+| GS 33.897 | Vom Regierungsrat auf den 1. Januar 2000 in Kraft gesetzt. |
 
-78 - 1.1.2007
+79 - 1.9.2007
