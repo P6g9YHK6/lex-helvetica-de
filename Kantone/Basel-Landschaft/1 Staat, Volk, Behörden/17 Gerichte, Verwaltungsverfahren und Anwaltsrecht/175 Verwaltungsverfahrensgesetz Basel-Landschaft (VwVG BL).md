@@ -4,7 +4,7 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2007-01-01"
+version_date: "2007-08-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
@@ -92,7 +92,7 @@ beigeladen worden sind. c. Abweisung von Begehren auf Begründung, Änderung, Au
 | GS 29.276, SGS 100 | Fassung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996. |
 | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. |
 
-78 - 1.1.2007 3 4
+79 - 1.9.2007 3 4
 
 ### § 5 <a id="art-5"></a>
 
@@ -172,7 +172,7 @@ des Sachverhalts tauglich erscheinen.
 | Fassung vom 22. Februar 2001 (GS 34.186), in Kraft seit 1. April 2002. | Fassung vom 27. November 1997 (GS 33.96), in Kraft seit 1. Juli 1998. |
 | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | Fassung vom 27. November 1997 (GS 33.96), in Kraft seit 1. Juli 1998. |
 
-78 - 1.1.2007 5 6
+79 - 1.9.2007 5 6
 
 | Sie wendet das Recht von Amtes wegen an. Sie prüft insbesondere, ob die | § 16 | Mitwirkung der Parteien |
 |---|---|---|
@@ -254,7 +254,7 @@ Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. <sup>Fassun
 
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. <sup>Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.</sup>
 
-78 - 1.1.2007 7 8
+79 - 1.9.2007 7 8
 
 | wenn sie ihre gesetzliche Mitwirkungspflicht verletzt hat; | g. | Beschwerden gegen den Neuzuteilungsplan gemäss § 69 Absatz 4 des |
 |---|---|---|
@@ -339,7 +339,7 @@ Gebührentarif.
 | GS 33.289, SGS 400 | GS 33.73, SGS 510 |
 | GS 33.289, SGS 400 | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. |
 
-78 - 1.1.2007 9 10
+79 - 1.9.2007 9 10
 
 tanz angehört. Sie kann ganz oder teilweise der unterliegenden Gegenpartei würdiges Interesse nachgewiesen wird. auferlegt werden, sofern diese das Verfahren durch eigene Begehren eingeleitet <sup>3</sup> Fehlt ein schutzwürdiges Interesse, so tritt die Behörde auf das Begehren nicht oder darin selbständige Begehren gestellt hat. ein.
 
@@ -388,17 +388,17 @@ Gebührenrahmen um höchstens die Hälfte überschreitet.
 
 <sup>1</sup> Der Verwaltungsbeschwerde unterliegen:
 
-<sup>5</sup> Aufwandgebühren und Auslagen können ganz oder teilweise erlassen werden, a. erstinstanzliche Verfügungen; wenn ein finanzieller Härtefall vorliegt, oder wenn diese unter Würdigung der b. Verfügungen letztinstanzlicher Gemeindebehörden; gesamten Umstände als zu hoch erscheinen.<sup>2</sup>
+<sup>5</sup> Aufwandgebühren und Auslagen über 500 Fr. können bis maximal auf diesen a. erstinstanzliche Verfügungen; Betrag erlassen werden, wenn ein finanzieller Härtefall vorliegt oder wenn diese b. Verfügungen letztinstanzlicher Gemeindebehörden; unter Würdigung der gesamten Umstände als zu hoch erscheinen.<sup>2</sup>
 
 <sup>1</sup>
 
 - c. Verfügungen der Schulräte des Kantons und der Einwohnergemeinden;
 
-<sup>6</sup> Promillegebühren können ganz oder teilweise erlassen werden, wenn ein ...<sup>2</sup>
+<sup>6</sup> Das Gesuch muss innert 60 Tagen seit Erlass der Verfügung, bei Weiterzug ...<sup>2</sup>
 
 - d.
 
-finanzieller Härtefall vorliegt.<sup>3</sup>
+innert 30 Tagen seit Rechtskraft der Verfügung gestellt werden.<sup>3</sup>
 
 <sup>2</sup> Ist eine Verfügung durch Einsprache anfechtbar, unterliegt erst der Einspracheentscheid der Beschwerde.
 
@@ -418,11 +418,11 @@ Gegenstand haben:
 
 <sup>1</sup> <sup>Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.</sup>
 
-Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. <sup>Fassung vom 6. Juni 2002 (GS 34.666), in Kraft seit 1. August 2003.</sup>
+Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007. <sup>Fassung vom 6. Juni 2002 (GS 34.666), in Kraft seit 1. August 2003.</sup>
 
-Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. <sup>Aufgehoben am 16. Dezember 1993 (GS 31.868), mit Wirkung ab 1. Januar 1995.</sup>
+Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007. <sup>Aufgehoben am 16. Dezember 1993 (GS 31.868), mit Wirkung ab 1. Januar 1995.</sup>
 
-78 - 1.1.2007 11 12
+79 - 1.9.2007 11 12
 
 | d. | die Verweigerung der Akteneinsicht, | § 31 | Beschwerdebefugnis |
 |---|---|---|---|
@@ -495,7 +495,7 @@ sofern dieses zuständig ist, und die beschwerdeführende Person nur die vor
 | Fassung vom 7. Februar 2002 (GS 34.511), in Kraft seit 1. Januar 2003. | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. |
 | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. |
 
-78 - 1.1.2007 13 14
+79 - 1.9.2007 13 14
 
 | den ganz oder teilweise entziehen. Als wichtige Gründe gelten insbesondere: | § 36a | Wiedererwägung der Verfügung während des |
 |---|---|---|
@@ -575,7 +575,7 @@ Aufgehoben am 10. Juni 2004 (GS 35.295), mit Wirkung ab 1. Januar 2004.
 
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. <sup>Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.</sup>
 
-78 - 1.1.2007 15 16
+79 - 1.9.2007 15 16
 
 und entscheidet neu. verfahren sinngemäss anwendbar.
 
@@ -653,7 +653,7 @@ durch die Justiz-, Polizei- und Militärdirektion herstellen.
 
 Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-78 - 1.1.2007 17 18
+79 - 1.9.2007 17 18
 
 den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...<sup>1</sup> Öffentlich-rechtliche Geldforderungen des Kantons können spätestens 5 Jahre, bei Stillstand oder Unterbrechung der Verjährung spätestens 15 Jahre nach Erfüllung des Forderungstatbestands festgesetzt werden.
 
@@ -755,7 +755,7 @@ Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...<sup>3</sup>
 | GS 29.690 | 13 GS 27.753, SGS 530 |
 | GS 25.427, SGS 331 | 14 GS 29.696 |
 
-78 - 1.1.2007 19 20
+79 - 1.9.2007 19 20
 
 #### § 57 <a id="art-57"></a>
 
@@ -845,7 +845,7 @@ ten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswoh-
 | 14 GS 29.699 | 13 GS 29.701 |
 | 15 GS 20.620, SGS 843 | 14 GS 25.771, SGS 784 |
 
-78 - 1.1.2007 21
+79 - 1.9.2007 21
 
 Abfällen (Abfallgesetz) wird wie folgt geändert: ...<sup>1</sup>
 
@@ -881,4 +881,4 @@ GS 21.303
 
 Vom Regierungsrat am 4. Oktober 1988 auf den 1. Januar 1989 in Kraft gesetzt.
 
-78 - 1.1.2007
+79 - 1.9.2007
