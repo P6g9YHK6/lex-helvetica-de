@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [350.11](350.11%20Vollziehungsverordnung%20zum%20Opferhilfegesetz%20%28VV%20OHG%29.md) | Vollziehungsverordnung zum Opferhilfegesetz | VV OHG | 2002-01-01 | 2002-01-01 |
+| [350.11](350.11%20Vollziehungsverordnung%20zum%20Opferhilfegesetz%20%28VV%20OHG%29.md) | Vollziehungsverordnung zum Opferhilfegesetz | VV OHG | 2002-01-01 | 2007-08-01 |
