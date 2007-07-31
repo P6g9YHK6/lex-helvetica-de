@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.10](414.10%20Fachhochschulgesetz%20%28FaHG%29.md) | Fachhochschulgesetz | FaHG | 2007-06-01 | 2007-06-01 |
+| [414.10](414.10%20Fachhochschulgesetz%20%28FaHG%29.md) | Fachhochschulgesetz | FaHG | 2007-06-01 | 2007-08-01 |
 | [414.109.1](414.109.1%20%C3%9Cbergangsordnung%20f%C3%BCr%20die%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%20Wissenschaften.md) | Übergangsordnung für die Zürcher Hochschule für Angewandte Wissenschaften |  | 2007-06-01 | 2007-06-01 |
 | [414.109.2](414.109.2%20%C3%9Cbergangsordnung%20f%C3%BCr%20die%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Übergangsordnung für die Zürcher Hochschule der Künste |  | 2007-06-01 | 2007-06-01 |
 | [414.11](414.11%20Gesetz%20%C3%BCber%20die%20Fachhochschulen%20und%20die%20H%C3%B6heren%20Fachschulen%20%28Fachhochschulgesetz%29.md) | Gesetz über die Fachhochschulen und die Höheren Fachschulen | Fachhochschulgesetz | 2004-01-01 | 2007-07-31 |
