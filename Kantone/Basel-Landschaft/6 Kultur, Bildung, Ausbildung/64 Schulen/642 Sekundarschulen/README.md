@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [642.11](642.11%20Verordnung%20f%C3%BCr%20die%20Sekundarschule.md) | Verordnung für die Sekundarschule |  | 2006-08-01 | 2006-08-01 |
+| [642.11](642.11%20Verordnung%20f%C3%BCr%20die%20Sekundarschule.md) | Verordnung für die Sekundarschule |  | 2006-08-01 | 2007-08-01 |

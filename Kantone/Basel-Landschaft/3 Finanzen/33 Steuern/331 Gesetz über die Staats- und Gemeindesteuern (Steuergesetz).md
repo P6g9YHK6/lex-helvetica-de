@@ -4,7 +4,7 @@ nr: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 short: "Steuergesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/331"
-version_date: "2007-01-01"
+version_date: "2007-08-01"
 type: "Gesetz"
 adopted: "1974-02-07"
 in_force_since: "2006-01-01"
@@ -117,9 +117,7 @@ b. als Mitglieder der Verwaltung oder Geschäftsführung juristischer Personen T
 
 #### § 8[^art_8-1] 4. Besteuerung der Ehegatten <a id="art-8"></a>
 
-<sup>1</sup> Einkommen und Vermögen der Ehegatten, die in rechtlich und tatsächlich 4
-
-ungetrennter Ehe leben, werden ohne Rücksicht auf den Güterstand zusammengerechnet.[^art_8-2]
+<sup>1</sup> Einkommen und Vermögen der Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden ohne Rücksicht auf den Güterstand zusammengerechnet.[^art_8-2]
 
 <sup>2</sup> Die Ehegatten sind gemeinsam steuerpflichtig. Handlungen eines Ehegatten gegenüber der Steuerbehörde sowie Handlungen der Steuerbehörde gegenüber einem Ehegatten verpflichten auch den anderen Ehegatten.
 
@@ -399,7 +397,7 @@ e. Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit Einma
 
 e. Einkünfte aus Anteilen an Anlagefonds sind steuerbar, soweit die Gesamterträge des Anlagefonds die Erträge aus direktem Grundbesitz übersteigen;[^art_24-5] 13
 
-Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie, die quater nach dem 31.12.1998 abgeschlossen wurden, im Erlebensfall oder beim Rückkauf, ausser wenn diese Versicherungen der Vorsorge dienen. Als der Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60. Altersjahr des Versicherten auf Grund eines mindestens fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres begründet wurde. In diesem Fall ist die Leistung steuerfrei;[^art_24-6]
+e. Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie, die quater nach dem 31.12.1998 abgeschlossen wurden, im Erlebensfall oder beim Rückkauf, ausser wenn diese Versicherungen der Vorsorge dienen. Als der Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60. Altersjahr des Versicherten auf Grund eines mindestens fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres begründet wurde. In diesem Fall ist die Leistung steuerfrei;[^art_24-6]
 
 f.[^art_24-7] Unterhaltsbeiträge, die der geschiedene oder getrennt lebende Ehegatte für sich und die unter seiner elterlichen Sorge stehenden Kinder erhält;
 
@@ -630,7 +628,7 @@ bis [^art_29-20]
 [^art_29-8]: Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 [^art_29-9]: Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 [^art_29-10]: Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
-[^art_29-11]: GS 19.427
+[^art_29-11]: GS 19.363
 [^art_29-12]: Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
 [^art_29-13]: Aufgehoben am 18. Mai 2000 (GS 33.1335), mit Wirkung ab 1. Januar 2001.
 [^art_29-14]: Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
@@ -809,17 +807,17 @@ Sofern keine angemessene Altersvorsorge steuerlich begünstigt worden ist, werde
 
 [^art_37-1]: Aufgehoben am 25. Juni 1986 (GS 29.316), mit Wirkung ab 1. Januar 1987.
 
-#### 2. Vermögenssteuer
+### Vermögenssteuer
 
-##### § 41 I. Gegenstand <a id="art-41"></a>
+#### § 41 I. Gegenstand <a id="art-41"></a>
 
 Der Vermögenssteuer unterliegt das gesamte Reinvermögen.
 
-##### § 42 II. Bewertung – 1. Grundsatz <a id="art-42"></a>
+#### § 42 II. Bewertung – 1. Grundsatz <a id="art-42"></a>
 
 Das Vermögen wird, soweit die nachstehenden Bestimmungen nichts Abweichendes vorschreiben, zum Verkehrswert besteuert.
 
-##### § 43 2. Grundstücke <a id="art-43"></a>
+#### § 43 2. Grundstücke <a id="art-43"></a>
 
 <sup>1</sup> Der Wert der Grundstücke ist unter billiger Berücksichtigung des Verkehrswertes und des Ertragswertes zu ermitteln.
 
@@ -831,17 +829,17 @@ Das Vermögen wird, soweit die nachstehenden Bestimmungen nichts Abweichendes vo
 
 [^art_43-1]: Aufgehoben am 18. Mai 2000 (GS 33.1335), mit Wirkung ab 1. Januar 2001.
 
-##### § 44 3. Viehhabe <a id="art-44"></a>
+#### § 44 3. Viehhabe <a id="art-44"></a>
 
 Der Wert der Viehhabe wird nach dem Mittel des Verkehrs- und des Nutzwertes bestimmt.
 
-##### § 45 4. Waren <a id="art-45"></a>
+#### § 45 4. Waren <a id="art-45"></a>
 
 <sup>1</sup> Warenvorräte werden zu den Anschaffungs- oder Herstellungskosten oder, wenn der Marktwert geringer ist, zum Marktwert berechnet.
 
 <sup>2</sup> Die Wahrscheinlichkeit von Verlusten ist dabei angemessen zu berücksichtigen.
 
-##### § 46 5. Wertpapiere, Forderungen und andere Rechte <a id="art-46"></a>
+#### § 46 5. Wertpapiere, Forderungen und andere Rechte <a id="art-46"></a>
 
 <sup>1</sup> Als Verkehrswert für kotierte oder regelmässig vor- oder ausserbörslich gehandelte Wertpapiere gilt der Kurswert.
 
@@ -859,7 +857,7 @@ Missverhältnis zum Ertrag, so ist der Steuerwert vom Regierungsrat angemessen h
 
 [^art_46-1]: Ergänzung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
-##### § 47 6. Ansprüche aus Versicherungen und Spareinrichtungen <a id="art-47"></a>
+#### § 47 6. Ansprüche aus Versicherungen und Spareinrichtungen <a id="art-47"></a>
 
 <sup>1</sup> Kapitalversicherungen unterliegen der Vermögenssteuer mit ihrem Rückkaufswert.
 
@@ -869,17 +867,17 @@ aufgeschoben ist.
 
 <sup>3</sup> Ansprüche der Arbeitnehmer gegenüber betrieblichen Versicherungs- und Spareinrichtungen werden nicht besteuert, solange die Einlagen nach den statutarischen Bestimmungen der Vorsorgeeinrichtung gebunden sind.
 
-##### § 48 III. Schuldenabzug <a id="art-48"></a>
+#### § 48 III. Schuldenabzug <a id="art-48"></a>
 
 Der Steuerpflichtige kann von seinem Vermögen die nachgewiesenen Schulden abrechnen, für die er unmittelbar haftet. Haftet er mit anderen für eine Schuld, so kann er nur den nach den Verhältnissen auf ihn entfallenden Betrag abziehen. Bürgschaftsschulden können nur abgezogen werden, wenn feststeht, dass der Bürge für die Schuld belangt wird.
 
-##### § 49[^art_49-1] IV. Hausrat <a id="art-49"></a>
+#### § 49[^art_49-1] IV. Hausrat <a id="art-49"></a>
 
 Der für den persönlichen Gebrauch bestimmte Hausrat ist steuerfrei.
 
 [^art_49-1]: Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
-##### § 50[^art_50-1] V. Steuerberechnung – 1. Abzüge <a id="art-50"></a>
+#### § 50[^art_50-1] V. Steuerberechnung – 1. Abzüge <a id="art-50"></a>
 
 Für die Steuerberechnung werden vom Reinvermögen abgezogen
 
@@ -890,7 +888,7 @@ b. für alle anderen Steuerpflichtigen 75'000 Fr.
 [^art_50-1]: Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
 [^art_50-2]: Fassung vom 21. September 2006 (GS 35.1050), in Kraft seit 1. Januar 2007.
 
-##### § 51 2. Vermögenssteuersatz <a id="art-51"></a>
+#### § 51 2. Vermögenssteuersatz <a id="art-51"></a>
 
 <sup>1</sup> Für Vermögen von 10'000 Fr. beträgt der Vermögenssteuersatz 1,15 ‰.
 
@@ -1665,13 +1663,13 @@ Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sani
 
 [^art_94-1]: Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
 
-### $§ 95 und 96[^95_und_965-1]
+##### §§ 95 und 96[^art_95-1] <a id="art-95"></a> <a id="art-96"></a>
 
 49
 
-[^95_und_965-1]: Aufgehoben am 11. März 1999 (GS 33.702), mit Wirkung ab 1. Januar 2001.
+[^art_95-1]: Aufgehoben am 11. März 1999 (GS 33.702), mit Wirkung ab 1. Januar 2001.
 
-#### § 97[^art_97-1] II. Juristische Personen – 1. Steuerperiode <a id="art-97"></a>
+##### § 97[^art_97-1] II. Juristische Personen – 1. Steuerperiode <a id="art-97"></a>
 
 <sup>1</sup> Die Steuern vom Reinertrag und vom Eigenkapital werden für jede Steuerperiode festgesetzt und erhoben.
 
@@ -1681,7 +1679,7 @@ Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sani
 
 [^art_97-1]: Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
 
-#### § 98[^art_98-1] 2. Bemessung des Reinertrags <a id="art-98"></a>
+##### § 98[^art_98-1] 2. Bemessung des Reinertrags <a id="art-98"></a>
 
 <sup>1</sup> Der steuerbare Reinertrag bemisst sich nach dem Ergebnis der Steuerperiode.
 
@@ -1691,7 +1689,7 @@ Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sani
 
 [^art_98-1]: Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
 
-#### § 99[^art_99-1] 3. Bemessung des Eigenkapitals <a id="art-99"></a>
+##### § 99[^art_99-1] 3. Bemessung des Eigenkapitals <a id="art-99"></a>
 
 <sup>1</sup> Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der Steuerperiode.
 
@@ -1699,7 +1697,7 @@ Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sani
 
 [^art_99-1]: Fassung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
 
-#### § 100[^art_100-1] 4. Steuersätze <a id="art-100"></a>
+##### § 100[^art_100-1] 4. Steuersätze <a id="art-100"></a>
 
 Anwendbar sind die am Ende der Steuerperiode geltenden Steuersätze.
 
@@ -1923,6 +1921,10 @@ Die Grundstückgewinnsteuer und die Handänderungssteuer werden beim Eigentumsü
 
 <sup>2</sup> Das nähere Verfahren wird durch die Vollziehungsverordnung geregelt.
 
+<sup>1</sup> Die Grundstückgewinnsteuer und die Handänderungssteuer werden beim Eigentumsübergang durch die zuständige Notarin oder den zuständigen Notar veranlagt. Die Veranlagungen werden von der kantonalen Steuerverwaltung überprüft.[^art_120-1]
+
+[^art_120-1]: Ergänzung vom 16. November 2006 (GS 36.213), in Kraft seit 1. August 2007.
+
 ##### § 121 XI. Katasterschätzung <a id="art-121"></a>
 
 <sup>1</sup> Bis zur Vornahme einer Neuschätzung gelten die im Zeitpunkt des Inkrafttretens dieses Gesetzes rechtskräftig festgesetzten Katasterwerte.
@@ -1945,7 +1947,7 @@ b. wenn sich der Bestand durch Neubau, Umbau, Abbruch und dergleichen verändert
 
 <sup>8</sup> Sowohl der Eigentümer und der Nutzniesser als auch die kantonale Steuerverwaltung können gegen die Neuschätzung Einsprache und gegen den Einspracheentscheid der Gemeindeschätzungsbehörde Rekurs erheben.
 
-<sup>9</sup> Für die Eröffnung der Neuschätzung sowie für das Einsprache- und Rekursverfahren gelten im übrigen sinngemäss die Bestimmungen der §§ 119 und 122–131.
+<sup>9</sup> Für die Eröffnung der Neuschätzung sowie für das Einsprache- und Rekursverfahren gelten im übrigen sinngemäss die Bestimmungen der §§ 119 und 122–131. 57
 
 ##### § 121a[^art_121a-1] XII. Verfahren bei Erhebung der Quellensteuer <a id="art-121a"></a>
 
@@ -1953,9 +1955,7 @@ b. wenn sich der Bestand durch Neubau, Umbau, Abbruch und dergleichen verändert
 
 #### 1. Verfahrenspflichten
 
-Der Steuerpflichtige und der Schuldner der steuerbaren Leistung haben der kantonalen Steuerverwaltung auf Verlangen über die für die Erhebung der Quel- 57
-
-lensteuer massgebenden Verhältnisse mündlich oder schriftlich Auskunft zu erteilen. Die §§ 109, 114, 115 und 116 gelten sinngemäss.
+Der Steuerpflichtige und der Schuldner der steuerbaren Leistung haben der kantonalen Steuerverwaltung auf Verlangen über die für die Erhebung der Quellensteuer massgebenden Verhältnisse mündlich oder schriftlich Auskunft zu erteilen. Die §§ 109, 114, 115 und 116 gelten sinngemäss.
 
 ##### § 121b[^art_121b-1] 2. Verfügung <a id="art-121b"></a>
 
@@ -1985,11 +1985,11 @@ Die kantonale Steuerverwaltung führt aufgrund der Angaben des Steuerpflichtigen
 
 ##### § 122[^art_122-1] I. Form und Inhalt, Einsprachefrist, Aktivlegitimation <a id="art-122"></a>
 
-<sup>1</sup> Der Steuerpflichtige und, bezüglich der Staats- und Gemeindesteuer, die Gemeinden können innert 30 Tagen nach der Eröffnung der Veranlagung bei der kantonalen Steuerverwaltung schriftlich Einsprache erheben.
+58
 
-<sup>2</sup> Eine amtliche Einschätzung gemäss § 106 kann der Steuerpflichtige nur wegen 58
+Der Steuerpflichtige und, bezüglich der Staats- und Gemeindesteuer, die Gemeinden können innert 30 Tagen nach der Eröffnung der Veranlagung bei der kantonalen Steuerverwaltung schriftlich Einsprache erheben.
 
-offensichtlicher Unrichtigkeit anfechten. Die Einsprache ist zudem zu begründen und muss allfällige Beweismittel nennen.
+<sup>2</sup> Eine amtliche Einschätzung gemäss § 106 kann der Steuerpflichtige nur wegen offensichtlicher Unrichtigkeit anfechten. Die Einsprache ist zudem zu begründen und muss allfällige Beweismittel nennen.
 
 [^art_122-1]: Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
@@ -2025,11 +2025,11 @@ offensichtlicher Unrichtigkeit anfechten. Die Einsprache ist zudem zu begründen
 
 ##### § 126 2. Verfahren <a id="art-126"></a>
 
-<sup>1</sup> Das Steuergericht ordnet die Untersuchungs- und Beweismassnahmen an, die zur Abklärung der umstrittenen Punkte der Einschätzung erforderlich sind. Ungenügend abgeklärte Fälle kann es an die Steuerverwaltung zurückweisen.[^art_126-1]
+<sup>1</sup> Das Steuergericht ordnet die Untersuchungs- und Beweismassnahmen an, die 59
 
-<sup>2</sup> Das Steuergericht kann seine Untersuchungs- und Beweismassnahmen auf 59
+zur Abklärung der umstrittenen Punkte der Einschätzung erforderlich sind. Ungenügend abgeklärte Fälle kann es an die Steuerverwaltung zurückweisen.[^art_126-1]
 
-andere Punkte der Einschätzung ausdehnen, wenn nach den Akten Grund zur Annahme besteht, dass die Einschätzung unrichtig ist. In jedem Fall hat es offensichtliche Fehler zu berichtigen.[^art_126-2]
+<sup>2</sup> Das Steuergericht kann seine Untersuchungs- und Beweismassnahmen auf andere Punkte der Einschätzung ausdehnen, wenn nach den Akten Grund zur Annahme besteht, dass die Einschätzung unrichtig ist. In jedem Fall hat es offensichtliche Fehler zu berichtigen.[^art_126-2]
 
 <sup>3</sup> Das Steuergericht hat dem Steuerpflichtigen und der Gemeinde auf ausdrückliches Verlangen Gelegenheit zu geben, in die Akten Einsicht zu nehmen und den Rekurs vor ihm zu vertreten, wobei jedoch die Steuerverhältnisse Dritter geheimzuhalten sind.[^art_126-3]
 
@@ -2056,7 +2056,7 @@ andere Punkte der Einschätzung ausdehnen, wenn nach den Akten Grund zur Annahme
 
 <sup>4</sup> Bei periodischen Steuern ist der umstrittene Steuerbetrag pro Steuerjahr für die Berechnung des Streitwerts gemäss den Absätzen 1 bis 3 massgebend.
 
-<sup>5</sup> Stellen sich bei Rekursen gemäss den Absätzen 1 und 2 Rechtsfragen von grundsätzlicher Bedeutung, kann der Einzelrichter beziehungsweise das Dreiergremium den Fall dem Fünfergremium zur Beurteilung übertragen.[^art_129-5]
+<sup>5</sup> Stellen sich bei Rekursen gemäss den Absätzen 1 und 2 Rechtsfragen von grundsätzlicher Bedeutung, kann der Einzelrichter beziehungsweise das Dreiergremium den Fall dem Fünfergremium zur Beurteilung übertragen.[^art_129-5] 60
 
 [^art_129-1]: Fassung vom 14. Dezember 1994 (GS 32.144), in Kraft seit 1. Juli 1995.
 [^art_129-2]: Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
@@ -2070,9 +2070,7 @@ andere Punkte der Einschätzung ausdehnen, wenn nach den Akten Grund zur Annahme
 
 ### Verwaltungsprozessordnung
 
-Im übrigen gelten für das Rekursverfahren die Vorschriften des Gesetzes vom 60
-
-16\. Dezember 1993[^verwaltungsprozessordnung-1] über die Verfassungs- und Verwaltungsprozessordnung.
+Im übrigen gelten für das Rekursverfahren die Vorschriften des Gesetzes vom 16. Dezember 1993[^verwaltungsprozessordnung-1] über die Verfassungs- und Verwaltungsprozessordnung.
 
 [^verwaltungsprozessordnung-1]: GS 31.847, SGS 271
 
@@ -2107,9 +2105,11 @@ c. wenn ein Verbrechen oder Vergehen die Verfügung oder den Entscheid beeinflus
 
 <sup>2</sup> Eine Revision ist jedoch ausgeschlossen, wenn der Antragsteller als Revisionsgrund vorbringt, was er bei der ihm zumutbaren Sorgfalt schon im ordentlichen Verfahren hätte geltend machen können.
 
-<sup>3</sup> Das Revisionsbegehren muss innert 90 Tagen seit Entdeckung des Revisionsgrundes, spätestens jedoch innert 10 Jahren nach Eröffnung der Verfügung oder des Entscheids eingereicht werden.
+<sup>3</sup> Das Revisionsbegehren muss innert 90 Tagen seit Entdeckung des Revisions- 61
 
-<sup>4</sup> Für die Behandlung des Revisionsbegehrens ist diejenige Behörde zuständig, welche die fragliche Verfügung oder den fraglichen Entscheid erlassen hat. 61
+grundes, spätestens jedoch innert 10 Jahren nach Eröffnung der Verfügung oder des Entscheids eingereicht werden.
+
+<sup>4</sup> Für die Behandlung des Revisionsbegehrens ist diejenige Behörde zuständig, welche die fragliche Verfügung oder den fraglichen Entscheid erlassen hat.
 
 [^art_132-1]: Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
@@ -2151,15 +2151,15 @@ c. die Nachsteuern, Bussen und Gebühren.
 
 <sup>5</sup> In jedem Fall wird die Steuer fällig:
 
-a. am Tag, an dem die steuerpflichtige Person, die das Land dauernd verlassen will, Anstalten zur Ausreise trifft;
+a. am Tag, an dem die steuerpflichtige Person, die das Land dauernd verlassen will, Anstalten zur Ausreise trifft; 62
 
-b. mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im Handelsregister;
+mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im Handelsregister;
 
 c. im Zeitpunkt, in dem die ausländische steuerpflichtige Person ihren Geschäftsbetrieb oder ihre Beteiligung an einem inländischen Geschäftsbetrieb, ihre inländische Betriebsstätte oder ihren inländischen Grundbesitz aufgibt;
 
-d. bei der Konkurseröffnung über die steuerpflichtige Person; 62
+d. bei der Konkurseröffnung über die steuerpflichtige Person;
 
-beim Tod der steuerpflichtigen Person.
+e. beim Tod der steuerpflichtigen Person.
 
 <sup>6</sup> Der Fälligkeitstermin bleibt unverändert, auch wenn zu diesem Zeitpunkt der steuerpflichtigen Person noch keine definitive Rechnung zugestellt worden ist oder gegen die Veranlagung ein Rechtsmittel ergriffen wird.
 
@@ -2183,9 +2183,9 @@ beim Tod der steuerpflichtigen Person.
 
 <sup>1</sup> Die steuerpflichtigen Personen können vor Eintritt der Fälligkeit Vorauszahlungen leisten.
 
-<sup>2</sup> Für vor der Fälligkeit geleistete Vorauszahlungen werden bis zum Fälligkeitstermin Vergütungszinsen gutgeschrieben. Die Verzinsung ist auf Vorauszahlungen des laufenden und folgenden Steuerjahres beschränkt und auf 120% der tatsächlich geschuldeten oder aufgrund provisorischer Rechnungsstellung ermittelten Steuer begrenzt. Der Regierungsrat setzt die Höhe der Vergütungszinsen pro Kalenderjahr fest.
+<sup>2</sup> Für vor der Fälligkeit geleistete Vorauszahlungen werden bis zum Fälligkeitstermin Vergütungszinsen gutgeschrieben. Die Verzinsung ist auf Vorauszahlungen des laufenden und folgenden Steuerjahres beschränkt und auf 120% der tatsächlich geschuldeten oder aufgrund provisorischer Rechnungsstellung ermittelten Steuer begrenzt. Der Regierungsrat setzt die Höhe der Vergütungszinsen pro Kalenderjahr fest. 63
 
-<sup>3</sup> Die Verrechnungssteuer auf Kapitalerträge und Lotteriegewinne von natürlichen Personen sowie der Steuerrückbehalt USA wird als Vorauszahlung an das der Fälligkeit der steuerbaren Leistung folgende Steuerjahr angerechnet. Der Vergütungszins wird dabei ab Eingang der Steuererklärung, frühestens aber ab 1. April des der Fälligkeit der steuerbaren Leistung folgenden Steuerjahres gewährt. 63
+Die Verrechnungssteuer auf Kapitalerträge und Lotteriegewinne von natürlichen Personen sowie der Steuerrückbehalt USA wird als Vorauszahlung an das der Fälligkeit der steuerbaren Leistung folgende Steuerjahr angerechnet. Der Vergütungszins wird dabei ab Eingang der Steuererklärung, frühestens aber ab 1. April des der Fälligkeit der steuerbaren Leistung folgenden Steuerjahres gewährt.
 
 [^art_135b-1]: Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
 
@@ -2221,15 +2221,15 @@ beim Tod der steuerpflichtigen Person.
 
 <sup>1</sup> Der Bezug der Gemeindesteuern ist Sache der Gemeinden, wobei die Gemeindesteuern pränumerando zu beziehen sind.
 
-<sup>2</sup> Auf Ersuchen einer Gemeinde kann die kantonale Steuerverwaltung den Bezug der Gemeindesteuern zusammen mit der Staatssteuer vornehmen. In diesem Fall gelten sämtliche für den Bezug der Staatssteuer massgeblichen Bestimmungen und verwaltungsinternen Weisungen sinngemäss auch für den Bezug der Gemeindesteuern.
+<sup>2</sup> Auf Ersuchen einer Gemeinde kann die kantonale Steuerverwaltung den Bezug der Gemeindesteuern zusammen mit der Staatssteuer vornehmen. In diesem Fall 64
+
+gelten sämtliche für den Bezug der Staatssteuer massgeblichen Bestimmungen und verwaltungsinternen Weisungen sinngemäss auch für den Bezug der Gemeindesteuern.
 
 [^art_138-1]: Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
 
 #### § 139[^art_139-1] VII. Vollstreckung <a id="art-139"></a>
 
-64
-
-Werden offene Steuerforderungen, Zinsen, Bussen und Gebühren auf Mahnung hin nicht beglichen, wird gegen die zahlungspflichtige Person die Betreibung eingeleitet.
+<sup>1</sup> Werden offene Steuerforderungen, Zinsen, Bussen und Gebühren auf Mahnung hin nicht beglichen, wird gegen die zahlungspflichtige Person die Betreibung eingeleitet.
 
 <sup>2</sup> Hat die zahlungspflichtige Person keinen Wohnsitz in der Schweiz, sind ihr gehörende Vermögenswerte mit Arrest belegt oder fallen Zahlungserleichterungen gemäss § 139a dahin, kann die Betreibung ohne vorherige Mahnung eingeleitet werden.
 
@@ -2255,17 +2255,15 @@ Werden offene Steuerforderungen, Zinsen, Bussen und Gebühren auf Mahnung hin ni
 
 <sup>2</sup> Das Erlassgesuch muss schriftlich begründet und mit den nötigen Beweismitteln bei der Finanz- und Kirchendirektion eingereicht werden. Diese entscheidet nach Anhörung des zuständigen Gemeinderates.
 
-<sup>3</sup> Ein Erlass oder Teilerlass der Staatssteuer hat auch die entsprechende Herabsetzung der Gemeindesteuer zur Folge.
+<sup>3</sup> Ein Erlass oder Teilerlass der Staatssteuer hat auch die entsprechende Herabsetzung der Gemeindesteuer zur Folge. 65
 
-<sup>4</sup> Das Erlassverfahren ist kostenfrei. Die Kosten des Verfahrens können der gesuchstellenden Person aber auferlegt werden, wenn sie ein offensichtlich unbegründetes Erlassgesuch eingereicht hat.
+Das Erlassverfahren ist kostenfrei. Die Kosten des Verfahrens können der gesuchstellenden Person aber auferlegt werden, wenn sie ein offensichtlich unbegründetes Erlassgesuch eingereicht hat.
 
 [^art_139b-1]: Ergänzung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
 
 #### § 140[^art_140-1] X. Rechnungsfehler und Schreibversehen <a id="art-140"></a>
 
-65
-
-Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und Entscheiden können innert 5 Jahren seit der Eröffnung auf Antrag oder von Amtes wegen von derjenigen Behörde berichtigt werden, der sie unterlaufen sind.
+<sup>1</sup> Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und Entscheiden können innert 5 Jahren seit der Eröffnung auf Antrag oder von Amtes wegen von derjenigen Behörde berichtigt werden, der sie unterlaufen sind.
 
 <sup>2</sup> Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen die Verfügung oder den Entscheid ergriffen werden.
 
@@ -2293,11 +2291,13 @@ b. je zur Hälfte mit anderen provisorischen oder definitiven Rechnungen zuhande
 
 #### § 142[^art_142-1] XII. Rückforderung <a id="art-142"></a>
 
-<sup>1</sup> Die steuerpflichtige Person kann einen von ihr bezahlten Steuerbetrag zurückfordern, wenn sie irrtümlicherweise eine ganz oder teilweise nicht geschuldete Steuer bezahlt hat. Das Gleiche gilt für nicht geschuldete Zinsen, Bussen und Gebühren.
+66
 
-<sup>2</sup> Zurückgeforderte Beträge werden vom Zeitpunkt der Zahlung an zum Vergütungszinssatz verzinst, wenn seit der Zahlung mehr als 30 Tage vergangen sind. 66
+Die steuerpflichtige Person kann einen von ihr bezahlten Steuerbetrag zurückfordern, wenn sie irrtümlicherweise eine ganz oder teilweise nicht geschuldete Steuer bezahlt hat. Das Gleiche gilt für nicht geschuldete Zinsen, Bussen und Gebühren.
 
-Das Gesuch um Rückforderung ist innert 5 Jahren nach Ablauf des Kalenderjahres, in dem die Zahlung geleistet wurde, bei der kantonalen Steuerverwaltung einzureichen. Weist diese das Gesuch ab, stehen der betroffenen Person die gleichen Rechtsmittel zu wie gegen eine Veranlagungsverfügung.
+<sup>2</sup> Zurückgeforderte Beträge werden vom Zeitpunkt der Zahlung an zum Vergütungszinssatz verzinst, wenn seit der Zahlung mehr als 30 Tage vergangen sind.
+
+<sup>3</sup> Das Gesuch um Rückforderung ist innert 5 Jahren nach Ablauf des Kalenderjahres, in dem die Zahlung geleistet wurde, bei der kantonalen Steuerverwaltung einzureichen. Weist diese das Gesuch ab, stehen der betroffenen Person die gleichen Rechtsmittel zu wie gegen eine Veranlagungsverfügung.
 
 <sup>4</sup> Wird das Rückforderungsgesuch rechtskräftig abgewiesen, hat die gesuchstellende Person die Kosten des Verfahrens zu tragen, wenn sie ein offensichtlich unbegründetes Rückforderungsgesuch eingereicht hat.
 
@@ -2326,15 +2326,15 @@ Das Gesuch um Rückforderung ist innert 5 Jahren nach Ablauf des Kalenderjahres,
 
 #### § 145[^art_145-1] XV. Löschung im Handelsregister <a id="art-145"></a>
 
-Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die kantonale Steuerverwaltung nach Rücksprache mit dem Gemeindesteueramt dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern, Zinsen, Bussen und Gebühren bezahlt oder sichergestellt sind.
+Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn 67
+
+die kantonale Steuerverwaltung nach Rücksprache mit dem Gemeindesteueramt dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern, Zinsen, Bussen und Gebühren bezahlt oder sichergestellt sind.
 
 [^art_145-1]: Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
 
 #### § 146[^art_146-1] XVII. Nachsteuer <a id="art-146"></a>
 
-67
-
-Ergibt sich aufgrund von Tatsachen oder Beweismitteln, die der Steuerbehörde nicht bekannt waren, dass eine Veranlagung zu Unrecht unterblieben oder eine rechtskräftige Veranlagung unvollständig ist, oder ist eine unterbliebene oder unvollständige Veranlagung auf ein Verbrechen oder Vergehen gegen die Steuerbehörde zurückzuführen, wird die nicht erhobene Steuer samt Zins seit Fälligkeit gemäss § 135 Absätze 1 bis 3 als Nachsteuer eingefordert. Wegen ungenügender Bewertung allein kann keine Nachsteuer erhoben werden.
+<sup>1</sup> Ergibt sich aufgrund von Tatsachen oder Beweismitteln, die der Steuerbehörde nicht bekannt waren, dass eine Veranlagung zu Unrecht unterblieben oder eine rechtskräftige Veranlagung unvollständig ist, oder ist eine unterbliebene oder unvollständige Veranlagung auf ein Verbrechen oder Vergehen gegen die Steuerbehörde zurückzuführen, wird die nicht erhobene Steuer samt Zins seit Fälligkeit gemäss § 135 Absätze 1 bis 3 als Nachsteuer eingefordert. Wegen ungenügender Bewertung allein kann keine Nachsteuer erhoben werden.
 
 <sup>2</sup> Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt 10 Jahre nach Ablauf der Steuerperiode, für die eine Veranlagung zu Unrecht unterblieb oder eine rechtskräftige Veranlagung unvollständig ist.
 
@@ -2360,11 +2360,11 @@ c. solange weder die steuerpflichtige noch eine mithaftende Person in der Schwei
 
 a. jeder auf Feststellung oder Geltendmachung der Steuerforderung gerichteten Amtshandlung, die einer steuerpflichtigen oder mithaftenden Person zur Kenntnis gebracht wird;
 
-b. jeder ausdrücklichen Anerkennung der Steuerforderung durch die steuerpflichtige oder eine mithaftende Person;
+b. jeder ausdrücklichen Anerkennung der Steuerforderung durch die steuerpflichtige oder eine mithaftende Person; 68
 
-c. der Einreichung eines Erlassgesuches;
+der Einreichung eines Erlassgesuches;
 
-d. der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung oder wegen Steuervergehens. 68
+d. der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung oder wegen Steuervergehens.
 
 [^art_147-1]: Fassung vom 8. Dezember 2004 (GS 35.460), in Kraft seit 1. Januar 2005.
 
@@ -2398,7 +2398,9 @@ wird mit Gefängnis oder mit Busse bis zu 30'000 Fr. bestraft.
 
 <sup>4</sup> Wie ein Gehilfe wird bestraft, wer jemanden, der sich eines Steuervergehens im vorstehenden Sinne schuldig gemacht hat, der Strafverfolgung oder dem Strafvollzug entzieht.[^art_149-3]
 
-<sup>5</sup> Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 10 Jahren, seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat. Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt dabei gegenüber jeder der drei genannten Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als 5 Jahre hinausgeschoben werden.[^art_149-4]
+<sup>5</sup> Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 10 Jahren, seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat. Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt dabei gegenüber jeder der drei genannten Personen. Mit jeder Unterbrechung beginnt die Verjährungs- 69
+
+frist neu zu laufen; sie kann aber insgesamt nicht um mehr als 5 Jahre hinausgeschoben werden.[^art_149-4]
 
 [^art_149-1]: SR 311.0
 [^art_149-2]: GS 18.592, SGS 241
@@ -2407,9 +2409,7 @@ wird mit Gefängnis oder mit Busse bis zu 30'000 Fr. bestraft.
 
 #### § 150 III. Verfahren <a id="art-150"></a>
 
-<sup>1</sup> Die Steuervergehen nach § 148 werden nach kantonaler Strafprozessordnung 69
-
-(StPO) verfolgt und beurteilt. Entscheide der letzten kantonalen Instanz unterliegen der Nichtigkeitsbeschwerde an das Bundesgericht.[^art_150-1]
+<sup>1</sup> Die Steuervergehen nach § 148 werden nach kantonaler Strafprozessordnung (StPO) verfolgt und beurteilt. Entscheide der letzten kantonalen Instanz unterliegen der Nichtigkeitsbeschwerde an das Bundesgericht.[^art_150-1]
 
 <sup>2</sup> Für die Verfolgung dieser Delikte sind die basellandschaftlichen Strafverfolgungsbehörden auch dann ausschliesslich zuständig, wenn der Täter wegen einer anderen strafbaren Handlung gleichzeitig ausserhalb des Kantons verfolgt wird.
 
@@ -2441,13 +2441,13 @@ Wer Steuern zu hinterziehen versucht, wird mit einer Busse bestraft, die zwei Dr
 
 #### § 153[^art_153-1] 3. Teilnahme <a id="art-153"></a>
 
-Wer zu einer Steuerhinterziehung anstiftet, Hilfe leistet oder als Vertreter des Steuerpflichtigen vorsätzlich eine Steuerhinterziehung bewirkt oder an einer solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestraft und haftet solidarisch für die hinterzogene Steuer. Die Busse beträgt bis zu 10'000 Fr., in schweren Fällen oder bei Rückfall bis zu 50'000 Fr.
+Wer zu einer Steuerhinterziehung anstiftet, Hilfe leistet oder als Vertreter des Steuerpflichtigen vorsätzlich eine Steuerhinterziehung bewirkt oder an einer 70
+
+solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestraft und haftet solidarisch für die hinterzogene Steuer. Die Busse beträgt bis zu 10'000 Fr., in schweren Fällen oder bei Rückfall bis zu 50'000 Fr.
 
 [^art_153-1]: Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
 #### § 154[^art_154-1] II. Verletzung von Verfahrenspflichten <a id="art-154"></a>
-
-70
 
 Wer einer Pflicht, die ihm nach den Vorschriften dieses Gesetzes oder nach einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trotz Mahnung vorsätzlich oder fahrlässig nicht nachkommt, wird mit Busse bis zu 1000 Fr., in schweren Fällen oder bei Rückfall bis zu 10'000 Fr. bestraft.
 
@@ -2477,7 +2477,9 @@ Wer als Erbe, Erbenvertreter, Testamentsvollstrecker oder Dritter Nachlasswerte,
 
 #### § 159[^art_159-1] 3. Bei Ehegatten <a id="art-159"></a>
 
-Der in rechtlich oder tatsächlich ungetrennter Ehe lebende Steuerpflichtige wird nur für die Hinterziehung seiner eigenen Steuerfaktoren gebüsst. Jedem Ehegatten steht der Nachweis offen, dass die Hinterziehung seiner Steuerfaktoren durch den anderen Ehegatten ohne sein Wissen erfolgte oder dass er ausserstande war, die Hinterziehung zu verhindern. Gelingt dieser Nachweis, so wird der andere Ehegatte wie für die Hinterziehung eigener Steuerfaktoren gebüsst. 71
+71
+
+Der in rechtlich oder tatsächlich ungetrennter Ehe lebende Steuerpflichtige wird nur für die Hinterziehung seiner eigenen Steuerfaktoren gebüsst. Jedem Ehegatten steht der Nachweis offen, dass die Hinterziehung seiner Steuerfaktoren durch den anderen Ehegatten ohne sein Wissen erfolgte oder dass er ausserstande war, die Hinterziehung zu verhindern. Gelingt dieser Nachweis, so wird der andere Ehegatte wie für die Hinterziehung eigener Steuerfaktoren gebüsst.
 
 [^art_159-1]: Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
@@ -2507,15 +2509,13 @@ Die Beamten des Staates und der Gemeinden sowie die Gemeinderäte haben die Pfli
 
 <sup>2</sup> Dritte sind unter Vorbehalt abweichender Vorschriften des Bundesrechts zu jeder Auskunft verpflichtet und haben auf Verlangen die in ihrem Besitz befindlichen Urkunden und sonstigen Beweismittel vorzulegen. Die Auskunft kann von den in § 66 StPO[^art_163-1] bezeichneten Personen sowie von Personen, die zum Steuerpflichtigen in einem Dienstverhältnis stehen, verweigert werden.
 
-<sup>3</sup> Leistet der Angeschuldigte einer Aufforderung keine Folge, so wird aufgrund der vorhandenen Akten entschieden.
+<sup>3</sup> Leistet der Angeschuldigte einer Aufforderung keine Folge, so wird aufgrund der vorhandenen Akten entschieden. 72
 
 [^art_163-1]: GS 18.609, SGS 251
 
 ##### § 164[^art_164-1] V. Verfahrensnachfolge <a id="art-164"></a>
 
-Die Erben des Steuerpflichtigen, der eine Steuerhinterziehung begangen hat, haften ohne Rücksicht auf eigenes Verschulden für die rechtskräftig festgesetzten Bussen solidarisch bis zum Betrag ihres Anteils am Nachlass mit Einschluss der Vorempfänge. Ist das Hinterziehungsverfahren beim Tod des Steuerpflichti- 72
-
-gen noch nicht rechtskräftig abgeschlossen, oder ist es erst nach dem Tod des Steuerpflichtigen eingeleitet worden, so entfällt die Erhebung einer Busse, sofern die Erben an der unrichtigen Versteuerung kein Verschulden trifft und sie das ihnen Zumutbare zur Feststellung der Steuerhinterziehung getan haben.
+Die Erben des Steuerpflichtigen, der eine Steuerhinterziehung begangen hat, haften ohne Rücksicht auf eigenes Verschulden für die rechtskräftig festgesetzten Bussen solidarisch bis zum Betrag ihres Anteils am Nachlass mit Einschluss der Vorempfänge. Ist das Hinterziehungsverfahren beim Tod des Steuerpflichtigen noch nicht rechtskräftig abgeschlossen, oder ist es erst nach dem Tod des Steuerpflichtigen eingeleitet worden, so entfällt die Erhebung einer Busse, sofern die Erben an der unrichtigen Versteuerung kein Verschulden trifft und sie das ihnen Zumutbare zur Feststellung der Steuerhinterziehung getan haben.
 
 [^art_164-1]: Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
@@ -2536,7 +2536,7 @@ gen noch nicht rechtskräftig abgeschlossen, oder ist es erst nach dem Tod des S
 
 <sup>2</sup> Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt 10 Jahre nach dem Ablauf der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte, oder 10 Jahre nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseite geschafft wurden.
 
-<sup>3</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber den in § 153 genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie auch gegenüber diesen anderen Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist von neuem zu laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden.
+<sup>3</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber den in § 153 genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie auch gegenüber diesen anderen Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist von neuem zu laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden. 73
 
 [^art_166-1]: Fassung vom 18. Mai 2000 (GS 33.1335), in Kraft seit 1. Januar 2001.
 
@@ -2545,8 +2545,6 @@ gen noch nicht rechtskräftig abgeschlossen, oder ist es erst nach dem Tod des S
 ### A. Beiträge des Kantons an die Einwohnergemeinden
 
 #### §§ 167 bis 170[^art_167bis-1] <a id="art-167"></a> <a id="art-168"></a> <a id="art-169"></a> <a id="art-170"></a>
-
-73
 
 [^art_167bis-1]: Aufgehoben am 5. Juni 2003 (GS 34.1132), mit Wirkung ab 1. August 2003.
 
@@ -2587,15 +2585,15 @@ bis [^art_181-2]
 
 <sup>1</sup> Ergibt sich bei der Anwendung der gesetzlichen Bestimmungen in Einzelfällen eine sachlich ungerechtfertigte Belastung, so kann im Einschätzungsverfahren die kantonale Taxationskommission oder im Rekursverfahren das Steuergericht von der gesetzlichen Ordnung in angemessener Weise abweichen.
 
-<sup>2</sup> Der Steuerpflichtige und die kantonale Steuerverwaltung sowie die Gemeinde können den Entscheid der kantonalen Taxationskommission binnen 30 Tagen beim Steuergericht anfechten. Dieses entscheidet endgültig.
+<sup>2</sup> Der Steuerpflichtige und die kantonale Steuerverwaltung sowie die Gemeinde können den Entscheid der kantonalen Taxationskommission binnen 30 Tagen beim Steuergericht anfechten. Dieses entscheidet endgültig. 74
 
 [^art_183-1]: Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
 
 ### § 184 II. Vergeltungsmassnahmen, Gegenrechtserklärungen <a id="art-184"></a>
 
-<sup>1</sup> Werden Schweizerbürger durch einen ausländischen Staat in steuerrechtlicher Hinsicht unbillig behandelt, so kann der Regierungsrat unter Vorbehalt bundesrechtlicher Vorschriften die geeigneten Gegenmassnahmen treffen. 74
+<sup>1</sup> Werden Schweizerbürger durch einen ausländischen Staat in steuerrechtlicher Hinsicht unbillig behandelt, so kann der Regierungsrat unter Vorbehalt bundesrechtlicher Vorschriften die geeigneten Gegenmassnahmen treffen.
 
-Der Regierungsrat kann auf dem Gebiet des Steuerwesens mit anderen Kantonen oder Staaten Gegenrechtserklärungen austauschen, die auch für die Gemeinden verbindlich sind.
+<sup>2</sup> Der Regierungsrat kann auf dem Gebiet des Steuerwesens mit anderen Kantonen oder Staaten Gegenrechtserklärungen austauschen, die auch für die Gemeinden verbindlich sind.
 
 ### § 185 III. Übergangsbestimmungen für die Gemeindesteuer <a id="art-185"></a>
 
@@ -2627,13 +2625,13 @@ Die Bestimmungen dieses Gesetzes über die Widerhandlungen und Strafen (§§ 148
 
 <sup>2</sup> Insbesondere sind als im Widerspruch stehend aufgehoben
 
-1\. das Gesetz vom 7. Juli 1952[^art_193-1] über die kantonalen Steuern;
+1\. das Gesetz vom 7. Juli 1952[^art_193-1] über die kantonalen Steuern; 75
 
-<sup>2.</sup> die Vollziehungsverordnung vom 22. Januar 1953[^art_193-2] zum Gesetz über die kantonalen Steuern;
+die Vollziehungsverordnung vom 22. Januar 1953[^art_193-2] zum Gesetz über die kantonalen Steuern;
 
-<sup>3.</sup> die Verordnung vom 30. November 1964[^art_193-3] für die Katasterschätzung; 75
+<sup>3.</sup> die Verordnung vom 30. November 1964[^art_193-3] für die Katasterschätzung;
 
-4\. die Steuerreglemente der Gemeinden über die Einkommens- und Vermögenssteuern der natürlichen sowie die Ertrags- und Kapitalsteuern der juristischen Personen;
+<sup>4.</sup> die Steuerreglemente der Gemeinden über die Einkommens- und Vermögenssteuern der natürlichen sowie die Ertrags- und Kapitalsteuern der juristischen Personen;
 
 <sup>5.</sup> der Landratsbeschluss vom 27. September 1956[^art_193-4] über die Berechnung der finanziellen Leistungsfähigkeit der Gemeinden;
 
@@ -2651,24 +2649,20 @@ Die Bestimmungen dieses Gesetzes über die Widerhandlungen und Strafen (§§ 148
 
 2\. das Gesetz vom 29. November 1951[^art_193-10] betreffend Abänderung von § 8 des Gesetzes über das Strassenwesen vom 30. November 1916 ...[^art_193-11]
 
-3\. das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes be-
-
-<sup>9</sup>
-
-treffend Felderregulierungen und Anregung von Feldwegen vom 2. September 1895/30. November 1931 ...[^art_193-12]
+<sup>11</sup> 3. das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes betreffend Felderregulierungen und Anregung von Feldwegen vom 2. September 1895/30. November 1931 ...[^art_193-12]
 
 4\. das Schulgesetz vom 13. Juni 1946[^art_193-13] für den Kanton Basel-Landschaft ...[^art_193-14]
 
-5\. das Gesetz vom 5. Oktober 1953[^art_193-15] über die finanzielle Beteiligung des Staates an der Errichtung, am Umbau und der Erweiterung der Schiessanlagen in den Gemeinden ...[^art_193-16]
+5\. das Gesetz vom 5. Oktober 1953[^art_193-15] über die finanzielle Beteiligung des Staates an der Errichtung, am Umbau und der Erweiterung der Schiessanlagen in den Gemeinden ...[^art_193-16] 76
 
-6\. das Gesetz vom 18. April 1963[^art_193-17] betreffend die finanzielle Beteiligung des Staates an der Errichtung von Turn- und Sportanlagen ...[^art_193-18]
+6\. das Gesetz vom 18. April 1963<sup>17</sup> betreffend die finanzielle Beteiligung des Staates an der Errichtung von Turn- und Sportanlagen ...[^art_193-17]
 
-7\. das Gesetz vom 27. September 1948[^art_193-19] betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ...[^art_193-20] 76
+7\. das Gesetz vom 27. September 1948[^art_193-18] betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ...[^art_193-19]
 
-8\. das Gesetz vom 21. Mai 1953[^art_193-21] über die Beitragsleistung an einfache Wohnbauten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen ...[^art_193-22]
+8\. das Gesetz vom 21. Mai 1953[^art_193-20] über die Beitragsleistung an einfache Wohnbauten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen ...[^art_193-21]
 
 [^art_193-1]: GS 20.445
-[^art_193-2]: GS 20.552
+[^art_193-2]: GS 20.428
 [^art_193-3]: GS 22.729
 [^art_193-4]: GS 21.131
 [^art_193-5]: GS 20.428
@@ -2683,12 +2677,11 @@ treffend Felderregulierungen und Anregung von Feldwegen vom 2. September 1895/30
 [^art_193-14]: GS 25.486
 [^art_193-15]: GS 20.700
 [^art_193-16]: GS 25.486
-[^art_193-17]: GS 22.460
-[^art_193-18]: GS 25.486
-[^art_193-19]: GS 19.722
-[^art_193-20]: GS 25.486
-[^art_193-21]: GS 20.609
-[^art_193-22]: GS 25.487
+[^art_193-17]: GS 25.486
+[^art_193-18]: GS 19.722
+[^art_193-19]: GS 25.486
+[^art_193-20]: GS 20.609
+[^art_193-21]: GS 25.487
 
 #### § 194 VI. Verhältnis zu anderen Erlassen <a id="art-194"></a>
 
@@ -2706,7 +2699,7 @@ Wird in anderen Erlassen auf Bestimmungen hingewiesen, die durch dieses Gesetz a
 
 <sup>5</sup> Der Regierungsrat kann weitere Übergangsbestimmungen aufstellen, soweit sie aus rechtlichen oder administrativen Gründen geboten sind oder wenn die sofortige uneingeschränkte Anwendung des neuen Rechtes zu übermässigen Härten führen würde.[^art_195-4]
 
-<sup>6</sup> Die Geldwertveränderung gemäss § 20 hinsichtlich der durch die Revision vom 28. Mai 1990 des Steuergesetzes geänderten Einkommenssteuertarife wird erstmals für die Veranlagungsperiode 1993/1994 berücksichtigt.[^art_195-5]
+<sup>6</sup> Die Geldwertveränderung gemäss § 20 hinsichtlich der durch die Revision vom 28. Mai 1990 des Steuergesetzes geänderten Einkommenssteuertarife wird erstmals für die Veranlagungsperiode 1993/1994 berücksichtigt.[^art_195-5] 77
 
 [^art_195-1]: In der Volksabstimmung vom 9. Juni 1974 angenommen.
 [^art_195-2]: Fassung vom 25. Juni 1986 (GS 29.316), in Kraft seit 1. Januar 1987.
@@ -2716,7 +2709,7 @@ Wird in anderen Erlassen auf Bestimmungen hingewiesen, die durch dieses Gesetz a
 
 #### § 196 VIII. Vollziehungsverordnung <a id="art-196"></a>
 
-Der Landrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Ausführungsbestimmungen, soweit nicht der Regierungsrat hiefür als zuständig erklärt wird. 77
+Der Landrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Ausführungsbestimmungen, soweit nicht der Regierungsrat hiefür als zuständig erklärt wird.
 
 #### § 197 IX. Vollzug <a id="art-197"></a>
 
@@ -2744,18 +2737,16 @@ Der Landrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Ausführ
 
 a. Unterhaltskosten für Liegenschaften, soweit diese jährlich den Pauschalabzug übersteigen; bei Liegenschaften des Geschäftsvermögens derjenige Anteil an den Unterhaltskosten, welcher den Betrag eines errechneten Pauschalabzugs übersteigt;
 
-b. Beiträge des Versicherten an Einrichtungen der beruflichen Vorsorge für den Einkauf von fehlenden Beitragsjahren;
+b. Beiträge des Versicherten an Einrichtungen der beruflichen Vorsorge für den Einkauf von fehlenden Beitragsjahren; 78
 
-c. Krankheits-, Unfall-, Invaliditäts-, Weiterbildungs- und Umschulungskosten sowie freiwillige Zuwendungen, soweit diese die bereits berücksichtigten Aufwendungen übersteigen.
+Krankheits-, Unfall-, Invaliditäts-, Weiterbildungs- und Umschulungskosten sowie freiwillige Zuwendungen, soweit diese die bereits berücksichtigten Aufwendungen übersteigen.
 
 bis [^personen-1]
 
 | d. | Gebundene Bausparrücklagen gemäss § 29 | . |
 |---|---|---|
 
-<sup>6</sup> Im Jahr 2001 ist eine nach den altrechtlichen Bestimmungen der zweijährigen 78
-
-Vergangenheitsbemessung ausgefüllte Steuererklärung einzureichen.
+<sup>6</sup> Im Jahr 2001 ist eine nach den altrechtlichen Bestimmungen der zweijährigen Vergangenheitsbemessung ausgefüllte Steuererklärung einzureichen.
 
 <sup>7</sup> In der Steuerperiode 2001 wird pro Kind zusätzlich ein Kinderabzug von 400 Fr. vom Steuerbetrag gewährt, wenn das Kind am 31. Dezember 2000 die Voraussetzungen von § 34 Absatz 4 Buchstabe a oder b erfüllt.
 
@@ -2787,9 +2778,11 @@ Unter altem Recht ist das Steuer- und Finanzgesetz vom 7. Februar 1974 in seiner
 
 #### § 201[^art_201-1] XIII. Aufhebung anderer Gesetzesbestimmungen <a id="art-201"></a>
 
+79
+
 Mit dem Inkrafttreten des neuen Rechts wird ersatzlos aufgehoben:
 
-§ 12 des Dekrets vom 13. März 1967[^art_201-2] zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965. 79
+§ 12 des Dekrets vom 13. März 1967[^art_201-2] zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965.
 
 [^art_201-1]: Ergänzung vom 11. März 1999 (GS 33.702), in Kraft seit 1. Januar 2001.
 [^art_201-2]: GS 23.391, SGS 336.3
@@ -2814,4 +2807,6 @@ Mit dem Inkrafttreten des neuen Rechts wird ersatzlos aufgehoben:
 
 <sup>2</sup> Fassung vom 13. Juni 1988 (GS 29.694), in Kraft seit 1. Januar 1989.
 
-<sup>9</sup> GS 19.363
+<sup>1</sup> GS 20.552
+
+<sup>1</sup> GS 22.460

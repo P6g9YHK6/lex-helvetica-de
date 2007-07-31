@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2007-01-01"
+version_date: "2007-08-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -119,7 +119,9 @@ b. die wesentlichen Bestandteile der künftigen räumlichen Ordnung des Kantonsg
 
 #### § 11 Verfahren <a id="art-11"></a>
 
-<sup>1</sup> Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen Spezialrichtpläne. Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung und erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
+<sup>1</sup> Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen Spezialrichtpläne. 4
+
+Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung und erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
 
 <sup>3</sup> Kantonale Richtpläne unterstehen dem fakultativen Planungsreferendum.
 
@@ -1500,11 +1502,15 @@ b. nicht innert Frist begründet wurden.
 
 <sup>3</sup> Bei Bauvorhaben, für die eine Umweltverträglichkeitsprüfung vorgenommen wurde, werden der Umweltverträglichkeitsbericht, die Beurteilung durch die kantonale Umweltschutzfachstelle und der Entscheid der Baubewilligungsbehörde (Einsprache- oder Bewilligungsentscheid) nach vorgängiger Ankündigung im Amtsblatt während dreissig Tagen öffentlich aufgelegt.
 
+<sup>4</sup> Auflagen, die grundstücksbezogen mit der Baubewilligung verbunden sind, sind 42
+
+auf Anmeldung der Bewilligungsbehörde hin im Grundbuch anzumerken.[^art_129-1]
+
+[^art_129-1]: Ergänzung vom 16. November 2006 (GS 36.214), in Kraft seit 1. August 2007.
+
 #### § 130 Beginn der Bauarbeiten <a id="art-130"></a>
 
-42
-
-Mit den Abbruch- oder Bauarbeiten darf erst begonnen werden, wenn die rechtskräftige Baubewilligung oder eine Teilbaubewilligung vorliegt.
+<sup>1</sup> Mit den Abbruch- oder Bauarbeiten darf erst begonnen werden, wenn die rechtskräftige Baubewilligung oder eine Teilbaubewilligung vorliegt.
 
 <sup>2</sup> Ist ein Baugesuch eingereicht, so kann der Beginn der Bauarbeiten für die Baugrube und für einzelne Bauteile auf schriftlichen Antrag schon vor Erteilung der Baubewilligung gestattet werden, wenn nach dem Stand der Prüfung des Baugesuchs gegen die Teilausführung keine Bedenken bestehen (Teilbaubewilligung).
 
@@ -1530,15 +1536,13 @@ b. wenn überwiegendes öffentliches Interesse es erfordert.
 
 <sup>3</sup> Wird der Bau nicht innert nützlicher Frist beendet, setzt die Baubewilligungsbehörde unter Androhung des Erlöschens der Baubewilligung eine Fertigstellungsfrist an.
 
-<sup>4</sup> Verstreicht die angesetzte Frist ungenutzt, erklärt die Baubewilligungsbehörde die Baubewilligung für erloschen und verfügt gleichzeitig über die Beseitigung schon erstellter Bauteile.
+<sup>4</sup> Verstreicht die angesetzte Frist ungenutzt, erklärt die Baubewilligungsbehörde die Baubewilligung für erloschen und verfügt gleichzeitig über die Beseitigung schon erstellter Bauteile. 43
 
 ### D. Beschwerdeverfahren
 
 #### § 133 Beschwerderecht <a id="art-133"></a>
 
-Gegen die Abweisung eines Baugesuches, gegen die an eine Baubewilligung 43
-
-geknüpften Nebenbestimmungen, gegen Entscheide über Einsprachen oder gegen andere Verfügungen der Baubewilligungsbehörde können die Betroffenen und die Gemeinden innert zehn Tagen bei der Baurekurskommission schriftlich und begründet Beschwerde erheben.
+<sup>1</sup> Gegen die Abweisung eines Baugesuches, gegen die an eine Baubewilligung geknüpften Nebenbestimmungen, gegen Entscheide über Einsprachen oder gegen andere Verfügungen der Baubewilligungsbehörde können die Betroffenen und die Gemeinden innert zehn Tagen bei der Baurekurskommission schriftlich und begründet Beschwerde erheben.
 
 <sup>2</sup> …[^art_133-1]
 
@@ -1571,11 +1575,11 @@ geknüpften Nebenbestimmungen, gegen Entscheide über Einsprachen oder gegen and
 
 #### § 135 Gebühren <a id="art-135"></a>
 
-<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
+<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebühren- 44
 
-<sup>2</sup> Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung 44
+ordnung.
 
-erfordern, kann die Gebühr angemessen erhöht werden.
+<sup>2</sup> Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung erfordern, kann die Gebühr angemessen erhöht werden.
 
 <sup>3</sup> Die Baubewilligungsgebühr fällt zu zwei Dritteln an den Kanton und zu einem Drittel an die Gemeinde. Ist die Gemeinde für die Erteilung der Baubewilligung zuständig, erhält sie zwei Drittel der Gebühr.
 
@@ -1606,11 +1610,13 @@ erfordern, kann die Gebühr angemessen erhöht werden.
 
 <sup>1</sup> Unabhängig von einer Strafverfolgung kann die Baubewilligungsbehörde unter Androhung einer Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch die Beseitigung vorschriftswidriger Zustände verfügen.
 
-<sup>2</sup> Als vorschriftswidrig gilt auch der ungenügende Unterhalt von Bauten und Anlagen, wenn dadurch Gefahren für Mensch und Tier ausgehen.
+<sup>2</sup> Als vorschriftswidrig gilt auch der ungenügende Unterhalt von Bauten und 45
 
-<sup>3</sup> Sofern dieser Anordnung nicht innert der angesetzten Frist Folge geleistet wird, ordnet die Baubewilligungsbehörde eine Ersatzvornahme auf Kosten der Unterhaltspflichtigen an. 45
+Anlagen, wenn dadurch Gefahren für Mensch und Tier ausgehen.
 
-Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht an der Liegenschaft zu, das allen anderen Pfandrechten vorgeht.
+<sup>3</sup> Sofern dieser Anordnung nicht innert der angesetzten Frist Folge geleistet wird, ordnet die Baubewilligungsbehörde eine Ersatzvornahme auf Kosten der Unterhaltspflichtigen an.
+
+<sup>4</sup> Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht an der Liegenschaft zu, das allen anderen Pfandrechten vorgeht.
 
 ## Siebenter Teil: Übergangs- und Schlussbestimmungen
 
@@ -1646,7 +1652,9 @@ Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...[
 
 #### § 143 Änderung des Gesetzes über die Einführung des Zivilgesetzbuches (EG ZGB) <a id="art-143"></a>
 
-Das Gesetz vom 30. Mai 1911[^art_143-1] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^art_143-2] 46
+46
+
+Das Gesetz vom 30. Mai 1911[^art_143-1] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^art_143-2]
 
 [^art_143-1]: GS 16.104, SGS 211
 [^art_143-2]: GS 33.333
@@ -1688,14 +1696,14 @@ Das Gesetz vom 21. September 1961[^art_148-1] betreffend die Zivilprozessordnung
 
 #### § 149 Änderung des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) <a id="art-149"></a>
 
+47
+
 Das Gesetz vom 28. Mai 1970[^art_149-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_149-2]
 
 [^art_149-1]: GS 24.293, SGS 180
 [^art_149-2]: GS 33.336
 
 #### § 150 Änderung des Strassengesetzes <a id="art-150"></a>
-
-47
 
 Das Strassengesetz vom 24. März 1986[^art_150-1] wird wie folgt geändert: ...[^art_150-2]
 
@@ -1715,7 +1723,9 @@ Das Rheinhafengesetz vom 30. März 1992[^art_151-1] wird wie folgt geändert: ..
 
 Durch dieses Gesetz werden insbesondere aufgehoben:
 
-<sup>5</sup> a. das Baugesetz vom 15. Juni 1967 ;
+a. das Baugesetz vom 15. Juni 1967 ;
+
+<sup>7</sup>
 
 b. das Dekret vom 27. Januar 1969[^art_152-1] zum Baugesetz vom 15. Juni 1967;
 
@@ -1729,10 +1739,10 @@ d. die Verordnung vom 24. Mai 1988[^art_152-3] über das Bauen ausserhalb der Ba
 
 #### § 153 Inkrafttreten <a id="art-153"></a>
 
-<sup>9</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes .
+<sup>11</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes .
 
 <sup>2</sup> GS 29.276, SGS 100
 
-<sup>5</sup> GS 23.607, SGS 400
+<sup>7</sup> GS 23.607, SGS 400
 
-<sup>9</sup> Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.
+<sup>11</sup> Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.

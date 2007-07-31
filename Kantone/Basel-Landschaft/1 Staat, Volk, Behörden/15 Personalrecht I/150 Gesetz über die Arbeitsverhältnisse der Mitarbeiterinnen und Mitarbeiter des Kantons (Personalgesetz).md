@@ -4,7 +4,7 @@ nr: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 short: "Personalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/150"
-version_date: "2005-07-01"
+version_date: "2007-08-01"
 type: "Gesetz"
 adopted: "1997-09-25"
 in_force_since: "2005-07-01"
@@ -19,44 +19,51 @@ Vom 25. September 1997[^preamble-1]
 
 GS 32.1008
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 81 Absatz 1 Buchstabe b der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-2], beschliesst:
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 81 Absatz 1 Buchstabe b der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
 [^preamble-1]: In der Volksabstimmung vom 23. November 1997 angenommen
-[^preamble-2]: GS 29.276, SGS 100
 
-## Allgemeine Bestimmungen A.
+## A. Allgemeine Bestimmungen
 
 ## I. Geltungsbereich
 
-### § 1 Allgemeines <a id="art-1"></a>
+### 2
 
-<sup>1</sup> Dieses Gesetz ordnet das Arbeitsverhältnis der Mitarbeiterinnen und Mitarbeiter mit Voll- oder Teilpensum: a. der kantonalen Verwaltung, der Gerichte und der Ombudsstelle; b. der rechtlich unselbständigen kantonalen Anstalten und Regiebetriebe; c.[^art_1-1] der öffentlichen Schulen des Kantons und der Einwohnergemeinden.
+#### § 1 Allgemeines <a id="art-1"></a>
+
+<sup>1</sup> Dieses Gesetz ordnet das Arbeitsverhältnis der Mitarbeiterinnen und Mitarbeiter mit Voll- oder Teilpensum:
+
+a. der kantonalen Verwaltung, der Gerichte und der Ombudsstelle;
+
+b. der rechtlich unselbständigen kantonalen Anstalten und Regiebetriebe;
+
+c.[^art_1-1] der öffentlichen Schulen des Kantons und der Einwohnergemeinden.
 
 <sup>2</sup> Vorbehalten bleiben abweichende Bestimmungen in anderen Gesetzen.
 
 [^art_1-1]: Fassung vom6. Juni 2002 (GS 34.666), in Kraft seit 1. August 2003.
 
-### § 2 Weitere Unterstellungen <a id="art-2"></a>
+#### § 2 Weitere Unterstellungen <a id="art-2"></a>
 
-<sup>1</sup> Unter Vorbehalt abweichender Regelungen in anderen Gesetzen gilt dieses Gesetz auch für a. die nebenamtlichen Richterinnen und Richter; b. die Inhaberinnen und Inhaber anderer Nebenämter des Kantons.
+<sup>1</sup> Unter Vorbehalt abweichender Regelungen in anderen Gesetzen gilt dieses Gesetz auch für
+
+a. die nebenamtlichen Richterinnen und Richter;
+
+b. die Inhaberinnen und Inhaber anderer Nebenämter des Kantons.
 
 <sup>2</sup> Für die Mitglieder des Regierungsrates gelten die in diesem Gesetz aufgestellten Bestimmungen über die Pflicht zur Verschwiegenheit, die Ablehnung von Vorteilen, die Ferien, das Lohnwesen, die Haftung und den Rechtsschutz.
 
-<sup>3</sup> Die Mitglieder des Landrates und die basellandschaftliche Vertretung im Ständerat sind diesem Gesetz nicht unterstellt. 2
+<sup>3</sup> Die Mitglieder des Landrates und die basellandschaftliche Vertretung im Ständerat sind diesem Gesetz nicht unterstellt.
 
 ## II. Begriffe
 
-## Mitarbeiterinnen, Mitarbeiter und Arbeitsverhältnis
-
-### § 3 <a id="art-3"></a>
+### § 3 Mitarbeiterinnen, Mitarbeiter und Arbeitsverhältnis <a id="art-3"></a>
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter stehen in einem öffentlich-rechtlichen Arbeitsverhältnis.
 
 <sup>2</sup> Auf Antrag der Mitarbeiterin oder des Mitarbeiters kann ein privatrechtliches Arbeitsverhältnis begründet werden.
 
-## Inhaberinnen und Inhaber von Nebenämtern des Kantons
-
-### § 4 <a id="art-4"></a>
+### § 4 Inhaberinnen und Inhaber von Nebenämtern des Kantons <a id="art-4"></a>
 
 <sup>1</sup> Als Inhaberin oder Inhaber eines kantonalen Nebenamtes gilt, wer ohne Begründung eines Arbeitsverhältnisses, insbesondere als Richterin und Richter oder als Mitglied einer nichtparlamentarischen Kommission, mit der Erfüllung öffentlicher Aufgaben betraut und auf Amtsperiode gewählt ist.
 
@@ -68,19 +75,25 @@ Die Verordnung bezeichnet die zur Anstellung berechtigten Behörden und Instanze
 
 [^art_5-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
 
-## Personalpolitik III.
+## III. Personalpolitik
 
 ### § 6 Grundsätze der Personalpolitik <a id="art-6"></a>
 
-<sup>1</sup> Der Regierungsrat bestimmt die Personalpolitik, soweit sie nicht bereits durch Gesetz und Dekret formuliert ist. Sie soll: a. den wirtschaftlichen, wirksamen und dem steten Wandel der Aufgaben angepassten Personaleinsatz sicherstellen; b. die Voraussetzungen schaffen, um die zur Erfüllung der Aufgaben des Kantons geeigneten Mitarbeiterinnen und Mitarbeiter zu gewinnen und zu erhalten; c. den Bedürfnissen der Mitarbeiterinnen und Mitarbeiter Rechnung tragen und die berufliche Entwicklung fördern; d. die Chancengleichheit für Frauen und Männer gewährleisten; e. die Beschäftigung und Eingliederung von Behinderten ermöglichen; f. die Beschäftigung und Wiedereingliederung von Erwerbslosen anstreben.
+<sup>1</sup> Der Regierungsrat bestimmt die Personalpolitik, soweit sie nicht bereits durch Gesetz und Dekret formuliert ist. Sie soll:
 
-<sup>2</sup> Der Regierungsrat schafft die notwendigen Instrumente zur Verwirklichung 3
+a. den wirtschaftlichen, wirksamen und dem steten Wandel der Aufgaben angepassten Personaleinsatz sicherstellen;
 
-der Personalpolitik.
+b. die Voraussetzungen schaffen, um die zur Erfüllung der Aufgaben des Kantons geeigneten Mitarbeiterinnen und Mitarbeiter zu gewinnen und zu erhalten;
 
-## Direktionen, Landeskanzlei, Gerichte, Ombudsman
+c. den Bedürfnissen der Mitarbeiterinnen und Mitarbeiter Rechnung tragen und die berufliche Entwicklung fördern;
 
-### § 7 <a id="art-7"></a>
+d. die Chancengleichheit für Frauen und Männer gewährleisten;
+
+e. die Beschäftigung und Eingliederung von Behinderten ermöglichen; f. die Beschäftigung und Wiedereingliederung von Erwerbslosen anstreben.
+
+<sup>2</sup> Der Regierungsrat schafft die notwendigen Instrumente zur Verwirklichung der Personalpolitik.
+
+### § 7 Direktionen, Landeskanzlei, Gerichte, Ombudsman <a id="art-7"></a>
 
 Die Direktionen, die Landeskanzlei, der Ombudsman und die Gerichte vollziehen die Personalpolitik.
 
@@ -104,17 +117,17 @@ Das Personalamt erarbeitet die Grundlagen für die Personalpolitik und sorgt fü
 
 ## B. Das Arbeitsverhältnis
 
-## Begründung I.
+## I. Begründung
 
 ### § 11 Ausschreibung <a id="art-11"></a>
 
 <sup>1</sup> Offene Stellen sind öffentlich und geschlechtsneutral auszuschreiben.
 
-<sup>2</sup> Befristete Anstellungen von bis zu zwölf Monaten Dauer müssen nicht ausgeschrieben werden.
+<sup>2</sup> Befristete Anstellungen von bis zu zwölf Monaten Dauer müssen nicht ausge- 4
+
+schrieben werden.
 
 ### § 12 Voraussetzung der Anstellung <a id="art-12"></a>
-
-4
 
 <sup>1</sup> Für die Ausübung hoheitlicher Funktionen ist in der Regel das Schweizer Bürgerrecht erforderlich.
 
@@ -132,7 +145,7 @@ Das Personalamt erarbeitet die Grundlagen für die Personalpolitik und sorgt fü
 
 Das Arbeitsverhältnis ist in der Regel unbefristet. Es kann beidseitig gekündigt werden.
 
-## Probezeit II. 
+## II. Probezeit
 
 ### § 15 Probezeit <a id="art-15"></a>
 
@@ -150,13 +163,31 @@ Das Arbeitsverhältnis ist in der Regel unbefristet. Es kann beidseitig gekündi
 
 ### § 16 Beendigungsarten <a id="art-16"></a>
 
-Das Arbeitsverhältnis endet durch: a. Kündigung; b. Ablauf einer befristeten Anstellung; c. fristlose Auflösung; d. Auflösung in gegenseitigem Einvernehmen; e. Arbeitsunfähigkeit infolge Invalidität; 5
+Das Arbeitsverhältnis endet durch: 5
 
-f. Erreichen der Altersgrenze; g. Tod; h. Ablauf der Amtsperiode, Entlassung auf Gesuch hin und Amtsenthebung.
+a. Kündigung;
+
+b. Ablauf einer befristeten Anstellung;
+
+c. fristlose Auflösung;
+
+d. Auflösung in gegenseitigem Einvernehmen;
+
+e. Arbeitsunfähigkeit infolge Invalidität;
+
+f. Erreichen der Altersgrenze;
+
+g. Tod;
+
+h. Ablauf der Amtsperiode, Entlassung auf Gesuch hin und Amtsenthebung.
 
 ### § 17 Kündigungsfristen und -termine <a id="art-17"></a>
 
-<sup>1</sup> Die Fristen für die Kündigung des Arbeitsverhältnisses nach Ablauf der Probezeit betragen beidseitig: a. im ersten Anstellungsjahr einen Monat; b. ab dem zweiten Anstellungsjahr drei Monate.
+<sup>1</sup> Die Fristen für die Kündigung des Arbeitsverhältnisses nach Ablauf der Probezeit betragen beidseitig:
+
+a. im ersten Anstellungsjahr einen Monat;
+
+b. ab dem zweiten Anstellungsjahr drei Monate.
 
 <sup>2</sup> Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart werden.
 
@@ -166,23 +197,33 @@ f. Erreichen der Altersgrenze; g. Tod; h. Ablauf der Amtsperiode, Entlassung auf
 
 Die Kündigung hat beidseits schriftlich zu erfolgen.
 
-## Ordentliche Kündigung
-
-### § 19 <a id="art-19"></a>
+### § 19 Ordentliche Kündigung <a id="art-19"></a>
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter können das Arbeitsverhältnis ohne Grundangabe kündigen.
 
 <sup>2</sup> Die Anstellungsbehörde kann das Arbeitsverhältnis nach Ablauf der Probezeit kündigen, wenn wesentliche Gründe diese Massnahme rechtfertigen.
 
-<sup>3</sup> Wesentliche Gründe liegen vor: a. wenn die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an der Aufgabenerfüllung verhindert ist; b. wenn die Arbeitsstelle aufgehoben oder geänderten organisatorischen oder wirtschaftlichen Gegebenheiten angepasst wird und die Mitarbeiterin oder der Mitarbeiter die Annahme des neuen oder eines anderen zumutbaren Aufgabenbereiches ablehnt oder die Zuweisung eines anderen Arbeitsbereiches nicht möglich ist; c. wenn die Mitarbeiterin oder der Mitarbeiter aus Mangel an erforderlicher Fach-, Führungs- oder Sozialkompetenz nicht in der Lage ist, ihre oder seine Aufgaben zu erfüllen oder ungenügende Leistungen erbringt; d. wenn die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Verpflichtungen verletzt hat; e. wenn die Mitarbeiterin oder der Mitarbeiter eine strafbare Handlung begangen hat, die nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist.
+<sup>3</sup> Wesentliche Gründe liegen vor:
 
-<sup>4</sup> Eine Kündigung durch die Anstellungsbehörde gemäss Absatz 3 Buchstaben c und d kann nur ausgesprochen werden, wenn der Mitarbeiterin oder dem Mitarbeiter eine angemessene Bewährungsfrist eingeräumt worden ist. Die Verordnung regelt das Verfahren. 6
+a. wenn die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an der Aufgabenerfüllung verhindert ist;
 
-<sup>5</sup> Die Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde ist unzulässig, wenn sie im Zusammenhang steht: a. mit der ordnungsgemässen Aufgabenerfüllung und Durchsetzung gesetzlicher oder behördlicher Erlasse, oder b. mit der Tätigkeit als Interessenvertreterin oder Interessenvertreter des Personals.
+b. wenn die Arbeitsstelle aufgehoben oder geänderten organisatorischen oder wirtschaftlichen Gegebenheiten angepasst wird und die Mitarbeiterin oder der Mitarbeiter die Annahme des neuen oder eines anderen zumutbaren Aufgabenbereiches ablehnt oder die Zuweisung eines anderen Arbeitsbereiches nicht möglich ist;
 
-## Fristlose Auflösung
+c. wenn die Mitarbeiterin oder der Mitarbeiter aus Mangel an erforderlicher Fach-, Führungs- oder Sozialkompetenz nicht in der Lage ist, ihre oder seine Aufgaben zu erfüllen oder ungenügende Leistungen erbringt;
 
-### § 20 <a id="art-20"></a>
+d. wenn die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Verpflichtungen verletzt hat; 6
+
+e. wenn die Mitarbeiterin oder der Mitarbeiter eine strafbare Handlung begangen hat, die nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist.
+
+<sup>4</sup> Eine Kündigung durch die Anstellungsbehörde gemäss Absatz 3 Buchstaben c und d kann nur ausgesprochen werden, wenn der Mitarbeiterin oder dem Mitarbeiter eine angemessene Bewährungsfrist eingeräumt worden ist. Die Verordnung regelt das Verfahren.
+
+<sup>5</sup> Die Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde ist unzulässig, wenn sie im Zusammenhang steht:
+
+a. mit der ordnungsgemässen Aufgabenerfüllung und Durchsetzung gesetzlicher oder behördlicher Erlasse, oder
+
+b. mit der Tätigkeit als Interessenvertreterin oder Interessenvertreter des Personals.
+
+### § 20 Fristlose Auflösung <a id="art-20"></a>
 
 <sup>1</sup> Das Arbeitsverhältnis kann aus wichtigen Gründen beidseitig jederzeit ohne Einhaltung von Fristen aufgelöst werden.
 
@@ -194,23 +235,21 @@ Die Kündigung hat beidseits schriftlich zu erfolgen.
 
 Das Arbeitsverhältnis endet mit dem Anspruch auf eine Invalidenrente. Bei der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis neu abzuschliessen.
 
-## Versetzung in den Ruhestand
-
-### § 22 <a id="art-22"></a>
+### § 22 Versetzung in den Ruhestand <a id="art-22"></a>
 
 <sup>1</sup> Die Anstellungsbehörde kann das Arbeitsverhältnis kündigen, wenn die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine volle Vorpension gemäss den Bestimmungen der Vorsorgeeinrichtung hat.
 
 <sup>2</sup> Die Kündigung aus diesem Grund ist nicht möglich, wenn die Rente der Vorsorgeeinrichtung einer Kürzung unterliegt, die nicht im Zusammenhang mit dem Kapitalvorbezug oder der Verpfändung für den Erwerb von Wohneigentum steht.
 
-## Erreichen der Altersgrenze
+### § 23 Erreichen der Altersgrenze <a id="art-23"></a>
 
-### § 23 <a id="art-23"></a>
+<sup>1</sup> Das Arbeitsverhältnis endet grundsätzlich am letzten Tag des Monates, in dem die Mitarbeiterinnen und Mitarbeiter das vierundsechzigste Altersjahr vollendet 7
 
-<sup>1</sup> Das Arbeitsverhältnis endet grundsätzlich am letzten Tag des Monates, in dem die Mitarbeiterinnen und Mitarbeiter das vierundsechzigste Altersjahr vollendet haben.[^art_23-1]
+haben.[^art_23-1]
 
 <sup>2</sup> Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen über die Altersgrenze hinaus bis zum Ende des laufenden Kalender- oder Schuljahres verlängert werden.
 
-<sup>3</sup> Lehrkräfte können durch die Anstellungsbehörde verpflichtet werden, das Schulsemester zu vollenden, in dem sie die Altersgrenze erreichen. 7
+<sup>3</sup> Lehrkräfte können durch die Anstellungsbehörde verpflichtet werden, das Schulsemester zu vollenden, in dem sie die Altersgrenze erreichen.
 
 <sup>4</sup> Für Mitarbeiterinnen und Mitarbeiter, die im Rahmen befristeter Arbeitsverhältnisse beschäftigt werden, gilt keine Altersgrenze.
 
@@ -222,7 +261,11 @@ Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen beendigt werden.
 
 ### § 25 Abgangsentschädigung <a id="art-25"></a>
 
-<sup>1</sup> Der Regierungsrat und das Kantonsgericht können auf Antrag der Anstellungsbehörde eine Abgangsentschädigung zusprechen:[^art_25-1] a. in Ausnahmefällen und soweit es im Interesse des Kantons liegt, wenn ein Arbeitsverhältnis im gegenseitigen Einvernehmen beendet wird; b. wenn die Zuweisung eines anderen Arbeitsbereiches gemäss § 19 Absatz 3 Buchstabe b nicht möglich ist.
+<sup>1</sup> Der Regierungsrat und das Kantonsgericht können auf Antrag der Anstellungsbehörde eine Abgangsentschädigung zusprechen:[^art_25-1]
+
+a. in Ausnahmefällen und soweit es im Interesse des Kantons liegt, wenn ein Arbeitsverhältnis im gegenseitigen Einvernehmen beendet wird;
+
+b. wenn die Zuweisung eines anderen Arbeitsbereiches gemäss § 19 Absatz 3 Buchstabe b nicht möglich ist.
 
 <sup>2</sup> Die Abgangsentschädigung beträgt höchstens einen Jahreslohn.
 
@@ -240,7 +283,7 @@ Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen beendigt werden.
 
 ### § 26 Kündigung zur Unzeit <a id="art-26"></a>
 
-Die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit sind nach Ablauf der Probezeit sinngemäss anzuwenden. Im Falle unverschuldeter Krankheit oder unverschuldeten Unfalls beträgt die Sperrfrist jedoch im ersten Anstellungsjahr 90 Tage, danach 180 Tage.
+Die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit sind nach Ablauf der Probezeit sinngemäss anzuwenden. Im Falle unverschuldeter Krankheit oder unverschuldeten Unfalls beträgt die Sperrfrist jedoch im ersten Anstellungsjahr 90 Tage, danach 180 Tage. 8
 
 ## C. Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
 
@@ -248,9 +291,7 @@ Die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit sind nac
 
 ### § 27 Schutz der Persönlichkeit <a id="art-27"></a>
 
-<sup>1</sup> Der Kanton achtet und schützt die Würde und Persönlichkeit der Mitarbeite- 8
-
-rinnen und Mitarbeiter.
+<sup>1</sup> Der Kanton achtet und schützt die Würde und Persönlichkeit der Mitarbeiterinnen und Mitarbeiter.
 
 <sup>2</sup> Er schützt Mitarbeiterinnen und Mitarbeiter vor Angriffen, die im Zusammenhang mit ihrer Aufgabenerfüllung stehen.
 
@@ -266,19 +307,39 @@ Mitarbeiterinnen und Mitarbeiter haben bei vergleichbarer Ausbildung und Erfahru
 
 Das Dekret regelt die Gestaltung und Handhabung des Lohnsystems, insbesondere:
 
-a. die Formen des Lohnes; b. die Sozialleistungen; c. das Ausmass einer Anpassung von Löhnen, Zulagen und Renten an die Kosten der Lebenshaltung; d. die Lohnbestandteile, bei deren Festsetzung die Zahl der Dienstjahre zu berücksichtigen ist; e. die Einführung allfälliger Leistungskomponenten; f. die periodische Überprüfung des Lohnsystems.
+a. die Formen des Lohnes;
+
+b. die Sozialleistungen;
+
+c. das Ausmass einer Anpassung von Löhnen, Zulagen und Renten an die Kosten der Lebenshaltung;
+
+d. die Lohnbestandteile, bei deren Festsetzung die Zahl der Dienstjahre zu berücksichtigen ist;
+
+e. die Einführung allfälliger Leistungskomponenten;
+
+f. die periodische Überprüfung des Lohnsystems.
 
 ### § 31 Auslagen, Schadenersatz <a id="art-31"></a>
 
-Die Verordnung regelt: a. den Ersatz der den Mitarbeiterinnen und Mitarbeitern mit der Ausübung der Tätigkeit entstehenden Auslagen; b. den Ersatz von Schaden, den Mitarbeiterinnen und Mitarbeiter im Zusammenhang mit der Ausübung der Tätigkeit erleiden.
+Die Verordnung regelt:
+
+a. den Ersatz der den Mitarbeiterinnen und Mitarbeitern mit der Ausübung der Tätigkeit entstehenden Auslagen;
+
+b. den Ersatz von Schaden, den Mitarbeiterinnen und Mitarbeiter im Zusammenhang mit der Ausübung der Tätigkeit erleiden. 9
 
 ### § 32 Ferien, Urlaub, Schwangerschaft, Mutterschaft, Vaterschaft, Adoption, Öffentlichkeitsdienst, Krankheit, Unfall[^art_32-1] <a id="art-32"></a>
 
 <sup>1</sup> Das Dekret regelt den Ferienanspruch.
 
-<sup>2</sup> Die Verordnung regelt: 9
+<sup>2</sup> Die Verordnung regelt:
 
-den Anspruch auf Lohnzahlung bei Krankheit und Unfall, obligatorischem Militär-, Zivilschutz- und Zivildienst, Dienst im Rahmen anderer öffentlichen Aufgaben und bei humanitären Einsätzen; b. den Anspruch der Mitarbeiterinnen auf bezahlten Urlaub vor und nach der Geburt; c. den Anspruch auf bezahlten und unbezahlten Urlaub; d. die Anzahl der einzelnen freien Arbeitstage.
+a. den Anspruch auf Lohnzahlung bei Krankheit und Unfall, obligatorischem Militär-, Zivilschutz- und Zivildienst, Dienst im Rahmen anderer öffentlichen Aufgaben und bei humanitären Einsätzen;
+
+b. den Anspruch der Mitarbeiterinnen auf bezahlten Urlaub vor und nach der Geburt;
+
+c. den Anspruch auf bezahlten und unbezahlten Urlaub;
+
+d. die Anzahl der einzelnen freien Arbeitstage.
 
 [^art_32-1]: Fassung vom 17. Oktober 2002 (GS 34.1065), rückwirkendin Kraft seit 1. April 2002.
 
@@ -286,11 +347,13 @@ den Anspruch auf Lohnzahlung bei Krankheit und Unfall, obligatorischem Militär-
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter können ihren Wohnsitz frei wählen.
 
-<sup>2</sup> Wenn die Tätigkeit es erfordert, kann die Anstellungsbehörde Mitarbeiterinnen oder Mitarbeitern für die Dauer des Arbeitsverhältnisses: a. zur Wohnsitznahme an einem bestimmten Ort oder in einem bestimmten Gebiet oder b. zum Bezug einer Dienstwohnung verpflichten.
+<sup>2</sup> Wenn die Tätigkeit es erfordert, kann die Anstellungsbehörde Mitarbeiterinnen oder Mitarbeitern für die Dauer des Arbeitsverhältnisses:
 
-## Arbeitszeugnis
+a. zur Wohnsitznahme an einem bestimmten Ort oder in einem bestimmten Gebiet oder
 
-### § 34 <a id="art-34"></a>
+b. zum Bezug einer Dienstwohnung verpflichten.
+
+### § 34 Arbeitszeugnis <a id="art-34"></a>
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter erhalten auf Verlangen ein Zwischenzeugnis.
 
@@ -304,11 +367,9 @@ den Anspruch auf Lohnzahlung bei Krankheit und Unfall, obligatorischem Militär-
 
 <sup>3</sup> Der Regierungsrat entscheidet über Art und Umfang des Rechtsschutzes.
 
-<sup>4</sup> Der Kanton kann von den betroffenen Mitarbeiterinnen und Mitarbeitern je nach Ergebnis des gerichtlichen Verfahrens voll oder teilweise Ersatz für seine Leistungen fordern bzw. die Kosten nachträglich voll, teilweise oder nicht übernehmen.
+<sup>4</sup> Der Kanton kann von den betroffenen Mitarbeiterinnen und Mitarbeitern je nach Ergebnis des gerichtlichen Verfahrens voll oder teilweise Ersatz für seine Leistungen fordern bzw. die Kosten nachträglich voll, teilweise oder nicht übernehmen. 10
 
 ## II. Pflichten
-
-10
 
 ### § 36 Grundsatz <a id="art-36"></a>
 
@@ -342,11 +403,9 @@ den Anspruch auf Lohnzahlung bei Krankheit und Unfall, obligatorischem Militär-
 
 ### § 40 Vorübergehende Zuweisung von anderer Arbeit, Verlegung des Arbeitsortes <a id="art-40"></a>
 
-<sup>1</sup> Die Vorgesetzten können Mitarbeiterinnen und Mitarbeitern vorübergehend eine ihren Fähigkeiten entsprechende Arbeit zuweisen, auch wenn eine solche nicht zu ihren unmittelbaren Aufgaben gemäss Arbeitsverhältnis gehört.
+Die Vorgesetzten können Mitarbeiterinnen und Mitarbeitern vorübergehend eine ihren Fähigkeiten entsprechende Arbeit zuweisen, auch wenn eine solche nicht zu ihren unmittelbaren Aufgaben gemäss Arbeitsverhältnis gehört. 11
 
-<sup>2</sup> Die Vorgesetzten oder die Anstellungsbehörde können aus organisatorischen oder wirtschaftlichen Gründen vorübergehend den Einsatz einer Mitarbeiterin oder eines Mitarbeiters an einem andern als dem angestammten Arbeitsort 11
-
-anordnen.
+Die Vorgesetzten oder die Anstellungsbehörde können aus organisatorischen oder wirtschaftlichen Gründen vorübergehend den Einsatz einer Mitarbeiterin oder eines Mitarbeiters an einem andern als dem angestammten Arbeitsort anordnen.
 
 <sup>3</sup> Führt eine vorübergehende Verlegung des Arbeitsortes zu Mehraufwendungen, so haben die Mitarbeiterinnen oder Mitarbeiter Anspruch auf Ausgleich.
 
@@ -356,7 +415,13 @@ anordnen.
 
 <sup>2</sup> Die Ausübung einer entgeltlichen Nebenbeschäftigung bedarf einer Bewilligung. Die Inhaberinnen und Inhaber der kantonalen Nebenämter unterliegen dieser Bewilligungspflicht nicht.
 
-<sup>3</sup> Die Bewilligung darf nur verweigert werden: a. wenn Haupt- und Nebenbeschäftigung mehr als ein Vollpensum ergeben; b. wenn die Nebenbeschäftigung die Aufgabenerfüllung beeinträchtigt; c. wenn die Nebenbeschäftigung den Arbeitgeber oder die Arbeitgeberin direkt konkurrenziert.
+<sup>3</sup> Die Bewilligung darf nur verweigert werden:
+
+a. wenn Haupt- und Nebenbeschäftigung mehr als ein Vollpensum ergeben;
+
+b. wenn die Nebenbeschäftigung die Aufgabenerfüllung beeinträchtigt;
+
+c. wenn die Nebenbeschäftigung den Arbeitgeber oder die Arbeitgeberin direkt konkurrenziert.
 
 <sup>4</sup> Das Nähere regelt die Verordnung.
 
@@ -376,17 +441,19 @@ anordnen.
 
 ### § 44 Ausstandspflicht <a id="art-44"></a>
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die eine Verfügung oder einen Entscheid zu treffen oder vorzubereiten oder als Mitglied einer Behörde zu amten haben, treten in den Ausstand: a. wenn sie in der Sache ein persönliches Interesse haben; b. wenn sie aus andern von der Verordnung bezeichneten Gründen, namentlich wegen Verwandtschaft, in der Sache befangen sein könnten.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die eine Verfügung oder einen Entscheid zu treffen oder vorzubereiten oder als Mitglied einer Behörde zu amten haben, treten in den Ausstand:
 
-<sup>2</sup> Sie überweisen in diesen Fällen die Angelegenheiten ihren Vorgesetzten.
+a. wenn sie in der Sache ein persönliches Interesse haben;
 
-<sup>3</sup> In Zweifelsfällen ist der Entscheid der Vorgesetzten einzuholen. 12
+b. wenn sie aus andern von der Verordnung bezeichneten Gründen, namentlich wegen Verwandtschaft, in der Sache befangen sein könnten.
+
+Sie überweisen in diesen Fällen die Angelegenheiten ihren Vorgesetzten. 12
+
+In Zweifelsfällen ist der Entscheid der Vorgesetzten einzuholen.
 
 ## III. Aus-, Fort- und Weiterbildung
 
-## Ausbildung
-
-### § 45 <a id="art-45"></a>
+### § 45 Ausbildung <a id="art-45"></a>
 
 <sup>1</sup> Ausbildung umfasst alle grundlegenden Massnahmen zur Erlernung eines Berufes im Rahmen einer Tätigkeit beim Kanton.
 
@@ -404,9 +471,7 @@ anordnen.
 
 <sup>4</sup> Der Kanton fördert die Fortbildung.
 
-## Weiterbildung
-
-### § 47 <a id="art-47"></a>
+### § 47 Weiterbildung <a id="art-47"></a>
 
 <sup>1</sup> Unter Weiterbildung sind alle Massnahmen zu verstehen, die eine Mitarbeiterin oder einen Mitarbeiter befähigen, künftig eine neue Funktion oder einen neuen Beruf auszuüben.
 
@@ -414,25 +479,19 @@ anordnen.
 
 <sup>3</sup> Der Kanton fördert die Weiterbildung im Rahmen seiner Bedürfnisse.
 
-## Arbeitsverpflichtung und Kostentragung
-
-### § 48 <a id="art-48"></a>
+### § 48 Arbeitsverpflichtung und Kostentragung <a id="art-48"></a>
 
 Mit der Bewilligung von Aus- und Weiterbildungsmassnahmen können wahlweise oder kumulativ eine befristete Verpflichtung zur Fortsetzung des Arbeitsverhältnisses und die Pflicht zur Kostentragung verbunden werden.
 
 ## D. Mitspracherecht
 
-## Grundsatz
+### § 49 Grundsatz <a id="art-49"></a>
 
-### § 49 <a id="art-49"></a>
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben ein Mitspracherecht in allen sie betreffenden Fragen. Sie nehmen dieses Recht durch die Personalverbände, durch Betriebskommissionen und persönlich wahr. 13
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben ein Mitspracherecht in allen sie betreffenden Fragen. Sie nehmen dieses Recht durch die Personalverbände, durch Betriebskommissionen und persönlich wahr.
+Jede Mitarbeiterin und jeder Mitarbeiter hat das Recht, zu Fragen der Gestaltung ihrer bzw. seiner Tätigkeit und des Arbeitsplatzes Stellung zu nehmen.
 
-<sup>2</sup> Jede Mitarbeiterin und jeder Mitarbeiter hat das Recht, zu Fragen der Gestaltung ihrer bzw. seiner Tätigkeit und des Arbeitsplatzes Stellung zu nehmen.
-
-<sup>3</sup> Zur Wahrung ihrer Rechtsansprüche gegenüber dem Kanton können sich die 13
-
-Mitarbeiterinnen und Mitarbeiter vertreten lassen.
+<sup>3</sup> Zur Wahrung ihrer Rechtsansprüche gegenüber dem Kanton können sich die Mitarbeiterinnen und Mitarbeiter vertreten lassen.
 
 <sup>4</sup> Das Petitionsrecht der Mitarbeiterinnen und Mitarbeiter sowie der Personalverbände ist gewährleistet.
 
@@ -456,21 +515,17 @@ Der Regierungsrat kann für bestimmte Organisationsbereiche Betriebskommissionen
 
 <sup>2</sup> Einer Mitarbeiterin oder einem Mitarbeiter darf infolge einer Tätigkeit in einer Betriebskommission, in der Arbeitsgemeinschaft oder in einem Personalverband kein Nachteil erwachsen.
 
-## Versicherungswesen und Haftung E.
+## E. Versicherungswesen und Haftung
 
 ### § 53 Sozialversicherungen <a id="art-53"></a>
 
 <sup>1</sup> Es besteht eine Vorsorgeeinrichtung als rechtsfähige Körperschaft des öffentlichen Rechts gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
 
-<sup>2</sup> Der Landrat regelt in den Statuten die Organisation, die Beitrittspflicht, die Beitragsleistungen der Versicherten und der angeschlossenen Arbeitgeberinnen und Arbeitgeber sowie die Leistungen der Vorsorgeeinrichtung.
+<sup>2</sup> Der Landrat regelt in den Statuten die Organisation, die Beitrittspflicht, die Beitragsleistungen der Versicherten und der angeschlossenen Arbeitgeberinnen und Arbeitgeber sowie die Leistungen der Vorsorgeeinrichtung. 14
 
-<sup>3</sup> Der Regierungsrat kann zur Absicherung der Folgen von Krankheit und Unfall Kollektivversicherungen abschliessen.
+Der Regierungsrat kann zur Absicherung der Folgen von Krankheit und Unfall Kollektivversicherungen abschliessen.
 
-## Andere Versicherungen
-
-### § 54 <a id="art-54"></a>
-
-14
+### § 54 Andere Versicherungen <a id="art-54"></a>
 
 <sup>1</sup> Die Verordnung legt die Personalkategorien fest, für welche eine Berufshaftpflichtversicherung und für welche eine Kautionsversicherung abzuschliessen ist.
 
@@ -490,9 +545,7 @@ Die Mitarbeiterinnen und Mitarbeiter haften dem Kanton und Dritten nach den Best
 
 [^art_56-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
 
-## Auflösung des Arbeitsverhältnisses
-
-### § 57 <a id="art-57"></a>
+### § 57 Auflösung des Arbeitsverhältnisses <a id="art-57"></a>
 
 <sup>1</sup> Die auf Amtsperiode Gewählten können auf ihr Gesuch hin auch während der Amtsperiode mit einer Frist von sechs Monaten auf das Ende eines Monats entlassen werden.
 
@@ -504,11 +557,15 @@ Die Mitarbeiterinnen und Mitarbeiter haften dem Kanton und Dritten nach den Best
 
 ### § 58 Kündigung durch den Kanton <a id="art-58"></a>
 
-<sup>1</sup> Der Kanton kann das Arbeitsverhältnis mit einer auf Amtsperiode gewählten Mitarbeiterin bzw. mit einem auf Amtsperiode gewählten Mitarbeiter kündigen: a. wenn vorgeschriebene Wählbarkeitserfordernisse nicht mehr erfüllt sind; b. wenn die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an der Aufgabenerfüllung verhindert ist.
+<sup>1</sup> Der Kanton kann das Arbeitsverhältnis mit einer auf Amtsperiode gewählten Mitarbeiterin bzw. mit einem auf Amtsperiode gewählten Mitarbeiter kündigen:
+
+a. wenn vorgeschriebene Wählbarkeitserfordernisse nicht mehr erfüllt sind; 15
+
+b. wenn die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an der Aufgabenerfüllung verhindert ist.
 
 <sup>2</sup> Die Kündigungsfrist beträgt sechs Monate auf Ende eines Monats.
 
-<sup>3</sup> Für die Zuständigkeit zur Anordnung der Kündigung sowie für das Beschwerderecht gelten die §§ 60 Absatz 1 und 72 sinngemäss. 15
+<sup>3</sup> Für die Zuständigkeit zur Anordnung der Kündigung sowie für das Beschwerderecht gelten die §§ 60 Absatz 1 und 72 sinngemäss.
 
 ### § 59 Disziplinarverfahren <a id="art-59"></a>
 
@@ -522,25 +579,38 @@ Die Mitarbeiterinnen und Mitarbeiter haften dem Kanton und Dritten nach den Best
 
 ### § 60 Disziplinarbehörden <a id="art-60"></a>
 
-<sup>1</sup> [^art_60-1] Disziplinarbehörden sind: a. der Landrat gegenüber den Präsidentinnen und Präsidenten, Richterinnen und Richtern des Kantonsgerichts sowie gegenüber dem Ombudsman, der Landschreiberin oder dem Landschreiber und der Vorsteherin oder dem Vorsteher der Finanzkontrolle; b. die Geschäftsleitung des Kantonsgerichts gegenüber den Präsidentinnen und Präsidenten, Richterinnen und Richtern der erstinstanzlichen Gerichte und den Friedensrichterinnen und Friedensrichtern sowie gegenüber den Leiterinnen und Leitern der Statthalterämter und des Besonderen Untersuchungsrichteramtes; c. der Regierungsrat gegenüber den Urkundspersonen der Bezirksschreibereien und der Gemeinden sowie gegenüber allen anderen nicht in den Buchstaben a - c genannten Inhaberinnen und Inhabern von Nebenämtern des Kantons.
+<sup>1</sup> [^art_60-1] Disziplinarbehörden sind:
+
+a. der Landrat gegenüber den Präsidentinnen und Präsidenten, Richterinnen und Richtern des Kantonsgerichts sowie gegenüber dem Ombudsman, der Landschreiberin oder dem Landschreiber und der Vorsteherin oder dem Vorsteher der Finanzkontrolle;
+
+b. die Geschäftsleitung des Kantonsgerichts gegenüber den Präsidentinnen und Präsidenten, Richterinnen und Richtern der erstinstanzlichen Gerichte und den Friedensrichterinnen und Friedensrichtern sowie gegenüber den Leiterinnen und Leitern der Statthalterämter und des Besonderen Untersuchungsrichteramtes;
+
+c. der Regierungsrat gegenüber den Notarinnen und Notaren der Gemeinden sowie gegenüber allen anderen nicht in den Buchstaben a - c genannten Inhaberinnen und Inhabern von Nebenämtern des Kantons.[^art_60-2]
 
 <sup>2</sup> Ersatzpersonen der in Absatz 1 genannten Amtsinhaberinnen und Amtsinhaber sind diesen gleichgestellt.
 
 <sup>3</sup> Die Disziplinarbehörde kann eine spezielle Untersuchungskommission mit der Untersuchung beauftragen.
 
 [^art_60-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
+[^art_60-2]: Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
 
-## Disziplinartatbestände
+### § 61 Disziplinartatbestände <a id="art-61"></a>
 
-### § 61 <a id="art-61"></a>
+16
 
-Disziplinartatbestände sind: a. grobe Verletzung der Amtspflicht; b. schuldhaftes, mit den Amtspflichten nicht zu vereinbarendes Verhalten ausser Amt.
+Disziplinartatbestände sind:
 
-## Disziplinarmassnahmen
+a. grobe Verletzung der Amtspflicht;
 
-### § 62 Die Disziplinarmassnahmen sind: 16 <a id="art-62"></a>
+b. schuldhaftes, mit den Amtspflichten nicht zu vereinbarendes Verhalten ausser Amt.
 
-schriftlicher Verweis; b. Amtsenthebung.
+### § 62 Disziplinarmassnahmen <a id="art-62"></a>
+
+Die Disziplinarmassnahmen sind:
+
+a. schriftlicher Verweis;
+
+b. Amtsenthebung.
 
 ## G. Bestimmungen über die kantonalen Nebenämter
 
@@ -548,9 +618,7 @@ schriftlicher Verweis; b. Amtsenthebung.
 
 Nebenämter können ohne Ausschreibung besetzt werden.
 
-## Wahl
-
-### § 64 <a id="art-64"></a>
+### § 64 Wahl <a id="art-64"></a>
 
 Inhaberinnen und Inhaber von Nebenämtern werden durch Volk, Landrat oder Regierungsrat auf Amtsperiode gewählt.
 
@@ -574,15 +642,19 @@ Inhaberinnen und Inhaber von Nebenämtern werden durch Volk, Landrat oder Regier
 
 <sup>1</sup> Die Inhaberin oder der Inhaber eines Nebenamtes kann jederzeit von ihrem bzw. seinem Amt zurücktreten.
 
-<sup>2</sup> Inhaberinnen und Inhaber von Nebenämtern scheiden spätestens auf das Ende des Kalenderjahres, in dem sie das 70. Altersjahr vollenden, aus dem Amt aus.
+<sup>2</sup> Inhaberinnen und Inhaber von Nebenämtern scheiden spätestens auf das Ende 17
 
-## Entlassung durch den Kanton
+des Kalenderjahres, in dem sie das 70. Altersjahr vollenden, aus dem Amt aus.
 
-### § 68 <a id="art-68"></a>
+### § 68 Entlassung durch den Kanton <a id="art-68"></a>
 
-<sup>1</sup> Der Kanton kann die Inhaberin oder den Inhaber eines Nebenamtes während der Amtsperiode entlassen: a. wenn vorgeschriebene Wählbarkeitserfordernisse nicht mehr erfüllt sind; 17
+<sup>1</sup> Der Kanton kann die Inhaberin oder den Inhaber eines Nebenamtes während der Amtsperiode entlassen:
 
-b. wenn die Amtsinhaberin oder der Amtsinhaber längerfristig oder dauernd an der Ausübung des Amtes verhindert ist; c. wenn das Amt aufgehoben wird.
+a. wenn vorgeschriebene Wählbarkeitserfordernisse nicht mehr erfüllt sind;
+
+b. wenn die Amtsinhaberin oder der Amtsinhaber längerfristig oder dauernd an der Ausübung des Amtes verhindert ist;
+
+c. wenn das Amt aufgehoben wird.
 
 <sup>2</sup> Organe der Gemeinden verlieren ihre kantonalen Funktionen nur bei Aufgabe oder Verlust des Gemeindeamtes.
 
@@ -592,51 +664,53 @@ Mit dem Ausscheiden aus dem Amt erlischt der Anspruch auf Leistungen des Kantons
 
 ## H. Rechtspflege
 
-## Anhörung
-
-### § 70 <a id="art-70"></a>
+### § 70 Anhörung <a id="art-70"></a>
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter sind vor Erlass einer sie belastenden Verfügung anzuhören.
 
 <sup>2</sup> Wenn ein sofortiger Entscheid im öffentlichen Interesse notwendig ist, kann er vorläufig gefällt werden. Die Anhörung ist sobald wie möglich nachzuholen.
 
-## Beschwerde gegen Verfügungen der Anstellungsbehörde
+### 2
 
-### § 71[^art_71-1] <a id="art-71"></a>
+#### § 71[^art_71-1] Beschwerde gegen Verfügungen der Anstellungsbehörde <a id="art-71"></a>
 
 <sup>1</sup> Innert 10 Tagen kann Beschwerde erhoben werden
 
-a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Absatz 2; b. beim Ausschuss des Kantonsgerichts gegen Verfügungen der gerichtlichen Anstellungsbehörde sowie des Ombudsman.
+a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Absatz 2;
 
-<sup>2</sup> Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO)[^art_71-2].
+b. beim Ausschuss des Kantonsgerichts gegen Verfügungen der gerichtlichen Anstellungsbehörde sowie des Ombudsman.
 
-<sup>3</sup> Das Beschwerdeverfahren beim Regierungsrat gegen Verfügungen der Anstellungsbehörde ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_71-3] kostenlos.[^art_71-4]
+<sup>2</sup> Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO) .
+
+<sup>3</sup> Das Beschwerdeverfahren beim Regierungsrat gegen Verfügungen der Anstellungsbehörde ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_71-2] kostenlos.[^art_71-3] 18
 
 [^art_71-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
-[^art_71-2]: GS 31.847, SGS 271
-[^art_71-3]: GS 29.677, SGS 175
-[^art_71-4]: Ergänzung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
+[^art_71-2]: GS 29.677, SGS 175
+[^art_71-3]: Ergänzung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 
-### § 72 Beschwerde gegen Entscheide der Disziplinarbehörde[^art_72-1] <a id="art-72"></a>
+## Beschwerde gegen Entscheide der Disziplinarbehörde[^beschwerde_gegen_entscheide_der_diszipli-1]
+
+[^beschwerde_gegen_entscheide_der_diszipli-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
+
+### § 72 <a id="art-72"></a>
 
 <sup>1</sup> Entscheide der Disziplinarbehörde können durch Beschwerde angefochten werden.
 
-<sup>2</sup> [^art_72-2] Beschwerdeinstanz ist der Ausschuss des Kantonsgerichts. Er beurteilt: 18
+<sup>2</sup> [^art_72-1] Beschwerdeinstanz ist der Ausschuss des Kantonsgerichts. Er beurteilt:
 
-Disziplinarentscheide des Landrates und des Regierungsrates; b. Disziplinarentscheide der Geschäftsleitung des Kantonsgerichts.
+a. Disziplinarentscheide des Landrates und des Regierungsrates;
 
-<sup>3</sup> Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO)[^art_72-3] sinngemäss anwendbar.[^art_72-4]
+b. Disziplinarentscheide der Geschäftsleitung des Kantonsgerichts.
+
+<sup>3</sup> Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO[^art_72-2] sinngemäss anwendbar.[^art_72-3]
 
 [^art_72-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
-[^art_72-2]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
-[^art_72-3]: GS 31.847, SGS 271
-[^art_72-4]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
+[^art_72-2]: GS 31.847, SGS 271
+[^art_72-3]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
 
 ## I. Übergangsbestimmungen
 
-## Amtsperiode
-
-### § 73 <a id="art-73"></a>
+### § 73 Amtsperiode <a id="art-73"></a>
 
 Die neue vierjährige Amtsperiode beginnt am 1. April 1998.
 
@@ -654,25 +728,29 @@ I. Gesetz über die Einführung des Zivilgesetzbuches Das Gesetz vom 30. Mai 191
 
 II. Gesetz betreffend die Amtsvormundschaft Das Gesetz vom 19. Juni 1961[^art_75-3] betreffend die Amtsvormundschaft wird wie folgt geändert: ...[^art_75-4]
 
-III. Gesetz über die Jugendstrafrechtspflege Das Gesetz vom 1. Dezember 1980[^art_75-5] über die Jugendstrafrechtspflege wird wie folgt geändert: ...[^art_75-6]
+III. Gesetz über die Jugendstrafrechtspflege 19
 
-IV. Gesetz über die Verfassungs- und Verwaltungsprozessordnung 19
+Das Gesetz vom 1. Dezember 1980[^art_75-5] über die Jugendstrafrechtspflege wird wie folgt geändert: ...[^art_75-6]
 
-Das Gesetz  vom 16. Dezember 1993[^art_75-7] über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...[^art_75-8]
+IV. Gesetz über die Verfassungs- und Verwaltungsprozessordnung Das Gesetz  vom 16. Dezember 1993[^art_75-7] über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...[^art_75-8]
 
 V. Polizeigesetz Das Polizeigesetz vom 28. November 1996[^art_75-9] wird wie folgt geändert: ...[^art_75-10]
 
 VI. Schulgesetz Das Schulgesetz vom 26. April 1979[^art_75-11] wird wie folgt geändert: ...[^art_75-12]
 
-VII. Gesetz über die Berufsbildung Das Gesetz vom 10. Juni 1985[^art_75-13] über die Berufsbildung wird wie folgt geändert: ...[^art_75-14]
+VII. Gesetz über die Berufsbildung Das Gesetz vom 10. Juni 1985[^art_75-13] über die Berufsbildung wird wie folgt geändert:
 
-Gesetz über die Kinder- und Erziehungsheime VIII. Das  Gesetz  vom 24. September 1951[^art_75-15] über die Kinder- und Erziehungsheime wird wie folgt geändert: ...[^art_75-16]
+…[^art_75-14]
 
-IX. Spitalgesetz vom 24. Juni 1976 Das Spitalgesetz vom 24. Juni 1976[^art_75-17] wird wie folgt geändert: ...[^art_75-18]
+VIII. Gesetz über die Kinder- und Erziehungsheime Das  Gesetz  vom 24. September 1951[^art_75-15] über die Kinder- und Erziehungsheime wird wie folgt geändert: ...[^art_75-16]
 
-X. Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) Das Gesetz vom 30. Oktober 1941[^art_75-19] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^art_75-20]
+IX. Spitalgesetz vom 24. Juni 1976
 
-Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) Das Gesetz vom 7. März 1991[^art_75-21] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^art_75-22] 20
+<sup>13</sup> Das Spitalgesetz vom 24. Juni 1976 wird wie folgt geändert: ...[^art_75-17]
+
+X. Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) Das Gesetz vom 30. Oktober 1941[^art_75-18] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^art_75-19] 20
+
+Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) Das Gesetz vom 7. März 1991[^art_75-20] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^art_75-21]
 
 [^art_75-1]: GS 16.104, SGS 211
 [^art_75-2]: GS 32.1024
@@ -690,12 +768,11 @@ Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) Das Gesetz vom
 [^art_75-14]: GS 32.1028
 [^art_75-15]: GS 20.352, SGS 855
 [^art_75-16]: GS 32.1028
-[^art_75-17]: GS 26.187, SGS 930
-[^art_75-18]: GS 32.1029
-[^art_75-19]: GS 18.672, SGS 170
-[^art_75-20]: GS 32.1030
-[^art_75-21]: GS 30.625, SGS 162
-[^art_75-22]: GS 32.1031
+[^art_75-17]: GS 32.1029
+[^art_75-18]: GS 18.672, SGS 170
+[^art_75-19]: GS 32.1030
+[^art_75-20]: GS 30.625, SGS 162
+[^art_75-21]: GS 32.1031
 
 ## L. Schlussbestimmungen
 
@@ -717,6 +794,12 @@ Das Gesetz über den öffentlichen Dienst (Beamtengesetz) vom 5. Juni 1978[^art_
 
 ### § 77 Inkrafttreten <a id="art-77"></a>
 
-Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Regierungsrates in Kraft[^art_77-1].
+Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Regie-
 
-[^art_77-1]: Vom Regierungsrat am 9. Dezember 1997 auf den 1. April 1998 in Kraft gesetzt.
+<sup>5</sup> rungsrates in Kraft .
+
+<sup>2</sup> GS 29.276, SGS 100
+
+<sup>13</sup> GS 26.187, SGS 930
+
+<sup>5</sup> Vom Regierungsrat am 9. Dezember 1997 auf den 1. April 1998 in Kraft gesetzt.
