@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [413.15](413.15%20Kantonsratsbeschluss%20betreffend%20Schaffung%20einer%20H%C3%B6heren%20Fachschule%20Gesundheit.md) | Kantonsratsbeschluss betreffend Schaffung einer Höheren Fachschule Gesundheit |  | 2005-08-01 | 2005-08-01 |
 | [413.152](413.152%20Verordnung%20%C3%BCber%20die%20Berufsschule%20f%C3%BCr%20Gesundheits-%20und%20Krankenpflege%20Zug.md) | Verordnung über die Berufsschule für Gesundheits- und Krankenpflege Zug |  | 2007-06-23 | 2007-06-23 |
 | [413.16](413.16%20Reglement%20%C3%BCber%20die%20Schreiner-Technikerschule%20Zug%20%28Reglement%20STZ%29.md) | Reglement über die Schreiner-Technikerschule Zug | Reglement STZ | 2002-01-01 | 2002-01-01 |
+| [413.30](413.30%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BSFV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BSFV) | Berufsfachschulvereinbarung, BSFV | 2007-08-01 | 2007-08-01 ([ZG 2026/039](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3273/pdf_file)) |
 | [413.41](413.41%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |  | 1992-01-30 | 1992-02-07 |
 | [413.14-A1](413.14-A1%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Wirtschaft%20%28Anhang%2C%20Reglement%20HFW%29.md) | Reglement über die Höhere Fachschule für Wirtschaft (Anhang) | Reglement HFW | 2002-01-01 | 2002-01-01 |
 | [413.41-A1](413.41-A1%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28Anhang%201%20%E2%80%A6.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (Anhang 1: Beiträge der Stiftungsmitglieder an die Baukosten) |  | 1992-02-07 | 1992-02-07 |
