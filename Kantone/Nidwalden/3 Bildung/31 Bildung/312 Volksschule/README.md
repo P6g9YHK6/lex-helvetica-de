@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [312.1](312.1%20Gesetz%20%C3%BCber%20die%20Volksschule%20%28Volksschulgesetz%29.md) | Gesetz über die Volksschule | Volksschulgesetz | 2002-08-01 | 2002-08-01 |
-| [312.11](312.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Volksschule%20%28Volksschulverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Volksschule | Volksschulverordnung | 2005-09-01 | 2005-09-01 |
+| [312.11](312.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Volksschule%20%28Volksschulverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Volksschule | Volksschulverordnung | 2005-09-01 | 2007-08-01 |
 | [312.14](312.14%20Vollzugsverordnung%20zum%20Volksschulgesetz%20betreffend%20die%20Leistung%20von%20Baubeitr%C3%A4gen%20%28Schulbauverordnung%29.md) | Vollzugsverordnung zum Volksschulgesetz betreffend die Leistung von Baubeiträgen | Schulbauverordnung | 2003-08-01 | 2003-08-01 |
 | [312.15](312.15%20Vollzugsverordnung%20%C3%BCber%20die%20Organisation%E2%80%A6%20%28Schulverordnung%20Heilp%C3%A4dagogische%20Schule%29.md) | Vollzugsverordnung über die Organisation der Heilpädagogischen Schule | Schulverordnung Heilpädagogische Schule | 2001-09-15 | 2001-09-15 |
 | [312.17](312.17%20Reglement%20%C3%BCber%20die%20Aufgaben%20und%20die%20Organisation%20der%20Einf%C3%BChrungsklassen%20%28Einf%C3%BChrungsklassenreglement%29.md) | Reglement über die Aufgaben und die Organisation der Einführungsklassen | Einführungsklassenreglement | 1993-08-01 | 1993-08-01 |
