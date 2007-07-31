@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,5 @@
 | [IV B/4/4](IV%20B-4-4%20Aufnahmereglement%20der%20Kantonsschule.md) | Aufnahmereglement der Kantonsschule |  | 2005-01-01 | 2006-04-01 |
 | [IV B/4/5](IV%20B-4-5%20Reglement%20f%C3%BCr%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20der%20Kantonsschule%20Glarus%20%28Maturit%C3%A4tsreglement%29.md) | Reglement für die Maturitätsprüfungen an der Kantonsschule Glarus | Maturitätsreglement | 1996-08-01 | 1996-08-01 |
 | [IV B/4/5/1](IV%20B-4-5-1%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%3B%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement; MAR | 1995-08-01 | 1995-08-01 |
-| [IV B/4/5/2](IV%20B-4-5-2%20Ausf%C3%BChrungsbestimmungen%20zum%20Maturit%C3%A4tsreglement.md) | Ausführungsbestimmungen zum Maturitätsreglement |  | 1998-08-01 | 1998-08-01 |
 | [IV B/4/7](IV%20B-4-7%20Reglement%20%C3%BCber%20die%20Behandlung%20der%20Schulvers%C3%A4umnisse%E2%80%A6%20%28Absenzenverordnung%20Kantonsschule%29.md) | Reglement über die Behandlung der Schulversäumnisse an der Kantonsschule | Absenzenverordnung Kantonsschule | 2003-08-01 | 2003-08-01 |
 | [IV B/4/8](IV%20B-4-8%20Verordnung%20%C3%BCber%20die%20Promotion%20an%20der%20Fachmittelschule.md) | Verordnung über die Promotion an der Fachmittelschule |  | 2004-08-01 | 2004-08-01 |
