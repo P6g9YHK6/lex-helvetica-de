@@ -4,101 +4,187 @@ nr: "501"
 title: "Gesetz zur Förderung der Standortqualität"
 short: "Standortförderungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/501"
-version_date: "1993-01-11"
+version_date: "2007-08-01"
 type: "Gesetz"
 adopted: "2007-04-19"
 in_force_since: "1993-01-11"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1 2
+# Gesetz zur Förderung der Wirtschaft
 
-# Wirtschaftsförderungsgesetz § 4 Mittel
+(Wirtschaftsförderungsgesetz)
 
-<sup>1</sup> Zur Erreichung der Ziele dieses Gesetzes wird ein Fonds für die Wirtschaftsförderung geschaffen.
+Vom 19.04.2007 (Stand 01.08.2007)
 
-<sup>2</sup> Dieser Fonds wird zunächst mit einer Summe von 10 Millionen Franken, die Vom 28. Januar 1980<sup>1</sup> dem kantonalen Krisenfonds entnommen wird, dotiert.
+Der Landrat des Kantons Basel-Landschaft,
 
-<sup>3</sup> Er kann in der Folge durch jährliche Zuwendungen aus den nicht zweckgebundenen Erträgen des Salzregals und dem der Staatskasse zukommenden Anteil am Reingewinn der Basellandschaftlichen Kantonalbank von maximal je 500 000 Franken bis zu einem Bestand von total 20 Millionen Franken geäufnet GS 27.483 werden.
+gestützt auf § 63 Absatz 1 und § 121 der Kantonsverfassung vom 17. Mai 1984[^preamble-1],
 
-<sup>4</sup> Erweist sich dieser Betrag als nicht ausreichend, so ist der Landrat befugt, den Fonds aus allgemeinen Staatsmitteln zu erhöhen. Ein solcher Beschluss unter- Der Landrat des Kantons Basel-Landschaft, gestützt auf § 38 der Staatsverfassteht dem fakultativen Finanzreferendum. sung, beschliesst:
+beschliesst:[^preamble-2]
 
-## § 5 Verwendung der Mittel <a id="art-5"></a>
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
+[^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. Juni 2007.
 
-## § 1 Zweck <a id="art-1"></a>
+## 1 Geltungsbereich
 
-<sup>1</sup> Der Kanton kann mit Hilfe dieses Fonds folgende Massnahmen treffen: Der Kanton trifft Massnahmen zur Förderung einer ausgewogenen wirtschaftli-
+### § 1 Grundsätze <a id="art-1"></a>
 
-| chen Entwicklung und zur Erhaltung einer vielseitigen Wirtschaftsstruktur in | a. | Verbürgung von Bankkrediten, |
-|---|---|---|
+<sup>1</sup> Der Kanton fördert zusammen mit den Gemeinden die volkswirtschaftliche Entwicklung mit dem Ziel, die Leistungs- und Wettbewerbsfähigkeit der Wirtschaft mit geeigneten Massnahmen zu stärken und damit bestehende Arbeitsplätze zu sichern und neue zu schaffen.
 
-seinem Gebiet. Den Belangen der Landwirtschaft, der Raumplanung und des b. Gewährung von Zinsverbilligungen, Umweltschutzes ist dabei Rechnung zu tragen. c. Erwerb und Abtretung von Grundeigentum oder sonstigen Rechten an Grund und Boden an bauwillige Unternehmen zu günstigen Bedingungen sowie
+<sup>2</sup> Er setzt sich in allen Bereichen seiner Zuständigkeit für nachhaltige Rahmenbedingungen ein, welche der Standortqualität förderlich sind.
 
-## § 2 <a id="art-2"></a>
+<sup>3</sup> Der Regierungsrat sorgt für eine institutionalisierte interdirektionale, überregionale und kommunale Koordination und Vernetzung der verschiedenen staatlichen Aufgaben im Hinblick auf die Förderung der wirtschaftlichen Entwicklung und der Standortqualität.
 
-Subsidiarität finanzielle Unterstützung der Gemeinden bei entsprechenden Transaktionen.
+<sup>4</sup> Die Massnahmen dieses Gesetzes dürfen nicht zu Wettbewerbsverzerrungen führen.
 
-| Massnahmen im Sinne von § 1 können getroffen werden, wenn die Vorkehren der | d. | Gewährung von Beiträgen zugunsten bauwilliger Unternehmen an die Er- |
-|---|---|---|
-| privaten Wirtschaft nicht ausreichen und wenn damit die Anpassung an den | schliessungskosten von Gewerbe- und Industrieland, sofern eine angemes- |
-| Strukturwandel erleichtert und gefördert wird. | sene Beteiligung der interessierten Gemeinden gewährleistet ist. |
-| e. | Finanzierung flankierender Massnahmen im Sinne der kantonalen Wirt- |
+## 2 Massnahmen
 
-schaftsförderung.
+### § 2 Wirtschafts- und standortpolitische Massnahmen <a id="art-2"></a>
 
-## § 3 Ziele <a id="art-3"></a>
+<sup>1</sup> Der Kanton kann im Rahmen seiner Wirtschafts- und Standortpolitik insbesondere Massnahmen ergreifen zur:
 
-<sup>2</sup> Der Kanton kann zudem Leistungen aus den Mitteln dieses Fonds erbringen
+- a. Unterstützung von einzelbetrieblichen oder betriebsübergreifenden Projekten und Vorhaben, welche zu einer Verbesserung der Wettbewerbsfähigkeit einer Unternehmung, einer Gruppierung oder einer Branche oder zur Verbesserung der Standortqualität führen;
+- b. Ansiedlung von wertschöpfungsintensiven und wachstumsfähigen Unternehmen;
+- c. Beobachtung und Analyse der Wirtschaftsentwicklung;
+- d. Schaffung neuer Lehrstellen und Lehrbetriebsverbünde sowie zur Steigerung der Attraktivität der Berufslehre;
+- e. Förderung der Vereinbarkeit von Familie und Beruf;
+- f. Verbesserung der Wahrnehmung und des Bekanntheitsgrades der Wirtschaftsregion im In- und Ausland.
 
-<sup>1</sup> Mit den Förderungsmassnahmen sollen in erster Linie neue Arbeitsplätze ge- und Bürgschaften stellen, soweit davon Bundesleistungen im Geltungsbereich schaffen und die Zukunftsaussichten bestehender Arbeitsplätze verbessert werdieses Gesetzes abhängig gemacht werden. den, um so weit als möglich einen Zustand der Vollbeschäftigung im Kanton zu gewährleisten. <sup>2bis</sup> Um die Konjunktur zu beleben, kann der Kanton in Zeiten der Rezession Mittel aus diesem Fonds an Investitionen leisten, die im Kanton getätigt werden und
+### § 3 Einzelbetriebliche Massnahmen <a id="art-3"></a>
 
-<sup>2</sup> Insbesondere können Massnahmen ergriffen werden mit dem Ziel: dem Energiesparen oder der Substitution nicht erneuerbarer Energien dienen. a. durch Unterstützung von konkreten Innovations-, Diversifikations- und For- Der Landrat legt die Höhe der Beiträge fest, die für diese Zwecke verwendet werschungsprojekten lebensfähige Unternehmen zu erhalten, deren Existenz für den dürfen, und bestimmt den Zeitraum, während dem solche Beiträge zugesproden Kanton, eine Region oder eine Gemeinde wichtig ist, chen werden können. Dabei darf der Fonds nicht unter 8 Millionen Franken absinb. neue Unternehmen der Industrie, des Gewerbes und des Dienstleistungssekken.<sup>1</sup> tors anzusiedeln.
+<sup>1</sup> Einzelbetriebliche Massnahmen umfassen insbesondere die:
 
-<sup>3</sup> Der Kanton kann sich aus den Mitteln dieses Fonds ausnahmsweise und vor-
+- a. einfache Verbürgung von Bankkrediten während maximal 5 Jahren;
+- b. Finanzierung von Projekten, welche den Zugang zu neuen Technologien und zu Auslandmärkten schaffen;
+- c. Finanzierung von konkreten Innovations- oder Transformationsprojekten von zukunftsfähigen Unternehmen, deren Existenz für den Kanton, die Gemeinden oder die Region wichtig sind.
 
-<sup>3</sup> Die Massnahmen dürfen nicht zu Wettbewerbsverzerrungen führen. übergehend an Unternehmen beteiligen, wenn dies für die Volkswirtschaft des Kantons von besonderer Bedeutung ist.
+<sup>2</sup> Einzelbetriebliche Massnahmen können getroffen werden, wenn:
 
-In der Volksabstimmung vom 8. Juni 1980 angenommen. <sup>Ergänzung vom 11. Januar 1993 (GS 31.259), in Kraft seit 11. Januar 1993.</sup>
+- a. das Vorhaben von erheblicher volkswirtschaftlicher Bedeutung für den Kanton, die Gemeinden oder die Region ist; und
+- b. damit die Zukunftsaussichten bestehender Arbeitsplätze verbessert oder neue Arbeitsplätze geschaffen werden; und
+- c. die eigenen Anstrengungen und Vorkehrungen der privaten Wirtschaft nicht ausreichen.
 
-50 - 1.8.1993 3 4
+<sup>3</sup> Die finanzielle Unterstützung wird in einer Vereinbarung geregelt und darf in der Regel 25% der Investitions- oder 50% der Projektkosten nicht überschreiten.
 
-| 4 Beteiligungen nach Absatz 3 unterstehen der Zuständigkeit des Landrates | § 12 | Inkrafttreten |
-|---|---|---|
+<sup>4</sup> Finanzierungsbeiträge sind zurückzuzahlen, falls der Betrieb oder dessen Sitz innert 10 Jahren ganz oder teilweise ausserhalb des Kantons verlegt oder aufgehoben wird.
 
-gemäss § 11<sup>bis</sup> Absatz 2 der Staatsverfassung. Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.<sup>1</sup>
+<sup>5</sup> Der Regierungsrat ist ermächtigt, die Rückzahlung ganz oder teilweise zu erlassen, wenn es besondere Verhältnisse aus volkswirtschaftlichen Gründen erfordern.
 
-## § 6 Weitere Massnahmen <a id="art-6"></a>
+### § 4 Kooperationen <a id="art-4"></a>
 
-<sup>1</sup> Nach Massgabe des Steuer- und Finanzgesetzes<sup>1</sup> können neuen Unternehmen Steuererleichterungen gewährt werden.
+<sup>1</sup> Der Kanton arbeitet mit Organisationen des Bundes, anderer Kantone und Regionen sowie mit Gemeinden, Sozialpartnern, Wirtschaftsverbänden und mit anderen öffentlichen und privaten Institutionen sowie mit Unternehmen im In- und Ausland zusammen.
 
-<sup>2</sup> Unternehmen kann zur Erfüllung baugesetzlicher Auflagen ein angemessener Aufschub bewilligt werden.
+<sup>2</sup> Er kann Aufgaben mit einem Leistungsauftrag für eine bestimmte Zeit ganz oder teilweise übertragen, insbesondere an:
 
-<sup>3</sup> Bei der Vergebung öffentlicher Arbeiten und Aufträge berücksichtigt der Kanton die Lage auf dem kantonalen Arbeitsmarkt.
+- a. Wissens- und Technologietransferstellen;
+- b. Wirtschaftsverbände;
+- c. regionale und überregionale Organisationen.
 
-<sup>4</sup> Die lnvestitionspolitik des Kantons trägt der Lage auf dem kantonalen Arbeitsmarkt Rechnung.
+## 3 Wirtschaftsförderungsfonds
 
-## § 7 Anspruch <a id="art-7"></a>
+### § 5 Fondsfinanzierung <a id="art-5"></a>
 
-Es besteht kein Rechtsanspruch auf Gewährung der in diesem Gesetz vorgesehenen Hilfeleistungen. Diese können zudem an Bedingungen und Sicherheiten geknüpft werden.
+<sup>1</sup> Zur Finanzierung der in diesem Gesetz vorgesehenen Förderungs- und Unterstützungsmassnahmen besteht ein Fonds für die Wirtschaftsförderung.
 
-## § 8 Arbeitsmarkt <a id="art-8"></a>
+<sup>2</sup> Er wird aus den Mitteln des kantonalen Finanzhaushaltes auf maximal CHF 20 Millionen aufgestockt.
 
-Für die Weiterbildung, Umschulung und Wiedereingliederung von Arbeitskräften, die arbeitslos oder von Arbeitslosigkeit bedroht sind, gelten die einschlägigen Vorschriften des Bundes und des Kantons, insbesondere die kantonale Einführungsgesetzgebung zum Bundesgesetz über die Arbeitslosenversicherung.
+<sup>3</sup> Der Fonds wird in der Folge jährlich mit einem Betrag in der Höhe von CHF 1 Million aus dem der Staatskasse zufallenden Anteil am Reingewinn der Basellandschaftlichen Kantonalbank geäufnet.
 
-## § 9 Konsultativkommission <a id="art-9"></a>
+<sup>4</sup> Das Fondsvermögen ist jährlich zu marktüblichen Konditionen zu verzinsen. Der daraus hervorgehende Zinsertrag ist dem Fonds gutzuschreiben.
 
-<sup>1</sup> Der Regierungsrat wählt eine Konsultativkommission, die ihm als beratendes Organ bei der Durchführung des Gesetzes zur Seite steht.
+<sup>5</sup> Das Fondsvermögen darf eine Untergrenze von CHF 5 Millionen nicht unterschreiten.
 
-<sup>2</sup> Diese Kommission setzt sich aus je 3 Vertretern der Arbeitgeber, der Arbeitnehmer und des Kantons zusammen.
+<sup>6</sup> Der Gesamtbetrag der eingegangenen Bürgschaften darf in der Regel CHF 10 Millionen nicht übersteigen.
 
-## § 10 Ausführung des Gesetzes <a id="art-10"></a>
+<sup>7</sup> Erweisen sich die Mittel des Fonds als nicht ausreichend, ist der Landrat befugt, den Fonds aus den Mitteln des kantonalen Finanzhaushaltes zu erhöhen. Ein solcher Beschluss untersteht dem fakultativen Finanzreferendum.
 
-Der Landrat erlässt die Ausführungsbestimmungen zu diesem Gesetz.
+### § 6 Mittelverwendung <a id="art-6"></a>
 
-## § 11 Aufhebung bisherigen Rechts <a id="art-11"></a>
+<sup>1</sup> Der Kanton kann aus dem Wirtschaftsförderungsfonds in Ergänzung zu den Massnahmen in § 2, § 3 und § 4 Beiträge leisten, insbesondere an:
 
-Das Gesetz vom 7. November 1946<sup>2</sup> über die Schaffung eines Amtes für Gewerbe, Handel und Industrie wird aufgehoben.
+- a. die Erarbeitung von Studien und Konzepten;
+- b. Institutionen und regionale Organisationen, welche sich mit Standortförderung und Standortentwicklung befassen;
+- c. überbetriebliche Kooperations- und Gemeinschaftsprojekte;
+- d. die Finanzierung flankierender Massnahmen im Sinne der kantonalen Wirtschaftsförderung.
 
-GS 25.427, SGS 331 GS 19.484 <sup>Durch LRB vom 26. Juni 1980 auf den 1. Juli 1980 in Kraft gesetzt.</sup>
+### § 7 Leistungsanspruch <a id="art-7"></a>
 
-50 - 1.8.1993
+<sup>1</sup> Es besteht kein Rechtsanspruch auf Gewährung der in diesem Gesetz vorgesehenen Förderungs- oder Unterstützungsleistungen. Diese können zudem an Bedingungen und Sicherheiten geknüpft werden.
+
+## 4 Organisation und Zuständigkeit
+
+### § 8 Wirtschaftsförderungskommission <a id="art-8"></a>
+
+<sup>1</sup> Der Regierungsrat wählt eine Wirtschaftsförderungskommission, die ihm beim Vollzug dieses Gesetzes unterstützend zur Seite steht.
+
+<sup>2</sup> Sie umfasst 9 Personen und besteht aus jeweils gleich vielen Vertreterinnen und Vertretern der kantonalen Verwaltung sowie der Arbeitgeber- und der Arbeitnehmerorganisationen.
+
+<sup>3</sup> Mitglieder treten in den Ausstand, wenn Gesuche von Personen, Betrieben oder Institutionen behandelt werden, mit denen sie persönlich oder wirtschaftlich verbunden sind.
+
+<sup>4</sup> Die Sitzungen der Kommission und deren Protokolle sind nicht öffentlich.
+
+<sup>5</sup> Die Mitglieder der Kommission sind zur Verschwiegenheit über Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind.
+
+### § 9 Zuständigkeit der Kommission <a id="art-9"></a>
+
+<sup>1</sup> Der Wirtschaftsförderungskommission sind vorgängig sämtliche ausgabenwirksamen Vollzugsmassnahmen zur Beurteilung zu unterbreiten und die erforderlichen Entscheidungsgrundlagen zugänglich zu machen.
+
+<sup>2</sup> Sie kann zu den Geschäften Vertreter und Vertreterinnen der Gesuchsteller sowie sachverständige Personen aus der Wirtschaft, der Wissenschaft, den Behörden und den Verbänden zur Anhörung einladen.
+
+<sup>3</sup> Sie entscheidet selbständig und abschliessend pro Einzelfall über:
+
+- a. die Gewährung einfacher Bürgschaften bis zu einer Summe in der Höhe von CHF 1 Million;
+- b. die Vergabe von Beiträgen bis maximal CHF 50'000.
+
+<sup>4</sup> Bei einfachen Bürgschaften und Beiträgen, die die in Absatz 3 aufgeführten Höchstbeträge übersteigen, stellt sie Antrag an den Regierungsrat.
+
+### § 10 Beratungs- und Koordinationsstelle <a id="art-10"></a>
+
+<sup>1</sup> Der Kanton führt eine Fachstelle für die Wirtschaftsförderung.
+
+<sup>2</sup> Sie ist Anlauf-, Informations-, Beratungs- und Koordinationsstelle für die Anliegen der Wirtschaft und sorgt für die Vermittlung von Auskünften sowie Kontakten im Zusammenhang mit Fragen der Wirtschaftsförderung.
+
+<sup>3</sup> Ihr obliegen alle administrativen Aufgaben, die sich aus der Umsetzung dieses Gesetzes ergeben.
+
+<sup>4</sup> Sie arbeitet mit den regionalen und kommunalen Wirtschaftsförderungsstellen zusammen.
+
+### § 11 Einreichung von Gesuchen <a id="art-11"></a>
+
+<sup>1</sup> Gesuche sind an die Wirtschaftsförderungsstelle zu richten.
+
+<sup>2</sup> Die Gesuchsteller sind verpflichtet, alle zur Beurteilung notwendigen Auskünfte zu erteilen und insbesondere der Wirtschaftsförderungskommission Einsicht in die Geschäftsbücher und andere Unterlagen zu gewähren.
+
+<sup>3</sup> Im Falle der Verletzung der Auskunftspflicht, trügerischer Auskünfte, des Verschweigens von Tatsachen oder der Irreführung wird die Zusicherung oder Gewährung der Unterstützung sofort rückgängig gemacht. Bereits erfolgte Leistungen sind zurückzuzahlen. Die strafrechtliche Verfolgung bleibt vorbehalten.
+
+## 5 Übergangs- und Schlussbestimmungen
+
+### § 12 Aufhebung bisherigen Rechts <a id="art-12"></a>
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a. Das Wirtschaftsförderungsgesetz vom 28. Januar 1980[^art_12-1].
+- b. Das Wirtschaftsförderungsdekret vom 28. Januar 1980[^art_12-2].
+
+[^art_12-1]: GS 27.483, SGS 501
+[^art_12-2]: GS 27.486, SGS 501.1
+
+### § 13 Übergangsbestimmungen <a id="art-13"></a>
+
+<sup>1</sup> Dieses Gesetz findet auch auf Verfahren Anwendung, die im Zeitpunkt des In-Kraft-Tretens bereits hängig sind.
+
+<sup>2</sup> Für Beiträge, die nach altem Recht zugesprochen worden sind, gelten weiterhin die Bestimmungen des Wirtschaftsförderungsgesetzes vom 28. Januar 1980[^art_13-1].
+
+[^art_13-1]: GS 27.483
+
+### § 14 Inkrafttreten <a id="art-14"></a>
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.[^art_14-1]
+
+[^art_14-1]: Vom Regierungsrat am 26. Juni 2007 auf den 1. August 2007 in Kraft gesetzt.
+
+GS 36.0140
+
+## Anhänge
+
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4031)
