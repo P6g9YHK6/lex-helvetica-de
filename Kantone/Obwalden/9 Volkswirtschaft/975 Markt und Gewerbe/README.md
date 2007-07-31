@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [975.1](975.1%20Gesetz%20%C3%BCber%20das%20Markt-%20und%20Reisendengewerbe%20sowie%E2%80%A6%20%28Markt-%20und%20Reisendengewerbegesetz%29.md) | Gesetz über das Markt- und Reisendengewerbe sowie die Geschicklichkeits- und Glücksspiele | Markt- und Reisendengewerbegesetz | 2005-04-01 | 2007-01-01 |
+| [975.1](975.1%20Gesetz%20%C3%BCber%20das%20Markt-%20und%20Reisendengewerbe%20sowie%E2%80%A6%20%28Markt-%20und%20Reisendengewerbegesetz%29.md) | Gesetz über das Markt- und Reisendengewerbe sowie die Geschicklichkeits- und Glücksspiele | Markt- und Reisendengewerbegesetz | 2005-04-01 | 2007-08-01 ([OW OGS 2007, 013 - ABl 2007, 420](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/946/pdf_file)) |
 | [975.11](975.11%20Verordnung%20zum%20Markt-%20und%20Reisendengewerbegesetz.md) | Verordnung zum Markt- und Reisendengewerbegesetz |  | 2005-04-01 | 2005-04-01 |
 | [975.111](975.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20von%20Geschicklichkeitsspielautomaten%20und%20von%20Spiellokalen.md) | Ausführungsbestimmungen über die Gebühren von Geschicklichkeitsspielautomaten und von Spiellokalen |  | 2005-04-01 | 2005-04-01 |
 | [975.2](975.2%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20%28Ruhetagsgesetz%29.md) | Gesetz über die öffentlichen Ruhetage | Ruhetagsgesetz | 2005-07-01 | 2007-07-01 |
