@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,4 @@
 | [10.1447](10.1447%20Reglement%20%C3%BCber%20die%20p%C3%A4dagogische%20Schulleitung.md) | Reglement über die pädagogische Schulleitung |  | 2001-01-01 | 2001-01-01 |
 | [10.1451](10.1451%20Vorschriften%20%C3%BCber%20die%20Erziehung%20und%20F%C3%B6rderung%20der%20Volkssch%C3%BCler.md) | Vorschriften über die Erziehung und Förderung der Volksschüler |  | 2004-08-01 | 2004-08-01 |
 | [10.1462](10.1462%20Verordnung%20%C3%BCber%20den%20freiwilligen%20Musikunterricht%20an%20der%20Volksschule%20%28VMV%29.md) | Verordnung über den freiwilligen Musikunterricht an der Volksschule | VMV | 1998-08-01 | 2006-08-01 |
-| [10.1465](10.1465%20Verordnung%20%C3%BCber%20die%20Kostenpflicht%20f%C3%BCr%20Hilfs-%20und%20Werkschulen.md) | Verordnung über die Kostenpflicht für Hilfs- und Werkschulen |  | 1992-01-01 | 1992-01-01 |
 | [10.1467](10.1467%20Reglement%20%C3%BCber%20die%20Absenzen%20und%20Beurlaubungen%20f%C3%BCr%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler.md) | Reglement über die Absenzen und Beurlaubungen für Schülerinnen und Schüler |  | 2000-08-01 | 2000-08-01 |
