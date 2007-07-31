@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [440](440%20Reglement%20%C3%BCber%20die%20Aufnahme%2C%20die%20Promotion%20und%20die%20Diplompr%C3%BCfungen%20an%20den%20Wirtschaftsmittelschulen%E2%80%A6.md) | Reglement über die Aufnahme, die Promotion und die Diplomprüfungen an den Wirtschaftsmittelschulen des Kantons Luzern |  | 2007-08-01 | 2007-08-01 |
 | [630](630%20Gesetz%20betreffend%20die%20Erbschaftssteuern%20%28EStG%29.md) | Gesetz betreffend die Erbschaftssteuern | EStG | 2002-01-01 | 2007-07-01 |
 | [631](631%20Verordnung%20%C3%BCber%20die%20Vollziehung%20des%20Gesetzes%20betreffend%20die%20Erbschaftssteuern.md) | Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern |  | 2001-01-01 | 2003-07-01 |
 | [632](632%20Verordnung%20betreffend%20Mitteilung%20von%20Erbschaftsf%C3%A4llen.md) | Verordnung betreffend Mitteilung von Erbschaftsfällen |  | 1910-01-01 | 1910-01-01 |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,5 @@
 | [406](406%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderangebote%20der%20Volksschule.md) | Verordnung über die Förderangebote der Volksschule |  | 2005-08-01 | 2005-08-01 |
 | [408](408%20Verordnung%20%C3%BCber%20die%20Schuldienste.md) | Verordnung über die Schuldienste |  | 2003-01-01 | 2003-01-01 |
 | [409](409%20Verordnung%20%C3%BCber%20die%20Sonderschulung.md) | Verordnung über die Sonderschulung |  | 2005-08-01 | 2005-08-01 |
+| [405a](405a%20Verordnung%20%C3%BCber%20die%20Beurteilung%20der%20Lernenden%20in%20der%20Volksschule.md) | Verordnung über die Beurteilung der Lernenden in der Volksschule |  | 2007-08-01 | 2007-08-01 |
+| [405b](405b%20Verordnung%20%C3%BCber%20die%20%C3%9Cbertrittsverfahren%20in%20der%20Volksschule.md) | Verordnung über die Übertrittsverfahren in der Volksschule |  | 2007-08-01 | 2007-08-01 |
