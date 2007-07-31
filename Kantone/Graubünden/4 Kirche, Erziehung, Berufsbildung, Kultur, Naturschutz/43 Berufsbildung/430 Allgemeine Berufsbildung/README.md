@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [430.000](430.000%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20und%20weiterf%C3%BChrende%20Bildungsangebote%20%28BwBG%29.md) | Gesetz über die Berufsbildung und weiterführende Bildungsangebote | BwBG | 2004-08-15 | 2007-01-01 |
+| [430.000](430.000%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20und%20weiterf%C3%BChrende%20Bildungsangebote%20%28BwBG%29.md) | Gesetz über die Berufsbildung und weiterführende Bildungsangebote | BwBG | 2004-08-15 | 2007-08-01 |
 | [430.010](430.010%20Vollziehungsverordnung%20zum%20kantonalen%20Berufsbildungsgesetz.md) | Vollziehungsverordnung zum kantonalen Berufsbildungsgesetz |  | 2000-03-27 | 2000-03-27 |
 | [430.015](430.015%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t.md) | Verordnung über die Berufsmaturität |  | 2004-08-15 | 2004-08-15 |
 | [430.020](430.020%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Amt%20f%C3%BCr%20Berufsbildung.md) | Gebührenverordnung für das Amt für Berufsbildung |  | 1998-10-27 | 1998-10-27 |
