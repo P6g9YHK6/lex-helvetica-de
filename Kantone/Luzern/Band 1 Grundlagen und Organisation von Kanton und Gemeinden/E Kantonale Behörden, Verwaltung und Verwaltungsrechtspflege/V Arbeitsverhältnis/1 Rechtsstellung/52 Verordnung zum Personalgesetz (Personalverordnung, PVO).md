@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2007-07-01"
+version_date: "2007-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -855,7 +855,7 @@ Für die Festsetzung der Besoldung der Lehrpersonen und der Fachpersonen der sch
 
 <sup>3</sup> Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. <sup>23</sup>
 
-<sup>4</sup> Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen vom 23. März 1999 <sup>24</sup>  , darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. <sup>23</sup>
+<sup>4</sup> Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai  2005 <sup>24</sup>  , darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. <sup>24a</sup>
 
 ## § 80 <sup>Entlastungen</sup> <a id="art-80"></a>
 
@@ -967,6 +967,8 @@ Der Staatsschreiber: Viktor Baumeler * G 2002 342; Abkürzung PVO
 
 24 SRL Nr. 74
 
+24a Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
+
 25 SRL Nr. 497
 
 26 SRL Nr. 854a
@@ -989,11 +991,11 @@ Die wöchentliche Unterrichtsverpflichtung beträgt für
 - Lehrpersonen für die Primarstufe 29 Lektionen zu 45 (inkl. Lehrpersonen für die Minuten Kleinklassen und Sonderschulen)
 - Lehrpersonen für die Sekundarstufe 28 Lektionen zu 45 I (inkl. Lehrpersonen für die Werk- Minuten und Sonderschulen)
 - Lehrpersonen für das Fach Sport 29 Lektionen zu 45 Minuten
-- Lehrpersonen in Halbklassen-, 29 Lektionen zu 45 Minuten <sup>2</sup>
+- Lehrpersonen in 29 Lektionen zu 45 Minuten <sup>2</sup>
 
-Gruppen- und Einzelunterricht für die Fächer Technisches Gestalten und Hauswirtschaft
+Halbklassenunterricht für die Fächer Technisches Gestalten und Hauswirtschaft
 
-- Lehrpersonen in Halbklassen-, 29 Lektionen zu 45 Gruppen- und Einzelunterricht Minuten
+- Lehrpersonen in Gruppen- und 29 Lektionen zu 45 Einzelunterricht Minuten <sup>2</sup>
 - Lehrpersonen für Integrative 29 Lektionen zu 45 Förderung auf Primar- und Minuten Kindergartenstufe und auf Sekundarstufe I
 - Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.
 
@@ -1016,18 +1018,21 @@ C. Kantonale Schulen der Sekundarstufe II 4
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
 - Lehrpersonen in den Fächern 33<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Instrumentalunterricht und Minuten Sologesang an Gymnasien
-- Lehrpersonen in den Fächern 31<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Instrumentalunterricht und Minuten Sologesang an Seminaren, an Gymnasien mit Schwerpunkt-, Ergänzungs- oder Grundlagenfach Musik im Hinblick auf die Musikmatura
-- Lehrpersonen für den Unterricht in 27<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Brückenangeboten Minuten
+- Lehrpersonen in den Fächern 31<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Instrumentalunterricht und Minuten <sup>5</sup> Sologesang an Gymnasien mit Schwerpunkt-, Ergänzungs- oder Grundlagenfach Musik im Hinblick auf die Musikmatura
+- Lehrpersonen für den Unterricht in 28 Lektionen zu 45 Minuten <sup>5</sup>
+
+Brückenangeboten
+
 - Lehrpersonen für das Fach Sport an 25<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Gymnasien, Fachmittelschulen und Minuten Berufsfachschulen
-- Lehrpersonen für die Fächer Sport 24<sup>1</sup>/<sup>2</sup> Lektionen zu 45 und Werken an Seminaren Minuten
+- 5. Strich <sup>5</sup>
 - Lehrpersonen an Berufsfachschulen 24<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten
 - Lehrpersonen an 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Berufsmittelschulen Minuten
 - Lehrpersonen an Fachmittelschulen 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten
 - Lehrpersonen an Gymnasien 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten
-- Lehrpersonen an Seminaren für 22<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Primarlehrpersonen Minuten
-- Lehrpersonen an der 20<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Maturitätsschule für Erwachsene Minuten Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
+- 10. Strich <sup>5</sup>
+- Lehrpersonen an der 20<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Maturitätsschule für Erwachsene Minuten
 
-D. Kantonale Schulen der Tertiärstufe
+Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest. D. Kantonale Schulen der Tertiärstufe
 
 Tertiärschulen im Nichthochschulbereich
 
@@ -1047,11 +1052,13 @@ Der Leistungsauftrag der Professorinnen und Professoren umfasst die Elemente Leh
 
 <sup>1</sup> Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
 
-<sup>2</sup> Eingefügt durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+<sup>2</sup> Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
 
 <sup>3</sup> Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 
-<sup>4</sup> Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91). Anhang 2
+<sup>4</sup> Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+
+<sup>5</sup> Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173), wurden die <sup>Striche</sup> 2 und 3 neu gefasst und die Striche 5 und 10 aufgehoben. Anhang 2
 
 Entlastungen an kantonalen Schulen (§ 80)
 
@@ -1185,5 +1192,6 @@ Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu be
 | 7. | Änderung | 1. 12. 06 | — | G 2006 377 | § 41 | geändert |
 |---|---|---|---|---|---|---|
 | 8. | Änderung | 15. 5. 07 | — | G 2007 57 | §§ 44, 45 | geändert |
+| 9. | Änderung | 29. 5. 07 | — | G 2007 173 | § 79, Anhang 1 | geändert |
 
 <sup>30</sup> geändert. § 87 Lehrverträge und Praktikantinnen- und Praktikantenverträge Für Lehrverträge und Praktikantinnen- und Praktikantenverträge gilt bis zu ihrer Erfüllung das im Vertrag vereinbarte Recht. § 88 Befristete Arbeitsverhältnisse Anstellungsverhältnisse aus der Zeit vor Inkrafttreten des Personalgesetzes vom 26. Juni 2001 sind an die gemäss § 9 Absatz 2 des Personalgesetzes geltende Höchstdauer von Lehraufträgen und anderen befristeten Arbeitsverhältnissen nicht anrechenbar. § 89 Inkrafttreten Die Verordnung tritt für das Staatspersonal am 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern am 1. Oktober 2003 und für die übrigen Lehrpersonen und die Fachpersonen der schulischen Dienste am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
