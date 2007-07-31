@@ -1,0 +1,11 @@
+# 📂 AG 471: Allgemeines
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [471.200](471.200%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28Stipendiengesetz%2C%20StipG%29.md) | Gesetz über Ausbildungsbeiträge | Stipendiengesetz, StipG | 2007-08-01 | 2007-08-01 |
