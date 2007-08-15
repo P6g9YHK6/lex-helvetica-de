@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,7 @@
 | [641.111](641.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Erhebung%20der%20direkten%20Bundessteuer.md) | Ausführungsbestimmungen über die Erhebung der direkten Bundessteuer |  | 2005-03-01 | 2005-03-01 |
 | [641.211](641.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20R%C3%BCckerstattung%20der%20eidgen%C3%B6ssischen%20Verrechnungssteuer.md) | Ausführungsbestimmungen über die Rückerstattung der eidgenössischen Verrechnungssteuer |  | 2001-01-01 | 2001-01-01 |
 | [641.311](641.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Ausführungsbestimmungen über die pauschale Steueranrechnung |  | 2004-01-01 | 2004-01-01 ([OW OGS 2003, 055 - ABl 2003, 1488](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/639/pdf_file)) |
-| [641.4](641.4%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2007-06-01 |
+| [641.4](641.4%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2007-08-16 |
 | [641.41](641.41%20Vollziehungsverordnung%20zum%20Steuergesetz%20%28StV%29.md) | Vollziehungsverordnung zum Steuergesetz | StV | 2006-01-01 | 2007-01-01 |
 | [641.411](641.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Quellensteuertarif%20f%C3%BCr%20nat%C3%BCrliche%20Personen%20mit%20steuerlichem%E2%80%A6.md) | Ausführungsbestimmungen über den Quellensteuertarif für natürliche Personen mit steuerlichem Wohnsitz oder Aufenthalt im Kanton |  | 2006-01-01 | 2007-01-01 |
 | [641.412](641.412%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20steuerlichen%20Abzug%20von%20Berufskosten%20bei%20unselbstst%C3%A4ndiger%E2%80%A6.md) | Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit |  | 2002-01-01 | 2007-01-01 |
@@ -25,8 +25,6 @@
 | [641.420](641.420%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Steuerveranlagung%20f%C3%BCr%20die%20Perioden%202005%20und%202006.md) | Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2005 und 2006 |  | 2006-01-01 | 2006-01-01 |
 | [641.421](641.421%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Steuerveranlagung%20f%C3%BCr%20die%20Perioden%202006%20und%202007.md) | Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2006 und 2007 |  | 2005-01-01 | 2007-01-01 |
 | [641.422](641.422%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beseitigung%20der%20Folgen%20der%20kalten%20Progression%20%282003%29.md) | Ausführungsbestimmungen über die Beseitigung der Folgen der kalten Progression |  | 2003-01-01 | - |
-| [641.43](641.43%20Verordnung%20%C3%BCber%20den%20Einkommenssteuer-%20und%20den%20Verm%C3%B6genssteuertarif.md) | Verordnung über den Einkommenssteuer- und den Vermögenssteuertarif |  | 2007-06-12 | 2007-06-12 |
-| [641.431](641.431%20Kantonsratsbeschluss%20%C3%BCber%20den%20Einkommenssteuer-%20und%20den%20Verm%C3%B6genssteuertarif.md) | Kantonsratsbeschluss über den Einkommenssteuer- und den Vermögenssteuertarif |  | 2007-06-29 | 2007-06-29 |
 | [641.51](641.51%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Konkordat über den Ausschluss von Steuerabkommen |  | 1959-06-22 | 1959-06-22 ([OW OGS 1962, 015 - LB X, 079](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2876/pdf_file)) |
 | [641.511](641.511%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über den Ausschluss von Steuerabkommen |  | 1959-06-22 | 1959-06-22 |
 | [641.52](641.52%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Zug%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Obwalden und Zug über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1985-01-01 | 1985-01-01 ([OW OGS 1986, 096 - LB XIX, 284](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2055/pdf_file)) |
