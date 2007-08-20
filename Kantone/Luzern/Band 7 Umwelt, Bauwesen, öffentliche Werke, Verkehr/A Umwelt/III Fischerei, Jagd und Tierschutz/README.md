@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
+![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
 
 ## Bereiche
 
@@ -63,7 +63,5 @@
 | [740b](740b%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20Dienstb%C3%BCchleins%20f%C3%BCr%20die%20Feuerwehren%20des%20Kantons%20Luzern.md) | Beschluss über die Einführung eines Dienstbüchleins für die Feuerwehren des Kantons Luzern |  | 1946-05-26 | 1946-05-26 |
 | [740c](740c%20Verordnung%20%C3%BCber%20die%20Einteilung%20der%20Kaminfegerkreise.md) | Verordnung über die Einteilung der Kaminfegerkreise |  | 2005-01-01 | 2007-01-01 |
 | [742a](742a%20Verordnung%20%C3%BCber%20feuerpolizeiliche%20Kontrollen%20in%20Hotels%2C%20Gasth%C3%A4usern%20und%20Pensionen.md) | Verordnung über feuerpolizeiliche Kontrollen in Hotels, Gasthäusern und Pensionen |  | 1978-01-01 | 2003-07-01 |
-| [744a](744a%20Verordnung%20betreffend%20Aufstellung%20und%20Betrieb%20von%20Dampfkesseln%20und%20Dampfgef%C3%A4ssen.md) | Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen |  | 1925-09-23 | 1925-09-23 |
-| [744b](744b%20Beschluss%20%C3%BCber%20den%20Vollzug%20der%20bundesr%C3%A4tlichen%20Verordnung%20betreffend%20Aufstellung%20und%20Betrieb%E2%80%A6.md) | Beschluss über den Vollzug der bundesrätlichen Verordnung betreffend Aufstellung und Betrieb von Druckbehältern vom 19. März 1938 |  | 1947-01-27 | 1947-01-27 |
 | [846a](846a%20Beschluss%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Rinderseuche%20IBR-IPV%20%28Infekti%C3%B6se%20Bovine%20Rhinotracheitis%20%E2%80%93%E2%80%A6.md) | Beschluss über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis) |  | 1983-01-01 | 2006-01-01 |
 | [9a](9a%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Bundesgesetzgebung%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige.md) | Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige |  | 2003-01-01 | 2003-01-01 |
