@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [910.1](910.1%20Gesetz%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28Landwirtschaftsgesetz%2C%20kLwG%29.md) | Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes | Landwirtschaftsgesetz, kLwG | 1996-01-01 | 2007-07-01 |
 | [910.100](910.100%20Verordnung%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28kVLw%29.md) | Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes | kVLw | 1999-01-01 | 2007-07-01 |
-| [916.130](916.130%20Beschluss%20%C3%BCber%20die%20Ausf%C3%BChrung%20der%20Massnahmen%20zur%20Umstellung%20der%20Obstkulturen%20f%C3%BCr%20die%20Jahre%202006-2009.md) | Beschluss über die Ausführung der Massnahmen zur Umstellung der Obstkulturen für die Jahre 2006-2009 |  | 2005-12-07 | 2005-12-07 |
 | [916.140](916.140%20Beschluss%20betreffend%20die%20Zoneneinteilung%20des%20Walliser%20Rebberges.md) | Beschluss betreffend die Zoneneinteilung des Walliser Rebberges |  | 1980-10-03 | 1980-10-03 |
 | [916.142](916.142%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20den%20Wein%20%28VRW%29.md) | Verordnung über den Rebbau und den Wein | VRW | 2004-05-01 | 2007-07-01 |
 | [916.148](916.148%20Verordnung%20%C3%BCber%20die%20Echtheit%20der%20Walliser%20Rebpflanzen.md) | Verordnung über die Echtheit der Walliser Rebpflanzen |  | 1999-09-01 | 1999-09-01 |
