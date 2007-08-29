@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [153.100](153.100%20Gesetz%20betreffend%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung%E2%80%A6%20%28Organisationsgesetz%29.md) | Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt | Organisationsgesetz | 2005-07-01 | 2005-07-01 |
 | [153.115](153.115%20Weisung%20betreffend%20Ausrichtung%20von%20Sitzungsgeldern%20%28VEKo%29.md) | Weisung betreffend Ausrichtung von Sitzungsgeldern | VEKo | 2004-07-11 | 2004-07-11 |
-| [153.125](153.125%20Verordnung%20%C3%BCber%20die%20versuchsweise%20Einf%C3%BChrung%20der%20%C2%ABwirkungsorientierten%20Verwaltungsf%C3%BChrung%C2%BB%E2%80%A6%20%28%C2%ABPuMa%C2%BB%29.md) | Verordnung über die versuchsweise Einführung der «wirkungsorientierten Verwaltungsführung» in der kantonalen Verwaltung («PuMa») |  | 1998-01-01 | 1998-01-01 |
 | [153.150](153.150%20Verordnung%20betreffend%20Organisation%20und%20Kompetenzen%20der%20Departemente%20und%20%C3%BCbrigen%20Verwaltungseinheiten.md) | Verordnung betreffend Organisation und Kompetenzen der Departemente und übrigen Verwaltungseinheiten |  | 1977-07-01 | 1977-07-01 |
 | [153.180](153.180%20Beschluss%20des%20Regierungsrates%20betreffend%20Neuordnung%20des%20Verwaltungs-%20und%20Rekursverfahrens.md) | Beschluss des Regierungsrates betreffend Neuordnung des Verwaltungs- und Rekursverfahrens |  | 1977-07-01 | 1977-07-01 |
 | [153.200](153.200%20Verordnung%20%C3%BCber%20die%20Sicherstellung%20der%20Regierungs-%20und%20Verwaltungst%C3%A4tigkeit%20in%20besonderen%E2%80%A6%20%28KKO%20VO%29.md) | Verordnung über die Sicherstellung der Regierungs- und Verwaltungstätigkeit in besonderen und ausserordentlichen Lagen | KKO VO | 1999-03-14 | 2006-05-01 |
