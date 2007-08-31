@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -12,9 +12,8 @@
 | [427.110](427.110%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-05-05 | 2005-09-01 |
 | [427.200](427.200%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2005-11-01 | 2007-01-01 |
 | [427.205](427.205%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Verordnung zum Gesetz über die Pädagogische Hochschule |  | 2006-01-01 | 2006-01-01 |
-| [427.220](427.220%20Pr%C3%BCfungsverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule.md) | Prüfungsverordnung für die Pädagogische Hochschule |  | 2006-08-01 | 2006-08-01 |
 | [427.230](427.230%20Verordnung%20%C3%BCber%20den%20Fachhochschulrat%20der%20P%C3%A4dagogischen%20Fachhochschule.md) | Verordnung über den Fachhochschulrat der Pädagogischen Fachhochschule |  | 2003-08-01 | 2007-04-01 |
-| [427.240](427.240%20Verordnung%20%C3%BCber%20die%20Grundausbildung%20an%20der%20P%C3%A4dagogischen%20Fachhochschule%20%28AusbildungsVO%29.md) | Verordnung über die Grundausbildung an der Pädagogischen Fachhochschule | AusbildungsVO | 2004-06-01 | 2004-06-01 |
+| [427.240](427.240%20Verordnung%20%C3%BCber%20Ausbildungen%20und%20Pr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20%28AusbildungsVO%29.md) | Verordnung über Ausbildungen und Prüfungen an der Pädagogischen Hochschule | AusbildungsVO | 2004-06-01 | 2007-09-01 |
 | [427.290](427.290%20Verordnung%20%C3%BCber%20den%20Vorbereitungskurs%20f%C3%BCr%20die%20Zulassung%20zum%20Studium%E2%80%A6%20%28PH-Vorbereitungskursverordnung%29.md) | Verordnung über den Vorbereitungskurs für die Zulassung zum Studium an der Pädagogischen Hochschule | PH-Vorbereitungskursverordnung | 2006-08-01 | 2006-08-01 |
 | [427.500](427.500%20Gesetz%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20und%20Wirtschaft%20%28HTWG%29.md) | Gesetz über die Hochschule für Technik und Wirtschaft | HTWG | 2004-12-08 | 2007-01-01 |
 | [427.510](427.510%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20und%20Wirtschaft.md) | Verordnung zum Gesetz über die Hochschule für Technik und Wirtschaft |  | 2006-01-01 | 2006-01-01 |
