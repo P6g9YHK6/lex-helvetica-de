@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.121.3](211.121.3%20Verordnung%20%C3%BCber%20die%20Revisionsstelle%20von%20Stiftungen.md) | Verordnung vom 24. August 2005 über die Revisionsstelle von Stiftungen |  | 2006-01-01 | 2006-01-01 ([AS 2005 4555](https://fedlex.data.admin.ch/eli/oc/2005/592)) |
+| [211.121.3](211.121.3%20Verordnung%20%C3%BCber%20die%20Revisionsstelle%20von%20Stiftungen.md) | Verordnung vom 24. August 2005 über die Revisionsstelle von Stiftungen |  | 2006-01-01 | 2007-09-01 ([AS 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
