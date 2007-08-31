@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [415.432](415.432%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkungen%20zum%20Medizinstudium%20%28VZMS%29.md) | Verordnung über die Zulassungsbeschränkungen zum Medizinstudium | VZMS | 2000-01-01 | 2000-01-01 |
 | [415.433.1](415.433.1%20Promotionsordnung%20zur%20Doktorin%20oder%20zum%20Doktor%20der%20Medizin%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6.md) | Promotionsordnung zur Doktorin oder zum Doktor der Medizin an der Medizinischen Fakultät der Universität Zürich | Promotionsverordnung Dr. med. / Dr. med. dent. / Dr. med. chiro. | 2001-10-01 | 2001-10-01 |
 | [415.433.2](415.433.2%20Promotionsordnung%20zur%20Doktorin%20oder%20zum%20Doktor%20der%20Zahnmedizin%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6.md) | Promotionsordnung zur Doktorin oder zum Doktor der Zahnmedizin an der Medizinischen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
+| [415.433.5](415.433.5%20Rahmenordnung%20f%C3%BCr%20das%20Studium%20in%20den%20Bachelor-%20und%20Master-Studieng%C3%A4ngen%20an%20der%20Medizinischen%E2%80%A6%20%28RVO%20MeF%29.md) | Rahmenordnung für das Studium in den Bachelor- und Master-Studiengängen an der Medizinischen Fakultät der Universität Zürich | RVO MeF | 2007-09-01 | 2007-09-01 |
 | [415.434.1](415.434.1%20Reglement%20%C3%BCber%20die%20%C3%A4rztlichen%20Pr%C3%BCfungen%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die ärztlichen Prüfungen an der Medizinischen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
 | [415.434.11](415.434.11%20Reglement%20der%20%C3%A4rztlichen%20Pr%C3%BCfungen%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs%E2%80%A6.md) | Reglement der ärztlichen Prüfungen über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells der ersten vier Studienjahre an der Medizinischen Fakultät der Universität Zürich |  | 2005-06-01 | 2006-09-01 |
 | [415.434.2](415.434.2%20Reglement%20%C3%BCber%20die%20zahn%C3%A4rztlichen%20Pr%C3%BCfungen%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die zahnärztlichen Prüfungen an der Medizinischen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
