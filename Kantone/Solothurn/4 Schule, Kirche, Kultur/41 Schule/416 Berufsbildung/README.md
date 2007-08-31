@@ -17,7 +17,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.111](416.111%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28GBB%29.md) | Gesetz über die Berufsbildung | GBB | 1996-08-01 | 2005-01-01 |
-| [416.112](416.112%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28VBB%29.md) | Verordnung über die Berufsbildung | VBB | 1997-08-01 | 2004-02-01 |
+| [416.112](416.112%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28VBB%29.md) | Verordnung über die Berufsbildung | VBB | 1997-08-01 | 2007-09-01 ([SO GS 102, 143](https://bgs.so.ch/api/de/change_documents/file_dictionaries/498/pdf_file)) |
 | [416.113](416.113%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung über die Berufsmaturität | Berufsmaturitätsverordnung | 2003-01-01 | 2003-01-01 |
 | [416.114](416.114%20Verordnung%20%C3%BCber%20den%20Aufbau%20und%20Betrieb%20von%20Erwachsenenbildungs-Zentren%20an%20den%20berufsbildenden%E2%80%A6.md) | Verordnung über den Aufbau und Betrieb von Erwachsenenbildungs-Zentren an den berufsbildenden Schulen |  | 2004-02-01 | 2004-02-01 |
 | [416.116](416.116%20Einf%C3%BChrung%20neuer%20Formen%20der%20Berufsbildung%20im%20Kanton%20Solothurn.md) | Einführung neuer Formen der Berufsbildung im Kanton Solothurn |  | 1997-07-02 | 1997-07-02 |
