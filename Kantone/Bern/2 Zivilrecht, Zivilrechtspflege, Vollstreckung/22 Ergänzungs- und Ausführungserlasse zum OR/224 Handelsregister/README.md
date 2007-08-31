@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [224.11](224.11%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Handelsregisters.md) | Dekret über die Organisation des Handelsregisters |  | 1997-01-01 | 1997-01-01 |
+| [224.11](224.11%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Handelsregisters.md) | Dekret über die Organisation des Handelsregisters |  | 1997-01-01 | 2007-09-01 |
