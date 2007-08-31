@@ -3,7 +3,7 @@ canton: "LU"
 nr: "541a"
 title: "Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/541a"
-version_date: "2007-01-01"
+version_date: "2007-09-01"
 type: "Anderes"
 adopted: "2022-03-30"
 in_force_since: "2004-10-01"
@@ -38,7 +38,9 @@ Bachelor- und Masterstudienangebote
 
 ## d. das Masterstudium in Theologie als Hauptfach-Nebenfach-Studium,
 
-## e. das Masterstudium Höheres Lehramt in Religion (Secondary Education, Religion) 2 .
+## e. das Masterstudium Höheres Lehramt in Religion (Secondary Education, Religion), 2
+
+## f. das Masterstudium Musik und Theologie (Liturgical Music) 2a .
 
 ### § 2 <a id="art-2"></a>
 
@@ -206,9 +208,7 @@ Nebenfachstudien
 
 ### 2 Zum Nebenfachstudium Ethik sind alle immatrikulierten Studierenden von Universitäten und Fachhochschulen zugelassen.
 
-### 3 Zum Nebenfachstudium Judaistik sind die immatrikulierten Studierenden von Universitäten und
-
-## Fachhochschulen zugelassen, deren Hauptfach nicht Judaistik ist.
+### 3 Zum Nebenfachstudium Judaistik sind die immatrikulierten Studierenden von Universitäten und Fachhochschulen zugelassen, deren Hauptfach nicht Judaistik ist.
 
 ### 4 Werden die Nebenfachstudiengänge Theologie, Ethik oder Judaistik als eigenständige Ergänzungsstudien gewählt, gelten die Immatrikulationsbedingungen in § 16 Absatz 1.
 
@@ -418,9 +418,7 @@ Abschlusszeugnisse und Zeugniszusatz
 
 ### 1 Studierende anderer Fakultäten erhalten beim erfolgreichen Abschluss eines Nebenfachstudiengangs ein Abschlusszeugnis.
 
-### 2 Das Abschlusszeugnis enthält die Bezeichnung des Nebenfachs und die Gesamtnote. Es wird von der
-
-## Dekanin oder vom Dekan unterzeichnet.
+### 2 Das Abschlusszeugnis enthält die Bezeichnung des Nebenfachs und die Gesamtnote. Es wird von der Dekanin oder vom Dekan unterzeichnet.
 
 ### 3 Mit dem Abschlusszeugnis wird der Absolventin oder dem Absolventen ein Zeugniszusatz ausgehändigt. Er enthält detaillierte Angaben zum absolvierten Studiengang sowie eine Liste der erworbenen CP und der Noten oder Leistungsbeurteilungen.
 
@@ -604,7 +602,9 @@ Nebenfach
 
 Abschluss
 
-### 1 Das Bachelorstudium kann abschliessen, wer im Hauptfach Theologie alle Anforderungen gemäss §§ 40–41 erfüllt hat, das Nebenfach erfolgreich abgeschlossen und allfällige Ergänzungsstudien gemäss § 19 vollständig absolviert hat sowie im Abschlusssemester und während mindestens eines weiteren Semesters an der Fakultät immatrikuliert war.
+### 1 Das Bachelorstudium kann abschliessen, wer im Hauptfach Theologie alle Anforderungen gemäss §§ 40–
+
+### 41 erfüllt hat, das Nebenfach erfolgreich abgeschlossen und allfällige Ergänzungsstudien gemäss § 19 vollständig absolviert hat sowie im Abschlusssemester und während mindestens eines weiteren Semesters an der Fakultät immatrikuliert war.
 
 ### 2 Die Gesamtnote des Hauptfachs Theologie berechnet sich als Durchschnitt aus den vorgeschriebenen Prüfungsnoten, der Note der vorgeschriebenen Proseminararbeit und den doppelt gewichteten Noten der vorgeschriebenen Hauptseminararbeiten.
 
@@ -620,11 +620,9 @@ Studienziel
 
 ### 1 Mit dem bestandenen Masterabschluss weist die Kandidatin oder der Kandidat nach, dass sie oder er sich fortgeschrittene methodische und fachliche Qualifikationen angeeignet hat, welche für eine kompetente und verantwortungsvolle Tätigkeit im hauptamtlichen kirchlichen Dienst oder in Gesellschaft, Wirtschaft oder Verwaltung auf anspruchsvollem Niveau erforderlich sind und welche die Voraussetzungen für die theologische Weiterbildung und für die wissenschaftliche Forschung in der Theologie darstellen.
 
-### 2 Als wissenschaftliche Grundlage für eine spätere Tätigkeit als Theologin oder Theologe im kirchlichen
+### 2 Als wissenschaftliche Grundlage für eine spätere Tätigkeit als Theologin oder Theologe im kirchlichen Dienst ist das Masterstudium als Vollstudium zu absolvieren oder das Nebenfach Ergänzungstheologie als Nebenfach im Bachelorstudium oder im Masterstudium zu wählen.
 
-## Dienst ist das Masterstudium als Vollstudium zu absolvieren oder das Nebenfach Ergänzungstheologie als Nebenfach im Bachelorstudium oder im Masterstudium zu wählen.
-
-### § 45 <a id="art-45"></a>
+#### § 45 <a id="art-45"></a>
 
 Umfang
 
@@ -642,7 +640,9 @@ Masterarbeit
 
 ### 4 Die zweite Gutachterin oder der zweite Gutachter wird von der zuständigen Professorin oder dem zuständigen Professor vorgeschlagen. Zweite Gutachterinnen und Gutachter müssen promoviert sein und in der Regel der Fakultät angehören. Privatdozentinnen und Privatdozenten sind in Bezug auf die Betreuung von wissenschaftlichen Arbeiten den Professorinnen und Professoren gleichgestellt.
 
-### 5 Masterarbeiten dürfen von der Verfasserin oder dem Verfasser nur mit Zustimmung der Fakultätsversammlung und unter Beachtung eventueller Auflagen veröffentlicht werden.
+### 5 Masterarbeiten dürfen von der Verfasserin oder dem Verfasser nur mit Zustimmung der
+
+## Fakultätsversammlung und unter Beachtung eventueller Auflagen veröffentlicht werden.
 
 ### 2. Masterstudium als Vollstudium
 
@@ -684,9 +684,11 @@ Prüfungen und schriftliche Arbeiten
 
 ### 2 Die Lehrveranstaltungen gemäss § 47 Absatz 1b–e können ohne Prüfung abgeschlossen werden.
 
-### 3 Die schriftlichen Arbeiten gemäss § 47 Absatz 1h müssen in verschiedenen Fächergruppen gemäss § 6 verfasst werden. Zur Wahl stehen die Fächer gemäss § 6 Absatz 1 sowie Philosophie. Die Fächer, in denen im Bachelorstudium eine Hauptseminararbeit gemäss § 36 Absatz 1i angerechnet worden ist, sind nicht mehr wählbar.
+### 3 Die schriftlichen Arbeiten gemäss § 47 Absatz 1h müssen in verschiedenen Fächergruppen gemäss § 6 verfasst werden. Zur Wahl stehen die Fächer gemäss § 6 Absatz 1 sowie Philosophie. Die Fächer, in denen
 
-#### § 49 <a id="art-49"></a>
+## im Bachelorstudium eine Hauptseminararbeit gemäss § 36 Absatz 1i angerechnet worden ist, sind nicht mehr wählbar.
+
+### § 49 <a id="art-49"></a>
 
 Abschluss
 
@@ -924,9 +926,7 @@ Aufhebung bisherigen Rechts
 
 Übergangsbestimmungen
 
-### 1 Studierende des Lizenziatsstudiums der Theologie, die vor dem Studienjahr 2001/2002 an der Universität Luzern immatrikuliert waren, können nach Inkrafttreten der vorliegenden Studien- und Prüfungsordnung noch bis im Studienjahr 2004 (Sommer- und Herbsttermin) Propädeutikums-, Lizenziats- und
-
-## Nebenfachabschlussprüfungen nach der Studien- und Prüfungsordnung der Fakultät I für Römischkatholische Theologie an der Hochschule Luzern vom 4. Februar 1999 11 ablegen. Zwischenprüfungen können nur noch für die Anmeldung zum Propädeutikum oder zum Lizenziat abgelegt und angerechnet werden.
+### 1 Studierende des Lizenziatsstudiums der Theologie, die vor dem Studienjahr 2001/2002 an der Universität Luzern immatrikuliert waren, können nach Inkrafttreten der vorliegenden Studien- und Prüfungsordnung noch bis im Studienjahr 2004 (Sommer- und Herbsttermin) Propädeutikums-, Lizenziats- und Nebenfachabschlussprüfungen nach der Studien- und Prüfungsordnung der Fakultät I für Römischkatholische Theologie an der Hochschule Luzern vom 4. Februar 1999 11 ablegen. Zwischenprüfungen können nur noch für die Anmeldung zum Propädeutikum oder zum Lizenziat abgelegt und angerechnet werden.
 
 ### 2 Die Anrechnung von Studienleistungen, die gemäss Studien- und Prüfungsordnung vom 4. Februar 1999 erbracht wurden, richtet sich nach dem Anhang.
 
@@ -955,6 +955,8 @@ Inkrafttreten
 1 SRL Nr. 539
 
 2 Eingefügt durch Änderung vom 6. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 420).
+
+2a Eingefügt durch Änderung vom 27. Juni 2007, in Kraft seit dem 1. September 2007 (G 2007 217).
 
 3 Fassung gemäss Änderung vom 2. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 34).
 
@@ -1050,9 +1052,7 @@ Regelungen für das Theologiestudium als Vollstudium
 
 ## b. Homiletik als praktische Homiletik gemäss § 6 Absatz 2 (6 CP mit unbenoteter Prüfung).
 
-### 6 An den Lizenziatsprüfungen abgeschlossene Fächer sind nach freier Wahl anrechenbar als benotet oder
-
-## unbenotet geprüft und ergeben:
+### 6 An den Lizenziatsprüfungen abgeschlossene Fächer sind nach freier Wahl anrechenbar als benotet oder unbenotet geprüft und ergeben:
 
 ## a. Dogmatik, Liturgiewissenschaft: 18 CP in jedem Fach,
 
@@ -1130,7 +1130,7 @@ Allgemeine Bestimmungen
 
 ### 2 Die Note des ursprünglichen Abschlusses wird übernommen.
 
-### 1 SRL Nr. 541a. Dieser Erlass wurde durch die Studien- und Prüfungsordnung der Fakultät I für Römischkatholische Theologie der Universität Luzern vom 23. Januar 2002 aufgehoben.
+### 1 SRL Nr. 541a. Dieser Erlass wurde durch die Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom 23. Januar 2002 aufgehoben.
 
 Tabelle der Änderungen der Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom 4. Dezember 2002 (G 2002 593)
 
@@ -1141,3 +1141,4 @@ Tabelle der Änderungen der Studien- und Prüfungsordnung der Fakultät I für R
 | 1. | Änderung | 2. 2. 04 | — | G 2004 34 | § 5 | geändert |
 | 2. | Änderung | 27. 9. 04 | — | G 2004 445 | §§ 6, 62 | geändert |
 | 3. | Änderung | 6. 12. 06 | — | G 2006 420 | § 1 | geändert |
+| 4. | Änderung | 27. 6. 07 | — | G 2007 217 | § 1 | geändert |
