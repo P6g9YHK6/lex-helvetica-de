@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -29,3 +29,4 @@
 | [811.112.57](811.112.57%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%E2%80%A6.md) | Verordnung vom 4. Oktober 2001 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Teilstudienganges Pharmazeutische Wissenschaften an der Universität Freiburg |  | 2001-10-04 | 2003-10-01 ([AS 2003 3403](https://fedlex.data.admin.ch/eli/oc/2003/478)) |
 | [811.112.58](811.112.58%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%E2%80%A6.md) | Verordnung des EDI vom 3. September 2003 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den ersten Studienabschnitt der Pharmazeutischen Wissenschaften der Universität Neuenburg |  | 2003-10-01 | 2003-10-01 ([AS 2003 3413](https://fedlex.data.admin.ch/eli/oc/2003/479)) |
 | [811.114](811.114%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20den%20Weiterbildungsausschuss%20f%C3%BCr%20medizinische%20Berufe.md) | Geschäftsreglement vom 26. März 2002 für den Weiterbildungsausschuss für medizinische Berufe |  | 2002-09-24 | 2004-01-01 ([AS 2003 4791](https://fedlex.data.admin.ch/eli/oc/2003/702)) |
+| [811.115.4](811.115.4%20Verordnung%20des%20EDI%20%C3%BCber%20die%20anerkannten%20Studieng%C3%A4nge%20f%C3%BCr%20Chiropraktik%20ausl%C3%A4ndischer%20universit%C3%A4rer%E2%80%A6.md) | Verordnung des EDI vom 20. August 2007 über die anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen |  | 2007-09-01 | 2007-09-01 ([AS 2007 4085](https://fedlex.data.admin.ch/eli/oc/2007/542)) |
