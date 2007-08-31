@@ -3,7 +3,7 @@ canton: "LU"
 nr: "540b"
 title: "Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/540b"
-version_date: "2006-10-01"
+version_date: "2007-09-01"
 type: "Anderes"
 adopted: "2016-09-28"
 in_force_since: "2006-10-01"
@@ -16,7 +16,7 @@ vom 27. Juni 2001<sup>*</sup>
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 <sup>1</sup>   ,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 <sup>1</sup>  ,
 
 auf Antrag des Senats,
 
@@ -48,7 +48,7 @@ e.    Nebenfachstudien.
 
 <sup>2</sup> Zur Orientierung der Studierenden und zur Erleichterung ihrer Studienplanung erstellt die Fakultätsversammlung einen Musterstudienplan. Dieser wird auf die Regelstudiendauer bei Vollzeitstudium ausgerichtet. Für das Teilzeitstudium und für fremdsprachige Studierende wird eine Variante des Musterstudienplans erstellt. <sup>3</sup>
 
-<sup>3</sup> Die Fakultät organisiert ihr Lehrangebot im Rahmen ihrer Kapazitäten so, dass die im Musterstudienplan aufgeführten Lehrveranstaltungen regelmässig und, soweit es um den Pflichtstoff geht, für das Vollzeitstudium kollisionsfrei angeboten werden. <sup>4</sup>
+<sup>3</sup> Die Fakultät organisiert ihr Lehrangebot im Rahmen ihrer Kapazitäten so, dass die im Musterstudienplan aufgeführten Lehrveranstaltungen regelmässig und, soweit es um den Pflichtstoff geht, für das Vollzeitstudium kollisionsfrei angeboten werden. Sie schafft Anreize dafür, dass die Studierenden das Studium gemäss Musterstudienplan in der Regelstudienzeit abschliessen. <sup>4</sup>
 
 <sup>4</sup> Die Fakultät sorgt dafür, dass
 
@@ -122,7 +122,7 @@ a.    Einführung in das juristische Arbeiten: 2 Credits; <sup>7</sup>
 
 b.   Einführung in die Rechtswissenschaft: 4 Credits;
 
-c.    Übersicht über die Rechtsgebiete und Einführung in die Rechtsberufe oder Einführung in juristische Grundlagenfächer: 6 Credits <sup>8</sup>   .
+c.    Übersicht über die Rechtsgebiete und Einführung in die Rechtsberufe oder Einführung in juristische Grundlagenfächer: 6 Credits <sup>8</sup>  .
 
 ## § 8 Modalitäten <a id="art-8"></a>
 
@@ -156,7 +156,7 @@ Mit der bestandenen Bachelorprüfung weist die Kandidatin bzw. der Kandidat nach
 
 <sup>1</sup> Die Bachelorprüfung umfasst je eine benotete und mit Credits bewertete Prüfung in den folgenden Fächern:
 
-a.    Juristische Methodik (6 Credits); <sup>11a</sup>
+a.    Juristische Methodik (6 Credits); <sup>12</sup>
 
 b.   ZGB III (Sachenrecht und Grundlagen des Erbrechts; 6 Credits);
 
@@ -168,11 +168,15 @@ e.    Gesellschaftsrecht (6 Credits); f.    Verwaltungsrecht I und II (12 Credit
 
 g.    Strafrecht III und IV (10 Credits);
 
-h.   Zivilprozessrecht sowie Schuldbetreibungs- und Konkursrecht (10 Credits); <sup>12</sup>
+h.   Zivilprozessrecht sowie Schuldbetreibungs- und Konkursrecht (10 Credits); <sup>13</sup>
 
 i.    Verbundprüfung in ausgewählten Prüfungsfächern (vorbereitende Übungen insgesamt 8 Credits).
 
-<sup>2</sup> Das Bachelorstudium umfasst weiter zwei benotete und mit Credits bewertete Prüfungen nach freier Wahl aus den folgenden Fächern: Europarecht, Kollisionsrecht, Sozialversicherungsrecht, Steuerrecht, Völkerrecht, Wirtschaftsrecht (je 6 Credits; zusammen 12 Credits). <sup>11a</sup>
+<sup>2</sup> Das Bachelorstudium umfasst weiter:
+
+a.    zwei benotete und mit Credits bewertete Prüfungen nach freier Wahl aus den folgenden Fächern: Europarecht, Kollisionsrecht, Sozialversicherungsrecht, Steuerrecht, Völkerrecht, Wirtschaftsrecht (je 6 Credits; zusammen 12 Credits).
+
+b.   eine benotete und mit 6 Credits bewertete Seminararbeit. <sup>14</sup>
 
 <sup>3</sup> Der Prüfungsstoff der einzelnen Fächer wird im Voraus bekannt gemacht.
 
@@ -184,9 +188,9 @@ i.    Verbundprüfung in ausgewählten Prüfungsfächern (vorbereitende Übungen
 
 <sup>3</sup> Die Verbundprüfung ist schriftlich. Die anderen Prüfungen sind schriftlich oder mündlich; die Dozentin bzw. der Dozent gibt die Prüfungsart am Anfang der Lehrveranstaltung bekannt.
 
-<sup>4</sup> Die Bachelorprüfung soll im Vollzeitstudium nach sechs Semestern beendet werden. <sup>13</sup>
+<sup>4</sup> Die Bachelorprüfung soll im Vollzeitstudium nach sechs Semestern beendet werden. <sup>15</sup>
 
-## § 13 <sup>14</sup> Zulassungsvoraussetzungen <a id="art-13"></a>
+## § 13 <sup>16</sup> Zulassungsvoraussetzungen <a id="art-13"></a>
 
 Zum Abschluss der Bachelorprüfung wird zugelassen, wer:
 
@@ -196,17 +200,17 @@ b.   im Abschlusssemester sowie während mindestens eines weiteren Semesters sei
 
 c.    eine mit vier Credits bewertete Proseminararbeit verfasst hat;
 
-d.   eine mit sechs Credits bewertete Seminararbeit im Privatrecht, öffentlichen Recht oder Strafrecht verfasst hat;
+Unterabsatz d <sup>17</sup>
 
 e.    in einer Lehrveranstaltung einer Gastdozentin bzw. eines Gastdozenten zwei Credits erworben hat;
 
-f.    in der Einführung in die Wirtschaftswissenschaften oder in die Soziologie zehn Credits erworben hat;
+f.    in der Einführung in die Wirtschaftswissenschaften oder in die Soziologie zehn Credits erworben hat; g.    in der Einführung in die englische oder französische Rechtssprache für Deutschsprachige («Legal English I und II»; «Introduction to Anglo-American Legal Thinking I und II»; «Français Juridique») bzw. in die deutsche Rechtssprache für Fremdsprachige («Tedesco Giuridico») sechs Credits erworben hat; <sup>17</sup>
 
-g.    in der Einführung in die englische oder französische Rechtssprache für Deutschsprachige bzw. in die deutsche Rechtssprache für Fremdsprachige sechs Credits erworben hat; h.   durch Aktivitäten in der Arbeitswelt vier Credits erworben hat; die Fakultät erstellt eine Liste der zugelassenen Aktivitäten.
+h.   durch Aktivitäten in der Arbeitswelt vier Credits erworben hat; die Fakultät erstellt eine Liste der zugelassenen Aktivitäten.
 
 ## § 14 Bestehen, Nichtbestehen und Wiederholen <a id="art-14"></a>
 
-<sup>1</sup> Die Bachelorprüfung besteht, wer nicht mehr als zwei ungenügende Noten und einen genügenden Notendurchschnitt erzielt sowie die erforderlichen Credits erworben hat. Auf die Fächer des Privatrechts darf nicht mehr als eine ungenügende Note entfallen. Für die Verbundprüfung werden drei Teilnoten im Privatrecht, öffentlichen Recht und Strafrecht festgesetzt und gemittelt. Die beiden schlechtesten Teilnoten zusammen müssen mindestens 6,0 Punkte erreichen, die drei Teilnoten zusammen mindestens 10,0 Punkte. <sup>15</sup>
+<sup>1</sup> Die Bachelorprüfung besteht, wer nicht mehr als zwei ungenügende Noten und einen genügenden Notendurchschnitt erzielt sowie die erforderlichen Credits erworben hat. Auf die Fächer des Privatrechts darf nicht mehr als eine ungenügende Note entfallen. Für die Verbundprüfung werden drei Teilnoten im Privatrecht, öffentlichen Recht und Strafrecht festgesetzt und gemittelt. Die beiden schlechtesten Teilnoten zusammen müssen mindestens 6,0 Punkte erreichen, die drei Teilnoten zusammen mindestens 10,0 Punkte. <sup>18</sup>
 
 <sup>2</sup> Bei Nichtbestehen kann jede einzelne Prüfung einmal wiederholt werden.
 
@@ -218,7 +222,7 @@ g.    in der Einführung in die englische oder französische Rechtssprache für 
 
 <sup>1</sup> Aus den Noten der Bachelorprüfung sowie aus den Noten der Vorprüfung wird eine Gesamtnote (Notendurchschnitt) sowie ein Gesamtprädikat errechnet.
 
-<sup>2</sup> Hat die Kandidatin bzw. der Kandidat die Bachelorprüfung nach sechs Semestern bzw. nach vier Semestern seit der Vorprüfung abgeschlossen, so werden die zwei schlechtesten Noten für die Berechnung des Gesamtprädikats gestrichen.
+Absatz 2 <sup>19</sup>
 
 ## § 16 Promotion <a id="art-16"></a>
 
@@ -232,13 +236,13 @@ g.    in der Einführung in die englische oder französische Rechtssprache für 
 
 Mit der bestandenen Masterprüfung weist die Kandidatin bzw. der Kandidat nach, dass sie bzw. er sich entsprechend den Studienzielen (§ 2 Abs. 1) fortgeschrittene methodische und fachliche Kenntnisse angeeignet hat, welche für eine fachkundige und verantwortungsbewusste juristische Tätigkeit auf anspruchsvollerem Niveau erforderlich sind und welche die Voraussetzungen für die juristische Weiterbildung schaffen.
 
-## § 18 <sup>16</sup> Allgemeines <a id="art-18"></a>
+## § 18 <sup>20</sup> Allgemeines <a id="art-18"></a>
 
 <sup>1</sup> Die Masterprüfung umfasst:
 
 a.    benotete und mit Credits bewertete Prüfungen in Fächern der vier Basiswahlblöcke und in freien Wahlfächern (insgesamt 74 Credits); vorbehalten bleiben die Absätze 4 und 5;
 
-b.   eine benotete und mit Credits bewertete schriftliche Masterarbeit (10 Credits); diese kann durch die Teilnahme an einem nationalen oder internationalen Wettbewerb mit benoteter schriftlicher Arbeit ersetzt werden.
+b.   eine benotete und mit Credits bewertete schriftliche Masterarbeit (10 Credits) <sup>21</sup>  .
 
 <sup>2</sup> Basiswahlblöcke sind:
 
@@ -254,7 +258,7 @@ Aus dem Basiswahlblock Grundlagenfächer müssen drei Prüfungsfächer gewählt 
 
 <sup>3</sup> Als freie Wahlfächer stehen juristische und nichtjuristische Fächer zur Verfügung; die Fakultät führt eine Liste freier Wahlfächer.
 
-<sup>4</sup> Auf die nichtjuristischen Fächer müssen mindestens 6 und dürfen höchstens 24 Credits entfallen. Die Hälfte der Credits kann ohne benotete Prüfung erworben werden.
+<sup>4</sup> Auf die nichtjuristischen Fächer müssen mindestens 6 und dürfen höchstens 12 Credits entfallen. Diese Credits werden ohne benotete Prüfung angerechnet. <sup>21</sup>
 
 <sup>5</sup> Als freies Wahlfach gilt auch
 
@@ -264,13 +268,13 @@ b.   die Teilnahme an nationalen und internationalen Wettbewerben; an die Stelle
 
 <sup>6</sup> Der Prüfungsstoff der einzelnen Fächer wird im Voraus bekannt gemacht.
 
-## § 18a <sup>17</sup> <a id="art-18a"></a>
+## § 18a <sup>22</sup> <a id="art-18a"></a>
 
 <sup>1</sup> Die Fakultät kann im Interesse der Differenzierung der Masterabschlüsse die Bildung von Schwerpunkten vorsehen; der gewählte Schwerpunkt wird im Masterdiplom ausgewiesen.
 
 <sup>2</sup> Die Fakultät kann den Studierenden durch Informationen die eigenverantwortliche Bildung von Schwerpunkten ermöglichen; der gebildete Schwerpunkt wird im Masterdiplom nicht ausgewiesen.
 
-## § 18b <sup>18</sup> Gemeinsame Masterabschlüsse <a id="art-18b"></a>
+## § 18b <sup>23</sup> Gemeinsame Masterabschlüsse <a id="art-18b"></a>
 
 <sup>1</sup> Die Fakultät kann mit anderen Fakultäten gemeinsame Masterabschlüsse vereinbaren.
 
@@ -278,15 +282,15 @@ b.   die Teilnahme an nationalen und internationalen Wettbewerben; an die Stelle
 
 ## § 19 Modalitäten <a id="art-19"></a>
 
-<sup>1</sup> Die Masterprüfung setzt sich aus den benoteten und mit Credits bewerteten Prüfungen über die Lehrveranstaltungen zu den einzelnen Prüfungsfächern sowie aus der benoteten und mit Credits bewerteten Masterarbeit zusammen; vorbehalten bleibt § 18 Absätze 4 und 5. <sup>19</sup>
+<sup>1</sup> Die Masterprüfung setzt sich aus den benoteten und mit Credits bewerteten Prüfungen über die Lehrveranstaltungen zu den einzelnen Prüfungsfächern sowie aus der benoteten und mit Credits bewerteten Masterarbeit zusammen; vorbehalten bleibt § 18 Absätze 4 und 5. <sup>24</sup>
 
 <sup>2</sup> Die Prüfungen finden im Anschluss an die Lehrveranstaltungen zu einem Prüfungsfach spätestens vor Semesterende statt.
 
 <sup>3</sup> Die Prüfungen werden schriftlich oder mündlich abgenommen; die Dozentin bzw. der Dozent gibt die Prüfungsart am Anfang der Lehrveranstaltung bekannt.
 
-<sup>4</sup> Die Masterprüfung soll im Vollzeitstudium nach drei Semestern seit Ende des Bachelorstudiums abgeschlossen werden. <sup>20</sup>
+<sup>4</sup> Die Masterprüfung soll im Vollzeitstudium nach drei Semestern seit Ende des Bachelorstudiums abgeschlossen werden. <sup>25</sup>
 
-## § 20 <sup>21</sup> Zulassungsvoraussetzungen <a id="art-20"></a>
+## § 20 <sup>26</sup> Zulassungsvoraussetzungen <a id="art-20"></a>
 
 <sup>1</sup> Zum Abschluss der Masterprüfung wird zugelassen, wer:
 
@@ -294,13 +298,13 @@ a.    die Bachelorprüfung oder eine gleichwertige Prüfung bestanden hat;
 
 b.   im Abschlusssemester sowie während mindestens eines weiteren Semesters seit der Bachelorprüfung oder der gleichwertigen Prüfung an der Fakultät immatrikuliert war;
 
-Unterabsatz c <sup>22</sup>
+Unterabsatz c <sup>27</sup>
 
 d.   in einer oder mehreren Lehrveranstaltungen von Gastdozentinnen bzw. Gastdozenten zwei Credits erworben hat;
 
 e.    in Aktivitäten in der Arbeitswelt (wie namentlich Führen eines Tutorats, Mitarbeit in der studentischen und universitären Selbstverwaltung, Praktikum in Gesellschaft und Wirtschaft) vier Credits erworben hat; eine Wegleitung umschreibt die zugelassenen Aktivitäten.
 
-Absatz 2 <sup>22</sup>
+Absatz 2 <sup>27</sup>
 
 ## § 21 Bestehen, Nichtbestehen und Wiederholen <a id="art-21"></a>
 
@@ -314,15 +318,15 @@ Absatz 2 <sup>22</sup>
 
 ## § 22 Gesamtnote und Gesamtprädikat <a id="art-22"></a>
 
-<sup>1</sup> Aus den Noten der einzelnen Prüfungen wird eine Gesamtnote (Notendurchschnitt) und ein Gesamtprädikat errechnet. <sup>23</sup>
+<sup>1</sup> Aus den Noten der einzelnen Prüfungen wird eine Gesamtnote (Notendurchschnitt) und ein Gesamtprädikat errechnet. <sup>28</sup>
 
-Absatz 2 <sup>24</sup>
+Absatz 2 <sup>29</sup>
 
-Absatz 3 <sup>25</sup>
+Absatz 3 <sup>30</sup>
 
 ## § 23 Promotion <a id="art-23"></a>
 
-<sup>1</sup> Nach bestandener Prüfung erfolgt die Promotion zum Master. <sup>26</sup>
+<sup>1</sup> Nach bestandener Prüfung erfolgt die Promotion zum Master. <sup>31</sup>
 
 <sup>2</sup> Über die Promotion erteilt die Fakultät ein mit der Unterschrift der Dekanin bzw. des Dekans versehenes Diplom. Die Promotion wird veröffentlicht.
 
@@ -340,7 +344,7 @@ a.    eine mindestens mit dem Gesamtprädikat «cum laude» bestandene Masterpr�
 
 b.   die Vorlage einer Dissertation;
 
-c.    die Immatrikulation in der Regel während der Dauer der Dissertation <sup>27</sup>   .
+c.    die Immatrikulation in der Regel während der Dauer der Dissertation <sup>32</sup>  .
 
 <sup>2</sup> Auf Antrag eines habilitierten Mitgliedes kann die Prüfungskommission ausnahmsweise eine Kandidatin bzw. einen Kandidaten zur Doktorprüfung zulassen, die bzw. der lediglich das Gesamtprädikat «bene» in der Masterprüfung erreicht hat.
 
@@ -354,7 +358,7 @@ Die Prüfungsdelegierte bzw. der Prüfungsdelegierte beauftragt zwei Mitglieder 
 
 <sup>2</sup> Die Prüfungsdelegierte bzw. der Prüfungsdelegierte bestimmt hierfür ein Kollegium, dem die mit Referat und Korreferat betrauten Dozierenden angehören. Den Vorsitz führt ein habilitiertes Mitglied der Fakultät.
 
-<sup>3</sup> Können sich die Mitglieder des Kollegiums über die Bewertung der Arbeit und der im Kolloquium erbrachten Leistung nicht einigen, so wird der Notendurchschnitt berechnet. <sup>28</sup>
+<sup>3</sup> Können sich die Mitglieder des Kollegiums über die Bewertung der Arbeit und der im Kolloquium erbrachten Leistung nicht einigen, so wird der Notendurchschnitt berechnet. <sup>33</sup>
 
 ## § 28 Gesamtprädikate <a id="art-28"></a>
 
@@ -364,7 +368,7 @@ Bei Bestehen des Doktorexamens verleiht die Prüfungskommission aufgrund von Dis
 
 <sup>1</sup> Die Fakultät legt die Anzahl der ihr einzureichenden Pflichtexemplare der Dissertation fest.
 
-<sup>2</sup> Werden die Pflichtexemplare nach spätestens einem Jahr nach der Promotion nicht eingereicht, so kann die Dekanin bzw. der Dekan den Doktortitel nach Anhören der säumigen Person und nach Überschreiten einer Nachfrist entziehen. <sup>29</sup>
+<sup>2</sup> Werden die Pflichtexemplare nach spätestens einem Jahr nach der Promotion nicht eingereicht, so kann die Dekanin bzw. der Dekan den Doktortitel nach Anhören der säumigen Person und nach Überschreiten einer Nachfrist entziehen. <sup>34</sup>
 
 ## § 30 Promotion <a id="art-30"></a>
 
@@ -374,7 +378,7 @@ Bei Bestehen des Doktorexamens verleiht die Prüfungskommission aufgrund von Dis
 
 <sup>6.</sup> Doktor der Rechtswissenschaft ehrenhalber
 
-## § 31 <sup>30</sup> <a id="art-31"></a>
+## § 31 <sup>35</sup> <a id="art-31"></a>
 
 Die Fakultät kann um die Rechtswissenschaft oder das Rechtswesen verdienten Personen durch Beschluss, der mindestens zwei Drittel der anwesenden stimmberechtigten Mitglieder der Fakultätsversammlung erreicht, den Doktorgrad der Rechtswissenschaft ehrenhalber verleihen.
 
@@ -384,9 +388,9 @@ Die Fakultät kann um die Rechtswissenschaft oder das Rechtswesen verdienten Per
 
 <sup>1</sup> Zur Ergänzung der Bachelor- und Masterprüfungen sowie zur Ergänzung gleichwertiger Abschlüsse führt die Fakultät benotete und mit Credits bewertete Einzelfachprüfungen in Fächern des gesamten Studienangebots durch. Solche Prüfungen können vor oder nach dem Erwerb des Bachelor- bzw. Masterdiploms abgelegt werden.
 
-<sup>2</sup> Über die bestandene Einzelfachprüfung wird nach Wunsch der Studentin bzw. des Studenten ein besonderes Zertifikat ausgestellt oder das Diplom über die bestandene Bachelor- bzw. Masterprüfung ergänzt.
+<sup>2</sup> Auf Wunsch wird darüber eine besondere Leistungsbestätigung ausgestellt. <sup>36</sup>
 
-<sup>8.</sup> Mobilitätsprüfungen
+8\. Mobilitätsprüfungen
 
 ## § 33 <a id="art-33"></a>
 
@@ -394,7 +398,7 @@ Die Fakultät führt Mobilitätsprüfungen für Studierende durch, welche ihr Ha
 
 <sup>9.</sup> Nebenfachprüfungen
 
-## § 34 <sup>31</sup> Allgemeines <a id="art-34"></a>
+## § 34 <sup>37</sup> Allgemeines <a id="art-34"></a>
 
 <sup>1</sup> Die Fakultätsversammlung umschreibt das Studienprogramm des Nebenfachs Rechtswissenschaft im Einvernehmen mit der jeweiligen Fakultät.
 
@@ -406,7 +410,7 @@ Die Fakultät führt Mobilitätsprüfungen für Studierende durch, welche ihr Ha
 
 <sup>5</sup> Soweit die §§ 34 und 34a keine besonderen Vorschriften enthalten, gelten die Bestimmungen dieser Studien- und Prüfungsordnung sinngemäss.
 
-## § 34a <sup>32</sup> <a id="art-34a"></a>
+## § 34a <sup>38</sup> Bestehen des Nebenfachs Rechtswissenschaft <a id="art-34a"></a>
 
 <sup>1</sup> Umfasst das Nebenfach Rechtswissenschaft 30 bis 60 Credits, so besteht das Nebenfach Rechtswissenschaft, wer bei benoteten Prüfungen nicht mehr als eine ungenügende Note erzielt.
 
@@ -416,13 +420,13 @@ III. Gemeinsame Bestimmungen
 
 1\. Prüfungsorgane
 
-## § 35 Prüfungskommission, Prüfungsdelegierte bzw. Prüfungsdelegierter und Ausschuss der Prüfungskommission <sup>33</sup> <a id="art-35"></a>
+## § 35 Prüfungskommission, Prüfungsdelegierte bzw. Prüfungsdelegierter und Ausschuss der Prüfungskommission <sup>39</sup> <a id="art-35"></a>
 
-<sup>1</sup> Die Durchführung der Prüfungen obliegt der Prüfungskommission, soweit nicht die Dekanin bzw. der Dekan Entscheidungsbefugnisse hat. Die Prüfungskommission besteht aus allen Prüfenden. <sup>33</sup>
+<sup>1</sup> Die Durchführung der Prüfungen obliegt der Prüfungskommission, soweit nicht die Dekanin bzw. der Dekan Entscheidungsbefugnisse hat. Die Prüfungskommission besteht aus allen Prüfenden. <sup>39</sup>
 
 <sup>2</sup> Die Fakultät bestimmt eine hauptamtliche Professorin bzw. einen hauptamtlichen Professor als Prüfungsdelegierte bzw. als Prüfungsdelegierten und umschreibt die Aufgaben.
 
-<sup>3</sup> Die Fakultätsversammlung kann einzelne Aufgaben einem Ausschuss übertragen, der aus der Dekanin bzw. dem Dekan, der Prüfungsdelegierten bzw. der Prüfungsdelegierten sowie den Vorsitzenden der Fachbereiche besteht. <sup>33</sup>
+<sup>3</sup> Die Fakultätsversammlung kann einzelne Aufgaben einem Ausschuss übertragen, der aus der Dekanin bzw. dem Dekan, der Prüfungsdelegierten bzw. der Prüfungsdelegierten sowie den Vorsitzenden der Fachbereiche besteht. <sup>39</sup>
 
 ## § 36 Prüfungsberechtigte <a id="art-36"></a>
 
@@ -438,11 +442,11 @@ III. Gemeinsame Bestimmungen
 
 <sup>2</sup> Mündliche Einzelprüfungen dauern 20 Minuten, mündliche Zweierprüfungen 30 Minuten.
 
-<sup>3</sup> Prüfende und beisitzende Person bewerten die Prüfungsleistungen im gegenseitigen Einvernehmen. Kommt keine Einigung zustande, entscheidet die prüfende Person. <sup>34</sup>
+<sup>3</sup> Prüfende und beisitzende Person bewerten die Prüfungsleistungen im gegenseitigen Einvernehmen. Kommt keine Einigung zustande, entscheidet die prüfende Person. <sup>40</sup>
 
-<sup>4</sup> Die beisitzende Person zeichnet den Gang und den wesentlichen Inhalt des Prüfungsgesprächs auf. Die Prüfungskommission kann beschliessen, dass mündliche Prüfungen stattdessen auf Tonband oder auf andere Weise aufgenommen werden. <sup>35</sup>
+<sup>4</sup> Die beisitzende Person zeichnet den Gang und den wesentlichen Inhalt des Prüfungsgesprächs auf. Die Prüfungskommission kann beschliessen, dass mündliche Prüfungen stattdessen auf Tonband oder auf andere Weise aufgenommen werden. <sup>41</sup>
 
-3\. Vernetzung schriftlicher Arbeiten mit der Forschung <sup>36</sup>
+3\. Vernetzung schriftlicher Arbeiten mit der Forschung <sup>42</sup>
 
 ## § 38 <a id="art-38"></a>
 
@@ -460,7 +464,7 @@ Die Studierenden müssen sich für die Prüfungen anmelden. Die Prüfungsanmeldu
 
 Tritt die Kandidatin bzw. der Kandidat die Prüfung nicht an oder legt sie bzw. er ohne triftigen Grund nicht alle Prüfungsteile ab, so gilt die Prüfung als nicht bestanden. Triftige Gründe sind namentlich eigene, durch Arztzeugnis nachgewiesene Krankheit oder schwere Erkrankung oder Todesfall in der Familie.
 
-## § 41 <sup>37</sup> Endgültige Abweisung an einer anderen Rechtsfakultät <a id="art-41"></a>
+## § 41 <sup>43</sup> Endgültige Abweisung an einer anderen Rechtsfakultät <a id="art-41"></a>
 
 Zu den Prüfungen nach dieser Ordnung wird nicht zugelassen, wer an einer anderen Rechtsfakultät des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
 
@@ -468,15 +472,15 @@ Zu den Prüfungen nach dieser Ordnung wird nicht zugelassen, wer an einer andere
 
 ## § 42 Prüfungssprache <a id="art-42"></a>
 
-<sup>1</sup> Wird vor der Prüfung nichts anderes bekannt gemacht, so ist die Prüfungssprache Deutsch. <sup>38</sup>
+<sup>1</sup> Wird vor der Prüfung nichts anderes bekannt gemacht, so ist die Prüfungssprache Deutsch. <sup>44</sup>
 
 <sup>2</sup> Dissertationen können in Deutsch, Französisch, Italienisch oder Englisch verfasst werden. Die Prüfungskommission kann im Einzelfall eine andere Sprache zulassen.
 
-## § 43 <sup>39</sup> Verlängerung der Prüfungsdauer <a id="art-43"></a>
+## § 43 <sup>45</sup> Verlängerung der Prüfungsdauer <a id="art-43"></a>
 
 Die Prüfungsdelegierte bzw. der Prüfungsdelegierte kann bei Vorliegen triftiger Gründe, insbesondere wegen einer anderen Maturitätssprache als Deutsch, die Dauer mündlicher und schriftlicher Prüfungen im Einzelfall auf Gesuch hin angemessen verlängern.
 
-## § 44 <sup>40</sup> Unkorrektheiten bei schriftlichen Prüfungen <a id="art-44"></a>
+## § 44 <sup>46</sup> Unkorrektheiten bei schriftlichen Prüfungen <a id="art-44"></a>
 
 <sup>1</sup> Es ist unzulässig, während einer schriftlichen Prüfung:
 
@@ -488,7 +492,7 @@ c.    die Ruhe im Raum absichtlich zu stören.
 
 <sup>2</sup> Im Falle von Unkorrektheiten kann auf die Note 1 in der betreffenden Prüfung erkannt werden. Die Dekanin bzw. der Dekan trifft den Entscheid nach Anhören der fehlbaren Person.
 
-## § 44a <sup>41</sup> Unkorrektheiten bei schriftlichen Arbeiten und Dissertationen <a id="art-44a"></a>
+## § 44a <sup>47</sup> Unkorrektheiten bei schriftlichen Arbeiten und Dissertationen <a id="art-44a"></a>
 
 <sup>1</sup> Es ist unzulässig, bei schriftlichen Arbeiten
 
@@ -498,11 +502,11 @@ b.   aus anderen Quellen ohne Quellenangabe zu zitieren (Plagiate).
 
 <sup>2</sup> Im Fall von Unkorrektheiten bei schriftlichen Arbeiten kann auf Nichtbestehen bzw. auf Note 1 erkannt werden. Die Dekanin bzw. der Dekan entscheidet nach Anhören der fehlbaren Person.
 
-<sup>3</sup> Der Entzug von Titeln wegen Unkorrektheiten bei schriftlichen Arbeiten und Dissertationen richtet sich nach § 19 des Statuts der Universität Luzern <sup>42</sup>   .
+<sup>3</sup> Der Entzug von Titeln wegen Unkorrektheiten bei schriftlichen Arbeiten und Dissertationen richtet sich nach § 19 des Statuts der Universität Luzern <sup>48</sup>  .
 
 <sup>6.</sup> Benotung von Prüfungen und Erwerb von Credits
 
-## § 45 Prüfungsnoten, Erwerb von Credits, Gewichtung von Prüfungsnoten <sup>43</sup> <a id="art-45"></a>
+## § 45 Prüfungsnoten, Erwerb von Credits, Gewichtung von Prüfungsnoten <sup>49</sup> <a id="art-45"></a>
 
 <sup>1</sup> Die Prüfungsleistungen werden auf einer Notenskala von 1–6 Punkten mit einer vollen oder halben Note bewertet.
 
@@ -522,7 +526,7 @@ f.    3,5–1   nicht ausreichend.
 
 <sup>3</sup> Credits werden durch das Bestehen sachdienlicher Kontrollen der Studienleistungen erworben, so insbesondere durch genügende Leistungen in benoteten und unbenoteten Prüfungen, Referaten und Tests.
 
-<sup>4</sup> Prüfungsnoten werden bei Fächern bis 9 Credits einfach, bei Fächern ab 10 Credits zweifach gewichtet. Die Note der Verbundprüfung wird dreifach gewichtet. <sup>43</sup>
+<sup>4</sup> Prüfungsnoten werden bei Fächern bis 9 Credits einfach, bei Fächern ab 10 Credits zweifach gewichtet. Die Note der Verbundprüfung wird dreifach gewichtet. <sup>49</sup>
 
 ## § 46 Gesamtprädikat <a id="art-46"></a>
 
@@ -560,15 +564,21 @@ Die Prüfungsgebühren richten sich nach den Bestimmungen über die Erhebung von
 
 Zur Vermeidung von Härtefällen kann die Fakultät ausnahmsweise von einzelnen Bestimmungen dieser Ordnung abweichen. IV. Schlussbestimmungen
 
-## § 50 <sup>44</sup> Wegleitung <a id="art-50"></a>
+## § 50 <sup>50</sup> Wegleitung <a id="art-50"></a>
 
 Die Fakultätsversammlung formuliert eine Wegleitung.
 
-## § 50a <sup>45</sup> Schlussbestimmungen zu den Änderungen vom 21. September 2005 und vom 28. Juni 2006 <sup>46</sup> <a id="art-50a"></a>
+## § 50a <sup>51</sup> Schlussbestimmungen zu den Änderungen vom 21. September 2005, vom 28. Juni 2006 und vom 24. Januar 2007 <sup>52</sup> <a id="art-50a"></a>
 
-<sup>1</sup> Die Änderung von § 11 Absatz 1a und h sowie Absatz 2 tritt am 1. Oktober 2006 in Kraft. <sup>46</sup>
+<sup>1</sup> Die Änderung von § 11 Absatz 1a und h sowie Absatz 2 tritt am 1. Oktober 2006 in Kraft. <sup>53</sup>
 
 <sup>2</sup> Bei Studierenden, die ihr Studium vor dem 1. Oktober 2004 aufgenommen haben, bleiben die zwei schlechtesten Noten für die Berechnung des Gesamtprädikats gestrichen, sofern sie die Masterprüfung nach neun Semestern abschliessen.
+
+<sup>2a</sup> Bei Studierenden, die ihr Studium vor dem 1. September 2007 aufgenommen haben, bleiben die zwei schlechtesten Noten für die Berechnung des Gesamtprädikats des Bachelordurchschnitts (§ 15 Abs. 2 in der Fassung vom 27. Juni 2001) unberücksichtigt, sofern sie die Bachelorprüfung nach sechs Semestern abschliessen. <sup>52</sup>
+
+<sup>2b</sup> Seminararbeiten, die für ein Seminar ab dem Herbstsemester 2007 verfasst werden, werden benotet und mit Credits bewertet (§ 11 Abs. 1b). Die für frühere Semester verfassten Seminararbeiten werden lediglich mit Credits bewertet (§ 13 Unterabs. d in der Fassung vom 27. Juni 2001). <sup>52</sup>
+
+<sup>2c</sup> Studierende, die ihr Masterstudium vor dem 1. Oktober 2006 aufgenommen haben, unterstehen der bisherigen Regelung von § 18 Absatz 4 («Auf die nichtjuristischen Fächer müssen mindestens 6 und dürfen höchstens 24 Credits entfallen. Die Hälfte der Credits kann ohne benotete Prüfung erworben werden.»). <sup>52</sup>
 
 <sup>3</sup> Zusätzliche Lizentiate gemäss den bisherigen § 22 Absatz 3 und § 23 Absatz 1 werden auf Antrag noch bis Ende Wintersemester 2007/08 abgegeben.
 
@@ -576,9 +586,7 @@ Die Fakultätsversammlung formuliert eine Wegleitung.
 
 ## § 51 Inkrafttreten <a id="art-51"></a>
 
-Die Studien- und Prüfungsordnung tritt am 1. Oktober 2001 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 27. Juni 2001
+Die Studien- und Prüfungsordnung tritt am 1. Oktober 2001 in Kraft. Sie ist zu veröffentlichen. Luzern, 27. Juni 2001
 
 Im Namen des Universitätsrates
 
@@ -592,7 +600,7 @@ Der Rektor: Walter Kirchschläger * G 2001 253
 
 3 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
 
-4 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+4 Fassung gemäss Änderung vom 24. Januar 2007, in Kraft seit dem 1. September 2007 (G 2007 25).
 
 5 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
@@ -608,75 +616,87 @@ Der Rektor: Walter Kirchschläger * G 2001 253
 
 11 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
 
-11a Gemäss Änderung vom 28. Juni 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 173), wurden die Absätze 1a und 2 neu gefasst.
+12 Gemäss Änderung vom 28. Juni 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 173), wurden die Absätze 1a und 2 neu gefasst.
 
-12 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Oktober 2006 (G 2005 325).
+13 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Oktober 2006 (G 2005 325).
 
-13 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+14 Fassung gemäss Änderung vom 24. Januar 2007, in Kraft seit dem 1. September 2007 (G 2007 25).
 
-14 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+15 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
-15 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
+16 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
-16 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
+17 Gemäss Änderung vom 24. Januar 2007, in Kraft seit dem 1. September 2007 (G 2007 25), wurde Unterabsatz d aufgehoben und Unterabsatz g neu gefasst.
 
-17 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
+18 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
 
-18 Eingefügt durch Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+19 Aufgehoben durch Änderung vom 24. Januar 2007, in Kraft seit dem 1. September 2007 (G 2007 25).
 
-19 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
+20 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
 
-20 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+21 Fassung gemäss Änderung vom 24. Januar 2007, in Kraft seit dem 1. September 2007 (G 2007 25).
 
-21 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+22 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
 
-22 Aufgehoben durch Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
+23 Eingefügt durch Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
-23 Gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281), wurde Absatz 1 neu gefasst und Absatz 3 eingefügt.
+24 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
 
-24 Aufgehoben durch Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
+25 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
-25 Aufgehoben durch Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325). 26 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
+26 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281). 27 Aufgehoben durch Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
 
-27 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
+28 Gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281), wurde Absatz 1 neu gefasst und Absatz 3 eingefügt.
 
-28 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
+29 Aufgehoben durch Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
 
-29 Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
+30 Aufgehoben durch Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
 
-30 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
+31 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
 
-31 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+32 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
 
-32 Eingefügt durch Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+33 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
 
-33 Gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325), wurden die Sachüberschrift und Absatz 1 neu gefasst sowie Absatz 3 eingefügt.
+34 Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
 
-34 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+35 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 441).
 
-35 Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
-
-36 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+36 Fassung gemäss Änderung vom 24. Januar 2007, in Kraft seit dem 1. September 2007 (G 2007 25).
 
 37 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
-38 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+38 Eingefügt durch Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
-39 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+39 Gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325), wurden die Sachüberschrift und Absatz 1 neu gefasst sowie Absatz 3 eingefügt.
 
-40 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
+40 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
 41 Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
 
-42 SRL Nr. 539c
+42 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
-43 Gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325), wurde die Sachüberschrift neu gefasst und Absatz 4 eingefügt.
+43 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
 44 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
-45 Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
+45 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
 
-46 Fassung gemäss Änderung vom 28. Juni 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 173). Tabelle der Änderungen der Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern vom 27. Juni 2001 (G 2001 253)
+46 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
+
+47 Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
+
+48 SRL Nr. 539c
+
+49 Gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325), wurde die Sachüberschrift neu gefasst und Absatz 4 eingefügt.
+
+50 Fassung gemäss Änderung vom 25. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 281).
+
+51 Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 325).
+
+52 Gemäss Änderung vom 24. Januar 2007, in Kraft seit dem 1. September 2007 (G 2007 25), wurde die Sachüberschrift neu gefasst und die Absätze 2a–2c eingefügt.
+
+53 Fassung gemäss Änderung vom 28. Juni 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 173). Tabelle der Änderungen der Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern vom 27. Juni 2001 (G 2001 253)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -691,5 +711,4 @@ Der Rektor: Walter Kirchschläger * G 2001 253
 | 4.  Änderung | 21. 9. 05 | — | G 2005 325 | §§ 11, 14, 22, 23, 29, 35, 37, 44, 45 | geändert |
 | §§ 44a, 50a | eingefügt |
 | 5. | Änderung | 28. 6. 06 | — | G 2006 173 | §§ 11, 50a | geändert |
-
-Bestehen des Nebenfachs Rechtswissenschaft
+| 6. | Änderung | 24. 1. 07 | — | G 2007 25 | §§ 2, 11, 13, 15, 18, 32, 50a geändert |
