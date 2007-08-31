@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -23,8 +23,8 @@
 | [539h](539h%20Reglement%20%C3%BCber%20die%20Anstellung%20von%20Assistenzprofessorinnen%20und%20Assistenzprofessoren%20sowie%E2%80%A6.md) | Reglement über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren sowie SNF-Förderprofessorinnen und SNF-Förderprofessoren |  | 2006-06-01 | 2006-06-01 ([LU 2006-25](https://srl.lu.ch/api/de/change_documents/file_dictionaries/910/pdf_file)) |
 | [539i](539i%20Rahmenreglement%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Universit%C3%A4t%20Luzern.md) | Rahmenreglement für die Weiterbildung an der Universität Luzern |  | 2007-01-01 | 2007-01-01 |
 | [540a](540a%20Reglement%20der%20Fakult%C3%A4t%20III%20f%C3%BCr%20Rechtswissenschaft%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%29.md) | Reglement der Fakultät III für Rechtswissenschaft der Universität Luzern | Fakultätsreglement | 2006-01-01 | 2007-08-01 ([LU 2007-4](https://srl.lu.ch/api/de/change_documents/file_dictionaries/779/pdf_file)) |
-| [540b](540b%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20III%20f%C3%BCr%20Rechtswissenschaft%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern |  | 2006-10-01 | 2006-10-01 |
-| [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2004-10-01 | 2007-01-01 |
+| [540b](540b%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20III%20f%C3%BCr%20Rechtswissenschaft%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern |  | 2006-10-01 | 2007-09-01 |
+| [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2004-10-01 | 2007-09-01 |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 1999-03-01 |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
 | [541d](541d%20Promotionsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2005-03-15 | 2005-03-15 |
@@ -36,5 +36,6 @@
 | [542d](542d%20Reglement%20%C3%BCber%20das%20Weiterbildungsprogramm%20Interkulturelle%20Kommunikation%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über das Weiterbildungsprogramm Interkulturelle Kommunikation der Universität Luzern |  | 2003-04-09 | 2003-04-09 |
 | [542e](542e%20Reglement%20%C3%BCber%20das%20Weiterbildungsprogramm%20E-Learning%20und%20Wissensmanagement%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über das Weiterbildungsprogramm E-Learning und Wissensmanagement der Universität Luzern |  | 2004-01-01 | 2004-01-01 |
 | [542f](542f%20Reglement%20%C3%BCber%20die%20Nachdiplomkurse%20Philosophie%20%2B%20Management%E2%80%A6%20%28WBR%20UniLU%20MAS%20Philosophy%20%2B%20Management%29.md) | Reglement über die Nachdiplomkurse Philosophie + Management Kursstufe I, Kursstufe II und Kursstufe III (NDK P+M I, NDK P+M II und NDK P+M III) an der Fakultät II für Geisteswissenschaften der Universität Luzern | WBR UniLU MAS Philosophy + Management | 2005-04-01 | 2005-04-01 |
+| [542g](542g%20Reglement%20%C3%BCber%20den%20Master%20in%20Advanced%20Studies%20in%20Public%20History%20an%20der%20Fakult%C3%A4t%20II%20f%C3%BCr%20Kultur%E2%80%A6.md) | Reglement über den Master in Advanced Studies in Public History an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern |  | 2007-09-01 | 2007-09-01 |
 | [543a](543a%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
 | [543b](543b%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2006-02-09 | 2006-02-09 |
