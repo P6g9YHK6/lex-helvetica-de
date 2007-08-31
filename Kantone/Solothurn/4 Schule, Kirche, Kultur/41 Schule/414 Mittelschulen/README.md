@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Bereiche
 
@@ -23,7 +23,6 @@
 | [414.114](414.114%20Verordnung%20%C3%BCber%20die%20Maturit%C3%A4tsschulen%20des%20Kantons%20Solothurn%20%28Gymnasiumsverordnung%3B%20GymV%29.md) | Verordnung über die Maturitätsschulen des Kantons Solothurn | Gymnasiumsverordnung; GymV | 1998-08-01 | 2006-08-01 ([SO GS 101, 44](https://bgs.so.ch/api/de/change_documents/file_dictionaries/398/pdf_file)) |
 | [414.114.1](414.114.1%20Verk%C3%BCrzung%20der%20Schuldauer%20an%20den%20Maturit%C3%A4tsschulen%20durch%20Streichung%20des%20Maturahalbjahres.md) | Verkürzung der Schuldauer an den Maturitätsschulen durch Streichung des Maturahalbjahres |  | 1997-07-02 | 1998-08-01 |
 | [414.114.2](414.114.2%20Rahmenstundentafel%20f%C3%BCr%20das%20MAR-konforme%20Gymnasium.md) | Rahmenstundentafel für das MAR-konforme Gymnasium |  | 1998-08-01 | 1998-08-01 |
-| [414.114.3](414.114.3%20Verordnung%20%C3%BCber%20das%20Pflichtpensum%20f%C3%BCr%20Lehrpersonen%20an%20den%20Mittelschulen.md) | Verordnung über das Pflichtpensum für Lehrpersonen an den Mittelschulen |  | 2001-08-01 | 2001-08-01 |
 | [414.116.2](414.116.2%20Errichtung%20und%20Betrieb%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein%20in%20Laufen.md) | Errichtung und Betrieb des Regionalen Gymnasiums Laufental-Thierstein in Laufen |  | 1975-10-02 | 1975-10-02 |
 | [414.116.21](414.116.21%20Vertrag%20%C3%BCber%20das%20Regionale%20Gymnasium%20Laufental-Thierstein.md) | Vertrag über das Regionale Gymnasium Laufental-Thierstein |  | 2002-01-01 | 2006-07-01 |
 | [414.116.22](414.116.22%20Verordnung%20%C3%BCber%20die%20Aufnahme%20ins%20Regionale%20Gymnasium%20Laufental-Thierstein.md) | Verordnung über die Aufnahme ins Regionale Gymnasium Laufental-Thierstein |  | 1994-10-01 | 2002-08-01 ([SO GS 97, 132](https://bgs.so.ch/api/de/change_documents/file_dictionaries/33/pdf_file)) |
