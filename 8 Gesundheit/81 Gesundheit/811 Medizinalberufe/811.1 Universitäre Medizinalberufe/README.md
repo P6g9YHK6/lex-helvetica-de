@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [811.112.0](811.112.0%20Verordnung%20%C3%BCber%20Diplome%2C%20Ausbildung%2C%20Weiterbildung%E2%80%A6%20%28Medizinalberufeverordnung%2C%20MedBV%29.md) | Verordnung vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen (Medizinalberufeverordnung, MedBV) | MedBV | 2007-09-01 | 2007-09-01 ([AS 2007 4055](https://fedlex.data.admin.ch/eli/oc/2007/538)) |
 | [811.112.021](811.112.021%20Gesch%C3%A4ftsreglement%20des%20Schweizerischen%20Akkreditierungsrates.md) | Geschäftsreglement vom 27. Juni 2007 des Schweizerischen Akkreditierungsrates |  | 2007-09-01 | 2007-09-01 ([AS 2007 4073](https://fedlex.data.admin.ch/eli/oc/2007/539)) |
 | [811.112.022](811.112.022%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Akkreditierung%20der%20Studieng%C3%A4nge%20der%20universit%C3%A4ren%20Medizinalberufe.md) | Verordnung des EDI vom 20. August 2007 über die Akkreditierung der Studiengänge der universitären Medizinalberufe |  | 2007-09-01 | 2007-09-01 ([AS 2007 4077](https://fedlex.data.admin.ch/eli/oc/2007/540)) |
+| [811.112.03](811.112.03%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Akkreditierung%20der%20Weiterbildungsg%C3%A4nge%20der%20universit%C3%A4ren%20Medizinalberufe.md) | Verordnung des EDI vom 20. August 2007 über die Akkreditierung der Weiterbildungsgänge der universitären Medizinalberufe |  | 2007-09-01 | 2007-09-01 ([AS 2007 4081](https://fedlex.data.admin.ch/eli/oc/2007/541)) |
 | [811.112.11](811.112.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20bei%20den%20eidgen%C3%B6ssischen%20Medizinalpr%C3%BCfungen.md) | Verordnung vom 12. November 1984 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen |  | 1986-06-01 | 2006-01-01 ([AS 2005 5255](https://fedlex.data.admin.ch/eli/oc/2005/728)) |
 | [811.112.241](811.112.241%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20an%20der%20medizinischen%E2%80%A6.md) | Verordnung vom 1. November 1999 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Bern |  | 1999-11-01 | 2002-10-01 ([AS 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.242](811.112.242%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%E2%80%A6.md) | Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der Fakultät für Biologie und Medizin der Universität Lausanne |  | 2004-11-01 | 2004-11-01 ([AS 2004 4475](https://fedlex.data.admin.ch/eli/oc/2004/678)) |
