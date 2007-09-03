@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,3 @@
 | [941.103.3](941.103.3%20Verordnung%20%C3%BCber%20die%20Ausserkurssetzung%20der%20Einrappenst%C3%BCcke.md) | Verordnung vom 12. April 2006 über die Ausserkurssetzung der Einrappenstücke |  | 2007-01-01 | 2007-01-01 ([AS 2006 1799](https://fedlex.data.admin.ch/eli/oc/2006/283)) |
 | [941.13](941.13%20Bundesgesetz%20%C3%BCber%20die%20internationale%20W%C3%A4hrungshilfe%20%28W%C3%A4hrungshilfegesetz%2C%20WHG%29.md) | Bundesgesetz vom 19. März 2004 über die internationale Währungshilfe (Währungshilfegesetz, WHG) | WHG | 2004-10-01 | 2004-10-01 ([AS 2004 4177](https://fedlex.data.admin.ch/eli/oc/2004/625)) |
 | [941.15](941.15%20Bundesbeschluss%20%C3%BCber%20den%20Beitritt%20zu%20den%20Allgemeinen%20Kreditvereinbarungen%20des%20Internationalen%E2%80%A6.md) | Bundesbeschluss vom 14. Dezember 1983 über den Beitritt zu den Allgemeinen Kreditvereinbarungen des Internationalen Währungsfonds |  | 1983-12-14 | 1983-12-14 ([AS 1984 845](https://fedlex.data.admin.ch/eli/oc/1984/845_845_845)) |
-| [941.151.4](941.151.4%20Bundesbeschluss%20%C3%BCber%20die%20Verl%C3%A4ngerung%20der%20Teilnahme%20der%20Schweiz%20an%20den%20Allgemeinen%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2003 über die Verlängerung der Teilnahme der Schweiz an den Allgemeinen Kreditvereinbarungen des Internationalen Währungsfonds |  | 2003-12-26 | 2003-12-26 ([AS 2004 1037](https://fedlex.data.admin.ch/eli/oc/2004/112)) |
