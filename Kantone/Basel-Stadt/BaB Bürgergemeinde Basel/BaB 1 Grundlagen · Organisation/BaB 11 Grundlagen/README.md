@@ -1,0 +1,11 @@
+# 📂 BS BaB 11: Grundlagen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [BaB 111.100](BaB%20111.100%20Gemeindeordnung%20der%20B%C3%BCrgergemeinde%20der%20Stadt%20Basel.md) | Gemeindeordnung der Bürgergemeinde der Stadt Basel |  | 2007-09-05 | 2007-09-05 |
