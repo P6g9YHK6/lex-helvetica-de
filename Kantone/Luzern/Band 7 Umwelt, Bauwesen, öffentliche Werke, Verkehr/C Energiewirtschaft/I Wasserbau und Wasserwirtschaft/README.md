@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [760](760%20Wasserbaugesetz%20%28WBG%29.md) | Wasserbaugesetz | WBG | 2004-04-01 | 2007-01-01 |
 | [762](762%20Dekret%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Kosten%20der%20Korrektion%20der%20Luthern%20und%20der%20Wigger%20mit%20ihren%E2%80%A6.md) | Dekret über einen Staatsbeitrag an die Kosten der Korrektion der Luthern und der Wigger mit ihren Zuflüssen |  | 1974-09-22 | 1974-09-22 |
+| [763](763%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Regulierung%20des%20Abflusses%20des%20Vierwaldst%C3%A4ttersees%20%28IVRV%29.md) | Interkantonale Vereinbarung über die Regulierung des Abflusses des Vierwaldstättersees | IVRV | 2007-09-19 | 2007-09-19 ([LU 2008-38](https://srl.lu.ch/api/de/change_documents/file_dictionaries/724/pdf_file)) |
 | [764](764%20Reglement%20%C3%BCber%20das%20%C3%96ffnen%20und%20Schliessen%20des%20Reusswehres%20in%20Luzern%20%28Wehrreglement%29.md) | Reglement über das Öffnen und Schliessen des Reusswehres in Luzern | Wehrreglement | 1867-11-22 | 1867-11-22 |
 | [768](768%20Beschluss%20%C3%BCber%20Sicherheitsmassnahmen%20auf%20zugefrorenen%20Seen.md) | Beschluss über Sicherheitsmassnahmen auf zugefrorenen Seen |  | 1977-01-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [770](770%20Wassernutzungs-%20und%20Wasserversorgungsgesetz%20%28WNVG%29.md) | Wassernutzungs- und Wasserversorgungsgesetz | WNVG | 2005-01-01 | 2007-01-01 |
