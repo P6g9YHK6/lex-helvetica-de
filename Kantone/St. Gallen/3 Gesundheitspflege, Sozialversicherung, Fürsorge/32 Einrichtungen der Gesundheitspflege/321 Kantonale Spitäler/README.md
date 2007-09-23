@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [321.912.2](321.912.2%20Grossratsbeschluss%20%C3%BCber%20den%20Ausbau%20der%20Chirurgie%20und%20der%20Radiologie%20im%20Kantonsspital%20St.Gallen.md) | Grossratsbeschluss über den Ausbau der Chirurgie und der Radiologie im Kantonsspital St.Gallen |  | 1991-11-14 | 1991-11-14 |
 | [321.915.1](321.915.1%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Schulen%20f%C3%BCr%20Spitalberufe%20in%20St.Gallen.md) | Grossratsbeschluss über den Neubau der Schulen für Spitalberufe in St.Gallen |  | 1988-01-07 | 1988-01-07 |
 | [321.915.10](321.915.10%20Kantonsratsbeschluss%C3%BCber%20die%20Erweiterung%20des%20Hauses%2024%20des%20Kantonsspitals%20St.Gallen.md) | Kantonsratsbeschlussüber die Erweiterung des Hauses 24 des Kantonsspitals St.Gallen |  | 2007-06-19 | 2007-06-19 |
+| [321.915.11](321.915.11%20Kantonsratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Institute%20f%C3%BCr%20Pathologie%20und%20f%C3%BCr%20Rechtsmedizin%20am%E2%80%A6.md) | Kantonsratsbeschluss über den Neubau der Institute für Pathologie und für Rechtsmedizin am Kantonsspital St.Gallen |  | 2007-09-24 | 2007-09-24 |
 | [321.915.2](321.915.2%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20einer%20zweiten%20Transformatorenstation%20mit%20zus%C3%A4tzlicher%20Notstromanlage%E2%80%A6.md) | Grossratsbeschluss über den Bau einer zweiten Transformatorenstation mit zusätzlicher Notstromanlage im Kantonsspital St.Gallen |  | 1990-01-01 | 1990-01-01 |
 | [321.915.3](321.915.3%20Grossratsbeschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Kernspintomographie%20am%20Kantonsspital%20St.Gallen.md) | Grossratsbeschluss über die Einführung der Kernspintomographie am Kantonsspital St.Gallen |  | 1990-01-01 | 1990-01-11 |
 | [321.915.4](321.915.4%20Grossratsbeschluss%20%C3%BCber%20den%20Nordanbau%20des%20Hauses%2001%20des%20Kantonsspitals%20St.Gallen.md) | Grossratsbeschluss über den Nordanbau des Hauses 01 des Kantonsspitals St.Gallen |  | 1990-11-08 | 1990-11-08 |
