@@ -4,14 +4,12 @@ nr: "310"
 title: "Finanzhaushaltsgesetz"
 short: "FHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/310"
-version_date: "2006-01-01"
+version_date: "2007-10-01"
 type: "Gesetz"
 adopted: "2017-06-01"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
-
-1
 
 # Finanzhaushaltsgesetz
 
@@ -45,7 +43,11 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Verfassung
 
 [^art_2-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
-### § 3 Rechtsgrundlage[^art_3-1] <a id="art-3"></a>
+## Rechtsgrundlage[^rechtsgrundlage1-1]
+
+[^rechtsgrundlage1-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+
+### § 3 <a id="art-3"></a>
 
 <sup>1</sup> Alle Ausgaben bedürfen einer rechtlichen Grundlage.
 
@@ -61,10 +63,9 @@ d. der Beschaffung der für die Verwaltungstätigkeit erforderlichen Mittel und 
 
 e. die Folge eines Beschlusses des für die Ausgabenbewilligung zuständigen Organes ist.
 
-<sup>3</sup> Das Dekret definiert die Begriffe der gebundenen und der neuen Ausgabe.[^art_3-2]
+<sup>3</sup> Das Dekret definiert die Begriffe der gebundenen und der neuen Ausgabe.[^art_3-1]
 
-[^art_3-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
-[^art_3-2]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^art_3-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ### § 4 Sparsamkeit, Dringlichkeit, Wirtschaftlichkeit <a id="art-4"></a>
 
@@ -91,7 +92,7 @@ e. die Folge eines Beschlusses des für die Ausgabenbewilligung zuständigen Org
 
 a. rechtliche Grundlage;
 
-b. Nachweis eines öffentlichen Interesses an der Aufgabenerfüllung; c. Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann;
+b. Nachweis eines öffentlichen Interesses an der Aufgabenerfüllung; Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann;
 
 d. Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsempfänger;
 
@@ -403,13 +404,29 @@ Landrat zur Genehmigung vorzulegen.[^art_28-1]
 [^art_30-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 [^art_30-2]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
+### § 30a[^art_30a-1] Globalbudget <a id="art-30a"></a>
+
+<sup>1</sup> Für die Kantonsspitäler Liestal, Bruderholz und Laufen sowie für die Kantonalen Psychiatrischen Dienste wird ein Globalbudget in den Voranschlag aufgenommen.
+
+<sup>2</sup> Die Globalbudgets basieren auf den Leistungsaufträgen der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste.
+
+<sup>3</sup> Die Rechnung zu den Globalbudgets umfasst einen Rechenschaftsbericht über 11
+
+die erbrachten Leistungen.
+
+<sup>4</sup> Die Differenz zwischen dem Voranschlag und der Rechnung kann ganz oder teilweise zurückgestellt oder mit Rückstellungen gedeckt werden.
+
+<sup>5</sup> Der Regierungsrat regelt die Einzelheiten zum Gobalbudget.
+
+[^art_30a-1]: Ergänzung vom 23. Juni 2005 (GS 36.295), in Kraft seit 1. Oktober 2007.
+
 ## D. Finanzplan, Voranschlag und Staatsrechnung
 
 ### § 31 Finanzplan <a id="art-31"></a>
 
 <sup>1</sup> Der Regierungsrat erstellt jährlich einen Finanzplan.[^art_31-1]
 
-<sup>2</sup> Der Finanzplan enthält insbesondere: 11
+<sup>2</sup> Der Finanzplan enthält insbesondere:
 
 a. einen Überblick über die voraussichtliche Entwicklung von Aufwand und Ertrag der Laufenden Rechnung,
 
@@ -438,7 +455,7 @@ d. einen Überblick über die voraussichtliche Mittelbeschaffung.
 
 <sup>6</sup> Der Bericht des Regierungsrates weist die Höhe der beabsichtigten Mittelaufnahmen aus.
 
-<sup>7</sup> Wird für einen verwaltungsinternen Betrieb ein separater Voranschlag erstellt, ist sein Saldo in den Voranschlag für den allgemeinen Staatshaushalt einzustellen.
+<sup>7</sup> Wird für einen verwaltungsinternen Betrieb ein separater Voranschlag erstellt, ist sein Saldo in den Voranschlag für den allgemeinen Staatshaushalt einzustellen. 12
 
 [^art_32-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 [^art_32-2]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
@@ -454,9 +471,7 @@ d. einen Überblick über die voraussichtliche Mittelbeschaffung.
 
 <sup>4</sup> …[^art_33-3]
 
-<sup>5</sup> Werden für verwaltungsinterne Betriebe separate Verwaltungsrechnungen ge- 12
-
-führt oder Bestandesrechnungen ausgewiesen, sind diese in der Rechnung des allgemeinen Staatshaushaltes zu konsolidieren.[^art_33-4]
+<sup>5</sup> Werden für verwaltungsinterne Betriebe separate Verwaltungsrechnungen geführt oder Bestandesrechnungen ausgewiesen, sind diese in der Rechnung des allgemeinen Staatshaushaltes zu konsolidieren.[^art_33-4]
 
 [^art_33-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 [^art_33-2]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
@@ -487,7 +502,7 @@ a. Beschlüsse über neue oder zusätzliche einmalige Ausgaben von mehr als 2'00
 
 b. Beschlüsse über neue oder zusätzliche jährlich wiederkehrende Ausgaben von mehr als 500'000 Fr.;
 
-c. Beschlüsse, die eine jährlich wiederkehrende Einnahmenminderung von mehr als 500'000 Fr. zu Folge haben.
+c. Beschlüsse, die eine jährlich wiederkehrende Einnahmenminderung von mehr als 500'000 Fr. zu Folge haben. 13
 
 [^art_34-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
@@ -505,9 +520,9 @@ d. das Finanzvermögen;
 
 e. die Zweckänderung von Verwaltungsvermögen, sofern damit keine bedeutenden baulichen Massnahmen verbunden sind;
 
-f. die Aufnahme von Staatsanleihen im Rahmen von Finanzplan und Voranschlag; 13
+f. die Aufnahme von Staatsanleihen im Rahmen von Finanzplan und Voranschlag;
 
-g. ...[^art_35-1]
+...[^art_35-1] g.
 
 h.[^art_35-2] die Abgabe von Baurechten.
 
@@ -540,7 +555,7 @@ b. die Ausarbeitung von Voranschlag, Staatsrechnung, Nachtragskreditbegehren und
 
 c.[^art_36-1] die Stellungnahme zu allen finanzwirksamen Anträgen der Direktionen;
 
-d. die Rechnungsführung und der Zahlungsverkehr; sind andere Stellen damit beauftragt, nimmt die Finanz- und Kirchendirektion Koordinationsaufgaben wahr;
+d. die Rechnungsführung und der Zahlungsverkehr; sind andere Stellen damit beauftragt, nimmt die Finanz- und Kirchendirektion Koordinationsaufgaben wahr; 14
 
 e. die Liquiditätsplanung;
 
@@ -555,8 +570,6 @@ h. die Beratung der übrigen Direktionen in Finanzfragen und in Fragen des Rechn
 [^art_36-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ### § 37 Direktionen, Landeskanzlei und Gerichte <a id="art-37"></a>
-
-14
 
 Den Direktionen, der Landeskanzlei und dem Kantonsgericht obliegt:[^art_37-1]
 
@@ -585,7 +598,9 @@ a.[^art_38-1] dem Landrat und seinen Kommissionen zur Überwachung der verfassun
 
 b. dem Regierungsrat und den Direktionen zur Ausübung der Verwaltungskontrolle.
 
-<sup>2</sup> Die Finanzkontrolle ist fachlich selbständig und unabhängig. Administrativ ist sie der Finanz- und Kirchendirektion zugeordnet.
+<sup>2</sup> Die Finanzkontrolle ist fachlich selbständig und unabhängig. Administrativ ist sie 15
+
+der Finanz- und Kirchendirektion zugeordnet.
 
 [^art_38-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
@@ -597,7 +612,7 @@ Der Vorsteher oder die Vorsteherin wird durch den Landrat auf Vorschlag der Fina
 
 ### § 40[^art_40-1] Kriterien der Tätigkeit <a id="art-40"></a>
 
-Die Finanzkontrolle übt ihre Tätigkeit nach anerkannten Revisionsgrundsätzen aus, insbesondere nach den Kriterien der Ordnungsmässigkeit, der Rechtmässigkeit, der Wirtschaftlichkeit und der Wirksamkeit. 15
+Die Finanzkontrolle übt ihre Tätigkeit nach anerkannten Revisionsgrundsätzen aus, insbesondere nach den Kriterien der Ordnungsmässigkeit, der Rechtmässigkeit, der Wirtschaftlichkeit und der Wirksamkeit.
 
 [^art_40-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
@@ -634,9 +649,9 @@ f. die Körperschaften, Anstalten und Organisationen jeglicher Rechtsform ausser
 
 a. die Prüfung der Staatsrechnung;
 
-b. die Prüfung der Organisation und Abläufe der staatlichen Tätigkeit;
+b. die Prüfung der Organisation und Abläufe der staatlichen Tätigkeit; 16
 
-c. die Durchführung von Revisionen in ihrem Aufsichtsbereich sowie im Rahmen zusätzlicher Revisionsmandate;
+die Durchführung von Revisionen in ihrem Aufsichtsbereich sowie im Rahmen zusätzlicher Revisionsmandate;
 
 d. die Baurevision, umfassend die bauprojektbegleitenden Revisionen sowie nachträgliche Revisionen, Projektprüfungen und Ausmassprüfungen;
 
@@ -648,7 +663,7 @@ f. besondere Revisions- und Beratungsaufgaben im Auftrag des Landrates, des Regi
 
 <sup>3</sup> Sie kann zur Mitwirkung in Projekten, Arbeitsgruppen und Kommissionen zugezogen werden.
 
-<sup>4</sup> Sie darf keine Vollzugsaufgaben übernehmen. 16
+<sup>4</sup> Sie darf keine Vollzugsaufgaben übernehmen.
 
 [^art_42-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
@@ -681,13 +696,15 @@ f. besondere Revisions- und Beratungsaufgaben im Auftrag des Landrates, des Regi
 
 ## Rechtmässigkeit)
 
-<sup>1</sup> Weist die geprüfte Einheit eine Beanstandung zurück, welche die Ordnungsmässigkeit oder die Rechtmässigkeit berührt, so erlässt die Finanzkontrolle eine verbindliche Weisung. Zuvor orientiert sie die zuständige Direktion.
+<sup>1</sup> Weist die geprüfte Einheit eine Beanstandung zurück, welche die Ordnungsmässigkeit oder die Rechtmässigkeit berührt, so erlässt die Finanzkontrolle eine 17
+
+verbindliche Weisung. Zuvor orientiert sie die zuständige Direktion.
 
 <sup>2</sup> Die für die geprüfte Einheit zuständige Direktion kann die Weisung durch die Finanz- und Kirchendirektion überprüfen lassen. Gehört die Einheit zur Finanz- und Kirchendirektion, kann sie diese durch die Justiz-, Polizei- und Militärdirektion überprüfen lassen. Der Überprüfungsentscheid ist der Finanzkontrolle und der geprüften Einheit mitzuteilen.
 
 <sup>3</sup> Die Finanzkontrolle oder die für die geprüfte Einheit zuständige Direktion kann den Überprüfungsentscheid durch den Regierungsrat überprüfen lassen. Er entscheidet abschliessend.
 
-<sup>4</sup> Der Regierungsrat informiert die Finanzkommission und die Finanzkontrolle unverzüglich über alle Überprüfungsentscheide gemäss Absatz 3. 17
+<sup>4</sup> Der Regierungsrat informiert die Finanzkommission und die Finanzkontrolle unverzüglich über alle Überprüfungsentscheide gemäss Absatz 3.
 
 ### § 43c[^art_43c-1] Rückweisung (Wirtschaftlichkeit oder Wirksamkeit) <a id="art-43c"></a>
 
@@ -713,9 +730,9 @@ Weist die geprüfte Einheit eine Beanstandung zurück, welche die Wirtschaftlich
 
 <sup>2</sup> Der Landrat und seine Kommissionen können von der Finanzkontrolle ergänzende Auskünfte oder Abklärungen verlangen.
 
-<sup>3</sup> Die Finanz- und die Geschäftsprüfungskommission können jederzeit Einsicht in alle Revisionsberichte der Finanzkontrolle nehmen. Die Finanzkontrolle benach-
+<sup>3</sup> Die Finanz- und die Geschäftsprüfungskommission können jederzeit Einsicht in alle Revisionsberichte der Finanzkontrolle nehmen. Die Finanzkontrolle benach- 18
 
-<sup>4</sup> richtigt nach jeder Einsichtnahme den Regierungsrat .
+richtigt nach jeder Einsichtnahme den Regierungsrat .
 
 <sup>4</sup> Die landrätlichen Kommissionen unterrichten den Regierungsrat über die mit der Finanzkontrolle behandelten Geschäfte.
 
@@ -723,23 +740,18 @@ Weist die geprüfte Einheit eine Beanstandung zurück, welche die Wirtschaftlich
 
 [^art_44-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
-## Informationspflicht und Amtshilfe[^informationspflicht_und_amtshilfe6-1]
+### § 45 Informationspflicht und Amtshilfe[^art_45-1] <a id="art-45"></a>
 
-[^informationspflicht_und_amtshilfe6-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+<sup>1</sup> Alle Beschlüsse, Verfügungen und Verträge des Landrates, des Regierungsrates und der Direktionen und der richterlichen Behörden, soweit sie finanzielle Auswirkungen haben, müssen ohne Verzug der Finanzkontrolle und der Finanz- und Kirchendirektion zugestellt werden.
 
-### § 45 <a id="art-45"></a>
-
-<sup>1</sup> Alle Beschlüsse, Verfügungen und Verträge des Landrates, des Regierungsrates und der Direktionen und der richterlichen Behörden, soweit sie finanzielle 18
-
-Auswirkungen haben, müssen ohne Verzug der Finanzkontrolle und der Finanz- und Kirchendirektion zugestellt werden.
-
-<sup>2</sup> Die der Finanzaufsicht der Finanzkontrolle unterstellten Organe legen ihr auf Verlangen die notwendigen Unterlagen vor und gewähren ihr jede Unterstützung bei der Durchführung ihrer Aufgaben.[^art_45-1]
+<sup>2</sup> Die der Finanzaufsicht der Finanzkontrolle unterstellten Organe legen ihr auf Verlangen die notwendigen Unterlagen vor und gewähren ihr jede Unterstützung bei der Durchführung ihrer Aufgaben.[^art_45-2]
 
 [^art_45-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^art_45-2]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ## G. Schlussbestimmungen
 
-### 2
+### 5
 
 #### § 46 Aufhebung bisherigen Rechts <a id="art-46"></a>
 
@@ -765,4 +777,4 @@ Der Regierungsrat beschliesst das Inkrafttreten[^art_47-1] dieses Gesetzes.
 
 <sup>2</sup> GS 29.276, SGS 100
 
-<sup>2</sup> GS 26.784
+<sup>5</sup> GS 26.784
