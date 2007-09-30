@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [221.1](221.1%20Zivilprozessordnung.md) | Zivilprozessordnung |  | 2001-01-01 | 2007-01-01 |
+| [221.1](221.1%20Zivilprozessordnung.md) | Zivilprozessordnung |  | 2001-01-01 | 2007-10-01 |
