@@ -18,5 +18,5 @@
 | [175.11](175.11%20Verordnung%20zum%20Verwaltungsverfahrensgesetz%20Basel-Landschaft%20%28Vo%20VwVG%20BL%29.md) | Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft | Vo VwVG BL | 2005-01-01 | 2006-10-01 |
 | [178](178%20Anwaltsgesetz%20Basel-Landschaft.md) | Anwaltsgesetz Basel-Landschaft |  | 2003-01-01 | 2003-01-01 |
 | [178.11](178.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Anwaltsgesetz.md) | Verordnung über die Gebühren zum Anwaltsgesetz |  | 2002-11-07 | 2002-11-07 |
-| [178.111](178.111%20Reglement%20%C3%BCber%20die%20Anwaltspr%C3%BCfung%20und%20die%20Erteilung%20des%20Anwaltspatentes%20%28Anwaltspr%C3%BCfungsreglement%29.md) | Reglement über die Anwaltsprüfung und die Erteilung des Anwaltspatentes | Anwaltsprüfungsreglement | 2003-01-01 | 2003-01-01 |
+| [178.111](178.111%20Reglement%20%C3%BCber%20die%20Anwaltspr%C3%BCfung%20und%20die%20Erteilung%20des%20Anwaltspatentes%20%28Anwaltspr%C3%BCfungsreglement%29.md) | Reglement über die Anwaltsprüfung und die Erteilung des Anwaltspatentes | Anwaltsprüfungsreglement | 2003-01-01 | 2007-10-01 |
 | [178.112](178.112%20Tarifordnung%20f%C3%BCr%20die%20Anw%C3%A4ltinnen%20und%20Anw%C3%A4lte.md) | Tarifordnung für die Anwältinnen und Anwälte |  | 2004-01-01 | 2004-01-01 |
