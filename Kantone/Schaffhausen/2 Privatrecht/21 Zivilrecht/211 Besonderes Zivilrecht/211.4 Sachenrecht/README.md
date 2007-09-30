@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [211.440](211.440%20Dekret%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Dekret über die amtliche Vermessung |  | 1999-04-01 | 1999-04-01 |
 | [211.441](211.441%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Verordnung über die amtliche Vermessung |  | 1999-04-01 | 1999-04-01 |
 | [211.442](211.442%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20amtlichen%20Vermessung.md) | Verordnung über die Gebühren der amtlichen Vermessung |  | 1999-04-01 | 1999-04-01 |
+| [211.443](211.443%20Tarife%20f%C3%BCr%20die%20Nachf%C3%BChrungsarbeiten%20und%20die%20Daten-%20und%20Planabgabe%20des%20Vermessungsamtes.md) | Tarife für die Nachführungsarbeiten und die Daten- und Planabgabe des Vermessungsamtes |  | 2007-10-01 | 2007-10-01 |
