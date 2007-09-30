@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,5 @@
 | [414.417](414.417%20Reglement%20Erwerb%20eines%20zus%C3%A4tzlichen%20Stufendiploms%20%28gem%C3%A4ss%20den%20Richtlinien%20der%20EDK%20f%C3%BCr%20die%20Anrechnung%E2%80%A6.md) | Reglement Erwerb eines zusätzlichen Stufendiploms (gemäss den Richtlinien der EDK für die Anrechnung bereits erbrachter Studienleistungen vom 31. März und 25. August 2004) |  | 2006-10-23 | 2006-10-23 |
 | [414.417.1](414.417.1%20Reglement%20zum%20Zusatzdiplom%20Grundstufe%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zum Zusatzdiplom Grundstufe an der Pädagogischen Hochschule Zürich |  | 2007-09-01 | 2007-09-01 |
 | [414.418](414.418%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
+| [414.421.1](414.421.1%20Diplomreglement%20zum%20Master%20of%20Advanced%20Studies%20%28MAS%29%20P%C3%A4dagogische%20Hochschule%20Z%C3%BCrich%20%28PHZH%29%E2%80%A6.md) | Diplomreglement zum Master of Advanced Studies (MAS) Pädagogische Hochschule Zürich (PHZH) in Bildungsmanagement |  | 2007-10-01 | 2007-10-01 |
+| [414.421.2](414.421.2%20Diplomreglement%20zum%20Master%20of%20Advanced%20Studies%20%28MAS%29%20P%C3%A4dagogische%20Hochschule%20Z%C3%BCrich%20%28PHZH%29%E2%80%A6.md) | Diplomreglement zum Master of Advanced Studies (MAS) Pädagogische Hochschule Zürich (PHZH) in Bildungsinnovation |  | 2007-10-01 | 2007-10-01 |
