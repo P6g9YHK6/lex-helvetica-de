@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -20,13 +20,14 @@
 | [414.153](414.153%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2006-08-01 |
 | [414.153.1](414.153.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2006-08-01 |
 | [414.16](414.16%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Disziplinarordnung für die Kantonsschule Zug |  | 1998-01-16 | 1998-01-16 |
-| [414.161](414.161%20Disziplinarordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen.md) | Disziplinarordnung für das Kantonale Gymnasium Menzingen |  | 2005-01-21 | 2005-01-21 |
+| [414.161](414.161%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Menzingen.md) | Disziplinarordnung für die Kantonsschule Menzingen |  | 2005-01-21 | 2007-10-01 |
 | [414.18](414.18%20Verordnung%20%C3%BCber%20die%20Berufsvorbereitungsschule.md) | Verordnung über die Berufsvorbereitungsschule |  | 2005-05-28 | 2005-05-28 |
+| [414.182](414.182%20Disziplinarordnung%20f%C3%BCr%20das%20Schulische%20Br%C3%BCckenangebot%20des%20Kantons%20Zug.md) | Disziplinarordnung für das Schulische Brückenangebot des Kantons Zug |  | 2007-10-01 | 2007-10-01 |
 | [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2005-08-01 |
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2006-10-14 |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2005-08-01 |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2004-08-01 |
-| [414.26](414.26%20Disziplinarordnung%20f%C3%BCr%20die%20Fachmittelschule%20Zug.md) | Disziplinarordnung für die Fachmittelschule Zug |  | 2007-03-03 | 2007-03-03 |
+| [414.26](414.26%20Disziplinarordnung%20f%C3%BCr%20die%20Fachmittelschule%20Zug.md) | Disziplinarordnung für die Fachmittelschule Zug |  | 2007-03-03 | 2007-10-01 |
 | [414.301](414.301%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Fachhochschulvereinbarung |  | 2006-02-04 | 2006-02-04 ([ZG 28/163](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/168/pdf_file)) |
 | [414.302](414.302%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-08-01 | 2005-08-01 ([ZG 28/164](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/169/pdf_file)) |
 | [414.31](414.31%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2000-02-05 | 2000-02-05 ([ZG 26/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
