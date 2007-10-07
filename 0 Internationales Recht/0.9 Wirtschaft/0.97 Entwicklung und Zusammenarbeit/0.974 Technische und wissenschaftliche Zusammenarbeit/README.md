@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Bereiche
 
@@ -20,7 +20,6 @@
 | [0.974.11](0.974.11%20Satzung%20der%20Organisation%20der%20Vereinten%20Nationen%20f%C3%BCr%20industrielle%20Entwicklung%20%281979%29.md) | Satzung der Organisation der Vereinten Nationen vom 8. April 1979  für industrielle Entwicklung (mit Anhängen) |  | 1985-06-21 | 2007-02-05 ([AS 2007 2063](https://fedlex.data.admin.ch/eli/oc/2007/292)) |
 | [0.974.12](0.974.12%20%C3%9Cbereinkommen%20von%20Tampere%20%C3%BCber%20die%20Bereitstellung%20von%20Telekommunikationsmitteln%E2%80%A6%20%281998%29.md) | Übereinkommen von Tampere vom 18. Juni 1998 über die Bereitstellung von Telekommunikationsmitteln für Katastrophenschutz und Katastrophenhilfseinsätze |  | 2005-01-08 | 2005-01-08 ([AS 2011 3839](https://fedlex.data.admin.ch/eli/oc/2011/546)) |
 | [0.974.19](0.974.19%20Statuten%20des%20Internationalen%20Sekretariats%20f%C3%BCr%20Freiwilligendienst%20%28ISVS%29.md) | Statuten des Internationalen Sekretariats für Freiwilligendienst (ISVS) vom 19. Februar 1965 |  | 1968-06-01 | 1968-06-01 ([AS 1972 144](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
-| [0.974.212.3](0.974.212.3%20Abkommen%20mit%20der%20Regierung%20von%20Albanien%20%C3%BCber%20technische%2C%20finanzielle%20und%20humanit%C3%A4re%E2%80%A6%20%28Rahmenabkommen%29.md) | Abkommen vom 20. Februar 2001 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Albanien über technische, finanzielle und humanitäre Zusammenarbeit (Rahmenabkommen) |  | 2001-06-28 | 2001-06-28 ([AS 2003 2661](https://fedlex.data.admin.ch/eli/oc/2003/407)) |
 | [0.974.215.6](0.974.215.6%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Armenien%20%C3%BCber%20die%20technische%20und%20finanzielle%E2%80%A6%20%282004%29.md) | Abkommen vom 3. April 2004 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Armenien über die technische und finanzielle Zusammenarbeit sowie die humanitäre Hilfe |  | 2004-11-25 | 2004-11-25 ([AS 2005 2469](https://fedlex.data.admin.ch/eli/oc/2005/421)) |
 | [0.974.216.4](0.974.216.4%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Aserbaidschan%20%C3%BCber%20die%20technische%2C%20finanzielle%E2%80%A6%20%282006%29.md) | Abkommen vom 23. Februar 2006 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Aserbaidschan über die technische, finanzielle und humanitäre Zusammenarbeit |  | 2007-06-01 | 2007-06-01 ([AS 2006 3899](https://fedlex.data.admin.ch/eli/oc/2006/583)) |
 | [0.974.216.7](0.974.216.7%20Abkommen%20%C3%BCber%20technische%20Zusammenarbeit%20mit%20der%20Volksrepublik%20Bangladesch%20%281976%29.md) | Abkommen vom 7. April 1976 über technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Bangladesch |  | 1976-04-07 | 1976-04-07 ([AS 1976 2384](https://fedlex.data.admin.ch/eli/oc/1976/2384_2384_2384)) |
