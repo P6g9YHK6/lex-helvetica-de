@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [0.747.313.34](0.747.313.34%20Internationales%20%C3%9Cbereinkommen%20zur%20einheitlichen%20Feststellung%20einzelner%20Regeln%E2%80%A6%20%281952%29.md) | Internationales Übereinkommen vom 10. Mai 1952 zur einheitlichen Feststellung einzelner Regeln über die strafrechtliche Zuständigkeit bei Schiffszusammenstössen und anderen Ereignissen der Seeschifffahrt |  | 1955-11-20 | 2005-06-21 ([AS 2005 3903](https://fedlex.data.admin.ch/eli/oc/2005/537)) |
 | [0.747.322.2](0.747.322.2%20Internationales%20%C3%9Cbereinkommen%20zur%20einheitlichen%20Feststellung%20einzelner%20Regeln%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Internationales Übereinkommen vom 10. April 1926 zur einheitlichen Feststellung einzelner Regeln über Privilegien und Hypotheken an Seeschiffen (mit Schlussprotokoll) |  | 1954-11-28 | 2006-07-04 ([AS 2006 3343](https://fedlex.data.admin.ch/eli/oc/2006/526)) |
 | [0.747.323.1](0.747.323.1%20Internationales%20%C3%9Cbereinkommen%20zur%20einheitlichen%20Feststellung%20einzelner%20Regeln%E2%80%A6%20%281952%29.md) | Internationales Übereinkommen vom 10. Mai 1952 zur einheitlichen Feststellung einzelner Regeln über die vorsorgliche Beschlagnahme von Seeschiffen |  | 1956-02-24 | 2005-05-27 ([AS 2005 2337](https://fedlex.data.admin.ch/eli/oc/2005/399)) |
+| [0.747.331.51](0.747.331.51%20Internationales%20%C3%9Cbereinkommen%20zur%20einheitlichen%20Feststellung%20einzelner%20Regeln%E2%80%A6%20%28mit%20Zusatzprotokoll%29.md) | Internationales Übereinkommen vom 10. April 1926 zur einheitlichen Feststellung einzelner Regeln über die Immunität der staatlichen Schiffe (mit Zusatzprotokoll) |  | 1954-11-28 | 2007-10-08 ([AS 1954 749](https://fedlex.data.admin.ch/eli/oc/1954/749_767_663)) |
 | [0.747.331.52](0.747.331.52%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Haftung%E2%80%A6%20%28mit%20Unterzeichnungsprotokoll%29.md) | Internationales Übereinkommen vom 10. Oktober 1957 über die Beschränkung der Haftung der Eigentümer von Seeschiffen (mit Unterzeichnungsprotokoll) |  | 1968-05-31 | 2005-02-10 ([AS 2005 1599](https://fedlex.data.admin.ch/eli/oc/2005/246)) |
 | [0.747.331.521](0.747.331.521%20Protokoll%20zur%20%C3%84nderung%20des%20Internationalen%20%C3%9Cbereinkommens%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Haftung%E2%80%A6%20%281979%29.md) | Protokoll vom 21. Dezember 1979 zur Änderung des Internationalen Übereinkommens vom 10. Oktober 1957 über die Beschränkung der Haftung der Eigentümer von Seeschiffen |  | 1988-04-20 | 2005-02-10 ([AS 2005 1601](https://fedlex.data.admin.ch/eli/oc/2005/247)) |
 | [0.747.331.53](0.747.331.53%20%C3%9Cbereinkommen%20von%201976%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Haftung%20f%C3%BCr%20Seeforderungen%20%281976%29.md) | Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen, vom 19. November 1976 |  | 1988-04-01 | 2007-08-21 ([AS 2007 4773](https://fedlex.data.admin.ch/eli/oc/2007/681)) |
