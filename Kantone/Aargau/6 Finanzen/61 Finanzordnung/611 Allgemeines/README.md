@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -19,11 +19,3 @@
 | [611.191](611.191%20Reglement%20Behindertenfonds.md) | Reglement Behindertenfonds |  | 1999-02-17 | 1999-02-17 |
 | [611.193](611.193%20Reglement%20%C3%BCber%20den%20Fonds%20des%20Wohn-%20und%20Besch%C3%A4ftigungsheims%20Sternbild.md) | Reglement über den Fonds des Wohn- und Beschäftigungsheims Sternbild |  | 2002-08-05 | 2002-08-05 |
 | [611.194](611.194%20Reglement%20%C3%BCber%20den%20Fonds%20des%20Zentrums%20f%C3%BCr%20Arbeit%20und%20Besch%C3%A4ftigung.md) | Reglement über den Fonds des Zentrums für Arbeit und Beschäftigung |  | 2002-08-05 | 2002-08-05 |
-| [611.300](611.300%20Gesetz%20%C3%BCber%20die%20Massnahmen%201994%20zur%20Sanierung%20des%20kantonalen%20Finanzhaushalts.md) | Gesetz über die Massnahmen 1994 zur Sanierung des kantonalen Finanzhaushalts |  | 1996-01-01 | 1996-01-01 |
-| [611.310](611.310%20Dekret%20%C3%BCber%20die%20Massnahmen%201994%20zur%20Sanierung%20des%20kantonalen%20Finanzhaushalts.md) | Dekret über die Massnahmen 1994 zur Sanierung des kantonalen Finanzhaushalts |  | 1995-01-01 | 1995-01-01 |
-| [611.330](611.330%20Dekret%20%C3%BCber%20die%20Massnahmen%201996%20zur%20Sanierung%20des%20kantonalen%20Finanzhaushalts.md) | Dekret über die Massnahmen 1996 zur Sanierung des kantonalen Finanzhaushalts |  | 1997-01-01 | 1997-01-01 |
-| [611.500](611.500%20Gesetz%20%C3%BCber%20die%20K%C3%BCrzung%20von%20Staatsbeitr%C3%A4gen.md) | Gesetz über die Kürzung von Staatsbeiträgen |  | 1995-10-01 | 1995-10-01 |
-| [611.600](611.600%20Gesetz%20%C3%BCber%20Massnahmen%20des%20Finanzpakets%201998.md) | Gesetz über Massnahmen des Finanzpakets 1998 |  | 1999-08-01 | 1999-08-01 |
-| [611.610](611.610%20Dekret%20I%20%C3%BCber%20Massnahmen%20des%20Finanzpakets%201998.md) | Dekret I über Massnahmen des Finanzpakets 1998 |  | 1999-01-01 | 1999-01-01 |
-| [611.630](611.630%20Dekret%20II%20%C3%BCber%20Massnahmen%20des%20Finanzpakets%201998.md) | Dekret II über Massnahmen des Finanzpakets 1998 |  | 1999-01-01 | 1999-01-01 |
-| [611.650](611.650%20Dekret%20III%20%C3%BCber%20Massnahmen%20des%20Finanzpakets%201998.md) | Dekret III über Massnahmen des Finanzpakets 1998 |  | 2000-01-01 | 2000-01-01 |
