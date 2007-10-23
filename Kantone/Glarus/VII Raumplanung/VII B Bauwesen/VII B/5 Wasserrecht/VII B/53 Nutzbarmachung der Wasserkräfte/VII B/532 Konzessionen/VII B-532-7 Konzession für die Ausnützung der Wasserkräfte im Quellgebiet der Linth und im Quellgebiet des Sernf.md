@@ -3,241 +3,277 @@ canton: "GL"
 nr: "VII B/532/7"
 title: "Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth und im Quellgebiet des Sernf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.532.7"
-version_date: "1989-06-28"
+version_date: "2007-10-24"
 type: "Anderes"
 adopted: "2007-10-24"
 in_force_since: "1989-06-28"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth und im Quellgebiet des Sernf
 
-# VII B/532/7
+Vom 24.10.2007 (Stand 24.10.2007)
 
-1995
+(Erlassen vom Landrat am 24. Oktober 2007)
 
-## Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth in den Kraftwerken Linth-Limmern1)
+## Art. 1 Konzessionserteilung <a id="art-1"></a>
 
-(Erlassen vom Landrat am 30. März 1957)
+<sup>1</sup> Der Landrat erteilt hiermit der heutigen Konzessionsinhaberin, der Kraftwerke Linth-Limmern AG (KLL; Konzessionärin), eine neue Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth und im Quellgebiet des Sernf.
 
-### Art. 1 Umfang der Konzession <a id="art-1"></a>
+<sup>2</sup> Mit der Neuerteilung verzichtet der Kanton gegen eine Abgeltung auf das ihm zustehende Heimfallrecht gemäss den Artikeln 24 der bisherigen Konzessionen vom 30. März 1957 sowie vom 14. März 1964 und 4. Juli 1964. Die Regelung des vorzeitigen Verzichtes auf den Heimfall durch den Kanton ist in einer separaten Vereinbarung mit der KLL festgehalten.
 
-### 1 Der Landrat des Kantons Glarus erteilt der Nordostschweizerischen Kraftwerke AG in Baden zuhanden der von ihr zu gründenden Kraftwerke Linth- Limmern AG (KLL) die Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth, umfassend: a. gemäss Konzessionsprojekt und technischem Bericht vom 6. Oktober 1956: Limmernbach, Sandbach, Walenbach und Fisetenbach mit ihren Zuflüssen von den Quellen bis zur Linth; Linth von Tierfehd bis zur Wasserrückgabe oberhalb der Wuhrtanne der Fabrik Bebié AG in Linthal, ca. Kote 670 m; Stausee Limmernboden; Ausgleichsbecken in Hintersand, bei Tierfehd und oberhalb der Wasserrückgabe in die Linth; Zentralen in Tierfehd und Linthal; Muttsee, wenn möglich mit einer eigenen Zentrale zur Ausnützung des Gefälles Muttsee–Stausee Limmernboden oder evtl. ohne Ausnützung dieses Gefälles durch Überleitung in den Stausee Limmernboden; b. gemäss Ergänzungsvorlage vom 23. Februar 1957: Durnagelbach; c. gemäss später einzureichender Ergänzungsvorlage: im bestehenden Fätschbachwerk der NOK nicht ausgenützte Sommerabflüsse des Fätschbaches.
+<sup>3</sup> Die Konzessionen vom 30. März 1957 sowie vom 14. März 1964 und 4. Juli 1964, deren Dauer von 80 Jahren nicht abgelaufen ist, werden durch die neue Konzession ersetzt. Vorbehalten bleibt Artikel 27 Absatz 3.
 
-### 2 Vom Konzessionsprojekt und der Ergänzungsvorlage darf nur mit Bewilligung des Regierungsrates abgewichen werden. Sofern die nähern Untersuchungen geologischer, technischer und wirtschaftlicher Natur es nahelegen, das Projekt umzugestalten, diese Umgestaltung im Interesse einer vom Standpunkt der rationellen Wasserkraftnutzung zweckmässigeren Lösung liegt und keine wichtigen öffentlichen Interessen dagegen sprechen, wird der Regierungsrat die Zustimmung nicht verweigern. Die allfällig als Folge dieser Umgestaltung entstehende Verringerung oder Vergrösserung der in der Konzession vorgesehenen Nutzung sowie die Verlagerung von Anlageteilen bilden keinen Grund für die Verweigerung der Konzessions-
+## Art. 2 Umfang der Konzession <a id="art-2"></a>
 
-## VII B/532/7
+<sup>1</sup> Der Landrat erteilt der Konzessionärin die Konzession für die Ausnützung der Wasserkräfte
 
-## anpassung und berechtigen den Kanton nicht, Entschädigungsansprüche an den Konzessionär geltend zu machen.
+- a. der Linth und ihrer Zuflüsse oberhalb der Wuhrtanne der ehemaligen Firma Bebié (heute LKS Linthkraft Stiftung);
+- b. des Durnagelbaches und seiner Zuflüsse;
+- c. des Wichlen- und Jetzbaches mit ihren Zuflüssen.
 
-### 3 Die Konzession schliesst das Recht in sich, alle zur rationellen Ausnützung der in den Absätzen 1 und 2 erwähnten Wasserkräfte erforderlichen Anlagen zu erstellen und zu betreiben.
+<sup>2</sup> Die Konzessionärin hat das Recht, die bestehenden im unter Absatz 1 erwähnten Plan eingezeichneten Anlagen zu nutzen unter Vorbehalt des Vollzuges der Ausgleichsmassnahmen gemäss Artikel 18.
 
-### 4 Für die Hochspannungsleitungen zum Abtransport der erzeugten Energie sind besondere Vorlagen zur Genehmigung einzureichen.
+<sup>3</sup> Die Konzessionärin hat das Recht, neue Anlagen in dem in unter Absatz 1 erwähnten Plan eingezeichneten Umfang zu bauen.
 
-#### Art. 2 Dauer der Konzession <a id="art-2"></a>
+## Art. 3 Dauer der Konzession <a id="art-3"></a>
 
-### 1 Die Konzession wird auf die Dauer von 80 Jahren vom Tage der Inbetriebsetzung der Kraftwerke Tierfehd und Linthal an erteilt. Als Zeitpunkt der Inbetriebsetzung gilt der Beginn der dauernden Stromabgabe aus einer Maschineneinheit jeder der beiden Zentralen; er wird durch den Regierungsrat verbindlich festgesetzt.
+<sup>1</sup> Die Konzession gilt auf die Dauer von 80 Jahren vom Tage der Inbetriebsetzung des Kraftwerkes Limmern an, spätestens ab dem 1. Dezember 2016 und unabhängig eines Baus des Kraftwerkes Limmern. Als Zeitpunkt der Inbetriebsetzung gilt der Beginn der dauernden Stromabgabe aus einer Maschineneinheit der Zentrale Limmern; er wird durch das für das Energiewesen zuständige Departement verbindlich festgesetzt.
 
-### 2 Die Konzession endigt jedoch spätestens am 31. Dezember 2045.
+<sup>2</sup> Die Konzession endigt jedoch spätestens am 30. November 2096.
 
-#### Art. 3 Genehmigungsverfahren <a id="art-3"></a>
+## Art. 4 Genehmigungsverfahren <a id="art-4"></a>
 
-### 1 Vor Baubeginn hat der Konzessionär dem Regierungsrat die Baupläne samt Baubeschrieben zur Genehmigung vorzulegen. Der Regierungsrat entscheidet über die Vorlagen sowie über die erhobenen Einsprachen öffentlich-rechtlicher Natur.
+<sup>1</sup> Für den Bau und den Betrieb der für die Ausübung der Wasserrechte notwendigen Werkanlagen bedarf es verschiedener Spezialbewilligungen gestützt auf Gesetze des Kantons und des Bundes.
 
-### 2 Die Bewilligung zum Baubeginn kann von der sachgemässen Erledigung der vom Rewgierungsrat als begründet erachteten Einsprachen abhängig gemacht werden. Vor Erteilung der Bewilligung durch den Regierungsrat darf mit den Bauarbeiten nicht begonnen werden.
+<sup>2</sup> Nach der Fertigstellung der Werkanlagen sind die Ausführungspläne dem für das Energiewesen zuständigen Departement zu übergeben.
 
-### 3 Nach Fertigstellung der Werkanlagen sind dem Regierungsrate die Ausführungspläne der Hauptobjekte im Doppel zuzustellen.
+## Art. 5 Änderungen der Anlagen, des Projektes und des Konzessionsumfanges <a id="art-5"></a>
 
-### 4 Die dem Kanton durch die Prüfung der Projekt- und Planvorlagen erwachsenden Kosten sind vom Konzessionär zurückzuerstatten.
+<sup>1</sup> Bauliche Abweichungen von den im unter Artikel 2 erwähnten Plan vorgesehenen Projekten, welche noch innerhalb des Konzessionsumfanges liegen, bedürfen der Bewilligung des Regierungsrates und allenfalls weiterer zuständiger Behörden. Ausgenommen sind bauliche Änderungen untergeordneter Natur, soweit sie keine zusätzlichen Auswirkungen auf die Wasserkraftnutzung, den Raum und die Umwelt nach sich ziehen. Diese sind vorgängig dem für das Bauwesen zuständigen Departement zu melden.
 
-#### Art. 4 Fristen <a id="art-4"></a>
+<sup>2</sup> Wenn die Umstände es rechtfertigen, kann der Landrat die Konzessionärin auf begründetes Gesuch hin von der Pflicht zum Bau, zur Fertigstellung oder zur Inbetriebnahme des Kraftwerkes Limmern entbinden. Ein entsprechendes Gesuch ist bis spätestens ein Jahr vor Ablauf der Frist für den Beginn der Bauarbeiten (Art. 6 Abs. 2 Bst. a) bzw. für die Fertigstellung und Inbetriebnahme (Art. 6 Abs. 2 Bst. b) einzureichen. Der Landrat kann auf begründeten Antrag hin die Frist zur Gesuchseinreichung angemessen verlängern.
 
-### 1 Der Konzessionär ist verpflichtet, vom Inkraftreten der Konzession an gerechnet, a. innert zwei Jahren mit den Bauarbeiten zu beginnen, wobei die Arbeiten zur Erschliessung der Baustellen, wie Erstellung der Seilbahnen und dergleichen, als Bauarbeiten gelten; b. innert acht Jahren die Werkanlagen fertig zu stellen und in Betrieb zu setzen.
+<sup>3</sup> Soll während der Konzessionsdauer der Umfang der Konzession nach Artikel 2 verändert werden, so ist dazu eine Änderung oder Anpassung der vorliegenden Konzession erforderlich.
 
-## VII B/532/7
+<sup>4</sup> Änderungen, die weder konzessionspflichtig noch bewilligungspflichtig sind, müssen dem zuständigen kantonalen Departement schriftlich gemeldet werden. Dabei ist zu bestätigen, dass alle Bestimmungen dieser Konzession eingehalten werden.
 
-### 2 Wenn die Umstände es rechtfertigen, wird der Regierungsrat auf begründetes Gesuch des Konzessionärs hin die Fristen angemessen verlängern.
+<sup>5</sup> Für die Hochspannungsleitungen sind besondere Vorlagen zur Genehmigung bei der zuständigen Behörde einzureichen.
 
-#### Art. 5* Erwerb von Grund und Rechten <a id="art-5"></a>
+## Art. 6 Fristen <a id="art-6"></a>
 
-### 1 Grund und Boden sowie dingliche Rechte, die für den Bau und Betrieb der Kraftwerke nötig sind, hat der Konzessionär zu erwerben und abzugelten.
+<sup>1</sup> Die Konzessionärin ist verpflichtet, vom Zeitpunkt der Erteilung der Konzession an gerechnet,
 
-### 2 Die plangemässe Inanspruchnahme von Grund und Boden, welche den Erwerb des Grundeigentums oder eines dinglichen Rechtes gemäss Absatz 1 nicht voraussetzt, z.B. für die Anlage von Stollen, Druckschächten, Kavernenzentralen und anderen unterirdischen Bauwerken, darf nicht verboten und es dürfen dafür weder Gebühren noch Abgaben erhoben werden.
+- a. innert zwei Jahren mit den Bauarbeiten für das zweite Ausgleichsbecken Tierfehd zu beginnen, wobei die Arbeiten zur Erschliessung der Baustelle als Bauarbeiten gelten;
+- b. innert fünf Jahren die Anlagen des Ausgleichsbeckens fertigzustellen und in Betrieb zu setzen.
 
-### 3 Allfällig an Gewässern bestehende Privatrechte und auf älterer Verleihung beruhende Wasserrechte werden durch diese Verleihung nicht berührt. Es ist Sache des Konzessionärs, sich mit den Inhabern solcher Rechte zu verständigen oder ihre Einsprachen gegebenenfalls auf dem Rechtswege zu beseitigen. Wird der Kanton wegen Verletzung von Rechten durch diese Verleihung belangt, so hat der Konzessionär den Kanton schadlos zu halten und allfällige Prozesse zu übernehmen.
+<sup>2</sup> Die Konzessionärin ist unter Vorbehalt von Absatz 3 verpflichtet, vom Zeitpunkt der Erteilung der Konzession an gerechnet,
 
-### 4 Kommt eine gütliche Einigung zwischen den Grund- und Rechtseigentümern und dem Konzessionär nicht zustande, so soll vor der Einleitung des Enteignungsverfahrens eine dreigliedrige Expertenkommission beigezogen werden. Je ein Mitglied dieser Kommission wird vom Kanton, von der Gemeinde Linthal und vom Konzessionär bezeichnet; Vorsitzender der Kommission ist der Vertreter des Kantons. Die Einigungsvorschläge der Kommission präjudizieren die Enteignung nicht.
+- a. innert zehn Jahren mit den Bauarbeiten für das Kraftwerk Limmern zu beginnen, wobei die Arbeiten zur Erschliessung der Baustellen als Bauarbeiten gelten;
+- b. innert sieben Jahren nach Beginn der Bauarbeiten die Werkanlagen des Kraftwerkes Limmern fertigzustellen und in Betrieb zu nehmen.
 
-### 5 Für die Fälle, in denen auch aufgrund der Einigungsvorschläge der Expertenkommission eine gütliche Einigung nicht zustande kommt, wird dem Konzessionär mit der Konzession das Recht zur Enteignung nach Massgabe der hiefür geltenden Gesetzgebung erteilt.
+<sup>3</sup> Wenn die Umstände es rechtfertigen, kann der Regierungsrat auf begründetes Gesuch der Konzessionärin hin die Fristen angemessen verlängern.
 
-#### Art. 6 Strassen und Wege <a id="art-6"></a>
+## Art. 7 Restwasser <a id="art-7"></a>
 
-### 1 Neue Strassen und Wege, die zum Bau und Betrieb der Kraftwerks- und Nebenanlagen nötig sind, hat der Konzessionär auf eigene Rechnung zu erstellen und zu unterhalten. Er wird bei der Trasseführung auf die öffentlichen Bedürfnisse nach Möglichkeit Rücksicht nehmen, soweit dabei nicht unzumutbare Lasten entstehen. Die Strassen und Wege sind dem Gemeingebrauch offen zu halten, soweit dieser mit den Erfordernissen des Kraftwerkbaues und des Kraftwerkbetriebes vereinbar ist. Die Projekte sind durch den Regierungsrat zu genehmigen.
+<sup>1</sup> Die Schutz- und Nutzungsplanung (SNP) vom 26. Juni 2006 (genehmigt vom Bundesrat am 15. Dezember 2006) bildet einen integrierenden Bestandteil dieser Konzession. Die Restwasservorgaben für die einzelnen Fassungen bilden ebenfalls einen integrierenden Bestandteil der Konzession.
 
-### 2 Für die Abtretung des für solche Strassen und Wege benötigten Bodens ist Artikel 5 hievor massgebend.
+## Art. 8 Erwerb von Grund und Rechten <a id="art-8"></a>
 
-## VII B/532/7
+<sup>1</sup> Die Konzessionärin hat die für den Bau und Betrieb der Kraftwerke erforderlichen Rechte zu erwerben und abzugelten. Für die neu zu errichtende Stauanlage Muttsee muss die Konzessionärin diese Rechte mit einem auf die Konzessionsdauer abgestimmten Baurechtsvertrag erwerben und abgelten.
 
-### 3 Wenn für den Bau und Betrieb der Kraftwerks- und Nebenanlagen öffentliche Strassen und Wege umgebaut oder unverhältnismässig stark in Anspruch genommen werden, hat der Konzessionär für die dadurch verursachten besonderen Bau- und vermehrten Unterhaltskosten in vollem Umfang aufzukommen. Im Streitfall entscheidet der Regierungsrat.
+<sup>2</sup> An Gewässern bestehende Privatrechte und auf älterer Verleihung beruhende Wasserrechte werden durch diese Verleihung nicht berührt. Es ist Sache der Konzessionärin, sich mit den Inhabern solcher Rechte zu verständigen oder ihre Einsprachen gegebenenfalls auf dem Rechtswege zu beseitigen. Wird der Kanton wegen Verletzung von Rechten durch diese Verleihung belangt, so hat die Konzessionärin den Kanton schadlos zu halten und allfällige Prozesse zu übernehmen.
 
-### 4 Für Strassen- und Wegverbindungen sowie für Seilbahnen, welche infolge der Erstellung oder des Betriebes der Kraftwerks- und Nebenanlagen oder der Hochspannungsleitungen dahinfallen oder beeinträchtigt werden, hat der Konzessionär auf eigene Kosten vollwertigen Ersatz zu schaffen. Die diesbezüglichen Projekte sind dem Regierungsrate zur Genehmigung zu unterbreiten.
+<sup>3</sup> Kommt eine gütliche Einigung zwischen den Grund- und Rechtseigentümern und der Konzessionärin nicht zustande, so soll vor der Einleitung des Enteignungsverfahrens eine dreigliedrige Expertenkommission beigezogen werden. Je ein Mitglied dieser Kommission wird vom Kanton, von der jeweiligen Gemeinde und von der Konzessionärin bezeichnet; Vorsitzender der Kommission ist der Vertreter des Kantons, wobei dieser von der Konzessionärin unabhängig sein muss und in keinem Anstellungs- und Mandatsverhältnis zur Konzessionärin stehen darf. Die Einigungsvorschläge der Kommission präjudizieren die Enteignung nicht.
 
-### 5 Der Konzessionär bleibt hinsichtlich der Wasserbaupolizei und der Landesverteidigung der Bundesgesetzgebung und den darauf gestützten Verfügungen der Bundesbehörden unterstellt.
+<sup>4</sup> Für die Fälle, in denen auch aufgrund der Einigungsvorschläge der Expertenkommission eine gütliche Einigung nicht zustande kommt, wird der Konzessionärin mit der Konzession das Recht zur Enteignung nach Massgabe der hierfür geltenden Gesetzgebung erteilt.
 
-#### Art. 7 Forstwirtschaft <a id="art-7"></a>
+## Art. 9 Kraftwerke am Sernf <a id="art-9"></a>
 
-### 1 Der Konzessionär ist verpflichtet, beim Bau aller Werkanlagen den Wald im Einvernehmen mit den Forstorganen möglichst zu schonen. Für alle der forstlichen Bewirtschaftung entzogenen Waldflächen ist Ersatz zu leisten gemäss den Anordnungen, welche die zuständigen Instanzen aufgrund der Forstgesetzgebung zur Erhaltung des Waldareals treffen.
+<sup>1</sup> Die Konzessionärin übernimmt jegliche Haftung gegenüber der Kraftwerke SN Energie AG, Schwanden, sowie der übrigen Nutzungsberechtigten am Sernf in Bezug auf die Ausnützung der von ihnen beanspruchten Wasserkräfte. Die Regelung allfälliger Auseinandersetzungen mit diesen Nutzungsberechtigten ist Sache der Konzessionärin.
 
-### 2 Die eintretenden Erschwerungen in der forstlichen Bewirtschaftung sind im Einvernehmen mit den Waldeigentümern zu beheben. Den Bedürfnissen der Forstwirtschaft ist bei der Erstellung von Transportanlagen, die dem Werk dauernd oder vorübergehend dienen, angemessen Rechnung zu tragen.
+<sup>2</sup> Den Inhabern bestehender Wasserkraftwerke am Sernf ist von der Konzessionärin, soweit sie es wünschen, für die Einbusse wegen Eingriffen in ihre Rechte wahlweise voller Realersatz in Form elektrischer Energie oder eine Geldwertentschädigung zu leisten.
 
-### 3 Forstwirtschaftliche Inkonvenienzen (vorzeitiger Abtrieb, Jungwuchsentschädigung usw.) bei der Fällung von Waldbeständen sind aufgrund einer neutralen forstwirtschaftlichen Schätzung, gegebenenfalls durch die in Artikel 5 Absatz 4 genannte Expertenkommission, zu vergüten.
+## Art. 10 Strassen und Wege <a id="art-10"></a>
 
-#### Art. 8 Fischerei <a id="art-8"></a>
+<sup>1</sup> Die Konzessionärin führt ein aktuelles Verzeichnis aller vorhandenen Strassen und Wege mit den jeweiligen Besitzverhältnissen, Unterhaltspflichten und Nutzungsrechten (Strassenplan).
 
-### 1 Beim Bau und Betrieb der Wasserkraftanlagen ist auf die Erhaltung des Fischbestandes der benützten und der mit diesen im Zusammenhang stehenden Gewässer Bedacht zu nehmen. Der Konzessionär ist verpflichtet, die dafür erforderlichen Einrichtungen und Ersatzvorkehren zu treffen, sofern deren Kosten nicht unverhältnismässig grösser sind als der mit ihnen erreichte Erfolg. Im Übrigen haftet der Konzessionär für jeden Schaden, welcher der Fischerei durch den Bau und Betrieb der Kraftwerke erwächst.
+<sup>2</sup> Neue Strassen und Wege, die zum Bau und Betrieb der Kraftwerks- und Nebenanlagen nötig sind, hat die Konzessionärin auf eigene Rechnung zu erstellen und zu unterhalten. Sie wird bei der Trasseeführung auf die öffentlichen Bedürfnisse Rücksicht nehmen, soweit dabei nicht unzumutbare Lasten entstehen. Die Projekte sind durch den Regierungsrat zu genehmigen. Vorbehalten bleibt die Zustimmung anderer zuständiger Behörden.
 
-### 2 Ist die Störung oder Unterbindung des Fischganges unvermeidlich, so kann der Konzessionär zum Einsatz von Fischen und gegebenenfalls zur Leistung von Beiträgen verpflichtet werden, welche für die Förderung der
+<sup>3</sup> Für die Abtretung der für solche Strassen und Wege benötigten Bodenrechte ist Artikel 8 hiervor massgebend.
 
-## VII B/532/7
+<sup>4</sup> Wenn für den Bau und Betrieb der Kraftwerks- und Nebenanlagen öffentliche Strassen und Wege umgebaut oder unverhältnismässig stark in Anspruch genommen werden, hat die Konzessionärin für die dadurch verursachten besonderen Bau- und vermehrten Unterhaltskosten in vollem Umfang aufzukommen. Im Streitfall entscheidet der Regierungsrat.
 
-## Fischerei zu verwenden sind. Hierüber trifft der Regierungsrat die erforderlichen Anordnungen.
+<sup>5</sup> Für Strassen- und Wegverbindungen sowie für Seilbahnen, welche infolge der Erstellung oder des Betriebes der Kraftwerks- und Nebenanlagen oder der Hochspannungsleitungen dahinfallen oder beeinträchtigt werden, hat die Konzessionärin auf eigene Kosten vollwertigen Ersatz zu schaffen. Die diesbezüglichen Projekte sind dem Regierungsrat zur Genehmigung zu unterbreiten.
 
-### Art. 9 Bezug von Wasser für Bewässerungen, Viehtränke und Löscheinrichtungen; Friedpflicht <a id="art-9"></a>
+<sup>6</sup> Strassen, Wege und Anlagen sind, soweit zumutbar, der Öffentlichkeit zugänglich zu halten. Ein Offenhalten von Strassen, Wegen und Anlagen ist insbesondere dann nicht zumutbar, wenn aus der damit verbundenen Gewährleistung der Sicherheit und Gesundheit von Personen und Sachen für die Konzessionärin wesentliche materielle Folgen oder immaterielle Risiken entstehen können. Der Regierungsrat und die Konzessionärin verständigen sich gemeinsam darüber, welche Strassen, Wege und Anlagen für eine öffentliche Nutzung in Frage kommen.
 
-### 1 Der Konzessionär ist verpflichtet, in den ausgenützten Wasserläufen das für bestehende Bewässerungen und für die Viehtränke notwendige Wasser zu belassen, soweit nicht ein Ersatz durch Wasserzuleitung oder eine Ablösung durch Entschädigung in Frage kommt.
+## Art. 11 Rückbau <a id="art-11"></a>
 
-### 2 Für die Beeinträchtigung von Trinkwasserversorgungen ist durch den Konzessionär Ersatz zu leisten.
+<sup>1</sup> Nicht mehr benötigte Anlagen wie Strassen, Wege oder Seilbahnen müssen grundsätzlich vollständig rückgebaut werden. Im Einzelfall entscheidet der Regierungsrat über den Rückbau.
 
-### 3 Löscheinrichtungen dürfen an die Kraftwerksanlagen, wie Kanäle und Ausgleichsbecken, angeschlossen werden, soweit der Kraftwerkbetrieb dadurch nicht wesentlich beeinträchtigt wird.
+## Art. 12 Wald <a id="art-12"></a>
 
-### 4 Während des Baues und nach der Inbetriebnahme des Werkes hat der Konzessionär für die Erstellung und den Unterhalt der für den Schutz von Menschen und Vieh notwendigen Abschrankungen zu sorgen.
+<sup>1</sup> Die Konzessionärin ist verpflichtet, beim Bau aller Werkanlagen den Wald im Einvernehmen mit den Forstorganen möglichst zu schonen. Es gelten die Vorgaben des Waldgesetzes.
 
-### 5 Über Differenzen aus den Bestimmungen der Absätze 1–4 entscheidet der Regierungsrat nach Anhören der in Artikel 5 Absatz 4 genannten Expertenkommission.
+<sup>2</sup> Die eintretenden Erschwerungen in der forstlichen Bewirtschaftung sind im Einvernehmen mit den Waldeigentümern zu beheben. Den Bedürfnissen der Waldpflege und der Holznutzung ist bei der Erstellung von Transportanlagen, die dem Werk dauernd oder vorübergehend dienen, angemessen Rechnung zu tragen.
 
-#### Art. 10 Wasserbaupolizeiliche Verpflichtungen <a id="art-10"></a>
+<sup>3</sup> Forstwirtschaftliche Inkonvenienzen (vorzeitiger Abtrieb, Jungwuchsentschädigung usw.) bei der Fällung von Waldbeständen sind aufgrund einer Beurteilung durch das für das Forstwesen zuständige Departement, gegebenenfalls durch die in Artikel 8 Absatz 3 genannte Expertenkommission, zu vergüten.
 
-### 1 Haben Anlage und Betrieb der Kraftwerks- und Nebenanlagen Änderungen in den Wasserabflussverhältnissen zur Folge, welche sich auf das Eigentum der Uferanstösser oder auf den wasserbaulichen Zustand der Gewässer und damit im Zusammenhang stehende öffentliche Interessen nachteilig auswirken, so ist der Konzessionär zur Ausführung aller von den zuständigen Behörden angeordneten Schutzbauten und sonstigen Vorkehren zur Vermeidung oder Behebung dieser Nachteile auf eigene Kosten sowie zum Ersatz des eingetretenen Schadens verpflichtet.
+## Art. 13 Fischerei <a id="art-13"></a>
 
-### 2 Im Besondern ist der Konzessionär auch verpflichtet, schädliche Ablagerungen und Anschwemmungen, welche sich nachweisbar infolge der durch seine Anlagen verursachten Veränderungen in den Abflussbedingungen bilden, nach Weisungen der kantonalen Aufsichtsbehörde zu beseitigen.
+<sup>1</sup> Beim Bau und Betrieb der Wasserkraftanlagen ist auf die Erhaltung des Fischbestandes der benützten und der mit diesen im Zusammenhang stehenden Gewässer Rücksicht zu nehmen. Die Konzessionärin ist verpflichtet, die dafür erforderlichen Einrichtungen und Ersatzvorkehren zu treffen, sofern deren Kosten nicht unverhältnismässig grösser sind als der mit ihnen erreichte Erfolg. Im Übrigen haftet die Konzessionärin für jeden Schaden, welcher der Fischerei durch den Bau und Betrieb der Kraftwerke erwächst.
 
-### 3 Die Pflicht zur Verhütung und zum Ersatz von Schaden erstreckt sich auch auf nachteilige Folgen der Veränderung der Quellen- und Grundwasserverhältnisse. Feststellungen und Beobachtungen über diese Verhältnisse sind durch den Konzessionär vorzunehmen; die Beobachtungsergebnisse sind der Baudirektion des Kantons periodisch bekanntzugeben.
+<sup>2</sup> Ist die Störung oder Unterbindung des Fischganges unvermeidlich, so kann die Konzessionärin zum Einsatz von Fischen und gegebenenfalls zur Leistung von Beiträgen verpflichtet werden, welche für die Förderung der Fischerei zu verwenden sind.
 
-### 4 Sollte an den infolge dieser Verleihung benützten Wasserläufen die Aus-
+<sup>3</sup> Der Regierungsrat entscheidet über die in den Absätzen 1 und 2 aufgeführten Anordnungen.
 
-## VII B/532/7
+## Art. 14 Bestehende Wassernutzungen, Friedpflicht <a id="art-14"></a>
 
-## führung von Korrektionsarbeiten und Schutzbauten durch den Regierungsrat auf Rechnung des Kantons, der Gemeinde, einer öffentlich-rechtlichen Korporation oder eines besondern Korrektionsunternehmens angeordnet werden, so hat der Konzessionär die durch solche Arbeiten notwendig werdende Anpassung seiner Bauten vorzunehmen, ohne Anspruch auf Ersatz der Kosten zu haben. Immerhin soll bei der Ausführung der Korrektionen und Verbauungen nach Möglichkeit auf die Interessen des Konzessionärs Rücksicht genommen werden. Vorbehalten bleiben die Bestimmungen des eidgenössischen Wasserrechtsgesetzes (WRG).
+<sup>1</sup> Die Konzessionärin ist verpflichtet, die bestehenden Rechte bezüglich der Bewässerung und der Viehtränke zu berücksichtigen und zu wahren.
 
-### Art. 11 Sicherung des Wasserabflusses in der Linth; Wassermessungen <a id="art-11"></a>
+<sup>2</sup> Für die Beeinträchtigung von Trinkwasserversorgungen ist durch die Konzessionärin Ersatz zu leisten.
 
-### 1 Der Konzessionär ist verpflichtet, die Kraftwerke so zu betreiben, dass die bisherigen Abflussmengen der Linth unterhalb der Wasserrückgabe zur Zeit des Winter-Niederwassers nicht verschlechtert werden.
+<sup>3</sup> Die Organe der Feuerwehr sind berechtigt, für die Brandbekämpfung die Einrichtungen der Kraftwerksanlagen (Kanäle, Ausgleichsbecken) zu benutzen, soweit die regulären öffentlichen Einrichtungen der Löschwasserversorgung nicht ausreichen.
 
-### 2 Für die Feststellung der bisherigen Abflussmengen der Linth sind die Messergebnisse des Eidgenössischen Amtes für Wasserwirtschaft bei der Limnigraphenstation Tierfehd massgebend. Zur Kontrolle der Abflussmengen kann der Regierungsrat dem Konzessionär die Anlage von Limnigraphenstationen vorschreiben.
+<sup>4</sup> Während des Baues und nach der Inbetriebnahme des Werkes hat die Konzessionärin für die Erstellung und den Unterhalt der für den Schutz von Menschen und Vieh notwendigen Abschrankungen zu sorgen.
 
-### 3 Die privatrechtlichen Ansprüche der Unterlieger an der Linth bleiben gewahrt.
+<sup>5</sup> Über Differenzen aus den Bestimmungen der Absätze 1–4 entscheidet der Regierungsrat nach Anhören der in Artikel 8 Absatz 3 genannten Expertenkommission.
 
-### 4 Der Konzessionär hat nach den Weisungen der Baudirektion Messeinrichtungen zu schaffen, zu bedienen und zu unterhalten, welche zur Bestimmung der Wasserkraft und der aus dieser gewonnenen elektrischen Energie erforderlich sind. Der Konzessionär hat ferner alle Unterlagen zur Berechnung und Festsetzung der Wasserkraft, insbesondere Pegelbücher, Registrierblätter sowie Doppel der Aufzeichnungen, kostenlos der Baudirektion des Kantons Glarus zur Verfügung zu stellen.
+## Art. 15 Wasserbaupolizeiliche Verpflichtungen <a id="art-15"></a>
 
-#### Art. 12* Landschaftsschutz <a id="art-12"></a>
+<sup>1</sup> Haben Anlage und Betrieb der Kraftwerks- und Nebenanlagen Änderungen in den Wasserabflussverhältnissen zur Folge, welche sich auf das Eigentum der Uferanstösser oder auf den wasserbaulichen Zustand der Gewässer und damit im Zusammenhang stehende öffentliche Interessen nachteilig auswirken, so ist die Konzessionärin zur Ausführung aller von den zuständigen Behörden angeordneten Schutzbauten und sonstigen Vorkehren zur Vermeidung oder Behebung dieser Nachteile auf eigene Kosten sowie zum Ersatz des eingetretenen Schadens verpflichtet.
 
-### 1 Sämtliche Anlagen sind so auszuführen, dass Landschaftsbild und Naturschönheiten möglichst wenig gestört werden.
+<sup>2</sup> Im Besonderen ist die Konzessionärin auch verpflichtet, schädliche Ablagerungen und Anschwemmungen, welche sich nachweisbar infolge der durch ihre Anlagen verursachten Veränderungen in den Abflussbedingungen bilden, nach Weisungen der kantonalen Aufsichtsbehörde zu beseitigen.
 
-### 2 Soweit wasserführende Leitungen nicht unterirdisch verlegt werden, sind sie nach Möglichkeit mit Material einzudecken.
+<sup>3</sup> Die Pflicht zur Verhütung und zum Ersatz von Schaden erstreckt sich auch auf nachteilige Folgen der Veränderung der Quellen- und Grundwasserverhältnisse. Feststellungen und Beobachtungen über diese Verhältnisse sind durch die Konzessionärin vorzunehmen; die Beobachtungsergebnisse sind dem für den Gewässerschutz zuständigen Departement des Kantons periodisch bekannt zu geben.
 
-### 3 Der Konzessionär verpflichtet sich, das Ausbruchmaterial der Stollen im Benehmen mit den Behörden der Gemeinde und des Kantons an hiefür geeigneten Orten in der Nähe der Stollenfenster zu deponieren und zu sichern. Die Gewähr für die Standsicherheit der Deponien bleibt bei dem Konzessionär. Nach Beendigung der Arbeiten sind diese Deponien, soweit Humus vorhanden, in geeigneter Weise zu überdecken und zu bepflanzen.
+<sup>4</sup> Sollte an den aufgrund dieser Konzession benützten Wasserläufen die Ausführung von Korrektionsarbeiten und Schutzbauten durch den Regierungsrat auf Rechnung des Kantons, der Gemeinde, einer öffentlich-rechtlichen Korporation oder eines besonderen Korrektionsunternehmens angeordnet werden, so hat die Konzessionärin die durch solche Arbeiten notwendig werdende Anpassung ihrer Bauten vorzunehmen, ohne Anspruch auf Ersatz der Kosten zu haben. Immerhin soll bei der Ausführung der Korrektionen und Verbauungen nach Möglichkeit auf die Interessen der Konzessionärin Rücksicht genommen werden. Vorbehalten bleiben die Bestimmungen des eidgenössischen Wasserrechtsgesetzes.
 
-### 4 Funde und Entdeckungen von Gegenständen, die von historischem oder
+## Art. 16 Hochwasserschutz <a id="art-16"></a>
 
-## VII B/532/7
+<sup>1</sup> Falls Hochwasser im Einzugsgebiet des Kraftwerkes droht, verpflichtet sich die Konzessionärin, den Betrieb des Kraftwerkes so zu gestalten, dass möglichst viel Wasser in den Speicherseen, bzw. in den Ausgleichsbecken zurückgehalten werden kann.
 
-## wissenschaftlichem Wert sein können, sind der kantonalen Baudirektion unverzüglich zur Untersuchung und Bergung anzuzeigen.
+## Art. 17 Wasserabgabe in die Linth <a id="art-17"></a>
 
-### 5 Über Fragen des Landschaftsschutzes entscheidet der Regierungsrat.
+<sup>1</sup> Die Konzessionärin ist verpflichtet, Massnahmen zu treffen und die Kraftwerke so zu betreiben, dass die Lebensgemeinschaften von Pflanzen, Tieren und Mikroorganismen in der Linth und der von ihr beeinflussten Umgebung naturnah und standortgerecht sind, sowie sich selbst reproduzieren und regulieren können und eine für naturnahe Verhältnisse charakteristische Vielfalt und Häufigkeit der Arten aufweisen. Als Perimeter gilt der Linth abschnitt bis zur Sernfmündung. Massgebend für die Beurteilung der Zielerreichung sind die Auswirkungen des Kraftwerkbetriebes.
 
-#### Art. 13 Haftpflicht und Schutz der öffentlichen Interessen <a id="art-13"></a>
+<sup>2</sup> Unterhalb der Wasserrückgabe darf in der Linth eine Wassermenge von 2,5 Kubikmeter/Sekunde nie unterschritten werden. Ausgenommen sind aussergewöhnliche Ereignisse.
 
-### 1 Sämtliche Anlagen sind vom Konzessionär ständig in betriebsfähigem und einwandfreiem Zustand zu erhalten; er hat Gefährdungen, Störungen und Schäden von Bedeutung den Behörden unverzüglich zu melden und auf eigene Kosten zu beheben. Im Übrigen ist der Konzessionär für allen Schaden, der durch die Erstellung oder durch den Betrieb seiner Kraftwerks- und Nebenanlagen entsteht und Leben oder Gesundheit irgendwelcher Personen oder das öffentliche und private Vermögen der Gemeinden oder Dritter betrifft, verantwortlich und haftbar.
+<sup>3</sup> Die maximale Rückgabe der Kraftwerksanlagen der KLL darf zwischen dem 1. Oktober und dem 30. April 20 Kubikmeter/Sekunde nicht überschreiten. Ausgenommen sind aussergewöhnliche Ereignisse.
 
-### 2 Die kantonale Baudirektion überwacht den Bau und Unterhalt sämtlicher Anlagen gemäss den genehmigten Plänen und wird allfällige im öffentlichen Interesse unerlässliche Sicherungsmassnahmen anordnen. Ihren Aufsichtspersonen, den kantonalen Polizeiorganen und allfälligen Bevollmächtigten der Gemeinde ist der freie Zutritt zu allen Baustellen und Anlagen jederzeit zu gestatten. Der Konzessionär kann sich zu seiner Entlastung nicht auf die kantonale Genehmigung und Aufsicht berufen.
+<sup>4</sup> Die genauen Bestimmungen zur Wasserrückgabe werden nach Massgabe der Absätze 1–3 in der energierechtlichen Bewilligung festgeschrieben.
 
-### 3 Die Kraftwerke dürfen erst in Betrieb gesetzt werden, wenn alle Bauwerke als planmässig befunden worden sind und sich sämtliche Einrichtungen als betriebsfähig erwiesen haben.
+<sup>5</sup> Zur Kontrolle der Abflussmengen kann das für den Wasserbau zuständige Departement der Konzessionärin den Bau, den Betrieb und die Instandhaltung von Messstationen vorschreiben.
 
-### 4 Die dem Kanton bei den Bau- und Betriebskontrollen entstandenen Kosten sind vom Konzessionär zu vergüten.
+<sup>6</sup> Die privatrechtlichen Ansprüche der Unterlieger an der Linth und am Sernf bleiben gewahrt.
 
-#### Art. 14 Berücksichtigung der einheimischen Volkswirtschaft <a id="art-14"></a>
+## Art. 18 Natur- und Landschaftsschutz; ökologischer Ausgleich <a id="art-18"></a>
 
-### 1 Der Konzessionär wird soweit als möglich bei der Einstellung von Arbeitern und Angestellten für Bau und Betrieb seiner Anlagen hiezu geeignete Einwohner des Kantons Glarus, unter Bevorzugung der Gemeinde Linthal, berücksichtigen.
+<sup>1</sup> Sämtliche Anlagen sind so auszuführen, dass Landschaftsbild und Naturschönheiten möglichst wenig gestört werden und die Lebensräume von Pflanzen und Tieren geschont werden.
 
-### 2 Werden ausserkantonale ledige schweizerische Arbeiter oder Angestellte beschäftigt, so sind diese zur Wohnsitznahme im Kanton Glarus, wenn möglich in der Gemeinde Linthal, aufzufordern.
+<sup>2</sup> Die notwendigen Ausgleichsmassnahmen sind separater Bestandteil der Konzession. Die Konzessionärin ist verpflichtet, diese bis spätestens am 1. Dezember 2016 zu verwirklichen.
 
-### 3 Arbeiten, Lieferungen und Transporte (einschliesslich Lieferungen für Kantinenbetriebe) sind unter der Voraussetzung der Einhaltung von Konkurrenzpreisen sowie genügender Gewähr für gute Qualität und Einhaltung der vorgeschriebenen Termine unter Bevorzugung der Gemeinde Linthal in erster Linie an zur Zeit der Konzessionserteilung im Kanton Glarus ansässige, in zweiter Linie an andere schweizerische Bewerber zu vergeben.
+## Art. 19 Schutz der öffentlichen Interessen <a id="art-19"></a>
 
-## VII B/532/7
+<sup>1</sup> Die Überwachung von Bau, Betrieb und Unterhalt der Anlagen obliegen den nach kantonalen und Bundesgesetzen zuständigen Behörden. Ihren Aufsichtspersonen, den kantonalen Polizeiorganen und allfälligen Bevollmächtigten der Gemeinde ist der freie Zutritt zu allen Baustellen und Anlagen jederzeit zu gestatten. Die Konzessionärin kann sich zu ihrer Entlastung nicht auf die kantonale Genehmigung und Aufsicht berufen.
 
-## Dabei sind auch kleinere Unternehmer, Gewerbetreibende und Lieferanten des Kantons und vorab der Gemeinde Linthal zu berücksichtigen. Über diese Vergebungen ist der kantonalen Baudirektion periodisch Meldung zu erstatten.
+<sup>2</sup> Die Kraftwerke dürfen erst in Betrieb gesetzt werden, wenn alle Bauwerke als planmässig befunden worden sind und sich sämtliche Einrichtungen als betriebsfähig erwiesen haben.
 
-### 4 Werden Bauarbeiten für die Werkanlagen an nicht glarnerische Firmen vergeben, so haben diese in der Gemeinde Linthal eine Filiale oder eine interkantonal-steuerrechtlich anerkannte Betriebsstätte zu errichten.
+## Art. 20 Submissionsrecht <a id="art-20"></a>
 
-### 5 Das benötigte und für den Bau geeignete Nutz-, Schnitt- und Brennholz ist in erster Linie von der Gemeinde Linthal, in zweiter Linie aus dem übrigen Kanton Glarus zu Tagespreisen zu beziehen.
+<sup>1</sup> Die Konzessionärin untersteht dem einschlägigen Submissionsrecht, insbesondere der jeweiligen interkantonalen Vereinbarung über das Beschaffungswesen.
 
-### 6 Bei Obligationenanleihen ist die Glarner Kantonalbank angemessen zu berücksichtigen. Die am Bau beteiligten Firmen haben einen angemessenen Teil ihres mit ihrer Tätigkeit für den Konzessionär im Zusammenhang stehenden Geschäftsverkehrs über ein Konto bei einem Bankinstitut mit Sitz oder Filiale im Kanton Glarus zu leiten.
+## Art. 21 Konzessionsgebühr <a id="art-21"></a>
 
-### 7 Der Konzessionär wird die Verpflichtungen gemäss den Absätzen 1–6 dieses Artikels den mit der Ausführung der Arbeiten betrauten Unternehmungen überbinden.
+<sup>1</sup> Für die Erteilung der Konzession zum Betrieb des Kraftwerks Linth-Limmern hat die Konzessionärin in Anwendung von Artikel 3 Absatz 5 Energiegesetz[^art_21-1] nach Massgabe der theoretischen elektrischen Leistung Konzessionsgebühren zu entrichten.
 
-### 8 Auf Unterhalts-, Erneuerungs- und Ergänzungsarbeiten finden diese Bestimmungen entsprechende Anwendung. Die vergebenen Arbeiten sind der Baudirektion des Kantons Glarus periodisch mitzuteilen.
+<sup>2</sup> Die Konzessionsgebühr für die bestehenden Anlageteile (Stand Sommer 2006) wird mit dem Beschluss über die Erteilung der neuen Konzession fällig.
 
-#### Art. 15 Konzessionsgebühr <a id="art-15"></a>
+<sup>3</sup> Die Konzessionsgebühr für die neuen Anlagenteile gemäss Technischem Bericht vom 26. Juni 2006 wird wie folgt fällig:
 
-### 1 Der Konzessionär hat dem Kanton eine Konzessionsgebühr von 18 Franken pro Bruttopferdekraft zu entrichten.
+- a. 50 Prozent mit der Bewilligung des Regierungsrates nach Energiegesetz;
+- b. 40 Prozent mit dem Baurealisierungsbeschluss der Konzessionärin; dabei wird eine allfällige Differenz der Turbinierleistung zwischen Planung und Baubewilligung ausgeglichen;
+- c. 10 Prozent mit der Inbetriebnahme des letzten Generators.
 
-### 2 Die Konzessionsgebühr wird mit je 50 Prozent fällig mit dem Inkrafttreten der Konzession und bei Baubeginn.
+<sup>4</sup> Die einzelnen Tranchen sind innert einer Frist von 30 Tagen zahlbar, unter Vorbehalt abweichender Abrede zwischen der Konzessionärin und dem Regierungsrat.
 
-### 3 Aufgrund des Konzessionsprojektes ist der Betrag von 1200 000 Franken (ohne Durnagel) zu bezahlen. Die Berechnung der definitiven massgebenden Bruttoleistung aufgrund des ausgeführten Projektes bleibt vorbehalten.
+<sup>5</sup> Der Kanton Glarus gewährleistet die entsprechende Rückzahlung von Gebühren, welche die Konzessionärin im Hinblick auf nicht realisierbare oder nicht realisierte Anlageteile nicht leisten muss. Der Regierungsrat behält sich in diesem Fall vor, den effektiv entstandenen Verwaltungsaufwand auf Kantons- und Gemeindeebene zu verrechnen. Vorbehalten bleibt die spezielle Regelung für den Fall des Erlöschens der Konzession wegen Verwirkung (Art. 26 und 27).
 
-#### Art. 16 Steuern und Abgaben Der Konzessionär hat die gesetzlichen Steuern und Abgaben gemäss der jeweils geltenden Gesetzgebung zu bezahlen. <a id="art-16"></a>
+[^art_21-1]: GS [VII E /1/1](https://gesetze.gl.ch/data/VII-E-.1.1/de)
 
-#### Art. 17 Übertragung der Konzession <a id="art-17"></a>
+## Art. 22 Steuern und Abgaben <a id="art-22"></a>
 
-### 1 Die Konzession kann nur mit Zustimmung des Landrates auf einen andern Bewerber übertragen werden. Der Landrat darf seine Zustimmung nicht ver-
+<sup>1</sup> Die Konzessionärin hat die Steuern und künftigen Abgaben gemäss der jeweils geltenden Gesetzgebung zu bezahlen. Der Kanton ist berechtigt, die gesetzliche Abgabe auf der Energieproduktion jeweils so festzulegen, dass die Einnahmen dem maximalen Wasserzins gemäss der Bundesgesetzgebung abzüglich der vertraglichen Wasserzinsverpflichtungen der Konzessionärin entsprechen.
 
-## VII B/532/7
+<sup>2</sup> Während der Dauer der Konzession wird der Kanton der Konzessionärin keine Pumpwerkabgabe auferlegen.
 
-## weigern, wenn der neue Bewerber allen Erfordernissen der Konzession genügt und keine Gründe des öffentlichen Wohls entgegenstehen.
+<sup>3</sup> Der Kanton hat Anspruch auf eine Beteiligung am Erfolg der KLL von mindestens 12 Prozent. Die KLL kann von diesem Betrag sämtliche direkten Steuern unter Verlustanrechnung in Abzug bringen, soweit diese direkt oder indirekt dem Kanton Glarus oder seinen Gemeinden von der KLL zufliessen.
 
-### 2 Die Übertragung der Konzession von den NOK auf die für die Kraftwerke Linth-Limmern zu gründende eigene Gesellschaft mit Sitz in Linthal erfolgt gebührenfrei. Der Regierungsrat überträgt die Konzession auf die KLL, sobald diese gegründet ist.
+<sup>4</sup> Der Erfolg im Sinne von Absatz 3 wird auf der Grundlage der zu Marktpreisen bewerteten Energie ermittelt.
 
-#### Art. 18 Erneuerung der Konzession Der Kanton Glarus wird die Konzession nach ihrem Ablauf erneuern, wenn nicht Gründe des öffentlichen Wohls entgegenstehen. <a id="art-18"></a>
+## Art. 23 Entschädigung für die Standortgemeinde <a id="art-23"></a>
 
-#### Art. 19 Verwirkung der Konzession <a id="art-19"></a>
+<sup>1</sup> Die Gesuchstellerin wird verpflichtet, der Standortgemeinde Linthal wegen der spezifischen Belastung durch das Kraftwerk, insbesondere während der Bauphase, eine Entschädigung von 1,2 Millionen Franken zu leisten. Die Gesuchstellerin ist berechtigt, diese Summe an die gemäss Artikel 1 Absatz 2 dem Kanton geschuldete Abgeltung anzurechnen.
 
-### 1 Die Konzession kann vom Landrat als verwirkt erklärt werden, wenn für den Baubeginn und die Betriebseröffnung die im Artikel 4 festgesetzten und die allfällig vom Regierungsrat verlängerten Termine nicht eingehalten werden.
+## Art. 24 Übertragung der Konzession <a id="art-24"></a>
 
-### 2 Vorbehalten bleibt auch Artikel 65 des eidgenössischen Wasserrechtsgesetzes (WRG).
+<sup>1</sup> Die Konzession kann nur mit Zustimmung des Landrates auf eine andere Bewerberin übertragen werden. Der Landrat wird bei seinem Entscheid berücksichtigen, ob die neue Bewerberin allen Erfordernissen der Konzession genügt und keine Gründe des öffentlichen Wohls entgegenstehen.
 
-#### Art. 20 Erlöschen der Konzession <a id="art-20"></a>
+## Art. 25 Erneuerung der Konzession <a id="art-25"></a>
 
-### 1 Die Konzession erlischt: a. durch Ablauf der in Artikel 2 eingeräumten Konzessionsdauer, vorbehalten die Erneuerung nach Artikel 18; b. durch Verwirkung (Art. 19).
+<sup>1</sup> Der Kanton Glarus kann die Konzession nach ihrem Ablauf erneuern, wenn nicht Gründe des öffentlichen Wohls entgegenstehen.
 
-### 2 Erlischt die Konzession wegen Verwirkung (Bst. b), so geht der Inhaber der Konzession aller durch diese verliehenen Rechte sowie der an den Staat geleisteten Zahlungen verlustig. Anderseits wird der Konzessionär der in der Konzession niedergelegten Verpflichtungen enthoben, ohne dass der Kanton dem Konzessionär gegenüber irgendwelche andern Ansprüche geltend machen darf.
+## Art. 26 Verwirkung der Konzession <a id="art-26"></a>
 
-### 3 Werden die Anlagen, nachdem die Konzession durch Verwirkung erloschen ist, nicht weiter benützt, so ist der Konzessionär verpflichtet, die Anlagen zu sichern oder zu beseitigen, soweit dies dem öffentlichen Interesse entspricht.
+<sup>1</sup> Die Konzession verwirkt, wenn:
 
-#### Art. 21* Streitigkeiten <a id="art-21"></a>
+- a. die in Artikel 6 festgelegten Fristen nicht eingehalten werden;
+- b. die Konzessionärin den Betrieb zwei Jahre unterbricht und ihn innert angemessener Frist nicht wieder aufnimmt;
+- c. die Konzessionärin wichtige Pflichten trotz Mahnung gröblich verletzt.
 
-### 1 Streitigkeiten zwischen dem Kanton und dem Konzessionär über die aus dem Konzessionsverhältnis entspringenden Rechte und Pflichten werden,
+## Art. 27 Erlöschen der Konzession; alte Konzessionen <a id="art-27"></a>
 
-## VII B/532/7
+<sup>1</sup> Die Konzession erlischt:
 
-## soweit in der vorliegenden Konzession nichts anderes bestimmt ist, in erster Instanz vom Verwaltungsgericht des Kantons Glarus und in zweiter Instanz vom Bundesgericht entschieden (Art. 71 Abs. 1 WRG). Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^soweit_in_der_vorliegenden_konzession_ni-1].
+- a. durch Ablauf der in Artikel 3 eingeräumten Konzessionsdauer, unter Vorbehalt der Erneuerung nach Artikel 25;
+- b. durch Verwirkung (Art. 26).
 
-[^soweit_in_der_vorliegenden_konzession_ni-1]: GS III G/1
+<sup>2</sup> Erlischt die Konzession durch Verwirkung, so geht die Inhaberin der Konzession aller durch diese verliehenen Rechte sowie der an den Kanton entrichteten Gebühren (Art. 21) verlustig. Andererseits wird die Konzessionärin der in der Konzession niedergelegten Verpflichtungen enthoben; vorbehalten bleiben Absatz 4 und Artikel 31 Absatz 4. Die Regelung gemäss Artikel 1 Absatz 2 betreffend Verzicht auf den vorzeitigen Heimfall fällt dahin, und gestützt darauf von der Konzessionärin geleistete Zahlungen sind vom Kanton zurückzuerstatten.
 
-### 2 Über Streitigkeiten zwischen dem Konzessionär und andern Nutzungsberechtigten in Bezug auf den Umfang der Nutzungsrechte entscheiden die ordentlichen Gerichte.
+<sup>3</sup> Erlischt die Konzession durch Verwirkung, weil die Konzessionärin die Fristen für den Bau, die Fertigstellung oder die Inbetriebnahme des Ausgleichsbeckens Nord im Tierfehd oder ohne Entbindung des Landrates gemäss Artikel 5 Absatz 2 die Fristen für den Bau, die Fertigstellung oder die Inbetriebnahme des Kraftwerkes Limmern nicht einhält (Art. 6), so leben die Konzessionen vom 30. März 1957 sowie vom 14. März 1964 und 4. Juli 1964 für den Rest ihrer Dauer von 80 Jahren wieder auf.
 
-#### Art. 22 Zukünftige Gesetzgebung Die bestehende und künftige Gesetzgebung des Bundes und des Kantons bleibt dieser Konzession gegenüber vorbehalten. <a id="art-22"></a>
+<sup>4</sup> Werden die Anlagen, nachdem die Konzession erloschen ist, nicht weiter benützt, so ist die Konzessionärin verpflichtet, die Anlagen nach Anordnungen des Regierungsrates zu sichern oder zu beseitigen. Vorbehalten bleibt die Nutzung von Anlagen durch die Konzessionärin gestützt auf Absatz 3.
 
-#### Art. 23 Beteiligungsvorbehalt Der Kanton behält sich das Recht der Beteiligung an der zu gründenden KLL vor. <a id="art-23"></a>
+## Art. 28 Streitigkeiten <a id="art-28"></a>
 
-#### Art. 24 Heimfall Der Kanton behält sich den Heimfall der KLL vor. Sein Inhalt richtet sich nach Artikel 67 BG über die Nutzbarmachung der Wasserkräfte. Wird die Konzession erneuert, so hat eine angemessene Ablösung des Heimfallrechtes durch den Konzessionär zu erfolgen. <a id="art-24"></a>
+<sup>1</sup> Streitigkeiten zwischen dem Kanton und der Konzessionärin über die aus dem Konzessionsverhältnis entspringenden Rechte und Pflichten werden, soweit sich aus der Gesetzgebung oder der vorliegenden Konzession nichts anderes ergibt, in erster Instanz vom Verwaltungsgericht des Kantons Glarus und in zweiter Instanz vom Bundesgericht entschieden. Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes.
 
-#### Art. 25 Vollzug Der Regierungsrat ist mit dem Vollzug dieser Konzession sowie mit dem Abschluss der im Falle einer Beteiligung des Kantons an der KLL notwendigen Verträge beauftragt. <a id="art-25"></a>
+<sup>2</sup> Über Streitigkeiten zwischen der Konzessionärin und anderen Nutzungsberechtigten in Bezug auf den Umfang der Nutzungsrechte entscheiden die ordentlichen Gerichte.
+
+## Art. 29 Zukünftige Gesetzgebung <a id="art-29"></a>
+
+<sup>1</sup> Die bestehende und künftige Gesetzgebung des Bundes und des Kantons bleibt dieser Konzession gegenüber vorbehalten, soweit es sich nicht um wohlerworbene Rechte handelt.
+
+## Art. 30 Beteiligung; Sitz <a id="art-30"></a>
+
+<sup>1</sup> Der Kanton Glarus kann sich an der KLL beteiligen. Die KLL hat ihren Sitz während der ganzen Konzessionsdauer in der Hauptstandortgemeinde.
+
+## Art. 31 Heimfall <a id="art-31"></a>
+
+<sup>1</sup> Nach Ablauf der Konzession behält sich der Kanton den Heimfall vor. Der Inhalt des Heimfallrechts richtet sich nach den dannzumal geltenden Bundes- und Kantonsvorgaben.
+
+<sup>2</sup> Die in der Konzession umschriebenen Anlagen fallen nach Ablauf der Konzession zu einem Drittel der Standortgemeinde, zu einem Drittel den übrigen sich dannzumal auf dem heutigen Gebiet des Kantons Glarus befindenden Gemeinden und zu einem Drittel dem Kanton zu.
+
+<sup>3</sup> Der sich aus dem Baurechtsvertrag Muttsee (Art. 8 Abs. 1) ergebende Heimfall zugunsten der Standortgemeinde wird an deren Heimfallanspruch am gesamten Kraftwerk (Abs. 2) angerechnet.
+
+<sup>4</sup> Bei Verwirkung der Konzession kann der Kanton unter Vorbehalt von Artikel 27 Absatz 3 das Heimfallrecht geltend machen; dabei ist die Vorzeitigkeit der Geltendmachung zu berücksichtigen, bei den vorbestehenden Anlagen bezogen auf die Konzessionen vom 30. März 1957 sowie vom 14. März 1964 und 4. Juli 1964, bei den gestützt auf diese Konzession erstellten Anlagen bezogen auf diese Konzession.
+
+## Art. 32 Vollzug <a id="art-32"></a>
+
+<sup>1</sup> Der Regierungsrat ist mit dem Vollzug dieser Konzession sowie mit dem Abschluss der im Falle einer Änderung der Beteiligung des Kantons an der KLL notwendigen Verträge beauftragt[^art_32-1][^art_32-2].
+
+[^art_32-1]: Konzession angenommen: 21.01.2008, RR 05.02.2008; Baugenehmigung: RR 07.01.2014.
+[^art_32-2]: Beginn der Konzession: 01.12.2016, RR 05.04.2016.
+
+SBE X/6 371
