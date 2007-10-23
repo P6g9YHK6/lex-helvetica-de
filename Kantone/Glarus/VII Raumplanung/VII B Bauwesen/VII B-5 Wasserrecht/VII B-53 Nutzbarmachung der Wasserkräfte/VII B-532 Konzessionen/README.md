@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -23,4 +23,3 @@
 | [VII B/532/6](VII%20B-532-6%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20F%C3%A4tschbaches%20von%20der%20Kantonsgrenze%20%28Uri%29%20bis%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/7](VII%20B-532-7%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20im%20Quellgebiet%20der%20Linth%20und%20im%20Quellgebiet%20des%20Sernf.md) | Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth und im Quellgebiet des Sernf |  | 1989-06-28 | 2007-10-24 |
 | [VII B/532/8](VII%20B-532-8%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Oberseetales%20im%20Elektrizit%C3%A4tswerk%20N%C3%A4fels.md) | Konzession für die Ausnützung der Wasserkräfte des Oberseetales im Elektrizitätswerk Näfels |  | 1989-06-28 | 1989-06-28 |
-| [VII B/532/9](VII%20B-532-9%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20im%20Quellgebiet%20des%20Sernf%20in%20den%20Kraftwerken%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte im Quellgebiet des Sernf in den Kraftwerken Linth-Limmern |  | 1989-06-28 | 1989-06-28 |
