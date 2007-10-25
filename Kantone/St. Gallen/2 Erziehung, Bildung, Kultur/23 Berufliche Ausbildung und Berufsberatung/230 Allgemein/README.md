@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [230.311](230.311%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%20Maturit%C3%A4tsausweisen%20%28MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 2007-08-01 | 2007-08-01 |
 | [230.312](230.312%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2007-10-26 | 2007-10-26 |
 | [230.313](230.313%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Berufsmaturit%C3%A4tsausweisen%20f%C3%BCr%20die%20Zulassung%E2%80%A6%20%28Passerellenreglement%29.md) | Reglement über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen (Passerellenreglement) |  | 2004-04-01 | 2004-04-01 |
+| [230.326](230.326%20Reglement%20%C3%BCber%20die%20Benennung%20der%20Diplome%20und%20der%20Weiterbildungsmaster%20im%20Bereich%E2%80%A6%20%28Titelreglement%29.md) | Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) | Titelreglement | 2007-10-26 | 2007-10-26 |
 | [230.327](230.327%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Zusatzausbildungen%20f%C3%BCr%20den%20Lehrberuf.md) | Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf |  | 2007-03-01 | 2007-03-01 |
 | [230.328](230.328%20Richtlinien%20f%C3%BCr%20Weiterbildungsmaster%20%28MAS%29%20in%20der%20Lehrerinnen-%20und%20Lehrerbildung.md) | Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung |  | 2007-03-01 | 2007-03-01 |
 | [230.329](230.329%20Reglement%20%C3%BCber%20die%20Anerkennung%20ausl%C3%A4ndischer%20Ausbildungsabschl%C3%BCsse.md) | Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse |  | 2007-05-11 | 2007-05-11 |
