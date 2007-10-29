@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [321.1](321.1%20Gesetz%20%C3%BCber%20den%20Strafprozess%20%28Strafprozessordnung%29.md) | Gesetz über den Strafprozess | Strafprozessordnung | 1997-08-01 | 2007-01-01 |
+| [321.1](321.1%20Gesetz%20%C3%BCber%20den%20Strafprozess%20%28Strafprozessordnung%29.md) | Gesetz über den Strafprozess | Strafprozessordnung | 1997-08-01 | 2007-10-30 |
