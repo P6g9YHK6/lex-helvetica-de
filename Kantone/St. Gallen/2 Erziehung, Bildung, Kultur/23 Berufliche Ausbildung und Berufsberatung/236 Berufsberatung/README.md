@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [236.1](236.1%20Regierungsbeschluss%20%C3%BCber%20die%20Berufsberatungskreise.md) | Regierungsbeschluss über die Berufsberatungskreise |  | 2004-07-01 | 2004-07-01 |
+| [236.1](236.1%20Regierungsbeschluss%20%C3%BCber%20die%20Berufsberatungskreise.md) | Regierungsbeschluss über die Berufsberatungskreise |  | 2004-07-01 | 2007-10-30 |
