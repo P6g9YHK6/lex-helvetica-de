@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.1](831.1%20Finanzhaushaltsverordnung%20%28FHV%29.md) | Finanzhaushaltsverordnung | FHV | 1997-01-01 | 1997-01-01 |
+| [831.1](831.1%20Finanzhaushaltsverordnung%20%28FHV%29.md) | Finanzhaushaltsverordnung | FHV | 1997-01-01 | 2007-10-30 |
 | [831.3](831.3%20Verordnung%20%C3%BCber%20die%20Finanzkontrolle.md) | Verordnung über die Finanzkontrolle |  | 1980-05-01 | 1980-05-01 |
 | [831.51](831.51%20Kantonsratsbeschluss%20%C3%BCber%20die%20Zuweisung%20von%20ausserordentlichen%20Ertr%C3%A4gen%20an%20das%20besondere%E2%80%A6.md) | Kantonsratsbeschluss über die Zuweisung von ausserordentlichen Erträgen an das besondere Eigenkapital |  | 2005-12-01 | 2005-12-01 |
 | [831.61](831.61%20Grossratsbeschluss%20%C3%BCber%20die%20Einlage%20in%20die%20R%C3%BCckstellung%20f%C3%BCr%20Hilfeleistung%20bei%20Unwettersch%C3%A4den.md) | Grossratsbeschluss über die Einlage in die Rückstellung für Hilfeleistung bei Unwetterschäden |  | 1990-11-08 | 1990-11-08 |
