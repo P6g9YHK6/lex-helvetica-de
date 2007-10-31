@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2007-10-01"
+version_date: "2007-11-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -902,7 +902,7 @@ f.[^anhang-16] Das Finanzkontrollgesetz vom 30. Oktober 2000[^anhang-17]: . .�
 [^anhang-4]: Noch nicht in Kraft.
 [^anhang-5]: LS 132.2.
 [^anhang-6]: Text siehe OS 62, 354.
-[^anhang-7]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376).
+[^anhang-7]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420).
 [^anhang-8]: LS 171.1.
 [^anhang-9]: Text siehe OS 62, 354.
 [^anhang-10]: Noch nicht in Kraft.
