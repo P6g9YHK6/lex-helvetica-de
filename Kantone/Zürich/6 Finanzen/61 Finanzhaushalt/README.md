@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611](611%20Gesetz%20%C3%BCber%20Controlling%20und%20Rechnungslegung%20%28CRG%29.md) | Gesetz über Controlling und Rechnungslegung | CRG | 2001-07-01 | 2007-10-01 |
+| [611](611%20Gesetz%20%C3%BCber%20Controlling%20und%20Rechnungslegung%20%28CRG%29.md) | Gesetz über Controlling und Rechnungslegung | CRG | 2001-07-01 | 2007-11-01 |
 | [612](612%20Verordnung%20%C3%BCber%20die%20Finanzverwaltung%20%282004%29.md) | Verordnung über die Finanzverwaltung |  | 2004-01-01 | 2004-01-01 |
 | [612.2](612.2%20Verordnung%20%C3%BCber%20das%20Globalbudget%20%282003%29.md) | Verordnung über das Globalbudget |  | 2003-06-01 | 2006-06-01 |
 | [612.4](612.4%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zur%20Verwendung%20rechtskr%C3%A4ftig%20bewilligter%20Kredite%20%281996%29.md) | Beschluss des Kantonsrates über die Zuständigkeit zur Verwendung rechtskräftig bewilligter Kredite |  | 1996-07-01 | 1996-07-01 |
