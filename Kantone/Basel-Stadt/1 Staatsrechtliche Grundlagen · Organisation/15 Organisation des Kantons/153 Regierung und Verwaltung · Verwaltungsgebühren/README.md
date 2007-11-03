@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [153.200](153.200%20Verordnung%20%C3%BCber%20die%20Kantonale%20Krisenorganisation%20%28KKO%20VO%29.md) | Verordnung über die Kantonale Krisenorganisation | KKO VO | 1999-03-14 | 2006-05-01 |
 | [153.260](153.260%20Gesetz%20%C3%BCber%20die%20Information%20und%20den%20Datenschutz%20%28Informations-%20und%20Datenschutzgesetz%2C%20IDG%29.md) | Gesetz über die Information und den Datenschutz | Informations- und Datenschutzgesetz, IDG | 2005-08-14 | 2006-01-22 |
 | [153.290](153.290%20Verordnung%20%C3%BCber%20die%20Video%C3%BCberwachung%20%28Video%C3%BCberwachungsverordnung%29.md) | Verordnung über die Videoüberwachung | Videoüberwachungsverordnung | 2005-02-01 | 2005-02-01 |
+| [153.295](153.295%20Reglement%20betreffend%20Sicherheitsmassnahmen%20zum%20Schutz%20von%20Anlagen%2C%20Geb%C3%A4uden%20und%20Menschen.md) | Reglement betreffend Sicherheitsmassnahmen zum Schutz von Anlagen, Gebäuden und Menschen |  | 2007-11-04 | 2007-11-04 |
 | [153.310](153.310%20Verordnung%20%C3%BCber%20den%20Datenmarkt%20%28Datenmarktverordnung%2C%20DMV%29.md) | Verordnung über den Datenmarkt | Datenmarktverordnung, DMV | 2005-08-28 | 2005-08-28 |
 | [153.320](153.320%20Verordnung%20%C3%BCber%20die%20Informationssicherheit%20%28ISV%29.md) | Verordnung über die Informationssicherheit | ISV | 2002-04-28 | 2002-04-28 |
 | [153.330](153.330%20Weisung%20des%20Regierungsrates%20betreffend%20die%20Aufnahme%20von%20Telephongespr%C3%A4chen%20in%20der%20Verwaltung.md) | Weisung des Regierungsrates betreffend die Aufnahme von Telephongesprächen in der Verwaltung |  | 1991-10-03 | 1991-10-03 |
