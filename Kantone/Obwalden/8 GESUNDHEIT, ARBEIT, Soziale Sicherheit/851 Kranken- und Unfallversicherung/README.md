@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [851.725](851.725%20Regierungsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20%C3%BCber%20den%20f%C3%BCr%20den%20Schweizer%20Berufsverband%E2%80%A6.md) | Regierungsratsbeschluss über die Vereinbarung über den für den Schweizer Berufsverband der Krankenschwestern und Krankenpfleger in der spitalexternen Kranken- und Gesundheitspflege anwendbaren Taxpunktwert |  | 1998-01-01 | 1998-01-01 |
 | [851.726](851.726%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarifvertrag%20betreffend%20Taxpunktwert%20von%20Hebammen.md) | Regierungsratsbeschluss über den Tarifvertrag betreffend Taxpunktwert von Hebammen |  | 2000-01-01 | 2007-08-01 |
 | [851.727](851.727%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vertrag%20betreffend%20Pflegeleistungen%E2%80%A6%20%28Pflegeheimvertrag-tarifsuisse%29.md) | Regierungsratsbeschluss über den Vertrag betreffend Pflegeleistungen gemäss dem Bundesgesetz über die Krankenversicherung (Pflegeheimvertrag-tarifsuisse) |  | 2005-01-01 | 2007-01-01 |
+| [851.728](851.728%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarifvertrag%20f%C3%BCr%20die%20ambulante%20Grund%E2%80%A6%20%28Spitexvertrag%29%20%282007%29.md) | Regierungsratsbeschluss über den Tarifvertrag für die ambulante Grund- und Behandlungspflege im Kurhaus am Sarnersee in Wilen (Spitexvertrag) |  | 2007-11-05 | 2007-11-05 |
