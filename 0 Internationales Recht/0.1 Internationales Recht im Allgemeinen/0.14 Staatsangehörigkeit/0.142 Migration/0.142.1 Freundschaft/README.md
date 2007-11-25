@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 164](https://img.shields.io/badge/Erlasse-164-A3261F)
+![Erlasse: 165](https://img.shields.io/badge/Erlasse-165-A3261F)
 
 ## Bereiche
 
@@ -24,6 +24,7 @@
 | [0.142.111.239](0.142.111.239%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Albanien%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 29. Februar 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Albanien über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Prot.) |  | 2000-09-01 | 2002-07-03 ([AS 2004 1275](https://fedlex.data.admin.ch/eli/oc/2004/149)) |
 | [0.142.111.272](0.142.111.272%20Notenaustausch%20mit%20Algerien%20%C3%BCber%20die%20gegenseitige%20Visumbefreiung%20bestimmter%20Angeh%C3%B6riger%E2%80%A6%20%281991%29.md) | Notenaustausch vom 15. Januar/28. Mai 1991 zwischen der Schweiz und Algerien über die gegenseitige Visumbefreiung bestimmter Angehöriger des andern Staates |  | 1991-05-28 | 1991-05-28 ([AS 1991 1890](https://fedlex.data.admin.ch/eli/oc/1991/1890_1890_1890)) |
 | [0.142.111.272.1](0.142.111.272.1%20Briefwechsel%20mit%20Algerien%20zur%20Erg%C3%A4nzung%20des%20Abkommens%20%C3%BCber%20die%20gegenseitige%20Visumbefreiung%E2%80%A6%20%281992%29.md) | Briefwechsel vom 15./21. Juni 1992 zwischen der Schweiz und Algerien zur Ergänzung des Abkommens vom 5. Januar/28. Mai 1991 über die gegenseitige Visumbefreiung bestimmter  Angehöriger des andern Staates |  | 1992-09-21 | 1992-09-21 ([AS 1993 2895](https://fedlex.data.admin.ch/eli/oc/1993/2895_2895_2895)) |
+| [0.142.111.279](0.142.111.279%20Abkommen%20zwischen%20dem%20Bundesrat%20der%20Schweizerischen%20Eidgenossenschaft%20und%20der%20Regierung%E2%80%A6%20%282006%29.md) | Abkommen vom 3. Juni 2006 zwischen dem Bundesrat der Schweizerischen Eidgenossenschaft und der Regierung der Demokratischen Volksrepublik Algerien über den Personenverkehr |  | 2007-11-26 | 2007-11-26 ([AS 2007 6909](https://fedlex.data.admin.ch/eli/oc/2007/893)) |
 | [0.142.111.361](0.142.111.361%20Niederlassungsvertrag%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20und%20dem%20Deutschen%20Reich%20%281909%29.md) | Niederlassungsvertrag vom 13. November 1909 zwischen der Schweizerischen  Eidgenossenschaft und dem Deutschen Reich |  | 1911-10-01 | 1911-10-01 ([AS 27 681](https://fedlex.data.admin.ch/eli/oc/27/681_677_703)) |
 | [0.142.111.361.1](0.142.111.361.1%20Erkl%C3%A4rung%20mit%20dem%20Deutschen%20Reiche%20betreffend%20R%C3%BCck%C3%BCbernahme%20schriftenloser%20Personen%20%281916%29.md) | Erklärung vom 15. Oktober 1916 zwischen der Schweiz und dem Deutschen Reiche betreffend Rückübernahme schriftenloser Personen |  | 1916-11-01 | 1916-11-01 ([AS 32 462](https://fedlex.data.admin.ch/eli/oc/32/462_466_468)) |
 | [0.142.111.363](0.142.111.363%20Vertrag%20mit%20dem%20Deutschen%20Reiche%20betreffend%20Regelung%20von%20Rechtsverh%C3%A4ltnissen%20der%20beiderseitigen%E2%80%A6%20%281910%29.md) | Vertrag vom 31. Oktober 1910 zwischen der Schweizerischen Eidgenossenschaft und dem Deutschen Reiche betreffend Regelung von Rechtsverhältnissen der beiderseitigen Staatsangehörigen im Gebiete des andern vertragschliessenden Teils |  | 1911-10-01 | 1911-10-01 ([AS 27 692](https://fedlex.data.admin.ch/eli/oc/27/692_688_713)) |
