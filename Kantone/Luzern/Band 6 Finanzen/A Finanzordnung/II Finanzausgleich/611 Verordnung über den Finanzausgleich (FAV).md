@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2007-07-01"
+version_date: "2007-12-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -39,7 +39,7 @@ source_format: "pdf"
 
 #### § 2 Wirkungsbericht <a id="art-2"></a>
 
-### 1 In den Jahren 2005 und 2007 wird dem Grossen Rat jeweils in der zweiten Hälfte des Jahres Bericht erstattet. Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung mit einzubeziehen.
+### 1 Im Jahr 2005 wird dem Grossen Rat in der zweiten Hälfte des Jahres Bericht erstattet. Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung miteinzubeziehen. 3a 
 
 ### 2 Der Wirkungsbericht zeigt, wie sich die einzelnen Instrumente des Finanzausgleichs ausgewirkt haben, und beschreibt die Entwicklung der Gemeinde- und der Kantonsfinanzen in der zu untersuchenden Zweijahres- beziehungsweise Vierjahresperiode.
 
@@ -53,7 +53,9 @@ source_format: "pdf"
 
 ### 2 Die Regierungsstatthalterin oder der Regierungsstatthalter überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
 
-### 3 Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen. 4
+### 3 Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.
+
+4
 
 #### § 4 Mindestausstattung <a id="art-4"></a>
 
@@ -69,7 +71,9 @@ source_format: "pdf"
 
 ### 3 Als massgebende Jahre im Sinn von § 5 Absatz 3 des Gesetzes gelten die Werte des fünften bis dritten Jahres vor dem Bezugsjahr. Es wird der mittlere Steuerfuss über diese drei Jahre nach der Definition nach § 4 Absatz 3 des Gesetzes errechnet und mit dem mittleren Steuerfuss der Gemeinden über die gleiche Periode verglichen.
 
-### 4 Für jeden Steuerhundertstel, um den der massgebliche Steuerfuss die vorgegebene Limite nach § 5 Absatz 3 des Gesetzes unterschreitet, wird der Ressourcenausgleich des Auszahlungsjahres um fünf Prozent gekürzt.
+### 4 Für jeden Steuerhundertstel, um den der massgebliche Steuerfuss die vorgegebene Limite nach § 5 Absatz
+
+### 3 des Gesetzes unterschreitet, wird der Ressourcenausgleich des Auszahlungsjahres um fünf Prozent gekürzt.
 
 ## III. Lastenausgleich
 
@@ -288,6 +292,8 @@ source_format: "pdf"
 2 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 
 3 SRL Nr. 610. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+3a Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Dezember 2007 (G 2007 380).
 
 4 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 
@@ -919,3 +925,6 @@ Tabelle der Änderungen der Verordnung über den Finanzausgleich vom 3. Dezember
 | 3. | Verordnung über | 16. 3.07 | — | G 2007 33 | §§ 1, 3, 12, 13 | geändert |
 
 die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, Änderung
+
+| 4. | Änderung | 20. 11. 07 | — | G 2007 380 | § 2 | geändert |
+|---|---|---|---|---|---|---|
