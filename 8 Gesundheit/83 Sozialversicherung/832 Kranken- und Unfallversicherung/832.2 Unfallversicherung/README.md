@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [832.20](832.20%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28UVG%29.md) | Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) | UVG | 1984-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [832.20](832.20%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28UVG%29.md) | Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) | UVG | 1984-01-01 | 2007-12-01 ([AS 2007 5259](https://fedlex.data.admin.ch/eli/oc/2007/747)) |
 | [832.202](832.202%20Verordnung%20%C3%BCber%20die%20Unfallversicherung%20%28UVV%29.md) | Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV) | UVV | 1984-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [832.205.12](832.205.12%20Verordnung%20%C3%BCber%20die%20Abgabe%20von%20Hilfsmitteln%20durch%20die%20Unfallversicherung%20%28HVUV%29.md) | Verordnung vom 18. Oktober 1984 über die Abgabe von Hilfsmitteln durch die Unfallversicherung (HVUV) | HVUV | 1984-01-01 | 1984-01-01 ([AS 1984 1227](https://fedlex.data.admin.ch/eli/oc/1984/1227_1227_1227)) |
 | [832.205.27](832.205.27%20Verordnung%2007%20%C3%BCber%20Teuerungszulagen%20an%20Rentnerinnen%20und%20Rentner%20der%20obligatorischen%E2%80%A6%20%282006%29.md) | Verordnung 07 vom 15. November 2006 über Teuerungszulagen an Rentnerinnen und Rentner der obligatorischen Unfallversicherung |  | 2007-01-01 | 2007-01-01 ([AS 2006 4673](https://fedlex.data.admin.ch/eli/oc/2006/714)) |
