@@ -3,8 +3,8 @@ sr: "661"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20071201/de"
+version_date: "2007-12-01"
 type: "Bundesgesetz"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WPEG)[^wpeg_1-1]
 
-vom 12. Juni 1959 (Stand am 13. Juni 2006)
+vom 12. Juni 1959 (Stand am 1. Dezember 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -289,8 +289,16 @@ Abstufung nach Diensttagen
 
 <sup>5</sup> Mehrere Kantone können vereinbaren, die Abgabe gemeinsam zu erheben. Sie regeln Verfahren und Organisation der Abgabeerhebung sowie die Zusammensetzung der Rekurskommission. Fehlt eine solche Regelung, so gilt das Verfahren des Kantons, der nach Artikel 23 zuständig ist.[^art_22-2]
 
+<sup>6</sup> Die mit dem Vollzug dieses Gesetzes beauftragten Behörden sind berechtigt, die Versichertennummer der Alters- und Hinterlassenenversicherung nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946[^art_22-3] über die Alters- und Hinterlassenenversicherung für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.[^art_22-4]
+
+<sup>58</sup> Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
+
+<sup>59</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+
 [^art_22-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 [^art_22-2]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_22-3]: SR 831.10 
+[^art_22-4]: Eingefügt durch Anhang Ziff. 7 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259 5263; BBl 2006 501). 
 
 ### Art. 23[^art_23-1] <a id="art-23"></a>
 
@@ -299,10 +307,6 @@ Zuständigkeit
 <sup>1</sup> Zuständig für die Abgabeerhebung ist die Behörde für die Wehrpflichtersatzabgabe des Kantons, in welchem der Ersatzpflichtige am 31. Dezember des Ersatzjahres militärisch oder zivildienstlich angemeldet ist oder wohnt.
 
 <sup>2</sup> Der Bundesrat kann die Zuständigkeit für besondere Fälle abweichend von Absatz 1 ordnen, sofern dadurch die Erhebung der Ersatzabgabe vereinfacht wird.
-
-<sup>58</sup> Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
-
-<sup>59</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
 
 [^art_23-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
@@ -325,29 +329,28 @@ Zuständigkeit
 
 <sup>3</sup> Der Bundesrat kann weitere Amtsstellen zur Amtshilfe nach Absatz 2 verpflichten.[^art_24-5]
 
-<sup>4</sup> Es sind alle Daten weiterzugeben, die zur Feststellung der Ersatzpflicht, zur Ersatzbefreiung, zur Erhebung, zum Bezug und zur Rückerstattung der Ersatzabgaben notwendig sind, namentlich Personalien, Angaben des militärischen und zivildienstlichen Kontrollwesens, Steuerfaktoren, Angaben für die Ersatzermässigung und Angaben über die Gesundheit.[^art_24-6]
+<sup>4</sup> Es sind alle Daten weiterzugeben, die zur Feststellung der Ersatzpflicht, zur Ersatzbefreiung, zur Erhebung, zum Bezug und zur Rückerstattung der Ersatzabgaben notwendig sind, namentlich Personalien, Angaben des militärischen und zivildienstlichen Kontrollwesens, Steuerfaktoren, Angaben für die Ersatzermässigung und Angaben über die Gesundheit.<sup>71</sup>
 
-<sup>5</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt.<sup>70</sup>
+<sup>5</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt.<sup>72</sup>
 
-<sup>6</sup> Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.<sup>71</sup>
+<sup>6</sup> Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.<sup>73</sup>
 
 [^art_24-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 [^art_24-2]: Ausdruck gemäss Ziff. II Abs. 1 Bst. d des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881 2883; BBl 2004 2851). 
 [^art_24-3]: SR 832.20 
 [^art_24-4]: Fassung gemäss Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 [^art_24-5]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
-[^art_24-6]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 
 ## Fünfter Abschnitt: Veranlagung und Rechtsmittel
 
-### Art. 25<sup>72</sup> <a id="art-25"></a>
+### Art. 25<sup>74</sup> <a id="art-25"></a>
 
 Veranlagungsjahr
 
 <sup>1</sup> Die Ersatzabgabe wird jährlich veranlagt:
 
 - a. bei im Inland wohnhaften Ersatzpflichtigen;
-- b.<sup>73</sup> bei Wehrpflichtigen, die im Ausland wohnen, sich jedoch militärisch oder zivildienstlich in der Schweiz anzumelden und ihre dienstlichen Obliegenheiten zu erfüllen haben.
+- b.<sup>75</sup> bei Wehrpflichtigen, die im Ausland wohnen, sich jedoch militärisch oder zivildienstlich in der Schweiz anzumelden und ihre dienstlichen Obliegenheiten zu erfüllen haben.
 
 <sup>2</sup> Veranlagungsjahr ist in der Regel das auf das Ersatzjahr folgende Kalenderjahr.
 
@@ -361,19 +364,23 @@ Veranlagungsjahr
 
 <sup>1</sup> Die Veranlagungsbehörde trifft alle für die Feststellung der Ersatzpflicht und die Bemessung der Ersatzabgabe nötigen Massnahmen.
 
-<sup>2</sup> Die Ersatzabgabe wird nach den Grundlagen der direkten Bundessteuer veranlagt, wenn der Ersatzpflichtige diese Steuer für das ganze Ersatzjahr vom Gesamteinkommen zu bezahlen hat.[^art_26-1]
-
-<sup>70</sup> Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-
-- 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-
 <sup>71</sup> Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 
 - 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 
-<sup>72</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+<sup>72</sup> Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 
-<sup>73</sup> Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+- 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+
+<sup>73</sup> Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+
+- 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+
+<sup>74</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+
+<sup>75</sup> Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+
+<sup>2</sup> Die Ersatzabgabe wird nach den Grundlagen der direkten Bundessteuer veranlagt, wenn der Ersatzpflichtige diese Steuer für das ganze Ersatzjahr vom Gesamteinkommen zu bezahlen hat.[^art_26-1]
 
 <sup>3</sup> Die Ersatzabgabe der übrigen Ersatzpflichtigen wird auf den Grundlagen der kantonalen Steuern veranlagt.[^art_26-2]
 
@@ -606,9 +613,9 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 [^art_39-4]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 [^art_39-5]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
-## Achter Abschnitt: Strafbestimmungen[^achter_abschnitt_strafbestimmungen109-1]
+## Achter Abschnitt: Strafbestimmungen[^achter_abschnitt_strafbestimmungen111-1]
 
-[^achter_abschnitt_strafbestimmungen109-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
+[^achter_abschnitt_strafbestimmungen111-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
 
 ### Art. 40 Abgabebetrug[^art_40-1] <a id="art-40"></a>
 
