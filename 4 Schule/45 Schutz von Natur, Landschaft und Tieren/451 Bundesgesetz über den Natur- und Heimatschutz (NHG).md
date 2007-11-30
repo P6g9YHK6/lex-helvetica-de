@@ -3,8 +3,8 @@ sr: "451"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070701/de"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20071201/de"
+version_date: "2007-12-01"
 type: "Bundesgesetz"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (NHG)[^nhg_1-1]
 
-vom 1. Juli 1966 (Stand am 1. Juli 2007)
+vom 1. Juli 1966 (Stand am 1. Dezember 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -189,7 +189,7 @@ Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4 des Militä
 
 <sup>5</sup> Die Organisationen können ihre rechtlich selbständigen kantonalen und überkantonalen Unterorganisationen für deren örtliches Tätigkeitsgebiet generell zur Erhebung von Einsprachen und im Einzelfall zur Erhebung von Beschwerden ermächtigen.
 
-[^art_12-1]: Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst. b Ziff. 2 tritt am 1. Juli 2010 in Kraft (siehe Ziff. III Abs. 3 der genannten Änd.). 
+[^art_12-1]: Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst.  b Ziff. 2 tritt am 1. Juli 2010 in Kraft (siehe Ziff. III Abs. 3 der genannten Änd.). 
 
 ### 2. Unzulässige Beschwerden gegen den Entscheid über die Gewährung
 
@@ -531,9 +531,121 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 - c. Massnahmen zum Schutz von Menschen vor Naturereignissen;
 - d. die für die Anwendung der Buchstaben a–c notwendigen Infrastrukturanlagen.
 
-## 4. Abschnitt: Strafbestimmungen[^4_abschnitt_strafbestimmungen71-1]
+### Abschnitt 3b:[^abschnitt_3b_71_pärke_von_nationaler_bed-1] Pärke von nationaler Bedeutung
 
-[^4_abschnitt_strafbestimmungen71-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
+[^abschnitt_3b_71_pärke_von_nationaler_bed-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007 (AS 2007 5237 5240; BBl 2005 2151). 
+
+#### Begriff und Kategorien
+
+##### Art. 23e <a id="art-23e"></a>
+
+<sup>1</sup> Pärke von nationaler Bedeutung sind Gebiete mit hohen Natur- und Landschaftswerten.
+
+<sup>2</sup> Sie gliedern sich in die Kategorien:
+
+- a. Nationalpark;
+- b. Regionaler Naturpark;
+- c. Naturerlebnispark.
+
+#### Nationalpark
+
+##### Art. 23f <a id="art-23f"></a>
+
+<sup>1</sup> Ein Nationalpark ist ein grösseres Gebiet, das der einheimischen Tier- und Pflanzenwelt unberührte Lebensräume bietet und der natürlichen Entwicklung der Landschaft dient.
+
+<sup>2</sup> In diesem Rahmen dient er auch:
+
+- a. der Erholung;
+- b. der Umweltbildung;
+- c. der wissenschaftlichen Forschung, insbesondere über die einheimische Tier- und Pflanzenwelt sowie über die natürliche Entwicklung der Landschaft.
+
+<sup>3</sup> Er besteht aus:
+
+- a. einer Kernzone, in der die Natur sich selbst überlassen wird und die für die Allgemeinheit nur beschränkt zugänglich ist;
+- b. einer Umgebungszone, in der die Kulturlandschaft naturnah bewirtschaftet und vor nachteiligen Eingriffen geschützt wird.
+
+#### Regionaler Naturpark
+
+##### Art. 23g <a id="art-23g"></a>
+
+<sup>1</sup> Ein Regionaler Naturpark ist ein grösseres, teilweise besiedeltes Gebiet, das sich durch seine natur- und kulturlandschaftlichen Eigenschaften besonders auszeichnet und dessen Bauten und Anlagen sich in das Landschafts- und Ortsbild einfügen.
+
+<sup>2</sup> Im Regionalen Naturpark wird:
+
+- a. die Qualität von Natur und Landschaft erhalten und aufgewertet;
+- b. die nachhaltig betriebene Wirtschaft gestärkt und die Vermarktung ihrer Waren und Dienstleistungen gefördert.
+
+#### Naturerlebnispark
+
+##### Art. 23h <a id="art-23h"></a>
+
+<sup>1</sup> Ein Naturerlebnispark ist ein Gebiet, das in der Nähe eines dicht besiedelten Raumes liegt, der einheimischen Tier- und Pflanzenwelt unberührte Lebensräume bietet und der Allgemeinheit Naturerlebnisse ermöglicht.
+
+<sup>2</sup> In diesem Rahmen dient er auch der Umweltbildung.
+
+<sup>3</sup> Er besteht aus:
+
+- a. einer Kernzone, in der die Natur sich selbst überlassen wird und die für die Allgemeinheit nur beschränkt zugänglich ist;
+- b. einer Übergangszone, in der Naturerlebnisse ermöglicht werden und die als Puffer gegen schädliche Einwirkungen auf die Kernzone dient.
+
+#### Unterstützung regionaler Initiativen
+
+##### Art. 23i <a id="art-23i"></a>
+
+<sup>1</sup> Die Kantone unterstützen regionale Bestrebungen zur Errichtung und Erhaltung von Pärken von nationaler Bedeutung.
+
+<sup>2</sup> Sie sorgen dafür, dass die Bevölkerung in den betroffenen Gemeinden in geeigneter Weise mitwirken kann.
+
+#### Park- und Produktelabel
+
+##### Art. 23j <a id="art-23j"></a>
+
+<sup>1</sup> Der Bund verleiht der Trägerschaft eines Parks auf Antrag der Kantone ein Parklabel, wenn der Park:
+
+- a. mit zweckmässigen Massnahmen langfristig gesichert wird;
+- b. die Anforderungen nach Artikel 23f, 23g oder 23h und nach den Artikeln 23e, 23i Absatz 2 und 23l Buchstaben a und b erfüllt.
+
+<sup>2</sup> Die Trägerschaft eines Parks mit Parklabel verleiht den Personen und Betrieben, die im Park auf nachhaltige Weise Waren herstellen oder Dienstleistungen erbringen, auf Antrag ein Produktelabel zur Kennzeichnung dieser Waren und Dienstleistungen.
+
+<sup>3</sup> Die Park- und Produktelabel werden befristet verliehen.
+
+#### Finanzhilfen
+
+##### Art. 23k <a id="art-23k"></a>
+
+<sup>1</sup> Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite und auf der Grundlage von Programmvereinbarungen globale Finanzhilfen an die Errichtung, den Betrieb und die Qualitätssicherung von Pärken von nationaler Bedeutung, wenn:
+
+- a. die Pärke die Anforderungen nach Artikel 23j Absatz 1 Buchstaben a und b erfüllen;
+- b. die zumutbaren Selbsthilfemassnahmen und die übrigen Finanzierungsmöglichkeiten nicht ausreichen;
+- c. die Massnahmen wirtschaftlich sind und fachkundig durchgeführt werden.
+
+<sup>2</sup> Die Höhe der Finanzhilfen richtet sich nach der Wirksamkeit der Massnahmen.
+
+#### Vorschriften des Bundesrates
+
+##### Art. 23l <a id="art-23l"></a>
+
+Der Bundesrat erlässt Vorschriften über:
+
+- a. die Anforderungen für die Erteilung von Park- und Produktelabels an Pärke von nationaler Bedeutung, insbesondere über die Grösse des Gebiets, die zulässigen Nutzungen, die Schutzmassnahmen und die langfristige Sicherung der Pärke;
+- b. die Verleihung und Verwendung der Park- und Produktelabel; c. den Abschluss von Programmvereinbarungen und die Kontrolle der Wirksamkeit der globalen Finanzhilfen des Bundes;
+- d. die Unterstützung der wissenschaftlichen Forschung über Pärke von nationaler Bedeutung.
+
+#### Bestehender Nationalpark im Kanton Graubünden
+
+##### Art. 23m <a id="art-23m"></a>
+
+<sup>1</sup> Für den bestehenden Nationalpark im Kanton Graubünden gilt das Nationalparkgesetz vom 19. Dezember 1980[^art_23m-1].
+
+<sup>2</sup> Der Bund kann der Stiftung «Schweizerischer Nationalpark» das Parklabel bereits vor einer allfälligen Erweiterung durch eine Umgebungszone nach Artikel 23f Absatz 3 Buchstabe b verleihen.
+
+<sup>3</sup> Seine allfällige Erweiterung durch eine Umgebungszone wird nach Artikel 23k gefördert.
+
+[^art_23m-1]: SR 454 
+
+## 4. Abschnitt: Strafbestimmungen[^4_abschnitt_strafbestimmungen73-1]
+
+[^4_abschnitt_strafbestimmungen73-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
 
 ### Vergehen
 
@@ -541,7 +653,8 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 <sup>1</sup> Mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich und ohne Berechtigung:
 
-- a.[^art_24-2] ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte Naturlandschaft oder ein geschütztes Biotop zerstört oder schwer beschädigt; b. Ufervegetation im Sinne von Artikel 21 rodet, überschüttet oder auf andere Weise zum Absterben bringt;
+- a.[^art_24-2] ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte Naturlandschaft oder ein geschütztes Biotop zerstört oder schwer beschädigt;
+- b. Ufervegetation im Sinne von Artikel 21 rodet, überschüttet oder auf andere Weise zum Absterben bringt;
 - c.[^art_24-3] im Boden enthaltene Naturkörper oder Altertümer von wissenschaftlichem Wert[^art_24-4] (Art. 724 Abs. 1 ZGB[^art_24-5]) zerstört oder schwer beschädigt;
 - d.[^art_24-6] Pflanzen oder pflanzliche Erzeugnisse nach den Anhängen I– III des Übereinkommens vom 3. März 1973[^art_24-7] über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen entgegen dem Abkommen ein- oder ausführt, durch das Land befördert oder in Besitz nimmt.
 
@@ -568,7 +681,7 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer:
 [^art_24a-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
 [^art_24a-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 
 
-### Anwendung auf juristische
+### Anwendung auf juristische Personen und Handelsgesellschaften
 
 #### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
@@ -637,9 +750,9 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^art_25a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155 1174; BBl 1993 II 1445). 
 
-## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen94-1]
+## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen96-1]
 
-[^6_abschnitt_schlussbestimmungen94-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
+[^6_abschnitt_schlussbestimmungen96-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
 ### Wiederherstellung von Mooren und Moorlandschaften
 
