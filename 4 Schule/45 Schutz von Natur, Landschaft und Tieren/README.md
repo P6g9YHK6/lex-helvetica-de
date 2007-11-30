@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [451.33](451.33%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Flachmoore%20von%20nationaler%20Bedeutung%20%28Flachmoorverordnung%29.md) | Verordnung vom 7. September 1994 über den Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung) |  | 1994-10-01 | 2007-07-01 ([AS 2007 2585](https://fedlex.data.admin.ch/eli/oc/2007/348)) |
 | [451.34](451.34%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Amphibienlaichgebiete%E2%80%A6%20%28Amphibienlaichgebiete-Verordnung%3B%20AlgV%29.md) | Verordnung vom 15. Juni 2001 über den Schutz der Amphibienlaichgebiete von nationaler Bedeutung (Amphibienlaichgebiete-Verordnung; AlgV) | AlgV | 2001-08-01 | 2007-07-01 ([AS 2007 2619](https://fedlex.data.admin.ch/eli/oc/2007/349)) |
 | [451.35](451.35%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Moorlandschaften%20von%20besonderer%20Sch%C3%B6nheit%E2%80%A6%20%28Moorlandschaftsverordnung%29.md) | Verordnung vom 1. Mai 1996 über den Schutz der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung) |  | 1996-07-01 | 2007-07-01 ([AS 2007 2655](https://fedlex.data.admin.ch/eli/oc/2007/350)) |
+| [451.36](451.36%20Verordnung%20%C3%BCber%20die%20P%C3%A4rke%20von%20nationaler%20Bedeutung%20%28P%C3%A4rkeverordnung%2C%20P%C3%A4V%29.md) | Verordnung vom 7. November 2007 über die Pärke von nationaler Bedeutung (Pärkeverordnung, PäV) | PäV | 2007-12-01 | 2007-12-01 ([AS 2007 5241](https://fedlex.data.admin.ch/eli/oc/2007/743)) |
 | [451.41](451.41%20Bundesbeschluss%20%C3%BCber%20zwei%20%C3%9Cbereinkommen%20der%20UNESCO%20betreffend%20Schutz%20des%20Kultur-%20und%20Naturgutes%E2%80%A6.md) | Bundesbeschluss vom 19. Juni 1975 über zwei Übereinkommen der UNESCO betreffend Schutz des Kultur- und Naturgutes und Erhaltung der Feuchtgebiete |  | 1975-06-19 | 1975-06-19 ([AS 1975 2221](https://fedlex.data.admin.ch/eli/oc/1975/2221_2221_2221)) |
 | [451.46](451.46%20Bundesbeschluss%20betreffend%20das%20%C3%9Cbereinkommen%20zur%20Erhaltung%20der%20wandernden%20wildlebenden%20Tierarten.md) | Bundesbeschluss vom 14. Dezember 1994 betreffend das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten |  | 1995-07-01 | 1995-07-01 ([AS 1996 2353](https://fedlex.data.admin.ch/eli/oc/1996/2353_2353_2353)) |
 | [451.51](451.51%20Bundesgesetz%20%C3%BCber%20Finanzhilfen%20zur%20Erhaltung%20und%20Pflege%20naturnaher%20Kulturlandschaften.md) | Bundesgesetz vom 3. Mai 1991 über Finanzhilfen zur Erhaltung und Pflege naturnaher Kulturlandschaften |  | 1991-08-01 | 2001-08-01 ([AS 2000 935](https://fedlex.data.admin.ch/eli/oc/2000/141)) |
