@@ -3,8 +3,8 @@ sr: "661"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20071201/de"
+version_date: "2007-12-01"
 type: "Bundesgesetz"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WPEG)[^wpeg_1-1]
 
-vom 12. Juni 1959 (Stand am 13. Juni 2006)
+vom 12. Juni 1959 (Stand am 1. Dezember 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -294,8 +294,12 @@ Organisation
 
 <sup>5</sup> Mehrere Kantone können vereinbaren, die Abgabe gemeinsam zu erheben. Sie regeln Verfahren und Organisation der Abgabeerhebung sowie die Zusammensetzung der Rekurskommission. Fehlt eine solche Regelung, so gilt das Verfahren des Kantons, der nach Artikel 23 zuständig ist.[^art_22-2]
 
+<sup>6</sup> Die mit dem Vollzug dieses Gesetzes beauftragten Behörden sind berechtigt, die Versichertennummer der Alters- und Hinterlassenenversicherung nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946[^art_22-3] über die Alters- und Hinterlassenenversicherung für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.[^art_22-4]
+
 [^art_22-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 [^art_22-2]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_22-3]: SR 831.10 
+[^art_22-4]: Eingefügt durch Anhang Ziff. 7 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259 5263; BBl 2006 501). 
 
 ### Art. 23[^art_23-1] <a id="art-23"></a>
 
@@ -619,9 +623,9 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 [^art_39-4]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 [^art_39-5]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
-## Achter Abschnitt: Strafbestimmungen[^achter_abschnitt_strafbestimmungen109-1]
+## Achter Abschnitt: Strafbestimmungen[^achter_abschnitt_strafbestimmungen111-1]
 
-[^achter_abschnitt_strafbestimmungen109-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
+[^achter_abschnitt_strafbestimmungen111-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
 
 ### Art. 40 <a id="art-40"></a>
 
