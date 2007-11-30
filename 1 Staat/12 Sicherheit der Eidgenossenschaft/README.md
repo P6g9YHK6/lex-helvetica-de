@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [120.31](120.31%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Datenfelder%20und%20Zugriffsberechtigungen%20ISIS.md) | Verordnung des EJPD vom 16. Januar 2007 über die Datenfelder und Zugriffsberechtigungen ISIS |  | 2007-02-15 | 2007-02-15 ([AS 2007 269](https://fedlex.data.admin.ch/eli/oc/2007/51)) |
 | [120.4](120.4%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV%29%20%282001%29.md) | Verordnung vom 19. Dezember 2001 über die Personensicherheitsprüfungen (PSPV) | PSPV | 2002-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [120.6](120.6%20Verordnung%20%C3%BCber%20die%20finanziellen%20Leistungen%20an%20die%20Kantone%20zur%20Wahrung%E2%80%A6%20%28BWIS-Abgeltungsverordnung%29.md) | Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung) |  | 2000-01-01 | 2007-01-01 ([AS 2006 5249](https://fedlex.data.admin.ch/eli/oc/2006/795)) |
+| [120.71](120.71%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20sicherheitspolitischen%20F%C3%BChrung%20des%20Bundesrats.md) | Verordnung vom 24. Oktober 2007 über die Organisation der sicherheitspolitischen Führung des Bundesrats |  | 2007-12-01 | 2007-12-01 ([AS 2007 5217](https://fedlex.data.admin.ch/eli/oc/2007/738)) |
 | [120.72](120.72%20Verordnung%20%C3%BCber%20das%20Sicherheitswesen%20in%20Bundesverantwortung%20%28VSB%29%20%282001%29.md) | Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB) | VSB | 2001-08-01 | 2001-08-01 ([AS 2001 1741](https://fedlex.data.admin.ch/eli/oc/2001/271)) |
 | [122](122%20Verordnung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20%C2%ABAl-Qa%C3%AFda%C2%BB%20und%20verwandter%20Organisationen%20%282001%29.md) | Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen |  | 2001-11-08 | 2007-01-01 ([AS 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
 | [125](125%20Verordnung%20%C3%BCber%20das%20Tragen%20ausl%C3%A4ndischer%20Uniformen%20in%20der%20Schweiz%20und%20schweizerischer%E2%80%A6.md) | Verordnung vom 4. November 1970 über das Tragen ausländischer Uniformen in der Schweiz und schweizerischer Militäruniformen im Ausland |  | 1971-01-01 | 2001-10-01 ([AS 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
