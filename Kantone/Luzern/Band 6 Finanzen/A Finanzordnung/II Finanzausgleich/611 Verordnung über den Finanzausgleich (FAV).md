@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2007-07-01"
+version_date: "2007-12-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -33,7 +33,7 @@ I. Grundlagen
 
 ## § 2 Wirkungsbericht <a id="art-2"></a>
 
-<sup>1</sup> In den Jahren 2005 und 2007 wird dem Grossen Rat jeweils in der zweiten Hälfte des Jahres Bericht erstattet. Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung mit einzubeziehen.
+<sup>1</sup> Im Jahr 2005 wird dem Grossen Rat in der zweiten Hälfte des Jahres Bericht erstattet. Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung miteinzubeziehen. <sup>3a</sup>
 
 <sup>2</sup> Der Wirkungsbericht zeigt, wie sich die einzelnen Instrumente des Finanzausgleichs ausgewirkt haben, und beschreibt die Entwicklung der Gemeinde- und der Kantonsfinanzen in der zu untersuchenden Zweijahres- beziehungsweise Vierjahresperiode.
 
@@ -47,7 +47,9 @@ II. Ressourcenausgleich
 
 <sup>2</sup> Die Regierungsstatthalterin oder der Regierungsstatthalter überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
 
-<sup>3</sup> Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen. <sup>4</sup>
+<sup>3</sup> Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.
+
+<sup>4</sup>
 
 ## § 4 Mindestausstattung <a id="art-4"></a>
 
@@ -169,9 +171,7 @@ f.    Festlegung der Gesamtsumme der für den Lastenausgleich einzusetzenden Mit
 
 g.    Aufteilung der Mittel auf den topografischen Lastenausgleich sowie den soziodemografischen Lastenausgleich und dessen drei Teilbereiche nach § 11 Absatz 2 des Gesetzes,
 
-h.   Verteilung der Beiträge für den Abbau von Schulden in den Gemeinden nach § 21 Absatz 4 des Gesetzes,
-
-i.    Änderung dieser Verordnung durch den Regierungsrat.
+h.   Verteilung der Beiträge für den Abbau von Schulden in den Gemeinden nach § 21 Absatz 4 des Gesetzes, i.    Änderung dieser Verordnung durch den Regierungsrat.
 
 ## § 15 Interessenvertretung <a id="art-15"></a>
 
@@ -203,7 +203,9 @@ d.   die Bewertungsdifferenzen beim übrigen Verwaltungsvermögen nach Absatz 4.
 
 <sup>3</sup> Falls einzelne unter Absatz 2b aufgeführte Investitionen bis im Jahr 2008 nicht erstellt sind, wird die Zahlung für die Entschuldung im Jahr 2008 entsprechend korrigiert. Eine Restanz von den für den Schuldenabbau bewilligten 70 Millionen Franken wird auf die übrigen Gemeinden, die Beiträge zum Abbau von Schulden erhalten, aufgeteilt. Der Regierungsrat kann die Frist in begründeten Fällen verlängern. <sup>8</sup>
 
-<sup>4</sup> Verwaltungsvermögen, das ganz oder teilweise durch verursachergerechte Gebühren oder Taxen finanziert wird, ist dem Finanzvermögen wie folgt zuzurechnen: a.    Anlagen für die Abfallbeseitigung                100 Prozent,
+<sup>4</sup> Verwaltungsvermögen, das ganz oder teilweise durch verursachergerechte Gebühren oder Taxen finanziert wird, ist dem Finanzvermögen wie folgt zuzurechnen:
+
+a.    Anlagen für die Abfallbeseitigung                100 Prozent,
 
 b.   Anlagen für die Abwasserentsorgung             50 Prozent,
 
@@ -231,9 +233,7 @@ zwei Prozent des Ressourcenpotenzials der Gemeinde mit Mittelverlust multiplizie
 
 <sup>4</sup> Die Beiträge zum Ausgleich des Mittelverlustes vom und an den Ausgleichsfonds nach § 22 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält oder bezahlt die Summe der Ausgleichszahlungen der einzelnen Gemeinden vor der Fusion.
 
-<sup>5</sup> Die Beiträge an den Abbau von Schulden in den Gemeinden nach § 21 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält die Summe der Entschuldungsbeiträge der einzelnen Gemeinden vor der Fusion.
-
-VII. Inkrafttreten
+<sup>5</sup> Die Beiträge an den Abbau von Schulden in den Gemeinden nach § 21 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält die Summe der Entschuldungsbeiträge der einzelnen Gemeinden vor der Fusion. VII. Inkrafttreten
 
 ## § 19 Inkrafttreten <a id="art-19"></a>
 
@@ -252,6 +252,8 @@ Der Staatsschreiber: Viktor Baumeler * G 2002 558
 2 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 
 3 SRL Nr. 610. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+3a Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Dezember 2007 (G 2007 380).
 
 4 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 
@@ -541,3 +543,6 @@ für die Gemeinde <sup>i</sup> BBW<sup>i</sup> + <sup>1</sup>
 | 3.  Verordnung über | 16. 3.07 | — | G 2007 33 | §§ 1, 3, 12, 13 | geändert |
 
 die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, Änderung
+
+| 4. | Änderung | 20. 11. 07 | — | G 2007 380 | § 2 | geändert |
+|---|---|---|---|---|---|---|
