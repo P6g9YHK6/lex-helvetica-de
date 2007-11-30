@@ -9,8 +9,8 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2007-08-01 |
-| [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Zug.md) | Verordnung über die Kantonsschule Zug |  | 2005-05-28 | 2006-07-15 |
-| [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2006-06-24 |
+| [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Zug.md) | Verordnung über die Kantonsschule Zug |  | 2005-05-28 | 2007-12-01 |
+| [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2007-12-01 |
 | [414.13](414.13%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20der%20Kantonsschule%20Zug.md) | Promotionsordnung für das Gymnasium der Kantonsschule Zug |  | 2005-01-21 | 2007-08-01 |
 | [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Zug%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug | PO LZG KSZ | 2004-08-01 | 2005-01-21 |
 | [414.14](414.14%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%20und%20an%20den%20anerkannten%20privaten%20Gymnasien.md) | Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien |  | 2005-08-01 | 2005-08-01 |
@@ -19,11 +19,11 @@
 | [414.151.1](414.151.1%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20der%20Kantonsschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule der Kantonsschule Zug |  | 2005-08-01 | 2005-08-01 |
 | [414.153](414.153%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2006-08-01 |
 | [414.153.1](414.153.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2006-08-01 |
-| [414.16](414.16%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Disziplinarordnung für die Kantonsschule Zug |  | 1998-01-16 | 1998-01-16 |
+| [414.16](414.16%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Disziplinarordnung für die Kantonsschule Zug |  | 1998-01-16 | 2007-12-01 |
 | [414.161](414.161%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Menzingen.md) | Disziplinarordnung für die Kantonsschule Menzingen |  | 2005-01-21 | 2007-10-01 |
-| [414.18](414.18%20Verordnung%20%C3%BCber%20das%20Schulische%20Br%C3%BCckenangebot.md) | Verordnung über das Schulische Brückenangebot |  | 2005-05-28 | 2005-05-28 |
+| [414.18](414.18%20Verordnung%20%C3%BCber%20das%20Schulische%20Br%C3%BCckenangebot.md) | Verordnung über das Schulische Brückenangebot |  | 2005-05-28 | 2007-12-01 |
 | [414.182](414.182%20Disziplinarordnung%20f%C3%BCr%20das%20Schulische%20Br%C3%BCckenangebot%20des%20Kantons%20Zug.md) | Disziplinarordnung für das Schulische Brückenangebot des Kantons Zug |  | 2007-10-01 | 2007-10-01 |
-| [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2005-08-01 |
+| [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2007-12-01 |
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2006-10-14 |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2007-10-06 |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2007-10-27 |
