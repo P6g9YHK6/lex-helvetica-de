@@ -12,5 +12,5 @@
 | [361.300](361.300%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20von%20Tierseuchen%20%5B1%5D.md) | Verordnung über die Bekämpfung von Tierseuchen [1] |  | 2005-07-01 | 2005-07-01 |
 | [361.400](361.400%20S%C3%B6mmerungsvorschriften%20des%20Kantons%20Basel-Stadt%20%5B1%5D.md) | Sömmerungsvorschriften des Kantons Basel-Stadt [1] |  | 1997-11-02 | 1997-11-02 |
 | [361.800](361.800%20Viehversicherungsgesetz.md) | Viehversicherungsgesetz |  | 1976-04-22 | 1976-04-22 |
-| [361.810](361.810%20Verordnung%20zum%20Viehversicherungsgesetz.md) | Verordnung zum Viehversicherungsgesetz |  | 1988-12-18 | 2006-12-14 |
+| [361.810](361.810%20Verordnung%20zum%20Viehversicherungsgesetz.md) | Verordnung zum Viehversicherungsgesetz |  | 1988-12-18 | 2007-12-02 |
 | [361.850](361.850%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20Pr%C3%A4miens%C3%A4tze%20der%20Viehversicherungskasse%20pro%202013%E2%80%A6.md) | Beschluss des Regierungsrates betreffend die Prämiensätze der Viehversicherungskasse pro 2013 und der Aufstellung von Wertklassen der Kantonalen Viehversicherung für das Jahr 2013 |  | 2005-03-15 | 2007-08-21 |
