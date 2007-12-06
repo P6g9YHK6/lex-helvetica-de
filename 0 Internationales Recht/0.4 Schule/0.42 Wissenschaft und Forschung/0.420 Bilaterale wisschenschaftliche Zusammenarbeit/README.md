@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.420.118](0.420.118%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20S%C3%BCdafrika%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282007%29.md) | Abkommen vom 7. Dezember 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Südafrika über die wissenschaftliche und technologische Zusammenarbeit |  | 2007-12-07 | 2007-12-07 ([AS 2008 15](https://fedlex.data.admin.ch/eli/oc/2008/7)) |
 | [0.420.454.1](0.420.454.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Italien%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282003%29.md) | Abkommen vom 14. Mai 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Italien über die wissenschaftliche und technologische Zusammenarbeit (mit Anhang) |  | 2006-05-16 | 2006-05-16 ([AS 2009 1191](https://fedlex.data.admin.ch/eli/oc/2009/194)) |
 | [0.420.463.1](0.420.463.1%20Abkommen%20mit%20der%20Regierung%20von%20Japan%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282007%29.md) | Abkommen vom 10. Juli 2007 zwischen dem Schweizerischen Bundesrat und der Regierung von Japan über die wissenschaftliche und technologische Zusammenarbeit |  | 2007-07-10 | 2007-07-10 ([AS 2007 3851](https://fedlex.data.admin.ch/eli/oc/2007/503)) |
 | [0.420.513.1](0.420.513.1%20%C3%9Cbereinkommen%20%C3%BCber%20wissenschaftlich-technische%20Zusammenarbeit%20zwischen%20der%20Schweizerischen%E2%80%A6%20%282004%29.md) | Übereinkommen vom 16. Januar 2004 über wissenschaftlich-technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und der Europäischen Atomgemeinschaft andererseits (mit Anhängen) |  | 2006-05-16 | 2006-05-16 ([AS 2005 5055](https://fedlex.data.admin.ch/eli/oc/2005/705)) |
