@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.232.142.22](0.232.142.22%20Protokoll%20%C3%BCber%20die%20gerichtliche%20Zust%C3%A4ndigkeit%20und%20die%20Anerkennung%E2%80%A6%20%28Anerkennungsprotokoll%29.md) | Protokoll vom 5. Oktober 1973 über die gerichtliche Zuständigkeit und die Anerkennung von Entscheidungen über den Anspruch auf Erteilung eines europäischen Patents (Anerkennungsprotokoll) |  | 1977-10-07 | 1977-10-07 ([AS 1977 1831](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
 | [0.232.142.24](0.232.142.24%20Protokoll%20%C3%BCber%20die%20Zentralisierung%20des%20europ%C3%A4ischen%20Patentsystems%20und%20seine%E2%80%A6%20%28Zentralisierungsprotokoll%29.md) | Protokoll vom 29. November 2000 über die Zentralisierung des europäischen Patentsystems und seine Einführung (Zentralisierungsprotokoll) |  | 2007-12-13 | 2007-12-13 ([AS 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
 | [0.232.142.25](0.232.142.25%20Protokoll%20%C3%BCber%20die%20Auslegung%20des%20Artikels%2069%20des%20Europ%C3%A4ischen%20Patent%C3%BCbereinkommens%20%282000%29.md) | Protokoll vom 29. November 2000 über die Auslegung des Artikels 69 des Europäischen Patentübereinkommens |  | 2007-12-13 | 2007-12-13 ([AS 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
+| [0.232.142.26](0.232.142.26%20Protokoll%20%C3%BCber%20den%20Personalbestand%20des%20Europ%C3%A4ischen%20Patentamts%20in%20den%20Haag%20%28Personalstandsprotokoll%29.md) | Protokoll vom 29. November 2000 über den Personalbestand des Europäischen Patentamts in den Haag (Personalstandsprotokoll) |  | 2007-12-13 | 2007-12-13 ([AS 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
 | [0.232.143.1](0.232.143.1%20Strassburger%20Abkommen%20%C3%BCber%20die%20internationale%20Klassifikation%20der%20Erfindungspatente%20%281971%29.md) | Strassburger Abkommen vom 24. März 1971 über die internationale Klassifikation der Erfindungspatente |  | 1975-10-07 | 2006-09-19 ([AS 2006 4437](https://fedlex.data.admin.ch/eli/oc/2006/677)) |
 | [0.232.145.1](0.232.145.1%20Budapester%20Vertrag%20%C3%BCber%20die%20internationale%20Anerkennung%20der%20Hinterlegung%20von%20Mikroorganismen%E2%80%A6%20%281977%29.md) | Budapester Vertrag vom 28. April 1977 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren |  | 1981-08-19 | 2007-03-07 ([AS 2007 1337](https://fedlex.data.admin.ch/eli/oc/2007/220)) |
 | [0.232.145.11](0.232.145.11%20Ausf%C3%BChrungsordnung%20zum%20Budapester%20Vertrag%20%C3%BCber%20die%20internationale%20Anerkennung%20der%20Hinterlegung%E2%80%A6%20%281977%29.md) | Ausführungsordnung vom 28. April 1977 zum Budapester Vertrag über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren |  | 1981-01-31 | 2002-10-02 ([AS 2004 1297](https://fedlex.data.admin.ch/eli/oc/2004/153)) |
