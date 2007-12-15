@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 | [0.351.12](0.351.12%20Zweites%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%282001%29.md) | Zweites Zusatzprotokoll vom 8. November 2001 zum Europäischen Übereinkommen über die Rechtshilfe in Strafsachen |  | 2005-02-01 | 2007-03-07 ([AS 2007 1377](https://fedlex.data.admin.ch/eli/oc/2007/232)) |
 | [0.351.4](0.351.4%20Internationales%20%C3%9Cbereinkommen%20gegen%20Geiselnahme%20%281979%29.md) | Internationales Übereinkommen vom 17. Dezember 1979 gegen Geiselnahme |  | 1985-04-04 | 2007-10-04 ([AS 2008 659](https://fedlex.data.admin.ch/eli/oc/2008/160)) |
 | [0.351.5](0.351.5%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Verh%C3%BCtung%2C%20Verfolgung%20und%20Bestrafung%20von%20Straftaten%20gegen%20v%C3%B6lkerrechtlich%E2%80%A6%20%281973%29.md) | Übereinkommen vom 14. Dezember 1973 über die Verhütung, Verfolgung und Bestrafung von Straftaten gegen völkerrechtlich geschützte Personen, einschliesslich Diplomaten |  | 1985-04-04 | 2006-09-14 ([AS 2006 4205](https://fedlex.data.admin.ch/eli/oc/2006/630)) |
+| [0.351.912.7](0.351.912.7%20Abkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Volksrepublik%20Algerien%20%C3%BCber%20Rechtshilfe%E2%80%A6%20%282006%29.md) | Abkommen vom 3. Juni 2006 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Demokratischen Volksrepublik Algerien über Rechtshilfe in Strafsachen |  | 2007-12-16 | 2007-12-16 ([AS 2007 6933](https://fedlex.data.admin.ch/eli/oc/2007/897)) |
 | [0.351.913.61](0.351.913.61%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Erg%C3%A4nzung%E2%80%A6%20%28mit%20Bemerkungen%20und%20Verzeichnis%29.md) | Vertrag vom 13. November 1969 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung (mit Bemerkungen und Verzeichnis) |  | 1977-01-01 | 2002-03-01 ([AS 2003 1022](https://fedlex.data.admin.ch/eli/oc/2003/182)) |
 | [0.351.915.8](0.351.915.8%20Rechtshilfevertrag%20in%20Strafsachen%20mit%20Australien%20%281991%29.md) | Rechtshilfevertrag vom 25. November 1991 in Strafsachen zwischen der Schweiz und Australien |  | 1994-07-31 | 1994-07-31 ([AS 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
 | [0.351.916.32](0.351.916.32%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%E2%80%A6%20%28mit%20Verzeichnis%29.md) | Vertrag vom 13. Juni 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung (mit Verzeichnis) |  | 1974-12-14 | 2001-09-01 ([AS 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
