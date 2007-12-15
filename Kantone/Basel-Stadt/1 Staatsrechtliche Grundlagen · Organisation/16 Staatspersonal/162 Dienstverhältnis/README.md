@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [162.100](162.100%20Personalgesetz.md) | Personalgesetz |  | 2000-07-01 | 2007-03-04 |
-| [162.110](162.110%20Verordnung%20zum%20Personalgesetz%20%28VPG%29.md) | Verordnung zum Personalgesetz | VPG | 2000-07-01 | 2000-07-01 |
+| [162.110](162.110%20Verordnung%20zum%20Personalgesetz%20%28VPG%29.md) | Verordnung zum Personalgesetz | VPG | 2000-07-01 | 2007-12-16 |
 | [162.130](162.130%20Verordnung%20betreffend%20den%20Wohnsitz%20von%20Beamten%20und%20Angestellten.md) | Verordnung betreffend den Wohnsitz von Beamten und Angestellten |  | 1969-02-04 | 1969-02-04 |
 | [162.200](162.200%20Verordnung%20zur%20Arbeitszeit%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%E2%80%A6%20%28Arbeitszeitverordnung%2C%20AZV%29.md) | Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | Arbeitszeitverordnung, AZV | 2005-01-01 | 2005-01-01 |
 | [162.300](162.300%20Grossratsbeschluss%20betreffend%20Abbitte%20der%20von%20der%20Gesamtheit%20der%20Stimmberechtigten%20gew%C3%A4hlten%E2%80%A6.md) | Grossratsbeschluss betreffend Abbitte der von der Gesamtheit der Stimmberechtigten gewählten Behördenmitglieder von ihren Stellen |  | 2000-07-01 | 2006-07-13 |
