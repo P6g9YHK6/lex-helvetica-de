@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,5 @@
 | [720.3](720.3%20Gesetz%20%C3%BCber%20den%20Bau%20und%20Unterhalt%20der%20Kantonsstrassen%20%28Kantonsstrassengesetz%2C%20KSG%29.md) | Gesetz über den Bau und Unterhalt der Kantonsstrassen | Kantonsstrassengesetz, KSG | 1977-01-01 | 2007-08-01 |
 | [720.31](720.31%20Verordnung%20%C3%BCber%20die%20Strassenbeitr%C3%A4ge%20%28Strassenbeitragsverordnung%29.md) | Verordnung über die Strassenbeiträge | Strassenbeitragsverordnung | 2003-01-01 | 2003-01-01 |
 | [720.51](720.51%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Nationalstrassen.md) | Vollziehungsverordnung zum Bundesgesetz über die Nationalstrassen |  | 1963-11-01 | 2007-08-01 |
-| [720.611](720.611%20Verwaltungsvereinbarung%20%C3%BCber%20den%20gemeinsamen%20Unterhalt%20und%20Betrieb%20des%20Loppertunnels.md) | Verwaltungsvereinbarung über den gemeinsamen Unterhalt und Betrieb des Loppertunnels |  | 2002-01-01 | 2002-01-01 |
 | [720.71](720.71%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28VV%20FWG%29.md) | Vollziehungsverordnung zum Bundesgesetz über Fuss- und Wanderwege | VV FWG | 2002-01-01 | 2007-08-01 ([OW OGS 2007, 013 - ABl 2007, 420](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/946/pdf_file)) |
 | [720.711](720.711%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Beitr%C3%A4ge%20an%20Wanderwege.md) | Ausführungsbestimmungen über Beiträge an Wanderwege |  | 1998-10-01 | 2007-08-01 ([OW OGS 2007, 026 - ABl 2007, 810](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/959/pdf_file)) |
