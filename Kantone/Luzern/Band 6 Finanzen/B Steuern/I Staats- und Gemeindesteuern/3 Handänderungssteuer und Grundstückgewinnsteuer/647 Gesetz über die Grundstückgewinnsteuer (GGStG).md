@@ -4,7 +4,7 @@ nr: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 short: "GGStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/647"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1961-10-31"
 in_force_since: "2005-01-01"
@@ -17,13 +17,15 @@ vom 31. Oktober 1961<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Antrag des Regierungsrates <sup>1</sup>   und den Bericht einer Kommission,
+auf den Antrag des Regierungsrates [^preface-1]   und den Bericht einer Kommission,
 
 beschliesst:
 
 1\. Steuerpflicht
 
-# § 1 <sup>2</sup> <sup>Gegenstand der Steuer</sup><sup>3</sup> <a id="art-1"></a>
+[^preface-1]: Zum Erwerbspreis werden hinzugerechnet:
+
+# § 1 [^art_1-1] <sup>Gegenstand der Steuer</sup><sup>3</sup> <a id="art-1"></a>
 
 <sup>1</sup> Der Grundstückgewinnsteuer unterliegen Gewinne aus Veräusserung von Grundstücken oder von Anteilen an solchen; ausgenommen sind Gewinne aus Veräusserung von Geschäftsvermögen, die der Einkommens- oder Gewinnsteuer unterliegen.
 
@@ -34,6 +36,8 @@ beschliesst:
 2\.   Gewinne aus dem Handel mit Grundstücken, wenn im Kanton lediglich eine Steuerpflicht aus Grundeigentum besteht.
 
 <sup>3</sup> Die Grundstückgewinnsteuer wird gemeinsam vom Kanton und der Einwohnergemeinde erhoben, in der das veräusserte Grundstück gelegen ist.
+
+[^art_1-1]: Kein Zuschlag erfolgt bei nichtlandwirtschaftlichen Grundstücken, deren Katasterwert nach dem Schatzungsgesetz vom 27. Juni 1961, in der Fassung vom 21. Juni 1988, neu ermittelt wurde. 19 § 12           Anrechnungen zum Erwerbspreis a. Abzüge Vom Erwerbspreis wird abgezogen das Entgelt für Errichtung einer Dienstbarkeit oder Grundlast auf dem Grundstück oder für den Verzicht auf eine Dienstbarkeit oder Grundlast zugunsten des Grundstücks. § 13           b. Zuschläge für Aufwendungen
 
 ## § 2 <sup>Begriff des Grundstücks</sup> <a id="art-2"></a>
 
@@ -121,7 +125,7 @@ Der Anlagewert ergibt sich aus dem Erwerbspreis und den gesetzlichen Anrechnunge
 
 ## § 9 <sup>Erwerbspreis</sup> <a id="art-9"></a>
 
-a. Grundsatz
+- a. Grundsatz
 
 <sup>1</sup> Als Erwerbspreis gilt der Wert der Leistungen, die für den Erwerb des Grundstücks erbracht worden sind. Sofern keine Nachsteuer mehr erhoben werden kann und die erwerbende Person die ungenügende Versteuerung mitverursacht hat, sind bei der Veranlagung der letzten steuerbegründenden Veräusserung nicht berücksichtigte Leistungen nicht anrechenbar. <sup>14</sup>
 
@@ -139,21 +143,7 @@ Absatz 1 <sup>17</sup>
 
 ## § 11 <sup>c. Altbesitz</sup> <a id="art-11c"></a>
 
-<sup>1</sup> Liegt der massgebende Erwerb über 30 Jahre zurück, so gilt die vor 30 Jahren bestehende Katasterschatzung mit einem Zuschlag von 25 Prozent als Erwerbspreis. Ergibt jedoch der Erwerbspreis beim massgebenden Erwerb, mit Einbezug der über 30 Jahre zurückliegenden Posten nach den §§ 12 und 13 <sup>18</sup>  , einen grösseren Wert, so wird der Anlagewert aufgrund des massgebenden Erwerbs ermittelt.
-
-<sup>2</sup> Kein Zuschlag erfolgt bei nichtlandwirtschaftlichen Grundstücken, deren Katasterwert nach dem Schatzungsgesetz vom 27. Juni 1961, in der Fassung vom 21. Juni 1988, neu ermittelt wurde. <sup>19</sup>
-
-## § 12 <sup>Anrechnungen zum Erwerbspreis</sup> <a id="art-12"></a>
-
-a. Abzüge
-
-Vom Erwerbspreis wird abgezogen das Entgelt für Errichtung einer Dienstbarkeit oder Grundlast auf dem Grundstück oder für den Verzicht auf eine Dienstbarkeit oder Grundlast zugunsten des Grundstücks.
-
-## § 13 <sup>b. Zuschläge für Aufwendungen</sup> <a id="art-13b"></a>
-
-<sup>1</sup> Zum Erwerbspreis werden hinzugerechnet:
-
-<sup>1.</sup> die Kosten des Erwerbs, wie Beurkundungskosten, grundbuchamtliche Kosten, Kosten für die Errichtung von Grundpfandrechten, Handänderungssteuern; <sup>20</sup>
+<sup>1</sup> Liegt der massgebende Erwerb über 30 Jahre zurück, so gilt die vor 30 Jahren bestehende Katasterschatzung mit einem Zuschlag von 25 Prozent als Erwerbspreis. Ergibt jedoch der Erwerbspreis beim massgebenden Erwerb, mit Einbezug der über 30 Jahre zurückliegenden Posten nach den §§ 12 und 13 1.   die Kosten des Erwerbs, wie Beurkundungskosten, grundbuchamtliche Kosten, Kosten für die Errichtung von Grundpfandrechten, Handänderungssteuern; <sup>20</sup>
 
 2\.   Auslagen für die Durchführung des Erwerbsgeschäfts, insbesondere übliche Mäklerprovisionen; <sup>20</sup>
 
@@ -225,7 +215,9 @@ Hat sich der Erwerber zur Vergütung der Grundstückgewinnsteuer verpflichtet, s
 
 3\. Steuermass
 
-## § 22 <sup>29</sup> <sup>Steuerberechnung</sup> <a id="art-22"></a>
+## § 22 <sup>29</sup> <a id="art-22"></a>
+
+<sup>Steuerberechnung</sup>
 
 - a. Steuersatz
 
@@ -253,17 +245,17 @@ Der Steuerfuss beträgt 4,2 Einheiten.
 
 ## § 25 <sup>35</sup> <sup>Veranlagungsbehörde und Delegation</sup> <a id="art-25"></a>
 
-<sup>1</sup> Der Gemeinderat ist Veranlagungsbehörde.
+<sup>1</sup> Die Gemeinde ist Veranlagungsbehörde.
 
-<sup>2</sup> Er kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, eine Verwaltungsstelle bezeichnen.
+<sup>2</sup> Sie kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
 
-<sup>3</sup> Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
+<sup>3</sup> Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Grundstückgewinnsteuer zuständige Stelle der Gemeinde der Gemeinderat.
 
 ## § 26 <sup>Selbsteinschätzung</sup> <a id="art-26"></a>
 
-<sup>1</sup> Der Gemeinderat fordert, sobald er von der Veräusserung Kenntnis erhalten hat, den Veräusserer auf, binnen 30 Tagen die zur Berechnung der Grundstückgewinnsteuer notwendigen Angaben zu machen und die entsprechenden Beweismittel aufzulegen. Die Frist kann erstreckt werden. <sup>36</sup>
+<sup>1</sup> Die Gemeinde fordert, sobald sie von der Veräusserung Kenntnis erhalten hat, den Veräusserer auf, binnen 30 Tagen die zur Berechnung der Grundstückgewinnsteuer notwendigen Angaben zu machen und die entsprechenden Beweismittel aufzulegen. Die Frist kann erstreckt werden. <sup>36</sup>
 
-<sup>2</sup> In den Fällen, in denen kein Grundbucheintrag erfolgt, hat der Veräusserer innert 30 Tagen seit der Veräusserung dem Gemeinderat den Abgabetatbestand zu melden und die entsprechenden Beweismittel vorzulegen. Die Frist für die Vorlage von Beweismitteln kann erstreckt werden. <sup>36</sup>
+<sup>2</sup> In den Fällen, in denen kein Grundbucheintrag erfolgt, hat der Veräusserer innert 30 Tagen seit der Veräusserung der Gemeinde den Abgabetatbestand zu melden und die entsprechenden Beweismittel vorzulegen. Die Frist für die Vorlage von Beweismitteln kann erstreckt werden. <sup>36</sup>
 
 Absätze 3–5 <sup>37</sup>
 
@@ -325,9 +317,9 @@ Absätze 3–5 <sup>37</sup>
 
 <sup>1</sup> Für Zahlungserleichterungen und Erlass sind die Bestimmungen des Steuergesetzes sinngemäss anzuwenden.
 
-<sup>2</sup> Gesuche um Zahlungserleichterungen oder Erlass sind beim Gemeinderat einzureichen. Er entscheidet endgültig über die Gewährung von Zahlungserleichterungen.
+<sup>2</sup> Gesuche um Zahlungserleichterungen oder Erlass sind bei der Gemeinde einzureichen. Sie entscheidet endgültig über die Gewährung von Zahlungserleichterungen. <sup>44a</sup>
 
-<sup>3</sup> Der Gemeinderat kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den übrigen Fällen.
+<sup>3</sup> Die Gemeinde kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den übrigen Fällen. <sup>44a</sup>
 
 ## § 32 <sup>Pfandrecht</sup> <a id="art-32"></a>
 
@@ -343,9 +335,7 @@ Absatz 2 <sup>45</sup>
 
 <sup>2</sup> Für Beginn, Stillstand und Unterbrechung der Verjährung gelten die Bestimmungen des Steuergesetzes.
 
-<sup>3</sup> Das Recht, die Steuer zu veranlagen, ist fünfzehn Jahre nach der Veräusserung auf jeden Fall verjährt.
-
-## § 34 <sup>48</sup> <sup>Bezugsverjährung</sup> <a id="art-34"></a>
+<sup>3</sup> Das Recht, die Steuer zu veranlagen, ist fünfzehn Jahre nach der Veräusserung auf jeden Fall verjährt. § 34 <sup>48</sup>            <sup>Bezugsverjährung</sup>
 
 <sup>1</sup> Die Steuerforderung verjährt fünf Jahre nach ihrer rechtskräftigen Veranlagung.
 
@@ -357,7 +347,7 @@ Absatz 2 <sup>45</sup>
 
 ## § 34a <sup>49</sup> <sup>1. Revision</sup> <a id="art-34a"></a>
 
-a. allgemein
+- a. <sup>allgemein</sup>
 
 Für die Revision sind unter Vorbehalt der Regelung dieses Gesetzes die Bestimmungen des Steuergesetzes sinngemäss anzuwenden.
 
@@ -457,7 +447,7 @@ Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die H
 
 ## § 49 <sup>69</sup> <sup>Aufteilung</sup> <a id="art-49"></a>
 
-<sup>1</sup> Der Anteil der Einwohnergemeinde am Steuerertrag einschliesslich der Bussen beträgt sieben Neuntel, derjenige des Kantons zwei Neuntel.
+<sup>1</sup> Der Steuerertrag, einschliesslich der Bussen, geht zur einen Hälfte an die Einwohnergemeinde und zur andern an den Kanton. <sup>69a</sup>
 
 <sup>2</sup> Die Einwohnergemeinde, welche die Veranlagung und den Bezug vornimmt, erhält eine vom Regierungsrat festzulegende Veranlagungs- und Inkassoprovision.
 
@@ -505,9 +495,7 @@ Im Namen des Grossen Rates
 
 Der Präsident: Hans Lehner
 
-Die Sekretäre: P. Brünisholz, A. Lischer
-
-Übergangsbestimmung der Änderung vom 12. Mai 1986 <sup>79</sup>
+Die Sekretäre: P. Brünisholz, A. Lischer Übergangsbestimmung der Änderung vom 12. Mai 1986 <sup>79</sup>
 
 Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Grundstücken werden, ohne Rücksicht auf den Zeitpunkt der Steuerfestsetzung, nach dem bisherigen Recht besteuert. * G XVI 186
 
@@ -577,9 +565,9 @@ Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Gru
 
 34 Gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der bisherige Zwischentitel vor § 26 neu zu Zwischentitel vor § 25.
 
-35 Der am 17. September 1974 (G XVIII 639) aufgehobene § 25 wurde durch das Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, in neuer Fassung wieder eingefügt.
+35 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-36 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden die Absätze 1 und 2 neu gefasst.
+36 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 37 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
@@ -599,6 +587,8 @@ Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Gru
 
 44 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
+44a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 45 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben.
 
 46 Eingefügt durch Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
@@ -607,9 +597,7 @@ Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Gru
 
 48 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
-49 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
-
-50 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz neu gefasst sowie Ziffer 4 eingefügt.
+49 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 50 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz neu gefasst sowie Ziffer 4 eingefügt.
 
 51 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95).
 
@@ -653,15 +641,17 @@ Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Gru
 
 69 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
+69a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
 70 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 50 durch Änderung der Paragraphierung zu § 53; gleichzeitig wurde ein neuer § 50 eingefügt.
 
 71 Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
 
 72 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
 
-73 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+73 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639). 74 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 49 durch Änderung der Paragraphierung zu § 52.
 
-74 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 49 durch Änderung der Paragraphierung zu § 52. 75 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+75 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 76 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 50 durch Änderung der Paragraphierung zu § 53.
 
@@ -723,3 +713,7 @@ Baugesetz
 | 10. | Steuergesetz, | 11. 9. 06 | K 2006 2181 | G 2007 9 | §§ 4, 47 | geändert |
 |---|---|---|---|---|---|---|
 | Änderung | § 48 | eingefügt |
+| 11. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 25, 26, 31a | geändert |
+| 12. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 49 | geändert |
+
+<sup>18</sup> , einen grösseren Wert, so wird der Anlagewert aufgrund des massgebenden Erwerbs ermittelt.

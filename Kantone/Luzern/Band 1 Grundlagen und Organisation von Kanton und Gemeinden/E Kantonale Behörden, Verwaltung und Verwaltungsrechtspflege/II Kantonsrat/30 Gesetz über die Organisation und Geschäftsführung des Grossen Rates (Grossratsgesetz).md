@@ -4,7 +4,7 @@ nr: "30"
 title: "Gesetz über die Organisation und Geschäftsführung des Grossen Rates"
 short: "Grossratsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/30"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1976-06-28"
 in_force_since: "2006-01-01"
@@ -105,9 +105,9 @@ Bei der Beschlussfassung über Stimmrechtsbeschwerden und Wahlgenehmigungen sind
 
 <sup>3</sup> Wer den Amtseid oder das Amtsgelübde nicht leistet, ist von den Verhandlungen des Grossen Rates ausgeschlossen.
 
-<sup>4</sup> Diese Vorschriften gelten sinngemäss für Ratsmitglieder, die nach der konstituierenden Sitzung in den Grossen Rat eintreten.
+<sup>4</sup> Diese Vorschriften gelten sinngemäss für Ratsmitglieder, die nach der konstituierenden Sitzung in den Grossen Rat eintreten. II. Organisation
 
-II. Organisation
+1\. Büro
 
 ## § 12 <sup>Wahl der Büromitglieder und ihrer Stellvertreter</sup> <a id="art-12"></a>
 
@@ -179,9 +179,7 @@ a.    fördert die Zusammenarbeit und die gegenseitige Information zwischen Rats
 
 b.   koordiniert die Arbeiten der Kommissionen,
 
-c.    nimmt die längerfristige Planung der Sessionsschwerpunkte vor,
-
-d.   legt nach Rücksprache mit dem Regierungsrat die Traktandenliste fest,
+c.    nimmt die längerfristige Planung der Sessionsschwerpunkte vor, d.   legt nach Rücksprache mit dem Regierungsrat die Traktandenliste fest,
 
 e.    stellt Antrag auf Zuweisung der Sachgeschäfte an die ständigen Kommissionen oder auf Bestellung einer Spezialkommission,
 
@@ -255,9 +253,7 @@ Kommissionen, denen die Prüfung von Rechnungen obliegt, können im Rahmen diese
 
 a.    den Vorsteher und die Beamten der Finanzkontrolle zu den Beratungen beiziehen und zu den Rechnungen befragen;
 
-b.   die Revisionsberichte der Finanzkontrolle, die Berichte der Dienststellen über die Erledigung der Beanstandungen und die Buchungsbelege einsehen;
-
-c.    durch die Finanzkontrolle zusätzliche Untersuchungen ausführen lassen.
+b.   die Revisionsberichte der Finanzkontrolle, die Berichte der Dienststellen über die Erledigung der Beanstandungen und die Buchungsbelege einsehen; c.    durch die Finanzkontrolle zusätzliche Untersuchungen ausführen lassen.
 
 ## § 27 <sup>Informationsrechte von Kommissionsausschüssen</sup> <a id="art-27"></a>
 
@@ -265,7 +261,9 @@ c.    durch die Finanzkontrolle zusätzliche Untersuchungen ausführen lassen.
 
 a.    die Akten einsehen, worauf die vom Regierungsrat vorgelegten Beratungsunterlagen Bezug nehmen;
 
-b.   Sachbearbeiter der Verwaltung zum Geschäft befragen; c.    Besichtigungen vornehmen.
+b.   Sachbearbeiter der Verwaltung zum Geschäft befragen;
+
+c.    Besichtigungen vornehmen.
 
 <sup>2</sup> Kommissionsausschüsse, welche Rechnungen zu prüfen haben, können im Rahmen ihres Prüfungsauftrages überdies:
 
@@ -377,7 +375,9 @@ Mitglieder des Grossen Rates, des Regierungsrates und der obersten Gerichtsbehö
 
 <sup>1</sup> Soweit die Untersuchung Behörden oder Personen solcher Behörden betrifft, welche der Aufsicht der obersten Gerichtsbehörden unterstehen, kommen diesen gegenüber der Untersuchungskommission die gleichen Rechte wie den Betroffenen zu. Die obersten Gerichtsbehörden können sich vertreten lassen.
 
-<sup>2</sup> Die obersten Gerichtsbehörden haben das Recht, sich vor der Untersuchungskommission und in einem Bericht zuhanden des Grossen Rates zu den Schlussergebnissen der Untersuchung zu äussern. § 31h <sup>36</sup>       <sup>Abschluss der Untersuchung</sup>
+<sup>2</sup> Die obersten Gerichtsbehörden haben das Recht, sich vor der Untersuchungskommission und in einem Bericht zuhanden des Grossen Rates zu den Schlussergebnissen der Untersuchung zu äussern.
+
+## § 31h <sup>36</sup> <sup>Abschluss der Untersuchung</sup> <a id="art-31h"></a>
 
 <sup>1</sup> Nach Abschluss der Untersuchung unterbreitet die Untersuchungskommission dem Grossen Rat Bericht und Antrag.
 
@@ -447,9 +447,7 @@ III. Allgemeine Verfahrensordnung
 
 <sup>1</sup> Der Grosse Rat wird vom Präsidenten unter Angabe der Beratungsgegenstände zu einer Session einberufen:
 
-a.    auf Beschluss des Grossen Rates;
-
-b.   wenn es die Geschäftsleitung als notwendig erachtet; <sup>46</sup>
+a.    auf Beschluss des Grossen Rates; b.   wenn es die Geschäftsleitung als notwendig erachtet; <sup>46</sup>
 
 c.    auf Verlangen von wenigstens 21 Mitgliedern; <sup>47</sup>
 
@@ -731,9 +729,7 @@ c. Motion und Postulat
 
 a.    Botschaft und Entwurf zu einer Verfassungsänderung, einem Gesetz, einem Dekret oder einem Grossratsbeschluss;
 
-b.   besondern Planungsbericht;
-
-c.    besondern Rechenschaftsbericht.
+b.   besondern Planungsbericht; c.    besondern Rechenschaftsbericht.
 
 <sup>2</sup> Für die Ausführung des Auftrages kann die Motion angemessene Fristen vorsehen.
 
@@ -809,9 +805,7 @@ Bemerkungen sind kurze Feststellungen und Anregungen zu Planungs- und Rechenscha
 
 a.    das Legislaturprogramm (§ 78), <sup>74</sup>
 
-b.   der Integrierte Finanz- und Aufgabenplan (§ 78a), <sup>74</sup>
-
-c.    die besonderen Planungsberichte des Regierungsrates über die Vorbereitung wichtiger Sachgeschäfte des Grossen Rates (§ 53 der Staatsverfassung).
+b.   der Integrierte Finanz- und Aufgabenplan (§ 78a), <sup>74</sup> c.    die besonderen Planungsberichte des Regierungsrates über die Vorbereitung wichtiger Sachgeschäfte des Grossen Rates (§ 53 der Staatsverfassung).
 
 <sup>2</sup> Zu den Rechenschaftsberichten im Sinn dieses Gesetzes gehören:
 
@@ -847,7 +841,9 @@ a.    ist nach Hauptaufgaben und innerhalb derselben nach Aufgabenbereichen gegl
 
 b.   gibt eine Übersicht über die Aufwendungen (inklusive Investitionen) sowie die Erträge,
 
-c.    enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses.
+c.    enthält Angaben über die Programmvereinbarungen mit dem Bund, <sup>77a</sup>
+
+d.   enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses <sup>77a</sup>  .
 
 <sup>4</sup> Der Regierungsrat orientiert den Grossen Rat im Jahresbericht über die Einhaltung des Integrierten Finanz- und Aufgabenplans.
 
@@ -903,7 +899,9 @@ d.   die Investitionen.
 
 <sup>4</sup> Der Grosse Rat kann mit Motionen oder Postulaten Änderungen des Umfangs und der Qualität der Leistungen sowie der Gliederung der Leistungsgruppen verlangen. Vorstösse, die auf den Voranschlag des übernächsten Jahres Einfluss haben sollen und keine Verfassungs- oder Gesetzesänderungen bedingen, sind bis spätestens Ende Dezember einzureichen. <sup>87</sup>
 
-<sup>5</sup> Für die Gerichte gilt Absatz 1a nicht und Absatz 4 nur so weit, als er die Gliederung der Leistungsgruppen betrifft. <sup>87</sup> 5. Konkordate und Genehmigung von Erlassen
+<sup>5</sup> Für die Gerichte gilt Absatz 1a nicht und Absatz 4 nur so weit, als er die Gliederung der Leistungsgruppen betrifft. <sup>87</sup>
+
+5\. Konkordate und Genehmigung von Erlassen
 
 ## § 80c <sup>88</sup> <sup>Mitwirkung bei Konkordaten</sup> <a id="art-80c"></a>
 
@@ -935,7 +933,9 @@ d.   die Investitionen.
 
 ## § 82b <sup>92</sup> <sup>Stellungnahme des Grossen Rates</sup> <a id="art-82b"></a>
 
-<sup>1</sup> Der Grosse Rat nimmt mit einem Grossratsbeschluss zur Verfassungs- oder Gesetzesinitiative wie folgt Stellung: a.    Erweist sich die Initiative als rechtswidrig oder eindeutig undurchführbar (§ 145 des Stimmrechtsgesetzes), erklärt er sie ganz oder teilweise als ungültig.
+<sup>1</sup> Der Grosse Rat nimmt mit einem Grossratsbeschluss zur Verfassungs- oder Gesetzesinitiative wie folgt Stellung:
+
+a.    Erweist sich die Initiative als rechtswidrig oder eindeutig undurchführbar (§ 145 des Stimmrechtsgesetzes), erklärt er sie ganz oder teilweise als ungültig.
 
 b.   Soweit die Initiative gültig ist, kann er sie annehmen oder ablehnen.
 
@@ -1051,9 +1051,7 @@ VI. Schlussbestimmungen
 
 ## § 93 <sup>Inkrafttreten</sup> <a id="art-93"></a>
 
-Dieses Gesetz tritt gleichzeitig mit der Verfassungsänderung vom 28. Juni 1976 am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Volksreferendum <sup>109</sup>  .
-
-Luzern, 28. Juni 1976
+Dieses Gesetz tritt gleichzeitig mit der Verfassungsänderung vom 28. Juni 1976 am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Volksreferendum <sup>109</sup>  . Luzern, 28. Juni 1976
 
 Im Namen des Grossen Rates
 
@@ -1209,6 +1207,8 @@ Die Sekretäre: Kurt Stalder, Hanspeter Brutschin * G 1976 111
 
 77 Eingefügt durch Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
+77a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde ein neuer Unterabsatz c eingefügt und der bisherige Unterabsatz c wurde zu Unterabsatz d.
+
 78 Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 85).
 
 79 Fassung gemäss Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
@@ -1243,9 +1243,9 @@ Die Sekretäre: Kurt Stalder, Hanspeter Brutschin * G 1976 111
 
 94 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
-95 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
+95 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 96 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
-96 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 97 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
+97 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
 98 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
@@ -1334,5 +1334,6 @@ gesetz, Änderung
 
 ## § 80c <sup>eingefügt</sup> <a id="art-80c-2"></a>
 
-| 16. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 20, 24, 39a, 44, 80, 80b geändert |
-|---|---|---|---|---|---|
+| 16. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 20, 24, 39a, 44, 80, 80b geändert | |
+|---|---|---|---|---|---|---|
+| 17. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 78a | geändert |

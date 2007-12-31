@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2005-08-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -13,11 +13,11 @@ source_format: "pdf"
 
 Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung)
 
-vom 21 . Dezember 1999<sup>*</sup>
+vom 21. Dezember 1999<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 37 und 62 Absatz 7 des Gesetzes über die Volksschulbildung vom 22. März 199 9 <sup>1</sup>  ,
+gestützt auf die §§ 37 und 62 Absatz 7 des Gesetzes über die Volksschulbildung vom 22. März 1999 <sup>1</sup>  ,
 
 auf Antrag des Erziehungs- und Kulturdepartementes,
 
@@ -77,7 +77,7 @@ c.    bei Halbklassenunterricht in den Fächern Technisches Gestalten und Hauswi
 
 <sup>2</sup> Beim Festlegen der Klassenbestände des Kindergartens, der Primarschule sowie der Real- und Sekundarschule ist die Zahl der fremdsprachigen Lernenden und der Lernenden mit individuellen Lernzielen im Rahmen von integrativen Schulungsformen angemessen zu berücksichtigen.
 
-<sup>3</sup> Das Amt für Volksschulbildung kann Ausnahmen zu den Höchst- und Mindestbeständen bewilligen.
+<sup>3</sup> Die Dienststelle Volksschulbildung <sup>3a</sup>   kann Ausnahmen zu den Höchst- und Mindestbeständen bewilligen.
 
 II. Betriebliche Bestimmungen
 
@@ -137,9 +137,11 @@ c.    der Lehrplan den kantonalen Vorschriften entspricht.
 
 <sup>3</sup> Eine Privatunterricht erteilende Person darf nicht mehr als vier Lernende unterrichten.
 
-<sup>4</sup> Das Amt für Volksschulbildung prüft, ob das für die öffentlichen Schulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen und Anbieter erreicht wird. Bei ungenügendem Unterricht wird die Bewilligung entzogen und die Einweisung der Lernenden in eine öffentliche Schule verfügt.
+<sup>4</sup> Die Dienststelle Volksschulbildung prüft, ob das für die öffentlichen Schulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen und Anbieter erreicht wird. Bei ungenügendem Unterricht wird die Bewilligung entzogen und die Einweisung der Lernenden in eine öffentliche Schule verfügt.
 
-IV. Disziplinar- und Strafordnung
+## § 13a <sup>5a</sup> <sup>Leistungen der öffentlichen Volksschulen</sup> <a id="art-13a"></a>
+
+Lernende, die eine Privatschule besuchen oder privat unterrichtet werden, haben an ihrem Wohnort Anspruch auf die Leistungen der Schuldienste, einschliesslich der dafür notwendigen Abklärungen. IV. Disziplinar- und Strafordnung
 
 ## § 14 <sup>Disziplinartatbestand</sup> <a id="art-14"></a>
 
@@ -165,7 +167,7 @@ g.    Unterrichtsausschluss bis höchstens vier Schulwochen pro Schuljahr bei gl
 
 h.   auf mehrere Tage oder Wochen befristeter vollständiger oder teilweiser Schulausschluss.
 
-<sup>2</sup> Beim Time-out sorgt die Schule für eine angemessene Betreuung und Beschäftigung der Lernenden. Das Amt für Volksschulbildung erlässt Weisungen.
+<sup>2</sup> Beim Time-out sorgt die Schule für eine angemessene Betreuung und Beschäftigung der Lernenden. Die Dienststelle Volksschulbildung erlässt Weisungen.
 
 <sup>3</sup> Der Schulausschluss dauert in der Regel höchstens sechs Schulwochen pro Schuljahr. Über einen vollständigen Ausschluss von mehr als zwei Wochen wird die zuständige Vormundschaftsbehörde informiert.
 
@@ -199,7 +201,7 @@ V. Lehrpersonen <sup>8</sup>
 
 <sup>2</sup> Stellen können ausnahmsweise mit Lehrpersonen besetzt werden, welche nicht oder noch nicht über eine stufen- und fachgemässe Ausbildung verfügen, falls keine qualifizierten und geeigneten Bewerberinnen oder Bewerber vorhanden sind.
 
-<sup>3</sup> Das Amt für Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten.
+<sup>3</sup> Die Dienststelle Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten.
 
 ## § 19a <sup>10</sup> <sup>Verbot der Unterrichtstätigkeit</sup> <a id="art-19a"></a>
 
@@ -219,17 +221,17 @@ VI. Qualitätsmanagement <sup>11</sup>
 
 ## § 19c <sup>13</sup> <sup>Externe Evaluation</sup> <a id="art-19c"></a>
 
-<sup>1</sup> Die Fachstelle für Schulevaluation führt alle vier Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch.
+<sup>1</sup> Die Dienststelle Volksschulbildung führt alle vier Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch. <sup>13a</sup>
 
-<sup>2</sup> Die Schulleitung stellt der Fachstelle für Schulevaluation die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen für die Durchführung der externen Evaluation.
+<sup>2</sup> Die Schulleitung stellt der Dienststelle Volksschulbildung die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen für die Durchführung der externen Evaluation. <sup>13a</sup>
 
-<sup>3</sup> Die Fachstelle für Schulevaluation erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse. Das Amt für Volksschulbildung erhält eine Zusammenfassung des Berichts mit den Entwicklungsempfehlungen.
+<sup>3</sup> Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse. <sup>13a</sup>
 
-<sup>4</sup> Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Schulpflege einen Massnahmenplan, der vom Amt für Volksschulbildung zu genehmigen ist.
+<sup>4</sup> Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Schulpflege einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist.
 
-VII. Kantonsbeiträge
+VII. Finanzielles <sup>13b</sup>
 
-## § 20 <sup>Berechnungsgrundlagen</sup> <a id="art-20"></a>
+## § 20 <sup>Berechnungsgrundlagen der Kantonsbeiträge</sup><sup>13c</sup> <a id="art-20"></a>
 
 Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des Vorjahres massgebend.
 
@@ -261,7 +263,9 @@ b.   die in der Betriebsbewilligung aufgeführten Auflagen erfüllt,
 
 c.    während mindestens vier Jahren nach Erteilung der Betriebsbewilligung erfolgreich tätig war.
 
-## § 23 <sup>16</sup> <a id="art-23"></a>
+## § 23 <sup>16</sup> <sup>Spitalschulen</sup> <a id="art-23"></a>
+
+Besuchen Lernende während eines längeren Spitalaufenthalts den Unterricht in einer Spitalschule, welche nicht als Sonderschule anerkannt ist, übernehmen der Kanton und die Wohnortsgemeinde die Kosten für den Unterricht gemäss der Kostenaufteilung für Regelklassen im Volksschulbereich.
 
 VIII. Schlussbestimmungen
 
@@ -273,9 +277,7 @@ VIII. Schlussbestimmungen
 
 ## § 25 <sup>Aufhebung von Erlassen und Bestimmungen</sup> <a id="art-25"></a>
 
-<sup>1</sup> Folgende Erlasse und Bestimmungen werden auf den 1. Januar 2000 aufgehoben:
-
-a.    Verordnung über die Kindergärten vom 22. Dezember 1992 <sup>18</sup>  ,
+<sup>1</sup> Folgende Erlasse und Bestimmungen werden auf den 1. Januar 2000 aufgehoben: a.    Verordnung über die Kindergärten vom 22. Dezember 1992 <sup>18</sup>  ,
 
 b.   Disziplinarordnung für die Volksschulen vom 3. Juli 1985 <sup>19</sup>  ,
 
@@ -283,7 +285,7 @@ c.    Verordnung über die Beiträge des Staates an die Baukosten von Schulanlag
 
 d.   Reglement über den Bau von Volksschulen und Kindergärten vom 22. Dezember 1992 <sup>21</sup>  ,
 
-e.    die §§ 2 und 7 Absatz 2 der Verordnung über das Lehrmittelwesen der Volksschulen vom 12. Juli 199 1
+e.    die §§ 2 und 7 Absatz 2 der Verordnung über das Lehrmittelwesen der Volksschulen vom 12. Juli 1991
 
 <sup>22</sup> .
 
@@ -317,9 +319,13 @@ Der Staatsschreiber: Viktor Baumeler * G 1999 369; Abkürzung VBV
 
 3 Eingefügt durch Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 523).
 
+3a Gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499), wurde in den §§ 7, 13, 15, 19 und 19c die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
+
 4 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden in den §§ 8, 13, 18 und 19a die Bezeichnungen «Erziehungs- und Kulturdepartement» bzw. «Bildungsdepartement» durch die Bezeichnung «Bildungs- und Kulturdepartement» ersetzt.
 
 5 Gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. August 2003 (G 2003 209), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde zu Absatz 3.
+
+5a Eingefügt durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499).
 
 6 Fassung gemäss Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 175).
 
@@ -337,11 +343,17 @@ Der Staatsschreiber: Viktor Baumeler * G 1999 369; Abkürzung VBV
 
 13 Eingefügt durch Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 175).
 
+13a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499).
+
+13b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499).
+
+13c Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499).
+
 14 Fassung gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 523).
 
 15 Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2004 (G 2003 209).
 
-16 Aufgehoben durch Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 523).
+16 Der am 19. November 2002 aufgehobene § 23 (G 2002 523), wurde durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499), wieder eingefügt.
 
 17 SRL Nr. 40
 
@@ -349,9 +361,7 @@ Der Staatsschreiber: Viktor Baumeler * G 1999 369; Abkürzung VBV
 
 19 G 1985 103 (SRL Nr. 410a)
 
-20 G 1993 82 (SRL Nr. 560)
-
-21 G 1993 88 (SRL Nr. 561)
+20 G 1993 82 (SRL Nr. 560) 21 G 1993 88 (SRL Nr. 561)
 
 22 G 1991 188 (SRL Nr. 582)
 
@@ -371,3 +381,7 @@ Der Staatsschreiber: Viktor Baumeler * G 1999 369; Abkürzung VBV
 | Titel nach § 19a, | eingefügt |
 
 §§ 19b, 19c
+
+| 4. | Änderung | 11. 12. 07 | — | G 2007 499 | § 19c, Titel vor § 20, § 20 | geändert |
+|---|---|---|---|---|---|---|
+| §§ 13a, 23 | eingefügt |
