@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 68](https://img.shields.io/badge/Erlasse-68-A3261F)
+![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
 
 ## Erlasse
 
@@ -73,6 +73,7 @@
 | [790.468](790.468%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRumpel-Chlapfen%C2%BB%2C%20Oltingen.md) | Verordnung über das Naturschutzgebiet «Rumpel-Chlapfen», Oltingen |  | 2007-05-01 | 2007-05-01 |
 | [790.469](790.469%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABChrindel%C2%BB%2C%20R%C3%BCnenberg%2C%20R%C3%BCmlingen%20und%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Chrindel», Rünenberg, Rümlingen und Häfelfingen |  | 2008-01-01 | 2008-01-01 |
 | [790.470](790.470%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABScheidegg%C2%BB%2C%20R%C3%BCnenberg.md) | Verordnung über das Naturschutzgebiet «Scheidegg», Rünenberg |  | 2008-01-01 | 2008-01-01 |
+| [790.471](790.471%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBlauenweide%C2%BB%2C%20Blauen.md) | Verordnung über das Naturschutzgebiet «Blauenweide», Blauen |  | 2008-01-01 | 2008-01-01 |
 | [790.481](790.481%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABEital-Summerholden%C2%BB%2C%20Tecknau%20und%20Wenslingen.md) | Verordnung über das Naturschutzgebiet «Eital-Summerholden», Tecknau und Wenslingen |  | 1997-03-01 | 1997-03-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
