@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [122.22](122.22%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Ausl%C3%A4nderrecht.md) | Verordnung über die Gebühren im Ausländerrecht |  | 1996-05-14 | 1996-05-14 |
 | [122.23](122.23%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20bei%20der%20Zuteilung%20ausl%C3%A4ndischer%20Arbeitskr%C3%A4fte.md) | Verordnung über die Gebühren bei der Zuteilung ausländischer Arbeitskräfte |  | 1995-02-01 | 1995-02-01 |
 | [122.24](122.24%20Verordnung%20des%20Kantonsrates%20zum%20Asylwesen%20%28KR%20AsylVo%29.md) | Verordnung des Kantonsrates zum Asylwesen | KR AsylVo | 1992-11-16 | 2008-01-01 |
+| [122.241](122.241%20Verordnung%20des%20Regierungsrates%20zum%20Asylwesen%20%28RR%20AsylVo%29.md) | Verordnung des Regierungsrates zum Asylwesen | RR AsylVo | 2008-01-01 | 2008-01-01 |
