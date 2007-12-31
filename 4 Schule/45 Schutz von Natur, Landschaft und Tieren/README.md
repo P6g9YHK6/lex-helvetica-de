@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [451](451%20Bundesgesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHG%29.md) | Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG) | NHG | 1967-01-01 | 2007-12-01 ([AS 2007 5237](https://fedlex.data.admin.ch/eli/oc/2007/742)) |
+| [451](451%20Bundesgesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHG%29.md) | Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG) | NHG | 1967-01-01 | 2008-01-01 ([AS 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
 | [451.1](451.1%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHV%29.md) | Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV) | NHV | 1991-02-01 | 2001-05-01 ([AS 2001 1310](https://fedlex.data.admin.ch/eli/oc/2001/179)) |
 | [451.12](451.12%20Verordnung%20%C3%BCber%20das%20Bundesinventar%20der%20sch%C3%BCtzenswerten%20Ortsbilder%20der%20Schweiz%20%28VISOS%29%20%281981%29.md) | Verordnung vom 9. September 1981 über das Bundesinventar der schützenswerten Ortsbilder der Schweiz (VISOS) | VISOS | 1981-10-01 | 2006-01-01 ([AS 2005 5023](https://fedlex.data.admin.ch/eli/oc/2005/697)) |
 | [451.31](451.31%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Auengebiete%20von%20nationaler%20Bedeutung%20%28Auenverordnung%29.md) | Verordnung vom 28. Oktober 1992 über den Schutz der Auengebiete von nationaler Bedeutung (Auenverordnung) |  | 1992-11-15 | 2007-07-01 ([AS 2007 2551](https://fedlex.data.admin.ch/eli/oc/2007/346)) |

@@ -3,8 +3,8 @@ sr: "341"
 title: "Bundesgesetz vom 5. Oktober 1984 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug"
 short: "LSMG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934/20040101/de"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934/20080101/de"
+version_date: "2008-01-01"
 type: "Bundesgesetz"
 adopted: "1984-10-05"
 in_force_since: "1987-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Bundesgesetz über die Leistungen des Bundes für den Straf- und Massnahmenvollzug 
 
-vom 5. Oktober 1984  (Stand am 6. April 2004)
+vom 5. Oktober 1984 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -30,8 +30,10 @@ beschliesst:
 
 Die in diesem Gesetz vorgesehenen Leistungen sollen dazu beitragen:
 
-- a. die Anwendung der Vorschriften und Grundsätze des Straf- und Massnahmenvollzugsrechts zu erleichtern;
+- a.[^art_1-1] die einheitliche Anwendung der Vorschriften und Grundsätze des Straf- und Massnahmenvollzugsrechts sicherzustellen;
 - b. Grundlagen für Neuerungen auf diesem Gebiet bereitzustellen.
+
+[^art_1-1]: Fassung gemäss Ziff. II 3 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). 
 
 ## 2. Abschnitt: Baubeiträge
 
@@ -53,10 +55,10 @@ Geltungsbereich
 
 <sup>3</sup> Die Bundesversammlung setzt jeweils mit dem Voranschlag den Höchstbetrag fest, bis zu dem im Voranschlagsjahr Zusicherungen von Beiträgen abgegeben werden dürfen.[^art_2-4]
 
-[^art_2-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (SR 616.1). 
+[^art_2-1]: Fassung gemäss Anhang Ziff. 3 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369). 
 [^art_2-2]: SR 311.0 
-[^art_2-3]: Fassung gemäss Ziff. II 3 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169). 
-[^art_2-4]: Eingefügt durch Anhang Ziff. 3 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
+[^art_2-3]: Fassung gemäss Ziff. II 3 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169). 
+[^art_2-4]: Eingefügt durch Anhang Ziff. 3 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369). 
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -64,7 +66,10 @@ Voraussetzungen
 
 <sup>1</sup> Beiträge werden unter den folgenden Voraussetzungen gewährt:
 
-- a. Eine kantonale oder interkantonale Planung des Straf- und Massnahmenvollzugs oder der Jugendhilfe weist den Bedarf für die Einrichtung nach;
+- a.[^art_3-1] eine kantonale oder interkantonale Planung des Straf- und Massnahmenvollzugs oder der Jugendhilfe weist den Bedarf für die Einrichtung nach; der Bundesrat legt die Anforderungen an den Bedarfsnachweis fest;
+
+a<sup>bis</sup>.[^art_3-2] für Bauvorhaben zum Vollzug freiheitsentziehender Sanktionen liegt die Zustimmung des betroffenen Konkordates respektive der zuständigen kantonalen Behörde vor;
+
 - b. ein Aus- oder Umbau ist Teil einer Gesamtplanung der Einrichtung;
 - c. die Einrichtung steht Eingewiesenen aus verschiedenen Kantonen offen;
 - d. die Bauvorhaben bewirken Verbesserungen im Sinne von Artikel 1, die in einem angemessenen Verhältnis zu den finanziellen Aufwendungen stehen;
@@ -77,24 +82,25 @@ Voraussetzungen
 - c. die Finanzierung des Bauvorhabens und des Betriebs der Einrichtung ist gesichert;
 - d. kantonale Beiträge von mindestens 40 Prozent der anerkannten Baukosten sind gesichert.
 
-### Art. 4 <a id="art-4"></a>
+<sup>3</sup> Ist der bundesrechtskonforme Vollzug im Kanton, in dem das Bauprojekt verwirklicht werden soll, nicht sichergestellt, so können die Beiträge gekürzt oder verweigert werden. Beiträge, die der Behebung eines Missstandes dienen, können nicht gekürzt oder verweigert werden.[^art_3-3]
+
+[^art_3-1]: Fassung gemäss Ziff. II 3 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). 
+[^art_3-2]: Eingefügt durch Ziff. II 3 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). 
+[^art_3-3]: Eingefügt durch Ziff. II 3 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). 
+
+### Art. 4[^art_4-1] <a id="art-4"></a>
 
 Höhe der Beiträge
 
-<sup>1</sup> Der Beitrag beläuft sich auf 35 Prozent der anerkannten Baukosten.[^art_4-1]
+<sup>1</sup> Der Bundesbeitrag beläuft sich auf 35 Prozent der anerkannten Baukosten.
 
-<sup>2</sup> Er wird entsprechend herabgesetzt, wenn:
+<sup>2</sup> Die anerkannten Baukosten werden in der Regel auf Grund von Pauschalen berechnet; dabei sind Grösse und Typ der Einrichtung zu berücksichtigen. Der Bundesrat bestimmt die Bemessungsgrundsätze.
 
-- a. die Einrichtung nur teilweise Aufgaben nach Artikel 2 erfüllt;
-- b. ein Baubeitrag aus der Invalidenversicherung gewährt werden kann; Artikel 75 Absatz 2 des Bundesgesetzes vom 19. Juni 1959[^art_4-2] über die Invalidenversicherung gilt nicht.
+<sup>3</sup> Erfüllt die Einrichtung nur teilweise Aufgaben nach Artikel 2, so wird der Bundesbeitrag entsprechend herabgesetzt.
 
-<sup>3</sup> Von den Kosten eines jeden Bauvorhabens wird vorweg ein Betrag von 200 000 Franken als nicht beitragsberechtigt abgezogen. Bundesbeiträge von weniger als 50 000 Franken werden nicht ausgerichtet.
+<sup>4</sup> Bundesbeiträge von weniger als 100 000 Franken werden nicht ausgerichtet.
 
-<sup>4</sup> Baubeiträge können auch in Form von Pauschalen ausgerichtet werden; dabei sind Grösse und Typ der Einrichtung zu berücksichtigen. Der Bundesrat bestimmt die Bemessungsgrundsätze.[^art_4-3]
-
-[^art_4-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Jan. 1999 (AS 1999 2374 2385; BBl 1999 4). 
-[^art_4-2]: SR 831.20 
-[^art_4-3]: Eingefügt durch Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4). 
+[^art_4-1]: Fassung gemäss Ziff. II 3 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). 
 
 ## 3. Abschnitt: Betriebsbeiträge
 
@@ -110,10 +116,13 @@ Geltungsbereich
 - 2. Kinder und Jugendliche, die in ihrem Sozialverhalten erheblich gestört sind, oder
 - 3. junge Erwachsene bis zum 22. Altersjahr in Anwendung von Artikel 397a des Zivilgesetzbuches[^art_5-4].
 
+<sup>2</sup> …[^art_5-5]
+
 [^art_5-1]: SR 311.0 
-[^art_5-2]: Fassung gemäss Ziff. II 3 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169). 
-[^art_5-3]: Fassung gemäss Ziff. I 5 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003 (AS 2004 1633 1647; BBl 2003 5615). 
+[^art_5-2]: Fassung gemäss Ziff. II 3 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169). 
+[^art_5-3]: Fassung gemäss Ziff. I 5 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, in Kraft seit 1. Jan. 2004 (AS 2004 1633; BBl 2003 5615). 
 [^art_5-4]: SR 210 
+[^art_5-5]: Aufgehoben durch Ziff. I 5 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, mit Wirkung seit 1. Jan. 2004 (AS 2004 1633; BBl 2003 5615). 
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -131,10 +140,10 @@ Höhe der Beiträge
 
 <sup>2</sup> Der Bundesrat bestimmt die beitragsberechtigten Kosten und die Bemessungsgrundsätze für die Beiträge.
 
-<sup>3</sup> Artikel 75 Absatz 2 des Bundesgesetzes vom 19. Juni 1959[^art_7-2] über die Invalidenversicherung gilt nicht.
+<sup>3</sup> Im Rahmen einer Leistungsvereinbarung mit der zuständigen kantonalen Behörde kann zu Gunsten der beitragsberechtigten Erziehungsheime eine Pauschalabgeltung vereinbart werden. Der Bundesrat bestimmt die Rahmenbedingungen und die Bemessungsgrundsätze.[^art_7-2]
 
-[^art_7-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4). 
-[^art_7-2]: SR 831.20 
+[^art_7-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374; BBl 1999 4). 
+[^art_7-2]: Fassung gemäss Ziff. II 3 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). 
 
 ## 4. Abschnitt: Beiträge an Modellversuche
 
@@ -144,8 +153,7 @@ Geltungsbereich
 
 <sup>1</sup> Der Bund kann Beiträge gewähren an die Entwicklung und Erprobung neuer Methoden und Konzeptionen:
 
-- a. im Straf- und Massnahmenvollzug, einschliesslich Versuche mit Vollzugsformen, die vom Strafgesetzbuch abweichen (Art. 397<sup>bis</sup> Abs. 4 StGB[^art_8-1]);
-- b. für spezialisierte Einrichtungen und Vorkehrungen für Kinder und Jugendliche, die in ihrem Sozialverhalten erheblich gestört sind.
+- a. im Straf- und Massnahmenvollzug, einschliesslich Versuche mit Vollzugsformen, die vom Strafgesetzbuch abweichen (Art. 397<sup>bis</sup> Abs. 4 StGB[^art_8-1]); b. für spezialisierte Einrichtungen und Vorkehrungen für Kinder und Jugendliche, die in ihrem Sozialverhalten erheblich gestört sind.
 
 <sup>2</sup> Die Beiträge können für eine Versuchsdauer von höchstens fünf Jahren gewährt werden.
 
@@ -170,6 +178,20 @@ Höhe der Beiträge
 
 Der Beitrag beläuft sich auf höchstens 80 Prozent der anerkannten Projektkosten, bei bestehenden Einrichtungen auf höchstens 80 Prozent der projektbedingten Mehrkosten.
 
+## 4a.[^4a_20_abschnitt-1] Abschnitt:
+
+[^4a_20_abschnitt-1]: Eingefügt durch Ziff. II 3 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). 
+
+### Beiträge an die Kosten für das Schweizerische Ausbildungszentrum für das Strafvollzugspersonal[^beiträge_an_die_kosten_für_das_schweizer-1] 
+
+[^beiträge_an_die_kosten_für_das_schweizer-1]: Seit dem 25. April 2017: Schweizerisches Kompetenzzentrum für den Justizvollzug (SKJV) 
+
+#### Art. 10a <a id="art-10a"></a>
+
+<sup>1</sup> Der Bund kann Beiträge an das Schweizerische Ausbildungszentrum für das Strafvollzugspersonal leisten.
+
+<sup>2</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
+
 ## 5. Abschnitt: Gemeinsame Bestimmungen
 
 ### Art. 11 <a id="art-11"></a>
@@ -188,7 +210,7 @@ Rückerstattung von Beiträgen
 
 <sup>3</sup> …[^art_12-1]
 
-[^art_12-1]: Aufgehoben durch Anhang Ziff. 3 des Subventionsgesetzes vom 5. Okt. 1990 (SR 616.1). 
+[^art_12-1]: Aufgehoben durch Anhang Ziff. 3 des Subventionsgesetzes vom 5. Okt. 1990, mit Wirkung seit 1. April 1991 (AS 1991 857; BBl 1987 I 369). 
 
 ## 6. Abschnitt: Organisation und Verfahren
 
@@ -218,14 +240,13 @@ Das Eidgenössische Justiz- und Polizeidepartement verfügt die Zusicherung, Aus
 
 Auszahlung der nicht pauschalierten Beiträge; Vorschuss[^art_16-1]
 
-<sup>1</sup> Das Bundesamt setzt den endgültigen Beitrag aufgrund der Schlussabrechnung fest und veranlasst die Auszahlung der Beiträge:
+<sup>1</sup> Das Bundesamt setzt den endgültigen Beitrag aufgrund der Schlussabrechnung fest und veranlasst die Auszahlung der Beiträge: a. für Bauten nach Prüfung der Bauabrechnung und der Abrechnungsbelege sowie nach Zusicherung der kantonalen Beiträge;
 
-- a. für Bauten nach Prüfung der Bauabrechnung und der Abrechnungsbelege so- wie nach Zusicherung der kantonalen Beiträge;
 - b. für Modellversuche nach Prüfung der periodischen Abrechnungen und der Abrechnungsbelege.
 
 <sup>2</sup> Das Bundesamt kann auf Gesuch hin Vorschüsse im Umfang von höchstens 80 Prozent der zugesicherten Beiträge gewähren.
 
-[^art_16-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4). 
+[^art_16-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374; BBl 1999 4). 
 
 ### Art. 16a[^art_16a-1] <a id="art-16a"></a>
 
@@ -237,7 +258,7 @@ Auszahlung der Pauschalbeiträge; Vorschuss
 
 <sup>3</sup> Pauschalbeiträge können im Sinne eines Vorschusses (Art. 16 Abs. 2) frühestens dann ausbezahlt werden, wenn und soweit Aufwendungen unmittelbar bevorstehen.
 
-[^art_16a-1]: Eingefügt durch Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Jan. 1999 (AS 1999 2374 2385; BBl 1999 4). 
+[^art_16a-1]: Eingefügt durch Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Jan. 1999 (AS 1999 2374; BBl 1999 4). 
 
 ## 7. Abschnitt: Information, Dokumentation und Statistik
 
@@ -269,7 +290,7 @@ Anerkennungsmoratorium nach dem Entlastungsprogramm 2003
 
 Für die Dauer vom 1. Januar 2004 bis zum 31. Dezember 2007 können keine neuen Gesuche zur Gewährung von Betriebsbeiträgen nach Artikel 5 eingereicht werden; ausgenommen sind Gesuche für neue Heimtypen, die nach dem Jugendstrafgesetz vom 20. Juni 2003[^art_19a-2] zu erstellen sind.
 
-[^art_19a-1]: Eingefügt durch Ziff. I 5 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003 (AS 2004 1633 1647; BBl 2003 5615). 
+[^art_19a-1]: Eingefügt durch Ziff. I 5 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, in Kraft seit 1. Jan. 2004 (AS 2004 1633; BBl 2003 5615). 
 [^art_19a-2]: SR 311.1; BBl 2003 4445 
 
 ### Art. 20 <a id="art-20"></a>
@@ -293,7 +314,7 @@ Das Bundesgesetz vom 6. Oktober 1966[^art_20-1] über Bundesbeiträge an Strafvo
 
 <sup>2</sup> Für die Berechnung der Betriebsbeiträge gilt das neue Recht erstmals für das dem Inkrafttreten folgende Jahr.
 
-[^art_21-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, Abs. 1 in Kraft seit 1. Jan. 1999 und Abs. 2 seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4). 
+[^art_21-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, Abs. 1 in Kraft seit 1. Jan. 1999 und Abs. 2 seit 1. Sept. 1999 (AS 1999 2374; BBl 1999 4). 
 
 ### Art. 22 <a id="art-22"></a>
 
