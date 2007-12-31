@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [495.100](495.100%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens.md) | Gesetz über die Förderung des kulturellen Lebens |  | 1969-04-01 | 1969-04-01 |
+| [495.100](495.100%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens.md) | Gesetz über die Förderung des kulturellen Lebens |  | 1969-04-01 | 2008-01-01 |
 | [495.111](495.111%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens.md) | Vollziehungsverordnung zum Gesetz über die Förderung des kulturellen Lebens |  | 2005-09-01 | 2005-09-01 |
 | [495.311](495.311%20Verordnung%20%C3%BCber%20das%20Schloss%20Hallwyl%20und%20dessen%20Ben%C3%BCtzung.md) | Verordnung über das Schloss Hallwyl und dessen Benützung |  | 2005-09-01 | 2005-09-01 |
 | [495.315](495.315%20Reglement%20Wasserrad-Fonds%20Schloss%20Hallwyl.md) | Reglement Wasserrad-Fonds Schloss Hallwyl |  | 2004-08-18 | 2004-08-18 |
