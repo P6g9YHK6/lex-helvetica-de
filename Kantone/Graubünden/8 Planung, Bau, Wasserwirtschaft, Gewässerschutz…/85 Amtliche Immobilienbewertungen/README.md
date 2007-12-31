@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [850.100](850.100%20Gesetz%20%C3%BCber%20die%20amtlichen%20Sch%C3%A4tzungen%20%28SchG%29.md) | Gesetz über die amtlichen Schätzungen | SchG | 2004-01-01 | 2007-01-01 |
-| [850.110](850.110%20Verordnung%20%C3%BCber%20die%20amtlichen%20Sch%C3%A4tzungen%20%28SchV%29.md) | Verordnung über die amtlichen Schätzungen | SchV | 2004-07-01 | 2007-01-01 |
+| [850.110](850.110%20Verordnung%20%C3%BCber%20die%20amtlichen%20Sch%C3%A4tzungen%20%28SchV%29.md) | Verordnung über die amtlichen Schätzungen | SchV | 2004-07-01 | 2008-01-01 |
