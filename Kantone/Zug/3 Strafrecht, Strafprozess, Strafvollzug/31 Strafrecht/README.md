@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311.1](311.1%20Polizeistrafgesetz.md) | Polizeistrafgesetz |  | 2007-01-01 | 2007-01-01 |
+| [311.1](311.1%20Polizeistrafgesetz.md) | Polizeistrafgesetz |  | 2007-01-01 | 2008-01-01 |
 | [315.1](315.1%20Kantonale%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28VOHG%29.md) | Kantonale Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten | VOHG | 1999-01-01 | 1999-01-01 |

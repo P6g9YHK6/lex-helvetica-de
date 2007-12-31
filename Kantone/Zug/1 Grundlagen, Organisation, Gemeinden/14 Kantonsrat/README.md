@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [141.1](141.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Gesch%C3%A4ftsordnung%20des%20Kantonsrats%20%28GO%20KR%29.md) | Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats | GO KR | 2005-03-05 | 2007-01-01 |
+| [141.1](141.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Gesch%C3%A4ftsordnung%20des%20Kantonsrats%20%28GO%20KR%29.md) | Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats | GO KR | 2005-03-05 | 2008-01-01 |
 | [141.2](141.2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Fraktionen%20des%20Kantonsrats.md) | Kantonsratsbeschluss über die Entschädigung der Fraktionen des Kantonsrats |  | 2001-01-01 | 2001-01-01 |
 | [141.3](141.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Behandlung%20von%20Oberaufsichtsbeschwerden%20durch%20den%20Kantonsrat.md) | Kantonsratsbeschluss über die Behandlung von Oberaufsichtsbeschwerden durch den Kantonsrat |  | 2005-03-05 | 2005-03-05 |

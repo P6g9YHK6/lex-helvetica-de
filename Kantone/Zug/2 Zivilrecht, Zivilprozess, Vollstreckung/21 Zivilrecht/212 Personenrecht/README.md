@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [212.1](212.1%20Vollziehungsverordnung%20%C3%BCber%20das%20Zivilstandswesen%20%28Kantonale%20Zivilstandsverordnung%2C%20kant.%20ZStV%29.md) | Vollziehungsverordnung über das Zivilstandswesen | Kantonale Zivilstandsverordnung, kant. ZStV | 2004-07-01 | 2004-07-01 |
+| [212.1](212.1%20Vollziehungsverordnung%20%C3%BCber%20das%20Zivilstandswesen%20%28Kantonale%20Zivilstandsverordnung%2C%20kant.%20ZStV%29.md) | Vollziehungsverordnung über das Zivilstandswesen | Kantonale Zivilstandsverordnung, kant. ZStV | 2004-07-01 | 2008-01-01 |
 | [212.2](212.2%20Verordnung%20betreffend%20die%20Aufsicht%20%C3%BCber%20die%20Stiftungen.md) | Verordnung betreffend die Aufsicht über die Stiftungen |  | 2006-01-01 | 2006-01-01 ([ZG 28/136](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/141/pdf_file)) |
 | [212.3](212.3%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Zentralschweizer%20BVG%E2%80%A6.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat vom 19. April 2004 über die Zentralschweizer BVG- und Stiftungsaufsicht |  | 2005-09-10 | 2005-09-10 ([ZG 28/122](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/127/pdf_file)) |
 | [212.31](212.31%20Konkordat%20%C3%BCber%20die%20Zentralschweizer%20BVG-%20und%20Stiftungsaufsicht.md) | Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht |  | 2005-09-10 | 2005-09-10 ([ZG 28/123](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/128/pdf_file)) |
