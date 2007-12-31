@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [925.11](925.11%20Vollziehungsverordnung%20zum%20Tierseuchengesetz.md) | Vollziehungsverordnung zum Tierseuchengesetz |  | 1999-01-01 | 2007-01-01 |
+| [925.11](925.11%20Vollziehungsverordnung%20zum%20Tierseuchengesetz.md) | Vollziehungsverordnung zum Tierseuchengesetz |  | 1999-01-01 | 2008-01-01 |
 | [925.12](925.12%20Gesetz%20betreffend%20Entsch%C3%A4digung%20f%C3%BCr%20ungeniessbares%20Fleisch%20bei%20Rindviehhaltung.md) | Gesetz betreffend Entschädigung für ungeniessbares Fleisch bei Rindviehhaltung |  | 2006-01-01 | 2006-01-01 |
 | [925.16](925.16%20Gesetz%20%C3%BCber%20den%20Entsch%C3%A4digungsfonds%20f%C3%BCr%20Tierverluste.md) | Gesetz über den Entschädigungsfonds für Tierverluste |  | 2006-01-01 | 2006-01-01 |
 | [925.161](925.161%20Verordnung%20%C3%BCber%20den%20Entsch%C3%A4digungsfonds%20f%C3%BCr%20Tierverluste%20%5B1%5D.md) | Verordnung über den Entschädigungsfonds für Tierverluste [1] |  | 1999-01-01 | 1999-01-01 |

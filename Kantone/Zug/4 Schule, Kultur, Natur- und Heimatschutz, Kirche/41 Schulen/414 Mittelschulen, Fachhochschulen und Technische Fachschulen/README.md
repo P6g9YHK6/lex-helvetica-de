@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
@@ -12,10 +12,11 @@
 | [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Zug.md) | Verordnung über die Kantonsschule Zug |  | 2005-05-28 | 2007-12-01 |
 | [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2007-12-01 |
 | [414.13](414.13%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20der%20Kantonsschule%20Zug.md) | Promotionsordnung für das Gymnasium der Kantonsschule Zug |  | 2005-01-21 | 2007-08-01 |
-| [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Zug%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug | PO LZG KSZ | 2004-08-01 | 2005-01-21 |
+| [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Zug%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug | PO LZG KSZ | 2004-08-01 | 2008-01-01 |
+| [414.131.1](414.131.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für das Kantonale Gymnasium Menzingen |  | 2008-01-01 | 2008-01-01 |
 | [414.14](414.14%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%20und%20an%20den%20anerkannten%20privaten%20Gymnasien.md) | Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien |  | 2005-08-01 | 2005-08-01 |
 | [414.141](414.141%20Weitergeltung%20bisherigen%20Rechts%20-%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%E2%80%A6.md) | Weitergeltung bisherigen Rechts: Reglement über die Maturitätsprüfungen an den kantonalen und privaten Gymnasien |  | 2005-08-01 | 2005-08-01 |
-| [414.151](414.151%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule Zug |  | 2005-08-01 | 2005-08-01 |
+| [414.151](414.151%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule Zug |  | 2005-08-01 | 2008-01-01 |
 | [414.151.1](414.151.1%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20der%20Kantonsschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule der Kantonsschule Zug |  | 2005-08-01 | 2005-08-01 |
 | [414.153](414.153%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2006-08-01 |
 | [414.153.1](414.153.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2006-08-01 |
@@ -24,7 +25,7 @@
 | [414.18](414.18%20Verordnung%20%C3%BCber%20das%20Schulische%20Br%C3%BCckenangebot.md) | Verordnung über das Schulische Brückenangebot |  | 2005-05-28 | 2007-12-01 |
 | [414.182](414.182%20Disziplinarordnung%20f%C3%BCr%20das%20Schulische%20Br%C3%BCckenangebot%20des%20Kantons%20Zug.md) | Disziplinarordnung für das Schulische Brückenangebot des Kantons Zug |  | 2007-10-01 | 2007-10-01 |
 | [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2007-12-01 |
-| [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2006-10-14 |
+| [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2008-01-01 |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2007-10-06 |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2007-10-27 |
 | [414.26](414.26%20Disziplinarordnung%20f%C3%BCr%20die%20Fachmittelschule%20Zug.md) | Disziplinarordnung für die Fachmittelschule Zug |  | 2007-03-03 | 2007-10-01 |
@@ -38,7 +39,7 @@
 | [414.363](414.363%20Verordnung%20%C3%BCber%20Forschung%2C%20Entwicklung%E2%80%A6%20%28PHZ-Verordnung%20Forschung%2C%20Entwicklung%2C%20Dienstleistungen%29.md) | Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Forschung, Entwicklung, Dienstleistungen | 2005-09-02 | 2005-09-02 |
 | [414.364](414.364%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Studierenden%E2%80%A6%20%28PHZ-Studierendenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz | PHZ-Studierendenverordnung | 2004-09-03 | 2004-09-03 |
 | [414.365](414.365%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
-| [414.366](414.366%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2006-08-01 |
+| [414.366](414.366%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2008-01-01 |
 | [414.367](414.367%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Pr%C3%BCfungsreglement%29.md) | Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Prüfungsreglement | 2003-10-01 | 2007-08-01 |
 | [414.368](414.368%20Verordnung%20%C3%BCber%20Weiterbildung%20und%20Zusatzbildungen%E2%80%A6%20%28PHZ-Verordnung%20Weiterbildung-Zusatzausbildungen%29.md) | Verordnung über Weiterbildung und Zusatzbildungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Weiterbildung-Zusatzausbildungen | 2006-01-01 | 2007-08-01 |
 | [414.374](414.374%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
