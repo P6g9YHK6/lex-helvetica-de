@@ -4,324 +4,241 @@ nr: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 short: "NLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/710"
-version_date: "2004-04-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1991-06-04"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Verordnung zum Gesetz über den Natur- und Landschaftsschutz
+# Nr. 710 Natur- und Landschaftsschutzverordnung 
 
-## vom 4. Juni 1991*
+## vom 4. Juni 1991* (Stand 1. Januar 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 55 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 1 ,
+gestützt auf § 55 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_4_juni_1991_stand_1_januar_2008-1], auf Antrag des Justizdepartementes,
 
-## auf Antrag des Justizdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_4_juni_1991_stand_1_januar_2008-1]: SRL Nr. 709a
 
-## I. Zuständigkeit 2
+## I. Zuständigkeit[^i_zuständigkeit2-1]
 
-## § 1 3 <a id="art-1"></a>
+[^i_zuständigkeit2-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-## 1 Das Bau-, Umwelt- und Wirtschaftsdepartement
+### § 1[^art_1-1] <a id="art-1"></a>
 
-## a. ist das zuständige Departement nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 4 ,
+2
 
-## b. handelt als Instruktionsinstanz, wenn der Regierungsrat über kantonale Schutzverordnungen entscheidet.
+[^art_1-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-## 2 Die Dienststelle Umwelt und Energie nimmt die im Gesetz über den Natur- und Landschaftsschutz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr.
+## II. Ersatzabgaben[^ii_ersatzabgaben5-1]
 
-## II. Ersatzabgaben 5
+[^ii_ersatzabgaben5-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-§ 1a 6      Festlegung
+### § 1a[^art_1a-1] <a id="art-1a"></a>
 
-## Die Höhe der Ersatzabgabe im Sinn von § 30 des Gesetzes über den Natur- und Landschaftsschutz und ihre Berechnung sind im Ausnahmebewilligungsentscheid festzulegen.
+Festlegung Die Höhe der Ersatzabgabe im Sinn von § 30 des Gesetzes über den Natur- und Landschaftsschutz und ihre Berechnung sind im Ausnahmebewilligungsentscheid festzulegen.
+
+[^art_1a-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
 ### § 2 <a id="art-2"></a>
 
 Berechnung
 
-## 1 Für die Berechnung des Wertes von Ersatzland ist dessen Verkehrswert massgeblich.
+<sup>1</sup> Für die Berechnung des Wertes von Ersatzland ist dessen Verkehrswert massgeblich.
 
-## 2 Für die Berechnung der Kosten baulicher Massnahmen ist in der Regel ein Projekt mit Kostenvoranschlag zu erstellen.
+<sup>2</sup> Für die Berechnung der Kosten baulicher Massnahmen ist in der Regel ein Projekt mit Kostenvoranschlag zu erstellen.
 
-## 3 Massgeblich sind die Kosten im Zeitpunkt der Erteilung der Ausnahmebewilligung.
+<sup>3</sup> Massgeblich sind die Kosten im Zeitpunkt der Erteilung der Ausnahmebewilligung.
 
 ## III. Beiträge
 
-## 1. Gemeinsame Bestimmungen für Pflegebeiträge und die Abgeltung von Mindererträgen
+## 1. Pflegebeiträge und Abgeltungen[^1_pflegebeiträge_und_abgeltungen7-1]
 
-### § 3 <a id="art-3"></a>
+[^1_pflegebeiträge_und_abgeltungen7-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
 
-Ausrichtung der Beiträge
+### 3
 
-## 1 Pflegebeiträge und Abgeltungen von Mindererträgen werden aufgrund von Verträgen oder, wenn die gesetzlichen Voraussetzungen erfüllt sind, auf Gesuch hin ausgerichtet.
+#### § 3 <a id="art-3"></a>
 
-## 2 Gesuche sind mit den erforderlichen Unterlagen an den Gemeinderat oder die Dienststelle Umwelt und Energie zu richten. 7 
+#### § 4[^art_4-1] <a id="art-4"></a>
 
-## 3 Kommt mit dem Gesuchsteller keine vertragliche Regelung zustande, erlässt bei Objekten von nationaler oder regionaler Bedeutung die Dienststelle Umwelt und Energie, bei Objekten von lokaler Bedeutung der Gemeinderat eine Verfügung. 7 
+[^art_4-1]: Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412). 
 
-### § 4 <a id="art-4"></a>
+### Auflagen und Bedingungen
 
-Befristung
+#### § 5 <a id="art-5"></a>
 
-## 1 Die Zusicherung von wiederkehrenden Pflegebeiträgen oder Abgeltungen ist auf längstens zehn Jahre zu befristen.
+Pflegebeiträge und Abgeltungen können mit Auflagen und Bedingungen verbunden werden.
 
-## 2 Nach Ablauf von zehn Jahren sind Pflegebeiträge und Abgeltungen veränderten Verhältnissen anzupassen. Abgeltungen sind, wenn die Voraussetzungen erfüllt sind, durch Pflegebeiträge zu ersetzen.
+#### § 6[^art_6-1] <a id="art-6"></a>
 
-### § 5 <a id="art-5"></a>
+[^art_6-1]: Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
 
-Auflagen und Bedingungen
+### Meldung und Auszahlung
 
-## Pflegebeiträge und Abgeltungen können mit Auflagen und Bedingungen verbunden werden.
+#### § 7[^art_7-1] <a id="art-7"></a>
 
-### § 6 <a id="art-6"></a>
+<sup>1</sup> Die beitragsberechtigten Vertragspartner haben der Dienststelle Umwelt und Energie die Erfüllung der vertraglichen Bestimmungen zu melden.[^art_7-2]
 
-Teuerungszuschlag
+<sup>2</sup> Wiederkehrende Pflegebeiträge und Abgeltungen werden am Jahresende ausbezahlt.
 
-## Die nach den §§ 11 und 13 dieser Verordnung berechneten Pflegebeiträge und Abgeltungen sind aufgrund des landwirtschaftlichen Paritätslohnanspruchs für das Jahr 1989 (= 100%) berechnet. Sie werden aufgrund der Neuberechnung des Paritätslohnes für das Vorjahr jährlich entsprechend angepasst.
+[^art_7-1]: Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
+[^art_7-2]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-§ 7 8        Meldung und Auszahlung
+### Bewirtschafter
 
-## 1 Die beitragsberechtigten Vertragspartner haben der Dienststelle Umwelt und Energie die Erfüllung der vertraglichen Bestimmungen zu melden. 9 
+#### § 8 <a id="art-8"></a>
 
-## 2 Wiederkehrende Pflegebeiträge und Abgeltungen werden am Jahresende ausbezahlt.
+Als Bewirtschafter gilt diejenige natürliche oder juristische Person, die das Land auf eigene Rechnung und Gefahr bewirtschaftet.
 
-### § 8 <a id="art-8"></a>
+#### § 9[^art_9-1] <a id="art-9"></a>
 
-Bewirtschafter
+…[^art_9-2]
 
-## Als Bewirtschafter gilt diejenige natürliche oder juristische Person, die das Land auf eigene Rechnung und Gefahr bewirtschaftet.
+[^art_9-1]: Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
+[^art_9-2]: Der Zwischentitel «2. Pflegebeiträge» wurde gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), aufgehoben. 
 
-§ 9 10       Beitragsgesuche der Gemeinden
+#### § 10 <a id="art-10"></a>
 
-## Gesuche der Gemeinden um Beiträge des Bundes oder des Kantons sind an die Dienststelle Umwelt und
+4
 
-## Energie zu richten. Diese leitet die Gesuche um Bundesbeiträge an das zuständige Bundesamt weiter.
+#### § 11 <a id="art-11"></a>
 
-## 2. Pflegebeiträge
+Höhe der Pflegebeiträge<sup>17</sup>
 
-### § 10 <a id="art-10"></a>
+<sup>1</sup> Der Pflegebeitrag beträgt je nach Bewirtschaftungsmöglichkeit (maschinell oder Handarbeit) pro Jahr und Are:
 
-Begriff der Pflege
+| Arbeitsgang | maschinelle Bewirtschaftung | Handarbeit |
+|---|---|---|
+| – | Mähen | Fr. 2.– | Fr. 5.– |
+| – | Wegführen | Fr. 4.– | Fr. 7.– |
 
-## Als Pflege gilt die Bewirtschaftung einer schutzwürdigen Fläche, wenn der Aufwand den Ertrag erheblich übersteigt.
+<sup>2</sup> Es können folgende Zuschläge pro Are ausgerichtet werden:
 
-### § 11 <a id="art-11"></a>
+| a. für Kleinparzellen | von   5 bis 15 Aren | Fr. 4.– |
+|---|---|---|
+| von 16 bis 30 Aren | Fr. 2.– |
+| von 31 bis 50 Aren | Fr. 1.– |
 
-Beitragshöhe
+b. für besonders schwierige Verhältnisse:
 
-## 1 Der Pflegebeitrag beträgt je nach Bewirtschaftungsmöglichkeit (maschinell oder Handarbeit) pro Jahr und Are:
+| a. bucklige Oberfläche | teilweise | Fr. 1.– |
+|---|---|---|
+| extrem | Fr. 2.– |
+| b. Verbuschung, Gräben, andere Hindernisse | teilweise | Fr. 1.– |
+| extrem | Fr. 2.– |
+| c. Nässe | teilweise | Fr. 1.– |
+| extrem | Fr. 2.– |
+| d. Zufahrt | erschwert | Fr. 1.– |
+| nicht möglich | Fr. 2.– |
 
-## Arbeitsgang maschinelle Bewirtschaftung Handarbeit
+<sup>3</sup> …<sup>18</sup>
 
-## – Mähen Fr. 2.– Fr. 5.–
+<sup>4</sup> Wenn dem Bewirtschafter durch die besondere Art der Bewirtschaftung (Schnittzeitpunkt, Beweidung usw.) ein erheblicher Nutzen verbleibt, können Abzüge bis Fr. 4.– pro Are gemacht werden.
 
-## – Wegführen Fr. 4.– Fr. 7.–
+#### § 12<sup>19</sup> <a id="art-1219"></a>
 
-## 2 Es können folgende Zuschläge pro Are ausgerichtet werden:
+Einzäunung Wenn die zuständige Behörde die Einzäunung von Schutzgebieten anordnet, richtet sich die Entschädigung nach folgenden Ansätzen pro Laufmeter:
 
-## a. für Kleinparzellen von 5 bis 15 Aren Fr. 4.–
+| a. Erstellen eines neuen Zauns inklusive Material | Fr. 2.– | bis Fr. 3.–, |
+|---|---|---|
+| b. Ablegen und Aufstellen des bestehenden Zauns zusammen | Fr. –.20 | bis Fr. –.50. |
 
-## von 16 bis 30 Aren Fr. 2.–
+…<sup>20</sup>
 
-## von 31 bis 50 Aren Fr. 1.–
+<sup>17</sup> <sup>Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).</sup>
 
-## b. für besonders schwierige Verhältnisse:
+<sup>18</sup> <sup>Aufgehoben durch Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997</sup> 453).
 
-## a. bucklige Oberfläche teilweise Fr. 1.–
+<sup>19</sup> <sup>Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).</sup>
 
-## extrem Fr. 2.–
+<sup>20</sup> <sup>Der Zwischentitel «3. Abgeltung von Mindererträgen» wurde gemäss Änderung vom 30. November 2007,</sup> in Kraft seit dem 1. Januar 2008 (G 2007 412), aufgehoben. 5
 
-## b. Verbuschung, Gräben, andere Hindernisse teilweise Fr. 1.–
+#### § 13 <a id="art-13"></a>
 
-## extrem Fr. 2.–
+Höhe der Abgeltungen<sup>21</sup>
 
-## c. Nässe teilweise Fr. 1.–
+<sup>1</sup> Für die Höhe der Abgeltung gelten im Regelfall die folgenden Ansätze pro Are:
 
-## extrem Fr. 2.–
+| Bisherige Nutzung | Höhenlage | Zukünftige Nutzung Dauerwiese |
+|---|---|---|
+| m ü.M. | wenig intensiv | extensiv | extensiv |
+| Mist | Düngeverbot, | Düngeverbot, |
+| Weide zulässig | Weideverbot |
+| Fr. | Fr. | Fr. |
+| Ackerbau | –  600 | 17.– | 21.– | 24.– |
+| in Fruchtfolge | 600–  800 | 16.– | 20.– | 23.– |
+| 800–1100 | 15.– | 19.– | 22.– |
+| über  1100 | 14.– | 16.– | 19.– |
+| Dauerwiese | –  600 | 11.– | 16.– | 19.– |
+| intensiv | 600–  800 | 11.– | 15.– | 18.– |
+| 800–1100 | 10.– | 14.– | 17.– |
+| über  1100 | 10.– | 12.– | 15.– |
+| Dauerwiese | –  600 | 12.– | 15.– |
+| wenig intensiv | 600–  800 | 11.– | 14.– |
+| 800–1100 | 9.– | 12.– |
+| über  1100 | 8.– | 11.– |
+| (Stand)weide | –  600 | 9.– | 11.– |
+| gedüngt | 600–  800 | 8.– | 8.– |
+| 800–1100 | 5.– | 7.– |
+| über  1100 | 5.– | 5.– |
+| (Stand)weide | –  600 | 3.– |
+| ungedüngt | 600–  800 | 3.– |
+| 800–1100 | 2.– |
+| über  1100 | 2.–22 |
 
-## d. Zufahrt erschwert Fr. 1.–
+<sup>2</sup> Bei Flächen in Lagen mit besonders günstigen Wachstumsbedingungen kann der Abgeltungsbetrag bis zu 20 Prozent erhöht werden.
 
-## nicht möglich Fr. 2.–
+<sup>3</sup> Bei Flächen in schattigen, mageren, trockenen oder nassen Lagen kann der Abgeltungsbetrag bis zu 20 Prozent reduziert werden.
 
-## Absatz 3 11
+<sup>4</sup> Ist ein erheblicher Teil (in der Regel mehr als 10%) der landwirtschaftlich bewirtschafteten Nutzfläche (Eigen- und Pachtland) eines Landwirtschaftsbetriebes von Schutzmassnahmen mit Bewirtschaftungseinschränkungen betroffen, ist die Abgeltung gestützt auf eine betriebswirtschaftliche Überprüfung festzulegen.<sup>23</sup>
 
-## 4 Wenn dem Bewirtschafter durch die besondere Art der Bewirtschaftung (Schnittzeitpunkt, Beweidung usw.) ein erheblicher Nutzen verbleibt, können Abzüge bis Fr. 4.– pro Are gemacht werden.
+<sup>21</sup> <sup>Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurde</sup> die Sachüberschrift neu gefasst und der Absatz 4 eingefügt.
 
-§ 12 12      Einzäunung
+<sup>22</sup> <sup>Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).</sup>
 
-## Wenn die zuständige Behörde die Einzäunung von Schutzgebieten anordnet, richtet sich die Entschädigung nach folgenden Ansätzen pro Laufmeter:
+<sup>23</sup> <sup>Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurde</sup> die Sachüberschrift neu gefasst und der Absatz 4 eingefügt. 6
 
-## a. Erstellen eines neuen Zauns inklusive Material Fr. 2.– bis Fr. 3.–,
+#### § 14[^art_14-1] <a id="art-14"></a>
 
-## b. Ablegen und Aufstellen des bestehenden Zauns zusammen Fr. –.20 bis Fr. –.50.
+[^art_14-1]: Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412). 
 
-## 3. Abgeltung von Mindererträgen
+#### § 15 <a id="art-15"></a>
 
-### § 13 <a id="art-13"></a>
-
-Abgeltungshöhe im Regelfall
-
-## 1Für die Höhe der Abgeltung gelten im Regelfall die folgenden Ansätze pro Are:
-
-## Bisherige Höhenlage Zukünftige Nutzung Dauerwiese Nutzung m ü.M. wenig extensiv extensiv intensiv Mist Düngeverbot, Düngeverbot, Weide Weideverbot zulässig Fr. Fr. Fr. Ackerbau – 600 17.– 21.– 24.– in 600– 800 16.– 20.– 23.– Fruchtfolge 800–1100 15.– 19.– 22.– über 1100 14.– 16.– 19.– Dauerwiese – 600 11.– 16.– 19.– intensiv 600– 800 11.– 15.– 18.– 800–1100 10.– 14.– 17.– über 1100 10.– 12.– 15.– Dauerwiese – 600 12.– 15.– wenig 600– 800 11.– 14.– intensiv 800–1100 9.– 12.– über 1100 8.– 11.– (Stand)weide – 600 9.– 11.– gedüngt 600– 800 8.– 8.– 800–1100 5.– 7.– über 1100 5.– 5.– (Stand)weide – 600 3.– ungedüngt 600– 800 3.– 800–1100 2.– über 1100 2.– 13 
-
-## 2 Bei Flächen in Lagen mit besonders günstigen Wachstumsbedingungen kann der Abgeltungsbetrag bis zu 20 Prozent erhöht werden.
-
-## 3 Bei Flächen in schattigen, mageren, trockenen oder nassen Lagen kann der Abgeltungsbetrag bis zu 20 Prozent reduziert werden.
-
-### § 14 <a id="art-14"></a>
-
-Abgeltungshöhe im Sonderfall
-
-## Wird ein erheblicher Teil (in der Regel mehr als 10 Prozent) der landwirtschaftlich bewirtschafteten Nutzfläche (Eigen- und Pachtland) eines Landwirtschaftsbetriebs durch Schutzmassnahmen mit Bewirtschaftungseinschränkungen betroffen, ist die Abgeltung aufgrund einer betriebswirtschaftlichen Überprüfung festzulegen.
-
-### § 15 <a id="art-15"></a>
-
-Randbereiche
-
-## Düngebeschränkungen im Randbereich von Gewässern werden bis auf einen Abstand von drei Metern nicht entschädigt.
+Randbereiche Düngebeschränkungen im Randbereich von Gewässern werden bis auf einen Abstand von drei Metern nicht entschädigt.
 
 ## 4. Allgemeine Beiträge
 
 ### § 16 <a id="art-16"></a>
 
-Grundsatz
+Grundsatz Die Zusicherung von Beiträgen nach § 34 des Gesetzes über den Natur- und Landschaftsschutz erfolgt unter dem Vorbehalt, dass entsprechende Kredite vorhanden sind.
 
-## Die Zusicherung von Beiträgen nach § 34 des Gesetzes über den Natur- und Landschaftsschutz erfolgt unter dem Vorbehalt, dass entsprechende Kredite vorhanden sind.
+### § 17[^art_17-1] <a id="art-17"></a>
 
-§ 17 14     Gesuch
+Gesuch Beitragsgesuche sind mit den erforderlichen Unterlagen der Dienststelle Umwelt und Energie einzureichen.
 
-## Beitragsgesuche sind mit den erforderlichen Unterlagen der Dienststelle Umwelt und Energie einzureichen.
+…[^art_17-2]
 
-## IV. Kostentragung
+[^art_17-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^art_17-2]: Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurden der Zwischentitel «IV. Kostentragung» sowie die §§ 18–21 aufgehoben. 
 
-§ 18 15     Bemessungsgrundsätze
+## §§ 18–21[^18_2127-1]
 
-## 1 Der Ressourcenindex nach § 36 Absatz 4 des Gesetzes über den Natur- und Landschaftsschutz ist gestützt auf die in § 16 des Gesetzes über den Finanzausgleich vom 5. März 2002 16 angeführten Vorgaben zu errechnen.
-
-## 2 Der Gesamtaufwand der Gemeinde für den Natur- und Landschaftsschutz wird aufgrund des Verhältnisses der landwirtschaftlichen Nutzfläche der Gemeinde zu jener Fläche berechnet, die durch Schutzmassnahmen von Bewirtschaftungseinschränkungen betroffen ist.
-
-§ 19 17     Überbindung der Kosten an die Gemeinden
-
-## 1 Die Überbindung der Restkosten an die Gemeinden nach § 36 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz wird nach dem Ressourcenindex der Gemeinden abgestuft.
-
-## 2 Den Gemeinden mit einem Ressourcenindex bis 70 Prozent werden keine Restkosten auferlegt. Im Übrigen werden den Gemeinden von den Restkosten folgende Anteile überbunden:
-
-## a. 50 Prozent bei einem Ressourcenindex über 130 Prozent,
-
-## b. 35 Prozent bei einem Ressourcenindex über 120 bis 130 Prozent,
-
-## c. 25 Prozent bei einem Ressourcenindex über 110 bis 120 Prozent,
-
-## d. 15 Prozent bei einem Ressourcenindex über 90 bis 110 Prozent,
-
-## e. 10 Prozent bei einem Ressourcenindex über 70 bis 90 Prozent.
-
-## 3 Die Kostenanteile nach Absatz 2 reduzieren sich für Gemeinden mit grossem Gesamtaufwand für den Natur- und Landschaftsschutz um 20 Prozent, für Gemeinden mit mittlerem Gesamtaufwand um 10 Prozent.
-
-§ 20 18     Beiträge des Kantons
-
-## 1 Die Beiträge des Kantons nach § 36 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz an die Gemeinden werden nach dem Ressourcenindex der Gemeinden abgestuft.
-
-## 2 Gemeinden mit einem Ressourcenindex über 130 Prozent erhalten keine Beiträge. Im Übrigen erhalten die Gemeinden folgende Anteile an die Restkosten als Beiträge:
-
-## a. 25 Prozent bei einem Ressourcenindex über 120 bis 130 Prozent,
-
-## b. 35 Prozent bei einem Ressourcenindex über 110 bis 120 Prozent,
-
-## c. 45 Prozent bei einem Ressourcenindex über 90 bis 110 Prozent,
-
-## d. 50 Prozent bei einem Ressourcenindex über 70 bis 90 Prozent,
-
-## e. 55 Prozent bei einem Ressourcenindex über 50 bis 70 Prozent,
-
-## f. 60 Prozent bei einem Ressourcenindex bis 50 Prozent.
-
-## 3 Die Anteile an die Restkosten nach Absatz 2 erhöhen sich für Gemeinden mit grossem Gesamtaufwand für den Natur- und Landschaftsschutz um 20 Prozent, für Gemeinden mit mittlerem Gesamtaufwand um 10 Prozent.
-
-### § 21 <a id="art-21"></a>
-
-Abrechnung
-
-## 1 Über die Kostentragung jährlich wiederkehrender Ausgaben wird Ende Jahr abgerechnet. Die Gemeinden haben ihre Kostenzusammenstellungen der Dienststelle Umwelt und Energie rechtzeitig zuzustellen. 19 
-
-## 2 Über die Kostentragung anderer Schutz- und Unterhaltsmassnahmen wird nach Vorliegen der vollständigen Kosten abgerechnet.
+[^18_2127-1]: Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurden der Zwischentitel «IV. Kostentragung» sowie die §§ 18–21 aufgehoben. 
 
 ## V. Schlussbestimmungen
 
 ### § 22 <a id="art-22"></a>
 
-Aufhebung eines Erlasses
-
-## Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965 20 wird aufgehoben.
+7
 
 ### § 23 <a id="art-23"></a>
 
-Inkrafttreten
+Inkrafttreten Die Verordnung tritt am 1. Juli 1991 in Kraft. Sie ist zu veröffentlichen.
 
-## Die Verordnung tritt am 1. Juli 1991 in Kraft. Sie ist zu veröffentlichen.
+Luzern, 4. Juni 1991
 
-## Luzern, 4. Juni 1991
-
-## Im Namen des Regierungsrates
-
-## Statthalter: Brigitte Mürner
-
-## Staatsschreiber: Viktor Baumeler
-
-\* K 1991 1409 und G 1991 137
-
-1 SRL Nr. 709a
-
-2 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-3 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-4 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-5 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-6 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-7 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-8 Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
-
-9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-10 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-11 Aufgehoben durch Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
-
-12 Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
-
-13 Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
-
-14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-15 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-16 SRL Nr. 610
-
-17 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-18 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-19 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-20 V XVI 1032 (SRL Nr. 710) Tabelle der Änderungen der Verordnung zum Gesetz über den Natur- und Landschaftsschutz vom 4. Juni 1991 (G 1991 137)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 16. 12. 97 | — | G 1997 453 | §§ 7, 11–13, 19, 20 | geändert |
-| 2. | Änderung | 23. 3. 04 | — | G 2004 176 | Titel vor § 1; §§ 1, 3, 7, | geändert |
-
-9, 17–21 Titel nach § 1; § 1a eingefügt
+Im Namen des Regierungsrates Statthalter: Brigitte Mürner Staatsschreiber: Viktor Baumeler
