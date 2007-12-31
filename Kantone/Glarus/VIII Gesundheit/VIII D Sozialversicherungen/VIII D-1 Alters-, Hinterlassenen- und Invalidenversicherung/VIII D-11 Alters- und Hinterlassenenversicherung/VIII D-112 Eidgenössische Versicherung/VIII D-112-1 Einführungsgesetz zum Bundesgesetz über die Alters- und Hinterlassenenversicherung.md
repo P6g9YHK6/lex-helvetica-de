@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/112/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.112.1"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2011-05-01"
 in_force_since: "2002-07-01"
@@ -136,29 +136,25 @@ Kanton Glarus
 
 ## III. Finanzierung
 
-### Kostenteilung zwischen Kanton und
-
-#### Art. 14* <a id="art-14"></a>
-
-### 1 Die alljährlich wiederkehrenden Leistungen des Kantons an den Bund werden zu zwei Dritteln vom Kanton, zu einem Drittel von den Gemeinden getragen.
+### Art. 14** . . . . . . <a id="art-14"></a>
 
 ## VIII D/112/1
 
-### 2 Der auf die Ortsgemeinden entfallende Anteil wird aufgrund der aktuellsten mittleren Einwohnerzahl berechnet.
+### Vollziehungsverordnung
 
-#### Vollziehungsverordnung
+#### Art. 15 IV. Schlussbestimmungen Der Landrat erlässt eine Vollziehungsverordnung. <a id="art-15"></a>
 
-##### Art. 15 IV. Schlussbestimmungen Der Landrat erlässt eine Vollziehungsverordnung. <a id="art-15"></a>
+### Inkraftsetzung
 
-#### Inkraftsetzung
-
-##### Art. 16 <a id="art-16"></a>
+#### Art. 16 <a id="art-16"></a>
 
 ### 1 Dieses Gesetz tritt unter dem Vorbehalt der Genehmigung durch den Bundesrat rückwirkend auf den 1. Januar 1948 in Kraft.
 
 ### 2 Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 <sup>1</sup> Bei Anwendung dieses Erlasses ist zu prüfen, inwieweit Widersprüche zum Bundesrecht bestehen. 7.5.2006–30/31
+
+** Aufgehoben LG 6. Mai 2007 per 1. Januar 2008
 
 Änderungen des Einführungsgesetzes:
 
@@ -168,8 +164,10 @@ Art. 6 Abs. 2 und 3 in Kraft ab 1. Juli 2002 (Personal-
 
 gesetz, GS II A/6/1, Art. 61 Bst. q)
 
-Art. 14 Abs. 2 in Kraft ab 1. Januar 2005 (rückwirkend)
+(Art. 14 Abs. 2) in Kraft ab 1. Januar 2005 (rückwir-
 
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorgani-
 
 sationsgesetz (GS II A/3/2): Art. 5 in Kraft ab LG 7. Mai 2006
+
+Art. 14 (+) in Kraft ab 1. Januar 2008; s. auch Über-
