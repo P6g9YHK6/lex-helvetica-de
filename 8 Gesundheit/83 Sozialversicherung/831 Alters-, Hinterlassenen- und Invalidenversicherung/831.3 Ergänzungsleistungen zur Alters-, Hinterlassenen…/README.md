@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [831.30](831.30%20Bundesgesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20%28ELG%29%20%281965%29.md) | Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) | ELG | 1966-01-01 | 2007-12-01 ([AS 2007 5259](https://fedlex.data.admin.ch/eli/oc/2007/747)) |
+| [831.30](831.30%20Bundesgesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20%28ELG%29.md) | Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) | ELG | 2008-01-01 | 2008-01-01 ([AS 2007 5129](https://fedlex.data.admin.ch/eli/oc/2007/722)) |
 | [831.301](831.301%20Verordnung%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20%28ELV%29.md) | Verordnung vom 15. Januar 1971 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV) | ELV | 1971-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [831.301.1](831.301.1%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%E2%80%A6%20%28ELKV%29.md) | Verordnung vom 29. Dezember 1997 über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV) | ELKV | 1998-01-01 | 2005-01-01 ([AS 2004 5399](https://fedlex.data.admin.ch/eli/oc/2004/826)) |
 | [831.305](831.305%20Verordnung%2093%20%C3%BCber%20Anpassungen%20bei%20den%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Verordnung 93 vom 31. August 1992 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV |  | 1993-01-01 | 2003-01-01 ([AS 1992 2030](https://fedlex.data.admin.ch/eli/oc/1992/2030_2030_2030)) |
