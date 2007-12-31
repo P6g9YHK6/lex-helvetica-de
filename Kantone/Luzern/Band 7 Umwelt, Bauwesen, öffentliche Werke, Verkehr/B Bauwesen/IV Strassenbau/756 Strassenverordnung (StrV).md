@@ -4,156 +4,120 @@ nr: "756"
 title: "Strassenverordnung"
 short: "StrV"
 link: "https://srl.lu.ch/app/de/texts_of_law/756"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1996-01-19"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Strassenverordnung
+# Nr. 756 Strassenverordnung 
 
-## vom 19. Januar 1996*
+## vom 19. Januar 1996* (Stand 1. Januar 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf Artikel 61 Absätze 1 und 2 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960 1 sowie die §§ 2a, 7 Absatz 2, 8 Absatz 2, 25 Absätze 3 und 4, 26 Absätze 2 und 3, 52 Absatz 2, 56 Absatz 3, 60 Absatz 3, 65 Absatz 3, 66a Absatz 2b, 68 Absatz 2, 69 Absatz 1, 71b Absatz 2b, 72, 77 Absatz 3, 83b Absatz 4 und 91 Absatz 2 des Strassengesetzes vom 21. März 1995 2 , 3 
+gestützt auf Artikel 61 Absätze 1 und 2 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960[^vom_19_januar_1996_stand_1_januar_2008-1] sowie die §§ 2a, 7 Absatz 2, 8 Absatz 2, 25 Absätze 3 und 4, 26 Absätze 2 und 3, 52 Absatz 2, 56 Absatz 3, 60 Absatz 3, 65 Absatz 3, 66a Absatz 2b, 68 Absatz 2, 69 Absatz 1, 71b Absatz 2b, 72, 77 Absatz 3, 83a Absatz 2 und 91 Absatz 2 des Strassengesetzes vom 21. März 1995[^vom_19_januar_1996_stand_1_januar_2008-2],[^vom_19_januar_1996_stand_1_januar_2008-3] auf Antrag des Baudepartementes,
 
-## auf Antrag des Baudepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_19_januar_1996_stand_1_januar_2008-1]: SR 725.11
+[^vom_19_januar_1996_stand_1_januar_2008-2]: SRL Nr. 755
+[^vom_19_januar_1996_stand_1_januar_2008-3]: Fassung des Ingresses gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 415). 
 
-## I. Zuständigkeit 4
+## I. Zuständigkeit[^i_zuständigkeit4-1]
 
-## § 1 5 <a id="art-1"></a>
+[^i_zuständigkeit4-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
-## 1 Der Regierungsrat
+### 3
 
-## a. nimmt die ihm im Strassengesetz vom 21. März 1995 6 übertragenen Aufgaben und Befugnisse wahr,
+#### § 1[^art_1-1] <a id="art-1"></a>
 
-## b. beteiligt sich in Zusammenarbeit mit den Bundesbehörden an der Planung und generellen Projektierung von Nationalstrassen (Art. 10, 11 Abs. 2, 13, 19 und 21 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960 7 ; Art. 11 der eidgenössischen Verordnung über die Nationalstrassen vom 18. Dezember 1995 8 ).
+2
 
-## 2 Das Bau-, Umwelt- und Wirtschaftsdepartement
+<sup>2</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement a. ist das zuständige Departement nach dem Strassengesetz, b. handelt als Instruktionsinstanz, wenn der Regierungsrat über Strassen- oder Baulinienpläne, über Kantonsstrassenprojekte oder als kantonale Behörde im Sinn der §§ 66a Absatz 2b oder 71b Absatz 2a des Strassengesetzes entscheidet, c. …<sup>9</sup>
 
-## a. ist das zuständige Departement nach dem Strassengesetz,
+<sup>3</sup> Die Dienststelle Verkehr und Infrastruktur a. nimmt die im Strassengesetz der zuständigen Dienststelle, bei Kantonsstrassen der Strassenverwaltungsbehörde und im Bundesgesetz über die Nationalstrassen dem Kanton übertragenen Aufgaben und Befugnisse wahr, soweit in dieser Verordnung und in der übrigen Rechtsordnung nichts anderes geregelt ist, b. handelt als Instruktionsinstanz, wenn das Bau-, Umwelt- und Wirtschaftsdepartement im vereinfachten Projektbewilligungsverfahren über Kantonsstrassenprojekte entscheidet.
 
-## b. handelt als Instruktionsinstanz, wenn der Regierungsrat über Strassen- oder Baulinienpläne, über Kantonsstrassenprojekte oder als kantonale Behörde im Sinn der §§ 66a Absatz 2b oder 71b Absatz 2a des Strassengesetzes entscheidet,
+<sup>4</sup> Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation a. bewilligt den gesteigerten Gemeingebrauch einer Kantonsstrasse (§ 22 Abs. 1 und 2 des Strassengesetzes), b. erteilt die Konzession für die Sondernutzung einer Kantonsstrasse (§ 23 Abs. 1 und 2 des Strassengesetzes), c. bewilligt die Erstellung oder Änderung einer privaten Zufahrt oder eines privaten Zugangs zu einer Kantonsstrasse (§ 32 Abs. 1 des Strassengesetzes), d. bewilligt die Einmündung einer öffentlichen Strasse in eine Kantonsstrasse (§ 33 Abs. 1 des Strassengesetzes), e. handelt als Instruktionsinstanz, wenn das Bau-, Umwelt- und Wirtschaftsdepartement als kantonale Behörde im Sinn der §§ 66a Absatz 2b oder 71b Absatz 2b des Strassengesetzes entscheidet, f. verfügt im Einzelfall die Vergrösserung des Mindestabstandes von neuen Bauten und Anlagen zu einer Kantonsstrasse (§ 84 Abs. 6 des Strassengesetzes), g. bewilligt bei Kantonsstrassen Ausnahmen von den gesetzlichen Strassenabständen (§ 88 Abs. 1 des Strassengesetzes), h. legt bei Kantonsstrassen Sichtzonen auf das angrenzende Land (§ 90 Abs. 4 des Strassengesetzes), i. …<sup>10</sup>
 
-## c. übt die Aufsicht über Bau, Unterhalt und Betrieb der Nationalstrassen und deren technische Einrichtungen und Nebenanlagen aus.
+<sup>9</sup> <sup>Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 415), wurden</sup> der Absatz 1b neu gefasst und die Absätze 2c und 4i aufgehoben.
 
-## 3 Die Dienststelle Verkehr und Infrastruktur
+<sup>10</sup> <sup>Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 415), wurden</sup> der Absatz 1b neu gefasst und die Absätze 2c und 4i aufgehoben.
 
-## a. nimmt die im Strassengesetz der zuständigen Dienststelle, bei Kantonsstrassen der Strassenverwaltungsbehörde und im Bundesgesetz über die Nationalstrassen dem Kanton übertragenen Aufgaben und Befugnisse wahr, soweit in dieser Verordnung und in der übrigen Rechtsordnung nichts anderes geregelt ist,
+[^art_1-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
-## b. handelt als Instruktionsinstanz, wenn das Bau-, Umwelt- und Wirtschaftsdepartement im vereinfachten Projektbewilligungsverfahren über Kantonsstrassenprojekte entscheidet.
+## II. Strassenklassen[^ii_strassenklassen11-1]
 
-## 4 Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation
+[^ii_strassenklassen11-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
-## a. bewilligt den gesteigerten Gemeingebrauch einer Kantonsstrasse (§ 22 Abs. 1 und 2 des Strassengesetzes),
+### § 1a[^art_1a-1] <a id="art-1a"></a>
 
-## b. erteilt die Konzession für die Sondernutzung einer Kantonsstrasse (§ 23 Abs. 1 und 2 des Strassengesetzes),
+Gemeindestrassen
 
-## c. bewilligt die Erstellung oder Änderung einer privaten Zufahrt oder eines privaten Zugangs zu einer Kantonsstrasse (§ 32 Abs. 1 des Strassengesetzes),
+<sup>1</sup> Die Gemeinden können die Gemeindestrassen in einem Reglement in höchstens drei Klassen einteilen.
 
-## d. bewilligt die Einmündung einer öffentlichen Strasse in eine Kantonsstrasse (§ 33 Abs. 1 des Strassengesetzes),
+<sup>2</sup> Gemeindestrassen 1. Klasse dienen vorwiegend dem Verkehr zwischen Gemeinden, der Verbindung von Gemeindeteilen sowie dem Anschluss an die Kantonsstrassen. Sie haben überwiegend Verbindungsfunktion, sind in der Regel verkehrsorientiert und vielfach Achsen des öffentlichen Verkehrs.
 
-## e. handelt als Instruktionsinstanz, wenn das Bau-, Umwelt- und Wirtschaftsdepartement als kantonale Behörde im Sinn der §§ 66a Absatz 2b oder 71b Absatz 2b des Strassengesetzes entscheidet,
+<sup>3</sup> Gemeindestrassen 2. Klasse dienen vorwiegend dem Verkehr innerhalb der Gemeinde, der Groberschliessung und dem Anschluss von Quartieren an die übergeordneten Strassen. Sie haben überwiegend Sammelfunktion und sind in der Regel nutzungs- und verkehrsorientiert. Sie können Achsen des öffentlichen Verkehrs sein.
 
-## f. verfügt im Einzelfall die Vergrösserung des Mindestabstandes von neuen Bauten und Anlagen zu einer Kantonsstrasse (§ 84 Abs. 6 des Strassengesetzes),
+<sup>4</sup> Gemeindestrassen 3. Klasse dienen der Feinerschliessung von Quartieren und münden in verkehrs- oder nutzungsorientierte Gemeindestrassen. Sie haben überwiegend Erschliessungsfunktion und sind in der Regel nutzungsorientiert.
 
-## g. bewilligt bei Kantonsstrassen Ausnahmen von den gesetzlichen Strassenabständen (§ 88 Abs. 1 des Strassengesetzes),
-
-## h. legt bei Kantonsstrassen Sichtzonen auf das angrenzende Land (§ 90 Abs. 4 des Strassengesetzes),
-
-## i. bewilligt auf Rastplätzen das Aufstellen von Versorgungs- und Verpflegungseinrichtungen (Art. 4a Abs. 2 der eidgenössischen Verordnung über die Nationalstrassen).
-
-## II. Strassenklassen 9
-
-§ 1a 10         Gemeindestrassen
-
-## 1 Die Gemeinden können die Gemeindestrassen in einem Reglement in höchstens drei Klassen einteilen.
-
-## 2 Gemeindestrassen 1. Klasse dienen vorwiegend dem Verkehr zwischen Gemeinden, der Verbindung von Gemeindeteilen sowie dem Anschluss an die Kantonsstrassen. Sie haben überwiegend Verbindungsfunktion, sind in der Regel verkehrsorientiert und vielfach Achsen des öffentlichen Verkehrs.
-
-## 3 Gemeindestrassen 2. Klasse dienen vorwiegend dem Verkehr innerhalb der Gemeinde, der Groberschliessung und dem Anschluss von Quartieren an die übergeordneten Strassen. Sie haben überwiegend Sammelfunktion und sind in der Regel nutzungs- und verkehrsorientiert. Sie können Achsen des öffentlichen Verkehrs sein.
-
-## 4 Gemeindestrassen 3. Klasse dienen der Feinerschliessung von Quartieren und münden in verkehrs- oder
-
-## nutzungsorientierte Gemeindestrassen. Sie haben überwiegend Erschliessungsfunktion und sind in der Regel nutzungsorientiert.
+[^art_1a-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
 ### § 2 <a id="art-2"></a>
 
 Güterstrassen
 
-## 1 Die Gemeinden können die Güterstrassen in einem Reglement in höchstens drei Klassen einteilen.
+<sup>1</sup> Die Gemeinden können die Güterstrassen in einem Reglement in höchstens drei Klassen einteilen.
 
-## 2 Güterstrassen 1. Klasse dienen vorwiegend der Land- und Waldwirtschaft. Sie erschliessen grössere Gemeindeteile. Sie können daneben eine Bedeutung für den Tourismus- und Freizeitverkehr haben.
+<sup>2</sup> Güterstrassen 1. Klasse dienen vorwiegend der Land- und Waldwirtschaft. Sie erschliessen grössere Gemeindeteile. Sie können daneben eine Bedeutung für den Tourismus- und Freizeitverkehr haben.
 
-## 3 Güterstrassen 2. Klasse sind in der Regel lastwagenfahrbare Strassen, die einzelne oder mehrere landwirtschaftliche Liegenschaften, Alpen oder grössere Flächen von offenem Land oder Wald erschliessen.
+<sup>3</sup> Güterstrassen 2. Klasse sind in der Regel lastwagenfahrbare Strassen, die einzelne oder mehrere landwirtschaftliche Liegenschaften, Alpen oder grössere Flächen von offenem Land oder Wald erschliessen.
 
-## 4 Güterstrassen 3. Klasse sind in der Regel nicht lastwagenfahrbare Strassen oder Bewirtschaftungswege mit einer wichtigen Erschliessungsfunktion für Alpen, offenes Land oder Wälder.
+<sup>4</sup> Güterstrassen 3. Klasse sind in der Regel nicht lastwagenfahrbare Strassen oder Bewirtschaftungswege mit einer wichtigen Erschliessungsfunktion für Alpen, offenes Land oder Wälder.
 
-## Zwischentitel 11
+…[^art_2-1]
 
-## § 3 11 <a id="art-3"></a>
+[^art_2-1]: Der Zwischentitel «II. Fachkommission für Verkehr» und § 3 wurden durch die Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385), aufgehoben. 
 
-## III. Gebühren für den gesteigerten Gemeingebrauch und die Sondernutzung der Kantonsstrassen
+### § 3[^art_3-1] <a id="art-3"></a>
 
-### § 4 <a id="art-4"></a>
+4
 
-Gebühren für den gesteigerten Gemeingebrauch
+[^art_3-1]: Der Zwischentitel «II. Fachkommission für Verkehr» und § 3 wurden durch die Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385), aufgehoben. 
 
-## 1 Für die vorübergehende Beanspruchung von Kantonsstrassen ist eine Gebühr zu entrichten. Sie beträgt für
+## III. Gebühren für den gesteigerten Gemeingebrauch und die Sondernutzung der Kantonsstrassen 
 
-## a. Bauinstallationen, Bauarbeiten, Baracken, Container, Zelte und dergleichen Fr. 0.10 bis 0.40 pro m<sup>2</sup> und Tag, b. Informations- und Reklametafeln, Geschäftsauslagen, je nach Lage Fr. 20.– bis 100.– pro m<sup>2</sup> und Jahr, mindestens jedoch Fr. 20.–, c. Kehrichtcontainer Fr. 100.– bis 300.– pro Container und Jahr, d. Schaukästen Fr. 400.– bis 1400.– pro Jahr, e. Trottoirwirtschaften und Boulevardrestaurants, je nach Lage Fr. 20.– bis 80.– pro m<sup>2</sup> und Jahr, Dieser Ansatz gilt für eine Fläche bis zu 100 m<sup>2</sup>. Für zusätzlich genutzte m<sup>2</sup> beträgt die Gebühr 50 Prozent und ab 300 m<sup>2</sup> 25 Prozent des Ansatzes pro m<sup>2</sup> und Jahr.
+### 5
 
-## f. Verkaufsstände, je nach Lage Fr. 100.– bis 400.– pro m<sup>2</sup> und Jahr, g. Konzerte, Theater, Schaustellungen, Zirkusse und dergleichen 2–5 Prozent der Bruttoeinnahmen nach Abzug einer allfälligen Billettsteuer, h. alle übrigen Benutzungen von Kantonsstrassen, je nach Nutzungsintensität, Nutzungsdauer und wirtschaftlichem Vorteil für den Berechtigten Fr. 2.50 bis 10.– pro m<sup>2</sup> und Tag.
+#### § 4 <a id="art-4"></a>
 
-## 2 Der Benützungsgebühr liegt der Landesindex der Konsumentenpreise von 102,8 Punkten im Dezember 1995 (Basis Mai 1993 = 100 Punkte) zugrunde. Erhöht sich dieser Index um mehr als 5 Punkte, wird die Gebühr ab 1. Januar des folgenden Jahres entsprechend angepasst.
+#### § 5 <a id="art-5"></a>
 
-### § 5 <a id="art-5"></a>
+Gebühren für die Sondernutzung Für die dauernde Beanspruchung von Kantonsstrassen ist eine einmalige Gebühr zu leisten. Massgebend für die Berechnung ist der Quadratmeterpreis des Verkehrswerts des an die Kantonsstrasse anstossenden Grundstücks (Bezugswert). Die Gebühr beträgt a. in Untergeschossen pro m[^art_5-1] beanspruchter Fläche 10 Prozent des Bezugswertes pro Geschoss, b. in Erdgeschossen pro m[^art_5-2] beanspruchter Fläche 25 Prozent des Bezugswertes, c. in den übrigen Geschossen: für Erker pro m[^art_5-3] beanspruchter Fläche 12 Prozent des Bezugswertes pro Geschoss, für alle übrigen Bauteile und baulichen Anlagen pro m[^art_5-4] beanspruchter Fläche 4 Prozent des Bezugswertes pro Geschoss, d. für Spundwände, Baugrubenumfassungen, Pfähle, Anker, Mauern, Leitungen und dergleichen unter Niveau pro m[^art_5-5] beanspruchter Fläche 10 Prozent des Bezugswertes, insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
 
-Gebühren für die Sondernutzung
+[^art_5-1]: Die Gestaltung der Behindertenparkplätze richtet sich nach der Schweizer Norm SN 521 500 über behindertengerechtes Bauen. 
+[^art_5-2]: Die Gestaltung der Behindertenparkplätze richtet sich nach der Schweizer Norm SN 521 500 über behindertengerechtes Bauen. 
+[^art_5-3]: Die Gestaltung der Behindertenparkplätze richtet sich nach der Schweizer Norm SN 521 500 über behindertengerechtes Bauen. 
+[^art_5-4]: Die Gestaltung der Behindertenparkplätze richtet sich nach der Schweizer Norm SN 521 500 über behindertengerechtes Bauen. 
+[^art_5-5]: Die Gestaltung der Behindertenparkplätze richtet sich nach der Schweizer Norm SN 521 500 über behindertengerechtes Bauen. 
 
-## Für die dauernde Beanspruchung von Kantonsstrassen ist eine einmalige Gebühr zu leisten. Massgebend für die Berechnung ist der Quadratmeterpreis des Verkehrswerts des an die Kantonsstrasse anstossenden Grundstücks (Bezugswert). Die Gebühr beträgt
-
-## a. in Untergeschossen pro m<sup>2</sup> beanspruchter Fläche 10 Prozent des Bezugswertes pro Geschoss,
-
-## b. in Erdgeschossen pro m<sup>2</sup> beanspruchter Fläche 25 Prozent des Bezugswertes,
-
-## c. in den übrigen Geschossen:
-
-## für Erker pro m<sup>2</sup> beanspruchter Fläche 12 Prozent des Bezugswertes pro Geschoss,
-
-## für alle übrigen Bauteile und baulichen Anlagen pro m<sup>2</sup> beanspruchter Fläche 4 Prozent des Bezugswertes pro Geschoss,
-
-## d. für Spundwände, Baugrubenumfassungen, Pfähle, Anker, Mauern, Leitungen und dergleichen unter Niveau pro m<sup>2</sup> beanspruchter Fläche 10 Prozent des Bezugswertes,
-
-## insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
-
-### § 6 <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
 Verzicht und Befreiung
 
-## 1 Im Einzelfall kann die Gebühr erlassen oder herabgesetzt werden, wenn
+<sup>1</sup> Im Einzelfall kann die Gebühr erlassen oder herabgesetzt werden, wenn a. Nutzungsintensität und -dauer gering sind, oder b. dem Berechtigten nur ein unbedeutender wirtschaftlicher Vorteil erwächst, oder c. dadurch ein gemeinnütziger Zweck gefördert wird, oder d. ein überwiegendes öffentliches Interesse an der Beanspruchung des öffentlichen Grundes besteht.
 
-## a. Nutzungsintensität und -dauer gering sind, oder
-
-## b. dem Berechtigten nur ein unbedeutender wirtschaftlicher Vorteil erwächst, oder
-
-## c. dadurch ein gemeinnütziger Zweck gefördert wird, oder
-
-## d. ein überwiegendes öffentliches Interesse an der Beanspruchung des öffentlichen Grundes besteht.
-
-## 2 Für Vordächer, Dachvorsprünge und Isolationen gegen Wärmeverlust werden keine Gebühren erhoben.
+<sup>2</sup> Für Vordächer, Dachvorsprünge und Isolationen gegen Wärmeverlust werden keine Gebühren erhoben.
 
 ## IV. Parkplätze für Gehbehinderte
 
-## § 7 12 <a id="art-7"></a>
+### § 7[^art_7-1] <a id="art-7"></a>
 
-## 1 Auf öffentlichen Abstellflächen mit mehr als 40 Abstellplätzen ist pro 40 Abstellplätze mindestens ein Parkplatz für Gehbehinderte zu kennzeichnen. Nach Bedarf und Möglichkeit sind auch auf kleineren öffentlichen Abstellflächen Parkplätze für Gehbehinderte vorzusehen.
+6
 
-## 2 Die Gestaltung der Behindertenparkplätze richtet sich nach der Schweizer Norm SN 521500 über behindertengerechtes Bauen.
+[^art_7-1]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219), wurde die Sachüberschrift aufgehoben. 
 
 ## V. Staatsbeiträge
 
@@ -161,109 +125,87 @@ Verzicht und Befreiung
 
 Staatsbeiträge an Gemeindestrassen
 
-## 1 Der Regierungsrat legt die Staatsbeiträge an den Bau von Gemeindestrassen im Fall ausserordentlicher Naturereignisse fest.
+<sup>1</sup> Der Regierungsrat legt die Staatsbeiträge an den Bau von Gemeindestrassen im Fall ausserordentlicher Naturereignisse fest.
 
-## 2 Der Staatsbeitrag beträgt 10 bis 40 Prozent der Baukosten. Er richtet sich insbesondere nach den topographischen Verhältnissen, der Grösse des Schadens und den finanziellen Mitteln der Gemeinden und der Grundeigentümer.
+<sup>2</sup> Der Staatsbeitrag beträgt 10 bis 40 Prozent der Baukosten. Er richtet sich insbesondere nach den topographischen Verhältnissen, der Grösse des Schadens und den finanziellen Mitteln der Gemeinden und der Grundeigentümer.
 
-## 3 Ein Staatsbeitrag wird nur ausgerichtet, wenn die Baukosten mindestens 20000 Franken betragen.
+<sup>3</sup> Ein Staatsbeitrag wird nur ausgerichtet, wenn die Baukosten mindestens 20 000 Franken betragen.
 
-§ 8a 13         Anteil der Gemeinden aus der leistungsabhängigen Schwerverkehrsabgabe
+### § 8a[^art_8a-1] <a id="art-8a"></a>
 
-## 1 Der Anteil der Gemeinden aus der leistungsabhängigen Schwerverkehrsabgabe nach § 83b Absatz 4 des Strassengesetzes wird zu drei Vierteln nach deren Einwohnerzahl und zu einem Viertel nach deren Fläche auf die Einwohnergemeinden aufgeteilt.
+Beiträge aus Schwerverkehrsabgabe und Verkehrssteuer
 
-## 2 Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss den letzten Erhebungen der Dienststelle Statistik 13a des Kantons Luzern. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher Vermessung. 14 
+<sup>1</sup> Die Anteile der Gemeinden aus der leistungsabhängigen Schwerverkehrsabgabe und aus der Verkehrssteuer nach § 83a Absatz 1b und d des Strassengesetzes werden zu drei Vierteln nach ihrer Einwohnerzahl und zu einem Viertel nach ihrer Fläche auf die Gemeinden aufgeteilt.
 
-## 3 Die Dienststelle Statistik 13a des Kantons Luzern berechnet die Aufteilung des Gemeindeanteils auf die Gemeinden.
+<sup>2</sup> Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss kantonaler Statistik. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher Vermessung.
 
-## 4 Die Dienststelle Verkehr und Infrastruktur zahlt den Einwohnergemeinden ihre Anteile bis Ende März jenes
+<sup>3</sup> Die Dienststelle Verkehr und Infrastruktur zahlt den Gemeinden ihre Anteile gestützt auf den von der zentralen Statistikstelle errechneten Teiler bis Ende März jenes Jahres aus, in dem der Bund dem Kanton den ihm zufallenden Anteil aus der leistungsabhängigen Schwerverkehrsabgabe des vorangehenden Rechnungsjahres zuweist.
 
-## Jahres aus, in dem der Bund dem Kanton den Anteil aus dem vorangehenden Rechnungsjahr zuweist. 14
+[^art_8a-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 415).
 
 ## VI. Strassengenossenschaften
 
-## § 9 15 <a id="art-9"></a>
+### § 9[^art_9-1] <a id="art-9"></a>
 
-## 1 Die interessierten Grundeigentümer haben sich zu einer Genossenschaft nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (EGZGB) 16 zusammenzuschliessen, soweit es für den Bau und Unterhalt einer Güterstrasse oder einer Privatstrasse erforderlich ist. Kommt ein freiwilliger Zusammenschluss nicht zustande, beschliesst der Gemeinderat die Gründung einer Genossenschaft. 17 
+7
 
-## 2 Jedes beteiligte Grundstück ergibt eine Stimme. Sind mehrere beteiligte Grundstücke in einer Hand vereinigt, hat deren Eigentümer nur eine Stimme, sofern die Statuten nichts anderes vorsehen.
+<sup>2</sup> Jedes beteiligte Grundstück ergibt eine Stimme. Sind mehrere beteiligte Grundstücke in einer Hand vereinigt, hat deren Eigentümer nur eine Stimme, sofern die Statuten nichts anderes vorsehen.
 
-## 3 Die Genossenschaftsstatuten regeln das Nähere, insbesondere die Mitgliedschaft, die Organisation und die Finanzierung.
+<sup>3</sup> Die Genossenschaftsstatuten regeln das Nähere, insbesondere die Mitgliedschaft, die Organisation und die Finanzierung.
 
-## 4 Bis die Genossenschaft sich konstituiert hat, trifft der Gemeinderat die zur Erfüllung des Genossenschaftszweckes erforderlichen Massnahmen.
+<sup>4</sup> Bis die Genossenschaft sich konstituiert hat, trifft die Gemeinde die zur Erfüllung des Genossenschaftszweckes erforderlichen Massnahmen.<sup>20</sup>
 
-## VII. Planung und Projektierung 18
+[^art_9-1]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219), wurde die Sachüberschrift aufgehoben. 
+
+## VII. Planung und Projektierung<sup>21</sup>
 
 ### § 10 <a id="art-10"></a>
 
 Inhalt des Strassenprojektes
 
-## 1 Das Strassenprojekt hat zu enthalten:
+<sup>1</sup> Das Strassenprojekt hat zu enthalten: a. Übersichtsplan, b. Situationsplan, c. Längenprofil, d. Querprofile, e. Normalprofil.
 
-## a. Übersichtsplan,
+<sup>2</sup> Das Strassenprojekt hat nach Bedarf weitere Angaben zu umfassen, insbesondere: a. Enteignungsplan und Enteignungsverzeichnis, b. Baulinienplan, c. den technischen Bericht, d. Kostenvoranschlag, e. Entwässerungs- und Werkleitungsplan, f. Signalisations- und Markierungsplan, g. Bepflanzungs- und Ausstattungsplan, h. Massnahmen nach dem Umweltschutz- und dem Naturschutzrecht, i. Plan über die Kunstbauten.
 
-## b. Situationsplan,
+<sup>3</sup> Bei Kantonsstrassen holt die Dienststelle Verkehr und Infrastruktur vor der öffentlichen Auflage des Strassenprojektes oder vor der Einleitung des vereinfachten Projektbewilligungsverfahrens gemäss § 72 des Strassengesetzes die Stellungnahmen der betroffenen Gemeinden und der interessierten kantonalen Dienststellen ein.<sup>22</sup>
 
-## c. Längenprofil,
+<sup>20</sup> <sup>Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).</sup>
 
-## d. Querprofile,
+<sup>21</sup> <sup>Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).</sup>
 
-## e. Normalprofil.
+<sup>22</sup> <sup>Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).</sup> 8
 
-## 2 Das Strassenprojekt hat nach Bedarf weitere Angaben zu umfassen, insbesondere:
+### Kantonale Leit- oder Entscheidsbehörde
 
-## a. Enteignungsplan und Enteignungsverzeichnis,
+#### § 10a[^art_10a-1] <a id="art-10a"></a>
 
-## b. Baulinienplan,
+Kantonale Behörde im Sinn der §§ 66a Absatz 2b und 71b Absatz 2b des Strassengesetzes ist a. das Bau-, Umwelt- und Wirtschaftsdepartement, wenn der Entscheid der Gemeinde nach § 66 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1 des Strassengesetzes mit Bewilligungen oder Verfügungen mindestens eines Departementes zu koordinieren ist,[^art_10a-2] b. die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in den übrigen Fällen.
 
-## c. den technischen Bericht,
+[^art_10a-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+[^art_10a-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-## d. Kostenvoranschlag,
+### Koordination
 
-## e. Entwässerungs- und Werkleitungsplan,
+#### § 10b[^art_10b-1] <a id="art-10b"></a>
 
-## f. Signalisations- und Markierungsplan,
+Ist der Entscheid der Gemeinde nach § 66 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1 des Strassengesetzes mit weiteren Bewilligungen oder Verfügungen in der gleichen Sache zu koordinieren, finden die Vorschriften in § 65 der Planungs- und Bauverordnung vom 27. November 2001[^art_10b-2] sinngemäss Anwendung.
 
-## g. Bepflanzungs- und Ausstattungsplan,
+[^art_10b-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_10b-2]: SRL Nr. 736
 
-## h. Massnahmen nach dem Umweltschutz- und dem Naturschutzrecht,
+### Einsprachen
 
-## i. Plan über die Kunstbauten.
+#### § 10c[^art_10c-1] <a id="art-10c"></a>
 
-## 3 Bei Kantonsstrassen holt die Dienststelle Verkehr und Infrastruktur vor der öffentlichen Auflage des Strassenprojektes oder vor der Einleitung des vereinfachten Projektbewilligungsverfahrens gemäss § 72 des Strassengesetzes die Stellungnahmen der betroffenen Gemeinden und der interessierten kantonalen Dienststellen ein. 19 
+Die Bewilligungsbehörde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.
 
-§ 10a 20       Kantonale Leit- oder Entscheidsbehörde
+[^art_10c-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
-## Kantonale Behörde im Sinn der §§ 66a Absatz 2b und 71b Absatz 2b des Strassengesetzes ist
+### 9
 
-## a. das Bau-, Umwelt- und Wirtschaftsdepartement, wenn der Entscheid des Gemeinderates nach § 66 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1 des Strassengesetzes mit Bewilligungen oder Verfügungen mindestens eines Departementes zu koordinieren ist,
+#### § 10d[^art_10d-1] <a id="art-10d"></a>
 
-## b. die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in den übrigen Fällen.
-
-§ 10b 21       Koordination
-
-## Ist der Entscheid des Gemeinderates nach § 66 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1 des Strassengesetzes mit weiteren Bewilligungen oder Verfügungen in der gleichen Sache zu koordinieren, finden die Vorschriften in § 65 der Planungs- und Bauverordnung vom 27. November 2001 22 sinngemäss Anwendung.
-
-§ 10c 23       Einsprachen
-
-## Die Bewilligungsbehörde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.
-
-§ 10d 24       Vereinfachtes Projektbewilligungsverfahren
-
-## 1 Wenn keine wesentlichen öffentlichen oder privaten Interessen dagegen sprechen, kann im vereinfachten Projektbewilligungsverfahren nach § 72 des Strassengesetzes entschieden werden über
-
-## a. örtlich begrenzte Strassenprojekte mit wenigen, eindeutig bestimmbaren Betroffenen,
-
-## b. Strassenprojekte, die das äussere Erscheinungsbild nicht wesentlich verändern und sich nur unerheblich auf Raum und Umwelt auswirken,
-
-## c. zeitlich befristete Strassenprojekte,
-
-## d. Strassenprojekte mit Baukosten bis 200000 Franken,
-
-## e. andere Strassenprojekte, wenn sich dies bei der Prüfung im Einzelfall rechtfertigt.
-
-## 2 Sind neben der Projektbewilligung nach dem Strassengesetz in der gleichen Sache weitere Bewilligungen
-
-## oder Verfügungen erforderlich und gebieten es die Grundsätze der Koordination, ist auch für die in Absatz 1 angeführten Strassenprojekte ein ordentliches Projektbewilligungsverfahren durchzuführen.
+[^art_10d-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
 ## VIII. Technische Vorschriften
 
@@ -271,240 +213,121 @@ Inhalt des Strassenprojektes
 
 Regeln der Strassenbautechnik
 
-## 1 Beim Bau und Unterhalt der Strassen sind die anerkannten Regeln der Strassenbautechnik zu beachten.
+<sup>1</sup> Beim Bau und Unterhalt der Strassen sind die anerkannten Regeln der Strassenbautechnik zu beachten.
 
-## 2 Von den Regeln, insbesondere den Normen der Vereinigung Schweizerischer Strassenfachleute (VSS), kann im Sinn einfacherer und kostengünstigerer Standards abgewichen werden, wenn die Verhältnisse es zulassen.
+<sup>2</sup> Von den Regeln, insbesondere den Normen der Vereinigung Schweizerischer Strassenfachleute (VSS), kann im Sinn einfacherer und kostengünstigerer Standards abgewichen werden, wenn die Verhältnisse es zulassen.
 
 ### § 12 <a id="art-12"></a>
 
 Lichtraumprofil
 
-## 1 Das Lichtraumprofil wird bestimmt durch die lichte Höhe und die lichte Breite.
+<sup>1</sup> Das Lichtraumprofil wird bestimmt durch die lichte Höhe und die lichte Breite.
 
-## 2 Die Bemessung des Lichtraumprofils richtet sich nach den Normen der Vereinigung Schweizerischer Strassenfachleute (VSS).
+<sup>2</sup> Die Bemessung des Lichtraumprofils richtet sich nach den Normen der Vereinigung Schweizerischer Strassenfachleute (VSS).
 
-## 3 Die Strassenverwaltungsbehörde kann Ausnahmen gestatten, wenn die Verkehrssicherheit nicht beeinträchtigt wird.
+<sup>3</sup> Die Strassenverwaltungsbehörde kann Ausnahmen gestatten, wenn die Verkehrssicherheit nicht beeinträchtigt wird.
 
-## IX. Übertragung von Aufgaben beim Bau von Kantonsstrassen an die Gemeinden
+## IX. Übertragung von Aufgaben beim Bau von Kantonsstrassen[^ix_übertragung_von_aufgaben_beim_bau-1] 
 
-## § 13 25 <a id="art-13"></a>
+[^ix_übertragung_von_aufgaben_beim_bau-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 415).
 
-## 1 Die Übertragung bestimmter Aufgaben beim Bau von Kantonsstrassen an eine Gemeinde setzt voraus, dass das Bauvorhaben im Bauprogramm gemäss § 45 des Strassengesetzes aufgeführt ist oder einer Sammelrubrik zugeordnet werden kann.
+### § 13[^art_13-1] <a id="art-13"></a>
 
-## 2 Die Gemeinde hat das Bauvorhaben der Dienststelle Verkehr und Infrastruktur zur Prüfung vorzulegen. Nach deren Zustimmung kann die Gemeinde dem Regierungsrat das Gesuch um Übertragung bestimmter Aufgaben beim Bau von Kantonsstrassen einreichen. Mit dem Gesuch ist die Finanzierung des Strassenprojektes durch die Gemeinde aufzuzeigen. Das Projekt hat den für den Bau von Kantonsstrassen geltenden Anforderungen zu entsprechen.
+10
 
-## 3 Für den Baubeschluss gilt § 46 des Strassengesetzes. Das Projektbewilligungsverfahren richtet sich nach den §§ 67–71 und 72 des Strassengesetzes.
+[^art_13-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 415).
 
-## X. Nationalstrassen 26
+## X. Nationalstrassen[^x_nationalstrassen31-1]
 
-§ 13a 27       Eigentum
+[^x_nationalstrassen31-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
-## Die Nationalstrassen stehen im Eigentum des Kantons.
+### § 13a[^art_13a-1] <a id="art-13a"></a>
 
-§ 13b 28       Bauliche Massnahmen innerhalb von Projektierungszonen
+[^art_13a-1]: Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 415).
 
-## 1 Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 1989 29 , im Strassengesetz, im Weggesetz vom 23. Oktober 1990 30 oder im Wasserbaugesetz vom 30. Januar 1979 31 sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht unterstellten Verfügungen über das Grundeigentum.
+### § 13b[^art_13b-1] <a id="art-13b"></a>
 
-## 2 Bei widerrechtlichen baulichen Massnahmen innerhalb der Projektierungszonen sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 32 für die Wiederherstellung des rechtmässigen Zustandes.
+Bauliche Massnahmen innerhalb von Projektierungszonen
 
-§ 13c 33       Generelle Projekte
+<sup>1</sup> Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 1989[^art_13b-2], im Strassengesetz, im Weggesetz vom 23. Oktober 1990[^art_13b-3] oder im Wasserbaugesetz vom 30. Januar 1979[^art_13b-4] sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht unterstellten Verfügungen über das Grundeigentum.
 
-## 1 Die Gemeinden haben das generelle Projekt während 30 Tagen öffentlich aufzulegen. Die Auflage ist öffentlich bekannt zu machen. Den betroffenen Grundeigentümerinnen und -eigentümern ist Gelegenheit zu geben, sich während der Auflagefrist vernehmen zu lassen.
+<sup>2</sup> Bei widerrechtlichen baulichen Massnahmen innerhalb der Projektierungszonen sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_13b-5] für die Wiederherstellung des rechtmässigen Zustandes.
 
-## 2 Die Gemeinden nehmen innert 30 Tagen seit Ablauf der Auflagefrist unter Berücksichtigung des Ergebnisses des Vernehmlassungsverfahrens zum generellen Projekt Stellung.
+[^art_13b-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+[^art_13b-2]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_13b-3]: SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_13b-4]: SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_13b-5]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## 3 Der Regierungsrat unterbreitet seine Vorschläge unter Beilage der Stellungnahmen der Gemeinden dem zuständigen Bundesamt.
+### 11
 
-§ 13d 34       Bauliche Massnahmen innerhalb von Nationalstrassenbaulinien
+#### § 13c[^art_13c-1] <a id="art-13c"></a>
 
-## 1 Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Nationalstrassenbaulinien finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz, im Strassengesetz, im Weggesetz oder im Wasserbaugesetz sinngemäss Anwendung.
+[^art_13c-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
-## 2 Bei widerrechtlichen baulichen Massnahmen innerhalb der Nationalstrassenbaulinien sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustandes.
+### Bauliche Massnahmen innerhalb von Nationalstrassenbaulinien
 
-§ 13e 35       Landerwerb
+#### § 13d[^art_13d-1] <a id="art-13d"></a>
 
-## 1 Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben, soweit eine Einigung über angemessene Erwerbsbedingungen erzielt werden kann. Die Dienststelle Immobilien 35a arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
+<sup>1</sup> Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Nationalstrassenbaulinien finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz, im Strassengesetz, im Weggesetz oder im Wasserbaugesetz sinngemäss Anwendung.
 
-## 2 Verfügt der Regierungsrat die Durchführung eines Landumlegungsverfahrens (Art. 36 des Bundesgesetzes über die Nationalstrassen), finden in Ergänzung zu den bundesrechtlichen Vorschriften die §§ 86 ff. des
+<sup>2</sup> Bei widerrechtlichen baulichen Massnahmen innerhalb der Nationalstrassenbaulinien sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustandes.
 
-## Planungs- und Baugesetzes zur Landumlegung sinngemäss Anwendung. Die Dienststelle Verkehr und Infrastruktur nimmt die im Planungs- und Baugesetz dem Gemeinderat übertragenen Aufgaben und Befugnisse wahr.
+[^art_13d-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
-## 3 Sofern das für den Bau der Nationalstrassen erforderliche Land weder freihändig noch im Landumlegungsverfahren erworben werden kann, ist es zu enteignen.
+### Landerwerb
 
-§ 13f 36        Unterhalt, Betrieb
+#### § 13e[^art_13e-1] <a id="art-13e"></a>
 
-## 1 Der Regierungsrat kann zur Gewährleistung eines raschen und wirtschaftlichen Einsatzes der vorhandenen Unterhalts- und Betriebsmittel mit andern Kantonen Vereinbarungen treffen.
+<sup>1</sup> Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben, soweit eine Einigung über angemessene Erwerbsbedingungen erzielt werden kann. Die Dienststelle Immobilien[^art_13e-2] arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
 
-## 2 Für das Verfahren zur Bewilligung von baulichen Umgestaltungen im Bereich der Nationalstrassen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz, im Strassengesetz, im Weggesetz oder im Wasserbaugesetz sinngemäss Anwendung. Die Bau- oder Projektbewilligung bedarf der Genehmigung des zuständigen Bundesamtes.
+<sup>2</sup> Verfügt der Regierungsrat die Durchführung eines Landumlegungsverfahrens (Art. 36 des Bundesgesetzes über die Nationalstrassen), finden in Ergänzung zu den bundesrechtlichen Vorschriften die §§ 86 ff. des Planungs- und Baugesetzes zur Landumlegung sinngemäss Anwendung. Die Dienststelle Verkehr und Infrastruktur nimmt die im Planungs- und Baugesetz der Gemeinde übertragenen Aufgaben und Befugnisse wahr.[^art_13e-3]
 
-## 3 Bei widerrechtlichen baulichen Umgestaltungen im Bereich der Nationalstrassen sorgt die Behörde, die dafür nach den in Absatz 2 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustandes.
+<sup>3</sup> Sofern das für den Bau der Nationalstrassen erforderliche Land weder freihändig noch im Landumlegungsverfahren erworben werden kann, ist es zu enteignen.
 
-§ 13g 37       Nebenanlagen
+[^art_13e-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+[^art_13e-2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt. 
+[^art_13e-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-## 1 Für den Bau, die Erweiterung und den Betrieb von Nebenanlagen auf Strassengebiet (Tankstellen, Versorgungs-, Verpflegungs- und Beherbergungsbetriebe sowie die dazugehörigen Parkplätze) bedarf es einer Konzession des Regierungsrates.
+#### § 13f[^art_13f-1] <a id="art-13f"></a>
 
-## 2 In der Konzessionsurkunde sind die erforderlichen Bedingungen und Auflagen sowie die Konzessionsgebühren festzulegen.
+[^art_13f-1]: Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 415). 
 
-§ 13h 38       Ergänzendes Recht
+#### § 13g[^art_13g-1] <a id="art-13g"></a>
 
-## Soweit dem Bundesgesetz über die Nationalstrassen, den Ausführungsvorschriften des Bundes und dieser Verordnung keine Bestimmung entnommen werden kann, findet das Strassengesetz sinngemäss Anwendung.
+12
+
+[^art_13g-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
+
+#### § 13h[^art_13h-1] <a id="art-13h"></a>
+
+Ergänzendes Recht Soweit dem Bundesgesetz über die Nationalstrassen, den Ausführungsvorschriften des Bundes und dieser Verordnung keine Bestimmung entnommen werden kann, findet das Strassengesetz sinngemäss Anwendung.
+
+[^art_13h-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
 
 ## XI. Schlussbestimmungen
 
 ### § 14 <a id="art-14"></a>
 
-Aufhebung von Erlassen
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Festlegung der Kantonsstrassen I. und II. Klasse und der Gemeindestrassen I. Klasse in der Stadt Luzern sowie die Staatsbeiträge an die Unterhaltskosten dieser Strassen vom 7. Juli 1987[^art_14-1], b. Beschluss über die Neufestlegung des Netzes der Gemeindestrassen vom 12. Juni 1967[^art_14-2].
 
-## Folgende Erlasse werden aufgehoben:
-
-## a. Verordnung über die Festlegung der Kantonsstrassen I. und II. Klasse und der Gemeindestrassen I. Klasse in der Stadt Luzern sowie die Staatsbeiträge an die Unterhaltskosten dieser Strassen vom 7. Juli 1987
-
-39  ,
-
-## b. Beschluss über die Neufestlegung des Netzes der Gemeindestrassen vom 12. Juni 1967 40 .
+[^art_14-1]: G 1987 173 (SRL Nr. 756a)
+[^art_14-2]: V XVII 353 (SRL Nr. 757)
 
 ### § 15 <a id="art-15"></a>
 
-Änderung von Erlassen
+13
 
-## Folgende Erlasse werden geändert:
+b. Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 1969<sup>50</sup>
 
-## a. Umweltschutzverordnung vom 29. September 1989 41
-
-## § 16 Unterabsatz c <a id="art-16"></a>
-
-## c. erlässt die nötigen Weisungen für die Einreichung und Behandlung von Gesuchen der Strassenverwaltungsbehörde um Übernahme der Kosten bei Emissionsbegrenzungen und Sanierungen der Strassenverkehrsanlagen gemäss § 21 EGUSG 42 .
-
-## § 46 Absatz 2 <a id="art-46"></a>
-
-## 2 Die Strassenverwaltungsbehörde nimmt die Aufgaben im Zusammenhang mit der Verwendung von Auftaumitteln im öffentlichen Winterdienst wahr. Sie erstellt für öffentliche Strassen, Wege und Plätze Routenverzeichnisse, in denen festgehalten wird, wo Auftaumittel verwendet werden dürfen und wie sie auszubringen sind. Die Routenverzeichnisse sind dem Baudepartement einzureichen.
-
-## b. Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeter-verordnung) vom 16. Oktober 1969 43 
-
-### § 2 Beiträge an private Werke <a id="art-2"></a>
-
-## Für die Verteilung der Kosten privater Werke (Privatstrassen und private Güterstrassen im Sinn des Strassengesetzes, private Anlagen im Sinn der Bodenverbesserungsverordnung) auf die interessierten Grundeigentümer können die zuständigen Instanzen die Vorschriften dieser Verordnung ganz oder teilweise anwendbar erklären, sofern für die Kostenpflicht eine gesetzliche Grundlage gegeben ist oder das Einverständnis aller Eigentümer der beitragspflichtigen Grundstücke vorliegt.
+§ 2 Beiträge an private Werke Für die Verteilung der Kosten privater Werke (Privatstrassen und private Güterstrassen im Sinn des Strassengesetzes, private Anlagen im Sinn der Bodenverbesserungsverordnung) auf die interessierten Grundeigentümer können die zuständigen Instanzen die Vorschriften dieser Verordnung ganz oder teilweise anwendbar erklären, sofern für die Kostenpflicht eine gesetzliche Grundlage gegeben ist oder das Einverständnis aller Eigentümer der beitragspflichtigen Grundstücke vorliegt.
 
 ### § 16 <a id="art-16"></a>
 
-Inkrafttreten
+Inkrafttreten Die Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft. Sie ist zu veröffentlichen.
 
-## Die Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft. Sie ist zu veröffentlichen.
+Luzern, 19. Januar 1996
 
-## Luzern, 19. Januar 1996
+Im Namen des Regierungsrates Der Schultheiss: Fellmann Der Staatsschreiber: Baumeler
 
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Fellmann
-
-## Der Staatsschreiber: Baumeler
-
-\* K 1996 163 und G 1996 19; Abkürzung StrV. Fassung des Titels gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-1 SR 725.11
-
-2 SRL Nr. 755
-
-3 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-4 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-5 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-6 SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-7 SR 725.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-8 SR 725.111. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-9 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-10 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-11 Der Zwischentitel «II. Fachkommission für Verkehr» und § 3 wurden durch die Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385), aufgehoben.
-
-12 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219), wurde die Sachüberschrift aufgehoben.
-
-13 Eingefügt durch Änderung vom 16. April 2002, in Kraft seit dem 1. Januar 2002 (G 2002 104).
-
-13a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
-
-14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-15 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219), wurde die Sachüberschrift aufgehoben.
-
-16 SRL Nr. 200
-
-17 Fassung gemäss Änderung vom 25. September 2001, in Kraft seit dem 1. Januar 2002 (G 2001 469).
-
-18 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-19 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-20 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-21 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-22 SRL Nr. 736
-
-23 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-24 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-25 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-26 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-27 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-28 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-29 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-30 SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-31 SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 32 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-33 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-34 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-35 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-35a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
-
-36 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-37 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-38 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 219).
-
-39 G 1987 173 (SRL Nr. 756a)
-
-40 V XVII 353 (SRL Nr. 757)
-
-41 SRL Nr. 701
-
-42 SRL Nr. 700a
-
-43 SRL Nr. 732
-
-## Ausgabe vom 1. Januar 1998
-
-## Skizzen des Bau- und Verkehrsdepartementes zur Erläuterung des Strassengesetzes (StrG) vom 21. März 1995 (SRL Nr. 755) und der Strassenverordnung (StrV) vom 19. Januar 1996 (SRL Nr. 756)
-
-## Beilage zu SRL Nrn. 755 und 756
-
-Die Erläuterungsskizzen sind nicht Bestandteil des Strassengesetzes und haben keine Rechtskraft Tabelle der Änderungen der Strassenverordnung vom 19. Januar 1996 (G 1996 19)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 25. 9. 01 | — | G 2001 469 | § 9 | geändert |
-| 2. | Planungs- und | 27. 11. 01 | — | G 2001 385 | Titel vor § 3; § 3 | aufgehoben |
-| Bauverordnung | Ingress | geändert |
-| 3. | Änderung | 16. 4. 02 | — | G 2002 104 | § 8a | eingefügt |
-| 4. | Änderung | 23. 3. 04 | — | G 2004 219 | Erlasstitel, Ingress, Titel | geändert |
-
-vor § 1; §§ 1, 7, 8a, 9; Titel vor § 10; §§ 10, 13 Titel nach § 1; §§ 1a, eingefügt 10a–10d; Titel nach § 13; §§ 13a–13h
+<sup>50</sup> <sup>SRL Nr. 732</sup>
