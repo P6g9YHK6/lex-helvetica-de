@@ -3,7 +3,7 @@ canton: "LU"
 nr: "887"
 title: "Beschluss über die Leistungen der Luzerner Familienausgleichskasse für Selbständigerwerbende und über die Beiträge der Bezüger"
 link: "https://www.lexfind.ch/fe/de/tol/10982"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Anderes"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -33,7 +33,7 @@ b.   eine monatliche Kinderzulage von 200 Franken bis zum vollendeten 12. Alters
 
 c.    eine monatliche Kinderzulage von 210 Franken vom 12. bis zum vollendeten 16. Altersjahr,
 
-d.   eine monatliche Ausbildungszulage von 230 Franken vom 16. bis zum vollendeten 25. Altersjahr.
+d.   eine monatliche Ausbildungszulage von 250 Franken vom 16. bis zum vollendeten 25. Altersjahr <sup>2</sup>  .
 
 II.
 
@@ -41,7 +41,7 @@ Der Beitrag der Bezüger an die Luzerner Familienausgleichskasse für Selbständ
 
 III.
 
-Der Beschluss ersetzt den Beschluss über die Leistungen der Luzerner Familienausgleichskasse für Selbständigerwerbende und über die Beiträge der Bezüger vom 10. Januar 1995 <sup>2</sup>  .
+Der Beschluss ersetzt den Beschluss über die Leistungen der Luzerner Familienausgleichskasse für Selbständigerwerbende und über die Beiträge der Bezüger vom 10. Januar 1995 <sup>3</sup>  .
 
 IV.
 
@@ -55,4 +55,12 @@ Der Staatsschreiber: Viktor Baumeler * G 2005 498
 
 1 SRL Nr. 885
 
-2 G 1995 18 (SRL Nr. 887)
+2 Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 327).
+
+3 G 1995 18 (SRL Nr. 887) Tabelle der Änderungen des Beschlusses über die Leistungen der Luzerner Familienausgleichskasse für Selbständigerwerbende und über die Beiträge der Bezüger vom 13. Dezember 2005 (G 2005 498)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 13. 11. 07 | — | G 2007 327 | Teil I | geändert |

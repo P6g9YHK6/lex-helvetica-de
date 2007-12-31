@@ -4,7 +4,7 @@ nr: "770"
 title: "Wassernutzungs- und Wasserversorgungsgesetz"
 short: "WNVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/770"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2003-01-20"
 in_force_since: "2005-01-01"
@@ -85,6 +85,8 @@ source_format: "pdf"
 
 ### 4 Sie können ihre Aufgaben und die daraus fliessenden Befugnisse ganz oder teilweise Dritten übertragen.
 
+### 5 Sofern die Gemeinden in ihren rechtsetzenden Erlassen nichts anderes geregelt haben, ist die zuständige Stelle der Gemeinde der Gemeinderat. 2 
+
 ## II. Nutzung des Wassers
 
 ### 1. Gemeingebrauch
@@ -119,7 +121,7 @@ source_format: "pdf"
 
 ### 5 Vorbehalten bleiben
 
-## a. die Nutzung von Quellwasser nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 2 ,
+## a. die Nutzung von Quellwasser nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 3 ,
 
 ## b. die Nutzungen nach den §§ 55 ff.
 
@@ -149,15 +151,15 @@ source_format: "pdf"
 
 ### 2 Das Departement prüft, ob die Gesuchsunterlagen für die Beurteilung genügen. Der Regierungsrat regelt das Nähere.
 
-### 3 Das Konzessionsverfahren ist mit den übrigen Verfahren, namentlich dem Bewilligungsverfahren für Bauten und Anlagen nach dem Planungs- und Baugesetz vom 7. März 1989 3 , zu koordinieren.
+### 3 Das Konzessionsverfahren ist mit den übrigen Verfahren, namentlich dem Bewilligungsverfahren für Bauten und Anlagen nach dem Planungs- und Baugesetz vom 7. März 1989 4 , zu koordinieren.
 
 #### § 11 Anhörung und Auflage <a id="art-11"></a>
 
-### 1 Das Departement holt zum Konzessionsgesuch Stellungnahmen der betroffenen Gemeinde und der interessierten kantonalen Amtsstellen ein.
+### 1 Das Departement holt zum Konzessionsgesuch Stellungnahmen der betroffenen Gemeinde und der interessierten kantonalen Stellen ein. 5 
 
 ### 2 Weitere Gemeinden oder Kantone sind anzuhören, wenn deren Interessen an der Wassernutzung wesentlich berührt werden.
 
-### 3 Das Gesuch mit den Unterlagen ist während 30 Tagen auf der Gemeindeverwaltung zur Einsicht aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeiten hinzuweisen.
+### 3 Das Gesuch mit den Unterlagen ist während 30 Tagen zur Einsicht aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeiten hinzuweisen. 5 
 
 #### § 12 Planungszone <a id="art-12"></a>
 
@@ -165,13 +167,15 @@ source_format: "pdf"
 
 ### 2 Innerhalb des betroffenen Gebiets darf nichts unternommen werden, was den Nutzungszweck beeinträchtigen könnte.
 
-### 3 Die Bestimmungen der §§ 83 und 84 des Planungs- und Baugesetzes über die Geltungsdauer der Planungszone und das Verfahren sind sinngemäss anwendbar.
+### 3 Die Bestimmungen der §§ 83 und 84 des Planungs- und Baugesetzes über die Geltungsdauer der
 
-#### § 13 Einsprachen <a id="art-13"></a>
+## Planungszone und das Verfahren sind sinngemäss anwendbar.
 
-### 1 Einsprachen sind während der Auflagefrist schriftlich beim Gemeinderat einzureichen. Sie haben einen Antrag und eine Begründung zu enthalten. Vorzubringen sind auch Einwendungen gegen die Erteilung des Enteignungsrechts.
+§ 13 6          Einsprachen
 
-### 2 Der Gemeinderat leitet die Einsprachen mit seiner Stellungnahme an das zuständige Departement weiter.
+### 1 Einsprachen sind mit einem Antrag und dessen Begründung während der Auflagefrist schriftlich bei der in der öffentlichen Bekanntmachung angegebenen Stelle einzureichen. Vorzubringen sind auch Einwendungen gegen die Erteilung des Enteignungsrechts.
+
+### 2 Die Gemeinde leitet die Einsprachen mit ihrer Stellungnahme an das zuständige Departement weiter.
 
 #### § 14 Erteilung der Konzession <a id="art-14"></a>
 
@@ -185,7 +189,7 @@ source_format: "pdf"
 
 ## c. bei einer Wasserentnahme der Bedarf an der Nutzung des Wassers ausgewiesen ist.
 
-### 3 Mit der Erteilung der Konzession ist zugleich über alle weiteren in der gleichen Sache erforderlichen Bewilligungen kantonaler Behörden zu entscheiden, einschliesslich des Erlasses von Schutzzonen nach dem Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991 4 . Ausnahmsweise kann das Verfahren so aufgeteilt werden, dass eine Konzession vor den weiteren Bewilligungen erteilt wird, wobei diese ausdrücklich vorzubehalten sind.
+### 3 Mit der Erteilung der Konzession ist zugleich über alle weiteren in der gleichen Sache erforderlichen Bewilligungen kantonaler Behörden zu entscheiden, einschliesslich des Erlasses von Schutzzonen nach dem Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991 7 . Ausnahmsweise kann das Verfahren so aufgeteilt werden, dass eine Konzession vor den weiteren Bewilligungen erteilt wird, wobei diese ausdrücklich vorzubehalten sind.
 
 ### 4 Der Regierungsrat regelt das Nähere in der Verordnung.
 
@@ -201,7 +205,9 @@ source_format: "pdf"
 
 ### § 17 Duldungspflichten des Konzessionärs oder der Konzessionärin <a id="art-17"></a>
 
-### 1 Zur Verhinderung oder Beseitigung von Schäden oder Gefahren kann die zuständige Behörde jederzeit die erforderlichen Massnahmen treffen.
+### 1 Zur Verhinderung oder Beseitigung von Schäden oder Gefahren kann die zuständige Behörde jederzeit die
+
+## erforderlichen Massnahmen treffen.
 
 ### 2 Der Konzessionär oder die Konzessionärin hat insbesondere entschädigungslos hinzunehmen:
 
@@ -271,7 +277,7 @@ source_format: "pdf"
 
 ### § 25 Ergänzende Anwendung <a id="art-25"></a>
 
-## Die Ausnützung der Wasserkraft richtet sich ergänzend nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916 5 .
+## Die Ausnützung der Wasserkraft richtet sich ergänzend nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916 8 .
 
 ### 5. Gebühren
 
@@ -317,9 +323,7 @@ source_format: "pdf"
 
 ## § 30 <a id="art-30"></a>
 
-### 1 Die Nutzung des Wassers privater Gewässer bedarf der Bewilligung der zuständigen Behörde, wenn die
-
-## Nutzung das Ausmass des Gemeingebrauchs (§ 6) übersteigt.
+### 1 Die Nutzung des Wassers privater Gewässer bedarf der Bewilligung der zuständigen Behörde, wenn die Nutzung das Ausmass des Gemeingebrauchs (§ 6) übersteigt.
 
 ### 2 Die Bewilligung wird erteilt, wenn die Wassernutzung den öffentlich-rechtlichen Vorschriften entspricht und die Interessen an den zu- und ableitenden öffentlichen Gewässern gewahrt bleiben.
 
@@ -337,7 +341,7 @@ source_format: "pdf"
 
 #### § 32 Versorgungsumfang <a id="art-32"></a>
 
-### 1 Die Versorgung ist innerhalb der Bauzonen im Sinn des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 6 zu erfüllen.
+### 1 Die Versorgung ist innerhalb der Bauzonen im Sinn des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 9 zu erfüllen.
 
 ### 2 Sie kann auch ausserhalb der Bauzonen vorgesehen werden, soweit dies mit verhältnismässigem Aufwand möglich ist.
 
@@ -377,7 +381,7 @@ source_format: "pdf"
 
 ### 2 Durchleitungsrechte sind rechtlich zu sichern. Der Regierungsrat kann das Enteignungsrecht erteilen.
 
-### 3 Der Brandschutz durch Hydrantenanlagen oder andere Löscheinrichtungen richtet sich nach dem Gesetz über den Feuerschutz vom 5. November 1957 7 .
+### 3 Der Brandschutz durch Hydrantenanlagen oder andere Löscheinrichtungen richtet sich nach dem Gesetz über den Feuerschutz vom 5. November 1957 10 .
 
 #### § 38 Betrieb der Wasserversorgung <a id="art-38"></a>
 
@@ -407,7 +411,7 @@ source_format: "pdf"
 
 #### § 40 Wasserversorgung durch Dritte <a id="art-40"></a>
 
-### 1 Wird die Wasserversorgung einem öffentlich- oder privatrechtlich organisierten Versorgungsträger übertragen, erfüllt dieser die Aufgaben, die in einem Reglement, einem Entscheid des Gemeinderates oder einem Vertrag umschrieben sind.
+### 1 Wird die Wasserversorgung einem öffentlich- oder privatrechtlich organisierten Versorgungsträger übertragen, erfüllt dieser die Aufgaben, die in einem Reglement, einem Entscheid der Gemeinde oder einem Vertrag umschrieben sind. 11 
 
 ### 2 Mit der Übertragung sind mindestens zu bestimmen:
 
@@ -423,13 +427,13 @@ source_format: "pdf"
 
 ### 3 Mit der Übertragung gehen die hoheitlichen Befugnisse auf den Versorgungsträger über.
 
-### 4 Die Aufsicht verbleibt beim Gemeinderat. Er hat, falls nötig, Massnahmen zur Sicherstellung der Wasserversorgung anzuordnen.
+### 4 Die Aufsicht verbleibt bei der Gemeinde. Sie hat, falls nötig, Massnahmen zur Sicherstellung der Wasserversorgung anzuordnen. 11 
 
-### 5 Bestehen in einer Gemeinde mehrere Versorgungsträger, obliegt dem Gemeinderat die Koordination. Wo es das öffentliche Interesse erfordert, sorgt er dafür, dass gemeinsame Anlagen erstellt und betrieben werden. Der Regierungsrat kann das Enteignungsrecht erteilen.
+### 5 Bestehen in einer Gemeinde mehrere Versorgungsträger, obliegt ihr die Koordination. Wo es das öffentliche Interesse erfordert, sorgt sie dafür, dass gemeinsame Anlagen erstellt und betrieben werden. Der Regierungsrat kann das Enteignungsrecht erteilen. 11 
 
-### 6 Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004 7a und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962
+### 6 Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004 12 und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962
 
-7b  . 8
+13  . 14
 
 ### 3. Aufgaben des Kantons
 
@@ -451,11 +455,11 @@ source_format: "pdf"
 
 ## IV. Notsituationen
 
-### § 43 Wassermangel und aussergewöhnliche Trockenheit <a id="art-43"></a>
+§ 43 15         Wassermangel und aussergewöhnliche Trockenheit
 
-### 1 Bei Wassermangel und aussergewöhnlicher Trockenheit treffen die zuständigen kantonalen und kommunalen Behörden die notwendigen Massnahmen.
+### 1 Bei Wassermangel und aussergewöhnlicher Trockenheit treffen die zuständigen kantonalen und kommunalen Stellen die notwendigen Massnahmen.
 
-### 2 Die Behörde kann insbesondere
+### 2 Diese Stellen können insbesondere
 
 ## a. die Wasserentnahme einschränken,
 
@@ -485,7 +489,7 @@ source_format: "pdf"
 
 ### 3 Das zuständige Departement entscheidet im Streitfall.
 
-### 4 Im Übrigen gilt das Enteignungsgesetz vom 29. Juni 1970 9 .
+### 4 Im Übrigen gilt das Enteignungsgesetz vom 29. Juni 1970 16 .
 
 #### § 46 Datenerhebung und Zutritt zu den Bauten und Anlagen <a id="art-46"></a>
 
@@ -505,13 +509,11 @@ source_format: "pdf"
 
 ### 1 Wer gegen eine gestützt auf dieses Gesetz erlassene Verfügung verstösst oder eine Bedingung oder Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
 
-### 2 Die zuständige kantonale oder kommunale Behörde sorgt nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 10 für die Wiederherstellung des gesetzmässigen Zustands.
+### 2 Die zuständige kantonale oder kommunale Stelle sorgt nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 17 für die Wiederherstellung des gesetzmässigen Zustands. 18 
 
 #### § 49 Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen <a id="art-49"></a>
 
-### 1 Zum Vollzug dieses Gesetzes und der gestützt darauf erlassenen Bestimmungen kann die zuständige Behörde ihre Massnahmen, Auflagen und Bedingungen auf Kosten des oder der Berechtigten als öffentlich-
-
-## rechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.
+### 1 Zum Vollzug dieses Gesetzes und der gestützt darauf erlassenen Bestimmungen kann die zuständige Behörde ihre Massnahmen, Auflagen und Bedingungen auf Kosten des oder der Berechtigten als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.
 
 ### 2 Die zuständige Behörde hat die öffentlich-rechtlichen Eigentumsbeschränkungen aufzuheben und im Grundbuch löschen zu lassen, wenn die Voraussetzungen weggefallen sind.
 
@@ -521,7 +523,7 @@ source_format: "pdf"
 
 ### § 51 Strafen <a id="art-51"></a>
 
-### 1 Mit Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich 10a
+### 1 Mit Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich 19
 
 ## a. Verfügungen, die gestützt auf dieses Gesetz erlassen werden, nicht befolgt,
 
@@ -541,7 +543,7 @@ source_format: "pdf"
 
 ### 1 Die kantonalen Behörden erheben für besondere Dienstleistungen (Stellungnahmen, Auskünfte usw.) und Entscheide Gebühren gemäss der kantonalen Gebührengesetzgebung.
 
-### 2 Die Gebührenerhebung und der Rechtsschutz richten sich nach den Bestimmungen des Gebührengesetzes vom 14. September 1993 11 , soweit nicht das Gesetz über die Verwaltungsrechtspflege zur Anwendung gelangt.
+### 2 Die Gebührenerhebung und der Rechtsschutz richten sich nach den Bestimmungen des Gebührengesetzes vom 14. September 1993 20 , soweit nicht das Gesetz über die Verwaltungsrechtspflege zur Anwendung gelangt.
 
 #### § 53 Vollzugsvorschriften <a id="art-53"></a>
 
@@ -563,7 +565,7 @@ source_format: "pdf"
 
 #### § 54 Rechtsmittel <a id="art-54"></a>
 
-### 1 Gegen Entscheide des Gemeinderats und von Rechtsträgern, denen die Wasserversorgung übertragen ist, betreffend Gebühren und Beiträge ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig.
+### 1 Gegen Entscheide der Gemeinde und von Rechtsträgern, denen die Wasserversorgung übertragen ist, betreffend Gebühren und Beiträge ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. 21 
 
 ### 2 Im Übrigen kann gegen alle in Anwendung dieses Gesetzes erlassenen Entscheide, ausgenommen die Bewilligung und Verweigerung der Übertragung von Konzessionen, Verwaltungsgerichtsbeschwerde erhoben werden.
 
@@ -619,7 +621,7 @@ Ablauf unbefristeter Bewilligungen und Konzessionen für Wassernutzungen
 
 ### 2 Die zuständige Behörde stellt die Nutzungsgebühren und den Wasserzins (§§ 26 ff.) sowie die Verwaltungsgebühren (§ 57) ab dem Inkrafttreten des Gesetzes in Rechnung. Die gebührenpflichtige Person kann innert 30 Tagen seit Zustellung der Rechnung einen beschwerdefähigen Entscheid verlangen. Gegen den Entscheid kann innert 30 Tagen Einsprache erhoben werden.
 
-### 3 Im Übrigen gilt das kantonale Gebührengesetz 12 .
+### 3 Im Übrigen gilt das kantonale Gebührengesetz 22 .
 
 ## VII. Schlussbestimmungen
 
@@ -627,25 +629,25 @@ Ablauf unbefristeter Bewilligungen und Konzessionen für Wassernutzungen
 
 ## Folgende Gesetze werden aufgehoben:
 
-## a. Gesetz über die Nutzung des Grundwassers vom 14. September 1965 13 ,
+## a. Gesetz über die Nutzung des Grundwassers vom 14. September 1965 23 ,
 
-## b. Wasserversorgungsgesetz vom 20. September 1971 14 .
+## b. Wasserversorgungsgesetz vom 20. September 1971 24 .
 
 ### § 61 Änderung von Gesetzen <a id="art-61"></a>
 
-## Folgende Gesetze werden gemäss Anhang 15 geändert:
+## Folgende Gesetze werden gemäss Anhang 25 geändert:
 
-## a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 16 ,
+## a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 26 ,
 
-## b. Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 17 ,
+## b. Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 27 ,
 
-## c. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 18 .
+## c. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 28 .
 
 ### § 62 Inkrafttreten <a id="art-62"></a>
 
-### 1 Der Regierungsrat bestimmt das Inkrafttreten. 19
+### 1 Der Regierungsrat bestimmt das Inkrafttreten. 29
 
-### 2 Das Gesetz unterliegt dem fakultativen Referendum. 20
+### 2 Das Gesetz unterliegt dem fakultativen Referendum. 30
 
 ## Luzern, 20. Januar 2003
 
@@ -659,49 +661,61 @@ Ablauf unbefristeter Bewilligungen und Konzessionen für Wassernutzungen
 
 1 GR 2002 1732
 
-2 SR 210
+2 Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-3 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3 SR 210
 
-4 SR 814.20
+4 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-5 SR 721.80
+5 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-6 SR 700
+6 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-7 SRL Nr. 740
+7 SR 814.20
 
-7a G 2004 381 (SRL Nr. 150)
+8 SR 721.80
 
-7b G XVI 273 (SRL Nr. 150 bzw. 177)
+9 SR 700
 
-8 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+10 SRL Nr. 740
 
-9 SRL Nr. 730
+11 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-10 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+12 G 2004 381 (SRL Nr. 150)
 
-10a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+13 G XVI 273 (SRL Nr. 150 bzw. 177)
 
-11 SRL Nr. 680
+14 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
 
-12 SRL Nr. 680
+15 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-13 G XVI 672 (SRL Nr. 769)
+16 SRL Nr. 730
 
-14 G XVIII 112 (SRL Nr. 770)
+17 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-15 Die Erlassänderungen, die der Grosse Rat am 20. Januar 2003 zusammen mit dem Wassernutzungs- und Wasserversorgungsgesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Juni 2003 in der Gesetzessammlung veröffentlicht wurde (G 2003 181). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+18 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-16 SRL Nr. 40
+19 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-17 SRL Nr. 702
+20 SRL Nr. 680
 
-18 SRL Nr. 760
+21 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-19 Der Regierungsrat setzte das Gesetz am 10. Juni 2003 auf den 1. Juli 2003 in Kraft (K 2003 1572).
+22 SRL Nr. 680
 
-20 Die Referendumsfrist lief am 26. März 2003 unbenützt ab (K 2003 805). Tabelle der Änderungen des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003 (G 2003 163)
+23 G XVI 672 (SRL Nr. 769)
+
+24 G XVIII 112 (SRL Nr. 770)
+
+25 Die Erlassänderungen, die der Grosse Rat am 20. Januar 2003 zusammen mit dem Wassernutzungs- und Wasserversorgungsgesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Juni 2003 in der Gesetzessammlung veröffentlicht wurde (G 2003 181). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 26 SRL Nr. 40
+
+27 SRL Nr. 702
+
+28 SRL Nr. 760
+
+29 Der Regierungsrat setzte das Gesetz am 10. Juni 2003 auf den 1. Juli 2003 in Kraft (K 2003 1572).
+
+30 Die Referendumsfrist lief am 26. März 2003 unbenützt ab (K 2003 805). Tabelle der Änderungen des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003 (G 2003 163)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -711,3 +725,6 @@ Ablauf unbefristeter Bewilligungen und Konzessionen für Wassernutzungen
 | 2. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 51 | geändert |
 
 ordnung, Änderung
+
+| 3. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 5, 11, 13, 40, 43, 48, 54 geändert |
+|---|---|---|---|---|---|

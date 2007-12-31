@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [840](840%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md) | Verordnung über das Bestattungswesen |  | 2005-01-01 | 2005-01-01 |
+| [840](840%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md) | Verordnung über das Bestattungswesen |  | 2005-01-01 | 2008-01-01 |

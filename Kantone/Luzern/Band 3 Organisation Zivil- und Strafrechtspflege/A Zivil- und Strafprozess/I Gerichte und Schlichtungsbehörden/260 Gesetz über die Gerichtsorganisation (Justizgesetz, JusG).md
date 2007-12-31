@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Gerichtsorganisation"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -45,7 +45,7 @@ source_format: "pdf"
 
 ### 5 Das Gesamtgericht kann das Pensum der Mitglieder des Gerichts mit deren Zustimmung im Umfang von maximal 20 Stellenprozenten bis höchstens zum Ende der laufenden Amtsperiode ändern. Die Summe der Stellenprozente der Mitglieder des Gerichts darf dadurch nicht erhöht werden. 9a 
 
-§ 2bis 10        C. Unvereinbarkeit
+§ 2bis 10         C. Unvereinbarkeit
 
 ### 1 Die Mitglieder des Obergerichts dürfen keine andere Erwerbstätigkeit ausüben und weder der kantonalen noch einer kommunalen Legislative oder Exekutive angehören.
 
@@ -57,17 +57,17 @@ source_format: "pdf"
 
 ### 5 Das Obergericht erlässt ein Reglement über die weiteren Voraussetzungen für die Bewilligung einer Nebenerwerbstätigkeit.
 
-§ 3 13          D. Personal
+§ 3 13           D. Personal
 
 ### 1 Das Obergericht wählt das Personal nach den kantonalen Bestimmungen über das Personalrecht.
 
 ### 2 Gerichtsschreiber und Kanzleipersonal des Obergerichts können zur Ausgleichung der Geschäftslast dem Verwaltungsgericht zur Verfügung gestellt werden.
 
-§ 4 14          E. Richterliche Zuständigkeit
+§ 4 14           E. Richterliche Zuständigkeit
 
 ### Das Obergericht spricht Recht, soweit es nach der Zivil- und der Strafprozessordnung und andern kantonalen Erlassen zuständig ist.
 
-§ 5 15          F. Organisation
+§ 5 15           F. Organisation
 
 #### 1 Das Obergericht bestellt aus seiner Mitte folgende Abteilungen:
 
@@ -109,13 +109,11 @@ source_format: "pdf"
 
 ### 5 Das Kriminalgericht kann den Beschäftigungsgrad seiner Mitglieder mit deren Zustimmung bis höchstens zum Ende der laufenden Amtsperiode ändern. 20 
 
-§ 14 22        C. Kanzlei
+§ 14 22         C. Kanzlei
 
-### Zur Besorgung der Kanzleigeschäfte wählt das Kriminalgericht die nötigen Gerichtsschreiber und das
+### Zur Besorgung der Kanzleigeschäfte wählt das Kriminalgericht die nötigen Gerichtsschreiber und das erforderliche Personal sowie einen Weibel.
 
-### erforderliche Personal sowie einen Weibel.
-
-§ 15 23        D. Amtliche Verteidiger
+§ 15 23         D. Amtliche Verteidiger
 
 #### 1 Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren aus den nach dem Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 24 zur Parteivertretung zugelassenen Anwälten mehrere amtliche Verteidiger. 25 
 
@@ -151,7 +149,7 @@ source_format: "pdf"
 
 ### Hauptort Entlebuch.
 
-§ 17 26        B. Zusammensetzung I. Anzahl und Wahl der Richter
+§ 17 26         B. Zusammensetzung I. Anzahl und Wahl der Richter
 
 #### 1 In jedem Gerichtsbezirk besteht ein Amtsgericht mit
 
@@ -175,19 +173,19 @@ source_format: "pdf"
 
 #### 2 Die Amtsgerichtspräsidenten beaufsichtigen die Geschäftsführung der Friedensrichter und der Konkurs- und Betreibungsbeamten ihres Gerichtsbezirks.
 
-§ 17ter 31     III. Organisation a. Konstituierung
+§ 17ter 31      III. Organisation a. Konstituierung
 
 #### 1 Ein Amtsgericht besteht aus mindestens zwei Abteilungen; diese entscheiden unter der Leitung eines Präsidenten in Dreierbesetzung. Als Instruktionsrichter amtet der Präsident oder ein von ihm bezeichnetes Mitglied der Abteilung. Jeder Präsident ist zudem Einzelrichter.
 
 #### 2 Jedes Amtsgericht konstituiert sich selbst. Es wählt einen Präsidenten als Geschäftsleiter und einen Vizepräsidenten. Im übrigen nimmt es alle ihm nach Gesetz zustehenden Wahlen vor und erlässt die administrativen Verfügungen, die in seiner Kompetenz liegen. 
 
-§ 17quater 32    b. Vertretung
+§ 17quater 32     b. Vertretung
 
 #### 1 Die Präsidenten eines Amtsgerichts vertreten sich gegenseitig. In Gerichtsbezirken mit nur einem Präsidenten wird dieser durch den Vizepräsidenten vertreten.
 
 #### 2 Ist eine Abteilung wegen Ausstands oder aus anderen Gründen nicht beschlussfähig, ergänzt der Vorsitzende die Abteilung im Einvernehmen mit dem geschäftsleitenden Präsidenten durch ein anderes Mitglied.
 
-§ 18 33        c. Interne Zuständigkeitsordnung
+§ 18 33         c. Interne Zuständigkeitsordnung
 
 #### 1 Zu Beginn einer Amtsperiode regelt jedes Amtsgericht die Zuständigkeiten der einzelnen Abteilungen, des oder der Präsidenten und der übrigen Mitglieder. Diese Beschlüsse bedürfen der Genehmigung des Obergerichts und sind im Kantonsblatt zu veröffentlichen.
 
@@ -227,11 +225,7 @@ source_format: "pdf"
 
 ### § 28 42 <a id="art-28"></a>
 
-#### § 29 E. Gerichtsgebäude <a id="art-29"></a>
-
-#### 1 Die Gerichtshauptorte stellen auf ihre Kosten den Gerichtsbehörden die erforderlichen Räumlichkeiten für die Sitzungen und andere Amtsgeschäfte, sowie die notwendigen Lokale zur Archivierung und feuersichern Aufbewahrung der Akten und Protokolle zur Verfügung. Diese Räumlichkeiten dürfen sich nicht in einem Wirtshause befinden.
-
-#### 2 Wenn ein Amtsgericht infolge Sonderorganisation einen ausserordentlichen Raumbedarf aufweist, kann der Regierungsrat die übrigen Einwohnergemeinden des Gerichtsbezirkes zu Beiträgen an die dem Gerichtshauptort entstehenden Raumkosten verpflichten. 43 
+### § 29 43 <a id="art-29"></a>
 
 ## Vierter Abschnitt: Friedensrichter
 
@@ -441,7 +435,7 @@ source_format: "pdf"
 
 #### 2 Die Neuwahl findet alle vier Jahre jeweils am gleichen Tag wie die Neuwahl der Amtsgerichte statt. 45
 
-§ 32 46        C. Zuständigkeit
+§ 32 46         C. Zuständigkeit
 
 #### 1 Der Friedensrichter bemüht sich um die Vermittlung von Zivil- und Injurienstreitigkeiten, soweit ihn die Zivil- und die Strafprozessordnung als zuständig erklären.
 
@@ -449,7 +443,7 @@ source_format: "pdf"
 
 ## Fünfter Abschnitt: Konkursämter
 
-§ 33 48        Konkursämter
+§ 33 48         Konkursämter
 
 ### 1 Jeder Amtsgerichtskreis bildet einen Konkurskreis.
 
@@ -481,7 +475,7 @@ source_format: "pdf"
 
 ## Achter Abschnitt: Arbeitsgericht 57
 
-§ 36 58        Arbeitsgericht
+§ 36 58         Arbeitsgericht
 
 ### 1 Für die Beurteilung von Streitigkeiten aus dem Arbeitsverhältnis gemäss Artikel 319 ff. des Obligationenrechts besteht ein Arbeitsgericht.
 
@@ -521,25 +515,25 @@ source_format: "pdf"
 
 #### 4 Die Leistungsaufträge haben gegenüber dem Grossen Rat informativen Charakter, ausgenommen die Globalbudgets, die der Grosse Rat beschliesst.
 
-§ 37ter 62     Leistungsgruppen
+§ 37ter 62      Leistungsgruppen
 
 ### Das Obergericht bestimmt die Zahl und die Zusammensetzung der Leistungsgruppen im Gerichtswesen mit Ausnahme der Verwaltungsgerichtsbarkeit.
 
-§ 37quater 62a      Organisationsübergreifende Leistungsgruppen
+§ 37quater 62a       Organisationsübergreifende Leistungsgruppen
 
 ### Gerichte und Dienststellen, die Leistungen für eine gemeinsame Leistungsgruppe erbringen, regeln das Zusammenwirken selber. Das Obergericht kann entsprechende Reglemente oder Weisungen erlassen.
 
-§ 37quinquies 62b      Globalbudget
+§ 37quinquies 62b       Globalbudget
 
 ### Das Obergericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Grossen Rates ein oder mehrere Globalbudgets für sich und die ihm unterstellten Gerichte und Dienststellen.
 
-§ 37sexies 62c       Controlling
+§ 37sexies 62c        Controlling
 
 ### Das Obergericht, die ihm unterstellten Dienststellen sowie die Koordinationsorgane der Leistungsgruppen nehmen das Controlling eigenständig wahr.
 
 ### Übergangsbestimmungen
 
-§ 38 63        Vor der Einführung des Grundbuchs 64
+§ 38 63         Vor der Einführung des Grundbuchs 64
 
 ### Bis zur Einführung des Grundbuches gelten für das Handänderungs- und Hypothekarwesen folgende Bestimmungen:
 
@@ -553,7 +547,7 @@ source_format: "pdf"
 
 #### 5. Für die Wahlfähigkeit gelten die gleichen Vorschriften wie für die Gerichtsschreiber.
 
-§ 39 67        Amtsdauer 1993–1997
+§ 39 67         Amtsdauer 1993–1997
 
 #### 1 Anzahl und Wahl der Mitglieder und Ersatzleute des Obergerichts und der Amtsgerichte richten sich für die Amtsdauer 1993–1997 unter Vorbehalt von Absatz 2 nach bisherigem Recht.
 
@@ -693,15 +687,13 @@ source_format: "pdf"
 
 42 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 
-43 Eingefügt durch G über die Abänderung der Gerichtsorganisation und der Strafprozessordnung vom 26. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 618).
+43 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 43a Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben.
 
 43b Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
 
-43c Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst.
-
-43d Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
+43c Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst. 43d Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
 
 43e Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 200).
 
@@ -994,3 +986,6 @@ Titel vor § 37<sup>bis</sup>; § 37<sup>bis</sup> §§ 37<sup>ter</sup>–37<su
 |---|---|---|---|---|---|
 
 gung der Einwohnergemeinden Hohenrain und Lieli
+
+| 44. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 29 | aufgehoben |
+|---|---|---|---|---|---|---|

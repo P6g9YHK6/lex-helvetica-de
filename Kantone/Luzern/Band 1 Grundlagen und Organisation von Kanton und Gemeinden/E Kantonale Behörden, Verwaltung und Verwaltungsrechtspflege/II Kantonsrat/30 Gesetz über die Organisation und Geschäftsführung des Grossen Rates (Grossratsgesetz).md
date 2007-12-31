@@ -4,7 +4,7 @@ nr: "30"
 title: "Gesetz über die Organisation und Geschäftsführung des Grossen Rates"
 short: "Grossratsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/30"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1976-06-28"
 in_force_since: "2006-01-01"
@@ -79,11 +79,9 @@ source_format: "pdf"
 
 ### 1 Wenn die Untersuchungsergebnisse zur endgültigen Beschlussfassung nicht ausreichen, hat der Grosse Rat die Untersuchung durch die Wahlprüfungskommission oder den Regierungsrat ergänzen zu lassen.
 
-### 2 Sobald die neuen Untersuchungsergebnisse vorliegen, hat der Grosse Rat über die Stimmrechtsbeschwerden
+### 2 Sobald die neuen Untersuchungsergebnisse vorliegen, hat der Grosse Rat über die Stimmrechtsbeschwerden und die Wahlgenehmigung an einer spätern Sitzung Beschluss zu fassen. 11 
 
-## und die Wahlgenehmigung an einer spätern Sitzung Beschluss zu fassen. 11
-
-### § 9 Aufhebung von Neuwahlen <a id="art-9"></a>
+#### § 9 Aufhebung von Neuwahlen <a id="art-9"></a>
 
 ### 1 Werden an der konstituierenden Sitzung die Neuwahlen aller Wahlkreise aufgehoben, so wird die Konstituierung abgebrochen, und der bisherige Grosse Rat führt die Geschäfte weiter.
 
@@ -221,15 +219,15 @@ source_format: "pdf"
 
 ### 1 Der Kommissionspräsident lässt die Kommission im Einvernehmen mit dem zuständigen Departementsvorsteher durch die Staatskanzlei einberufen. Er leitet die Verhandlungen und erstattet, wenn die Kommission nichts anderes beschliesst, im Grossen Rat Bericht.
 
-### 2 Der Kommissionspräsident nimmt an den Abstimmungen der Kommission teil. Bei Stimmengleichheit nach zweimaliger Abstimmung gibt seine Stimme den Ausschlag.
+### 2 Der Kommissionspräsident nimmt an den Abstimmungen der Kommission teil. Bei Stimmengleichheit
 
-#### § 24 Mitwirkung von Behördemitgliedern, Beamten und Sachverständigen <a id="art-24"></a>
+## nach zweimaliger Abstimmung gibt seine Stimme den Ausschlag.
+
+### § 24 Mitwirkung von Behördemitgliedern, Beamten und Sachverständigen <a id="art-24"></a>
 
 ### 1 Der zuständige Departementsvorsteher nimmt in der Regel an den Kommissionssitzungen teil. Er hat Antragsrecht und beratende Stimme.
 
-### 2 Soweit die Kommission nichts anderes beschliesst, kann sich der Departementsvorsteher von seinen
-
-## Sachbearbeitern begleiten oder vertreten lassen und aussenstehende Sachverständige beiziehen. Diese haben beratende Stimme.
+### 2 Soweit die Kommission nichts anderes beschliesst, kann sich der Departementsvorsteher von seinen Sachbearbeitern begleiten oder vertreten lassen und aussenstehende Sachverständige beiziehen. Diese haben beratende Stimme.
 
 ### 3 Bei der Vorberatung der Finanzhaushaltgeschäfte sowie der Jahresberichte und der besonderen Berichte des Obergerichts und des Verwaltungsgerichts nehmen die zuständigen Gerichtspräsidenten in der Regel an den Kommissionssitzungen teil, soweit sie direkt betroffen sind. Sie haben Antragsrecht und beratende Stimme.
 
@@ -299,15 +297,15 @@ source_format: "pdf"
 
 ### 1 Die Befugnis, Mitglieder des Regierungsrates und Beamte der kantonalen Verwaltung gegenüber Kommissionen und Kommissionsausschüssen (§§ 25–27) für Befragungen und für die Herausgabe von Akten vom Amtsgeheimnis zu entbinden, steht dem Regierungsrat zu.
 
-### 2 Der Regierungsrat darf am Amtsgeheimnis nur festhalten, soweit die Geheimhaltung zur Wahrung überwiegender öffentlicher Interessen, zum Schutze der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren geboten ist.
+### 2 Der Regierungsrat darf am Amtsgeheimnis nur festhalten, soweit die Geheimhaltung zur Wahrung
+
+## überwiegender öffentlicher Interessen, zum Schutze der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren geboten ist.
 
 ### 3 Wenn der Regierungsrat am Amtsgeheimnis festhält, orientiert er die Kommission soweit möglich durch einen Bericht.
 
-### 4 Die Kommissionsmitglieder und andern Teilnehmer sind ihrerseits in bezug auf vorgelegte Verwaltungsakten und Äusserungen von Behördemitgliedern und Beamten an das Amtsgeheimnis gebunden.
+### 4 Die Kommissionsmitglieder und andern Teilnehmer sind ihrerseits in bezug auf vorgelegte Verwaltungsakten und Äusserungen von Behördemitgliedern und Beamten an das Amtsgeheimnis gebunden. Der Regierungsrat oder der zuständige Departementsvorsteher bestimmt im Einzelfall, was Gegenstand des Amtsgeheimnisses bildet.
 
-## Der Regierungsrat oder der zuständige Departementsvorsteher bestimmt im Einzelfall, was Gegenstand des Amtsgeheimnisses bildet.
-
-### § 29 Sitzungsgeheimnis <a id="art-29"></a>
+#### § 29 Sitzungsgeheimnis <a id="art-29"></a>
 
 ### 1 Die Kommissionsmitglieder und die übrigen Sitzungsteilnehmer sind unter Vorbehalt der folgenden Einschränkungen befugt, sich in Wort und Schrift über die Kommissionsverhandlungen zu äussern:
 
@@ -331,7 +329,9 @@ source_format: "pdf"
 
 #### § 31 Verwendung der Kommissionsprotokolle <a id="art-31"></a>
 
-### 1 Die Protokolle der Kommissionssitzungen stehen ausschliesslich den Mitgliedern des Grossen Rates und den interessierten Behördemitgliedern und Amtsstellen offen.
+### 1 Die Protokolle der Kommissionssitzungen stehen ausschliesslich den Mitgliedern des Grossen Rates und
+
+## den interessierten Behördemitgliedern und Amtsstellen offen.
 
 ### 2 Nach Erledigung des Geschäftes (einschliesslich Referendum und Volksabstimmung) kann die Staatskanzlei im Einvernehmen mit dem zuständigen Departement die Benützung der Kommissionsprotokolle zum Zwecke der Rechtsanwendung und für wissenschaftliche Arbeiten gestatten. 24 
 
@@ -355,7 +355,9 @@ source_format: "pdf"
 
 ### 1 Die Untersuchungskommission bestimmt die für ihre Ermittlungen erforderlichen verfahrensmässigen und personellen Vorkehren.
 
-### 2 Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege, soweit das vorliegende Gesetz nichts anderes bestimmt. Artikel
+### 2 Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten sinngemäss die Bestimmungen des
+
+## Gesetzes über die Verwaltungsrechtspflege, soweit das vorliegende Gesetz nichts anderes bestimmt. Artikel
 
 ### 292 des Schweizerischen Strafgesetzbuches 30 ist anwendbar.
 
@@ -381,7 +383,9 @@ source_format: "pdf"
 
 § 31f 34       Stellung des Regierungsrates
 
-### 1 Dem Regierungsrat kommen gegenüber der Untersuchungskommission die gleichen Rechte wie den Betroffenen zu. Er kann sich vertreten lassen.
+### 1 Dem Regierungsrat kommen gegenüber der Untersuchungskommission die gleichen Rechte wie den
+
+## Betroffenen zu. Er kann sich vertreten lassen.
 
 ### 2 Der Regierungsrat hat das Recht, sich vor der Untersuchungskommission und in einem Bericht zuhanden des Grossen Rates zu den Schlussergebnissen der Untersuchung zu äussern.
 
@@ -415,7 +419,9 @@ source_format: "pdf"
 
 § 32b 40        b. Wahl
 
-## Die zuständige Behörde wählt die Mitarbeiter des Kommissionendienstes. Die Wahl bedarf der Bestätigung durch die Geschäftsleitung.
+## Die zuständige Behörde wählt die Mitarbeiter des Kommissionendienstes. Die Wahl bedarf der Bestätigung
+
+## durch die Geschäftsleitung.
 
 § 32c 41        c. Aufgaben
 
@@ -433,9 +439,7 @@ source_format: "pdf"
 
 § 32d 43       d. Protokoll bei Vorlagen des Regierungsrates
 
-## Der Kommissionspräsident kann bei der Beratung von Vorlagen des Regierungsrates in den Kommissionen
-
-## das zuständige Departement für die Protokollführung beiziehen.
+## Der Kommissionspräsident kann bei der Beratung von Vorlagen des Regierungsrates in den Kommissionen das zuständige Departement für die Protokollführung beiziehen.
 
 § 32e 44        Unterstützung der Redaktionskommission
 
@@ -529,7 +533,9 @@ source_format: "pdf"
 
 #### § 43 Geheime Beratung <a id="art-43"></a>
 
-### 1 Zur Wahrung wichtiger staatlicher Interessen oder zum Schutze der Persönlichkeit können zwei Drittel der stimmenden Ratsmitglieder die geheime Beratung eines Geschäftes beschliessen. 52 
+### 1 Zur Wahrung wichtiger staatlicher Interessen oder zum Schutze der Persönlichkeit können zwei Drittel der
+
+## stimmenden Ratsmitglieder die geheime Beratung eines Geschäftes beschliessen. 52
 
 ### 2 Wird geheime Beratung beantragt, so haben sich die Zuhörer und Presseberichterstatter von der Tribüne zu entfernen.
 
@@ -605,7 +611,9 @@ source_format: "pdf"
 
 #### § 51 Offene und geheime Stimmabgabe <a id="art-51"></a>
 
-### 1 In Sachgeschäften stimmt der Grosse Rat offen ab. Über die Annahme oder Verwerfung einer Vorlage ist jedoch geheim abzustimmen, wenn dies in der Geschäftsordnung vorgeschrieben oder im Einzelfall beschlossen wird.
+### 1 In Sachgeschäften stimmt der Grosse Rat offen ab. Über die Annahme oder Verwerfung einer Vorlage ist
+
+## jedoch geheim abzustimmen, wenn dies in der Geschäftsordnung vorgeschrieben oder im Einzelfall beschlossen wird.
 
 ### 2 Die offene Abstimmung ist unter Namensaufruf durchzuführen, wenn ein Drittel der stimmenden Ratsmitglieder einem solchen Antrag zustimmt. 57 
 
@@ -811,9 +819,7 @@ source_format: "pdf"
 
 ### § 76 Überweisung <a id="art-76"></a>
 
-### 1 Bemerkungen, die unwidersprochen bleiben, überweist der Grosse Rat ohne Abstimmung an den
-
-## Regierungsrat, das Obergericht oder das Verwaltungsgericht.
+### 1 Bemerkungen, die unwidersprochen bleiben, überweist der Grosse Rat ohne Abstimmung an den Regierungsrat, das Obergericht oder das Verwaltungsgericht.
 
 ### 2 Sie werden zusammen mit dem Beschluss des Grossen Rates zu den Planungs- und Rechenschaftsberichten, zum Staatsvoranschlag und zur Staatsrechnung veröffentlicht. Vorbehalten bleibt § 79a. 73 
 
@@ -853,9 +859,7 @@ source_format: "pdf"
 
 § 78a 77       Integrierter Finanz- und Aufgabenplan
 
-### 1 Der Regierungsrat legt dem Grossen Rat mit dem Voranschlag den Integrierten Finanz- und Aufgabenplan
-
-## zur Genehmigung vor.
+### 1 Der Regierungsrat legt dem Grossen Rat mit dem Voranschlag den Integrierten Finanz- und Aufgabenplan zur Genehmigung vor.
 
 ### 2 Der Integrierte Finanz- und Aufgabenplan gibt namentlich Aufschluss über die voraussichtliche Aufgaben- und Finanzentwicklung in den nächsten vier Jahren.
 
@@ -865,7 +869,9 @@ source_format: "pdf"
 
 ## b. gibt eine Übersicht über die Aufwendungen (inklusive Investitionen) sowie die Erträge,
 
-## c. enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses.
+## c. enthält Angaben über die Programmvereinbarungen mit dem Bund, 77a
+
+## d. enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses 77a .
 
 ### 4 Der Regierungsrat orientiert den Grossen Rat im Jahresbericht über die Einhaltung des Integrierten Finanz- und Aufgabenplans.
 
@@ -1039,7 +1045,9 @@ source_format: "pdf"
 
 § 85 103       Grundentschädigung, Sitzungsgeld und Reisespesenvergütung
 
-### 1 Die Ratsmitglieder erhalten eine jährliche Grundentschädigung. Für die Teilnahme an den Sitzungen des Rates, der Kommissionen und der Fraktionen werden ein Sitzungsgeld und die Reisespesen vergütet.
+### 1 Die Ratsmitglieder erhalten eine jährliche Grundentschädigung. Für die Teilnahme an den Sitzungen des
+
+## Rates, der Kommissionen und der Fraktionen werden ein Sitzungsgeld und die Reisespesen vergütet.
 
 ### 2 Mit der Grundentschädigung werden die Aufwendungen für Aktenstudium, Partei- und Öffentlichkeitsarbeit und dergleichen abgegolten.
 
@@ -1073,9 +1081,7 @@ source_format: "pdf"
 
 ### § 93 Inkrafttreten <a id="art-93"></a>
 
-## Dieses Gesetz tritt gleichzeitig mit der Verfassungsänderung vom 28. Juni 1976 am 1. Januar 1977 in Kraft.
-
-## Es unterliegt dem fakultativen Volksreferendum 109 .
+## Dieses Gesetz tritt gleichzeitig mit der Verfassungsänderung vom 28. Juni 1976 am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Volksreferendum 109 .
 
 ## Luzern, 28. Juni 1976
 
@@ -1235,6 +1241,8 @@ source_format: "pdf"
 
 77 Eingefügt durch Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
+77a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde ein neuer Unterabsatz c eingefügt und der bisherige Unterabsatz c wurde zu Unterabsatz d.
+
 78 Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 85).
 
 79 Fassung gemäss Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
@@ -1269,9 +1277,9 @@ source_format: "pdf"
 
 94 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
-95 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
+95 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 96 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
-96 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 97 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
+97 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
 98 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
@@ -1368,3 +1376,4 @@ eingefügt
 
 | 16. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 20, 24, 39a, 44, 80, 80b geändert |
 |---|---|---|---|---|---|
+| 17. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 78a | geändert |
