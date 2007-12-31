@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [185](185%20Finanzausgleichsgesetz%20%28FAG%29.md) | Finanzausgleichsgesetz | FAG | 2003-08-01 | 2008-01-01 |
 | [185.11](185.11%20Finanzausgleichsverordnung%20%28FAV%29.md) | Finanzausgleichsverordnung | FAV | 2003-08-01 | 2008-01-01 |
 | [189](189%20Gesetz%20%C3%BCber%20die%20Umsetzung%20NFA%20und%20die%20Lastenverteilung%20auf%20Kanton%20und%20Gemeinden.md) | Gesetz über die Umsetzung NFA und die Lastenverteilung auf Kanton und Gemeinden |  | 2008-01-01 | 2008-01-01 |
+| [189.1](189.1%20Dekret%20%C3%BCber%20die%20Umsetzung%20NFA%20und%20die%20Lastenverteilung%20auf%20Kanton%20und%20Gemeinden.md) | Dekret über die Umsetzung NFA und die Lastenverteilung auf Kanton und Gemeinden |  | 2008-01-01 | 2008-01-01 |
