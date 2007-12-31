@@ -1,0 +1,65 @@
+---
+canton: "LU"
+nr: "420"
+title: "Bibliotheksgesetz"
+link: "https://srl.lu.ch/app/de/texts_of_law/420"
+version_date: "2008-01-01"
+type: "Gesetz"
+adopted: "2007-09-10"
+in_force_since: "2008-01-01"
+source_format: "pdf"
+---
+
+## Nr. 420 Bibliotheksgesetz 
+
+## vom 10. September 2007 * (Stand 1. Januar 2008)
+
+Der Grosse Rat des Kantons Luzern,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 13. März 2007[^vom_10_september_2007_stand_1_januar_200-1]
+
+beschliesst:
+
+[^vom_10_september_2007_stand_1_januar_200-1]: GR 2007 1155
+
+### ,
+
+#### § 1 <a id="art-1"></a>
+
+Zweck Der Kanton und die Gemeinden fördern durch ein ausreichendes und vielfältiges bibliothekarisches Angebot den Zugang der Bevölkerung zu Büchern und anderen Medien.
+
+#### § 2 <a id="art-2"></a>
+
+Kantonales Bibliotheksangebot
+
+<sup>1</sup> Der Kanton führt eine Zentral- und Hochschulbibliothek.
+
+<sup>2</sup> Die Zentral- und Hochschulbibliothek dient der Öffentlichkeit sowie der Bildung und Forschung an den Schulen und Hochschulen. Ihre Benutzung ist grundsätzlich unentgeltlich.
+
+<sup>3</sup> Als Kantonsbibliothek sammelt und bewahrt sie Luzerner Dokumente.
+
+<sup>4</sup> Der Kanton kann Beiträge an wissenschaftliche Veröffentlichungen leisten.
+
+<sup>5</sup> Er berät die Gemeinden in Bibliotheksfragen und bietet für das Bibliothekspersonal Aus- und Weiterbildungen an.
+
+<sup>6</sup> Der Regierungsrat regelt das Nähere durch Verordnung.
+
+#### § 3 <a id="art-3"></a>
+
+2
+
+#### § 4 <a id="art-4"></a>
+
+Aufhebung des Erziehungsgesetzes Das Erziehungsgesetz vom 28. Oktober 1953<sup>2</sup>  wird aufgehoben.
+
+#### § 5 <a id="art-5"></a>
+
+Inkrafttreten Das Gesetz tritt als Teil des Mantelerlasses zur Finanzreform 08 vom 10. September 2007 zu dem vom Regierungsrat bestimmten Zeitpunkt in Kraft.<sup>3</sup>
+
+Luzern, 10. September  2007
+
+Im Namen des Grossen Rates Die Präsidentin: Heidy Lang-Iten Der Staatsschreiber: Viktor Baumeler
+
+<sup>2</sup> <sup>G XIV 361 (SRL Nr. 400)</sup>
+
+<sup>3</sup> <sup>Der Regierungsrat setzte den Mantelerlass auf den 1. Januar 2008 in Kraft (K 2007 3425).</sup>

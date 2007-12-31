@@ -3,64 +3,58 @@ canton: "LU"
 nr: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 link: "https://srl.lu.ch/app/de/texts_of_law/881"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2007-09-10"
 in_force_since: "2003-01-01"
 source_format: "pdf"
 ---
 
-# Gesetz über die Ergänzungsleistungen zur AHV/IV
+# Nr. 881 Gesetz über die Ergänzungsleistungen zur AHV/IV 
 
-## vom 27. Oktober 1987*
+## vom 10. September 2007* (Stand 1. Januar 2008)
 
-## Der Grosse Rat des Kantons Luzern,
+Der Grosse Rat des Kantons Luzern,
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 9. Dezember 1986, 1
+nach Einsicht in die Botschaft des Regierungsrates vom 13. März 2007[^vom_10_september_2007_stand_1_januar_200-1],
 
-## beschliesst:
+beschliesst:
+
+[^vom_10_september_2007_stand_1_januar_200-1]: GR 2007 1155
 
 ## I. Ergänzungsleistungen
 
-### § 12 <a id="art-12"></a>
+### § 1 <a id="art-1"></a>
 
-Anspruchsberechtigung
+Grundsatz Der Kanton gewährt Ergänzungsleistungen im Rahmen des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^art_1-1], soweit dieses Gesetz nicht etwas anderes bestimmt.
 
-## Personen, welche die Voraussetzungen des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)3 erfüllen, haben gemäss den folgenden Bestimmungen einen Rechtsanspruch auf Ergänzungsleistungen.
+[^art_1-1]: SR 831.30. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### § 24 <a id="art-24"></a>
+### § 2 <a id="art-2"></a>
 
-Berechnung des Anspruchs
+Bewertung von Grundstücken Grundstücke, welche nicht von anspruchsberechtigten Personen oder von Personen, die in die Berechnung der Ergänzungsleistungen einbezogen sind, bewohnt werden, werden nach dem Repartitionswert angerechnet, der für die interkantonale Steuerausscheidung massgebend ist.
 
-## Der Anspruch auf Ergänzungsleistungen wird aus dem maximalen bundesrechtlichen Lebensbedarf und den nach dem Bundesgesetz höchstzulässigen Ausgaben und Einnahmen berechnet, soweit im Folgenden nichts anderes bestimmt wird.
+### § 3 <a id="art-3"></a>
 
-### § 35 <a id="art-35"></a>
+2
 
-Freibetrag für selbstbewohntes Wohneigentum
+<sup>2</sup> Der Regierungsrat berücksichtigt bei der Festlegung insbesondere den allgemeinen Lebensbedarf, die notwendigen Leistungen und deren Kosten sowie die Höhe der Tagestaxen anderer Kantone. Er stuft die anrechenbaren Tagestaxen nach dem Grad der Pflegebedürftigkeit ab.
 
-## Der Wert einer Liegenschaft, die von anspruchsberechtigten oder in die Berechnung der Ergänzungsleistung eingeschlossenen Personen selber bewohnt wird, wird dem Vermögen angerechnet, soweit er den Freibetrag nach Artikel 3c Absatz 1c des Bundesgesetzes übersteigt.
+### § 4 <a id="art-4"></a>
 
-### § 46 <a id="art-46"></a>
+Betrag für persönliche Auslagen Der Regierungsrat legt für Personen, die dauernd oder längere Zeit in einem Heim oder in einem Spital leben, den anrechenbaren Betrag für persönliche Auslagen durch Verordnung fest. Er kann ihn nach dem Grad der Pflegebedürftigkeit abstufen. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen.
 
-Begrenzung der Heimkosten
+### § 5 <a id="art-5"></a>
 
-## 1 Bei Vergütungen von Heimkosten können Taxen bis zu 160 Prozent des Lebensbedarfs für Alleinstehende angerechnet werden.
-
-## 2 Die anrechenbaren Kosten werden nicht begrenzt bei Aufenthalt in einem anerkannten Spital oder Pflegeheim oder in einer anerkannten Pflegeabteilung sowie bei Heimaufenthalt von Bezügern einer Hilflosenentschädigung wegen Hilflosigkeit mittleren oder schweren Grades oder von Bezügern eines Pflegebeitrags der IV für mittel oder schwer hilflose Minderjährige.
-
-§ 5 7                  Betrag für persönliche Auslagen der Heimbewohner
-
-## Der Betrag für persönliche Auslagen der Heimbewohner beläuft sich
-
-## a. für Personen in Heimen, deren anrechenbare Taxen nach § 4 Absatz 1 begrenzt sind, auf 28 Prozent des Lebensbedarfs für Alleinstehende,
-
-## b. für Personen in Heimen, deren anrechenbare Taxen nach § 4 Absatz 2 nicht begrenzt sind, auf 21 Prozent des Lebensbedarfs für Alleinstehende.
+Vermögensverzehr Bei Altersrentnerinnen und -rentnern in Heimen und Spitälern beträgt der Vermögensverzehr ein Fünftel des bundesrechtlich vorgeschriebenen Reinvermögens.
 
 ### § 6 <a id="art-6"></a>
 
-Vermögensverzehr
+Vergütung von Krankheits- und Behinderungskosten
 
-## Der zumutbare Vermögensverzehr wird bei der Berechnung der Ergänzungsleistungen nach den zulässigen Höchstansätzen des Bundesgesetzes über die Ergänzungsleistungen zur AHV und IV8 angerechnet.
+<sup>1</sup> Krankheits- und Behinderungskosten für Leistungen im Sinn von Artikel 14 Absatz 1 ELG werden übernommen, wenn die Leistungen wirtschaftlich und zweckmässig sind und die Kosten nicht von Versicherungen oder Dritten übernommen wurden. Die Ausgleichskasse Luzern kann die Wirtschaftlichkeit und die Zweckmässigkeit abklären lassen.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Insbesondere bezeichnet er die Krankheits- und Behinderungskosten, die zu vergüten sind.
 
 ## II. Organisation und Verfahren
 
@@ -68,131 +62,60 @@ Vermögensverzehr
 
 Organisation
 
-## 1 Die Durchführung dieses Gesetzes wird der kantonalen Ausgleichskasse übertragen. Der Kanton vergütet die ihr daraus entstehenden Verwaltungskosten.
+<sup>1</sup> Die Durchführung dieses Gesetzes wird der Ausgleichskasse Luzern übertragen. Der Kanton vergütet der Ausgleichskasse die ihr daraus entstehenden Verwaltungskosten.
 
-## 2 Die AHV-Zweigstellen nehmen die von der Ausgleichskasse übertragenen Aufgaben aus diesem Gesetz wahr. Die damit verbundenen Verwaltungskosten trägt die Einwohnergemeinde.
+<sup>2</sup> Die AHV-Zweigstellen nehmen die ihnen von der Ausgleichskasse übertragenen Aufgaben aus diesem Gesetz wahr. Die damit verbundenen Verwaltungskosten trägt die Gemeinde.
 
-## 3 In begründeten Ausnahmefällen kann das zuständige Departement die Führung einer besonderen Gemeindestelle für die Ergänzungsleistungen bewilligen, sofern der ordnungsgemässe Vollzug nicht beeinträchtigt wird. Organe der öffentlichen Fürsorge dürfen nicht herangezogen werden.
+### 3
 
-§ 7a9                Information
+#### § 8 <a id="art-8"></a>
 
-## Die Ausgleichskasse informiert mögliche Berechtigte in angemessener Weise über die Ergänzungsleistungen. Kantonale und kommunale Amtsstellen, Sozialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten auf Anfrage kostenlos zur Verfügung.
+Sozialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten auf Anfrage kostenlos zur Verfügung.
 
-### § 8 <a id="art-8"></a>
+#### § 9 <a id="art-9"></a>
 
-Anmeldung und Entscheid
+Anmeldung Ergänzungsleistungen sind mit einem Anmeldeformular in der Regel bei der AHV- Zweigstelle des Wohnsitzes oder bei der Ausgleichskasse geltend zu machen.
 
-## 1 Ergänzungsleistungen sind in der Regel bei der AHV-Zweigstelle der Wohnsitzgemeinde mit einem Anmeldeformular zuhanden der Ausgleichskasse geltend zu machen.
+#### § 10 <a id="art-10"></a>
 
-## 2 Die Ausgleichskasse entscheidet über den Anspruch durch Verfügung. Bei getrennter Berechnung der Ansprüche von verheirateten oder in eingetragener Partnerschaft lebenden Personen kann die Ausgleichskasse den Ehepartner oder den eingetragenen Partner mit einer Verfügungskopie orientieren. 10 
+Verfahren Soweit das ELG nichts anderes bestimmt, richtet sich das Verfahren nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^art_10-1].
 
-§ 8a11              Auszahlung und Rückerstattung
+[^art_10-1]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## Soweit das Bundesgesetz nichts anderes bestimmt, sind für Auszahlung und Rückerstattung von Ergänzungsleistungen die Vorschriften der AHV sinngemäss anwendbar.
+#### § 11 <a id="art-11"></a>
 
-### § 9 <a id="art-9"></a>
-
-Auskunftspflicht
-
-## 1 Ansprecher und Bezüger von Ergänzungsleistungen, ihre gesetzlichen oder bevollmächtigten Vertreter sowie zur Einreichung der Anmeldung befugte Personen haben der AHV-Zweigstelle und der Ausgleichskasse über die für die Ausrichtung der Ergänzungsleistungen massgebenden Verhältnisse wahrheitsgetreue Auskunft zu erteilen, sie nötigenfalls zu belegen und eingetretene Änderungen mitzuteilen.
-
-## 2 Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Gemeinden, die Arbeitgeber und alle Stellen, die Ansprecher oder Bezüger von Ergänzungsleistungen betreuen, sind verpflichtet, der AHV-
-
-## Zweigstelle und der Ausgleichskasse kostenlos die erforderlichen Auskünfte zu erteilen und die nötigen Unterlagen einzureichen.
-
-### § 10 <a id="art-10"></a>
-
-Rechtsmittel
-
-## Gegen Verfügungen der Ausgleichskasse kann innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde geführt werden.
+Rechtsschutz Das Recht zur Einsprache und Beschwerde richtet sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts.
 
 ## III. Finanzierung
 
-### § 11 <a id="art-11"></a>
+### § 12 <a id="art-12"></a>
 
-Finanzierung der Ergänzungsleistungen
+<sup>1</sup> Bund, Kanton und Gemeinden finanzieren die Ergänzungsleistungen.
 
-## 1 Bund, Kanton und Gemeinden finanzieren die Ergänzungsleistungen.
+<sup>2</sup> Vom Aufwand, der nach Abzug des Bundesbeitrags verbleibt, tragen der Kanton 30 Prozent und die Gesamtheit der Gemeinden 70 Prozent.
 
-## 2 Vom Aufwand, der nach Abzug des Bundesbeitrags verbleibt, trägt der Kanton 27,5 Prozent und die Gesamtheit der Bürgergemeinden 72,5 Prozent. Besteht keine Bürgergemeinde, ist die Einwohnergemeinde kostenpflichtig. 12 
-
-## 3 Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der ständigen Wohnbevölkerung gemäss § 2 Absatz 1 des Gesetzes über die Bevölkerungsstatistik13 . Als Stichtag gilt der 1. Januar des Jahrs, in welchem die Ergänzungsleistungen ausgerichtet werden.
+<sup>3</sup> Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der ständigen Wohnbevölkerung.
 
 ## IV. Schlussbestimmungen
 
-### § 12 <a id="art-12"></a>
-
-Aufhebung bisherigen Rechts
-
-## Das Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 1. Februar 197114 wird aufgehoben.
-
-§ 12a15           Ergänzendes Recht
-
-## Soweit sich aus dem Bundesgesetz oder aus diesem Gesetz nichts anderes ergibt, gilt subsidiär das Bundesgesetz über die Alters- und Hinterlassenenversicherung16 .
-
 ### § 13 <a id="art-13"></a>
 
-Inkrafttreten
+4
 
-## Das Gesetz tritt unter dem Vorbehalt der Genehmigung des Eidgenössischen Departementes des Innern17 am 1. Januar 1988 in Kraft. Es unterliegt dem fakultativen Referendum18 .
+### § 14 <a id="art-14"></a>
 
-## Luzern, 27. Oktober 1987
+Aufhebung bisherigen Rechts Das Gesetz über die Ergänzungsleistungen zur AHV/IV vom 27. Oktober 1987<sup>5</sup> wird aufgehoben.
 
-## Im Namen des Grossen Rates
+### § 15 <a id="art-15"></a>
 
-## Der Präsident: Walter Brun
+Inkrafttreten Das Gesetz tritt unter dem Vorbehalt der Genehmigung des Bundes<sup>6</sup> als Teil des Mantelerlasses zur Finanzreform 08 vom 10. September 2007 zu dem vom Regierungsrat bestimmten Zeitpunkt in Kraft.<sup>7</sup>
 
-## Der Staatsschreiber: Franz Schwegler
+Luzern, 10. September 2007
 
-\* G 1988 1
+Im Namen des Grossen Rates Die Präsidentin: Heidy Lang-Iten Der Staatsschreiber: Viktor Baumeler
 
-1 GR 1987 222
+<sup>5</sup> <sup>G 1988 1 (SRL Nr. 881)</sup>
 
-2 Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
+<sup>6</sup> <sup>Vom Bund am 27. November 2007 genehmigt.</sup>
 
-3 SR 831.30
-
-4 Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
-
-5 Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
-
-6 Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
-
-7 Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
-
-8 SR 831.30
-
-9 Eingefügt durch Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
-
-10 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
-
-11 Eingefügt durch Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
-
-12 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
-
-13 SRL Nr. 7a
-
-14 G XVIII 2
-
-15 Eingefügt durch Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
-
-16 SR 831.10
-
-17 Das Eidgenössische Departement des Innern genehmigte das Gesetz am 8. Januar 1988.
-
-18 Das Gesetz wurde am 31. Oktober 1987 im Kantonsblatt veröffentlicht (K 1987 1671). Die Referendumsfrist lief am 30. Dezember 1987 unbenützt ab. Tabelle der Änderungen des Gesetzes über die Ergänzungsleistungen zur AHV/IV vom 27. Oktober 1987 (G 1988 1)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 22. 6. 92 | K 1992 1428 | G 1992 265 | § 11 | geändert |
-| 2. | Änderung | 24. 10. 94 | K 1994 2997 | G 1995 7 | § 11 | geändert |
-| 3. | Änderung | 1. 2. 99 | K 1999 272 | G 1999 83 | §§ 1–5, 8 | geändert |
-| §§ 7a, 8a, 12a | eingefügt |
-| 4. | Gesetz über den | 5. 3. 02 | K 2002 549 | G 2002 257 | § 11 | geändert |
-
-Finanzausgleich
-
-| 5. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 8 | geändert |
-|---|---|---|---|---|---|---|
+<sup>7</sup> <sup>Der Regierungsrat setzte den Mantelerlass auf den 1. Januar 2008 in Kraft (K 2007 3425).</sup>

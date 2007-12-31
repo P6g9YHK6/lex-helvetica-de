@@ -4,198 +4,156 @@ nr: "575"
 title: "Gesetz über Ausbildungsbeiträge"
 short: "Stipendiengesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/575"
-version_date: "2003-08-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2013-11-04"
 in_force_since: "2003-08-01"
 source_format: "pdf"
 ---
 
-# Gesetz über Ausbildungsbeiträge (Stipendiengesetz)
+## Nr. 575 Gesetz über Ausbildungsbeiträge (Stipendiengesetz) 
 
-## vom 9. September 2002*
+## vom 9. September 2002 * (Stand 1. Januar 2008)
 
-## Der Grosse Rat des Kantons Luzern,
+Der Grosse Rat des Kantons Luzern,
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 14. Mai 2002 1 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Mai 2002[^vom_9_september_2002_stand_1_januar_2008-1]
 
-## beschliesst:
+beschliesst:
+
+[^vom_9_september_2002_stand_1_januar_2008-1]: GR 2002 1016
 
 ## I. Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### ,
 
-Grundsätze
+#### § 1 <a id="art-1"></a>
 
-## 1 Die Ausrichtung von Ausbildungsbeiträgen hat zum Ziel, den beruflichen Nachwuchs, das lebenslange Lernen sowie den chancengleichen Zugang zu den Bildungsinstitutionen zu fördern.
+2
 
-## 2 Mit periodischen Erfolgskontrollen wird überprüft, ob die Ziele erreicht werden.
+### Stipendien und Darlehen
 
-## 3 Ausbildungsbeiträge werden ausgerichtet, sofern die finanzielle Leistungsfähigkeit der betroffenen Person, der Eltern, anderer gesetzlich Verpflichteter oder von Dritten nicht ausreicht.
+#### § 2 <a id="art-2"></a>
 
-## 4 Der Kanton leistet an die Kosten einer Ausbildung Beiträge in Form von Stipendien und Darlehen.
+<sup>1</sup> Stipendien sind Beiträge, die nicht zurückzuzahlen sind.
 
-## 5 Der Kanton arbeitet im Hinblick auf eine Harmonisierung des Stipendienwesens mit den anderen Kantonen und mit schweizerischen Gremien zusammen.
+<sup>2</sup> Darlehen sind Beiträge, die im Sinn der §§ 17 und 18 zu verzinsen und zurückzuzahlen sind.
 
-### § 2 <a id="art-2"></a>
+### Gesuchsberechtigung
 
-Stipendien und Darlehen
+### Europäischen Freihandelsassoziation (EFTA), soweit sie gemäss den Vorgaben von Artikel 5 des Ausbildungsbeitragsgesetzes des Bundes vom 6. Oktober 2006[^europäischen_freihandelsassoziation_efta-1] den Schweizer Bürgerinnen und Bürgern gleichgestellt sind.
 
-## 1 Stipendien sind Beiträge, die nicht zurückzuzahlen sind.
+[^europäischen_freihandelsassoziation_efta-1]: BBI 2006 8379 (SR 416.0)
 
-## 2 Darlehen sind Beiträge, die im Sinn der §§ 17 und 18 zu verzinsen und zurückzuzahlen sind.
+#### § 3[^art_3-1] <a id="art-3"></a>
 
-### § 3 <a id="art-3"></a>
+Ein Gesuch um Gewährung von Ausbildungsbeiträgen können stellen: a. Schweizer Bürgerinnen und Bürger, b. Ausländerinnen und Ausländer mit Niederlassungsbewilligung in der Schweiz, c. in der Schweiz wohnhafte und von ihr anerkannte Flüchtlinge und Staatenlose, d. Bürgerinnen und Bürger von Mitgliedstaaten der Europäischen Union (EU) und der
 
-Gesuchsberechtigung
+[^art_3-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-## Ein Gesuch um Gewährung von Ausbildungsbeiträgen können stellen
+### Anspruch auf Ausbildungsbeiträge
 
-## a. Personen mit schweizerischem Bürgerrecht,
+### absolviert,
 
-## b. Personen mit ausländischem Bürgerrecht, die seit fünf Jahren Wohnsitz in der Schweiz haben,
+#### § 4 <a id="art-4"></a>
 
-## c. von der Schweiz anerkannte Flüchtlinge und Staatenlose.
+<sup>1</sup> Anspruch auf Ausbildungsbeiträge hat, wer gesuchsberechtigt ist und nach erfüllter obligatorischer Schulzeit a. eine beitragsberechtigte Ausbildung an einer dafür anerkannten Bildungsinstitution
 
-### § 4 <a id="art-4"></a>
+b. die Voraussetzungen für die Ausbildung erfüllt, c. im Kanton Luzern stipendienrechtlichen Wohnsitz hat, d. unterstützungsberechtigt ist und e. keine Ausbildungsbeiträge anderer Kantone bezieht.
 
-Anspruch auf Ausbildungsbeiträge
+<sup>2</sup> In begründeten Fällen kann von der Voraussetzung der erfüllten obligatorischen Schulzeit abgewichen werden.
 
-## 1 Anspruch auf Ausbildungsbeiträge hat, wer gesuchsberechtigt ist und nach erfüllter obligatorischer Schulzeit
+<sup>3</sup> Der Regierungsrat kann für bestimmte Ausbildungen Sonderregelungen erlassen.
 
-## a. eine beitragsberechtigte Ausbildung an einer dafür anerkannten Bildungsinstitution absolviert,
+### 3
 
-## b. die Voraussetzungen für die Ausbildung erfüllt,
+#### § 5 <a id="art-5"></a>
 
-## c. im Kanton Luzern stipendienrechtlichen Wohnsitz hat,
+### Anerkannte Bildungsinstitutionen
 
-## d. unterstützungsberechtigt ist und
+### rungssystem ausweisen können, .
 
-## e. keine Ausbildungsbeiträge anderer Kantone bezieht.
+#### § 6 <a id="art-6"></a>
 
-## 2 In begründeten Fällen kann von der Voraussetzung der erfüllten obligatorischen Schulzeit abgewichen werden.
+<sup>1</sup> Anerkannte Bildungsinstitutionen sind a. die öffentlichen Bildungsinstitutionen, b. private Bildungsinstitutionen, soweit sie sich über ein ausreichendes Qualitätssiche-
 
-## 3 Der Regierungsrat kann für bestimmte Ausbildungen Sonderregelungen erlassen.
+c. vom Bund anerkannte Bildungsinstitutionen[^art_6-1]
 
-### § 5 <a id="art-5"></a>
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
 
-Beitragsberechtigte Ausbildungen
+[^art_6-1]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-## 1 Als beitragsberechtigt gelten Ausbildungen auf der Sekundarstufe II, der Tertiärstufe und der Quartärstufe.
+### Stipendienrechtlicher Wohnsitz
 
-## 2 Auf der Sekundarstufe II und der Tertiärstufe sind pro gesuchstellende Person grundsätzlich je zwei Ausbildungen beitragsberechtigt.
+### wohnen oder die elternlos im Ausland wohnen und sich zur Ausbildung in der Schweiz befinden; bei Bürgerrechten mehrerer Kantone haben sie nur dann stipendienrechtlichen Wohnsitz im Kanton Luzern, wenn das Luzerner Bürgerrecht zuletzt erworben wurde, ner neuen Ausbildung während mindestens zweier Jahre ununterbrochen im Kanton Luzern wohnhaft und gleichzeitig aufgrund eigener Berufstätigkeit finanziell unabhängig waren; einer ersten Ausbildung wird eine mindestens vierjährige vollzeitliche Berufstätigkeit gleichgestellt; als Berufstätigkeit gilt auch die Führung eines Familienhaushalts.
 
-## 3 Der Regierungsrat umschreibt die Ausbildungsstufen und die Ausnahmen von Absatz 2.
+#### § 7 <a id="art-7"></a>
 
-### § 6 <a id="art-6"></a>
+<sup>1</sup> Die gesuchstellende Person hat stipendienrechtlichen Wohnsitz im Kanton Luzern, wenn der zivilrechtliche Wohnsitz des derzeitigen oder letzten Inhabers der elterlichen Sorge oder der Sitz der zuletzt zuständigen Vormundschaftsbehörde im Kanton liegt.
 
-Anerkannte Bildungsinstitutionen
+<sup>2</sup> Ausserdem haben stipendienrechtlichen Wohnsitz im Kanton Luzern a. Personen mit einem luzernischen Bürgerrecht, deren Eltern nicht in der Schweiz
 
-## 1 Anerkannte Bildungsinstitutionen sind
+b. volljährige Personen, die nach Abschluss der ersten Ausbildung und vor Beginn ei-
 
-## a. die öffentlichen Bildungsinstitutionen,
+<sup>3</sup> Für von der Schweiz anerkannte Flüchtlinge und Staatenlose, deren Eltern im Ausland wohnen, ist der zivilrechtliche auch der stipendienrechtliche Wohnsitz.
 
-## b. private Bildungsinstitutionen, soweit sie sich über ein ausreichendes Qualitätssicherungssystem ausweisen können.
+<sup>4</sup> Der einmal erworbene stipendienrechtliche Wohnsitz bleibt bis zur Begründung eines neuen stipendienrechtlichen Wohnsitzes bestehen.
 
-## 2 Der Regierungsrat regelt die Einzelheiten.
+### Unterstützungsberechtigung
 
-### § 7 <a id="art-7"></a>
+#### § 8 <a id="art-8"></a>
 
-Stipendienrechtlicher Wohnsitz
+Unterstützungsberechtigt ist, wer aufgrund seiner Einkommens- und Vermögensverhältnisse unter Zurechnung sonstiger zumutbarer Eigen- und Fremdleistungen für die anerkannten Ausbildungs- und Lebenshaltungskosten nicht voll aufkommen kann.
 
-## 1 Die gesuchstellende Person hat stipendienrechtlichen Wohnsitz im Kanton Luzern, wenn der zivilrechtliche Wohnsitz des derzeitigen oder letzten Inhabers der elterlichen Sorge oder der Sitz der zuletzt zuständigen Vormundschaftsbehörde im Kanton liegt.
+#### § 9 <a id="art-9"></a>
 
-## 2 Ausserdem haben stipendienrechtlichen Wohnsitz im Kanton Luzern
+4
 
-## a. Personen mit einem luzernischen Bürgerrecht, deren Eltern nicht in der Schweiz wohnen oder die elternlos im Ausland wohnen und sich zur Ausbildung in der Schweiz befinden; bei Bürgerrechten mehrerer Kantone haben sie nur dann stipendienrechtlichen Wohnsitz im Kanton Luzern, wenn das Luzerner Bürgerrecht zuletzt erworben wurde,
+<sup>2</sup> Sie hat die Pflicht, Änderungen der anspruchsbegründenden Tatsachen unverzüglich zu melden.
 
-## b. volljährige Personen, die nach Abschluss der ersten Ausbildung und vor Beginn einer neuen Ausbildung während mindestens zweier Jahre ununterbrochen im Kanton Luzern wohnhaft und gleichzeitig aufgrund eigener Berufstätigkeit finanziell unabhängig waren; einer ersten Ausbildung wird eine mindestens vierjährige vollzeitliche Berufstätigkeit gleichgestellt; als Berufstätigkeit gilt auch die Führung eines Familienhaushalts.
+<sup>3</sup> Wer die Mitwirkungspflichten verletzt, verwirkt den Anspruch auf Ausbildungsbeiträge. In leichten Fällen können die Ausbildungsbeiträge gekürzt werden.
 
-## 3 Für von der Schweiz anerkannte Flüchtlinge und Staatenlose, deren Eltern im Ausland wohnen, ist der zivilrechtliche auch der stipendienrechtliche Wohnsitz.
-
-## 4 Der einmal erworbene stipendienrechtliche Wohnsitz bleibt bis zur Begründung eines neuen stipendienrechtlichen Wohnsitzes bestehen.
-
-### § 8 <a id="art-8"></a>
-
-Unterstützungsberechtigung
-
-## Unterstützungsberechtigt ist, wer aufgrund seiner Einkommens- und Vermögensverhältnisse unter Zurechnung sonstiger zumutbarer Eigen- und Fremdleistungen für die anerkannten Ausbildungs- und Lebenshaltungskosten nicht voll aufkommen kann.
-
-### § 9 <a id="art-9"></a>
-
-Mitwirkungspflicht
-
-## 1 Die gesuchstellende Person ist verpflichtet, der zuständigen Behörde vollständige und wahre Angaben zur Ausbildung und zu ihrer finanziellen Situation zu machen.
-
-## 2 Sie hat die Pflicht, Änderungen der anspruchsbegründenden Tatsachen unverzüglich zu melden.
-
-## 3 Wer die Mitwirkungspflichten verletzt, verwirkt den Anspruch auf Ausbildungsbeiträge. In leichten Fällen können die Ausbildungsbeiträge gekürzt werden.
-
-### § 10 <a id="art-10"></a>
+#### § 10 <a id="art-10"></a>
 
 Rückerstattung
 
-## 1 Ausbildungsbeiträge sind zurückzuerstatten,
+<sup>1</sup> Ausbildungsbeiträge sind zurückzuerstatten, a. wenn sie durch unwahre Angaben oder Verheimlichung von erheblichen Tatsachen erwirkt wurden, b. wenn sie nicht für die im Gesuch genannte Ausbildung verwendet wurden.
 
-## a. wenn sie durch unwahre Angaben oder Verheimlichung von erheblichen Tatsachen erwirkt wurden,
+<sup>2</sup> Auf die Rückerstattung kann in begründeten Fällen auf Gesuch hin ganz oder teilweise verzichtet werden.
 
-## b. wenn sie nicht für die im Gesuch genannte Ausbildung verwendet wurden.
+<sup>3</sup> Der Anspruch auf Rückerstattung erlischt, wenn er von der zuständigen Behörde nicht innert eines Jahres seit Kenntnis eines Rückerstattungsgrundes geltend gemacht wird, jedoch spätestens zehn Jahre nach der einzelnen Zahlung von Ausbildungsbeiträgen.
 
-## 2 Auf die Rückerstattung kann in begründeten Fällen auf Gesuch hin ganz oder teilweise verzichtet werden.
+#### § 11 <a id="art-11"></a>
 
-## 3 Der Anspruch auf Rückerstattung erlischt, wenn er von der zuständigen Behörde nicht innert eines Jahres seit Kenntnis eines Rückerstattungsgrundes geltend gemacht wird, jedoch spätestens zehn Jahre nach der
-
-## einzelnen Zahlung von Ausbildungsbeiträgen.
-
-### § 11 <a id="art-11"></a>
-
-Verfahren
-
-## Der Regierungsrat regelt das Verfahren für die Gesuchseingabe und die Beitragsauszahlung.
+Verfahren Der Regierungsrat regelt das Verfahren für die Gesuchseingabe und die Beitragsauszahlung.
 
 ## II. Ausbildungsbeiträge
 
 ## 1. Allgemeines
 
-### § 12 <a id="art-12"></a>
+### 5
 
-Form der Gewährung
+#### § 12 <a id="art-12"></a>
 
-## 1 Für die erste Ausbildung auf der Sekundarstufe II werden ausschliesslich Stipendien gewährt.
+#### § 13 <a id="art-13"></a>
 
-## 2 Für die erste Ausbildung auf der Tertiärstufe und die zweite Ausbildung auf der Sekundarstufe II werden Stipendien und Darlehen gewährt.
+Dauer Ausbildungsbeiträge werden während der ordentlichen Ausbildungsdauer gewährt. In begründeten Fällen können sie länger gewährt werden.
 
-## 3 Für Ausbildungen auf der Quartärstufe sowie für die zweite Ausbildung auf der Tertiärstufe werden Darlehen gewährt.
+#### § 14 <a id="art-14"></a>
 
-## 4 Für Ausbildungen nach dem fünfzigsten Altersjahr werden Darlehen gewährt.
+Ansätze Der Regierungsrat legt die Höchst- und die Mindestansätze der Ausbildungsbeiträge fest.
 
-## 5 In begründeten Fällen können Darlehen ganz oder teilweise durch Stipendien ersetzt werden.
+#### § 15 <a id="art-15"></a>
 
-### § 13 <a id="art-13"></a>
+Anpassung Ausbildungsbeiträge werden veränderten Verhältnissen der gesuchstellenden Person bis sechs Monate nach Beginn des Ausbildungsjahres angepasst.
 
-Dauer
-
-## Ausbildungsbeiträge werden während der ordentlichen Ausbildungsdauer gewährt. In begründeten Fällen können sie länger gewährt werden.
-
-### § 14 <a id="art-14"></a>
-
-Ansätze
-
-## Der Regierungsrat legt die Höchst- und die Mindestansätze der Ausbildungsbeiträge fest.
-
-### § 15 <a id="art-15"></a>
-
-Anpassung
-
-## Ausbildungsbeiträge werden veränderten Verhältnissen der gesuchstellenden Person bis sechs Monate nach Beginn des Ausbildungsjahres angepasst.
-
-### § 16 <a id="art-16"></a>
+#### § 16 <a id="art-16"></a>
 
 Wechsel der Ausbildung
 
-## 1 Wird die Ausbildung wegen wichtiger Gründe vor ihrem Abschluss gewechselt, wird auch für die neu gewählte Ausbildung ein Ausbildungsbeitrag gewährt.
+<sup>1</sup> Wird die Ausbildung wegen wichtiger Gründe vor ihrem Abschluss gewechselt, wird auch für die neu gewählte Ausbildung ein Ausbildungsbeitrag gewährt.
 
-## 2 Die zuständige Behörde kann Vorbehalte und Auflagen machen sowie die Ausbildungsbeiträge kürzen.
+<sup>2</sup> Die zuständige Behörde kann Vorbehalte und Auflagen machen sowie die Ausbildungsbeiträge kürzen.
 
 ## 2. Darlehen
 
@@ -203,104 +161,70 @@ Wechsel der Ausbildung
 
 Verzinsung und Rückzahlung
 
-## 1 Darlehen sind vom Kanton und ein Jahr nach Abschluss der Ausbildung von der darlehensnehmenden Person zu verzinsen.
+<sup>1</sup> Darlehen sind vom Kanton und ein Jahr nach Abschluss der Ausbildung von der darlehensnehmenden Person zu verzinsen.
 
-## 2 Das Darlehen ist von der darlehensnehmenden Person innert zehn Jahren nach Abschluss der Ausbildung vollständig zurückzubezahlen.
+<sup>2</sup> Das Darlehen ist von der darlehensnehmenden Person innert zehn Jahren nach Abschluss der Ausbildung vollständig zurückzubezahlen.
 
-## 3 Der Kanton garantiert den darlehensgebenden Banken die Verzinsung und die Rückzahlung der Darlehen.
+<sup>3</sup> Der Kanton garantiert den darlehensgebenden Banken die Verzinsung und die Rückzahlung der Darlehen.
 
-## 4 Der Kanton sorgt für günstige Zinsbedingungen.
+<sup>4</sup> Der Kanton sorgt für günstige Zinsbedingungen.
 
 ### § 18 <a id="art-18"></a>
 
-Ausnahmen
-
-## 1 In begründeten Fällen kann der darlehensnehmenden Person die Verzinsung vor Abschluss der Ausbildung angelastet werden.
-
-## 2 Die Verzinsung und die Rückzahlung des Darlehens kann in begründeten Fällen durch Verfügung ganz oder teilweise gestundet oder erlassen werden.
+6
 
 ## III. Bemessung der Ausbildungsbeiträge
 
 ### § 19 <a id="art-19"></a>
 
-Bemessungsgrundsatz
-
-## Die Ausbildungsbeiträge stellen einen Beitrag an den finanziellen Bedarf der gesuchstellenden Person dar.
+Bemessungsgrundsatz Die Ausbildungsbeiträge stellen einen Beitrag an den finanziellen Bedarf der gesuchstellenden Person dar.
 
 ### § 20 <a id="art-20"></a>
 
 Berechnung des finanziellen Bedarfs
 
-## 1 Zur Berechnung des finanziellen Bedarfs wird von den anerkannten Ausbildungs- und Lebenshaltungskosten sowie den Eigen- und den Fremdleistungen ausgegangen.
+<sup>1</sup> Zur Berechnung des finanziellen Bedarfs wird von den anerkannten Ausbildungs- und Lebenshaltungskosten sowie den Eigen- und den Fremdleistungen ausgegangen.
 
-## 2 Der Regierungsrat legt die Ansätze fest und passt sie periodisch der Teuerung an.
+<sup>2</sup> Der Regierungsrat legt die Ansätze fest und passt sie periodisch der Teuerung an.
 
-## 3 Den persönlichen, familiären und finanziellen Verhältnissen wird Rechnung getragen, insbesondere bei Familien mit mehreren Kindern und bei Alleinerziehenden.
+<sup>3</sup> Den persönlichen, familiären und finanziellen Verhältnissen wird Rechnung getragen, insbesondere bei Familien mit mehreren Kindern und bei Alleinerziehenden.
 
-## 4 Auf die zumutbaren Leistungen der Eltern wird teilweise verzichtet, wenn die anspruchsberechtigte Person das 25. Lebensjahr vollendet und eine erste Ausbildung abgeschlossen hat oder während vier Jahren vollzeitlich berufstätig war.
+<sup>4</sup> Auf die zumutbaren Leistungen der Eltern wird teilweise verzichtet, wenn die anspruchsberechtigte Person das 25. Lebensjahr vollendet und eine erste Ausbildung abgeschlossen hat oder während vier Jahren vollzeitlich berufstätig war.
 
-### § 21 <a id="art-21"></a>
+### 7
 
-Feststellung der Einkommens- und Vermögensverhältnisse
-
-## 1 Zur Feststellung der massgeblichen Einkommens- und Vermögensverhältnisse ist eine stipendienrechtliche Bemessung vorzunehmen, wobei in der Regel vom steuerbaren Einkommen und vom steuerbaren Vermögen der letzten rechtskräftigen Steuereinschätzung auszugehen ist.
-
-## 2 Die steuerrechtlich bedingten Vorteile von selbstgenutztem Wohneigentum sind auszugleichen.
-
-## 3 Bei steuerlichen Ermessenseinschätzungen und bei fehlenden oder nicht rechtskräftigen Steuereinschätzungen muss die gesuchstellende Person die massgebenden Einkommens- und Vermögensverhältnisse anders nachweisen.
-
-## 4 Die zuständige Stelle für die Feststellung der Einkommens- und Vermögensverhältnisse kann von der gesuchstellenden Person und von kantonalen und kommunalen Stellen, insbesondere vom zuständigen Steueramt im Kanton Luzern, Auskunft über die Einkommens- und Vermögensverhältnisse der gesuchstellenden Person, der Eltern, anderer gesetzlich Verpflichteter und von Dritten verlangen.
-
-## 5 Der Regierungsrat bestimmt die Grundsätze für die Feststellung der Einkommens- und Vermögensverhältnisse.
+#### § 21 <a id="art-21"></a>
 
 ## IV. Rechtsmittel
 
-## § 22 <a id="art-22"></a>
+### .
 
-## 1 Gegen stipendienrechtliche Entscheide kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden.
+#### § 22 <a id="art-22"></a>
 
-## 2 Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig.
+<sup>1</sup> Gegen stipendienrechtliche Entscheide kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden.
 
-## 3 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 2 .
+<sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig.
+
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_22-1]
+
+[^art_22-1]: SRL Nr. 40
 
 ## V. Schlussbestimmungen
 
-### § 23 <a id="art-23"></a>
+### wird
 
-Aufhebung eines Erlasses
+#### § 23 <a id="art-23"></a>
 
-## Das Gesetz über Ausbildungsbeiträge (Stipendiengesetz) vom 21. Januar 1991 3 wird aufgehoben.
+Aufhebung eines Erlasses Das Gesetz über Ausbildungsbeiträge (Stipendiengesetz) vom 21. Januar 1991[^art_23-1] aufgehoben.
 
-### § 24 <a id="art-24"></a>
+[^art_23-1]: K 1991 180 und G 1992 53 (SRL Nr. 575)
+
+#### § 24 <a id="art-24"></a>
 
 Übergangsbestimmungen
 
-## 1 Für Personen, die sich bei Inkrafttreten dieses Gesetzes in einem Bildungsgang ohne Unterbrüche befinden und denen nach altem Recht Ausbildungsbeiträge zugesprochen worden sind, gilt bis zum Abschluss des
+<sup>1</sup> Für Personen, die sich bei Inkrafttreten dieses Gesetzes in einem Bildungsgang ohne Unterbrüche befinden und denen nach altem Recht Ausbildungsbeiträge zugesprochen worden sind, gilt bis zum Abschluss des Ausbildungsgangs altes Recht, sofern sie durch die Anwendung des neuen Rechts schlechter gestellt würden.
 
-## Ausbildungsgangs altes Recht, sofern sie durch die Anwendung des neuen Rechts schlechter gestellt würden.
+<sup>2</sup> Vor Inkrafttreten dieses Gesetzes für den Rest der Ausbildungsdauer gewährte Ausbildungsbeiträge werden auf Gesuch hin dem neuen Recht angepasst.
 
-## 2 Vor Inkrafttreten dieses Gesetzes für den Rest der Ausbildungsdauer gewährte Ausbildungsbeiträge werden auf Gesuch hin dem neuen Recht angepasst.
-
-### § 25 <a id="art-25"></a>
-
-Inkrafttreten
-
-## Das Gesetz tritt am 1. August 2003 in Kraft. Es unterliegt dem fakultativen Referendum 4 .
-
-## Luzern, 9. September 2002
-
-## Im Namen des Grossen Rates
-
-## Die Präsidentin: Yvonne Schärli-Gerig
-
-## Der Staatsschreiber: Viktor Baumeler
-
-\* K 2002 2199 und G 2002 501
-
-1 GR 2002 1016
-
-2 SRL Nr. 40
-
-3 K 1991 180 und G 1992 53 (SRL Nr. 575)
-
-4 Die Referendumsfrist lief am 13. November 2002 unbenützt ab (K 2002 2758).
+#### § 25 <a id="art-25"></a>
