@@ -18,7 +18,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.111](413.111%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 1988-04-16 | 1988-04-16 ([SO GS 101, 202](https://bgs.so.ch/api/de/change_documents/file_dictionaries/451/pdf_file)) |
+| [413.111](413.111%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 1988-04-16 | 2008-01-01 ([SO GS 101, 227](https://bgs.so.ch/api/de/change_documents/file_dictionaries/458/pdf_file)) |
 | [413.121.1](413.121.1%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 1998-08-01 | 2007-01-01 ([SO GS 100, 307](https://bgs.so.ch/api/de/change_documents/file_dictionaries/376/pdf_file)) |
 | [413.122.3](413.122.3%20Reglement%20%C3%BCber%20den%20Einsatz%20von%20Betreuungspersonen%20f%C3%BCr%20Volksschule%20und%20Kindergarten.md) | Reglement über den Einsatz von Betreuungspersonen für Volksschule und Kindergarten |  | 2007-08-01 | 2007-08-01 |
 | [413.131](413.131%20Verordnung%20%C3%BCber%20die%20Kooperativen%20Oberstufenschulen.md) | Verordnung über die Kooperativen Oberstufenschulen |  | 1989-08-01 | 1989-08-01 |
