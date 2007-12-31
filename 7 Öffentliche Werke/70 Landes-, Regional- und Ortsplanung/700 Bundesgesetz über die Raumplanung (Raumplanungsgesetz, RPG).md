@@ -3,8 +3,8 @@ sr: "700"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070901/de"
-version_date: "2007-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080101/de"
+version_date: "2008-01-01"
 type: "Bundesgesetz"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Raumplanungsgesetz, RPG)[^raumplanungsgesetz_rpg_1-1]
 
-vom 22. Juni 1979 (Stand am 1. September 2007)
+vom 22. Juni 1979 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -246,6 +246,14 @@ Benutzungsverbot und Beseitigung[^art_16b-2]
 <sup>2</sup> Es kann Vorschriften enthalten über Gebiete, deren Nutzung noch nicht bestimmt ist oder in denen eine bestimmte Nutzung erst später zugelassen wird.
 
 <sup>3</sup> Das Waldareal ist durch die Forstgesetzgebung umschrieben und geschützt.
+
+##### Art. 18a[^art_18a-1] <a id="art-18a"></a>
+
+Solaranlagen
+
+In Bau- und Landwirtschaftszonen sind sorgfältig in Dach- und Fassadenflächen integrierte Solaranlagen zu bewilligen, sofern keine Kultur- und Naturdenkmäler von kantonaler oder nationaler Bedeutung beeinträchtigt werden.
+
+[^art_18a-1]: Eingefügt durch Ziff. II des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6095  6107; BBl 2006 6337). 
 
 ##### Art. 19 Erschliessung <a id="art-19"></a>
 
@@ -546,6 +554,6 @@ Das Gewässerschutzgesetz vom 8. Oktober 1971[^art_38-1] wird wie folgt geänder
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198047
+Datum des Inkrafttretens: 1. Januar 198048
 
-<sup>47</sup> BRB vom 14. Nov. 1979 (AS 1979 1582) 
+<sup>48</sup> BRB vom 14. Nov. 1979 (AS 1979 1582) 
