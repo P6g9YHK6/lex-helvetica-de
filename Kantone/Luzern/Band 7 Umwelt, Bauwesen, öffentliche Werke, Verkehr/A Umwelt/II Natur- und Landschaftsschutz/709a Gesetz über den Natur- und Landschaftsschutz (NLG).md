@@ -4,322 +4,276 @@ nr: "709a"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 short: "NLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/709a"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1990-09-18"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Gesetz über den Natur- und Landschaftsschutz
+# Nr. 709a Gesetz über den Natur- und Landschaftsschutz 
 
-## vom 18. September 1990*
+## vom 18. September 1990* (Stand 1. Januar 2008)
 
-## Der Grosse Rat des Kantons Luzern,
+Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf Artikel 78 Absatz 1 der Bundesverfassung 1 und die Artikel 18a Absatz 2, 18b, 20 Absatz 2, 24 und 25 Absatz 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966 2 , 3 
+gestützt auf Artikel 78 Absatz 1 der Bundesverfassung[^vom_18_september_1990_stand_1_januar_200-1] und die Artikel 18a Absatz 2, 18b, 20 Absatz 2, 24 und 25 Absatz 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^vom_18_september_1990_stand_1_januar_200-2],[^vom_18_september_1990_stand_1_januar_200-3] nach Einsicht in die Botschaft des Regierungsrates vom 19. September 1989 ,
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 19. September 1989 4 ,
+beschliesst:
 
-## beschliesst:
+[^vom_18_september_1990_stand_1_januar_200-1]: SR 101
+[^vom_18_september_1990_stand_1_januar_200-2]: SR 451. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_18_september_1990_stand_1_januar_200-3]: Fassung des Ingresses gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85). 
 
 ## I. Allgemeine Bestimmungen
 
-### § 1 Zweck <a id="art-1"></a>
+### 4
 
-## Das Gesetz bezweckt,
+#### § 1 <a id="art-1"></a>
 
-## a. die einheimischen Tiere und Pflanzen, ihre Lebensräume und deren Umgebung zu schützen,
+Zweck Das Gesetz bezweckt, a. die einheimischen Tiere und Pflanzen, ihre Lebensräume und deren Umgebung zu schützen, b. beeinträchtigte oder zerstörte Lebensräume einheimischer Tiere und Pflanzen wiederherzustellen oder ihre Wiederherstellung zu fördern, c. die Landschaft vor Verarmung oder Verunstaltung zu bewahren und ausgeräumte Landschaften wieder zu bereichern, d. die Grundlagenforschung und die Bestrebungen zum Schutz der Natur und Landschaft zu unterstützen. 2
 
-## b. beeinträchtigte oder zerstörte Lebensräume einheimischer Tiere und Pflanzen wiederherzustellen oder ihre Wiederherstellung zu fördern,
+#### § 2 <a id="art-2"></a>
 
-## c. die Landschaft vor Verarmung oder Verunstaltung zu bewahren und ausgeräumte Landschaften wieder zu bereichern,
+Rücksichtnahme Jeder einzelne hat zur Natur und zur Landschaft Sorge zu tragen.
 
-## d. die Grundlagenforschung und die Bestrebungen zum Schutz der Natur und Landschaft zu unterstützen.
+#### § 3 Information und Zusammenarbeit <a id="art-3"></a>
 
-### § 2 Rücksichtnahme <a id="art-2"></a>
+<sup>1</sup> Kanton und Gemeinden sorgen dafür, dass die Bevölkerung über die Notwendigkeit des Natur- und Landschaftsschutzes, über Ziel und Inhalt der Schutzmassnahmen und über die Möglichkeit zur Eigeninitiative informiert wird.
 
-## Jeder einzelne hat zur Natur und zur Landschaft Sorge zu tragen.
+<sup>2</sup> Die Behörden des Kantons und der Gemeinden arbeiten bei der Information sowie bei der Vorbereitung und beim Vollzug von Schutzmassnahmen miteinander und mit privaten Organisationen des Natur- und Landschaftsschutzes und der Land- und Waldwirtschaft zusammen.[^art_3-1]
 
-### § 3 Information und Zusammenarbeit <a id="art-3"></a>
+<sup>3</sup> Der Kanton kann die Gemeinden zur Mitwirkung bei seinen Erhebungen und Massnahmen heranziehen.
 
-### 1 Kanton und Gemeinden sorgen dafür, dass die Bevölkerung über die Notwendigkeit des Natur- und Landschaftsschutzes, über Ziel und Inhalt der Schutzmassnahmen und über die Möglichkeit zur Eigeninitiative informiert wird.
+[^art_3-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
 
-### 2 Die Behörden des Kantons und der Gemeinden arbeiten bei der Information sowie bei der Vorbereitung und beim Vollzug von Schutzmassnahmen miteinander und mit privaten Organisationen des Natur- und Landschaftsschutzes und der Land- und Waldwirtschaft zusammen. 5 
+#### § 3a[^art_3a-1] Zuständigkeit[^art_3a-2] <a id="art-3a"></a>
 
-### 3 Der Kanton kann die Gemeinden zur Mitwirkung bei seinen Erhebungen und Massnahmen heranziehen.
+<sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen besorgen die laufenden Geschäfte des Natur- und Landschaftsschutzes, soweit dieses Gesetz nichts anderes regelt. Sie wirken bei der Ausarbeitung und Durchführung von Naturschutzmassnahmen des Kantons mit, beraten die Gemeinden bei ihren Aufgaben in diesem Bereich und erteilen Ausnahmebewilligungen nach Artikel 22 Absätze 1 und 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.
 
-§ 3a 6          Zuständige Behörden
+<sup>2</sup> Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
-### 1 Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen besorgen die laufenden Geschäfte des Natur- und Landschaftsschutzes, soweit dieses Gesetz nichts anderes regelt. Sie wirken bei der Ausarbeitung und Durchführung von Naturschutzmassnahmen des Kantons mit, beraten die Gemeinden bei ihren Aufgaben in diesem Bereich und erteilen Ausnahmebewilligungen nach Artikel 22 Absätze 1 und 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.
+<sup>3</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat.[^art_3a-3]
 
-### 2 Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
+<sup>4</sup> Vorbehalten bleiben die Vorschriften über die Ausgabenkompetenzen.
 
-### 3 Zuständige Behörde der Gemeinden ist der Gemeinderat. Eine abweichende Regelung in der Gemeindeordnung oder im Bau- und Zonenreglement bleibt vorbehalten.
+[^art_3a-1]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+[^art_3a-2]: Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurden die Sachüberschrift sowie Absatz 3 neu gefasst. 
+[^art_3a-3]: Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurden die Sachüberschrift sowie Absatz 3 neu gefasst. 
 
-### 4 Vorbehalten bleiben die Vorschriften über die Ausgabenkompetenzen.
+#### § 3b[^art_3b-1] <a id="art-3b"></a>
 
-§ 3b 7          Verantwortliche Stelle der Gemeinde
+3
 
-## Die Gemeinden bezeichnen eine Stelle, die für den Natur- und Landschaftsschutz verantwortlich ist. Der Kanton fördert die Aus- und Weiterbildung der Verantwortlichen.
+[^art_3b-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-## II. Natur- und Landschaftsschutz bei der Erfüllung öffentlicher Aufgaben
+## II. Natur- und Landschaftsschutz bei der Erfüllung öffentlicher Aufgaben 
 
-### § 4 Erfüllung öffentlicher Aufgaben <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
-## Unter Erfüllung öffentlicher Aufgaben sind insbesondere zu verstehen:
-
-## a. Planung, Errichtung und Veränderung von Bauten und Anlagen durch Kanton, Gemeinden und andere öffentlich-rechtliche Körperschaften,
-
-## b. Erteilung von Konzessionen und Bewilligungen für Bauten und Anlagen,
-
-## c. Gewährung von Beiträgen an Planungen, Bauten und Anlagen.
+Erfüllung öffentlicher Aufgaben Unter Erfüllung öffentlicher Aufgaben sind insbesondere zu verstehen: a. Planung, Errichtung und Veränderung von Bauten und Anlagen durch Kanton, Gemeinden und andere öffentlich-rechtliche Körperschaften, b. Erteilung von Konzessionen und Bewilligungen für Bauten und Anlagen, c. Gewährung von Beiträgen an Planungen, Bauten und Anlagen.
 
 ### § 5 Beachtung des Natur- und Landschaftsschutzes <a id="art-5"></a>
 
-### 1 Die Behörden des Kantons und der Gemeinden sorgen bei der Erfüllung öffentlicher Aufgaben dafür, dass die Landschaft und die Lebensräume der Tiere und Pflanzen geschont und grundsätzlich erhalten werden. 8 
+<sup>1</sup> Die Behörden des Kantons und der Gemeinden sorgen bei der Erfüllung öffentlicher Aufgaben dafür, dass die Landschaft und die Lebensräume der Tiere und Pflanzen geschont und grundsätzlich erhalten werden.[^art_5-1]
 
-### 2 Lässt sich eine Beeinträchtigung schutzwürdiger Lebensräume durch technische Eingriffe unter Abwägung aller Interessen nicht vermeiden, hat der Verursacher für besondere Massnahmen zu deren bestmöglichem Schutz, für Wiederherstellung oder für angemessenen Ersatz im Sinn des ökologischen Ausgleichs zu sorgen.
+<sup>2</sup> Lässt sich eine Beeinträchtigung schutzwürdiger Lebensräume durch technische Eingriffe unter Abwägung aller Interessen nicht vermeiden, hat der Verursacher für besondere Massnahmen zu deren bestmöglichem Schutz, für Wiederherstellung oder für angemessenen Ersatz im Sinn des ökologischen Ausgleichs zu sorgen.
 
-### 3 Die Pflichten zur Beachtung des Natur- und Landschaftsschutzes gelten unabhängig von der Einstufung des Objekts im Sinn von § 16.
+<sup>3</sup> Die Pflichten zur Beachtung des Natur- und Landschaftsschutzes gelten unabhängig von der Einstufung des Objekts im Sinn von § 16.
 
-### 4 Die Behörden erfüllen diese Pflichten, indem sie 8
+<sup>4</sup> Die Behörden erfüllen diese Pflichten, indem sie[^art_5-2] a. eigene Bauten und Anlagen entsprechend planen, gestalten und unterhalten oder auf ihre Errichtung verzichten, b. Konzessionen und Bewilligungen allenfalls unter Bedingungen und Auflagen erteilen oder verweigern, c. Beiträge allenfalls unter Bedingungen und Auflagen gewähren oder verweigern.
 
-## a. eigene Bauten und Anlagen entsprechend planen, gestalten und unterhalten oder auf ihre Errichtung verzichten,
+[^art_5-1]: Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), wurden der Absatz 1 und der Einleitungssatz von Absatz 4 neu gefasst. 
+[^art_5-2]: Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), wurden der Absatz 1 und der Einleitungssatz von Absatz 4 neu gefasst. 
 
-## b. Konzessionen und Bewilligungen allenfalls unter Bedingungen und Auflagen erteilen oder verweigern,
+### § 6[^art_6-1] <a id="art-6"></a>
 
-## c. Beiträge allenfalls unter Bedingungen und Auflagen gewähren oder verweigern.
+Stellungnahme der zuständigen Dienststelle Haben Entscheide oder Beschlüsse von Kanton oder Gemeinden auf die Landschaften oder die Lebensräume von Tieren und Pflanzen, die in den Bestandesaufnahmen nach § 15 enthalten sind, erhebliche Auswirkungen, ist vorgängig die Stellungnahme der zuständigen Dienststelle einzuholen. 4
 
-§ 6 9            Stellungnahme der zuständigen Dienststelle
+[^art_6-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
 
-## Haben Entscheide oder Beschlüsse von Kanton oder Gemeinden auf die Landschaften oder die Lebensräume von Tieren und Pflanzen, die in den Bestandesaufnahmen nach § 15 enthalten sind, erhebliche Auswirkungen, ist vorgängig die Stellungnahme der zuständigen Dienststelle einzuholen.
+### § 7 <a id="art-7"></a>
 
-### § 7 Naturnahe Land- und Waldwirtschaft <a id="art-7"></a>
-
-## Der Regierungsrat unterstützt Bestrebungen für eine naturnahe Land- und Waldwirtschaft, die freilebende Tiere und Pflanzen schont und die Vielfalt der Landschaft gewährleistet.
+Naturnahe Land- und Waldwirtschaft Der Regierungsrat unterstützt Bestrebungen für eine naturnahe Land- und Waldwirtschaft, die freilebende Tiere und Pflanzen schont und die Vielfalt der Landschaft gewährleistet.
 
 ## III. Ökologischer Ausgleich
 
 ### § 8 Ökologische Ausgleichsflächen <a id="art-8"></a>
 
-### 1 Mit neuen ökologischen Ausgleichsflächen sollen die Überlebenschancen der vorhandenen Tier- und Pflanzenarten gesichert werden. Sie dienen
+<sup>1</sup> Mit neuen ökologischen Ausgleichsflächen sollen die Überlebenschancen der vorhandenen Tier- und Pflanzenarten gesichert werden. Sie dienen a. der Erweiterung und Vernetzung bestehender und isolierter naturnaher Lebensräume für Tiere und Pflanzen, b. der Schaffung neuer Lebensräume für Tiere und Pflanzen, c. der Unterstützung einer naturnahen Bodennutzung, d. der Bereicherung des Landschaftsbildes.
 
-## a. der Erweiterung und Vernetzung bestehender und isolierter naturnaher Lebensräume für Tiere und Pflanzen,
+<sup>2</sup> Als ökologische Ausgleichsflächen gelten insbesondere naturnahe Hecken, Feldgehölze, Waldränder, offene Bachläufe, Kleingewässer sowie extensiv genutzte Kulturlandflächen und Böschungen.
 
-## b. der Schaffung neuer Lebensräume für Tiere und Pflanzen,
+### § 9[^art_9-1] Grundsatz <a id="art-9"></a>
 
-## c. der Unterstützung einer naturnahen Bodennutzung,
+<sup>1</sup> Die Gemeinden sorgen dafür, dass in intensiv genutzten Gebieten innerhalb und ausserhalb von Siedlungen genügend ökologische Ausgleichsflächen vorhanden sind. Ökologische Ausgleichsflächen sind insbesondere auf den Grundstücken des Kantons und der Gemeinden zu schaffen und zu unterhalten.
 
-## d. der Bereicherung des Landschaftsbildes.
+<sup>2</sup> Ist der Bestand an ökologischen Ausgleichsflächen ungenügend oder sind die Wechselbeziehungen unter ihnen unterbrochen, sorgen die Gemeinden für eine Ergänzung oder Vernetzung.
 
-### 2 Als ökologische Ausgleichsflächen gelten insbesondere naturnahe Hecken, Feldgehölze, Waldränder, offene Bachläufe, Kleingewässer sowie extensiv genutzte Kulturlandflächen und Böschungen. 
+[^art_9-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-#### § 9 Grundsatz <a id="art-9"></a>
+### § 10 Leitplanung <a id="art-10"></a>
 
-### 1 Kanton und Gemeinden sorgen dafür, dass in intensiv genutzten Gebieten innerhalb und ausserhalb von Siedlungen genügend ökologische Ausgleichsflächen vorhanden sind. Insbesondere haben sie auf ihren eigenen Grundstücken ökologische Ausgleichsflächen zu schaffen und zu unterhalten.
+<sup>1</sup> Die Gemeinden erlassen in Zusammenarbeit mit der zuständigen Dienststelle einen Leitplan für die anzustrebenden Ergänzungen oder Vernetzungen der ökologischen Ausgleichsflächen.[^art_10-1]
 
-### 2 Ist der Bestand ungenügend oder sind die Wechselbeziehungen unterbrochen, die Gemeinden oder der Kanton für eine Ergänzung oder Vernetzung.
+<sup>2</sup> Die ökologischen Verhältnisse der umliegenden Gemeinden sind mitzuberücksichtigen. 5
 
-#### § 10 Leitplanung <a id="art-10"></a>
+<sup>3</sup> Der Leitplan ist innert fünf Jahren nach Inkrafttreten dieses Gesetzes aufzustellen. Er ist öffentlich bekanntzumachen.
 
-### 1 Die Gemeinden erlassen in Zusammenarbeit mit der zuständigen Dienststelle einen Leitplan für die anzustrebenden Ergänzungen oder Vernetzungen der ökologischen Ausgleichsflächen. 10 
+[^art_10-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
 
-### 2 Die ökologischen Verhältnisse der umliegenden Gemeinden sind mitzuberücksichtigen.
+### § 11 Vorgehen <a id="art-11"></a>
 
-### 3 Der Leitplan ist innert fünf Jahren nach Inkrafttreten dieses Gesetzes aufzustellen. Er ist öffentlich bekanntzumachen.
+<sup>1</sup> Die Ergänzung oder Vernetzung der ökologischen Ausgleichsflächen hat durch Vereinbarungen mit den Grundeigentümern und Bewirtschaftern zu erfolgen.
 
-#### § 11 Vorgehen <a id="art-11"></a>
+<sup>2</sup> Sind wichtige Wechselbeziehungen unter den ökologischen Ausgleichsflächen unterbrochen, kann die Gemeinde die Ergänzung oder Vernetzung durch Verordnung oder Verfügung anordnen.[^art_11-1]
 
-### 1 Die Ergänzung oder Vernetzung der ökologischen Ausgleichsflächen hat durch Vereinbarungen mit den Grundeigentümern und Bewirtschaftern zu erfolgen.
+<sup>3</sup> Sind weder der Eigentümer noch der Bewirtschafter bereit oder in der Lage, durch Verordnung oder Verfügung angeordnete Massnahmen selber zu treffen, haben sie die Ersatzvornahme zu dulden.
 
-### 2 Sind wichtige Wechselbeziehungen unterbrochen, kann der Regierungsrat die Ergänzung oder Vernetzung durch Verordnung oder Verfügung anordnen oder die betroffene Gemeinde dazu verhalten.
-
-### 3 Sind weder der Eigentümer noch der Bewirtschafter bereit oder in der Lage, durch Verordnung oder Verfügung angeordnete Massnahmen selber zu treffen, haben sie die Ersatzvornahme zu dulden.
+[^art_11-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
 ## IV. Besondere Schutzobjekte
 
 ### 1. Gegenstand
 
-#### § 12 Lebensräume von Tieren und Pflanzen <a id="art-12"></a>
+#### § 12 <a id="art-12"></a>
 
-## Schutzwürdig können insbesondere folgende Lebensräume von Tieren und Pflanzen sein:
+Lebensräume von Tieren und Pflanzen Schutzwürdig können insbesondere folgende Lebensräume von Tieren und Pflanzen sein: a. stehende und fliessende Gewässer, ihre Ufer und Auen, b. Heiden, Moore, Sümpfe, Quell- und Hochstaudenfluren, c. Magerwiesen und Trockenstandorte, d. Hecken, Feldgehölze und Waldränder mit ihren Säumen sowie wertvolle Einzelbäume, e. Naturwälder, f. Fels-, Steinschutt- und Geröllfluren, g. alpine Urwiesen, h. Sekundärstandorte wie Steinbrüche, Kies- und Mergelgruben, Torf- und Lehmstiche, i. Schlaf- und Brutstätten gefährdeter Tierarten in Bauten.
 
-## a. stehende und fliessende Gewässer, ihre Ufer und Auen,
+#### § 13 <a id="art-13"></a>
 
-## b. Heiden, Moore, Sümpfe, Quell- und Hochstaudenfluren,
+Tier-, Pflanzen- und Pilzarten Schutzwürdig sind insbesondere Tier-, Pflanzen- und Pilzarten, a. deren Bestand in den letzten Jahrzehnten stark abgenommen hat, 6
 
-## c. Magerwiesen und Trockenstandorte,
+b. die nie häufig waren oder c. deren Bestand ohne Schutzmassnahmen nicht gewährleistet ist.
 
-## d. Hecken, Feldgehölze und Waldränder mit ihren Säumen sowie wertvolle Einzelbäume,
+#### § 14 <a id="art-14"></a>
 
-## e. Naturwälder,
+Landschaften und Einzelobjekte Schutzwürdig können insbesondere folgende Landschaften sein: a. See- und Flusslandschaften, b. reich gegliederte Landschaften mit einer hohen Dichte verschiedenartiger Lebensräume, c. Landschaften, die aufgrund ihrer Geomorphologie einzigartig sind, d. traditionelle Kulturlandschaften mit ausgedehnten Hochstamm-Obstgärten oder andern Eigenheiten, die aus besonderer Bewirtschaftung hervorgegangen sind, e. Aussichtspunkte, f. Felsformationen, Schluchten und Höhlen, Karstformen, Bergsturzgebiete und insbesondere durch Gletscher und Wassereinwirkung entstandene Oberflächenformen, g. geologische Aufschlüsse, Findlinge, Mineralien- und Fossilfundstellen, h. Landschaftselemente von historischer Bedeutung (historische Wege).
 
-## f. Fels-, Steinschutt- und Geröllfluren,
+### 2. Inventare[^2_inventare16-1]
 
-## g. alpine Urwiesen,
+[^2_inventare16-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-## h. Sekundärstandorte wie Steinbrüche, Kies- und Mergelgruben, Torf- und Lehmstiche,
+## §§ 15–16 [^15_16_17-1]
 
-## i. Schlaf- und Brutstätten gefährdeter Tierarten in Bauten.
-
-### § 13 Tier-, Pflanzen- und Pilzarten <a id="art-13"></a>
-
-## Schutzwürdig sind insbesondere Tier-, Pflanzen- und Pilzarten,
-
-## a. deren Bestand in den letzten Jahrzehnten stark abgenommen hat,
-
-## b. die nie häufig waren oder
-
-## c. deren Bestand ohne Schutzmassnahmen nicht gewährleistet ist.
-
-### § 14 Landschaften und Einzelobjekte <a id="art-14"></a>
-
-## Schutzwürdig können insbesondere folgende Landschaften sein:
-
-## a. See- und Flusslandschaften,
-
-## b. reich gegliederte Landschaften mit einer hohen Dichte verschiedenartiger Lebensräume,
-
-## c. Landschaften, die aufgrund ihrer Geomorphologie einzigartig sind,
-
-## d. traditionelle Kulturlandschaften mit ausgedehnten Hochstamm-Obstgärten oder andern Eigenheiten, die aus besonderer Bewirtschaftung hervorgegangen sind,
-
-## e. Aussichtspunkte,
-
-## f. Felsformationen, Schluchten und Höhlen, Karstformen, Bergsturzgebiete und insbesondere durch Gletscher und Wassereinwirkung entstandene Oberflächenformen,
-
-## g. geologische Aufschlüsse, Findlinge, Mineralien- und Fossilfundstellen,
-
-## h. Landschaftselemente von historischer Bedeutung (historische Wege).
-
-### 2. Bestandesaufnahmen und Inventare
-
-#### § 15 Bestandesaufnahmen <a id="art-15"></a>
-
-## Der Kanton lässt in Zusammenarbeit mit den Gemeinden Bestandesaufnahmen der Objekte nach den §§ 12 und 14 und ihrer Wechselbeziehungen erarbeiten. Die Betroffenen sind in geeigneter Weise über die Bestandesaufnahme vorgängig zu informieren.
-
-### § 16 Unterteilung <a id="art-16"></a>
-
-## Die schutzwürdigen Objekte werden unterteilt in solche von nationaler 11 , von regionaler und von lokaler Bedeutung.
+[^15_16_17-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
 ### § 17 Inventar der Objekte von regionaler Bedeutung <a id="art-17"></a>
 
-### 1 Der Regierungsrat erlässt nach Anhören der betroffenen Gemeinden ein Inventar der Objekte, denen regionale Bedeutung zukommt. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen. 12 
+<sup>1</sup> Der Regierungsrat erlässt nach Anhören der betroffenen Gemeinden ein Inventar der Objekte, denen regionale Bedeutung zukommt. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.[^art_17-1]
 
-### 2 Die Einstufung als Objekt von regionaler Bedeutung stützt sich auf Kriterien wie Seltenheit, Gefährdung, Eigenart, typischer Charakter, wissenschaftlicher und pädagogischer Wert, Lage, Vielfalt, Grösse und Verteilung.
+<sup>2</sup> Die Einstufung als Objekt von regionaler Bedeutung stützt sich auf Kriterien wie Seltenheit, Gefährdung, Eigenart, typischer Charakter, wissenschaftlicher und pädagogischer Wert, Lage, Vielfalt, Grösse und Verteilung.
 
-### 3 Das Inventar enthält eine Umschreibung der Objekte, die massgeblichen Kriterien für ihre Einstufung und Aussagen über die erforderlichen Schutzmassnahmen.
+<sup>3</sup> Das Inventar enthält eine Umschreibung der Objekte, die massgeblichen Kriterien für ihre Einstufung und Aussagen über die erforderlichen Schutzmassnahmen.
 
-§ 18 13         Inventar der Objekte von lokaler Bedeutung
+[^art_17-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
 
-### 1 Die Gemeinden erlassen nach Anhören der zuständigen Dienststelle ein Inventar der Objekte, denen lokale
+### § 18[^art_18-1] Inventar der Objekte von lokaler Bedeutung <a id="art-18"></a>
 
-## Bedeutung zukommt.
+<sup>1</sup> Die Gemeinden erlassen ein Inventar der Objekte, denen lokale Bedeutung zukommt. 7
 
-### 2 Das Inventar bedarf der Genehmigung des zuständigen Departementes.
+<sup>2</sup> Die Verwaltungs- und die Verwaltungsgerichtsbeschwerde gegen den Erlass des Inventars sind ausgeschlossen.
 
-### 3 Die Verwaltungs- und die Verwaltungsgerichtsbeschwerde gegen den Erlass und die Genehmigung des Inventars sind ausgeschlossen.
+[^art_18-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-#### § 19 Frist <a id="art-19"></a>
+### § 19 <a id="art-19"></a>
 
-## Die Inventare der Objekte von regionaler und lokaler Bedeutung sind innert fünf Jahren nach Inkrafttreten dieses Gesetzes zu erlassen.
+Frist Die Inventare der Objekte von regionaler und lokaler Bedeutung sind innert fünf Jahren nach Inkrafttreten dieses Gesetzes zu erlassen.
 
-### § 20 Anpassung <a id="art-20"></a>
+### § 20[^art_20-1] <a id="art-20"></a>
 
-## Die Bestandesaufnahmen und die Inventare sind regelmässig nachzuführen und in der Regel alle zehn Jahre, wenn möglich im Zusammenhang mit der Revision der Ortsplanung, gesamthaft zu überarbeiten.
+Anpassung Die Inventare sind regelmässig nachzuführen.
+
+[^art_20-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
 ## V. Schutzmassnahmen
 
-### § 21 Schutz- und Unterhaltserfordernis <a id="art-21"></a>
+### § 21 <a id="art-21"></a>
 
-## Die zuständigen Behörden des Kantons und der Gemeinden prüfen, ob und welche Massnahmen zum Schutz und Unterhalt der Objekte von nationaler, regionaler und lokaler Bedeutung erforderlich sind.
+Schutz- und Unterhaltserfordernis Die zuständigen Behörden des Kantons und der Gemeinden prüfen, ob und welche Massnahmen zum Schutz und Unterhalt der Objekte von nationaler, regionaler und lokaler Bedeutung erforderlich sind.
 
 ### § 22 Form der Schutzmassnahmen <a id="art-22"></a>
 
-### 1 Als Schutzmassnahmen gelten
+<sup>1</sup> Als Schutzmassnahmen gelten a. Schutzzonen in Zonenplänen und Vorschriften in Bau- und Zonenreglementen, b. Schutzverordnungen, c. Verfügungen über Einzelobjekte, die nur einen Grundeigentümer betreffen, d. Vereinbarungen mit Grundeigentümern oder Bewirtschaftern.
 
-## a. Schutzzonen in Zonenplänen und Vorschriften in Bau- und Zonenreglementen,
+<sup>2</sup> Schutzmassnahmen der Gemeinden sind nach Möglichkeit im Rahmen der Ortsplanung zu treffen.
 
-## b. Schutzverordnungen,
+<sup>3</sup> Schutzmassnahmen des Kantons erfolgen in der Regel durch Schutzverordnungen.
 
-## c. Verfügungen über Einzelobjekte, die nur einen Grundeigentümer betreffen,
+<sup>4</sup> Die Einzelheiten von Schutz und Unterhalt sind in der Regel durch Vereinbarungen mit den Grundeigentümern oder Bewirtschaftern festzulegen.
 
-## d. Vereinbarungen mit Grundeigentümern oder Bewirtschaftern.
-
-### 2 Schutzmassnahmen der Gemeinden sind nach Möglichkeit im Rahmen der Ortsplanung zu treffen.
-
-### 3 Schutzmassnahmen des Kantons erfolgen in der Regel durch Schutzverordnungen.
-
-### 4 Die Einzelheiten von Schutz und Unterhalt sind in der Regel durch Vereinbarungen mit den Grundeigentümern oder Bewirtschaftern festzulegen.
-
-### 5 Schutz und Unterhalt können auch durch den Erwerb von Grundstücken oder dinglichen Rechten oder durch
-
-## Landumlegungen sichergestellt werden.
+<sup>5</sup> Schutz und Unterhalt können auch durch den Erwerb von Grundstücken oder dinglichen Rechten oder durch Landumlegungen sichergestellt werden.
 
 ### § 23 Massnahmen des Kantons <a id="art-23"></a>
 
-### 1 Der Regierungsrat erlässt die erforderlichen Verordnungen zum Schutz und Unterhalt der Objekte von nationaler und regionaler Bedeutung, zur Erhaltung von Hecken und Feldgehölzen und zum Schutz bedrohter Tier-, Pflanzen- und Pilzarten.
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Verordnungen, und die sonst zuständigen Behörden des Kantons treffen die erforderlichen Massnahmen zum Schutz und Unter- 8
 
-### 2 Die betroffenen Gemeinden sind anzuhören.
+halt der Objekte von nationaler und regionaler Bedeutung, zur Erhaltung von Hecken und Feldgehölzen und zum Schutz bedrohter Tier-, Pflanzen- und Pilzarten.[^art_23-1]
 
-### 3 Der Regierungsrat kann die Befugnis zum Schutz und Unterhalt ganz oder teilweise der betroffenen Gemeinde übertragen. 
+<sup>2</sup> Die betroffenen Gemeinden sind anzuhören.
 
-#### § 24 Massnahmen der Gemeinden <a id="art-24"></a>
+<sup>3</sup> Der Regierungsrat kann die Befugnis zum Schutz und Unterhalt ganz oder teilweise der betroffenen Gemeinde übertragen.
 
-### 1 Die Gemeinden treffen die erforderlichen Massnahmen zum Schutz und Unterhalt der Objekte von lokaler Bedeutung.
+[^art_23-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-### 2 Die zuständige Instanz der Gemeinde für den Erlass von Verordnungen ist in der Gemeindeordnung oder im Bau- und Zonenreglement zu regeln. Solange keine Regelung getroffen ist, ist der Gemeinderat zuständig.
+### § 24 Massnahmen der Gemeinden <a id="art-24"></a>
 
-#### § 25 Inhalt <a id="art-25"></a>
+<sup>1</sup> Die Gemeinden treffen die erforderlichen Massnahmen zum Schutz und Unterhalt der Objekte von lokaler Bedeutung.
 
-## Die Schutzmassnahmen sollen enthalten:
+<sup>2</sup> …[^art_24-1]
 
-## a. eine genaue Bezeichnung der Schutzobjekte,
+[^art_24-1]: Aufgehoben durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## b. den Schutzzweck,
+### § 25 <a id="art-25"></a>
 
-## c. die Schutzvorschriften, Eigentumsbeschränkungen sowie allfällige Pflege- und Wiederherstellungsmassnahmen,
-
-## d. die grundsätzliche Art allfälliger Abgeltungen.
+Inhalt Die Schutzmassnahmen sollen enthalten: a. eine genaue Bezeichnung der Schutzobjekte, b. den Schutzzweck, c. die Schutzvorschriften, Eigentumsbeschränkungen sowie allfällige Pflege- und Wiederherstellungsmassnahmen, d. die grundsätzliche Art allfälliger Abgeltungen.
 
 ### § 26 Eigentumsbeschränkungen <a id="art-26"></a>
 
-### 1 In den Schutzverordnungen und Verfügungen können Eigentumsbeschränkungen angeordnet werden.
+<sup>1</sup> In den Schutzverordnungen und Verfügungen können Eigentumsbeschränkungen angeordnet werden.
 
-### 2 Soweit andere Massnahmen nicht genügen, können Grundstücke oder dingliche Rechte enteignet werden.
+<sup>2</sup> Soweit andere Massnahmen nicht genügen, können Grundstücke oder dingliche Rechte enteignet werden.
 
-§ 27 14         Pflegepläne
+### § 27[^art_27-1] Pflegepläne <a id="art-27"></a>
 
-### 1 Trifft der Kanton eine Schutzmassnahme, kann die zuständige Dienststelle einen Pflegeplan aufstellen. Die betroffenen Gemeinden und Grundeigentümer und/oder Bewirtschafter sind anzuhören.
+<sup>1</sup> Trifft der Kanton eine Schutzmassnahme, kann die zuständige Dienststelle einen Pflegeplan aufstellen. Die betroffenen Gemeinden, Bewirtschafter und Grundeigentümer sind anzuhören. [^art_27-2]
 
-### 2 Trifft die Gemeinde eine Schutzmassnahme, kann der Gemeinderat einen Pflegeplan aufstellen. Die zuständige Dienststelle und die betroffenen Grundeigentümer und/oder Bewirtschafter sind anzuhören.
+<sup>2</sup> Trifft die Gemeinde eine Schutzmassnahme, kann sie einen Pflegeplan aufstellen. Die betroffenen Bewirtschafter und Grundeigentümer und, bei Objekten von nationaler oder regionaler Bedeutung, die zuständige Dienststelle sind anzuhören. 9
 
-### 3 Der Pflegeplan regelt die Durchführung von Nutzung und Unterhalt im Rahmen der Schutzmassnahme.
+<sup>3</sup> Der Pflegeplan regelt die Durchführung von Nutzung und Unterhalt im Rahmen der Schutzmassnahme.
 
-#### § 28 Durchführung der Pflege <a id="art-28"></a>
+[^art_27-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+[^art_27-2]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-### 1 Die Pflege geschützter Gebiete bleibt grundsätzlich den Bewirtschaftern überlassen.
+### § 28 Durchführung der Pflege <a id="art-28"></a>
 
-### 2 Mit den Bewirtschaftern können Pflegevereinbarungen getroffen werden. Die Grundeigentümer sind in der Regel anzuhören oder über getroffene Vereinbarungen zu verständigen.
+<sup>1</sup> Die Pflege geschützter Gebiete bleibt grundsätzlich den Bewirtschaftern überlassen.
 
-### 3 Ist der Bewirtschafter nicht bereit, die vorgesehenen Nutzungs- und Unterhaltsmassnahmen durchzuführen, können er und der Eigentümer durch Verfügung der zuständigen Behörde verpflichtet werden, die Vornahme durch Dritte zu dulden.
+<sup>2</sup> Mit den Bewirtschaftern können Pflegevereinbarungen getroffen werden. Die Grundeigentümer sind in der Regel anzuhören oder über getroffene Vereinbarungen zu verständigen.
 
-§ 29 15         Ausnahmen von Schutzvorschriften
+<sup>3</sup> Ist der Bewirtschafter nicht bereit, die vorgesehenen Nutzungs- und Unterhaltsmassnahmen durchzuführen, können er und der Eigentümer durch Verfügung der zuständigen Behörde verpflichtet werden, die Vornahme durch Dritte zu dulden.
 
-### 1 Ausnahmen von den Schutzvorschriften in Verordnungen können bewilligt werden, wenn sie im Interesse des Schutzziels liegen oder wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist. Die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
+### § 29[^art_29-1] Ausnahmen von Schutzvorschriften <a id="art-29"></a>
 
-### 2 Bei Ausnahmebewilligungen für Bauvorhaben ausserhalb der Bauzonen finden die §§ 180–182 des Planungs- und Baugesetzes 16 Anwendung. Über andere Ausnahmebewilligungen entscheidet bei kantonalen Schutzmassnahmen die zuständige Dienststelle, sonst der Gemeinderat.
+<sup>1</sup> Ausnahmen von den Schutzvorschriften in Verordnungen können bewilligt werden, wenn sie im Interesse des Schutzziels liegen oder wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist. Die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-### 3 Ausnahmebewilligungen für Bauten und Anlagen oder Tätigkeiten, die ein geschütztes Objekt beeinträchtigen, sind mit der Auflage zu versehen, in der näheren Umgebung Ersatz im Sinn des ökologischen Ausgleichs zu schaffen.
+<sup>2</sup> Bei Ausnahmebewilligungen für Bauvorhaben ausserhalb der Bauzonen finden die §§ 180–182 des Planungs- und Baugesetzes[^art_29-2] Anwendung. Über andere Ausnahmebewilligungen entscheidet bei kantonalen Schutzmassnahmen die zuständige Dienststelle, sonst die Gemeinde.[^art_29-3]
 
-#### § 30 Ersatzabgabe <a id="art-30"></a>
+<sup>3</sup> Ausnahmebewilligungen für Bauten und Anlagen oder Tätigkeiten, die ein geschütztes Objekt beeinträchtigen, sind mit der Auflage zu versehen, in der näheren Umgebung Ersatz im Sinn des ökologischen Ausgleichs zu schaffen.
 
-### 1 Ist für den Gesuchsteller ein Ersatz für das beeinträchtigte Objekt nicht möglich, hat er einen Betrag in den Fonds für Natur- und Landschaftsschutz einzuzahlen.
+[^art_29-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+[^art_29-2]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_29-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### 2 Der Betrag wird durch die Bewilligungsbehörde festgelegt. Er ist in der Regel für den ökologischen Ausgleich in der Umgebung des Objekts zu verwenden.
+### § 30 Ersatzabgabe <a id="art-30"></a>
 
-### 3 Die Höhe des Betrags richtet sich nach den Aufwendungen für einen Ersatz der beeinträchtigten Fläche beziehungsweise für Ersatzmassnahmen bei unterbrochenen Wechselbeziehungen. Er umfasst die Kosten für den erforderlichen Landerwerb, allfällige bauliche Massnahmen, Neupflanzungen, die nach dem Gesetz zu leistenden Abgeltungen und Pflegebeiträge für eine Dauer von zehn Jahren sowie für nachweisbaren sonstigen Aufwand.
+<sup>1</sup> Ist für den Gesuchsteller ein Ersatz für das beeinträchtigte Objekt nicht möglich, hat er einen Betrag in den Fonds für Natur- und Landschaftsschutz einzuzahlen.
+
+<sup>2</sup> Der Betrag wird durch die Bewilligungsbehörde festgelegt. Er ist in der Regel für den ökologischen Ausgleich in der Umgebung des Objekts zu verwenden.
+
+<sup>3</sup> Die Höhe des Betrags richtet sich nach den Aufwendungen für einen Ersatz der beeinträchtigten Fläche beziehungsweise für Ersatzmassnahmen bei unterbrochenen Wechselbeziehungen. Er umfasst die Kosten für den erforderlichen Landerwerb, allfällige bauliche Massnahmen, Neupflanzungen, die nach dem Gesetz zu leistenden Abgeltun- 10
+
+gen und Pflegebeiträge für eine Dauer von zehn Jahren sowie für nachweisbaren sonstigen Aufwand.
 
 ## VI. Entschädigungen und Beiträge
 
@@ -327,315 +281,229 @@ source_format: "pdf"
 
 #### § 31 Entschädigung und Verfahren <a id="art-31"></a>
 
-### 1 Eigentumsbeschränkungen aufgrund dieses Gesetzes, die einer Enteignung gleichkommen, werden voll entschädigt.
+<sup>1</sup> Eigentumsbeschränkungen aufgrund dieses Gesetzes, die einer Enteignung gleichkommen, werden voll entschädigt.
 
-### 2 Das Verfahren und die Entschädigung bei Enteignungen oder enteignungsähnlichen Eigentumsbeschränkungen richten sich nach dem Enteignungsgesetz.
+<sup>2</sup> Das Verfahren und die Entschädigung bei Enteignungen oder enteignungsähnlichen Eigentumsbeschränkungen richten sich nach dem Enteignungsgesetz.
 
 ### 2. Beiträge
 
-#### § 32 Pflegebeiträge <a id="art-32"></a>
+#### § 32[^art_32-1] Pflegebeiträge und Abgeltungen <a id="art-32"></a>
 
-### 1 Der Bewirtschafter hat Anspruch auf einen angemessenen Beitrag an die Aufwendungen der Pflege, die aufgrund einer Schutzmassnahme in einem Pflegeplan vorgesehen oder vertraglich vereinbart ist.
+<sup>1</sup> Die Bewirtschafter haben Anspruch auf angemessene Beiträge an ihre Aufwendungen als Folge von Schutzmassnahmen oder Massnahmen des ökologischen Ausgleichs nach diesem Gesetz. Ebenso haben sie Anspruch auf angemessene Abgeltungen ihrer Ertragsausfälle als Folge solcher Massnahmen.
 
-### 2 Die Höhe des Beitrags wird nach Art und Umfang des Aufwands abgestuft. Der Mehraufwand für die Bewirtschaftung von Hang- und Steillagen gilt durch die Ausrichtung entsprechender Direktzahlungen nach dem Bundesgesetz über die Landwirtschaft vom 29. April 1998 17 als abgegolten. 18 
+<sup>2</sup> Die Höhe der Beiträge und der Abgeltungen richtet sich insbesondere nach a. dem Aufwand für die Bewirtschaftung, b. den Bewirtschaftungsbedingungen, c. dem Ertragsausfall bei einer standortgerechten Nutzung, d. der ökologischen Qualität, namentlich der Artenvielfalt.
 
-### 3 Die Pflegebeiträge sind der Teuerung anzupassen.
+<sup>3</sup> Entschädigungen für die gleichen Leistungen nach Massgabe anderer Rechtsgrundlagen, namentlich der Landwirtschaftsgesetzgebung, werden angerechnet. Doppelzahlungen sind ausgeschlossen.
 
-#### § 33 Abgeltung von Mindererträgen <a id="art-33"></a>
+<sup>4</sup> Die Abgeltungen sind in Verfügungen oder Verträgen mit einer Geltungsdauer von höchstens zehn Jahren festzulegen. Nach Ablauf dieser Dauer sind sie veränderten Verhältnissen anzupassen oder, wenn die Voraussetzungen erfüllt sind, durch Pflegebeiträge zu ersetzen. 11
 
-### 1 Der Grundeigentümer oder, wenn das Land verpachtet ist, der Bewirtschafter hat Anspruch auf eine angemessene Abgeltung, wenn durch eine Schutzmassnahme nach diesem Gesetz die rechtmässige und der Eignung des Grundstücks entsprechende Nutzung eingeschränkt oder erschwert wird.
+[^art_32-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-### 2 Die Höhe der Abgeltung wird nach dem Mass der Mindererträge oder Erschwerung der Bewirtschaftung abgestuft. Entschädigungen aufgrund anderer Rechtsgrundlagen werden angerechnet.
+#### § 33[^art_33-1] <a id="art-33"></a>
 
-### 3 Die Abgeltungen sind in Verfügungen oder Verträgen mit einer Geltungsdauer von höchstens zehn Jahren festzulegen. Nach Ablauf dieser Dauer sind sie veränderten Verhältnissen anzupassen oder, wenn die Voraussetzungen erfüllt sind, durch Pflegebeiträge zu ersetzen.
+[^art_33-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-#### § 34 Allgemeine Beiträge <a id="art-34"></a>
+#### § 34 <a id="art-34"></a>
 
-## Der Kanton kann Gemeinden, privaten Vereinigungen für Natur- und Landschaftsschutz und Privaten Beiträge ausrichten für
+Allgemeine Beiträge Der Kanton kann Gemeinden, privaten Vereinigungen für Natur- und Landschaftsschutz und Privaten Beiträge ausrichten für a. weitere Schutz- oder Pflegemassnahmen, b. die Verbesserung oder Neuschaffung von Lebensräumen von Tieren und Pflanzen, c. den Erwerb von Grundstücken oder dinglichen Rechten, d. die Übernahme von Kontrollaufgaben, e. wissenschaftliche Untersuchungen und Publikationen.
 
-## a. weitere Schutz- oder Pflegemassnahmen,
+#### § 35 Einstellung und Rückforderung <a id="art-35"></a>
 
-## b. die Verbesserung oder Neuschaffung von Lebensräumen von Tieren und Pflanzen,
+<sup>1</sup> Werden Beiträge nicht zweckentsprechend verwendet oder werden Auflagen und Bedingungen nicht eingehalten, sind die Leistungen ganz oder teilweise einzustellen. Unrechtmässig bezogene Leistungen können mit Zins von fünf Prozent zurückgefordert werden.
 
-## c. den Erwerb von Grundstücken oder dinglichen Rechten,
+<sup>2</sup> Das Nähere regelt das Staatsbeitragsgesetz vom 17. September 1996[^art_35-1].[^art_35-2]
 
-## d. die Übernahme von Kontrollaufgaben,
-
-## e. wissenschaftliche Untersuchungen und Publikationen.
-
-### § 35 Einstellung und Rückforderung <a id="art-35"></a>
-
-### 1 Werden Beiträge nicht zweckentsprechend verwendet oder werden Auflagen und Bedingungen nicht eingehalten, sind die Leistungen ganz oder teilweise einzustellen. Unrechtmässig bezogene Leistungen können mit Zins von fünf Prozent zurückgefordert werden.
-
-### 2 Das Nähere regelt das Staatsbeitragsgesetz vom 17. September 1996 19 . 20
+[^art_35-1]: SRL Nr. 601
+[^art_35-2]: Fassung gemäss Änderung vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
 
 ### 3. Kostentragung und Finanzierung
 
-#### § 36 Kostentragung <a id="art-36"></a>
+#### § 36[^art_36-1] Kostentragung <a id="art-36"></a>
 
-### 1 Der Kanton trägt die nach Abzug der Bundessubventionen verbleibenden Kosten der Schutz- und Unterhaltsmassnahmen für Objekte von nationaler und regionaler Bedeutung. Den betroffenen Gemeinden können bis zu 50 Prozent der Restkosten überbunden werden.
+<sup>1</sup> Der Kanton trägt die Kosten der Schutz- und Unterhaltsmassnahmen für Objekte von nationaler und regionaler Bedeutung.
 
-### 2 Die Standortgemeinde trägt die nach Abzug der Bundessubventionen verbleibenden Kosten der Schutz- und Unterhaltsmassnahmen für Objekte von lokaler Bedeutung. Der Kanton leistet Beiträge bis zu 60 Prozent. In Ausnahmefällen kann dieser Ansatz erhöht werden.
+<sup>2</sup> Die Standortgemeinde trägt die Kosten der Schutz- und Unterhaltsmassnahmen für Objekte von lokaler Bedeutung. Die Beiträge des Bundes an diese Kosten werden den Gemeinden nach Massgabe ihres Aufwandes vergütet.
 
-### 3 Der Regierungsrat entscheidet nach Anhören der betroffenen Gemeinden über die Überbindung von Kosten und die Leistung von Beiträgen an die Gemeinden. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+[^art_36-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-21
+#### § 37 <a id="art-37"></a>
 
-### 4 Die Überbindung von Kosten und die Leistung von Beiträgen richten sich nach dem Ressourcenindex gemäss § 4 des Gesetzes über den Finanzausgleich vom 5. März 2002 22 und dem Gesamtaufwand der Gemeinde für den Natur- und Landschaftsschutz. 21 
+Voranschlag Jährlich wiederkehrende Ausgaben werden aus der Laufenden Rechnung bestritten.
 
-#### § 37 Voranschlag <a id="art-37"></a>
+#### § 38 Fonds für Natur- und Landschaftsschutz <a id="art-38"></a>
 
-## Jährlich wiederkehrende Ausgaben werden aus der Laufenden Rechnung bestritten.
+<sup>1</sup> Der Kanton unterhält einen Fonds für Natur- und Landschaftsschutz. Der Fonds dient zur Finanzierung der dem Kanton aus diesem Gesetz erwachsenden Aufwendungen für 12
 
-### § 38 Fonds für Natur- und Landschaftsschutz <a id="art-38"></a>
+den Erwerb von Grundstücken oder dinglichen Rechten und für andere nicht voraussehbare Kosten.
 
-### 1 Der Kanton unterhält einen Fonds für Natur- und Landschaftsschutz. Der Fonds dient zur Finanzierung der dem Kanton aus diesem Gesetz erwachsenden Aufwendungen für den Erwerb von Grundstücken oder dinglichen Rechten und für andere nicht voraussehbare Kosten.
+<sup>2</sup> Dem Fonds werden über den Voranschlag Beträge überwiesen. Leistungen Dritter, Ersatzabgaben, Subventionen und Vermächtnisse für den Natur- und Landschaftsschutz fliessen in den Fonds.
 
-### 2 Dem Fonds werden über den Voranschlag Beträge überwiesen. Leistungen Dritter, Ersatzabgaben, Subventionen und Vermächtnisse für den Natur- und Landschaftsschutz fliessen in den Fonds.
+<sup>3</sup> Der Regierungsrat verfügt über den Fonds. Er kann Verfügungskompetenzen delegieren.
 
-### 3 Der Regierungsrat verfügt über den Fonds. Er kann Verfügungskompetenzen delegieren.
+…[^art_38-1]
 
-## Zwischentitel 23
+[^art_38-1]: Der Zwischentitel «VII. Organisation» und die §§ 39–42 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), aufgehoben. 
 
-## §§ 39–42 23
+## §§ 39–42 [^39_42_35-1]
+
+[^39_42_35-1]: Der Zwischentitel «VII. Organisation» und die §§ 39–42 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), aufgehoben. 
 
 ## VIII. Verfahren und Rechtsschutz
 
-### 1. Planungszonen 24
+### 1. Planungszonen[^1_planungszonen36-1]
 
-## § 43 25 <a id="art-43"></a>
+[^1_planungszonen36-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
 
-### 1 Zur Sicherstellung einer zukünftigen Schutzverordnung kann die zuständige Behörde Planungszonen erlassen.
+#### § 43 [^art_43-1] <a id="art-43"></a>
 
-### 2 Bei kantonalen Schutzmassnahmen ist der Regierungsrat zuständig.
+<sup>1</sup> Zur Sicherstellung einer zukünftigen Schutzverordnung kann die zuständige Behörde Planungszonen erlassen.
 
-### 3 Im übrigen sind die Bestimmungen des Planungs- und Baugesetzes über die Planungszone (§§ 83–85) anzuwenden.
+<sup>2</sup> Bei kantonalen Schutzmassnahmen ist der Regierungsrat zuständig.
 
-### 2. Schutzverordnungen 26
+<sup>3</sup> Im übrigen sind die Bestimmungen des Planungs- und Baugesetzes über die Planungszone (§§ 83–85) anzuwenden. 13
 
-§ 44 27         Auflage, Einsprachen
+[^art_43-1]: Die Sachüberschrift «Planungszonen» wurde durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), aufgehoben. 
 
-### 1 Kantonale Schutzverordnungen sind durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz, kommunale Schutzverordnungen durch den Gemeinderat während 30 Tagen auf der Gemeindeverwaltung öffentlich aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
+### 2. Schutzverordnungen[^2_schutzverordnungen38-1]
 
-### 2 Den betroffenen Grundeigentümern und Bewirtschaftern sind der Verordnungsentwurf und der zugehörige Schutzplan mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist zuzustellen.
+[^2_schutzverordnungen38-1]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
 
-### 3 Einsprachen sind während der Auflagefrist mit einem Antrag und dessen Begründung schriftlich bei der in der öffentlichen Bekanntmachung und in der Zustellung an die Grundeigentümer angegebenen Behörde einzureichen.
+#### 42
 
-### 4 Die Instruktionsinstanz prüft die Einsprachen bei kantonalen, der Gemeinderat bei kommunalen Schutzverordnungen. Diese Behörden oder die anstelle des Gemeinderates von diesem bestimmte Vertretung versuchen, die Einsprachen gütlich zu erledigen.
+##### § 44 [^art_44-1] <a id="art-44"></a>
 
-§ 45 28         Beschlussfassung, Genehmigung
+Auflage, Einsprachen
 
-### 1 Der Regierungsrat beschliesst kantonale Schutzverordnungen und entscheidet über allfällige dagegen gerichtete Einsprachen. Bei kommunalen Schutzverordnungen stehen diese Befugnisse der zuständigen Gemeindebehörde zu. Kommunale Schutzverordnungen können innert 20 Tagen seit dem Tag der Beschlussfassung mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
+<sup>1</sup> Kantonale Schutzverordnungen sind durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz, kommunale Schutzverordnungen durch die Gemeinde während 30 Tagen öffentlich aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen. [^art_44-2]
 
-### 2 Der Gemeinderat übermittelt dem Regierungsrat kommunale Schutzverordnungen in der beschlossenen Fassung zur Genehmigung. Dieser entscheidet mit der Genehmigung gleichzeitig über allfällige Verwaltungsbeschwerden.
+<sup>2</sup> Den betroffenen Grundeigentümern und Bewirtschaftern sind der Verordnungsentwurf und der zugehörige Schutzplan mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist zuzustellen.
 
-### 3 Der Entscheid des Regierungsrates nach Absatz 2 kann mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit der Regierungsrat über die Beschwerden befindet oder Anordnungen trifft, an deren Änderung oder Aufhebung ein schutzwürdiges Interesse besteht.
+<sup>3</sup> Einsprachen sind während der Auflagefrist mit einem Antrag und dessen Begründung schriftlich bei der in der öffentlichen Bekanntmachung und in der Zustellung an die Grundeigentümer angegebenen Stelle einzureichen.[^art_44-3]
 
-§ 45a 29       Koordination, Veröffentlichung
+<sup>4</sup> Die Instruktionsinstanz prüft die Einsprachen bei kantonalen, die Gemeinde bei kommunalen Schutzverordnungen. Sie versuchen, die Einsprachen gütlich zu erledigen.
 
-### 1 Verlangen es die Grundsätze der Verfahrenskoordination, erlässt der Regierungsrat mit seinen Entscheiden nach § 45 Absätze 1 und 2 zugleich alle weiteren, in der gleichen Sache erforderlichen Bewilligungen und Verfügungen anderer kantonaler Behörden. Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss §
+[^art_44-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+[^art_44-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_44-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### 196 Absatz 3 des Planungs- und Baugesetzes.
+##### § 45 Beschlussfassung, Genehmigung <a id="art-45"></a>
 
-### 2 Der Gemeinderat hat die Genehmigung von kommunalen Schutzverordnungen im Luzerner Kantonsblatt zu veröffentlichen.
+<sup>43</sup>
+
+<sup>1</sup> Der Regierungsrat beschliesst kantonale Schutzverordnungen und entscheidet über allfällige dagegen gerichtete Einsprachen. Bei kommunalen Schutzverordnungen stehen diese Befugnisse der Gemeinde zu. Kommunale Schutzverordnungen können innert 20 Tagen seit dem Tag der Beschlussfassung mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden. [^art_45-1]
+
+<sup>2</sup> Die Gemeinde übermittelt dem Regierungsrat kommunale Schutzverordnungen in der beschlossenen Fassung zur Genehmigung. Dieser entscheidet mit der Genehmigung über allfällige Verwaltungsbeschwerden. [^art_45-2]
+
+<sup>3</sup> Der Entscheid des Regierungsrates nach Absatz 2 kann mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit der Regierungsrat über die Beschwerden befindet oder Anordnungen trifft, an deren Änderung oder Aufhebung ein schutzwürdiges Interesse besteht. 14
+
+[^art_45-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_45-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+##### § 45a[^art_45a-1] Koordination, Veröffentlichung <a id="art-45a"></a>
+
+<sup>1</sup> Verlangen es die Grundsätze der Verfahrenskoordination, erlässt der Regierungsrat mit seinen Entscheiden nach § 45 Absätze 1 und 2 zugleich alle weiteren, in der gleichen Sache erforderlichen Bewilligungen und Verfügungen anderer kantonaler Behörden. Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3 des Planungs- und Baugesetzes.
+
+<sup>2</sup> Die Gemeinde hat die Genehmigung von kommunalen Schutzverordnungen im Luzerner Kantonsblatt zu veröffentlichen.[^art_45a-2]
+
+[^art_45a-1]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+[^art_45a-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ### 3. Verfügungen
 
-## § 46 <a id="art-46"></a>
+#### § 46 <a id="art-46"></a>
 
-## Das Verfahren zum Erlass von Verfügungen richtet sich nach dem Verwaltungsrechtspflegegesetz.
+Das Verfahren zum Erlass von Verfügungen richtet sich nach dem Verwaltungsrechtspflegegesetz.
 
 ### 4. Rechtsschutz
 
-§ 47 30         Rechtsmittel
+#### 49
 
-### 1 Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 31 angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
+##### § 47[^art_47-1] Rechtsmittel <a id="art-47"></a>
 
-### 2 Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes, des Strassengesetzes 32 , des Weggesetzes 33 oder des Wasserbaugesetzes 34 anfechtbar.
+<sup>1</sup> Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
 
-§ 48 35         Einsprache- und Beschwerdebefugnis
+<sup>2</sup> Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes, des Strassengesetzes [^art_47-2], des Weggesetzes[^art_47-3] oder des Wasserbaugesetzes[^art_47-4] anfechtbar. 15
 
-### 1 Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
+[^art_47-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+[^art_47-2]: SRL Nr. 755
+[^art_47-3]: SRL Nr. 758a
+[^art_47-4]: SRL Nr. 760
 
-## a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben,
+##### § 48[^art_48-1] Einsprache- und Beschwerdebefugnis <a id="art-48"></a>
 
-## b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört,
+<sup>1</sup> Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt: a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben, b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört, c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen, d. andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes oder der Land- und Waldwirtschaft, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder der Land- und Waldwirtschaft im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder der Land- und Waldwirtschaft berührt werden, e. andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
 
-## c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
+<sup>2</sup> Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben, a. wer sich am Einspracheverfahren als Partei beteiligt hat oder b. wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen Interessen betroffen ist.
 
-## d. andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes oder der Land- und Waldwirtschaft, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder der Land- und Waldwirtschaft im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder der Land- und Waldwirtschaft berührt werden,
-
-## e. andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
-
-### 2 Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben,
-
-## a. wer sich am Einspracheverfahren als Partei beteiligt hat oder
-
-## b. wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen Interessen betroffen ist.
+[^art_48-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
 
 ## IX. Aufsicht und Strafen
 
 ### § 49 Aufsicht und Ersatzmassnahmen <a id="art-49"></a>
 
-### 1 Der Regierungsrat übt die Aufsicht über den Vollzug des Gesetzes aus.
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug des Gesetzes aus.
 
-### 2 Er erlässt Schutzmassnahmen, die in die Zuständigkeit der Gemeinden fallen, wenn diese trotz Mahnung keinen genügenden Schutz sicherstellen, und überbindet die Kosten den Gemeinden.
+<sup>2</sup> …[^art_49-1]
 
-### 3 Die Kontrolle über die Einhaltung der Schutzmassnahmen und der Erlass von Einstellungs- und Wiederherstellungsverfügungen obliegen dem Gemeinwesen, das die Schutzmassnahmen erlassen hat. Der Regierungsrat kann bestimmte, in die Zuständigkeit des Kantons fallende Kontrollaufgaben den Gemeinden oder privaten Vereinigungen für Natur- und Landschaftsschutz übertragen.
+<sup>3</sup> Die Kontrolle über die Einhaltung der Schutzmassnahmen und der Erlass von Einstellungs- und Wiederherstellungsverfügungen obliegen dem Gemeinwesen, das die Schutzmassnahmen erlassen hat. Der Regierungsrat kann bestimmte, in die Zuständigkeit des Kantons fallende Kontrollaufgaben den Gemeinden oder privaten Vereinigungen für Natur- und Landschaftsschutz übertragen. 16
 
-#### § 50 Einstellungsverfügungen <a id="art-50"></a>
+[^art_49-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-## Bei Widerhandlungen gegen das Gesetz oder gegen gestützt darauf erlassene Verordnungen oder Verfügungen erlässt die zuständige Behörde Einstellungsverfügungen zur Erhaltung des bestehenden Zustands von Schutzobjekten.
+### § 50 <a id="art-50"></a>
+
+Einstellungsverfügungen Bei Widerhandlungen gegen das Gesetz oder gegen gestützt darauf erlassene Verordnungen oder Verfügungen erlässt die zuständige Behörde Einstellungsverfügungen zur Erhaltung des bestehenden Zustands von Schutzobjekten.
 
 ### § 51 Wiederherstellung des rechtmässigen Zustands <a id="art-51"></a>
 
-### 1 Wer ein aufgrund des Gesetzes geschütztes Objekt schädigt, kann verpflichtet werden, die widerrechtlich
+<sup>1</sup> Wer ein aufgrund des Gesetzes geschütztes Objekt schädigt, kann verpflichtet werden, die widerrechtlich getroffenen Massnahmen auf eigene Kosten rückgängig zu machen oder die Kosten zu übernehmen, die aus der Beseitigung des Schadens entstehen.
 
-## getroffenen Massnahmen auf eigene Kosten rückgängig zu machen oder die Kosten zu übernehmen, die aus der Beseitigung des Schadens entstehen.
+<sup>2</sup> Anstelle des Verursachers kann auch der Grundeigentümer auf seine Kosten zur Wiederherstellung des rechtmässigen Zustands verhalten werden, wenn er dem Verursacher das geschützte Objekt überlassen hat und nicht nachweist, dass er alle nach den Umständen gebotene Sorgfalt angewendet hat, um einen Schaden dieser Art zu verhindern, oder dass der Schaden auch bei Anwendung dieser Sorgfalt entstanden wäre.
 
-### 2 Anstelle des Verursachers kann auch der Grundeigentümer auf seine Kosten zur Wiederherstellung des rechtmässigen Zustands verhalten werden, wenn er dem Verursacher das geschützte Objekt überlassen hat und nicht nachweist, dass er alle nach den Umständen gebotene Sorgfalt angewendet hat, um einen Schaden dieser Art zu verhindern, oder dass der Schaden auch bei Anwendung dieser Sorgfalt entstanden wäre.
+<sup>3</sup> Lässt sich keine verantwortliche Person feststellen und wird nicht der Grundeigentümer zur Wiederherstellung verhalten, sorgt das Gemeinwesen, das die Schutzmassnahme erlassen hat, für die Wiederherstellung.
 
-### 3 Lässt sich keine verantwortliche Person feststellen und wird nicht der Grundeigentümer zur Wiederherstellung verhalten, sorgt das Gemeinwesen, das die Schutzmassnahme erlassen hat, für die Wiederherstellung.
+<sup>4</sup> Die Wiederherstellungsmassnahmen sind vom Grundeigentümer und vom Bewirtschafter zu dulden.
 
-### 4 Die Wiederherstellungsmassnahmen sind vom Grundeigentümer und vom Bewirtschafter zu dulden.
+### § 52[^art_52-1] <a id="art-52"></a>
 
-§ 52 36         Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
+Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen Die zuständigen Behörden können ihre öffentlich-rechtlichen Eigentumsbeschränkungen, die sich auf das Gesetz oder die gestützt darauf erlassenen Verordnungen oder Verfügungen abstützen, im Grundbuch anmerken lassen.
 
-## Die zuständigen Behörden können ihre öffentlich-rechtlichen Eigentumsbeschränkungen, die sich auf das Gesetz oder die gestützt darauf erlassenen Verordnungen oder Verfügungen abstützen, im Grundbuch anmerken lassen.
+[^art_52-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
 
 ### § 53 Strafbestimmungen <a id="art-53"></a>
 
-### 1 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich und ohne Berechtigung ein Objekt zerstört oder schwer beschädigt, das durch eine gestützt auf das Gesetz erlassene Verordnung oder Verfügung geschützt ist. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis
+<sup>1</sup> Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich und ohne Berechtigung ein Objekt zerstört oder schwer beschädigt, das durch eine gestützt auf das Gesetz erlassene Verordnung oder Verfügung geschützt ist. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.[^art_53-1] 17
 
-### 40000 Franken. 36a
+<sup>2</sup> Mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken, wird bestraft, wer a. eine Bedingung oder Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmungen an die Gewährung eines kantonalen oder kommunalen Beitrags geknüpft wurde, b. einem Verbot zuwiderhandelt, das in einer gestützt auf dieses Gesetz erlassenen Verordnung oder einer Verfügung unter Hinweis auf diese Strafbestimmung erlassen wurde.
 
-### 2 Mit Busse bis 20000 Franken, in leichten Fällen bis 5000 Franken, wird bestraft, wer
+[^art_53-1]: Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-## a. eine Bedingung oder Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmungen an die Gewährung eines kantonalen oder kommunalen Beitrags geknüpft wurde,
+### § 53a[^art_53a-1] <a id="art-53a"></a>
 
-## b. einem Verbot zuwiderhandelt, das in einer gestützt auf dieses Gesetz erlassenen Verordnung oder einer Verfügung unter Hinweis auf diese Strafbestimmung erlassen wurde.
+Bereinigung von Strafbestimmungen in Bau- und Zonenreglementen Soweit Strafbestimmungen in Bau- und Zonenreglementen als Strafe gemäss § 53 Absatz 1 dieses Gesetzes Gefängnis bis zu einem Jahr oder Busse bis zu 100000 Franken androhen, tritt an deren Stelle Freiheitsstrafe bis zu einem Jahr oder Geldstrafe. Soweit sie als Strafe Haft oder Busse androhen, tritt an deren Stelle Busse.
 
-§ 53a 36b      Bereinigung von Strafbestimmungen in Bau- und Zonenreglementen
-
-## Soweit Strafbestimmungen in Bau- und Zonenreglementen als Strafe gemäss § 53 Absatz 1 dieses Gesetzes Gefängnis bis zu einem Jahr oder Busse bis zu 100000 Franken androhen, tritt an deren Stelle Freiheitsstrafe bis zu einem Jahr oder Geldstrafe. Soweit sie als Strafe Haft oder Busse androhen, tritt an deren Stelle Busse.
+[^art_53a-1]: Eingefügt durch Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
 ## X. Übergangs- und Schlussbestimmungen
 
-### § 54 Gesetzesänderungen <a id="art-54"></a>
+### § 54 <a id="art-54"></a>
 
-## Das Gesetz über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen 37 und das Planungs- und Baugesetz werden gemäss Anhang geändert.
+Gesetzesänderungen Das Gesetz über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen[^art_54-1]  und das Planungs- und Baugesetz werden gemäss Anhang geändert.
+
+[^art_54-1]: SRL Nr. 914
 
 ### § 55 Verordnung des Regierungsrates <a id="art-55"></a>
 
-## Der Regierungsrat erlässt in einer Verordnung die erforderlichen Ausführungsbestimmungen, insbesondere die Einzelheiten und das Verfahren über die Pflegebeiträge, die Abgeltung von Mindererträgen und die Kostentragung sowie die Geldbeträge nach § 30.
+<sup>59</sup>
 
-### § 56 Inkrafttreten <a id="art-56"></a>
+Der Regierungsrat erlässt in einer Verordnung die erforderlichen Ausführungsbestimmungen, insbesondere zu den Einzelheiten und zum Verfahren über die Pflegebeiträge und die Abgeltungen sowie über die Geldbeträge nach § 30. 18
 
-## Das Gesetz tritt am 1. Januar 1991 in Kraft. 38 Es unterliegt dem fakultativen Referendum 39 .
+### § 56 <a id="art-56"></a>
 
-## Luzern, 18. September 1990
+Inkrafttreten Das Gesetz tritt am 1. Januar 1991 in Kraft.[^art_56-1] Es unterliegt dem fakultativen Referendum[^art_56-2] .
 
-## Im Namen des Grossen Rates
+Luzern, 18. September 1990
 
-## Der Präsident: Joseph Hardegger
+Im Namen des Grossen Rates Der Präsident: Joseph Hardegger Der Staatsschreiber: Viktor Baumeler
 
-## Der Staatsschreiber: Viktor Baumeler
-
-\* K 1990 1866 und G 1990 572
-
-1 SR 101
-
-2 SR 451. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-3 Fassung des Ingresses gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-4 GR 1989 1070
-
-5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-6 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-7 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-8 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), wurden der Absatz 1 und der Einleitungssatz von Absatz 4 neu gefasst.
-
-9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-11 Gemäss den Artikeln 5 und 18a des Bundesgesetzes über den Natur- und Heimatschutz stellt der Bundesrat nach Anhören der Kantone ein Inventar der Objekte von nationaler Bedeutung auf.
-
-12 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-13 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-14 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-16 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-17 SR 910.1
-
-18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-19 SRL Nr. 601
-
-20 Fassung gemäss Änderung vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
-
-21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-22 SRL Nr. 610
-
-23 Der Zwischentitel «VII. Organisation» und die §§ 39–42 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), aufgehoben.
-
-24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-25 Die Sachüberschrift «Planungszonen» wurde durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), aufgehoben. 26 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-29 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-30 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-31 SRL Nr. 40
-
-32 SRL Nr. 755
-
-33 SRL Nr. 758a
-
-34 SRL Nr. 760
-
-35 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-36 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
-
-36a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
-
-36b Eingefügt durch Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
-
-37 SRL Nr. 914
-
-38 Mit Anhang zum vorliegenden Gesetz wurden geändert: –   Gesetz über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 30. November 1981 (SRL Nr. 914). –   Planungs- und Baugesetz vom 7. März 1989 (SRL Nr. 735).
-
-39 Das Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 wurde am 22. September 1990 im Kantonsblatt veröffentlicht (K 1990 1866). Die Referendumsfrist lief am 21. November 1990 unbenützt ab. Tabelle der Änderungen des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 (G 1990 572)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Staatsbeitrags- | 17. 9. 96 | K 1996 2542 | G 1996 275 | § 35 | geändert |
-
-gesetz
-
-| 2. | Änderung | 19. 1. 04 | K 2004 161 | G 2004 85 | Titel vor § 39, | aufgehoben |
-|---|---|---|---|---|---|---|
-
-§§ 39–42 Ingress, §§ 3, 5, 6, 10, 17, geändert 18, 27, 29, 32, 36, Titel vor § 43, §§ 43–45, 47, 48, 52 §§ 3a, 3b, Titel vor § 44, eingefügt § 45a
-
-| 3. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 53 | geändert |
-|---|---|---|---|---|---|---|
-| ordnung, Änderung | § 53a | eingefügt |
+[^art_56-1]: Mit Anhang zum vorliegenden Gesetz wurden geändert: – Gesetz über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 30. November 1981 (SRL Nr. 914). – Planungs- und Baugesetz vom 7. März 1989 (SRL Nr. 735). 
+[^art_56-2]: Das Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 wurde am 22. September 1990 im Kantonsblatt veröffentlicht (K 1990 1866). Die Referendumsfrist lief am 21. November 1990 unbenützt ab. 
