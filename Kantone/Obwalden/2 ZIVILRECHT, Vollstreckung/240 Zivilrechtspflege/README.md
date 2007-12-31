@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [240.11](240.11%20Verordnung%20%C3%BCber%20den%20Zivilprozess%20%28Zivilprozessordnung%29.md) | Verordnung über den Zivilprozess | Zivilprozessordnung | 2002-12-01 | 2007-08-01 |
+| [240.11](240.11%20Verordnung%20%C3%BCber%20den%20Zivilprozess%20%28Zivilprozessordnung%29.md) | Verordnung über den Zivilprozess | Zivilprozessordnung | 2002-12-01 | 2008-01-01 |
 | [240.111](240.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beurteilung%20von%20Streitigkeiten%20%C3%BCber%20das%20Gegendarstellungsrecht.md) | Ausführungsbestimmungen über die Beurteilung von Streitigkeiten über das Gegendarstellungsrecht |  | 1985-07-01 | 1985-07-01 |
 | [240.2](240.2%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1976-03-25 | 1976-03-25 |
 | [240.21](240.21%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1976-03-25 | 1976-03-25 |
