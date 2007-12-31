@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [811.116](811.116%20Verordnung%20%C3%BCber%20den%20Beruf%20der%20Hebamme%20%28Hebammen-Verordnung%29.md) | Verordnung über den Beruf der Hebamme | Hebammen-Verordnung | 1994-03-08 | 1994-03-08 |
 | [811.116.2](811.116.2%20Vertrag%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Appenzell%20A.Rh.%20und%20dem%20Regierungsrat%20des%20Kantons%20St.%E2%80%A6.md) | Vertrag zwischen dem Regierungsrat des Kantons Appenzell A.Rh. und dem Regierungsrat des Kantons St. Gallen über die Aufnahme von Hebammenschülerinnen des Kantons Appenzell A.Rh. in die Entbindungsanstalt des Kantons St. Gallen sowie über den Besuch des Repetitionskurses für ältere Hebammen |  | 1924-06-23 | 1924-06-23 |
 | [811.12](811.12%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentlichen%20B%C3%A4der%20%28B%C3%A4derverordnung%29.md) | Verordnung über die öffentlichen Bäder | Bäderverordnung | 2003-03-01 | 2003-03-01 |
+| [811.13](811.13%20Verordnung%20%C3%BCber%20die%20Gesundheitsfachpersonen.md) | Verordnung über die Gesundheitsfachpersonen |  | 2008-01-01 | 2008-01-01 |
 | [811.2](811.2%20Verordnung%20zur%20Einf%C3%BChrung%20der%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%E2%80%A6.md) | Verordnung zur Einführung der eidgenössischen Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung |  | 2002-07-04 | 2005-07-01 |
