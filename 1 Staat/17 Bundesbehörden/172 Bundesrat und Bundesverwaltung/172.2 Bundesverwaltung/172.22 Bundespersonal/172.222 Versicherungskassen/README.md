@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [172.222.0](172.222.0%20Bundesgesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28PKB-Gesetz%29.md) | Bundesgesetz vom 23. Juni 2000 über die Pensionskasse des Bundes (PKB-Gesetz) |  | 2001-03-01 | 2007-07-01 ([AS 2007 2821](https://fedlex.data.admin.ch/eli/oc/2007/369)) |
 | [172.222.011](172.222.011%20Verordnung%20%C3%BCber%20die%20der%20Pensionskasse%20des%20Bundes%20PUBLICA%E2%80%A6%20%28Verordnung%20angeschlossene%20Organisationen%29.md) | Verordnung vom 29. August 2001 über die der Pensionskasse des Bundes PUBLICA angeschlossenen Organisationen (Verordnung angeschlossene Organisationen) |  | 2001-10-01 | 2007-10-01 ([AS 2007 4381](https://fedlex.data.admin.ch/eli/oc/2007/593)) |
-| [172.222.012](172.222.012%20Verordnung%20%C3%BCber%20die%20Delegation%20von%20Kompetenzen%20an%20die%20Pensionskasse%20des%20Bundes%20PUBLICA.md) | Verordnung vom 27. Juni 2001 über die Delegation von Kompetenzen an die Pensionskasse des Bundes PUBLICA |  | 2001-08-01 | 2001-08-01 ([AS 2001 1973](https://fedlex.data.admin.ch/eli/oc/2001/298)) |
 | [172.222.020](172.222.020%20Verordnung%20%C3%BCber%20die%20Versicherung%20der%20Angestellten%20der%20Bundesverwaltung%20in%20der%20Pensionskasse%E2%80%A6%20%28VVAP%29.md) | Verordnung vom 18. Dezember 2002 über die Versicherung der Angestellten der Bundesverwaltung in der Pensionskasse des Bundes PUBLICA (VVAP) | VVAP | 2003-06-01 | 2007-01-01 ([AS 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
 | [172.222.021](172.222.021%20Verordnung%20%C3%BCber%20die%20Versicherung%20der%20Angestellten%20des%20ETH-Bereichs%E2%80%A6%20%28VVAP%20ETH-Bereich%29.md) | Verordnung vom 19. September 2002 über die Versicherung der Angestellten des ETH-Bereichs in der Pensionskasse des Bundes PUBLICA (VVAP ETH-Bereich) |  | 2003-06-01 | 2007-01-01 ([AS 2007 463](https://fedlex.data.admin.ch/eli/oc/2007/94)) |
 | [172.222.023](172.222.023%20Verordnung%20%C3%BCber%20den%20Unterst%C3%BCtzungsfonds%20f%C3%BCr%20das%20Bundespersonal%20%28VUFB%29.md) | Verordnung vom 18. Dezember 2002 über den Unterstützungsfonds für das Bundespersonal (VUFB) | VUFB | 2003-06-01 | 2007-01-01 ([AS 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
@@ -18,6 +17,4 @@
 | [172.222.034.1](172.222.034.1%20Verordnung%20%C3%BCber%20die%20Versicherung%20im%20Kernplan%20der%20Pensionskasse%20des%20Bundes%20%28PKBV%201%29.md) | Verordnung vom 25. April 2001 über die Versicherung im Kernplan der Pensionskasse des Bundes (PKBV 1) | PKBV 1 | 2002-01-01 | 2007-07-01 ([AS 2007 2871](https://fedlex.data.admin.ch/eli/oc/2007/379)) |
 | [172.222.034.2](172.222.034.2%20Verordnung%20%C3%BCber%20die%20Versicherung%20im%20Erg%C3%A4nzungsplan%20der%20Pensionskasse%20des%20Bundes%20%28PKBV%202%29.md) | Verordnung vom 25. April 2001 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes (PKBV 2) | PKBV 2 | 2002-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [172.222.034.3](172.222.034.3%20Statuten%20der%20Pensionskasse%20des%20Bundes%20PUBLICA%20%28PUBLICA-Statuten%29.md) | Statuten vom 29. August 2001 der Pensionskasse des Bundes PUBLICA (PUBLICA-Statuten) |  | 2001-10-01 | 2005-01-01 ([AS 2004 5017](https://fedlex.data.admin.ch/eli/oc/2004/767)) |
-| [172.222.044.1](172.222.044.1%20Verordnung%20%C3%BCber%20die%20Delegation%20der%20Kompetenz%20zur%20Bestimmung%20des%20Zeitpunktes%20f%C3%BCr%20den%20%C3%9Cbertritt%E2%80%A6.md) | Verordnung vom 26. Juni 2002 über die Delegation der Kompetenz zur Bestimmung des Zeitpunktes für den Übertritt der Versicherten in die Pensionskasse des Bundes PUBLICA |  | 2002-08-01 | 2002-08-01 ([AS 2002 2670](https://fedlex.data.admin.ch/eli/oc/2002/373)) |
 | [172.222.1](172.222.1%20Bundesgesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28Publica-Gesetz%29.md) | Bundesgesetz vom 20. Dezember 2006 über die Pensionskasse des Bundes (Publica-Gesetz) |  | 2007-05-01 | 2007-05-01 ([AS 2007 2239](https://fedlex.data.admin.ch/eli/oc/2007/313)) |
-| [172.222.11](172.222.11%20Verordnung%20%C3%BCber%20die%20Ausf%C3%BChrung%20der%20Statuten%20der%20Pensionskasse%20des%20Bundes%20%28PKB-Verordnung%29.md) | Verordnung vom 21. Dezember 1994 über die Ausführung der Statuten der Pensionskasse des Bundes (PKB-Verordnung) |  | 1995-01-01 | 2001-01-01 ([AS 2000 2849](https://fedlex.data.admin.ch/eli/oc/2000/487)) |
