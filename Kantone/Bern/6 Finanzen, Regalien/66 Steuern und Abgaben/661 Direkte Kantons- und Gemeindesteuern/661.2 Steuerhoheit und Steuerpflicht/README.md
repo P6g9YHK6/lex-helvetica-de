@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [661.261](661.261%20Verordnung%20%C3%BCber%20die%20Steuerbefreiung%20juristischer%20Personen%20%28SBV%29.md) | Verordnung über die Steuerbefreiung juristischer Personen | SBV | 2001-01-01 | 2001-01-01 |
+| [661.261](661.261%20Verordnung%20%C3%BCber%20die%20Steuerbefreiung%20juristischer%20Personen%20%28SBV%29.md) | Verordnung über die Steuerbefreiung juristischer Personen | SBV | 2001-01-01 | 2008-01-01 |
