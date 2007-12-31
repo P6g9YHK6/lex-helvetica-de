@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [215.315](215.315%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Bezug%20von%20Ausz%C3%BCgen%E2%80%A6%20%28Geb%C3%BChrentarif%20des%20Vermessungsamtes%29.md) | Verordnung über die Gebühren für den Bezug von Auszügen und Auswertungen der amtlichen Vermessung (Gebührentarif des Vermessungsamtes) |  | 2005-02-26 | 2007-01-01 |
 | [215.32](215.32%20Verordnung%20%C3%BCber%20die%20Bereinigung%20der%20dinglichen%20Rechte%20und%20die%20Anlage%20des%20Grundbuches.md) | Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches |  | 1951-12-18 | 2007-01-01 |
 | [215.35](215.35%20Gesetz%20%C3%BCber%20den%20Geb%C3%BChrentarif%20im%20Grundbuchwesen%20%28Grundbuchgeb%C3%BChrentarif%29.md) | Gesetz über den Gebührentarif im Grundbuchwesen | Grundbuchgebührentarif | 2003-01-01 | 2007-12-22 |
+| [215.51](215.51%20Verordnung%20%C3%BCber%20den%20Umgang%20mit%20gefundenen%2C%20herrenlosen%20und%20sichergestellten%20Gegenst%C3%A4nden.md) | Verordnung über den Umgang mit gefundenen, herrenlosen und sichergestellten Gegenständen |  | 2008-01-01 | 2008-01-01 ([ZG 29/102](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/344/pdf_file)) |
