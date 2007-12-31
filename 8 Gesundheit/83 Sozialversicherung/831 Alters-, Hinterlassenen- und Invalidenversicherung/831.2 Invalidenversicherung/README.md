@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,3 @@
 | [831.203](831.203%20Verordnung%20%C3%BCber%20den%20Pilotversuch%20%C2%ABAssistenzbudget%C2%BB.md) | Verordnung vom 10. Juni 2005 über den Pilotversuch «Assistenzbudget» |  | 2005-08-01 | 2005-08-01 ([AS 2005 3529](https://fedlex.data.admin.ch/eli/oc/2005/506)) |
 | [831.232.21](831.232.21%20Verordnung%20%C3%BCber%20Geburtsgebrechen%20%28GgV%29.md) | Verordnung vom 9. Dezember 1985 über Geburtsgebrechen (GgV) | GgV | 1986-01-01 | 2005-01-01 ([AS 2004 4977](https://fedlex.data.admin.ch/eli/oc/2004/753)) |
 | [831.232.51](831.232.51%20Verordnung%20%C3%BCber%20die%20Abgabe%20von%20Hilfsmitteln%20durch%20die%20Invalidenversicherung%20%28HVI%29.md) | Verordnung über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI) | HVI | 1977-01-01 | 2004-01-01 ([AS 2003 4069](https://fedlex.data.admin.ch/eli/oc/2003/600)) |
-| [831.272.1](831.272.1%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Invalidenversicherung.md) | Verordnung vom 2. Dezember 1985 über die Beiträge der Kantone an die Invalidenversicherung |  | 1986-01-01 | 1999-01-01 ([AS 1999 2387](https://fedlex.data.admin.ch/eli/oc/1999/364)) |
