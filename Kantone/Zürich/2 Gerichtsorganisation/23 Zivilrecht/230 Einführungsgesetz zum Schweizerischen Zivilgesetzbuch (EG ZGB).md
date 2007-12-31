@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -89,7 +89,7 @@ Die Zivilstandsbeamten werden von den Gemeinden entschädigt.
 
 #### § 31. <a id="art-31"></a>
 
-<sup>1</sup> Aufsichtsbehörden über die Zivilstandsämter sind der Gemeinderat, der Bezirksrat und die vom Regierungsrat bezeichnete Direktion<sup>24</sup>.
+<sup>1</sup> Aufsichtsbehörden über die Zivilstandsämter sind der Gemeinderat, der Bezirksrat und die vom Regierungsrat bezeichnete Direktion<sup>25</sup>.
 
 <sup>2</sup> Die regelmässige Prüfung der Amtstätigkeit der Zivilstandsbeamten wird von den Gemeinderäten und den Bezirksräten ausgeübt.<sup>65</sup>
 
@@ -191,23 +191,39 @@ Der Bezirksrat ist die vormundschaftliche Aufsichtsbehörde erster Instanz (§ 
 
 <sup>2</sup> Es verwahrt das geschlossene Güterrechtsregister.
 
-<sup>3</sup> Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates<sup>24</sup>.
+<sup>3</sup> Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates<sup>25</sup>.
 
 [^art_42-1]: SR 210.
 
-### V. Staatsanwaltschaft
+### V. Polizei<sup>74</sup>
 
-#### § 43. <a id="art-43"></a>
+§ 42 a.<sup>74</sup>    [^v_polizei74-1] Die Polizei ist die zuständige Stelle im Sinne von Art. 28 b Abs. 4 ZGB[^v_polizei74-2].
 
-Die Staatsanwaltschaft ist die zuständige Behörde:
+<sup>2</sup> Liegt ein Fall häuslicher Gewalt im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)[^v_polizei74-3] vor, richtet sich das Verfahren nach diesem Gesetz.
 
-<sup>1.</sup> für die Mitteilung von Freiheitsstrafen von einem Jahr und darüber an die Vormundschaftsbehörden (Art. 371 ZGB[^art_43-1]), 2.<sup>65</sup> für Klagen auf Auflösung eines Vereins wegen widerrechtlicher oder unsittlicher Zwecke (Art. 78 ZGB[^art_43-2]), 3.<sup>65</sup> für Klagen auf Ungültigerklärung der Ehe (Art. 106 Abs. 1 ZGB[^art_43-3]).
+<sup>3</sup> In den übrigen Fällen sind die §§ 3 Abs. 3, 4, 5 und 7 Abs. 1 GSG[^v_polizei74-4] sinngemäss anwendbar.
+
+[^v_polizei74-1]: OS 29, 145 und GS II, 214. Vom Bundesrat genehmigt am 19. Mai 1911.
+[^v_polizei74-2]: SR 210.
+[^v_polizei74-3]: LS 351.
+[^v_polizei74-4]: LS 351.
+
+### VI. Staatsanwaltschaft<sup>75</sup>
+
+#### § 43.<sup>73</sup> <a id="art-43"></a>
+
+Die Oberstaatsanwaltschaft ist die zuständige Behörde:
+
+<sup>1.</sup> für die Mitteilung von Freiheitsstrafen von einem Jahr und darüber an die Vormundschaftsbehörden (Art. 371 ZGB[^art_43-1]), 2.<sup>65</sup> für Klagen auf Auflösung eines Vereins wegen widerrechtlicher oder unsittlicher Zwecke (Art. 78 ZGB[^art_43-2]),
+
+3\. für Klagen auf Ungültigerklärung der Ehe (Art. 106 Abs. 1 ZGB[^art_43-3]) und auf Ungültigerklärung der eingetragenen Partnerschaft (Art. 9 des Partnerschaftsgesetzes vom 18. Juni 2004 [PartG][^art_43-4]).
 
 [^art_43-1]: SR 210.
 [^art_43-2]: SR 210.
 [^art_43-3]: SR 210.
+[^art_43-4]: SR 211.231.
 
-### VI. Regierungsrat
+### VII. Regierungsrat<sup>75</sup>
 
 #### § 44. <a id="art-44"></a>
 
@@ -229,7 +245,7 @@ Die Staatsanwaltschaft ist die zuständige Behörde:
 
 10.<sup>66</sup>
 
-11.<sup>42</sup> 12.<sup>65</sup> für die Aufsicht über Stiftungen, die nach ihrer Bestimmung dem Kanton oder mehreren Bezirken angehören (Art. 84 ZGB[^art_44-4]), 13.<sup>65</sup> für die Änderung der Organisation oder des Zweckes einer Stiftung sowie für die Aufhebung oder Änderung von Auflagen oder Bedingungen, an die die Stiftung geknüpft ist (Art. 85 und 86 ZGB[^art_44-5]), 14.<sup>65</sup> für die Aufsicht über Einrichtungen der beruflichen Vorsorge (Art. 61 BVG<sup>22</sup>), 15.<sup>44</sup> für zivilstandsrechtliche Angelegenheiten, einschliesslich Namensänderungen und durch das Zivilrecht bedingte Bürgerrechtssachen, soweit nichts anderes bestimmt ist,
+11.<sup>42</sup> 12.<sup>65</sup> für die Aufsicht über Stiftungen, die nach ihrer Bestimmung dem Kanton oder mehreren Bezirken angehören (Art. 84 ZGB[^art_44-4]), 13.<sup>65</sup> für die Änderung der Organisation oder des Zweckes einer Stiftung sowie für die Aufhebung oder Änderung von Auflagen oder Bedingungen, an die die Stiftung geknüpft ist (Art. 85 und 86 ZGB[^art_44-5]), 14.<sup>65</sup> für die Aufsicht über Einrichtungen der beruflichen Vorsorge (Art. 61 BVG<sup>23</sup>), 15.<sup>44</sup> für zivilstandsrechtliche Angelegenheiten, einschliesslich Namensänderungen und durch das Zivilrecht bedingte Bürgerrechtssachen, soweit nichts anderes bestimmt ist,
 
 16\. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB[^art_44-6]),
 
@@ -334,8 +350,11 @@ Bei der Auflösung wird das Vermögen der Korporation an die Mitglieder verteilt
 
 <sup>2</sup> Die Inkassohilfe wird auch gewährleistet für Unterhaltsansprüche aus vorsorglichen Massnahmen, die im Rahmen von Scheidungs- oder Trennungsverfahren angeordnet wurden, sowie aus Eheschutzmassnahmen (Art. 173 und 176 ZGB[^art_57-2]).
 
+<sup>3</sup> Abs. 1 und 2 gelten sinngemäss für die Inkassohilfe im Zusammenhang mit der eingetragenen Partnerschaft (Art. 13 und 34 Abs. 4 PartG[^art_57-3]).<sup>72</sup>
+
 [^art_57-1]: SR 210.
 [^art_57-2]: SR 210.
+[^art_57-3]: SR 211.231.
 
 #### A<sup>ter</sup>. Eltern- und Kindesrecht<sup>65</sup>
 
@@ -507,9 +526,7 @@ Der Bezirksrat ist zuständig für die Aufhebung der Familienvormundschaft (Art.
 
 <sup>1</sup> Bei Entmündigung wegen Geisteskrankheit oder Geistesschwäche ist das Gutachten des Bezirksarztes unter Zuziehung des behandelnden Arztes oder dasjenige eines Arztes an den kantonalen Krankenanstalten einzuholen.
 
-<sup>2</sup> Die für das Gutachten nötigen Erhebungen und Berichte soll der Arzt selbst einziehen; er kann auch Erhebungen, insbesondere die Einvernahme von Zeugen, durch das Statthalteramt verlangen.
-
-§§ 85–87.<sup>66</sup>
+<sup>2</sup> Die für das Gutachten nötigen Erhebungen und Berichte soll der Arzt selbst einziehen; er kann auch Erhebungen, insbesondere die Einvernahme von Zeugen, durch das Statthalteramt verlangen. §§ 85–87.<sup>66</sup>
 
 ##### § 88. <a id="art-88"></a>
 
@@ -545,7 +562,9 @@ Das Inventar ist, sofern Liegenschaften vorhanden sind, dem Grundbuchamt zur Rev
 
 <sup>1</sup> Wenn von der zu bevormundenden Person nach der Einleitung des vormundschaftlichen Verfahrens oder von dem Vögtling Vermögensstücke beseitigt oder bei der Inventarisation des Vermögens verheimlicht oder unredlicherweise Schulden vorgespiegelt werden, so ist der Fehlbare mit Ordnungsbusse, in schweren Fällen wegen Übertretung der Vorschriften betreffend das vormundschaftliche Inventar mit Busse bis zu Fr. 1000 zu bestrafen.<sup>71</sup>
 
-<sup>2</sup> Den nämlichen Strafen unterliegen auch Dritte, welche sich solcher Handlungen schuldig machen oder sich daran beteiligen. Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches<sup>21</sup>.
+<sup>2</sup> Den nämlichen Strafen unterliegen auch Dritte, welche sich solcher Handlungen schuldig machen oder sich daran beteiligen. Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches[^art_95-1].
+
+[^art_95-1]: SR 311.0.
 
 ##### § 96. <a id="art-96"></a>
 
@@ -607,7 +626,7 @@ Alljährlich wenigstens einmal hat die Vormundschaftsbehörde eine Durchsicht de
 
 ##### § 106. <a id="art-106"></a>
 
-<sup>1</sup> Wenigstens alle zwei Jahre soll der Bezirksrat jede Schirmlade des Bezirks durch Abgeordnete an Ort und Stelle genau untersuchen lassen, das Nötige verfügen und über das Resultat dieser Untersuchung an die für Vormundschaftssachen zuständige Direktion des Regierungsrates<sup>24</sup> Bericht erstatten.
+<sup>1</sup> Wenigstens alle zwei Jahre soll der Bezirksrat jede Schirmlade des Bezirks durch Abgeordnete an Ort und Stelle genau untersuchen lassen, das Nötige verfügen und über das Resultat dieser Untersuchung an die für Vormundschaftssachen zuständige Direktion des Regierungsrates<sup>25</sup> Bericht erstatten.
 
 <sup>2</sup> In dem Jahre, da der Bezirksrat die Revision vorgenommen hat, kann die vormundschaftsbehördliche Durchsicht unterbleiben.
 
@@ -643,7 +662,9 @@ Nach fruchtlosem Ablauf dieser Frist ist der säumige Vormund mit einer Ordnungs
 
 ##### § 113. <a id="art-113"></a>
 
-Wenn ein Vormund sich in einem solchen Falle weigert, dem Rechnungssteller die nötigen Schriften einzuhändigen und Aufschlüsse zu geben, so wird er nach vorausgegangener Androhung wegen Ungehorsams (Art. 292 StGB<sup>21</sup>) dem zuständigen Gericht zur Bestrafung überwiesen.
+Wenn ein Vormund sich in einem solchen Falle weigert, dem Rechnungssteller die nötigen Schriften einzuhändigen und Aufschlüsse zu geben, so wird er nach vorausgegangener Androhung wegen Ungehorsams (Art. 292 StGB[^art_113-1]) dem zuständigen Gericht zur Bestrafung überwiesen.
+
+[^art_113-1]: SR 311.0.
 
 ##### § 114. <a id="art-114"></a>
 
@@ -671,7 +692,9 @@ Für den Beistand gelten, soweit keine besonderen Vorschriften aufgestellt sind,
 
 <sup>2</sup> Bleibt die Vormundschaftsbehörde untätig oder verweigert sie die Anstaltseinweisung zu Unrecht, entscheiden an ihrer Stelle die vormundschaftlichen Aufsichtsbehörden entweder kraft ihrer Aufsichtsbefugnis oder auf Rekurs einer nahestehenden Person.
 
-<sup>3</sup> Ist die Person psychisch krank oder droht Gefahr, ist für die Einweisung auch der Arzt zuständig (Art. 397 b Abs. 2, Art. 405 a Abs. 2 und Art. 314 a Abs. 3 ZGB[^vi_fürsorgerische_freiheitsentziehung-3]). § 117 b.<sup>55</sup>    [^vi_fürsorgerische_freiheitsentziehung-4] Das Verfahren der Vormundschaftsbehörde richtet sich nach dem Verwaltungsrechtspflegegesetz, soweit das ZGB oder dieses Gesetz keine Regelung enthält.
+<sup>3</sup> Ist die Person psychisch krank oder droht Gefahr, ist für die Einweisung auch der Arzt zuständig (Art. 397 b Abs. 2, Art. 405 a Abs. 2 und Art. 314 a Abs. 3 ZGB[^vi_fürsorgerische_freiheitsentziehung-3]).
+
+§ 117 b.<sup>55</sup>    [^vi_fürsorgerische_freiheitsentziehung-4] Das Verfahren der Vormundschaftsbehörde richtet sich nach dem Verwaltungsrechtspflegegesetz, soweit das ZGB oder dieses Gesetz keine Regelung enthält.
 
 <sup>2</sup> Die Vormundschaftsbehörde hört ausser der betroffenen Person, soweit erforderlich, auch die ihr nahestehenden Personen sowie Behörden und Stellen an, die sich mit dieser befasst haben.
 
@@ -695,9 +718,7 @@ Für den Beistand gelten, soweit keine besonderen Vorschriften aufgestellt sind,
 
 <sup>2</sup> Bei einem Krankenhaus ist unter der Anstaltsleitung immer der ärztliche Leiter zu verstehen.
 
-§ 117 g.<sup>56</sup>    Eine freiwillig eingetretene, psychisch kranke Person kann durch den ärztlichen Leiter der Anstalt gegen ihren Willen zurückbehalten werden, wenn ihr die nötige persönliche Fürsorge nicht anders erwiesen werden kann.
-
-§ 117 h.<sup>56</sup>    [^vi_fürsorgerische_freiheitsentziehung-8] Zur Verlegung einer betroffenen Person von einer Anstalt in eine andere ist kein neues Einweisungsverfahren erforderlich.
+§ 117 g.<sup>56</sup>    Eine freiwillig eingetretene, psychisch kranke Person kann durch den ärztlichen Leiter der Anstalt gegen ihren Willen zurückbehalten werden, wenn ihr die nötige persönliche Fürsorge nicht anders erwiesen werden kann. § 117 h.<sup>56</sup>    [^vi_fürsorgerische_freiheitsentziehung-8] Zur Verlegung einer betroffenen Person von einer Anstalt in eine andere ist kein neues Einweisungsverfahren erforderlich.
 
 <sup>2</sup> Dies gilt auch für die Wiederaufnahme einer betroffenen Person, die entwichen oder beurlaubt worden ist, sofern sie innert drei Monaten erfolgt und die Voraussetzungen von Art. 397 a ZGB[^vi_fürsorgerische_freiheitsentziehung-9] erfüllt sind.
 
@@ -1115,7 +1136,7 @@ Erstreckt sich das Weiderecht über mehrere verbundene Grundstücke, die verschi
 
 <sup>1</sup> Ebenso sind Holzungsrechte von seiten des belasteten Waldeigentümers ablösbar.
 
-<sup>2</sup> Die forstgesetzlichen Bestimmungen<sup>23</sup> bleiben vorbehalten.
+<sup>2</sup> Die forstgesetzlichen Bestimmungen<sup>24</sup> bleiben vorbehalten.
 
 ##### § 192. <a id="art-192"></a>
 
@@ -1244,7 +1265,7 @@ Ist der Anspruch des Verpfänders auf den Überschuss des Pfanderlöses durch Ve
 
 ##### § 211. <a id="art-211"></a>
 
-Zur Betreibung des Gewerbes eines Feilträgers bedarf es einer Bewilligung der zuständigen Direktion des Regierungsrates<sup>25</sup>. Sie darf nur vertrauenswürdigen Personen erteilt werden.
+Zur Betreibung des Gewerbes eines Feilträgers bedarf es einer Bewilligung der zuständigen Direktion des Regierungsrates<sup>26</sup>. Sie darf nur vertrauenswürdigen Personen erteilt werden.
 
 ##### § 212.<sup>69</sup> <a id="art-212"></a>
 
@@ -1311,9 +1332,7 @@ Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchäm
 
 ##### § 222. <a id="art-222"></a>
 
-Über die Nachführung der Vermessungswerke erlässt der Regierungsrat eine Verordnung[^art_222-1], durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie die Beaufsichtigung der Nachführungsarbeiten und die Nachführungskosten geregelt werden.
-
-[^art_222-1]: LS 254.
+Über die Nachführung der Vermessungswerke erlässt der Regierungsrat eine Verordnung, durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie die Beaufsichtigung der Nachführungsarbeiten und die Nachführungskosten geregelt werden.
 
 ### Fünfter Abschnitt: Obligationenrecht
 
@@ -1582,9 +1601,7 @@ Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird di
 
 #### § 272. <a id="art-272"></a>
 
-Der Regierungsrat erlässt Vorschriften über die Kostentragung für die Vermarkung und Vermessung der Grundstücke sowie für die Einführung des Grundbuches[^art_272-1]. Diese Vorschriften unterliegen der Genehmigung des Kantonsrates.
-
-[^art_272-1]: LS 254.
+Der Regierungsrat erlässt Vorschriften über die Kostentragung für die Vermarkung und Vermessung der Grundstücke sowie für die Einführung des Grundbuches. Diese Vorschriften unterliegen der Genehmigung des Kantonsrates.
 
 #### § 273. <a id="art-273"></a>
 
@@ -1638,17 +1655,13 @@ f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. Apr
 
 Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch[^art_278-1] (1. Januar 1912) in Kraft, soweit sich nicht aus seinem Inhalt die frühere Anwendung ergibt.
 
-<sup>21</sup> SR 311.0.
+<sup>23</sup> SR 831.40.
 
-<sup>22</sup> SR 831.40.
+<sup>24</sup> SR 921.0; 921.01.
 
-<sup>23</sup> SR 921.0; 921.01.
+<sup>25</sup> Direktion der Justiz und des Innern.
 
-<sup>24</sup> Direktion der Justiz und des Innern.
-
-<sup>25</sup> Sicherheitsdirektion (LS 954.3).
-
-<sup>26</sup> Volkswirtschaftsdirektion (LS 954.2).
+<sup>26</sup> Sicherheitsdirektion (LS 954.3).
 
 <sup>27</sup> Ursprünglich Absatz 3.
 
@@ -1739,5 +1752,13 @@ Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch[^art_27
 <sup>70</sup> Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
 
 <sup>71</sup> Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+
+<sup>72</sup> Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+
+<sup>73</sup> Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+
+<sup>74</sup> Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In Kraft seit 1. Januar 2008.
+
+<sup>75</sup> Fassung gemäss G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In Kraft seit 1. Januar 2008.
 
 [^art_278-1]: SR 210.

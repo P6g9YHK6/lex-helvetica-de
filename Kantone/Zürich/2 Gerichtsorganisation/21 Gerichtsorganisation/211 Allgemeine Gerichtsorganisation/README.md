@@ -8,9 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.1](211.1%20Gesetz%20%C3%BCber%20die%20Gerichts-%20und%20Beh%C3%B6rdenorganisation%20im%20Zivil-%20und%20Strafprozess%20%28GOG%29.md) | Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess | GOG | 2006-01-01 | 2007-04-01 |
-| [211.11](211.11%20Geb%C3%BChrenverordnung%20des%20Obergerichts%20%28GebV%20OG%29.md) | Gebührenverordnung des Obergerichts | GebV OG | 1994-03-01 | 1994-03-01 |
-| [211.111](211.111%20Verordnung%20des%20Obergerichts%20betreffend%20Vorladungs-%2C%20Zustellungs-%20und%20Schreibgeb%C3%BChren.md) | Verordnung des Obergerichts betreffend Vorladungs-, Zustellungs- und Schreibgebühren |  | 1993-05-15 | 1993-05-15 |
+| [211.1](211.1%20Gesetz%20%C3%BCber%20die%20Gerichts-%20und%20Beh%C3%B6rdenorganisation%20im%20Zivil-%20und%20Strafprozess%20%28GOG%29.md) | Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess | GOG | 2006-01-01 | 2008-01-01 |
+| [211.11](211.11%20Geb%C3%BChrenverordnung%20des%20Obergerichts%20%28GebV%20OG%29.md) | Gebührenverordnung des Obergerichts | GebV OG | 1994-03-01 | 2008-01-01 |
 | [211.112](211.112%20Verordnung%20%C3%BCber%20das%20Inkasso%20von%20Geb%C3%BChren%20und%20Kosten.md) | Verordnung über das Inkasso von Gebühren und Kosten |  | 2003-08-01 | 2007-07-01 |
 | [211.12](211.12%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%E2%80%A6%20%28Entsch%C3%A4digungsverordnung%20der%20obersten%20Gerichte%29.md) | Verordnung der obersten kantonalen Gerichte über die Entschädigung der Zeugen und Zeuginnen, Auskunftspersonen und Sachverständigen | Entschädigungsverordnung der obersten Gerichte | 2002-07-01 | 2002-07-01 |
 | [211.13](211.13%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Verwaltung%20von%20Depositen%2C%20Kautionen%20und%20Effekten.md) | Verordnung des Obergerichts über die Verwaltung von Depositen, Kautionen und Effekten |  | 2003-08-01 | 2003-08-01 |
@@ -24,4 +23,5 @@
 | [211.25](211.25%20Verordnung%20%C3%BCber%20das%20Mitspracherecht%20des%20Personals%20der%20Gerichte%20und%20Notariate.md) | Verordnung über das Mitspracherecht des Personals der Gerichte und Notariate |  | 1979-06-27 | 1979-06-27 |
 | [211.251](211.251%20Reglement%20der%20Verwaltungskommission%20des%20Obergerichts%20%C3%BCber%20die%20Wahl%20der%20Mitglieder%E2%80%A6.md) | Reglement der Verwaltungskommission des Obergerichts über die Wahl der Mitglieder und Ersatzmitglieder der Personalausschüsse |  | 1980-01-01 | 1980-01-01 |
 | [211.3](211.3%20Verordnung%20%C3%BCber%20die%20Parit%C3%A4tischen%20Schlichtungsbeh%C3%B6rden%20in%20Miet-%20und%20Pachtsachen.md) | Verordnung über die Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen |  | 1990-06-27 | 1990-06-27 |
-| [211.56](211.56%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht%20%28VVZMA%29.md) | Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht | VVZMA | 2001-09-01 | 2007-01-01 |
+| [211.51](211.51%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Bezeichnung%20der%20zust%C3%A4ndigen%20Instanzen%20gem%C3%A4ss%20%C3%84nderung%20des%20OR.md) | Beschluss des Kantonsrates über die Bezeichnung der zuständigen Instanzen gemäss Änderung des OR vom 16. Dezember 2005 |  | 2008-01-01 | 2008-01-01 |
+| [211.56](211.56%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht%20%28VVZMA%29.md) | Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht | VVZMA | 2001-09-01 | 2008-01-01 |

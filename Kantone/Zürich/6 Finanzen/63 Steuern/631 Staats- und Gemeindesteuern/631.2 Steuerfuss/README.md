@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [631.21](631.21%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20des%20Steuerfusses%20f%C3%BCr%20die%20Jahre%202026%20und%202027.md) | Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2026 und 2027 |  | 2006-01-01 | 2006-01-01 |
+| [631.21](631.21%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20des%20Steuerfusses%20f%C3%BCr%20die%20Jahre%202026%20und%202027.md) | Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2026 und 2027 |  | 2006-01-01 | 2008-01-01 |
