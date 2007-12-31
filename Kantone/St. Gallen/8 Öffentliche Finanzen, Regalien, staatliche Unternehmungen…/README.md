@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 124](https://img.shields.io/badge/Erlasse-124-A3261F)
+![Erlasse: 125](https://img.shields.io/badge/Erlasse-125-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [81](81%20Steuern%20und%20Finanzausgleich/) | Steuern und Finanzausgleich | <details><summary>43 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Steuern%20und%20Finanzausgleich/811%20Staatssteuern/">811</a> Staatssteuern (28)<br>📂 <a href="81%20Steuern%20und%20Finanzausgleich/813%20Finanzausgleich/">813</a> Finanzausgleich (8)<br>📂 <a href="81%20Steuern%20und%20Finanzausgleich/814%20Grundst%C3%BCcksch%C3%A4tzung/">814</a> Grundstückschätzung (2)<br>📂 <a href="81%20Steuern%20und%20Finanzausgleich/815%20Bundessteuern/">815</a> Bundessteuern (3)<br>📂 <a href="81%20Steuern%20und%20Finanzausgleich/816%20Kursaalabgabe/">816</a> Kursaalabgabe (2)</details> |
+| [81](81%20Steuern%20und%20Finanzausgleich/) | Steuern und Finanzausgleich | <details><summary>44 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Steuern%20und%20Finanzausgleich/811%20Staatssteuern/">811</a> Staatssteuern (28)<br>📂 <a href="81%20Steuern%20und%20Finanzausgleich/813%20Finanzausgleich/">813</a> Finanzausgleich (9)<br>📂 <a href="81%20Steuern%20und%20Finanzausgleich/814%20Grundst%C3%BCcksch%C3%A4tzung/">814</a> Grundstückschätzung (2)<br>📂 <a href="81%20Steuern%20und%20Finanzausgleich/815%20Bundessteuern/">815</a> Bundessteuern (3)<br>📂 <a href="81%20Steuern%20und%20Finanzausgleich/816%20Kursaalabgabe/">816</a> Kursaalabgabe (2)</details> |
 | [82](82%20Geb%C3%BChren/) | Gebühren | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Geb%C3%BChren/821%20Geb%C3%BChren/">821</a> Gebühren (2)</details> |
 | [83](83%20Finanzhaushalt%20des%20Staates/) | Finanzhaushalt des Staates | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Finanzhaushalt%20des%20Staates/831%20Finanzhaushalt%20des%20Staates/">831</a> Finanzhaushalt des Staates (9)</details> |
 | [84](84%20%C3%96ffentliches%20Beschaffungswesen/) | Öffentliches Beschaffungswesen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20%C3%96ffentliches%20Beschaffungswesen/841%20%C3%96ffentliches%20Beschaffungswesen/">841</a> Öffentliches Beschaffungswesen (6)</details> |
