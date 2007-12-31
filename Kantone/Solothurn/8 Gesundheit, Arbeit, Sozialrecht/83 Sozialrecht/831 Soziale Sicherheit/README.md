@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [831.1](831.1%20Sozialgesetz%20%28SG%29.md) | Sozialgesetz | SG | 2008-01-01 | 2008-01-01 ([SO GS 102, 14](https://bgs.so.ch/api/de/change_documents/file_dictionaries/470/pdf_file)) |
 | [831.11](831.11%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters%E2%80%A6%20%28EG%20AHV-IV%20-%20SO%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung | EG AHV/IV - SO | 1999-10-21 | 1999-10-21 |
 | [831.12](831.12%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters%E2%80%A6%20%28VV%20AHV-IV-SO%29.md) | Verordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung | VV AHV/IV-SO | 2003-01-01 | 2003-01-01 |
 | [831.25](831.25%20Verordnung%20%C3%BCber%20das%20Schiedsgericht%20in%20der%20Invalidenversicherung.md) | Verordnung über das Schiedsgericht in der Invalidenversicherung |  | 1988-01-01 | 1988-01-01 |
