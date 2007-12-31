@@ -4,7 +4,7 @@ nr: "305"
 title: "Gesetz über den Justizvollzug"
 short: "JVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/305"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2015-09-14"
 in_force_since: "2006-09-01"
@@ -31,7 +31,7 @@ Verfolgung von Amtes wegen 2
 
 ### Die Strafverfolgung ist von Amtes wegen anzuheben, wenn nicht die Tat nach kantonalem oder Bundesrecht nur auf Antrag strafbar ist.
 
-§ 1 <sup>bis</sup>3         Verzicht auf Strafverfolgung
+§ 1 bis 3         Verzicht auf Strafverfolgung
 
 ### Auf die Strafverfolgung kann im Untersuchungsverfahren verzichtet werden, wenn:
 
@@ -43,7 +43,7 @@ Verfolgung von Amtes wegen 2
 
 #### 4. die Voraussetzungen der Strafbefreiung nach den Art. 52–54 StGB erfüllt sind.
 
-§ 1 <sup>ter</sup>5         Beschleunigungsgebot
+§ 1 ter 5        Beschleunigungsgebot
 
 ### Die Strafverfolgung ist ohne Verzögerung durchzuführen.
 
@@ -79,19 +79,15 @@ Vorverfahren gegen Mitglieder des Regierungsrates, des Obergerichtes und des Ver
 
 ### 3 Zivilansprüche können mit der Privatklage gemäss § 35 verbunden werden.
 
-#### § 5 <sup>bis</sup> 10 <a id="art-5bis"></a>
-
-b) Behandlung
+§ 5 bis 10       b) Behandlung
 
 ### 1 Der Geschädigte ist an den Zivilrichter zu verweisen, wenn und soweit die Zivilansprüche nicht ausgewiesen sind oder ihre Abklärung das Verfahren wesentlich erschwert oder verlängert.
 
-### 2 Auf die Ansprüche wird nicht eingetreten, wenn das Strafverfahren eingestellt, der bestrittene Anspruch gemäss § 127 <sup>bis</sup> Abs. 2 innert der gesetzten Frist nicht erneuert oder der Angeschuldigte freigesprochen wird. 11 
+### 2 Auf die Ansprüche wird nicht eingetreten, wenn das Strafverfahren eingestellt, der bestrittene Anspruch gemäss § 127 bis Abs. 2 innert der gesetzten Frist nicht erneuert oder der Angeschuldigte freigesprochen wird. 11 
 
-#### § 5 <sup>ter</sup> 12 <a id="art-5ter"></a>
+§ 5 ter 12      Zivilansprüche des Opfers
 
-Zivilansprüche des Opfers
-
-### 1 Ist der Geschädigte Privatkläger und Opfer im Sinne des § 48<sup>ter</sup>, entscheidet das Strafgericht über dessen Zivilansprüche, solange der Täter nicht freigesprochen oder das Verfahren nicht eingestellt ist. Für das 
+### 1 Ist der Geschädigte Privatkläger und Opfer im Sinne des § 48ter, entscheidet das Strafgericht über dessen Zivilansprüche, solange der Täter nicht freigesprochen oder das Verfahren nicht eingestellt ist. Für das 
 
 ### Verfahren sind die Vorschriften der Zivilprozessordnung 13 sinngemäss anzuwenden.
 
@@ -99,17 +95,17 @@ Zivilansprüche des Opfers
 
 #### 3 Würde die vollständige Beurteilung der Zivilansprüche einen unverhältnismässigen Aufwand erfordern, kann das Gericht die Ansprüche nur dem Grundsatz nach entscheiden und das Opfer im übrigen an das Zivilgericht verweisen. Ansprüche von geringer Höhe beurteilt es jedoch nach Möglichkeit vollständig.
 
-#### 4 Macht ein Opfer Zivilansprüche in einem Strafverfahren, das der Amtsstatthalter oder der Staatsanwalt nach den §§ 131 ff. beziehungsweise 155 Abs. 3 abschliesst, oder im Verfahren gegen Jugendliche geltend, ist § 5 <sup>bis</sup> anzuwenden. 14 
+#### 4 Macht ein Opfer Zivilansprüche in einem Strafverfahren, das der Amtsstatthalter oder der Staatsanwalt nach den §§ 131 ff. beziehungsweise 155 Abs. 3 abschliesst, oder im Verfahren gegen Jugendliche geltend, ist § 5 bis anzuwenden. 14 
 
-§ 5 <sup>quater</sup>15           Zusprechung von Vermögenswerten
+§ 5 quater 15         Zusprechung von Vermögenswerten
 
 ### Die Zusprechung von Vermögenswerten im Sinn von Art. 73 Abs. 3 StGB erfolgt in einem einfachen Prozess nach den §§ 220 ff. des Gesetzes über die Zivilprozessordnung vom 27. Juni 1994 16 . Ein Aussöhnungsversuch entfällt. 
 
-§ 6 17          Rückzug
+§ 6 17           Rückzug
 
 ### Der Rückzug der Ansprüche schliesst deren Geltendmachung in andern Verfahren nicht aus, sofern der Geschädigte nicht ausdrücklich darauf verzichtet.
 
-§ 7 18          Anerkennung
+§ 7 18           Anerkennung
 
 ### Werden Zivilansprüche ganz oder teilweise anerkannt, so ist das im Protokoll und im Urteil vorzumerken.
 
@@ -165,7 +161,7 @@ b) des Kriminalgerichtes
 
 #### 307 Abs. 3 StGB), Befreiung von Gefangenen (Art. 310 Ziff. 2 Abs. 2 StGB), Entweichenlassen von Gefangenen (Art. 319 StGB); 22 
 
-#### 3. Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entziehung von Energie (Art. 142 Abs. 2 StGB), unbefugte Datenbeschaffung (Art. 143 StGB), Sachbeschädigung (Art. 144 Abs. 3 StGB), Datenbeschädigung (Art. 144 <sup>bis</sup> Ziff. 1 Abs. 2 und Ziff. 2 Abs. 2 StGB), Betrug (Art. 146 StGB), betrügerischer Missbrauch einer Datenverarbeitungsanlage (Art. 147 StGB), Check- und 
+#### 3. Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entziehung von Energie (Art. 142 Abs. 2 StGB), unbefugte Datenbeschaffung (Art. 143 StGB), Sachbeschädigung (Art. 144 Abs. 3 StGB), Datenbeschädigung (Art. 144 bis Ziff. 1 Abs. 2 und Ziff. 2 Abs. 2 StGB), Betrug (Art. 146 StGB), betrügerischer Missbrauch einer Datenverarbeitungsanlage (Art. 147 StGB), Check- und 
 
 ### Kreditkartenmissbrauch (Art. 148 StGB), Wucher (Art. 157 StGB), ungetreue Geschäftsbesorgung (Art. 158 Ziff. 1 Abs. 3 und Ziff. 2 StGB), Hehlerei (Art. 160 StGB), betrügerischer Konkurs und Pfändungsbetrug (Art. 163 Ziff. 1 StGB), Gläubigerschädigung durch Vermögensminderung (Art. 164 Ziff. 1 StGB), Misswirtschaft (Art. 165 Ziff. 1 StGB), wenn ein Schaden von mindestens 20000 Franken entstanden ist oder der Täter einen solchen zufügen wollte 22 .
 
@@ -175,7 +171,7 @@ c) der Amtsgerichte
 
 ### Die Amtsgerichte beurteilen erstinstanzlich alle strafbaren Handlungen, die nicht in die Zuständigkeit des Kriminalgerichtes oder des Obergerichtes fallen.
 
-§ 13 <sup>bis</sup>23      Einzelrichter
+§ 13 bis 23     Einzelrichter
 
 ### Der Einzelrichter ist ein Präsident oder ein von ihm bezeichnetes Mitglied des entsprechenden Gerichtes.
 
@@ -213,19 +209,19 @@ Innerkantonale Rechtshilfe
 
 ### zuständigen Amtsstatthalter auch in einem andern Amte Untersuchungshandlungen vornehmen.
 
-§ 18 24        Interkantonale Rechtshilfe
+§ 18 24         Interkantonale Rechtshilfe
 
 #### 1 Die Rechtshilfe gegenüber Behörden anderer Kantone leistet der Amtsstatthalter unmittelbar.
 
 #### 2 Er entscheidet über Gesuche ausserkantonaler Behörden, die im Kanton Luzern Amtshandlungen vornehmen wollen.
 
-§ 19 25        Zuführung
+§ 19 25         Zuführung
 
 #### 1 Zuständig für den Vollzug von Haft- und Zuführungsbefehlen der Behörden anderer Kantone ist die Kantonspolizei.
 
 #### 2 Behauptet der Betroffene, es handle sich um ein politisches oder durch das Mittel der Druckerpresse begangenes Verbrechen oder Vergehen, oder bringt er andere wesentliche Gründe gegen die Zuführung vor, so entscheidet der Amtsstatthalter, nachdem er ihn einvernommen hat.
 
-§ 20 26        Internationale Rechtshilfe a. Zuständigkeit
+§ 20 26         Internationale Rechtshilfe a. Zuständigkeit
 
 #### 1 Über die Vollstreckung ausländischer Strafentscheide entscheidet das Kriminalgericht.
 
@@ -233,17 +229,13 @@ Innerkantonale Rechtshilfe
 
 #### 3 In den übrigen Fällen internationaler Rechtshilfe entscheidet, soweit nicht Bundesbehörden zuständig sind und Staatsverträge nichts anderes vorsehen, der Staatsanwalt.
 
-##### § 20 <sup>bis</sup> 28 <a id="art-20bis"></a>
-
-b. Entgegennahme ausländischer Ersuchen
+§ 20 bis 28           b. Entgegennahme ausländischer Ersuchen
 
 #### 1 Ersuchen des Auslandes um Rechtshilfe nimmt der Staatsanwalt entgegen, soweit Staatsverträge nicht den direkten Verkehr mit andern Justizbehörden vorsehen.
 
 #### 2 Ersuchen um Vollstreckung ausländischer Strafentscheide übermittelt er mit seinem Antrag gemäss § 20 Abs. 1 dem Kriminalgericht zum Entscheid.
 
-##### § 20 <sup>ter</sup> 29 <a id="art-20ter"></a>
-
-c. Erledigung
+§ 20 ter 29          c. Erledigung
 
 #### 1 Der Staatsanwalt trifft die zur Erledigung der Ersuchen erforderlichen Anordnungen.
 
@@ -251,15 +243,15 @@ c. Erledigung
 
 #### 3 Die Befugnisse des Staatsanwaltes zur Erfüllung dieser Aufgabe richten sich nach dem Bundesrecht und sinngemäss nach den Vorschriften dieses Gesetzes.
 
-§ 21 30        d. Ersuchen des Kantons
+§ 21 30         d. Ersuchen des Kantons
 
 ### Rechtshilfeersuchen an das Ausland, ausgenommen jene gemäss § 20 Abs. 2, sind an den Staatsanwalt zu richten. Er prüft und übermittelt sie dem zuständigen Bundesamt.
 
-§ 22 31        Anwendbares Recht
+§ 22 31         Anwendbares Recht
 
 ### Soweit das Bundesrecht nichts anderes bestimmt, sind auf Prozesshandlungen die Vorschriften dieses Gesetzes und im übrigen das Gesetz über die Verwaltungsrechtspflege sinngemäss anzuwenden.
 
-§ 23 32        Rechtsmittel
+§ 23 32         Rechtsmittel
 
 #### 1 Gegen Verfügungen und Entscheide des Amtsstatthalters kann beim Staatsanwalt und gegen Verfügungen und Entscheide des Staatsanwaltes bei der Kriminal- und Anklagekommission rekurriert werden.
 
@@ -345,7 +337,7 @@ Ablehnung
 
 #### 2 Liegt ein Ablehnungsgrund vor, so ist er den Parteien mitzuteilen.
 
-§ 31 38        Entscheid
+§ 31 38         Entscheid
 
 #### 1 Ist ein Ausstands- oder Ablehnungsgrund streitig, entscheidet:
 
@@ -361,9 +353,7 @@ Ablehnung
 
 #### 2 Sollten so viele Richter und Ersatzrichter in Ausstand kommen, dass kein gültiger Entscheid gefällt werden kann, so werden ausserordentliche Ersatzrichter ernannt, und zwar für die Amtsgerichte und das Kriminalgericht vom Obergericht, für das Obergericht vom Verwaltungsgericht.
 
-##### § 31 <sup>bis</sup> 40 <a id="art-31bis"></a>
-
-Ausserordentliche Stellvertretung
+§ 31 bis 40           Ausserordentliche Stellvertretung
 
 #### 1 Der Staatsanwalt kann aus besonderen Gründen die Untersuchung dem Amtsstatthalter eines andern Amtes als ausserordentlichem Stellvertreter zuweisen.
 
@@ -383,7 +373,7 @@ Parteien
 
 ### 3 Ist die Verurteilung eines verantwortlichen Dritten möglich, so hat auch er Parteistellung.
 
-§ 33 41        Verteidigung
+§ 33 41         Verteidigung
 
 ### 1 Der Angeschuldigte kann seine Rechte im Rahmen der Strafprozessordnung selbständig ausüben.
 
@@ -427,7 +417,7 @@ Amtliche Verteidigung
 
 #### 6 Die Entschädigung des amtlichen Verteidigers wird durch das Gericht nach der Kostenverordnung des Obergerichts festgesetzt und von der letzten entscheidenden Instanz bezahlt. 52 
 
-§ 35 53        Privatklage a) Legitimation
+§ 35 53         Privatklage a) Legitimation
 
 #### 1 Privatkläger ist, wer die Strafverfolgung des Täters verlangt.
 
@@ -437,7 +427,7 @@ Amtliche Verteidigung
 
 #### 2. in andern Fällen, wer durch die strafbare Handlung in seinen Interessen unmittelbar verletzt worden ist.
 
-#### 3 Bei Vernachlässigung von Unterhaltspflichten gemäss Art. 217 Ziff. 2 StGB sind auch die Gemeinde- und Bürgerräte sowie das Gesundheits- und Sozialdepartement antragsberechtigt. 54 
+#### 3 Bei Vernachlässigung von Unterhaltspflichten gemäss Art. 217 Ziff. 2 StGB sind auch die Gemeinden und das Gesundheits- und Sozialdepartement antragsberechtigt. 54 
 
 ##### § 36 <a id="art-36"></a>
 
@@ -481,7 +471,7 @@ Sitzungspolizei
 
 ### Der Gerichtspräsident übt die Sitzungspolizei aus. Zur Aufrechterhaltung von Ruhe und Ordnung darf er die Öffentlichkeit ausschliessen. 
 
-§ 39 <sup>bis</sup>63            Bild- und Tonaufnahmen
+§ 39 bis 63           Bild- und Tonaufnahmen
 
 ### Private Bild- und Tonaufnahmen bei Untersuchungshandlungen und Gerichtsverhandlungen sind untersagt. Wer diese Vorschrift verletzt, kann gemäss § 38 Abs. 1 bestraft werden.
 
@@ -521,7 +511,7 @@ Vorführungsbefehl
 
 ### Der Vorführungsbefehl bezeichnet die Sache und die Eigenschaft, in welcher der Vorgeführte einvernommen werden soll. Er wird wie ein Haftbefehl vollstreckt.
 
-§ 44 64        Einvernahme des Vorgeführten
+§ 44 64         Einvernahme des Vorgeführten
 
 ### Der Vorgeführte ist unverzüglich einzuvernehmen. Ist dies nicht möglich, kann er bis zur Einvernahme, längstens aber 24 Stunden, festgehalten werden.
 
@@ -535,9 +525,7 @@ Vorführungsbefehl
 
 ### 2 Die Vorschriften über die Sachverständigen finden Anwendung.
 
-#### § 45 <sup>bis</sup> 65 <a id="art-45bis"></a>
-
-Entschädigung
+§ 45 bis 65           Entschädigung
 
 ### 1 Der Übersetzer oder Dolmetscher hat Anspruch auf eine angemessene Entschädigung.
 
@@ -575,7 +563,7 @@ Fristen
 
 ### 6 Bei Ansetzung einer Frist sind die Parteien auf die Folgen der Nichteinhaltung aufmerksam zu machen.
 
-§ 47 <sup>bis</sup>70            Stillstand von Fristen
+§ 47 bis 70           Stillstand von Fristen
 
 ### Die Rechtsmittelfristen im Gerichtsverfahren stehen still:
 
@@ -595,27 +583,23 @@ Wiederherstellung bei Versäumnis
 
 #### 2 Das Gesuch ist schriftlich und begründet derjenigen Behörde einzureichen, bei welcher der Gesuchsteller säumig geworden ist.
 
-##### § 48 <sup>bis</sup> 71 <a id="art-48bis"></a>
-
-Rechtsmittelbelehrung
+§ 48 bis 71           Rechtsmittelbelehrung
 
 ### Verfügungen und Entscheide, gegen die ein ordentliches Rechtsmittel gegeben ist, sind mit einer Belehrung über Rechtsmittel, Instanz und Form zu versehen.
 
 ## XII. Titel: Opfer von Straftaten gegen die körperliche, sexuelle oder psychische Integrität 72
 
-### § 48 <sup>ter</sup> 73 <a id="art-48ter"></a>
-
-Opferbegriff
+§ 48 ter 73          Opferbegriff
 
 ### 1 Opfer nach diesem Gesetz ist jede Person, die durch eine Straftat in ihrer körperlichen, sexuellen oder psychischen Integrität unmittelbar beeinträchtigt worden ist.
 
 ### 2 Dem Opfer gleichgestellt werden Ehegatte, eingetragener Partner, Kinder und Eltern des Opfers sowie andere Personen, die ihm in ähnlicher Weise nahe stehen, soweit sie gegenüber dem Angeschuldigten Zivilforderungen geltend machen. 74 
 
-§ 48 <sup>quater</sup>75                          Veröffentlichung der Identität des Opfers
+§ 48 quater 75          Veröffentlichung der Identität des Opfers
 
 ### Behörden und Private dürfen ausserhalb eines öffentlichen Gerichtsverfahrens die Identität des Opfers nur veröffentlichen, wenn es im Interesse der Strafverfolgung notwendig ist oder das Opfer es verlangt.
 
-§ 48 <sup>quinquies</sup>76             Begegnung des Opfers mit dem Angeschuldigten
+§ 48 quinquies 76          Begegnung des Opfers mit dem Angeschuldigten
 
 #### 1 Die Behörden vermeiden eine Begegnung des Opfers mit dem Angeschuldigten, wenn das Opfer es verlangt. Sie tragen dem Anspruch des Angeschuldigten auf rechtliches Gehör in anderer Weise Rechnung.
 
@@ -623,13 +607,13 @@ Opferbegriff
 
 #### 3 Bei Straftaten gegen die sexuelle Integrität darf eine Begegnung gegen den Willen des Opfers nur angeordnet werden, wenn der Anspruch des Angeschuldigten auf rechtliches Gehör sie zwingend erfordert.
 
-§ 48 <sup>sexies</sup> 77          Information des Opfers
+§ 48 sexies 77        Information des Opfers
 
 #### 1 Die Behörden informieren das Opfer in allen Verfahrensabschnitten über seine Rechte.
 
 #### 2 Sie teilen ihm Entscheide und Urteile auf Verlangen unentgeltlich mit.
 
-§ 48 <sup>septies</sup> 78         Rechtsmittel
+§ 48 septies 78       Rechtsmittel
 
 ### Ist das Opfer Privatkläger, kann es Urteile und Entscheide des Gerichtes mit den gleichen Rechtsmitteln anfechten wie der Angeschuldigte, soweit sie seine Zivilansprüche betreffen oder sich auf deren Beurteilung auswirken können.
 
@@ -651,9 +635,7 @@ Polizei
 
 ### 5 Opfer von Straftaten gegen die sexuelle Integrität sind von Angehörigen des gleichen Geschlechts zu befragen. Kinder sind in der Regel von Frauen zu befragen. 80 
 
-#### § 49 <sup>bis</sup> 81 <a id="art-49bis"></a>
-
-Information des Opfers
+§ 49 bis 81           Information des Opfers
 
 ### 1 Die Polizei informiert das Opfer bei der ersten Befragung über die Beratungsstellen.
 
@@ -761,7 +743,7 @@ Aufgabe des Amtsstatthalters
 
 #### 1 Der Amtsstatthalter erforscht die Tat, das Vorleben und die persönlichen Verhältnisse des Täters.
 
-#### 2 Hat der Geschädigte Zivilansprüche geltend gemacht, so erhebt der Amtsstatthalter die zu ihrer Abklärung nötigen Beweise. Vorbehalten bleibt § 5 <sup>bis</sup> Abs. 1. 88 
+#### 2 Hat der Geschädigte Zivilansprüche geltend gemacht, so erhebt der Amtsstatthalter die zu ihrer Abklärung nötigen Beweise. Vorbehalten bleibt § 5 bis Abs. 1. 88 
 
 ##### § 61 <a id="art-61"></a>
 
@@ -779,7 +761,7 @@ Benachrichtigung des Staatsanwaltes und der Vormundschaftsbehörde
 
 #### 2 Ist ein Verbrechen oder Vergehen an oder von einem Unmündigen begangen worden, so unterrichtet der Amtsstatthalter die Vormundschaftsbehörde, sobald deren Massnahmen geboten erscheinen und der Untersuchungszweck nicht gefährdet wird.
 
-§ 63 89        Untersuchungshandlungen
+§ 63 89         Untersuchungshandlungen
 
 #### 1 Der Amtsstatthalter leitet die Untersuchung. Zu den Untersuchungshandlungen zieht er in der Regel den Amtsschreiber oder einen andern Beamten bei.
 
@@ -807,7 +789,7 @@ Geheime Untersuchung; Orientierung der Öffentlichkeit 91
 
 #### 3 Bei Verbrechen, schweren Vergehen oder bedeutenden Schadenereignissen kann der Amtsstatthalter, der Staatsanwalt oder die von ihnen ermächtigte Polizei die Vertreter der Presse, des Radios und des Fernsehens in geeigneter Form über den Sachverhalt und die getroffenen Massnahmen orientieren, wenn an der öffentlichen Bekanntgabe ein Interesse besteht, das den durch die Geheimhaltung geschützten Interessen vorgeht. 91 
 
-§ 66 92        Akteneinsicht; Parteianträge
+§ 66 92         Akteneinsicht; Parteianträge
 
 #### 1 Den Parteien und ihren Vertretern ist auf Verlangen Einsicht in die Untersuchungsakten zu gewähren. Die Akteneinsicht darf nur verweigert werden, wenn der Untersuchungszweck gefährdet werden könnte.
 
@@ -827,7 +809,7 @@ Verkehr mit dem Verteidiger
 
 #### 3 Er hat Einschränkungen des freien Verkehrs dem Angeschuldigten und dem Verteidiger vorgängig mitzuteilen und zu begründen. 95 
 
-§ 68 96        Anwesenheit der Parteien und Anwälte
+§ 68 96         Anwesenheit der Parteien und Anwälte
 
 #### 1 Parteien und ihre Anwälte können den Untersuchungshandlungen beiwohnen, sofern der Untersuchungszweck dadurch nicht gefährdet wird. Bei Einvernahmen des Angeschuldigten kann der Verteidiger immer anwesend sein.
 
@@ -835,9 +817,7 @@ Verkehr mit dem Verteidiger
 
 #### 3 Die Parteien und ihre Anwälte können am Schluss der Untersuchungshandlung Ergänzungen beantragen. Über den Antrag entscheidet der Amtsstatthalter oder der Amtsschreiber endgültig.
 
-##### § 68 <sup>bis</sup> 97 <a id="art-68bis"></a>
-
-Beschränkung der Parteirechte
+§ 68 bis 97           Beschränkung der Parteirechte
 
 #### 1 Der Amtsstatthalter kann die in den §§ 66 und 68 vorgesehenen Parteirechte beschränken oder aufheben, wenn:
 
@@ -847,13 +827,11 @@ Beschränkung der Parteirechte
 
 #### 3. die Partei trotz Ermahnung den Gang des Verfahrens ernsthaft stört.
 
-#### 2 Vorbehalten bleibt § 48 <sup>quinquies</sup> Abs. 1 und 3. 98
+#### 2 Vorbehalten bleibt § 48 quinquies Abs. 1 und 3. 98
 
-##### § 68 <sup>ter</sup> 99 <a id="art-68ter"></a>
+§ 68 ter 99          Rekurs
 
-Rekurs
-
-#### Gegen Verfügungen des Amtsstatthalters, in denen Parteirechte gemäss den §§ 66–68 <sup>bis</sup> eingeschränkt werden, kann an die Kriminal- und Anklagekommission rekurriert werden.
+#### Gegen Verfügungen des Amtsstatthalters, in denen Parteirechte gemäss den §§ 66–68 bis eingeschränkt werden, kann an die Kriminal- und Anklagekommission rekurriert werden.
 
 § 69 100       Sistierung und provisorische Einstellung 101
 
@@ -895,7 +873,7 @@ Friedensbürgschaft
 
 ##### 2 Er kann im Hinblick auf die Durchsetzung einer künftigen Ersatzforderung nach Art. 71 Abs. 3 StGB Vermögenswerte des Betroffenen mit Beschlag belegen.
 
-§ 74 <sup>bis</sup>107           Fahrverbot
+§ 74 bis 107          Fahrverbot
 
 #### Der Amtsstatthalter kann ein Fahrverbot nach Art. 67b StGB verfügen.
 
@@ -903,11 +881,11 @@ Friedensbürgschaft
 
 Entscheid über die Massnahmen
 
-##### 1 Sind die in den §§ 73, 74 oder 74 <sup>bis</sup> angeführten Massnahmen in einer Strafuntersuchung getroffen oder abgelehnt worden, so wird darüber auf Antrag einer Partei mit der Hauptsache entschieden. 108 
+##### 1 Sind die in den §§ 73, 74 oder 74 bis angeführten Massnahmen in einer Strafuntersuchung getroffen oder abgelehnt worden, so wird darüber auf Antrag einer Partei mit der Hauptsache entschieden. 108 
 
 ##### 2 Findet keine Strafverfolgung statt, so kann der Betroffene oder der Antragsteller gegen den Entscheid des Amtsstatthalters an die Kriminal- und Anklagekommission rekurrieren.
 
-§ 75 <sup>bis</sup>109           Verwendung zugunsten des Geschädigten
+§ 75 bis 109          Verwendung zugunsten des Geschädigten
 
 #### Können Entscheide nach Art. 73 StGB nicht bereits im Urteil getroffen werden, kommt sinngemäss das Verfahren bei gerichtlichen Verfügungen gemäss den §§ 189 ff. zur Anwendung. 
 
@@ -919,7 +897,7 @@ Einvernahme
 
 #### 1 Der Angeschuldigte ist über die Tat, seine persönlichen Verhältnisse und allfällige Zivilansprüche einzuvernehmen. Nötigenfalls ist er den Mitangeschuldigten, Zeugen, Sachverständigen, Privatklägern und Geschädigten gegenüberzustellen. 111 
 
-#### 2 In Fällen, die durch Strafverfügungen nach § 133 <sup>bis</sup> Abs. 1 abgeschlossen werden können, findet eine Einvernahme nur statt, wenn sie zur Abklärung des Sachverhaltes notwendig erscheint oder der Angeschuldigte sie verlangt. 111 
+#### 2 In Fällen, die durch Strafverfügungen nach § 133 bis Abs. 1 abgeschlossen werden können, findet eine Einvernahme nur statt, wenn sie zur Abklärung des Sachverhaltes notwendig erscheint oder der Angeschuldigte sie verlangt. 111 
 
 #### 3 Zu Beginn der ersten Einvernahme ist der Angeschuldigte auf sein Recht zur Bestellung eines Verteidigers gemäss § 33 Abs. 2, auf das Recht der amtlichen Verteidigung gemäss § 34 Abs. 2, auf das Teilnahmerecht des Anwaltes gemäss § 68 Abs. 1 sowie auf das Recht zur Aussageverweigerung in allgemeinverständlicher Weise aufmerksam zu machen. 112 
 
@@ -929,17 +907,17 @@ Geständnis
 
 #### 1 Ist der Angeschuldigte geständig, so ist er unverzüglich nach den genauen Umständen der Tat und nach seinen Beweggründen zu befragen.
 
-#### Das Geständnis ist auf seine Wahrheit zu überprüfen.
+#### 2 Das Geständnis ist auf seine Wahrheit zu überprüfen.
 
 ##### § 78 <a id="art-78"></a>
 
 Massnahmen
 
-##### 1 Der Amtsstatthalter kann alle Massnahmen anordnen, welche die Untersuchung erfordert, besonders auch die Blutentnahme, die Herstellung von Photographien und Fingerabdrücken sowie die Leibesuntersuchung.
+#### 1 Der Amtsstatthalter kann alle Massnahmen anordnen, welche die Untersuchung erfordert, besonders auch die Blutentnahme, die Herstellung von Photographien und Fingerabdrücken sowie die Leibesuntersuchung.
 
-##### 2 Personen weiblichen Geschlechts dürfen nur von einer Frau oder einem Arzt durchsucht werden.
+#### 2 Personen weiblichen Geschlechts dürfen nur von einer Frau oder einem Arzt durchsucht werden.
 
-###### § 79 <a id="art-79"></a>
+##### § 79 <a id="art-79"></a>
 
 Verbotene Mittel
 
@@ -963,7 +941,7 @@ Haftgründe
 
 ##### 3 In Haft gesetzt oder gehalten werden darf auch, wer mit der Ausführung eines Gewaltverbrechens im Sinn von Art. 260<sup>bis</sup> Abs. 1 StGB droht, sofern konkrete Hinweise für dessen Ausführung vorliegen. 114 
 
-##### 4 Von der Anordnung von Haft ist abzusehen, wenn sich der damit verfolgte Zweck mit milderen Massnahmen, wie namentlich der Anordnung der regelmässigen persönlichen Meldung bei einer Amtsstelle, des Nichtverlassens eines bestimmten Ortes, der Leistung einer Kaution oder der Verhängung der Schriftensperre, erreichen lässt. 113 <sup>,</sup>114 
+##### 4 Von der Anordnung von Haft ist abzusehen, wenn sich der damit verfolgte Zweck mit milderen Massnahmen, wie namentlich der Anordnung der regelmässigen persönlichen Meldung bei einer Amtsstelle, des Nichtverlassens eines bestimmten Ortes, der Leistung einer Kaution oder der Verhängung der Schriftensperre, erreichen lässt. 113 , 114 
 
 § 81 115       Haftbefehl
 
@@ -987,9 +965,7 @@ Einvernahme des Verhafteten; Benachrichtigung der Angehörigen
 
 ##### 2 Kann er am gleichen Tag nicht entlassen werden, so werden seine nächsten Angehörigen benachrichtigt, wenn es der Untersuchungszweck zulässt. Befindet sich seine Familie in hilfloser Lage, so wird auch die Armenbehörde unterrichtet.
 
-###### § 83 <sup>bis</sup> 117 <a id="art-83bis"></a>
-
-Haftverfügung
+§ 83 bis 117          Haftverfügung
 
 ##### 1 Die Behörde, die den Haftbefehl erlassen hat, entscheidet unmittelbar nach der Einvernahme des Angeschuldigten, ob er in Haft zu belassen ist oder ob Massnahmen nach § 80 Abs. 3 anzuordnen sind. Sie erlässt darüber eine schriftliche und begründete Haftverfügung.
 
@@ -997,15 +973,13 @@ Haftverfügung
 
 ##### 3 Das Obergericht entscheidet innert drei Tagen.
 
-###### § 83 <sup>ter</sup> 118 <a id="art-83ter"></a>
-
-Freilassung
+§ 83 ter 118         Freilassung
 
 ##### 1 Der Verhaftete ist freizulassen, sobald kein Haftgrund mehr besteht oder wenn die Dauer der Untersuchungshaft im Hinblick auf die zu erwartende Strafe oder Massnahme unverhältnismässig wäre.
 
-##### 2 Die Freilassung des Angeschuldigten kann an Bedingungen geknüpft werden, insbesondere daran, sich regelmässig persönlich bei einer Amtsstelle zu melden, einen bestimmten Ort nicht zu verlassen oder eine Kaution zu leisten. Die Schriftensperre ist zulässig. Es kann eine Wegweisung und ein Betretungsverbot im Sinn von § 89 <sup>ter</sup> ff. verfügt werden. 119 
+##### 2 Die Freilassung des Angeschuldigten kann an Bedingungen geknüpft werden, insbesondere daran, sich regelmässig persönlich bei einer Amtsstelle zu melden, einen bestimmten Ort nicht zu verlassen oder eine Kaution zu leisten. Die Schriftensperre ist zulässig. Es kann eine Wegweisung und ein Betretungsverbot im Sinn von § 89 ter ff. verfügt werden. 119 
 
-§ 83 <sup>quater</sup> 120       Dauer der Haftverfügung; Haftentlassungsgesuch
+§ 83 quater 120     Dauer der Haftverfügung; Haftentlassungsgesuch
 
 #### Absatz 1 121
 
@@ -1041,7 +1015,7 @@ Beschwerderecht
 
 § 87 123       Untersuchungsgefängnis
 
-#### Als Untersuchungsgefängnis dient in der Regel das Haft- und Untersuchungsgefängnis Grosshof in Kriens.
+##### 1 Als Untersuchungsgefängnis dient in der Regel das Haft- und Untersuchungsgefängnis Grosshof in Kriens.
 
 ##### 2 Der Regierungsrat erlässt ein Reglement über das Untersuchungsgefängnis und ordnet die Aufsicht.
 
@@ -1053,9 +1027,7 @@ Beschwerderecht
 
 ##### 2 Während des Aufenthaltes in einer Strafanstalt oder Einrichtung für junge Erwachsene ist keine Verlängerung der Haftverfügung erforderlich.
 
-###### § 89 <sup>bis</sup> <a id="art-89bis"></a>
-
-Vorsorgliche Massnahmen
+§ 89 bis       Vorsorgliche Massnahmen
 
 ##### 1 Ergibt eine ärztliche Untersuchung, dass der Angeschuldigte psychisch schwer gestört oder von Suchtstoffen oder in anderer Weise abhängig ist und dringend einer besonderen Behandlung bedarf, kann, wenn er eines damit zusammenhängenden Verbrechens oder Vergehens beschuldigt wird, eine vorsorgliche Massnahme (Art. 59, 60 und 63 StGB) angeordnet werden. 126 
 
@@ -1065,7 +1037,7 @@ Vorsorgliche Massnahmen
 
 ##### 4 Gegen die Verfügung über die vorsorgliche Massnahme und gegen die Abweisung eines Entlassungsgesuches kann an das Obergericht rekurriert werden. Dem Rekurs kann ausnahmsweise aufschiebende Wirkung zuerkannt werden. 126 
 
-§ 89 <sup>ter</sup>128                              Wegweisung und Betretungsverbot bei häuslicher Gewalt a) Aufgaben der Polizei
+§ 89 ter 128             Wegweisung und Betretungsverbot bei häuslicher Gewalt a) Aufgaben der Polizei
 
 ##### 1 Die Polizei kann eine Person, die andere Personen ernsthaft gefährdet oder die mit einer ernsthaften Gefährdung droht, vorläufig aus deren Wohnung und deren unmittelbarer Umgebung wegweisen und ihr die Rückkehr verbieten. Sie informiert die weggewiesene Person über den räumlichen Bereich, auf welchen sich die Wegweisung und das Betretungsverbot beziehen, über die Folgen der Missachtung der polizeilichen Wegweisung (Art. 292 StGB) und über den Termin der Einvernahme beim Amtsstatthalter. Die Polizei 
 
@@ -1073,17 +1045,17 @@ Vorsorgliche Massnahmen
 
 ##### 2 Die Polizei nimmt der weggewiesenen Person die Schlüssel zur Wohnung ab. Die weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände des persönlichen Bedarfs mitzunehmen. Sie gibt der Polizei eine Zustelladresse an.
 
-§ 89 <sup>quater</sup>129                     b) Aufgaben des Amtsstatthalters
+§ 89 quater 129       b) Aufgaben des Amtsstatthalters
 
 ##### 1 Die weggewiesene Person wird innert 48 Stunden vom Amtsstatthalter einvernommen. Dieser entscheidet so bald als möglich, spätestens aber innert 48 Stunden nach der Wegweisung, ob die Wegweisung und das Betretungsverbot aufgehoben, abgeändert oder verlängert werden. Die Wegweisung kann längstens um zehn Tage verlängert werden. Der Amtsstatthalter erlässt unter Hinweis auf die Straffolgen von Art. 292 StGB einen schriftlichen und begründeten Entscheid. Er informiert die weggewiesene Person über geeignete Beratungs- und Therapieangebote und kann sie anweisen, eine bestimmte Anzahl Beratungsstunden über den Umgang mit Gewalt zu absolvieren. 130 
 
 ##### 2 Erscheint die weggewiesene Person nicht zur Einvernahme, entscheidet der Amtsstatthalter aufgrund der Aktenlage über die Wegweisung und das Betretungsverbot.
 
-##### 3 Der Amtsstatthalter informiert die gefährdete Person unverzüglich über den Inhalt und die Dauer der Wegweisungsverfügung, über die Folgen einer Missachtung der Verfügung durch die weggewiesene Person, über geeignete Beratungsstellen und über ihre rechtlichen Möglichkeiten sowie insbesondere über die Möglichkeit zur Anrufung des Zivilrichters nach § 89 <sup>quinquies</sup>.
+##### 3 Der Amtsstatthalter informiert die gefährdete Person unverzüglich über den Inhalt und die Dauer der Wegweisungsverfügung, über die Folgen einer Missachtung der Verfügung durch die weggewiesene Person, über geeignete Beratungsstellen und über ihre rechtlichen Möglichkeiten sowie insbesondere über die Möglichkeit zur Anrufung des Zivilrichters nach § 89 quinquies.
 
 ##### 4 Erscheinen vormundschaftliche Massnahmen angezeigt, meldet der Amtsstatthalter die Wegweisung so bald als möglich der Vormundschaftsbehörde des Wohnorts oder bei Dringlichkeit der Vormundschaftsbehörde des Aufenthaltsorts der betroffenen Person.
 
-§ 89 <sup>quinquies</sup>131               c) Verlängerung der Wegweisung
+§ 89 quinquies 131   c) Verlängerung der Wegweisung
 
 ##### 1 Hat die gefährdete Person innert fünf Tagen nach Erlass des Entscheids des Amtsstatthalters beim Zivilgericht um Anordnung von Schutzmassnahmen nach Artikel 28 ff., Artikel 137 oder Artikel 175 ff. ZGB 132 ersucht, verlängern sich die Wegweisung und das Betretungsverbot bis zum Entscheid des Zivilgerichts, längstens aber um zehn Tage.
 
@@ -1131,9 +1103,9 @@ b) Berufsgeheimnis
 
 ##### 2 Die besondern Bestimmungen für Behörden und Beamte bleiben vorbehalten.
 
-#### Soweit jemand von der Geheimhaltung entbunden wird, ist er zur Zeugenaussage verpflichtet. Davon ausgenommen sind die Geistlichen sowie die Anwälte gestützt auf Artikel 13 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 138 . 139 
+##### 3 Soweit jemand von der Geheimhaltung entbunden wird, ist er zur Zeugenaussage verpflichtet. Davon ausgenommen sind die Geistlichen sowie die Anwälte gestützt auf Artikel 13 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 138 . 139 
 
-##### § 94 <a id="art-94"></a>
+###### § 94 <a id="art-94"></a>
 
 Hinweis auf das Zeugnisverweigerungsrecht
 
@@ -1141,9 +1113,7 @@ Hinweis auf das Zeugnisverweigerungsrecht
 
 ##### 2 Erklärt sich der Zeuge zur Aussage bereit, so kann er diese Erklärung auch während der Einvernahme widerrufen. Die vor dem Widerruf gemachten Aussagen bleiben bestehen.
 
-###### § 94 <sup>bis</sup> 140 <a id="art-94bis"></a>
-
-Entbindung von der Aussagepflicht
+§ 94 bis 140          Entbindung von der Aussagepflicht
 
 #### Der Zeuge kann auf seinen Antrag von der Aussagepflicht entbunden werden, wenn er in einem Beruf tätig ist, der ein besonderes Vertrauensverhältnis voraussetzt, aber nicht durch das Zeugnisverweigerungsrecht geschützt ist, und das Interesse an der Geheimhaltung das Interesse an der Wahrheitsfindung überwiegt.
 
@@ -1195,7 +1165,7 @@ Einvernahme
 
 ##### 2 Er wird auch über seine Beziehungen zu den Parteien und seine weitern persönlichen Verhältnisse befragt, soweit es für seine Glaubwürdigkeit von Bedeutung ist.
 
-##### 3 Der Zeuge kann unter Vorbehalt von § 48 <sup>quinquies</sup> den Parteien und den übrigen Zeugen gegenübergestellt werden. 143 
+##### 3 Der Zeuge kann unter Vorbehalt von § 48 quinquies den Parteien und den übrigen Zeugen gegenübergestellt werden. 143 
 
 ##### 4 Er kann unter Eröffnung von Art. 292 StGB zum Stillschweigen über seine Aussagen verpflichtet werden.
 
@@ -1245,9 +1215,7 @@ Ernennbarkeit des Sachverständigen
 
 ##### 2 Dass jemand als Zeuge einvernommen wurde, steht seiner Ernennung zum Sachverständigen nicht entgegen.
 
-###### § 105 <sup>bis</sup> 146 <a id="art-105bis"></a>
-
-Vorgehen
+§ 105 bis 146       Vorgehen
 
 ##### 1 Der Amtsstatthalter teilt den interessierten Parteien den Beizug eines Sachverständigen und die Expertenfragen mit, soweit der Zweck der Untersuchung es gestattet.
 
@@ -1293,7 +1261,7 @@ Körperliche Untersuchung
 
 ##### 2 Aus besondern Gründen können andere medizinische Sachverständige, mit Ausnahme des behandelnden Arztes, damit beauftragt werden.
 
-§ 110 <sup>bis</sup>148                       DNA-Profile
+§ 110 bis 148           DNA-Profile
 
 ##### 1 Die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen richtet sich nach dem Bundesgesetz über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen vom 20. Juni 2003 (DNA-Profil-Gesetz) 149 .
 
@@ -1365,7 +1333,7 @@ b) Presseerzeugnisse
 
 ##### 2 Gegen die Anordnung oder Ablehnung der Beschlagnahme kann an die Kriminal- und Anklagekommission rekurriert werden.
 
-§ 116 <sup>bis</sup>155                       Überwachung des Post- und Fernmeldeverkehrs
+§ 116 bis 155           Überwachung des Post- und Fernmeldeverkehrs
 
 ##### 1 Die Überwachung des Post- und Fernmeldeverkehrs richtet sich nach dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF) 156 .
 
@@ -1393,23 +1361,19 @@ b) Presseerzeugnisse
 
 #### Absatz 3 158
 
-##### § 117 <sup>bis</sup> 159 <a id="art-117bis"></a>
-
-b. Dauer
+§ 117 bis 159       b. Dauer
 
 ##### 1 Die Überwachung kann auf längstens drei Monate angeordnet werden.
 
 ##### 2 Sie kann jeweils um längstens drei Monate verlängert werden.
 
-###### § 117 <sup>ter</sup> 160 <a id="art-117ter"></a>
-
-c. Verfügung
+§ 117 ter 160       c. Verfügung
 
 ##### 1 Über die Anordnung der Überwachung und ihre Verlängerung ist eine Verfügung zu treffen.
 
 ##### 2 Die Verfügung kann sofort vollzogen werden.
 
-§ 117 <sup>quater</sup> 161           d. Genehmigungsverfahren
+§ 117 quater 161         d. Genehmigungsverfahren
 
 ##### 1 Ein Doppel der Verfügung ist samt den Akten und einer kurzen Begründung innert 24 Stunden seit dem Erlass und im Falle der Verlängerung der Überwachung zehn Tage vor Ablauf der Dauer der Kriminal- und Anklagekommission zur Genehmigung einzureichen.
 
@@ -1421,21 +1385,19 @@ c. Verfügung
 
 ##### 5 Das Genehmigungsverfahren ist gegenüber dem Betroffenen geheim.
 
-§ 117 <sup>quinquies</sup> 162         e. Aufhebung
+§ 117 quinquies 162       e. Aufhebung
 
 ##### 1 Die Überwachung ist sofort einzustellen, wenn die Verfügung von der Kriminal- und Anklagekommission aufgehoben wird.
 
 ##### 2 Genehmigt sie die Verfügung, so ist die Überwachung aufzuheben, sobald sie nicht mehr nötig ist, spätestens jedoch nach Ablauf ihrer Dauer.
 
-###### § 117 <sup>sexies</sup> 163 <a id="art-117sexies"></a>
-
-f. Verwendung der Ergebnisse
+§ 117 sexies 163              f. Verwendung der Ergebnisse
 
 ##### 1 Soweit die Ergebnisse für die Untersuchung nicht notwendig sind oder aus dem Verkehr mit Personen herrühren, denen gemäss § 93 das Zeugnisverweigerungsrecht zusteht, dürfen sie im Verfahren nicht verwendet werden. Solche Ergebnisse sind unter Verschluss zu halten und nach Abschluss des Verfahrens zu vernichten, sofern im Einstellungsbeschluss oder im Urteil nichts anderes verfügt wird.
 
 ##### 2 Verwendbare Ergebnisse der Überwachung sind zu den Akten zu legen.
 
-§ 117 <sup>septies</sup> 164            g. Mitteilung an die Betroffenen
+§ 117 septies 164         g. Mitteilung an die Betroffenen
 
 ##### 1 Der Amtsstatthalter oder der Staatsanwalt teilt dem von der Überwachungsmassnahme Betroffenen spätestens 30 Tage nach Abschluss des Untersuchungsverfahrens Art, Grund und Dauer der Überwachung mit.
 
@@ -1471,7 +1433,7 @@ Hausdurchsuchung
 
 ##### 2 Zur Nachtzeit darf die Hausdurchsuchung nur ausnahmsweise vorgenommen werden.
 
-§ 121 166    Zuständige Behörde
+§ 121 166     Zuständige Behörde
 
 ##### 1 Die Hausdurchsuchung wird vom Amtsstatthalter angeordnet. Vorbehalten bleibt § 56.
 
@@ -1485,7 +1447,7 @@ Legitimation; Beizug eines Angehörigen
 
 ##### 2 Wenn immer möglich, ist der Inhaber des zu durchsuchenden Raumes oder in seiner Abwesenheit ein Angehöriger oder Familiengenosse beizuziehen, der auch das Protokoll zu unterzeichnen hat.
 
-§ 122 <sup>bis</sup>167        Genehmigung von verdeckten Ermittlungen
+§ 122 bis 167        Genehmigung von verdeckten Ermittlungen
 
 ##### 1 Die verdeckte Ermittlung richtet sich nach dem Bundesgesetz über die verdeckte Ermittlung vom 20. Juni
 
@@ -1515,13 +1477,15 @@ Erkanntnis
 
 Einstellung
 
-##### 1 Liegt keine strafbare Handlung vor, wird gemäss § 1 <sup>bis</sup> auf eine Strafverfolgung verzichtet, oder fehlt es an einem zureichenden Beweis, stellt der Amtsstatthalter die Untersuchung ein. Vorbehalten bleiben die §§ 191 und 192. 170 
+##### 1 Liegt keine strafbare Handlung vor, wird gemäss § 1 bis auf eine Strafverfolgung verzichtet, oder fehlt es an einem zureichenden Beweis, stellt der Amtsstatthalter die Untersuchung ein. Vorbehalten bleiben die §§ 
+
+##### 191 und 192. 170
 
 ##### 2 Der Amtsstatthalter entscheidet auch über die Kosten, die Entschädigung und die Aufhebung von Untersuchungsmassnahmen.
 
 ##### 3 Der Angeschuldigte erhält auf Verlangen eine schriftliche Erklärung über die Einstellung der Untersuchung.
 
-§ 126 171    Überweisung
+§ 126 171     Überweisung
 
 #### Bestehen hinreichende Anhaltspunkte für eine strafbare Handlung, überweist der Amtsstatthalter den Fall dem zuständigen Gericht, falls die Untersuchung nicht durch Strafverfügung erledigt werden kann.
 
@@ -1545,13 +1509,11 @@ Inhalt des Überweisungserkanntnisses
 
 ##### 2 Soweit die Untersuchung eingestellt wird, kommt § 125 zur Anwendung.
 
-###### § 127 <sup>bis</sup> 173 <a id="art-127bis"></a>
-
-Stellungnahme der Parteien; Erneuerung bestrittener Zivilansprüche
+§ 127 bis 173       Stellungnahme der Parteien; Erneuerung bestrittener Zivilansprüche
 
 ##### 1 Die Parteien können innert 30 Tagen seit der Zustellung des Überweisungserkanntnisses eine schriftliche Stellungnahme zu den Akten geben.
 
-##### 2 Der Geschädigte, der bestrittene Zivilansprüche im Strafverfahren aufrechterhalten will, hat dies dem Gericht innert 30 Tagen nach Bekanntgabe der Überweisung mitzuteilen. Andernfalls wird auf die Forderung verzichtet. Dies gilt nicht für Zivilansprüche gemäss § 5 <sup>ter</sup>. 174 
+##### 2 Der Geschädigte, der bestrittene Zivilansprüche im Strafverfahren aufrechterhalten will, hat dies dem Gericht innert 30 Tagen nach Bekanntgabe der Überweisung mitzuteilen. Andernfalls wird auf die Forderung verzichtet. Dies gilt nicht für Zivilansprüche gemäss § 5 ter. 174 
 
 ###### § 128 <a id="art-128"></a>
 
@@ -1559,11 +1521,11 @@ Beweiswiederholungen
 
 #### Der Amtsstatthalter kann dem Gericht schriftlich empfehlen, Beweiserhebungen an der Verhandlung zu wiederholen.
 
-§ 129 175    Antrag
+§ 129 175     Antrag
 
 #### Ist das Amtsgericht oder das Obergericht sachlich zuständig, so stellt der Amtsstatthalter einen schriftlichen Antrag über Schuld, Strafe und Massnahmen, sofern er keine Haft verfügt hat. 
 
-§ 130 176    Weiterleitung der Akten
+§ 130 176     Weiterleitung der Akten
 
 ##### 1 Dem Staatsanwalt sind unverzüglich zu übermitteln:
 
@@ -1577,7 +1539,7 @@ Beweiswiederholungen
 
 ### 2. Kapitel: Strafverfügung 177
 
-§ 131 178    Voraussetzungen
+§ 131 178     Voraussetzungen
 
 #### Der Amtsstatthalter schliesst die Untersuchung mit einer Strafverfügung ab, wenn er eine der folgenden Sanktionen für ausreichend hält:
 
@@ -1591,7 +1553,7 @@ Beweiswiederholungen
 
 #### e. Sanktionen nach den Unterabsätzen a–d verbunden mit Massnahmen nach den Art. 66, 67b–73 StGB.
 
-§ 132 179    Inhalt
+§ 132 179     Inhalt
 
 #### Die Strafverfügung soll enthalten:
 
@@ -1613,7 +1575,7 @@ Beweiswiederholungen
 
 ##### 9. das Datum und die Unterschrift des Amtsstatthalters.
 
-§ 133 181    Annahme der Strafverfügung a) bei Freiheitsstrafe und gemeinnütziger Arbeit
+§ 133 181     Annahme der Strafverfügung a) bei Freiheitsstrafe und gemeinnütziger Arbeit
 
 ##### 1 Der Angeschuldigte kann innert 20 Tagen die Strafverfügung durch schriftliche Erklärung annehmen:
 
@@ -1623,9 +1585,7 @@ Beweiswiederholungen
 
 ##### 2 Gibt der Angeschuldigte die Erklärung innert dieser Frist ab, wird die Strafverfügung bei Vergehen und Verbrechen im Zeitpunkt der Annahmeerklärung zum rechtskräftigen Urteil, sofern der Staatsanwalt nachträglich das Visum erteilt.
 
-###### § 133 <sup>bis</sup> 182 <a id="art-133bis"></a>
-
-b) bei Geldstrafe und Busse 183
+§ 133 bis 182       b) bei Geldstrafe und Busse 183
 
 ##### 1 Der Angeschuldigte kann innert 20 Tagen gegen eine Strafverfügung Einsprache erheben
 
@@ -1641,9 +1601,7 @@ b) bei Geldstrafe und Busse 183
 
 #### b. bei Vergehen und Verbrechen im Zeitpunkt des unbenützten Ablaufs der Frist, sofern der Staatsanwalt nachträglich das Visum erteilt. 184 
 
-##### § 133 <sup>ter</sup> 185 <a id="art-133ter"></a>
-
-Nichtannahme; nachträgliche Annahme
+§ 133 ter 185       Nichtannahme; nachträgliche Annahme
 
 ##### 1 Nimmt der Angeschuldigte die Strafverfügung nicht an, so wird die Untersuchung ergänzt oder die Sache dem zuständigen Gericht überwiesen.
 
@@ -1651,13 +1609,13 @@ Nichtannahme; nachträgliche Annahme
 
 ##### 3 Die Annahme der Strafverfügung ist auch noch vor dem erstinstanzlichen Gericht zulässig. Sie bedarf jedoch bei Vergehen und Verbrechen der Zustimmung des Staatsanwaltes. 186 
 
-§ 134 187    Zivilansprüche
+§ 134 187     Zivilansprüche
 
-##### 1 Der Amtsstatthalter befindet unter Vorbehalt von § 5 <sup>bis</sup> auch über die Zivilansprüche des Geschädigten.
+##### 1 Der Amtsstatthalter befindet unter Vorbehalt von § 5 bis auch über die Zivilansprüche des Geschädigten.
 
 ##### 2 Anerkennt der Angeschuldigte die Zivilansprüche nicht oder nur teilweise, so kann der Fall trotzdem mit Strafverfügung erledigt werden. Für den nicht anerkannten Betrag wird der Geschädigte an den Zivilrichter verwiesen.
 
-§ 134 <sup>bis</sup>188        Zustellung an Behörden und Dienststellen
+§ 134 bis 188        Zustellung an Behörden und Dienststellen
 
 #### Hat eine Behörde oder eine andere Dienststelle als die Polizei in Wahrnehmung ihrer Aufgaben Strafanzeige eingereicht, ist ihr vom Amtsstatthalter mitzuteilen, wie das Verfahren erledigt wurde.
 
@@ -1679,7 +1637,7 @@ Entscheid
 
 ##### 3 Der Entscheid ist nur so weit zu begründen, als der Rekurs geschützt wird.
 
-§ 137 189    Rekurs und Weiterzug durch Privatkläger
+§ 137 189     Rekurs und Weiterzug durch Privatkläger
 
 ##### 1 Wird die Untersuchung eingestellt, so kann der Privatkläger beim Staatsanwalt Rekurs einlegen mit dem Antrag, dass der Angeschuldigte dem zuständigen Gericht überwiesen werde.
 
@@ -1771,9 +1729,7 @@ Vergleich
 
 #### 1 Der Amtsstatthalter oder der Amtsschreiber versucht, die Sache durch Vergleich zu erledigen. 195
 
-#### 2 Ein Vergleich wird zu Protokoll genommen und von den Parteien sowie vom Amtsstatthalter unterzeichnet.
-
-196
+#### 2 Ein Vergleich wird zu Protokoll genommen und von den Parteien sowie vom Amtsstatthalter unterzeichnet. 196 
 
 ##### § 149 <a id="art-149"></a>
 
@@ -1785,7 +1741,7 @@ Hinweis auf Entlastungsbeweise
 
 ### § 150 197 <a id="art-150"></a>
 
-§ 151 198    Weiterzugsrecht des Privatklägers
+§ 151 198     Weiterzugsrecht des Privatklägers
 
 ### Der Privatkläger kann die Sache auch dann an das Amtsgericht weiterziehen, wenn der Angeschuldigte die Strafverfügung angenommen hat.
 
@@ -1813,7 +1769,7 @@ Prüfung der Geschäftsführung
 
 ### 2 Der Staatsanwalt prüft die Geschäftsführung des Amtsstatthalters, trifft die nötigen Anordnungen und erstattet der Kriminal- und Anklagekommission Bericht.
 
-§ 154 <sup>bis</sup>201                       Stellung des Amtsstatthalters in Haftsachen
+§ 154 bis 201           Stellung des Amtsstatthalters in Haftsachen
 
 ### In Haftsachen entscheidet der Amtsstatthalter frei und unabhängig.
 
@@ -1855,7 +1811,7 @@ An das Kriminalgericht überwiesene Fälle
 
 ## I. Titel: Die Anklage
 
-§ 158 207    Erhebung der Anklage
+§ 158 207     Erhebung der Anklage
 
 ### 1 Der Staatsanwalt erhebt Anklage,
 
@@ -1939,7 +1895,7 @@ Presse
 
 ### 1. Kapitel: Die Parteiverhandlung
 
-§ 166 210    Besetzung des Gerichtes
+§ 166 210     Besetzung des Gerichtes
 
 #### 1 Um gültig verhandeln zu können, muss das Gericht vollständig besetzt sein.
 
@@ -1985,9 +1941,7 @@ Anwesenheit der Parteien: a. des Angeklagten
 
 #### Einsprache als verwirkt. 215
 
-##### § 170 <sup>bis</sup> 216 <a id="art-170bis"></a>
-
-b. des Privatklägers
+§ 170 bis 216       b. des Privatklägers
 
 ##### 1 Dem Privatkläger ist das Erscheinen in der Regel freigestellt. Ist seine Anwesenheit erforderlich, kann ihn der Gerichtspräsident mit diesem Hinweis vorladen.
 
@@ -2095,11 +2049,13 @@ Beratung und Abstimmung
 
 Urteilsfindung
 
-#### 1 Das Gericht beurteilt die Tat, die Gegenstand der Anklage oder des Antrages des Amtsstatthalters bildet. 223
+#### 1 Das Gericht beurteilt die Tat, die Gegenstand der Anklage oder des Antrages des Amtsstatthalters bildet.
+
+223
 
 #### 2 Das Gericht würdigt die Beweisergebnisse nach freiem Ermessen und ist an die Anträge der Parteien nicht gebunden.
 
-§ 183 224    Neue rechtliche Gesichtspunkte
+§ 183 224     Neue rechtliche Gesichtspunkte
 
 #### Eine Verurteilung auf Grund anderer Strafbestimmungen als den in der Anklage oder im Antrag des Amtsstatthalters angerufenen darf nur erfolgen, wenn der Angeklagte rechtzeitig auf den neuen rechtlichen Gesichtspunkt aufmerksam gemacht wurde und dazu Stellung nehmen konnte.
 
@@ -2119,7 +2075,7 @@ Haftentlassung und andere Massnahmen
 
 ##### 3 Das Gericht erkennt auch über Massnahmen des Amtsstatthalters, die im Zeitpunkt der Urteilsfällung noch bestehen, wie Beschlagnahme, Passsperre usw., sowie über Begehren einer Partei um Herausgabe von Gegenständen und Aktenstücken.
 
-§ 186 226    Urteil a) Eröffnung
+§ 186 226     Urteil a) Eröffnung
 
 ##### 1 Das Urteil wird den Parteien nach Möglichkeit mündlich eröffnet.
 
@@ -2161,7 +2117,7 @@ b) schriftliche Ausfertigung
 
 ##### 10. den Zustellungsvermerk.
 
-§ 187 <sup>bis</sup>228        Verzicht auf Begründung und Einlegung eines Rechtsmittels
+§ 187 bis 228        Verzicht auf Begründung und Einlegung eines Rechtsmittels
 
 ##### 1 Das Gericht kann Urteile und Entscheide ohne die Erwägungen zustellen, wenn die Parteien darauf verzichten.
 
@@ -2175,11 +2131,11 @@ b) schriftliche Ausfertigung
 
 ##### 4 Das Gericht kann eine Begründung trotz des Verzichts der Parteien insbesondere dann anordnen, wenn das Urteil oder der Entscheid von grundsätzlicher Bedeutung oder von öffentlichem Interesse ist.
 
-§ 187 <sup>ter</sup>229        Ausnahmen
+§ 187 ter 229       Ausnahmen
 
 #### Urteile, mit denen eine Freiheitsstrafe von mehr als zwei Jahren oder eine Massnahme nach den Art. 59–61 und 64 StGB ausgesprochen wird, sind in jedem Fall zu begründen. Ausgenommen davon sind die Fälle, in denen im Zeitpunkt der Urteils- oder Entscheidsfällung mit dem Vollzug der Freiheitsstrafe oder der Massnahme vorzeitig begonnen wurde, der Vollzug bereits abgeschlossen oder nicht möglich ist.
 
-§ 188 230    c) Zustellung der Ausfertigung
+§ 188 230     c) Zustellung der Ausfertigung
 
 ##### 1 Das schriftlich begründete Urteil wird dem Angeklagten, dem Staatsanwalt und dem Privatkläger zugestellt, dem Geschädigten nur, soweit er ein berechtigtes Interesse daran hat.
 
@@ -2187,9 +2143,7 @@ b) schriftliche Ausfertigung
 
 ##### 3 Hat eine Behörde oder eine andere Dienststelle als die Polizei in Wahrnehmung ihrer Aufgaben Strafanzeige eingereicht, ist ihr ebenfalls eine Orientierungskopie zuzustellen. 231 
 
-###### § 188 <sup>bis</sup> 232 <a id="art-188bis"></a>
-
-Orientierung der Öffentlichkeit
+§ 188 bis 232       Orientierung der Öffentlichkeit
 
 #### Das Gericht kann die Öffentlichkeit in angemessener Form über das Urteil orientieren.
 
@@ -2237,7 +2191,7 @@ Entscheid
 
 ## I. Titel: Allgemeine Bestimmungen 237
 
-§ 193 238    Gegenstand und Anwendungsbereich
+§ 193 238     Gegenstand und Anwendungsbereich
 
 ### 1 Dieser Abschnitt regelt die Verfolgung und Beurteilung von Jugendlichen, die zwischen dem vollendeten
 
@@ -2245,25 +2199,27 @@ Entscheid
 
 ### 2 Soweit dieser Abschnitt nicht abweichende Vorschriften enthält, sind im Verfahren gegen Jugendliche die Bestimmungen dieses Gesetzes, die für das Verfahren gegen Erwachsene gelten, sinngemäss anzuwenden. Dabei sind das Alter und der Entwicklungsstand der Jugendlichen zu ihren Gunsten zu werten. 
 
-§ 194 239    Grundsätze
+§ 194 239     Grundsätze
 
 ### 1 Die zuständigen Behörden achten auf allen Stufen des Strafverfahrens darauf, dass die Jugendlichen respektiert und persönlich angehört werden und dass ihnen ermöglicht wird, sich aktiv am Verfahren zu beteiligen.
 
 ### 2 Sofern es Alter und Reife der Jugendlichen erfordern, sind sie im Ermittlungsverfahren durch besonders ausgebildete Polizisten zu befragen. 
 
-### § 194 <sup>bis</sup> 240 <a id="art-194bis"></a>
+### § 194 bis 240 <a id="art-194bis"></a>
 
-§ 195 241    Verteidigung
+§ 195 241     Verteidigung
 
-#### 1 Die Verteidigung richtet sich nach Art. 40 des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni 2003 (JStG) 242 .
+#### 1 Die Verteidigung richtet sich nach Art. 40 des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni
+
+#### 2003 (JStG) 242 .
 
 #### 2 Gegen den abweisenden Entscheid auf Ernennung eines amtlichen Verteidigers können der Jugendliche oder der gesetzliche Vertreter bei der Kriminal- und Anklagekommission Rekurs einlegen.
 
-§ 196 243    Stellung des Staatsanwaltes a) Allgemeines
+§ 196 243     Stellung des Staatsanwaltes a) Allgemeines
 
 ### Der Staatsanwalt übt die unmittelbare Aufsicht über den Jugendanwalt im Sinn der §§ 153 und 154 aus.
 
-§ 197 244    b) Prüfung und Änderung von Erkanntnissen
+§ 197 244     b) Prüfung und Änderung von Erkanntnissen
 
 #### 1 Der Staatsanwalt überprüft
 
@@ -2277,55 +2233,55 @@ Entscheid
 
 #### 4 Schliesst der Jugendanwalt die Untersuchung mit einer Verfügung ab, kann der Staatsanwalt das Visum erteilen, die Sache dem Jugendgericht überweisen, eine andere Verfügung treffen oder die Untersuchung einstellen. 
 
-### § 197 <sup>bis</sup>245 <a id="art-197bis"></a>
+### § 197 bis 245 <a id="art-197bis"></a>
 
 ## II. Titel: Das Untersuchungsverfahren 246
 
-§ 198 247    Untersuchung
+§ 198 247     Untersuchung
 
 ### Der Jugendanwalt führt die Untersuchung nach den Art. 5 ff. JStG durch.
 
-### § 198 <sup>bis</sup>248 <a id="art-198bis"></a>
+### § 198 bis 248 <a id="art-198bis"></a>
 
-§ 199 249    Beteiligung Erwachsener a) Zuständigkeit zur Untersuchung
+§ 199 249     Beteiligung Erwachsener a) Zuständigkeit zur Untersuchung
 
 #### 1 Sind an einer strafbaren Handlung sowohl Jugendliche als auch Erwachsene beteiligt, liegt die Untersuchungsführung vorerst beim Amtsstatthalter. Der Jugendanwalt ist vom Amtsstatthalter sofort zu benachrichtigen und kann den Einvernahmen beiwohnen.
 
 #### 2 Stellt der Jugendanwalt im Laufe eines Verfahrens fest, dass Erwachsene eine strafbare Handlung begangen haben, gibt er dem Amtsstatthalter sofort davon Kenntnis. 
 
-### § 199 <sup>bis</sup>250 <a id="art-199bis"></a>
+### § 199 bis 250 <a id="art-199bis"></a>
 
-§ 200 251    b) Trennung der Verfahren
+§ 200 251     b) Trennung der Verfahren
 
 #### 1 Sobald die Untersuchung es gestattet, ist das Verfahren gegen Jugendliche vom Verfahren gegen Erwachsene zu trennen.
 
 #### 2 Der Jugendanwalt kann die Trennung verlangen; kommt keine Einigung mit dem Amtsstatthalter zustande, entscheidet der Staatsanwalt.
 
-§ 201 252    Vorführung und Verhaftung
+§ 201 252     Vorführung und Verhaftung
 
 #### 1 Die Vorführung besorgt ein Polizist in Zivilkleidung.
 
 #### 2 Das gleiche gilt in der Regel für die Verhaftung.
 
-§ 202 253    Mitteilung an den gesetzlichen Vertreter
+§ 202 253     Mitteilung an den gesetzlichen Vertreter
 
 #### 1 Im Falle einer vorläufigen Festnahme durch die Polizei oder bei Anhebung einer Untersuchung gegen einen Jugendlichen ist der gesetzliche Vertreter unverzüglich zu informieren. Die Orientierung darf nur ausnahmsweise hinausgeschoben werden, wenn der Stand der Untersuchung es erfordert.
 
 #### 2 Der Lehrperson, der Schulleitung oder der Schulpflege ist durch die Jugendanwaltschaft von der strafbaren Handlung des Jugendlichen vertraulich Kenntnis zu geben, wenn dies im Interesse des Jugendlichen oder der Schule geboten erscheint. 
 
-### § 202 <sup>bis</sup>254 <a id="art-202bis"></a>
+### § 202 bis 254 <a id="art-202bis"></a>
 
-§ 203 255    Protokoll
+§ 203 255     Protokoll
 
 #### 1 Der Jugendanwalt oder der von ihm beigezogene Beamte führt über die Untersuchung in zweckmässiger Form das Protokoll.
 
 #### 2 Der Jugendanwalt bestimmt, in welcher Weise das Einvernahmeprotokoll dem Jugendlichen zu eröffnen und von ihm zu unterzeichnen ist.
 
-### §§ 203 <sup>bis</sup>– 203 <sup>quater</sup>256
+### §§ 203 bis – 203 quater 256
 
 ### Zwischentitel 256
 
-§ 204 257    Beobachtung und Begutachtung
+§ 204 257     Beobachtung und Begutachtung
 
 #### 1 Zur Abklärung der persönlichen Verhältnisse kann der Jugendanwalt eine Beobachtung oder Begutachtung gemäss Art. 9 JStG anordnen.
 
@@ -2333,7 +2289,7 @@ Entscheid
 
 #### 3 Gegen die Anordnung kann der Jugendliche oder sein gesetzlicher Vertreter beim Obergericht Rekurs einlegen. Dem Rekurs kann aufschiebende Wirkung erteilt werden.
 
-§ 205 258    Vorsorgliche Anordnung von Schutzmassnahmen
+§ 205 258     Vorsorgliche Anordnung von Schutzmassnahmen
 
 #### 1 Verlangt das Wohl des Jugendlichen während der Untersuchung eine Schutzmassnahme gemäss den Art. 12–15 JStG, so kann der Jugendanwalt eine solche anordnen.
 
@@ -2341,31 +2297,31 @@ Entscheid
 
 #### 3 Gegen die Anordnung kann der Jugendliche oder sein gesetzlicher Vertreter beim Obergericht Rekurs einlegen. Dem Rekurs kann aufschiebende Wirkung erteilt werden.
 
-### § 205 <sup>bis</sup>259 <a id="art-205bis"></a>
+### § 205 bis 259 <a id="art-205bis"></a>
 
 ### Zwischentitel 260
 
-§ 206 261    Vertretung des Jugendanwaltes
+§ 206 261     Vertretung des Jugendanwaltes
 
 ### Der Jugendanwalt kann an Wochenenden, Feiertagen sowie in Ausnahmefällen durch den Amtsstatthalter vertreten werden.
 
-§ 206 <sup>bis</sup>262         Einstellung zum Zweck der Mediation
+§ 206 bis 262        Einstellung zum Zweck der Mediation
 
 #### 1 Der Jugendanwalt kann das Verfahren nach Art. 8 Abs. 1 JStG zum Zweck einer Mediation vorläufig einstellen.
 
 #### 2 Der Regierungsrat regelt das Mediationsverfahren in einer Verordnung.
 
-§ 207 263    Abschluss der Untersuchung
+§ 207 263     Abschluss der Untersuchung
 
 #### 1 Der Jugendanwalt schliesst die Untersuchung ab, indem er die Sache dem Jugendgericht überweist, eine Verfügung trifft oder das Verfahren einstellt.
 
-#### 2 Er kann den Geschädigten und den Jugendlichen zu einem Einigungsversuch vorladen oder Dritte damit beauftragen, eine Mediation gemäss § 206 <sup>bis</sup> durchzuführen.
+#### 2 Er kann den Geschädigten und den Jugendlichen zu einem Einigungsversuch vorladen oder Dritte damit beauftragen, eine Mediation gemäss § 206 bis durchzuführen.
 
-§ 208 264    Überweisung an das Jugendgericht
+§ 208 264     Überweisung an das Jugendgericht
 
 ### Der Jugendanwalt überweist die Akten dem Jugendgericht, wenn er eine Unterbringung gemäss Art. 15 JStG als notwendig erachtet oder wenn er eine Busse von mehr als 1000 Franken oder eine Freiheitsstrafe von mehr als 3 Monaten für angebracht hält.
 
-§ 209 265    Verfügung des Jugendanwaltes a) Allgemeines
+§ 209 265     Verfügung des Jugendanwaltes a) Allgemeines
 
 #### 1 Der Jugendanwalt kann mit Verfügung alle Strafen und Schutzmassnahmen anordnen, soweit nicht das Jugendgericht zuständig ist.
 
@@ -2381,7 +2337,7 @@ Entscheid
 
 #### 5 Die Annahme der Verfügung ist auch vor dem Jugendgericht zulässig. Sie bedarf jedoch bei Vergehen und Verbrechen der Zustimmung des Staatsanwaltes. 
 
-§ 210 266    b) Verfügung auf Freiheitsentzug
+§ 210 266     b) Verfügung auf Freiheitsentzug
 
 #### 1 Ordnet der Jugendanwalt in seiner Verfügung eine Freiheitsstrafe an, so bedarf ihre Annahme der schriftlichen Zustimmung des Jugendlichen und seines gesetzlichen Vertreters. Sie ist innert 20 Tagen beim Jugendanwalt einzureichen.
 
@@ -2389,13 +2345,13 @@ Entscheid
 
 #### 3 Wird die Zustimmung ordnungsgemäss erteilt, so wird die Verfügung im Zeitpunkt der Zustimmung zum rechtskräftigen Urteil, sofern der Staatsanwalt nachträglich das Visum erteilt.
 
-### Wird die Zustimmung nicht erteilt, geht die Sache an das Jugendgericht.
+#### 4 Wird die Zustimmung nicht erteilt, geht die Sache an das Jugendgericht.
 
-### § 210 <sup>bis</sup> 267 <a id="art-210bis"></a>
+### § 210 bis 267 <a id="art-210bis"></a>
 
-§ 211 268    c) Einstellung
+§ 211 268     c) Einstellung
 
-#### 1 Sind die Voraussetzungen von Art. 7 oder 8 Abs. 2 JStG erfüllt, liegt keine strafbare Handlung vor, fehlt es an einem zureichenden Beweis oder wird gemäss § 1 <sup>bis</sup> auf eine Strafverfolgung verzichtet, stellt der Jugendanwalt das Verfahren ein.
+#### 1 Sind die Voraussetzungen von Art. 7 oder 8 Abs. 2 JStG erfüllt, liegt keine strafbare Handlung vor, fehlt es an einem zureichenden Beweis oder wird gemäss § 1 bis auf eine Strafverfolgung verzichtet, stellt der Jugendanwalt das Verfahren ein.
 
 #### 2 Diese Verfügung bedarf des Visums des Staatsanwaltes.
 
@@ -2403,7 +2359,7 @@ Entscheid
 
 #### 4 Ist das Opfer Privatkläger, kann gegen Einstellungsentscheide des Jugendanwaltes und des Staatsanwaltes an die Kriminal- und Anklagekommission rekurriert werden.
 
-§ 212 269    Vereinfachtes Verfahren
+§ 212 269     Vereinfachtes Verfahren
 
 #### 1 Erscheint eine Abklärung der persönlichen Verhältnisse nicht erforderlich, kann der Jugendanwalt ohne Einvernahme des Jugendlichen und ohne weitere Abklärung eine Verfügung auf Verweis, persönliche Arbeitsleistung von höchstens 10 Tagen oder Busse bis 1000 Franken erlassen.
 
@@ -2415,17 +2371,17 @@ Entscheid
 
 ### b. bei Vergehen und Verbrechen im Zeitpunkt des unbenützten Ablaufs der Frist, sofern der Staatsanwalt nachträglich das Visum erteilt. 
 
-### §§ 212 <sup>bis</sup>– 212 <sup>quater</sup>270
+### §§ 212 bis – 212 quater 270
 
 ### Zwischentitel 271
 
-§ 213 272    Zustellung der Verfügungen
+§ 213 272     Zustellung der Verfügungen
 
 #### 1 Die Verfügungen sind dem Jugendlichen und seinem gesetzlichen Vertreter zuzustellen.
 
 #### 2 Dem Privatkläger sind sie nur zuzustellen, sofern dieser ein berechtigtes Interesse daran hat und nachdem der Staatsanwalt, soweit erforderlich, visiert hat.
 
-§ 214 273    Änderung der Massnahmen
+§ 214 273     Änderung der Massnahmen
 
 ### Eine verfügte Massnahme kann gemäss Art. 18 JStG von Amtes wegen oder auf Antrag des Jugendlichen oder seines gesetzlichen Vertreters durch eine andere Massnahme ersetzt werden. 
 
@@ -2433,7 +2389,7 @@ Entscheid
 
 ### Zwischentitel 275
 
-§ 215 276    Ausschluss der Öffentlichkeit
+§ 215 276     Ausschluss der Öffentlichkeit
 
 #### 1 Die Verhandlung vor Jugendgericht ist nicht öffentlich. Vorbehalten bleibt Art. 39 Abs. 2a und b JStG.
 
@@ -2441,9 +2397,9 @@ Entscheid
 
 #### 3 Vorbehalten bleiben die Ausschlussgründe nach Art. 5 Abs. 3 des Opferhilfegesetzes.
 
-### § 215 <sup>bis</sup> 277 <a id="art-215bis"></a>
+### § 215 bis 277 <a id="art-215bis"></a>
 
-§ 216 278    Anwesenheit des Jugendlichen und seines gesetzlichen Vertreters
+§ 216 278     Anwesenheit des Jugendlichen und seines gesetzlichen Vertreters
 
 #### 1 Der Jugendliche hat persönlich vor Jugendgericht zu erscheinen; dieses kann ihn aber von der Pflicht zur Teilnahme befreien.
 
@@ -2451,37 +2407,37 @@ Entscheid
 
 #### 3 Der gesetzliche Vertreter des Jugendlichen hat an der Verhandlung teilzunehmen, wenn das Jugendgericht nichts anderes verfügt. 
 
-§ 217 279    Anwesenheit des Jugendanwaltes und des Staatsanwaltes
+§ 217 279     Anwesenheit des Jugendanwaltes und des Staatsanwaltes
 
 #### 1 Der Jugendanwalt und, sofern er einen Antrag gestellt hat, der Staatsanwalt können an der Verhandlung teilnehmen.
 
-### Sie sind zum Erscheinen verpflichtet, wenn das Jugendgericht sie dazu auffordert.
+#### 2 Sie sind zum Erscheinen verpflichtet, wenn das Jugendgericht sie dazu auffordert.
 
-### § 217 <sup>bis</sup> 280 <a id="art-217bis"></a>
+### § 217 bis 280 <a id="art-217bis"></a>
 
-§ 218 281    Anwesenheit des Privatklägers
+§ 218 281     Anwesenheit des Privatklägers
 
 ### Der Privatkläger kann an der Gerichtsverhandlung teilnehmen, soweit es zur Wahrung seiner Parteirechte erforderlich ist. 
 
-§ 219 282    Beweisanträge
+§ 219 282     Beweisanträge
 
 ### Der Jugendliche, sein gesetzlicher Vertreter, der Jugendanwalt, der Staatsanwalt und der Privatkläger können Beweisanträge gemäss § 162 Abs. 1 stellen. 
 
 ### Zwischentitel 283
 
-§ 220 284    Vervollständigung
+§ 220 284     Vervollständigung
 
 #### 1 Das Jugendgericht erhebt neue Beweise selber.
 
 #### 2 Sind sie umfangreich, kann es den Jugendanwalt damit beauftragen.
 
-§ 221 285    Urteil a) Eröffnung
+§ 221 285     Urteil a) Eröffnung
 
 ### Das Urteilsdispositiv wird in der Regel unmittelbar nach der Urteilsberatung mündlich eröffnet.
 
 ### Zwischentitel 286
 
-§ 222 287    b) Schriftliche Ausfertigung und Zustellung
+§ 222 287     b) Schriftliche Ausfertigung und Zustellung
 
 #### 1 Das Urteil ist schriftlich auszufertigen.
 
@@ -2491,23 +2447,23 @@ Entscheid
 
 #### 4 Hat eine Behörde oder eine andere Dienststelle als die Polizei in Wahrnehmung ihrer Aufgaben Strafanzeige eingereicht, ist ihr ebenfalls eine Orientierungskopie zuzustellen.
 
-§ 223 288    c) Verzicht auf Begründung und Einlegung eines Rechtsmittels
+§ 223 288     c) Verzicht auf Begründung und Einlegung eines Rechtsmittels
 
-#### 1 Das Gericht kann Urteile und Entscheide gemäss § 187 <sup>bis</sup> ohne die Erwägungen zustellen.
+#### 1 Das Gericht kann Urteile und Entscheide gemäss § 187 bis ohne die Erwägungen zustellen.
 
 #### 2 Urteile, mit denen eine Unterbringung angeordnet oder eine Freiheitsstrafe von mehr als zwei Jahren ausgesprochen wird, sind in jedem Falle zu begründen. Ausgenommen davon sind Fälle, in denen im Zeitpunkt der Urteils- oder Entscheidsfällung mit dem Vollzug der Massnahme oder der Freiheitsstrafe begonnen wurde, der Vollzug bereits abgeschlossen oder nicht möglich ist.
 
-### §§ 223 <sup>bis</sup>und 223 <sup>ter</sup>289
+### §§ 223 bis und 223 ter 289
 
 ## IV. Titel: Rechtsmittel 290
 
-§ 224 291    Allgemeines
+§ 224 291     Allgemeines
 
 ### Im Verfahren gegen Jugendliche sind die Appellation, die Kassationsbeschwerde, der Rekurs, die Revision und die Beschwerde gegeben.
 
-### § 224 <sup>bis</sup> 292 <a id="art-224bis"></a>
+### § 224 bis 292 <a id="art-224bis"></a>
 
-§ 225 293    Appellation
+§ 225 293     Appellation
 
 ### Gegen Urteile des Jugendgerichtes kann Appellation eingelegt werden:
 
@@ -2529,17 +2485,17 @@ Entscheid
 
 #### 3. vom Privatkläger,wenn er vor erster Instanz Zivilansprüche glaubhaft gemacht hat, deren Wert die Appellationssumme gemäss § 245 Abs. 1 ZPO erreicht.
 
-### § 225 <sup>bis</sup> 294 <a id="art-225bis"></a>
+### § 225 bis 294 <a id="art-225bis"></a>
 
 ### Zwischentitel 295
 
-§ 226 296    Kassationsbeschwerde
+§ 226 296     Kassationsbeschwerde
 
 #### 1 Gegen Urteile und Entscheide des Jugendgerichtes ist die Kassationsbeschwerde im Sinn der §§ 244–251 gegeben.
 
 #### 2 Die Kassationsbeschwerde kann vom Jugendlichen, von seinem gesetzlichen Vertreter, vom Staatsanwalt, vom Jugendanwalt und bei Antragsdelikten sowie betreffend Zivilansprüche vom Privatkläger eingereicht werden. 
 
-§ 227 297    Revision
+§ 227 297     Revision
 
 #### 1 Die Revision rechtskräftiger Urteile des Jugendanwaltes oder des Jugendgerichtes kann verlangt werden, wenn erhebliche Tatsachen und Beweismittel vorliegen, die dem Jugendanwalt, dem Staatsanwalt oder dem Gericht zur Zeit des früheren Verfahrens nicht bekannt waren, sofern sie geeignet sind, einen Freispruch oder einen bedeutend milderen Schuldspruch herbeizuführen, und nicht bloss für die Wahl der Schutzmassnahmen von Bedeutung sind.
 
@@ -2547,35 +2503,35 @@ Entscheid
 
 #### 3 Der Jugendliche und sein gesetzlicher Vertreter können die Revision überdies dann verlangen, wenn eine im Zusammenhang mit dem angefochtenen Entscheid erhobene Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) 298 und deren Protokolle gutgeheissen wurde und eine Wiedergutmachung nur durch Revision möglich ist.
 
-### §§ 227 <sup>bis</sup> – 227 <sup>quater</sup> 299
+### §§ 227 bis – 227 quater 299
 
 ### Zwischentitel 300
 
-§ 228 301    Beschwerde
+§ 228 301     Beschwerde
 
 ### Die Bestimmungen über die Beschwerde nach den §§ 261–263 sind sinngemäss anwendbar; an die Stelle des Amtsstatthalters tritt der Jugendanwalt. 
 
-### § 228 <sup>bis</sup> 302 <a id="art-228bis"></a>
+### § 228 bis 302 <a id="art-228bis"></a>
 
 ## V. Titel: Der Vollzug von Schutzmassnahmen und Strafen 303
 
-§ 229 304    Zuständigkeit
+§ 229 304     Zuständigkeit
 
-### Die zuständige kantonale Behörde vollzieht die Schutzmassnahmen nach den Art. 12–15 JStG und die Strafen nach den Art. 22–25 JStG.
+### 1 Die zuständige kantonale Behörde vollzieht die Schutzmassnahmen nach den Art. 12–15 JStG und die Strafen nach den Art. 22–25 JStG.
 
-#### 2 Sie bestimmt gemäss Art. 27 Abs. 5 JStG die Begleitperson des Jugendlichen.
+### 2 Sie bestimmt gemäss Art. 27 Abs. 5 JStG die Begleitperson des Jugendlichen.
 
 ### Zwischentitel 305
 
 ## VI. Titel: Kosten 306
 
-§ 230 307    Verfahrenkosten
+§ 230 307     Verfahrenkosten
 
 ### 1 Der Jugendliche, welcher zu einer Strafe oder einer Schutzmassnahme verurteilt oder von einer gerichtlichen Verfügung betroffen wird, hat die Kosten des Verfahrens zu tragen. Wenn die Umstände es rechtfertigen, können die Kosten den Eltern ganz oder teilweise überbunden oder diese für die Kosten solidarisch haftbar erklärt werden.
 
 ### 2 Wenn besondere Umstände es rechtfertigen, kann ganz oder teilweise auf die Erhebung amtlicher Kosten verzichtet werden. 
 
-§ 230 <sup>bis</sup>308                       Vollzugskosten
+§ 230 bis 308           Vollzugskosten
 
 ### 1 Die Kosten des Vollzuges von Strafen gegenüber Jugendlichen trägt der Staat.
 
@@ -2585,15 +2541,13 @@ Entscheid
 
 ### 2. der Jugendliche;
 
-### 3. das unterstützungspflichtige Gemeinwesen.
+### 3. der Staat. 310
 
 ### 3 Wird während des Strafverfahrens eine vorsorgliche Unterbringung oder eine besondere Behandlung verfügt, so gelten deren Kosten als Vollzugskosten, sofern das Endurteil eine Schutzmassnahme anordnet, andernfalls als Verfahrenskosten.
 
 ### 4 Ausserordentliche Kosten, die mit dem eigentlichen Strafvollzug in keinem unmittelbaren Zusammenhang stehen und die der Staat nicht aufgrund besonderer Gesetzesvorschriften zu tragen hat, wie Kosten für Pflege und Aufenthalt in Spitälern oder psychiatrischen Kliniken oder für zahnärztliche Behandlung, sind gemäss Abs. 2 zu verlegen.
 
-### 5 Vorbehalten bleiben andere Regelungen in Konkordaten mit anderen Kantonen und im Heimfinanzierungsgesetz 310 . Die dem Kanton aufgrund von Konkordaten anfallenden Vollzugskosten sind zur Hälfte von der unterstützungspflichtigen Gemeinde des Wohnsitzes zu übernehmen.
-
-### 6 Die Strafvollzugsbehörde macht den Unterstützungsanspruch gegenüber den Pflichtigen geltend. Sie kann das unterstützungspflichtige Gemeinwesen damit beauftragen.
+### Absätze 5 und 6 310
 
 ### Sechster Abschnitt: Die Rechtsmittel 311
 
@@ -2663,7 +2617,7 @@ Ordentliches Verfahren
 
 #### § 234 316 <a id="art-234"></a>
 
-§ 234 <sup>bis</sup>317 Frist, Form und Ort der Einreichung
+§ 234 bis 317        Frist, Form und Ort der Einreichung
 
 ##### 1 Die Appellation ist innert zehn Tagen seit Zustellung des begründeten Urteils schriftlich bei der Obergerichtskanzlei zu erklären. Das angefochtene Urteil ist beizulegen.
 
@@ -2721,11 +2675,9 @@ Entscheide und Beschlüsse ohne Parteiverhandlung
 
 ##### 1 Verspätete oder unzulässige Appellationen können ohne Parteiverhandlung erledigt werden.
 
-##### 2 In gleichem Sinne kann das Obergericht vorgehen, wenn es Mängel des Urteils oder des Verfahrens
+##### 2 In gleichem Sinne kann das Obergericht vorgehen, wenn es Mängel des Urteils oder des Verfahrens feststellt, die zur Rückweisung der Sache an die Vorinstanz oder an den Amtsstatthalter führen müssen.
 
-#### feststellt, die zur Rückweisung der Sache an die Vorinstanz oder an den Amtsstatthalter führen müssen.
-
-##### § 242 <a id="art-242"></a>
+###### § 242 <a id="art-242"></a>
 
 Anwesenheit der Parteien
 
@@ -2773,7 +2725,9 @@ Kassationsgründe
 
 ##### 2. dass das Gericht nicht vorschriftsgemäss besetzt war;
 
-##### 3. dass in der Untersuchung oder im erstinstanzlichen Verfahren prozessuale Grundsätze verletzt wurden, insbesondere durch willkürliche Beweiswürdigung, sofern der Mangel für den Entscheid von Bedeutung war;
+##### 3. dass in der Untersuchung oder im erstinstanzlichen Verfahren prozessuale Grundsätze verletzt wurden, insbesondere durch willkürliche Beweiswürdigung, sofern der Mangel für den Entscheid von Bedeutung 
+
+#### war;
 
 ##### 4. dass materielles eidgenössisches oder kantonales Recht oder ein Konkordat verletzt wurde; 326
 
@@ -2885,19 +2839,17 @@ Erhebungen; Verhandlung
 
 ##### 2 Sie kann auch Erhebungen anordnen oder durchführen. Die Parteien können zum Beweisergebnis Stellung nehmen. 336 
 
-##### 3 Eine mündliche Verhandlung ist zulässig. Sie richtet sich sinngemäss nach den Bestimmungen über die
-
-#### Appellation.
+##### 3 Eine mündliche Verhandlung ist zulässig. Sie richtet sich sinngemäss nach den Bestimmungen über die Appellation.
 
 ##### 4 Ein offensichtlich unzulässiges oder unbegründetes Gesuch wird ohne Weiterungen erledigt.
 
-§ 260 337    Entscheid
+§ 260 337     Entscheid
 
 ##### 1 Erklärt die Revisionsinstanz das Gesuch als begründet, hebt sie das angefochtene Urteil auf.
 
 ##### 2 Gegen Revisionsentscheide unterer Instanzen ist der Rekurs an das Obergericht zulässig. 338
 
-#### § 260 <sup>bis</sup> 339 <a id="art-260bis"></a>
+#### § 260 bis 339 <a id="art-260bis"></a>
 
 ##### 1 Ist die Sache bei Gutheissung des Revisionsgesuchs spruchreif, fällt die Revisionsinstanz gleichzeitig einen neuen Entscheid.
 
@@ -2919,7 +2871,7 @@ Gründe und Legitimation
 
 #### Absatz 3 341
 
-§ 262 342    Beschwerdeinstanz
+§ 262 342     Beschwerdeinstanz
 
 ##### 1 Die Beschwerde ist schriftlich und begründet einzureichen:
 
@@ -2937,7 +2889,7 @@ Gründe und Legitimation
 
 ##### 3 Der Beschwerdegegner erhält Gelegenheit zur Vernehmlassung, wenn die Beschwerde nicht offensichtlich unbegründet ist. 
 
-§ 263 <sup>bis</sup>345            Entscheid
+§ 263 bis 345           Entscheid
 
 ##### 1 Die Beschwerdeinstanz untersucht den Sachverhalt von Amtes wegen und trifft, wenn die Beschwerde begründet ist, die erforderlichen Massnahmen. Mündliche Einvernahmen sind zulässig.
 
@@ -2951,7 +2903,7 @@ Gründe und Legitimation
 
 #### d. Versetzung in den Ausstand.
 
-§ 263 <sup>ter</sup>346   Kosten
+§ 263 ter 346          Kosten
 
 ##### 1 Die Kosten sind entsprechend dem Ausgang des Verfahrens zu verlegen.
 
@@ -3009,11 +2961,13 @@ Ordentliche Rechtsmittel
 
 Verfahren
 
-##### 1 Ist eine Einsprache nach § 170 Abs. 2 oder ein Gesuch um Neubeurteilung nach § 266 Abs. 3 dahingefallen, kann der Angeklagte bzw. der Privatkläger die Wiedereinsetzung in den früheren Stand verlangen, falls er durch ein unverschuldetes Hindernis abgehalten wurde, vor Gericht zu erscheinen. 352 
+##### 1 Ist eine Einsprache nach § 170 Abs. 2 oder ein Gesuch um Neubeurteilung nach § 266 Abs. 3 dahingefallen, kann der Angeklagte bzw. der Privatkläger die Wiedereinsetzung in den früheren Stand 
 
-##### 2 Das gleiche Recht steht dem Appellanten zu, wenn seine Appellation nach § 242 Abs. 1 dahingefallen ist.
+##### verlangen, falls er durch ein unverschuldetes Hindernis abgehalten wurde, vor Gericht zu erscheinen. 352
 
-##### 3 Das Gesuch ist schriftlich innert zehn Tagen seit der Eröffnung des Entscheides demjenigen Gericht einzureichen, das den Entscheid gefällt hat.
+###### 2 Das gleiche Recht steht dem Appellanten zu, wenn seine Appellation nach § 242 Abs. 1 dahingefallen ist.
+
+###### 3 Das Gesuch ist schriftlich innert zehn Tagen seit der Eröffnung des Entscheides demjenigen Gericht einzureichen, das den Entscheid gefällt hat.
 
 #### Neunter Abschnitt: Die Verfahrenskosten und Entschädigungen 353
 
@@ -3047,7 +3001,7 @@ Kostenvorschuss
 
 ##### § 272 357 <a id="art-272"></a>
 
-§ 273 358    Rekurs
+§ 273 358     Rekurs
 
 ##### Wird der Privatkläger zu einem Kostenvorschuss verhalten, so kann er gegen die Verfügung des Amtsstatthalters beim Staatsanwalt, gegen diejenige des Staatsanwaltes oder des erstinstanzlichen Gerichtes bei der Kriminal- und Anklagekommission Rekurs einlegen.
 
@@ -3087,7 +3041,7 @@ b) durch den Staat
 
 ###### 2 Ist eine Tat nur auf Antrag strafbar, so sollen dem Staat in der Regel keine Kosten überbunden werden.
 
-###### 3 Wird der Angeschuldigte schuldig gesprochen, verzichtet er jedoch nach den §§ 187 <sup>bis</sup> oder 187 <sup>ter</sup> auf die Begründung des Urteils oder des Entscheids, können die Kosten für die von der Staatsanwaltschaft verlangte Begründung ganz oder teilweise dem Staat auferlegt werden. 361 
+###### 3 Wird der Angeschuldigte schuldig gesprochen, verzichtet er jedoch nach den §§ 187 bis oder 187 ter auf die Begründung des Urteils oder des Entscheids, können die Kosten für die von der Staatsanwaltschaft verlangte Begründung ganz oder teilweise dem Staat auferlegt werden. 361 
 
 ###### § 277 <a id="art-277"></a>
 
@@ -3105,7 +3059,7 @@ d) durch den Privatkläger
 
 ###### 2 Auf Antrag kann der Privatkläger zu einer angemessenen Entschädigung und Genugtuungssumme an den Angeschuldigten verurteilt werden.
 
-###### 3 Wird der Angeschuldigte schuldig gesprochen, verzichtet er jedoch nach den §§ 187<sup>bis</sup> oder 187<sup>ter</sup> auf die Begründung des Urteils oder des Entscheids, können die Kosten für die vom Privatkläger verlangte Begründung ganz oder teilweise dem Privatkläger auferlegt werden. 363 
+###### 3 Wird der Angeschuldigte schuldig gesprochen, verzichtet er jedoch nach den §§ 187bis oder 187ter auf die Begründung des Urteils oder des Entscheids, können die Kosten für die vom Privatkläger verlangte Begründung ganz oder teilweise dem Privatkläger auferlegt werden. 363 
 
 ###### § 279 <a id="art-279"></a>
 
@@ -3119,11 +3073,11 @@ e) durch den Anzeigesteller
 
 § 280 364           Entschädigungspflicht des Staates
 
-###### 1 Wird der Angeschuldigte freigesprochen oder wird das Verfahren eingestellt, kann ihm auf Antrag eine
+###### 1 Wird der Angeschuldigte freigesprochen oder wird das Verfahren eingestellt, kann ihm auf Antrag eine angemessene Entschädigung und eine Genugtuungssumme zu Lasten des Staates zugesprochen werden.
 
-##### angemessene Entschädigung und eine Genugtuungssumme zu Lasten des Staates zugesprochen werden.
+###### 2 Wird der Angeschuldigte freigesprochen, das Verfahren eingestellt, der Verurteilte nach einem
 
-###### 2 Wird der Angeschuldigte freigesprochen, das Verfahren eingestellt, der Verurteilte nach einem Revisionsverfahren (§§ 255 ff.) freigesprochen oder stellt sich eine Untersuchungshaft als rechtswidrig heraus, hat er für den entstandenen Freiheitsentzug Anspruch auf Schadenersatz für Vermögensnachteile wie Lohn- oder Verdienstausfall und auf angemessene Genugtuung.
+##### Revisionsverfahren (§§ 255 ff.) freigesprochen oder stellt sich eine Untersuchungshaft als rechtswidrig heraus, hat er für den entstandenen Freiheitsentzug Anspruch auf Schadenersatz für Vermögensnachteile wie Lohn- oder Verdienstausfall und auf angemessene Genugtuung.
 
 ###### 3 Ein Entschädigungsanspruch entfällt ganz oder teilweise, soweit der Angeschuldigte das Verfahren durch eine schuldhafte und erhebliche Verletzung von Rechtspflichten verursacht hat.
 
@@ -3141,11 +3095,9 @@ Kosten im Rechtsmittelverfahren
 
 ###### 2 Hat der Staatsanwalt oder der Jugendanwalt erfolglos ein Rechtsmittel eingelegt, können die Kosten ganz oder teilweise dem Staate überbunden werden. 367 
 
-###### § 282 <sup>bis</sup> 368 <a id="art-282bis"></a>
+§ 282 bis 368       Kostenverteilung bei der Geltendmachung von Zivilansprüchen des Opfers
 
-Kostenverteilung bei der Geltendmachung von Zivilansprüchen des Opfers
-
-##### Führt die Beurteilung der Zivilansprüche gemäss § 5 <sup>ter</sup> zu einem erheblichen Mehraufwand, können die dadurch entstehenden Mehrkosten nach den Vorschriften der Zivilprozessordnung verteilt werden.
+##### Führt die Beurteilung der Zivilansprüche gemäss § 5 ter zu einem erheblichen Mehraufwand, können die dadurch entstehenden Mehrkosten nach den Vorschriften der Zivilprozessordnung verteilt werden.
 
 ###### § 283 <a id="art-283"></a>
 
@@ -3181,7 +3133,7 @@ b) Entscheid
 
 ###### 3 Die unentgeltliche Rechtspflege wird nicht bewilligt, wenn die Rechtsbegehren aussichtslos erscheinen.
 
-§ 285b 371 b) Wirkungen
+§ 285b 371   b) Wirkungen
 
 ###### 1 Die unentgeltliche Rechtspflege befreit den Privatkläger von der Pflicht zur Vorschussleistung und zur Bezahlung der Untersuchungs- und Gerichtskosten. Sie gewährt überdies Anspruch auf einen unentgeltlichen Rechtsbeistand, sofern die Partei für die gehörige Führung des Prozesses seiner bedarf.
 
@@ -3189,7 +3141,9 @@ b) Entscheid
 
 ###### 3 Die Bewilligung der unentgeltlichen Rechtspflege wirkt zurück auf den Zeitpunkt der Gesuchseinreichung, sofern nicht besondere Umstände eine andere Regelung rechtfertigen.
 
-###### 4 Bei Vergehen gegen die Ehre werden die amtlichen Kosten des Aussöhnungsversuchs zu den Untersuchungskosten gerechnet. Vertretungskosten vor dem Friedensrichter werden nicht vergütet. 
+###### 4 Bei Vergehen gegen die Ehre werden die amtlichen Kosten des Aussöhnungsversuchs zu den
+
+##### Untersuchungskosten gerechnet. Vertretungskosten vor dem Friedensrichter werden nicht vergütet.
 
 § 285c 372         c) Zuständigkeit
 
@@ -3225,7 +3179,7 @@ b) Entscheid
 
 ###### 4 Das Obergericht erlässt Weisungen, welche die rechtsgleiche Anwendung der Bestimmungen über die unentgeltliche Rechtspflege sowie eine haushälterische Verwendung der Mittel sicherstellen. 
 
-§ 285f 375         f) Entzug der Bewilligung
+§ 285f 375          f) Entzug der Bewilligung
 
 ###### 1 Entfällt die Mittellosigkeit im Verlauf des Verfahrens, ist die unentgeltliche Rechtspflege durch die mit der Sache befasste Instanz zu entziehen. Ein rückwirkender Entzug ist nur möglich, wenn der Gesuchsteller die unentgeltliche Rechtspflege aufgrund falscher Angaben erlangt hat.
 
@@ -3233,7 +3187,7 @@ b) Entscheid
 
 ###### 3 Wird ein Entzug der unentgeltlichen Rechtspflege wegen Aussichtslosigkeit erwogen, ist dem Privatkläger Gelegenheit zur Stellungnahme einzuräumen.
 
-§ 285g 376        g) Unentgeltlicher Rechtsbeistand
+§ 285g 376         g) Unentgeltlicher Rechtsbeistand
 
 ###### 1 In begründeten Fällen ist einem Privatkläger ein nach dem Anwaltsgesetz zur Parteivertretung zugelassener Anwalt als unentgeltlicher Rechtsbeistand zuzuweisen. 377 
 
@@ -3241,11 +3195,9 @@ b) Entscheid
 
 ###### 3 Ein zum unentgeltlichen Rechtsbeistand ernannter Anwalt ist zur Vertretung des Privatklägers verpflichtet. Ist ihm eine weitere Vertretung nicht mehr zuzumuten, kann er die Instanz, welche mit dem Strafverfahren befasst ist, um seine Entlassung ersuchen. 
 
-§ 285h 378        h) Honorierung des Rechtsbeistands
+§ 285h 378         h) Honorierung des Rechtsbeistands
 
-###### 1 Werden Honorar und Auslagen des Rechtsbeistands dem Angeschuldigten oder Verurteilten auferlegt, sind
-
-##### sie dem Rechtsbeistand zuzusprechen.
+###### 1 Werden Honorar und Auslagen des Rechtsbeistands dem Angeschuldigten oder Verurteilten auferlegt, sind sie dem Rechtsbeistand zuzusprechen.
 
 ###### 2 Der Rechtsbeistand wird für seine notwendigen Aufwendungen durch den Staat entschädigt, wenn
 
@@ -3259,13 +3211,13 @@ b) Entscheid
 
 ###### 3 Die staatliche Entschädigung umfasst 85 Prozent des im Kostenentscheid festgesetzten Honorars und die Auslagen des Rechtsbeistands. Mit der Zahlung geht der Anspruch gegen den kostenpflichtigen Angeschuldigten oder Verurteilten auf den Staat über.
 
-§ 285i 379         i) Nachzahlung
+§ 285i 379          i) Nachzahlung
 
 ###### 1 Kommt ein Privatkläger nachträglich in günstige wirtschaftliche Verhältnisse, hat er dem Staat die erlassenen Gebühren und die für ihn entrichteten Kosten nachzuzahlen. Der Anspruch erlischt zehn Jahre nach rechtskräftiger Erledigung des Strafverfahrens.
 
 ###### 2 Über den Anspruch des Staates auf Nachzahlung befindet die Instanz, vor welcher das Strafverfahren kantonal letztinstanzlich hängig war. Der Entscheid kann direkt mit dem Strafurteil gefällt werden. 
 
-§ 285k 380        k) Rechtsschutz
+§ 285k 380         k) Rechtsschutz
 
 ##### Der Rekurs an das Obergericht ist gegen folgende Entscheide des Amtsstatthalters, des Staatsanwaltes sowie des Amtsgerichtspräsidenten, des Kriminalgerichtspräsidenten und des von diesen bezeichneten Richters möglich: 
 
@@ -3291,11 +3243,11 @@ Zustellung des Urteils
 
 ## II. Titel: Allgemeines 383
 
-§ 287 384    Behörden
+§ 287 384     Behörden
 
 ### Die zuständige kantonale Behörde nimmt alle Aufgaben wahr, für welche nach Bundesrecht der Kanton zuständig ist.
 
-§ 287 <sup>bis</sup>385                       Gericht
+§ 287 bis 385           Gericht
 
 #### 1 Soweit das Bundesrecht in Vollzugsangelegenheiten eine Beurteilung durch ein Gericht vorsieht, ist die richterliche Behörde zuständig, welche kantonal letztinstanzlich entschieden hat. Vorbehalten bleiben anders lautende besondere Bestimmungen des Bundesrechts oder des kantonalen Rechts.
 
@@ -3303,7 +3255,7 @@ Zustellung des Urteils
 
 #### 3 Ist gemäss den Absätzen 1 und 2 ein Gericht für den Vollzug zuständig, entscheidet der Einzelrichter, ausser in Fällen von stationären Massnahmen sowie bei Verwahrungen. 
 
-§ 287 <sup>ter</sup>386                       Fachkommission
+§ 287 ter 386          Fachkommission
 
 #### 1 Der Regierungsrat wählt auf vier Jahre eine Kommission nach den Art. 62d Abs. 2 und 64b Abs. 2 StGB.
 
@@ -3311,19 +3263,19 @@ Zustellung des Urteils
 
 #### 3 Die Kommission beurteilt zuhanden der zuständigen kantonalen Behörde die Frage der Gemeingefährlichkeit von Verurteilten im Sinn von Art. 75a StGB.
 
-§ 287 <sup>quater</sup>387            Verordnung
+§ 287 quater 387         Verordnung
 
 #### 1 Der Regierungsrat erlässt eine Verordnung über den Strafvollzug.
 
 #### 2 Er kann mit andern Kantonen Vereinbarungen treffen über die Mitbenutzung von luzernischen Strafanstalten und über den Vollzug luzernischer Urteile in ausserkantonalen Anstalten.
 
-§ 287 <sup>quinquies</sup>388                           Disziplinarwesen
+§ 287 quinquies 388         Disziplinarwesen
 
 #### 1 Der Regierungsrat erlässt für den Straf- und Massnahmenvollzug ein Disziplinarrecht.
 
 #### 2 Er umschreibt die Disziplinartatbestände, bestimmt die Sanktionen und deren Zumessung und regelt das Verfahren.
 
-§ 287 <sup>sexies</sup>389                                    Kostenbeteiligung gemäss Art. 380 StGB
+§ 287 sexies 389               Kostenbeteiligung gemäss Art. 380 StGB
 
 #### 1 Die verurteilte Person hat sich an den Kosten des Straf- und Massnahmenvollzuges im Rahmen des Art.
 
@@ -3335,7 +3287,7 @@ Zustellung des Urteils
 
 ## III. Titel: Der Vollzug von Bussen, Geldstrafen, gemeinnütziger Arbeit und Freiheitsstrafen 390
 
-§ 288 391    Behörde
+§ 288 391     Behörde
 
 ### Die zuständige kantonale Behörde vollzieht
 
@@ -3347,15 +3299,13 @@ Zustellung des Urteils
 
 ### d. Freiheitsstrafen.
 
-§ 288 <sup>bis</sup>392                       Ersatzfreiheitsstrafe und Umwandlung von gemeinnütziger Arbeit
+§ 288 bis 392           Ersatzfreiheitsstrafe und Umwandlung von gemeinnütziger Arbeit
 
-#### 1 Die zuständige kantonale Behörde stellt der richterlichen Behörde Antrag auf Erlass einer
-
-### Ersatzfreiheitsstrafe, falls die Geldstrafe oder die Busse nicht durch eine richterliche Behörde verfügt worden ist.
+#### 1 Die zuständige kantonale Behörde stellt der richterlichen Behörde Antrag auf Erlass einer Ersatzfreiheitsstrafe, falls die Geldstrafe oder die Busse nicht durch eine richterliche Behörde verfügt worden ist.
 
 #### 2 Sie kann unter den Voraussetzungen von Art. 39 und 107 StGB auch Antrag auf Umwandlung der gemeinnützigen Arbeit in eine Geld- oder Freiheitsstrafe stellen. 
 
-§ 289 393    Antritt und Aufschub von Freiheitsstrafen
+§ 289 393     Antritt und Aufschub von Freiheitsstrafen
 
 #### 1 Freiheitsstrafen sind in der Regel sofort zu vollziehen.
 
@@ -3369,13 +3319,15 @@ Zustellung des Urteils
 
 #### 4 Bei Fluchtgefahr werden die nötigen Massnahmen getroffen.
 
-§ 290 394    Kosten
+§ 290 394     Kosten
 
 #### 1 Die Kosten des Strafvollzuges trägt der Staat.
 
 #### 2 An die Kosten des Vollzuges hat der Verurteilte nach den Bestimmungen von Art. 380 Abs. 2 StGB in angemessener Weise beizutragen.
 
-#### 3 Ausserordentliche Kosten, die mit dem eigentlichen Strafvollzug in keinem unmittelbaren Zusammenhang stehen und die der Staat nicht aufgrund anderer Gesetzesvorschriften zu tragen hat, wie Kosten für Spitalpflege, Aufenthalt in Heil- oder Pflegeinstitutionen oder für zahnärztliche Behandlung, hat der Verurteilte oder subsidiär das unterstützungspflichtige Gemeinwesen zu tragen. 
+#### 3 Ausserordentliche Kosten, die mit dem eigentlichen Strafvollzug in keinem unmittelbaren Zusammenhang stehen und die der Staat nicht aufgrund anderer Gesetzesvorschriften zu tragen hat, wie Kosten für Spitalpflege, Aufenthalt in Heil- oder Pflegeinstitutionen oder für zahnärztliche Behandlung, sind gemäss § 
+
+#### 301 Absatz 1 zu verlegen. 394a
 
 ##### § 291 <a id="art-291"></a>
 
@@ -3383,17 +3335,15 @@ Bedingte Entlassung a) Gesuch; Bericht des Anstaltsleiters
 
 #### 1 Der Strafgefangene hat sein Gesuch um bedingte Entlassung schriftlich dem Anstaltsleiter einzureichen. Dieser kann von sich aus Entlassungsgesuche stellen.
 
-#### 2 Der Anstaltsleiter überweist das Gesuch der zuständigen kantonalen Behörde und erstattet gleichzeitig
+#### 2 Der Anstaltsleiter überweist das Gesuch der zuständigen kantonalen Behörde und erstattet gleichzeitig nach Art. 86 Ziff. 2 StGB Bericht über den Gesuchsteller und dessen Verhalten. 395 
 
-### nach Art. 86 Ziff. 2 StGB Bericht über den Gesuchsteller und dessen Verhalten. 395
-
-§ 292 396    b) Vernehmlassung; Entscheid
+§ 292 396     b) Vernehmlassung; Entscheid
 
 #### 1 Über die bedingte Entlassung entscheidet die zuständige kantonale Behörde.
 
 #### 2 Die zuständige kantonale Behörde kann die Vernehmlassung des Staatsanwaltes und der richterlichen Behörde einholen, welche in letzter kantonaler Instanz geurteilt hat. 
 
-§ 293 397    Probezeit und Erteilung von Weisungen
+§ 293 397     Probezeit und Erteilung von Weisungen
 
 ### Die zuständige kantonale Behörde
 
@@ -3403,7 +3353,7 @@ Bedingte Entlassung a) Gesuch; Bericht des Anstaltsleiters
 
 ### c. kann dem bedingt Entlassenen Weisungen erteilen (Art. 87 Abs. 2 StGB).
 
-§ 294 398    Rückversetzung
+§ 294 398     Rückversetzung
 
 #### 1 Die für die Beurteilung der neuen Tat zuständige richterliche Behörde ordnet die Rückversetzung an.
 
@@ -3415,7 +3365,7 @@ Bedingte Entlassung a) Gesuch; Bericht des Anstaltsleiters
 
 ## IV. Titel: Der Vollzug von therapeutischen, sichernden und anderen Massnahmen sowie der Verwahrung 400 
 
-§ 296 401    Behörde
+§ 296 401     Behörde
 
 ### Die zuständige kantonale Behörde
 
@@ -3427,7 +3377,7 @@ Bedingte Entlassung a) Gesuch; Bericht des Anstaltsleiters
 
 ### d. informiert die Vormundschaftsbehörde, falls sie bei Aufhebung der Massnahme eine vormundschaftliche Massnahme für angezeigt hält.
 
-§ 297 402    Besonderheiten bei ambulanten Massnahmen
+§ 297 402     Besonderheiten bei ambulanten Massnahmen
 
 ### Die zuständige kantonale Behörde
 
@@ -3437,33 +3387,31 @@ Bedingte Entlassung a) Gesuch; Bericht des Anstaltsleiters
 
 ### c. stellt im Sinn von Art. 63b Abs. 3 StGB fest, ob die in Freiheit durchgeführte ambulante Behandlung für Dritte als gefährlich erscheint, sodass die aufgeschobene Freiheitsstrafe vollzogen und die ambulante Behandlung während des Vollzuges der Freiheitsstrafe weiterzuführen ist. 
 
-§ 298 403    Verwahrung
+§ 298 403     Verwahrung
 
 #### 1 Das Gericht, welches die Verwahrung angeordnet hat, verfügt die bedingte Entlassung aus der Freiheitsstrafe, wenn die Voraussetzungen gemäss Art. 64 Abs. 3 StGB vorliegen.
 
 #### 2 Die zuständige kantonale Behörde hat die periodischen Prüfungen im Sinn von Art. 64b Abs. 1 StGB vorzunehmen. Sie geht dabei nach Art. 64b Abs. 2 StGB vor. 
 
-§ 299 404    Vollzug von Berufsverboten
+§ 299 404     Vollzug von Berufsverboten
 
 ### Über die inhaltliche oder zeitliche Einschränkung oder über die Aufhebung von Berufsverboten nach Art. 67a StGB entscheidet die zuständige kantonale Behörde. 
 
-§ 300 405           Anstalten und Institutionen
+§ 300 405       Anstalten und Institutionen
 
 ### Die zuständige kantonale Behörde bestimmt die Anstalten und Institutionen, in denen die therapeutischen Massnahmen zu vollziehen sind.
 
-§ 301 406    Kosten
+§ 301 406     Kosten
 
 #### 1 Die Kosten der Massnahmen tragen in nachstehender Reihenfolge:
 
 #### 1. der Verurteilte;
 
-#### 2. das unterstützungspflichtige Gemeinwesen.
+#### 2. der Staat. 406a
 
 #### 2 Wird während des Strafverfahrens eine vorsorgliche Einweisung verfügt, so gelten deren Kosten als Vollzugskosten, sofern das Endurteil eine Massnahme anordnet.
 
-#### 3 Die Strafvollzugsbehörde macht den Unterstützungsanspruch gegenüber den Pflichtigen geltend. Sie kann das unterstützungspflichtige Gemeinwesen damit beauftragen.
-
-#### 4 Vorbehalten bleiben andere Regelungen in Konkordaten mit andern Kantonen und im Heimfinanzierungsgesetz. Die dem Kanton aufgrund von Konkordaten anfallenden Vollzugskosten sind zur Hälfte von der unterstützungspflichtigen Gemeinde des Wohnsitzes zu übernehmen.
+### Absätze 3 und 4 406a
 
 ### Zwischentitel 407
 
@@ -3511,13 +3459,13 @@ Verfahren
 
 ## VIII. Titel: Bewährungshilfe, Strafregister 415
 
-§ 313 416    Bewährungshilfe
+§ 313 416     Bewährungshilfe
 
 ### 1 Die Aufgaben der Bewährungshilfe werden durch die zuständige kantonale Behörde wahrgenommen.
 
 ### 2 Die Vertreter der zuständigen kantonalen Behörde haben freien Zutritt zu inhaftierten Personen.
 
-§ 314 417    Strafregister
+§ 314 417     Strafregister
 
 ### Der Regierungsrat regelt den Vollzug der Art. 365–371 StGB über das automatisierte Strafregister.
 
@@ -3525,19 +3473,19 @@ Verfahren
 
 ## I. Titel: Die Begnadigung
 
-§ 315 419    Zuständigkeit, Verfahren
+§ 315 419     Zuständigkeit, Verfahren
 
 ### 1 Der Grosse Rat ist kantonale Begnadigungsbehörde.
 
 ### 2 Er ordnet das Begnadigungsverfahren in seiner Geschäftsordnung.
 
-§ 316 420    Strafsachen des kantonalen Rechts
+§ 316 420     Strafsachen des kantonalen Rechts
 
 ### Die Art. 381–383 StGB gelten sinngemäss auch für die Strafsachen des kantonalen Rechts.
 
 ## II. Titel: Der Kostennachlass
 
-§ 317 421    Gesuch
+§ 317 421     Gesuch
 
 ### Wer als Angeschuldigter oder Angeklagter Untersuchungs- oder Gerichtskosten zu tragen hat, kann ein Gesuch um Kostennachlass einreichen. Ist das Verfahren bereits beim Amtsstatthalteramt oder beim kantonalen Untersuchungsrichteramt rechtskräftig abgeschlossen worden, ist das Amtsstatthalteramt oder das kantonale Untersuchungsrichteramt für den Erlass von amtlichen Kosten zuständig, in den übrigen Fällen das Obergericht. 
 
@@ -3581,7 +3529,9 @@ Untersuchung ohne strafrechtlichen Zweck
 
 ##### 2 Die Vorschriften über die Strafuntersuchung finden sinngemäss Anwendung. Die Sektion eines Leichnams ist nur mit Zustimmung der Angehörigen des Verstorbenen zulässig.
 
-##### 3 Die Kosten können ganz oder teilweise Personen auferlegt werden, auf deren Antrag die Untersuchung oder bestimmte Erhebungen durchgeführt wurden.
+##### 3 Die Kosten können ganz oder teilweise Personen auferlegt werden, auf deren Antrag die Untersuchung
+
+#### oder bestimmte Erhebungen durchgeführt wurden.
 
 ### Vierzehnter Abschnitt: Schlussbestimmungen 431
 
@@ -3603,7 +3553,7 @@ Gesetz über die Gerichtsorganisation und die Zivilprozessordnung
 
 #### Wenn mehrere unbemittelte Mitbeklagte der besonderen Beschaffenheit des Straffalles wegen von einem einzigen Verteidiger nicht verteidigt werden können, so kann der Gerichtspräsident noch besondere Verteidiger für die Mitbeklagten bestellen.
 
-#### III. § 18 <sup>bis</sup> soll lauten: 433
+#### III. § 18 bis soll lauten: 433
 
 #### Jugendgericht a) Zusammensetzung
 
@@ -3611,7 +3561,7 @@ Gesetz über die Gerichtsorganisation und die Zivilprozessordnung
 
 ##### 2 Es setzt sich zusammen aus dem Amtsgerichtspräsidenten, der den Vorsitz führt, einem Amtsrichter und einem Fachrichter. Zwei weitere Amtsrichter und ein Fachrichter sind Ersatzrichter.
 
-#### IV. Es wird folgender § 18 <sup>ter</sup> eingefügt: 434
+#### IV. Es wird folgender § 18 ter eingefügt: 434
 
 #### b) Wahl
 
@@ -3619,7 +3569,7 @@ Gesetz über die Gerichtsorganisation und die Zivilprozessordnung
 
 ##### 2 Die Amtsgerichte können an Stelle des Präsidenten ein anderes Mitglied des Amtsgerichtes als Vorsitzenden des Jugendgerichtes wählen.
 
-#### § 325 <sup>bis</sup> 435 <a id="art-325bis"></a>
+#### § 325 bis 435 <a id="art-325bis"></a>
 
 #### Das Erziehungsgesetz vom 28. Oktober 1953 wird wie folgt geändert:
 
@@ -3627,23 +3577,19 @@ Gesetz über die Gerichtsorganisation und die Zivilprozessordnung
 
 ##### 3 Schwere Disziplinarvergehen von Schülern sind dem Erziehungsdepartement zu melden, das für die Weiterverfolgung Weisungen erteilt.
 
-§ 326 436    Staatsanwaltschaft
+§ 326 436     Staatsanwaltschaft
 
 ##### 1 Die Staatsanwaltschaft ist die oberste kantonale Strafverfolgungs- und Anklagebehörde.
 
 ##### 2 Sie macht den staatlichen Strafanspruch geltend und wacht über die gesetzmässige Verfolgung und Beurteilung der strafbaren Handlungen.
 
-###### § 326 <sup>bis</sup> 437 <a id="art-326bis"></a>
-
-Amtsstatthalterämter
+§ 326 bis 437       Amtsstatthalterämter
 
 ##### 1 Die Amtsstatthalterämter sind Strafverfolgungsbehörden in allen Strafsachen mit Ausnahme derjenigen von Kindern und Jugendlichen.
 
 ##### 2 Sie führen insbesondere die Strafuntersuchungen durch und schliessen sie nach Massgabe der Strafprozessordnung ab.
 
-###### § 326 <sup>ter</sup> 438 <a id="art-326ter"></a>
-
-Kantonales Untersuchungsrichteramt
+§ 326 ter 438       Kantonales Untersuchungsrichteramt
 
 ##### 1 Das kantonale Untersuchungsrichteramt ist Strafverfolgungsbehörde für die bezeichneten Delikte.
 
@@ -3651,13 +3597,17 @@ Kantonales Untersuchungsrichteramt
 
 ##### 3 Die in der Strafprozessordnung verwendete Bezeichnung Amtsstatthalter schliesst den Untersuchungsrichter und die Untersuchungsrichterin, die Bezeichnung Amtsschreiber den Untersuchungsbeamten und die Untersuchungsbeamtin mit ein.
 
-§ 327 439    Jugendanwaltschaft
+§ 327 439     Jugendanwaltschaft
 
 ##### 1 Die Jugendanwaltschaft ist Strafverfolgungsbehörde in allen Strafsachen von Kindern und Jugendlichen.
 
 ##### 2 Sie führt insbesondere die Strafuntersuchungen durch und schliesst sie nach Massgabe der Strafprozessordnung ab.
 
-#### § 327 <sup>bis</sup> 440 <a id="art-327bis"></a>
+#### § 327 bis 440 <a id="art-327bis"></a>
+
+§ 327ter440a      Übergangsrecht zur Finanzreform 08
+
+#### Die unterstützungspflichtigen Gemeinden haben die von den Institutionen des Straf- und Massnahmenvollzuges erbrachten Leistungen nach den §§ 230bis, 290 und 301 subsidiär zu tragen, soweit die Leistungen vor dem 1. Januar 2008 erbracht worden sind.
 
 ##### § 328 <a id="art-328"></a>
 

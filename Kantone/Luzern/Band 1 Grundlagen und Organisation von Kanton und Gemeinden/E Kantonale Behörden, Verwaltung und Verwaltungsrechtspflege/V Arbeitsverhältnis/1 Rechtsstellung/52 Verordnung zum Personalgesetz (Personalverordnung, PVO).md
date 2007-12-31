@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2007-08-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -45,7 +45,9 @@ Personalcontrolling
 
 ### 3 Die Dienststellen und die Gerichte treffen die notwendigen Massnahmen.
 
-### 4 Die Dienststelle Personal 3a unterstützt die zuständigen Stellen bei der Umsetzung des Personalcontrollings. Sie ist für die Weiterentwicklung des Personalcontrolling-Konzeptes nach den Vorgaben des Regierungsrates zuständig.
+### 4 Die Dienststelle Personal 3a unterstützt die zuständigen Stellen bei der Umsetzung des Personalcontrollings. Sie ist für die Weiterentwicklung des Personalcontrolling-Konzeptes nach den
+
+## Vorgaben des Regierungsrates zuständig.
 
 ### 5 Die Personalorganisationen sind gemäss § 61 des Personalgesetzes in das Personalcontrolling einzubeziehen.
 
@@ -91,15 +93,17 @@ Kommissionsmitglieder
 
 ### 1 Kommissionsmitglieder haben Anspruch auf Vergütung ihrer besonderen Arbeitsleistung sowie auf Spesenersatz. Weiter gehende Ansprüche bestehen nicht.
 
-### 2 Der Anspruch auf Vergütung entfällt für Mitglieder, die als Interessenvertreterinnen oder -vertreter gewählt
-
-## sind. Spesen werden ihnen nur in Ausnahmefällen vergütet.
+### 2 Der Anspruch auf Vergütung entfällt für Mitglieder, die als Interessenvertreterinnen oder -vertreter gewählt sind. Spesen werden ihnen nur in Ausnahmefällen vergütet.
 
 ### 3 Ist nichts anderes bestimmt, werden die Kommissionsmitglieder auf die Amtsdauer von vier Jahren gewählt. Die Bestimmungen über die Beendigung aus Altersgründen gemäss § 22 des Personalgesetzes sind nicht anwendbar. 4 
 
 ### 4 Vorbehalten bleiben die besonderen Regelungen für die besonderen Kommissionen im Anhang der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 5 .
 
-#### § 6 <a id="art-6"></a>
+§ 5a 5a         Friedensrichterinnen und -richter
+
+## Die Bestimmungen über die Beendigung aus Altersgründen gemäss § 22 des Personalgesetzes sind für die Arbeitsverhältnisse der Friedensrichterinnen und -richter bis zum Ablauf der Amtsdauer 2008–2012 nicht anwendbar.
+
+### § 6 <a id="art-6"></a>
 
 Aushilfen
 
@@ -283,9 +287,7 @@ Vertrauensärztliche Untersuchung
 
 ### 2 Die zuständige Behörde kann jederzeit die Untersuchung der oder des Angestellten durch eine vom Gemeinwesen bezeichnete Vertrauensärztin oder einen Vertrauensarzt anordnen. Dies gilt auch nach der Beendigung des Arbeitsverhältnisses, solange eine Entschädigung gemäss § 24 ausgerichtet wird.
 
-### 3 Die Angestellten können in begründeten Fällen eine vertrauensärztliche Untersuchung verlangen oder die
-
-## vom Gemeinwesen bezeichnete Vertrauensärztin oder den Vertrauensarzt ablehnen.
+### 3 Die Angestellten können in begründeten Fällen eine vertrauensärztliche Untersuchung verlangen oder die vom Gemeinwesen bezeichnete Vertrauensärztin oder den Vertrauensarzt ablehnen.
 
 ### 4 Die Kosten für die Untersuchung werden vom Gemeinwesen getragen.
 
@@ -369,11 +371,9 @@ Meldung
 
 ### 1 Die Angestellten haben der Vorsteherin oder dem Vorsteher der Dienststelle oder dem Gericht Dauer und Zeitpunkt der Dienstleistung zu melden, sobald sie bekannt sind.
 
-### 2 Können die Angestellten den Zeitpunkt der Dienstleistung beeinflussen, legen sie ihn im Einvernehmen mit
+### 2 Können die Angestellten den Zeitpunkt der Dienstleistung beeinflussen, legen sie ihn im Einvernehmen mit der Vorsteherin oder dem Vorsteher der Dienststelle oder mit dem Gericht fest.
 
-## der Vorsteherin oder dem Vorsteher der Dienststelle oder mit dem Gericht fest.
-
-### § 31 <a id="art-31"></a>
+#### § 31 <a id="art-31"></a>
 
 Besoldungsanspruch
 
@@ -455,11 +455,9 @@ Ferienbezug
 
 ### 2 Ein Ferienbezug muss in der Regel mindestens eine Woche dauern. In der Regel können höchstens fünf Ferientage tage- oder halbtageweise bezogen werden.
 
-### 3 Die zuständige Behörde legt den Bezug der Ferien der Angestellten fest. Die Wünsche der Angestellten sind
+### 3 Die zuständige Behörde legt den Bezug der Ferien der Angestellten fest. Die Wünsche der Angestellten sind zu berücksichtigen, soweit es ohne Beeinträchtigung des geordneten Dienstbetriebes möglich ist. Eltern schulpflichtiger Kinder haben für die Zeit der Schulferien ein Vorrecht auf Ferienbezug.
 
-## zu berücksichtigen, soweit es ohne Beeinträchtigung des geordneten Dienstbetriebes möglich ist. Eltern schulpflichtiger Kinder haben für die Zeit der Schulferien ein Vorrecht auf Ferienbezug.
-
-### § 37 <a id="art-37"></a>
+#### § 37 <a id="art-37"></a>
 
 Krankheit oder Unfall während der Ferien
 
@@ -501,9 +499,7 @@ Rechtsanspruch auf Urlaub
 
 ### 1 Die Angestellten haben bei folgenden Ereignissen Anspruch auf einen besoldeten Urlaub:
 
-## a. eigene zivile und kirchliche Trauung oder
-
-## Eintragung der Partnerschaft insgesamt 3 Arbeitstage10a
+## a. eigene zivile und kirchliche Trauung oder Eintragung der Partnerschaft insgesamt 3 Arbeitstage10a 
 
 ## b. Todesfall im eigenen Haushalt und in der Familie 3 Arbeitstage
 
@@ -515,7 +511,7 @@ Rechtsanspruch auf Urlaub
 
 ## b. Tod von nahen Verwandten 1 Arbeitstag
 
-## c. Tod von nahe stehenden Berufskolleginnen und -kollegen sowie von befreundeten Personen <sup>1</sup>⁄<sup>2</sup> Arbeitstag
+## c. Tod von nahe stehenden Berufskolleginnen und -kollegen sowie von befreundeten Personen 1⁄<sup>2</sup> Arbeitstag
 
 ## d. gerichtliche Vorladung als Partei oder Zeugin oder Zeuge Teilnahme
 
@@ -555,21 +551,19 @@ Besoldung während des Urlaubs ohne Rechtsanspruch
 
 ### 2 Der Anspruch auf Mutterschaftsurlaub und dessen Besoldung endet bei Wiederaufnahme der Arbeit oder mit der rechtsgültigen Beendigung des Arbeitsverhältnisses.
 
-### 3 Die Angestellte kann den Arbeitsplatz wegen Beschwerden im Zusammenhang mit der Schwangerschaft nach einer Meldung an die vorgesetzte Person verlassen.
+### 3 Die Angestellte kann den Arbeitsplatz wegen Beschwerden im Zusammenhang mit der Schwangerschaft
+
+## nach einer Meldung an die vorgesetzte Person verlassen.
 
 ### 4 Krankheits- und Unfalltage während des Mutterschaftsurlaubs werden an den Mutterschaftsurlaub angerechnet. Besteht bei Beendigung des Mutterschaftsurlaubs eine Arbeitsunfähigkeit, so sind die §§ 20 ff. anzuwenden.
 
 ### 5 Der Bezug des Mutterschaftsurlaubs kürzt den Ferienanspruch nicht.
 
-### 6 Schiebt die Angestellte den Anspruch auf die Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz vom
-
-### 25. September 1952 12 zufolge längeren Spitalaufenthalts des Neugeborenen auf, wird der besoldete Urlaub unterbrochen, und es wird für die betreffende Zeit unbesoldeter Urlaub gewährt.
+### 6 Schiebt die Angestellte den Anspruch auf die Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz vom 25. September 1952 12 zufolge längeren Spitalaufenthalts des Neugeborenen auf, wird der besoldete Urlaub unterbrochen, und es wird für die betreffende Zeit unbesoldeter Urlaub gewährt.
 
 ### 7 Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz § 33 dieser Verordnung. 
 
-### 8 Die Angestellte hat Anspruch auf 6 Monate unbesoldeten Urlaub unmittelbar anschliessend an den
-
-## besoldeten Mutterschaftsurlaub gemäss Absatz 1. 12a
+### 8 Die Angestellte hat Anspruch auf 6 Monate unbesoldeten Urlaub unmittelbar anschliessend an den besoldeten Mutterschaftsurlaub gemäss Absatz 1. 12a 
 
 § 45 12b        Vaterschaftsurlaub
 
@@ -651,9 +645,7 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 ### 1 Der Regierungsrat sorgt durch geeignete präventive Massnahmen für den Schutz der Angestellten vor sexueller Belästigung und für die Wahrung ihrer Rechte in Konfliktsituationen.
 
-### 2 Die Dienststelle Personal und die Stellen gemäss § 61 beraten und unterstützen Angestellte, vorgesetzte Personen und andere Betroffene. Sie vermitteln Hilfeleistungen, welche die Betroffenen bei der
-
-## Wahrnehmung ihrer Rechte unterstützen.
+### 2 Die Dienststelle Personal und die Stellen gemäss § 61 beraten und unterstützen Angestellte, vorgesetzte Personen und andere Betroffene. Sie vermitteln Hilfeleistungen, welche die Betroffenen bei der Wahrnehmung ihrer Rechte unterstützen.
 
 ## X. Personalhilfsfonds
 
@@ -907,9 +899,7 @@ Aufgaben
 
 Zusammensetzung, Wahl und Verfahrensleitung
 
-### 1 Der Regierungsrat wählt für das Präsidium zwei Mitglieder sowie aus dem Kreis der Angestellten sechs Mitglieder der Schlichtungsstelle. Drei Mitglieder aus dem Kreis der Angestellten werden auf Vorschlag der
-
-## Personalorganisationen gewählt. Die Amtsdauer beträgt vier Jahre.
+### 1 Der Regierungsrat wählt für das Präsidium zwei Mitglieder sowie aus dem Kreis der Angestellten sechs Mitglieder der Schlichtungsstelle. Drei Mitglieder aus dem Kreis der Angestellten werden auf Vorschlag der Personalorganisationen gewählt. Die Amtsdauer beträgt vier Jahre.
 
 ### 2 Die Schlichtungsstelle amtet in Dreierbesetzung, bestehend aus einer Präsidentin oder einem Präsidenten und zwei Mitgliedern aus dem Kreis der Angestellten, wovon ein Mitglied eine Vorgesetztenfunktion ausübt. Beide Geschlechter sind vertreten.
 
@@ -989,9 +979,7 @@ Geltung der Personalverordnung
 
 ## k. § 35 Anteilsmässiger Ferienanspruch.
 
-### 3 Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der
-
-## schulischen Dienste sinngemäss Anwendung:
+### 3 Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste sinngemäss Anwendung:
 
 ## a. § 36 Ferienbezug,
 
@@ -1043,9 +1031,11 @@ Mehrlektionen
 
 ### 3 Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. 23 
 
-### 4 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005 24 , darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. 24a 
+### 4 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der
 
-#### § 80 <a id="art-80"></a>
+## schulischen Dienste vom 2. Mai 2005 24 , darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. 24a 
+
+### § 80 <a id="art-80"></a>
 
 Entlastungen
 
@@ -1149,6 +1139,8 @@ Inkrafttreten
 
 5 SRL Nr. 73a. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
+5a Eingefügt durch Änderung vom 16.Oktober 2007, in Kraft seit dem 1. Januar 2008 (G 2007 316).
+
 6 Eingefügt durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 
 7 Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412).
@@ -1185,9 +1177,7 @@ Inkrafttreten
 
 20 SRL Nr. 260a
 
-21 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
-
-22 Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
+21 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91). 22 Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
 
 23 Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3 und 4 wurden eingefügt.
 
@@ -1271,39 +1261,23 @@ Anhang 2
 
 ## Entlastungen an kantonalen Schulen (§ 80)
 
-## A. Kantonsschulen und Seminare
+## A. Kantonsschulen 1
 
-## Schulleitungen an Kantonsschulen und Seminaren:
+## Schulleitungen an Kantonsschulen:
 
 ## Die Basisentlastung beträgt
 
-## – am Untergymnasium mit bis zu 10 10 Lektionen Klassen – am Untergymnasium mit 11 bis 20 12 Lektionen Klassen – am Untergymnasium mit 21 bis 30 14 Lektionen Klassen – am Untergymnasium mit 31 und mehr 16 Lektionen Klassen – an Maturitätsschulen und Seminaren mit 18 Lektionen bis zu 20 Klassen – an Maturitätsschulen und Seminaren mit 20 Lektionen
-
-### 21 bis 30 Klassen – an Maturitätsschulen und Seminaren mit 22 Lektionen
-
-### 31 bis 40 Klassen – an Maturitätsschulen und Seminaren mit 24 Lektionen
-
-### 41 bis 50 Klassen – an Maturitätsschulen und Seminaren mit 26 Lektionen
-
-### 51 und mehr Klassen
+## – am Untergymnasium mit bis zu 10 10 Lektionen Klassen – am Untergymnasium mit 11 bis 20 12 Lektionen Klassen – am Untergymnasium mit 21 bis 30 14 Lektionen Klassen – am Untergymnasium mit 31 und mehr 16 Lektionen Klassen – an Maturitätsschulen mit bis zu 20 18 Lektionen Klassen – an Maturitätsschulen mit 21 bis 30 20 Lektionen Klassen – an Maturitätsschulen mit 31 bis 40 22 Lektionen Klassen – an Maturitätsschulen mit 41 bis 50 24 Lektionen Klassen – an Maturitätsschulen mit 51 und mehr 26 Lektionen Klassen
 
 ## Die Zusatzentlastung beträgt pro Klasse 1 Lektion
 
-## Sonderfunktionen an Kantonsschulen und Seminaren (Schulpool):
+## Sonderfunktionen an Kantonsschulen (Schulpool):
 
 ## Die Basisentlastung beträgt
 
-## – am Untergymnasium mit bis zu 20 8 Lektionen Klassen – am Untergymnasium mit 21 bis 30 9 Lektionen Klassen – am Untergymnasium mit 31 und mehr 10 Lektionen Klassen – an Maturitätsschulen und Seminaren mit 11 Lektionen bis zu 20 Klassen
+## – am Untergymnasium mit bis zu 20 8 Lektionen Klassen – am Untergymnasium mit 21 bis 30 9 Lektionen Klassen – am Untergymnasium mit 31 und mehr 10 Lektionen Klassen – an Maturitätsschulen mit bis zu 20 11 Lektionen Klassen
 
-## – an Maturitätsschulen und Seminaren mit 12 Lektionen
-
-### 21 bis 30 Klassen – an Maturitätsschulen und Seminaren mit 13 Lektionen
-
-### 31 bis 40 Klassen – an Maturitätsschulen und Seminaren mit 14 Lektionen
-
-### 41 bis 50 Klassen – an Maturitätsschulen und Seminaren mit 15 Lektionen
-
-### 51 und mehr Klassen
+## – an Maturitätsschulen mit 21 bis 30 12 Lektionen Klassen – an Maturitätsschulen mit 31 bis 40 13 Lektionen Klassen – an Maturitätsschulen mit 41 bis 50 14 Lektionen Klassen – an Maturitätsschulen mit 51 und mehr 15 Lektionen Klassen
 
 ## Die Zusatzentlastung beträgt pro Klasse <sup>1</sup>⁄<sup>3</sup>Lektion
 
@@ -1335,21 +1309,23 @@ Anhang 2
 
 ## Schulleitung
 
-## – pro Klasse 1<sup>1</sup>⁄<sup>4</sup> Lektionen
+## – pro Klasse 1<sup>3</sup>⁄<sup>8</sup> Lektionen
 
-1
+2
 
 ## Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen.
 
 ## Sonderfunktionen (Schulpool)
 
-## Lektion 2 – pro Klasse <sup>5</sup>⁄<sup>8</sup>
+## Lektion 3 – pro Klasse <sup>5</sup>⁄<sup>8</sup>
 
 ## Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
 
-### 1 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. Juli 2005 (G 2005 127).
+### 1 Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen.
 
-### 2 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+### 2 Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173).
+
+### 3 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 
 Tabelle der Änderungen der Verordnung zum Personalgesetz (Personalverordnung) vom 24. September 2002 (G 2002 342)
 
@@ -1372,4 +1348,5 @@ eingefügt
 | 7. | Änderung | 1. 12. 06 | — | G 2006 377 | § 41 | geändert |
 |---|---|---|---|---|---|---|
 | 8. | Änderung | 15. 5. 07 | — | G 2007 57 | §§ 44, 45 | geändert |
-| 9. | Änderung | 29. 5. 07 | — | G 2007 173 | § 79, Anhang 1 | geändert |
+| 9. | Änderung | 29. 5. 07 | — | G 2007 173 | § 79, Anhänge 1 und 2 | geändert |
+| 10. | Änderung | 16. 10. 07 | — | G 2007 316 | § 5a | eingefügt |

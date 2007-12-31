@@ -4,7 +4,7 @@ nr: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbegesetz, GaG"
 link: "https://srl.lu.ch/app/de/texts_of_law/980"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1997-09-15"
 in_force_since: "2004-07-01"
@@ -155,7 +155,9 @@ Führungsverantwortung
 
 ### 1 Der Inhaber oder die Inhaberin der Bewilligung hat den Betrieb in eigener Verantwortung zu führen; im Gastgewerbe ist der Betrieb überdies persönlich zu führen.
 
-### 2 Der Inhaber oder die Inhaberin der Bewilligung hat im Gastgewerbe für die Zeit der persönlichen Abwesenheit eine Person mit der Stellvertretung zu beauftragen, welche fähig ist, die erforderliche Mitverantwortung zu übernehmen.
+### 2 Der Inhaber oder die Inhaberin der Bewilligung hat im Gastgewerbe für die Zeit der persönlichen
+
+## Abwesenheit eine Person mit der Stellvertretung zu beauftragen, welche fähig ist, die erforderliche Mitverantwortung zu übernehmen.
 
 ## III. Bewilligungsvoraussetzungen
 
@@ -243,7 +245,9 @@ Entzug
 
 ## b. wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, der Fremdenpolizeigesetzgebung oder der Arbeitsgesetzgebung bestraft worden ist,
 
-## c. wenn der Betrieb wiederholt übermässigen Lärm oder eine andere Belästigung der Umgebung verursacht und der Bewilligungsinhaber oder die Bewilligungsinhaberin die Massnahmen, die für die Behebung dieser Immissionen angeordnet werden, nicht trifft,
+## c. wenn der Betrieb wiederholt übermässigen Lärm oder eine andere Belästigung der Umgebung verursacht und der Bewilligungsinhaber oder die Bewilligungsinhaberin die Massnahmen, die für die Behebung dieser
+
+## Immissionen angeordnet werden, nicht trifft,
 
 ## d. wenn die Bewilligungsabgaben trotz Mahnungen nicht fristgerecht entrichtet werden.
 
@@ -335,13 +339,13 @@ Luzerner Kantonsblatt
 
 ### 2 Die Bewilligungsinstanz kann in Einzelfällen frühere Öffnungszeiten bewilligen.
 
-### 3 Der Bewilligungsinhaber oder die Bewilligungsinhaberin kann in Einzelfällen bis zur Sperrstunde bei der Polizei um eine Verlängerung der Öffnungszeit bis spätestens 4.00 Uhr nachsuchen. Die Polizei hat den Gemeinderat über solche Verlängerungen periodisch zu informieren. Der Gemeinderat kann die Polizei in begründeten Fällen mittels Entscheid beauftragen, Verlängerungsbewilligungen zu verweigern.
+### 3 Der Bewilligungsinhaber oder die Bewilligungsinhaberin kann in Einzelfällen bis zur Sperrstunde bei der Polizei um eine Verlängerung der Öffnungszeit bis spätestens 4.00 Uhr nachsuchen. Die Polizei hat die Gemeinde über solche Verlängerungen periodisch zu informieren. Die Gemeinde kann die Polizei in begründeten Fällen mittels Entscheid beauftragen, Verlängerungsbewilligungen zu verweigern. 2a 
 
 #### § 25 <a id="art-25"></a>
 
 Besondere Schliessungszeiten
 
-### 1 Die Bewilligungsinstanz kann für gastgewerbliche Betriebe dauernde Ausnahmen von der Schliessungszeit (inkl. Freinächte) und für Einzelanlässe Ausnahmen von der Schliessungszeit (inkl. Freinächte) bewilligen, wenn die öffentliche Ordnung und die Nachtruhe nicht beeinträchtigt werden. In begründeten Fällen kann der Gemeinderat die Aufhebung der Bewilligung verlangen.
+### 1 Die Bewilligungsinstanz kann für gastgewerbliche Betriebe dauernde Ausnahmen von der Schliessungszeit (inkl. Freinächte) und für Einzelanlässe Ausnahmen von der Schliessungszeit (inkl. Freinächte) bewilligen, wenn die öffentliche Ordnung und die Nachtruhe nicht beeinträchtigt werden. In begründeten Fällen kann die Gemeinde die Aufhebung der Bewilligung verlangen. 2b 
 
 ### 2 Gastgewerbliche Betriebe, die von einem Verkaufsgeschäft oder einem ähnlichen Betrieb räumlich nicht getrennt sind, sind gleichzeitig mit dem Ladengeschäft zu schliessen.
 
@@ -371,7 +375,7 @@ Freinächte
 
 ## e. an Sonntagen der Erneuerungswahlen des Grossen Rates, der Gemeinderäte sowie des National- und des Ständerates.
 
-### 2 Der Gemeinderat kann zwischen dem Schmutzigen Donnerstag und dem Güdismontag für die gastgewerblichen Betriebe gemäss Absatz 1 weitere Freinächte bewilligen.
+### 2 Die Gemeinde kann zwischen dem Schmutzigen Donnerstag und dem Güdismontag für die gastgewerblichen Betriebe gemäss Absatz 1 weitere Freinächte bewilligen. 2c 
 
 ## VI. Abgaben
 
@@ -421,7 +425,9 @@ Zahlungsfrist, Bezug
 
 ### 1 Die jährlich zu entrichtenden Bewilligungsabgaben sind der Staatskasse jeweils bis zum 30. Juni zu bezahlen.
 
-### 2 Die Abgaben für nicht regelmässige Verlängerungen gemäss § 28 Absatz 1 werden von der Gemeinde erhoben.
+### 2 Die Abgaben für nicht regelmässige Verlängerungen gemäss § 28 Absatz 1 werden von der Gemeinde
+
+## erhoben.
 
 ### 3 Bei Betrieben, die länger als zwei Monate pro Kalenderjahr geschlossen sind, reduziert sich die Bewilligungsabgabe anteilsmässig.
 
@@ -429,13 +435,15 @@ Zahlungsfrist, Bezug
 
 ## § 31 <a id="art-31"></a>
 
-## Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Kantonspolizei 2a zuständig.
+### 1 Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Kantonspolizei 2d zuständig.
+
+### 2 Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die für das Gastgewerbewesen zuständige Stelle der Gemeinderat. 2e 
 
 ## VIII. Strafbestimmungen
 
 ### § 32 <a id="art-32"></a>
 
-Strafe 2b
+Strafe 2f
 
 ### 1 Mit Busse bis 5000 Franken werden bestraft
 
@@ -443,7 +451,7 @@ Strafe 2b
 
 ## b. vorsätzliches oder fahrlässiges Nichtbeachten von Auflagen und Bedingungen in Bewilligungen.
 
-### 2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis 10 000 Franken erkannt werden. 2b
+### 2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis 10 000 Franken erkannt werden. 2f
 
 ### 3 Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -459,7 +467,9 @@ Stellvertretung
 
 Realwirtschaften
 
-### 1 Die bestehenden Realwirtschaften, in denen der Eigentümer oder die Eigentümerin aufgrund eines ehehaften Rechts eine Wirtschaft mit allen Zweigen des Gastgewerbes, nämlich einen Beherbergungsbetrieb (Realtaverne), oder einen Restaurationsbetrieb (Realpinte) betreiben oder betreiben lassen darf, bleiben im Recht auf Weiterbestehen im bisherigen Umfang gewährleistet. Der Regierungsrat wird ermächtigt, die Ablösung der Realwirtschaftsrechte im Einzelfall auf dem Weg der freiwilligen Vereinbarung mit den Rechtsinhabern und -inhaberinnen herbeizuführen.
+### 1 Die bestehenden Realwirtschaften, in denen der Eigentümer oder die Eigentümerin aufgrund eines ehehaften Rechts eine Wirtschaft mit allen Zweigen des Gastgewerbes, nämlich einen Beherbergungsbetrieb (Realtaverne), oder einen Restaurationsbetrieb (Realpinte) betreiben oder betreiben lassen darf, bleiben im Recht auf Weiterbestehen im bisherigen Umfang gewährleistet. Der Regierungsrat wird ermächtigt, die Ablösung der Realwirtschaftsrechte im Einzelfall auf dem Weg der freiwilligen Vereinbarung mit den
+
+## Rechtsinhabern und -inhaberinnen herbeizuführen.
 
 ### 2 Die Übertragung eines Realwirtschaftsrechts auf ein anderes als das in der Bewilligung aufgeführte Gebäude ist nicht gestattet. Ausnahmsweise kann die Übertragung bewilligt werden, wenn das neue Gebäude auf das gleiche Grundstück zu stehen kommt wie das bisherige und wenn der Rechtsinhaber oder die Rechtsinhaberin nicht wechselt.
 
@@ -525,9 +535,17 @@ Inkrafttreten
 
 2 SR 680
 
-2a Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+2a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-2b Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurden die Sachüberschrift und der Absatz 2 neu gefasst.
+2b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+2c Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+2d Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+
+2e Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+2f Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurden die Sachüberschrift und der Absatz 2 neu gefasst.
 
 3 SRL Nr. 40
 
@@ -546,3 +564,6 @@ Inkrafttreten
 | 1. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 32 | geändert |
 
 ordnung, Änderung
+
+| 2. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 24–26, 31 | geändert |
+|---|---|---|---|---|---|---|

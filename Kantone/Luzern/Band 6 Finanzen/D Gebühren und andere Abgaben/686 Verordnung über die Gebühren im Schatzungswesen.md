@@ -3,7 +3,7 @@ canton: "LU"
 nr: "686"
 title: "Verordnung über die Gebühren im Schatzungswesen"
 link: "https://www.lexfind.ch/fe/de/tol/11585"
-version_date: "2004-04-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 in_force_since: "2004-04-01"
 source_format: "pdf"
@@ -43,15 +43,17 @@ Beschleunigtes Katasterschatzungsverfahren
 
 ### 2 Die Gebühren gemäss Absatz 1 können im Einzelfall bei überdurchschnittlichem Arbeitsaufwand bis höchstens um 25% erhöht werden.
 
-§ 2 6                      Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht
+§ 2 6                  Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht
 
 ### 1 Für die Ermittlung der Schatzungswerte nach dem Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991 7 beträgt die Gebühr Fr. 210.– bis maximal 1,875 Promille des zu ermittelnden Schatzungswertes. 8 
 
 ### 2 Für das Erheben und das Bereitstellen von Daten für die Dienststelle Landwirtschaft und Wald (§ 109 Abs.
 
-### 2 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998 9 ), für andere Dienststellen oder für Gerichte bezieht das Schatzungsamt eine Gebühr. Diese wird nach den Vorschriften von § 8 Absatz 1 a–c und e berechnet. 10 
+### 2 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998 9 ), für andere Dienststellen oder für Gerichte bezieht das Schatzungsamt eine Gebühr. Diese wird nach den Vorschriften von § 8 Absatz 1 a–c
 
-#### § 3 <a id="art-3"></a>
+## und e berechnet. 10
+
+### § 3 <a id="art-3"></a>
 
 Schatzungen nach dem Schweizerischen Zivilgesetzbuch 11
 
@@ -85,7 +87,7 @@ Schatzungen nach dem Schweizerischen Zivilgesetzbuch 11
 
 ### 4 Für Schatzungen als Grundlage für die Pfandhaftverteilung nach § 45 des Schatzungsgesetzes 15 beträgt die Spruchgebühr 0,5‰ des Katasterwertes, mindestens aber Fr. 300.–. 11 
 
-§ 3a 16            Verkehrswertschatzungen
+§ 3a 16             Verkehrswertschatzungen
 
 ## Die Gebühr für Verkehrswertschatzungen im Sinn von § 1 Ziffer 4 SchG 17 bemisst sich nach § 3.
 
@@ -113,7 +115,7 @@ Teilweise Abweisung
 
 ## Bei teilweiser Abweisung der Einsprache wird die Spruchgebühr gemäss § 4 angemessen herabgesetzt.
 
-§ 6 24                 Prozessentscheid
+§ 6 24                Prozessentscheid
 
 ## Bei nachträglicher Anerkennung der Schatzung wird die Spruchgebühr gemäss § 4 angemessen herabgesetzt.
 
@@ -147,9 +149,9 @@ Auskünfte durch das Schatzungsamt
 
 ### 2 Mündliche Auskünfte, die kein Nachschlagen in den Akten erfordern, sowie Akteneinsicht an den Eigentümer werden in der Regel gebührenfrei gewährt.
 
-§ 9 27       Auskünfte der Gemeindekanzleien
+§9 27            Auskünfte der Gemeinden
 
-## Die Gebühren für Auskünfte der Gemeindekanzleien richten sich nach der Verordnung über den Gebührenbezug der Gemeinden vom 17. Juni 1994 28 .
+## Die Gebühren für Auskünfte der Gemeinden richten sich nach der Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 2006 28 .
 
 ## IV. Schlussbestimmungen
 
@@ -185,7 +187,9 @@ Inkrafttreten
 
 ## Übergangsbestimmung der Änderung vom 5. Dezember 1995 (G 1995 519) 33
 
-## In hängigen Verfahren, die vor dem 1. Januar 1996 angehoben wurden, richten sich die Gebühren nach bisherigem Recht. 33 
+## In hängigen Verfahren, die vor dem 1. Januar 1996 angehoben wurden, richten sich die Gebühren nach
+
+## bisherigem Recht. 33
 
 \* G 1983 120
 
@@ -239,7 +243,7 @@ Inkrafttreten
 
 25 Fassung gemäss Änderung vom 7. Dezember 1998, in Kraft seit dem 1. Januar 1999 (G 1998 491).
 
-26 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 427). 27 Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519).
+26 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 427). 27 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 28 SRL Nr. 687
 
@@ -271,3 +275,6 @@ eingefügt
 | 6. | kantonale Land- | 23. 3. 04 | K 2004 854 | G 2004 254 | § 2 | geändert |
 
 wirtschaftsverordnung, Änderung
+
+| 7. | Änderung | 11. 12. 07 | — | G 2007 445 | § 9 | geändert |
+|---|---|---|---|---|---|---|

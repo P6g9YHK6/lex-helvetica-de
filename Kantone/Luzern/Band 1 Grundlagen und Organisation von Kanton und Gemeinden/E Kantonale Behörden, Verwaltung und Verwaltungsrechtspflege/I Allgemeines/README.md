@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -13,10 +13,11 @@
 | [23](23%20Haftungsgesetz%20%28HG%29.md) | Haftungsgesetz | HG | 2003-01-01 | 2003-01-01 ([LU 2002-62](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1509/pdf_file)) |
 | [24](24%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Gleichstellung%20von%20Frau%20und%20Mann.md) | Gesetz über die Förderung der Gleichstellung von Frau und Mann |  | 1995-01-01 | 2007-07-01 |
 | [26](26%20Informatikgesetz.md) | Informatikgesetz |  | 2005-07-01 | 2007-01-01 ([LU 2006-59](https://srl.lu.ch/api/de/change_documents/file_dictionaries/944/pdf_file)) |
-| [27](27%20Gesetz%20%C3%BCber%20die%20amtlichen%20Ver%C3%B6ffentlichungen%20%28Publikationsgesetz%29.md) | Gesetz über die amtlichen Veröffentlichungen | Publikationsgesetz | 2003-07-01 | 2003-07-01 |
+| [27](27%20Gesetz%20%C3%BCber%20die%20amtlichen%20Ver%C3%B6ffentlichungen%20%28Publikationsgesetz%29.md) | Gesetz über die amtlichen Veröffentlichungen | Publikationsgesetz | 2003-07-01 | 2008-01-01 |
 | [29](29%20Gesetz%20%C3%BCber%20die%20Geoinformation%20und%20die%20amtliche%20Vermessung%20%28Geoinformationsgesetz%2C%20GIG%29.md) | Gesetz über die Geoinformation und die amtliche Vermessung | Geoinformationsgesetz, GIG | 2006-07-01 | 2008-01-01 ([LU 2007-22](https://srl.lu.ch/api/de/change_documents/file_dictionaries/797/pdf_file)) |
 | [28a](28a%20Statistikgesetz.md) | Statistikgesetz |  | 2006-07-01 | 2007-01-01 ([LU 2006-59](https://srl.lu.ch/api/de/change_documents/file_dictionaries/944/pdf_file)) |
 | [28b](28b%20Statistikverordnung.md) | Statistikverordnung |  | 2008-01-01 | 2008-01-01 ([LU 2007-89](https://srl.lu.ch/api/de/change_documents/file_dictionaries/862/pdf_file)) |
 | [28c](28c%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20individuelle%20statistische%20Dienstleistungen%E2%80%A6%20%28Geb%C3%BChrenverordnung%20Lustat%29.md) | Verordnung über die Gebühren für individuelle statistische Dienstleistungen von Lustat Statistik Luzern | Gebührenverordnung Lustat | 2008-01-01 | 2008-01-01 ([LU 2007-90](https://srl.lu.ch/api/de/change_documents/file_dictionaries/863/pdf_file)) |
 | [28d](28d%20Verordnung%20%C3%BCber%20die%20Bev%C3%B6lkerungsstatistik.md) | Verordnung über die Bevölkerungsstatistik |  | 2007-04-01 | 2007-07-01 |
+| [28m](28m%20Verordnung%20%C3%BCber%20die%20Errichtung%2C%20Organisation%20und%20Finanzierung%20der%20zentralen%20Statistikstelle.md) | Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle |  | 2008-01-01 | 2008-01-01 |
 | [29a](29a%20Geoinformationsverordnung%20%28GIV%29.md) | Geoinformationsverordnung | GIV | 2004-04-01 | 2007-01-01 |

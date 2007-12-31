@@ -4,7 +4,7 @@ nr: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/600"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2006-01-01"
@@ -17,7 +17,7 @@ source_format: "pdf"
 
 ## Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf die §§ 39<sup>bis</sup>, 52, 52<sup>bis</sup>, 53 und 55 der Staatsverfassung 1 , 2
+## gestützt auf die §§ 39bis, 52, 52 bis, 53 und 55 der Staatsverfassung 1 , 2
 
 ## nach Einsicht in die Botschaft des Regierungsrates vom 27. Dezember 1976 3 ,
 
@@ -33,13 +33,13 @@ Geltungsbereich
 
 ### 2 Für den Finanzhaushalt der vermögensfähigen Verwaltungseinheiten des Kantons gilt das Gesetz sinngemäss unter Vorbehalt abweichender Vorschriften.
 
-### 3 Die Ausgleichskasse des Kantons Luzern, die Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem Gesetz nicht unterstellt. 4 
+### 3 Das Luzerner Kantonsspital, die Luzerner Psychiatrie, die Ausgleichskasse Luzern, die Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem Gesetz nicht unterstellt. 4 
 
 #### § 2 <a id="art-2"></a>
 
 Grundsätze
 
-### 1 Der Grosse Rat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den Grundsätzen der Gesetzmässigkeit, Dringlichkeit, Sparsamkeit, Wirtschaftlichkeit, Wirksamkeit und Vorteilsabgeltung (Verursacherprinzip), nach anerkannten Buchführungsprinzipien und nach dem Grundsatz des Haushaltausgleichs im Sinn von § 52<sup>bis</sup> der Staatsverfassung. 5 
+### 1 Der Grosse Rat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den Grundsätzen der Gesetzmässigkeit, Dringlichkeit, Sparsamkeit, Wirtschaftlichkeit, Wirksamkeit und Vorteilsabgeltung (Verursacherprinzip), nach anerkannten Buchführungsprinzipien und nach dem Grundsatz des Haushaltausgleichs im Sinn von § 52bis der Staatsverfassung. 5 
 
 ### 2 Unter Beachtung von Artikel 100 der Bundesverfassung 6 ist bei der Einnahmen- und Ausgabenpolitik die Konjunkturlage zu berücksichtigen. 7 
 
@@ -121,9 +121,7 @@ Grundsätze für den Voranschlag
 
 ### 1 Der Regierungsrat unterbreitet dem Grossen Rat jährlich den Voranschlag. Er übernimmt darin die vom Obergericht und vom Verwaltungsgericht zuhanden des Grossen Rates beschlossenen Globalbudgets. 16 
 
-### 2 Der Voranschlag ist nach den Grundsätzen der Vollständigkeit, Klarheit, Wahrheit, Genauigkeit,
-
-## Spezifikation und Sollverbuchung aufzustellen. 17
+### 2 Der Voranschlag ist nach den Grundsätzen der Vollständigkeit, Klarheit, Wahrheit, Genauigkeit, Spezifikation und Sollverbuchung aufzustellen. 17 
 
 ### 3 Der Voranschlag wird nach dem organisatorischen Aufbau der Verwaltung eingeteilt. Für die Gerichte und die ihrer Aufsicht unterstehenden Dienststellen sowie für die Strafverfolgungsbehörden kann er nach Leistungsgruppen gegliedert werden. Der Regierungsrat legt den Kontenplan fest. 16 
 
@@ -161,9 +159,7 @@ Grundsätze für den Voranschlag
 
 § 10 24         Interne Verrechnungen
 
-### 1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen, Gerichten und Anstalten.
-
-25
+### 1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen, Gerichten und Anstalten. 25 
 
 ### 2 Interne Verrechnungen sind vorzunehmen, wenn sie für die Kostentransparenz, für die genaue Rechnungsstellung gegenüber Dritten, für Spezialfinanzierungen, für die Sicherstellung einer wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit von Rechnungen erforderlich sind. 26 
 
@@ -231,6 +227,8 @@ Grundsätze für den Voranschlag
 
 ## i. eine Übersicht über die zugesicherten Staatsbeiträge,
 
+## j. eine Übersicht über die mit dem Bund abgeschlossenen Programmvereinbarungen, 35a
+
 ## k. finanzstatistische Angaben. 36
 
 ### 3 Die Aktiven und Passiven, insbesondere die Grundstücke, die Wertschriften, das Fremdkapital und die Rückstellungen, sind in Form besonderer Übersichten zu belegen, soweit sich deren Zusammensetzung nicht bereits aus der Bestandesrechnung ergibt.
@@ -279,7 +277,9 @@ Grundsätze für den Voranschlag
 
 ## b. gibt eine Übersicht über die Aufwendungen (inklusive Investitionen) sowie die Erträge,
 
-## c. enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses.
+## c. enthält Angaben über die Programmvereinbarungen mit dem Bund, 44a
+
+## d. enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses 44a .
 
 ### 3 Die Angaben über das erste Jahr der Planungsperiode entsprechen dem Voranschlag.
 
@@ -295,7 +295,7 @@ Form und Voraussetzung
 
 ## a. den Betrag von 3 Millionen Franken übersteigen,
 
-## b. weniger als 3 Millionen Franken betragen, nicht im Voranschlag oder als Nachtragskredit bewilligt sind und für die der Regierungsrat von der Ausgabenbefugnis nach § 13 Absatz 1c nicht Gebrauch gemacht hat.
+## b. weniger als 3 Millionen Franken betragen, nicht im Voranschlag oder als Nachtragskredit bewilligt sind und für die der Regierungsrat von der Ausgabenbefugnis nach § 13 Absatz 1c nicht Gebrauch gemacht hat. 46
 
 ### 3 Der Zahlungsbedarf ist jeweils in den jährlichen Voranschlag einzustellen.
 
@@ -375,13 +375,23 @@ Genehmigung von Grundstückgeschäften
 
 ### 3 Über die Erhöhung bestehender Beteiligungen durch Ausübung von Bezugsrechten entscheidet der Regierungsrat.
 
-### 6. Staatsbeiträge
+### 6. Staatsbeiträge und Programmvereinbarungen 54a
 
-§ 30 55         Staatsbeiträge an Bauvorhaben
+§ 30 55         Bewilligung und Ausrichtung von Staatsbeiträgen
 
-## Für die Ausrichtung von Staatsbeiträgen gelten die Vorschriften des Staatsbeitragsgesetzes vom 17. September 1996.
+### 1 Der Grosse Rat stellt im Voranschlag jährlich Mittel für die Staatsbeiträge bereit. Er kann diese Mittel für einzelne Sachbereiche in Sammelrubriken bewilligen. Die Zusicherung von Staatsbeiträgen ab 3 Millionen Franken bedarf nach Massgabe der Staatsverfassung eines Dekrets.
 
-## §§ 31–33 56
+### 2 Für die Ausrichtung der Staatsbeiträge sind die Vorschriften des Staatsbeitragsgesetzes vom 17. September
+
+### 1996 55a massgeblich, soweit nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften bestehen.
+
+§ 31 55b        Programmvereinbarungen mit dem Bund
+
+### 1 Programmvereinbarungen mit dem Bund schliesst der Regierungsrat ab.
+
+### 2 Der Grosse Rat bewilligt die dafür erforderlichen Mittel, soweit nötig, mit Grossratsbeschluss.
+
+## §§ 32 und 33 56
 
 ## III. Organisation und Verfahren
 
@@ -477,7 +487,7 @@ Inkrafttreten
 
 3 GR 1977 34
 
-4 Fassung gemäss Umwandlungsgesetz vom 8. Mai 2000, in Kraft seit dem 9. März 2001 (G 2000 305).
+4 Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
 
 5 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
@@ -541,6 +551,8 @@ Inkrafttreten
 
 35 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Unterabsätze a und b neu gefasst und Absatz 4 wurde eingefügt.
 
+35a Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
 36 Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde Absatz 2 neu gefasst und Absatz 4 aufgehoben.
 
 37 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
@@ -559,6 +571,8 @@ Inkrafttreten
 
 44 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
+44a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde ein neuer Unterabsatz c eingefügt und der bisherige Unterabsatz c wurde zu Unterabsatz d.
+
 45 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
 
 46 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
@@ -571,13 +585,19 @@ Inkrafttreten
 
 50 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 
-51 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
+51 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 52 SR 210
 
-52 SR 210
+53 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 
-53 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 54 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
+54 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
-55 Fassung gemäss Staatsbeitragsgesetz vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
+54a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+55 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+55a SRL Nr. 601
+
+55b Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche § 31 wurde durch das Staatsbeitragsgesetz vom 17. September 1996 aufgehoben.
 
 56 Aufgehoben durch Staatsbeitragsgesetz vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
 
@@ -664,3 +684,13 @@ Zwischentitel nach § 18; §§ 19, 20, 28, 34, 36, 38 §§ 7a, 8a eingefügt
 | 11. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 7a, 8, 8a, 10, 11, 13, | geändert |
 
 14, 36
+
+| 12. | Spitalgesetz | 11. 9. 06 | K 2006 2129 | G 2007 95 | § 1 | geändert |
+|---|---|---|---|---|---|---|
+| 13. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | §§ 14, 20, Zwischentitel | geändert |
+
+vor § 30, § 30
+
+### § 31 <a id="art-31"></a>
+
+eingefügt

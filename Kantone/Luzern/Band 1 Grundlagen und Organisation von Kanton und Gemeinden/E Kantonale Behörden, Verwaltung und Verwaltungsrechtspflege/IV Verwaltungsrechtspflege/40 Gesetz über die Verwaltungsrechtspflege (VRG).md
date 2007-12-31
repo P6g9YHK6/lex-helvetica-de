@@ -4,7 +4,7 @@ nr: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "VRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/40"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1972-07-03"
 in_force_since: "2006-01-01"
@@ -17,7 +17,7 @@ source_format: "pdf"
 
 ## Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf § 68<sup>bis</sup> der Staatsverfassung 1 ,
+## gestützt auf § 68bis der Staatsverfassung 1 ,
 
 ## nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971 2 ,
 
@@ -151,7 +151,9 @@ e. Rechtsvorkehren
 
 #### 1 Die Verwaltungsbehörden der Landeskirchen und ihrer nachgeordneten Gemeinwesen haben nach diesem Gesetz verfahren, wenn sich ihr Entscheid unmittelbar beim Verwaltungsgericht anfechten lässt. An Stelle der im Gesetz genannten kantonalen Verwaltungsinstanzen sind die entsprechenden Verwaltungsinstanzen der Landeskirchen zuständig.
 
-#### 2 Ist eine Landeskirche oder eines ihrer nachgeordneten Gemeinwesen an der Streitsache beteiligt, so ist die Zuständigkeit des Verwaltungsgerichts nur in folgenden Fällen gegeben:
+#### 2 Ist eine Landeskirche oder eines ihrer nachgeordneten Gemeinwesen an der Streitsache beteiligt, so ist die
+
+### Zuständigkeit des Verwaltungsgerichts nur in folgenden Fällen gegeben:
 
 ### a. personalrechtliche Streitigkeiten (§§ 70 Abs. 1 und 72 des Personalgesetzes 8 ); 9
 
@@ -329,9 +331,7 @@ b. Parteivertreter
 
 #### 1 Der Parteivertreter muss unbeschränkte Handlungsfähigkeit besitzen.
 
-#### 2 Zur berufsmässigen Parteivertretung vor dem Verwaltungsgericht sind nur die nach dem Gesetz über das
-
-### Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 10 zur Parteivertretung zugelassenen Anwälte berechtigt, ausgenommen in Streitsachen, welche öffentlich-rechtliche Abgaben, Schatzungen oder die Sozialversicherung betreffen. 11 
+#### 2 Zur berufsmässigen Parteivertretung vor dem Verwaltungsgericht sind nur die nach dem Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 10 zur Parteivertretung zugelassenen Anwälte berechtigt, ausgenommen in Streitsachen, welche öffentlich-rechtliche Abgaben, Schatzungen oder die Sozialversicherung betreffen. 11 
 
 #### 3 Die Gemeinwesen können sich auch durch ihre Behördemitglieder, Beamten oder Angestellten vertreten lassen.
 
@@ -371,9 +371,7 @@ c. Vollmachtsurkunde
 
 <sup>3.</sup> Vorladungen
 
-#### 1 Die Behörde erlässt ihre Vorladungen schriftlich und, unter Vorbehalt dringlicher Fälle, spätestens 10 Tage
-
-### vor dem angesetzten Termin.
+#### 1 Die Behörde erlässt ihre Vorladungen schriftlich und, unter Vorbehalt dringlicher Fälle, spätestens 10 Tage vor dem angesetzten Termin.
 
 #### 2 Die Vorladung enthält folgende Angaben:
 
@@ -497,7 +495,9 @@ b. Öffentliche Ruhetage 14
 
 <sup>3.</sup> Instruktion a. Instanzen
 
-#### 1 Die zuständigen Departemente instruieren die Entscheide des Regierungsrates, soweit dieser nicht aus besondern Gründen eine andere Instruktionsinstanz bestimmt.
+#### 1 Die zuständigen Departemente instruieren die Entscheide des Regierungsrates, soweit dieser nicht aus
+
+### besondern Gründen eine andere Instruktionsinstanz bestimmt.
 
 #### 2 Andere Kollegialbehörden können ihre Entscheide durch den Vorsitzenden oder ein Mitglied instruieren lassen, Verwaltungsbehörden überdies durch eine unterstellte Amtsstelle oder einen Beamten.
 
@@ -613,9 +613,7 @@ b. Ausnahme
 
 c. Berücksichtigung geheimgehaltener Akten
 
-### Wenn die Behörde ein Aktenstück geheimhält, darf sie es als Beweismittel zum Nachteil einer Partei nur berücksichtigen, soweit diese Kenntnis vom wesentlichen Inhalt und Gelegenheit erhalten hat, sich zu
-
-### äussern und Gegenbeweise zu beantragen.
+### Wenn die Behörde ein Aktenstück geheimhält, darf sie es als Beweismittel zum Nachteil einer Partei nur berücksichtigen, soweit diese Kenntnis vom wesentlichen Inhalt und Gelegenheit erhalten hat, sich zu äussern und Gegenbeweise zu beantragen.
 
 #### § 51 <a id="art-51"></a>
 
@@ -811,11 +809,9 @@ b. Öffentliche Urkunden
 
 #### 1 Zu Zeugeneinvernahmen sind berechtigt: der Regierungsrat, die Departementsvorsteher und Departementssekretäre, der Rechtskonsulent, die Regierungsstatthalter, das Verwaltungsgericht und die andern verwaltungsgerichtlichen Instanzen.
 
-#### 2 Der Regierungsrat kann Personen ausserhalb der Verwaltung, die er mit Instruktionsaufgaben beauftragt, zu
+#### 2 Der Regierungsrat kann Personen ausserhalb der Verwaltung, die er mit Instruktionsaufgaben beauftragt, zu Zeugeneinvernahmen ermächtigen.
 
-### Zeugeneinvernahmen ermächtigen.
-
-#### § 74 <a id="art-74"></a>
+##### § 74 <a id="art-74"></a>
 
 <sup>2.</sup> Kinder, Anormale
 
@@ -845,7 +841,7 @@ b. Öffentliche Urkunden
 
 ### b. sie unmittelbar am Vermögen schädigen würde.
 
-§ 78 18        b. Amts- und Berufsgeheimnis
+§ 78 18         b. Amts- und Berufsgeheimnis
 
 ### Behördenmitglieder, Beamte, Geistliche, Anwälte, Urkundspersonen, nach Obligationenrecht zur Verschwiegenheit verpflichtete Revisoren, Ärzte, Zahnärzte, Apotheker, Hebammen und ihre Hilfspersonen sind als Zeugen von der Aussagepflicht befreit, soweit sie nach dem Personalgesetz 19 , nach den Artikeln
 
@@ -953,7 +949,9 @@ e. Protokollgenehmigung
 
 <sup>3.</sup> Einzuvernehmende Personen
 
-#### 1 Eine gesetzlich vertretene Partei ist selber einzuvernehmen, wenn sie über eigene Wahrnehmungen aussagen soll und urteilsfähig ist. Andernfalls wird ihr gesetzlicher Vertreter einvernommen.
+#### 1 Eine gesetzlich vertretene Partei ist selber einzuvernehmen, wenn sie über eigene Wahrnehmungen
+
+### aussagen soll und urteilsfähig ist. Andernfalls wird ihr gesetzlicher Vertreter einvernommen.
 
 #### 2 Ist die Partei eine juristische Person oder eine Kollektiv- oder Kommanditgesellschaft, so bestimmt die Behörde, wer von den Organmitgliedern, Geschäftsführern oder Gesellschaftern als Partei einzuvernehmen ist.
 
@@ -991,9 +989,11 @@ e. Protokollgenehmigung
 
 #### 2 Der Sachverständige hat seine Aufgabe nach bestem Wissen und Gewissen zu erfüllen und strenge Unparteilichkeit zu wahren.
 
-§ 95 20        3. Ermahnung
+§ 95 20         3. Ermahnung
 
-### Die Behörde belehrt den Sachverständigen über seine Pflichten und die Straffolgen eines falschen Gutachtens nach den Vorschriften des Schweizerischen Strafgesetzbuches oder des Übertretungsgesetzes.
+### Die Behörde belehrt den Sachverständigen über seine Pflichten und die Straffolgen eines falschen
+
+### Gutachtens nach den Vorschriften des Schweizerischen Strafgesetzbuches oder des Übertretungsgesetzes.
 
 #### § 96 <a id="art-96"></a>
 
@@ -1439,9 +1439,7 @@ c. Mängel
 
 <sup>12.</sup> Rechtsmittelentscheid
 
-#### 1 Wenn die Rechtsmittelinstanz einen vorinstanzlichen Entscheid aufhebt, entscheidet sie in der Regel selber
-
-### über die Sache.
+#### 1 Wenn die Rechtsmittelinstanz einen vorinstanzlichen Entscheid aufhebt, entscheidet sie in der Regel selber über die Sache.
 
 #### 2 Wenn besondere Gründe es erfordern, weist die Rechtsmittelinstanz die Sache mit verbindlichen Weisungen zum neuen Entscheid an die Vorinstanz zurück.
 
@@ -1457,9 +1455,9 @@ c. Mängel
 
 #### 1 Mit Verwaltungsbeschwerde können angefochten werden:
 
-### a. Entscheide unterer Verwaltungsinstanzen von Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen (§ 6 Abs. 1b–d): bei ihrer obersten Verwaltungsinstanz;
+### Unterabsatz a 25a
 
-### b. Entscheide der obersten Verwaltungsinstanz von Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen (§ 6 Abs. 1b–d) sowie von unteren Instanzen der kantonalen Verwaltung, ausgenommen die Departemente (§ 6 Abs. 1a): beim sachlich zuständigen Departement;
+### b. Entscheide von Verwaltungsinstanzen von Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen (§ 6 Abs. 1b–d) sowie von unteren Instanzen der kantonalen Verwaltung, ausgenommen die Departemente (§ 6 Abs. 1a): beim sachlich zuständigen Departement; 25a 
 
 ### c. Einsprachentscheide und erstinstanzliche Entscheide der Departemente: beim Regierungsrat.
 
@@ -1639,9 +1637,7 @@ c. wegen Verfahrenskosten
 
 <sup>1.</sup> Klagefälle
 
-#### 1 Das Verwaltungsgericht beurteilt unter Vorbehalt von § 163 als Klageinstanz öffentlich-rechtliche
-
-### Streitsachen:
+#### 1 Das Verwaltungsgericht beurteilt unter Vorbehalt von § 163 als Klageinstanz öffentlich-rechtliche Streitsachen:
 
 ### a. aus öffentlich-rechtlichen Verträgen;
 
@@ -1751,11 +1747,9 @@ c. wegen Verfahrenskosten
 
 #### 1 Das Verwaltungsgericht würdigt die Anträge der Parteien in tatsächlicher und rechtlicher Hinsicht frei.
 
-#### 2 Über die zur Sache gestellten Anträge der Parteien darf das Verwaltungsgericht weder zugunsten noch
+#### 2 Über die zur Sache gestellten Anträge der Parteien darf das Verwaltungsgericht weder zugunsten noch zuungunsten einer Partei hinausgehen.
 
-### zuungunsten einer Partei hinausgehen.
-
-#### § 172 <a id="art-172"></a>
+##### § 172 <a id="art-172"></a>
 
 <sup>11.</sup> Ergänzende Vorschriften
 
@@ -1801,9 +1795,7 @@ b. Neue Tatsachen und Beweismittel
 
 ### Das Revisionsgesuch ist innert folgender Fristen einzureichen:
 
-### a. im Falle von § 174 innert 90 Tagen, seit der Gesuchsteller vom Abschluss des Strafverfahrens Kenntnis
-
-### erhalten hat, jedoch spätestens innert 10 Jahren seit Zustellung des Entscheides. Falls kein Strafverfahren möglich ist, beginnt die Frist von 90 Tagen zu laufen, sobald der Gesuchsteller in der Lage ist, das Revisionsgesuch zu begründen;
+### a. im Falle von § 174 innert 90 Tagen, seit der Gesuchsteller vom Abschluss des Strafverfahrens Kenntnis erhalten hat, jedoch spätestens innert 10 Jahren seit Zustellung des Entscheides. Falls kein Strafverfahren möglich ist, beginnt die Frist von 90 Tagen zu laufen, sobald der Gesuchsteller in der Lage ist, das Revisionsgesuch zu begründen;
 
 ### b. im Falle von § 175 innert 90 Tagen seit Entdeckung des Revisionsgrundes, jedoch spätestens innert 10 Jahren seit Zustellung des Entscheides.
 
@@ -1853,9 +1845,7 @@ b. Neue Tatsachen und Beweismittel
 
 <sup>3.</sup> Beschwerderecht
 
-### Zur Aufsichtsbeschwerde ist berechtigt, wer dartut, dass das gerügte Verhalten seine persönlichen,
-
-### schützenswerten Interessen beeinträchtigt.
+### Zur Aufsichtsbeschwerde ist berechtigt, wer dartut, dass das gerügte Verhalten seine persönlichen, schützenswerten Interessen beeinträchtigt.
 
 #### § 183 <a id="art-183"></a>
 
@@ -2019,7 +2009,9 @@ b. Kostenpflicht der Gemeinwesen
 
 #### 1 Die kantonalen Instanzen belasten den Kanton und seine Behörden mit keinen amtlichen Kosten.
 
-#### 2 Den Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen werden von kantonalen Instanzen nach § 198 amtliche Kosten auferlegt, wenn sie unter eigenem Namen oder durch eine Behörde in einem Rechtsmittelverfahren als Partei beteiligt und am Rechtsstreit wirtschaftlich interessiert sind.
+#### 2 Den Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen werden von kantonalen Instanzen nach § 198 amtliche Kosten auferlegt, wenn sie unter eigenem Namen oder durch eine Behörde in einem
+
+### Rechtsmittelverfahren als Partei beteiligt und am Rechtsstreit wirtschaftlich interessiert sind.
 
 #### 3 Im übrigen können die kantonalen Rechtsmittelinstanzen den Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen amtliche Kosten auferlegen, wenn ihren Behörden grobe Verfahrensmängel oder offenbare Rechtsverletzungen zur Last fallen.
 
@@ -2059,7 +2051,9 @@ c. Kostenfreiheit und -ermässigung
 
 #### 1 Die Behörde befreit eine bedürftige Partei auf ihr begründetes Gesuch ganz oder teilweise von der Kosten- und Vorschusspflicht.
 
-#### 2 Wenn die Art der Streitsache es rechtfertigt, weist die Behörde einer bedürftigen Partei auf begründetes Gesuch hin einen nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt zu. 35 
+#### 2 Wenn die Art der Streitsache es rechtfertigt, weist die Behörde einer bedürftigen Partei auf begründetes
+
+### Gesuch hin einen nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt zu. 35
 
 #### 3 Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zu Lasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse 
 
@@ -2073,7 +2067,7 @@ c. Kostenfreiheit und -ermässigung
 
 #### 2 Die Behörde kann diese Befugnis an eine andere Instanz übertragen.
 
-§ 205a 36    11. Prozessführung des Kantons
+§ 205a 36     11. Prozessführung des Kantons
 
 #### 1 Die Inkassostelle kann mit Ermächtigung des Verwaltungsgerichts oder des zuständigen Departements die im Zusammenhang mit der Betreibung einer Kostenforderung erforderlichen Prozesse führen.
 
@@ -2143,7 +2137,9 @@ c. Kostenfreiheit und -ermässigung
 
 <sup>5.</sup> Ersatzvornahme, unmittelbarer Zwang a. Zuständigkeit
 
-### Soweit Ersatzvornahme oder unmittelbarer Zwang in Frage kommt, besorgt der Regierungsstatthalter auf Ersuchen der in § 209 bezeichneten Behörde oder eines berechtigten Privaten die Vollstreckung. Vorbehalten bleibt § 216.
+### Soweit Ersatzvornahme oder unmittelbarer Zwang in Frage kommt, besorgt der Regierungsstatthalter auf Ersuchen der in § 209 bezeichneten Behörde oder eines berechtigten Privaten die Vollstreckung. Vorbehalten
+
+### bleibt § 216.
 
 #### § 213 <a id="art-213"></a>
 
@@ -2177,9 +2173,7 @@ d. Kosten
 
 e. Andere Instanzen
 
-#### 1 Die Instanzen der kantonalen Verwaltung und der Stadtrat von Luzern können die Vollstreckung durch
-
-### Ersatzvornahme und unmittelbaren Zwang selbst vornehmen. Die §§ 213–215 sind sinngemäss anwendbar.
+#### 1 Die Instanzen der kantonalen Verwaltung und der Stadtrat von Luzern können die Vollstreckung durch Ersatzvornahme und unmittelbaren Zwang selbst vornehmen. Die §§ 213–215 sind sinngemäss anwendbar.
 
 #### 2 Der Stadtrat von Luzern kann die Stadtpolizei beiziehen.
 
@@ -2287,7 +2281,9 @@ Inkrafttreten
 
 24 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 
-25 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169). 26 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+25 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169). 25a Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Unterabsatz a aufgehoben und Unterabsatz b neu gefasst.
+
+26 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 
 27 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 
@@ -2364,3 +2360,4 @@ prozessordnung, Änderung
 
 | 14. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 14 | geändert |
 |---|---|---|---|---|---|---|
+| 15. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | § 142 | geändert |

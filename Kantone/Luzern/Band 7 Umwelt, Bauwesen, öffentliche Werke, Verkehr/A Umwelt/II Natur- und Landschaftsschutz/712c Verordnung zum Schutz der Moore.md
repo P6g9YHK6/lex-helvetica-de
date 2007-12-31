@@ -3,7 +3,7 @@ canton: "LU"
 nr: "712c"
 title: "Verordnung zum Schutz der Moore"
 link: "https://srl.lu.ch/app/de/texts_of_law/712c"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1999-11-02"
 in_force_since: "2005-04-01"
@@ -46,7 +46,7 @@ Geschützte Gebiete
 
 ### 2 Die im Plan M20 mit «Alg» bezeichneten Flächen sind geschützte Amphibienlaichgebiete.
 
-### 3 Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Kanzleien der Gemeinden Ballwil, Entlebuch, Escholzmatt, Flühli, Hasle, Hohenrain 4a , Marbach, Root und Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden, und bei der Dienststelle Umwelt und Energie 5 zur Einsicht auf.
+### 3 Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Gemeinden Ballwil, Entlebuch, Escholzmatt, Flühli, Hasle, Hohenrain, Marbach, Root und Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden, und in der Dienststelle Umwelt und Energie zur Einsicht auf. 5 
 
 #### § 3 <a id="art-3"></a>
 
@@ -126,11 +126,11 @@ Pflege und Bewirtschaftung
 
 ### 1 Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die geschützten Flächen.
 
-### 2 Die Dienststelle Umwelt und Energie kann mit den Bewirtschafterinnen und Bewirtschaftern Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
+### 2 Die Dienststelle Umwelt und Energie 6a kann mit den Bewirtschafterinnen und Bewirtschaftern Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
 
 ### 3 Ist der Schutz wegen besonderer Verhältnisse oder neuer Erkenntnisse nicht mehr gewährleistet, sind die Vereinbarungen anzupassen.
 
-### 4 Die Dienststelle Umwelt und Energie orientiert die Grundeigentümerinnen und Grundeigentümer über die Vereinbarungen und deren Änderungen.
+### 4 Die Dienststelle Umwelt und Energie 6a orientiert die Grundeigentümerinnen und Grundeigentümer über die Vereinbarungen und deren Änderungen.
 
 ### 5 Wird die Pflege oder die Bewirtschaftung der geschützten Flächen vernachlässigt, kann der Kanton Ersatzmassnahmen treffen.
 
@@ -142,7 +142,9 @@ Pflege und Bewirtschaftung
 
 Zone ohne Bewirtschaftung
 
-### 1 In der Zone ohne Bewirtschaftung sind alle Nutzungen land- und forstwirtschaftlicher Art, alle Erholungsaktivitäten unter Vorbehalt von Artikel 699 ZGB 8 und alle Sportaktivitäten und dergleichen verboten.
+### 1 In der Zone ohne Bewirtschaftung sind alle Nutzungen land- und forstwirtschaftlicher Art, alle Erholungsaktivitäten unter Vorbehalt von Artikel 699 ZGB 8 und alle Sportaktivitäten und dergleichen
+
+## verboten.
 
 ### 2 In den Schutzzonen für Rauhfusshühner (in den Plänen schwarz umrandete Flächen) ist die Aneignung wildwachsender Beeren, Pilze und dergleichen im Sinn von Artikel 699 ZGB verboten.
 
@@ -194,9 +196,7 @@ Zone mit naturgemässer Waldbewirtschaftung
 
 Mähen
 
-### 1 In der Zone Mahd und in der Zone mit leichter Düngung (ohne Pufferzonen) ist die Vegetation einmal pro
-
-## Jahr zu schneiden.
+### 1 In der Zone Mahd und in der Zone mit leichter Düngung (ohne Pufferzonen) ist die Vegetation einmal pro Jahr zu schneiden.
 
 ### 2 Besteht eine Bewirtschaftungsvereinbarung mit der Dienststelle Umwelt und Energie, gelten die darin festgelegten Schnittzeitpunkte oder -intervalle.
 
@@ -308,9 +308,11 @@ Strafbestimmungen
 
 ### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. 18a 
 
-### 2 Wer gegen die Vorschriften der §§ 4, 6, 7, 8, 9 , 10 Absätze 1–3, 11, 12, 13, 14 und 19 verstösst, ohne dabei geschütztes Gebiet zu zerstören oder schwer zu beschädigen, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken bestraft.
+### 2 Wer gegen die Vorschriften der §§ 4, 6, 7, 8, 9 , 10 Absätze 1–3, 11, 12, 13, 14 und 19 verstösst, ohne
 
-#### § 21 <a id="art-21"></a>
+## dabei geschütztes Gebiet zu zerstören oder schwer zu beschädigen, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken bestraft.
+
+### § 21 <a id="art-21"></a>
 
 Aufhebung eines Erlasses
 
@@ -340,11 +342,11 @@ Inkrafttreten
 
 4 Fassung gemäss Änderung vom 4. März 2005, in Kraft seit dem 1. April 2005 (G 2005 42).
 
-4a Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404), wurde der Name «Lieli» durch «Hohenrain» ersetzt.
-
-5 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 2, 5, 10, 11, 14 und 16–18 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+5 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 6 SR 814.013
+
+6a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 5, 10, 11, 14 und 16–18 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
 
 7 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -384,3 +386,4 @@ Inkrafttreten
 | 4. | Änderung | 4. 3. 05 | — | G 2005 42 | § 2 | geändert |
 | 5. | Änderung | 12. 12. 06 | — | G 2006 404 | § 2 | geändert |
 | 6. | Änderung | 12. 12. 06 | — | G 2006 451 | § 20 | geändert |
+| 7. | Änderung | 11. 12. 07 | — | G 2007 445 | § 2 | geändert |

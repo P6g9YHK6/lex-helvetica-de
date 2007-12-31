@@ -4,7 +4,7 @@ nr: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EGZGB"
 link: "https://srl.lu.ch/app/de/texts_of_law/200"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2000-11-20"
 in_force_since: "2006-01-01"
@@ -17,7 +17,9 @@ source_format: "pdf"
 
 ## Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf Artikel 5 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 1 und Artikel 52 des Schlusstitels dieses Gesetzes, nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000 2 ,
+## gestützt auf Artikel 5 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 1 und Artikel 52 des Schlusstitels dieses Gesetzes,
+
+## nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000 2 ,
 
 ## beschliesst:
 
@@ -55,9 +57,7 @@ Verfahren vor den gerichtlichen Behörden
 
 Regierungsrat
 
-### 1 Der Regierungsrat ist zuständig für den Erlass von Normalarbeitsverträgen (Art. 359a Abs. 1 und 360a Abs.
-
-### 1 OR) und für die Einsetzung der tripartiten Kommission (Art. 360b Abs. 1 OR).
+### 1 Der Regierungsrat ist zuständig für den Erlass von Normalarbeitsverträgen (Art. 359a Abs. 1 und 360a Abs. 1 OR) und für die Einsetzung der tripartiten Kommission (Art. 360b Abs. 1 OR).
 
 ### 2 Das von ihm bezeichnete Departement oder die von ihm bezeichnete Dienststelle ist in folgenden Fällen zuständig:
 
@@ -101,9 +101,11 @@ Zentralschweizer BVG- und Stiftungsaufsicht 12
 
 ## a. Aufsicht über Stiftungen, die nach ihrer Bestimmung dem Kanton oder mehreren Gemeinden angehören (Art. 84 Abs. 1 ZGB),
 
-## b. Abänderung der Organisation oder des Zwecks einer Stiftung (Art. 85 und 86 Abs. 1 ZGB) sowie Feststellung der Unerreichbarkeit des Zwecks (Art. 88 Abs. 1 ZGB),
+## b. Abänderung der Organisation oder des Zwecks einer Stiftung (Art. 85 und 86 Abs. 1 ZGB) sowie
 
-## c. Aufsicht über Stiftungen der beruflichen Vorsorge, insbesondere über Personalfürsorgestiftungen (Art. 89<sup>bis</sup> ZGB).
+## Feststellung der Unerreichbarkeit des Zwecks (Art. 88 Abs. 1 ZGB),
+
+## c. Aufsicht über Stiftungen der beruflichen Vorsorge, insbesondere über Personalfürsorgestiftungen (Art. 89bis ZGB).
 
 ### § 7 <a id="art-7"></a>
 
@@ -239,9 +241,7 @@ Zivilstandskreise
 
 ### 1 Jede Einwohnergemeinde bildet einen Zivilstandskreis mit einem Zivilstandsamt.
 
-### 2 Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem
-
-## Zivilstandskreis zusammenschliessen.
+### 2 Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem Zivilstandskreis zusammenschliessen.
 
 ### 3 Der Regierungsrat kann zur Erfüllung der vom Bundesrecht vorgeschriebenen Anforderungen an den Beschäftigungsgrad der im Zivilstandswesen tätigen Personen die Zusammenlegung von Zivilstandskreisen verfügen.
 
@@ -363,7 +363,7 @@ Rechtsschutz
 
 Rechtsschutz
 
-### 1 Gegen Entscheide des Gemeinderates oder der Zentralschweizer BVG- und Stiftungsaufsicht ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu. 13 
+### 1 Gegen Entscheide der Gemeinde oder der Zentralschweizer BVG- und Stiftungsaufsicht ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu. 13 
 
 ### 2 Vorbehalten bleiben die Bestimmungen über den Rechtsschutz in Angelegenheiten der beruflichen Vorsorge gemäss der Bundesgesetzgebung.
 
@@ -371,7 +371,7 @@ Rechtsschutz
 
 ### 1. Eherecht und Partnerschaftsrecht 14
 
-§ 27 15        Verweigerung der Zustimmung zur Eheschliessung oder zur Eintragung der Partnerschaft, Rechtsschutz
+§ 27 15         Verweigerung der Zustimmung zur Eheschliessung oder zur Eintragung der Partnerschaft, Rechtsschutz
 
 ## Verweigert die gesetzliche Vertreterin oder der gesetzliche Vertreter die Zustimmung zur Eheschliessung oder zur Eintragung der Partnerschaft, kann die betroffene Person innert 20 Tagen das für ihren Wohnsitz zuständige Amtsgericht anrufen.
 
@@ -449,7 +449,9 @@ Rechtsschutz
 
 Kommission für Jugendfragen
 
-### 1 Der Regierungsrat ernennt zur Wahrung der Anliegen der Jugend und zur Sicherung einer zweckmässigen Zusammenarbeit der Behörden und Institutionen auf dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts und der übrigen Jugendhilfe im Sinn von Artikel 317 ZGB eine kantonale Kommission für Jugendfragen.
+### 1 Der Regierungsrat ernennt zur Wahrung der Anliegen der Jugend und zur Sicherung einer zweckmässigen Zusammenarbeit der Behörden und Institutionen auf dem Gebiet des zivilrechtlichen Kindesschutzes, des
+
+## Jugendstrafrechts und der übrigen Jugendhilfe im Sinn von Artikel 317 ZGB eine kantonale Kommission für Jugendfragen.
 
 ### 2 Die Kommission besteht aus 13–17 Mitgliedern. Bei der Zusammensetzung sind die Regionen, die staatlichen, kirchlichen und privaten Institutionen der Jugendhilfe sowie die Jugendorganisationen angemessen zu berücksichtigen.
 
@@ -645,9 +647,7 @@ Polizeiliche Hilfe
 
 Grundsatz
 
-### 1 Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung in einer stationären Einrichtung befinden, dürfen gegen ihren Willen untersucht, behandelt und gepflegt werden, wenn dies im Interesse der Patientin oder des Patienten notwendig ist, in einem sachlichen Zusammenhang mit dem Einweisungsgrund
-
-## steht und verhältnismässig ist.
+### 1 Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung in einer stationären Einrichtung befinden, dürfen gegen ihren Willen untersucht, behandelt und gepflegt werden, wenn dies im Interesse der Patientin oder des Patienten notwendig ist, in einem sachlichen Zusammenhang mit dem Einweisungsgrund steht und verhältnismässig ist.
 
 ### 2 Die Leitung der stationären Einrichtung entscheidet über die erforderlichen Handlungen und Massnahmen.
 
@@ -799,7 +799,9 @@ Verwaltung der Erbschaft
 
 Erbanfall an das Gemeinwesen
 
-## Fällt die Erbschaft an das Gemeinwesen, finden die Bestimmungen über das öffentliche Inventar sinngemäss Anwendung.
+## Fällt die Erbschaft an das Gemeinwesen, finden die Bestimmungen über das öffentliche Inventar sinngemäss
+
+## Anwendung.
 
 ### 4. Amtliche Mitwirkung bei der Erbteilung
 
@@ -819,9 +821,7 @@ Kommission für bäuerliches Erbrecht a. Zuständigkeit
 
 ## In jedem Amt besteht eine Kommission für bäuerliches Erbrecht mit folgenden Befugnissen:
 
-## a. Bestimmung der Übernehmerin oder des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem Gesamthandverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss den Artikeln 11 ff. und 21 des Bundesgesetzes über
-
-## das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) 17 ,
+## a. Bestimmung der Übernehmerin oder des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem Gesamthandverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss den Artikeln 11 ff. und 21 des Bundesgesetzes über das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) 17 ,
 
 ## b. Zuweisung von Betriebsinventar oder von nichtlandwirtschaftlichen Nebengewerben gemäss Artikel 15 BGBB,
 
@@ -835,7 +835,7 @@ b. Organisation
 
 ### 2 Das Obergericht wählt für die Amtsdauer der nicht vom Volk gewählten richterlichen Behörden die Präsidentin oder den Präsidenten, ein ständiges Mitglied und zwei Ersatzmitglieder.
 
-### 3 Das dritte Mitglied wird von Fall zu Fall vom Gemeinderat jener Gemeinde ernannt, in der das landwirtschaftliche Gewerbe oder Grundstück liegt.
+### 3 Das dritte Mitglied wird von Fall zu Fall von jener Gemeinde ernannt, in der das landwirtschaftliche Gewerbe oder Grundstück liegt. 17a 
 
 #### § 80 <a id="art-80"></a>
 
@@ -923,7 +923,9 @@ Grenzabstand bei Gewächsen
 
 Nachbarliches Zutrittsrecht
 
-### 1 Die Grundeigentümerin oder der Grundeigentümer ist berechtigt, Nachbargrundstücke zu betreten oder vorübergehend zu benützen, wenn dies erforderlich ist, um eine Baute oder Anlage zu erstellen oder zu unterhalten oder Bäume, Sträucher, Hecken oder Reben zu schneiden.
+### 1 Die Grundeigentümerin oder der Grundeigentümer ist berechtigt, Nachbargrundstücke zu betreten oder
+
+## vorübergehend zu benützen, wenn dies erforderlich ist, um eine Baute oder Anlage zu erstellen oder zu unterhalten oder Bäume, Sträucher, Hecken oder Reben zu schneiden.
 
 ### 2 Die berechtigte Person hat den Nachbarinnen und Nachbarn das Vorhaben rechtzeitig anzuzeigen. Sie hat die Arbeiten mit grösstmöglicher Sorgfalt auszuführen und einen allfälligen Schaden am Nachbargrundstück zu ersetzen.
 
@@ -941,9 +943,7 @@ Einfriedungen
 
 ### 1 Wer durch die Art der Benützung seines Grundstücks eine Einfriedung (Zaun, Mauer, Grünhecke und dergleichen) notwendig macht, hat diese zu erstellen und zu unterhalten.
 
-### 2 Trifft das für zwei aneinander grenzende Grundstücke zu, haben deren Eigentümerinnen und Eigentümer
-
-## die Einfriedungen längs der gemeinsamen Grenze je hälftig zu erstellen und zu unterhalten.
+### 2 Trifft das für zwei aneinander grenzende Grundstücke zu, haben deren Eigentümerinnen und Eigentümer die Einfriedungen längs der gemeinsamen Grenze je hälftig zu erstellen und zu unterhalten.
 
 ### 3. Veröffentlichung von Eigentumsübertragungen an Grundstücken
 
@@ -955,7 +955,7 @@ Einfriedungen
 
 ## a. der Erwerb durch Erbgang,
 
-## b. der Erwerb, wenn die betroffene Fläche weniger als 100 m <sup>2</sup> beträgt und die Gegenleistung der Käuferschaft einen Wert von weniger als 50000 Franken hat.
+## b. der Erwerb, wenn die betroffene Fläche weniger als 100 m2 beträgt und die Gegenleistung der Käuferschaft einen Wert von weniger als 50000 Franken hat.
 
 ### 3 Die Kosten der Veröffentlichung trägt, wer beim Grundbuchamt die Anmeldung der Eigentumsübertragung veranlasst.
 
@@ -1063,13 +1063,11 @@ Aufhebung von Erlassen
 
 ## a. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995
 
-25 ,
-
 ## b. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 26 ,
 
 ## c. Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981
 
-27 ,
+27  ,
 
 ## d. Dekret über die Grundbuchvermessung vom 18. Februar 1930 28 ,
 
@@ -1123,9 +1121,11 @@ Handänderungs- und Hypothekarwesen
 
 ### 1 Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 46 bleibt insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale Recht vorbehält.
 
-### 2 Die Erlasse über die Einzinserei im Hypothekarwesen 47 bleiben für die bestehenden Einzinsereien, insbesondere für die Ablösung von Grundpfandrechten durch die Einzinserkasse auf Verlangen der Schuldnerin oder des Schuldners, in Kraft.
+### 2 Die Erlasse über die Einzinserei im Hypothekarwesen 47 bleiben für die bestehenden Einzinsereien,
 
-#### § 104 <a id="art-104"></a>
+## insbesondere für die Ablösung von Grundpfandrechten durch die Einzinserkasse auf Verlangen der Schuldnerin oder des Schuldners, in Kraft.
+
+### § 104 <a id="art-104"></a>
 
 Zehntrecht
 
@@ -1149,7 +1149,9 @@ Pfandstelle
 
 Grundbuch
 
-### 1 Bis zur Einführung des eidgenössischen Grundbuchs kommt die Grundbuchwirkung im Sinn von Artikel 48 des Schlusstitels zum ZGB in Bezug auf Entstehung, Abänderung und Löschung der dinglichen Rechte an Grundstücken der Eintragung in das Handänderungs- und Hypothekarprotokoll der Hypothekarkanzlei zu. Die Vorschriften über das Tagebuch (Art. 948 und 972 ZGB) sind sinngemäss anwendbar.
+### 1 Bis zur Einführung des eidgenössischen Grundbuchs kommt die Grundbuchwirkung im Sinn von Artikel
+
+### 48 des Schlusstitels zum ZGB in Bezug auf Entstehung, Abänderung und Löschung der dinglichen Rechte an Grundstücken der Eintragung in das Handänderungs- und Hypothekarprotokoll der Hypothekarkanzlei zu. Die Vorschriften über das Tagebuch (Art. 948 und 972 ZGB) sind sinngemäss anwendbar.
 
 ## Absatz 2 48
 
@@ -1173,9 +1175,7 @@ Vollzug
 
 ## Insoweit und solange die neuen Anwendungs- und Ausführungsbestimmungen nicht erlassen sind, gelten die bisherigen Vorschriften weiter, sofern sie diesem Gesetz nicht widersprechen.
 
-### KANTON LUZERN
-
-#### § 111 <a id="art-111"></a>
+### § 111 <a id="art-111"></a>
 
 Inkrafttreten
 
@@ -1215,7 +1215,7 @@ Inkrafttreten
 
 12 Fassung gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 390).
 
-13 Fassung gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 390).
+13 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 14 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 
@@ -1224,6 +1224,8 @@ Inkrafttreten
 16 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 
 17 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+17a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 18 SRL Nr. 626
 
@@ -1237,9 +1239,9 @@ Inkrafttreten
 
 23 G XVIII 174 (SRL Nr. 859)
 
-24 Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+24 Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 25 SRL Nr. 20
 
-25 SRL Nr. 20 26 SRL Nr. 40
+26 SRL Nr. 40
 
 27 SRL Nr. 209
 
@@ -1287,17 +1289,7 @@ Inkrafttreten
 
 49 Vom Bund genehmigt am 22. Januar 2001.
 
-50 Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166). HOME
-
-## Störung im Webhosting Umfeld
-
-Wegen einer technischen Störung ist die Webseite zur Zeit nicht in Betrieb.
-
-Wir beheben den Fehler so schnell wie möglich.
-
-Besten Dank für Ihr Verständnis
-
-Helpdesk, OID, Kanton Luzern Tabelle der Änderungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (G 2001 1)
+50 Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166). Tabelle der Änderungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (G 2001 1)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -1312,3 +1304,6 @@ gesetz
 | 3. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 5, Titel vor § 27, | geändert |
 
 §§ 27, 43
+
+| 4. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 26, 79 | geändert |
+|---|---|---|---|---|---|---|

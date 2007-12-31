@@ -4,7 +4,7 @@ nr: "2"
 title: "Kantonales Bürgerrechtsgesetz"
 short: "KBüG"
 link: "https://srl.lu.ch/app/de/texts_of_law/2"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2017-05-15"
 in_force_since: "2005-01-01"
@@ -119,7 +119,7 @@ Ausländer und Ausländerinnen
 
 Gesuch
 
-### 1 Das Einbürgerungsgesuch ist mit den erforderlichen Unterlagen bei der Gemeinde- oder der Bürgerratskanzlei einzureichen.
+### 1 Das Einbürgerungsgesuch ist mit den erforderlichen Unterlagen bei der Gemeinde einzureichen. 8
 
 ### 2 Das Nähere regelt der Regierungsrat in der Verordnung.
 
@@ -157,7 +157,7 @@ Einbezug unmündiger Kinder
 
 ### 2 Üben die Eltern die elterliche Gewalt gemeinsam aus, bedarf der Einbezug in die Einbürgerung der Zustimmung beider Elternteile.
 
-### 3 Der Gemeinderat kann von der Zustimmung eines Elternteils gemäss Absatz 2 absehen, wenn es die Verhältnisse erfordern.
+### 3 Die Gemeinde kann von der Zustimmung eines Elternteils gemäss Absatz 2 absehen, wenn es die Verhältnisse erfordern. 9 
 
 ### 4 Jugendliche über 16 Jahren haben ihren eigenen Willen auf Erwerb des Bürgerrechts schriftlich zu erklären.
 
@@ -175,21 +175,19 @@ Individuelle Einbürgerung von Unmündigen und Entmündigten
 
 Rechtswirksamkeit
 
-### 1 Für schweizerische Gesuchsteller und Gesuchstellerinnen wird das Bürgerrecht mit Rechtskraft des Einbürgerungsentscheids des Gemeinderats wirksam.
+### 1 Für schweizerische Gesuchsteller und Gesuchstellerinnen wird das Bürgerrecht mit Rechtskraft des Einbürgerungsentscheids der Gemeinde wirksam. 10 
 
-### 2 Haben sie nach der Einbürgerung nebst dem erworbenen luzernischen Gemeindebürgerrecht mehr als ein weiteres ausserkantonales Gemeindebürgerrecht und weisen sie innert 30 Tagen nicht nach, dass sie ein Gesuch um Verzicht auf die überzähligen ausserkantonalen Gemeindebürgerrechte eingereicht haben, wird das erworbene luzernische Gemeindebürgerrecht nicht wirksam. Der Nachweis ist dem Bürger- oder Gemeinderat der Gemeinde, deren Bürgerrecht erworben wurde, zu erbringen.
+### 2 Haben sie nach der Einbürgerung nebst dem erworbenen luzernischen Gemeindebürgerrecht mehr als ein weiteres ausserkantonales Gemeindebürgerrecht und weisen sie innert 30 Tagen nicht nach, dass sie ein Gesuch um Verzicht auf die überzähligen ausserkantonalen Gemeindebürgerrechte eingereicht haben, wird das erworbene luzernische Gemeindebürgerrecht nicht wirksam. Der Nachweis ist der Gemeinde, deren Bürgerrecht erworben wurde, zu erbringen. 10 
 
 ### 3 Für ausländische Gesuchsteller und Gesuchstellerinnen werden das Gemeinde- und das Kantonsbürgerrecht mit Rechtskraft des Einbürgerungsentscheids des Justiz- und Sicherheitsdepartementes wirksam.
 
-#### § 17 <a id="art-17"></a>
+§ 17 11         Veröffentlichung
 
-Veröffentlichung
+## Die Gemeinde macht die Namen der Personen bekannt, denen das Gemeindebürgerrecht erteilt oder zugesichert worden ist.
 
-## Die Gemeindebehörde macht die Namen der Personen bekannt, denen das Gemeindebürgerrecht erteilt oder zugesichert worden ist.
+## Zwischentitel 12
 
-## Zwischentitel 7a
-
-## § 18 7a <a id="art-18"></a>
+## § 18 12 <a id="art-18"></a>
 
 ### 3. Verlust durch behördlichen Beschluss
 
@@ -203,9 +201,9 @@ Einbürgerung in einem andern Kanton
 
 ## b. die luzernischen Gemeindebürgerrechte bis auf eines, wenn ihnen mit diesem zusammen mehr als zwei Gemeindebürgerrechte verbleiben.
 
-### 2 Personen, die nach Absatz 1b luzernische Gemeindebürgerrechte verlieren, können innert 30 Tagen erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen. Die Erklärung ist gegenüber dem
+### 2 Personen, die nach Absatz 1b luzernische Gemeindebürgerrechte verlieren, können innert 30 Tagen
 
-## Bürger- oder Gemeinderat dieser Gemeinde abzugeben.
+## erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen. Die Erklärung ist gegenüber dieser Gemeinde abzugeben. 13 
 
 ### 3 Bleibt die Erklärung im Sinn des Absatzes 2 aus, verbleibt jenes luzernische Gemeindebürgerrecht, das zuletzt erworben wurde.
 
@@ -219,7 +217,7 @@ Einbürgerung in einer luzernischen Gemeinde
 
 ## b. die vorbestehenden luzernischen Gemeindebürgerrechte bis auf eines, wenn sie damit mehr als zwei Gemeindebürgerrechte haben.
 
-### 2 Personen, die nach Absatz 1b luzernische Gemeindebürgerrechte verlieren, können innert 30 Tagen erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen. Die Erklärung ist gegenüber dem Bürger- oder Gemeinderat dieser Gemeinde abzugeben.
+### 2 Personen, die nach Absatz 1b luzernische Gemeindebürgerrechte verlieren, können innert 30 Tagen erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen. Die Erklärung ist gegenüber dieser Gemeinde abzugeben. 14 
 
 ### 3 Bleibt die Erklärung im Sinn des Absatzes 2 aus, verbleibt jenes luzernische Gemeindebürgerrecht, das zuletzt erworben wurde.
 
@@ -231,7 +229,9 @@ Verlust durch Verzicht
 
 ### 2 Die Entlassung aus dem Schweizer Bürgerrecht richtet sich nach Artikel 42 des Bundesgesetzes.
 
-### 3 Mit der Entlassung aus dem Kantonsbürgerrecht entfällt auch das Gemeindebürgerrecht und nach Artikel 42 des Bundesgesetzes das Schweizer Bürgerrecht.
+### 3 Mit der Entlassung aus dem Kantonsbürgerrecht entfällt auch das Gemeindebürgerrecht und nach Artikel
+
+### 42 des Bundesgesetzes das Schweizer Bürgerrecht.
 
 #### § 22 <a id="art-22"></a>
 
@@ -281,7 +281,7 @@ Einbürgerungstaxe
 
 ### 1 Die Eingebürgerten haben eine Einbürgerungstaxe zu entrichten.
 
-### 2 Die Höhe der Einbürgerungstaxe wird vom Korporationsrat festgelegt.
+### 2 Die Höhe der Einbürgerungstaxe wird von der Korporationsgemeinde festgelegt. 15
 
 ### 3 Das Nähere regelt der Regierungsrat in der Verordnung.
 
@@ -289,9 +289,9 @@ Einbürgerungstaxe
 
 Korporationsbürgerverzeichnis
 
-### 1 Der Korporationsrat führt das Verzeichnis der Korporationsbürger und -bürgerinnen.
+### 1 Die Korporationsgemeinde führt das Verzeichnis der Korporationsbürger und -bürgerinnen. 16 
 
-### 2 Das Zivilstandsamt der örtlichen Einwohnergemeinde macht der Korporationsgemeinde auf Anfrage die nötigen Angaben zur Führung des Bürgerverzeichnisses.
+### 2 Die Einwohnergemeinde macht der Korporationsgemeinde auf Anfrage die nötigen Angaben zur Führung des Bürgerverzeichnisses. 16 
 
 ### 3 Das Nähere regelt der Regierungsrat in der Verordnung.
 
@@ -315,7 +315,7 @@ Zuständigkeiten
 
 ## – Erteilung des Gemeindebürgerrechts an schweizerische Gesuchsteller und Gesuchstellerinnen gemäss § 12,
 
-## – Entlassung aus dem Gemeindebürgerrecht, soweit damit nicht der Verlust des Schweizer Bürgerrechts verbunden ist 7b ;
+## – Entlassung aus dem Gemeindebürgerrecht, soweit damit nicht der Verlust des Schweizer Bürgerrechts verbunden ist; 17 
 
 ## c. der Korporationsrat für die
 
@@ -335,15 +335,15 @@ Zuständigkeiten
 
 ### 2 Die Stimmberechtigten können das Recht auf Erteilung des Gemeindebürgerrechts gemäss den Unterabsätzen 1a und b ganz oder teilweise dem Gemeinde- oder dem Bürgerrat, der Gemeindeversammlung, dem Gemeindeparlament oder einer durch die Gemeinde geschaffenen Kommission übertragen.
 
-### 3 Die Stimmberechtigten können das Recht auf Erteilung des Korporationsbürgerrechts gemäss Unterabsatz 1c der Korporationsversammlung oder einer durch die Korporationsgemeinde geschaffenen Kommission übertragen.
+### 3 Die Stimmberechtigten können das Recht auf Erteilung des Korporationsbürgerrechts gemäss Unterabsatz
 
-#### § 31 <a id="art-31"></a>
+## 1c der Korporationsversammlung oder einer durch die Korporationsgemeinde geschaffenen Kommission übertragen.
+
+### § 31 <a id="art-31"></a>
 
 Feststellungsverfahren
 
-## Das Justiz- und Sicherheitsdepartement entscheidet, wenn fraglich ist, ob eine Person das Schweizer
-
-## Bürgerrecht besitzt (Artikel 49 Bundesgesetz).
+## Das Justiz- und Sicherheitsdepartement entscheidet, wenn fraglich ist, ob eine Person das Schweizer Bürgerrecht besitzt (Artikel 49 Bundesgesetz).
 
 ### § 32 <a id="art-32"></a>
 
@@ -363,7 +363,7 @@ Stellungnahmen und Zustimmungen
 
 ### 2 Die betroffenen Gemeinden sind anzuhören.
 
-§ 33 7c         Gebühren
+§ 33 18         Gebühren
 
 ## Die Gemeinde und der Kanton erheben für die Bearbeitung der Gesuche um Ein- und Ausbürgerung höchstens kostendeckende Gebühren. Das Nähere regelt der Regierungsrat in der Verordnung.
 
@@ -395,13 +395,13 @@ Aufhebung von Erlassen
 
 ## Alle diesem Gesetz widersprechenden Vorschriften, insbesondere das Bürgerrechtsgesetz vom 29. Dezember
 
-### 1922 8 und die sich darauf beziehende Verordnung 9 , sowie das Gesetz über die Einführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 9. Oktober 1956 10 werden aufgehoben.
+### 1922 19 und die sich darauf beziehende Verordnung 20 , sowie das Gesetz über die Einführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 9. Oktober 1956 21 werden aufgehoben.
 
 #### § 38 <a id="art-38"></a>
 
 Änderung des Gemeindegesetzes
 
-## Das Gemeindegesetz vom 9. Oktober 196211 wird wie folgt geändert:
+## Das Gemeindegesetz vom 9. Oktober 1962 22 wird wie folgt geändert:
 
 ## § 40 Unterabsatz 1d <a id="art-40"></a>
 
@@ -423,7 +423,7 @@ Hängige Gesuche
 
 Inkrafttreten
 
-## Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum 12 .
+## Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum 23 .
 
 ## Luzern, 21. November 1994
 
@@ -449,21 +449,37 @@ Inkrafttreten
 
 7 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 10, 16, 30–32 und 35 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 
-7a Der Zwischentitel «c. Einbürgerungstaxe» und § 18 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273), aufgehoben.
+8 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-7b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
+9 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-7c Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
+10 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-8 G X 487 (SRL Nr. 2)
+11 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-9 V XV 647 (SRL Nr. 3)
+12 Der Zwischentitel «c. Einbürgerungstaxe» und § 18 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273), aufgehoben.
 
-10 G XV 164 (SRL Nr. 4)
+13 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-11 SRL Nr. 150
+14 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-12 Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325). Tabelle der Änderungen des Bürgerrechtsgesetzes vom 21. November 1994 (G 1995 21)
+15 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+17 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
+
+18 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
+
+19G X 487 (SRL Nr. 2)
+
+20 V XV 647 (SRL Nr. 3)
+
+21 G XV 164 (SRL Nr. 4)
+
+22 SRL Nr. 150
+
+23 Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325). Tabelle der Änderungen des Bürgerrechtsgesetzes vom 21. November 1994 (G 1995 21)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -472,3 +488,6 @@ Inkrafttreten
 | 1. | Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | § 1 | geändert |
 | 2. | Änderung | 11. 9. 06 | K 2006 2143 | G 2006 273 | Titel vor § 18, § 18 | aufgehoben |
 | §§ 30, 33 | geändert |
+| 3. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 11, 14, 16, 17, 19, | geändert |
+
+20, 27, 28

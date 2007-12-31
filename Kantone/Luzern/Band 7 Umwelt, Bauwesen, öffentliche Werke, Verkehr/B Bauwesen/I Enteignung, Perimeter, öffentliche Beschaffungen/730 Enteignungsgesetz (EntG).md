@@ -4,7 +4,7 @@ nr: "730"
 title: "Enteignungsgesetz"
 short: "EntG"
 link: "https://srl.lu.ch/app/de/texts_of_law/730"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1970-06-29"
 in_force_since: "2006-01-01"
@@ -189,7 +189,9 @@ III. Umfang der Entschädigung
 
 ### b. der Minderwert, der entsteht, wenn von einem Grundstück oder von mehreren wirtschaftlich zusammenhängenden Grundstücken nur ein Teil in Anspruch genommen wird;
 
-### c. alle weiteren dem Enteigneten verursachten Nachteile, die sich nach dem gewöhnlichen Lauf der Dinge als Folge der Enteignung voraussehen lassen.
+### c. alle weiteren dem Enteigneten verursachten Nachteile, die sich nach dem gewöhnlichen Lauf der Dinge
+
+### als Folge der Enteignung voraussehen lassen.
 
 #### § 19 <a id="art-19"></a>
 
@@ -255,9 +257,9 @@ I. Vorbereitende Handlungen
 
 ### 2 Soweit nicht der Kanton Enteigner ist, dürfen solche Handlungen wider den Willen des Eigentümers nur mit Bewilligung des Bau-, Umwelt- und Wirtschaftsdepartementes 6a vorgenommen werden, das eine angemessene Sicherheitsleistung verlangen kann.
 
-### 3 Der durch diese Handlungen entstandene Schaden ist zu ersetzen. Im Streitfalle wird die Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt. Allfällige Schadenersatzforderungen sind bei
+### 3 Der durch diese Handlungen entstandene Schaden ist zu ersetzen. Im Streitfalle wird die Entschädigung im
 
-### der Schätzungskommission einzureichen. Solche Forderungen verjähren innert Jahresfrist seit Kenntnis des Schadens, spätestens aber nach Ablauf von fünf Jahren seit dem schädigenden Ereignis. 7 
+### Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt. Allfällige Schadenersatzforderungen sind bei der Schätzungskommission einzureichen. Solche Forderungen verjähren innert Jahresfrist seit Kenntnis des Schadens, spätestens aber nach Ablauf von fünf Jahren seit dem schädigenden Ereignis. 7 
 
 #### § 26 <a id="art-26"></a>
 
@@ -287,19 +289,21 @@ III. Aussteckung, Profile, Modelle
 
 #### 2 Das Bau-, Umwelt- und Wirtschaftsdepartement entscheidet über die zu treffenden Vorkehren.
 
-##### § 28 <a id="art-28"></a>
+§ 28 7a        IV. Einleitung des Enteignungsverfahrens 1. Prüfung, Zustellung
 
-IV. Prüfung, Zustellung
+### Das Bau-, Umwelt- und Wirtschaftsdepartement prüft, ob die Erfordernisse der §§ 26 und 27 erfüllt sind, ordnet allfällige Ergänzungen an und stellt das Enteignungsgesuch samt Unterlagen der Gemeinde zur Auflage zu.
 
-### Das Bau-, Umwelt- und Wirtschaftsdepartement prüft, ob die Erfordernisse der §§ 26 und 27 erfüllt sind, ordnet allfällige Ergänzungen an und stellt das Enteignungsgesuch samt Unterlagen dem Gemeinderat zur Auflage zu.
+§ 28a 7b        2. Zuständige Stelle der Gemeinde
+
+### Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat.
 
 #### § 29 <a id="art-29"></a>
 
 V. Anzeigen 1. Öffentliche
 
-#### 1 Der Gemeinderat gibt unverzüglich öffentlich bekannt, dass das Enteignungsgesuch samt Beilagen während
+#### 1 Die Gemeinde gibt unverzüglich öffentlich bekannt, dass das Enteignungsgesuch samt Beilagen während
 
-#### 30 Tagen auf der Gemeindekanzlei zur Einsicht aufliegt, und dass die Beteiligten innert dieser Frist unter Verwirkungsfolgen mit Begründung beim Gemeinderat einzureichen haben:
+#### 30 Tagen zur Einsicht aufliegt und dass die Beteiligten innert dieser Frist unter Verwirkungsfolgen mit Begründung bei der in der öffentlichen Bekanntmachung angegebenen Stelle einzureichen haben: 7c 
 
 ### a. grundsätzliche Einsprachen gegen die Enteignung;
 
@@ -317,11 +321,9 @@ V. Anzeigen 1. Öffentliche
 
 #### 2 In der Bekanntmachung ist auf die Vorschriften der §§ 31 und 33 ausdrücklich aufmerksam zu machen.
 
-##### § 30 <a id="art-30"></a>
+§ 30 7d         2. Persönliche
 
-<sup>2.</sup> Persönliche
-
-### Der Gemeinderat hat gleichzeitig jedem im Enteignungsverzeichnis aufgeführten Inhaber von zu enteignenden Rechten mit eingeschriebenem Brief ein Doppel der öffentlichen Bekanntmachung und den ihn betreffenden Auszug aus dem Enteignungsverzeichnis zuzustellen.
+### Die Gemeinde hat gleichzeitig jedem im Enteignungsverzeichnis aufgeführten Inhaber von zu enteignenden Rechten mit eingeschriebenem Brief ein Doppel der öffentlichen Bekanntmachung und den ihn betreffenden Auszug aus dem Enteignungsverzeichnis zuzustellen.
 
 #### § 31 <a id="art-31"></a>
 
@@ -331,11 +333,9 @@ V. Anzeigen 1. Öffentliche
 
 #### 2 Vermieter und Verpächter haften ihren Mietern und Pächtern für den Schaden, der ihnen aus der Unterlassung der Mitteilung entsteht, nach den Vorschriften des Obligationenrechtes (Art. 41 ff.) 8 .
 
-##### § 32 <a id="art-32"></a>
+§ 32 8a         VI. Abgekürztes Verfahren
 
-VI. Abgekürztes Verfahren
-
-### Sofern die von der Enteignung Betroffenen genau bestimmbar sind, kann auf die öffentliche Bekanntmachung und Planauflage verzichtet werden; der Entscheid hierüber liegt beim Bau-, Umwelt- und Wirtschaftsdepartement. Der Gemeinderat hat eine persönliche Mitteilung zu erlassen, die den Anforderungen der §§ 29 und 30 entsprechen muss. Es ist anzugeben, wo das Enteignungsgesuch und die Beilagen eingesehen werden können, sofern sie nicht der Mitteilung beiliegen; ferner ist festzuhalten, dass auch in diesem Falle die Eingaben beim Gemeinderat einzureichen sind.
+### Sind die von der Enteignung Betroffenen genau bestimmbar, kann auf Anordnung des Bau-, Umwelt- und Wirtschaftsdepartementes auf die öffentliche Bekanntmachung und Planauflage verzichtet werden. Die Gemeinde hat eine persönliche Mitteilung zu erlassen, die den Anforderungen der §§ 29 und 30 entsprechen muss. Es ist anzugeben, wo das Enteignungsgesuch und die Beilagen eingesehen werden können, sofern sie nicht der Mitteilung beiliegen, und bei welcher Stelle die Eingaben einzureichen sind.
 
 #### § 33 <a id="art-33"></a>
 
@@ -343,9 +343,7 @@ VII. Enteignungsbann
 
 #### 1 Sobald die Planauflage öffentlich bekanntgemacht oder, im abgekürzten Verfahren, die Mitteilung an die zu Enteignenden zugestellt ist, dürfen ohne Zustimmung des Enteigners keine die Enteignung erschwerenden rechtlichen und tatsächlichen Verfügungen mehr getroffen werden.
 
-#### 2 Gegen Vorweisung einer Bescheinigung des Gemeinderates über die Planauflage kann der Enteigner im
-
-### Grundbuch eine Verfügungsbeschränkung im Sinne von Artikel 960 Ziffer 1 ZGB 9 vormerken lassen.
+#### 2 Gegen Vorweisung einer Bescheinigung der Gemeinde über die Planauflage kann der Enteigner im Grundbuch eine Verfügungsbeschränkung im Sinn von Artikel 960 Ziffer 1 ZGB 9 vormerken lassen. 9a 
 
 #### 3 Für den aus dem Enteignungsbann entstehenden Schaden hat der Enteigner vollen Ersatz zu leisten. Der Schadenersatz wird gleichzeitig mit der Entschädigung für die Enteignung festgesetzt. Ist jedoch seit dem Beginn des Enteignungsbannes mehr als ein Jahr verflossen, so kann der zu Enteignende jederzeit die Festsetzung des Schadenersatzes durch die Schätzungskommission in einem besonderen Verfahren verlangen.
 
@@ -353,7 +351,7 @@ VII. Enteignungsbann
 
 VIII. Überweisung der Akten; Vernehmlassungen
 
-#### 1 Nach Ablauf der Eingabefrist übermittelt der Gemeinderat die Enteignungsakten samt den Eingaben dem Bau-, Umwelt- und Wirtschaftsdepartement.
+#### 1 Nach Ablauf der Eingabefrist übermittelt die Gemeinde die Enteignungsakten samt den Eingaben dem Bau-, Umwelt- und Wirtschaftsdepartement. 9b 
 
 #### 2 Das Bau-, Umwelt- und Wirtschaftsdepartement stellt die Eingaben dem Enteigner zur Vernehmlassung zu, soweit sich dies zur Abklärung des Tatbestandes als notwendig erweist. Bei Begehren um Ausdehnung des Verzeichnisses der beitragspflichtigen Grundstücke ist in jedem Falle die Stellungnahme der Betroffenen einzuholen.
 
@@ -387,29 +385,27 @@ I. Schätzungsbehörden 1. Schätzungskommission
 
 - a. Zusammensetzung im allgemeinen
 
-### 1 Der Grosse Rat wählt auf die Amtsdauer der richterlichen Behörden eine Schätzungskommission, bestehend aus einem Präsidenten, einem Vizepräsidenten, sieben Mitgliedern und sieben Ersatzmitgliedern. Er kann bei
+### 1 Der Grosse Rat wählt auf die Amtsdauer der richterlichen Behörden eine Schätzungskommission, bestehend aus einem Präsidenten, einem Vizepräsidenten, sieben Mitgliedern und sieben Ersatzmitgliedern. Er kann bei Bedarf einen weiteren Vizepräsidenten wählen. 10a 
 
-### Bedarf einen weiteren Vizepräsidenten wählen. 10a
+### 2 Das Verwaltungsgericht 11 wählt nach Bedarf einen oder mehrere Sekretäre.
 
-#### 2 Das Verwaltungsgericht 11 wählt nach Bedarf einen oder mehrere Sekretäre.
+### 3 Die Schätzungskommission steht unter der Aufsicht des Verwaltungsgerichtes 11 .
 
-#### 3 Die Schätzungskommission steht unter der Aufsicht des Verwaltungsgerichtes 11 .
+§ 38a 11a     b. Vereidigung
 
-§ 38a 11a    b. Vereidigung
+### 1 Der Präsident der Schätzungskommission legt den Amtseid oder das Amtsgelübde vor dem Verwaltungsgericht ab.
 
-#### 1 Der Präsident der Schätzungskommission legt den Amtseid oder das Amtsgelübde vor dem Verwaltungsgericht ab.
+### 2 Der Vizepräsident, die Mitglieder, die Ersatzmitglieder und die Sekretäre der Schätzungskommission legen den Amtseid oder das Amtsgelübde vor dem Präsidenten ab.
 
-#### 2 Der Vizepräsident, die Mitglieder, die Ersatzmitglieder und die Sekretäre der Schätzungskommission legen den Amtseid oder das Amtsgelübde vor dem Präsidenten ab.
+### 3 Die Vereidigung erfolgt bei Amtsantritt.
 
-#### 3 Die Vereidigung erfolgt bei Amtsantritt.
-
-##### § 39 <a id="art-39"></a>
+#### § 39 <a id="art-39"></a>
 
 c. Zusammensetzung im Einzelfall 11b
 
-#### 1 Die Schätzungskommission verhandelt grundsätzlich in Dreierbesetzung. Dazu gehören der Präsident und zwei von ihm für den einzelnen Fall bezeichnete Mitglieder. Der Präsident kann zwei weitere Mitglieder beiziehen, sofern der zu beurteilende Sachverhalt dies erfordert.
+### 1 Die Schätzungskommission verhandelt grundsätzlich in Dreierbesetzung. Dazu gehören der Präsident und zwei von ihm für den einzelnen Fall bezeichnete Mitglieder. Der Präsident kann zwei weitere Mitglieder beiziehen, sofern der zu beurteilende Sachverhalt dies erfordert.
 
-#### 2 Für den Ausstand gelten die Vorschriften des Verwaltungsrechtspflegegesetzes mit folgenden Abweichungen:
+### 2 Für den Ausstand gelten die Vorschriften des Verwaltungsrechtspflegegesetzes mit folgenden Abweichungen:
 
 ### a. Der Präsident gibt den Parteien die Zusammensetzung der Schätzungskommission bekannt und weist darauf hin, dass sie Ausstandsgründe bei ihm innert 10 Tagen geltend machen können.
 
@@ -447,7 +443,7 @@ d. Zuständigkeit 12a
 
 #### 3 Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid ist rekursfähig 13 .
 
-§ 40a 13a      Leistungsauftrag
+§ 40a 13a     Leistungsauftrag
 
 #### 1 Die Schätzungskommission gibt sich jährlich einen Leistungsauftrag. Dieser ist vom Verwaltungsgericht zu genehmigen.
 
@@ -557,7 +553,9 @@ III. Besondere Vorschriften für das Verfahren vor der Schätzungskommission 1. 
 
 <sup>2.</sup> Vorzeitige Besitzeseinweisung
 
-#### 1 Der Enteigner kann nach Einleitung des Schätzungsverfahrens verlangen, dass ihn die Schätzungskommission nach Vornahme eines Augenscheines und nach Anhören des Enteigneten zur Besitzergreifung oder zur Ausübung eines Rechtes schon vor Bezahlung der Entschädigung ermächtigt, wenn er nachweist, dass sonst für den Enteigner bedeutende Nachteile entstehen würden oder dass die baldige Erfüllung des Enteignungszweckes dringend geboten erscheint.
+#### 1 Der Enteigner kann nach Einleitung des Schätzungsverfahrens verlangen, dass ihn die
+
+### Schätzungskommission nach Vornahme eines Augenscheines und nach Anhören des Enteigneten zur Besitzergreifung oder zur Ausübung eines Rechtes schon vor Bezahlung der Entschädigung ermächtigt, wenn er nachweist, dass sonst für den Enteigner bedeutende Nachteile entstehen würden oder dass die baldige Erfüllung des Enteignungszweckes dringend geboten erscheint.
 
 #### 2 Dem Gesuch ist zu entsprechen, wenn die Beurteilung der Ansprüche des Enteigneten trotz der Besitzergreifung noch möglich ist. Die Schätzungskommission hat die zu diesem Zweck erforderlichen Massnahmen (Photographien, Skizzen usw.) anzuordnen.
 
@@ -635,7 +633,7 @@ b. Durchführung
 
 #### 4 Der Präsident kann über alle oder einzelne Streitpunkte einen Schriftenwechsel anordnen, wobei der Enteignete als Kläger aufzutreten hat. Der Präsident bestimmt den Umfang des Schriftenwechsels und die Fristen.
 
-§ 58 17     IV. Besondere Vorschriften für das Verfahren vor Verwaltungsgericht 1. Rechtsmittel allgemein
+§ 58 17         IV. Besondere Vorschriften für das Verfahren vor Verwaltungsgericht 1. Rechtsmittel allgemein
 
 #### 1 Im Schätzungsverfahren sind folgende Rechtsmittel zulässig:
 
@@ -751,7 +749,9 @@ I. Gegenstand, Voraussetzungen
 
 ### 1 Der Enteignete kann, sofern er nicht durch schriftliche Erklärung darauf verzichtet hat, die Rückübertragung des enteigneten Rechtes gegen Rückerstattung der im Enteignungsverfahren festgesetzten oder von den Parteien vereinbarten Entschädigung für das Recht und, wo es die Umstände rechtfertigen, für den Minderwert und weitere Nachteile verlangen:
 
-### a. wenn das Recht innert 5 Jahren seit dem Erwerb durch den Enteigner weder zu dem Zwecke, für den es enteignet wurde, noch zu einem andern eine Enteignung rechtfertigenden Zweck benützt wird;
+### a. wenn das Recht innert 5 Jahren seit dem Erwerb durch den Enteigner weder zu dem Zwecke, für den es
+
+### enteignet wurde, noch zu einem andern eine Enteignung rechtfertigenden Zweck benützt wird;
 
 ### b. wenn bei Enteignung für die künftige Erweiterung eines Werkes oder anderen vorsorglichen Enteignungen das enteignete Recht nicht innert 25 Jahren seit der Bezahlung der Entschädigung zu diesem oder zu einem andern eine Enteignung rechtfertigenden Zwecke verwendet wird;
 
@@ -881,7 +881,7 @@ IX. Subsidiäre Geltung der übrigen Vorschriften
 
 ### 1 Die in diesem Gesetz vorgesehenen amtlichen Zustellungen haben mit eingeschriebenem Brief zu erfolgen.
 
-### 2 Wohnt der Empfänger nicht in der Schweiz und hat er daselbst trotz Aufforderung keinen Vertreter bestellt, oder ist sein Aufenthaltsort unbekannt, so wird die zuzustellende Urkunde beim Gemeinderate der Gemeinde, in deren Gebiet der Gegenstand der Enteignung liegt, hinterlegt und dies öffentlich bekanntgemacht; die Fristen beginnen mit der Bekanntmachung zu laufen.
+### 2 Wohnt der Empfänger nicht in der Schweiz und hat er daselbst trotz Aufforderung keinen Vertreter bestellt, oder ist sein Aufenthaltsort unbekannt, so wird die zuzustellende Urkunde bei der Gemeinde, in deren Gebiet der Gegenstand der Enteignung liegt, hinterlegt und dies öffentlich bekanntgemacht; die Fristen beginnen mit der Bekanntmachung zu laufen. 18b 
 
 § 86 19         II. Fristen und Termine
 
@@ -897,9 +897,7 @@ IX. Subsidiäre Geltung der übrigen Vorschriften
 
 ### c. des Verfahrens auf Festsetzung der Entschädigung.
 
-#### 2 Wer enteignet werden soll, kann mit den Verfahrenskosten ganz oder teilweise belastet werden, wenn er
-
-### mutwillig prozessiert, insbesondere wenn er unverhältnismässig mehr verlangt, als ihm für den Fall einer gütlichen Einigung angeboten oder von der Schätzungskommission zugesprochen worden ist.
+#### 2 Wer enteignet werden soll, kann mit den Verfahrenskosten ganz oder teilweise belastet werden, wenn er mutwillig prozessiert, insbesondere wenn er unverhältnismässig mehr verlangt, als ihm für den Fall einer gütlichen Einigung angeboten oder von der Schätzungskommission zugesprochen worden ist.
 
 #### 3 Wird Entschädigung wegen enteignungsähnlicher Eigentumsbeschränkung geltend gemacht, so trägt die Verfahrenskosten
 
@@ -941,9 +939,9 @@ I. Aufgehobene, vorbehaltene und abgeänderte Gesetze
 
 ### a. § 77 soll neu wie folgt lauten:
 
-### « <sup>1</sup>Mit der Genehmigung des Strassenprojektes wird dem Träger der Strassenbaulast das Enteignungsrecht erteilt, soweit eine Enteignung zur Erfüllung der Aufgaben aus der Strassenbaulast erforderlich und eine Verständigung nicht möglich ist.
+### « 1 Mit der Genehmigung des Strassenprojektes wird dem Träger der Strassenbaulast das Enteignungsrecht erteilt, soweit eine Enteignung zur Erfüllung der Aufgaben aus der Strassenbaulast erforderlich und eine Verständigung nicht möglich ist.
 
-#### <sup>2</sup>Die für den Erwerb der erforderlichen Rechte zu leistende Entschädigung wird, sofern keine gütliche Einigung zustande kommt, im Schätzungsverfahren gemäss Enteignungsgesetz festgesetzt.»
+#### 2 Die für den Erwerb der erforderlichen Rechte zu leistende Entschädigung wird, sofern keine gütliche Einigung zustande kommt, im Schätzungsverfahren gemäss Enteignungsgesetz festgesetzt.»
 
 ### b. In den §§ 25 Absatz 4 und 108 ist der Ausdruck «Enteignungsverfahren» durch «Schätzungsverfahren» zu ersetzen.
 
@@ -993,9 +991,23 @@ III. Inkrafttreten
 
 7 Fassung gemäss Wasserbaugesetz vom 30. Januar 1979, in Kraft seit dem 1. Januar 1980 (SRL Nr. 760).
 
+7a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+7b Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+7c Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+7d Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 8 SR 220
 
+8a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 9 SR 210
+
+9a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+9b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 10 Eingefügt durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40).
 
@@ -1011,9 +1023,7 @@ III. Inkrafttreten
 
 12a Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
-13 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), ist der Ausdruck «rekursfähig» überholt; neue Bezeichnung: «beschwerdefähig».
-
-13a Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+13 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), ist der Ausdruck «rekursfähig» überholt; neue Bezeichnung: «beschwerdefähig». 13a Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
 13b Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
@@ -1025,7 +1035,11 @@ III. Inkrafttreten
 
 17 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem I. Januar 1973 (SRL Nr. 40).
 
-18 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem I. Januar 1973 (SRL Nr. 40). 18a Gemäss Gesetz über die Handänderungssteuer vom 28. Juni 1983, in Kraft seit dem 1. Januar 1984 (SRL Nr. 645), wurde der Ausdruck «Handänderungsgebühren» durch «Handänderungssteuern» ersetzt.
+18 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem I. Januar 1973 (SRL Nr. 40).
+
+18a Gemäss Gesetz über die Handänderungssteuer vom 28. Juni 1983, in Kraft seit dem 1. Januar 1984 (SRL Nr. 645), wurde der Ausdruck «Handänderungsgebühren» durch «Handänderungssteuern» ersetzt.
+
+18b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 19 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
@@ -1075,6 +1089,11 @@ die Gerichtsorganisation
 
 gesetz
 
-| 9. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 38, 39, 40, 40a | geändert |
+| 9. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 38, 39–40a | geändert |
 |---|---|---|---|---|---|---|
 | §§ 38a, 40b | eingefügt |
+| 10. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 28–30, 32–34, 85 | geändert |
+
+#### § 28a <a id="art-28a"></a>
+
+eingefügt

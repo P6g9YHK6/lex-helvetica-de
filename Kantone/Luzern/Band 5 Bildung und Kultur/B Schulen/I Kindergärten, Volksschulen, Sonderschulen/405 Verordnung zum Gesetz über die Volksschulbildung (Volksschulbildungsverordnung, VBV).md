@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2005-08-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -13,11 +13,11 @@ source_format: "pdf"
 
 # Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung)
 
-## vom 21 . Dezember 1999*
+## vom 21. Dezember 1999*
 
 ## Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 37 und 62 Absatz 7 des Gesetzes über die Volksschulbildung vom 22. März 199 9 1 ,
+## gestützt auf die §§ 37 und 62 Absatz 7 des Gesetzes über die Volksschulbildung vom 22. März 1999 1 ,
 
 ## auf Antrag des Erziehungs- und Kulturdepartementes,
 
@@ -49,7 +49,9 @@ Unterrichtszeiten
 
 ### 1 Die Schulpflege legt im Rahmen der kantonalen Vorgaben die wöchentlichen Schulhalbtage, die schulfreien Halbtage und allfällige Blockzeiten fest.
 
-### 2 Sie legt die täglichen Schulanfangs- und -schlusszeiten, die Pausen sowie die maximalen und die minimalen Unterrichtszeiten pro Halbtag für die verschiedenen Schulstufen und Klassen fest.
+### 2 Sie legt die täglichen Schulanfangs- und -schlusszeiten, die Pausen sowie die maximalen und die
+
+## minimalen Unterrichtszeiten pro Halbtag für die verschiedenen Schulstufen und Klassen fest.
 
 ### 3 Die Unterrichtszeit pro Lektion beträgt 45 Minuten. Zwischen zwei Lektionen ist eine Pause von fünf Minuten einzusetzen. Pausen dürfen nicht an die Lektionsdauer angerechnet werden.
 
@@ -65,7 +67,7 @@ Schulkreise
 
 ## Der Gemeinderat legt auf Antrag der Schulpflege die Schulkreise für die Kindergartenstufe und die Primarstufe fest. 
 
-§ 5a 3           Wohnort
+§ 5a 3          Wohnort
 
 ## Als Wohnort im Sinn des Gesetzes über die Volksschulbildung gilt der Aufenthaltsort der Lernenden.
 
@@ -91,7 +93,7 @@ Klassenbestände
 
 ### 2 Beim Festlegen der Klassenbestände des Kindergartens, der Primarschule sowie der Real- und Sekundarschule ist die Zahl der fremdsprachigen Lernenden und der Lernenden mit individuellen Lernzielen im Rahmen von integrativen Schulungsformen angemessen zu berücksichtigen. 
 
-### 3 Das Amt für Volksschulbildung kann Ausnahmen zu den Höchst- und Mindestbeständen bewilligen.
+### 3 Die Dienststelle Volksschulbildung 3a kann Ausnahmen zu den Höchst- und Mindestbeständen bewilligen.
 
 ## II. Betriebliche Bestimmungen
 
@@ -163,7 +165,11 @@ Bewilligung
 
 ### 3 Eine Privatunterricht erteilende Person darf nicht mehr als vier Lernende unterrichten.
 
-### 4 Das Amt für Volksschulbildung prüft, ob das für die öffentlichen Schulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen und Anbieter erreicht wird. Bei ungenügendem Unterricht wird die Bewilligung entzogen und die Einweisung der Lernenden in eine öffentliche Schule verfügt.
+### 4 Die Dienststelle Volksschulbildung prüft, ob das für die öffentlichen Schulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen und Anbieter erreicht wird. Bei ungenügendem Unterricht wird die Bewilligung entzogen und die Einweisung der Lernenden in eine öffentliche Schule verfügt.
+
+§ 13a 5a       Leistungen der öffentlichen Volksschulen
+
+## Lernende, die eine Privatschule besuchen oder privat unterrichtet werden, haben an ihrem Wohnort Anspruch auf die Leistungen der Schuldienste, einschliesslich der dafür notwendigen Abklärungen.
 
 ## IV. Disziplinar- und Strafordnung
 
@@ -193,7 +199,7 @@ Disziplinartatbestand
 
 ## h. auf mehrere Tage oder Wochen befristeter vollständiger oder teilweiser Schulausschluss.
 
-### 2 Beim Time-out sorgt die Schule für eine angemessene Betreuung und Beschäftigung der Lernenden. Das Amt für Volksschulbildung erlässt Weisungen.
+### 2 Beim Time-out sorgt die Schule für eine angemessene Betreuung und Beschäftigung der Lernenden. Die Dienststelle Volksschulbildung erlässt Weisungen.
 
 ### 3 Der Schulausschluss dauert in der Regel höchstens sechs Schulwochen pro Schuljahr. Über einen vollständigen Ausschluss von mehr als zwei Wochen wird die zuständige Vormundschaftsbehörde informiert.
 
@@ -205,7 +211,9 @@ Disziplinartatbestand
 
 Zuständigkeit und Verfahren
 
-### 1 Die Lehrpersonen und die Fachpersonen der Schuldienste sind befugt, Verwarnungen zu erteilen, Lernende kurz vom Unterricht wegzuweisen, zusätzliche Hausaufgaben oder zusätzliche Arbeiten in der schulfreien Zeit sowie schriftliche Verweise zu verfügen.
+### 1 Die Lehrpersonen und die Fachpersonen der Schuldienste sind befugt, Verwarnungen zu erteilen, Lernende
+
+## kurz vom Unterricht wegzuweisen, zusätzliche Hausaufgaben oder zusätzliche Arbeiten in der schulfreien Zeit sowie schriftliche Verweise zu verfügen.
 
 ### 2 Der Schulleitung stehen alle Disziplinarkompetenzen zu. 7
 
@@ -233,7 +241,7 @@ Straftatbestände
 
 ### 2 Stellen können ausnahmsweise mit Lehrpersonen besetzt werden, welche nicht oder noch nicht über eine stufen- und fachgemässe Ausbildung verfügen, falls keine qualifizierten und geeigneten Bewerberinnen oder Bewerber vorhanden sind.
 
-### 3 Das Amt für Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten.
+### 3 Die Dienststelle Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten.
 
 § 19a 10       Verbot der Unterrichtstätigkeit
 
@@ -253,19 +261,19 @@ Straftatbestände
 
 § 19c 13       Externe Evaluation
 
-### 1 Die Fachstelle für Schulevaluation führt alle vier Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch.
+### 1 Die Dienststelle Volksschulbildung führt alle vier Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch. 13a 
 
-### 2 Die Schulleitung stellt der Fachstelle für Schulevaluation die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen für die Durchführung der externen Evaluation.
+### 2 Die Schulleitung stellt der Dienststelle Volksschulbildung die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen für die Durchführung der externen Evaluation. 13a 
 
-### 3 Die Fachstelle für Schulevaluation erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse. Das Amt für Volksschulbildung erhält eine Zusammenfassung des Berichts mit den Entwicklungsempfehlungen.
+### 3 Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse. 13a 
 
-### 4 Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Schulpflege einen Massnahmenplan, der vom Amt für Volksschulbildung zu genehmigen ist.
+### 4 Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Schulpflege einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist.
 
-## VII. Kantonsbeiträge
+## VII. Finanzielles 13b
 
 ### § 20 <a id="art-20"></a>
 
-Berechnungsgrundlagen
+Berechnungsgrundlagen der Kantonsbeiträge 13c
 
 ## Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des Vorjahres massgebend.
 
@@ -299,7 +307,9 @@ Beiträge an private Anbieterinnen
 
 ## c. während mindestens vier Jahren nach Erteilung der Betriebsbewilligung erfolgreich tätig war.
 
-## § 23 16 <a id="art-23"></a>
+§ 23 16         Spitalschulen
+
+## Besuchen Lernende während eines längeren Spitalaufenthalts den Unterricht in einer Spitalschule, welche nicht als Sonderschule anerkannt ist, übernehmen der Kanton und die Wohnortsgemeinde die Kosten für den Unterricht gemäss der Kostenaufteilung für Regelklassen im Volksschulbereich. 
 
 ## VIII. Schlussbestimmungen
 
@@ -325,17 +335,15 @@ Aufhebung von Erlassen und Bestimmungen
 
 ## d. Reglement über den Bau von Volksschulen und Kindergärten vom 22. Dezember 1992 21 ,
 
-## e. die §§ 2 und 7 Absatz 2 der Verordnung über das Lehrmittelwesen der Volksschulen vom 12. Juli 199 1
+## e. die §§ 2 und 7 Absatz 2 der Verordnung über das Lehrmittelwesen der Volksschulen vom 12. Juli 1991
 
 22  .
 
 ### 2 Die Verordnung über die didaktischen Zentren vom 27. März 1992 23 wird auf den 1. August 2000 aufgehoben.
 
-### 3 Die Verordnung über die Staatsbeiträge an Privatschulen im Volksschulbereich vom 24. Juni 1988 24 wird
+### 3 Die Verordnung über die Staatsbeiträge an Privatschulen im Volksschulbereich vom 24. Juni 1988 24 wird auf den 1. Januar 2001 aufgehoben.
 
-## auf den 1. Januar 2001 aufgehoben.
-
-### § 26 <a id="art-26"></a>
+#### § 26 <a id="art-26"></a>
 
 Inkrafttreten
 
@@ -365,9 +373,13 @@ Inkrafttreten
 
 3 Eingefügt durch Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 523).
 
+3a Gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499), wurde in den §§ 7, 13, 15, 19 und 19c die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
+
 4 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden in den §§ 8, 13, 18 und 19a die Bezeichnungen «Erziehungs- und Kulturdepartement» bzw. «Bildungsdepartement» durch die Bezeichnung «Bildungs- und Kulturdepartement» ersetzt.
 
 5 Gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. August 2003 (G 2003 209), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde zu Absatz 3.
+
+5a Eingefügt durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499).
 
 6 Fassung gemäss Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 175).
 
@@ -385,11 +397,17 @@ Inkrafttreten
 
 13 Eingefügt durch Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 175).
 
+13a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499).
+
+13b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499).
+
+13c Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499).
+
 14 Fassung gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 523).
 
 15 Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2004 (G 2003 209).
 
-16 Aufgehoben durch Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 523).
+16 Der am 19. November 2002 aufgehobene § 23 (G 2002 523), wurde durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 499), wieder eingefügt.
 
 17 SRL Nr. 40
 
@@ -397,9 +415,7 @@ Inkrafttreten
 
 19 G 1985 103 (SRL Nr. 410a)
 
-20 G 1993 82 (SRL Nr. 560)
-
-21 G 1993 88 (SRL Nr. 561)
+20 G 1993 82 (SRL Nr. 560) 21 G 1993 88 (SRL Nr. 561)
 
 22 G 1991 188 (SRL Nr. 582)
 
@@ -419,3 +435,7 @@ Inkrafttreten
 | Titel nach § 19a, | eingefügt |
 
 §§ 19b, 19c
+
+| 4. | Änderung | 11. 12. 07 | — | G 2007 499 | § 19c, Titel vor § 20, § 20 | geändert |
+|---|---|---|---|---|---|---|
+| §§ 13a, 23 | eingefügt |

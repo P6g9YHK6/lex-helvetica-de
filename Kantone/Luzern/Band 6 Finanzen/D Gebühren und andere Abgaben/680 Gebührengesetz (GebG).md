@@ -4,7 +4,7 @@ nr: "680"
 title: "Gebührengesetz"
 short: "GebG"
 link: "https://srl.lu.ch/app/de/texts_of_law/680"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1993-09-14"
 in_force_since: "1994-01-01"
@@ -109,7 +109,9 @@ Weitere Kriterien
 
 ### 2 Sie kann regeln, dass für besonders umfangreiche und zeitraubende Geschäfte die Gebühr bis zum Anderthalbfachen des Maximalansatzes erhöht wird.
 
-### 3 Für Leistungen, zu denen das Gemeinwesen gesetzlich nicht verpflichtet ist, können die Gebühren nach den Honoraransätzen der Berufsverbände oder privater Fachleute bemessen werden.
+### 3 Für Leistungen, zu denen das Gemeinwesen gesetzlich nicht verpflichtet ist, können die Gebühren nach den
+
+## Honoraransätzen der Berufsverbände oder privater Fachleute bemessen werden.
 
 ## III. Gebührenordnungen
 
@@ -153,9 +155,7 @@ Grundsatz der Erhebung
 
 Gebührenpflichtige Person
 
-### 1 Zur Zahlung der Gebühren und Auslagen ist verpflichtet, wer eine Amtshandlung veranlasst oder eine
-
-## öffentliche Einrichtung benützt.
+### 1 Zur Zahlung der Gebühren und Auslagen ist verpflichtet, wer eine Amtshandlung veranlasst oder eine öffentliche Einrichtung benützt. 
 
 ### 2 Mehrere Personen, die gemeinsam handeln, haften für Gebühren und Auslagen solidarisch, soweit keine andere Regelung besteht.
 
@@ -193,7 +193,9 @@ Fälligkeit und Mahnung
 
 Verzugszins
 
-### 1 Ab Zustellung der Mahnung sind Gebühren und Auslagen zu verzinsen. Wird ein beschwerdefähiger Entscheid verlangt, eine Einsprache oder eine Verwaltungsgerichtsbeschwerde eingelegt, hemmt dies den Zinsenlauf nicht.
+### 1 Ab Zustellung der Mahnung sind Gebühren und Auslagen zu verzinsen. Wird ein beschwerdefähiger Entscheid verlangt, eine Einsprache oder eine Verwaltungsgerichtsbeschwerde eingelegt, hemmt dies den
+
+## Zinsenlauf nicht.
 
 ### 2 Bei geringeren Beträgen kann auf die Erhebung von Verzugszinsen verzichtet werden.
 
@@ -281,7 +283,9 @@ Rechtsmittel
 
 ### 1 Gegen Entscheide im Sinn des § 26 kann innert 30 Tagen seit Zustellung Einsprache erhoben werden.
 
-### 2 Gegen Einspracheentscheide ist die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht die Ermessenskontrolle zu.
+### 2 Gegen Einspracheentscheide ist die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht
+
+## steht die Ermessenskontrolle zu.
 
 ## VI. Strafbestimmungen
 
@@ -289,9 +293,7 @@ Rechtsmittel
 
 Gebührenhinterziehung
 
-### 1 Wer als gebührenpflichtige Person vorsätzlich oder fahrlässig bewirkt, dass keine oder eine zu niedrige
-
-## Gebühr erhoben wird, namentlich durch Verletzung der ihr obliegenden Mitwirkungspflichten, durch Verschweigen von Tatsachen oder durch unrichtige Angaben, hat nebst der Nachzahlung der vorenthaltenen Gebühr samt Zinsen eine Strafgebühr entsprechend dem Verschulden zu entrichten.
+### 1 Wer als gebührenpflichtige Person vorsätzlich oder fahrlässig bewirkt, dass keine oder eine zu niedrige Gebühr erhoben wird, namentlich durch Verletzung der ihr obliegenden Mitwirkungspflichten, durch Verschweigen von Tatsachen oder durch unrichtige Angaben, hat nebst der Nachzahlung der vorenthaltenen Gebühr samt Zinsen eine Strafgebühr entsprechend dem Verschulden zu entrichten.
 
 ### 2 In der Regel beträgt die Strafgebühr das Einfache der hinterzogenen Gebühr. Sie kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem Verschulden bis auf das Dreifache erhöht werden. Im Übrigen gelten für die Bemessung der Strafgebühr sinngemäss die Artikel 34 f. und 103 ff. des Strafgesetzbuches 3 . 3a 
 
@@ -305,7 +307,7 @@ Gebührenhinterziehung
 
 Zuständigkeit und Verfahren
 
-### 1 Das Verfahren wegen Hinterziehung kantonaler Gebühren ist durch das Finanzdepartement einzuleiten, das Verfahren wegen Hinterziehung kommunaler Gebühren durch den Gemeinderat.
+### 1 Das Verfahren wegen Hinterziehung kantonaler Gebühren ist durch das Finanzdepartement einzuleiten, das Verfahren wegen Hinterziehung kommunaler Gebühren durch die Gemeinde. 3b 
 
 ### 2 Die Einleitung des Verfahrens ist der betroffenen Person schriftlich zu eröffnen. Das rechtliche Gehör ist ihr einzuräumen. Die betroffene Person kann verlangen, dass sie zur Tat einvernommen wird.
 
@@ -363,6 +365,8 @@ Inkrafttreten
 
 3a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
+3b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 4 SRL Nr. 40
 
 5 G XIII 154 (SRL Nr. 680)
@@ -376,3 +380,6 @@ Inkrafttreten
 | 1. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 28 | geändert |
 
 ordnung, Änderung
+
+| 2. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | § 29 | geändert |
+|---|---|---|---|---|---|---|

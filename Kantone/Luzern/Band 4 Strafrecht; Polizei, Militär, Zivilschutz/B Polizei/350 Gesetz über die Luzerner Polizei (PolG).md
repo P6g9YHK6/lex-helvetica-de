@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -17,7 +17,7 @@ source_format: "pdf"
 
 ## Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf § 68<sup>quater</sup> der Staatsverfassung vom 29. Januar 1875 1 ,
+## gestützt auf § 68quater der Staatsverfassung vom 29. Januar 1875 1 ,
 
 ## nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997 2 ,
 
@@ -51,7 +51,9 @@ Zusammenarbeit
 
 ### 1 Die Kantonspolizei arbeitet mit den Gemeinden sowie den Polizeiorganen der andern Kantone, des Bundes und des Auslands zusammen.
 
-### 2 Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978 4 , soweit keine besonderen Regelungen bestehen.
+### 2 Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978 4 , soweit keine besonderen
+
+## Regelungen bestehen.
 
 ### 3 Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Grossen Rates und der Stimmberechtigten –, mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein gemeinsames Polizeikorps zu schaffen.
 
@@ -97,7 +99,7 @@ Polizeiliche Daten
 
 ## k. zivilrechtliche Handlungsfähigkeit,
 
-## l. Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder, 5a
+## l. Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder, 6
 
 ## m. Name des Arbeitgebers oder der Arbeitgeberin.
 
@@ -137,15 +139,15 @@ Störerprinzip
 
 ### 3 Vorbehalten bleiben anderslautende gesetzliche Bestimmungen.
 
-§ 7                                               Polizeilicher Notstand
+#### § 7 <a id="art-7"></a>
+
+Polizeilicher Notstand
 
 ## Polizeiliches Handeln kann sich gegen andere Personen richten, wenn
 
 ## a. eine schwere Störung oder eine unmittelbare erhebliche Gefahr abzuwehren ist, und
 
-## b. Massnahmen gegen die pflichtigen Personen gemäss § 6 nicht rechtzeitig möglich oder
-
-## erfolgversprechend sind und
+## b. Massnahmen gegen die pflichtigen Personen gemäss § 6 nicht rechtzeitig möglich oder erfolgversprechend sind und
 
 ## c. es den betroffenen Personen zumutbar ist.
 
@@ -209,7 +211,7 @@ Erkennungsdienstliche Behandlung
 
 ## a. an Personen, deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt,
 
-## b. an Personen, die wegen eines Verbrechens oder Vergehens zu einer unbedingt zu vollziehenden Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende sichernde Massnahme gemäss Strafgesetzbuch verhängt wurde, 5b 
+## b. an Personen, die wegen eines Verbrechens oder Vergehens zu einer unbedingt zu vollziehenden Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende sichernde Massnahme gemäss Strafgesetzbuch verhängt wurde, 7 
 
 ## c. an Personen, die wegen eines Vergehens oder Verbrechens festgenommen oder verhaftet wurden,
 
@@ -325,7 +327,9 @@ Gebrauch der Schusswaffe
 
 ## d. zur Befreiung von Geiseln,
 
-## e. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die für die Allgemeinheit wegen ihres Schadenpotentials eine besondere Gefahr darstellen.
+## e. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an
+
+## Einrichtungen, die für die Allgemeinheit wegen ihres Schadenpotentials eine besondere Gefahr darstellen.
 
 ### 3 Dem Einsatz der Schusswaffe hat eine deutliche Warnung voranzugehen, wenn dies die Umstände zulassen.
 
@@ -345,13 +349,7 @@ Gemeinden ohne eigene Gemeindepolizei
 
 ### 1 Die Gemeinden können die Kantonspolizei für gemeindepolizeiliche Belange wie die Regelung des örtlichen und des ruhenden Verkehrs, die Verkehrs- und Sicherheitspolizei bei Veranstaltungen in der Gemeinde sowie die Ausführung von Aufträgen der Verwaltungsorgane der Gemeinde in Anspruch nehmen.
 
-### 2 Als Entschädigung haben die Gemeinden
-
-## a. der Kantonspolizei die notwendigen möblierten Postenlokalitäten einschliesslich deren Heizung, Beleuchtung und Reinigung zur Verfügung zu stellen. Die dadurch entstehenden Kosten sind durch die Gemeinden des Postenkreises im Verhältnis ihrer Einwohnerzahl zu tragen. Neu anzuschaffende Einrichtungsgegenstände gehen zu Lasten des Kantons;
-
-## b. dem Kanton jährlich einen Betrag von 8 Franken je Einwohnerin und Einwohner zu vergüten; massgebend ist die Einwohnerzahl am Ende des Vorjahres.
-
-### 3 Der Regierungsrat kann den Betrag gemäss Absatz 2b periodisch der Teuerung anpassen.
+## Absätze 2 und 3 8
 
 ## IV. Organisation und dienstrechtliche Vorschriften
 
@@ -433,7 +431,7 @@ Rechte und Pflichten
 
 ### 2 Wer gewerbsmässig Bewachungsaufträge ausführt, ist unter Vorbehalt des Zeugnisverweigerungsrechts gemäss den Bestimmungen der Strafprozessordnung zur Zusammenarbeit mit der Kantonspolizei verpflichtet.
 
-### 3 Wer ohne Bewilligung gewerbsmässig Bewachungsaufträge ausführt oder den in den Auflagen zur Bewilligung festgehaltenen Pflichten nicht nachkommt, wird, auch bei fahrlässiger Begehung, mit Busse bestraft. 5c 
+### 3 Wer ohne Bewilligung gewerbsmässig Bewachungsaufträge ausführt oder den in den Auflagen zur Bewilligung festgehaltenen Pflichten nicht nachkommt, wird, auch bei fahrlässiger Begehung, mit Busse bestraft. 9 
 
 ## VII. Gebühren
 
@@ -441,7 +439,7 @@ Rechte und Pflichten
 
 ### 1 Die Kantonspolizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September
 
-### 1993 6 .
+### 1993 10 .
 
 ### 2 Insbesondere kann sie
 
@@ -463,15 +461,15 @@ Rechte und Pflichten
 
 Aufhebung eines Erlasses
 
-## Das Gesetz über die Kantonspolizei vom 1. Dezember 1969 7 wird aufgehoben.
+## Das Gesetz über die Kantonspolizei vom 1. Dezember 1969 11 wird aufgehoben.
 
 ### § 35 <a id="art-35"></a>
 
 Inkrafttreten
 
-### 1 Der Regierungsrat bestimmt das Inkrafttreten. 8
+### 1 Der Regierungsrat bestimmt das Inkrafttreten. 12
 
-### 2 Das Gesetz unterliegt dem fakultativen Referendum. 9
+### 2 Das Gesetz unterliegt dem fakultativen Referendum. 13
 
 ## Luzern, 27. Januar 1998
 
@@ -493,19 +491,21 @@ Inkrafttreten
 
 5 Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).
 
-5a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+6 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 
-5b Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+7 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-5c Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+8 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-6 SRL Nr. 680
+9 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-7 G XVII 553 (SRL Nr. 350)
+10 SRL Nr. 680
 
-8 Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und 23 und der §§ 29–31, die er auf den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August 1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden.
+11 G XVII 553 (SRL Nr. 350)
 
-9 Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759). Tabelle der Änderungen des Gesetzes über die Kantonspolizei vom 27. Januar 1998 (G 1998 233)
+12 Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und 23 und der §§ 29–31, die er auf den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August 1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden.
+
+13 Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759). Tabelle der Änderungen des Gesetzes über die Kantonspolizei vom 27. Januar 1998 (G 1998 233)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -518,3 +518,4 @@ ordnung, Änderung
 
 | 3. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 4a | geändert |
 |---|---|---|---|---|---|---|
+| 4. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 23 | geändert |

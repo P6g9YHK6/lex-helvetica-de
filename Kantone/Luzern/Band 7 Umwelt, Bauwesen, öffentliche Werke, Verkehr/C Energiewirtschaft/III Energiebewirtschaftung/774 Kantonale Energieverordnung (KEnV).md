@@ -4,7 +4,7 @@ nr: "774"
 title: "Kantonale Energieverordnung"
 short: "KEnV"
 link: "https://srl.lu.ch/app/de/texts_of_law/774"
-version_date: "2004-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2018-09-25"
 in_force_since: "2004-07-01"
@@ -51,9 +51,9 @@ Grundsätze
 
 ### 1 Energieverluste von beheizten, gekühlten oder klimatisierten Gebäuden und Räumen sind, soweit technisch möglich, durch eine gute Wärmedämmung und geringe Luftdurchlässigkeit der Gebäudehülle zu vermeiden.
 
-### 2 Bei Heizungs-, Lüftungs-, Klima- und Warmwasserbereitungsanlagen und bei gewerblichen und industriellen Kühlanlagen sind die Erzeugungs-, Speicher- und Verteil-verluste, soweit technisch möglich, geringzuhalten. Zudem ist der Verbrauch von elektrischer Energie durch die Wahl sparsamer Apparate und Verfahren und durch Anwendung geeigneter Steuer- und Regelkonzepte, soweit technisch möglich,
+### 2 Bei Heizungs-, Lüftungs-, Klima- und Warmwasserbereitungsanlagen und bei gewerblichen und industriellen Kühlanlagen sind die Erzeugungs-, Speicher- und Verteil-verluste, soweit technisch möglich, geringzuhalten. Zudem ist der Verbrauch von elektrischer Energie durch die Wahl sparsamer Apparate und
 
-## tiefzuhalten.
+## Verfahren und durch Anwendung geeigneter Steuer- und Regelkonzepte, soweit technisch möglich, tiefzuhalten.
 
 ### 3 Haustechnische Anlagen sind fachgerecht zu warten und zu betreiben.
 
@@ -79,7 +79,7 @@ Anerkannte Regeln der Technik
 
 Grobanalysen
 
-### 1 Der Gemeinderat ordnet die Erstellung der Grobanalysen gemäss § 10 Absatz 1 des Energiegesetzes an.
+### 1 Die Gemeinde ordnet die Erstellung der Grobanalysen gemäss § 10 Absatz 1 des Energiegesetzes an. 5a
 
 ### 2 Die ermittelte Energiekennzahl und die ermittelte installierte spezifische Heizleistung sind auf einem amtlichen Formular festzuhalten.
 
@@ -215,7 +215,9 @@ Warmwasserverteilung
 
 Wärmedämmung haustechnischer Anlagen
 
-### 1 In Neubauten sind Heizleitungen in unbeheizten Räumen, erdverlegte Heizleitungen, Warmwasserverteil- und Zirkulationsleitungen und ihre Armaturen gegen Wärmeverluste zu dämmen. Massgebend sind die Minimalanforderungen gemäss Anhang 4 dieser Verordnung.
+### 1 In Neubauten sind Heizleitungen in unbeheizten Räumen, erdverlegte Heizleitungen, Warmwasserverteil- und Zirkulationsleitungen und ihre Armaturen gegen Wärmeverluste zu dämmen. Massgebend sind die
+
+## Minimalanforderungen gemäss Anhang 4 dieser Verordnung.
 
 ### 2 In bestehenden Bauten sind frei zugängliche Leitungen und Armaturen beim Ersatz des Wärmeerzeugers den Anforderungen gemäss Absatz 1 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
 
@@ -225,7 +227,7 @@ Wärmedämmung haustechnischer Anlagen
 
 Kühlräume
 
-### 1 Bei Kühl- und Tiefkühlräumen mit einem Nutzvolumen von mehr als 5 m<sup>3</sup>, die auf weniger als + 8°C gekühlt werden, ist der Wärmeschutz so vorzusehen, dass der mittlere Wärmefluss durch die den Kühlraum begrenzenden Bauteile 5 W/m<sup>2</sup> nicht übersteigt. Für die Berechnung des Wärmeflusses wird von der Auslegungstemperatur des Kühlraums einerseits und den folgenden Temperaturen andererseits ausgegangen:
+### 1 Bei Kühl- und Tiefkühlräumen mit einem Nutzvolumen von mehr als 5 m 3, die auf weniger als + 8°C gekühlt werden, ist der Wärmeschutz so vorzusehen, dass der mittlere Wärmefluss durch die den Kühlraum begrenzenden Bauteile 5 W/m2 nicht übersteigt. Für die Berechnung des Wärmeflusses wird von der Auslegungstemperatur des Kühlraums einerseits und den folgenden Temperaturen andererseits ausgegangen:
 
 ## a. Beheizte Räume und Hallen: Auslegungstemperatur für Beheizung
 
@@ -235,11 +237,11 @@ Kühlräume
 
 ## Räume und Hallen: 10°C
 
-## Bei Kühl- und Tiefkühlräumen mit weniger als 30 m <sup>3</sup> Nutzvolumen entbindet die Einhaltung eines mittleren k-Wertes von k < 0,15 W/m<sup>2</sup> K von diesen Wärmefluss-Anforderungen.
+## Bei Kühl- und Tiefkühlräumen mit weniger als 30 m3 Nutzvolumen entbindet die Einhaltung eines mittleren k-Wertes von k < 0,15 W/m2 K von diesen Wärmefluss-Anforderungen.
 
 ### 2 Die bei der Kälteerzeugung anfallende Abwärme ist auszunützen, sofern eine Verwendungsmöglichkeit vorhanden ist.
 
-### 3 Bestehende Kühlräume und Kälteerzeugungsanlagen sind gemäss den Vorschriften der Absätze 1 und 2 anzupassen, wenn sie wesentlich geändert oder erneuert werden. Änderungen und Erneuerungen sind vor ihrer Ausführung dem Gemeinderat zu melden. Ein Verstoss gegen die Meldepflicht ist strafbar gemäss § 25 des Energiegesetzes.
+### 3 Bestehende Kühlräume und Kälteerzeugungsanlagen sind gemäss den Vorschriften der Absätze 1 und 2 anzupassen, wenn sie wesentlich geändert oder erneuert werden. Änderungen und Erneuerungen sind vor ihrer Ausführung der Gemeinde zu melden. Ein Verstoss gegen die Meldepflicht ist strafbar gemäss § 25 des Energiegesetzes. 12a 
 
 ### 3. Raumklima
 
@@ -247,9 +249,7 @@ Kühlräume
 
 Klima- und Lüftungsanlagen
 
-### 1 Klima- und Lüftungsanlagen bedürfen einer Bewilligung. Der Bedarfsnachweis ist im Sinn von § 12 Absatz
-
-### 2 des Energiegesetzes zu erbringen, wenn beim Bauvorhaben
+### 1 Klima- und Lüftungsanlagen bedürfen einer Bewilligung. Der Bedarfsnachweis ist im Sinn von § 12 Absatz 2 des Energiegesetzes zu erbringen, wenn beim Bauvorhaben
 
 ## a. die gesamte installierte Lufterhitzerleistung 20 kW übersteigt,
 
@@ -261,9 +261,7 @@ Klima- und Lüftungsanlagen
 
 ### 2 Es sind optimierte Wärmerückgewinnungsanlagen mit einem minimalen Wirkungsgrad von 50 Prozent einzubauen.
 
-### 3 Die Raumlufttemperaturen in klimatisierten Räumen mit mechanischer Kühlung sind gemäss Anhang 1
-
-## dieser Verordnung auszulegen.
+### 3 Die Raumlufttemperaturen in klimatisierten Räumen mit mechanischer Kühlung sind gemäss Anhang 1 dieser Verordnung auszulegen.
 
 ### 4 Die Betriebszeit der Anlage ist durch eine geeignete Steuerung auf das unbedingt Erforderliche zu beschränken.
 
@@ -275,7 +273,7 @@ Klima- und Lüftungsanlagen
 
 ### 8 Die einzelnen Teilanlagen sind mit Betriebsstundenzählern für jede Stufe auszurüsten.
 
-### 9 Lüftungsanlagen mit einem Gesamtluftvolumen unter 1500 m<sup>3</sup>/h bedürfen keiner Bewilligung. Sie sind vor ihrer Ausführung mit einem amtlichen Formular der Gemeinde zu melden. 13 
+### 9 Lüftungsanlagen mit einem Gesamtluftvolumen unter 1500 m3/h bedürfen keiner Bewilligung. Sie sind vor ihrer Ausführung mit einem amtlichen Formular der Gemeinde zu melden. 13 
 
 #### § 19 <a id="art-19"></a>
 
@@ -287,15 +285,13 @@ Entlüftungsanlagen
 
 ### 3 Zentrale Dachventilatoren mit Absaugung über ungesteuerte Tellerventile sind bei Neu- und Umbauten nicht zulässig.
 
-### 4 Bei Dauerabluftströmen über 2000 m<sup>3</sup>/h ist eine kontrollierte Zuführung der Ersatzluft mit Wärmerückgewinnung vorzusehen.
+### 4 Bei Dauerabluftströmen über 2000 m3/h ist eine kontrollierte Zuführung der Ersatzluft mit Wärmerückgewinnung vorzusehen.
 
 ### 4. Verbrauchsabhängige Wärmekostenverteilung
 
 § 20 14         Grundsätze
 
-### 1 In zentral beheizten Neubauten mit mehr als sechs Wärmebezügern sind die Kosten des Energieverbrauchs
-
-## für Heizung und Warmwasser unter Berücksichtigung des tatsächlichen Verbrauchs auf die einzelnen Bezüger zu verteilen.
+### 1 In zentral beheizten Neubauten mit mehr als sechs Wärmebezügern sind die Kosten des Energieverbrauchs für Heizung und Warmwasser unter Berücksichtigung des tatsächlichen Verbrauchs auf die einzelnen Bezüger zu verteilen.
 
 ### 2 Ist die räumliche Aufteilung von Neubauten noch unklar, ist pro Stockwerk oder pro mögliche Nutzzone mindestens eine Wärmemessung einzurichten.
 
@@ -315,11 +311,11 @@ Ausrüstung
 
 ## d. integrale Wärmeregelungs-, Verteil- und Messsysteme.
 
-### 3 Bei Flächenheizungen (Boden- und Deckenheizungen) in Neubauten darf der k-Wert in den Zwischendecken höchstens 0,80 W/m<sup>2</sup> K, in Decken über unbeheizten Räumen höchstens 0,30 W/m <sup>2</sup> K und in Böden und Decken gegen Aussenluft höchstens 0,30 W/m<sup>2</sup> K betragen. 15 
+### 3 Bei Flächenheizungen (Boden- und Deckenheizungen) in Neubauten darf der k-Wert in den Zwischendecken höchstens 0,80 W/m2 K, in Decken über unbeheizten Räumen höchstens 0,30 W/m 2 K und in Böden und Decken gegen Aussenluft höchstens 0,30 W/m2 K betragen. 15 
 
 § 22 16         Ausnahmen
 
-## Die Dienststelle Umwelt und Energie bewilligt auf Gesuch hin Ausnahmen von der Ausrüstungspflicht, wenn der Grenzwert des Heizwärmebedarfs H<sup>g</sup> für Neubauten um mindestens 40 Prozent unterschritten ist oder wenn die spezifische Wärmeerzeugerleistung höchstens 20 W/m<sup>2</sup> Energiebezugsfläche beträgt.
+## Die Dienststelle Umwelt und Energie bewilligt auf Gesuch hin Ausnahmen von der Ausrüstungspflicht, wenn der Grenzwert des Heizwärmebedarfs H<sup>g</sup> für Neubauten um mindestens 40 Prozent unterschritten ist oder wenn die spezifische Wärmeerzeugerleistung höchstens 20 W/m2 Energiebezugsfläche beträgt.
 
 ### § 23 <a id="art-23"></a>
 
@@ -381,9 +377,7 @@ Beiträge an Energieforschung und Energienutzung
 
 Pflichten des Empfängers
 
-## Die Empfänger der Beiträge sind zur Zusammenarbeit mit dem Kanton verpflichtet. Insbesondere haben sie
-
-## Einblick in den Stand und die Ergebnisse der Untersuchungen zu gewähren.
+## Die Empfänger der Beiträge sind zur Zusammenarbeit mit dem Kanton verpflichtet. Insbesondere haben sie Einblick in den Stand und die Ergebnisse der Untersuchungen zu gewähren.
 
 ## IV. Schlussbestimmungen
 
@@ -419,6 +413,8 @@ Inkrafttreten
 
 5 SRL Nr. 773. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+5a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 6 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 
 7 SR 814.318.142.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
@@ -432,6 +428,8 @@ Inkrafttreten
 11 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
 
 12 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489), wurde Absatz 2 aufgehoben. Der bisherige Absatz 3 wurde zu Absatz 2.
+
+12a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 13 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
 
@@ -493,13 +491,23 @@ Zwischengrössen können linear interpoliert werden. Anhang 3
 
 Gaswärmeerzeuger
 
-| QN bis 12 kW | > 85% | < 3% | > 87,5% |
-|---|---|---|---|
-| 12 bis 1200 kW | > 83,5 + 1,5 log | < 4–log QN% | > 85,5 + 2 log |
-| QN% | QN% |
-| über1200 kW | > 88% | < 1%1 | > 91,5% |
-| Umlaufwärmeerzeuger | Bedingungen gleich wie Gaswärmeerzeuger |
+| > 85% | < 3% | > 87,5% |
+|---|---|---|
+
+Q<sup>N</sup> bis 12 kW
+
+| > 83,5 + 1,5 log | < 4–log QN% | > 85,5 + 2 log |
+|---|---|---|
+
+12 bis 1200 kW Q<sup>N</sup>% Q<sup>N</sup>%
+
+| > 88% | < 1%1 | > 91,5% |
+|---|---|---|
+
+über1200 kW Umlaufwärmeerzeuger Bedingungen gleich wie Gaswärmeerzeuger
+
 | Heizöfen, Heizstrah | – | – | – |
+|---|---|---|---|
 
 ler, Lufterhitzer
 
@@ -516,7 +524,8 @@ t<sup>WT</sup>
 | Benennung | Wasserwärmer | max. Bereitschafts | Feuerungstechnischer |
 |---|---|---|---|
 | Wirkungsgrad in % 1 verluste in % 1 | Wirkungsgrad in % |
-| Direkt befeuerte | > 85 | siehe Tabelle 3 | > 88 |
+| > 85 | > 88 |
+| Direkt befeuerte | siehe Tabelle 3 |
 
 Speicher-Wassererwärmer t<sup>WT</sup>= 60°C max. Speicherinhalt = 400 l, ausgenommen sind Kondensations-Speicher-Wassererwärmer
 
@@ -524,14 +533,20 @@ Speicher-Wassererwärmer t<sup>WT</sup>= 60°C max. Speicherinhalt = 400 l, ausg
 |---|---|---|---|
 | erwärmer (SIA 385) | Zündflamme |
 | QN ? 30 kW | siehe 2 |
-| QN > 30 kW | > 83,5 + 1,5 log | < 4–log QN | > 85,5 + 2 log |
+| > 83,5 + 1,5 log | < 4–log QN | > 85,5 + 2 log |
+
+Q<sup>N</sup> > 30 kW
+
 | tWE = 60°C | QN | QN |
+|---|---|---|
 
 Q<sup>N</sup> = Nennleistung des Gerätes in kW t<sup>WE</sup>= Speicher-Wassertemperatur
 
 <sup>1</sup> Diese Werte werden durch die Typenprüfung des SVGW ermittelt
 
-<sup>2</sup> Leistung der Zündflamme für Durchfluss-Wassererwärmer max. 100 Watt; ausgenommen sind Geräte, die mit Flüssiggas betrieben werden
+<sup>2</sup> Leistung der Zündflamme für Durchfluss-Wassererwärmer max. 100 Watt;
+
+ausgenommen sind Geräte, die mit Flüssiggas betrieben werden
 
 3\. Maximal zulässige Bereitschaftsverluste für direkt befeuerte Gas-Speicher- Wasserermärmer mit atmosphärischen Brennern
 
@@ -541,12 +556,16 @@ Randbedingungen: Speicher-Wassertemperatur 60°C, Raumlufttemperatur 20°C, ohne
 |---|---|---|---|---|---|
 | Max. Energieverluste in Wh pro 24 Std. | 2110 | 3380 | 4490 | 5690 | 7180 |
 
-Speicherinhalt in Litern, gültig für Kondensations–
+Speicherinhalt in Litern,
+
+gültig für Kondensations–
 
 | Speicher-Wassererwärmer | 30 | 80 | 130 | 190 280 | 340 400 500 |
 |---|---|---|---|---|---|
 
-Maximale Energieverluste in Wh pro 24 Stunden 2110 3380 4490 5690 7180 7990 8780 9720 10 400 10 900
+Maximale Energieverluste
+
+in Wh pro 24 Stunden 2110 3380 4490 5690 7180 7990 8780 9720 10 400 10 900
 
 Zwischengrössen sind linear zu interpolieren. Die Bereitschaftsverluste für indirekt befeuerte Speicher-Wassererwärmer richten sich nach Anhang 5 Tabelle 1. Anhang 4
 
@@ -558,14 +577,19 @@ Die Wärmedämmung ist möglichst durchgehend anzubringen. Armaturen sind ebenfa
 
 NW 10 15 20 25 32 40 50 65 80 100 125 150 175 200
 
-| Zoll | 3/8“ ½“ ¾“ 1“ | 5/4“ 1½“ 2“ 2½“ 3“ 4“ 5“ 6“ 7“ | 8“ |
-|---|---|---|---|
+<sup>3</sup> /<sup>8</sup>“ ½“ ¾“ 1“ <sup>5</sup>/<sup>4</sup>“ 1½“ 2“ 2½“ 3“ 4“ 5“ 6“ 7“ Zoll 8“
+
 | Temp.- | Betriebs- | Minimale Dämmstärke in mm |
+|---|---|---|
 | Differ. | Stunden |
 | K | h/a |
 | < 40 | < 6000 | 30 30 40 40 40 40 50 50 50 60 80 80 | 80 80 |
 | > 6000 | 40 40 40 50 50 50 60 60 60 60 80 80 | 80 80 |
-| 40–80 | < 6000 | 40 40 40 50 50 50 60 60 60 80 80 80 | 80 80 |
+
+< 6000
+
+| 40–80 | 40 40 40 50 50 50 60 60 60 80 80 80 | 80 80 |
+|---|---|---|
 | > 6000 | 50 50 50 60 60 60 60 80 80 80 80 100 100 100 |
 | > 80 | < 6000 | 40 50 50 60 60 60 60 80 80 80 80 100 100 100 |
 | > 6000 | 60 60 60 60 80 80 80 100 100 100 100 120 120 120 |
@@ -574,16 +598,20 @@ NW 10 15 20 25 32 40 50 65 80 100 125 150 175 200
 
 NW 10 15 20 25 32 40 50 65 80 100 125 150 175 200
 
-| Zoll | 3/8“ ½“ ¾“ 1“ | 5/4“ 1½“ 2“ 2½“ 3“ | 4“ 5“ 6“ 7“ | 8“ |
-|---|---|---|---|---|
+<sup>3</sup> /<sup>8</sup>“ ½“ ¾“ 1“ <sup>5</sup>/<sup>4</sup>“ 1½“ 2“ 2½“ 3“
+
+| Zoll | 4“ 5“ 6“ 7“ | 8“ |
+|---|---|---|
 | Temp.- | Betriebs- | Minimale Dämmstärke in mm |
 | Differ. | Stunden |
 | K | h/a |
 | < 40 | < 6000 | 30 30 40 40 40 40 50 60 60 80 80 100 100 100 |
 | > 6000 | 40 40 40 50 50 50 60 60 60 80 80  80 100 100 |
-| 40–80 | < 6000 | 40 40 50 50 50 60 60 60 60 80 80  80 100 100 |
-| > 6000 | 50 50 60 60 60 60 60 80 80 80 80 100 100 100 |
+
+< 6000 40–80 40 40 50 50 50 60 60 60 60 80 80  80 100 100 > 6000 50 50 60 60 60 60 60 80 80 80 80 100 100 100
+
 | > 80 | < 6000 | 50 50 60 60 60 60 60 80 80 80 80 100 100 100 |
+|---|---|---|
 | > 6000 | 60 60 60 60 80 80 80 100 100 100 100 120 120 120 |
 
 Werden Wärmedämmstoffe mit einer Wärmeleitfähigkeit (λ) von über 0,045 W/mK (bei 50°C Mitteltemperatur) eingesetzt, ist die minimale Dämmstärke auf gleiche Wärmedämmeigenschaften umzurechnen oder sind mindestens folgende Zuschläge auf die Dämmstärke vorzunehmen:
@@ -598,7 +626,9 @@ Zuschlag in Prozenten λ = 0,046–0,055 + 25% λ = 0,056–0,066 + 50%
 
 Minimale, allseitige Dicke der Dämmschicht bei einer Wärmeleitfähigkeit von λ 50°C = 0,04 W/mK
 
-Bis und mit 400 l Speicherinhalt Bis und mit 2000 l Speicherinhalt Über 2000 l Speicherinhalt
+Bis und mit 400 l Speicherinhalt Bis und mit 2000 l Speicherinhalt Über 2000 l Speicherin-
+
+halt
 
 | 100 mm | 120mm | 160mm |
 |---|---|---|
@@ -613,7 +643,11 @@ Speicherinhalt
 |---|---|---|---|---|---|
 | Wh pro 24 Stunden | 780 912 1250 1870 2500 3000 3250 3500 3760 4020 4200 |
 
-Speicherinhalt in Litern 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 Wh pro 24 Stunden 4370 4500 4610 4680 4730 4760 4790 4820 4850 4880 4900
+Speicherinhalt
+
+in Litern 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000
+
+Wh pro 24 Stunden 4370 4500 4610 4680 4730 4760 4790 4820 4850 4880 4900
 
 Zwischengrössen sind linear zu interpolieren. Bei abweichenden Werten der Wärmeleitkoeffizienten ist die minimale Dämmstoffdicke auf gleiche Wärmedämmeigenschaften umzurechnen. Die für die Umrechnung einzusetzenden, temperaturabhängigen Wärmeleitkoeffizienten sind durch ein Prüfzeugnis einer staatlich anerkannten Prüfstelle nachzuweisen Tabelle der Änderungen der Energieverordnung vom 11. Dezember 1990 (G 1990 620)
 
@@ -643,3 +677,4 @@ und Wasserversorgungsverordnung
 
 | 5. | Änderung | 6. 7. 04 | — | G 2004 363 | § 22 | geändert |
 |---|---|---|---|---|---|---|
+| 6. | Änderung | 11. 12. 07 | — | G 2007 445 | §§ 4, 17 | geändert |

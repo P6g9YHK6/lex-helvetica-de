@@ -4,246 +4,525 @@ nr: "894"
 title: "Gesetz über soziale Einrichtungen"
 short: "SEG"
 link: "https://srl.lu.ch/app/de/texts_of_law/894"
-version_date: "2003-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2007-03-19"
 in_force_since: "2003-01-01"
 source_format: "pdf"
 ---
 
-# Heimfinanzierungsgesetz
+# Gesetz über soziale Einrichtungen
 
-## vom 16. September 1986*
+## vom 19. März 2007*
 
 ## Der Grosse Rat des Kantons Luzern,
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 7. März 1986 1 ,
+## nach Einsicht in die Botschaft des Regierungsrates vom 29. August 2006 1 ,
 
 ## beschliesst:
 
-## I. Allgemeines
+## I. Allgemeine Bestimmungen
 
 ### § 1 <a id="art-1"></a>
 
-Inhalt
+Zweck
 
-## Das Gesetz regelt die finanziellen Leistungen an die Betriebskosten von Heimen im Sinne von § 2.
+### 1 Dieses Gesetz regelt die Planung, Steuerung, Anerkennung und Finanzierung von sozialen Einrichtungen im Sinn von § 2.
 
-### § 2 <a id="art-2"></a>
+### 2 Es bezweckt die Sicherstellung eines bedarfsgerechten Angebots an sozialen Einrichtungen für die Betreuung, Schulung und Förderung betreuungsbedürftiger Personen im Kanton Luzern unter Berücksichtigung der Grundsätze der Ethik, der Wirtschaftlichkeit, der Wirksamkeit und der Qualität. Angestrebt wird die soziale Integration der betreuungsbedürftigen Personen.
 
-Heime
+#### § 2 <a id="art-2"></a>
 
-## Als Heime im Sinne dieses Gesetzes gelten die vom Regierungsrat anerkannten
+Soziale Einrichtungen
 
-## a. Kinder-, Jugend- und Erziehungsheime sowie heimähnlichen Institutionen, die Aufgaben des zivilrechtlichen Kindesschutzes, des Strafrechts, der Invalidenversicherung und der Jugendhilfe erfüllen,
+### 1 Als soziale Einrichtungen im Sinn dieses Gesetzes gelten die von der Kommission für soziale Einrichtungen anerkannten
 
-## b. Einrichtungen für Erwachsene, die von der Invalidenversicherung als berufliche Eingliederungsstätten, Werkstätten oder Wohnheime für Behinderte anerkannt sind,
+## a. stationären und heimähnlichen Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis zum Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind oder untergebracht worden sind, 
 
-## c. stationären Therapie- und Rehabilitationsangebote im Suchtbereich 2 .
+## b. stationären Einrichtungen sowie Werk-, Beschäftigungs- und Tagesstätten für erwachsene Personen mit Behinderungen,
 
-## II. Behörden und Zuständigkeiten
+## c. stationären Therapie- und Rehabilitationsangebote im Suchtbereich,
+
+## d. Sonderschulinternate.
+
+### 2 Einrichtungen und Bereiche von sozialen Einrichtungen des Straf- und Massnahmenvollzugs für Erwachsene und Jugendliche gemäss der schweizerischen Strafgesetzgebung, Einrichtungen für erwachsene Personen mit Behinderungen, die Leistungen zur beruflichen Eingliederung im Sinn der Artikel 16 und 17 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 2 erbringen, und Einrichtungen für Betagte sowie Spitäler und andere medizinisch geleitete Einrichtungen sind nicht soziale Einrichtungen im Sinn dieses Gesetzes.
+
+## II. Organisation und Zuständigkeiten
 
 ### § 3 <a id="art-3"></a>
 
-Behörden
+Grosser Rat
+
+## Der Grosse Rat nimmt den Planungsbericht über die sozialen Einrichtungen gemäss § 8 zur Kenntnis.
+
+### § 4 <a id="art-4"></a>
+
+Vollzugsbehörden
 
 ### 1 Das Gesetz wird vollzogen durch
 
 ## a. den Regierungsrat,
 
-## b. das Gesundheits- und Sozialdepartement 3 .
+## b. das Gesundheits- und Sozialdepartement,
 
-### 2 Die Einweisungsbefugnisse des Justiz- und Sicherheitsdepartementes 4 beim Massnahmenvollzug, des Bildungs- und Kulturdepartementes 4 im Sonderschulwesen und des Gemeinderates beim zivilrechtlichen Kindesschutz bleiben bestehen. 5 
+## c. die Kommission für soziale Einrichtungen.
 
-#### § 4 <a id="art-4"></a>
+### 2 Vorbehalten bleiben die Einweisungsbefugnisse der zuständigen Behörden im Sonderschulwesen sowie beim Kindesschutz und im Vormundschaftswesen.
+
+#### § 5 <a id="art-5"></a>
 
 Regierungsrat
 
-## Der Regierungsrat
+### 1 Der Regierungsrat
 
-## a. schliesst mit andern Kantonen Vereinbarungen über die Heimfinanzierung und die Zusammenarbeit ab,
+## a. schliesst mit anderen Kantonen Vereinbarungen über die Finanzierung sozialer Einrichtungen ab und bezeichnet die zu deren Vollzug befugten Behörden,
 
-## b. anerkennt die Heime im Kanton, auf die das Gesetz Anwendung findet,
+## b. wählt die Kommission für soziale Einrichtungen und auf Vorschlag der Gemeinden die Gemeindevertretungen; er legt deren Entschädigung fest,
 
-## c. legt die Kostgeldansätze für die Heime im Kanton fest,
+## c. bezeichnet die Schlichtungsstelle.
 
-## d. setzt die Beiträge für die Sonderschulung fest,
+### 2 Nach Anhören der Kommission für soziale Einrichtungen
 
-## e. legt unter Berücksichtigung der Besonderheiten der Heime die Grundsätze für die anrechenbaren Betriebskosten und Betriebsdefizite fest,
+## a. erstellt er den Planungsbericht und unterbreitet ihn dem Grossen Rat zur Kenntnisnahme,
 
-## f. wählt die Koordinationskommission.
+## b. legt er die Kostgeldansätze für die anerkannten Einrichtungen, den Selbstbehalt der Gemeinden und die Kostenbeteiligung der erwachsenen Personen mit Behinderungen im Kanton fest, 
 
-### § 5 <a id="art-5"></a>
+## c. legt er unter Berücksichtigung der Besonderheiten der sozialen Einrichtungen die Grundsätze für die Ermittlung der Betriebskosten und der Leistungspauschalen fest,
+
+## d. bestimmt er die für die Anerkennung der sozialen Einrichtungen massgebenden Qualitätskriterien.
+
+### § 6 <a id="art-6"></a>
 
 Gesundheits- und Sozialdepartement
 
 ## Das Gesundheits- und Sozialdepartement
 
-## a. koordiniert die Heimfinanzierung,
+## a. erarbeitet mit geeigneten sozialen Einrichtungen Leistungsaufträge,
 
-## b. überwacht das Finanz- und Rechnungswesen der Heime,
+## b. schliesst mit den anerkannten sozialen Einrichtungen Leistungsvereinbarungen ab,
 
-## c. berechnet die Sonderschulkosten für Kanton und Gemeinden,
+## c. stellt die Aufsicht über die anerkannten sozialen Einrichtungen sicher, insbesondere über das Finanz-
 
-## d. legt im Einzelfall die anrechenbaren Betriebskosten und Betriebsdefizite fest,
+## und Rechnungswesen sowie über die Qualität der Dienstleistungen,
 
-## e. setzt die Defizitbeiträge fest,
-
-## f. kontrolliert die Kostengutsprachen bei Heimeinweisungen.
-
-### § 6 <a id="art-6"></a>
-
-Koordinationskommission
-
-### 1 Die Koordinationskommission ist ein beratendes Organ des Regierungsrates.
-
-### 2 Sie besteht aus je einem Vertreter des Bildungs- und Kultur-, des Justiz- und Sicherheits-, des Gesundheits- und Sozial- und des Finanzdepartementes sowie aus je zwei Vertretern des Verbandes der Fürsorgebehörden und Bürgergemeinden, des Gemeindeammännerverbandes und der Heimleiterkonferenz des Kantons Luzern.
-
-### 3 Sie nimmt insbesondere Stellung zu
-
-## a. Entwürfen von Vollzugsverordnungen,
-
-## b. Anträgen für die Anerkennung von Heimen,
-
-## c. finanziellen Belangen von grundsätzlicher Bedeutung.
-
-### 4 Sie ist administrativ dem Gesundheits- und Sozialdepartement unterstellt.
-
-## III. Anerkennung
+## d. kontrolliert die Kostenübernahmegarantien bei Eintritten und Einweisungen in anerkannte soziale Einrichtungen.
 
 ### § 7 <a id="art-7"></a>
 
-Voraussetzungen
+Kommission für soziale Einrichtungen
 
-## Die Anerkennung eines Heimes setzt voraus, dass
+### 1 Die Kommission für soziale Einrichtungen
 
-## a. die Aufsicht gemäss den Vorschriften des Bundes und des Kantons sichergestellt ist,
+## a. anerkennt die sozialen Einrichtungen im Kanton, auf die das Gesetz Anwendung findet, und erteilt ihnen die Leistungsaufträge,
 
-## b. ein öffentliches Bedürfnis für die Art der angebotenen Hilfeleistungen besteht,
+## b. entscheidet über allfällige Abänderungen der Leistungsaufträge,
 
-## c. vom Träger alle Anstrengungen zu Eigenleistungen unternommen werden,
+## c. bestimmt bei Fehlen einer Leistungsvereinbarung die Leistungen und die Einzelheiten der Leistungserfüllung,
 
-## d. die zweckentsprechende und wirtschaftliche Verwendung der Mittel gesichert ist,
+## d. erstattet dem Regierungsrat und den Gemeinden jährlich Bericht.
 
-## e. die bevorzugte Aufnahme von Personen aus dem Kanton Luzern gewährleistet wird.
+## e. nimmt Stellung zum Planungsbericht.
+
+### 2 Sie nimmt nach Anhören der sozialen Einrichtungen und der betroffenen Organisationen Stellung
+
+## a. zu Entwürfen von Verordnungen,
+
+## b. zu den Grundsätzen für die Ermittlung der Betriebskosten und der Leistungspauschalen sowie zu den für die Anerkennung der sozialen Einrichtungen massgebenden Qualitätskriterien,
+
+## c. zur Höhe der Kostgeldansätze, des Selbstbehaltes der Gemeinden und der Kostenbeteiligung der erwachsenen Personen mit Behinderungen. 
+
+### 3 Die Kommission besteht aus je vier Vertreterinnen oder Vertretern des Kantons und der Gemeinden. Eine Vertreterin oder ein Vertreter des Kantons führt den Vorsitz und hat den Stichentscheid. Im Übrigen konstituiert sich die Kommission selbst. Sie ist administrativ dem Gesundheits- und Sozialdepartement unterstellt.
+
+## III. Planung und Steuerung
 
 ### § 8 <a id="art-8"></a>
 
-Entzug
+Planungsbericht
 
-## Die Anerkennung wird entzogen, wenn die Voraussetzungen gemäss § 7 nicht mehr erfüllt sind oder die Vorschriften nicht eingehalten werden.
+### 1 Der Regierungsrat erstellt periodisch einen auf mehrere Jahre ausgerichteten Planungsbericht, der alle Bereiche nach § 2 Absatz 1 umfasst und insbesondere das vom Bund vorgeschriebene Konzept zur Förderung der Eingliederung von Personen mit Behinderungen enthält. 
 
-## IV. Kostenregelung
+### 2 Er hört die sozialen Einrichtungen und die betroffenen Organisationen an.
 
-### § 9 <a id="art-9"></a>
+#### § 9 <a id="art-9"></a>
 
-Vergütungen
+Kostenrechnung und Kennzahlen
 
-## Den Heimen werden vergütet:
+### 1 Die anerkannten sozialen Einrichtungen ermitteln ihre Kosten und erfassen ihre Leistungen nach einer
 
-## a. Kostgelder,
+## einheitlichen Methode. Sie führen dazu eine Kostenrechnung und erheben Kennzahlen, welche insbesondere die Grundlage für die Berechnung der Leistungspauschalen sind. 
 
-## b. Kosten der Sonderschulung,
+### 2 Der Regierungsrat regelt die Anforderungen an die Kostenrechnung und die Kennzahlen durch Verordnung.
 
-## c. Betriebsdefizite.
+#### § 10 <a id="art-10"></a>
 
-### § 10 <a id="art-10"></a>
+Leistungsaufträge
 
-Kostgeld
+### 1 Die Kommission für soziale Einrichtungen erteilt geeigneten sozialen Einrichtungen zusammen mit der Anerkennung unter Berücksichtigung des Planungsberichtes einen mehrjährigen Leistungsauftrag. 
 
-### 1 Das Kostgeld ist in der Reihenfolge zu tragen:
-
-## a. von den Eltern (Art. 276 ff. ZGB 6 ),
-
-## b. vom Heimaufenthalter,
-
-## c. von den unterstützungspflichtigen Verwandten (Art. 328 ZGB 6 ),
-
-## d. vom unterstützungspflichtigen Gemeinwesen.
-
-### 2 Sofern eine Behörde eine Heimeinweisung anordnet, sichert sie dem Heim die Bezahlung des Kostgeldes zu und erlässt eine Unterstützungsanzeige an das für die Unterstützung zuständige Gemeinwesen mit Kopie an das Gesundheits- und Sozialdepartement.
-
-### 3 Die einweisende Behörde bezahlt dem Heim das Kostgeld, sofern es nicht von den Kostenpflichtigen gemäss Abs. 1a bis c oder Dritten direkt bezahlt wird.
-
-### 4 Das für die Unterstützung zuständige Gemeinwesen erstattet der einweisenden Behörde das bezahlte Kostgeld und macht den Kostgeldanspruch gegenüber den Kostenpflichtigen gemäss Abs. 1 unter Berücksichtigung ihrer wirtschaftlichen Leistungsfähigkeit geltend.
+### 2 Der Leistungsauftrag umfasst den allgemeinen Auftrag, den Versorgungsauftrag mit den Kernfunktionen der sozialen Einrichtung und die weiteren Leistungen. Dabei sind innovative Angebote zu fördern.
 
 #### § 11 <a id="art-11"></a>
 
-Kosten der Sonderschulung
+Leistungsvereinbarungen
 
-### 1 Als Kosten der Sonderschulung gelten die Kosten für
+### 1 Das Gesundheits- und Sozialdepartement schliesst mit jeder anerkannten sozialen Einrichtung auf der Grundlage des Leistungsauftrages jährlich eine Leistungsvereinbarung ab. Darin werden insbesondere die zu erbringenden Leistungen und die Leistungspauschalen festgelegt. Bei kantonalen Dienststellen tritt das zuständige Departement als dritte Vertragspartei hinzu.
 
-## a. die Sonderschulung Invalider und die Betreuung hilfloser Minderjähriger,
-
-## b. die Sonderschulung erziehungsschwieriger Schüler,
-
-## c. Massnahmen pädagogisch-therapeutischer Art gemäss Art. 19 Abs. 2c Invalidenversicherungsgesetz 7 .
-
-### 2 Diese Kosten werden für alle anerkannten Heime mit interner Sonderschule gesamthaft ermittelt und je zur Hälfte vom Kanton und von den Einwohnergemeinden, in welchen die Schüler ihren Wohnsitz haben, getragen.
+### 2 Kommt zwischen dem Gesundheits- und Sozialdepartement und einer anerkannten sozialen Einrichtung keine Einigung zustande, setzt die Kommission für soziale Einrichtungen die Leistungen und die Einzelheiten der Leistungserfüllung fest.
 
 #### § 12 <a id="art-12"></a>
 
-Defizitbeiträge
+Leistungspauschalen
 
-### 1 Kanton und Bürgergemeinden tragen die Betriebsdefizite der Heime, wobei der Kanton und die Gesamtheit der Bürgergemeinden je die Hälfte übernehmen. Wo keine Bürgergemeinde besteht, ist die Einwohnergemeinde kostenpflichtig.
+### 1 Die Leistungen der anerkannten sozialen Einrichtungen werden über einheitliche, indikationsabhängige Leistungspauschalen abgegolten. 
 
-### 2 Der Defizitanteil der Gemeinden ist auf die einzelnen Gemeinden wie folgt aufzuteilen: 1/<sup>3</sup> nach der Einwohnerzahl und 2/<sup>3</sup> nach der Einwohnerzahl geteilt durch die Summe der Steuerfüsse von Einwohner- und Bürgergemeinde.
+### 2 Der Regierungsrat regelt die Einzelheiten der Berechnung der Leistungspauschalen, insbesondere die Berücksichtigung von Spenden und anderer Leistungen Dritter, von Investitionskosten, Abschreibungen, Betriebsgewinnen, Vorhalteleistungen sowie von Aus- und Weiterbildungskosten des Fachpersonals.
 
-## V. Verfahrensrecht
+#### § 13 <a id="art-13"></a>
 
-### § 13 <a id="art-13"></a>
+Eigenkapital
 
-Rechtsmittel
+### 1 Die anerkannten sozialen Einrichtungen können aus Betriebsgewinnen Eigenkapital in Form von Rücklagen bilden.
 
-### 1 Entscheide des Gesundheits- und Sozialdepartementes können gemäss den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 8 angefochten werden.
+### 2 Sie verfügen im Rahmen ihrer Zweckbestimmung frei über die Rücklagen.
 
-### 2 Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+### 3 Der Regierungsrat regelt das Nähere.
 
-## VI. Schlussbestimmungen
+## IV. Anerkennung
 
 ### § 14 <a id="art-14"></a>
 
+Wirkungen
+
+## Mit der Anerkennung erhält die soziale Einrichtung einen Anspruch auf Leistungsabgeltung nach Massgabe dieses Gesetzes und hat sie die darin festgehaltenen Pflichten zu erfüllen. Sie kann insbesondere zur Zusammenarbeit und Koordination und zur Aufnahme bestimmter Personen sowie zur Bereitstellung von Notfall- und von Ausbildungsplätzen verpflichtet werden.
+
+### § 15 <a id="art-15"></a>
+
+Voraussetzungen und Ausgestaltung
+
+### 1 Die Anerkennung einer sozialen Einrichtung setzt voraus, dass
+
+## a. die Aufsicht gemäss den Vorschriften des Bundes oder des Kantons sichergestellt ist,
+
+## b. aufgrund des Planungsberichtes ein Bedarf für das Leistungsangebot der sozialen Einrichtung besteht,
+
+## c. ein Leistungsauftrag beschlussbereit vorliegt,
+
+## d. die soziale Einrichtung über das nötige Fachpersonal verfügt,
+
+## e. die soziale Einrichtung über geeignete Instrumente zur Entwicklung und Sicherung der Qualität verfügt,
+
+## f. vom Träger alle Anstrengungen zu Eigenleistungen unternommen wurden,
+
+## g. die zweckentsprechende und wirtschaftliche Verwendung der Mittel gesichert ist,
+
+## h. die bevorzugte Aufnahme von Personen aus dem Kanton Luzern gewährleistet wird.
+
+### 2 Die Anerkennung ist zu befristen. Sie kann mit Auflagen und Bedingungen verbunden und nur für Teilbereiche erteilt werden. 
+
+### 3 Gewährung, Verweigerung und Entzug der Anerkennung werden verfügt.
+
+### 4 Vorbehalten bleiben besondere Bestimmungen des Bundes.
+
+#### § 16 <a id="art-16"></a>
+
+Qualitätssicherung
+
+## Der Regierungsrat regelt das Nähere über geeignete Instrumente zur Entwicklung und Sicherung der Qualität, über welche die anerkannten sozialen Einrichtungen verfügen müssen.
+
+### § 17 <a id="art-17"></a>
+
+Aufsicht
+
+### 1 Die zuständige kantonale Behörde begleitet und überwacht die Einhaltung der Leistungsaufträge und - vereinbarungen nach den §§ 10 und 11. Sie wertet die Ergebnisse aus und orientiert die Kommission für soziale Einrichtungen.
+
+### 2 Die anerkannten sozialen Einrichtungen sind verpflichtet, der zuständigen kantonalen Behörde alle erforderlichen Unterlagen bereitzustellen. Die Einzelheiten sind im Leistungsauftrag zu regeln. Der
+
+## zuständigen kantonalen Behörde sind die erforderlichen Auskünfte zu erteilen, und es ist ihr jederzeit Zutritt zu den Räumlichkeiten zu gewähren. 
+
+### § 18 <a id="art-18"></a>
+
+Änderung der Verhältnisse
+
+### 1 Die anerkannten sozialen Einrichtungen haben der zuständigen kantonalen Behörde Änderungen ihrer Organisation und ihres Leistungsangebotes rechtzeitig schriftlich mitzuteilen. Vorkommnisse von besonderer Tragweite sind umgehend zu melden.
+
+### 2 Die zuständige kantonale Behörde prüft, ob eine Anpassung des Leistungsauftrags oder der Leistungsvereinbarung an die geänderten Verhältnisse erforderlich ist, und stellt der Kommission für soziale Einrichtungen oder dem Gesundheits- und Sozialdepartement Antrag. 
+
+#### § 19 <a id="art-19"></a>
+
+Entzug der Anerkennung und Schliessung
+
+### 1 Die Anerkennung wird entzogen, wenn die Voraussetzungen gemäss § 15 nicht mehr erfüllt sind oder wenn wiederholt oder schwerwiegend gegen dieses Gesetz oder darauf gestützte Erlasse und Entscheide verstossen wurde. 
+
+### 2 Die zuständige kantonale Behörde verfügt die sofortige Schliessung einer anerkannten sozialen Einrichtung, wenn für die betreuten Personen eine ernsthafte Gefahr besteht.
+
+#### § 20 <a id="art-20"></a>
+
+Verwendung des Vermögens beim Wegfall der Anerkennung
+
+### 1 Das Vermögen, das anerkannte soziale Einrichtungen durch die Finanzierung gemäss § 28 sowie mit allfälligen Beiträgen des Bundes gebildet haben, ist beim Wegfall der Anerkennung zurückzuerstatten und von Kanton und Gemeinden für Zwecke im Geltungsbereich dieses Gesetzes zu verwenden. Vorbehalten bleiben Rückerstattungsforderungen des Bundes. 
+
+### 2 Der Regierungsrat regelt das Nähere, wie das Verfahren und die Dauer der Rückerstattungspflicht.
+
+## V. Freiwilliger Eintritt und Einweisung
+
+### 1. Grundsätze
+
+## § 21 <a id="art-21"></a>
+
+### 1 Der Eintritt einer betreuungsbedürftigen Person in eine anerkannte soziale Einrichtung erfolgt entweder aus ihrem freien Entschluss (freiwilliger Eintritt) oder auf behördliche Anordnung (Einweisung).
+
+### 2 Das Verfahren beim Eintritt richtet sich nach den Grundsätzen der Verhältnismässigkeit und der Wirtschaftlichkeit. Die Menschenwürde der betreuungsbedürftigen Personen ist zu achten. Insbesondere ist ihnen ein angemessenes Mitspracherecht zu gewähren.
+
+### 2. Freiwilliger Eintritt
+
+#### § 22 <a id="art-22"></a>
+
+Aufnahmeverfahren
+
+### 1 Die betreuungsbedürftige Person und die anerkannte soziale Einrichtung regeln ihre Rechte und Pflichten in einem Vertrag.
+
+### 2 Kommt keine Einigung zustande, kann die betreuungsbedürftige Person die vom Regierungsrat bezeichnete zuständige kantonale Stelle anrufen. Diese prüft, ob die anerkannte soziale Einrichtung zu einer Aufnahme zu verpflichten ist.
+
+#### § 23 <a id="art-23"></a>
+
+Kostenübernahmegarantie
+
+### 1 Die anerkannte soziale Einrichtung holt vor dem freiwilligen Eintritt einer betreuungsbedürftigen Person eine Kostenübernahmegarantie der vom Regierungsrat bezeichneten zuständigen kantonalen Stelle ein.
+
+### 2 Kann das Gesuch um die Kostenübernahmegarantie aus Zeitnot nicht vor dem Eintritt der Person in die anerkannte soziale Einrichtung gestellt werden, so ist es jedenfalls so rasch als möglich einzureichen.
+
+### 3 Die Kostenübernahmegarantie kann befristet und mit Auflagen versehen werden.
+
+### 4 Gesuche um eine Kostenübernahmegarantie zugunsten von erwachsenen Personen erfordern deren schriftliche Einwilligung. 
+
+#### § 24 <a id="art-24"></a>
+
+Eintritt ohne Kostenübernahmegarantie
+
+## Erfolgt der Eintritt ohne Kostenübernahmegarantie, sind Kanton und Gemeinden zu keinen Leistungen nach diesem Gesetz verpflichtet. 
+
+### 3. Einweisung
+
+#### § 25 <a id="art-25"></a>
+
+Zuständigkeiten
+
+## Die Zuständigkeit für die Einweisung von betreuungsbedürftigen Personen in soziale Einrichtungen richtet sich nach den Bestimmungen des Kindesschutz-, des Vormundschafts- oder des Schulrechts.
+
+### § 26 <a id="art-26"></a>
+
+Empfehlung der kantonalen Stelle
+
+### 1 Die für die Einweisung zuständigen Behörden holen bei der vom Regierungsrat bezeichneten zuständigen kantonalen Stelle eine Empfehlung ein.
+
+### 2 Die zuständige kantonale Stelle überprüft die Eignung der vorgeschlagenen sozialen Einrichtung und gibt eine Empfehlung ab. Die einweisende Behörde führt die Empfehlung in ihrem Entscheid an. Folgt sie ihr nicht, so begründet sie dies.
+
+### 3 Vorbehalten sind Einweisungen im Zusammenhang mit Sonderschulmassnahmen.
+
+## VI. Kostenregelung
+
+### 1. Allgemeines
+
+#### § 27 <a id="art-27"></a>
+
+Leistungsabgeltung
+
+### 1 Die Leistungen der anerkannten sozialen Einrichtungen werden abgegolten mit
+
+## a. Leistungspauschalen,
+
+## b. Kostgeldern,
+
+## c. Selbstbehalten der Gemeinden,
+
+## d. Kostenbeteiligungen der erwachsenen Personen mit Behinderungen.
+
+### 2 Die anerkannten sozialen Einrichtungen dürfen den betreuungsbedürftigen Personen darüber hinaus nur individuelle Nebenleistungen in Rechnung stellen.
+
+#### § 28 <a id="art-28"></a>
+
+Kostenübernahme durch Kanton und Gemeinden
+
+### 1 Kanton und Gemeinden tragen gemeinsam, soweit sie nicht von anderen Kostenpflichtigen zu decken sind, je hälftig
+
+## a. die in den Leistungsvereinbarungen vereinbarten Leistungspauschalen,
+
+## b. die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen,
+
+## c. die aus der Durchführung dieses Gesetzes anfallenden sonstigen Kosten.
+
+### 2 Der Kostenanteil der Gemeinden, abzüglich der von ihnen geleisteten Selbstbehalte gemäss § 32, ist auf die einzelnen Gemeinden nach Massgabe ihrer Einwohnerzahl aufzuteilen.
+
+#### § 29 <a id="art-29"></a>
+
+Ausserkantonale Einrichtungen
+
+## Die Abgeltung der Leistungen von ausserkantonalen sozialen Einrichtungen richtet sich nach interkantonalem Recht.
+
+### § 30 <a id="art-30"></a>
+
+Streitigkeiten
+
+## Bei Streitigkeiten über den Bestand von Beitragsforderungen sowie die Höhe, die Bevorschussung und die Zahlung von Beiträgen gemäss den §§ 28 und 31–33 erlässt die zuständige kantonale Behörde auf Gesuch hin eine Verfügung.
+
+### 2. Kinder, Jugendliche sowie erwachsene Personen ohne Behinderungen
+
+#### § 31 <a id="art-31"></a>
+
+Kostgeld
+
+### 1 Das Kostgeld ist ein Beitrag an die Kosten für Verpflegung und Unterkunft der betreuungsbedürftigen Person.
+
+### 2 Es ist in folgender Reihenfolge zu tragen:
+
+## a. von der betreuungsbedürftigen Person,
+
+## b. von den Eltern (Art. 276 ff. ZGB 3 ),
+
+## c. von den unterstützungspflichtigen Verwandten (Art. 328 ZGB 3 ),
+
+## d. vom unterstützungspflichtigen Gemeinwesen.
+
+### 3 Sofern eine Behörde die Einweisung in eine anerkannte soziale Einrichtung anordnet, sichert sie der Einrichtung die Bezahlung des Kostgeldes zu und erlässt eine Unterstützungsanzeige an das unterstützungspflichtige Gemeinwesen mit Kopie an das Gesundheits- und Sozialdepartement.
+
+### 4 Die einweisende Behörde bezahlt der Einrichtung das Kostgeld, sofern es nicht von den Kostenpflichtigen gemäss Absatz 2a–c oder Dritten direkt bezahlt wird.
+
+### 5 Das unterstützungspflichtige Gemeinwesen erstattet der einweisenden Behörde das für die betreuungsbedürftige Person bezahlte Kostgeld und macht den Kostgeldanspruch gegenüber den Kostenpflichtigen gemäss Absatz 2a–c unter Berücksichtigung ihrer wirtschaftlichen Leistungsfähigkeit geltend.
+
+### 6 Der Regierungsrat legt die Höhe des Kostgeldes nach Anhören der Kommission für soziale Einrichtungen durch Verordnung fest.
+
+#### § 32 <a id="art-32"></a>
+
+Selbstbehalt der Gemeinde
+
+### 1 Die Wohnsitzgemeinde von Kindern und Jugendlichen sowie von erwachsenen Personen ohne Behinderungen in anerkannten sozialen Einrichtungen gemäss § 2 Absatz 1a, c und d trägt gegenüber der anerkannten sozialen Einrichtung einen Selbstbehalt. 
+
+### 2 Der Regierungsrat legt die Höhe des Selbstbehaltes der Gemeinden nach Anhören der Kommission für soziale Einrichtungen durch Verordnung fest.
+
+### 3. Erwachsene Personen mit Behinderungen
+
+#### § 33 <a id="art-33"></a>
+
+Kostenbeteiligung
+
+### 1 Erwachsene Personen mit Behinderungen in anerkannten stationären Einrichtungen sowie in anerkannten Werk-, Beschäftigungs- und Tagesstätten, die keinen Lohn ausrichten, tragen einen angemessenen Teil der Leistungsabgeltung aus ihrem Einkommen und Vermögen als Kostenbeteiligung.
+
+### 2 Die Kostenbeteiligung wird von den anerkannten sozialen Einrichtungen bei erwachsenen Personen mit Behinderungen oder deren gesetzlichen Vertretungen aufgrund der Kostenübernahmegarantie eingefordert.
+
+### 3 Der Regierungsrat legt die Höhe der Kostenbeteiligung nach Anhören der Kommission für soziale Einrichtungen durch Verordnung fest.
+
+## VII. Rechtsschutz
+
+### § 34 <a id="art-34"></a>
+
+Beschwerde
+
+### 1 Entscheide der zuständigen kantonalen Behörde können mit Verwaltungsbeschwerde bei der Kommission für soziale Einrichtungen angefochten werden.
+
+### 2 Entscheide der Kommission für soziale Einrichtungen können beim Verwaltungsgericht mit Verwaltungsgerichtsbeschwerde angefochten werden.
+
+### 3 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 4 .
+
+#### § 35 <a id="art-35"></a>
+
+Schlichtungsstelle
+
+### 1 Die Schlichtungsstelle behandelt auf Gesuch der betreuungsbedürftigen Person oder der anerkannten sozialen Einrichtung sämtliche Streitigkeiten aus einem Betreuungsverhältnis.
+
+### 2 Sie versucht, zwischen den am Verfahren Beteiligten eine Einigung zu erzielen. Gelingt dies nicht, stellt sie dies schriftlich fest. Sie kann Empfehlungen abgeben. 
+
+### 3 Die Einleitung des Verfahrens vor der Schlichtungsstelle unterbricht allfällige Rechtsmittelfristen.
+
+### 4 Der Regierungsrat regelt das Nähere.
+
+## VIII. Schlussbestimmungen
+
+### § 36 <a id="art-36"></a>
+
+Weitergeltung bisherigen Rechts
+
+## Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz nicht widersprechen.
+
+### § 37 <a id="art-37"></a>
+
+Aufhebung des Heimfinanzierungsgesetzes
+
+## Das Heimfinanzierungsgesetz vom 16. September 1986 5 wird aufgehoben.
+
+### § 38 <a id="art-38"></a>
+
+Änderung des Sozialhilfegesetzes
+
+## Das Sozialhilfegesetz vom 24. Oktober 1989 6 wird wie folgt geändert:
+
+## § 71 Absatz 1b <a id="art-71"></a>
+
+### 1 Von der Bewilligungspflicht sind ausgenommen:
+
+## b. die Aufnahme von Personen in kantonale, kommunale oder gemeinnützige Heime und sonstige Einrichtungen, die nach dem Gesundheitsrecht oder dem Gesetz über soziale Einrichtungen vom 19. März
+
+### 2007 einer besonderen Aufsicht unterstehen, im Rahmen der Invalidenversicherung vom Bundesamt für Sozialversicherungen zugelassen oder für den Straf- und Massnahmenvollzug vom Bundesamt für Justiz anerkannt sind.
+
+#### § 39 <a id="art-39"></a>
+
+Bisherige Anerkennungen und Platzierungen
+
+### 1 Anerkennungen von sozialen Einrichtungen auf der Grundlage des bisherigen Heimfinanzierungsgesetzes vom 16. September 1986 bleiben bis 31. Dezember 2010 gültig. Vorbehalten bleiben der Entzug der Anerkennung und die Schliessung einer anerkannten Einrichtung gemäss § 19.
+
+### 2 Für betreuungsbedürftige Personen, die sich bei Inkrafttreten dieses Gesetzes freiwillig in einer anerkannten sozialen Einrichtung befinden, ist bis 31. Dezember 2010 eine Kostenübernahmegarantie gemäss § 23 einzuholen.
+
+#### § 40 <a id="art-40"></a>
+
+Aufgabenteilung zwischen Bund und Kantonen
+
+## Kanton und Gemeinden übernehmen ab Inkrafttreten des Bundesbeschlusses zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 3. Oktober 2003 7 je hälftig die bisherigen Leistungen der Invalidenversicherung an
+
+## a. Anstalten, Werkstätten und Wohnheime, bis sie über ein genehmigtes Konzept zur Eingliederung invalider Personen im Sinn des Bundesrechts verfügen, mindestens jedoch während dreier Jahre, 
+
+## b. die Sonderschulinternate, bis sie über kantonal genehmigte Sonderschulkonzepte verfügen, mindestens jedoch während dreier Jahre.
+
+### § 41 <a id="art-41"></a>
+
+Systemwechsel und bisherige Beiträge
+
+### 1 Der Grosse Rat beschliesst die Finanzierung des Systemwechsels von der nachschüssigen zur periodengerechten Leistungsabgeltung durch Dekret. 
+
+### 2 Die vor dem Inkrafttreten dieses Gesetzes zugesicherten, noch nicht geleisteten Beiträge werden nach
+
+## bisherigem Recht ausgerichtet.
+
+### § 42 <a id="art-42"></a>
+
 Inkrafttreten
 
-## Dieses Gesetz tritt am 1. Januar 1987 in Kraft. Es unterliegt dem fakultativen Referendum 9 .
+### 1 Der Regierungsrat bestimmt das Inkrafttreten. 8
 
-## Luzern, 16. September 1986
+### 2 Das Gesetz unterliegt der Volksabstimmung. 9
+
+## Luzern, 19. März 2007
 
 ## Im Namen des Grossen Rates
 
-## Die Präsidentin: Brigitte Mürner
+## Die Präsidentin: Heidy Lang-Iten
 
-## Der Staatsschreiber: Franz Schwegler
+## Der Staatsschreiber: Viktor Baumeler
 
-\* G 1986 175
+\* K 2007 728 und G 2007 297; Abkürzung SEG
 
-1 GR 1986 289
+1 GR 2007 181
 
-2 Eingefügt durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+2 SR 831.20
 
-3 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 3, 5, 6, 10 und 13 die Bezeichnung «Fürsorgedepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+3 SR 210
 
-4 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden in den §§ 3 und 6 die Bezeichnungen «Sicherheitsdepartement» bzw. «Bildungsdepartement» durch «Justiz- und Sicherheitsdepartement» bzw. «Bildungs- und Kulturdepartement» ersetzt.
+4 SRL Nr. 40
 
-5 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
+5 G 1986 175 (SRL Nr. 894). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-6 SR 210
+6 SRL Nr. 892
 
-7 SR 831.20
+7 BBl 2003 6591
 
-8 SRL Nr. 40
+8 Der Regierungsrat setzte am 25. September 2007 die §§ 5 Absätze 1b–c und 2b–d, 6 Unterabsätze a und b, 7 Absätze 1a und c, 2 und 3 sowie 10, 11 und 28 Absatz 1c auf den 1. Oktober 2007 und die übrigen Bestimmungen auf den 1. Januar 2008 in Kraft (K 2007 2636).
 
-9 Dieses Gesetz wurde am 20. September 1986 im Kantonsblatt veröffentlicht (K 1986 1276). Die Referendumsfrist lief am 19. November 1986 unbenützt ab. Tabelle der Änderungen des Heimfinanzierungsgesetzes vom 16. September 1986 (G 1986 175)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Organisations- | 5. 6. 00 | K 2000 1492 | G 2000 273 | § 3 | geändert |
-
-gesetz, Änderung
-
-| 2. | Gesetz über den | 5. 3. 02 | K 2002 549 | G 2002 257 | § 2 | geändert |
-|---|---|---|---|---|---|---|
-
-Finanzausgleich
+9 Das Gesetz über soziale Einrichtungen wurde in der Volksabstimmung vom 17. Juni 2007 angenommen (K 2007 1777).

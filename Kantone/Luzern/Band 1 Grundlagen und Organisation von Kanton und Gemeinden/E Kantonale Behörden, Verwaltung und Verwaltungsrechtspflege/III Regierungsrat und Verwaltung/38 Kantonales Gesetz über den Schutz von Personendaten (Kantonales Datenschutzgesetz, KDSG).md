@@ -4,7 +4,7 @@ nr: "38"
 title: "Kantonales Gesetz über den Schutz von Personendaten"
 short: "Kantonales Datenschutzgesetz, KDSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/38"
-version_date: "2005-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1990-07-02"
 in_force_since: "2005-07-01"
@@ -61,7 +61,7 @@ Geltungsbereich
 
 ### 2 Es wird nicht angewendet auf
 
-## a. hängige Verfahren der Zivil- und Strafrechtspflege sowie hängige, durch Entscheid zu erledigende Verwaltungssachen,
+## a. hängige Verfahren der Zivil- und Strafrechtspflege sowie hängige verwaltungsrechtliche Verfahren mit Ausnahme von erstinstanzlichen Verwaltungsverfahren, 3 
 
 ## b. Geschäfte, über welche die Stimmberechtigten oder Parlamente beschliessen,
 
@@ -113,7 +113,7 @@ Verantwortlichkeit der Organe
 
 Datensicherung
 
-### 1 Organe sorgen für die Sicherung von Personendaten; sie sichern sie insbesondere vor Verlust, Fälschung, Entwendung sowie vor Kenntnisnahme, Kopieren und Bearbeiten durch Unbefugte.
+### 1 Organe sorgen durch angemessene technische und organisatorische Massnahmen für die Sicherung von Personendaten. Sie sichern sie insbesondere vor Verlust, Fälschung, Entwendung sowie vor Kenntnisnahme, Kopieren und Bearbeiten durch Unbefugte. 4 
 
 ### 2 Der Regierungsrat kann weitere Vorschriften erlassen.
 
@@ -185,6 +185,28 @@ Einschränkung
 
 ## Ein Organ darf das Bekanntgeben von Personendaten aus überwiegenden öffentlichen Interessen oder überwiegenden privaten Interessen Dritter oder der betroffenen Person einschränken, mit Auflagen versehen oder verweigern.
 
+§ 12a 5        Grenzüberschreitende Bekanntgabe
+
+### 1 Personendaten dürfen nicht ins Ausland bekanntgegeben werden, wenn dadurch die Persönlichkeit der betroffenen Personen schwerwiegend gefährdet würde, namentlich weil eine Gesetzgebung fehlt, die einen angemessenen Schutz gewährleistet.
+
+### 2 Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, können persönliche Daten nur ins Ausland bekanntgegeben werden, wenn
+
+## a. hinreichende Garantien, insbesondere durch Vertrag, einen angemessenen Schutz im Ausland gewährleisten,
+
+## b. die betroffene Person im Einzelfall eingewilligt hat,
+
+## c. die Bearbeitung in unmittelbarem Zusammenhang mit dem Abschluss oder der Abwicklung eines Vertrages steht und es sich um Personendaten des Vertragspartners handelt,
+
+## d. die Bekanntgabe im Einzelfall entweder für die Wahrung eines überwiegenden öffentlichen Interesses oder für die Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht unerlässlich ist,
+
+## e. die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen,
+
+## f. die betroffene Person die Daten allgemein zugänglich gemacht und eine Bearbeitung nicht ausdrücklich
+
+## untersagt hat.
+
+### 3 Der Beauftragte für den Datenschutz muss über die Garantien nach Absatz 2a informiert werden. Der Regierungsrat regelt das Nähere.
+
 ### 3. Archivieren und Vernichten von Personendaten
 
 #### § 13 <a id="art-13"></a>
@@ -221,7 +243,9 @@ Auskunft
 
 ## a. beim Organ, welches das Register führt, über dessen Inhalt,
 
-## b. beim Inhaber der Datensammlung, ob über sie Personendaten bearbeitet werden. Sie hat sich über ihre Identität auszuweisen.
+## b. beim Inhaber der Datensammlung, ob über sie Personendaten bearbeitet werden. Sie hat sich über ihre
+
+## Identität auszuweisen.
 
 ### 2 Der Inhaber der Datensammlung gibt ihr unter Hinweis auf die Angaben gemäss § 14 Absatz 3 Auskunft über alle in der Datensammlung über sie vorhandenen Personendaten.
 
@@ -229,7 +253,7 @@ Auskunft
 
 ### 4 Kann die Auskunft oder Einsicht der Person selbst nicht gewährt werden, weil sie dadurch zu stark belastet werden könnte oder andere wichtige Gründe dagegen sprechen, kann sie einer Person ihres Vertrauens gewährt werden.
 
-### 5 Die Kontrollrechte hinsichtlich der in zentralen Datenbanken gespeicherten Personendaten richten sich nach dem Informatikgesetz vom 7. März 2005 3 . 4 
+### 5 Die Kontrollrechte hinsichtlich der in zentralen Datenbanken gespeicherten Personendaten richten sich nach dem Informatikgesetz vom 7. März 2005 6 . 7 
 
 #### § 16 <a id="art-16"></a>
 
@@ -247,15 +271,29 @@ Berichtigung
 
 ### 3 Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten, insbesondere von solchen, die eine Wertung enthalten, bewiesen werden, kann die betroffene Person einen entsprechenden Vermerk aufnehmen lassen.
 
-#### § 18 <a id="art-18"></a>
+§ 18 8          Andere Ansprüche
 
-Andere Ansprüche
+### 1 Jede Person kann vom Inhaber der Datensammlung verlangen, dass
 
-### 1 Jede Person kann vom Inhaber der Datensammlung verlangen, dass unbefugt bearbeitete Personendaten vernichtet oder die Folgen sonstwie beseitigt werden.
+## a. ein widerrechtliches Bearbeiten von Personendaten unterlassen wird,
 
-### 2 Weist die betroffene Person ein schützenswertes Interesse nach, ist der Entscheid den von ihr bezeichneten Organen und Dritten bekanntzugeben.
+## b. unbefugt bearbeitete Personendaten vernichtet oder die Folgen sonst wie beseitigt werden.
 
-#### § 19 <a id="art-19"></a>
+### 2 Weist die betroffene Person ein schutzwürdiges Interesse nach,
+
+## a. ist die Widerrechtlichkeit einer Bearbeitung durch das verantwortliche Organ festzustellen,
+
+## b. ist der Entscheid des angegangenen Organs den von ihr bezeichneten Organen und Dritten bekanntzugeben,
+
+## c. kann sie vom verantwortlichen Organ verlangen, dass es die Bekanntgabe von bestimmten Personendaten sperrt.
+
+### 3 Das Organ kann die Sperrung verweigern, wenn
+
+## a. die Bekanntgabe gesetzlich vorgesehen ist oder
+
+## b. durch die Sperrung die Erfüllung der gesetzlichen Aufgabe des Organs gefährdet wird.
+
+### § 19 <a id="art-19"></a>
 
 Ablehnung des Begehrens
 
@@ -269,21 +307,23 @@ Kosten
 
 ## Die Ausübung der Kontrollrechte ist kostenfrei. Der Regierungsrat regelt die Ausnahmen. Er kann namentlich dann Kosten vorsehen, wenn ein unverhältnismässiger Aufwand damit verbunden ist.
 
-## IV. Rechtsschutz, Aufsicht
+## IV. Rechtsschutz, Aufsicht, Strafbestimmung 9
 
 ### § 21 <a id="art-21"></a>
 
 Rechtsschutz
 
-## Die Anfechtung von Entscheiden, die in Anwendung dieses Gesetzes erlassen werden, richtet sich, unter Einschluss der Kosten des Verfahrens, nach dem Gesetz über die Verwaltungsrechtspflege 5 .
+### 1 Die Anfechtung von Entscheiden, die in Anwendung dieses Gesetzes erlassen werden, richtet sich, unter Einschluss der Kosten des Verfahrens, nach dem Gesetz über die Verwaltungsrechtspflege 10 .
 
-### § 22 <a id="art-22"></a>
+### 2 Der Beauftragte für den Datenschutz ist zur Anfechtung von Entscheiden im Sinn von § 24 Absatz 4 befugt. 11 
+
+#### § 22 <a id="art-22"></a>
 
 Aufsicht
 
-### 1 Der Regierungsrat wählt als kantonale Aufsichtsstelle einen Beauftragten für den Datenschutz.
+### 1 Der Regierungsrat wählt als kantonale Aufsichtsstelle einen Beauftragten für den Datenschutz. Die Wahl bedarf der Genehmigung durch den Grossen Rat. 12 
 
-### 2 Der Beauftragte ist fachlich selbständig und unabhängig; administrativ ist er dem Justiz- und Sicherheitsdepartement 6 zugeordnet.
+### 2 Der Beauftragte ist fachlich selbständig und unabhängig; administrativ ist er der Staatskanzlei zugeordnet.
 
 ### 3 Die dem Gesetz unterstellten Gemeinwesen können eine eigene Aufsichtsstelle schaffen. Der Beauftragte für den Datenschutz übt in diesem Fall die Oberaufsicht aus.
 
@@ -307,7 +347,13 @@ Aufgaben
 
 ## g. sorgt für die Instruktion der Mitarbeiter von Organen über den Datenschutz,
 
-## h. erstattet dem Regierungsrat jährlich Bericht über seine Tätigkeit und stellt gleichzeitig der Aufsichts- und Kontrollkommission 7 des Grossen Rates eine Kopie zu. 
+## h. kontrolliert im Voraus Bearbeitungsmethoden, welche die Persönlichkeit einer grösseren Anzahl von Personen verletzen könnten, 13 
+
+## i. veröffentlicht Stellungnahmen, 13
+
+## j. arbeitet mit den Kontrollorganen der anderen Kantone, des Bundes und des Auslandes zusammen, 13
+
+## k. erstattet dem Regierungsrat jährlich Bericht über seine Tätigkeit und stellt gleichzeitig der Aufsichts- und Kontrollkommission des Grossen Rates eine Kopie zu; der Bericht wird öffentlich zugänglich gemacht 13 .
 
 ### 2 Er führt für den Kanton das Register über die Datensammlungen.
 
@@ -321,7 +367,13 @@ Befugnisse
 
 ### 3 Ergibt die Abklärung, dass Datenschutzvorschriften verletzt werden, fordert der Beauftragte die verantwortliche oder deren vorgesetzte Behörde auf, die erforderlichen Massnahmen zu ergreifen.
 
-### 4 Er darf unter Vorbehalt besonderer Geheimhaltungsvorschriften Kenntnisse, die er bei seiner Tätigkeit erlangt, nur soweit bekanntgeben, als es zur Erfüllung seiner Aufgabe notwendig ist.
+### 4 Folgt die Behörde einer Aufforderung des Beauftragten nicht, erlässt sie einen Entscheid. 14
+
+### 5 Der Beauftragte darf unter Vorbehalt besonderer Geheimhaltungsvorschriften Kenntnisse, die er bei seiner Tätigkeit erlangt, nur so weit bekanntgeben, als es zur Erfüllung seiner Aufgabe notwendig ist. Die Geheimhaltungspflicht besteht nach Beendigung des Dienstverhältnisses weiter. 14 
+
+§ 24a 15       Strafbestimmung
+
+## Wer Personendaten im Auftrag bearbeitet und sich dabei vorsätzlich auftragswidrig verhält, wird auf Antrag mit Busse bestraft.
 
 ## V. Schlussbestimmungen
 
@@ -329,11 +381,11 @@ Befugnisse
 
 Änderung eines Gesetzes
 
-### 1 Das Gesetz über das Niederlassungswesen vom 1. Dezember 1948 8 wird wie folgt geändert:
+### 1 Das Gesetz über das Niederlassungswesen vom 1. Dezember 1948 16 wird wie folgt geändert:
 
 ## § 12: Sachüberschrift sowie Absätze 2 und 3 <a id="art-12"></a>
 
-### 2 Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten 9 .
+### 2 Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten 17 .
 
 ## Absatz 3 wird aufgehoben.
 
@@ -349,7 +401,7 @@ Befugnisse
 
 Inkrafttreten
 
-## Das Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum 10 .
+## Das Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum 18 .
 
 ## Luzern, 2. Juli 1990
 
@@ -365,24 +417,43 @@ Inkrafttreten
 
 2 SRL Nr. 40
 
-3 SRL Nr. 26
+3 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 
-4 Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).
+4 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 
-5 SRL Nr. 40
+5 Eingefügt durch Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 
-6 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+6 SRL Nr. 26
 
-7 Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkommission» ersetzt.
+7 Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).
 
-8 SRL Nr. 5
+8 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 
-9 SRL Nr. 38
+9 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 
-10 Das Datenschutzgesetz wurde am 7. Juli 1990 im Kantonsblatt veröffentlicht (K 1990 1338). Die Referendumsfrist lief am 5. September 1990 unbenützt ab. Tabelle der Änderungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 (G 1990 513)
+10 SRL Nr. 40
+
+11 Eingefügt durch Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
+
+12 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
+
+13 Gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309), wurde der Unterabsatz h neu gefasst und die Unterabsätze i–k wurden eingefügt.
+
+14 Gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309), wurde der Absatz 4 neu gefasst und der Absatz 5 wurde eingefügt.
+
+15 Eingefügt durch Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
+
+16  SRL Nr. 5
+
+17 SRL Nr. 38
+
+18 Das Datenschutzgesetz wurde am 7. Juli 1990 im Kantonsblatt veröffentlicht (K 1990 1338). Die Referendumsfrist lief am 5. September 1990 unbenützt ab. Tabelle der Änderungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 (G 1990 513)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
 | Änderung | Jahrgang | Jahrgang | Änderung |
 | Seite | Seite |
 | 1. | Informatikgesetz | 7. 3. 05 | K 2005 563 | G 2005 87 | § 15 | geändert |
+| 2. | Änderung | 18. 6. 07 | K 2007 1743 | G 2007 309 | §§ 3, 7, 18, Titel vor § 21, | geändert |
+
+§§ 21–24 §§ 12a, 24a eingefügt

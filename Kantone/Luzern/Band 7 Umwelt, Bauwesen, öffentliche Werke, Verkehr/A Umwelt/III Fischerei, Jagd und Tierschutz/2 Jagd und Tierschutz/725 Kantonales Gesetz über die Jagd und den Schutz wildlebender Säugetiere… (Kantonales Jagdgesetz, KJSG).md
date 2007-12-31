@@ -4,7 +4,7 @@ nr: "725"
 title: "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Kantonales Jagdgesetz, KJSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/725"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2004-04-01"
@@ -121,7 +121,7 @@ Ende der Jagdpacht
 
 Versteigerung
 
-### 1 Der Gemeinderat der Einwohnergemeinde mit dem grössten Gebietsanteil am Jagdrevier führt im Auftrag des Kantons die Versteigerung durch.
+### 1 Die Einwohnergemeinde mit dem grössten Gebietsanteil am Jagdrevier führt im Auftrag des Kantons die Versteigerung durch. 8a 
 
 ### 2 Wird der festgelegte Schatzungswert um mehr als 50 Prozent überboten, erfolgt der Zuschlag zum Pachtzins von 150 Prozent des Schatzungswertes an bisherige Jagdpächter oder an in einer Reviergemeinde wohnhafte Interessenten. Sind keine privilegierten Bewerber vorhanden, wird die Jagdpacht zum Höchstangebot vergeben. 9 
 
@@ -147,9 +147,7 @@ Jagdpachtzins
 
 ### 2 Die zuständige Dienststelle kann bei Veränderung eines Jagdreviers den Jagdpachtzins während der Jagdpachtdauer ermässigen. 10 
 
-### 3 Bei behördlich angeordneter Verlängerung der Schonzeit oder Einschränkung der Liste der jagdbaren Arten und bei kantonal verfügter Reduktion oder Regulierung von Wildbeständen besteht kein Anspruch auf
-
-## Ermässigung oder Erlass des Jagdpachtzinses.
+### 3 Bei behördlich angeordneter Verlängerung der Schonzeit oder Einschränkung der Liste der jagdbaren Arten und bei kantonal verfügter Reduktion oder Regulierung von Wildbeständen besteht kein Anspruch auf Ermässigung oder Erlass des Jagdpachtzinses.
 
 ### 4 Der Jagdpachtzins fällt zu einem Drittel an den Kanton und zu zwei Dritteln an die Einwohnergemeinden, in denen das Jagdrevier liegt.
 
@@ -317,9 +315,7 @@ Verbot der Sonntags- und Nachtjagd
 
 § 30 20         Jagdstatistik
 
-## Die Jagdgesellschaften haben der zuständigen Dienststelle jährlich bis zum 15. April die für die Jagdstatistik
-
-## erforderlichen Angaben zu machen.
+## Die Jagdgesellschaften haben der zuständigen Dienststelle jährlich bis zum 15. April die für die Jagdstatistik erforderlichen Angaben zu machen.
 
 ### 5. Einschränkung der Jagdausübung
 
@@ -393,7 +389,9 @@ Vorbehalt von Bundesrecht
 
 § 40 27         Abschuss geschützter Tiere
 
-### 1 Die zuständige Dienststelle kann mit Zustimmung des Bundes den Abschuss geschützter Tiere anordnen, soweit der Schutz der Lebensräume, die Erhaltung der Artenvielfalt oder die Gefahr erheblicher Schäden wegen zu hoher Wildbestände eine solche Massnahme erfordert.
+### 1 Die zuständige Dienststelle kann mit Zustimmung des Bundes den Abschuss geschützter Tiere anordnen, soweit der Schutz der Lebensräume, die Erhaltung der Artenvielfalt oder die Gefahr erheblicher Schäden
+
+## wegen zu hoher Wildbestände eine solche Massnahme erfordert.
 
 ### 2 Sie erlässt Weisungen über die Durchführung.
 
@@ -401,9 +399,7 @@ Vorbehalt von Bundesrecht
 
 Schutz vor Störung
 
-## Der Regierungsrat erlässt Vorschriften über den ausreichenden Schutz der wildlebenden Säugetiere und Vögel vor Störung. Er kann zu diesem Zweck Ruhezonen ausscheiden und andere Massnahmen,
-
-## insbesondere für den Schutz der Mutter- und Jungtiere, anordnen.
+## Der Regierungsrat erlässt Vorschriften über den ausreichenden Schutz der wildlebenden Säugetiere und Vögel vor Störung. Er kann zu diesem Zweck Ruhezonen ausscheiden und andere Massnahmen, insbesondere für den Schutz der Mutter- und Jungtiere, anordnen.
 
 § 42 28         Ausgebrochene Tiere
 
@@ -435,7 +431,7 @@ Grundsatz
 
 Revierkommission
 
-### 1 Die Einwohnergemeinde mit dem grössten Gebietsanteil wählt für jedes Jagdrevier eine Revierkommission. Sie besteht aus einem Vertreter des zuständigen Gemeinderates, einem Vertreter der Jagdgesellschaft, dem zuständigen Revierförster und einem Vertreter der Grundbesitzer.
+### 1 Die Einwohnergemeinde mit dem grössten Gebietsanteil wählt für jedes Jagdrevier eine Revierkommission. Sie besteht aus einem Vertreter der zuständigen Gemeinde, einem Vertreter der Jagdgesellschaft, dem zuständigen Revierförster und einem Vertreter der Grundbesitzer. 29a 
 
 ### 2 Die Revierkommission berät die Grundbesitzer und empfiehlt ihnen die zur Verhütung von Wildschaden erforderlichen und zumutbaren Schutzvorkehren und legt die beitragsberechtigte Summe fest.
 
@@ -519,7 +515,9 @@ Schadenermittlung im Streitfall
 
 ## § 53 31 <a id="art-53"></a>
 
-### 1 Das zuständige Departement legt die Massnahmen fest, durch welche die Bevölkerung über die Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren Schutz informiert wird.
+### 1 Das zuständige Departement legt die Massnahmen fest, durch welche die Bevölkerung über die
+
+## Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren Schutz informiert wird.
 
 ### 2 Es erlässt die erforderlichen Weisungen für die Aus- und Weiterbildung der Wildschutzorgane und der Jäger und kann einschlägige Kurse durchführen oder fachkundige Organisationen damit betrauen.
 
@@ -637,6 +635,8 @@ Inkrafttreten
 
 8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
+8a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
 10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
@@ -671,11 +671,13 @@ Inkrafttreten
 
 25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
-26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97). 27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
-27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97). 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
 29 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+29a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 30 SR 281.1
 
@@ -712,3 +714,6 @@ Inkrafttreten
 |---|---|---|---|---|---|---|
 
 ordnung, Änderung
+
+| 4. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 11, 46 | geändert |
+|---|---|---|---|---|---|---|

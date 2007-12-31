@@ -4,7 +4,7 @@ nr: "736"
 title: "Planungs- und Bauverordnung"
 short: "PBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/736"
-version_date: "2004-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2013-10-29"
 in_force_since: "2004-07-01"
@@ -39,15 +39,17 @@ Grundlagen
 
 ### 3. Richt- und Nutzungsplanung
 
-§ 4 7         Verfahren
+§ 4 7             Verfahren
 
 ### 1 Die regionalen und die kommunalen Richtpläne, die Zonenpläne, die Bau- und Zonenreglemente und die Bebauungspläne sind dem Bau-, Umwelt- und Wirtschaftsdepartement zur Vorprüfung einzureichen.
 
 ### 2 Die genehmigten Richt- und Nutzungspläne sind nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates in Papierform und digital der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation einzureichen. Diese legt in Richtlinien die Modalitäten fest.
 
-### 3 Werden Richt- oder Nutzungspläne oder Bau- und Zonenreglemente geändert, gelten die Vorschriften in den Absätzen 1 und 2 sinngemäss.
+### 3 Werden Richt- oder Nutzungspläne oder Bau- und Zonenreglemente geändert, gelten die Vorschriften in
 
-#### § 5 <a id="art-5"></a>
+## den Absätzen 1 und 2 sinngemäss.
+
+### § 5 <a id="art-5"></a>
 
 Kantonaler Nutzungsplan
 
@@ -87,23 +89,23 @@ Landwirtschaftszone
 
 ## c. Zusätzlich anfallende Infrastrukturkosten sind durch die interessierten Grundeigentümerinnen oder Grundeigentümer zu tragen. Die Gemeinde kann Beiträge leisten.
 
-## d. Wohngebiete sind von schädlichen oder lästigen Einwirkungen, insbesondere Lärm oder Luftverschmutzung, möglichst zu verschonen.
+## d. Wohngebiete sind von schädlichen oder lästigen Einwirkungen, insbesondere Lärm oder
+
+## Luftverschmutzung, möglichst zu verschonen.
 
 ## e. Die Beanspruchung von Fruchtfolgeflächen hat sich auf das Notwendige zu beschränken.
 
 ### 4 Die Gemeinden können im Bau- und Zonenreglement für die einzelnen Speziallandwirtschaftszonen besondere Bau- und Nutzungsvorschriften vorsehen und die zulässige Nutzung namentlich auf die Tierhaltung, den Gartenbau oder eine andere landwirtschaftliche Produktion beschränken.
 
-#### § 7 <a id="art-7"></a>
+§ 7 9a           Gestaltungsplan
 
-Gestaltungsplan
-
-## Der Gemeinderat verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.
+## Die Gemeinde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.
 
 ### 4. Bauziffern
 
-a. Ausnützungsziffer
+## a. Ausnützungsziffer
 
-#### § 8 <a id="art-8"></a>
+### § 8 <a id="art-8"></a>
 
 Berechnung
 
@@ -117,7 +119,7 @@ Anrechenbare Geschossflächen
 
 ### 1 Als anrechenbare Geschossflächen gelten die tatsächlichen Flächen des abgeschlossenen Raums aller Geschosse ohne Aussenmauern und ohne die in § 10 genannten Flächen, multipliziert mit einem Berechnungsfaktor, der für die ein- bis dreigeschossigen Zonen 0,8, ab den viergeschossigen Zonen für alle übrigen Zonen 0,9 beträgt.
 
-### 2 Ändert die Gemeinde die Ausnützungsziffer, beträgt der Berechnungsfaktor für die betreffende Zone oder das betreffende Gebiet 1,0, worauf im Bau- und Zonenreglement hinzuweisen ist. Zur Sicherstellung der Änderung der Ausnützungsziffer kann der Gemeinderat eine Planungszone (§§ 81 ff. PBG) bestimmen.
+### 2 Ändert die Gemeinde die Ausnützungsziffer, beträgt der Berechnungsfaktor für die betreffende Zone oder das betreffende Gebiet 1,0, worauf im Bau- und Zonenreglement hinzuweisen ist. Zur Sicherstellung der Änderung der Ausnützungsziffer kann die Gemeinde eine Planungszone (§§ 81 ff. PBG) bestimmen. 9b 
 
 #### § 10 <a id="art-10"></a>
 
@@ -131,9 +133,7 @@ Nicht anrechenbare Geschossflächen
 
 ## c. Brennstofflager- und Heizräume sowie Wärmespeicher in Untergeschossen, die gemäss § 138 Absatz 1 PBG nicht zu den Vollgeschossen zählen,
 
-## d. verglasten Balkone, Veranden und Wintergärten bis zu 15 Prozent der anrechenbaren Geschossflächen
-
-## der zugehörigen Wohnung; sie dürfen keine heiztechnischen Einrichtungen haben und müssen gegenüber den anrechenbaren Räumen abgeschlossen sein,
+## d. verglasten Balkone, Veranden und Wintergärten bis zu 15 Prozent der anrechenbaren Geschossflächen der zugehörigen Wohnung; sie dürfen keine heiztechnischen Einrichtungen haben und müssen gegenüber den anrechenbaren Räumen abgeschlossen sein,
 
 ## e. Räume für Velos und Motorfahrräder sowie für Kinderwagen,
 
@@ -149,21 +149,21 @@ Abzüge für behindertengerechtes Bauen
 
 ## a. bei Bauten und Anlagen mit Publikumsverkehr
 
-## 1,5 m<sup>2</sup> für das WC bei Neubauten, Erweiterungen und neubauähnlichen Umbauten,
+## 1,5 m2 für das WC bei Neubauten, Erweiterungen und neubauähnlichen Umbauten,
 
-### 5 m<sup>2</sup> pro Geschoss für den Lift bei Erweiterungen und neubauähnlichen Umbauten,
+### 5 m2 pro Geschoss für den Lift bei Erweiterungen und neubauähnlichen Umbauten,
 
 ## b. bei grösseren industriellen und gewerblichen Bauten und Anlagen
 
-## 1,5 m<sup>2</sup> für das WC bei Erweiterungen und neubauähnlichen Umbauten,
+## 1,5 m2 für das WC bei Erweiterungen und neubauähnlichen Umbauten,
 
 ## c. bei Mehrfamilienhäusern
 
-### 5 m<sup>2</sup> pro Geschoss für den Lift bei Erweiterungen und neubauähnlichen Umbauten und bei Neubauten, die bis zu drei Geschosse aufweisen,
+### 5 m2 pro Geschoss für den Lift bei Erweiterungen und neubauähnlichen Umbauten und bei Neubauten, die bis zu drei Geschosse aufweisen,
 
-### 1 m<sup>2</sup> pro Geschoss für den Lift bei Neubauten, die mehr als drei Geschosse aufweisen,
+### 1 m2 pro Geschoss für den Lift bei Neubauten, die mehr als drei Geschosse aufweisen,
 
-### 1 m<sup>2</sup> pro Wohnung für das Badezimmer oder das WC bei Neubauten, Erweiterungen und neubauähnlichen Umbauten.
+### 1 m2 pro Wohnung für das Badezimmer oder das WC bei Neubauten, Erweiterungen und neubauähnlichen Umbauten.
 
 #### § 12 <a id="art-12"></a>
 
@@ -179,11 +179,9 @@ Anrechenbare Grundstücksfläche
 
 ### 2 Die für die Erschliessung notwendigen Zu- und Wegfahrten, die Wohnstrassen, die Fusswege und die offenen Pflichtabstellflächen für Fahrzeuge werden angerechnet.
 
-### 3 Soweit die in Absatz 1a und b erwähnten Flächen 10 Prozent der vermessenen Grundstücksfläche (ohne Wälder und Gewässer und ohne die Flächen gemäss Absatz 2) nicht übersteigen, dürfen sie für die anrechenbare Grundstücksfläche berücksichtigt werden. Dies gilt im gleichen Ausmass für Flächen, die seit
+### 3 Soweit die in Absatz 1a und b erwähnten Flächen 10 Prozent der vermessenen Grundstücksfläche (ohne Wälder und Gewässer und ohne die Flächen gemäss Absatz 2) nicht übersteigen, dürfen sie für die anrechenbare Grundstücksfläche berücksichtigt werden. Dies gilt im gleichen Ausmass für Flächen, die seit dem 1. Januar 1971 nachweisbar für die genannten Zwecke abgetreten und abparzelliert wurden.
 
-## dem 1. Januar 1971 nachweisbar für die genannten Zwecke abgetreten und abparzelliert wurden.
-
-### § 13 <a id="art-13"></a>
+#### § 13 <a id="art-13"></a>
 
 Verbot mehrfacher Berücksichtigung der gleichen Grundstücksfläche
 
@@ -205,21 +203,23 @@ Ausnützungsübertragung
 
 ## b. die Grundstücke nicht benachbart sind; die Entfernung darf aber höchstens 100 m betragen, von Grundstücksgrenze zu Grundstücksgrenze gemessen.
 
-### 4 Die Übertragung des Rechts auf Ausnützung ist im Grundbuch auf Kosten der berechtigten Grundeigentümerin oder des berechtigen Grundeigentümers beim Grundstück, das Ausnützung abgibt, als öffentlich-rechtliche Eigentumsbeschränkung und beim Grundstück, das Ausnützung erhält, anzumerken. Der Gemeinderat hat den Antrag auf Anmerkung zu stellen.
+### 4 Die Übertragung des Rechts auf Ausnützung ist im Grundbuch auf Kosten der berechtigten Grundeigentümerin oder des berechtigen Grundeigentümers beim Grundstück, das Ausnützung abgibt, als öffentlich-rechtliche Eigentumsbeschränkung und beim Grundstück, das Ausnützung erhält, anzumerken. Die Gemeinde hat den Antrag auf Anmerkung zu stellen. 9c 
 
 #### § 15 <a id="art-15"></a>
 
 Nebenräume
 
-## Wohnbauten haben als Nebenräume nebst Wasch- und Trockenräumen Abstellräume, Keller oder Estriche von insgesamt mindestens 5 m<sup>2</sup> für Mieterinnen und Mieter von Ein- und Zweizimmerwohnungen und von insgesamt mindestens 7 m<sup>2</sup> für Mieterinnen und Mieter grösserer Wohnungen aufzuweisen.
+## Wohnbauten haben als Nebenräume nebst Wasch- und Trockenräumen Abstellräume, Keller oder Estriche von insgesamt mindestens 5 m2 für Mieterinnen und Mieter von Ein- und Zweizimmerwohnungen und von insgesamt mindestens 7 m2 für Mieterinnen und Mieter grösserer Wohnungen aufzuweisen.
 
 ### § 16 <a id="art-16"></a>
 
 Bestehende anrechenbare Geschossflächen
 
-## Bestehende, am 1. Januar 1996 mit der Änderung der Vollzugsverordnung zum Planungs- und Baugesetz vom 19. Dezember 1995 10 anrechenbar gewordene Geschossflächen dürfen genutzt oder benutzbar gemacht werden, auch wenn infolge dieser Änderung die massgebliche Ausnützungsziffer überschritten ist.
+## Bestehende, am 1. Januar 1996 mit der Änderung der Vollzugsverordnung zum Planungs- und Baugesetz vom 19. Dezember 1995 10 anrechenbar gewordene Geschossflächen dürfen genutzt oder benutzbar gemacht
 
-b. Überbauungsziffer
+## werden, auch wenn infolge dieser Änderung die massgebliche Ausnützungsziffer überschritten ist.
+
+## b. Überbauungsziffer
 
 ### § 17 <a id="art-17"></a>
 
@@ -227,11 +227,7 @@ Berechnung
 
 ## Die Überbauungsziffer wird wie folgt berechnet:
 
-## überbaubare Grundfläche
-
-## _____________________________________
-
-## Überbauungsziffer = anrechenbare Grundstücksfläche gemäss § 12
+## überbaubare Grundfläche Überbauungsziffer = _____________________________________ anrechenbare Grundstücksfläche gemäss § 12
 
 ### § 18 <a id="art-18"></a>
 
@@ -263,9 +259,9 @@ Verbot mehrfacher Berücksichtigung der gleichen Grundstücksfläche und Übertr
 
 ### 2 Für die Übertragung des Rechts auf die nicht beanspruchte überbaubare Grundfläche eines Grundstücks auf ein anderes Baugrundstück gilt sinngemäss § 14.
 
-c. Baumassenziffer
+## c. Baumassenziffer
 
-#### § 20 <a id="art-20"></a>
+### § 20 <a id="art-20"></a>
 
 Berechnung
 
@@ -293,9 +289,9 @@ Verbot mehrfacher Berücksichtigung der gleichen Grundstücksfläche und Übertr
 
 ### 2 Für die Übertragung des Rechts auf nicht beanspruchten umbauten Raum eines Grundstücks auf ein anderes Baugrundstück gilt sinngemäss § 14.
 
-d. Grünflächenziffer
+## d. Grünflächenziffer
 
-#### § 23 <a id="art-23"></a>
+### § 23 <a id="art-23"></a>
 
 Berechnung
 
@@ -313,9 +309,9 @@ Grünfläche
 
 ### 3 Nicht anrechenbar sind bestehende Wälder und öffentliche Gewässer.
 
-e. Versiegelungsanteil
+## e. Versiegelungsanteil
 
-#### § 25 <a id="art-25"></a>
+### § 25 <a id="art-25"></a>
 
 Berechnung
 
@@ -337,13 +333,15 @@ Versiegelte und unversiegelte Flächen
 
 Übersicht über den Stand der Erschliessung
 
-### 1 Der Gemeinderat erstellt die Übersicht über den Stand der Erschliessung nach Artikel 31 der Raumplanungsverordnung vom 28. Juni 2000 11 und führt diese entsprechend der baulichen Entwicklung nach.
+### 1 Die Gemeinde erstellt die Übersicht über den Stand der Erschliessung nach Artikel 31 der Raumplanungsverordnung vom 28. Juni 2000 11 und führt diese entsprechend der baulichen Entwicklung nach. 11a 
 
-### 2 Er erstattet der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation 12 alle fünf Jahre Bericht über den Stand der Erschliessung und der Überbauung der Bauzonen.
+### 2 Sie erstattet der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation 12 alle fünf Jahre Bericht über den Stand der Erschliessung und der Überbauung der Bauzonen. 11a 
 
-### 3 Das Bau-, Umwelt- und Wirtschaftsdepartement kann Richtlinien zur einheitlichen Darstellung der Erschliessungs- und Überbauungsübersichten erlassen. 13 
+### 3 Das Bau-, Umwelt- und Wirtschaftsdepartement kann Richtlinien zur einheitlichen Darstellung der
 
-#### § 28 <a id="art-28"></a>
+## Erschliessungs- und Überbauungsübersichten erlassen. 13
+
+### § 28 <a id="art-28"></a>
 
 Kommunaler Erschliessungsrichtplan
 
@@ -357,9 +355,9 @@ Kommunaler Erschliessungsrichtplan
 
 Erschliessung durch Private
 
-### 1 Der Gemeinderat prüft auf Gesuch hin, ob die Voraussetzungen erfüllt sind, welche die interessierten Grundeigentümerinnen und Grundeigentümer dazu berechtigen, die nach Massgabe des kommunalen Erschliessungsrichtplans durch die Gemeinde oder die besonders bezeichneten Erschliessungsträger zu erbringenden Erschliessungsleistungen selber vorzunehmen. Mit ihrem Gesuch haben die interessierten Grundeigentümerinnen und Grundeigentümer die geplanten Massnahmen und deren Finanzierung aufzuzeigen.
+### 1 Die Gemeinde prüft auf Gesuch hin, ob die Voraussetzungen erfüllt sind, welche die interessierten Grundeigentümerinnen und Grundeigentümer dazu berechtigen, die nach Massgabe des kommunalen Erschliessungsrichtplans durch die Gemeinde oder die besonders bezeichneten Erschliessungsträger zu erbringenden Erschliessungsleistungen selber vorzunehmen. Mit ihrem Gesuch haben die interessierten Grundeigentümerinnen und Grundeigentümer die geplanten Massnahmen und deren Finanzierung aufzuzeigen. 13a 
 
-### 2 Sind die interessierten Grundeigentümerinnen und Grundeigentümer berechtigt, die Erschliessungsleistungen gemäss Absatz 1 selber vorzunehmen, und die vorgeschlagenen Massnahmen zweckmässig, hat der Gemeinderat ihnen die Verwirklichung dieser Massnahmen zu bewilligen. Vorbehalten bleiben die im Einzelnen erforderlichen Plangenehmigungs- und Projektbewilligungsverfahren nach der jeweils massgebenden Spezialgesetzgebung.
+### 2 Sind die interessierten Grundeigentümerinnen und Grundeigentümer berechtigt, die Erschliessungsleistungen gemäss Absatz 1 selber vorzunehmen, und die vorgeschlagenen Massnahmen zweckmässig, hat die Gemeinde ihnen die Verwirklichung dieser Massnahmen zu bewilligen. Vorbehalten bleiben die im Einzelnen erforderlichen Plangenehmigungs- und Projektbewilligungsverfahren nach der jeweils massgebenden Spezialgesetzgebung. 13a 
 
 ### 3 Mit dem Entscheid, Erschliessungsleistungen durch die interessierten Grundeigentümerinnen und Grundeigentümer erbringen zu lassen, ist festzulegen,
 
@@ -371,25 +369,19 @@ Erschliessung durch Private
 
 Bevorschussung der Erschliessungskosten durch Private
 
-### 1 Der Gemeinderat prüft auf Gesuch hin, ob die Voraussetzungen erfüllt sind, welche die interessierten Grundeigentümerinnen und Grundeigentümer dazu berechtigen, die nach Massgabe des kommunalen Erschliessungsrichtplans durch die Gemeinde oder die besonders bezeichneten Erschliessungsträger zu erbringenden Erschliessungsleistungen zu bevorschussen.
+### 1 Die Gemeinde prüft auf Gesuch hin, ob die Voraussetzungen erfüllt sind, welche die interessierten Grundeigentümerinnen und Grundeigentümer dazu berechtigen, die nach Massgabe des kommunalen Erschliessungsrichtplans durch die Gemeinde oder die besonders bezeichneten Erschliessungsträger zu erbringenden Erschliessungsleistungen zu bevorschussen. 13b 
 
-### 2 Sind die interessierten Grundeigentümerinnen und Grundeigentümer berechtigt, die Erschliessungsleistungen gemäss Absatz 1 zu bevorschussen, hat der Gemeinderat ihnen die Vorauszahlung zu bewilligen sowie die Höhe und die Modalitäten der Zahlung festzulegen. Vorbehalten bleiben die für die Verwirklichung der Erschliessungsanlagen im Einzelnen erforderlichen Plangenehmigungs- und Projektbewilligungsverfahren nach der jeweils massgebenden Spezialgesetzgebung.
+### 2 Sind die interessierten Grundeigentümerinnen und Grundeigentümer berechtigt, die Erschliessungsleistungen gemäss Absatz 1 zu bevorschussen, hat die Gemeinde ihnen die Vorauszahlung zu bewilligen sowie die Höhe und die Modalitäten der Zahlung festzulegen. Vorbehalten bleiben die für die Verwirklichung der Erschliessungsanlagen im Einzelnen erforderlichen Plangenehmigungs- und Projektbewilligungsverfahren nach der jeweils massgebenden Spezialgesetzgebung. 13b 
 
-### 3 Mit dem Entscheid, Erschliessungsleistungen durch die interessierten Grundeigentümerinnen und Grundeigentümer bevorschussen zu lassen, ist festzulegen, in welchem Zeitraum und mit welchen
+### 3 Mit dem Entscheid, Erschliessungsleistungen durch die interessierten Grundeigentümerinnen und Grundeigentümer bevorschussen zu lassen, ist festzulegen, in welchem Zeitraum und mit welchen Modalitäten die Gemeinde den interessierten Grundeigentümerinnen und Grundeigentümern die an die Erschliessungsanlagen geleisteten Vorauszahlungen unter Abzug ihrer eigenen Beiträge zurückzuerstatten hat.
 
-## Modalitäten die Gemeinde den interessierten Grundeigentümerinnen und Grundeigentümern die an die Erschliessungsanlagen geleisteten Vorauszahlungen unter Abzug ihrer eigenen Beiträge zurückzuerstatten hat.
+§ 31 13c        Erschliessung durch die Gemeinde
 
-### § 31 <a id="art-31"></a>
+## Erstellt die Gemeinde auf Gesuch hin anstelle der interessierten Grundeigentümerinnen und Grundeigentümer Erschliessungsanlagen oder einzelne Teile davon, kann sie für die mutmasslichen Kosten vor Beginn der Arbeiten Vorschüsse oder Sicherheiten verlangen.
 
-Erschliessung durch die Gemeinde
+§ 32 13d        Umetappierung
 
-## Erstellt die Gemeinde auf Gesuch hin anstelle der interessierten Grundeigentümerinnen und Grundeigentümer Erschliessungsanlagen oder einzelne Teile davon, kann der Gemeinderat für die mutmasslichen Kosten vor Beginn der Arbeiten Vorschüsse oder Sicherheiten verlangen.
-
-### § 32 <a id="art-32"></a>
-
-Umetappierung
-
-## Der Gemeinderat hat der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation den Beschluss über die Umteilung einer Bauzone von der zweiten in die erste Etappe zuzustellen.
+## Die Gemeinde hat der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation den Beschluss über die Umteilung einer Bauzone von der zweiten in die erste Etappe zuzustellen.
 
 ## III. Landumlegung
 
@@ -399,11 +391,9 @@ Vorprüfungsbehörde
 
 ## Vorprüfungsbehörde im Landumlegungsverfahren ist das Bau-, Umwelt- und Wirtschaftsdepartement.
 
-### § 34 <a id="art-34"></a>
+§ 34 13e        Beizug von Fachleuten
 
-Beizug von Fachleuten
-
-## Der Gemeinderat kann sachverständige Beraterinnen und Berater, insbesondere Planungs- und Schätzungsfachleute, beiziehen und eine Projektleiterin oder einen Projektleiter bestimmen.
+## Die Gemeinde kann sachverständige Beraterinnen und Berater, insbesondere Planungs- und Schätzungsfachleute, beiziehen und eine Projektleiterin oder einen Projektleiter bestimmen.
 
 ### § 35 <a id="art-35"></a>
 
@@ -411,11 +401,9 @@ Alter Besitzstand
 
 ## Die Grundlagen für die Landumlegung bilden das Vermessungswerk und die Eintragungen im Grundbuch.
 
-### § 36 <a id="art-36"></a>
+§ 36 13f        Landumlegungsentscheid
 
-Landumlegungsentscheid
-
-## Der Gemeinderat teilt den Landumlegungsentscheid nach dem Eintritt der Rechtskraft dem Grundbuchamt mit. Dieses merkt allfällige Eigentumsbeschränkungen, die im Landumlegungsentscheid verfügt wurden, im Grundbuch an.
+## Die Gemeinde teilt den Landumlegungsentscheid nach dem Eintritt der Rechtskraft dem Grundbuchamt mit. Dieses merkt allfällige Eigentumsbeschränkungen, die im Landumlegungsentscheid verfügt wurden, im Grundbuch an.
 
 ### § 37 <a id="art-37"></a>
 
@@ -433,7 +421,7 @@ Landumlegungsplan
 
 Vermarchung, Vermessung, grundbuchliche Behandlung
 
-### 1 Der Gemeinderat lässt den neuen Bestand aufgrund des genehmigten Landumlegungsplans vermarchen und vermessen. Er meldet die sich aus dem Landumlegungs- und dem Mutationsplan ergebenden Eintragungen, Abänderungen und Löschungen beim Grundbuchamt an.
+### 1 Die Gemeinde lässt den neuen Bestand aufgrund des genehmigten Landumlegungsplans vermarchen und vermessen. Sie meldet die sich aus dem Landumlegungs- und dem Mutationsplan ergebenden Eintragungen, Abänderungen und Löschungen beim Grundbuchamt an. 13g 
 
 ### 2 Der Anmeldung beim Grundbuchamt sind der Landumlegungsplan, der Mutationsplan, der Genehmigungsentscheid und die Ausweise über die Bezahlung der Entschädigungen gemäss § 93 Absätze 2 und 3 PBG beizulegen.
 
@@ -441,7 +429,7 @@ Vermarchung, Vermessung, grundbuchliche Behandlung
 
 Kosten
 
-### 1 Der Gemeinderat arbeitet einen Kostenverteiler aus, und zwar nötigenfalls getrennt für die Kosten
+### 1 Die Gemeinde arbeitet einen Kostenverteiler aus, und zwar nötigenfalls getrennt für die Kosten 13h
 
 ## a. der Ausscheidung von Land für Gemeinbedarf gemäss § 92 PBG,
 
@@ -451,17 +439,15 @@ Kosten
 
 ### 3 Der Kostenverteiler ist den beteiligten Grundeigentümerinnen und Grundeigentümern bekannt zu geben.
 
-### 4 Gegen den Kostenverteiler kann innert 30 Tagen seit Mitteilung beim Gemeinderat schriftlich und begründet Einsprache erhoben werden.
+### 4 Gegen den Kostenverteiler kann innert 30 Tagen seit Mitteilung schriftlich und begründet Einsprache erhoben werden. 13h 
 
-### 5 Der Gemeinderat entscheidet über die Einsprachen, wenn sie nicht gütlich erledigt werden können.
+### 5 Die Gemeinde entscheidet über die Einsprachen, wenn sie nicht gütlich erledigt werden können. 13h
 
 ### 6 Die Kostenbeiträge werden 30 Tage nach ihrer rechtskräftigen Festsetzung fällig; sie sind ab diesem Zeitpunkt zu fünf Prozent zu verzinsen.
 
-#### § 41 <a id="art-41"></a>
+§ 41 13i        Privatrechtliche Vereinbarung
 
-Privatrechtliche Vereinbarung
-
-## Privatrechtliche Vereinbarungen, die eine vom Gemeinderat beschlossene Landumlegung zum Gegenstand haben, sind öffentlich zu beurkunden. Der Landumlegungsplan bedarf auch in diesem Fall der Genehmigung des Regierungsrats.
+## Privatrechtliche Vereinbarungen, die eine von der Gemeinde beschlossene Landumlegung zum Gegenstand haben, sind öffentlich zu beurkunden. Der Landumlegungsplan bedarf auch in diesem Fall der Genehmigung des Regierungsrates.
 
 ## IV. Bauvorschriften
 
@@ -473,11 +459,9 @@ Mehrlängenzuschlag
 
 ## Bei der Ermittlung der gesamten Fassadenlänge zur Berechnung des Mehrlängenzuschlags nach § 122 Absatz 5 PBG bleibt eine zurückgesetzte Fassade um das Mass ihrer Zurücksetzung gegenüber der massgebenden Fassade unberücksichtigt.
 
-§ 43 14     Waldabstand
+§ 43 14         Waldabstand
 
-### 1 Die Baubewilligungsbehörde holt, bevor sie Ausnahmen vom gesetzlichen Waldabstand bis minimal 15 m für Wohn- und Arbeitsräume sowie 10 m für die übrigen Bauten und Anlagen bewilligt, die Stellungnahme
-
-## der Dienststelle Landwirtschaft und Wald ein.
+### 1 Die Baubewilligungsbehörde holt, bevor sie Ausnahmen vom gesetzlichen Waldabstand bis minimal 15 m für Wohn- und Arbeitsräume sowie 10 m für die übrigen Bauten und Anlagen bewilligt, die Stellungnahme der Dienststelle Landwirtschaft und Wald ein.
 
 ### 2 Bauten und Anlagen unterhalb der Minimalabstände nach Absatz 1 bewilligt die Dienststelle Landwirtschaft und Wald, wenn die Voraussetzungen für eine Rodungsbewilligung sinngemäss erfüllt sind. In den übrigen, in § 136 Absatz 4 PBG angeführten Fällen entscheidet das Bau-, Umwelt- und Wirtschaftsdepartement. Vorbehalten bleibt § 192a Absätze 3–5 PBG.
 
@@ -507,7 +491,9 @@ Seilbahnen und Skilifte
 
 Rohrleitungen
 
-### 1 Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation bewilligt den Bau und den Betrieb von Rohrleitungsanlagen nach Artikel 42 des Rohrleitungsgesetzes vom 4. Oktober 1963 16 . Dabei finden die Vorschriften in den §§ 188ff. PBG sinngemäss Anwendung. Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation übt auch die Aufsicht über diese Anlagen aus.
+### 1 Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation bewilligt den Bau und den Betrieb von Rohrleitungsanlagen nach Artikel 42 des Rohrleitungsgesetzes vom 4. Oktober 1963 16 . Dabei finden die Vorschriften in den §§ 188ff. PBG sinngemäss Anwendung. Die Dienststelle Raumentwicklung,
+
+## Wirtschaftsförderung und Geoinformation übt auch die Aufsicht über diese Anlagen aus.
 
 ### 2 Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation kann gestützt auf Artikel 28 der Rohrleitungsverordnung vom 2. Februar 2000 17 
 
@@ -515,9 +501,7 @@ Rohrleitungen
 
 ## b. für die technische Aufsicht über Rohrleitungsanlagen mit einem Betriebsdruck (Überdruck) bis 500000 Pa (5 bar) das Technische Inspektorat des Schweizerischen Gasfachs (TISG) einsetzen,
 
-## c. für Rohrleitungsanlagen mit einem Betriebsdruck (Überdruck) über 500000 Pa (5 bar) das
-
-## Eidgenössische Rohrleitungsinspektorat mit der technischen Aufsicht betrauen.
+## c. für Rohrleitungsanlagen mit einem Betriebsdruck (Überdruck) über 500000 Pa (5 bar) das Eidgenössische Rohrleitungsinspektorat mit der technischen Aufsicht betrauen.
 
 ### 4. Gesundheit, behindertengerechtes Bauen
 
@@ -531,7 +515,9 @@ Antennen und vergleichbare Anlagen
 
 Radonstrahlung
 
-### 1 Die Dienststelle Umwelt und Energie 18 vollzieht die in der Strahlenschutzverordnung vom 22. Juni 1994 19 auf dem Gebiet der Radonstrahlung dem Kanton übertragenen Aufgaben.
+### 1 Die Dienststelle Umwelt und Energie 18 vollzieht die in der Strahlenschutzverordnung vom 22. Juni 1994
+
+### 19 auf dem Gebiet der Radonstrahlung dem Kanton übertragenen Aufgaben.
 
 ### 2 Bei Bauten, für deren Erstellung, bauliche Änderung oder Änderung in der Nutzung eine Baubewilligung einzuholen ist, ordnen die Baubewilligungsbehörden jener Gemeinden, in denen sich Gebiete mit erhöhten Radongaskonzentrationen befinden, die zur Einhaltung der bundesrechtlich geforderten Grenzwerte für Radongaskonzentrationen notwendigen baulichen Massnahmen an. Anzustreben ist die Unterschreitung der dort angegebenen Richtwerte.
 
@@ -563,7 +549,7 @@ Behindertengerechtes Bauen
 
 ### 5. Wärmeisolation 20
 
-§ 52a 21   Begriffe
+§ 52a 21       Begriffe
 
 ### 1 Als Neubauten im Sinn von § 164 Absatz 1 PBG gelten auch Anbauten und neubauähnliche Änderungen an bestehenden Bauten.
 
@@ -573,11 +559,11 @@ Behindertengerechtes Bauen
 
 ## b. wenn mit der neuen Nutzung eine Erhöhung der Raumlufttemperatur verbunden und dadurch ein höherer Energieverbrauch zu erwarten ist.
 
-§ 52b 22   Wärmeschutznachweis, Systemanforderung
+§ 52b 22       Wärmeschutznachweis, Systemanforderung
 
 ### 1 Bei Neubauten ist der Wärmeschutz ausreichend, wenn der Heizwärmebedarf (Q<sup>h</sup>), berechnet gemäss SIA- Norm 380/1 über thermische Energie im Hochbau, den Grenzwert
 
-## H<sup>g</sup> = H<sup>g0</sup> + rH<sup>g</sup> (A/EBF) MJ/m<sup>2</sup>a
+## H<sup>g</sup> = H<sup>g0</sup> + rH<sup>g</sup> (A/EBF) MJ/m2a
 
 ## nicht übersteigt (Systemanforderung).
 
@@ -585,7 +571,7 @@ Behindertengerechtes Bauen
 
 ### 3 Als Berechnungsgrundlage sind die Klimadaten der Station Luzern zu verwenden.
 
-§ 52c 23   Wärmeschutznachweis, Einzelanforderungen
+§ 52c 23       Wärmeschutznachweis, Einzelanforderungen
 
 ### 1 Wenn bei Neubauten die Summe der Flächen aller Fenster, Türen und Tore 20 Prozent der Energiebezugsfläche nicht übersteigt, genügt als Nachweis eines ausreichenden Wärmeschutzes
 
@@ -593,11 +579,11 @@ Behindertengerechtes Bauen
 
 ## b. die Einhaltung der Grenzwerte der Wärmebrücken nach der SIA-Norm 380/1 über thermische Energie im Hochbau.
 
-## U-Wert W/(m <sup>2</sup>K) Bauteil zu Bauteil zu Aussenklima unbeheizten Räumen oder weniger als 2 oder mehr als 2 m m im Erdreich im Erdreich opake Bauteile 0,30 0,40 (Dach, Wand, Boden) opake Bauteile mit 0,25 0,30 Flächenheizungen Fenster, Fenstertüren 1,70 2,00 Fenster mit 1,20 1,60 vorgelagerten Heizkörpern unverglaste Türen 2,00 2,00 Tore (Türen > 4 m<sup>2</sup>) 2,40 2,40
+## U-Wert W/(m <sup>2</sup>K) Bauteil zu Bauteil zu Aussenklima unbeheizten Räumen oder weniger als 2 oder mehr als 2 m m im Erdreich im Erdreich opake Bauteile 0,30 0,40 (Dach, Wand, Boden) opake Bauteile mit 0,25 0,30 Flächenheizungen Fenster, Fenstertüren 1,70 2,00 Fenster mit 1,20 1,60 vorgelagerten Heizkörpern unverglaste Türen 2,00 2,00 Tore (Türen > 4 m2) 2,40 2,40
 
 ### 2 Bei Änderungen an bestehenden Bauten ist der Nachweis gemäss Absatz 1 immer zulässig, wobei die gleichen Grenzwerte einzuhalten sind.
 
-§ 52d 24   Spezialfälle
+§ 52d 24       Spezialfälle
 
 ### 1 Die Baubewilligungsbehörde kann auf Gesuch hin die Anforderungen an den Wärmeschutz herabsetzen
 
@@ -613,9 +599,7 @@ Behindertengerechtes Bauen
 
 ### 2 Das Gesuch um Herabsetzung der Anforderungen an den Wärmeschutz ist mit dem Baugesuch einzureichen und zu begründen. In der Begründung sind angemessene Wärmeschutzmassnahmen vorzuschlagen.
 
-### 3 Für Bauten, deren Räume während der Heizperiode nicht oder auf weniger als 10 °C beheizt werden, sowie
-
-## Gewächshäuser und Fahrnisbauten entfällt der Nachweis des Wärmeschutzes gemäss den §§ 52b und 52c. Diese Bauten erfüllen die Anforderungen an den Wärmeschutz, wenn ihre Hülle in Abstimmung auf die Raumlufttemperatur fachgerecht konstruiert ist.
+### 3 Für Bauten, deren Räume während der Heizperiode nicht oder auf weniger als 10 °C beheizt werden, sowie Gewächshäuser und Fahrnisbauten entfällt der Nachweis des Wärmeschutzes gemäss den §§ 52b und 52c. Diese Bauten erfüllen die Anforderungen an den Wärmeschutz, wenn ihre Hülle in Abstimmung auf die Raumlufttemperatur fachgerecht konstruiert ist.
 
 ### 6. Einkaufs- und Fachmarktzentren
 
@@ -665,7 +649,7 @@ Eignung, Anforderungen
 
 Betrieb
 
-### 1 Die Betriebsbewilligung des Gemeinderats für die Aufnahme, die Erweiterung oder die Änderung eines Campingbetriebs darf erst erteilt werden, wenn
+### 1 Die Betriebsbewilligung der Gemeinde für die Aufnahme, die Erweiterung oder die Änderung eines Campingbetriebs darf erst erteilt werden, wenn 24a 
 
 ## a. die Anlagen vorschriftsgemäss erstellt und betriebsbereit sind,
 
@@ -677,7 +661,7 @@ Betrieb
 
 ## e. eine Platzordnung vorliegt, die insbesondere durch Vorschriften über das Aufnahmeverfahren, die Taxen, das Verhalten auf dem Platz, die Nachtruhe, das Spielen, die Hundehaltung und die Sanktionen Gewähr für den ordentlichen Betrieb des Platzes bietet.
 
-### 2 Die Inhaberin oder der Inhaber der Betriebsbewilligung oder die oder der dem Gemeinderat gemeldete Platzverantwortliche hat
+### 2 Die Inhaberinnen oder Inhaber der Betriebsbewilligung oder die der Gemeinde gemeldeten Platzverantwortlichen haben 24a 
 
 ## a. für die Einhaltung der Platzordnung zu sorgen,
 
@@ -689,15 +673,13 @@ Betrieb
 
 ## e. die Kurtaxe zu erheben, soweit die Gemeinde eine solche erhebt, und sie der Gemeinde weiterzuleiten.
 
-### § 57 <a id="art-57"></a>
+§ 57 24b        Aufsicht, Vollzug
 
-Aufsicht, Vollzug
+### 1 Die Gemeinde übt die Aufsicht über das Campingwesen aus.
 
-### 1 Der Gemeinderat oder die von ihm bezeichnete Stelle übt die Aufsicht über das Campingwesen aus.
+### 2 Der Gemeinde und den kantonalen Aufsichts- und Polizeiorganen steht insbesondere die Befugnis zur Kontrolle des Campingbetriebs zu.
 
-### 2 Dem Gemeinderat oder der von ihm bezeichneten Stelle sowie den kantonalen Aufsichts- und Polizeiorganen steht insbesondere die Befugnis zur Kontrolle des Campingbetriebs zu.
-
-### 3 Der Gemeinderat kann bei mangelhaftem Unterhalt, vorschriftswidrigem Betrieb oder ungenügender Verwaltung die Betriebsbewilligung widerrufen oder andere geeignete Anordnungen treffen.
+### 3 Die Gemeinde kann bei mangelhaftem Unterhalt, vorschriftswidrigem Betrieb oder ungenügender Verwaltung die Betriebsbewilligung widerrufen oder andere geeignete Anordnungen treffen.
 
 ### 8. Bauvorhaben ausserhalb der Bauzonen
 
@@ -717,9 +699,9 @@ Schützenswerte Bauten und Anlagen
 
 ## b. sie im Zonenplan, im Bau- und Zonenreglement oder in einem Bebauungsplan als schützenswerte Kulturobjekte angeführt sind,
 
-## c. dies der Gemeinderat auf Gesuch hin gestützt auf einen zustimmenden Entscheid der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation im Einzelfall so verfügt; die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation holt dazu die Stellungnahme des Amts für Denkmalpflege und Archäologie ein.
+## c. dies die Gemeinde auf Gesuch hin gestützt auf einen zustimmenden Entscheid der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation im Einzelfall so verfügt; die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation holt dazu die Stellungnahme des Amts für Denkmalpflege und Archäologie ein 24c .
 
-### 2 Über das Gesuch nach Absatz 1c entscheiden der Gemeinderat und die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation im Baubewilligungsverfahren. Sie können vorweg auch nur über das Gesuch befinden.
+### 2 Über das Gesuch nach Absatz 1c entscheiden die Gemeinde und die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation im Baubewilligungsverfahren. Sie können vorweg auch nur über das Gesuch befinden. 24c 
 
 ## V. Baubewilligungspflicht und Baubewilligungsverfahren
 
@@ -771,23 +753,25 @@ Baubewilligungspflichtige Bauten und Anlagen
 
 Baubewilligungsfreie Bauten und Anlagen
 
-### 1 Von der Baubewilligungspflicht ausgenommen sind Bauten und Anlagen oder Änderungen derselben, für die nach dem gewöhnlichen Lauf der Dinge kein Interesse der Öffentlichkeit oder der Nachbarn besteht, die Übereinstimmung mit den öffentlich-rechtlichen Bau- und Nutzungsvorschriften vorgängig zu kontrollieren.
+### 1 Von der Baubewilligungspflicht ausgenommen sind Bauten und Anlagen oder Änderungen derselben, für
+
+## die nach dem gewöhnlichen Lauf der Dinge kein Interesse der Öffentlichkeit oder der Nachbarn besteht, die Übereinstimmung mit den öffentlich-rechtlichen Bau- und Nutzungsvorschriften vorgängig zu kontrollieren.
 
 ### 2 Keiner Baubewilligung bedürfen in der Regel
 
-## a. der Gebäudehülle und der Umgebung angepasste Parabolantennen bis zu 0,6 m Durchmesser sowie den gleichen Anforderungen genügende, nicht reflektierende Solaranlagen bis zu 10 m<sup>2</sup> Fläche, ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten Gebäuden,
+## a. der Gebäudehülle und der Umgebung angepasste Parabolantennen bis zu 0,6 m Durchmesser sowie den gleichen Anforderungen genügende, nicht reflektierende Solaranlagen bis zu 10 m2 Fläche, ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten Gebäuden,
 
-## b. direkt auf dem Boden aufgestellte Parabolantennen und Solaranlagen bis zu 10 m <sup>2</sup> Fläche,
+## b. direkt auf dem Boden aufgestellte Parabolantennen und Solaranlagen bis zu 10 m2 Fläche,
 
-## c. bis zu zwei höchstens je 0,8 m<sup>2</sup> grosse Dachflächenfenster pro Hauptdachfläche, ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten Gebäuden,
+## c. bis zu zwei höchstens je 0,8 m2 grosse Dachflächenfenster pro Hauptdachfläche, ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten Gebäuden,
 
 ## d. nicht gewerblichen Zwecken dienende bauliche Anlagen der Garten- oder Aussenraumgestaltung wie Gartenwege und -treppen, Sitzplatzbefestigungen, Sandkästen und Planschbecken für Kinder, Feuerstellen und Gartencheminées, Brunnen, Teiche, künstlerische Plastiken, Fahnenmasten, Ställe oder Gehege für einzelne Kleintiere,
 
 ## e. Mauern und Einfriedungen bis 1,5 m Höhe ab gewachsenem Terrain,
 
-## f. Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen bis 1,5 m Höhe ab gewachsenem Terrain, welche nicht mehr als 150 m<sup>3</sup> umfassen, innerhalb der Bauzonen,
+## f. Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen bis 1,5 m Höhe ab gewachsenem Terrain, welche nicht mehr als 150 m3 umfassen, innerhalb der Bauzonen,
 
-## g. Kleinstbauvorhaben wie Treib- und Gartenhäuschen mit maximal 4 m <sup>2</sup> Grundfläche, Werkzeugtruhen, einzelne Automaten,
+## g. Kleinstbauvorhaben wie Treib- und Gartenhäuschen mit maximal 4 m2 Grundfläche, Werkzeugtruhen, einzelne Automaten,
 
 ## h. Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen sowie Materiallager bis zu einer Dauer von höchstens einem Monat,
 
@@ -817,7 +801,7 @@ Baugesuch, Beilagen
 
 ## h. ein Übersichtsplan im Massstab 1:500 bis 1:2000 mit der weiteren Umgebung, ein Modell und ein Schattenwurfdiagramm bei Hochhäusern gemäss § 166 Absatz 1 PBG.
 
-### 2 Der Gemeinderat und die von ihm bezeichnete Stelle können weitere für die Prüfung und Beurteilung des Bauvorhabens notwendige Unterlagen (Fotografien, Grundbuchauszüge, Modelle usw.) einverlangen.
+### 2 Die Gemeinde kann weitere für die Prüfung und Beurteilung des Bauvorhabens notwendige Unterlagen (Fotografien, Grundbuchauszüge, Modelle usw.) einverlangen. 25a 
 
 ### 3 Bei Um-, An- und Ausbauten oder anderen Änderungen sind bestehende Bauteile schwarz oder grau, neue rot und abzubrechende gelb zu kennzeichnen.
 
@@ -869,7 +853,9 @@ Koordination
 
 ### 2 Die kantonale Leit- oder Entscheidsbehörde stellt die mitwirkenden kantonalen Behörden fest und bestimmt die Fristen und die Form für deren Berichte. Sie wirkt im Weiteren auf die inhaltliche Abstimmung der Berichte der mitwirkenden kantonalen Behörden sowie der kommunalen Baubewilligung mit dem kantonalen Entscheid hin, der alle in der gleichen Sache erforderlichen Bewilligungen und Verfügungen umfasst.
 
-### 3 Bei Streitigkeiten über die Notwendigkeit, die Baubewilligung mit weiteren Bewilligungen und Verfügungen in der gleichen Sache zu koordinieren, trifft die Leitbehörde einen verfahrensleitenden Entscheid. Wenn über die inhaltliche Ausgestaltung des kantonalen Entscheids, der alle in der gleichen Sache erforderlichen Bewilligungen und Verfügungen umfasst, unter den mitwirkenden kantonalen Behörden Uneinigkeit besteht und ein Bereinigungsgespräch erfolglos bleibt, entscheidet
+### 3 Bei Streitigkeiten über die Notwendigkeit, die Baubewilligung mit weiteren Bewilligungen und Verfügungen in der gleichen Sache zu koordinieren, trifft die Leitbehörde einen verfahrensleitenden Entscheid. Wenn über die inhaltliche Ausgestaltung des kantonalen Entscheids, der alle in der gleichen
+
+## Sache erforderlichen Bewilligungen und Verfügungen umfasst, unter den mitwirkenden kantonalen Behörden Uneinigkeit besteht und ein Bereinigungsgespräch erfolglos bleibt, entscheidet
 
 ## a. der Regierungsrat, wenn er Leitbehörde ist,
 
@@ -883,11 +869,11 @@ Entscheid
 
 ### 1 Der Entscheid über das Baugesuch und die Einsprachen oder, wenn in der gleichen Sache weitere Bewilligungen und Verfügungen erforderlich sind, alle Entscheide gleichzeitig und gemeinsam sind der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in der jeweils verlangten Anzahl, mindestens aber dreifach zuzustellen.
 
-### 2 Der Gemeinderat verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.
+### 2 Die Gemeinde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter. 25b 
 
-§ 67 26     Berechnung des Wärmeschutzes
+§ 67 26         Berechnung des Wärmeschutzes
 
-## Liegen der Nachweis des genügenden Wärmeschutzes nach § 52b (Systemanforderung) oder nach § 52c (Einzelanforderungen) und die dazu erforderlichen Angaben für die Berechnung des Wärmeschutzes noch nicht vor, ist die Baubewilligung an den Vorbehalt zu knüpfen, dass sie dem Gemeinderat oder der von ihm bezeichneten Stelle vor Baubeginn zur Genehmigung einzureichen sind. Wo dies nötig ist, kann der Gemeinderat oder die von ihm bezeichnete Stelle für die Prüfung der Berechnung des Wärmeschutzes auf Kosten der Bauherrschaft aussenstehende Fachleute zuziehen. Die Bauherrschaft ist vorgängig zu informieren.
+## Liegen der Nachweis des genügenden Wärmeschutzes nach § 52b (Systemanforderung) oder nach § 52c (Einzelanforderungen) und die dazu erforderlichen Angaben für die Berechnung des Wärmeschutzes noch nicht vor, ist die Baubewilligung an den Vorbehalt zu knüpfen, dass sie der Gemeinde vor Baubeginn zur Genehmigung einzureichen sind. Wo dies nötig ist, kann die Gemeinde für die Prüfung der Berechnung des Wärmeschutzes auf Kosten der Bauherrschaft aussenstehende Fachleute zuziehen. Die Bauherrschaft ist vorgängig zu informieren.
 
 ### § 68 <a id="art-68"></a>
 
@@ -919,15 +905,13 @@ Gebühren
 
 ### 1 Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 28 .
 
-### 2 Für die weiteren, nicht durch Entscheid abzuschliessenden Aufgaben im Bereich der
-
-## Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden Gebühren nach Zeitaufwand. Diese betragen pro Stunde 50 bis 250 Franken.
+### 2 Für die weiteren, nicht durch Entscheid abzuschliessenden Aufgaben im Bereich der Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden Gebühren nach Zeitaufwand. Diese betragen pro Stunde 50 bis 250 Franken.
 
 ## VII. Schlussbestimmungen
 
-§ 71 29     Schweizer Normen
+§ 71 29         Schweizer Normen
 
-## Die Gemeindeverwaltungen legen die folgenden Schweizer Normen zur ständigen Einsichtnahme auf:
+## Die Gemeinden legen die folgenden Schweizer Normen zur ständigen Einsichtnahme auf: 29a
 
 ## – SIA-Norm 358 über Geländer und Brüstungen,
 
@@ -1017,15 +1001,39 @@ Inkrafttreten
 
 9 SR 700
 
+9a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+9b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+9c Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 10 G 1995 540
 
 11 SR 700.1
+
+11a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 12 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 27, 32, 46, 47, 58, 59, 64 und 66 die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
 
 13 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 216).
 
-14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 216).
+13a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+13b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+13c Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+13d Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+13e Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+13f Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+13g Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+13h Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+13i Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445). 14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 216).
 
 15 SR 743.22
 
@@ -1047,13 +1055,27 @@ Inkrafttreten
 
 24 Eingefügt durch Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335).
 
-25 Fassung gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335). 26 Fassung gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335).
+24a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+24b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+24c Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+25 Fassung gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335).
+
+25a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+25b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+26 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 27 SRL Nr. 40
 
 28 SRL Nr. 681
 
 29 Fassung gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335).
+
+29a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 30 G 1990 59 (SRL Nr. 736)
 
@@ -1063,9 +1085,7 @@ Inkrafttreten
 
 33 SRL Nr. 701
 
-34 SRL Nr. 703
-
-35 SRL Nr. 711
+34 SRL Nr. 703 35 SRL Nr. 711
 
 36 SRL Nr. 712
 
@@ -1336,3 +1356,6 @@ verordnung
 | §§ 27, 43 | geändert |
 | 3. | Änderung | 11. 6. 04 | — | G 2004 335 | Ingress, §§ 62, 67, 71 | geändert |
 | Titel nach § 52, §§ 52a–d | eingefügt |
+| 4. | Änderung | 11. 12. 07 | — | G 2007 445 | §§ 7, 9, 14, 27, 29–32, | geändert |
+
+34, 36, 39–41, 56, 57, 59, 62, 66, 67, 71
