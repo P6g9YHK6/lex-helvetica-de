@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [921.1](921.1%20Gesetz%20%C3%BCber%20den%20Wald%20und%20den%20Schutz%20vor%20Naturereignissen%20%28WSG%29.md) | Gesetz über den Wald und den Schutz vor Naturereignissen | WSG | 1999-11-01 | 2007-01-01 ([FR 2006_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1767/pdf_file)) |
+| [921.1](921.1%20Gesetz%20%C3%BCber%20den%20Wald%20und%20den%20Schutz%20vor%20Naturereignissen%20%28WSG%29.md) | Gesetz über den Wald und den Schutz vor Naturereignissen | WSG | 1999-11-01 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
 | [921.11](921.11%20Reglement%20%C3%BCber%20den%20Wald%20und%20den%20Schutz%20vor%20Naturereignissen%20%28WSR%29.md) | Reglement über den Wald und den Schutz vor Naturereignissen | WSR | 2002-01-01 | 2005-06-01 ([FR 2004_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2611/pdf_file)) |
 | [921.12](921.12%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20des%20Borkenk%C3%A4fers.md) | Verordnung über die Bekämpfung des Borkenkäfers |  | 2005-03-01 | 2005-03-01 ([FR 2005_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1955/pdf_file)) |
 | [921.16](921.16%20Verordnung%20%C3%BCber%20die%20Kantonsbeitr%C3%A4ge%20f%C3%BCr%20den%20Wald%20und%20den%20Schutz%20vor%20Naturereignissen.md) | Verordnung über die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen |  | 2004-04-01 | 2005-01-01 ([FR 2004_151](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2625/pdf_file)) |
