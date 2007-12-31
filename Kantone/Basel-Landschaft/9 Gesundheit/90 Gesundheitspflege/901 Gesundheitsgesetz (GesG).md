@@ -4,7 +4,7 @@ nr: "901"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://bl.clex.ch/app/de/texts_of_law/901"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2008-02-21"
 in_force_since: "2003-01-01"
@@ -331,35 +331,47 @@ Ebene mit der Vorsorge oder Fürsorge im Gesundheitswesen befassen, Beiträge le
 
 <sup>2</sup> Die Gemeinden ermöglichen Haus- oder Heimgeburten. Sie beteiligen sich an den durch die Krankenkassen oder andere Garanten nicht gedeckten Kosten.
 
-### § 43 Krankenfürsorge <a id="art-43"></a>
+### § 43<sup>2</sup> Spitex <a id="art-43"></a>
 
-Die Gemeinden sorgen dafür, dass bedürftige, hilflose oder vernachlässigte Kranke die notwendige Behandlung und Pflege erhalten.
+<sup>1</sup> Die Gemeinden stellen die Koordination und das Angebot der spitalexternen Haus- und Krankenpflege (Spitex) sicher. Sie tragen die daraus entstehenden Kosten nach Abzug der Beiträge Dritter und eines angemessenen Anteils der Leistungsbezüger.
 
-### § 44 Transport von Kranken und Verunfallten <a id="art-44"></a>
+<sup>2</sup> Das Spitex-Angebot umfasst mindestens die Leistungen, welche durch die Sozialversiche-rungen als Pflichtleistungen vergütet werden, die erforderlichen Hauswirtschaftsleistungen, die Betreuungsangebote, die Mahlzeitendienste sowie die Tages- und Nachtangebote.
+
+<sup>3</sup> Der Regierungsrat erlässt unter Mitwirkung der Gemeinden die erforderlichen Standards für eine kantonsweit einheitliche Qualitätssicherung. Er kann diesbezüglich bereits bestehende Qualitätsstandards von Fachorganisationen verbindlich erklären.
+
+<sup>4</sup> Die Gemeinden vollziehen im Bereich der Spitex die Übergangsbestimmung zu bis
+
+### 3
+
+#### Art. 101 <a id="art-101"></a>
+
+gemäss Ziffer 24 des Bundesgesetzes vom 6. Oktober 2006 über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) und tragen die daraus entstehenden Kosten.
+
+#### § 44 Transport von Kranken und Verunfallten <a id="art-44"></a>
 
 Der Kanton organisiert den Transport von Kranken und Verunfallten.
 
-### § 45 Immissionen <a id="art-45"></a>
+#### § 45 Immissionen <a id="art-45"></a>
 
 Der Regierungsrat erlässt zur Verhütung und Bekämpfung gesundheitsschädlicher Immissionen Vorschriften, soweit nicht bereits eidgenössische oder kantonale bestehen.
 
-## Bekämpfung übertragbarer Krankheiten des Menschen<sup>2</sup> VIII.
+## Bekämpfung übertragbarer Krankheiten des Menschen<sup>4</sup> VIII.
 
-### § 46<sup>3</sup> Bekämpfung der Tuberkulose <a id="art-46"></a>
+11
+
+### § 46<sup>1</sup> Bekämpfung der Tuberkulose <a id="art-46"></a>
 
 <sup>1</sup> Private gemeinnützige Organisationen können im Rahmen der Bekämpfung der Tuberkulose sowie in der Tuberkulosefürsorge mit Aufgaben betraut werden. Sie erhalten einen jährlichen Beitrag.
 
 <sup>2</sup> Das Bewohnen von Räumen, die der Verbreitung der Tuberkulose Vorschub leisten, kann untersagt werden.
 
-### § 47<sup>4</sup> Zwangsabsonderung <a id="art-47"></a>
+### § 47<sup>2</sup> Zwangsabsonderung <a id="art-47"></a>
 
-<sup>1</sup> Personen, die eine übertragbare Krankheit weiterverbreiten können, dürfen nötigenfalls gegen ihren Willen vom Kantonsarzt zur Absonderung in einer geeigneten Anstalt untergebracht oder zurückbehalten werden.<sup>5</sup>
+<sup>1</sup> Personen, die eine übertragbare Krankheit weiterverbreiten können, dürfen nötigenfalls gegen ihren Willen vom Kantonsarzt zur Absonderung in einer geeigneten Anstalt untergebracht oder zurückbehalten werden.<sup>3</sup>
 
-<sup>2</sup> Die Vorschriften über die gerichtliche Beurteilung und das Verfahren bei fürsorgerischer Freiheitsentziehung gelten sinngemäss, ausgenommen diejenigen 11
+<sup>2</sup> Die Vorschriften über die gerichtliche Beurteilung und das Verfahren bei fürsorgerischer Freiheitsentziehung gelten sinngemäss, ausgenommen diejenigen über die Begutachtung.
 
-über die Begutachtung.
-
-### § 47a<sup>1</sup> Massnahmekosten, Erwerbsausfall, Untersuchungskosten <a id="art-47a"></a>
+### § 47a<sup>4</sup> Massnahmekosten, Erwerbsausfall, Untersuchungskosten <a id="art-47a"></a>
 
 <sup>1</sup> Erweist sich eine Kontaktperson oder eine auf Kontakt oder Ausscheidung verdächtige Person im Nachhinein als nicht ansteckend, so leistet der Kanton einen Beitrag an die Massnahmekosten.
 
@@ -367,17 +379,17 @@ Der Regierungsrat erlässt zur Verhütung und Bekämpfung gesundheitsschädliche
 
 <sup>3</sup> Angeordnete mikrobiologische und serologische Untersuchungen gehen zulasten des Kantons, sofern es sich nicht um Pflichtleistungen der Krankenversicherung handelt.
 
-### § 47b<sup>2</sup> Impfungen <a id="art-47b"></a>
+### § 47b<sup>5</sup> Impfungen <a id="art-47b"></a>
 
 <sup>1</sup> Der Regierungsrat kann freiwillige, der Landrat kann obligatorische Impfungen für die Bevölkerung anordnen. Vorbehalten bleiben die Bestimmungen des Epidemiengesetzes.
 
 <sup>2</sup> Die Kosten der angeordneten Impfungen werden vom Kanton übernommen.
 
-### § 47c<sup>3</sup> Hygiene in den öffentlichen Schwimmbädern <a id="art-47c"></a>
+### § 47c<sup>6</sup> Hygiene in den öffentlichen Schwimmbädern <a id="art-47c"></a>
 
-Der Kanton kontrolliert das Wasser der öffentlichen Schwimmbäder. Die Kosten der Kontrollen werden dem Eigentümer belastet.
+Der Kanton kontrolliert das Wasser der öffentlichen Schwimmbäder. Die Kosten der Kontrollen werden dem Eigentümer belastet. 12
 
-### § 47d<sup>4</sup> Aufgaben der Gemeinden <a id="art-47d"></a>
+### § 47d<sup>1</sup> Aufgaben der Gemeinden <a id="art-47d"></a>
 
 <sup>1</sup> Die Gemeinden unterstützen die Behörden und private gemeinnützige Organisationen bei der Durchführung der zur Bekämpfung der Epidemien angeordneten Massnahmen-
 
@@ -385,17 +397,15 @@ Der Kanton kontrolliert das Wasser der öffentlichen Schwimmbäder. Die Kosten d
 
 <sup>3</sup> Die Gemeinden sorgen dafür, dass zu ihren Lasten ausgebildete Desinfektoren zur Verfügung stehen. Mehrere Gemeinden können den gleichen Desinfektor ernennen. Sie haben ein Rückgriffsrecht auf die Verursacher oder deren Angehörige, Härtefälle ausgenommen.
 
-### § 47e<sup>5</sup> Vollzug öffentlicher Aufgaben durch Private <a id="art-47e"></a>
+### § 47e<sup>2</sup> Vollzug öffentlicher Aufgaben durch Private <a id="art-47e"></a>
 
-Die mit öffentlichen Aufgaben betrauten Privaten stehen unter staatlicher Auf- 12
+Die mit öffentlichen Aufgaben betrauten Privaten stehen unter staatlicher Aufsicht. Für sie gelten hinsichtlich Amtsgeheimnis und Haftung die gleichen Bestimmungen wie für Beamte. Der Staat hat ihnen gegenüber ein Rückgriffsrecht. Zur Deckung ihrer Haftung haben die Privaten eine Haftpflichtversicherung abzuschliessen.
 
-sicht. Für sie gelten hinsichtlich Amtsgeheimnis und Haftung die gleichen Bestimmungen wie für Beamte. Der Staat hat ihnen gegenüber ein Rückgriffsrecht. Zur Deckung ihrer Haftung haben die Privaten eine Haftpflichtversicherung abzuschliessen.
-
-bis <sup>1</sup>
+bis <sup>3</sup>
 
 ## VIII. Bekämpfung der Alkohol- und der Drogensucht
 
-### § 47f<sup>2</sup> Alkoholtherapien <a id="art-47f"></a>
+### § 47f<sup>4</sup> Alkoholtherapien <a id="art-47f"></a>
 
 <sup>1</sup> Der Kanton bietet ambulante Therapien für alkoholkranke Personen an. Dies umfasst Frühkontakte zu alkoholkranken oder -gefährdeten Personen sowie Beratung, Begleitung und Stützung alkoholkranker Personen und ihrer Bezugspersonen.
 
@@ -403,11 +413,11 @@ bis <sup>1</sup>
 
 <sup>3</sup> Der Kanton kann diese Aufgaben aussenstehenden Fachstellen übertragen. Die Personen dieser Fachstellen unterstehen der Schweigepflicht gemäss § 16.
 
-### § 47g<sup>3</sup> Drogentherapien <a id="art-47g"></a>
+### § 47g<sup>5</sup> Drogentherapien <a id="art-47g"></a>
 
 <sup>1</sup> Der Kanton bietet ambulante Therapien für drogenkranke Personen an.
 
-<sup>2</sup> Kanton und Gemeinden richten Unterstützungen für stationäre Therapien drogenkranker Personen aus. Die Einzelheiten richten sich nach der Sozialhilfegesetzgebung.
+<sup>2</sup> Kanton und Gemeinden richten Unterstützungen für stationäre Therapien drogenkranker Personen aus. Die Einzelheiten richten sich nach der Sozialhilfegesetzgebung. 13
 
 ## IX. Heilmittel
 
@@ -419,9 +429,9 @@ bis <sup>1</sup>
 
 ### § 49 Bewilligung <a id="art-49"></a>
 
-<sup>1</sup> Wer gegen Entgelt serienmässig Arzneimittel herstellt oder im Grosshandel 13
+<sup>1</sup> Wer gegen Entgelt serienmässig Arzneimittel herstellt oder im Grosshandel
 
-abgibt, bedarf einer Bewilligung der Direktion .
+<sup>1</sup> abgibt, bedarf einer Bewilligung der Direktion .
 
 <sup>2</sup> Bei freiverkäuflichen Arzneimitteln ist eine Bewilligung nur zur Herstellung erforderlich.
 
@@ -441,27 +451,27 @@ abgibt, bedarf einer Bewilligung der Direktion .
 
 ### § 51 Gutachten der IKS <a id="art-51"></a>
 
-Die von der IKS zu prüfenden Heilmittel dürfen erst in den Verkehr gebracht werden, nachdem sie von ihr als zulässig befunden und registriert worden sind.
+Die von der IKS zu prüfenden Heilmittel dürfen erst in den Verkehr gebracht werden, nachdem sie von ihr als zulässig befunden und registriert worden sind. 14
 
 ### § 52 Abgabe von Heilmitteln und Medizinalfutter <a id="art-52"></a>
 
-<sup>1</sup> Für Anpreisung und Abgabe von Heilmitteln sind die Listen und Gutachten der IKS massgebend. Die Direktion<sup>3</sup> kann in Ausnahmefällen Abweichungen verfügen.
+<sup>1</sup> Für Anpreisung und Abgabe von Heilmitteln sind die Listen und Gutachten der IKS massgebend. Die Direktion<sup>1</sup> kann in Ausnahmefällen Abweichungen verfügen.
 
-<sup>2</sup> Die Direktion<sup>4</sup> kann über die Abgabe von Medizinalfutter besondere Vorschriften erlassen.
+<sup>2</sup> Die Direktion<sup>2</sup> kann über die Abgabe von Medizinalfutter besondere Vorschriften erlassen.
 
 ### § 53 Anpreisung <a id="art-53"></a>
 
-<sup>1</sup> Verboten sind: 14
+<sup>1</sup> Verboten sind:
 
 a. Arzneimittelanpreisungen, die irreführend oder anstössig sind oder zu zweckwidrigem Gebrauch anregen
 
 b. an die Verbraucher gerichtete Anpreisungen für rezeptpflichtige Arzneimittel, die nur in Apotheken abgegeben werden dürfen, und für Mittel, die zur Abhängigkeit führen.
 
-<sup>2</sup> Mündliche Anpreisungen von Heilmitteln sind ausserhalb der ständigen Geschäftsräume nur mit Bewilligung der Direktion<sup>1</sup> zulässig.
+<sup>2</sup> Mündliche Anpreisungen von Heilmitteln sind ausserhalb der ständigen Geschäftsräume nur mit Bewilligung der Direktion<sup>3</sup> zulässig.
 
 ### § 54 Einziehung <a id="art-54"></a>
 
-<sup>1</sup> Von der Direktion<sup>2</sup> können eingezogen werden:
+<sup>1</sup> Von der Direktion<sup>4</sup> können eingezogen werden:
 
 a. vorschriftswidrige, fehlerhaft hergestellte, verdorbene, unrechtmässig angepriesene oder zur unrechtmässigen Abgabe bestimmte Arzneimittel sowie die dazugehörenden Packungen und Behälter
 
@@ -471,29 +481,29 @@ b. die zur Herstellung solcher Arzneimittel dienenden Ausgangsstoffe und Einrich
 
 ## X. Straf-, Beschwerde- und Schlussbestimmungen
 
-### § 55<sup>3</sup> Strafen <a id="art-55"></a>
+### § 55<sup>5</sup> Strafen <a id="art-55"></a>
 
 Wer diesem Gesetz oder den auf ihm beruhenden Erlassen zuwiderhandelt, wird mit Busse bestraft.
 
 ### § 56 Beschwerde <a id="art-56"></a>
 
-<sup>1</sup> Gegen Verfügungen der Direktion<sup>4</sup> kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden<sup>5</sup>
+<sup>1</sup> Gegen Verfügungen der Direktion<sup>6</sup> kann innert 10 Tagen beim Regierungsrat 15
 
-<sup>2</sup> Gegen Verfügungen des Kantonsarztes, welche die Bekämpfung übertragbarer Krankheiten des Menschen betreffen, kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Vorbehalten bleibt § 47 Absatz 2.<sup>6</sup>
+Beschwerde erhoben werden<sup>1</sup>
 
-<sup>3</sup> Verfügungen und Entscheide, welche die Bekämpfung übertragbarer Krankheiten des Menschen betreffen, sind sofort vollstreckbar. Der Beschwerde gegen solche Verfügungen kommt keine aufschiebende Wirkung zu. Auf Gesuch hin kann die Beschwerdeinstanz bei Vorliegen besonderer Umstände den Vollzug der angefochtenen Verfügung aufschieben, wenn das Interesse der Seuchenbe- 15
+<sup>2</sup> Gegen Verfügungen des Kantonsarztes, welche die Bekämpfung übertragbarer Krankheiten des Menschen betreffen, kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Vorbehalten bleibt § 47 Absatz 2.<sup>2</sup>
 
-kämpfung nicht entgegensteht.<sup>1</sup>
+<sup>3</sup> Verfügungen und Entscheide, welche die Bekämpfung übertragbarer Krankheiten des Menschen betreffen, sind sofort vollstreckbar. Der Beschwerde gegen solche Verfügungen kommt keine aufschiebende Wirkung zu. Auf Gesuch hin kann die Beschwerdeinstanz bei Vorliegen besonderer Umstände den Vollzug der angefochtenen Verfügung aufschieben, wenn das Interesse der Seuchenbekämpfung nicht entgegensteht.<sup>3</sup>
 
-### § 57<sup>2</sup> <a id="art-57"></a>
+### § 57<sup>4</sup> <a id="art-57"></a>
 
 ### § 58 Früher erteilte Bewilligung <a id="art-58"></a>
 
 Personen, denen vor Inkrafttreten dieses Gesetzes die Bewilligung zur Ausübung ihres Berufes oder einer nunmehr gesetzlich geregelten Tätigkeit erteilt worden ist, bleiben im Genusse dieser Bewilligung.
 
-### § 59<sup>3</sup> Gebühren <a id="art-59"></a>
+### § 59<sup>5</sup> Gebühren <a id="art-59"></a>
 
-<sup>1</sup> Für sämtliche Bewilligungen der Direktion<sup>4</sup> werden Gebühren bis 1000 Fr. erhoben.
+<sup>1</sup> Für sämtliche Bewilligungen der Direktion<sup>6</sup> werden Gebühren bis 1000 Fr. erhoben.
 
 <sup>2</sup> Für die Durchführung von Prüfungen werden Gebühren bis 2000 Fr. erhoben.
 
@@ -503,27 +513,25 @@ Personen, denen vor Inkrafttreten dieses Gesetzes die Bewilligung zur Ausübung 
 
 Durch dieses Gesetz werden sämtliche Bestimmungen früherer Erlasse, die zu ihm in Widerspruch stehen, aufgehoben, insbesondere:
 
-<sup>5</sup> a. das Gesetz vom 20. Februar 1865 über das Sanitätswesen
+<sup>7</sup> a. das Gesetz vom 20. Februar 1865 über das Sanitätswesen
 
-<sup>6</sup> b. das Gesetz vom 11. September 1947 über die Abänderung des Sanitätsgesetzes vom 20. Februar 1865 in bezug auf die Ausübung der Heilkunde
+<sup>8</sup> b. das Gesetz vom 11. September 1947 über die Abänderung des Sanitätsgesetzes vom 20. Februar 1865 in bezug auf die Ausübung der Heilkunde
 
-c. das Gesetz vom 16. Mai 1938<sup>7</sup> betreffend die Ausübung der Zahnheilkunde
+c. das Gesetz vom 16. Mai 1938<sup>9</sup> betreffend die Ausübung der Zahnheilkunde 16
 
-d. das Gesetz vom 28. September 1908<sup>8</sup> betreffend das Hebammenwesen (vorbehältlich der Ansprüche auf ein Ruhegehalt für Hebammen, die am 1. Juli 1974 bereits im Ruhestand waren) <sup>9</sup>
+d. das Gesetz vom 28. September 1908<sup>10</sup> betreffend das Hebammenwesen (vorbehältlich der Ansprüche auf ein Ruhegehalt für Hebammen, die am 1. Juli 1974 bereits im Ruhestand waren) <sup>2</sup>
 
 e. alle Erlasse, die sich auf die in den Buchstaben a–d angeführten Gesetze stützen.
 
 ### § 61 Ergänzung bisherigen Rechts <a id="art-61"></a>
 
-<sup>1</sup> Das Gesetz vom 19. Oktober 1931 über das Begräbniswesen wird wie folgt ergänzt: ...<sup>10</sup>
+<sup>1</sup> Das Gesetz vom 19. Oktober 1931 über das Begräbniswesen wird wie folgt ergänzt: ...<sup>3</sup>
 
-<sup>2</sup> Das Gesetz vom 12. Dezember 1955 über den gesundheitlichen Dienst in den 16
-
-Schulen wird wie folgt geändert: ...<sup>1</sup>
+<sup>2</sup> Das Gesetz vom 12. Dezember 1955 über den gesundheitlichen Dienst in den Schulen wird wie folgt geändert: ...<sup>4</sup>
 
 ### § 62 Inkrafttreten <a id="art-62"></a>
 
-Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.<sup>2</sup>
+Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.<sup>5</sup>
 
 <sup>1</sup> Fassung vom 23. Juni 1983 (GS 28.496), in Kraft seit 1. März 1984.
 
@@ -577,29 +585,37 @@ Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.<sup>2</sup>
 
 <sup>1</sup> Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
 
-<sup>2</sup> Fassung vom 23. Juni 1983 (GS 28.496), in Kraft seit 1. März 1984.
+<sup>2</sup> Fassung vom 21. Juni 2007 (GS 36.272; Absatz 4 GS 36.267), in Kraft seit 1. Januar 2008.
 
-<sup>3</sup> Fassung vom 23. Juni 1983 (GS 28.496), in Kraft seit 1. März 1984.
+<sup>3</sup> Bbl 2006 8341
 
-<sup>4</sup> Fassung vom 7. Dezember 1981 (GS 28.1 00), in Kraft seit 1. Oktober 1982.
+<sup>4</sup> Fassung vom 23. Juni 1983 (GS 28.496), in Kraft seit 1. März 1984.
 
-<sup>5</sup> Fassung vom 7. Februar 2002 (GS 34.512), in Kraft seit 1. Januar 2003.
+<sup>1</sup> Fassung vom 23. Juni 1983 (GS 28.496), in Kraft seit 1. März 1984.
 
-<sup>1</sup> Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
+<sup>2</sup> Fassung vom 7. Dezember 1981 (GS 28.1 00), in Kraft seit 1. Oktober 1982.
 
-<sup>2</sup> Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
-
-<sup>3</sup> Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
+<sup>3</sup> Fassung vom 7. Februar 2002 (GS 34.512), in Kraft seit 1. Januar 2003.
 
 <sup>4</sup> Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
 
 <sup>5</sup> Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
 
-<sup>1</sup> Fassung vom 21. Juni 2001 (GS 34.143), in Kraft seit 1. Januar 2002.
+<sup>6</sup> Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
 
-<sup>2</sup> Fassung vom 21. Juni 2001 (GS 34.143), in Kraft seit 1. Januar 2002.
+<sup>1</sup> Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
+
+<sup>2</sup> Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
 
 <sup>3</sup> Fassung vom 21. Juni 2001 (GS 34.143), in Kraft seit 1. Januar 2002.
+
+<sup>4</sup> Fassung vom 21. Juni 2001 (GS 34.143), in Kraft seit 1. Januar 2002.
+
+<sup>5</sup> Fassung vom 21. Juni 2001 (GS 34.143), in Kraft seit 1. Januar 2002.
+
+<sup>1</sup> Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
+
+<sup>2</sup> Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 
 <sup>1</sup> Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 
@@ -609,38 +625,34 @@ Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.<sup>2</sup>
 
 <sup>4</sup> Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 
-<sup>1</sup> Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
+<sup>5</sup> Fassung vom 21. April 2005 (GS 35.1090), in Kraft seit 1. Januar 2007.
 
-<sup>2</sup> Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
+<sup>6</sup> Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 
-<sup>3</sup> Fassung vom 21. April 2005 (GS 35.1090), in Kraft seit 1. Januar 2007.
+<sup>1</sup> Fassung vom 13. Juni 1989 (GS 29.697), in Kraft seit 1. Januar 1989.
 
-<sup>4</sup> Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
+<sup>2</sup> Fassung vom 7. Februar 2002 (GS 34.512), in Kraft seit 1. Januar 2003.
 
-<sup>5</sup> Fassung vom 13. Juni 1989 (GS 29.697), in Kraft seit 1. Januar 1989.
+<sup>3</sup> Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
 
-<sup>6</sup> Fassung vom 7. Februar 2002 (GS 34.512), in Kraft seit 1. Januar 2003.
+<sup>4</sup> Aufgehoben am 13. Juni 1988 (GS 29.697), in Kraft seit 1. Januar 1989.
 
-<sup>1</sup> Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
+<sup>5</sup> Fassung vom 13. Juni 1988 (GS 29.697), in Kraft seit 1. Januar 1989.
 
-<sup>2</sup> Aufgehoben am 13. Juni 1988 (GS 29.697), in Kraft seit 1. Januar 1989.
+<sup>6</sup> Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 
-<sup>3</sup> Fassung vom 13. Juni 1988 (GS 29.697), in Kraft seit 1. Januar 1989.
+<sup>7</sup> GS 7.543
 
-<sup>4</sup> Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
+<sup>8</sup> GS 19.582
 
-<sup>5</sup> GS 7.543
+<sup>9</sup> GS 18.260
 
-<sup>6</sup> GS 19.582
+<sup>1</sup> GS 16.7
 
-<sup>7</sup> GS 18.260
+<sup>2</sup> Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
 
-<sup>8</sup> GS 16.7
+<sup>3</sup> SGS 903: § 14bis
 
-<sup>9</sup> Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
-
-<sup>10</sup> SGS 903: § 14bis
-
-<sup>2</sup> Durch LRB vom 25. April 1974 auf den 1. Juli 1974 in Kraft gesetzt.
+<sup>5</sup> Durch LRB vom 25. April 1974 auf den 1. Juli 1974 in Kraft gesetzt.
 
 <sup>6</sup> SGS 902: §§ 1, 4,13,14 und 16
