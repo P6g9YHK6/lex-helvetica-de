@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [869.100](869.100%20Beschluss%20des%20Regierungsrates%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Soziale%E2%80%A6%20%28IVSE%29.md) | Beschluss des Regierungsrates betreffend Beitritt zur Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) | IVSE | 1997-02-11 | 2006-01-01 |
-| [869.150](869.150%20Verordnung%20betreffend%20den%20Betrieb%20von%20Heimen%20f%C3%BCr%20erwachsene%20Behinderte%20%28Behindertenheimverordnung%29.md) | Verordnung betreffend den Betrieb von Heimen für erwachsene Behinderte | Behindertenheimverordnung | 1998-01-01 | 1998-01-01 |
+| [869.150](869.150%20Verordnung%20zur%20Anerkennung%20von%20Institutionen%20zur%20F%C3%B6rderung%20der%20Eingliederung%E2%80%A6%20%28Anerkennungsverordnung%29.md) | Verordnung zur Anerkennung von Institutionen zur Förderung der Eingliederung von invaliden Erwachsenen | Anerkennungsverordnung | 1998-01-01 | 2008-01-01 |
+| [869.160](869.160%20Verordnung%20betreffend%20die%20Kosten%C3%BCbernahme%20von%20Leistungen%20in%20anerkannten%E2%80%A6%20%28Kosten%C3%BCbernahmeverordnung%29.md) | Verordnung betreffend die Kostenübernahme von Leistungen in anerkannten Institutionen für invalide Erwachsene | Kostenübernahmeverordnung | 2008-01-01 | 2008-01-01 |
 | [869.204](869.204%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20und%20einer%20I.%20Hypothek%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages und einer I. Hypothek an die Erstellungskosten einer Alterssiedlung des Gemeinnützigen Vereins für Alterswohnungen an der Gundeldingerstrasse |  | 1962-10-11 | 1962-10-11 |
 | [869.205](869.205%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20an%20die%20Erstellungskosten%20einer%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages an die Erstellungskosten einer Alterssiedlung der Christoph Merian Stiftung auf dem Sesselacker |  | 1963-04-18 | 1963-04-18 |
 | [869.209](869.209%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20an%20die%20Erstellungskosten%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages an die Erstellungskosten von Alterswohnungen des Vereins für Kranken- und Hauspflege St. Matthäus am Bläsiring 98 |  | 1964-10-08 | 1964-10-08 |
