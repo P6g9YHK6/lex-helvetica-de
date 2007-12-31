@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,9 +12,7 @@
 | [725.111](725.111%20Nationalstrassenverordnung%20%28NSV%29.md) | Nationalstrassenverordnung vom 7. November 2007 (NSV) | NSV | 2008-01-01 | 2008-01-01 ([AS 2007 5957](https://fedlex.data.admin.ch/eli/oc/2007/796)) |
 | [725.113.11](725.113.11%20Bundesbeschluss%20%C3%BCber%20das%20Nationalstrassennetz.md) | Bundesbeschluss vom 21. Juni 1960 über das Nationalstrassennetz |  | 1960-06-21 | 2002-01-01 ([AS 2001 3090](https://fedlex.data.admin.ch/eli/oc/2001/464)) |
 | [725.116.2](725.116.2%20Bundesgesetz%20%C3%BCber%20die%20Verwendung%20der%20zweckgebundenen%20Mineral%C3%B6lsteuer%20und%20weiterer%E2%80%A6%20%28MinVG%29.md) | Bundesgesetz vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel (MinVG) | MinVG | 1985-01-01 | 2008-01-01 ([AS 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
-| [725.116.23](725.116.23%20Verordnung%20%C3%BCber%20die%20Hauptstrassen.md) | Verordnung vom 8. April 1987 über die Hauptstrassen |  | 1987-01-01 | 1999-09-01 ([AS 1999 2204](https://fedlex.data.admin.ch/eli/oc/1999/349)) |
-| [725.116.244](725.116.244%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20strassenverkehrsbedingte%20Massnahmen%20gem%C3%A4ss%20Luftreinhalte-Verordnung.md) | Verordnung vom 25. April 1990 über Beiträge an strassenverkehrsbedingte Massnahmen gemäss Luftreinhalte-Verordnung |  | 1990-05-01 | 2004-12-20 ([AS 2004 4623](https://fedlex.data.admin.ch/eli/oc/2004/706)) |
-| [725.121](725.121%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Aufhebung%20oder%20Sicherung%20von%20Niveau%C3%BCberg%C3%A4ngen%20und%20an%20andere%E2%80%A6.md) | Verordnung vom 6. November 1991 über Beiträge an die Aufhebung oder Sicherung von Niveauübergängen und an andere Massnahmen zur Trennung von öffentlichem und privatem Verkehr (Verkehrstrennungsverordnung). |  | 1992-01-01 | 2007-01-01 ([AS 2004 4625](https://fedlex.data.admin.ch/eli/oc/2004/707)) |
+| [725.116.21](725.116.21%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20zweckgebundenen%20Mineral%C3%B6lsteuer%20und%20weiterer%E2%80%A6%20%28MinVV%29.md) | Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV) | MinVV | 2008-01-01 | 2008-01-01 ([AS 2007 5987](https://fedlex.data.admin.ch/eli/oc/2007/797)) |
 | [725.14](725.14%20Bundesgesetz%20%C3%BCber%20den%20Strassentransitverkehr%20im%20Alpengebiet%20%28STVG%29.md) | Bundesgesetz vom 17. Juni 1994 über den Strassentransitverkehr im Alpengebiet (STVG) | STVG | 1995-01-01 | 1995-01-01 ([AS 1994 2712](https://fedlex.data.admin.ch/eli/oc/1994/2712_2712_2712)) |
 | [725.151](725.151%20Bundesbeschluss%20betreffend%20die%20Genehmigung%20des%20Abkommens%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20den%20Bau%E2%80%A6.md) | Bundesbeschluss vom 17. Dezember 1958 betreffend die Genehmigung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über den Bau und Betrieb eines Strassentunnels unter dem Grossen St. Bernhard |  | 1959-06-13 | 1959-06-13 ([AS 1959 1331](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
 | [725.151.1](725.151.1%20Abkommen%20mit%20den%20Kantonen%20Waadt%20und%20Wallis%20%C3%BCber%20den%20Strassentunnel%20unter%20dem%20Grossen%20St.%20Bernhard.md) | Abkommen vom 23. Mai 1958 zwischen der Schweizerischen Eidgenossenschaft und den Kantonen Waadt und Wallis über den Strassentunnel unter dem Grossen St. Bernhard |  | 1959-06-13 | 1959-06-13 ([AS 1959 1337](https://fedlex.data.admin.ch/eli/oc/1959/1337_1391_1391)) |
