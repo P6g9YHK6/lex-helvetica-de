@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [721.100](721.100%20Bundesgesetz%20%C3%BCber%20den%20Wasserbau%20%28Wasserbaugesetz%2C%20WBG%29.md) | Bundesgesetz vom 21. Juni 1991 über den Wasserbau (Wasserbaugesetz, WBG) |  | 1993-01-01 | 2008-01-01 ([AS 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
-| [721.100.1](721.100.1%20Verordnung%20%C3%BCber%20den%20Wasserbau%20%28Wasserbauverordnung%2C%20WBV%29%20%281994%29.md) | Verordnung vom 2. November 1994 über den Wasserbau (Wasserbauverordnung, WBV) | WBV | 1994-12-01 | 2000-01-01 ([AS 2000 243](https://fedlex.data.admin.ch/eli/oc/2000/44)) |
+| [721.100.1](721.100.1%20Verordnung%20%C3%BCber%20den%20Wasserbau%20%28Wasserbauverordnung%2C%20WBV%29%20%281994%29.md) | Verordnung vom 2. November 1994 über den Wasserbau (Wasserbauverordnung, WBV) | WBV | 1994-12-01 | 2008-01-01 ([AS 2007 5823](https://fedlex.data.admin.ch/eli/oc/2007/789)) |
 | [721.102](721.102%20Verordnung%20%C3%BCber%20die%20Sicherheit%20der%20Stauanlagen%20%28Stauanlagenverordnung%2C%20StAV%29.md) | Verordnung vom 7. Dezember 1998 über die Sicherheit der Stauanlagen (Stauanlagenverordnung, StAV) | StAV | 1999-01-01 | 2004-01-01 ([AS 2003 3311](https://fedlex.data.admin.ch/eli/oc/2003/459)) |
