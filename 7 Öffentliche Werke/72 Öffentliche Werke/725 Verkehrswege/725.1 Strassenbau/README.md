@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [725.11](725.11%20Bundesgesetz%20%C3%BCber%20die%20Nationalstrassen%20%28NSG%29.md) | Bundesgesetz vom 8. März 1960 über die Nationalstrassen (NSG) | NSG | 1960-06-21 | 2008-01-01 ([AS 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
 | [725.111](725.111%20Nationalstrassenverordnung%20%28NSV%29.md) | Nationalstrassenverordnung vom 7. November 2007 (NSV) | NSV | 2008-01-01 | 2008-01-01 ([AS 2007 5957](https://fedlex.data.admin.ch/eli/oc/2007/796)) |
+| [725.111.31](725.111.31%20Verordnung%20des%20UVEK%20%C3%BCber%20den%20Landerwerb%20bei%20der%20Fertigstellung%20des%20beschlossenen%E2%80%A6.md) | Verordnung des UVEK vom 4. Dezember 2007 über den Landerwerb bei der Fertigstellung des beschlossenen Nationalstrassennetzes |  | 2008-01-01 | 2008-01-01 ([AS 2007 7057](https://fedlex.data.admin.ch/eli/oc/2007/922)) |
 | [725.113.11](725.113.11%20Bundesbeschluss%20%C3%BCber%20das%20Nationalstrassennetz.md) | Bundesbeschluss vom 21. Juni 1960 über das Nationalstrassennetz |  | 1960-06-21 | 2002-01-01 ([AS 2001 3090](https://fedlex.data.admin.ch/eli/oc/2001/464)) |
 | [725.116.2](725.116.2%20Bundesgesetz%20%C3%BCber%20die%20Verwendung%20der%20zweckgebundenen%20Mineral%C3%B6lsteuer%20und%20weiterer%E2%80%A6%20%28MinVG%29.md) | Bundesgesetz vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel (MinVG) | MinVG | 1985-01-01 | 2008-01-01 ([AS 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
 | [725.116.21](725.116.21%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20zweckgebundenen%20Mineral%C3%B6lsteuer%20und%20weiterer%E2%80%A6%20%28MinVV%29.md) | Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV) | MinVV | 2008-01-01 | 2008-01-01 ([AS 2007 5987](https://fedlex.data.admin.ch/eli/oc/2007/797)) |
