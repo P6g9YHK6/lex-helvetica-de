@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [349.1](349.1%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20der%20Kantone%20der%20Nordwest-%20und%20Innerschweiz%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt zum Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen |  | 1960-01-01 | 1960-01-01 |
+| [349.1](349.1%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20der%20Kantone%20der%20Nordwest-%20und%20Innerschweiz%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt zum Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen |  | 1960-01-01 | 2008-01-01 |
