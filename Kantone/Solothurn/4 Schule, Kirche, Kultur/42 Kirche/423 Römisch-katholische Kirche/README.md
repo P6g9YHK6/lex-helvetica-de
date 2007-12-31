@@ -16,4 +16,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [423.11](423.11%20Statut%20der%20R%C3%B6misch-Katholischen%20Synode%20des%20Kantons%20Solothurn.md) | Statut der Römisch-Katholischen Synode des Kantons Solothurn |  | 2003-04-01 | 2006-07-01 |
+| [423.11](423.11%20Statut%20der%20R%C3%B6misch-Katholischen%20Synode%20des%20Kantons%20Solothurn.md) | Statut der Römisch-Katholischen Synode des Kantons Solothurn |  | 2003-04-01 | 2008-01-01 |
