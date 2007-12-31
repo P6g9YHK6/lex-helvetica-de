@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,4 @@
 | [513](513%20Normalarbeitsvertr%C3%A4ge/) | Normalarbeitsverträge | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="513%20Normalarbeitsvertr%C3%A4ge/513.1%20Normalarbeitsvertrag%20f%C3%BCr%20hauswirtschaftliche%20Arbeitnehmerinnen%20und%20Arbeitnehmer.md">513.1</a> Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmerinnen und Arbeitnehmer<br>📄 <a href="513%20Normalarbeitsvertr%C3%A4ge/513.2%20Normalarbeitsvertrag%20f%C3%BCr%20landwirtschaftliche%20Arbeitnehmende.md">513.2</a> Normalarbeitsvertrag für landwirtschaftliche Arbeitnehmende<br>📄 <a href="513%20Normalarbeitsvertr%C3%A4ge/513.3%20Normalarbeitsvertrag%20f%C3%BCr%20das%20Gastgewerbe.md">513.3</a> Normalarbeitsvertrag für das Gastgewerbe</details> |
 | [514](514%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Gesamtarbeitsvertr%C3%A4gen/) | Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="514%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Gesamtarbeitsvertr%C3%A4gen/514.1%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%E2%80%A6.md">514.1</a> Vollzugsverordnung zum Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen<br>📄 <a href="514%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Gesamtarbeitsvertr%C3%A4gen/514.21%20Allgemeinverbindlicherkl%C3%A4rung%20der%20%C3%BCberarbeiteten%20Fassung%20des%20Gesamtarbeitsvertrags%E2%80%A6.md">514.21</a> Allgemeinverbindlicherklärung der überarbeiteten Fassung vom 1. Januar 2011 des Gesamtarbeitsvertrags für die Tankstellen-Shops des Kantons St.Gallen vom 1. Juli 2004</details> |
 | [515](515%20Einigungsamt/) | Einigungsamt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="515%20Einigungsamt/515.1%20Gesetz%20betreffend%20das%20kantonale%20Einigungsamt.md">515.1</a> Gesetz betreffend das kantonale Einigungsamt</details> |
+| [517](517%20Schwarzarbeit/) | Schwarzarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="517%20Schwarzarbeit/517.11%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20Schwarzarbeit.md">517.11</a> Verordnung zur Bundesgesetzgebung über Massnahmen zur Bekämpfung der Schwarzarbeit</details> |

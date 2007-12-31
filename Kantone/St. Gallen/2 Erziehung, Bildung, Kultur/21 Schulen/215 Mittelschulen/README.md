@@ -2,19 +2,19 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [215.1](215.1%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-08-01 | 2007-03-01 |
+| [215.1](215.1%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-08-01 | 2008-01-01 |
 | [215.10](215.10%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vollzug%20des%20Mittelschulgesetzes.md) | Regierungsratsbeschluss über den Vollzug des Mittelschulgesetzes |  | 1984-08-01 | 1994-08-01 |
-| [215.11](215.11%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2000-08-01 | 2000-08-01 |
+| [215.11](215.11%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2000-08-01 | 2008-01-01 |
 | [215.111](215.111%20Aufnahmereglement%20des%20Untergymnasiums.md) | Aufnahmereglement des Untergymnasiums |  | 1998-10-01 | 1998-10-01 |
 | [215.112](215.112%20Regierungsbeschluss%20%C3%BCber%20die%20Entlastungen%20f%C3%BCr%20die%20Schulentwicklung%20an%20Mittelschulen.md) | Regierungsbeschluss über die Entlastungen für die Schulentwicklung an Mittelschulen |  | 2006-08-01 | 2006-08-01 |
 | [215.14](215.14%20Verordnung%20%C3%BCber%20die%20Verleihung%20des%20Professortitels%20an%20Lehrer%20der%20Mittelschulen.md) | Verordnung über die Verleihung des Professortitels an Lehrer der Mittelschulen |  | 1981-08-01 | 1981-08-01 |
-| [215.15](215.15%20Tarif%20der%20Schulgelder%20und%20Geb%C3%BChren%20der%20staatlichen%20Mittelschulen%20%28TSG%29.md) | Tarif der Schulgelder und Gebühren der staatlichen Mittelschulen | TSG | 2006-03-01 | 2006-03-01 |
+| [215.15](215.15%20Tarif%20der%20Schulgelder%20und%20Geb%C3%BChren%20der%20staatlichen%20Mittelschulen%20%28TSG%29.md) | Tarif der Schulgelder und Gebühren der staatlichen Mittelschulen | TSG | 2006-03-01 | 2008-01-01 |
 | [215.180](215.180%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit zwischen dem Kanton St.Gallen und dem Fürstentum Liechtenstein in der akademischen Berufsberatung |  | 1981-07-01 | 1981-07-01 |
 | [215.221](215.221%20Kantonsratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20den%20Geb%C3%A4uden%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss über bauliche Massnahmen an den Gebäuden der Pädagogischen Hochschule in St.Gallen und Gossau |  | 2005-01-25 | 2005-01-25 |
 | [215.31](215.31%20Aufnahmereglement%20des%20Gymnasiums.md) | Aufnahmereglement des Gymnasiums |  | 1998-10-01 | 1998-10-01 |
@@ -29,8 +29,5 @@
 | [215.395.2](215.395.2%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20der%20Kantonsschule%20am%20Burggraben%20St.Gallen.md) | Grossratsbeschluss über bauliche Massnahmen an der Kantonsschule am Burggraben St.Gallen |  | 2000-09-25 | 2000-09-25 |
 | [215.41](215.41%20Aufnahmereglement%20der%20Wirtschaftsmittelschule%20und%20der%20Fachmittelschule.md) | Aufnahmereglement der Wirtschaftsmittelschule und der Fachmittelschule |  | 2005-02-01 | 2005-02-01 |
 | [215.511](215.511%20Grossratsbeschluss%20%C3%BCber%20Erwerb%20und%20Umbau%20des%20Schulhauses%20Hadwig%20in%20St.Gallen%20f%C3%BCr%20die%20P%C3%A4dagogische%E2%80%A6.md) | Grossratsbeschluss über Erwerb und Umbau des Schulhauses Hadwig in St.Gallen für die Pädagogische Hochschule |  | 1990-04-01 | 1990-04-01 |
-| [215.513](215.513%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20P%C3%A4dagogischen%20Hochschule%20durch%20Studenten%20aus%20dem%20Kanton%20Thurgau.md) | Vereinbarung über den Besuch der Pädagogischen Hochschule durch Studenten aus dem Kanton Thurgau |  | 1985-04-16 | 1985-04-16 |
-| [215.514](215.514%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1977-08-01 | 1977-08-01 |
-| [215.515](215.515%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1978-08-01 | 1978-08-01 |
 | [215.539.4](215.539.4%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20den%20Schulliegenschaften%20Mariaberg%20in%20Rorschach.md) | Grossratsbeschluss über bauliche Massnahmen an den Schulliegenschaften Mariaberg in Rorschach |  | 2002-01-10 | 2002-01-10 |
 | [215.65](215.65%20Vereinbarung%20%C3%BCber%20die%20Interstaatliche%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene%20St.Gallen-Sargans.md) | Vereinbarung über die Interstaatliche Maturitätsschule für Erwachsene St.Gallen/Sargans |  | 1994-01-01 | 1994-01-01 |

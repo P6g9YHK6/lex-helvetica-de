@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311.1](311.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2007-03-01 |
+| [311.1](311.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2008-01-01 |
 | [311.110](311.110%20Verordnung%20%C3%BCber%20die%20%C3%84nderung%20des%20Gesundheitsgesetzes.md) | Verordnung über die Änderung des Gesundheitsgesetzes |  | 2006-01-01 | 2006-01-01 |
 | [311.2](311.2%20Suchtgesetz%20%28SuG%29.md) | Suchtgesetz | SuG | 1999-01-01 | 1999-01-01 |
 | [311.3](311.3%20Geb%C3%BChrentarif%20f%C3%BCr%20das%20Gesundheitsrecht%20%28GebTG%29.md) | Gebührentarif für das Gesundheitsrecht | GebTG | 2006-01-01 | 2006-01-01 |
