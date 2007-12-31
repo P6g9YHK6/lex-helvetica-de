@@ -11,4 +11,4 @@
 | [950.000](950.000%20Zust%C3%A4ndige%20kantonale%20Stelle%20f%C3%BCr%20die%20Preis%C3%BCberwachung.md) | Zuständige kantonale Stelle für die Preisüberwachung |  | 1998-10-27 | 1998-10-27 |
 | [950.250](950.250%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Wohnraum%20%28GFW%29.md) | Gesetz über die Förderung von Wohnraum | GFW | 1986-01-01 | 2007-01-01 |
 | [950.260](950.260%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20den%20sozialen%20Wohnungsbau%20und%20die%20Verbesserung%E2%80%A6.md) | Vollziehungsverordnung zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet |  | 1993-11-16 | 2007-04-01 |
-| [950.270](950.270%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Wohnraum%20%28VFW%29.md) | Verordnung über die Förderung von Wohnraum | VFW | 1986-01-01 | 2007-01-01 |
+| [950.270](950.270%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Wohnraum%20%28VFW%29.md) | Verordnung über die Förderung von Wohnraum | VFW | 1986-01-01 | 2008-01-01 ([GR 2007-076](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1648/pdf_file)) |
