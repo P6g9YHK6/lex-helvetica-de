@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.1](831.1%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6%20%28EG%20AHVG-IVG%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung | EG AHVG/IVG | 2004-01-01 | 2004-01-01 |
+| [831.1](831.1%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6%20%28EG%20AHVG-IVG%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung | EG AHVG/IVG | 2004-01-01 | 2008-01-01 |
 | [831.10](831.10%20Verordnung%20des%20Regierungsrates%20zum%20Einf%C3%BChrungsgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6.md) | Verordnung des Regierungsrates zum Einführungsgesetz über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung |  | 2004-06-01 | 2004-06-01 |
 | [831.14](831.14%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Verwaltungskostenbeitr%C3%A4ge%20an%20die%20AHV-IV-EO-FL%20%28VKBV%29.md) | Verordnung des Regierungsrates über die Verwaltungskostenbeiträge an die AHV/IV/EO/FL | VKBV | 1993-01-01 | 1993-01-01 |
 | [831.19](831.19%20Regierungsratsbeschluss%20betreffend%20die%20Leistung%20von%20Teilzahlungen%20an%20die%20Beitr%C3%A4ge%20der%20Gemeinden%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Leistung von Teilzahlungen an die Beiträge der Gemeinden für die AHV/IV und EL |  | 1971-12-23 | 1971-12-23 |
