@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VIII E/21/10](VIII%20E-21-10%20Verordnung%20%C3%BCber%20die%20Alimentenhilfe%20%28Alimentenhilfeverordnung%2C%20ALVO%29.md) | Verordnung über die Alimentenhilfe | Alimentenhilfeverordnung, ALVO | 2001-10-01 | 2006-05-07 |
+| [VIII E/21/10](VIII%20E-21-10%20Verordnung%20%C3%BCber%20die%20Alimentenhilfe%20%28Alimentenhilfeverordnung%2C%20ALVO%29.md) | Verordnung über die Alimentenhilfe | Alimentenhilfeverordnung, ALVO | 2001-10-01 | 2008-01-01 |
 | [VIII E/21/10/1](VIII%20E-21-10-1%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChrenerhebung%20bei%20der%20Inkassohilfe%20und%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen.md) | Verordnung über die Gebührenerhebung bei der Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen |  | 2003-04-01 | 2003-04-01 |
 | [VIII E/21/3](VIII%20E-21-3%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfegesetz%3B%20SHG%29.md) | Gesetz über die öffentliche Sozialhilfe | Sozialhilfegesetz; SHG | 2004-06-01 | 2008-01-01 |
 | [VIII E/21/6](VIII%20E-21-6%20Verordnung%20%C3%BCber%20die%20Erteilung%20von%20Betriebsbewilligungen%20f%C3%BCr%20station%C3%A4re%20Einrichtungen%20und%20deren%E2%80%A6.md) | Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung |  | 2002-05-07 | 2002-05-07 |
