@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
+![Erlasse: 95](https://img.shields.io/badge/Erlasse-95-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Zivilgesetzbuch/) | Zivilgesetzbuch | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilgesetzbuch/211%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Zivilgesetzbuch/">211</a> Ergänzungs- und Ausführungserlasse zum Zivilgesetzbuch (21)<br>📄 <a href="21%20Zivilgesetzbuch/210%20Schweizerisches%20Zivilgesetzbuch%20%28ZGB%29.md">210</a> Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907</details> |
+| [21](21%20Zivilgesetzbuch/) | Zivilgesetzbuch | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilgesetzbuch/211%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Zivilgesetzbuch/">211</a> Ergänzungs- und Ausführungserlasse zum Zivilgesetzbuch (22)<br>📄 <a href="21%20Zivilgesetzbuch/210%20Schweizerisches%20Zivilgesetzbuch%20%28ZGB%29.md">210</a> Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907</details> |
 | [22](22%20Obligationenrecht/) | Obligationenrecht | <details><summary>27 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Obligationenrecht/221%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Obligationenrecht/">221</a> Ergänzungs- und Ausführungserlasse zum Obligationenrecht (26)<br>📄 <a href="22%20Obligationenrecht/220%20Bundesgesetz%20betreffend%20die%20Erg%C3%A4nzung%20des%20Schweizerischen%E2%80%A6%20%28F%C3%BCnfter%20Teil%20-%20Obligationenrecht%2C%20OR%29.md">220</a> Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)</details> |
 | [23](23%20Geistiges%20Eigentum%20und%20Datenschutz/) | Geistiges Eigentum und Datenschutz | <details><summary>25 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Geistiges%20Eigentum%20und%20Datenschutz/231%20Urheberrecht/">231</a> Urheberrecht (5)<br>📂 <a href="23%20Geistiges%20Eigentum%20und%20Datenschutz/232%20Gewerblicher%20Rechtsschutz/">232</a> Gewerblicher Rechtsschutz (13)<br>📂 <a href="23%20Geistiges%20Eigentum%20und%20Datenschutz/235%20Datenschutz/">235</a> Datenschutz (7)</details> |
 | [24](24%20Unlauterer%20Wettbewerb/) | Unlauterer Wettbewerb | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="24%20Unlauterer%20Wettbewerb/241%20Bundesgesetz%20gegen%20den%20unlauteren%20Wettbewerb%20%28UWG%29.md">241</a> Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)<br>📄 <a href="24%20Unlauterer%20Wettbewerb/241.3%20Verordnung%20%C3%BCber%20das%20Klagerecht%20des%20Bundes%20im%20Rahmen%20des%20Bundesgesetzes%20gegen%20den%20unlauteren%E2%80%A6%20%281993%29.md">241.3</a> Verordnung vom 17. Februar 1993 über das Klagerecht des Bundes im Rahmen des Bundesgesetzes gegen den unlauteren Wettbewerb</details> |
