@@ -4,7 +4,7 @@ nr: "II E/2"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-E.2"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2025-05-04"
 in_force_since: "2002-08-01"
@@ -23,7 +23,7 @@ Kanton Glarus
 
 ## Die Landsgemeinde, gestützt auf die Artikel 115–134 und 145 der Kantonsverfassung[^die_landsgemeinde-1],
 
-[^die_landsgemeinde-1]: GS I A/1/1 1.7. 2002–27
+[^die_landsgemeinde-1]: GS I A/1/1 ** Aufgehoben LG 6. Mai 2007 per 1. Januar 2008 1.7.2007–32
 
 ## beschliesst:
 
@@ -31,7 +31,7 @@ Kanton Glarus
 
 ### Art. 1 Zweck des Gesetzes Dieses Gesetz regelt die Organisation der Gemeinden, der Zweckverbände von Gemeinden und der öffentlich-rechtlichen Korporationen sowie die Zusammenarbeit dieser Körperschaften untereinander und mit dem Kanton. <a id="art-1"></a>
 
-### Art. 2 Arten von Gemeinden Gemeinden sind: a. die Ortsgemeinden; b. die Tagwen (Bürgergemeinden); c. die Schulgemeinden; d. die Fürsorgegemeinden; e. die Kirchgemeinden. <a id="art-2"></a>
+### Art. 2* Arten von Gemeinden Gemeinden sind: a. die Ortsgemeinden; b. die Tagwen (Bürgergemeinden); c. die Schulgemeinden; d. . . . . . .** e. die Kirchgemeinden. <a id="art-2"></a>
 
 ### Art. 3 Zweckverbände Zweckverbände sind selbstständige Körperschaften des kantonalen öffentlichen Rechts mit einem bestimmten Gebiet. Sie umfassen Gemeinden, die sich zur Erfüllung bestimmter zusammengehörender öffentlicher Aufgaben zusammengeschlossen haben. <a id="art-3"></a>
 
@@ -55,13 +55,13 @@ Kanton Glarus
 
 #### 2 Sie arbeiten ebenso mit Kanton und Bund zusammen, wenn diese auf ihrem Gebiet öffentliche Aufgaben erfüllen.
 
-##### Art. 7 Organe der Gemeinden <a id="art-7"></a>
+##### Art. 7* Organe der Gemeinden <a id="art-7"></a>
 
 #### 1 Die Gemeinden haben folgende Organe: a. die Stimmberechtigten, die ihre Rechte an der Gemeindeversammlung oder an der Urne ausüben; b. die Vorsteherschaft; c. das Rechnungsprüfungsorgan; d. allenfalls besondere Kommissionen; e. die Verwaltung, die Betriebe und die Anstalten der Gemeinde.
 
-#### 2 In der Ortsgemeinde bildet der Gemeinderat die Vorsteherschaft, im Tagwen der Gemeinderat bzw. der Tagwensrat, in der Schulgemeinde der Schulrat, in der Fürsorgegemeinde der Fürsorgerat und in der Kirchgemeinde der Kirchenrat.
+#### 2 In der Ortsgemeinde bildet der Gemeinderat die Vorsteherschaft, im Tagwen der Gemeinderat bzw. der Tagwensrat, in der Schulgemeinde der Schulrat und in der Kirchgemeinde der Kirchenrat.
 
-##### Art. 8 Grundsätze für die Vereinigung oder Aufteilung von Gemeinden <a id="art-8"></a>
+##### Art. 8* Grundsätze für die Vereinigung oder Aufteilung von Gemeinden <a id="art-8"></a>
 
 #### 1 Eine Ortsgemeinde kann sich mit einer andern Ortsgemeinde vereinigen, wenn die Stimmberechtigten beider Gemeinden es beschliessen. Durch Beschluss der Stimmberechtigten kann sich eine Ortsgemeinde auch aufteilen.
 
@@ -69,21 +69,21 @@ Kanton Glarus
 
 ### II E/2
 
-#### 3 Die Schulgemeinde und die Fürsorgegemeinde können aufgehoben und ihre Aufgaben und Befugnisse von der Ortsgemeinde oder von einer andern Schulgemeinde bzw. Fürsorgegemeinde übernommen werden, sofern die Stimmberechtigten der betroffenen Gemeinden die Zusammenlegung beschliessen.
+#### 3 Die Schulgemeinde kann aufgehoben und ihre Aufgaben und Befugnisse können von der Ortsgemeinde oder von einer andern Schulgemeinde übernommen werden, sofern die Stimmberechtigten der betroffenen Gemeinden die Zusammenlegung beschliessen.
 
 #### 4 Die Neubildung, Zusammenlegung oder Teilung von Kirchgemeinden bedarf der Zustimmung der stimmberechtigten Konfessionsangehörigen.
 
 #### 5 Eine Vereinigung oder eine Aufteilung von Gemeinden kann durch übereinstimmenden Beschluss der Stimmberechtigten auch rückgängig gemacht werden.
 
-##### Art. 9 Mitwirkung des Kantons <a id="art-9"></a>
+##### Art. 9* Mitwirkung des Kantons <a id="art-9"></a>
 
 #### 1 Der Beschluss der zuständigen Stimmberechtigten über Neubildung, Vereinigung oder Teilung von Gemeinden sowie die allfällige Vereinbarung bedürfen der Genehmigung des Landrates.
 
-#### 2 Kommt eine Einigung über die Bestandesänderung nicht zustande, kann die Landsgemeinde auf Antrag einer der betroffenen Gemeinden oder des Landrates eine solche beschliessen. Der Landrat kann der Landsgemeinde namentlich beantragen, die Vereinigung eines Tagwens mit der Ortsgemeinde oder die Aufhebung einer Schul- oder Fürsorgegemeinde zu beschliessen, wenn ein Tagwen oder eine Schul- oder Fürsorgegemeinde ihre Aufgaben der Ortsgemeinde abtreten wollen.
+#### 2 Kommt eine Einigung über die Bestandesänderung nicht zustande, kann die Landsgemeinde auf Antrag einer der betroffenen Gemeinden oder des Landrates eine solche beschliessen. Der Landrat kann der Landsgemeinde namentlich beantragen, die Vereinigung eines Tagwens mit der Ortsgemeinde oder die Aufhebung einer Schulgemeinde zu beschliessen, wenn ein Tagwen oder eine Schulgemeinde ihre Aufgaben der Ortsgemeinde abtreten will.
 
 #### 3 Der Kanton kann Gemeinden, die sich zusammenschliessen, Beiträge an die Umstellung und Neuordnung ihrer Verwaltung gewähren.
 
-##### Art. 10 Wirkung einer Vereinigung oder Aufteilung <a id="art-10"></a>
+##### Art. 10* Wirkung einer Vereinigung oder Aufteilung <a id="art-10"></a>
 
 #### 1 Die durch Vereinigung entstehende Gemeinde tritt in die Rechtsverhältnisse der bisherigen Gemeinden ein; sie erwirbt insbesondere deren Vermögen und Verbindlichkeiten. Die Vereinbarung über die Vereinigung bestimmt den Namen und das Wappen der neuen Gemeinde.
 
@@ -91,9 +91,9 @@ Kanton Glarus
 
 #### 3 Die Vereinbarung über die Vereinigung kann vorsehen, dass die Mitglieder der Vorsteherschaften der bisherigen Gemeinden bis zum Ablauf der Amtsdauer gesamthaft die Vorsteherschaft der neuen Gemeinde bilden.
 
-### II E/2
+#### 4 Vereinigt sich eine Schulgemeinde mit der Ortsgemeinde, so muss die Gemeinde eine Schulkommission bestellen.
 
-#### 4 Vereinigt sich eine Schulgemeinde oder eine Fürsorgegemeinde mit der Ortsgemeinde, so muss die Gemeinde eine Schulkommission bzw. eine Fürsorgekommission bestellen.
+### II E/2
 
 #### 5 Nach einer Vereinigung müssen die Vorschriften der zusammengeschlossenen Gemeinden längstens innert sechs Jahren ab Rechtskraft des Zusammenschlusses vereinheitlicht werden. Die früheren Vorschriften bleiben bis zu ihrer Vereinheitlichung in Kraft, soweit sie nicht der Vereinbarung über die Vereinigung widersprechen.
 
@@ -101,11 +101,11 @@ Kanton Glarus
 
 ##### Art. 11 Regelung offener Fragen Lässt sich über das bei einer Vereinigung oder Aufteilung zu beobachtende Verfahren, über die Behandlung von Vermögen und Verbindlichkeiten, über das Bürgerrecht oder über die Übergangsordnung zwischen den beteiligten Gemeinden keine Einigung erzielen, kann jede Gemeindevorsteherschaft den Landrat anrufen, der auf Antrag des Regierungsrates über die Einzelheiten der Vereinbarung entscheidet. <a id="art-11"></a>
 
-##### Art. 12 Gemeindegrenzen <a id="art-12"></a>
+##### Art. 12* Gemeindegrenzen <a id="art-12"></a>
 
 #### 1 Benachbarte Ortsgemeinden können mit Zustimmung ihrer Stimmberechtigten eine Grenzbereinigung oder andere Grenzänderung vereinbaren. Diese bedarf der Genehmigung des Landrates.
 
-#### 2 Die Grenzänderung ist für Tagwen, Schul-, Fürsorge- und Kirchgemeinden verbindlich, soweit deren Gebiet durch das Gebiet der Ortsgemeinde bestimmt ist.
+#### 2 Die Grenzänderung ist für Tagwen, Schul- und Kirchgemeinden verbindlich, soweit deren Gebiet durch das Gebiet der Ortsgemeinde bestimmt ist.
 
 #### 3 Will der Kanton mit einem benachbarten Kanton eine Grenzänderung durchführen, muss er vorgängig die Zustimmung der betroffenen glarnerischen Gemeinde einholen.
 
@@ -115,11 +115,11 @@ Kanton Glarus
 
 #### 2 Name oder Wappen der Gemeinde können durch Beschluss der Stimmberechtigten geändert werden, unter Vorbehalt der Genehmigung durch den Regierungsrat.
 
-### II E/2
-
-#### Art. 14* Öffentlich-rechtliche Korporationen <a id="art-14"></a>
+##### Art. 14* Öffentlich-rechtliche Korporationen <a id="art-14"></a>
 
 #### 1 Eine öffentlich-rechtliche Korporation ist eine Körperschaft des kantonalen Rechts, die auf einem bestimmten Kreis von Personen oder auf bestimmten Gütern beruht und Aufgaben von allgemeinem Interesse wahrnimmt.
+
+### II E/2
 
 #### 2 Die Errichtung neuer öffentlich-rechtlicher Korporationen und Änderungen im Bestand derselben bedürfen der Zustimmung des Regierungsrates.
 
@@ -147,13 +147,13 @@ Kanton Glarus
 
 ### 4 Der Tagwen bestellt keine eigenen Organe. Die Organe der Ortsgemeinde besorgen seine Aufgaben.
 
+### 5 Der Gemeinderat wirkt als Vorsteherschaft des Tagwens (Tagwensrat). Alle Mitglieder des Gemeinderates sind in Angelegenheiten des Tagwens stimmberechtigt.
+
+### 6 Auf dem Gebiet der Gemeinde Linthal bestehen weiterhin drei Tagwen. Diese können, auch wenn sie sich vereinigen, eigene Organe bestellen.
+
 ### II E/2
 
-#### 5 Der Gemeinderat wirkt als Vorsteherschaft des Tagwens (Tagwensrat). Alle Mitglieder des Gemeinderates sind in Angelegenheiten des Tagwens stimmberechtigt.
-
-#### 6 Auf dem Gebiet der Gemeinde Linthal bestehen weiterhin drei Tagwen. Diese können, auch wenn sie sich vereinigen, eigene Organe bestellen.
-
-##### Art. 17 Schulgemeinde <a id="art-17"></a>
+#### Art. 17 Schulgemeinde <a id="art-17"></a>
 
 #### 1 Die Schulgemeinde umfasst alle im Schulgemeindegebiet wohnhaften Personen.
 
@@ -161,11 +161,7 @@ Kanton Glarus
 
 #### 3 Soweit sie ihre Aufgaben nicht selbst wahrnehmen kann, kann sie diese durch Vereinbarung einer andern Schulgemeinde zur Ausführung übertragen (Art. 117–120) oder zusammen mit andern Schulgemeinden in einem Zweckverband (Schulkreis) nach den Artikeln 121–137 wahrnehmen.
 
-##### Art. 18 Fürsorgegemeinde <a id="art-18"></a>
-
-#### 1 Die Fürsorgegemeinde umfasst alle im Fürsorgegebiet wohnhaften Personen.
-
-#### 2 Sie besorgt die Fürsorgeangelegenheiten, insbesondere die Betreuung und Unterstützung von Hilfsbedürftigen der Gemeinde.
+##### Art. 18** . . . . . . <a id="art-18"></a>
 
 ##### Art. 19 Kirchgemeinde <a id="art-19"></a>
 
@@ -179,12 +175,12 @@ Kanton Glarus
 
 #### 1 Organisation und Verwaltung der Kirchgemeinden müssen den Grundsätzen der Kantonsverfassung und dieses Gesetzes entsprechen; im Übrigen richten sie sich nach den kirchlichen Vorschriften.
 
-### II E/2
-
 #### 2 Im Einzelnen gilt: a. Wo nach diesem Gesetz die Genehmigung oder Zustimmung einer kantonalen Instanz nötig ist, können die kirchlichen Vorschriften vorsehen, dass vorgängig kantonale kirchliche Instanzen mitwirken. b. Der Regierungsrat kann eine Aufsicht gegenüber Kirchgemeinden nur ausüben, wenn die kantonalen Kircheninstanzen diese nicht wahrnehmen oder wenn das staatliche Recht in schwerwiegender Weise verletzt wird. c. Der Rechtsschutz gegenüber den Kirchgemeinden richtet sich nach den Kirchenverfassungen[^2_im_einzelnen_gilt-1] und dem Verwaltungsrechtspflegegesetz[^2_im_einzelnen_gilt-2].
 
 [^2_im_einzelnen_gilt-1]: GS IV A/1
-[^2_im_einzelnen_gilt-2]: GS III G/1 1.7.1992–17
+[^2_im_einzelnen_gilt-2]: GS III G/1
+
+### II E/2
 
 ### d. Die Landeskirchen können im Übrigen in Einzelfragen abweichende Bestimmungen erlassen, sofern die Rechtsstellung der Stimmberechtigten, die Funktionen der Gemeindebehörden und die Rechtsstellung der Gemeindebediensteten nicht beeinträchtigt werden.
 
@@ -192,9 +188,9 @@ Kanton Glarus
 
 ### 1. Abschnitt: Grundlagen
 
-#### Art. 21 Allgemeine Voraussetzungen <a id="art-21"></a>
+#### Art. 21* Allgemeine Voraussetzungen <a id="art-21"></a>
 
-#### 1 In Gemeindeangelegenheiten sind alle Schweizer und Schweizerinnen stimmberechtigt, die in der Gemeinde wohnhaft sind und das 18. Altersjahr zurückgelegt haben.
+#### 1 In Gemeindeangelegenheiten sind alle Schweizer und Schweizerinnen stimmberechtigt, die in der Gemeinde wohnhaft sind und das 16. Altersjahr zurückgelegt haben. Der Inhalt des Stimmrechts richtet sich nach Artikel 57 Absatz 2 der Kantonsverfassung.
 
 #### 2 Ausgeschlossen vom Stimmrecht ist, wer wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.
 
@@ -208,19 +204,19 @@ Kanton Glarus
 
 ##### Art. 23 Stimmrecht in der Kirchgemeinde Das Stimmrecht in kirchlichen Angelegenheiten richtet sich nach der Kirchenverfassung. <a id="art-23"></a>
 
-#### II E/2
+##### Art. 24* Stimmregister <a id="art-24"></a>
 
-##### Art. 24 Stimmregister <a id="art-24"></a>
+#### 1 Die Stimmberechtigten werden in das Stimmregister, wie es das Gesetz über die Wahlen und Abstimmungen an der Urne (Abstimmungsgesetz)[^1_die_stimmberechtigten_werden_in_das_st-1]
 
-##### 1 Die Stimmberechtigten werden in das Stimmregister, wie es das Gesetz über die Wahlen und Abstimmungen an der Urne (Abstimmungsgesetz)[^1_die_stimmberechtigten_werden_in_das_st-1]
-
-[^1_die_stimmberechtigten_werden_in_das_st-1]: GS I D/22/2
+[^1_die_stimmberechtigten_werden_in_das_st-1]: GS I D/22/2 1.7.2007–32
 
 #### vorsieht, eingetragen.
 
-##### 2 Die Ortsgemeinde führt für sich sowie für den Tagwen, die Schul- und Fürsorgegemeinde die Stimmregister.
+#### II E/2
 
-##### 3 Schul- und Fürsorgegemeinden, die das Gebiet von mehreren Ortsgemeinden umfassen, sowie Kirchgemeinden und Zweckverbände können das Stimmregister selber führen oder auf die Register der Ortsgemeinden abstellen.
+##### 2 Die Ortsgemeinde führt für sich sowie für den Tagwen und die Schulgemeinde die Stimmregister.
+
+##### 3 Schulgemeinden, die das Gebiet von mehreren Ortsgemeinden umfassen, sowie Kirchgemeinden und Zweckverbände können das Stimmregister selber führen oder auf die Register der Ortsgemeinden abstellen.
 
 ##### 4 Das Stimmregister steht den Stimmberechtigten jederzeit zur Einsicht offen.
 
@@ -242,9 +238,9 @@ Kanton Glarus
 
 ##### 1 Eine Abstimmungsvorlage darf nur eine einzige Materie umfassen.
 
-#### II E/2
-
 ##### 2 Zwischen den einzelnen Teilen einer Vorlage muss ein sachlicher Zusammenhang bestehen. Gegenstände, die zwingend zusammengehören, müssen in einer Vorlage zusammengefasst werden.
+
+#### II E/2
 
 ### 2. Abschnitt: Gemeindeversammlung, Urnenwahl und Urnenabstimmung
 
@@ -264,17 +260,15 @@ Kanton Glarus
 
 #### 1 Die Stimmberechtigten wählen an der Urne die Mitglieder des Gemeinderates. Sie wählen den Gemeindepräsidenten oder die Gemeindepräsidentin mit einem separaten Stimmzettel.
 
-#### 2 Die Stimmberechtigten wählen an der Gemeindeversammlung: a. den Präsidenten oder die Präsidentin und die weiteren Mitglieder der anderen Vorsteherschaften (Art. 83); b. den Vorsitzenden oder die Vorsitzende und die Mitglieder des Rechnungsprüfungsorgans (Art. 95); c. die Vorsitzenden und die weiteren Mitglieder von Kommissionen, die nach der Gemeindeordnung durch die Stimmberechtigten zu bestellen sind; d. nach Massgabe der Gemeindeordnung die Delegierten der Gemeinde in den Zweckverbänden, oder die Vertreter der Gemeinde in der Vorsteherschaft und im Rechnungsprüfungsorgan eines Zweckverbandes, soweit dieser keine Delegiertenversammlung vorsieht (Art. 125 und 126);
+#### 2 Die Stimmberechtigten wählen an der Gemeindeversammlung: a. den Präsidenten oder die Präsidentin und die weiteren Mitglieder der anderen Vorsteherschaften (Art. 83); b. den Vorsitzenden oder die Vorsitzende und die Mitglieder des Rechnungsprüfungsorgans (Art. 95); c. die Vorsitzenden und die weiteren Mitglieder von Kommissionen, die nach der Gemeindeordnung durch die Stimmberechtigten zu bestellen sind; d. nach Massgabe der Gemeindeordnung die Delegierten der Gemeinde in den Zweckverbänden, oder die Vertreter der Gemeinde in der Vorsteherschaft und im Rechnungsprüfungsorgan eines Zweckverbandes, soweit dieser keine Delegiertenversammlung vorsieht (Art. 125 und 126); e. Angestellte, soweit diese nach der Gemeindeordnung von den Stimmberechtigten zu wählen sind; f. in den Kirchgemeinden den Pfarrer oder die Pfarrerin sowie weitere kirchliche Bedienstete, soweit die kirchlichen Vorschriften dies vorsehen.
+
+#### 3 Die Möglichkeit der Wahl an der Urne bleibt vorbehalten (Art. 29).
 
 #### II E/2
 
-#### e. Angestellte, soweit diese nach der Gemeindeordnung von den Stimmberechtigten zu wählen sind; f. in den Kirchgemeinden den Pfarrer oder die Pfarrerin sowie weitere kirchliche Bedienstete, soweit die kirchlichen Vorschriften dies vorsehen.
+##### Art. 31 Wahlverfahren Die Stimmberechtigten wählen die Mitglieder ihrer Behörden nach dem Mehrheitswahlverfahren. <a id="art-31"></a>
 
-##### 3 Die Möglichkeit der Wahl an der Urne bleibt vorbehalten (Art. 29).
-
-###### Art. 31 Wahlverfahren Die Stimmberechtigten wählen die Mitglieder ihrer Behörden nach dem Mehrheitswahlverfahren. <a id="art-31"></a>
-
-###### Art. 32* Wahlvorschläge <a id="art-32"></a>
+##### Art. 32* Wahlvorschläge <a id="art-32"></a>
 
 ##### 1 Jeder stimmberechtigten Person steht im Rahmen der Gesetzgebung das Recht zu, Wahlvorschläge für Behördenmitglieder zu machen.
 
@@ -282,7 +276,7 @@ Kanton Glarus
 
 ###### Art. 33* Wählbarkeit <a id="art-33"></a>
 
-##### 1 Alle Stimmberechtigten sind als Mitglieder von Gemeindebehörden oder als Behördenmitglieder oder Delegierte für Zweckverbände wählbar.
+##### 1 Alle Stimmberechtigten ab zurückgelegtem 18. Altersjahr sind als Mitglieder von Gemeindebehörden oder als Behördenmitglieder oder Delegierte für Zweckverbände wählbar.
 
 ##### 2 Für die Wählbarkeit von Angestellten und Lehrpersonen gilt Artikel 114.
 
@@ -296,11 +290,11 @@ Kanton Glarus
 
 ##### 2 Die Gemeindeschreiber und Finanzverwalter der Ortsgemeinde sowie die Lehrpersonen dürfen, auch wenn sie nebenamtlich tätig sind, ihrer vorgesetzten Behörde nicht angehören.
 
-#### II E/2
-
 ##### 3 Eltern und Kinder, Geschwister, Ehegatten, Personen in eingetragener Partnerschaft, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Behörde der Gemeinde oder des Zweckverbandes angehören.
 
 ##### 4 In ein Kontrollorgan darf nicht gewählt werden, wer in der betreffenden Gemeinde oder im Zweckverband ein kontrolliertes Amt bekleidet oder mit dem Inhaber eines solchen so nah verwandt ist, dass ein Ausschlussgrund aus Verwandtschaft (Abs. 3) gegeben ist.
+
+#### II E/2
 
 ##### 5 Schliessen gleichzeitig gewählte Personen einander aus, so wird diejenige als gewählt erklärt, die am meisten Stimmen erhalten hat. Bei Stimmengleichheit entscheidet das Los. Niemand darf ein weiteres Amt antreten, wenn er unvereinbare Amtspflichten übernehmen müsste.
 
@@ -322,9 +316,9 @@ Kanton Glarus
 
 #### 1 Die Vorsteherschaft prüft längstens innert drei Monaten die rechtliche Zulässigkeit der Anträge (Art. 35).
 
-#### II E/2
+#### 2 Erachtet sie einen Antrag als rechtlich unzulässig, so trifft sie darüber einen Entscheid, den die Antragsteller binnen 30 Tagen beim Regierungsrat anfechten können. Den Entscheid des Regierungsrates können die Vorsteherschaft und die Antragsteller an das Verwaltungsgericht weiterziehen. Die Vorsteherschaft orientiert die Stimmberechtigten an der nächsten Gemeindeversammlung über diese Entscheide.
 
-##### 2 Erachtet sie einen Antrag als rechtlich unzulässig, so trifft sie darüber einen Entscheid, den die Antragsteller binnen 30 Tagen beim Regierungsrat anfechten können. Den Entscheid des Regierungsrates können die Vorsteherschaft und die Antragsteller an das Verwaltungsgericht weiterziehen. Die Vorsteherschaft orientiert die Stimmberechtigten an der nächsten Gemeindeversammlung über diese Entscheide.
+#### II E/2
 
 ##### 3 Ist der Antrag rechtlich zulässig, so legt ihn die Vorsteherschaft längstens zwei Jahre nach Einreichung den Stimmberechtigten zusammen mit ihren Anträgen und allfälligen Gegenvorschlägen zur Abstimmung vor.
 
@@ -348,11 +342,11 @@ Kanton Glarus
 
 ##### Art. 40 Befugnisse bei Gemeindeverträgen <a id="art-40"></a>
 
-#### 1 Die Stimmberechtigten sind zuständig für Beschlüsse über: a. die Genehmigung, Änderung oder Kündigung von Vereinbarungen mit andern Gemeinden oder Zweckverbänden (Art. 117ff.) oder mit privaten Personen über die Erfüllung einer öffentlichen Aufgabe der Gemeinde;
+#### 1 Die Stimmberechtigten sind zuständig für Beschlüsse über: a. die Genehmigung, Änderung oder Kündigung von Vereinbarungen mit andern Gemeinden oder Zweckverbänden (Art. 117ff.) oder mit privaten Personen über die Erfüllung einer öffentlichen Aufgabe der Gemeinde; b. die Mitgliedschaft in Zweckverbänden, die Genehmigung oder Änderung des Gründungsvertrags und des Organisationsstatuts von Zweckverbänden; c. die Vereinigung, Auflösung oder Aufteilung der Gemeinde;
 
 #### II E/2
 
-#### b. die Mitgliedschaft in Zweckverbänden, die Genehmigung oder Änderung des Gründungsvertrags und des Organisationsstatuts von Zweckverbänden; c. die Vereinigung, Auflösung oder Aufteilung der Gemeinde; d. Grenzbereinigungen und andere Grenzänderungen sowie über Abtretungen von Liegenschaften der Körperschaft.
+#### d. Grenzbereinigungen und andere Grenzänderungen sowie über Abtretungen von Liegenschaften der Körperschaft.
 
 ##### 2 Die Stimmberechtigten können ihre Befugnisse betreffend Genehmigung, Änderung oder Kündigung von Gemeindeverträgen entweder durch die Gemeindeordnung oder durch Beschluss im Einzelfall der Vorsteherschaft übertragen.
 
@@ -362,11 +356,9 @@ Kanton Glarus
 
 ##### 1. alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die den von der Gemeindeordnung festgesetzten Betrag übersteigen;
 
-##### 2. alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die den von der Gemeindeordnung festgesetzten jährlichen Betrag übersteigen; g. die Veräusserung von Grundstücken sowie die Einräumung von Kaufsrechten zugunsten Dritter an gemeindeeigenen Grundstücken, wenn die Verkehrswertschätzung oder die Anlagekosten den in der Gemeindeordnung festgesetzten Betrag übersteigen; h. den Erwerb, die Einräumung oder die Veräusserung von Dienstbarkeiten und Grundlasten, wenn der Wert den in der Gemeindeordnung festgesetzten Betrag übersteigt; i. die Ermächtigung zur Einräumung oder zur Änderung von Konzessionen, wenn der Wert den in der Gemeindeordnung festgesetzten Betrag übersteigt; k. die Leistung von Bürgschaften und ähnlichen Verpflichtungen, soweit die Gemeinde nicht gesetzlich dazu verpflichtet ist, wenn der Wert den in der Gemeindeordnung festgesetzten Betrag übersteigt;
+##### 2. alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die den von der Gemeindeordnung festgesetzten jährlichen Betrag übersteigen; g. die Veräusserung von Grundstücken sowie die Einräumung von Kaufsrechten zugunsten Dritter an gemeindeeigenen Grundstücken, wenn die Verkehrswertschätzung oder die Anlagekosten den in der Gemeindeordnung festgesetzten Betrag übersteigen; h. den Erwerb, die Einräumung oder die Veräusserung von Dienstbarkeiten und Grundlasten, wenn der Wert den in der Gemeindeordnung festgesetzten Betrag übersteigt; i. die Ermächtigung zur Einräumung oder zur Änderung von Konzessionen, wenn der Wert den in der Gemeindeordnung festgesetzten Betrag übersteigt; k. die Leistung von Bürgschaften und ähnlichen Verpflichtungen, soweit die Gemeinde nicht gesetzlich dazu verpflichtet ist, wenn der Wert den in der Gemeindeordnung festgesetzten Betrag übersteigt; l. Beschlüsse über den freien Erwerb von Grundstücken als Anlage oder zur Vorsorge zu einem Preis, der den in der Gemeindeordnung festgesetzten Betrag übersteigt; m. die Annahme von Schenkungen und Vermächtnissen mit Auflagen oder Bedingungen von erheblicher finanzieller Tragweite.
 
 #### II E/2
-
-#### l. Beschlüsse über den freien Erwerb von Grundstücken als Anlage oder zur Vorsorge zu einem Preis, der den in der Gemeindeordnung festgesetzten Betrag übersteigt; m. die Annahme von Schenkungen und Vermächtnissen mit Auflagen oder Bedingungen von erheblicher finanzieller Tragweite.
 
 ##### 2 Die Stimmberechtigten in der Ortsgemeinde und der Schulgemeinde nehmen zudem regelmässig vom mehrjährigen Finanzplan Kenntnis.
 
@@ -388,11 +380,9 @@ Kanton Glarus
 
 #### 2 Dieser Beschluss muss von der Vorsteherschaft mit Begründung der Dringlichkeit umgehend den Stimmberechtigten öffentlich bekanntgemacht werden.
 
-#### 3 In Gemeinden mit weniger als 1000 Stimmberechtigten können mindestens zehn Stimmberechtigte, in grösseren Gemeinden mindestens 20 Stimm-
+#### 3 In Gemeinden mit weniger als 1000 Stimmberechtigten können mindestens zehn Stimmberechtigte, in grösseren Gemeinden mindestens 20 Stimmberechtigte innert 14 Tagen, nachdem der Beschluss bekanntgemacht wurde, verlangen, dass dieser als Antrag der nächsten Gemeindeversammlung zur Abstimmung vorgelegt wird.
 
 #### II E/2
-
-#### berechtigte innert 14 Tagen, nachdem der Beschluss bekanntgemacht wurde, verlangen, dass dieser als Antrag der nächsten Gemeindeversammlung zur Abstimmung vorgelegt wird.
 
 ##### Art. 44 Beschlüsse der Vorsteherschaft aufgrund von Ermächtigungen durch die Gemeindeordnung <a id="art-44"></a>
 
@@ -416,15 +406,17 @@ Kanton Glarus
 
 ### 1. Abschnitt: Zeitpunkt
 
-#### Art. 47 Ordentliche Gemeindeversammlungen <a id="art-47"></a>
+#### Art. 47* Ordentliche Gemeindeversammlungen <a id="art-47"></a>
 
 #### 1 Die Ortsgemeinde und die Schulgemeinde halten mindestens zweimal jährlich, im Frühjahr und im Herbst, eine ordentliche Gemeindeversammlung ab.
 
+#### 2 Sie beschliessen spätestens bis zum 30. Juni über die Rechnung des Vorjahres und bis zum 15. Dezember über den Voranschlag und den Steuerfuss
+
 #### II E/2
 
-##### 2 Sie beschliessen spätestens bis zum 30. Juni über die Rechnung des Vorjahres und bis zum 15. Dezember über den Voranschlag und den Steuerfuss für das folgende Jahr. An der Herbstversammlung nehmen sie periodisch auch Kenntnis von der Finanzplanung.
+#### für das folgende Jahr. An der Herbstversammlung nehmen sie periodisch auch Kenntnis von der Finanzplanung.
 
-##### 3 Der Tagwen, die Fürsorgegemeinde und die Kirchgemeinde halten mindestens einmal jährlich im Frühjahr eine ordentliche Gemeindeversammlung ab. Sie beschliessen spätestens bis zum 30. Juni über die Rechnung des Vorjahres und über den Voranschlag für das laufende Jahr. Die Fürsorgegemeinde und die Kirchgemeinde setzen dabei auch den Steuerfuss fest.
+##### 3 Der Tagwen und die Kirchgemeinde halten mindestens einmal jährlich im Frühjahr eine ordentliche Gemeindeversammlung ab. Sie beschliessen spätestens bis zum 30. Juni über die Rechnung des Vorjahres und über den Voranschlag für das laufende Jahr. Die Kirchgemeinde setzt dabei auch den Steuerfuss fest.
 
 ###### Art. 48 Ausserordentliche Gemeindeversammlung Eine ausserordentliche Gemeindeversammlung findet längstens innert drei Monaten statt, wenn: a. die Vorsteherschaft es beschliesst; b. es von einem Zehntel der Stimmberechtigten, mindestens aber von zehn Stimmberechtigten, unter Angabe der zu behandelnden Geschäfte verlangt wird; c. der Regierungsrat es anordnet. <a id="art-48"></a>
 
@@ -680,7 +672,7 @@ Kanton Glarus
 
 ##### 1 Die Behördenmitglieder, die öffentlichen Bediensteten und die mit öffentlichen Aufgaben betrauten privaten Personen sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheimzuhalten sind.
 
-##### 2 Ihrer Natur nach geheimzuhalten sind insbesondere Angaben über das Privatleben von Personen, über Geschäftsgeheimnisse von Unternehmen, über Angelegenheiten der Fürsorge und der Gesundheitspflege sowie über Straf- oder Disziplinarverfahren.
+##### 2 Ihrer Natur nach geheimzuhalten sind insbesondere Angaben über das Privatleben von Personen, über Geschäftsgeheimnisse von Unternehmen, über Angelegenheiten der Sozialhilfe, des Vormundschaftswesens und der Gesundheitspflege sowie über Straf- oder Disziplinarverfahren.
 
 ##### 3 Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden aus dem Amt bestehen.
 
@@ -694,7 +686,7 @@ Kanton Glarus
 
 ##### 1 Die Haftung der Gemeinden, Zweckverbände und Korporationen für Schaden, den Amtsinhaber Dritten verursachen, richtet sich nach dem Staatshaftungsgesetz[^1_die_haftung_der_gemeinden_zweckverbänd-1].
 
-[^1_die_haftung_der_gemeinden_zweckverbänd-1]: GS II F/2 1.7. 2002–27
+[^1_die_haftung_der_gemeinden_zweckverbänd-1]: GS II F/2 1.7.2007–32
 
 ##### 2 Die Gemeinden, Zweckverbände und Korporationen können nach dem Staatshaftungsgesetz auf Amtsinhaber, die vorsätzlich oder grobfahrlässig gehandelt haben, Rückgriff nehmen.
 
@@ -730,13 +722,13 @@ Kanton Glarus
 
 #### 3 In den Gemeinden legt die Gemeindeordnung die Mitgliederzahl fest, in den Zweckverbänden das Organisationsstatut. Die Vorsteherschaft darf insgesamt nicht mehr als 13 Mitglieder umfassen.
 
-##### Art. 84 Umfang der Beschäftigung <a id="art-84"></a>
+##### Art. 84* Umfang der Beschäftigung <a id="art-84"></a>
 
 #### 1 Die Mitglieder der Vorsteherschaft sind nebenamtlich tätig. Für ihre Arbeit und ihre Aufwendungen sind sie angemessen zu entschädigen.
 
 #### 2 Die Ortsgemeinde kann in der Gemeindeordnung vorsehen, dass der Gemeindepräsident oder die Gemeindepräsidentin im Haupt- oder im Vollamt tätig ist. Ein Zweckverband kann in seinen Statuten dasselbe für seinen Präsidenten oder seine Präsidentin vorsehen.
 
-#### 3 In der Schul-, Fürsorge- oder Kirchgemeinde sowie in den Tagwen von Linthal kann die Gemeindeordnung und in einem Zweckverband kann das Organisationsstatut vorsehen, dass ein Mitglied der Vorsteherschaft als Aktuar oder Aktuarin oder als Finanzverwalter oder -verwalterin tätig ist, sofern es sich höchstens um ein Halbamt handelt.
+#### 3 In der Schul- oder Kirchgemeinde sowie in den Tagwen von Linthal kann die Gemeindeordnung und in einem Zweckverband kann das Organisationsstatut vorsehen, dass ein Mitglied der Vorsteherschaft als Aktuar oder Aktuarin oder als Finanzverwalter oder -verwalterin tätig ist, sofern es sich höchstens um ein Halbamt handelt.
 
 ##### Art. 85 Kollegialsystem <a id="art-85"></a>
 
@@ -780,7 +772,7 @@ Kanton Glarus
 
 ##### 2 Wo kantonale Gesetze oder Gemeindeerlasse der Stimmberechtigten für Übertretungen des Gemeinderechts Bussen vorsehen, kann die Vorsteherschaft ein Strafverfahren einleiten und Geldbussen von 20–2000 Franken ausfällen. Die verurteilte Person kann nach den Artikeln 191ff. Strafprozessordnung[^2_wo_kantonale_gesetze_oder_gemeindeerla-1] die Beurteilung durch die Strafgerichtskommission verlangen. In
 
-[^2_wo_kantonale_gesetze_oder_gemeindeerla-1]: GS III F/1 1.7. 2002–27
+[^2_wo_kantonale_gesetze_oder_gemeindeerla-1]: GS III F/1 1.7.2007–32
 
 #### diesem gerichtlichen Verfahren kommt der Vorsteherschaft die Stellung eines Anzeigers zu.
 
@@ -792,9 +784,11 @@ Kanton Glarus
 
 ###### Art. 91 Präsidialverfügungen <a id="art-91"></a>
 
-##### 1 Der Präsident oder die Präsidentin handelt für die Vorsteherschaft, wenn: a. unverzügliche Massnahmen zu treffen sind; b. die Vorsteherschaft ihn oder sie ermächtigt, bestimmte Geschäfte von untergeordneter Bedeutung durch Präsidialverfügung zu erledigen.
+##### 1 Der Präsident oder die Präsidentin handelt für die Vorsteherschaft, wenn: a. unverzügliche Massnahmen zu treffen sind;
 
 #### II E/2
+
+#### b. die Vorsteherschaft ihn oder sie ermächtigt, bestimmte Geschäfte von untergeordneter Bedeutung durch Präsidialverfügung zu erledigen.
 
 ##### 2 Die Vorsteherschaft muss an der nächstfolgenden Sitzung darüber informiert werden. Sie kann Präsidialverfügungen aufheben, soweit der Schutz des Vertrauens der betroffenen Parteien dies zulässt.
 
@@ -814,13 +808,7 @@ Kanton Glarus
 
 #### Art. 93 Ausschüsse und Kommissionen der Vorsteherschaft Die Vorsteherschaft kann aufgrund eines kantonalen Gesetzes oder aufgrund der Gemeindeordnung oder des Organisationsstatuts des Zweckverbands in einzelnen Aufgabenbereichen Entscheidungsbefugnisse oder Befugnisse zur Leitung und Aufsicht über die Verwaltung einem Ausschuss oder einer ständigen Kommission übertragen. Einer solchen Kommission muss mindestens ein Mitglied der Vorsteherschaft angehören. <a id="art-93"></a>
 
-#### Art. 94 Vormundschaftsbehörde <a id="art-94"></a>
-
-#### 1 Die Ortsgemeinde bestellt eine Vormundschaftsbehörde.
-
-#### 2 Die Vormundschaftsbehörde besteht aus einem Präsidenten oder einer Präsidentin und mindestens vier weitern Mitgliedern.
-
-#### 3 Die Gemeindeordnung kann vorsehen, dass die Aufgaben der Vormundschaftsbehörde durch den Gemeinderat wahrgenommen werden. Die Ortsgemeinde kann auch mit der Fürsorgegemeinde vereinbaren, dass der Fürsorgerat diese Aufgaben wahrnimmt.
+#### Art. 94** . . . . . . <a id="art-94"></a>
 
 #### II E/2
 
@@ -966,7 +954,7 @@ Kanton Glarus
 
 ##### 3 Mehrjährige oder auf unbestimmte Zeit abgeschlossene Dienstverhältnisse können beidseitig, wenn nichts anderes bestimmt wird, schriftlich auf Ende des übernächsten Monats gekündigt werden. Die Vorsteherschaft muss die Kündigung eines Dienstverhältnisses begründen.
 
-###### Art. 113* Wahlbehörden Die Fürsorgebediensteten und die Lehrpersonen werden durch die Vorsteherschaft angestellt. Im Übrigen bestimmt die Gemeindeordnung, welche öffentlichen Bediensteten durch die Stimmberechtigten zu wählen und welche durch die Vorsteherschaft zu ernennen sind. <a id="art-113"></a>
+###### Art. 113* Wahlbehörden Die Lehrpersonen werden durch die Vorsteherschaft angestellt. Im Übrigen bestimmt die Gemeindeordnung, welche öffentlichen Bediensteten durch die Stimmberechtigten zu wählen und welche durch die Vorsteherschaft zu ernennen sind. <a id="art-113"></a>
 
 ###### Art. 114* Wählbarkeit <a id="art-114"></a>
 
@@ -1224,9 +1212,11 @@ Kanton Glarus
 
 ### 1 Gegen Verfügungen, Beschlüsse und Erlasse von Organen der Gemeinde oder einer andern öffentlich-rechtlichen Körperschaft kann jede Person, die ein schutzwürdiges Interesse hat, binnen 30 Tagen nach den Artikeln 85ff. Verwaltungsrechtspflegegesetz oder nach den Fristen und Verfahren der Spezialgesetze Beschwerde erheben.
 
-### 2 Wegen der Verletzung des Stimmrechts sowie wegen Unregelmässigkeiten bei der Vorbereitung und der Durchführung von Wahlen und Abstimmungen kann, entsprechend Artikel 72 dieses Gesetzes, nach den Artikeln 114–116 Verwaltungsrechtspflegegesetz binnen zehn Tagen Beschwerde erhoben werden.
+### 2 Wegen der Verletzung des Stimmrechts sowie wegen Unregelmässigkeiten bei der Vorbereitung und der Durchführung von Wahlen und Abstimmungen kann, entsprechend Artikel 72 dieses Gesetzes, nach den Artikeln 114–116
 
 ### II E/2
+
+### Verwaltungsrechtspflegegesetz binnen zehn Tagen Beschwerde erhoben werden.
 
 #### Art. 145 Anzeigen von privaten Personen <a id="art-145"></a>
 
@@ -1252,11 +1242,11 @@ Kanton Glarus
 
 ### 3 Die bestehenden Zweckverbände können auch binnen zwei Jahren aufgelöst und ihre Aufgaben durch Vereinbarung einer Mitgliedgemeinde oder einer gemeinsamen Einrichtung übertragen werden (Art. 117–120).
 
-### 4 Die Ortsgemeinden übernehmen die Aufgaben der früheren Wahlgemeinden, vorbehältlich besonderer gesetzlicher Vorschriften oder von Vereinbarungen zwischen den Gemeinden.
-
 ### II E/2
 
-#### Art. 147<sup>a</sup> Übergangsbestimmung zur Änderung vom 5. Mai 2002 <a id="art-147a"></a>
+#### 4 Die Ortsgemeinden übernehmen die Aufgaben der früheren Wahlgemeinden, vorbehältlich besonderer gesetzlicher Vorschriften oder von Vereinbarungen zwischen den Gemeinden.
+
+##### Art. 147<sup>a</sup> Übergangsbestimmung zur Änderung vom 5. Mai 2002 <a id="art-147a"></a>
 
 #### 1 Nach Inkrafttreten des neuen Rechts sind bis zur Anpassung der Gemeindevorschriften für die noch als Beamte bezeichneten Angestellten die Bestimmungen für die auf die Amtsdauer gewählten Angestellten und für die noch als Arbeiter bezeichneten Angestellten die Bestimmungen für die Angestellten auf bestimmte oder unbestimmte Zeit anwendbar.
 
@@ -1269,3 +1259,15 @@ Kanton Glarus
 #### 2 Geltende Gesetzesbestimmungen werden gemäss besonderer Vorlage angepasst.
 
 ##### Art. 149 Inkrafttreten Dieses Gesetz tritt auf den 1. Juli 1994 in Kraft. <a id="art-149"></a>
+
+### II E/2
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 4 S. 237)
+
+#### Art. 21 Abs. 1, 33 Abs. 1 in Kraft ab sofort <a id="art-21"></a>
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 314)
+
+#### Art. 2 Bst. d (+), 7 Abs. 2, 8 Abs. 3, 9 Abs. 2, 10 Abs. 4, 12 Abs. 2, 18 <a id="art-2"></a>
+
+(+), 24 Abs. 2 und 3, 47 Abs. 3, 77 Abs. 2, 84 Abs. 3, 94 (+), 113 in Kraft ab 1. Januar 2008; Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 321 (Kantonalisierung Sozial- und Vormundschaftswesen)

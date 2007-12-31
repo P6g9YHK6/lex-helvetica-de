@@ -4,7 +4,7 @@ nr: "VI A/1/2"
 title: "Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden"
 short: "Finanzhaushaltgesetz, FHG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-A.1.2"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2009-05-03"
 in_force_since: "1994-01-01"
@@ -103,23 +103,31 @@ source_format: "pdf"
 
 #### 2 Vorbehalten bleiben abweichende Kompetenzregelungen in den anwendbaren Spezialerlassen. 
 
+##### Zuständigkeit zum Abschluss von Programmvereinbarungen mit dem Bund
+
+###### Art. 7<sup>b</sup> <a id="art-7b"></a>
+
+#### 1 Zuständige Behörde zum Abschluss von Programmvereinbarungen mit dem Bund im Sinne von Artikel 20a des eidgenössischen Subventionsgesetzes ist der Regierungsrat. Er kann diese Kompetenz für bestimmte Aufgabenbereiche durch Verordnung an das zuständige Departement delegieren.
+
+#### 2 Vorbehalten bleiben die verfassungsmässigen Ausgabenkompetenzen für frei bestimmbare Ausgaben.
+
 ##### Bestimmung der Höhe frei bestimmbarer Ausgaben
 
 ###### Art. 8 Die Ausgabenbefugnisse eines Organs bestimmen sich nach der gesamten Höhe der Ausgabe für die gleiche Sache. Ausgaben, die sich in sachlicher und zeitlicher Hinsicht gegenseitig bedingen, müssen zusammengerechnet werden. <a id="art-8"></a>
 
-##### Finanzielle Auswirkungen
+### VI A/1/2
 
-###### Art. 9 <a id="art-9"></a>
+#### Finanzielle Auswirkungen
+
+##### Art. 9 <a id="art-9"></a>
 
 #### 1 Bei der Vorbereitung von Erlassen, Beschlüssen und Vereinbarungen sind die finanziellen Auswirkungen (Anlage- und Folgekosten) zu beurteilen und zuhanden des entscheidenden Organs detailliert auszuweisen.
 
 #### 2 Kann ein Vorhaben nicht aus allgemeinen Mitteln finanziert werden, ist zusätzliche oder besondere Deckung zu beschaffen.
 
-### VI A/1/2
+##### Verursacherfinanzierung und Vorteilsabgeltung
 
-#### Verursacherfinanzierung und Vorteilsabgeltung
-
-##### Art. 10 <a id="art-10"></a>
+###### Art. 10 <a id="art-10"></a>
 
 #### 1 Wenn Dritte aus bestimmten öffentlichen Leistungen besonderen Nutzen ziehen, sind ihnen in der Regel durch Rechtssatz die zumutbaren Kosten aufzuerlegen.
 
@@ -157,17 +165,19 @@ source_format: "pdf"
 
 ###### Art. 14 <a id="art-14"></a>
 
-#### 1 Spezialfinanzierungen sind durch Gesetz oder durch eine delegierte Norm (gemäss Art. 69 Abs. 2 KV) für einen bestimmten Zweck gebundene Mittel zur Erfüllung einer besonderen öffentlichen Aufgabe.
+#### 1 Spezialfinanzierungen sind durch Gesetz oder durch eine delegierte Norm (gemäss Art. 69 Abs. 3 KV) für einen bestimm-
+
+### VI A/1/2
+
+### ten Zweck gebundene Mittel zur Erfüllung einer besonderen öffentlichen Aufgabe.
 
 #### 2 Verpflichtungen für Spezialfinanzierungen sind zu verzinsen, sofern ein Gesetz oder eine Verordnung nichts anderes bestimmt.
 
 #### 3 Der Landrat kann hinfällig gewordene Spezialfinanzierungen aufheben.
 
-### VI A/1/2
+##### e. Zahlungsvollzug
 
-#### e. Zahlungsvollzug
-
-##### Art. 15 <a id="art-15"></a>
+###### Art. 15 <a id="art-15"></a>
 
 #### 1 Eine Buchung darf nur mit schriftlicher Anweisung der zuständigen Amtsstelle vorgenommen werden.
 
@@ -205,17 +215,15 @@ source_format: "pdf"
 
 ### 3 Der Voranschlag ist der Landsgemeinde im Memorial zur Kenntnis zu bringen.
 
+### VI A/1/2
+
 #### c. Verfahren bei Rückweisung
 
 ##### Art. 19 <a id="art-19"></a>
 
-### 1 Weist der Landrat den Voranschlag ganz oder teilweise zurück, so hat der Regierungsrat einen überarbeiteten Entwurf vorzulegen.
+#### 1 Weist der Landrat den Voranschlag ganz oder teilweise zurück, so hat der Regierungsrat einen überarbeiteten Entwurf vorzulegen.
 
-### 2 Weist der Landrat den neuen Voranschlag wiederum zurück, so hat er dem Regierungsrat verbindliche Weisung über die
-
-### VI A/1/2
-
-### Abänderung der einzelnen beanstandeten Budgetpositionen zu erteilen. Dieser hat den nach diesen Vorschriften überarbeiteten Entwurf dem Landrat vorzulegen.
+#### 2 Weist der Landrat den neuen Voranschlag wiederum zurück, so hat er dem Regierungsrat verbindliche Weisung über die Abänderung der einzelnen beanstandeten Budgetpositionen zu erteilen. Dieser hat den nach diesen Vorschriften überarbeiteten Entwurf dem Landrat vorzulegen.
 
 #### 3 Der Regierungsrat ist bis zur Festsetzung des Voranschlags ermächtigt, die für die Verwaltungstätigkeit notwendigen Ausgaben zu tätigen.
 
@@ -245,9 +253,11 @@ source_format: "pdf"
 
 ##### c. Kreditübertragung
 
-###### Art. 22 Der Regierungsrat kann im Rahmen eines Verpflichtungskredites einen im Vorjahr bewilligten, aber nicht voll beanspruchten Voranschlagskredit auf das laufende Jahr übertragen, wenn bestimmte Werke, Arbeiten oder Aktionen fortgeführt oder abgeschlossen werden sollen. <a id="art-22"></a>
+###### Art. 22 Der Regierungsrat kann im Rahmen eines Verpflichtungskredites einen im Vorjahr bewilligten, aber nicht voll bean- <a id="art-22"></a>
 
 ### VI A/1/2
+
+### spruchten Voranschlagskredit auf das laufende Jahr übertragen, wenn bestimmte Werke, Arbeiten oder Aktionen fortgeführt oder abgeschlossen werden sollen.
 
 ## 3. Kapitel: Jahresrechnung
 
@@ -585,9 +595,13 @@ source_format: "pdf"
 
 ### 1 Der Landrat kann im Rahmen von Leistungsaufträgen gemäss
 
-#### Artikel 26 des Regierungs- und Verwaltungsorganisationsgesetzes für die betreffenden Verwaltungseinheiten die Rechnungslegung besonders regeln und dabei von den Bestimmungen über die Rechnungsführung, den Voranschlag und die Jahresrechnung abweichen (Globalbudget). <a id="art-26"></a>
+#### Artikel 26 des Regierungs- und Verwaltungsorganisationsgesetzes[^art_26-1] für die betreffenden Verwaltungseinheiten die Rechnungs- <a id="art-26"></a>
 
-### 2 Rechnungslegungen nach Vorgaben gemäss Absatz 1 sind im Rahmen des ordentlichen Voranschlages und der ordentlichen Jahresrechnung in geeigneter Art auszuweisen.
+[^art_26-1]: GS II A/3//2 1.7.2007–32
+
+### legung besonders regeln und dabei von den Bestimmungen über die Rechnungsführung, den Voranschlag und die Jahresrechnung abweichen (Globalbudget).
+
+#### 2 Rechnungslegungen nach Vorgaben gemäss Absatz 1 sind im Rahmen des ordentlichen Voranschlages und der ordentlichen Jahresrechnung in geeigneter Art auszuweisen.
 
 ## 9. Kapitel: Übergangs- und Schlussbestimmungen
 
@@ -602,3 +616,15 @@ source_format: "pdf"
 ### 3 Die Beschlüsse von Landrat vom 8. April 1857 und Landsgemeinde vom Mai 1887 über die Errichtung und Speisung des Militärunterstützungsfonds werden aufgehoben und durch folgende Bestimmung ersetzt: «Der Militärunterstützungsfonds dient der Unterstützung bedürftiger Armeeangehöriger, der Durchführung militärischer Anlässe und der Förderung ausserdienstlicher Tätigkeiten».
 
 #### Art. 58 Dieses Gesetz tritt auf den 1. Januar 1994 in Kraft. <a id="art-58"></a>
+
+### VI A/1/2
+
+LG 7. Mai 2006 (SBE 10. Bd. Heft 1 S. 47)
+
+#### Art. 7<sup>a</sup> (n), 44, 45 Abs.1, 3 (n), 4 (bisher 3) und 5 (n), 46 <a id="art-7a"></a>
+
+Abs. 2, 50, 52 Abs. 1, 53 Abs. 2, 55 in Kraft ab sofort (RVO)
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 323)
+
+#### Art. 7<sup>b</sup> (n) in Kraft ab 1. Januar 2008 (NFA) <a id="art-7b"></a>

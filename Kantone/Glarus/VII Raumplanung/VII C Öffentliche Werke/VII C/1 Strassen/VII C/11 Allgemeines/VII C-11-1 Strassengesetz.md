@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII C/11/1"
 title: "Strassengesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.1"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1971-05-02"
 in_force_since: "2001-05-06"
@@ -878,7 +878,7 @@ Kanton Glarus
 
 #### 3 Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen, die gestützt auf dieses Gesetz oder dessen Ausführungserlasse ergehen, nach dem Verwaltungsrechtspflegegesetz[^3_im_übrigen_richtet_sich_der_rechtsschu-1].
 
-[^3_im_übrigen_richtet_sich_der_rechtsschu-1]: GS III G/1 7.5.2006–30/31
+[^3_im_übrigen_richtet_sich_der_rechtsschu-1]: GS III G/1 1.7.2007–32
 
 ## Siebenter Abschnitt: Finanzierung
 
@@ -890,23 +890,27 @@ Kanton Glarus
 
 ### 1 Für die Finanzierung der Erstellungs-, Korrektions-, Belagseinbau-, Belagsänderungs-, Betriebs- und Unterhaltskosten der Strassen verwendet der Kanton folgende Einnahmen: a. die Beiträge des Bundes; b. die dem Kanton zufallenden Anteile am Benzinzoll; c. die Nettoeinnahmen aus dem Motorfahrzeug- und Fahrradverkehr; d. die Beiträge der Gemeinden.
 
-### 1 Reichen die zweckgebundenen Einnahmen gemäss Absatz 1 nicht aus, können durch den Landrat weitere Einnahmen aus der ordentlichen Verwaltungsrechnung für die Finanzierung beschlossen werden.
+### 2 Reichen die zweckgebundenen Einnahmen gemäss Absatz 1 nicht aus, können durch den Landrat weitere Einnahmen aus der ordentlichen Verwaltungsrechnung für die Finanzierung beschlossen werden.
 
-## Achter Abschnitt: Vollzugs-, Übergangs-, Straf- und Schlussbestimmungen
+## Achter Abschnitt: Vereinbarungen
+
+### Art. 88<sup>a</sup> Der Regierungsrat kann Vereinbarungen mit dem Bund, anderen Kantonen oder Dritten betreffend den Unterhalt an Nationalstrassen nach Massgabe des eidgenössischen Nationalstrassengesetzes abschliessen. Er kann die Kompetenz zum Abschluss solcher Vereinbarungen mit anderen Kantonen oder Dritten an das zuständige Departement delegieren. <a id="art-88a"></a>
+
+## Neunter Abschnitt: Vollzugs-, Übergangs-, Straf- und Schlussbestimmungen
 
 ### I. Ausführungsvorschriften
 
 #### Art. 89* Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Vorschriften. <a id="art-89"></a>
 
-### II. Anlegung der Strassenverzeichnisse
-
-#### Art. 90 Die Strassenverzeichnisse sind von den Strassenbaubehörden innerhalb von zwei Jahren seit Inkrafttreten dieses Gesetzes anzulegen. <a id="art-90"></a>
-
-### III. Neueinteilung
-
-#### Art. 91 Bei Strassen, die infolge Neueinteilung in eine höhere Kategorie versetzt werden, sind die allfällig notwendigen Erweiterungen oder Verbesserungen als Erstellung oder Korrektion im Sinne der Artikel 36, 40 und 41 dieses Gesetzes zu behandeln. <a id="art-91"></a>
-
 ### VII C/11/1
+
+#### II. Anlegung der Strassenverzeichnisse
+
+##### Art. 90 Die Strassenverzeichnisse sind von den Strassenbaubehörden innerhalb von zwei Jahren seit Inkrafttreten dieses Gesetzes anzulegen. <a id="art-90"></a>
+
+#### III. Neueinteilung
+
+##### Art. 91 Bei Strassen, die infolge Neueinteilung in eine höhere Kategorie versetzt werden, sind die allfällig notwendigen Erweiterungen oder Verbesserungen als Erstellung oder Korrektion im Sinne der Artikel 36, 40 und 41 dieses Gesetzes zu behandeln. <a id="art-91"></a>
 
 #### IV. Ablösung der privatrechtlichen Unterhaltspflicht bei Neubau und Korrektion
 
@@ -930,19 +934,19 @@ Kanton Glarus
 
 #### 2 Ausser dem Eigentümer, Besitzer oder Bauherr sind auch die Bauleitung, der Bauunternehmer und dessen leitende Organe sowie Bauhandwerker strafbar, wenn sie bei solchen Übertretungen mitgewirkt haben.
 
+### VII C/11/1
+
 #### 3 Die Bestimmungen des Schweizerischen Strafgesetzbuches und des Bundesgesetzes über den Strassenverkehr sowie des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch[^3_die_bestimmungen_des_schweizerischen_s-1]
 
 [^3_die_bestimmungen_des_schweizerischen_s-1]: GS III E/1
 
 ### bleiben vorbehalten.
 
-#### VII. Beseitigung widerrechtlich
+#### VII. Beseitigung widerrechtlich erstellter Bauten
 
 ##### Art. 95* Die Beseitigung widerrechtlich erstellter Bauten richtet sich nach den entsprechenden Bestimmungen des Baugesetzes[^art_95-1]. <a id="art-95"></a>
 
 [^art_95-1]: GS VII B/1/1
-
-### VII C/11/1
 
 #### VIII. Vollstreckbarkeit
 
@@ -970,7 +974,7 @@ Kanton Glarus
 
 #### 4. der Beschluss des Landrates vom 10. März 1954 betreffend Ausrichtung von Landesbeiträgen an den Unterhalt und die Korrektion der Schwändi- und Soolstrasse[^4_der_beschluss_des_landrates_vom_10_mär-1].
 
-[^4_der_beschluss_des_landrates_vom_10_mär-1]: Nicht veröffentlicht
+[^4_der_beschluss_des_landrates_vom_10_mär-1]: Nicht veröffentlicht 1.7.2007–32
 
 ##### X. Inkrafttreten und Vollzug
 
@@ -980,20 +984,8 @@ Kanton Glarus
 
 #### 2 Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
-#### 3 Artikel 48 tritt gleichzeitig mit dem neuen Gesetz über die Motorfahrzeugsteuern in Kraft[^3_artikel_48_tritt_gleichzeitig_mit_dem_-1].
-
-[^3_artikel_48_tritt_gleichzeitig_mit_dem_-1]: 1. Januar 1974 7.5.2006–30/31
-
 ### VII C/11/1
 
-LG 6. Mai 2001 (SBE 7. Bd. Heft 9 S. 481)
+#### 3 Artikel 48 tritt gleichzeitig mit dem neuen Gesetz über die Motorfahrzeugsteuern in Kraft[^3_artikel_48_tritt_gleichzeitig_mit_dem_-1].
 
-#### Art. 20 neue Marginalie a., 21 (n), 21 bisher zu 22, <a id="art-20"></a>
-
-(87) in Kraft ab sofort
-
-LG 7. Mai 2006 (SBE 7. Bd. Heft 9 S. 481)
-
-#### Art. 17 Abs. 3, 19 Abs. 1, 21 Abs. 3, 31 Abs. 3, 36 <a id="art-17"></a>
-
-Abs. 2, 40 Abs. 3, 41 Abs. 2 und 3 (n), 42, 43, 46 Abs. 2 und 3 (n), 51 Abs. 3 und 4 (n), 52 Abs. 1, 53, 63 Abs. 2, 71 Abs. 3 und 4, 83 Abs. 2 Bst. a und Abs. 3 (n), 85 Abs. 2, 87 Abs. 2 (n), Abs. 2 bisher zu 3, 89 in Kraft ab sofort (RVO)
+[^3_artikel_48_tritt_gleichzeitig_mit_dem_-1]: 1. Januar 1974

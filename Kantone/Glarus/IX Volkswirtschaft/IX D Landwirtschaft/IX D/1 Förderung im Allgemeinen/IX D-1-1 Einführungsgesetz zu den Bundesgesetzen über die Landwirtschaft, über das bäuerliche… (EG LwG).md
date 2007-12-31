@@ -4,7 +4,7 @@ nr: "IX D/1/1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht"
 short: "EG LwG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.1.1"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2014-05-04"
 in_force_since: "2005-01-01"
@@ -77,19 +77,15 @@ Kanton Glarus
 
 ### 2 Erstinstanzliche Entscheide fällt die zuständige kantonale Verwaltungsbehörde.
 
-#### Art. 6* Förderung der Tierzucht <a id="art-6"></a>
-
-### 1 Der Kanton unterstützt die in der Bundesgesetzgebung vorgesehenen Massnahmen zur Förderung der Tierzucht, soweit der Bund eine kantonale Leistung voraussetzt.
+#### Art. 6* Förderung der Tierzucht Der Kanton kann nach Massgabe einer regierungsrätlichen Verordnung über die Leistungen des Bundes hinausgehende Massnahmen zur Förderung der Tierzucht unterstützen. Namentlich kann er an Organisationen, die Vieh- <a id="art-6"></a>
 
 ## IX D/1/1
 
-### 2 Er kann nach Massgabe einer regierungsrätlichen Verordnung weitergehende Massnahmen unterstützen. Namentlich kann er an Organisationen, die Viehschauen durchführen, Beiträge leisten oder selber Ausstellungen durchführen.
+## schauen durchführen, Beiträge leisten oder selber Ausstellungen durchführen.
 
-### 3 Die Zuständigkeit zur Gewährung von finanziellen Leistungen richtet sich nach dem Finanzhaushaltgesetz.
+### Art. 7–9** . . . . . . <a id="art-7"></a>
 
-#### Art. 7–9** . . . . . . <a id="art-7"></a>
-
-#### Art. 10* Pflanzenschutz <a id="art-10"></a>
+### Art. 10* Pflanzenschutz <a id="art-10"></a>
 
 ### 1 Der Kanton unterhält einen Pflanzenschutzdienst.
 
@@ -111,15 +107,15 @@ Kanton Glarus
 
 ### 4 Es ist untersagt, Raufutter und Dünger von Alpen wegzuführen.
 
-## IX D/1/1
-
-### Art. 13* Alpurbar <a id="art-13"></a>
+#### Art. 13* Alpurbar <a id="art-13"></a>
 
 ### 1 Das Alpurbar ist das kantonale Verzeichnis aller Alpen. Es regelt für jede Alp verbindlich die höchstzulässige Bestossung mit Gross- und Kleinvieh.
 
 ### 2 Das Alpurbar sowie Änderungen desselben werden vom zuständigen Departement beschlossen. Es kann zeitlich befristete Änderungen bewilligen.
 
-#### Art. 14* Alpabfahrtstermin <a id="art-14"></a>
+## IX D/1/1
+
+### Art. 14* Alpabfahrtstermin <a id="art-14"></a>
 
 ### 1 Der für jede Alp in der Alpordnung festzulegende Alpabfahrtstermin hat sich nach den durchschnittlichen Vegetationsverhältnissen mehrerer Jahre zu richten. Auf Gesuch des Alpeigentümers hin kann die zuständige kantonale Verwaltungsbehörde bei besonders günstigen Vegetationsverhältnissen eine Verlegung des Alpabfahrtstermins bewilligen.
 
@@ -137,15 +133,13 @@ Kanton Glarus
 
 #### Art. 17* Holzbezug <a id="art-17"></a>
 
-### 1 Wo die Alpen weder eigenes Holz noch urkundlich verbriefte Holzhaurechte in genügendem Umfang besitzen oder der bestehende Wald nicht zur Alp gehört, sind die anstossenden Eigentümer oder Besitzer des Alpwaldes gehalten, gegen Entschädigung das für Zäunung und Alpunterhalt sowie
+### 1 Wo die Alpen weder eigenes Holz noch urkundlich verbriefte Holzhaurechte in genügendem Umfang besitzen oder der bestehende Wald nicht zur Alp gehört, sind die anstossenden Eigentümer oder Besitzer des Alpwaldes gehalten, gegen Entschädigung das für Zäunung und Alpunterhalt sowie Feuerung und Milchverarbeitung erforderliche Holz im Rahmen der Waldgesetzgebung[^1_wo_die_alpen_weder_eigenes_holz_noch_u-1] zur Verfügung zu stellen.
 
-## IX D/1/1
-
-## Feuerung und Milchverarbeitung erforderliche Holz im Rahmen der Waldgesetzgebung[^feuerung_und_milchverarbeitung_erforderl-1] zur Verfügung zu stellen.
-
-[^feuerung_und_milchverarbeitung_erforderl-1]: GS IX E/1
+[^1_wo_die_alpen_weder_eigenes_holz_noch_u-1]: GS IX E/1
 
 ### 2 Können sich Alp- und Waldbesitzer über den Preis des Holzes nicht gütlich verständigen, so wird dieser durch die zuständige kantonale Verwaltungsbehörde festgesetzt.
+
+## IX D/1/1
 
 ### 3 Vorbehalten bleiben vor 1912 bestandene Rechte, welche im Grundbuchbereinigungsverfahren geltend gemacht werden können.
 
@@ -159,7 +153,7 @@ Kanton Glarus
 
 #### Art. 19 Ausführungsbestimmungen Der Regierungsrat erlässt Bestimmungen[^art_19-1] namentlich über die nachhaltige <a id="art-19"></a>
 
-[^art_19-1]: GS IX D/1/2 7.5.2006–30/31
+[^art_19-1]: GS IX D/7/1 7.5.2006–30/31
 
 ## Bewirtschaftung und die Bestossung der Alpen, die Alpauf- und Alpabfahrt, die Alpordnung, das Verfahren zur Durchsetzung des Vorrechtes zur Sömmerung und über die Alpinspektionen.
 
@@ -173,13 +167,13 @@ Kanton Glarus
 
 ### 3 Die Zuständigkeit zur Gewährung von finanziellen Leistungen richtet sich nach dem Finanzhaushaltgesetz.
 
-## IX D/1/1
-
 ## D. Absatz
 
 ### Art. 21* <a id="art-21"></a>
 
 ### 1 Der Kanton unterstützt Marktentlastungsmassnahmen, soweit der Bund eine finanzielle Leistung erbringt und diese eine kantonale Leistung voraussetzt.
+
+## IX D/1/1
 
 ### 2 Er kann Selbsthilfemassnahmen und Projekte im Bereich der Absatzförderung nach Massgabe einer regierungsrätlichen Verordnung unterstützen. Eine kantonale Unterstützung setzt in jedem Fall eine angemessene Leistung der interessierten bäuerlichen Organisation voraus.
 
@@ -193,45 +187,49 @@ Kanton Glarus
 
 ## IV. Strukturverbesserungen
 
-### Art. 24 Grundsatz Der Kanton fördert Strukturverbesserungsmassnahmen im Sinne des einschlägigen Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hiefür eine kantonale Leistung voraussetzt. <a id="art-24"></a>
+### Art. 24* Grundsatz <a id="art-24"></a>
 
-### Art. 25 Kantonale Leistung <a id="art-25"></a>
+### 1 Der Kanton fördert Strukturverbesserungsmassnahmen im Sinne des einschlägigen Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hiefür eine kantonale Leistung voraussetzt.
+
+### 2 Er erbringt im Rahmen des Budgets Leistungen auf der Grundlage von Programmvereinbarungen mit dem Bund.
+
+#### Art. 25* Bemessung der kantonalen Leistung; nicht verwirklichte Projekte <a id="art-25"></a>
 
 ### 1 Bei der Bemessung der kantonalen Leistung ist insbesondere das öffentliche Interesse an der Durchführung der Massnahme und die wirtschaftliche Situation der Bauherrschaft zu berücksichtigen.
 
-### 2 Der Kanton kann eine höhere als vom Bund minimal verlangte Leistung erbringen, sofern: a. die zu unterstützende Massnahme wirtschaftlich konzipiert ist,
+### 2 Der Regierungsrat legt für die Beiträge und die Investitionskredite Mindestbeträge fest, unter denen keine Investitionshilfe gewährt wird.
+
+### 3 Für Projekte, die nicht zur Ausführung gelangen, werden keine Investitionshilfen gewährt.
 
 ## IX D/1/1
 
-## b. die Massnahme zur Erhaltung eines oder mehrerer gut strukturierter Land- oder Alpwirtschaftsbetriebe notwendig ist, c. die Bauherrschaft durch die Massnahme ausserordentlich belastet wird und d. sich die Bauherrschaft angemessen an den Kosten beteiligt.
+### Art. 25<sup>a</sup> Verhältnis zu direkten Leistungen des Bundes <a id="art-25a"></a>
 
-### 3 Die Höhe der kantonalen Leistung beträgt im Maximum 110 Prozent der Bundesleistung.
+### 1 Setzt sich die Förderungsmassnahme aus Leistungen des Bundes und des Kantons zusammen (Art. 24 Abs. 1), so kann der Kanton eine höhere als die vom Bund minimal verlangte Leistung erbringen, sofern: a. die zu unterstützende Massnahme wirtschaftlich konzipiert ist, b. die Massnahme zur Erhaltung eines oder mehrerer gut strukturierter Land- oder Alpwirtschaftsbetriebe notwendig ist, c. die Bauherrschaft durch die Massnahme ausserordentlich belastet wird und d. sich die Bauherrschaft angemessen an den Kosten beteiligt.
 
-### 4 Der Regierungsrat legt für die Beiträge und die Investitionskredite Mindestbeträge fest, unter denen keine Investitionshilfe gewährt wird.
-
-### 5 Für Projekte, die nicht zur Ausführung gelangen, werden keine Investitionshilfen gewährt.
+### 2 Die Höhe der kantonalen Leistung beträgt im Maximum 110 Prozent der Bundesleistung.
 
 #### Art. 26* Fonds für Strukturverbesserungen <a id="art-26"></a>
 
 ### 1 Der Kanton errichtet zur Förderung von Strukturverbesserungen einen Fonds. Er wird gespiesen durch: a. die zurückerstatteten Kantonsbeiträge für Strukturverbesserungen, die aufgrund des Landwirtschaftsgesetzes als Folge einer gewinnbringenden Veräusserung, einer Zweckentfremdung, einer Zerstückelung oder einer Vernachlässigung der Unterhalts- und Bewirtschaftungspflicht zurückgefordert worden sind; b. die Gebühren für besondere technische Abklärungen und Beratungen im Zusammenhang mit Strukturverbesserungen (Art. 36); c. die Zinsen dieses Fonds; d. allfällige Zuschüsse Dritter und des Kantons.
 
-### 2 Beiträge können gewährt werden für: a. Massnahmen, die trotz Beanspruchung einer erhöhten Beitragsleistung nach Artikel 25 Absatz 2 nicht finanzierbar sind; b. Massnahmen zur Behebung von nicht versicherbaren Elementarschäden an Kulturland oder an landwirtschaftlichen Anlagen, falls sie nicht angemessen durch Leistungen Dritter mitfinanziert werden.
+### 2 Beiträge können gewährt werden für: a. Massnahmen, die trotz Beanspruchung einer erhöhten Beitragsleistung nach Artikel 25<sup>a</sup> nicht finanzierbar sind; b. Massnahmen zur Behebung von nicht versicherbaren Elementarschäden an Kulturland oder an landwirtschaftlichen Anlagen, falls sie nicht angemessen durch Leistungen Dritter mitfinanziert werden.
 
 ### 3 Über die Vergabe von Beiträgen entscheidet das zuständige Departement.
 
-#### Art. 27 Öffentliche Auflage von Projekten <a id="art-27"></a>
+#### Art. 27* Öffentliche Auflage von Projekten <a id="art-27"></a>
 
-### 1 Projekte, die mit Beiträgen von Bund und Kanton unterstützt werden, sind im kantonalen Amtsblatt im Rahmen des baurechtlichen Verfahrens gemäss kantonalem Raumplanungs- und Baugesetz[^1_projekte_die_mit_beiträgen_von_bund_un-1] zu publizieren.
+### 1 Projekte, die mit Beiträgen unterstützt werden, sind im kantonalen Amtsblatt im Rahmen des baurechtlichen Verfahrens gemäss kantonalem Raumplanungs- und Baugesetz[^1_projekte_die_mit_beiträgen_unterstützt-1] zu publizieren.
 
-[^1_projekte_die_mit_beiträgen_von_bund_un-1]: GS VII B/1/1 7.5.2006–30/31
-
-### 2 Die Einspracheberechtigung der gesamtschweizerischen Organisationen ist nach Massgabe von Artikel 97 Absatz 4 LwG gewährleistet.
+[^1_projekte_die_mit_beiträgen_unterstützt-1]: GS VII B/1/1 1.7.2007–32
 
 ## IX D/1/1
 
-### Art. 28 Verantwortungszuweisung Aus der Genehmigung eines Strukturverbesserungsprojektes und der Gewährung von Investitionshilfen kann keine Verantwortung seitens des Kantons für das Projekt, die Bauausführung sowie die wirtschaftliche Tragbarkeit abgeleitet werden. Der Versicherungsschutz ist durch die Bauherrschaft zu gewährleisten. <a id="art-28"></a>
+### 2 Die Einspracheberechtigung der gesamtschweizerischen Organisationen ist nach Massgabe von Artikel 97 Absatz 4 LwG gewährleistet.
 
-### Art. 29 Verfahrensbestimmungen, Auflagen und Bedingungen <a id="art-29"></a>
+#### Art. 28 Verantwortungszuweisung Aus der Genehmigung eines Strukturverbesserungsprojektes und der Gewährung von Investitionshilfen kann keine Verantwortung seitens des Kantons für das Projekt, die Bauausführung sowie die wirtschaftliche Tragbarkeit abgeleitet werden. Der Versicherungsschutz ist durch die Bauherrschaft zu gewährleisten. <a id="art-28"></a>
+
+#### Art. 29 Verfahrensbestimmungen, Auflagen und Bedingungen <a id="art-29"></a>
 
 ### 1 Verfahrensbestimmungen, Auflagen und Bedingungen des Bundes im Zusammenhang mit der Gewährung von Investitionshilfen gelten sinngemäss auch für kantonale Leistungen.
 
@@ -309,12 +307,12 @@ Kanton Glarus
 
 ## d. das Gesetz von 1865 über den Wildheuet; e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom Wildheuet; f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung; g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
 
-### Art. 40 Übergangsbestimmung Solange die landwirtschaftliche Grundausbildung und Weiterbildung im Einführungsgesetz zum Bundesgesetz über die Berufsbildung noch nicht geregelt sind, gelten die Bestimmungen der Verordnung über die landwirtschaftliche Ausbildung und Beratung weiter.  <a id="art-40"></a>
+### Art. 40 Übergangsbestimmung Solange die landwirtschaftliche Grundausbildung und Weiterbildung im Einführungsgesetz zum Bundesgesetz über die Berufsbildung noch nicht geregelt sind, gelten die Bestimmungen der Verordnung über die landwirtschaftliche Ausbildung und Beratung weiter. <a id="art-40"></a>
 
 ### Art. 40 <sup>a</sup> Übergangsbestimmung zur Aufhebung von Artikel 7 vom 2. Mai 2004 Die gestützt auf Artikel 7 dieses Gesetzes oder eine Vorläuferbestimmung gebildeten Viehversicherungsgesellschaften müssen per 1. Januar 2005 aufgelöst werden. Das verbleibende Vermögen ist auf die Mitglieder nach Massgabe der Durchschnittszahl der von ihnen in den Jahren 2001–2003 versicherten Tiere zu verteilen. <a id="art-40"></a>
 
 ### Art. 41 Inkrafttreten Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. <a id="art-41"></a>
 
-## Datum des Inkrafttretens: 1. Oktober 2000.[^datum_des_inkrafttretens_1_oktober_2000_-1]
+## Datum des Inkrafttretens: 1. Oktober 2000[^datum_des_inkrafttretens_1_oktober_20001-1]
 
-[^datum_des_inkrafttretens_1_oktober_2000_-1]: B des RR vom 12. September 2000 1.7.2004–29
+[^datum_des_inkrafttretens_1_oktober_20001-1]: B des RR vom 12. September 2000 1.7.2007–32

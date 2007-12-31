@@ -4,7 +4,7 @@ nr: "VIII B/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Einführungsgesetz zum Gewässerschutzgesetz, EG GSchG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.21.1"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-05-01"
@@ -199,9 +199,9 @@ Kanton Glarus
 
 ### 2 Der Kanton kann ausnahmsweise Beiträge an den Bau neuer öffentlicher Gewässerschutzanlagen leisten, wenn a. eine deutliche Verbesserung bezüglich des Gewässerschutzes zu erwarten ist oder an den Anlagen ein spezielles öffentliches Interesse besteht und b. deren Errichtung ohne Kantonsbeiträge unzumutbar wäre und c. die Gemeinden einen Beitrag ausrichten und die Anlage in öffentlichen Besitz nehmen. Der Beitragssatz beträgt maximal 40 Prozent der vom Kanton anerkannten Kosten. Das Einzelne regelt die landrätliche Verordnung.
 
-#### Art. 19** . . . . . . <a id="art-19"></a>
+### 3 Der Kanton leistet im Rahmen der bewilligten Budgetkredite nach Massgabe von Artikel 62a des Bundesgesetzes und auf der Grundlage von Programmvereinbarungen mit dem Bund Beiträge an Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen.
 
-#### Art. 20** . . . . . . <a id="art-20"></a>
+#### Art. 19 und 20** . . . . . . <a id="art-19"></a>
 
 #### Art. 21 Förderungsmassnahmen Der Kanton fördert die Massnahmen zum Schutz der Gewässer: a. durch vollständige oder teilweise Übernahme der Kosten allgemeiner Untersuchungen und Studien auf dem Gebiete des Gewässerschutzes; b. durch Beratung und Begutachtung von Projekten, die dem Gewässerschutz dienen. <a id="art-21"></a>
 

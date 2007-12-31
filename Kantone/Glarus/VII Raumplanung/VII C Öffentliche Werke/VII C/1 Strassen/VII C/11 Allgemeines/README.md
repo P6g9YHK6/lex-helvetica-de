@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VII C/11/1](VII%20C-11-1%20Strassengesetz.md) | Strassengesetz |  | 2001-05-06 | 2006-05-07 |
+| [VII C/11/1](VII%20C-11-1%20Strassengesetz.md) | Strassengesetz |  | 2001-05-06 | 2008-01-01 |
 | [VII C/11/1/1](VII%20C-11-1-1%20Verordnung%20zum%20Strassengesetz.md) | Verordnung zum Strassengesetz |  | 2006-05-07 | 2006-05-07 |
 | [VII C/11/2](VII%20C-11-2%20Strassenverzeichnis%20Kantonsstrassen.md) | Strassenverzeichnis Kantonsstrassen |  | 1972-01-01 | 1972-01-01 |
 | [VII C/11/3](VII%20C-11-3%20Verordnung%20%C3%BCber%20das%20Plakat-%20und%20Reklamewesen%20an%20%C3%B6ffentlichen%20Strassen%20%28Reklameverordnung%29.md) | Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen | Reklameverordnung | 2003-07-01 | 2006-05-07 |

@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII E/1/3"
 title: "Verordnung über den Energiefonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Dekret"
 adopted: "2010-09-22"
 in_force_since: "2001-10-01"
@@ -22,7 +22,7 @@ Kanton Glarus
 
 ## Der Regierungsrat, gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung, das Energiegesetz vom 7. Mai 2000 und die Verordnung vom 27. Juni 2001 zum Energiegesetz,[^der_regierungsrat-1]
 
-[^der_regierungsrat-1]: GS I A/1/1; VII E/1/1; VII E/1/2 7.5.2006–30/31
+[^der_regierungsrat-1]: GS I A/1/1; VII E/1/1; VII E/1/2 1.7.2008–33
 
 ## verordnet:
 
@@ -48,13 +48,13 @@ Kanton Glarus
 
 ### 2. Allgemeine Bestimmungen
 
-#### Art. 1 Begriffe <a id="art-1"></a>
+#### Art. 1* Begriffe <a id="art-1"></a>
 
 ### 1 Die Begriffsdefinitionen in Artikel 1 der Energieverordnung des Bundes (EnV) sowie in Ziffer 1 («Verständigung») der SIA Norm 380/1 (Ausgabe
 
 ## VII E/1/3
 
-## 2001), gelten, soweit sie in der vorliegenden Verordnung vorkommen, analog.
+## 2007), gelten, soweit sie in der vorliegenden Verordnung vorkommen, analog.
 
 ### 2 Darüber hinaus bedeuten in dieser Verordnung: a. Baute/Gebäude: im Erdboden eingelassene oder darauf stehende, künstlich geschaffene, auf Dauer angelegte bauliche Einrichtung, die einen Raum zum Schutze von Menschen und Sachen gegen äussere, namentlich atmosphärische Einflüsse mehr oder weniger vollständig abschliesst; darunter fallen auch Fahrnisbauten, sofern sie über einen längeren Zeitraum ortsfest verwendet werden; b. Anlage: künstlich geschaffene und auf Dauer angelegte Einrichtung, die in fester Beziehung zum Erdboden steht und keine Baute darstellt, wie beispielsweise Rampen, Parkplätze, Sportplätze, Schiessplätze, Seilbahnen usw.; c. Ausstattungen und Ausrüstungen/Haustechnische Anlagen: energierelevante Installationen, die im Zusammenhang mit einer Baute oder Anlage stehen; d. vom Umbau betroffen: ein Bauteil gilt als «vom Umbau betroffen», wenn an ihm mehr als blosse Oberflächen-Auffrischungs- oder Reparaturarbeiten vorgenommen werden; e. von der Umnutzung betroffen: ein Bauteil gilt als «von der Umnutzung betroffen», wenn daran durch die Umnutzung die Temperaturdifferenz aufgrund der Standardnutzung verändert wird.
 
@@ -62,11 +62,11 @@ Kanton Glarus
 
 ### 1 Das Departement legt periodisch den «Stand der Technik» anhand der Empfehlung der Energiefachstellenkonferenz fest.
 
-### 2 Die nachfolgenden Fachnormen umschreiben den neusten Stand der Technik: a. Norm SIA 180 «Wärme- und Feuchteschutz im Hochbau», Ausgabe 1999; b. Empfehlung SIA V382/1 «Technische Anforderungen an lüftungstechnischen Anlagen», Ausgabe 1992; c. Empfehlung SIA V382/3 «Bedarfsermittlung für lüftungstechnische Anlagen», Ausgabe 1992; d. Norm SIA 384/1 «Zentralheizungen», Ausgabe 1991; e. Empfehlung SIA 384/2 «Wärmeleistungsbedarf von Gebäuden», Ausgabe 1982; f. Richtlinie SWKI 395-3 «Jährlicher Energiebedarf von lüftungstechnischen Anlagen», Ausgabe 1998; g. Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2001; h. Empfehlung SIA 380/4 «Elektrische Energie im Hochbau».
-
-### 3 Soweit die nachfolgenden Bestimmungen von diesen Fachnormen abweichen, gehen diese den Fachnormen vor.
+### 2 Die nachfolgenden Fachnormen umschreiben den neusten Stand der Technik: a. Norm SIA 180 «Wärme- und Feuchteschutz im Hochbau», Ausgabe 1999; b. Empfehlung SIA V382/1 «Technische Anforderungen an lüftungstechnischen Anlagen», Ausgabe 2007; c. Norm SIA 382/1 «Lüftungstechnische Klimaanlagen – Allgemeine Grundlagen und Anforderungen», Ausgabe 2007; d. Norm SIA 384/1 «Zentralheizungen», Ausgabe 1991; e. Empfehlung SIA 384/2 «Wärmeleistungsbedarf von Gebäuden», Ausgabe 2003; f. Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2007; g. Empfehlung SIA 380/4 «Elektrische Energie im Hochbau», Ausgabe 2007; h. . . . . . .**
 
 ## VII E/1/3
+
+### 3 Soweit die nachfolgenden Bestimmungen von diesen Fachnormen abweichen, gehen diese den Fachnormen vor.
 
 ### 3. Energieversorgung
 
@@ -74,9 +74,9 @@ Kanton Glarus
 
 ### 4. Wärmeschutz von Gebäuden
 
-#### Art. 3 Anforderungen und Nachweis <a id="art-3"></a>
+#### Art. 3* Anforderungen und Nachweis <a id="art-3"></a>
 
-### 1 Die Anforderungen an den Wärmeschutz von Gebäuden richten sich – ausser bei Kühlräumen und Gewächshäusern – nach der Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2001.
+### 1 Die Anforderungen an den Wärmeschutz von Gebäuden richten sich – ausser bei Kühlräumen und Gewächshäusern – nach der Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2007.
 
 ### 2 Für den Nachweis sind für den Kanton Glarus die Daten der Klimastation Glarus zu verwenden (Anhang 1).
 
@@ -90,11 +90,9 @@ Kanton Glarus
 
 ### 2 Für Kühl- und Tiefkühlräume mit weniger als 30 m<sup>3</sup> Nutzvolumen sind die Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert von U ≤0,15 W/m<sup>2</sup>K einhalten.
 
-#### Art. 5 Gewächshäuser Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachs- <a id="art-5"></a>
-
 ## VII E/1/3
 
-## tumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss der Empfehlung der Energiefachstellenkonferenz Nr. 5 «Gewächshäuser».
+### Art. 5 Gewächshäuser Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss der Empfehlung der Energiefachstellenkonferenz Nr. 5 «Gewächshäuser». <a id="art-5"></a>
 
 ### 5. Anforderung an haustechnische Anlagen
 
@@ -114,11 +112,11 @@ Kanton Glarus
 
 ### 4 In begründeten Fällen wie z.B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30°C und bei Armaturen, Pumpen usw. können die Dämmstärken reduziert werden. Die angegebenen Dämmstärken gelten für Betriebstemperaturen bis 90°C, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
 
+## VII E/1/3
+
 ### 5 Bei erdverlegten Leitungen dürfen die U<sup>R</sup>-Werte gemäss Anhang 4 nicht überschritten werden.
 
 ### 6 Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderungen gemäss Absatz 3 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
-
-## VII E/1/3
 
 ### 7 In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln. Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30°C beheizt werden.
 
@@ -128,9 +126,9 @@ Kanton Glarus
 
 ### 2 Mechanische Abluftanlagen von beheizten Räumen sind entweder mit einer kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr als 2500 m<sup>3</sup>/h beträgt und die Betriebsdauer mehr als 500 h/a beträgt.
 
-### 3 Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht überschreiten:
+### 3 Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht überschreiten: bis 1 000 m<sup>3</sup>/h 3 m/s,
 
-### 1 000 m<sup>3</sup>/h 3 m/s, bis bis 2 000 m<sup>3</sup>/h 4 m/s,
+### 2 000 m<sup>3</sup>/h 4 m/s, bis
 
 ### 4 000 m<sup>3</sup>/h 5 m/s, bis
 
@@ -138,15 +136,15 @@ Kanton Glarus
 
 ### 4 Für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind lufttechnische Anlagen zu installieren, die einen individuellen Betrieb ermöglichen.
 
-#### Art. 9 Elektrische Energie in öffentlichen Hochbauten In öffentlichen Gebäuden, welche wesentlich durch den Kanton mitfinanziert werden, sind bei Neu- und Umbauten die Anforderungen der SIA Empfehlung 380/4 (Ausgabe 1995) einzuhalten. <a id="art-9"></a>
+#### Art. 9* Elektrische Energie in öffentlichen Hochbauten In öffentlichen Gebäuden, welche wesentlich durch den Kanton mitfinanziert werden, sind bei Neu- und Umbauten die Anforderungen der SIA Empfehlung 380/4 (Ausgabe 2006) einzuhalten. <a id="art-9"></a>
 
-#### Art. 10 Minergie-Standard in kantonalen Hochbauten <a id="art-10"></a>
+## VII E/1/3
+
+### Art. 10 Minergie-Standard in kantonalen Hochbauten <a id="art-10"></a>
 
 ### 1 Neubauten des Kantons sind nach dem Minergie-Standard auszuführen.
 
 ### 2 Bei Umbauten ist der Minergie-Standard anzustreben, sofern dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
-
-## VII E/1/3
 
 ### 6. Weitere Bestimmungen
 
