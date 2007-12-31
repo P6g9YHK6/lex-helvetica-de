@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [880](880%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%E2%80%A6%20%28Gesetz%20%C3%BCber%20das%20Sozialversicherungszentrum%3B%20SoVZG%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung | Gesetz über das Sozialversicherungszentrum; SoVZG | 2003-01-01 | 2008-01-01 ([LU 2007-65](https://srl.lu.ch/api/de/change_documents/file_dictionaries/839/pdf_file)) |
 | [881](881%20Gesetz%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Gesetz über die Ergänzungsleistungen zur AHV/IV |  | 2003-01-01 | 2008-01-01 ([LU 2007-65](https://srl.lu.ch/api/de/change_documents/file_dictionaries/839/pdf_file)) |
+| [881a](881a%20Verordnung%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Verordnung über die Ergänzungsleistungen zur AHV/IV |  | 2008-01-01 | 2008-01-01 ([LU 2007-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/856/pdf_file)) |
