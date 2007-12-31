@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [210.100](210.100%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20Partnerschaftsgesetz%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz | EG ZGB | 2003-09-01 | 2007-01-01 |
+| [210.100](210.100%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20Partnerschaftsgesetz%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz | EG ZGB | 2003-09-01 | 2008-01-01 |
 | [210.111](210.111%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Schweizerischen%20Zivilgesetzbuches%20%28Schutz%20der%20Pers%C3%B6nlichkeit%20gegen%E2%80%A6.md) | Verordnung über den Vollzug des Schweizerischen Zivilgesetzbuches (Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen) |  | 2007-07-01 | 2007-07-01 |
 | [210.113](210.113%20Verordnung%20%C3%BCber%20die%20Stiftungsaufsicht.md) | Verordnung über die Stiftungsaufsicht |  | 2003-01-01 | 2003-01-01 |
 | [210.121](210.121%20Verordnung%20%C3%BCber%20die%20Adoption%20%28Adoptionsverordnung%2C%20AdV%29.md) | Verordnung über die Adoption | Adoptionsverordnung, AdV | 2005-09-01 | 2005-09-01 |
