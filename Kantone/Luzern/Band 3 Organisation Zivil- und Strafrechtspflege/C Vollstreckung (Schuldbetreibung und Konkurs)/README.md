@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [290](290%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EGSchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EGSchKG | 2002-06-01 | 2002-06-01 |
+| [290](290%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EGSchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EGSchKG | 2002-06-01 | 2008-01-01 ([LU 2007-22](https://srl.lu.ch/api/de/change_documents/file_dictionaries/797/pdf_file)) |
 | [291](291%20Vollziehungs-Beschluss%20zu%20den%20Artikeln%2029%2C%2036%20und%2037%20des%20Bundesgesetzes%20%C3%BCber%20die%20Banken%E2%80%A6.md) | Vollziehungs-Beschluss zu den Artikeln 29, 36 und 37 des Bundesgesetzes über die Banken und Sparkassen vom 8. November 1934 |  | 1935-01-05 | 1935-01-05 |
 | [296](296%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Adligenswil%20und%20Ebikon-Dierikon%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Betreibungskreise Adligenswil und Ebikon/Dierikon zu einem Betreibungskreis |  | 1993-01-01 | 1993-01-01 |
 | [297](297%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Gisikon-Honau-Root%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Gisikon-Honau-Root und Udligenswil-Meierskappel zu einem Betreibungskreis |  | 1997-04-20 | 1997-04-20 |
