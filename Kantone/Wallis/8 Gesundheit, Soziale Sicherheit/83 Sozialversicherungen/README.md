@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -15,11 +15,12 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.1](831.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%20%28AGAHVG%29.md) | Ausführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung | AGAHVG | 2005-01-01 | 2005-01-01 |
+| [831.1](831.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%20%28AGAHVG%29.md) | Ausführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung | AGAHVG | 2005-01-01 | 2008-01-01 |
 | [831.103](831.103%20Reglement%20betreffend%20die%20Ausgleichskasse%20des%20Kantons%20Wallis%20und%20die%20AHV-Zweigstellen.md) | Reglement betreffend die Ausgleichskasse des Kantons Wallis und die AHV-Zweigstellen |  | 2001-01-01 | 2001-01-01 |
-| [831.2](831.2%20Gesetz%20welches%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Invalidenversicherung%20regelt.md) | Gesetz welches die Anwendung des Bundesgesetzes über die Invalidenversicherung regelt |  | 1994-01-20 | 1994-01-20 |
-| [831.3](831.3%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV%20%28AGELG%29.md) | Ausführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur AHV/IV | AGELG | 2005-01-01 | 2005-01-01 |
-| [831.300](831.300%20Reglement%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV%20%28ELR%29.md) | Reglement über die Ergänzungsleistungen zur AHV/IV | ELR | 2004-01-01 | 2004-01-01 |
+| [831.2](831.2%20Gesetz%20welches%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Invalidenversicherung%20regelt.md) | Gesetz welches die Anwendung des Bundesgesetzes über die Invalidenversicherung regelt |  | 1994-01-20 | 2008-01-01 |
+| [831.3](831.3%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV%20%28AGELG%29.md) | Ausführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur AHV/IV | AGELG | 2005-01-01 | 2008-01-01 |
+| [831.300](831.300%20Reglement%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV%20%28ELR%29.md) | Reglement über die Ergänzungsleistungen zur AHV/IV | ELR | 2004-01-01 | 2008-01-01 |
+| [831.305](831.305%20Reglement%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%20den%20Erg%C3%A4nzungsleistungen%20%28RKEL%29.md) | Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen | RKEL | 2008-01-01 | 2008-01-01 |
 | [831.4](831.4%20Konkordat%20%C3%BCber%20die%20Schaffung%20und%20den%20Betrieb%20der%20Westschweizer%20BVG-%20und%20Stiftungsaufsichtsbeh%C3%B6rde.md) | Konkordat über die Schaffung und den Betrieb der Westschweizer BVG- und Stiftungsaufsichtsbehörde |  | 1988-11-14 | 1988-11-14 |
 | [832.1](832.1%20Gesetz%20%C3%BCber%20die%20Krankenversicherung.md) | Gesetz über die Krankenversicherung |  | 1996-01-01 | 1996-01-01 ([VS 2020-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/894/pdf_file)) |
 | [832.100](832.100%20Verordnung%20zur%20Bezeichnung%20der%20Beh%C3%B6rden%20und%20Verfahren%20im%20Krankenversicherungswesen.md) | Verordnung zur Bezeichnung der Behörden und Verfahren im Krankenversicherungswesen |  | 1996-03-13 | 1996-03-13 |
