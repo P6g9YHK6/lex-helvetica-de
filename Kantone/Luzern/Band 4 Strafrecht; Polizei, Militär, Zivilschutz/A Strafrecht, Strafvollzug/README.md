@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [300](300%20%C3%9Cbertretungsstrafgesetz%20%28UeStG%29.md) | Übertretungsstrafgesetz | UeStG | 2005-01-01 | 2007-01-01 |
+| [300](300%20%C3%9Cbertretungsstrafgesetz%20%28UeStG%29.md) | Übertretungsstrafgesetz | UeStG | 2005-01-01 | 2008-01-01 ([LU 2007-22](https://srl.lu.ch/api/de/change_documents/file_dictionaries/797/pdf_file)) |
 | [305](305%20Gesetz%20%C3%BCber%20die%20Strafprozessordnung%20%28JVG%29.md) | Gesetz über die Strafprozessordnung | JVG | 2006-09-01 | 2007-01-01 |
 | [314](314%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Ordnungsbussengesetzes%20%28KOBV%29.md) | Verordnung über den Vollzug des Ordnungsbussengesetzes | KOBV | 2004-05-01 | 2004-05-01 ([LU 2004-58](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1160/pdf_file)) |
 | [325](325%20Konkordat%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen%20nach%20dem%20schweizerischen%20Strafgesetzbuch%E2%80%A6.md) | Konkordat über den Vollzug von Strafen und Massnahmen nach dem schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz |  | 1960-01-01 | 1960-01-01 |
