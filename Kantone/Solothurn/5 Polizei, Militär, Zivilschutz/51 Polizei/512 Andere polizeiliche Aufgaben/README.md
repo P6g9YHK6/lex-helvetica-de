@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,3 @@
 | [512.2](512.2%20Waffen%2C%20Munition%2C%20Sprengstoffe/) | Waffen, Munition, Sprengstoffe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="512.2%20Waffen%2C%20Munition%2C%20Sprengstoffe/512.211%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20eidgen%C3%B6ssischen%20Waffenrechts.md">512.211</a> Verordnung über den Vollzug des eidgenössischen Waffenrechts<br>📄 <a href="512.2%20Waffen%2C%20Munition%2C%20Sprengstoffe/512.251%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20explosionsgef%C3%A4hrliche%E2%80%A6%20%28Kantonale%20Sprengstoffverordnung%29.md">512.251</a> Vollzugsverordnung zur Bundesgesetzgebung über explosionsgefährliche Stoffe</details> |
 | [512.3](512.3%20Verkehrskontrolle/) | Verkehrskontrolle | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="512.3%20Verkehrskontrolle/512.351.1%20Vereinbarung%20zwischen%20dem%20Polizei-Departement%20des%20Kantons%20Solothurn%20und%20der%20Sektion%20Solothurn%E2%80%A6.md">512.351.1</a> Vereinbarung zwischen dem Polizei-Departement des Kantons Solothurn und der Sektion Solothurn des Touring-Clubs der Schweiz über die Durchführung technischer Nachprüfungen von Motorfahrzeugen der Clubmitglieder<br>📄 <a href="512.3%20Verkehrskontrolle/512.351.2%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Solothurn%20%C3%BCber%20Fahrzeugpr%C3%BCfungen%20%28f%C3%BCr%20die%20Bezirke%E2%80%A6.md">512.351.2</a> Vereinbarung zwischen den Kantonen Bern und Solothurn über Fahrzeugprüfungen (für die Bezirke Dorneck und Thierstein und den Amtsbezirk Laufen)<br>📄 <a href="512.3%20Verkehrskontrolle/512.354%20Abteilung%20Administrativmassnahmen%20im%20Strassenverkehr.md">512.354</a> Abteilung Administrativmassnahmen im Strassenverkehr</details> |
 | [512.4](512.4%20Ruhetagspolizei/) | Ruhetagspolizei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="512.4%20Ruhetagspolizei/512.41%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20%28Ruhetagsgesetz%2C%20RTG%29.md">512.41</a> Gesetz über die öffentlichen Ruhetage<br>📄 <a href="512.4%20Ruhetagspolizei/512.42%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20%28Ruhetagsverordnung%2C%20RTV%29.md">512.42</a> Verordnung zum Gesetz über die öffentlichen Ruhetage</details> |
-| [512.6](512.6%20Bestattungswesen/) | Bestattungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="512.6%20Bestattungswesen/512.61%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md">512.61</a> Verordnung über das Bestattungswesen</details> |
