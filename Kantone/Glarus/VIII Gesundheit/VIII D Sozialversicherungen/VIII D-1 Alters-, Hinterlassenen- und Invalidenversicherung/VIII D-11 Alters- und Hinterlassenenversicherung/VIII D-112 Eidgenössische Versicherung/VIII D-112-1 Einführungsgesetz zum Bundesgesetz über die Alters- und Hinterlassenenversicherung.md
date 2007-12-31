@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/112/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.112.1"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2011-05-01"
 in_force_since: "2002-07-01"
@@ -138,15 +138,9 @@ Kanton Glarus
 
 ## III. Finanzierung
 
-### Kostenteilung zwischen Kanton und
-
-#### Art. 14* <a id="art-14"></a>
-
-### 1 Die alljährlich wiederkehrenden Leistungen des Kantons an den Bund werden zu zwei Dritteln vom Kanton, zu einem Drittel von den Gemeinden getragen.
+### Art. 14** . . . . . . <a id="art-14"></a>
 
 ## VIII D/112/1
-
-### 2 Der auf die Ortsgemeinden entfallende Anteil wird aufgrund der aktuellsten mittleren Einwohnerzahl berechnet.
 
 ## IV. Schlussbestimmungen
 

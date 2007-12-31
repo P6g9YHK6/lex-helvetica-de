@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/12/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.12.1"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2011-05-01"
 in_force_since: "2002-07-01"
@@ -100,7 +100,7 @@ source_format: "pdf"
 
 ### 2 Im Übrigen gilt für die Haftung des Kantons gegenüber einem geschädigten Dritten und für die Haftung der Mitarbeiter gegenüber dem Kanton das Staatshaftungsgesetz vom 5. Mai 1991[^2_im_übrigen_gilt_für_die_haftung_des_ka-1].
 
-[^2_im_übrigen_gilt_für_die_haftung_des_ka-1]: GS II F/2 7.5.2006–30/31
+[^2_im_übrigen_gilt_für_die_haftung_des_ka-1]: GS II F/2 1.7.2007–32
 
 #### Art. 11 Rechtsmittel <a id="art-11"></a>
 
@@ -122,7 +122,7 @@ source_format: "pdf"
 
 ## Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder[^beschluss_über_die_taggelder_und_reiseen-1].
 
-[^beschluss_über_die_taggelder_und_reiseen-1]: GS II C/1/2
+[^beschluss_über_die_taggelder_und_reiseen-1]: GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
 
 ### 3 Für das Verfahren vor dem Schiedsgericht gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes[^3_für_das_verfahren_vor_dem_schiedsgeric-1].
 
@@ -130,11 +130,7 @@ source_format: "pdf"
 
 ## III. Beitrag des Kantons und der Gemeinden
 
-### Art. 13* <a id="art-13"></a>
-
-### 1 Der alljährlich wiederkehrende Beitrag des Kantons an die Invalidenversicherung nach Artikel 78 und 78<sup>bis</sup> IVG ist zu zwei Dritteln vom Kanton und zu einem Drittel von den Ortsgemeinden zu erbringen.
-
-### 2 Die Gemeindeanteile werden aufgrund der aktuellsten mittleren Einwohnerzahl berechnet.
+### Art. 13** . . . . . . <a id="art-13"></a>
 
 ## IV. Schlussbestimmungen
 
@@ -144,4 +140,4 @@ source_format: "pdf"
 
 ## Datum des Inkrafttretens: 1. Januar 1995[^datum_des_inkrafttretens_1_januar_19953-1]
 
-[^datum_des_inkrafttretens_1_januar_19953-1]: B des RR 15. November 1993
+[^datum_des_inkrafttretens_1_januar_19953-1]: B des RR 15. November 1993 ** Aufgehoben LG 6. Mai 2007
