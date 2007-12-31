@@ -4,106 +4,106 @@ nr: "946"
 title: "Kantonale Waldverordnung"
 short: "KWaV"
 link: "https://srl.lu.ch/app/de/texts_of_law/946"
-version_date: "2004-04-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1999-08-24"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Kantonale Waldverordnung
+# Nr. 946 Kantonale Waldverordnung 
 
-vom 24. August 1999<sup>*</sup>
+## vom 24. August 1999* (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2a, 8 Absatz 3, 9 Absatz 1, 10, 12 Absatz 3, 17 Absatz 3, 23 Absatz 3, 26 Absatz 3, 33 Absatz 2, 34 Absatz 2, 35 Absatz 2 und 38 Absatz 2 des Kantonalen Waldgesetzes vom 1. Februar 1999 <sup>1</sup>   , <sup>2</sup>
-
-auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf die §§ 2a, 8 Absatz 3, 9 Absatz 1, 10, 12 Absatz 3, 17 Absatz 3, 23Absatz 3, 26 Absatz 3, 33 Absatz 2, 35 Absatz 2 und 38 Absatz 2 des Kantonalen Waldgesetzes vom 1. Februar 1999[^vom_24_august_1999_stand_1_januar_2008-1],[^vom_24_august_1999_stand_1_januar_2008-2] auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-I. Allgemeine Bestimmungen
+[^vom_24_august_1999_stand_1_januar_2008-1]: SRL Nr. 945
+[^vom_24_august_1999_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 440). 
 
-## § 1 Waldrand <a id="art-1"></a>
+## I. Allgemeine Bestimmungen
+
+### § 1 Waldrand <a id="art-1"></a>
 
 <sup>1</sup> Der Waldrand befindet sich in der Regel 2 m ausserhalb der Linie, welche die Stockmitten der äussersten Waldbäume und Waldsträucher verbindet.
 
 <sup>2</sup> Besteht innerhalb des 2 m breiten Waldsaumes eine eindeutige Abgrenzung, wie namentlich eine Mauer, eine Strasse, eine Eigentumsgrenze oder ein natürlicher Geländebruch, gilt diese als Waldrand.
 
-## § 1a <sup>3</sup> Zuständigkeit <a id="art-1a"></a>
+### § 1a[^art_1a-1] Zuständigkeit <a id="art-1a"></a>
 
-<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Kantonalen Waldgesetz <sup>4</sup>    (KWaG).
+<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Kantonalen Waldgesetz[^art_1a-2] (KWaG).
 
-<sup>2</sup> Die Dienststelle Landwirtschaft und Wald nimmt die im Kantonalen Waldgesetz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr.
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald nimmt die im Kantonalen Waldgesetz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr. 2
 
-II. Schutz des Waldes vor Eingriffen
+[^art_1a-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
+[^art_1a-2]: SRL Nr. 945. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## § 2 Rodungsverfahren <a id="art-2"></a>
+## II. Schutz des Waldes vor Eingriffen
 
-<sup>1</sup> Das Rodungsgesuch ist der im Leitverfahren zuständigen Behörde in genügender Anzahl einzureichen. <sup>5</sup>
+### § 2 Rodungsverfahren <a id="art-2"></a>
 
-<sup>2</sup> Dem Rodungsgesuch sind folgende Unterlagen beizulegen:
+<sup>1</sup> Das Rodungsgesuch ist der im Leitverfahren zuständigen Behörde in genügender Anzahl einzureichen.[^art_2-1]
 
-a.    die vollständig ausgefüllten und unterzeichneten, vom Bund vorgeschriebenen Formulare,
-
-b.   ein Ausschnitt aus der Landeskarte im Massstab 1:25000 mit dem Eintrag des Rodungsortes und der Realersatzfläche,
-
-c.    ein Situationsplan im Massstab 1:1000 oder 1:2000 mit Angabe der Rodungs- und der Realersatzfläche (die definitive und die temporäre Rodungsfläche sind deutlich zu kennzeichnen),
-
-d.   weitere Pläne und Unterlagen, die zur Prüfung des Gesuchs allenfalls notwendig sind.
+<sup>2</sup> Dem Rodungsgesuch sind folgende Unterlagen beizulegen: a. die vollständig ausgefüllten und unterzeichneten, vom Bund vorgeschriebenen Formulare, b. ein Ausschnitt aus der Landeskarte im Massstab 1:25000 mit dem Eintrag des Rodungsortes und der Realersatzfläche, c. ein Situationsplan im Massstab 1:1000 oder 1:2000 mit Angabe der Rodungs- und der Realersatzfläche (die definitive und die temporäre Rodungsfläche sind deutlich zu kennzeichnen), d. weitere Pläne und Unterlagen, die zur Prüfung des Gesuchs allenfalls notwendig sind.
 
 <sup>3</sup> Zur Sicherstellung des Rodungsersatzes ist in der Regel eine Kaution zu leisten.
 
-<sup>4</sup> Ist der Rodungsentscheid in Rechtskraft erwachsen, lässt die Dienststelle Landwirtschaft und Wald <sup>6</sup>    auf Kosten der Gesuchstellerin oder des Gesuchstellers den Grundbuchplan nachführen und die Pflicht zur Leistung von Realersatz oder zu Massnahmen zugunsten des Natur- und Landschaftsschutzes im Grundbuch anmerken.
+<sup>4</sup> Ist der Rodungsentscheid in Rechtskraft erwachsen, lässt die Dienststelle Landwirtschaft und Wald[^art_2-2] auf Kosten der Gesuchstellerin oder des Gesuchstellers den Grundbuchplan nachführen und die Pflicht zur Leistung von Realersatz oder zu Massnahmen zugunsten des Natur- und Landschaftsschutzes im Grundbuch anmerken.
 
-## § 3 Zugänglichkeit <a id="art-3"></a>
+[^art_2-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
+[^art_2-2]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 2, 5, 6, 11, 19, 21, 23 und 24 die Bezeichnung «Kantonsforstamt» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
+
+### § 3 Zugänglichkeit <a id="art-3"></a>
 
 <sup>1</sup> Die Zugänglichkeit des Waldes kann namentlich zum Schutz von Jungwuchs und vor besonderen Gefahren eingeschränkt werden.
 
-<sup>2</sup> Massnahmen zur Einschränkung der Zugänglichkeit des Waldes bedürfen der Zustimmung der Revierförsterin oder des Revierförsters. Vorbehalten bleiben die §§ 12 und 13 KWaG. <sup>7</sup>
+<sup>2</sup> Massnahmen zur Einschränkung der Zugänglichkeit des Waldes bedürfen der Zustimmung der Revierförsterin oder des Revierförsters. Vorbehalten bleiben die §§ 12 und 13 KWaG.[^art_3-1]
 
-## § 4 <sup>8</sup> Veranstaltungen <a id="art-4"></a>
+[^art_3-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
 
-<sup>1</sup> Veranstaltungen im Wald bedürfen einer Bewilligung,
+### § 4[^art_4-1] Veranstaltungen <a id="art-4"></a>
 
-a.    wenn die Art der Veranstaltung negative Auswirkungen auf den Wald und seine Funktionen erwarten lässt oder
-
-b.   wenn mit 200 oder mehr Personen (Teilnehmende und Zuschauende) zu rechnen ist.
+<sup>1</sup> Veranstaltungen im Wald bedürfen einer Bewilligung, a. wenn die Art der Veranstaltung negative Auswirkungen auf den Wald und seine Funktionen erwarten lässt oder b. wenn mit 200 oder mehr Personen (Teilnehmende und Zuschauende) zu rechnen ist. 3
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald koordiniert die Durchführung der Veranstaltungen.
 
-## § 5 Reiten und Velofahren <a id="art-5"></a>
+[^art_4-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
+
+### § 5 Reiten und Velofahren <a id="art-5"></a>
 
 <sup>1</sup> Befestigte Waldwege sind Wege, die mit einer Tragschicht aus Schotter oder ähnlichem Material verstärkt wurden.
 
-<sup>2</sup> Vor dem Einbezug von unbefestigten Wegen in Reit- oder Radwegkonzepte ist die Dienststelle Landwirtschaft und Wald anzuhören. <sup>9</sup>
+<sup>2</sup> Vor dem Einbezug von unbefestigten Wegen in Reit- oder Radwegkonzepte ist die Dienststelle Landwirtschaft und Wald anzuhören.[^art_5-1]
 
-<sup>3</sup> Die Errichtung oder Änderung von Reit- oder Velopisten bedarf des zustimmenden Entscheides der Dienststelle Landwirtschaft und Wald gemäss § 12 Absatz 2 KWaG oder ihrer Bewilligung gemäss § 13 Absatz 2 KWaG. <sup>9</sup>
+<sup>3</sup> Die Errichtung oder Änderung von Reit- oder Velopisten bedarf des zustimmenden Entscheides der Dienststelle Landwirtschaft und Wald gemäss § 12 Absatz 2 KWaG oder ihrer Bewilligung gemäss § 13 Absatz 2 KWaG.[^art_5-2]
 
 <sup>4</sup> Für eine Veranstaltung kann die Dienststelle Landwirtschaft und Wald das Reiten und das Velofahren abseits von Waldstrassen, befestigten Waldwegen oder speziell markierten Pisten bewilligen, wenn ausgeschlossen werden kann, dass Schäden an den Waldwegen entstehen und Erholungssuchende oder wild lebende Tiere gestört werden.
 
-## § 6 Motorisierter Verkehr <a id="art-6"></a>
+[^art_5-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
+[^art_5-2]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
+
+### § 6 Motorisierter Verkehr <a id="art-6"></a>
 
 <sup>1</sup> Waldstrassen sind befestigte, mit Motorfahrzeugen befahrbare Strassen, die überwiegend der Walderschliessung dienen.
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald sorgt bei Bedarf für die Signalisation der Waldstrassen.
 
-<sup>3</sup> Begründete Einzelfälle gemäss § 11 Absatz 2 KWaG sind namentlich:
+<sup>3</sup> Begründete Einzelfälle gemäss § 11 Absatz 2 KWaG sind namentlich: a. Fahrten im Zusammenhang mit Veranstaltungen, b. die Zufahrt zu ausschliesslich durch Waldstrassen erschlossenen Bauten und Anlagen.
 
-a.    Fahrten im Zusammenhang mit Veranstaltungen,
-
-b.   die Zufahrt zu ausschliesslich durch Waldstrassen erschlossenen Bauten und Anlagen.
-
-## § 6a <sup>10</sup> Forstliche Bauten und Anlagen <a id="art-6a"></a>
+### § 6a[^art_6a-1] Forstliche Bauten und Anlagen <a id="art-6a"></a>
 
 <sup>1</sup> Auf Waldgrundstücken ab einer Mindestgrösse von 10 ha sind lediglich einfache Forsthütten, auf kleineren Grundstücken lediglich einfache forstliche Unterstände zulässig.
 
 <sup>2</sup> Einfache forstliche Unterstände sind Bauten, die eine überdachte Grundfläche (einschliesslich Vordach) von höchstens 12 m<sup>2</sup> aufweisen und auf mindestens einer Seite offen sind.
 
-<sup>3</sup> In jedem Fall dürfen forstliche Bauten und Anlagen im Wald nur erstellt oder geändert werden, wenn dafür ein forstlicher Bedarf besteht.
+<sup>3</sup> In jedem Fall dürfen forstliche Bauten und Anlagen im Wald nur erstellt oder geändert werden, wenn dafür ein forstlicher Bedarf besteht. 4
 
-## § 7 <sup>11</sup> Nichtforstliche Kleinbauten und -anlagen <a id="art-7"></a>
+[^art_6a-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
+
+### § 7[^art_7-1] Nichtforstliche Kleinbauten und -anlagen <a id="art-7"></a>
 
 <sup>1</sup> Keiner Rodungsbewilligung bedürfen nichtforstliche Kleinbauten und -anlagen, die wegen ihrer Grösse und ihrer Bauweise die Waldfunktionen und die Waldbewirtschaftung nicht wesentlich beeinträchtigen, wie erdverlegte Leitungen von geringem Durchmesser, kleine Wasserreservoire, Kleinantennenanlagen, Sport- und Lehrpfade sowie Feuerstellen und Rastplätze.
 
@@ -111,39 +111,31 @@ b.   die Zufahrt zu ausschliesslich durch Waldstrassen erschlossenen Bauten und 
 
 <sup>3</sup> Bei der Wahl des Standortes sowie bei der Erstellung oder Änderung und dem Betrieb ist auf den Waldbestand Rücksicht zu nehmen.
 
-## § 8 <sup>12</sup> Öffentliche Bauten <a id="art-8"></a>
+[^art_7-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
 
-<sup>1</sup> Der Öffentlichkeit dienende Bauten dürfen im Wald ohne Rodungsbewilligung erstellt oder geändert werden, wenn
+### § 8[^art_8-1] Öffentliche Bauten <a id="art-8"></a>
 
-a.    sie höchstens ein Geschoss aufweisen und auf mindestens einer Seite offen sind, b.   sie über keine sanitären Anlagen verfügen,
-
-c.    die überdachte Grundfläche (einschliesslich Vordach) höchstens 40 m<sup>2</sup> beträgt,
-
-d.   keine zusätzlichen Erschliessungsanlagen erforderlich sind und
-
-e.    sie durch eine öffentlich-rechtliche Körperschaft oder Anstalt erstellt oder geändert und betrieben werden.
+<sup>1</sup> Der Öffentlichkeit dienende Bauten dürfen im Wald ohne Rodungsbewilligung erstellt oder geändert werden, wenn a. sie höchstens ein Geschoss aufweisen und auf mindestens einer Seite offen sind, b. sie über keine sanitären Anlagen verfügen, c. die überdachte Grundfläche (einschliesslich Vordach) höchstens 40 m<sup>2</sup> beträgt, d. keine zusätzlichen Erschliessungsanlagen erforderlich sind und e. sie durch eine öffentlich-rechtliche Körperschaft oder Anstalt erstellt oder geändert und betrieben werden.
 
 <sup>2</sup> In jedem Fall dürfen der Öffentlichkeit dienende Bauten im Wald nur erstellt oder geändert werden, wenn dafür ein Bedarf besteht.
 
 <sup>3</sup> Bei der Wahl des Standortes sowie bei der Erstellung oder Änderung und dem Betrieb ist auf den Waldbestand Rücksicht zu nehmen.
 
-## § 9 <sup>13</sup> Jagdhütten <a id="art-9"></a>
+[^art_8-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
 
-<sup>1</sup> Jagdhütten dürfen im Wald ohne Rodungsbewilligung erstellt oder geändert werden, wenn
+### § 9[^art_9-1] Jagdhütten <a id="art-9"></a>
 
-a.    sie höchstens ein Geschoss aufweisen,
+<sup>1</sup> Jagdhütten dürfen im Wald ohne Rodungsbewilligung erstellt oder geändert werden, wenn a. sie höchstens ein Geschoss aufweisen, b. die überdachte Grundfläche (einschliesslich Vordach) höchstens 75 m<sup>2</sup> beträgt und c. die abschliessbare Grundfläche höchstens 50 m<sup>2</sup> umfasst.
 
-b.   die überdachte Grundfläche (einschliesslich Vordach) höchstens 75 m<sup>2</sup> beträgt und
+<sup>2</sup> In jedem Fall dürfen Jagdhütten im Wald nur erstellt oder geändert werden, wenn im gleichen Jagdrevier noch keine solche Hütte besteht. 5
 
-c.    die abschliessbare Grundfläche höchstens 50 m<sup>2</sup> umfasst.
+[^art_9-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
 
-<sup>2</sup> In jedem Fall dürfen Jagdhütten im Wald nur erstellt oder geändert werden, wenn im gleichen Jagdrevier noch keine solche Hütte besteht.
+### § 10 <a id="art-10"></a>
 
-## § 10 Neue Rechte für nachteilige Nutzungen <a id="art-10"></a>
+Neue Rechte für nachteilige Nutzungen Dienstbarkeiten für neue nachteilige Nutzungen dürfen erst im Grundbuch eingetragen werden, wenn die Bewilligung gemäss § 13 KWaG vorliegt.
 
-Dienstbarkeiten für neue nachteilige Nutzungen dürfen erst im Grundbuch eingetragen werden, wenn die Bewilligung gemäss § 13 KWaG vorliegt.
-
-## § 11 Weidegang, Zaunpflicht <a id="art-11"></a>
+### § 11 Weidegang, Zaunpflicht <a id="art-11"></a>
 
 <sup>1</sup> Der Weidegang im Wald ist untersagt. An den Wald angrenzende Weiden sind von den Weidebesitzerinnen und -besitzern abzuzäunen.
 
@@ -151,25 +143,30 @@ Dienstbarkeiten für neue nachteilige Nutzungen dürfen erst im Grundbuch einget
 
 <sup>3</sup> Im bisher beweideten Wald hat die Dienststelle Landwirtschaft und Wald eine zweckmässige Ausscheidung von Wald und Weide vorzunehmen.
 
-## § 12 III. Schutz vor Naturereignissen <a id="art-12"></a>
+## III. Schutz vor Naturereignissen
+
+### § 12 <a id="art-12"></a>
 
 <sup>1</sup> Die Planungsgrundlagen für den Schutz vor Naturereignissen, insbesondere Gefahrenkataster und Gefahrenkarten, sind in der Richt- und Nutzungsplanung zu berücksichtigen.
 
 <sup>2</sup> Massnahmen gemäss § 17 Absatz 2 KWaG können angeordnet werden, wo es der Schutz von Menschen oder erheblichen Sachwerten erfordert.
 
-<sup>3</sup> Das Verfahren richtet sich sinngemäss nach den §§ 20–25 des Wasserbaugesetzes <sup>14</sup>   . Die Dienststelle Landwirtschaft und Wald erfüllt dabei sinngemäss die gleichen Aufgaben für die Massnahmen zum Schutz vor Naturereignissen wie die Dienststelle Verkehr und Infrastruktur für die Wasserbauprojekte. <sup>15</sup>
+<sup>3</sup> Für die Projektierung und Ausführung der Massnahmen zur Sicherung von Gefahrengebieten sowie für das Bewilligungsverfahren gelten sinngemäss die §§ 19–25 des Wasserbaugesetzes[^art_12-1]. Die in diesem Gesetz der zuständigen Dienststelle übertragenen Aufgaben nimmt die Dienststelle Landwirtschaft und Wald wahr.[^art_12-2]
 
-IV. Pflege und Nutzung des Waldes
+[^art_12-1]: SRL Nr. 760
+[^art_12-2]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 440).
 
-## § 13 Waldreservate und Naturobjekte im Wald <a id="art-13"></a>
+## IV. Pflege und Nutzung des Waldes
+
+### § 13 Waldreservate und Naturobjekte im Wald <a id="art-13"></a>
 
 <sup>1</sup> Waldreservate können als Totalreservate oder als Teilreservate ausgeschieden werden.
 
 <sup>2</sup> In Totalreservaten sind forstliche Eingriffe untersagt.
 
-<sup>3</sup> In Teilreservaten sind pflegend-konservierende oder spezielle forstliche Eingriffe erforderlich.
+<sup>3</sup> In Teilreservaten sind pflegend-konservierende oder spezielle forstliche Eingriffe erforderlich. 6
 
-## § 14 Jungwaldpflege <a id="art-14"></a>
+### § 14 Jungwaldpflege <a id="art-14"></a>
 
 <sup>1</sup> Forstliche Pflegeeingriffe in den jungen Waldbestand mit Sträuchern und Bäumen bis zu 20 cm Stammdurchmesser, gemessen in 1,3 m Höhe über dem gewachsenen Boden, gelten als Jungwaldpflege.
 
@@ -177,205 +174,112 @@ IV. Pflege und Nutzung des Waldes
 
 <sup>3</sup> Kahlschläge und Formen der Holznutzung, die in ihren Auswirkungen Kahlschlägen nahekommen, sind verboten. Insbesondere ist es untersagt, Jungwald periodisch auf den Stock zu setzen.
 
-## § 15 Nutzungsbewilligung <a id="art-15"></a>
+### § 15 <a id="art-15"></a>
 
-Nutzungsbewilligungen können mit Auflagen und Bedingungen verbunden werden und sind auf maximal drei Jahre zu befristen.
+Nutzungsbewilligung Nutzungsbewilligungen können mit Auflagen und Bedingungen verbunden werden und sind auf maximal drei Jahre zu befristen.
 
-## § 16 <sup>16</sup> Wegfall der Anzeichnungspflicht <a id="art-16"></a>
+### § 16[^art_16-1] <a id="art-16"></a>
 
-Die Nutzungsbewilligung kann in folgenden Fällen ohne Anzeichnung erteilt werden:
+Wegfall der Anzeichnungspflicht Die Nutzungsbewilligung kann in folgenden Fällen ohne Anzeichnung erteilt werden: a. bei Zwangsnutzungen, b. bei einfachen waldbaulichen Eingriffen, c. im Rahmen des Vollzugs eines zweckmässigen Betriebsplanes oder eines Nutzungskonzeptes.
 
-a.    bei Zwangsnutzungen,
+[^art_16-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
 
-b.   bei einfachen waldbaulichen Eingriffen, c.    im Rahmen des Vollzugs eines zweckmässigen Betriebsplanes oder eines Nutzungskonzeptes.
+### § 17 <a id="art-17"></a>
 
-## § 17 Stärkung von Waldfunktionen <a id="art-17"></a>
+Stärkung von Waldfunktionen Eine Stärkung von Waldfunktionen gemäss den §§ 23 und 24 KWaG ist in der Regel namentlich gegeben a. bei einer Arrondierung von Wald oder b. bei einer Veräusserung an den Staat oder an Gemeinden mit Waldeigentum.
 
-Eine Stärkung von Waldfunktionen gemäss den §§ 23 und 24 KWaG ist in der Regel namentlich gegeben
+### § 18[^art_18-1] <a id="art-18"></a>
 
-a.    bei einer Arrondierung von Wald oder
+Verfahren Bedarf die Veräusserung oder die Teilung von Privatwald zugleich einer Bewilligung nach dem Bundesgesetz über das bäuerliche Bodenrecht[^art_18-2], fällt die Dienststelle Landwirtschaft und Wald einen Gesamtentscheid.
 
-b.   bei einer Veräusserung an den Staat oder an Gemeinden mit Waldeigentum.
+[^art_18-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
+[^art_18-2]: SR 211.412.11
 
-## § 18 <sup>17</sup> Verfahren <a id="art-18"></a>
+### § 19 Feuern im Wald oder am Waldrand <a id="art-19"></a>
 
-Bedarf die Veräusserung oder die Teilung von Privatwald zugleich einer Bewilligung nach dem Bundesgesetz über das bäuerliche Bodenrecht <sup>18</sup>   , fällt die Dienststelle Landwirtschaft und Wald einen Gesamtentscheid.
-
-## § 19 Feuern im Wald oder am Waldrand <a id="art-19"></a>
-
-<sup>1</sup> Feuern im Wald oder am Waldrand ist nur gestattet, sofern alle erforderlichen Massnahmen getroffen werden, um die Entstehung von Feuerschäden auszuschliessen.
+<sup>1</sup> Feuern im Wald oder am Waldrand ist nur gestattet, sofern alle erforderlichen Massnahmen getroffen werden, um die Entstehung von Feuerschäden auszuschliessen. 7
 
 <sup>2</sup> Bei Waldbrandgefahr kann die Dienststelle Landwirtschaft und Wald das Feuern in den gefährdeten Gebieten untersagen.
 
-## § 20 <sup>19</sup> Wildschäden <a id="art-20"></a>
+### § 20[^art_20-1] Wildschäden <a id="art-20"></a>
 
-<sup>1</sup> Zur Beurteilung der Wildschäden führt die Dienststelle Landwirtschaft und Wald Erhebungen durch und wertet die Resultate unter Berücksichtigung der Bestandeserhebungen nach § 21 Absatz 3 des Kantonalen Jagdgesetzes <sup>20</sup>    aus. Sie ordnet nach Anhörung der Revierkommissionen die erforderlichen Massnahmen an.
+<sup>1</sup> Zur Beurteilung der Wildschäden führt die Dienststelle Landwirtschaft und Wald Erhebungen durch und wertet die Resultate unter Berücksichtigung der Bestandeserhebungen nach § 21 Absatz 3 des Kantonalen Jagdgesetzes[^art_20-2] aus. Sie ordnet nach Anhörung der Revierkommissionen die erforderlichen Massnahmen an.
 
-<sup>2</sup> Treten trotz Regulierung der Wildbestände Wildschäden auf, erarbeitet die Dienststelle Landwirtschaft und Wald ein Konzept gemäss Artikel 31 der Verordnung über den Wald <sup>21</sup>   .
+<sup>2</sup> Treten trotz Regulierung der Wildbestände Wildschäden auf, erarbeitet die Dienststelle Landwirtschaft und Wald ein Konzept gemäss Artikel 31 der Verordnung über den Wald[^art_20-3].
 
-V. Förderungsmassnahmen
+[^art_20-1]: Fassung gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76). 
+[^art_20-2]: SRL Nr. 725
+[^art_20-3]: SR 921.01
 
-## § 21 Forstreservefonds <a id="art-21"></a>
+## V. Förderungsmassnahmen
 
-<sup>1</sup> Öffentliche Eigentümerinnen und Eigentümer von Wäldern mit einem geschätzten jährlichen Holzzuwachs von über 100 m<sup>3</sup> werden von der Dienststelle Landwirtschaft und Wald zu Einlagen in den Forstreservefonds verpflichtet, wenn
+### § 21[^art_21-1] <a id="art-21"></a>
 
-a.    Reinerträge aus Übernutzungen vorliegen,
+[^art_21-1]: Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 440). 
 
-b.   aus der Veräusserung oder der Teilung von Wald gemäss § 24 KWaG ein Erlös resultiert,
+### § 22 <a id="art-22"></a>
 
-c.    für die Einräumung von Dienstbarkeiten zulasten von Waldgrundstücken Entschädigungen bezahlt worden sind.
+Fonds für Walderhaltung Die Mittel des Fonds sind für Massnahmen im Bereich der Walderhaltung zu verwenden. Insbesondere können damit Pflegemassnahmen und ökologische Aufwertungen von Wäldern unterstützt werden.
 
-<sup>2</sup> Die Verwaltung des Forstreservefonds ist Sache der Waldeigentümerin oder des Waldeigentümers. Die Einlagen sind der Dienststelle Landwirtschaft und Wald zu melden.
+## VI. Investitionskredite des Bundes
 
-<sup>3</sup> Die Verwendung der Mittel aus dem Forstreservefonds bedarf der Bewilligung der Dienststelle Landwirtschaft und Wald. Diese wird für Massnahmen erteilt, welche die nachhaltige Bewirtschaftung der Wälder sicherstellen.
+### § 23[^art_23-1] Einreichung der Gesuche <a id="art-23"></a>
 
-## § 22 Fonds für Walderhaltung <a id="art-22"></a>
+<sup>1</sup> Gesuche um forstliche Investitionskredite sind der Dienststelle Landwirtschaft und Wald einzureichen.
 
-Die Mittel des Fonds sind für Massnahmen im Bereich der Walderhaltung zu verwenden. Insbesondere können damit Pflegemassnahmen und ökologische Aufwertungen von Wäldern unterstützt werden.
+<sup>2</sup> Dem Gesuch sind folgende Unterlagen beizulegen: a. die allgemeine Betriebsplanung oder ein Businessplan, b. die Betriebsrechnung und 8
 
-VI. Investitionskredite des Bundes
+c. die Darstellung der finanziellen Lage der Gesuchstellerin oder des Gesuchstellers.
 
-## § 23 Einreichung der Gesuche <a id="art-23"></a>
+[^art_23-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 440).
 
-<sup>1</sup> Gesuche um Investitionskredite sind der Dienststelle Landwirtschaft und Wald einzureichen.
+### § 24 <a id="art-24"></a>
 
-<sup>2</sup> Dem Gesuch sind folgende Unterlagen beizulegen:
+Entscheid Die Dienststelle Landwirtschaft und Wald übermittelt das Gesuch mit seiner Stellungnahme dem Vorstand der Landwirtschaftlichen Kreditkasse des Kantons Luzern, der über die Gewährung von Investitionskrediten entscheidet und auch die Darlehensbedingungen im Rahmen des Bundesrechts festlegt.
 
-a.    die allgemeine Betriebsplanung,
+### § 25[^art_25-1] <a id="art-25"></a>
 
-b.   die Betriebsrechnung und
+Rechtsmittel Die Entscheide des Vorstandes der Landwirtschaftlichen Kreditkasse des Kantons Luzern können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_25-2] angefochten werden.
 
-c.    die Darstellung der finanziellen Lage der Gesuchstellerin oder des Gesuchstellers.
+[^art_25-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
+[^art_25-2]: SRL Nr. 40
 
-## § 24 Entscheid <a id="art-24"></a>
+## VII. Waldgenossenschaften
 
-Die Dienststelle Landwirtschaft und Wald übermittelt das Gesuch mit seiner Stellungnahme dem Vorstand der Landwirtschaftlichen Kreditkasse des Kantons Luzern, der über die Gewährung von Investitionskrediten entscheidet und auch die Darlehensbedingungen im Rahmen des Bundesrechts festlegt.
+### § 26[^art_26-1] <a id="art-26"></a>
 
-## § 25 <sup>22</sup> Rechtsmittel <a id="art-25"></a>
+Die Bildung von Waldgenossenschaften richtet sich nach den §§ 58–61 der Kantonalen Landwirtschaftsverordnung[^art_26-2].
 
-Die Entscheide des Vorstandes der Landwirtschaftlichen Kreditkasse des Kantons Luzern können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege <sup>23</sup>    angefochten werden.
+[^art_26-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
+[^art_26-2]: SRL Nr. 903
 
-VII. Waldgenossenschaften
+## VIII. Schlussbestimmungen
 
-## § 26 <sup>24</sup> <a id="art-26"></a>
+### § 27 <a id="art-27"></a>
 
-Die Bildung von Waldgenossenschaften richtet sich nach den §§ 58–61 der Kantonalen Landwirtschaftsverordnung <sup>25</sup>   .
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Beschluss über die Höhe der Beitragsleistungen an die Besoldungskosten des Kantons für das Forstpersonal vom 28. Juli 1969[^art_27-1], b. Vollziehungsverordnung zum Forstgesetz (Forstverordnung) vom 22. September 1969[^art_27-2], c. Tarif über die Entschädigung von Arbeiten der kantonalen Forstverwaltung vom 26. Juni 1981[^art_27-3], d. Vollzugsverordnung zum Bundesgesetz über den Wald betreffend forstliche Investitionskredite vom 25. November 1994[^art_27-4]. 9
 
-VIII. Schlussbestimmungen
+[^art_27-1]: V XVII 752 (SRL Nr. 107)
+[^art_27-2]: V XVII 759 (SRL Nr. 946)
+[^art_27-3]: K 1981 732 (SRL Nr. 947)
+[^art_27-4]: G 1994 421 (SRL Nr. 948)
 
-## § 27 Aufhebung von Erlassen <a id="art-27"></a>
+### § 28 <a id="art-28"></a>
 
-Folgende Erlasse werden aufgehoben:
+Änderung von Erlassen In den nachfolgenden Erlassen sind die Bezeichnungen Kantonsoberforstamt bzw. Oberforstamt und Kantonsoberförster durch Kantonsforstamt und Kantonsförsterin oder Kantonsförster zu ersetzen: a. Verordnung über die versuchsweise Einführung des Modells der «Wirkungsorientierten Verwaltung» (WOV) und der «Leistungsorientierten Spitäler» (LOS) im Kanton Luzern (WOV/LOS-Verordnung) vom 19. Dezember 1995[^art_28-1], b. Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 22. August 1995[^art_28-2], c. Verordnung zum Schutze des Eigentals vom 12. Oktober 1967[^art_28-3], d. Kantonale Landwirtschaftsverordnung vom 3. November 1998[^art_28-4], e. Reglement über die Nachführung der Grundbuchvermessung im Kanton Luzern vom 12. Juni 1958[^art_28-5].
 
-a.    Beschluss über die Höhe der Beitragsleistungen an die Besoldungskosten des Kantons für das Forstpersonal vom 28. Juli 1969 <sup>26</sup>
+[^art_28-1]: SRL Nr. 36a
+[^art_28-2]: SRL Nr. 37
+[^art_28-3]: SRL Nr. 714
+[^art_28-4]: SRL Nr. 903
+[^art_28-5]: SRL Nr. 244
 
-b.   Vollziehungsverordnung zum Forstgesetz (Forstverordnung) vom 22. September 1969 <sup>27</sup>
+### § 29 <a id="art-29"></a>
 
-c.    Tarif über die Entschädigung von Arbeiten der kantonalen Forstverwaltung vom 26. Juni 1981 <sup>28</sup>   ,
-
-d.   Vollzugsverordnung zum Bundesgesetz über den Wald betreffend forstliche Investitionskredite vom 25. November 1994 <sup>29</sup>   .
-
-## § 28 Änderung von Erlassen <a id="art-28"></a>
-
-In den nachfolgenden Erlassen sind die Bezeichnungen Kantonsoberforstamt bzw. Oberforstamt und Kantonsoberförster durch Kantonsforstamt und Kantonsförsterin oder Kantonsförster zu ersetzen:
-
-a.    Verordnung über die versuchsweise Einführung des Modells der «Wirkungsorientierten Verwaltung» (WOV) und der «Leistungsorientierten Spitäler» (LOS) im Kanton Luzern (WOV/LOS-Verordnung) vom 19. Dezember 1995 <sup>30</sup>   ,
-
-b.   Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 22. August 1995 <sup>31</sup>   ,
-
-c.    Verordnung zum Schutze des Eigentals vom 12. Oktober 1967 <sup>32</sup>   ,
-
-d.   Kantonale Landwirtschaftsverordnung vom 3. November 1998 <sup>33</sup>   ,
-
-e.    Reglement über die Nachführung der Grundbuchvermessung im Kanton Luzern vom 12. Juni 1958 <sup>34</sup>   .
-
-## § 29 Inkrafttreten <a id="art-29"></a>
-
-Die Verordnung tritt am 1. September 1999 in Kraft. Sie ist zu veröffentlichen.
+Inkrafttreten Die Verordnung tritt am 1. September 1999 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 24. August 1999
 
-Im Namen des Regierungsrates
+Im Namen des Regierungsrates Der Schultheiss: Kurt Meyer Der Staatsschreiber: Viktor Baumeler
 
-Der Schultheiss: Kurt Meyer
-
-Der Staatsschreiber: Viktor Baumeler * K 1999 2099 und G 1999 271; Abkürzung KWaV. Vom Bund genehmigt am 17. Dezember 1999.
-
-1 SRL Nr. 945
-
-2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-3 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-4 SRL Nr. 945. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-5 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-6 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 2, 5, 6, 11, 19, 21, 23 und 24 die Bezeichnung «Kantonsforstamt» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
-
-7 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-8 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-10 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-11 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-12 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-13 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-14 SRL Nr. 760
-
-15 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-17 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-18 SR 211.412.11
-
-19 Fassung gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76).
-
-20 SRL Nr. 725
-
-21 SR 921.01
-
-22 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-23 SRL Nr. 40
-
-24 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 262).
-
-25 SRL Nr. 903
-
-26 V XVII 752 (SRL Nr. 107) 27 V XVII 759 (SRL Nr. 946)
-
-28 K 1981 732 (SRL Nr. 947)
-
-29 G 1994 421 (SRL Nr. 948)
-
-30 SRL Nr. 36a
-
-31 SRL Nr. 37
-
-32 SRL Nr. 714
-
-33 SRL Nr. 903
-
-34 SRL Nr. 244 Tabelle der Änderungen der Kantonalen Waldverordnung vom 24. August 1999 (G 1999 271)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Planungs- und Bauverordnung | 27. 11. 01 | — | G 2001 385 | § 2 | geändert |
-| 2.  Verordnung über | 13. 2. 04 | — | G 2004 76 | § 20 | geändert |
-
-die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, Änderung
-
-| 3. | Änderung | 23. 3. 04 | — | G 2004 262 | Ingress; §§ 2–5, 7–9, 12, | geändert |
-|---|---|---|---|---|---|---|
-
-16, 18, 25, 26 §§ 1a, 6a eingefügt
+\* K 1999 2099 und G 1999 271; Abkürzung KWaV. Vom Bund genehmigt am 17. Dezember 1999.
