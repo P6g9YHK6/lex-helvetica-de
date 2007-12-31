@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [420.1](420.1%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28BBiG%29.md) | Gesetz über die Berufsbildung | BBiG | 2005-01-01 | 2005-01-01 |
+| [420.1](420.1%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28BBiG%29.md) | Gesetz über die Berufsbildung | BBiG | 2005-01-01 | 2008-01-01 ([FR 2007_136](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1891/pdf_file)) |
 | [420.11](420.11%20Reglement%20%C3%BCber%20die%20Berufsbildung%20%28BBiR%29.md) | Reglement über die Berufsbildung | BBiR | 2004-01-01 | 2004-01-01 |
 | [420.13](420.13%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20f%C3%BCr%20die%20Berufsmaturit%C3%A4t%20an%20Berufsschulen%20und%20Lehrwerkst%C3%A4tten.md) | Reglement über die Abschlussprüfungen für die Berufsmaturität an Berufsschulen und Lehrwerkstätten |  | 2003-01-01 | 2003-01-01 |
 | [420.14](420.14%20Statuten%20der%20Vereinigung%20zur%20Koordination%20von%20Berufsberatung%2C%20Berufsbildung%20und%20Besch%C3%A4ftigung.md) | Statuten der Vereinigung zur Koordination von Berufsberatung, Berufsbildung und Beschäftigung |  | 2006-05-11 | 2006-05-11 |
