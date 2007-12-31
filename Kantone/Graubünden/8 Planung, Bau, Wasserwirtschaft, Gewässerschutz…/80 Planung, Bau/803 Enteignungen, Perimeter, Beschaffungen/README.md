@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [803.100](803.100%20Enteignungsgesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Enteignungsgesetz des Kantons Graubünden |  | 2005-11-01 | 2007-01-01 |
+| [803.100](803.100%20Enteignungsgesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Enteignungsgesetz des Kantons Graubünden |  | 2005-11-01 | 2008-01-01 |
 | [803.110](803.110%20Enteignungsverordnung%20des%20Kantons%20Graub%C3%BCnden%20%28EntV%29.md) | Enteignungsverordnung des Kantons Graubünden | EntV | 2000-03-28 | 2007-01-01 |
 | [803.200](803.200%20Perimetergesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Perimetergesetz des Kantons Graubünden |  | 2005-11-01 | 2007-01-01 |
 | [803.210](803.210%20Richtlinien%20f%C3%BCr%20die%20von%20der%20Regierung%20gew%C3%A4hlten%20Perimeterkommissionen.md) | Richtlinien für die von der Regierung gewählten Perimeterkommissionen |  | 1981-01-01 | 2007-01-01 |
