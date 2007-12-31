@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,4 @@
 | [974.01](974.01%20Verordnung%20%C3%BCber%20die%20internationale%20Entwicklungszusammenarbeit%20und%20humanit%C3%A4re%20Hilfe.md) | Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe |  | 1978-01-01 | 2008-01-01 ([AS 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
 | [974.03](974.03%20Verordnung%20%C3%BCber%20die%20Katastrophenhilfe%20im%20Ausland%20%28VKA%29.md) | Verordnung vom 24. Oktober 2001 über die Katastrophenhilfe im Ausland (VKA) | VKA | 2001-11-01 | 2004-08-01 ([AS 2004 3549](https://fedlex.data.admin.ch/eli/oc/2004/479)) |
 | [974.1](974.1%20Bundesgesetz%20%C3%BCber%20die%20Zusammenarbeit%20mit%20den%20Staaten%20Osteuropas%20%282006%29.md) | Bundesgesetz vom 24. März 2006 über die Zusammenarbeit mit den Staaten Osteuropas |  | 2007-06-01 | 2007-06-01 ([AS 2007 2387](https://fedlex.data.admin.ch/eli/oc/2007/332)) |
-| [977.0](977.0%20Bundesgesetz%20%C3%BCber%20die%20Investitionsrisikogarantie.md) | Bundesgesetz vom 20. März 1970 über die Investitionsrisikogarantie |  | 1970-10-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [979.1](979.1%20Bundesgesetz%20%C3%BCber%20die%20Mitwirkung%20der%20Schweiz%20an%20den%20Institutionen%20von%20Bretton%20Woods.md) | Bundesgesetz vom 4. Oktober 1991 über die Mitwirkung der Schweiz an den Institutionen von Bretton Woods |  | 1992-05-29 | 2002-12-01 ([AS 2002 3680](https://fedlex.data.admin.ch/eli/oc/2002/565)) |
