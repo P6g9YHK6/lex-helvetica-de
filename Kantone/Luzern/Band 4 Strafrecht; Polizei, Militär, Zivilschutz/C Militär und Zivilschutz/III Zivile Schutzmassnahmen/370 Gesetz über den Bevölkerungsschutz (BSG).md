@@ -4,329 +4,164 @@ nr: "370"
 title: "Gesetz über den Bevölkerungsschutz"
 short: "BSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/370"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2007-06-19"
 in_force_since: "2004-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Gesetz über zivile Schutzmassnahmen
+# Gesetz über den Bevölkerungsschutz
 
-## vom 23. März 1987*
+(BSG)
 
-## Der Grosse Rat des Kantons Luzern,
+vom 19.06.2007 (Stand 01.01.2008)
 
-## gestützt auf Art. 9 des Bundesgesetzes über den Zivilschutz vom 23. März 1962 1 , Art. 18 des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz vom 4. Oktober 1963 2 und Art. 4 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966 3 ,
+Der Grosse Rat des Kantons Luzern,
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 12. September 1986 4 ,
+gestützt auf die Artikel 6 und 9 Absatz 1 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002[^preamble-1],
 
-## beschliesst:
+nach Einsicht in die Botschaft des Regierungsrates vom 26. Januar 2007[^preamble-2],
 
-## I. Allgemeines
+beschliesst:
 
-### § 1 <a id="art-1"></a>
+[^preamble-1]: SR [520.1](https://db.clex.ch/link/Bund/520.1/de)
+[^preamble-2]: GR 2007 863
 
-Inhalt
+## 1 Allgemeines
 
-## Dieses Gesetz regelt die Rechte und Pflichten von Kanton, Gemeinden, Betrieben und Privaten auf dem Gebiet des Zivilschutzes, des Kulturgüterschutzes sowie der Katastrophenhilfe und ordnet die Kostentragung.
+### § 1 Geltungsbereich <a id="art-1"></a>
 
-### § 2 <a id="art-2"></a>
+<sup>1</sup> Das Gesetz regelt den Bevölkerungsschutz bei Katastrophen und Notlagen sowie im Fall bewaffneter Konflikte. Es regelt die Rechte und Pflichten von Kanton, Gemeinden und Privaten, insbesondere den Einsatz der Partnerorganisationen, die zeit- und lagegerechte Führung und die gemeinsame Ausbildung.
 
-Aufgaben des Kantons
+### § 2 Begriffe <a id="art-2"></a>
 
-## 1 Der Kanton erfüllt die ihm durch Bundesrecht und kantonales Recht übertragenen Aufgaben des Zivilschutzes und des Kulturgüterschutzes.
+<sup>1</sup> Der Bevölkerungsschutz ist eine modular aufgebaute Struktur für Führung, Schutz und Hilfe, welche das Leben, die Lebensgrundlagen und die Kulturgüter der Bevölkerung bei natur- und zivilisationsbedingten Katastrophen und Notlagen sowie bei machtpolitischen Bedrohungen schützt.
 
-## 2 Er übt die Aufsicht und die Leitung aus, überwacht die Durchführung der angeordneten Massnahmen und die Bereitstellung der Mittel und stellt sie nötigenfalls sicher.
+<sup>2</sup> Als Katastrophen gelten natur- oder zivilisationsbedingte Schadenereignisse und schwere Unglücksfälle, die so viele Schäden und Ausfälle verursachen, dass die personellen und materiellen Mittel der betroffenen Gemeinschaft überfordert sind.
 
-## 3 Er unterhält eine Organisation für Katastrophenhilfe und sorgt für die erforderlichen Mittel.
+<sup>3</sup> Als Notlagen gelten Situationen, die aus einer gesellschaftlichen Entwicklung oder einem technischen Ereignis entstehen und mit den ordentlichen Abläufen nicht bewältigt werden können, weil sie die personellen und materiellen Mittel der betroffenen Gemeinschaft überfordern.
 
-## 4 Er unterstützt die Gemeinden, koordiniert die Massnahmen und sorgt für eine umfassende Information der Öffentlichkeit.
+## 2 Verantwortlichkeiten und Alarmierung
 
-### § 3 <a id="art-3"></a>
+### § 3 Zuständigkeit des Regierungsrates <a id="art-3"></a>
 
-Aufgaben der Gemeinden
+<sup>1</sup> Der Regierungsrat ist zuständig für die Bewältigung von Katastrophen und Notlagen, soweit nicht die Gemeinden zuständig sind. Er unterstützt die Gemeinden und koordiniert die Massnahmen.
 
-## 1 Die Gemeinden sind für die Erfüllung der ihnen durch Bundesrecht und kantonales Recht übertragenen Aufgaben auf ihrem Gebiet verantwortlich. Sie treffen die erforderlichen Massnahmen für den Zivilschutz und für den Kulturgüterschutz. Sie organisieren eine Katastrophenhilfe und stellen die notwendigen Mittel bereit. Der Regierungsrat kann den Gemeinden dafür Fristen setzen.
+<sup>2</sup> Er bestimmt die Situationen, in denen der Kanton die Führung übernimmt, beispielsweise bei Terrorakten und grossen Flüchtlingsströmen. Er sorgt in diesen Fällen für eine umfassende Information der Öffentlichkeit.
 
-## 2 Kommt eine Gemeinde ihren Verpflichtungen nicht nach, trifft der Regierungsrat auf Kosten der Gemeinde
+<sup>3</sup> Er übt die Aufsicht und die Leitung aus, überwacht die Durchführung der angeordneten Massnahmen und die Bereitstellung der Mittel und stellt sie nötigenfalls selber bereit.
 
-## die notwendigen Massnahmen.
+### § 4 Zuständigkeit der Gemeinde <a id="art-4"></a>
 
-### § 4 <a id="art-4"></a>
+<sup>1</sup> Die Gemeinde ist in der Regel für die Bewältigung von Katastrophen und Notlagen auf ihrem Gebiet zuständig.
 
-Zivilschutz und Feuerwehr
+<sup>2</sup> Sie plant, trifft die notwendigen Massnahmen und stellt ihre Mittel für überörtliche Hilfe zur Verfügung.
 
-## Zivilschutz und Feuerwehr sind im Kanton und in den Gemeinden zu koordinieren. Das gilt insbesondere für die Bereitstellung und den Einsatz der Mittel.
+<sup>3</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die für die Bewältigung von Katastrophen und Notlagen zuständige Stelle der Gemeinde der Gemeinderat.
 
-## II. Zivilschutz
+### § 5 Führungssystem <a id="art-5"></a>
 
-## 1. Schutzmassnahmen
+<sup>1</sup> Der Regierungsrat regelt in der Verordnung das Führungssystem, die Kompetenzen der Führungsstäbe und deren Ausbildung.
 
-### § 5 <a id="art-5"></a>
+<sup>2</sup> Die Führungsstäbe erarbeiten die Entscheidungsgrundlagen zuhanden der jeweils zuständigen Behörde, vollziehen deren Entscheide, planen und koordinieren die Massnahmen und ordnen Massnahmen zum Schutz der Bevölkerung selbständig an, sofern diese unverzüglich getroffen werden müssen.
 
-Organisationspflicht der Gemeinden
+<sup>3</sup> Die zuständige Behörde kann die jeweils erforderlichen Führungsstäbe aufbieten.
 
-## 1 Die Gemeinden unterstehen der Organisationspflicht.
+<sup>4</sup> Der Kanton und die Gemeinden tragen die Kosten für die Ausbildung ihrer Führungsorgane.
 
-## 2 Die Gemeinden bezeichnen eine Zivilschutzstelle als administratives Vollzugsorgan und einen Ortschef, welcher der Zivilschutzorganisation vorsteht. Der Regierungsrat umschreibt deren Aufgaben und Befugnisse.
+### § 6 Führungsstab des Kantons <a id="art-6"></a>
 
-## 3 Der Regierungsrat kann nach Absprache mit den Gemeinderäten anordnen, dass die Schutzorganisationen mehrerer Gemeinden ganz oder teilweise zusammengelegt werden.
+<sup>1</sup> Der Regierungsrat bestimmt einen kantonalen Führungsstab, welcher ihm bei der Bewältigung von Katastrophen und Notlagen zur Verfügung steht. Der Führungsstab besteht aus einem oder mehreren Regierungsmitgliedern und einem Stab. Soweit nötig, sind die Partnerorganisationen und Fachleute im Stab vertreten.
 
-### § 6 <a id="art-6"></a>
+<sup>2</sup> Der Regierungsrat bestimmt für die Leitung einen Stabschef oder eine Stabschefin. Er oder sie ist für die Vorbereitung und die Koordination verantwortlich.
 
-Baupflicht der Gemeinden
+<sup>3</sup> Der Kanton trägt die Kosten für seinen Führungsstab.
 
-## 1 Die Gemeinden unterstehen der Baupflicht.
+### § 7 Führungsstab der Gemeinden <a id="art-7"></a>
 
-## 2 Die Gemeinden können anordnen, dass Pflichtschutzräume zu gemeinsamen Schutzräumen zusammengelegt werden.
+<sup>1</sup> Die Gemeinde bestimmt einen Führungsstab. Dieser wird jeweils für die Bewältigung eines konkreten Ereignisses gebildet und besteht aus einem oder mehreren Vertreterinnen oder Vertretern der Gemeinde und einem Stab. Soweit nötig, sind die Partnerorganisationen und Fachleute im Stab vertreten.
 
-## 3 Die Projekte von Schutzräumen, Spitalanlagen und Anlagen der örtlichen Schutzorganisation sind vom Kanton zu genehmigen.
+<sup>2</sup> Die Gemeinde bestimmt eine verantwortliche Person für den Bevölkerungsschutz. Diese ist zuständig für die Vorbereitung und die Koordination.
 
-## 4 Die Gemeinde kontrolliert die Funktionstüchtigkeit, den Unterhalt und die Ausrüstung der Schutzräume.
+<sup>3</sup> Die Gemeinde trägt die Kosten für ihren Führungsstab.
 
-### § 7 <a id="art-7"></a>
+### § 8 Partnerorganisationen <a id="art-8"></a>
 
-Betriebe
+<sup>1</sup> Partnerorganisationen im Bereich Bevölkerungsschutz sind: Polizei, Feuerwehr, Gesundheitswesen, technische Betriebe und Zivilschutz. Der Regierungsrat regelt die Abgrenzungen zwischen den Partnerorganisationen.
 
-## 1 Der Regierungsrat bezeichnet die Betriebe, welche zur Bildung von Betriebsschutzorganisationen verpflichtet sind oder davon befreit werden.
+<sup>2</sup> Die Partnerorganisationen stimmen die Organisation, die Ausbildung und deren Leistungsziele, die Bereitschaft sowie die Materialbeschaffung aufeinander ab. Sie können insbesondere über die gemeinsame Ausbildung Zusammenarbeitsverträge abschliessen.
 
-## 2 Für die kantonalen Betriebe erlässt er besondere Vorschriften.
+<sup>3</sup> Die Partnerorganisationen unterstützen sich gegenseitig, insbesondere im Einsatz und bei der Ausbildung.
 
-### § 8 <a id="art-8"></a>
+### § 9 Aufgaben der Partnerorganisationen <a id="art-9"></a>
 
-Spitäler
+<sup>1</sup> Die Polizei ist insbesondere verantwortlich für die Warnung, die Alarmierung und die Verbreitung von Verhaltensanweisungen, für die Aufrechterhaltung von Sicherheit und Ordnung und für die Verkehrsregelung.
 
-## 1 Der Regierungsrat kann die Spitäler verpflichten, geschützte Operationsstellen und Pflegeräume nach
+<sup>2</sup> Die Feuerwehr ist insbesondere verantwortlich für die Rettung und die allgemeine Schadenwehr.
 
-## Massgabe der sanitätsdienstlichen Bedürfnisse einzurichten.
+<sup>3</sup> Das Gesundheitswesen, einschliesslich des sanitätsdienstlichen Rettungswesens, ist insbesondere verantwortlich für die medizinische und psychologische Versorgung der Bevölkerung sowie der Einsatzkräfte.
 
-## 2 In Gemeinden ohne Spitäler kann er den Ausbau von Sanitätshilfsstellen zu Notspitälern vorschreiben.
+<sup>4</sup> Die technischen Betriebe sind verantwortlich für das Funktionieren der technischen Infrastruktur, insbesondere der Elektrizitäts-, Wasser- und Gasversorgung, der Entsorgung sowie der Verkehrsverbindungen und der Telematik.
 
-### § 9 <a id="art-9"></a>
+<sup>5</sup> Der Zivilschutz übernimmt insbesondere Aufgaben in der Betreuung und der Instandstellung und unterstützt die anderen Partnerorganisationen in Logistik, Führung und Kulturgüterschutz.
 
-Aufgebot und Alarmierung
+### § 10 Koordinierter Sanitätsdienst <a id="art-10"></a>
 
-## 1 Der Regierungsrat bietet die Zivilschutzorganisationen zur nachbarlichen oder regionalen Hilfe auf.
+<sup>1</sup> Das Gesundheits- und Sozialdepartement sorgt für einen angemessenen koordinierten Sanitätsdienst bei Katastrophen und Notlagen.
 
-## 2 Kann der Regierungsrat nicht rechtzeitig handeln, erlässt das Justiz- und Sicherheitsdepartement 5 das Aufgebot.
+<sup>2</sup> Es erstellt ein Sanitätsdispositiv, überprüft die Vorbereitungen der Organisationen des Gesundheitswesens für Katastrophen und Notlagen, koordiniert deren Einsatz, bezeichnet die Notspitäler und ordnet die notwendigen Massnahmen an.
 
-## 3 Der Regierungsrat regelt das Aufgebotsverfahren und die Alarmierung der Bevölkerung.
+### § 11 Pflichten der Bevölkerung, Mittel Privater <a id="art-11"></a>
 
-## 2. Kostentragung im Zivilschutz
+<sup>1</sup> Anordnungen und Massnahmen der kantonalen und kommunalen Behörden bei Katastrophen und Notlagen, insbesondere die Requisition, die Evakuation und andere Eingriffe in die persönliche Freiheit und in Besitz und Eigentum, sind für jede Person verbindlich.
 
-### § 10 <a id="art-10"></a>
+<sup>2</sup> Der Regierungsrat und die Gemeinden können Personen, die nicht bei den Partnerorganisationen des Bevölkerungsschutzes eingeteilt sind, zu Hilfeleistungen verpflichten.
 
-Grundsatz
+### § 12 Zusammenarbeit mit Bund und Kantonen <a id="art-12"></a>
 
-## Kanton, Gemeinden, Betriebe und Private tragen die Kosten der von ihnen durchgeführten Zivilschutzmassnahmen nach Abzug allfälliger Beiträge selbst.
+<sup>1</sup> Die Partnerorganisationen sind verpflichtet, ihre Mittel andern Kantonen und dem Bund zur Verfügung zu stellen.
 
-### § 11 <a id="art-11"></a>
+<sup>2</sup> Der Regierungsrat kann mit andern Kantonen und dem Bund Vereinbarungen über die Zusammenarbeit abschliessen.
 
-Beiträge des Kantons
+<sup>3</sup> Er entscheidet über den Einsatz der Mittel und die Kostentragung.
 
-## 1 Der Kanton leistet Beiträge an die Kosten der Zivilschutzmassnahmen der Gemeinden, der Betriebe und von Privaten, sofern auch der Bund Beiträge gewährt. Vorbehalten bleibt § 12 Abs. 1.
+### § 13 Alarmierung <a id="art-13"></a>
 
-## 2 In besonderen Fällen kann der Kanton auch dann einen Beitrag leisten, wenn keine Bundesbeiträge erhältlich sind.
+<sup>1</sup> Der Regierungsrat regelt in der Verordnung die Warnung und die Alarmierung der Bevölkerung sowie die Verhaltensanweisungen an die Bevölkerung.
 
-### § 12 <a id="art-12"></a>
+## 3 Vermögens- und Verfahrensrecht
 
-Kosten der Ausbildung
+### § 14 Rückgriff <a id="art-14"></a>
 
-## 1 Die Kosten der Vorbereitung, Durchführung und Auswertung von Einführungskursen sowie von Übungen und Rapporten tragen die Gemeinden.
+<sup>1</sup> Der Kanton und die Gemeinden können für die Kosten, die ihnen im Zusammenhang mit Katastrophen und Notlagen entstehen, auf die Verursacherinnen und Verursacher Rückgriff nehmen.
 
-## 2 Die Kosten der Vorbereitung, Durchführung und Auswertung von Grund- und Weiterbildungskursen für Vorgesetzte und Spezialisten, von Schulungskursen für höhere Funktionäre sowie die Schulung von haupt- und nebenamtlichen Instruktoren trägt der Kanton.
+### § 15 Vermögensrechtliche Ansprüche <a id="art-15"></a>
 
-## 3 Für freiwillige Instruktionsdienste ist die Bewilligung der Dienststelle Militär, Zivilschutz und Justizvollzug 6 einzuholen, welche auch über die Kostentragung entscheidet.
+<sup>1</sup> Die zuständige Behörde entscheidet erstinstanzlich über Schadenersatzansprüche und Rückgriffsforderungen für Schäden, die während kantonaler oder kommunaler Dienstleistungen entstanden sind, und über Ansprüche vermögensrechtlicher Art des Kantons und der Gemeinden beziehungsweise gegen den Kanton oder die Gemeinden, die sich auf die Bundesgesetzgebung über den Bevölkerungsschutz stützen.
 
-### § 13 <a id="art-13"></a>
+### § 16 Aufschiebende Wirkung <a id="art-16"></a>
 
-Bau und Ausrüstung
+<sup>1</sup> Beschwerden gegen Anordnungen und Massnahmen im Rahmen von Katastrophen oder Notlagen kommt keine aufschiebende Wirkung zu.
 
-## 1 An die Kosten für die Erstellung und Ausrüstung von Anlagen der Schutzorganisationen, für geschützte Operationsstellen und Pflegeräume der Spitäler, für die Errichtung von Notspitälern, öffentlicher
-
-## Schutzräume sowie der Ausbildungszentren leistet der Kanton Beiträge. Diese betragen die Hälfte der nach Abzug des Bundesbeitrages verbleibenden Kosten.
-
-## 2 Werden Anlagen des Zivilschutzes einem anderen Verwendungszweck zugeführt oder genügen sie durch bauliche Veränderungen den Mindestanforderungen nicht mehr, müssen die Kantonsbeiträge in dem Masse zurückerstattet werden, als dies auch für die Bundesbeiträge verlangt wird. Die Rückerstattungspflicht entfällt nach 25 Jahren.
-
-## III. Katastrophenhilfe
-
-### § 14 <a id="art-14"></a>
-
-Begriff
-
-## Katastrophen sind Ereignisse oder Lagen, die Schäden grossen Ausmasses verursachen, welche mit den ordentlichen Mitteln der betroffenen öffentlich-rechtlichen Körperschaften nicht bewältigt werden können.
-
-### § 15 <a id="art-15"></a>
-
-Nachbarliche Hilfe
-
-## 1 Auf Begehren einer Gemeinde ist im Katastrophenfall die Nachbargemeinde zur Hilfeleistung verpflichtet, sofern sie nicht selbst auf ihre Schutzorganisation oder die anderen personellen und materiellen Mittel angewiesen ist.
-
-## 2 Können sich die Gemeinden über die nachbarliche Hilfe nicht einigen, entscheidet der Regierungsrat über die Hilfeleistung.
-
-## 3 Die Kosten der nachbarlichen Hilfeleistung sind von der ersuchenden Gemeinde zu tragen. Kann über die Kostentragung keine Einigung erzielt werden, entscheidet der Regierungsrat.
-
-### § 16 <a id="art-16"></a>
-
-Kantonale Hilfe
-
-## 1 Ist eine Gemeinde nicht in der Lage, eine Katastrophe zu meistern, oder drängt sich aufgrund von Art und Umfang der Katastrophe die Übernahme der Leitung der Katastrophenhilfe durch kantonale Instanzen auf, so bestimmt und organisiert der Regierungsrat die kantonale Hilfe.
-
-## 2 In diesem Falle stehen alle personellen und materiellen Mittel der Gemeinden dem Kanton zur Verfügung.
-
-## 3 Die Kosten der kantonalen Hilfe werden grundsätzlich von den betroffenen Gemeinden getragen. Ausgenommen sind die Kosten für den Einsatz kantonseigener Mittel. Der Regierungsrat bestimmt die Kostenanteile der einzelnen Gemeinden.
+## 4 Strafbestimmung
 
 ### § 17 <a id="art-17"></a>
 
-Interkantonale Hilfe
+<sup>1</sup> Wer vorsätzlich oder fahrlässig gegen § 11 Absatz 1 dieses Gesetzes oder gegen die auf dieses Gesetz gestützten Verordnungsbestimmungen, Verfügungen oder Massnahmen verstösst, wird mit Busse bis zu 20 000 Franken bestraft.
 
-## Betrifft ein Ereignis auch das Gebiet eines Nachbarkantons oder soll sich die nachbarliche Hilfe über die Kantonsgrenze hinaus erstrecken, verständigt sich der Regierungsrat mit dem Nachbarkanton über Einsatz und Kostentragung.
+<sup>2</sup> Die Partnerorganisationen melden Verstösse gegen die Gesetzgebung zum Bevölkerungsschutz der zuständigen Stelle.
 
-### § 18 <a id="art-18"></a>
+## 5 Schlussbestimmungen
 
-Bundeshilfe
+### § 18 Änderung eines Erlasses[^5_schlussbestimmungen-1] <a id="art-18"></a>
 
-## Bundeshilfe ist über den Regierungsrat anzubegehren.
+[^5_schlussbestimmungen-1]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt
 
-### § 19 <a id="art-19"></a>
+### § 19 Inkrafttreten <a id="art-19"></a>
 
-Kompetenz des Justiz- und Sicherheitsdepartementes
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2008 in Kraft. Es unterliegt dem fakultativen Referendum[^art_19-1].
 
-## Kann der Regierungsrat nicht rechtzeitig handeln, trifft das Justiz- und Sicherheitsdepartement die notwendigen Massnahmen.
+[^art_19-1]: Die Referendumsfrist lief am 22. August 2007 unbenützt ab (K 2007 2277).
 
-### § 20 <a id="art-20"></a>
-
-Vorbehalt
-
-## Die Bestimmungen des Gesetzes über den Feuerschutz 7 betreffend den Einsatz der Feuerwehr und die Kostentragung bleiben vorbehalten.
-
-### § 21 <a id="art-21"></a>
-
-Obdachlose
-
-## 1 Obdachlose infolge von Katastrophenfällen sind von den Gemeinden nach den Weisungen des Kantons aufzunehmen und zu betreuen.
-
-## 2 Die Kosten werden gemäss den Vorschriften von Bund und Kanton über die öffentliche Fürsorge getragen.
-
-## IV. Kulturgüterschutz
-
-### § 22 <a id="art-22"></a>
-
-Bezeichnung der Kulturgüter
-
-## Der Regierungsrat bezeichnet die unter Schutz zu stellenden Kulturgüter von nationaler oder regionaler Bedeutung. Dagegen kann verwaltungsrechtliche Beschwerde beim Bundesrat geführt werden.
-
-### § 23 <a id="art-23"></a>
-
-Bauliche Massnahmen
-
-## 1 Der Regierungsrat kann die Eigentümer und Besitzer unbeweglicher und beweglicher Kulturgüter von nationaler oder regionaler Bedeutung verpflichten, bauliche Massnahmen zu deren Schutz zu treffen oder zu dulden.
-
-## 2 Die Projekte baulicher Schutzmassnahmen sind vom Kanton zu genehmigen.
-
-### § 24 <a id="art-24"></a>
-
-Dokumentation
-
-## 1 Die Eigentümer und Besitzer der Kulturgüter gemäss § 22 haben Sicherstellungsdokumente und Sicherheitskopien zu erstellen.
-
-## 2 Der Kanton erlässt Weisungen über Art und Ort der Aufbewahrung dieser Dokumente und deren periodische Kontrollen.
-
-### § 25 <a id="art-25"></a>
-
-Sachverständiger
-
-## Die Gemeinden, auf deren Gebiet sich Kulturgüter befinden, haben im Rahmen der Zivilschutzorganisation einen Sachverständigen für Kulturgüterschutz zu bestimmen.
-
-### § 26 <a id="art-26"></a>
-
-Kantonsbeiträge
-
-## 1 An die Kosten baulicher und nichtbaulicher Schutzmassnahmen leistet der Kanton einen Beitrag, soweit
-
-## auch der Bund einen solchen leistet.
-
-## 2 Der Beitrag beträgt die Hälfte der nach Abzug des Bundesbeitrages verbleibenden Kosten.
-
-## 3 In besonderen Fällen, insbesondere wenn das Kulturgut besonders schützenswert ist und die Massnahmen hohe Kosten verursachen, die dem Eigentümer nicht zugemutet werden können, kann der Regierungsrat einen Beitrag bis zu 90% der nach Abzug des Bundesbeitrages verbleibenden Kosten leisten.
-
-## 4 Kantonsbeiträge werden zugesichert und ausbezahlt, soweit es die bewilligten Kredite gestatten.
-
-## 5 Dienen Schutzräume und andere bauliche Schutzmassnahmen nicht mehr dem Kulturgüterschutz, so sind die Kantonsbeiträge soweit zurückzuerstatten, als diese Anlagen für andere Zwecke verwendet werden und sofern auch der Bundesbeitrag zurückerstattet werden muss.
-
-## V. Schlussbestimmungen
-
-### § 27 <a id="art-27"></a>
-
-Schadenersatzansprüche
-
-## Zur Beurteilung von Schadenersatzansprüchen im Sinne der Art. 77 ff. des Zivilschutzgesetzes 8 ist das Verwaltungsgericht als einzige kantonale Behörde zuständig.
-
-### § 28 <a id="art-28"></a>
-
-Ausführungsvorschriften
-
-## Der Regierungsrat erlässt ergänzende Vorschriften über:
-
-## a. den Aufbau und den Bestand der Zivilschutzorganisationen;
-
-## b. die Organisationspflicht der kantonalen Betriebe;
-
-## c. den Bau und Unterhalt der gemeinsamen Anlagen im Zivilschutz, deren Trägerschaft und Finanzierung;
-
-## d. die Anordnung für die Erstellung gemeinsamer Schutzräume;
-
-## e. das Ziel, den Umfang und die Durchführung der Ausbildung im Zivilschutz sowie der Übungen und Rapporte im kantonalen, regionalen und kommunalen Bereich;
-
-## f. die Organisation und Durchführung der Katastrophenhilfe, den Einsatz der Hilfsmittel und die Ausbildung des Personals beim Kanton und bei den Gemeinden sowie deren Zusammenarbeit;
-
-## g. das Verfahren für die Zusicherung und Auszahlung der Kantons- und Bundesbeiträge sowie für die Genehmigung von Projekten;
-
-## h. Umfang und Durchführung der Schutz- und Sicherheitsmassnahmen im Kulturgüterschutz.
-
-### § 29 <a id="art-29"></a>
-
-Aufhebung bisherigen Rechts
-
-## Das Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz und über die baulichen Massnahmen im Zivilschutz vom 19. September 1967 9 sowie der Grossratsbeschluss über die Kostenbeiträge im Zivilschutz
-
-## vom 26. Januar 1965 10 werden aufgehoben.
-
-### § 30 <a id="art-30"></a>
-
-Inkrafttreten
-
-## Dieses Gesetz tritt am 1. Januar 1988 in Kraft. Es unterliegt dem fakultativen Referendum 11 .
-
-## Luzern, 23. März 1987
-
-## Im Namen des Grossen Rates
-
-## Der Präsident: Walter Brun
-
-## Der Staatsschreiber: Franz Schwegler
-
-\* G 1987 126
-
-1 SR 520.1
-
-2 SR 520.2
-
-3 SR 520.3
-
-4 GR 1986 1023
-
-5 Departementsbezeichnung in den §§ 9 und 19 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-
-6 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Militär und Zivilschutz» durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt.
-
-7 SRL Nr. 740
-
-8 SR 520.1
-
-9 G XVII 284
-
-10 G XVI 623
-
-11 Dieses Gesetz wurde am 28. März 1987 im Kantonsblatt veröffentlicht (K 1987 480). Die Referendumsfrist lief am 27. Mai 1987 unbenützt ab.
+K 2007 1747 | G 2007 271
