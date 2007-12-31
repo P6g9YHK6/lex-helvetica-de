@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [BeB 111](BeB%20111%20Gemeindeordnung/) | Gemeindeordnung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeB%20111%20Gemeindeordnung/BeB%20111.100%20Gemeindeordnung%20der%20B%C3%BCrgergemeinde%20Bettingen%20%5B1%5D.md">BeB 111.100</a> Gemeindeordnung der Bürgergemeinde Bettingen [1]</details> |
+| [BeB 121](BeB%20121%20B%C3%BCrgerrecht/) | Bürgerrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeB%20121%20B%C3%BCrgerrecht/BeB%20121.150%20Reglement%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20im%20Einb%C3%BCrgerungsverfahren.md">BeB 121.150</a> Reglement über die Erhebung von Gebühren im Einbürgerungsverfahren</details> |
 | [BeB 152](BeB%20152%20B%C3%BCrgerrat/) | Bürgerrat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeB%20152%20B%C3%BCrgerrat/BeB%20152.100%20Gesch%C3%A4ftsordnung%20der%20Versammlung%20der%20B%C3%BCrgergemeinde%20Bettingen.md">BeB 152.100</a> Geschäftsordnung der Versammlung der Bürgergemeinde Bettingen</details> |
 | [BeB 153](BeB%20153%20Entsch%C3%A4digung%20B%C3%BCrgerrat/) | Entschädigung Bürgerrat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeB%20153%20Entsch%C3%A4digung%20B%C3%BCrgerrat/BeB%20153.860%20Ordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20den%20B%C3%BCrgerratspr%C3%A4sidenten%2C%20die%20Mitglieder%20des%20B%C3%BCrgerrates%E2%80%A6.md">BeB 153.860</a> Ordnung über die Entschädigung für den Bürgerratspräsidenten, die Mitglieder des Bürgerrates, den Schreiber und den Kassier</details> |
