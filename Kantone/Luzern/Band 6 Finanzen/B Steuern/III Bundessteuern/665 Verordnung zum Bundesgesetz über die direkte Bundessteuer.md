@@ -3,226 +3,117 @@ canton: "LU"
 nr: "665"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 link: "https://srl.lu.ch/app/de/texts_of_law/665"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1994-12-06"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung zum Bundesgesetz über die direkte Bundessteuer
+# Nr. 665 Verordnung zum Bundesgesetz über die direkte Bundessteuer 
 
-## vom 6. Dezember 1994 *
+## vom 6. Dezember 1994* (Stand 1. Januar 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf Artikel 2 des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 (DBG) 1 ,
+gestützt auf Artikel 2 des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 (DBG)[^vom_6_dezember_1994_stand_1_januar_2008-1] , auf Antrag des Finanzdepartementes,
 
-## auf Antrag des Finanzdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_6_dezember_1994_stand_1_januar_2008-1]: SR 642.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Behördenorganisation
 
 ### § 1 <a id="art-1"></a>
 
-Kantonale Behörden für die direkte Bundessteuer
-
-## Für Veranlagung und Bezug der direkten Bundessteuer sind zuständig
-
-## a. als Aufsichtsbehörde: das Finanzdepartement,
-
-## b. als kantonale Verwaltung für die direkte Bundessteuer: die Dienststelle Steuern des Kantons 1a ,
-
-## c. als Veranlagungsbehörden: die für die Veranlagung der Staatssteuern zuständige Veranlagungsbehörde,
-
 2
 
-## d. als kantonale Rekursbehörde: das kantonale Verwaltungsgericht,
+### § 2[^art_2-1] <a id="art-2"></a>
 
-## e. als Bezugsbehörden: die kantonale Verwaltung für die direkte Bundessteuer und die Gemeinden.
-
-## § 2 3 <a id="art-2"></a>
+[^art_2-1]: Aufgehoben durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430). 
 
 ### § 3 <a id="art-3"></a>
 
-Strafbehörden bei Steuer- und Inventarbetrug
+Strafbehörden bei Steuer- und Inventarbetrug Die Strafverfolgung und -beurteilung bei Steuerbetrug und Veruntreuung von Quellensteuern gemäss den Artikeln186 und 187 DBG obliegen der nach dem kantonalen Gesetz über die Strafprozessordnung[^art_3-1]  zuständigen Behörde.
 
-## Die Strafverfolgung und -beurteilung bei Steuerbetrug und Veruntreuung von Quellensteuern gemäss den Artikeln186 und 187 DBG obliegen der nach dem kantonalen Gesetz über die Strafprozessordnung 4 zuständigen Behörde.
+[^art_3-1]: SRL Nr. 305
 
-## § 4 5 <a id="art-4"></a>
+### § 4 [^art_4-1] <a id="art-4"></a>
 
-## II. Aufgaben der kantonalen Behörden für die direkte Bundessteuer
+[^art_4-1]: Aufgehoben durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430). 
+
+## II. Aufgaben der kantonalen Behörden für die direkte Bundessteuer 
 
 ### § 5 <a id="art-5"></a>
 
-Grundsatz
-
-## Die kantonalen Behörden für die direkte Bundessteuer haben alle ihnen durch Vorschriften des Bundes und des Kantons übertragenen Aufgaben zu erfüllen.
+Grundsatz Die kantonalen Behörden für die direkte Bundessteuer haben alle ihnen durch Vorschriften des Bundes und des Kantons übertragenen Aufgaben zu erfüllen.
 
 ### § 6 <a id="art-6"></a>
 
-Kantonale Verwaltung für die direkte Bundessteuer
+3
 
-## 1 Die kantonale Verwaltung für die direkte Bundessteuer hat unter Aufsicht des Finanzdepartementes alle für
-
-## die Veranlagung und den Bezug der direkten Bundessteuer nötigen Anordnungen und Weisungen zu erlassen und deren Vollzug zu überwachen, soweit die Verordnung nichts anderes regelt.
-
-## 2 Sie erfüllt diese Aufgaben, indem sie insbesondere
-
-## a. den Vollzug und die einheitliche Anwendung des Bundesgesetzes über die direkte Bundessteuer unmittelbar leitet und überwacht (Art. 104 Abs. 1 DBG),
-
-## b. alle öffentlichen Bekanntmachungen anordnet, welche die Veranlagung und den Bezug der direkten Bundessteuer betreffen (Art. 163 Abs. 3 DBG),
-
-## c. die Verzeichnisse der mutmasslich Steuerpflichtigen und die Kontrollregister prüft (Art. 122 DBG),
-
-## d. ausserkantonale Meldungen von Steuerwerten entgegennimmt und übermittelt,
-
-## e. den Veranlagungsort im Sinn von Artikel 108 Absatz 1 DBG feststellt,
-
-## f. mit der Eidgenössischen Steuerverwaltung und den Steuerverwaltungen anderer Kantone verkehrt,
-
-## g. mit den Kantonen über die Repartition des kantonalen Steueranteils verhandelt und abrechnet (Art. 111 Abs. 2 und Art. 197 DBG),
-
-## h. bei besonderen Untersuchungsmassnahmen nach Artikel 190 DBG mit der Eidgenössischen Steuerverwaltung zusammenarbeitet,
-
-## i. die Sicherstellung von Steuerforderungen verlangt und Sicherheiten entgegennimmt (Art. 169 Abs. 1 und Art. 173 DBG),
-
-## k. den gesamten Steuerbezug besorgt und über Gesuche um Zahlungserleichterungen und Steuererlass bis zum Betrag von 5000 Franken entscheidet; vorbehalten bleibt § 8 Absätze 2c und e, 6 
-
-## l. Rückerstattungsbegehren nach Artikel 168 Absatz 3 DBG behandelt,
-
-## m. der Löschung im Handelsregister zustimmt (Art. 171 DBG),
-
-## n. dem Eintrag im Grundbuch zustimmt (Art. 172 DBG),
-
-## o. mit der Eidgenössischen Steuerverwaltung über die Steuern, einschliesslich die Quellensteuern, abrechnet (Art. 89, 101 und 196 Abs. 3 DBG),
-
-## p. das gesamte die direkte Bundessteuer betreffende Rechnungswesen besorgt,
-
-## q. Bussen wegen Verletzung von Verfahrenspflichten verhängt (Art. 174 DBG),
-
-## r. steuerpflichtige Personen gemäss § 1 Unterabsatz c veranlagt, soweit sie nach dieser Bestimmung dafür zuständig ist, 6 
-
-## s. das Nachsteuerverfahren (Art. 153 DBG) und das Hinterziehungsverfahren (Art. 182 Abs. 4 DBG) gemäss den Zuständigkeitsregeln der §§ 175 und 218 des kantonalen Steuergesetzes 7 durchführt, 6 
-
-## t. Steuerbetrug und Veruntreuung von Quellensteuern anzeigt (Art. 188 Abs. 1 DBG),
-
-## u. einen begründeten Antrag zu jedem Erlassgesuch stellt, das in die Zuständigkeit der Eidgenössischen Erlasskommission fällt, 6 
-
-## v. bei Erlassgesuchen, auch für Quellensteuerfälle, Antrag an die Eidgenössische Erlasskommission stellt
-
-## und den Kanton in dieser Kommission vertritt (Art. 102 Abs. 4 und Art. 167 DBG).
+g. mit den Kantonen über die Repartition des kantonalen Steueranteils verhandelt und abrechnet (Art. 111 Abs. 2 und Art. 197 DBG), h. bei besonderen Untersuchungsmassnahmen nach Artikel 190 DBG mit der Eidgenössischen Steuerverwaltung zusammenarbeitet, i. die Sicherstellung von Steuerforderungen verlangt und Sicherheiten entgegennimmt (Art. 169 Abs. 1 und Art. 173 DBG), k. den gesamten Steuerbezug besorgt und über Gesuche um Zahlungserleichterungen und Steuererlass bis zum Betrag von 5000 Franken entscheidet; vorbehalten bleibt § 8 Absätze 2c und e,<sup>7</sup> l. Rückerstattungsbegehren nach Artikel 168 Absatz 3 DBG behandelt, m. der Löschung im Handelsregister zustimmt (Art. 171 DBG), n. dem Eintrag im Grundbuch zustimmt (Art. 172 DBG), o. mit der Eidgenössischen Steuerverwaltung über die Steuern, einschliesslich die Quellensteuern, abrechnet (Art. 89, 101 und 196 Abs. 3 DBG), p. das gesamte die direkte Bundessteuer betreffende Rechnungswesen besorgt, q. Bussen wegen Verletzung von Verfahrenspflichten verhängt (Art. 174 DBG), r. steuerpflichtige Personen gemäss § 1 Unterabsatz c veranlagt, soweit sie nach dieser Bestimmung dafür zuständig ist,<sup>8</sup> s. das Nachsteuerverfahren (Art. 153 DBG) und das Hinterziehungsverfahren (Art. 182 Abs. 4 DBG) gemäss den Zuständigkeitsregeln der §§ 175 und 218 des kantonalen Steuergesetzes <sup>9</sup> durchführt,<sup>10</sup> t. Steuerbetrug und Veruntreuung von Quellensteuern anzeigt (Art. 188 Abs. 1 DBG), u. einen begründeten Antrag zu jedem Erlassgesuch stellt, das in die Zuständigkeit der Eidgenössischen Erlasskommission fällt,<sup>11</sup> v. bei Erlassgesuchen, auch für Quellensteuerfälle, Antrag an die Eidgenössische Erlasskommission stellt und den Kanton in dieser Kommission vertritt (Art. 102 Abs. 4 und Art. 167 DBG).
 
 ### § 7 <a id="art-7"></a>
 
-Veranlagungsbehörden
+Veranlagungsbehörden Den Veranlagungsbehörden obliegt neben den übrigen ihnen durch die Vorschriften des Bundes und des Kantons unmittelbar übertragenen Aufgaben, a. Bussen wegen Verletzung von Verfahrenspflichten zu verhängen (Art. 174 DBG),
 
-## Den Veranlagungsbehörden obliegt neben den übrigen ihnen durch die Vorschriften des Bundes und des Kantons unmittelbar übertragenen Aufgaben,
+<sup>7</sup> <sup>Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001</sup> (G 2000 430).
 
-## a. Bussen wegen Verletzung von Verfahrenspflichten zu verhängen (Art. 174 DBG),
+<sup>8</sup> <sup>Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001</sup> (G 2000 430).
 
-## b. das Nachsteuerverfahren (Art. 153 DBG) und das Hinterziehungsverfahren (Art. 182 Abs. 4 DBG) gemäss den Zuständigkeitsregeln der §§ 175 und 218 des kantonalen Steuergesetzes durchzuführen, 8 
+<sup>9</sup> <sup>SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
 
-## c. die Sonderveranlagung nach den Artikeln 38 und 48 DBG vorzunehmen 8 .
+<sup>10</sup> <sup>Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001</sup> (G 2000 430).
 
-### § 8 <a id="art-8"></a>
+<sup>11</sup> <sup>Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001</sup> (G 2000 430). 4
+
+b. das Nachsteuerverfahren (Art. 153 DBG) und das Hinterziehungsverfahren (Art. 182 Abs. 4 DBG) gemäss den Zuständigkeitsregeln der §§ 175 und 218 des kantonalen Steuergesetzes durchzuführen,<sup>12</sup> c. die Sonderveranlagung nach den Artikeln 38 und 48 DBG vorzunehmen <sup>13</sup> .
+
+### 5
+
+#### § 8 <a id="art-8"></a>
 
 Gemeinden
 
-## 1 Die Gemeinden haben durch ihre Kanzleien oder Steuerämter die für die Veranlagung der natürlichen Personen erforderlichen Vorarbeiten durchzuführen. Sie besorgen dies, indem sie
+<sup>1</sup> Die Gemeinden haben die für die Veranlagung der natürlichen Personen erforderlichen Vorarbeiten durchzuführen. Sie besorgen dies, indem sie<sup>14</sup> a. das provisorische Verzeichnis der mutmasslich Steuerpflichtigen erstellen und es fortlaufend ergänzen (Art. 122 DBG), b. alle für die Veranlagung dienlichen Unterlagen sammeln, c. die Steuererklärungen der natürlichen Personen mit Ausnahme der Kollektiv- und Kommanditgesellschafter zustellen und entgegennehmen.
 
-## a. das provisorische Verzeichnis der mutmasslich Steuerpflichtigen erstellen und es fortlaufend ergänzen (Art. 122 DBG),
+<sup>2</sup> Im weiteren obliegt den Gemeinden, a. in Fällen von Hinterziehung der direkten Bundessteuer, von denen sie amtliche Kenntnis erhalten, Anzeige zu erstatten, b. bei Vorliegen einer Steuergefährdung im Sinn von Artikel 169 und 170 DBG Anzeige zu erstatten. Der Verkauf einer Liegenschaft durch einen im Ausland wohnhaften Eigentümer ist der kantonalen Verwaltung für die direkte Bundessteuer sofort mitzuteilen (Art. 161 Abs. 4c DBG). Diese ist auch zu benachrichtigen, wenn eine steuerpflichtige Person oder ihr Rechtsnachfolger beabsichtigt, das Land zu verlassen (Art. 161 Abs. 4a DBG), c. die direkte Bundessteuer zu beziehen, wenn der Steuerpflichtige oder sein Rechtsnachfolger das Land verlassen will (Art. 161 Abs. 4a DBG), d. das Inventar aufzunehmen und die Siegelung zu besorgen (Art. 159 Abs. 1 DBG), e. über Gesuche um Erlass bis zum Betrag von 5000 Franken zu entscheiden, sofern für die betreffende Steuerperiode auch ein Gesuch um Erlass der Staats- und Gemeindesteuern eingereicht wurde, dessen Behandlung in die Zuständigkeit der Gemeinde fällt<sup>15</sup> .
 
-## b. alle für die Veranlagung dienlichen Unterlagen sammeln,
+<sup>12</sup> <sup>Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001</sup> (G 2000 430).
 
-## c. die Steuererklärungen der natürlichen Personen mit Ausnahme der Kollektiv- und Kommanditgesellschafter zustellen und entgegennehmen.
+<sup>13</sup> <sup>Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001</sup> (G 2000 430).
 
-## 2 Im weiteren obliegt den Gemeinden,
+<sup>14</sup> <sup>Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).</sup>
 
-## a. in Fällen von Hinterziehung der direkten Bundessteuer, von denen sie amtliche Kenntnis erhalten, Anzeige zu erstatten,
-
-## b. bei Vorliegen einer Steuergefährdung im Sinn von Artikel 169 und 170 DBG Anzeige zu erstatten. Der Verkauf einer Liegenschaft durch einen im Ausland wohnhaften Eigentümer ist der kantonalen Verwaltung für die direkte Bundessteuer sofort mitzuteilen (Art. 161 Abs. 4c DBG). Diese ist auch zu benachrichtigen, wenn eine steuerpflichtige Person oder ihr Rechtsnachfolger beabsichtigt, das Land zu verlassen (Art. 161 Abs. 4a DBG),
-
-## c. die direkte Bundessteuer zu beziehen, wenn der Steuerpflichtige oder sein Rechtsnachfolger das Land verlassen will (Art. 161 Abs. 4a DBG),
-
-## d. das Inventar aufzunehmen und die Siegelung zu besorgen (Art. 159 Abs. 1 DBG),
-
-## e. über Gesuche um Erlass bis zum Betrag von 5000 Franken zu entscheiden, sofern für die betreffende Steuerperiode auch ein Gesuch um Erlass der Staats- und Gemeindesteuern eingereicht wurde, dessen Behandlung in die Zuständigkeit der Gemeinde fällt 9 .
+<sup>15</sup> <sup>Eingefügt durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001</sup> (G 2000 430).
 
 ## III. Allgemeine Bestimmungen
 
-§ 9 10           Verfahren
+### § 9[^art_9-1] <a id="art-9"></a>
 
-## Für das Verfahren gilt das kantonale Recht sinngemäss, soweit das Bundesrecht und diese Verordnung nichts Abweichendes vorschreiben.
+Verfahren Für das Verfahren gilt das kantonale Recht sinngemäss, soweit das Bundesrecht und diese Verordnung nichts Abweichendes vorschreiben.
 
-## § 10 11 <a id="art-10"></a>
+[^art_9-1]: Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430). 
+
+### § 10[^art_10-1] <a id="art-10"></a>
+
+[^art_10-1]: Aufgehoben durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430). 
 
 ### § 11 <a id="art-11"></a>
 
-Amtshilfe anderer Behörden
+Amtshilfe anderer Behörden Die Amtshilfe nach Artikel 112 DBG ist kostenlos zu gewähren.
 
-## Die Amtshilfe nach Artikel 112 DBG ist kostenlos zu gewähren.
+### § 12[^art_12-1] <a id="art-12"></a>
 
-## § 12 12 <a id="art-12"></a>
+[^art_12-1]: Aufgehoben durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430). 
 
-### § 13 <a id="art-13"></a>
+### wird auf-
 
-Aufhebung bestehenden Rechts
+#### § 13 <a id="art-13"></a>
 
-## Die Verordnung über die direkte Bundessteuer vom 23. September 1986 13 wird aufgehoben.
+Aufhebung bestehenden Rechts Die Verordnung über die direkte Bundessteuer vom 23. September 1986[^art_13-1] gehoben.
 
-### Art der Änderung
+[^art_13-1]: G 1986 165 (SRL Nr. 665)
 
 #### § 14 <a id="art-14"></a>
-
-Inkrafttreten
-
-## Die Verordnung tritt unter Vorbehalt der Genehmigung durch das Eidgenössische Finanzdepartement am 1. Januar 1995 in Kraft. 14 Sie ist zu veröffentlichen.
-
-## Luzern, 6. Dezember 1994
-
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Egli
-
-## Der Staatsschreiber: Baumeler
-
-\* G 1994 484
-
-1 SR 642.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-1a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
-
-2 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
-
-3 Aufgehoben durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
-
-4 SRL Nr. 305
-
-5 Aufgehoben durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
-
-6 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
-
-7 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-8 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
-
-9 Eingefügt durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
-
-10 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
-
-11 Aufgehoben durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
-
-12 Aufgehoben durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
-
-13 G 1986 165 (SRL Nr. 665)
-
-14 Mit dem Bundesgesetz über die direkte Bundessteuer (DBG) vom 14. Dezember 1990, in Kraft seit dem 1. Januar 1995, wurde der Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt) vom 9. Dezember 1940 aufgehoben. Diese Verordnung bedarf damit nicht mehr der Genehmigung des Bundes. Tabelle der Änderungen der Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994 (G 1994 484)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen |
-|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang |
-| Seite | Seite |
-| 1. | Steuerverordnung 12. 12. 00 | — | G 2000 430 | §§ 2, 4, 10, 12 | aufgehoben |
-| §§ 1, 6–9 | geändert |
