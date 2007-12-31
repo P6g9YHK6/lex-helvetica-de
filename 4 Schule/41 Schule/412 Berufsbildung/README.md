@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Erlasse
 
@@ -54,6 +54,7 @@
 | [412.101.220.49](412.101.220.49%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Automobil-Assistentin-Automobil-Assistent%E2%80%A6%20%28EBA%29%20%282006%29.md) | Verordnung des SBFI vom 20. Dezember 2006 über die berufliche Grundbildung Automobil-Assistentin/Automobil-Assistent mit eidgenössischem Berufsattest (EBA) |  | 2007-01-01 | 2007-01-01 ([AS 2007 721](https://fedlex.data.admin.ch/eli/oc/2007/144)) |
 | [412.101.220.50](412.101.220.50%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Automobil-Fachfrau-Automobil-Fachmann%E2%80%A6%20%28EFZ%29%20%282006%29.md) | Verordnung des SBFI vom 20. Dezember 2006 über die berufliche Grundbildung Automobil-Fachfrau/Automobil-Fachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2007-01-01 ([AS 2007 723](https://fedlex.data.admin.ch/eli/oc/2007/145)) |
 | [412.101.220.51](412.101.220.51%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29%20%282006%29.md) | Verordnung des SBFI vom 20. Dezember 2006 über die berufliche Grundbildung Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2007-01-01 ([AS 2007 725](https://fedlex.data.admin.ch/eli/oc/2007/146)) |
+| [412.101.220.56](412.101.220.56%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Verpackungstechnologin-Verpackungstechnologe%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 12. Juli 2007 über die berufliche Grundbildung Verpackungstechnologin/Verpackungstechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-01-01 | 2008-01-01 ([AS 2007 4679](https://fedlex.data.admin.ch/eli/oc/2007/664)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29%20%282005%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29%20%281998%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
