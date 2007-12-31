@@ -4,12 +4,31 @@ nr: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://bl.clex.ch/app/de/texts_of_law/362"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1996-03-25"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
+
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+| Erlasstitel | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung (EGKVG) |
+|---|---|
+| SGS-Nr. | 362 |
+| GS-Nr. | 32.474 |
+| Erlassdatum | 25. März 1996 (Traktandum 5; LRV 1995-092) |
+| In Kraft seit | 25. März 1996 |
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 21.09.2006 | 35.1057 | 01.01.2007 |
+| 14.10.2004 | 35.428 | 01.01.2004 | LRV 2004/150 |
+| 06.06.2002 | 34.598 | 01.01.2008 | LRV 2002-027 |
 
 1
 
@@ -80,13 +99,11 @@ Personen, die ihrer Versicherungspflicht auf Hinweis der Gemeinde nicht rechtzei
 
 gemäss Art. 66 KVG belastet. Er gilt für die unterstützte Person nicht als sozialhilferechtliche Unterstützung.
 
-<sup>3</sup> Der restliche Anteil am Wegkauf erfolgt zu Lasten der Einwohnergemeinde. Er gilt für die unterstützte Person als bezogene sozialhilferechtliche Unterstützung.
+<sup>3</sup> Der restliche Anteil am Wegkauf erfolgt zu Lasten der Einwohnergemeinde. Er gilt für die unterstützte Person als bezogene sozialhilferechtliche Unterstützung. 3
 
 [^art_6b-1]: Ergänzung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007.
 
 ## C. Gesundheitsförderung
-
-3
 
 ### § 7 Kantonsbeiträge Gesundheitsförderung <a id="art-7"></a>
 
@@ -226,9 +243,9 @@ Zu Prämienverbilligungen, die aufgrund der Aufhebung des Leistungsaufschubes na
 
 ### § 13 Rückerstattungen <a id="art-13"></a>
 
-<sup>1</sup> Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000[^art_13-1]
+<sup>1</sup> Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000[^art_13-1] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) .
 
-<sup>2</sup> über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) .
+<sup>2</sup>
 
 <sup>2</sup> Kleinbeträge werden nicht zurückerstattet. Der Regierungsrat legt die Grenze fest.[^art_13-2]
 
@@ -269,11 +286,9 @@ Zu Prämienverbilligungen, die aufgrund der Aufhebung des Leistungsaufschubes na
 
 ### § 17 Aufhebung bisherigen Rechts <a id="art-17"></a>
 
-<sup>1</sup> Das Gesetz vom 18. Mai 1989[^art_17-1] über die Krankenpflegeversicherung (GKV) 7
+<sup>1</sup> Das Gesetz vom 18. Mai 1989[^art_17-1] über die Krankenpflegeversicherung (GKV) wird aufgehoben. 7
 
-wird aufgehoben.
-
-<sup>2</sup> Das Dekret vom 5. Juni 1989[^art_17-2] über die Krankenpflegeversicherung (DKV) wird aufgehoben.
+Das Dekret vom 5. Juni 1989[^art_17-2] über die Krankenpflegeversicherung (DKV) wird aufgehoben.
 
 [^art_17-1]: GS 30.160, SGS 362
 [^art_17-2]: GS 30.166, SGS 362.1
@@ -288,8 +303,8 @@ wird aufgehoben.
 
 ### § 18 Inkrafttreten <a id="art-18"></a>
 
-Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 1984 .
+Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfas-
 
-<sup>3</sup>
+<sup>3</sup> sung vom 17. Mai 1984 .
 
 <sup>3</sup> GS 29.276, SGS 100
