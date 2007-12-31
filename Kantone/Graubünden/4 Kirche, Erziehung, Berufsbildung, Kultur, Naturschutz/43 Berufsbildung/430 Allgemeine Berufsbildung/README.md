@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [430.030](430.030%20Verordnung%20%C3%BCber%20die%20Anerkennung%20von%20Vorlehrinstitutionen.md) | Verordnung über die Anerkennung von Vorlehrinstitutionen |  | 2001-07-03 | 2001-07-03 |
 | [430.100](430.100%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20und%20weiterf%C3%BChrende%20Bildungsangebote%20%28BwBGV%29.md) | Verordnung über die Berufsbildung und weiterführende Bildungsangebote | BwBGV | 2005-01-01 | 2008-01-01 |
 | [430.200](430.200%20Verordnung%20%C3%BCber%20die%20Ausbildung%20und%20den%20beruflichen%20Unterricht%2C%20die%20Praktika%E2%80%A6%20%282005%29.md) | Verordnung über die Ausbildung und den beruflichen Unterricht, die Praktika und die Lehrabschlussprüfung des Hotel- und Gastrofachmannes und der Hotel- und Gastrofachfrau |  | 2005-10-01 | 2005-10-01 |
+| [430.300](430.300%20Verordnung%20%C3%BCber%20die%20Defizitfinanzierung%20der%20Institutionen%20der%20Berufsbildung%E2%80%A6%20%28Defizitverordnung%29.md) | Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote | Defizitverordnung | 2008-01-01 | 2008-01-01 |
 | [430.500](430.500%20Beteiligung%20des%20Kantons%20Graub%C3%BCnden%20am%20Neu-Technikum%20Buchs.md) | Beteiligung des Kantons Graubünden am Neu-Technikum Buchs |  | 2005-11-01 | 2005-11-01 |
 | [430.510](430.510%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20Buchs.md) | Vereinbarung über die Hochschule für Technik Buchs |  | 2001-10-20 | 2001-10-20 |
 | [430.520](430.520%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Landes%20Vorarlberg%20am%20Neu-Technikum%20Buchs.md) | Vereinbarung über die Beteiligung des Landes Vorarlberg am Neu-Technikum Buchs |  | 1977-01-01 | 1977-01-01 |
