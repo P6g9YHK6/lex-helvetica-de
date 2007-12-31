@@ -20,4 +20,4 @@
 | [500.800](500.800%20Gesetz%20%C3%BCber%20die%20Suchthilfe%20im%20Kanton%20Graub%C3%BCnden%20%28Suchthilfegesetz%29.md) | Gesetz über die Suchthilfe im Kanton Graubünden | Suchthilfegesetz | 2003-11-15 | 2007-01-01 |
 | [500.810](500.810%20Ausf%C3%BChrungsbestimmungen%20zum%20Suchthilfegesetz.md) | Ausführungsbestimmungen zum Suchthilfegesetz |  | 1997-07-01 | 2007-01-01 |
 | [500.900](500.900%20Gesetz%20%C3%BCber%20die%20Psychiatrischen%20Dienste%20Graub%C3%BCnden%20%28Psychiatrie-Organisationsgesetz%29.md) | Gesetz über die Psychiatrischen Dienste Graubünden | Psychiatrie-Organisationsgesetz | 2002-01-01 | 2007-01-01 |
-| [500.920](500.920%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Psychiatrischen%20Dienste%20Graub%C3%BCnden%20%28VzPDGRG%29.md) | Verordnung zum Gesetz über die Psychiatrischen Dienste Graubünden | VzPDGRG | 2005-12-31 | 2007-01-01 |
+| [500.920](500.920%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Psychiatrischen%20Dienste%20Graub%C3%BCnden%20%28VzPDGRG%29.md) | Verordnung zum Gesetz über die Psychiatrischen Dienste Graubünden | VzPDGRG | 2005-12-31 | 2008-01-01 |
