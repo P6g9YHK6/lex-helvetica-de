@@ -3,8 +3,8 @@ sr: "120"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080101/de"
+version_date: "2008-01-01"
 type: "Bundesgesetz"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (BWIS)
 
-vom 21. März 1997 (Stand am 19. September 2006)
+vom 21. März 1997 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -80,14 +80,16 @@ Dieses Gesetz dient der Sicherung der demokratischen und rechtsstaatlichen Grund
 <sup>1</sup> Der Bundesrat nimmt die Leitung im Bereiche der inneren Sicherheit wahr, indem er:
 
 - a. periodisch die Bedrohungslage beurteilt, die Informationsrechte und pflichten festlegt und die Aufträge gegebenenfalls anpasst;
-- b. ein Leitbild der Massnahmen zum Schutz der Bundesbehörden, der völkerrechtlich geschützten Personen sowie der ständigen diplomatischen Missionen, der konsularischen Posten und der internationalen Organisationen erlässt;
+- b. [^art_5aufgabenerf-1] ein Leitbild der Massnahmen zum Schutz der Bundesbehörden, der völkerrechtlich geschützten Personen und der nach Artikel 2 des Gaststaatgesetzes vom 22. Juni 2007[^art_5aufgabenerf-2] mit Vorrechten, Immunitäten und Erleichterungen Begünstigten erlässt;
 - c. bei besonderen Bedrohungssituationen konkrete Massnahmen anordnet.
 
-<sup>2</sup> Er regelt die Aufgabenteilung zwischen dem Bundesamt für Polizei (Bundesamt) und den Organen der militärischen Sicherheit während eines Assistenzdienstes oder eines Aktivdienstes.[^art_5aufgabenerf-1]
+<sup>2</sup> Er regelt die Aufgabenteilung zwischen dem Bundesamt für Polizei (Bundesamt) und den Organen der militärischen Sicherheit während eines Assistenzdienstes oder eines Aktivdienstes.[^art_5aufgabenerf-3]
 
 <sup>3</sup> Das Bundesamt erfüllt die Aufgaben des Bundes nach diesem Gesetz, welche nicht einem andern Organ übertragen sind.
 
-[^art_5aufgabenerf-1]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703 3709; BBl 2005 5613).
+[^art_5aufgabenerf-1]: Fassung gemäss Anhang Ziff. II 1 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (SR 192.12).
+[^art_5aufgabenerf-2]: SR 192.12
+[^art_5aufgabenerf-3]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703 3709; BBl 2005 5613).
 
 ### Art. 6 Aufgabenerfüllung durch die Kantone <a id="art-6"></a>
 
