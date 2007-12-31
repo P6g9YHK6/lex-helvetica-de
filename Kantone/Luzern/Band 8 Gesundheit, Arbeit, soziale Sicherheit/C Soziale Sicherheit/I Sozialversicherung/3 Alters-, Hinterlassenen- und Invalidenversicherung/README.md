@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [880](880%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung.md) | Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung | Gesetz über das Sozialversicherungszentrum; SoVZG | 2003-01-01 | 2007-07-01 |
-| [881](881%20Gesetz%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Gesetz über die Ergänzungsleistungen zur AHV/IV |  | 2003-01-01 | 2007-01-01 |
+| [880](880%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung.md) | Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung | Gesetz über das Sozialversicherungszentrum; SoVZG | 2003-01-01 | 2008-01-01 ([LU 2007-65](https://srl.lu.ch/api/de/change_documents/file_dictionaries/839/pdf_file)) |
+| [881](881%20Gesetz%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Gesetz über die Ergänzungsleistungen zur AHV/IV |  | 2003-01-01 | 2008-01-01 ([LU 2007-65](https://srl.lu.ch/api/de/change_documents/file_dictionaries/839/pdf_file)) |
