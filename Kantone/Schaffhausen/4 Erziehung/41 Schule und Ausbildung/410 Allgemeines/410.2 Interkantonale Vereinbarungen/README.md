@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [410.210](410.210%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1972-12-04 | 1972-12-04 |
-| [410.220](410.220%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 |
+| [410.220](410.220%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2008-01-01 |
 | [410.230](410.230%20Beschluss%20betreffend%20Genehmigung%20der%20Revision%20der%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Beschluss betreffend Genehmigung der Revision der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 |  | 2006-08-10 | 2006-08-10 |
 | [410.231](410.231%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II | Regionales Schulabkommen | 2001-08-01 | 2001-08-01 |
 | [410.232](410.232%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 |
