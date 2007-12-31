@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [140.1](140.1%20Gesetz%20%C3%BCber%20die%20Gemeinden%20%28GG%29.md) | Gesetz über die Gemeinden | GG | 1982-01-01 | 2007-01-01 ([FR 2006_058](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1533/pdf_file)) |
+| [140.1](140.1%20Gesetz%20%C3%BCber%20die%20Gemeinden%20%28GG%29.md) | Gesetz über die Gemeinden | GG | 1982-01-01 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
 | [140.11](140.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Gemeinden%20%28ARGG%29.md) | Ausführungsreglement zum Gesetz über die Gemeinden | ARGG | 1982-03-01 | 2007-07-01 ([FR 2007_064](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/971/pdf_file)) |
 | [140.2](140.2%20Gesetz%20%C3%BCber%20die%20Agglomerationen%20%28AggG%29.md) | Gesetz über die Agglomerationen | AggG | 1997-01-01 | 2008-01-01 ([FR 2007_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/997/pdf_file)) |
 | [140.3](140.3%20Dekret%20%C3%BCber%20eine%20Finanzhilfe%20des%20Staats%20f%C3%BCr%20die%20Arbeiten%20der%20konstituierenden%20Versammlung%E2%80%A6.md) | Dekret über eine Finanzhilfe des Staats für die Arbeiten der konstituierenden Versammlung der Agglomeration Freiburg |  | 2006-01-01 | 2006-01-01 |

@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [781.1](781.1%20Gesetz%20zur%20Ausf%C3%BChrung%20der%20Bundesgesetzgebung%20%C3%BCber%20den%20Strassenverkehr%20%28AGSVG%29.md) | Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr | AGSVG | 1982-09-01 | 2007-01-01 ([FR 2006_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1767/pdf_file)) |
+| [781.1](781.1%20Gesetz%20zur%20Ausf%C3%BChrung%20der%20Bundesgesetzgebung%20%C3%BCber%20den%20Strassenverkehr%20%28AGSVG%29.md) | Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr | AGSVG | 1982-09-01 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
 | [781.11](781.11%20Ausf%C3%BChrungsbeschluss%20zum%20Gesetz%20zur%20Ausf%C3%BChrung%20der%20Bundesgesetzgebung%20%C3%BCber%20den%20Strassenverkehr.md) | Ausführungsbeschluss zum Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr |  | 1999-09-01 | 2006-03-01 ([FR 2006_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1379/pdf_file)) |
 | [781.12](781.12%20Reglement%20betreffend%20die%20Kommission%20f%C3%BCr%20Administrativmassnahmen%20im%20Strassenverkehr.md) | Reglement betreffend die Kommission für Administrativmassnahmen im Strassenverkehr |  | 2003-01-01 | 2003-01-01 |
 | [781.14](781.14%20Verkehrserziehung%20in%20der%20Schule.md) | Verkehrserziehung in der Schule |  | 2006-05-11 | 2006-05-11 |
