@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,4 @@
 | [832.312.12](832.312.12%20Verordnung%20%C3%BCber%20die%20Sicherheit%20und%20den%20Gesundheitsschutz%E2%80%A6%20%28Druckger%C3%A4teverwendungsverordnung%29.md) | Verordnung vom 15. Juni 2007 über die Sicherheit und den Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei der Verwendung von Druckgeräten (Druckgeräteverwendungsverordnung) |  | 2007-07-01 | 2007-07-01 ([AS 2007 2943](https://fedlex.data.admin.ch/eli/oc/2007/393)) |
 | [832.312.15](832.312.15%20Verordnung%20%C3%BCber%20die%20sichere%20Verwendung%20von%20Kranen%20%28Kranverordnung%29.md) | Verordnung vom 27. September 1999 über die sichere Verwendung von Kranen (Kranverordnung) |  | 2000-01-01 | 2007-10-01 ([AS 2007 4445](https://fedlex.data.admin.ch/eli/oc/2007/619)) |
 | [832.312.17](832.312.17%20Verordnung%20%C3%BCber%20die%20Verh%C3%BCtung%20von%20Unf%C3%A4llen%20und%20Berufskrankheiten%20bei%20der%20Erstellung%20und%20dem%20Betrieb%E2%80%A6.md) | Verordnung vom 5. April 1966 über die Verhütung von Unfällen und Berufskrankheiten bei der Erstellung und dem Betrieb von Lacktrocken- und Lackeinbrennöfen |  | 1966-05-01 | 1966-05-01 ([AS 1966 582](https://fedlex.data.admin.ch/eli/oc/1966/582_602_598)) |
-| [832.313.11](832.313.11%20Verordnung%20%C3%BCber%20die%20Unfallverh%C3%BCtung%20an%20Schleifmaschinen.md) | Verordnung vom 21. Dezember 1962 über die Unfallverhütung an Schleifmaschinen |  | 1963-01-01 | 2003-01-01 ([AS 2002 3935](https://fedlex.data.admin.ch/eli/oc/2002/616)) |
 | [832.314.12](832.314.12%20Verordnung%20%C3%BCber%20die%20Verh%C3%BCtung%20von%20Unf%C3%A4llen%20und%20Berufskrankheiten%20beim%20Spritzen%20von%20Farben%E2%80%A6.md) | Verordnung vom 5. April 1966 über die Verhütung von Unfällen und Berufskrankheiten beim Spritzen von Farben oder Lacken |  | 1966-05-01 | 1966-05-01 ([AS 1966 587](https://fedlex.data.admin.ch/eli/oc/1966/587_607_603)) |
