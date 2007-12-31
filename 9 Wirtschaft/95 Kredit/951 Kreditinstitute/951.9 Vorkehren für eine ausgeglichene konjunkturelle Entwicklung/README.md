@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [951.931.1](951.931.1%20Verordnung%20%C3%BCber%20die%20Festlegung%20der%20wirtschaftlichen%20Erneuerungsgebiete.md) | Verordnung vom 12. Juni 2002 über die Festlegung der wirtschaftlichen Erneuerungsgebiete |  | 2002-07-01 | 2002-07-01 ([AS 2002 1521](https://fedlex.data.admin.ch/eli/oc/2002/241)) |
+| [951.931.1](951.931.1%20Verordnung%20%C3%BCber%20die%20Festlegung%20der%20wirtschaftlichen%20Erneuerungsgebiete.md) | Verordnung vom 12. Juni 2002 über die Festlegung der wirtschaftlichen Erneuerungsgebiete |  | 2002-07-01 | 2008-01-01 ([AS 2007 6907](https://fedlex.data.admin.ch/eli/oc/2007/892)) |
 | [951.951](951.951%20Verordnung%20%C3%BCber%20Konjunkturbeobachtung.md) | Verordnung vom 25. August 1982 über Konjunkturbeobachtung |  | 1982-10-01 | 2008-01-01 ([AS 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
