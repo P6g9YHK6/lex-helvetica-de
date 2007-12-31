@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.1](721.1%20Gesetz%20%C3%BCber%20die%20Naturgefahren%20und%20den%20Wasserbau%20%28GNGWB%29.md) | Gesetz über die Naturgefahren und den Wasserbau | GNGWB | 1996-05-01 | 1996-05-01 |
+| [721.1](721.1%20Gesetz%20%C3%BCber%20die%20Naturgefahren%20und%20den%20Wasserbau%20%28GNGWB%29.md) | Gesetz über die Naturgefahren und den Wasserbau | GNGWB | 1996-05-01 | 2008-01-01 |
+| [721.100](721.100%20Verordnung%20%C3%BCber%20die%20Naturgefahren%20und%20den%20Wasserbau%20%28VNGWB%29.md) | Verordnung über die Naturgefahren und den Wasserbau | VNGWB | 2008-01-01 | 2008-01-01 |
 | [721.8](721.8%20Gesetz%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte%20%28kWRG%29.md) | Gesetz über die Nutzbarmachung der Wasserkräfte | kWRG | 2005-06-01 | 2005-06-01 |
 | [721.800](721.800%20Reglement%20betreffend%20die%20Ausf%C3%BChrung%20des%20Gesetzes%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte%20%28RAkWRG%29.md) | Reglement betreffend die Ausführung des Gesetzes über die Nutzbarmachung der Wasserkräfte | RAkWRG | 1990-07-04 | 1990-07-04 |
 | [721.801](721.801%20Reglement%20betreffend%20die%20Ausf%C3%BChrung%20von%20Artikel%2046%20des%20Gesetzes%E2%80%A6%20%28Versicherungsreglement%29.md) | Reglement betreffend die Ausführung von Artikel 46 des Gesetzes über die Nutzbarmachung der Wasserkräfte | Versicherungsreglement | 1990-11-23 | 1990-11-23 |
