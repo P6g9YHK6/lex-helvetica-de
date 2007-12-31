@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [784.102.1](784.102.1%20Verordnung%20%C3%BCber%20Frequenzmanagement%20und%20Funkkonzessionen%20%28FKV%29.md) | Verordnung vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (FKV) | FKV | 2007-04-01 | 2008-01-01 ([AS 2007 7085](https://fedlex.data.admin.ch/eli/oc/2007/926)) |
 | [784.102.11](784.102.11%20Verordnung%20des%20BAKOM%20%C3%BCber%20Frequenzmanagement%20und%20Funkkonzessionen%20%28VFKV%29.md) | Verordnung des BAKOM vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (VFKV) | VFKV | 2007-04-01 | 2008-01-01 ([AS 2007 7087](https://fedlex.data.admin.ch/eli/oc/2007/927)) |
 | [784.104](784.104%20Verordnung%20%C3%BCber%20die%20Adressierungselemente%20im%20Fernmeldebereich%20%28AEFV%29.md) | Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV) | AEFV | 1998-01-01 | 2007-04-01 ([AS 2007 1039](https://fedlex.data.admin.ch/eli/oc/2007/174)) |
-| [784.106](784.106%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20im%20Fernmeldebereich%20%28GFV%29.md) | Verordnung vom 6. Oktober 1997 über Gebühren im Fernmeldebereich (GFV) | GFV | 1998-01-01 | 2007-04-01 ([AS 2007 1047](https://fedlex.data.admin.ch/eli/oc/2007/175)) |
 | [784.106.11](784.106.11%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Kommunikation%20%C3%BCber%20Geb%C3%BChren%20im%20Fernmeldebereich.md) | Verordnung des Bundesamtes für Kommunikation vom 22. Dezember 1997 über Gebühren im Fernmeldebereich |  | 1998-01-01 | 2007-04-01 ([AS 2007 1051](https://fedlex.data.admin.ch/eli/oc/2007/176)) |
 | [784.106.12](784.106.12%20Verordnung%20des%20UVEK%20%C3%BCber%20Verwaltungsgeb%C3%BChren%20im%20Fernmeldebereich.md) | Verordnung des UVEK vom 22. Dezember 1997 über Verwaltungsgebühren im Fernmeldebereich |  | 1998-01-01 | 2007-08-01 ([AS 2007 3459](https://fedlex.data.admin.ch/eli/oc/2007/423)) |
 | [784.11](784.11%20Bundesgesetz%20%C3%BCber%20die%20Organisation%20der%20Telekommunikationsunternehmung%20des%20Bundes%E2%80%A6.md) | Bundesgesetz vom 30. April 1997 über die Organisation der Telekommunikationsunternehmung des Bundes (Telekommunikationsunternehmungsgesetz, TUG) | TUG | 1998-01-01 | 2001-01-01 ([AS 1997 2480](https://fedlex.data.admin.ch/eli/oc/1997/2480_2480_2480)) |
