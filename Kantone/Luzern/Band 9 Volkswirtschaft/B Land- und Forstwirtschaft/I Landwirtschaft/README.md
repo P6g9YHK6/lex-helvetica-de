@@ -15,7 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [902](902%20Kantonales%20Landwirtschaftsgesetz%20%28KLwG%29.md) | Kantonales Landwirtschaftsgesetz | KLwG | 2006-08-01 | 2006-08-01 |
-| [903](903%20Kantonale%20Landwirtschaftsverordnung%20%28KLwV%29.md) | Kantonale Landwirtschaftsverordnung | KLwV | 2006-08-01 | 2007-07-01 |
+| [902](902%20Kantonales%20Landwirtschaftsgesetz%20%28KLwG%29.md) | Kantonales Landwirtschaftsgesetz | KLwG | 2006-08-01 | 2008-01-01 |
+| [903](903%20Kantonale%20Landwirtschaftsverordnung%20%28KLwV%29.md) | Kantonale Landwirtschaftsverordnung | KLwV | 2006-08-01 | 2008-01-01 |
 | [903a](903a%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Beratungen%20und%20Weiterbildungskurse%20in%20der%20Landwirtschaft.md) | Verordnung über die Gebühren für Beratungen und Weiterbildungskurse in der Landwirtschaft |  | 2006-08-01 | 2006-08-01 ([LU 2006-34](https://srl.lu.ch/api/de/change_documents/file_dictionaries/919/pdf_file)) |
 | [903b](903b%20Reglement%20%C3%BCber%20die%20milchwirtschaftlichen%20Fachschulen.md) | Reglement über die milchwirtschaftlichen Fachschulen |  | 2006-08-01 | 2006-08-01 ([LU 2006-34](https://srl.lu.ch/api/de/change_documents/file_dictionaries/919/pdf_file)) |
