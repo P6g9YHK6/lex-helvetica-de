@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 2007-01-01 ([AS 2006 2003](https://fedlex.data.admin.ch/eli/oc/2006/310)) |
+| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 2008-01-01 ([AS 2007 5129](https://fedlex.data.admin.ch/eli/oc/2007/722)) |
 | [831.201](831.201%20Verordnung%20%C3%BCber%20die%20Invalidenversicherung%20%28IVV%29.md) | Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV) | IVV | 1961-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [831.203](831.203%20Verordnung%20%C3%BCber%20den%20Pilotversuch%20%C2%ABAssistenzbudget%C2%BB.md) | Verordnung vom 10. Juni 2005 über den Pilotversuch «Assistenzbudget» |  | 2005-08-01 | 2005-08-01 ([AS 2005 3529](https://fedlex.data.admin.ch/eli/oc/2005/506)) |
 | [831.22](831.22%20Bundesgesetz%20betreffend%20die%20%C3%9Cberweisung%20von%20Mitteln%20des%20Ausgleichsfonds%20der%20Erwerbsersatzordnung%E2%80%A6.md) | Bundesgesetz vom 4. Oktober 2002 betreffend die Überweisung von Mitteln des Ausgleichsfonds der Erwerbsersatzordnung in die Invalidenversicherung |  | 2003-02-01 | 2003-02-01 ([AS 2003 256](https://fedlex.data.admin.ch/eli/oc/2003/44)) |
