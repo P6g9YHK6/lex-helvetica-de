@@ -4,16 +4,41 @@ nr: "510"
 title: "Landwirtschaftsgesetz Basel-Landschaft"
 short: "LG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/510"
-version_date: "2006-04-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-04-01"
 source_format: "pdf"
 ---
 
-# Landwirtschaftsgesetz Basel-Landschaft (LG BL)
+# Erlasstitel Landwirtschaftsgesetz Basel-Landschaft (LG BL)
 
-Vom 8. Januar 1998[^preamble-1]
+SGS-Nr.
+
+GS-Nr. 33.73
+
+Erlassdatum 8. Januar 1998 (LRV 1996-162)
+
+In Kraft seit 1. Juli 1998
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 21.06.2007 | 36.267 | 01.01.2008 | LRV 2007-021 |
+| 23.06.2005 | 35.679 | 01.04.2006 | LRV 2005-076 |
+| 10.06.2004 | 35.303 | 01.01.2005 | LRV 2004-001 |
+| 17.10.2002 | 34.781 | 01.01.2003 | LRV 2002-059 |
+
+1
+
+## Landwirtschaftsgesetz Basel-Landschaft (LG BL)
+
+Vom 8. Januar 1998[^landwirtschaftsgesetz-1]
 
 GS 33.0073
 
@@ -21,7 +46,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 123 der Verfassung
 
 <sup>2</sup> des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
-[^preamble-1]: In der Volksabstimmung vom 15. März 1998 angenommen.
+[^landwirtschaftsgesetz-1]: In der Volksabstimmung vom 15. März 1998 angenommen.
 
 ## A. Allgemeines
 
@@ -45,9 +70,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 123 der Verfassung
 
 ### § 3 Schulgutsbetrieb <a id="art-3"></a>
 
-Zur praktischen Aus- und Weiterbildung ist den Schulen ein Gutsbetrieb an- 2
-
-gegliedert.
+Zur praktischen Aus- und Weiterbildung ist den Schulen ein Gutsbetrieb angegliedert. 2
 
 ### § 4 Berufsbildungs- und Aufsichtskommission <a id="art-4"></a>
 
@@ -91,7 +114,7 @@ Der Kanton bietet die Fachberatung an:
 
 a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen und sozialen Kenntnisse in der Landwirtschaft und der bäuerlichen Hauswirtschaft;
 
-b. zur Umsetzung der Bundesmassnahmen. 3
+b. zur Umsetzung der Bundesmassnahmen.
 
 ### § 8 Forschung <a id="art-8"></a>
 
@@ -125,11 +148,11 @@ c. den Anbau von umweltverträglichen Pflanzenarten sowie die Zucht und Haltung 
 
 <sup>1</sup> Der Kanton führt die Massnahmen des Bundes zugunsten des Absatzes von landwirtschaftlichen Produkten durch.
 
-<sup>2</sup> Der Kanton kann namentlich im Viehabsatz sowie im Obst- und Gemüsebau zusätzliche kantonale Massnahmen durchführen, die Vermarktung und Verwertung mit Beiträgen unterstützen und sich an entsprechenden Organisationen beteiligen. 4
+<sup>2</sup> Der Kanton kann namentlich im Viehabsatz sowie im Obst- und Gemüsebau zusätzliche kantonale Massnahmen durchführen, die Vermarktung und Verwertung mit Beiträgen unterstützen und sich an entsprechenden Organisationen beteiligen.
 
 ### § 13 Zertifikate <a id="art-13"></a>
 
-<sup>1</sup> Auf Antrag einer Organisation kann der Kanton Produkte und Produktionsverfahren schützen, die mindestens zwei der nachfolgenden Bedingungen erfüllen:
+Auf Antrag einer Organisation kann der Kanton Produkte und Produktionsverfahren schützen, die mindestens zwei der nachfolgenden Bedingungen erfüllen: 4
 
 a. das Erzeugnis weist eine eigene, ausserordentliche Qualität auf;
 
@@ -163,9 +186,12 @@ c. umweltschonendere Massnahmen gefördert werden.
 
 <sup>1</sup> Der Kanton fördert die Zucht von landwirtschaftlichen Nutztieren. Er berücksichtigt dabei die Würde des Tieres.
 
-<sup>2</sup> Er unterstützt die Herdebuchzucht anerkannter Zuchtorganisationen und weitere geeignete Selbsthilfemassnahmen.
+<sup>2</sup> Er unterstützt geeignete Selbsthilfemassnahmen.[^art_16-1]
 
-<sup>3</sup> Der Kanton leistet Beiträge an tierzüchterische Massnahmen, namentlich an die Leistungsprüfungen, das Herdebuch- und Schauwesen sowie an Tierausstellungen. 5
+<sup>3</sup> Er leistet Beiträge an tierzüchterische Massnahmen, namentlich an das Schauwesen und an Tierausstellungen.[^art_16-2]
+
+[^art_16-1]: Fassung vom 21. Juni 2007 (GS 36.267), in Kraft seit 1. Januar 2008.
+[^art_16-2]: Fassung vom 21. Juni 2007 (GS 36.267), in Kraft seit 1. Januar 2008.
 
 ### § 17 Tiergesundheit <a id="art-17"></a>
 
@@ -177,9 +203,9 @@ c. umweltschonendere Massnahmen gefördert werden.
 
 <sup>1</sup> Die Viehhändlerinnen und Viehhändler entrichten eine Patentgebühr in die Tierseuchenkasse.
 
-<sup>2</sup> Diese kann die Hälfte bis das Doppelte des Gebührenansatzes der interkantonalen Uebereinkunft vom 13. September 1943[^art_18-1] über den Viehhandel (Viehhandelskonkordat) betragen.
+<sup>2</sup> Diese kann die Hälfte bis das Doppelte des Gebührenansatzes der interkan-
 
-[^art_18-1]: GS 19.63, SGS 562.2
+<sup>1</sup> tonalen Uebereinkunft vom 13. September 1943 über den Viehhandel (Viehhandelskonkordat) betragen.
 
 ### § 19 Tierseuchenkasse <a id="art-19"></a>
 
@@ -213,17 +239,19 @@ a. die Bekämpfungskosten, die der Tierseuchengesetzgebung des Bundes nicht unte
 
 b. Tierverluste durch Krankheiten, die der Tierseuchengesetzgebung des Bundes unterstehen, für die aber keine Entschädigungspflicht besteht.
 
-### § 21 Der Tierseuchenkasse fallen folgende Einnahmen zu: 6 <a id="art-21"></a>
+### § 21 <a id="art-21"></a>
 
-a. ...[^art_21-1]
+Der Tierseuchenkasse fallen folgende Einnahmen zu:
+
+...[^art_21-1] a.
 
 b. die Beiträge der Tierhalterinnen und Tierhaltern,
 
 c. die Patentgebühren der Viehhändlerinnen und Viehhändler gemäss Vieh-
 
-<sup>2</sup> handelskonkordat vom 13. September 1943 ,
+<sup>4</sup> handelskonkordat vom 13. September 1943 ,
 
-d. die Bussen für Zuwiderhandlungen gegen die Tierseuchengesetzgebung,
+d. die Bussen für Zuwiderhandlungen gegen die Tierseuchengesetzgebung, 6
 
 e. der Zinsertrag,
 
@@ -257,11 +285,13 @@ Die Gemeinden sorgen für geeignete Lokale für Notschlachtungen.
 
 ### § 23b[^art_23b-1] Kosten der Entsorgung der tierischen Abfälle <a id="art-23b"></a>
 
-Für die Entsorgung tierischer Abfälle über die Sammelstellen der Gemeinden können Gebühren erhoben werden. 7
+Für die Entsorgung tierischer Abfälle über die Sammelstellen der Gemeinden können Gebühren erhoben werden.
 
 [^art_23b-1]: Ergänzung vom 17. Oktober 2002 (GS 34.781), in Kraft seit 1. Januar 2003.
 
 ### § 24[^art_24-1] <a id="art-24"></a>
+
+7
 
 [^art_24-1]: Aufgehoben am 23. Juni 2005 (GS 35.679), mit Wirkung ab 1. April 2006.
 
@@ -309,17 +339,15 @@ d. auf Beschluss einer oder mehrerer Einwohnergemeinden vom Gemeinderat oder ein
 
 ### § 27[^art_27-1] Finanzierung <a id="art-27"></a>
 
-8
-
-Der Kanton bestimmt, wofür er Beiträge ausrichtet.
+<sup>1</sup> Der Kanton bestimmt, wofür er Beiträge ausrichtet.
 
 <sup>2</sup> An den beitragsberechtigten Kosten in Bodenverbesserungen beteiligt sich:
 
 a. der Kanton mit 5 - 50%
 
-b. die jeweilige Gemeinde mit mindestens 5%.
+b. die jeweilige Gemeinde mit mindestens 5%. 8
 
-<sup>3</sup> Die Kosten einer freiwilligen Pachtlandarrondierung werden von den Bewirtschafterinnen und Bewirtschaftern sowie vom Kanton im selben Rahmen getragen.
+Die Kosten einer freiwilligen Pachtlandarrondierung werden von den Bewirtschafterinnen und Bewirtschaftern sowie vom Kanton im selben Rahmen getragen.
 
 <sup>4</sup> Die Gesamtkosten abzüglich der Subvention von Bund, Kanton und Gemeinden ergeben die Restkosten.
 
@@ -349,13 +377,13 @@ b. die jeweilige Gemeinde mit mindestens 5%.
 
 ### § 29a[^art_29a-1] Bekanntmachung, Rechtsmittel bei Gesamtmeliorationen <a id="art-29a"></a>
 
-9
-
-Die Genossenschaft beschliesst jede öffentliche Auflage, den Perimeter ausgenommen (§ 28).
+<sup>1</sup> Die Genossenschaft beschliesst jede öffentliche Auflage, den Perimeter ausgenommen (§ 28).
 
 <sup>2</sup> Die Auflage wird im Amtsblatt und auf andere geeignete Weise bekannt gemacht. Die Genossenschaftsmitglieder werden schriftlich auf die Auflage hingewiesen.
 
-<sup>3</sup> Die Auflage dauert 30 Tage. Während der Auflage kann gegen den Inhalt der aufgelegten Akten bei der Genossenschaft schriftlich und begründet Einsprache erhoben werden.
+<sup>3</sup> Die Auflage dauert 30 Tage. Während der Auflage kann gegen den Inhalt der 9
+
+aufgelegten Akten bei der Genossenschaft schriftlich und begründet Einsprache erhoben werden.
 
 <sup>4</sup> Die Genossenschaft erledigt die Einsprachen soweit möglich auf dem Wege der Verständigung und leitet sie mit ihrem Antrag an den Regierungsrat weiter.
 
@@ -395,13 +423,11 @@ d. aufgrund der eidgenössischen Gesetzgebung Organisationen des Natur- und Heim
 
 ### § 31 Alter Bestand bei Gesamtmeliorationen <a id="art-31"></a>
 
-10
+<sup>1</sup> Das Meliorationsverfahren und die amtliche Vermessung sind aufeinander abzustimmen.
 
-Das Meliorationsverfahren und die amtliche Vermessung sind aufeinander abzustimmen.
+<sup>2</sup> Der alte Bestand wird öffentlich aufgelegt.[^art_31-1] 10
 
-<sup>2</sup> Der alte Bestand wird öffentlich aufgelegt.[^art_31-1]
-
-<sup>3</sup> Die Genossenschaft wählt für Schätzungen und Bewertungen eine Schätzungskommission. Beteiligte Grundeigentümerinnen und Grundeigentümer sind nicht wählbar.[^art_31-2]
+Die Genossenschaft wählt für Schätzungen und Bewertungen eine Schätzungskommission. Beteiligte Grundeigentümerinnen und Grundeigentümer sind nicht wählbar.[^art_31-2]
 
 <sup>4</sup> Das für allgemeine Anlagen der Bodenverbesserung wie Wege, Gewässer und ökologischen Ausgleich notwendige Land wird durch einen angemessenen entschädigungslosen prozentualen Wertabzug im alten Bestand bereitgestellt.
 
@@ -433,9 +459,7 @@ Das Meliorationsverfahren und die amtliche Vermessung sind aufeinander abzustimm
 
 <sup>3</sup> Betroffene Personen sind einspracheberechtigt.
 
-<sup>4</sup> Ist die Subventions-Schlussabrechnung genehmigt, sind Anlagen und Werke zu 11
-
-Eigentum übergeben und das Vermögen der Genossenschaft aufgelöst, kann die Genossenschaftsversammlung die Auflösung der Genossenschaft beschliessen. Der Beschluss wird mit der Genehmigung durch den Regierungsrat rechtskräftig.
+<sup>4</sup> Ist die Subventions-Schlussabrechnung genehmigt, sind Anlagen und Werke zu Eigentum übergeben und das Vermögen der Genossenschaft aufgelöst, kann die Genossenschaftsversammlung die Auflösung der Genossenschaft beschliessen. Der Beschluss wird mit der Genehmigung durch den Regierungsrat rechtskräftig. 11
 
 [^art_33-1]: Fassung vom 17. Oktober 2002 (GS 34.781), in Kraft seit 31. Dezember 2004 (GS 35.252).
 
@@ -471,11 +495,11 @@ Der Regierungsrat erlässt ergänzende Verfahrensbestimmungen.
 
 ### § 35b[^art_35b-1] Mangelhafter Unterhalt durch die Genossenschaft <a id="art-35b"></a>
 
-12
+<sup>1</sup> Der Regierungsrat kann bei mangelhaftem Unterhalt von genossenschaftlich erstellten Bauten und Anlagen von der betreffenden Unterhaltsgenossenschaft die Abstimmung über ihre Auflösung mit einer Regelung der Überführung ihres Vermögens verlangen.
 
-Der Regierungsrat kann bei mangelhaftem Unterhalt von genossenschaftlich erstellten Bauten und Anlagen von der betreffenden Unterhaltsgenossenschaft die Abstimmung über ihre Auflösung mit einer Regelung der Überführung ihres Vermögens verlangen.
+<sup>2</sup> Beschliesst die Unterhaltsgenossenschaft darauf hin nicht innert Jahresfrist statutengemäss über ihre Auflösung, und ist und bleibt der Unterhalt mangelhaft, 12
 
-<sup>2</sup> Beschliesst die Unterhaltsgenossenschaft darauf hin nicht innert Jahresfrist statutengemäss über ihre Auflösung, und ist und bleibt der Unterhalt mangelhaft, so kann der Regierungsrat ihre Auflösung sowie die Überführung ihres Vermögens an die zuständige Gemeinde verfügen.
+so kann der Regierungsrat ihre Auflösung sowie die Überführung ihres Vermögens an die zuständige Gemeinde verfügen.
 
 <sup>3</sup> Wird die Auflösung der Unterhaltsgenossenschaft durch den Regierungsrat verfügt, gilt § 35a.
 
@@ -511,11 +535,11 @@ b. für den Betrieb langfristig tragbar sein.
 
 ### § 38 Eigentumsbeschränkungen <a id="art-38"></a>
 
-Eigentumsbeschränkungen wie Zweckentfremdungs- und Zerstückelungsverbot sowie Unterhalts- und Bewirtschaftsungspflicht richten sich nach den Vorgaben des Bundes. 13
+Eigentumsbeschränkungen wie Zweckentfremdungs- und Zerstückelungsverbot sowie Unterhalts- und Bewirtschaftsungspflicht richten sich nach den Vorgaben des Bundes.
 
 ### § 39[^art_39-1] Rückerstattungspflicht <a id="art-39"></a>
 
-Die Beiträge des Kantons und der Gemeinden sind ganz oder teilweise zurückzuerstatten, wenn der mit öffentlichen Mitteln verbesserte Boden oder die baulichen Anlagen innert 20 Jahren seit der Schlusszahlung zweckentfremdet, mangelhaft bewirtschaftet oder unterhalten, oder gewinnbringend veräussert werden.
+Die Beiträge des Kantons und der Gemeinden sind ganz oder teilweise zurückzuerstatten, wenn der mit öffentlichen Mitteln verbesserte Boden oder die baulichen Anlagen innert 20 Jahren seit der Schlusszahlung zweckentfremdet, mangelhaft bewirtschaftet oder unterhalten, oder gewinnbringend veräussert werden. 13
 
 [^art_39-1]: Fassung vom 17. Oktober 2002 (GS 34.781), in Kraft seit 1. Januar 2003.
 
@@ -549,7 +573,7 @@ Die Zinszuschüsse werden gewährt an:
 
 a. natürliche Personen, die einen Landwirtschaftsbetrieb selber bearbeiten und persönlich leiten;
 
-b. juristische Personen, wenn die Inhaberinnen und Inhaber der Mehrheitsbeteiligung den Landwirtschaftsbetrieb selber bearbeiten und persönlich leiten. 14
+b. juristische Personen, wenn die Inhaberinnen und Inhaber der Mehrheitsbeteiligung den Landwirtschaftsbetrieb selber bearbeiten und persönlich leiten.
 
 ## E. Landwirtschaftliche Pacht
 
@@ -557,7 +581,9 @@ b. juristische Personen, wenn die Inhaberinnen und Inhaber der Mehrheitsbeteilig
 
 <sup>1</sup> Das Bundesgesetz vom 4. Oktober 1985[^art_44-1]  (LPG) über die landwirtschaftliche Pacht gilt auch für Rebgrundstücke von 10 Aren und mehr.
 
-<sup>2</sup> Nachkommen der Verpächterin oder des Verpächters eines landwirtschaftlichen Gewerbes, welche dieses selber bewirtschaften wollen und dafür geeignet sind, haben ein Vorpachtrecht.
+<sup>2</sup> Nachkommen der Verpächterin oder des Verpächters eines landwirtschaftlichen 14
+
+Gewerbes, welche dieses selber bewirtschaften wollen und dafür geeignet sind, haben ein Vorpachtrecht.
 
 <sup>3</sup> Das Vorpachtrecht bedarf der Anmerkung im Grundbuch.[^art_44-2]
 
@@ -584,7 +610,7 @@ b. juristische Personen, wenn die Inhaberinnen und Inhaber der Mehrheitsbeteilig
 
 <sup>4</sup> Der Kanton sowie die beauftragten Direktionen oder Dienststellen können Dritte zur Mitwirkung beim Vollzug des Gesetzes beiziehen und ihnen Aufgaben übertragen.
 
-<sup>5</sup> Der Regierungsrat bestellt die Investionshilfekommission. Diese ist zuständig für die Gewährung von Beiträgen an den landwirtschaftlichen Hochbau (§ 36), von Investitionskrediten und von Betriebshilfen (§ 41) und Zinszuschüssen (§ 43).[^art_46-1] 15
+<sup>5</sup> Der Regierungsrat bestellt die Investionshilfekommission. Diese ist zuständig für die Gewährung von Beiträgen an den landwirtschaftlichen Hochbau (§ 36), von Investitionskrediten und von Betriebshilfen (§ 41) und Zinszuschüssen (§ 43).[^art_46-1]
 
 [^art_46-1]: Ergänzung vom 17. Oktober 2002 (GS 34.781), in Kraft seit 1. Januar 2003.
 
@@ -594,7 +620,7 @@ b. juristische Personen, wenn die Inhaberinnen und Inhaber der Mehrheitsbeteilig
 
 <sup>2</sup> Er kann Bedingungen an die Gewährung von Beiträgen, Zinszuschüssen und Darlehen knüpfen.
 
-<sup>3</sup> Der Kanton erhebt für die in Anwendung dieses Gesetzes erbrachten Dienstleistungen und erlassenen Verfügungen in der Regel Gebühren.
+<sup>3</sup> Der Kanton erhebt für die in Anwendung dieses Gesetzes erbrachten Dienstleistungen und erlassenen Verfügungen in der Regel Gebühren. 15
 
 [^art_47-1]: Fassung vom 17. Oktober 2002 (GS 34.781), in Kraft seit 1. Januar 2003.
 
@@ -624,35 +650,34 @@ Wer durch unwahre oder unvollständige Angaben oder in anderer Weise die unrecht
 
 <sup>1</sup> Es werden aufgehoben:
 
-a. das Gesetz vom 6. September 1982[^art_51-1] über die Viehversicherung und die Tierseuchenkasse; 16
+a. das Gesetz vom 6. September 1982[^art_51-1] über die Viehversicherung und die Tierseuchenkasse;
 
 b. das Gesetz vom 8. Mai 1958[^art_51-2] betreffend die Einführung des Bundesgesetzes über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes (LG);
 
 c. das Kantonale Einführungsgesetz vom 9. Oktober 1952[^art_51-3] zum Bundesgesetz vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes;
 
-d. das Gesetz vom 2. September 1895[^art_51-4] betreffend Felderregulierungen und Anlegung von Feldwegen;
+d. das Gesetz vom 2. September 1895[^art_51-4] betreffend Felderregulierungen und Anlegung von Feldwegen; 16
 
-e. das Gesetz vom 24. Januar 1946[^art_51-5] über die Ergänzung des Gesetzes vom 2. September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen;
+e. das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes vom 2. September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen;
 
-f. das Gesetz vom 18. September 1895[^art_51-6] betreffend Förderung der Viehzucht;
+f. das Gesetz vom 18. September 1895[^art_51-5] betreffend Förderung der Viehzucht;
 
-g. das Gesetz vom 18. März 1929[^art_51-7] betreffend die Landwirtschaftliche Schule;
+g. das Gesetz vom 18. März 1929[^art_51-6] betreffend die Landwirtschaftliche Schule;
 
-h. das Gesetz vom 21. Mai 1953[^art_51-8] über die Beitragsleistung an Umbauten und Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und Sanierungsaktion).
+h. das Gesetz vom 21. Mai 1953[^art_51-7] über die Beitragsleistung an Umbauten und Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und Sanierungsaktion).
 
 <sup>2</sup> Leistungsverhältnisse, die gestützt auf den in Absatz 1 Buchstabe h genannten Erlass begründet wurden, behalten ihre Gültigkeit.
 
-<sup>3</sup> Im Gesetz vom 30. Mai 1911[^art_51-9] über die Einführung des Zivilgesetzbuches (EG ZGB) wird in § 29 Buchstabe a. das Wort "obligatorisch" gestrichen.
+<sup>3</sup> Im Gesetz vom 30. Mai 1911[^art_51-8] über die Einführung des Zivilgesetzbuches (EG ZGB) wird in § 29 Buchstabe a. das Wort "obligatorisch" gestrichen.
 
 [^art_51-1]: GS 28.245, SGS 355
 [^art_51-2]: GS 21.323, SGS 510
 [^art_51-3]: GS 20.507, SGS 512 (mit GS 31.395 am 26. Oktober 1993 gegenstandslos erklärt)
 [^art_51-4]: GS 14.326, SGS 515A
-[^art_51-5]: GS 19.363, SGS 515B
-[^art_51-6]: GS 14.310, SGS 516
-[^art_51-7]: GS 17.306, SGS 686
-[^art_51-8]: GS 20.620, SGS 843
-[^art_51-9]: GS 16.104, SGS 211
+[^art_51-5]: GS 14.310, SGS 516
+[^art_51-6]: GS 17.306, SGS 686
+[^art_51-7]: GS 20.620, SGS 843
+[^art_51-8]: GS 16.104, SGS 211
 
 ## I. Schlussbestimmungen
 
@@ -664,8 +689,16 @@ h. das Gesetz vom 21. Mai 1953[^art_51-8] über die Beitragsleistung an Umbauten
 
 ### § 53 Inkrafttreten <a id="art-53"></a>
 
-<sup>9</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes .
+<sup>6</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes . 17
+
+www.bl.ch/lex
 
 <sup>2</sup> GS 29.276, SGS 100
 
-<sup>9</sup> Vom Regierungsrat am 31. März 1998 auf den 1. Juli 1998 in Kraft gesetzt.
+<sup>1</sup> GS 19.63, SGS 562.2
+
+<sup>4</sup> GS 19.63, SGS 562.2
+
+<sup>1</sup> GS 19.363, SGS 515B
+
+<sup>6</sup> Vom Regierungsrat am 31. März 1998 auf den 1. Juli 1998 in Kraft gesetzt.

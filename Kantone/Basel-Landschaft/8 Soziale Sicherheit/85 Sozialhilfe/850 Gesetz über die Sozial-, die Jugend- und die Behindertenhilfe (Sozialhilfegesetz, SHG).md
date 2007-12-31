@@ -4,7 +4,7 @@ nr: "850"
 title: "Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe"
 short: "Sozialhilfegesetz, SHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/850"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2001-06-21"
 in_force_since: "2006-01-01"
@@ -47,7 +47,7 @@ e. die Hilfe an Kinder und Jugendliche sowie an behinderte Erwachsene.
 
 <sup>3</sup> Die Behindertenhilfe hat zur Aufgabe, die berufliche und soziale Eingliederung der Behinderten zu fördern.
 
-<sup>4</sup> Alle Massnahmen dieser Hilfen haben die Würde der Betroffenen zu respektieren.
+<sup>4</sup> Alle Massnahmen dieser Hilfen haben die Würde der Betroffenen zu respektieren. 2
 
 [^art_2-1]: Fassung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007.
 
@@ -326,17 +326,36 @@ b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in aner
 
 ### § 29 Behindertenhilfe <a id="art-29"></a>
 
-<sup>1</sup> Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und Betreuungskosten in anerkannten Heimen, sofern ihre finanzielle Leistungskraft nicht ausreicht.
+<sup>1</sup> Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und Betreuungskosten in anerkannten Heimen, sofern sie keine oder reduzierte Ergänzungsleistungen erhalten und ihre finanzielle Leistungskraft nicht ausreicht.[^art_29-1]
 
-<sup>2</sup> Er kann anerkannten Behindertenheimen und -einrichtungen Bau- und Betriebsbeiträge ausrichten.
+<sup>1</sup> <sup>bis</sup>  Er kann die Beiträge, die er wegen eines Einkünfte- oder Vermögenswerteverzichts auszurichten hat, bei den Begünstigten zurückfordern. Der zulässige Umfang der Rückforderung nimmt in demjenigen Mass ab, wie die Bundesgesetzgebung über die Ergänzungsleistungen die Abnahme der Anrechnung von verzichteten Einkünften und Vermögenswerten regelt.[^art_29-2]
 
-### § 30 Anerkennung <a id="art-30"></a>
+<sup>2</sup> Er kann an anerkannte Werkstätten, Wohnheime und Tagesstätten gemäss der Bundesgesetzgebung über die Institutionen zur Förderung der Eingliederung von invaliden Personen sowie an andere, anerkannte Behinderteneinrichtungen Planungs-, Bau- und Betriebsbeiträge ausrichten.[^art_29-3] 10
 
-<sup>1</sup> Die Anerkennung eines Heimes oder einer Einrichtung richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit.
+[^art_29-1]: Fassung vom 21. Juni 2007 (GS 36.271), in Kraft seit 1. Januar 2008.
+[^art_29-2]: Ergänzung vom 21. Juni 2007 (GS 36.371), in Kraft seit 1. Januar 2008.
+[^art_29-3]: Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
 
-<sup>2</sup> Die Anerkennung einer Pflegefamilie richtet sich nach einer abgestuften Fachlichkeit. Die Abstufungen sind massgebend für die Beitragshöhe.[^art_30-1] 10
+## Anerkennung im Bereich der Jugendhilfe[^anerkennung_im_bereich_der_jugendhilfe1-1]
 
-[^art_30-1]: Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007.
+[^anerkennung_im_bereich_der_jugendhilfe1-1]: Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
+
+### § 30 <a id="art-30"></a>
+
+<sup>1</sup> Die Anerkennung eines Wohnheimes für Kinder und Jugendliche richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit.[^art_30-1]
+
+<sup>2</sup> Die Anerkennung einer Pflegefamilie richtet sich nach einer abgestuften Fachlichkeit. Die Abstufungen sind massgebend für die Beitragshöhe.[^art_30-2]
+
+[^art_30-1]: Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
+[^art_30-2]: Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007.
+
+### § 30a[^art_30a-1] Anerkennung im Bereich der Behindertenhilfe <a id="art-30a"></a>
+
+<sup>1</sup> Die Anerkennung von Werkstätten, Wohnheimen und Tagesstätten für behinderte Erwachsene richtet sich nach der Bundesgesetzgebung über die Institutionen zur Förderung der Eingliederung von invaliden Personen.
+
+<sup>2</sup> Die Anerkennung anderer Einrichtungen für behinderte Erwachsene richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit.
+
+[^art_30a-1]: Ergänzung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
 
 ## H. Besondere Vollzugsbestimmungen
 
@@ -362,7 +381,9 @@ b. Kantonsbürgerinnen oder Kantonsbürger sind, die sich ausserhalb des Kantons
 
 ### § 32 Im Bereich der Unterstützung Asylsuchender <a id="art-32"></a>
 
-<sup>1</sup> Die Gemeinden betreuen und unterstützen die Personen, die der Asylgesetzgebung unterstehen und keine Aufenthaltsbewilligung haben (kurz: Asylsuchende). Dabei gilt die bundesrechtliche Asylgesetzgebung sowie die Verordnung gemäss Absatz 3.
+11
+
+Die Gemeinden betreuen und unterstützen die Personen, die der Asylgesetzgebung unterstehen und keine Aufenthaltsbewilligung haben (kurz: Asylsuchende). Dabei gilt die bundesrechtliche Asylgesetzgebung sowie die Verordnung gemäss Absatz 3.
 
 <sup>2</sup> Der Kanton
 
@@ -380,9 +401,7 @@ d. kann Erstaufnahmeheime führen.
 
 <sup>1</sup> Die Gemeinde des Unterstützungswohnsitzes vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund Leistungen Dritter.
 
-<sup>2</sup> Der Kanton vollzieht die Bestimmungen über die Rückerstattung von Unterstüt- 11
-
-zungen aufgrund wirtschaftlicher Verhältnisse sowie die Bestimmungen über die Verwandtenunterstützung.
+<sup>2</sup> Der Kanton vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund wirtschaftlicher Verhältnisse sowie die Bestimmungen über die Verwandtenunterstützung.
 
 <sup>3</sup> Er richtet die vereinnahmten Beträge nach Einbehalt einer Aufwandspauschale der Gemeinde des Unterstützungswohnsitzes aus. Die Aufwandspauschale für eine Rückerstattung aufgrund wirtschaftlicher Verhältnisse beträgt höchstens 5'000 Fr., diejenige für eine Verwandtenunterstützung höchstens 2'000 Fr.[^art_33-1]
 
@@ -402,7 +421,9 @@ zungen aufgrund wirtschaftlicher Verhältnisse sowie die Bestimmungen über die 
 
 ### § 36 Im Bereich der Jugendhilfe <a id="art-36"></a>
 
-<sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Jugendhilfe und trägt die damit zusammenhängenden Kosten. Vorbehalten bleibt Absatz 2.
+12
+
+Der Kanton vollzieht die Bestimmungen über die Jugendhilfe und trägt die damit zusammenhängenden Kosten. Vorbehalten bleibt Absatz 2.
 
 <sup>2</sup> Die Gemeinden vergüten dem Kanton die Kosten für die Jugendhilfe. Der einzelne Gemeindeanteil richtet sich nach der Finanzausgleichsgesetzgebung.[^art_36-1]
 
@@ -417,7 +438,7 @@ zungen aufgrund wirtschaftlicher Verhältnisse sowie die Bestimmungen über die 
 
 <sup>1</sup> Die Gemeinden bestellen eine besondere Behörde für den Vollzug der Gemeindeaufgaben dieses Gesetzes (kurz: Sozialhilfebehörde).
 
-<sup>2</sup> Die Gemeindeordnung bestimmt die Zahl der Mitglieder der Sozialhilfebehörde. Ein Mitglied muss dem Gemeinderat angehören. 12
+<sup>2</sup> Die Gemeindeordnung bestimmt die Zahl der Mitglieder der Sozialhilfebehörde. Ein Mitglied muss dem Gemeinderat angehören.
 
 ### § 38 Schweigepflicht <a id="art-38"></a>
 
@@ -443,7 +464,7 @@ Private, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen
 
 a. für das Einspracheverfahren zu Lasten der Gemeinde,
 
-b. für das Beschwerdeverfahren zu Lasten des Kantons.
+b. für das Beschwerdeverfahren zu Lasten des Kantons. 13
 
 [^rechtspflege-1]: GS 29.677, SGS 175
 
@@ -461,9 +482,9 @@ Die Gemeinden können privaten Sozialinstitutionen Beiträge ausrichten.
 
 ### § 42 Aufsicht, Fortbildung und Missbrauchsbekämpfung <a id="art-42"></a>
 
-<sup>1</sup> Der Kanton überprüft die Gemeinden hinsichtlich des ordnungsgemässen und angemessenen Vollzugs dieses Gesetzes und trifft gegebenenfalls die notwendigen Massnahmen. 13
+<sup>1</sup> Der Kanton überprüft die Gemeinden hinsichtlich des ordnungsgemässen und angemessenen Vollzugs dieses Gesetzes und trifft gegebenenfalls die notwendigen Massnahmen.
 
-Er sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem Vollzug dieses Gesetzes betraut sind.
+<sup>2</sup> Er sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem Vollzug dieses Gesetzes betraut sind.
 
 <sup>3</sup> Kanton und Gemeinden bekämpfen den Missbrauch von Sozialhilfe.
 
@@ -484,7 +505,9 @@ Das Einführungsgesetz vom 22. September 1994[^art_44-1] zu den Bundesgesetzen �
 
 ### § 45 Änderung des Einführungsgesetzes zur Krankenversicherung <a id="art-45"></a>
 
-Das Einführungsgesetz vom 25. März 1996[^art_45-1] zum Bundesgesetz über die Krankenversicherung wird wie folgt geändert: ...[^art_45-2]
+Das Einführungsgesetz vom 25. März 1996[^art_45-1] zum Bundesgesetz über die Kran- 14
+
+kenversicherung wird wie folgt geändert: ...[^art_45-2]
 
 [^art_45-1]: GS 32.474, SGS 362
 [^art_45-2]: GS 34.154
@@ -505,7 +528,7 @@ Das Gesetz vom 1. Dezember 1980[^art_47-1] über die Jugendstrafrechtspflege wir
 
 ### § 48 Änderung des Gemeindegesetzes <a id="art-48"></a>
 
-Das Gesetz vom 28. Mai 1970[^art_48-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_48-2] 14
+Das Gesetz vom 28. Mai 1970[^art_48-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_48-2]
 
 [^art_48-1]: GS 24.293, SGS 180
 [^art_48-2]: GS 34.155
@@ -521,37 +544,32 @@ Das Gesetz vom 7. Februar 1974[^art_49-1] über die Staats- und Gemeindesteuern 
 
 Es werden aufgehoben:
 
-a. das Gesetz vom 24. September 1951[^art_50-1] über die Kinder- und Erziehungsheime;
+<sup>10</sup> a. das Gesetz vom 24. September 1951 über die Kinder- und Erziehungsheime;
 
-b. das Gesetz vom 29. April 1965[^art_50-2] betreffend das Fürsorgewesen für Alkoholgefährdete;
+b. das Gesetz vom 29. April 1965[^art_50-1] betreffend das Fürsorgewesen für Alkoholgefährdete;
 
-c. das Dekret vom 27. September 1965 über das Fürsorgewesen für Alkohol-
+<sup>12</sup> c. das Dekret vom 27. September 1965 über das Fürsorgewesen für Alkoholgefährdete;
 
-<sup>5</sup>
+<sup>13</sup> d. das Fürsorgegesetz vom 6. Mai 1974 ;
 
-gefährdete;
+<sup>14</sup> e. das Fürsorgedekret vom 17. April 1975 ;
 
-<sup>6</sup> d. das Fürsorgegesetz vom 6. Mai 1974 ;
+<sup>15</sup> f. die Verordnung von 17. Oktober 1983 über die Bevorschussung von Alimenten; 15
 
-<sup>7</sup> e. das Fürsorgedekret vom 17. April 1975 ;
+g. die Verordnung vom 27. Mai 1997[^art_50-2] über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
 
-f. die Verordnung von 17. Oktober 1983[^art_50-3] über die Bevorschussung von Alimenten;
+h. §13 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973[^art_50-3] zur AHV und IV,
 
-<sup>9</sup> g. die Verordnung vom 27. Mai 1997 über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
+<sup>3</sup> i. § 16a Absatz 4 des Spitalgesetzes vom 24. Juni 1976 ;
 
-h. §13 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973[^art_50-4] zur AHV und IV,
+k. § 22 Satz 2 des Gesetzes vom 7. Januar 1980[^art_50-4] über die Erbschafts- und die Schenkungssteuer.
 
-<sup>11</sup> i. § 16a Absatz 4 des Spitalgesetzes vom 24. Juni 1976 ;
+[^art_50-1]: GS 23.164, SGS 852
+[^art_50-2]: GS 32.822, SGS 837.11
+[^art_50-3]: GS 25.130, SGS 833
+[^art_50-4]: GS 27.476, SGS 334
 
-k. § 22 Satz 2 des Gesetzes vom 7. Januar 1980[^art_50-5] über die Erbschafts- und die Schenkungssteuer.
-
-[^art_50-1]: GS 20.352, SGS 855
-[^art_50-2]: GS 23.164, SGS 852
-[^art_50-3]: GS 28.514, SGS 851.2
-[^art_50-4]: GS 25.130, SGS 833
-[^art_50-5]: GS 27.476, SGS 334
-
-### 13
+### 5
 
 #### § 51 Inkrafttreten <a id="art-51"></a>
 
@@ -559,11 +577,9 @@ Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes . Er kann ein gesta
 
 #### § 52 Evaluation der Bestimmungen über die Eingliederung unterstützungsberechtigter Personen <a id="art-52"></a>
 
-15
+<sup>1</sup> Die §§ 16 - 19 und 34 gelten nur während 7 Jahren seit In-Kraft-Treten der
 
-Die §§ 16 - 19 und 34 gelten nur während 7 Jahren seit In-Kraft-Treten der
-
-<sup>1</sup> [^art_52-1] Änderung vom 22. Juni 2006 .
+<sup>6</sup> [^art_52-1] Änderung vom 22. Juni 2006 .
 
 <sup>2</sup> Der Kanton prüft während der Geltungsdauer die Wirksamkeit dieser Bestimmungen.
 
@@ -574,16 +590,18 @@ Die §§ 16 - 19 und 34 gelten nur während 7 Jahren seit In-Kraft-Treten der
 
 <sup>1</sup> GS 29.276, SGS 100
 
-<sup>5</sup> GS 23.183, SGS 852.1
+<sup>10</sup> GS 20.352, SGS 855
 
-<sup>6</sup> GS 25.568, SGS 851
+<sup>12</sup> GS 23.183, SGS 852.1
 
-<sup>7</sup> GS 25.829, SGS 851.1
+<sup>13</sup> GS 25.568, SGS 851
 
-<sup>9</sup> GS 32.822, SGS 837.11
+<sup>14</sup> GS 25.829, SGS 851.1
 
-<sup>11</sup> GS 26.187, SGS 930
+<sup>15</sup> GS 28.514, SGS 851.2
 
-<sup>13</sup> Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
+<sup>3</sup> GS 26.187, SGS 930
 
-<sup>1</sup> In Kraft seit 1. Januar 2007.
+<sup>5</sup> Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
+
+<sup>6</sup> In Kraft seit 1. Januar 2007.

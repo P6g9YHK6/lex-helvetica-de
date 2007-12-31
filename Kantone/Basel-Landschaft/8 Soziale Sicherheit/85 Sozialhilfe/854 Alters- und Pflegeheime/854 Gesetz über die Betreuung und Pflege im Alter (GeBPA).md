@@ -4,17 +4,19 @@ nr: "854"
 title: "Gesetz über die Betreuung und Pflege im Alter"
 short: "GeBPA"
 link: "https://www.lexfind.ch/fe/de/tol/3412"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
+1
+
 # Gesetz über die Betreuung und Pflege im Alter (GeBPA)
 
 Vom 20. Oktober 2005
 
-GS 35.0828
+GS 35.0828 – Vademekum dieses Erlasses
 
 Der Landrat, gestützt auf § 63 Absatz 1, § 107 Absatz 2 und § 111 der Verfassung vom 17. Mai 1984[^preamble-1] des Kantons Basel-Landschaft, beschliesst:
 
@@ -22,11 +24,11 @@ Der Landrat, gestützt auf § 63 Absatz 1, § 107 Absatz 2 und § 111 der Verfas
 
 ## A. Allgemeine Bestimmungen
 
-### § 1 Zweck <a id="art-1"></a>
+### § 1[^art_1-1] Zweck <a id="art-1"></a>
 
-Dieses Gesetz – ergänzt durch das Spitexgesetz vom 19. September 1996[^art_1-1] – bezweckt die Sicherstellung einer bedarfsgerechten, wirtschaftlichen und qualitativ bestmöglichen Betreuung und Pflege alter Menschen, die Hilfe beanspruchen.
+Dieses Gesetz bezweckt die Sicherstellung einer bedarfsgerechten, wirtschaftlichen und qualitativ bestmöglichen Betreuung und Pflege alter Menschen, die Hilfe beanspruchen.
 
-[^art_1-1]: GS 32.799, SGS 903
+[^art_1-1]: Fassung vom 21. Juni 2007 (GS 36.272), in Kraft seit 1. Januar 2008.
 
 ### § 2 Persönlichkeitsschutz <a id="art-2"></a>
 
@@ -42,7 +44,7 @@ Dieses Gesetz – ergänzt durch das Spitexgesetz vom 19. September 1996[^art_1-
 
 <sup>3</sup> Der Kanton hat insbesondere folgende Aufgaben:
 
-a. Er stellt in den Kantonsspitälern und der Kantonalen Psychiatrischen Klinik die Behandlung von Einwohnerinnen und Einwohnern sicher, die einer besonderen Spitalbehandlung im Alter bedürfen; er stellt den psychogeriatrischen Konsiliardienst zugunsten und im Auftrag der Gemeinden sicher;
+a. Er stellt in den Kantonsspitälern und der Kantonalen Psychiatrischen Klinik die Behandlung von Einwohnerinnen und Einwohnern sicher, die einer besonderen Spitalbehandlung im Alter bedürfen; b. er stellt den psychogeriatrischen Konsiliardienst zugunsten und im Auftrag der Gemeinden sicher;
 
 c. er erhebt zuhanden insbesondere der Gemeinden die demografischen Grundlagen und erstellt fachliche Grundlagen für die Planung und die Bewirtschaftung der Alters- und Pflegeeinrichtungen;
 
@@ -78,9 +80,7 @@ e. sie regeln für alle stationären Alters- und Pflegeeinrichtungen gemeinsam d
 
 Die Gemeinden haben insbesondere folgende Aufgaben:
 
-a. Sie stehen für Auskünfte in Altersfragen zur Verfügung und stellen die diesbezügliche Information sicher; 3
-
-sie leisten bei Bedarf Beiträge an ihre Einwohnerinnen und Einwohner in den Alters- und Pflegeeinrichtungen der Pflegeheimliste[^art_5-1] sowie in weiteren anerkannten Einrichtungen (§ 26 Buchstabe b);
+a. Sie stehen für Auskünfte in Altersfragen zur Verfügung und stellen die diesbezügliche Information sicher; b. sie leisten bei Bedarf Beiträge an ihre Einwohnerinnen und Einwohner in den Alters- und Pflegeeinrichtungen der Pflegeheimliste[^art_5-1] sowie in weiteren anerkannten Einrichtungen (§ 26 Buchstabe b);
 
 c. sie leisten ihren Einwohnerinnen und Einwohnern bei Bedarf Beiträge an die Kosten der Betreuung in anderen Betreuungs- oder Pflegeeinrichtungen, soweit das Gemeinderecht das vorsieht;
 
@@ -90,7 +90,7 @@ e. sie beteiligen sich durch eine vom Verband Basellandschaftlicher Gemeinden be
 
 f. sie schulen die Auskunftspersonen für Altersfragen.
 
-[^art_5-1]: GS 32.345, SGS 854.13
+[^art_5-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
 
 ### § 6 Private, gemeinnützige Institutionen <a id="art-6"></a>
 
@@ -112,19 +112,23 @@ Werden private, gemeinnützige Institutionen mit einer in diesem Gesetz vorgeseh
 
 ### § 9 Direkte Rechnungsstellung und Zahlung <a id="art-9"></a>
 
-<sup>1</sup> Die Alters- und Pflegeheime sowie die ihnen gleichgestellten Leistungserbringer (kurz: stationäre Leistungserbringer) stellen für die Beiträge, die ihren Bewohnerinnen und Bewohnern an die Kosten des Aufenthalts, der Pflege und der Betreu- 4
+<sup>1</sup> Die Alters- und Pflegeheime sowie die ihnen gleichgestellten Leistungserbringer (kurz: stationäre Leistungserbringer) stellen für die Beiträge, die ihren Bewohnerinnen und Bewohnern an die Kosten des Aufenthalts, der Pflege und der Betreuung von der Gemeinde und den Krankenversicherungen zustehen, den Krankenversicherern und den Gemeinden je direkt Sammelrechnungen. 4
 
-ung von der Gemeinde und den Krankenversicherungen zustehen, den Krankenversicherern und den Gemeinden je direkt Sammelrechnungen.
+Krankenversicherer und Gemeinden bezahlen ihre Beiträge rechtsgültig direkt den stationären Leistungserbringern.
 
-<sup>2</sup> Krankenversicherer und Gemeinden bezahlen ihre Beiträge rechtsgültig direkt den stationären Leistungserbringern.
+### § 10[^art_10-1] Abtretung von Forderungen <a id="art-10"></a>
 
-### § 10 Abtretung von Forderungen <a id="art-10"></a>
+Werden die periodischen Rechnungen einer stationären Alters- und Pflegeeinrichtung trotz Mahnungen nicht beglichen, so kann diese verlangen, dass ihr Forderungen der Bewohnerin oder des Bewohners bis zum Umfang der Pensions- und Betreuungskosten abzüglich der Bei-träge der Sozialversicherungen abzutreten sind oder dass im Falle unabtretbarer Forderungen die Schuldnerin oder der Schuldner zur Auszahlung an den Leistungserbringer zu ermächtigen ist.
 
-Werden die periodischen Rechnungen des Leistungserbringers trotz Mahnungen nicht beglichen, so kann der Leistungserbringer verlangen, dass Forderungen der Bewohnerin oder des Bewohners von diesen bis zum Umfang der netto Pensions- und Betreuungekosten ihm abzutreten sind, oder dass im Falle unabtretbarer Forderungen die Schuldnerin oder der Schuldner zur Auszahlung an den Leistungserbringer zu ermächtigen ist.
+[^art_10-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
 
-### § 11 Hilfestellung durch die stationären Leistungserbringer <a id="art-11"></a>
+### § 11[^art_11-1] Hilfestellung durch die stationären Alters- und <a id="art-11"></a>
 
-Die stationären Leistungserbringer helfen bei der Geltendmachung der Beiträge, weisen dabei aber die beitragsbeanspruchenden Personen darauf hin, dass sie auf diese Hilfe verzichten können.
+[^art_11-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
+
+## Pflegeeinrichtungen
+
+Die stationären Alters- und Pflegeeinrichtungen helfen ihren Bewohnerinnen und Bewohnern bei der Geltendmachung der Beiträge der Sozialversicherungen und anderer Kostengaranten.
 
 ### § 12 Mitwirkungspflicht beitragsbeanspruchender Personen <a id="art-12"></a>
 
@@ -184,13 +188,11 @@ c. die Budget-, Rechnungs- und Tarifgenehmigung.
 
 ### § 17 Grundsatz <a id="art-17"></a>
 
-Der Kanton gewährt - sofern die nachfolgenden Voraussetzungen erfüllt sind - an die stationären Alters- und Pflegeeinrichtungen abgestufte Investitionsbeiträge.
+Der Kanton gewährt - sofern die nachfolgenden Voraussetzungen erfüllt sind - an die stationären Alters- und Pflegeeinrichtungen abgestufte Investitionsbeiträge. 6
 
 ### § 18 Voraussetzungen <a id="art-18"></a>
 
-6
-
-Beitragsberechtigt sind stationäre Alters- und Pflegeeinrichtungen, wenn sie:
+<sup>1</sup> Beitragsberechtigt sind stationäre Alters- und Pflegeeinrichtungen, wenn sie:
 
 a. einem von einer oder von mehreren Gemeinden anerkannten Bedarf entsprechen und zeitgemäss und zweckmässig sind,
 
@@ -228,7 +230,7 @@ c. 30'000 Fr. pro neu geschaffenem Bett in einer bestehenden, einem Alters- und 
 
 Für Nachtstrukturen wird in Alters- und Pflegeheimen in Verbindung mit Tagesstrukturen pro Bett der entsprechende Investitionsbeitrag gewährt; für Tagesstrukturen in Verbindung mit Nachtstrukturen wird ein vom Regierungsrat festzulegender Beitrag pro[^art_20-1] m gewährt.
 
-[^art_20-1]: GS 35.840
+[^art_20-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
 
 ### § 21 Verfahren <a id="art-21"></a>
 
@@ -248,7 +250,7 @@ Für Nachtstrukturen wird in Alters- und Pflegeheimen in Verbindung mit Tagesstr
 
 ### § 23 Verzinsung der Investitionsbeiträge <a id="art-23"></a>
 
-<sup>1</sup> Heimbewohnerinnen und -bewohner, die einen vom Kanton subventionierten Pflegeplatz beanspruchen und die zeitlichen Voraussetzungen gemäss § 31 für die individuellen Gemeindebeiträge nicht erfüllen, haben bis zu deren Erfüllung den auf ihren Pflegeplatz entfallenden Betrag pauschal zu Gunsten des Kantons zu verzinsen.
+<sup>1</sup> Heimbewohnerinnen und Heimbewohner, die einen vom Kanton subventionierten Pflegeplatz beanspruchen und zwischen der Vollendung des 20. Lebensjahres und dem Heimeintritt nicht mindestens fünf Jahre im Kanton Wohnsitz hatten, haben bis zur Erfüllung dieser Frist den auf ihren Pflegeplatz entfallenden Betrag pauschal zu Gunsten des Kantons zu verzinsen.[^art_23-1]
 
 <sup>2</sup> Der Regierungsrat legt die Pauschale fest.
 
@@ -256,151 +258,61 @@ Für Nachtstrukturen wird in Alters- und Pflegeheimen in Verbindung mit Tagesstr
 
 <sup>4</sup> Die Gemeinden können in den Leistungsvereinbarungen für allfällige Gemeindeinvestitionsbeiträge dieselbe Regelung zu Gunsten der Gemeinden vorsehen.
 
+[^art_23-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
+
 ## III. Tarife
 
 ### § 24 Kostendeckende Heim-Tarife <a id="art-24"></a>
 
-8
+<sup>1</sup> Die nicht kantonalen Alters- und Pflegeeinrichtungen, die in der Pflegeheimliste 8
 
-Die nicht kantonalen Alters- und Pflegeeinrichtungen, die in der Pflegeheimliste aufgeführt sind, erheben zur Deckung ihrer Pensions-, Betreuungs- und Pflegekosten kostendeckende Tarife.
+aufgeführt sind, erheben zur Deckung ihrer Pensions-, Betreuungs- und Pflegekosten kostendeckende Tarife.
 
-<sup>2</sup> Für die Berechnung der Gemeindebeiträge nach Abschnitt IV gelten folgende Relationen: Die Pensionskosten ergeben sich aus den Gesamtkosten, vermindert um die Betreuungs- und Pflegekosten; die Betreuungskosten ergeben sich aus den Gesamtkosten, vermindert um die Pensionskosten und den Betrag, welchen die Krankenversicherer als Pflichtleistungen an die stationäre Pflege leisten (Pflegekosten).
+<sup>2</sup> …[^art_24-1]
 
 <sup>3</sup> Die Tarife sind für mindestens ein Kalenderjahr festzulegen.
 
 <sup>4</sup> In den Pensionskosten ist der Finanzierungsbedarf für künftige Umbauten, Renovationen und Ersatzanschaffungen von Mobiliar vorzusehen.
 
+[^art_24-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
+
 ### § 25 Abstufungen <a id="art-25"></a>
 
 Die Pflegekosten werden nach den bundesrechtlichen Vorschriften, die für die Leistungen der Krankenversicherer Geltung haben, abgestuft. Für die Abstufung der Betreuungskosten ist diese Abstufung der Pflegekosten massgebend.
 
-## IV. Beiträge der Gemeinden an die Pensions- und Betreuungskosten / Aufnahmeregeln
+## IV. Beiträge der Gemeinden an die Pensions- und Betreuungskosten[^iv_beiträge_der_gemeinden_an_die_pension-1]
 
-### § 26 Beitragsgrundsatz <a id="art-26"></a>
+[^iv_beiträge_der_gemeinden_an_die_pension-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
 
-Die Gemeinden leisten auf Antrag subsidiär Pensions- und Betreuungskostenbeiträge an im AHV-Alter stehende
+### §§ 26 – 37[^art_26-1] <a id="art-26"></a> <a id="art-27"></a> <a id="art-28"></a> <a id="art-29"></a> <a id="art-30"></a> <a id="art-31"></a> <a id="art-32"></a> <a id="art-33"></a> <a id="art-34"></a> <a id="art-35"></a> <a id="art-36"></a> <a id="art-37"></a>
 
-a. Bewohner und Bewohnerinnen von Alters- und Pflegeheimen der Pflegeheimliste des Kantons, und
+[^art_26-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
 
-b. an nicht mehr spitalbedürftige Patientinnen und Patienten, die in kantonalen oder in vertraglich gesicherten ausserkantonalen Pflegebetten betreut werden,
+### § 38[^art_38-1] Gemeindebeiträge <a id="art-38"></a>
 
-wenn diese wegen ungenügender finanzieller Leistungskraft nicht in der Lage sind, die Pensionskosten und die Betreuungskosten selber zu tragen.
+<sup>1</sup> Die Gemeinden richten Bewohnerinnen und Bewohnern, die keine oder reduzierte Ergänzungsleistungen erhalten und deren finanzielle Leistungskraft nicht ausreicht, Beiträge zur Deckung der Heimkosten aus. Zuständig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner vor dem Heimeintritt Wohnsitz gehabt hat.
 
-### § 27 Pensionskostenbeitrag <a id="art-27"></a>
+<sup>2</sup> Sie können die Beiträge, die sie wegen eines Einkünfte- oder Vermögenswerteverzichts auszurichten haben, bei den Begünstigten zurückfordern. Der zulässige Umfang der Rückforderung nimmt in demjenigen Mass ab, wie die Bundesgesetzgebung über die Ergänzungsleistungen die Abnahme der Anrechnung von verzichteten Einkünften und Vermögenswerten regelt. Für nicht zurückerhaltene Beiträge hat die Gemeinde eine Forderung gegenüber dem Nachlass.
 
-Der von den Gemeinden subsidiär ausgerichtete Pensionskostenbeitrag ist die volle Deckung der Finanzierungslücke zwischen den individuellen Pensionskosten und den Leistungen, die von den Einzelnen nach Massgabe ihrer finanziellen Leistungskraft zu erbringen sind.
-
-### § 28 Der Betreuungskostenbeitrag <a id="art-28"></a>
-
-9
-
-Der von den Gemeinden subsidiär ausgerichtete Betreuungskostenbeitrag ist die volle Deckung der Finanzierungslücke zwischen den individuellen Betreuungskosten und den Leistungen, die von den Einzelnen nach Massgabe ihrer finanziellen Leistungskraft zu erbringen sind.
-
-### § 29 Berechnung der finanziellen Leistungskraft <a id="art-29"></a>
-
-<sup>1</sup> Für die Ermittlung der finanziellen Leistungskraft der Antragstellenden gelten die Regeln der Berechnung der Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, mit Ausnahme der Regeln bei Vermögensverzicht (Schenkungen).
-
-<sup>2</sup> Für alle Antragstellenden ist eine Verfügung über die Ergänzungsleistung einzuholen. Diese ist für die Ermittlung der finanziellen Leistungskraft unter Vorbehalt von Absatz 3 und Absatz 4 sowie von § 30 massgebend.
-
-<sup>3</sup> Es gilt abweichend zur Verfügung über die Ergänzungsleistung:
-
-a. ein Vermögensfreibetrag pro Person oder pro Ehegatte von 50'000 Franken;
-
-b. vormals selbstbewohnte Liegenschaften mit Grundeigentum werden zum halben Verkehrswert eingesetzt.
-
-c. vormals selbstbewirtschaftete Landwirtschaftsbetriebe, die aus Anlass des Eintrittes in eine stationäre Alters- und Pflegeeinrichtung als Gewerbe verpachtet werden, werden zum Ertragswert eingesetzt.
-
-<sup>4</sup> Bei Konkubinatspaaren, die seit mindestens fünf Jahren in einer eheähnlichen Verbindung leben, werden Einkommen und Vermögen beider Personen berücksichtigt.
-
-### § 30 Schenkungen (Vermögensverzicht) <a id="art-30"></a>
-
-<sup>1</sup> Gemachte Schenkungen oder Vermögensverzichte sind 10 Kalenderjahre ab dem Schenkungsjahr wie folgt zum Vermögen und zum Einkommen hinzuzurechnen:
-
-a. Der Wert einer Schenkung reduziert sich bis zum Jahr vor dem Heimeintritt jährlich linear um 10% und ergibt so den anrechenbaren Schenkungswert.
-
-b. Der anrechenbare Schenkungswert wird nach dem Heimeintritt während 5 Jahren zum Gesamtvermögen hinzugerechnet; zum Einkommen wird für die gleiche Dauer jährlich ein Prozentsatz des anrechenbaren Schenkungswertes addiert. Der Prozentsatz richtet sich nach dem Vergütungszins für die Staatssteuer, wie er vom Regierungsrat festgelegt wird.
-
-### § 31 Zeitliche Voraussetzungen <a id="art-31"></a>
-
-<sup>1</sup> Beitragsberechtigt bei ungenügender finanzieller Leistungskraft sind unter Vorbehalt von § 32 Absatz 2 Personen, die 10
-
-a. unmittelbar vor dem Eintritt in eine Alters- und Pflegeeinrichtung gemäss § 26 Buchstaben a und b während 5 Jahren ununterbrochen Wohnsitz im Kanton hatten, oder
-
-b. die früher, jedoch nach Vollendung des 20. Lebensjahres, während fünf Jahren Wohnsitz im Kanton hatten.
-
-<sup>2</sup> Die zeitlichen Voraussetzungen gemäss Absatz 1 Buchstaben a und b können kombiniert werden; der Mangel einer beim Eintritt in die Alters- und Pflegeeinrichtung nicht erfüllten Wohnsitzdauer wird durch einen entsprechend gleichlangen, beitragslosen Aufenthalt in der Alters- und Pflegeeinrichtung behoben.
-
-<sup>3</sup> Die zeitliche Voraussetzung kann aber auch in Einzelfällen von der beitragspflichtigen Gemeinde verkürzt werden, wenn die Person eine persönliche Beziehung zum Einzugsgebiet der Gemeinde geltend machen kann.
-
-### § 32 Aufnahmeregeln <a id="art-32"></a>
-
-<sup>1</sup> Personen, deren Beitragsberechtigung hinsichtlich der zeitlichen Voraussetzung schwergewichtig aufgrund von § 31 Absatz 1 Buchstabe a gegeben ist, haben die freie Wahl unter den Alters- und Pflegeeinrichtungen gemäss § 26 Buchstaben a und b, die Aufnahmekapazität vorausgesetzt.
-
-<sup>2</sup> Personen, deren Beitragsberechtigung hinsichtlich der zeitlichen Voraussetzung schwergewichtig aufgrund von § 31 Absatz 1 Buchstabe b gegeben ist, haben in die Alters- und Pflegeeinrichtung der Gemeinde einzutreten, die gemäss § 35 beitragspflichtig ist, anderenfalls entfällt diese Beitragsberechtigung. Ist ein Eintritt aus Kapazitätsgründen ausgeschlossen, und ist eine finanziell gesicherte Platzierung in einer Alters- und Pflegeeinrichtung am ausserkantonalen Wohnort erwiesenermassen nicht möglich, so verfügt die beitragspflichtige Gemeinde einen Beitrag für eine andere Alters- und Pflegeeinrichtung im Kanton.
-
-<sup>3</sup> Für die Aufnahme nach Absatz 2 hat das Heim vorgängig einer Aufnahmezusage einen Entscheid der Gemeinde mit einem Kostengutsprachegesuch
-
-herbeizuführen.
-
-### § 33 Vorübergehend Aufgenommene <a id="art-33"></a>
-
-<sup>1</sup> Pflegebedürftige, die vorübergehend, aber mindestens 15 Tage ein Entlastungs- oder Notfallbett belegen, erhalten bei rechtzeitigem Antrag ab dem ersten Tag die Gemeindebeiträge, sofern alle vorstehenden Voraussetzungen erfüllt sind.
-
-<sup>2</sup> Über Ausnahmen bei kürzeren Aufenthalten entscheidet die beitragspflichtige Gemeinde.
-
-### § 34 Besondere Berechnungsgrundsätze <a id="art-34"></a>
-
-<sup>1</sup> Bei der Berechnung der Gemeindebeiträge und für die Rechnungsstellung an Selbstzahler für die Betten der Alters- und Pflegeeinrichtungen gemäss § 19 und gemäss § 26 Buchstabe b ist stets von den Pensionskosten und den Betreuungs- 11
-
-kosten des Alters- und Pflegeheimes der zuständigen Gemeinde auszugehen.
-
-<sup>2</sup> Ergeben sich aus der Vorschrift von Absatz 1 Mehrkosten, so hat diese die Gemeinde zu übernehmen, jedoch nur so lange, als im Heim der zuständigen Gemeinde kein Bett zur Verfügung steht.
-
-<sup>3</sup> Ergeben sich gemäss Absatz 1 Minderkosten, reduziert sich der Gemeindebeitrag entsprechend.
-
-### § 35 Beitragspflichtige Gemeinde <a id="art-35"></a>
-
-Beitragspflichtig ist - und bleibt - die Gemeinde, in welcher der Bewohner und die Bewohnerin seine oder ihre zeitliche Voraussetzung gemäss § 31 erfüllt hat. Dabei gelten unter Vorbehalt von § 36 folgende Regeln:
-
-a. Es wird immer vom Wohnsitz oder von den Wohnsitzen vor dem Heimeintritt ausgegangen, die dem Eintritt in die Alters- und Pflegeeinrichtung zeitlich am nächsten liegen.
-
-b. Bei mehreren Wohnsitzen innerhalb der für die zeitliche Voraussetzung massgebenden 5 Jahre ist die Gemeinde mit der längeren Wohnsitzdauer innerhalb der Karenzfrist beitragspflichtig. Dies gilt auch, wenn die zeitlichen Voraussetzungen nach § 31 Absatz 2 kombiniert zur Anwendung kommen, oder wenn die zeitliche Voraussetzung erst mit dem Aufenthalt in der Alters- und Pflegeeinrichtung erfüllt wird.
-
-### § 36 Sonderregeln in der kommunalen Beitragspflicht <a id="art-36"></a>
-
-<sup>1</sup> Für die Personen in kantonalen und ausserkantonalen, vertraglich gesicherten Leistungserbringern (§ 26 Buchstabe b) gilt als Ausnahme von den Regeln gemäss § 35 Buchstabe b (beitragspflichtige Gemeinde bei mehreren Gemeinden): die Erfüllung der zeitlichen Voraussetzung durch den Aufenthalt geht immer zulasten der Gemeinde, in welcher bereits ein Teil der Karenzfrist erfüllt wurde. Fehlt dieser Teil gänzlich, so wird bei Leistungserbringern im Kanton die Standortgemeinde nach fünf Jahren leistungspflichtig; bei den ausserkantonalen, vertraglich gesicherten Leistungserbringern entfällt jedoch die Beitragsleistung mangels jeglicher Wohnsitzvoraussetzungen.
-
-<sup>2</sup> Bei Wohnsitz in einer durch Subventionen der öffentlichen Hand verbilligten Alterssiedlung werden die der Standortgemeinde der Alterssiedlung für eine Beitragspflicht anzurechnenden Jahre halbiert.
-
-### § 37 Aufteilung des Gemeindebeitrages zwischen den Gemeinden <a id="art-37"></a>
-
-<sup>1</sup> Sind zwei oder mehrere Gemeinden unterschiedlicher Grösse Trägerinnen eines Heimes, werden die Gemeindebeiträge für ihre beitragsberechtigten Personen von allen beteiligten Gemeinden gemeinsam nach Massgabe ihrer Einwohnerzahl getragen.
-
-<sup>2</sup> Sind die Beitragsgemeinden in etwa gleich gross, so trägt jede Gemeinde die Gemeindebeiträge der eigenen beitragsberechtigten Personen, so wie bei der 12
-
-Einzelgemeinde als Heimträgerin.
-
-### § 38 Gemeindebeitrag bei Vermögensverzicht <a id="art-38"></a>
-
-<sup>1</sup> Kann eine Bewohnerin oder ein Bewohner als Folge eines Vermögensverzichtes die Heimrechnung - berechnet unter Anrechnung des Vermögensverzichtes - nicht mehr voll begleichen, so ist die Schliessung dieser Finanzierungslücke auf der Basis einer Vereinbarung der Gemeinde mit der Schenkerin oder dem Schenker und mit den Beschenkten anzustreben.
-
-<sup>2</sup> Weigern sich die Beschenkten, die Schenkerin oder den Schenker im erforderlichen Ausmass finanziell mitzutragen, so wird der Gemeindebeitrag ohne Berücksichtigung des anrechenbaren Vermögensverzichtes geleistet und anschliessend durch die Gemeinde von den Beschenkten im Verhältnis zu ihrer Schenkungssumme per Verfügung eingefordert.
-
-<sup>3</sup> Die Gemeinde hat für so nicht zurückerhaltene Gemeindebeiträge eine Forderung an den Nachlass.
+[^art_38-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
 
 ### § 39 Rückerstattungen <a id="art-39"></a>
 
 <sup>1</sup> Widerrechtlich bezogene Gemeindebeiträge sind samt Zinsen von den Empfängerinnen und den Empfängern oder deren Erben zurückzuerstatten.
 
-<sup>2</sup> Zurückzuerstatten sind ferner Gemeindebeiträge, die ohne Berücksichtigung nachträglich ausgerichteter Leistungen wie beispielsweise Ergänzungsleistungen, Hilflosenentschädigungen und Pflegeleistungen der Krankenversicherung oder Privatversicherung bereits geleistet wurden.
+<sup>2</sup> Zurückzuerstatten sind ferner Gemeindebeiträge, die ohne Berücksichtigung nachträglich ausgerichteter Leistungen wie beispielsweise Ergänzungsleistungen, Hilflosenentschädigungen und Pflegeleistungen der Krankenversicherung oder Privatversicherung bereits geleistet wurden. 9
 
-<sup>3</sup> Die Rückerstattung wird von der beitragspflichtigen Gemeinde bzw. den Beitragsgemeinden verfügt.
+Die Rückerstattung wird von der beitragspflichtigen Gemeinde verfügt.[^art_39-1]
 
-## C. Verfahrens- und Strafbestimmungen
+[^art_39-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
 
-### § 40 Verwaltungsverfahren <a id="art-40"></a>
+## C. ...[^c_2-1]
 
-Gegen Verfügungen der Gemeinden kann Einsprache erhoben werden.
+[^c_2-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
+
+### § 40[^art_40-1] <a id="art-40"></a>
+
+[^art_40-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
 
 ### § 41 Strafen <a id="art-41"></a>
 
@@ -412,25 +324,17 @@ Gegen Verfügungen der Gemeinden kann Einsprache erhoben werden.
 
 ## D. Schlussbestimmungen
 
-13
-
 ### § 42 Übergangsrecht <a id="art-42"></a>
 
 <sup>1</sup> Der Regierungsrat regelt nach Anhören der Gemeinden den Übergang der Berechnung der finanziellen Leistungskraft und der Gemeindebeiträge von der Direktion auf die Gemeinden. Er sorgt für eine Instruktion des kommunalen Fachpersonals durch das kantonale Fachpersonal.
 
 <sup>2</sup> Die Investitionsbeiträge des Kantons werden für die Dauer von 5 Jahren ab Inkrafttreten dieses Gesetzes wahlweise auf Wunsch des Heimträgers nach diesem Gesetz oder aber nach den bisher geltenden Bestimmungen der §§ 3-5
 
-<sup>1</sup> des Alters- und Pflegeheimdekretes vom 19. Februar 1990 gewährt.
+<sup>4</sup> des Alters- und Pflegeheimdekretes vom 19. Februar 1990 gewährt.
 
-### § 43 Beiträge an Personen, die nicht im AHV-Alter stehen <a id="art-43"></a>
+### § 43[^art_43-1] <a id="art-43"></a>
 
-Die Gemeinden leisten nach den Bestimmungen von § 26 - § 39 auf Antrag subsidiär Pensions- und Betreuungskostenbeiträge an invalide Personen, die nicht im AHV-Alter stehen und die zum Zeitpunkt des Inkrafttretens dieses Gesetzes
-
-a. als Bewohner und Bewohnerinnen in Alters- und Pflegeheimen der Pflegeheimliste des Kantons, und
-
-b. als nicht mehr spitalbedürftige Patientinnen und Patienten in kantonalen oder in vertraglich gesicherten ausserkantonalen Pflegebetten betreut werden,
-
-wenn diese wegen ungenügender finanzieller Leistungskraft nicht in der Lage sind, die Pensionskosten und die Betreuungskosten selber zu tragen.
+[^art_43-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
 
 ### § 44 Änderung des Spitexgesetzes <a id="art-44"></a>
 
@@ -441,7 +345,7 @@ Das Spitexgesetz vom 19. September 1996[^art_44-1] wird wie folgt geändert: ...
 
 ### § 45 Änderung des Spitalgesetzes <a id="art-45"></a>
 
-Das Spitalgesetz vom 24. Juni 1976[^art_45-1] wird wie folgt geändert: ...[^art_45-2]
+Das Spitalgesetz vom 24. Juni 1976[^art_45-1] wird wie folgt geändert: ...[^art_45-2] 10
 
 [^art_45-1]: GS 26.187, SGS 930
 [^art_45-2]: GS 35.840
@@ -455,16 +359,38 @@ Das Gesetz vom 7. Februar 1974[^art_46-1] über die Staats- und Gemeindesteuern 
 
 ### § 47 Aufhebung bisherigen Rechts <a id="art-47"></a>
 
-14
-
 Das Alters- und Pflegeheimdekret vom 19. Februar 1990[^art_47-1] wird aufgehoben.
 
 [^art_47-1]: GS 30.250, SGS 854.1
 
-### 2
+### 4
 
 #### § 48 Inkrafttreten <a id="art-48"></a>
 
 Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
 
-<sup>2</sup> Vom Regierungsrat am 13. Dezember 2005 auf den 1. Januar 2006 in Kraft gesetzt.
+## Vademekum
+
+## Erlasstitel Gesetz über die Betreuung und Pflege im Alter (GeBPA)
+
+SGS-Nr. 854
+
+GS-Nr. 35.828
+
+Erlassdatum 20. Oktober 2005 (LRV 2004-164)
+
+In Kraft seit 1. Januar 2006
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 21.06.2007 | 36.272 | 01.01.2008 | LRV 2007-021 |
+
+<sup>1</sup> GS 32.345, SGS 854.13
+
+<sup>4</sup> Vom Regierungsrat am 13. Dezember 2005 auf den 1. Januar 2006 in Kraft gesetzt.

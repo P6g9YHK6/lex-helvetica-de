@@ -4,12 +4,14 @@ nr: "310"
 title: "Finanzhaushaltsgesetz"
 short: "FHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/310"
-version_date: "2007-10-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2017-06-01"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
+
+1
 
 # Finanzhaushaltsgesetz
 
@@ -92,7 +94,7 @@ e. die Folge eines Beschlusses des für die Ausgabenbewilligung zuständigen Org
 
 a. rechtliche Grundlage;
 
-b. Nachweis eines öffentlichen Interesses an der Aufgabenerfüllung; Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann;
+b. Nachweis eines öffentlichen Interesses an der Aufgabenerfüllung; c. Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann;
 
 d. Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsempfänger;
 
@@ -473,10 +475,61 @@ d. einen Überblick über die voraussichtliche Mittelbeschaffung.
 
 <sup>5</sup> Werden für verwaltungsinterne Betriebe separate Verwaltungsrechnungen geführt oder Bestandesrechnungen ausgewiesen, sind diese in der Rechnung des allgemeinen Staatshaushaltes zu konsolidieren.[^art_33-4]
 
+bis [^art_33-5]
+
 [^art_33-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 [^art_33-2]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 [^art_33-3]: Aufgehoben am 20. Mai 1996 (GS 32.569), mit Wirkung ab 1. Januar 1997.
 [^art_33-4]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^art_33-5]: Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Janaur 2008.
+
+## D . Zahlungsverkehr zwischen dem Kanton und den Gemeinden
+
+### § 33b[^art_33b-1] Geltungsbereich <a id="art-33b"></a>
+
+<sup>1</sup> Die §§ 33c - 33f gelten für den Zahlungsverkehr zwischen dem Kanton und den Einwohnergemeinden im Bereich unübertragbarer Aufgaben (kurz: allgemeiner Zahlungsverkehr).
+
+<sup>2</sup> Sie gelten nicht für Zahlungen zur Abgeltung übertragener Aufgaben wie Steuerveranlagung, Steuerbezug oder Gemeindepolizei.
+
+[^art_33b-1]: Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Janaur 2008.
+
+### § 33c[^art_33c-1] Konto <a id="art-33c"></a>
+
+<sup>1</sup> Jede Einwohnergemeinde unterhält auf eigene Kosten ein Konto bei der Basellandschaftlichen Kantonalbank für die Abwicklung des allgemeinen Zahlungsverkehrs zwischen ihr und dem Kanton (kurz: Zahlungsverkehrskonto).
+
+<sup>2</sup> Der Kanton hat das Recht, das Zahlungsverkehrskonto zu belasten.
+
+[^art_33c-1]: Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Janaur 2008.
+
+### § 33d[^art_33d-1] Zahlungen <a id="art-33d"></a>
+
+<sup>1</sup> Der Kanton leistet seine Zahlungen an die Einwohnergemeinden durch Gutschrift auf das Zahlungsverkehrskonto.
+
+<sup>2</sup> Der Kanton vereinnahmt die Zahlungen der Einwohnergemeinden an den 13
+
+Kanton durch Belastung des Zahlungsverkehrskontos.
+
+[^art_33d-1]: Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Janaur 2008.
+
+### § 33e[^art_33e-1] Verfügung, Anzeige, Überblick <a id="art-33e"></a>
+
+<sup>1</sup> Der Kanton zeigt den Einwohnergemeinden einmalige sowie jährlich einmalige Belastungen 30 Tage vorher durch Verfügung an.
+
+<sup>2</sup> Er zeigt die übrigen wiederkehrenden Belastungen den betroffenen Einwohnergemeinden nachvollziehbar dargestellt an.
+
+<sup>3</sup> Er übermittelt den Einwohnergemeinden sowie der Kantonalbank zu Beginn des Jahres einen Überblick über die geplanten Zeitpunkte und die ungefähren Gesamthöhen der Gutschriften und Belastungen auf den Zahlungsverkehrskonten.
+
+[^art_33e-1]: Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Janaur 2008.
+
+### § 33f[^art_33f-1] Widerspruch <a id="art-33f"></a>
+
+<sup>1</sup> Jede Einwohnergemeinde kann gegen eine Belastung des Zahlungsverkehrskontos innerhalb von 30 Tagen schriftlich Widerspruch bei der Kantonalbank erheben.
+
+<sup>2</sup> Erhebt eine Einwohnergemeinde Widerspruch, macht die Kantonalbank die Belastung rückgängig und teilt dies dem Kanton mit.
+
+<sup>3</sup> Erachtet der Kanton den Widerspruch als unbegründet, erlässt er gegenüber der Einwohnergemeinde nach erfolglosem Einigungsversuch eine anfechtbare Verfügung. Ist bereits eine Verfügung ergangen und in Rechtskraft erwachsen, setzt der Kanton die Forderung in Betreibung.
+
+[^art_33f-1]: Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Janaur 2008.
 
 ## E. Organe und Kompetenzen
 
@@ -496,13 +549,15 @@ e. die Genehmigung der Abrechnung der Verpflichtungskredite;
 
 f. die Zuordnung der Vermögenswerte zum Finanz- oder Verwaltungsvermögen entsprechend ihrer Zweckbestimmung (Widmung und Entwidmung).
 
-<sup>2</sup> [^art_34-1]  Folgende Beschlüsse des Landrates bedürfen der Zustimmung der Mehrheit aller Mitglieder:
+<sup>2</sup> [^art_34-1]  Folgende Beschlüsse des Landrates bedürfen der Zustimmung der Mehrheit 14
+
+aller Mitglieder:
 
 a. Beschlüsse über neue oder zusätzliche einmalige Ausgaben von mehr als 2'000'000 Fr.;
 
 b. Beschlüsse über neue oder zusätzliche jährlich wiederkehrende Ausgaben von mehr als 500'000 Fr.;
 
-c. Beschlüsse, die eine jährlich wiederkehrende Einnahmenminderung von mehr als 500'000 Fr. zu Folge haben. 13
+c. Beschlüsse, die eine jährlich wiederkehrende Einnahmenminderung von mehr als 500'000 Fr. zu Folge haben.
 
 [^art_34-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
@@ -522,15 +577,17 @@ e. die Zweckänderung von Verwaltungsvermögen, sofern damit keine bedeutenden b
 
 f. die Aufnahme von Staatsanleihen im Rahmen von Finanzplan und Voranschlag;
 
-...[^art_35-1] g.
+g. ...[^art_35-1]
 
 h.[^art_35-2] die Abgabe von Baurechten.
 
-<sup>2</sup> Der Regierungsrat kann seine Befugnisse von Absatz 1 Buchstabe f ganz oder teilweise der Finanz- und Kirchendirektion übertragen.[^art_35-3]
+i.[^art_35-3] den endgültigen Abschluss von Programm- und Leistungsvereinbarungen mit den zuständigen Bundesstellen.
+
+<sup>2</sup> Der Regierungsrat kann seine Befugnisse von Absatz 1 Buchstabe f ganz oder teilweise der Finanz- und Kirchendirektion übertragen.[^art_35-4]
 
 <sup>3</sup> Der Regierungsrat regelt die Organisation der Finanzverwaltung und den Anweisungs- und Zahlungsverkehr. Die Funktionen des Anweisungsberechtigten und des mit der Zahlung Beauftragten sind voneinander zu trennen.
 
-<sup>4</sup> [^art_35-4] Der Regierungsrat gibt in finanzwirksamen Vorlagen an:
+<sup>4</sup> [^art_35-5] Der Regierungsrat gibt in finanzwirksamen Vorlagen an:
 
 a. die Mehrausgaben oder die Mindereinahmen bzw. die Minderausgaben oder die Mehreinnahmen,
 
@@ -538,12 +595,13 @@ b. die unmittelbaren und mittelbaren Folgekosten bzw. Einsparungen,
 
 c. die Finanzierungsart im Falle von Ausgaben,
 
-d. die Auswirkungen auf die Staatsverschuldung.
+d. die Auswirkungen auf die Staatsverschuldung. 15
 
 [^art_35-1]: Aufgehoben am 20. Mai 1996 (GS 32.569), mit Wirkung ab 1. Januar 1997.
 [^art_35-2]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
-[^art_35-3]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
-[^art_35-4]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^art_35-3]: Ergänzung vom 21. Juni 2007 (GS 36.265), in Kraft seit 1. Januar 2008.
+[^art_35-4]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^art_35-5]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ### § 36 Finanz- und Kirchendirektion <a id="art-36"></a>
 
@@ -555,7 +613,7 @@ b. die Ausarbeitung von Voranschlag, Staatsrechnung, Nachtragskreditbegehren und
 
 c.[^art_36-1] die Stellungnahme zu allen finanzwirksamen Anträgen der Direktionen;
 
-d. die Rechnungsführung und der Zahlungsverkehr; sind andere Stellen damit beauftragt, nimmt die Finanz- und Kirchendirektion Koordinationsaufgaben wahr; 14
+d. die Rechnungsführung und der Zahlungsverkehr; sind andere Stellen damit beauftragt, nimmt die Finanz- und Kirchendirektion Koordinationsaufgaben wahr;
 
 e. die Liquiditätsplanung;
 
@@ -583,7 +641,7 @@ d.[^art_37-2] die Bereitstellung der Unterlagen für die Haushaltführung, insbe
 
 e. die Abrechnung und die Rechenschaftsablage über die abgeschlossenen Investitionsvorhaben;
 
-f. die Geltendmachung finanzieller Ansprüche sowie der Entscheid über Gesuche um Stundung bis zu 6 Monaten.
+f. die Geltendmachung finanzieller Ansprüche sowie der Entscheid über Gesuche um Stundung bis zu 6 Monaten. 16
 
 [^art_37-1]: Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
 [^art_37-2]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
@@ -598,9 +656,7 @@ a.[^art_38-1] dem Landrat und seinen Kommissionen zur Überwachung der verfassun
 
 b. dem Regierungsrat und den Direktionen zur Ausübung der Verwaltungskontrolle.
 
-<sup>2</sup> Die Finanzkontrolle ist fachlich selbständig und unabhängig. Administrativ ist sie 15
-
-der Finanz- und Kirchendirektion zugeordnet.
+<sup>2</sup> Die Finanzkontrolle ist fachlich selbständig und unabhängig. Administrativ ist sie der Finanz- und Kirchendirektion zugeordnet.
 
 [^art_38-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
@@ -636,7 +692,9 @@ f. die Körperschaften, Anstalten und Organisationen jeglicher Rechtsform ausser
 
 <sup>3</sup> Der Finanzkontrolle ist Auskunft zu erteilen, soweit dies für eine konsolidierte Betrachtungsweise und kantonsweite Prüfung der Risikosituation erforderlich ist.
 
-<sup>4</sup> Die Finanzkontrolle kann Revisionsmandate aussenstehender Organisationen übernehmen, an denen ein kantonales öffentliches Interesse besteht.
+<sup>4</sup> Die Finanzkontrolle kann Revisionsmandate aussenstehender Organisationen 17
+
+übernehmen, an denen ein kantonales öffentliches Interesse besteht.
 
 <sup>5</sup> Die Finanzkontrolle kann den Aufwand für die Finanzaufsicht über die Institutionen gemäss Absatz 1 Buchstabe f sowie den Aufwand für Revisionsmandate gemäss Absatz 4 den Betroffenen in Rechnung stellen.[^art_41-2]
 
@@ -649,9 +707,9 @@ f. die Körperschaften, Anstalten und Organisationen jeglicher Rechtsform ausser
 
 a. die Prüfung der Staatsrechnung;
 
-b. die Prüfung der Organisation und Abläufe der staatlichen Tätigkeit; 16
+b. die Prüfung der Organisation und Abläufe der staatlichen Tätigkeit;
 
-die Durchführung von Revisionen in ihrem Aufsichtsbereich sowie im Rahmen zusätzlicher Revisionsmandate;
+c. die Durchführung von Revisionen in ihrem Aufsichtsbereich sowie im Rahmen zusätzlicher Revisionsmandate;
 
 d. die Baurevision, umfassend die bauprojektbegleitenden Revisionen sowie nachträgliche Revisionen, Projektprüfungen und Ausmassprüfungen;
 
@@ -684,7 +742,9 @@ f. besondere Revisions- und Beratungsaufgaben im Auftrag des Landrates, des Regi
 
 ## Rechtmässigkeit
 
-<sup>1</sup> Beanstandet die Finanzkontrolle die Ordnungsmässigkeit oder die Rechtmässigkeit, kann sie zur Behebung der Mängel Fristen setzen.
+<sup>1</sup> Beanstandet die Finanzkontrolle die Ordnungsmässigkeit oder die Recht- 18
+
+mässigkeit, kann sie zur Behebung der Mängel Fristen setzen.
 
 <sup>2</sup> Solange die Beanstandung nicht endgültig ist, dürfen ohne Zustimmung des Regierungsrates bzw. des Kantonsgerichts weder Verpflichtungen eingegangen noch Zahlungen geleistet werden, die Gegenstand des Prüfungsverfahrens bilden.[^rechtmässigkeit-1]
 
@@ -696,9 +756,7 @@ f. besondere Revisions- und Beratungsaufgaben im Auftrag des Landrates, des Regi
 
 ## Rechtmässigkeit)
 
-<sup>1</sup> Weist die geprüfte Einheit eine Beanstandung zurück, welche die Ordnungsmässigkeit oder die Rechtmässigkeit berührt, so erlässt die Finanzkontrolle eine 17
-
-verbindliche Weisung. Zuvor orientiert sie die zuständige Direktion.
+<sup>1</sup> Weist die geprüfte Einheit eine Beanstandung zurück, welche die Ordnungsmässigkeit oder die Rechtmässigkeit berührt, so erlässt die Finanzkontrolle eine verbindliche Weisung. Zuvor orientiert sie die zuständige Direktion.
 
 <sup>2</sup> Die für die geprüfte Einheit zuständige Direktion kann die Weisung durch die Finanz- und Kirchendirektion überprüfen lassen. Gehört die Einheit zur Finanz- und Kirchendirektion, kann sie diese durch die Justiz-, Polizei- und Militärdirektion überprüfen lassen. Der Überprüfungsentscheid ist der Finanzkontrolle und der geprüften Einheit mitzuteilen.
 
@@ -718,7 +776,7 @@ Weist die geprüfte Einheit eine Beanstandung zurück, welche die Wirtschaftlich
 
 <sup>2</sup> Stellt die Finanzkontrolle Mängel im Gesetzesvollzug oder in der Gesetzgebung fest, informiert sie die zuständige Direktion.
 
-<sup>3</sup> Erachtet die Finanzkontrolle die getroffenen Massnahmen als unzureichend oder werden die Mängel in der Gesetzgebung nicht behoben, so informiert sie den Regierungsrat unter gleichzeitiger Benachrichtigung der Finanzkommission.
+<sup>3</sup> Erachtet die Finanzkontrolle die getroffenen Massnahmen als unzureichend oder werden die Mängel in der Gesetzgebung nicht behoben, so informiert sie den Regierungsrat unter gleichzeitiger Benachrichtigung der Finanzkommission. 19
 
 [^art_43d-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
@@ -726,13 +784,13 @@ Weist die geprüfte Einheit eine Beanstandung zurück, welche die Wirtschaftlich
 
 <sup>1</sup> Die Finanzkontrolle steht dem Landrat und seinen Kommissionen, insbesondere der Finanzkommission und der Geschäftsprüfungskommission, im Rahmen der parlamentarischen Verwaltungskontrolle zur Verfügung. Die landrätlichen Kommissionen orientieren die Finanzkommission über die der Finanzkontrolle er-
 
-<sup>3</sup> teilten Aufträge .
+<sup>1</sup> teilten Aufträge .
 
 <sup>2</sup> Der Landrat und seine Kommissionen können von der Finanzkontrolle ergänzende Auskünfte oder Abklärungen verlangen.
 
-<sup>3</sup> Die Finanz- und die Geschäftsprüfungskommission können jederzeit Einsicht in alle Revisionsberichte der Finanzkontrolle nehmen. Die Finanzkontrolle benach- 18
+<sup>3</sup> Die Finanz- und die Geschäftsprüfungskommission können jederzeit Einsicht in alle Revisionsberichte der Finanzkontrolle nehmen. Die Finanzkontrolle benach-
 
-richtigt nach jeder Einsichtnahme den Regierungsrat .
+<sup>2</sup> richtigt nach jeder Einsichtnahme den Regierungsrat .
 
 <sup>4</sup> Die landrätlichen Kommissionen unterrichten den Regierungsrat über die mit der Finanzkontrolle behandelten Geschäfte.
 
@@ -740,18 +798,21 @@ richtigt nach jeder Einsichtnahme den Regierungsrat .
 
 [^art_44-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
-### § 45 Informationspflicht und Amtshilfe[^art_45-1] <a id="art-45"></a>
+## Informationspflicht und Amtshilfe[^informationspflicht_und_amtshilfe4-1]
+
+[^informationspflicht_und_amtshilfe4-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+
+### § 45 <a id="art-45"></a>
 
 <sup>1</sup> Alle Beschlüsse, Verfügungen und Verträge des Landrates, des Regierungsrates und der Direktionen und der richterlichen Behörden, soweit sie finanzielle Auswirkungen haben, müssen ohne Verzug der Finanzkontrolle und der Finanz- und Kirchendirektion zugestellt werden.
 
-<sup>2</sup> Die der Finanzaufsicht der Finanzkontrolle unterstellten Organe legen ihr auf Verlangen die notwendigen Unterlagen vor und gewähren ihr jede Unterstützung bei der Durchführung ihrer Aufgaben.[^art_45-2]
+<sup>2</sup> Die der Finanzaufsicht der Finanzkontrolle unterstellten Organe legen ihr auf Verlangen die notwendigen Unterlagen vor und gewähren ihr jede Unterstützung bei der Durchführung ihrer Aufgaben.[^art_45-1]
 
 [^art_45-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
-[^art_45-2]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ## G. Schlussbestimmungen
 
-### 5
+### 6
 
 #### § 46 Aufhebung bisherigen Rechts <a id="art-46"></a>
 
@@ -761,7 +822,7 @@ a. § 71 Absatz 1 Satz 3 des Beamtengesetzes vom 5. Juni 1978 ,
 
 b. der Landratsbeschluss vom 18. März 1982[^art_46-1] über die Fonds und Stiftungen,
 
-c. der Regierungsratsbeschluss vom 9. Januar 1951[^art_46-2] betreffend die Verwendung der Fondsgelder,
+c. der Regierungsratsbeschluss vom 9. Januar 1951[^art_46-2] betreffend die Verwendung der Fondsgelder, 20
 
 d. die Regierungsratsverordnung vom 16. Juni 1964[^art_46-3] über die Dienstordnung der Finanzkontrolle.
 
@@ -777,4 +838,4 @@ Der Regierungsrat beschliesst das Inkrafttreten[^art_47-1] dieses Gesetzes.
 
 <sup>2</sup> GS 29.276, SGS 100
 
-<sup>5</sup> GS 26.784
+<sup>6</sup> GS 26.784
