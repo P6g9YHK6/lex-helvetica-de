@@ -4,225 +4,163 @@ nr: "843"
 title: "Kantonale Lebensmittelverordnung"
 short: "KLMV"
 link: "https://srl.lu.ch/app/de/texts_of_law/843"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1995-12-05"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (kantonale Lebensmittelverordnung)
+# Nr. 843 Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (kantonale Lebensmittelverordnung) 
 
-## vom 5. Dezember 1995 *
+## vom 5. Dezember 1995* (Stand 1. Januar 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf Artikel 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz) vom 9. Oktober 1992 1 und Artikel 7 der Verordnung über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung; LDV) vom 3. November 1999 2 , 3 
+gestützt auf Artikel 39 des Lebensmittelgesetzes vom 9. Oktober 1992[^vom_5_dezember_1995_stand_1_januar_2008-1], Artikel 21 Absatz 2 der GUB/GGA-Verordnung vom 28. Mai 1997[^vom_5_dezember_1995_stand_1_januar_2008-2], Artikel 34 Absatz 1 der Bio- Verordnung vom 22. September 1997[^vom_5_dezember_1995_stand_1_januar_2008-3], Artikel 13 der Berg- und Alp-Verordnung vom 8. November 2006[^vom_5_dezember_1995_stand_1_januar_2008-4], Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^vom_5_dezember_1995_stand_1_januar_2008-5] und Artikel 14 der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^vom_5_dezember_1995_stand_1_januar_2008-6],[^vom_5_dezember_1995_stand_1_januar_2008-7] auf Antrag des Gesundheits- und Sozialdepartementes,
 
-## auf Antrag des Gesundheits- und Sozialdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_5_dezember_1995_stand_1_januar_2008-1]: SR 817.0
+[^vom_5_dezember_1995_stand_1_januar_2008-2]: SR 910.12
+[^vom_5_dezember_1995_stand_1_januar_2008-3]: SR 910.18
+[^vom_5_dezember_1995_stand_1_januar_2008-4]: SR 910.19
+[^vom_5_dezember_1995_stand_1_januar_2008-5]: SR 916.020
+[^vom_5_dezember_1995_stand_1_januar_2008-6]: SR 916.51. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^vom_5_dezember_1995_stand_1_januar_2008-7]: Fassung des Ingresses gemäss Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48). 
 
 ## I. Geltungsbereich
 
-## § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
-## 1 Diese Verordnung regelt den Vollzug der Lebensmittelgesetzgebung.
+2
 
-## 2 Ausgenommen sind die Bereiche Tierhaltung, Schlachtung, Schlachttier- und Fleischuntersuchung sowie die Fleischverarbeitung und -lagerung, soweit sie mit einem Schlachtbetrieb direkt verbunden sind oder losgelöst von einem Verkaufsbetrieb erfolgen. Diese Bereiche regelt die kantonale Fleischhygieneverordnung 4 .
+und -lagerung, soweit sie mit einem Schlachtbetrieb direkt verbunden sind oder losgelöst von einem Verkaufsbetrieb erfolgen. Diese Bereiche regelt die Kantonale Fleischhygieneverordnung vom 21. Juni 1996[^art_1-1].[^art_1-2]
+
+[^art_1-1]: SRL Nr. 844
+[^art_1-2]: Fassung gemäss Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48).
 
 ## II. Organisation und Zuständigkeit
 
 ### § 2 <a id="art-2"></a>
 
-Aufsicht
-
-## Das Gesundheits- und Sozialdepartement überwacht unter der Oberaufsicht des Regierungsrates den Vollzug der Lebensmittelgesetzgebung. 
+Aufsicht Das Gesundheits- und Sozialdepartement überwacht unter der Oberaufsicht des Regierungsrates den Vollzug der Lebensmittelgesetzgebung.
 
 ### § 3 <a id="art-3"></a>
 
-Vollzugsbehörde
-
-## Die zuständige Vollzugsbehörde gemäss eidgenössischer Lebensmittelgesetzgebung ist der Kantonschemiker oder die Kantonschemikerin.
+Vollzugsbehörde Die zuständige Vollzugsbehörde gemäss eidgenössischer Lebensmittelgesetzgebung ist der Kantonschemiker oder die Kantonschemikerin.
 
 ### § 4 <a id="art-4"></a>
 
 Kontrollorgane
 
-## 1 Kontrollorgane im Sinn der eidgenössischen Lebensmittelgesetzgebung sind
+<sup>1</sup> Kontrollorgane im Sinn der eidgenössischen Lebensmittelgesetzgebung sind a. der Kantonschemiker oder die Kantonschemikerin, b. die Lebensmittelinspektoren und -inspektorinnen, c. die Lebensmittelkontrolleure und -kontrolleurinnen.
 
-## a. der Kantonschemiker oder die Kantonschemikerin,
+<sup>2</sup> Für besondere Kontrollen kann der Kantonschemiker oder die Kantonschemikerin weitere Kontrollorgane einsetzen.
 
-## b. die Lebensmittelinspektoren und -inspektorinnen,
+<sup>3</sup> Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über den Vollzug der Lebensmittelgesetzgebung vom 23. November 2005[^art_4-1] erfüllen.[^art_4-2]
 
-## c. die Lebensmittelkontrolleure und -kontrolleurinnen.
+[^art_4-1]: SR 817.025.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_4-2]: Fassung gemäss Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48).
 
-## 2 Für besondere Kontrollen kann der Kantonschemiker oder die Kantonschemikerin weitere Kontrollorgane einsetzen. 
+### 3
 
-## 3 Die Kontrollorgane des milchwirtschaftlichen Inspektions- und Beratungsdienstes haben Verstösse gegen die Lebensmittelgesetzgebung sofort dem Kantonalen Amt für Lebensmittelkontrolle und Verbraucherschutz 4a zu melden.
+#### § 5 <a id="art-5"></a>
 
-### § 5 <a id="art-5"></a>
+<sup>2</sup> Für spezielle Untersuchungen kann der Kantonschemiker oder die Kantonschemikerin auch andere Laboratorien beauftragen.
 
-Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz
+<sup>3</sup> Soweit es Kapazität und Infrastruktur zulassen, kann die Dienststelle Lebensmittelkontrolle und Verbraucherschutz auch Untersuchungen für andere Amtsstellen und Private durchführen. Sie erhebt dafür kostendeckende Gebühren.
 
-## 1 Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz untersucht die zu Kontrollzwecken genommenen Proben und beurteilt sie hinsichtlich der Ziele der Lebensmittelgesetzgebung.
+<sup>4</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz ist die zuständige kantonale Vollzugsbehörde im Sinn von Artikel 7 der Landwirtschaftlichen Deklarationsverordnung.[^art_5-1]
 
-## 2 Für spezielle Untersuchungen kann der Kantonschemiker oder die Kantonschemikerin auch andere Laboratorien beauftragen. 
+[^art_5-1]: Eingefügt durch Änderung vom 21. März 2000, in Kraft seit dem 1. April 2000 (G 2000 166).
 
-## 3 Soweit es Kapazität und Infrastruktur zulassen, kann das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz auch Untersuchungen für andere Amtsstellen und Private durchführen. Es erhebt dafür kostendeckende Gebühren. 
+### Kantonschemiker/Kantonschemikerin
 
-## 4 Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz ist die zuständige kantonale Vollzugsbehörde im Sinn von Artikel 7 der Landwirtschaftlichen Deklarationsverordnung. 5 
+#### § 6 <a id="art-6"></a>
 
-### § 6 <a id="art-6"></a>
+<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin steht der Dienststelle Lebensmittelkontrolle und Verbraucherschutz vor. Er oder sie leitet die Lebensmittelkontrolle in seinem oder ihrem Bereich, koordiniert die Tätigkeit der übrigen Kontrollorgane und sorgt für deren Aus- und Weiterbildung.
 
-Kantonschemiker/Kantonschemikerin
+<sup>2</sup> Er oder sie leitet die Prüfungskommission für Lebensmittelkontrolleure und - kontrolleurinnen gemäss Artikel 50 der Verordnung über den Vollzug der Lebensmittelgesetzgebung und bestimmt deren Mitglieder.[^art_6-1]
 
-## Der Kantonschemiker oder die Kantonschemikerin steht dem Kantonalen Amt für Lebensmittelkontrolle und Verbraucherschutz vor. Er oder sie leitet die Lebensmittelkontrolle in seinem oder ihrem Bereich, koordiniert die Tätigkeit der übrigen Kontrollorgane und sorgt für deren Aus- und Weiterbildung.
+[^art_6-1]: Eingefügt durch Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48).
 
-### § 7 <a id="art-7"></a>
+### Lebensmittelinspektoren und -inspektorinnen
 
-Lebensmittelinspektoren und -inspektorinnen
+#### § 7 <a id="art-7"></a>
 
-## 1 Die Lebensmittelinspektoren und -inspektorinnen werden vom Regierungsrat gewählt.
+<sup>1</sup> Die Lebensmittelinspektoren und -inspektorinnen werden vom Regierungsrat gewählt.
 
-## 2 Neben den vom Gesetz übertragenen Aufgaben überwachen und unterstützen sie die Tätigkeit der Lebensmittelkontrolleure und -kontrolleurinnen.
+<sup>2</sup> Neben den vom Gesetz übertragenen Aufgaben überwachen und unterstützen sie die Tätigkeit der Lebensmittelkontrolleure und -kontrolleurinnen.
 
-### § 8 <a id="art-8"></a>
+### Lebensmittelkontrolleure und -kontrolleurinnen
 
-Lebensmittelkontrolleure und -kontrolleurinnen
+#### § 8 <a id="art-8"></a>
 
-## 1 Die Lebensmittelkontrolleure und -kontrolleurinnen kontrollieren in der Regel einmal pro Jahr alle gewerblichen Betriebe in ihrem Zuständigkeitsbereich gemäss den eidgenössischen Vorschriften und den Weisungen des Kantonalen Amtes für Lebensmittelkontrolle und Verbraucherschutz.
+<sup>1</sup> Die Lebensmittelkontrolleure und -kontrolleurinnen kontrollieren in der Regel einmal pro Jahr alle gewerblichen Betriebe in ihrem Zuständigkeitsbereich gemäss den eidgenössischen Vorschriften und den Weisungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz.
 
-## 2 Sie werden von den Gemeinden gewählt und entschädigt. Mehrere Gemeinden können gemeinsame Kontrollorgane wählen.
+2–5 ...[^art_8-1]
 
-## 3 Wählbar sind nur Personen, welche die Prüfung gemäss der eidgenössischen Verordnung über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure vom 1. März 1995 6 bestanden haben. Die Kosten für die Aus- und Weiterbildung trägt die Gemeinde.
+[^art_8-1]: Aufgehoben durch Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48).
 
-## 4 Ortsexperten und -expertinnen, die vor dem Inkrafttreten dieser Verordnung ausgebildet wurden, müssen innert zweier Jahre nach deren Inkrafttreten die Prüfung bestanden haben, um als Lebensmittelkontrolleure und -kontrolleurinnen wählbar zu sein. 
+#### § 9 <a id="art-9"></a>
 
-## 5 Der Besuch der vom Kantonalen Amt für Lebensmittelkontrolle und Verbraucherschutz organisierten Weiterbildungskurse ist obligatorisch.
+4
 
-### § 9 <a id="art-9"></a>
+#### § 10 <a id="art-10"></a>
 
-Gemeinden
-
-## 1 Die Gemeinden können den Lebensmittelkontrolleuren und -kontrolleurinnen im Rahmen des eidgenössischen Lebensmittelrechts weitere Aufträge erteilen.
-
-## 2 Für die Kontrolle von Pilzen zum Eigengebrauch können die Gemeinden Pilzkontrolleure und - kontrolleurinnen einsetzen.
-
-### § 10 <a id="art-10"></a>
-
-Untersuchungshandlungen
-
-## Die Kontrollorgane haben bei der Erfüllung ihrer Aufgaben die Eigenschaft von Beamten der gerichtlichen Polizei. 
+Untersuchungshandlungen Die Kontrollorgane haben bei der Erfüllung ihrer Aufgaben die Eigenschaft von Beamten der gerichtlichen Polizei.
 
 ## III. Entschädigungen
 
 ### § 11 <a id="art-11"></a>
 
-Vergütung von Proben
+Vergütung von Proben Wird eine amtlich erhobene Probe nicht beanstandet, kann der Eigentümer bei der Dienststelle Lebensmittelkontrolle und Verbraucherschutz die Vergütung ihres Ankaufswerts verlangen, sofern die Probe den vom Bundesrat festgesetzten Mindestwert besitzt.
 
-## Wird eine amtlich erhobene Probe nicht beanstandet, kann der Eigentümer beim Kantonalen Amt für Lebensmittelkontrolle und Verbraucherschutz die Vergütung ihres Ankaufswerts verlangen, sofern die Probe den vom Bundesrat festgesetzten Mindestwert besitzt. 
+### 5
 
-### § 12 <a id="art-12"></a>
+#### § 12[^art_12-1] <a id="art-12"></a>
 
-Gebühren und Auslagen
+<sup>6</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_12-2].
 
-## 1 Gebühren und Auslagen werden erhoben für
-
-## a. Kontrollen, die zu Beanstandungen führen,
-
-## b. besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen durchgeführt werden und einen Aufwand verursachen, der über die übliche Kontrolltätigkeit hinausgeht,
-
-## c. Bewilligungen.
-
-## 2 Für Kontrollen, die zu Beanstandungen führen, gilt der Gebührenrahmen nach Artikel 15 der eidgenössischen Verordnung über die Gebühren für die Lebensmittelkontrolle vom 1. März 1995 7 .
-
-## 3 Für besondere Dienstleistungen und Kontrollen nach Absatz 1b beträgt der Stundenansatz 50 bis 150 Franken.
-
-## 4 Die Gebührenhöhe bemisst sich nach dem vom Verband der Kantonschemiker der Schweiz erarbeiteten Gebührentarif. Soweit dieser keine Bestimmungen enthält, gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 8 .
-
-## 5 Der Ertrag der von den Lebensmittelkontrolleuren und -kontrolleurinnen erhobenen Gebühren und Auslagen fällt der Gemeinde zu, in deren Gebiet die Kontrolle gemacht wurde.
+[^art_12-1]: Fassung gemäss Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48).
+[^art_12-2]: SRL Nr. 681
 
 ## IV. Rechtsschutz
 
-### § 13 <a id="art-13"></a>
+### § 13[^art_13-1] <a id="art-13"></a>
 
-Rechtsmittel
+Rechtsmittel Gegen Verfügungen der Kontrollorgane der Lebensmittelkontrolle sowie der Prüfungskommission für Lebensmittelkontrolleure und -kontrolleurinnen kann innerhalb von fünf Tagen schriftlich und begründet Einsprache bei der Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhoben werden. Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_13-2], soweit das eidgenössische Recht nichts anderes vorsieht.
 
-## Gegen Verfügungen über Massnahmen im Sinn des Lebensmittelgesetzes kann innerhalb von fünf Tagen schriftlich und begründet Einsprache beim Kantonalen Amt für Lebensmittelkontrolle und Verbraucherschutz erhoben werden. Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 9 , soweit das eidgenössische Recht nichts anderes vorsieht.
+[^art_13-1]: Fassung gemäss Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48).
+[^art_13-2]: SRL Nr. 40
 
 ### § 14 <a id="art-14"></a>
 
-Aufschiebende Wirkung
-
-## Die verfügende Behörde und die Beschwerdeinstanz können einer Einsprache oder Beschwerde die aufschiebende Wirkung entziehen. 
+Aufschiebende Wirkung Die verfügende Behörde und die Beschwerdeinstanz können einer Einsprache oder Beschwerde die aufschiebende Wirkung entziehen.
 
 ### § 15 <a id="art-15"></a>
 
-Verfahren
+Verfahren Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_15-1].
 
-## Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege 10 .
+[^art_15-1]: SRL Nr. 40
 
 ### § 16 <a id="art-16"></a>
 
-Haftung
+Haftung Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988[^art_16-1].
 
-## Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988 11 .
+[^art_16-1]: SRL Nr. 23
 
 ## V. Schlussbestimmungen
 
 ### § 17 <a id="art-17"></a>
 
-Aufhebung eines Erlasses
+6
 
-## Die Vollziehungsverordnung zum Bundesgesetz betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 26. Juli 1968 12 wird aufgehoben.
+### § 18 <a id="art-18"></a>
 
-### Art der Änderung
+Inkrafttreten Die Verordnung tritt am 1. Januar 1996 in Kraft. Sie ist zu veröffentlichen.
 
-#### § 18 <a id="art-18"></a>
+Luzern, 5. Dezember 1995
 
-Inkrafttreten
-
-## Die Verordnung tritt am 1. Januar 1996 in Kraft. Sie ist zu veröffentlichen.
-
-## Luzern, 5. Dezember 1995
-
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Fässler
-
-## Der Staatsschreiber: Baumeler
-
-\* G 1995 477
-
-1 SR 817.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-2 SR 916.51. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-3 Fassung des Ingresses gemäss Änderung vom 21. März 2000, in Kraft seit dem 1. April 2000 (G 2000 166).
-
-4 SRL Nr. 844
-
-4a Gemäss Änderung vom 17. Februar 2006 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde in den §§ 4–6, 8, 11 und 13 die Bezeichnung «Kantonales Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
-
-5 Eingefügt durch Änderung vom 21. März 2000, in Kraft seit dem 1. April 2000 (G 2000 166).
-
-6 SR 817.48
-
-7 SR 817.51
-
-8 SRL Nr. 681
-
-9 SRL Nr. 40
-
-10 SRL Nr. 40
-
-11 SRL Nr. 23
-
-12 V XVII 549 (SRL Nr. 843) Tabelle der Änderungen der Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (Kantonale Lebensmittelverordnung) vom 5. Dezember 1995 (G 1995 477)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen |
-|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang |
-| Seite | Seite |
-| 1. | Änderung | 21. 3. 00 | — | G 2000 166 | Ingress, § 5 | geändert |
+Im Namen des Regierungsrates Der Schultheiss: Fässler Der Staatsschreiber: Baumeler
