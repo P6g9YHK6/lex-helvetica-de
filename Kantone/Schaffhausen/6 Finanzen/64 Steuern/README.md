@@ -18,7 +18,7 @@
 | [641.301](641.301%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke.md) | Verordnung über die Bewertung der Grundstücke |  | 2001-01-01 | 2001-01-01 |
 | [642.111](642.111%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Verordnung zum Bundesgesetz über die direkte Bundessteuer |  | 1983-05-13 | 2008-01-01 |
 | [642.211](642.211%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Verrechnungsteuer.md) | Verordnung über den Vollzug des Bundesgesetzes über die Verrechnungsteuer |  | 2001-01-01 | 2008-01-01 |
-| [643.100](643.100%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20Schenkungssteuer.md) | Gesetz über die Erbschafts- und Schenkungssteuer |  | 2004-01-01 | 2007-01-01 |
+| [643.100](643.100%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20Schenkungssteuer.md) | Gesetz über die Erbschafts- und Schenkungssteuer |  | 2004-01-01 | 2008-01-01 |
 | [643.111](643.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20Schenkungssteuer.md) | Verordnung zum Gesetz über die Erbschafts- und Schenkungssteuer |  | 2005-05-01 | 2005-05-01 |
 | [643.112](643.112%20Vereinbarungen%20%C3%BCber%20die%20Befreiung%20von%20der%20Erbschafts-%20und%20Schenkungssteuer%20%28Verweisungen%29.md) | Vereinbarungen über die Befreiung von der Erbschafts- und Schenkungssteuer (Verweisungen) |  | 1995-01-01 | 1995-01-01 |
 | [644.100](644.100%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden.md) | Gesetz über das Halten von Hunden |  | 1989-01-01 | 1989-01-01 |
