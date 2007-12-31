@@ -4,485 +4,458 @@ nr: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 short: "Strassenverkehrsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/777"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1986-12-09"
 in_force_since: "2006-05-01"
 source_format: "pdf"
 ---
 
-# Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes (Strassenverkehrsverordnung)
+# Nr. 777 Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes (Strassenverkehrsverordnung) 
 
-## vom 9. Dezember 1986*
+## vom 9. Dezember 1986* (Stand 1. Januar 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994 1 sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 2 , 3 
+gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^vom_9_dezember_1986_stand_1_januar_2008-1] sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_9_dezember_1986_stand_1_januar_2008-2],[^vom_9_dezember_1986_stand_1_januar_2008-3] auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,[^vom_9_dezember_1986_stand_1_januar_2008-4]
 
-## auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes, 4
+beschliesst:
 
-## beschliesst:
+[^vom_9_dezember_1986_stand_1_januar_2008-1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_9_dezember_1986_stand_1_januar_2008-2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_9_dezember_1986_stand_1_januar_2008-3]: Fassung des Ingresses gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
+[^vom_9_dezember_1986_stand_1_januar_2008-4]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2 und 18 die Bezeichnung «Polizei- und Umweltschutzdepartement» durch «Militär-, Polizei- und Umweltschutzdepartement» ersetzt. 
 
 ## I. Allgemeine Bestimmungen
 
-§ 1 5                  Grundsätzliche Zuständigkeit
+### § 1[^art_1-1] <a id="art-1"></a>
 
-## 1 Das Strassenverkehrsamt vollzieht das Strassenverkehrsrecht und das Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994, wenn nichts anderes vorgesehen ist.
+2
 
-## 2 Die Dienststelle Verkehr und Infrastruktur 5a vollzieht die Strassensignalisationsverordnung vom 5. September 1979 6 . Besondere Regelungen bleiben vorbehalten.
+<sup>3</sup> Die Kantonspolizei ist die zuständige Behörde für die Bewilligung von sportlichen Veranstaltungen nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958[^art_1-2].[^art_1-3]
 
-## 3 Die Kantonspolizei ist die zuständige Behörde für die Bewilligung von sportlichen Veranstaltungen nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958 7 . 8 
+[^art_1-1]: Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+[^art_1-2]: SR 741.01
+[^art_1-3]: Fassung gemäss Änderung vom 2. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 381).
 
-§ 2 9                  Aufsicht
+### § 2[^art_2-1] <a id="art-2"></a>
 
-## Das zuständige Departement übt die Aufsicht aus. Es kann Weisungen erlassen.
+Aufsicht Das zuständige Departement übt die Aufsicht aus. Es kann Weisungen erlassen.
+
+[^art_2-1]: Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 
 ### § 3 <a id="art-3"></a>
 
-Automatisierte Verfügungen
-
-## Automatisierte Verkehrssteuer-, Abgaben- und Gebührenverfügungen erfordern keine Unterschrift.
+Automatisierte Verfügungen Automatisierte Verkehrssteuer-, Abgaben- und Gebührenverfügungen erfordern keine Unterschrift.
 
 ## II. Verkehrssteuern
 
-§ 4 10                Steueransätze für besondere Fahrzeugarten
+### 3
 
-## 1 Die jährlichen Verkehrssteuern betragen für:
+#### § 4[^art_4-1] <a id="art-4"></a>
 
-## a. Leichtmotorfahrzeuge, Kleinmotorräder, landw. Motorfahrzeuge Fr. 50.– 11
+<sup>3</sup> Für Fahrräder und Motorfahrräder mit elektrischem Antrieb wird keine Steuer erhoben.[^art_4-2]
 
-## b. Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung
+[^art_4-1]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+[^art_4-2]: Eingefügt durch Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
 
-## von Langlaufspuren verwendet werden Fr. 50.–
+### Reduzierte Steuer
 
-## c. Arbeitsanhänger, landwirtschaftliche Anhänger sowie Anhänger
+#### § 4a[^art_4a-1] <a id="art-4a"></a>
 
-## an Motorrädern, Kleinmotorrädern, Leicht-, Klein- und
+<sup>1</sup> Die Verkehrssteuer nach § 13 des Gesetzes beträgt für Fahrzeuge mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb 20 Prozent des tiefsten Steueransatzes der entsprechenden Fahrzeugart.
 
-## dreirädrigen Motorfahrzeugen Fr. 30.– 11
+<sup>2</sup> Fahrzeughalter, welche die Steuervergünstigung beanspruchen, haben nachzuweisen, dass die Voraussetzungen erfüllt sind.
 
-## d. Motorfahrräder Fr. 30.– 12
+[^art_4a-1]: Fassung gemäss Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
 
-## 2 Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge
+### Wechselschilder
 
-## bis 1 PS beträgt die Steuer Fr. 120.–; jede weitere PS beträgt Fr. 24.– 11
+### Fr. 240.–
 
-## 3 Für Fahrräder und Motorfahrräder mit elektrischem Antrieb wird keine Steuer erhoben. 13
+### Fr. 80.–
 
-§ 4a 14         Reduzierte Steuer
+### Fr. 60.–
 
-## 1 Die Verkehrssteuer nach § 13 des Gesetzes beträgt für Fahrzeuge mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb 20 Prozent des tiefsten Steueransatzes der entsprechenden Fahrzeugart.
+### Fr. 30.–
 
-## 2 Fahrzeughalter, welche die Steuervergünstigung beanspruchen, haben nachzuweisen, dass die Voraussetzungen erfüllt sind.
+#### § 4b[^art_4b-1] <a id="art-4b"></a>
 
-§ 4b 15             Wechselschilder
+<sup>1</sup> Die jährliche Verkehrssteuer für Wechselschilder beträgt für a. schwere Motorwagen b. leichte Motorwagen c. Transportanhänger über 2500 kg Gesamtgewicht d. Transportanhänger bis 2500 kg Gesamtgewicht, Motorräder, gewerblich verwendete Traktoren, Arbeitsmotorwagen, Motorkarren, Motoreinachser
 
-## 1 Die jährliche Verkehrssteuer für Wechselschilder beträgt für
+<sup>2</sup> Für die in § 15 des Gesetzes erwähnten Fahrzeugarten ist keine Verkehrssteuer für Wechselschilder zu entrichten.
 
-## a. schwere Motorwagen Fr. 240.–
+[^art_4b-1]: Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
 
-## b. leichte Motorwagen Fr. 80.–
+### Tagesausweise
 
-## c. Transportanhänger über 2500 kg Gesamtgewicht Fr. 60.–
+### Fr. 10.–
 
-## d. Transportanhänger bis 2500 kg Gesamtgewicht,
+### Fr. 15.–
 
-## Motorräder, gewerblich verwendete Traktoren,
+#### § 4c[^art_4c-1] <a id="art-4c"></a>
 
-## Arbeitsmotorwagen, Motorkarren, Motoreinachser Fr. 30.–
+<sup>1</sup> Die Verkehrssteuer für Tagesausweise beträgt für je 24 Stunden für a. leichte Motorwagen, Motorräder, Anhänger b. schwere Motorwagen
 
-## 2 Für die in § 15 des Gesetzes erwähnten Fahrzeugarten ist keine Verkehrssteuer für Wechselschilder zu entrichten.
+<sup>2</sup> Für Fahrzeuge, die mit Tagesausweisen bei volkstümlichen Veranstaltungen eingesetzt werden, wird keine Steuer erhoben.
 
-§ 4c 16             Tagesausweise
+[^art_4c-1]: Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
 
-## 1 Die Verkehrssteuer für Tagesausweise beträgt für je 24 Stunden für
+#### § 4d[^art_4d-1] <a id="art-4d"></a>
 
-## a. leichte Motorwagen, Motorräder, Anhänger Fr. 10.–
+4
 
-## b. schwere Motorwagen Fr. 15.–
+[^art_4d-1]: Aufgehoben durch Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25)
 
-## 2 Für Fahrzeuge, die mit Tagesausweisen bei volkstümlichen Veranstaltungen eingesetzt werden, wird keine Steuer erhoben.
+### Abgabe für Sonderbewilligungen
 
-## § 4d 17 <a id="art-4d"></a>
+### bis 40 t Gesamtgewicht
 
-§ 4e 18             Abgabe für Sonderbewilligungen
+### Fr. 120.– bis 50 t Gesamtgewicht
 
-## 1 Die jährliche Abgabe für Dauerbewilligungen beträgt für
+### Fr. 240.– bis 60 t Gesamtgewicht
 
-## a. Ausnahmefahrzeuge und Ausnahmetransporte mit
+### Fr. 360.– über 60 t Gesamtgewicht
 
-## Gewichtsüberschreitung
+### Fr. 480.–
 
-## – bis 40 t Gesamtgewicht Fr. 120.–
+### Fr. 120.–
 
-## – bis 50 t Gesamtgewicht Fr. 240.–
+### Fr. 120.–
 
-## – bis 60 t Gesamtgewicht Fr. 360.–
+#### § 4e[^art_4e-1] <a id="art-4e"></a>
 
-## – über 60 t Gesamtgewicht Fr. 480.–
+<sup>1</sup> Die jährliche Abgabe für Dauerbewilligungen beträgt für a. Ausnahmefahrzeuge und Ausnahmetransporte mit Gewichtsüberschreitung – – – – b. Ausnahmefahrzeuge und Ausnahmetransporte mit Massüberschreitung (Breite, Länge, Höhe) c. Ausnahmen vom Sonntags- und Nachtfahrverbot
 
-## b. Ausnahmefahrzeuge und Ausnahmetransporte mit
+<sup>2</sup> Keine Abgabe wird erhoben für landwirtschaftliche Fahrzeuge, Fahrzeuge im werkinternen Verkehr und Raupenfahrzeuge.
 
-## Massüberschreitung (Breite, Länge, Höhe) Fr. 120.–
+<sup>3</sup> Die Abgabe wird ab Beginn des Monats berechnet, in dem die Bewilligung erteilt wurde.
 
-## c. Ausnahmen vom Sonntags- und Nachtfahrverbot Fr. 120.–
+<sup>4</sup> Bei vorzeitiger definitiver Rückgabe der Dauerbewilligung werden über den laufenden Monat hinaus bezahlte Abgaben zurückerstattet.
 
-## 2 Keine Abgabe wird erhoben für landwirtschaftliche Fahrzeuge, Fahrzeuge im werkinternen Verkehr und Raupenfahrzeuge.
+<sup>5</sup> Bei Fahrzeugwechsel werden bereits bezahlte Abgaben angerechnet.
 
-## 3 Die Abgabe wird ab Beginn des Monats berechnet, in dem die Bewilligung erteilt wurde.
+[^art_4e-1]: Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
 
-## 4 Bei vorzeitiger definitiver Rückgabe der Dauerbewilligung werden über den laufenden Monat hinaus bezahlte Abgaben zurückerstattet.
+### Steuerzuschlag
 
-## 5 Bei Fahrzeugwechsel werden bereits bezahlte Abgaben angerechnet.
+#### § 4f[^art_4f-1] <a id="art-4f"></a>
 
-§ 4f 19          Steuerzuschlag
+Der Steuerzuschlag nach § 14 des Gesetzes wird für leichte Motorwagen auf 30 Prozent festgelegt.
 
-## Der Steuerzuschlag nach § 14 des Gesetzes wird für leichte Motorwagen auf 30 Prozent festgelegt.
+[^art_4f-1]: Eingefügt durch Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
 
-§ 5 20                Steuererlass oder Steuerermässigung
+### 5
 
-## 1 Anspruch auf Erlass oder Ermässigung der Verkehrssteuer nach § 6 Absatz 1a und b des Gesetzes haben Personen, deren steuerbares Einkommen 60000 Franken nicht übersteigt.
+#### § 5[^art_5-1] <a id="art-5"></a>
 
-## 2 Die Steuer kann nur für ein Fahrzeug erlassen oder ermässigt werden. Für Wechselschilder wird keine Vergünstigung gewährt.
+[^art_5-1]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
 
-## III. Bezug der Steuern, Abgaben und Gebühren 21
+## III. Bezug der Steuern, Abgaben und Gebühren[^iii_bezug_der_steuern_abgaben_und_gebühr-1]
 
-§ 6 22           Beginn und Ende der Steuerpflicht
+[^iii_bezug_der_steuern_abgaben_und_gebühr-1]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
 
-## 1 Die Steuerpflicht beginnt am Tag der amtlichen Zulassung des Fahrzeugs oder in dem Zeitpunkt, in dem ein Fahrzeug mit luzernischen Kontrollschildern hätte versehen werden müssen. Sie endet mit dem Tag, an dem der Halter die Kontrollschilder zurückgibt.
+### § 6[^art_6-1] <a id="art-6"></a>
 
-## 2 Die Verkehrssteuer ist ungeachtet des Zeitpunkts der Rückgabe der Kontrollschilder für mindestens 15 Tage zu entrichten.
+Beginn und Ende der Steuerpflicht
 
-§ 7 23                Steuerberechnung
+<sup>1</sup> Die Steuerpflicht beginnt am Tag der amtlichen Zulassung des Fahrzeugs oder in dem Zeitpunkt, in dem ein Fahrzeug mit luzernischen Kontrollschildern hätte versehen werden müssen. Sie endet mit dem Tag, an dem der Halter die Kontrollschilder zurückgibt.
 
-## 1 Die Steuer wird nach den im nationalen Fahrzeugausweis eingetragenen Angaben berechnet.
+<sup>2</sup> Die Verkehrssteuer ist ungeachtet des Zeitpunkts der Rückgabe der Kontrollschilder für mindestens 15 Tage zu entrichten.
 
-## 2 1000 cm3 Hubraum entsprechen 5,093 Steuer-PS. Bei Fahrzeugen mit Elektro- oder Solarantrieb entspricht die angegebene Dauerleistung des Motors in Kilowatt der Anzahl Steuer-PS.
+[^art_6-1]: Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25).
 
-§ 8 24                Bezug
+### § 7[^art_7-1] <a id="art-7"></a>
 
-## 1 Das Strassenverkehrsamt stellt für die Bezahlung der Abgaben Rechnung. Die Zahlungsfrist beträgt 30 Tage. In Härtefällen kann die Frist auf Gesuch hin erstreckt werden.
+Steuerberechnung
 
-## 2 Die abgabepflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen.
+<sup>1</sup> Die Steuer wird nach den im nationalen Fahrzeugausweis eingetragenen Angaben berechnet.
 
-## Absatz 3 25
+<sup>2</sup> 1000 cm[^art_7-2] Hubraum entsprechen 5,093 Steuer-PS. Bei Fahrzeugen mit Elektro- oder Solarantrieb entspricht die angegebene Dauerleistung des Motors in Kilowatt der Anzahl Steuer-PS.
 
-## 4 Die Beträge werden auf ganze Franken berechnet, wobei Bruchteile bis 49 Rappen abgerundet und Bruchteile ab 50 Rappen aufgerundet werden.
+[^art_7-1]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+[^art_7-2]: Fällt eine Voraussetzung für die Ernennung nachträglich dahin, ist das Strassenverkehrsamt umgehend zu benachrichtigen.  
 
-§ 8a 26         Barzahlung
+### § 8[^art_8-1] <a id="art-8"></a>
 
-## 1 Tagesausweise und Fahrzeugausweise bei provisorischer Immatrikulation von Fahrzeugen werden nur gegen Barzahlung der für die Gültigkeitsdauer geschuldeten Steuern und Abgaben erteilt.
+Bezug
 
-## 2 Das Strassenverkehrsamt kann von der abgabepflichtigen Person in weiteren begründeten Fällen (wie ausserkantonaler Wohnsitz, Zahlungsrückstände, Minderjährigkeit) Barzahlung verlangen.
+<sup>1</sup> Das Strassenverkehrsamt stellt für die Bezahlung der Abgaben Rechnung und legt die Zahlungsfristen fest. In Härtefällen kann die Frist auf Gesuch hin erstreckt werden.[^art_8-2]
 
-§ 9 27                Zahlungsverzug
+<sup>2</sup> Die abgabepflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen.
 
-## 1 Bei Nichteinhaltung der Zahlungsfrist wird die abgabepflichtige Person gemahnt. Nach erfolgloser Mahnung erlässt das Strassenverkehrsamt eine Zahlungsverfügung; die Bearbeitungsgebühr beträgt Fr. 30.–.
+<sup>3</sup> …[^art_8-3]
 
-## 2 Wird die Abgabe nach Zustellung der Zahlungsverfügung nicht entrichtet, werden der Fahrzeugausweis und die Kontrollschilder verweigert oder entzogen.
+<sup>4</sup> Die Beträge werden auf ganze Franken berechnet, wobei Bruchteile bis 49 Rappen abgerundet und Bruchteile ab 50 Rappen aufgerundet werden.
 
-§ 10 28         Rückerstattung und Gutschrift
+[^art_8-1]: Fassung gemäss Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
+[^art_8-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 539).
+[^art_8-3]: Aufgehoben durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 442). 
 
-## 1 Werden die Kontrollschilder hinterlegt, werden dem Halter die bezahlten und nicht verfallenen Verkehrssteuern mit einer Anzeige gutgeschrieben oder zurückerstattet. Gutschriften sind auf Verlangen auszuzahlen.
+### § 8a[^art_8a-1] <a id="art-8a"></a>
 
-## 2 Gutschriften werden bei einer Mutation verrechnet. Sie werden nicht verzinst.
+6
 
-§ 11 29            Kleinbeträge
+<sup>2</sup> Das Strassenverkehrsamt kann von der abgabepflichtigen Person in weiteren begründeten Fällen (wie ausserkantonaler Wohnsitz, Zahlungsrückstände, Minderjährigkeit) Barzahlung verlangen.
 
-## Forderungen von weniger als 5 Franken werden nicht in Rechnung gestellt. Kundenguthaben von weniger als 5 Franken (nach Abzug der Zustellspesen) werden nicht zurückerstattet.
+[^art_8a-1]: Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 442).
 
-§ 12 30            Verjährung
+### Zahlungsverzug
 
-## 1 Die Forderungen verjähren fünf Jahre nach Ablauf des Kalenderjahrs, in dem sie fällig geworden sind.
+#### § 9[^art_9-1] <a id="art-9"></a>
 
-## 2 Irrtümlich bezahlte Verkehrssteuern, Abgaben und Gebühren kann der Pflichtige innert fünf Jahren zurückfordern.
+<sup>1</sup> Bei Nichteinhaltung der Zahlungsfrist wird die abgabepflichtige Person gemahnt. Nach erfolgloser Mahnung erlässt das Strassenverkehrsamt eine Zahlungsverfügung; die Bearbeitungsgebühr beträgt Fr. 30.–.
 
-## IV. Verkehrsmedizinische Untersuchungen und Spezialuntersuchungen
+<sup>2</sup> Wird die Abgabe nach Zustellung der Zahlungsverfügung nicht entrichtet, werden der Fahrzeugausweis und die Kontrollschilder verweigert oder entzogen.
 
-### § 13 <a id="art-13"></a>
+[^art_9-1]: Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 355).
 
-Vertrauensärzte
+### Rückerstattung und Gutschrift
 
-## Das Strassenverkehrsamt bezeichnet die Vertrauensärzte zur Untersuchung der Fahrzeugführer.
+#### § 10[^art_10-1] <a id="art-10"></a>
 
-### § 14 <a id="art-14"></a>
+<sup>1</sup> Werden die Kontrollschilder hinterlegt, werden dem Halter die bezahlten und nicht verfallenen Verkehrssteuern mit einer Anzeige gutgeschrieben oder zurückerstattet. Gutschriften sind auf Verlangen auszuzahlen.
 
-Verkehrspsychologische Untersuchungen
+<sup>2</sup> Gutschriften werden bei einer Mutation verrechnet. Sie werden nicht verzinst.
 
-## Das Strassenverkehrsamt bezeichnet die für die verkehrspsychologischen Eignungsuntersuchungen zuständigen Stellen.
+[^art_10-1]: Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25).
+
+### Kleinbeträge
+
+#### § 11[^art_11-1] <a id="art-11"></a>
+
+Forderungen von weniger als 5 Franken werden nicht in Rechnung gestellt. Kundenguthaben von weniger als 5 Franken (nach Abzug der Zustellspesen) werden nicht zurückerstattet.
+
+[^art_11-1]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+### 7
+
+#### § 12[^art_12-1] <a id="art-12"></a>
+
+[^art_12-1]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+## IV. Medizinische und psychologische Untersuchungen[^iv_medizinische_und_psychologische-1] 
+
+[^iv_medizinische_und_psychologische-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 539).
+
+### § 13[^art_13-1] <a id="art-13"></a>
+
+Zuständige Personen und Stellen
+
+<sup>1</sup> Das Strassenverkehrsamt ernennt die Ärztinnen und Ärzte, die vertrauensärztliche Untersuchungen von Fahrzeugführerinnen und -führern vornehmen dürfen.
+
+<sup>2</sup> Es bezeichnet die Stellen, die verkehrsmedizinische und verkehrspsychologische Eignungsuntersuchungen vornehmen dürfen.
+
+[^art_13-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 539).
+
+### § 14[^art_14-1] <a id="art-14"></a>
+
+Voraussetzungen Zu Vertrauensärztinnen oder -ärzten können Personen ernannt werden, die mindestens folgende Voraussetzungen erfüllen: a. Facharzttitel für Allgemeinmedizin oder Innere Medizin, b. mehrjährige Berufserfahrung als Facharzt oder Fachärztin in der Allgemeinmedizin oder der Inneren Medizin, c. Berufsausübungsbewilligung für den Kanton Luzern als Arzt oder Ärztin.
+
+[^art_14-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 539).
+
+### § 14a[^art_14a-1] <a id="art-14a"></a>
+
+Bewerbungsverfahren Wer sich als Vertrauensarzt oder -ärztin bewirbt, hat dem Strassenverkehrsamt ein schriftliches Gesuch mit Nachweisen über die Ausbildung, die bisherigen medizinischen Tätigkeiten und die Berufsausübungsbewilligung einzureichen.
+
+[^art_14a-1]: Eingefügt durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 539).
+
+### § 14b[^art_14b-1] <a id="art-14b"></a>
+
+8
+
+[^art_14b-1]: Eingefügt durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 539).
 
 ## V. Verkehrsunterricht
 
 ### § 15 <a id="art-15"></a>
 
-Anordnung der Teilnahme
-
-## Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, die Teilnahme am Verkehrsunterricht anordnen.
+Anordnung der Teilnahme Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, die Teilnahme am Verkehrsunterricht anordnen.
 
 ### § 16 <a id="art-16"></a>
 
-Durchführung
+Durchführung Das Strassenverkehrsamt organisiert den Verkehrsunterricht. Es zieht Fachleute bei.
 
-## Das Strassenverkehrsamt organisiert den Verkehrsunterricht. Es zieht Fachleute bei.
+## VI. Kontrollschilder[^vi_kontrollschilder40-1]
 
-## VI. Kontrollschilder 31
+[^vi_kontrollschilder40-1]: Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
 
-§ 16a 32      Ausgabe
+### § 16a[^art_16a-1] <a id="art-16a"></a>
 
-## 1 Kontrollschilder dürfen nur vom Strassenverkehrsamt bezogen werden. Sie werden leihweise abgegeben und bleiben im Eigentum des Staates, ausgenommen befristete Schilder.
+Ausgabe
 
-## 2 Unleserliche oder verbogene Kontrollschilder werden auf Kosten des Fahrzeughalters ersetzt.
+<sup>1</sup> Kontrollschilder dürfen nur vom Strassenverkehrsamt bezogen werden. Sie werden leihweise abgegeben und bleiben im Eigentum des Staates, ausgenommen befristete Schilder.
 
-§ 16b 33      Hinterlegung
+<sup>2</sup> Unleserliche oder verbogene Kontrollschilder werden auf Kosten des Fahrzeughalters ersetzt.
 
-## Werden Kontrollschilder hinterlegt, bleiben sie in der Regel für ein Jahr auf den Namen des Halters reserviert. Auf dessen Antrag kann die Reservation um höchstens ein weiteres Jahr verlängert werden.
+[^art_16a-1]: Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
 
-§ 16c 34      Übertragung
+### § 16b[^art_16b-1] <a id="art-16b"></a>
 
-## 1 Kontrollschilder mit weissem Grund und schwarzer Schrift sind nicht übertragbar.
+Hinterlegung Werden Kontrollschilder hinterlegt, bleiben sie für zwei Jahre auf den Namen des Halters reserviert, sofern nicht unwiderruflich darauf verzichtet wird.
 
-## 2 Davon ausgenommen ist die Übertragung von solchen Kontrollschildern
+[^art_16b-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 539).
 
-## a. auf Geschwister sowie auf Personen, die in gerader Linie mit dem alten Halter verwandt sind,
+### 9
 
-## b. auf Ehegatten und auf eingetragene Partner, 34a
+#### § 16c[^art_16c-1] <a id="art-16c"></a>
 
-## c. bei Übernahme von Geschäftsfahrzeugen infolge Kauf, Umstrukturierung, Namensänderung eines Unternehmens und dergleichen, sofern der neue Halter im Handelsregister eingetragen ist,
+d. bei Firmengründungen, wenn der Gründer sein privates Fahrzeug in die Firma einbringt und diese im Handelsregister eingetragen ist.
 
-## d. bei Firmengründungen, wenn der Gründer sein privates Fahrzeug in die Firma einbringt und diese im Handelsregister eingetragen ist.
+[^art_16c-1]: Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
 
-## VII. Strassensignalisation 35
+## VII. Strassensignalisation[^vii_strassensignalisation45-1]
 
-## 1. Zuständigkeit 35
+[^vii_strassensignalisation45-1]: Eingefügt durch Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300).
 
-§ 17 36            Dienststelle Verkehr und Infrastruktur
+## 1. Zuständigkeit[^1_zuständigkeit46-1]
 
-## 1 Die Dienststelle Verkehr und Infrastruktur ist auf den öffentlichen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten.
+[^1_zuständigkeit46-1]: Eingefügt durch Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300).
 
-## 2 Die Änderung der allgemeinen Höchstgeschwindigkeiten auf Nationalstrassen ist Sache des Regierungsrates.
+### § 17[^art_17-1] <a id="art-17"></a>
 
-§ 18 37            Gemeinden
+Dienststelle Verkehr und Infrastruktur
 
-## Die Gemeinden sind ausser auf Nationalstrassen 38 und Kantonsstrassen 39 sowie in deren Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig, sofern ihnen der
+<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur ist auf den öffentlichen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten.
 
-## Regierungsrat auf Gesuch hin die Kompetenz dazu erteilt hat.
+<sup>2</sup> Die Änderung der allgemeinen Höchstgeschwindigkeiten auf Nationalstrassen ist Sache des Regierungsrates.
 
-§ 19 40            Polizei
+[^art_17-1]: Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 
-## 1 Die Polizei trifft Verkehrsanordnungen zur sofortigen Abwendung von Gefahren im Strassenverkehr, zur kurzfristigen Bekämpfung von hohen Luftschadstoffbelastungen infolge austauscharmer Wetterlagen sowie bei Veranstaltungen wie Umzügen, Märkten und Sportanlässen. 40a 
+### § 18[^art_18-1] <a id="art-18"></a>
 
-## 2 Sollen solche Anordnungen länger als acht Tage gelten, sind sie von der zuständigen Behörde zu genehmigen.
+Gemeinden Die Gemeinden sind ausser auf Nationalstrassen[^art_18-2] und Kantonsstrassen[^art_18-3] sowie in deren Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig, sofern ihnen der Regierungsrat auf Gesuch hin die Kompetenz dazu erteilt hat.
 
-## 3 Die Polizei ist für die Verkehrsinformation zuständig und überwacht die Baustellensignalisation. 40b
+[^art_18-1]: Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+[^art_18-2]: vgl. Bundesbeschluss über das Nationalstrassennetz vom 21.6.1960, SR 725.113.11.
+[^art_18-3]: vgl. Grossratsbeschluss über die Einreihung der Kantonsstrassen vom 8.9.1998, SRL Nr. 757.
 
-## §§ 20–22 41
+### § 19[^art_19-1] <a id="art-19"></a>
 
-## 2. Verfahren 42
+10
 
-§ 23 43         Veranstaltungen
+[^art_19-1]: Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 
-## Bei Veranstaltungen, die einen Einsatz von mehr als sieben Personaleinsatztagen vorsehen, haben die Veranstalter zuhanden der Polizei ein Verkehrskonzept zu erstellen.
+## §§ 20–22[^20_2254-1]
 
-§ 23a 44       Bauunternehmen
+[^20_2254-1]: Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
 
-## 1 Bauunternehmen müssen Arbeiten, die sich auf den Strassenverkehr auswirken, mindestens zehn Tage vor deren Beginn der für die Signalisation zuständigen Behörde melden. Diese trifft die erforderlichen Anordnungen.
+## 2. Verfahren[^2_verfahren55-1]
 
-## 2 Die Meldepflicht entfällt für Baustellen, die mit Gefahrensignalen, Abschrankungen oder Drehkellen genügend gesichert werden können.
+[^2_verfahren55-1]: Eingefügt durch Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300).
 
-§ 23b 45       Meldepflicht
+### § 23[^art_23-1] <a id="art-23"></a>
 
-## Die Gemeinden melden Verkehrsanordnungen über Fahrverbote, Mass- und Gewichtsbeschränkungen sowie Änderungen von Höchstgeschwindigkeiten mindestens 20 Tage vor deren Veröffentlichung der Dienststelle Verkehr und Infrastruktur und stellen ihr die erforderlichen Unterlagen zu.
+Veranstaltungen Bei Veranstaltungen, die einen Einsatz von mehr als sieben Personaleinsatztagen vorsehen, haben die Veranstalter zuhanden der Polizei ein Verkehrskonzept zu erstellen.
 
-§ 24 46            Veröffentlichung
+[^art_23-1]: Der durch Änderung vom 7. Dezember 1999 aufgehobene § 23 (G 1999 338), wurde durch Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541), wieder eingefügt. 
 
-## Verkehrsanordnungen nach Artikel 107 Absatz 1 der Strassensignalisationsverordnung sind im Kantonsblatt zu veröffentlichen.
+### § 23a[^art_23a-1] <a id="art-23a"></a>
 
-## § 25 47 <a id="art-25"></a>
+Bauunternehmen
 
-§ 26 48            Einsprachen
+<sup>1</sup> Bauunternehmen müssen Arbeiten, die sich auf den Strassenverkehr auswirken, mindestens zehn Tage vor deren Beginn der für die Signalisation zuständigen Behörde melden. Diese trifft die erforderlichen Anordnungen.
 
-## Über Einsprachen nach Artikel 106 Absatz 1 der Strassensignalisationsverordnung entscheidet die Behörde, die für die Anordnung der Signale und Markierungen zuständig ist.
+<sup>2</sup> Die Meldepflicht entfällt für Baustellen, die mit Gefahrensignalen, Abschrankungen oder Drehkellen genügend gesichert werden können.
 
-§ 26a 49         Beschwerden
+[^art_23a-1]: Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 
-## 1 Verkehrsanordnungen und Einspracheentscheide können beim Verwaltungsgericht angefochten werden. 50
+### § 23b[^art_23b-1] <a id="art-23b"></a>
 
-## 2 Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der Gemeinden anzufechten.
+Meldepflicht Die Gemeinden melden Verkehrsanordnungen über Fahrverbote, Mass- und Gewichtsbeschränkungen sowie Änderungen von Höchstgeschwindigkeiten mindestens 20 Tage vor deren Veröffentlichung der Dienststelle Verkehr und Infrastruktur und stellen ihr die erforderlichen Unterlagen zu.
 
-§ 26b 51         Verzeichnis
+[^art_23b-1]: Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 
-## Die Behörden führen über ihre Verkehrsanordnungen ein Verzeichnis.
+### § 24[^art_24-1] <a id="art-24"></a>
 
-§ 26c 52       Ausführung von Verkehrsanordnungen
+Veröffentlichung Verkehrsanordnungen nach Artikel 107 Absatz 1 der Strassensignalisationsverordnung sind im Kantonsblatt zu veröffentlichen.
 
-## Bei National- und Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei den übrigen Strassen die Gemeinde die Verkehrsanordnungen aus.
+[^art_24-1]: Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 
-§ 26d 53         Gebühren
+### 11
 
-## 1 Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeit- und Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
+#### § 25[^art_25-1] <a id="art-25"></a>
 
-## 2 Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 54 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
+[^art_25-1]: Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
 
-## 3 Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege 55 zur Anwendung gelangt.
+### Einsprachen
 
-## § 27 56 <a id="art-27"></a>
+#### § 26[^art_26-1] <a id="art-26"></a>
 
-## VIII. Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen 57
+Über Einsprachen nach Artikel 106 Absatz 1 der Strassensignalisationsverordnung entscheidet die Behörde, die für die Anordnung der Signale und Markierungen zuständig ist.
 
-## § 27a 58 <a id="art-27a"></a>
+[^art_26-1]: Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 
-## 1 Die Kantonspolizei ist die zuständige Behörde nach der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995 59 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981 60 (ARV 2).
+### Beschwerden
 
-## 2 Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
+#### § 26a[^art_26a-1] <a id="art-26a"></a>
+
+<sup>1</sup> Verkehrsanordnungen und Einspracheentscheide können beim Verwaltungsgericht angefochten werden.[^art_26a-2]
+
+<sup>2</sup> Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der Gemeinden anzufechten.
+
+[^art_26a-1]: Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+[^art_26a-2]: Fassung gemäss Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541).
+
+### Verzeichnis
+
+#### § 26b[^art_26b-1] <a id="art-26b"></a>
+
+Die Behörden führen über ihre Verkehrsanordnungen ein Verzeichnis.
+
+[^art_26b-1]: Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+### Ausführung von Verkehrsanordnungen
+
+#### § 26c[^art_26c-1] <a id="art-26c"></a>
+
+Bei National- und Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei den übrigen Strassen die Gemeinde die Verkehrsanordnungen aus.
+
+[^art_26c-1]: Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+### Gebühren
+
+#### § 26d[^art_26d-1] <a id="art-26d"></a>
+
+<sup>1</sup> Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeit- und Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
+
+<sup>2</sup> Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_26d-2] sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
+
+<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^art_26d-3] zur Anwendung gelangt.
+
+[^art_26d-1]: Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+[^art_26d-2]: SRL Nr. 681
+[^art_26d-3]: SRL Nr. 40
+
+#### § 27[^art_27-1] <a id="art-27"></a>
+
+12
+
+[^art_27-1]: Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
+
+## VIII. Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen[^viii_arbeits_und_ruhezeit_der_berufsmäss-1] 
+
+[^viii_arbeits_und_ruhezeit_der_berufsmäss-1]: Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
+
+### § 27a[^art_27a-1] <a id="art-27a"></a>
+
+<sup>1</sup> Die Kantonspolizei ist die zuständige Behörde nach der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995[^art_27a-2] (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981[^art_27a-3] (ARV 2).
+
+<sup>2</sup> Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
+
+[^art_27a-1]: Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
+[^art_27a-2]: SR 822.221
+[^art_27a-3]: SR 822.222
 
 ## IX. Schlussbestimmungen
 
-§ 28 61         Aufhebung bisherigen Rechts
+### § 28[^art_28-1] <a id="art-28"></a>
 
-## Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen
+Aufhebung bisherigen Rechts Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983[^art_28-2] wird aufgehoben.
 
-## Strassenverkehrsrechtes vom 23. Dezember 1983 62 wird aufgehoben.
+[^art_28-1]: Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde der bisherige § 17 neu zu § 28. 
+[^art_28-2]: G 1983 253
 
-§ 29 63            Inkrafttreten
+### § 29[^art_29-1] <a id="art-29"></a>
 
-## Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist zu veröffentlichen.
-
-## Luzern, 9. Dezember 1986
-
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Muff
-
-## Der Staatsschreiber: Schwegler
-
-\* G 1986 262. Fassung des Titels gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-1 SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-2 SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-3 Fassung des Ingresses gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-4 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2 und 18 die Bezeichnung «Polizei- und Umweltschutzdepartement» durch «Militär-, Polizei- und Umweltschutzdepartement» ersetzt.
-
-5 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-5a Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1, 17, 23b, 26a, 26c und 26d die Bezeichnung «Verkehrs- und Tiefbauamt» durch «Dienststelle Verkehr und Infrastruktur» ersetzt.
-
-6 SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-7 SR 741.01
-
-8 Fassung gemäss Änderung vom 2. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 381).
-
-9 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-10 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
-
-11 Gemäss Änderung vom 19. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 544), wurden die Unterabsätze a und c neu gefasst und Absatz 2 eingefügt.
-
-12 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 355).
-
-13 Eingefügt durch Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
-
-14 Fassung gemäss Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
-
-15 Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
-
-16 Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
-
-17 Aufgehoben durch Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25)
-
-18 Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
-
-19 Eingefügt durch Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
-
-20 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
-
-21 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
-
-22 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25).
-
-23 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
-
-24 Fassung gemäss Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408). 25 Aufgehoben durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 442).
-
-26 Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 442).
-
-27 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 355).
-
-28 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25).
-
-29 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
-
-30 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
-
-31 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
-
-32 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
-
-33 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
-
-34 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
-
-34a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
-
-35 Eingefügt durch Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300).
-
-36 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-37 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-38 vgl. Bundesbeschluss über das Nationalstrassennetz vom 21.6.1960, SR 725.113.11.
-
-39 vgl. Grossratsbeschluss über die Einreihung der Kantonsstrassen vom 8.9.1998, SRL Nr. 757.
-
-40 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-40a Fassung gemäss Smog-Verordnung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 400).
-
-40b Fassung gemäss Änderung vom 4. April 2006, in Kraft seit dem 1. Mai 2006 (G 2006 56).
-
-41 Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-42 Eingefügt durch Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300).
-
-43 Der durch Änderung vom 7. Dezember 1999 aufgehobene § 23 (G 1999 338), wurde durch Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541), wieder eingefügt.
-
-44 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-45 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-46 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-47 Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-48 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-49 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 50 Fassung gemäss Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541).
-
-51 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-52 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-53 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-54 SRL Nr. 681
-
-55 SRL Nr. 40
-
-56 Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-
-57 Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
-
-58 Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
-
-59 SR 822.221
-
-60 SR 822.222
-
-61 Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde der bisherige § 17 neu zu § 28.
-
-62 G 1983 253
-
-63 Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde der bisherige § 18 neu zu § 29. Tabelle der Änderungen der Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes (Strassenverkehrsverordnung) vom 9. Dezember 1986 (G 1986 262)
+[^art_29-1]: Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde der bisherige § 18 neu zu § 29. 
