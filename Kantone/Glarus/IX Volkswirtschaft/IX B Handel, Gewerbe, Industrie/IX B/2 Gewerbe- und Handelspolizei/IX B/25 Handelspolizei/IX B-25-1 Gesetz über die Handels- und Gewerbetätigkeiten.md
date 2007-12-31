@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IX B/25/1"
 title: "Gesetz über die Handels- und Gewerbetätigkeiten"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.25.1"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2013-05-05"
 in_force_since: "1987-10-01"
@@ -64,79 +64,161 @@ Kanton Glarus
 
 ## IX B/25/1
 
-### Art. 11 Das Mitführen von Kindern unter 14 Jahren beim Hausieren sowie das Umherziehen von Kindern unter 16 Jahren mit Schaugegenständen ist gänzlich verboten. <a id="art-11"></a>
+### Art. 11 <a id="art-11"></a>
 
-### Art. 12 Armengenössigen Kantonsbürgern werden Jahrespatente in der III. Klasse zur halben Taxe verabfolgt, sofern die Patenttaxen von den zuständigen Fürsorgebehörden bezahlt werden und Letztere den Hausierer zum Bezuge eines Armenpatentes schriftlich empfehlen. <a id="art-12"></a>
+Das Mitführen von Kindern unter 14 Jahren beim Hausieren sowie das Umherziehen von Kindern unter 16 Jahren mit Schaugegenständen ist gänzlich verboten.
 
-### Art. 13* 1 Die für die Patente zu leistenden Taxen sind im Gebührentarif zu diesem Gesetze enthalten. 2 Patenterwerber, welche nicht im Kanton Glarus wohnen, haben für den Hausierverkehr immer die doppelte Taxe gemäss Gebührentarif zu bezahlen. 3 Invaliden Kantonseinwohnern, die sich um ein Hausierpatent bewerben, kann das Departement auf schriftliches Gesuch hin die Patenttaxe teilweise oder ganz erlassen. <a id="art-13"></a>
+### Art. 12* <a id="art-12"></a>
 
-### Art. 14 Gegenstände oder Gewerbe, die im Gesetz oder Tarif nicht ausdrücklich genannt sind, werden nach Weisung des Departements in die Gebührenklassen des Tarifs eingereiht. <a id="art-14"></a>
+Das Departement kann mittellosen Gesuchstellern die Patenttaxen teilweise oder vollständig erlassen.
 
-### Art. 15 1 Wer ohne Patent oder mit einem abgelaufenen oder nicht auf seinen Namen lautenden Patent betroffen wird, ist strafbar. Die Busse beträgt die doppelte Summe des Tarifsatzes, in den der fragliche Betrieb einzureihen ist. Der Fehlbare hat den Bussenbetrag der Polizei zu hinterlegen, eventuell soll Konfiskation der Ware erfolgen. In jedem Falle muss sofort Klage beim zuständigen Gericht eingereicht werden. 2 Eltern und andere Personen, die Kinder beim Hausieren mitführen und zum gewerbsmässigen Herumziehen mit Schaugegenständen veranlassen (Art. 11), sind mit Bussen von 5–100 Franken zu bestrafen. 3 Ungebührliches Lärmen mit Instrumenten ist verboten. In der Nähe von Krankenanstalten, Asylen und Schulhäusern ist das Ausrufen verboten. 4 Personen, die beim Hausieren das Publikum durch Bettel oder Zudringlichkeit belästigen, kann das Patent entzogen werden. <a id="art-15"></a>
+### Art. 13* <a id="art-13"></a>
 
-## IX B/25/1
+<sup>1</sup> Die für die Patente zu leistenden Taxen sind im Gebührentarif zu diesem Gesetze enthalten.
+
+<sup>2</sup> Patenterwerber, welche nicht im Kanton Glarus wohnen, haben für den Hausierverkehr immer die doppelte Taxe gemäss Gebührentarif zu bezahlen.
+
+<sup>3</sup> Invaliden Kantonseinwohnern, die sich um ein Hausierpatent bewerben, kann das Departement auf schriftliches Gesuch hin die Patenttaxe teilweise oder ganz erlassen.
+
+### Art. 14 <a id="art-14"></a>
+
+Gegenstände oder Gewerbe, die im Gesetz oder Tarif nicht ausdrücklich genannt sind, werden nach Weisung des Departements in die Gebührenklassen des Tarifs eingereiht.
+
+### Art. 15 <a id="art-15"></a>
+
+<sup>1</sup> Wer ohne Patent oder mit einem abgelaufenen oder nicht auf seinen Namen lautenden Patent betroffen wird, ist strafbar. Die Busse beträgt die doppelte Summe des Tarifsatzes, in den der fragliche Betrieb einzureihen ist. Der Fehlbare hat den Bussenbetrag der Polizei zu hinterlegen, eventuell soll Konfiskation der Ware erfolgen. In jedem Falle muss sofort Klage beim zuständigen Gericht eingereicht werden.
+
+<sup>2</sup> Eltern und andere Personen, die Kinder beim Hausieren mitführen und zum gewerbsmässigen Herumziehen mit Schaugegenständen veranlassen (Art. 11), sind mit Bussen von 5–100 Franken zu bestrafen.
+
+<sup>3</sup> Ungebührliches Lärmen mit Instrumenten ist verboten. In der Nähe von Krankenanstalten, Asylen und Schulhäusern ist das Ausrufen verboten.
+
+<sup>4</sup> Personen, die beim Hausieren das Publikum durch Bettel oder Zudringlichkeit belästigen, kann das Patent entzogen werden.
 
 ## B. Ausverkäufe
 
-### Art. 16* 1 Ausverkäufe und ähnliche Veranstaltungen im Sinne dieses Gesetzes sind Veranstaltungen des Detailverkaufs, bei denen dem Käufer durch öffentliche Ankündigung in Aussicht gestellt wird, dass ihm vorübergehend besondere, vom Verkäufer sonst nicht gewährte Vergünstigungen zukommen. 2 Als öffentliche Ankündigung gelten Bekanntmachungen durch die Presse, durch Flugblätter, Zirkulare, Massenbriefe oder -karten, Kundenzeitungen, Kataloge, Prospekte, Plakate, Schaufensterausstellungen und andere zweckdienliche Mittel. <a id="art-16"></a>
+### Art. 16* <a id="art-16"></a>
 
-### Art. 17* 1 Für die Durchführung von Ausverkäufen und ähnlichen Veranstaltungen gelten die Bestimmungen der bundesrätlichen Verordnung über Ausverkäufe und ähnliche Veranstaltungen (Ausverkaufsordnung) vom 16. April 1947. 2 Der Regierungsrat ist befugt, im Rahmen von Artikel 26 der eidgenössischen Verordnung über Ausverkäufe und ähnlichen Veranstaltungen vom 16. April 1947 abweichende Vorschriften aufzustellen. <a id="art-17"></a>
-
-### Art. 18* Die Bewilligung zur Durchführung eines Ausverkaufs oder einer ähnlichen Veranstaltung erfolgt aufgrund eines schriftlichen Gesuches, welches mindestens acht Tage vorher beim Departement einzureichen ist. Das Gesuch muss folgende Angaben enthalten: a. Name oder Firma des Veranstalters; b. Art des Ausverkaufs oder der Veranstaltung; c. Beginn und Dauer des Ausverkaufs oder der Veranstaltung; d. Bezeichnung der Warengattungen, die in den Ausverkauf oder in die Veranstaltung einbezogen werden sollen, und Angabe des Gesamtwertes derselben (Inventarwert); e. Ort der Geschäftsräume, in denen die Veranstaltung durchgeführt wird. <a id="art-18"></a>
-
-### Art. 19* 1 Das Departement hat das Recht, zur Überprüfung der Angaben des Gesuchstellers neutrale Sachverständige beizuziehen und das zum Verkauf kommende Warenlager durch Polizeiorgane kontrollieren zu lassen. 2 . . . . . .** <a id="art-19"></a>
+<sup>1</sup> Ausverkäufe und ähnliche Veranstaltungen im Sinne dieses Gesetzes sind Veranstaltungen des Detailverkaufs, bei denen dem Käufer durch öffentliche
 
 ## IX B/25/1
 
-### Art. 20* Die Ankündigung eines Ausverkaufes oder einer ähnlichen Veranstaltung darf erst erfolgen, wenn der Gesuchsteller im Besitze der Bewilligung ist. <a id="art-20"></a>
+Ankündigung in Aussicht gestellt wird, dass ihm vorübergehend besondere, vom Verkäufer sonst nicht gewährte Vergünstigungen zukommen.
 
-### Art. 21* Während der Dauer der Schweizerwoche sind Ausverkäufe und ähnliche Veranstaltungen, mit Ausnahme von Totalausverkäufen infolge Todesfalls oder Aufgabe des Geschäftes, untersagt. <a id="art-21"></a>
+<sup>2</sup> Als öffentliche Ankündigung gelten Bekanntmachungen durch die Presse, durch Flugblätter, Zirkulare, Massenbriefe oder -karten, Kundenzeitungen, Kataloge, Prospekte, Plakate, Schaufensterausstellungen und andere zweckdienliche Mittel.
 
-### Art. 22* 1 Für Ausverkäufe und ähnliche Veranstaltungen werden folgende Gebühren erhoben: a. für Totalausverkäufe gemäss Artikel 2 Buchstabe a der Verordnung 1 Prozent vom Inventarwert des Warenlagers, mindestens aber 20 Franken; b. für Teilausverkäufe im Sinne von Artikel 2 Buchstabe b der Verordnung 1,5 Prozent des Inventarwertes der zu verkaufenden Waren, mindestens aber 25 Franken; c. für Saison- und Inventarausverkäufe gemäss Artikel 2 Buchstabe c der Verordnung 2 Prozent der zu verkaufenden Waren, mindestens aber 50 Franken; d. für Ausnahmeverkäufe gemäss Artikel 2 Absatz 2 der Verordnung 2,5 Prozent vom Inventarwert der zu verkaufenden Waren, mindestens aber 75 Franken. 2 Die unter den Buchstaben a–d bestimmten Gebühren gelten für je einen Monat oder Bruchteile eines solchen. 3 Totalausverkäufe bei Aufgabe des Geschäftes infolge Todesfalls sind gebührenfrei. Es muss hierfür beim Departement eine Bewilligung eingeholt werden. <a id="art-22"></a>
+### Art. 17* <a id="art-17"></a>
 
-### Art. 23* Ein Geschäftsinhaber, welcher die Bewilligung für einen Totalausverkauf erhalten hat, darf während der Dauer von 1–5 Jahren von der Beendigung des Totalausverkaufs an gerechnet in der Schweiz kein gleichartiges Geschäft mehr eröffnen. Die Sperrfrist wird dem Geschäftsinhaber bei der Erteilung der Bewilligung des Ausverkaufes bekanntgegeben. <a id="art-23"></a>
+<sup>1</sup> Für die Durchführung von Ausverkäufen und ähnlichen Veranstaltungen gelten die Bestimmungen der bundesrätlichen Verordnung über Ausverkäufe und ähnliche Veranstaltungen (Ausverkaufsordnung) vom 16. April 1947.
+
+<sup>2</sup> Der Regierungsrat ist befugt, im Rahmen von Artikel 26 der eidgenössischen Verordnung über Ausverkäufe und ähnlichen Veranstaltungen vom 16. April 1947 abweichende Vorschriften aufzustellen.
+
+### Art. 18* <a id="art-18"></a>
+
+Die Bewilligung zur Durchführung eines Ausverkaufs oder einer ähnlichen Veranstaltung erfolgt aufgrund eines schriftlichen Gesuches, welches mindestens acht Tage vorher beim Departement einzureichen ist. Das Gesuch muss folgende Angaben enthalten: a. Name oder Firma des Veranstalters; b. Art des Ausverkaufs oder der Veranstaltung; c. Beginn und Dauer des Ausverkaufs oder der Veranstaltung; d. Bezeichnung der Warengattungen, die in den Ausverkauf oder in die Veranstaltung einbezogen werden sollen, und Angabe des Gesamtwertes derselben (Inventarwert); e. Ort der Geschäftsräume, in denen die Veranstaltung durchgeführt wird.
+
+### Art. 19* <a id="art-19"></a>
+
+<sup>1</sup> Das Departement hat das Recht, zur Überprüfung der Angaben des Gesuchstellers neutrale Sachverständige beizuziehen und das zum Verkauf kommende Warenlager durch Polizeiorgane kontrollieren zu lassen.
+
+<sup>2</sup> . . . . . .**
+
+### Art. 20* <a id="art-20"></a>
+
+Die Ankündigung eines Ausverkaufes oder einer ähnlichen Veranstaltung darf erst erfolgen, wenn der Gesuchsteller im Besitze der Bewilligung ist.
+
+## IX B/25/1
+
+### Art. 21* <a id="art-21"></a>
+
+Während der Dauer der Schweizerwoche sind Ausverkäufe und ähnliche Veranstaltungen, mit Ausnahme von Totalausverkäufen infolge Todesfalls oder Aufgabe des Geschäftes, untersagt.
+
+### Art. 22* <a id="art-22"></a>
+
+<sup>1</sup> Für Ausverkäufe und ähnliche Veranstaltungen werden folgende Gebühren erhoben: a. für Totalausverkäufe gemäss Artikel 2 Buchstabe a der Verordnung 1 Prozent vom Inventarwert des Warenlagers, mindestens aber 20 Franken; b. für Teilausverkäufe im Sinne von Artikel 2 Buchstabe b der Verordnung 1,5 Prozent des Inventarwertes der zu verkaufenden Waren, mindestens aber 25 Franken; c. für Saison- und Inventarausverkäufe gemäss Artikel 2 Buchstabe c der Verordnung 2 Prozent der zu verkaufenden Waren, mindestens aber 50 Franken; d. für Ausnahmeverkäufe gemäss Artikel 2 Absatz 2 der Verordnung 2,5 Prozent vom Inventarwert der zu verkaufenden Waren, mindestens aber 75 Franken.
+
+<sup>2</sup> Die unter den Buchstaben a–d bestimmten Gebühren gelten für je einen Monat oder Bruchteile eines solchen.
+
+<sup>3</sup> Totalausverkäufe bei Aufgabe des Geschäftes infolge Todesfalls sind gebührenfrei. Es muss hierfür beim Departement eine Bewilligung eingeholt werden.
+
+### Art. 23* <a id="art-23"></a>
+
+Ein Geschäftsinhaber, welcher die Bewilligung für einen Totalausverkauf erhalten hat, darf während der Dauer von 1–5 Jahren von der Beendigung des Totalausverkaufs an gerechnet in der Schweiz kein gleichartiges Geschäft mehr eröffnen. Die Sperrfrist wird dem Geschäftsinhaber bei der Erteilung der Bewilligung des Ausverkaufes bekanntgegeben.
 
 ## C. Unlauterer Wettbewerb
 
-### Art. 24* 1 Es ist bei der Ausübung des Handels verboten, in der Anpreisung des eigenen Geschäftes oder in der Äusserung über Konkurrenten Mittel anzuwenden, die Treu und Glauben im Verkehr widersprechen oder einen schwindelhaften Charakter tragen. Insbesondere ist verboten, in öffent- <a id="art-24"></a>
+### Art. 24* <a id="art-24"></a>
+
+<sup>1</sup> Es ist bei der Ausübung des Handels verboten, in der Anpreisung des eigenen Geschäftes oder in der Äusserung über Konkurrenten Mittel anzuwenden, die Treu und Glauben im Verkehr widersprechen oder einen schwindelhaften Charakter tragen. Insbesondere ist verboten, in öffent - lichen Bekanntmachungen über geschäftliche Verhältnisse unrichtige Angaben zu machen, die den Anschein eines besonders günstigen Angebotes hervorrufen, oder besondere Vorteile (Prämien, freie Fahrt, ausser gewöhn - liche Rabatte und dgl.) zuzusichern.
 
 ## IX B/25/1
 
-## lichen Bekanntmachungen über geschäftliche Verhältnisse unrichtige Angaben zu machen, die den Anschein eines besonders günstigen Angebotes hervorrufen, oder besondere Vorteile (Prämien, freie Fahrt, aussergewöhnliche Rabatte und dgl.) zuzusichern. 2 Übertretungen dieses Verbots werden mit einer Geldbusse von 100–500 Franken bestraft.[^lichen_bekanntmachungen_über_geschäftlic-1]
+<sup>2</sup> Übertretungen dieses Verbots werden mit einer Geldbusse von 100–500 Franken bestraft.[^ix_b_25_1-1]
 
-[^lichen_bekanntmachungen_über_geschäftlic-1]: Vgl. dazu die Strafbestimmungen des Bundesrechtes über den unlauteren Wettbewerb.
+[^ix_b_25_1-1]: Vgl. dazu die Strafbestimmungen des Bundesrechtes über den unlauteren Wett - bewerb.
 
 ## D. Versteigerungen, Wanderlager, Automaten[^d_versteigerungen_wanderlager_automaten2-1]
 
 [^d_versteigerungen_wanderlager_automaten2-1]: Der ganze Abschnitt D wurde neu eingefügt.
 
-### Art. 25* 1 Die Versteigerung von Handelswaren aller Art und das vorübergehende Feilbieten eines Warenlagers sind bewilligungspflichtig. 2 Gesuche um Durchführung einer solchen Veranstaltung sind unter Angabe des Veranstalters, des Zeitpunktes, der Dauer und des Ortes der Veranstaltung sowie des Wertes der zu versteigernden oder zu verkaufenden Waren mindestens eine Woche zum Voraus beim Departement einzureichen. 3 Die Taxe beträgt 5 Prozent des Inventarwertes, mindestens aber 50 Franken je Tag und Ort. <a id="art-25"></a>
+### Art. 25* <a id="art-25"></a>
 
-### Art. 25<sup>a</sup>* 1 Veranstaltungen von Waren- und Modellausstellungen, Vorführungen, Modeschauen, die ausserhalb der gewohnten Geschäftslokale erfolgen, sind bewilligungspflichtig. Die Taxe beträgt 10–60 Franken pro Tag und pro Ausstellungslokal. Diese Veranstaltungen unterstehen den Bestimmungen des Gesetzes über die Sonntagsruhe und den Ladenschluss. 2 Diesem Gesetz sind jedoch nicht unterstellt gemeinsame Ausstellungen mehrerer einheimischer Firmen und Gewerbetreibender, wie z.B. Weihnachts- und Gewerbeausstellungen, ebenso Warenverkäufe gemeinnütziger und kultureller Institutionen, ebenso Verkauf von Handarbeiten Kranker oder Invalider. <a id="art-25a"></a>
+<sup>1</sup> Die Versteigerung von Handelswaren aller Art und das vorübergehende Feilbieten eines Warenlagers sind bewilligungspflichtig.
 
-### Art. 26* 1 Patentfrei sind: a. die betreibungs- und konkursrechtlichen Versteigerungen; b. die öffentliche Versteigerung von Hausrätlichkeiten, Feldgerätschaften und Werkzeug aus dem Nachlass von Verstorbenen, bei Aufhebung eines Haushaltes sowie in Fällen des Wegzuges von Kantonseinwohnern; c. die öffentliche Versteigerung von Handelswaren aus dem Nachlass von Verstorbenen, sofern das betreffende Geschäft nicht weitergeführt wird. 2 In allen diesen Fällen muss auch keine Bewilligung eingeholt werden. <a id="art-26"></a>
+<sup>2</sup> Gesuche um Durchführung einer solchen Veranstaltung sind unter Angabe des Veranstalters, des Zeitpunktes, der Dauer und des Ortes der Veranstaltung sowie des Wertes der zu versteigernden oder zu verkaufenden Waren mindestens eine Woche zum Voraus beim Departement einzureichen.
+
+<sup>3</sup> Die Taxe beträgt 5 Prozent des Inventarwertes, mindestens aber 50 Franken je Tag und Ort.
+
+### Art. 25<sup>a</sup>* <a id="art-25a"></a>
+
+<sup>1</sup> Veranstaltungen von Waren- und Modellausstellungen, Vorführungen, Modeschauen, die ausserhalb der gewohnten Geschäftslokale erfolgen, sind bewilligungspflichtig. Die Taxe beträgt 10–60 Franken pro Tag und pro Ausstellungslokal. Diese Veranstaltungen unterstehen den Bestimmungen des Gesetzes über die Sonntagsruhe und den Ladenschluss.
+
+<sup>2</sup> Diesem Gesetz sind jedoch nicht unterstellt gemeinsame Ausstellungen mehrerer einheimischer Firmen und Gewerbetreibender, wie z.B. Weihnachts- und Gewerbeausstellungen, ebenso Warenverkäufe gemeinnütziger und kultureller Institutionen, ebenso Verkauf von Handarbeiten Kranker oder Invalider.
+
+### Art. 26* <a id="art-26"></a>
+
+<sup>1</sup> Patentfrei sind: a. die betreibungs- und konkursrechtlichen Versteigerungen; b. die öffentliche Versteigerung von Hausrätlichkeiten, Feldgerätschaften und Werkzeug aus dem Nachlass von Verstorbenen, bei Aufhebung eines Haushaltes sowie in Fällen des Wegzuges von Kantonseinwohnern; c. die öffentliche Versteigerung von Handelswaren aus dem Nachlass von Verstorbenen, sofern das betreffende Geschäft nicht weitergeführt wird.
+
+<sup>2</sup> In allen diesen Fällen muss auch keine Bewilligung eingeholt werden.
 
 ## IX B/25/1
 
-### Art. 27* Der Warenvertrieb durch Automaten ausserhalb des Geschäftslokales ist patentpflichtig. Es werden hierfür lediglich Jahrespatente zu einer Gebühr von 30–500 Franken je Automat erteilt. <a id="art-27"></a>
+### Art. 27* <a id="art-27"></a>
+
+Der Warenvertrieb durch Automaten ausserhalb des Geschäftslokales ist patentpflichtig. Es werden hierfür lediglich Jahrespatente zu einer Gebühr von 30–500 Franken je Automat erteilt.
 
 ## E. Allgemeine Bestimmungen
 
-### Art. 28* Handwerker, die ihren Beruf oder ihr Gewerbe im Umherziehen im Sinne von <a id="art-28"></a>
+### Art. 28* <a id="art-28"></a>
 
-### Artikel 2 Buchstabe c dieses Gesetzes ausüben, haben folgende Patenttaxen zu entrichten: a. Kantonseinwohner die Hausierpatenttaxe III. Klasse; b. Nichtkantonseinwohner die 1<sup>1</sup>/<sup>2</sup>fache Hausierpatenttaxe III. Klasse. <a id="art-2"></a>
+Handwerker, die ihren Beruf oder ihr Gewerbe im Umherziehen im Sinne von Artikel 2 Buchstabe c dieses Gesetzes ausüben, haben folgende Patenttaxen zu entrichten: a. Kantonseinwohner die Hausierpatenttaxe III. Klasse; b. Nichtkantonseinwohner die 1<sup>1</sup>/<sup>2</sup>fache Hausierpatenttaxe III. Klasse.
 
-### Art. 29* 1 Herumziehende Besitzer von Kunstwerken sowie Musikanten, Artisten, Suggesteure, Vortragende usw., welche öffentlich auftreten und ein Eintrittsgeld verlangen, erhalten Tagespatente, die 4–10 Franken kosten; Nichtkantonseinwohner bezahlen die doppelte Taxe. 2 Vorträge, welche von Vereinen des Kantons veranstaltet werden, sind nicht patentpflichtig. 3 Die Besitzer von Wandermenagerien haben sich darüber auszuweisen, dass ihre Tiere und deren Käfige sich in gutem Zustande befinden. 4 Für jeden Tag, an dem eine Menagerie für das Publikum geöffnet ist, bezahlt der Besitzer oder Leiter eine Patenttaxe von 5–20 Franken. <a id="art-29"></a>
+### Art. 29* <a id="art-29"></a>
+
+<sup>1</sup> Herumziehende Besitzer von Kunstwerken sowie Musikanten, Artisten, Suggesteure, Vortragende usw., welche öffentlich auftreten und ein Eintrittsgeld verlangen, erhalten Tagespatente, die 4–10 Franken kosten; Nichtkantonseinwohner bezahlen die doppelte Taxe.
+
+<sup>2</sup> Vorträge, welche von Vereinen des Kantons veranstaltet werden, sind nicht patentpflichtig.
+
+<sup>3</sup> Die Besitzer von Wandermenagerien haben sich darüber auszuweisen, dass ihre Tiere und deren Käfige sich in gutem Zustande befinden.
+
+<sup>4</sup> Für jeden Tag, an dem eine Menagerie für das Publikum geöffnet ist, bezahlt der Besitzer oder Leiter eine Patenttaxe von 5–20 Franken.
 
 ### Nicht- Kantons- Einwohner
 
 ### Fr.
 
-#### Art. 30* 1 Der Regierungsrat ist mit dem Vollzug des Gesetzes beauftragt. 2 Die vorher für längere Zeitdauer gelösten Patente gelten noch bis zum Ablauf derselben. 3 Mit Annahme dieses Gesetzes tritt das Gesetz vom 12. Mai 1912 betreffend Handelspolizei des Kantons Glarus[^art_30-1] ausser Kraft. <a id="art-30"></a>
+#### Art. 30* <a id="art-30"></a>
+
+<sup>1</sup> Der Regierungsrat ist mit dem Vollzug des Gesetzes beauftragt.
+
+<sup>2</sup> Die vorher für längere Zeitdauer gelösten Patente gelten noch bis zum Ablauf derselben.
+
+<sup>3</sup> Mit Annahme dieses Gesetzes tritt das Gesetz vom 12. Mai 1912 betreffend Handelspolizei des Kantons Glarus[^art_30-1] ausser Kraft.
+
+<sup>4</sup> Für Vorstellungen von Wander-Lichtspielunternehmungen ist die Genehmigung der Ortspolizeibehörde (Gemeinderat) erforderlich; die Lichtspielvorführungen unterliegen der Aufsicht der Ortspolizei; es gelten hierfür die Bestimmungen der Verordnung über Einrichtung und Betrieb von Lichtspieltheatern.
+
+<sup>5</sup> Die Patenttaxe für Wander-Lichtspielvorführungen beträgt 5–20 Franken im Tag.
 
 [^art_30-1]: LB 2 33 7.5.2006–30/31
-
-## 4 Für Vorstellungen von Wander-Lichtspielunternehmungen ist die Genehmigung der Ortspolizeibehörde (Gemeinderat) erforderlich; die Lichtspielvorführungen unterliegen der Aufsicht der Ortspolizei; es gelten hierfür die Bestimmungen der Verordnung über Einrichtung und Betrieb von Lichtspieltheatern. 5 Die Patenttaxe für Wander-Lichtspielvorführungen beträgt 5–20 Franken im Tag.
 
 ## IX B/25/1
 
@@ -146,11 +228,17 @@ Kanton Glarus
 
 ## Gegenstände
 
-## 1. Klasse Seiden- und Bandwaren, Wolltuch und Kleider, fertige Hemden aller Art, Blusen, Arbeiterhosen, Hosenträger, Portemonnaies, Leinen-, ordinäre Woll- und Baumwollwaren, Bettdecken, Bettfedern, Barchent, Teppiche, Wachstuch, Fensterrouleaux, Broderien, Spitzen und Spitzeneinsätze, feine Fransen, Floretseide, Hanf, Flachs, Porzellan- und Kristallwaren, Glas, Fayence, Messer, Christofle- und Quincailleriewaren, Spielwaren, optische Instrumente, Schreinerarbeiten: Tische, Stühle und andere Möbelwaren, roh, furniert und poliert; ferner Schuhwaren aller Art, Pantoffeln mit Ledersohle, mit Stramin und andern farbigen Garnen brodiert oder mit Plüsch überzogen und garniert, Handschuhe, Pelz- und Kürschnerwaren, seidene Regen- und Sonnenschirme, Gewürz- und Spezereiwaren, Parfümerie, Toilettenseife, Hüte, Bein- und Holzschnitzwaren, Guttaperchawaren, Gipsfiguren, Muschelwaren
+1\. Klasse
 
-## 2. Klasse Glocken, Sensen, ordinäre gestrickte Woll- und Baumwollwaren, Kappen, Tabak und Zigarren, Bücher und Kupferstiche, Bilder, Photographien, Stahlfedern, Bleistifte, Siegellack, Couverts, Papier, Tinte, Stöcke, nichtseidene Regenschirme, Schwämme und Waschleder, Bürstenwaren, Ansichtskarten
+Seiden- und Bandwaren, Wolltuch und Kleider, fertige Hemden aller Art, Blusen, Arbeiterhosen, Hosenträger, Portemonnaies, Leinen-, ordinäre Woll- und Baumwollwaren, Bettdecken, Bettfedern, Barchent, Teppiche, Wachstuch, Fensterrouleaux, Broderien, Spitzen und Spitzeneinsätze, feine Fransen, Floretseide, Hanf, Flachs, Porzellan- und Kristallwaren, Glas, Fayence, Messer, Christofle- und Quincailleriewaren, Spielwaren, optische Instrumente, Schreinerarbeiten: Tische, Stühle und andere Möbelwaren, roh, furniert und poliert; ferner Schuhwaren aller Art, Pantoffeln mit Ledersohle, mit Stramin und andern farbigen Garnen brodiert oder mit Plüsch überzogen und garniert, Handschuhe, Pelz- und Kürschnerwaren, seidene Regen- und Sonnenschirme, Gewürz- und Spezereiwaren, Parfümerie, Toilettenseife, Hüte, Bein- und Holzschnitzwaren, Guttaperchawaren, Gipsfiguren, Muschelwaren
 
-## 3. Klasse Eisen- und Drahtstiften, Blechwaren, Sämereien, Geisselstöcke, Hahnen, Steingut- und gewöhnliche Töpferwaren, Nadeln, Wetzsteine, ordinäre Stroh-, Korb- und Holzwaren, Putzpulver, Fleckenseife, Gartenmöbel, Woll- und Baumwollgarne, Baumwollstoffresten, nicht mehr als 3 m messsend, Endenschuhe, Öl, gewöhnliche Seife, Kerzen, Amlung, Wagenschmiere und Pech, Pantoffeln mit Tuch- oder Ledersohle aus gewöhnlichen Tuchstoffen oder Tuchabfällen, frei von jeder Broderie
+2\. Klasse
+
+Glocken, Sensen, ordinäre gestrickte Woll- und Baumwollwaren, Kappen, Tabak und Zigarren, Bücher und Kupferstiche, Bilder, Photographien, Stahlfedern, Bleistifte, Siegellack, Couverts, Papier, Tinte, Stöcke, nichtseidene Regenschirme, Schwämme und Waschleder, Bürstenwaren, Ansichtskarten
+
+3\. Klasse
+
+Eisen- und Drahtstiften, Blechwaren, Sämereien, Geisselstöcke, Hahnen, Steingut- und gewöhnliche Töpferwaren, Nadeln, Wetzsteine, ordinäre Stroh-, Korb- und Holzwaren, Putzpulver, Fleckenseife, Gartenmöbel, Woll- und Baumwollgarne, Baumwollstoffresten, nicht mehr als 3 m messsend, Endenschuhe, Öl, gewöhnliche Seife, Kerzen, Amlung, Wagenschmiere und Pech, Pantoffeln mit Tuch- oder Ledersohle aus gewöhnlichen Tuchstoffen oder Tuchabfällen, frei von jeder Broderie
 
 ## IX B/25/1
 
@@ -166,27 +254,38 @@ gemeinde am 7. Mai 1922)
 | Kantons- | Kantons- | Kantons- | Kantons- | Kantons- |
 | Einwohner | Einwohner | Einwohner | Einwohner | Einwohner |
 | Fr. | Fr. | Fr. | Fr. | Fr. |
-
-## 30.– 60.– 50.– 100.– 60.– 120.–
-
-## 15.– 30.– 25.– 50.– 30.– 60.–
-
-## 10.– 20.– 15.– 30.– 20.– 40.–
+| 30.– | 60.– | 50.– | 100.– | 60.– | 120.– |
+| 15.– | 30.– | 25.– | 50.– | 30.– | 60.– |
+| 10.– | 20.– | 15.– | 30.– | 20.– | 40.– |
 
 ## IX B/25/1
 
-### Art. 30<sup>a</sup> 1 Gegen Verfügungen von Gemeindebehörden kann binnen 30 Tagen beim Departement Beschwerde erhoben werden. 2 Gegen Verfügungen des Departements kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden. 3 Beschwerdeentscheide des Departements sowie des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^art_30-2] der <a id="art-30a"></a>
+### Art. 30<sup>a</sup> <a id="art-30a"></a>
+
+<sup>1</sup> Gegen Verfügungen von Gemeindebehörden kann binnen 30 Tagen beim Departement Beschwerde erhoben werden.
+
+<sup>2</sup> Gegen Verfügungen des Departements kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+
+<sup>3</sup> Beschwerdeentscheide des Departements sowie des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^art_30-2] der Beschwerde an das Verwaltungsgericht.
 
 [^art_30-2]: GS III G/1
 
-## Beschwerde an das Verwaltungsgericht.
+### Art. 31* <a id="art-31"></a>
 
-### Art. 31* Übertretungen dieses Gesetzes werden vom zuständigen Richter mit Geldbussen von 20–200 Franken bestraft, sofern für die Übertretungen einzelner Bestimmungen nicht besondere Bussenandrohungen bestehen[^art_31-1]. <a id="art-31"></a>
+Übertretungen dieses Gesetzes werden vom zuständigen Richter mit Geldbussen von 20–200 Franken bestraft, sofern für die Übertretungen einzelner Bestimmungen nicht besondere Bussenandrohungen bestehen[^art_31-1].
 
-[^art_31-1]: Vgl. dazu die Strafbestimmungen des Bundesrechtes über den unlauteren Wettbewerb.
+[^art_31-1]: Vgl. dazu die Strafbestimmungen des Bundesrechtes über den unlauteren Wett - bewerb.
 
 ### Art. 32[^art_32-1] <a id="art-32"></a>
 
+. . . . . .
+
 [^art_32-1]: Text wurde weggelassen wegen Ungenauigkeit und weil er in Hauptsache das Inkrafttreten der 1948 geänderten Artikel regelte (Inkrafttreten mit Annahme durch die LG).
 
-## . . . . . .
+## IX B/25/1
+
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art.1 Abs. 2, 7, 13 Abs. 3, 14, 18, 19 Abs.1, 22 Abs. 3, 25 Abs. 2, 30<sup>a</sup> in Kraft ab LG 2006
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 321) Art. 12 in Kraft ab 1. Januar 2008; s. auch Übergangsbestimmungen (Kantonalisierung Sozial- und Vormundschaftswesen)
+
+1.7.2007–32
