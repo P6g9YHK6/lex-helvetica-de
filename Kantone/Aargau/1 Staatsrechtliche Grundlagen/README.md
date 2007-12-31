@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
+![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,4 @@
 | [16](16%20Staatspersonal/) | Staatspersonal | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Staatspersonal/160%20Allgemeines/">160</a> Allgemeines (6)<br>📂 <a href="16%20Staatspersonal/161%20Dienstverh%C3%A4ltnis/">161</a> Dienstverhältnis – Besoldung (5)<br>📂 <a href="16%20Staatspersonal/163%20Pensionen/">163</a> Pensionen – Renten (4)<br>📂 <a href="16%20Staatspersonal/165%20Personalrecht/">165</a> Personalrecht (9)</details> |
 | [17](17%20Gemeinden/) | Gemeinden | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Gemeinden/171%20Allgemeines/">171</a> Allgemeines (4)</details> |
 | [18](18%20Vereinbarungen/) | Vereinbarungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="18%20Vereinbarungen/181%20Internationale%20und%20interkantonale%20Vereinbarungen/">181</a> Internationale und interkantonale Vereinbarungen (3)</details> |
-| [19](19%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Staat%20und%20Kirche/191%20Bistum%20Basel/">191</a> Bistum Basel (2)<br>📂 <a href="19%20Staat%20und%20Kirche/195%20Kloster%20Fahr/">195</a> Kloster Fahr (1)<br>📂 <a href="19%20Staat%20und%20Kirche/197%20Eidgen%C3%B6ssischer%20Bettag/">197</a> Eidgenössischer Bettag (1)</details> |
+| [19](19%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Staat%20und%20Kirche/191%20Bistum%20Basel/">191</a> Bistum Basel (2)<br>📂 <a href="19%20Staat%20und%20Kirche/195%20Kloster%20Fahr/">195</a> Kloster Fahr (2)<br>📂 <a href="19%20Staat%20und%20Kirche/197%20Eidgen%C3%B6ssischer%20Bettag/">197</a> Eidgenössischer Bettag (1)</details> |
