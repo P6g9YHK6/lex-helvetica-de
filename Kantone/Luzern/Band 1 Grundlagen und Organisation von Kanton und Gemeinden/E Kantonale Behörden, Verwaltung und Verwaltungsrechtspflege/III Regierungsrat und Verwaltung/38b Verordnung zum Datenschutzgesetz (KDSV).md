@@ -4,144 +4,123 @@ nr: "38b"
 title: "Verordnung zum Datenschutzgesetz"
 short: "KDSV"
 link: "https://srl.lu.ch/app/de/texts_of_law/38b"
-version_date: "2005-10-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1991-02-26"
 in_force_since: "2005-10-01"
 source_format: "pdf"
 ---
 
-# Verordnung zum Datenschutzgesetz
+# Nr. 38b Verordnung zum Datenschutzgesetz 
 
-vom 26. Februar 1991<sup>*</sup>
+## vom 26. Februar 1991* (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 3 Absatz 1c, 7 Absatz 2, 10 Absatz 3 und 20 des Datenschutzgesetzes vom 2. Juli 1990 <sup>1</sup>   ,
-
-<sup>2</sup>
+gestützt auf die §§ 3 Absatz 1c, 7 Absatz 2, 10 Absatz 3, 12a Absatz 3 und 20 des Datenschutzgesetzes vom 2. Juli 1990[^vom_26_februar_1991_stand_1_januar_2008-1],[^vom_26_februar_1991_stand_1_januar_2008-2]
 
 beschliesst:
 
-## § 1 Unbefugtes Bearbeiten <a id="art-1"></a>
+[^vom_26_februar_1991_stand_1_januar_2008-1]: SRL Nr. 38
+[^vom_26_februar_1991_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 4. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 291). 
 
-Das Bearbeiten von Personendaten ist unbefugt, wenn es gegen die Bestimmungen des Datenschutzgesetzes <sup>3</sup> , gegen geschriebenes und ungeschriebenes Verfassungsrecht des Bundes und des Kantons oder gegen die übrige Rechtsordnung verstösst.
+### § 1 <a id="art-1"></a>
 
-## § 2 Personengesellschaften <a id="art-2"></a>
+Unbefugtes Bearbeiten Das Bearbeiten von Personendaten ist unbefugt, wenn es gegen die Bestimmungen des Datenschutzgesetzes[^art_1-1] , gegen geschriebenes und ungeschriebenes Verfassungsrecht des Bundes und des Kantons oder gegen die übrige Rechtsordnung verstösst.
 
-Personengesellschaften des Handelsrechts sind die Kollektivgesellschaft und die Kommanditgesellschaft.
+[^art_1-1]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## § 3 <sup>4</sup> Unterstellte Gemeinwesen <a id="art-3"></a>
+### § 2 <a id="art-2"></a>
 
-Neben dem Kanton und den Einwohner-, Kirch- und Korporationsgemeinden sind die Gebäudeversicherung des Kantons Luzern und die Universität Luzern als Anstalten dem Datenschutzgesetz unterstellt.
+Personengesellschaften Personengesellschaften des Handelsrechts sind die Kollektivgesellschaft und die Kommanditgesellschaft.
 
-## § 4 Durch Entscheid zu erledigende Verwaltungssache <a id="art-4"></a>
+### § 3[^art_3-1] <a id="art-3"></a>
 
-Eine durch Entscheid zu erledigende Verwaltungssache liegt vor, wenn im Verlauf oder am Ende des Verfahrens Entscheide zu treffen sind, unabhängig davon, ob der Entscheidsfällung oder aber andern Anliegen, wie der Gewährung von Hilfe und Betreuung (Führung von Vormundschaften und ähnliche Verfahren), die grössere Bedeutung zukommt.
+Unterstellte Gemeinwesen Neben dem Kanton und den Einwohner-, Kirch- und Korporationsgemeinden sind die Gebäudeversicherung des Kantons Luzern, die Universität Luzern und die Lustat Statistik Luzern als Anstalten dem Datenschutzgesetz unterstellt. 2
 
-## § 5 Verhältnismässigkeit des Bearbeitens <a id="art-5"></a>
+[^art_3-1]: Fassung gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208). 
 
-Das Bearbeiten von Personendaten ist verhältnismässig, wenn
+### § 4[^art_4-1] <a id="art-4"></a>
 
-a.    die Form des Bearbeitens und der Inhalt der Personendaten geeignet sind, die Erfüllung der öffentlichen Aufgabe zu ermöglichen oder unter Vorbehalt von § 5 Absatz 2b des Datenschutzgesetzes zu erleichtern, und
+[^art_4-1]: Aufgehoben durch Änderung vom 4. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 291).
 
-b.   von verschiedenen in Frage kommenden Formen und Personendaten jene gewählt werden, welche die Persönlichkeit der betroffenen Person möglichst schonen.
+### § 5 <a id="art-5"></a>
 
-## § 6 Datensicherung <a id="art-6"></a>
+Verhältnismässigkeit des Bearbeitens Das Bearbeiten von Personendaten ist verhältnismässig, wenn a. die Form des Bearbeitens und der Inhalt der Personendaten geeignet sind, die Erfüllung der öffentlichen Aufgabe zu ermöglichen oder unter Vorbehalt von § 5 Absatz 2b des Datenschutzgesetzes zu erleichtern, und b. von verschiedenen in Frage kommenden Formen und Personendaten jene gewählt werden, welche die Persönlichkeit der betroffenen Person möglichst schonen.
+
+### § 6 Datensicherung <a id="art-6"></a>
 
 <sup>1</sup> Freien, unbeaufsichtigten Zugang zu Räumen, in denen Personendaten bearbeitet werden, haben nur Personen im Rahmen ihrer Dienstpflichten.
 
 <sup>2</sup> Die Organe bestimmen die zum Bearbeiten von Daten befugten Personen und deren Zugriffsrecht.
 
-<sup>3</sup> Beim Einsatz von Mitteln der Informatik richtet sich die Datensicherung nach den Vorschriften der Informatik-Verordnung <sup>5</sup>   .
+<sup>3</sup> Beim Einsatz von Mitteln der Informatik richtet sich die Datensicherung nach den Vorschriften der Informatik-Verordnung[^art_6-1] .
 
-## § 7 Bekanntgeben von Personendaten der Polizei <a id="art-7"></a>
+[^art_6-1]: SRL Nr. 39
 
-<sup>1</sup> Soweit nicht ein Rechtssatz dazu verpflichtet oder ermächtigt, dürfen Personendaten, die von der Polizei ausserhalb hängiger Strafverfahren zur Verhütung oder Verfolgung strafbarer Handlungen bearbeitet werden, nichtpolizeilichen Organen oder Dritten nur auf schriftliches Gesuch hin und nur mit Einwilligung des Vorstehers des Justiz- und Sicherheitsdepartementes <sup>6</sup>    bekanntgegeben werden. Im Gesuch ist darzulegen, dass die Voraussetzungen des § 9 Absatz 1b bzw. des § 10 Absatz 1b des Datenschutzgesetzes erfüllt sind.
+### § 7 Bekanntgeben von Personendaten der Polizei <a id="art-7"></a>
 
-<sup>2</sup> Für das Bekanntgeben bestimmter Personendaten kann der Vorsteher des Justiz- und Sicherheitsdepartementes <sup>6</sup>    seine Befugnis zur Einwilligung an die Polizeikommandanten delegieren.
+<sup>1</sup> Soweit nicht ein Rechtssatz dazu verpflichtet oder ermächtigt, dürfen Personendaten, die von der Polizei ausserhalb hängiger Strafverfahren zur Verhütung oder Verfolgung strafbarer Handlungen bearbeitet werden, nichtpolizeilichen Organen oder Dritten nur auf schriftliches Gesuch hin und nur mit Einwilligung des Vorstehers des Justiz- und Sicherheitsdepartementes[^art_7-1]  bekanntgegeben werden. Im Gesuch ist darzulegen, dass die Voraussetzungen des § 9 Absatz 1b bzw. des § 10 Absatz 1b des Datenschutzgesetzes erfüllt sind.
 
-## § 8 Bekanntgeben von Personendaten zur Veröffentlichung <a id="art-8"></a>
+<sup>2</sup> Für das Bekanntgeben bestimmter Personendaten kann der Vorsteher des Justiz- und Sicherheitsdepartementes[^art_7-2]  seine Befugnis zur Einwilligung an die Polizeikommandanten delegieren. 3
 
-<sup>1</sup> Zur Veröffentlichung von Personendaten dürfen bekanntgegeben werden:
+[^art_7-1]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
+[^art_7-2]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
 
-a.    für Adressbücher und ähnliche Nachschlagewerke: Name, Vorname, Titel, Firma und Adresse von Personen und Personengesellschaften sowie deren Eigentum an Grundstücken am Wohnort oder Sitz;
+### § 8 Bekanntgeben von Personendaten zur Veröffentlichung <a id="art-8"></a>
 
-b.   für das Verzeichnis der Fahrzeughalter <sup>7</sup>    und Schiffshalter: Name, Vorname oder Firma und Adresse von Inhabern eines Kontrollschildes; <sup>8</sup>
-
-c.    für den Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke: Name, Vorname, Titel, Beruf, Geburtsjahr, Adresse, Heimatort sowie Funktion von Personen, die im öffentlichen Dienst stehen oder gestanden haben;
-
-d.   für Zeitschriften und andere periodische Veröffentlichungen und Mitteilungen: Personendaten im Zusammenhang mit Geburten, Todesfällen, Verkündungen und Trauungen nach Massgabe der Verordnung über das Zivilstandswesen <sup>9</sup>   .
+<sup>1</sup> Zur Veröffentlichung von Personendaten dürfen bekanntgegeben werden: a. für Adressbücher und ähnliche Nachschlagewerke: Name, Vorname, Titel, Firma und Adresse von Personen und Personengesellschaften sowie deren Eigentum an Grundstücken am Wohnort oder Sitz; b. für das Verzeichnis der Fahrzeughalter[^art_8-1] und Schiffshalter: Name, Vorname oder Firma und Adresse von Inhabern eines Kontrollschildes;[^art_8-2] c. für den Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke: Name, Vorname, Titel, Beruf, Geburtsjahr, Adresse, Heimatort sowie Funktion von Personen, die im öffentlichen Dienst stehen oder gestanden haben; d. für Zeitschriften und andere periodische Veröffentlichungen und Mitteilungen: Personendaten im Zusammenhang mit Geburten, Todesfällen, Verkündungen und Trauungen nach Massgabe der Verordnung über das Zivilstandswesen[^art_8-3] .
 
 <sup>2</sup> Vorbehalten bleiben die Sperre von Personendaten gemäss § 11 Absatz 4 des Datenschutzgesetzes und andere rechtmässig zugelassene Ausnahmen von der Veröffentlichung.
 
 <sup>3</sup> Auf das Bekanntgeben der Personendaten gemäss Absatz 1 besteht kein Rechtsanspruch.
 
-## § 9 Veröffentlichung der Register <a id="art-9"></a>
+[^art_8-1]: Die Rechtsgrundlage für die Veröffentlichung des Verzeichnisses der Fahrzeughalter findet sich in Artikel 104 Absatz 5 des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958 (SR 741.01). 
+[^art_8-2]: Fassung gemäss Änderung vom 25. August 1992, in Kraft seit dem 1. September 1992 (G 1992 269).
+[^art_8-3]: SRL Nr. 203
 
-Die Register über die Datensammlungen sind öffentlich. Sie sind periodisch nachzuführen.
+### § 8a[^art_8a-1] Grenzüberschreitende Bekanntgabe <a id="art-8a"></a>
 
-## § 10 Kurzfristig geführte Datensammlung <a id="art-10"></a>
+<sup>1</sup> Das bekanntgebende Organ informiert den Beauftragten für den Datenschutz vor der grenzüberschreitenden Bekanntgabe über die Garantien nach § 12a Absatz 2a des Datenschutzgesetzes. Ist die vorgängige Information nicht möglich, so hat sie unmittelbar nach der Bekanntgabe zu erfolgen.
 
-Kurzfristig geführt wird eine Datensammlung, wenn sie auf die Dauer von höchstens drei Monaten angelegt und nach Ablauf der Dauer in jedem Fall aufgelöst wird.
+<sup>2</sup> Die Informationspflicht gilt als erfüllt für alle Bekanntgaben, die unter denselben Garantien erfolgen, soweit die Kategorien der Empfänger, der Zweck der Bearbeitung und die Datenkategorien unverändert bleiben.
 
-## § 11 Auskunft über Personendaten der Polizei <a id="art-11"></a>
+<sup>3</sup> Das bekanntgebende Organ trifft angemessene Massnahmen, um sicherzustellen, dass der Empfänger die Garantien beachtet.
+
+[^art_8a-1]: Eingefügt durch Änderung vom 4. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 291).
+
+### § 9 <a id="art-9"></a>
+
+Veröffentlichung der Register Die Register über die Datensammlungen sind öffentlich. Sie sind periodisch nachzuführen. 4
+
+### § 10 <a id="art-10"></a>
+
+Kurzfristig geführte Datensammlung Kurzfristig geführt wird eine Datensammlung, wenn sie auf die Dauer von höchstens drei Monaten angelegt und nach Ablauf der Dauer in jedem Fall aufgelöst wird.
+
+### § 11 Auskunft über Personendaten der Polizei <a id="art-11"></a>
 
 <sup>1</sup> Das Gesuch der betroffenen Person um Auskunft über Personendaten der Polizei ist schriftlich beim Kommando der Kantonspolizei zu stellen.
 
 <sup>2</sup> Soweit die Auskunft im Sinn von § 19 Absatz 2 des Gesetzes verweigert wird, kann der Entscheid dahin lauten, dass keine Personendaten bearbeitet werden, über die Auskunft zu erteilen ist.
 
-## § 12 Aufsichtsstelle des Gemeinwesens <a id="art-12"></a>
+### § 12 Aufsichtsstelle des Gemeinwesens <a id="art-12"></a>
 
 <sup>1</sup> Eine eigene Aufsichtsstelle des Gemeinwesens ist durch Reglement oder Gemeindeordnung zu schaffen.
 
 <sup>2</sup> Die Aufsichtsstelle muss fachlich selbständig und unabhängig sein.
 
-## § 12a <sup>10</sup> Kosten <a id="art-12a"></a>
+### § 12a[^art_12a-1] Kosten <a id="art-12a"></a>
 
 <sup>1</sup> Die Einsichtnahme in Personendaten, die Auskunft über Personendaten sowie deren Berichtigung oder Beseitigung sind in der Regel kostenfrei.
 
 <sup>2</sup> Kosten können erhoben werden, wenn die Behandlung eines Gesuchs einen unverhältnismässigen Verwaltungsaufwand erfordert oder wenn die betroffene Person wiederholt in dieselben Daten Einsicht nimmt oder darüber Auskunft verlangt.
 
-## § 13 Inkrafttreten <a id="art-13"></a>
+[^art_12a-1]: Eingefügt durch Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 521).
 
-Die Verordnung tritt am 1. März 1991 in Kraft. Sie ist zu veröffentlichen.
+### § 13 <a id="art-13"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. März 1991 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 26. Februar 1991
 
-Im Namen des Regierungsrates
-
-Der Schultheiss: Fellmann
-
-Der Staatsschreiber: Baumeler * K 1991 522 und G 1991 106
-
-1 SRL Nr. 38
-
-2 Fassung des Ingresses gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 521).
-
-3 SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-4 Fassung gemäss Änderung vom 18. Oktober 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 328).
-
-5 SRL Nr. 39
-
-6 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-
-7 Die Rechtsgrundlage für die Veröffentlichung des Verzeichnisses der Fahrzeughalter findet sich in Artikel 104 Absatz 5 des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958 (SR 741.01).
-
-8 Fassung gemäss Änderung vom 25. August 1992, in Kraft seit dem 1. September 1992 (G 1992 269).
-
-9 SRL Nr. 203
-
-10 Eingefügt durch Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 521). Tabelle der Änderungen der Verordnung zum Datenschutzgesetz vom 26. Februar 1991 (G 1991 106)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Änderung | 25. 8. 92 | K 1992 1896 | G 1992 269 | § 8 | geändert |
-| 2.  Änderung | 19. 11. 02 | — | G 2002 521 | Ingress | geändert |
-
-## § 12a eingefügt <a id="art-12a-2"></a>
-
-| 3. | Änderung | 18. 10. 05 | — | G 2005 328 | § 3 | geändert |
-|---|---|---|---|---|---|---|
+Im Namen des Regierungsrates Der Schultheiss: Fellmann Der Staatsschreiber: Baumeler
