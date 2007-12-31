@@ -4,44 +4,30 @@ nr: "955"
 title: "Gewerbepolizeigesetz"
 short: "GPG"
 link: "https://srl.lu.ch/app/de/texts_of_law/955"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1995-01-23"
 in_force_since: "2005-04-01"
 source_format: "pdf"
 ---
 
-# Gewerbepolizeigesetz
+# Nr. 955 Gewerbepolizeigesetz 
 
-## vom 23. Januar 1995*
+## vom 23. Januar 1995* (Stand 1. Januar 2008)
 
-## Der Grosse Rat des Kantons Luzern,
+Der Grosse Rat des Kantons Luzern,
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 18. März 1994 1 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 18. März 1994[^vom_23_januar_1995_stand_1_januar_2008-1],
 
-## beschliesst:
+beschliesst:
+
+[^vom_23_januar_1995_stand_1_januar_2008-1]: GR 1994 527
 
 ## I. Inhalt
 
-## § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
-## Dieses Gesetz regelt
-
-## a. das Marktwesen,
-
-## Unterabsatz b 2
-
-## c. das Unterhaltungsgewerbe,
-
-## d. das Betreiben von Spiellokalen,
-
-## e. das Betreiben von Geschicklichkeitsspielgeräten 3 und
-
-## f. den Vollzug der bundesrechtlichen Bestimmungen über die Preisbekanntgabe, den Konsumkredit und das Gewerbe der Reisenden, 2 
-
-## g. das gewerbsmässige Einziehen von Forderungen für Dritte, 4
-
-## h. die Abgabe für Kursäle 5 .
+2
 
 ## II. Marktwesen
 
@@ -49,29 +35,31 @@ source_format: "pdf"
 
 Zuständigkeit
 
-## 1 Das Marktwesen ist Sache der Gemeinden.
+<sup>1</sup> Das Marktwesen ist Sache der Gemeinden.
 
-## 2 Die Gemeinden, in denen ein Markt durchgeführt wird, erlassen eine Marktordnung.
+<sup>2</sup> Die Gemeinden, in denen ein Markt durchgeführt wird, erlassen eine Marktordnung.
 
-## Zwischentitel 6
+## …[^7-1]
 
-## §§ 3–8 6
+[^7-1]: Der Zwischentitel « III. Wandergewerbe» und die §§ 3–8 wurden durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), aufgehoben. 
+
+## §§ 3–8[^3_88-1]
+
+[^3_88-1]: Der Zwischentitel « III. Wandergewerbe» und die §§ 3–8 wurden durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), aufgehoben. 
 
 ## IV. Unterhaltungsgewerbe
 
-§ 9 7            Begriff
+### § 9[^art_9-1] <a id="art-9"></a>
 
-## Ein Unterhaltungsgewerbe übt aus, wer zum Zweck der Unterhaltung gewerbsmässig
+Begriff Ein Unterhaltungsgewerbe übt aus, wer zum Zweck der Unterhaltung gewerbsmässig a. Aufführungen veranstaltet, b. Geräte, Einrichtungen oder Anlagen zur Verfügung stellt oder c. in Räumen oder Lokalitäten das Spiel an mehr als drei Geschicklichkeitsspielgeräten anbietet.
 
-## a. Aufführungen veranstaltet,
+[^art_9-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
-## b. Geräte, Einrichtungen oder Anlagen zur Verfügung stellt oder
+### 3
 
-## c. in Räumen oder Lokalitäten das Spiel an mehr als drei Geschicklichkeitsspielgeräten anbietet.
+#### § 9a[^art_9a-1] <a id="art-9a"></a>
 
-§ 9a 8          Jugendschutz im Filmwesen
-
-## Der Regierungsrat kann zum Schutz der Jugend durch Verordnung den Zutritt der Jugendlichen zu öffentlichen Filmvorführungen beschränken und Vorschriften über die Freigabe von Filmen erlassen.
+[^art_9a-1]: Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
 ## V. Spiellokale
 
@@ -79,99 +67,118 @@ Zuständigkeit
 
 Begriff
 
-## 1 Spiellokale sind Räume, in denen gewerbsmässig Gelegenheit zum Spiel an mehr als drei bewilligungs- und steuerpflichtigen Geschicklichkeitsspielgeräten geboten wird. 9 
+<sup>1</sup> Spiellokale sind Räume, in denen gewerbsmässig Gelegenheit zum Spiel an mehr als drei bewilligungs- und steuerpflichtigen Geschicklichkeitsspielgeräten geboten wird.[^art_10-1]
 
-## 2 Betriebe mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes 10 fallen nicht unter Absatz 1. 9 
+<sup>2</sup> Betriebe mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes[^art_10-2] fallen nicht unter Absatz 1.[^art_10-3]
 
-## 3 Der Regierungsrat umschreibt in einer Verordnung die räumlichen und technischen Anforderungen.
+<sup>3</sup> Der Regierungsrat umschreibt in einer Verordnung die räumlichen und technischen Anforderungen.
+
+[^art_10-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+[^art_10-2]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_10-3]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
 ### § 11 <a id="art-11"></a>
 
 Aufsicht
 
-## 1 Der Bewilligungsinhaber hat den Spielbetrieb während der Öffnungszeiten ununterbrochen durch eine im Lokal anwesende Person beaufsichtigen zu lassen.
+<sup>1</sup> Der Bewilligungsinhaber hat den Spielbetrieb während der Öffnungszeiten ununterbrochen durch eine im Lokal anwesende Person beaufsichtigen zu lassen.
 
-## 2 Als Aufsichtsperson darf nur eine handlungsfähige Person eingesetzt werden, die für diese Aufgabe geeignet ist.
+<sup>2</sup> Als Aufsichtsperson darf nur eine handlungsfähige Person eingesetzt werden, die für diese Aufgabe geeignet ist.
 
-## 3 Die Aufsichtsperson ist zu kennzeichnen.
+<sup>3</sup> Die Aufsichtsperson ist zu kennzeichnen.
 
 ### § 12 <a id="art-12"></a>
 
 Öffnungszeiten
 
-## 1 Die Spiellokale dürfen täglich von 10 bis 24 Uhr geöffnet sein, ausgenommen an den hohen Feiertagen.
+<sup>1</sup> Die Spiellokale dürfen täglich von 10 bis 24 Uhr geöffnet sein, ausgenommen an den hohen Feiertagen.
 
-## 2 Die Bewilligungsinstanz ist befugt, die Öffnungszeiten zu beschränken, um unzumutbare Lärmimmissionen und Belästigungen zu vermeiden.
+<sup>2</sup> Die Bewilligungsinstanz ist befugt, die Öffnungszeiten zu beschränken, um unzumutbare Lärmimmissionen und Belästigungen zu vermeiden.
 
-## 3 Die Öffnungszeiten sind beim Eingang zum Spiellokal und im Lokal selbst deutlich sichtbar bekanntzugeben.
+<sup>3</sup> Die Öffnungszeiten sind beim Eingang zum Spiellokal und im Lokal selbst deutlich sichtbar bekanntzugeben.
 
 ### § 13 <a id="art-13"></a>
 
-Aufenthalts- und Alkoholverbot
+4
 
-## 1 Jugendlichen unter 16 Jahren ist der Aufenthalt in Spiellokalen untersagt.
+## VI. Geschicklichkeitsspielgeräte[^vi_geschicklichkeitsspielgeräte14-1]
 
-## 2 Dieses Verbot ist beim Zugang zum Spiellokal und im Lokal selbst deutlich sichtbar bekanntzugeben. Die Aufsichtsperson hat für die Einhaltung des Verbots zu sorgen.
+[^vi_geschicklichkeitsspielgeräte14-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
-## 3 In Spiellokalen darf Alkohol weder ausgeschenkt noch konsumiert werden.
+### § 14[^art_14-1] <a id="art-14"></a>
 
-## VI. Geschicklichkeitsspielgeräte 11
+Begriff Geschicklichkeitsspielgeräte sind Apparate, die gegen Entgelt ein Spiel anbieten, das im Wesentlichen automatisch abläuft und bei dem der Gewinn von der Geschicklichkeit der Spielerin oder des Spielers abhängt.
 
-§ 14 12         Begriff
+[^art_14-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
-## Geschicklichkeitsspielgeräte sind Apparate, die gegen Entgelt ein Spiel anbieten, das im Wesentlichen automatisch abläuft und bei dem der Gewinn von der Geschicklichkeit der Spielerin oder des Spielers abhängt.
+### § 15[^art_15-1] <a id="art-15"></a>
 
-§ 15 13         Unterhaltungsspielgeräte
+Unterhaltungsspielgeräte
 
-## 1 Unterhaltungsspielgeräte sind Geschicklichkeitsspielgeräte, die in erster Linie der Unterhaltung dienen und weder die Ausschüttung eines Geldgewinns noch eines nach dem Einstandspreis berechneten Sachgewinns im Wert von mehr als 25 Franken in Aussicht stellen.
+<sup>1</sup> Unterhaltungsspielgeräte sind Geschicklichkeitsspielgeräte, die in erster Linie der Unterhaltung dienen und weder die Ausschüttung eines Geldgewinns noch eines nach dem Einstandspreis berechneten Sachgewinns im Wert von mehr als 25 Franken in Aussicht stellen.
 
-## 2 Der Regierungsrat kann in der Verordnung einzelne Unterhaltungsspielgeräte bezeichnen, die von der Bewilligungs- und der Steuerpflicht befreit sind.
+<sup>2</sup> Der Regierungsrat kann in der Verordnung einzelne Unterhaltungsspielgeräte bezeichnen, die von der Bewilligungs- und der Steuerpflicht befreit sind.
 
-§ 16 14         Geldspielgeräte
+[^art_15-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
-## 1 Geldspielgeräte sind Geschicklichkeitsspielgeräte, welche die Ausschüttung eines Geldgewinns oder eines nach dem Einstandspreis berechneten Sachgewinns im Wert von mehr als 25 Franken in Aussicht stellen.
+### § 16[^art_16-1] <a id="art-16"></a>
 
-## 2 Geldspielgeräte müssen von der eidgenössischen Spielbankenkommission homologiert sein.
+Geldspielgeräte
 
-§ 17 15         Betrieb von Geldspielgeräten
+<sup>1</sup> Geldspielgeräte sind Geschicklichkeitsspielgeräte, welche die Ausschüttung eines Geldgewinns oder eines nach dem Einstandspreis berechneten Sachgewinns im Wert von mehr als 25 Franken in Aussicht stellen.
 
-## 1 Geldspielgeräte dürfen nur in Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes, bei denen die Betriebsbefugnisse nicht eingeschränkt sind, sowie in Spiellokalen aufgestellt und betrieben werden.
+<sup>2</sup> Geldspielgeräte müssen von der eidgenössischen Spielbankenkommission homologiert sein.
 
-## 2 Der Regierungsrat setzt die pro Betrieb zulässige Anzahl Geräte, den Maximaleinsatz sowie den zulässigen Höchstgewinn in der Verordnung fest.
+[^art_16-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
-### § 18 <a id="art-18"></a>
+### § 17[^art_17-1] <a id="art-17"></a>
 
-Aufsicht und Spielverbot
+Betrieb von Geldspielgeräten
 
-## 1 Geldspielgeräte müssen in Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes vom Wirtschaftspersonal ohne besondere Vorkehren ständig überwacht werden können. 16 
+<sup>1</sup> Geldspielgeräte dürfen nur in Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes, bei denen die Betriebsbefugnisse nicht eingeschränkt sind, sowie in Spiellokalen aufgestellt und betrieben werden.
 
-## 2 Sie dürfen insbesondere nicht in Toiletten, Gängen, Vorräumen, Garderoben und Gartenwirtschaften aufgestellt werden.
+<sup>2</sup> Der Regierungsrat setzt die pro Betrieb zulässige Anzahl Geräte, den Maximaleinsatz sowie den zulässigen Höchstgewinn in der Verordnung fest.
 
-## 3 Jugendlichen unter 16 Jahren ist das Spielen an Geldspielgeräten untersagt. Der Betriebsinhaber ist verpflichtet, Unberechtigte wegzuweisen.
+[^art_17-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
-## Zwischentitel 17
+### 5
 
-## § 19 17 <a id="art-19"></a>
+#### § 18 <a id="art-18"></a>
 
-## VIII. Preisbekanntgabe, Konsumkredit und Gewerbe der Reisenden 18
+<sup>2</sup> Sie dürfen insbesondere nicht in Toiletten, Gängen, Vorräumen, Garderoben und Gartenwirtschaften aufgestellt werden.
+
+<sup>3</sup> Jugendlichen unter 16 Jahren ist das Spielen an Geldspielgeräten untersagt. Der Betriebsinhaber ist verpflichtet, Unberechtigte wegzuweisen.
+
+…[^art_18-1]
+
+[^art_18-1]: Der Zwischentitel «VII. Ausverkäufe und ähnliche Veranstaltungen» und § 19 wurden durch Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142), aufgehoben. 
+
+#### § 19[^art_19-1] <a id="art-19"></a>
+
+[^art_19-1]: Der Zwischentitel «VII. Ausverkäufe und ähnliche Veranstaltungen» und § 19 wurden durch Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142), aufgehoben. 
+
+## VIII. Preisbekanntgabe, Konsumkredit und Gewerbe der Reisenden[^viii_preisbekanntgabe_konsumkredit_und_g-1] 
+
+[^viii_preisbekanntgabe_konsumkredit_und_g-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
 ### § 20 <a id="art-20"></a>
 
-Preisbekanntgabe 19
+Preisbekanntgabe[^art_20-1] Die Kantonspolizei[^art_20-2] vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
 
-## Die Kantonspolizei 20 vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
+[^art_20-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+[^art_20-2]: Gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 20, 23, 29, 29a, 31 und 33 die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt. 
 
-§ 20a 21       Konsumkredit
+### § 20a[^art_20a-1] <a id="art-20a"></a>
 
-## 1 Die gewerbsmässige Gewährung und Vermittlung von Konsumkrediten ist bewilligungspflichtig.
+6
 
-## 2 Zuständig für die Bewilligungen ist die Kantonspolizei.
+[^art_20a-1]: Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
-## 3 Der Regierungsrat regelt das Bewilligungsverfahren, soweit erforderlich, durch Verordnung.
+### § 20b[^art_20b-1] <a id="art-20b"></a>
 
-§ 20b 22       Gewerbe der Reisenden
+Gewerbe der Reisenden Die Kantonspolizei ist zuständig für den Vollzug der bundesrechtlichen Vorschriften über das Gewerbe der Reisenden.
 
-## Die Kantonspolizei ist zuständig für den Vollzug der bundesrechtlichen Vorschriften über das Gewerbe der Reisenden.
+[^art_20b-1]: Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
 ## IX. Abgaben
 
@@ -179,29 +186,33 @@ Preisbekanntgabe 19
 
 Gebühren
 
-## 1 Bewilligungen nach diesem Gesetz sind gebührenpflichtig. 23
+<sup>1</sup> Bewilligungen nach diesem Gesetz sind gebührenpflichtig.[^art_21-1]
 
-## 2 Die Gebühr bemisst sich nach dem Aufwand und nach dem Interesse.
+<sup>2</sup> Die Gebühr bemisst sich nach dem Aufwand und nach dem Interesse.
 
-## 3 Sie beträgt mindestens 50 und maximal 6000 Franken.
+<sup>3</sup> Sie beträgt mindestens 50 und maximal 6000 Franken.
 
-### § 22 <a id="art-22"></a>
+[^art_21-1]: Fassung gemäss Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142).
+
+### pro Jahr Fr. 1000.– bis 8000.– pro Jahr Fr. 500.– bis 2000.– pro Jahr Fr. 200.– bis 1000.–[^pro_jahr_fr_1000_bis_8000_pro_jahr_fr_50-1]
+
+[^pro_jahr_fr_1000_bis_8000_pro_jahr_fr_50-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+#### § 22 <a id="art-22"></a>
 
 Sondersteuer
 
-## 1 Der gewerbsmässige Betrieb von Spiellokalen und Geschicklichkeitsspielgeräten unterliegt einer Sondersteuer. 24 
+<sup>1</sup> Der gewerbsmässige Betrieb von Spiellokalen und Geschicklichkeitsspielgeräten unterliegt einer Sondersteuer.[^art_22-1]
 
-## 2 Der Regierungsrat legt die Steuer durch Verordnung innerhalb folgender Grenzen fest, wobei er insbesondere die Grösse des Spiellokals, die Art des Geräts sowie den jeweiligen mutmasslichen Umsatz berücksichtigt:
+<sup>2</sup> Der Regierungsrat legt die Steuer durch Verordnung innerhalb folgender Grenzen fest, wobei er insbesondere die Grösse des Spiellokals, die Art des Geräts sowie den jeweiligen mutmasslichen Umsatz berücksichtigt: a. Betreiben eines Spiellokals b. Betreiben eines Geldspielgeräts c. Betreiben eines Unterhaltungsspielgeräts
 
-## a. Betreiben eines Spiellokals pro Jahr Fr. 1000.– bis 8000.– b. Betreiben eines Geldspielgeräts pro Jahr Fr. 500.– bis 2000.– c. Betreiben eines pro Jahr Fr. 200.– bis Unterhaltungsspielgeräts 1000.–24 
+[^art_22-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
-§ 22a 25       Kursaalabgabe
+### 7
 
-## 1 Für Kursäle wird eine Abgabe in der Höhe von 40 Prozent vom Gesamttotal der eidgenössischen Spielbankenabgabe erhoben, welche dem Bund auf dem Bruttospielertrag zusteht und auch allfällige Nach- und Strafsteuern umfasst.
+#### § 22a[^art_22a-1] <a id="art-22a"></a>
 
-## 2 Der Regierungsrat regelt das Verfahren für die Veranlagung und den Bezug der Abgabe.
-
-## 3 Er kann die Veranlagung und den Bezug der Abgabe der eidgenössischen Spielbankenkommission übertragen.
+[^art_22a-1]: Eingefügt durch Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142).
 
 ## X. Allgemeine Bestimmungen
 
@@ -209,334 +220,144 @@ Sondersteuer
 
 Bewilligungspflicht
 
-## 1 Wer ein Unterhaltungsgewerbe, gewerbsmässig ein Spiellokal oder ein Geschicklichkeitsspielgerät betreibt, bedarf einer Bewilligung der Kantonspolizei. 26 
+<sup>1</sup> Wer ein Unterhaltungsgewerbe, gewerbsmässig ein Spiellokal oder ein Geschicklichkeitsspielgerät betreibt, bedarf einer Bewilligung der Kantonspolizei.[^art_23-1]
 
-## 2 Diese Bewilligung ist nicht erforderlich für
+<sup>2</sup> Diese Bewilligung ist nicht erforderlich für a. Darbietungen und Schaustellungen mit überwiegend kulturellem, sportlichem, wissenschaftlichem oder erzieherischem Charakter, b. Darbietungen und Schaustellungen, wie Variétés und Vorträge in patentierten Wirtschaftsbetrieben, für die keine Zutrittsbeschränkungen gelten, c. ein Unterhaltungsgewerbe, für das eine spezielle Bewilligung mit entsprechenden Voraussetzungen erforderlich ist, und d. Kinos[^art_23-2].
 
-## a. Darbietungen und Schaustellungen mit überwiegend kulturellem, sportlichem, wissenschaftlichem oder erzieherischem Charakter,
+<sup>3</sup> Im Zweifel entscheidet die Kantonspolizei, ob eine Bewilligung erforderlich ist.
 
-## b. Darbietungen und Schaustellungen, wie Variétés und Vorträge in patentierten Wirtschaftsbetrieben, für die keine Zutrittsbeschränkungen gelten,
-
-## c. ein Unterhaltungsgewerbe, für das eine spezielle Bewilligung mit entsprechenden Voraussetzungen erforderlich ist, und
-
-## d. Kinos 26 .
-
-## 3 Im Zweifel entscheidet die Kantonspolizei, ob eine Bewilligung erforderlich ist.
+[^art_23-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+[^art_23-2]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
 ### § 24 <a id="art-24"></a>
 
 Bewilligungsvoraussetzungen
 
-## 1 Die Bewilligung wird erteilt, wenn
+<sup>1</sup> Die Bewilligung wird erteilt, wenn a. die gesuchstellende Person – handlungsfähig ist und – nicht wiederholt oder in schwerer Weise gewerbepolizeiliche oder arbeitsrechtliche Vorschriften oder Auflagen verletzt hat, b. das Unterhaltungsgewerbe, Spiellokal oder Geschicklichkeitsspielgerät – die öffentliche Sicherheit und Ordnung nicht gefährdet, – die Nachbarschaft oder die Allgemeinheit nicht durch übermässige Einwirkungen ideeller oder materieller Art belästigt und – weder das sittliche Empfinden verletzt noch eine verrohende Wirkung hat oder zur Begehung strafbarer Handlungen aufreizt, c. das Spiellokal den vorgeschriebenen räumlichen und technischen Anforderungen genügt, d. die Zustimmungserklärung der Person vorliegt, die über den Standort des Geschicklichkeitsspielgeräts verfügungsberechtigt ist, und das Gerät den freien Durchgang nicht behindert.
 
-## a. die gesuchstellende Person
-
-## – handlungsfähig ist und
-
-## – nicht wiederholt oder in schwerer Weise gewerbepolizeiliche oder arbeitsrechtliche Vorschriften oder Auflagen verletzt hat,
-
-## b. das Unterhaltungsgewerbe, Spiellokal oder Geschicklichkeitsspielgerät
-
-## – die öffentliche Sicherheit und Ordnung nicht gefährdet,
-
-## – die Nachbarschaft oder die Allgemeinheit nicht durch übermässige Einwirkungen ideeller oder materieller Art belästigt und
-
-## – weder das sittliche Empfinden verletzt noch eine verrohende Wirkung hat oder zur Begehung strafbarer Handlungen aufreizt,
-
-## c. das Spiellokal den vorgeschriebenen räumlichen und technischen Anforderungen genügt,
-
-## d. die Zustimmungserklärung der Person vorliegt, die über den Standort des Geschicklichkeitsspielgeräts verfügungsberechtigt ist, und das Gerät den freien Durchgang nicht behindert.
-
-## 2 Bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften müssen die zur Vertretung befugten Personen die Anforderungen nach Absatz 1a erfüllen.
+<sup>2</sup> Bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften müssen die zur Vertretung befugten Personen die Anforderungen nach Absatz 1a erfüllen.
 
 ### § 25 <a id="art-25"></a>
 
-Auflagen und Bedingungen
+8
 
-## 1 Bewilligungen können mit Auflagen und Bedingungen verbunden werden.
+<sup>2</sup> Insbesondere können bei Unterhaltungsgewerben bauliche Massnahmen angeordnet, das Mindestzutrittsalter, die Betriebszeiten und der Einsatz von Aufsichtspersonal festgelegt sowie der Abschluss einer ausreichenden Haftpflichtversicherung verlangt werden.
 
-## 2 Insbesondere können bei Unterhaltungsgewerben bauliche Massnahmen angeordnet, das Mindestzutrittsalter, die Betriebszeiten und der Einsatz von Aufsichtspersonal festgelegt sowie der Abschluss einer ausreichenden Haftpflichtversicherung verlangt werden.
+### Erteilung, Inhalt und Dauer von Bewilligungen
 
-### § 26 <a id="art-26"></a>
+#### § 26 <a id="art-26"></a>
 
-Erteilung, Inhalt und Dauer von Bewilligungen
+<sup>1</sup> Die Bewilligung für ein Unterhaltungsgewerbe wird für ein bestimmtes Unterhaltungsgewerbe und auf eine bestimmte Dauer erteilt.
 
-## 1 Die Bewilligung für ein Unterhaltungsgewerbe wird für ein bestimmtes Unterhaltungsgewerbe und auf eine bestimmte Dauer erteilt.
+<sup>2</sup> Die Bewilligung für ein Spiellokal wird nach Anhören der Gemeinde für genau umschriebene Räumlichkeiten und für längstens vier Jahre erteilt. Sie schliesst die Betriebsbewilligung für Geschicklichkeitsspielgeräte nicht ein.[^art_26-1]
 
-## 2 Die Bewilligung für ein Spiellokal wird nach Anhören des Gemeinderates für genau umschriebene Räumlichkeiten und für längstens vier Jahre erteilt. Sie schliesst die Betriebsbewilligung für Geschicklichkeitsspielgeräte nicht ein.
+<sup>3</sup> Die Bewilligung für ein Geschicklichkeitsspielgerät wird jeweils für das laufende Kalenderjahr erteilt oder verlängert. Mit der Bewilligung wird eine Kontrollmarke abgegeben, die am Gerät gut sichtbar anzubringen ist.
 
-## 3 Die Bewilligung für ein Geschicklichkeitsspielgerät wird jeweils für das laufende Kalenderjahr erteilt oder verlängert. Mit der Bewilligung wird eine Kontrollmarke abgegeben, die am Gerät gut sichtbar anzubringen ist.
+[^art_26-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### § 27 <a id="art-27"></a>
+### Erlöschen der Bewilligung
 
-Erlöschen der Bewilligung
+#### § 27 <a id="art-27"></a>
 
-## 1 Die Bewilligung für ein Spiellokal erlischt, wenn die vorgeschriebenen räumlichen oder technischen Einrichtungen geändert werden.
+<sup>1</sup> Die Bewilligung für ein Spiellokal erlischt, wenn die vorgeschriebenen räumlichen oder technischen Einrichtungen geändert werden.
 
-## 2 Die Bewilligung für ein Geschicklichkeitsspielgerät erlischt bei
+<sup>2</sup> Die Bewilligung für ein Geschicklichkeitsspielgerät erlischt bei a. Verzicht, b. Widerruf, c. Wechsel der Person, die über den Standort des Geschicklichkeitsspielgeräts verfügungsberechtigt ist, d. Wechsel des Standorts oder e. Auswechseln eines Geschicklichkeitsspielgeräts durch ein Geschicklichkeitsspielgerät anderer Art oder Kategorie.
 
-## a. Verzicht,
+<sup>3</sup> Beim Ersatz eines Geschicklichkeitsspielgeräts durch ein Geschicklichkeitsspielgerät der gleichen Art, Fabrikmarke und Kategorie behalten die erteilte Bewilligung und die abgegebene Kontrollmarke ihre Gültigkeit.
 
-## b. Widerruf,
+### 9
 
-## c. Wechsel der Person, die über den Standort des Geschicklichkeitsspielgeräts verfügungsberechtigt ist,
+#### § 28 <a id="art-28"></a>
 
-## d. Wechsel des Standorts oder
+d. bei der Ausübung der bewilligten Tätigkeit in schwerwiegender Weise gegen die guten Sitten, gegen dieses Gesetz oder die dazugehörigen Ausführungsbestimmungen, gegen Verfügungen der zuständigen Behörden oder gegen das Strafrecht verstossen wird.
 
-## e. Auswechseln eines Geschicklichkeitsspielgeräts durch ein Geschicklichkeitsspielgerät anderer Art oder Kategorie.
+<sup>2</sup> Die Bewilligung kann auch entzogen werden, wenn die Voraussetzungen für den Entzug durch Hilfspersonen oder Angestellte erfüllt werden.
 
-## 3 Beim Ersatz eines Geschicklichkeitsspielgeräts durch ein Geschicklichkeitsspielgerät der gleichen Art, Fabrikmarke und Kategorie behalten die erteilte Bewilligung und die abgegebene Kontrollmarke ihre Gültigkeit.
-
-### § 28 <a id="art-28"></a>
-
-Bewilligungsentzug
-
-## 1 Eine Bewilligung nach diesem Gesetz wird entzogen, wenn
-
-## a. die Voraussetzungen für die Erteilung nicht mehr bestehen,
-
-## b. die Gebühren oder Steuern nach Mahnung nicht bezahlt werden,
-
-## c. Bedingungen und Auflagen nicht beachtet werden oder
-
-## d. bei der Ausübung der bewilligten Tätigkeit in schwerwiegender Weise gegen die guten Sitten, gegen dieses Gesetz oder die dazugehörigen Ausführungsbestimmungen, gegen Verfügungen der zuständigen Behörden oder gegen das Strafrecht verstossen wird.
-
-## 2 Die Bewilligung kann auch entzogen werden, wenn die Voraussetzungen für den Entzug durch Hilfspersonen oder Angestellte erfüllt werden.
-
-### § 29 <a id="art-29"></a>
+#### § 29 <a id="art-29"></a>
 
 Vollzug
 
-## 1 Die Kantonspolizei vollzieht dieses Gesetz.
+<sup>1</sup> Die Kantonspolizei vollzieht dieses Gesetz.
 
-## 2 Sie ist jederzeit berechtigt, Kontrollen durchzuführen. Zu diesem Zweck ist ihr Zugang zu Räumlichkeiten
+<sup>2</sup> Sie ist jederzeit berechtigt, Kontrollen durchzuführen. Zu diesem Zweck ist ihr Zugang zu Räumlichkeiten zu verschaffen, Einsicht in Bücher, Unterlagen, Belege und Aufzeichnungen zu gewähren sowie Auskunft zu erteilen.
 
-## zu verschaffen, Einsicht in Bücher, Unterlagen, Belege und Aufzeichnungen zu gewähren sowie Auskunft zu erteilen.
+<sup>3</sup> Sie kann für ihre Kontrolltätigkeit die Stadtpolizei beiziehen.[^art_29-1]
 
-## 3 Sie kann für ihre Kontrolltätigkeit die Stadtpolizei beiziehen. 27
+[^art_29-1]: Fassung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331). 
 
-## XI. Einziehen von Forderungen für Dritte 28
+## XI. Einziehen von Forderungen für Dritte[^xi_einziehen_von_forderungen_für_dritte3-1]
 
-§ 29a 29       Tätigkeitsverbot
+[^xi_einziehen_von_forderungen_für_dritte3-1]: Eingefügt durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12). 
 
-## 1 Die Kantonspolizei kann Einzelpersonen, Personengesellschaften oder juristischen Personen, die gewerbsmässig Forderungen für Dritte einziehen, die Ausübung ihrer Tätigkeit auf dem Gebiet des Kantons Luzern verbieten, wenn deren Vorgehen gegen die Schuldnerinnen und Schuldner gegen die guten Sitten verstösst oder den Tatbestand der Nötigung, der Erpressung oder einer andern Straftat erfüllt.
+### § 29a[^art_29a-1] <a id="art-29a"></a>
 
-## 2 Das Verbot kann unabhängig von einer strafrechtlichen Verfolgung ausgesprochen werden. Es beträgt ein bis höchstens fünf Jahre.
+10
 
-## 3 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
+[^art_29a-1]: Eingefügt durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12). 
 
 ## XII. Rechtsschutz
 
 ### § 30 <a id="art-30"></a>
 
-Rechtsmittel
+Rechtsmittel Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_30-1] finden Anwendung.
 
-## Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrechtspflege 30 finden Anwendung.
+[^art_30-1]: SRL Nr. 40
 
 ## XIII. Strafbestimmungen
 
-### § 31 <a id="art-31"></a>
+### 11
 
-Strafen
+#### § 31 <a id="art-31"></a>
 
-## 1 Mit Busse bis 20000 Franken wird bestraft, wer vorsätzlich oder fahrlässig
+<sup>3</sup> Ist mit der Übertretung ein finanzieller Vorteil verbunden, wirkt dies in der Regel strafschärfend. Wird aus Gewinnsucht gehandelt, muss die Höhe der Busse mindestens dem erzielten Vorteil gleichkommen, wobei die Höchstansätze für Bussen nicht gelten.
 
-## a. unvollständige, unwahre oder irreführende Angaben macht, um in den Besitz einer Bewilligung zu gelangen,
+<sup>4</sup> In besonders leichten Fällen kann die Kantonspolizei eine Verwarnung aussprechen, anstatt die Strafverfolgung zu beantragen.
 
-## b. ohne Bewilligung eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt (§§ 9, 10, 15, 16, 20a, 23 Abs. 1), 31 
+<sup>5</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
-## c. Bedingungen und Auflagen in Bewilligungen nicht beachtet,
+<sup>6</sup> Vorbehalten bleiben Strafbestimmungen des Bundes.[^art_31-1]
 
-## d. Jugendschutzbestimmungen des Regierungsrates missachtet (§ 9a), 31
+[^art_31-1]: Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt. 
 
-## e. die zeitliche Beschränkung missachtet (§ 12), 31
-
-## f. seiner Aufsichts- und Kontrollpflicht nicht nachkommt oder Geldspielgeräte an unzulässigen Orten aufstellt (§§ 11 Abs. 1 und 13 Abs. 2),
-
-## g. in einem Spiellokal Alkohol ausschenkt oder konsumiert (§ 13 Abs. 3),
-
-## h. die Kontrollmarke nicht gut sichtbar am Gerät anbringt (§ 26 Abs. 3) oder
-
-## i. den Kontrollorganen den Zutritt, die Einsicht in die Bücher und Unterlagen oder die Auskunft verweigert oder unvollständige, unwahre oder irreführende Angaben macht,
-
-## k. einem rechtskräftigen Tätigkeitsverbot nach § 29a zuwiderhandelt 32 .
-
-## 2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis 40000 Franken erkannt werden. 32a
-
-## 3 Ist mit der Übertretung ein finanzieller Vorteil verbunden, wirkt dies in der Regel strafschärfend. Wird aus Gewinnsucht gehandelt, muss die Höhe der Busse mindestens dem erzielten Vorteil gleichkommen, wobei die Höchstansätze für Bussen nicht gelten.
-
-## 4 In besonders leichten Fällen kann die Kantonspolizei eine Verwarnung aussprechen, anstatt die Strafverfolgung zu beantragen.
-
-## 5 Anstiftung und Gehilfenschaft sind strafbar.
-
-## 6 Vorbehalten bleiben Strafbestimmungen des Bundes. 31
-
-### § 32 <a id="art-32"></a>
+#### § 32 <a id="art-32"></a>
 
 Strafrechtliche Verantwortung
 
-## 1 Wird die strafbare Handlung von Angestellten oder Beauftragten in Ausübung ihrer dienstlichen oder geschäftlichen Verrichtungen begangen, sind die Strafbestimmungen auch auf den Geschäftsherrn anwendbar, wenn er von der strafbaren Handlung Kenntnis hatte und es unterliess, sie zu verhindern oder ihre Wirkungen aufzuheben.
+<sup>1</sup> Wird die strafbare Handlung von Angestellten oder Beauftragten in Ausübung ihrer dienstlichen oder geschäftlichen Verrichtungen begangen, sind die Strafbestimmungen auch auf den Geschäftsherrn anwendbar, wenn er von der strafbaren Handlung Kenntnis hatte und es unterliess, sie zu verhindern oder ihre Wirkungen aufzuheben.
 
-## 2 Wird die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen, sind die Strafbestimmungen auf die Mitglieder der Organe oder die Gesellschafter anwendbar, die für sie gehandelt haben oder hätten handeln sollen, jedoch unter solidarischer Mithaftung der juristischen Person oder der Gesellschaft für die Bussen und Kosten.
+<sup>2</sup> Wird die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen, sind die Strafbestimmungen auf die Mitglieder der Organe oder die Gesellschafter anwendbar, die für sie gehandelt haben oder hätten handeln sollen, jedoch unter solidarischer Mithaftung der juristischen Person oder der Gesellschaft für die Bussen und Kosten.
 
-### § 33 <a id="art-33"></a>
+#### § 33 <a id="art-33"></a>
 
-Meldepflicht
-
-## Sämtliche Urteile, Strafentscheide und Einstellungsverfügungen aus dem Bereich dieses Gesetzes sind der Kantonspolizei in vollständiger Ausfertigung mitzuteilen. 
+Meldepflicht Sämtliche Urteile, Strafentscheide und Einstellungsverfügungen aus dem Bereich dieses Gesetzes sind der Kantonspolizei in vollständiger Ausfertigung mitzuteilen.
 
 ## XIV. Schlussbestimmungen
 
 ### § 34 <a id="art-34"></a>
 
-Änderung von Erlassen
+12
 
-## Folgende Erlasse werden geändert:
+b. Gesetz über das Tanzen und die Fasnacht vom 14. April 1986[^art_34-1]
 
-## a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911 33 
+§§ 1 Unterabsatz b, 4 und 17–20 werden aufgehoben.
 
-## § 111 Absatz 2 <a id="art-111"></a>
+[^art_34-1]: SRL Nr. 994
 
-## 2 Der Regierungsrat kann weitere Vorschriften im Sinn von Artikel 915 ZGB erlassen.
+### Aufhebung von Erlassen
 
-## b. Gesetz über das Tanzen und die Fasnacht vom 14. April 1986 34
+#### § 35 <a id="art-35"></a>
 
-## §§ 1 Unterabsatz b, 4 und 17–20
+Folgende Erlasse werden aufgehoben: a. Gesetz betreffend die Handelspolizei vom 30. Januar 1912[^art_35-1], b. Gesetz über die gewerbsmässige Vermittlung im Grundstückverkehr vom 7. März 1939[^art_35-2].
 
-## werden aufgehoben.
+[^art_35-1]: G IX 269 (SRL Nr. 955)
+[^art_35-2]: G XII 213 (SRL Nr. 965)
 
-### § 35 <a id="art-35"></a>
+### Übergangsbestimmungen
 
-Aufhebung von Erlassen
+#### § 36 <a id="art-36"></a>
 
-## Folgende Erlasse werden aufgehoben:
+<sup>1</sup> Befristete Bewilligungen, die vor Inkrafttreten dieses Gesetzes erteilt worden sind, gelten bis zu ihrem Ablauf, unbefristete bis ans Ende des Kalenderjahrs, in dem das Gesetz in Kraft tritt.
 
-## a. Gesetz betreffend die Handelspolizei vom 30. Januar 1912 35 ,
+<sup>2</sup> Die bei Inkrafttreten dieses Gesetzes von der Gewerbepolizei noch nicht entschiedenen Gesuche und die beim Regierungsrat hängigen Verwaltungsbeschwerden sind nach dem neuen Recht, die hängigen Verwaltungsgerichtsbeschwerden nach dem bisherigen Recht zu entscheiden.
 
-## b. Gesetz über die gewerbsmässige Vermittlung im Grundstückverkehr vom 7. März 1939 36 .
-
-### § 36 <a id="art-36"></a>
-
-Übergangsbestimmungen
-
-## 1 Befristete Bewilligungen, die vor Inkrafttreten dieses Gesetzes erteilt worden sind, gelten bis zu ihrem Ablauf, unbefristete bis ans Ende des Kalenderjahrs, in dem das Gesetz in Kraft tritt.
-
-## 2 Die bei Inkrafttreten dieses Gesetzes von der Gewerbepolizei noch nicht entschiedenen Gesuche und die beim Regierungsrat hängigen Verwaltungsbeschwerden sind nach dem neuen Recht, die hängigen Verwaltungsgerichtsbeschwerden nach dem bisherigen Recht zu entscheiden.
-
-### § 37 <a id="art-37"></a>
-
-Inkrafttreten
-
-## Das Gesetz tritt am 1. April 1995 in Kraft. Es unterliegt dem fakultativen Referendum 37 .
-
-## Luzern, 23. Januar 1995
-
-## Im Namen des Grossen Rates
-
-## Der Präsident: Rolf Friedrich
-
-## Der Staatsschreiber: Viktor Baumeler
-
-\* K 1995 226 und G 1995 81; Abkürzung GPG. Fassung des Titels gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-1 GR 1994 527
-
-2 Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurde Unterabsatz b aufgehoben und Unterabsatz f neu gefasst.
-
-3 Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden in den §§ 1, 24, 26 und 27 die Bezeichnungen «Unterhaltungsgerät» beziehungsweise «Spielgerät» durch die Bezeichnung «Geschicklichkeitsspielgerät» ersetzt.
-
-4 Durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurde Unterabsatz g eingefügt.
-
-5 Gemäss Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142), wurde Unterabsatz f neu gefasst sowie Unterabsatz h eingefügt.
-
-6 Der Zwischentitel « III. Wandergewerbe» und die §§ 3–8 wurden durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), aufgehoben.
-
-7 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-8 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-9 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-10 SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-11 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-12 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-13 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-14 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-15 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-16 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-17 Der Zwischentitel «VII. Ausverkäufe und ähnliche Veranstaltungen» und § 19 wurden durch Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142), aufgehoben.
-
-18 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-19 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-20 Gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 20, 23, 29, 29a, 31 und 33 die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt.
-
-21 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-22 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-23 Fassung gemäss Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142).
-
-24 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33). 25 Eingefügt durch Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142).
-
-26 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-
-27 Fassung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
-
-28 Eingefügt durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
-
-29 Eingefügt durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
-
-30 SRL Nr. 40
-
-31 Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt.
-
-32 Durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurde Unterabsatz k eingefügt.
-
-32a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
-
-33 SRL Nr. 200
-
-34 SRL Nr. 994
-
-35 G IX 269 (SRL Nr. 955)
-
-36 G XII 213 (SRL Nr. 965)
-
-37 Die Referendumsfrist lief am 31. März 1995 unbenützt ab (K 1995 1061). Tabelle der Änderungen des Gewerbepolizeigesetzes vom 23. Januar 1995 (G 1995 81)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | EG zum BG | 22. 10. 96 | K 1996 2897 | G 1997 12 | §§ 1, 31 | geändert |
-| über Schuld- | Titel vor § 29a, § 29a | eingefügt |
-
-betreibung und Konkurs
-
-| 2. | Änderung | 22. 11. 99 | K 1999 2991 | G 2000 142 | Titel vor § 19, § 19 | aufgehoben |
-|---|---|---|---|---|---|---|
-| §§ 1, 17, 21 | geändert |
-
-### § 22a <a id="art-22a"></a>
-
-eingefügt
-
-| 3. | Änderung | 3. 11. 04 | K 2004 2797 | G 2005 33 | Titel vor § 3, §§ 3–8 | aufgehoben |
-|---|---|---|---|---|---|---|
-| Erlasstitel, §§ 1, 9, 10, | geändert |
-
-Titel vor § 14, §§ 14–18, Titel vor § 20, §§ 20, 22, 23, 31 §§ 9a, 20a, 20b eingefügt
-
-| 4. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 31 | geändert |
-|---|---|---|---|---|---|---|
-
-ordnung, Änderung
+#### § 37 <a id="art-37"></a>

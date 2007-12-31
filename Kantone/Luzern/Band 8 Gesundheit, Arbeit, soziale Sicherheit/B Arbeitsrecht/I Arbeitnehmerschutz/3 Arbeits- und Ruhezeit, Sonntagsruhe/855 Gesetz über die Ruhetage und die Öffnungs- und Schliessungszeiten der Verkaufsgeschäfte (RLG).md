@@ -4,380 +4,254 @@ nr: "855"
 title: "Gesetz über die Ruhetage und die Öffnungs- und Schliessungszeiten der Verkaufsgeschäfte"
 short: "RLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/855"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1987-11-23"
 in_force_since: "2005-04-01"
 source_format: "pdf"
 ---
 
-# Ruhetags- und Ladenschlussgesetz
+# Nr. 855 Ruhetags- und Ladenschlussgesetz 
 
-## vom 23. November 1987*
+## vom 23. November 1987* (Stand 1. Januar 2008)
 
-## Der Grosse Rat des Kantons Luzern,
+Der Grosse Rat des Kantons Luzern,
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 1987 1 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 1987[^vom_23_november_1987_stand_1_januar_2008-1],
 
-## beschliesst:
+beschliesst:
 
-## I. Allgemeine Bestimmungen 2
+[^vom_23_november_1987_stand_1_januar_2008-1]: GR 1987 524
 
-§ 1 3                  Gegenstand und Geltungsbereich 4
+## I. Allgemeine Bestimmungen[^i_allgemeine_bestimmungen2-1]
 
-## 1 Das Gesetz regelt die Ruhetage und die Ladenschlusszeiten.
+[^i_allgemeine_bestimmungen2-1]: Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
 
-## 2 Es findet keine Anwendung auf
+### § 1[^art_1-1] <a id="art-1"></a>
 
-## a. Bäckereien und Konditoreien,
+2
 
-## b. Molkereien und Milchannahmestellen mit angegliedertem Verkaufsgeschäft,
+l. Verkaufsgeschäfte in Sportzentren, Seebädern, Autobahnraststätten und auf Campingplätzen, deren Sortiment der Einrichtung dient, der sie angegliedert sind, m. Märkte, Messen und Kirchweihfeste, n. Kunstgalerien mit oder ohne Verkaufstätigkeit, Versteigerungen ausgenommen.
 
-## c. Blumengeschäfte,
+<sup>3</sup> Für Tankstellen angegliederte Verkaufsgeschäfte mit einer ordentlichen Verkaufsfläche von höchstens 100 m[^art_1-2] kommen die §§ 5 Unterabsatz c, 14 und 15 Absatz 1 nicht zur Anwendung. Diese Geschäfte sind jeden Tag spätestens um 22 Uhr zu schliessen.<sup>5</sup>
 
-## d. Tankstellen und den damit verbundenen Verkauf von Autozubehör,
+<sup>4</sup> Im Zweifelsfall entscheidet die Kantonspolizei<sup>6</sup>, ob eine Verkaufsstelle unter dieses Gesetz fällt oder nicht.<sup>7</sup>
 
-## e. Apotheken,
+<sup>5</sup> Für das Gastgewerbe und die Jagd gelten die besonderen Vorschriften des Gastgewerbe- und des Jagdrechts.<sup>8</sup>
 
-## f. Wechselstuben,
+[^art_1-1]: Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+[^art_1-2]: Sie kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften, wie Geschäften, die Uhren, Bijouterie, Broderie, Bücher, Souvenirs oder Sportartikel anbieten, in Zeiten erheblichen Fremdenverkehrs gestatten, bis 22.30 Uhr offenzuhalten. 
 
-## g. Spezialgeschäfte für Tabakwaren, Presseerzeugnisse und Ansichtskarten,
+### 3
 
-## h. Kioske,
+#### § 1a<sup>9</sup> <a id="art-1a"></a>
 
-## i. offene Verkaufsstände,
+Öffentliche Ruhetage
 
-## k. Reise- und Verkehrsbüros sowie Geschäftslokale der Reisetransportunternehmen und Fahrzeugverleiher,
+<sup>1</sup> Öffentliche Ruhetage sind: a. die Sonntage, b. Neujahr, Karfreitag, Auffahrt, Fronleichnam, Bundesfeiertag, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten und Stefanstag, c. der Josefstag und der Tag des in den Kirchgemeinden bezeichneten Patroziniumsfestes, wenn sie von den Einwohnergemeinden zu öffentlichen Ruhetagen erklärt werden.
 
-## l. Verkaufsgeschäfte in Sportzentren, Seebädern, Autobahnraststätten und auf Campingplätzen, deren Sortiment der Einrichtung dient, der sie angegliedert sind,
+<sup>2</sup> Die öffentlichen Ruhetage gemäss Absatz 1a und b gelten für das ganze Kantonsgebiet, diejenigen gemäss Absatz 1c für das Gebiet der betreffenden Einwohnergemeinde.
 
-## m. Märkte, Messen und Kirchweihfeste,
+<sup>3</sup> Neujahr, Karfreitag, Auffahrt, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Weihnachten und Stefanstag gelten als Feiertage im Sinne des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 1964<sup>10</sup>.
 
-## n. Kunstgalerien mit oder ohne Verkaufstätigkeit, Versteigerungen ausgenommen.
+<sup>5</sup> <sup>Gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. April 2005 (G 2005 67), wurde die</sup> Sachüberschrift neu gefasst und ein neuer Absatz 3 wurde eingefügt. Die bisherigen Absätze 3 und 4 wurden zu den Absätzen 4 und 5.
 
-## 3 Für Tankstellen angegliederte Verkaufsgeschäfte mit einer ordentlichen Verkaufsfläche von höchstens 100 m<sup>2</sup> kommen die §§ 5 Unterabsatz c, 14 und 15 Absatz 1 nicht zur Anwendung. Diese Geschäfte sind jeden Tag spätestens um 22 Uhr zu schliessen. 4 
+<sup>6</sup> <sup>Gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004</sup> (G 2004 331), wurde in den §§ 1, 8 und 16 die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt.
 
-## 4 Im Zweifelsfall entscheidet die Kantonspolizei 5 , ob eine Verkaufsstelle unter dieses Gesetz fällt oder nicht.
+<sup>7</sup> <sup>Gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. April 2005 (G 2005 67), wurde die</sup> Sachüberschrift neu gefasst und ein neuer Absatz 3 wurde eingefügt. Die bisherigen Absätze 3 und 4 wurden zu den Absätzen 4 und 5.
 
-4
+<sup>8</sup> <sup>Gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. April 2005 (G 2005 67), wurde die</sup> Sachüberschrift neu gefasst und ein neuer Absatz 3 wurde eingefügt. Die bisherigen Absätze 3 und 4 wurden zu den Absätzen 4 und 5.
 
-## 5 Für das Gastgewerbe und die Jagd gelten die besonderen Vorschriften des Gastgewerbe- und des Jagdrechts.
+<sup>9</sup> <sup>Eingefügt durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).</sup>
 
-4
+<sup>10</sup> <sup>SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
 
-§ 1a 6               Öffentliche Ruhetage
+#### § 2 <a id="art-2"></a>
 
-## 1 Öffentliche Ruhetage sind:
+Hohe Feiertage Hohe Feiertage sind der Karfreitag, der Ostersonntag, der Pfingstsonntag, der Eidgenössische Bettag und der Weihnachtstag.
 
-## a. die Sonntage,
+#### § 3[^art_3-1] <a id="art-3"></a>
 
-## b. Neujahr, Karfreitag, Auffahrt, Fronleichnam, Bundesfeiertag, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten und Stefanstag,
+Verkaufsgeschäfte Verkaufsgeschäfte sind vor allem Laden- und Etagengeschäfte, Warenhäuser, Magazine, Verkaufsareale, Ausleihen, Ablagen, Coiffeurgeschäfte, Banken, fahrende Läden und Geschäftsstellen jeder Art mit Waren- oder Dienstleistungsangeboten für Konsumentinnen und Konsumenten.
 
-## c. der Josefstag und der Tag des in den Kirchgemeinden bezeichneten Patroziniumsfestes, wenn sie von den Einwohnergemeinden zu öffentlichen Ruhetagen erklärt werden.
+[^art_3-1]: Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
 
-## 2 Die öffentlichen Ruhetage gemäss Absatz 1a und b gelten für das ganze Kantonsgebiet, diejenigen gemäss Absatz 1c für das Gebiet der betreffenden Einwohnergemeinde.
+#### § 4 <a id="art-4"></a>
 
-## 3 Neujahr, Karfreitag, Auffahrt, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Weihnachten und Stefanstag gelten als Feiertage im Sinne des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 1964 7 .
+Kioske Kioske sind schalterartige Kleinverkaufsstellen, in denen lediglich das Kiosksortiment angeboten wird. Darunter fallen namentlich Presseerzeugnisse, Süssigkeiten und Raucherartikel.
 
-### § 2 <a id="art-2"></a>
+#### § 4a[^art_4a-1] <a id="art-4a"></a>
 
-Hohe Feiertage
+Zuständigkeit in den Gemeinden Sofern die Gemeinden in ihren rechtsetzenden Erlassen nichts anderes geregelt haben, ist die zuständige Stelle der Gemeinde für den Vollzug dieses Gesetzes der Gemeinderat.
 
-## Hohe Feiertage sind der Karfreitag, der Ostersonntag, der Pfingstsonntag, der Eidgenössische Bettag und der Weihnachtstag.
+[^art_4a-1]: Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-§ 3 8            Verkaufsgeschäfte
-
-## Verkaufsgeschäfte sind vor allem Laden- und Etagengeschäfte, Warenhäuser, Magazine, Verkaufsareale, Ausleihen, Ablagen, Coiffeurgeschäfte, Banken, fahrende Läden und Geschäftsstellen jeder Art mit Waren- oder Dienstleistungsangeboten für Konsumentinnen und Konsumenten.
-
-### § 4 <a id="art-4"></a>
-
-Kioske
-
-## Kioske sind schalterartige Kleinverkaufsstellen, in denen lediglich das Kiosksortiment angeboten wird. Darunter fallen namentlich Presseerzeugnisse, Süssigkeiten und Raucherartikel.
-
-## II. Gewährleistung der Ruhe an öffentlichen Ruhetagen
+## II. Gewährleistung der Ruhe an öffentlichen Ruhetagen 
 
 ### § 5 <a id="art-5"></a>
 
-Verbotene Tätigkeiten
+4
 
-## An öffentlichen Ruhetagen sind alle Tätigkeiten untersagt, die geeignet sind, die dem Tag angemessene Ruhe und Würde oder den Gottesdienst zu stören, insbesondere:
+d. die Durchführung von öffentlichen Verkäufen jeder Art, namentlich im Wanderhandel oder an Versteigerungen[^art_5-1], e. …[^art_5-2]
 
-## a. jede Betätigung, die Lärm oder Störung im Übermass verursacht,
+[^art_5-1]: Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze c und d neu gefasst und Unterabsatz e aufgehoben. 
+[^art_5-2]: Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze c und d neu gefasst und Unterabsatz e aufgehoben. 
 
-## b. die Arbeit in industriellen, kaufmännischen, gewerblichen und landwirtschaftlichen Betrieben sowie in öffentlichen Verwaltungen,
+### Ausnahmen für bestimmte Tätigkeiten
 
-## c. das Offenhalten der Verkaufsgeschäfte und das Bedienen der Kundinnen und Kunden, mit Ausnahme an Mariä Empfängnis von 8–18.30 Uhr, 9 
+#### § 6 <a id="art-6"></a>
 
-## d. die Durchführung von öffentlichen Verkäufen jeder Art, namentlich im Wanderhandel oder an Versteigerungen 9 .
+<sup>1</sup> Erlaubt sind: a. dringende Arbeiten in öffentlichen Verwaltungen, Landwirtschaft und Gärtnereien, b. Arbeiten im Gesundheits- und im Begräbniswesen, c. dringende Fahrzeugreparaturen, d. notwendige Arbeiten in Betrieben, deren Natur eine durchgehende Tätigkeit erfordert, e. …[^art_6-1] f. die Durchführung des Feldschiessens, g. Schiessveranstaltungen, namentlich zur Erfüllung des obligatorischen Schiessens, von 8 bis 12 Uhr, sofern der Gottesdienst nicht gestört wird; vorbehalten bleibt § 9 Absatz 2, h. Nothilfe-Arbeiten. i. …[^art_6-2]
 
-## Unterabsatz e 9
+<sup>2</sup> …[^art_6-3]
 
-### § 6 <a id="art-6"></a>
+[^art_6-1]: Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze e und i sowie Absatz 2 aufgehoben. 
+[^art_6-2]: Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze e und i sowie Absatz 2 aufgehoben. 
+[^art_6-3]: Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze e und i sowie Absatz 2 aufgehoben. 
 
-Ausnahmen für bestimmte Tätigkeiten
+#### § 7[^art_7-1] <a id="art-7"></a>
 
-## 1 Erlaubt sind:
+[^art_7-1]: Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
 
-## a. dringende Arbeiten in öffentlichen Verwaltungen, Landwirtschaft und Gärtnereien,
+### 5
 
-## b. Arbeiten im Gesundheits- und im Begräbniswesen,
+#### § 8[^art_8-1] <a id="art-8"></a>
 
-## c. dringende Fahrzeugreparaturen,
+<sup>2</sup> Die Dienststelle Wirtschaft und Arbeit[^art_8-2] kann vorübergehende oder dauernde Arbeit an öffentlichen Ruhetagen bewilligen, wenn ein dringendes Bedürfnis besteht.
 
-## d. notwendige Arbeiten in Betrieben, deren Natur eine durchgehende Tätigkeit erfordert,
+<sup>3</sup> Keine Ausnahmebewilligung ist erforderlich, wenn eine Bewilligung nach dem Arbeitsgesetz oder von einer Bundesbehörde vorliegt.
 
-## Unterabsatz e 10
+[^art_8-1]: Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+[^art_8-2]: Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76). 
 
-## f. die Durchführung des Feldschiessens,
+#### § 9[^art_9-1] <a id="art-9"></a>
 
-## g. Schiessveranstaltungen, namentlich zur Erfüllung des obligatorischen Schiessens, von 8 bis 12 Uhr, sofern der Gottesdienst nicht gestört wird; vorbehalten bleibt § 9 Absatz 2,
+Ausnahmebewilligungen der Gemeinden
 
-## h. Nothilfe-Arbeiten.
+<sup>1</sup> Die Gemeinde kann Schützenfeste und Schiesswettkämpfe mit regionaler Bedeutung sowie traditionelle Schiessanlässe von 12 bis 20 Uhr gestatten.
 
-## Unterabsatz i 10
+<sup>2</sup> Ausnahmsweise kann die Gemeinde Schiessveranstaltungen statt von 8 bis 12 Uhr gemäss § 6 Absatz 1g von 12 bis 18 Uhr während 4 Stunden gestatten.
 
-## Absatz 2 10
+<sup>3</sup> Die Gemeinde kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften, wie Geschäften, die Uhren, Bijouterie, Broderie, Bücher, Souvenirs oder Sportartikel anbieten, in Zeiten erheblichen Fremdenverkehrs gestatten, von 8 bis 20 Uhr offenzuhalten.
 
-## § 7 11 <a id="art-7"></a>
+<sup>4</sup> Die Gemeinde kann gestatten, die Verkaufsgeschäfte an zwei Sonntagen im Jahr offenzuhalten, wobei ein Sonntag auf den Monat Dezember fallen muss.
 
-§ 8 12                Ausnahmebewilligungen der kantonalen Behörde
-
-## 1 Die Kantonspolizei kann ausnahmsweise bewilligen:
-
-## a. Verkaufsgeschäfte offenzuhalten und Kundinnen und Kunden zu bedienen in Gemeinden mit ausgedehnten Berggebieten,
-
-## b. Werbeveranstaltungen, Ausstellungen, Vorführungen und dergleichen durchzuführen, wobei je nach Veranstaltung jede Verkaufstätigkeit, der Verkauf mit direkter Warenabgabe und selbst die Bestellungsaufnahme untersagt werden können.
-
-## 2 Die Dienststelle Wirtschaft und Arbeit 13 kann vorübergehende oder dauernde Arbeit an öffentlichen Ruhetagen bewilligen, wenn ein dringendes Bedürfnis besteht.
-
-## 3 Keine Ausnahmebewilligung ist erforderlich, wenn eine Bewilligung nach dem Arbeitsgesetz oder von einer Bundesbehörde vorliegt.
-
-### § 9 <a id="art-9"></a>
-
-Ausnahmebewilligungen der Gemeindebehörden
-
-## 1 Der Gemeinderat kann Schützenfeste und Schiesswettkämpfe mit regionaler Bedeutung sowie traditionelle Schiessanlässe von 12 bis 20 Uhr gestatten.
-
-## 2 Ausnahmsweise kann der Gemeinderat Schiessveranstaltungen statt von 8 bis 12 Uhr gemäss § 6 Absatz 1g von 12 bis 18 Uhr während 4 Stunden gestatten.
-
-## 3 Der Gemeinderat kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften, wie Geschäften, die Uhren, Bijouterie, Broderie, Bücher, Souvenirs oder Sportartikel anbieten, in Zeiten erheblichen Fremdenverkehrs gestatten, von 8 bis 20 Uhr offenzuhalten. 14 
-
-## 4 Der Gemeinderat kann gestatten, die Verkaufsgeschäfte an zwei Sonntagen im Jahr offenzuhalten, wobei ein Sonntag auf den Monat Dezember fallen muss. 14 
+[^art_9-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ## III. Gewährleistung der Ruhe an hohen Feiertagen
 
 ### § 10 <a id="art-10"></a>
 
-Verbotene Tätigkeiten
-
-## An hohen Feiertagen sind die in § 5 angeführten und die folgenden Tätigkeiten untersagt:
-
-## a. Sportveranstaltungen sowie Übungen der Schiessvereine,
-
-## Unterabsatz b 15
-
-## c. Veranstaltungen des Unterhaltungsgewerbes, wie Schaustellungen und dergleichen, 15
-
-## d. das Offenhalten von Spiellokalen,
-
-## e. der Flugbetrieb auf den zivilen Flugplätzen und auf den Modellflugplätzen.
+6
 
 ### § 11 <a id="art-11"></a>
 
-Ausnahmen für bestimmte Tätigkeiten
+Ausnahmen für bestimmte Tätigkeiten Die Ausnahmen für bestimmte Tätigkeiten nach § 6 gelten auch für die hohen Feiertage, ausgenommen für Schiessveranstaltungen nach § 6 Absatz 1f und g.
 
-## Die Ausnahmen für bestimmte Tätigkeiten nach § 6 gelten auch für die hohen Feiertage, ausgenommen für Schiessveranstaltungen nach § 6 Absatz 1f und g.
+### § 12[^art_12-1] <a id="art-12"></a>
 
-## § 12 16 <a id="art-12"></a>
+[^art_12-1]: Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
 
-§ 13 17            Ausnahmebewilligungen
+### § 13[^art_13-1] <a id="art-13"></a>
 
-## 1 Das Justiz- und Sicherheitsdepartement 18 kann in besonderen Fällen Ausnahmen bewilligen.
+Ausnahmebewilligungen
 
-## 2 Ausnahmen nach § 8 Absatz 1a und § 9 Absatz 3 können auch für die hohen Feiertage bewilligt werden.
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement[^art_13-2] kann in besonderen Fällen Ausnahmen bewilligen.
 
-## IV. Schliessungszeiten der Verkaufsgeschäfte an Werktagen
+<sup>2</sup> Ausnahmen nach § 8 Absatz 1a und § 9 Absatz 3 können auch für die hohen Feiertage bewilligt werden.
+
+[^art_13-1]: Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+[^art_13-2]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 13 und 19 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
+
+## IV. Schliessungszeiten der Verkaufsgeschäfte an Werktagen 
 
 ### § 14 <a id="art-14"></a>
 
 Allgemeine Schliessungszeiten
 
-## 1 Am Abend sind die Verkaufsgeschäfte spätestens zu schliessen:
+<sup>1</sup> Am Abend sind die Verkaufsgeschäfte spätestens zu schliessen: a. von Montag bis Freitag um 18.30 Uhr, b. am Samstag um 16 Uhr, c. am Vorabend eines öffentlichen Ruhetages mit Ausnahme des Sonntags um 17 Uhr.
 
-## a. von Montag bis Freitag um 18.30 Uhr,
+<sup>2</sup> …[^art_14-1]
 
-## b. am Samstag um 16 Uhr,
+[^art_14-1]: Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
 
-## c. am Vorabend eines öffentlichen Ruhetages mit Ausnahme des Sonntags um 17 Uhr.
+### 7
 
-## Absatz 2 19
+#### § 15[^art_15-1] <a id="art-15"></a>
 
-§ 15 20            Besondere Schliessungszeiten
+[^art_15-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## 1 Der Gemeinderat kann zwei Abendverkäufe pro Woche bis spätestens 21 Uhr bewilligen, nicht aber am Vorabend eines öffentlichen Ruhetages.
+#### § 16[^art_16-1] <a id="art-16"></a>
 
-## 2 Er kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften, wie Geschäften, die Uhren, Bijouterie, Broderie, Bücher, Souvenirs oder Sportartikel anbieten, in Zeiten erheblichen Fremdenverkehrs gestatten, bis 22.30 Uhr offenzuhalten.
+Die Kantonspolizei kann abweichende Schliessungszeiten bei besonderen Bedürfnissen gemäss § 8 Absatz 1b bewilligen.
 
-## § 16 21 <a id="art-16"></a>
-
-## Die Kantonspolizei kann abweichende Schliessungszeiten bei besonderen Bedürfnissen gemäss § 8 Absatz 1b bewilligen.
+[^art_16-1]: Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
 
 ## V. Strafbestimmungen
 
 ### § 17 <a id="art-17"></a>
 
-Strafbestimmungen
+Strafbestimmungen Mit Busse[^art_17-1] wird bestraft, wer a. den Vorschriften der §§ 5 und 10 über die Gewährleistung der Ruhe an öffentlichen Ruhetagen und hohen Feiertagen zuwiderhandelt, b. den Vorschriften der §§ 6 Absatz 1f und g sowie 11 über die Durchführung von Schiessveranstaltungen zuwiderhandelt, c. …[^art_17-2] d. ohne Ausnahmebewilligung nach den §§ 8, 9 und 13 seinen Betrieb offenhält oder eine dort angeführte Tätigkeit ausführt, e. die allgemeinen Schliessungszeiten der Verkaufsgeschäfte von § 14 nicht befolgt.
 
-## Mit Busse 21a wird bestraft, wer
-
-## a. den Vorschriften der §§ 5 und 10 über die Gewährleistung der Ruhe an öffentlichen Ruhetagen und hohen Feiertagen zuwiderhandelt,
-
-## b. den Vorschriften der §§ 6 Absatz 1f und g sowie 11 über die Durchführung von Schiessveranstaltungen zuwiderhandelt,
-
-## Unterabsatz c 22
-
-## d. ohne Ausnahmebewilligung nach den §§ 8, 9 und 13 seinen Betrieb offenhält oder eine dort angeführte Tätigkeit ausführt,
-
-## e. die allgemeinen Schliessungszeiten der Verkaufsgeschäfte von § 14 nicht befolgt.
+[^art_17-1]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
+[^art_17-2]: Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
 
 ### § 18 <a id="art-18"></a>
 
-Strafbarkeit von Organen und Gesellschaftern
-
-## Werden Widerhandlungen im Geschäftsbetrieb einer juristischen Person oder einer Personengesellschaft
-
-## begangen, sind die handelnden Organe oder Gesellschafter strafbar.
+Strafbarkeit von Organen und Gesellschaftern Werden Widerhandlungen im Geschäftsbetrieb einer juristischen Person oder einer Personengesellschaft begangen, sind die handelnden Organe oder Gesellschafter strafbar.
 
 ## VI. Schlussbestimmungen
 
 ### § 19 <a id="art-19"></a>
 
-Vollzug
-
-## Der Vollzug dieses Gesetzes obliegt, soweit es keine anderslautenden Vorschriften enthält, dem Justiz- und Sicherheitsdepartement.
+8
 
 ### § 20 <a id="art-20"></a>
 
-Änderung von Erlassen
+Änderung von Erlassen Folgende Erlasse werden geändert:
 
-## Folgende Erlasse werden geändert:
+<sup>1.</sup> Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972<sup>33</sup>
 
-## 1. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 23
+§ 34: Sachüberschrift und Absatz 1
 
-## § 34: Sachüberschrift und Absatz 1 <a id="art-34"></a>
+- b. Öffentliche Ruhetage
 
-## b. Öffentliche Ruhetage
+<sup>1</sup> Fällt der letzte Tag einer Frist auf einen öffentlichen Ruhetag, ausgenommen Patroziniumsfest und Josefstag, kann die zur Wahrung der Frist notwendige Handlung noch am nächstfolgenden Werktag vorgenommen werden. Die Samstage, der Berchtoldstag sowie der Oster- und Pfingstmontag werden den öffentlichen Ruhetagen gleichgestellt.
 
-## 1 Fällt der letzte Tag einer Frist auf einen öffentlichen Ruhetag, ausgenommen Patroziniumsfest und Josefstag, kann die zur Wahrung der Frist notwendige Handlung noch am nächstfolgenden Werktag vorgenommen werden. Die Samstage, der Berchtoldstag sowie der Oster- und Pfingstmontag werden den öffentlichen Ruhetagen gleichgestellt.
+<sup>2.</sup> Gesetz über die Gerichtsorganisation und die Zivilprozessordnung, B. Zivilprozessordnung, vom 28. Januar 1913<sup>34</sup>
 
-## 2. Gesetz über die Gerichtsorganisation und die Zivilprozessordnung, B. Zivilprozessordnung, vom 28. Januar 1913 24 
+§ 78 Absatz 3
 
-## § 78 Absatz 3 <a id="art-78"></a>
+<sup>3</sup> Fällt der letzte Tag einer Frist auf einen öffentlichen Ruhetag, ausgenommen Patroziniumsfest und Josefstag, kann die zur Wahrung der Frist notwendige Handlung noch am nächstfolgenden Werktag vorgenommen werden. Die Samstage, der Berchtoldstag sowie der Oster- und Pfingstmontag werden den öffentlichen Ruhetagen gleichgestellt.
 
-## 3 Fällt der letzte Tag einer Frist auf einen öffentlichen Ruhetag, ausgenommen Patroziniumsfest und Josefstag, kann die zur Wahrung der Frist notwendige Handlung noch am nächstfolgenden Werktag vorgenommen werden. Die Samstage, der Berchtoldstag sowie der Oster- und Pfingstmontag werden den öffentlichen Ruhetagen gleichgestellt.
+<sup>3.</sup> Gesetz über die Strafprozessordnung vom 3. Juni 1957<sup>35</sup>
 
-## 3. Gesetz über die Strafprozessordnung vom 3. Juni 1957 25
+§ 47 Absatz 4
 
-## § 47 Absatz 4 <a id="art-47"></a>
-
-## 4 Fällt der letzte Tag einer Frist auf einen öffentlichen Ruhetag, ausgenommen Patroziniumsfest und Josefstag, kann die zur Wahrung der Frist notwendige Handlung noch am nächstfolgenden Werktag vorgenommen werden. Die Samstage, der Berchtoldstag sowie der Oster- und Pfingstmontag werden den öffentlichen Ruhetagen gleichgestellt.
+<sup>4</sup> Fällt der letzte Tag einer Frist auf einen öffentlichen Ruhetag, ausgenommen Patroziniumsfest und Josefstag, kann die zur Wahrung der Frist notwendige Handlung noch am nächstfolgenden Werktag vorgenommen werden. Die Samstage, der Berchtoldstag sowie der Oster- und Pfingstmontag werden den öffentlichen Ruhetagen gleichgestellt.
 
 ### § 21 <a id="art-21"></a>
 
-Aufhebung bisherigen Rechts
+Aufhebung bisherigen Rechts Das Gesetz über die öffentlichen Ruhetage vom 8. Oktober 1940<sup>36</sup> und das Gesetz über die Schliessungszeiten der Verkaufsgeschäfte an Werktagen vom 28. Januar 1975<sup>37</sup> werden aufgehoben.
 
-## Das Gesetz über die öffentlichen Ruhetage vom 8. Oktober 1940 26 und das Gesetz über die Schliessungszeiten der Verkaufsgeschäfte an Werktagen vom 28. Januar 1975 27 werden aufgehoben.
+<sup>33</sup> <sup>SRL Nr. 40</sup>
+
+<sup>34</sup> <sup>SRL Nr. 260</sup>
+
+<sup>35</sup> <sup>SRL Nr. 305</sup>
+
+<sup>36</sup> <sup>G XII 277</sup>
+
+<sup>37</sup> <sup>G 1975 11</sup> 9
 
 ### § 22 <a id="art-22"></a>
 
-Inkrafttreten
+Inkrafttreten Dieses Gesetz tritt am 1. März 1988 in Kraft<sup>38</sup>. Es unterliegt dem fakultativen Referendum<sup>39</sup>.
 
-## Dieses Gesetz tritt am 1. März 1988 in Kraft 28 . Es unterliegt dem fakultativen Referendum 29 .
+Luzern, 23. November 1987
 
-## Luzern, 23. November 1987
+Im Namen des Grossen Rates Der Präsident: Walter Brun Der Staatsschreiber: Franz Schwegler
 
-## Im Namen des Grossen Rates
+<sup>38</sup> <sup>Dieses Gesetz trat gemäss Beschluss des Regierungsrates vom 14. Juni 1988 (K 1988 778), gestützt</sup> auf § 41 der Staatsverfassung, nicht am 1. März 1988, sondern am 12. Juni 1988 mit der Annahme in der Volksabstimmung in Kraft.
 
-## Der Präsident: Walter Brun
-
-## Der Staatsschreiber: Franz Schwegler
-
-\* K 1987 1863 und K 1987 2077; G 1988 93
-
-1 GR 1987 524
-
-2 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-3 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-4 Gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. April 2005 (G 2005 67), wurde die Sachüberschrift neu gefasst und ein neuer Absatz 3 wurde eingefügt. Die bisherigen Absätze 3 und 4 wurden zu den Absätzen 4 und 5.
-
-5 Gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 1, 8 und 16 die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt.
-
-6 Eingefügt durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-7 SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-8 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-9 Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze c und d neu gefasst und Unterabsatz e aufgehoben.
-
-10 Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze e und i sowie Absatz 2 aufgehoben.
-
-11 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-12 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-13 Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76).
-
-14 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-15 Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze b aufgehoben sowie c neu gefasst.
-
-16 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-17 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-18 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 13 und 19 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-
-19 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-20 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-21 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-21a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-
-22 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
-
-23 SRL Nr. 40 24 SRL Nr. 260
-
-25 SRL Nr. 305
-
-26 G XII 277
-
-27 G 1975 11
-
-28 Dieses Gesetz trat gemäss Beschluss des Regierungsrates vom 14. Juni 1988 (K 1988 778), gestützt auf § 41 der Staatsverfassung, nicht am 1. März 1988, sondern am 12. Juni 1988 mit der Annahme in der Volksabstimmung in Kraft.
-
-29 Gegen dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 12. Juni 1988 wurde das Gesetz angenommen (K 1988 773). Tabelle der Änderungen des Ruhetags- und Ladenschlussgesetzes vom 23. November 1987 (G 1988 93)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 27. 1. 97 | K 1997 287 | G 1997 133 | §§ 7, 12 | aufgehoben |
-| Titel vor § 1, §§ 1, 3, | geändert |
-
-5, 6, 8−10, 13−17
-
-### § 1a <a id="art-1a"></a>
-
-eingefügt
-
-| 2. | Änderung | 24. 1. 05 | K 2005 218 | G 2005 67 | § 1 | geändert |
-|---|---|---|---|---|---|---|
-| 3. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 17 | geändert |
-
-ordnung, Änderung
+<sup>39</sup> <sup>Gegen dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 12. Juni 1988</sup> wurde das Gesetz angenommen (K 1988 773).
