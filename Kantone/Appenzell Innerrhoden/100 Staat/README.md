@@ -27,4 +27,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [000.000](000.000%20Konkordanztabelle.md) | Konkordanztabelle |  | 2007-03-01 | 2007-03-01 |
+| [000.000](000.000%20Konkordanztabelle.md) | Konkordanztabelle |  | 2007-03-01 | 2008-01-01 |
