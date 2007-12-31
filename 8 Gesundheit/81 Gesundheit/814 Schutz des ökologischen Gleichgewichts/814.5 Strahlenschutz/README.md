@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -22,5 +22,6 @@
 | [814.501.512](814.501.512%20Verordnung%20%C3%BCber%20den%20Umgang%20mit%20geschlossenen%20radioaktiven%20Strahlenquellen%20in%20der%20Medizin%E2%80%A6%20%282001%29.md) | Verordnung vom 15. November 2001 über den Umgang mit geschlossenen radioaktiven Strahlenquellen in der Medizin (Medizinische Strahlenquellen-Verordnung, MeSV) | MeSV | 2001-12-01 | 2001-12-01 ([AS 2001 2848](https://fedlex.data.admin.ch/eli/oc/2001/424)) |
 | [814.501.513](814.501.513%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Strahlenschutz%20bei%20medizinischen%E2%80%A6%20%28Beschleunigerverordnung%2C%20BeV%29%20%282004%29.md) | Verordnung des EDI vom 15. Dezember 2004 über den Strahlenschutz bei medizinischen Elektronenbeschleuniger-Anlagen (Beschleunigerverordnung, BeV) | BeV | 2005-02-01 | 2005-02-01 ([AS 2005 285](https://fedlex.data.admin.ch/eli/oc/2005/42)) |
 | [814.52](814.52%20Verordnung%20%C3%BCber%20die%20Versorgung%20der%20Bev%C3%B6lkerung%20mit%20Jodtabletten%20%28Jodtabletten-Verordnung%29%20%281992%29.md) | Verordnung vom 1. Juli 1992 über die Versorgung der Bevölkerung mit Jodtabletten (Jodtabletten-Verordnung) |  | 1992-08-01 | 2003-03-15 ([AS 2003 405](https://fedlex.data.admin.ch/eli/oc/2003/95)) |
+| [814.521.23](814.521.23%20Pr%C3%BCfungsreglement%20%C3%BCber%20Strahlenschutz%20f%C3%BCr%20Zahnpraktiker%20und%20ausl%C3%A4ndische%20Zahn%C3%A4rzte.md) | Prüfungsreglement vom 1. Februar 1977 über Strahlenschutz für Zahnpraktiker und ausländische Zahnärzte |  | 1977-03-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [814.557](814.557%20Verordnung%20%C3%BCber%20die%20ablieferungspflichtigen%20radioaktiven%20Abf%C3%A4lle%20%282002%29.md) | Verordnung vom 3. September 2002 über die ablieferungspflichtigen radioaktiven Abfälle |  | 2003-01-01 | 2007-01-01 ([AS 2006 2947](https://fedlex.data.admin.ch/eli/oc/2006/450)) |
 | [814.56](814.56%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Strahlenschutz%20%28GStSV%29%20%282006%29.md) | Verordnung vom 5. Juli 2006 über die Gebühren im Strahlenschutz (GStSV) | GStSV | 2007-01-01 | 2007-01-01 ([AS 2006 2949](https://fedlex.data.admin.ch/eli/oc/2006/451)) |
