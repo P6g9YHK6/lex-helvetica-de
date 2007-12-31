@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [621.1](621.1%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich.md) | Gesetz über den direkten Finanzausgleich |  | 2003-01-01 | 2003-01-01 |
+| [621.1](621.1%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich.md) | Gesetz über den direkten Finanzausgleich |  | 2003-01-01 | 2008-01-01 ([ZG 29/75](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/317/pdf_file)) |
