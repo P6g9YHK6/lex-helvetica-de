@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [852.3](852.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%20an%20Betriebsdefizite%E2%80%A6%20%28Heimvereinbarung%29.md) | Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen | Heimvereinbarung | 1986-12-08 | 1986-12-08 |
+| [852.61](852.61%20Verordnung%20zur%20Finanzierung%20von%20Leistungsangeboten%E2%80%A6%20%28Behindertenfinanzierungsverordnung%3B%20BeFiV%29.md) | Verordnung zur Finanzierung von Leistungsangeboten für Menschen mit Behinderung | Behindertenfinanzierungsverordnung; BeFiV | 2008-01-01 | 2008-01-01 |
