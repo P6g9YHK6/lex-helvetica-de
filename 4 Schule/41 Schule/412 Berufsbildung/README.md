@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Erlasse
 
@@ -55,6 +55,7 @@
 | [412.101.220.50](412.101.220.50%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Automobil-Fachfrau-Automobil-Fachmann%E2%80%A6%20%28EFZ%29%20%282006%29.md) | Verordnung des SBFI vom 20. Dezember 2006 über die berufliche Grundbildung Automobil-Fachfrau/Automobil-Fachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2007-01-01 ([AS 2007 723](https://fedlex.data.admin.ch/eli/oc/2007/145)) |
 | [412.101.220.51](412.101.220.51%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29%20%282006%29.md) | Verordnung des SBFI vom 20. Dezember 2006 über die berufliche Grundbildung Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2007-01-01 ([AS 2007 725](https://fedlex.data.admin.ch/eli/oc/2007/146)) |
 | [412.101.220.56](412.101.220.56%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Verpackungstechnologin-Verpackungstechnologe%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 12. Juli 2007 über die berufliche Grundbildung Verpackungstechnologin/Verpackungstechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-01-01 | 2008-01-01 ([AS 2007 4679](https://fedlex.data.admin.ch/eli/oc/2007/664)) |
+| [412.101.220.57](412.101.220.57%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EBA%29%20%282007%29.md) | Verordnung des SBFI vom 25. Juli 2007 über die berufliche Grundbildung Lebensmittelpraktikerin/Lebensmittelpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2008-01-01 | 2008-01-01 ([AS 2007 5099](https://fedlex.data.admin.ch/eli/oc/2007/719)) |
 | [412.101.220.58](412.101.220.58%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Laborantin-Laborant%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 25. Juli 2007 über die berufliche Grundbildung Laborantin/Laborant mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-01-01 | 2008-01-01 ([AS 2007 4681](https://fedlex.data.admin.ch/eli/oc/2007/665)) |
 | [412.101.220.59](412.101.220.59%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20B%C3%BCroassistentin-B%C3%BCroassistent%E2%80%A6%20%28EBA%29%20%282007%29.md) | Verordnung des SBFI vom 11. Juli 2007 über die berufliche Grundbildung Büroassistentin/Büroassistent mit eidgenössischem Berufsattest (EBA) |  | 2008-01-01 | 2008-01-01 ([AS 2007 4683](https://fedlex.data.admin.ch/eli/oc/2007/666)) |
 | [412.101.220.60](412.101.220.60%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 8. August 2007 über die berufliche Grundbildung Musikinstrumentenbauerin/Musikinstrumentenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-01-01 | 2008-01-01 ([AS 2007 4939](https://fedlex.data.admin.ch/eli/oc/2007/687)) |
