@@ -4,220 +4,159 @@ nr: "849"
 title: "Verordnung über das Halten von Hunden"
 short: "HuV"
 link: "https://srl.lu.ch/app/de/texts_of_law/849"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1973-12-10"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung über das Halten von Hunden
+# Nr. 849 Verordnung über das Halten von Hunden 
 
-## vom 10. Dezember 1973*
+## vom 10. Dezember 1973* (Stand 1. Januar 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf das Gesetz über das Halten von Hunden vom 23. Oktober 1973 1 ,
+gestützt auf das Gesetz über das Halten von Hunden vom 23. Oktober 1973[^vom_10_dezember_1973_stand_1_januar_2008-1],
 
-## beschliesst:
+beschliesst:
+
+[^vom_10_dezember_1973_stand_1_januar_2008-1]: SRL Nr. 848
 
 ## I. Hundehaltung
 
 ### § 1 <a id="art-1"></a>
 
-Wartung
+Wartung Die Halterinnen und Halter sowie die Inhaberinnen und Inhaber von Hundezwingern und Hundeheimen haben ihre Hunde so zu warten und zu beaufsichtigen, dass sie[^art_1-1] a. keine Personen durch unzumutbares Gebell, Geheul oder auf andere Weise belästigen; b. keine Strassen, Gehwege, Trottoirs, Parkanlagen, fremde Gärten oder landwirtschaftliche Kulturen verunreinigen[^art_1-2].
 
-## Die Halterinnen und Halter sowie die Inhaberinnen und Inhaber von Hundezwingern und Hundeheimen haben ihre Hunde so zu warten und zu beaufsichtigen, dass sie 2 
-
-## a. keine Personen durch unzumutbares Gebell, Geheul oder auf andere Weise belästigen;
-
-## b. keine Strassen, Gehwege, Trottoirs, Parkanlagen, fremde Gärten oder landwirtschaftliche Kulturen verunreinigen 2 .
+[^art_1-1]: Gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373), wurden der Einleitungssatz und der Unterabsatz b neu gefasst. 
+[^art_1-2]: Gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373), wurden der Einleitungssatz und der Unterabsatz b neu gefasst. 
 
 ### § 2 <a id="art-2"></a>
 
-Betretverbot
+2
 
-## Das Mitführen oder Laufenlassen von Hunden in Friedhöfen, Badeanstalten, Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen von Schulhausanlagen und Spiel- und Sportfeldern ist verboten. Für hundesportliche Veranstaltungen sind Ausnahmebewilligungen möglich.
+### Leinenzwang
 
-§ 3 3            Leinenzwang
+#### § 3[^art_3-1] <a id="art-3"></a>
 
-## 1 In öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Naturschutzgebieten, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf verkehrsreichen Strassen sind Hunde an der Leine zu führen, soweit nicht nach eidgenössischen, kantonalen oder kommunalen Bestimmungen ein Betretverbot besteht. 4 
+<sup>1</sup> In öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Naturschutzgebieten, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf verkehrsreichen Strassen sind Hunde an der Leine zu führen, soweit nicht nach eidgenössischen, kantonalen oder kommunalen Bestimmungen ein Betretverbot besteht.[^art_3-2]
 
-## 2 Läufige, bissige und kranke Hunde sind im Freien sowie in Drittpersonen zugänglichen Räumen anzuleinen.
+<sup>2</sup> Läufige, bissige und kranke Hunde sind im Freien sowie in Drittpersonen zugänglichen Räumen anzuleinen.
 
-§ 4 5            Beaufsichtigung
+[^art_3-1]: Fassung gemäss Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 476).
+[^art_3-2]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
 
-## 1 Die Halterinnen und Halter haben die Hunde mit aller nach den Umständen gebotenen Sorgfalt zu beaufsichtigen. 6 
+### Beaufsichtigung
 
-## 2 In Wäldern und an Waldrändern, an Seeufern, entlang von Ufergehölzen und Hecken sowie zur Nachtzeit im Freien dürfen Hunde nicht unbeaufsichtigt gelassen werden.
+#### § 4[^art_4-1] <a id="art-4"></a>
 
-## 3 Die Bestimmungen der Jagdgesetzgebung bleiben vorbehalten.
+<sup>1</sup> Die Halterinnen und Halter haben die Hunde mit aller nach den Umständen gebotenen Sorgfalt zu beaufsichtigen.[^art_4-2]
 
-§ 5 7            Unbeaufsichtigte Hunde
+<sup>2</sup> In Wäldern und an Waldrändern, an Seeufern, entlang von Ufergehölzen und Hecken sowie zur Nachtzeit im Freien dürfen Hunde nicht unbeaufsichtigt gelassen werden.
 
-## 1 Unbeaufsichtigte Hunde und nicht gekennzeichnete oder nicht registrierte Hunde sind von der Polizei in Gewahrsam zu nehmen und den Halterinnen und Haltern zuzuführen. Der Halter oder die Halterin hat bei der Zuführung des Hundes die Kosten der Polizei sowie die Auslagen, wie Telefon, Kilometerentschädigung und die Verpflegung des Hundes, zu bezahlen. 
+<sup>3</sup> Die Bestimmungen der Jagdgesetzgebung bleiben vorbehalten.
 
-## 2 Kann der Halter oder die Halterin nicht ermittelt werden, ist der Hund während sechs Tagen an einem geeigneten Platz zur Verfügung zu halten. Nachher kann über ihn verfügt werden. In diesem Fall hat die Gemeinde die Kosten zu tragen.
+[^art_4-1]: Fassung gemäss Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 476).
+[^art_4-2]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
 
-### § 6 <a id="art-6"></a>
+### Unbeaufsichtigte Hunde
 
-Angriffe
+#### § 5[^art_5-1] <a id="art-5"></a>
 
-## 1 Es ist verboten, Hunde auf Menschen oder Tiere zu hetzen.
+<sup>1</sup> Unbeaufsichtigte Hunde und nicht gekennzeichnete oder nicht registrierte Hunde sind von der Polizei in Gewahrsam zu nehmen und den Halterinnen und Haltern zuzuführen. Der Halter oder die Halterin hat bei der Zuführung des Hundes die Kosten der Polizei sowie die Auslagen, wie Telefon, Kilometerentschädigung und die Verpflegung des Hundes, zu bezahlen.
 
-## 2 Ein Hund, der einen Menschen oder ein Tier anfällt, ist von demjenigen, der über ihn die Aufsicht ausübt, mit allen zu Gebote stehenden Mitteln davon abzuhalten.
+<sup>2</sup> Kann der Halter oder die Halterin nicht ermittelt werden, ist der Hund während sechs Tagen an einem geeigneten Platz zur Verfügung zu halten. Nachher kann über ihn verfügt werden. In diesem Fall hat die Gemeinde die Kosten zu tragen.
 
-## 3 Vorbehalten bleiben Fälle rechtmässiger Verteidigung, der pflichtgemässe Einsatz von Hunden im öffentlichen Dienst sowie die in andern Erlassen vorgesehenen Ausnahmen.
+[^art_5-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
 
-§ 7 8            Kranke und gefährliche Hunde
+### 3
 
-## Hunde mit ansteckenden Krankheiten und Hunde, die für Mensch und Tier gefährlich sind, sind zu töten, wenn eine tierärztliche Behandlung oder sonstige Massnahmen keinen Erfolg versprechen oder wenn der Halter oder die Halterin eine angeordnete Behandlung oder sonstige Massnahmen nicht befolgt und keine weniger weit gehenden Massnahmen in Frage kommen. 
+#### § 6 <a id="art-6"></a>
 
-§ 7a 9          Kantonales Veterinäramt
+### Kranke und gefährliche Hunde
 
-## 1 Das Kantonale Veterinäramt ist die Anlaufstelle für alle Belange im Zusammenhang mit dem Halten von Hunden. Es informiert die Öffentlichkeit über den Umgang mit Hunden.
+#### § 7[^art_7-1] <a id="art-7"></a>
 
-## 2 Es trifft je nach Schwere des Einzelfalls die nach § 7 erforderlichen Massnahmen, wie
+Hunde mit ansteckenden Krankheiten und Hunde, die für Mensch und Tier gefährlich sind, sind zu töten, wenn eine tierärztliche Behandlung oder sonstige Massnahmen keinen Erfolg versprechen oder wenn der Halter oder die Halterin eine angeordnete Behandlung oder sonstige Massnahmen nicht befolgt und keine weniger weit gehenden Massnahmen in Frage kommen.
 
-## a. Verpflichtung des Halters oder der Halterin zu einem Kursbesuch;
+[^art_7-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
 
-## b. Maulkorbzwang;
+### Veterinärdienst[^veterinärdienst-1]
 
-## c. Einweisung des Hundes zur Beobachtung, gegebenenfalls zur Verhaltenserziehung;
+[^veterinärdienst-1]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Veterinäramt» durch «Veterinärdienst» ersetzt. 
 
-## d. Verpflichtung des Halters oder der Halterin zum Abschluss einer Haftpflichtversicherung;
+#### § 7a[^art_7a-1] <a id="art-7a"></a>
 
-## e. Umplatzierung des Hundes;
+<sup>1</sup> Der Veterinärdienst ist die Anlaufstelle für alle Belange im Zusammenhang mit dem Halten von Hunden. Er informiert die Öffentlichkeit über den Umgang mit Hunden.
 
-## f. Verbot des Haltens von Hunden, wenn eine Person unfähig ist, für die Sicherheit zu sorgen;
+<sup>2</sup> Er trifft je nach Schwere des Einzelfalls die nach § 7 erforderlichen Massnahmen, wie a. Verpflichtung des Halters oder der Halterin zu einem Kursbesuch; b. Maulkorbzwang; c. Einweisung des Hundes zur Beobachtung, gegebenenfalls zur Verhaltenserziehung; d. Verpflichtung des Halters oder der Halterin zum Abschluss einer Haftpflichtversicherung; e. Umplatzierung des Hundes; f. Verbot des Haltens von Hunden, wenn eine Person unfähig ist, für die Sicherheit zu sorgen; g. Tötung des Hundes.[^art_7a-2]
 
-## g. Tötung des Hundes. 10
+<sup>3</sup> Neben den in der eidgenössischen Tierschutzgesetzgebung genannten Personen sind Personen, die gewerbsmässig mit Hunden zu tun haben, verpflichtet, dem Veterinärdienst Vorfälle zu melden, bei denen ein Hund a. Tiere oder Menschen verletzt hat oder b. Anzeichen eines übermässigen Aggressionsverhaltens zeigt.[^art_7a-3]
 
-## 3 Neben den in der eidgenössischen Tierschutzgesetzgebung genannten Personen sind Personen, die gewerbsmässig mit Hunden zu tun haben, verpflichtet, dem Kantonalen Veterinäramt Vorfälle zu melden, bei denen ein Hund
+[^art_7a-1]: Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 476).
+[^art_7a-2]: Gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373), wurde der Absatz 2 neu gefasst und der Absatz 3 wurde eingefügt. 
+[^art_7a-3]: Gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373), wurde der Absatz 2 neu gefasst und der Absatz 3 wurde eingefügt. 
 
-## a. Tiere oder Menschen verletzt hat oder
+#### § 7b[^art_7b-1] <a id="art-7b"></a>
 
-## b. Anzeichen eines übermässigen Aggressionsverhaltens zeigt. 10
+4
 
-§ 7b 11         Strafverfahren
+[^art_7b-1]: Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 476).
 
-## Massnahmen gemäss § 7a Absatz 2 können auch in Strafverfahren angeordnet werden.
+## II. Kontrolle[^ii_kontrolle15-1]
 
-## II. Kontrolle 12
+[^ii_kontrolle15-1]: Eingefügt durch Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
 
-§ 7c 13         Registrierung der Hunde
+### § 7c[^art_7c-1] <a id="art-7c"></a>
 
-## Die mit der Kennzeichnung erhobenen Daten werden durch die Animal Identity Service AG (Anis) in einer Datenbank erfasst. Sie sind der Anis von den kennzeichnenden Tierärztinnen und Tierärzten innert zehn Tagen zu melden und werden von dieser registriert.
+Registrierung der Hunde Die mit der Kennzeichnung erhobenen Daten werden durch die Animal Identity Service AG (Anis) in einer Datenbank erfasst. Sie sind der Anis von den kennzeichnenden Tierärztinnen und Tierärzten innert zehn Tagen zu melden und werden von dieser registriert.
 
-§ 7d 14         Meldepflicht
+[^art_7c-1]: Eingefügt durch Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
 
-## Halterinnen und Halter, die einen Hund erwerben oder für länger als drei Monate übernehmen, haben der Anis Adress- und Handänderungen innert zehn Tagen zu melden. Ebenso müssen sie den Tod eines Hundes melden.
+### § 7d[^art_7d-1] <a id="art-7d"></a>
+
+Meldepflicht Halterinnen und Halter, die einen Hund erwerben oder für länger als drei Monate übernehmen, haben der Anis Adress- und Handänderungen innert zehn Tagen zu melden. Ebenso müssen sie den Tod eines Hundes melden.
+
+[^art_7d-1]: Eingefügt durch Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
 
 ## III. Abgaben
 
-§ 8 15           Zuständigkeit
+### § 8[^art_8-1] <a id="art-8"></a>
 
-## Die Gemeinden bezeichnen die für den Bezug der Abgabe zuständige Amtsstelle.
+Zuständigkeit Die Gemeinden bezeichnen die für den Bezug der Abgabe zuständige Amtsstelle.
 
-## § 9 16 <a id="art-9"></a>
+[^art_8-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
 
-### § 10 <a id="art-10"></a>
+### § 9[^art_9-1] <a id="art-9"></a>
 
-Steuerbefreiung
+[^art_9-1]: Aufgehoben durch Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373). 
 
-## Für die Befreiung von der Steuer ist erforderlich:
+### 5
 
-## a. für Diensthunde, die von den Polizeiorganen oder andern öffentlichen Diensten benötigt werden, eine Bescheinigung der vorgesetzten Amtsstelle;
+#### § 10 <a id="art-10"></a>
 
-## b. für Militärhunde ein Verbal für Militärhunde sowie eine Marke für Militärhunde;
+f. für die in § 8 Absatz 1f bis h des Gesetzes[^art_10-1] aufgezählten Hunde ein entsprechender Nachweis des Halters oder der Halterin, wonach die vorgeschriebenen Erfordernisse für die Steuerbefreiung erfüllt sind[^art_10-2].
 
-## c. für ausgebildete Schutz-, Sanitäts-, Katastrophen- und Lawinenhunde ein Leistungsheft der Schweizerischen Kynologischen Gesellschaft bzw. des Schweizerischen Alpen-Clubs sowie ein Ausweis über Einsatzverpflichtungen, die im öffentlichen Interesse liegen;
-
-## d. für Schweisshunde der Ausweis über eine kantonale Schweisshundeprüfung;
-
-## e. für Blindenführhunde der Nachweis, dass der Halter oder die Halterin blind ist; 17
-
-## f. für die in § 8 Absatz 1f bis h des Gesetzes 18 aufgezählten Hunde ein entsprechender Nachweis des
-
-## Halters oder der Halterin, wonach die vorgeschriebenen Erfordernisse für die Steuerbefreiung erfüllt sind 17 .
+[^art_10-1]: SRL Nr. 848
+[^art_10-2]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
 
 ## IV. Straf- und Schlussbestimmungen
 
-§ 11 19         Strafen
+### § 11[^art_11-1] <a id="art-11"></a>
 
-## 1 Widerhandlungen gegen die §§ 1, 2, 3, 4, 6, 7 und 7a Absatz 3 dieser Verordnung werden mit Busse bestraft. 
+Strafen
 
-## 2 Vorbehalten bleiben die Strafbestimmungen des Bundes.
+<sup>1</sup> Widerhandlungen gegen die §§ 1, 2, 3, 4, 6, 7 und 7a Absatz 3 dieser Verordnung werden mit Busse bestraft.
+
+<sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
+
+[^art_11-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
 
 ### § 12 <a id="art-12"></a>
 
-Aufhebung bisherigen Rechts
+Aufhebung bisherigen Rechts Mit dieser Verordnung wird die Verordnung über das Halten der Hunde und das Versehen derselben mit Zeichen vom 26. Juni 1828[^art_12-1] aufgehoben.
 
-## Mit dieser Verordnung wird die Verordnung über das Halten der Hunde und das Versehen derselben mit Zeichen vom 26. Juni 1828 20 aufgehoben.
+[^art_12-1]: Nullband 249 und Z III 185
 
 ### § 13 <a id="art-13"></a>
-
-Inkrafttreten
-
-## Diese Verordnung tritt am 1. Januar 1974 in Kraft. Sie ist zu veröffentlichen.
-
-## Luzern, 10. Dezember 1973
-
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Knüsel
-
-## Der Staatsschreiber: Krieger
-
-\* V XVIII 795
-
-1 SRL Nr. 848
-
-2 Gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373), wurden der Einleitungssatz und der Unterabsatz b neu gefasst.
-
-3 Fassung gemäss Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 476).
-
-4 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-5 Fassung gemäss Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 476).
-
-6 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-7 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-8 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-9 Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 476).
-
-10 Gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373), wurde der Absatz 2 neu gefasst und der Absatz 3 wurde eingefügt.
-
-11 Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 476).
-
-12 Eingefügt durch Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-13 Eingefügt durch Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-14 Eingefügt durch Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-15 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-16 Aufgehoben durch Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-17 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-18 SRL Nr. 848
-
-19 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 373).
-
-20 Nullband 249 und Z III 185 Tabelle der Änderungen der Verordnung über das Halten von Hunden vom 10. Dezember 1973 (V XVIII 795)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 4. 12. 01 | — | G 2001 476 | §§ 3, 4, 7 | geändert |
-| §§ 7a, 7b | eingefügt |
-| 2. | Änderung | 16. 12. 03 | — | G 2003 459 | §§ 8, 9 | geändert |
-| 3. | Änderung | 1. 12. 06 | — | G 2006 373 | § 9 | aufgehoben |
-| §§ 1, 3–5, 7, 7a, 8, 10, 11 | geändert |
-| Titel vor § 7c, §§ 7c, 7d | eingefügt |
