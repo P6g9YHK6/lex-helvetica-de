@@ -27,7 +27,7 @@
 | [275](275%20Gesetz%20%C3%BCber%20das%20Arbeitsgericht%20%28AGG%29.md) | Gesetz über das Arbeitsgericht | AGG | 2003-10-01 | 2003-10-01 |
 | [277](277%20Verordnung%20%C3%BCber%20die%20Berufsgruppen%20des%20Arbeitsgerichtes.md) | Verordnung über die Berufsgruppen des Arbeitsgerichtes |  | 1981-07-01 | 1981-07-01 |
 | [278](278%20Gesetz%20%C3%BCber%20die%20Schlichtungsstelle%20nach%20dem%20eidgen%C3%B6ssischen%20Gleichstellungsgesetz.md) | Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz |  | 2003-01-01 | 2003-01-01 |
-| [710](710%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLV%29.md) | Verordnung zum Gesetz über den Natur- und Landschaftsschutz | NLV | 2004-04-01 | 2004-04-01 |
+| [710](710%20Natur-%20und%20Landschaftsschutzverordnung%20%28NLV%29.md) | Natur- und Landschaftsschutzverordnung | NLV | 2004-04-01 | 2008-01-01 ([LU 2007-78](https://srl.lu.ch/api/de/change_documents/file_dictionaries/852/pdf_file)) |
 | [711](711%20Verordnung%20zum%20Schutz%20des%20Baldegger-%20und%20des%20Hallwilersees%20und%20ihrer%20Ufer.md) | Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer |  | 2005-05-23 | 2007-01-01 |
 | [712](712%20Verordnung%20zum%20Schutz%20des%20Steinibachriedes%20in%20der%20Gemeinde%20Horw.md) | Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw |  | 2002-01-01 | 2007-01-01 |
 | [713](713%20Verordnung%20zum%20Schutze%20der%20Weiherlandschaft%20Ostergau%20in%20den%20Gemeinden%20Willisau-Land%20und%20Grosswangen.md) | Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau-Land und Grosswangen |  | 2004-04-01 | 2007-01-01 |
