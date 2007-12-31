@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [631.0](631.0%20Zollgesetz%20%28ZG%29.md) | Zollgesetz vom 18. März 2005 (ZG) | ZG | 2007-05-01 | 2007-07-01 ([AS 2007 2895](https://fedlex.data.admin.ch/eli/oc/2007/385)) |
-| [631.01](631.01%20Zollverordnung%20%28ZV%29.md) | Zollverordnung vom 1. November 2006 (ZV) | ZV | 2007-05-01 | 2007-05-01 ([AS 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
+| [631.01](631.01%20Zollverordnung%20%28ZV%29.md) | Zollverordnung vom 1. November 2006 (ZV) | ZV | 2007-05-01 | 2008-01-01 ([AS 2007 6265](https://fedlex.data.admin.ch/eli/oc/2007/832)) |
 | [631.011](631.011%20Zollverordnung%20des%20EFD%20%28ZV-EFD%29.md) | Zollverordnung des EFD vom 4. April 2007 (ZV-EFD) | ZV-EFD | 2007-05-01 | 2007-05-01 ([AS 2007 1617](https://fedlex.data.admin.ch/eli/oc/2007/251)) |
 | [631.012](631.012%20Verordnung%20des%20EFD%20%C3%BCber%20Zollerleichterungen%20f%C3%BCr%20Waren%20je%20nach%E2%80%A6%20%28Zollerleichterungsverordnung%2C%20ZEV%29.md) | Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV) | ZEV | 2007-05-01 | 2007-11-01 ([AS 2007 5257](https://fedlex.data.admin.ch/eli/oc/2007/746)) |
 | [631.013](631.013%20Zollverordnung%20des%20BAZG%20%28ZV-BAZG%29.md) | Zollverordnung des BAZG vom 4. April 2007 (ZV-BAZG) | ZV-BAZG | 2007-05-01 | 2007-05-01 ([AS 2007 1669](https://fedlex.data.admin.ch/eli/oc/2007/253)) |
