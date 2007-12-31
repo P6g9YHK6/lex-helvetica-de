@@ -4,7 +4,7 @@ nr: "774"
 title: "Energieverordnung"
 short: "KEnV"
 link: "https://srl.lu.ch/app/de/texts_of_law/774"
-version_date: "2004-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2018-09-25"
 in_force_since: "2004-07-01"
@@ -69,7 +69,7 @@ e.    Wärmeschutz im Hochbau (SIA 180).
 
 ## § 4 Grobanalysen <a id="art-4"></a>
 
-<sup>1</sup> Der Gemeinderat ordnet die Erstellung der Grobanalysen gemäss § 10 Absatz 1 des Energiegesetzes an.
+<sup>1</sup> Die Gemeinde ordnet die Erstellung der Grobanalysen gemäss § 10 Absatz 1 des Energiegesetzes an. <sup>5a</sup>
 
 <sup>2</sup> Die ermittelte Energiekennzahl und die ermittelte installierte spezifische Heizleistung sind auf einem amtlichen Formular festzuhalten.
 
@@ -111,7 +111,9 @@ e.    Wärmeschutz im Hochbau (SIA 180).
 
 <sup>5</sup> Die massgeblichen Grenzwerte gelten nicht für
 
-a.    Durchfluss-Wassererwärmer mit atmosphärischen Gasbrennern, b.   direkt befeuerte Speicherwassererwärmer bis 30 Liter Speicherwasserinhalt,
+a.    Durchfluss-Wassererwärmer mit atmosphärischen Gasbrennern,
+
+b.   direkt befeuerte Speicherwassererwärmer bis 30 Liter Speicherwasserinhalt,
 
 c.    Feststoff-Wärmeerzeuger sowie Doppelbrand-Wärmeerzeuger im Feststoffbetrieb,
 
@@ -199,13 +201,13 @@ c.    Erdreich sowie unbeheizte
 
 Räume und Hallen:                                             10°C
 
-Bei Kühl- und Tiefkühlräumen mit weniger als 30 m <sup>3</sup> Nutzvolumen entbindet die Einhaltung eines mittleren k-Wertes von k < 0,15 W/m<sup>2</sup> K von diesen Wärmefluss-Anforderungen.
+Bei Kühl- und Tiefkühlräumen mit weniger als 30 m<sup>3</sup> Nutzvolumen entbindet die Einhaltung eines mittleren k-Wertes von k < 0,15 W/m<sup>2</sup> K von diesen Wärmefluss-Anforderungen.
 
 <sup>2</sup> Die bei der Kälteerzeugung anfallende Abwärme ist auszunützen, sofern eine Verwendungsmöglichkeit vorhanden ist.
 
-<sup>3</sup> Bestehende Kühlräume und Kälteerzeugungsanlagen sind gemäss den Vorschriften der Absätze 1 und 2 anzupassen, wenn sie wesentlich geändert oder erneuert werden. Änderungen und Erneuerungen sind vor ihrer Ausführung dem Gemeinderat zu melden. Ein Verstoss gegen die Meldepflicht ist strafbar gemäss § 25 des Energiegesetzes.
+<sup>3</sup> Bestehende Kühlräume und Kälteerzeugungsanlagen sind gemäss den Vorschriften der Absätze 1 und 2 anzupassen, wenn sie wesentlich geändert oder erneuert werden. Änderungen und Erneuerungen sind vor ihrer Ausführung der Gemeinde zu melden. Ein Verstoss gegen die Meldepflicht ist strafbar gemäss § 25 des Energiegesetzes. <sup>12a</sup>
 
-<sup>3.</sup> Raumklima
+3\. Raumklima
 
 ## § 18 Klima- und Lüftungsanlagen <a id="art-18"></a>
 
@@ -215,9 +217,7 @@ a.    die gesamte installierte Lufterhitzerleistung 20 kW übersteigt,
 
 b.   die gesamte installierte Kälteleistung 10 kW übersteigt,
 
-c.    die gesamte installierte elektrische Heizleistung für die Befeuchtung 10 kW übersteigt.
-
-Der Gesuchsteller hat für den Bedarfsnachweis ein amtliches Formular zu verwenden. <sup>13</sup>
+c.    die gesamte installierte elektrische Heizleistung für die Befeuchtung 10 kW übersteigt. Der Gesuchsteller hat für den Bedarfsnachweis ein amtliches Formular zu verwenden. <sup>13</sup>
 
 <sup>2</sup> Es sind optimierte Wärmerückgewinnungsanlagen mit einem minimalen Wirkungsgrad von 50 Prozent einzubauen.
 
@@ -351,6 +351,8 @@ Der Staatsschreiber: Baumeler * G 1990 620
 
 5 SRL Nr. 773. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+5a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 6 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 
 7 SR 814.318.142.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
@@ -364,6 +366,8 @@ Der Staatsschreiber: Baumeler * G 1990 620
 11 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
 
 12 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489), wurde Absatz 2 aufgehoben. Der bisherige Absatz 3 wurde zu Absatz 2.
+
+12a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 13 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
 
@@ -446,7 +450,9 @@ Q<sup>N</sup> = Nennleistung des Gerätes in kW t<sup>WE</sup>= Speicher-Wassert
 
 <sup>1</sup> Diese Werte werden durch die Typenprüfung des SVGW ermittelt
 
-<sup>2</sup> Leistung der Zündflamme für Durchfluss-Wassererwärmer max. 100 Watt; ausgenommen sind Geräte, die mit Flüssiggas betrieben werden
+<sup>2</sup> Leistung der Zündflamme für Durchfluss-Wassererwärmer max. 100 Watt;
+
+ausgenommen sind Geräte, die mit Flüssiggas betrieben werden
 
 3\. Maximal zulässige Bereitschaftsverluste für direkt befeuerte Gas-Speicher- Wasserermärmer mit atmosphärischen Brennern
 
@@ -458,7 +464,9 @@ Randbedingungen: Speicher-Wassertemperatur 60°C, Raumlufttemperatur 20°C, ohne
 | Speicherinhalt in Litern, gültig für Kondensations– |  |  |  |
 | Speicher-Wassererwärmer | 30 | 80 | 130 | 190 280 | 340 400 500 | 600 | 700 |
 
-Maximale Energieverluste in Wh pro 24 Stunden <sup>2110 3380 4490 5690 7180 7990 8780 9720 10 400 10 900</sup>
+Maximale Energieverluste
+
+in Wh pro 24 Stunden <sup>2110 3380 4490 5690 7180 7990 8780 9720 10 400 10 900</sup>
 
 Zwischengrössen sind linear zu interpolieren. Die Bereitschaftsverluste für indirekt befeuerte Speicher-Wassererwärmer richten sich nach Anhang 5 Tabelle 1. Anhang 4
 
@@ -511,7 +519,9 @@ Minimale Wärmedämmung von Wärmespeichern und Wasserwärmern
 
 Minimale, allseitige Dicke der Dämmschicht bei einer Wärmeleitfähigkeit von λ<sup>50°C = 0,04 W/mK</sup>
 
-Bis und mit 400 l Speicherinhalt Bis und mit 2000 l Speicherinhalt Über 2000 l Speicherinhalt
+Bis und mit 400 l Speicherinhalt Bis und mit 2000 l Speicherinhalt Über 2000 l Speicherin-
+
+halt
 
 | 100 mm | 120mm | 160mm |
 |---|---|---|
@@ -550,3 +560,4 @@ versorgungsverordnung
 
 | 5. | Änderung | 6. 7. 04 | — | G 2004 363 | § 22 | geändert |
 |---|---|---|---|---|---|---|
+| 6. | Änderung | 11. 12. 07 | — | G 2007 445 | §§ 4, 17 | geändert |

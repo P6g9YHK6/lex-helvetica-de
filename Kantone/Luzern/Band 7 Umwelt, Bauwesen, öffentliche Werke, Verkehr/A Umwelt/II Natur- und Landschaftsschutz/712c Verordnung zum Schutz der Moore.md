@@ -3,7 +3,7 @@ canton: "LU"
 nr: "712c"
 title: "Verordnung zum Schutz der Moore"
 link: "https://srl.lu.ch/app/de/texts_of_law/712c"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1999-11-02"
 in_force_since: "2005-04-01"
@@ -38,11 +38,11 @@ b.   die Regeneration beeinträchtigter Moore zu fördern.
 
 ## § 2 Geschützte Gebiete <a id="art-2"></a>
 
-<sup>1</sup> Geschützt werden alle Moore, die von nationaler <sup>2</sup>    oder von regionaler <sup>3</sup>    Bedeutung sind. Ebenfalls unter Schutz stehen die Flächen, die an solche Moore grenzen (Pufferzonen). Diese Moore und Pufferzonen sind in den Schutzplänen M1–M19 und M22 im Massstab 1:5000 vom 2. November 1999, im Schutzplan M21 im Massstab 1:2500 vom 30. April 2004 sowie im Schutzplan M20 im Massstab 1:5000 vom 4. März 2005 eingezeichnet. <sup>4</sup>
+<sup>1</sup> Geschützt werden alle Moore, die von nationaler <sup>2</sup> oder von regionaler <sup>3</sup>    Bedeutung sind. Ebenfalls unter Schutz stehen die Flächen, die an solche Moore grenzen (Pufferzonen). Diese Moore und Pufferzonen sind in den Schutzplänen M1–M19 und M22 im Massstab 1:5000 vom 2. November 1999, im Schutzplan M21 im Massstab 1:2500 vom 30. April 2004 sowie im Schutzplan M20 im Massstab 1:5000 vom 4. März 2005 eingezeichnet. <sup>4</sup>
 
 <sup>2</sup> Die im Plan M20 mit «Alg» bezeichneten Flächen sind geschützte Amphibienlaichgebiete.
 
-<sup>3</sup> Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Kanzleien der Gemeinden Ballwil, Entlebuch, Escholzmatt, Flühli, Hasle, Hohenrain <sup>4a</sup>   , Marbach, Root und Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden, und bei der Dienststelle Umwelt und Energie <sup>5</sup>    zur Einsicht auf.
+<sup>3</sup> Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Gemeinden Ballwil, Entlebuch, Escholzmatt, Flühli, Hasle, Hohenrain, Marbach, Root und Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden, und in der Dienststelle Umwelt und Energie zur Einsicht auf. <sup>5</sup>
 
 ## § 3 Zoneneinteilung <a id="art-3"></a>
 
@@ -90,9 +90,9 @@ a.    Bauten und Anlagen zu errichten, namentlich
 
 8\. Reklame-, Sport- und Freizeiteinrichtungen,
 
-9\. Feuer- und Cheminéeanlagen,
+9\. Feuer- und Cheminéeanlagen, 10. Mauern, feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune),
 
-10\. Mauern, feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune), 11. Wohnwagen und Zelte;
+11\. Wohnwagen und Zelte;
 
 b.   Terrain- und Bodenveränderungen vorzunehmen, namentlich
 
@@ -114,11 +114,11 @@ b.   Terrain- und Bodenveränderungen vorzunehmen, namentlich
 
 <sup>1</sup> Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die geschützten Flächen.
 
-<sup>2</sup> Die Dienststelle Umwelt und Energie kann mit den Bewirtschafterinnen und Bewirtschaftern Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
+<sup>2</sup> Die Dienststelle Umwelt und Energie <sup>6a</sup> kann mit den Bewirtschafterinnen und Bewirtschaftern Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
 
 <sup>3</sup> Ist der Schutz wegen besonderer Verhältnisse oder neuer Erkenntnisse nicht mehr gewährleistet, sind die Vereinbarungen anzupassen.
 
-<sup>4</sup> Die Dienststelle Umwelt und Energie orientiert die Grundeigentümerinnen und Grundeigentümer über die Vereinbarungen und deren Änderungen.
+<sup>4</sup> Die Dienststelle Umwelt und Energie <sup>6a</sup> orientiert die Grundeigentümerinnen und Grundeigentümer über die Vereinbarungen und deren Änderungen.
 
 <sup>5</sup> Wird die Pflege oder die Bewirtschaftung der geschützten Flächen vernachlässigt, kann der Kanton Ersatzmassnahmen treffen.
 
@@ -230,13 +230,13 @@ a.    sie dem Schutz der Moore oder der Amphibienlaichgebiete dienen oder
 
 b.   ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht beeinträchtigt werden.
 
-<sup>2</sup> Vorbehalten bleiben der Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999 <sup>11</sup>   , die Artikel 24 ff. des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979 <sup>12</sup>    und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989 <sup>13</sup>   . <sup>14</sup>
+<sup>2</sup> Vorbehalten bleiben der Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999 <sup>11</sup> , die Artikel 24 ff. des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979 <sup>12</sup>    und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989 <sup>13</sup>   . <sup>14</sup>
 
 <sup>3</sup> Die Dienststelle Umwelt und Energie kann Massnahmen verfügen, die von den Vorschriften dieser Verordnung abweichen, wenn der Schutz der Moore oder der Amphibienlaichgebiete dies erfordert.
 
 ## § 17 Zuständigkeit <a id="art-17"></a>
 
-<sup>1</sup> Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation <sup>15</sup>    ist für Ausnahmebewilligungen nach den Artikeln 24 ff. RPG zuständig. <sup>16</sup>
+<sup>1</sup> Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation <sup>15</sup> ist für Ausnahmebewilligungen nach den Artikeln 24 ff. RPG zuständig. <sup>16</sup>
 
 <sup>2</sup> Die Dienststelle Umwelt und Energie ist für die anderen Ausnahmebewilligungen zuständig.
 
@@ -288,11 +288,11 @@ Der Staatsschreiber: Viktor Baumeler * G 1999 309
 
 4 Fassung gemäss Änderung vom 4. März 2005, in Kraft seit dem 1. April 2005 (G 2005 42).
 
-4a Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404), wurde der Name «Lieli» durch «Hohenrain» ersetzt.
-
-5 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 2, 5, 10, 11, 14 und 16–18 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+5 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 6 SR 814.013
+
+6a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 5, 10, 11, 14 und 16–18 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
 
 7 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -331,3 +331,4 @@ Der Staatsschreiber: Viktor Baumeler * G 1999 309
 | 4.  Änderung | 4. 3. 05 | — | G 2005 42 | § 2 | geändert |
 | 5.  Änderung | 12. 12. 06 | — | G 2006 404 | § 2 | geändert |
 | 6.  Änderung | 12. 12. 06 | — | G 2006 451 | § 20 | geändert |
+| 7.  Änderung | 11. 12. 07 | — | G 2007 445 | § 2 | geändert |

@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -54,7 +54,7 @@ e.    Strassensignalisation,
 
 f.    Wasserbau, Gewässerschutz, Wassernutzung und Wasserversorgung,
 
-g.    allgemeine Wirtschaftsförderung, h.   wirtschaftspolitische und wirtschaftspolizeiliche Massnahmen in den Bereichen Tourismus, Berggebietsförderung, Energiewesen sowie Arbeitsmarkt und Arbeitslosenversicherung,
+g.    allgemeine Wirtschaftsförderung, h.   wirtschaftspolitische und wirtschaftspolizeiliche Massnahmen in den Bereichen Tourismus, Berggebietsförderung und Energiewesen, <sup>3</sup>
 
 i.    Förderung und Erhaltung einer leistungsfähigen und ökologischen Landwirtschaft,
 
@@ -64,7 +64,7 @@ k.   Jagd- und Fischereiwesen,
 
 l.    Natur- und Landschaftsschutz,
 
-m.  Schutz der Arbeitnehmerschaft in Industrie, Handel und Gewerbe,
+Unterabsatz m <sup>3</sup>
 
 n.   Vermessungswesen.
 
@@ -90,7 +90,7 @@ h.   Kultuswesen,
 
 i.    Kulturpflege und Kulturförderung,
 
-j.    Jugendförderung.
+Unterabsatz j <sup>4</sup>
 
 ## § 4 Finanzdepartement <a id="art-4"></a>
 
@@ -100,53 +100,55 @@ a.    Führung des Finanzhaushaltes,
 
 b.   Finanzaufsicht über die Gemeinden,
 
-c.    Finanzausgleich, <sup>2a</sup>
+c.    Finanzausgleich, <sup>5</sup>
 
 d.   Erhebung von Steuern,
 
 e.    Durchführung von Güterschatzungen,
 
-f.    zentrale Bewirtschaftung der Verlustscheine, <sup>3</sup>
+f.    zentrale Bewirtschaftung der Verlustscheine, <sup>6</sup>
 
-g.    Personalwesen, <sup>3</sup>
+g.    Personalwesen, <sup>6</sup>
 
-h.   Organisations- und Informatikdienstleistungen, <sup>3</sup> i.    Erstellung, Vermittlung und Veröffentlichung von Statistiken, <sup>3</sup>
+h.   Informatikdienstleistungen, <sup>7</sup> Unterabsatz i <sup>8</sup>
 
-j.    Förderung des sozialen Wohnungsbaus, <sup>3</sup>
+j.    Förderung des sozialen Wohnungsbaus, <sup>6</sup>
 
-k.   Bewirtschaftung der staatlichen Liegenschaften, <sup>3</sup>
+k.   Bewirtschaftung der staatlichen Liegenschaften, <sup>6</sup>
 
-l.    Beschaffung und Vertrieb von Lehrmitteln, Büromaterial und Büroapparaten, <sup>3</sup>
+l.    Beschaffung und Vertrieb von Lehrmitteln, Büromaterial und Büroapparaten, <sup>6</sup>
 
-m.  Bau, Unterhalt und Einrichtung der staatlichen Gebäude <sup>3</sup>   .
+m.  Bau, Unterhalt und Einrichtung der staatlichen Gebäude <sup>6</sup>   .
 
-## § 5 Gesundheits- und Sozialdepartement <a id="art-5"></a>
+## § 5 <sup>9</sup> Gesundheits- und Sozialdepartement <a id="art-5"></a>
 
 Zu den Aufgaben des Gesundheits- und Sozialdepartementes gehören insbesondere
 
-a.    Betrieb der kantonalen Spitäler und Kliniken,
+a.    Förderung, Schutz, Erhaltung und Wiederherstellung der Gesundheit,
 
-b.   Gesundheitsförderung und Prävention,
+b.   Spitalversorgung,
 
-c.    Aufsicht über die Medizinalpersonen und andere Berufe der Gesundheitspflege,
+c.    Aufsicht über die universitären Medizinalberufe und die anderen Berufe im Gesundheitswesen,
 
-d.   Altersfragen,
+d.   Veterinärwesen,
 
-e.    Sozialversicherung,
+e.    Lebensmittelkontrolle und Verbraucherschutz,
 
-f.    Sozialhilfe,
+f.    Heilmittel-, Betäubungsmittel- und Chemikalienkontrolle,
 
-g.    Veterinärwesen,
+g.    Gesellschaftsfragen in den Bereichen Jugend, Alter, Familie, Gleichstellung und Integration, soweit nicht andere Departemente zuständig sind,
 
-h.   Heilmittel-, Betäubungsmittel- und Giftkontrolle,
+h.   Sozialhilfe,
 
-i.    Lebensmittelpolizei,
+i.    Asylwesen,
 
-j.    Asylwesen,
+j.    soziale Einrichtungen, soweit nicht andere Departemente zuständig sind,
 
-k.   Heimwesen,
+k.   Opferhilfe,
 
-l.    Opferhilfe.
+l.    Sozialversicherungen,
+
+m.  Arbeitsmarkt und Arbeitnehmerschutz.
 
 ## § 6 Justiz- und Sicherheitsdepartement <a id="art-6"></a>
 
@@ -160,15 +162,17 @@ c.    allgemeine Föderalismusfragen und allgemeine Zusammenarbeit mit andern Ka
 
 d.   Europafragen,
 
-e.    Gleichstellungsfragen,
+Unterabsatz e <sup>10</sup>
 
 f.    allgemeine Gemeindefragen sowie das Gemeindewesen, soweit nicht andere Departemente zuständig sind,
 
-g.    Gemeindeförderung, <sup>3a</sup> h.   Organisation und Durchführung von Wahlen und Abstimmungen,
+g.    Gemeindeförderung, <sup>11</sup>
+
+h.   Organisation und Durchführung von Wahlen und Abstimmungen,
 
 i.    Bürgerrechts- und Zivilstandswesen,
 
-j.    Zivilsachen, <sup>4</sup>
+j.    Zivilsachen, <sup>12</sup>
 
 k.   Handelsregisterwesen,
 
@@ -216,9 +220,9 @@ f.    Herausgabe der amtlichen Publikationen,
 
 g.    Organisation der offiziellen Anlässe des Regierungsrates und des Grossen Rates (Protokolldienst),
 
-h.   Rechtskraftbescheinigungen und Legalisationen,
+h.   Rechtskraftbescheinigungen und Legalisationen, i.    zentrale Dienste (Postdienst, Telefonzentrale).
 
-i.    zentrale Dienste (Postdienst, Telefonzentrale). III. Gliederung der Departemente in Dienststellen
+III. Gliederung der Departemente in Dienststellen
 
 ## § 8 <a id="art-8"></a>
 
@@ -236,164 +240,55 @@ a.    Bau-, Umwelt- und Wirtschaftsdepartement
 
 5\. Dienststelle Verkehr und Infrastruktur; Leitung: Kantonsingenieur oder -ingenieurin
 
-6\. Dienststelle Wirtschaft und Arbeit <sup>5</sup>
+Ziffer 6 <sup>13</sup>  <sup>,</sup><sup>14</sup>
 
 b.   Bildungs- und Kulturdepartement
 
-1\. Departementssekretariat
-
-Ziffer 2 <sup>6</sup>
-
-3\. Amt für Volksschulbildung
-
-4\. Fachstelle für Schulevaluation
-
-5\. Fachstelle für Schulberatung
-
-Ziffer 6 <sup>7</sup>
-
-7\. Heilpädagogisches Zentrum Hohenrain; Leitung: Direktor oder Direktorin
-
-- 8. Heilpädagogisches Zentrum Sunnebüel, Schüpfheim; Leitung: Direktor oder Direktorin
-
-9\. Kantonsschule Beromünster; Leitung: Rektor oder Rektorin
-
-10\. Kantonsschule Luzern; Leitung: Direktor oder Direktorin
-
-11\. Kantonsschule Reussbühl; Leitung: Rektor oder Rektorin
-
-12\. Kantonsschule Schüpfheim; Leitung: Rektor oder Rektorin
-
-13\. Kantonsschule Sursee; Leitung: Rektor oder Rektorin
-
-14\. Kantonsschule Willisau; Leitung: Rektor oder Rektorin
-
-- 15. Kantonale Mittelschule Seetal (Lehrerinnen- und Lehrerseminar und Gymnasium Hitzkirch sowie Kantonsschule Hochdorf); Leitung: Rektor oder Rektorin
-
-16\. Pädagogisches Ausbildungszentrum Musegg; Leitung: Rektor oder Rektorin
-
-Ziffern 17–19 <sup>8</sup> 20. Amt für Berufsbildung
-
-21\. Berufs- und Studienberatung
-
-22\. Berufsbildungszentrum Emmen; Leitung: Rektor oder Rektorin
-
-23\. Berufsbildungszentrum Luzern; Leitung: Rektor oder Rektorin
-
-24\. Berufsbildungszentrum Sursee; Leitung: Rektor oder Rektorin
-
-25\. Berufsbildungszentrum Willisau; Leitung: Rektor oder Rektorin
-
-26\. Bildungszentrum für Hauswirtschaft Sursee; Leitung: Rektor oder Rektorin
-
-- 27. Landwirtschaftliches Bildungs- und Beratungszentrum Hohenrain; Leitung: Direktor oder Direktorin
-- 28. Landwirtschaftliches Bildungs- und Beratungszentrum Schüpfheim; Leitung: Direktor oder Direktorin
-- 29. Milchwirtschaftliches Bildungszentrum Sursee; Leitung: Direktor oder Direktorin
-- 30. Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern; Leitung: Rektor oder Rektorin
-
-31\. Hochschule für Technik und Architektur; Leitung: Rektor oder Rektorin
-
-32\. Hochschule für Wirtschaft; Leitung: Rektor oder Rektorin
-
-33\. Hochschule für Gestaltung und Kunst; Leitung: Rektor oder Rektorin
-
-- 34. Hochschule Luzern der Pädagogischen Hochschule Zentralschweiz; Leitung: Rektor oder Rektorin
-
-35\. Zentral- und Hochschulbibliothek; Leitung: Direktor oder Direktorin
-
-Ziffer 36 <sup>8</sup>
-
-- 37. Amt für Denkmalpflege und Archäologie; Leitung: Denkmalpfleger oder -pflegerin
-
-38\. Natur-Museum; Leitung: Direktor oder Direktorin
-
-39\. Historisches Museum; Leitung: Direktor oder Direktorin
+- 1. Departementssekretariat
+- 2. Dienststelle Volksschulbildung
+- 3. Dienststelle Gymnasialbildung
+- 4. Dienststelle Berufs- und Weiterbildung
+- 5. Dienststelle Hochschulbildung, Kultur und Sport <sup>15</sup>
 
 c.    Finanzdepartement
 
-1\.   Departementssekretariat
+1\. Departementssekretariat <sup>16</sup>
 
-administrativ zugeordnet: Informatikgesamtverantwortlicher oder -verantwortliche
+2\. Dienststelle Finanzen
 
-2\.   Dienststelle Finanzen
+3\. Dienststelle Personal
 
-3\.   Dienststelle Personal
+4\. Dienststelle Immobilien
 
-4\.   Dienststelle Immobilien
+5\. Dienststelle Steuern
 
-5\.   Dienststelle Steuern
+6\. Dienststelle Informatik <sup>16</sup>
 
-6\.   Dienststelle Informatik und Dienste 7.   Dienststelle Statistik <sup>9</sup>
-
-d.   Gesundheits- und Sozialdepartement
+Ziffer 7 <sup>17</sup>  <sup>,</sup><sup>18</sup> d.   Gesundheits- und Sozialdepartement
 
 1\. Departementssekretariat
 
-2\. Kantonsarzt oder -ärztin
+2\. Dienststelle Spitäler
 
-3\. Kantonsapotheker oder -apothekerin
+3\. Kantonsärztliche Dienste
 
-4\. Kantonszahnarzt oder -zahnärztin
+4\. Kantonsapotheker oder -apothekerin
 
-5\. Kinder- und Jugendpsychiatrischer Dienst
+5\. Dienststelle Lebensmittelkontrolle und Verbraucherschutz
 
-6\. Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz;
+6\. Veterinärdienst
 
-Leitung: Kantonschemiker oder -chemikerin <sup>9a</sup>
+7\. Dienststelle Soziales und Gesellschaft
 
-7\. Kantonales Veterinäramt; Leitung: Kantonstierarzt oder -tierärztin
-
-8\. Kantonsspital Luzern
-
-Leitung Gesamtspital: Spitaldirektor oder -direktorin
-
-Leitung Departemente: Departementsleiterinnen und -leiter <sup>10</sup>
-
-9\. Kantonales Spital Sursee-Wolhusen
-
-Leitung Gesamtspital: Spitalleitung mit Spitaldirektor oder -direktorin
-
-Leitung ärztliche Dienste: ärztlicher Direktor oder ärztliche Direktorin
-
-Leitung Pflegedienst: Pflegedirektor oder -direktorin
-
-Leitung Verwaltung: Verwaltungsdirektor oder -direktorin
-
-- 10. Luzerner Psychiatrie
-
-Leitung Gesamtbetrieb: Direktor oder Direktorin mit Geschäftsleitung
-
-Leitung Ärztliche Dienste: Chefärzte und Chefärztinnen
-
-(stationär, ambulant, Kinder- und Jugendpsychiatrischer Dienst)
-
-Leitung Pflegedienst: Leiter oder Leiterin Pflegedienst
-
-Leitung Betriebswirtschaft und Infrastruktur: Leiter oder Leiterin Betriebswirtschaft und Infrastruktur
-
-Leitung Personal- und Stabsdienste: Leiter oder Leiterin Personal- und Stabsdienste <sup>10a</sup>
-
-11\. Luzerner Höhenklinik Montana
-
-Leitung Gesamtklinik: Klinikleitung mit Klinikdirektor oder -direktorin
-
-Leitung ärztlicher Dienst: Chefarzt oder -ärztin Leitung Pflegedienst: Leiter oder Leiterin Pflegedienst
-
-Leitung Verwaltung: Verwaltungsdirektor oder -direktorin
-
-12\. Kantonales Sozialamt
+8\. Dienststelle Wirtschaft und Arbeit <sup>19</sup>
 
 e.    Justiz- und Sicherheitsdepartement
 
-1\. Departementssekretariat
-
-administrativ zugeordnet: Kantonaler Datenschutzbeauftragter oder kantonale
-
-Datenschutzbeauftragte
+1\. Departementssekretariat <sup>20</sup>
 
 2\. Amt für Gemeinden
 
-3\. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin
+Ziffer 3 <sup>20</sup>
 
 4\. Staatsarchiv; Leitung: Staatsarchivar oder -archivarin
 
@@ -403,13 +298,13 @@ Datenschutzbeauftragte
 
 7\. Strassenverkehrsamt
 
-8\. Dienststelle Militär, Zivilschutz und Justizvollzug <sup>11</sup>
+8\. Dienststelle Militär, Zivilschutz und Justizvollzug <sup>21</sup>
 
-Ziffern 9–11 <sup>11</sup>
+Ziffern 9–11 <sup>21</sup>
 
 Dienstaufsicht:
 
-Ziffer 12 <sup>12</sup>
+<sup>12.</sup> Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin <sup>20</sup>
 
 13\. Regierungsstatthalter und -statthalterinnen
 
@@ -423,15 +318,19 @@ unterstellt:
 
 –       Jugendanwaltschaft
 
-–       Kantonales Untersuchungsrichteramt <sup>13</sup>
+–       Kantonales Untersuchungsrichteramt <sup>22</sup> f.    Staatskanzlei
 
-f.    Staatskanzlei
+administrativ zugeordnet:
 
-administrativ zugeordnet: Finanzkontrolle IV. Schlussbestimmungen
+–    Finanzkontrolle
+
+–    kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte <sup>23</sup>
+
+IV. Schlussbestimmungen
 
 ## § 9 Aufhebung eines Erlasses <a id="art-9"></a>
 
-Die Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 14. August 2000 <sup>14</sup>    wird aufgehoben.
+Die Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 14. August 2000 <sup>24</sup>    wird aufgehoben.
 
 ## § 10 Inkrafttreten <a id="art-10"></a>
 
@@ -449,37 +348,49 @@ Staatsschreiber: Viktor Baumeler * G 2003 127
 
 2 SRL Nr. 20
 
-2a Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+3 Gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde der Unterabsatz h neu gefasst und der Unterabsatz m aufgehoben.
 
-3 Gemäss Änderung vom 21. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 637), wurde ein neuer Unterabsatz f eingefügt. Die bisherigen Unterabsätze f–l wurden neu zu den Unterabsätzen g–m.
+4 Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
 
-3a Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+5 Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 
-4 Fassung gemäss Änderung der Verordnung über die Stiftungsaufsicht vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
+6 Gemäss Änderung vom 21. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 637), wurde ein neuer Unterabsatz f eingefügt. Die bisherigen Unterabsätze f–l wurden neu zu den Unterabsätzen g–m.
 
-5 Gemäss Änderung vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76), wurde Unterabsatz a neu gefasst.
+7 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
 
-6 Aufgehoben durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 562).
+8 Aufgehoben durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208).
 
-7 Aufgehoben durch Änderung vom 9. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 389).
+9 Fassung gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
 
-8 Aufgehoben durch Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 484).
+10 Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
 
-9 Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+11 Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 
-9a Fassung gemäss Änderung vom 17. Februar 2006, in Kraft seit dem 1. Januar 2006 (G 2006 37).
+12 Fassung gemäss Änderung der Verordnung über die Stiftungsaufsicht vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
 
-10 Fassung gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456).
+13 Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
 
-10a Fassung gemäss Änderung der Spitalverordnung vom 24. Januar 2006, in Kraft seit dem 1. April 2006 (G 2006 25).
+14 Gemäss Änderung vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76), wurde Unterabsatz a neu gefasst.
 
-11 Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben.
+15 Fassung gemäss Änderung vom 27. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 383).
 
-12 Aufgehoben durch Änderung der Verordnung über die Stiftungsaufsicht vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
+16 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
 
-13 Gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde Unterabsatz e neu gefasst.
+17 Aufgehoben durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208).
 
-14 G 2000 280 (SRL Nr. 37) Tabelle der Änderungen der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 6. Mai 2003 (G 2003 127)
+18 Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+
+19 Fassung gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
+
+20 Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
+
+21 Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben.
+
+22 Gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde Unterabsatz e neu gefasst.
+
+23 Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+
+24 G 2000 280 (SRL Nr. 37) Tabelle der Änderungen der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 6. Mai 2003 (G 2003 127)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -501,3 +412,12 @@ die Stiftungsaufsicht, Änderung
 | 11.  Spitalverordnung, Änderung | 24. 1. 06 | — | G 2006 25 | § 8 | geändert |
 | 12.  Änderung | 17. 2. 06 | — | G 2006 37 | § 8 | geändert |
 | 13.  Änderung | 16. 3. 07 | — | G 2007 33 | §§ 4, 6, 8 | geändert |
+| 14.  Änderung | 5. 6. 07 | — | G 2007 177 | §§ 2, 3, 5, 6, 8 | geändert |
+| 15.  Verordnung über | 15. 6. 07 | — | G 2007 208 | §§ 4, 8 | geändert |
+
+die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle
+
+| 16. | Änderung | 13. 11. 07 | — | G 2007 324 | § 8 | geändert |
+|---|---|---|---|---|---|---|
+| 17. | Änderung | 27. 11. 07 | — | G 2007 383 | § 8 | geändert |
+| 18. | Änderung | 11. 12. 07 | — | G 2007 497 | §§ 4, 8 | geändert |

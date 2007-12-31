@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -119,8 +119,9 @@ e.    Kenntnisnahme von allfälligen Leitbildern.
 
 Die Stimmberechtigten haben bei Wahlen und Sachgeschäften mindestens folgende Befugnisse:
 
-a.    Wahl 1.   des Gemeinderates,
+a.    Wahl
 
+- 1.   des Gemeinderates,
 - 2.   der Schulpflege, soweit die Wahl nicht gemäss § 22 Absatz 3 dem Gemeinderat übertragen ist,
 - 3.   des Rechnungsprüfungsorgans und der allfälligen Controlling-Kommission,
 - 4.   des Urnenbüros.
@@ -156,9 +157,7 @@ d.   Veränderungen im Gemeindebestand und im Gemeindegebiet: Beschluss über Ve
 
 a.    Genehmigung der Rechnung sowie der Abrechnungen über Sonder- und Zusatzkredite,
 
-b.   Kenntnisnahme von den Berichten des Rechnungsprüfungsorgans und der allfälligen Controlling- Kommission,
-
-c.    Kenntnisnahme vom Jahresbericht des Gemeinderates,
+b.   Kenntnisnahme von den Berichten des Rechnungsprüfungsorgans und der allfälligen Controlling- Kommission, c.    Kenntnisnahme vom Jahresbericht des Gemeinderates,
 
 d.   Anregung einer Planung oder einer Änderung der Planung.
 
@@ -196,9 +195,7 @@ d.   Genehmigung folgender Finanzgeschäfte, sofern der Wert den Ertrag einer Ze
 
 –    Leistung von Eventualverpflichtungen,
 
-–    Abschluss von Konzessionsverträgen,
-
-–    Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften.
+–    Abschluss von Konzessionsverträgen, –    Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften.
 
 <sup>3.</sup> Gemeinderat
 
@@ -236,7 +233,7 @@ c.    die Amtsträgerinnen und Amtsträger, die berechtigt sind, in dringenden F
 
 <sup>1</sup> Der Gemeinderat ermöglicht den Stimmberechtigten, bei der politischen Führung der Gemeinde in der von der Rechtsordnung vorgeschriebenen Form mitzuwirken.
 
-<sup>2</sup> Der Gemeinderat entwickelt die politische Planung und bereitet die Wahlen und Sachgeschäfte zuhanden der Stimmberechtigten vor, informiert diese periodisch in angemessener Weise über seine Tätigkeit und schlägt die erforderlichen Steuerungsmassnahmen vor.
+<sup>2</sup> Der Gemeinderat entwickelt die politische Planung und ist verantwortlich für die Vorbereitung der Wahlen und Sachgeschäfte der Stimmberechtigten, informiert diese periodisch in angemessener Weise über seine Tätigkeit und schlägt die erforderlichen Steuerungsmassnahmen vor. <sup>3a</sup>
 
 ## § 18 Gesamtverantwortung für die Gemeindeverwaltung <a id="art-18"></a>
 
@@ -322,15 +319,13 @@ b. Controlling-Kommission
 
 <sup>1</sup> In Gemeinden ohne Controlling-Kommission nimmt die Rechnungskommission die Aufgaben gemäss § 26 Absatz 2 wahr. Sie kontrolliert die Geschäftstätigkeit des Gemeinderates.
 
-<sup>2</sup> Diese Aufgaben dürfen weder einem selbständigen und unabhängigen Fachorgan der Verwaltung noch einer externen Revisionsstelle übertragen werden.
-
-<sup>6.</sup> Gemeindeverwaltung
-
-a. Aufgaben
+<sup>2</sup> Diese Aufgaben dürfen weder einem selbständigen und unabhängigen Fachorgan der Verwaltung noch einer externen Revisionsstelle übertragen werden. a. Aufgaben
 
 ## § 29 <a id="art-29"></a>
 
-Die Gemeindeverwaltung erfüllt die Aufgaben, die ihr durch die Rechtsordnung oder durch einen besondern Auftrag übertragen sind, und erbringt die verlangten Dienstleistungen. Sie bereitet die Geschäfte des Gemeinderates vor und führt dessen Beschlüsse aus. b. Gemeindeschreiber oder -schreiberin
+Die Gemeindeverwaltung erfüllt die Aufgaben, die ihr durch die Rechtsordnung oder durch einen besondern Auftrag übertragen sind, und erbringt die verlangten Dienstleistungen. Sie bereitet die Geschäfte des Gemeinderates vor und führt dessen Beschlüsse aus.
+
+b. Gemeindeschreiber oder -schreiberin
 
 ## § 30 Aufgaben <a id="art-30"></a>
 
@@ -496,7 +491,11 @@ b.   die Übertragung von hoheitlichen Befugnissen, insbesondere die Befugnisse 
 
 <sup>1</sup> Die Gemeinde kann mit andern Gemeinwesen oder mit Privaten öffentlich-rechtliche Verträge abschliessen.
 
-<sup>2</sup> Sie kann durch öffentlich-rechtliche Verträge insbesondere einfache Gesellschaften des öffentlichen Rechts gründen und ihnen gemeinsam zu erfüllende öffentliche Aufgaben übertragen. Die Artikel 530 ff. des schweizerischen Obligationenrechts sind als kantonales öffentliches Recht anwendbar. a. Gemeindeverband
+<sup>2</sup> Sie kann durch öffentlich-rechtliche Verträge insbesondere einfache Gesellschaften des öffentlichen Rechts gründen und ihnen gemeinsam zu erfüllende öffentliche Aufgaben übertragen. Die Artikel 530 ff. des schweizerischen Obligationenrechts sind als kantonales öffentliches Recht anwendbar.
+
+<sup>3.</sup> Gemeindeverband und Zweckverband
+
+a. Gemeindeverband
 
 ## § 48 Rechtsnatur <a id="art-48"></a>
 
@@ -518,9 +517,7 @@ Der Gemeindeverband verfügt über mindestens folgende Organe:
 
 a.    Delegiertenversammlung, bestehend aus mindestens einer delegierten Person pro Mitglied (Gemeindevertretung); die Delegiertenversammlung tagt öffentlich,
 
-b.   Verbandsleitung, bestehend aus mindestens einer Person; diese darf nicht der Delegiertenversammlung angehören,
-
-c.    Kontrollstelle mit den in diesem Gesetz umschriebenen Aufgaben des Rechnungsprüfungsorgans.
+b.   Verbandsleitung, bestehend aus mindestens einer Person; diese darf nicht der Delegiertenversammlung angehören, c.    Kontrollstelle mit den in diesem Gesetz umschriebenen Aufgaben des Rechnungsprüfungsorgans.
 
 ## § 51 Statuten <a id="art-51"></a>
 
@@ -536,7 +533,9 @@ d.   das Stimmrecht der Gemeindevertretungen in der Delegiertenversammlung,
 
 e.    wichtige Beschlüsse im Sinn von § 54 Absatz 2,
 
-f.    die Finanzierung, den Finanzhaushalt, den Kostenverteiler, g.    die Änderung der Statuten,
+f.    die Finanzierung, den Finanzhaushalt, den Kostenverteiler,
+
+g.    die Änderung der Statuten,
 
 h.   den Austritt und dessen vermögensrechtliche Folgen,
 
@@ -550,7 +549,7 @@ b.   die Befugnis des Gemeindeverbands, Entscheide im Sinn des Gesetzes über di
 
 <sup>3</sup> Sofern die Stimmberechtigten Organ sind, ist in den Statuten das Initiativ- und Referendumsrecht gegen Beschlüsse der Delegiertenversammlung vorzusehen und zu regeln.
 
-<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches <sup>9</sup>    über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
+<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches <sup>9</sup> über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
 
 ## § 52 Gründung und nachträglicher Beitritt <a id="art-52"></a>
 
@@ -560,9 +559,7 @@ b.   die Befugnis des Gemeindeverbands, Entscheide im Sinn des Gesetzes über di
 
 a.    den Willen, den Gemeindeverband zu gründen und als öffentlich-rechtliche Körperschaft zu bestehen,
 
-b.   die Annahme der Statuten,
-
-c.    die Bestellung der Verbandsleitung und der Kontrollstelle,
+b.   die Annahme der Statuten, c.    die Bestellung der Verbandsleitung und der Kontrollstelle,
 
 d.   allfällige Bestimmungen über Geld- oder Sacheinlagen.
 
@@ -608,7 +605,9 @@ b. Zweckverband
 
 ## § 57 <a id="art-57"></a>
 
-<sup>1</sup> Wenn die Art der Aufgaben und die Interessenlage es erfordern, können mit Genehmigung des Regierungsrates a.    Luzerner Gemeinden mit ausserkantonalen Gemeinden Verträge abschliessen,
+<sup>1</sup> Wenn die Art der Aufgaben und die Interessenlage es erfordern, können mit Genehmigung des Regierungsrates
+
+a.    Luzerner Gemeinden mit ausserkantonalen Gemeinden Verträge abschliessen,
 
 b.   Luzerner Gemeinden ausserkantonalen Gemeinde- oder Zweckverbänden beitreten,
 
@@ -710,7 +709,9 @@ a. Gemeindehaushalt
 
 ## § 71 Bestandteile der Finanzbuchhaltung <a id="art-71"></a>
 
-<sup>1</sup> Die Finanzbuchhaltung umfasst a.    die Verwaltungsrechnung,
+<sup>1</sup> Die Finanzbuchhaltung umfasst
+
+a.    die Verwaltungsrechnung,
 
 b.   die Bestandesrechnung.
 
@@ -744,7 +745,9 @@ c. Voranschlag
 
 a.    in der Form des Harmonisierten Rechnungsmodells (HRM), detailliert auf je drei Stellen der Dezimalklassifikation (Artengliederung und funktionale Gliederung),
 
-b.   als eine zusammengefasste Form des HRM, ergänzt mit den Konti der Kostenrechnung (Modell KORE), c.    als Globalbudget für die ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV.
+b.   als eine zusammengefasste Form des HRM, ergänzt mit den Konti der Kostenrechnung (Modell KORE),
+
+c.    als Globalbudget für die ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV.
 
 <sup>3</sup> Der Regierungsrat erlässt Weisungen über die Darstellung.
 
@@ -832,9 +835,7 @@ d.   für freibestimmbaren Aufwand und freibestimmbare Ausgaben, denen im Rechnu
 
 <sup>1</sup> Sonderkredite werden ausserhalb des Voranschlags und der Nachtragskredite erteilt. Sie sind erforderlich für freibestimmbare Aufwände oder freibestimmbare Ausgaben, welche
 
-a.    den Ertrag einer Zehnteleinheit der Gemeindesteuern übersteigen oder
-
-b.   für mehr als ein Rechnungsjahr verbindlich bewilligt werden sollen.
+a.    den Ertrag einer Zehnteleinheit der Gemeindesteuern übersteigen oder b.   für mehr als ein Rechnungsjahr verbindlich bewilligt werden sollen.
 
 <sup>2</sup> Die Gemeinde kann den in Absatz 1a vorgesehenen Ansatz in einem rechtsetzenden Erlass ändern.
 
@@ -920,9 +921,9 @@ f. Finanzkennzahlen und Gemeindefinanzstatistik
 
 ## § 92 Gemeindefinanzstatistik <a id="art-92"></a>
 
-<sup>1</sup> Die Dienststelle Statistik <sup>10a</sup>    berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
+<sup>1</sup> Die Lustat Statistik Luzern <sup>10a</sup> berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
 
-<sup>2</sup> Die Gemeinden sind verpflichtet, der Dienststelle Statistik <sup>10a</sup>    die dafür notwendigen Daten zu übermitteln.
+<sup>2</sup> Die Gemeinden sind verpflichtet, der Lustat Statistik Luzern <sup>10a</sup> die dafür notwendigen Daten zu übermitteln.
 
 <sup>3.</sup> Verfahren
 
@@ -950,7 +951,9 @@ Der Gemeinderat legt die Rechnung jährlich spätestens im Juni zur Genehmigung 
 
 <sup>1</sup> Wird die Rechnung nicht genehmigt, legt der Gemeinderat eine bereinigte und vom Rechnungsprüfungsorgan erneut geprüfte Rechnung vor.
 
-<sup>2</sup> Wird die Genehmigung wiederum verweigert, unterbreitet der Gemeinderat die Rechnung dem Regierungsrat zur Genehmigung. c. Rechnungsablage über Sonder- und Zusatzkredite
+<sup>2</sup> Wird die Genehmigung wiederum verweigert, unterbreitet der Gemeinderat die Rechnung dem Regierungsrat zur Genehmigung.
+
+c. Rechnungsablage über Sonder- und Zusatzkredite
 
 ## § 97 Abrechnungspflicht und Genehmigung <a id="art-97"></a>
 
@@ -980,7 +983,9 @@ VII. Kantonale Aufsicht
 
 ## § 100 Geltungsbereich <a id="art-100"></a>
 
-<sup>1</sup> Der kantonalen Aufsicht unterstehen: a.    die Gemeinden, ausgenommen Kirchgemeinden, die einer Landeskirche unterstellt sind,
+<sup>1</sup> Der kantonalen Aufsicht unterstehen:
+
+a.    die Gemeinden, ausgenommen Kirchgemeinden, die einer Landeskirche unterstellt sind,
 
 b.   die Gemeindeverbände.
 
@@ -988,7 +993,7 @@ b.   die Gemeindeverbände.
 
 ## § 101 Dokumentationspflicht <a id="art-101"></a>
 
-Der Gemeinderat reicht dem Regierungsstatthalter oder der Regierungsstatthalterin folgende Unterlagen ein:
+Die Gemeinde reicht dem Regierungsstatthalter oder der Regierungsstatthalterin folgende Unterlagen ein: <sup>10b</sup>
 
 a.    organisationsrechtliche Unterlagen: Gemeindeordnung und Beschreibung des Controlling-Systems der Gemeindeverwaltung,
 
@@ -1018,7 +1023,9 @@ a.    Weisungen an ein Gemeindeorgan, ausgenommen an die Stimmberechtigten,
 
 b.   die ersatzweise Anordnung eines Beschlusses oder einer Handlung eines Gemeindeorgans,
 
-c.    die Amtsenthebung, d.   der Entzug der Selbstverwaltung und die Einsetzung einer kantonalen Verwaltung, deren Aufgaben vom Regierungsrat umschrieben werden.
+c.    die Amtsenthebung,
+
+d.   der Entzug der Selbstverwaltung und die Einsetzung einer kantonalen Verwaltung, deren Aufgaben vom Regierungsrat umschrieben werden.
 
 ## § 104 Aufsichtsorgane, Zuständigkeiten <a id="art-104"></a>
 
@@ -1029,8 +1036,6 @@ c.    die Amtsenthebung, d.   der Entzug der Selbstverwaltung und die Einsetzung
 ## § 105 Fachaufsicht <a id="art-105"></a>
 
 Die in den Spezialgesetzen vorgesehene Fachaufsicht bleibt vorbehalten.
-
-<sup>2.</sup> Verfahren
 
 ## § 106 Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin <a id="art-106"></a>
 
@@ -1122,9 +1127,9 @@ c.    Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>16</sup>   
 
 d.   Gemeindegesetz vom 9. Oktober 1962 <sup>17</sup>   ,
 
-e.    Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>18</sup>   ,
+e.    Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>18</sup>
 
-f.    Beurkundungsgesetz vom 18. September 1973 <sup>19</sup>   ,
+f.    Beurkundungsgesetz vom 18. September 1973 <sup>19</sup>
 
 g.    Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>20</sup>   ,
 
@@ -1158,6 +1163,8 @@ Der Staatsschreiber: Viktor Baumeler * K 2004 1205 und G 2004 381
 
 3 SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+3a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 4 SRL Nr. 400a
 
 5 SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -1172,7 +1179,9 @@ Der Staatsschreiber: Viktor Baumeler * K 2004 1205 und G 2004 381
 
 10 SRL Nr. 29
 
-10a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+10a Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt.
+
+10b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 11 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -1196,11 +1205,11 @@ Der Staatsschreiber: Viktor Baumeler * K 2004 1205 und G 2004 381
 
 21 SRL Nr. 400a
 
-22 SRL Nr. 546
+22 SRL Nr. 546 23 SRL Nr. 770
 
-23 SRL Nr. 770
+24 SRL Nr. 775
 
-24 SRL Nr. 775 25 SRL Nr. 892
+25 SRL Nr. 892
 
 26 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202).
 
@@ -1254,7 +1263,7 @@ Amt Entlebuch
 | Entlebuch | Hasle | Schüpfheim |
 | Escholzmatt | Marbach | Werthenstein |
 
-Fassung gemäss Änderung vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225). Tabelle der Änderungen des Gemeindegesetzes vom 4. Mai 2004 (G 2004 381)
+<sup>1</sup> Fassung gemäss Änderung vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225). Tabelle der Änderungen des Gemeindegesetzes vom 4. Mai 2004 (G 2004 381)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -1288,4 +1297,5 @@ Vereinigung der Einwohnergemeinden Ettiswil und Kottwil
 
 Vereinigung der Einwohnergemeinden Hohenrain und Lieli
 
-3\. Gemeindeverband und Zweckverband
+| 7. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 17, 101 | geändert |
+|---|---|---|---|---|---|---|
