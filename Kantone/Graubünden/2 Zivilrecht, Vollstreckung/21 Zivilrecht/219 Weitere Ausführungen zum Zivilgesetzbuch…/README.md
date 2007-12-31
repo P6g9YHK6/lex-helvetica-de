@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [219.050](219.050%20Pflegekindergesetz.md) | Pflegekindergesetz |  | 2007-07-01 | 2007-07-01 ([GR 2007-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1537/pdf_file)) |
-| [219.100](219.100%20Verordnung%20betreffend%20die%20Aufsicht%20%C3%BCber%20die%20Stiftungen.md) | Verordnung betreffend die Aufsicht über die Stiftungen |  | 2005-11-01 | 2007-01-01 |
+| [219.100](219.100%20Verordnung%20betreffend%20die%20Aufsicht%20%C3%BCber%20die%20Stiftungen.md) | Verordnung betreffend die Aufsicht über die Stiftungen |  | 2005-11-01 | 2008-01-01 |
 | [219.150](219.150%20Genehmigung%20der%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht%20durch%E2%80%A6.md) | Genehmigung der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 2005 durch den Kanton Graubünden (Beitritt zur Ostschweizer BVG- und Stiftungsaufsicht) |  | 2006-08-31 | 2008-01-01 |
 | [219.160](219.160%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht.md) | Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht |  | 2008-01-01 | 2008-01-01 |
 | [219.210](219.210%20Verordnung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Koordination%20in%20der%20Jugendhilfe.md) | Verordnung über die Zusammenarbeit und Koordination in der Jugendhilfe |  | 2007-01-01 | 2007-01-01 ([GR 2007-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1477/pdf_file)) |
