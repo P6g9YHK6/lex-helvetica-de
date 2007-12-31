@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.100](172.100%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Regierungs-%20und%20Verwaltungst%C3%A4tigkeit%20%28Organisationsgesetz%29.md) | Gesetz über die Organisation der Regierungs- und Verwaltungstätigkeit | Organisationsgesetz | 2004-09-01 | 2004-09-01 |
-| [172.101](172.101%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20kantonalen%20Verwaltung%20%28Organisationsverordnung%29.md) | Verordnung über die Organisation der kantonalen Verwaltung | Organisationsverordnung | 2006-02-01 | 2007-07-01 |
+| [172.101](172.101%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20kantonalen%20Verwaltung%20%28Organisationsverordnung%29.md) | Verordnung über die Organisation der kantonalen Verwaltung | Organisationsverordnung | 2006-02-01 | 2008-01-01 |
 | [172.102](172.102%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20den%20Regierungsrat%20des%20Kantons%20Schaffhausen.md) | Geschäftsordnung für den Regierungsrat des Kantons Schaffhausen |  | 1987-05-01 | 2004-09-01 |
 | [172.105](172.105%20Verordnung%20%C3%BCber%20die%20%C2%ABWirkungsorientierte%20Verwaltungsf%C3%BChrung%C2%BB.md) | Verordnung über die «Wirkungsorientierte Verwaltungsführung» |  | 2005-01-01 | 2007-01-01 |
 | [172.150](172.150%20Beschluss%20betreffend%20die%20definitive%20%C3%9Cberf%C3%BChrung%20von%20Dienststellen%20in%20die%20Wirkungsorientierte%E2%80%A6.md) | Beschluss betreffend die definitive Überführung von Dienststellen in die Wirkungsorientierte Verwaltungsführung sowie die Rückführung von Dienststellen in das konventionelle System |  | 1997-01-01 | 1997-01-01 |
