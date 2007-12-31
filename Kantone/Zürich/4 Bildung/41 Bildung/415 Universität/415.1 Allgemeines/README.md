@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [415.11](415.11%20Universit%C3%A4tsgesetz%20%28UniG%29.md) | Universitätsgesetz | UniG | 2006-01-01 | 2007-08-01 |
-| [415.111](415.111%20Universit%C3%A4tsordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28UniO%29.md) | Universitätsordnung der Universität Zürich | UniO | 2006-01-01 | 2006-01-01 |
+| [415.111](415.111%20Universit%C3%A4tsordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28UniO%29.md) | Universitätsordnung der Universität Zürich | UniO | 2006-01-01 | 2008-01-01 |
 | [415.111.1](415.111.1%20Organisationsreglement%20des%20Universit%C3%A4tsrats.md) | Organisationsreglement des Universitätsrats |  | 1998-10-19 | 1998-10-19 |
 | [415.111.42](415.111.42%20Verordnung%20%C3%BCber%20die%20Parkanlage%20der%20Universit%C3%A4t%20Z%C3%BCrich-Irchel.md) | Verordnung über die Parkanlage der Universität Zürich-Irchel |  | 1988-01-01 | 1988-01-01 |
 | [415.111.6](415.111.6%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Ben%C3%BCtzung%20von%20Universit%C3%A4tsr%C3%A4umen.md) | Gebührenordnung für die Benützung von Universitätsräumen |  | 1986-10-01 | 1986-10-01 |

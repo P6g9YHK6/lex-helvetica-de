@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [551.11](551.11%20Kantonspolizeiverordnung%20%28KapoV%29.md) | Kantonspolizeiverordnung | KapoV | 2001-01-01 | 2001-01-01 |
 | [551.111](551.111%20Dienstreglement%20f%C3%BCr%20das%20kantonale%20Polizeikorps.md) | Dienstreglement für das kantonale Polizeikorps |  | 2006-05-01 | 2006-05-01 |
 | [551.112](551.112%20Verordnung%20%C3%BCber%20die%20erkennungsdienstliche%20Behandlung%20von%20Personen.md) | Verordnung über die erkennungsdienstliche Behandlung von Personen |  | 2006-01-01 | 2006-01-01 |
-| [551.113](551.113%20Verordnung%20%C3%BCber%20den%20Einsatz%20eines%20biometrischen%20Gesichtserkennungssystems%20am%20Flughafen%20Z%C3%BCrich.md) | Verordnung über den Einsatz eines biometrischen Gesichtserkennungssystems am Flughafen Zürich |  | 2005-01-01 | 2007-01-01 |
 | [551.12](551.12%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Beförderungen bei der Kantonspolizei |  | 2006-05-01 | 2006-05-01 |
 | [551.121](551.121%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderungen%20bei%20der%20Flughafen-Sicherheitspolizei.md) | Reglement über die Beförderungen bei der Flughafen-Sicherheitspolizei |  | 2006-05-01 | 2006-05-01 |
 | [551.131](551.131%20Reglement%20%C3%BCber%20die%20Zulagen%20und%20Entsch%C3%A4digungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei |  | 2006-05-01 | 2006-05-01 |

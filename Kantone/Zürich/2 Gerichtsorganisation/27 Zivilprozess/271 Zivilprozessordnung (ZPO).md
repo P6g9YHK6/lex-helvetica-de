@@ -4,13 +4,13 @@ nr: "271"
 title: "Zivilprozessordnung"
 short: "ZPO"
 link: "https://www.lexfind.ch/fe/de/tol/22420"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Gesetz über den Zivilprozess (Zivilprozessordnung)
+# Zivilprozessordnung (ZPO)<sup>52</sup>
 
 (vom 13. Juni 1976)[^preamble-1]
 
@@ -34,7 +34,7 @@ Die Vorschriften dieses Gesetzes über die örtliche Zuständigkeit gelten, sowe
 
 ###### § 2.<sup>45</sup> <a id="art-2"></a>
 
-Auf Fälle, die im Geltungsbereich der Zivilprozessordnung liegen, jedoch nicht vom Gerichtsstandsgesetz<sup>15</sup> erfasst sind, wird das Gerichtsstandsgesetz<sup>15</sup> als kantonales Recht angewendet.
+Auf Fälle, die im Geltungsbereich der Zivilprozessordnung liegen, jedoch nicht vom Gerichtsstandsgesetz[^art_2-1] erfasst sind, wird das Gerichtsstandsgesetz[^art_2-2] als kantonales Recht angewendet.
 
 § 3.<sup>46</sup>
 
@@ -56,13 +56,18 @@ Auf Fälle, die im Geltungsbereich der Zivilprozessordnung liegen, jedoch nicht 
 
 §§ 11–15.<sup>46</sup>
 
+[^art_2-1]: SR 272.
+[^art_2-2]: SR 272.
+
 ###### Massgebender Zeitpunkt
 
 ###### § 16. <a id="art-16"></a>
 
 <sup>1</sup> Der Gerichtsstand bestimmt sich nach den Verhältnissen zur Zeit, da die Klage rechtshängig wird.
 
-<sup>2</sup> Im Fall von Art. 34 Abs. 2 des Gerichtsstandsgesetzes<sup>15</sup> ist der Zeitpunkt der ersten Einreichung massgebend.<sup>44</sup>
+<sup>2</sup> Im Fall von Art. 34 Abs. 2 des Gerichtsstandsgesetzes[^art_16-1] ist der Zeitpunkt der ersten Einreichung massgebend.<sup>44</sup>
+
+[^art_16-1]: SR 272.
 
 #### B. Sachliche Zuständigkeit
 
@@ -148,6 +153,8 @@ Richterliche Vereinigung und Trennung von Prozessen verändern die Zuständigkei
 
 ##### Prozessfähigkeit
 
+##### a. Grundsatz
+
 ###### § 27. <a id="art-27"></a>
 
 Eine Partei kann selbständig Prozesse führen, soweit sie handlungsfähig ist.
@@ -198,7 +205,11 @@ Eine Partei, an die im Inland keine Zustellungen möglich sind, kann verpflichte
 
 ###### § 33.<sup>34</sup> <a id="art-33"></a>
 
-Vor dem Mietgericht haben die Parteien ungeachtet des Beizugs von Vertretern persönlich zu erscheinen, für juristische Personen deren zuständige Organe. Der Vermieter kann den Verwalter der Liegenschaft, eine Partei mit ausserkantonalem Wohnsitz auch einen anderen Vertreter allein zur Verhandlung abordnen. Im Übrigen befreien nur wichtige Hinderungsgründe von der Pflicht zum persönlichen Erscheinen. § 33 a.<sup>38</sup>    Aus wichtigen Gründen oder auf Antrag des urteilsfähigen Kindes ordnet das Gericht dessen Vertretung an und weist die Vormundschaftsbehörde an, einen geeigneten Beistand zu bezeichnen (Art. 146 und 147 Abs. 1 ZGB<sup>9</sup>).
+Vor dem Mietgericht haben die Parteien ungeachtet des Beizugs von Vertretern persönlich zu erscheinen, für juristische Personen deren zuständige Organe. Der Vermieter kann den Verwalter der Liegenschaft, eine Partei mit ausserkantonalem Wohnsitz auch einen anderen Vertreter allein zur Verhandlung abordnen. Im Übrigen befreien nur wichtige Hinderungsgründe von der Pflicht zum persönlichen Erscheinen.
+
+§ 33 a.<sup>38</sup>    Aus wichtigen Gründen oder auf Antrag des urteilsfähigen Kindes ordnet das Gericht dessen Vertretung an und weist die Vormundschaftsbehörde an, einen geeigneten Beistand zu bezeichnen (Art. 146 und 147 Abs. 1 ZGB[^art_33-1]).
+
+[^art_33-1]: SR 210.
 
 ###### Prozessvollmacht
 
@@ -230,7 +241,9 @@ Vor dem Mietgericht haben die Parteien ungeachtet des Beizugs von Vertretern per
 
 ###### § 37. <a id="art-37"></a>
 
-Die Vollmacht erlischt unter den Voraussetzungen der Art. 34 und 35 OR<sup>11</sup>.
+Die Vollmacht erlischt unter den Voraussetzungen der Art. 34 und 35 OR[^art_37-1].
+
+[^art_37-1]: SR 220.
 
 ##### e. Mängel
 
@@ -376,20 +389,30 @@ Das Gericht leitet das Verfahren. Es wacht darüber, dass die gesetzlichen Vorsc
 
 <sup>2</sup> Dem einfachen und raschen Verfahren unterstehen:
 
-<sup>1.</sup> Unterhalts- und Unterstützungssachen (Art. 280 Abs. 1 und Art. 329 Abs. 3 ZGB<sup>9</sup>);
+<sup>1.</sup> Unterhalts- und Unterstützungssachen (Art. 280 Abs. 1 und Art. 329 Abs. 3 ZGB[^art_53-1]);
 
-<sup>2.</sup> Miet- und Pachtstreitigkeiten über Wohn- und Geschäftsräume sowie Streitigkeiten aus landwirtschaftlicher Pacht (Art. 274 d und 301 OR<sup>11</sup>; Art. 47 Abs. 1 BG über die landwirtschaftliche Pacht<sup>12</sup>); 3.<sup>48</sup> Arbeitsstreitigkeiten und Streitigkeiten aus der Arbeitsvermittlung und dem Personalverleih (Art. 10 und Art. 23 AVG<sup>19</sup>) bis zu einem Streitwert von Fr. 30 000 sowie Streitigkeiten nach Gleichstellungsgesetz[^art_53-1];
+<sup>2.</sup> Miet- und Pachtstreitigkeiten über Wohn- und Geschäftsräume sowie Streitigkeiten aus landwirtschaftlicher Pacht (Art. 274 d und 301 OR[^art_53-2]; Art. 47 Abs. 1 BG über die landwirtschaftliche Pacht[^art_53-3]); 3.<sup>48</sup> Arbeitsstreitigkeiten und Streitigkeiten aus der Arbeitsvermittlung und dem Personalverleih (Art. 10 und Art. 23 AVG[^art_53-4]) bis zu einem Streitwert von Fr. 30 000 sowie Streitigkeiten nach Gleichstellungsgesetz[^art_53-5];
 
-<sup>4.</sup> Streitigkeiten wegen unlauteren Wettbewerbs (Art. 13 UWG<sup>14</sup>) ohne Streitwert und bis zu einem solchen von Fr. 8000;
+<sup>4.</sup> Streitigkeiten wegen unlauteren Wettbewerbs (Art. 13 UWG[^art_53-6]) ohne Streitwert und bis zu einem solchen von Fr. 8000;
 
-<sup>5.</sup> Streitigkeiten aus Verträgen zwischen Konsumenten und Anbietern (gestützt auf Art. 31<sup>sexies</sup> Abs. 3 BV erlassene Bundesgesetze) bis zu einem Streitwert von Fr. 8000; 6.<sup>38</sup> das gerichtliche Verfahren betreffend fürsorgerische Freiheitsentziehung (Art. 397 f Abs. 1 ZGB<sup>9</sup>).
+<sup>5.</sup> Streitigkeiten aus Verträgen zwischen Konsumenten und Anbietern (gestützt auf Art. 31<sup>sexies</sup> Abs. 3 BV erlassene Bundesgesetze) bis zu einem Streitwert von Fr. 8000; 6.<sup>38</sup> das gerichtliche Verfahren betreffend fürsorgerische Freiheitsentziehung (Art. 397 f Abs. 1 ZGB[^art_53-7]).
 
-<sup>3</sup> Prozesse, für welche das Bundesrecht das einfache und rasche Verfahren neu einführt, unterstehen den gleichen Regeln wie die Verfahren gemäss Abs. 2. § 53 a.<sup>45</sup>    [^art_53-2] Aus zureichenden Gründen und im Fall von Art. 36 Abs. 1 des Gerichtsstandsgesetzes<sup>15</sup> kann das Verfahren eingestellt werden.
+<sup>3</sup> Prozesse, für welche das Bundesrecht das einfache und rasche Verfahren neu einführt, unterstehen den gleichen Regeln wie die Verfahren gemäss Abs. 2.
 
-<sup>2</sup> Im Fall von Art. 35 Abs. 1 des Gerichtsstandsgesetzes<sup>15</sup> muss das Verfahren eingestellt werden.
+§ 53 a.<sup>45</sup>    [^art_53-8] Aus zureichenden Gründen und im Fall von Art. 36 Abs. 1 des Gerichtsstandsgesetzes[^art_53-9] kann das Verfahren eingestellt werden.
 
-[^art_53-1]: LS 151.
-[^art_53-2]: OS 46, 139 und GS II, 471.
+<sup>2</sup> Im Fall von Art. 35 Abs. 1 des Gerichtsstandsgesetzes[^art_53-10] muss das Verfahren eingestellt werden.
+
+[^art_53-1]: SR 210.
+[^art_53-2]: SR 220.
+[^art_53-3]: SR 221.213.2.
+[^art_53-4]: SR 823.11.
+[^art_53-5]: LS 151.
+[^art_53-6]: SR 241.
+[^art_53-7]: SR 210.
+[^art_53-8]: OS 46, 139 und GS II, 471.
+[^art_53-9]: SR 272.
+[^art_53-10]: SR 272.
 
 #### Verhandlungsund Dispositionsmaxime
 
@@ -427,9 +450,11 @@ Bleibt das Vorbringen einer Partei unklar, unvollständig oder unbestimmt, so is
 
 ##### § 58. <a id="art-58"></a>
 
-<sup>1</sup> Eine Klagenhäufung im Sinne von Art. 7 Abs. 2 des Gerichtsstandsgesetzes<sup>15</sup> ist nur zulässig, wenn für die Klagen die gleiche Verfahrensart und die gleiche sachliche Zuständigkeit vorgesehen sind.<sup>45</sup>
+<sup>1</sup> Eine Klagenhäufung im Sinne von Art. 7 Abs. 2 des Gerichtsstandsgesetzes[^art_58-1] ist nur zulässig, wenn für die Klagen die gleiche Verfahrensart und die gleiche sachliche Zuständigkeit vorgesehen sind.<sup>45</sup>
 
 <sup>2</sup> Aus zureichenden Gründen kann das Gericht den Rechtsstreit jederzeit in mehrere Prozesse trennen. Es kann getrennt eingereichte Klagen vereinigen.
+
+[^art_58-1]: SR 272.
 
 #### Feststellungsklage
 
@@ -485,9 +510,10 @@ Im Übrigen gelten die allgemeinen Verfahrensvorschriften des Gerichtsverfassung
 
 <sup>3</sup> Von dieser Regel kann insbesondere dann abgewichen werden, wenn die unterliegende Partei sich in guten Treuen zur Prozessführung veranlasst sah oder wenn dem Kläger die genaue Bezifferung seines Anspruchs nicht zuzumuten war und seine Klage grundsätzlich gutgeheissen wurde.
 
-<sup>4</sup> Dem Kind dürfen im Scheidungs- oder Trennungsprozess der Eltern keine Gerichtskosten auferlegt werden (Art. 147 Abs. 3 ZGB<sup>9</sup>).<sup>38</sup>
+<sup>4</sup> Dem Kind dürfen im Scheidungs- oder Trennungsprozess der Eltern keine Gerichtskosten auferlegt werden (Art. 147 Abs. 3 ZGB[^art_64-2]).<sup>38</sup>
 
 [^art_64-1]: LS 211.1.
+[^art_64-2]: SR 210.
 
 ##### b. Bei Gegenstandslosigkeit und Vergleich
 
@@ -531,11 +557,12 @@ Im Übrigen gelten die allgemeinen Verfahrensvorschriften des Gerichtsverfassung
 
 <sup>2</sup> Bei einem Vergleich werden den Parteien keine Prozessentschädigungen zugesprochen, wenn sie nichts anderes vereinbart haben.
 
-§ 68 a.<sup>38</sup>    [^art_68-1] Im Scheidungs- oder Trennungsprozess der Eltern darf das Kind nicht zur Bezahlung einer Prozessentschädigung verpflichtet werden (Art. 147 Abs. 3 ZGB<sup>9</sup>).
+§ 68 a.<sup>38</sup>    [^art_68-1] Im Scheidungs- oder Trennungsprozess der Eltern darf das Kind nicht zur Bezahlung einer Prozessentschädigung verpflichtet werden (Art. 147 Abs. 3 ZGB[^art_68-2]).
 
 <sup>2</sup> Das Gericht entscheidet nach Massgabe des Kindsrechts über den Anpruch des Kindes auf Prozessentschädigung. Im Übrigen gilt § 89 sinngemäss.
 
 [^art_68-1]: OS 46, 139 und GS II, 471.
+[^art_68-2]: SR 210.
 
 ##### c. Bemessung
 
@@ -619,7 +646,7 @@ Bei notwendiger Streitgenossenschaft ist nur dann Kaution zu leisten, wenn die K
 
 ###### § 78.<sup>34</sup> <a id="art-78"></a>
 
-Keine Kautionen werden auferlegt: 1.<sup>39</sup> in Verfahren betreffend Scheidung und Trennung auf gemeinsames Begehren;
+Keine Kautionen werden auferlegt: 1.<sup>52</sup> in Verfahren betreffend Scheidung und Trennung auf gemeinsames Begehren und betreffend gerichtliche Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren;
 
 <sup>2.</sup> im einfachen und raschen Verfahren;
 
@@ -801,7 +828,7 @@ Der Friedensrichter hält die Parteien zur Bezifferung des Streitwerts an.
 
 <sup>2</sup> Im Übrigen bringt er, falls dies noch nicht geschehen ist, das Rechtsbegehren in bestimmte Form und stellt dem Kläger unverzüglich von Amtes wegen die Weisung zu.
 
-<sup>3</sup> Ergibt sich in der Sühnverhandlung, dass beide Parteien mit der Scheidung oder Trennung einverstanden sind, und stellen sie dort schriftlich ein gemeinsames Scheidungsbegehren, so überweist der Friedensrichter das Verfahren an das zuständige Scheidungsgericht.<sup>38</sup>
+<sup>3</sup> Ergibt sich in der Sühnverhandlung, dass beide Parteien mit der Scheidung, Trennung oder Auflösung einverstanden sind, und stellen sie dort schriftlich ein gemeinsames Scheidungsbegehren bzw. ein gemeinsames Begehren auf Auflösung der eingetragenen Partnerschaft, so überweist der Friedensrichter das Verfahren an das zuständige Gericht.<sup>52</sup>
 
 ##### b. Ohne Sühnverhandlung
 
@@ -853,7 +880,9 @@ Macht der Kläger den Rechtsstreit nicht innert drei Monaten seit Ausstellung de
 
 <sup>1</sup> Wo nichts anderes bestimmt ist, wird der Rechtsstreit durch Einreichung der Weisung beim Gericht rechtshängig gemacht.
 
-<sup>2</sup> Hat der Beklagte im Sühnverfahren Widerklage erhoben, wird sie durch Einreichung der Weisung ebenfalls rechtshängig. Im Fall von Art. 9 Abs. 2 IPRG<sup>17</sup> wird die vor dem Friedensrichter erhobene Widerklage sofort rechtshängig.
+<sup>2</sup> Hat der Beklagte im Sühnverfahren Widerklage erhoben, wird sie durch Einreichung der Weisung ebenfalls rechtshängig. Im Fall von Art. 9 Abs. 2 IPRG[^art_102-1] wird die vor dem Friedensrichter erhobene Widerklage sofort rechtshängig.
+
+[^art_102-1]: SR 291.
 
 ##### Direkte Klageerhebung
 
@@ -881,7 +910,9 @@ b. die fürsorgerische Freiheitsentziehung betrifft;
 
 c. innerhalb einer Frist von weniger als 30 Tagen erhoben werden muss;
 
-d. in den Anwendungsbereich des Übereinkommens über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen<sup>23</sup>) fällt.
+d. in den Anwendungsbereich des Übereinkommens über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen[^art_104-1]) fällt.
+
+[^art_104-1]: SR 0.275.11.
 
 ##### c. Beim Miet- und Arbeitsgericht; in Streitigkeiten nach Gleichstellungsgesetz42
 
@@ -913,9 +944,12 @@ Ohne Sühnverfahren wird die Klage mündlich oder schriftlich rechtshängig gema
 
 <sup>1</sup> Die Rechtshängigkeit hat folgende Wirkungen:
 
-<sup>1.</sup> Klageänderung ist nur noch gemäss § 61 sowie zur Verdeutlichung des Rechtsbegehrens, zum Nachbringen von Nebenpunkten und zur Berichtigung von Rechnungsirrtümern zulässig. 2.<sup>45</sup> Wird eine weitere, identische Klage rechtshängig gemacht, verfährt das Gericht nach Art. 35 des Gerichtsstandsgesetzes<sup>15</sup>. 3.<sup>45</sup> Die Klage kann nicht unter Vorbehalt der Wiedereinbringung zurückgezogen werden, ausser zur Verbesserung bei fehlerhafter Klageeinleitung. Art. 34 Abs. 2 des Gerichtsstandsgesetzes<sup>15</sup> bleibt vorbehalten und gilt auch für Fälle der sachlichen Unzuständigkeit.
+<sup>1.</sup> Klageänderung ist nur noch gemäss § 61 sowie zur Verdeutlichung des Rechtsbegehrens, zum Nachbringen von Nebenpunkten und zur Berichtigung von Rechnungsirrtümern zulässig. 2.<sup>45</sup> Wird eine weitere, identische Klage rechtshängig gemacht, verfährt das Gericht nach Art. 35 des Gerichtsstandsgesetzes[^art_107-1]. 3.<sup>45</sup> Die Klage kann nicht unter Vorbehalt der Wiedereinbringung zurückgezogen werden, ausser zur Verbesserung bei fehlerhafter Klageeinleitung. Art. 34 Abs. 2 des Gerichtsstandsgesetzes[^art_107-2] bleibt vorbehalten und gilt auch für Fälle der sachlichen Unzuständigkeit.
 
 <sup>2</sup> Die Rechtshängigkeit im Sühnverfahren hat die Wirkung gemäss Abs. 1 Ziffer 2. Die Wirkungen gemäss Abs. 1 Ziffern 1 und 3 treten mit der Einreichung der Klage beim Gericht ein.<sup>39</sup>
+
+[^art_107-1]: SR 272.
+[^art_107-2]: SR 272.
 
 ### 2. Abschnitt: Hauptverfahren
 
@@ -961,11 +995,13 @@ Nach Eingang der Klage werden die Zuständigkeit des angerufenen Gerichts, die B
 
 <sup>1</sup> Erklärt sich das angerufene Gericht als unzuständig, so wird der Prozess auf Antrag des Klägers dem von ihm als zuständig bezeichneten Gericht überwiesen, wenn dieses nicht offensichtlich unzuständig ist.
 
-<sup>2</sup> Bei Klagen, die miteinander in sachlichem Zusammenhang stehen, richtet sich die Prozessüberweisung nach Art. 36 Abs. 2 des Gerichtsstandsgesetzes<sup>15</sup>.<sup>44</sup>
+<sup>2</sup> Bei Klagen, die miteinander in sachlichem Zusammenhang stehen, richtet sich die Prozessüberweisung nach Art. 36 Abs. 2 des Gerichtsstandsgesetzes[^art_112-1].<sup>44</sup>
 
 <sup>3</sup> Überweist ein ausserkantonales Gericht einen Prozess dem zuständigen zürcherischen Gericht, so entscheidet dieses, inwiefern das Verfahren zu wiederholen ist.
 
 <sup>4</sup> Überweisungen dieser Art unterbrechen die Rechtshängigkeit nicht.
+
+[^art_112-1]: SR 272.
 
 ##### Behauptungslast
 
@@ -1127,7 +1163,7 @@ Das Gericht stellt eine Ausfertigung der Klageantwort sowie ein Urkundenverzeich
 
 <sup>3.</sup> einer Partei, die der Referentenaudienz ohne genügende Entschuldigung fernblieb.
 
-<sup>3</sup> Im Falle einer Scheidung oder Trennung auf gemeinsames Begehren erfolgt die Vorladung unter der Androhung, dass bei Ausbleiben eines oder beider Ehegatten auf das Begehren nicht eingetreten würde.<sup>38</sup>
+<sup>3</sup> Im Falle einer Scheidung oder Trennung auf gemeinsames Begehren oder einer Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren erfolgt die Vorladung unter der Androhung, dass bei Ausbleiben eines oder beider Ehegatten oder einer oder beider Partnerinnen oder Partner auf das Begehren nicht eingetreten würde.<sup>52</sup>
 
 ##### Säumnis im schriftlichen Verfahren
 
@@ -1137,7 +1173,7 @@ Das Gericht stellt eine Ausfertigung der Klageantwort sowie ein Urkundenverzeich
 
 <sup>2</sup> Diese Säumnisfolgen werden schon bei der ersten Aufforderung zur Einreichung der Klagebegründung oder Klageantwort angedroht:
 
-<sup>1.</sup> dem Beklagten, welcher der Sühneverhandlung ohne genügende Entschuldigung fernblieb;
+<sup>1.</sup> dem Beklagten, welcher der Sühnverhandlung ohne genügende Entschuldigung fernblieb;
 
 <sup>2.</sup> einer Partei, die der Referentenaudienz ohne genügende Entschuldigung fernblieb.
 
@@ -1291,9 +1327,11 @@ Das Gericht würdigt die Beweise nach freier Überzeugung. Es berücksichtigt da
 
 <sup>1</sup> Das Gericht kann eine der Parteien zur Beweisaussage über bestimmte Beweissätze anhalten, wenn dies nach dem Ergebnis der persönlichen Befragung und des übrigen Beweisverfahrens geboten scheint.
 
-<sup>2</sup> Vor der Beweisaussage wird die Partei erneut zur Wahrheit ermahnt sowie auf die Folgen der Aussageverweigerung und auf die Straffolgen einer falschen Beweisaussage nach Art. 306 StGB<sup>18</sup> aufmerksam gemacht.
+<sup>2</sup> Vor der Beweisaussage wird die Partei erneut zur Wahrheit ermahnt sowie auf die Folgen der Aussageverweigerung und auf die Straffolgen einer falschen Beweisaussage nach Art. 306 StGB[^art_150-1] aufmerksam gemacht.
 
 <sup>3</sup> Das Gericht würdigt die Beweisaussage nach freier Überzeugung.
+
+[^art_150-1]: SR 311.0.
 
 ##### Gemeinsame Bestimmungen
 
@@ -1357,13 +1395,17 @@ Eine Partei, die der falschen Beweisaussage zur Sache dringend verdächtig ist, 
 
 ##### a. Für alle Aussagen
 
-###### § 158. <a id="art-158"></a>
+###### § 158.<sup>52</sup> <a id="art-158"></a>
 
 Das Zeugnis können verweigern:
 
-<sup>1.</sup> die Blutsverwandten und Verschwägerten beider Parteien in gerader Linie und bis zum zweiten Grad der Seitenlinie; dasselbe gilt für das Stief- und Adoptivverhältnis oder ein diesem ähnliches Pflegeverhältnis;
+<sup>1.</sup> die Blutsverwandten und Verschwägerten beider Parteien in gerader Linie und bis zum zweiten Grad der Seitenlinie; dasselbe gilt für das Stief-, Partnerschafts- und Adoptivverhältnis oder ein diesem ähnliches Pflegeverhältnis;
 
-<sup>2.</sup> der Ehegatte und die geschiedenen Ehegatten einer Partei, letztere aber nur, sofern sich das Zeugnis auf die Zeit vor der Scheidung bezieht; 3.<sup>47</sup> die Lebenspartnerin oder der Lebenspartner einer Partei, sofern die beiden seit mindestens einem Jahr in einem gemeinsamen Haushalt leben; im Falle der Beendigung des gemeinsamen Haushaltes, sofern sich das Zeugnis auf die Zeit vor der Beendigung bezieht;
+<sup>2.</sup> der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner einer Partei;
+
+2 a. der geschiedene Ehegatte, die ehemalige Partnerin oder der ehemalige Partner einer Partei nach Auflösung der eingetragenen Partnerschaft, sofern sich das Zeugnis auf die Zeit vor der Scheidung oder der Auflösung der Partnerschaft bezieht;
+
+<sup>3.</sup> die Person, die mit einer Partei seit mindestens einem Jahr in faktischer Lebensgemeinschaft mit gemeinsamem Haushalt lebt; im Falle der Beendigung des gemeinsamen Haushaltes, sofern sich das Zeugnis auf die Zeit vor der Beendigung bezieht;
 
 <sup>4.</sup> der Vormund oder Beistand einer Partei.
 
@@ -1387,7 +1429,9 @@ Verweigert werden können überdies:
 
 <sup>2</sup> Sinngemäss gilt dies auch für Fabrikations- und Geschäftsgeheimnisse.
 
-§ 160 a.<sup>38</sup>    Wer bei einer Ehe- oder Familienberatung oder bei einer Stelle für Familienmediation für die Ehegatten tätig gewesen ist, kann weder Zeugnis ablegen noch mündlich oder schriftlich Auskunft erteilen (Art. 139 Abs. 3 ZGB<sup>9</sup>).
+§ 160 a.<sup>38</sup>    Wer bei einer Ehe- oder Familienberatung oder bei einer Stelle für Familienmediation für die Ehegatten tätig gewesen ist, kann weder Zeugnis ablegen noch mündlich oder schriftlich Auskunft erteilen (Art. 139 Abs. 3 ZGB[^art_160-1]).
+
+[^art_160-1]: SR 210.
 
 ###### Ausschluss von den Verhandlungen
 
@@ -1415,9 +1459,11 @@ Das Gericht kann den Gegenstand der Einvernahme in der Zeugenvorladung kurz umsc
 
 ###### § 164. <a id="art-164"></a>
 
-<sup>1</sup> Vor der Einvernahme wird der Zeuge zur Wahrheit ermahnt und auf die strafrechtlichen Folgen des falschen Zeugnisses nach Art. 307 StGB<sup>18</sup> aufmerksam gemacht.
+<sup>1</sup> Vor der Einvernahme wird der Zeuge zur Wahrheit ermahnt und auf die strafrechtlichen Folgen des falschen Zeugnisses nach Art. 307 StGB[^art_164-1] aufmerksam gemacht.
 
 <sup>2</sup> Der Zeuge wird auf das Zeugnisverweigerungsrecht hingewiesen, wenn nicht auszuschliessen ist, dass er sich darauf berufen kann. Ist dieser Hinweis unterblieben, obwohl der Zeuge die Aussage hätte verweigern dürfen, so ist das Zeugnis ungültig.
+
+[^art_164-1]: SR 311.0.
 
 ##### b. Gegenstand der Einvernahme
 
@@ -1695,33 +1741,44 @@ Beziffert eine Partei den Streitwert auf mehr als Fr. 500 oder wird vom Beklagte
 
 ### 6. Abschnitt: Besondere Vorschriften für Prozesse über den Personenstand und für familienrechtliche Prozesse
 
-§ 195 a.<sup>38</sup>    Klagen auf Scheidung oder Trennung der Ehe werden mit Anhebung vor dem Friedensrichter rechtshängig (Art. 136 Abs. 2 ZGB<sup>9</sup>).
+§ 195 a.<sup>52</sup>    Klagen auf Scheidung oder Trennung der Ehe oder auf gerichtliche Auflösung der eingetragenen Partnerschaft werden mit Anhebung vor dem Friedensrichter rechtshängig (Art. 136 Abs. 2 ZGB[^6_abschnitt_besondere_vorschriften_für_p-1]).
+
+[^6_abschnitt_besondere_vorschriften_für_p-1]: SR 210.
 
 #### Direkte Klageerhebung beim Einzelrichter39
 
-##### § 196.<sup>39</sup> <a id="art-196"></a>
+##### § 196.<sup>52</sup> <a id="art-196"></a>
 
 Ohne Sühnverfahren werden beim Einzelrichter durch schriftliche Eingabe rechtshängig gemacht:
 
-<sup>1.</sup> Klagen auf Ungültigerklärung der Ehe (Art. 106 und 108 ZGB<sup>9</sup>);
+<sup>1.</sup> Klagen auf Ungültigerklärung der Ehe (Art. 106 und 108 ZGB[^art_196-1]) und auf Ungültigkeit der eingetragenen Partnerschaft (Art. 9 und 10 PartG[^art_196-2]);
 
-<sup>2.</sup> gemeinsame Scheidungs- und Trennungsbegehren (Art. 111, 112 und 117 ZGB<sup>9</sup>);
+<sup>2.</sup> gemeinsame Scheidungs- und Trennungsbegehren (Art. 111, 112 und 117 ZGB[^art_196-3]) und gemeinsame Begehren auf Auflösung der eingetragenen Partnerschaft (Art. 29 PartG[^art_196-4]);
 
 <sup>3.</sup> Klagen auf Feststellung des Personen- und Familienstandes sowie auf Anfechtung des Kindesverhältnisses;
 
-<sup>4.</sup> Klagen auf Ergänzung oder Änderung von Entscheiden, soweit sie die Folgen einer Scheidung, Trennung oder Ungültigerklärung der Ehe betreffen, unter Vorbehalt der Zuständigkeit der Vormundschaftsbehörde gemäss Art. 134 Abs. 3 und 4 ZGB<sup>9</sup>;
+<sup>4.</sup> Klagen auf Ergänzung oder Änderung von Entscheiden, soweit sie die Folgen einer Scheidung, Trennung oder Ungültigerklärung der Ehe oder einer gerichtlichen Auflösung oder Ungültigerklärung der eingetragenen Partnerschaft betreffen, unter Vorbehalt der Zuständigkeit der Vormundschaftsbehörde gemäss Art. 134 Abs. 3 und 4 ZGB[^art_196-5];
 
-<sup>5.</sup> Klagen auf Änderung von Entscheiden über den Unterhaltsbeitrag an das Kind (Art. 286 Abs. 2 und 3 ZGB<sup>9</sup>);
+<sup>5.</sup> Klagen auf Änderung von Entscheiden über den Unterhaltsbeitrag an das Kind (Art. 286 Abs. 2 und 3 ZGB[^art_196-6]);
 
-<sup>6.</sup> Klagen der entmündigten Person auf Zustimmung zur Eheschliessung (Art. 94 Abs. 2 ZGB<sup>9</sup>).
+<sup>6.</sup> Klagen der entmündigten Person auf Zustimmung zur Eheschliessung (Art. 94 Abs. 2 ZGB[^art_196-7]) oder zur Eintragung einer Partnerschaft (Art. 3 Abs. 2 PartG[^art_196-8]).
 
 § 196 a.<sup>40</sup>
 
+[^art_196-1]: SR 210.
+[^art_196-2]: SR 211.231.
+[^art_196-3]: SR 210.
+[^art_196-4]: SR 211.231.
+[^art_196-5]: SR 210.
+[^art_196-6]: SR 210.
+[^art_196-7]: SR 210.
+[^art_196-8]: SR 211.231.
+
 #### Zivilstandsurkunden und Belege
 
-##### § 197.<sup>39</sup> <a id="art-197"></a>
+##### § 197.<sup>52</sup> <a id="art-197"></a>
 
-Mit der Klage oder dem gemeinsamen Scheidungs- oder Trennungsbegehren sind die erforderlichen Zivilstandsurkunden (Familienschein, Geburtsschein usw.) und Belege einzureichen.
+Mit der Klage oder dem gemeinsamen Begehren auf Scheidung oder Trennung der Ehe oder auf gerichtliche Auflösung der eingetragenen Partnerschaft sind die erforderlichen Zivilstandsurkunden (Familienschein, Geburtsschein usw.) und Belege einzureichen.
 
 #### Verfahren
 
@@ -1747,9 +1804,11 @@ Mit der Klage oder dem gemeinsamen Scheidungs- oder Trennungsbegehren sind die e
 
 <sup>1</sup> Klageänderung und Widerklage sind auch im Berufungs- und Rekursverfahren nach Massgabe von §§ 267 und 278 zulässig.
 
-<sup>2</sup> In Prozessen über Ehescheidung oder Ehetrennung sind in der Begründung und Beantwortung des Rechtsmittels zudem neue Rechtsbegehren zulässig, soweit sie durch neue Tatsachen oder Beweismittel veranlasst worden sind (Art. 138 Abs. 1 ZGB<sup>9</sup>). § 115 bleibt vorbehalten.<sup>38</sup>
+<sup>2</sup> In Prozessen über Ehescheidung oder Ehetrennung oder über gerichtliche Auflösung einer eingetragenen Partnerschaft sind in der Begründung und Beantwortung des Rechtsmittels zudem neue Rechtsbegehren zulässig, soweit sie durch neue Tatsachen oder Beweismittel veranlasst worden sind (Art. 138 Abs. 1 ZGB[^art_200-1]). § 115 bleibt vorbehalten.<sup>52</sup>
 
-##### Ehesachen
+[^art_200-1]: SR 210.
+
+##### Ehe- und Partnerschaftssachen52
 
 #### a. Klagen Dritter
 
@@ -1761,13 +1820,13 @@ Mit der Klage oder dem gemeinsamen Scheidungs- oder Trennungsbegehren sind die e
 
 Im Prozess auf Ungültigerklärung der Ehe, welcher durch Klage eines Dritten eingeleitet wird, kann jeder Ehegatte gegen den andern selbständig Rechtsbegehren stellen.
 
-§ 201 a.<sup>38</sup>    [^art_201-1] Eine Bestätigung gemäss Art. 111 Abs. 2 ZGB<sup>9</sup> ist sowohl bei der umfassenden Einigung als auch bei der Teileinigung erforderlich.
+§ 201 a.<sup>38</sup>    [^art_201-1] Eine Bestätigung gemäss Art. 111 Abs. 2 ZGB[^art_201-2] ist sowohl bei der umfassenden Einigung als auch bei der Teileinigung erforderlich.
 
 <sup>2</sup> Bei Teileinigung führt der Einzelrichter zu den Scheidungs- oder Trennungsfolgen, über die sich die Ehegatten nicht einig sind, das Hauptverfahren durch.
 
-<sup>3</sup> Ergibt sich nach der ersten Anhörung oder nach Ablauf der Bedenkfrist, dass die Voraussetzungen für eine Scheidung oder Trennung auf gemeinsames Begehren nicht erfüllt sind, so trifft der Einzelrichter einen Endentscheid und setzt jedem Ehegatten Frist an, um zu erklären, ob er das Scheidungs- oder Trennungsbegehren durch eine Klage ersetzen will (Art. 113 ZGB<sup>9</sup>).
+<sup>3</sup> Ergibt sich nach der ersten Anhörung oder nach Ablauf der Bedenkfrist, dass die Voraussetzungen für eine Scheidung oder Trennung auf gemeinsames Begehren nicht erfüllt sind, so trifft der Einzelrichter einen Endentscheid und setzt jedem Ehegatten Frist an, um zu erklären, ob er das Scheidungs- oder Trennungsbegehren durch eine Klage ersetzen will (Art. 113 ZGB[^art_201-3]).
 
-§ 201 b.<sup>38</sup>    [^art_201-2] Die Anhörung der Kinder erfolgt durch den Einzelrichter oder durch den Referenten des Gerichts. Er kann damit eine geeignete Drittperson beauftragen.
+§ 201 b.<sup>38</sup>    [^art_201-4] Die Anhörung der Kinder erfolgt durch den Einzelrichter oder durch den Referenten des Gerichts. Er kann damit eine geeignete Drittperson beauftragen.
 
 <sup>2</sup> Die Anhörung erfolgt in der Regel ohne Beisein der Eltern und deren Prozessvertretungen. Wurde dem Kind eine Vertretung bestellt, so nimmt sie in der Regel an der Anhörung teil.
 
@@ -1776,9 +1835,13 @@ Im Prozess auf Ungültigerklärung der Ehe, welcher durch Klage eines Dritten ei
 <sup>4</sup> Den Eltern und der mit der Kindervertretung betrauten Person wird vom Gericht Gelegenheit gegeben, zum Ergebnis der Anhörung Stellung zu nehmen.
 
 [^art_201-1]: OS 46, 139 und GS II, 471.
-[^art_201-2]: OS 46, 139 und GS II, 471.
+[^art_201-2]: SR 210.
+[^art_201-3]: SR 210.
+[^art_201-4]: OS 46, 139 und GS II, 471.
 
-#### d. Folgen der Scheidung, Trennung oder Ungültigerklärung39
+#### d. Folgen der Scheidung,
+
+#### e. Eingetragene Partnerschaften
 
 ##### § 202. <a id="art-202"></a>
 
@@ -1786,9 +1849,18 @@ Im Prozess auf Ungültigerklärung der Ehe, welcher durch Klage eines Dritten ei
 
 <sup>2</sup> Die güterrechtliche Auseinandersetzung der Parteien kann getrennt und gesondert beurteilt werden, wenn sie mit erheblichen Weiterungen verbunden ist und die Ordnung der andern Scheidungsfolgen nicht davon abhängt.<sup>39</sup>
 
-<sup>3</sup> Sind die Voraussetzungen von Art. 142 ZGB<sup>9</sup> und Art. 25 a FZG<sup>20</sup> gegeben, überweist das Gericht die Streitsache dem Sozialversicherungsgericht zur Durchführung der Teilung der Austrittsleistungen.<sup>38</sup>
+<sup>3</sup> Sind die Voraussetzungen von Art. 142 ZGB[^art_202-1] und Art. 25 a FZG[^art_202-2] gegeben, überweist das Gericht die Streitsache dem Sozialversicherungsgericht zur Durchführung der Teilung der Austrittsleistungen.<sup>38</sup>
 
-##### Vaterschafts- und Unterhalts­
+§ 202 a.<sup>51</sup>    [^art_202-3] Auf die gerichtliche Auflösung oder Ungültigerklärung eingetragener Partnerschaften sind § 201, § 201 a Abs. 2 und 3 und §  202 sinngemäss anwendbar.
+
+<sup>2</sup> Zum Entscheid über den Anspruch auf persönlichen Verkehr mit den Kindern der eingetragenen Partnerin oder des eingetragenen Partners gemäss Art. 27 Abs. 2 PartG[^art_202-4] überweist das Gericht die Streitsache der Vormundschaftsbehörde.
+
+[^art_202-1]: SR 210.
+[^art_202-2]: SR 831.42.
+[^art_202-3]: OS 46, 139 und GS II, 471.
+[^art_202-4]: SR 211.231.
+
+##### Vaterschafts- und Unterhaltssachen
 
 ##### Verfahrensleitung
 
@@ -1808,25 +1880,25 @@ Im Prozess auf Ungültigerklärung der Ehe, welcher durch Klage eines Dritten ei
 
 <sup>2</sup> Wird die Unterhaltsklage anerkannt, so nimmt der Einzelrichter davon Vormerk und verpflichtet die beklagte Partei zu den anerkannten Leistungen.
 
-<sup>3</sup> Ebenso verfährt der Einzelrichter, wenn er einen von den Parteien geschlossenen Unterhaltsvertrag genehmigt (Art. 287 Abs. 3 und 288 Abs. 2 Ziffer 1 ZGB<sup>9</sup>).
+<sup>3</sup> Ebenso verfährt der Einzelrichter, wenn er einen von den Parteien geschlossenen Unterhaltsvertrag genehmigt (Art. 287 Abs. 3 und 288 Abs. 2 Ziffer 1 ZGB[^art_203-1]).
+
+[^art_203-1]: SR 210.
 
 ### 7. Abschnitt:Besondere Vorschriften für das Verfahren betreffend fürsorgerische Freiheitsentziehung<sup>33</sup>
 
 § 203 a.<sup>33</sup>    [^7_abschnitt_besondere_vorschriften_für_d-1] Das Gericht zieht sofort nach Eingang des Begehrens die Akten bei. Es stellt das Begehren unverzüglich den Verfahrensbeteiligten zu und gibt ihnen den Termin der Hauptverhandlung bekannt. Es kann den Verfahrensbeteiligten eine kurze Frist zur Stellungnahme ansetzen. Das Verfahren darf dadurch nicht verzögert werden.
 
-<sup>2</sup> Das Gericht entscheidet nach Eingang der Akten unverzüglich über Begehren betreffend vorsorgliche Massnahmen und aufschiebende Wirkung sowie von Amtes wegen über die Bestellung eines Rechtsbeistands.
-
-§ 203 b.<sup>33</sup>    Wer bei der Einweisung ein Gesuch um gerichtliche Beurteilung ankündigt oder nach der Einweisung ein solches einreicht, darf grundsätzlich nicht gegen seinen Willen behandelt werden. Ist in Notfällen, insbesondere bei Selbst- oder Fremdgefährdung, eine Behandlung unumgänglich, muss sie verhältnismässig sein und umgehend dokumentiert werden.
+<sup>2</sup> Das Gericht entscheidet nach Eingang der Akten unverzüglich über Begehren betreffend vorsorgliche Massnahmen und aufschiebende Wirkung sowie von Amtes wegen über die Bestellung eines Rechtsbeistands. § 203 b.<sup>33</sup>    Wer bei der Einweisung ein Gesuch um gerichtliche Beurteilung ankündigt oder nach der Einweisung ein solches einreicht, darf grundsätzlich nicht gegen seinen Willen behandelt werden. Ist in Notfällen, insbesondere bei Selbst- oder Fremdgefährdung, eine Behandlung unumgänglich, muss sie verhältnismässig sein und umgehend dokumentiert werden.
 
 § 203 c.<sup>33</sup>    [^7_abschnitt_besondere_vorschriften_für_d-2] Das Gericht stellt den Sachverhalt von Amtes wegen fest.
 
-<sup>2</sup> Es holt das psychiatrische Gutachten gemäss Art. 397 e Ziffer 5 ZGB<sup>9</sup> vor der Hauptverhandlung ein.
+<sup>2</sup> Es holt das psychiatrische Gutachten gemäss Art. 397 e Ziffer 5 ZGB[^7_abschnitt_besondere_vorschriften_für_d-3] vor der Hauptverhandlung ein.
 
-§ 203 d.<sup>33</sup>    [^7_abschnitt_besondere_vorschriften_für_d-3] Spätestens vier Arbeitstage nach Eingang des Gesuchs befragt das Gericht die betroffene Person persönlich und führt in der Regel die Hauptverhandlung durch.
+§ 203 d.<sup>33</sup>    [^7_abschnitt_besondere_vorschriften_für_d-4] Spätestens vier Arbeitstage nach Eingang des Gesuchs befragt das Gericht die betroffene Person persönlich und führt in der Regel die Hauptverhandlung durch.
 
 <sup>2</sup> Kann die betroffene Person aus gesundheitlichen Gründen nicht persönlich befragt werden oder verweigert sie die Aussage, entscheidet das Gericht auf Grund der Akten. Es würdigt die Aussageverweigerung nach freier Überzeugung gemäss § 148.
 
-§ 203 e.<sup>33</sup>    [^7_abschnitt_besondere_vorschriften_für_d-4] Das Gericht fällt unmittelbar nach der Hauptverhandlung den Entscheid, sofern keine dringenden Beweise abzunehmen sind. Es berücksichtigt dabei die Vorbringen der Verfahrensbeteiligten.
+§ 203 e.<sup>33</sup>    [^7_abschnitt_besondere_vorschriften_für_d-5] Das Gericht fällt unmittelbar nach der Hauptverhandlung den Entscheid, sofern keine dringenden Beweise abzunehmen sind. Es berücksichtigt dabei die Vorbringen der Verfahrensbeteiligten.
 
 <sup>2</sup> Als Verfahrensbeteiligte gelten:
 
@@ -1840,8 +1912,9 @@ Im Prozess auf Ungültigerklärung der Ehe, welcher durch Klage eines Dritten ei
 
 [^7_abschnitt_besondere_vorschriften_für_d-1]: OS 46, 139 und GS II, 471.
 [^7_abschnitt_besondere_vorschriften_für_d-2]: OS 46, 139 und GS II, 471.
-[^7_abschnitt_besondere_vorschriften_für_d-3]: OS 46, 139 und GS II, 471.
+[^7_abschnitt_besondere_vorschriften_für_d-3]: SR 210.
 [^7_abschnitt_besondere_vorschriften_für_d-4]: OS 46, 139 und GS II, 471.
+[^7_abschnitt_besondere_vorschriften_für_d-5]: OS 46, 139 und GS II, 471.
 
 ## III. Teil: Summarisches Verfahren
 
@@ -1915,7 +1988,9 @@ Die Beweismittel sind mit dem Begehren oder der Antwort einzureichen oder, wenn 
 
 <sup>4</sup> Fehlerhafte Anordnungen, die auf einseitigen Antrag ergangen sind, können aufgehoben oder abgeändert werden, wenn nicht gesetzliche Vorschriften oder Gründe der Rechtssicherheit entgegenstehen.
 
-### 2. Abschnitt: Schuldbetreibungs- und Konkurssachen<sup>24</sup>
+### 2. Abschnitt: Schuldbetreibungs- und Konkurssachen[^2_abschnitt_schuldbetreibungs_und_konkur-1]
+
+[^2_abschnitt_schuldbetreibungs_und_konkur-1]: Die Bestimmungen über das beschleunigte und das summarische Verfahren gemäss §§ 213 und 214 (Schuldbetreibungs- und Konkurssachen) wurden vom Bundesrat am 22. Juli 1976 genehmigt.
 
 #### Zuständigkeit des Einzelrichters
 
@@ -1923,152 +1998,259 @@ Die Beweismittel sind mit dem Begehren oder der Antwort einzureichen oder, wenn 
 
 Der Einzelrichter entscheidet im summarischen Verfahren über:
 
-<sup>1.</sup> die Zulassung des nachträglichen Rechtsvorschlages bei Gläubigerwechsel (Art. 77 SchKG<sup>16</sup>);
+<sup>1.</sup> die Zulassung des nachträglichen Rechtsvorschlages bei Gläubigerwechsel (Art. 77 SchKG[^art_213-1]);
 
-<sup>2.</sup> die Rechtsöffnung (Art. 80–84 und Art. 279 SchKG<sup>16</sup>);
+<sup>2.</sup> die Rechtsöffnung (Art. 80–84 und Art. 279 SchKG[^art_213-2]);
 
-<sup>3.</sup> die Aufhebung und Einstellung einer Betreibung (Art. 85 SchKG<sup>16</sup>);
+<sup>3.</sup> die Aufhebung und Einstellung einer Betreibung (Art. 85 SchKG[^art_213-3]);
 
-<sup>4.</sup> die Aufnahme eines Güterverzeichnisses und die Anordnung vorsorglicher Massnahmen (Art. 83, 162, 170, 183 und 341 SchKG<sup>16</sup>);
+<sup>4.</sup> die Aufnahme eines Güterverzeichnisses und die Anordnung vorsorglicher Massnahmen (Art. 83, 162, 170, 183 und 341 SchKG[^art_213-4]);
 
-<sup>5.</sup> die Konkurseröffnung (Art. 166, 188, 190–192 und 309 SchKG<sup>16</sup>); 5 a. die Anerkennung eines ausländischen Konkursdekrets und die Anordnung sichernder Massnahmen (Art. 167 Abs. 1, 168 IPRG<sup>17</sup>);
+<sup>5.</sup> die Konkurseröffnung (Art. 166, 188, 190–192 und 309 SchKG[^art_213-5]);
 
-5 b. die Anerkennung eines ausländischen Kollokationsplanes (Art. 173 Abs. 2 IPRG<sup>17</sup>);
+5 a. die Anerkennung eines ausländischen Konkursdekrets und die Anordnung sichernder Massnahmen (Art. 167 Abs. 1, 168 IPRG[^art_213-6]);
 
-<sup>6.</sup> die Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG<sup>16</sup>);
+5 b. die Anerkennung eines ausländischen Kollokationsplanes (Art. 173 Abs. 2 IPRG[^art_213-7]);
 
-<sup>7.</sup> die Anordnung und Einstellung der konkursamtlichen Liquidation einer ausgeschlagenen oder überschuldeten Erbschaft (Art. 193 und 196 SchKG<sup>16</sup>);
+<sup>6.</sup> die Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG[^art_213-8]);
 
-<sup>8.</sup> den Widerruf des Konkurses (Art. 195 und 332 SchKG<sup>16</sup>);
+<sup>7.</sup> die Anordnung und Einstellung der konkursamtlichen Liquidation einer ausgeschlagenen oder überschuldeten Erbschaft (Art. 193 und 196 SchKG[^art_213-9]);
 
-<sup>9.</sup> die Einstellung des Konkursverfahrens und die Anordnung des summarischen Konkursverfahrens (Art. 230 und 231 SchKG<sup>16</sup>);
+<sup>8.</sup> den Widerruf des Konkurses (Art. 195 und 332 SchKG[^art_213-10]);
 
-<sup>10.</sup> den Schluss des Konkursverfahrens (Art. 268 SchKG<sup>16</sup>);
+<sup>9.</sup> die Einstellung des Konkursverfahrens und die Anordnung des summarischen Konkursverfahrens (Art. 230 und 231 SchKG[^art_213-11]);
 
-die Bewilligung eines Arrestes (Art. 272 SchKG<sup>16</sup>) und die Auf11. erlegung oder Änderung einer Arrestkaution (Art. 273 SchKG<sup>16</sup>);
+<sup>10.</sup> den Schluss des Konkursverfahrens (Art. 268 SchKG[^art_213-12]);
 
-<sup>12.</sup> die Anerkennung eines von einer ausländischen Behörde genehmigten Nachlassverfahrens oder eines ähnlichen Verfahrens (Art. 175 IPRG<sup>17</sup>);
+<sup>11.</sup> die Bewilligung eines Arrestes (Art. 272 SchKG[^art_213-13]) und die Auferlegung oder Änderung einer Arrestkaution (Art. 273 SchKG[^art_213-14]);
 
-<sup>13.</sup> die Bewilligung des Rechtsvorschlages bei der Feststellung des neuen Vermögens (Art. 265 a Abs. 1–3 SchKG<sup>16</sup>);
+<sup>12.</sup> die Anerkennung eines von einer ausländischen Behörde genehmigten Nachlassverfahrens oder eines ähnlichen Verfahrens (Art. 175 IPRG[^art_213-15]);
 
-<sup>14.</sup> die Einsprache gegen den Arrestbefehl (Art. 278 SchKG<sup>16</sup>);
+<sup>13.</sup> die Bewilligung des Rechtsvorschlages bei der Feststellung des neuen Vermögens (Art. 265 a Abs. 1–3 SchKG[^art_213-16]);
 
-<sup>15.</sup> die Bewilligung und Durchführung sowie den Widerruf der Nachlassstundung und des Nachlassvertrages (Art. 293 ff. SchKG<sup>16</sup>);
+<sup>14.</sup> die Einsprache gegen den Arrestbefehl (Art. 278 SchKG[^art_213-17]);
 
-<sup>16.</sup> die Durchführung einer einvernehmlichen privaten Schuldenbereinigung (Art. 333 ff. SchKG<sup>16</sup>);
+<sup>15.</sup> die Bewilligung und Durchführung sowie den Widerruf der Nachlassstundung und des Nachlassvertrages (Art. 293 ff. SchKG[^art_213-18]);
 
-<sup>17.</sup> die Bewilligung und Durchführung sowie den Widerruf der Notstundung (Art. 338 ff. SchKG<sup>16</sup>);
+<sup>16.</sup> die Durchführung einer einvernehmlichen privaten Schuldenbereinigung (Art. 333 ff. SchKG[^art_213-19]);
 
-<sup>18.</sup> die Anordnung der Gütertrennung (Art. 68 b Abs. 5 SchKG<sup>16</sup>);
+<sup>17.</sup> die Bewilligung und Durchführung sowie den Widerruf der Notstundung (Art. 338 ff. SchKG[^art_213-20]);
 
-<sup>19.</sup> die Beseitigung von Einreden gegen ausserkantonale Entscheide (Art. 79 Abs. 2 SchKG<sup>16</sup>).
+die Anordnung der Gütertrennung (Art. 68 b Abs. 5 SchKG[^art_213-21]); 18.
+
+<sup>19.</sup> die Beseitigung von Einreden gegen ausserkantonale Entscheide (Art. 79 Abs. 2 SchKG[^art_213-22]).
+
+[^art_213-1]: SR 281.1.
+[^art_213-2]: SR 281.1.
+[^art_213-3]: SR 281.1.
+[^art_213-4]: SR 281.1.
+[^art_213-5]: SR 281.1.
+[^art_213-6]: SR 291.
+[^art_213-7]: SR 291.
+[^art_213-8]: SR 281.1.
+[^art_213-9]: SR 281.1.
+[^art_213-10]: SR 281.1.
+[^art_213-11]: SR 281.1.
+[^art_213-12]: SR 281.1.
+[^art_213-13]: SR 281.1.
+[^art_213-14]: SR 281.1.
+[^art_213-15]: SR 291.
+[^art_213-16]: SR 281.1.
+[^art_213-17]: SR 281.1.
+[^art_213-18]: SR 281.1.
+[^art_213-19]: SR 281.1.
+[^art_213-20]: SR 281.1.
+[^art_213-21]: SR 281.1.
+[^art_213-22]: SR 281.1.
 
 #### Rechtsöffnung bei öffentlichrechtlichen Entscheiden
 
 ##### § 214.<sup>36</sup> <a id="art-214"></a>
 
-Die auf Geldzahlung oder Sicherheitsleistung gerichteten rechtskräftigen Entscheide der Verwaltungsinstanzen des Kantons Zürich, seiner Gemeinden und seiner andern öffentlichrechtlichen Körperschaften stehen hinsichtlich der Rechtsöffnung vollstreckbaren gerichtlichen Urteilen gleich (Art. 80 Abs. 2 Ziffer 3 SchKG<sup>16</sup>).
+Die auf Geldzahlung oder Sicherheitsleistung gerichteten rechtskräftigen Entscheide der Verwaltungsinstanzen des Kantons Zürich, seiner Gemeinden und seiner andern öffentlichrechtlichen Körperschaften stehen hinsichtlich der Rechtsöffnung vollstreckbaren gerichtlichen Urteilen gleich (Art. 80 Abs. 2 Ziffer 3 SchKG[^art_214-1]).
 
-### 3. Abschnitt: Geschäfte auf Grund des Zivilgesetzbuches<sup>9</sup> und des Obligationenrechtes<sup>11</sup>
+[^art_214-1]: SR 281.1.
 
-#### Geschäfte auf Grund des ZGB
+### 3. Abschnitt: Geschäfte auf Grund des Zivilgesetzbuches[^3_abschnitt_geschäfte_auf_grund_des_zivi-1]
 
-#### a. Zuständigkeit des Einzelrichters
+[^3_abschnitt_geschäfte_auf_grund_des_zivi-1]: SR 210.
 
-##### § 215.<sup>34</sup> <a id="art-215"></a>
+#### und des Obligationenrechtes[^und_des_obligationenrechtes11-1]
+
+[^und_des_obligationenrechtes11-1]: SR 220.
+
+##### Geschäfte auf Grund des ZGB
+
+##### a. Zuständigkeit des Einzelrichters
+
+###### § 215.<sup>34</sup> <a id="art-215"></a>
 
 Der Einzelrichter entscheidet im summarischen Verfahren auf Grund des Zivilgesetzbuches über:
 
 a. Personenrecht:
 
-- 1. das Begehren um Gegendarstellung (Art. 28 l ZGB<sup>9</sup>):
+- 1. das Begehren um Gegendarstellung (Art. 28 l ZGB[^art_215-1]):
 
-1 a. die Verschollenerklärung (Art. 35 ZGB<sup>9</sup>);
+1 a. die Verschollenerklärung (Art. 35 ZGB[^art_215-2]);
 
-- 2.<sup>39</sup> die Bereinigung des Zivilstandsregisters (Art. 42 Abs. 1 ZGB<sup>9</sup>);
-- 3. die Feststellung von Leben und Tod einer Person (Art. 49 Abs. 2 ZGB<sup>9</sup>);
-
-b. Familienrecht:
-
+- 2.<sup>39</sup> die Bereinigung des Zivilstandsregisters (Art. 42 Abs. 1 ZGB[^art_215-3]);
+- 3. die Feststellung von Leben und Tod einer Person (Art. 49 Abs. 2 ZGB[^art_215-4]); b.<sup>52</sup> Familienrecht:
 - 4.<sup>40</sup>
 - 5.<sup>40</sup>
 - 6.
 
-6 a. die Ermächtigung eines Ehegatten zur Vertretung der ehelichen Gemeinschaft (Art. 166 ZGB<sup>9</sup>);
+6 a. die Ermächtigung eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners zur Vertretung der Gemeinschaft (Art. 166 ZGB[^art_215-5], Art. 15 Abs. 2 PartG[^art_215-6]); 6 b. die Ermächtigung eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners zum Verkauf sowie zur Kündigung oder sonstigen Beschränkung der Rechte an der Wohnung der Familie bzw. der Gemeinschaft (Art. 169 ZGB[^art_215-7], Art. 14 PartG[^art_215-8]);
 
-6 b.die Ermächtigung eines Ehegatten zum Verkauf sowie zur Kündigung oder sonstigen Beschränkung der Rechte an der Wohnung der Familie (Art. 169 ZGB<sup>9</sup>);
+6 c. die Verpflichtung eines Ehegatten, einer eingetragenen Partnerin, eines eingetragenen Partners oder eines Dritten zur Auskunfterteilung (Art. 170 ZGB[^art_215-9], Art. 16 PartG[^art_215-10]);
 
-6 c. die Verpflichtung eines Ehegatten oder eines Dritten zur Auskunfterteilung (Art. 170 ZGB<sup>9</sup>);
+<sup>7.</sup> Massnahmen zum Schutz der ehelichen Gemeinschaft oder der Gemeinschaft eingetragener Partnerinnen oder Partner (Art. 172–179 ZGB[^art_215-11], Art. 13, 15 Abs. 4, 17 und 22 PartG[^art_215-12]);
 
-- 7. Massnahmen zum Schutz der ehelichen Gemeinschaft (Art. 172−179 ZGB<sup>9</sup>);
+7 a. Streitigkeiten unter Eheleuten oder unter eingetragenen Partnerinnen oder Partnern über die Barauszahlung von Austrittsleistungen der Vorsorgeeinrichtungen gemäss Art. 5 des Freizügigkeitsgesetzes[^art_215-13];
 
-7 a. Streitigkeiten unter Eheleuten über die Barauszahlung von Austrittsleistungen der Vorsorgeeinrichtungen gemäss Art. 5 des Freizügigkeitsgesetzes<sup>20</sup>;
+7 b. Streitigkeiten unter Eheleuten oder unter eingetragenen Partnerinnen oder Partnern über den Vorbezug oder die Verpfändung der Freizügigkeitsleistungen für Wohneigentum gemäss Art. 331 d Abs. 5 und Art. 331 e Abs. 5 OR[^art_215-14];
 
-7 b.Streitigkeiten unter Eheleuten über den Vorbezug oder die Verpfändung der Freizügigkeitsleistungen für Wohneigentum gemäss Art. 331 d Abs. 5 und Art. 331 e Abs. 5 OR<sup>11</sup>;
+7 c. Streitigkeiten unter Eheleuten oder unter eingetragenen Partnerinnen oder Partnern über die Veräusserung eines landwirtschaftlichen Gewerbes gemäss Art. 40 des Bundesgesetzes über das bäuerliche Bodenrecht[^art_215-15];
 
-7 c. Streitigkeiten unter Eheleuten über die Veräusserung eines landwirtschaftlichen Gewerbes gemäss Art. 40 des Bundesgesetzes über das bäuerliche Bodenrecht<sup>10</sup>;
+<sup>8.</sup> die Anordnung der Gütertrennung oder die Wiederherstellung des früheren Güterstandes (Art. 185, 187, 189 und 191 ZGB[^art_215-16], Art. 25 PartG[^art_215-17]);
 
-- 8. die Anordnung der Gütertrennung und die Wiederherstellung des früheren Güterstandes (Art. 185, 187, 189 und 191 ZGB<sup>9</sup>);
-- 9. die Verpflichtung eines Ehegatten zur Mitwirkung bei der Aufnahme eines Inventars (Art. 195 a ZGB<sup>9</sup>);
-- 10.<sup>39</sup> das Festsetzen von Zahlungsfristen und Sicherheitsleistungen zwischen den Ehegatten (Art. 124 Abs. 2, 203, 218, 235, 250 ZGB<sup>9</sup> und Art. 11 Schlusstitel ZGB<sup>9</sup>);
-- 11. die Zuweisung von Vermögenswerten sowie die Zuteilung von Wohnung und Hausrat, sofern sich das Begehren gegen einen Ehegatten richtet (Art. 205, 244 Abs. 3, 245 und 251 ZGB<sup>9</sup>);
-- 12. die Ermächtigung eines Ehegatten zur Ausschlagung oder Annahme einer Erbschaft (Art. 230 ZGB<sup>9</sup>);
-- 13.<sup>39</sup> die Anweisung an die Schuldner (Art. 132 Abs. 1 und Art. 291 ZGB<sup>9</sup>) und die Sicherstellung der Unterhaltsbeiträge (Art. 132 Abs. 2 und Art. 292 ZGB<sup>9</sup>);
-- 14. die Fristansetzung zur Genehmigung von Rechtsgeschäften eines Unmündigen oder Entmündigten (Art. 410 ZGB<sup>9</sup>);
+<sup>9.</sup> die Verpflichtung eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners zur Mitwirkung bei der Aufnahme eines Inventars (Art. 195 a ZGB[^art_215-18], Art. 20 PartG[^art_215-19]);
+
+<sup>10.</sup> das Festsetzen von Zahlungsfristen und Sicherheitsleistungen zwischen den Ehegatten oder zwischen eingetragenen Partnerinnen oder Partnern (Art. 124 Abs. 2, 203, 218, 235, 250 ZGB[^art_215-20] und Art. 11 Schlusstitel ZGB[^art_215-21] sowie Art. 23, 25 Abs. 1 und 33 PartG[^art_215-22]);
+
+<sup>11.</sup> die Zuweisung von Vermögenswerten sowie die Zuteilung von Wohnung und Hausrat, sofern sich das Begehren gegen einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner richtet (Art. 205, 244 Abs. 3, 245 und 251 ZGB[^art_215-23], Art. 24 und 32 PartG[^art_215-24]);
+
+<sup>12.</sup> die Ermächtigung eines Ehegatten zur Ausschlagung oder Annahme einer Erbschaft (Art. 230 ZGB[^art_215-25]); 13. die Anweisung an die Schuldner (Art. 132 Abs. 1 und Art. 291 ZGB[^art_215-26], Art. 34 Abs. 4 PartG[^art_215-27]) und die Sicherstellung von Unterhaltsbeiträgen (Art. 132 Abs. 2 und Art. 292 ZGB[^art_215-28], Art. 34 Abs. 4 PartG[^art_215-29]);
+
+- 14. die Fristansetzung zur Genehmigung von Rechtsgeschäften eines Unmündigen oder Entmündigten (Art. 410 ZGB[^art_215-30]);
 
 c. Erbrecht:
 
 - 15.
-- 16. die Anordnung des Inventars und die Sicherstellung bei Nacherbeneinsetzung (Art. 490 ZGB<sup>9</sup>);
-- 17. die Entgegennahme der von Zeugen übermittelten letztwilligen mündlichen Verfügung und der Weiterleitung an den Notar zur Aufbewahrung (Art. 507 ZGB<sup>9</sup>);
-- 18. Massregeln zur Sicherung des Erbganges (Art. 551 ZGB<sup>9</sup>), insbesondere Siegelung und Inventarisation, soweit dies nicht Sache der Vormundschaftsbehörde ist (Art. 552 und 553 ZGB<sup>9</sup>, § 125 EG zum ZGB[^art_215-1]), sowie die Anordnung von Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555 ZGB<sup>9</sup>);
-- 19. die Eröffnung von letztwilligen Verfügungen und Erbverträgen sowie die Benachrichtigung des Willensvollstreckers (Art. 556−558 und 517 ZGB<sup>9</sup>);
-- 20. die Ausstellung des Erbscheines an gesetzliche und eingesetzte Erben (Art. 559 ZGB<sup>9</sup>);
-- 21. die Entgegennahme von Ausschlagungserklärungen und die erforderlichen Anordnungen (Art. 570 und 574−576 ZGB<sup>9</sup>);
-- 22. die Anordnung des öffentlichen Inventars (Art. 580, 585 Abs. 2 und 587 ZGB<sup>9</sup>) sowie des Rechnungsrufs, wenn die Erbschaft an das Gemeinwesen fällt (Art. 592 ZGB<sup>9</sup>);
-- 23. die Anordnung der amtlichen Liquidation (Art. 595 ZGB<sup>9</sup>);
-- 24. die Bestellung eines Vertreters für die Erbengemeinschaft (Art. 602 Abs. 3 ZGB<sup>9</sup>);
-- 25. die Verschiebung der Erbteilung und die Sicherung der Ansprüche der Miterben gegenüber zahlungsunfähigen Erben (Art. 604 ZGB<sup>9</sup>);
-- 26. die Mitwirkung bei der Teilung der Erbschaft und die Losbildung (Art. 609 und 611 ZGB<sup>9</sup>); 27. die Versteigerungs- oder Teilungsart vor Anhebung des Erbteilungsprozesses (Art. 612 und 613 ZGB<sup>9</sup>);
-- 28. die Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Grundstücken (Art. 618 ZGB<sup>9</sup>, § 22 Abs. 3 EG zum ZGB[^art_215-2]);
+- 16. die Anordnung des Inventars und die Sicherstellung bei Nacherbeneinsetzung (Art. 490 ZGB[^art_215-31]);
+- 17. die Entgegennahme der von Zeugen übermittelten letztwilligen mündlichen Verfügung und der Weiterleitung an den Notar zur Aufbewahrung (Art. 507 ZGB[^art_215-32]);
+- 18. Massregeln zur Sicherung des Erbganges (Art. 551 ZGB[^art_215-33]), insbesondere Siegelung und Inventarisation, soweit dies nicht Sache der Vormundschaftsbehörde ist (Art. 552 und 553 ZGB[^art_215-34], § 125 EG zum ZGB[^art_215-35]), sowie die Anordnung von Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555 ZGB[^art_215-36]);
+- 19. die Eröffnung von letztwilligen Verfügungen und Erbverträgen sowie die Benachrichtigung des Willensvollstreckers (Art. 556−558 und 517 ZGB[^art_215-37]);
+- 20. die Ausstellung des Erbscheines an gesetzliche und eingesetzte Erben (Art. 559 ZGB[^art_215-38]);
+- 21. die Entgegennahme von Ausschlagungserklärungen und die erforderlichen Anordnungen (Art. 570 und 574−576 ZGB[^art_215-39]);
+- 22. die Anordnung des öffentlichen Inventars (Art. 580, 585 Abs. 2 und 587 ZGB[^art_215-40]) sowie des Rechnungsrufs, wenn die Erbschaft an das Gemeinwesen fällt (Art. 592 ZGB[^art_215-41]);
+
+die Anordnung der amtlichen Liquidation (Art. 595 ZGB[^art_215-42]);
+
+- 23.
+- 24. die Bestellung eines Vertreters für die Erbengemeinschaft (Art. 602 Abs. 3 ZGB[^art_215-43]);
+- 25. die Verschiebung der Erbteilung und die Sicherung der Ansprüche der Miterben gegenüber zahlungsunfähigen Erben (Art. 604 ZGB[^art_215-44]);
+- 26. die Mitwirkung bei der Teilung der Erbschaft und die Losbildung (Art. 609 und 611 ZGB[^art_215-45]);
+- 27. die Versteigerungs- oder Teilungsart vor Anhebung des Erbteilungsprozesses (Art. 612 und 613 ZGB[^art_215-46]);
+- 28. die Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Grundstücken (Art. 618 ZGB[^art_215-47], § 22 Abs. 3 EG zum ZGB[^art_215-48]);
 - 29. die Fristansetzung an die Erben zur Anerkennung des vom Willensvollstrecker aufgestellten Teilungsplans oder zur Teilungsklage, sofern der Willensvollstrecker oder ein Erbe dies verlangt;
 
 d. Sachenrecht:
 
-- 30. Massnahmen zur Erhaltung der Sache bei Miteigentum (Art. 647 ZGB<sup>9</sup>);
-- 31. die Bewilligung der Durchleitung und Verlegung von Brunnen, Röhren, Leitungen und dergleichen durch ein fremdes Grundstück (Art. 691−693 ZGB<sup>9</sup>);
-- 32. die Einräumung eines Notweges oder Notbrunnens (Art. 694 und 710 ZGB<sup>9</sup>);
-- 33. die Eintragung von Grundeigentum bei ausserordentlicher Ersitzung (Art. 662 ZGB<sup>9</sup>);
-- 34. Einsprachen gegen die Verfügung über ein Stockwerk (Art. 712 c ZGB<sup>9</sup>) sowie die Ernennung und Abberufung des Verwalters bei Stockwerkeigentum (Art. 712 q und 712 r ZGB<sup>9</sup>);
-- 35. die Ablösung und Verlegung von Grunddienstbarkeiten (Art. 736 und 742 ZGB<sup>9</sup>);
-- 36. die vorläufige Eintragung eines Bauhandwerkerpfandrechts, die Beurteilung hinreichender Sicherheit und die Hinterlegung der Forderungssumme (Art. 839 ZGB<sup>9</sup>) sowie entsprechende Anordnungen beim Stockwerkeigentum und beim Baurecht (Art. 712 i und 779 k ZGB<sup>9</sup>);
-- 37. die Fristansetzung zur Sicherstellung bei Nutzniessung, den Entzug des Besitzes und die Anordnung des Inventars (Art. 760, 762 und 763 ZGB<sup>9</sup>);
-- 38. die Anordnung der Liquidation des Nutzniessungsvermögens und der Abtretung von Nutzniessungsforderungen (Art. 766 und 775 ZGB<sup>9</sup>);
-- 39. Massnahmen zur Sicherung des Grundpfandgläubigers (Art. 808 Abs. 1 und 2 und Art. 809−811 ZGB<sup>9</sup>);
-- 40. Anordnungen über die Stellvertretung und die Hinterlegung von Zahlungen bei Schuldbrief und Gült (Art. 860 und 861 ZGB<sup>9</sup>);
-- 41. die Kraftloserklärung von Grundpfandtiteln (Art. 870 und 871 ZGB<sup>9</sup>);
-- 42. die Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Grundbuch (Art. 960, 961 und 966 ZGB<sup>9</sup>).
+- 30. Massnahmen zur Erhaltung der Sache bei Miteigentum (Art. 647 ZGB[^art_215-49]);
+- 31. die Bewilligung der Durchleitung und Verlegung von Brunnen, Röhren, Leitungen und dergleichen durch ein fremdes Grundstück (Art. 691−693 ZGB[^art_215-50]);
+- 32. die Einräumung eines Notweges oder Notbrunnens (Art. 694 und 710 ZGB[^art_215-51]);
+- 33. die Eintragung von Grundeigentum bei ausserordentlicher Ersitzung (Art. 662 ZGB[^art_215-52]);
+- 34. Einsprachen gegen die Verfügung über ein Stockwerk (Art. 712 c ZGB[^art_215-53]) sowie die Ernennung und Abberufung des Verwalters bei Stockwerkeigentum (Art. 712 q und 712 r ZGB[^art_215-54]);
+- 35. die Ablösung und Verlegung von Grunddienstbarkeiten (Art. 736 und 742 ZGB[^art_215-55]);
+- 36. die vorläufige Eintragung eines Bauhandwerkerpfandrechts, die Beurteilung hinreichender Sicherheit und die Hinterlegung der Forderungssumme (Art. 839 ZGB[^art_215-56]) sowie entsprechende Anordnungen beim Stockwerkeigentum und beim Baurecht (Art. 712 i und 779 k ZGB[^art_215-57]);
+- 37. die Fristansetzung zur Sicherstellung bei Nutzniessung, den Entzug des Besitzes und die Anordnung des Inventars (Art. 760, 762 und 763 ZGB[^art_215-58]);
+- 38. die Anordnung der Liquidation des Nutzniessungsvermögens und der Abtretung von Nutzniessungsforderungen (Art. 766 und 775 ZGB[^art_215-59]);
+- 39. Massnahmen zur Sicherung des Grundpfandgläubigers (Art. 808 Abs. 1 und 2 und Art. 809−811 ZGB[^art_215-60]);
+- 40. Anordnungen über die Stellvertretung und die Hinterlegung von Zahlungen bei Schuldbrief und Gült (Art. 860 und 861 ZGB[^art_215-61]); 41. die Kraftloserklärung von Grundpfandtiteln (Art. 870 und 871 ZGB[^art_215-62]);
+- 42. die Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Grundbuch (Art. 960, 961 und 966 ZGB[^art_215-63]).
 
-[^art_215-1]: LS 230.
-[^art_215-2]: LS 230.
+[^art_215-1]: SR 210.
+[^art_215-2]: SR 210.
+[^art_215-3]: SR 210.
+[^art_215-4]: SR 210.
+[^art_215-5]: SR 210.
+[^art_215-6]: SR 211.231.
+[^art_215-7]: SR 210.
+[^art_215-8]: SR 211.231.
+[^art_215-9]: SR 210.
+[^art_215-10]: SR 211.231.
+[^art_215-11]: SR 210.
+[^art_215-12]: SR 211.231.
+[^art_215-13]: SR 831.42.
+[^art_215-14]: SR 220.
+[^art_215-15]: SR 211.412.11.
+[^art_215-16]: SR 210.
+[^art_215-17]: SR 211.231.
+[^art_215-18]: SR 210.
+[^art_215-19]: SR 211.231.
+[^art_215-20]: SR 210.
+[^art_215-21]: SR 210.
+[^art_215-22]: SR 211.231.
+[^art_215-23]: SR 210.
+[^art_215-24]: SR 211.231.
+[^art_215-25]: SR 210.
+[^art_215-26]: SR 210.
+[^art_215-27]: SR 211.231.
+[^art_215-28]: SR 210.
+[^art_215-29]: SR 211.231.
+[^art_215-30]: SR 210.
+[^art_215-31]: SR 210.
+[^art_215-32]: SR 210.
+[^art_215-33]: SR 210.
+[^art_215-34]: SR 210.
+[^art_215-35]: LS 230.
+[^art_215-36]: SR 210.
+[^art_215-37]: SR 210.
+[^art_215-38]: SR 210.
+[^art_215-39]: SR 210.
+[^art_215-40]: SR 210.
+[^art_215-41]: SR 210.
+[^art_215-42]: SR 210.
+[^art_215-43]: SR 210.
+[^art_215-44]: SR 210.
+[^art_215-45]: SR 210.
+[^art_215-46]: SR 210.
+[^art_215-47]: SR 210.
+[^art_215-48]: LS 230.
+[^art_215-49]: SR 210.
+[^art_215-50]: SR 210.
+[^art_215-51]: SR 210.
+[^art_215-52]: SR 210.
+[^art_215-53]: SR 210.
+[^art_215-54]: SR 210.
+[^art_215-55]: SR 210.
+[^art_215-56]: SR 210.
+[^art_215-57]: SR 210.
+[^art_215-58]: SR 210.
+[^art_215-59]: SR 210.
+[^art_215-60]: SR 210.
+[^art_215-61]: SR 210.
+[^art_215-62]: SR 210.
+[^art_215-63]: SR 210.
 
-#### b. Eherechtliche Verfahren
+##### b. Ehe- und partnerschaftliche Verfahren52
 
-##### § 216.<sup>27</sup> <a id="art-216"></a>
+###### § 216.<sup>27</sup> <a id="art-216"></a>
 
-Verfahren gemäss § 215 Ziffern 6−12 werden nicht in das ordentliche Verfahren überwiesen. Art. 139 ZGB<sup>9</sup> findet sinngemäss Anwendung.<sup>39</sup>
+Verfahren gemäss § 215 Ziffern 6−12 werden nicht in das ordentliche Verfahren überwiesen. Art. 139 ZGB[^art_216-1] findet sinngemäss Anwendung.<sup>39</sup>
 
-#### c. Mitwirkung in erbrechtlichen Sachen
+[^art_216-1]: SR 210.
 
-##### § 217. <a id="art-217"></a>
+##### c. Mitwirkung in erbrechtlichen Sachen
 
-<sup>1</sup> Der Einzelrichter beauftragt den Notar mit der Durchführung seiner Anordnungen, insbesondere mit der Inventarisation (Art. 490, 553 und 580 ZGB<sup>9</sup>), der Siegelung (Art. 552 ZGB<sup>9</sup>), dem Rechnungsruf (Art. 592 ZGB<sup>9</sup>), der amtlichen Liquidation (Art. 595 ZGB<sup>9</sup>), der Vertretung der Erbengemeinschaft (Art. 602 ZGB<sup>9</sup>), der Mitwirkung bei der Erbteilung (Art. 609 ZGB<sup>9</sup>), der Losbildung (Art. 611 ZGB<sup>9</sup>) und der Erbschaftsverwaltung, soweit diese nicht dem Willensvollstrecker obliegt (Art. 554 ZGB<sup>9</sup>).
+###### § 217. <a id="art-217"></a>
+
+<sup>1</sup> Der Einzelrichter beauftragt den Notar mit der Durchführung seiner Anordnungen, insbesondere mit der Inventarisation (Art. 490, 553 und 580 ZGB[^art_217-1]), der Siegelung (Art. 552 ZGB[^art_217-2]), dem Rechnungsruf (Art. 592 ZGB[^art_217-3]), der amtlichen Liquidation (Art. 595 ZGB[^art_217-4]), der Vertretung der Erbengemeinschaft (Art. 602 ZGB[^art_217-5]), der Mitwirkung bei der Erbteilung (Art. 609 ZGB[^art_217-6]), der Losbildung (Art. 611 ZGB[^art_217-7]) und der Erbschaftsverwaltung, soweit diese nicht dem Willensvollstrecker obliegt (Art. 554 ZGB[^art_217-8]).
 
 <sup>2</sup> Mit der Erbschaftsverwaltung, der amtlichen Liquidation und der Vertretung der Erbengemeinschaft können auch andere geeignete Personen betraut werden.
 
-#### d. Aufsicht des Einzelrichters
+[^art_217-1]: SR 210.
+[^art_217-2]: SR 210.
+[^art_217-3]: SR 210.
+[^art_217-4]: SR 210.
+[^art_217-5]: SR 210.
+[^art_217-6]: SR 210.
+[^art_217-7]: SR 210.
+[^art_217-8]: SR 210.
 
-##### § 218. <a id="art-218"></a>
+##### d. Aufsicht des Einzelrichters
+
+###### § 218. <a id="art-218"></a>
 
 <sup>1</sup> Der Einzelrichter beaufsichtigt die von ihm Beauftragten.
 
@@ -2078,65 +2260,94 @@ Verfahren gemäss § 215 Ziffern 6−12 werden nicht in das ordentliche Verfahr
 
 <sup>4</sup> Der Einzelrichter setzt die Entschädigung der von ihm beauftragten Personen fest.
 
-##### Geschäfte auf Grund des Obligationenrechts
+###### Geschäfte auf Grund des Obligationenrechts
 
-#### a. Zuständigkeit des Einzelrichters
+##### a. Zuständigkeit des Einzelrichters
 
-##### § 219.<sup>34</sup> <a id="art-219"></a>
+###### § 219.<sup>34</sup> <a id="art-219"></a>
 
 Der Einzelrichter entscheidet im summarischen Verfahren auf Grund des Obligationenrechts über:
 
 a. Allgemeine Bestimmungen:
 
-- 1. die Hinterlegung und den Verkauf der geschuldeten Sache bei Gläubigerverzug (Art. 92 und 93 OR<sup>11</sup>);
-- 2. die Fristansetzung zur Vertragserfüllung (Art. 107 OR<sup>11</sup>);
+- 1. die Hinterlegung und den Verkauf der geschuldeten Sache bei Gläubigerverzug (Art. 92 und 93 OR[^art_219-1]);
+- 2. die Fristansetzung zur Vertragserfüllung (Art. 107 OR[^art_219-2]);
 
 b. Einzelne Vertragsverhältnisse:
 
-- 3. das Vorverfahren bei Gewährleistung im Viehhandel (Art. 202 OR<sup>11</sup>);
-- 4. den Verkauf bei Beanstandung übersandter Kaufgegenstände (Art. 204 OR<sup>11</sup>);
-- 5. die Gewährung von Zahlungserleichterungen und die Rücknahme des Kaufgegenstandes beim Abzahlungs- und Vorauszahlungsvertrag (Art. 226 k und 228 OR<sup>11</sup>); 6. die Bezeichnung des Sachverständigen zur Nachprüfung des Geschäftsergebnisses oder der Provisionsabrechnung (Art. 322 a und 322 c OR<sup>11</sup>);
-- 7. die Fristansetzung bei vertragswidriger Ausführung eines Werkes (Art. 366 OR<sup>11</sup>);
-- 8. die Fristansetzung zur Herstellung der neuen Auflage eines literarischen oder künstlerischen Werkes (Art. 383 OR<sup>11</sup>);
-- 9. den Verkauf und die Versteigerung von Kommissionsgut (Art. 427 und 435 OR<sup>11</sup>);
-- 10. den Verkauf und die Hinterlegung von Frachtgut (Art. 444, 445 und 453 OR<sup>11</sup>);
-- 11. die Beurteilung der Deckung des Bürgschaftsgläubigers durch Pfandrechte (Art. 496 Abs. 2 OR<sup>11</sup>) und die Einstellung der Betreibung gegen den Bürgen bei Leistung von Realsicherheit (Art. 501 Abs. 2 OR<sup>11</sup>);
+- 3. das Vorverfahren bei Gewährleistung im Viehhandel (Art. 202 OR[^art_219-3]);
+- 4. den Verkauf bei Beanstandung übersandter Kaufgegenstände (Art. 204 OR[^art_219-4]);
+- 5. die Gewährung von Zahlungserleichterungen und die Rücknahme des Kaufgegenstandes beim Abzahlungs- und Vorauszahlungsvertrag (Art. 226 k und 228 OR[^art_219-5]);
+- 6. die Bezeichnung des Sachverständigen zur Nachprüfung des Geschäftsergebnisses oder der Provisionsabrechnung (Art. 322 a und 322 c OR[^art_219-6]);
+- 7. die Fristansetzung bei vertragswidriger Ausführung eines Werkes (Art. 366 OR[^art_219-7]);
+- 8. die Fristansetzung zur Herstellung der neuen Auflage eines literarischen oder künstlerischen Werkes (Art. 383 OR[^art_219-8]);
+- 9. den Verkauf und die Versteigerung von Kommissionsgut (Art. 427 und 435 OR[^art_219-9]);
+- 10. den Verkauf und die Hinterlegung von Frachtgut (Art. 444, 445 und 453 OR[^art_219-10]);
+- 11. die Beurteilung der Deckung des Bürgschaftsgläubigers durch Pfandrechte (Art. 496 Abs. 2 OR[^art_219-11]) und die Einstellung der Betreibung gegen den Bürgen bei Leistung von Realsicherheit (Art. 501 Abs. 2 OR[^art_219-12]);
 
 c. Handelsgesellschaften und Genossenschaften;
 
-- 12. den vorläufigen Entzug der Vertretungsbefugnis (Art. 565 Abs. 2, 603, 767, 814 Abs. 2 OR<sup>11</sup>);
-- 13. die Bestellung des Sachverständigen zur Prüfung der Gewinn- und Verlustrechnung der Kommanditgesellschaft (Art. 600 Abs. 3 OR<sup>11</sup>) und zur Sonderprüfung bei der Aktiengesellschaft (Art. 697 a–g OR<sup>11</sup>);
-- 14. die Abberufung von Mitgliedern der Verwaltung und der Kontrollstelle der Genossenschaft sowie anderer von der Generalversammlung gewählter Bevollmächtigter und Beauftragter, die Durchführung einer Neuwahl und die danach erforderlichen Massnahmen (Art. 890 Abs. 2 OR<sup>11</sup>);
+- 12. den vorläufigen Entzug der Vertretungsbefugnis (Art. 565 Abs. 2, 603, 767, 814 Abs. 2 OR[^art_219-13]);
+- 13. die Bestellung des Sachverständigen zur Prüfung der Gewinn- und Verlustrechnung der Kommanditgesellschaft (Art. 600 Abs. 3 OR[^art_219-14]) und zur Sonderprüfung bei der Aktiengesellschaft (Art. 697 a–g OR[^art_219-15]);
+- 14. die Abberufung von Mitgliedern der Verwaltung und der Kontrollstelle der Genossenschaft sowie anderer von der Generalversammlung gewählter Bevollmächtigter und Beauftragter, die Durchführung einer Neuwahl und die danach erforderlichen Massnahmen (Art. 890 Abs. 2 OR[^art_219-16]);
 
-14 a. die Ernennung, Abberufung und Ersetzung von Revisoren bei der Aktiengesellschaft (Art. 727 e Abs. 3 und 727 f OR<sup>11</sup>);
+14 a. die Ernennung, Abberufung und Ersetzung von Revisoren bei der Aktiengesellschaft (Art. 727 e Abs. 3 und 727 f OR[^art_219-17])<sup>(a)</sup>;
 
-- 15. die Bestimmung, Abberufung und Ersetzung von Liquidatoren (Art. 583 Abs. 2, 619, 740, 741, 770, 823 und 913 OR<sup>11</sup>), den Verkauf zu einem Gesamtübernahmepreis und die Art der Veräusserung von Grundstücken (Art. 585 Abs. 3 und 619 OR<sup>11</sup>);
-- 16. die Anordnung der Auskunfterteilung an Aktionäre und Gläubiger einer Aktiengesellschaft, an Mitglieder einer Gesellschaft mit beschränkter Haftung und Genossenschafter (Art. 697 Abs. 4, 697 h, 819 Abs. 2 und Art. 857 Abs. 3 OR<sup>11</sup>) sowie die Anordnung der Auskunftserteilung gemäss Art. 22 des Bundesgesetzes über die Anlagefonds<sup>21</sup>;
-- 17. die Einberufung der Generalversammlung einer Aktiengesellschaft und einer Genossenschaft sowie der Gesellschafterversammlung einer Gesellschaft mit beschränkter Haftung (Art. 699 Abs. 4, 809 Abs. 3 und 881 Abs. 3 OR<sup>11</sup>);
-- 18. die Bezeichnung eines Vertreters der Gesellschaft oder Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706 a Abs. 2, 808 Abs. 5 und 891 Abs. 1 OR<sup>11</sup>);
-- 19. die Hinterlegung von Forderungsbeträgen bei der Liquidation (Art. 744, 770, 823 und 913 OR<sup>11</sup>);
+- 15. die Bestimmung, Abberufung und Ersetzung von Liquidatoren (Art. 583 Abs. 2, 619, 740, 741, 770, 823<sup>(b)</sup> und 913 OR[^art_219-18]), den Verkauf zu einem Gesamtübernahmepreis und die Art der Veräusserung von Grundstücken (Art. 585 Abs. 3 und 619 OR[^art_219-19]); 16. die Anordnung der Auskunfterteilung an Aktionäre und Gläubiger einer Aktiengesellschaft, an Mitglieder einer Gesellschaft mit beschränkter Haftung und Genossenschafter (Art. 697 Abs. 4, 697 h, 819 Abs. 2<sup>(a)</sup> und Art. 857 Abs. 3 OR[^art_219-20]) sowie die Anordnung der Auskunftserteilung gemäss Art. 22 des Bundesgesetzes über die Anlagefonds[^art_219-21];
+- 17. die Einberufung der Generalversammlung einer Aktiengesellschaft und einer Genossenschaft sowie der Gesellschafterversammlung einer Gesellschaft mit beschränkter Haftung (Art. 699 Abs. 4, 809 Abs. 3<sup>(b)</sup> und 881 Abs. 3 OR[^art_219-22]);
+- 18. die Bezeichnung eines Vertreters der Gesellschaft oder Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706 a Abs. 2, 808 Abs. 5<sup>(c)</sup> und 891 Abs. 1 OR[^art_219-23]);
+- 19. die Hinterlegung von Forderungsbeträgen bei der Liquidation (Art. 744, 770, 823<sup>(d)</sup> und 913 OR[^art_219-24]);
 - 20.<sup>39</sup> die Ansetzung einer Nachfrist und die Auflösung einer Aktiengesellschaft oder Kommanditaktiengesellschaft gestützt auf Art. 2 Abs. 2 der Schlussbestimmungen zum Bundesgesetz über die Revision des Obligationenrechts (Aktienrecht) vom 4. Oktober 1991;
 
 d. Wertpapiere:
 
-- 21. die Kraftloserklärung von Wertpapieren und Versicherungspolicen (Art. 971, 977, 981−988, 1072−1080, 1098 und 1143 OR<sup>11</sup>; Art. 13 des Bundesgesetzes über den Versicherungsvertrag<sup>13</sup>);
-- 22. die Hinterlegung der Wechselsumme mangels Vorlegung des Wechsels zur Zahlung (Art. 1032 OR<sup>11</sup>);
-- 23. das Verbot der Bezahlung eines abhanden gekommenen Wechsels und die Hinterlegung der Wechselsumme (Art. 1072 OR<sup>11</sup>);
-- 24. das Erlöschen der einem Vertreter von der Gläubigerversammlung erteilten Vollmacht im Fall der Gläubigergemeinschaft bei Anleihensobligationen und die erforderlichen Massnahmen (Art. 1162 Abs. 3 und 4 OR<sup>11</sup>) sowie die Einberufung einer Gläubigerversammlung auf Gesuch der Anleihensgläubiger (Art. 1165 Abs. 3 OR<sup>11</sup>).
+- 21. die Kraftloserklärung von Wertpapieren und Versicherungspolicen (Art. 971, 977, 981−988, 1072−1080, 1098 und 1143 OR[^art_219-25]; Art. 13 des Bundesgesetzes über den Versicherungsvertrag[^art_219-26]);
+- 22. die Hinterlegung der Wechselsumme mangels Vorlegung des Wechsels zur Zahlung (Art. 1032 OR[^art_219-27]);
+- 23. das Verbot der Bezahlung eines abhanden gekommenen Wechsels und die Hinterlegung der Wechselsumme (Art. 1072 OR[^art_219-28]);
+- 24. das Erlöschen der einem Vertreter von der Gläubigerversammlung erteilten Vollmacht im Fall der Gläubigergemeinschaft bei Anleihensobligationen und die erforderlichen Massnahmen (Art. 1162 Abs. 3 und 4 OR[^art_219-29]) sowie die Einberufung einer Gläubigerversammlung auf Gesuch der Anleihensgläubiger (Art. 1165 Abs. 3 OR[^art_219-30]). e. unlauterer Wettbewerb:
+- 25. Begehren um Anordnung vorsorglicher Massnahmen (Art. 14 UWG[^art_219-31]).
 
-e. unlauterer Wettbewerb:
+[^art_219-1]: SR 220.
+[^art_219-2]: SR 220.
+[^art_219-3]: SR 220.
+[^art_219-4]: SR 220.
+[^art_219-5]: SR 220.
+[^art_219-6]: SR 220.
+[^art_219-7]: SR 220.
+[^art_219-8]: SR 220.
+[^art_219-9]: SR 220.
+[^art_219-10]: SR 220.
+[^art_219-11]: SR 220.
+[^art_219-12]: SR 220.
+[^art_219-13]: SR 220.
+[^art_219-14]: SR 220.
+[^art_219-15]: SR 220.
+[^art_219-16]: SR 220.
+[^art_219-17]: SR 220.
+[^art_219-18]: SR 220.
+[^art_219-19]: SR 220.
+[^art_219-20]: SR 220.
+[^art_219-21]: SR 951.31.
+[^art_219-22]: SR 220.
+[^art_219-23]: SR 220.
+[^art_219-24]: SR 220.
+[^art_219-25]: SR 220.
+[^art_219-26]: SR 221.229.1.
+[^art_219-27]: SR 220.
+[^art_219-28]: SR 220.
+[^art_219-29]: SR 220.
+[^art_219-30]: SR 220.
+[^art_219-31]: SR 241.
 
-- 25. Begehren um Anordnung vorsorglicher Massnahmen (Art. 14 UWG<sup>14</sup>).
+##### b. Hinterlegung
 
-#### b. Hinterlegung
-
-##### § 220. <a id="art-220"></a>
+###### § 220. <a id="art-220"></a>
 
 <sup>1</sup> Abgesehen von den angeführten Fällen bewilligt der Einzelrichter die Hinterlegung von Geld, Wertpapieren und andern beweglichen Sachen, wenn hinreichende Gründe glaubhaft gemacht werden.
 
 <sup>2</sup> Er erlässt die für die Herausgabe erforderlichen Verfügungen.
 
-##### Illiquidität
+###### Illiquidität
 
 ###### § 221.<sup>34</sup> <a id="art-221"></a>
 
@@ -2162,7 +2373,9 @@ Die Verfügungen im Befehlsverfahren können bestehen
 
 <sup>2.</sup> in Massnahmen, welche den Beklagten an der Verfügung über bestimmte Gegenstände hindern, wie in einer Beschlagnahme, der Sperrung öffentlicher Register oder der Beauftragung eines Dritten mit der Wahrung von Parteiinteressen;
 
-<sup>3.</sup> in der Zusprechung dinglicher Rechte an Grundstücken gemäss Art. 665 und 963 ZGB<sup>9</sup>.
+<sup>3.</sup> in der Zusprechung dinglicher Rechte an Grundstücken gemäss Art. 665 und 963 ZGB[^art_223-1].
+
+[^art_223-1]: SR 210.
 
 #### Provisorische Befehle und Verbote
 
@@ -2214,11 +2427,13 @@ Vorsorgliche Massnahmen können aufgehoben oder geändert werden, wenn sie sich 
 
 ##### § 230. <a id="art-230"></a>
 
-<sup>1</sup> Wenn der Anspruch, für den die vorsorgliche Massnahme getroffen wurde, nicht bestand oder nicht fällig war, so hat der Kläger den durch die Massnahme verursachten Schaden zu ersetzen. Der Richter kann die Ersatzpflicht ermässigen oder gänzlich von ihr entbinden, wenn der Kläger beweist, dass ihn kein Verschulden trifft. Art. 42 bis 44 OR<sup>11</sup> finden sinngemäss Anwendung.
+<sup>1</sup> Wenn der Anspruch, für den die vorsorgliche Massnahme getroffen wurde, nicht bestand oder nicht fällig war, so hat der Kläger den durch die Massnahme verursachten Schaden zu ersetzen. Der Richter kann die Ersatzpflicht ermässigen oder gänzlich von ihr entbinden, wenn der Kläger beweist, dass ihn kein Verschulden trifft. Art. 42 bis 44 OR[^art_230-1] finden sinngemäss Anwendung.
 
 <sup>2</sup> Der Schadenersatzanspruch verjährt in einem Jahr ab Rechtskraft des Entscheids über den der Massnahme zugrundeliegenden Anspruch bzw. ab unbenütztem Ablauf der dafür angesetzten Klagefrist.
 
 <sup>3</sup> Wurde Sicherheit geleistet, setzt der Richter für die Einleitung der Schadenersatzklage Frist an unter der Androhung, dass sonst die Sicherheit freigegeben werde.
+
+[^art_230-1]: SR 220.
 
 ### 5. Abschnitt: Beweissicherung
 
@@ -2228,13 +2443,17 @@ Vorsorgliche Massnahmen können aufgehoben oder geändert werden, wenn sie sich 
 
 ##### § 231. <a id="art-231"></a>
 
-Bevor der Prozess rechtshängig wird, nimmt der Einzelrichter im summarischen Verfahren Beweise ab, soweit ein Anspruch auf rasche Feststellung des Tatbestandes besteht (besonders in den Fällen von Art. 204, 367, 427 und 445 OR<sup>11</sup>) oder wenn glaubhaft gemacht wird, die Abnahme sei später erschwert oder unmöglich. Die Beweisaussage gemäss § 150 ist ausgeschlossen.
+Bevor der Prozess rechtshängig wird, nimmt der Einzelrichter im summarischen Verfahren Beweise ab, soweit ein Anspruch auf rasche Feststellung des Tatbestandes besteht (besonders in den Fällen von Art. 204, 367, 427 und 445 OR[^art_231-1]) oder wenn glaubhaft gemacht wird, die Abnahme sei später erschwert oder unmöglich. Die Beweisaussage gemäss § 150 ist ausgeschlossen.
+
+[^art_231-1]: SR 220.
 
 #### b. Zuständigkeit
 
 ##### § 232. <a id="art-232"></a>
 
-Der Gerichtsstand bestimmt sich nach Art. 33 des Gerichtsstandsgesetzes<sup>15</sup>.<sup>45</sup>
+Der Gerichtsstand bestimmt sich nach Art. 33 des Gerichtsstandsgesetzes[^art_232-1].<sup>45</sup>
+
+[^art_232-1]: SR 272.
 
 #### c. Verfahren
 
@@ -2248,9 +2467,10 @@ Der Gerichtsstand bestimmt sich nach Art. 33 des Gerichtsstandsgesetzes<sup>15</
 
 ###### § 234. <a id="art-234"></a>
 
-Der nach Art. 33 des Gerichtsstandsgesetzes<sup>15</sup> zuständige Gemeindeammann nimmt auf Verlangen einen Befund über den tatsächlichen Zustand auf, soweit dieser ohne besondere Fachkenntnisse festgestellt werden kann.<sup>45</sup> Die an der Sache Beteiligten werden wenn möglich zur Aufnahme des Befundes beigezogen. Im Bericht werden Zeit und Ort der Wahrnehmung sowie die Namen der Anwesenden erwähnt. Die Bestimmungen von §§ 147 und 149 GVG[^art_234-1] finden sinngemäss Anwendung.
+Der nach Art. 33 des Gerichtsstandsgesetzes[^art_234-1] zuständige Gemeindeammann nimmt auf Verlangen einen Befund über den tatsächlichen Zustand auf, soweit dieser ohne besondere Fachkenntnisse festgestellt werden kann.<sup>45</sup> Die an der Sache Beteiligten werden wenn möglich zur Aufnahme des Befundes beigezogen. Im Bericht werden Zeit und Ort der Wahrnehmung sowie die Namen der Anwesenden erwähnt. Die Bestimmungen von §§ 147 und 149 GVG[^art_234-2] finden sinngemäss Anwendung.
 
-[^art_234-1]: LS 211.1.
+[^art_234-1]: SR 272.
+[^art_234-2]: LS 211.1.
 
 ##### Amtliche Zustellung von Erklärungen
 
@@ -2284,21 +2504,23 @@ Die Annahme einer amtlich zugestellten Erklärung darf nicht verweigert werden. 
 
 #### § 238.<sup>34</sup> <a id="art-238"></a>
 
-Für die Schiedsgerichte findet unter Vorbehalt des Bundesgesetzes über das internationale Privatrecht (IPRG<sup>17</sup>) das Konkordat über die Schiedsgerichtsbarkeit[^art_238-1] Anwendung.
+Für die Schiedsgerichte findet unter Vorbehalt des Bundesgesetzes über das internationale Privatrecht (IPRG[^art_238-1]) das Konkordat über die Schiedsgerichtsbarkeit[^art_238-2] Anwendung.
 
-[^art_238-1]: LS 274.
+[^art_238-1]: SR 291.
+[^art_238-2]: LS 274.
 
 ### Zuständige Behörde
 
 #### § 239.<sup>34</sup> <a id="art-239"></a>
 
-<sup>1</sup> Die Amtshilfe an Schiedsgerichte gemäss Art. 3 lit. d des Konkordats[^art_239-1], Art. 183 Abs. 2, Art. 184 Abs. 2 und Art. 185 IPRG<sup>17</sup> obliegt dem Bezirksgericht am Sitz des Schiedsgerichts.
+<sup>1</sup> Die Amtshilfe an Schiedsgerichte gemäss Art. 3 lit. d des Konkordats[^art_239-1], Art. 183 Abs. 2, Art. 184 Abs. 2 und Art. 185 IPRG[^art_239-2] obliegt dem Bezirksgericht am Sitz des Schiedsgerichts.
 
 <sup>2</sup> Die übrigen Befugnisse in Schiedssachen fallen in die Zuständigkeit des Obergerichts.
 
 §§ 240–257.<sup>25</sup>
 
 [^art_239-1]: LS 230.
+[^art_239-2]: SR 291.
 
 ### Schiedsgutachten
 
@@ -2316,15 +2538,19 @@ Für die Schiedsgerichte findet unter Vorbehalt des Bundesgesetzes über das int
 
 #### Berechtigung der Kindervertretung
 
-##### § 259.<sup>34</sup> <a id="art-259"></a>
+##### § 259.<sup>53</sup> <a id="art-259"></a>
 
 <sup>1</sup> Die Berufung ist zulässig gegen Vor-, Teil- und Endurteile
 
-1\. der Bezirksgerichte, der Arbeitsgerichte und der Mietgerichte; 2.<sup>39</sup> des Einzelrichters, wenn der Streitwert für die Berufung an das Bundesgericht erreicht wird oder wenn er nach der Natur der Sache nicht geschätzt werden kann.*
+1\. der Bezirksgerichte, der Arbeitsgerichte und der Mietgerichte;
+
+<sup>2.</sup> des Einzelrichters, wenn der Streitwert Fr. 8000 erreicht oder wenn er nach der Natur der Sache nicht geschätzt werden kann.
 
 <sup>2</sup> Im einfachen und raschen Verfahren wird das weitere Berufungsverfahren nach den Bestimmungen über den Rekurs durchgeführt. Die Erledigung erfolgt durch Beschluss.
 
-§ 259 a.<sup>38</sup>    Wurde dem Kind im Scheidungs- oder Trennungsprozess der Eltern ein Beistand bestellt, ist er zur Erklärung der Berufung befugt, soweit die Zuteilung der elterlichen Sorge, grundlegende Fragen des persönlichen Verkehrs oder Kindesschutzmassnahmen in Frage stehen (Art. 147 Abs. 2 ZGB<sup>9</sup>).
+§ 259 a.<sup>38</sup>    Wurde dem Kind im Scheidungs- oder Trennungsprozess der Eltern ein Beistand bestellt, ist er zur Erklärung der Berufung befugt, soweit die Zuteilung der elterlichen Sorge, grundlegende Fragen des persönlichen Verkehrs oder Kindesschutzmassnahmen in Frage stehen (Art. 147 Abs. 2 ZGB[^art_259-1]).
+
+[^art_259-1]: SR 210.
 
 #### Rechtskraft und aufschiebende Wirkung
 
@@ -2334,7 +2560,9 @@ Für die Schiedsgerichte findet unter Vorbehalt des Bundesgesetzes über das int
 
 <sup>2</sup> Im Verfahren betreffend fürsorgerische Freiheitsentziehung kommt der Berufung keine aufschiebende Wirkung zu. Die entscheidende Instanz oder die Berufungsinstanz kann jedoch auf Antrag die aufschiebende Wirkung gewähren.
 
-<sup>3</sup> Wird im Scheidungsverfahren der Unterhaltsbeitrag für den Ehegatten angefochten, so können auch die Unterhaltsbeiträge für die Kinder neu beurteilt werden (Art. 148 Abs. 1 ZGB<sup>9</sup>).<sup>38</sup>
+<sup>3</sup> Wird im Scheidungsverfahren der Unterhaltsbeitrag für den Ehegatten angefochten, so können auch die Unterhaltsbeiträge für die Kinder neu beurteilt werden (Art. 148 Abs. 1 ZGB[^art_260-1]).<sup>38</sup>
+
+[^art_260-1]: SR 210.
 
 #### Berufungserklärung
 
@@ -2378,7 +2606,9 @@ Dem Berufungsbeklagten wird die Berufungsschrift zugestellt und Frist zur schrif
 
 <sup>2</sup> Wird die Hauptberufung vor Schluss der Berufungsverhandlung oder des Schriftenwechsels zurückgezogen oder wird darauf nicht eingetreten, so fällt die Anschlussberufung dahin.
 
-<sup>3</sup> Ficht eine Partei die einverständlich geregelten Scheidungsfolgen an, so kann die andere Partei mit der Berufungsantwort erklären, dass sie ihre Zustimmung zur Scheidung auf gemeinsames Begehren widerruft, wenn der betreffende Teil des Urteils geändert würde (Art. 149 Abs. 2 ZGB<sup>9</sup>).<sup>38</sup>
+<sup>3</sup> Ficht eine Partei die einverständlich geregelten Scheidungsfolgen oder die gemeinsam beantragten Wirkungen der gerichtlichen Auflösung der eingetragenen Partnerschaft an, so kann die andere Partei mit der Berufungsantwort erklären, dass sie ihre Zustimmung zur Scheidung auf gemeinsames Begehren bzw. zur gerichtlichen Auflösung der Partnerschaft auf gemeinsames Begehren widerruft, wenn der betreffende Teil des Urteils geändert würde (Art. 149 Abs. 2 ZGB[^art_266-1]).<sup>52</sup>
+
+[^art_266-1]: SR 210.
 
 #### Novenrecht
 
@@ -2386,7 +2616,9 @@ Dem Berufungsbeklagten wird die Berufungsschrift zugestellt und Frist zur schrif
 
 <sup>1</sup> Vor der Berufungsinstanz ist neues Vorbringen unter den Voraussetzungen von §§ 115 und 138 zulässig.
 
-<sup>2</sup> In Prozessen über Ehescheidung oder Ehetrennung können zudem in der Begründung und Beantwortung von Berufung und Anschlussberufung uneingeschränkt neue Tatsachenbehauptungen, Bestreitungen und Einreden erhoben und neue Beweismittel bezeichnet werden (Art. 138 Abs. 1 ZGB<sup>9</sup>).<sup>38</sup>
+<sup>2</sup> In Prozessen über Ehescheidung, Ehetrennung und gerichtliche Auflösung der eingetragenen Partnerschaft können zudem in der Begründung und Beantwortung von Berufung und Anschlussberufung uneingeschränkt neue Tatsachenbehauptungen, Bestreitungen und Einreden erhoben und neue Beweismittel bezeichnet werden (Art. 138 Abs. 1 ZGB[^art_267-1]).<sup>52</sup>
+
+[^art_267-1]: SR 210.
 
 #### Berufungsverhandlung
 
@@ -2435,9 +2667,9 @@ Die Berufungsinstanz fällt im Rahmen der Berufungsanträge einen neuen Endentsc
 
 #### a. Im ordentlichen Verfahren
 
-##### § 271.<sup>34</sup> <a id="art-271"></a>
+##### § 271. <a id="art-271"></a>
 
-<sup>1</sup> Im ordentlichen Verfahren ist der Rekurs zulässig, wenn der Streitwert für die Berufung an das Bundesgericht erreicht wird oder wenn er nach der Natur der Sache nicht geschätzt werden kann,* gegen
+<sup>1</sup> Im ordentlichen Verfahren ist der Rekurs zulässig, wenn der Streitwert Fr. 8000 erreicht oder wenn er nach der Natur der Sache nicht geschätzt werden kann, gegen<sup>53</sup>
 
 1\. Erledigungsbeschlüsse der Bezirksgerichte, der Arbeitsgerichte und der Mietgerichte sowie Erledigungsverfügungen der Einzelrichter;
 
@@ -2451,9 +2683,9 @@ Die Berufungsinstanz fällt im Rahmen der Berufungsanträge einen neuen Endentsc
 
 #### b. Im summarischen Verfahren
 
-##### § 272.<sup>36</sup> <a id="art-272"></a>
+##### § 272. <a id="art-272"></a>
 
-<sup>1</sup> Im summarischen Verfahren ist der Rekurs nur gegen Erledigungsverfügungen zulässig und ausserdem nur dann, wenn der Streitwert für die Berufung an das Bundesgericht erreicht wird oder unbestimmbar ist. Wird ein Entscheid über die Eröffnung des Konkurses (Art. 171 SchKG<sup>16</sup>), über die Bewilligung des Rechtsvorschlages bei der Wechselbetreibung (Art. 181 SchKG<sup>16</sup>) oder ein Einspracheentscheid des Arrestrichters (Art. 278 SchKG<sup>16</sup>) angefochten, ist der Rekurs ohne Rücksicht auf den Streitwert zulässig.*
+<sup>1</sup> Im summarischen Verfahren ist der Rekurs nur gegen Erledigungsverfügungen zulässig und ausserdem nur dann, wenn der Streitwert Fr. 8000 erreicht oder unbestimmbar ist. Wird ein Entscheid über die Eröffnung des Konkurses (Art. 171 SchKG[^art_272-1]), über die Bewilligung des Rechtsvorschlages bei der Wechselbetreibung (Art. 181 SchKG[^art_272-2]) oder ein Einspracheentscheid des Arrestrichters (Art. 278 SchKG[^art_272-3]) angefochten, ist der Rekurs ohne Rücksicht auf den Streitwert zulässig.<sup>53</sup>
 
 <sup>2</sup> Mit dem Rekurs nicht anfechtbar sind jedoch Erledigungsverfügungen,
 
@@ -2465,7 +2697,12 @@ Die Berufungsinstanz fällt im Rahmen der Berufungsanträge einen neuen Endentsc
 
 <sup>4.</sup> welche die Bewilligung des Rechtsvorschlages bei der Feststellung des neuen Vermögens betreffen;
 
-<sup>5.</sup> welche gemäss Art. 278 SchKG<sup>16</sup> der Einsprache unterliegen.
+<sup>5.</sup> welche gemäss Art. 278 SchKG[^art_272-4] der Einsprache unterliegen.
+
+[^art_272-1]: SR 281.1.
+[^art_272-2]: SR 281.1.
+[^art_272-3]: SR 281.1.
+[^art_272-4]: SR 281.1.
 
 #### c. Berechtigung Dritter
 
@@ -2485,15 +2722,19 @@ Gegen Verweise und Ordnungsbussen ist der Rekurs einer Partei oder Dritter nicht
 
 § 274 a.<sup>39</sup>    Für Rekurse gegen Verfügungen der zuständigen Direktion des Regierungsrates betreffend Namensänderungen sind die §§ 280 a–j sinngemäss anwendbar.
 
-§ 274 b.<sup>38</sup>    Wurde dem Kind im Scheidungs- oder Trennungsprozess seiner Eltern ein Beistand bestellt, so steht diesem unter den Voraussetzungen von § 271 ein Rekurs gegen Entscheide zu, welche die Zuteilung der elterlichen Sorge, grundlegende Fragen des persönlichen Verkehrs oder Kindsschutzmassnahmen betreffen (Art. 147 Abs. 2 ZGB<sup>9</sup>).
+§ 274 b.<sup>38</sup>    Wurde dem Kind im Scheidungs- oder Trennungsprozess seiner Eltern ein Beistand bestellt, so steht diesem unter den Voraussetzungen von § 271 ein Rekurs gegen Entscheide zu, welche die Zuteilung der elterlichen Sorge, grundlegende Fragen des persönlichen Verkehrs oder Kindsschutzmassnahmen betreffen (Art. 147 Abs. 2 ZGB[^art_274-1]).
+
+[^art_274-1]: SR 210.
 
 ##### Rechtskraft und aufschiebende Wirkung
 
 ###### § 275.<sup>34</sup> <a id="art-275"></a>
 
-<sup>1</sup> Der Rekurs hemmt die Rechtskraft und, unter Vorbehalt von Art. 28 l ZGB<sup>9</sup>, die Vollstreckbarkeit des angefochtenen Entscheids im Umfang der Rekursanträge. Die Rekursinstanz kann die aufschiebende Wirkung entziehen oder deren Fortdauer von einer Sicherheitsleistung abhängig machen.
+<sup>1</sup> Der Rekurs hemmt die Rechtskraft und, unter Vorbehalt von Art. 28 l ZGB[^art_275-1], die Vollstreckbarkeit des angefochtenen Entscheids im Umfang der Rekursanträge. Die Rekursinstanz kann die aufschiebende Wirkung entziehen oder deren Fortdauer von einer Sicherheitsleistung abhängig machen.
 
-<sup>2</sup> Bei Massnahmen zum Schutze der ehelichen Gemeinschaft sowie bei vorsorglichen Massnahmen kann das urteilende Gericht in dringlichen Fällen einem Rekurs die aufschiebende Wirkung entziehen. Der Entscheid der Rekursinstanz bleibt vorbehalten.
+<sup>2</sup> Bei Massnahmen zum Schutze der ehelichen Gemeinschaft oder der eingetragenen Partnerschaft sowie bei vorsorglichen Massnahmen kann das urteilende Gericht in dringenden Fällen einem Rekurs die aufschiebende Wirkung entziehen. Der Entscheid der Rekursinstanz bleibt vorbehalten.<sup>52</sup>
+
+[^art_275-1]: SR 210.
 
 ##### Frist und Form des Rekurses
 
@@ -2553,7 +2794,7 @@ Die Rekursinstanz überprüft Verfahren und Entscheid der ersten Instanz im Rahm
 
 <sup>2</sup> Aus zureichenden Gründen kann sie den angefochtenen Entscheid aufheben und den Prozess zur Ergänzung des Verfahrens und zur Neubeurteilung an die erste Instanz zurückweisen.
 
-§ 280 a.<sup>38</sup>    [^art_280-1] In familienrechtlichen Angelegenheiten (Art. 90–456 ZGB<sup>9</sup>) ist der Rekurs zulässig
+§ 280 a.<sup>38</sup>    [^art_280-1] In familienrechtlichen Angelegenheiten (Art. 90–456 ZGB[^art_280-2]) ist der Rekurs zulässig
 
 1\. gegen Erledigungsentscheide der Bezirksräte;
 
@@ -2563,43 +2804,44 @@ Die Rekursinstanz überprüft Verfahren und Entscheid der ersten Instanz im Rahm
 
 <sup>2</sup> Das Verfahren richtet sich nach Bestimmungen über den Rekurs, soweit das Bundesrecht und die folgenden Bestimmungen nichts anderes anordnen.
 
-§ 280 b.<sup>38</sup>    [^art_280-2] Der Rekurs ist innert zehn Tagen seit der schriftlichen Mitteilung des Entscheides der Rekursinstanz schriftlich einzureichen.
+§ 280 b.<sup>38</sup>    [^art_280-3] Der Rekurs ist innert zehn Tagen seit der schriftlichen Mitteilung des Entscheides der Rekursinstanz schriftlich einzureichen.
 
 <sup>2</sup> In der Rekursschrift sind die Rekursanträge zu stellen und zu begründen. Genügt die Rekursschrift diesen Anforderungen nicht, so wird dem Rekurrenten eine kurze Frist zur Behebung des Mangels angesetzt. Werden die Mängel nicht behoben, so kann der Rekurrent zur mündlichen Befragung gemäss § 55 durch den Referenten vorgeladen werden.
 
-<sup>3</sup> Der angefochtene Entscheid ist beizulegen oder genau zu bezeichnen. Die Beweismittel, auf die sich der Rekurrent beruft, sollen genau bezeichnet und soweit möglich beigelegt werden. § 280 c.<sup>38</sup>    [^art_280-3] Dem Lauf der Rekursfrist und der Einreichung des Rekurses kommen aufschiebende Wirkung zu, sofern der Bezirksrat nicht aus besonderen Gründen etwas anderes angeordnet hat.
+<sup>3</sup> Der angefochtene Entscheid ist beizulegen oder genau zu bezeichnen. Die Beweismittel, auf die sich der Rekurrent beruft, sollen genau bezeichnet und soweit möglich beigelegt werden.
+
+§ 280 c.<sup>38</sup>    [^art_280-4] Dem Lauf der Rekursfrist und der Einreichung des Rekurses kommen aufschiebende Wirkung zu, sofern der Bezirksrat nicht aus besonderen Gründen etwas anderes angeordnet hat.
 
 <sup>2</sup> Die Rekursinstanz kann eine gegenteilige Verfügung treffen.
 
-§ 280 d.<sup>38</sup>    [^art_280-4] Die Rekursinstanz kann von Amtes wegen oder auf Antrag einer Partei eine mündliche Verhandlung anordnen. Diese kann neben der schriftlichen Vernehmlassung durchgeführt werden oder auch an deren Stelle treten.
+§ 280 d.<sup>38</sup>    [^art_280-5] Die Rekursinstanz kann von Amtes wegen oder auf Antrag einer Partei eine mündliche Verhandlung anordnen. Diese kann neben der schriftlichen Vernehmlassung durchgeführt werden oder auch an deren Stelle treten.
 
 <sup>2</sup> Die Vorladung ist mit der Androhung zu verbinden, dass bei Nichterscheinen Verzicht auf die mündliche Darlegung des eigenen Standpunktes angenommen werde.
 
-§ 280 e.<sup>38</sup>    [^art_280-5] Erweist sich der Rekurs nicht sofort als unzulässig oder unbegründet, wird er den Vorinstanzen zur freigestellten Vernehmlassung zugestellt.
+§ 280 e.<sup>38</sup>    [^art_280-6] Erweist sich der Rekurs nicht sofort als unzulässig oder unbegründet, wird er den Vorinstanzen zur freigestellten Vernehmlassung zugestellt.
 
 <sup>2</sup> Der Bezirksrat und die Vormundschaftsbehörde können aus zureichenden Gründen dazu angehalten werden, eine Vernehmlassung abzugeben oder an der Verhandlung teilzunehmen.
 
-§ 280 f.<sup>38</sup>    [^art_280-6] Neue Beweismittel sowie neue Tatsachenbehauptungen, Einreden und Bestreitungen sind in der ersten Rechtsschrift uneingeschränkt zulässig.
+§ 280 f.<sup>38</sup>    [^art_280-7] Neue Beweismittel sowie neue Tatsachenbehauptungen, Einreden und Bestreitungen sind in der ersten Rechtsschrift uneingeschränkt zulässig.
 
 <sup>2</sup> Neue Anträge sind in der ersten Rechtsschrift im Rahmen des angefochtenen Entscheides zulässig.
 
-§ 280 g.<sup>38</sup>    [^art_280-7] Werden durch Vorkehrungen des Gerichts schutzwürdige Interessen einer Partei oder Dritter gefährdet, ordnet das Gericht das zu ihrem Schutz Geeignete an.
+§ 280 g.<sup>38</sup>    [^art_280-8] Werden durch Vorkehrungen des Gerichts schutzwürdige Interessen einer Partei oder Dritter gefährdet, ordnet das Gericht das zu ihrem Schutz Geeignete an.
 
 <sup>2</sup> Aus den gleichen Gründen kann die Akteneinsicht beschränkt werden.
 
-§ 280 h.<sup>38</sup>    Für das Beweisverfahren gelten auch die §§ 198 und 199.
-
-§ 280 i.<sup>38</sup>    Aus zureichenden Gründen kann die Rekursinstanz den angefochtenen Entscheid aufheben und das Verfahren zur Ergänzung und zur Neubeurteilung an die Vormundschaftsbehörde oder an den Bezirksrat zurückweisen.
+§ 280 h.<sup>38</sup>    Für das Beweisverfahren gelten auch die §§ 198 und 199. § 280 i.<sup>38</sup>    Aus zureichenden Gründen kann die Rekursinstanz den angefochtenen Entscheid aufheben und das Verfahren zur Ergänzung und zur Neubeurteilung an die Vormundschaftsbehörde oder an den Bezirksrat zurückweisen.
 
 § 280 j.<sup>38</sup>    Endentscheide in der Sache sind auch der zuständigen Direktion des Regierungsrates als zweitinstanzlicher Aufsichtsbehörde in Vormundschaftssachen mitzuteilen.
 
 [^art_280-1]: OS 46, 139 und GS II, 471.
-[^art_280-2]: OS 46, 139 und GS II, 471.
+[^art_280-2]: SR 210.
 [^art_280-3]: OS 46, 139 und GS II, 471.
 [^art_280-4]: OS 46, 139 und GS II, 471.
 [^art_280-5]: OS 46, 139 und GS II, 471.
 [^art_280-6]: OS 46, 139 und GS II, 471.
 [^art_280-7]: OS 46, 139 und GS II, 471.
+[^art_280-8]: OS 46, 139 und GS II, 471.
 
 ### 3. Abschnitt: Nichtigkeitsbeschwerde
 
@@ -2637,11 +2879,13 @@ Gegen Vor-, Teil- und Endentscheide sowie gegen Rekursentscheide und Rückweisun
 
 Zur Nichtigkeitsbeschwerde sind auch Dritte im Sinne von § 273 berechtigt.
 
-§ 283 a.<sup>38</sup>    [^art_283-1] Wurde dem Kind im Scheidungs- oder Trennungsprozess seiner Eltern ein Beistand bestellt, so steht diesem die Nichtigkeitsbeschwerde gegen Entscheide zu, welche die Zuteilung der elterlichen Sorge, grundlegende Fragen des persönlichen Verkehrs oder Kindesschutzmassnahmen betreffen (Art. 147 Abs. 2 ZGB<sup>9</sup>).
+§ 283 a.<sup>38</sup>    [^art_283-1] Wurde dem Kind im Scheidungs- oder Trennungsprozess seiner Eltern ein Beistand bestellt, so steht diesem die Nichtigkeitsbeschwerde gegen Entscheide zu, welche die Zuteilung der elterlichen Sorge, grundlegende Fragen des persönlichen Verkehrs oder Kindesschutzmassnahmen betreffen (Art. 147 Abs. 2 ZGB[^art_283-2]).
 
-<sup>2</sup> Lehnt es das Gericht ab, für das Kind der Ehegatten eine Vertretung anzuordnen, können das urteilsfähige Kind oder die Vormundschaftsbehörde diesen Entscheid mit Nichtigkeitsbeschwerde anfechten (Art. 146 ZGB<sup>9</sup>).
+<sup>2</sup> Lehnt es das Gericht ab, für das Kind der Ehegatten eine Vertretung anzuordnen, können das urteilsfähige Kind oder die Vormundschaftsbehörde diesen Entscheid mit Nichtigkeitsbeschwerde anfechten (Art. 146 ZGB[^art_283-3]).
 
 [^art_283-1]: OS 46, 139 und GS II, 471.
+[^art_283-2]: SR 210.
+[^art_283-3]: SR 210.
 
 #### e. Ausschluss
 
@@ -2667,11 +2911,12 @@ Die Nichtigkeitsbeschwerde ist nicht zulässig gegen
 
 <sup>1</sup> Gegen Entscheide, die der Berufung, dem Rekurs, der Einsprache an das erkennende Gericht oder dem Weiterzug an das Bundesgericht unterliegen, ist die Nichtigkeitsbeschwerde nur zulässig, wenn der Beschwerdeführer nachweist, dass er ohne Verschulden vom Nichtigkeitsgrund erst Kenntnis erhalten hat, als die genannten Rechtsmittel nicht mehr ergriffen werden konnten.
 
-<sup>2</sup> Der Weiterzug an das Bundesgericht im Sinne von Abs. 1 gilt als gegeben, wenn das Bundesgericht frei überprüfen kann, ob der geltend gemachte Mangel vorliege. Die Nichtigkeitsbeschwerde ist stets zulässig, wenn eine Verletzung von Art. 8, 9, 29 oder 30 der Bundesverfassung[^art_285-1] oder von Art. 6 EMRK<sup>22</sup> geltend gemacht wird.<sup>45</sup>
+<sup>2</sup> Der Weiterzug an das Bundesgericht im Sinne von Abs. 1 gilt als gegeben, wenn das Bundesgericht frei überprüfen kann, ob der geltend gemachte Mangel vorliege. Die Nichtigkeitsbeschwerde ist stets zulässig, wenn eine Verletzung von Art. 8, 9, 29 oder 30 der Bundesverfassung[^art_285-1] oder von Art. 6 EMRK[^art_285-2] geltend gemacht wird.<sup>45</sup>
 
 <sup>3</sup> Ist das Kassationsgericht auf eine Nichtigkeitsbeschwerde nicht eingetreten, weil es das Bundesgericht für die geltend gemachte Rüge als zuständig erachtete, und hat sich nachher das Bundesgericht als unzuständig erklärt, so kann der Beschwerdeführer innert zehn Tagen seit der Mitteilung des bundesgerichtlichen Entscheids mit schriftlicher Eingabe beim Kassationsgericht verlangen, dass es die Beschwerde behandle.
 
 [^art_285-1]: SR 101.
+[^art_285-2]: SR 0.101.
 
 ##### Aufschiebende Wirkung
 
@@ -2819,11 +3064,15 @@ Auf Begehren einer Partei wird über die Frage der Vollstreckbarkeit eines ausl�
 
 #### Verfahren
 
-### a. Nach SchKG16
+### a. Nach SchKG[^a_nach_schkg-1]
+
+[^a_nach_schkg-1]: SR 281.1.
 
 #### § 303. <a id="art-303"></a>
 
-Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistung richtet sich nach dem Bundesgesetz über Schuldbetreibung und Konkurs<sup>16</sup>.
+Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistung richtet sich nach dem Bundesgesetz über Schuldbetreibung und Konkurs[^art_303-1].
+
+[^art_303-1]: SR 281.1.
 
 ### b. Im Übrigen
 
@@ -2847,9 +3096,11 @@ Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistu
 
 #### § 306. <a id="art-306"></a>
 
-<sup>1</sup> Der Beklagte kann unter Androhung von Ordnungsbusse oder Bestrafung wegen Ungehorsams gemäss Art. 292 StGB<sup>18</sup> zur Erfüllung seiner Pflichten angehalten werden.
+<sup>1</sup> Der Beklagte kann unter Androhung von Ordnungsbusse oder Bestrafung wegen Ungehorsams gemäss Art. 292 StGB[^art_306-1] zur Erfüllung seiner Pflichten angehalten werden.
 
 <sup>2</sup> Ordnungsbusse kann für jeden Tag bis zur Erfüllung angedroht werden.
+
+[^art_306-1]: SR 311.0.
 
 ### b. Ersatzvornahme und Zwangsvollzug
 
@@ -2915,7 +3166,9 @@ Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtliche
 
 #### § 4.<sup>27</sup> <a id="art-4"></a>
 
-Für Verfahren, in welchen Rechtsverhältnisse nach bisherigem Ehegüterrecht (Art. 178−247 ZGB<sup>9</sup> in der Fassung von 1907) zu beurteilen sind, gelten die Bestimmungen des bisherigen Rechts.
+Für Verfahren, in welchen Rechtsverhältnisse nach bisherigem Ehegüterrecht (Art. 178−247 ZGB[^art_4-1] in der Fassung von 1907) zu beurteilen sind, gelten die Bestimmungen des bisherigen Rechts.
+
+[^art_4-1]: SR 210.
 
 ### Übergangsbestimmung G vom 24. September 1995 (OS 53, 271)
 
@@ -2926,38 +3179,6 @@ Das Gesetz findet auch auf die bei seinem Inkrafttreten hängigen Verfahren Anwe
 ### Übergangsbestimmungen G vom 21. Januar 2002 (OS 57, 204)
 
 Das Gesetz findet auch auf Verfahren Anwendung, die bei seinem Inkrafttreten hängig sind; die Zuständigkeit der mit der Sache befassten Instanz bleibt bestehen.
-
-<sup>9</sup> SR 210.
-
-<sup>10</sup> SR 211.412.11.
-
-<sup>11</sup> SR 220.
-
-<sup>12</sup> SR 221.213.2.
-
-<sup>13</sup> SR 221.229.1.
-
-<sup>14</sup> SR 241.
-
-<sup>15</sup> SR 272.
-
-<sup>16</sup> SR 281.1.
-
-<sup>17</sup> SR 291.
-
-<sup>18</sup> SR 311.0.
-
-<sup>19</sup> SR 823.11.
-
-<sup>20</sup> SR 831.42.
-
-<sup>21</sup> SR 951.31.
-
-<sup>22</sup> SR 0.101.
-
-<sup>23</sup> SR 0.275.11.
-
-<sup>24</sup> Die Bestimmungen über das beschleunigte und das summarische Verfahren gemäss §§ 213 und 214 (Schuldbetreibungs- und Konkurssachen) wurden vom Bundesrat am 22. Juli 1976 genehmigt.
 
 <sup>25</sup> Aufgehoben durch G vom 10. März 1985 (OS 49, 370).
 
@@ -3016,3 +3237,9 @@ Das Gesetz findet auch auf Verfahren Anwendung, die bei seinem Inkrafttreten hä
 <sup>49</sup> Fassung gemäss Anwaltsgesetz vom 17. November 2003 (OS 59, 72). In Kraft seit 1. Januar 2005 (OS 59, 144).
 
 <sup>50</sup> Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+
+<sup>51</sup> Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+
+<sup>52</sup> Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+
+<sup>53</sup> Fassung gemäss G über die Anpassung der Zivil- und Strafrechtspflege an das Bundesgerichtsgesetz vom 24. September 2007 (OS 62, 591; ABl 2007, 206). In Kraft seit 1. Januar 2008.
