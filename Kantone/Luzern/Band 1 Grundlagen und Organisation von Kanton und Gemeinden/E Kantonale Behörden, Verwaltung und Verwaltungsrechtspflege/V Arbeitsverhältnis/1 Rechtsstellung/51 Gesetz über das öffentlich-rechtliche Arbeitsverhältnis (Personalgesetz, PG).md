@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -45,7 +45,7 @@ c.    die vollamtlichen und die hauptamtlichen Richterinnen und Richter des Ober
 
 <sup>5</sup> Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss anzuwenden.
 
-<sup>6</sup> Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Gesundheitsgesetzes <sup>2</sup>    und des Bildungsrechts, bleiben vorbehalten.
+<sup>6</sup> Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Spitalrechts und des Bildungsrechts, bleiben vorbehalten. <sup>2</sup>
 
 ## § 2 Begriffe <a id="art-2"></a>
 
@@ -81,7 +81,9 @@ II. Personalpolitik
 
 a.    ein sozialpartnerschaftliches Verhalten zwischen Kanton und Personal anstreben,
 
-b.   das Gewinnen, Erhalten, Aus- und Weiterbilden der zur Erfüllung der Aufgaben des Kantons geeigneten Angestellten ermöglichen, c.    das Potenzial der Angestellten nutzen und entwickeln, indem diese entsprechend ihren Eignungen und Fähigkeiten eingesetzt und gefördert werden,
+b.   das Gewinnen, Erhalten, Aus- und Weiterbilden der zur Erfüllung der Aufgaben des Kantons geeigneten Angestellten ermöglichen,
+
+c.    das Potenzial der Angestellten nutzen und entwickeln, indem diese entsprechend ihren Eignungen und Fähigkeiten eingesetzt und gefördert werden,
 
 d.   besondere Sorgfalt auf die Auswahl und die berufliche Weiterbildung der Vorgesetzten verwenden,
 
@@ -475,7 +477,9 @@ Die oberste Verwaltungsbehörde des Gemeinwesens kann das Streikrecht für besti
 
 Der Regierungsrat regelt
 
-a.    den Ferienanspruch, b.   den Anspruch auf besoldeten und unbesoldeten Urlaub, insbesondere im Zusammenhang mit familiären Verpflichtungen, Elternschaft und Weiterbildung,
+a.    den Ferienanspruch,
+
+b.   den Anspruch auf besoldeten und unbesoldeten Urlaub, insbesondere im Zusammenhang mit familiären Verpflichtungen, Elternschaft und Weiterbildung,
 
 c.    den Anspruch der Mitarbeiterinnen auf besoldeten Urlaub vor und nach der Geburt eines Kindes,
 
@@ -547,6 +551,8 @@ Die Angestellten können verpflichtet werden, sich einer vertrauensärztlichen U
 
 VIII. Verschiedene Bestimmungen
 
+1\. Arbeitszeit und Weiterbildung
+
 ## § 57 Arbeitszeit <a id="art-57"></a>
 
 <sup>1</sup> Der Regierungsrat setzt die Sollarbeitszeit fest.
@@ -561,7 +567,7 @@ Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwick
 
 ## § 59 Aufgaben <a id="art-59"></a>
 
-<sup>1</sup> Die Dienststelle Personal <sup>3a</sup>    betreut als Stabsstelle das Personalwesen des Kantons.
+<sup>1</sup> Die Dienststelle Personal <sup>3a</sup> betreut als Stabsstelle das Personalwesen des Kantons.
 
 <sup>2</sup> Sie wirkt im Rahmen ihrer Befugnisse auf die rechtsgleiche Anwendung des Personalrechts hin.
 
@@ -575,9 +581,7 @@ Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwick
 
 ## § 60 Rechtsnatur und Inhalt <a id="art-60"></a>
 
-<sup>1</sup> Die Ziele des Beurteilungs- und Fördergesprächs sind:
-
-a.    die Fähigkeiten der Angestellten zu erkennen und zu entwickeln,
+<sup>1</sup> Die Ziele des Beurteilungs- und Fördergesprächs sind: a.    die Fähigkeiten der Angestellten zu erkennen und zu entwickeln,
 
 b.   die Leistungen der Angestellten festzustellen und zu fördern,
 
@@ -613,6 +617,8 @@ d.   die guten Leistungen anzuerkennen.
 
 Der Kanton stellt im Rahmen der verfügbaren Kredite eine beschränkte Anzahl Arbeitsplätze für Personen zur Verfügung, die aus gesundheitlichen Gründen in ihrer Leistungsfähigkeit eingeschränkt sind.
 
+<sup>6.</sup> Vorsorgeeinrichtungen
+
 ## § 63 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge <a id="art-63"></a>
 
 <sup>1</sup> Die Luzerner Pensionskasse ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit. Ihr Sitz ist Luzern.
@@ -633,13 +639,13 @@ Der Kanton stellt im Rahmen der verfügbaren Kredite eine beschränkte Anzahl Ar
 
 IX. Verfahren, Zuständigkeit, Rechtsschutz
 
-1\. Verfahren
-
 ## § 65 Grundsatz <a id="art-65"></a>
 
 <sup>1</sup> Auf Verfahren, die durch personalrechtliche Entscheide zu erledigen sind, ist das Gesetz über die Verwaltungsrechtspflege <sup>6</sup>    anzuwenden.
 
 <sup>2</sup> Die Angestellten sind vor Erlass eines sie belastenden Entscheids, insbesondere bei Kündigung und Umgestaltung des Arbeitsverhältnisses, nach entsprechender schriftlicher Orientierung mündlich oder schriftlich anzuhören.
+
+<sup>2.</sup> Zuständigkeit
 
 ## § 66 Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung <a id="art-66"></a>
 
@@ -651,7 +657,7 @@ b.   die obersten Gerichtsbehörden für ihre Angestellten und für die Angestel
 
 c.    die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
 
-d.   die Schulpflege für die Lehrpersonen und die Fachpersonen der schulischen Dienste an den öffentlichen Schulen der Gemeinden, die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons und der kommunalen Berufsschulen.
+d.   die Schulpflege oder ein anderes von der Gemeinde bestimmtes Organ für die Lehrpersonen und die Fachpersonen der schulischen Dienste an den öffentlichen Schulen der Gemeinden, die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons. <sup>6a</sup>
 
 ## § 67 Zuständige Behörde für die übrigen personalrechtlichen Entscheide <a id="art-67"></a>
 
@@ -739,9 +745,9 @@ c.    Haftungsgesetz vom 13. September 1988 <sup>14</sup>   ,
 
 d.   Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>15</sup>   ,
 
-e.    Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 <sup>16</sup>   ,
+e.    Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 <sup>16</sup>
 
-f.    Besoldungsordnung für das Staatspersonal vom 29. November 1988 <sup>17</sup>   ,
+f.    Besoldungsordnung für das Staatspersonal vom 29. November 1988 <sup>17</sup>
 
 g.    Gemeindegesetz vom 9. Oktober 1962 <sup>18</sup>   ,
 
@@ -757,7 +763,9 @@ m.  Erziehungsgesetz vom 28. Oktober 1953 <sup>23</sup>   ,
 
 n.   Gesetz über den Feuerschutz vom 5. November 1957 <sup>24</sup>   ,
 
-o.   Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 1992 <sup>25</sup>   , p.   Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992
+o.   Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 1992 <sup>25</sup>   ,
+
+p.   Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992
 
 <sup>26</sup> ,
 
@@ -791,13 +799,15 @@ Für Verfahren, die bei Inkrafttreten dieses Gesetzes noch nicht durch rechtskr�
 
 Luzern, 26. Juni 2001
 
-Im Namen des Grossen Rates Der Präsident: Hans Walthert
+Im Namen des Grossen Rates
+
+Der Präsident: Hans Walthert
 
 Der Staatsschreiber: Viktor Baumeler * K 2001 1707 und G 2002 305; Abkürzung PG
 
 1 GR 2001 429
 
-2 SRL Nr. 800
+2 Fassung gemäss dem Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
 
 3 SRL Nr. 885
 
@@ -808,6 +818,8 @@ Der Staatsschreiber: Viktor Baumeler * K 2001 1707 und G 2002 305; Abkürzung PG
 5 SR 832.20
 
 6 SRL Nr. 40
+
+6a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 7 SR 151.1
 
@@ -841,9 +853,9 @@ Der Staatsschreiber: Viktor Baumeler * K 2001 1707 und G 2002 305; Abkürzung PG
 
 22 SRL Nr. 278
 
-23 SRL Nr. 400
+23 SRL Nr. 400 24 SRL Nr. 740
 
-24 SRL Nr. 740 25 SRL Nr. 880
+25 SRL Nr. 880
 
 26 SRL Nr. 882
 
@@ -851,6 +863,10 @@ Der Staatsschreiber: Viktor Baumeler * K 2001 1707 und G 2002 305; Abkürzung PG
 
 28 Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das Staatspersonal (inkl. Lehrpersonen der Schulen im Gesundheitswesen und im landwirtschaftlichen Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2003 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2003 (K 2002 2587).
 
-29 Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239).
+29 Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239). Tabelle der Änderungen des Gesetzes über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 2001 (G 2002 305)
 
-1\. Arbeitszeit und Weiterbildung
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Änderung | 11. 3. 06 | K 2006 2129 | G 2007 95 | § 1 | geändert |
+| 2.  Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | § 66 | geändert |

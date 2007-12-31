@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [2](2%20B%C3%BCrgerrechtsgesetz%20%28KB%C3%BCG%29.md) | Bürgerrechtsgesetz | KBüG | 2005-01-01 | 2007-01-01 |
-| [3](3%20Verordnung%20zum%20B%C3%BCrgerrechtsgesetz%20%28KB%C3%BCV%29.md) | Verordnung zum Bürgerrechtsgesetz | KBüV | 2003-07-01 | 2007-01-01 |
+| [2](2%20B%C3%BCrgerrechtsgesetz%20%28KB%C3%BCG%29.md) | Bürgerrechtsgesetz | KBüG | 2005-01-01 | 2008-01-01 |
+| [3](3%20Verordnung%20zum%20B%C3%BCrgerrechtsgesetz%20%28KB%C3%BCV%29.md) | Verordnung zum Bürgerrechtsgesetz | KBüV | 2003-07-01 | 2008-01-01 |

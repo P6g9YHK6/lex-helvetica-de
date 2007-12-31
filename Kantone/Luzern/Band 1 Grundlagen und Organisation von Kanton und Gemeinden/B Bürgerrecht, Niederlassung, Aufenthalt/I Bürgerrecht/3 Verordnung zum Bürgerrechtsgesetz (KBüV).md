@@ -4,7 +4,7 @@ nr: "3"
 title: "Verordnung zum Bürgerrechtsgesetz"
 short: "KBüV"
 link: "https://srl.lu.ch/app/de/texts_of_law/3"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1995-05-09"
 in_force_since: "2003-07-01"
@@ -27,7 +27,9 @@ I. Kantons- und Gemeindebürgerrecht
 
 1\. Allgemeines
 
-## § 1 <sup>4</sup> <a id="art-1"></a>
+## § 1 <sup>4</sup> Zuständigkeit <a id="art-1"></a>
+
+Sofern das Bürgerrechtsgesetz oder diese Verordnung und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für das Bürgerrechtswesen zuständige Stelle der Gemeinde der Gemeinderat.
 
 ## § 2 Gesuchsunterlagen <a id="art-2"></a>
 
@@ -35,33 +37,35 @@ I. Kantons- und Gemeindebürgerrecht
 
 <sup>2</sup> Für Gesuchsteller und Gesuchstellerinnen der gleichen Familie genügt ein einziger Familienausweis. <sup>5</sup>
 
-<sup>3</sup> Die Behörde kann die Unterlagen auch selber einfordern. Sie verrechnet den Gesuchstellenden die dadurch entstehenden Kosten.
+<sup>3</sup> Die Gemeinde kann die Unterlagen auch selber einfordern. Sie verrechnet den Gesuchstellenden die dadurch entstehenden Kosten. <sup>5a</sup>
 
-## § 3 Abklärungen <a id="art-3"></a>
+## § 3 <sup>5b</sup> Abklärungen <a id="art-3"></a>
 
-<sup>1</sup> Der Bürger- oder der Gemeinderat lässt bei ausländischen Gesuchstellern und Gesuchstellerinnen nach den Weisungen des Justiz- und Sicherheitsdepartementes <sup>6</sup>    einen Einbürgerungsbericht erstellen.
+<sup>1</sup> Die Gemeinde lässt bei ausländischen Gesuchstellern und Gesuchstellerinnen nach den Weisungen des Justiz- und Sicherheitsdepartementes einen Einbürgerungsbericht erstellen.
 
-<sup>2</sup> Er kann weitere Unterlagen einfordern und Abklärungen treffen, um festzustellen, ob die Voraussetzungen für die Einbürgerung erfüllt sind.
+<sup>2</sup> Sie kann weitere Unterlagen einfordern und Abklärungen treffen, um festzustellen, ob die Voraussetzungen für die Einbürgerung erfüllt sind.
 
 ## § 4 Ausländische Gesuchsteller <a id="art-4"></a>
 
-<sup>1</sup> Die Gesuche von ausländischen Gesuchstellern und Gesuchstellerinnen sind dem Justiz- und Sicherheitsdepartement unverzüglich zur Kenntnis zu bringen.
+<sup>1</sup> Die Gesuche von ausländischen Gesuchstellern und Gesuchstellerinnen sind dem Justiz- und Sicherheitsdepartement <sup>6</sup>    unverzüglich zur Kenntnis zu bringen.
 
-<sup>2</sup> Ausländer und Ausländerinnen, denen das Gemeindebürgerrecht zugesichert wurde, sind darauf hinzuweisen, dass die Einbürgerung erst rechtsgültig wird, wenn die eidgenössische Einbürgerungsbewilligung vorliegt und das Justiz- und Sicherheitsdepartement das Kantonsbürgerrecht erteilt hat.
+<sup>2</sup> Ausländer und Ausländerinnen, denen das Gemeindebürgerrecht zugesichert wurde, sind darauf hinzuweisen, dass die Einbürgerung erst rechtsgültig wird, wenn die eidgenössische Einbürgerungsbewilligung vorliegt und das Justiz- und Sicherheitsdepartement <sup>6</sup>    das Kantonsbürgerrecht erteilt hat.
 
-<sup>3</sup> Der Entscheid über die Zusicherung des Gemeindebürgerrechts ist dem Justiz- und Sicherheitsdepartement mit allen Gesuchsunterlagen zuzustellen.
+<sup>3</sup> Der Entscheid über die Zusicherung des Gemeindebürgerrechts ist dem Justiz- und Sicherheitsdepartement
+
+<sup>6</sup> mit allen Gesuchsunterlagen zuzustellen.
 
 <sup>2.</sup> Mitteilungen
 
 ## § 5 <sup>7</sup> Mitteilung an die Zivilstandsämter <a id="art-5"></a>
 
-<sup>1</sup> Nachdem die Änderung im Bürgerrecht für Schweizerinnen und Schweizer rechtskräftig geworden ist, teilt die in der Gemeinde zuständige Behörde dies dem Zivilstandsamt nach § 4a der Verordnung über das Zivilstandswesen vom 25. September 2001 <sup>8</sup>    mit.
+<sup>1</sup> Nachdem die Änderung im Bürgerrecht für Schweizerinnen und Schweizer rechtskräftig geworden ist, teilt die in der Gemeinde zuständige Stelle dies dem Zivilstandsamt nach § 4a der Verordnung über das Zivilstandswesen vom 25. September 2001 <sup>8</sup>    mit. <sup>8a</sup>
 
 <sup>2</sup> Bei ausländischen Gesuchstellerinnen und Gesuchstellern macht das Justiz- und Sicherheitsdepartement die Mitteilung gemäss Absatz 1.
 
 ## § 6 <sup>9</sup> Mitteilung an den Sektionschef <a id="art-6"></a>
 
-Die Gemeindekanzlei der Heimatgemeinde meldet Bürgerrechtsveränderungen dem Sektionschef, wenn Personen im dienstpflichtigen Alter betroffen sind.
+Die Heimatgemeinde meldet Bürgerrechtsveränderungen dem Sektionschef, wenn Personen im dienstpflichtigen Alter betroffen sind.
 
 §§ 7 <sup>und</sup> 8 <sup>10</sup>
 
@@ -69,7 +73,7 @@ Die Gemeindekanzlei der Heimatgemeinde meldet Bürgerrechtsveränderungen dem Se
 
 ## § 9 Einbürgerung in einer luzernischen Gemeinde <a id="art-9"></a>
 
-<sup>1</sup> Sind die Gesuchsteller oder die Gesuchstellerinnen vor der Einbürgerung in mehr als einer Gemeinde Bürger, teilt ihnen die Behörde vor dem Einbürgerungsentscheid mit, dass jede Person höchstens zwei Bürgerrechte haben kann.
+<sup>1</sup> Sind die Gesuchsteller oder die Gesuchstellerinnen vor der Einbürgerung in mehr als einer Gemeinde Bürger, teilt ihnen die Gemeinde vor dem Einbürgerungsentscheid mit, dass jede Person höchstens zwei Bürgerrechte haben kann. <sup>11a</sup>
 
 <sup>2</sup> Sie gibt ihnen zugleich Gelegenheit, innert 30 Tagen den Nachweis zu erbringen, dass sie den Verzicht auf die überzähligen Bürgerrechte erklärt haben, und macht sie auf die Konsequenzen gemäss den §§ 16 und 20 des Bürgerrechtsgesetzes aufmerksam.
 
@@ -141,7 +145,9 @@ IV. Schlussbestimmung
 
 ## § 22 Inkrafttreten <a id="art-22"></a>
 
-Die Verordnung tritt am 1. Juni 1995 in Kraft. Sie ist zu veröffentlichen. Luzern, 9. Mai 1995
+Die Verordnung tritt am 1. Juni 1995 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 9. Mai 1995
 
 Im Namen des Regierungsrates
 
@@ -157,21 +163,29 @@ Anhang <sup>16</sup> * G 1995 147
 
 3 Fassung des Ingresses gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
 
-4 Aufgehoben durch Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
+4 Der am 19. Dezember 2006 aufgehobene § 1 wurde durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445), wieder eingefügt.
 
 5 Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
 
-6 Departementsbezeichnung in den §§ 3, 4 und 21 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+5a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+5b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+6 Departementsbezeichnung in den §§ 4 und 21 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
 7 Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
 
 8 SRL Nr. 201
 
-9 Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
+8a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+9 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 10 Aufgehoben durch Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
 
 11 Fassung gemäss Änderung vom 23. Januar 1998, in Kraft seit dem 1. März 1998 (G 1998 43).
+
+11a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 12 Gemäss Änderung vom 23. Januar 1998, in Kraft seit dem 1. März 1998 (G 1998 43), wurde ein neuer Absatz 3 eingefügt, der bisherige Absatz 3 wurde neu zu Absatz 4.
 
@@ -190,3 +204,8 @@ Anhang <sup>16</sup> * G 1995 147
 | 2.  Änderung | 19. 12. 06 | — | G 2006 466 | §§ 1, 7, 8, Titel vor § 12, | aufgehoben |
 
 §§ 12–17, Anhang Ingress, §§ 2, 5, 6 geändert
+
+| 3. | Änderung | 11. 12. 07 | — | G 2007 445 | §§ 2, 3, 5, 6, 9 | geändert |
+|---|---|---|---|---|---|---|
+
+## § 1 eingefügt <a id="art-1-2"></a>
