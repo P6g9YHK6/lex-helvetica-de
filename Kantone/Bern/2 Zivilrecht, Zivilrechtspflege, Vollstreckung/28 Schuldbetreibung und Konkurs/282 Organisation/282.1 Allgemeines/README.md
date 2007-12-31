@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [282.111](282.111%20Verordnung%20%C3%BCber%20die%20Einteilung%20der%20Schuldbetreibungs-%20und%20Konkursregionen%20in%20Weibelkreise.md) | Verordnung über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise |  | 2004-01-01 | 2007-01-01 |
+| [282.111](282.111%20Verordnung%20%C3%BCber%20die%20Einteilung%20der%20Schuldbetreibungs-%20und%20Konkursregionen%20in%20Weibelkreise.md) | Verordnung über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise |  | 2004-01-01 | 2008-01-01 |

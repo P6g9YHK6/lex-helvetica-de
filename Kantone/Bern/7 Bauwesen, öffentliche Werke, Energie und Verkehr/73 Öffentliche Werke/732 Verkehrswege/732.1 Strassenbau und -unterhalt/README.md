@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [732.11](732.11%20Strassengesetz%20%28SG%29.md) | Strassengesetz | SG | 2005-08-01 | 2007-01-01 |
+| [732.11](732.11%20Strassengesetz%20%28SG%29.md) | Strassengesetz | SG | 2005-08-01 | 2008-01-01 |
 | [732.120.1](732.120.1%20Verordnung%20%C3%BCber%20die%20Delegation%20der%20Ausgabenbefugnis%20f%C3%BCr%20die%20Projektierung%20von%20Strassenbauten.md) | Verordnung über die Delegation der Ausgabenbefugnis für die Projektierung von Strassenbauten |  | 1996-01-01 | 1996-01-01 |
 | [732.123.31](732.123.31%20Verordnung%20%C3%BCber%20die%20Offenhaltung%20der%20Versorgungsrouten%20f%C3%BCr%20Ausnahmetransporte.md) | Verordnung über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte |  | 1993-01-01 | 1993-01-01 |
 | [732.123.42](732.123.42%20Strassenfinanzierungsdekret%20%28SFD%29.md) | Strassenfinanzierungsdekret | SFD | 2006-01-01 | 2006-01-01 |
