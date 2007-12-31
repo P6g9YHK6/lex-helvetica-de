@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.2.1](412.2.1%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20--%20433.1%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule --> 433.1 | PHG | 2003-01-01 | 2003-01-01 |
+| [412.2.1](412.2.1%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20--%20433.1%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule --> 433.1 | PHG | 2003-01-01 | 2008-01-01 |
 | [412.2.12](412.2.12%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Beitr%C3%A4ge%20von%20Studierenden%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Freiburg%E2%80%A6.md) | Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg --> 433.12 |  | 2005-06-01 | 2006-09-01 |
 | [412.2.13](412.2.13%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20die%20Grundausbildung%20der%20P%C3%A4dagogischen%20Hochschule%20Freiburg%20--%20433.13.md) | Verordnung über die Aufnahme in die Grundausbildung der Pädagogischen Hochschule Freiburg --> 433.13 |  | 2006-03-13 | 2006-03-13 |
 | [412.2.14](412.2.14%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Freiburg%E2%80%A6.md) | Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2015/16 --> 433.14 |  | 2006-03-13 | 2007-02-15 |
