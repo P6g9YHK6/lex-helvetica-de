@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [172.211](172.211%20Vollzugsverordnung%20zum%20Steuergesetz%20%28VVStG%29.md) | Vollzugsverordnung zum Steuergesetz | VVStG | 2005-01-01 | 2007-01-01 |
 | [172.212](172.212%20Steuerbezugsverordnung%20%28BezV%29.md) | Steuerbezugsverordnung | BezV | 2005-01-01 | 2007-01-01 |
 | [172.213](172.213%20Grundst%C3%BCckgewinnsteuerverordnung%20%28GGStV%29.md) | Grundstückgewinnsteuerverordnung | GGStV | 2001-01-01 | 2006-03-01 |
+| [172.217](172.217%20Verordnung%20%C3%BCber%20die%20vorl%C3%A4ufige%20Regelung%20der%20Besteuerung%20kleiner%20Arbeitsentgelte%20%28%C3%9CbeVBkA%29.md) | Verordnung über die vorläufige Regelung der Besteuerung kleiner Arbeitsentgelte | ÜbeVBkA | 2008-01-01 | 2008-01-01 |
 | [172.218](172.218%20Verordnung%20%C3%BCber%20die%20vorl%C3%A4ufige%20prozentuale%20Anpassung%20der%20Verm%C3%B6genssteuerwerte%E2%80%A6%20%28%C3%9CbeVNL%29.md) | Verordnung über die vorläufige prozentuale Anpassung der Vermögenssteuerwerte nichtlandwirtschaftlicher Grundstücke | ÜbeVNL | 2005-09-02 | 2005-09-02 |
 | [172.219](172.219%20Verordnung%20%C3%BCber%20den%20Wechsel%20der%20zeitlichen%20Bemessung%20bei%20nat%C3%BCrlichen%E2%80%A6%20%28%C3%9Cbergangsverordnung%3B%20%C3%9CbeV%29.md) | Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen Personen | Übergangsverordnung; ÜbeV | 2001-01-01 | 2001-01-01 |
 | [172.220](172.220%20Gesetz%20%C3%BCber%20die%20steueramtliche%20Sch%C3%A4tzung%20landwirtschaftlicher%20Grundst%C3%BCcke%20und%20Gewerbe%20%28LSch%C3%A4tzG%29.md) | Gesetz über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe | LSchätzG | 2004-07-01 | 2004-07-01 |
