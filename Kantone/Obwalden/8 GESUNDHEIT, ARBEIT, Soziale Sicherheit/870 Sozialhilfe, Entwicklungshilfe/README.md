@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [870.41](870.41%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20einen%20Betriebsbeitrag%20an%20Pro%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über einen Betriebsbeitrag an Pro Infirmis |  | 1994-12-22 | 1994-12-22 ([OW OGS 1995, 054 - LB XXIII, 308](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1451/pdf_file)) |
 | [870.511](870.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20f%C3%BCrsorgerische%20Freiheitsentziehung.md) | Ausführungsbestimmungen über die fürsorgerische Freiheitsentziehung |  | 1985-01-01 | 2007-08-01 |
 | [870.61](870.61%20Kantonsratsbeschluss%20%C3%BCber%20den%20Leistungsvertrag%20mit%20dem%20Hilfsverein%20f%C3%BCr%20Psychischkranke%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über den Leistungsvertrag mit dem Hilfsverein für Psychischkranke des Kantons Luzern |  | 2002-04-18 | 2002-04-18 ([OW OGS 2002, 010 - ABl 2002, 492](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/410/pdf_file)) |
+| [870.7](870.7%20Gesetz%20%C3%BCber%20die%20familienerg%C3%A4nzende%20Kinderbetreuung.md) | Gesetz über die familienergänzende Kinderbetreuung |  | 2008-01-01 | 2008-01-01 ([OW OGS 2007, 073 - ABl 2007, 1969](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1006/pdf_file)) |
