@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37a"
 title: "Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37a"
-version_date: "2003-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2012-12-04"
 in_force_since: "2003-07-01"
@@ -16,7 +16,7 @@ vom 6. Mai 2003<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 3 der Organisationsverordnung vom 22. August 1995 <sup>1</sup>  ,
+gestützt auf § 3 der Organisationsverordnung vom 22. August 1995 <sup>1</sup>   ,
 
 auf Antrag der Staatskanzlei,
 
@@ -24,7 +24,7 @@ beschliesst:
 
 ## § 1 Zuordnung <a id="art-1"></a>
 
-Die selbständigen Anstalten und Körperschaften des öffentlichen und des privaten Rechts werden gemäss § 3 Absatz 1 der Organisationsverordnung <sup>2</sup>   den Departementen zur Erledigung der administrativen Geschäfte und zur Wahrnehmung der überdies in der Rechtsordnung vorgesehenen Aufgaben wie folgt zugeordnet:
+Die selbständigen Anstalten und Körperschaften des öffentlichen und des privaten Rechts werden gemäss § 3 Absatz 1 der Organisationsverordnung <sup>2</sup>    den Departementen zur Erledigung der administrativen Geschäfte und zur Wahrnehmung der überdies in der Rechtsordnung vorgesehenen Aufgaben wie folgt zugeordnet:
 
 a.    Bau-, Umwelt- und Wirtschaftsdepartement
 
@@ -42,23 +42,29 @@ c.    Finanzdepartement
 
 2\.   Luzerner Pensionskasse
 
+3\.   Lustat Statistik Luzern <sup>3</sup>
+
 d.   Gesundheits- und Sozialdepartement
 
-1\.   Ausgleichskasse Luzern
+1\.   Luzerner Kantonsspital
 
-2\.   Familienausgleichskasse des Kantons Luzern
+2\.   Luzerner Psychiatrie
 
-3\.   Luzerner Familienausgleichskasse für Selbständigerwerbende
+3\.   Ausgleichskasse Luzern
 
-4\.   IV-Stelle Luzern
+4\.   Familienausgleichskasse des Kantons Luzern 5.   Luzerner Familienausgleichskasse für Selbständigerwerbende
 
-e.    Justiz- und Sicherheitsdepartement 1.   Gebäudeversicherung des Kantons Luzern
+6\.   IV-Stelle Luzern <sup>4</sup>
+
+e.    Justiz- und Sicherheitsdepartement
+
+1\.   Gebäudeversicherung des Kantons Luzern
 
 2\.   Stiftung Jugenddorf St. Georg, Bad Knutwil
 
 ## § 2 Aufhebung eines Erlasses <a id="art-2"></a>
 
-Der Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen vom 14. August 2000 <sup>3</sup>   wird aufgehoben.
+Der Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen vom 14. August 2000 <sup>5</sup>    wird aufgehoben.
 
 ## § 3 Inkrafttreten <a id="art-3"></a>
 
@@ -76,4 +82,16 @@ Staatsschreiber: Viktor Baumeler * G 2003 135
 
 2 SRL Nr. 36
 
-3 G 2000 288 (SRL Nr. 37a)
+3 Eingefügt durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208).
+
+4 Fassung gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 182).
+
+5 G 2000 288 (SRL Nr. 37a) Tabelle der Änderungen des Beschlusses über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen vom 6. Mai 2003 (G 2003 135)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Änderung | 5. 6. 07 | — | G 2007 182 | § 1 | geändert |
+| 2.  Verordnung über | 15. 6. 07 | — | G 2007 208 | § 1 | geändert |
+
+die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle
