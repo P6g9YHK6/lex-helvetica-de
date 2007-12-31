@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [843](843%20Kantonale%20Lebensmittelverordnung%20%28KLMV%29.md) | Kantonale Lebensmittelverordnung | KLMV | 2000-01-01 | 2008-01-01 ([LU 2007-12](https://srl.lu.ch/api/de/change_documents/file_dictionaries/787/pdf_file)) |
-| [844](844%20Kantonale%20Fleischhygieneverordnung.md) | Kantonale Fleischhygieneverordnung |  | 1996-07-01 | 2006-01-01 |
+| [844](844%20Kantonale%20Fleischhygieneverordnung.md) | Kantonale Fleischhygieneverordnung |  | 1996-07-01 | 2008-01-01 ([LU 2007-13](https://srl.lu.ch/api/de/change_documents/file_dictionaries/788/pdf_file)) |
