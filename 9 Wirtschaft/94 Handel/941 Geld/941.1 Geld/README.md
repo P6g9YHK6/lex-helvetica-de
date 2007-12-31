@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [941.103.1](941.103.1%20Tarif%20f%C3%BCr%20ausser%20Kurs%20gesetzte%20M%C3%BCnzen.md) | Tarif vom 7. April 2006 für ausser Kurs gesetzte Münzen |  | 2007-01-01 | 2007-01-01 ([AS 2006 1797](https://fedlex.data.admin.ch/eli/oc/2006/282)) |
 | [941.103.2](941.103.2%20Verordnung%20%C3%BCber%20die%20Ausserkurssetzung%20von%20Umlaufm%C3%BCnzen.md) | Verordnung vom 26. November 2003 über die Ausserkurssetzung von Umlaufmünzen |  | 2004-01-01 | 2004-01-01 ([AS 2003 4401](https://fedlex.data.admin.ch/eli/oc/2003/659)) |
 | [941.103.3](941.103.3%20Verordnung%20%C3%BCber%20die%20Ausserkurssetzung%20der%20Einrappenst%C3%BCcke.md) | Verordnung vom 12. April 2006 über die Ausserkurssetzung der Einrappenstücke |  | 2007-01-01 | 2007-01-01 ([AS 2006 1799](https://fedlex.data.admin.ch/eli/oc/2006/283)) |
+| [941.11](941.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Begutachtung%20von%20schweizerischen%20M%C3%BCnzen%20durch%E2%80%A6.md) | Verordnung vom 28. Oktober 1992 über die Gebühren für die Begutachtung von schweizerischen Münzen durch die eidgenössische Finanzverwaltung |  | 1993-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [941.13](941.13%20Bundesgesetz%20%C3%BCber%20die%20internationale%20W%C3%A4hrungshilfe%20%28W%C3%A4hrungshilfegesetz%2C%20WHG%29.md) | Bundesgesetz vom 19. März 2004 über die internationale Währungshilfe (Währungshilfegesetz, WHG) | WHG | 2004-10-01 | 2004-10-01 ([AS 2004 4177](https://fedlex.data.admin.ch/eli/oc/2004/625)) |
 | [941.15](941.15%20Bundesbeschluss%20%C3%BCber%20den%20Beitritt%20zu%20den%20Allgemeinen%20Kreditvereinbarungen%20des%20Internationalen%E2%80%A6.md) | Bundesbeschluss vom 14. Dezember 1983 über den Beitritt zu den Allgemeinen Kreditvereinbarungen des Internationalen Währungsfonds |  | 1983-12-14 | 1983-12-14 ([AS 1984 845](https://fedlex.data.admin.ch/eli/oc/1984/845_845_845)) |
