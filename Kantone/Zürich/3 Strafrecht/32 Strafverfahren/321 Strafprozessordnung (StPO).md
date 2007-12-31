@@ -4,13 +4,13 @@ nr: "321"
 title: "Strafprozessordnung"
 short: "StPO"
 link: "https://www.lexfind.ch/fe/de/tol/23098"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Gesetz betreffend den Strafprozess (Strafprozessordnung)
+# Strafprozessordnung (StPO)<sup>50</sup>
 
 (vom 4. Mai 1919)[^preamble-1][^preamble-2]
 
@@ -65,7 +65,7 @@ Vertreter oder Beistand einer Partei kann jede handlungsfähige Person sein. Vor
 
 <sup>7</sup> Im Verfahren wegen einer Straftat, durch welche das Opfer in seiner körperlichen, sexuellen oder psychischen Integrität unmittelbar beeinträchtigt worden ist, kann es sich durch eine Vertrauensperson begleiten lassen, wenn es als Zeuge oder Auskunftsperson befragt wird. Betrifft das Verfahren eine Straftat gegen die sexuelle Integrität, so ist das Opfer auf sein Begehren hin durch eine Person gleichen Geschlechts einzuvernehmen.
 
-§ 10 a.<sup>26</sup>    Der Ehegatte des Opfers im Sinne von Art. 2 des Opferhilfegesetzes[^art_10-1], dessen Kinder und Eltern sowie andere ihm in ähnlicher Weise nahestehende Personen haben die gleichen Verfahrensrechte wie das Opfer, soweit sie Zivilansprüche gegenüber dem Angeschuldigten geltend machen.
+§ 10 a.<sup>50</sup>    Der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner des Opfers im Sinne von Art. 2 des Opferhilfegesetzes[^art_10-1], dessen Kinder und Eltern sowie andere ihm in ähnlicher Weise nahestehenden Personen haben die gleichen Verfahrensrechte wie das Opfer, soweit sie Zivilansprüche gegenüber dem Angeschuldigten geltend machen.
 
 [^art_10-1]: SR 312.5.
 
@@ -899,13 +899,15 @@ Ist ein Gutachten unvollständig, ungenau oder undeutlich oder weichen die Sachv
 
 Zum Zeugnis vor der Untersuchungsbehörde ist mit Vorbehalt der gesetzlichen Ausnahmen jedermann, auch der Geschädigte, verpflichtet.
 
-#### § 129. <a id="art-129"></a>
+#### § 129.<sup>50</sup> <a id="art-129"></a>
 
 Das Zeugnis können verweigern:
 
-<sup>1.</sup> die Bluts-, Adoptiv- und Stiefverwandten und die Verschwägerten des Angeschuldigten in auf- und absteigender Linie, seine Brüder und Schwestern, seine Schwäger und Schwägerinnen;
+<sup>1.</sup> die Bluts-, Adoptiv-, Partnerschafts- und Stiefverwandten und die Verschwägerten des Angeschuldigten in auf- und absteigender Linie, seine Brüder und Schwestern, seine Schwäger und Schwägerinnen;
 
-<sup>2.</sup> der Ehegatte des Angeschuldigten; der geschiedene Ehegatte, sofern sich das Zeugnis auf die Zeit vor der Scheidung bezieht; 3.<sup>40</sup> die Lebenspartnerin oder der Lebenspartner des Angeschuldigten, sofern die beiden seit mindestens einem Jahr in einem gemeinsamen Haushalt leben; im Falle der Beendigung des gemeinsamen Haushaltes, sofern sich das Zeugnis auf die Zeit vor der Beendigung bezieht.
+<sup>2.</sup> der Ehegatte, der eingetragene Partner des Angeschuldigten; im Falle der Scheidung der Ehe oder der gerichtlichen Auflösung der eingetragenen Partnerschaft, sofern sich das Zeugnis auf die Zeit vor der Scheidung oder der Auflösung bezieht;
+
+<sup>3.</sup> die Person, die mit dem Angeschuldigten seit mindestens einem Jahr in faktischer Lebensgemeinschaft mit gemeinsamem Haushalt lebt; im Falle der Beendigung der faktischen Lebensgemeinschaft, sofern sich das Zeugnis auf die Zeit vor der Beendigung bezieht.
 
 #### § 130. <a id="art-130"></a>
 
@@ -1326,7 +1328,7 @@ Unter den in § 43 angeführten Umständen sind einem freigesprochenen Angeklag
 
 <sup>1</sup> Geschädigte können Zivilansprüche gegen den Angeklagten entweder selbstständig auf dem Weg des Zivilprozesses oder durch schriftliches oder mündliches Begehren an das für den Entscheid über die Anklage zuständige Strafgericht geltend machen.
 
-<sup>2</sup> Bei Straftaten im Sinne von Art. 2 des Opferhilfegesetzes[^art_192-1] kommt dieses Recht auch dem Ehegatten des Opfers, dessen Kindern und Eltern sowie anderen Personen zu, die ihm in ähnlicher Weise nahestehen, soweit sie gegenüber dem Angeklagten eigene Zivilansprüche geltend machen.
+<sup>2</sup> Bei Straftaten im Sinne von Art. 2 des Opferhilfegesetzes[^art_192-1] kommt dieses Recht auch dem Ehegatten, der eingetragenen Partnerin oder dem eingetragenen Partner des Opfers, den Kindern und Eltern des Opfers sowie anderen Personen zu, die ihm in ähnlicher Weise nahe stehen, soweit sie gegenüber dem Angeklagten eigene Zivilansprüche geltend machen.<sup>50</sup>
 
 <sup>3</sup> Das Begehren gilt auch dann als beim Strafgericht eingereicht, wenn es spätestens fünf Tage vor der Hauptverhandlung beim Untersuchungsbeamten gestellt worden ist.
 
@@ -2433,7 +2435,7 @@ Die Anordnungen nach § 380 werden sinngemäss an die Dauer der Strafen und Sch
 
 <sup>2.</sup> eine Schutzmassnahme nach Art. 12–14 JStG<sup>30</sup> anordnen will.
 
-<sup>3</sup> Für die Beurteilung von Zivilansprüchen des Geschädigten findet § 317 Abs. 3* Anwendung.
+<sup>3</sup> Für die Beurteilung von Zivilansprüchen des Geschädigten findet § 317 Abs. 5 Anwendung.<sup>52</sup>
 
 <sup>4</sup> Die Erziehungsverfügung wird dem Angeschuldigten, der Jugendstaatsanwaltschaft, den gesetzlichen Vertretern und dem Opfer gemäss Art. 2 Abs. 1 des Opferhilfegesetzes[^art_384-5] schriftlich mitgeteilt. Die weiteren Geschädigten erhalten das Dispositiv und auf Verlangen die Begründung bezüglich ihrer zivilrechtlichen Ansprüche. Für Strafverfügungen des Jugendanwalts gilt diese Bestimmung sinngemäss.
 
@@ -2463,7 +2465,7 @@ In den übrigen Fällen erhebt der Jugendanwalt Anklage beim Jugendgericht.
 
 <sup>4</sup> Der Jugendanwalt ist zum Erscheinen verpflichtet.
 
-§ 386 a.<sup>41</sup>    Für die Beurteilung von Zivilansprüchen des Geschädigten findet § 317 Abs. 3* Anwendung.
+§ 386 a.<sup>52</sup>    Für die Beurteilung von Zivilansprüchen des Geschädigten findet § 317 Abs. 5 Anwendung.
 
 #### § 387. <a id="art-387"></a>
 
@@ -2700,9 +2702,13 @@ Das Berufungsgericht kann ein schriftliches Verfahren durchführen, wenn in erst
 
 3\. die Verfahrensbeteiligten auf ein mündliches Verfahren verzichten.
 
-#### § 422.<sup>44</sup> <a id="art-422"></a>
+#### § 422. <a id="art-422"></a>
 
-Lautet das angefochtene Urteil auf eine Freiheitsstrafe von mehr als zwölf Monaten, eine stationäre therapeutische Massnahme (Art. 59–61 StGB[^art_422-1]), oder eine Verwahrung (Art. 64 StGB[^art_422-2]) oder will die Staatsanwaltschaft eine solche Anordnung beantragen, so hat ihre Vertretung vor dem Gericht zu erscheinen.
+Lautet das angefochtene Urteil auf eine Freiheitsstrafe von mehr als zwölf Monaten, eine stationäre therapeutische Massnahme (Art. 59–61 StGB[^art_422-1]), oder eine Verwahrung (Art. 64 StGB[^art_422-2]) oder will die Staatsanwaltschaft eine solche Anordnung beantragen, so hat ihre Vertretung vor dem Gericht zu erscheinen.<sup>44</sup>
+
+<sup>2</sup> Beantragt die Staatsanwaltschaft lediglich die Bestätigung des vorinstanzlichen Urteils, ist ihre Vertretung zum Erscheinen an der Berufungsverhandlung nur verpflichtet, wenn das Gericht dies anordnet.<sup>51</sup>
+
+<sup>3</sup> Nimmt die Staatsanwaltschaft an der Berufungsverhandlung nicht teil, stellt sie ihre Anträge schriftlich.<sup>51</sup>
 
 [^art_422-1]: SR 311.0.
 [^art_422-2]: SR 311.0.
@@ -2721,9 +2727,7 @@ Erscheint der Berufungskläger unentschuldigt nicht zur Verhandlung und ist sein
 
 3\. seine Verteidigungsrechte so beeinträchtigt wurden, dass der Mangel nicht geheilt werden kann.
 
-<sup>2</sup> In den übrigen Fällen ergeht ein neuer Entscheid.
-
-§§ 425–427.<sup>42</sup>
+<sup>2</sup> In den übrigen Fällen ergeht ein neuer Entscheid. §§ 425–427.<sup>42</sup>
 
 ### D. Nichtigkeitsbeschwerde (Kassation)
 
@@ -2757,16 +2761,15 @@ Die Nichtigkeitsbeschwerde an das Kassationsgericht ist zulässig gegen Urteile 
 
 <sup>6.</sup> wegen Verletzung materieller Gesetzesvorschriften.
 
-<sup>2</sup> In der Beschwerdeschrift ist jeder Nichtigkeitsgrund genau zu bezeichnen.
+<sup>2</sup> In der Beschwerdeschrift ist jeder Nichtigkeitsgrund genau zu bezeichnen. § 430 a.
 
-§ 430 a. § 430 b.    [^art_430-1] Die kantonale Nichtigkeitsbeschwerde ist nur zulässig, soweit gegen eine Entscheidung nicht die Nichtigkeitsbeschwerde an den Kassationshof des Bundesgerichtes wegen Verletzung eidgenössischen Rechts gegeben ist (Bundesgesetz über die Bundesstrafrechtspflege[^art_430-2], Art. 268, 269 und 275 Abs. 1).*
+§ 430 b.    [^art_430-1] Die kantonale Nichtigkeitsbeschwerde ist nur zulässig, soweit gegen eine Entscheidung nicht die Beschwerde in Strafsachen an das Bundesgericht wegen Verletzung materiellen Gesetzes- oder Verordnungsrechts des Bundes gegeben ist.<sup>52</sup>
 
 <sup>2</sup> Wird Verletzung eidgenössischen und kantonalen Rechts geltend gemacht, so entscheidet die kantonale Kassationsinstanz nur soweit, als Verletzung kantonalen Rechts behauptet wird. Hängt jedoch die Frage der Verletzung kantonalen Rechts vom Entscheid über eine Vorfrage eidgenössischen Rechts ab, so prüft die kantonale Kassationsinstanz auch diese Frage.
 
 <sup>3</sup> Tritt die kantonale Kassationsinstanz auf eine Nichtigkeitsbeschwerde nicht ein, weil sie für die geltend gemachte Rüge das Bundesgericht für zuständig hält, und erklärt sich nachher das Bundesgericht als unzuständig, so hat die kantonale Kassationsinstanz auf Begehren des Nichtigkeitsklägers die Beschwerde materiell zu entscheiden. Das Begehren ist innert zehn Tagen nach Zustellung des bundesgerichtlichen Entscheides bei der kantonalen Kassationsinstanz schriftlich zu stellen.
 
 [^art_430-1]: OS 31, 327 und GS II, 580.
-[^art_430-2]: SR 312.0.
 
 #### § 431.<sup>41</sup> <a id="art-431"></a>
 
@@ -2876,9 +2879,9 @@ Gegen ein rechtskräftiges Urteil, durch welches eine Strafe oder eine Massnahme
 
 Das Wiederaufnahmegesuch ist an keine Frist gebunden. Es kann auch nach Vollzug der Strafe oder Massnahme gestellt werden.
 
-#### § 451. <a id="art-451"></a>
+#### § 451.<sup>50</sup> <a id="art-451"></a>
 
-Ist der Verurteilte gestorben, so sind der überlebende Ehegatte und die in § 129 genannten Verwandten berechtigt, die Wiederaufnahme zu beantragen.
+Ist der Verurteilte gestorben, so sind der überlebende Ehegatte, die überlebende eingetragene Partnerin oder der überlebende eingetragene Partner und die in § 129 genannten Verwandten berechtigt, die Wiederaufnahme zu beantragen.
 
 #### § 452.<sup>26</sup> <a id="art-452"></a>
 
@@ -2954,7 +2957,9 @@ Beschlüsse über Begnadigungsgesuche werden nicht begründet.
 
 [^art_495-1]: SR 311.0.
 
-## XV. Abschnitt: Schluss- und Übergangsbestimmungen<sup>17</sup>
+## XV. Abschnitt: Schluss- und Übergangsbestimmungen[^xv_abschnitt_schluss_und_übergangsbestim-1]
+
+[^xv_abschnitt_schluss_und_übergangsbestim-1]: Vgl. OS 51, 874 f.
 
 ### § 510. <a id="art-510"></a>
 
@@ -2963,12 +2968,6 @@ Dieses Gesetz tritt am 1. Juli 1919 in Kraft.
 ### § 511. <a id="art-511"></a>
 
 Durch dieses Gesetz werden die widersprechenden Bestimmungen früherer Gesetze aufgehoben, insbesondere, soweit dies nicht bereits geschehen ist, das Gesetz betreffend die zürcherische Rechtspflege vom 2. Dezember 1874 und die Gesetze betreffend Änderungen einiger Bestimmungen desselben vom 13. Juni 1880 und 5. Mai 1889.
-
-<sup>15</sup> Heute Abs. 3.
-
-<sup>16</sup> Heute Verbrechen oder Vergehen.
-
-<sup>17</sup> Vgl. OS 51, 874 f.
 
 <sup>18</sup> Fassung gemäss Sozialhilfegesetz vom 14. Juni 1981 (OS 48, 197). In Kraft seit 1. Januar 1982 (OS 48, 264).
 
@@ -3033,3 +3032,9 @@ Durch dieses Gesetz werden die widersprechenden Bestimmungen früherer Gesetze a
 <sup>48</sup> Aufgehoben durch G über Änderungen im Strafverfahren vom 19. Juni 2006 (OS 61, 421; ABl 2005, 1036). In Kraft seit 1. Januar 2007.
 
 <sup>49</sup> Eingefügt durch G vom 12. Februar 2007 (OS 62, 144; ABl 2005, 1036). In Kraft seit 1. Juli 2007.
+
+<sup>50</sup> Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+
+<sup>51</sup> Eingefügt durch G über die Anpassung der Zivil- und Strafrechtspflege an das Bundesgerichtsgesetz vom 24. September 2007 (OS 62, 591; ABl 2007, 206). In Kraft seit 1. Januar 2008.
+
+<sup>52</sup> Fassung gemäss G über die Anpassung der Zivil- und Strafrechtspflege an das Bundesgerichtsgesetz vom 24. September 2007 (OS 62, 591; ABl 2007, 206). In Kraft seit 1. Januar 2008.
