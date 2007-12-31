@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IV B/51/1](IV%20B-51-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2001-01-01 | 2006-05-07 |
+| [IV B/51/1](IV%20B-51-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2001-01-01 | 2008-01-01 |
+| [IV B/51/2](IV%20B-51-2%20Verordnung%20%C3%BCber%20die%20Berufsbildung.md) | Verordnung über die Berufsbildung |  | 2008-01-01 | 2008-01-01 |
+| [IV B/51/3](IV%20B-51-3%20Verordnung%20%C3%BCber%20die%20Berufsfachschulen%20und%20den%20Vollzug%E2%80%A6%20%28Vollzugsverordnung%20Berufsbildung%29.md) | Verordnung über die Berufsfachschulen und den Vollzug in der Berufsbildung | Vollzugsverordnung Berufsbildung | 2008-01-01 | 2008-01-01 |
 | [IV B/51/4](IV%20B-51-4%20Schulordnung%20der%20Kantonalen%20Gewerblichen%20Berufsschule%20Ziegelbr%C3%BCcke%20%28Schulordnung%20GIBGL%2C%20SoGIBGL%29.md) | Schulordnung der Kantonalen Gewerblichen Berufsschule Ziegelbrücke | Schulordnung GIBGL, SoGIBGL | 2002-08-01 | 2006-05-07 |
 | [IV B/51/5](IV%20B-51-5%20Schulordnung%20der%20Berufsschule%20des%20Kaufm%C3%A4nnischen%20Vereins%20Glarus%20%28Schulordnung%20KBS%20Glarus%29.md) | Schulordnung der Berufsschule des Kaufmännischen Vereins Glarus | Schulordnung KBS Glarus | 2002-08-01 | 2002-08-01 |
 | [IV B/51/6](IV%20B-51-6%20Reglement%20f%C3%BCr%20die%20kantonalen%20Lehrabschluss-%20und%20Zwischenpr%C3%BCfungen.md) | Reglement für die kantonalen Lehrabschluss- und Zwischenprüfungen |  | 1989-03-28 | 2006-05-07 |
