@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [725.11](725.11%20Strassengesetz.md) | Strassengesetz |  | 2001-01-01 | 2001-01-01 |
+| [725.11](725.11%20Strassengesetz.md) | Strassengesetz |  | 2001-01-01 | 2008-01-01 ([SO GS 102, 185](https://bgs.so.ch/api/de/change_documents/file_dictionaries/509/pdf_file)) |
 | [725.112](725.112%20Verordnung%20%C3%BCber%20die%20Festsetzung%20der%20Beitr%C3%A4ge%E2%80%A6%20%28Kantonsstrassen-Beitragsverordnung%29.md) | Verordnung über die Festsetzung der Beiträge der Einwohnergemeinden an den Bau von Kantonsstrassen | Kantonsstrassen-Beitragsverordnung | 2003-01-01 | 2003-01-01 ([SO GS 97, 197](https://bgs.so.ch/api/de/change_documents/file_dictionaries/52/pdf_file)) |
 | [725.116.1](725.116.1%20Verordnung%20%C3%BCber%20Landumlegungen%20f%C3%BCr%20den%20Bau%20von%20National-%20und%20Kantonsstrassen.md) | Verordnung über Landumlegungen für den Bau von National- und Kantonsstrassen |  | 1967-07-28 | 1967-07-28 |
 | [725.118.1](725.118.1%20Suppl%C3%A9ment%20de%20Convention.md) | Supplément de Convention |  | 1782-08-15 | 1782-08-15 |
