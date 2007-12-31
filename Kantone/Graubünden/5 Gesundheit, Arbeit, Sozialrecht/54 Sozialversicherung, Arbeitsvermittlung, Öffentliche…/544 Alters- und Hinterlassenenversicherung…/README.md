@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,4 @@
 | [544.010](544.010%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters%E2%80%A6%20%28VVzEGzAHVG-IVG%29.md) | Vollziehungsverordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung | VVzEGzAHVG/IVG | 1995-01-01 | 1995-01-01 |
 | [544.050](544.050%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Sozialversicherungsanstalt%20des%20Kantons%20Graub%C3%BCnden.md) | Reglement über die Organisation der Sozialversicherungsanstalt des Kantons Graubünden |  | 1997-12-01 | 1997-12-01 |
 | [544.300](544.300%20Gesetz%20%C3%BCber%20kantonale%20Erg%C3%A4nzungsleistungen%20zur%20Alters%E2%80%A6%20%28Kantonales%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%29.md) | Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung | Kantonales Gesetz über Ergänzungsleistungen | 1991-08-15 | 1991-08-15 |
-| [544.310](544.310%20Vollziehungsverordnung%20zum%20kantonalen%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen.md) | Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen |  | 1999-01-01 | 2007-01-01 |
-| [544.320](544.320%20Ausf%C3%BChrungsbestimmungen%20zum%20kantonalen%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20%28ABzKELG%29.md) | Ausführungsbestimmungen zum kantonalen Gesetz über Ergänzungsleistungen | ABzKELG | 1971-01-01 | 2007-04-01 |
+| [544.320](544.320%20Ausf%C3%BChrungsbestimmungen%20zum%20kantonalen%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20%28ABzKELG%29.md) | Ausführungsbestimmungen zum kantonalen Gesetz über Ergänzungsleistungen | ABzKELG | 1971-01-01 | 2008-01-01 |

@@ -2,15 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [720.000](720.000%20Steuergesetz%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden.md) | Steuergesetz für den Kanton Graubünden |  | 2006-01-01 | 2007-01-01 |
+| [720.000](720.000%20Steuergesetz%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden.md) | Steuergesetz für den Kanton Graubünden |  | 2006-01-01 | 2008-01-01 |
 | [720.010](720.010%20Vollziehungsverordnung%20zum%20Steuergesetz%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden.md) | Vollziehungsverordnung zum Steuergesetz für den Kanton Graubünden |  | 2001-01-01 | 2007-01-01 |
-| [720.015](720.015%20Ausf%C3%BChrungsbestimmungen%20zur%20Steuergesetzgebung%20%28ABzStG%29.md) | Ausführungsbestimmungen zur Steuergesetzgebung | ABzStG | 2006-01-01 | 2007-01-01 |
+| [720.015](720.015%20Ausf%C3%BChrungsbestimmungen%20zur%20Steuergesetzgebung%20%28ABzStG%29.md) | Ausführungsbestimmungen zur Steuergesetzgebung | ABzStG | 2006-01-01 | 2008-01-01 |
 | [720.100](720.100%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Beitritt des Kantons Graubünden zum Konkordat über den Ausschluss von Steuerabkommen |  | 1963-05-28 | 1963-05-28 |
 | [720.110](720.110%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1963-05-28 | 1963-05-28 |
 | [720.200](720.200%20Gesetz%20%C3%BCber%20die%20Gemeinde-%20und%20Kirchensteuern%20%28GKStG%29.md) | Gesetz über die Gemeinde- und Kirchensteuern | GKStG | 2007-01-01 | 2007-01-01 |
@@ -27,6 +27,5 @@
 | [720.350](720.350%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20--%20730.200%20%28FAG%29.md) | Gesetz über den interkommunalen Finanzausgleich --> 730.200 | FAG | 1999-02-07 | 2007-01-01 |
 | [720.360](720.360%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20--%20730.210%20%28VVzFAG%29.md) | Vollziehungsverordnung zum Gesetz über den interkommunalen Finanzausgleich --> 730.210 | VVzFAG | 1999-06-13 | 2007-01-01 |
 | [720.370](720.370%20Ausf%C3%BChrungsbestimmungen%20zum%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20--%20730.220%20%28ABzFAG%29.md) | Ausführungsbestimmungen zum Gesetz über den interkommunalen Finanzausgleich --> 730.220 | ABzFAG | 2004-03-01 | 2007-01-01 |
-| [720.400](720.400%20Gesetz%20%C3%BCber%20die%20Erhebung%20einer%20Kultussteuer%20von%20den%20juristischen%20Personen.md) | Gesetz über die Erhebung einer Kultussteuer von den juristischen Personen |  | 2004-01-01 | 2004-01-01 |
 | [720.430](720.430%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer |  | 2001-01-01 | 2001-01-01 |
 | [720.550](720.550%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer |  | 2001-01-01 | 2007-01-01 |
