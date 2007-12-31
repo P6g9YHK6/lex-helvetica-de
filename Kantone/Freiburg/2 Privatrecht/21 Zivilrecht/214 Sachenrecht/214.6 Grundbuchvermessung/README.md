@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [214.6.1](214.6.1%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung%20%28AVG%29.md) | Gesetz über die amtliche Vermessung | AVG | 2004-02-01 | 2004-02-01 |
+| [214.6.1](214.6.1%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung%20%28AVG%29.md) | Gesetz über die amtliche Vermessung | AVG | 2004-02-01 | 2008-01-01 |
 | [214.6.11](214.6.11%20Reglement%20%C3%BCber%20die%20amtliche%20Vermessung%20%28AVR%29.md) | Reglement über die amtliche Vermessung | AVR | 2005-04-01 | 2007-03-01 |
 | [214.6.16](214.6.16%20Verordnung%20%C3%BCber%20den%20Tarif%20der%20Kosten%20f%C3%BCr%20die%20Katastererstellung%20der%20Geb%C3%A4ude.md) | Verordnung über den Tarif der Kosten für die Katastererstellung der Gebäude |  | 2005-05-01 | 2005-05-01 |
 | [214.6.17](214.6.17%20Verordnung%20%C3%BCber%20die%20Haftpflichtversicherung%20der%20amtlichen%20Geometer.md) | Verordnung über die Haftpflichtversicherung der amtlichen Geometer |  | 2004-04-01 | 2004-04-01 |
