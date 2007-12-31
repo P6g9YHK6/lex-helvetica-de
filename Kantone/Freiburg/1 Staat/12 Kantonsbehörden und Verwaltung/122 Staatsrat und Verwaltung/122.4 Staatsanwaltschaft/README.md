@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.4.1](122.4.1%20Gesetz%20%C3%BCber%20die%20Staatsanwaltschaft.md) | Gesetz über die Staatsanwaltschaft |  | 2003-01-01 | 2007-07-01 |
+| [122.4.1](122.4.1%20Gesetz%20%C3%BCber%20die%20Staatsanwaltschaft.md) | Gesetz über die Staatsanwaltschaft |  | 2003-01-01 | 2008-01-01 |
