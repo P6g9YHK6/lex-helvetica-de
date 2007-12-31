@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [872.100](872.100%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr%20im%20Kanton%20Graub%C3%BCnden%20%28G%C3%B6V%29.md) | Gesetz über den öffentlichen Verkehr im Kanton Graubünden | GöV | 1994-01-01 | 2008-01-01 |
-| [872.150](872.150%20Verordnung%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr%20im%20Kanton%20Graub%C3%BCnden%20%28V%C3%B6V%29.md) | Verordnung über den öffentlichen Verkehr im Kanton Graubünden | VöV | 2000-11-14 | 2007-01-01 |
+| [872.150](872.150%20Verordnung%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr%20im%20Kanton%20Graub%C3%BCnden%20%28V%C3%B6V%29.md) | Verordnung über den öffentlichen Verkehr im Kanton Graubünden | VöV | 2000-11-14 | 2008-01-01 |
