@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -61,13 +61,13 @@ Der Kantonsarzt oder die Kantonsärztin erfüllt die Aufgaben, die ihm oder ihr 
 
 ## § 7 <sup>Kantonstierarzt oder -tierärztin</sup> <a id="art-7"></a>
 
-<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin leitet das Kantonale Veterinäramt.
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin leitet den Veterinärdienst <sup>1a</sup>  .
 
 <sup>2</sup> Er oder sie erfüllt die Aufgaben, die ihm oder ihr durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder sie berät das Gesundheits- und Sozialdepartement.
 
 ## § 8 <sup>Kantonschemiker oder -chemikerin</sup> <a id="art-8"></a>
 
-<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin leitet das kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz.
+<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin leitet die Dienststelle Lebensmittelkontrolle und Verbraucherschutz <sup>1b</sup>  .
 
 <sup>2</sup> Er oder sie erfüllt die Aufgaben, die ihm oder ihr durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder sie berät das Gesundheits- und Sozialdepartement.
 
@@ -373,9 +373,11 @@ b. Obduktion und Organentnahme
 
 ## § 44 <a id="art-44"></a>
 
-<sup>1</sup> Die Gemeinden sorgen für eine angemessene Krankenpflege und Hilfe zu Hause (Spitex).
+<sup>1</sup> Die Gemeinden sorgen für eine angemessene Krankenpflege und Hilfe zu Hause (Spitex) sowie für einen angemessenen Mahlzeitendienst. <sup>3a</sup>
 
 <sup>2</sup> Sie können diese Aufgaben privaten oder öffentlich-rechtlichen Institutionen übertragen.
+
+<sup>3</sup> Die Gemeinden regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere nicht durch Vergütungen der betreuten Personen und der Versicherer gedeckt sind. <sup>3a</sup>
 
 V. Prävention und Gesundheitsförderung
 
@@ -389,9 +391,11 @@ V. Prävention und Gesundheitsförderung
 
 <sup>1</sup> Der Kanton und die Gemeinden betreiben Prävention und Gesundheitsförderung insbesondere in den Bereichen Bewegung, Ernährung und Sucht.
 
-<sup>2</sup> Der Kanton kann im Rahmen der Voranschlagskredite an Institutionen, die sich auf dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten. Staatsbeiträge können an die Bedingung geknüpft werden, dass auch die Gemeinden entsprechende Beiträge leisten.
+<sup>2</sup> Der Kanton kann im Rahmen der Voranschlagskredite an Institutionen, die sich auf dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten. <sup>3b</sup>
 
-<sup>3</sup> Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen.
+<sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes vom 24. Oktober 1989 <sup>3c</sup>  . <sup>3b</sup>
+
+<sup>4</sup> Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen. <sup>3b</sup>
 
 ## § 47 <sup>Rauchverbot</sup> <a id="art-47"></a>
 
@@ -453,7 +457,9 @@ VI. Massnahmen gegen übertragbare Krankheiten
 
 <sup>3</sup> Vorbehalten bleiben bundesrechtliche Vorschriften und Massnahmen.
 
-VII. Heilmittel 1. Allgemeines
+VII. Heilmittel
+
+1\. Allgemeines
 
 ## § 55 <sup>Begriff</sup> <a id="art-55"></a>
 
@@ -465,7 +471,9 @@ Als Heilmittel gelten die Arzneimittel, einschliesslich Blut und Blutprodukte, s
 
 <sup>2</sup> Für die Herstellung, das Inverkehrbringen und das Zulassungsverfahren, die Ein- und Ausfuhr und den Handel im Ausland, den Vertrieb, die Verschreibung und Abgabe, die Werbung und die Preisvergleiche, die klinischen Versuche mit Heilmitteln an Menschen sowie die Marktüberwachung und die Durchführung von Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 2000 <sup>4</sup>   sowie der Pharmakopöe.
 
-<sup>2.</sup> Versand- und Detailhandel
+<sup>3</sup> Im Zusammenhang mit der Ein- und Ausfuhr von Betäubungsmitteln durch kranke Reisende darf der Kantonsarzt oder die Kantonsärztin besonders schützenswerte Personendaten bearbeiten, soweit dies aufgrund internationaler Abkommen notwendig ist. <sup>4a</sup>
+
+2\. Versand- und Detailhandel
 
 ## § 57 <sup>Versandhandel</sup> <a id="art-57"></a>
 
@@ -483,7 +491,9 @@ a.    an eidgenössisch diplomierte Drogistinnen und Drogisten zur Abgabe aller 
 
 b.   an Personen, die Arzneimittel nach Formula magistralis, nach Formula officinalis oder nach eigener Formel gemäss Artikel 9 Absatz 2a, b und c des Heilmittelgesetzes herstellen.
 
-<sup>3</sup> Voraussetzungen und Umfang der Bewilligungen gemäss Absatz 2 richten sich nach der Heilmittelgesetzgebung des Bundes. VIII. Bestattungswesen
+<sup>3</sup> Voraussetzungen und Umfang der Bewilligungen gemäss Absatz 2 richten sich nach der Heilmittelgesetzgebung des Bundes.
+
+VIII. Bestattungswesen
 
 ## § 59 <a id="art-59"></a>
 
@@ -543,9 +553,7 @@ c. Gesetz über die Volksschulbildung vom 22. März 1999 <sup>9</sup>
 
 § 9 Absatz 2
 
-<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005 <sup>10</sup>  . Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
-
-d. Gesetz über die Gymnasialbildung vom 12. Februar 2001 <sup>11</sup>
+<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005 <sup>10</sup>  . Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen. d. Gesetz über die Gymnasialbildung vom 12. Februar 2001 <sup>11</sup>
 
 § 7 Absätze 1b und 2
 
@@ -577,11 +585,23 @@ Der Staatsschreiber: Viktor Baumeler * K 2005 2263 und G 2005 445
 
 1 GR 2005 1069
 
+1a Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Veterinäramt» durch «Veterinärdienst» ersetzt.
+
+1b Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+
 2 SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 3 SR 832.10
 
+3a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 1 neu gefasst sowie Absatz 3 eingefügt.
+
+3b Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4.
+
+3c SRL Nr. 892
+
 4 SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4a Eingefügt durch Änderung des Datenschutzgesetzes vom 18. Juni 2007 (G 2007 309), in Kraft seit dem 1. Januar 2008.
 
 5 G 1982 165 (SRL Nr. 800)
 
@@ -601,4 +621,15 @@ Der Staatsschreiber: Viktor Baumeler * K 2005 2263 und G 2005 445
 
 13 Der Regierungsrat setzte das Gesundheitsgesetz mit Beschluss vom 13. Dezember 2005 auf den 1. Januar 2006 in Kraft. Davon ausgenommen sind die §§ 13, 48 Absatz 2, 51, 52, 62 Absatz 1b sowie 63 Unterabsätze b bis d. Diese treten am 1. Januar 2008 in Kraft. Ebenfalls am 1. Januar 2008 tritt die Aufhebung von § 13 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 in Kraft (K 2005 3109).
 
-14 Die Referendumsfrist lief am 16. November 2005 unbenützt ab (K 2005 2833).
+14 Die Referendumsfrist lief am 16. November 2005 unbenützt ab (K 2005 2833). Tabelle der Änderungen des Gesundheitsgesetzes vom 13. September 2005 (G 2005 445)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Datenschutzgesetz, 18. 6. 07 | K 2007 1743 | G 2007 309 | § 56 | geändert |
+
+Änderung
+
+| 2. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | §§ 44, 46 | geändert |
+|---|---|---|---|---|---|---|

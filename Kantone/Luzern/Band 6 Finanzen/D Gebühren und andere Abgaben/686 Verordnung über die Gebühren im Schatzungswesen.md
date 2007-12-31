@@ -3,7 +3,7 @@ canton: "LU"
 nr: "686"
 title: "Verordnung über die Gebühren im Schatzungswesen"
 link: "https://www.lexfind.ch/fe/de/tol/11585"
-version_date: "2004-04-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 in_force_since: "2004-04-01"
 source_format: "pdf"
@@ -37,7 +37,7 @@ bis        Fr. 1 100 000.–                   Fr.     325.–
 
 über      Fr. 1 100 000.–                   0,3‰ des Katasterwertes,
 
-max.  Fr.  2 700.– <sup>5</sup>
+max.                        Fr.  2 700.– <sup>5</sup>
 
 <sup>2</sup> Die Gebühren gemäss Absatz 1 können im Einzelfall bei überdurchschnittlichem Arbeitsaufwand bis höchstens um 25% erhöht werden.
 
@@ -89,9 +89,9 @@ Die Gebühr für Verkehrswertschatzungen im Sinn von § 1 Ziffer 4 SchG <sup>17<
 
 <sup>1</sup> Bei Abweisungen von Einsprachen betragen die Spruchgebühren
 
-a.    für Katasterschatzungen Fr. 55.– bis Fr. 530.–, <sup>18</sup>
+a.    für Katasterschatzungen Fr. 55.– bis Fr. 530.–, <sup>18</sup> b.   für Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht <sup>19</sup>   die Hälfte der für die Ermittlung des Schatzungswertes zu entrichtenden Gebühr (§2), <sup>20</sup>
 
-b.   für Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht <sup>19</sup>   die Hälfte der für die Ermittlung des Schatzungswertes zu entrichtenden Gebühr (§2), <sup>20</sup> c.    für Schatzungen nach dem Schweizerischen Zivilgesetzbuch <sup>21</sup>   die Hälfte der für die Ermittlung des Anrechnungswertes zu entrichtenden Gebühr (§ 3), <sup>20</sup>
+c.    für Schatzungen nach dem Schweizerischen Zivilgesetzbuch <sup>21</sup>   die Hälfte der für die Ermittlung des Anrechnungswertes zu entrichtenden Gebühr (§ 3), <sup>20</sup>
 
 d.   für Verkehrswertschatzungen die Hälfte der für die Ermittlung des Verkehrswertes zu entrichtenden Gebühr (§ 3a) <sup>22</sup>  .
 
@@ -129,9 +129,11 @@ d.   schriftliche Auskünfte, Ausfertigungen und dergleichen Fr. 50.– pro Stun
 
 e.    schriftliche Auskünfte, Amtsberichte, Expertisen und dergleichen, die besondere Fachkenntnisse voraussetzen, Fr. 85.– bis Fr. 125.– pro Stunde <sup>26</sup>  .
 
-<sup>2</sup> Mündliche Auskünfte, die kein Nachschlagen in den Akten erfordern, sowie Akteneinsicht an den Eigentümer werden in der Regel gebührenfrei gewährt. § 9 <sup>27</sup>       <sup>Auskünfte der Gemeindekanzleien</sup>
+<sup>2</sup> Mündliche Auskünfte, die kein Nachschlagen in den Akten erfordern, sowie Akteneinsicht an den Eigentümer werden in der Regel gebührenfrei gewährt.
 
-Die Gebühren für Auskünfte der Gemeindekanzleien richten sich nach der Verordnung über den Gebührenbezug der Gemeinden vom 17. Juni 1994 <sup>28</sup>  .
+§9 <sup>27</sup>            <sup>Auskünfte der Gemeinden</sup>
+
+Die Gebühren für Auskünfte der Gemeinden richten sich nach der Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 2006 <sup>28</sup>  .
 
 IV. Schlussbestimmungen
 
@@ -211,7 +213,7 @@ In hängigen Verfahren, die vor dem 1. Januar 1996 angehoben wurden, richten sic
 
 25 Fassung gemäss Änderung vom 7. Dezember 1998, in Kraft seit dem 1. Januar 1999 (G 1998 491).
 
-26 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 427). 27 Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519).
+26 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 427). 27 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 28 SRL Nr. 687
 
@@ -241,3 +243,6 @@ In hängigen Verfahren, die vor dem 1. Januar 1996 angehoben wurden, richten sic
 | 6. | kantonale Land- | 23. 3. 04 | K 2004 854 | G 2004 254 | § 2 | geändert |
 
 wirtschaftsverordnung, Änderung
+
+| 7. | Änderung | 11. 12. 07 | — | G 2007 445 | § 9 | geändert |
+|---|---|---|---|---|---|---|

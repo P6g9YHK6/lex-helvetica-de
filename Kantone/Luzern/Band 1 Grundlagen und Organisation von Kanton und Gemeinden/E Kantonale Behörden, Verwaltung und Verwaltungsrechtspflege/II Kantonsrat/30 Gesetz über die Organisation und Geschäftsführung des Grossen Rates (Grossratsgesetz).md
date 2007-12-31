@@ -4,7 +4,7 @@ nr: "30"
 title: "Gesetz über die Organisation und Geschäftsführung des Grossen Rates"
 short: "Grossratsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/30"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1976-06-28"
 in_force_since: "2006-01-01"
@@ -105,9 +105,9 @@ Bei der Beschlussfassung über Stimmrechtsbeschwerden und Wahlgenehmigungen sind
 
 <sup>3</sup> Wer den Amtseid oder das Amtsgelübde nicht leistet, ist von den Verhandlungen des Grossen Rates ausgeschlossen.
 
-<sup>4</sup> Diese Vorschriften gelten sinngemäss für Ratsmitglieder, die nach der konstituierenden Sitzung in den Grossen Rat eintreten.
+<sup>4</sup> Diese Vorschriften gelten sinngemäss für Ratsmitglieder, die nach der konstituierenden Sitzung in den Grossen Rat eintreten. II. Organisation
 
-II. Organisation
+1\. Büro
 
 ## § 12 <sup>Wahl der Büromitglieder und ihrer Stellvertreter</sup> <a id="art-12"></a>
 
@@ -179,9 +179,7 @@ a.    fördert die Zusammenarbeit und die gegenseitige Information zwischen Rats
 
 b.   koordiniert die Arbeiten der Kommissionen,
 
-c.    nimmt die längerfristige Planung der Sessionsschwerpunkte vor,
-
-d.   legt nach Rücksprache mit dem Regierungsrat die Traktandenliste fest,
+c.    nimmt die längerfristige Planung der Sessionsschwerpunkte vor, d.   legt nach Rücksprache mit dem Regierungsrat die Traktandenliste fest,
 
 e.    stellt Antrag auf Zuweisung der Sachgeschäfte an die ständigen Kommissionen oder auf Bestellung einer Spezialkommission,
 
@@ -255,9 +253,7 @@ Kommissionen, denen die Prüfung von Rechnungen obliegt, können im Rahmen diese
 
 a.    den Vorsteher und die Beamten der Finanzkontrolle zu den Beratungen beiziehen und zu den Rechnungen befragen;
 
-b.   die Revisionsberichte der Finanzkontrolle, die Berichte der Dienststellen über die Erledigung der Beanstandungen und die Buchungsbelege einsehen;
-
-c.    durch die Finanzkontrolle zusätzliche Untersuchungen ausführen lassen.
+b.   die Revisionsberichte der Finanzkontrolle, die Berichte der Dienststellen über die Erledigung der Beanstandungen und die Buchungsbelege einsehen; c.    durch die Finanzkontrolle zusätzliche Untersuchungen ausführen lassen.
 
 ## § 27 <sup>Informationsrechte von Kommissionsausschüssen</sup> <a id="art-27"></a>
 
@@ -265,7 +261,9 @@ c.    durch die Finanzkontrolle zusätzliche Untersuchungen ausführen lassen.
 
 a.    die Akten einsehen, worauf die vom Regierungsrat vorgelegten Beratungsunterlagen Bezug nehmen;
 
-b.   Sachbearbeiter der Verwaltung zum Geschäft befragen; c.    Besichtigungen vornehmen.
+b.   Sachbearbeiter der Verwaltung zum Geschäft befragen;
+
+c.    Besichtigungen vornehmen.
 
 <sup>2</sup> Kommissionsausschüsse, welche Rechnungen zu prüfen haben, können im Rahmen ihres Prüfungsauftrages überdies:
 
@@ -329,7 +327,7 @@ c.    Sie dürfen nicht bekanntgeben, wie andere Sitzungsteilnehmer Stellung bez
 
 <sup>4.</sup> Parlamentarische Untersuchungskommissionen <sup>25</sup>
 
-§ 31a <sup>26</sup>          <sup>Einsetzung</sup>
+## § 31a <sup>26</sup> <sup>Einsetzung</sup> <a id="art-31a"></a>
 
 <sup>1</sup> Bedürfen Vorkommnisse von grosser Tragweite im Grossen Rat oder im Zuständigkeitsbereich der Oberaufsicht des Grossen Rates der besonderen Klärung, kann zur Ermittlung der Sachverhalte und zur Beschaffung weiterer Beurteilungsgrundlagen eine Untersuchungskommission eingesetzt werden.
 
@@ -377,7 +375,9 @@ Mitglieder des Grossen Rates, des Regierungsrates und der obersten Gerichtsbehö
 
 <sup>1</sup> Soweit die Untersuchung Behörden oder Personen solcher Behörden betrifft, welche der Aufsicht der obersten Gerichtsbehörden unterstehen, kommen diesen gegenüber der Untersuchungskommission die gleichen Rechte wie den Betroffenen zu. Die obersten Gerichtsbehörden können sich vertreten lassen.
 
-<sup>2</sup> Die obersten Gerichtsbehörden haben das Recht, sich vor der Untersuchungskommission und in einem Bericht zuhanden des Grossen Rates zu den Schlussergebnissen der Untersuchung zu äussern. § 31h <sup>36</sup>       <sup>Abschluss der Untersuchung</sup>
+<sup>2</sup> Die obersten Gerichtsbehörden haben das Recht, sich vor der Untersuchungskommission und in einem Bericht zuhanden des Grossen Rates zu den Schlussergebnissen der Untersuchung zu äussern.
+
+## § 31h <sup>36</sup> <sup>Abschluss der Untersuchung</sup> <a id="art-31h"></a>
 
 <sup>1</sup> Nach Abschluss der Untersuchung unterbreitet die Untersuchungskommission dem Grossen Rat Bericht und Antrag.
 
@@ -405,7 +405,7 @@ Mitglieder des Grossen Rates, des Regierungsrates und der obersten Gerichtsbehö
 
 Die zuständige Behörde wählt die Mitarbeiter des Kommissionendienstes. Die Wahl bedarf der Bestätigung durch die Geschäftsleitung.
 
-## § 32c <sup>41</sup> <sup>c. Aufgaben</sup> <a id="art-32c"></a>
+§ 32c <sup>41</sup>        <sup>c. Aufgaben</sup>
 
 Der Kommissionendienst erfüllt insbesondere folgende Aufgaben:
 
@@ -423,7 +423,7 @@ e.    er berät die Kommissionen in fachlichen und Verfahrensfragen <sup>42</sup
 
 Der Kommissionspräsident kann bei der Beratung von Vorlagen des Regierungsrates in den Kommissionen das zuständige Departement für die Protokollführung beiziehen.
 
-§ 32e <sup>44</sup>        <sup>Unterstützung der Redaktionskommission</sup>
+## § 32e <sup>44</sup> <sup>Unterstützung der Redaktionskommission</sup> <a id="art-32e"></a>
 
 Die Staatskanzlei erfüllt für die Redaktionskommission die Aufgaben gemäss den §§ 32c und 32d.
 
@@ -447,9 +447,7 @@ III. Allgemeine Verfahrensordnung
 
 <sup>1</sup> Der Grosse Rat wird vom Präsidenten unter Angabe der Beratungsgegenstände zu einer Session einberufen:
 
-a.    auf Beschluss des Grossen Rates;
-
-b.   wenn es die Geschäftsleitung als notwendig erachtet; <sup>46</sup>
+a.    auf Beschluss des Grossen Rates; b.   wenn es die Geschäftsleitung als notwendig erachtet; <sup>46</sup>
 
 c.    auf Verlangen von wenigstens 21 Mitgliedern; <sup>47</sup>
 
@@ -483,7 +481,7 @@ d.   auf Verlangen des Regierungsrates.
 
 <sup>3</sup> Wenn das Abzählen ergibt, dass der Rat nicht beschlussfähig ist, lässt der Präsident durch Namensaufruf die Anwesenden ermitteln.
 
-## § 39 <sup>49</sup> <sup>Teilnahme der Mitglieder des Regierungsrates</sup> <a id="art-39"></a>
+§ 39 <sup>49</sup>            <sup>Teilnahme der Mitglieder des Regierungsrates</sup>
 
 Die Mitglieder des Regierungsrates sind verpflichtet, an den Sitzungen des Grossen Rates teilzunehmen, soweit die Beratungen den Zuständigkeitsbereich ihres Departementes betreffen. An den übrigen Beratungen nehmen sie nach Möglichkeit teil.
 
@@ -731,9 +729,7 @@ c. Motion und Postulat
 
 a.    Botschaft und Entwurf zu einer Verfassungsänderung, einem Gesetz, einem Dekret oder einem Grossratsbeschluss;
 
-b.   besondern Planungsbericht;
-
-c.    besondern Rechenschaftsbericht.
+b.   besondern Planungsbericht; c.    besondern Rechenschaftsbericht.
 
 <sup>2</sup> Für die Ausführung des Auftrages kann die Motion angemessene Fristen vorsehen.
 
@@ -773,7 +769,7 @@ Absatz 3 <sup>67</sup>
 
 <sup>3</sup> Zur Frage, ob eine Verfassungsänderung, ein Gesetz, ein Dekret oder ein Grossratsbeschluss vorzuschlagen sei, kann der Regierungsrat auch einen selbständigen Bericht erstatten.
 
-## § 72 <sup>68</sup> <sup>Erledigterklärung</sup> <a id="art-72"></a>
+§ 72 <sup>68</sup>            <sup>Erledigterklärung</sup>
 
 Erheblich erklärte Motionen und Postulate, die erfüllt oder nicht mehr weiterzubearbeiten sind, erklärt der Grosse Rat bei der Beratung der periodischen Rechenschaftsberichte als erledigt.
 
@@ -809,9 +805,7 @@ Bemerkungen sind kurze Feststellungen und Anregungen zu Planungs- und Rechenscha
 
 a.    das Legislaturprogramm (§ 78), <sup>74</sup>
 
-b.   der Integrierte Finanz- und Aufgabenplan (§ 78a), <sup>74</sup>
-
-c.    die besonderen Planungsberichte des Regierungsrates über die Vorbereitung wichtiger Sachgeschäfte des Grossen Rates (§ 53 der Staatsverfassung).
+b.   der Integrierte Finanz- und Aufgabenplan (§ 78a), <sup>74</sup> c.    die besonderen Planungsberichte des Regierungsrates über die Vorbereitung wichtiger Sachgeschäfte des Grossen Rates (§ 53 der Staatsverfassung).
 
 <sup>2</sup> Zu den Rechenschaftsberichten im Sinn dieses Gesetzes gehören:
 
@@ -847,7 +841,9 @@ a.    ist nach Hauptaufgaben und innerhalb derselben nach Aufgabenbereichen gegl
 
 b.   gibt eine Übersicht über die Aufwendungen (inklusive Investitionen) sowie die Erträge,
 
-c.    enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses.
+c.    enthält Angaben über die Programmvereinbarungen mit dem Bund, <sup>77a</sup>
+
+d.   enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses <sup>77a</sup>  .
 
 <sup>4</sup> Der Regierungsrat orientiert den Grossen Rat im Jahresbericht über die Einhaltung des Integrierten Finanz- und Aufgabenplans.
 
@@ -873,7 +869,7 @@ c.    enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses.
 
 <sup>2</sup> Das Obergericht und das Verwaltungsgericht unterbreiten dem Grossen Rat als Teil der Staatsrechnung einen Jahresbericht. <sup>83</sup>
 
-§ 80a <sup>84</sup>         <sup>Stellungnahme zu Rechenschaftsberichten</sup>
+## § 80a <sup>84</sup> <sup>Stellungnahme zu Rechenschaftsberichten</sup> <a id="art-80a"></a>
 
 <sup>1</sup> Über Postulate und Bemerkungen zu einzelnen Teilen von Rechenschaftsberichten beschliesst der Grosse Rat in der Regel vor der Stellungnahme gemäss den Absätzen 2 und 3.
 
@@ -903,9 +899,11 @@ d.   die Investitionen.
 
 <sup>4</sup> Der Grosse Rat kann mit Motionen oder Postulaten Änderungen des Umfangs und der Qualität der Leistungen sowie der Gliederung der Leistungsgruppen verlangen. Vorstösse, die auf den Voranschlag des übernächsten Jahres Einfluss haben sollen und keine Verfassungs- oder Gesetzesänderungen bedingen, sind bis spätestens Ende Dezember einzureichen. <sup>87</sup>
 
-<sup>5</sup> Für die Gerichte gilt Absatz 1a nicht und Absatz 4 nur so weit, als er die Gliederung der Leistungsgruppen betrifft. <sup>87</sup> 5. Konkordate und Genehmigung von Erlassen
+<sup>5</sup> Für die Gerichte gilt Absatz 1a nicht und Absatz 4 nur so weit, als er die Gliederung der Leistungsgruppen betrifft. <sup>87</sup>
 
-§ 80c <sup>88</sup>       <sup>Mitwirkung bei Konkordaten</sup>
+5\. Konkordate und Genehmigung von Erlassen
+
+## § 80c <sup>88</sup> <sup>Mitwirkung bei Konkordaten</sup> <a id="art-80c"></a>
 
 <sup>1</sup> Der Regierungsrat informiert die zuständige Kommission regelmässig über wichtige interkantonale Entwicklungen, über seine Absichten bezüglich der Aufnahme von Verhandlungen mit andern Kantonen und über deren Verlauf.
 
@@ -935,7 +933,9 @@ d.   die Investitionen.
 
 ## § 82b <sup>92</sup> <sup>Stellungnahme des Grossen Rates</sup> <a id="art-82b"></a>
 
-<sup>1</sup> Der Grosse Rat nimmt mit einem Grossratsbeschluss zur Verfassungs- oder Gesetzesinitiative wie folgt Stellung: a.    Erweist sich die Initiative als rechtswidrig oder eindeutig undurchführbar (§ 145 des Stimmrechtsgesetzes), erklärt er sie ganz oder teilweise als ungültig.
+<sup>1</sup> Der Grosse Rat nimmt mit einem Grossratsbeschluss zur Verfassungs- oder Gesetzesinitiative wie folgt Stellung:
+
+a.    Erweist sich die Initiative als rechtswidrig oder eindeutig undurchführbar (§ 145 des Stimmrechtsgesetzes), erklärt er sie ganz oder teilweise als ungültig.
 
 b.   Soweit die Initiative gültig ist, kann er sie annehmen oder ablehnen.
 
@@ -943,7 +943,7 @@ b.   Soweit die Initiative gültig ist, kann er sie annehmen oder ablehnen.
 
 <sup>3</sup> Lehnt er eine Initiative ab, kann er dem Regierungsrat den Auftrag erteilen, einen Gegenentwurf auszuarbeiten.
 
-## § 82c <sup>93</sup> <sup>Vorgehen nach Annahme einer formulierten Initiative</sup> <a id="art-82c"></a>
+§ 82c <sup>93</sup>     <sup>Vorgehen nach Annahme einer formulierten Initiative</sup>
 
 Nimmt der Grosse Rat eine formulierte Verfassungs- oder Gesetzesinitiative an, unterliegt sie nach den Vorschriften der Staatsverfassung als Verfassungsänderung oder Gesetz der Volksabstimmung oder dem fakultativen Volksreferendum.
 
@@ -979,7 +979,7 @@ Lassen sich die Fristen der §§ 82a–82g nicht einhalten, kann sie der Grosse 
 
 <sup>7.</sup> Volksinitiative auf Totalrevision der Staatsverfassung <sup>99</sup>
 
-## § 82i <sup>100</sup> <sup>Aufgabe des Regierungsrates</sup> <a id="art-82i"></a>
+§ 82i <sup>100</sup>    <sup>Aufgabe des Regierungsrates</sup>
 
 Der Regierungsrat unterbreitet dem Grossen Rat nach dem Zustandekommen der Volksinitiative auf Totalrevision der Staatsverfassung ohne Verzug Botschaft und Entwurf für dessen Stellungnahme.
 
@@ -1051,9 +1051,7 @@ VI. Schlussbestimmungen
 
 ## § 93 <sup>Inkrafttreten</sup> <a id="art-93"></a>
 
-Dieses Gesetz tritt gleichzeitig mit der Verfassungsänderung vom 28. Juni 1976 am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Volksreferendum <sup>109</sup>  .
-
-Luzern, 28. Juni 1976
+Dieses Gesetz tritt gleichzeitig mit der Verfassungsänderung vom 28. Juni 1976 am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Volksreferendum <sup>109</sup>  . Luzern, 28. Juni 1976
 
 Im Namen des Grossen Rates
 
@@ -1209,6 +1207,8 @@ Die Sekretäre: Kurt Stalder, Hanspeter Brutschin * G 1976 111
 
 77 Eingefügt durch Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
+77a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde ein neuer Unterabsatz c eingefügt und der bisherige Unterabsatz c wurde zu Unterabsatz d.
+
 78 Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 85).
 
 79 Fassung gemäss Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
@@ -1243,9 +1243,9 @@ Die Sekretäre: Kurt Stalder, Hanspeter Brutschin * G 1976 111
 
 94 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
-95 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
+95 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 96 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
-96 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 97 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
+97 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
 98 Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251).
 
@@ -1284,7 +1284,7 @@ haltgesetz
 
 64–66, 69, 72, 74, 77–80
 
-## § 80a <sup>eingefügt</sup> <a id="art-80a"></a>
+## § 80a <sup>eingefügt</sup> <a id="art-80a-2"></a>
 
 | 3. | Stimmrechtsgesetz 25. 10. 88 | K 1988 1430 | G 1988 251 | Titel vor § 83 | geändert |
 |---|---|---|---|---|---|
@@ -1332,7 +1332,8 @@ gesetz, Änderung
 |---|---|---|---|---|---|---|
 | 15. | Änderung | 2. 5. 05 | K 2005 1094 | G 2005 193 | §§ 21, 81 | geändert |
 
-## § 80c <sup>eingefügt</sup> <a id="art-80c"></a>
+## § 80c <sup>eingefügt</sup> <a id="art-80c-2"></a>
 
-| 16. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 20, 24, 39a, 44, 80, 80b geändert |
-|---|---|---|---|---|---|
+| 16. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 20, 24, 39a, 44, 80, 80b geändert | |
+|---|---|---|---|---|---|---|
+| 17. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 78a | geändert |
