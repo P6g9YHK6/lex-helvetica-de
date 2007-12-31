@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
+![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
 
 ## Erlasse
 
@@ -71,6 +71,7 @@
 | [790.466](790.466%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABChienberg%C2%BB%2C%20B%C3%B6ckten%2C%20Gelterkinden%2C%20Rickenbach%2C%20Sissach%E2%80%A6.md) | Verordnung über das Naturschutzgebiet «Chienberg», Böckten, Gelterkinden, Rickenbach, Sissach und Wintersingen |  | 2007-01-01 | 2007-01-01 |
 | [790.467](790.467%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABFarnsberg%C2%BB%2C%20Rickenbach%20und%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Farnsberg», Rickenbach und Ormalingen |  | 2007-01-01 | 2007-01-01 |
 | [790.468](790.468%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRumpel-Chlapfen%C2%BB%2C%20Oltingen.md) | Verordnung über das Naturschutzgebiet «Rumpel-Chlapfen», Oltingen |  | 2007-05-01 | 2007-05-01 |
+| [790.469](790.469%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABChrindel%C2%BB%2C%20R%C3%BCnenberg%2C%20R%C3%BCmlingen%20und%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Chrindel», Rünenberg, Rümlingen und Häfelfingen |  | 2008-01-01 | 2008-01-01 |
 | [790.481](790.481%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABEital-Summerholden%C2%BB%2C%20Tecknau%20und%20Wenslingen.md) | Verordnung über das Naturschutzgebiet «Eital-Summerholden», Tecknau und Wenslingen |  | 1997-03-01 | 1997-03-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
