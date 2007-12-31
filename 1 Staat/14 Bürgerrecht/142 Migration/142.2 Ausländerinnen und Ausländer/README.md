@@ -2,17 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [142.201](142.201%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder%20%28ANAV%29%20%281949%29.md) | Vollziehungsverordnung vom 1. März 1949 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer (ANAV) | ANAV | 1949-03-21 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
-| [142.202](142.202%20Verordnung%20%C3%BCber%20das%20Zustimmungsverfahren%20im%20Ausl%C3%A4nderrecht.md) | Verordnung vom 20. April 1983 über das Zustimmungsverfahren im Ausländerrecht |  | 1983-07-01 | 2006-05-29 ([AS 2006 1945](https://fedlex.data.admin.ch/eli/oc/2006/303)) |
+| [142.201](142.201%20Verordnung%20%C3%BCber%20Zulassung%2C%20Aufenthalt%20und%20Erwerbst%C3%A4tigkeit%20%28VZAE%29.md) | Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) | VZAE | 2008-01-01 | 2008-01-01 ([AS 2007 5497](https://fedlex.data.admin.ch/eli/oc/2007/759)) |
 | [142.203](142.203%20Verordnung%20%C3%BCber%20den%20freien%20Personenverkehr%20mit%20der%20Europ%C3%A4ischen%20Union%20und%20deren%20Mitgliedstaaten%E2%80%A6.md) | Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP) | VFP | 2002-06-01 | 2007-06-01 ([AS 2007 2231](https://fedlex.data.admin.ch/eli/oc/2007/311)) |
 | [142.205](142.205%20Verordnung%20%C3%BCber%20die%20Integration%20von%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4ndern%20%28VIntA%29%20%282000%29.md) | Verordnung vom 13. September 2000 über die Integration von Ausländerinnen und Ausländern (VIntA) | VIntA | 2000-10-01 | 2006-02-01 ([AS 2005 4769](https://fedlex.data.admin.ch/eli/oc/2005/634)) |
 | [142.211](142.211%20Verordnung%20%C3%BCber%20Einreise%20und%20Anmeldung%20von%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4ndern%20%28VEA%29.md) | Verordnung vom 14. Januar 1998 über Einreise und Anmeldung von Ausländerinnen und Ausländern (VEA) | VEA | 1998-02-01 | 2006-04-01 ([AS 2006 923](https://fedlex.data.admin.ch/eli/oc/2006/163)) |
 | [142.241](142.241%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%E2%80%A6%20%28Geb%C3%BChrenverordnung%20ANAG%2C%20GebV-ANAG%29.md) | Verordnung vom 20. Mai 1987 über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer (Gebührenverordnung ANAG, GebV-ANAG) | GebV-ANAG | 1987-07-01 | 2007-01-01 ([AS 2003 1380](https://fedlex.data.admin.ch/eli/oc/2003/232)) |
-| [142.261](142.261%20Verordnung%20%C3%BCber%20die%20Zusicherung%20der%20Aufenthaltsbewilligung%20zum%20Stellenantritt.md) | Verordnung vom 19. Januar 1965 über die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt |  | 1965-02-15 | 2002-06-01 ([AS 2002 1729](https://fedlex.data.admin.ch/eli/oc/2002/260)) |
 | [142.281](142.281%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Weg-%20und%20Ausweisung%20sowie%20der%20Landesverweisung%E2%80%A6%20%28VVWAL%29.md) | Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL) | VVWAL | 1999-10-01 | 2007-01-01 ([AS 2006 4739](https://fedlex.data.admin.ch/eli/oc/2006/726)) |
