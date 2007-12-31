@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [725.1](725.1%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28StrWG%29.md) | Gesetz über Strassen und Wege | StrWG | 2002-04-01 | 2008-01-01 |
-| [725.10](725.10%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28StrWV%29.md) | Verordnung zum Gesetz über Strassen und Wege | StrWV | 1993-01-01 | 1993-01-01 |
+| [725.10](725.10%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28StrWV%29.md) | Verordnung zum Gesetz über Strassen und Wege | StrWV | 1993-01-01 | 2008-01-01 |
 | [725.11](725.11%20Verordnung%20des%20Regierungsrates%20zur%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Nationalstrassen.md) | Verordnung des Regierungsrates zur Einführung des Bundesgesetzes über die Nationalstrassen |  | 1964-07-18 | 1997-11-18 |
 | [725.16](725.16%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Offenhaltung%20der%20Versorgungsrouten%20f%C3%BCr%20Ausnahmetransporte.md) | Verordnung des Regierungsrates über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte |  | 1973-11-01 | 1997-11-18 |
 | [725.171](725.171%20Vereinbarung%20zwischen%20den%20Kantonen%20St.%20Gallen%20und%20Thurgau%20%C3%BCber%20den%20betrieblichen%20Unterhalt%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über den betrieblichen Unterhalt der Strecke Matzingen–Wil der Nationalstrasse N 1 |  | 1969-09-16 | 1969-09-16 |
