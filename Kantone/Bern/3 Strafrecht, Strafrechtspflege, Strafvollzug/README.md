@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [31](31%20Strafrecht/) | Strafrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="31%20Strafrecht/311.1%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20%28KStrG%29.md">311.1</a> Gesetz über das kantonale Strafrecht<br>📄 <a href="31%20Strafrecht/311.112%20Einf%C3%BChrungsverordnung%20zur%20%C3%84nderung%20des%20Schweizerischen%20Strafgesetzbuches.md">311.112</a> Einführungsverordnung zur Änderung vom 13. Dezember 2002 des Schweizerischen Strafgesetzbuches</details> |
 | [32](32%20Strafverfahren/) | Strafverfahren | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Strafverfahren/321%20Im%20Allgemeinen/">321</a> Im Allgemeinen (4)<br>📂 <a href="32%20Strafverfahren/322%20Informatik%20in%20der%20Strafjustiz/">322</a> Informatik in der Strafjustiz (3)<br>📂 <a href="32%20Strafverfahren/324%20Ordnungsbussen/">324</a> Ordnungsbussen (2)<br>📂 <a href="32%20Strafverfahren/326%20Opferhilfe/">326</a> Opferhilfe (1)<br>📂 <a href="32%20Strafverfahren/328%20Geb%C3%BChren%20und%20Kosten/">328</a> Gebühren und Kosten (2)</details> |
-| [34](34%20Strafvollzug/) | Strafvollzug | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="34%20Strafvollzug/341%20Im%20Allgemeinen/">341</a> Im Allgemeinen (3)<br>📂 <a href="34%20Strafvollzug/342%20Anstalten/">342</a> Anstalten (1)<br>📂 <a href="34%20Strafvollzug/349%20Interkantonale%20Vereinbarungen/">349</a> Interkantonale Vereinbarungen (1)</details> |
+| [34](34%20Strafvollzug/) | Strafvollzug | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="34%20Strafvollzug/341%20Im%20Allgemeinen/">341</a> Im Allgemeinen (3)<br>📂 <a href="34%20Strafvollzug/342%20Anstalten/">342</a> Anstalten (1)<br>📂 <a href="34%20Strafvollzug/349%20Interkantonale%20Vereinbarungen/">349</a> Interkantonale Vereinbarungen (2)</details> |
 | [35](35%20Rechtshilfe%20in%20kantonalrechtlichen%20Strafsachen/) | Rechtshilfe in kantonalrechtlichen Strafsachen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="35%20Rechtshilfe%20in%20kantonalrechtlichen%20Strafsachen/351.1%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20innere%20Ordnung%20des%20interkantonalen%E2%80%A6.md">351.1</a> Beschluss des Regierungsrates betreffend die innere Ordnung des interkantonalen Auslieferungsverkehrs<br>📄 <a href="35%20Rechtshilfe%20in%20kantonalrechtlichen%20Strafsachen/359.20%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%E2%80%A6.md">359.20</a> Grossratsbeschluss betreffend den Beitritt des Kantons Bern zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen</details> |
