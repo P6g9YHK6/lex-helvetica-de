@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [RiE 83](RiE%2083%20Sozialversicherung/) | Sozialversicherung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%2083%20Sozialversicherung/RiE%20832.680%20Vertrag%20zwischen%20der%20Einwohnergemeinde%20Riehen%20und%20der%20Einwohnergemeinde%20Bettingen%20betreffend%E2%80%A6.md">RiE 832.680</a> Vertrag zwischen der Einwohnergemeinde Riehen und der Einwohnergemeinde Bettingen betreffend Leistungserbringungen im Bereich Pflegeberatung<br>📄 <a href="RiE%2083%20Sozialversicherung/RiE%20832.700%20Reglement%20%C3%BCber%20die%20Ausrichtung%20von%20Erg%C3%A4nzungsleistungen%20und%20kommunalen%20Beihilfen%E2%80%A6%20%28Beihilfenreglement%29.md">RiE 832.700</a> Reglement über die Ausrichtung von Ergänzungsleistungen und kommunalen Beihilfen zur Alters-, Hinterbliebenen- und Invalidenversicherung<br>📄 <a href="RiE%2083%20Sozialversicherung/RiE%20834.700%20Reglement%20des%20Sozialhilfe-%20und%20Gesundheitsfonds%20der%20Gemeinde%20Riehen.md">RiE 834.700</a> Reglement des Sozialhilfe- und Gesundheitsfonds der Gemeinde Riehen</details> |
+| [RiE 86](RiE%2086%20Landpfrundhaus/) | Landpfrundhaus | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%2086%20Landpfrundhaus/RiE%20869.100%20Statut%20des%20Landpfrundhauses%20Riehen-Bettingen.md">RiE 869.100</a> Statut des Landpfrundhauses Riehen/Bettingen</details> |
 | [RiE 89](RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/) | Sozialhilfe · Asyl | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.100%20Sozialhilfeordnung.md">RiE 890.100</a> Sozialhilfeordnung<br>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.110%20Sozialhilfereglement.md">RiE 890.110</a> Sozialhilfereglement<br>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.500%20Vertrag%20zwischen%20der%20Einwohnergemeinde%20Riehen%20und%20der%20Einwohnergemeinde%20Bettingen%20betreffend%E2%80%A6.md">RiE 890.500</a> Vertrag zwischen der Einwohnergemeinde Riehen und der Einwohnergemeinde Bettingen betreffend die Leistungserbringung in den Bereichen der Sozialhilfe, Sozialberatung und Wohnassistenz<br>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.700%20Reglement%20f%C3%BCr%20den%20Hilfsfonds%20der%20Gemeinde%20Riehen.md">RiE 890.700</a> Reglement für den Hilfsfonds der Gemeinde Riehen vom 21. Juli 1965<br>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.710%20Reglement%20%C3%BCber%20Verwendung%20und%20Verwaltung%20des%20Jubil%C3%A4umsfonds%20Riehen.md">RiE 890.710</a> Reglement über Verwendung und Verwaltung des Jubiläumsfonds Riehen</details> |
 
 ## Erlasse
