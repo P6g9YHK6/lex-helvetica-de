@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [836.1](836.1%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28FZG%29.md) | Gesetz über die Familienzulagen | FZG | 1991-03-01 | 2007-01-01 ([FR 2006_058](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1533/pdf_file)) |
-| [836.11](836.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28ARFZG%29.md) | Ausführungsreglement zum Gesetz vom 26. September 1990 über die Familienzulagen | ARFZG | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [836.11](836.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28ARFZG%29.md) | Ausführungsreglement zum Gesetz vom 26. September 1990 über die Familienzulagen | ARFZG | 1996-07-01 | 2008-01-01 ([FR 2007_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1873/pdf_file)) |
 | [836.13](836.13%20Verordnung%20%C3%BCber%20den%20Beitragsansatz%20der%20Kantonalen%20Ausgleichskasse%20f%C3%BCr%20Familienzulagen.md) | Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen |  | 2006-01-01 | 2007-01-01 |
 | [836.14](836.14%20Verordnung%20%C3%BCber%20die%20H%C3%B6he%20der%20Familienzulagen.md) | Verordnung über die Höhe der Familienzulagen |  | 2005-01-01 | 2007-01-01 ([FR 2006_071](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1569/pdf_file)) |
 | [836.16](836.16%20Gemeindebeitr%C3%A4ge%20an%20die%20finanziellen%20Lasten%20der%20Familienzulagen%20in%20der%20Landwirtschaft.md) | Gemeindebeiträge an die finanziellen Lasten der Familienzulagen in der Landwirtschaft |  | 2006-05-12 | 2006-05-12 |
