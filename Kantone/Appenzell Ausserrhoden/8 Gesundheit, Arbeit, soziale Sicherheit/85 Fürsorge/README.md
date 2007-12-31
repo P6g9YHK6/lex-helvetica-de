@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [851](851%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="851%20Allgemeine%20Bestimmungen/851.1%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfegesetz%2C%20SHG%29.md">851.1</a> Gesetz über die öffentliche Sozialhilfe</details> |
-| [852](852%20Heime%20und%20andere%20F%C3%BCrsorgeeinrichtungen/) | Heime und andere Fürsorgeeinrichtungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="852%20Heime%20und%20andere%20F%C3%BCrsorgeeinrichtungen/852.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%20an%20Betriebsdefizite%E2%80%A6%20%28Heimvereinbarung%29.md">852.3</a> Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen</details> |
+| [852](852%20Heime%20und%20andere%20F%C3%BCrsorgeeinrichtungen/) | Heime und andere Fürsorgeeinrichtungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="852%20Heime%20und%20andere%20F%C3%BCrsorgeeinrichtungen/852.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%20an%20Betriebsdefizite%E2%80%A6%20%28Heimvereinbarung%29.md">852.3</a> Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen<br>📄 <a href="852%20Heime%20und%20andere%20F%C3%BCrsorgeeinrichtungen/852.61%20Verordnung%20zur%20Finanzierung%20von%20Leistungsangeboten%E2%80%A6%20%28Behindertenfinanzierungsverordnung%3B%20BeFiV%29.md">852.61</a> Verordnung zur Finanzierung von Leistungsangeboten für Menschen mit Behinderung</details> |

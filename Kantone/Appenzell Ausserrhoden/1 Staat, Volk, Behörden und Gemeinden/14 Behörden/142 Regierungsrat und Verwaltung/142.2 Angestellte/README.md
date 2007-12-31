@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [142.211](142.211%20Angestelltenverordnung%20%28AVO%29%20%282001%29.md) | Angestelltenverordnung | AVO | 2001-01-01 | 2005-01-01 |
-| [142.231](142.231%20Verordnung%20%C3%BCber%20die%20Pensionskasse%20von%20Appenzell%20Ausserrhoden.md) | Verordnung über die Pensionskasse von Appenzell Ausserrhoden |  | 2000-01-01 | 2005-01-01 |
-| [142.251](142.251%20Verordnung%20%C3%BCber%20Taggelder%20und%20Spesen.md) | Verordnung über Taggelder und Spesen |  | 1990-07-01 | 2007-01-01 |
+| [142.211](142.211%20Besoldungsverordnung%20%28BVO%29.md) | Besoldungsverordnung | BVO | 2008-01-01 | 2008-01-01 |
+| [142.211.1](142.211.1%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Inkonvenienzen%2C%20Spesen%2C%20Pikettdienst%20und%20ausserordentliche%E2%80%A6%20%28REIS%29.md) | Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit | REIS | 2008-01-01 | 2008-01-01 |
+| [142.213](142.213%20Verordnung%20%C3%BCber%20die%20Pensionskasse%20von%20Appenzell%20Ausserrhoden.md) | Verordnung über die Pensionskasse von Appenzell Ausserrhoden |  | 2008-01-01 | 2008-01-01 |
+| [142.213.1](142.213.1%20Reglement%20%C3%BCber%20die%20Teilliquidation%20der%20Pensionskasse%20von%20Appenzell%20Ausserrhoden.md) | Reglement über die Teilliquidation der Pensionskasse von Appenzell Ausserrhoden |  | 2008-01-01 | 2008-01-01 |
