@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [921.11](921.11%20Kantonales%20Waldgesetz%20%28KWaG%29.md) | Kantonales Waldgesetz | KWaG | 2006-01-01 | 2007-01-01 |
-| [921.111](921.111%20Kantonale%20Waldverordnung%20%28KWaV%29.md) | Kantonale Waldverordnung | KWaV | 2006-01-01 | 2006-01-01 |
+| [921.111](921.111%20Kantonale%20Waldverordnung%20%28KWaV%29.md) | Kantonale Waldverordnung | KWaV | 2006-01-01 | 2008-01-01 |
