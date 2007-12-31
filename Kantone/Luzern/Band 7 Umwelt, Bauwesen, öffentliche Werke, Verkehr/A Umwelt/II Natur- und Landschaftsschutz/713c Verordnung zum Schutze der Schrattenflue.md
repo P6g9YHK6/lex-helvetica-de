@@ -3,233 +3,189 @@ canton: "LU"
 nr: "713c"
 title: "Verordnung zum Schutze der Schrattenflue"
 link: "https://srl.lu.ch/app/de/texts_of_law/713c"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1978-12-01"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung zum Schutze der Schrattenflue
+# Nr. 713c Verordnung zum Schutze der Schrattenflue 
 
-## vom 1. Dezember 1978*
+## vom 1. Dezember 1978* (Stand 1. Januar 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 199 0 1 ,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 [^vom_1_dezember_1978_stand_1_januar_2008-1], [^vom_1_dezember_1978_stand_1_januar_2008-2]
 
-2
+beschliesst:
 
-## beschliesst:
+[^vom_1_dezember_1978_stand_1_januar_2008-1]: SRL Nr. 709a
+[^vom_1_dezember_1978_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506). 
 
-## I. Allgemeine Bestimmungen 3
+## I. Allgemeine Bestimmungen[^i_allgemeine_bestimmungen3-1]
 
-§ 1 4             Zweck
+[^i_allgemeine_bestimmungen3-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
 
-## Die Verordnung bezweckt den Schutz der Schrattenflue und ihrer Umgebung. Die geologischen Naturdenkmäler und die wertvollen Vegetationsgebiete sind zu erhalten.
+### § 1[^art_1-1] <a id="art-1"></a>
 
-### § 2 Geschütztes Gebiet 5 <a id="art-2"></a>
+Zweck Die Verordnung bezweckt den Schutz der Schrattenflue und ihrer Umgebung. Die geologischen Naturdenkmäler und die wertvollen Vegetationsgebiete sind zu erhalten.
 
-### 1 Das geschützte Gebiet wird in eine Naturschutzzone und in eine Landschaftsschutzzone eingeteilt.
+[^art_1-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
 
-### 2 Die Naturschutzzone umfasst das Gratgebiet und die Karstlandschaft sowie einen Teil der Hürnliegg. 5
+### § 2 Geschütztes Gebiet[^art_2-1] <a id="art-2"></a>
 
-### 3 Die Landschaftsschutzzone besteht aus dem übrigen geschützten Gebiet.
+<sup>1</sup> Das geschützte Gebiet wird in eine Naturschutzzone und in eine Landschaftsschutzzone eingeteilt.
 
-### 4 Bei den Flächen, die in der Naturschutzzone und in der Landschaftsschutzzone mit besonderer Farbe eingezeichnet sind, handelt es sich um geschützte Moore von nationaler oder von regionaler Bedeutung oder um Pufferzonen gemäss der Verordnung zum Schutz der Moore vom 2. November 1999 6 . 5 
+<sup>2</sup> Die Naturschutzzone umfasst das Gratgebiet und die Karstlandschaft sowie einen Teil der Hürnliegg.[^art_2-2]
 
-§ 3 7             Plan
+<sup>3</sup> Die Landschaftsschutzzone besteht aus dem übrigen geschützten Gebiet. 2
 
-### 1 Die Zonen sind im Schutzplan 1:10000 vom 18. Dezember 2001 eingezeichnet. Der Schutzplan ist Bestandteil dieser Verordnung.
+<sup>4</sup> Bei den Flächen, die in der Naturschutzzone und in der Landschaftsschutzzone mit besonderer Farbe eingezeichnet sind, handelt es sich um geschützte Moore von nationaler oder von regionaler Bedeutung oder um Pufferzonen gemäss der Verordnung zum Schutz der Moore vom 2. November 1999[^art_2-3].[^art_2-4]
 
-### 2 Der Plan liegt in den Kanzleien der Gemeinden Escholzmatt, Flühli und Marbach und bei der Dienststelle Umwelt und Energie 7a zur Einsicht auf.
+[^art_2-1]: Gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506), wurden die Sachüberschrift und Absatz 2 neu gefasst und Absatz 4 eingefügt. 
+[^art_2-2]: Gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506), wurden die Sachüberschrift und Absatz 2 neu gefasst und Absatz 4 eingefügt. 
+[^art_2-3]: SRL Nr. 712c
+[^art_2-4]: Gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506), wurden die Sachüberschrift und Absatz 2 neu gefasst und Absatz 4 eingefügt. 
 
-§ 3a 8           Bauten und Anlagen
+### § 3[^art_3-1] Plan <a id="art-3"></a>
 
-## Bauten und Anlagen im Sinn dieser Verordnung sind insbesondere
+<sup>1</sup> Die Zonen sind im Schutzplan 1:10 000 vom 18. Dezember 2001 eingezeichnet. Der Schutzplan ist Bestandteil dieser Verordnung.
 
-## a. alle Hoch- und Tiefbauten,
+<sup>2</sup> Der Plan liegt in den Gemeinden Escholzmatt, Flühli und Marbach und in der Dienststelle Umwelt und Energie zur Einsicht auf.[^art_3-2]
 
-## b. Kleinbauten, provisorische Bauten und Einrichtungen, Freileitungen, Masten, Reklametafeln,
+[^art_3-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
+[^art_3-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-## c. Terrainveränderungen jeder Art wie Ablagerungen, Aufschüttungen (einschliesslich landwirtschaftlicher Bodenverbesserungen), Drainagen und Ähnliches.
+### § 3a[^art_3a-1] <a id="art-3a"></a>
 
-## II. Schutzbestimmungen 9
+Bauten und Anlagen Bauten und Anlagen im Sinn dieser Verordnung sind insbesondere a. alle Hoch- und Tiefbauten, b. Kleinbauten, provisorische Bauten und Einrichtungen, Freileitungen, Masten, Reklametafeln, c. Terrainveränderungen jeder Art wie Ablagerungen, Aufschüttungen (einschliesslich landwirtschaftlicher Bodenverbesserungen), Drainagen und Ähnliches.
+
+[^art_3a-1]: Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
+
+## II. Schutzbestimmungen[^ii_schutzbestimmungen12-1]
+
+[^ii_schutzbestimmungen12-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
 
 ### 1. Naturschutzzone
 
-#### § 4 Ziel und Zweck <a id="art-4"></a>
+#### § 4 <a id="art-4"></a>
 
-## Die Naturschutzzone dient der Erhaltung der ursprünglichen Landschaftselemente und deren Pflanzenvorkommen sowie der ausgeprägten geologischen Formationen.
+Ziel und Zweck Die Naturschutzzone dient der Erhaltung der ursprünglichen Landschaftselemente und deren Pflanzenvorkommen sowie der ausgeprägten geologischen Formationen.
 
-### § 5 Pflanzenschutz <a id="art-5"></a>
+#### § 5 Pflanzenschutz <a id="art-5"></a>
 
-### 1 Die Lebensräume seltener Pflanzen dürfen nicht zerstört oder verändert werden.
+<sup>1</sup> Die Lebensräume seltener Pflanzen dürfen nicht zerstört oder verändert werden. 3
 
-### 2 Das Pflücken, Ausreissen, Ausgraben und Vernichten von Pflanzen jeder Art sind untersagt.
+<sup>2</sup> Das Pflücken, Ausreissen, Ausgraben und Vernichten von Pflanzen jeder Art sind untersagt.
 
-### 3 Die land- und forstwirtschaftliche Bewirtschaftung bleibt gewährleistet.
+<sup>3</sup> Die land- und forstwirtschaftliche Bewirtschaftung bleibt gewährleistet.
 
-#### § 6 Geologischer Schutz <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
-## Die Karstformationen, wie Karren, Dolinen, Schächte, Höhlen, und unterirdische Wasserläufe sowie die Tropfstein- und Kristallbildungen sind als Naturdenkmäler unverändert zu belassen.
+Geologischer Schutz Die Karstformationen, wie Karren, Dolinen, Schächte, Höhlen, und unterirdische Wasserläufe sowie die Tropfstein- und Kristallbildungen sind als Naturdenkmäler unverändert zu belassen.
 
-§ 7 10           Verbot von Bauten und Anlagen
+#### § 7[^art_7-1] <a id="art-7"></a>
 
-## In der Naturschutzzone ist es untersagt, Bauten und Anlagen zu errichten. Der Fortbestand und der Unterhalt bestehender Bauten und Anlagen bleiben gewährleistet.
+Verbot von Bauten und Anlagen In der Naturschutzzone ist es untersagt, Bauten und Anlagen zu errichten. Der Fortbestand und der Unterhalt bestehender Bauten und Anlagen bleiben gewährleistet.
+
+[^art_7-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
 
 ### 2. Landschaftsschutzzone
 
-§ 8 11           Pflanzenschutz
+#### § 8[^art_8-1] <a id="art-8"></a>
 
-## Die Lebensräume seltener Pflanzen, namentlich der Kalk- und Moorflora sind zu erhalten. Die landwirtschaftliche und die forstwirtschaftliche Bewirtschaftung bleiben gewährleistet.
+Pflanzenschutz Die Lebensräume seltener Pflanzen, namentlich der Kalk- und Moorflora sind zu erhalten. Die landwirtschaftliche und die forstwirtschaftliche Bewirtschaftung bleiben gewährleistet.
 
-§ 9 12           Bauten und Anlagen
+[^art_8-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
 
-### 1 In der Landschaftsschutzzone dürfen nur Bauten und Anlagen errichtet werden, die der Landwirtschaft oder der Forstwirtschaft dienen.
+#### § 9[^art_9-1] Bauten und Anlagen <a id="art-9"></a>
 
-### 2 Bauten und Anlagen haben sich gut in die Landschaft einzufügen.
+<sup>1</sup> In der Landschaftsschutzzone dürfen nur Bauten und Anlagen errichtet werden, die der Landwirtschaft oder der Forstwirtschaft dienen.
 
-### 3. Gemeinsame Bestimmungen 13
+<sup>2</sup> Bauten und Anlagen haben sich gut in die Landschaft einzufügen.
 
-#### § 10 Jagd und Fischerei <a id="art-10"></a>
+[^art_9-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
 
-## Die Ausübung der Jagd und der Fischerei bleibt im Rahmen der entsprechenden gesetzlichen Bestimmungen gewährleistet.
+### 3. Gemeinsame Bestimmungen[^3_gemeinsame_bestimmungen16-1]
 
-## § 11 14 <a id="art-11"></a>
+[^3_gemeinsame_bestimmungen16-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
 
-### § 12 Campieren <a id="art-12"></a>
+#### § 10 <a id="art-10"></a>
 
-## Das Aufstellen von Wohnwagen, Zeltdörfern und länger am gleichen Ort verbleibenden Zelten ist verboten.
+Jagd und Fischerei Die Ausübung der Jagd und der Fischerei bleibt im Rahmen der entsprechenden gesetzlichen Bestimmungen gewährleistet. 4
 
-## §§ 13–15 15
+#### § 11[^art_11-1] <a id="art-11"></a>
 
-§ 16 16         Ausnahmen
+[^art_11-1]: Aufgehoben durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506). 
 
-### 1 Ausnahmen von den Zonenvorschriften können bewilligt werden
+#### § 12 <a id="art-12"></a>
 
-## a. im Interesse der Schutzziele oder
+Campieren Das Aufstellen von Wohnwagen, Zeltdörfern und länger am gleichen Ort verbleibenden Zelten ist verboten.
 
-## b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
+## §§ 13–15[^13_1518-1]
 
-### 2 Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung 17 und die Bestimmungen des Planungs- und Baugesetzes 18 .
+[^13_1518-1]: Aufgehoben durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506). 
 
-### 3 Der militärische Schiessbetrieb im geschützten Gebiet bleibt gemäss Bundesrecht 19 vorbehalten.
+### § 16[^art_16-1] Ausnahmen <a id="art-16"></a>
 
-## § 17 20 <a id="art-17"></a>
+<sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-## Zwischentitel 21
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung[^art_16-2] und die Bestimmungen des Planungs- und Baugesetzes[^art_16-3].
 
-## § 18 21 <a id="art-18"></a>
+<sup>3</sup> Der militärische Schiessbetrieb im geschützten Gebiet bleibt gemäss Bundesrecht[^art_16-4] vorbehalten.
 
-§ 19 22         Zuständigkeit
+[^art_16-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
+[^art_16-2]: SR 700
+[^art_16-3]: SRL Nr. 735
+[^art_16-4]: Bundesgesetz über die Armee und die Militärverwaltung, SR 510.10; Verordnung über die Waffen-, Schiess- und Übungsplätze, SR 510.514 
 
-## Zuständig ist
+### § 17[^art_17-1] <a id="art-17"></a>
 
-## a. für die Ausnahmebewilligungen nach den Artikeln 24 ff. des Bundesgesetzes über die Raumplanung 23 die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation 23a ,
+5
 
-## b. für die anderen Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+[^art_17-1]: Aufgehoben durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506). 
 
-## §§ 20–22 24
+### § 18[^art_18-1] <a id="art-18"></a>
 
-## III. Widerhandlungen 25
+[^art_18-1]: Gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506), wurden der Zwischentitel «IV. Aufsicht und Verfahren» und § 18 aufgehoben. 
 
-§ 23 26         Strafbestimmungen
+### § 19[^art_19-1] <a id="art-19"></a>
 
-### 1 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
+Zuständigkeit Zuständig ist a. für die Ausnahmebewilligungen nach den Artikeln 24 ff. des Bundesgesetzes über die Raumplanung[^art_19-2] die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation[^art_19-3], b. für die anderen Ausnahmebewilligungen die Dienststelle Umwelt und Energie[^art_19-4].
 
-### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz 27 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis
+[^art_19-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
+[^art_19-2]: SR 700
+[^art_19-3]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt. 
+[^art_19-4]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
 
-### 40000 Franken. 27a
+## §§ 20–22[^20_2230-1]
 
-### 2 Wer gegen die Vorschriften der §§ 5 Absätze 1 und 2, 6, 7, 8, 9 und 12 verstösst, wird gemäss § 53 Absatz
+[^20_2230-1]: Aufgehoben durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506). 
 
-### 2 des Gesetzes über den Natur- und Landschaftsschutz 27 mit Busse bis 20000 Franken, in leichten Fällen bis 5000 Franken bestraft.
+## III. Widerhandlungen[^iii_widerhandlungen31-1]
 
-## IV. Schlussbestimmungen 28
+[^iii_widerhandlungen31-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
 
-### § 24 Inkrafttreten <a id="art-24"></a>
+### § 23[^art_23-1] Strafbestimmungen <a id="art-23"></a>
 
-## Diese Verordnung tritt am 1. Januar 1979 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz[^art_23-2] mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.[^art_23-3]
 
-## Luzern, 1. Dezember 1978
+<sup>2</sup> Wer gegen die Vorschriften der §§ 5 Absätze 1 und 2, 6, 7, 8, 9 und 12 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz[^art_23-4] mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken bestraft. 6
 
-## Im Namen des Regierungsrates
+[^art_23-1]: Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
+[^art_23-2]: SRL Nr. 709a
+[^art_23-3]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+[^art_23-4]: SRL Nr. 709a
 
-## Der Schultheiss: Wili
+## IV. Schlussbestimmungen[^iv_schlussbestimmungen36-1]
 
-## Der Staatsschreiber: Schwegler
+[^iv_schlussbestimmungen36-1]: Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
 
-\* G 1978 169
+### § 24 <a id="art-24"></a>
 
-1 SRL Nr. 709a
+Inkrafttreten Diese Verordnung tritt am 1. Januar 1979 in Kraft. Sie ist zu veröffentlichen.
 
-2 Fassung des Ingresses gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
+Luzern, 1. Dezember 1978
 
-3 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-4 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-5 Gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506), wurden die Sachüberschrift und Absatz 2 neu gefasst und Absatz 4 eingefügt.
-
-6 SRL Nr. 712c
-
-7 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-7a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 3 und 19 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
-
-8 Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-9 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-10 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-11 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-12 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-13 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-14 Aufgehoben durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-15 Aufgehoben durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-16 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-17 SR 700
-
-18 SRL Nr. 735
-
-19 Bundesgesetz über die Armee und die Militärverwaltung, SR 510.10; Verordnung über die Waffen-, Schiess- und Übungsplätze, SR 510.514
-
-20 Aufgehoben durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-21 Gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506), wurden der Zwischentitel «IV. Aufsicht und Verfahren» und § 18 aufgehoben.
-
-22 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-23 SR 700
-
-23a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt. 24 Aufgehoben durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-25 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-26 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506).
-
-27 SRL Nr. 709a
-
-27a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-
-28 Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 506). Tabelle der Änderungen der Verordnung zum Schutze der Schrattenflue vom 1. Dezember 1978 (G 1978 169)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 25. 8. 87 | K 1987 1372 | G 1987 233 | § 3 | geändert |
-| 2. | Änderung | 18. 12. 01 | — | G 2001 506 | §§ 11, 13–15, 17; Titel | aufgehoben |
-
-vor § 18; §§ 18, 20–22 Ingress; Titel vor § 1; geändert §§ 1–3; Titel nach § 3a; §§ 7–9; Titel nach § 9; §§ 16, 19; Titel vor § 23; § 23 § 3a; Titel nach § 23 eingefügt
-
-| 3. | Änderung | 12. 12. 06 | — | G 2006 451 | § 23 | geändert |
-|---|---|---|---|---|---|---|
+Im Namen des Regierungsrates Der Schultheiss: Wili Der Staatsschreiber: Schwegler
