@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [752.51](752.51%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Lungerersees%20sowie%20der%20Kleinen%20und%20Grossen%20Melchaa.md) | Konzession zur Ausnützung der Wasserkräfte des Lungerersees sowie der Kleinen und Grossen Melchaa |  | 1982-07-01 | 1982-07-01 ([OW OGS 1983, 102 - LB XVIII, 237](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2205/pdf_file)) |
 | [752.52](752.52%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Sarneraa%20in%20Sarnen%20und%20Alpnach%20%28Kraftwerk%20Sarneraa%29.md) | Konzession zur Ausnützung der Wasserkraft der Sarneraa in Sarnen und Alpnach (Kraftwerk Sarneraa) |  | 2007-01-01 | 2007-01-01 ([OW OGS 2006, 038 - ABl 2006, 691](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/876/pdf_file)) |
 | [752.53](752.53%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20T%C3%A4tschbaches%20in%20Engelberg.md) | Konzession zur Ausnützung der Wasserkraft des Tätschbaches in Engelberg |  | 2007-07-01 | 2007-07-01 ([OW OGS 2007, 046 - ABl 2007, 1236](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/979/pdf_file)) |
+| [752.54](752.54%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Arnibachs%2C%20Tal%20der%20Waldemme%2C%20Gemeinde%20Giswil.md) | Konzession zur Ausnützung der Wasserkraft des Arnibachs, Tal der Waldemme, Gemeinde Giswil |  | 2008-01-01 | 2008-01-01 ([OW OGS 2008, 032 - ABl 2008, 408](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1060/pdf_file)) |
 | [752.6](752.6%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20T%C3%A4tschbaches%20in%20Engelberg%20--%20752.53.md) | Konzession zur Ausnützung der Wasserkraft des Tätschbaches in Engelberg --> 752.53 |  | 2007-07-17 | 2007-07-17 |
 | [752.7](752.7%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Arnibachs%2C%20Tal%20der%20Waldemme%2C%20Gemeinde%20Giswil%20--%20752.54.md) | Konzession zur Ausnützung der Wasserkraft des Arnibachs, Tal der Waldemme, Gemeinde Giswil --> 752.54 |  | 2008-01-01 | 2008-01-01 |
