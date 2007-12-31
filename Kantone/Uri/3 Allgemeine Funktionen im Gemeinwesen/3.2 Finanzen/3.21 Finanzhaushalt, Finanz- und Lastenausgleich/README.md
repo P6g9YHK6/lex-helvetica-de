@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,5 @@
 |---|---|---|---|---|
 | [3.2101](3.2101%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%20%28Rahmenvereinbarung%2C%20IRV%29.md) | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich | Rahmenvereinbarung, IRV | 2007-05-11 | 2007-05-11 |
 | [3.2111](3.2111%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20des%20Kantons%20Uri%20%28FHV%29.md) | Verordnung über den Finanzhaushalt des Kantons Uri | FHV | 2005-08-01 | 2005-08-01 |
-| [3.2131](3.2131%20Gesetz%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20zwischen%20dem%20Kanton%20und%20den%20Gemeinden%20%28FiLaG%29.md) | Gesetz über den Finanz- und Lastenausgleich zwischen dem Kanton und den Gemeinden | FiLaG | 1996-01-01 | 1996-01-01 |
-| [3.2134](3.2134%20VERORDNUNG%20%C3%BCber%20den%20Finanzausgleich%20%28FAV%29.md) | VERORDNUNG über den Finanzausgleich | FAV | 2002-08-01 | 2002-08-01 |
-| [3.2136](3.2136%20REGLEMENT%20%C3%BCber%20das%20Rechnungswesen%20der%20Gemeinden.md) | REGLEMENT über das Rechnungswesen der Gemeinden |  | 1999-01-01 | 1999-01-01 |
+| [3.2131](3.2131%20Gesetz%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20zwischen%20dem%20Kanton%20und%20den%20Gemeinden%20%28FiLaG%29.md) | Gesetz über den Finanz- und Lastenausgleich zwischen dem Kanton und den Gemeinden | FiLaG | 1996-01-01 | 2008-01-01 |
+| [3.2136](3.2136%20REGLEMENT%20%C3%BCber%20das%20Rechnungswesen%20der%20Gemeinden.md) | REGLEMENT über das Rechnungswesen der Gemeinden |  | 1999-01-01 | 2008-01-01 |
