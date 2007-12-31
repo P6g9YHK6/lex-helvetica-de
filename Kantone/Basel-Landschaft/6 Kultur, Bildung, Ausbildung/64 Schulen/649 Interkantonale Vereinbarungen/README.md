@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -20,5 +20,13 @@
 | [649.5](649.5%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement MAR | 1995-08-01 | 1995-08-01 |
 | [649.6](649.6%20Interregionale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20ausseruniversit%C3%A4re%E2%80%A6%20%28Fachschulvereinbarung%29.md) | Interregionale Vereinbarung über Beiträge an ausseruniversitäre Bildungsanstalten im tertiären Bereich | Fachschulvereinbarung | 1994-08-01 | 1994-08-01 |
 | [649.611](649.611%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
-| [649.7](649.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen | Diplomanerkennungsvereinbarung | 1995-01-01 | 1995-01-01 |
+| [649.7](649.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen | Diplomanerkennungsvereinbarung | 1995-01-01 | 2008-01-01 |
+| [649.712](649.712%20Reglement%20%C3%BCber%20die%20Anerkennung%20ausl%C3%A4ndischer%20Ausbildungsabschl%C3%BCsse.md) | Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse |  | 2008-01-01 | 2008-01-01 |
+| [649.713](649.713%20Reglement%20%C3%BCber%20die%20Rekurskommission%20der%20EDK%20und%20der%20GDK.md) | Reglement über die Rekurskommission der EDK und der GDK |  | 2008-01-01 | 2008-01-01 |
+| [649.714](649.714%20Geb%C3%BChrenreglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren.md) | Gebührenreglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren |  | 2008-01-01 | 2008-01-01 |
+| [649.715](649.715%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20f%C3%BCr%20Maturit%C3%A4tsschulen.md) | Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen |  | 2008-01-01 | 2008-01-01 |
+| [649.716](649.716%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20in%20Schulischer%20Heilp%C3%A4dagogik.md) | Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik |  | 2008-01-01 | 2008-01-01 |
+| [649.717](649.717%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 2008-01-01 | 2008-01-01 |
+| [649.718](649.718%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2008-01-01 | 2008-01-01 |
+| [649.719](649.719%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Hochschuldiplome%20in%20Logop%C3%A4die%20und%20der%20Hochschuldiplome%E2%80%A6.md) | Reglement über die Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psychomotoriktherapie |  | 2008-01-01 | 2008-01-01 |
 | [649.911](649.911%20Vereinbarung%20zwischen%20der%20Erziehungs-%20und%20Kulturdirektion%20des%20Kantons%20Basel-Landschaft%E2%80%A6.md) | Vereinbarung zwischen der Erziehungs- und Kulturdirektion des Kantons Basel-Landschaft und dem Erziehungsdepartement des Kantons Jura über den Besuch des fremdsprachigen zehnten Schuljahres durch Schülerinnen und Schüler aus den Vereinbarungskantonen |  | 2001-08-01 | 2001-08-01 |
