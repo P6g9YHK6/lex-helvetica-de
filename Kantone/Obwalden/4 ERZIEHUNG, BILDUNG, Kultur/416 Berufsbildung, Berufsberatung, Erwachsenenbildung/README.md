@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -37,3 +37,4 @@
 | [416.88](416.88%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |  | 1993-01-01 | 1993-01-01 ([OW OGS 1991, 071 - LB XXI, 231](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1721/pdf_file)) |
 | [416.881](416.881%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%E2%80%A6.md) | Kantonsratsbeschluss über einen Beitritt zur Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld sowie einen Beitrag an den Erweiterungsbau |  | 1991-09-20 | 1991-09-20 |
 | [416.89](416.89%20Vereinbarung%20der%20Kantone%20Obwalden%20und%20Nidwalden%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20Studienberatung.md) | Vereinbarung der Kantone Obwalden und Nidwalden über die Zusammenarbeit im Bereich Studienberatung |  | 2006-01-01 | 2006-01-01 |
+| [416.90](416.90%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Lehraufsicht%20f%C3%BCr%20Forstwarte.md) | Verwaltungsvereinbarung über die Lehraufsicht für Forstwarte |  | 2008-01-01 | 2008-01-01 |
