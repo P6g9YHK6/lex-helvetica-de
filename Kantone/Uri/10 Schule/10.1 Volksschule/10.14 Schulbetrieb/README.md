@@ -9,9 +9,9 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [10.1412](10.1412%20Reglement%20%C3%BCber%20die%20Inspektorate%20der%20Volksschulen.md) | Reglement über die Inspektorate der Volksschulen |  | 1986-01-01 | 1986-01-01 |
-| [10.1421](10.1421%20Reglement%20%C3%BCber%20den%20Schulmedizinischen%20Dienst.md) | Reglement über den Schulmedizinischen Dienst |  | 1999-08-01 | 2006-01-01 |
-| [10.1425](10.1425%20Verordnung%20%C3%BCber%20den%20Schulzahn%C3%A4rztlichen%20Dienst%20im%20Kanton%20Uri.md) | Verordnung über den Schulzahnärztlichen Dienst im Kanton Uri |  | 1993-08-01 | 2006-01-01 |
-| [10.1447](10.1447%20Reglement%20%C3%BCber%20die%20Schulleitung.md) | Reglement über die Schulleitung |  | 2001-01-01 | 2001-01-01 |
+| [10.1421](10.1421%20Reglement%20%C3%BCber%20den%20Schulmedizinischen%20Dienst.md) | Reglement über den Schulmedizinischen Dienst |  | 1999-08-01 | 2008-01-01 |
+| [10.1425](10.1425%20Verordnung%20%C3%BCber%20den%20Schulzahn%C3%A4rztlichen%20Dienst%20im%20Kanton%20Uri.md) | Verordnung über den Schulzahnärztlichen Dienst im Kanton Uri |  | 1993-08-01 | 2008-01-01 |
+| [10.1447](10.1447%20Reglement%20%C3%BCber%20die%20Schulleitung.md) | Reglement über die Schulleitung |  | 2001-01-01 | 2008-01-01 |
 | [10.1451](10.1451%20Vorschriften%20%C3%BCber%20die%20Erziehung%20und%20F%C3%B6rderung%20der%20Volkssch%C3%BCler.md) | Vorschriften über die Erziehung und Förderung der Volksschüler |  | 2004-08-01 | 2004-08-01 |
 | [10.1462](10.1462%20Verordnung%20%C3%BCber%20den%20freiwilligen%20Musikunterricht%20an%20der%20Volksschule%20%28VMV%29.md) | Verordnung über den freiwilligen Musikunterricht an der Volksschule | VMV | 1998-08-01 | 2006-08-01 |
 | [10.1467](10.1467%20Reglement%20%C3%BCber%20die%20Absenzen%20und%20Beurlaubungen%20f%C3%BCr%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler.md) | Reglement über die Absenzen und Beurlaubungen für Schülerinnen und Schüler |  | 2000-08-01 | 2000-08-01 |
