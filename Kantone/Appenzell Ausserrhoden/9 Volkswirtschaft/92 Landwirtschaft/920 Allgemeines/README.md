@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [920.1](920.1%20Gesetz%20%C3%BCber%20die%20Landwirtschaft.md) | Gesetz über die Landwirtschaft |  | 1998-06-09 | 2003-01-01 |
+| [920.1](920.1%20Gesetz%20%C3%BCber%20die%20Landwirtschaft.md) | Gesetz über die Landwirtschaft |  | 1998-06-09 | 2008-01-01 |
 | [920.11](920.11%20Pflanzenschutzverordnung.md) | Pflanzenschutzverordnung |  | 1999-01-01 | 1999-01-01 |
 | [920.12](920.12%20Verordnung%20%C3%BCber%20die%20Strukturverbesserungen%20in%20der%20Landwirtschaft%20%28Strukturverbesserungsverordnung%29.md) | Verordnung über die Strukturverbesserungen in der Landwirtschaft | Strukturverbesserungsverordnung | 2000-01-01 | 2000-01-01 |
 | [920.121](920.121%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20die%20Landwirtschaftliche%20Kreditkasse%20Appenzell%20Ausserrhoden.md) | Geschäftsreglement für die Landwirtschaftliche Kreditkasse Appenzell Ausserrhoden |  | 2000-09-12 | 2000-09-12 |
