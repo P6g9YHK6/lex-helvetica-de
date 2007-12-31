@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [213.11](213.11%20Vollziehungsverordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VVAV%29.md) | Vollziehungsverordnung über die amtliche Vermessung | VVAV | 2002-01-01 | 2002-01-01 |
+| [213.11](213.11%20Vollziehungsverordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VVAV%29.md) | Vollziehungsverordnung über die amtliche Vermessung | VVAV | 2002-01-01 | 2008-01-01 |
 | [213.111](213.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Abgabe%20von%20Ausz%C3%BCgen%E2%80%A6%20%28Geb%C3%BChrentarif%20AV%29%20%281999%29.md) | Ausführungsbestimmungen über die Gebühren für die Abgabe von Auszügen und Auswertungen aus den Daten der amtlichen Vermessung | Gebührentarif AV | 1999-12-01 | 1999-12-01 |
 | [213.211](213.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20gefundene%20Tiere.md) | Ausführungsbestimmungen über gefundene Tiere |  | 2007-01-01 | 2007-01-01 |
 | [213.31](213.31%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Verordnung betreffend die Viehverpfändung |  | 1986-01-01 | 2007-08-01 |

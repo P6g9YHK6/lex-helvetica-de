@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,8 @@
 | [410.4](410.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-01-01 | 2008-01-01 ([OW OGS 2006, 021 - ABl 2006, 439](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/859/pdf_file)) |
 | [410.41](410.41%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-10-20 | 2006-03-16 |
 | [410.411](410.411%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Reglement über die Anerkennung von Ausbildungsabschlüssen |  | 2003-08-26 | 2007-12-11 |
+| [410.412](410.412%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und Gesundheitsdirektoren (GDK) |  | 2008-01-01 | 2008-01-01 |
+| [410.413](410.413%20Geb%C3%BChrenreglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren.md) | Gebührenreglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren |  | 2008-01-01 | 2008-01-01 |
 | [410.51](410.51%20Schulgesundheitsverordnung.md) | Schulgesundheitsverordnung |  | 2002-09-01 | 2002-09-01 |
 | [410.511](410.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Tarife%20und%20Taxen%20gem%C3%A4ss%20Schulgesundheitsverordnung.md) | Ausführungsbestimmungen über die Tarife und Taxen gemäss Schulgesundheitsverordnung |  | 2004-09-01 | 2007-09-01 |
 | [410.52](410.52%20Verordnung%20%C3%BCber%20den%20kantonalen%20Sprachheildienst.md) | Verordnung über den kantonalen Sprachheildienst |  | 2002-01-01 | 2007-08-01 |

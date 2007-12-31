@@ -2,21 +2,21 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [851.1](851.1%20Einf%C3%BChrungsgesetz%20zum%20Krankenversicherungsgesetz%20%28EG%20KVG%29.md) | Einführungsgesetz zum Krankenversicherungsgesetz | EG KVG | 2005-01-01 | 2007-01-01 |
-| [851.11](851.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Krankenversicherungsgesetz%20%28EV%20KVG%29.md) | Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz | EV KVG | 2006-01-01 | 2007-01-01 |
+| [851.1](851.1%20Einf%C3%BChrungsgesetz%20zum%20Krankenversicherungsgesetz%20%28EG%20KVG%29.md) | Einführungsgesetz zum Krankenversicherungsgesetz | EG KVG | 2005-01-01 | 2008-01-01 |
+| [851.11](851.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Krankenversicherungsgesetz%20%28EV%20KVG%29.md) | Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz | EV KVG | 2006-01-01 | 2008-01-01 |
 | [851.211](851.211%20Regierungsratsbeschluss%20%C3%BCber%20die%20nach%20Krankenversicherungsgesetz%20zugelassenen%20Pflegeheime.md) | Regierungsratsbeschluss über die nach Krankenversicherungsgesetz zugelassenen Pflegeheime |  | 2006-03-21 | 2006-03-21 ([OW OGS 2006, 025 - ABl 2006, 451](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/863/pdf_file)) |
 | [851.311](851.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kosten%C3%BCbernahme%20bei%20ausserkantonaler%20station%C3%A4rer%20Spitalbehandlung.md) | Ausführungsbestimmungen über die Kostenübernahme bei ausserkantonaler stationärer Spitalbehandlung |  | 1998-10-20 | 2007-08-01 |
 | [851.411](851.411%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Ausführungsbestimmungen zum Bundesgesetz über die Unfallversicherung |  | 1984-01-01 | 2007-08-01 ([OW OGS 2007, 026 - ABl 2007, 810](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/959/pdf_file)) |
 | [851.611](851.611%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Ausnahmezulassungen%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%20zu%20Lasten%E2%80%A6.md) | Ausführungsbestimmungen über die Ausnahmezulassungen von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung |  | 2005-09-01 | 2005-09-01 |
-| [851.711](851.711%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarifvertr%C3%A4ge%20gem%C3%A4ss%20KVG%20%28SwissDRG%29%20im%20Kantonsspital.md) | Regierungsratsbeschluss über die Tarifverträge gemäss KVG (SwissDRG) im Kantonsspital |  | 2004-01-01 | 2007-01-01 |
-| [851.712](851.712%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarifvertrag%20betreffend%20Taxpunktwert%20sowie%20Kontrolle%20und%20Steuerung%E2%80%A6.md) | Regierungsratsbeschluss über den Tarifvertrag betreffend Taxpunktwert sowie Kontrolle und Steuerung von Leistungen und Kosten der Ärzte |  | 2006-01-01 | 2007-01-01 |
-| [851.713](851.713%20Regierungsratsbeschluss%20zum%20Vertrag%20%C3%BCber%20den%20Taxpunktwert%20zu%20TARMED%20f%C3%BCr%20das%20Kantonsspital.md) | Regierungsratsbeschluss zum Vertrag über den Taxpunktwert zu TARMED für das Kantonsspital |  | 2006-01-01 | 2007-01-01 |
+| [851.711](851.711%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarifvertr%C3%A4ge%20gem%C3%A4ss%20KVG%20%28SwissDRG%29%20im%20Kantonsspital.md) | Regierungsratsbeschluss über die Tarifverträge gemäss KVG (SwissDRG) im Kantonsspital |  | 2004-01-01 | 2008-01-01 |
+| [851.712](851.712%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarifvertrag%20betreffend%20Taxpunktwert%20sowie%20Kontrolle%20und%20Steuerung%E2%80%A6.md) | Regierungsratsbeschluss über den Tarifvertrag betreffend Taxpunktwert sowie Kontrolle und Steuerung von Leistungen und Kosten der Ärzte |  | 2006-01-01 | 2008-01-01 |
+| [851.713](851.713%20Regierungsratsbeschluss%20zum%20Vertrag%20%C3%BCber%20den%20Taxpunktwert%20zu%20TARMED%20f%C3%BCr%20das%20Kantonsspital.md) | Regierungsratsbeschluss zum Vertrag über den Taxpunktwert zu TARMED für das Kantonsspital |  | 2006-01-01 | 2008-01-01 |
 | [851.714](851.714%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20der%20%C3%A4rztlichen%20Leistungen%20f%C3%BCr%20die%20Schweizerische%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif der ärztlichen Leistungen für die Schweizerische Unfallversicherungsanstalt |  | 1982-10-01 | 1982-10-01 |
 | [851.715](851.715%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20der%20zahn%C3%A4rztlichen%20Leistungen%20f%C3%BCr%20die%20Union%20Schweizerischer%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif der zahnärztlichen Leistungen für die Union Schweizerischer Krankenkassenverbände |  | 1991-07-01 | 1991-07-01 |
 | [851.716](851.716%20Regierungsratsbeschluss%20%C3%BCber%20den%20provisorischen%20Tarif%20f%C3%BCr%20die%20Physiotherapie.md) | Regierungsratsbeschluss über den provisorischen Tarif für die Physiotherapie |  | 1998-01-01 | 1998-01-01 |
@@ -29,5 +29,6 @@
 | [851.724](851.724%20Regierungsratsbeschluss%20zum%20kantonalen%20Anschlussvertrag%20Logop%C3%A4die.md) | Regierungsratsbeschluss zum kantonalen Anschlussvertrag Logopädie |  | 1998-01-01 | 1998-01-01 |
 | [851.725](851.725%20Regierungsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20%C3%BCber%20den%20f%C3%BCr%20den%20Schweizer%20Berufsverband%E2%80%A6.md) | Regierungsratsbeschluss über die Vereinbarung über den für den Schweizer Berufsverband der Krankenschwestern und Krankenpfleger in der spitalexternen Kranken- und Gesundheitspflege anwendbaren Taxpunktwert |  | 1998-01-01 | 1998-01-01 |
 | [851.726](851.726%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarifvertrag%20betreffend%20Taxpunktwert%20von%20Hebammen.md) | Regierungsratsbeschluss über den Tarifvertrag betreffend Taxpunktwert von Hebammen |  | 2000-01-01 | 2007-08-01 |
-| [851.727](851.727%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vertrag%20betreffend%20Pflegeleistungen%E2%80%A6%20%28Pflegeheimvertrag-tarifsuisse%29.md) | Regierungsratsbeschluss über den Vertrag betreffend Pflegeleistungen gemäss dem Bundesgesetz über die Krankenversicherung (Pflegeheimvertrag-tarifsuisse) |  | 2005-01-01 | 2007-01-01 |
+| [851.727](851.727%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vertrag%20betreffend%20Pflegeleistungen%E2%80%A6%20%28Pflegeheimvertrag-tarifsuisse%29.md) | Regierungsratsbeschluss über den Vertrag betreffend Pflegeleistungen gemäss dem Bundesgesetz über die Krankenversicherung (Pflegeheimvertrag-tarifsuisse) |  | 2005-01-01 | 2008-01-01 |
 | [851.728](851.728%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarifvertrag%20f%C3%BCr%20die%20ambulante%20Grund%E2%80%A6%20%28Spitexvertrag%29%20%282007%29.md) | Regierungsratsbeschluss über den Tarifvertrag für die ambulante Grund- und Behandlungspflege im Kurhaus am Sarnersee in Wilen (Spitexvertrag) |  | 2007-11-05 | 2007-11-05 |
+| [851.729](851.729%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarifvertr%C3%A4ge%20gem%C3%A4ss%20KVG%20%28station%C3%A4re%20Psychiatrie%29.md) | Regierungsratsbeschluss über die Tarifverträge gemäss KVG (stationäre Psychiatrie) |  | 2008-01-01 | 2008-01-01 |
