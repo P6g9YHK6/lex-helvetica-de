@@ -4,7 +4,7 @@ nr: "901"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://bl.clex.ch/app/de/texts_of_law/901"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2008-02-21"
 in_force_since: "2003-01-01"
@@ -371,9 +371,22 @@ Ebene mit der Vorsorge oder Fürsorge im Gesundheitswesen befassen, Beiträge le
 
 [^art_42-1]: Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
 
-### § 43 Krankenfürsorge <a id="art-43"></a>
+### § 43[^art_43-1] Spitex <a id="art-43"></a>
 
-Die Gemeinden sorgen dafür, dass bedürftige, hilflose oder vernachlässigte Kranke die notwendige Behandlung und Pflege erhalten.
+<sup>1</sup> Die Gemeinden stellen die Koordination und das Angebot der spitalexternen Haus- und Krankenpflege (Spitex) sicher. Sie tragen die daraus entstehenden Kosten nach Abzug der Beiträge Dritter und eines angemessenen Anteils der Leistungsbezüger.
+
+<sup>2</sup> Das Spitex-Angebot umfasst mindestens die Leistungen, welche durch die Sozialversiche-rungen als Pflichtleistungen vergütet werden, die erforderlichen Hauswirtschaftsleistungen, die Betreuungsangebote, die Mahlzeitendienste sowie die Tages- und Nachtangebote.
+
+<sup>3</sup> Der Regierungsrat erlässt unter Mitwirkung der Gemeinden die erforderlichen Standards für eine kantonsweit einheitliche Qualitätssicherung. Er kann diesbezüglich bereits bestehende Qualitätsstandards von Fachorganisationen verbindlich erklären.
+
+<sup>4</sup> Die Gemeinden vollziehen im Bereich der Spitex die Übergangsbestimmung zu bis [^art_43-2]
+
+[^art_43-1]: Fassung vom 21. Juni 2007 (GS 36.272; Absatz 4 GS 36.267), in Kraft seit 1. Januar 2008.
+[^art_43-2]: Bbl 2006 8341
+
+### Art. 101 <a id="art-101"></a>
+
+gemäss Ziffer 24 des Bundesgesetzes vom 6. Oktober 2006 über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) und tragen die daraus entstehenden Kosten.
 
 ### § 44 Transport von Kranken und Verunfallten <a id="art-44"></a>
 
@@ -389,6 +402,8 @@ Der Regierungsrat erlässt zur Verhütung und Bekämpfung gesundheitsschädliche
 
 ## VIII.
 
+11
+
 ### § 46[^art_46-1] Bekämpfung der Tuberkulose <a id="art-46"></a>
 
 <sup>1</sup> Private gemeinnützige Organisationen können im Rahmen der Bekämpfung der Tuberkulose sowie in der Tuberkulosefürsorge mit Aufgaben betraut werden. Sie erhalten einen jährlichen Beitrag.
@@ -401,9 +416,7 @@ Der Regierungsrat erlässt zur Verhütung und Bekämpfung gesundheitsschädliche
 
 <sup>1</sup> Personen, die eine übertragbare Krankheit weiterverbreiten können, dürfen nötigenfalls gegen ihren Willen vom Kantonsarzt zur Absonderung in einer geeigneten Anstalt untergebracht oder zurückbehalten werden.[^art_47-2]
 
-<sup>2</sup> Die Vorschriften über die gerichtliche Beurteilung und das Verfahren bei fürsorgerischer Freiheitsentziehung gelten sinngemäss, ausgenommen diejenigen 11
-
-über die Begutachtung.
+<sup>2</sup> Die Vorschriften über die gerichtliche Beurteilung und das Verfahren bei fürsorgerischer Freiheitsentziehung gelten sinngemäss, ausgenommen diejenigen über die Begutachtung.
 
 [^art_47-1]: Fassung vom 7. Dezember 1981 (GS 28.1 00), in Kraft seit 1. Oktober 1982.
 [^art_47-2]: Fassung vom 7. Februar 2002 (GS 34.512), in Kraft seit 1. Januar 2003.
@@ -428,7 +441,7 @@ Der Regierungsrat erlässt zur Verhütung und Bekämpfung gesundheitsschädliche
 
 ### § 47c[^art_47c-1] Hygiene in den öffentlichen Schwimmbädern <a id="art-47c"></a>
 
-Der Kanton kontrolliert das Wasser der öffentlichen Schwimmbäder. Die Kosten der Kontrollen werden dem Eigentümer belastet.
+Der Kanton kontrolliert das Wasser der öffentlichen Schwimmbäder. Die Kosten der Kontrollen werden dem Eigentümer belastet. 12
 
 [^art_47c-1]: Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
 
@@ -444,9 +457,7 @@ Der Kanton kontrolliert das Wasser der öffentlichen Schwimmbäder. Die Kosten d
 
 ### § 47e[^art_47e-1] Vollzug öffentlicher Aufgaben durch Private <a id="art-47e"></a>
 
-Die mit öffentlichen Aufgaben betrauten Privaten stehen unter staatlicher Auf- 12
-
-sicht. Für sie gelten hinsichtlich Amtsgeheimnis und Haftung die gleichen Bestimmungen wie für Beamte. Der Staat hat ihnen gegenüber ein Rückgriffsrecht. Zur Deckung ihrer Haftung haben die Privaten eine Haftpflichtversicherung abzuschliessen.
+Die mit öffentlichen Aufgaben betrauten Privaten stehen unter staatlicher Aufsicht. Für sie gelten hinsichtlich Amtsgeheimnis und Haftung die gleichen Bestimmungen wie für Beamte. Der Staat hat ihnen gegenüber ein Rückgriffsrecht. Zur Deckung ihrer Haftung haben die Privaten eine Haftpflichtversicherung abzuschliessen.
 
 bis [^art_47e-2]
 
@@ -469,7 +480,7 @@ bis [^art_47e-2]
 
 <sup>1</sup> Der Kanton bietet ambulante Therapien für drogenkranke Personen an.
 
-<sup>2</sup> Kanton und Gemeinden richten Unterstützungen für stationäre Therapien drogenkranker Personen aus. Die Einzelheiten richten sich nach der Sozialhilfegesetzgebung.
+<sup>2</sup> Kanton und Gemeinden richten Unterstützungen für stationäre Therapien drogenkranker Personen aus. Die Einzelheiten richten sich nach der Sozialhilfegesetzgebung. 13
 
 [^art_47g-1]: Fassung vom 21. Juni 2001 (GS 34.143), in Kraft seit 1. Januar 2002.
 
@@ -483,9 +494,9 @@ bis [^art_47e-2]
 
 ### § 49 Bewilligung <a id="art-49"></a>
 
-<sup>1</sup> Wer gegen Entgelt serienmässig Arzneimittel herstellt oder im Grosshandel 13
+<sup>1</sup> Wer gegen Entgelt serienmässig Arzneimittel herstellt oder im Grosshandel
 
-abgibt, bedarf einer Bewilligung der Direktion .
+<sup>1</sup> abgibt, bedarf einer Bewilligung der Direktion .
 
 <sup>2</sup> Bei freiverkäuflichen Arzneimitteln ist eine Bewilligung nur zur Herstellung erforderlich.
 
@@ -507,7 +518,7 @@ abgibt, bedarf einer Bewilligung der Direktion .
 
 ### § 51 Gutachten der IKS <a id="art-51"></a>
 
-Die von der IKS zu prüfenden Heilmittel dürfen erst in den Verkehr gebracht werden, nachdem sie von ihr als zulässig befunden und registriert worden sind.
+Die von der IKS zu prüfenden Heilmittel dürfen erst in den Verkehr gebracht werden, nachdem sie von ihr als zulässig befunden und registriert worden sind. 14
 
 ### § 52 Abgabe von Heilmitteln und Medizinalfutter <a id="art-52"></a>
 
@@ -520,7 +531,7 @@ Die von der IKS zu prüfenden Heilmittel dürfen erst in den Verkehr gebracht we
 
 ### § 53 Anpreisung <a id="art-53"></a>
 
-<sup>1</sup> Verboten sind: 14
+<sup>1</sup> Verboten sind:
 
 a. Arzneimittelanpreisungen, die irreführend oder anstössig sind oder zu zweckwidrigem Gebrauch anregen
 
@@ -552,13 +563,13 @@ Wer diesem Gesetz oder den auf ihm beruhenden Erlassen zuwiderhandelt, wird mit 
 
 ### § 56 Beschwerde <a id="art-56"></a>
 
-<sup>1</sup> Gegen Verfügungen der Direktion[^art_56-1] kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden[^art_56-2]
+<sup>1</sup> Gegen Verfügungen der Direktion[^art_56-1] kann innert 10 Tagen beim Regierungsrat 15
+
+Beschwerde erhoben werden[^art_56-2]
 
 <sup>2</sup> Gegen Verfügungen des Kantonsarztes, welche die Bekämpfung übertragbarer Krankheiten des Menschen betreffen, kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Vorbehalten bleibt § 47 Absatz 2.[^art_56-3]
 
-<sup>3</sup> Verfügungen und Entscheide, welche die Bekämpfung übertragbarer Krankheiten des Menschen betreffen, sind sofort vollstreckbar. Der Beschwerde gegen solche Verfügungen kommt keine aufschiebende Wirkung zu. Auf Gesuch hin kann die Beschwerdeinstanz bei Vorliegen besonderer Umstände den Vollzug der angefochtenen Verfügung aufschieben, wenn das Interesse der Seuchenbe- 15
-
-kämpfung nicht entgegensteht.[^art_56-4]
+<sup>3</sup> Verfügungen und Entscheide, welche die Bekämpfung übertragbarer Krankheiten des Menschen betreffen, sind sofort vollstreckbar. Der Beschwerde gegen solche Verfügungen kommt keine aufschiebende Wirkung zu. Auf Gesuch hin kann die Beschwerdeinstanz bei Vorliegen besonderer Umstände den Vollzug der angefochtenen Verfügung aufschieben, wenn das Interesse der Seuchenbekämpfung nicht entgegensteht.[^art_56-4]
 
 [^art_56-1]: Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 [^art_56-2]: Fassung vom 13. Juni 1989 (GS 29.697), in Kraft seit 1. Januar 1989.
@@ -588,27 +599,24 @@ Personen, denen vor Inkrafttreten dieses Gesetzes die Bewilligung zur Ausübung 
 
 Durch dieses Gesetz werden sämtliche Bestimmungen früherer Erlasse, die zu ihm in Widerspruch stehen, aufgehoben, insbesondere:
 
-<sup>5</sup> a. das Gesetz vom 20. Februar 1865 über das Sanitätswesen
+<sup>7</sup> a. das Gesetz vom 20. Februar 1865 über das Sanitätswesen
 
-<sup>6</sup> b. das Gesetz vom 11. September 1947 über die Abänderung des Sanitätsgesetzes vom 20. Februar 1865 in bezug auf die Ausübung der Heilkunde
+<sup>8</sup> b. das Gesetz vom 11. September 1947 über die Abänderung des Sanitätsgesetzes vom 20. Februar 1865 in bezug auf die Ausübung der Heilkunde
 
-c. das Gesetz vom 16. Mai 1938[^art_60-1] betreffend die Ausübung der Zahnheilkunde
+c. das Gesetz vom 16. Mai 1938[^art_60-1] betreffend die Ausübung der Zahnheilkunde 16
 
-d. das Gesetz vom 28. September 1908[^art_60-2] betreffend das Hebammenwesen (vorbehältlich der Ansprüche auf ein Ruhegehalt für Hebammen, die am 1. Juli 1974 bereits im Ruhestand waren) [^art_60-3]
+d. das Gesetz vom 28. September 1908<sup>10</sup> betreffend das Hebammenwesen (vorbehältlich der Ansprüche auf ein Ruhegehalt für Hebammen, die am 1. Juli 1974 bereits im Ruhestand waren) [^art_60-2]
 
 e. alle Erlasse, die sich auf die in den Buchstaben a–d angeführten Gesetze stützen.
 
 [^art_60-1]: GS 18.260
-[^art_60-2]: GS 16.7
-[^art_60-3]: Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
+[^art_60-2]: Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
 
 ### § 61 Ergänzung bisherigen Rechts <a id="art-61"></a>
 
 <sup>1</sup> Das Gesetz vom 19. Oktober 1931 über das Begräbniswesen wird wie folgt ergänzt: ...[^art_61-1]
 
-<sup>2</sup> Das Gesetz vom 12. Dezember 1955 über den gesundheitlichen Dienst in den 16
-
-Schulen wird wie folgt geändert: ...[^art_61-2]
+<sup>2</sup> Das Gesetz vom 12. Dezember 1955 über den gesundheitlichen Dienst in den Schulen wird wie folgt geändert: ...[^art_61-2]
 
 [^art_61-1]: SGS 903: § 14bis
 [^art_61-2]: 
@@ -619,8 +627,10 @@ Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_62-1]
 
 [^art_62-1]: Durch LRB vom 25. April 1974 auf den 1. Juli 1974 in Kraft gesetzt.
 
-<sup>5</sup> GS 7.543
+<sup>7</sup> GS 7.543
 
-<sup>6</sup> GS 19.582
+<sup>8</sup> GS 19.582
+
+<sup>1</sup> GS 16.7
 
 <sup>6</sup> SGS 902: §§ 1, 4,13,14 und 16
