@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [911.10.1](911.10.1%20Gesetz%20%C3%BCber%20Grangeneuve%20%28GnG%29.md) | Gesetz über Grangeneuve | GnG | 2003-01-01 | 2007-01-01 ([FR 2006_056](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1527/pdf_file)) |
+| [911.10.1](911.10.1%20Gesetz%20%C3%BCber%20Grangeneuve%20%28GnG%29.md) | Gesetz über Grangeneuve | GnG | 2003-01-01 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
 | [911.10.11](911.10.11%20Reglement%20%C3%BCber%20Grangeneuve%20%28GnR%29.md) | Reglement über Grangeneuve | GnR | 2007-07-01 | 2007-07-01 ([FR 2007_078](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1023/pdf_file)) |
 | [911.10.16](911.10.16%20Verordnung%20%C3%BCber%20die%20Schulgelder%2C%20die%20Geb%C3%BChren%20und%20die%20%C3%BCbrigen%20Kosten%20im%20Bereich%E2%80%A6%20%28GnGebV%29.md) | Verordnung über die Schulgelder, die Gebühren und die übrigen Kosten im Bereich Bildungsleistungen von Grangeneuve | GnGebV | 2005-07-01 | 2005-07-01 |
