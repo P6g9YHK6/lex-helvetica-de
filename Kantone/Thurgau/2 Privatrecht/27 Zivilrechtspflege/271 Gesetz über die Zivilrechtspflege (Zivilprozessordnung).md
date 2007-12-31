@@ -4,7 +4,7 @@ nr: "271"
 title: "Gesetz über die Zivilrechtspflege"
 short: "Zivilprozessordnung"
 link: "https://www.lexfind.ch/fe/de/tol/17945"
-version_date: "2007-06-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ vom 6. Juli 1988[^preamble-1]
 
 Die Bestimmungen dieses Gesetzes gelten für alle zivilrechtlichen Verfahren sowie für Ehrverletzungen, soweit nicht besondere Vorschriften eine Ausnahme begründen.
 
-[^art_1-1]: 2/2007 
+[^art_1-1]: 1/2008 
 
 ### I. Örtliche Zuständigkeit
 
@@ -37,7 +37,7 @@ Die Bestimmungen dieses Gesetzes gelten für alle zivilrechtlichen Verfahren sow
 <sup>2</sup> Das Bundesgesetz über den Gerichtsstand in Zivilsachen (GestG)[^art_2-2] gilt auch für die örtliche Zuständigkeit von Streitigkeiten im Bereich des kantonalen Zivilrechts.
 
 [^art_2-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
-[^art_2-2]: 2/2007 
+[^art_2-2]: 1/2008 
 
 #### Vorsorgliche Massnahmen des kantonalen Rechts
 
@@ -47,10 +47,10 @@ Für vorsorgliche Massnahmen des kantonalen Rechts ist der Richter nach Artikel 
 
 1\) Vom Bundesrat gemäss Art. 52 SchlT ZGB und Art. 29 SchKG genehmigt am 22. Dezember 1988, in Kraft gesetzt auf den 1. Januar 1989. 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 3) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 4) SR 272
 
-2/2007 1
+1/2008 1
 
 [^art_2a-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
-[^art_2a-2]: 2/2007 
+[^art_2a-2]: 1/2008 
 
 ### §§ 3 – 15[^3_15_1-1]
 
@@ -122,7 +122,7 @@ Richterliche Vereinigung und Trennung von Prozessen verändern die Zuständigkei
 
 <sup>3</sup> Der Erwerber nimmt den Prozess in der Lage auf, in der er ihn vorfindet.
 
-2/2007 3
+1/2008 3
 
 ### III. Beteiligung Dritter am Rechtsstreit
 
@@ -199,7 +199,7 @@ Soweit das Gesetz es nicht ausdrücklich ausschliesst, kann eine Partei die Proz
 
 1\) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 2) SR 935.61
 
-2/2007 5 1)<sup>3</sup> Ein nach dem BGFA[^art_31-1] zugelassener Anwalt gilt als allgemein Bevollmächtigter der Partei, für die er handelt.
+1/2008 5 1)<sup>3</sup> Ein nach dem BGFA[^art_31-1] zugelassener Anwalt gilt als allgemein Bevollmächtigter der Partei, für die er handelt.
 
 [^art_31-1]: SR 935.61
 
@@ -269,7 +269,7 @@ Bei wiederkehrenden Leistungen ist, wenn sich der Streit auf die Leistungspflich
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2007 7
+1/2008 7
 
 #### Klagenhäufung, Widerklage
 
@@ -335,7 +335,7 @@ Bei Streitigkeiten, welche die Sicherstellung einer Forderung oder ein Pfandrech
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) 210 3) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 4) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 5) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 6) SR 151.1
 
-2/2007 9
+1/2008 9
 
 [^art_43-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 [^art_43-2]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
@@ -418,7 +418,7 @@ Die Bezirksgerichte beurteilen erstinstanzlich sämtliche zivilrechtlichen Strei
 
 1\) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 3) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000. 4) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 5) 210 6) SR 151.1
 
-2/2007 11
+1/2008 11
 
 [^art_48-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 [^art_48-2]: 279; SR 279
@@ -498,7 +498,7 @@ Ein Friedensrichter, Gerichtsschreiber oder Richter kann abgelehnt werden, wenn 
 
 1\) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 2) Fassung gemäss G betreffend die Abschaffung des Beamtenstatus vom 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 
-2/2007 13
+1/2008 13
 
 #### Behörden
 
@@ -573,7 +573,7 @@ Für Ausstandsentscheide nach § 55 Ziffer 3 sind wenigstens drei unangefochtene
 
 <sup>4</sup> Die Vorladungen erfolgen schriftlich unter Androhung der Säumnisfolgen. Ist der Wohn- oder Aufenthaltsort einer Partei unbekannt, erfolgt die Vorladung durch das Amtsblatt und, wenn es der Richter für angezeigt erachtet, durch die geeigneten öffentlichen Blätter.
 
-2/2007 15
+1/2008 15
 
 #### Vorladungsfrist
 
@@ -639,7 +639,7 @@ Wer eine Stunde nach dem in der Vorladung für die Verhandlung angesetzten Zeitp
 
 <sup>2</sup> Ist der letzte Tag der Frist ein Samstag oder ein öffentlicher Ruhetag, endigt sie am folgenden Werktag.
 
-2/2007 17
+1/2008 17
 
 #### Einfluss der Gerichtsferien
 
@@ -713,7 +713,7 @@ Die Gerichtsgebühren sind im Rahmen der Gebührenordnung nach dem Streitwert un
 
 <sup>2</sup> Soweit das Verfahren nicht vollständig zugunsten einer Partei ausgeht oder eine Partei unnötige Kosten verursacht hat, werden die Kosten in der Regel anteilsmässig verlegt.
 
-2/2007 19
+1/2008 19
 
 <sup>3</sup> In Streitigkeiten aus Familienrecht oder unter nahen Verwandten kann das Gericht die Kosten anders verlegen.
 
@@ -766,7 +766,7 @@ Die Gerichtsgebühren sind im Rahmen der Gebührenordnung nach dem Streitwert un
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2007 21
+1/2008 21
 
 ### C. Unentgeltliche Prozessführung
 
@@ -836,7 +836,7 @@ Fallen die Voraussetzungen für die Bewilligung der unentgeltlichen Prozessführ
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
 
-2/2007 23
+1/2008 23
 
 <sup>2</sup> Die Parteien und ihre Vertreter haben sich in ihren Vorbringen möglichster Kürze zu befleissen und Abschweifungen, Wiederholungen und Ungebühr gegen Richter, Prozessgegner, Zeugen oder Sachverständige zu vermeiden.
 
@@ -912,7 +912,7 @@ Soweit das Gesetz nichts anderes vorschreibt, ist das Verfahren vor den richterl
 
 1\) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) SR 210
 
-2/2007 25
+1/2008 25
 
 [^art_92a-1]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 [^art_92a-2]: SR 935.61
@@ -995,7 +995,7 @@ Der Richter darf einer Partei weder mehr noch anderes zusprechen, als sie selbst
 
 <sup>1</sup> Über die gerichtlichen Verhandlungen führt die Kanzlei in chronologischer Ordnung ein schriftliches Protokoll. Über die zusätzliche Verwendung von technischen Hilfsmitteln entscheidet das Gericht.
 
-2/2007 27
+1/2008 27
 
 <sup>2</sup> Im Protokoll sind Ort und Zeit der Gerichtsverhandlung, die dabei mitwirkenden Personen, die Parteien, die von ihnen gestellten Rechtsbegehren, die vorgebrachten erheblichen Tatsachen, die Beweisanträge, die Bestreitungen sowie alle Beschlüsse und Urteile aufzunehmen und die von den Parteien ergriffenen Rechtsmittel vorzumerken.
 
@@ -1059,7 +1059,7 @@ Für die Gültigkeit eines Urteils oder Beschlusses ist die absolute Mehrheit de
 
 <sup>2</sup> Soweit nicht die Voraussetzungen mündlicher Eröffnung mit Rechtswirksamkeit erfüllt sind, ist jedes Erkenntnis schriftlich zu eröffnen. Schriftlich eröffnete Erkenntnisse sind mit der Unterschrift des Präsidenten und des Gerichtsschreibers, soweit dieser mitzuwirken hat, und mit dem Amtsstempel zu versehen.
 
-2/2007 29
+1/2008 29
 
 <sup>3</sup> Kann einer Partei ein Erkenntnis nicht auf dem ordentlichen Weg bekanntgegeben werden, ist der Inhalt des Rechtsspruches im kantonalen Amtsblatt und nach Bedarf in weiteren Publikationsorganen zu veröffentlichen.
 
@@ -1131,7 +1131,7 @@ Die eine Streitsache erledigenden Entscheide aufgrund von Abstand vom Prozess, V
 
 1\) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2007 31
+1/2008 31
 
 ## Besonderer Teil
 
@@ -1191,7 +1191,7 @@ Einer Partei, die zum Vermittlungsvorstand nicht pünktlich erscheint oder die s
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2007 33
+1/2008 33
 
 #### Vergleich
 
@@ -1271,7 +1271,7 @@ Nimmt ein Kläger vom Vermittlungsverfahren Abstand, hat der Friedensrichter hie
 
 1\) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2007 35
+1/2008 35
 
 #### Protokollführung
 
@@ -1351,7 +1351,7 @@ An Stelle der Weisung tritt:
 
 1\) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) 210 3) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007.
 
-2/2007 37
+1/2008 37
 
 #### Behebung von Mängeln
 
@@ -1423,7 +1423,7 @@ Ist die Klageantwort nicht rechtzeitig eingereicht worden, ist der beklagten Par
 
 Tatsachen und Anträge, die nicht in den Prozessschriften enthalten sind, können zwar in der Hauptverhandlung noch geltend gemacht werden, doch werden unentschuldbare Unvollständigkeiten mit Ordnungsbusse bestraft; zudem kann das Gericht Verschiebung der Tagfahrt und Zustellung eines Protollauszuges auf Kosten der fehlbaren Partei beschliessen.
 
-2/2007 39
+1/2008 39
 
 #### Referentenaudienz
 
@@ -1497,7 +1497,7 @@ Das Gericht kann das Verfahren zunächst auf einzelne Fragen beschränken, wenn 
 
 <sup>1</sup> Wenn nach der Hauptverhandlung ein Beweisverfahren notwendig geworden ist, muss zur Abnahme der Beweise, soweit sie vor dem urteilenden Gericht selbst stattfindet, sowie zur Würdigung der Beweisergebnisse und zur Urteilsfällung eine Verhandlung angeordnet werden. Jeder Partei steht in der Regel nur ein Vortrag zu.
 
-2/2007 41
+1/2008 41
 
 <sup>2</sup> Die Beweiswürdigung findet mündlich im Anschluss an die Beweisabnahme statt. Das Gericht kann nach Anhören der Parteien schriftliche Beweiswürdigung beschliessen. Die Parteien können auf eine Beweiswürdigung verzichten.
 
@@ -1581,7 +1581,7 @@ Es gelten folgende besondere Vorschriften:
 
 1\) Fassung gemäss G vom 20. Dezember 2006, vom Bund genehmigt am 20. April 2007, in Kraft gesetzt auf den 1. Juni 2007. 2) SR 281.1 3) SR 220 4) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 5) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002. 6) 700
 
-2/2007 43
+1/2008 43
 
 [^art_151-1]: 210
 
@@ -1656,7 +1656,7 @@ Das Untersuchungsverfahren greift Platz:
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2007 45
+1/2008 45
 
 [^art_157-1]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
 
@@ -1726,9 +1726,12 @@ Das summarische Verfahren greift Platz:
 
 <sup>4.</sup> bei Verfügungen gemäss SchKG[^art_161-1] (§ 175);
 
-<sup>5.</sup> für vorsorgliche Massnahmen in hängigen Prozessen.
+<sup>5.</sup> für vorsorgliche Massnahmen in hängigen Prozessen;
+
+<sup>6.[^art_161-2]</sup> für die Überprüfung von polizeilichen Anordnungen bei häuslicher Gewalt.
 
 [^art_161-1]: SR 210
+[^art_161-2]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 #### Verfahren
 
@@ -1740,9 +1743,9 @@ Das summarische Verfahren greift Platz:
 
 <sup>3</sup> Der Gerichtspräsident kann den Sachverhalt in der Regel durch das Einholen von Urkunden, Amtsberichten oder Gutachten, durch Augenschein oder Befragung der Parteien abklären.
 
-1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) SR 281.1
+1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) SR 281.1 3) Fassung gemäss G vom 21. März 2007 betreffend die Änderung des Polizeigesetzes, in Kraft gesetzt auf den 1. Januar 2008.
 
-2/2007 47 1)<sup>4</sup> Im Eheschutzverfahren sind die Parteien persönlich anzuhören. Zudem kann der Gerichtspräsident die Kinder befragen und Zeugen einvernehmen. Die Anhörungen und Zeugeneinvernahmen erfolgen in Abwesenheit von Dritten und insbesondere von Rechtsvertretern. Die Parteien haben Gelegenheit, die vom Gerichtspräsidenten gesammelten Beweise mündlich oder schriftlich zu würdigen.
+1/2008 47 1)<sup>4</sup> Im Eheschutzverfahren sind die Parteien persönlich anzuhören. Zudem kann der Gerichtspräsident die Kinder befragen und Zeugen einvernehmen. Die Anhörungen und Zeugeneinvernahmen erfolgen in Abwesenheit von Dritten und insbesondere von Rechtsvertretern. Die Parteien haben Gelegenheit, die vom Gerichtspräsidenten gesammelten Beweise mündlich oder schriftlich zu würdigen.
 
 1)<sup>5</sup> Der Gerichtspräsident kann den Gerichtsschreiber beiziehen.
 
@@ -1808,7 +1811,7 @@ Bedürfen die Verhältnisse, mit Rücksicht auf welche eine Verfügung nachgesuc
 
 Könnte der Gegenpartei aus der vorsorglichen Verfügung ein Schaden erwachsen, hat der Gerichtspräsident den Erlass derselben davon abhängig zu machen, dass der Gesuchsteller innert bestimmter kurzer Frist für die mutmassliche Schädigung Sicherheit leistet.
 
-2/2007 49
+1/2008 49
 
 ### C. Beweissicherung
 
@@ -1884,7 +1887,7 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 1\) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 3) SR 831.42 4) SR 220 5) SR 211.412.11
 
-2/2007 51 14a.[^art_172-16]Verpflichtung zur Leistung von besonderen Beiträgen (Artikel 286 Absatz 3 ZGB);
+1/2008 51 14a.[^art_172-16]Verpflichtung zur Leistung von besonderen Beiträgen (Artikel 286 Absatz 3 ZGB);
 
 <sup>15.</sup> Massnahmen zur Sicherung von Unterhaltsansprüchen (Artikel 291/292);
 
@@ -1995,7 +1998,7 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 1\) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 2) SR 211.231
 
-2/2007 53 8. Ansetzung von Zahlungsfristen an einen eingetragenen Partner und Anordnung der Sicherstellung (Artikel 23);
+1/2008 53 8. Ansetzung von Zahlungsfristen an einen eingetragenen Partner und Anordnung der Sicherstellung (Artikel 23);
 
 <sup>9.</sup> Anordnungen betreffend die güterrechtlichen Verhältnisse in einer eingetragenen Partnerschaft, soweit das Partnerschaftsgesetz[^art_172a-3] auf die
 
@@ -2071,7 +2074,7 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2007 55 25. Einberufung der Generalversammlung auf Begehren von Genossenschaftern (Artikel 881 Absatz 3);
+1/2008 55 25. Einberufung der Generalversammlung auf Begehren von Genossenschaftern (Artikel 881 Absatz 3);
 
 <sup>25a.[^art_173-12]Abberufung</sup> von Mitgliedern der Verwaltung oder der Kontrollstelle der Genossenschaft sowie anderer von der Generalversammlung gewählter Bevollmächtigter oder Beauftragter, die Durchführung einer Neuwahl und die danach erforderlichen Massnahmen (Artikel 890 Absatz 2);
 
@@ -2178,7 +2181,7 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 1\) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 3) SR 291
 
-2/2007 57
+1/2008 57
 
 ### VIII.[^viii_1-1]
 
@@ -2256,7 +2259,7 @@ Geht ein Beweismittel verloren, trifft der Nachteil in der Regel die beweispflic
 
 <sup>2.</sup> die Partei, welcher der Beweis obliegt, und allenfalls die Beweismittel, mit denen er geführt werden soll;
 
-2/2007 59 die Fristen, innert welcher die einzelnen Beweismittel einzureichen oder anzumelden sind;
+1/2008 59 die Fristen, innert welcher die einzelnen Beweismittel einzureichen oder anzumelden sind;
 
 <sup>4.</sup> die zu leistenden Kostenvorschüsse;
 
@@ -2336,7 +2339,7 @@ Ein Augenschein wird von Amtes wegen oder auf Antrag einer Partei angeordnet, we
 
 <sup>2</sup> Der Augenschein wird vorgenommen, auch wenn eine Partei an dem dafür angesetzten Tag ohne genügende Entschuldigung ausbleibt.
 
-2/2007 61
+1/2008 61
 
 #### Zuziehung von Sachverständigen und Zeugen
 
@@ -2420,7 +2423,7 @@ Die Sachverständigen haben nach bestem Wissen und Gewissen zu amten und sind zu
 
 <sup>2</sup> Sind mehrere Sachverständige bestellt und sind sie sich nicht einig, erstattet jeder von ihnen ein Gutachten.
 
-2/2007 63
+1/2008 63
 
 <sup>3</sup> Der Gerichtspräsident sorgt für den beförderlichen Eingang des Gutachtens; er kann den Sachverständigen Fristen setzen, gegen Säumige mit Ordnungsbusse einschreiten und ihnen den Auftrag entziehen.
 
@@ -2494,7 +2497,7 @@ Die Abhörung von Zeugen in einem Rechtsstreit hat zum Zweck, diejenigen vom Ric
 
 1\) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 2) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf den 1. August 2002.
 
-2/2007 65 Träger eines Amtsgeheimnisses, solange sie nicht von diesem entbunden worden sind, mit Bezug auf Wahrnehmungen, die unter das Amtsgeheimnis fallen. Der entsprechende Entscheid wird vom Gericht eingeholt, sofern dieses nicht den Zeugen dazu verhält;
+1/2008 65 Träger eines Amtsgeheimnisses, solange sie nicht von diesem entbunden worden sind, mit Bezug auf Wahrnehmungen, die unter das Amtsgeheimnis fallen. Der entsprechende Entscheid wird vom Gericht eingeholt, sofern dieses nicht den Zeugen dazu verhält;
 
 <sup>4.</sup> Personen, die zur Schande oder zum unmittelbaren Nachteil für sich selber oder nächste Angehörige aussagen müssten.
 
@@ -2565,7 +2568,7 @@ Das Gericht kann von Amtsstellen und ausnahmsweise auch von Privatpersonen schri
 
 Die Aussagen der Zeugen werden schriftlich festgehalten. Die Aufzeichnungen sind vorzulesen. Der Zeuge hat die Richtigkeit des Protokolls unterschriftlich zu bestätigen.
 
-2/2007 67
+1/2008 67
 
 ### F. Persönliche Befragung
 
@@ -2633,7 +2636,7 @@ Die Berufung hemmt Rechtskraft und Vollstreckbarkeit des Urteils, nach Stellung 
 
 <sup>2</sup> Diese stellt der Gegenpartei sogleich eine Kopie der Berufungserklärung zu.
 
-2/2007 69
+1/2008 69
 
 #### Überweisung an die Berufungsinstanz
 
@@ -2709,7 +2712,7 @@ Ist die Berufung verspätet oder offensichtlich nicht zulässig, tritt die Beruf
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 3) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007.
 
-2/2007 71
+1/2008 71
 
 ### B. Rekurs
 
@@ -2784,7 +2787,7 @@ Der Rekurs hemmt Rechtskraft und Vollstreckbarkeit des angefochtenen Entscheides
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2007 73
+1/2008 73
 
 #### Anschlussrekurs, Novenrecht
 
@@ -2863,7 +2866,7 @@ Die Revision ist zulässig:
 
 1\) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) Aufgehoben durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2007 75
+1/2008 75
 
 <sup>2</sup> Er trifft die der Sachlage entsprechenden provisorischen Verfügungen und hemmt nötigenfalls die Vollstreckbarkeit des Erkenntnisses, wenn es noch nicht vollzogen ist.
 
@@ -2935,7 +2938,7 @@ Die Abstandserklärung hat zur Folge, dass der Prozess am Protokoll abgeschriebe
 
 <sup>2</sup> Mangels Vereinbarung der Parteien haben sie die Gerichtskosten in der Regel zu gleichen Teilen zu tragen.
 
-2/2007 77
+1/2008 77
 
 ### XIII. Vollstreckung
 
@@ -3019,7 +3022,7 @@ Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistu
 
 1\) SR 311.0
 
-2/2007 79
+1/2008 79
 
 ### Übergangs- und Schlussbestimmungen
 

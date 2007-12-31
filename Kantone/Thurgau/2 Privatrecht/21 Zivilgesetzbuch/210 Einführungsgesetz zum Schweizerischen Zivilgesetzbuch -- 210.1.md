@@ -3,7 +3,7 @@ canton: "TG"
 nr: "210"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch --> 210.1"
 link: "https://www.lexfind.ch/fe/de/tol/17917"
-version_date: "2005-06-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -41,7 +41,7 @@ Der Gemeinderat ist zuständig für:
 
 ### Vormundschaftsbehörde
 
-### 2/2005
+### 1/2008
 
 #### § 3 <a id="art-3"></a>
 
@@ -51,7 +51,7 @@ Die Vormundschaftsbehörde erfüllt die Aufgaben, die ihr gemäss Zivilgesetzbuc
 
 1\) SR 210 2) In Kraft gesetzt auf den 1. Juni 1992, vom Bund genehmigt am 27. August 1991. 3) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-2/2005 1 1a.<sup>1)</sup>Bezeichnung eines Beistandes für das Kind im Ehescheidungs- oder Ehetrennungsprozess (Artikel 147 ZGB<sup>2)</sup>);
+1/2008 1 1a.<sup>1)</sup>Bezeichnung eines Beistandes für das Kind im Ehescheidungs- oder Ehetrennungsprozess (Artikel 147 ZGB<sup>2)</sup>);
 
 - 2. Anfechtung der Anerkennung der Vaterschaft für die Heimat- oder Wohnsitzgemeinde (Artikel 259 Absatz 2 Ziffer 3 und Artikel 260a Absatz 1 ZGB<sup>2)</sup>);
 - 3. Übernahme der Beklagtenrolle bei Vaterschaftsklagen gemäss Artikel 261 Absatz 2 ZGB<sup>2)</sup>); 3a.<sup>3)</sup>Errichtung einer Beistandschaft bei Adoption eines Kindes vor der Einreise (Artikel 17 des Bundesgesetzes zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen<sup>4)</sup>); 3b.<sup>3)</sup>Errichtung einer Vormundschaft bei Adoption eines Kindes nach der Einreise (Artikel 18 des Bundesgesetzes zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen<sup>4)</sup>);
@@ -99,7 +99,7 @@ Die Vormundschaftsbehörde erfüllt die Aufgaben, die ihr gemäss Zivilgesetzbuc
 
 1\) SR 210 2) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 3) Fassung gemäss G vom 9. April 2003, vom Bund genehmigt am 2. Juli 2003, in Kraft gesetzt auf den 1. Oktober 2003.
 
-2/2005 3
+1/2008 3
 
 #### § 4<sup>1)</sup> <a id="art-41"></a>
 
@@ -131,7 +131,7 @@ Das Grundbuchamt ist zuständig für:
 
 ### Notariat
 
-### 2/2005
+### 1/2008
 
 #### § 8<sup>1)</sup> <a id="art-81"></a>
 
@@ -192,13 +192,13 @@ Das Bezirksamt ist zuständig für:
 
 1\) SR 210 2) SR 220 3) Aufgehoben durch G vom 15. Dezember 1993, vom Bund genehmigt am 27. Januar 1994. 4) Fassung gemäss G vom 9. April 2003, vom Bund genehmigt am 2. Juli 2003, in Kraft gesetzt auf den 1. Oktober 2003.
 
-2/2005 5
+1/2008 5
 
 ### Departemente des Regierungsrates
 
 ### 1) SR 210 2) SR 831.40 3) Fassung gemäss G vom 9. April 2003, vom Bund genehmigt am 2. Juli 2003, in 4) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in
 
-### 2/2005
+### 1/2008
 
 #### § 11 <a id="art-11"></a>
 
@@ -254,7 +254,7 @@ Das zuständige Departement ist als zentrale Behörde im Sinne von Artikel 316 A
 
 1\) Fassung gemäss G vom 9. April 2003, vom Bund genehmigt am 2. Juli 2003, in Kraft gesetzt auf den 1. Oktober 2003. 2) SR 210 3) SR 220 4) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 5) Gemäss RRB vom 7. Dezember 1999 ist das Departement für Justiz und Sicherheit zuständig. 6) SR 291
 
-2/2005 7
+1/2008 7
 
 ### Grundbuch- und Notariatsinspektorat
 
@@ -285,7 +285,7 @@ Der Regierungsrat ist zuständig für:
 
 ### Vormundschaftsbehörde
 
-### 2/2005
+### 1/2008
 
 #### § 16 <a id="art-16"></a>
 
@@ -337,7 +337,7 @@ Der Regierungsrat bezeichnet für jedes Grundbuchamt und Notariat ein stellvertr
 
 1\) Fassung gemäss G vom 20. November 1996, in Kraft gesetzt auf den 1. April 1997. 2) Fassung gemäss G vom 10. Mai 2000, vom Bund genehmigt am 14. August 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-2/2005 9
+1/2008 9
 
 ## C. Zivilstandsamt
 
@@ -373,7 +373,7 @@ Jeder Bezirk hat ein Zivilstandsamt.
 
 ### Bekanntgabe von Daten
 
-### 2/2005
+### 1/2008
 
 #### § 23c<sup>1)</sup> <a id="art-23c"></a>
 
@@ -419,7 +419,7 @@ Die Urkunde wird in der Regel von der Urkundsperson abgefasst.
 
 Behinderten ist der Inhalt der Urkunde in einer ihnen verständlichen Form mitzuteilen. Ist der Beizug von Hilfspersonen oder Sachverständigen nötig, haben diese die Urkunde mitzuunterzeichnen und zu bestätigen, dass die Übermittlung des Inhaltes der Urkunde an den Behinderten sorgfältig und vollständig erfolgt ist.
 
-2/2005 11
+1/2008 11
 
 ### Übersetzung
 
@@ -457,7 +457,7 @@ Für die Errichtung öffentlicher Urkunden über rechtlich erhebliche Tatsachen 
 
 ### Zweck, Inhalt
 
-### 2/2005
+### 1/2008
 
 #### § 33 <a id="art-33"></a>
 
@@ -497,7 +497,7 @@ Durch die amtliche Beglaubigung wird mit einem entsprechenden Vermerk die Echthe
 
 1\) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) Fassung gemäss G über das Elektrizitätswerk des Kantons Thurgau vom 26. April 2000, in Kraft gesetzt auf den 1. Januar 2001. 3) SR 210
 
-2/2005 13
+1/2008 13
 
 ### Recht der Persönlichkeit
 
@@ -532,7 +532,7 @@ Neue juristische Personen gemäss § 37 erlangen das Recht der Persönlichkeit m
 
 ### Privatrechtliche Körperschaften
 
-### 2/2005
+### 1/2008
 
 #### § 41 <a id="art-41"></a>
 
@@ -581,7 +581,7 @@ Mit der Genehmigung eines Abfindungsvertrages (Artikel 288 Absatz 2 Ziffer 2 ZGB
 
 1\) SR 210
 
-2/2005 15
+1/2008 15
 
 ## C. Kindesschutzmassnahmen
 
@@ -602,7 +602,7 @@ Wer in Ausübung amtlicher Tätigkeit erfährt, dass ein Kind misshandelt oder v
 
 ### Inventar
 
-### 2/2005
+### 1/2008
 
 #### § 49 <a id="art-49"></a>
 
@@ -667,7 +667,7 @@ Im Sinne von Artikel 383 Ziffer 6 ZGB<sup>1)</sup> können die Übernahme des Am
 
 1\) SR 210 2) Fassung gemäss G vom 9. April 2003, vom Bund genehmigt am 2. Juli 2003, in Kraft gesetzt auf den 1. Oktober 2003.
 
-2/2005 17
+1/2008 17
 
 ### Vormundschaftsrechnung
 
@@ -699,7 +699,7 @@ Für den Schaden gemäss Artikel 427 Absatz 1 ZGB<sup>1)</sup>, der weder durch 
 
 ### Unterbringung, Zurückbehaltung
 
-### 2/2005
+### 1/2008
 
 #### § 58 <a id="art-58"></a>
 
@@ -749,7 +749,7 @@ Eine gerichtliche Beurteilung gemäss Artikel 397d ZGB<sup>3)</sup> erfolgt durc
 
 1\) Eingefügt durch G betreffend die Änderung des Gesundheitsgesetzes vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997. 2) 810.1 3) SR 210 4) 271
 
-2/2005 19
+1/2008 19
 
 ## VI. Erbrecht
 
@@ -783,7 +783,7 @@ Die Siegelung der Erbschaft wird angeordnet, wenn ein Erbe es verlangt oder das 
 
 ### Amtliche Mitwirkung bei der Teilung
 
-### 2/2005
+### 1/2008
 
 #### § 65 <a id="art-65"></a>
 
@@ -828,9 +828,9 @@ Die Siegelung der Erbschaft wird angeordnet, wenn ein Erbe es verlangt oder das 
 
 1\) Fassung gemäss G vom 10. Mai 2000, vom Bund genehmigt am 14. August 2000, in Kraft gesetzt auf den 1. Januar 2001. 2) Aufgehoben durch G vom 15. Dezember 1993, vom Bund genehmigt am 27. Januar 1994. 3) SR 210 4) Fassung gemäss G vom 9. April 2003, vom Bund genehmigt am 2. Juli 2003, in Kraft gesetzt auf den 1. Oktober 2003.
 
-2/2005 21 5.<sup>1)</sup> für Ansprüche auf Rückerstattung von Kantonsbeiträgen an landwirtschaftliche Hochbauten;
+1/2008 21 5.<sup>1)</sup> für Ansprüche auf Rückerstattung von Kantonsbeiträgen an landwirtschaftliche Hochbauten;
 
-- 6.<sup>2)</sup> für die Kosten des Kantons bei der Sanierung von Altlasten, soweit sie dem Eigentümer des betroffenen Grundstückes überbunden werden können;
+- 6.<sup>2)</sup> für die Kosten des Kantons bei der Sanierung von mit Schadstoffen oder Abfällen belasteten Standorten, soweit die Kosten dem Eigentümer des betroffenen Grundstückes überbunden werden können;
 - 7.<sup>3)</sup> für Forderungen des Kantons aus Konzessionen oder Bewilligungen zur Nutzung öffentlichen Wassers, wenn die Nutzung mit dem betreffenden Grundstück einen engen Zusammenhang aufweist.
 - 4)<sup>2</sup> Das Grundpfandrecht gemäss Absatz 1 Ziffern 1 bis 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre.
 
@@ -852,7 +852,7 @@ Mit Ausnahme des Boden- und Untersees sind die nicht im Privateigentum stehenden
 
 ### Führung des Grundbuches
 
-### 2/2005
+### 1/2008
 
 #### § 71 <a id="art-71"></a>
 
@@ -860,7 +860,7 @@ Mit Ausnahme des Boden- und Untersees sind die nicht im Privateigentum stehenden
 
 - 1)<sup>2</sup> Das Grundbuch kann mit elektronischer Datenverarbeitung geführt werden.
 - 1) Eingefügt durch G vom 15. Dezember 1993, vom Bund genehmigt am 27. Januar 1994.
-- 2) Eingefügt durch G über die Abfallbewirtschaftung (Abfallgesetz) vom 10. Februar 1993 (814.04), in Kraft gesetzt auf den 1. September 1994.
+- 2) Fassung gemäss G über die Abfallbewirtschaftung vom 4. Juli 2007, in Kraft gesetzt auf den 1. Januar 2008.
 - 3) Fassung gemäss Wassernutzungsgesetz vom 25. August 1999 (721.8), in Kraft gesetzt auf den 1. Januar 2000.
 - 4) Fassung gemäss G vom 15. Dezember 1993, vom Bund genehmigt am 27. Januar 1994.
 - 5) SR 210
@@ -907,7 +907,7 @@ Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung 
 
 1\) Eingefügt durch G vom 15. Dezember 1993, vom Bund genehmigt am 27. Januar 1994. 2) SR 210 3) SR 211.432.1
 
-2/2005 23
+1/2008 23
 
 <sup>3</sup> Kommt eine Einigung nicht zustande, sind die Parteien an den Richter zu verweisen.
 
@@ -942,7 +942,7 @@ Die unter dem kantonalen Recht errichteten Pfandtitel sind vor der Anlage des Gr
 
 ### Bekanntmachung
 
-### 2/2005
+### 1/2008
 
 #### § 79 <a id="art-79"></a>
 
@@ -988,7 +988,7 @@ Für ergänzende Anordnungen im Sinne von Artikel 52 des Schlusstitels zum ZGB<s
 
 1\) SR 210 2) 271 3) Fassung gemäss G vom 10. Mai 2000, vom Bund genehmigt am 14. August 2000, in Kraft gesetzt auf den 1. Januar 2001. 4) RRB vom 30. Oktober 2001, ABl. 2001, Seiten 2365-2368; RRB vom 19. März 2002, ABl. 2002, Seiten 652-654; RRB vom 25. November 2003, ABl. 2003, Seiten 2510-2513; RRB vom 4. Mai 2004, ABl. 2004, Seiten 1094-1097. 5) 161.1
 
-2/2005 25
+1/2008 25
 
 ### Zivilstandsämter
 
@@ -1002,17 +1002,17 @@ Für ergänzende Anordnungen im Sinne von Artikel 52 des Schlusstitels zum ZGB<s
 
 ### Inkrafttreten
 
-### 2/2005
+### 1/2008
 
 ### 1) Fassung gemäss G vom 10. Mai 2000, vom Bund genehmigt am 14. August
 
 ### 2000.
 
-#### 2/2005
+#### 1/2008
 
-#### 2/2005
+#### 1/2008
 
-#### 2/2005
+#### 1/2008
 
 ##### § 86 <a id="art-86"></a>
 
