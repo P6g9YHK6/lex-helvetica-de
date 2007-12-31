@@ -2,17 +2,18 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [800.1](800.1%20Gesundheitsgesetz%20%28GG%29.md) | Gesundheitsgesetz | GG | 2004-01-01 | 2007-02-01 |
+| [800.1](800.1%20Gesundheitsgesetz%20%28GG%29.md) | Gesundheitsgesetz | GG | 2004-01-01 | 2008-01-01 |
 | [800.10](800.10%20Gesetz%20%C3%BCber%20die%20Krankenanstalten%20und%20-institutionen%20%28GKAI%29.md) | Gesetz über die Krankenanstalten und -institutionen | GKAI | 2004-07-16 | 2007-02-01 |
 | [800.102](800.102%20Reglement%20%C3%BCber%20den%20Gesundheits-%20und%20Ethikrat%20--%20800.103%20%281996%29.md) | Reglement über den Gesundheits- und Ethikrat --> 800.103 |  | 1996-12-01 | 1996-12-01 |
 | [800.104](800.104%20Beschluss%20betreffend%20die%20beim%20Vollzug%20des%20Gesundheitsgesetzes%20anfallenden%20Kosten.md) | Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten |  | 2001-06-15 | 2001-06-15 |
 | [800.11](800.11%20Verordnung%20%C3%BCber%20die%20Abweichungen%20der%20T%C3%A4tigkeit%20des%20Gesundheitsnetzes%20Wallis%20%28Subventionierung%29.md) | Verordnung über die Abweichungen der Tätigkeit des Gesundheitsnetzes Wallis (Subventionierung) |  | 2007-02-01 | 2007-02-01 |
+| [800.12](800.12%20Verordnung%20%C3%BCber%20die%20Subventionierung%20der%20Honorare%20der%20Kader%C3%A4rzte%20des%20Gesundheitsnetzes%20Wallis%20%28GNW%29.md) | Verordnung über die Subventionierung der Honorare der Kaderärzte des Gesundheitsnetzes Wallis (GNW) |  | 2008-01-01 | 2008-01-01 |
 | [800.15](800.15%20Verordnung%20%C3%BCber%20die%20Lohn-%20und%20die%20Sozialbedingungen%20sowie%E2%80%A6%20%28kantonale%20Krankenanstalten%29.md) | Verordnung über die Lohn- und die Sozialbedingungen sowie über die berufliche Vorsorge des Personals der psychiatrischen Institutionen des französischsprachigen Wallis und des Walliser Zentrums für Pneumologie (kantonale Krankenanstalten) |  | 2007-02-01 | 2007-02-01 |
 | [800.16](800.16%20Verordnung%20zur%20%C3%9Cbertragung%20der%20Infrastrukturen%20der%20Spit%C3%A4ler.md) | Verordnung zur Übertragung der Infrastrukturen der Spitäler |  | 2004-01-01 | 2007-02-01 |
 | [800.18](800.18%20Verordnung%20%C3%BCber%20die%20Zurverf%C3%BCgungstellung%20der%20Spitalinfrastrukturen%20und%20der%20medizinisch-technischen%E2%80%A6.md) | Verordnung über die Zurverfügungstellung der Spitalinfrastrukturen und der medizinisch-technischen Institute an das GNW |  | 2007-02-01 | 2007-02-01 |
