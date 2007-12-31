@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [930.11](930.11%20Forstverordnung.md) | Forstverordnung |  | 2002-01-01 | 2007-08-01 |
+| [930.11](930.11%20Forstverordnung.md) | Forstverordnung |  | 2002-01-01 | 2008-01-01 |
 | [930.111](930.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Forstdienst.md) | Ausführungsbestimmungen über den Forstdienst |  | 1976-01-01 | 1976-01-01 |
 | [930.112](930.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Waldfeststellungsverfahren.md) | Ausführungsbestimmungen über das Waldfeststellungsverfahren |  | 1996-09-01 | 1996-09-01 |
 | [930.21](930.21%20Verordnung%20betreffend%20die%20Revision%20der%20Wirtschaftspl%C3%A4ne%20f%C3%BCr%20die%20%C3%B6ffentlichen%20Waldungen.md) | Verordnung betreffend die Revision der Wirtschaftspläne für die öffentlichen Waldungen |  | 1928-06-09 | 1928-06-09 |
