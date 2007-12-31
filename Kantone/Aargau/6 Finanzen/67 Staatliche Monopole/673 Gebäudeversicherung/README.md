@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [673.215](673.215%20Personalreglement%20des%20Aargauischen%20Versicherungsamtes.md) | Personalreglement des Aargauischen Versicherungsamtes |  | 2002-12-06 | 2002-12-06 |
 | [673.339](673.339%20Pr%C3%A4mientarif%20f%C3%BCr%20die%20Feuer-%20und%20Elementarschadenversicherung%20der%20Aargauischen%E2%80%A6%20%28Pr%C3%A4mientarif%20AGV%29.md) | Prämientarif für die Feuer- und Elementarschadenversicherung der Aargauischen Gebäudeversicherung | Prämientarif AGV | 2008-01-01 | 2008-01-01 |
 | [673.340](673.340%20Pr%C3%A4mientarif%20f%C3%BCr%20die%20Geb%C3%A4udewasserversicherung%20der%20Aargauischen%20Geb%C3%A4udeversicherung.md) | Prämientarif für die Gebäudewasserversicherung der Aargauischen Gebäudeversicherung |  | 2008-01-01 | 2008-01-01 |
+| [673.353](673.353%20Reglement%20%C3%BCber%20die%20Einsch%C3%A4tzung%20und%20Schadenerledigung%20bei%20Geb%C3%A4uden%20%28Sch%C3%A4tzungsreglement%29.md) | Reglement über die Einschätzung und Schadenerledigung bei Gebäuden | Schätzungsreglement | 2008-01-01 | 2008-01-01 ([AG 2008 Seiten 04-10](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/609/pdf_file)) |
 | [673.355](673.355%20Reglement%20%C3%BCber%20die%20Sch%C3%A4tzungsgeb%C3%BChren.md) | Reglement über die Schätzungsgebühren |  | 1997-01-01 | 1997-01-01 |
