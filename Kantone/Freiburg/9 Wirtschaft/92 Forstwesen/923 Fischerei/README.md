@@ -2,15 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [923.1](923.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20%28FischG%29.md) | Gesetz über die Fischerei | FischG | 1979-11-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
-| [923.12](923.12%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Patentfischerei%20in%20den%20Jahren%202025%2C%202026%20und%202027%20%28FischV%29.md) | Verordnung über die Ausübung der Patentfischerei in den Jahren 2025, 2026 und 2027 | FischV | 2004-01-01 | 2007-01-01 |
-| [923.13](923.13%20Verordnung%20%C3%BCber%20das%20Verbot%20der%20Aus%C3%BCbung%20der%20Fischerei%20in%20der%20Saane%20zwischen%20den%20Staumauern%E2%80%A6%20%282007%29.md) | Verordnung über das Verbot der Ausübung der Fischerei in der Saane zwischen den Staumauern von Rossens und Schiffenen und in der unteren Aergera als dringliche Massnahme |  | 2007-08-28 | 2007-08-28 |
+| [923.12](923.12%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Patentfischerei%20in%20den%20Jahren%202025%2C%202026%20und%202027%20%28FischV%29.md) | Verordnung über die Ausübung der Patentfischerei in den Jahren 2025, 2026 und 2027 | FischV | 2004-01-01 | 2008-01-01 |
 | [923.15](923.15%20Verordnung%20%C3%BCber%20die%20Versteigerung%20und%20die%20Verpachtung%20der%20Fischereilose%20f%C3%BCr%20die%20Jahre%E2%80%A6%20%28PachtV%29.md) | Verordnung über die Versteigerung und die Verpachtung der Fischereilose für die Jahre 2022–2027 | PachtV | 2004-01-01 | 2007-01-01 |
 | [923.17](923.17%20Verordnung%20%C3%BCber%20die%20Wasserl%C3%A4ufe%20f%C3%BCr%20die%20Aufzucht%20von%20Fischen%20in%20den%20Jahren%202022%E2%80%932027%20%28AufzuchtV%29.md) | Verordnung über die Wasserläufe für die Aufzucht von Fischen in den Jahren 2022–2027 | AufzuchtV | 2004-01-01 | 2004-01-01 |
 | [923.171](923.171%20Verordnung%20ILFD%20%C3%BCber%20die%20den%20Fischereivereinen%20f%C3%BCr%20die%20Aufzucht%20und%20%C3%9Cberwachung%20der%20Naturverlaichung%E2%80%A6.md) | Verordnung ILFD über die den Fischereivereinen für die Aufzucht und Überwachung der Naturverlaichung zur Verfügung gestellten Wasserläufe für die Jahre 2022–2027 |  | 2004-01-01 | 2004-01-01 |
