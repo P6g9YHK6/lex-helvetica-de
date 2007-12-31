@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [177.112](177.112%20Rechtsstellungsverordnung%20%28RSV%29.md) | Rechtsstellungsverordnung | RSV | 2006-01-01 | 2006-01-01 |
+| [177.112](177.112%20Rechtsstellungsverordnung%20%28RSV%29.md) | Rechtsstellungsverordnung | RSV | 2006-01-01 | 2008-01-01 |
 | [177.113](177.113%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Rechtsstellung%20des%20Personals%20des%20Obergerichts%E2%80%A6.md) | Verordnung des Obergerichts über die Rechtsstellung des Personals des Obergerichts und der Bezirksgerichte |  | 1999-11-23 | 1999-11-23 |
