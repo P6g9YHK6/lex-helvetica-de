@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [422.200](422.200%20Gesetz%20%C3%BCber%20die%20Berufs-%20und%20Weiterbildung%20%28GBW%29.md) | Gesetz über die Berufs- und Weiterbildung | GBW | 2008-01-01 | 2008-01-01 |
 | [422.211](422.211%20Verordnung%20%C3%BCber%20die%20Berufs-%20und%20Weiterbildung%20%28VBW%29.md) | Verordnung über die Berufs- und Weiterbildung | VBW | 2008-01-01 | 2008-01-01 |
 | [422.221](422.221%20Verordnung%20%C3%BCber%20die%20Kantonale%20Schule%20f%C3%BCr%20Berufsbildung.md) | Verordnung über die Kantonale Schule für Berufsbildung |  | 2008-01-01 | 2008-01-01 |
 | [422.231](422.231%20Verordnung%20%C3%BCber%20die%20Berufsfachschule%20Gesundheit%20und%20Soziales%20Brugg%20und%20die%20H%C3%B6here%E2%80%A6%20%28V%20BFGS%20und%20HFGS%29.md) | Verordnung über die Berufsfachschule Gesundheit und Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau | V BFGS und HFGS | 2008-01-01 | 2008-01-01 |
