@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070701/de"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20080101/de"
+version_date: "2008-01-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Juli 2007)
+vom 18. Dezember 1987 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1480,7 +1480,7 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 <sup>3</sup> In welcher Währung zu zahlen ist, richtet sich nach dem Recht des Staates, in dem die Zahlung zu erfolgen hat.
 
-#### IV. Verjährung und Erlöschen
+#### IV. Verjährung und Erlöschen einer Forderung
 
 ##### Art. 148 <a id="art-148"></a>
 
@@ -1698,10 +1698,10 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 <sup>2</sup> Eine Gesellschaft, die nach schweizerischem Recht nicht eintragungspflichtig ist, untersteht dem schweizerischen Recht, sobald der Wille, dem schweizerischen Recht zu unterstehen, deutlich erkennbar ist, eine genügende Beziehung zur Schweiz besteht und die Anpassung an das schweizerische Recht erfolgt ist.
 
-<sup>3</sup> Eine Kapitalgesellschaft hat vor der Eintragung durch den Bericht eines besonders befähigten Revisors im Sinne von Artikel 727b des Obligationenrechts[^art_162-1] nachzuweisen, dass ihr Grundkapital nach schweizerischem Recht gedeckt ist.[^art_162-2]
+<sup>3</sup> Eine Kapitalgesellschaft hat vor der Eintragung durch den Bericht eines zugelassenen Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^art_162-1] nachzuweisen, dass ihr Grundkapital nach schweizerischem Recht gedeckt ist.[^art_162-2]
 
-[^art_162-1]: SR 220 
-[^art_162-2]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+[^art_162-1]: SR 221.302 
+[^art_162-2]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969). 
 
 #### 2. Verlegung der Gesellschaft von der Schweiz ins Ausland
 
@@ -1775,15 +1775,16 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 ###### Art. 164[^art_164-1] <a id="art-164"></a>
 
-<sup>1</sup> Eine im schweizerischen Handelsregister eingetragene Gesellschaft kann nur gelöscht werden, wenn durch einen Bericht eines besonders befähigten Revisors bestätigt wird, dass die Forderungen der Gläubiger im Sinne von Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^art_164-2] sichergestellt oder erfüllt worden sind oder dass die Gläubiger mit der Löschung einverstanden sind.
+<sup>1</sup> Eine im schweizerischen Handelsregister eingetragene Gesellschaft kann nur gelöscht werden, wenn durch einen Bericht eines zugelassenen Revisionsexperten bestätigt wird, dass die Forderungen der Gläubiger im Sinne von Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^art_164-2] sichergestellt oder erfüllt worden sind oder dass die Gläubiger mit der Löschung einverstanden sind.[^art_164-3]
 
 <sup>2</sup> Übernimmt eine ausländische Gesellschaft eine schweizerische, schliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft zusammen oder spaltet sich eine schweizerische Gesellschaft in ausländische Gesellschaften auf, so muss überdies:
 
-- a. nachgewiesen werden, dass die Fusion oder die Spaltung gemäss dem auf die ausländische Gesellschaft anwendbaren Recht rechtsgültig geworden ist; und
-- b. ein besonders befähigter Revisor bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
+- a. nachgewiesen werden, dass die Fusion oder die Spaltung gemäss dem auf die ausländische Gesellschaft anwendbaren Recht rechtsgültig geworden ist; und b.[^art_164-4] ein zugelassener Revisionsexperte bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
 
 [^art_164-1]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
-[^art_164-2]: SR 221.301  
+[^art_164-2]: SR 221.301 
+[^art_164-3]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969). 
+[^art_164-4]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969). 
 
 ##### b. Betreibungsort und Gerichtsstand
 
@@ -1962,9 +1963,7 @@ Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung ein
 
 ### IV. Schiedsgericht
 
-#### 1. Bestellung
-
-##### Art. 179 <a id="art-179"></a>
+#### Art. 179 <a id="art-179"></a>
 
 <sup>1</sup> Die Schiedsrichter werden gemäss der Vereinbarung der Parteien ernannt, abberufen oder ersetzt.
 
@@ -2181,7 +2180,7 @@ Es werden aufgehoben:
 - d. Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^i_aufhebung_des_geltenden_bundesrechts-3];
 - e. Artikel 30 des Bundesgesetzes vom 26. September 1890[^i_aufhebung_des_geltenden_bundesrechts-4] betreffend den Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 - f. Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 1900[^i_aufhebung_des_geltenden_bundesrechts-5] betreffend die gewerblichen Muster und Modelle;
-- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>64</sup> über den Schutz von Pflanzenzüchtungen.
+- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>66</sup> über den Schutz von Pflanzenzüchtungen.
 
 [^i_aufhebung_des_geltenden_bundesrechts-1]: [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1] 
 [^i_aufhebung_des_geltenden_bundesrechts-2]: SR 220 
@@ -2235,15 +2234,15 @@ Es werden aufgehoben:
 
 …
 
-##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195466_betref-1] betreffend die Erfindungspatente
+##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195468_betref-1] betreffend die Erfindungspatente
 
-[^2_bundesgesetz_vom_25_juni_195466_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^2_bundesgesetz_vom_25_juni_195468_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
 ###### Art. 75 Abs. 1 Bst. b <a id="art-75-2"></a>
 
 …
 
-##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>67</sup>
+##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>69</sup>
 
 ###### Art. 2 Abs. 2 <a id="art-2-2"></a>
 
@@ -2251,6 +2250,6 @@ Es werden aufgehoben:
 
 <sup>1994</sup> 1634 Ziff. I 8.1 2876, 1995 146 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999 2262 Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (SR 142.31). 
 
-Datum des Inkrafttretens: 1. Januar 198958
+Datum des Inkrafttretens: 1. Januar 198960
 
-<sup>58</sup> BRB vom 27. Okt. 1988 (AS 1988 1831) 
+<sup>60</sup> BRB vom 27. Okt. 1988 (AS 1988 1831) 
