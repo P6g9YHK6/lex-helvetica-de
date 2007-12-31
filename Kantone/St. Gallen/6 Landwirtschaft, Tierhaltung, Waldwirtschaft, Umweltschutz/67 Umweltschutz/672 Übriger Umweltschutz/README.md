@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [672.43](672.43%20Grossratsbeschluss%20%C3%BCber%20den%20L%C3%A4rmschutz.md) | Grossratsbeschluss über den Lärmschutz |  | 1997-02-01 | 2008-01-01 |
 | [672.431](672.431%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20zust%C3%A4ndigen%20Stellen%20des%20Staates%20f%C3%BCr%20den%20Vollzug%E2%80%A6.md) | Regierungsratsbeschluss über die Bezeichnung der zuständigen Stellen des Staates für den Vollzug der eidgenössischen Lärmschutz-Verordnung |  | 1991-01-01 | 2008-01-01 |
 | [672.432](672.432%20Regierungsratsbeschluss%20zum%20Grossratsbeschluss%20%C3%BCber%20den%20L%C3%A4rmschutz.md) | Regierungsratsbeschluss zum Grossratsbeschluss über den Lärmschutz |  | 1994-07-01 | 1994-07-01 |
+| [672.5](672.5%20Einf%C3%BChrungsgesetz%20zur%20eidgen%C3%B6ssischen%20Chemikaliengesetzgebung.md) | Einführungsgesetz zur eidgenössischen Chemikaliengesetzgebung |  | 2008-01-01 | 2008-01-01 |
 | [672.51](672.51%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20eidgen%C3%B6ssischen%20Chemikaliengesetzgebung.md) | Verordnung zum Einführungsgesetz zur eidgenössischen Chemikaliengesetzgebung |  | 2008-01-01 | 2008-01-01 |
 | [672.53](672.53%20Grossratsbeschluss%20%C3%BCber%20umweltgef%C3%A4hrdende%20Stoffe%20und%20Anlagen.md) | Grossratsbeschluss über umweltgefährdende Stoffe und Anlagen |  | 1999-04-01 | 2008-01-01 |
 | [672.531](672.531%20Regierungsbeschluss%20%C3%BCber%20umweltgef%C3%A4hrdende%20Stoffe%20und%20Anlagen.md) | Regierungsbeschluss über umweltgefährdende Stoffe und Anlagen |  | 1999-04-01 | 2008-01-01 |
