@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.222.338](211.222.338%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Pflegekindern%20%28Pflegekinderverordnung%2C%20PAVO%29.md) | Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) | PAVO | 1978-01-01 | 2003-01-01 ([AS 2002 4167](https://fedlex.data.admin.ch/eli/oc/2002/672)) |
+| [211.222.338](211.222.338%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Pflegekindern%20%28Pflegekinderverordnung%2C%20PAVO%29.md) | Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) | PAVO | 1978-01-01 | 2008-01-01 ([AS 2007 5627](https://fedlex.data.admin.ch/eli/oc/2007/773)) |
