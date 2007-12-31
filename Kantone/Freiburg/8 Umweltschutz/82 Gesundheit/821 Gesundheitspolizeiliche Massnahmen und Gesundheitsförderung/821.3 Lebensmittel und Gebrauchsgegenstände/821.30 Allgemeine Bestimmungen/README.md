@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [821.30.1](821.30.1%20Gesetz%20%C3%BCber%20die%20Lebensmittelsicherheit%20%28LMSG%29.md) | Gesetz über die Lebensmittelsicherheit | LMSG | 2003-01-01 | 2003-01-01 |
+| [821.30.1](821.30.1%20Gesetz%20%C3%BCber%20die%20Lebensmittelsicherheit%20%28LMSG%29.md) | Gesetz über die Lebensmittelsicherheit | LMSG | 2003-01-01 | 2008-01-01 ([FR 2007_067](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/983/pdf_file)) |
 | [821.30.16](821.30.16%20Verordnung%20%C3%BCber%20den%20Tarif%20der%20Kosten%20des%20Amts%20f%C3%BCr%20Lebensmittelsicherheit%20und%20Veterin%C3%A4rwesen%20%28KLSVWV%29.md) | Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen | KLSVWV | 1996-01-01 | 1996-01-01 |
