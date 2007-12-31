@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
+![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
 
 ## Erlasse
 
@@ -63,6 +63,7 @@
 | [412.101.220.62](412.101.220.62%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fleischfachfrau-Fleischfachmann%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 22. August 2007 über die berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-01-01 | 2008-01-01 ([AS 2007 7027](https://fedlex.data.admin.ch/eli/oc/2007/911)) |
 | [412.101.220.63](412.101.220.63%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Textilpflegerin-Textilpfleger%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 11. September 2007 über die berufliche Grundbildung Textilpflegerin/Textilpfleger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-01-01 | 2008-01-01 ([AS 2007 7029](https://fedlex.data.admin.ch/eli/oc/2007/912)) |
 | [412.101.220.64](412.101.220.64%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Tiermedizinische%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 17. September 2007 über die berufliche Grundbildung Tiermedizinische Praxisassistentin/Tiermedizinischer Praxisassistent mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-01-01 | 2008-01-01 ([AS 2007 7031](https://fedlex.data.admin.ch/eli/oc/2007/913)) |
+| [412.101.220.65](412.101.220.65%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Floristin-Florist%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 10. Oktober 2007 über die berufliche Grundbildung Floristin/Florist mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-01-01 | 2008-01-01 ([AS 2007 7033](https://fedlex.data.admin.ch/eli/oc/2007/914)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29%20%282005%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29%20%281998%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
