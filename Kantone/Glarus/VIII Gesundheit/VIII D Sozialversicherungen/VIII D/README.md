@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VIII D/1](1%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/) | Alters-, Hinterlassenen- und Invalidenversicherung | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/VIII%20D/">VIII D</a>  (8)</details> |
+| [VIII D/1](1%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/) | Alters-, Hinterlassenen- und Invalidenversicherung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/VIII%20D/">VIII D</a>  (7)</details> |
 | [VIII D/2](2%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Kranken-%20und%20Unfallversicherung/VIII%20D/">VIII D</a>  (8)</details> |
 | [VIII D/3](3%20Milit%C3%A4rversicherung/) | Militärversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="3%20Milit%C3%A4rversicherung/VIII%20D-3-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Milit%C3%A4rversicherung.md">VIII D/3/1</a> Einführungsgesetz zum Bundesgesetz über die Militärversicherung</details> |
 | [VIII D/5](5%20Familien-%20und%20Kinderzulagen/) | Familien- und Kinderzulagen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="5%20Familien-%20und%20Kinderzulagen/VIII%20D-5-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Familienzulagen.md">VIII D/5/1</a> Einführungsgesetz zum Bundesgesetz über Familienzulagen<br>📄 <a href="5%20Familien-%20und%20Kinderzulagen/VIII%20D-5-2%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Einf%C3%BChrungsgesetzes%20zum%20Bundesgesetz%E2%80%A6%20%28VVO%20EG%20FamZG%29.md">VIII D/5/2</a> Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen<br>📄 <a href="5%20Familien-%20und%20Kinderzulagen/VIII%20D-5-3%20Beschluss%20%C3%BCber%20die%20H%C3%B6he%20der%20Kinderzulage%20f%C3%BCr%20Arbeitnehmer.md">VIII D/5/3</a> Beschluss über die Höhe der Kinderzulage für Arbeitnehmer</details> |

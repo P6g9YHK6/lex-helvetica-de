@@ -4,115 +4,97 @@ nr: "IX C/1/1"
 title: "Gesetz zur Entwicklung des Tourismus"
 short: "Tourismusentwicklungsgesetz, TEG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-C.1.1"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1992-01-01"
 source_format: "pdf"
 ---
 
+Kanton Glarus
+
 # IX C/1/1
 
-## Gesetz zur Förderung des Tourismus
+1995
 
-## (Tourismusgesetz)
+## Gesetz zur Entwicklung des Tourismus
 
-## (Erlassen von der Landsgemeinde am 5. Mai 1991)
+## (Tourismusentwicklungsgesetz)
 
-## I. Zielsetzung und Aufgaben
+(Erlassen von der Landsgemeinde am 6. Mai 2007)
 
-### Art. 1 Grundsatz 1 Der Kanton und die Gemeinden fördern eine massvolle Entwicklung des Tourismus. Sie schaffen günstige Rahmenbedingungen dafür. 2 Sie berücksichtigen dabei: a. die Entwicklungsziele des Kantons, der Regionen und der Gemeinden; b. die Interessen der einheimischen Bevölkerung und der Gäste. 3 Sie unterstützen in erster Linie Massnahmen zur Förderung des Aufenthaltstourismus. <a id="art-1"></a>
+## 1. Ziele und Instrumente
 
-### Art. 2 Umwelt 1 Bei der Tourismusförderung sind die natürlichen Lebensgrundlagen sowie Natur, Landschaft und Ortsbild zu schonen. 2 Vorhaben sind zu bevorzugen, die a. möglichst gut mit öffentlichen oder gewerbsmässigen Verkehrsmitteln erschlossen sind; b. Energie sparsam und zweckmässig verwenden. <a id="art-2"></a>
+### Art. 1 Wirkungsziele 1 Der Kanton und die Gemeinden fördern das touristische Potenzial des Kantons Glarus mit dem Ziel einer nachhaltigen Entwicklung. Sie schaffen günstige Rahmenbedingungen dafür. 2 Sie berücksichtigen dabei: a. die Entwicklungsziele des Kantons, der Regionen und der Gemeinden und tragen damit zum Abbau wirtschaftlicher und sozialer Unterschiede zwischen den Regionen bei; b. die Interessen der einheimischen Bevölkerung und der Gäste. 3 Sie setzen sich dafür ein, dass der glarnerische Tourismus seine Wettbewerbsfähigkeit und Wertschöpfung verbessern kann. 4 Sie unterstützen Massnahmen zur Förderung des Aufenthalts- und Tagestourismus. <a id="art-1"></a>
 
-### Art. 3 Einsatz der Mittel Der Kanton setzt die Mittel des Tourismusfonds wie folgt ein: a. Beiträge an Information und Werbung, für Marktuntersuchungen und Forschungsaufträge sowie für die Weiterbildung; b. Beiträge an den Bau von Anlagen und Einrichtungen für Sport und Erholung, die der Förderung des Tourismus dienen; c. Gewährung, Verbürgung und Verzinsung von Darlehen (Zinskostenbeiträge), die für den Bau und die Erneuerung von touristischen Beherbergungsmöglichkeiten aufgenommen werden. <a id="art-3"></a>
-
-### Art. 4 Beiträge an Information und Werbung 1 Beiträge für Tourismuswerbung werden ausgerichtet, sofern diese eine Region oder den Kanton betrifft. Beiträge für die Werbung zugunsten kan- <a id="art-4"></a>
+### Art. 2 Instrumente 1 Der Kanton a. erleichtert die Verwirklichung innovativer und nachhaltiger Projekte, b. schafft gute Rahmenbedingungen für den glarnerischen Tourismus, c. unterstützt die Zusammenarbeit im Tourismus über politische und institutionelle Grenzen hinweg, d. kann konzeptionelle Grundlagen wie Statistiken, Wertschöpfungs- und Machbarkeitsstudien erstellen oder unterstützen, e. kann sich an Institutionen beteiligen. 2 In ausgewählten Fällen kann er Finanzhilfen gewähren für a. innovative und nachhaltige Projekte im Tourismus, b. Qualifizierungsmassnahmen und Qualitätssicherung, c. konzeptionelle Grundlagen, d. Veranstaltungen, e. Beiträge an Infrastrukturanlagen, f. die Aus- und Weiterbildung, g. die Förderung der Zusammenarbeit, h. Institutionen. <a id="art-2"></a>
 
 ## IX C/1/1
 
-## tonsübergreifender Regionen sind nur zulässig, wenn die übrigen beteiligten Kantone den Verhältnissen entsprechende Leistungen erbringen. 2 Als Tourismusregionen gelten Gebiete, die gross genug sind, repräsentative touristische Werte besitzen und sich auf ein wirtschaftlich verwertbares touristisches Angebot stützen können. 3 Die bestimmungsgemässe Verwendung der Beiträge ist durch geeignete Auflagen und Bedingungen sicherzustellen.
+## 2. Allgemeine Bestimmungen zu Finanzhilfen
 
-### Art. 5 Beiträge an andere Massnahmen 1 Beiträge an andere Massnahmen können gewährt werden, wenn diese dem Gesamtinteresse dienen und nach Grösse und Kosten in einem vernünftigen Verhältnis zur touristischen Bedeutung des betreffenden Ortes oder der Region stehen. 2 Der Kanton fördert insbesondere den Bau und die Erneuerung von Anlagen und Einrichtungen in Gemeinden, die günstige Voraussetzungen für den Tourismus, jedoch beschränkte andere wirtschaftliche Möglichkeiten besitzen. 3 Keine Beiträge werden gewährt an Massnahmen, die zum Aufgabenbereich von Gemeinden und anderen öffentlich-rechtlichen Körperschaften gehören, an Anlagen und Einrichtungen des Verpflegungs- und Transportgewerbes sowie für die Freihaltung des Geländes zur Ausübung des Skisportes. 4 Falls Beiträge der öffentlichen Hand aufgrund anderer Bestimmungen des Kantons oder des Bundes erhältlich gemacht werden können, entfällt eine Beitragsleistung nach diesem Gesetz. <a id="art-5"></a>
+### Art. 3 Allgemeine Voraussetzungen 1 Finanzhilfen a. sind auf die Verwirklichung der sachlich und räumlich massgebenden Pläne und Entwicklungsziele von Kanton, Region und Gemeinden auszurichten, b. sind subsidiär und mit anderen Leistungen zu koordinieren. 2 Sie werden nur bewilligt, wenn a. sie für die Verwirklichung des Vorhabens entscheidend sind, b. das Vorhaben längerfristig wirtschaftlich tragbar ist, c. das Vorhaben mit genügend Eigenmitteln ausgestattet ist. 3 Auf Finanzhilfen besteht kein Rechtsanspruch. <a id="art-3"></a>
 
-### Art. 6 Darlehen, Bürgschaften und Zinskostenbeiträge Die Mittel des Tourismusfonds können verwendet werden zur Gewährung, Verbürgung und Verzinsung (Zinskostenbeiträge) von Darlehen, sofern a. der Beherbergungsbetrieb lebensfähig und die Kurortseinrichtung den Verhältnissen angemessen ist; b. der Schuldner in zumutbarem Masse eigenes Kapital einsetzt; c. der Schuldner die erforderlichen Mittel ohne Verbürgung nicht beschaffen kann. <a id="art-6"></a>
+### Art. 4 Arten 1 Finanzhilfen können gewährt werden als a. Beiträge, b. bedingt rückzahlbare Beiträge, c. Sicherstellungen oder Defizitdeckungsgarantien. 2 Bei wiederkehrend ausgerichteten Finanzhilfen legt die zuständige kantonale Verwaltungsbehörde regelmässig die Leistungsziele in einer Leistungsvereinbarung fest. <a id="art-4"></a>
 
-### Art. 7 Vorkehren der Gemeinden Beiträge an Anlagen und Einrichtungen werden nur gewährt, wenn die betreffende Ortsgemeinde, bei regionalen Anlagen und Einrichtungen alle Ortsgemeinden der Region <a id="art-7"></a>
+### Art. 5 Ansatz Der Ansatz beträgt bis zu 50 Prozent der massgebenden Kosten bei Projekten und bis zu 25 Prozent bei Infrastruktur-Investitionen. <a id="art-5"></a>
 
-## IX C/1/1
-
-## a. einen ihrer Leistungsfähigkeit entsprechenden Beitrag gewähren; Beiträge Dritter können angerechnet werden; b. sich für eine zweckmässige Tourismusorganisation einsetzen und sie angemessen unterstützen; c. die Entwicklung des Tourismus durch Bau- und Planungsvorschriften fördern.
-
-### Art. 8 Verfahren Beitragsgesuche sind vor Ausführung der Massnahme schriftlich und begründet dem Regierungsrat einzureichen. <a id="art-8"></a>
-
-### Art. 9 Bemessung der Beiträge Die Beiträge sind nach der Bedeutung der Massnahme und der Leistungskraft des Gesuchstellers zu bemessen. <a id="art-9"></a>
-
-### Art. 10 Auszahlung 1 Die Auszahlung der Beiträge erfolgt nach Prüfung der Abrechnung und Abnahme der Anlage oder Einrichtung. 2 Nach Massgabe des Baufortschrittes können Teilzahlungen geleistet werden. <a id="art-10"></a>
-
-### Art. 11 Überwachung 1 Das Departement für Volkswirtschaft und Inneres (Departement) überwacht die Verwendung der Beiträge. 2 Darlehen sind wenn möglich mittels Grundpfandrechten sicherzustellen. 3 Die Beitragsempfänger haben Buch zu führen und jederzeit Einsicht in die Bücher und Belege zu gewähren. <a id="art-11"></a>
-
-### Art. 12 Rückforderung 1 Beiträge werden zurückgefordert, wenn a. Beitragsbedingungen nicht erfüllt oder Auflagen nicht eingehalten werden; b. der Unterhalt vernachlässigt wird; c. die Anlage oder Einrichtung dem Zweck entfremdet oder gewinnbringend veräussert wird. <a id="art-12"></a>
+### Art. 6 Bemessung Finanzhilfen bemessen sich im Einzelfall aufgrund folgender Merkmale des Vorhabens: a. touristische Bedeutung und Eignung, b. Beitrag zur Zielerreichung von Konzepten und Leitbildern, c. Innovationsgehalt, d. schonender Umgang mit natürlichen Ressourcen, e. Schaffung attraktiver Arbeitsplätze und -bedingungen, f. wirtschaftliche Möglichkeiten der Trägerin oder des Trägers, g. Leistungen Dritter. <a id="art-6"></a>
 
 ## IX C/1/1
 
-## 2 Werden Grundstücke mit Anlagen und Einrichtungen veräussert, an die Beiträge ausgerichtet wurden, ist dies dem Departement zu melden. 3 Zurückgeforderte Beiträge sind dem Tourismusfonds zuzuweisen.
+### Art. 7 Bedingungen und Auflagen 1 Finanzhilfen können mit Bedingungen und Auflagen verbunden werden wie die Festlegung des Verwendungszwecks der Mittel oder der Berichterstattung über die Entwicklung des Vorhabens. 2 Die Bedingungen und Auflagen sind auf höchstens fünf Jahre zu befristen. 3 Finanzhilfen an Unternehmen sind mit folgenden Bedingungen und Auflagen zu verbinden: a. Beteiligung des Kantons im Verhältnis seiner Leistungen zur Gesamtsumme der aufgewendeten Mittel, sobald Gewinne ausgeschüttet oder Eigenbezüge erhöht werden, b. Einhaltung der Gesamtarbeitsverträge oder der orts- und branchenüblichen Arbeitsbedingungen, c. Führen einer kaufmännischen Buchhaltung. <a id="art-7"></a>
 
-## II. Finanzierung
+### Art. 8 Ausschluss Keine Finanzhilfen werden gewährt an Vorhaben, die a. sich offensichtlich ohne kantonale Unterstützung verwirklichen lassen, b. unverhältnismässig hohe Mittel erfordern, c. einzig der Strukturerhaltung dienen, d. die in der Verordnung festgelegte Mindestgrösse nicht erreichen. <a id="art-8"></a>
 
-### Art. 13 Tourismusfonds 1 Die Beiträge werden aus dem Tourismusfonds erbracht. 2 Der Tourismusfonds wird vom Departement für Finanzen und Gesundheit verwaltet. <a id="art-13"></a>
+### Art. 9 Nachträgliche Gesuche Hat die Umsetzung des Vorhabens zum Zeitpunkt der Gesuchseinreichung schon begonnen, werden Finanzhilfen nur gewährt, wenn a. die zuständige kantonale Verwaltungsbehörde der Ausführung vorgängig zugestimmt hat oder b. nachträgliche, unvorhersehbare Umstände eine kantonale Unterstützung erforderlich machen. <a id="art-9"></a>
 
-### Art. 14 Mittelbeschaffung Dem Tourismusfonds fliessen folgende Mittel zu: a. eine jährliche Einlage des Kantons in der Höhe der Beherbergungstaxen des Vorjahres, bis der Fonds einen Bestand von 1 Million Franken erreicht hat; b. 80 Prozent des Bruttoertrages der Patenttaxen gemäss Gesetz über das Gastgewerbe sowie den Handel mit alkoholhaltigen Getränken (Wirtschaftsgesetz)[^art_14-1]; <a id="art-14"></a>
+## 3. Tourismusfonds
 
-[^art_14-1]: GS IX B/22/1; nun Gastgewerbegesetz, keine Patenttaxen mehr
+### Art. 10 1 Die Beiträge werden aus dem Tourismusfonds erbracht. 2 Der Tourismusfonds wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt[^art_10-1] geführt und von der Staatskasse verwaltet. <a id="art-10"></a>
 
-## c. die kantonalen Beherbergungstaxen.
-
-## III. Beherbergungstaxen
-
-### Art. 15 Taxpflicht 1 Eine Beherbergungstaxe haben zu entrichten: a. die Betreiber von – patentpflichtigen Beherbergungsbetrieben gemäss Wirtschaftsgesetz <a id="art-15"></a>
-
-### Artikel 2 Absatz 1 Buchstaben a, b, c und i, – Gruppenunterkünften, – Campingplätzen; b. die Eigentümer von Ferienwohnungen und Ferienhäusern. 2 Die Abgabe kann auf den Beherbergungspreis überwälzt werden. Sie darf aber dem Gast nicht speziell verrechnet werden. <a id="art-2"></a>
-
-### Art. 16 Ausnahmen Keine Abgabe ist zu entrichten für die Beherbergung von a. Personen mit steuerlichem Wohnsitz oder steuerrechtlichem Aufenthalt am Abgabeort; <a id="art-16"></a>
+[^art_10-1]: GS VI A 1.7. 2007–32
 
 ## IX C/1/1
 
-## b. Militärpersonen und Zivilschutzpflichtigen bei dienstlicher Einquartierung; c. Patienten in Heil- und Kuranstalten; d. Personen, die sich vorübergehend zur Berufsausübung oder zum Besuch einer Schule am Ort aufhalten; für Schulungs- und Seminarteilnehmer ist indessen die Beherbergungstaxe zu entrichten; e. Familienangehörigen des Beherbergers; f. Schulen und geführten Jugendgruppen; g. Invaliden, die der permanenten Betreuung bedürfen; h. Gästen, die in Gebirgshütten des Schweizer Alpen-Clubs übernachten, soweit dafür kein Gastgewerbepatent benötigt wird; i. Kindern und Jugendlichen unter 16 Jahren.
+## 3 Der Landrat setzt die Einlagen in den Tourismusfonds jeweils für vier Jahre im Rahmen des Finanzplans fest.
 
-### Art. 17 Ansätze 1 Der Regierungsrat legt mindestens sechs Monate im voraus die Höhe der Beherbergungstaxe fest. Sie darf einen halben Franken (Indexstand 125) nicht übersteigen. 2 Die Beherbergungstaxe wird grundsätzlich pro Übernachtung des Gastes erhoben. 3 Eigentümer oder Dauermieter von Ferienhäusern und Ferienwohnungen, Wohnzelten, Mobilhomes und dergleichen leisten die Beherbergungstaxe im Rahmen einer Jahrespauschale pro Bett oder Liegestelle. Die Pauschale gilt für den Beherberger und seine Familienangehörigen sowie allfälliges Dienstpersonal; für Gäste sind die ordentlichen Beherbergungstaxen zu entrichten. 4 Der Regierungsrat kann für weitere Fälle einen Pauschalbetrag festlegen, wenn der Aufwand für die Erhebung gemäss Absatz 2 unverhältnismässig ist. <a id="art-17"></a>
+## 4. Marktbearbeitung
 
-### Art. 18 Veranlagung und Bezug Der Regierungsrat regelt die Veranlagung und den Bezug der Beherbergungstaxe. Er kann die Gemeinden mit dem Vollzug beauftragen. Die Gemeinden können die Erhebung der Beherbergungstaxen auch Verkehrs- oder Kurvereinen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben. <a id="art-18"></a>
+### Art. 11 1 Die Gemeinden finanzieren die Marktbearbeitung selber. 2 Der Kanton kann die Marktbearbeitung mit Projektbeiträgen unterstützen, wenn a. für den ganzen Kanton innovative neue Angebote geschaffen werden, b. eine Tourismusregion vollständig neu positioniert wird, c. gesamtkantonale oder kantonsübergreifende Kooperationen im Marketing realisiert werden. <a id="art-11"></a>
 
-## IV. Kurtaxen
+## 5. Kurtaxe und Tourismusförderungsabgabe
 
-### Art. 19 Grundsatz Die Gemeinden erheben Kurtaxen. Als Gäste gelten alle Personen, für welche eine Beherbergungstaxe entrichtet werden muss. <a id="art-19"></a>
+### Art. 12 Grundsatz 1 Die Gemeinden erheben eine Kurtaxe für das Beherbergen von Gästen. Sie können ausserdem eine Tourismusförderungsabgabe erheben. 2 Als Beherbergen gilt das entgeltliche und unentgeltliche Überlassen von Wohnraum, Platz in einem Massenlager oder der Möglichkeit zum Campieren. Dauert das Überlassen länger als einen Monat, so können Pauschalen geleistet werden. 3 Die Gemeinden haben die Bestimmungen über Kurtaxen und Tourismusförderungsabgaben dem zuständigen Departement zur Genehmigung vorzulegen. <a id="art-12"></a>
 
-## IX C/1/1
+### Art. 13 Abgabepflicht und Bezug 1 Eine Kurtaxe haben zu entrichten: a. die Betreiber von – gewerbsmässigen Beherbergungsbetrieben gemäss Gastgewerbegesetz Artikel 2 Buchstabe d [^art_13-1], <a id="art-13"></a>
 
-### Art. 20 Erhebung und Verwendung der Mittel 1 Die Erträgnisse sind ausschliesslich zur Förderung und Entwicklung des Tourismus zu verwenden. Die Gemeinden können die Erhebung und Verwendung der Kurtaxen Verkehrs- oder Kurvereinen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben. 2 Streitigkeiten über die Entrichtung von Kurtaxen entscheiden die Gemeinderäte. <a id="art-20"></a>
+[^art_13-1]: GS IX B/22/1
 
-### Art. 21 Ansätze 1 Der Regierungsrat setzt die Höchsttaxe und Höchstpauschale fest. Die Höchsttaxe darf drei Franken (Indexstand 125) nicht überschreiten. 2 Der Einzug ist Sache des Logisgebers. <a id="art-21"></a>
-
-### Art. 22 Bestimmungen über die Kurtaxen Die Gemeinden haben die Bestimmungen über die Kurtaxen dem Regierungsrat zur Genehmigung vorzulegen. <a id="art-22"></a>
-
-## V. Rechtspflege
-
-### Art. 23 Kontrolle Die mit dem Vollzug dieses Gesetzes beauftragten Behörden und Organisationen können Bücher und Belege einsehen, soweit dies zur Aufsicht über die Verwendung der Beiträge sowie zur Berechnung der Taxen notwendig ist.  <a id="art-23"></a>
-
-### Art. 24 Rechtsmittel 1 Gegen Verfügungen der Gemeinderäte kann binnen 30 Tagen beim Regierungsrat und gegen dessen Entscheide beim Verwaltungsgericht Beschwerde geführt werden. 2 Im übrigen richtet sich der Rechtsschutz nach dem Gesetz über die Verwaltungsrechtspflege[^art_24-1]. <a id="art-24"></a>
-
-[^art_24-1]: GS III G/1
+## – Gruppenunterkünften, – Campingplätzen; b. die Eigentümer von Ferienwohnungen und Ferienhäusern. 2 Die Kurtaxe wird in der Regel durch die Beherbergenden eingezogen und kann auf den Beherbergungspreis überwälzt werden. Die Beherbergenden
 
 ## IX C/1/1
 
-### Art. 25 Vollstreckbarkeit von Entscheiden 1 Rechtskräftige Entscheide über die Entrichtung von Kur- und Beherbergungstaxen sowie über die Rückforderung von Beiträgen sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt. 2 Im Übrigen richtet sich die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege. <a id="art-25"></a>
+## haben gegenüber den zuständigen Gemeindestellen eine Meldepflicht bezüglich aller abgabepflichtigen Personen. 3 Die Tourismusförderungsabgabe ist von juristischen Personen mit Sitz oder Betriebsstätte in der Gemeinde und selbstständig erwerbstätigen natürlichen Personen mit Geschäftsbetrieb oder Betriebsstätte in der Gemeinde zu entrichten. Territoriale Abstufungen und solche nach Branchen sind zulässig.
 
-### Art. 26 Strafbestimmung 1 Wer die Meldepflichten nach diesem Gesetz und seinen Ausführungsbestimmungen nicht erfüllt oder falsche Angaben macht, wird mit Busse bis 1000 Franken bestraft. 2 Unabhängig von der Busse sind in jedem Falle nicht bezahlte Beträge nachzuzahlen. <a id="art-26"></a>
+### Art. 14 Ausnahmen 1 Keine Abgaben sind zu entrichten für die Beherbergung von a. Personen mit steuerlichem Wohnsitz oder steuerrechtlichem Aufenthalt am Abgabeort; b. Militärpersonen und Zivilschutzpflichtigen bei dienstlicher Einquartierung; c. Patienten in Heil- und Kuranstalten sowie Invaliden, die der permanenten Betreuung bedürfen; d. Kindern unter sechs Jahren. 2 Kinder und Jugendliche zwischen sechs und 16 Jahren haben die hälftigen Abgaben zu entrichten. <a id="art-14"></a>
 
-## VI. Schlussbestimmungen
+### Art. 15 Ansätze 1 Der Regierungsrat setzt die Höchstbeträge und die Höchstpauschalen für Kurtaxen und Tourismusförderungsabgaben fest. 2 Die Kurtaxe wird grundsätzlich pro Übernachtung des Gastes erhoben. 3 Eigentümer oder Dauermieter von Ferienhäusern und Ferienwohnungen, Wohnzelten, Mobilhomes und dergleichen leisten die Kurtaxe im Rahmen einer Jahrespauschale pro Bett, Liegestelle oder nach Anzahl Zimmern. Die Pauschale gilt für die Beherbergenden und ihre Familienangehörigen sowie allfälliges Dienstpersonal; für Gäste sind die ordentlichen Kurtaxen zu entrichten. 4 Der Regierungsrat kann für weitere Fälle einen Pauschalbetrag festlegen, wenn der Aufwand für die Erhebung gemäss Absatz 2 unverhältnismässig ist. <a id="art-15"></a>
 
-### Art. 27 Vollzug Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die dazu notwendigen Ausführungsbestimmungen. <a id="art-27"></a>
+### Art. 16 Verwendung der Mittel 1 Die Kurtaxen und die Tourismusförderungsabgabe sind zur Förderung und Entwicklung des Tourismus vor Ort sowie zur Unterstützung der Marktbearbeitung im Tourismus einzusetzen. 2 Die Gemeinden können die Erhebung und Verwendung dieser Abgaben Tourismusorganisationen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben. <a id="art-16"></a>
 
-### Art. 28 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes werden das Kurtaxengesetz vom 5. Mai 1968 und das Fremdenverkehrsgesetz vom 6. Mai 1973 aufgehoben. <a id="art-28"></a>
+## IX C/1/1
 
-### Art. 29 Inkrafttreten Dieses Gesetz tritt auf den 1. Januar 1992 in Kraft. <a id="art-29"></a>
+## 6. Vollzug und Rechtspflege
+
+### Art. 17 Rechtspflege und Vollstreckung 1 Gegen Verfügungen der Gemeinden kann binnen 30 Tagen beim zuständigen Departement und gegen dessen Entscheide beim Verwaltungsgericht Beschwerde geführt werden. 2 Rechtskräftige Entscheide über die Entrichtung von Kurtaxen und Tourismusförderungsabgaben sowie über die Rückforderung von Beiträgen sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt. 3 Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege[^art_17-1]. <a id="art-17"></a>
+
+[^art_17-1]: GS III G/1
+
+### Art. 18 Strafbestimmung 1 Wer die Meldepflichten nach diesem Gesetz und seinen Ausführungsbestimmungen nicht erfüllt oder falsche Angaben macht, wird mit Busse bis 1000 Franken bestraft. 2 Unabhängig von der Busse sind in jedem Falle nicht bezahlte Beträge nachzuzahlen. <a id="art-18"></a>
+
+## 7. Schlussbestimmungen
+
+### Art. 19 Aufhebung bisherigen Rechts Das Gesetz vom 5. Mai 1991 zur Förderung des Tourismus wird aufgehoben. <a id="art-19"></a>
+
+### Art. 20 Inkrafttreten Dieses Gesetz tritt auf den 1. Januar 2008 in Kraft. <a id="art-20"></a>

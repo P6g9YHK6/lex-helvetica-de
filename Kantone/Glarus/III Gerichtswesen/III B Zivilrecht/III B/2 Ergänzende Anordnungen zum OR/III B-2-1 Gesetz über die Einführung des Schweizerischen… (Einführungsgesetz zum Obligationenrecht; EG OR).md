@@ -4,7 +4,7 @@ nr: "III B/2/1"
 title: "Gesetz über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus"
 short: "Einführungsgesetz zum Obligationenrecht; EG OR"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.2.1"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1923-05-06"
 in_force_since: "2002-07-01"
@@ -101,21 +101,9 @@ Das vom Regierungsrat bezeichnete Departement ist zuständig für die staatliche
 
 ## III B/2/1
 
-### Art. 11* [^art_11-1] <a id="art-11"></a>
+### Art. 11 und 12** <a id="art-11"></a>
 
-<sup>1</sup> Zuständig für die öffentlichen Beurkundungen, die sich aufgrund des Rechtes über die Aktiengesellschaft, die Kommanditgesellschaft und die Gesellschaft mit beschränkter Haftung ergeben, sind die Staatskanzlei und die vom Obergericht nach Artikel 19 EG zum ZGB hiezu ermächtigten Anwälte.
-
-<sup>2</sup> Indessen darf die beigezogene Urkundsperson weder als Verwaltungsrat noch als Aktionär noch als Träger des Rechtssitzes bei der Gesellschaft beteiligt sein, auf welche sich die Beurkundung bezieht.
-
-<sup>3</sup> Für die Beurkundung der Bürgschaftserklärung sind zuständig die vom Obergericht zur öffentlichen Beurkundung ermächtigten Anwälte, die Staatskanzlei, die Gerichtskanzlei, die Ortsgemeindepräsidenten und die Ortsgemeindeschreiber.
-
-[^art_11-1]: Abs.1 bereinigt und Abs. 3 von der LBK beigefügt aus dem EG vom 2. Mai 1943 zum BG über die Revision des 20. Titels des OR: Die Bürgschaft (vgl. Art. 2 des erwähnten EG N 7 389). Für die öffentliche Beurkundung von Kaufverträgen über Grundstücke (Art. 216 OR) und Schenkungen von Grundstücken (Art. 243 Abs. 2 OR) gilt Art. 19 Bst. d EG ZGB (GS III B/1/1).
-
-### Art. 12[^art_12-1] <a id="art-12"></a>
-
-Zuständig für die sich aus dem Schweizerischen Obligationenrecht ergebenden Beglaubigungen sind die vom Obergericht zur öffentlichen Beurkundung ermächtigten Anwälte, die Staatskanzlei, die Gerichtskanzlei, die Ortsgemeindepräsidenten, Ortsgemeindeschreiber und Polizeiämter.
-
-[^art_12-1]: Bereinigt durch die LBK 7.5.2006–30/31
+. . . . . .
 
 ### Art. 13* <a id="art-13"></a>
 
@@ -130,8 +118,6 @@ Zuständig für die sich aus dem Schweizerischen Obligationenrecht ergebenden Be
 <sup>1</sup> Zechschulden und Schulden aus dem Kleinverkauf geistiger Getränke sind nur bis zum Betrage von 10 Franken klagbar (Art. 186 OR).
 
 <sup>2</sup> Ausgenommen sind Forderungen aus anderweitigem Wirtschaftsverkehr, wie Handel mit Getränken, Bankette, Hochzeits-, Tauf- und Begräbnismähler und dergleichen, Verköstigung von kranken Personen oder Tischgängern.
-
-## III B/2/1
 
 ## Versteigerungen
 
@@ -151,6 +137,8 @@ Versteigerungen sollen weder an Sonntagen noch an staatlich anerkannten Feiertag
 
 <sup>1</sup> Nach erfolgtem Zuschlag (Art. 235 OR, Art. 714 ZGB) ist das Versteigerungsprotokoll aufzustellen, in dem bei Grundstücken den Bedingungen das Ergebnis beigefügt und die Urkunde von beiden Parteien unterschrieben wird.
 
+## III B/2/1
+
 <sup>2</sup> Bei Fahrhabeversteigerungen kann das Protokoll in einem blossen Verzeichnis (Rodel) bestehen, das vom Leiter zu unterzeichnen ist.
 
 ## Miete und Pacht
@@ -169,8 +157,6 @@ Nach dem geltenden Ortsgebrauche können die in Artikel 266<sup>b</sup> OR genan
 
 . . . . . .
 
-## III B/2/1
-
 ### Art. 31** <a id="art-31"></a>
 
 . . . . . .
@@ -181,7 +167,7 @@ Nach dem geltenden Ortsgebrauche können die in Artikel 266<sup>b</sup> OR genan
 
 Wer einen Wechselprotest im Sinne der Artikel 1034 ff. OR oder einen Protest gemäss Artikel 1129 OR aufnehmen lassen will, sei es mangels Annahme oder mangels Zahlung, hat den betreffenden Wechsel oder Scheck dem Protestbeamten zu übergeben oder einzusenden und ihm seine Absicht zu eröffnen und das Begehren zu stellen.
 
-[^art_32-1]: Bereinigt durch LBK 7.5.2006–30/31
+[^art_32-1]: Bereinigt durch LBK
 
 ### Art. 33 [^art_33-1] <a id="art-33"></a>
 
@@ -189,7 +175,9 @@ Wer einen Wechselprotest im Sinne der Artikel 1034 ff. OR oder einen Protest gem
 
 <sup>2</sup> Die Protesturkunde ist dem Protestanten gegen Bezahlung der Protestkosten auszuhändigen.
 
-[^art_33-1]: Bereinigt durch LBK 7.5.2006–30/31
+[^art_33-1]: Bereinigt durch LBK
+
+## III B/2/1
 
 ### Art. 34 <a id="art-34"></a>
 
@@ -205,13 +193,11 @@ Die Bezeichnung des Protestbeamten und seines Stellvertreters erfolgt durch das 
 
 Der Kanton Glarus führt als einheitlicher Bezirk im Sinne von Artikel 927 OR ein Handelsregister, in welchem die im Obligationenrecht oder in andern Bundesgesetzen (Zivilgesetzbuch) vorgeschriebenen Eintragungen zu geschehen haben.
 
-[^art_36-1]: Bereinigt durch LBK 7.5.2006–30/31
+[^art_36-1]: Bereinigt durch LBK 1.7.2007–32
 
 ### Art. 37* <a id="art-37"></a>
 
 Kantonale Aufsichtsbehörde über das Handelsregister ist das vom Regierungsrat bezeichnete Departement.
-
-## III B/2/1
 
 ### Art. 38 <a id="art-38"></a>
 
@@ -229,7 +215,9 @@ Die Eintragungen im Handelsregister sind, nachdem sie im schweizerischen Handels
 
 Die Ordnungsbussen wegen Unterlassung der Eintragung in das Handelsregister werden von dem für die Aufsicht zuständigen Departement ausgesprochen (Art. 943 OR).
 
-[^art_41-1]: Bereinigt durch LBK
+[^art_41-1]: Bereinigt durch LBK 1.7.2007–32
+
+## III B/2/1
 
 ### Art. 42* [^art_42-1] <a id="art-42"></a>
 
@@ -246,14 +234,32 @@ Die Ordnungsbussen wegen Unterlassung der Eintragung in das Handelsregister werd
 
 Dieses Gesetz tritt sofort in Kraft.
 
-Mit seiner Annahme sind aufgehoben oder ersetzt: a. kantonale Vollziehungsverordnung zum Bundesgesetz über das Obligationenrecht, XXXIII. Titel betreffend Handelsregister und Handelsamtsblatt vom 23. Januar 1883; b. kantonale Vollziehungsbestimmungen zum Bundesgesetz über das Obligationenrecht, erlassen am 3. Januar 1883; c. Verordnung betreffend Ausführung des § 1 der kantonalen Vollziehungsbeschlüsse, erlassen am 14. April 1886;
+Mit seiner Annahme sind aufgehoben oder ersetzt: a. kantonale Vollziehungsverordnung zum Bundesgesetz über das Obligationenrecht, XXXIII. Titel betreffend Handelsregister und Handelsamtsblatt vom 23. Januar 1883; b. kantonale Vollziehungsbestimmungen zum Bundesgesetz über das Obligationenrecht, erlassen am 3. Januar 1883; c. Verordnung betreffend Ausführung des § 1 der kantonalen Vollziehungsbeschlüsse, erlassen am 14. April 1886; d. Verordnung über das Verfahren bei Erhebung von Wechselprotesten, erlassen am 30. August 1853; e. Gesetz über Forderung und Verträge; f. Gesetz betreffend die Ausweisung von Mietern und Pächtern, erlassen am 6. Mai 1906; g. Beschluss des Regierungsrates betreffend Verfahren bei Viehwährschaft; h. Gesetz über die prozessrechtliche Behandlung von Forderungsstreitigkeiten aus dem Dienstverhältnis vom 2. Mai 1920.
 
 ## III B/2/1
 
-d. Verordnung über das Verfahren bei Erhebung von Wechselprotesten, erlassen am 30. August 1853; e. Gesetz über Forderung und Verträge; f. Gesetz betreffend die Ausweisung von Mietern und Pächtern, erlassen am 6. Mai 1906; g. Beschluss des Regierungsrates betreffend Verfahren bei Viehwährschaft; h. Gesetz über die prozessrechtliche Behandlung von Forderungsstreitigkeiten aus dem Dienstverhältnis vom 2. Mai 1920.
+LG 5. Mai 1985 (SBE 2. Bd. Heft 9 S. 415) (Art. 26) in Kraft ab sofort (Genehm. BR 17. September 1985)
 
-## III B/2/1
+LG 1. Mai 1988 (SBE 3. Bd. Heft 5 S. 415) (Art. 30) in Kraft ab sofort
+
+LG 7. Mai 1989 (SBE 4. Bd. Heft 1 S. 36) (Art. 26 Abs.1–3), (27), (28 Abs.1 und 2), (29 Abs.1–3), 31 (+) in Kraft ab sofort
+
+LG 5. Mai 1991 (SBE 5. Bd. Heft 1 S. 1) Art. 42 Abs. 2 (n) in Kraft ab 1. Januar 1992 (Staatshaftungsgesetz, GS II F/2 Art. 24 Bst. d) (Genehm. EJPD 27. August 1991)
+
+LG 2. Mai 1993 (SBE 5. Bd. Heft 5 S. 270) Art. 9 (+), (11 Abs. 3) in Kraft ab 1. Juli 1994 (Genehm. EJPD, 14. September 1993)
+
+LG 5. Mai 1996 (SBE 6. Bd. Heft 3 S. 248) (Art. 26), (27), (28 Abs. 1), (28 <sup>a</sup> [n]) in Kraft ab 1. Juli 1996 (Kantonales Gleichstellungsgesetz, GS I E/1/1, Art. 9 Bst. a)
+
+LG 7. Mai 2000 (SBE 7. Bd. Heft 5 S. 158 Art. 10<sup>a</sup> (n) in Kraft ab sofort
+
+LG 6. Mai 2001 (SBE 8. Bd. Heft 1 S. 84) Art. 1, 2–4 (+), 21–30 (+) in Kraft ab 1. Januar 2002 (ZPO, GS III C/1, Art. 360 Bst. c)
+
+LG 5. Mai 2002 (SBE 8. Bd. Heft 4 S. 255) (Art. 37) in Kraft ab 1. Juli 2002 (Personalgesetz, GS II A/6/1, Art. 61 Bst. h)
 
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art. 11 Abs. 1 und 3, 12 in Kraft ab LG 7. Mai 2006
 
-LG 7. Mai 2006 (SBE 9. Bd. Heft 6 S. 000) Art. 4<sup>a</sup> (+), 5, 6, 7, 10 Ziff. 5 (+) und 6 (+), 10<sup>a</sup>, 10<sup>b</sup> (n), 13, 19, 20, 37, 41 in Kraft ab sofort (RVO)
+LG 7. Mai 2006 (SBE 10. Bd. Heft 1 S. 33) Art. 4<sup>a</sup> (+), 5, 6, 7, 10 Ziff. 5 (+) und 6 (+), 10<sup>a</sup>, 10<sup>b</sup> (n), 13, 19, 20, 37, 41 in Kraft ab sofort (RVO)
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 274) Art. 11 (+), 12 (+) in Kraft ab 1. Januar 2008 (Beurkundungsgesetz Art. 36)
+
+1.7.2007–32

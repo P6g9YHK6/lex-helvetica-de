@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [III B/2/1](III%20B-2-1%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Schweizerischen%E2%80%A6%20%28Einf%C3%BChrungsgesetz%20zum%20Obligationenrecht%3B%20EG%20OR%29.md) | Gesetz über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus | Einführungsgesetz zum Obligationenrecht; EG OR | 2002-07-01 | 2006-05-07 |
+| [III B/2/1](III%20B-2-1%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Schweizerischen%E2%80%A6%20%28Einf%C3%BChrungsgesetz%20zum%20Obligationenrecht%3B%20EG%20OR%29.md) | Gesetz über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus | Einführungsgesetz zum Obligationenrecht; EG OR | 2002-07-01 | 2008-01-01 |
 | [III B/2/3](III%20B-2-3%20Einf%C3%BChrungsgesetz%20zu%20den%20bundesrechtlichen%20Bestimmungen%E2%80%A6%20%28Einf%C3%BChrungsgesetz%20zum%20Miet-%20und%20Pachtrecht%29.md) | Einführungsgesetz zu den bundesrechtlichen Bestimmungen über die Miete und die nichtlandwirtschaftliche Pacht | Einführungsgesetz zum Miet- und Pachtrecht | 2002-01-01 | 2006-05-07 |
 | [III B/2/4](III%20B-2-4%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Obligationenrecht%20und%20zum%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%E2%80%A6.md) | Verordnung zum Einführungsgesetz zum Obligationenrecht und zum Einführungsgesetz zur Schweizerischen Zivilprozessordnung |  | 2006-05-07 | 2006-05-07 |

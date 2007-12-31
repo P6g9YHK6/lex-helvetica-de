@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IX E/1/1](IX%20E-1-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wald.md) | Einführungsgesetz zum Bundesgesetz über den Wald |  | 1995-07-01 | 2006-05-07 |
+| [IX E/1/1](IX%20E-1-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wald.md) | Einführungsgesetz zum Bundesgesetz über den Wald |  | 1995-07-01 | 2008-01-01 |
 | [IX E/1/2](IX%20E-1-2%20Verordnung%20zum%20kantonalen%20Waldgesetz.md) | Verordnung zum kantonalen Waldgesetz |  | 2006-05-07 | 2006-05-07 |

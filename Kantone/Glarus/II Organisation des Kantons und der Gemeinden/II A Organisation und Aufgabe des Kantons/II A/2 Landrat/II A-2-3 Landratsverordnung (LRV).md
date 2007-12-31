@@ -4,7 +4,7 @@ nr: "II A/2/3"
 title: "Landratsverordnung"
 short: "LRV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.2.3"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Dekret"
 adopted: "1994-04-13"
 in_force_since: "2001-01-01"
@@ -513,44 +513,28 @@ source_format: "pdf"
 
 #### Art. 132 Veröffentlichung der Landratsbeschlüsse Die Beschlüsse des Landrates werden im Amtsblatt nach den Vorschriften der Publikationsverordnung[^art_132-1] veröffentlicht. <a id="art-132"></a>
 
-[^art_132-1]: GS I D/24/3 7.5.2006–30/31
+[^art_132-1]: GS I D/24/3
 
-## IX. Kapitel: Entschädigungen
-
-### 1. Abschnitt: Ratsmitglieder
-
-#### Art. 133* Sitzungsgeld Die Ratsmitglieder erhalten für jede Sitzung des Landrates, des Büros und der Kommissionen ein Taggeld, welches durch separaten Beschluss des Landrates festgelegt wird. <a id="art-133"></a>
-
-#### Art. 134* Reiseentschädigung 1 Die Reiseentschädigung für Sitzungen des Rates, des Büros und der Kommissionen wird jedem Ratsmitglied ausgerichtet, das an der betreffenden Sitzung teilgenommen hat. Die Entschädigung beträgt 60 Rappen pro Kilometer. Pro Tag wird nur eine Reiseentschädigung ausbezahlt. 2 Der Präsident und die Mitglieder des Büros erhalten die Reiseentschädigung ebenfalls für die Vertretung des Landrats an Veranstaltungen, zu denen sie aufgrund ihrer Funktion eingeladen wurden. <a id="art-134"></a>
-
-### 2. Abschnitt: Präsidialzulagen und ausserordentliche Entschädigungen
-
-#### Art. 135 Präsidialzulagen 1 Der Landratspräsident und die Kommissionspräsidenten erhalten für die von ihnen geleiteten Sitzungen das doppelte Sitzungsgeld. 2 Dem Landratspräsidenten steht für das Amtsjahr eine zusätzliche Entschädigung von 3000 Franken zu. <a id="art-135"></a>
-
-#### II A/2/3
-
-##### Art. 136 Ausserordentliche Entschädigungen Das Büro kann Präsidenten oder Mitgliedern von Kommissionen eine ausserordentliche Aufwand- und Spesenentschädigung zusprechen, wenn sie durch eine Aufgabe ungewöhnlich beansprucht wurden. <a id="art-136"></a>
-
-##### Art. 137 Kontrolle und Auszahlung 1 Dem Landratspräsidenten bzw. den Kommissionspräsidenten obliegt die Kontrolle über die Taggelder und Reiseentschädigungen der Ratsmitglieder. 2 Die Auszahlung der Sitzungs- und Reiseentschädigungen erfolgt jeweils im Januar und Juni. <a id="art-137"></a>
+## IX. Kapitel Art. 133–137** . . . . . .
 
 ## X. Kapitel: Schlussbestimmungen
 
 ### Art. 138 Notrecht Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die Zwecke des Notrechtsgesetzes[^art_138-1] erfordern, an die Vorschriften der Artikel 7 <a id="art-138"></a>
 
-[^art_138-1]: GS V H/2
+[^art_138-1]: GS V H/2 ** Aufgehoben, Lohnverordnung vom 21. November 2007 per 1. Januar 2008 1.7.2008–33
 
 ### (Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1 (Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116 Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht gebunden.
 
 #### Art. 139 Übergangsrecht 1 Für die Berechnung der zulässigen Amtszeit im Sinne von Artikel 28 werden die von den Präsidenten und Mitgliedern der ständigen Kommissionen bis zur konstituierenden Sitzung 1994 geleisteten Amtsjahre gezählt, mit Ausnahme derjenigen Kommissionen, für die nach bisherigem Recht keine Amtszeitbeschränkung galt. 2 Anlässlich der konstituierenden Sitzung 1994 ist der Ratssekretär für die neue Amtsdauer zu wählen. Es finden für diese Wahl die Vorschriften von <a id="art-139"></a>
 
-#### Artikel 118 sinngemäss Anwendung. 3 Für Motionen und Postulate, die vor der konstituierenden Sitzung 1994 überwiesen wurden, gilt das bisherige Recht. Für die Beantwortung von Interpellationen gilt auf jeden Fall Artikel 92; für Interpellationen, die vor der konstituierenden Sitzung 1994 eingereicht wurden, fängt die sechsmonatige Frist mit dem 1. Juli 1994 zu laufen an. <a id="art-118"></a>
+#### Artikel 118 sinngemäss Anwendung. 3 Für Motionen und Postulate, die vor der konstituierenden Sitzung 1994 überwiesen wurden, gilt das bisherige Recht. Für die Beantwortung von <a id="art-118"></a>
 
 ### II A/2/3
 
-### 4 Die Behandlung von Begnadigungsgesuchen, die von der bisherigen Begnadigungskommission noch nicht abgeschlossen wurde, geht nach der konstituierenden Sitzung 1994 an die Justizkommission über. 5 Die bei der bisherigen Strassenbaukommission noch hängigen Geschäfte werden nach der konstituierenden Sitzung 1994 von der Verkehrskommission übernommen.
+### Interpellationen gilt auf jeden Fall Artikel 92; für Interpellationen, die vor der konstituierenden Sitzung 1994 eingereicht wurden, fängt die sechsmonatige Frist mit dem 1. Juli 1994 zu laufen an. 4 Die Behandlung von Begnadigungsgesuchen, die von der bisherigen Begnadigungskommission noch nicht abgeschlossen wurde, geht nach der konstituierenden Sitzung 1994 an die Justizkommission über. 5 Die bei der bisherigen Strassenbaukommission noch hängigen Geschäfte werden nach der konstituierenden Sitzung 1994 von der Verkehrskommission übernommen.
 
 #### Art. 140 Aufhebung bisherigen Rechts Das Reglement vom 2. Juli 1958 für den Landrat des Kantons Glarus wird aufgehoben. <a id="art-140"></a>
 
 #### Art. 141 Inkrafttreten Diese Verordnung tritt auf die konstituierende Sitzung des Landrates nach den Gesamterneuerungswahlen 1994 in Kraft.[^art_141-1] <a id="art-141"></a>
 
-[^art_141-1]: Konstituierende Sitzung des LR nach den Gesamterneuerungswahlen 1994: 29. Juni 7.5.2006–30/31
+[^art_141-1]: Konstituierende Sitzung des LR nach den Gesamterneuerungswahlen 1994: 29. Juni

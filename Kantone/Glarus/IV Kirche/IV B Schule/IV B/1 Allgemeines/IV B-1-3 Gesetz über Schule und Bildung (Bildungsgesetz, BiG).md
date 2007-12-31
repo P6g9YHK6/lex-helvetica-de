@@ -4,7 +4,7 @@ nr: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 short: "Bildungsgesetz, BiG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.3"
-version_date: "2006-05-07"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2001-05-06"
 in_force_since: "2004-08-01"
@@ -111,35 +111,29 @@ Kanton Glarus
 
 ### Art. 22 Sekundarschule Die Sekundarschule umfasst das siebte bis neunte Schuljahr. Sie vertieft und erweitert die Allgemeinbildung. Sie bezweckt das Erreichen erhöhter Anforderungen für die Berufsausbildung und bereitet auf den Uebertritt in höhere Schulen vor. <a id="art-22"></a>
 
+### Art. 22 <sup>a</sup> Sportschule 1 Der Kanton führt bei Bedarf eine Sportschule auf der Sekundarstufe I. 2 Der Landrat entscheidet über den Schulbetrieb bei geringem Bedarf. Er kann die Führung der Schule einer Gemeinde oder Dritten übertragen. 3 Der Kanton leistet an die Kosten der Schule einen Grundbeitrag. Soweit die weiteren Kosten nicht durch Gemeindebeiträge und Schulgelder der Erziehungsberechtigten gedeckt werden können, sind dafür Zuwendungen Dritter einzusetzen. 4 Der Regierungsrat regelt das Weitere, namentlich den Betrieb, die Aufsicht sowie die Höhe der Gemeindebeiträge und der Schulgelder. <a id="art-22"></a>
+
 ### Art. 23 Unterstufe und erster Teil Mittelstufe Gymnasium Die Lehrgänge im siebten und achten Schuljahr an der Kantonsschule (Art. 32) bereiten schulisch besonders begabte Lernende auf die nachfolgenden Klassen des Gymnasiums vor. Mit dem neunten Schuljahr beginnt gemäss eidgenössischem Recht die Vorbereitung auf die Maturität. <a id="art-23"></a>
+
+## IV B/1/3
 
 ### Art. 24 Spezielle Organisationsformen der Sekundarstufe I Ober-, Real- und Sekundarschule können mit Bewilligung des Departements organisatorisch eng verknüpft oder zu einem Schultyp im Sinne der kooperativen oder integrativen Schulstruktur verbunden werden. Der Regierungsrat regelt die Voraussetzungen, unter denen die Bewilligung erteilt wird. <a id="art-24"></a>
 
-### Art. 25 Sonderschulung 1 Kinder, die infolge ihres Verhaltens oder ihrer Behinderung nicht in den Kindergarten, die Primarstufe oder Sekundarstufe I aufgenommen werden <a id="art-25"></a>
+### Art. 25 Sonderschulung 1 Kinder, die infolge ihres Verhaltens oder ihrer Behinderung nicht in den Kindergarten, die Primarstufe oder Sekundarstufe I aufgenommen werden können, bleiben trotzdem schulpflichtig. Sie haben Anrecht auf eine ihren Fähigkeiten und Bedürfnissen entsprechende Sonderschulung und Betreuung. 2 Sie sind in Sonderschulen mit geeigneten schulischen, erzieherischen und sonderpädagogischen Massnahmen in ihrer Bildung sowie in ihrer geistigseelischen, sozialen und körperlichen Entwicklung zu fördern. 3 Die Sonderschulung ist für die von der Eidgenössischen Invalidenversicherung festgelegte Schuldauer unentgeltlich. Vorbehalten bleiben die Leistungen der Erziehungsberechtigten gemäss den Vorschriften der Eidgenössischen Invalidenversicherung und des Kantons sowie Beiträge an die Betreuungskosten in Sonderschulheimen. 4 Der Landrat erlässt eine Verordnung über die Sonderschulung[^art_25-1]. Er regelt <a id="art-25"></a>
 
-## IV B/1/3
-
-## können, bleiben trotzdem schulpflichtig. Sie haben Anrecht auf eine ihren Fähigkeiten und Bedürfnissen entsprechende Sonderschulung und Betreuung. 2 Sie sind in Sonderschulen mit geeigneten schulischen, erzieherischen und sonderpädagogischen Massnahmen in ihrer Bildung sowie in ihrer geistigseelischen, sozialen und körperlichen Entwicklung zu fördern. 3 Die Sonderschulung ist für die von der Eidgenössischen Invalidenversicherung festgelegte Schuldauer unentgeltlich. Vorbehalten bleiben die Leistungen der Erziehungsberechtigten gemäss den Vorschriften der Eidgenössischen Invalidenversicherung und des Kantons sowie Beiträge an die Betreuungskosten in Sonderschulheimen. 4 Der Landrat erlässt eine Verordnung über die Sonderschulung[^können_bleiben_trotzdem_schulpflichtig_s-1]. Er regelt
-
-[^können_bleiben_trotzdem_schulpflichtig_s-1]: GS IV B/31/8
+[^art_25-1]: GS IV B/31/8
 
 ## insbesondere die Angebote und Organisation der Sonderschulen, die Gliederung nach Stufen, den Zugang, das Verfahren für die Zuweisung und die Rückversetzung, die speziellen Anforderungen an die Lehrpersonen sowie die Aufteilung von Betreuungskosten zwischen Kanton, Schulgemeinden und Erziehungsberechtigten.
 
-### Art. 26 Freiwilliges Schulisches Zusatzangebot 1 Der Kanton führt zur Vertiefung und Erweiterung der an der Sekundarstufe I erworbenen Kenntnisse und Fähigkeiten das Freiwillige Schulische Zusatzangebot. Es dient der Festigung der Berufsreife sowie der Persönlichkeit und erleichtert dadurch den Einstieg ins Erwerbsleben oder in eine Berufsausbildung. 2 Das Freiwillige Schulische Zusatzangebot umfasst das Werkjahr, die Schule für Lebensgestaltung, das Berufsvorbereitungsjahr sowie die Integrationsklasse. 3 Alle Angebote des Freiwilligen Schulischen Zusatzangebotes dauern ein Jahr. 4 Der Landrat erlässt eine Verordnung über das Freiwillige Schulische Zusatzangebot[^art_26-1]. Er regelt insbesondere die Organisation, die Beaufsichtigung, <a id="art-26"></a>
+### Art. 26* Freiwilliges Schulisches Zusatzangebot 1 Der Kanton führt zur Vertiefung und Erweiterung der an der Sekundarstufe I erworbenen Kenntnisse und Fähigkeiten das Freiwillige Schulische Zusatzangebot. Es dient der Festigung der Berufsreife sowie der Persönlichkeit und erleichtert dadurch den Einstieg ins Erwerbsleben oder in eine Berufsausbildung. 2 Der Landrat erlässt Bestimmungen über das Freiwillige Schulische Zusatzangebot[^art_26-1]. Er regelt insbesondere die Grundzüge der Ausgestaltung der Bil- <a id="art-26"></a>
 
 [^art_26-1]: GS IV B/50/1
 
-## den Zugang zu den verschiedenen Bildungsgängen, die Aufnahmeverfahren sowie die Anforderungen an die Lehrpersonen.
-
-### Art. 27 Werkjahr Das Werkjahr schliesst als neuntes Schuljahr an die Kleinklassen der Sekundarstufe I und an die Oberschule an. <a id="art-27"></a>
-
 ## IV B/1/3
 
-### Art. 28 Schule für Lebensgestaltung Die Schule für Lebensgestaltung schliesst als neuntes Schuljahr an die Kleinklassen der Sekundarstufe I und an die Oberschule sowie als zehntes Schuljahr an die Real- oder die Sekundarschule an. <a id="art-28"></a>
+## dungsgänge, die Beaufsichtigung sowie die Anforderungen an die Lehrpersonen. 3 . . . . . .** 4 . . . . . .**
 
-### Art. 29 Berufsvorbereitungsjahr Das Berufsvorbereitungsjahr schliesst als zehntes Schuljahr an die Real- oder die Sekundarschule an. <a id="art-29"></a>
-
-### Art. 30 Integrationsklasse Die Integrationsklasse nimmt fremdsprachige Jugendliche zur Förderung des Integrationsprozesses und zur Erleichterung des Eintritts ins Erwerbs- und Berufsleben auf. <a id="art-30"></a>
+### Art. 27–30** . . . . . . <a id="art-27"></a>
 
 ### Art. 31 Sekundarstufe II Die Sekundarstufe II fasst die im Kanton angebotene nachobligatorische Schulbildung zusammen. Sie umfasst aus dem Freiwilligen Schulischen Zusatzangebot das zehnte Schuljahr der Schule für Lebensgestaltung, das Berufsvorbereitungsjahr und die Integrationsklasse, die Fachmittelschule, den zweiten Teil der Mittelstufe und die Oberstufe des Gymnasiums sowie die Berufsfachschulen. <a id="art-31"></a>
 
@@ -149,11 +143,13 @@ Kanton Glarus
 
 ## besondere die Organisation der Kantonsschule und ihre Beaufsichtigung, die Anforderungen an die Lehrpersonen und deren Wahl sowie die Rechte und Pflichten der Lernenden, der Lehrpersonen und der Erziehungsberechtigten. 3 Der Regierungsrat regelt die Aufnahme in die Fachmittelschule und in den nachobligatorischen Teil des Gymnasiums.[^besondere_die_organisation_der_kantonssc-1]
 
-[^besondere_die_organisation_der_kantonssc-1]: GS IV B/4/4 7.5. 2006–30/31
+[^besondere_die_organisation_der_kantonssc-1]: GS IV B/4/4 1.7. 2007–32
+
+### Art. 33 Fachmittelschule Der Unterricht an der Fachmittelschule umfasst einen dreijährigen Kurs (zehntes bis zwölftes Schuljahr). Er ermöglicht den Zugang zu Berufen, welche eine über die obligatorische Schulzeit hinausreichende Vorbildung erfordern. Er genügt den Richtlinien der Schweizerischen Konferenz der <a id="art-33"></a>
 
 ## IV B/1/3
 
-### Art. 33 Fachmittelschule Der Unterricht an der Fachmittelschule umfasst einen dreijährigen Kurs (zehntes bis zwölftes Schuljahr). Er ermöglicht den Zugang zu Berufen, welche eine über die obligatorische Schulzeit hinausreichende Vorbildung erfordern. Er genügt den Richtlinien der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) für die Anerkennung der Diplome von Fachmittelschulen. <a id="art-33"></a>
+## kantonalen Erziehungsdirektoren (EDK) für die Anerkennung der Diplome von Fachmittelschulen.
 
 ### Art. 34 Zweiter Teil Mittelstufe und Oberstufe Gymnasium 1 Der Unterricht am Gymnasium umfasst in der Sekundarstufe II ein Jahr in der Mittelstufe (zehntes Schuljahr) und zwei Jahre in der Oberstufe (elftes und zwölftes Schuljahr). 2 Das Gymnasium genügt den Anforderungen der Verordnung des Bundesrates bzw. des Reglements der EDK über die Anerkennung von gymnasialen Maturitätsausweisen[^art_34-1]. <a id="art-34"></a>
 
@@ -167,11 +163,11 @@ Kanton Glarus
 
 ### Art. 36 Auswärtige Bildungsgänge 1 Der Kanton ist bestrebt, den Zugang seiner Einwohnerinnen und Einwohner zu Bildungsgängen, die im Kanton nicht angeboten werden, durch den Abschluss interkantonaler Vereinbarungen sicherzustellen und zu erleichtern. 2 Interkantonale Vereinbarungen gemäss Absatz 1 fallen in die Zuständigkeit des Landrates. <a id="art-36"></a>
 
-## IV B/1/3
-
 ### Art. 37 Förderung des Musikunterrichts Kanton und Schulgemeinden fördern den ausserschulischen Musikunterricht gemäss der entsprechenden Gesetzgebung[^art_37-1] des Kantons. <a id="art-37"></a>
 
 [^art_37-1]: GS IV B/6
+
+## IV B/1/3
 
 ### Art. 38 Förderung von Turnen und Sport Der Kanton fördert Turnen und Sport gemäss der entsprechenden Gesetzgebung des Bundes und des Kantons[^art_38-1]. <a id="art-38"></a>
 
@@ -181,37 +177,39 @@ Kanton Glarus
 
 ### Art. 40 Stipendien, Studiendarlehen und Schulgeldbeiträge 1 Der Kanton gewährt Bewerberinnen und Bewerbern mit stipendienrechtlichem Wohnsitz im Kanton für das Mittelschul-, Fachhochschul- und Hochschulstudium sowie für die berufliche Aus- und Weiterbildung Beiträge in Form von Stipendien, Studiendarlehen und Schulgeldbeiträgen. 2 Die Ausbildungsfinanzierung ist in erster Linie Sache der Studierenden, der Erziehungsberechtigten oder anderer gesetzlich verpflichteter Personen. Stipendien und Studiendarlehen werden auf Gesuch hin ausgerichtet, soweit die finanzielle Leistungsfähigkeit der genannten Personen nicht ausreicht. 3 Der Landrat erlässt eine Stipendienverordnung[^art_40-1]. Er regelt insbesondere <a id="art-40"></a>
 
-[^art_40-1]: GS IV E/2 7.5. 2006–30/31
+[^art_40-1]: GS IV E/2 1.7. 2007–32
 
 ## den stipendienrechtlichen Wohnsitz, die beitragsberechtigten Bildungsgänge, die Voraussetzung der Beitragsgewährung, die Wahl der Beitragsart, die Beitragshöhe, die Beitragsdauer sowie die Rückerstattungspflicht.
 
-## IV B/1/3
-
 ## III. Lernende
 
-### Art. 41 Rechte der Lernenden 1 Lernende haben Anspruch auf einen alters- und stufengerechten Unterricht, der sich am aktuellen Wissensstand, an zeitgemässen Unterrichts- und Lernformen und am Lehrplan orientiert. 2 Sie haben in ihrer Schule Anspruch auf eine dem Alter, dem Stand der Bildung und der Urteilsfähigkeit angemessene Information und Mitwirkung sowie auf eine gerechte Behandlung. <a id="art-41"></a>
+### Art. 41 Rechte der Lernenden 1 Lernende haben Anspruch auf einen alters- und stufengerechten Unterricht, der sich am aktuellen Wissensstand, an zeitgemässen Unterrichts- und Lernformen und am Lehrplan orientiert. <a id="art-41"></a>
+
+## IV B/1/3
+
+## 2 Sie haben in ihrer Schule Anspruch auf eine dem Alter, dem Stand der Bildung und der Urteilsfähigkeit angemessene Information und Mitwirkung sowie auf eine gerechte Behandlung.
 
 ### Art. 42 Pflichten der Lernenden 1 Die Lernenden sind verpflichtet, den Unterricht und die Schulveranstaltungen vorschriftsgemäss zu besuchen und den Weisungen der Lehrpersonen nachzukommen. 2 Sie sind ihrem Alter und dem Stand der Bildung entsprechend für den eigenen Lernprozess mitverantwortlich. 3 Sie haben den anderen Lernenden, den Lehrpersonen und den Schulbediensteten mit Anstand zu begegnen. <a id="art-42"></a>
 
 ### Art. 43 Beginn der Schulpflicht 1 Kinder, die bis zum 30. April das sechste Altersjahr erfüllt haben, werden auf Beginn des folgenden Schuljahres schulpflichtig. 2 Auf schriftliches Gesuch der Erziehungsberechtigten kann die Schulbehörde nach Beizug der Kindergartenlehrperson den Schuleintritt um ein Jahr vorverschieben. Der Schulpsychologische Dienst kann beigezogen werden. 3 Die Schulbehörde kann nach Beizug der Kindergartenlehrperson den Beginn der Schulpflicht um ein Jahr hinausschieben. Der Beizug des Schulpsychologischen Dienstes ist obligatorisch, wenn die Erziehungsberechtigten dem Hinausschieben der Schulpflicht nicht zustimmen. <a id="art-43"></a>
 
-### Art. 44 Dauer der Schulpflicht 1 Die obligatorische Schulpflicht nach dem Kindergarten dauert neun Jahre. Der Besuch der Einführungsklasse, welche zwei Jahre dauert, zählt als ein Pflichtschuljahr. Für Lernende der Oberschule und der Kleinklassen der Sekundarstufe I ist der Besuch des neunten Schuljahres freiwillig. Dieses kann im Werkjahr oder in der Schule für Lebensgestaltung absolviert werden. <a id="art-44"></a>
+### Art. 44 Dauer der Schulpflicht 1 Die obligatorische Schulpflicht nach dem Kindergarten dauert neun Jahre. Der Besuch der Einführungsklasse, welche zwei Jahre dauert, zählt als ein Pflichtschuljahr. Für Lernende der Oberschule und der Kleinklassen der Sekundarstufe I ist der Besuch des neunten Schuljahres freiwillig. Dieses kann im Werkjahr oder in der Schule für Lebensgestaltung absolviert werden. 2 In begründeten Ausnahmefällen kann die Schulbehörde auf schriftliches Gesuch der Erziehungsberechtigten Lernende nach dem Absolvieren von acht Schuljahren aus der Schulpflicht entlassen. 3 Ein Kind, das eine Klasse wiederholt hat, wird auf das Ende des Schuljahres entlassen, in dem es ordnungsgemäss seine Schulpflicht erfüllt hat. Auf Gesuch der Erziehungsberechtigten und nach Stellungnahme der Lehrper- <a id="art-44"></a>
 
 ## IV B/1/3
 
-## 2 In begründeten Ausnahmefällen kann die Schulbehörde auf schriftliches Gesuch der Erziehungsberechtigten Lernende nach dem Absolvieren von acht Schuljahren aus der Schulpflicht entlassen. 3 Ein Kind, das eine Klasse wiederholt hat, wird auf das Ende des Schuljahres entlassen, in dem es ordnungsgemäss seine Schulpflicht erfüllt hat. Auf Gesuch der Erziehungsberechtigten und nach Stellungnahme der Lehrpersonen kann die Schulbehörde den weiteren unentgeltlichen Besuch der Schule gestatten.
+## sonen kann die Schulbehörde den weiteren unentgeltlichen Besuch der Schule gestatten.
 
 ### Art. 45 Disziplinarmassnahmen gegenüber Lernenden 1 Gegen Lernende, die schuldhaft zu Beanstandungen Anlass geben, können Disziplinarmassnahmen angeordnet werden. 2 Disziplinarische Anordnungen im Rahmen des Unterrichtsbetriebes treffen die Lehrpersonen nach pflichtgemässem Ermessen. Weitergehende Massnahmen dürfen nur aufgrund eines kantonalen oder kommunalen Erlasses angeordnet werden und fallen in die Zuständigkeit der Schulbehörde. 3 Nach erfolgloser schriftlicher Verwarnung kann die Schulbehörde Lernende vom Schulbesuch ausschliessen. Bei schweren Verfehlungen ist ein sofortiger Ausschluss möglich. 4 Sind die ausgeschlossenen Lernenden noch schulpflichtig, sorgt die Schulbehörde dafür, dass die Schulpflicht an einem geeigneten Ort erfüllt werden kann. Im letzten Jahr der Schulpflicht kann die Schulbehörde statt dessen für die Vermittlung einer Arbeitsstelle besorgt sein, wenn dies den Interessen des oder der Lernenden besser entspricht. Die Schulbehörde trifft die Entscheide soweit notwendig in Zusammenarbeit mit der Hauptabteilung Volksschule und Sport, dem Schulpsychologischen Dienst oder anderen mit der Sache befassten Verwaltungsstellen und soweit möglich in Absprache mit den Erziehungsberechtigten. <a id="art-45"></a>
 
-### Art. 46 Schulort, Schultransport 1 Jedes Kind hat den Kindergarten und die Schule der Gemeinde oder des Schulkreises zu besuchen, in der oder dem es sich dauernd aufhält. Die Schulbehörde kann aus schulorganisatorischen Gründen den Schulbesuch ausnahmsweise in einer anderen Gemeinde oder in einem anderen Schulkreis anordnen. 2 Auf Gesuch der Erziehungsberechtigten kann die Schule einer andern Gemeinde besucht werden, wenn sich dadurch für den Schulbesuch oder die Kinderbetreuung wesentliche Erleichterungen ergeben. Über entsprechende Gesuche entscheidet die für die aufnehmende Schule zuständige Schulbehörde, wobei die Schulbehörde der abgebenden Schulgemeinde <a id="art-46"></a>
+### Art. 46 Schulort, Schultransport 1 Jedes Kind hat den Kindergarten und die Schule der Gemeinde oder des Schulkreises zu besuchen, in der oder dem es sich dauernd aufhält. Die Schulbehörde kann aus schulorganisatorischen Gründen den Schulbesuch ausnahmsweise in einer anderen Gemeinde oder in einem anderen Schulkreis anordnen. 2 Auf Gesuch der Erziehungsberechtigten kann die Schule einer andern Gemeinde besucht werden, wenn sich dadurch für den Schulbesuch oder die Kinderbetreuung wesentliche Erleichterungen ergeben. Über entsprechende Gesuche entscheidet die für die aufnehmende Schule zuständige Schulbehörde, wobei die Schulbehörde der abgebenden Schulgemeinde zum Verfahren beigeladen wird. Der Regierungsrat regelt die Entschädigungen der aufnehmenden durch die abgebenden Schulgemeinden[^art_46-1]. <a id="art-46"></a>
+
+[^art_46-1]: GS IV B/31/6 1.7. 2007–32
+
+## 3 Für Kinder, die infolge geografischer Wohnlage die Volksschule einer ausserkantonalen Gemeinde besuchen, trifft das Departement die notwendigen Vereinbarungen; die betroffenen Schulgemeinden sind anzuhören.
 
 ## IV B/1/3
 
-## zum Verfahren beigeladen wird. Der Regierungsrat regelt die Entschädigungen der aufnehmenden durch die abgebenden Schulgemeinden[^zum_verfahren_beigeladen_wird_der_regier-1].
-
-[^zum_verfahren_beigeladen_wird_der_regier-1]: GS IV B/31/6
-
-## 3 Für Kinder, die infolge geografischer Wohnlage die Volksschule einer ausserkantonalen Gemeinde besuchen, trifft das Departement die notwendigen Vereinbarungen; die betroffenen Schulgemeinden sind anzuhören. 4 Wo die Verhältnisse es erfordern, haben die Schulgemeinden bzw. Schulkreise für Lernende mit besonders weitem Schulweg Transportmöglichkeiten zu schaffen.
+## 4 Wo die Verhältnisse es erfordern, haben die Schulgemeinden bzw. Schulkreise für Lernende mit besonders weitem Schulweg Transportmöglichkeiten zu schaffen.
 
 ### Art. 47 Beurteilung und Promotion der Lernenden 1 Die Lernenden werden ganzheitlich und nachvollziehbar beurteilt. 2 Der Regierungsrat erlässt Promotionsvorschriften[^art_47-1], welche namentlich <a id="art-47"></a>
 
@@ -231,11 +229,13 @@ Kanton Glarus
 
 ## den Zugang zum Förderangebot, die Organisation sowie die speziellen Anforderungen an die Lehrpersonen und deren Anstellungsbedingungen.
 
+### Art. 50 Förderangebot für besonders begabte Lernende 1 Besonders begabte Kinder können durch vorzeitige Einschulung, durch Schaffung von fachbezogenen Leistungsgruppen innerhalb der Volksschule, durch das Überspringen einer Klasse oder durch den vorzeitigen Übertritt in <a id="art-50"></a>
+
 ## IV B/1/3
 
-### Art. 50 Förderangebot für besonders begabte Lernende 1 Besonders begabte Kinder können durch vorzeitige Einschulung, durch Schaffung von fachbezogenen Leistungsgruppen innerhalb der Volksschule, durch das Überspringen einer Klasse oder durch den vorzeitigen Übertritt in höhere Stufen gefördert werden. Die übersprungenen Jahre werden der obligatorischen Schulpflicht (Art. 44) angerechnet. 2 Der Regierungsrat erlässt eine Verordnung über das Förderangebot für besonders begabte Kinder[^art_50-1]. Er regelt insbesondere den Zugang zum Förder- <a id="art-50"></a>
+## höhere Stufen gefördert werden. Die übersprungenen Jahre werden der obligatorischen Schulpflicht (Art. 44) angerechnet. 2 Der Regierungsrat erlässt eine Verordnung über das Förderangebot für besonders begabte Kinder[^höhere_stufen_gefördert_werden_die_übers-1]. Er regelt insbesondere den Zugang zum Förder-
 
-[^art_50-1]: GS IV B/12/2
+[^höhere_stufen_gefördert_werden_die_übers-1]: GS IV B/12/2
 
 ## angebot und dessen Organisation sowie das Verfahren beim Überspringen einer Klasse.
 
@@ -247,15 +247,13 @@ Kanton Glarus
 
 ### Art. 52* Gesundheitsförderung 1 Der Kanton und die Schulgemeinden fördern die Gesundheit der Lernenden durch Präventionsmassnahmen in Zusammenarbeit mit den Fachpersonen der Primär- und Sekundärprävention des kantonalen Angebotes. 2 Die gesundheitliche Überwachung erfolgt durch den Schulmedizinischen und Schulzahnärztlichen Dienst. 3 Der Landrat erlässt eine Verordnung über die Gesundheitsförderung sowie die Schulzahnpflege.[^art_52-1] Er regelt insbesondere die Organisation des Schul- <a id="art-52"></a>
 
-[^art_52-1]: GS IV B/11 (Bereich Schulgesundheitspflege) 7.5. 2006–30/31
+[^art_52-1]: GS IV B/11 (Bereich Schulgesundheitspflege) 1.7. 2007–32
 
 ## medizinischen und des Schulzahnärztlichen Dienstes und dessen Entschädigung sowie die Pflicht zur Teilnahme an den Untersuchungen.
 
-### Art. 53 Soziale Massnahmen 1 Erscheint ein Kind in seinem leiblichen oder geistig-seelischen Wohl gefährdet oder ist es verwahrlost, so sind die Schulorgane verpflichtet, die <a id="art-53"></a>
+### Art. 53 Soziale Massnahmen 1 Erscheint ein Kind in seinem leiblichen oder geistig-seelischen Wohl gefährdet oder ist es verwahrlost, so sind die Schulorgane verpflichtet, die zu seinem Schutz notwendigen sozialen Vorkehrungen einzuleiten. Sie können dazu die Fachberatung des Schulpsychologischen Dienstes und des Kantonalen Sozialdienstes anfordern. 2 Die Beantragung von Massnahmen bei der zuständigen Vormundschaftsbehörde obliegt der Schulbehörde. <a id="art-53"></a>
 
 ## IV B/1/3
-
-## zu seinem Schutz notwendigen sozialen Vorkehrungen einzuleiten. Sie können dazu die Fachberatung des Schulpsychologischen Dienstes und des Kantonalen Sozialdienstes anfordern. 2 Die Beantragung von Massnahmen bei der zuständigen Vormundschaftsbehörde obliegt der Schulbehörde.
 
 ### Art. 54 Familienergänzende Betreuungsangebote 1 Die Schulgemeinden können familienergänzende Betreuungsangebote wie Kinderhorte oder Tagesschulen führen. 2 Die familienergänzenden Betreuungsangebote unterstehen der Aufsicht des Departements. Der Regierungsrat erlässt eine Verordnung über familienergänzende Betreuungsangebote[^art_54-1]. Er regelt insbesondere die Organisation <a id="art-54"></a>
 
@@ -267,15 +265,15 @@ Kanton Glarus
 
 ### Art. 55 Erziehungsberechtigte Die in diesem Gesetz den Erziehungsberechtigten übertragenen Rechte und Pflichten werden durch die im Schweizerischen Zivilgesetzbuch bezeichneten Personen und nach dessen Bestimmungen ausgeübt. <a id="art-55"></a>
 
-### Art. 56 Rechte der Erziehungsberechtigten 1 Die Erziehungsberechtigten haben Anspruch darauf, regelmässig und in angemessener Weise über die schulische Entwicklung und das Verhalten ihres Kindes orientiert zu werden und in die Beurteilung Einsicht zu erhalten. 2 Sie können den Unterricht ihrer Kinder besuchen, soweit dies mit dem ordnungsgemässen Schulbetrieb vereinbar ist. 3 Sie werden auf ihr Ersuchen hin durch die Lehrpersonen, die Schulleitung oder die Schulbehörden angehört und beraten. 4 Sie werden über besondere Massnahmen, die ihr Kind betreffen, von der zuständigen Instanz benachrichtigt und über wichtige Geschehnisse und <a id="art-56"></a>
+### Art. 56 Rechte der Erziehungsberechtigten 1 Die Erziehungsberechtigten haben Anspruch darauf, regelmässig und in angemessener Weise über die schulische Entwicklung und das Verhalten ihres Kindes orientiert zu werden und in die Beurteilung Einsicht zu erhalten. 2 Sie können den Unterricht ihrer Kinder besuchen, soweit dies mit dem ordnungsgemässen Schulbetrieb vereinbar ist. 3 Sie werden auf ihr Ersuchen hin durch die Lehrpersonen, die Schulleitung oder die Schulbehörden angehört und beraten. 4 Sie werden über besondere Massnahmen, die ihr Kind betreffen, von der zuständigen Instanz benachrichtigt und über wichtige Geschehnisse und Vorhaben im Zusammenhang mit dem Unterricht und dem Schulbetrieb frühzeitig informiert. 5 Die Erziehungsberechtigten können sich zu einem Beirat zusammenschliessen. <a id="art-56"></a>
+
+### Art. 57 Pflichten der Erziehungsberechtigten 1 Die Erziehungsberechtigten sind verpflichtet, ihr Kind regelmässig in die Schule zu schicken und zur Einhaltung von Anordnungen der Lehrpersonen <a id="art-57"></a>
 
 ## IV B/1/3
 
-## Vorhaben im Zusammenhang mit dem Unterricht und dem Schulbetrieb frühzeitig informiert. 5 Die Erziehungsberechtigten können sich zu einem Beirat zusammenschliessen.
+## und der Schulbehörde anzuhalten. Sie können von der Schulbehörde dazu verhalten werden, ihr Kind an schulischen Anlässen mit auswärtiger Übernachtung, wie mehrtägige Klassenreisen oder Schulverlegungen, teilnehmen zu lassen. 2 Sie haben die Lehrpersonen über jene Belange zu orientieren, welche für die schulische Situation des Kindes von Bedeutung sind. 3 Sie haben Einsicht in die Beurteilung ihres Kindes zu nehmen und das Zeugnis oder den Schulbericht zu unterzeichnen. 4 Sie haben nach Massgabe der anwendbaren Bestimmungen über das Absenzenwesen[^und_der_schulbehörde_anzuhalten_sie_könn-1] (Art. 93 Abs. 2) für voraussehbare Absenzen eine Bewilli-
 
-### Art. 57 Pflichten der Erziehungsberechtigten 1 Die Erziehungsberechtigten sind verpflichtet, ihr Kind regelmässig in die Schule zu schicken und zur Einhaltung von Anordnungen der Lehrpersonen und der Schulbehörde anzuhalten. Sie können von der Schulbehörde dazu verhalten werden, ihr Kind an schulischen Anlässen mit auswärtiger Übernachtung, wie mehrtägige Klassenreisen oder Schulverlegungen, teilnehmen zu lassen. 2 Sie haben die Lehrpersonen über jene Belange zu orientieren, welche für die schulische Situation des Kindes von Bedeutung sind. 3 Sie haben Einsicht in die Beurteilung ihres Kindes zu nehmen und das Zeugnis oder den Schulbericht zu unterzeichnen. 4 Sie haben nach Massgabe der anwendbaren Bestimmungen über das Absenzenwesen[^art_57-1] (Art. 93 Abs. 2) für voraussehbare Absenzen eine Bewilli- <a id="art-57"></a>
-
-[^art_57-1]: GS IV B/31/2, GS IV B/4/7 7.5. 2006–30/31
+[^und_der_schulbehörde_anzuhalten_sie_könn-1]: GS IV B/31/2, GS IV B/4/7 1.7. 2007–32
 
 ## gung einzuholen und für anderweitiges Fernbleiben ihres Kindes vom Schulunterricht den Grund mitzuteilen. 5 Die Erziehungsberechtigten werden von der zuständigen gerichtlichen Behörde mit Busse bestraft, wenn sie trotz erfolgter Mahnung ihr Kind ohne triftigen Grund wissentlich der Schule fernbleiben lassen.
 
@@ -283,13 +281,13 @@ Kanton Glarus
 
 ### Art. 58 Lehrpersonen Sofern das Gesetz nicht ausdrücklich etwas anderes bestimmt, sind unter dem Begriff Lehrpersonen alle Lehrkräfte des Kindergartens, der Volks- und Sonderschule zu verstehen. Für die Lehrpersonen des Freiwilligen Schulischen Zusatzangebotes, der Kantonsschule und der Berufsschulen gelten die Bestimmungen dieses Gesetzes, soweit nicht spezielle Vorschriften anwendbar sind. <a id="art-58"></a>
 
-### Art. 59 Rechte der Lehrpersonen Die Lehrpersonen haben das Recht: a. im Rahmen der rechtlichen Vorgaben, des Lehrplanes sowie der Lehrmittel die Lehrmethode frei zu wählen; <a id="art-59"></a>
+### Art. 59 Rechte der Lehrpersonen Die Lehrpersonen haben das Recht: a. im Rahmen der rechtlichen Vorgaben, des Lehrplanes sowie der Lehrmittel die Lehrmethode frei zu wählen; b. sich durch die Fachstellen des Departements beraten zu lassen; c. bei der Gestaltung des Schulbetriebes und bei der Weiterentwicklung der Schule mitzuwirken. <a id="art-59"></a>
+
+### Art. 60 Pflichten der Lehrpersonen 1 Die Lehrpersonen sind zu gewissenhafter Berufsausübung verpflichtet. 2 Sie haben die seelische, geistige und körperliche Integrität der ihnen anvertrauten Lernenden zu respektieren. <a id="art-60"></a>
 
 ## IV B/1/3
 
-## b. sich durch die Fachstellen des Departements beraten zu lassen; c. bei der Gestaltung des Schulbetriebes und bei der Weiterentwicklung der Schule mitzuwirken.
-
-### Art. 60 Pflichten der Lehrpersonen 1 Die Lehrpersonen sind zu gewissenhafter Berufsausübung verpflichtet. 2 Sie haben die seelische, geistige und körperliche Integrität der ihnen anvertrauten Lernenden zu respektieren. 3 Bezüglich der Wahrung des Berufsgeheimnisses und des Verbotes der Annahme von Geschenken gelten für die Lehrpersonen die entsprechenden Bestimmungen des Gemeindegesetzes sinngemäss. <a id="art-60"></a>
+## 3 Bezüglich der Wahrung des Berufsgeheimnisses und des Verbotes der Annahme von Geschenken gelten für die Lehrpersonen die entsprechenden Bestimmungen des Gemeindegesetzes sinngemäss.
 
 ### Art. 61 Berufsauftrag Lehrpersonen leisten ihre Arbeit im Rahmen eines durch das Departement festgelegten und vom Regierungsrat genehmigten Berufsauftrages[^art_61-1]. Darin <a id="art-61"></a>
 
@@ -299,13 +297,11 @@ Kanton Glarus
 
 ### Art. 62 Zulassung zum Schuldienst 1 An öffentlichen Schulen werden Lehrpersonen angestellt, die im Besitze eines vom Departement anerkannten Fähigkeitsausweises sind. 2 Die Besetzung von Lehrstellen mit nicht stufengemäss ausgebildeten Lehrpersonen bedarf der Bewilligung des Departements. Diese Anstellungen sind zu befristen. 3 Vorbehalten bleiben allfällige Spezialbestimmungen in den Erlassen über das Freiwillige Schulische Zusatzangebot und über die Berufsschulen. <a id="art-62"></a>
 
-### Art. 63 Anstellung; Teilzeitpensen 1 Die Anstellung der Lehrpersonen ist öffentlich-rechtlich und grundsätzlich unbefristet. Befristete Anstellungen erfolgen, wo es Gesetz oder Verordnungen vorschreiben. Im Übrigen können befristete Anstellungen vorgenommen werden, wenn dafür ein besonderer Bedarf besteht. <a id="art-63"></a>
-
-## IV B/1/3
-
-## 2 Das Departement regelt die speziellen Bedingungen für Teilzeitanstellungen sowie die Voraussetzungen, unter denen Vollpensen auf zwei Personen aufgeteilt werden können. 3 Die Schulbehörde erlässt eine Anstellungsverfügung, die jeder Lehrperson in schriftlicher Form eröffnet wird.
+### Art. 63 Anstellung; Teilzeitpensen 1 Die Anstellung der Lehrpersonen ist öffentlich-rechtlich und grundsätzlich unbefristet. Befristete Anstellungen erfolgen, wo es Gesetz oder Verordnungen vorschreiben. Im Übrigen können befristete Anstellungen vorgenommen werden, wenn dafür ein besonderer Bedarf besteht. 2 Das Departement regelt die speziellen Bedingungen für Teilzeitanstellungen sowie die Voraussetzungen, unter denen Vollpensen auf zwei Personen aufgeteilt werden können. 3 Die Schulbehörde erlässt eine Anstellungsverfügung, die jeder Lehrperson in schriftlicher Form eröffnet wird. <a id="art-63"></a>
 
 ### Art. 64 Anstellungsinstanzen 1 Die Lehrpersonen werden durch die Schulbehörde angestellt. 2 Die Zuständigkeiten bei der Anstellung der Lehrpersonen kantonaler Schulen richten sich nach den betreffenden Spezialvorschriften. <a id="art-64"></a>
+
+## IV B/1/3
 
 ### Art. 65 Ausschreibung Eine Lehrstelle, die neu zu besetzen ist, muss ab einem Pensum von 30 Prozent ausgeschrieben werden. <a id="art-65"></a>
 
@@ -313,43 +309,45 @@ Kanton Glarus
 
 ### Art. 67 Disziplinarmassnahmen gegenüber Lehrpersonen 1 Die schuldhafte Verletzung oder Vernachlässigung der Berufspflicht kann disziplinarisch geahndet werden. 2 Als Disziplinarmassnahme fallen in Betracht: Verweis, Kürzung oder Aufhebung der ordentlichen Besoldungserhöhung, vorübergehende Einstellung im Dienst, die Androhung der Entlassung und Entlassung. 3 Die einzelnen Disziplinarmassnahmen können miteinander verbunden werden. 4 Disziplinarbehörde ist die Anstellungsinstanz. <a id="art-67"></a>
 
-## IV B/1/3
-
 ### Art. 68 Vorzeitige Auflösung des Anstellungsverhältnisses aus wichtigen Gründen 1 Jedes Anstellungsverhältnis kann durch die Anstellungsinstanz aus wichtigen Gründen vorzeitig aufgelöst werden. 2 Als wichtiger Grund gilt insbesondere jeder Umstand, bei dessen Vorhandensein der anstellenden Schulbehörde die Fortsetzung des Anstellungsverhältnisses nach Treu und Glauben nicht mehr zugemutet werden kann. <a id="art-68"></a>
 
-### Art. 69 Altersrücktritt 1 Der Altersrücktritt kann zwischen dem vollendeten 60. und dem vollendeten 65. Altersjahr auf Ende des Semesters erklärt werden. 2 Der Rücktritt ist in gleicher Weise wie eine Kündigung mitzuteilen (Art. 66 Abs. 2 und 3). 3 Die finanziellen Folgen des Rücktrittes richten sich nach den Statuten der Lehrerversicherungskasse[^art_69-1]. <a id="art-69"></a>
+### Art. 69 Altersrücktritt 1 Der Altersrücktritt kann zwischen dem vollendeten 60. und dem vollendeten 65. Altersjahr auf Ende des Semesters erklärt werden. <a id="art-69"></a>
 
-[^art_69-1]: GS II D/3/1; resp. der Pensionskasse des Kantons Glarus
+## IV B/1/3
+
+## 2 Der Rücktritt ist in gleicher Weise wie eine Kündigung mitzuteilen (Art. 66 Abs. 2 und 3). 3 Die finanziellen Folgen des Rücktrittes richten sich nach den Statuten der Lehrerversicherungskasse[^2_der_rücktritt_ist_in_gleicher_weise_wi-1].
+
+[^2_der_rücktritt_ist_in_gleicher_weise_wi-1]: GS II D/3/1; nun Pensionskasse des Kantons Glarus, GS II D/2
 
 ### Art. 70 Nebenberuf, anderweitige Tätigkeiten 1 Lehrpersonen mit vollzeitlicher Anstellung dürfen weder einen anderen Beruf ausüben noch ein Gewerbe betreiben. 2 Die Ausübung einer besoldeten Nebenbeschäftigung und die Annahme eines öffentlichen Amtes durch Lehrpersonen mit vollzeitlicher Anstellung bedürfen der Bewilligung der Schulbehörde. Die Bewilligung wird verweigert, wenn durch die Nebenbeschäftigung oder die Annahme des öffentlichen Amtes die Berufsausübung voraussichtlich nachteilig beeinflusst wird. 3 Erteilte Bewilligungen können in begründeten Fällen wieder entzogen werden. <a id="art-70"></a>
 
 ### Art. 71* Urlaub 1 Die Schulbehörde kann mit Zustimmung des Departements Lehrpersonen einen unbezahlten Urlaub von höchstens einem Jahr gewähren. 2 Bei Mutterschaft erhält die Lehrerin grundsätzlich während der Dauer der Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz vom Arbeitgeber das volle Gehalt. Das Departement regelt die Abstufung der vollen Gehaltszahlung nach Massgabe der Anstellungsdauer. Die Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz geht anteilsmässig an den Arbeitgeber und an den Kanton, soweit der Arbeitgeber die volle Gehaltszahlung erbringt. <a id="art-71"></a>
 
+### Art. 72 Weiterbildung 1 Das Departement ist für ein bedürfnisgerechtes und qualitätssicherndes Weiterbildungsangebot zuständig. 2 Die Schulbehörden können nach Rücksprache mit der Hauptabteilung Volksschule und Sport Lehrpersonen verpflichten, eine bestimmte Weiterbildung zu besuchen. 3 An die vom Departement bewilligte Weiterbildung werden Beiträge von Kanton und Schulgemeinde entrichtet. <a id="art-72"></a>
+
 ## IV B/1/3
 
-### Art. 72 Weiterbildung 1 Das Departement ist für ein bedürfnisgerechtes und qualitätssicherndes Weiterbildungsangebot zuständig. 2 Die Schulbehörden können nach Rücksprache mit der Hauptabteilung Volksschule und Sport Lehrpersonen verpflichten, eine bestimmte Weiterbildung zu besuchen. 3 An die vom Departement bewilligte Weiterbildung werden Beiträge von Kanton und Schulgemeinde entrichtet. 4 Das Departement erlässt über die Weiterbildung ein Reglement. Es regelt insbesondere die obligatorische Weiterbildung während der unterrichtsfreien Arbeitszeit, das Weiterbildungsprogramm und dessen Finanzierung, die Voraussetzungen für besoldungsberechtigte, stufengemässe Weiterbildungsurlaube sowie die allfällige Rückerstattung von Beiträgen. <a id="art-72"></a>
+## 4 Das Departement erlässt über die Weiterbildung ein Reglement. Es regelt insbesondere die obligatorische Weiterbildung während der unterrichtsfreien Arbeitszeit, das Weiterbildungsprogramm und dessen Finanzierung, die Voraussetzungen für besoldungsberechtigte, stufengemässe Weiterbildungsurlaube sowie die allfällige Rückerstattung von Beiträgen.
 
 ### Art. 73 Beurteilung und Förderung der Lehrpersonen 1 Die Lehrpersonen werden in ihrer Tätigkeit beurteilt. Sie wirken bei dieser Beurteilung mit. 2 Sie beurteilen zudem regelmässig ihre Tätigkeit selber. 3 Der Regierungsrat erlässt zur Beurteilung und Förderung der Lehrpersonen eine Verordnung. Er regelt insbesondere die Beurteilungsinstanzen und deren Kompetenzen, die Beurteilungskriterien sowie den zeitlichen Ablauf. <a id="art-73"></a>
 
 ### Art. 74 Besoldungen 1 Die Besoldungen der Lehrpersonen an öffentlichen Schulen[^art_74-1] werden vom <a id="art-74"></a>
 
-[^art_74-1]: GS II C/4/1; nun Berufsfachschule
+[^art_74-1]: GS II C/1/1
 
-## Landrat festgelegt. Er regelt insbesondere die Entschädigungen an den einzelnen Schultypen, die Zulagen und die Entschädigung von Zusatzlektionen. 2 Die Entschädigungen der Lehrbeauftragten an der Kantonsschule und an der Gewerblich-industriellen Berufsschule[^landrat_festgelegt_er_regelt_insbesonder-1] werden vom Regierungsrat fest-
+## Landrat festgelegt. Er regelt insbesondere die Entschädigungen an den einzelnen Schultypen, die Zulagen und die Entschädigung von Zusatzlektionen. 2 Die Entschädigungen der Lehrbeauftragten an der Kantonsschule und an der Gewerblich-industriellen Berufsschule[^landrat_festgelegt_er_regelt_insbesonder-1] werden vom Regierungsrat
 
-[^landrat_festgelegt_er_regelt_insbesonder-1]: GS II C/4/1; nun Berufsfachschule
+[^landrat_festgelegt_er_regelt_insbesonder-1]: Nun Berufsfachschule
 
-## gelegt. 3 Die Besoldungen und Entschädigungen an der Berufsschule des Kaufmännischen Vereins Glarus und des Verkaufspersonals[^gelegt-1] werden von der
+## festgelegt. 3 Die Besoldungen und Entschädigungen an der Berufsschule des Kaufmännischen Vereins Glarus und des Verkaufspersonals[^festgelegt-1] werden von der
 
-[^gelegt-1]: Nun Kaufmännische Berufsfachschule 7.5. 2006–30/31
+[^festgelegt-1]: Nun Kaufmännische Berufsfachschule 1.7. 2007–32
 
 ## Aufsichtskommission festgelegt.
 
-### Art. 75 Lohnfortzahlung 1 Können Lehrpersonen, die auf unbestimmte Zeit angestellt sind, infolge Krankheit oder Unfalls ihren Beruf nicht ausüben, so darf für die Dauer eines <a id="art-75"></a>
+### Art. 75 Lohnfortzahlung 1 Können Lehrpersonen, die auf unbestimmte Zeit angestellt sind, infolge Krankheit oder Unfalls ihren Beruf nicht ausüben, so darf für die Dauer eines Jahres kein Gehaltsabzug gemacht werden, sofern nicht grobes Selbstverschulden vorliegt. Bei fortdauernder Dienstunfähigkeit nach Ablauf dieses Jahres kann die Schulbehörde die Pensionierung anordnen. 2 Bei den befristeten Anstellungsverhältnissen erfolgt die Lohnfortzahlung für einen Viertel der Anstellungsdauer, jedoch längstens bis zum Ablauf der Anstellung. 3 Während der Rekrutenschule sowie für obligatorische Dienste bis zu vier Wochen im Jahr erhalten Lehrpersonen das volle Gehalt. Die Lohnausfallsentschädigung fällt anteilmässig an den Arbeitgeber und den Kanton. <a id="art-75"></a>
 
 ## IV B/1/3
-
-## Jahres kein Gehaltsabzug gemacht werden, sofern nicht grobes Selbstverschulden vorliegt. Bei fortdauernder Dienstunfähigkeit nach Ablauf dieses Jahres kann die Schulbehörde die Pensionierung anordnen. 2 Bei den befristeten Anstellungsverhältnissen erfolgt die Lohnfortzahlung für einen Viertel der Anstellungsdauer, jedoch längstens bis zum Ablauf der Anstellung. 3 Während der Rekrutenschule sowie für obligatorische Dienste bis zu vier Wochen im Jahr erhalten Lehrpersonen das volle Gehalt. Die Lohnausfallsentschädigung fällt anteilmässig an den Arbeitgeber und den Kanton.
 
 ### Art. 76* Berufliche Vorsorge 1 Der Landrat bestimmt Rechtsform, Aufgabe und Organisation der Einrichtung zur Gewährleistung der beruflichen Vorsorge für die Lehrpersonen. 2 Die Lehrpersonen sind nach Massgabe der Bestimmungen der Vorsorgeeinrichtung[^art_76-1] zur Entrichtung der Arbeitnehmerbeiträge verpflichtet und zum <a id="art-76"></a>
 
@@ -357,31 +355,31 @@ Kanton Glarus
 
 ## Bezug der Vorsorgeleistungen berechtigt.
 
-### Art. 77* Mitspracherecht in der Schulbehörde 1 Eine von den Lehrpersonen gewählte Vertretung sowie Schulleitungsbeauftragte wohnen den Sitzungen der Schulbehörden mit beratender Stimme bei. 2 Sie haben bei der Beratung und Abstimmung über Fragen, die das persönliche Interesse aller oder einzelner Lehrpersonen betreffen, in den Ausstand zu treten, nachdem ihnen vorher Gelegenheit geboten wurde, sich zu äussern. 3 Die Vertretung der Lehrpersonen und die Schulleitungsbeauftragten sind im Sinne des Gemeindegesetzes bzw. des Personalgesetzes[^art_77-1] zur Ver- <a id="art-77"></a>
+### Art. 77* Mitspracherecht in der Schulbehörde 1 Eine von den Lehrpersonen gewählte Vertretung sowie Schulleitungsbeauftragte wohnen den Sitzungen der Schulbehörden mit beratender Stimme bei. 2 Sie haben bei der Beratung und Abstimmung über Fragen, die das persönliche Interesse aller oder einzelner Lehrpersonen betreffen, in den Ausstand zu treten, nachdem ihnen vorher Gelegenheit geboten wurde, sich zu äussern. 3 Die Vertretung der Lehrpersonen und die Schulleitungsbeauftragten sind im Sinne des Gemeindegesetzes bzw. des Personalgesetzes[^art_77-1] zur <a id="art-77"></a>
 
-[^art_77-1]: GS II A/6/1
+[^art_77-1]: GS II E/2 bzw. II A/6/1
 
-## schwiegenheit verpflichtet.
+## Verschwiegenheit verpflichtet.
 
 ### Art. 78 Kantonale Berufsorganisation der Lehrpersonen Die Kantonale Berufsorganisation der Lehrpersonen erhält für ihre Bemühungen zur Förderung der Weiterbildung, zur Behandlung von allgemeinen Schulfragen und zur begutachtenden Stellungnahme zu Vorlagen der kantonalen Behörden eine jährliche Entschädigung. <a id="art-78"></a>
-
-## IV B/1/3
 
 ## VI. Behörden
 
 ### Art. 79 Regierungsrat Der Regierungsrat hat die Oberaufsicht über das gesamte Schul- und Bildungswesen inne. Er erlässt die ihm gemäss diesem Gesetz zustehenden Verordnungen und nimmt die zugewiesenen Wahlen vor. <a id="art-79"></a>
 
+## IV B/1/3
+
 ### Art. 80 Departement für Bildung und Kultur 1 Das Departement leitet und beaufsichtigt das gesamte Schul- und Bildungswesen des Kantons. Sie ist zuständig für die Zusammenarbeit und die Mitwirkung in interkantonalen und gesamtschweizerischen Organisationen des Bildungswesens. 2 Es ist verantwortlich für die Weiterentwicklung der Schulen und deren Anpassung an die aktuellen Erfordernisse. Es sorgt für die Planung und Koordination im Schul- und Bildungsbereich. 3 Es erfüllt die ihr durch Gesetz, Verordnungen und Beschlüsse des Regierungsrates übertragenen Aufgaben und erlässt die ihr dadurch zustehenden Reglemente, Weisungen und Richtlinien. <a id="art-80"></a>
 
 ### Art. 81 Schulbehörde 1 In einer Schulgemeinde bildet der Schulrat oder die Schulkommission und in einem Schulkreis der Kreisschulrat die Schulbehörde. Die Schulbehörden kantonaler Schulen sowie der Privatschulen mit öffentlicher Aufgabenerfüllung (Art. 8) werden in den entsprechenden Spezialvorschriften bestimmt. 2 Der Schulbehörde obliegt die unmittelbare Leitung und Beaufsichtigung der Schule. Sie erfüllt die ihr durch dieses Gesetz und seine Ausführungsbestimmungen übertragenen Aufgaben. 3 Sie kann nach Massgabe des Gemeindegesetzes bestimmte Aufgaben Kommissionen zuweisen. Einer solchen Kommission muss mindestens ein Mitglied der Schulbehörde angehören. <a id="art-81"></a>
 
-### Art. 82 Schulleitung 1 Die Schulgemeinden können in der Schulgemeindeordnung bzw. in der Schulkreisvereinbarung die Schaffung von Schulleitungen vorsehen. 2 Den Schulleitungsbeauftragten können Aufgaben betreffend Organisation, Administration, Entwicklung, Information sowie pädagogische und personelle Führung übertragen werden. <a id="art-82"></a>
+### Art. 82 Schulleitung 1 Die Schulgemeinden können in der Schulgemeindeordnung bzw. in der Schulkreisvereinbarung die Schaffung von Schulleitungen vorsehen. 2 Den Schulleitungsbeauftragten können Aufgaben betreffend Organisation, Administration, Entwicklung, Information sowie pädagogische und personelle Führung übertragen werden. 3 Das Departement erlässt ein Reglement über die Schulleitungen. Es regelt insbesondere die Anforderungen an die Schulleitungsbeauftragten und deren mögliche Aufgabenbereiche sowie für pädagogisch ausgebildete Schulleitungsbeauftragte die Unterrichtsentlastung und die Entschädigung. <a id="art-82"></a>
+
+### Art. 83 Schulpräsidentenkonferenz 1 Die Schulbehörden organisieren sich in der Schulpräsidentenkonferenz. <a id="art-83"></a>
 
 ## IV B/1/3
 
-## 3 Das Departement erlässt ein Reglement über die Schulleitungen. Es regelt insbesondere die Anforderungen an die Schulleitungsbeauftragten und deren mögliche Aufgabenbereiche sowie für pädagogisch ausgebildete Schulleitungsbeauftragte die Unterrichtsentlastung und die Entschädigung.
-
-### Art. 83 Schulpräsidentenkonferenz 1 Die Schulbehörden organisieren sich in der Schulpräsidentenkonferenz. 2 Sie können durch Vereinbarung einzelne Aufgaben an die Schulpräsidentenkonferenz delegieren. <a id="art-83"></a>
+## 2 Sie können durch Vereinbarung einzelne Aufgaben an die Schulpräsidentenkonferenz delegieren.
 
 ### Art. 84 Kommission für Schulfragen 1 Der Regierungsrat bestellt eine maximal neun Mitglieder umfassende Kommission für Schulfragen. Ihr gehören Vertretungen der Schulbehörden, der Vereinigungen der Lehrpersonen sowie weitere interessierte Kreise an. Der Departementsvorsteher bzw. die Departementsvorsteherin hat von Amtes wegen Einsitz. Die Kommission konstituiert sich selbst. 2 Die Kommission für Schulfragen berät den Regierungsrat und das Departement in allen schulischen Belangen von allgemeinem Interesse. <a id="art-84"></a>
 
@@ -391,9 +389,11 @@ Kanton Glarus
 
 ### Art. 86 Hauptabteilung Volksschule und Sport 1 Der Aufgabenbereich der Hauptabteilung Volksschule und Sport umfasst die Schulberatung, die Schulaufsicht, die Betreuung der Lehrpersonen, die Schulentwicklung, die Beratung für Fremdsprachige sowie die Bearbeitung allgemeiner Bildungsanliegen. 2 Das Departement regelt die Aufgaben der Hauptabteilung Volksschule und Sport im Einzelnen. <a id="art-86"></a>
 
+### Art. 87 Pädagogische Dienste 1 Der Kanton führt als pädagogische Dienste: a. Schulpsychologischer Dienst, b. Logopädischer Dienst. 2 Der Landrat kann bei Bedürfnis weitere pädagogische Stellen oder Dienste schaffen. <a id="art-87"></a>
+
 ## IV B/1/3
 
-### Art. 87 Pädagogische Dienste 1 Der Kanton führt als pädagogische Dienste: a. Schulpsychologischer Dienst, b. Logopädischer Dienst. 2 Der Landrat kann bei Bedürfnis weitere pädagogische Stellen oder Dienste schaffen. 3 Für den Abschluss von Vereinbarungen mit anderen Kantonen über pädagogische Dienste ist der Regierungsrat zuständig. 4 Die Schulgemeinden haben für die pädagogisch-therapeutischen Massnahmen besorgt zu sein. Der Kanton leistet an die betreffenden Kosten Beiträge. 5 Der Regierungsrat erlässt Bestimmungen über die pädagogischen Dienste sowie über die pädagogisch-therapeutischen Massnahmen. Er regelt insbesondere den Zugang zu den Diensten, die Kostentragung sowie die Abgeltung der Personen, welche die Dienste in einem Auftragsverhältnis wahrnehmen. <a id="art-87"></a>
+## 3 Für den Abschluss von Vereinbarungen mit anderen Kantonen über pädagogische Dienste ist der Regierungsrat zuständig. 4 Die Schulgemeinden haben für die pädagogisch-therapeutischen Massnahmen besorgt zu sein. Der Kanton leistet an die betreffenden Kosten Beiträge. 5 Der Regierungsrat erlässt Bestimmungen über die pädagogischen Dienste sowie über die pädagogisch-therapeutischen Massnahmen. Er regelt insbesondere den Zugang zu den Diensten, die Kostentragung sowie die Abgeltung der Personen, welche die Dienste in einem Auftragsverhältnis wahrnehmen.
 
 ### Art. 88 Berufsberatung Die Berufsberatung wird durch Berufsberater oder Berufsberaterinnen mit einer vom Bund anerkannten Ausbildung ausgeübt. Die Einzelheiten regelt das Einführungsgesetz zum Bundesgesetz über die Berufsbildung. <a id="art-88"></a>
 
@@ -401,11 +401,13 @@ Kanton Glarus
 
 ### Art. 90 Didaktisches Zentrum 1 Der Kanton führt ein Didaktisches Zentrum. 2 Es steht insbesondere den Lehrpersonen zur Information in pädagogischen und didaktischen Belangen zur Verfügung. <a id="art-90"></a>
 
-## IV B/1/3
-
 ## VIII. Organisation
 
-### Art. 91 Schuljahr 1 Das Schuljahr dauert administrativ vom 1. August bis 31. Juli. Es wird in zwei Semester, 1. August bis 31. Januar und 1. Februar bis 31. Juli, aufgeteilt. 2 Der Unterricht beginnt Mitte August. Der genaue Zeitpunkt wird durch das Departement festgesetzt. 3 Die jährliche Unterrichtszeit dauert 39 Wochen. Das Departement setzt die Ferientermine und die Brückentage fest. <a id="art-91"></a>
+### Art. 91 Schuljahr 1 Das Schuljahr dauert administrativ vom 1. August bis 31. Juli. Es wird in zwei Semester, 1. August bis 31. Januar und 1. Februar bis 31. Juli, aufgeteilt. 2 Der Unterricht beginnt Mitte August. Der genaue Zeitpunkt wird durch das Departement festgesetzt. <a id="art-91"></a>
+
+## IV B/1/3
+
+## 3 Die jährliche Unterrichtszeit dauert 39 Wochen. Das Departement setzt die Ferientermine und die Brückentage fest.
 
 ### Art. 92 Unterrichtszeit der Lernenden im Allgemeinen 1 Die Unterrichtszeit an öffentlichen Schulen erstreckt sich von Montag bis Freitag. Der Mittwochnachmittag ist im Kindergarten und an der Primarstufe schulfrei. An der Sekundarstufe I ist der Mittwochnachmittag in der Regel schulfrei; andernfalls ist er durch einen andern freien Nachmittag zu ersetzen. 2 Die Schulbehörden können gemäss einem vom Departement zu erlassenden Reglement[^art_92-1] Blockzeiten festlegen. <a id="art-92"></a>
 
@@ -413,11 +415,9 @@ Kanton Glarus
 
 ### Art. 93 Schulversäumnisse 1 Wenn Lernende unentschuldigt und ohne triftigen Grund der Schule fernbleiben, sind die Erziehungsberechtigten zu benachrichtigen. Bei wiederholtem unentschuldigtem Fernbleiben sind diese von der Schulbehörde auf die möglichen Straffolgen gemäss Artikel 57 Absatz 5 hinzuweisen. 2 Der Regierungsrat erlässt Vorschriften über das Absenzenwesen. Er regelt insbesondere die Urlaubs- und Dispensationsgründe, das Verfahren zur Behandlung von Urlaubs- und Dispensationsgesuchen sowie die Absenzenkontrolle. <a id="art-93"></a>
 
-### Art. 94 Gesamtarbeitszeit der Lehrpersonen 1 Die Gesamtarbeitszeit der Lehrpersonen setzt sich aus der jährlichen Unterrichtszeit (Art. 91 Abs. 3), der wöchentlichen Unterrichtszeit, der obligatorischen Weiterbildung (Art. 72) sowie der unterrichtsfreien Arbeitszeit <a id="art-94"></a>
+### Art. 94 Gesamtarbeitszeit der Lehrpersonen 1 Die Gesamtarbeitszeit der Lehrpersonen setzt sich aus der jährlichen Unterrichtszeit (Art. 91 Abs. 3), der wöchentlichen Unterrichtszeit, der obligatorischen Weiterbildung (Art. 72) sowie der unterrichtsfreien Arbeitszeit zusammen. Die Gesamtarbeitszeit wird im Berufsauftrag gemäss Artikel 61 geregelt. 2 Lehrpersonen mit einem Vollpensum haben bei gleicher Besoldung nach erfülltem 60. Altersjahr Anspruch auf zwei Lektionen Entlastung je Woche. 3 Die Entlastung für Lehrpersonen mit einem Teilpensum wird durch den Regierungsrat festgelegt. 4 Lehrpersonen, die im Genusse der Altersentlastung stehen, sollen keine Überstunden erteilen. <a id="art-94"></a>
 
 ## IV B/1/3
-
-## zusammen. Die Gesamtarbeitszeit wird im Berufsauftrag gemäss Artikel 61 geregelt. 2 Lehrpersonen mit einem Vollpensum haben bei gleicher Besoldung nach erfülltem 60. Altersjahr Anspruch auf zwei Lektionen Entlastung je Woche. 3 Die Entlastung für Lehrpersonen mit einem Teilpensum wird durch den Regierungsrat festgelegt. 4 Lehrpersonen, die im Genusse der Altersentlastung stehen, sollen keine Überstunden erteilen.
 
 ### Art. 95 Stundenplan 1 Der Stundenplan regelt die tägliche Verteilung der wöchentlichen Unterrichtslektionen der Lernenden sowie die Unterrichtslektionen und die Präsenzzeit der Lehrpersonen. 2 Der von den anerkannten Landeskirchen erteilte Religionsunterricht ist nach Möglichkeit im Stundenplan zu integrieren. <a id="art-95"></a>
 
@@ -429,19 +429,19 @@ Kanton Glarus
 
 ### Art. 99 Schulbibliotheken Die Schulgemeinden erstellen und betreiben Schulbibliotheken. Sie können ihre Schulbibliothek gemeinsam führen. <a id="art-99"></a>
 
+### Art. 100 Schulentwicklungsprojekte 1 Zur Erprobung neuer Lehr- und Lernformen, neuer Unterrichtsfächer sowie zur Beschaffung von Entscheidungsgrundlagen für die Schulentwicklung können zeitlich befristete Projekte durchgeführt werden, wenn damit den Lernenden und den Erziehungsberechtigten keine wesentlichen neuen Pflichten auferlegt werden, ihre Rechte im Wesentlichen ungeschmälert <a id="art-100"></a>
+
 ## IV B/1/3
 
-### Art. 100 Schulentwicklungsprojekte 1 Zur Erprobung neuer Lehr- und Lernformen, neuer Unterrichtsfächer sowie zur Beschaffung von Entscheidungsgrundlagen für die Schulentwicklung können zeitlich befristete Projekte durchgeführt werden, wenn damit den Lernenden und den Erziehungsberechtigten keine wesentlichen neuen Pflichten auferlegt werden, ihre Rechte im Wesentlichen ungeschmälert bleiben und das Erreichen der ordentlichen Lernziele gewährleistet ist sowie wenn sich ein allfälliger Mehraufwand der Lehrpersonen in angemessenen Grenzen hält. 2 Schulentwicklungsprojekte an kantonalen Schulen, die über die Erprobung neuer Lehr- und Unterrichtsformen sowie neuer Unterrichtsfächer hinausgehen, werden vom Regierungsrat beschlossen. In allen anderen Fällen entscheidet über die Durchführung von Schulentwicklungsprojekten unter Vorbehalt von Absatz 3 die Schulbehörde nach Rücksprache mit der Hauptabteilung Volksschule und Sport. 3 Schulentwicklungsprojekte, die auf Initiative einer Schulbehörde durchgeführt werden sollen, bedürfen der Bewilligung durch das Departement und werden durch die Hauptabteilung Volksschule und Sport begleitet. <a id="art-100"></a>
+## bleiben und das Erreichen der ordentlichen Lernziele gewährleistet ist sowie wenn sich ein allfälliger Mehraufwand der Lehrpersonen in angemessenen Grenzen hält. 2 Schulentwicklungsprojekte an kantonalen Schulen, die über die Erprobung neuer Lehr- und Unterrichtsformen sowie neuer Unterrichtsfächer hinausgehen, werden vom Regierungsrat beschlossen. In allen anderen Fällen entscheidet über die Durchführung von Schulentwicklungsprojekten unter Vorbehalt von Absatz 3 die Schulbehörde nach Rücksprache mit der Hauptabteilung Volksschule und Sport. 3 Schulentwicklungsprojekte, die auf Initiative einer Schulbehörde durchgeführt werden sollen, bedürfen der Bewilligung durch das Departement und werden durch die Hauptabteilung Volksschule und Sport begleitet.
 
 ### Art. 101 Schulversicherung 1 Der Kanton schliesst für die Schulgemeinden eine Berufsunfallversicherung sowie eine Kollektiv-Nichtberufsunfallversicherung ab. Er kann eine Krankentaggeldversicherung abschliessen. 2 Der Kanton versichert die Schulgemeinden auch gegen die Folgen aus Haftpflichtansprüchen. 3 Das Departement informiert die Schulgemeinden über die vereinbarten Versicherungsleistungen. <a id="art-101"></a>
 
 ### Art. 102 Überweisung von Schule zu Schule Lernende, welche den Ort ihrer Niederlassung oder ihres Aufenthaltes für mehr als vierzehn Tage wechseln, müssen unverzüglich von der Schulbehörde, der Schulleitung oder der Heimleitung der zuständigen Stelle des neuen Wohn- oder Aufenthaltsortes schriftlich zum Schulbesuch angemeldet werden. <a id="art-102"></a>
 
-### Art. 103 Unentgeltliche Bereitstellung von Schulräumen Die Schulgemeinden sind verpflichtet, ihre Schulräume und Einrichtungen für die Weiterbildungsveranstaltungen des Departements, für die Durch- <a id="art-103"></a>
+### Art. 103 Unentgeltliche Bereitstellung von Schulräumen Die Schulgemeinden sind verpflichtet, ihre Schulräume und Einrichtungen für die Weiterbildungsveranstaltungen des Departements, für die Durchführung des Religionsunterrichts der Landeskirchen sowie für die Durchführung von Kursen in heimatlicher Sprache und Kultur für Schulpflichtige unentgeltlich zur Verfügung zu stellen, soweit die Räumlichkeiten nicht für den ordentlichen Schulbetrieb benötigt werden. <a id="art-103"></a>
 
 ## IV B/1/3
-
-## führung des Religionsunterrichts der Landeskirchen sowie für die Durchführung von Kursen in heimatlicher Sprache und Kultur für Schulpflichtige unentgeltlich zur Verfügung zu stellen, soweit die Räumlichkeiten nicht für den ordentlichen Schulbetrieb benötigt werden.
 
 ### Art. 104 Schulverordnung Der Landrat regelt durch Verordnung[^art_104-1] insbesondere die Lektionsdauer, die <a id="art-104"></a>
 
@@ -457,31 +457,31 @@ Kanton Glarus
 
 ### Art. 107* Rückschlag 1 Schliesst die Laufende Rechnung mit einem Rückschlag ab, ist dieser in erster Linie aus dem Schulvermögen zu decken. Kann ein verbleibender Rückschlag trotz der Erhebung des nach dem Steuergesetz maximal zulässigen Gesamtsteuerzuschlages und trotz der gegenseitigen Unterstützungspflicht innerhalb der Gemeinden gemäss dem Gemeindehaushaltgesetz[^art_107-1] <a id="art-107"></a>
 
-[^art_107-1]: GS VI A/1/3 7.5. 2006–30/31
+[^art_107-1]: GS VI A/1/3 1.7. 2007–32
+
+## nicht oder nicht ganz gedeckt werden, so ist der ungedeckte Teil wie folgt zu übernehmen: a. der Anteil der Betriebsausgaben am ungedeckten Defizit zu drei Vierteln vom Kanton und zu einem Viertel von denjenigen Ortsgemeinden, welchen die betreffende Schulgemeinde angehört;
 
 ## IV B/1/3
 
-## nicht oder nicht ganz gedeckt werden, so ist der ungedeckte Teil wie folgt zu übernehmen: a. der Anteil der Betriebsausgaben am ungedeckten Defizit zu drei Vierteln vom Kanton und zu einem Viertel von denjenigen Ortsgemeinden, welchen die betreffende Schulgemeinde angehört; b. der Anteil der Ausgaben für Amortisation und Verzinsung von Bauschulden am ungedeckten Defizit vom Ausgleichsfonds für Schulgemeinden. 2 Absatz 1 gilt sinngemäss, wenn die Schulgemeinde mit der Ortsgemeinde zusammengeschlossen ist.
+## b. der Anteil der Ausgaben für Amortisation und Verzinsung von Bauschulden am ungedeckten Defizit vom Ausgleichsfonds für Schulgemeinden. 2 Absatz 1 gilt sinngemäss, wenn die Schulgemeinde mit der Ortsgemeinde zusammengeschlossen ist.
 
 ### Art. 108 Schuldefizit Der Regierungsrat erlässt für die Berechnung des beitragsberechtigten Schuldefizites eine Verordnung[^art_108-1]. Er bestimmt insbesondere die Einnahmen <a id="art-108"></a>
 
-[^art_108-1]: GS IV B/1/7
+[^art_108-1]: GS IV B/1/7 ** Aufgehoben LG 6. Mai 2007
 
 ## und Ausgaben, welche bei der Berechnung des Defizites berücksichtigt werden.
 
-### Art. 109* Beiträge an Bauvorhaben 1 An Neubauten sowie an wesentliche Um- und Erweiterungsbauten bestehender Kindergärten, Schulhäuser, Turnhallen oder an die durch eidgenössische Vorschriften für den Schulturnunterricht geforderten Anlagen leistet der Kanton einen Beitrag von 20 Prozent der anerkannten Gesamtkosten, soweit sie eigentlichen Schulzwecken dienen. Die Kosten für Landkäufe werden nicht subventioniert. 2 Der Regierungsrat kann Schulgemeinden, die trotz der Erhebung des nach dem Steuergesetz maximal zulässigen Gesamtsteuerzuschlages und trotz der gegenseitigen Unterstützungspflicht innerhalb der Gemeinden gemäss dem Gemeindehaushaltgesetz nicht in der Lage sind, die nach Abzug des ordentlichen Beitrages verbleibenden Restkosten innerhalb längstens 25 Jahren aus eigenen Mitteln zu finanzieren, weitere Beiträge gewähren. Der Beitrag darf 50 Prozent der anerkannten Kosten gemäss Absatz 1 nicht überschreiten. 3 Veräusserungen subventionierter Bauten erfordern die Zustimmung des Regierungsrates. Bei ganzer oder teilweiser Zweckentfremdung sind die Kantonsbeiträge nach der Dauer der Zweckerfüllung abgestuft zurückzuerstatten. Der Regierungsrat bestimmt die Höhe der Rückerstattung. Nach 25 Jahren entfällt ein Rückerstattungsanspruch. 4 Der Regierungsrat regelt die Beitragsgewährung in einer Verordnung[^art_109-1]. <a id="art-109"></a>
-
-[^art_109-1]: GS IV B/1/7
-
-## IV B/1/3
+### Art. 109** . . . . . . <a id="art-109"></a>
 
 ### Art. 110 Voraussetzung des Kantonsbeitrages 1 Um Beiträge gemäss Artikel 109 zu erhalten, sind dem Departement vor Genehmigung des Bauprojektes sowie der Gewährung des entsprechenden Kredites durch die Stimmberechtigten Pläne, Baubeschreibungen und Kostenvoranschlag zur Prüfung und Genehmigung durch den Regierungsrat einzureichen. 2 Der Regierungsrat ist befugt, über die Erstellung und Einrichtung von Schulhäusern, Turnhallen und die gemäss eidgenössischen Vorschriften für den Schulunterricht geforderten Anlagen Normen aufzustellen, die er als verbindlich erklären kann. <a id="art-110"></a>
 
-### Art. 111 Betriebsbeiträge; weitere Beiträge 1 Der Kanton leistet an die Kosten des Kindergartens und der Volksschule folgende Beiträge: a. 50 Prozent an die Besoldungskosten der Lehrpersonen und Stellvertretungen sowie an die Besoldungskosten für Massnahmen der Förderangebote gemäss den Artikeln 48–51, inklusive Beiträge an die Sozialversicherungen; b. 50 Prozent an die Kosten der Schulversicherung (Lehrpersonen, Lernende, Schulbedienstete) gemäss Artikel 101; c. 50 Prozent an die Besoldung des diplomierten Fachpersonals der familienergänzenden Betreuungsangebote gemäss Artikel 54. 2 Der Kanton leistet ferner Beiträge an: a. die Transporte der Lernenden (Art. 46 Abs. 4); b. die Gesundheitsförderung (Art. 52); c. die Besoldung bei pädagogisch-therapeutischen Massnahmen (Art. 87 Abs. 4 und 5); d. die Sonderschulung (Art. 25); e. die Prämien der Lehrerversicherungskasse; f. die Weiterbildung für Lehrpersonen (Art. 72 Abs. 3). 3 Er leistet zudem Beiträge im Sinne von Artikel 109 an Privatschulen mit öffentlicher Aufgabenerfüllung. 4 Der Kanton kann Beiträge an die Erwachsenenbildung (Art. 39 Abs. 2) und an die Weiterbildung der Schulbehörden leisten. 5 Der Regierungsrat regelt die Beitragsgewährung in einer Verordnung[^art_111-1]. <a id="art-111"></a>
-
-[^art_111-1]: GS IV B/31/6 7.5. 2006–30/31
+### Art. 111 Betriebsbeiträge; weitere Beiträge 1 Der Kanton leistet an die Kosten des Kindergartens und der Volksschule folgende Beiträge: a. 50 Prozent an die Besoldungskosten der Lehrpersonen und Stellvertretungen sowie an die Besoldungskosten für Massnahmen der Förderangebote gemäss den Artikeln 48–51, inklusive Beiträge an die Sozialversicherungen; <a id="art-111"></a>
 
 ## IV B/1/3
+
+## b. 50 Prozent an die Kosten der Schulversicherung (Lehrpersonen, Lernende, Schulbedienstete) gemäss Artikel 101; c. 50 Prozent an die Besoldung des diplomierten Fachpersonals der familienergänzenden Betreuungsangebote gemäss Artikel 54. 2 Der Kanton leistet ferner Beiträge an: a. die Transporte der Lernenden (Art. 46 Abs. 4); b. die Gesundheitsförderung (Art. 52); c. die Besoldung bei pädagogisch-therapeutischen Massnahmen (Art. 87 Abs. 4 und 5); d. die Sonderschulung (Art. 25); e. die Prämien der Lehrerversicherungskasse; f. die Weiterbildung für Lehrpersonen (Art. 72 Abs. 3). 3 Er leistet zudem Beiträge im Sinne von Artikel 109 an Privatschulen mit öffentlicher Aufgabenerfüllung. 4 Der Kanton kann Beiträge an die Erwachsenenbildung (Art. 39 Abs. 2) und an die Weiterbildung der Schulbehörden leisten. 5 Der Regierungsrat regelt die Beitragsgewährung in einer Verordnung[^b_50_prozent_an_die_kosten_der_schulvers-1].
+
+[^b_50_prozent_an_die_kosten_der_schulvers-1]: GS IV B/31/6
 
 ### Art. 112 Berufsfachschulen Die Finanzierung der Kantonalen Berufsfachschule sowie der von Berufsverbänden geführten Berufsfachschulen wird im Einführungsgesetz zum Bundesgesetz über die Berufsbildung geregelt. <a id="art-112"></a>
 
@@ -493,11 +493,13 @@ Kanton Glarus
 
 ## 2 Die vermögensrechtliche Verantwortlichkeit der Organe und Amtsträger des Bildungswesens richtet sich nach dem Staatshaftungsgesetz[^2_die_vermögensrechtliche_verantwortlich-1].
 
-[^2_die_vermögensrechtliche_verantwortlich-1]: GS II F/2
+[^2_die_vermögensrechtliche_verantwortlich-1]: GS II F/2 1.7. 2007–32
 
-### Art. 114 Beschwerdeinstanzen und Beschwerdefristen 1 Gegen Verfügung von untergeordneten Schulorganen kann bei der Schulbehörde Beschwerde erhoben werden. 2 Gegen Verfügungen und Entscheide der kommunalen Schulbehörde kann im Departement Beschwerde erhoben werden. Die Beschwerdeentscheide des Departements unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes unmittelbar der Beschwerde an das Verwaltungsgericht; ist die Verwaltungsgerichtsbeschwerde unzulässig, so kann beim Regierungsrat als letzter Instanz Beschwerde erhoben werden. 3 Gegen Verfügungen des Departements sowie gegen Verfügungen und Entscheide des Kantonsschulrates und von Schulbehörden anderer kantonaler Schulen kann beim Regierungsrat und gegen dessen Beschwerdeentscheide nach Massgabe des Verwaltungsrechtspflegegesetzes beim Verwaltungsgericht Beschwerde erhoben werden. 4 Die Beschwerdeentscheide des Departements oder des Regierungsrates betreffend Klassen- oder Fächerzuteilung (Art. 97) sind endgültig. 5 Die Beschwerdefrist beträgt unter Vorbehalt der nachfolgenden Ausnahmen 30 Tage; in Promotions- und Prüfungsangelegenheiten sowie bei allen übrigen Entscheiden betreffend den Zugang zu oder den Verbleib in Bildungsgängen beträgt sie zehn Tage. <a id="art-114"></a>
+### Art. 114 Beschwerdeinstanzen und Beschwerdefristen 1 Gegen Verfügung von untergeordneten Schulorganen kann bei der Schulbehörde Beschwerde erhoben werden. <a id="art-114"></a>
 
 ## IV B/1/3
+
+## 2 Gegen Verfügungen und Entscheide der kommunalen Schulbehörde kann im Departement Beschwerde erhoben werden. Die Beschwerdeentscheide des Departements unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes unmittelbar der Beschwerde an das Verwaltungsgericht; ist die Verwaltungsgerichtsbeschwerde unzulässig, so kann beim Regierungsrat als letzter Instanz Beschwerde erhoben werden. 3 Gegen Verfügungen des Departements sowie gegen Verfügungen und Entscheide des Kantonsschulrates und von Schulbehörden anderer kantonaler Schulen kann beim Regierungsrat und gegen dessen Beschwerdeentscheide nach Massgabe des Verwaltungsrechtspflegegesetzes beim Verwaltungsgericht Beschwerde erhoben werden. 4 Die Beschwerdeentscheide des Departements oder des Regierungsrates betreffend Klassen- oder Fächerzuteilung (Art. 97) sind endgültig. 5 Die Beschwerdefrist beträgt unter Vorbehalt der nachfolgenden Ausnahmen 30 Tage; in Promotions- und Prüfungsangelegenheiten sowie bei allen übrigen Entscheiden betreffend den Zugang zu oder den Verbleib in Bildungsgängen beträgt sie zehn Tage.
 
 ### Art. 115 Privatschulen 1 Die bestehenden Privatschulen gelten unter den heutigen Voraussetzungen als bewilligt. 2 Der Landrat beschliesst Leistungsaufträge für die bestehenden Privatschulen, denen die Gewährung eines Bildungsangebotes übertragen oder denen der Charakter einer öffentlichen Schule zuerkannt ist (Art. 8). <a id="art-115"></a>
 
@@ -507,14 +509,34 @@ Kanton Glarus
 
 ### Art. 30 Abs. 2 Bst. e (<sup>2</sup> Die Stimmberechtigten wählen an der Gemeindeversammlung:) e. Beamte, Angestellte und Arbeiter, soweit diese nach der Gemeindeordnung von den Stimmberechtigten zu wählen sind. <a id="art-30"></a>
 
+## IV B/1/3
+
 ### Art. 113 Wahlbehörden Die Fürsorgebediensteten und die Lehrpersonen werden durch die Vorsteherschaft angestellt. Im Übrigen bestimmt die Gemeindeordnung, welche öffentlichen Bediensteten durch die Stimmberechtigten zu wählen und welche durch die Vorsteherschaft zu ernennen sind. (Abs. 2 aufgehoben.) <a id="art-113"></a>
 
 ### Art. 114 Abs. 1 1 Die neu zu besetzenden Stellen müssen öffentlich ausgeschrieben werden. Vorbehalten bleibt Artikel 65 des Bildungsgesetzes. b. Das Gesetz vom 4. Mai 1986 über die Verwaltungsrechtspflege:  <a id="art-114"></a>
 
 ### Art. 106 Abs. 1 Bst. e (<sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen Entscheide über:) e. Promotionen und Beurteilungen von Schul-, Berufs- und Fähigkeitsprüfungen. <a id="art-106"></a>
 
-## IV B/1/3
-
 ### Art. 118 Vollzug Der Regierungsrat wird mit dem Vollzug beauftragt. <a id="art-118"></a>
 
 ### Art. 119 Inkrafttreten Dieses Gesetz tritt auf den 1. August 2002 in Kraft. <a id="art-119"></a>
+
+## IV B/1/3
+
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art. 6 Abs. 2, 3 und 4, 9 Abs. 1 und 3,11 Abs. 2 und 3, 12 Abs.1 Bst. d und 4, 13 Abs. 2, 24, 31, 32 Abs. 1 und 3, 33, 35, 45 Abs. 4, 46 Abs. 3, 54 Abs. 2, 59 Bst. b, 61, 62 Abs. 1 und 2, 63 Abs. 2, 71, 72, 80, 82 Abs. 3, 84, 85, 86, 91 Abs. 2 und 3, 92 Abs. 2, 98 Abs. 1, 100 Abs. 2 und 3, 101 Abs. 3, 103, 110, 112, 114 Abs. 2, 3 und 4 in Kraft ab LG 2006
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 4 S. 238)
+
+### Art. 22<sup>a</sup>(n) in Kraft ab 1. August 2008 <a id="art-22a"></a>
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 263)
+
+### Art. 26 Abs. 2, 3 (+) und 4 (+), 27 (+), 28 (+), 29 (+), 30 (+) in Kraft ab <a id="art-26"></a>
+
+- 1. Januar 2008
+
+LG 6. Mai 2007 (SBE 10. Bd.  Heft 5 S. 329)
+
+### Art. 109 (+) in Kraft ab 1. Januar 2008; s. auch Übergangsbestim- <a id="art-109"></a>
+
+mung

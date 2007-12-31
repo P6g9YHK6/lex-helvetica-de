@@ -4,7 +4,7 @@ nr: "VIII B/3/3"
 title: "Statuten des Zweckverbandes Abfallentsorgung Glarnerland"
 short: "ZAG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.3.3"
-version_date: "1993-06-09"
+version_date: "2008-01-01"
 type: "Anderes"
 adopted: "2020-06-10"
 in_force_since: "1993-06-09"
@@ -19,213 +19,84 @@ source_format: "pdf"
 
 ## I. Zusammenschluss, Sitz und Zweck
 
-### Art. 1 <a id="art-1"></a>
+### Art. 1* Verbandsbildung Die Gemeinden des Kantons Glarus (nachfolgend «Verbandsgemeinden» genannt) bilden unter der Bezeichnung «Zweckverband Kehrichtgebühren Glarnerland» (nachfolgend «Verband» genannt), auf unbestimmte Dauer einen Zweckverband mit eigener Rechtspersönlichkeit. <a id="art-1"></a>
 
-Verbandsbildung
+### Art. 2 Sitz Der Sitz des Verbandes befindet sich am jeweiligen Ort der Geschäftsstelle. <a id="art-2"></a>
 
-Die angeschlossenen Gemeinden des Kantons Glarus (nachfolgend «Verbandsgemeinden» genannt) bilden unter der Bezeichnung «Zweckverband Kehrichtgebühren Glarnerland» (nachfolgend «Verband» genannt), auf unbestimmte Dauer einen Zweckverband mit eigener Rechtspersönlichkeit.
+### Art. 3* Zweck 1 Die Verbandsgemeinden erheben für die Abfuhr und Verbrennung des Kehrichts einheitliche Gebühren nach dem Verursacherprinzip (Sackgebühr und Containergebühr). 2 Der Verband verwaltet die zweckgebundenen Gebühren und rechnet im Auftrag der Verbandsgemeinden mit allen Abnehmern, Lieferanten und Transporteuren ab. 3 Die Verbandsgemeinden benützen die offiziellen Kehrichtsäcke und Gebührenmarken der Region. Der Verband besorgt deren Einkauf und organisiert deren Verteilung. 4 Der Verband sorgt für die gemeinsame Einsammlung und den Transport der Siedlungsabfälle zur Kehrichtverbrennungsanlage Niederurnen (KVA) und schliesst die entsprechenden Verträge ab. Er regelt unter Berücksichtigung eines Transportkostenausgleichs die Kostenanteile der Verbandsgemeinden. 5 . . . . . .** <a id="art-3"></a>
 
-### Art. 2 <a id="art-2"></a>
-
-Sitz
-
-Der Sitz des Verbandes befindet sich am jeweiligen Ort der Geschäftsstelle.
-
-### Art. 3* <a id="art-3"></a>
-
-Zweck
-
-<sup>1</sup> Die Verbandsgemeinden erheben für die Abfuhr und Verbrennung des Kehrichts einheitliche Gebühren nach dem Verursacherprinzip (Sackgebühr).
-
-<sup>2</sup> Der Verband verwaltet die zweckgebundenen Gebühren und rechnet im Auftrag der Verbandsgemeinden mit dem Zweckverband für die Kehrichtbeseitigung im Linthgebiet ab.
-
-<sup>3</sup> Die Verbandsgemeinden benützen die offiziellen Kehrichtsäcke und Gebührenmarken der Region. Der Verband besorgt deren Einkauf und organisiert deren Verteilung.
-
-<sup>4</sup> Der Verband sorgt für die gemeinsame Einsammlung und den Transport der Siedlungsabfälle zur Kehrichtverbrennungsanlage Niederurnen (KVA) und schliesst die entsprechenden Verträge ab. Er regelt unter Berücksichtigung eines Transportkostenausgleichs die Kostenanteile der Verbandsgemeinden.
-
-<sup>5</sup> Die Anlieferungszeiten sind mit der KVA abzusprechen.
+## VIII B/3/3
 
 ## II. Organisation
 
-### Art. 4 <a id="art-4"></a>
+### Art. 4 Organe Die Organe des Verbandes sind: a. die Abgeordnetenversammlung; b. die Geschäftsstelle; c. die Rechnungsprüfungsstelle. <a id="art-4"></a>
 
-Organe
+### Art. 5* Abgeordnetenversammlung 1 Die Abgeordnetenversammlung setzt sich aus Vertretern (Abgeordneten) aller Verbandsgemeinden zusammen. 2 Jede Verbandsgemeinde hat auf 2000 Gemeindeeinwohner oder einen Bruchteil davon je einen Abgeordneten oder eine Abgeordnete. Massgebend ist die jeweils neueste Volkszählung. Jeder oder jede Abgeordnete hat eine Stimme. 3 Die Wahl der Abgeordneten und Ersatzabgeordneten erfolgt durch die Verbandsgemeinden. 4 Bei der Zusammenlegung von Gemeinden gehen die Abgeordnetenstimmen der fusionierenden Gemeinden im bisherigen Umfang auf das neue Gemeinwesen über. 5 Ebenso bleiben den neuen Gemeinwesen die Gemeindestimmen der fusionierenden Gemeinden erhalten. <a id="art-5"></a>
 
-Die Organe des Verbandes sind: a. die Abgeordnetenversammlung; b. die Geschäftsstelle; c. die Rechnungsprüfungsstelle.
-
-## VIII B/3/3
-
-### Art. 5 <a id="art-5"></a>
-
-Abgeordnetenversammlung
-
-<sup>1</sup> Die Abgeordnetenversammlung setzt sich aus Vertretern (Abgeordneten) aller Verbandsgemeinden zusammen.
-
-<sup>2</sup> Jede Verbandsgemeinde hat auf 2000 Gemeindeeinwohner oder einen Bruchteil davon je eine/n Abgeordnete/n. Massgebend ist die jeweils neueste Volkszählung. Jede/r Abgeordnete hat eine Stimme. Die Wahl der Abgeordneten und Ersatzabgeordneten erfolgt durch die Verbandsgemeinden.
-
-### Art. 6 <a id="art-6"></a>
-
-Einberufung der Abgeordnetenversammlung
-
-<sup>1</sup> Die Abgeordnetenversammlung tritt auf Einladung des Präsidenten/der Präsidentin oder auf Antrag einer Verbandsgemeinde, jährlich aber mindestens einmal, zwischen dem 15. April und 15. Juni, zusammen.
-
-<sup>2</sup> Die Abgeordnetenversammlungen sind unter Angabe der Traktanden mindestens 30 Tage zum voraus anzukünden.
-
-<sup>3</sup> Anträge von Gemeinden zuhanden der ordentlichen Abgeordnetenversammlung müssen bis spätestens am 31. Januar schriftlich bei der Geschäftsstelle eingereicht werden.
-
-<sup>4</sup> Der Führer/die Führerin der Geschäftsstelle (Geschäftsführer/-in) nimmt an den Abgeordnetenversammlungen mit beratender Stimme teil. Die Abgeordnetenversammlung kann zu ihren Beratungen auch Sachverständige beiziehen.
-
-### Art. 7* <a id="art-7"></a>
-
-Zuständigkeit der Abgeordnetenversammlung
-
-<sup>1</sup> Die Abgeordnetenversammlung ist zuständig für alle Aufgaben, die in diesen Statuten nicht ausdrücklich der Geschäfts- oder der Rechnungsprüfungsstelle zugewiesen werden.
-
-<sup>2</sup> Sie ist insbesondere zuständig für: – Wahl des Präsidenten/der Präsidentin und des Vizepräsidenten/der Vizepräsidentin (Art. 9); – Wahl des Geschäftsführers oder der Geschäftsführerin (Art. 9); – Wahl der Rechnungsprüfungsstelle (Art. 12); – Genehmigung von Budget, Rechnung und Jahresbericht; – Genehmigung des Protokolls; – verbandsinterne Festsetzung der Entsorgungsgebühren (Art. 15); – Entscheid über Einkauf der Kehrichtsäcke und Marken; – Abschluss von Transportverträgen; – Festlegung der Bedingungen für den Transportkostenausgleich nach den Grundsätzen von Artikel 16; – Entschädigung der Geschäftsstelle;
+### Art. 6 Einberufung der Abgeordnetenversammlung 1 Die Abgeordnetenversammlung tritt auf Einladung des Präsidenten/der Präsidentin oder auf Antrag einer Verbandsgemeinde, jährlich aber mindestens einmal, zwischen dem 15. April und 15. Juni, zusammen. 2 Die Abgeordnetenversammlungen sind unter Angabe der Traktanden mindestens 30 Tage zum voraus anzukünden. 3 Anträge von Gemeinden zuhanden der ordentlichen Abgeordnetenversammlung müssen bis spätestens am 31. Januar schriftlich bei der Geschäftsstelle eingereicht werden. 4 Der Führer/die Führerin der Geschäftsstelle (Geschäftsführer/-in) nimmt an den Abgeordnetenversammlungen mit beratender Stimme teil. Die Abgeordnetenversammlung kann zu ihren Beratungen auch Sachverständige beiziehen. <a id="art-6"></a>
 
 ## VIII B/3/3
 
-– Genehmigung von Informationskampagnen; – Festlegung der von den Verbandsgemeinden zu zahlenden Vorschüsse (Art. 17); – Aenderung der Verbandsstatuten unter Vorbehalt der Zustimmung der Verbandsgemeinden; – Aufsicht über die Geschäftsstelle; – Neuaufnahme und Ausschluss von Gemeinden (Art. 19); – Auflösung des Verbandes.
+### Art. 7* Zuständigkeit der Abgeordnetenversammlung 1 Die Abgeordnetenversammlung ist zuständig für alle Aufgaben, die in diesen Statuten nicht ausdrücklich der Geschäfts- oder der Rechnungsprüfungsstelle zugewiesen werden. 2 Sie ist insbesondere zuständig für: – Wahl des Präsidenten/der Präsidentin und des Vizepräsidenten/der Vizepräsidentin (Art. 9); – Wahl des Geschäftsführers oder der Geschäftsführerin (Art. 9); – Wahl der Rechnungsprüfungsstelle (Art. 12); – Genehmigung von Budget, Rechnung und Jahresbericht; – Genehmigung des Protokolls; – verbandsinterne Festsetzung der Entsorgungsgebühren (Art. 15); – Genehmigung von Informationskampagnen; – Festlegung der von den Verbandsgemeinden zu zahlenden Vorschüsse (Art. 17); – Änderung der Verbandsstatuten unter Vorbehalt der Zustimmung der Verbandsgemeinden; – Aufsicht über die Geschäftsstelle; – Neuaufnahme und Ausschluss von Gemeinden (Art. 19); – Auflösung des Verbandes; – Festlegung der Bedingungen für den Transportkostenausgleich nach den Grundsätzen von Artikel 16; – Ausgaben, welche die Kompetenzen der Geschäftsleitung übersteigen bis maximal 250 000 Franken einmalig und 50 000 Franken wiederkehrend, für welche die Zustimmung der Gemeinden notwendig ist. Für höhere Ausgaben sind die Gemeinden zuständig. <a id="art-7"></a>
 
-### Art. 8 <a id="art-8"></a>
+### Art. 8 Beschlussfähigkeit, Beschlussfassung 1 Die Abgeordnetenversammlung ist beschlussfähig, wenn die Mehrheit der Abgeordneten anwesend ist. 2 Bei Wahlen und Abstimmungen entscheidet die einfache Mehrheit der abgegebenen Stimmen. Für Statutenänderungen, Ausschlüsse von Verbandsgemeinden und Auflösung des Verbandes ist die Zwei-Drittel-Mehrheit der Anwesenden erforderlich. Bei Statutenänderungen bleibt die Zustimmung der Verbandsgemeinden vorbehalten. <a id="art-8"></a>
 
-Beschlussfähigkeit, Beschlussfassung
-
-<sup>1</sup> Die Abgeordnetenversammlung ist beschlussfähig, wenn die Mehrheit der Abgeordneten anwesend ist.
-
-<sup>2</sup> Bei Wahlen und Abstimmungen entscheidet die einfache Mehrheit der abgegebenen Stimmen. Für Statutenänderungen, Ausschlüsse von Verbandsgemeinden und Auflösung des Verbandes ist die Zwei-Drittel-Mehrheit der Anwesenden erforderlich. Bei Statutenänderungen bleibt die Zustimmung der Verbandsgemeinden vorbehalten.
-
-### Art. 9 <a id="art-9"></a>
-
-Geschäftsstelle
-
-<sup>1</sup> Ausführendes Organ ist die Geschäftsstelle. Sie setzt sich aus dem Präsidenten bzw. Vizepräsidenten der Abgeordnetenversammlung und einem Geschäftsführer zusammen.
-
-<sup>2</sup> Die Amtsdauer von Präsident, Vizepräsident und Geschäftsführer entspricht derjenigen für die kantonalen Behördenmitglieder und Beamten (Art. 78 Abs. 1 und 2 Kantonsverfassung)[^art_9-1].
-
-[^art_9-1]: GS I A/1/1 1.7.1993–18
-
-### Art. 10* <a id="art-10"></a>
-
-Zuständigkeit der Geschäftsstelle
-
-In die Zuständigkeit der Geschäftsstelle fallen: – Vollzug der Beschlüsse der Abgeordnetenversammlung; – Erstellung von Budget, Jahresrechnung und Jahresbericht; – Führung der Verbandsrechnung; – Organisation von Sitzungen der Abgeordnetenversammlung; – Protokollführung an den Abgeordnetenversammlungen; – alljährliche Anpassung der Transportkosten im Rahmen der Transportverträge; – Beschlussfassung über neue Ausgaben bis höchstens 5000 Franken im Einzelfall bzw. im Geschäftsjahr insgesamt höchstens 10 000 Franken; – Vertretung des Verbandes nach aussen.
+### Art. 9* Geschäftsstelle 1 Ausführendes Organ ist die Geschäftsstelle. Sie setzt sich aus dem Präsidenten bzw. Vizepräsidenten der Abgeordnetenversammlung, dem <a id="art-9"></a>
 
 ## VIII B/3/3
 
-### Art. 11 <a id="art-11"></a>
+## Geschäftsführer und einem Mitglied des Departements Bau und Umwelt mit beratender Stimme zusammen. 2 Die Amtsdauer von Präsident, Vizepräsident und Geschäftsführer entspricht derjenigen für die kantonalen Behördenmitglieder (Art. 78 Abs. 1 und 2 Kantonsverfassung)[^geschäftsführer_und_einem_mitglied_des_d-1].
 
-Zeichnungsberechtigung
+[^geschäftsführer_und_einem_mitglied_des_d-1]: GS I A/1/1
 
-Der Verbandspräsident bzw. der Vizepräsident und der Geschäftsführer zeichnen für den Verband kollektiv zu zweien.
+### Art. 10* Zuständigkeit der Geschäftsstelle In die Zuständigkeit der Geschäftsstelle fallen: – Vollzug der Beschlüsse der Abgeordnetenversammlung; – Erstellung von Budget, Jahresrechnung und Jahresbericht; – Führung der Verbandsrechnung; – Organisation von Sitzungen der Abgeordnetenversammlung; – Protokollführung an den Abgeordnetenversammlungen; – Beschlussfassung über neue Ausgaben bis höchstens 5000 Franken im Einzelfall bzw. im Geschäftsjahr insgesamt höchstens 10 000 Franken; – Vertretung des Verbandes nach aussen; – alljährliche Anpassung der Transportkosten im Rahmen der Transportverträge; – Entscheid über Einkauf der Kehrichtsäcke und Marken; – Entschädigung der Geschäftsstelle; – Abschluss von Transportverträgen. <a id="art-10"></a>
 
-### Art. 12 <a id="art-12"></a>
+### Art. 11 Zeichnungsberechtigung Der Verbandspräsident bzw. der Vizepräsident und der Geschäftsführer zeichnen für den Verband kollektiv zu zweien. <a id="art-11"></a>
 
-Rechnungsprüfungsstelle
-
-<sup>1</sup> Der Rechnungsprüfungsstelle obliegt die Kontrolle der Jahresrechnung.
-
-<sup>2</sup> Mit dieser Aufgabe kann auch eine Treuhandgesellschaft beauftragt werden.
+### Art. 12 Rechnungsprüfungsstelle 1 Der Rechnungsprüfungsstelle obliegt die Kontrolle der Jahresrechnung. 2 Mit dieser Aufgabe kann auch eine Treuhandgesellschaft beauftragt werden. <a id="art-12"></a>
 
 ## III. Zweckerfüllung
 
-### Art. 13 <a id="art-13"></a>
-
-Aufgaben der Gemeinden
-
-<sup>1</sup> Die Verbandsgemeinden stellen den Besitzern von Gewerbecontainern zuhanden des Verbandes vierteljährlich Rechnung für die Leerung der Gewerbecontainer.
-
-<sup>2</sup> Werden für die Gewerbecontainer Plomben verwendet, so stellt der Verband diese den Verbandsgemeinden nach Bedarf gegen Rechnung zur Verfügung.
-
-### Art. 14 <a id="art-14"></a>
-
-Bereitstellung des Kehrichts
-
-Die Bereitstellung des Kehrichts hat in den Verbandsgemeinden wie nachstehend umschrieben zu erfolgen: – gebührenpflichtige Kehrichtsäcke in den Grössen 35, 60, 110 Liter, welche zuzuschnüren sind; – Einzelstücke (Höchstmass 200 cm Länge, 100 cm Breite, 50 cm Höhe, 30 kg Gewicht) mit einer Gebührenmarke versehen; – Normalcontainer für gewerbliche Abfälle, die pro Leerung verrechnet werden; – Normalcontainer für Haushaltabfälle, die nur gebührenpflichtige Säcke enthalten dürfen.
-
-### Art. 15 <a id="art-15"></a>
-
-Gebühren
-
-<sup>1</sup> Die Kehrichtgebühren sind so zu bemessen, dass alle Kosten im Zusammenhang mit der Abfuhr und Verbrennung des Kehrichts gedeckt werden können.
-
-<sup>2</sup> Allfällige Rechnungsüberschüsse sind in eine Reserve für künftige Ausgaben oder Investitionen einzulegen.
+### Art. 13* Aufgaben der Gemeinden Die Verbandsgemeinden sorgen dafür, dass die Standorte der Container mit den Kehrichtfahrzeugen problemlos angefahren werden können. <a id="art-13"></a>
 
 ## VIII B/3/3
 
-### Art. 16* <a id="art-16"></a>
+### Art. 14* Bereitstellung des Kehrichts Die Bereitstellung des Kehrichts hat in den Verbandsgemeinden wie nachstehend umschrieben zu erfolgen: – gebührenpflichtige Kehrichtsäcke in den Grössen 17, 35, 60 und 110 Liter; – Einzelstücke, Sperrgut (Höchstmass 150 cm Länge, 100 cm Breite, 50 cm Höhe, 15 kg Gewicht) mit einer Sperrgutmarke versehen; – Normcontainer für gewerbliche Abfälle, die pro Leerung verrechnet werden, müssen mit einer Plombe versehen sein; – Normcontainer für Haushaltabfälle, die nur gebührenpflichtige Säcke enthalten dürfen, werden mit einem blauen Kleber bezeichnet, der von der Ketrag AG angebracht wird. <a id="art-14"></a>
 
-Transportkostenausgleich
+### Art. 15 Gebühren 1 Die Kehrichtgebühren sind so zu bemessen, dass alle Kosten im Zusammenhang mit der Abfuhr und Verbrennung des Kehrichts gedeckt werden können. 2 Allfällige Rechnungsüberschüsse sind in eine Reserve für künftige Ausgaben oder Investitionen einzulegen. <a id="art-15"></a>
 
-<sup>1</sup> Die Kosten für die Sammlung und den Transport des Siedlungsabfalles zur KVA sind für alle strassenerschlossenen Gemeinden im Sinne eines solidarischen Transportkostenausgleichs anzugleichen.
+### Art. 16* Transportkostenausgleich 1 Die Kosten für die Sammlung und den Transport des Siedlungsabfalls zur KVA sind für alle Gemeinden im Sinne eines solidarischen Transportkostenausgleichs anzugleichen. 2 Diejenigen Verbandsgemeinden, bei denen nur einmal wöchentlich eine Kehrichtabfuhr durchgeführt wird, erhalten jährlich die Differenz der Transportkosten zur zweimal wöchentlich durchgeführten Kehrichtabfuhr zurückerstattet. <a id="art-16"></a>
 
-<sup>2</sup> Diejenigen Verbandsgemeinden, bei denen nur einmal wöchentlich eine Kehrichtabfuhr durchgeführt wird, erhalten jährlich die Differenz der Transportkosten zur zweimal wöchentlich durchgeführten Kehrichtabfuhr zurückerstattet.
+### Art. 17 Defizitdeckung Wenn in einer Jahresrechnung grössere Fehlbeträge auftreten, so haben die Verbandsgemeinden rückzahlbare Vorschüsse zu leisten. Diese sind proportional zur Bevölkerungszahl der Verbandsgemeinden festzulegen. <a id="art-17"></a>
 
-### Art. 17 <a id="art-17"></a>
+### Art. 18 Rechnungsjahr Das Rechnungsjahr entspricht dem Kalenderjahr. <a id="art-18"></a>
 
-Defizitdeckung
-
-Wenn in einer Jahresrechnung grössere Fehlbeträge auftreten, so haben die Verbandsgemeinden rückzahlbare Vorschüsse zu leisten. Diese sind proportional zur Bevölkerungszahl der Verbandsgemeinden festzulegen.
-
-### Art. 18 <a id="art-18"></a>
-
-Rechnungsjahr
-
-Das Rechnungsjahr entspricht dem Kalenderjahr.
+## VIII B/3/3
 
 ## IV. Mitgliedschaft
 
-### Art. 19 <a id="art-19"></a>
+### Art. 19 Aufnahme und Ausschluss von Gemeinden 1 Der Beitritt von Gemeinden bedarf der Zustimmung der Abgeordnetenversammlung. Voraussetzung ist, dass die aufzunehmenden Gemeinden Einrichtungen für die Separatsammlungen aufweisen, welche dem Standard der Verbandsgemeinden entsprechen, und dass sie die Einführung der Sackgebühr beschlossen haben. Ueber eine allfällige Einkaufsgebühr entscheidet die Abgeordnetenversammlung. 2 Verbandsgemeinden, die sich Verbandsbeschlüssen auf Dauer widersetzen oder die ihre Kontrollaufgaben ungenügend wahrnehmen, können durch Beschluss der Abgeordnetenversammlung (Art. 8 Abs. 2) ausgeschlossen werden. <a id="art-19"></a>
 
-Aufnahme und Ausschluss von Gemeinden
-
-<sup>1</sup> Der Beitritt von Gemeinden bedarf der Zustimmung der Abgeordnetenversammlung. Voraussetzung ist, dass die aufzunehmenden Gemeinden Einrichtungen für die Separatsammlungen aufweisen, welche dem Standard der Verbandsgemeinden entsprechen, und dass sie die Einführung der Sackgebühr beschlossen haben. Ueber eine allfällige Einkaufsgebühr entscheidet die Abgeordnetenversammlung.
-
-<sup>2</sup> Verbandsgemeinden, die sich Verbandsbeschlüssen auf Dauer widersetzen oder die ihre Kontrollaufgaben ungenügend wahrnehmen, können durch Beschluss der Abgeordnetenversammlung (Art. 8 Abs. 2) ausgeschlossen werden.
-
-### Art. 20 <a id="art-20"></a>
-
-Austritt
-
-<sup>1</sup> Jede Verbandsgemeinde kann unter Einhaltung einer Kündigungsfrist von sechs Monaten aus dem Verband austreten. Die Kündigung muss schriftlich erfolgen.
-
-## VIII B/3/3
-
-<sup>2</sup> Erwächst dem Verband aus dem Austritt einer Verbandsgemeinde ein nachweisbarer Nachteil, so hat die austretende Gemeinde dem Verband eine entsprechende Entschädigung zu leisten.
+### Art. 20 Austritt 1 Jede Verbandsgemeinde kann unter Einhaltung einer Kündigungsfrist von sechs Monaten aus dem Verband austreten. Die Kündigung muss schriftlich erfolgen. 2 Erwächst dem Verband aus dem Austritt einer Verbandsgemeinde ein nachweisbarer Nachteil, so hat die austretende Gemeinde dem Verband eine entsprechende Entschädigung zu leisten. <a id="art-20"></a>
 
 ## V. Schluss- und Uebergangsbestimmungen
 
-### Art. 21 <a id="art-21"></a>
+### Art. 21 Liquidationsanteile Im Falle einer Auflösung des Verbandes wird ein allfälliger Vorschlag bzw. Rückschlag nach Massgabe von Artikel17 unter die Verbandsgemeinden verteilt. <a id="art-21"></a>
 
-Liquidationsanteile
-
-Im Falle einer Auflösung des Verbandes wird ein allfälliger Vorschlag bzw. Rückschlag nach Massgabe von Artikel17 unter die Verbandsgemeinden verteilt.
-
-### Art. 22 <a id="art-22"></a>
-
-Anwendung übergeordneten Rechts
-
-Soweit diese Statuten keine Regelung enthalten, sind die Vorschriften des Gesetzes über das Gemeindewesen[^art_22-1] und die Einführungserlasse zur eidgenössischen Gesetzgebung über den Gewässerschutz und den Umweltschutz[^art_22-2] sinngemäss anzuwenden.
+### Art. 22 Anwendung übergeordneten Rechts Soweit diese Statuten keine Regelung enthalten, sind die Vorschriften des Gesetzes über das Gemeindewesen[^art_22-1] und die Einführungserlasse zur eid- <a id="art-22"></a>
 
 [^art_22-1]: GS II E/2
-[^art_22-2]: GS VIII B
 
-### Art. 23 <a id="art-23"></a>
+## genössischen Gesetzgebung über den Gewässerschutz und den Umweltschutz[^genössischen_gesetzgebung_über_den_gewäs-1] sinngemäss anzuwenden.
 
-Rechtsschutz, Streitigkeiten
+[^genössischen_gesetzgebung_über_den_gewäs-1]: GS VIII B
 
-<sup>1</sup> Die Anfechtung von Beschlüssen der Abgeordnetenversammlung richtet sich nach den einschlägigen kantonalen Verfahrensbestimmungen.
+## VIII B/3/3
 
-<sup>2</sup> Im übrigen entscheidet über Streitigkeiten betreffend die Auslegung dieser Statuten der Regierungsrat als Verbandsschiedsgericht. Für das Verfahren gelten sinngemäss die Vorschriften des Verwaltungsrechtspflegegesetzes[^art_23-1].
+### Art. 23 Rechtsschutz, Streitigkeiten 1 Die Anfechtung von Beschlüssen der Abgeordnetenversammlung richtet sich nach den einschlägigen kantonalen Verfahrensbestimmungen. 2 Im übrigen entscheidet über Streitigkeiten betreffend die Auslegung dieser Statuten der Regierungsrat als Verbandsschiedsgericht. Für das Verfahren gelten sinngemäss die Vorschriften des Verwaltungsrechtspflegegesetzes[^art_23-1]. <a id="art-23"></a>
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Verwaltungsrechtspflegegesetzes über die öffentlichrechtliche Klage.
+[^art_23-1]: GS III G/1 ** Aufgehoben per 1. Januar 2008 1.7. 2008–33
 
-[^art_23-1]: GS III G/1
+## 3 Vorbehalten bleiben die Bestimmungen des Verwaltungsrechtspflegegesetzes über die öffentlichrechtliche Klage.
 
-### Art. 24 <a id="art-24"></a>
-
-Inkrafttreten, Beitritt der Gründergemeinden
-
-<sup>1</sup> Diese Statuten treten unter Vorbehalt der Genehmigung durch den Regierungsrat auf den 1. Januar 1992 in Kraft.
-
-<sup>2</sup> Bis zu diesem Zeitpunkt erfolgt der Beitritt von Gemeinden durch schriftliche Erklärung des Gemeinderates zuhanden der provisorischen Geschäftsstelle.
+### Art. 24* Inkrafttreten, Beitritt der Gründergemeinden 1 Diese Statuten treten unter Vorbehalt der Genehmigung durch den Regierungsrat auf den 1. Januar 1992 in Kraft. 2 . . . . . .** <a id="art-24"></a>
