@@ -3,105 +3,93 @@ canton: "LU"
 nr: "834"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften"
 link: "https://srl.lu.ch/app/de/texts_of_law/834"
-version_date: "2005-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften
+# Nr. 834 Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften 
 
-vom 18. Juni 1973<sup>*</sup>
+## vom 18. Juni 1973* (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Luzern,
 
-in Vollziehung des Bundesgesetzes vom 21. März 1969 über den Verkehr mit Giften (Giftgesetz ) <sup>1</sup>    und der bundesrätlichen Vollziehungsverordnung vom 23. Dezember 1971 <sup>2</sup>   ,
-
-auf Antrag des Sanitätsdepartementes,
+in Vollziehung des Bundesgesetzes vom 21. März 1969 über den Verkehr mit Giften (Giftgesetz)[^vom_18_juni_1973_stand_1_januar_2008-1] und der bundesrätlichen Vollziehungsverordnung vom 23. Dezember 1971[^vom_18_juni_1973_stand_1_januar_2008-2], auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
 
-I. Zuständigkeit und Verfahren
+[^vom_18_juni_1973_stand_1_januar_2008-1]: SR 814.80
+[^vom_18_juni_1973_stand_1_januar_2008-2]: SR 814.801
 
-## § 1 Kantonsapotheker <sup>3</sup> <a id="art-1"></a>
+## I. Zuständigkeit und Verfahren
 
-Der Kantonsapotheker vollzieht unter der Aufsicht des Gesundheits- und Sozialdepartementes <sup>4</sup>    die Bundesgesetzgebung über den Verkehr mit Giften, soweit der Vollzug dem Kanton obliegt und durch diese Verordnung nicht andere Vollzugsorgane bezeichnet werden.
+### § 1 <a id="art-1"></a>
 
-## § 2 Dienststelle Wirtschaft und Arbeit <sup>5</sup> <a id="art-2"></a>
+Kantonsapotheker[^art_1-1] Der Kantonsapotheker vollzieht unter der Aufsicht des Gesundheits- und Sozialdepartementes[^art_1-2] die Bundesgesetzgebung über den Verkehr mit Giften, soweit der Vollzug dem Kanton obliegt und durch diese Verordnung nicht andere Vollzugsorgane bezeichnet werden. 2
 
-Die von der Bundesgesetzgebung über den Verkehr mit Giften vorgeschriebenen Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, werden von der Dienststelle Wirtschaft und Arbeit <sup>5</sup>    in Zusammenarbeit mit dem Kantonsapotheker vollzogen.
+[^art_1-1]: Gemäss Ziffer 1 der Änderung vom 16. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 154), wurde in den §§ 1–5 der Begriff «kantonales Laboratorium» durch «Kantonsapotheker» ersetzt. 
+[^art_1-2]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde die bereits früher durch «Gesundheitsdepartement» ersetzte Bezeichnung «Sanitätsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt. 
 
-## § 3 Allgemeine Bewilligungen, Giftbücher, Giftscheine <a id="art-3"></a>
+### § 2 <a id="art-2"></a>
+
+Dienststelle Wirtschaft und Arbeit[^art_2-1] Die von der Bundesgesetzgebung über den Verkehr mit Giften vorgeschriebenen Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, werden von der Dienststelle Wirtschaft und Arbeit in Zusammenarbeit mit dem Kantonsapotheker vollzogen.
+
+[^art_2-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «kantonales Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt. 
+
+### § 3 Allgemeine Bewilligungen, Giftbücher, Giftscheine <a id="art-3"></a>
 
 <sup>1</sup> Der Kantonsapotheker erteilt die allgemeinen Bewilligungen zum Verkehr mit Giften (Bewilligungen A–D) und die Sonderbewilligungen zur Schädlingsbekämpfung mit hochgiftigen Gasen oder Nebeln. Er stellt die Giftbücher und die Giftscheine aus.
 
-<sup>2</sup> Giftscheine für Gifte der Klasse 2 im Sinne der Bundesgesetzgebung können auch vom zuständigen Mitglied des Gemeinderates oder von einer von diesem bezeichneten Amtsstelle der Gemeinde ausgestellt werden. <sup>6</sup>
+<sup>2</sup> Giftscheine für Gifte der Klasse 2 im Sinne der Bundesgesetzgebung können auch von der Gemeinde ausgestellt werden.[^art_3-1]
 
 <sup>3</sup> Der Kantonsapotheker kann sich vorbehalten, Giftscheine für bestimmte Gifte der Klasse 2 ausschliesslich selbst auszustellen.
 
-II. Schutzmassnahmen
+[^art_3-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-## § 4 Unschädlichmachung <a id="art-4"></a>
+## II. Schutzmassnahmen
+
+### § 4 Unschädlichmachung <a id="art-4"></a>
 
 <sup>1</sup> Die Unschädlichmachung von Giften obliegt grundsätzlich dem Besitzer.
 
 <sup>2</sup> Im Kleinverkauf bezogene Gifte sind dem Abgeber zurückzugeben.
 
-<sup>3</sup> Der Kantonsapotheker bezeichnet Annahmestellen für Gifte, zu deren Unschädlichmachung der Besitzer nicht imstande ist, und sorgt in Zusammenarbeit mit der Dienststelle Umwelt und Energie <sup>7</sup>    für die Unschädlichmachung der Gifte.
+<sup>3</sup> Der Kantonsapotheker bezeichnet Annahmestellen für Gifte, zu deren Unschädlichmachung der Besitzer nicht imstande ist, und sorgt in Zusammenarbeit mit der Dienststelle Umwelt und Energie[^art_4-1] für die Unschädlichmachung der Gifte. 3
 
-III. Gebühren
+[^art_4-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Gewässerschutzamt» durch «Dienststelle Umwelt und Energie» ersetzt. 
 
-## § 5 Gebühren <a id="art-5"></a>
+## III. Gebühren
+
+### § 5 Gebühren <a id="art-5"></a>
 
 <sup>1</sup> Der Kantonsapotheker und die Gemeinden erheben im Rahmen des eidgenössischen Gebührenreglementes zum Giftgesetz für ihre Tätigkeit Gebühren.
 
 <sup>2</sup> Für die Unschädlichmachung von Giften kann der Kantonsapotheker kostendeckende Gebühren erheben.
 
-IV. Schlussbestimmungen
+## IV. Schlussbestimmungen
 
-## § 6 Aufhebung bisherigen Rechts <a id="art-6"></a>
+### § 6 <a id="art-6"></a>
 
-Die dem Bundesgesetz über den Verkehr mit Giften widersprechenden kantonalen Vorschriften sind aufgehoben (Art. 39 Abs. 3 des Bundesgesetzes <sup>8</sup>   ). Es sind dies insbesondere:
+Aufhebung bisherigen Rechts Die dem Bundesgesetz über den Verkehr mit Giften widersprechenden kantonalen Vorschriften sind aufgehoben (Art. 39 Abs. 3 des Bundesgesetzes[^art_6-1]. Es sind dies insbesondere:
 
-–    die Verordnung über den Verkehr mit giftigen Pflanzenschutzmitteln vom 29. Oktober 194 2 <sup>9</sup>   ,
+- die Verordnung über den Verkehr mit giftigen Pflanzenschutzmitteln vom 29. Oktober 1942[^art_6-2],
+- die §§ 41–75 der Verordnung über die Apotheken, den Verkehr mit Arzneimitteln, Geheimmitteln, medizinischen Spezialitäten und Apparaten sowie mit Giften vom
+- 24. Dezember 1951[^art_6-3].
 
-–    die §§ 41–75 der Verordnung über die Apotheken, den Verkehr mit Arzneimitteln, Geheimmitteln, medizinischen Spezialitäten und Apparaten sowie mit Giften vom 24. Dezember 1951 <sup>10</sup>   .
+[^art_6-1]: SR 814.80
+[^art_6-2]: V XIII 114
+[^art_6-3]: V XIV 639
 
-## § 7 Inkrafttreten <a id="art-7"></a>
+### § 7 <a id="art-7"></a>
 
-Diese Verordnung ist nach der Genehmigung durch den Bundesrat zu veröffentlichen. Sie tritt mit der Veröffentlichung in Kraft <sup>11</sup>   .
+Inkrafttreten Diese Verordnung ist nach der Genehmigung durch den Bundesrat zu veröffentlichen. Sie tritt mit der Veröffentlichung in Kraft[^art_7-1].
 
 Luzern, 18. Juni 1973
 
-Im Namen des Regierungsrates
+Im Namen des Regierungsrates Der Schultheiss: Knüsel Der Staatsschreiber: Krieger
 
-Der Schultheiss: Knüsel Der Staatsschreiber: Krieger * V XVIII 675. Vom Bundesrat am 29. Juni 1973 genehmigt.
+[^art_7-1]: Diese Verordnung wurde am 7. Juli 1973 im Kantonsblatt veröffentlicht (K 1973 846).
 
-1 SR 814.80
-
-2 SR 814.801
-
-3 Gemäss Ziffer 1 der Änderung vom 16. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 154), wurde in den §§ 1–5 der Begriff «kantonales Laboratorium» durch «Kantonsapotheker» ersetzt.
-
-4 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde die bereits früher durch «Gesundheitsdepartement» ersetzte Bezeichnung «Sanitätsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
-
-5 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «kantonales Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
-
-6 Fassung gemäss Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608).
-
-7 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Gewässerschutzamt» durch «Dienststelle Umwelt und Energie» ersetzt.
-
-8 SR 814.80
-
-9 V XIII 114
-
-10 V XIV 639
-
-11 Diese Verordnung wurde am 7. Juli 1973 im Kantonsblatt veröffentlicht (K 1973 846). Tabelle der Änderungen der Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften vom 18. Juni 1973 (V XVIII 675)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Änderung | 16. 6. 98 | — | G 1998 154 | §§ 1–5 | geändert |
-| 2.  Änderung | 14. 12. 04 | — | G 2004 608 | § 3 | geändert |
+\* V XVIII 675. Vom Bundesrat am 29. Juni 1973 genehmigt.

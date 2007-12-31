@@ -3,26 +3,26 @@ canton: "LU"
 nr: "682"
 title: "Verordnung über den Gebührenbezug der Kantonspolizei"
 link: "https://srl.lu.ch/app/de/texts_of_law/682"
-version_date: "2005-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2003-06-10"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung über den Gebührenbezug der Kantonspolizei
+# Nr. 682 Verordnung über den Gebührenbezug der Kantonspolizei 
 
-vom 10. Juni 2003<sup>*</sup>
+## vom 10. Juni 2003* (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 32 des Gesetzes über die Kantonspolizei vom 27. Januar 199 8 <sup>1</sup>   ,
-
-auf Antrag des Sicherheitsdepartementes,
+gestützt auf § 32 des Gesetzes über die Kantonspolizei vom 27. Januar 1998[^vom_10_juni_2003_stand_1_januar_2008-1] , auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
-## § 1 Geltungsbereich <a id="art-1"></a>
+[^vom_10_juni_2003_stand_1_januar_2008-1]: SRL Nr. 350
+
+### § 1 Geltungsbereich <a id="art-1"></a>
 
 <sup>1</sup> Diese Verordnung regelt die Erhebung der Gebühren und Auslagen für die Tätigkeiten der Kantonspolizei.
 
@@ -30,285 +30,201 @@ beschliesst:
 
 <sup>3</sup> Auf allen Gebührenrechnungen für Leistungen mit nicht hoheitlichem Charakter wird die Mehrwertsteuer gemäss Bundesrecht erhoben.
 
-## § 2 Umfang der Gebühren <a id="art-2"></a>
+### § 2 Umfang der Gebühren <a id="art-2"></a>
 
-<sup>1</sup> Die Gebühr ist das Entgelt für die besondere Inanspruchnahme der Polizei, wie
-
-a.    Dienstleistungen zugunsten von Drittpersonen, Organisationen usw., welche nicht zum ordentlichen Aufgabenbereich der Polizei gehören, sowie bei ausserordentlichen Mannschaftseinsätzen bei Festen und Veranstaltungen,
-
-b.   Dienstleistungen zugunsten von Drittpersonen oder Organisationen, welche mit besonderen Gefahren oder Schwierigkeiten verbunden sind, sowie bei Rettungs- und Bergungseinsätzen, wenn ein schuldhaftes Verhalten der betreffenden Person oder ein anderer Haftungsgrund vorliegt,
-
-c.    Dienstleistungen zugunsten von Drittpersonen oder Organisationen für ausserordentliche Aufwendungen, die vorsätzlich oder grobfahrlässig verursacht werden oder in überwiegend privatem Interesse liegen.
+<sup>1</sup> Die Gebühr ist das Entgelt für die besondere Inanspruchnahme der Polizei, wie a. Dienstleistungen zugunsten von Drittpersonen, Organisationen usw., welche nicht zum ordentlichen Aufgabenbereich der Polizei gehören, sowie bei ausserordentlichen Mannschaftseinsätzen bei Festen und Veranstaltungen, b. Dienstleistungen zugunsten von Drittpersonen oder Organisationen, welche mit besonderen Gefahren oder Schwierigkeiten verbunden sind, sowie bei Rettungs- und Bergungseinsätzen, wenn ein schuldhaftes Verhalten der betreffenden Person oder ein anderer Haftungsgrund vorliegt, c. Dienstleistungen zugunsten von Drittpersonen oder Organisationen für ausserordentliche Aufwendungen, die vorsätzlich oder grobfahrlässig verursacht werden oder in überwiegend privatem Interesse liegen. 2
 
 <sup>2</sup> Dienstleistungen durch ziviles Fachpersonal der Polizei zugunsten von Dritten werden nach Ansätzen, die in der Privatwirtschaft gelten, in Rechnung gestellt.
 
-## § 3 Rechtsverweis <a id="art-3"></a>
+### § 3 Rechtsverweis <a id="art-3"></a>
 
-<sup>1</sup> Fälligkeit, Verzugszins, Stundung, Ermässigung und Erlass von Gebühren und Auslagen richten sich nach dem Gebührengesetz vom 14. September 1993 <sup>2</sup>   .
+<sup>1</sup> Fälligkeit, Verzugszins, Stundung, Ermässigung und Erlass von Gebühren und Auslagen richten sich nach dem Gebührengesetz vom 14. September 1993[^art_3-1] .
 
-<sup>2</sup> Für die Ermässigung und den Erlass von Gebühren und Auslagen sind zuständig: a.    bis 5000 Franken die Kantonspolizei,
+<sup>2</sup> Für die Ermässigung und den Erlass von Gebühren und Auslagen sind zuständig: a. bis 5000 Franken die Kantonspolizei, b. über 5000 Franken das Justiz- und Sicherheitsdepartement.
 
-b.   über 5000 Franken das Justiz- und Sicherheitsdepartement.
+[^art_3-1]: SRL Nr. 680
 
-## § 4 Kostenersatz für Polizeieinsätze bei Veranstaltungen <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
-Die Einsätze der Polizei werden zu folgenden Ansätzen in Rechnung gestellt:
+Kostenersatz für Polizeieinsätze bei Veranstaltungen Die Einsätze der Polizei werden zu folgenden Ansätzen in Rechnung gestellt: a.  für Veranstaltungen mit kommerziellem Zweck zu 100 Prozent der Kosten gemäss § 5, b. für Veranstaltungen mit ganz oder teilweise ideellem Charakter gemäss Entscheid der Kantonspolizei im Einvernehmen mit dem Justiz- und Sicherheitsdepartement, c. spezielle Vereinbarungen mit privaten Veranstaltern sind mit Genehmigung des Justiz- und Sicherheitsdepartementes möglich.
 
-a.    für Veranstaltungen mit kommerziellem Zweck zu 100 Prozent der Kosten gemäss § 5,
+### § 4a[^art_4a-1] <a id="art-4a"></a>
 
-b.   für Veranstaltungen mit ganz oder teilweise ideellem Charakter gemäss Entscheid der Kantonspolizei im Einvernehmen mit dem Justiz- und Sicherheitsdepartement,
-
-c.    spezielle Vereinbarungen mit privaten Veranstaltern sind mit Genehmigung des Justiz- und Sicherheitsdepartementes möglich.
-
-## § 4a <sup>3</sup> Gebühren für die Gesuchsbehandlung betreffend gesteigerten Gemeingebrauch <a id="art-4a"></a>
+Gebühren für die Gesuchsbehandlung betreffend gesteigerten Gemeingebrauch
 
 <sup>1</sup> Die Gebühr für die Behandlung eines Gesuchs um Bewilligung des gesteigerten Gemeingebrauchs beträgt bei kommerziellem Zweck je nach Aufwand 50 bis 1000 Franken.
 
 <sup>2</sup> Bei ganz oder teilweise ideellem Charakter des gesteigerten Gemeingebrauchs kann die Kantonspolizei die Gebühr ermässigen oder auf eine Gebühr verzichten.
 
-## § 5 Gebühren für Polizeieinsätze <a id="art-5"></a>
+[^art_4a-1]: Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 425).
 
-Die Gebühren für den Kostenersatz für polizeiliche Einsätze werden wie folgt festgelegt:
+### § 5 <a id="art-5"></a>
 
-a.    Die pauschale Grundgebühr für den Einsatz einer Polizistin oder eines Polizisten beträgt 100 Franken pro Stunde. Für angebrochene Stunden wird bis 30 Minuten die Hälfte davon erhoben, darüber hinaus die volle Gebühr. Die Gebühr ist unabhängig vom Dienstgrad und umfasst Inkonvenienz-Entschädigungen sowie die Kosten für persönliche Ausrüstung und Verpflegung.
+Gebühren für Polizeieinsätze Die Gebühren für den Kostenersatz für polizeiliche Einsätze werden wie folgt festgelegt: a. Die pauschale Grundgebühr für den Einsatz einer Polizistin oder eines Polizisten beträgt 100 Franken pro Stunde. Für angebrochene Stunden wird bis 30 Minuten die Hälfte davon erhoben, darüber hinaus die volle Gebühr. Die Gebühr ist unabhängig vom Dienstgrad und umfasst Inkonvenienz-Entschädigungen sowie die Kosten für persönliche Ausrüstung und Verpflegung. b. Allfällige zusätzliche Kosten für Motorfahrzeuge und Spezialdienste, für technische Geräte und Material sowie für administrative Arbeiten werden gemäss den nachstehenden Bestimmungen separat in Rechnung gestellt. 3
 
-b.   Allfällige zusätzliche Kosten für Motorfahrzeuge und Spezialdienste, für technische Geräte und Material sowie für administrative Arbeiten werden gemäss den nachstehenden Bestimmungen separat in Rechnung gestellt.
+### § 6 <a id="art-6"></a>
 
-## 4
+Gebühren für zusätzliche Leistungen Die Gebühren für zusätzliche Leistungen der Kantonspolizei betragen: a. Einsatz von Fahrzeugen
 
-## 5
+| 1. | Personenwagen | pro km | Fr. | 2.– |
+|---|---|---|---|---|
+| Minimaltaxe | Fr. | 30.–[^art_6-1] |
+| 2. | Spezialfahrzeuge |
+| für die ersten 30 km | pro km | Fr. | 3.50 |
+| für die restlichen km | pro km | Fr. | 2.80 |
+| Minimaltaxe | Fr. | 35.– |
+| 3. | Motorräder | pro km | Fr. | 2.–– |
+| 4. | Rettungsboot/Patrouillenboot |
+| Vierwaldstättersee | pro Einsatz-Std. | Fr. | 120.– |
+| Sempachersee | pro Einsatz-Std. | Fr. | 80.– |
+| Motorboote | pro Einsatz-Std. | Fr. | 60.– |
+| 5. | Lichtmast | pro Std. | Fr. | 70.– |
 
-## 5
+sowie km-Gebühr gemäss Unterabsatz a Ziffer 2 b. Tatbestandsaufnahmen/fotografische Aufnahmen Videoaufnahmen/Repromasterarbeiten/Piktrostat/ Datensicherung EDV
 
-### § 6 Gebühren für zusätzliche Leistungen <a id="art-6"></a>
-
-Die Gebühren für zusätzliche Leistungen der Kantonspolizei betragen:
-
-a.    Einsatz von Fahrzeugen
-
-| Personenwagen | pro km | Fr. |
-|---|---|---|
-| 1. | 2.– |
-|  | Minimaltaxe | Fr. 30.– 4 |
-| Spezialfahrzeuge |  |  |
-| 2. für die ersten 30 km für die restlichen km Minimaltaxe | pro km pro km | Fr. 3.50 Fr. 2.80 Fr. 35.– |
-| Motorräder | pro km |
-
-2.–– Rettungsboot/Patrouillenboot
-
-- 4.
-
-| Vierwaldstättersee | pro Einsatz-Std. | Fr. |
-|---|---|---|
-
-120.–
-
-| Sempachersee | pro Einsatz-Std. | Fr. |
-|---|---|---|
-
-80.–
-
-| Motorboote | pro Einsatz-Std. | Fr. |
-|---|---|---|
-
-60.–
-
-| Lichtmast | pro Std. | Fr. |
-|---|---|---|
-| 5. | 70.– |
-
-sowie km-Gebühr gemäss Unterabsatz a Ziffer 2
-
-b.   Tatbestandsaufnahmen/fotografische Aufnahmen
-
-Videoaufnahmen/Repromasterarbeiten/Piktrostat/
-
-Datensicherung EDV
-
-| 1. | Planaufnahmen für Unfall-, | Fr. 200.– | Fr. |
+| 1. | Planaufnahmen für Unfall-, Verkehrs- | Fr. 200.– bis | Fr. 400.–[^art_6-2] |
 |---|---|---|---|
-| Verkehrs- und | bis | 400.– 4 |
 
-Tatortsituationen
+und Tatortsituationen
 
-| 2. | Plankopien | Fr.   50.– | Fr. |
+| 2. | Plankopien | Fr.   50.– bis | Fr. | 120.– |
+|---|---|---|---|---|
+| 3. | Skizzen | Fr.   40.– bis | Fr. | 100.– |
+| 4. | Extraanfertigungen von Plänen | Arbeitsaufwand gemäss § 5 Unterabsatz a |
+
+für Versicherungen
+
+| 5. | Fotoaufnahmen (Print-, Videoprint-, Re- | Fr. | 25.– |
 |---|---|---|---|
-| bis | 120.– |
-| 3. | Skizzen | Fr.   40.– | Fr. |
-| bis | 100.– |
-| 4. | Extraanfertigungen von Plänen               Arbeitsaufwand |
 
-gemäss § 5 Unterabsatz a für Versicherungen
+pro-, Polaroid-, Piktro- und Radaraufnahmen)
 
-| 5. | Fotoaufnahmen (Print-, | Fr. |
-|---|---|---|
-| Videoprint-, Repro-, Polaroid-, | 25.– |
+| 6. | technisches Material für die Spurensiche- | Fr.   30.– bis | Fr. | 300.– |
+|---|---|---|---|---|
 
-Piktro- und Radaraufnahmen)
+rung
 
-| 6. | technisches Material für die | Fr.   30.– | Fr. |
+| 7. | Videoaufnahmen bei Tatortsituationen, | Fr. 200.– bis | Fr. 1800.– |
 |---|---|---|---|
-| Spurensicherung | bis | 300.– |
-| 7. | Videoaufnahmen bei | Fr. 200.– | Fr. |
-| Tatortsituationen, | bis | 1800.– |
 
 Verkehrsunfällen, Rekonstruktionen usw.
 
-| 8. | Streamer-Tape – DDS4 | Fr. |
-|---|---|---|
+| 8. | Streamer-Tape – DDS4 | Fr. | 150.– | |
+|---|---|---|---|---|
+| 9. | CD-Rohling | Fr. | 20.– |
+| 10. | Zip-Laufwerk «JAZ 1 GB» | Fr. | 180.– |
+| 11. | DVD-Rohling | Fr. | 50.– |
+| 12. | Tonband- und Minikassetten | effektiver Aufwand |
+| 13. | Datensicherung/Auswertung RAG | Fr.   50.– bis | Fr. 200.–[^art_6-3] |
+| 14. | Erstellen von Phasenplänen | pro Std. | Fr. | 100.– |
 
-150.–
+4
 
-| 9. | CD-Rohling | Fr. |
-|---|---|---|
+- 15. Auswertung von Fahrtschreibereinlageblättern
 
-20.–
+| erstes Blatt jedes weitere Blatt | Fr. Fr. | 50.– 10.– | | |
+|---|---|---|---|---|
+| c. Expertisen/Gutachten/Analysen |  |  |
+| 1. | Mofa-Expertisen | Fr.   60.– bis | Fr. 120.–[^art_6-4] |
+| 2. | daktyloskopische Gutachten | Fr. 300.– bis | Fr. | 800.– |
+| 3. | Mikrountersuchungen | Fr.   60.– bis | Fr. | 700.– |
+| 4.  Labor-Drogentest | Fr.   30.– bis | Fr. | 50.– |
+| 5.  Fotoaufnahmen (Print-, Videoprint-, Repro-, Polaroid-, Piktro- und Radaraufnahmen) |  | Fr. | 25.– |
+| 6. | Ausweis-Echtheitsprüfung | Fr. 100.– bis | Fr. | 500.– |
+| 7. | Schuhspuren-Indizienbeweisverfahren | Fr. | 100.– |
 
-| 10. | Zip-Laufwerk «JAZ 1 GB» | Fr. |
-|---|---|---|
+pro Angehörigen oder Angehörige der Polizei und Stunde
 
-180.–
-
-| 11. | DVD-Rohling | Fr. |
-|---|---|---|
-
-50.–
-
-| 12. | Tonband- und Minikassetten | effektiver Aufwand | |
-|---|---|---|---|
-| 13. | Datensicherung/Auswertung | Fr.   50.– | Fr. |
-| RAG | bis | 200.– 4 |
-| 14. | Erstellen von Phasenplänen | pro Std. | Fr. |
-
-100.–
-
-- 15. Auswertung von Fahrtschreibereinlageblättern erstes Blatt
-
-jedes weitere Blatt
-
-|  |  | 10.– |
-|---|---|---|
-| c.    Expertisen/Gutachten/Analysen |  |  |
-| 1. Mofa-Expertisen | Fr.   60.– bis | Fr.   120.– |
-| 2. daktyloskopische Gutachten | Fr. 300.– bis | Fr. 800.– |
-| 3. Mikrountersuchungen | Fr.   60.– bis | Fr. 700.– |
-| 4. Labor-Drogentest | Fr.   30.– bis | Fr. 50.– |
-| 5. Fotoaufnahmen (Print-, Videoprint-, Repro-, Polaroid-, Piktro- und Radaraufnahmen) |  | Fr. 25.– |
-| 6. Ausweis-Echtheitsprüfung | Fr. 100.– bis | Fr. 500.– |
-| 7. Schuhspuren- Indizienbeweisverfahren pro Angehörigen oder Angehörige der Polizei und Stunde |  | Fr. 100.– |
-| 8. Schriftenanalyse, pro Angehörigen oder Angehörige der Polizei und Stunde |  | Fr. 100.– |
-| 9. Beurteilung der Ladungssicherung | Fr.   50.– bis | Fr.   200.– |
-| 10. Gutachten und Analysen im Umweltschutzbereich | Fr. 100.– bis | Fr. 2000.– |
-
-d.   Kopien von Berichten, Rapporten und Anzeigen
-
-| 1. 1 bis 5 Seiten (inklusive Versandkosten) | Fr.       30.– |
-|---|---|
-| 2. jede weitere Seite | Fr.         2.– |
-| 3. schriftliche Bestätigungen für Versicherungen | Fr.       30.– |
-| 4. Ausländerversicherung für Unfallrapport | Fr.       30.– |
-| 5. Zusätzliche Unterlagen gemäss |  |
-
-§ 6 Unterabsatz b, Rapporte, Berichte und Anzeigen zuhanden der Straf-, Untersuchungs-, Gerichts- und Verwaltungsbehörden sind mit den für das Verfahren notwendigen Kopien kostenlos abzugeben.
-
-e.    Technische Geräte
-
-| 1. | Alkoholtest mit | Fr.     50.– |
-|---|---|---|
-
-Alkoholgerät Ziffer 2 <sup>6</sup>
-
-Drogentests mit Handapparaten
-
-| 4. | Installation von | Fr.   70.– bis | Fr. |
-|---|---|---|---|
-| Alarmanlagen | 500.– |
-| 5. | Metallsuchgerät | Fr. |
-
-40.–
-
-| 6. | Diebesfallen | Fr.   40.– bis | Fr. |
+| 8. | Schriftenanalyse, pro Angehörigen oder | Fr. | 100.– |
 |---|---|---|---|
 
-500.–
+Angehörige der Polizei und Stunde
 
-| 7. | Einsatz von Tauchgeräten | Fr.   40.– bis | Fr. |
+| 9. | Beurteilung der Ladungssicherung | Fr.   50.– bis | Fr. 200.–[^art_6-5] |
+|---|---|---|---|
+| 10. | Gutachten und Analysen im Umwelt- | Fr. 100.– bis | Fr. 2000.–[^art_6-6] |
+
+schutzbereich d. Kopien von Berichten, Rapporten und Anzeigen
+
+| 1.  1 bis 5 Seiten (inklusive Versandkosten) | Fr. | 30.– |
+|---|---|---|
+| 2.  jede weitere Seite | Fr. | 2.– |
+| 3.  schriftliche Bestätigungen für Versicherungen | Fr. | 30.– |
+| 4.  Ausländerversicherung für Unfallrapport | Fr. | 30.– |
+| 5.  Zusätzliche Unterlagen gemäss § 6 Unterabsatz b, Rapporte, Berichte und Anzeigen zuhanden der Straf-, Untersuchungs-, Gerichts- und Verwaltungsbehörden sind mit den für das Verfahren notwendigen Kopien kostenlos abzugeben. |  |  |
+| e. Technische Geräte |  |  |
+| 1. | Alkoholtest mit Alkoholgerät | Fr. 50.–[^art_6-7] |
+| 2. | ...[^art_6-8] |
+
+5
+
+| 3. | Drogentests mit Handapparaten | Fr. | 50.– | |
+|---|---|---|---|---|
+| 4. | Installation von Alarmanlagen | Fr.   70.– bis | Fr. | 500.– |
+| 5. | Metallsuchgerät | Fr. | 40.– |
+| 6. | Diebesfallen | Fr.   40.– bis | Fr. | 500.– |
+| 7. | Einsatz von Tauchgeräten | Fr.   40.– bis | Fr. | 700.– |
+| 8. | Materialersatz | effektive Kosten |
+| 9. | Drogenkonsum-Schnelltest | Fr. 80.–[^art_6-9] |
+| f. Pneukontrolle mit Profilabdruck | Fr. | 40.– |
+
+g. Absperrmaterial und Signaltafeln, leihweise Abgabe pro Tag und Stück (ohne Transport und Arbeitsaufwand):
+
+| 1. | Absperrmaterial | Fr. | 3.– |
+|---|---|---|---|
+| 2. | Signalisationsmaterial usw. | Fr. | 2.50 |
+| 3.  Vauban-Barrieren, Scherengitter |  | Fr. | 5.– |
+| 4.  In besonderen Fällen können Pauschalen vereinbart werden. |  |  |  |
+| h. Diverses 1.  Ölbindemittel 2.  Feuerlöscher (Verbrauch/Beschädigung) 3.  Platzgebühr für beschlagnahmte Fahrzeuge: – Personenwagen | pro Kilo effektive Kosten | Fr. | 6.– |
+| – für die ersten 7 Tage | pro Tag | Fr. | 10.– |
+| – ab dem 8. Tag | pro Monat | Fr. | 80.– |
+
+– Motorfahrrad/Motorrad oder Fahrrad
+
+| – für die ersten 7 Tage | pro Tag | Fr. | 5.– |
+|---|---|---|---|
+| – ab dem 8. Tag | pro Monat | Fr. | 40.– |
+
+Für angebrochene Monate ist eine ganze Monatsgebühr zu bezahlen.[^art_6-10]
+
+| 4. | Materiallagerungen (wie Holz, Waren | Fr. | 1.– |
 |---|---|---|---|
 
-700.–
+usw.) pro Tag und m<sup>2</sup> benutzte Fläche
 
-| 8. | Materialersatz | effektive |
-|---|---|---|
+- 5. Waagegebühren auf mobilen Anlagen:
 
-Kosten
+| – dynamische Vorprobe | Fr. | 20.– | | |
+|---|---|---|---|---|
+| – statische Rad-/Achslastwägung | Fr. | 50.– |
+| 6. | Benützung des Videobefragungsraumes | pro Halbtag | Fr. | 75.– |
+| 7. | Benützung des Videobefragungsraumes, | pro Halbtag | Fr. | 150.– |
 
-| 9. | Drogenkonsum-Schnelltest | Fr.     80.– |
-|---|---|---|
+inkl. technische Betreuung 6
 
-<sup>5</sup>
-
-f.    Pneukontrolle mit Profilabdruck                                                                    Fr.       40.–
-
-g.    Absperrmaterial und Signaltafeln, leihweise Abgabe
-
-pro Tag und Stück (ohne Transport und Arbeitsaufwand):
-
-| 1. | Absperrmaterial | Fr.         3.– |
-|---|---|---|
-| 2. | Signalisationsmaterial usw. | Fr.       2.50 |
-| 3. | Vauban-Barrieren, | Fr.         5.– |
-
-Scherengitter
-
-- 4. In besonderen Fällen können Pauschalen vereinbart werden.
-
-h.   Diverses
-
-| Ölbindemittel | pro Kilo | Fr. |
-|---|---|---|
-| 1. | 6.– |
-| Feuerlöscher | effektive |  |
-| 2. (Verbrauch/Beschädigung) Platzgebühr für | Kosten |  |
-| 3. beschlagnahmte Fahrzeuge: – Personenwagen – für die ersten 7 Tage – ab dem 8. Tag – Motorfahrrad/Motorrad oder Fahrrad – für die ersten 7 Tage – ab dem 8. Tag Für angebrochene Monate ist eine ganze Monatsgebühr zu bezahlen. 4 Materiallagerungen (wie Holz, | pro Tag pro Monat pro Tag pro Monat | Fr. 10.– Fr. 80.– Fr. 5.– Fr. 40.– Fr. |
-| 4. Waren usw.) pro Tag und m<sup>2</sup> benutzte Fläche |  | 1.– |
-
-Waagegebühren auf mobilen
-
-- 5. Anlagen:
-
-– dynamische Vorprobe
-
-|  | 20.– |
-|---|---|
-| – statische Rad- | Fr. |
-| /Achslastwägung | 50.– |
-| Benützung des pro Halbtag | Fr. |
-| 6. Videobefragungsraumes Benützung des pro Halbtag | 75.– Fr. |
-| 7. Videobefragungsraumes, inkl. technische Betreuung | 150.– |
+[^art_6-1]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-2]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-3]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-4]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-5]: Eingefügt durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-6]: Eingefügt durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-7]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-8]: Aufgehoben durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529). 
+[^art_6-9]: Eingefügt durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-10]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
 
 ### § 7 Gebühren für Alarmnet und andere Alarmanlagen <a id="art-7"></a>
 
-<sup>1</sup> Die Kantonspolizei erhebt für das bei ihr eingerichtete Alarmempfangssystem Alarmnet folgende Gebühren:
+<sup>1</sup> Die Kantonspolizei erhebt für das bei ihr eingerichtete Alarmempfangssystem Alarmnet folgende Gebühren: a. Einmalige Behandlungsgebühr und Ausarbeiten eines Alarmdispositivs, nach Zeitaufwand
 
-a. Einmalige Behandlungsgebühr und Ausarbeiten eines Alarmdispositivs, nach Zeitaufwand mindestens Fr.     200.– höchstens Fr.   2000.– b. Jährliche Gebühr für den Anschluss an Alarmnet a. Grundgebühr inklusive ein Alarmkriterium Fr.     540.–
-
-- b. für jedes weitere Alarmkriterium Fr.     200.–
-
-| c. | Änderung des Alarmdispositivs und der | Fr.     500.– |
+| mindestens | Fr. | 200.– |
 |---|---|---|
-
-technisch-
-
-administrativen Unterlagen, nach Zeitaufwand, höchstens
-
-| d. | Gebühr bei Fehlalarmen, die das Ausrücken der | Fr.     350.– |
-|---|---|---|
-
-Polizei zur
-
-Folge haben, insbesondere infolge von Bedienungsfehlern,
-
-Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion usw.
+| höchstens | Fr. 2000.– |
+| b. | Jährliche Gebühr für den Anschluss an Alarmnet |
+| a. Grundgebühr inklusive ein Alarmkriterium | Fr. | 540.– |
+| b. für jedes weitere Alarmkriterium | Fr. | 200.– |
+| c.  Änderung des Alarmdispositivs und der technischadministrativen Unterlagen, nach Zeitaufwand, höchstens | Fr. | 500.– |
+| d.  Gebühr bei Fehlalarmen, die das Ausrücken der Polizei zur Folge haben, insbesondere infolge von Bedienungsfehlern, Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion usw. | Fr. | 350.– |
 
 <sup>2</sup> Die Gebühr und die Bedingungen gemäss Absatz 1d gelten auch bei Fehlalarmen von Anlagen, die der Alarmempfangszentrale Alarmnet der Polizei nicht angeschlossen sind, sowie von akustischen und optischen Anlagen aufgrund Meldungen Dritter, sofern diese das Ausrücken der Polizei zur Folge haben.
 
@@ -316,88 +232,49 @@ Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion usw.
 
 ### § 8 Gebühren für die Kontrolle von Arbeits- und Ruhezeiten <a id="art-8"></a>
 
-<sup>1</sup> Die Gebühren für die Betriebskontrollen nach den eidgenössischen Verordnungen ARV1 <sup>7</sup>    und ARV2 <sup>8</sup> betragen:
+<sup>1</sup> Die Gebühren für die Betriebskontrollen nach den eidgenössischen Verordnungen ARV1[^art_8-1] und ARV2[^art_8-2]  betragen:
 
-| a. | Grundgebühr mit Wegpauschale | Fr.     120.– |
-|---|---|---|
-| b. | Zuschlag pro Person, die ein Fahrzeug führt und | Fr.         5.– |
-
-kontrolliert wird
+| a. | Grundgebühr mit Wegpauschale | Fr. | 120.– |
+|---|---|---|---|
+| b. | Zuschlag pro Person, die ein Fahrzeug führt und kontrolliert wird | Fr. | 5.– |
 
 <sup>2</sup> Nachkontrollen werden nach Arbeitsaufwand in Rechnung gestellt. Der Stundenansatz beträgt Fr. 100.–.
 
-<sup>3</sup> Die Gebühr für die Behandlung eines Gesuchs um Befreiung von
+<sup>3</sup> Die Gebühr für die Behandlung eines Gesuchs um Befreiung von der Führung des Arbeitsbuches oder um Befreiung von der Führung der Aufstellung über die Arbeits-, Lenk- und Ruhezeit oder um Erneuerung der Befreiung beträgt (nebst den Gebühren nach Absatz 1 für eine allenfalls erforderliche Betriebskontrolle) pro Person, die ein Fahrzeug führt Fr.    50.– 7
 
-der Führung des Arbeitsbuches oder um Befreiung von der Führung
-
-der Aufstellung über die Arbeits-, Lenk- und Ruhezeit oder um
-
-Erneuerung der Befreiung beträgt (nebst den Gebühren nach Absatz 1
-
-für eine allenfalls erforderliche Betriebskontrolle)
-
-pro Person, die ein Fahrzeug führt                                                                       Fr.    50.–
+[^art_8-1]: SR 822.221
+[^art_8-2]: SR 822.222
 
 ### § 9 Auslagen <a id="art-9"></a>
 
 <sup>1</sup> Neben den Gebühren sind die Auslagen in Rechnung zu stellen.
 
-<sup>2</sup> Zu den Auslagen gehören:
+<sup>2</sup> Zu den Auslagen gehören: a. Auslagen der Angehörigen der Polizei, auf deren Entschädigung diese Anspruch haben, b. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten der Feuerwehr beim Einsatz von hydraulischen Rettungsgeräten zur Bergung von Personen, c. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten Dritter.
 
-a.    Auslagen der Angehörigen der Polizei, auf deren Entschädigung diese Anspruch haben,
+### § 10 <a id="art-10"></a>
 
-b.   Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten der Feuerwehr beim Einsatz von hydraulischen Rettungsgeräten zur Bergung von Personen,
-
-c.    Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten Dritter.
-
-### § 10 Rechnungsstellung in Strafuntersuchungs-, Gerichts- und Verwaltungsverfahren <a id="art-10"></a>
-
-Rechnungen für Gebühren und Auslagen in Strafuntersuchungs-, Gerichts- und Verwaltungsverfahren sind bei der für das Verfahren zuständigen Behörde einzureichen. Sie dürfen Drittpersonen nicht direkt zugestellt werden.
+Rechnungsstellung in Strafuntersuchungs-, Gerichts- und Verwaltungsverfahren Rechnungen für Gebühren und Auslagen in Strafuntersuchungs-, Gerichts- und Verwaltungsverfahren sind bei der für das Verfahren zuständigen Behörde einzureichen. Sie dürfen Drittpersonen nicht direkt zugestellt werden.
 
 ### § 11 Gemeinden mit eigener Gemeindepolizei <a id="art-11"></a>
 
-<sup>1</sup> Die Bestimmungen dieser Verordnung gelten auch für die Gemeinden mit eigener Gemeindepolizei. Über Gesuche um Erlass oder Ermässigung von Gebühren einer Gemeindepolizei entscheidet der Gemeinderat.
+<sup>1</sup> Die Bestimmungen dieser Verordnung gelten auch für die Gemeinden mit eigener Gemeindepolizei. Über Gesuche um Erlass oder Ermässigung von Gebühren einer Gemeindepolizei entscheidet der Gemeinderat, sofern die rechtsetzenden Erlasse der Gemeinde nichts anderes vorsehen.[^art_11-1]
 
 <sup>2</sup> Vorbehalten bleiben besondere Abmachungen gemäss öffentlich-rechtlichem Vertrag.
 
 <sup>3</sup> Von dieser Verordnung abweichende Bestimmungen der Gemeinden treten frühestens mit ihrer Veröffentlichung im Luzerner Kantonsblatt in Kraft.
 
-### § 12 Aufhebung bisherigen Rechts <a id="art-12"></a>
+[^art_11-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-Die Verordnung über den Gebührenbezug der Kantonspolizei vom 15. Dezember 1998 <sup>9</sup>    wird aufgehoben.
+### § 12 <a id="art-12"></a>
 
-### § 13 Inkrafttreten <a id="art-13"></a>
+Aufhebung bisherigen Rechts Die Verordnung über den Gebührenbezug der Kantonspolizei vom 15. Dezember 1998[^art_12-1] wird aufgehoben. 8
 
-Die Verordnung tritt am 1. September 2003 in Kraft. Sie ist zu veröffentlichen.
+[^art_12-1]: G 1998 548 (SRL Nr. 682)
+
+### § 13 <a id="art-13"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. September 2003 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 10. Juni 2003
 
-Im Namen des Regierungsrates
-
-Schultheiss: Margrit Fischer-Willimann
-
-Staatsschreiber: Viktor Baumeler * G 2003 218
-
-1 SRL Nr. 350
-
-2 SRL Nr. 680
-
-3 Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 425).
-
-4 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
-
-5 Eingefügt durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
-
-6 Aufgehoben durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
-
-7 SR 822.221
-
-8 SR 822.222
-
-9 G 1998 548 (SRL Nr. 682) Tabelle der Änderungen der Verordnung über den Gebührenbezug der Kantonspolizei vom 10. Juni 2003 (G 2003 218)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Änderung | 16. 12. 03 | — | G 2003 425 | § 4a | eingefügt |
-| 2.  Änderung | 16. 11. 04 | — | G 2004 529 | § 6 | geändert |
+Im Namen des Regierungsrates Schultheiss: Margrit Fischer-Willimann Staatsschreiber: Viktor Baumeler

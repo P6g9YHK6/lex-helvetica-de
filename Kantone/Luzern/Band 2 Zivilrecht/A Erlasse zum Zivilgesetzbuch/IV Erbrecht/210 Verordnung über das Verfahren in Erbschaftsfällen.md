@@ -3,28 +3,26 @@ canton: "LU"
 nr: "210"
 title: "Verordnung über das Verfahren in Erbschaftsfällen"
 link: "https://srl.lu.ch/app/de/texts_of_law/210"
-version_date: "2002-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-Verordnung über das Verfahren in Erbschaftsfällen
+# Nr. 210 Verordnung über das Verfahren in Erbschaftsfällen 
 
-\* vom 25. September 2001
+## vom 25. September 2001* (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Luzern,
 
-, gestützt auf § 98 Absatz 2h des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 200 0
-
-auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf § 98 Absatz 2h des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_200-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-I. Sicherungsmassnahmen
+[^vom_25_september_2001_stand_1_januar_200-1]: SRL Nr. 200
 
-# 1
+## I. Sicherungsmassnahmen
 
 ### § 1 Erbschaftskontrolle und Protokoll <a id="art-1"></a>
 
@@ -36,23 +34,32 @@ I. Sicherungsmassnahmen
 
 ### § 2 Inventar <a id="art-2"></a>
 
-<sup>1</sup> Die Teilungsbehörde erstellt nach Bekanntwerden eines Todesfalls ein Inventar über die Erbschaft. Das Inventar muss eine Aufstellung über die Vermögenswerte und die Schulden der Erblasserin oder des Erblassers enthalten. Weiter gehende Massnahmen nach Artikel 551 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB[^n2]  und § 185 des Steuergesetzes vom 22. November 1999 (StG[^n3]  bleiben vorbehalten.
+<sup>1</sup> Die Teilungsbehörde erstellt nach Bekanntwerden eines Todesfalls ein Inventar über die Erbschaft. Das Inventar muss eine Aufstellung über die Vermögenswerte und die Schulden der Erblasserin oder des Erblassers enthalten. Weiter gehende Massnahmen nach Artikel 551 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^art_2-1] und § 185 des Steuergesetzes vom 22. November 1999 (StG)[^art_2-2] bleiben vorbehalten. 2
 
 <sup>2</sup> Das Inventar ist allen Beteiligten zu eröffnen.
 
-<sup>3</sup> Soweit das Inventar auch steuerlichen Zwecken gemäss den §§ 182ff. StG[^n3]  dient, gelten die Bestimmungen der Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer vom 16. November 1994[^n4]  sinngemäss.
+<sup>3</sup> Soweit das Inventar auch steuerlichen Zwecken gemäss den §§ 182ff. StG[^art_2-3] dient, gelten die Bestimmungen der Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer vom 16. November 1994[^art_2-4] sinngemäss.
+
+[^art_2-1]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_2-2]: SRL Nr. 620
+[^art_2-3]: SRL Nr. 620
+[^art_2-4]: SR 642.113
 
 ### § 3 Sicherstellung von Vermögenswerten <a id="art-3"></a>
 
 <sup>1</sup> Die Teilungsbehörde kann Vermögenswerte wie Wertpapiere, Geld und weitere Gegenstände durch Siegelung oder andere geeignete Massnahmen sicherstellen. Sie protokolliert die Sicherstellung und listet die Objekte einzeln auf.
 
-Die sichergestellten Vermögenswerte sind sicher zu verwahren. Die Teilungsbehörde eröffnet die letztwillige Verfügung. Die Eröffnung wird protokolliert.
+<sup>2</sup> Die sichergestellten Vermögenswerte sind sicher zu verwahren.
 
-<sup>2</sup> Ist die letztwillige Verfügung verschlossen eingeliefert worden, wird die Öffnung protokolliert und die Schriftstücke, die sich im verschlossenen Umschlag befinden, werden im Protokoll einzeln aufgeführt.
+### § 4 Eröffnung der letztwilligen Verfügung <a id="art-4"></a>
+
+<sup>1</sup> Die Teilungsbehörde eröffnet die letztwillige Verfügung. Die Eröffnung wird protokolliert.
+
+<sup>2</sup> Ist die letztwillige Verfügung verschlossen eingeliefert worden, wird die Öffnung pro-tokolliert und die Schriftstücke, die sich im verschlossenen Umschlag befinden, werden im Protokoll einzeln aufgeführt.
 
 <sup>3</sup> Die Erbinnen und Erben erhalten eine Kopie der letztwilligen Verfügung. Die Vermächtnisnehmerinnen und Vermächtnisnehmer erhalten den sie betreffenden Auszug aus der letztwilligen Verfügung.
 
-II. Amtliche Mitwirkung
+## II. Amtliche Mitwirkung
 
 ### § 5 Erbenversammlung <a id="art-5"></a>
 
@@ -64,17 +71,23 @@ II. Amtliche Mitwirkung
 
 ### § 6 Teilungsvertrag <a id="art-6"></a>
 
-<sup>1</sup> Die Teilungsbehörde entwirft aufgrund der Akten und der Ergebnisse allfälliger Erbenverhandlungen einen Teilungsvertrag. Wenn sich die Erbinnen und Erben nicht einig sind, entwirft sie den Vertrag aufgrund der Akten und der gesetzlichen Bestimmungen.
+<sup>1</sup> Die Teilungsbehörde entwirft aufgrund der Akten und der Ergebnisse allfälliger Erbenverhandlungen einen Teilungsvertrag. Wenn sich die Erbinnen und Erben nicht einig sind, entwirft sie den Vertrag aufgrund der Akten und der gesetzlichen Bestimmungen. 3
 
 <sup>2</sup> Der Vertragsentwurf wird den Erbinnen und Erben unter Einräumung einer Frist zur Annahme oder Ablehnung zugestellt mit dem Hinweis, dass der Vertrag nur zustande kommt, wenn alle Erbinnen und Erben ihre vorbehaltlose schriftliche Zustimmung geben.
 
-<sup>3</sup> Den Erbinnen und Erben wird mitgeteilt, dass die Akten und Belege zum Vertragsentwurf auf der Gemeindekanzlei zur Einsicht aufliegen.
+<sup>3</sup> Den Erbinnen und Erben wird mitgeteilt, dass die Akten und Belege zum Vertragsentwurf zur Einsicht aufliegen.[^art_6-1]
+
+[^art_6-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ### § 7 Ausschluss der amtlichen Mitwirkung <a id="art-7"></a>
 
-<sup>1</sup> Ausser in den vom Gesetz genannten Fällen (Art. 609 Abs. 1 ZGB und § 77 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, EGZGB[^n5] ) findet keine amtliche Mitwirkung statt.
+<sup>1</sup> Ausser in den vom Gesetz genannten Fällen (Art. 609 Abs. 1 ZGB und § 77 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, EGZGB[^art_7-1] findet keine amtliche Mitwirkung statt.
 
-<sup>2</sup> Hat die Erblasserin oder der Erblasser eine Willensvollstreckerin oder einen Willensvollstrecker eingesetzt, obliegen die Verwaltung der Erbschaft und die Durchführung der Erbteilung der Willensvollstreckerin oder dem Willensvollstrecker. III. Weitere Vorschriften
+<sup>2</sup> Hat die Erblasserin oder der Erblasser eine Willensvollstreckerin oder einen Willensvollstrecker eingesetzt, obliegen die Verwaltung der Erbschaft und die Durchführung der Erbteilung der Willensvollstreckerin oder dem Willensvollstrecker.
+
+[^art_7-1]: SRL Nr. 200
+
+## III. Weitere Vorschriften
 
 ### § 8 Versteigerung <a id="art-8"></a>
 
@@ -86,13 +99,13 @@ II. Amtliche Mitwirkung
 
 <sup>1</sup> Die amtliche Erbschaftsverwalterin oder der amtliche Erbschaftsverwalter und die Erbenvertreterin oder der Erbenvertreter beziehen eine von der Teilungsbehörde festzusetzende Entschädigung.
 
-<sup>2</sup> Die Höhe der Entschädigung wird nach der aufgewendeten Zeit sowie nach Art und Umfang der Erbschaft nach Ermessen festgesetzt.
+<sup>2</sup> Die Höhe der Entschädigung wird nach der aufgewendeten Zeit sowie nach Art und Umfang der Erbschaft nach Ermessen festgesetzt. 4
 
-IV. Abschluss des Teilungsverfahrens
+## IV. Abschluss des Teilungsverfahrens
 
-### § 10 Abschluss ohne amtliche Mitwirkung <a id="art-10"></a>
+### § 10 <a id="art-10"></a>
 
-Wird die Erbteilung ohne amtliche Mitwirkung durchgeführt, hält die Teilungsbehörde dies im Protokoll fest. Sie informiert die Erbinnen und Erben, dass der Erbschaftsfall für die Teilungsbehörde abgeschlossen ist.
+Abschluss ohne amtliche Mitwirkung Wird die Erbteilung ohne amtliche Mitwirkung durchgeführt, hält die Teilungsbehörde dies im Protokoll fest. Sie informiert die Erbinnen und Erben, dass der Erbschaftsfall für die Teilungsbehörde abgeschlossen ist.
 
 ### § 11 Abschluss bei amtlicher Mitwirkung <a id="art-11"></a>
 
@@ -112,32 +125,18 @@ Wird die Erbteilung ohne amtliche Mitwirkung durchgeführt, hält die Teilungsbe
 
 <sup>2</sup> Sie orientiert die Erbinnen und Erben über den Abschluss des Erbschaftsverfahrens.
 
-V. Schlussbestimmungen
+## V. Schlussbestimmungen
 
-### § 14 Aufhebung eines Erlasses <a id="art-14"></a>
+### § 14 <a id="art-14"></a>
 
-<sup>6</sup> wird aufgehoben. * G 2001 464
+Aufhebung eines Erlasses Die Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965[^art_14-1] wird aufgehoben. 5
 
-SRL Nr. 200
+[^art_14-1]: V XVI 1131 (SRL Nr. 210)
 
-[^n2]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+### § 15 <a id="art-15"></a>
 
-[^n3]: SRL Nr. 620
+Inkrafttreten Die Verordnung tritt am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
 
-[^n4]: SR 642.113
+Luzern, 25. September 2001
 
-[^n5]: SRL Nr. 200
-
-[^n6]: V XVI 1131 (SRL Nr. 210)
-
-§ 4 Eröffnung der letztwilligen Verfügung
-
-Die Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 196 5
-
-Die Verordnung tritt am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
-
-Im Namen des Regierungsrates
-
-Der Schultheiss: Anton Schwingruber
-
-Der Staatsschreiber: Viktor Baumeler
+Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler

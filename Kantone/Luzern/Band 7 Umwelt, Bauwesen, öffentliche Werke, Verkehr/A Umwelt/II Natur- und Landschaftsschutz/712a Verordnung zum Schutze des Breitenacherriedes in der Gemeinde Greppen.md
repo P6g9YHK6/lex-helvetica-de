@@ -3,44 +3,45 @@ canton: "LU"
 nr: "712a"
 title: "Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen"
 link: "https://srl.lu.ch/app/de/texts_of_law/712a"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1974-12-16"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen
+# Nr. 712a Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen 
 
-vom 16. Dezember 1974<sup>*</sup>
+## vom 16. Dezember 1974* (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 <sup>1</sup>   , <sup>2</sup>
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_16_dezember_1974_stand_1_januar_2008-1],[^vom_16_dezember_1974_stand_1_januar_2008-2]
 
 beschliesst:
 
-I. Geschütztes Gebiet
+[^vom_16_dezember_1974_stand_1_januar_2008-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_16_dezember_1974_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
 
-## § 1 Zweck <a id="art-1"></a>
+## I. Geschütztes Gebiet
 
-Das Breitenacherried und das ihm vorgelagerte Seegebiet des Vierwaldstättersees werden zur Sicherung der Landschaft vor Verunstaltung sowie zur Erhaltung der Tier- und Pflanzenwelt unter Schutz gestellt.
+### § 1 <a id="art-1"></a>
 
-## § 2 Geschütztes Gebiet <a id="art-2"></a>
+Zweck Das Breitenacherried und das ihm vorgelagerte Seegebiet des Vierwaldstättersees werden zur Sicherung der Landschaft vor Verunstaltung sowie zur Erhaltung der Tier- und Pflanzenwelt unter Schutz gestellt.
 
-<sup>1</sup> Das geschützte Gebiet wird eingeteilt in:
+### § 2 Geschütztes Gebiet <a id="art-2"></a>
 
-a.    eine Wasserzone, die das dem Naturschutzgebiet vorgelagerte Seegebiet (Grundstück Nr. 141) umfasst;
+<sup>1</sup> Das geschützte Gebiet wird eingeteilt in: a. eine Wasserzone, die das dem Naturschutzgebiet vorgelagerte Seegebiet (Grundstück Nr. 141) umfasst; b. ein Naturschutzgebiet.
 
-b.   ein Naturschutzgebiet.
+<sup>2</sup> Das geschützte Gebiet ist auf einem Plan 1:2000 eingezeichnet, welcher Bestandteil dieser Verordnung ist. 2
 
-<sup>2</sup> Das geschützte Gebiet ist auf einem Plan 1:2000 eingezeichnet, welcher Bestandteil dieser Verordnung ist.
+<sup>3</sup> Der Plan liegt in der Gemeinde Greppen und in der Dienststelle Umwelt und Energie zur Einsicht auf.[^art_2-1]
 
-<sup>3</sup> Der Plan liegt auf der Gemeindekanzlei von Greppen sowie auf der Dienststelle Umwelt und Energie <sup>3</sup>    zur Einsicht auf.
+[^art_2-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-II. Zonenvorschriften
+## II. Zonenvorschriften
 
-## § 3 Pflanzen- und Tierschutz <a id="art-3"></a>
+### § 3 Pflanzen- und Tierschutz <a id="art-3"></a>
 
 <sup>1</sup> In der Wasserzone und im Naturschutzgebiet sind das Pflücken, Ausgraben, Ausreissen und Vernichten von Pflanzen jeder Art, die Störung der Tiere und die Vernichtung der Vogelbrut sowie das Feuermachen untersagt.
 
@@ -48,108 +49,75 @@ II. Zonenvorschriften
 
 <sup>3</sup> Die Ausübung der Jagd ist untersagt.
 
-## § 4 Schutz des Riedes <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
-Jede Veränderung oder Schmälerung der Wasser-, Schilf- und Riedflächen durch Abgrabungen, Aufschüttungen, Entwässerungen oder sonstige Veränderungen des Wasserhaushaltes sowie die Düngung sind untersagt.
+Schutz des Riedes Jede Veränderung oder Schmälerung der Wasser-, Schilf- und Riedflächen durch Abgrabungen, Aufschüttungen, Entwässerungen oder sonstige Veränderungen des Wasserhaushaltes sowie die Düngung sind untersagt.
 
-## § 5 Bauliche Anlagen <a id="art-5"></a>
+### § 5 Bauliche Anlagen <a id="art-5"></a>
 
 <sup>1</sup> Im ganzen geschützten Gebiet dürfen grundsätzlich keine Hoch- und Tiefbauten, keine Masten, Freileitungen, festen Einfriedungen und Reklamevorrichtungen errichtet werden.
 
-Absatz 2 <sup>4</sup>
+<sup>2</sup> …[^art_5-1]
 
-## § 6 Ablagerungen, Campieren <a id="art-6"></a>
+[^art_5-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-Im geschützten Gebiet sind verboten:
+### § 6 <a id="art-6"></a>
 
-a.    das Ablagern von Materialien jeder Art, wie Schutt, Kehricht, Motorfahrzeuge und dergleichen;
+Ablagerungen, Campieren Im geschützten Gebiet sind verboten: a. das Ablagern von Materialien jeder Art, wie Schutt, Kehricht, Motorfahrzeuge und dergleichen; b. das Aufstellen von Zelten, Wohnwagen und dergleichen.
 
-b.   das Aufstellen von Zelten, Wohnwagen und dergleichen.
-
-## § 7 Nutzung <a id="art-7"></a>
+### § 7 Nutzung <a id="art-7"></a>
 
 <sup>1</sup> Die bisherige landwirtschaftliche Nutzung in Form des einmal jährlich nach Mitte August vorgenommenen Streuschnittes und der Schilfmahd bleibt gewährleistet.
 
-<sup>2</sup> Die Ausübung der Fischerei in der Wasserzone ist gewährleistet.
+<sup>2</sup> Die Ausübung der Fischerei in der Wasserzone ist gewährleistet. 3
 
-<sup>3</sup> Ufergehölze, Einzelbäume, Baum- und Gebüschgruppen dürfen nur mit Bewilligung der Dienststelle Umwelt und Energie <sup>5</sup>    geschlagen oder entfernt werden.
+<sup>3</sup> Ufergehölze, Einzelbäume, Baum- und Gebüschgruppen dürfen nur mit Bewilligung der Dienststelle Umwelt und Energie[^art_7-1] geschlagen oder entfernt werden.
 
-## § 8 Auflagen und Bedingungen <a id="art-8"></a>
+[^art_7-1]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
 
-Die auf Grund dieser Verordnung erteilten Bewilligungen können mit Bedingungen oder Auflagen im Interesse des Schutzzweckes verknüpft werden.
+### § 8 <a id="art-8"></a>
 
-III. Verfahren
+Auflagen und Bedingungen Die auf Grund dieser Verordnung erteilten Bewilligungen können mit Bedingungen oder Auflagen im Interesse des Schutzzweckes verknüpft werden.
 
-## § 9 <sup>6</sup> Ausnahmebewilligungen <a id="art-9"></a>
+## III. Verfahren
 
-<sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden
+### § 9[^art_9-1] Ausnahmebewilligungen <a id="art-9"></a>
 
-a.    im Interesse der Schutzziele oder
+<sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-b.   wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_9-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_9-3].
 
-<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 <sup>7</sup> (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989 <sup>8</sup>   .
+[^art_9-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^art_9-2]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_9-3]: SRL Nr. 735
 
-## § 10 <sup>9</sup> Zuständigkeit <a id="art-10"></a>
+### § 10[^art_10-1] <a id="art-10"></a>
 
-Zuständig ist
+Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_10-2], b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie. 4
 
-a.    für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001 <sup>10</sup>   ,
+[^art_10-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^art_10-2]: SRL Nr. 736
 
-b.   für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+## IV. Straf- und Schlussbestimmungen[^iv_straf_und_schlussbestimmungen11-1]
 
-IV. Straf- und Schlussbestimmungen <sup>11</sup>
+[^iv_straf_und_schlussbestimmungen11-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-## § 11 <sup>12</sup> Strafbestimmungen <a id="art-11"></a>
+### § 11[^art_11-1] Strafbestimmungen <a id="art-11"></a>
 
-<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40000 Franken. <sup>12a</sup>
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.[^art_11-2]
 
-<sup>2</sup> Wer gegen die Vorschriften in den §§ 3, 4, 5 Absatz 1, 6 und 7 Absatz 3 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
+<sup>2</sup> Wer gegen die Vorschriften in den §§ 3, 4, 5 Absatz 1, 6 und 7 Absatz 3 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
-Zwischentitel <sup>13</sup>
+…[^art_11-3]
 
-## § 12 Inkrafttreten <a id="art-12"></a>
+[^art_11-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^art_11-2]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+[^art_11-3]: Der Zwischentitel «IV. Schlussbestimmungen» wurde durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), aufgehoben. 
 
-Diese Verordnung tritt am 1. Januar 1975 in Kraft. Sie ist zu veröffentlichen.
+### § 12 <a id="art-12"></a>
+
+Inkrafttreten Diese Verordnung tritt am 1. Januar 1975 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 16. Dezember 1974
 
-Im Namen des Regierungsrates
-
-Der Schultheiss: Mugglin
-
-Der Staatsschreiber: Schwegler * V XVIII 960
-
-1 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-3 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amt für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
-
-4 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-5 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
-
-6 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-7 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-8 SRL Nr. 735
-
-9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-10 SRL Nr. 736
-
-11 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-12 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-12a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-
-13 Der Zwischentitel «IV. Schlussbestimmungen» wurde durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), aufgehoben. Tabelle der Änderungen der Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen vom 16. Dezember 1974 (V XVIII 960)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Änderung | 23. 3. 04 | — | G 2004 176 | Titel vor § 12 Ingress, §§ 5, 9–11 Titel vor § 11 | aufgehoben geändert eingefügt |
-| 2.  Änderung | 12. 12. 06 | — | G 2006 451 | § 11 | geändert |
+Im Namen des Regierungsrates Der Schultheiss: Mugglin Der Staatsschreiber: Schwegler
