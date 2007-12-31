@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,4 @@
 | [142.204](142.204%20Verordnung%20%C3%BCber%20das%20Einreise-%20und%20Visumverfahren%20%28VEV%29.md) | Verordnung vom 24. Oktober 2007 über das Einreise- und Visumverfahren (VEV) | VEV | 2008-01-01 | 2008-01-01 ([AS 2007 5537](https://fedlex.data.admin.ch/eli/oc/2007/761)) |
 | [142.205](142.205%20Verordnung%20%C3%BCber%20die%20Integration%20von%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4ndern%20%28VIntA%29.md) | Verordnung vom 24. Oktober 2007 über die Integration von Ausländerinnen und Ausländern (VIntA) | VIntA | 2008-01-01 | 2008-01-01 ([AS 2007 5551](https://fedlex.data.admin.ch/eli/oc/2007/762)) |
 | [142.209](142.209%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Bundesgesetz%E2%80%A6%20%28Geb%C3%BChrenverordnung%20AuG%2C%20GebV-AuG%29.md) | Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG, GebV-AuG) | GebV-AuG | 2008-01-01 | 2008-01-01 ([AS 2007 5561](https://fedlex.data.admin.ch/eli/oc/2007/763)) |
-| [142.261](142.261%20Verordnung%20%C3%BCber%20die%20Zusicherung%20der%20Aufenthaltsbewilligung%20zum%20Stellenantritt.md) | Verordnung vom 19. Januar 1965 über die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt |  | 1965-02-15 | 2002-06-01 ([AS 2002 1729](https://fedlex.data.admin.ch/eli/oc/2002/260)) |
 | [142.281](142.281%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Weg-%20und%20Ausweisung%20von%20ausl%C3%A4ndischen%20Personen%20%28VVWA%29.md) | Verordnung über den Vollzug der Weg- und Ausweisung von ausländischen Personen (VVWA) | VVWA | 1999-10-01 | 2007-01-01 ([AS 2006 4739](https://fedlex.data.admin.ch/eli/oc/2006/726)) |
