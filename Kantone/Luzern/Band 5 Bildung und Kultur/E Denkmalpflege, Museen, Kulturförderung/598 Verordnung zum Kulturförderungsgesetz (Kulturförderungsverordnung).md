@@ -4,119 +4,69 @@ nr: "598"
 title: "Verordnung zum Kulturförderungsgesetz"
 short: "Kulturförderungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/598"
-version_date: "2003-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2017-04-13"
 in_force_since: "2003-07-01"
 source_format: "pdf"
 ---
 
-# Verordnung über die Kulturförderungskommission
+## Nr. 598 Verordnung über die Kulturförderungskommission 
 
-## vom 19. Mai 1992*
+## vom 27. November 2007 * (Stand 1. Januar 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 151 Absatz 1 des Erziehungsgesetzes vom 28. Oktober 1953 1 ,
+gestützt auf § 6 Absatz 1 des Kulturförderungsgesetzes vom 13. September 1994[^vom_27_november_2007_stand_1_januar_2008-1] auf Antrag des Bildungs- und Kulturdepartementes,
 
-## auf Antrag des Erziehungsdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_27_november_2007_stand_1_januar_2008-1]: SRL Nr. 402
 
-### § 1 <a id="art-1"></a>
+### ,
+
+#### § 1 <a id="art-1"></a>
 
 Kulturförderungskommission
 
-## 1 Der Regierungsrat wählt eine Kulturförderungskommission von 16 bis 18 Mitgliedern auf eine ordentliche Amtsdauer von vier Jahren. Eine einmalige Wiederwahl der Mitglieder ist möglich.
+<sup>1</sup> Der Regierungsrat wählt eine Kulturförderungskommission von maximal zwölf Mitgliedern auf eine ordentliche Amtsdauer von vier Jahren. Eine einmalige Wiederwahl der Mitglieder ist möglich.
 
-## 2 Der Regierungsrat bezeichnet das vorsitzende Mitglied der Kulturförderungskommission.
+<sup>2</sup> Der Regierungsrat bezeichnet das vorsitzende Mitglied der Kulturförderungskommission.
 
-## 3 Das Bildungs- und Kulturdepartement 2 ist an den Sitzungen der Kulturförderungskommission mit beratender Stimme vertreten.
+<sup>3</sup> Die Dienststelle Hochschulbildung, Kultur und Sport des Bildungs- und Kulturdepartementes führt die Geschäftsstelle. Sie ist an den Sitzungen der Kulturförderungskommission mit beratender Stimme vertreten.
 
-### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
-Aufgaben der Kulturförderungskommission
+2
 
-## Die Kulturförderungskommission
+f. regt bei Bedarf kulturelle Aktivitäten im Kanton an.
 
-## a. berät grundsätzliche Fragen der kantonalen Kulturförderung,
+### Ausschüsse
 
-## b. begutachtet alle wichtigen Fragen im Zusammenhang mit der Förderung des kulturellen Lebens,
+#### § 3 <a id="art-3"></a>
 
-## c. berät die zuständigen Behörden namentlich über die für kulturelle Zwecke einzusetzenden Mittel,
+Die Kulturförderungskommission gliedert sich in folgende Ausschüsse: a. bildende und angewandte Kunst, b. Literatur, Theater und Tanz, c. Musik.
 
-## d. beantragt dem Bildungs- und Kulturdepartement die Verleihung bedeutender Auszeichnungen,
+### Aufgaben der Ausschüsse
 
-## e. unterbreitet Vorschläge über neue Gebiete und Formen staatlicher Kulturförderung,
+### und Projekte und stellen ihm Antrag auf Unterstützung,
 
-## f. regt bei Bedarf kulturelle Aktivitäten im Kanton an.
+### an bildende Künstlerinnen und Künstler für die künstlerische Ausstattung von grösseren staatlichen Neubauten.
 
-### § 3 <a id="art-3"></a>
+#### § 4 <a id="art-4"></a>
 
-Ausschüsse
+<sup>1</sup> Die Ausschüsse a. prüfen zuhanden des Bildungs- und Kulturdepartementes die vorgelegten Gesuche
 
-## 1 Die Kulturförderungskommission gliedert sich in folgende Ausschüsse:
+b. unterbreiten eigene Förderungsvorschläge.
 
-## a. bildende und angewandte Kunst,
+<sup>2</sup> Der Ausschuss für bildende und angewandte Kunst a. beschliesst Ankäufe von Werken im Rahmen des dafür bewilligten Kredites, b. berät den Regierungsrat bei weiteren Ankäufen und bei der Erteilung von Aufträgen
 
-## b. Literatur,
+### Aufhebung eines Erlasses wird aufge-
 
-## c. Theater,
+#### § 5 <a id="art-5"></a>
 
-## d. Musik.
+Die Verordnung über die Kulturförderungskommission vom 19. Mai 1992[^art_5-1] hoben.
 
-## 2 Die Ausschüsse konstituieren sich selbst und treten nach Bedarf zusammen. Eine Vertretung des Bildungs- und Kulturdepartementes ist zu den Sitzungen der Ausschüsse einzuladen.
+[^art_5-1]: G 1992 158 (SRL Nr. 598)
 
-### § 4 <a id="art-4"></a>
-
-Aufgaben der Ausschüsse
-
-## 1 Die Ausschüsse
-
-## a. prüfen zuhanden des Bildungs- und Kulturdepartementes die vorgelegten Gesuche und Projekte,
-
-## b. stellen dem Bildungs- und Kulturdepartement Antrag auf Unterstützung,
-
-## c. unterbreiten eigene Förderungsvorschläge.
-
-## 2 Der Ausschuss für bildende und angewandte Kunst
-
-## a. beschliesst Ankäufe von Werken im Rahmen des dafür bewilligten Kredits,
-
-## b. berät den Regierungsrat bei weiteren Ankäufen und bei der Erteilung von Aufträgen an bildende Künstler für die künstlerische Ausstattung von grösseren staatlichen Neubauten.
-
-### § 5 <a id="art-5"></a>
-
-Entschädigung
-
-## Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über Vergütungen im Erziehungswesen 3 .
-
-### § 6 <a id="art-6"></a>
-
-Aufhebung eines Erlasses
-
-## Die Verordnung über die Kulturförderungskommission vom 24. Januar 1977 4 wird aufgehoben.
-
-### § 7 <a id="art-7"></a>
-
-Inkrafttreten
-
-## Die Verordnung tritt am 1. Juli 1992 in Kraft. Sie ist zu veröffentlichen.
-
-## Luzern, 19. Mai 1992
-
-## Im Namen des Regierungsrates
-
-## Schultheiss: Brigitte Mürner
-
-## Staatsschreiber: Viktor Baumeler
-
-\* G 1992 158
-
-1 SRL Nr. 400
-
-2 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 1–4 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
-
-3 SRL Nr. 91
-
-4 G 1977 13 (SRL Nr. 598)
+#### § 6 <a id="art-6"></a>
