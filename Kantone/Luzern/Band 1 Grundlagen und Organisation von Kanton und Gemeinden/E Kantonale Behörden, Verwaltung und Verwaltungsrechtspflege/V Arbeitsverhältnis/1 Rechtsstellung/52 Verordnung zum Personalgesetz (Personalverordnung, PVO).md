@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2007-08-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -41,7 +41,7 @@ I. Allgemeine Bestimmungen
 
 <sup>3</sup> Die Dienststellen und die Gerichte treffen die notwendigen Massnahmen.
 
-<sup>4</sup> Die Dienststelle Personal <sup>3a</sup>    unterstützt die zuständigen Stellen bei der Umsetzung des Personalcontrollings. Sie ist für die Weiterentwicklung des Personalcontrolling-Konzeptes nach den Vorgaben des Regierungsrates zuständig.
+<sup>4</sup> Die Dienststelle Personal <sup>3a</sup> unterstützt die zuständigen Stellen bei der Umsetzung des Personalcontrollings. Sie ist für die Weiterentwicklung des Personalcontrolling-Konzeptes nach den Vorgaben des Regierungsrates zuständig.
 
 <sup>5</sup> Die Personalorganisationen sind gemäss § 61 des Personalgesetzes in das Personalcontrolling einzubeziehen.
 
@@ -86,6 +86,10 @@ f.    das Arbeitsverhältnis vom Gemeinwesen und von dritter Seite gemeinsam get
 <sup>3</sup> Ist nichts anderes bestimmt, werden die Kommissionsmitglieder auf die Amtsdauer von vier Jahren gewählt. Die Bestimmungen über die Beendigung aus Altersgründen gemäss § 22 des Personalgesetzes sind nicht anwendbar. <sup>4</sup>
 
 <sup>4</sup> Vorbehalten bleiben die besonderen Regelungen für die besonderen Kommissionen im Anhang der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 <sup>5</sup>   .
+
+## § 5a <sup>5a</sup> Friedensrichterinnen und -richter <a id="art-5a"></a>
+
+Die Bestimmungen über die Beendigung aus Altersgründen gemäss § 22 des Personalgesetzes sind für die Arbeitsverhältnisse der Friedensrichterinnen und -richter bis zum Ablauf der Amtsdauer 2008–2012 nicht anwendbar.
 
 ## § 6 Aushilfen <a id="art-6"></a>
 
@@ -285,9 +289,7 @@ a.    Militärdienst in der schweizerischen Armee und ziviler Ersatzdienst,
 
 b.   Instruktions- und Pflichtdienste im Zivilschutz,
 
-c.    humanitäre Einsätze (im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bundes, des IKRK und im Schweizerischen Katastrophenhilfskorps),
-
-d.   ausserschulische Jugendarbeit in einer kulturellen, sozialen oder sportlichen Organisation sowie die dazu notwendige Aus- und Weiterbildung,
+c.    humanitäre Einsätze (im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bundes, des IKRK und im Schweizerischen Katastrophenhilfskorps), d.   ausserschulische Jugendarbeit in einer kulturellen, sozialen oder sportlichen Organisation sowie die dazu notwendige Aus- und Weiterbildung,
 
 e.    eidgenössische und kantonale Leiterinnen- und Leiterkurse von «Jugend und Sport»,
 
@@ -335,7 +337,9 @@ e.    wenn die übrigen Dienstleistungen im Sinne von § 29 Unterabsätze e–i 
 
 <sup>2</sup> Die Angestellten haben die Meldekarte für den Erwerbsersatz unverzüglich der Vorsteherin oder dem Vorsteher der Dienststelle oder dem Gericht einzureichen. Sie haften dem Gemeinwesen für Schaden, der wegen einer Meldepflichtverletzung entsteht.
 
-<sup>3</sup> Der Erwerbsersatz für Dienstleistungen während eines unbesoldeten Urlaubs verbleibt der oder dem Angestellten. V. Ferien
+<sup>3</sup> Der Erwerbsersatz für Dienstleistungen während eines unbesoldeten Urlaubs verbleibt der oder dem Angestellten.
+
+V. Ferien
 
 ## § 34 Ordentlicher Ferienanspruch <a id="art-34"></a>
 
@@ -391,9 +395,7 @@ Ferientage können nachbezogen werden, wenn die oder der Angestellte mit einem A
 
 <sup>1</sup> Den Angestellten, die im Stundenlohn angestellt sind, wird zur Abgeltung des auf die Ferien entfallenden Besoldungsanspruchs eine Ferienentschädigung ausgerichtet.
 
-<sup>2</sup> Die Ferienentschädigung ist in den Vergütungen gemäss § 38 des Personalgesetzes enthalten und wird zu den Stundenlöhnen gemäss § 5 Absatz 2 der Besoldungsverordnung für das Staatspersonal hinzugerechnet.
-
-VI. Urlaub
+<sup>2</sup> Die Ferienentschädigung ist in den Vergütungen gemäss § 38 des Personalgesetzes enthalten und wird zu den Stundenlöhnen gemäss § 5 Absatz 2 der Besoldungsverordnung für das Staatspersonal hinzugerechnet. VI. Urlaub
 
 ## § 40 Besoldeter und unbesoldeter Urlaub <a id="art-40"></a>
 
@@ -483,9 +485,7 @@ VIII. Nebenbeschäftigung
 
 ## § 47 Untersagte Nebenbeschäftigungen <a id="art-47"></a>
 
-Untersagt sind insbesondere Nebenbeschäftigungen,
-
-a.    welche die Angestellten bei der Ausübung ihrer Dienstpflicht als befangen erscheinen lassen,
+Untersagt sind insbesondere Nebenbeschäftigungen, a.    welche die Angestellten bei der Ausübung ihrer Dienstpflicht als befangen erscheinen lassen,
 
 b.   bei deren Ausübung die Angestellten Kenntnisse verwerten können, die der Geheimhaltungspflicht gemäss § 52 des Personalgesetzes unterliegen,
 
@@ -565,7 +565,9 @@ d.   die Überwachung des rechtsgleichen und wirtschaftlichen Vollzugs des Perso
 
 e.    die Beratung der Angestellten,
 
-f.    die Zusammenarbeit mit den Personalorganisationen, g.    das Erfassen, Auswerten und Speichern der Daten, die das Arbeitsverhältnis der Angestellten betreffen sowie den Datenschutz,
+f.    die Zusammenarbeit mit den Personalorganisationen,
+
+g.    das Erfassen, Auswerten und Speichern der Daten, die das Arbeitsverhältnis der Angestellten betreffen sowie den Datenschutz,
 
 h.   die Lohnverwaltung und -auszahlung,
 
@@ -605,7 +607,9 @@ Die Dienststelle Personal fördert und sichert die berufliche Chancengleichheit 
 
 a.    Wahl, einschliesslich Festlegung der wesentlichen Bestandteile des Arbeitsverhältnisses gemäss § 12 Absatz 2 des Personalgesetzes,
 
-b.   Beendigung eines Arbeitsverhältnisses durch Entscheid sowie Umgestaltung eines Arbeitsverhältnisses, sofern diese nicht in beidseitigem Einvernehmen erfolgen, c.    Verpflichtung zu einem bestimmten Wohnsitz,
+b.   Beendigung eines Arbeitsverhältnisses durch Entscheid sowie Umgestaltung eines Arbeitsverhältnisses, sofern diese nicht in beidseitigem Einvernehmen erfolgen,
+
+c.    Verpflichtung zu einem bestimmten Wohnsitz,
 
 d.   besoldeter Urlaub ohne Rechtsanspruch von mehr als zehn Arbeitstagen,
 
@@ -645,7 +649,9 @@ c.    Verantwortlichkeiten,
 
 d.   verwendete Techniken, einschliesslich Entwicklung und Wartung,
 
-e.    Zugriffs- und Zutrittsrechte, f.    Sicherheitskonzept,
+e.    Zugriffs- und Zutrittsrechte,
+
+f.    Sicherheitskonzept,
 
 g.    Standorte der Hardware und der Datenbearbeitung,
 
@@ -725,7 +731,7 @@ d.   die Schulleitungen für die Berufsschulen, die höheren Fachschulen und die
 
 ## § 67 Form der personalrechtlichen Entscheide <a id="art-67"></a>
 
-<sup>1</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege <sup>19</sup>    sind auf den Erlass, die Ausfertigung und die Eröffnung der personalrechtlichen Entscheide anzuwenden.
+<sup>1</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege <sup>19</sup> sind auf den Erlass, die Ausfertigung und die Eröffnung der personalrechtlichen Entscheide anzuwenden.
 
 <sup>2</sup> Personalrechtliche Entscheide sind nach § 110 des Gesetzes über die Verwaltungsrechtspflege auszufertigen. Entscheide über die Beendigung oder die Umgestaltung eines Arbeitsverhältnisses von Amtes wegen sind sachlich hinreichend zu begründen.
 
@@ -784,8 +790,6 @@ Die Schlichtungsstelle berät die Angestellten wie auch die zuständige Behörde
 Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteikosten werden nicht vergütet.
 
 XV. Sonderbestimmungen
-
-1\. Sonderbestimmungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste
 
 ## § 75 Geltung der Personalverordnung <a id="art-75"></a>
 
@@ -883,7 +887,7 @@ Für die Festsetzung der Besoldung der Lehrpersonen und der Fachpersonen der sch
 
 ## § 83 Berufliche Weiterbildung und Berufseinführung der Lehrpersonen <a id="art-83"></a>
 
-<sup>1</sup> Für die Lehrpersonen der Volksschulen sowie der Berufs- und der Mittelschulen findet die Verordnung über die berufliche Weiterbildung und die Berufseinführung der Lehrpersonen vom 22. Juni 2001 <sup>25</sup>    Anwendung.
+<sup>1</sup> Für die Lehrpersonen der Volksschulen sowie der Berufs- und der Mittelschulen findet die Verordnung über die berufliche Weiterbildung und die Berufseinführung der Lehrpersonen vom 22. Juni 2001 <sup>25</sup> Anwendung.
 
 <sup>2</sup> Absatz 1 findet für die Lehrpersonen der übrigen Schulen sinngemäss Anwendung.
 
@@ -919,7 +923,9 @@ Anstellungsverhältnisse aus der Zeit vor Inkrafttreten des Personalgesetzes vom
 
 ## § 89 Inkrafttreten <a id="art-89"></a>
 
-Die Verordnung tritt für das Staatspersonal am 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern am 1. Oktober 2003 und für die übrigen Lehrpersonen und die Fachpersonen der schulischen Dienste am 1. August 2003 in Kraft. Sie ist zu veröffentlichen. Luzern, 24. September 2002
+Die Verordnung tritt für das Staatspersonal am 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern am 1. Oktober 2003 und für die übrigen Lehrpersonen und die Fachpersonen der schulischen Dienste am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 24. September 2002
 
 Im Namen des Regierungsrates
 
@@ -938,6 +944,8 @@ Der Staatsschreiber: Viktor Baumeler * G 2002 342; Abkürzung PVO
 4 Fassung gemäss Änderung vom 9. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 391).
 
 5 SRL Nr. 73a. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+5a Eingefügt durch Änderung vom 16.Oktober 2007, in Kraft seit dem 1. Januar 2008 (G 2007 316).
 
 6 Eingefügt durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 
@@ -975,9 +983,7 @@ Der Staatsschreiber: Viktor Baumeler * G 2002 342; Abkürzung PVO
 
 20 SRL Nr. 260a
 
-21 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
-
-22 Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
+21 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91). 22 Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
 
 23 Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3 und 4 wurden eingefügt.
 
@@ -1096,45 +1102,35 @@ Der Leistungsauftrag der Professorinnen und Professoren umfasst die Elemente Leh
 
 Entlastungen an kantonalen Schulen (§ 80)
 
-A. Kantonsschulen und Seminare
+A. Kantonsschulen <sup>1</sup>
 
-Schulleitungen an Kantonsschulen und Seminaren:
+Schulleitungen an Kantonsschulen:
 
 Die Basisentlastung beträgt
 
-| – am Untergymnasium mit bis zu 10 | 10 Lektionen |
-|---|---|
-| Klassen |  |
-| – am Untergymnasium mit 11 bis 20 | 12 Lektionen |
-| Klassen |  |
-| – am Untergymnasium mit 21 bis 30 | 14 Lektionen |
-| Klassen |  |
-| – am Untergymnasium mit 31 und mehr | 16 Lektionen |
-| Klassen |  |
-| – an Maturitätsschulen und Seminaren mit bis zu 20 Klassen | 18 Lektionen |
-| – an Maturitätsschulen und Seminaren mit | 20 Lektionen |
-| 21 bis 30 Klassen |  |
-| – an Maturitätsschulen und Seminaren mit | 22 Lektionen |
-| 31 bis 40 Klassen |  |
-| – an Maturitätsschulen und Seminaren mit | 24 Lektionen |
-| 41 bis 50 Klassen |  |
-| – an Maturitätsschulen und Seminaren mit | 26 Lektionen |
-| 51 und mehr Klassen |  |
-| Die Zusatzentlastung beträgt pro Klasse | 1 Lektion |
+- am Untergymnasium mit bis zu 10 10 Lektionen Klassen
+- am Untergymnasium mit 11 bis 20 12 Lektionen Klassen
+- am Untergymnasium mit 21 bis 30 14 Lektionen Klassen
+- am Untergymnasium mit 31 und mehr 16 Lektionen Klassen
+- an Maturitätsschulen mit bis zu 20 18 Lektionen Klassen
+- an Maturitätsschulen mit 21 bis 30 20 Lektionen Klassen
+- an Maturitätsschulen mit 31 bis 40 22 Lektionen Klassen
+- an Maturitätsschulen mit 41 bis 50 24 Lektionen Klassen
+- an Maturitätsschulen mit 51 und mehr 26 Lektionen Klassen
 
-Sonderfunktionen an Kantonsschulen und Seminaren (Schulpool):
+Die Zusatzentlastung beträgt pro Klasse 1 Lektion
+
+Sonderfunktionen an Kantonsschulen (Schulpool):
 
 Die Basisentlastung beträgt
 
 - am Untergymnasium mit bis zu 20 8 Lektionen Klassen
 - am Untergymnasium mit 21 bis 30 9 Lektionen Klassen
 - am Untergymnasium mit 31 und mehr 10 Lektionen Klassen
-- an Maturitätsschulen und Seminaren mit 11 Lektionen bis zu 20 Klassen 12 Lektionen
-
-21 bis 30 Klassen 13 Lektionen 31 bis 40 Klassen
-
-- an Maturitätsschulen und Seminaren mit 14 Lektionen 41 bis 50 Klassen
-- an Maturitätsschulen und Seminaren mit 15 Lektionen 51 und mehr Klassen
+- an Maturitätsschulen mit bis zu 20 11 Lektionen Klassen – an Maturitätsschulen mit 21 bis 30 12 Lektionen Klassen
+- an Maturitätsschulen mit 31 bis 40 13 Lektionen Klassen
+- an Maturitätsschulen mit 41 bis 50 14 Lektionen Klassen
+- an Maturitätsschulen mit 51 und mehr 15 Lektionen Klassen
 
 Die Zusatzentlastung beträgt pro Klasse <sup>1</sup>⁄<sup>3</sup>Lektion
 
@@ -1198,22 +1194,22 @@ Entlastungen an Volksschulen (§ 80)
 
 Schulleitung
 
-| – pro Klasse | 1<sup>1</sup>⁄<sup>4</sup> | Lektionen |
+| – pro Klasse | 1<sup>3</sup>⁄<sup>8</sup> | Lektionen |
 |---|---|---|
 
-<sup>1</sup>
+<sup>2</sup>
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen.
 
 Sonderfunktionen (Schulpool)
 
-Lektion <sup>2</sup>
+Lektion <sup>3</sup>
 
 - pro Klasse <sup>5</sup>⁄<sup>8</sup>
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
 
-Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. Juli 2005 (G 2005 127). Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91). Tabelle der Änderungen der Verordnung zum Personalgesetz (Personalverordnung) vom 24. September 2002 (G 2002 342)
+<sup>1</sup> Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173). Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91). Tabelle der Änderungen der Verordnung zum Personalgesetz (Personalverordnung) vom 24. September 2002 (G 2002 342)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der | |
 |---|---|---|---|---|---|---|
@@ -1231,4 +1227,7 @@ Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. Juli 2005 (G 20
 | 7. | Änderung | 1. 12. 06 | — | G 2006 377 | § 41 | geändert |
 |---|---|---|---|---|---|---|
 | 8. | Änderung | 15. 5. 07 | — | G 2007 57 | §§ 44, 45 | geändert |
-| 9. | Änderung | 29. 5. 07 | — | G 2007 173 | § 79, Anhang 1 | geändert |
+| 9. | Änderung | 29. 5. 07 | — | G 2007 173 | § 79, Anhänge 1 und 2 | geändert |
+| 10. | Änderung | 16. 10. 07 | — | G 2007 316 | § 5a | eingefügt |
+
+1\. Sonderbestimmungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste

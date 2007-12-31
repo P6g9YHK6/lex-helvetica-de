@@ -4,7 +4,7 @@ nr: "775"
 title: "Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr"
 short: "öVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/775"
-version_date: "2005-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2009-06-22"
 in_force_since: "2005-01-01"
@@ -55,7 +55,7 @@ b.   einer Zusatzversorgung in jenen Bereichen, in denen der Einsatz der Mittel 
 
 <sup>5</sup> Transportunternehmungen sind Unternehmen, die im Besitz einer Konzession oder einer Bewilligung des Bundes oder des Kantons für Eisenbahnen, Strassenbetriebe, Binnenschiffahrt oder Luftseilbahnen sind.
 
-## § 4 <sup>2</sup> Zuständige Behörden <a id="art-4"></a>
+## § 4 <sup>2</sup> Zuständigkeit <sup>2a</sup> <a id="art-4"></a>
 
 <sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die Bestimmungen nach diesem Gesetz, soweit darin nichts anderes geregelt wird.
 
@@ -69,13 +69,15 @@ c.    Entgegennahme und Bearbeitung aller Gesuche auf dem Gebiet des öffentlich
 
 d.   Kontrolle der Transportunternehmungen; Einsichtnahme in die Betriebsunterlagen, soweit dies für die Förderungsmassnahmen erforderlich ist,
 
-e.    jährliche Information der öV-Delegation der Gemeinden über die Entwicklung des öffentlichen Verkehrs, insbesondere über angebotsbestimmende Faktoren, Angebote, Wirtschaftlichkeit und Kostendeckungsgrade,
+e.    jährliche Information der Gemeinden über die Entwicklung des öffentlichen Verkehrs, insbesondere über angebotsbestimmende Faktoren, Angebote, Wirtschaftlichkeit und Kostendeckungsgrade, <sup>2b</sup>
 
-f.    Zusammenarbeit mit Bund, Nachbarkantonen, Zweckverband für den öffentlichen Agglomerationsverkehr, öV-Delegation der Gemeinden, Gemeinden, Gemeindeverbänden und Transportunternehmungen,
+f.    Zusammenarbeit mit Bund, Nachbarkantonen, Zweckverband für den öffentlichen Agglomerationsverkehr, Gemeinden, Gemeindeverbänden und Transportunternehmungen, <sup>2b</sup>
 
 g.    Öffentlichkeitsarbeit.
 
 <sup>3</sup> Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
+
+<sup>4</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat. <sup>2a</sup>
 
 ## § 5 Kriterien für die Festsetzung des Angebots <a id="art-5"></a>
 
@@ -91,7 +93,7 @@ b.   die tatsächliche Benutzung der bestehenden Linie durch die Bevölkerung un
 
 <sup>1</sup> Der Kostendeckungsgrad einer Regionallinie entspricht dem prozentualen Anteil der anrechenbaren Markterlöse gemessen an den anrechenbaren Vollkosten.
 
-<sup>2</sup> Der Regierungsrat setzt die minimalen Kostendeckungsgrade in einer Verordnung fest. Er unterscheidet zwischen den Angebotsstufen sowie zwischen den Verkehrsmitteln. Die öV-Delegation der Gemeinden wird angehört.
+<sup>2</sup> Der Regierungsrat setzt die minimalen Kostendeckungsgrade in einer Verordnung fest. Er unterscheidet zwischen den Angebotsstufen sowie zwischen den Verkehrsmitteln. Die Gemeinden werden angehört. <sup>2c</sup>
 
 ## § 7 Unterschreitung des minimalen Kostendeckungsgrades <a id="art-7"></a>
 
@@ -173,9 +175,7 @@ c.    die Leistungen im öffentlichen Regionalverkehr nicht durch eine andere Tr
 
 <sup>2</sup> Er kann Anlagen für den kombinierten Güterverkehr fördern, indem er diese selber erstellt, sich an Unternehmungen beteiligt oder an den Bau und die Erneuerung solcher Anlagen Beiträge ausrichtet.
 
-<sup>3</sup> Die Förderungsmassnahmen gemäss den §§ 10, 11, 13–15 sind sinngemäss auf Transportunternehmungen anwendbar, die im schienengebundenen Güterverkehr tätig sind.
-
-III. Planung und Entscheid über das Angebot im öffentlichen Regionalverkehr
+<sup>3</sup> Die Förderungsmassnahmen gemäss den §§ 10, 11, 13–15 sind sinngemäss auf Transportunternehmungen anwendbar, die im schienengebundenen Güterverkehr tätig sind. III. Planung und Entscheid über das Angebot im öffentlichen Regionalverkehr
 
 ## § 18 Planungsbericht <a id="art-18"></a>
 
@@ -183,25 +183,19 @@ III. Planung und Entscheid über das Angebot im öffentlichen Regionalverkehr
 
 <sup>2</sup> Der Planungsbericht gibt Aufschluss über das bestehende Angebot, über die geplanten Änderungen, über den Zeitpunkt der Verwirklichung der geplanten Massnahmen und über die Kosten.
 
-<sup>3</sup> Die öV-Delegation der Gemeinden wird zum Entwurf des Planungsberichts angehört.
+<sup>3</sup> Die Gemeinden werden zum Entwurf des Planungsberichts angehört. <sup>4a</sup>
 
 <sup>4</sup> Der Regierungsrat fügt dem Planungsbericht einen Anhang bei. Darin berichtet der Zweckverband für den öffentlichen Agglomerationsverkehr über die Planung in seinem Zuständigkeitsbereich.
 
-## § 19 Kreditbeschlüsse <a id="art-19"></a>
+## § 19 <sup>4b</sup> Bereitstellung der Mittel <a id="art-19"></a>
 
-<sup>1</sup> Der Grosse Rat entscheidet aufgrund der koordinierten Sach- und Finanzplanung des Regierungsrates in der Regel alle zwei Jahre durch Dekret über
+Der Grosse Rat stellt gestützt auf einen Budgetbericht bereit:
 
-a.    die Kredite für die definitive Einführung oder den definitiven Ausbau der Förderungsmassnahmen,
+a.    die Mittel für die geplanten Investitionsvorhaben,
 
-b.   den Rahmenkredit für nicht voraussehbare Massnahmen, für Versuchsbetriebe und für den versuchsweisen Ausbau von Förderungsmassnahmen,
+b.   jährlich die Mittel für den Betrieb des öffentlichen Regionalverkehrs,
 
-c.    die Einlagen in den Fonds zur Finanzierung von Grossprojekten,
-
-d.   die vollständige oder teilweise Streichung gebundener Ausgaben für bestimmte Förderungsmassnahmen.
-
-<sup>2</sup> Vorbehalten bleiben Kredite in der Kompetenz des Regierungsrates und Einzelvorlagen, die dem Grossen Rat aus zureichenden Gründen gesondert unterbreitet werden.
-
-<sup>3</sup> Die öV-Delegation der Gemeinden wird zum Vorentwurf des Regierungsrates für den Beschluss des Grossen Rates angehört.
+c.    die Mittel für weitere Förderungsmassnahmen.
 
 ## § 20 Fonds für die Finanzierung von Grossprojekten <a id="art-20"></a>
 
@@ -213,11 +207,13 @@ d.   die vollständige oder teilweise Streichung gebundener Ausgaben für bestim
 
 <sup>1</sup> Der Regierungsrat setzt in einer Verordnung Angebotsstufen fest. Er bestimmt für jede Angebotsstufe die niedrigste und die höchste Anzahl möglicher Kurspaare.
 
-<sup>2</sup> Er weist jede Regionallinie einer Angebotsstufe zu. Anschliessend bestimmt er im Rahmen der zugeordneten Angebotsstufe und der bewilligten Kredite das konkrete Angebot auf jeder Regionallinie. Die öV-Delegation der Gemeinden wird angehört.
+<sup>2</sup> Er weist jede Regionallinie einer Angebotsstufe zu. Anschliessend bestimmt er im Rahmen der zugeordneten Angebotsstufe und der bewilligten Kredite das konkrete Angebot auf jeder Regionallinie. Die Gemeinden werden angehört. <sup>4c</sup>
 
-## § 22 Beschluss der Förderungsmassnahmen <a id="art-22"></a>
+## § 22 <sup>4d</sup> Beschluss von Investitionsvorhaben <a id="art-22"></a>
 
-Der Regierungsrat beschliesst die Einführung, Veränderung und Aufhebung der Förderungsmassnahmen im Rahmen der Kredite und der eigenen Finanzkompetenz.
+<sup>1</sup> Der Regierungsrat beschliesst im Rahmen der verfügbaren Kredite die geplanten Investitionsvorhaben. Erreichen die damit bewilligten Kosten die Höhe von 3 Millionen Franken, ist dafür der Grosse Rat zuständig.
+
+<sup>2</sup> Der Regierungsrat räumt den Gemeinden vor dem Beschluss der Investitionsvorhaben die Möglichkeit ein, sich dazu vernehmen zu lassen.
 
 ## § 23 Verträge, Verfügungen <a id="art-23"></a>
 
@@ -225,81 +221,69 @@ Der Regierungsrat beschliesst die Einführung, Veränderung und Aufhebung der F�
 
 <sup>2</sup> Die Verfügungen können an Bedingungen und Auflagen geknüpft werden.
 
-## § 24 öV-Delegation der Gemeinden <a id="art-24"></a>
-
-<sup>1</sup> Die öV-Delegation der Gemeinden vertritt die Interessen der Gemeinden im öffentlichen Regionalverkehr. Sie hat insbesondere folgende Aufgaben:
-
-a.    Mitwirkung bei der Planung und bei der Vorbereitung aller wichtigen Entscheidungen nach diesem Gesetz,
-
-b.   Kontrolle der Rechnungen der öV-Regionen gemäss den §§ 26 ff.
-
-<sup>2</sup> Die öV-Delegation der Gemeinden besteht aus mindestens einem oder einer Delegierten pro Regionalplanungsverband und zählt höchstens elf Mitglieder. Eine Vertretung der zuständigen Dienststelle nimmt an den Sitzungen mit beratender Stimme teil. <sup>6</sup>
-
-<sup>3</sup> Die Gemeinden oder eine sie repräsentierende Institution wählen die Delegierten. Solange keine solche Institution besteht, bestimmt der Regierungsrat das Wahlgremium und die Wahlart.
+## § 24 <sup>6</sup> <a id="art-24"></a>
 
 ## § 25 <sup>7</sup> <a id="art-25"></a>
 
 IV. Finanzierung des öffentlichen Regionalverkehrs
 
-## § 26 öV-Regionen <a id="art-26"></a>
+## § 26 <sup>7a</sup> <a id="art-26"></a>
 
-Zum Zweck der Aufteilung der Kosten des Regionalverkehrs werden zwei öV-Regionen gebildet:
+## § 27 <sup>8</sup> Aufteilung der Kosten zwischen Kanton und Gemeinden <a id="art-27"></a>
 
-–    öV-Region Agglomeration Luzern, bestehend aus den Agglomerationsgemeinden gemäss § 32 Absatz 1,
+<sup>1</sup> Der Kanton und die Gemeinden tragen nach Abzug allfälliger Programmbeiträge des Bundes gemäss § 28 Absatz 2 je 50 Prozent folgender Kosten:
 
-–    öV-Region Landschaft, bestehend aus den übrigen Gemeinden.
+a.    die vom Bund für den öffentlichen Verkehr und für den schienengebundenen Güterverkehr verfügten Beiträge sowie die Kosten der Förderungsmassnahmen gemäss den §§ 10, 11, 13–15, 16 Absatz 2 und 17, soweit diese nicht unter Absatz 2 fallen,
 
-## § 27 Aufteilung der Kosten zwischen Kanton und Gemeinden <a id="art-27"></a>
+b.   die Beiträge an die Tarif- und Verkehrsverbunde (§ 12).
 
-<sup>1</sup> Der Kanton und die öV-Regionen bzw. -Gemeinden tragen je 50 Prozent folgender Kosten:
+<sup>2</sup> An den Beiträgen des Kantons für Park-and-ride-Anlagen müssen sich die Gemeinden nicht beteiligen.
 
-a.    die vom Bund für den öffentlichen Verkehr und für den schienengebundenen Güterverkehr verfügten Beiträge sowie die Kosten der Förderungsmassnahmen gemäss den §§ 10, 11, 13–15, 16 Absatz 2 und 17, soweit diese nicht unter Absatz 3 fallen,
+## § 28 <sup>9</sup> Kantonale Finanzierung <a id="art-28"></a>
 
-b.   die Beiträge an die Tarif- und Verkehrsverbunde (§ 12). <sup>8</sup>
+<sup>1</sup> Der Kanton verwendet für die Finanzierung seiner Aufwendungen für Förderungsmassnahmen folgende Mittel:
 
-<sup>2</sup> Förderungsmassnahmen nach diesem Gesetz, für die der Bund aufgrund des Treibstoffzollgesetzes vom 22. März 1985 <sup>9</sup>    Beiträge ausrichtet, werden gemäss den §§ 26 ff. zu Lasten der Strassenrechnung finanziert.
+a.    20 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe vom 19. Dezember 1997 <sup>10</sup>   ,
 
-<sup>3</sup> An den Beiträgen des Kantons für Park-and-ride-Anlagen sowie für weitere Massnahmen zur Verknüpfung des öffentlichen und des individuellen Verkehrs im Sinn von § 9 Absatz 1 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994 <sup>10</sup> müssen sich die öV-Regionen bzw. die Gemeinden nicht beteiligen.
+b.   5 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994 <sup>10a</sup>   ,
 
-## § 28 Aufteilung der Kosten auf die öV-Regionen <a id="art-28"></a>
+c.    weitere dafür bereitgestellte Beträge.
 
-<sup>1</sup> 50 Prozent der Kosten gemäss § 27 Absatz 1a werden in folgender Reihenfolge auf die öV-Regionen aufgeteilt: <sup>11</sup>
+<sup>2</sup> Für bauliche Anlagen für den öffentlichen Verkehr verwendet der Kanton zudem die Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen vom 6. Oktober 2006 <sup>11</sup>   .
 
-a.    Zuordnung der Kosten zu den Linien des öffentlichen Regional- und des schienengebundenen Güterverkehrs; Zuordnungskriterium ist der anteilsmässige Vorteil, welcher der Linie durch die Förderungsmassnahme erwächst,
+<sup>3</sup> Die Programmbeiträge gemäss Absatz 2 werden als ein auf die nächsten Jahre übertragbarer Investitionskredit in den Voranschlag eingestellt. Im Beschluss der Investitionsvorhaben wird der Betrag festgelegt, der dem Kredit zur Finanzierung der im Agglomerationsprogramm enthaltenen Bauvorhaben für den öffentlichen Verkehr entnommen wird.
 
-b.   Verteilung der gemäss Unterabsatz a zugeordneten Kosten auf die an der Linie beteiligten öV-Regionen; Verteilungskriterium sind die gewichteten Haltestellenabfahrten des öffentlichen Regionalverkehrs, die jede öV-Region an der Linie hat.
+## § 29 <sup>12</sup> Aufteilung der Kosten auf die Gemeinden <a id="art-29"></a>
 
-<sup>2</sup> Der Regierungsrat bestimmt die Gewichtung der Haltestellenabfahrten in einer Verordnung. Er kann weitere Kriterien für die Verteilung der Kosten nach dem Verkehrsinteresse vorsehen.
+<sup>1</sup> Der in § 27 Absatz 1a den Gemeinden zugeordnete Kostenanteil wird nach ihrem Verkehrsinteresse auf die Gemeinden aufgeteilt.
 
-## § 29 Aufteilung der Kosten auf die Gemeinden <a id="art-29"></a>
-
-<sup>1</sup> Die den öV-Regionen zugeordneten Kosten werden auf die entsprechenden Gemeinden aufgrund ihres Verkehrsinteresses (75%) und ihrer Finanzstärke (25%) aufgeteilt.
-
-<sup>2</sup> Die Finanzstärke ergibt sich aus der Teilung der Einwohnerzahl durch den Steuerfuss.
-
-<sup>3</sup> Das Verkehrsinteresse wird festgesetzt aufgrund
+<sup>2</sup> Das Verkehrsinteresse wird festgesetzt aufgrund
 
 a.    der gewichteten Haltestellenabfahrten des Regionalverkehrs auf dem Gemeindegebiet ( <sup>2</sup>/<sup>3</sup>); Haltestellen im unmittelbar angrenzenden Gebiet einer andern Gemeinde werden entsprechend ihrer Bedeutung anteilsmässig berücksichtigt,
 
 b.   der Einwohnerzahl der Gemeinde (<sup>1</sup>/<sup>3</sup>).
 
-<sup>4</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+<sup>3</sup> Der Regierungsrat regelt das Nähere, namentlich die Gewichtung der Haltestellenabfahrten, in einer Verordnung.
 
-## § 30 Aufteilung der Kosten für die Tarif- und Verkehrsverbunde <a id="art-30"></a>
+## § 30 <sup>12a</sup> Aufteilung der Kosten für die Tarif- und Verkehrsverbunde <a id="art-30"></a>
 
-<sup>1</sup> 50 Prozent der Kosten gemäss § 27 Absatz 1b werden nach den Kriterien gemäss § 29 auf die Gemeinden aufgeteilt. <sup>12</sup>
+<sup>1</sup> Der in § 27 Absatz 1b den Gemeinden zugeordnete Kostenanteil wird nach den Kriterien gemäss § 29 auf die Gemeinden aufgeteilt.
 
-<sup>2</sup> Die gewichteten Haltestellenabfahrten gemäss § 29 Absatz 3a umfassen zusätzlich jene des öffentlichen Agglomerationsverkehrs.
+<sup>2</sup> Die gewichteten Haltestellenabfahrten gemäss § 29 Absatz 2a umfassen zusätzlich jene des öffentlichen Agglomerationsverkehrs.
 
 ## § 31 <sup>13</sup> Verfahren <a id="art-31"></a>
 
-<sup>1</sup> Die öV-Delegation der Gemeinden wird zu den Entwürfen der Kostenverteiler angehört. Den betroffenen Gemeinden ist das rechtliche Gehör zu gewähren.
+<sup>1</sup> Die Gemeinden werden zu den Entwürfen der Kostenverteiler angehört. <sup>13a</sup>
 
 <sup>2</sup> Die zuständige Dienststelle verfügt die Kostenverteiler und die Gemeindebeiträge jährlich. <sup>14</sup>
 
-<sup>3</sup> Die Verfügungen der zuständigen Dienststelle können innert 20 Tagen mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden. Heisst der Regierungsrat die Beschwerde gut, wird der angefochtene Kostenverteiler mit Wirkung auch für die andern öV-Regionen aufgehoben und von der zuständigen Dienststelle neu verfügt.
+<sup>3</sup> Die Verfügungen der zuständigen Dienststelle können innert 20 Tagen mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden. Heisst der Regierungsrat die Beschwerde gut, wird der angefochtene Kostenverteiler aufgehoben und von der zuständigen Dienststelle neu verfügt. <sup>13a</sup>
 
-<sup>4</sup> Die zuständige Dienststelle kann von den Gemeinden Akontozahlungen an die im laufenden Jahr anfallenden Kosten verlangen. <sup>14</sup>
+<sup>4</sup> Die zuständige Dienststelle kann von den Gemeinden Akontozahlungen verlangen:
+
+a.    an die im laufenden Jahr anfallenden Kosten,
+
+b.   an geplante, im Budgetbericht ausgewiesene Investitionskosten für den öffentlichen Verkehr. <sup>13a</sup>
 
 V. Sonderbestimmungen für den öffentlichen Agglomerationsverkehr
 
@@ -333,9 +317,7 @@ c.    schienengebundener Güterverkehr (§ 17),
 
 d.   bauliche Anlagen für den öffentlichen Verkehr im Rahmen des § 16 Absatz 2.
 
-<sup>2</sup> Die Kosten der Förderungsmassnahmen gemäss Absatz 1 werden gemäss den §§ 26 ff. verteilt.
-
-<sup>2.</sup> Zweckverband für den öffentlichen Agglomerationsverkehr
+<sup>2</sup> Die Kosten der Förderungsmassnahmen gemäss Absatz 1 werden gemäss den §§ 27 ff. verteilt. <sup>14a</sup> 2. Zweckverband für den öffentlichen Agglomerationsverkehr
 
 ## § 35 Rechtsnatur <a id="art-35"></a>
 
@@ -371,7 +353,7 @@ d.   Kontrollstelle.
 
 ## § 39 Gründung und späterer Beitritt <a id="art-39"></a>
 
-<sup>1</sup> Der Zweckverband für den öffentlichen Agglomerationsverkehr entsteht, wenn die Stimmberechtigten der Zentrumsgemeinde und der Mehrheit der anderen Agglomerationsgemeinden den Statuten zugestimmt haben und der Regierungsrat diese genehmigt hat.
+<sup>1</sup> Der Zweckverband für den öffentlichen Agglomerationsverkehr entsteht, wenn die Zentrumsgemeinde und die Mehrheit der anderen Agglomerationsgemeinden den Statuten zugestimmt haben und der Regierungsrat diese genehmigt hat. <sup>17a</sup>
 
 <sup>2</sup> Der Zweckverband für den öffentlichen Agglomerationsverkehr muss den nicht beigetretenen Agglomerationsgemeinden die Möglichkeit eines späteren Beitritts offenhalten.
 
@@ -385,11 +367,11 @@ d.   Kontrollstelle.
 
 <sup>4</sup> Der Grosse Rat kann Agglomerationsgemeinden aus überwiegenden öffentlichen Interessen durch Grossratsbeschluss zum Beitritt in den Zweckverband für den öffentlichen Agglomerationsverkehr verpflichten.
 
-## § 41 Beteiligungen <a id="art-41"></a>
+## § 41 <sup>18</sup> Beteiligungen <a id="art-41"></a>
 
-<sup>1</sup> Der Kanton ist mit 20 Prozent und die Verbandsgemeinden sind mit 80 Prozent am Zweckverband für den öffentlichen Agglomerationsverkehr beteiligt. <sup>18</sup>
+<sup>1</sup> Der Kanton und die Verbandsgemeinden sind mit je 50 Prozent am Zweckverband für den öffentlichen Agglomerationsverkehr beteiligt.
 
-<sup>2</sup> Die Beteiligung der einzelnen Verbandsgemeinden bemisst sich nach ihrem Verkehrsinteresse und ihrer Finanzstärke. Die Statuten regeln das Nähere. Das Verkehrsinteresse wird aufgrund einer Angebots- und einer Nachfragekomponente umschrieben.
+<sup>2</sup> Die Beteiligung der einzelnen Verbandsgemeinden bemisst sich nach ihrem Verkehrsinteresse. Die Statuten regeln das Nähere.
 
 ## § 42 Finanzierung <a id="art-42"></a>
 
@@ -399,9 +381,7 @@ d.   Kontrollstelle.
 
 ## § 43 Referendum, Initiative <a id="art-43"></a>
 
-<sup>1</sup> Drei Prozent der Stimmberechtigten aller Verbandsgemeinden oder die zuständigen Behörden von zwei Fünfteln aller Verbandsmitglieder können in den von den Statuten vorgesehenen Fällen ein Referendum oder eine Initiative einreichen.
-
-<sup>2</sup> Zuständige Behörden im Sinn von Absatz 1 sind die Gemeinderäte und der Regierungsrat. Die Gemeinden können in der Gemeindeordnung eine andere Behörde als zuständig bezeichnen.
+<sup>1</sup> Drei Prozent der Stimmberechtigten aller Verbandsgemeinden oder die zuständigen Stellen von zwei Fünfteln aller Verbandsmitglieder können in den von den Statuten vorgesehenen Fällen ein Referendum oder eine Initiative einreichen. Für den Kanton handelt der Regierungsrat. <sup>18a</sup> Absatz 2 <sup>18a</sup>
 
 <sup>3</sup> Kommt gegen den Beschluss der Delegiertenversammlung das Referendum zustande, ist eine Volksabstimmung durchzuführen.
 
@@ -411,9 +391,9 @@ d.   Kontrollstelle.
 
 ## § 44 Rechtsmittel <a id="art-44"></a>
 
-<sup>1</sup> Sofern kein anderes Rechtsmittel besteht, können die Beschlüsse der Stimmberechtigten sowie der Behörden der Verbandsgemeinden und des Zweckverbands für den öffentlichen Agglomerationsverkehr beim Verwaltungsgericht durch Gemeindebeschwerde angefochten werden.
+<sup>1</sup> Sofern kein anderes Rechtsmittel besteht, können die Beschlüsse der Verbandsgemeinden und des Zweckverbands für den öffentlichen Agglomerationsverkehr beim Verwaltungsgericht durch Gemeindebeschwerde angefochten werden. <sup>18b</sup>
 
-<sup>2</sup> § 109 des Gemeindegesetzes <sup>19</sup>    findet Anwendung. <sup>20</sup>
+<sup>2</sup> § 109 des Gemeindegesetzes <sup>19</sup> findet Anwendung. <sup>20</sup>
 
 VI. Schlussbestimmungen
 
@@ -455,7 +435,9 @@ Die Gemeinden bezahlen dem Kanton
 
 <sup>3</sup> Das Gesetz unterliegt der Volksabstimmung. <sup>24</sup>
 
-Luzern, 21. Mai 1996 Im Namen des Grossen Rates
+Luzern, 21. Mai 1996
+
+Im Namen des Grossen Rates
 
 Der Präsident: Oswin Bättig
 
@@ -465,37 +447,65 @@ Der Staatsschreiber: Viktor Baumeler * K 1996 1399 und G 1996 229; Abkürzung ö
 
 2 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 140).
 
+2a Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde die Sachüberschrift neu gefasst und Absatz 4 eingefügt.
+
+2b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+2c  Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
 3 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
 4 SRL Nr. 735
 
+4a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+4b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+4c  Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+4d Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
 5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 140).
 
-6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 140).
+6 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 7 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 140).
 
-8 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+7a Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-9 SR 725.116.2
+8 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-10 SRL Nr. 776
+9 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-11 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 140).
+10 SR 641.81
 
-12 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 140).
+10a SRL Nr. 776
+
+11 BBI 2006 8433 (SR 725.13)
+
+12 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+12a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 13 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 140).
 
-14 Gemäss Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 368), wurde Absatz 2 neu gefasst und ein neuer Absatz 4 eingefügt.
+13a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-15 SRL Nr. 150
+14 Gemäss Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 368), wurde Absatz 2 neu gefasst und Absatz 4 eingefügt.
+
+14a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 15 SRL Nr. 150
 
 16 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
 
 17 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
 
-18 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+17a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+18 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+18a Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben.
+
+18b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 19 SRL Nr. 150
 
@@ -523,3 +533,8 @@ gesetz, Änderung
 | §§ 4, 23, 24, 28, 30, 31 | geändert |
 | 5. | Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | §§ 36, 37, 44 | geändert |
 | 6. | Änderung | 14. 6. 04 | K 2004 1645 | G 2004 368 | § 31 | geändert |
+| 7. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 4, 39, 43, 44 | geändert |
+| 8. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | §§ 24, 26 | aufgehoben |
+| §§ 4, 6, 18, 19, 21, 22, | geändert |
+
+27–31, 34, 41

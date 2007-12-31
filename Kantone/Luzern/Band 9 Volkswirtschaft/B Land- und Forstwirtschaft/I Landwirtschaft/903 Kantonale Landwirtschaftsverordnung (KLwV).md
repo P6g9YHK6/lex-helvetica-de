@@ -4,7 +4,7 @@ nr: "903"
 title: "Kantonale Landwirtschaftsverordnung"
 short: "KLwV"
 link: "https://srl.lu.ch/app/de/texts_of_law/903"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1998-11-03"
 in_force_since: "2006-08-01"
@@ -57,9 +57,9 @@ Die Dienststelle Landwirtschaft und Wald kontrolliert und korrigiert gegebenenfa
 
 ## § 4 <sup>9</sup> Datenaustausch <a id="art-4"></a>
 
-<sup>1</sup> Die Dienststelle Landwirtschaft und Wald, die Dienststelle Umwelt und Energie, die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation, die Dienststelle Steuern des Kantons <sup>9a</sup>   , die Dienststelle Statistik <sup>9b</sup>   , das Kantonale Veterinäramt und die Landwirtschaftliche Kreditkasse des Kantons Luzern haben Zugang zu den landwirtschaftlichen Betriebsdaten.
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald, die Dienststelle Umwelt und Energie, die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation, die Dienststelle Steuern des Kantons <sup>9a</sup>   , die Lustat Statistik Luzern <sup>9b</sup>   , der Veterinärdienst <sup>9c</sup>    und die Landwirtschaftliche Kreditkasse des Kantons Luzern haben Zugang zu den landwirtschaftlichen Betriebsdaten.
 
-<sup>2</sup> Die Dienststelle Landwirtschaft und Wald darf die landwirtschaftlichen Betriebsdaten den in Absatz 1 genannten Stellen bekannt geben, wenn dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist. Desgleichen darf sie die Adressen der Landwirtschaftsbetriebe den landwirtschaftlichen Bildungs- und Beratungszentren Hohenrain und Schüpfheim in elektronischer Form bekannt geben. <sup>9c</sup>
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald darf die landwirtschaftlichen Betriebsdaten den in Absatz 1 genannten Stellen bekannt geben, wenn dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist. Desgleichen darf sie die Adressen der Landwirtschaftsbetriebe den landwirtschaftlichen Bildungs- und Beratungszentren Hohenrain und Schüpfheim in elektronischer Form bekannt geben. <sup>9d</sup>
 
 <sup>3</sup> Der Datenaustausch richtet sich im Übrigen nach den massgebenden Vorschriften des Datenschutzes.
 
@@ -71,7 +71,7 @@ Zwischentitel <sup>11</sup>
 
 Ziele und Aufgaben der landwirtschaftlichen und der bäuerlich-hauswirtschaftlichen Beratung richten sich nach der Verordnung über die landwirtschaftliche und die bäuerlich-hauswirtschaftliche Beratung vom 26. November 2003 <sup>13</sup>   .
 
-## § 6 <sup>14</sup> Zuständigkeit und Koordination <a id="art-6"></a>
+## § 6 <sup>14</sup> <a id="art-6"></a>
 
 <sup>1</sup> Soweit der Vollzug nicht durch Gesetz oder Verordnung des Bundes oder des Kantons andern Organen übertragen ist, sind für die landwirtschaftliche und die bäuerlich-hauswirtschaftliche Beratung die landwirtschaftlichen Bildungs- und Beratungszentren zuständig.
 
@@ -113,7 +113,7 @@ Zwischentitel <sup>37</sup>
 
 ## § 29 <sup>39a</sup> <a id="art-29"></a>
 
-## § 30 <sup>40</sup> <a id="art-30"></a>
+§ 30 <sup>40</sup>
 
 IV. Strukturverbesserungen
 
@@ -141,7 +141,7 @@ c.    Richtlinien für die Bauabrechnungen zu erlassen und die Abrechnungen zu k
 
 d.   Weisungen für die Rechnungsführung von Genossenschaften zu erteilen,
 
-e.    die Einreihung der Güterstrassen durch den Gemeinderat gemäss Strassengesetz <sup>41</sup>    zuhanden des Regierungsrates zu prüfen,
+e.    die Einreihung der Güterstrassen durch die Gemeinde gemäss Strassengesetz <sup>41</sup>    zuhanden des Regierungsrates zu prüfen, <sup>41a</sup>
 
 f.    den Güterstrassenunterhalt gemäss Strassengesetz durch die Strassengenossenschaften zu koordinieren.
 
@@ -149,17 +149,17 @@ f.    den Güterstrassenunterhalt gemäss Strassengesetz durch die Strassengenos
 
 ## § 34 <sup>42</sup> <a id="art-34"></a>
 
-## § 35 Gemeinderat <a id="art-35"></a>
+## § 35 <sup>42a</sup> Gemeinde <a id="art-35"></a>
 
-<sup>1</sup> Der Gemeinderat hat
+<sup>1</sup> Die Gemeinde hat
 
-a.    auf Gesuch hin die Konstituierung von Genossenschaften für die Durchführung gemeinschaftlicher Massnahmen und Werke und die Beschlussfassung über gemeinschaftliche Massnahmen und Werke zu veranlassen und durchzuführen,
+a.    auf Gesuch hin die Konstituierung von Genossenschaften für die Durchführung gemeinschaftlicher Massnahmen und Werke und die Beschlussfassung über gemeinschaftliche Massnahmen und Werke zu veranlassen und zu leiten, b.   Gesuche um Unterstützung von Strukturverbesserungen zu prüfen und an die Dienststelle Landwirtschaft und Wald weiterzuleiten,
 
-b.   die Gemeindebeiträge an Strukturverbesserungen festzulegen oder durch die Gemeindeversammlung festlegen zu lassen,
+c.    ihren Beitrag an Strukturverbesserungen festzulegen,
 
-c.    den Unterhalt der Massnahmen und Werke zu kontrollieren, d.   Gesuche für Bauten und Anlagen im Beizugsgebiet von Strukturverbesserungen an die Dienststelle Landwirtschaft und Wald zu melden.
+d.   den Unterhalt der Massnahmen und Werke zu beaufsichtigen.
 
-<sup>2</sup> Weitere Aufgaben des Gemeinderates sind in den folgenden Bestimmungen festgehalten.
+<sup>2</sup> Weitere Aufgaben der Gemeinde sind in den folgenden Bestimmungen festgehalten.
 
 ## § 36 Güterzusammenlegungskommission <a id="art-36"></a>
 
@@ -187,13 +187,13 @@ a. Allgemeine Bestimmungen
 
 Massnahmen und Werke werden gemeinschaftlich oder, sofern ihre Art es zulässt, durch Einzelpersonen durchgeführt.
 
-## § 40 Grundsatz <a id="art-40"></a>
+## § 40 <sup>42b</sup> Grundsatz <a id="art-40"></a>
 
-Die Unterstützung von Strukturverbesserungen durch den Kanton richtet sich nach den übergeordneten Zielen der Agrarpolitik sowie nach der Dringlichkeit, den verfügbaren Mitteln, dem Zeitpunkt der Gesuchstellung und der Koordinationsmöglichkeit mit anderen Massnahmen und Werken. Der Regierungsrat erlässt Richtlinien. Der Gemeinderat ist anzuhören.
+Die Unterstützung von Strukturverbesserungen durch den Kanton richtet sich nach den übergeordneten Zielen der Agrarpolitik sowie nach der Dringlichkeit, den verfügbaren Mitteln, dem Zeitpunkt der Gesuchstellung und der Koordinationsmöglichkeit mit anderen Massnahmen und Werken. Der Regierungsrat erlässt Richtlinien. Die Gemeinde ist anzuhören.
 
-## § 41 Interkommunale Massnahmen und Werke <a id="art-41"></a>
+## § 41 <sup>42c</sup> Interkommunale Massnahmen und Werke <a id="art-41"></a>
 
-Erstrecken sich Massnahmen und Werke auf das Gebiet mehrerer Gemeinden, so bezeichnet der Regierungsrat einen Gemeinderat der beteiligten Gemeinden als zuständig. Der Regierungsrat hat die betroffenen Gemeinderäte vor seinem Entscheid anzuhören.
+Erstrecken sich Massnahmen und Werke auf das Gebiet mehrerer Gemeinden, so bezeichnet der Regierungsrat eine der beteiligten Gemeinden als zuständig. Der Regierungsrat hat die betroffenen Gemeinden vor seinem Entscheid anzuhören.
 
 ## § 42 Projektierungsaufträge <a id="art-42"></a>
 
@@ -213,15 +213,11 @@ Erstrecken sich Massnahmen und Werke auf das Gebiet mehrerer Gemeinden, so bezei
 
 <sup>3</sup> Die weiteren erforderlichen Bewilligungen der zuständigen Behörden für die Massnahmen und Werke bleiben vorbehalten.
 
-## § 44 Vergabe von Arbeiten <a id="art-44"></a>
+## § 44 <sup>42d</sup> Vergabe von Arbeiten <a id="art-44"></a>
 
-<sup>1</sup> Arbeiten und Lieferungen sind an die Anbieterinnen oder Anbieter mit dem wirtschaftlich günstigsten Angebot zu vergeben, bei denen Gewähr für fachgerechte Ausführung besteht.
+<sup>1</sup> Für die Vergabe von Arbeiten durch öffentlich-rechtliche Genossenschaften gelten die Bestimmungen des Beschaffungsrechts.
 
-<sup>2</sup> Für die Vergabe durch öffentlich-rechtliche Genossenschaften gelten die Bestimmungen des Submissionsrechts.
-
-<sup>3</sup> Kleinere Bauarbeiten dürfen zur Ausführung an die Gesuchstellerin oder an den Gesuchsteller vergeben werden, sofern Gewähr für fachgerechte Arbeit besteht. Es dürfen dafür nicht höhere Entschädigungen berechnet werden, als an eine Unternehmerin oder einen Unternehmer nach Abzug eines Unternehmergewinns und der allgemeinen Unkosten zu leisten wären.
-
-<sup>4</sup> Vergaben und Verträge zwischen der Bauherrschaft und der Unternehmerin oder dem Unternehmer im Betrag von über 10000 Franken bedürfen der Genehmigung der Dienststelle Landwirtschaft und Wald. Ausgenommen sind Arbeiten für den betrieblichen Unterhalt.
+<sup>2</sup> Vergaben und Werkverträge bedürfen der Genehmigung der Dienststelle Landwirtschaft und Wald. Ausgenommen sind Arbeiten für den betrieblichen Unterhalt.
 
 ## § 45 Baubeginn <a id="art-45"></a>
 
@@ -281,55 +277,41 @@ c.    Korporations- und Einwohnergemeinden, welche Aufgaben und Funktionen von G
 
 <sup>3</sup> Im Übrigen gelten die im Staatsbeitragsgesetz für Finanzhilfen festgelegten Voraussetzungen.
 
-## § 50 Beitragsgesuche <a id="art-50"></a>
+## § 50 <sup>45a</sup> Beitragsgesuche <a id="art-50"></a>
 
-Gesuche um Unterstützung von Strukturverbesserungen sind beim Gemeinderat einzureichen, welcher das Gesuch der Dienststelle Landwirtschaft und Wald zusammen mit seiner Stellungnahme weiterleitet.
+<sup>1</sup> Gesuche um Unterstützung von Strukturverbesserungen sind der Gemeinde einzureichen.
 
-## § 51 Höchstansätze <a id="art-51"></a>
+<sup>2</sup> Die Gemeinde prüft das Vorhaben, sichert ihren Anteil gemäss § 38 des Kantonalen Landwirtschaftsgesetzes zu und leitet das Gesuch zum Entscheid der Dienststelle Landwirtschaft und Wald weiter.
 
-<sup>1</sup> Der Kanton kann an Bodenverbesserungen Beiträge bis zu folgenden Höchstansätzen gewähren:
+## § 51 <sup>46</sup> Höchstansätze <a id="art-51"></a>
+
+<sup>1</sup> Der Kanton kann an Strukturverbesserungen Beiträge bis zu folgenden Höchstansätzen gewähren:
 
 a.    an Güterzusammenlegungen und Gesamtmeliorationen im Talgebiet 35 Prozent, im Berggebiet und an Werke mit besonderen Leistungen im öffentlichen Interesse 40 Prozent,
 
-b.   an Entwässerungen von Kulturland, Bachverbauungen und Rekultivierungen im Talgebiet 20 Prozent und im Berggebiet 30 Prozent,
+b.   an Entwässerungen von Kulturland, Bachverbauungen und Rekultivierungen im Talgebiet 20 Prozent, im Berggebiet 30 Prozent, c.    an Massnahmen zur Verhinderung und Behebung von Verwüstungen oder von Gefährdungen des Kulturlandes und landwirtschaftlicher Bauten und Anlagen durch Naturereignisse sowie an Massnahmen zur Verhinderung von Erosion im Talgebiet 20 Prozent, im Berggebiet 30 Prozent,
 
-c.    an Massnahmen zur Verhinderung und Behebung von Verwüstungen oder von Gefährdungen des Kulturlandes und landwirtschaftlicher Bauten und Anlagen durch Naturereignisse sowie an Massnahmen zur Verhinderung von Erosion im Talgebiet 20 Prozent, im Berggebiet 30 Prozent.
+d.   an den Bau, die Erneuerung und den baulichen Unterhalt von Güterstrassen im Talgebiet 30 Prozent, in der Hügelzone 35 Prozent und im Berggebiet 40 Prozent,
 
-<sup>2</sup> Der Kanton kann an Erschliessungen Beiträge bis zu folgenden Höchstansätzen gewähren:
+e.    an Wasserversorgungen in der Hügelzone und im Berggebiet 30 Prozent,
 
-a.    an den Bau, die Erneuerung und den baulichen Unterhalt von Güterstrassen im Talgebiet 30 Prozent, in der voralpinen Hügelzone 35 Prozent und im Berggebiet 40 Prozent,
+f.    an Elektrizitätsversorgungen im Berggebiet 20 Prozent,
 
-b.   an Seilbahnen 30 Prozent,
+g.    an Seilbahnen 30 Prozent.
 
-c.    an Wasserversorgungen im Berggebiet 30 Prozent,
+<sup>2</sup> Leistet der Bund keine Finanzhilfen an die Strukturverbesserungen, können die Beitragssätze gemäss Absatz 1 um bis zu 15 Prozentpunkte erhöht werden.
 
-d.   an Elektrizitätsversorgungen im Berggebiet 22 Prozent.
+## § 52 <sup>46a</sup> Beitragsbemessung <a id="art-52"></a>
 
-<sup>3</sup> Der Kanton kann an landwirtschaftliche Hochbauten von Betrieben mit ausgeglichener Nährstoffbilanz Beiträge bis zu folgenden Höchstansätzen gewähren:
-
-a.    an Aus- und Neusiedlungen 20 Prozent,
-
-b.   an bauliche Massnahmen zur rationelleren Bewirtschaftung von landwirtschaftlichen Betrieben in der voralpinen Hügelzone und im Berggebiet 28 Prozent,
-
-c.    an Umbauten zur Erfüllung neuer Tier- und Gewässerschutzvorschriften in der voralpinen Hügelzone und im Berggebiet 20 Prozent,
-
-d.   an Alpgebäude 28 Prozent.
-
-<sup>4</sup> Die Beiträge an Wohnbauten richten sich nach der Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten vom 7. November 1983 <sup>46</sup>   .
-
-## § 52 Beitragsbemessung <a id="art-52"></a>
-
-Bei der Festsetzung der Beiträge ist auf die Notwendigkeit, die Zweckmässigkeit und auf die baulichen Schwierigkeiten der Massnahmen und Werke, auf die Ziele der Landwirtschaftspolitik und des Landschaftsschutzes, auf bereits erhaltene Leistungen, auf die finanzielle Lage der Gesuchstellerin oder des Gesuchstellers sowie auf die verfügbaren Mittel des Kantons Rücksicht zu nehmen.
+Bei der Festsetzung der Beiträge ist auf die Notwendigkeit, die Zweckmässigkeit und auf die baulichen Schwierigkeiten der Massnahmen und Werke, auf die Ziele der Landwirtschaftspolitik und des Landschaftsschutzes, auf die finanzielle Lage der Gesuchstellerin oder des Gesuchstellers sowie auf die verfügbaren Mittel des Kantons Rücksicht zu nehmen.
 
 ## § 53 Beitragsberechtigte Kosten <a id="art-53"></a>
 
 Die Beitragsberechtigung der Kosten richtet sich nach den entsprechenden Bestimmungen des Bundesrechts.
 
-c. Beiträge der Gemeinden
+Zwischentitel <sup>46b</sup>
 
-## § 54 Beitragspflicht und Beitragshöhe <a id="art-54"></a>
-
-Die Einwohnergemeinden haben an Bodenverbesserungen, Erschliessungen und landwirtschaftliche Hochbauten einen Mindestbeitrag von einem Drittel des kantonalen Beitrags zu leisten.
+## § 54 <sup>46c</sup> <a id="art-54"></a>
 
 ## § 55 Betrieblicher Unterhalt von Güterstrassen <a id="art-55"></a>
 
@@ -347,21 +329,21 @@ d. Rückforderung von Beiträgen
 
 <sup>1</sup> Wenn die Voraussetzungen für die Rückforderung von Bundes- und Kantonsbeiträgen erfüllt sind, kann die Einwohnergemeinde auch die Gemeindebeiträge zurückfordern.
 
-<sup>2</sup> Die Dienststelle Landwirtschaft und Wald setzt den betroffenen Gemeinderat von der Rückforderung von Bundes- und Kantonsbeiträgen in Kenntnis.
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald setzt die betroffene Gemeinde von der Rückforderung von Bundes- und Kantonsbeiträgen in Kenntnis. <sup>46d</sup>
 
-<sup>3.</sup> Durchführung gemeinschaftlicher Massnahmen und Werke
+3\. Durchführung gemeinschaftlicher Massnahmen und Werke
 
-## § 58 Beizugsgebiet <a id="art-58"></a>
+## § 58 <sup>46e</sup> Beizugsgebiet <a id="art-58"></a>
 
-<sup>1</sup> Verlangen ein oder mehrere Grundeigentümerinnen und -eigentümer die Durchführung gemeinschaftlicher Massnahmen und Werke und sind sie hiefür auf eine zwangsweise Beteiligung weiterer Grundeigentümerinnen und -eigentümer angewiesen, so haben sie beim Gemeinderat zuhanden der Dienststelle Landwirtschaft und Wald ein Gesuch einzureichen.
+<sup>1</sup> Verlangen ein oder mehrere Grundeigentümerinnen und -eigentümer die Durchführung gemeinschaftlicher Massnahmen und Werke und sind sie hiefür auf eine zwangsweise Beteiligung weiterer Grundeigentümerinnen und -eigentümer angewiesen, so haben sie bei der Gemeinde ein Gesuch um Festlegung des Beizugsgebietes einzureichen.
 
-<sup>2</sup> Die Dienststelle Landwirtschaft und Wald bestimmt das Beizugsgebiet und teilt ihren Entscheid den betroffenen Grundeigentümerinnen und -eigentümern mit.
+<sup>2</sup> Die Gemeinde prüft das Gesuch und leitet es mit ihrem Antrag der Dienststelle Landwirtschaft und Wald weiter.
 
-<sup>3</sup> Während der Durchführung kann die Dienststelle Landwirtschaft und Wald von Amtes wegen oder auf Gesuch hin das Beizugsgebiet neu bestimmen. Die Änderung ist den betroffenen Grundeigentümerinnen und -eigentümern mittels Entscheid mitzuteilen.
+<sup>3</sup> Die Dienststelle Landwirtschaft und Wald entscheidet über das Beizugsgebiet. Sie kann darüber bei geänderten Verhältnissen auch während der Durchführung der gemeinschaftlichen Massnahmen und Werke von Amtes wegen oder auf Gesuch hin neu entscheiden.
 
 ## § 59 Beschlussfassung <a id="art-59"></a>
 
-<sup>1</sup> Der zuständige Gemeinderat hat die Grundeigentümerinnen und -eigentümer des Beizugsgebietes mindestens zehn Tage im Voraus mit eingeschriebenem Brief zu einer Versammlung für die Beschlussfassung über die Durchführung gemeinschaftlicher Massnahmen und Werke einzuladen. Der Termin ist mit der Dienststelle Landwirtschaft und Wald abzusprechen.
+<sup>1</sup> Die zuständige Gemeinde hat die Grundeigentümerinnen und -eigentümer des Beizugsgebietes mindestens zehn Tage im Voraus mit eingeschriebenem Brief zu einer Versammlung für die Beschlussfassung über die Durchführung gemeinschaftlicher Massnahmen und Werke einzuladen. Der Termin ist mit der Dienststelle Landwirtschaft und Wald abzusprechen. <sup>46f</sup>
 
 <sup>2</sup> In der Einladung ist darauf hinzuweisen, dass
 
@@ -373,25 +355,25 @@ c.    eine Vertretung nur für eine einzige Grundeigentümerin oder einen einzig
 
 d.   Grundeigentümerinnen und -eigentümer, die an der Beschlussfassung nicht mitwirken, als zustimmend gelten.
 
-<sup>3</sup> Ein Mitglied des Gemeinderates leitet die Versammlung, die Gemeindeschreiberin oder der Gemeindeschreiber führt das Protokoll sowie ein Abstimmungsverbal.
+<sup>3</sup> Die Gemeinde leitet die Versammlung. Sie führt das Protokoll und ein Abstimmungsverbal. <sup>46f</sup>
 
 <sup>4</sup> Vor der Beschlussfassung sind die Grundeigentümerinnen und -eigentümer über die Massnahmen und Werke und deren Kosten sowie über die voraussichtlichen Kostenanteile zu orientieren.
 
 <sup>5</sup> Abgestimmt wird unter Namensaufruf. Nichtmitwirkung an der Beschlussfassung wird im Abstimmungsverbal als Zustimmung eingetragen. Im Abstimmungsverbal ist zudem für jede Grundeigentümerin und jeden Grundeigentümer die Grundstücksfläche im Beizugsgebiet einzutragen.
 
-<sup>6</sup> Besteht bereits eine Genossenschaft gemäss § 60 dieser Verordnung, kann der Gemeinderat die Einladung zur Versammlung, die Versammlungsleitung, die Protokollführung und die Führung des Abstimmungsverbals deren Genossenschaftsorganen übertragen.
+<sup>6</sup> Besteht bereits eine Genossenschaft gemäss § 60 dieser Verordnung, kann die Gemeinde die Einladung zur Versammlung, die Versammlungsleitung, die Protokollführung und die Führung des Abstimmungsverbals deren Genossenschaftsorganen übertragen. <sup>46f</sup>
 
 ## § 60 Konstituierung der Genossenschaft <a id="art-60"></a>
 
-<sup>1</sup> Ist die Massnahme oder das Werk beschlossen, hat der Gemeinderat die betroffenen Grundeigentümerinnen und -eigentümer zur Konstituierung der Genossenschaft gemäss den §§ 17 ff. EGZGB einzuladen. Bis die Genossenschaft sich konstituiert hat, trifft der Gemeinderat die zur Erfüllung des Genossenschaftszweckes erforderlichen Massnahmen. <sup>47</sup>
+<sup>1</sup> Ist die Massnahme oder das Werk beschlossen, hat die Gemeinde die betroffenen Grundeigentümerinnen und -eigentümer zur Konstituierung der Genossenschaft gemäss den §§ 17 ff. EGZGB einzuladen. Bis die Genossenschaft sich konstituiert hat, trifft die Gemeinde die zur Erfüllung des Genossenschaftszweckes erforderlichen Massnahmen. <sup>47</sup>
 
 <sup>2</sup> Die Einladung und die Durchführung der Versammlung richten sich nach § 59 Absätze 1 und 2 a–c dieser Verordnung. Die Genossenschaftsstatuten werden mit Zustimmung der Mehrheit der anwesenden Genossenschafterinnen und Genossenschafter beschlossen.
 
 <sup>3</sup> In den Statuten sind die Rechte und Pflichten der Mitglieder, die Organisation, die Aufgaben und Befugnisse der Organe, die Finanzierung, die Rechnungsführung und der Unterhalt der Massnahmen und Werke zu regeln. Das Bau-, Umwelt- und Wirtschaftsdepartement erlässt Musterstatuten.
 
-## § 61 Zusammenlegung der Versammlungen <a id="art-61"></a>
+## § 61 <sup>47a</sup> Zusammenlegung der Versammlungen <a id="art-61"></a>
 
-Der Gemeinderat kann die Versammlungen zur Beschlussfassung und zur Konstituierung zusammenlegen.
+Die Gemeinde kann die Versammlungen zur Beschlussfassung und zur Konstituierung zusammenlegen.
 
 ## § 62 Beitragsraten <a id="art-62"></a>
 
@@ -443,9 +425,9 @@ Güterzusammenlegungen bezwecken die bessere Einteilung der Bewirtschaftungsflä
 
 <sup>2</sup> Der oder die Beauftragte steht unter der Aufsicht des Grundbuchinspektorates.
 
-## § 70 Planauflagen <a id="art-70"></a>
+## § 70 <sup>48a</sup> Planauflagen <a id="art-70"></a>
 
-Die vorgeschriebenen Planauflagen werden in einem vom Gemeinderat bestimmten Lokal durchgeführt. Sie sind mit Angabe der Rechtsmittel im Luzerner Kantonsblatt und durch öffentlichen Anschlag bekannt zu machen.
+Die vorgeschriebenen Planauflagen werden in einem von der Gemeinde bestimmten Lokal durchgeführt. Sie sind mit Angabe der Rechtsmittel im Luzerner Kantonsblatt und durch öffentlichen Anschlag bekannt zu machen.
 
 b. Durchführung
 
@@ -467,9 +449,7 @@ a.    die landwirtschaftliche Ertragsfähigkeit des Bodens,
 
 b.   die Lage bezüglich Siedlungs- oder Betriebszentren sowie Verkehrswegen,
 
-c.    die gesetzlichen oder öffentlich-rechtlichen Nutzungsbeschränkungen und allfällige Beitragszahlungen,
-
-d.   besondere Voraussetzungen für Spezialkulturen,
+c.    die gesetzlichen oder öffentlich-rechtlichen Nutzungsbeschränkungen und allfällige Beitragszahlungen, d.   besondere Voraussetzungen für Spezialkulturen,
 
 e.    Sondernutzungsmöglichkeiten.
 
@@ -521,7 +501,9 @@ Die Grundeigentümerinnen und -eigentümer haben der technischen Leiterin oder d
 
 a.    Fläche und Wert im alten Bestand,
 
-b.   Abzug für allgemeine Anlagen, c.    Wertanspruch,
+b.   Abzug für allgemeine Anlagen,
+
+c.    Wertanspruch,
 
 d.   Fläche und Wert im neuen Bestand,
 
@@ -567,19 +549,17 @@ Nach Vollendung der Massnahmen und Werke ist der neue Bestand anhand des rechtsk
 
 <sup>5</sup> Gegen den Kostenverteiler kann innert 30 Tagen bei der Kostenverteilerkommission Einsprache und gegen den Einspracheentscheid innert 20 Tagen Verwaltungsgerichtsbeschwerde erhoben werden.
 
-<sup>6</sup> Der Vorstand der Genossenschaft besorgt das Inkasso der von den Grundeigentümerinnen und -eigentümern zu leistenden Beiträge. Bereits geleistete Zahlungen der Grundeigentümerinnen und -eigentümer sind zinslos anzurechnen.
+<sup>6</sup> Der Vorstand der Genossenschaft besorgt das Inkasso der von den Grundeigentümerinnen und - eigentümern zu leistenden Beiträge. Bereits geleistete Zahlungen der Grundeigentümerinnen und - eigentümer sind zinslos anzurechnen.
 
 <sup>5.</sup> Anordnung von Strukturverbesserungen
 
-## § 84 <a id="art-84"></a>
+## § 84 <sup>49a</sup> <a id="art-84"></a>
 
-<sup>1</sup> Der Regierungsrat kann nach Anhören des Gemeinderates Güterzusammenlegungen anordnen, wenn diese wegen Strassenbauten, Gewässerkorrektionen oder anderer Massnahmen und Werke, die im öffentlichen Interesse liegen, notwendig sind und sich die Grundeigentümerinnen und -eigentümer darüber nicht einigen können.
+<sup>1</sup> Der Regierungsrat kann nach Anhören der Gemeinde Güterzusammenlegungen anordnen, wenn diese wegen Strassenbauten, Gewässerkorrektionen oder anderer Massnahmen und Werke, die im öffentlichen Interesse liegen, notwendig sind und sich die Grundeigentümerinnen und -eigentümer darüber nicht einigen können.
 
-<sup>2</sup> Kommt nach einer verfügten Zusammenlegung die Konstituierung der Genossenschaft nicht zustande, erlässt der Regierungsrat provisorische Statuten und betraut den Gemeinderat mit der Führung der Geschäfte der Genossenschaft bis zu deren ordnungsgemässer Konstituierung.
+<sup>2</sup> Kommt nach einer verfügten Zusammenlegung die Konstituierung der Genossenschaft nicht zustande, erlässt das Bau-, Umwelt- und Wirtschaftsdepartement provisorische Statuten und betraut die Gemeinde mit der Führung der Geschäfte der Genossenschaft bis zu deren ordnungsgemässer Konstituierung.
 
 <sup>3</sup> Die Kosten der Güterzusammenlegung gehen zulasten der Rechnung der Massnahmen und Werke, welche die Güterzusammenlegung verursacht haben.
-
-<sup>6.</sup> Forstverbesserungen
 
 ## § 85 Rechtsverweis <a id="art-85"></a>
 
@@ -603,7 +583,7 @@ Waldzusammenlegungen bezwecken die Stärkung der Waldfunktionen, insbesondere de
 
 <sup>1</sup> Bei der Bonitierung des Waldbodens ist nur dessen Ertragsfähigkeit bezüglich standortgerechter Bestockungen zu berücksichtigen.
 
-<sup>2</sup> Die Dienststelle Landwirtschaft und Wald <sup>51</sup>    erlässt Weisungen für die Bonitierung.
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald <sup>51</sup> erlässt Weisungen für die Bonitierung.
 
 ## § 89 Planauflage über den alten Bestand <a id="art-89"></a>
 
@@ -613,9 +593,7 @@ Für Waldboden genügt die Auflage der Bonitätspläne anstelle der Bonitätswer
 
 <sup>1</sup> Nach dem Bau der mit Lastwagen befahrbaren Strassen wird der Bestand bewertet. Die Bewertung des Waldbestandes gliedert sich in
 
-a.    Ermittlung des Holzwertes durch Vollkluppierung der Bäume,
-
-b.   flächenweise Abschätzung des Jungbestandes.
+a.    Ermittlung des Holzwertes durch Vollkluppierung der Bäume, b.   flächenweise Abschätzung des Jungbestandes.
 
 <sup>2</sup> Der Holzwert kann bei ertragsarmem Wald pauschal ermittelt werden.
 
@@ -649,9 +627,7 @@ Begehren für weitere bauliche Massnahmen, die für die Nutzung des Waldes erfor
 
 a.    Grundstücke, die der Zusammenlegung unterworfen werden sollen,
 
-b.   Mutationsplan der Nachführungsgeometerin oder des Nachführungsgeometers mit den alten und den neuen Eigentumsgrenzen,
-
-c.    Bereinigung der dinglichen sowie der vorgemerkten und der angemerkten Rechte,
+b.   Mutationsplan der Nachführungsgeometerin oder des Nachführungsgeometers mit den alten und den neuen Eigentumsgrenzen, c.    Bereinigung der dinglichen sowie der vorgemerkten und der angemerkten Rechte,
 
 d.   Abgeltung allfälliger Mehr- und Minderzuteilungen,
 
@@ -667,7 +643,7 @@ f.    Anmeldung des neuen Bestandes im Grundbuch.
 
 ## § 96 <sup>54</sup> Verwaltungsbeschwerde <a id="art-96"></a>
 
-Unter Vorbehalt abweichender Regelungen richtet sich der Rechtsschutz gegen die Entscheide der Gemeinderäte, der Kommissionen und der Genossenschaften nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege <sup>55</sup>   .
+Unter Vorbehalt abweichender Regelungen richtet sich der Rechtsschutz gegen die Entscheide der Gemeinden, der Kommissionen und der Genossenschaften nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege <sup>55</sup>   .
 
 V. Agrarkredite
 
@@ -721,9 +697,11 @@ Zwischentitel <sup>58</sup>
 
 §§ 103–107 <sup>58</sup>
 
-## § 108 Anmerkung im Grundbuch <a id="art-108"></a>
+2\. Bäuerliches Bodenrecht
 
-Erstreckt sich ein landwirtschaftliches Grundstück oder Gewerbe über das Gebiet mehrerer Gemeinden, ist jener Gemeinderat, in dessen Gemeindegebiet der wertvollere Teil des landwirtschaftlichen Gewerbes oder Grundstücks liegt, zuständig, beim Grundbuch die Anmerkung nach Artikel 86 des Bundesgesetzes über das bäuerliche Bodenrecht <sup>59</sup>    zu verlangen.
+## § 108 <sup>58a</sup> Anmerkung im Grundbuch <a id="art-108"></a>
+
+Erstreckt sich ein landwirtschaftliches Grundstück oder Gewerbe über das Gebiet mehrerer Gemeinden, ist die Gemeinde, in deren Gebiet der wertvollere Teil des landwirtschaftlichen Gewerbes oder Grundstücks liegt, zuständig, beim Grundbuch die Anmerkung nach Artikel 86 des Bundesgesetzes über das bäuerliche Bodenrecht <sup>59</sup>    zu verlangen.
 
 ## § 109 Entwicklung der Verkaufspreise <a id="art-109"></a>
 
@@ -809,13 +787,7 @@ VIII. Tierproduktion
 
 <sup>1</sup> Die Dienststelle Landwirtschaft und Wald erfüllt alle Aufgaben im Bereich der Tierzucht, welche nicht durch Gesetz oder Verordnung des Bundes oder des Kantons andern Organen übertragen sind.
 
-<sup>2</sup> Sie hat insbesondere
-
-a.    die Interessen des Kantons gegenüber den Bundesbehörden, den Zuchtorganisationen, den Berufsverbänden und den Viehabsatzorganisationen zu vertreten,
-
-b.   die Rechnung und die Tätigkeiten der Tierzuchtorganisationen in Bezug auf die Verwendung der Beiträge von Bund und Kanton zu kontrollieren,
-
-c.    die Beratung zusammen mit den Beratungsdiensten nach den Richtlinien des Bundes sicherzustellen.
+Absatz 2 <sup>65a</sup>
 
 ## § 122 <sup>66</sup> <a id="art-122"></a>
 
@@ -825,29 +797,11 @@ c.    die Beratung zusammen mit den Beratungsdiensten nach den Richtlinien des B
 
 <sup>1</sup> Die Züchterinnen und Züchter schliessen sich als Zuchtgenossenschaften zusammen. Die Zuchtgenossenschaften sind Genossenschaften des öffentlichen Rechts gemäss den §§ 17 ff. EGZGB. <sup>68</sup>
 
-<sup>2</sup> Die Genossenschaftsstatuten werden durch den Regierungsrat genehmigt, wenn sie Gewähr bieten für die Erfüllung der den Zuchtgenossenschaften übertragenen Aufgaben und vorsehen, dass alle Tierhalterinnen und Tierhalter sowie Züchterinnen und Züchter, welche die statutarischen Voraussetzungen erfüllen, auf Gesuch hin als Mitglied der Zuchtgenossenschaften aufgenommen werden. Ein Ausschluss ist nur aus wichtigen Gründen zulässig.
+<sup>2</sup> Die Genossenschaftsstatuten werden durch das Bau-, Umwelt- und Wirtschaftsdepartement genehmigt, wenn sie Gewähr bieten für die Erfüllung der den Zuchtgenossenschaften übertragenen Aufgaben und vorsehen, dass alle Tierhalterinnen und Tierhalter sowie Züchterinnen und Züchter, welche die statutarischen Voraussetzungen erfüllen, auf Gesuch hin als Mitglied der Zuchtgenossenschaften aufgenommen werden. Ein Ausschluss ist nur aus wichtigen Gründen zulässig. <sup>68a</sup>
 
-<sup>2.</sup> Förderungsmassnahmen
+2\. Förderungsmassnahmen
 
-## § 125 Förderungsmassnahmen des Kantons <a id="art-125"></a>
-
-<sup>1</sup> Der Kanton fördert die Zucht von Rindern, Schweinen, Pferden, Ponys, Eseln, Schafen und Ziegen sowie von weiteren Nutztieren mit einer gewissen wirtschaftlichen Bedeutung.
-
-<sup>2</sup> Er kann im Rahmen der verfügbaren Mittel folgende Leistungen erbringen:
-
-a.    Auslösung von Finanzhilfen des Bundes im Bereich der Tierzucht,
-
-b.   Finanzhilfen an Programme zur Förderung von Leistung, Gesunderhaltung, Sanierung und Qualität sowie an Programme zur Erhaltung der genetischen Vielfalt und der angestammten Rassen,
-
-c.    Finanzhilfen an schweizerische, kantonale und örtliche Zuchtorganisationen,
-
-d.   Finanzhilfen an die Organisation von kantonalen, regionalen und lokalen Ausstellungen und Prämierungen von Zuchttieren.
-
-## § 126 Förderungsmassnahmen der Gemeinden <a id="art-126"></a>
-
-<sup>1</sup> Die Gemeinden leisten an die örtlichen Zuchtgenossenschaften einen Beitrag pro ausgewiesenes Herdebuchtier. Das Bau-, Umwelt- und Wirtschaftsdepartement erlässt nach Anhören der Gemeinden entsprechende Richtlinien.
-
-<sup>2</sup> Die Gemeinden, in denen Vieh- und Pferdeausstellungen stattfinden, stellen auf ihre Kosten einen geeigneten Schauplatz zur Verfügung.
+§§ 125 <sup>und</sup> 126 <sup>68b</sup>
 
 ## § 127 Förderung arbeitsteiliger Produktion <a id="art-127"></a>
 
@@ -891,9 +845,7 @@ b.   schreibt jährlich die Ertragsbegrenzung für Trauben vor, die zur Herstell
 
 c.    organisiert und überwacht die amtliche Weinlesekontrolle,
 
-d.   behandelt Gesuche um Pflanzbewilligungen,
-
-e.    führt einen Rebbaukataster und ein Reblagenverzeichnis.
+d.   behandelt Gesuche um Pflanzbewilligungen, e.    führt einen Rebbaukataster und ein Reblagenverzeichnis.
 
 ## § 133 <sup>75a</sup> Wein mit kontrollierter Ursprungsbezeichnung <a id="art-133"></a>
 
@@ -907,7 +859,9 @@ Die Dienststelle Landwirtschaft und Wald
 
 a.    überwacht laufend die Kulturen und meldet das Auftreten und die Verbreitung von gemeingefährlichen Krankheiten und Schädlingen an die zuständigen Forschungsanstalten des Bundes,
 
-b.   überwacht die Massnahmen zum Schutz der Kulturen vor gemeingefährlichen Krankheiten und Schädlingen, c.    fördert die Entwicklung, Verbreitung und Anwendung von Erkenntnissen des umweltfreundlichen, integrierten und biologischen Pflanzenschutzes,
+b.   überwacht die Massnahmen zum Schutz der Kulturen vor gemeingefährlichen Krankheiten und Schädlingen,
+
+c.    fördert die Entwicklung, Verbreitung und Anwendung von Erkenntnissen des umweltfreundlichen, integrierten und biologischen Pflanzenschutzes,
 
 d.   klärt die Produzenten und weitere interessierte Kreise nach den Richtlinien der zuständigen Forschungsanstalten laufend über das Auftreten und die praktische Bedeutung gemeingefährlicher Schädlinge und Pflanzenkrankheiten auf und sorgt durch Auskünfte, Demonstrationen und Kurse dafür, dass die in Frage kommenden Schutz- und Bekämpfungsmassnahmen fach- und zeitgerecht durchgeführt werden,
 
@@ -965,9 +919,7 @@ b.   Veranstaltungen und landwirtschaftliche Ausstellungen von regionaler und ü
 
 c.    Massnahmen zur Einsparung von Energie und zur Produktion von Alternativenergien in der Landwirtschaft gemäss § 86 des Kantonalen Landwirtschaftsgesetzes,
 
-d.   Selbsthilfe- und Sozialmassnahmen gemäss § 90 des Kantonalen Landwirtschaftsgesetzes,
-
-e.    Tätigkeiten zur Erhaltung und Fortentwicklung der bäuerlichen Kultur gemäss § 92 des Kantonalen Landwirtschaftsgesetzes.
+d.   Selbsthilfe- und Sozialmassnahmen gemäss § 90 des Kantonalen Landwirtschaftsgesetzes, e.    Tätigkeiten zur Erhaltung und Fortentwicklung der bäuerlichen Kultur gemäss § 92 des Kantonalen Landwirtschaftsgesetzes.
 
 XI. Schlussbestimmungen
 
@@ -983,7 +935,9 @@ a.    Verordnung über die landwirtschaftliche Ausbildung und Beratung vom 16. O
 
 b.   Vollzugsverordnung zum Bundesgesetz über das bäuerliche Bodenrecht vom 16. November 1993 <sup>86</sup>   ,
 
-c.    Vollzugsverordnung zum Bundesgesetz über die landwirtschaftliche Pacht vom 23. September 1986 <sup>87</sup>   , d.   Verordnung über die Anerkennung und Überprüfung von Betrieben, Betriebsgemeinschaften und Gemeinschaftsställen vom 22. Mai 1990 <sup>88</sup>   ,
+c.    Vollzugsverordnung zum Bundesgesetz über die landwirtschaftliche Pacht vom 23. September 1986 <sup>87</sup>   ,
+
+d.   Verordnung über die Anerkennung und Überprüfung von Betrieben, Betriebsgemeinschaften und Gemeinschaftsställen vom 22. Mai 1990 <sup>88</sup>   ,
 
 e.    Vollziehungsverordnung vom 20. Dezember 1962 zum Bundesgesetz über Investitionskredite und Betriebshilfe in der Landwirtschaft vom 23. März 1962 <sup>89</sup>   ,
 
@@ -1011,9 +965,7 @@ p.   Vollziehungsverordnung zum Bundesratsbeschluss über die Ausrichtung von Be
 
 q.   Beschluss über die Festsetzung der Bergzuschläge für die Viehversicherung vom 23. November 1959 <sup>100</sup> ,
 
-r.    Beschluss über die Unterstützung der Pferdeversicherung vom 3. Januar 1963 <sup>101</sup>   ,
-
-s.    Verordnung über den Rebbau vom 19. September 1983 <sup>102</sup>   ,
+r.    Beschluss über die Unterstützung der Pferdeversicherung vom 3. Januar 1963 <sup>101</sup>   , s.    Verordnung über den Rebbau vom 19. September 1983 <sup>102</sup>   ,
 
 t.    Beschluss über die Förderung des freiwilligen Landdienstes vom 12. Januar 1967 <sup>103</sup>   .
 
@@ -1023,7 +975,9 @@ Die Verordnung tritt am 1. Dezember 1998 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 3. November 1998
 
-Im Namen des Regierungsrates Der Schultheiss: Paul Huber
+Im Namen des Regierungsrates
+
+Der Schultheiss: Paul Huber
 
 Der Staatsschreiber: Viktor Baumeler * G 1998 375
 
@@ -1047,9 +1001,11 @@ Der Staatsschreiber: Viktor Baumeler * G 1998 375
 
 9a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 
-9b Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+9b Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt.
 
-9c Fassung gemäss Änderung vom 24. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 126).
+9c Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Veterinäramt» durch «Veterinärdienst» ersetzt.
+
+9d Fassung gemäss Änderung vom 24. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 126).
 
 10 Fassung gemäss Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
 
@@ -1057,7 +1013,7 @@ Der Staatsschreiber: Viktor Baumeler * G 1998 375
 
 12 Fassung gemäss Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
 
-13 SRL 915.1
+13 SR 915.1
 
 14 Fassung gemäss Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
 
@@ -1069,9 +1025,9 @@ Der Staatsschreiber: Viktor Baumeler * G 1998 375
 
 18 Der Zwischentitel «3. Weiterbildung und Zusatzausbildung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben.
 
-19 Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+19 Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180). 34 Fassung gemäss Änderung vom 17. Dezember 2002, in Kraft seit dem 1. Januar 2003 (G 2002 669).
 
-34 Fassung gemäss Änderung vom 17. Dezember 2002, in Kraft seit dem 1. Januar 2003 (G 2002 669). 35 Der Zwischentitel «4. Prüfungen» und § 23 wurden durch Änderung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 240), aufgehoben.
+35 Der Zwischentitel «4. Prüfungen» und § 23 wurden durch Änderung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 240), aufgehoben.
 
 35a Der Zwischentitel «5. Disziplinarordnung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben.
 
@@ -1091,7 +1047,17 @@ Der Staatsschreiber: Viktor Baumeler * G 1998 375
 
 41 SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+41a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 42 Aufgehoben durch Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76).
+
+42a Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
+
+42b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+42c Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+42d Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
 
 43 SRL Nr. 601. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -1099,13 +1065,31 @@ Der Staatsschreiber: Viktor Baumeler * G 1998 375
 
 45 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 596).
 
-46 SRL Nr. 897b
+45a Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
 
-47 Fassung gemäss Änderung vom 25. September 2001, in Kraft seit dem 1. Januar 2002 (G 2001 469).
+46 Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
+
+46a Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
+
+46b Der Zwischentitel «c. Beiträge der Gemeinden» wurde durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435), aufgehoben.
+
+46c Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
+
+46d Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+46e Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435). 46f Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+47 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+47a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 48 SRL Nr. 732. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
+48a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 49 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Umweltschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+49a Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
 
 50 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Vermessungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
 
@@ -1115,13 +1099,17 @@ Der Staatsschreiber: Viktor Baumeler * G 1998 375
 
 53 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 
-54 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 351).
+54 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 55 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-56 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254). 57 Fassung gemäss Änderung vom 17. Dezember 2002, in Kraft seit dem 1. Januar 2003 (G 2002 667).
+56 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+
+57 Fassung gemäss Änderung vom 17. Dezember 2002, in Kraft seit dem 1. Januar 2003 (G 2002 667).
 
 58 Der Zwischentitel «1. Bodenrechtskommission» und die §§ 103–107 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254), aufgehoben.
+
+58a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 59 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -1137,11 +1125,15 @@ Der Staatsschreiber: Viktor Baumeler * G 1998 375
 
 65 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 
-66 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+65a Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435). 66 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 
 67 Aufgehoben durch Änderung vom 18. Juni 1999, in Kraft seit dem 1. Juli 1999 (G 1999 207).
 
 68 Fassung gemäss Änderung vom 25. September 2001, in Kraft seit dem 1. Januar 2002 (G 2001 469).
+
+68a Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
+
+68b Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
 
 69 SRL Nr. 938
 
@@ -1169,7 +1161,9 @@ Der Staatsschreiber: Viktor Baumeler * G 1998 375
 
 80 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 
-81 SR 910.12 82 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+81 SR 910.12
+
+82 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 
 83 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 
@@ -1183,9 +1177,7 @@ Der Staatsschreiber: Viktor Baumeler * G 1998 375
 
 88 G 1990 425 (SRL Nr. 909)
 
-89 V XVI 594 (SRL Nr. 910)
-
-90 G 1982 208 (SRL Nr. 915)
+89 V XVI 594 (SRL Nr. 910) 90 G 1982 208 (SRL Nr. 915)
 
 91 V XIV 570 (SRL Nr. 916)
 
@@ -1248,8 +1240,23 @@ die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Dep
 
 milchwirtschaftlichen Fachschulen
 
-| 12.  Änderung | 24. 5. 05 | — | G 2005 126 | § 4 Titel vor § 5; §§ 6a<sup>−</sup><sup>20,</sup> | geändert |
+| 12.  Änderung | 24. 5. 05 | — | G 2005 126 | § 4 | geändert |
 |---|---|---|---|---|---|
-| 13.  Änderung | 7. 7. 06 | — | G 2006 180 |  | aufgehoben |
+|  |  |  |  | Titel vor § 5; §§ 6a<sup>−</sup><sup>20,</sup> |  |
+| 13.  Änderung | 7. 7. 06 | — | G 2006 180 | 24<sup>−</sup>29; Titel III. 2<sup>−</sup><sup>6</sup> | aufgehoben |
 
-§§ 24<sup>−</sup>29; Titel III.2<sup>−</sup><sup>6</sup> Titel nach § 4; §§ 5, 6, 133 geändert
+Titel nach § 4; §§ 5, 6, 133 geändert
+
+| 14. | Änderung | 30. 11. 07 | — | G 2007 435 | Titel vor § 54, §§ 54, | aufgehoben |
+|---|---|---|---|---|---|---|
+
+125, 126 §§ 35, 44, 50–52, 58, 84, geändert 121, 124
+
+§§ 33, 40, 41, 57, 59<sup>−</sup><sup>61,</sup>
+
+| 15. | Änderung | 11. 12. 07 | — | G 2007 445 | geändert |
+|---|---|---|---|---|---|
+
+70, 96, 108
+
+Zuständigkeit und Koordination

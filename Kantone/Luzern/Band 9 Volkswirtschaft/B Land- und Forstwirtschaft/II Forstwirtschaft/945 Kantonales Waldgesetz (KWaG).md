@@ -4,7 +4,7 @@ nr: "945"
 title: "Kantonales Waldgesetz"
 short: "KWaG"
 link: "https://srl.lu.ch/app/de/texts_of_law/945"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1999-02-01"
 in_force_since: "2004-04-01"
@@ -27,7 +27,7 @@ I. Allgemeine Bestimmungen
 
 ## § 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über den Wald (Waldgesetz, WaG) <sup>3</sup>    und das Forstwesen im Kanton Luzern.
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über den Wald (Waldgesetz, WaG) <sup>3</sup> und das Forstwesen im Kanton Luzern.
 
 <sup>2</sup> Es hat den Zweck
 
@@ -47,7 +47,7 @@ d.   die Waldwirtschaft, insbesondere die Verwendung von einheimischem Holz, zu 
 
 <sup>2</sup> Folgende Mindestkriterien müssen erfüllt sein:
 
-a.    Fläche mit Einschluss eines zweckmässigen Waldsaumes: 800 m <sup>2</sup>,
+a.    Fläche mit Einschluss eines zweckmässigen Waldsaumes: 800 m<sup>2</sup>,
 
 b.   Breite mit Einschluss eines zweckmässigen Waldsaumes: 12 m,
 
@@ -57,7 +57,9 @@ c.    Alter der Bestockung auf Einwuchsflächen: 20 Jahre.
 
 ## § 2a <sup>4</sup> Zuständigkeit <a id="art-2a"></a>
 
-Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die waldrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
+<sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die waldrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
+
+<sup>2</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat. <sup>4a</sup>
 
 II. Schutz des Waldes vor Eingriffen
 
@@ -83,13 +85,13 @@ II. Schutz des Waldes vor Eingriffen
 
 <sup>3</sup> Dieser ist dem kantonalen Fonds für Walderhaltung zuzuweisen.
 
-## § 6 <sup>8</sup> Waldfeststellung <a id="art-6"></a>
+## § 6 <sup>8</sup> <a id="art-6"></a>
 
 <sup>1</sup> Soweit das Begehren um Waldfeststellung nicht im Zusammenhang mit einem Rodungsgesuch steht, entscheidet darüber die zuständige Dienststelle.
 
-<sup>2</sup> Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz über die Raumplanung vom 22. Juni 1979 <sup>9</sup>    hat der Gemeinderat bei der zuständigen Dienststelle Waldfeststellungen in jenen Bereichen zu beantragen, in denen Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen.
+<sup>2</sup> Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz über die Raumplanung vom 22. Juni 1979 <sup>9</sup>    hat die Gemeinde bei der zuständigen Dienststelle Waldfeststellungen in jenen Bereichen zu beantragen, in denen Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen. <sup>9a</sup>
 
-<sup>2.</sup> Betreten und Befahren des Waldes
+2\. Betreten und Befahren des Waldes
 
 ## § 7 Grundsatz <a id="art-7"></a>
 
@@ -119,9 +121,7 @@ Reiten und Velofahren im Wald sind nur auf Waldstrassen, befestigten Waldwegen o
 
 a.    Land- und Alpwirtschaft,
 
-b.   Bau und Unterhalt von Werken,
-
-c.    Ausübung der Jagd und der Wildhut durch Pächterinnen oder Pächter und vereidigte Jagdaufseherinnen oder -aufseher des jeweiligen Jagdreviers.
+b.   Bau und Unterhalt von Werken, c.    Ausübung der Jagd und der Wildhut durch Pächterinnen oder Pächter und vereidigte Jagdaufseherinnen oder -aufseher des jeweiligen Jagdreviers.
 
 <sup>2</sup> Die zuständige Revierförsterin oder der zuständige Revierförster kann das Befahren von Waldstrassen überdies in begründeten Einzelfällen befristet bewilligen.
 
@@ -145,7 +145,7 @@ c.    Ausübung der Jagd und der Wildhut durch Pächterinnen oder Pächter und v
 
 <sup>1</sup> Der Abstand von Bauten und Anlagen zum Wald richtet sich nach dem Planungs- und Baugesetz vom 7. März 1989 <sup>14</sup>   .
 
-<sup>2</sup> Der Abstand von Strassen zum Wald richtet sich nach dem Strassengesetz vom 21. März 1995 <sup>15</sup>   .
+<sup>2</sup> Der Abstand von Strassen zum Wald richtet sich nach dem Strassengesetz vom 21. März 1995 <sup>15</sup> .
 
 <sup>3</sup> Neuaufforstungen haben einen Abstand von mindestens 20 m zu Bauten, Anlagen und Bauzonen einzuhalten.
 
@@ -157,7 +157,9 @@ Die zuständige Dienststelle bewilligt die Verwendung umweltgefährdender Stoffe
 
 <sup>1</sup> Im Wald ist das Ablagern von zugeführten festen und flüssigen Stoffen aller Art verboten.
 
-<sup>2</sup> Im Wald liegen gelassene Abfälle, deren Urheberin oder Urheber nicht ermittelt werden kann, sind durch die Gemeinden auf deren Kosten zu entsorgen. III. Schutz vor Naturereignissen
+<sup>2</sup> Im Wald liegen gelassene Abfälle, deren Urheberin oder Urheber nicht ermittelt werden kann, sind durch die Gemeinden auf deren Kosten zu entsorgen.
+
+III. Schutz vor Naturereignissen
 
 ## § 17 <a id="art-17"></a>
 
@@ -279,21 +281,19 @@ Der Kanton kann Vereinigungen und Organisationen von regionaler oder kantonaler 
 
 ## § 31 Grundsatz <a id="art-31"></a>
 
-<sup>1</sup> Der Kanton fördert im Rahmen der verfügbaren Kredite
+<sup>1</sup> Der Kanton fördert im Rahmen der verfügbaren Kredite vorab
 
-a.    Massnahmen zur Erhaltung des Waldes und seiner Funktionen sowie seiner Artenvielfalt,
+a.    Massnahmen, die Menschen und erhebliche Sachwerte vor Naturereignissen schützen,
 
-b.   Massnahmen zum Schutz von Menschen und erheblichen Sachwerten vor Naturereignissen,
+b.   Massnahmen, die zur Erfüllung der Schutzfunktion des Waldes notwendig sind,
 
-c.    Massnahmen zur Strukturverbesserung in der Waldwirtschaft,
+c.    Massnahmen, die zur Erhaltung und Verbesserung der biologischen Vielfalt im Wald beitragen,
 
-d.   Massnahmen zur Förderung des Absatzes von einheimischem Holz,
+d.   Massnahmen, welche die Wirtschaftlichkeit der Waldbewirtschaftung verbessern,
 
 e.    die forstliche Aus- und Weiterbildung,
 
-f.    die Grundlagenbeschaffung für die forstliche Planung,
-
-g.    die Öffentlichkeitsarbeit.
+f.    die Öffentlichkeitsarbeit. <sup>29a</sup>
 
 <sup>2</sup> Die Massnahmen müssen wirtschaftlich, fachkundig und nach den Grundsätzen des naturnahen Waldbaus ausgeführt werden.
 
@@ -301,9 +301,7 @@ g.    die Öffentlichkeitsarbeit.
 
 a.    sich die Empfängerinnen und Empfänger angemessen an den Kosten beteiligen,
 
-b.   sich die Einwohnergemeinden angemessen an den Kosten beteiligen,
-
-c.    sich der Bund an den Kosten beteiligt,
+Unterabsätze b und c<sup>29a</sup>
 
 d.   Dritte, insbesondere Nutzniesserinnen und Nutzniesser oder Schadenverursacherinnen und -verursacher, zur Mitfinanzierung herangezogen werden,
 
@@ -311,33 +309,27 @@ e.    eine dauerhafte, für die Walderhaltung günstige Regelung von Konflikten 
 
 f.    sich die Empfängerinnen und Empfänger an Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen.
 
-## § 32 Beiträge <a id="art-32"></a>
+## § 32 <sup>30</sup> Beiträge <a id="art-32"></a>
 
-<sup>1</sup> An die Kosten der in den Artikeln 36–39 des Waldgesetzes genannten Massnahmen kann der Kanton Beiträge von 10–50 Prozent leisten.
+<sup>1</sup> An die Kosten der Massnahmen gemäss § 31 Absatz 1 kann der Kanton Beiträge von 10 bis 50 Prozent leisten. In Härtefällen können diese Beiträge um bis zu 10 Prozent erhöht werden.
 
-<sup>2</sup> Im Weiteren kann der Kanton Beiträge von 10–50 Prozent an die Kosten von Waldzusammenlegungen, der überbetrieblichen Waldpflege und der Anschaffung von grösseren Maschinen durch Waldgenossenschaften oder vergleichbare Zusammenschlüsse leisten.
+<sup>2</sup> Der Kanton trägt die nach Abzug allfälliger Beiträge Dritter verbleibenden Restkosten für Massnahmen in Wäldern mit besonderer Schutzfunktion. Vorbehalten bleibt § 31 Absatz 3.
 
-<sup>3</sup> Die in Absatz 1 und 2 aufgeführten Beiträge können in Härtefällen um bis zu 10 Prozent erhöht werden.
-
-<sup>4</sup> Der Kanton trägt die nach Abzug der Bundessubventionen und allfälliger Beiträge Dritter verbleibenden Restkosten für Massnahmen in Wäldern mit besonderer Schutzfunktion. Vorbehalten bleibt § 31 Absatz 3.
-
-<sup>5</sup> Beiträge für forstliche Projekte werden ausgerichtet, sofern sie nach den Vorschriften der zuständigen Stellen des Bundes oder des Kantons ausgearbeitet werden. <sup>30</sup>
-
-<sup>6</sup> An Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald kann der Kanton Beiträge aufgrund vertraglicher Vereinbarungen leisten.
+<sup>3</sup> An Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald kann der Kanton Beiträge aufgrund vertraglicher Vereinbarungen leisten.
 
 ## § 33 Forstliche Investitionskredite des Bundes <a id="art-33"></a>
 
-<sup>1</sup> Der Vorstand der Landwirtschaftlichen Kreditkasse des Kantons Luzern entscheidet im Rahmen der verfügbaren Kredite sowie im Einvernehmen mit der zuständigen Dienststelle über die Gewährung von Investitionskrediten des Bundes und legt nach den Bestimmungen des Bundesrechts die Darlehensbedingungen fest. <sup>31</sup>
+<sup>1</sup> Die zuständige Dienststelle entscheidet im Rahmen der verfügbaren Kredite über die Gewährung von Investitionskrediten des Bundes und legt nach den Bestimmungen des Bundesrechts die Darlehensbedingungen fest. <sup>31</sup>
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
 
-<sup>4.</sup> Forstreservefonds
+## § 33a <sup>31a</sup> Beiträge der Gemeinden <a id="art-33a"></a>
 
-## § 34 <a id="art-34"></a>
+An Massnahmen nach § 31 Absatz 1 mit hohem Nutzen für einzelne Gemeinden können diese Beiträge leisten.
 
-<sup>1</sup> Um die nachhaltige Bewirtschaftung der Wälder sicherzustellen, haben die öffentlichen Eigentümerinnen und Eigentümer von Wäldern mit einem geschätzten jährlichen Holzzuwachs von über 100 m<sup>3</sup> ausserordentliche forstliche Erträge zweckgebunden in eigene Forstreservefonds einzulegen.
+Zwischentitel <sup>31b</sup>
 
-<sup>2</sup> Der Regierungsrat erlässt Vorschriften über die Äufnung der Fonds und die Verwendung der Mittel.
+## § 34 <sup>31b</sup> <a id="art-34"></a>
 
 <sup>5.</sup> Fonds für Walderhaltung
 
@@ -367,17 +359,7 @@ VI. Forstorganisation
 
 Der Kanton führt eigene Forstbetriebe für die Erfüllung von Aufgaben der Waldpflege, des Forstschutzes, des Natur- und Landschaftsschutzes und der Bewirtschaftung des Staatswaldes. Die staatlichen Forstbetriebe stellen insbesondere die Ausbildung von forstlichen Arbeitskräften sicher.
 
-## § 40 <sup>38</sup> Gemeinsame Anstellung und Besoldung <a id="art-40"></a>
-
-<sup>1</sup> Die zuständige Dienststelle schliesst mit Waldeigentümerinnen und -eigentümern Verträge über die gemeinsame Anstellung und Besoldung von Forstpersonal sowie die Übertragung von hoheitlichen Aufgaben ab, sofern dies zum Nutzen von Wald, Staat und Waldeigentümerinnen und -eigentümern ist.
-
-<sup>2</sup> Die Verträge bedürfen der Genehmigung des zuständigen Departementes.
-
-## § 41 Beiträge an die Besoldungskosten des Kantons <a id="art-41"></a>
-
-<sup>1</sup> Die Einwohnergemeinden übernehmen 60 Prozent der auf den Kanton entfallenden Besoldungskosten der Revierförsterinnen und -förster.
-
-<sup>2</sup> Die Kosten werden mittels eines Schlüssels, der von der zuständigen Dienststelle auszuarbeiten und vom zuständigen Departement zu beschliessen ist, auf die Einwohnergemeinden verteilt. Dabei werden insbesondere die Waldfläche, die Bevölkerungsdichte und die Eigentumsstruktur der Gemeinden berücksichtigt. <sup>39</sup>
+§§ 40 <sup>und</sup> 41<sup>38</sup>
 
 VII. Strafbestimmungen
 
@@ -385,7 +367,7 @@ VII. Strafbestimmungen
 
 <sup>1</sup> Mit Busse bis zu 20000 Franken wird bestraft, wer vorsätzlich ohne Bewilligung Veranstaltungen gemäss § 9 durchführt, nachteilige Nutzungen gemäss § 13 vornimmt, gegen die §§ 10, 12, 15 oder 16 dieses Gesetzes oder gegen ein Verbot, das in einer gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, verstösst.
 
-<sup>39a</sup>
+<sup>39</sup>
 
 <sup>2</sup> Handelt die Täterin oder der Täter fahrlässig, ist die Strafe Busse.
 
@@ -415,7 +397,9 @@ VIII. Verfahren
 
 a.    Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben,
 
-b.   kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört, c.    die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
+b.   kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört,
+
+c.    die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
 
 d.   andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes oder der Land- und Waldwirtschaft, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder der Land- oder Waldwirtschaft im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder der Land- oder Waldwirtschaft berührt werden,
 
@@ -475,7 +459,9 @@ Luzern, 1. Februar 1999
 
 Im Namen des Grossen Rates
 
-Der Präsident: Ruedi Lustenberger Der Staatsschreiber: Viktor Baumeler * K 1999 253 und G 1999 257; Abkürzung KWaG
+Der Präsident: Ruedi Lustenberger
+
+Der Staatsschreiber: Viktor Baumeler * K 1999 253 und G 1999 257; Abkürzung KWaG
 
 1 SR 921.0
 
@@ -484,6 +470,8 @@ Der Präsident: Ruedi Lustenberger Der Staatsschreiber: Viktor Baumeler * K 1999
 3 SR 921.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 4 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+
+4a Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
@@ -494,6 +482,8 @@ Der Präsident: Ruedi Lustenberger Der Staatsschreiber: Viktor Baumeler * K 1999
 8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
 9 SR 700
+
+9a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
@@ -525,17 +515,23 @@ Der Präsident: Ruedi Lustenberger Der Staatsschreiber: Viktor Baumeler * K 1999
 
 24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
-25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155). 26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
-26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
-27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155). 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
 29 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
-30 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+29a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde der Absatz 1 neu gefasst und der Absatz 3b und c aufgehoben.
 
-31 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+30 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+31 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+31a Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+31b Der Zwischentitel «4. Forstreservefonds» sowie § 34 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 
 32 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
@@ -549,11 +545,9 @@ Der Präsident: Ruedi Lustenberger Der Staatsschreiber: Viktor Baumeler * K 1999
 
 37 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
-38 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+38 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-39 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
-
-39a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+39 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
 40 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
@@ -573,9 +567,7 @@ Der Präsident: Ruedi Lustenberger Der Staatsschreiber: Viktor Baumeler * K 1999
 
 48 G XVII 475 (SRL Nr. 945)
 
-49 SRL Nr. 735
-
-50 SRL Nr. 755
+49 SRL Nr. 735 50 SRL Nr. 755
 
 51 Der Regierungsrat setzte das Gesetz auf den 1. September 1999 in Kraft (K 1999 2110). Vom Bund genehmigt am 5. Mai 1999.
 
@@ -594,3 +586,10 @@ Der Präsident: Ruedi Lustenberger Der Staatsschreiber: Viktor Baumeler * K 1999
 |---|---|---|---|---|---|---|
 
 ordnung, Änderung
+
+| 4. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 2a, 6 | geändert |
+|---|---|---|---|---|---|---|
+| 5. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | Titel vor § 34, §§ 34, 40, 41 aufgehoben |
+| §§ 31–33, | geändert |
+
+## § 33a eingefügt <a id="art-33a-2"></a>

@@ -4,7 +4,7 @@ nr: "27"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 short: "Publikationsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/27"
-version_date: "2003-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1984-03-20"
 in_force_since: "2003-07-01"
@@ -17,7 +17,7 @@ vom 20. März 1984<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983 <sup>1</sup>  ,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983 <sup>1</sup>   ,
 
 beschliesst:
 
@@ -123,9 +123,7 @@ c.    die übrigen Erlasse rechtsetzenden Inhalts des Grossen Rates, des Regieru
 
 <sup>2</sup> Die einzelnen Hefte eines Jahrgangs werden fortlaufend mit Seitenzahlen versehen und jahrweise in einem Ordner zusammengefasst.
 
-<sup>3</sup> Zu jedem Jahrgang werden ein Sachregister und ein chronologisches Register erstellt.
-
-b. Veröffentlichung der Berichte über die Beratungen des Grossen Rates
+<sup>3</sup> Zu jedem Jahrgang werden ein Sachregister und ein chronologisches Register erstellt. b. Veröffentlichung der Berichte über die Beratungen des Grossen Rates
 
 ## § 11 Bezeichnung und Inhalt <a id="art-11"></a>
 
@@ -181,7 +179,7 @@ c.    Abgabe von Freiexemplaren.
 
 ## § 17 Auflage zur Einsicht <a id="art-17"></a>
 
-<sup>1</sup> Die Staatskanzlei, das Staatsarchiv und die Gemeindekanzleien legen das Luzerner Kantonsblatt und dessen Beilagen zur Einsicht auf. Die Gemeindekanzleien bewahren das Luzerner Kantonsblatt und dessen Beilagen während mindestens zehn Jahren auf.
+<sup>1</sup> Die Staatskanzlei, das Staatsarchiv und die Gemeinden legen das Luzerner Kantonsblatt und dessen Beilagen zur Einsicht auf. Die Gemeinden bewahren das Luzerner Kantonsblatt und dessen Beilagen während mindestens zehn Jahren auf. <sup>1a</sup>
 
 <sup>2</sup> In den Gastgewerbebetrieben ist das Luzerner Kantonsblatt, ohne Beilagen, zur Einsicht aufzulegen.
 
@@ -194,8 +192,6 @@ III. Verzeichnis und Herausgabe der geltenden Erlasse
 <sup>1</sup> Alle kantonalen Erlasse mit rechtsetzendem Inhalt und deren Änderungen werden von der Staatskanzlei fortlaufend und systematisch geordnet in einem Verzeichnis der geltenden Erlasse festgehalten.
 
 <sup>2</sup> Das nachgeführte Verzeichnis ist mindestens alle fünf Jahre zu veröffentlichen.
-
-<sup>2.</sup> Einzelausgaben der geltenden Erlasse
 
 ## § 19 Herausgabe <a id="art-19"></a>
 
@@ -259,11 +255,9 @@ Erlasse mit rechtsetzendem Inhalt, welche vor dem Inkrafttreten dieses Gesetzes 
 
 ## § 27 Inkrafttreten <a id="art-27"></a>
 
-Dieses Gesetz tritt am 1. Juli 1984 in Kraft. Es unterliegt dem fakultativen Referendum <sup>4</sup>  .
+Dieses Gesetz tritt am 1. Juli 1984 in Kraft. Es unterliegt dem fakultativen Referendum <sup>4</sup>   .
 
-Luzern, 20. März 1984
-
-Im Namen des Grossen Rates
+Luzern, 20. März 1984 Im Namen des Grossen Rates
 
 Der Präsident: Klaus Fellmann
 
@@ -271,13 +265,18 @@ Der Staatsschreiber: Franz Schwegler * G 1984 45
 
 1 GR 1983 356
 
+1a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 2 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
 
 3 G VII 10 und Z I 328
 
 4 Dieses Gesetz wurde am 24. März 1984 im Kantonsblatt publiziert (K 1984 308). Die Referendumsfrist lief am 23. Mai 1984 unbenützt ab. Tabelle der Änderungen des Gesetzes über die amtlichen Veröffentlichungen (Publikationsgesetz) vom 20. März 1984 (G 1984 45)
 
-| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
-|---|---|---|---|
-| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
-| 1.  Änderung 17. 2. 03 | K 2003 479 | G 2003 89 § 19 | geändert |
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Änderung | 17. 2. 03 | K 2003 479 | G 2003 89 | § 19 | geändert |
+| 2.  Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | § 17 | geändert |
+
+2\. Einzelausgaben der geltenden Erlasse

@@ -3,28 +3,26 @@ canton: "LU"
 nr: "601"
 title: "Staatsbeitragsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/601"
-version_date: "1997-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1996-09-17"
 in_force_since: "1997-01-01"
 source_format: "pdf"
 ---
 
-Staatsbeitragsgesetz
+# Staatsbeitragsgesetz
 
-vom 1 7. September 1 <sup>996</sup>
+vom 17. September 1996<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 199 6 ,
-
-<sup>1</sup>
+nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996 <sup>1</sup>   ,
 
 beschliesst:
 
 I. Zweck, Geltungsbereich und Begriffe
 
-# § 1 Zweck und Inhalt <a id="art-1"></a>
+## § 1 Zweck und Inhalt <a id="art-1"></a>
 
 <sup>1</sup> Das Gesetz soll sicherstellen, dass die Staatsbeiträge
 
@@ -52,7 +50,9 @@ d.   auf die finanziellen Möglichkeiten des Kantons abgestimmt werden.
 
 <sup>3</sup> Abgeltungen sind Leistungen, die gewährt werden, um die finanziellen Lasten, die sich aus der Erfüllung vorgeschriebener oder übertragener öffentlich-rechtlicher Aufgaben ergeben, zu mildern oder auszugleichen.
 
-Finanzhilfen sind geldwerte Vorteile, die gewährt werden, um die freiwillige Erfüllung von Aufgaben im öffentlichen Interesse zu fördern oder zu erhalten. II. Grundsätze für die Rechtsetzung
+<sup>4</sup> Finanzhilfen sind geldwerte Vorteile, die gewährt werden, um die freiwillige Erfüllung von Aufgaben im öffentlichen Interesse zu fördern oder zu erhalten.
+
+II. Grundsätze für die Rechtsetzung
 
 ## § 4 Bedeutung für die Rechtsetzung <a id="art-4"></a>
 
@@ -98,7 +98,9 @@ d.   In der Regel sind keine Rechtsansprüche auf Finanzhilfen zuzuerkennen.
 
 <sup>2</sup> Staatsbeiträge können davon abhängig gemacht werden, dass der Bund und die interessierten Gemeinden ebenfalls Beiträge leisten.
 
-<sup>3</sup> Finanzhilfen sind wirkungsorientiert und in der Regel als Aufbau-, Anpassungs- oder Überbrückungshilfen auszugestalten. III. Allgemeine Bestimmungen für die Staatsbeiträge
+<sup>3</sup> Finanzhilfen sind wirkungsorientiert und in der Regel als Aufbau-, Anpassungs- oder Überbrückungshilfen auszugestalten.
+
+III. Allgemeine Bestimmungen für die Staatsbeiträge
 
 1\. Entstehung von Staatsbeitragsverhältnissen
 
@@ -120,9 +122,7 @@ d.   In der Regel sind keine Rechtsansprüche auf Finanzhilfen zuzuerkennen.
 
 <sup>1</sup> Staatsbeiträge setzen voraus, dass
 
-a.    eine genügende Rechtsgrundlage besteht,
-
-b.   ein schriftliches Gesuch eingereicht und
+a.    eine genügende Rechtsgrundlage besteht, b.   ein schriftliches Gesuch eingereicht und
 
 c.    die Gewähr für eine sachgerechte und wirtschaftliche Erfüllung der Aufgaben und allfälliger Bedingungen und Auflagen geboten wird.
 
@@ -142,7 +142,7 @@ Der Staat kann öffentliche Aufgaben, für deren Erfüllung Staatsbeiträge ausg
 
 ## § 10 Mitwirkungs- und Auskunftspflicht <a id="art-10"></a>
 
-Die Gesuchstellerin oder der Gesuchsteller hat der zuständigen Behörde alle erforderlichen Auskünfte zu erteilen, die erforderlichen Unterlagen einzureichen, Einsicht in die Akten sowie Zutritt zu den zur Aufgabenerfüllung benützten Räumlichkeiten zu gewähren.
+<sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller hat der zuständigen Behörde alle erforderlichen Auskünfte zu erteilen, die erforderlichen Unterlagen einzureichen, Einsicht in die Akten sowie Zutritt zu den zur Aufgabenerfüllung benützten Räumlichkeiten zu gewähren.
 
 <sup>2</sup> Diese Pflichten bestehen auch nach der Gewährung von Staatsbeiträgen, damit die zuständige Behörde die notwendigen Kontrollen durchführen und Rückforderungsansprüche abklären kann.
 
@@ -170,11 +170,13 @@ Die Gesuchstellerin oder der Gesuchsteller hat der zuständigen Behörde alle er
 
 Die zuständige Behörde hat sich von privaten Institutionen, namentlich von Vereinen, Stiftungen, Handelsgesellschaften oder Genossenschaften, die öffentliche Aufgaben erfüllen und hierfür vom Staat wesentliche Staatsbeiträge an die Betriebskosten erhalten, eine Mitwirkungsmöglichkeit in deren Organen einräumen zu lassen.
 
-2\. Bemessung von Staatsbeiträgen
+<sup>2.</sup> Bemessung von Staatsbeiträgen
 
 ## § 14 Anrechnung von Aufwendungen <a id="art-14"></a>
 
-Bei der Bemessung von Staatsbeiträgen sind nur Aufwendungen anrechenbar, die für die zweckmässige Erfüllung der Aufgabe unbedingt erforderlich sind. Baukreditzinsen sind nicht anrechenbar. Sonderregelungen bleiben vorbehalten.
+<sup>1</sup> Bei der Bemessung von Staatsbeiträgen sind nur Aufwendungen anrechenbar, die für die zweckmässige Erfüllung der Aufgabe unbedingt erforderlich sind.
+
+<sup>2</sup> Baukreditzinsen sind nicht anrechenbar. Sonderregelungen bleiben vorbehalten.
 
 <sup>3</sup> Bei Staatsbeiträgen an Defizite gilt für die Ermittlung des massgebenden Geschäftsergebnisses folgendes:
 
@@ -210,11 +212,13 @@ Wer um Staatsbeiträge nachsucht, hat Gewähr zu bieten, dass zwingendes Recht, 
 
 Investitionen, die mit Staatsbeiträgen gefördert werden, können dem Submissionsrecht unterstellt werden.
 
-3\. Zahlung von Staatsbeiträgen
+<sup>3.</sup> Zahlung von Staatsbeiträgen
 
 ## § 19 Zahlungen <a id="art-19"></a>
 
-<sup>1</sup> Staatsbeiträge dürfen frühestens dann ausbezahlt werden, wenn und soweit Aufwendungen unmittelbar bevorstehen. Teil- und Vorschusszahlungen können nach dem Stand der Aufgabenerfüllung ausgerichtet werden.
+<sup>1</sup> Staatsbeiträge dürfen frühestens dann ausbezahlt werden, wenn und soweit Aufwendungen unmittelbar bevorstehen.
+
+<sup>2</sup> Teil- und Vorschusszahlungen können nach dem Stand der Aufgabenerfüllung ausgerichtet werden.
 
 <sup>3</sup> Vor der Festsetzung des endgültigen Betrags dürfen in der Regel höchstens 80 Prozent der Staatsbeiträge ausbezahlt werden.
 
@@ -238,13 +242,17 @@ Investitionen, die mit Staatsbeiträgen gefördert werden, können dem Submissio
 
 Wesentliche oder zu Mehrkosten führende Projektänderungen bedürfen der Genehmigung der zuständigen Behörde.
 
-4\. Sicherung und Verjährung der Staatsbeiträge
+<sup>4.</sup> Sicherung und Verjährung der Staatsbeiträge
 
 ## § 23 Zweckbindung <a id="art-23"></a>
 
 <sup>1</sup> Die Staatsbeiträge müssen dem Zweck oder dem Leistungsauftrag entsprechen und unter Einhaltung der Bedingungen und Auflagen verwendet werden.
 
-<sup>2</sup> Eine nachträgliche Befreiung von einzelnen Bedingungen oder Auflagen ist nur unter der Voraussetzung möglich, dass der mit dem Staatsbeitrag angestrebte Zweck nicht gefährdet wird. Die zuständige Behörde prüft, ob die Empfängerin oder der Empfänger von Staatsbeiträgen die öffentliche Aufgabe gesetzmässig, sachgerecht und nach den auferlegten Auflagen und Bedingungen erfüllt hat.
+<sup>2</sup> Eine nachträgliche Befreiung von einzelnen Bedingungen oder Auflagen ist nur unter der Voraussetzung möglich, dass der mit dem Staatsbeitrag angestrebte Zweck nicht gefährdet wird.
+
+## § 24 Überprüfung der Aufgabenerfüllung <a id="art-24"></a>
+
+<sup>1</sup> Die zuständige Behörde prüft, ob die Empfängerin oder der Empfänger von Staatsbeiträgen die öffentliche Aufgabe gesetzmässig, sachgerecht und nach den auferlegten Auflagen und Bedingungen erfüllt hat.
 
 <sup>2</sup> Sie kann sich auf eine vereinfachte Prüfung oder auf Stichproben beschränken, wenn
 
@@ -274,7 +282,11 @@ b.   es sich um periodisch wiederkehrende, globale oder geringe Staatsbeiträge 
 
 <sup>1</sup> Die zuständige Behörde widerruft eine Staatsbeitragsverfügung, wenn sie die Leistung in Verletzung von Rechtsvorschriften oder aufgrund eines unrichtigen oder unvollständigen Sachverhalts zu Unrecht zugesichert oder ausbezahlt hat.
 
-Sie kann auf den Widerruf verzichten, wenn b.   die Empfängerin oder der Empfänger des Staatsbeitrags aufgrund der Verfügung Massnahmen getroffen hat, die nicht ohne unzumutbare finanzielle Einbussen rückgängig gemacht werden können und
+<sup>2</sup> Sie kann auf den Widerruf verzichten, wenn
+
+a.    die Rechtsverletzung für die Empfängerin oder den Empfänger des Staatsbeitrags nicht leicht erkennbar war,
+
+b.   die Empfängerin oder der Empfänger des Staatsbeitrags aufgrund der Verfügung Massnahmen getroffen hat, die nicht ohne unzumutbare finanzielle Einbussen rückgängig gemacht werden können und
 
 c.    eine allfällige unrichtige oder unvollständige Feststellung des Sachverhalts nicht auf schuldhaftes Verhalten zurückzuführen ist.
 
@@ -312,7 +324,9 @@ IV. Steuerung der Staatsbeiträge und Erfolgskontrollen
 
 ## § 30 Prioritätenordnungen <a id="art-30"></a>
 
-Die Departemente erstellen Prioritätenordnungen, nach denen Vorhaben beurteilt und Staatsbeiträge zugesichert und ausgerichtet werden. Die Prioritätenordnungen sind dem Regierungsrat zur Genehmigung vorzulegen. Sie sind auf geeignete Weise bekanntzumachen.
+<sup>1</sup> Die Departemente erstellen Prioritätenordnungen, nach denen Vorhaben beurteilt und Staatsbeiträge zugesichert und ausgerichtet werden.
+
+<sup>2</sup> Die Prioritätenordnungen sind dem Regierungsrat zur Genehmigung vorzulegen. Sie sind auf geeignete Weise bekanntzumachen.
 
 ## § 31 Verfahren <a id="art-31"></a>
 
@@ -340,17 +354,17 @@ Die Departemente erstellen Prioritätenordnungen, nach denen Vorhaben beurteilt 
 
 <sup>5</sup> Das Dekret gilt für zwei Jahre. Es kann verlängert werden.
 
-V. Zuständigkeit, Rechtsschutz und Strafen
+<sup>6</sup> Der Regierungsrat kann die im Rahmen einer Programmvereinbarung zugesicherten Beiträge maximal im gleichen Umfang kürzen, wie der Bund seine Beiträge an den Kanton kürzt. <sup>2</sup> V. Zuständigkeit, Rechtsschutz und Strafen
 
 ## § 34 Zuständigkeit <a id="art-34"></a>
 
-Über Gesuche um Staatsbeiträge entscheidet der Regierungsrat, soweit nicht aufgrund von § 36 Absatz 4 des Finanzhaushaltgesetzes vom 13. September 1977<sup>2</sup> eine andere Zuständigkeit festgelegt ist.
+Über Gesuche um Staatsbeiträge entscheidet der Regierungsrat, soweit nicht aufgrund von § 36 Absatz 4 des Finanzhaushaltgesetzes vom 13. September 1977 <sup>3</sup>    eine andere Zuständigkeit festgelegt ist.
 
 ## § 35 Rechtsschutz <a id="art-35"></a>
 
-Entscheide können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972<sup>3</sup> angefochten werden.
+<sup>1</sup> Entscheide können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>4</sup>    angefochten werden.
 
-<sup>2</sup> Für Streitigkeiten aus Verträgen ist die verwaltungsgerichtliche Klage nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege<sup>3</sup> gegeben.
+<sup>2</sup> Für Streitigkeiten aus Verträgen ist die verwaltungsgerichtliche Klage nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege <sup>4</sup>    gegeben.
 
 ## § 36 Strafbestimmung <a id="art-36"></a>
 
@@ -374,15 +388,29 @@ VI. Schlussbestimmungen
 
 Folgende Erlasse werden geändert:
 
-<sup>4</sup> a. Finanzhaushaltgesetz vom 13. September 1977
+a. Finanzhaushaltgesetz vom 13. September 1977 <sup>5</sup>
 
 § 14 Absatz 2f (neu)
 
-<sup>2</sup> Die Staatsrechnung enthält namentlich: § 35 Absatz 2
+<sup>2</sup> Die Staatsrechnung enthält namentlich: f.    eine Übersicht über die zugesicherten Staatsbeiträge,
 
-Das Nähere regelt das Staatsbeitragsgesetz vom 17. September 1996.
+Der bisherige Unterabsatz f wird zu Unterabsatz g.
 
-<sup>6</sup> c. Sozialhilfegesetz vom 24. Oktober 1989
+§ 30 Staatsbeiträge an Bauvorhaben
+
+Für die Ausrichtung von Staatsbeiträgen gelten die Vorschriften des Staatsbeitragsgesetzes vom 17. September 1996.
+
+§§ 31–33
+
+werden aufgehoben.
+
+b. Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 <sup>6</sup>
+
+§ 35 Absatz 2
+
+<sup>2</sup> Das Nähere regelt das Staatsbeitragsgesetz vom 17. September 1996.
+
+c. Sozialhilfegesetz vom 24. Oktober 1989 <sup>7</sup>
 
 § 68 Verjährung
 
@@ -394,9 +422,7 @@ Das Gesetz ist auf alle Verfahren anzuwenden, die im Zeitpunkt des Inkrafttreten
 
 ## § 39 Inkrafttreten <a id="art-39"></a>
 
-Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendu m .
-
-<sup>7</sup>
+Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendum <sup>8</sup>   .
 
 Luzern, 17. September 1996
 
@@ -404,30 +430,25 @@ Im Namen des Grossen Rates
 
 Der Präsident: Oswin Bättig
 
-Der Staatsschreiber: Viktor Baumeler K 1996 2542 und G 1996 275
+Der Staatsschreiber: Viktor Baumeler * K 1996 2542 und G 1996 275
 
-<sup>1</sup> GR 1996 466
+1 GR 1996 466
 
-<sup>2</sup> SRL Nr. 600
+2 Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-<sup>3</sup> SRL Nr. 40
+3 SRL Nr. 600
 
-<sup>4</sup> SRL Nr. 600
+4 SRL Nr. 40
 
-<sup>5</sup> SRL Nr. 709a
+5 SRL Nr. 600
 
-<sup>6</sup> SRL Nr. 892
+6 SRL Nr. 709a
 
-<sup>7</sup> Die Referendumsfrist lief am 20. November 1996 unbenützt ab (K 1996 3207).
+7 SRL Nr. 892
 
-§ 24 Überprüfung der Aufgabenerfüllung
+8 Die Referendumsfrist lief am 20. November 1996 unbenützt ab (K 1996 3207). Tabelle der Änderungen des Staatsbeitragsgesetzes vom 17. September 1996 (G 1996 275)
 
-a. die Rechtsverletzung für die Empfängerin oder den Empfänger des Staatsbeitrags nicht leicht erkennbar war,
-
-f. eine Übersicht über die zugesicherten Staatsbeiträge,
-
-Der bisherige Unterabsatz f wird zu Unterabsatz g.
-
-Für die Ausrichtung von Staatsbeiträgen gelten die Vorschriften des Staatsbeitragsgesetzes vom 17. September 1996.
-
-b. Gesetz über den Natur- und Landschaftsschutz vom 18. September 199 0
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Änderung 10. 9. 07 | K 2007 2468 | G 2007 342 § 33 | geändert |

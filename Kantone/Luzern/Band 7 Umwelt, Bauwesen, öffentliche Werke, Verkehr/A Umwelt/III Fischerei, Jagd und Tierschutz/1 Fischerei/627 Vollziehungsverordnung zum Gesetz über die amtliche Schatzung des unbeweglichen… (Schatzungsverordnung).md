@@ -4,7 +4,7 @@ nr: "627"
 title: "Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens"
 short: "Schatzungsverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/9785"
-version_date: "2004-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -78,7 +78,7 @@ h.   Begründung oder Aufhebung von Baurechten, Stockwerkeigentum oder selbstän
 
 <sup>3</sup> Bei landwirtschaftlichen Schatzungsgegenständen sind Wertfaktoren aus früheren Schatzungen soweit als möglich zu übernehmen, wenn sich der Ertragswert des Betriebs, zu dem sie gehören, durch den Revisionsgrund um weniger als 30 Prozent verändert hat, die bisherige Nutzungsart beibehalten wird und die letzte umfassende Neu- oder Revisionsschatzung weniger als acht Jahre zurückliegt. <sup>8</sup>
 
-<sup>4</sup> Bei Revisionsschatzungen gemäss den Absätzen 2 und 3 beginnt die Frist von § 8 Absatz 2 SchG nicht neu zu laufen. <sup>8</sup>
+<sup>4</sup> Bei Revisionsschatzungen gemäss den Absätzen 2 und 3 beginnt die Frist von § 8 Absatz 2 SchG nicht neu zu laufen. <sup>8</sup> 3. Bewertung
 
 ## § 5 <sup>8a</sup> Stichtag <a id="art-5"></a>
 
@@ -110,9 +110,9 @@ Bei der Bewertung nichtlandwirtschaftlicher Grundstücke (§§ 17–20 SchG) fal
 
 Nichtlandwirtschaftliche Grundstücke mit Kleinbauten, deren Neubauwert gemäss Gebäudeschatzung gesamthaft Fr. 5000.– bis Fr. 50 000.– beträgt, sind in der Regel nach dem Realwert (§ 19 SchG) zu schätzen.
 
-§ 9 <sup>bis</sup><sup>13</sup>
+§ 9<sup>bis</sup><sup>13</sup>
 
-## § 10 <sup>14</sup> Land- und forstwirtschaftliche Grundstücke <a id="art-10"></a>
+## § 10 <sup>14</sup> <a id="art-10"></a>
 
 <sup>1</sup> Der Ertragswert land- und forstwirtschaftlicher Grundstücke (§§ 15 und 16 SchG) wird gemäss der Verordnung des Bundesrates über das bäuerliche Bodenrecht vom 4. Oktober 1993 <sup>15</sup>    und der dazugehörigen Schätzungsanleitung des Bundesrates in der jeweils geltenden Fassung ermittelt. <sup>16</sup>
 
@@ -126,7 +126,7 @@ Nichtlandwirtschaftliche Grundstücke mit Kleinbauten, deren Neubauwert gemäss 
 
 Zwischentitel <sup>18</sup>
 
-## § 11 <sup>bis</sup> <sup>19</sup> <a id="art-11bis"></a>
+## § 11<sup>bis</sup> <sup>19</sup> <a id="art-11bis"></a>
 
 II. Organisation
 
@@ -146,9 +146,9 @@ c.    die Schatzungskommissionen,<sup>20</sup>
 
 d.   das Schatzungsamt <sup>20</sup>   .
 
-## § 14 Sachverständige der Gemeinden <a id="art-14"></a>
+## §14 <sup>20a</sup> Sachverständige der Gemeinden <a id="art-14"></a>
 
-Für jede Gemeinde ernennt der Gemeinderat für die landwirtschaftlichen und die nichtlandwirtschaftlichen Grundstücke mindestens je einen Sachverständigen (§ 30 Abs. 2 SchG).
+Jede Gemeinde ernennt für die landwirtschaftlichen und die nichtlandwirtschaftlichen Grundstücke mindestens je einen Sachverständigen (§ 30 Abs. 2 SchG).
 
 ## § 15 Schätzer <a id="art-15"></a>
 
@@ -166,7 +166,7 @@ a. Ernennung, Zuteilung
 
 <sup>2</sup> Dem Schätzer steht bei den Schatzungen ein Sachverständiger der Gemeinde (§ 14) beratend zur Seite.
 
-## § 16 <sup>bis</sup> <sup>22</sup> Schatzungsobmänner <a id="art-16bis"></a>
+## § 16<sup>bis</sup> <sup>22</sup> Schatzungsobmänner <a id="art-16bis"></a>
 
 <sup>1</sup> Das Finanzdepartement ernennt aus dem Kreis der Schätzer die Schatzungsobmänner.
 
@@ -196,7 +196,9 @@ Unterabsatz d <sup>25b</sup>   .
 
 ## § 19 Schatzungsamt <a id="art-19"></a>
 
-<sup>1</sup> Das Schatzungsamt ist gemäss § 30 Absatz 3 des Schatzungsgesetzes zuständig für die Ermittlung: a.    des Katasterwertes im beschleunigten Verfahren (§ 47 Abs. 2b SchG),
+<sup>1</sup> Das Schatzungsamt ist gemäss § 30 Absatz 3 des Schatzungsgesetzes zuständig für die Ermittlung:
+
+a.    des Katasterwertes im beschleunigten Verfahren (§ 47 Abs. 2b SchG),
 
 b.   des Katasterwertes bei Neu- und Revisionsschatzungen, sofern sich der neue Katasterwert aufgrund der Akten feststellen lässt,
 
@@ -232,11 +234,11 @@ Das Schatzungsamt eröffnet das Schatzungsverfahren durch Zustellung des Schatzu
 
 ## § 25 Schatzungsauftrag <a id="art-25"></a>
 
-Im Schatzungsauftrag sind anzugeben:
+Im Schatzungsauftrag sind anzugeben: a.    die Art der vorzunehmenden Schatzung (Neuschatzung, Revisionsschatzung, Berichtigung),
 
-a.    die Art der vorzunehmenden Schatzung (Neuschatzung, Revisionsschatzung, Berichtigung),
+b.   der Schatzungsgegenstand,
 
-b.   der Schatzungsgegenstand, c.    die beauftragte Schatzungsbehörde unter Hinweis auf das Recht, innert fünf Tagen seit Zustellung des Schatzungsauftrags dem Schatzungsamt Ausstands- oder Ablehnungsgründe gemäss § 21 Absatz 1 zu melden,
+c.    die beauftragte Schatzungsbehörde unter Hinweis auf das Recht, innert fünf Tagen seit Zustellung des Schatzungsauftrags dem Schatzungsamt Ausstands- oder Ablehnungsgründe gemäss § 21 Absatz 1 zu melden,
 
 d.   der Zeitpunkt, auf den der neue Katasterwert in Kraft tritt (§§ 8–10 SchG).
 
@@ -254,7 +256,7 @@ Absatz 2 <sup>31</sup>
 
 ## § 28 <sup>32</sup> Schatzungsentscheid <a id="art-28"></a>
 
-<sup>1</sup> Das Schatzungsamt eröffnet den Parteien und dem Gemeinderat das Ergebnis der Schatzung in einem schriftlichen Entscheid.
+<sup>1</sup> Das Schatzungsamt eröffnet den Parteien und der Gemeinde das Ergebnis der Schatzung in einem schriftlichen Entscheid. <sup>32a</sup>
 
 <sup>2</sup> Der Entscheid enthält den Katasterwert, das Datum seiner Inkraftsetzung, den Grund seiner Änderung, das Datum des Entscheids und seines Versands sowie eine Rechtsmittelbelehrung. Zudem ist auf das Recht zur Akteneinsicht gemäss § 32 hinzuweisen.
 
@@ -272,11 +274,11 @@ Absatz 2 <sup>31</sup>
 
 ## § 31 <sup>34</sup> Eröffnung des Einspracheentscheids <a id="art-31"></a>
 
-<sup>1</sup> Das Schatzungsamt eröffnet den Parteien und dem Gemeinderat den Einspracheentscheid der Schatzungsbehörde.
+<sup>1</sup> Das Schatzungsamt eröffnet den Parteien und der Gemeinde den Einspracheentscheid der Schatzungsbehörde. <sup>34a</sup>
 
 <sup>2</sup> Im Entscheid ist auf das Recht zur Akteneinsicht (§ 32) und das Beschwerderecht hinzuweisen.
 
-<sup>3</sup> Wenn der Einsprecher die angefochtene Schatzung unterschriftlich anerkennt, erklärt das Schatzungsamt die Einsprache als erledigt und macht hievon den Parteien und dem Gemeinderat Mitteilung.
+<sup>3</sup> Wenn der Einsprecher die angefochtene Schatzung unterschriftlich anerkennt, erklärt das Schatzungsamt die Einsprache als erledigt und macht hievon den Parteien und der Gemeinde Mitteilung. <sup>34a</sup>
 
 ## § 32 Akteneinsicht <a id="art-32"></a>
 
@@ -284,9 +286,9 @@ Absatz 2 <sup>31</sup>
 
 Absatz 2 <sup>35</sup>
 
-## § 33 Zustellung an die Parteien <a id="art-33"></a>
+## §33 <sup>35a</sup> Zustellung an die Parteien <a id="art-33"></a>
 
-Für die Zustellung von Schatzungsaufträgen, Mitteilungen und Entscheiden an die Parteien kann das Schatzungsamt die Mithilfe der Gemeindekanzleien in Anspruch nehmen.
+Für die Zustellung von Schatzungsaufträgen, Mitteilungen und Entscheiden an die Parteien kann das Schatzungsamt die Mithilfe der Gemeinden in Anspruch nehmen.
 
 ## § 34 Beschleunigte Revisionsschatzung <a id="art-34"></a>
 
@@ -308,11 +310,13 @@ a. Mutationen
 
 ## § 37 <sup>40</sup> <a id="art-37"></a>
 
-## § 38 <sup>40a</sup> b. Schatzungsentscheide <a id="art-38"></a>
+§ 38 <sup>40a</sup>        b. Schatzungsentscheide
 
-Das Schatzungsamt meldet den Grundbuchämtern bzw. den Hypothekarkanzleien die rechtskräftigen Schatzungsentscheide von Neu- und Revisionsschatzungen, von Berichtigungen sowie von Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht <sup>40a</sup>  <sup>,</sup><sup>41</sup>   . § 39 <sup>42</sup>                      c. Schatzungsaufteilungen
+Das Schatzungsamt meldet den Grundbuchämtern bzw. den Hypothekarkanzleien die rechtskräftigen Schatzungsentscheide von Neu- und Revisionsschatzungen, von Berichtigungen sowie von Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht <sup>40a</sup>  <sup>,</sup><sup>41</sup> .
 
-<sup>1</sup> Die Gemeinderäte melden den Grundbuchämtern bzw. den Hypothekarkanzleien die gemäss § 45 SchG vorgenommenen Schatzungsaufteilungen.
+## § 39 <sup>42</sup> c. Schatzungsaufteilungen <a id="art-39"></a>
+
+<sup>1</sup> Die Gemeinden melden den Grundbuchämtern die gemäss § 45 SchG vorgenommenen Schatzungsaufteilungen. <sup>42a</sup>
 
 <sup>2</sup> Soweit diese Aufgabe dem Schatzungsamt übertragen worden ist (§ 45 Abs. 3 SchG), obliegt diesem die Meldepflicht.
 
@@ -320,7 +324,7 @@ Das Schatzungsamt meldet den Grundbuchämtern bzw. den Hypothekarkanzleien die r
 
 <sup>1</sup> Das Schatzungsamt bewahrt sämtliche Schatzungsakten auf.
 
-<sup>2</sup> Die Gemeindekanzleien haben für ihre Gemeinde die in Kraft stehenden Schatzungsentscheide und - verteilungen in übersichtlicher Anordnung aufzubewahren.
+<sup>2</sup> Die Gemeinden haben für ihre Gemeinde die in Kraft stehenden Schatzungsentscheide und -verteilungen in übersichtlicher Anordnung aufzubewahren. <sup>42b</sup>
 
 V. Schlussbestimmungen
 
@@ -338,15 +342,15 @@ Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden Bestimmunge
 
 5\.   Beschluss betreffend die Vornahme der Kataster-Revisionsschatzungen und die Aufteilung der Katasterschatzungen bei Handänderungen nach Inkrafttreten der Verordnung über die Neuschatzung der Grundstücke vom 16. Juli 1953, vom 30. Oktober 1953 <sup>47</sup>   ,
 
-6\.   Beschluss über die Organisation des Schatzungswesens vom 4. Januar 1962 <sup>4 8</sup>   ,
+6\.   Beschluss über die Organisation des Schatzungswesens vom 4. Januar 1962 <sup>48</sup>   ,
 
 7\.   Beschluss über die Schatzung von Fahrnis- und Reversbauten vom 20. Oktober 1958 <sup>49</sup>   .
 
 ## § 42 Inkrafttreten <a id="art-42"></a>
 
-Diese Verordnung tritt am 1. August 1967 in Kraft. Sie ist zu veröffentlichen.
+Diese Verordnung tritt am 1. August 1967 in Kraft. Sie ist zu veröffentlichen. Luzern, 24. Juli 1967
 
-Luzern, 24. Juli 1967 Im Namen des Regierungsrates
+Im Namen des Regierungsrates
 
 Der Schultheiss: Isenschmid
 
@@ -402,9 +406,11 @@ Bei Verfahren nach dem Schatzungsgesetz in der Fassung vor Inkrafttreten der Än
 
 20 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden der Unterabsatz b eingefügt und die Unterabsätze b und c zu den Unterabsätzen c und d.
 
-21 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+20a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-22 Eingefügt durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252). 23 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+21 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252). 22 Eingefügt durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+
+23 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
 24 SR 211.412.11
 
@@ -432,13 +438,19 @@ Bei Verfahren nach dem Schatzungsgesetz in der Fassung vor Inkrafttreten der Än
 
 32 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
+32a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 33 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
 33a Fassung gemäss Änderung vom 16. Januar 2004, in Kraft seit dem 1. Januar 2004 (G 2004 19).
 
 34 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
+34a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 35 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden Absatz 1 geändert und Absatz 2 aufgehoben.
+
+35a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 36 Fassung gemäss Änderung vom 24. April 1972, in Kraft seit dem 1. Mai 1972 (V XVIII 299).
 
@@ -448,15 +460,19 @@ Bei Verfahren nach dem Schatzungsgesetz in der Fassung vor Inkrafttreten der Än
 
 39 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-40 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
-
-40a Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
+40 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252). 40a Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
 
 41 SR 211.412.11
 
 42 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-43 V XIV 849 44 V XV 537
+42a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+42b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+43 V XIV 849
+
+44 V XV 537
 
 45 V XIV 65
 
@@ -501,3 +517,6 @@ derung der VV zum G über die amtliche Schatzung des unbeweglichen Vermögens
 | 7. | Steuerverordnung | 12. 12. 00 | — | G 2000 430 | § 3 | geändert |
 |---|---|---|---|---|---|---|
 | 8. | Änderung | 16. 1. 04 | — | G 2004 19 | §§ 21, 30 | geändert |
+| 9. | Änderung | 11. 12. 07 | — | G 2007 445 | §§ 14, 28, 31, 33, 39, 40 | geändert |
+
+Land- und forstwirtschaftliche Grundstücke

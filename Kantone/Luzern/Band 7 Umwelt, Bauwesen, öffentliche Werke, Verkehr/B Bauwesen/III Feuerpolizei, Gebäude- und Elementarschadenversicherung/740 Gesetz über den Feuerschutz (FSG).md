@@ -4,7 +4,7 @@ nr: "740"
 title: "Gesetz über den Feuerschutz"
 short: "FSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/740"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1957-11-05"
 in_force_since: "2006-07-01"
@@ -53,9 +53,9 @@ B. Organe
 
 Mit dem Vollzug des Feuerschutzes sind beauftragt:
 
-<sup>1.</sup> die Gemeinderäte;
+<sup>1.</sup> die Gemeinderäte; eine abweichende Regelung in einem rechtsetzenden Erlass der Gemeinde bleibt vorbehalten; <sup>6a</sup>
 
-<sup>2.</sup> die Gebäudeversicherung;
+2\.   die Gebäudeversicherung;
 
 Ziffer 3 <sup>7</sup>
 
@@ -101,11 +101,11 @@ C. Allgemeiner Brandschutz <sup>11</sup>
 
 II. Bauweise
 
-## § 8 Überprüfung <a id="art-8"></a>
+## § 8 <sup>13a</sup> Überprüfung <a id="art-8"></a>
 
-<sup>1</sup> Die Gemeinderäte und ihre Organe überprüfen die Neu- und Umbauten in Bezug auf den Feuerschutz.
+<sup>1</sup> Die Gemeinden überprüfen die Neu- und Umbauten in Bezug auf den Feuerschutz.
 
-<sup>2</sup> Industrie- und Gewerbebauten, Hochhäuser, Lagerhäuser sowie Bauten und Räume, die der Aufnahme einer grösseren Zahl von Personen dienen, sind vor der Erteilung der gemeinderätlichen Baubewilligung durch die Gebäudeversicherung zu begutachten.
+<sup>2</sup> Industrie- und Gewerbebauten, Hochhäuser, Lagerhäuser sowie Bauten und Räume, die der Aufnahme einer grösseren Zahl von Personen dienen, sind vor der Erteilung der Baubewilligung durch die Gebäudeversicherung zu begutachten.
 
 §§ 9–19 <sup>14</sup>
 
@@ -171,9 +171,7 @@ Die Erstellung von Neubauten sowie der Umbau und die Einrichtung bestehender Rä
 
 ## § 44 Besondere Sicherungsmassnahmen <a id="art-44"></a>
 
-Für Betriebe mit erhöhten Brand- und Explosionsgefahren kann die Gebäudeversicherung besondere Sicherungsmassnahmen und Schutzzonen vorschreiben.
-
-§§ 45–55 <sup>28</sup>
+Für Betriebe mit erhöhten Brand- und Explosionsgefahren kann die Gebäudeversicherung besondere Sicherungsmassnahmen und Schutzzonen vorschreiben. §§ 45–55 <sup>28</sup>
 
 ## § 56 <sup>29</sup> Feuerlöscheinrichtungen <a id="art-56"></a>
 
@@ -249,7 +247,9 @@ Alle Feuerungs- und Rauchabzugsanlagen müssen entsprechend der Beanspruchung in
 
 ## § 78 Beanstandungen <sup>34</sup> <a id="art-78"></a>
 
-Über Beanstandungen <sup>34</sup>   , die sich auf die Anordnung der Russarbeiten, auf die Russfristen, Löhne und Berufsausübung beziehen, entscheidet die Gebäudeversicherung. B. Feuerschau
+Über Beanstandungen <sup>34</sup>   , die sich auf die Anordnung der Russarbeiten, auf die Russfristen, Löhne und Berufsausübung beziehen, entscheidet die Gebäudeversicherung.
+
+B. Feuerschau
 
 ## § 79 Aufgaben <a id="art-79"></a>
 
@@ -285,13 +285,13 @@ Wenn der pflichtige Gebäudeeigentümer oder Besitzer der Räumlichkeiten die ve
 
 ## § 82 <sup>36</sup> Verfügung <a id="art-82"></a>
 
-<sup>1</sup> Die Direktion der Gebäudeversicherung <sup>37</sup>    prüft die ihr von den Kaminfegermeistern überwiesenen Fälle und erlässt die nötigen Verfügungen.
+<sup>1</sup> Die Direktion der Gebäudeversicherung <sup>37</sup> prüft die ihr von den Kaminfegermeistern überwiesenen Fälle und erlässt die nötigen Verfügungen.
 
 <sup>2</sup> Die Verwaltung kann die Behebung von Mängeln auch anordnen, ohne dass vorgängig das Verfahren nach § 80 zu eröffnen oder abzuschliessen ist.
 
 ## § 83 <sup>38</sup> Ersatzvornahme <a id="art-83"></a>
 
-<sup>1</sup> Die Direktion der Gebäudeversicherung <sup>39</sup>    kann die Ersatzvornahme nach den Vorschriften des Verwaltungsrechtspflegegesetzes anordnen, wenn sie diese in einer Verfügung angedroht hat.
+<sup>1</sup> Die Direktion der Gebäudeversicherung <sup>39</sup> kann die Ersatzvornahme nach den Vorschriften des Verwaltungsrechtspflegegesetzes anordnen, wenn sie diese in einer Verfügung angedroht hat.
 
 <sup>2</sup> Für die Kosten der Ersatzvornahme besteht auf dem Grundstück des brandversicherten Gebäudes ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit der Kostenverfügung. <sup>40</sup>
 
@@ -311,13 +311,13 @@ Absatz 2 <sup>44</sup>
 
 <sup>3</sup> Für die Feuerschaukontrolle von bewilligungspflichtigen Neu- und Umbauten wird der Kaminfegermeister nach einem vom Regierungsrat aufgestellten Gebührentarif durch die Gemeinde zu Lasten des Gebäudeeigentümers entschädigt.
 
-<sup>4</sup> Für jede Feuerschauanzeige kann durch die Gebäudeversicherung eine vom Regierungsrat festgesetzte Gebühr zu Lasten des Gebäudeeigentümers erhoben werden. <sup>44</sup>
-
-IX. Feuerwehr- und Löschwesen
+<sup>4</sup> Für jede Feuerschauanzeige kann durch die Gebäudeversicherung eine vom Regierungsrat festgesetzte Gebühr zu Lasten des Gebäudeeigentümers erhoben werden. <sup>44</sup> IX. Feuerwehr- und Löschwesen
 
 A. Organisation
 
 ## § 90 <sup>45</sup> <a id="art-90"></a>
+
+Gemeinde
 
 <sup>1</sup> Die Gemeinden organisieren die Feuerwehr. Sie rüsten und bilden sie aus. Die gleiche Verpflichtung besteht für grössere Industriebetriebe und Betriebe mit besonderer Brandgefährdung.
 
@@ -327,27 +327,29 @@ A. Organisation
 
 ## § 91 Feuerwehrkommission <a id="art-91"></a>
 
-<sup>1</sup> Das gesamte Feuerwehr- und Löschwesen der Gemeinde untersteht dem Gemeinderat. Er ernennt eine Feuerwehrkommission.
+<sup>1</sup> Die Gemeinde ist verantwortlich für das gesamte Feuerwehr-Löschwesen. Sie ernennt eine Feuerwehrkommission. <sup>45a</sup>
 
-<sup>2</sup> Diese besteht aus dem Feuerwehrkommandanten als Vorsitzenden, einer Vertretung des Gemeinderates sowie mindestens ein bis drei vom Gemeinderat zu bezeichnenden Mitgliedern.
+<sup>2</sup> Diese besteht aus dem Feuerwehrkommandanten als Vorsitzendem und mindestens zwei bis vier Mitgliedern. <sup>45a</sup>
 
 <sup>3</sup> Sie ist die beratende und begutachtende Stelle für das gesamte Feuerwehr- und Löschwesen der Gemeinde. Sie tritt jährlich mindestens einmal zusammen.
 
-<sup>4</sup> Die Kommission hat dem Gemeinderat alljährlich einen schriftlichen Tätigkeitsbericht, Abrechnung und Budget vorzulegen.
+<sup>4</sup> Die Kommission hat der Gemeinde alljährlich einen schriftlichen Tätigkeitsbericht, Abrechnung und Budget vorzulegen. <sup>45a</sup>
 
 <sup>5</sup> Aufgaben und Befugnisse der Kommission sind im Feuerwehrreglement der Gemeinde näher zu umschreiben.
 
 ## § 92 Feuerwehrkommandant <a id="art-92"></a>
 
-<sup>1</sup> Der Gemeinderat wählt aus der Mitte der aktiven Feuerwehrleute den Feuerwehrkommandanten und dessen Stellvertreter. Deren Wahl setzt Befähigung und entsprechende Ausbildung voraus.
+<sup>1</sup> Die Gemeinde wählt aus der Mitte der aktiven Feuerwehrleute den Feuerwehrkommandanten und dessen Stellvertreter. Deren Wahl setzt Befähigung und entsprechende Ausbildung voraus. <sup>45b</sup>
 
 <sup>2</sup> Der Feuerwehrkommandant ist der verantwortliche Leiter der gesamten Feuerwehr. Seine Aufgaben sind im Feuerwehrreglement der Gemeinde näher zu umschreiben.
 
-<sup>3</sup> Der Gemeinderat enthebt Kommandanten, die trotz Mahnung ihre Pflichten nicht erfüllen, ihres Kommandos.
+<sup>3</sup> Die Gemeinde enthebt Kommandanten, die trotz Mahnung ihre Pflichten nicht erfüllen, ihres Kommandos.
 
-## § 93 Offiziere und Unteroffiziere <a id="art-93"></a>
+<sup>45b</sup>
 
-Der Gemeinderat ernennt auf Vorschlag der Feuerwehrkommission die weiteren Feuerwehroffiziere. Die Unteroffiziere werden durch die Feuerwehrkommission ernannt. Ihre Ernennung setzt voraus, dass sie die erforderlichen Instruktions- und Ausbildungskurse mit Erfolg besucht haben.
+## § 93 <sup>45c</sup> Offiziere und Unteroffiziere <a id="art-93"></a>
+
+Die Gemeinde ernennt auf Vorschlag der Feuerwehrkommission die weiteren Feuerwehroffiziere. Die Unteroffiziere werden durch die Feuerwehrkommission ernannt. Ihre Ernennung setzt voraus, dass sie die erforderlichen Instruktions- und Ausbildungskurse mit Erfolg besucht haben.
 
 ## § 94 Kosten <a id="art-94"></a>
 
@@ -365,9 +367,9 @@ Kostenpflicht Dritter
 
 <sup>2</sup> Wer Dienstleistungen der Feuerwehr gemäss § 100 Absätze 2 und 3 dieses Gesetzes beansprucht, hat der Gemeinde den Aufwand zu entschädigen.
 
-<sup>3</sup> Der Gemeinderat verfügt den Ersatz der Kosten des Einsatzes und des Aufwands von Dienstleistungen der in seinem Gemeindegebiet zum Einsatz kommenden Feuerwehren. Kommt lediglich eine regionale Stützpunktfeuerwehr zum Einsatz, verfügt der Gemeinderat der Stützpunktgemeinde den Ersatz der Kosten des Einsatzes und des Aufwands von Dienstleistungen.
+<sup>3</sup> Die Gemeinde verfügt den Ersatz der Kosten des Einsatzes und des Aufwands von Dienstleistungen der in ihrem Gemeindegebiet zum Einsatz kommenden Feuerwehren. Kommt lediglich eine regionale Stützpunktfeuerwehr zum Einsatz, verfügt die Stützpunktgemeinde den Ersatz der Kosten des Einsatzes und des Aufwands von Dienstleistungen. <sup>47a</sup>
 
-<sup>4</sup> Der verfügende Gemeinderat rechnet mit den Gemeinden und Betrieben beteiligter Feuerwehren ab. Streitigkeiten zwischen den Trägern der Feuerwehren werden im Klageverfahren nach dem Gesetz über die Verwaltungsrechtspflege <sup>48</sup>    erledigt.
+<sup>4</sup> Die verfügende Gemeinde rechnet mit den Gemeinden und Betrieben beteiligter Feuerwehren ab. Streitigkeiten zwischen den Trägern der Feuerwehren werden im Klageverfahren nach dem Gesetz über die Verwaltungsrechtspflege <sup>48</sup>    erledigt. <sup>47a</sup>
 
 B. Löscheinrichtungen
 
@@ -453,7 +455,7 @@ b.   wer dienstpflichtig ist, wobei die familiären, die beruflichen und die per
 
 <sup>1</sup> Personen mit einer erheblichen körperlichen, geistigen oder psychischen Behinderung sind vom Feuerwehrdienst befreit. <sup>53</sup>
 
-<sup>2</sup> Der Gemeinderat kann Personen oder Personengruppen vom Feuerwehrdienst befreien, wenn es im Interesse der Öffentlichkeit ist oder wenn sie für die Gemeinde unentbehrliche Funktionen ausüben. Im Reglement über den Feuerwehrdienst regelt er das Nähere. <sup>53</sup>
+<sup>2</sup> Die Gemeinde kann Personen oder Personengruppen vom Feuerwehrdienst befreien, wenn es im Interesse der Öffentlichkeit ist oder wenn sie für die Gemeinde unentbehrliche Funktionen ausüben. Im Reglement über den Feuerwehrdienst ist das Nähere zu regeln. <sup>53a</sup>
 
 <sup>3</sup> Der Regierungsrat ist ermächtigt, Personen oder Personengruppen, die für den Kanton unentbehrliche Funktionen ausüben, vom Feuerwehrdienst zu befreien. <sup>53</sup>
 
@@ -471,17 +473,15 @@ Gegen den Entscheid der Feuerwehrkommission gemäss § 101a kann Verwaltungsbesc
 
 ## § 105 <sup>56</sup> Bemessung der Ersatzabgabe <a id="art-105"></a>
 
-<sup>1</sup> Die Ersatzabgabe wird vom Gemeinderat veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 drei Promille von dem im Kanton Luzern steuerbaren Einkommen. Die Abgabe von in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben. <sup>56a</sup>
+<sup>1</sup> Die Ersatzabgabe wird von der Gemeinde veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 drei Promille von dem im Kanton Luzern steuerbaren Einkommen. Die Abgabe von in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben. <sup>56a</sup>
 
-<sup>2</sup> Leistet eine in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebende Person Feuerwehrdienst oder ist sie nicht feuerwehrpflichtig, beträgt die Ersatzabgabe ein Drittel der ordentlichen Ansätze. <sup>56a</sup>
+<sup>2</sup> Leistet eine in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebende Person Feuerwehrdienst oder ist sie nicht feuerwehrpflichtig, beträgt die Ersatzabgabe ein Drittel der ordentlichen Ansätze. <sup>56b</sup>
 
 <sup>3</sup> Die Ansätze gemäss den Absätzen 1 und 2 können von der Einwohnergemeinde um höchstens die Hälfte erhöht oder herabgesetzt werden. Für die Herabsetzung ist die Genehmigung des Regierungsrates erforderlich.
 
 <sup>4</sup> Ergänzend sind die Vorschriften des Steuergesetzes über die Staatssteuern sinngemäss anzuwenden. <sup>57</sup>
 
-<sup>5</sup> Der Ertrag aus der Ersatzabgabe ist für das Feuerwehr- und Löschwesen zu verwenden.
-
-## § 106 <sup>58</sup> Befreiung von der Ersatzabgabe <a id="art-106"></a>
+<sup>5</sup> Der Ertrag aus der Ersatzabgabe ist für das Feuerwehr- und Löschwesen zu verwenden. § 106 <sup>58</sup>                Befreiung von der Ersatzabgabe
 
 <sup>1</sup> Von der Ersatzabgabe ist befreit, wer wegen einer erheblichen körperlichen, geistigen oder psychischen Behinderung als dienstuntauglich gilt und im Ersatzjahr ein im Kanton Luzern steuerbares Jahreseinkommen von unter 60000 Franken erzielt.
 
@@ -555,6 +555,8 @@ Wer eine Schadengefahr oder einen Brandausbruch wahrnimmt, ist verpflichtet, sow
 
 <sup>3</sup> Bei besondern Ereignissen oder bei Katastrophen fordert die Person, die das Kommando innehat, einen Katastropheneinsatzleiter an, der die Leitung des Einsatzes übernehmen kann.
 
+<sup>4</sup> Den Gemeinden werden zur Führung und Unterstützung ihres Führungsorgans Katastropheneinsatzleiter zur Verfügung gestellt. <sup>71a</sup>
+
 ## § 118 Transportmittel <a id="art-118"></a>
 
 Der Kommandant hat den Transport der Mannschaft und Geräte sicherzustellen. Im Bedarfsfall ist er berechtigt, die erforderlichen Fahrzeuge zu beanspruchen. Für die Benützung hat die Gemeinde eine angemessene Entschädigung zu leisten und für den Schaden, der dem Fahrzeugbesitzer unverschuldeterweise erwächst, aufzukommen.
@@ -585,9 +587,7 @@ X. Rechtsmittel
 
 Verwaltungsbeschwerde
 
-Gegen Verfügungen der Direktion der Gebäudeversicherung <sup>76</sup>    auf Grund dieses Gesetzes ist die Verwaltungsbeschwerde an den Regierungsrat zulässig, soweit sie nach § 84 Absatz 1 nicht endgültig sind.
-
-XI. Straf- und Disziplinarbestimmungen
+Gegen Verfügungen der Direktion der Gebäudeversicherung <sup>76</sup>    auf Grund dieses Gesetzes ist die Verwaltungsbeschwerde an den Regierungsrat zulässig, soweit sie nach § 84 Absatz 1 nicht endgültig sind. XI. Straf- und Disziplinarbestimmungen
 
 ## § 124 Strafe <a id="art-124"></a>
 
@@ -601,7 +601,9 @@ Die Feuerwehrkommission kann Feuerwehrleute, die sich disziplinarisch verfehlen,
 
 ## § 127 Vollstreckbarkeit <a id="art-127"></a>
 
-Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs <sup>79</sup>    gleich. XII. Übergangs- und Schlussbestimmungen
+Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs <sup>79</sup>    gleich.
+
+XII. Übergangs- und Schlussbestimmungen
 
 ## § 128 Inkrafttreten <a id="art-128"></a>
 
@@ -621,9 +623,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpoli
 
 Luzern, 5. November 1957
 
-Im Namen des Grossen Rates
-
-Der Präsident: Heinrich Tröndle
+Im Namen des Grossen Rates Der Präsident: Heinrich Tröndle
 
 Die Sekretäre: Anton M. Bucher, P. Brünisholz * G XV 328. Nach § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr. 750), wurden die Ausdrücke «Brandversicherungsanstalt» und «kantonale Brandversicherungsanstalt» in den §§ 3, 4, 6, 8, 11, 18, 21, 23, 29, 32, 33, 35, 41, 43, 44, 46, 47, 50, 51, 57, 58, 60, 66, 70, 72, 74, 78, 80, 81, 84, 89, 90, 94, 95, 100, 111, 114, 116, 122 durch «Gebäudeversicherung» ersetzt.
 
@@ -639,6 +639,8 @@ Die Sekretäre: Anton M. Bucher, P. Brünisholz * G XV 328. Nach § 45 des Gebä
 
 6 Eingefügt durch Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
+6a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 7 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
 8 Eingefügt durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
@@ -652,6 +654,8 @@ Die Sekretäre: Anton M. Bucher, P. Brünisholz * G XV 328. Nach § 45 des Gebä
 12 Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
 
 13 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+13a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 14 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
 
@@ -669,11 +673,11 @@ Die Sekretäre: Anton M. Bucher, P. Brünisholz * G XV 328. Nach § 45 des Gebä
 
 21 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
 
-22 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+22 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156). 23 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
 
-23 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+24 Der Zwischentitel «A. Landwirtschaftliche Betriebe» wurde durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), aufgehoben.
 
-24 Der Zwischentitel «A. Landwirtschaftliche Betriebe» wurde durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), aufgehoben. 25 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+25 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
 
 26 Der Zwischentitel «B. Einstellräume und Reparaturwerkstätten» wurde durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), aufgehoben.
 
@@ -717,11 +721,19 @@ Die Sekretäre: Anton M. Bucher, P. Brünisholz * G XV 328. Nach § 45 des Gebä
 
 45 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
+45a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108). 45b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+45c Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 46 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
 47 Eingefügt durch Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
-48 SRL Nr. 40 49 Gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8), wurden die Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt; die bisherigen Absätze 3–5 wurden gleichzeitig zu den Absätzen 4–6.
+47a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+48 SRL Nr. 40
+
+49 Gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8), wurden die Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt; die bisherigen Absätze 3–5 wurden gleichzeitig zu den Absätzen 4–6.
 
 50 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8 und G 1993 145).
 
@@ -731,13 +743,17 @@ Die Sekretäre: Anton M. Bucher, P. Brünisholz * G XV 328. Nach § 45 des Gebä
 
 53 Gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), wurde ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
 
+53a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 54 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
 55 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
 56 Gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8), wurden die Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt; die bisherigen Absätze 3 und 4 wurden gleichzeitig zu den Absätzen 4 und 5.
 
-56a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+56a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+56b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 
 57 Fassung gemäss Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
 
@@ -757,9 +773,7 @@ Die Sekretäre: Anton M. Bucher, P. Brünisholz * G XV 328. Nach § 45 des Gebä
 
 65 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
-66 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
-
-67 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+66 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305). 67 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
 68 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
@@ -769,11 +783,15 @@ Die Sekretäre: Anton M. Bucher, P. Brünisholz * G XV 328. Nach § 45 des Gebä
 
 71 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
+71a Eingefügt durch Gesetz über den Bevölkerungsschutz vom 19. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 271).
+
 72 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
 73 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
 
-74 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8). 75 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+74 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+75 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
 76 Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr. 750), wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion der Gebäudeversicherung» ersetzt.
 
@@ -827,5 +845,9 @@ Die Sekretäre: Anton M. Bucher, P. Brünisholz * G XV 328. Nach § 45 des Gebä
 
 Strafprozessordnung, Änderung
 
-| 11. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | §§ 70, 105 | geändert |
-|---|---|---|---|---|---|---|
+| 11.  Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | §§ 70, 105 | geändert |
+|---|---|---|---|---|---|
+| 12.  Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 3, 8, 91–93, 94a, 102, 105 | geändert |
+| 13.  Gesetz über den | 19. 6. 07 | K 2007 1747 | G 2007 271 | § 117 | geändert |
+
+Bevölkerungsschutz

@@ -4,7 +4,7 @@ nr: "725"
 title: "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Kantonales Jagdgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/725"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2004-04-01"
@@ -101,7 +101,7 @@ c.    eine Jagdgesellschaft nicht mehr Gewähr für einen weidmännischen Jagdbe
 
 ## § 11 Versteigerung <a id="art-11"></a>
 
-<sup>1</sup> Der Gemeinderat der Einwohnergemeinde mit dem grössten Gebietsanteil am Jagdrevier führt im Auftrag des Kantons die Versteigerung durch.
+<sup>1</sup> Die Einwohnergemeinde mit dem grössten Gebietsanteil am Jagdrevier führt im Auftrag des Kantons die Versteigerung durch. <sup>8a</sup>
 
 <sup>2</sup> Wird der festgelegte Schatzungswert um mehr als 50 Prozent überboten, erfolgt der Zuschlag zum Pachtzins von 150 Prozent des Schatzungswertes an bisherige Jagdpächter oder an in einer Reviergemeinde wohnhafte Interessenten. Sind keine privilegierten Bewerber vorhanden, wird die Jagdpacht zum Höchstangebot vergeben. <sup>9</sup>
 
@@ -157,9 +157,9 @@ e.    gemäss den bundesrechtlichen Vorschriften versichert sind.
 
 ## § 17 Ausschluss von der Jagd <a id="art-17"></a>
 
-<sup>1</sup> Von der Jagd sind Personen ausgeschlossen,
+<sup>1</sup> Von der Jagd sind Personen ausgeschlossen, a.    denen der Richter die Jagdberechtigung für die ganze Schweiz nach Artikel 20 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel <sup>13</sup>    entzogen hat,
 
-a.    denen der Richter die Jagdberechtigung für die ganze Schweiz nach Artikel 20 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel <sup>13</sup>    entzogen hat, b.   die in den letzten fünf Jahren wegen fahrlässiger Vergehen nach Artikel 17 des Bundesgesetzes <sup>13</sup>   , wegen vorsätzlicher oder fahrlässiger Übertretung nach Artikel 18 des Bundesgesetzes <sup>13</sup>    oder wegen Widerhandlungen gegen jagd- und fischereirechtliche Bestimmungen des Kantons bestraft worden sind.
+b.   die in den letzten fünf Jahren wegen fahrlässiger Vergehen nach Artikel 17 des Bundesgesetzes <sup>13</sup>   , wegen vorsätzlicher oder fahrlässiger Übertretung nach Artikel 18 des Bundesgesetzes <sup>13</sup>    oder wegen Widerhandlungen gegen jagd- und fischereirechtliche Bestimmungen des Kantons bestraft worden sind.
 
 <sup>2</sup> Die zuständige Dienststelle kann die Jagdberechtigung bei Missachtung von jagdrechtlichen Bestimmungen entziehen. In diesem Fall ist ihr der Fähigkeitsausweis zurückzugeben. <sup>14</sup>
 
@@ -359,7 +359,7 @@ Die Verhütung von Wildschaden soll die nachhaltige Bewirtschaftung der Wälder 
 
 ## § 46 Revierkommission <a id="art-46"></a>
 
-<sup>1</sup> Die Einwohnergemeinde mit dem grössten Gebietsanteil wählt für jedes Jagdrevier eine Revierkommission. Sie besteht aus einem Vertreter des zuständigen Gemeinderates, einem Vertreter der Jagdgesellschaft, dem zuständigen Revierförster und einem Vertreter der Grundbesitzer.
+<sup>1</sup> Die Einwohnergemeinde mit dem grössten Gebietsanteil wählt für jedes Jagdrevier eine Revierkommission. Sie besteht aus einem Vertreter der zuständigen Gemeinde, einem Vertreter der Jagdgesellschaft, dem zuständigen Revierförster und einem Vertreter der Grundbesitzer. <sup>29a</sup>
 
 <sup>2</sup> Die Revierkommission berät die Grundbesitzer und empfiehlt ihnen die zur Verhütung von Wildschaden erforderlichen und zumutbaren Schutzvorkehren und legt die beitragsberechtigte Summe fest.
 
@@ -511,9 +511,7 @@ Luzern, 5. Dezember 1989
 
 Im Namen des Grossen Rates
 
-Der Präsident: Martin Senn
-
-Der Staatsschreiber: Viktor Baumeler * K 1989 2304 und G 1990 365. Vom Bundesrat am 28. Juni 1990 genehmigt.
+Der Präsident: Martin Senn Der Staatsschreiber: Viktor Baumeler * K 1989 2304 und G 1990 365. Vom Bundesrat am 28. Juni 1990 genehmigt.
 
 1 SR 922.0
 
@@ -530,6 +528,8 @@ Der Staatsschreiber: Viktor Baumeler * K 1989 2304 und G 1990 365. Vom Bundesrat
 7 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
 8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+8a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
@@ -565,11 +565,13 @@ Der Staatsschreiber: Viktor Baumeler * K 1989 2304 und G 1990 365. Vom Bundesrat
 
 25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
-26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97). 27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
-27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97). 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
 29 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+29a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 30 SR 281.1
 
@@ -605,3 +607,6 @@ Der Staatsschreiber: Viktor Baumeler * K 1989 2304 und G 1990 365. Vom Bundesrat
 |---|---|---|---|---|---|---|
 
 ordnung, Änderung
+
+| 4. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 11, 46 | geändert |
+|---|---|---|---|---|---|---|

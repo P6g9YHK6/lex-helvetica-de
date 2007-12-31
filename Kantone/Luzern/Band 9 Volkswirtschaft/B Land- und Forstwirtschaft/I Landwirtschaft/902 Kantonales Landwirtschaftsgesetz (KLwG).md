@@ -4,7 +4,7 @@ nr: "902"
 title: "Kantonales Landwirtschaftsgesetz"
 short: "KLwG"
 link: "https://srl.lu.ch/app/de/texts_of_law/902"
-version_date: "2006-08-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1995-09-12"
 in_force_since: "2006-08-01"
@@ -51,13 +51,15 @@ Ein Anspruch auf Beiträge und Darlehen besteht, soweit das Recht nichts anderes
 
 <sup>3</sup> Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
+<sup>4</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat. <sup>2a</sup>
+
 ## § 6 Erhebung und Kontrolle von Daten <a id="art-6"></a>
 
 <sup>1</sup> Der Kanton erhebt und kontrolliert in Zusammenarbeit mit den Gemeinden die landwirtschaftlichen Betriebsdaten, die für bundesrechtliche und kantonalrechtliche Massnahmen benötigt werden. Er führt diese Daten nach.
 
 <sup>2</sup> Die Gemeinden bezeichnen eine verantwortliche Person. Diese kann auch für Kontrollaufgaben (Erstkontrollen) beigezogen werden.
 
-<sup>3</sup> Die Betriebsdaten sind entsprechend den Bestimmungen des Datenschutzgesetzes <sup>3</sup>    den vom Regierungsrat in der Verordnung angeführten Stellen und Organisationen vollständig oder in Teilen zugänglich. <sup>4</sup>
+<sup>3</sup> Die Betriebsdaten sind entsprechend den Bestimmungen des Datenschutzgesetzes <sup>3</sup> den vom Regierungsrat in der Verordnung angeführten Stellen und Organisationen vollständig oder in Teilen zugänglich. <sup>4</sup>
 
 <sup>4</sup> Der Regierungsrat kann im Interesse einer effizienten Verwaltung auch Dritten, die mit dem Vollzug der Landwirtschaftsgesetzgebung gemäss § 7 betraut sind, Einsicht in die Daten gewähren. <sup>4</sup>
 
@@ -73,13 +75,11 @@ I. Landwirtschaftliche und bäuerlich-hauswirtschaftliche Berufsbildung und Bera
 
 1\. Allgemeine Bestimmungen
 
-## § 8 <sup>und</sup> 9 <sup>4a</sup> <a id="art-8"></a> <a id="art-9"></a>
+§§ 8 <sup>und</sup> 9 <sup>4a</sup>
 
 ## § 10 Landwirtschaftliche Bildungs- und Beratungszentren <sup>5</sup> <a id="art-10"></a>
 
-<sup>1</sup> Der Kanton unterhält landwirtschaftliche Bildungs- und Beratungszentren sowie ein milchwirtschaftliches Bildungszentrum. Diese Zentren unterstehen dem Gesetz über die Berufsbildung und die Weiterbildung. <sup>5a</sup>
-
-Absatz 2 <sup>5</sup>
+<sup>1</sup> Der Kanton unterhält landwirtschaftliche Bildungs- und Beratungszentren sowie ein milchwirtschaftliches Bildungszentrum. Diese Zentren unterstehen dem Gesetz über die Berufsbildung und die Weiterbildung. <sup>5a</sup> Absatz 2 <sup>5</sup>
 
 <sup>3</sup> Den landwirtschaftlichen Bildungs- und Beratungszentren ist ein landwirtschaftlicher Betrieb angegliedert, der den Bedürfnissen der Schule, der praktischen Landwirtschaft, der nachhaltigen Bewirtschaftung sowie der Information der Bevölkerung zu dienen hat.
 
@@ -91,27 +91,27 @@ Absatz 4 <sup>5a</sup>
 
 Zwischentitel <sup>5b</sup>
 
-## § 11-20 <sup>5b</sup> <a id="art-11"></a> <a id="art-12"></a> <a id="art-13"></a> <a id="art-14"></a> <a id="art-15"></a> <a id="art-16"></a> <a id="art-17"></a> <a id="art-18"></a> <a id="art-19"></a> <a id="art-20"></a>
+§§ 11-20 <sup>5b</sup>
 
 Zwischentitel <sup>5b</sup>
 
-## § 21-24 <sup>5b</sup> <a id="art-21"></a> <a id="art-22"></a> <a id="art-23"></a> <a id="art-24"></a>
+§§ 21-24 <sup>5b</sup>
 
 Zwischentitel <sup>5b</sup>
 
-## § 25-26 <sup>5b</sup> <a id="art-25"></a> <a id="art-26"></a>
+§§ 25-26 <sup>5b</sup>
 
-<sup>5.</sup> Betriebsberatung
+5\. Betriebsberatung
 
 ## § 27 Aufgabe <a id="art-27"></a>
 
-<sup>1</sup> Die landwirtschaftliche und bäuerlich-hauswirtschaftliche Betriebsberatung hilft den in der Landwirtschaft und in den landwirtschaftlichen Spezialberufen Beschäftigten, berufsbezogene Probleme zu lösen und sich den wirtschaftlichen, technischen, ökologischen und sozialen Verhältnissen anzupassen.
+<sup>1</sup> Die Beratung dient dazu, Personen, die in der Landwirtschaft, in der bäuerlichen Hauswirtschaft, in landwirtschaftlichen Organisationen oder im Rahmen der Entwicklung des ländlichen Raums tätig sind, zu informieren und in der berufsorientierten Weiterbildung zu unterstützen. <sup>5c</sup>
 
 <sup>2</sup> Sie fördert insbesondere auch die überbetriebliche Zusammenarbeit und die volkswirtschaftliche Vernetzung.
 
 ## § 28 Beratungsdienste <a id="art-28"></a>
 
-<sup>1</sup> Der Kanton unterhält Beratungsdienste, die in der Regel den landwirtschaftlichen Bildungszentren angegliedert sind.
+<sup>1</sup> Der Kanton stellt die Beratung auf kantonaler Ebene sicher. Er kann selber Beratungsdienste unterhalten, die in der Regel den landwirtschaftlichen Bildungszentren angegliedert sind. <sup>5d</sup>
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere die Erhebung von Beratungsgebühren.
 
@@ -119,9 +119,9 @@ Zwischentitel <sup>5b</sup>
 
 Die zuständige Dienststelle koordiniert die Betriebsberatung.
 
-## § 30 Beiträge <a id="art-30"></a>
+## § 30 <sup>6a</sup> Beiträge <a id="art-30"></a>
 
-Der Kanton kann an die von mehreren Kantonen oder Berufsorganisationen geschaffenen Beratungs- und Kontrolldienste bzw. Fachstellen sowie an Qualitätskontrollen und besondere Leistungen auf dem Gebiet des Beratungswesens Beiträge ausrichten.
+Der Kanton kann an kantonal oder regional tätige Beratungs- und Kontrolldienste beziehungsweise Fachstellen sowie an Qualitätskontrollen und besondere Leistungen auf dem Gebiet der Beratung Beiträge ausrichten.
 
 <sup>6.</sup> Versuche und Studien
 
@@ -149,9 +149,7 @@ a.    Güterzusammenlegungen, Gesamtmeliorationen, freiwillige Arrondierungen,
 
 b.   Entwässerungen von Kulturland, Bachverbauungen, Rekultivierungen,
 
-c.    Massnahmen zur Verhinderung und Behebung von Verwüstungen oder von Gefährdungen des Kulturlands und landwirtschaftlicher Bauten und Anlagen durch Naturereignisse,
-
-d.   Massnahmen zur Verhinderung von Erosion.
+c.    Massnahmen zur Verhinderung und Behebung von Verwüstungen oder von Gefährdungen des Kulturlands und landwirtschaftlicher Bauten und Anlagen durch Naturereignisse, d.   Massnahmen zur Verhinderung von Erosion.
 
 <sup>3</sup> Erschliessungen sind:
 
@@ -169,7 +167,7 @@ a.    Aus- und Neusiedlungen,
 
 b.   bauliche Massnahmen zur rationelleren Bewirtschaftung von bäuerlichen Betrieben und zur Erfüllung von neuen Tier- und Gewässerschutzvorschriften,
 
-c.    Wohnbauten,
+Unterabsatz c <sup>6b</sup>
 
 d.   Alpgebäude.
 
@@ -187,11 +185,11 @@ Für die Beiträge der Eigentümerinnen und Eigentümer an Strukturverbesserunge
 
 ## § 35 Ansätze <a id="art-35"></a>
 
-<sup>1</sup> Der Kanton kann Beiträge gewähren von höchstens
+<sup>1</sup> Der Kanton kann unter Einschluss des Gemeindeanteils gemäss § 38 Beiträge gewähren
 
-a.    28 Prozent der anerkannten Kosten landwirtschaftlicher Hochbauten,
+a.    an die anrechenbaren Kosten der landwirtschaftlichen Hochbauten nach den bundesrechtlichen Vorgaben,
 
-b.   40 Prozent der anerkannten Kosten aller übrigen Strukturverbesserungen.
+b.   bei allen übrigen Strukturverbesserungen im Umfang von höchstens 55 Prozent der anrechenbaren Kosten. <sup>8a</sup>
 
 <sup>2</sup> Wenn möglich sind die Beiträge pauschal zu gewähren.
 
@@ -207,17 +205,17 @@ Der Grosse Rat stellt alljährlich im Voranschlag einen Rahmenkredit für die Un
 
 <sup>3.</sup> Beiträge der Gemeinden
 
-## § 38 Beitragspflicht und Beitragshöhe <a id="art-38"></a>
+## § 38 <sup>8b</sup> Beitragshöhe <a id="art-38"></a>
 
-<sup>1</sup> Die Einwohnergemeinden haben an die vom Kanton unterstützten Strukturverbesserungen angemessene Beiträge zu leisten.
+<sup>1</sup> Die Gemeinden beteiligen sich mit einem Anteil von 25 Prozent am Beitrag gemäss § 35 Absatz 1.
 
-<sup>2</sup> Die Mindesthöhe der Gemeindebeiträge wird vom Regierungsrat festgelegt. Die Gemeinden sind anzuhören.
+<sup>2</sup> An Massnahmen mit hohem Nutzen für einzelne Gemeinden können diese zusätzliche Beiträge leisten.
 
 <sup>4.</sup> Durchführung von Strukturverbesserungen
 
 ## § 39 Verfahren <a id="art-39"></a>
 
-<sup>1</sup> Der Regierungsrat regelt das Verfahren bei Strukturverbesserungen.
+<sup>1</sup> Der Regierungsrat regelt das Verfahren bei Strukturverbesserungen. Die Mitsprache der Gemeinden bei der Durchführung der einzelnen Massnahmen und Werke ist sicherzustellen. <sup>8c</sup>
 
 <sup>2</sup> Gemeinschaftliche Massnahmen und Werke gelten als beschlossen, wenn mindestens ein Drittel der Grundeigentümerinnen und -eigentümer, denen zugleich mehr als die Hälfte des betroffenen Bodens gehört, dem Unternehmen zustimmt. Grundeigentümerinnen und -eigentümer, die an der Beschlussfassung nicht mitwirken, gelten als zustimmend.
 
@@ -260,6 +258,8 @@ Vor dem Beschluss zur Durchführung einer Güterzusammenlegung hat die Gemeinde 
 <sup>2</sup> Der Landbedarf für öffentliche Zwecke sowie für Schutzzonen und ökologische Ausgleichsflächen ist durch einen freihändigen Erwerb oder Einwurf andern Landes zu decken. Soweit dies nicht möglich ist, ist der Regierungsrat berechtigt, vom eingeworfenen Wert des Bodens einen weiteren prozentualen Abzug zu machen, der zum Verkehrswert zu entschädigen ist.
 
 <sup>3</sup> Die Kostentragung richtet sich nach den Bestimmungen der Natur- und Landschaftsschutzgesetzgebung.
+
+<sup>7.</sup> Vorkaufsrecht
 
 ## § 46 <sup>11</sup> Vorkaufsrecht von Körperschaften <a id="art-46"></a>
 
@@ -357,7 +357,7 @@ a.    die zuständige Dienststelle als Bewilligungsbehörde nach den Artikeln 60
 
 b.   das zuständige Departement als Aufsichtsbehörde nach Artikel 83 Absatz 3 BGBB,
 
-c.    der Gemeinderat für die Anmerkung im Grundbuch nach Artikel 86 BGBB.
+c.    die Gemeinde für die Anmerkung im Grundbuch nach Artikel 86 BGBB <sup>19a</sup>   .
 
 ## § 58 <sup>20</sup> Landwirtschaftliches Gewerbe <a id="art-58"></a>
 
@@ -371,17 +371,15 @@ Zuständige Behörden im Sinn des Artikels 53 des Bundesgesetzes über die landw
 
 a.    die zuständige Dienststelle als Bewilligungsbehörde; sie zieht bei Bedarf zur Beratung Fachleute bei,
 
-b.   der Gemeinderat als einspracheberechtigte Behörde.
+b.   die Gemeinde als einspracheberechtigte Behörde <sup>22a</sup>   .
 
 ## § 60 <sup>23</sup> Vorpachtrecht <a id="art-60"></a>
 
 Die Nachkommen des Verpächters eines landwirtschaftlichen Gewerbes, welche dieses selber bewirtschaften wollen und dafür geeignet sind, haben das Vorpachtrecht im Sinn des landwirtschaftlichen Pachtrechts.
 
-C. Produktionsgestaltung
+C. Produktionsgestaltung I. Landwirtschaft und Umwelt
 
-## § 61 <sup>24</sup> <a id="art-61"></a>
-
-I. Landwirtschaft und Umwelt    Ökologie in der Landwirtschaft
+## § 61 <sup>24</sup> Ökologie in der Landwirtschaft <a id="art-61"></a>
 
 Die zuständige Dienststelle fördert durch Ausbildung, Beratung und Aufklärung die ökologische Bewirtschaftung. Sie arbeitet eng mit den landwirtschaftlichen Bildungszentren und den Beratungsdiensten zusammen.
 
@@ -415,9 +413,9 @@ Der Regierungsrat erlässt Weisungen über die ökologischen Mindestanforderunge
 
 II. Tierproduktion
 
-## § 66 Förderung der Tierzucht <a id="art-66"></a>
+## § 66 <sup>24c</sup> Förderung der Tierzucht <a id="art-66"></a>
 
-Der Kanton und die Gemeinden fördern im Rahmen der Bundesvorschriften die Tierzucht. Der Kanton kann darüber hinaus zusätzliche Massnahmen unterstützen.
+Der Kanton kann kantonal oder regional tätige Zuchtorganisationen im Rahmen von Leistungsvereinbarungen unterstützen. Er kann zudem Beiträge an kantonale und regionale Tierausstellungen und zur Förderung von Selbsthilfemassnahmen für die Vermarktung von Zuchtvieh ausrichten.
 
 ## § 67 Förderung arbeitsteiliger Produktion <a id="art-67"></a>
 
@@ -425,9 +423,7 @@ Der Kanton und die Gemeinden fördern im Rahmen der Bundesvorschriften die Tierz
 
 <sup>2</sup> Er kann Massnahmen zur Erhaltung eines gut funktionierenden Marktsystems unterstützen.
 
-## § 68 <sup>25</sup> Vollzug <a id="art-68"></a>
-
-Die zuständige Dienststelle vollzieht die eidgenössischen und die kantonalen Massnahmen zur Förderung der Tierzucht und des Viehabsatzes.
+## § 68 <sup>25</sup> <a id="art-68"></a>
 
 ## § 69 <sup>26</sup> <a id="art-69"></a>
 
@@ -565,7 +561,7 @@ VIII. Landwirtschaftliches Arbeitsverhältnis
 
 ## § 93 Normalarbeitsvertrag <a id="art-93"></a>
 
-<sup>1</sup> Der Regierungsrat erlässt gemäss Artikel 359 des schweizerischen Obligationenrechts (OR) <sup>35</sup>    einen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis.
+<sup>1</sup> Der Regierungsrat erlässt gemäss Artikel 359 des schweizerischen Obligationenrechts (OR) <sup>35</sup> einen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis.
 
 <sup>2</sup> Der Normalarbeitsvertrag gilt auch für landwirtschaftliche Lehrverhältnisse, soweit er für die Lehrlinge im Vergleich zum Lehrvertrag günstiger ist.
 
@@ -689,23 +685,39 @@ Der Staatsschreiber: Viktor Baumeler * K 1995 2576 und G 1995 421
 
 2 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
+2a Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 3 SRL Nr. 38
 
 4 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-4a Aufgehoben durch Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem1. August 2006.
+4a Aufgehoben durch Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006.
 
 5 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150), wurde die Sachüberschrift neu gefasst und Absatz 2 aufgehoben.
 
-5a Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem1. August 2006, wurde Absatz 1 neu gefasst und Absatz 4 aufgehoben.
+5a Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurde Absatz 1 neu gefasst und Absatz 4 aufgehoben.
 
-5b Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem1. August 2006, wurden die Paragraphen11–26 sowie die Zwischentitel B.2–B.4 (2. Landwirtschaftliche und Spezialberufe; 3. Bäuerlich-hauswirtschaftliche Bildung; 4. Weiterbildung) aufgehoben.
+5b Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurden die Paragraphen 11–26 sowie die Zwischentitel B.2–B.4 (2. Landwirtschaftliche und Spezialberufe; 3. Bäuerlichhauswirtschaftliche Bildung; 4. Weiterbildung) aufgehoben.
+
+5c Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+5d Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+
+6a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+6b Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 7 SRL Nr. 732
 
 8 Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+8a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+8b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+8c Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 9 SRL Nr. 755
 
@@ -717,9 +729,7 @@ Der Staatsschreiber: Viktor Baumeler * K 1995 2576 und G 1995 421
 
 13 SR 910.1
 
-14 SR 910.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+14 SR 910.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
 16 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
@@ -729,11 +739,17 @@ Der Staatsschreiber: Viktor Baumeler * K 1995 2576 und G 1995 421
 
 19 SR 211.412.11
 
+19a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 20 Vom Bund genehmigt am 23. Juni 1997.
 
 21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-22 SR 221.213.2 23 Vom Bund genehmigt am 23. Juni 1997.
+22 SR 221.213.2
+
+22a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+23 Vom Bund genehmigt am 23. Juni 1997.
 
 24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
@@ -741,7 +757,9 @@ Der Staatsschreiber: Viktor Baumeler * K 1995 2576 und G 1995 421
 
 24b SR 910.14
 
-25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+24c Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+25 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 26 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
@@ -765,9 +783,7 @@ Der Staatsschreiber: Viktor Baumeler * K 1995 2576 und G 1995 421
 
 36 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-37 SRL Nr. 40
-
-38 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+37 SRL Nr. 40 38 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 39 SRL Nr. 755
 
@@ -787,7 +803,9 @@ Der Staatsschreiber: Viktor Baumeler * K 1995 2576 und G 1995 421
 
 47 G XV 212 (SRL Nr. 920)
 
-48 G XI 227 (SRL Nr. 922) 49 G XVI 160 (SRL Nr. 923)
+48 G XI 227 (SRL Nr. 922)
+
+49 G XVI 160 (SRL Nr. 923)
 
 50 G XIII 236 (SRL Nr. 938)
 
@@ -823,5 +841,10 @@ Der Staatsschreiber: Viktor Baumeler * K 1995 2576 und G 1995 421
 
 titel B.2<sup>−</sup><sup>B.4</sup> Berufsbildung und
 
-| die Weiterbildung | § 10 | geändert |
-|---|---|---|
+| die Weiterbildung | § 10 | geändert | | | | |
+|---|---|---|---|---|---|---|
+| 6. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 5, 57, 59 | geändert |
+| 7. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 68 | aufgehoben |
+| §§ 27, 28, 30, 33, 35, | geändert |
+
+38, 39, 66

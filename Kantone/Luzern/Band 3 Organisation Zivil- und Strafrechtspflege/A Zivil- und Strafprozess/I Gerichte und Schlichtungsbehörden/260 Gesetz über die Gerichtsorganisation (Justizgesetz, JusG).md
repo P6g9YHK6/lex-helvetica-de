@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Gerichtsorganisation"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -17,7 +17,7 @@ vom 28. Januar 1913<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Vorschlag des Regierungsrates <sup>1</sup>   und das Gutachten einer Kommission,
+auf den Vorschlag des Regierungsrates <sup>1</sup>    und das Gutachten einer Kommission,
 
 beschliesst:
 
@@ -39,7 +39,7 @@ B. Zusammensetzung und Wahl
 
 <sup>1</sup> Der Grosse Rat bestimmt die Zahl der vollamtlichen Mitglieder, die Zahl und den Beschäftigungsgrad der hauptamtlichen Mitglieder sowie die Zahl der Ersatzleute des Obergerichts durch Grossratsbeschluss. <sup>5</sup>
 
-<sup>2</sup> Die Wahl erfolgt nach § 74 der Staatsverfassung <sup>6</sup>   auf eine Amtsdauer von vier Jahren. <sup>7</sup>
+<sup>2</sup> Die Wahl erfolgt nach § 74 der Staatsverfassung <sup>6</sup> auf eine Amtsdauer von vier Jahren. <sup>7</sup>
 
 <sup>3</sup> Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten Mitglieder und Ersatzleute des Obergerichts treten ihr Amt am 1. Juni nach der Wahl an. <sup>8</sup>
 
@@ -53,11 +53,11 @@ C. Unvereinbarkeit
 
 <sup>1</sup> Die Mitglieder des Obergerichts dürfen keine andere Erwerbstätigkeit ausüben und weder der kantonalen noch einer kommunalen Legislative oder Exekutive angehören.
 
-<sup>2</sup> Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission <sup>11</sup>   des Grossen Rates durch Zustellung sämtlicher Entscheide.
+<sup>2</sup> Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission <sup>11</sup>    des Grossen Rates durch Zustellung sämtlicher Entscheide.
 
 <sup>3</sup> Durch die Nebenerwerbstätigkeit dürfen die Unabhängigkeit und die Vertrauenswürdigkeit des Richters nicht beeinträchtigt werden. Ausgeschlossen ist insbesondere die Tätigkeit als Anwalt, Sachwalter, Treuhänder, Notar oder ähnliches sowie als Mitarbeiter in der kantonalen Verwaltung.
 
-<sup>4</sup> Im übrigen gelten die Unvereinbarkeitsgründe nach den §§ 3–5 des Gesetzes über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 <sup>12</sup>  .
+<sup>4</sup> Im übrigen gelten die Unvereinbarkeitsgründe nach den §§ 3–5 des Gesetzes über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 <sup>12</sup>   .
 
 <sup>5</sup> Das Obergericht erlässt ein Reglement über die weiteren Voraussetzungen für die Bewilligung einer Nebenerwerbstätigkeit.
 
@@ -85,9 +85,7 @@ a.    die erste Kammer mit fünf Richtern,
 
 b.   die zweite Kammer mit fünf Richtern,
 
-c.    die Justizkommission mit drei Richtern,
-
-d.   die Schuldbetreibungs- und Konkurskommission mit drei Richtern,
+c.    die Justizkommission mit drei Richtern, d.   die Schuldbetreibungs- und Konkurskommission mit drei Richtern,
 
 e.    die Kriminal- und Anklagekommission mit drei Richtern.
 
@@ -111,7 +109,7 @@ Zweiter Abschnitt: Kriminalgericht
 
 <sup>1</sup> Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der Kriminalgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Grossratsbeschluss. Das Kriminalgericht legt den Beschäftigungsgrad der haupt- und der nebenamtlichen Mitglieder vor der erstmaligen Wahl fest. <sup>20</sup>
 
-<sup>2</sup> Die Wahl erfolgt gemäss § 80 der Staatsverfassung <sup>21</sup>  . <sup>19</sup>
+<sup>2</sup> Die Wahl erfolgt gemäss § 80 der Staatsverfassung <sup>21</sup> . <sup>19</sup>
 
 <sup>3</sup> Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten Mitglieder und Ersatzleute des Kriminalgerichts treten ihr Amt am 1. Juni nach der Wahl an. <sup>19</sup>
 
@@ -129,7 +127,7 @@ Zur Besorgung der Kanzleigeschäfte wählt das Kriminalgericht die nötigen Geri
 
 D. Amtliche Verteidiger
 
-<sup>1</sup> Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren aus den nach dem Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 <sup>24</sup>   zur Parteivertretung zugelassenen Anwälten mehrere amtliche Verteidiger. <sup>25</sup>
+<sup>1</sup> Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren aus den nach dem Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 <sup>24</sup>    zur Parteivertretung zugelassenen Anwälten mehrere amtliche Verteidiger. <sup>25</sup>
 
 <sup>2</sup> Die amtlichen Verteidiger besorgen die ihnen von der Strafprozessordnung übertragenen Aufgaben.
 
@@ -171,9 +169,7 @@ B. Zusammensetzung I. Anzahl und Wahl der Richter
 
 a.    fünf bis elf Mitgliedern,
 
-b.   einem bis drei Amtsgerichtspräsidenten aus dem Kreis der Mitglieder,
-
-c.    einem bis fünf Ersatzmitgliedern <sup>27</sup>  .
+b.   einem bis drei Amtsgerichtspräsidenten aus dem Kreis der Mitglieder, c.    einem bis fünf Ersatzmitgliedern <sup>27</sup>   .
 
 <sup>2</sup> Die Neuwahl findet jeweils im ersten Jahr nach der Neuwahl des Grossen Rates statt. <sup>28</sup>
 
@@ -251,11 +247,7 @@ III. Organisation a. Konstituierung
 
 ## § 28 <sup>42</sup> <a id="art-28"></a>
 
-## § 29 E. Gerichtsgebäude <a id="art-29"></a>
-
-<sup>1</sup> Die Gerichtshauptorte stellen auf ihre Kosten den Gerichtsbehörden die erforderlichen Räumlichkeiten für die Sitzungen und andere Amtsgeschäfte, sowie die notwendigen Lokale zur Archivierung und feuersichern Aufbewahrung der Akten und Protokolle zur Verfügung. Diese Räumlichkeiten dürfen sich nicht in einem Wirtshause befinden.
-
-<sup>2</sup> Wenn ein Amtsgericht infolge Sonderorganisation einen ausserordentlichen Raumbedarf aufweist, kann der Regierungsrat die übrigen Einwohnergemeinden des Gerichtsbezirkes zu Beiträgen an die dem Gerichtshauptort entstehenden Raumkosten verpflichten. <sup>43</sup>
+## § 29 <sup>43</sup> <a id="art-29"></a>
 
 Vierter Abschnitt: Friedensrichter
 
@@ -295,11 +287,11 @@ II. Der Gerichtsbezirk Luzern-Land umfasst folgende Friedensrichterkreise:
 
 14\.   Malters,
 
-15\.   Schwarzenberg. III. Der Gerichtsbezirk Hochdorf umfasst folgende Friedensrichterkreise:
+15\.   Schwarzenberg.
 
-<sup>1.</sup> Ballwil,
+III. Der Gerichtsbezirk Hochdorf umfasst folgende Friedensrichterkreise:
 
-2\.   Hochdorf,
+<sup>1.</sup> Ballwil, 2.   Hochdorf,
 
 3\.   Hohenrain,
 
@@ -351,11 +343,11 @@ Ziffer 8 <sup>43c</sup>
 
 10\.   Triengen, <sup>43c</sup>
 
-11\.   Winikon, 12.   Gunzwil,
+11\.   Winikon,
 
-13\.   Beromünster,
+12\.   Gunzwil,
 
-14\.   Neudorf,
+13\.   Beromünster, 14.   Neudorf,
 
 15\.   Pfeffikon,
 
@@ -407,11 +399,11 @@ Ziffer 6 <sup>43f</sup>
 
 12\.   Schötz,
 
-Ziffer 13 <sup>43g</sup> Ziffer 14 <sup>43h</sup>
+Ziffer 13 <sup>43g</sup>
 
-15\.   Pfaffnau,
+Ziffer 14 <sup>43h</sup>
 
-16\.   Reiden,
+15\.   Pfaffnau, 16.   Reiden,
 
 Ziffer 17 <sup>43h</sup>
 
@@ -457,7 +449,9 @@ VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
 
 <sup>1</sup> Jeder Friedensrichterkreis wählt einen Friedensrichter.
 
-<sup>2</sup> Die Neuwahl findet alle vier Jahre jeweils am gleichen Tag wie die Neuwahl der Amtsgerichte statt. <sup>45</sup> § 32 <sup>46</sup> C. Zuständigkeit
+<sup>2</sup> Die Neuwahl findet alle vier Jahre jeweils am gleichen Tag wie die Neuwahl der Amtsgerichte statt. <sup>45</sup>
+
+## § 32 <sup>46</sup> <a id="art-32"></a>
 
 <sup>1</sup> Der Friedensrichter bemüht sich um die Vermittlung von Zivil- und Injurienstreitigkeiten, soweit ihn die Zivil- und die Strafprozessordnung als zuständig erklären.
 
@@ -491,9 +485,11 @@ Siebenter Abschnitt: Schlichtungsbehörde für Miete und Pacht <sup>52</sup>
 
 <sup>1</sup> Vor der Schlichtungsbehörde für Miete und Pacht sind Streitigkeiten aus Miete und nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen anhängig zu machen.
 
-<sup>2</sup> Zuständigkeit und Organisation richten sich nach dem Gesetz über die Schlichtungsbehörde für Miete und Pacht <sup>54</sup>  . Zwischentitel <sup>55</sup>
+<sup>2</sup> Zuständigkeit und Organisation richten sich nach dem Gesetz über die Schlichtungsbehörde für Miete und Pacht <sup>54</sup>   .
 
 ## § 35<sup>bis</sup><sup>56</sup> <a id="art-35bis"></a>
+
+Zwischentitel 55
 
 Achter Abschnitt: Arbeitsgericht <sup>57</sup>
 
@@ -573,7 +569,7 @@ Bis zur Einführung des Grundbuches gelten für das Handänderungs- und Hypothek
 
 <sup>2.</sup> Für jeden Hypothekarkreis wird ein Hypothekarschreiber gewählt. Er ist für mehrere Kreise wählbar.
 
-<sup>3.</sup> Dem Hypothekarschreiber obliegt die Führung der Hypothekarkanzlei im Sinn von § 107 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch <sup>65</sup>  . <sup>66</sup>
+<sup>3.</sup> Dem Hypothekarschreiber obliegt die Führung der Hypothekarkanzlei im Sinn von § 107 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch <sup>65</sup>   . <sup>66</sup>
 
 4\.   Der Hypothekarschreiber wird vom Obergericht für die Dauer von vier Jahren gewählt. Die Amtsdauer endigt, sobald das Grundbuch im Hypothekarkreis eingeführt ist.
 
@@ -619,7 +615,7 @@ g.    alle weitern mit diesem Gesetze in Widerspruch stehenden Gesetzesbestimmun
 
 ## § 4 C. Vollziehung <a id="art-4-2"></a>
 
-Dieses Gesetz über die Gerichtsorganisation und die Zivilprozessordnung ist dem Regierungsrate zur Bekanntmachung <sup>76</sup>   und – vorbehältlich einer allfälligen Volksabstimmung <sup>77</sup>   – zur Vollziehung mitzuteilen und urschriftlich ins Staatsarchiv niederzulegen.
+Dieses Gesetz über die Gerichtsorganisation und die Zivilprozessordnung ist dem Regierungsrate zur Bekanntmachung <sup>76</sup>    und – vorbehältlich einer allfälligen Volksabstimmung <sup>77</sup>    – zur Vollziehung mitzuteilen und urschriftlich ins Staatsarchiv niederzulegen.
 
 Luzern, 28. Januar 1913
 
@@ -717,15 +713,13 @@ Die Sekretäre: J. Banz, Andr. Zimmermann * G IX 315. Fassung des Titels gemäss
 
 42 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 
-43 Eingefügt durch G über die Abänderung der Gerichtsorganisation und der Strafprozessordnung vom 26. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 618).
+43 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 43a Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben.
 
 43b Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
 
-43c Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst.
-
-43d Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
+43c Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst. 43d Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
 
 43e Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 200).
 
@@ -970,3 +964,6 @@ Titel vor § 37<sup>bis</sup><sup>; § 37</sup><sup>bis</sup> §§ 37<sup>ter</s
 |---|---|---|---|---|---|
 
 gung der Einwohnergemeinden Hohenrain und Lieli
+
+| 44. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 29 | aufgehoben |
+|---|---|---|---|---|---|---|

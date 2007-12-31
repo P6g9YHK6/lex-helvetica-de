@@ -3,7 +3,7 @@ canton: "LU"
 nr: "211"
 title: "Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht"
 link: "https://www.lexfind.ch/fe/de/tol/10545"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -15,7 +15,7 @@ vom 3. Februar 1994<sup>*</sup>
 
 Das Obergericht des Kantons Luzern,
 
-gestützt auf § 80 Absatz 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EGZGB) vom 20. November 2000 <sup>1</sup>  , <sup>2</sup>
+gestützt auf § 80 Absatz 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EGZGB) vom 20. November 2000 <sup>1</sup>   , <sup>2</sup>
 
 beschliesst:
 
@@ -27,7 +27,7 @@ I. Organisation und Zuständigkeit
 
 <sup>2</sup> Das Obergericht wählt für die Amtsdauer der gerichtlichen Behörden den Präsidenten, ein ständiges Mitglied und zwei Ersatzmitglieder.
 
-<sup>3</sup> Das dritte Mitglied wird von Fall zu Fall vom Gemeinderat jener Gemeinde gewählt, in der das landwirtschaftliche Gewerbe oder Grundstück gelegen ist.
+<sup>3</sup> Das dritte Mitglied wird von Fall zu Fall von jener Gemeinde gewählt, in der das landwirtschaftliche Grundstück gelegen ist. <sup>2a</sup>
 
 <sup>4</sup> Die Kommission kann als weiteres Mitglied mit beratender Stimme einen Aktuaren beiziehen, der über juristische Kenntnisse verfügt. Sofern ein Amtsgerichtsschreiber als Aktuar beigezogen werden soll, ist dies mit dem zuständigen Amtsgerichtspräsidenten abzusprechen.
 
@@ -37,9 +37,9 @@ I. Organisation und Zuständigkeit
 
 a. sachliche
 
-<sup>1</sup> Die Kommission für bäuerliches Erbrecht hat laut § 78 EGZGB <sup>3</sup>   folgende Befugnisse: <sup>4</sup>
+<sup>1</sup> Die Kommission für bäuerliches Erbrecht hat laut § 78 EGZGB <sup>3</sup> folgende Befugnisse: <sup>4</sup>
 
-1\.   Bestimmung des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem Gesamthandsverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss Artikel 11 ff. und 21 des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) <sup>5</sup>  , 2.   Zuweisung von Betriebsinventar oder von nichtlandwirtschaftlichen Nebengewerben gemäss Artikel 15 BGBB,
+1\.   Bestimmung des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem Gesamthandsverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss Artikel 11 ff. und 21 des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) <sup>5</sup>   , 2.   Zuweisung von Betriebsinventar oder von nichtlandwirtschaftlichen Nebengewerben gemäss Artikel 15 BGBB,
 
 3\.   Teilung landwirtschaftlicher Gewerbe gemäss Artikel 16 BGBB, wobei vor Erlass des Entscheids die Genehmigung der Bewilligungsbehörde einzuholen ist.
 
@@ -116,9 +116,9 @@ II. Verfahren
 
 <sup>3</sup> Das Gesuch kann, sobald der Mangel behoben ist, erneuert werden.
 
-## § 9 Ernennung eines nichtständigen Mitgliedes <a id="art-9"></a>
+## § 9 <sup>6a</sup> Ernennung eines nichtständigen Mitglieds <a id="art-9"></a>
 
-Sind die Voraussetzungen zur Einleitung des Verfahrens gegeben, so ersucht der Präsident den Gemeinderat jener Gemeinde, in der das landwirtschaftliche Gewerbe oder Grundstück gelegen ist, um Ernennung des nichtständigen Kommissionsmitgliedes.
+Sind die Voraussetzungen zur Einleitung des Verfahrens gegeben, so ersucht der Präsident jene Gemeinde, in der das landwirtschaftliche Grundstück gelegen ist, um Ernennung des nichtständigen Kommissionsmitgliedes.
 
 ## § 10 Schriftliche Anträge <a id="art-10"></a>
 
@@ -180,13 +180,13 @@ Die Kommission fällt ihren Entscheid in geheimer Beratung mit Stimmenmehrheit, 
 
 a.    die Bezeichnung der urteilenden Kommission, die Namen der mitwirkenden Kommissionsmitglieder und des Aktuars;
 
-b.   die Namen der Erben, die am Verfahren als Partei teilgenommen haben, sowie ihrer Vertreter;
-
-c.    die Namen der übrigen Erben;
+b.   die Namen der Erben, die am Verfahren als Partei teilgenommen haben, sowie ihrer Vertreter; c.    die Namen der übrigen Erben;
 
 d.   die wesentlichen Angaben über das streitige landwirtschaftliche Gewerbe oder Grundstück;
 
-e.    die aufgrund der mündlichen Verhandlung bereinigten streitigen Begehren (Streitfrage); f.    die kurz gefassten Entscheidsgründe (Motive);
+e.    die aufgrund der mündlichen Verhandlung bereinigten streitigen Begehren (Streitfrage);
+
+f.    die kurz gefassten Entscheidsgründe (Motive);
 
 g.    den Rechtsspruch (Dispositiv);
 
@@ -218,7 +218,7 @@ Nehmen am Verfahren alle Erben teil und stimmen sie unterschriftlich einem Vergl
 
 <sup>2</sup> Bei verweigerter oder verzögerter Rechtshilfe, rechtswidriger Begünstigung oder ungebührlicher Behandlung kann jederzeit beim Obergericht Beschwerde geführt werden.
 
-<sup>3</sup> Das Beschwerdeverfahren richtet sich nach den Vorschriften der Luzerner Zivilprozessordnung <sup>7</sup>  .
+<sup>3</sup> Das Beschwerdeverfahren richtet sich nach den Vorschriften der Luzerner Zivilprozessordnung <sup>7</sup> .
 
 ## § 23 Zustellungen <a id="art-23"></a>
 
@@ -294,7 +294,9 @@ IV. Schlussbestimmungen
 
 ## § 34 Aufhebung der bisherigen Verordnung <a id="art-34"></a>
 
-a. Grundsatz Die Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht vom 22. Februar 1962 <sup>8</sup> wird aufgehoben.
+a. Grundsatz
+
+Die Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht vom 22. Februar 1962 <sup>8</sup> wird aufgehoben.
 
 ## § 35 b. Ausnahme <a id="art-35b"></a>
 
@@ -322,6 +324,8 @@ Der Gerichtsschreiber: Meier * K 1994 1217 und G 1994 57
 
 2 Fassung des Ingresses gemäss Änderung vom 17. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 141).
 
+2a Fassung gemäss Änderung vom 29. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 401).
+
 3 SRL Nr. 200
 
 4 Fassung des Einleitungssatzes gemäss Änderung vom 17. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 141).
@@ -329,6 +333,8 @@ Der Gerichtsschreiber: Meier * K 1994 1217 und G 1994 57
 5 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 6 Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 259).
+
+6a Fassung gemäss Änderung vom 29. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 401).
 
 7 SRL Nr. 260a
 
@@ -339,3 +345,4 @@ Der Gerichtsschreiber: Meier * K 1994 1217 und G 1994 57
 | Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
 | 1.  Änderung | 17. 5. 01 | — | G 2001 141 | Ingress, § 2 | geändert |
 | 2.  Änderung | 5. 10. 06 | — | G 2006 259 | § 4 | geändert |
+| 3.  Änderung | 29. 11. 07 | — | G 2007 401 | §§ 1, 9 | geändert |

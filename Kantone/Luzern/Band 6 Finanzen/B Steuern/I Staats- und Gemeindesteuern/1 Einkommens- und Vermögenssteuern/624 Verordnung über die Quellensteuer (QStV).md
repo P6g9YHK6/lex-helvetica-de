@@ -4,7 +4,7 @@ nr: "624"
 title: "Verordnung über die Quellensteuer"
 short: "QStV"
 link: "https://srl.lu.ch/app/de/texts_of_law/624"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2020-06-30"
 in_force_since: "2001-01-01"
@@ -129,7 +129,7 @@ III. Gemeinsame Bestimmungen
 
 <sup>2</sup> Das Amt für Migration hat der Dienststelle Steuern <sup>15a</sup>    neu zugezogene erwerbstätige ausländische Personen zu melden. <sup>16</sup>
 
-<sup>3</sup> Die Gemeindekanzleien haben der Dienststelle Steuern <sup>15a</sup>    An- und Abmeldung sowie Zivilstandsänderungen erwerbstätiger ausländischer Personen ohne Niederlassungsbewilligung zu melden. <sup>16</sup>
+<sup>3</sup> Die Gemeinden haben der Steuerverwaltung An- und Abmeldung sowie Zivilstandsänderungen erwerbstätiger ausländischer Personen ohne Niederlassungsbewilligung zu melden. <sup>16a</sup>
 
 ## § 15 Veranlagungsbehörde <a id="art-15"></a>
 
@@ -149,9 +149,7 @@ III. Gemeinsame Bestimmungen
 
 ## § 17 Erlass <a id="art-17"></a>
 
-Die Dienststelle Steuern kann Schuldnern der steuerbaren Leistung, die den Steuerabzug gutgläubig nicht oder nicht richtig vorgenommen haben, die Nachzahlung der Steuer ganz oder teilweise erlassen, wenn deren Überwälzung auf die Steuerpflichtigen nicht mehr möglich ist.
-
-## § 18 <sup>19</sup> Rückerstattung der Kirchensteuer <a id="art-18"></a>
+Die Dienststelle Steuern kann Schuldnern der steuerbaren Leistung, die den Steuerabzug gutgläubig nicht oder nicht richtig vorgenommen haben, die Nachzahlung der Steuer ganz oder teilweise erlassen, wenn deren Überwälzung auf die Steuerpflichtigen nicht mehr möglich ist. § 18 <sup>19</sup>            Rückerstattung der Kirchensteuer
 
 <sup>1</sup> Gehört die steuerpflichtige Person keiner staatlich anerkannten Kirchgemeinde an und erfolgte der Steuerabzug versehentlich mit der Kirchensteuer, erstattet die Dienststelle Steuern des Kantons auf Gesuch hin die im Steuerabzug enthaltene Kirchensteuer zurück. § 118 Absatz 1 StG gilt sinngemäss.
 
@@ -193,7 +191,39 @@ Die Dienststelle Steuern des Kantons kann dem Schuldner oder der Schuldnerin der
 
 <sup>2</sup> Die Dienststelle Steuern des Kantons leistet quartalsweise provisorische Akontozahlungen an die anspruchsberechtigten Gemeinwesen.
 
-IV. Schlussbestimmungen
+IV. Vereinfachtes Abrechnungsverfahren <sup>22a</sup>
+
+## § 22a <sup>22b</sup> Anwendbares Recht <a id="art-22a"></a>
+
+Sofern sich aus den §§ 59a und 101 Absatz 1 StG sowie aus den §§ 22a–22e dieser Verordnung nichts anderes ergibt, gelten die Bestimmungen des Steuergesetzes über die Quellensteuer und die Bestimmungen dieser Verordnung sinngemäss auch für das vereinfachte Abrechnungsverfahren.
+
+## § 22b <sup>22c</sup> Besteuerungsgrundlage <a id="art-22b"></a>
+
+Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHV-Ausgleichskasse gemeldeten Bruttolohns erhoben.
+
+## § 22c <sup>22d</sup> Ablieferung der Quellensteuer durch den Arbeitgeber <a id="art-22c"></a>
+
+<sup>1</sup> Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947
+
+<sup>22e</sup> über das vereinfachte Abrechnungsverfahren sinngemäss.
+
+<sup>2</sup> Wird die Steuer auf die Mahnung der AHV-Ausgleichskasse hin nicht bezahlt, erstattet diese der Steuerbehörde des Kantons Meldung, in welchem der Arbeitgeber den Sitz oder Wohnsitz hat. Die Steuerbehörde bezieht die Steuer nach den Bestimmungen des Steuergesetzes.
+
+## § 22d <sup>22f</sup> Ablieferung der Quellensteuer durch die AHV-Ausgleichskassen <a id="art-22d"></a>
+
+<sup>1</sup> Die AHV-Ausgleichskassen haben die im vereinfachten Abrechnungsverfahren eingegangenen Quellensteuern an die Steuerbehörde des Kantons abzuliefern, in welchem die steuerpflichtige Person Ende Jahr der massgebenden Abrechnungsperiode ihren Wohnsitz hatte.
+
+<sup>2</sup> Hat die steuerpflichtige Person Wohnsitz oder Aufenthalt im Ausland, haben die AHV-Ausgleichskassen die im vereinfachten Abrechnungsverfahren eingegangenen Quellensteuern an die Steuerbehörde des Kantons abzuliefern, in welchem die steuerpflichtige Person Ende Jahr der massgebenden Abrechnungsperiode ihren Arbeitsort hatte.
+
+<sup>3</sup> Sind der AHV-Ausgleichskasse weder Wohnsitz noch Arbeitsort der steuerpflichtigen Person bekannt, sind die Quellensteuern mit der Steuerbehörde am Sitz oder Wohnsitz des Arbeitgebers abzurechnen und dieser abzuliefern.
+
+<sup>4</sup> Die Quellensteuern sind jährlich bis spätestens Ende März des Folgejahres abzurechnen und abzuliefern.
+
+## § 22e <sup>22g</sup> Bezugsprovision der AHV-Ausgleichskassen <a id="art-22e"></a>
+
+Den AHV-Ausgleichskassen wird eine Bezugsprovision von 10 Prozent der abgelieferten Quellensteuern gewährt.
+
+V. Schlussbestimmungen
 
 ## § 23 Aufhebung eines Erlasses <a id="art-23"></a>
 
@@ -209,7 +239,9 @@ Im Namen des Regierungsrates
 
 Der Schultheiss: Egli
 
-Der Staatsschreiber: Baumeler Anhang zur Quellensteuerverordnung <sup>24</sup> * G 1994 374
+Der Staatsschreiber: Baumeler
+
+Anhang zur Quellensteuerverordnung <sup>24</sup> * G 1994 374
 
 1 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -245,6 +277,8 @@ Der Staatsschreiber: Baumeler Anhang zur Quellensteuerverordnung <sup>24</sup> *
 
 16 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 
+16a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 17 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 
 18 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
@@ -257,6 +291,18 @@ Der Staatsschreiber: Baumeler Anhang zur Quellensteuerverordnung <sup>24</sup> *
 
 22 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 
+22a Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+
+22b Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286). 22c Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+
+22d Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+
+22e SR 831.101; AS 2007 359
+
+22f Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+
+22g Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+
 23 V XV 363 (SRL Nr. 624)
 
 24 Aufgehoben durch Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297). Tabelle der Änderungen der Verordnung über die Quellensteuer vom 8. November 1994 (G 1994 374)
@@ -268,3 +314,5 @@ Der Staatsschreiber: Baumeler Anhang zur Quellensteuerverordnung <sup>24</sup> *
 | 2.  Änderung | 28. 9. 99 | — | G 1999 289 | §§ 5, 19 | geändert |
 | 3.  Änderung | 8. 9. 00 | — | G 2000 297 | Anhang Ingress, §§ 1–5, 7, 12–16, 18, 20, 22 | aufgehoben geändert |
 | 4.  Änderung | 1. 12. 06 | — | G 2006 377 | §§ 1, 6, 7, 14 | geändert |
+| 5.  Änderung | 21. 8. 07 | — | G 2007 286 | Titel vor § 22a, § 22a–e | eingefügt |
+| 6.  Änderung | 11. 12. 07 | — | G 2007 445 | § 14 | geändert |

@@ -4,7 +4,7 @@ nr: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/866a"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1995-12-12"
 in_force_since: "2002-06-01"
@@ -17,7 +17,7 @@ vom 12. Dezember 1995<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absätze 1 und 4, 13 Absatz 3 und 20 Absatz 2 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 <sup>1</sup>   , <sup>2</sup>
+gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absatz 2 und 20 Absatz 2 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995<sup>1</sup>   , <sup>2</sup>
 
 auf Antrag des Gesundheits- und Sozialdepartementes,
 
@@ -37,17 +37,15 @@ Ein Anspruch auf Prämienverbilligung besteht, soweit die anrechenbaren Prämien
 
 ## § 2a <sup>6</sup> Prämienverbilligung für Kinder und junge Erwachsene <a id="art-2a"></a>
 
-<sup>1</sup> Die Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes vom 24. Januar 1995 erfüllt sind.
+<sup>1</sup> Die Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss§ 5 des Prämienverbilligungsgesetzes vom 24. Januar 1995 erfüllt sind und ihr steuerbares Einkommen 100000 Franken nicht übersteigt.
 
-<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden um die Hälfte verbilligt, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind.
+<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und ihr steuerbares Einkommen 100000 Franken nicht übersteigt. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, ist das mit dem steuerbaren Einkommen der Eltern zusammengerechnete Einkommen massgebend.
 
 ## § 2b <sup>7</sup> Leistungen bei mehreren Ansprüchen <a id="art-2b"></a>
 
-Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 festgesetzt werden, abzuziehen.
+Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 festgesetzt werden, abzuziehen. III. Berechnungsgrundlagen
 
-## § 3 <sup>8</sup> <a id="art-3"></a>
-
-III. Berechnungsgrundlagen           Anrechenbare Prämien <sup>9</sup>
+## § 3 <sup>8</sup> Anrechenbare Prämien <sup>9</sup> <a id="art-3"></a>
 
 Zur Berechnung des Anspruchs auf Prämienverbilligung gelten die vom Bund festgelegten monatlichen Durchschnittsprämien für die obligatorische Krankenpflegeversicherung. Die monatlichen Durchschnittsprämien werden auf den nächsten Franken gerundet.
 
@@ -101,13 +99,13 @@ Für Angehörige von EFTA-Staaten und ihre Familienangehörigen, die nach Artike
 
 IV. Geringfügige Beträge
 
-## § 7 <sup>24</sup> Ausschluss der Auszahlung <a id="art-7"></a>
+## § 7 <sup>24</sup> <a id="art-7"></a>
 
 Liegt der gesamte Anspruch auf Prämienverbilligung unter 300 Franken, wird der Betrag nicht ausbezahlt. Dies gilt auch bei einem Gesamtanspruch im Sinn von § 5 Absatz 2 des Prämienverbilligungsgesetzes.
 
-## § 7a <sup>25</sup> Meldung an die Dienststelle Steuern des Kantons <sup>25a</sup> <a id="art-7a"></a>
+## § 7a <sup>25</sup> Meldung an die Dienststelle Steuern des Kantons <sup>26</sup> <a id="art-7a"></a>
 
-Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 <sup>26</sup>    meldet die Ausgleichskasse der Dienststelle Steuern des Kantons <sup>25a</sup>    diejenigen Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
+Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 <sup>27</sup>    meldet die Ausgleichskasse der Dienststelle Steuern des Kantons <sup>26</sup>    diejenigen Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
 
 V. Schlussbestimmungen
 
@@ -133,7 +131,7 @@ Der Staatsschreiber: Baumeler * K 1995 3554 und G 1995 502
 
 1 SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-2 Fassung des Ingresses gemäss Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
+2 Fassung des Ingresses gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 381).
 
 3 Fassung gemäss Änderung vom 14. Mai 2002, in Kraft seit dem 1. Juni 2002 (G 2002 142).
 
@@ -141,7 +139,7 @@ Der Staatsschreiber: Baumeler * K 1995 3554 und G 1995 502
 
 5 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
 
-6 Eingefügt durch Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
+6 Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 381).
 
 7 Eingefügt durch Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
 
@@ -181,7 +179,7 @@ Der Staatsschreiber: Baumeler * K 1995 3554 und G 1995 502
 
 25 Eingefügt durch Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
 
-25a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 26 SR 642.11 Tabelle der Änderungen der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 (G 1995 502)
+26 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 27 SR 642.11 Tabelle der Änderungen der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 (G 1995 502)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -203,3 +201,6 @@ Der Staatsschreiber: Baumeler * K 1995 3554 und G 1995 502
 | 10. | Änderung | 22. 11. 05 | — | G 2005 417 | § 2 | geändert |
 | 11. | Änderung | 28. 11. 06 | — | G 2006 358 | Titel vor § 2, §§ 2, 3, 4, 7 | geändert |
 | §§ 2a, 2b | eingefügt |
+| 12. | Änderung | 20. 11. 07 | K 2007 3424 | G 2007 381 | Ingress, § 2a | geändert |
+
+Ausschluss der Auszahlung

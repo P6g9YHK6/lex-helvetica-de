@@ -4,7 +4,7 @@ nr: "680"
 title: "Gebührengesetz"
 short: "GebG"
 link: "https://srl.lu.ch/app/de/texts_of_law/680"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1993-09-14"
 in_force_since: "1994-01-01"
@@ -85,7 +85,9 @@ b.   so zu staffeln sind, dass den öffentlichen Interessen und Zielen des Gemei
 
 <sup>2</sup> Sie kann regeln, dass für besonders umfangreiche und zeitraubende Geschäfte die Gebühr bis zum Anderthalbfachen des Maximalansatzes erhöht wird.
 
-<sup>3</sup> Für Leistungen, zu denen das Gemeinwesen gesetzlich nicht verpflichtet ist, können die Gebühren nach den Honoraransätzen der Berufsverbände oder privater Fachleute bemessen werden. III. Gebührenordnungen
+<sup>3</sup> Für Leistungen, zu denen das Gemeinwesen gesetzlich nicht verpflichtet ist, können die Gebühren nach den Honoraransätzen der Berufsverbände oder privater Fachleute bemessen werden.
+
+III. Gebührenordnungen
 
 ## § 12 Rechtsform <a id="art-12"></a>
 
@@ -181,13 +183,13 @@ c.    besondere Gründe vorliegen.
 
 <sup>3</sup> Die Verjährung beginnt nicht oder steht still,
 
-a.    wenn ein beschwerdefähiger Entscheid verlangt wird,
-
-b.   während eines Einsprache- oder Verwaltungsgerichtsbeschwerdeverfahrens,
+a.    wenn ein beschwerdefähiger Entscheid verlangt wird, b.   während eines Einsprache- oder Verwaltungsgerichtsbeschwerdeverfahrens,
 
 c.    solange eine Gebührenforderung gestundet ist.
 
-<sup>4</sup> Die Verjährung beginnt neu mit a.    jeder auf Feststellung der Gebührenforderung gerichteten Amtshandlung, die der gebührenpflichtigen Person zur Kenntnis gebracht wird,
+<sup>4</sup> Die Verjährung beginnt neu mit
+
+a.    jeder auf Feststellung der Gebührenforderung gerichteten Amtshandlung, die der gebührenpflichtigen Person zur Kenntnis gebracht wird,
 
 b.   jeder Anerkennung der Gebührenforderung durch die gebührenpflichtige Person,
 
@@ -235,7 +237,7 @@ VI. Strafbestimmungen
 
 ## § 29 Zuständigkeit und Verfahren <a id="art-29"></a>
 
-<sup>1</sup> Das Verfahren wegen Hinterziehung kantonaler Gebühren ist durch das Finanzdepartement einzuleiten, das Verfahren wegen Hinterziehung kommunaler Gebühren durch den Gemeinderat.
+<sup>1</sup> Das Verfahren wegen Hinterziehung kantonaler Gebühren ist durch das Finanzdepartement einzuleiten, das Verfahren wegen Hinterziehung kommunaler Gebühren durch die Gemeinde. <sup>3b</sup>
 
 <sup>2</sup> Die Einleitung des Verfahrens ist der betroffenen Person schriftlich zu eröffnen. Das rechtliche Gehör ist ihr einzuräumen. Die betroffene Person kann verlangen, dass sie zur Tat einvernommen wird.
 
@@ -243,17 +245,19 @@ VI. Strafbestimmungen
 
 <sup>4</sup> Gegen den Entscheid kann die betroffene Person innert 30 Tagen seit der Eröffnung Verwaltungsgerichtsbeschwerde erheben. Dem Verwaltungsgericht steht die Ermessenskontrolle zu.
 
-<sup>5</sup> Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes <sup>4</sup>   .
+<sup>5</sup> Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes <sup>4</sup> .
 
 ## § 30 Verjährung <a id="art-30"></a>
 
 <sup>1</sup> Das Recht, ein Verfahren wegen Gebührenhinterziehung einzuleiten, erlischt zwei Jahre nach dem Zeitpunkt, in dem das zuständige Gemeinwesen Kenntnis von der Hinterziehung erhalten hat. Steht die Verjährung still oder wird sie unterbrochen, tritt sie in jedem Fall nach fünf Jahren ein.
 
-<sup>2</sup> Stillstand oder Unterbrechung der Verjährung richten sich nach § 23 Absätze 3 und 4. VII. Schlussbestimmungen
+<sup>2</sup> Stillstand oder Unterbrechung der Verjährung richten sich nach § 23 Absätze 3 und 4.
+
+VII. Schlussbestimmungen
 
 ## § 31 Aufhebung bisherigen Rechts <a id="art-31"></a>
 
-<sup>1</sup> Das Gesetz über den Gebührenbezug vom 15. Mai 1945 <sup>5</sup>    wird aufgehoben.
+<sup>1</sup> Das Gesetz über den Gebührenbezug vom 15. Mai 1945 <sup>5</sup> wird aufgehoben.
 
 <sup>2</sup> Bisher erlassene Gebührenordnungen des Kantons und der Gemeinden bleiben gültig, soweit sie den Bestimmungen dieses Gesetzes nicht widersprechen.
 
@@ -281,13 +285,20 @@ Der Staatsschreiber: Viktor Baumeler * K 1993 2211 und G 1993 394
 
 3a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
+3b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 4 SRL Nr. 40
 
 5 G XIII 154 (SRL Nr. 680)
 
 6 Die Referendumsfrist ist am 19. November 1993 unbenützt abgelaufen (K 1993 2917). Tabelle der Änderungen des Gebührengesetzes vom 14. September 1993 (G 1993 394)
 
-| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
-|---|---|---|---|
-| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
-| 1.  Strafprozess- 11. 9. 06 ordnung, Änderung | K 2006 2147 | G 2006 277 § 28 | geändert |
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 28 | geändert |
+
+ordnung, Änderung
+
+| 2. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | § 29 | geändert |
+|---|---|---|---|---|---|---|

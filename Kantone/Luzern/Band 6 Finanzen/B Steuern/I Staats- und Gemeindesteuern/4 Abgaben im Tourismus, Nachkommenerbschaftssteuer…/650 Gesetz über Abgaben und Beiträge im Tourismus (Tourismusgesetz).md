@@ -4,26 +4,26 @@ nr: "650"
 title: "Gesetz über Abgaben und Beiträge im Tourismus"
 short: "Tourismusgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/650"
-version_date: "2001-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1996-01-30"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz)
+# Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz)
 
-\* vom 30. Januar 1996
+vom 30. Januar 1996<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-<sup>1</sup> , nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994
+nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994 <sup>1</sup>   ,
 
 beschliesst:
 
 I. Allgemeine Bestimmungen
 
-# § 1 Zweck und Ziele <a id="art-1"></a>
+## § 1 Zweck und Ziele <a id="art-1"></a>
 
 <sup>1</sup> Dieses Gesetz bezweckt die Förderung des Tourismus. Es regelt die Finanzierung der Förderungsmassnahmen und die Zuständigkeiten.
 
@@ -47,9 +47,15 @@ d.   die Staatsbeiträge.
 
 <sup>2</sup> Er erstellt ein kantonales Tourismusleitbild und unterbreitet es dem Grossen Rat periodisch zur Kenntnisnahme.
 
-<sup>3</sup> Das Volkswirtschaftsdepartement ergreift alle erforderlichen Massnahmen, soweit nicht andere Instanzen damit beauftragt sind.
+<sup>3</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement <sup>2</sup> ergreift alle erforderlichen Massnahmen, soweit nicht andere Instanzen damit beauftragt sind.
 
-II. Beherbergungsabgabe, Kurtaxe und Tourismusabgabe a. Kantonale Beherbergungsabgabe
+<sup>4</sup> Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für den Tourismus zuständige Stelle der Gemeinde der Gemeinderat. <sup>3</sup>
+
+II. Beherbergungsabgabe, Kurtaxe und Tourismusabgabe
+
+1\. Beherbergungsabgabe
+
+a. Kantonale Beherbergungsabgabe
 
 ## § 4 Zweck <a id="art-4"></a>
 
@@ -73,7 +79,7 @@ d.   vielfältige Dienstleistungen für den luzernischen Tourismus erbringen,
 
 e.    keine Gewinne ausschütten und andere Finanzierungsmöglichkeiten angemessen ausgeschöpft haben,
 
-f.    vom Volkswirtschaftsdepartement als beitragsberechtigt anerkannt sind.
+f.    vom Bau-, Umwelt- und Wirtschaftsdepartement als beitragsberechtigt anerkannt sind.
 
 ## § 7 Abgabepflicht <a id="art-7"></a>
 
@@ -91,7 +97,7 @@ c.    gewinnorientierte Schulen auf Internatsbasis betreibt.
 
 a.    Anstalten des Bundes, des Kantons und der Gemeinden,
 
-<sup>2</sup> steuerbefreit sind und ohne Gewinnabsicht Spitäler, b.   juristische Personen, die im Sinn von § 70 des Steuergesetzes Heilstätten, Schulinternate, Alters-, Ferien- und Erholungsheime betreiben,  <sup>2a</sup>
+b.   juristische Personen, die im Sinn von § 70 des Steuergesetzes <sup>4</sup>    steuerbefreit sind und ohne Gewinnabsicht Spitäler, Heilstätten, Schulinternate, Alters-, Ferien- und Erholungsheime betreiben, <sup>5</sup>
 
 c.    Sport-, Touristen- und Jugendvereinigungen, soweit sie ihre Unterkunftshäuser für eigene Zwecke verwenden,
 
@@ -109,17 +115,15 @@ d.   Personen mit steuerrechtlichem Wohnsitz am Abgabeort.
 
 ## § 9 Höhe der Abgabe <a id="art-9"></a>
 
-Die Beherbergungsabgabe beträgt 30 Rappen je Person und Logiernacht.
+<sup>1</sup> Die Beherbergungsabgabe beträgt 30 Rappen je Person und Logiernacht.
 
 <sup>2</sup> Der Regierungsrat kann die Abgabe auf maximal 80 Rappen erhöhen. Eine Erhöhung ist mindestens zwei Jahre vorher festzulegen. Er berücksichtigt dabei die finanziellen Bedürfnisse der touristischen Organisationen.
 
-## § 10 Veranlagung und Bezug <a id="art-10"></a>
+## § 10 <sup>6</sup> Veranlagung und Bezug <a id="art-10"></a>
 
-<sup>1</sup> Der Gemeinderat bezieht die Abgabe.
+<sup>1</sup> Die Gemeinde oder die von ihr beauftragte Stelle bezieht die Abgabe.
 
-<sup>2</sup> Er kann den Bezug der Abgabe einer örtlichen oder regionalen Tourismus- oder Gewerbeorganisation übertragen.
-
-<sup>3</sup> In streitigen Fällen erlässt der Gemeinderat einen Veranlagungsentscheid.
+<sup>2</sup> In streitigen Fällen erlässt die Gemeinde einen Veranlagungsentscheid.
 
 ## § 11 Überweisung <a id="art-11"></a>
 
@@ -137,7 +141,7 @@ b. Örtliche Beherbergungsabgabe
 
 Für die Veranlagung und den Bezug der Abgabe gilt § 10.
 
-2\. Kurtaxe
+<sup>2.</sup> Kurtaxe
 
 ## § 14 Grundsatz und Zweck <a id="art-14"></a>
 
@@ -149,7 +153,9 @@ Für die Veranlagung und den Bezug der Abgabe gilt § 10.
 
 <sup>1</sup> Die Kurtaxe ist von den Gästen den Inhaberinnen und Inhabern der Beherbergungsbetriebe gemäss Absatz 2 zu entrichten.
 
-Sie kann erhoben werden für jede Übernachtung von Gästen a.    in Hotels, Motels, Gasthäusern, Fremdenpensionen, Jugendherbergen und anderen Beherbergungsbetrieben,
+<sup>2</sup> Sie kann erhoben werden für jede Übernachtung von Gästen
+
+a.    in Hotels, Motels, Gasthäusern, Fremdenpensionen, Jugendherbergen und anderen Beherbergungsbetrieben,
 
 b.   in Fremdenzimmern, Ferienwohnungen, Ferienhäusern, auf Camping- oder Caravaningplätzen,
 
@@ -157,7 +163,7 @@ c.    in gewinnorientierten Schulen auf Internatsbasis.
 
 <sup>3</sup> Wer auf seinem Grundeigentum (Art. 655 ZGB) übernachtet, kann ebenfalls taxpflichtig erklärt werden, wenn sie oder er den gesetzlichen Wohnsitz nicht in der Gemeinde hat.
 
-<sup>4</sup> Die Kurtaxen sind dem Gemeinderat oder der von ihm beauftragten örtlichen oder regionalen Tourismus- oder Gewerbeorganisation abzuliefern.
+<sup>4</sup> Die Kurtaxen sind der Gemeinde oder der von ihr beauftragten Stelle abzuliefern. <sup>7</sup>
 
 ## § 16 Ausnahmen von der Abgabepflicht <a id="art-16"></a>
 
@@ -167,19 +173,27 @@ Ausgenommen von der Abgabepflicht sind Personen gemäss § 8 Absatz 2.
 
 <sup>1</sup> Die Kurtaxe wird pro Logiernacht erhoben.
 
-<sup>2</sup> Der Gemeinderat hat nach Anhören der örtlichen touristischen Organisationen in einem Reglement die Taxe im Rahmen von 40 Rappen bis 4 Franken festzulegen, wobei insbesondere die am Ort angebotenen Einrichtungen, Veranstaltungen und Dienstleistungen für die Gäste als Bemessungsgrundlage dienen.
+<sup>2</sup> Die Gemeinde hat nach Anhören der örtlichen touristischen Organisationen in einem rechtsetzenden Erlass die Taxe im Rahmen von 40 Rappen bis 4 Franken festzulegen, wobei insbesondere die am Ort angebotenen Einrichtungen, Veranstaltungen und Dienstleistungen für die Gäste als Bemessungsgrundlage dienen. <sup>8</sup>
 
 <sup>3</sup> Eigentümerinnen und Eigentümer von Ferienhäusern, Ferienwohnungen, Zelten und Wohnwagen können ihre Taxen in Form einer Jahrespauschale entrichten, ebenso Dauermieterinnen und -mieter, die solche Wohnungen für mindestens drei Monate im Kalenderjahr mieten. Gäste in Beherbergungsbetrieben gemäss § 15 Absatz 2a bezahlen ihre Kurtaxe auch bei Daueraufenthalt pro Logiernacht.
 
-<sup>4</sup> Der Gemeinderat hat im Reglement die Jahrespauschale im Rahmen von 50 bis 250 Franken festzulegen, wobei die am Ort angebotenen Einrichtungen, Veranstaltungen und Dienstleistungen für die Gäste und die Anzahl Betten im bewohnten Raum als Bemessungsgrundlage dienen.
+<sup>4</sup> Die Gemeinde hat in einem rechtsetzenden Erlass die Jahrespauschale im Rahmen von 50 bis 250 Franken festzulegen, wobei die am Ort angebotenen Einrichtungen, Veranstaltungen und Dienstleistungen für die Gäste und die Anzahl Betten im bewohnten Raum als Bemessungsgrundlage dienen. <sup>8</sup>
 
-<sup>5</sup> In Streitfällen entscheidet der Gemeinderat.
+<sup>5</sup> In Streitfällen entscheidet die Gemeinde. <sup>8</sup>
 
 ## § 18 Organisation, Aufsicht <a id="art-18"></a>
 
-<sup>1</sup> Das Inkasso und die Verwaltung der Kurtaxen besorgen der Gemeinderat oder eine von ihm beauftragte örtliche oder regionale Tourismus- oder Gewerbeorganisation.
+<sup>1</sup> Das Inkasso und die Verwaltung der Kurtaxen besorgen die Gemeinden oder die von ihnen beauftragten Stellen. <sup>9</sup>
 
-<sup>2</sup> Die Gemeinde erlässt nach Anhören der örtlichen touristischen Organisationen ein Reglement. In diesem Reglement sind namentlich festzulegen d.   die Höhe der Kurtaxe,
+<sup>2</sup> Die Gemeinde erlässt nach Anhören der örtlichen touristischen Organisationen ein Reglement. Darin sind namentlich festzulegen <sup>9</sup>
+
+a. die mit dem Inkasso und der Verwaltung der Kurtaxen beauftragte Stelle, <sup>9</sup>
+
+b.   der Kreis der Kurtaxenpflichtigen,
+
+c.    die Berechnungsmethode für die Kurtaxe,
+
+d.   die Höhe der Kurtaxe,
 
 e.    die Zeitabschnitte des Jahres, in denen Kurtaxen zu entrichten sind,
 
@@ -191,7 +205,7 @@ h.   die Verwendung der Kurtaxen,
 
 i.    die Aufsicht und die Rechnungsablage.
 
-<sup>3</sup> Der Gemeinderat beaufsichtigt den beauftragten Verein hinsichtlich Inkasso, Verwaltung und Verwendung der Kurtaxen. Der Verein ist verpflichtet, zuhanden des Gemeinderates jährlich Rechnung über die Kurtaxen abzulegen.
+<sup>3</sup> Die Gemeinde beaufsichtigt die Beauftragten hinsichtlich Inkasso, Verwaltung und Verwendung der Kurtaxen. Diese sind verpflichtet, zuhanden der Gemeinde jährlich Rechnung über die Kurtaxen abzulegen. <sup>9</sup>
 
 3\. Tourismusabgabe
 
@@ -207,11 +221,15 @@ i.    die Aufsicht und die Rechnungsablage.
 
 <sup>2</sup> Die jährliche Abgabe je Betrieb beziehungsweise Betriebsteil darf 1 Promille des tourismusbedingten Umsatzes und 20000 Franken nicht überschreiten. Die Abgabe kann als Pauschale erhoben werden. Die Pauschale wird nach der approximativen Höhe des tourismusbedingten Umsatzes abgestuft.
 
-<sup>3</sup> Der tourismusbedingte Umsatz ist durch die Abgabepflichtigen zu ermitteln. Auf Verlangen des Gemeinderates haben sie mündlich oder schriftlich wahrheitsgetreu Auskunft zu erteilen.
+<sup>3</sup> Der tourismusbedingte Umsatz ist durch die Abgabepflichtigen zu ermitteln. Auf Verlangen der Gemeinde haben sie mündlich oder schriftlich wahrheitsgetreu Auskunft zu erteilen. <sup>10</sup>
 
 <sup>4</sup> Nicht abgabepflichtig sind Personen gemäss § 19 Absatz 1, deren tourismusbedingter Umsatz weniger als 10 Prozent des Gesamtumsatzes des in der Gemeinde ansässigen Betriebs beziehungsweise Betriebsteils beträgt.
 
-In Streitfällen über die Abgabepflicht und die Höhe der Abgabe entscheidet der Gemeinderat. Die Gemeinden regeln die Einzelheiten der Tourismusabgabe in einem Reglement.
+<sup>5</sup> In Streitfällen über die Abgabepflicht und die Höhe der Abgabe entscheidet die Gemeinde. <sup>10</sup>
+
+## § 21 Organisation, Aufsicht <a id="art-21"></a>
+
+<sup>1</sup> Die Gemeinden regeln die Einzelheiten der Tourismusabgabe in einem Reglement.
 
 <sup>2</sup> In diesem Reglement sind insbesondere festzulegen
 
@@ -223,31 +241,29 @@ c.    das Inkasso und die Verwaltung der Abgabe,
 
 d.   die Aufsicht und die Rechnungsablage.
 
-<sup>3</sup> Das Inkasso und die Verwaltung der Abgabe können einer örtlichen oder regionalen Tourismus- oder Gewerbeorganisation übertragen werden.
-
-4\. Gemeinsame Bestimmungen
+Absatz 3 <sup>11</sup> 4. Gemeinsame Bestimmungen
 
 ## § 22 Widerhandlungen <a id="art-22"></a>
 
-<sup>1</sup> Abgabepflichtige, welche die ihnen obliegenden Melde- und Mitwirkungspflichten verletzen oder durch Verschweigen von Tatsachen oder durch unrichtige Angaben schuldhaft bewirken, dass keine oder zu niedrige Beherbergungsabgaben, Kurtaxen oder Tourismusabgaben abgeliefert werden, sind mit Busse bis zu 10 000 Franken zu bestrafen. Anstiftung und Gehilfenschaft sind strafbar.
+<sup>1</sup> Abgabepflichtige, welche die ihnen obliegenden Melde- und Mitwirkungspflichten verletzen oder durch Verschweigen von Tatsachen oder durch unrichtige Angaben schuldhaft bewirken, dass keine oder zu niedrige Beherbergungsabgaben, Kurtaxen oder Tourismusabgaben abgeliefert werden, sind mit Busse bis zu 10000 Franken zu bestrafen. Anstiftung und Gehilfenschaft sind strafbar.
 
 <sup>2</sup> Die vorenthaltenen Beherbergungsabgaben, Kurtaxen und Tourismusabgaben sind nachzuzahlen. Der zu leistende Verzugszins entspricht dem jeweils gültigen Zinsfuss für Nachsteuern gemäss kantonalem Steuerrecht.
 
-<sup>3</sup> Nachzahlungen verfügt der Gemeinderat.
+<sup>3</sup> Nachzahlungen verfügt die Gemeinde. <sup>12</sup>
 
 <sup>4</sup> Der Nachzahlungsanspruch verjährt acht Jahre nach Ablauf des Kalenderjahres, für das die Beherbergungsabgaben, Kurtaxen oder Tourismusabgaben geschuldet werden.
 
 ## § 23 Vollstreckbarkeit <a id="art-23"></a>
 
-Rechtskräftige Entscheide über die Erhebung der Beherbergungsabgaben, der Kurtaxen und der Tourismusabgaben sind vollstreckbaren
-
-<sup>3</sup> gleichgestellt. Urteilen im Sinn von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889
+Rechtskräftige Entscheide über die Erhebung der Beherbergungsabgaben, der Kurtaxen und der Tourismusabgaben sind vollstreckbaren Urteilen im Sinn von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 <sup>13</sup>    gleichgestellt.
 
 ## § 24 Rechtspflege <a id="art-24"></a>
 
-<sup>1</sup> Gegen Entscheide des Gemeinderates über die Veranlagung von Beherbergungsabgaben, Kurtaxen und Tourismusabgaben ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes vom 3. Juli 1972<sup>4</sup>  und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig.
+<sup>1</sup> Gegen Entscheide der Gemeinde über die Veranlagung von Beherbergungsabgaben, Kurtaxen und Tourismusabgaben ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes vom 3. Juli 1972 <sup>14</sup>    und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. <sup>15</sup>
 
-<sup>2</sup> Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu. III. Staatsbeiträge
+<sup>2</sup> Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+
+III. Staatsbeiträge
 
 ## § 25 Grundsatz <a id="art-25"></a>
 
@@ -255,76 +271,93 @@ Rechtskräftige Entscheide über die Erhebung der Beherbergungsabgaben, der Kurt
 
 <sup>2</sup> Beitragsberechtigt sind touristische Organisationen, welche die Voraussetzungen gemäss § 6 erfüllen.
 
-## § 26 Höhe des Staatsbeitrags <a id="art-26"></a>
+## . 17
 
-Die Höhe des jährlichen Staatsbeitrags entspricht in der Regel 50 Prozent des Ertrags der jährlichen Bewilligungsabgaben gemäss § 27 Absatz
+### § 26 Höhe des Staatsbeitrags <a id="art-26"></a>
 
-<sup>5</sup> <sup>6</sup> . 1 des Gastgewerbegesetzes vom 15. September 1997
+Die Höhe des jährlichen Staatsbeitrags entspricht in der Regel 50 Prozent des Ertrags der jährlichen Bewilligungsabgaben gemäss § 27 Absatz 1 des Gastgewerbegesetzes vom 15. September 1997 <sup>16</sup>
 
-## § 27 Berichterstattung <a id="art-27"></a>
+### § 27 Berichterstattung <a id="art-27"></a>
 
-Die beitragsberechtigten touristischen Organisationen erstatten dem Volkswirtschaftsdepartement jährlich Bericht über die Verwendung der Staatsbeiträge.
+Die beitragsberechtigten touristischen Organisationen erstatten dem Bau-, Umwelt- und Wirtschaftsdepartement jährlich Bericht über die Verwendung der Staatsbeiträge.
 
 IV. Übergangs- und Schlussbestimmungen
 
-## § 28 Vollzug <a id="art-28"></a>
+### § 28 Vollzug <a id="art-28"></a>
 
 Der Regierungsrat erlässt die zum Vollzug notwendigen Bestimmungen.
 
-## § 29 Höhe der kantonalen Beherbergungsabgabe <a id="art-29"></a>
+### § 29 Höhe der kantonalen Beherbergungsabgabe <a id="art-29"></a>
 
 Die kantonale Beherbergungsabgabe gemäss § 9 Absatz 1 gilt für die ersten drei Jahre nach Inkrafttreten des Gesetzes.
 
-## § 30 Anpassung bestehender Reglemente <a id="art-30"></a>
+### § 30 Anpassung bestehender Reglemente <a id="art-30"></a>
 
 Bestehende Kurtaxenreglemente sind, soweit erforderlich, innert zweier Jahre nach Inkrafttreten dieses Gesetzes anzupassen.
 
-## § 31 Aufhebung bisherigen Rechts <a id="art-31"></a>
+### § 31 Aufhebung bisherigen Rechts <a id="art-31"></a>
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben
 
-,
+a.    das Gesetz über die Kurtaxen vom 14. Mai 1968 <sup>18</sup>   ,
 
-<sup>7</sup> a.    das Gesetz über die Kurtaxen vom 14. Mai 1968
+b.   das Gesetz über die Beherbergungsabgaben vom 9. Mai 1972 <sup>19</sup>   .
 
-.
+### § 32 Inkrafttreten <a id="art-32"></a>
 
-<sup>8</sup> b.   das Gesetz über die Beherbergungsabgaben vom 9. Mai 1972
+Das Gesetz tritt am 1. Juli 1996 in Kraft. Es unterliegt dem fakultativen Referendum <sup>20</sup>   .
 
-## § 32 Inkrafttreten <a id="art-32"></a>
+Luzern, 30. Januar 1996
 
-. Der Staatsschreiber: Viktor Baumeler * K 1996 248 und G 1996 51
+Im Namen des Grossen Rates
 
-GR 1994 822
+Der Präsident: Oswin Bättig
 
-<sup>2</sup> SRL Nr. 620
+Der Staatsschreiber: Viktor Baumeler * K 1996 248 und G 1996 51
 
-<sup>2a</sup> Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+1 GR 1994 822
 
-<sup>3</sup> SR 281.1
+2 Departementsbezeichnung in den §§ 3, 6 und 27 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-<sup>4</sup> SRL Nr. 40
+3 Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-<sup>5</sup> SRL Nr. 980
+4 SRL Nr. 620
 
-<sup>6</sup> Fassung gemäss Gastgewerbegesetz vom 15. September 1997, in Kraft seit dem 1. Januar 1998 (G 1997 401).
+5 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
-<sup>7</sup> G XVII 341 (SRL Nr. 650)
+6 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-<sup>8</sup> G XVIII 171 (SRL Nr. 651)
+7 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-<sup>9</sup> Die Referendumsfrist lief am 3. April 1996 unbenützt ab (K 1996 981). Tabelle der Änderungen des Gesetzes über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996 (G 1996 51)
+8 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+9 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+10 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+11 Aufgehoben durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+12 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+13 SR 281.1
+
+14 SRL Nr. 40
+
+15 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+16 SRL Nr. 980
+
+17 Fassung gemäss Gastgewerbegesetz vom 15. September 1997, in Kraft seit dem 1. Januar 1998 (G 1997 401).
+
+18 G XVII 341 (SRL Nr. 650)
+
+19 G XVIII 171 (SRL Nr. 651)
+
+20 Die Referendumsfrist lief am 3. April 1996 unbenützt ab (K 1996 981). Tabelle der Änderungen des Gesetzes über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996 (G 1996 51)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
 | Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
 | 1.  Gastgewerbegesetz | 15. 9. 97 | K 1997 2527 | G 1997 401 | § 26 | geändert |
 | 2.  Steuergesetz | 22. 11. 99 | K 1999 3078 | G 2000 1 | § 8 | geändert |
-
-a. der mit dem Inkasso und der Verwaltung der Kurtaxen beauftragte Verein,
-
-b. der Kreis der Kurtaxenpflichtigen,
-
-c. die Berechnungsmethode für die Kurtaxe,
-
-<sup>9</sup> Das Gesetz tritt am 1. Juli 1996 in Kraft. Es unterliegt dem fakultativen Referendum Luzern, 30. Januar 1996 Im Namen des Grossen Rates Der Präsident: Oswin Bättig
+| 3.  Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 3, 10, 15, 17, 18, 20–22, 24 | geändert |

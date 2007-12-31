@@ -1,9 +1,9 @@
 ---
 canton: "LU"
 nr: "39"
-title: "Informatikverordnung"
+title: "Informatikverordnung --> 26a"
 link: "https://www.lexfind.ch/fe/de/tol/32242"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -67,7 +67,7 @@ Für die Bearbeitung von Informatikprojekten ist jeweils eine Projektorganisatio
 
 ### § 8 Leistungserbringer und -bezüger <a id="art-8"></a>
 
-<sup>1</sup> Leistungserbringer ist in erster Linie die Dienststelle Informatik und Dienste <sup>2a</sup>  . Weitere Leistungserbringer sind andere interne oder externe Dienstleister.
+<sup>1</sup> Leistungserbringer ist in erster Linie die Dienststelle Informatik <sup>2a</sup>  . Weitere Leistungserbringer sind andere interne oder externe Dienstleister.
 
 <sup>2</sup> Leistungsbezüger sind die Departemente, die Staatskanzlei, die Gerichte, die Dienststellen und Dritte.
 
@@ -99,7 +99,7 @@ a.    Mitglieder mit Stimmrecht:
 
 b.   Mitglieder mit beratender Funktion:
 
-–    der Vorsteher oder die Vorsteherin der Dienststelle Informatik und Dienste,
+–    der Vorsteher oder die Vorsteherin der Dienststelle Informatik,
 
 –    der oder die Datenschutzbeauftragte.
 
@@ -147,7 +147,7 @@ b.   betreffend Konzern-Informatik:
 
 –    Beantragung der Voranschlagskredite (Laufende Rechnung und Investitionsrechnung) und der Sonderkredite mit Umlagerung auf die Departemente, die Staatskanzlei, das Obergericht und das Verwaltungsgericht oder mit Weiterverrechnung an Dritte,
 
-c.    betreffend Dienststelle Informatik und Dienste:
+c.    betreffend Dienststelle Informatik:
 
 –    Empfehlung für deren Leistungsauftrag.
 
@@ -155,7 +155,7 @@ c.    betreffend Dienststelle Informatik und Dienste:
 
 ### § 14 Funktion und Zuständigkeit <a id="art-14"></a>
 
-<sup>1</sup> Der oder die Informatikgesamtverantwortliche (IGV) berät den Regierungsrat in allen Informatikfragen, hat den Vorsitz in der Informatikkommission und ist ausführendes Organ im Bereich der Konzern-Informatik.
+<sup>1</sup> Der oder die Informatikgesamtverantwortliche (IGV) berät den Regierungsrat in allen Informatikfragen, hat den Vorsitz in der Informatikkommission und ist ausführendes Organ im Bereich der Konzern- Informatik.
 
 <sup>2</sup> Er oder sie hat insbesondere folgende Aufgaben und Befugnisse:
 
@@ -177,11 +177,11 @@ b.   betreffend Konzern-Informatik:
 
 –    Durchführung des Informatik-Controllings gemäss den Controlling-Vorgaben der Informatikkommission.
 
-<sup>4.</sup> Dienststelle Informatik und Dienste
+<sup>4.</sup> Dienststelle Informatik
 
 ### § 15 Funktion und Zuständigkeit <a id="art-15"></a>
 
-<sup>1</sup> Die Dienststelle Informatik und Dienste erbringt im Rahmen ihres Leistungsauftrags Organisations- und Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
+<sup>1</sup> Die Dienststelle Informatik erbringt im Rahmen ihres Leistungsauftrags Organisations- und Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
 
 <sup>2</sup> Insbesondere erbringt sie ihre Dienstleistungen im Rahmen von Leistungsvereinbarungen und stellt für den Informatikbetrieb Infrastrukturen und personelle Ressourcen bereit.
 

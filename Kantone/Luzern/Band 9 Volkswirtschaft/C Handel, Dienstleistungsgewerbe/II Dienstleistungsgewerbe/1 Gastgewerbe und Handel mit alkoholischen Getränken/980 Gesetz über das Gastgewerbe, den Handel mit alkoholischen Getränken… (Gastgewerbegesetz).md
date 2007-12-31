@@ -4,7 +4,7 @@ nr: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbegesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/980"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1997-09-15"
 in_force_since: "2004-07-01"
@@ -137,7 +137,9 @@ b.   den Kleinhandel mit gebrannten Wassern.
 
 <sup>1</sup> Der Inhaber oder die Inhaberin der Bewilligung hat den Betrieb in eigener Verantwortung zu führen; im Gastgewerbe ist der Betrieb überdies persönlich zu führen.
 
-<sup>2</sup> Der Inhaber oder die Inhaberin der Bewilligung hat im Gastgewerbe für die Zeit der persönlichen Abwesenheit eine Person mit der Stellvertretung zu beauftragen, welche fähig ist, die erforderliche Mitverantwortung zu übernehmen. III. Bewilligungsvoraussetzungen
+<sup>2</sup> Der Inhaber oder die Inhaberin der Bewilligung hat im Gastgewerbe für die Zeit der persönlichen Abwesenheit eine Person mit der Stellvertretung zu beauftragen, welche fähig ist, die erforderliche Mitverantwortung zu übernehmen.
+
+III. Bewilligungsvoraussetzungen
 
 ## § 9 Persönliche Voraussetzungen <a id="art-9"></a>
 
@@ -171,9 +173,7 @@ f.    Brandschutz.
 
 a.    durch eine staatliche Prüfung,
 
-b.   durch Abschlusszeugnisse einer gastgewerblichen Fachschule,
-
-c.    durch Ausweise anderer Kantone.
+b.   durch Abschlusszeugnisse einer gastgewerblichen Fachschule, c.    durch Ausweise anderer Kantone.
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere der Prüfung und des Prüfungsnachweises, die Voraussetzungen für die Anerkennung der Abschlusszeugnisse von gastgewerblichen Fachschulen und der Ausweise anderer Kantone in der Verordnung.
 
@@ -283,11 +283,11 @@ Den Inhabern und Inhaberinnen einer Bewilligung gemäss § 6 Absatz 1a–c wird 
 
 <sup>2</sup> Die Bewilligungsinstanz kann in Einzelfällen frühere Öffnungszeiten bewilligen.
 
-<sup>3</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin kann in Einzelfällen bis zur Sperrstunde bei der Polizei um eine Verlängerung der Öffnungszeit bis spätestens 4.00 Uhr nachsuchen. Die Polizei hat den Gemeinderat über solche Verlängerungen periodisch zu informieren. Der Gemeinderat kann die Polizei in begründeten Fällen mittels Entscheid beauftragen, Verlängerungsbewilligungen zu verweigern.
+<sup>3</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin kann in Einzelfällen bis zur Sperrstunde bei der Polizei um eine Verlängerung der Öffnungszeit bis spätestens 4.00 Uhr nachsuchen. Die Polizei hat die Gemeinde über solche Verlängerungen periodisch zu informieren. Die Gemeinde kann die Polizei in begründeten Fällen mittels Entscheid beauftragen, Verlängerungsbewilligungen zu verweigern. <sup>2a</sup>
 
 ## § 25 Besondere Schliessungszeiten <a id="art-25"></a>
 
-<sup>1</sup> Die Bewilligungsinstanz kann für gastgewerbliche Betriebe dauernde Ausnahmen von der Schliessungszeit (inkl. Freinächte) und für Einzelanlässe Ausnahmen von der Schliessungszeit (inkl. Freinächte) bewilligen, wenn die öffentliche Ordnung und die Nachtruhe nicht beeinträchtigt werden. In begründeten Fällen kann der Gemeinderat die Aufhebung der Bewilligung verlangen.
+<sup>1</sup> Die Bewilligungsinstanz kann für gastgewerbliche Betriebe dauernde Ausnahmen von der Schliessungszeit (inkl. Freinächte) und für Einzelanlässe Ausnahmen von der Schliessungszeit (inkl. Freinächte) bewilligen, wenn die öffentliche Ordnung und die Nachtruhe nicht beeinträchtigt werden. In begründeten Fällen kann die Gemeinde die Aufhebung der Bewilligung verlangen. <sup>2b</sup>
 
 <sup>2</sup> Gastgewerbliche Betriebe, die von einem Verkaufsgeschäft oder einem ähnlichen Betrieb räumlich nicht getrennt sind, sind gleichzeitig mit dem Ladengeschäft zu schliessen.
 
@@ -315,15 +315,15 @@ d.   an Silvester,
 
 e.    an Sonntagen der Erneuerungswahlen des Grossen Rates, der Gemeinderäte sowie des National- und des Ständerates.
 
-<sup>2</sup> Der Gemeinderat kann zwischen dem Schmutzigen Donnerstag und dem Güdismontag für die gastgewerblichen Betriebe gemäss Absatz 1 weitere Freinächte bewilligen.
-
-VI. Abgaben
+<sup>2</sup> Die Gemeinde kann zwischen dem Schmutzigen Donnerstag und dem Güdismontag für die gastgewerblichen Betriebe gemäss Absatz 1 weitere Freinächte bewilligen. <sup>2c</sup> VI. Abgaben
 
 ## § 27 Bewilligungsabgaben; im allgemeinen <a id="art-27"></a>
 
 <sup>1</sup> Die jährliche Bewilligungsabgabe beträgt
 
-a.    für Beherbergungsbetriebe                                         Fr.     300.–     bis      Fr.   6 000.– b.   für Restaurationsbetriebe                                          Fr.     200.–     bis      Fr.   4 000.–
+a.    für Beherbergungsbetriebe                                         Fr.     300.–     bis      Fr.   6 000.–
+
+b.   für Restaurationsbetriebe                                          Fr.     200.–     bis      Fr.   4 000.–
 
 c.    für regelmässige Tanz- und
 
@@ -359,13 +359,17 @@ Wer eine Realwirtschaft führt, bezahlt für den anerkannten Realrechtsumfang 70
 
 <sup>3</sup> Bei Betrieben, die länger als zwei Monate pro Kalenderjahr geschlossen sind, reduziert sich die Bewilligungsabgabe anteilsmässig.
 
-## § 31 VII. Zuständigkeit <a id="art-31"></a>
+VII. Zuständigkeit
 
-Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Kantonspolizei <sup>2a</sup>    zuständig.
+## § 31 <a id="art-31"></a>
+
+<sup>1</sup> Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Kantonspolizei <sup>2d</sup> zuständig.
+
+<sup>2</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die für das Gastgewerbewesen zuständige Stelle der Gemeinderat. <sup>2e</sup>
 
 VIII. Strafbestimmungen
 
-## § 32 Strafe <sup>2b</sup> <a id="art-32"></a>
+## § 32 Strafe <sup>2f</sup> <a id="art-32"></a>
 
 <sup>1</sup> Mit Busse bis 5000 Franken werden bestraft
 
@@ -373,7 +377,7 @@ a.    vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 5, 8, 12 Ab
 
 b.   vorsätzliches oder fahrlässiges Nichtbeachten von Auflagen und Bedingungen in Bewilligungen.
 
-<sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Busse bis 10 000 Franken erkannt werden. <sup>2b</sup>
+<sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Busse bis 10 000 Franken erkannt werden. <sup>2f</sup>
 
 <sup>3</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -423,9 +427,7 @@ b.   Gesetz über das Tanzen und die Fasnacht vom 14. April 1986 <sup>6</sup>   
 
 ## § 40 Inkrafttreten <a id="art-40"></a>
 
-Das Gesetz tritt am 1. Januar 1998 in Kraft. Es unterliegt dem fakultativen Referendum. <sup>7</sup>
-
-Luzern, 15. September 1997
+Das Gesetz tritt am 1. Januar 1998 in Kraft. Es unterliegt dem fakultativen Referendum. <sup>7</sup> Luzern, 15. September 1997
 
 Im Namen des Grossen Rates
 
@@ -437,9 +439,17 @@ Der Staatsschreiber: Viktor Baumeler * K 1997 2527 und G 1997 401
 
 2 SR 680
 
-2a Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+2a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-2b Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurden die Sachüberschrift und der Absatz 2 neu gefasst.
+2b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+2c Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+2d Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+
+2e Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+2f Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurden die Sachüberschrift und der Absatz 2 neu gefasst.
 
 3 SRL Nr. 40
 
@@ -451,7 +461,12 @@ Der Staatsschreiber: Viktor Baumeler * K 1997 2527 und G 1997 401
 
 7 Die Referendumsfrist lief am 19. November 1997 unbenützt ab (K 1997 3085). Tabelle der Änderungen des Gesetzes über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbegesetz) vom 15. September 1997 (G 1997 401)
 
-| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
-|---|---|---|---|
-| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
-| 1.  Strafprozess- 11. 9. 06 ordnung, Änderung | K 2006 2147 | G 2006 277 § 32 | geändert |
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 32 | geändert |
+
+ordnung, Änderung
+
+| 2. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 24–26, 31 | geändert |
+|---|---|---|---|---|---|---|

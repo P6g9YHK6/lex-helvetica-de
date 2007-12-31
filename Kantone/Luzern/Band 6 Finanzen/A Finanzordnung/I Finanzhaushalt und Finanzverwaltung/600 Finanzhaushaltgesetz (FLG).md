@@ -4,7 +4,7 @@ nr: "600"
 title: "Finanzhaushaltgesetz"
 short: "FLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/600"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2006-01-01"
@@ -17,7 +17,7 @@ vom 13. September 1977<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 39<sup>bis</sup>, 52, 52<sup>bis</sup>, 53 und 55 der Staatsverfassung <sup>1</sup>   , <sup>2</sup>
+gestützt auf die §§ 39<sup>bis</sup>, 52, 52<sup>bis</sup>, 53 und 55 der Staatsverfassung <sup>1</sup> , <sup>2</sup>
 
 nach Einsicht in die Botschaft des Regierungsrates vom 27. Dezember 1976 <sup>3</sup>   ,
 
@@ -31,19 +31,19 @@ I. Allgemeine Bestimmungen
 
 <sup>2</sup> Für den Finanzhaushalt der vermögensfähigen Verwaltungseinheiten des Kantons gilt das Gesetz sinngemäss unter Vorbehalt abweichender Vorschriften.
 
-<sup>3</sup> Die Ausgleichskasse des Kantons Luzern, die Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem Gesetz nicht unterstellt. <sup>4</sup>
+<sup>3</sup> Das Luzerner Kantonsspital, die Luzerner Psychiatrie, die Ausgleichskasse Luzern, die Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem Gesetz nicht unterstellt. <sup>4</sup>
 
 ## § 2 Grundsätze <a id="art-2"></a>
 
 <sup>1</sup> Der Grosse Rat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den Grundsätzen der Gesetzmässigkeit, Dringlichkeit, Sparsamkeit, Wirtschaftlichkeit, Wirksamkeit und Vorteilsabgeltung (Verursacherprinzip), nach anerkannten Buchführungsprinzipien und nach dem Grundsatz des Haushaltausgleichs im Sinn von § 52<sup>bis</sup> der Staatsverfassung. <sup>5</sup>
 
-<sup>2</sup> Unter Beachtung von Artikel 100 der Bundesverfassung <sup>6</sup>    ist bei der Einnahmen- und Ausgabenpolitik die Konjunkturlage zu berücksichtigen. <sup>7</sup>
+<sup>2</sup> Unter Beachtung von Artikel 100 der Bundesverfassung <sup>6</sup> ist bei der Einnahmen- und Ausgabenpolitik die Konjunkturlage zu berücksichtigen. <sup>7</sup>
 
 <sup>3</sup> Die Verschuldung ist zu begrenzen, damit deren Verzinsung und Abschreibung eine tragbare Belastung des Staatshaushaltes nicht übersteigen. In das Legislaturprogramm und den Integrierten Finanz- und Aufgabenplan sind jeweils entsprechende Richtlinien aufzunehmen. <sup>5</sup>
 
 <sup>4</sup> Rechnungsjahr ist das Kalenderjahr. <sup>8</sup>
 
-## § 3 <sup>9</sup> <a id="art-3"></a>
+## § 3 <sup>9</sup> Gliederung der Staatsrechnung <a id="art-3"></a>
 
 <sup>1</sup> Die Staatsrechnung ist wie folgt gegliedert:
 
@@ -77,7 +77,7 @@ c.    Rechenschaftsablage über die Erfüllung der Leistungsvorgaben gemäss Vor
 
 <sup>2</sup> Ein Aufwand und eine Ausgabe sind gebunden, wenn sie nicht freibestimmbar im Sinn von Absatz 1 sind.
 
-## § 7 <sup>13</sup> <a id="art-7"></a>
+## § 7 <sup>13</sup> Kredite <a id="art-7"></a>
 
 <sup>1</sup> Kredit bedeutet Bewilligung eines Aufwandes oder einer Ausgabe. Jeder Aufwand und jede Ausgabe bedürfen eines Kredites.
 
@@ -143,15 +143,15 @@ Absatz 1 <sup>21</sup>
 
 Die Selbstfinanzierung setzt sich zusammen aus:
 
-a.    dem Saldo der Laufenden Rechnung, b.   dem Saldo der Einlagen in und Entnahmen aus Spezialfinanzierungen sowie
+a.    dem Saldo der Laufenden Rechnung,
+
+b.   dem Saldo der Einlagen in und Entnahmen aus Spezialfinanzierungen sowie
 
 c.    den Abschreibungen auf dem Verwaltungsvermögen und auf dem Bilanzfehlbetrag.
 
 ## § 10 <sup>24</sup> Interne Verrechnungen <a id="art-10"></a>
 
-<sup>1</sup> Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen, Gerichten und Anstalten.
-
-<sup>25</sup>
+<sup>1</sup> Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen, Gerichten und Anstalten. <sup>25</sup>
 
 <sup>2</sup> Interne Verrechnungen sind vorzunehmen, wenn sie für die Kostentransparenz, für die genaue Rechnungsstellung gegenüber Dritten, für Spezialfinanzierungen, für die Sicherstellung einer wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit von Rechnungen erforderlich sind. <sup>26</sup>
 
@@ -179,7 +179,9 @@ Voranschlagskredite sind die beschlossenen Globalbudgets je Leistungsgruppe, die
 
 <sup>1</sup> Nachtragskredite brauchen nicht verlangt zu werden:
 
-a.    für teuerungsbedingten Mehraufwand und teuerungsbedingte Mehrausgaben, b.   für gebundenen Aufwand und gebundene Ausgaben,
+a.    für teuerungsbedingten Mehraufwand und teuerungsbedingte Mehrausgaben,
+
+b.   für gebundenen Aufwand und gebundene Ausgaben,
 
 c.    für freibestimmbaren nicht voraussehbaren Aufwand und freibestimmbare nicht voraussehbare Ausgaben im Einzelfall je für einen Betrag bis zu 1 Promille des Ertrages einer Einheit der Staatssteuern; im Maximum darf der Gesamtbetrag dieses zusätzlichen Aufwandes und dieser zusätzlichen Ausgaben im Rechnungsjahr 1 Prozent des Ertrages einer Einheit der Staatssteuer nicht übersteigen,
 
@@ -205,9 +207,7 @@ b.   Informationen über die Erfüllung des Grundauftrags und die Erreichung der
 
 c.    Informationen zur Finanzierung,
 
-d.   Informationen zu den gewerblichen Leistungen,
-
-e.    eine zusammengefasste Aufstellung des Aufwands und des Ertrags der Laufenden Rechnung sowie der Investitionsrechnung der Verwaltung und der gerichtlichen Behörden,
+d.   Informationen zu den gewerblichen Leistungen, e.    eine zusammengefasste Aufstellung des Aufwands und des Ertrags der Laufenden Rechnung sowie der Investitionsrechnung der Verwaltung und der gerichtlichen Behörden,
 
 f.    die Aktiven und Passiven der Bestandesrechnung,
 
@@ -215,7 +215,11 @@ g.    einen Ausweis der Bestände von verwalteten Fonds, Stiftungen und Legaten,
 
 h.   eine Übersicht über Bürgschafts- und andere Eventual-Verpflichtungen,
 
-i.    eine Übersicht über die zugesicherten Staatsbeiträge, k.   finanzstatistische Angaben. <sup>36</sup>
+i.    eine Übersicht über die zugesicherten Staatsbeiträge,
+
+j.    eine Übersicht über die mit dem Bund abgeschlossenen Programmvereinbarungen, <sup>35a</sup>
+
+k.   finanzstatistische Angaben. <sup>36</sup>
 
 <sup>3</sup> Die Aktiven und Passiven, insbesondere die Grundstücke, die Wertschriften, das Fremdkapital und die Rückstellungen, sind in Form besonderer Übersichten zu belegen, soweit sich deren Zusammensetzung nicht bereits aus der Bestandesrechnung ergibt.
 
@@ -237,7 +241,7 @@ Die Passiven der Bestandesrechnung setzen sich zusammen aus dem Fremdkapital, de
 
 <sup>3</sup> Verwaltungsvermögen von Anstalten und eigenwirtschaftlich geführten Dienststellen sowie spezialfinanziertes Verwaltungsvermögen können in Abweichung von Absatz 2 abgeschrieben werden, wenn es bundesrechtliche Regelungen oder Bestimmungen in Spezialgesetzen vorsehen oder wenn es sachlich angezeigt ist.
 
-## § 18 <sup>41</sup> Rechnungsüberschüsse <a id="art-18"></a>
+## § 18 <sup>41</sup> <a id="art-18"></a>
 
 <sup>1</sup> Sofern ein Aufwandüberschuss im Rechnungsabschluss nicht einem allfälligen Eigenkapital belastet werden kann, ist er zu aktivieren und längstens innert vier Jahren mittels linearer Abschreibungen von 25 Prozent pro Jahr zu tilgen. Bei schlechter Konjunkturlage beträgt die Abschreibungsdauer längstens acht Jahre und die lineare Abschreibung mindestens 12,5 Prozent pro Jahr.
 
@@ -263,11 +267,11 @@ a.    ist nach Hauptaufgaben und innerhalb derselben nach Aufgabenbereichen gegl
 
 b.   gibt eine Übersicht über die Aufwendungen (inklusive Investitionen) sowie die Erträge,
 
-c.    enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses.
+c.    enthält Angaben über die Programmvereinbarungen mit dem Bund, <sup>44a</sup>
+
+d.   enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses <sup>44a</sup>   .
 
 <sup>3</sup> Die Angaben über das erste Jahr der Planungsperiode entsprechen dem Voranschlag.
-
-<sup>4.</sup> Sonderkredite
 
 ## § 21 Form und Voraussetzung <a id="art-21"></a>
 
@@ -277,7 +281,7 @@ c.    enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses.
 
 a.    den Betrag von 3 Millionen Franken übersteigen,
 
-b.   weniger als 3 Millionen Franken betragen, nicht im Voranschlag oder als Nachtragskredit bewilligt sind und für die der Regierungsrat von der Ausgabenbefugnis nach § 13 Absatz 1c nicht Gebrauch gemacht hat.
+b.   weniger als 3 Millionen Franken betragen, nicht im Voranschlag oder als Nachtragskredit bewilligt sind und für die der Regierungsrat von der Ausgabenbefugnis nach § 13 Absatz 1c nicht Gebrauch gemacht hat. <sup>46</sup>
 
 <sup>3</sup> Der Zahlungsbedarf ist jeweils in den jährlichen Voranschlag einzustellen.
 
@@ -345,11 +349,21 @@ Der Regierungsrat beschliesst die Aufnahme von Anleihen und Darlehen durch den S
 
 <sup>3</sup> Über die Erhöhung bestehender Beteiligungen durch Ausübung von Bezugsrechten entscheidet der Regierungsrat.
 
-<sup>6.</sup> Staatsbeiträge
+<sup>6.</sup> Staatsbeiträge und Programmvereinbarungen <sup>54a</sup>
 
-## § 30 <sup>55</sup> Staatsbeiträge an Bauvorhaben <a id="art-30"></a>
+## § 30 <sup>55</sup> Bewilligung und Ausrichtung von Staatsbeiträgen <a id="art-30"></a>
 
-Für die Ausrichtung von Staatsbeiträgen gelten die Vorschriften des Staatsbeitragsgesetzes vom 17. September 1996. §§ 31–33 <sup>56</sup>
+<sup>1</sup> Der Grosse Rat stellt im Voranschlag jährlich Mittel für die Staatsbeiträge bereit. Er kann diese Mittel für einzelne Sachbereiche in Sammelrubriken bewilligen. Die Zusicherung von Staatsbeiträgen ab 3 Millionen Franken bedarf nach Massgabe der Staatsverfassung eines Dekrets.
+
+<sup>2</sup> Für die Ausrichtung der Staatsbeiträge sind die Vorschriften des Staatsbeitragsgesetzes vom 17. September 1996 <sup>55a</sup>    massgeblich, soweit nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften bestehen.
+
+## § 31 <sup>55b</sup> Programmvereinbarungen mit dem Bund <a id="art-31"></a>
+
+<sup>1</sup> Programmvereinbarungen mit dem Bund schliesst der Regierungsrat ab.
+
+<sup>2</sup> Der Grosse Rat bewilligt die dafür erforderlichen Mittel, soweit nötig, mit Grossratsbeschluss.
+
+§§ 32 <sup>und</sup> 33 <sup>56</sup>
 
 III. Organisation und Verfahren
 
@@ -363,9 +377,7 @@ III. Organisation und Verfahren
 
 a.    Erlass von Weisungen an die Dienststellen über die Finanzverwaltung,
 
-b.   Entwurf von Voranschlag und Nachtragskreditbegehren, Staatsrechnung und Integriertem Finanz- und Aufgabenplan zuhanden des Regierungsrates, <sup>57</sup>
-
-c.    Mitbericht an den Regierungsrat zu Vorlagen mit finanziellen Auswirkungen, <sup>57</sup>
+b.   Entwurf von Voranschlag und Nachtragskreditbegehren, Staatsrechnung und Integriertem Finanz- und Aufgabenplan zuhanden des Regierungsrates, <sup>57</sup> c.    Mitbericht an den Regierungsrat zu Vorlagen mit finanziellen Auswirkungen, <sup>57</sup>
 
 d.   periodische Überprüfung aller wiederkehrenden Ausgaben auf Notwendigkeit und Zweckmässigkeit,
 
@@ -401,9 +413,7 @@ Durch dieses Gesetz werden aufgehoben:
 
 a.    das Finanzgesetz vom 9. März 1859, <sup>63</sup>
 
-b.   das Dekret über die Einführung der Finanzkontrolle vom 4. Februar 1947, <sup>64</sup>
-
-c.    das Reglement über die Finanzkontrolle des Kantons Luzern vom 13. Juni 1947, <sup>65</sup>
+b.   das Dekret über die Einführung der Finanzkontrolle vom 4. Februar 1947, <sup>64</sup> c.    das Reglement über die Finanzkontrolle des Kantons Luzern vom 13. Juni 1947, <sup>65</sup>
 
 d.   die §§ 90, 91 und 92 des Grossratsgesetzes vom 28. Juni 1976 <sup>66</sup>   .
 
@@ -433,7 +443,7 @@ Der Staatsschreiber: Franz Schwegler * G 1977 138 und G 1978 34
 
 3 GR 1977 34
 
-4 Fassung gemäss Umwandlungsgesetz vom 8. Mai 2000, in Kraft seit dem 9. März 2001 (G 2000 305).
+4 Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
 
 5 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
@@ -497,6 +507,8 @@ Der Staatsschreiber: Franz Schwegler * G 1977 138 und G 1978 34
 
 35 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Unterabsätze a und b neu gefasst und Absatz 4 wurde eingefügt.
 
+35a Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
 36 Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde Absatz 2 neu gefasst und Absatz 4 aufgehoben.
 
 37 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
@@ -515,6 +527,8 @@ Der Staatsschreiber: Franz Schwegler * G 1977 138 und G 1978 34
 
 44 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
+44a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde ein neuer Unterabsatz c eingefügt und der bisherige Unterabsatz c wurde zu Unterabsatz d.
+
 45 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
 
 46 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
@@ -527,13 +541,19 @@ Der Staatsschreiber: Franz Schwegler * G 1977 138 und G 1978 34
 
 50 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 
-51 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
+51 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 52 SR 210
 
-52 SR 210
+53 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 
-53 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 54 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
+54 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
-55 Fassung gemäss Staatsbeitragsgesetz vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
+54a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+55 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+55a SRL Nr. 601
+
+55b Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche § 31 wurde durch das Staatsbeitragsgesetz vom 17. September 1996 aufgehoben.
 
 56 Aufgehoben durch Staatsbeitragsgesetz vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
 
@@ -591,5 +611,7 @@ Der Staatsschreiber: Franz Schwegler * G 1977 138 und G 1978 34
 | 10.  Finanzkontrollgesetz | 8. 3. 04 | K 2004 716 | G 2004 308 | Zwischentitel vor § 37; §§ 37–42 | aufgehoben |
 |---|---|---|---|---|---|
 | 11.  Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 7a, 8, 8a, 10, 11, 13, 14, 36 | geändert |
+| 12.  Spitalgesetz | 11. 9. 06 | K 2006 2129 | G 2007 95 | § 1 | geändert |
+| 13.  Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | §§ 14, 20, Zwischentitel vor § 30, § 30 | geändert |
 
-Gliederung der Staatsrechnung
+## § 31 eingefügt <a id="art-31-2"></a>

@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -27,7 +27,7 @@ I. Allgemeine Zuständigkeitsordnung
 
 ## § 1 Kantonale Umweltschutzfachstelle <a id="art-1"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie <sup>2</sup>    nimmt die Aufgaben der kantonalen Umweltschutzfachstelle gemäss Bundesrecht wahr und vollzieht den Umweltschutz, soweit nicht ausdrücklich etwas anderes geregelt ist.
+<sup>1</sup> Die Dienststelle Umwelt und Energie <sup>2</sup> nimmt die Aufgaben der kantonalen Umweltschutzfachstelle gemäss Bundesrecht wahr und vollzieht den Umweltschutz, soweit nicht ausdrücklich etwas anderes geregelt ist.
 
 <sup>2</sup> Es nimmt die Aufgaben gemäss kantonalem Recht wahr, sofern der Regierungsrat keine andere Behörde bezeichnet.
 
@@ -51,15 +51,17 @@ II. Allgemeine Massnahmen des Kantons
 
 ## § 5 Förderung <a id="art-5"></a>
 
-<sup>1</sup> Die Gesuche um Unterstützung gemäss § 7 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG) <sup>3</sup>    sind der Dienststelle Umwelt und Energie einzureichen.
+<sup>1</sup> Die Gesuche um Unterstützung gemäss § 7 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG) [^art_5-1]    sind der Dienststelle Umwelt und Energie einzureichen.
 
 <sup>2</sup> Die Höhe der Unterstützung bemisst sich nach dem Ausmass des öffentlichen Interesses und der mutmasslichen Reduktion der Umweltbelastung und beträgt maximal 30 Prozent der Kosten.
 
 <sup>3</sup> Die finanzrechtliche Zuständigkeitsordnung bleibt vorbehalten.
 
+[^art_5-1]: Erdölraffinerien kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§
+
 ## § 6 Information <a id="art-6"></a>
 
-<sup>1</sup> Die Information der Öffentlichkeit über den Umweltschutz und den Stand der Umweltbelastung wird im Rahmenkontrakt oder in Weisungen des vorgesetzten Departementes oder des Gemeinderates geregelt.
+<sup>1</sup> Die Information der Öffentlichkeit über den Umweltschutz und den Stand der Umweltbelastung wird im Rahmenkontrakt oder in Weisungen des vorgesetzten Departementes oder der Gemeinde geregelt. <sup>3a</sup>
 
 <sup>2</sup> Alle umweltrelevanten Daten stehen kantonalen und kommunalen Behörden zur Verfügung.
 
@@ -107,7 +109,7 @@ b.   der Holzfeuerungsanlagen für ausschliesslich naturbelassenes Holz mit eine
 
 <sup>3</sup> Die Kontrollpersonen haben der Gemeinde pro Kontrolle einen Betrag für Administration und Beratung sowie für die Abgeltung des kantonalen Aufwands (Qualitätssicherung, Verbrauchsmaterial usw.) abzuliefern.
 
-<sup>4</sup> Der Gemeinderat erstattet der Dienststelle Umwelt und Energie jährlich summarisch Bericht über das Ergebnis der Kontrollen und die angeordneten Massnahmen.
+<sup>4</sup> Die Gemeinde erstattet der Dienststelle Umwelt und Energie jährlich summarisch Bericht über das Ergebnis der Kontrollen und die angeordneten Massnahmen. <sup>4b</sup>
 
 ## § 11 Ausbildung und Ausrüstung <a id="art-11"></a>
 
@@ -163,11 +165,11 @@ IV. Lärmschutz
 
 <sup>2</sup> Es kann für Lärmmessungen und andere Kontrollen die Kantonspolizei beiziehen.
 
-## § 19 Strassensanierungsprogramm und Mehrjahrespläne <a id="art-19"></a>
+## § 19 <sup>8</sup> Mehrjahrespläne <a id="art-19"></a>
 
-<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftdepartement <sup>8</sup>    bearbeitet die Strassensanierungsprogramme und die Mehrjahrespläne zuhanden des Regierungsrates.
+<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur erarbeitet die Mehrjahrespläne zuhanden des Regierungsrates.
 
-<sup>2</sup> Die von den Gemeinden aufgestellten Strassensanierungsprogramme werden nach Überprüfung durch das Bau-, Umwelt- und Wirtschaftsdepartement durch Beschluss des Regierungsrates in das dem Bund einzureichende kantonale Programm integriert.
+<sup>2</sup> Über die Aufnahme von sanierungsbedürftigen Gemeindestrassen oder Abschnitten davon in die Mehrjahrespläne entscheidet der Regierungsrat.
 
 V. Abfallbewirtschaftung
 
@@ -183,7 +185,7 @@ V. Abfallbewirtschaftung
 
 ## § 21 <sup>9</sup> Getränkeverpackungen <a id="art-21"></a>
 
-Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz <sup>9a</sup>    vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000 <sup>10</sup>   .
+Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz <sup>9a</sup>    vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000 <sup>10</sup>   .
 
 ## § 22 Elektrische und elektronische Geräte <a id="art-22"></a>
 
@@ -191,7 +193,7 @@ Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenö
 
 ## § 23 <sup>12</sup> Projektbewilligungsverfahren für Deponien und Abfallanlagen <a id="art-23"></a>
 
-<sup>1</sup> Die Vorschriften in den §§ 188 und 191–195 des Planungs- und Baugesetzes vom 7. März 1989 <sup>13</sup>    zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren für Deponien und Abfallanlagen sinngemäss Anwendung.
+<sup>1</sup> Die Vorschriften in den §§ 188 und 191–195 des Planungs- und Baugesetzes vom 7. März 1989 <sup>13</sup> zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren für Deponien und Abfallanlagen sinngemäss Anwendung.
 
 <sup>2</sup> Das Projektbewilligungsgesuch ist auch im Kantonsblatt öffentlich bekannt zu machen.
 
@@ -279,7 +281,7 @@ VI. Bodenschutz
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Massnahmen gemäss Artikel 33 des Umweltschutzgesetzes, soweit keine anderen Zuständigkeiten festgelegt sind.
 
-<sup>2</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement entscheidet über weiter gehende Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
+<sup>2</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement <sup>16a</sup> entscheidet über weiter gehende Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
 
 ## § 34 Umgang mit dem Boden <a id="art-34"></a>
 
@@ -293,7 +295,7 @@ VII. Umweltgefährdende Stoffe
 
 ## § 35 Zuständigkeit der Kantonsapothekerin oder des Kantonsapothekers <a id="art-35"></a>
 
-<sup>1</sup> Die Kantonsapothekerin oder der Kantonsapotheker vollziehen die Bestimmungen nach der eidgenössischen Verordnung über umweltgefährdende Stoffe (Stoffverordnung) vom 9. Juni 1986 <sup>17</sup>   . Sie führen den Kataster der in Betrieb stehenden schadstoffhaltigen Kondensatoren und Transformatoren (PCB-Kataster).
+<sup>1</sup> Die Kantonsapothekerin oder der Kantonsapotheker vollziehen die Bestimmungen nach der eidgenössischen Verordnung über umweltgefährdende Stoffe (Stoffverordnung) vom 9. Juni 1986 <sup>17</sup>   . Sie führen den Kataster der in Betrieb stehenden schadstoffhaltigen Kondensatoren und Transformatoren (PCB- Kataster).
 
 <sup>2</sup> Sie oder er erteilt die Fachbewilligung Landwirtschaft für das Verwenden von Pflanzenbehandlungsmitteln.
 
@@ -349,7 +351,7 @@ Die Kantonsapothekerin oder der Kantonsapotheker vollzieht im Bereich der Strass
 
 <sup>3</sup> Das kantonale Feuerwehrinspektorat teilt den Feuerwehren die Einsatzgebiete zu.
 
-<sup>4</sup> Das Justiz- und Sicherheitsdepartement <sup>21</sup>    kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. <sup>22</sup>
+<sup>4</sup> Das Justiz- und Sicherheitsdepartement <sup>21</sup> kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. <sup>22</sup>
 
 ## § 43 Kantonsexpertinnen und -experten <a id="art-43"></a>
 
@@ -395,13 +397,13 @@ IX. Umweltverträglichkeitsprüfung
 
 <sup>3</sup> Sie beurteilt den Umweltverträglichkeitsbericht nach dem Eingang der Auflageergebnisse in der Regel innert zwei Monaten und nach dem Eingang der Stellungnahmen des Bundes, der betroffenen kantonalen Dienststellen und der betroffenen Gemeinde in der Regel innert einem Monat. <sup>25</sup>
 
-## § 49 <sup>26</sup> <a id="art-49"></a>
-
 X. Bearbeitungszeit
+
+## § 49 <sup>26</sup> <a id="art-49"></a>
 
 <sup>1</sup> Bei Anfragen und ähnlichen Eingaben sind 90 Prozent der Fälle im Jahr innert 10 Arbeitstagen zu erledigen. Bei Gesuchen sind 90 Prozent der Fälle im Jahr innert 30 Arbeitstagen mit Entscheid zu erledigen.
 
-<sup>2</sup> Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung <sup>27</sup>    genannten Fristen.
+<sup>2</sup> Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung <sup>27</sup> genannten Fristen.
 
 <sup>3</sup> Bei der Ermittlung der Behandlungsdauer der einzelnen Fälle sind die für die Behebung von gerügten Mängeln des Gesuchs benötigten Arbeitstage und solche während Sistierungen nicht mitzurechnen.
 
@@ -411,7 +413,7 @@ XI. Übergangs- und Schlussbestimmungen
 
 ## § 50 Übergangsbestimmung <a id="art-50"></a>
 
-<sup>1</sup> Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September 1989 <sup>28</sup>    werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung von Ausrüstungen für die Ölwehr weiterverwendet.
+<sup>1</sup> Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September 1989 <sup>28</sup> werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung von Ausrüstungen für die Ölwehr weiterverwendet.
 
 <sup>2</sup> Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbleibenden Stützpunkte aufgeteilt.
 
@@ -427,13 +429,13 @@ Die Umweltschutzverordnung vom 29. September 1989 <sup>29</sup>    wird aufgehob
 
 ### § 52 Inkrafttreten <a id="art-52"></a>
 
-Die Verordnung tritt am 1. Januar 1999 in Kraft <sup>30</sup>   . Sie ist zu veröffentlichen.
-
-Luzern, 15. Dezember 1998
+Die Verordnung tritt am 1. Januar 1999 in Kraft <sup>30</sup>   . Sie ist zu veröffentlichen. Luzern, 15. Dezember 1998
 
 Im Namen des Regierungsrates
 
-Der Schultheiss: Paul Huber Der Staatsschreiber: Viktor Baumeler * G 1998 553
+Der Schultheiss: Paul Huber
+
+Der Staatsschreiber: Viktor Baumeler * G 1998 553
 
 1 SRL Nr. 700
 
@@ -441,9 +443,13 @@ Der Schultheiss: Paul Huber Der Staatsschreiber: Viktor Baumeler * G 1998 553
 
 3 SRL Nr. 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+3a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 4 SR 814.318.142.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 4a Fassung gemäss Änderung vom 8. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 242).
+
+4b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 5 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
@@ -451,11 +457,11 @@ Der Schultheiss: Paul Huber Der Staatsschreiber: Viktor Baumeler * G 1998 553
 
 7 SR 814.49
 
-8 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 19, 33, 36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
+8 Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 411).
 
 9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-9a Gemäss Änderung vom 17. Februar 2006 der SRL Nr. 37, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde die Bezeichnung «Kantonales Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+9a Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Depatemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 
 10 SR 814.621
 
@@ -471,17 +477,19 @@ Der Schultheiss: Paul Huber Der Staatsschreiber: Viktor Baumeler * G 1998 553
 
 16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
+16a Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 33, 36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
+
 17 SR 814.013. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 18 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
 
-19 Fassung gemäss Änderung vom 28. Januar 2003, in Kraft seit dem 1. Februar 2003 (G 2003 8).
-
-20 SR 741.622
+19 Fassung gemäss Änderung vom 28. Januar 2003, in Kraft seit dem 1. Februar 2003 (G 2003 8). 20 SR 741.622
 
 21 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 42–44 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 
-22 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346). 23 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
+22 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
+
+23 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
 
 24 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
 
@@ -507,10 +515,10 @@ Nr.               Anlagetyp <sup>*</sup>                                        
 
 11.1 <sup>1</sup>
 
-| 11.2 2 | **   Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12 Treibstoffzollgesetz vom 22. März 1985 3   ) | Projektbewilligungsverfahren (§§ 69 ff. Strassengesetz vom 21. März 1995 4   ) |
+| 11.2 2 | [^art_52-1]    Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12 Treibstoffzollgesetz vom 22. März 1985 4   ) | Projektbewilligungsverfahren (§§ 69 ff. Strassengesetz vom 21. März 1995 5   ) |
 |---|---|---|
 | 11.3 | Andere Hochleistungs- und Hauptverkehrsstrassen (HLS und HVS) |  |
-| 11.4 | Parkhäuser und -plätze für mehr als 300 Motorwagen | Baubewilligungsverfahren (§ 196 Planungs- und Baugesetz vom 7. März 1989 [PBG] 5   ) |
+| 11.4 | Parkhäuser und -plätze für mehr als 300 Motorwagen | Baubewilligungsverfahren (§ 196 Planungs- und Baugesetz vom 7. März 1989 [PBG] 6   ) |
 
 13                 Schifffahrt
 
@@ -521,14 +529,8 @@ Nr.               Anlagetyp <sup>*</sup>                                        
 | 13.3 | Bootshafen mit mehr als 100 Bootsplätzen |  |
 | 2 |  |  |
 | 21 | Erzeugung von Energie |  |
-| 21.2 | ** Thermische Anlagen zur Energieerzeugung mit einer Feuerleistung von mehr als 100 MWth | Plangenehmigungsverfahren (Art. 7 BG über die Arbeit in Industrie, Gewerbe und Handel [Arbeitsgesetz] vom 13. März 1964 6   ); |
+| 21.2 | [^art_52-2]   Thermische Anlagen zur Energieerzeugung mit einer Feuerleistung von mehr als 100 MWth | Plangenehmigungsverfahren (Art. 7 BG über die Arbeit in Industrie, Gewerbe und Handel [Arbeitsgesetz] vom 13. März 1964 7   ); |
 |  |  | falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
-| 21.3 7 | **   Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit mehr als 3 MW | Mehrstufige UVP: 1. Stufe: in der Verordnung über die Umweltverträglichkeitsprüfung vom 19. Oktober 1988 8 geregelt |
-|  |  | 2. Stufe: |
-|  |  | Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz), falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
-| 21.4 9 | Anlagen zur Nutzung der Erdwärme (einschliesslich der Wärme von Grundwasser) mit mehr als 5 MWth | Konzessionsverfahren (§§ 10 ff. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 10   ) |
-| 21.5 | Gaswerke, Kokereien, Kohleverflüssigungsanlagen | Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz), falls |
-| 21.6 | **   Erdölraffinerien | kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ |
 | 21.7 | Anlagen zur Gewinnung | 196 PBG) |
 
 von Erdöl, Erdgas oder Kohle
@@ -545,19 +547,19 @@ Normalbedingungen mehr als 50000 m<sup>3</sup> Gas bzw. 5000 m<sup>3</sup>Flüss
 
 3                    Wasserbau
 
-| 30.1 11 | Werke zur Regulierung des Wasserstandes oder des Abflusses von natürlichen Seen von mehr als 0,5 km<sup>2</sup> mittlerer Seeoberfläche einschliesslich Betriebsvorschriften | Projektbewilligungsverfahren (§§ 22 ff. Wasserbaugesetz vom 30. Januar 1979 12   ) |
+| 30.1 12 | Werke zur Regulierung des Wasserstandes oder des Abflusses von natürlichen Seen von mehr als 0,5 km<sup>2</sup> mittlerer Seeoberfläche einschliesslich Betriebsvorschriften | Projektbewilligungsverfahren (§§ 22 ff. Wasserbaugesetz vom 30. Januar 1979 13   ) |
 |---|---|---|
-| 30.2 13 | Wasserbauliche Massnahmen wie: Verbauungen, Eindämmungen, Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen im Kostenvoranschlag von mehr als 15 Mio. Franken |  |
-| 30.3 14 | Schüttungen in Seen von mehr als 10000 m<sup>3</sup> | Bewilligungsverfahren (§§ 34 ff. Wasserbaugesetz 12   ) |
-| 30.4 15 | Ausbeutung von Kies, Sand und anderem Material aus Gewässern von mehr als 50000 m<sup>3</sup> pro Jahr (ohne einmalige Entnahme aus Gründen der Hochwassersicherheit) |  |
+| 30.2 14 | Wasserbauliche Massnahmen wie: Verbauungen, Eindämmungen, Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen im Kostenvoranschlag von mehr als 15 Mio. Franken |  |
+| 30.3 15 | Schüttungen in Seen von mehr als 10000 m<sup>3</sup> | Bewilligungsverfahren (§§ 34 ff. Wasserbaugesetz 13   ) |
+| 30.4 16 | Ausbeutung von Kies, Sand und anderem Material aus Gewässern von mehr als 50000 m<sup>3</sup> pro Jahr (ohne einmalige Entnahme aus Gründen der Hochwassersicherheit) |  |
 | 4 | Entsorgung |  |
 | 40.3 | Autoschredder-Anlagen | Baubewilligungsverfahren (§ 196 PBG) |
-| 40.4 | Inertstoffdeponien mit einem Deponievolumen von mehr als 500000 m<sup>3</sup> | Projektbewilligungsverfahren (§ 25 EGUSG 16   ) |
+| 40.4 | Inertstoffdeponien mit einem Deponievolumen von mehr als 500000 m<sup>3</sup> | Projektbewilligungsverfahren (§ 25 EGUSG 17   ) |
 | 40.5 | Reaktordeponien |  |
 | 40.6 | Reststoffdeponien |  |
 | 40.7 | Anlagen zum Sortieren, Behandeln, Verwerten oder Verbrennen von Abfällen mit einer Behandlungskapazität von mehr als 1000 t pro Jahr |  |
 | 40.8 | Zwischenlager für mehr als 1000 t flüssige oder mehr als 5000 t feste oder schlammförmige Sonderabfälle |  |
-| 40.9 | Abwasserreinigungsanlagen für eine Kapazität von mehr als 20000 Einwohnergleichwerten | Projektgenehmigungsverfahren (§ 20 Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 17   ) |
+| 40.9 | Abwasserreinigungsanlagen für eine Kapazität von mehr als 20000 Einwohnergleichwerten | Projektgenehmigungsverfahren (§ 20 Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 18   ) |
 | 5 | Militärische Bauten und Anlagen |  |
 | 50.5 | 300-m-Schiessanlagen mit mehr als 15 Scheiben | Baubewilligungsverfahren (§ 196 PBG) |
 
@@ -573,7 +575,7 @@ Normalbedingungen mehr als 50000 m<sup>3</sup> Gas bzw. 5000 m<sup>3</sup>Flüss
 
 7                    Industrielle Betriebe
 
-| 70.1 | **   Aluminiumhütten | (Art. 7 Arbeitsgesetz); falls |
+| 70.1 | 3   Aluminiumhütten | (Art. 7 Arbeitsgesetz); falls |
 |---|---|---|
 | 70.2 | Stahlwerke | kein Plangenehmigungsverfahren durchgeführt werden muss: |
 | 70.3 | Buntmetallwerke | Baubewilligungsverfahren (§ 196 PBG) |
@@ -597,64 +599,64 @@ Normalbedingungen mehr als 50000 m<sup>3</sup> Gas bzw. 5000 m<sup>3</sup>Flüss
 | Güterzusammenlegungen von | des Vorprojekts (§ 75 |
 | mehr als 400 ha oder mit | Kantonale |
 | kulturtechnischen | Landwirtschaftsverordnung |
-| Massnahmen, wie | vom 3. November 1998 18   ) |
+| Massnahmen, wie | vom 3. November 1998 19   ) |
 
 Bewässerungen und Entwässerungen von Kulturland von mehr als 20 ha oder mit Terrainveränderungen von mehr als 5 ha, sowie generelle landwirtschaftliche Gesamterschliessungsprojekte von mehr als 400 ha
 
 | 80.2 | Generelle Waldzusammenlegungsprojekte und forstliche Erschliessungsprojekte von mehr als 400 ha (gemäss Perimeter der Vorstudie) |  |
 |---|---|---|
 | 80.3 | Kies- und Sandgruben, Steinbrüche und andere nicht der Energiegewinnung dienende Materialentnahmen aus dem Boden mit einem abbaubaren Gesamtvolumen von mehr als 300000 m<sup>3</sup> | Baubewilligungsverfahren (§ 196 PBG) |
-| 80.4 | Anlagen für die Haltung landwirtschaftlicher Nutztiere mit mehr als – 125 Plätzen für Grossvieh (ausgenommen Alpställe) oder – 100 Plätzen für Mastkälber oder – 75 Plätzen für Mutterschweine oder – 500 Plätzen für Mastschweine oder – 6000 Plätzen für Legehennen oder – 6000 Plätzen für Mastpoulets oder – 1500 Masttruten | Baubewilligungsverfahren (§ 196 PBG) |
-| 80.5 19 | Einkaufszentren mit mehr als 5000 m<sup>2</sup> Verkaufsfläche | Bebauungsplanverfahren; falls kein Bebauungsplan erforderlich: Gestaltungsplanverfahren (§§ 170 ff. PBG) |
+| 80.4 | Anlagen für die Haltung landwirtschaftlicher Nutztiere mit mehr als – 125 Plätzen für Grossvieh (ausgenommen Alpställe) Oder – 100 Plätzen für Mastkälber Oder – 75 Plätzen für Mutterschweine Oder – 500 Plätzen für Mastschweine Oder – 6000 Plätzen für Legehennen Oder – 6000 Plätzen für Mastpoulets oder – 1500 Masttruten | Baubewilligungsverfahren (§ 196 PBG) |
+| 80.5 20 | Einkaufszentren mit mehr als 5000 m<sup>2</sup> Verkaufsfläche | Bebauungsplanverfahren; falls kein Bebauungsplan erforderlich: Gestaltungsplanverfahren (§§ 170 ff. PBG) |
 | 80.6 | Güterumschlagsplätze und Verteilzentren mit mehr als 20000 m<sup>2</sup> Lagerfläche | Baubewilligungsverfahren (§ 196 PBG) |
 | 80.7 | Ortsfeste Funkanlagen (nur Sendereinrichtungen) mit 500 kW oder mehr Senderleistung |  |
-| 80.8 20 Betriebe, in denen mit gentechnisch veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3 oder 4 nach der Einschliessungsverordnung vom 25. August 1999 21 durchgeführt werden soll | (Art. 7 Arbeitsgesetz), falls kein durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
+| 80.8 21 Betriebe, in denen mit gentechnisch veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3 oder 4 nach der Einschliessungsverordnung vom 25. August 1999 22 durchgeführt werden soll | (Art. 7 Arbeitsgesetz), falls kein durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
 
 \*  Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011) des Bundesrates.
-
-**  Gemäss Artikel 13a Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt, Wald und Landschaft anzuhören.
 
 <sup>1</sup> Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
 <sup>2</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-<sup>3</sup> SR 725.116.2
+<sup>3</sup> Gemäss Artikel 13a Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt, Wald und Landschaft anzuhören.
 
-<sup>4</sup> SRL Nr. 755
+<sup>4</sup> SR 725.116.2
 
-<sup>5</sup> SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>5</sup> SRL Nr. 755
 
-<sup>6</sup> SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>6</sup> SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-<sup>7</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+<sup>7</sup> SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-<sup>8</sup> SR 814.011
+<sup>8</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-<sup>9</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+<sup>9</sup> SR 814.011
 
-<sup>10</sup> SRL Nr. 770
+<sup>10</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-<sup>11</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+<sup>11</sup> SRL Nr. 770
 
-<sup>12</sup> SRL NR. 760
+<sup>12</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-<sup>13</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+<sup>13</sup> SRL NR. 760
 
 <sup>14</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
 <sup>15</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-<sup>16</sup> SRL Nr. 700
+<sup>16</sup> Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-<sup>17</sup> SRL Nr. 702
+<sup>17</sup> SRL Nr. 700
 
-<sup>18</sup> SRL Nr. 903
+<sup>18</sup> SRL Nr. 702
 
-<sup>19</sup> Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+<sup>19</sup> SRL Nr. 903
 
-Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+<sup>20</sup> Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
 
-SR 814.912 Tabelle der Änderungen der Umweltschutzverordnung vom 15. Dezember 1998 (G 1998 553)
+<sup>21</sup> Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+
+<sup>22</sup> SR 814.912 Tabelle der Änderungen der Umweltschutzverordnung vom 15. Dezember 1998 (G 1998 553)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -665,3 +667,8 @@ SR 814.912 Tabelle der Änderungen der Umweltschutzverordnung vom 15. Dezember 1
 | 4.  Änderung | 28. 1. 03 | — | G 2003 8 | § 41a | geändert |
 | 5.  Änderung | 23. 3. 04 | — | G 2004 166 | §§ 11, 21, 23, 31, 48; Anhang | geändert |
 | 6.  Änderung | 8. 9. 06 | — | G 2006 242 | § 9 | geändert |
+| 7.  Änderung | 30. 11. 07 | — | G 2007 411 | § 19 | geändert |
+| 8.  Änderung | 11. 12. 07 | — | G 2007 445 | §§ 6, 10 | geändert |
+
+[^art_52-1]: Erdölraffinerien kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§
+[^art_52-2]: Erdölraffinerien kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§

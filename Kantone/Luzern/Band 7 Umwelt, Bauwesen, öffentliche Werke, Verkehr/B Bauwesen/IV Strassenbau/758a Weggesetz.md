@@ -4,7 +4,7 @@ nr: "758a"
 title: "Weggesetz"
 short: "WegG"
 link: "https://srl.lu.ch/app/de/texts_of_law/758a"
-version_date: "2004-04-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1990-10-23"
 in_force_since: "2004-04-01"
@@ -35,7 +35,7 @@ Der kommunale Erschliessungsrichtplan gemäss § 40 des Planungs- und Baugesetze
 
 ## § 2 <sup>7</sup> Richtplan für das Wanderwegnetz <a id="art-2"></a>
 
-<sup>1</sup> Die Regionalplanungsverbände erlassen einen regionalen Richtplan für das Wanderwegnetz im Sinn von Artikel 3 des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985 <sup>8</sup>    (FWG). Die Gemeinderäte der betroffenen Gemeinden sind an der Planung zu beteiligen.
+<sup>1</sup> Die Regionalplanungsverbände erlassen einen regionalen Richtplan für das Wanderwegnetz im Sinn von Artikel 3 des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985 (FWG) <sup>8</sup>   . Die betroffenen Gemeinden sind an der Planung zu beteiligen. <sup>8a</sup>
 
 <sup>2</sup> Gemeinden, die keinem Regionalplanungsverband angehören, haben für ihr Gebiet einen Richtplan für das Wanderwegnetz zu erlassen. Sie können auch einen gemeinsamen Richtplan für ihre Gebiete erlassen oder sich einem Regionalplanungsverband zum Erlass eines gemeinsamen Richtplans anschliessen. Dabei sind die Bestimmungen des Gemeindegesetzes über die Zusammenarbeit der Gemeinden anzuwenden.
 
@@ -46,6 +46,8 @@ Der kommunale Erschliessungsrichtplan gemäss § 40 des Planungs- und Baugesetze
 Zwischentitel <sup>10</sup>
 
 ## § 5 <sup>10</sup> <a id="art-5"></a>
+
+<sup>2.</sup> Bau und Unterhalt
 
 ## § 6 Grundsatz <a id="art-6"></a>
 
@@ -93,21 +95,15 @@ b.   die Bestimmungen des Strassengesetzes <sup>11</sup>    über Wege, die Best
 
 <sup>2</sup> Eine Projektbewilligung erübrigt sich, wenn ein Baubewilligungsverfahren nach dem Planungs- und Baugesetz oder ein Projektbewilligungsverfahren nach dem Strassengesetz oder dem Wasserbaugesetz <sup>15</sup> durchgeführt wird.
 
-## § 12 Bewilligungsverfahren <sup>16</sup> <a id="art-12"></a>
+## § 12 <sup>16</sup> Bewilligungsverfahren <a id="art-12"></a>
 
-<sup>1</sup> Die Vorschriften in den §§ 188, 191, 192 und 193–195 des Planungs- und Baugesetzes zum Baubewilligungsverfahren finden sinngemäss Anwendung. Als Leitbehörde gilt dabei die Projektbewilligungsbehörde, sofern keine Baubewilligung erforderlich ist und auch kein Projektbewilligungsverfahren nach dem Strassengesetz oder dem Wasserbaugesetz durchzuführen ist. <sup>16</sup>
+<sup>1</sup> Die Vorschriften in den §§ 188, 191, 192 und 193–195 des Planungs- und Baugesetzes zum Baubewilligungsverfahren finden sinngemäss Anwendung. Als Leitbehörde gilt dabei die für die Projektbewilligung zuständige Stelle der Gemeinde, sofern keine Baubewilligung erforderlich ist und auch kein Projektbewilligungsverfahren nach dem Strassengesetz oder dem Wasserbaugesetz durchzuführen ist.
 
-<sup>2</sup> Der Gemeinderat oder die von ihm bezeichnete Stelle leitet allfällige Einspracheverhandlungen. <sup>16</sup>
-
-<sup>3</sup> Das Wegprojekt ist vom Ersteller auf erkennbare Weise auszustecken.
-
-<sup>4</sup> Ist das Gesuch vorschriftsgemäss eingereicht, ist es vom Gemeinderat öffentlich bekanntzumachen und während 20 Tagen zur öffentlichen Einsicht aufzulegen. Den betroffenen Grundeigentümern und interessierten Amtsstellen ist vom Gemeinderat mit eingeschriebenem Brief Mitteilung zu machen. In der Bekanntmachung und im Brief ist auf die Einsprachemöglichkeit hinzuweisen.
-
-<sup>5</sup> Handelt es sich um kleinere Projekte und haben alle Grundeigentümer schriftlich ihr Einverständnis erklärt, kann auf eine öffentliche Planauflage und das Ausstecken verzichtet werden.
+<sup>2</sup> Die Gemeinde leitet allfällige Einspracheverhandlungen.
 
 ## § 13 <sup>17</sup> Projektbewilligung <a id="art-13"></a>
 
-<sup>1</sup> Der Gemeinderat entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das Wegprojekt und die dagegen gerichteten öffentlich-rechtlichen Einsprachen, sobald die Stellungnahmen der interessierten kantonalen Stellen vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist.
+<sup>1</sup> Die Gemeinde entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das Wegprojekt und die dagegen gerichteten öffentlich-rechtlichen Einsprachen, sobald die Stellungnahme der interessierten kantonalen Stellen vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist. <sup>17a</sup>
 
 <sup>2</sup> Ist die Projektbewilligung mit weiteren Bewilligungen oder Verfügungen zu koordinieren, gelten die Bestimmungen der §§ 192a und 196 des Planungs- und Baugesetzes. Wenn keine Baubewilligung erforderlich ist, entscheidet als kantonale Behörde
 
@@ -127,7 +123,7 @@ b.   das Projekt weder öffentlich bekannt zu machen noch öffentlich aufzulegen
 
 c.    das Projekt den Anstössern und weiteren betroffenen Grundeigentümern, die dem Vorhaben nicht durch Unterschrift zugestimmt haben, mit dem Hinweis bekannt zu geben ist, dass sie innert 10 Tagen Einsprache erheben können,
 
-d.   der Gemeinderat oder die von ihm in einem veröffentlichten Beschluss bezeichnete Stelle über das Projekt und die Einsprachen entscheidet.
+Unterabsatz d <sup>18a</sup>
 
 ## § 15 <sup>19</sup> Staatsbeiträge an private Fachorganisationen <a id="art-15"></a>
 
@@ -151,9 +147,7 @@ Bei öffentlichen Fusswegen können die Gemeinden bis zu 65 Prozent der Bau-, Ä
 
 ## § 18 <sup>23</sup> Änderung und Aufhebung von Wegen <a id="art-18"></a>
 
-Die Behörden können Fuss- und Wanderwege in den für den Bau vorgeschriebenen Verfahren ändern oder aufheben, wobei Artikel 7 Absätze 1 und 2 FWG anzuwenden ist.
-
-## § 19 <sup>24</sup> Ersatzkosten <a id="art-19"></a>
+Die Behörden können Fuss- und Wanderwege in den für den Bau vorgeschriebenen Verfahren ändern oder aufheben, wobei Artikel 7 Absätze 1 und 2 FWG anzuwenden ist. § 19 <sup>24</sup>            Ersatzkosten
 
 Werden öffentliche Fuss- und Wanderwege aufgehoben oder ersetzt, sind die Kosten vom Verursacher der Massnahme zu tragen.
 
@@ -185,43 +179,43 @@ III. Übrige öffentliche Wege
 
 IV. Private Wege
 
-## § 26 Grundsatz <a id="art-26"></a>
+## § 26 <sup>29a</sup> <a id="art-26"></a>
 
-Private Wege, die Anlagen im Sinn des Rechts darstellen, sind nach den vom Gemeinderat bewilligten Wegprojekten zu erstellen und zu ändern.
+Private Wege, die Anlagen im Sinn des Rechts darstellen, sind nach den von der Gemeinde bewilligten Wegprojekten zu erstellen und zu ändern.
 
 ## § 27 Handeln der Gemeinden <a id="art-27"></a>
 
 <sup>1</sup> Die Gemeinden können private Wege bauen oder ändern, sofern sich die Grundeigentümer nicht verständigen können und ein Gesuch interessierter Grundeigentümer vorliegt.
 
-<sup>2</sup> Der Gemeinderat entscheidet über das Gesuch. Dem Gesuch darf nur entsprochen werden, wenn
+<sup>2</sup> Die Gemeinde entscheidet nach dem Auflage- und Einspracheverfahren über das Gesuch und das Projekt. Sie kann vorweg auch nur über das Gesuch befinden. <sup>30</sup>
+
+<sup>3</sup> Dem Gesuch darf nur entsprochen werden, wenn
 
 a.    der Bau oder die Änderung im Interesse der Erschliessung eines grösseren Gebietes liegt oder
 
-b.   die Mehrheit der interessierten Grundeigentümer zustimmt.
+b.   die Mehrheit der interessierten Grundeigentümer zustimmt. <sup>30</sup>
 
-<sup>3</sup> Der Gemeinderat entscheidet nach dem Auflage- und Einspracheverfahren (§ 13) über das Gesuch und das Projekt. Er kann vorweg auch nur über das Gesuch befinden. <sup>30</sup>
-
-<sup>4</sup> Die Kosten sind vom Gemeinderat nach dem Perimeterverfahren zu verteilen.
+<sup>4</sup> Die Kosten sind von der Gemeinde nach dem Perimeterverfahren zu verteilen. <sup>30</sup>
 
 ## § 28 Unterhalt <a id="art-28"></a>
 
 <sup>1</sup> Die Grundeigentümer tragen die Kosten für den Unterhalt der privaten Wege.
 
-<sup>2</sup> Können sich die Grundeigentümer über die Kosten nicht einigen, verteilt sie der Gemeinderat auf Gesuch hin nach dem Perimeterverfahren.
+<sup>2</sup> Können sich die Grundeigentümer über die Kosten nicht einigen, verteilt sie die Gemeinde auf Gesuch hin nach dem Perimeterverfahren. <sup>30a</sup>
 
-<sup>3</sup> Auf Verlangen der Grundeigentümer kann der Gemeinderat auch Abschnitte bezeichnen, die jeder Beteiligte zu unterhalten hat.
+<sup>3</sup> Auf Verlangen der Grundeigentümer kann die Gemeinde auch Abschnitte bezeichnen, die jeder Beteiligte zu unterhalten hat. <sup>30a</sup>
 
 V. Rechtliche Sicherung des Zugangs
 
 ## § 29 Öffentlicherklärung <a id="art-29"></a>
 
-<sup>1</sup> Der Gemeinderat kann bestehende Wege öffentlich erklären. Mit der Öffentlicherklärung wird ein Wegrecht als Dienstbarkeit enteignet.
+<sup>1</sup> Die Gemeinde kann bestehende Wege öffentlich erklären. Mit der Öffentlicherklärung wird ein Wegrecht als Dienstbarkeit enteignet. <sup>30</sup>
 
-<sup>2</sup> Die Vorschriften in § 14 des Strassengesetzes über das Verfahren der Öffentlicherklärung finden sinngemäss Anwendung. <sup>31</sup>
+<sup>2</sup> Die Vorschriften in § 14 des Strassengesetzes über das Verfahren der Öffentlicherklärung finden sinngemäss Anwendung. <sup>31a</sup>
 
-<sup>3</sup> Der Gemeinderat lässt die Dienstbarkeit im Grundbuch eintragen. Wird die Öffentlicherklärung aufgehoben, kann die Eintragung gelöscht werden.
+<sup>3</sup> Die Gemeinde lässt die Dienstbarkeit im Grundbuch eintragen. Wird die Öffentlicherklärung aufgehoben, kann die Eintragung gelöscht werden. <sup>30</sup>
 
-<sup>4</sup> Der Gemeinderat kann die Öffentlicherklärung ändern oder aufheben. Bei Wegen, die in den Plänen enthalten sind, ist Artikel 7 Absätze 1 und 2 FWG anzuwenden.
+<sup>4</sup> Die Gemeinde kann die Öffentlicherklärung ändern oder aufheben. Bei Wegen, die in den Plänen enthalten sind, ist Artikel 7 Absätze 1 und 2 FWG anzuwenden. <sup>30</sup>
 
 ## § 30 Gemeingebrauch <a id="art-30"></a>
 
@@ -247,7 +241,9 @@ d.   andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes, di
 
 e.    andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
 
-<sup>2</sup> Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben, a.    wer sich am Einspracheverfahren als Partei beteiligt hat oder
+<sup>2</sup> Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben,
+
+a.    wer sich am Einspracheverfahren als Partei beteiligt hat oder
 
 b.   wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen Interessen betroffen ist.
 
@@ -258,6 +254,8 @@ b.   wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdi
 <sup>2</sup> Das zuständige Departement übt die Aufsicht über die Belange der Wege aus.
 
 <sup>3</sup> Der Regierungsrat erlässt Vollzugsvorschriften.
+
+<sup>4</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes regelt, ist die zuständige Stelle der Gemeinde der Gemeinderat. <sup>34a</sup>
 
 VII. Schlussbestimmungen
 
@@ -299,6 +297,8 @@ Der Staatsschreiber: Viktor Baumeler * K 1990 2155 und G 1991 3
 
 8 SR 704. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+8a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 9 Aufgehoben durch Änderung des Planungs- und Baugesetzes vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 
 10 Der Zwischentitel «b. Nutzungsplanung» und § 5 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120), aufgehoben.
@@ -313,11 +313,15 @@ Der Staatsschreiber: Viktor Baumeler * K 1990 2155 und G 1991 3
 
 15 SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-16 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120), wurden die Sachüberschrift und die Absätze 1 und 2 neu gefasst.
+16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 17 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 
+17a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
+
+18a Aufgehoben durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 19 Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 265).
 
@@ -329,25 +333,33 @@ Der Staatsschreiber: Viktor Baumeler * K 1990 2155 und G 1991 3
 
 23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 
-24 Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 265).
+24 Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 265). 25 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 
-25 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
+26 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 
-26 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120). 27 Vgl. Signalisationsverordnung (SR 714.21) sowie Strassenverkehrsverordnung (SRL Nr. 777).
+27 Vgl. Signalisationsverordnung (SR 714.21) sowie Strassenverkehrsverordnung (SRL Nr. 777).
 
 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 
 29 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 
-30 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
+29a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-31 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
+30 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+30a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+31 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+31a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 
 32 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 
 33 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 
 34 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
+
+34a Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 35 SRL Nr. 730
 
@@ -364,3 +376,4 @@ Der Staatsschreiber: Viktor Baumeler * K 1990 2155 und G 1991 3
 | 2.  Änderung | 16. 9. 96 | K 1996 2530 | G 1996 265 | §§ 15, 19, 31 | geändert |
 | 3.  Planungs- und Baugesetz, Änderung | 8. 5. 01 | K 2001 1233 | G 2001 201 | §§ 3, 4 § 1 | aufgehoben geändert |
 | 4.  Änderung | 19. 1. 04 | K 2004 194 | G 2004 120 | Titel vor § 5, §§ 5, 20, 21, 24, 25 Ingress, §§ 2, 9–18, 23, 27, 29, 31–33, 35 | aufgehoben geändert |
+| 5.  Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 2, 12–14, 26–29, 33 | geändert |

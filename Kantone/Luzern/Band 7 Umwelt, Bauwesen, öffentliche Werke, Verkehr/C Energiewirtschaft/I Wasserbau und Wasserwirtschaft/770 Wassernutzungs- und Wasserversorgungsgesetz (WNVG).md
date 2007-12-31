@@ -4,7 +4,7 @@ nr: "770"
 title: "Wassernutzungs- und Wasserversorgungsgesetz"
 short: "WNVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/770"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2003-01-20"
 in_force_since: "2005-01-01"
@@ -85,6 +85,8 @@ b.   treffen Massnahmen in Notsituationen.
 
 <sup>4</sup> Sie können ihre Aufgaben und die daraus fliessenden Befugnisse ganz oder teilweise Dritten übertragen.
 
+<sup>5</sup> Sofern die Gemeinden in ihren rechtsetzenden Erlassen nichts anderes geregelt haben, ist die zuständige Stelle der Gemeinde der Gemeinderat. <sup>2</sup>
+
 II. Nutzung des Wassers
 
 1\. Gemeingebrauch
@@ -119,7 +121,7 @@ b.   die Ausnützung der Wasserkraft öffentlicher Wasservorkommen.
 
 <sup>5</sup> Vorbehalten bleiben
 
-a.    die Nutzung von Quellwasser nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 <sup>2</sup>   ,
+a.    die Nutzung von Quellwasser nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 <sup>3</sup>   ,
 
 b.   die Nutzungen nach den §§ 55 ff.
 
@@ -129,9 +131,7 @@ b.   die Nutzungen nach den §§ 55 ff.
 
 <sup>1</sup> Die zuständige Behörde entscheidet über das Bewilligungsgesuch in einem einfachen Verfahren.
 
-<sup>2</sup> Die Behörde prüft, ob
-
-a.    der Bedarf für die Wasserentnahme ausgewiesen ist,
+<sup>2</sup> Die Behörde prüft, ob a.    der Bedarf für die Wasserentnahme ausgewiesen ist,
 
 b.   die gesetzlichen Vorschriften eingehalten werden,
 
@@ -149,15 +149,15 @@ Auf das Verfahren finden die nachstehenden §§ 10, 15 und 17–25 sinngemäss A
 
 <sup>2</sup> Das Departement prüft, ob die Gesuchsunterlagen für die Beurteilung genügen. Der Regierungsrat regelt das Nähere.
 
-<sup>3</sup> Das Konzessionsverfahren ist mit den übrigen Verfahren, namentlich dem Bewilligungsverfahren für Bauten und Anlagen nach dem Planungs- und Baugesetz vom 7. März 1989 <sup>3</sup>   , zu koordinieren.
+<sup>3</sup> Das Konzessionsverfahren ist mit den übrigen Verfahren, namentlich dem Bewilligungsverfahren für Bauten und Anlagen nach dem Planungs- und Baugesetz vom 7. März 1989 <sup>4</sup>   , zu koordinieren.
 
 ## § 11 Anhörung und Auflage <a id="art-11"></a>
 
-<sup>1</sup> Das Departement holt zum Konzessionsgesuch Stellungnahmen der betroffenen Gemeinde und der interessierten kantonalen Amtsstellen ein.
+<sup>1</sup> Das Departement holt zum Konzessionsgesuch Stellungnahmen der betroffenen Gemeinde und der interessierten kantonalen Stellen ein. <sup>5</sup>
 
 <sup>2</sup> Weitere Gemeinden oder Kantone sind anzuhören, wenn deren Interessen an der Wassernutzung wesentlich berührt werden.
 
-<sup>3</sup> Das Gesuch mit den Unterlagen ist während 30 Tagen auf der Gemeindeverwaltung zur Einsicht aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeiten hinzuweisen.
+<sup>3</sup> Das Gesuch mit den Unterlagen ist während 30 Tagen zur Einsicht aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeiten hinzuweisen. <sup>5</sup>
 
 ## § 12 Planungszone <a id="art-12"></a>
 
@@ -167,11 +167,11 @@ Auf das Verfahren finden die nachstehenden §§ 10, 15 und 17–25 sinngemäss A
 
 <sup>3</sup> Die Bestimmungen der §§ 83 und 84 des Planungs- und Baugesetzes über die Geltungsdauer der Planungszone und das Verfahren sind sinngemäss anwendbar.
 
-## § 13 Einsprachen <a id="art-13"></a>
+## § 13 <sup>6</sup> Einsprachen <a id="art-13"></a>
 
-<sup>1</sup> Einsprachen sind während der Auflagefrist schriftlich beim Gemeinderat einzureichen. Sie haben einen Antrag und eine Begründung zu enthalten. Vorzubringen sind auch Einwendungen gegen die Erteilung des Enteignungsrechts.
+<sup>1</sup> Einsprachen sind mit einem Antrag und dessen Begründung während der Auflagefrist schriftlich bei der in der öffentlichen Bekanntmachung angegebenen Stelle einzureichen. Vorzubringen sind auch Einwendungen gegen die Erteilung des Enteignungsrechts.
 
-<sup>2</sup> Der Gemeinderat leitet die Einsprachen mit seiner Stellungnahme an das zuständige Departement weiter.
+<sup>2</sup> Die Gemeinde leitet die Einsprachen mit ihrer Stellungnahme an das zuständige Departement weiter.
 
 ## § 14 Erteilung der Konzession <a id="art-14"></a>
 
@@ -185,7 +185,7 @@ b.   der vorgesehenen Nutzung keine überwiegenden öffentlichen und privaten In
 
 c.    bei einer Wasserentnahme der Bedarf an der Nutzung des Wassers ausgewiesen ist.
 
-<sup>3</sup> Mit der Erteilung der Konzession ist zugleich über alle weiteren in der gleichen Sache erforderlichen Bewilligungen kantonaler Behörden zu entscheiden, einschliesslich des Erlasses von Schutzzonen nach dem Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991 <sup>4</sup>   . Ausnahmsweise kann das Verfahren so aufgeteilt werden, dass eine Konzession vor den weiteren Bewilligungen erteilt wird, wobei diese ausdrücklich vorzubehalten sind.
+<sup>3</sup> Mit der Erteilung der Konzession ist zugleich über alle weiteren in der gleichen Sache erforderlichen Bewilligungen kantonaler Behörden zu entscheiden, einschliesslich des Erlasses von Schutzzonen nach dem Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991 <sup>7</sup>   . Ausnahmsweise kann das Verfahren so aufgeteilt werden, dass eine Konzession vor den weiteren Bewilligungen erteilt wird, wobei diese ausdrücklich vorzubehalten sind.
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
 
@@ -205,7 +205,9 @@ Für die erforderlichen Rechte an Grundstücken und entgegenstehende andere Rech
 
 <sup>2</sup> Der Konzessionär oder die Konzessionärin hat insbesondere entschädigungslos hinzunehmen:
 
-a.    die vorübergehende Behinderung oder Unterbrechung der Wassernutzung infolge von wasserbaulichen Massnahmen, b.   die Einschränkung der Wassernutzung in Notsituationen (§§ 43–44),
+a.    die vorübergehende Behinderung oder Unterbrechung der Wassernutzung infolge von wasserbaulichen Massnahmen,
+
+b.   die Einschränkung der Wassernutzung in Notsituationen (§§ 43–44),
 
 c.    den Wasserbezug für Hilfeleistungen und Übungen der Feuerwehr und des Zivilschutzes.
 
@@ -269,9 +271,7 @@ Sofern nichts anderes festgelegt ist, bestimmt der Regierungsrat die notwendigen
 
 ## § 25 Ergänzende Anwendung <a id="art-25"></a>
 
-Die Ausnützung der Wasserkraft richtet sich ergänzend nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916 <sup>5</sup>   .
-
-<sup>5.</sup> Gebühren
+Die Ausnützung der Wasserkraft richtet sich ergänzend nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916 <sup>8</sup>   .
 
 ## § 26 Nutzungsgebühr und Wasserzins <a id="art-26"></a>
 
@@ -333,7 +333,7 @@ III. Versorgung mit Wasser
 
 ## § 32 Versorgungsumfang <a id="art-32"></a>
 
-<sup>1</sup> Die Versorgung ist innerhalb der Bauzonen im Sinn des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 <sup>6</sup>    zu erfüllen.
+<sup>1</sup> Die Versorgung ist innerhalb der Bauzonen im Sinn des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 <sup>9</sup>    zu erfüllen.
 
 <sup>2</sup> Sie kann auch ausserhalb der Bauzonen vorgesehen werden, soweit dies mit verhältnismässigem Aufwand möglich ist.
 
@@ -348,6 +348,8 @@ III. Versorgung mit Wasser
 <sup>1</sup> Wo keine abweichende Regelung besteht, sind die Grundeigentümer und -eigentümerinnen verpflichtet, Trinkwasser aus den Wasserversorgungsanlagen der Gemeinde oder ihres Versorgungsträgers zu beziehen.
 
 <sup>2</sup> Vorbehalten bleibt die Versorgung mit Wasser aus bestehenden Anlagen und aus eigener Quelle.
+
+<sup>2.</sup> Aufgaben der Gemeinden
 
 ## § 35 Wasserversorgung <a id="art-35"></a>
 
@@ -371,7 +373,7 @@ III. Versorgung mit Wasser
 
 <sup>2</sup> Durchleitungsrechte sind rechtlich zu sichern. Der Regierungsrat kann das Enteignungsrecht erteilen.
 
-<sup>3</sup> Der Brandschutz durch Hydrantenanlagen oder andere Löscheinrichtungen richtet sich nach dem Gesetz über den Feuerschutz vom 5. November 1957 <sup>7</sup>   .
+<sup>3</sup> Der Brandschutz durch Hydrantenanlagen oder andere Löscheinrichtungen richtet sich nach dem Gesetz über den Feuerschutz vom 5. November 1957 <sup>10</sup>   .
 
 ## § 38 Betrieb der Wasserversorgung <a id="art-38"></a>
 
@@ -401,7 +403,7 @@ d.   die Spezialfinanzierung durch Gebühren und Beiträge.
 
 ## § 40 Wasserversorgung durch Dritte <a id="art-40"></a>
 
-<sup>1</sup> Wird die Wasserversorgung einem öffentlich- oder privatrechtlich organisierten Versorgungsträger übertragen, erfüllt dieser die Aufgaben, die in einem Reglement, einem Entscheid des Gemeinderates oder einem Vertrag umschrieben sind.
+<sup>1</sup> Wird die Wasserversorgung einem öffentlich- oder privatrechtlich organisierten Versorgungsträger übertragen, erfüllt dieser die Aufgaben, die in einem Reglement, einem Entscheid der Gemeinde oder einem Vertrag umschrieben sind. <sup>11</sup>
 
 <sup>2</sup> Mit der Übertragung sind mindestens zu bestimmen:
 
@@ -417,13 +419,13 @@ e.    das Recht zur Beendigung des Versorgungsverhältnisses.
 
 <sup>3</sup> Mit der Übertragung gehen die hoheitlichen Befugnisse auf den Versorgungsträger über.
 
-<sup>4</sup> Die Aufsicht verbleibt beim Gemeinderat. Er hat, falls nötig, Massnahmen zur Sicherstellung der Wasserversorgung anzuordnen.
+<sup>4</sup> Die Aufsicht verbleibt bei der Gemeinde. Sie hat, falls nötig, Massnahmen zur Sicherstellung der Wasserversorgung anzuordnen. <sup>11</sup>
 
-<sup>5</sup> Bestehen in einer Gemeinde mehrere Versorgungsträger, obliegt dem Gemeinderat die Koordination. Wo es das öffentliche Interesse erfordert, sorgt er dafür, dass gemeinsame Anlagen erstellt und betrieben werden. Der Regierungsrat kann das Enteignungsrecht erteilen.
+<sup>5</sup> Bestehen in einer Gemeinde mehrere Versorgungsträger, obliegt ihr die Koordination. Wo es das öffentliche Interesse erfordert, sorgt sie dafür, dass gemeinsame Anlagen erstellt und betrieben werden. Der Regierungsrat kann das Enteignungsrecht erteilen. <sup>11</sup>
 
-<sup>6</sup> Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004 <sup>7a</sup>    und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962
+<sup>6</sup> Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004 <sup>12</sup>    und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962
 
-<sup>7b</sup> . <sup>8</sup>
+<sup>13</sup> . <sup>14</sup>
 
 3\. Aufgaben des Kantons
 
@@ -445,15 +447,13 @@ c.    ein Wasserüberschuss an andere Gemeinden oder ihre Versorgungsträger wei
 
 IV. Notsituationen
 
-## § 43 Wassermangel und aussergewöhnliche Trockenheit <a id="art-43"></a>
+## § 43 <sup>15</sup> Wassermangel und aussergewöhnliche Trockenheit <a id="art-43"></a>
 
-<sup>1</sup> Bei Wassermangel und aussergewöhnlicher Trockenheit treffen die zuständigen kantonalen und kommunalen Behörden die notwendigen Massnahmen.
+<sup>1</sup> Bei Wassermangel und aussergewöhnlicher Trockenheit treffen die zuständigen kantonalen und kommunalen Stellen die notwendigen Massnahmen.
 
-<sup>2</sup> Die Behörde kann insbesondere
+<sup>2</sup> Diese Stellen können insbesondere
 
-a.    die Wasserentnahme einschränken,
-
-b.   die Verwendung des Wassers bestimmen,
+a.    die Wasserentnahme einschränken, b.   die Verwendung des Wassers bestimmen,
 
 c.    die Fortleitung von Quellwasser regeln,
 
@@ -467,7 +467,9 @@ d.   die Abgabe von Wasser an Dritte gegen angemessene Entschädigung verlangen.
 
 a.    die Koordination des Vollzugs,
 
-b.   die Genehmigung des Massnahmenplans für die Notlagenversorgung. V. Vollzug und Rechtsschutz
+b.   die Genehmigung des Massnahmenplans für die Notlagenversorgung.
+
+V. Vollzug und Rechtsschutz
 
 ## § 45 Handlungen auf Grundstücken Dritter <a id="art-45"></a>
 
@@ -477,7 +479,7 @@ b.   die Genehmigung des Massnahmenplans für die Notlagenversorgung. V. Vollzug
 
 <sup>3</sup> Das zuständige Departement entscheidet im Streitfall.
 
-<sup>4</sup> Im Übrigen gilt das Enteignungsgesetz vom 29. Juni 1970 <sup>9</sup>   .
+<sup>4</sup> Im Übrigen gilt das Enteignungsgesetz vom 29. Juni 1970 <sup>16</sup> .
 
 ## § 46 Datenerhebung und Zutritt zu den Bauten und Anlagen <a id="art-46"></a>
 
@@ -497,7 +499,7 @@ Das zuständige Departement übt die Aufsicht über die Wassernutzung aus.
 
 <sup>1</sup> Wer gegen eine gestützt auf dieses Gesetz erlassene Verfügung verstösst oder eine Bedingung oder Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
 
-<sup>2</sup> Die zuständige kantonale oder kommunale Behörde sorgt nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>10</sup>    für die Wiederherstellung des gesetzmässigen Zustands.
+<sup>2</sup> Die zuständige kantonale oder kommunale Stelle sorgt nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>17</sup>    für die Wiederherstellung des gesetzmässigen Zustands. <sup>18</sup>
 
 ## § 49 Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen <a id="art-49"></a>
 
@@ -511,7 +513,7 @@ Für die Forderungen aus den Wassernutzungs- und Wasserbezugsverhältnissen (§�
 
 ## § 51 Strafen <a id="art-51"></a>
 
-<sup>1</sup> Mit Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich <sup>10a</sup>
+<sup>1</sup> Mit Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich <sup>19</sup>
 
 a.    Verfügungen, die gestützt auf dieses Gesetz erlassen werden, nicht befolgt,
 
@@ -531,13 +533,15 @@ d.   falsche Auskünfte über die Wassernutzung erteilt, um sich dadurch Vorteil
 
 <sup>1</sup> Die kantonalen Behörden erheben für besondere Dienstleistungen (Stellungnahmen, Auskünfte usw.) und Entscheide Gebühren gemäss der kantonalen Gebührengesetzgebung.
 
-<sup>2</sup> Die Gebührenerhebung und der Rechtsschutz richten sich nach den Bestimmungen des Gebührengesetzes vom 14. September 1993 <sup>11</sup>   , soweit nicht das Gesetz über die Verwaltungsrechtspflege zur Anwendung gelangt.
+<sup>2</sup> Die Gebührenerhebung und der Rechtsschutz richten sich nach den Bestimmungen des Gebührengesetzes vom 14. September 1993 <sup>20</sup>   , soweit nicht das Gesetz über die Verwaltungsrechtspflege zur Anwendung gelangt.
 
 ## § 53 Vollzugsvorschriften <a id="art-53"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt die Vollzugsvorschriften.
 
-<sup>2</sup> Er regelt insbesondere a.    die Zuständigkeit der kantonalen Behörden,
+<sup>2</sup> Er regelt insbesondere
+
+a.    die Zuständigkeit der kantonalen Behörden,
 
 b.   die erforderlichen Pläne und weiteren Gesuchsunterlagen für Bewilligungen und Konzessionen,
 
@@ -551,7 +555,7 @@ e.    die Datenerhebung zur Erstellung der erforderlichen Verzeichnisse.
 
 ## § 54 Rechtsmittel <a id="art-54"></a>
 
-<sup>1</sup> Gegen Entscheide des Gemeinderats und von Rechtsträgern, denen die Wasserversorgung übertragen ist, betreffend Gebühren und Beiträge ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig.
+<sup>1</sup> Gegen Entscheide der Gemeinde und von Rechtsträgern, denen die Wasserversorgung übertragen ist, betreffend Gebühren und Beiträge ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. <sup>21</sup>
 
 <sup>2</sup> Im Übrigen kann gegen alle in Anwendung dieses Gesetzes erlassenen Entscheide, ausgenommen die Bewilligung und Verweigerung der Übertragung von Konzessionen, Verwaltungsgerichtsbeschwerde erhoben werden.
 
@@ -575,7 +579,9 @@ b.   die Ausnützung der Wasserkraft durch Anlagen, für die sich ehehafte Recht
 
 a.    der oder die Berechtigte Nutzungsrechte während zehn Jahren ganz oder teilweise nicht ausgeübt hat,
 
-b.   die Nutzungsanlage in wesentlichen Teilen nicht mehr besteht, c.    die Anlage verlegt wird,
+b.   die Nutzungsanlage in wesentlichen Teilen nicht mehr besteht,
+
+c.    die Anlage verlegt wird,
 
 d.   der Nutzungszweck ändert,
 
@@ -603,35 +609,35 @@ e.    der oder die Berechtigte ausdrücklich auf sie verzichtet.
 
 <sup>2</sup> Die zuständige Behörde stellt die Nutzungsgebühren und den Wasserzins (§§ 26 ff.) sowie die Verwaltungsgebühren (§ 57) ab dem Inkrafttreten des Gesetzes in Rechnung. Die gebührenpflichtige Person kann innert 30 Tagen seit Zustellung der Rechnung einen beschwerdefähigen Entscheid verlangen. Gegen den Entscheid kann innert 30 Tagen Einsprache erhoben werden.
 
-<sup>3</sup> Im Übrigen gilt das kantonale Gebührengesetz <sup>12</sup>   .
+<sup>3</sup> Im Übrigen gilt das kantonale Gebührengesetz <sup>22</sup> .
 
 VII. Schlussbestimmungen
 
 ## § 60 Aufhebung von Gesetzen <a id="art-60"></a>
 
-Folgende Gesetze werden aufgehoben: a.    Gesetz über die Nutzung des Grundwassers vom 14. September 1965 <sup>13</sup>   ,
+Folgende Gesetze werden aufgehoben:
 
-b.   Wasserversorgungsgesetz vom 20. September 1971 <sup>14</sup>   .
+a.    Gesetz über die Nutzung des Grundwassers vom 14. September 1965 <sup>23</sup>   ,
+
+b.   Wasserversorgungsgesetz vom 20. September 1971 <sup>24</sup>   .
 
 ## § 61 Änderung von Gesetzen <a id="art-61"></a>
 
-Folgende Gesetze werden gemäss Anhang <sup>15</sup>    geändert:
+Folgende Gesetze werden gemäss Anhang <sup>25</sup>    geändert:
 
-a.    Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>16</sup>   ,
+a.    Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>26</sup>   ,
 
-b.   Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 <sup>17</sup>   ,
+b.   Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 <sup>27</sup>   ,
 
-c.    Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 <sup>18</sup>   .
+c.    Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 <sup>28</sup>   .
 
 ## § 62 Inkrafttreten <a id="art-62"></a>
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten. <sup>19</sup>
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten. <sup>29</sup>
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>20</sup>
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>30</sup>
 
-Luzern, 20. Januar 2003
-
-Im Namen des Grossen Rates
+Luzern, 20. Januar 2003 Im Namen des Grossen Rates
 
 Der Präsident: Räto Camenisch
 
@@ -639,49 +645,61 @@ Der Staatsschreiber: Viktor Baumeler * K 2003 177 und G 2003 163; Abkürzung WNV
 
 1 GR 2002 1732
 
-2 SR 210
+2 Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-3 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3 SR 210
 
-4 SR 814.20
+4 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-5 SR 721.80
+5 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-6 SR 700
+6 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-7 SRL Nr. 740
+7 SR 814.20
 
-7a G 2004 381 (SRL Nr. 150)
+8 SR 721.80
 
-7b G XVI 273 (SRL Nr. 150 bzw. 177)
+9 SR 700
 
-8 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+10 SRL Nr. 740
 
-9 SRL Nr. 730
+11 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-10 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+12 G 2004 381 (SRL Nr. 150)
 
-10a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+13 G XVI 273 (SRL Nr. 150 bzw. 177)
 
-11 SRL Nr. 680
+14 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
 
-12 SRL Nr. 680
+15 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-13 G XVI 672 (SRL Nr. 769)
+16 SRL Nr. 730
 
-14 G XVIII 112 (SRL Nr. 770)
+17 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-15 Die Erlassänderungen, die der Grosse Rat am 20. Januar 2003 zusammen mit dem Wassernutzungs- und Wasserversorgungsgesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Juni 2003 in der Gesetzessammlung veröffentlicht wurde (G 2003 181). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+18 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-16 SRL Nr. 40
+19 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-17 SRL Nr. 702
+20 SRL Nr. 680
 
-18 SRL Nr. 760
+21 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-19 Der Regierungsrat setzte das Gesetz am 10. Juni 2003 auf den 1. Juli 2003 in Kraft (K 2003 1572).
+22 SRL Nr. 680
 
-20 Die Referendumsfrist lief am 26. März 2003 unbenützt ab (K 2003 805). Tabelle der Änderungen des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003 (G 2003 163)
+23 G XVI 672 (SRL Nr. 769)
+
+24 G XVIII 112 (SRL Nr. 770)
+
+25 Die Erlassänderungen, die der Grosse Rat am 20. Januar 2003 zusammen mit dem Wassernutzungs- und Wasserversorgungsgesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Juni 2003 in der Gesetzessammlung veröffentlicht wurde (G 2003 181). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 26 SRL Nr. 40
+
+27 SRL Nr. 702
+
+28 SRL Nr. 760
+
+29 Der Regierungsrat setzte das Gesetz am 10. Juni 2003 auf den 1. Juli 2003 in Kraft (K 2003 1572).
+
+30 Die Referendumsfrist lief am 26. März 2003 unbenützt ab (K 2003 805). Tabelle der Änderungen des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003 (G 2003 163)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -691,4 +709,5 @@ Der Staatsschreiber: Viktor Baumeler * K 2003 177 und G 2003 163; Abkürzung WNV
 
 ordnung, Änderung
 
-2\. Aufgaben der Gemeinden
+| 3. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 5, 11, 13, 40, 43, 48, 54 geändert |
+|---|---|---|---|---|---|

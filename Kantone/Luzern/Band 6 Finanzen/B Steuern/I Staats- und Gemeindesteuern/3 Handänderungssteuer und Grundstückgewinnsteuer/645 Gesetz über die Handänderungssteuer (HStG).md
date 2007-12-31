@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -43,7 +43,7 @@ Als Handänderungen, die der Handänderungssteuer unterliegen, gelten:
 - b.   die Übertragung eines Kaufrechts und den Eintritt in einen Kauf- oder Kaufvorvertrag. Als Handänderung gilt auch der Verzicht auf die Rechte aus Kaufrechts-, Kauf- oder Kaufvorvertrag, sofern dadurch beabsichtigt wird, einem Dritten den Erwerb des Eigentums am Grundstück zu ermöglichen, und das Eigentum in der Folge auf diesen übertragen wird,
 - c.    die Belastung eines Grundstücks mit einer Dienstbarkeit, wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert des Grundstücks dauernd und wesentlich beeinträchtigt, insbesondere durch die Einräumung eines Baurechts oder eines Bauverbots.
 
-[^art_2-1]: Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden.
+[^art_2-1]: Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden. § 12b 
 [^art_2-2]: Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre nach der steuerbegründenden Handänderung, für welche die Steuer nicht oder unvollständig veranlagt wurde, oder zehn Jahre nachdem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde.
 
 ## § 3 Steuerfreie Handänderungen <a id="art-3"></a>
@@ -86,10 +86,7 @@ II. Steuerberechnung
 
 ## § 6 Steuermass <a id="art-6"></a>
 
-Die Handänderungssteuer beträgt 1[^art_6-1]/[^art_6-2] Prozent des Handänderungswerts.
-
-[^art_6-1]: Für die Nachsteuer sind die Bestimmungen des Steuergesetzes anzuwenden. Zuständig ist die Veranlagungsbehörde.
-[^art_6-2]: Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden.
+Die Handänderungssteuer beträgt 1½ Prozent des Handänderungswerts.
 
 ## § 7 Handänderungswert <a id="art-7"></a>
 
@@ -117,13 +114,13 @@ III. Steuerveranlagung
 
 ## § 10 <sup>13</sup> Veranlagung und Delegation <a id="art-10"></a>
 
-<sup>1</sup> Die Handänderungssteuer veranlagt der Gemeinderat jener Gemeinde, in der das Grundstück liegt.
+<sup>1</sup> Die Handänderungssteuer veranlagt jene Gemeinde, in der das Grundstück liegt. <sup>13a</sup>
 
 <sup>2</sup> Bilden Grundstücke, die in verschiedenen Gemeinden liegen, Gegenstand einer Handänderung, sind Veranlagung und Bezug der Steuer von der Veranlagungsbehörde jener Gemeinde vorzunehmen, in welcher der wertmässig grössere Teil liegt. Der Steuerertrag wird im Verhältnis der auf die einzelnen Grundstücke entfallenden Steuern verteilt. Die Verteilung des Steuerertrags kann von den übrigen Gemeinden innert 30 Tagen mittels Einsprache angefochten werden.
 
-<sup>3</sup> Der Gemeinderat kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, eine Verwaltungsstelle bezeichnen.
+<sup>3</sup> Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen. <sup>13a</sup>
 
-<sup>4</sup> Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
+<sup>4</sup> Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Handänderungssteuer zuständige Stelle der Gemeinde der Gemeinderat. <sup>13a</sup>
 
 <sup>5</sup> Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des Steuergesetzes <sup>14</sup>    sinngemäss.
 
@@ -185,19 +182,21 @@ Absatz 2 <sup>23</sup>
 
 <sup>1</sup> Für Zahlungserleichterungen und Erlass sind die Bestimmungen des Steuergesetzes sinngemäss anzuwenden.
 
-<sup>2</sup> Gesuche um Zahlungserleichterungen oder Erlass sind beim Gemeinderat einzureichen. Er entscheidet endgültig über die Gewährung von Zahlungserleichterungen.
+<sup>2</sup> Gesuche um Zahlungserleichterungen oder Erlass sind bei der Gemeinde einzureichen. Sie entscheidet endgültig über die Gewährung von Zahlungserleichterungen. <sup>27a</sup>
 
-<sup>3</sup> Der Gemeinderat kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den übrigen Fällen.
+<sup>3</sup> Die Gemeinde kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den übrigen Fällen. <sup>27a</sup>
 
 VII. Aufteilung des Steuerertrags
 
 ## § 22 Anteile am Steuerertrag <a id="art-22"></a>
 
-Der Steuerertrag einschliesslich der Bussen wird wie folgt aufgeteilt:
+Der Steuerertrag, einschliesslich der Bussen, wird wie folgt aufgeteilt:
 
-<sup>1</sup> /<sup>3</sup> an die Einwohnergemeinde, in welcher das Grundstück liegt;
+½ an die Einwohnergemeinde, in welcher das Grundstück liegt;
 
-<sup>2</sup> /<sup>3</sup> an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
+½ an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
+
+<sup>27b</sup>
 
 ## § 23 <sup>28</sup> <a id="art-23"></a>
 
@@ -297,6 +296,8 @@ Der Staatsschreiber: Franz Schwegler * G 1983 151
 
 13 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
+13a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 14 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 15 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
@@ -317,13 +318,17 @@ Der Staatsschreiber: Franz Schwegler * G 1983 151
 
 22a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 18 und 26 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 
-23 Aufgehoben durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+23 Aufgehoben durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245). 24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
-24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
 
 26 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 27 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+27a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+27b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 28 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
@@ -370,12 +375,12 @@ Der Staatsschreiber: Franz Schwegler * G 1983 151
 |---|---|---|---|---|---|
 | 8.  Steuergesetz, Änderung | 13. 9. 04 | K 2004 2397 | G 2004 513 | § 3 | geändert |
 | 9.  Steuergesetz, Änderung | 11. 9. 06 | K 2006 2181 | G 2007 9 | § 3 | geändert |
+| 10.  Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 10, 21 | geändert |
+| 11.  Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 22 | geändert |
 
-<sup>15</sup> Revision § 12 Für die Revision sind die Bestimmungen des Steuergesetzes sinngemäss anzuwenden.
+<sup>15</sup> Revision Für die Revision sind die Bestimmungen des Steuergesetzes sinngemäss anzuwenden. § 12a 
 
-<sup>16</sup> Berichtigung von Rechnungsfehlern und Schreibversehen § 12a 
-
-<sup>17</sup> Nachsteuer § 12b 
+<sup>16</sup> Berichtigung von Rechnungsfehlern und Schreibversehen
 
 <sup>1</sup> Gegen Entscheide der Veranlagungsbehörde ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes 21 und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu. 22 
 

@@ -3,7 +3,7 @@ canton: "LU"
 nr: "628a"
 title: "Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte"
 link: "https://www.lexfind.ch/fe/de/tol/9782"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 in_force_since: "1976-10-15"
 source_format: "pdf"
@@ -25,15 +25,15 @@ beschliesst:
 
 <sup>1</sup> Die Durchführung der allgemeinen Anpassung der Katasterwerte der nichtlandwirtschaftlichen Grundstücke wird dem Schatzungsamt übertragen.
 
-<sup>2</sup> Die Gemeindekanzleien haben nach den Vorschriften dieser Verordnung mitzuwirken.
+<sup>2</sup> Die Gemeinden haben nach den Vorschriften dieser Verordnung mitzuwirken. <sup>3</sup>
 
-<sup>3</sup> Der Dienststelle Steuern <sup>2a</sup>    obliegt die Aufsicht.
+<sup>3</sup> Der Dienststelle Steuern <sup>4</sup> obliegt die Aufsicht.
 
 ## § 2 Grundlage der Zuschlagsberechnung <a id="art-2"></a>
 
 <sup>1</sup> Für die allgemeine Anpassung sind die am 1. Oktober 1976 geltenden Katasterwerte massgebend.
 
-<sup>2</sup> Vorbehalten bleiben die Vorschriften über das Inkrafttreten der revidierten und berichtigten Katasterwerte (§ 9 Abs. 2 und § 10 Abs. 2 des Schatzungsgesetzes <sup>3</sup>   ).
+<sup>2</sup> Vorbehalten bleiben die Vorschriften über das Inkrafttreten der revidierten und berichtigten Katasterwerte (§ 9 Abs. 2 und § 10 Abs. 2 des Schatzungsgesetzes <sup>5</sup>   ).
 
 ## § 3 Erstinstanzlicher Entscheid: <a id="art-3"></a>
 
@@ -41,31 +41,29 @@ beschliesst:
 
 Über die Anpassung der Katasterwerte entscheidet erstinstanzlich das Schatzungsamt.
 
-## § 4 b. Eröffnung <a id="art-4b"></a>
+## §4 <sup>6</sup> b. Eröffnung <a id="art-4"></a>
 
-<sup>1</sup> Der Entscheid über die Erhöhung des Katasterwertes ist dem Gemeinderat und den einspracheberechtigten Grundeigentümern durch eine Schatzungsanzeige zu eröffnen.
+<sup>1</sup> Der Entscheid über die Erhöhung des Katasterwertes ist der Gemeinde und den einspracheberechtigten Grundeigentümern durch eine Schatzungsanzeige zu eröffnen.
 
-<sup>2</sup> Das Schatzungsamt übermittelt die Schatzungsanzeigen an die zuständige Gemeindekanzlei zuhanden des Gemeinderates und der Grundeigentümer.
+<sup>2</sup> Das Schatzungsamt übermittelt der zuständigen Gemeinde die Schatzungsanzeigen für den eigenen Bedarf und zuhanden der Grundeigentümer.
 
-<sup>3</sup> Die Gemeindekanzlei besorgt die Zustellung an die einspracheberechtigten Grundeigentümer unter Verwendung des vom Schatzungsamt gelieferten Formulars.
+<sup>3</sup> Die Gemeinde besorgt die Zustellung an die einspracheberechtigten Grundeigentümer unter Verwendung des vom Schatzungsamt gelieferten Formulars.
 
-## § 5 Einsprache: <a id="art-5"></a>
+§5 <sup>7</sup> Einsprache a. Frist und Einreichungsstelle
 
-a. Frist und Einreichungsstelle
-
-Der Gemeinderat und der Grundeigentümer können gegen den Schatzungsentscheid innert 20 Tagen seit der Zustellung beim Schatzungsamt schriftlich Einsprache erheben.
+Die Gemeinde und der Grundeigentümer können gegen den Schatzungsentscheid innert 20 Tagen seit der Zustellung beim Schatzungsamt schriftlich Einsprache erheben.
 
 ## § 6 b. Form und Inhalt <a id="art-6b"></a>
 
-<sup>1</sup> Die Einsprache muss einen Antrag und eine Begründung enthalten. Mit der Einsprache kann geltend gemacht werden, dass die Voraussetzungen für den Zuschlag nach § 1 des Dekretes <sup>4</sup>    fehlen bzw. gegeben sind.
+<sup>1</sup> Die Einsprache muss einen Antrag und eine Begründung enthalten. Mit der Einsprache kann geltend gemacht werden, dass die Voraussetzungen für den Zuschlag nach § 1 des Dekretes <sup>8</sup>    fehlen bzw. gegeben sind.
 
 <sup>2</sup> Der Grundeigentümer kann an Stelle des Zuschlages die Neufestsetzung des Katasterwertes verlangen.
 
-## § 7 c. Vernehmlassung <a id="art-7c"></a>
+## §7 <sup>9</sup> c. Vernehmlassung <a id="art-7"></a>
 
-<sup>1</sup> Das Schatzungsamt unterbreitet die Einsprache des Grundeigentümers dem Gemeinderat zur Stellungnahme.
+<sup>1</sup> Das Schatzungsamt unterbreitet die Einsprache des Grundeigentümers der Gemeinde zur Stellungnahme.
 
-<sup>2</sup> Das Schatzungsamt gibt dem Grundeigentümer Gelegenheit zur Stellungnahme, wenn der Gemeinderat Einsprache erhoben hat.
+<sup>2</sup> Das Schatzungsamt gibt dem Grundeigentümer Gelegenheit zur Stellungnahme, wenn die Gemeinde Einsprache erhoben hat.
 
 ## § 8 d. Einspracheentscheid <a id="art-8d"></a>
 
@@ -83,7 +81,7 @@ Die Einspracheberechtigten können innert 20 Tagen seit der Eröffnung beim Verw
 
 ## § 11 Inkrafttreten <a id="art-11"></a>
 
-Diese Verordnung tritt am 15. Oktober 1976 in Kraft und ersetzt die Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte vom 8. Februar 1965 <sup>5</sup>   . Sie ist zu veröffentlichen. Luzern, 4. Oktober 1976
+Diese Verordnung tritt am 15. Oktober 1976 in Kraft und ersetzt die Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte vom 8. Februar 1965 <sup>10</sup>   . Sie ist zu veröffentlichen. Luzern, 4. Oktober 1976
 
 Im Namen des Regierungsrates
 
@@ -95,10 +93,23 @@ Der Staatsschreiber-Stellvertreter: Buchs * G 1976 204
 
 2 SRL Nr. 628
 
-2a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Steuerverwaltung» durch «Dienststelle Steuern» ersetzt.
+3 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-3 SRL Nr. 626
+4 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Steuerverwaltung» durch «Dienststelle Steuern» ersetzt.
 
-4 SRL Nr. 628
+5 SRL Nr. 626
 
-5 V XVI 989
+6 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+7 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+8 SRL Nr. 628
+
+9 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+10 V XVI 989 Tabelle der Änderungen der Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte vom 4. Oktober 1976 (G 1976 204)
+
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung Seite | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Änderung 11. 12. 07 | — | G 2007 445 §§ 1, 4, 5, 7 | geändert |

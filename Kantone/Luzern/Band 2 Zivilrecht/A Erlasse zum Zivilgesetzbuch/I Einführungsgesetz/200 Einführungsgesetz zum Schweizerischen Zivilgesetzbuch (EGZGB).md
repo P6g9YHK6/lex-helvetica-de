@@ -4,7 +4,7 @@ nr: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EGZGB"
 link: "https://srl.lu.ch/app/de/texts_of_law/200"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2000-11-20"
 in_force_since: "2006-01-01"
@@ -17,7 +17,9 @@ vom 20. November 2000<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 5 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 <sup>1</sup>   und Artikel 52 des Schlusstitels dieses Gesetzes, nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000 <sup>2</sup>  ,
+gestützt auf Artikel 5 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 <sup>1</sup>    und Artikel 52 des Schlusstitels dieses Gesetzes,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000 <sup>2</sup>   ,
 
 beschliesst:
 
@@ -25,7 +27,7 @@ I. Zweck und Geltungsbereich
 
 ## § 1 <a id="art-1"></a>
 
-<sup>1</sup> Das Gesetz bestimmt die zuständigen Behörden zur Anwendung des Schweizerischen Zivilgesetzbuches (ZGB) <sup>3</sup>   und des Obligationenrechts (OR) <sup>4</sup>   und bezeichnet oder regelt das jeweils anwendbare Verfahren.
+<sup>1</sup> Das Gesetz bestimmt die zuständigen Behörden zur Anwendung des Schweizerischen Zivilgesetzbuches (ZGB) <sup>3</sup>    und des Obligationenrechts (OR) <sup>4</sup>    und bezeichnet oder regelt das jeweils anwendbare Verfahren.
 
 <sup>2</sup> Es enthält die durch das ZGB und das OR dem kantonalen Recht vorbehaltenen Bestimmungen.
 
@@ -37,15 +39,11 @@ II. Zuständige Behörden und Verfahren
 
 ## § 2 Zuständigkeit <a id="art-2"></a>
 
-Die Zuständigkeit der Gerichtsbehörden richtet sich nach dem Gesetz über die Zivilprozessordnung vom 27. Juni 1994 (ZPO) <sup>5</sup>   und dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 (VRG) <sup>6</sup>  .
+Die Zuständigkeit der Gerichtsbehörden richtet sich nach dem Gesetz über die Zivilprozessordnung vom 27. Juni 1994 (ZPO) <sup>5</sup>    und dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 (VRG) <sup>6</sup>   .
 
 ## § 3 Verfahren vor den gerichtlichen Behörden <a id="art-3"></a>
 
-Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren vor den zivilgerichtlichen Behörden nach der ZPO, vor dem Verwaltungsgericht nach dem VRG.
-
-<sup>2.</sup> Verwaltungsbehörden
-
-a. Zuständigkeit
+Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren vor den zivilgerichtlichen Behörden nach der ZPO, vor dem Verwaltungsgericht nach dem VRG. a. Zuständigkeit
 
 ## § 4 Regierungsrat <a id="art-4"></a>
 
@@ -77,11 +75,11 @@ a.    Bewilligung der Namensänderung (Art. 30 Abs. 1 und 2 ZGB),
 
 b.   Klage auf Auflösung eines Vereins, wenn dessen Zweck widerrechtlich oder unsittlich ist (Art. 78 ZGB),
 
-c.    Klage auf Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft (Art. 106 ZGB und Art. 9 PartG <sup>8</sup>  ), <sup>9</sup>
+c.    Klage auf Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft (Art. 106 ZGB und Art. 9 PartG <sup>8</sup>   ), <sup>9</sup>
 
 d.   Aufsicht über die Vermittlung von Adoptivkindern sowie Bewilligung der berufsmässigen Adoptivkindervermittlung (Art. 269c ZGB),
 
-e.    Bewilligung der Eheschliessung von Ausländerinnen und Ausländern ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 Bundesgesetz über das Internationale Privatrecht <sup>10</sup>   und Art. 163 Zivilstandsverordnung <sup>11</sup>  ).
+e.    Bewilligung der Eheschliessung von Ausländerinnen und Ausländern ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 Bundesgesetz über das Internationale Privatrecht <sup>10</sup>    und Art. 163 Zivilstandsverordnung <sup>11</sup>   ).
 
 ## § 6 Zentralschweizer BVG- und Stiftungsaufsicht <sup>12</sup> <a id="art-6"></a>
 
@@ -173,8 +171,6 @@ b. Verfahren
 
 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren vor den Verwaltungsbehörden nach dem VRG.
 
-c. Rechtsschutz
-
 ## § 11 Sachbeschwerde <a id="art-11"></a>
 
 <sup>1</sup> Gegen Entscheide der Verwaltungsbehörden gestützt auf dieses Gesetz ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
@@ -203,9 +199,7 @@ III. Veröffentlichungen
 
 <sup>3</sup> Besondere Bestimmungen im ZGB oder im OR bleiben vorbehalten.
 
-IV. Personenrecht
-
-1\. Zivilstandswesen
+IV. Personenrecht 1. Zivilstandswesen
 
 ## § 14 Zivilstandskreise <a id="art-14"></a>
 
@@ -309,11 +303,9 @@ Der Rechtsschutz gegen Entscheide des Departements richtet sich nach den Rechtsm
 
 ## § 26 Rechtsschutz <a id="art-26"></a>
 
-<sup>1</sup> Gegen Entscheide des Gemeinderates oder der Zentralschweizer BVG- und Stiftungsaufsicht ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu. <sup>13</sup>
+<sup>1</sup> Gegen Entscheide der Gemeinde oder der Zentralschweizer BVG- und Stiftungsaufsicht ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu. <sup>13</sup>
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen über den Rechtsschutz in Angelegenheiten der beruflichen Vorsorge gemäss der Bundesgesetzgebung.
-
-V. Familienrecht
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen über den Rechtsschutz in Angelegenheiten der beruflichen Vorsorge gemäss der Bundesgesetzgebung. V. Familienrecht
 
 1\. Eherecht und Partnerschaftsrecht <sup>14</sup>
 
@@ -418,8 +410,6 @@ a.    Wahrnehmung der ihr durch das ZGB oder andere Erlasse zugewiesenen Aufgabe
 b.   Überwachung der vormundschaftlichen Aufgabenerfüllung und der angeordneten Massnahmen,
 
 c.    Überwachung der Sicherung und Verwaltung des Vermögens der von vormundschaftlichen Massnahmen betroffenen Personen sowie der rechtzeitigen Rechnungsablage.
-
-c. Rechtsschutz
 
 ## § 41 a. Anordnung und Aufhebung vormundschaftlicher Massnahmen <a id="art-41a"></a>
 
@@ -563,7 +553,9 @@ Das Verfahren bei der Anordnung der fürsorgerischen Freiheitsentziehung und der
 
 <sup>1</sup> Die Vormundschaftsbehörde und die Regierungsstatthalterin oder der Regierungsstatthalter hören ausser der betroffenen Person, soweit erforderlich, auch die ihr nahe stehenden Personen sowie Behörden und Stellen an, die sich mit ihr befassen.
 
-<sup>2</sup> Die vorsorglich einweisenden Ärztinnen oder Ärzte müssen die betroffenen Personen persönlich untersuchen und anhören. d. Rechtsschutz
+<sup>2</sup> Die vorsorglich einweisenden Ärztinnen oder Ärzte müssen die betroffenen Personen persönlich untersuchen und anhören.
+
+d. Rechtsschutz
 
 ## § 64 Amtsgerichtspräsidentin oder -präsident <a id="art-64"></a>
 
@@ -611,9 +603,7 @@ e. Kosten der Massnahme
 
 Die Kosten der fürsorgerischen Freiheitsentziehung sind in erster Linie von der betroffenen Person und in zweiter Linie vom unterstützungspflichtigen Gemeinwesen zu tragen. Vorbehalten bleibt die Unterhalts- und Unterstützungspflicht der Angehörigen und der Verwandten.
 
-VI. Erbrecht
-
-1\. Erbrecht des Gemeinwesens
+VI. Erbrecht 1. Erbrecht des Gemeinwesens
 
 ## § 71 <a id="art-71"></a>
 
@@ -669,7 +659,7 @@ a. Zuständigkeit
 
 In jedem Amt besteht eine Kommission für bäuerliches Erbrecht mit folgenden Befugnissen:
 
-a.    Bestimmung der Übernehmerin oder des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem Gesamthandverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss den Artikeln 11 ff. und 21 des Bundesgesetzes über das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) <sup>17</sup>
+a.    Bestimmung der Übernehmerin oder des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem Gesamthandverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss den Artikeln 11 ff. und 21 des Bundesgesetzes über das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) <sup>17</sup>   ,
 
 b.   Zuweisung von Betriebsinventar oder von nichtlandwirtschaftlichen Nebengewerben gemäss Artikel 15 BGBB,
 
@@ -681,7 +671,7 @@ c.    Teilung landwirtschaftlicher Gewerbe gemäss Artikel 16 BGBB.
 
 <sup>2</sup> Das Obergericht wählt für die Amtsdauer der nicht vom Volk gewählten richterlichen Behörden die Präsidentin oder den Präsidenten, ein ständiges Mitglied und zwei Ersatzmitglieder.
 
-<sup>3</sup> Das dritte Mitglied wird von Fall zu Fall vom Gemeinderat jener Gemeinde ernannt, in der das landwirtschaftliche Gewerbe oder Grundstück liegt.
+<sup>3</sup> Das dritte Mitglied wird von Fall zu Fall von jener Gemeinde ernannt, in der das landwirtschaftliche Gewerbe oder Grundstück liegt. <sup>17a</sup>
 
 ## § 80 c. Verfahren <a id="art-80c"></a>
 
@@ -693,7 +683,7 @@ c.    Teilung landwirtschaftlicher Gewerbe gemäss Artikel 16 BGBB.
 
 ## § 81 <a id="art-81"></a>
 
-Die in Artikel 618 ZGB und in den Artikeln 17, 18 und 21 BGBB vorgesehenen Schatzungen werden nach den Vorschriften des kantonalen Schatzungsgesetzes vom 27. Juni 1961 <sup>18</sup>   durchgeführt.
+Die in Artikel 618 ZGB und in den Artikeln 17, 18 und 21 BGBB vorgesehenen Schatzungen werden nach den Vorschriften des kantonalen Schatzungsgesetzes vom 27. Juni 1961 <sup>18</sup>    durchgeführt.
 
 <sup>7.</sup> Aufsicht
 
@@ -722,8 +712,6 @@ c.    die Erbenvertreterinnen und -vertreter.
 <sup>2</sup> Gegen Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
 
 VII. Sachenrecht
-
-1\. Allgemeines
 
 ## § 84 Rechtsverhältnisse an neu gebildetem Land <a id="art-84"></a>
 
@@ -785,11 +773,9 @@ Wer für den Holztransport keine genügende Verbindung mit einer öffentlichen S
 
 a.    der Erwerb durch Erbgang,
 
-b.   der Erwerb, wenn die betroffene Fläche weniger als 100 m <sup>2</sup> beträgt und die Gegenleistung der Käuferschaft einen Wert von weniger als 50000 Franken hat.
+b.   der Erwerb, wenn die betroffene Fläche weniger als 100 m<sup>2</sup> beträgt und die Gegenleistung der Käuferschaft einen Wert von weniger als 50000 Franken hat.
 
 <sup>3</sup> Die Kosten der Veröffentlichung trägt, wer beim Grundbuchamt die Anmeldung der Eigentumsübertragung veranlasst.
-
-<sup>4.</sup> Fahrnispfandrecht
 
 ## § 91 Viehverpfändung <a id="art-91"></a>
 
@@ -809,7 +795,9 @@ Die zuständige Amtsgerichtspräsidentin oder der zuständige Amtsgerichtspräsi
 
 <sup>2</sup> Der Regierungsrat kann weitere Vorschriften im Sinn von Artikel 915 ZGB erlassen.
 
-VIII. Obligationenrecht 1. Amtliches Formular bei Abschluss eines Mietvertrags
+VIII. Obligationenrecht
+
+1\. Amtliches Formular bei Abschluss eines Mietvertrags
 
 ## § 94 <a id="art-94"></a>
 
@@ -819,7 +807,7 @@ Im Fall von Wohnungsmangel kann der Regierungsrat für den Abschluss neuer Mietv
 
 ## § 95 Aufsicht <a id="art-95"></a>
 
-Das Justiz- und Sicherheitsdepartement <sup>19</sup>   ist kantonale Aufsichtsbehörde im Handelsregisterwesen.
+Das Justiz- und Sicherheitsdepartement <sup>19</sup>    ist kantonale Aufsichtsbehörde im Handelsregisterwesen.
 
 ## § 96 Rechtsschutz <a id="art-96"></a>
 
@@ -853,7 +841,9 @@ f.    das Vormundschaftswesen, namentlich die Aufnahme des öffentlichen Inventa
 
 g.    die fürsorgerische Freiheitsentziehung,
 
-h.   das Verfahren in Erbschaftsfällen, i.    das Verfahren bei freiwilligen öffentlichen Versteigerungen.
+h.   das Verfahren in Erbschaftsfällen,
+
+i.    das Verfahren bei freiwilligen öffentlichen Versteigerungen.
 
 X. Schlussbestimmungen
 
@@ -861,59 +851,57 @@ X. Schlussbestimmungen
 
 Folgende Erlasse werden aufgehoben:
 
-a.    Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911 <sup>20</sup>  ,
+a.    Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911 <sup>20</sup>   ,
 
-b.   Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939 <sup>21</sup>  ,
+b.   Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939 <sup>21</sup>   ,
 
-c.    Dekret betreffend die Einführung des schweizerischen Obligationenrechts vom 30. März 1911/18. Dezember 1936, vom 29. November 1937 <sup>22</sup>  ,
+c.    Dekret betreffend die Einführung des schweizerischen Obligationenrechts vom 30. März 1911/18. Dezember 1936, vom 29. November 1937 <sup>22</sup>   ,
 
-d.   Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972 <sup>23</sup>  .
+d.   Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972 <sup>23</sup>   .
 
 ## § 100 Änderung von Erlassen <a id="art-100"></a>
 
-Folgende Erlasse werden gemäss Anhang <sup>24</sup>   geändert:
+Folgende Erlasse werden gemäss Anhang <sup>24</sup>    geändert:
 
-a.    Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995
-
-<sup>25</sup> ,
-
-b.   Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>26</sup>  ,
+a.    Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995 , b.   Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>26</sup>
 
 c.    Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981
 
-<sup>27</sup> ,
+<sup>27</sup>
 
-d.   Dekret über die Grundbuchvermessung vom 18. Februar 1930 <sup>28</sup>  ,
+d.   Dekret über die Grundbuchvermessung vom 18. Februar 1930 <sup>28</sup>   ,
 
-e.    Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>29</sup>  ,
+e.    Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>29</sup>   ,
 
-f.    Gesetz über die Zivilprozessordnung vom 27. Juni 1994 <sup>30</sup>  ,
+f.    Gesetz über die Zivilprozessordnung vom 27. Juni 1994 <sup>30</sup>   ,
 
-g.    Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960 <sup>31</sup>  ,
+g.    Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960 <sup>31</sup>   ,
 
-h.   Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 <sup>32</sup>  ,
+h.   Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 <sup>32</sup>   ,
 
-i.    Gesetz betreffend das Berg-Regal vom 6. März 1918 <sup>33</sup>  ,
+i.    Gesetz betreffend das Berg-Regal vom 6. März 1918 <sup>33</sup>   ,
 
-k.   Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998 <sup>34</sup>  ,
+k.   Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998 <sup>34</sup>   ,
 
-l.    Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 <sup>35</sup>  ,
+l.    Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 <sup>35</sup>   ,
 
-m.  Planungs- und Baugesetz vom 7. März 1989 <sup>36</sup>  ,
+m.  Planungs- und Baugesetz vom 7. März 1989 <sup>36</sup>   ,
 
-n.   Gesetz über den Feuerschutz vom 5. November 1957 <sup>37</sup>  ,
+n.   Gesetz über den Feuerschutz vom 5. November 1957 <sup>37</sup>   ,
 
-o.   Gebäudeversicherungsgesetz vom 29. Juni 1976 <sup>38</sup>  ,
+o.   Gebäudeversicherungsgesetz vom 29. Juni 1976 <sup>38</sup>   ,
 
-p.   Strassengesetz vom 21. März 1995 <sup>39</sup>  ,
+p.   Strassengesetz vom 21. März 1995 <sup>39</sup>   ,
 
-q.   Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 <sup>40</sup>  , r.    Gesetz über die Nutzung des Grundwassers vom 14. September 1965 <sup>41</sup>
+q.   Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 <sup>40</sup>   ,
 
-s.    Wasserversorgungsgesetz vom 20. September 1971 <sup>42</sup>
+r.    Gesetz über die Nutzung des Grundwassers vom 14. September 1965 <sup>41</sup>   ,
 
-t.    Kantonales Landwirtschaftsgesetz vom 12. September 1995 <sup>43</sup>  ,
+s.    Wasserversorgungsgesetz vom 20. September 1971 <sup>42</sup>   ,
 
-u.   Kantonales Waldgesetz vom 1. Februar 1999 <sup>44</sup>  .
+t.    Kantonales Landwirtschaftsgesetz vom 12. September 1995 <sup>43</sup>   ,
+
+u.   Kantonales Waldgesetz vom 1. Februar 1999 <sup>44</sup>   .
 
 ## § 101 Genossenschaften <a id="art-101"></a>
 
@@ -921,13 +909,13 @@ Die beim Inkrafttreten dieses Gesetzes bereits bestehenden öffentlich-rechtlich
 
 ## § 102 Naturschutzverordnungen <a id="art-102"></a>
 
-Die in Anwendung von § 99 des EGZGB <sup>45</sup>   vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
+Die in Anwendung von § 99 des EGZGB <sup>45</sup>    vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
 
 ## § 103 Handänderungs- und Hypothekarwesen <a id="art-103"></a>
 
-<sup>1</sup> Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 <sup>46</sup>   bleibt insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale Recht vorbehält.
+<sup>1</sup> Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 <sup>46</sup> bleibt insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale Recht vorbehält.
 
-<sup>2</sup> Die Erlasse über die Einzinserei im Hypothekarwesen <sup>47</sup>   bleiben für die bestehenden Einzinsereien, insbesondere für die Ablösung von Grundpfandrechten durch die Einzinserkasse auf Verlangen der Schuldnerin oder des Schuldners, in Kraft.
+<sup>2</sup> Die Erlasse über die Einzinserei im Hypothekarwesen <sup>47</sup> bleiben für die bestehenden Einzinsereien, insbesondere für die Ablösung von Grundpfandrechten durch die Einzinserkasse auf Verlangen der Schuldnerin oder des Schuldners, in Kraft.
 
 ## § 104 Zehntrecht <a id="art-104"></a>
 
@@ -945,7 +933,9 @@ Bei Teilverkauf oder Zerstückelung von Grundstücken werden die darauf haftende
 
 ## § 107 Grundbuch <a id="art-107"></a>
 
-<sup>1</sup> Bis zur Einführung des eidgenössischen Grundbuchs kommt die Grundbuchwirkung im Sinn von Artikel 48 des Schlusstitels zum ZGB in Bezug auf Entstehung, Abänderung und Löschung der dinglichen Rechte an Grundstücken der Eintragung in das Handänderungs- und Hypothekarprotokoll der Hypothekarkanzlei zu. Die Vorschriften über das Tagebuch (Art. 948 und 972 ZGB) sind sinngemäss anwendbar. Absatz 2 <sup>48</sup>
+<sup>1</sup> Bis zur Einführung des eidgenössischen Grundbuchs kommt die Grundbuchwirkung im Sinn von Artikel 48 des Schlusstitels zum ZGB in Bezug auf Entstehung, Abänderung und Löschung der dinglichen Rechte an Grundstücken der Eintragung in das Handänderungs- und Hypothekarprotokoll der Hypothekarkanzlei zu. Die Vorschriften über das Tagebuch (Art. 948 und 972 ZGB) sind sinngemäss anwendbar.
+
+Absatz 2 <sup>48</sup>
 
 <sup>3</sup> Das Obergericht regelt durch Verordnung das Verfahren und die Form, in der die bisherigen Handänderungs- und Hypothekarprotokolle der Gemeindekanzleien bis zur Einführung des Grundbuchs weiterzuführen sind.
 
@@ -963,7 +953,7 @@ Insoweit und solange die neuen Anwendungs- und Ausführungsbestimmungen nicht er
 
 ## § 111 Inkrafttreten <a id="art-111"></a>
 
-Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund <sup>49</sup>   am 1. Januar 2002 in Kraft. Es unterliegt dem fakultativen Referendum <sup>50</sup>  .
+Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund <sup>49</sup>    am 1. Januar 2002 in Kraft. Es unterliegt dem fakultativen Referendum <sup>50</sup>   .
 
 Luzern, 20. November 2000
 
@@ -997,7 +987,7 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 2916 und G 2001 1; Abkürzung EGZG
 
 12 Fassung gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 390).
 
-13 Fassung gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 390).
+13 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 14 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 
@@ -1006,6 +996,8 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 2916 und G 2001 1; Abkürzung EGZG
 16 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 
 17 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+17a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 18 SRL Nr. 626
 
@@ -1019,9 +1011,9 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 2916 und G 2001 1; Abkürzung EGZG
 
 23 G XVIII 174 (SRL Nr. 859)
 
-24 Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+24 Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 25 SRL Nr. 20
 
-25 SRL Nr. 20 26 SRL Nr. 40
+26 SRL Nr. 40
 
 27 SRL Nr. 209
 
@@ -1069,19 +1061,7 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 2916 und G 2001 1; Abkürzung EGZG
 
 49 Vom Bund genehmigt am 22. Januar 2001.
 
-50 Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166). HOME KANTON LUZERN
-
-Störung im Webhosting Umfeld
-
-Wegen einer technischen Störung ist die Webseite zur Zeit nicht in Betrieb.
-
-Wir beheben den Fehler so schnell wie möglich.
-
-Besten Dank für Ihr Verständnis
-
-Helpdesk, OID, Kanton Luzern
-
-© 2007 OID Kanton Luzern Tabelle der Änderungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (G 2001 1)
+50 Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166). Tabelle der Änderungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (G 2001 1)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -1091,3 +1071,6 @@ Helpdesk, OID, Kanton Luzern
 | 3.  Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 5, Titel vor § 27, | geändert |
 
 §§ 27, 43
+
+| 4. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 26, 79 | geändert |
+|---|---|---|---|---|---|---|

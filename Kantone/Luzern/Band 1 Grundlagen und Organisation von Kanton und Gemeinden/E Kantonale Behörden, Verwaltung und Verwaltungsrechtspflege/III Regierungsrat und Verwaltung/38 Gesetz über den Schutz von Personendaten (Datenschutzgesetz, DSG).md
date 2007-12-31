@@ -4,7 +4,7 @@ nr: "38"
 title: "Gesetz über den Schutz von Personendaten"
 short: "Datenschutzgesetz, DSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/38"
-version_date: "2005-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1990-07-02"
 in_force_since: "2005-07-01"
@@ -55,7 +55,7 @@ c.    andere Gemeinwesen gemäss § 1 des Gesetzes über die Verwaltungsrechtspf
 
 <sup>2</sup> Es wird nicht angewendet auf
 
-a.    hängige Verfahren der Zivil- und Strafrechtspflege sowie hängige, durch Entscheid zu erledigende Verwaltungssachen,
+a.    hängige Verfahren der Zivil- und Strafrechtspflege sowie hängige verwaltungsrechtliche Verfahren mit Ausnahme von erstinstanzlichen Verwaltungsverfahren, <sup>3</sup>
 
 b.   Geschäfte, über welche die Stimmberechtigten oder Parlamente beschliessen,
 
@@ -79,7 +79,9 @@ d.   verwaltungsinterne Akten wie Notizbücher und Agenden, die dem Inhaber als 
 
 <sup>1</sup> Organe dürfen Personendaten zur Erfüllung von Aufgaben bearbeiten, für die eine Rechtsgrundlage besteht.
 
-<sup>2</sup> Besonders schützenswerte Personendaten dürfen sie bearbeiten, wenn es a.    ein formelles Gesetz ausdrücklich vorsieht,
+<sup>2</sup> Besonders schützenswerte Personendaten dürfen sie bearbeiten, wenn es
+
+a.    ein formelles Gesetz ausdrücklich vorsieht,
 
 b.   für eine in einem formellen Gesetz umschriebene Aufgabe unentbehrlich ist,
 
@@ -97,7 +99,7 @@ d.   die betroffene Person im Einzelfall eingewilligt oder ihre Personendaten al
 
 ## § 7 Datensicherung <a id="art-7"></a>
 
-<sup>1</sup> Organe sorgen für die Sicherung von Personendaten; sie sichern sie insbesondere vor Verlust, Fälschung, Entwendung sowie vor Kenntnisnahme, Kopieren und Bearbeiten durch Unbefugte.
+<sup>1</sup> Organe sorgen durch angemessene technische und organisatorische Massnahmen für die Sicherung von Personendaten. Sie sichern sie insbesondere vor Verlust, Fälschung, Entwendung sowie vor Kenntnisnahme, Kopieren und Bearbeiten durch Unbefugte. <sup>4</sup>
 
 <sup>2</sup> Der Regierungsrat kann weitere Vorschriften erlassen.
 
@@ -113,7 +115,9 @@ II. Besondere Formen des Bearbeitens
 
 <sup>3</sup> Das Organ gibt sich der zu befragenden Person zu erkennen und weist sie auf das Bestehen einer Auskunftspflicht und gegebenenfalls auf die Folgen einer Verletzung der Auskunftspflicht hin.
 
-<sup>4</sup> Die Rechtsgrundlage, der Zweck des Bearbeitens und die vorgesehenen Empfänger der Personendaten werden der befragten Person angegeben, wenn a.    sie es verlangt oder
+<sup>4</sup> Die Rechtsgrundlage, der Zweck des Bearbeitens und die vorgesehenen Empfänger der Personendaten werden der befragten Person angegeben, wenn
+
+a.    sie es verlangt oder
 
 b.   die Personendaten mit einem Formular erhoben werden, das sie grundsätzlich nicht in Anwesenheit des Organs auszufüllen hat.
 
@@ -157,6 +161,26 @@ b.   die betroffene Person eingewilligt hat oder ihre Einwilligung nach den Umst
 
 Ein Organ darf das Bekanntgeben von Personendaten aus überwiegenden öffentlichen Interessen oder überwiegenden privaten Interessen Dritter oder der betroffenen Person einschränken, mit Auflagen versehen oder verweigern.
 
+## § 12a <sup>5</sup> Grenzüberschreitende Bekanntgabe <a id="art-12a"></a>
+
+<sup>1</sup> Personendaten dürfen nicht ins Ausland bekanntgegeben werden, wenn dadurch die Persönlichkeit der betroffenen Personen schwerwiegend gefährdet würde, namentlich weil eine Gesetzgebung fehlt, die einen angemessenen Schutz gewährleistet.
+
+<sup>2</sup> Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, können persönliche Daten nur ins Ausland bekanntgegeben werden, wenn
+
+a.    hinreichende Garantien, insbesondere durch Vertrag, einen angemessenen Schutz im Ausland gewährleisten,
+
+b.   die betroffene Person im Einzelfall eingewilligt hat,
+
+c.    die Bearbeitung in unmittelbarem Zusammenhang mit dem Abschluss oder der Abwicklung eines Vertrages steht und es sich um Personendaten des Vertragspartners handelt,
+
+d.   die Bekanntgabe im Einzelfall entweder für die Wahrung eines überwiegenden öffentlichen Interesses oder für die Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht unerlässlich ist,
+
+e.    die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen,
+
+f.    die betroffene Person die Daten allgemein zugänglich gemacht und eine Bearbeitung nicht ausdrücklich untersagt hat.
+
+<sup>3</sup> Der Beauftragte für den Datenschutz muss über die Garantien nach Absatz 2a informiert werden. Der Regierungsrat regelt das Nähere.
+
 <sup>3.</sup> Archivieren und Vernichten von Personendaten
 
 ## § 13 Nicht mehr benötigte Datensammlungen <a id="art-13"></a>
@@ -175,7 +199,9 @@ III. Kontrollrechte der betroffenen Person
 
 <sup>2</sup> Nicht in das Register aufgenommen werden Datensammlungen, die
 
-a.    nur kurzfristig geführt werden, b.   rechtmässig veröffentlicht sind.
+a.    nur kurzfristig geführt werden,
+
+b.   rechtmässig veröffentlicht sind.
 
 <sup>3</sup> Das Register enthält für jede Datensammlung Angaben über die Rechtsgrundlage, den Zweck, die Mittel und Verfahren des Bearbeitens, die Art und Herkunft der Personendaten und deren regelmässige Empfänger, den Inhaber der Datensammlung, andere an der Datensammlung beteiligte Organe sowie das Vorhandensein und den Aufbewahrungsort von Kopien.
 
@@ -193,7 +219,7 @@ b.   beim Inhaber der Datensammlung, ob über sie Personendaten bearbeitet werde
 
 <sup>4</sup> Kann die Auskunft oder Einsicht der Person selbst nicht gewährt werden, weil sie dadurch zu stark belastet werden könnte oder andere wichtige Gründe dagegen sprechen, kann sie einer Person ihres Vertrauens gewährt werden.
 
-<sup>5</sup> Die Kontrollrechte hinsichtlich der in zentralen Datenbanken gespeicherten Personendaten richten sich nach dem Informatikgesetz vom 7. März 2005 <sup>3</sup>   . <sup>4</sup>
+<sup>5</sup> Die Kontrollrechte hinsichtlich der in zentralen Datenbanken gespeicherten Personendaten richten sich nach dem Informatikgesetz vom 7. März 2005 <sup>6</sup>   . <sup>7</sup>
 
 ## § 16 Einschränkung <a id="art-16"></a>
 
@@ -207,11 +233,25 @@ Ein Organ darf die Auskunft über Personendaten aus überwiegenden öffentlichen
 
 <sup>3</sup> Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten, insbesondere von solchen, die eine Wertung enthalten, bewiesen werden, kann die betroffene Person einen entsprechenden Vermerk aufnehmen lassen.
 
-## § 18 Andere Ansprüche <a id="art-18"></a>
+## § 18 <sup>8</sup> Andere Ansprüche <a id="art-18"></a>
 
-<sup>1</sup> Jede Person kann vom Inhaber der Datensammlung verlangen, dass unbefugt bearbeitete Personendaten vernichtet oder die Folgen sonstwie beseitigt werden.
+<sup>1</sup> Jede Person kann vom Inhaber der Datensammlung verlangen, dass
 
-<sup>2</sup> Weist die betroffene Person ein schützenswertes Interesse nach, ist der Entscheid den von ihr bezeichneten Organen und Dritten bekanntzugeben.
+a.    ein widerrechtliches Bearbeiten von Personendaten unterlassen wird,
+
+b.   unbefugt bearbeitete Personendaten vernichtet oder die Folgen sonst wie beseitigt werden.
+
+<sup>2</sup> Weist die betroffene Person ein schutzwürdiges Interesse nach, a.    ist die Widerrechtlichkeit einer Bearbeitung durch das verantwortliche Organ festzustellen,
+
+b.   ist der Entscheid des angegangenen Organs den von ihr bezeichneten Organen und Dritten bekanntzugeben,
+
+c.    kann sie vom verantwortlichen Organ verlangen, dass es die Bekanntgabe von bestimmten Personendaten sperrt.
+
+<sup>3</sup> Das Organ kann die Sperrung verweigern, wenn
+
+a.    die Bekanntgabe gesetzlich vorgesehen ist oder
+
+b.   durch die Sperrung die Erfüllung der gesetzlichen Aufgabe des Organs gefährdet wird.
 
 ## § 19 Ablehnung des Begehrens <a id="art-19"></a>
 
@@ -223,17 +263,19 @@ Ein Organ darf die Auskunft über Personendaten aus überwiegenden öffentlichen
 
 Die Ausübung der Kontrollrechte ist kostenfrei. Der Regierungsrat regelt die Ausnahmen. Er kann namentlich dann Kosten vorsehen, wenn ein unverhältnismässiger Aufwand damit verbunden ist.
 
-IV. Rechtsschutz, Aufsicht
+IV. Rechtsschutz, Aufsicht, Strafbestimmung <sup>9</sup>
 
 ## § 21 Rechtsschutz <a id="art-21"></a>
 
-Die Anfechtung von Entscheiden, die in Anwendung dieses Gesetzes erlassen werden, richtet sich, unter Einschluss der Kosten des Verfahrens, nach dem Gesetz über die Verwaltungsrechtspflege <sup>5</sup>   .
+<sup>1</sup> Die Anfechtung von Entscheiden, die in Anwendung dieses Gesetzes erlassen werden, richtet sich, unter Einschluss der Kosten des Verfahrens, nach dem Gesetz über die Verwaltungsrechtspflege <sup>10</sup>   .
+
+<sup>2</sup> Der Beauftragte für den Datenschutz ist zur Anfechtung von Entscheiden im Sinn von § 24 Absatz 4 befugt. <sup>11</sup>
 
 ## § 22 Aufsicht <a id="art-22"></a>
 
-<sup>1</sup> Der Regierungsrat wählt als kantonale Aufsichtsstelle einen Beauftragten für den Datenschutz.
+<sup>1</sup> Der Regierungsrat wählt als kantonale Aufsichtsstelle einen Beauftragten für den Datenschutz. Die Wahl bedarf der Genehmigung durch den Grossen Rat. <sup>12</sup>
 
-<sup>2</sup> Der Beauftragte ist fachlich selbständig und unabhängig; administrativ ist er dem Justiz- und Sicherheitsdepartement <sup>6</sup>    zugeordnet.
+<sup>2</sup> Der Beauftragte ist fachlich selbständig und unabhängig; administrativ ist er der Staatskanzlei zugeordnet.
 
 <sup>3</sup> Die dem Gesetz unterstellten Gemeinwesen können eine eigene Aufsichtsstelle schaffen. Der Beauftragte für den Datenschutz übt in diesem Fall die Oberaufsicht aus.
 
@@ -241,7 +283,9 @@ Die Anfechtung von Entscheiden, die in Anwendung dieses Gesetzes erlassen werden
 
 <sup>1</sup> Der Beauftragte für den Datenschutz
 
-a.    überwacht die Einhaltung der Vorschriften über den Datenschutz, b.   berät die verantwortlichen Organe in Fragen des Datenschutzes und der Datensicherung,
+a.    überwacht die Einhaltung der Vorschriften über den Datenschutz,
+
+b.   berät die verantwortlichen Organe in Fragen des Datenschutzes und der Datensicherung,
 
 c.    erteilt den betroffenen Personen Auskunft über ihre Rechte,
 
@@ -253,7 +297,13 @@ f.    orientiert die Organe über wesentliche Anliegen des Datenschutzes,
 
 g.    sorgt für die Instruktion der Mitarbeiter von Organen über den Datenschutz,
 
-h.   erstattet dem Regierungsrat jährlich Bericht über seine Tätigkeit und stellt gleichzeitig der Aufsichts- und Kontrollkommission <sup>7</sup>    des Grossen Rates eine Kopie zu.
+h.   kontrolliert im Voraus Bearbeitungsmethoden, welche die Persönlichkeit einer grösseren Anzahl von Personen verletzen könnten, <sup>13</sup>
+
+i.    veröffentlicht Stellungnahmen, <sup>13</sup>
+
+j.    arbeitet mit den Kontrollorganen der anderen Kantone, des Bundes und des Auslandes zusammen, <sup>13</sup>
+
+k.   erstattet dem Regierungsrat jährlich Bericht über seine Tätigkeit und stellt gleichzeitig der Aufsichts- und Kontrollkommission des Grossen Rates eine Kopie zu; der Bericht wird öffentlich zugänglich gemacht <sup>13</sup>   .
 
 <sup>2</sup> Er führt für den Kanton das Register über die Datensammlungen.
 
@@ -265,17 +315,25 @@ h.   erstattet dem Regierungsrat jährlich Bericht über seine Tätigkeit und st
 
 <sup>3</sup> Ergibt die Abklärung, dass Datenschutzvorschriften verletzt werden, fordert der Beauftragte die verantwortliche oder deren vorgesetzte Behörde auf, die erforderlichen Massnahmen zu ergreifen.
 
-<sup>4</sup> Er darf unter Vorbehalt besonderer Geheimhaltungsvorschriften Kenntnisse, die er bei seiner Tätigkeit erlangt, nur soweit bekanntgeben, als es zur Erfüllung seiner Aufgabe notwendig ist.
+<sup>4</sup> Folgt die Behörde einer Aufforderung des Beauftragten nicht, erlässt sie einen Entscheid. <sup>14</sup>
+
+<sup>5</sup> Der Beauftragte darf unter Vorbehalt besonderer Geheimhaltungsvorschriften Kenntnisse, die er bei seiner Tätigkeit erlangt, nur so weit bekanntgeben, als es zur Erfüllung seiner Aufgabe notwendig ist. Die Geheimhaltungspflicht besteht nach Beendigung des Dienstverhältnisses weiter. <sup>14</sup>
+
+## § 24a <sup>15</sup> Strafbestimmung <a id="art-24a"></a>
+
+Wer Personendaten im Auftrag bearbeitet und sich dabei vorsätzlich auftragswidrig verhält, wird auf Antrag mit Busse bestraft.
 
 V. Schlussbestimmungen
 
 ## § 25 Änderung eines Gesetzes <a id="art-25"></a>
 
-<sup>1</sup> Das Gesetz über das Niederlassungswesen vom 1. Dezember 1948 <sup>8</sup>    wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über das Niederlassungswesen vom 1. Dezember 1948 <sup>16</sup> wird wie folgt geändert:
 
 § 12: Sachüberschrift sowie Absätze 2 und 3
 
-<sup>2</sup> Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten <sup>9</sup>   . Absatz 3 wird aufgehoben.
+<sup>2</sup> Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten <sup>17</sup>   .
+
+Absatz 3 wird aufgehoben.
 
 ## § 26 Übergangsbestimmung <a id="art-26"></a>
 
@@ -285,13 +343,11 @@ V. Schlussbestimmungen
 
 ## § 27 Inkrafttreten <a id="art-27"></a>
 
-Das Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum <sup>10</sup>   .
+Das Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum <sup>18</sup>   .
 
 Luzern, 2. Juli 1990
 
-Im Namen des Grossen Rates
-
-Der Präsident: Joseph Hardegger
+Im Namen des Grossen Rates Der Präsident: Joseph Hardegger
 
 Der Staatsschreiber: Viktor Baumeler * K 1990 1338 und G 1990 513
 
@@ -299,23 +355,42 @@ Der Staatsschreiber: Viktor Baumeler * K 1990 1338 und G 1990 513
 
 2 SRL Nr. 40
 
-3 SRL Nr. 26
+3 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 
-4 Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).
+4 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 
-5 SRL Nr. 40
+5 Eingefügt durch Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 
-6 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+6 SRL Nr. 26
 
-7 Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkommission» ersetzt.
+7 Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).
 
-8 SRL Nr. 5
+8 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 
-9 SRL Nr. 38
+9 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 
-10 Das Datenschutzgesetz wurde am 7. Juli 1990 im Kantonsblatt veröffentlicht (K 1990 1338). Die Referendumsfrist lief am 5. September 1990 unbenützt ab. Tabelle der Änderungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 (G 1990 513)
+10 SRL Nr. 40
 
-| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
-|---|---|---|---|
-| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
-| 1.  Informatikgesetz 7. 3. 05 | K 2005 563 | G 2005 87 § 15 | geändert |
+11 Eingefügt durch Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
+
+12 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
+
+13 Gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309), wurde der Unterabsatz h neu gefasst und die Unterabsätze i–k wurden eingefügt.
+
+14 Gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309), wurde der Absatz 4 neu gefasst und der Absatz 5 wurde eingefügt.
+
+15 Eingefügt durch Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
+
+16  SRL Nr. 5
+
+17 SRL Nr. 38
+
+18 Das Datenschutzgesetz wurde am 7. Juli 1990 im Kantonsblatt veröffentlicht (K 1990 1338). Die Referendumsfrist lief am 5. September 1990 unbenützt ab. Tabelle der Änderungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 (G 1990 513)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Informatikgesetz | 7. 3. 05 | K 2005 563 | G 2005 87 | § 15 | geändert |
+| 2.  Änderung | 18. 6. 07 | K 2007 1743 | G 2007 309 | §§ 3, 7, 18, Titel vor § 21, | geändert |
+
+§§ 21–24 §§ 12a, 24a eingefügt

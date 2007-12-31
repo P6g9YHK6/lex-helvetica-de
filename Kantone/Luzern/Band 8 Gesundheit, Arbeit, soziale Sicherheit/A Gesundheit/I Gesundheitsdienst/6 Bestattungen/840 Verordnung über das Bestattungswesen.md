@@ -3,7 +3,7 @@ canton: "LU"
 nr: "840"
 title: "Verordnung über das Bestattungswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/840"
-version_date: "2005-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2008-12-09"
 in_force_since: "2005-01-01"
@@ -40,9 +40,7 @@ II. Einsargung
 
 <sup>2</sup> Für jede Leiche ist ein Sarg zu verwenden. Ein gemeinsamer Sarg ist gestattet für eine bei der Niederkunft gestorbene Mutter mit ihrem toten Kinde.
 
-<sup>3</sup> Der Sarg darf frühestens eine Stunde vor der Abholung der Leiche geschlossen werden, sofern nicht der Arzt eine frühere Schliessung anordnet.
-
-III. Bestattung
+<sup>3</sup> Der Sarg darf frühestens eine Stunde vor der Abholung der Leiche geschlossen werden, sofern nicht der Arzt eine frühere Schliessung anordnet. III. Bestattung
 
 ## § 3 Zeitpunkt der Bestattung <sup>6</sup> <a id="art-3"></a>
 
@@ -64,9 +62,9 @@ Hat die verstorbene Person ausdrücklich die Feuer- oder Erdbestattung gewünsch
 
 ## § 6 Schickliche Bestattung <a id="art-6"></a>
 
-<sup>1</sup> Der Gemeinderat sorgt für schickliche Bestattung.
+<sup>1</sup> Die Einwohnergemeinde sorgt für schickliche Bestattung. <sup>8a</sup>
 
-<sup>2</sup> Er hat dafür zu sorgen, dass die religiösen Handlungen bei der Bestattung ungehindert vollzogen werden können.
+<sup>2</sup> Sie hat dafür zu sorgen, dass die religiösen Handlungen bei der Bestattung ungehindert vollzogen werden können. <sup>8a</sup>
 
 <sup>3</sup> Der Gemeinderat kann Vorschriften über Erd- und Feuerbestattung erlassen.
 
@@ -84,13 +82,13 @@ IV. Friedhöfe
 
 <sup>1</sup> Die Leichen dürfen nur auf einem behördlich bewilligten Friedhof bestattet werden. In Sonderfällen kann das Gesundheits- und Sozialdepartement <sup>10</sup>    nach Anhören der Dienststelle Umwelt und Energie <sup>11</sup> Ausnahmen bewilligen. <sup>12</sup>
 
-<sup>2</sup> Der Friedhof untersteht, auch wenn er nicht Eigentum der Einwohnergemeinde ist, der Aufsicht des Gemeinderates.
+<sup>2</sup> Der Friedhof untersteht der Aufsicht der Einwohnergemeinde, auch wenn sie nicht Eigentümerin ist. <sup>13</sup>
 
-<sup>3</sup> Der Gemeinderat erlässt ein Friedhofreglement über die Verwaltung des Friedhofs, die Anlage der Gräber, die Grabmäler, die Ausschmückung der Gräber usw. Das Reglement bedarf der Zustimmung der Gemeindeversammlung.
+<sup>3</sup> Die Gemeinde erlässt ein Friedhofreglement über die Verwaltung des Friedhofs, die Anlage der Gräber, die Grabmäler, die Ausschmückung der Gräber usw. Das Reglement bedarf der Zustimmung der Gemeindeversammlung. <sup>13</sup>
 
-<sup>4</sup> Der Gemeinderat wählt einen Friedhofverwalter, sofern nicht ein Mitglied des Gemeinderates diese Funktion ausübt, und einen Totengräber. <sup>13</sup>
+<sup>4</sup> Die Gemeinde wählt einen Friedhofverwalter und einen Totengräber. <sup>13</sup>
 
-<sup>5</sup> Der Friedhofverwalter bzw. das zuständige Mitglied des Gemeinderates führt ein Gräberbuch, das folgende Angaben enthalten muss: Nummer des Grabes, Personalien des Verstorbenen, Datum des Todes und der Bestattung. <sup>13</sup>
+<sup>5</sup> Der Friedhofverwalter führt ein Gräberbuch, das folgende Angaben enthalten muss: Nummer des Grabes, Personalien des Verstorbenen, Datum des Todes und der Bestattung. <sup>13</sup>
 
 ## § 10 Anlage der Friedhöfe <a id="art-10"></a>
 
@@ -148,7 +146,7 @@ Die Überreste von Leichen bei der Graböffnung werden auf schickliche Weise ent
 
 - a. Aufsicht über den Friedhof
 
-<sup>1</sup> Werden auf einem Friedhof die Toten aus mehr als einer Einwohnergemeinde bestattet, so liegen Verwaltung, Rechnungsführung und Aufsicht beim Gemeinderat der Gemeinde, auf deren Gebiet der Friedhof ganz oder zum grössern Teile liegt.
+<sup>1</sup> Werden auf einem Friedhof die Toten aus mehr als einer Einwohnergemeinde bestattet, so liegen die Verwaltung, Rechnungsführung und Aufsicht bei der Gemeinde, auf deren Gebiet der Friedhof ganz oder zum grösseren Teil liegt. <sup>15a</sup>
 
 <sup>2</sup> Der Gemeinderat dieser Gemeinde erlässt unter Fühlungnahme mit den andern beteiligten Einwohnergemeinden das in § 9 vorgesehene Friedhofreglement.
 
@@ -198,6 +196,8 @@ Der Staatsschreiber: Krieger * V XVI 1173
 
 8 Fassung gemäss Änderung vom 25. Juni 1993, in Kraft seit dem 1. Juli 1993 (G 1993 273).
 
+8a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 9 Fassung gemäss Änderung vom 14. September 1973, in Kraft seit dem 1. Oktober 1973 (V XVIII 723).
 
 10 Gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurde in den §§ 9, 10 und 20 die Bezeichnung «Gesundheitsdepartement» bzw. «Sanitätsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
@@ -206,11 +206,13 @@ Der Staatsschreiber: Krieger * V XVI 1173
 
 12 Fassung gemäss Änderung vom 25. Juni 1993, in Kraft seit dem 1. Juli 1993 (G 1993 273).
 
-13 Fassung gemäss Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608).
+13 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 14 Fassung gemäss Änderung vom 25. Juni 1993, in Kraft seit dem 1. Juli 1993 (G 1993 273).
 
 15 Gemäss Änderung vom 25. Juni 1993, in Kraft seit dem 1. Juli 1993 (G 1993 273), wurden die Absätze 1 und 2 geändert und Absatz 3 eingefügt.
+
+15a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 16 Fassung gemäss Änderung vom 14. September 1973, in Kraft seit dem 1. Oktober 1973 (V XVIII 723).
 
@@ -222,4 +224,5 @@ Der Staatsschreiber: Krieger * V XVI 1173
 | 1.  V zur Änderung der V über das Bestattungswesen | 14. 9. 73 | K 1973 1223 | V XVIII 723 | §§ 7, 21 | geändert |
 | 2.  Änderung | 16. 12. 86 | — | G 1986 275 | Titel vor § 1; § 1 Die Randtitel (Marginalien) werden zu Sachüberschriften | geändert |
 | 3.  Änderung | 25. 6. 93 | — | G 1993 273 | Ingress, §§ 2, 3, 5, 9, 10, 13 | geändert |
-| 4.  Änderung | 14. 12. 04 | — | G 2004 608 | § 9 | geändert |
+| 4.  Änderung | 14. 12. 04 | — | G 2004 608 | § 9 | geändert. |
+| 5.  Änderung | 11. 12. 07 | — | G 2007 445 | §§ 6, 9, 18 | geändert |

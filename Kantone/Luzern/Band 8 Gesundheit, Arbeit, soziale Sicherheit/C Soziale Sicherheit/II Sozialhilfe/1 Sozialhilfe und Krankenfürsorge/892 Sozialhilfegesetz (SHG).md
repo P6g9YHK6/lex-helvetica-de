@@ -4,7 +4,7 @@ nr: "892"
 title: "Sozialhilfegesetz"
 short: "SHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/892"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2015-03-16"
 in_force_since: "2005-02-01"
@@ -43,7 +43,7 @@ Die Sozialhilfe umfasst die generelle Sozialhilfe, die persönliche Sozialhilfe,
 
 ## § 5 Örtliche Zuständigkeit <a id="art-5"></a>
 
-<sup>1</sup> Zuständig für die Sozialhilfe ist die Einwohnergemeinde <sup>3</sup>    am Wohnsitz des Hilfebedürftigen nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 <sup>4</sup>   .
+<sup>1</sup> Zuständig für die Sozialhilfe ist die Einwohnergemeinde <sup>3</sup> am Wohnsitz des Hilfebedürftigen nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 <sup>4</sup>   .
 
 <sup>2</sup> In Notfällen ist die Einwohnergemeinde zuständig, in der sich der Hilfebedürftige aufhält. Als Aufenthalt gilt die tatsächliche Anwesenheit in einer Gemeinde. Diese wird als Aufenthaltsgemeinde bezeichnet. <sup>5</sup>
 
@@ -85,7 +85,7 @@ Die zuständigen Organe der Sozialhilfe sind berechtigt, in den Fällen von § 1
 
 Ändern sich die Verhältnisse, werden die wirtschaftliche Sozialhilfe, die Bevorschussung und die Mutterschaftsbeihilfe angepasst.
 
-## § 14 <sup>7</sup> <a id="art-14"></a>
+## § 14 <sup>7</sup> Geheimhaltungspflicht <a id="art-14"></a>
 
 Die mit dem Vollzug dieses Gesetzes betrauten Behörden und Personen halten Tatsachen, die sie bei der Erfüllung ihrer Aufgaben wahrnehmen, gemäss den Bestimmungen des Personalgesetzes <sup>8</sup>    geheim.
 
@@ -95,31 +95,31 @@ II. Organisation der Sozialhilfe
 
 ## § 15 <sup>9</sup> Gemeinderat und Bürgerrat <a id="art-15"></a>
 
-<sup>1</sup> Der Gemeinderat entscheidet über die Sozialhilfe, die der Einwohnergemeinde übertragen ist. Besteht eine Bürgergemeinde mit einer eigenen Behördenorganisation, entscheidet der Bürgerrat. Gemeinderat oder Bürgerrat können die Befugnis zum Entscheid ganz oder teilweise an das Sozialamt delegieren.
+<sup>1</sup> Der Gemeinderat entscheidet über die Sozialhilfe, die der Einwohnergemeinde übertragen ist. Besteht eine Bürgergemeinde mit einer eigenen Behördenorganisation, entscheidet der Bürgerrat. Gemeinde- oder Bürgerrat können die Befugnis zum Entscheid ganz oder teilweise an das Sozialamt oder an Dritte delegieren.
 
-<sup>2</sup> Der Gemeinderat entscheidet über Ansprüche auf Inkassohilfe im Sinn von § 44. Er kann die Befugnis zum Entscheid ganz oder teilweise an das Sozialamt delegieren.
+<sup>2</sup> Der Gemeinderat entscheidet über Ansprüche auf Inkassohilfe im Sinn von § 44. Er kann die Befugnis zum Entscheid ganz oder teilweise an das Sozialamt oder an Dritte delegieren.
 
 ## § 16 <sup>10</sup> Sozialamt <a id="art-16"></a>
 
-<sup>1</sup> Jede Einwohnergemeinde führt ein Sozialamt. Es wird vom zuständigen Mitglied des Gemeinderates geleitet. <sup>11</sup>
+<sup>1</sup> Jede Einwohnergemeinde führt ein Sozialamt. <sup>11</sup>
 
 <sup>2</sup> Das Sozialamt steht unter der Aufsicht des Gemeinderates.
 
-<sup>3</sup> Die Einwohnergemeinde kann die Erfüllung von Aufgaben des Sozialamtes durch Gemeindevertrag regeln oder einem Gemeindeverband oder privaten Trägern der Sozialhilfe übertragen.
+<sup>3</sup> Die Einwohnergemeinde kann die Erfüllung von Aufgaben des Sozialamtes einem Gemeindeverband oder Dritten übertragen. <sup>11</sup>
 
-<sup>2.</sup> Kanton
+2\. Kanton
 
 ## § 17 Gesundheits- und Sozialdepartement <sup>12</sup> <a id="art-17"></a>
 
 Das Gesundheits- und Sozialdepartement leitet und beaufsichtigt die Sozialhilfe des Kantons.
 
-## § 18 Kantonales Sozialamt <a id="art-18"></a>
+## § 18 Dienststelle Soziales und Gesellschaft <sup>12a</sup> <a id="art-18"></a>
 
-<sup>1</sup> Der Kanton führt das Kantonale Sozialamt.
+<sup>1</sup> Der Kanton führt die Dienststelle Soziales und Gesellschaft <sup>12a</sup> .
 
-<sup>2</sup> Das Kantonale Sozialamt ist zuständig für die Sozialhilfe, die dem Kanton übertragen ist.
+<sup>2</sup> Die Dienststelle Soziales und Gesellschaft <sup>12a</sup> ist zuständig für die Sozialhilfe, die dem Kanton übertragen ist.
 
-<sup>3</sup> Es koordiniert die Sozialhilfe.
+<sup>3</sup> Sie koordiniert die Sozialhilfe.
 
 ## § 19 Regierungsstatthalter <a id="art-19"></a>
 
@@ -129,9 +129,9 @@ III. Arten und Finanzierung der Sozialhilfe <sup>13</sup>
 
 1\. Generelle Sozialhilfe
 
-## § 20 Arten <a id="art-20"></a>
+## § 20 <sup>13a</sup> Arten <a id="art-20"></a>
 
-Die generelle Sozialhilfe umfasst vorsorgende und fördernde Hilfe.
+Die generelle Sozialhilfe umfasst die vorsorgende Hilfe und die Hilfe an andere Träger der Sozialhilfe.
 
 a. Vorsorgende Hilfe
 
@@ -149,7 +149,7 @@ a. Vorsorgende Hilfe
 
 <sup>2</sup> Sie fördern die Aus-, Fort- und Weiterbildung von Mitarbeitern der Sozialhilfe.
 
-b. Fördernde Hilfe
+b. Hilfe an andere Träger der Sozialhilfe <sup>13b</sup>
 
 ## § 23 Arten <a id="art-23"></a>
 
@@ -157,9 +157,7 @@ Einwohnergemeinden und Kanton können andere Träger der Sozialhilfe fördern du
 
 a.    einmalige oder wiederkehrende Beiträge,
 
-b.   Sachhilfen und Überlassung von Sachnutzungen,
-
-c.    sonstige Dienstleistungen.
+b.   Sachhilfen und Überlassung von Sachnutzungen, c.    sonstige Dienstleistungen.
 
 ## § 24 Voraussetzungen <a id="art-24"></a>
 
@@ -176,6 +174,22 @@ c.    ihre Tätigkeit ohne öffentliche Hilfe nicht im notwendigen Mass möglich
 d.   die zweckentsprechende und wirtschaftliche Verwendung der Mittel gesichert ist.
 
 <sup>3</sup> Sie müssen zur Zusammenarbeit mit öffentlichen und privaten Trägern der Sozialhilfe bereit sein.
+
+## § 24a <sup>13c</sup> Zweckverband für institutionelle Sozialhilfe und Gesundheitsförderung <a id="art-24a"></a>
+
+<sup>1</sup> Kanton und Gemeinden bilden zur Planung, Organisation und Finanzierung von institutioneller Sozialhilfe gemäss § 23 sowie von Gesundheitsförderung und Prävention gemäss § 46 Absatz 3 des Gesundheitsgesetzes vom 13. September 2005 <sup>13d</sup>    einen Zweckverband des kantonalen öffentlichen Rechts im Sinn von § 56 des Gemeindegesetzes vom 4. Mai 2004 <sup>13e</sup>    mit Sitz in Luzern.
+
+<sup>2</sup> Der Zweckverband besteht aus folgenden Verbandsmitgliedern:
+
+a.    dem Kanton Luzern mit einer Beteiligung von 50 Prozent,
+
+b.   allen Einwohnergemeinden des Kantons Luzern mit einer Beteiligung von gesamthaft 50 Prozent; die Beteiligung der einzelnen Einwohnergemeinden bemisst sich nach ihrer Bevölkerungszahl; sie kann nach den zentralörtlichen Funktionen der Gemeinden abgestuft werden.
+
+<sup>3</sup> Die Sitz- oder Stimmverteilung in den Verbandsorganen richtet sich, soweit möglich, nach den Beteiligungen der Verbandsmitglieder.
+
+<sup>4</sup> Die Ausgaben des Zweckverbandes werden von den Verbandsmitgliedern im Verhältnis ihrer Beteiligungen getragen. Die Verbandsmitglieder sind zur Bezahlung der von der Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet.
+
+<sup>5</sup> Im Übrigen gilt § 56 Absatz 2 des Gemeindegesetzes <sup>13e</sup> .
 
 <sup>2.</sup> Persönliche Sozialhilfe
 
@@ -227,7 +241,11 @@ c.    Gewährung von Sachhilfen.
 
 <sup>1</sup> Die wirtschaftliche Sozialhilfe deckt das soziale Existenzminimum ab.
 
-<sup>2</sup> Für dessen Bemessung sind die Empfehlungen der Schweizerischen Konferenz für Sozialhilfe wegleitend. Der Regierungsrat kann durch Verordnung Abweichungen beschliessen. <sup>15</sup>
+<sup>2</sup> Für dessen Bemessung sind die Empfehlungen der Schweizerischen Konferenz für Sozialhilfe wegleitend.
+
+<sup>15</sup>
+
+<sup>3</sup> Der Regierungsrat kann durch Verordnung Abweichungen beschliessen. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen. <sup>15</sup>
 
 b. Kostenpflicht und Kostenersatzpflicht
 
@@ -251,9 +269,7 @@ Der Kanton ersetzt dem kostenpflichtigen Gemeinwesen die Kosten der wirtschaftli
 
 <sup>1</sup> Wenn der Hilfebedürftige keinen Unterstützungswohnsitz im Kanton Luzern hat, ersetzt die Einwohnergemeinde am Luzerner Heimatort des Hilfebedürftigen
 
-a.    dem Kanton jene Kosten der wirtschaftlichen Sozialhilfe, welche dieser gestützt auf das Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger oder aufgrund von internationalen Abkommen zu tragen hat,
-
-b.   der Luzerner Aufenthaltsgemeinde die Kosten der wirtschaftlichen Sozialhilfe.
+a.    dem Kanton jene Kosten der wirtschaftlichen Sozialhilfe, welche dieser gestützt auf das Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger oder aufgrund von internationalen Abkommen zu tragen hat, b.   der Luzerner Aufenthaltsgemeinde die Kosten der wirtschaftlichen Sozialhilfe.
 
 <sup>2</sup> Hat der Hilfebedürftige das Bürgerrecht mehrerer luzernischer Gemeinden, ist jene Gemeinde kostenersatzpflichtig, deren Bürgerrecht er oder seine Vorfahren zuletzt erworben haben.
 
@@ -305,7 +321,7 @@ Der Anspruch auf Rückerstattung der bezogenen wirtschaftlichen Sozialhilfe, der
 
 Sonderhilfen sind insbesondere Leistungen für einzelne Personengruppen, Heime und sonstige Einrichtungen.
 
-## § 43 Arten <a id="art-43"></a>
+## § 43 <sup>23</sup> Arten <a id="art-43"></a>
 
 Die Sonderhilfen sind
 
@@ -313,19 +329,19 @@ a.    Inkassohilfe und Bevorschussung,
 
 b.   Mutterschaftsbeihilfe,
 
-c.    Sozialhilfe für Asylbewerber und Flüchtlinge,
+c.    Sozialhilfe für Personen aus dem Asylbereich,
 
-d.   Beiträge an die Baukosten von Justizheimen, <sup>23</sup>
+d.   Angebote der Gemeinden für Betagte und Pflegebedürftige,
 
-Unterabsatz e <sup>24</sup>
+e.    Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen.
 
-f.    Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen. a. Inkassohilfe und Bevorschussung
+a. Inkassohilfe und Bevorschussung
 
 ## § 44 Anspruch auf Inkassohilfe <a id="art-44"></a>
 
 <sup>1</sup> Das unterhaltsberechtigte Kind hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen der Eltern (Artikel 276 und 290 ZGB).
 
-<sup>2</sup> Der unterhaltsberechtigte Ehegatte oder eingetragene Partner hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen des anderen Ehegatten oder eingetragenen Partners (Art. 125, 131 Abs. 1, 137, 173 und 176 ZGB, Art. 34 PartG <sup>25</sup>   ). <sup>25a</sup>
+<sup>2</sup> Der unterhaltsberechtigte Ehegatte oder eingetragene Partner hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen des anderen Ehegatten oder eingetragenen Partners (Art. 125, 131 Abs. 1, 137, 173 und 176 ZGB, Art. 34 PartG <sup>24</sup>   ). <sup>25</sup>
 
 ## § 45 Anspruch auf Bevorschussung <a id="art-45"></a>
 
@@ -411,7 +427,9 @@ Kein Anspruch auf Mutterschaftsbeihilfe besteht, wenn die Mutter die zur Prüfun
 
 <sup>1</sup> Die Mutterschaftsbeihilfe sichert das soziale Existenzminimum der Familie, soweit es nicht durch anrechenbares Einkommen und Reinvermögen gedeckt ist.
 
-<sup>2</sup> Der Regierungsrat legt die Ansätze für die Berechnung der Mutterschaftsbeihilfe durch Verordnung fest.
+<sup>2</sup> Das soziale Existenzminimum der Familie berechnet sich nach den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe. Für allfällige Abweichungen gilt § 30 Absatz 3. <sup>27a</sup>
+
+<sup>3</sup> Wenn die anspruchsberechtigte Mutter während der Dauer des Anspruchs auf Mutterschaftsbeihilfe ihre Erwerbstätigkeit aufgibt oder keine solche aufnimmt, dürfen die Beiträge nicht gekürzt werden. <sup>27a</sup>
 
 ## § 57 Anspruchsdauer <a id="art-57"></a>
 
@@ -425,47 +443,53 @@ Kein Anspruch auf Mutterschaftsbeihilfe besteht, wenn die Mutter die zur Prüfun
 
 <sup>1</sup> Wer infolge unwahrer oder unvollständiger Angaben oder infolge Verletzung der Meldepflicht Mutterschaftsbeihilfe erhalten hat, ist der Einwohnergemeinde zur Rückerstattung verpflichtet. Die Rückerstattungsforderung ist ab Bezug mit fünf Prozent pro Jahr zu verzinsen.
 
-<sup>2</sup> Mutterschaftsbeihilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter und anderer Dritter während einer Zeitspanne gewährt wird, für die rückwirkende Leistungen entrichtet werden, ist zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der Nachzahlung verlangen. <sup>29</sup>
-
-Absatz 3 <sup>30</sup>
+<sup>2</sup> Mutterschaftsbeihilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter und anderer Dritter während einer Zeitspanne gewährt wird, für die rückwirkende Leistungen entrichtet werden, ist zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der Nachzahlung verlangen. <sup>29</sup> Absatz 3 <sup>30</sup>
 
 <sup>4</sup> Der Anspruch auf Rückerstattung der bezogenen Mutterschaftsbeihilfe erlischt, wenn er nicht innert einem Jahr seit Kenntnis von der anspruchsberechtigten Einwohnergemeinde geltend gemacht wird, jedoch spätestens zehn Jahre nach Gewährung der Mutterschaftsbeihilfe. <sup>29</sup>
 
 <sup>5</sup> Die anspruchsberechtigte Einwohnergemeinde hat Kenntnis vom Rückerstattungsanspruch, sobald ein Mitarbeiter des Sozialamtes oder ein Mitglied der Sozialbehörde in Ausübung amtlicher Verrichtungen von den Voraussetzungen des Rückerstattungsanspruchs Kenntnis erhalten hat. <sup>29</sup>
 
-c. Sozialhilfe für Asylbewerber und Flüchtlinge
+c. Sozialhilfe für Personen aus dem Asylbereich <sup>30a</sup>
 
-## § 60 Sozialhilfe für Asylbewerber <a id="art-60"></a>
+## § 60 <sup>30b</sup> Sozialhilfe für Asylsuchende und Schutzbedürftige <a id="art-60"></a>
 
-<sup>1</sup> Der Kanton gewährleistet Asylbewerbern persönliche Sozialhilfe.
+<sup>1</sup> Der Kanton gewährt Asylsuchenden und Schutzbedürftigen persönliche und wirtschaftliche Sozialhilfe, soweit nicht der Bund zuständig ist.
 
-<sup>2</sup> Er kann die Aufgabe Hilfswerken oder, wenn die Umstände es erfordern, ganz oder teilweise den Einwohnergemeinden übertragen.
+<sup>2</sup> Er kann die Aufgabe Hilfswerken oder, wenn die Umstände dies erfordern, ganz oder teilweise den Gemeinden übertragen.
 
-<sup>3</sup> Er trägt die Kosten, soweit sie nicht vom Bund übernommen werden.
+<sup>3</sup> Er trägt die Kosten, soweit sie nicht vom Bund erstattet werden.
 
-## § 61 Sozialhilfe für Flüchtlinge <a id="art-61"></a>
+## § 61 <sup>31</sup> Sozialhilfe für vorläufig aufgenommene Personen und für Flüchtlinge <a id="art-61"></a>
 
-<sup>1</sup> Der Kanton gewährleistet in der Schweiz anerkannten Flüchtlingen mit Niederlassungsbewilligung, die sich im Kanton aufhalten, persönliche und wirtschaftliche Sozialhilfe.
+<sup>1</sup> Der Kanton gewährt in der Schweiz vorläufig aufgenommenen Personen und Flüchtlingen, die sich im Kanton aufhalten, persönliche und wirtschaftliche Sozialhilfe.
 
-<sup>2</sup> Er kann die Aufgabe Hilfswerken oder, wenn die Umstände es erfordern, ganz oder teilweise den Einwohnergemeinden übertragen.
+<sup>2</sup> Er kann die Aufgabe Hilfswerken oder, wenn die Umstände dies erfordern, ganz oder teilweise den Gemeinden übertragen.
 
-<sup>3</sup> Er trägt die Kosten der persönlichen und wirtschaftlichen Sozialhilfe.
+<sup>3</sup> Er trägt die Kosten, soweit sie nicht vom Bund erstattet werden.
 
-d. Beiträge an die Baukosten von Justizheimen <sup>31</sup>
+<sup>4</sup> Halten sich vorläufig aufgenommene Personen oder Flüchtlinge mehr als zehn Jahre in der Schweiz auf, ist für die persönliche und wirtschaftliche Sozialhilfe die Einwohnergemeinde zuständig.
+
+Zwischentitel <sup>32</sup>
 
 ## § 62 <sup>32</sup> <a id="art-62"></a>
 
-Der Kanton kann Baukostenbeiträge an Justizheime leisten, wenn der Bund seine Subvention von einer direkten kantonalen Beitragsleistung abhängig macht. Der Kantonsbeitrag entspricht der im Bundesrecht verlangten kantonalen Minimalleistung. §§ 63–68 <sup>33</sup>
+§§ 63–68 <sup>33</sup>
 
-Zwischentitel <sup>34</sup>
+e. Angebot der Gemeinden für Betagte und Pflegebedürftige <sup>34</sup>
 
-## § 69 <sup>34</sup> <a id="art-69"></a>
+## § 69 <sup>34</sup> Angebot der Gemeinden <a id="art-69"></a>
+
+<sup>1</sup> Die Gemeinden sorgen für ein angemessenes ambulantes und stationäres Angebot für die Unterkunft, Betreuung und Pflege von Betagten und Pflegebedürftigen.
+
+<sup>2</sup> Sie regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere nicht durch Vergütungen der betreuten Personen und der Versicherer gedeckt sind.
+
+<sup>3</sup> Die Krankenpflege und die Hilfe zu Hause (Spitex) richtet sich nach den Bestimmungen des Gesundheitsgesetzes <sup>34a</sup>   .
 
 f. Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen
 
 ## § 70 Aufnahme von Betagten, Behinderten oder Betreuungsbedürftigen <a id="art-70"></a>
 
-<sup>1</sup> Wer gewerbsmässig nicht mehr als drei Betagten über 65 Jahren, Behinderten oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege gewährt, bedarf der Bewilligung des Gemeinderates der Gemeinde, in der er diese Tätigkeit ausübt, und untersteht seiner Aufsicht. <sup>35</sup>
+<sup>1</sup> Wer gewerbsmässig nicht mehr als drei Betagten über 65 Jahren, Behinderten oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege gewährt, bedarf der Bewilligung der Gemeinde, in der er diese Tätigkeit ausübt, und untersteht ihrer Aufsicht. <sup>35</sup>
 
 <sup>2</sup> Wer gewerbsmässig mehr als drei Betagten über 65 Jahren, Behinderten oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege gewährt, bedarf der Bewilligung des Gesundheits- und Sozialdepartementes und untersteht seiner Aufsicht.
 
@@ -479,9 +503,7 @@ f. Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen
 
 a.    die Pflege von Verwandten in gerader Linie, von Geschwistern, Ehegatten oder eingetragenen Partnern,
 
-<sup>35a</sup>
-
-b.   die Aufnahme von Personen in kantonale, kommunale oder gemeinnützige Heime und sonstige Einrichtungen, die nach dem Gesundheitsrecht einer besonderen Aufsicht unterstehen, im Rahmen der Invalidenversicherung vom Bundesamt für Sozialversicherungen zugelassen oder für den Straf- und Massnahmenvollzug vom Bundesamt für Justiz anerkannt sind <sup>36</sup>   .
+b.   die Aufnahme von Personen in kantonale, kommunale oder gemeinnützige Heime und sonstige Einrichtungen, die nach dem Gesundheitsrecht oder dem Gesetz über soziale Einrichtungen vom 19. März 2007 <sup>37</sup>    einer besonderen Aufsicht unterstehen, im Rahmen der Invalidenversicherung vom Bundesamt für Sozialversicherungen zugelassen oder für den Straf- und Massnahmenvollzug vom Bundesamt für Justiz anerkannt sind <sup>38</sup>   .
 
 <sup>2</sup> Die Aufnahme wird untersagt, wenn das Wohlergehen der betreuten Personen nicht gewährleistet ist, insbesondere, wenn eine angemessene ärztliche, pflegerische und soziale Betreuung oder die notwendigen Einrichtungen fehlen.
 
@@ -489,15 +511,9 @@ b.   die Aufnahme von Personen in kantonale, kommunale oder gemeinnützige Heime
 
 Die Aufnahme von Kindern und Jugendlichen in Familien-, Tages- und Heimpflege richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Pflegekindern.
 
-<sup>5.</sup> Lastenausgleich <sup>37</sup>
+Zwischentitel <sup>39</sup>
 
-## § 72a <sup>38</sup> <a id="art-72a"></a>
-
-<sup>1</sup> Gemeinden werden durch einen Beitrag aus einem Pool anteilmässig entlastet, wenn ihre Sozialhilfelasten im Durchschnitt der drei dem Abrechnungsjahr vorangehenden Jahre netto und pro Kopf der Bevölkerung über dem kantonalen Durchschnitt liegen. Die Entlastung richtet sich nach den Nettoaufwendungen der Gemeinden gemäss den §§ 28–41 und 54–59. Aus dem Pool werden zwei Drittel der überdurchschnittlichen Lasten finanziert.
-
-<sup>2</sup> Jene Gemeinden, deren Sozialhilfelasten im Durchschnitt der drei dem Abrechnungsjahr vorangehenden Jahre netto und pro Kopf der Bevölkerung den kantonalen Durchschnitt unterschreiten, bezahlen pro Einwohner zwei Drittel der Differenz zum Kantonsdurchschnitt in einen Pool. Die Belastung richtet sich nach den Nettoaufwendungen der Gemeinden gemäss den §§ 28–41a und 54–59. <sup>39</sup>
-
-<sup>3</sup> Der Regierungsrat regelt das Nähere.
+## § 72a <sup>39</sup> <a id="art-72a"></a>
 
 IV. Verfahren
 
@@ -521,7 +537,7 @@ Ansprüche auf Kostenersatz verwirken innert zweier Jahre seit Ablauf der Frist 
 
 <sup>1</sup> Gegen Entscheide über die wirtschaftliche Sozialhilfe, die Bevorschussung, die Mutterschaftsbeihilfe und die Rückerstattung ist die Einsprache an den Gemeinderat zulässig. <sup>41</sup>
 
-<sup>2</sup> Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes <sup>42</sup>   . V. Übergangs- und Schlussbestimmungen
+<sup>2</sup> Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes <sup>42</sup> . V. Übergangs- und Schlussbestimmungen
 
 ## § 76 Beitragszusicherung nach neuem Recht <a id="art-76"></a>
 
@@ -577,27 +593,37 @@ Der Präsident: Martin Senn Der Staatsschreiber: Viktor Baumeler * K 1989 2004 u
 
 8 SRL Nr. 51
 
-9 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+9 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 10 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
 
-11 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+11 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 12 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde in den §§ 17 und 70 die Bezeichnung «Sozialdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
 
+12a Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Sozialamt» durch «Dienststelle Soziales und Gesellschaft» ersetzt.
+
 13 Fassung gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 293).
+
+13a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+13b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+13c Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+13d SRL Nr. 800
+
+13e SRL Nr. 150
 
 14 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
 
-15 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+15 Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt.
 
 16 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
 17 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
-18 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
-
-19 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+18 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1). 19 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
 
 20 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
 
@@ -605,15 +631,17 @@ Der Präsident: Martin Senn Der Staatsschreiber: Viktor Baumeler * K 1989 2004 u
 
 22 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
 
-23 Fassung gemäss Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+23 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-24 Aufgehoben durch Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+24 SR 211.231
 
-25 SR 211.231 25a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+25 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 
 26 Aufgehoben durch Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
 
 27 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+
+27a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt.
 
 28 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
@@ -621,31 +649,33 @@ Der Präsident: Martin Senn Der Staatsschreiber: Viktor Baumeler * K 1989 2004 u
 
 30 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
-31 Fassung gemäss Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+30a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-32 Fassung gemäss Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+30b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+31 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+32 Der Zwischentitel «d. Beiträge an die Baukosten von Justizheimen» sowie § 62 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 
 33 Aufgehoben durch Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
 
-34 Der Zwischentitel «e. Betriebskostenbeiträge an Pflegeheime» und § 69 wurden durch Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133), aufgehoben.
+34 Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche Zwischentitel sowie der ursprüngliche § 69 wurden durch Änderung vom 23. März 1998 aufgehoben.
 
-35 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+34a SRL Nr. 800
 
-35a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+35 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-36 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+36 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 
-37 Eingefügt durch Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 293).
+37 SRL Nr. 894
 
-38 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+38 Fassung gemäss Gesetz über soziale Einrichtungen vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 297).
 
-39 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
+39 Der Zwischentitel «5. Lastenausgleich» sowie § 72a wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 
 40 Eingefügt durch Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
 
-41 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
-
-42 SRL Nr. 40
+41 Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133). 42 SRL Nr. 40
 
 43 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
@@ -685,3 +715,12 @@ Der Präsident: Martin Senn Der Staatsschreiber: Viktor Baumeler * K 1989 2004 u
 | 11.  Änderung | 3. 11. 04 | K 2004 2793 | G 2005 1 | §§ 5, 34, 37, 44, 51, 71, 72a | geändert |
 | §§ 33a, 41a | eingefügt |
 | 12. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | §§ 44, 71 | geändert |
+| 13. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 15, 16, 70 | geändert |
+| 14. | Gesetz über | 19. 3. 07 | K 2007 728 | G 2007 297 | § 71 | geändert |
+
+soziale Einrichtungen
+
+| 15. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | Titel vor § 62, § 62, | aufgehoben |
+|---|---|---|---|---|---|---|
+
+Titel vor § 72a, § 72a § 20, Titel vor § 23, §§ 30, geändert 43, 56, Titel vor § 60, §§ 60, 61 § 24a, Titel vor § 69, § 69 eingefügt
