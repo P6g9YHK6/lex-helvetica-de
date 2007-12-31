@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [113.12](113.12%20Verordnung%20betreffend%20die%20Regelung%20des%20Kleingrenzverkehrs%20zwischen%20Frankreich%20und%20dem%20Kanton%E2%80%A6.md) | Verordnung betreffend die Regelung des Kleingrenzverkehrs zwischen Frankreich und dem Kanton Basel-Landschaft |  | 2003-06-01 | 2003-06-01 |
 | [113.13](113.13%20Verordnung%20betreffend%20die%20Regelung%20des%20Kleingrenzverkehrs%20zwischen%20der%20Bundesrepublik%20Deutschland%E2%80%A6.md) | Verordnung betreffend die Regelung des Kleingrenzverkehrs zwischen der Bundesrepublik Deutschland und dem Kanton Basel-Landschaft |  | 2003-06-01 | 2003-06-01 |
 | [113.14](113.14%20Verordnung%20%C3%BCber%20den%20Heimatschein.md) | Verordnung über den Heimatschein |  | 2000-01-01 | 2000-01-01 |
+| [114](114%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Integrationsbestimmungen%20des%20Bundesgesetzes%E2%80%A6%20%28Integrationsgesetz%29.md) | Gesetz über die Einführung der Integrationsbestimmungen des Bundesgesetzes über die Ausländerinnen und Ausländer | Integrationsgesetz | 2008-01-01 | 2008-01-01 |
 | [114.11](114.11%20Verordnung%20zum%20Integrationsgesetz%20%28Integrationsverordnung%29.md) | Verordnung zum Integrationsgesetz | Integrationsverordnung | 2008-01-01 | 2008-01-01 |
