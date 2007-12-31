@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -34,6 +34,7 @@
 | [817.025.21](817.025.21%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelgesetzgebung.md) | Verordnung des EDI vom 23. November 2005 über den Vollzug der Lebensmittelgesetzgebung |  | 2006-01-01 | 2007-01-01 ([AS 2006 5151](https://fedlex.data.admin.ch/eli/oc/2006/782)) |
 | [817.044.1](817.044.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Sicherheit%20von%20Spielzeug%20%28Spielzeugverordnung%2C%20VSS%29.md) | Verordnung des EDI vom 27. März 2002 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS) | VSS | 2002-05-01 | 2007-07-01 ([AS 2007 2937](https://fedlex.data.admin.ch/eli/oc/2007/391)) |
 | [817.06](817.06%20Verordnung%20%C3%BCber%20Tabakerzeugnisse%20und%20Raucherwaren%20mit%20Tabakersatzstoffen%20%28Tabakverordnung%2C%20TabV%29.md) | Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV) | TabV | 2004-11-01 | 2007-01-01 ([AS 2006 5161](https://fedlex.data.admin.ch/eli/oc/2006/784)) |
+| [817.064](817.064%20Verordnung%20des%20EDI%20%C3%BCber%20kombinierte%20Warnhinweise%20auf%20Tabakprodukten.md) | Verordnung des EDI vom 10. Dezember 2007 über kombinierte Warnhinweise auf Tabakprodukten |  | 2008-01-01 | 2008-01-01 ([AS 2007 7111](https://fedlex.data.admin.ch/eli/oc/2007/930)) |
 | [817.190](817.190%20Verordnung%20%C3%BCber%20das%20Schlachten%20und%20die%20Fleischkontrolle%20%28VSFK%29%20%282005%29.md) | Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK) | VSFK | 2006-01-01 | 2007-07-01 ([AS 2007 2711](https://fedlex.data.admin.ch/eli/oc/2007/358)) |
 | [817.190.1](817.190.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Hygiene%20beim%20Schlachten%20%28VHyS%29.md) | Verordnung des EDI vom 23. November 2005 über die Hygiene beim Schlachten (VHyS) | VHyS | 2006-01-01 | 2007-07-01 ([AS 2007 2711](https://fedlex.data.admin.ch/eli/oc/2007/358)) |
 | [817.45](817.45%20Verordnung%20%C3%BCber%20die%20Lebensmittelkontrolle%20in%20der%20Armee%20%28VLKA%29.md) | Verordnung vom 8. Dezember 1997 über die Lebensmittelkontrolle in der Armee (VLKA) | VLKA | 1998-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
