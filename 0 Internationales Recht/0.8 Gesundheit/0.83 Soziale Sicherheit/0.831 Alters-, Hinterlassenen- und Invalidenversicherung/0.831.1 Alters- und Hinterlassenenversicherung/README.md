@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 96](https://img.shields.io/badge/Erlasse-96-A3261F)
+![Erlasse: 97](https://img.shields.io/badge/Erlasse-97-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [0.831.109.136.21](0.831.109.136.21%20Zusatz%C3%BCbereinkommen%20zum%20%C3%9Cbereinkommen%20zwischen%20der%20Bundesrepublik%20Deutschland%2C%20dem%20F%C3%BCrstentum%E2%80%A6%20%281982%29.md) | Zusatzübereinkommen vom 8. Oktober 1982 zum Übereinkommen vom 9. Dezember 1977 zwischen der Bundesrepublik Deutschland, dem Fürstentum Liechtenstein, der Republik Österreich und der Schweizerischen Eidgenossenschaft im Bereich der Sozialen Sicherheit |  | 1983-12-12 | 1983-12-12 ([AS 1984 20](https://fedlex.data.admin.ch/eli/oc/1984/20_20_20)) |
 | [0.831.109.136.22](0.831.109.136.22%20Vereinbarung%20zur%20Durchf%C3%BChrung%20des%20%C3%9Cbereinkommens%20zwischen%20der%20Bundesrepublik%20Deutschland%E2%80%A6%20%281979%29.md) | Vereinbarung vom 28. März 1979 zur Durchführung des Übereinkommens vom 9. Dezember 1977 zwischen der Bundesrepublik Deutschland, dem Fürstentum Liechtenstein, der Republik Österreich und der Schweizerischen Eidgenossenschaft im Bereich der Sozialen Sicherheit |  | 1980-11-01 | 1980-11-01 ([AS 1980 1625](https://fedlex.data.admin.ch/eli/oc/1980/1625_1625_1625)) |
 | [0.831.109.158.1](0.831.109.158.1%20Abkommen%20mit%20Australien%20%C3%BCber%20Soziale%20Sicherheit%20%282006%29.md) | Abkommen vom 9. Oktober 2006 zwischen der Schweizerischen Eidgenossenschaft und Australien über Soziale Sicherheit |  | 2008-01-01 | 2008-01-01 ([AS 2007 7181](https://fedlex.data.admin.ch/eli/oc/2007/940)) |
+| [0.831.109.158.11](0.831.109.158.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20%C3%BCber%20Soziale%20Sicherheit%20mit%20Australien%20%282007%29.md) | Verwaltungsvereinbarung vom 7. Dezember 2007 zur Durchführung des Abkommens über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und Australien |  | 2008-01-01 | 2008-01-01 ([AS 2009 329](https://fedlex.data.admin.ch/eli/oc/2009/55)) |
 | [0.831.109.163.1](0.831.109.163.1%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 15. November 1967 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über Soziale Sicherheit (mit Schlussprotokoll) |  | 1969-01-01 | 1998-07-01 ([AS 1969 10](https://fedlex.data.admin.ch/eli/oc/1969/10_11_11)) |
 | [0.831.109.163.15](0.831.109.163.15%20Vereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20Soziale%20Sicherheit%20%281968%29.md) | Vereinbarung vom 1. Oktober 1968 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über Soziale Sicherheit |  | 1969-01-01 | 1990-01-01 ([AS 1990 369](https://fedlex.data.admin.ch/eli/oc/1990/369_369_369)) |
 | [0.831.109.172.1](0.831.109.172.1%20Abkommen%20%C3%BCber%20Soziale%20Sicherheit%20mit%20dem%20K%C3%B6nigreich%20Belgien%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 24. September 1975 über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien (mit  Schlussprotokoll) |  | 1977-05-01 | 1977-05-01 ([AS 1977 709](https://fedlex.data.admin.ch/eli/oc/1977/709_709_709)) |
