@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,3 @@
 | [831.22](831.22%20Bundesgesetz%20betreffend%20die%20%C3%9Cberweisung%20von%20Mitteln%20des%20Ausgleichsfonds%20der%20Erwerbsersatzordnung%E2%80%A6.md) | Bundesgesetz vom 4. Oktober 2002 betreffend die Überweisung von Mitteln des Ausgleichsfonds der Erwerbsersatzordnung in die Invalidenversicherung |  | 2003-02-01 | 2003-02-01 ([AS 2003 256](https://fedlex.data.admin.ch/eli/oc/2003/44)) |
 | [831.232.21](831.232.21%20Verordnung%20%C3%BCber%20Geburtsgebrechen%20%28GgV%29.md) | Verordnung vom 9. Dezember 1985 über Geburtsgebrechen (GgV) | GgV | 1986-01-01 | 2005-01-01 ([AS 2004 4977](https://fedlex.data.admin.ch/eli/oc/2004/753)) |
 | [831.232.51](831.232.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Abgabe%20von%20Hilfsmitteln%20durch%20die%20Invalidenversicherung%20%28HVI%29.md) | Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI) | HVI | 1977-01-01 | 2004-01-01 ([AS 2003 4069](https://fedlex.data.admin.ch/eli/oc/2003/600)) |
-| [831.272.1](831.272.1%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Invalidenversicherung.md) | Verordnung vom 2. Dezember 1985 über die Beiträge der Kantone an die Invalidenversicherung |  | 1986-01-01 | 1999-01-01 ([AS 1999 2387](https://fedlex.data.admin.ch/eli/oc/1999/364)) |
