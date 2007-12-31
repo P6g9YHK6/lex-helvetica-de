@@ -4,12 +4,14 @@ nr: "850"
 title: "Gesetz über die Sozial- und die Jugendhilfe"
 short: "Sozialhilfegesetz, SHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/850"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2001-06-21"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
+
+2
 
 # Gesetz § 3 Zusammenarbeit über die Sozial-, die Jugend- und die Behindertenhilfe <sup>1</sup> Die Organe der Sozial-, der Jugend- und der Behindertenhilfe arbeiten mit den
 
@@ -84,7 +86,7 @@ GS 29.276, SGS 100 <sup>GS 24.293, SGS 180</sup>
 
 Fassung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. <sup>Fassung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007.</sup>
 
-78 - 1.1.2007 4
+80 - 1.1.2008 4
 
 | Der Regierungsrat regelt das Mass der Unterstützungen und stuft sie nach der | b. | alle ihr möglicherweise zustehenden gesetzlichen oder vertraglichen Ansprü- |
 |---|---|---|
@@ -160,7 +162,7 @@ a. die zur Bemessung der Unterstützung benötigten Auskünfte vollständig und
 
 <sup>3</sup> Die Rückerstattungsforderung gemäss § 12 verjährt nach fünf Jahren seit Ende des Unterstützungszeitraumes. Diejenige gemäss § 13 verwirkt nach zehn Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007 5 6
+80 - 1.1.2008 5 6
 
 | Jahren seit Ende des Unterstützungszeitraumes. | § 19 | Lohnkostenbeiträge |
 |---|---|---|
@@ -232,7 +234,7 @@ Vertrag gerichtlich verfügten Unterhaltsbeiträge, wenn ihre Unterhaltspflichti
 
 Fassung vom 22. Juni 2006 (GS 35.969), in Kraft seit 1. Januar 2007. <sup>Fassung vom 22. Juni 2006 (GS 35.969), in Kraft seit 1. Januar 2007.</sup>
 
-78 - 1.1.2007 7 8
+80 - 1.1.2008 7 8
 
 Die Unterhaltsbeiträge werden nur bis zur Höhe der maximalen vollständigen eine Gebühr für die kantonale Hilfe bei der Vollstreckung ihrer Unterhaltsansprü-
 
@@ -302,281 +304,329 @@ terhaltsbeiträge, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nac
 | Ergänzung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007. | Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. |
 | Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007. | Fassung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. |
 
-78 - 1.1.2007 9 10
+80 - 1.1.2008 9 10
 
-## II. Beiträge H. Besondere Vollzugsbestimmungen
+## Anerkennung im Bereich der Jugendhilfe<sup>1</sup>
+
+| II. | Beiträge | § 30 |
+|---|---|---|
+
+<sup>1</sup> Die Anerkennung eines Wohnheimes für Kinder und Jugendliche richtet sich
 
 <sup>1</sup>
 
-### § 28 Jugendhilfe § 31 Im Bereich der Unterstützung bedürftiger Personen <a id="art-28"></a>
+### § 28 <a id="art-28"></a>
 
-<sup>1</sup> Der Kanton gewährt Beiträge <sup>1</sup>  Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger Personen. Vorbehalten bleibt § 33. a. an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen in anerkannten, inländischen oder <sup>2</sup>  Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen, benachbarten ausländischen Wohnheimen; wenn diese Personen in der Gemeinde Unterstützungswohnsitz haben.
+Jugendhilfe nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit.<sup>2</sup>
 
-b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in <sup>3</sup>  Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen, wenn anerkannten, inländischen Pflegefamilien. diese Personen
+<sup>1</sup> Der Kanton gewährt Beiträge
 
-| 2 | a. | sich im Kanton aufhalten und keinen Unterstützungswohnsitz im Kanton |
+<sup>2</sup> Die Anerkennung einer Pflegefamilie richtet sich nach einer abgestuften Facha. an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungslichkeit. Die Abstufungen sind massgebend für die Beitragshöhe.<sup>3</sup> kosten von Kindern und Jugendlichen in anerkannten, inländischen oder benachbarten ausländischen Wohnheimen;
+
+| b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in | § 30a 4 | Anerkennung im Bereich der Behindertenhilfe |
 |---|---|---|
+| anerkannten, inländischen Pflegefamilien. | 1 |
 
-Beiträge werden gewährt, wenn die Unterbringung fachlich indiziert oder jugendhaben; strafrechtlich oder vormundschaftsrechtlich angeordnet ist und das Kind oder der Jugendliche zivilrechtlichen Wohnsitz im Kanton hat. <sup>bis</sup> <sup>1</sup> a . sich ausserhalb des Kantons aufhalten und aufgrund des Zuständigkeitsgesetzes Unterstützungswohnsitz im Kanton haben;
+Die Anerkennung von Werkstätten, Wohnheimen und Tagesstätten für behinderte Erwachsene richtet sich nach der Bundesgesetzgebung über die Institutio-
+
+<sup>2</sup> Beiträge werden gewährt, wenn die Unterbringung fachlich indiziert oder jugendnen zur Förderung der Eingliederung von invaliden Personen. strafrechtlich oder vormundschaftsrechtlich angeordnet ist und das Kind oder der Jugendliche zivilrechtlichen Wohnsitz im Kanton hat. <sup>2</sup>  Die Anerkennung anderer Einrichtungen für behinderte Erwachsene richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen
+
+<sup>3</sup> Beiträge werden bis zur Erreichung der Mündigkeit gewährt. Bei wichtigen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit. Gründen können sie darüber hinaus gewährt werden, sofern der Aufenthalt während der Unmündigkeit begonnen hat.
+
+## H. Besondere Vollzugsbestimmungen
 
 <sup>2</sup>
 
-<sup>3</sup> Beiträge werden bis zur Erreichung der Mündigkeit gewährt. Bei wichtigen
+### § 28a Kostenbeteiligung <a id="art-28a"></a>
 
-| Gründen können sie darüber hinaus gewährt werden, sofern der Aufenthalt | b. | Kantonsbürgerinnen oder Kantonsbürger sind, die sich ausserhalb des |
+| 1 | § 31 | Im Bereich der Unterstützung bedürftiger Personen |
 |---|---|---|
-| während der Unmündigkeit begonnen hat. | Kantons aufhalten, und der Kanton für sie aufgrund des Zuständigkeits- |
 
-<sup>3</sup> gesetzes vergütungspflichtig ist.
+Die Unterhaltspflichtigen sowie die mündigen Jugendlichen haben sich nach Massgabe ihrer finanziellen Leistungskraft sowie mit zweckgerichteten Sozial- <sup>1</sup>  Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiversicherungsleistungen an den Beiträgen gemäss § 28 zu beteiligen. ger Personen. Vorbehalten bleibt § 33.
 
-<sup>2</sup> <sup>4</sup>
+<sup>2</sup> Der Regierungsrat legt eine obere Beteiligungsgrenze fest. <sup>2</sup> Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen, wenn diese Personen in der Gemeinde Unterstützungswohnsitz haben.
 
-### § 28a <a id="art-28a"></a>
-
-Kostenbeteiligung Die Definition des Unterstützungswohnsitzes richtet sich nach den Bestimmungen des Zuständigkeitsgesetzes.
-
-<sup>1</sup> Die Unterhaltspflichtigen sowie die mündigen Jugendlichen haben sich nach Massgabe ihrer finanziellen Leistungskraft sowie mit zweckgerichteten Sozialversicherungsleistungen an den Beiträgen gemäss § 28 zu beteiligen.
-
-### § 32 Im Bereich der Unterstützung Asylsuchender <a id="art-32"></a>
-
-<sup>2</sup> Der Regierungsrat legt eine obere Beteiligungsgrenze fest.
-
-<sup>1</sup> Die Gemeinden betreuen und unterstützen die Personen, die der Asylgesetzgebung unterstehen und keine Aufenthaltsbewilligung haben (kurz: Asylsuchende). Dabei gilt die bundesrechtliche Asylgesetzgebung sowie die Verordnung
+<sup>3</sup> Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen, wenn
 
 ### § 29 Behindertenhilfe <a id="art-29"></a>
 
-gemäss Absatz 3.
+diese Personen
 
-<sup>1</sup> Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und
-
-<sup>2</sup> Der Kanton Betreuungskosten in anerkannten Heimen, sofern ihre finanzielle Leistungskraft
-
-| nicht ausreicht. | a. | weist den Gemeinden die Asylsuchenden anteilsmässig zu, |
-|---|---|---|
-| 2  Er kann anerkannten Behindertenheimen und -einrichtungen Bau- und Betriebs- | b. | richtet den Gemeinden die bundesrechtlliche Entschädigung aus, |
-
-beiträge ausrichten. c. sorgt für die Bereitstellung der bundesrechtlichen Programme für Asylsuchende,
-
-### § 30 <a id="art-30"></a>
-
-| Anerkennung | d. | kann Erstaufnahmeheime führen. |
-|---|---|---|
-| 1  Die Anerkennung eines Heimes oder einer Einrichtung richtet sich nach dem | 3 |
-
-Der Regierungsrat regelt die Einzelheiten. Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit.
-
-### § 33 Im Bereich der Rückerstattung und der <a id="art-33"></a>
-
-<sup>2</sup> Die Anerkennung einer Pflegefamilie richtet sich nach einer abgestuften Fach-
-
-## Verwandtenunterstützung
-
-lichkeit. Die Abstufungen sind massgebend für die Beitragshöhe.<sup>3</sup>
-
-<sup>1</sup> Die Gemeinde des Unterstützungswohnsitzes vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund Leistungen Dritter.
-
-<sup>2</sup> Der Kanton vollzieht die Bestimmungen über die Rückerstattung von Unterstüt-
-
-| 1 | Fassung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. | 1 | Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. |
-|---|---|---|---|
-| Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. | SR 851.1 |
-| Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. | SR 851.1 |
-
-78 - 1.1.2007 11 12
-
-| zungen aufgrund wirtschaftlicher Verhältnisse sowie die Bestimmungen über die | § 38 | Schweigepflicht |
-|---|---|---|
-
-Verwandtenunterstützung. Private, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmun-
-
-<sup>3</sup> Er richtet die vereinnahmten Beträge nach Einbehalt einer Aufwandspauschale gen betraut sind, unterstehen gegenüber Dritten derselben Schweigepflicht wie der Gemeinde des Unterstützungswohnsitzes aus. Die Aufwandspauschale für die Behördemitglieder und die Mitarbeiterinnen und Mitarbeiter von Kanton und eine Rückerstattung aufgrund wirtschaftlicher Verhältnisse beträgt höchstens Gemeinden. 5'000 Fr., diejenige für eine Verwandtenunterstützung höchstens 2'000 Fr.<sup>1</sup>
-
-### § 39 Verfügungen und Einsprache <a id="art-39"></a>
-
-### § 34 Im Bereich der Eingliederung unterstützungsberechtigter <sup>1</sup> <a id="art-34"></a>
-
-Die Begründung, Aufhebung oder Änderung von Rechten und Pflichten auf-
-
-## Personen
-
-grund dieses Gesetzes erfolgt in Form von Verfügungen. Vorbehalten bleibt § 18.
-
-<sup>1</sup> Die Gemeinden vollziehen die Bestimmungen über die Eingliederung unterstüt-
-
-<sup>2</sup> Erstinstanzliche Verfügungen der Gemeinden im Bereich der Unterstützung zungsberechtigter Personen und tragen die damit zusammenhängenden Kosten. bedürftiger Personen sind durch Einsprache anfechtbar.
-
-<sup>2</sup> Der Kanton vergütet der Gemeinde des Unterstützungswohnsitzes die Hälfte der angefallenen Kosten.
-
-### § 39a <sup>1</sup> Kosten der Rechtsmittelverfahren und der unentgeltlichen Rechtspflege <a id="art-39a"></a>
-
-### 2
-
-#### § 35 Im Bereich der Unterstützungen für stationäre Drogentherapien <sup>1</sup> <a id="art-35"></a>
-
-Das Einspracheverfahren ist kostenlos.
-
-<sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Unterstützungen für stationäre
-
-<sup>2</sup> Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Ver- Drogentherapien und trägt die damit zusammenhängenden Kosten. Vorbehalten waltungsverfahrensgesetzes vom 13. Juni 1988 kostenlos. bleibt Absatz 2.
-
-<sup>3</sup> Die Kosten der unentgeltlichen Rechtspflege gehen
-
-<sup>2</sup> Die Gemeinde des Unterstützungswohnsitzes vergütet dem Kanton einen a. für das Einspracheverfahren zu Lasten der Gemeinde, Viertel seiner Kosten für die Unterstützungen für eine stationäre Drogentherapie. b. für das Beschwerdeverfahren zu Lasten des Kantons.
-
-#### § 36 Im Bereich der Jugendhilfe <a id="art-36"></a>
-
-#### § 40 Rückzahlung <a id="art-40"></a>
-
-<sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Jugendhilfe und trägt die damit
-
-<sup>1</sup> Unrechtmässig bezogene Leistungen sind zurückzuzahlen. In Fällen grosser zusammenhängenden Kosten. Vorbehalten bleibt Absatz 2. Härte ist die Rückzahlungsforderung auf Gesuch hin ganz oder teilweise zu
-
-<sup>2</sup> Die Gemeinden vergüten dem Kanton die Kosten für die Jugendhilfe. Der erlassen. einzelne Gemeindeanteil richtet sich nach der Finanzausgleichsgesetzgebung.<sup>2</sup>
-
-<sup>2</sup> Die Rückzahlungsforderung verjährt innert eines Jahres seit Bekanntwerden
-
-<sup>3</sup> Die Trägerschaft für die Schulkosten von Kindern und Jugendlichen in anerihres Grundes, spätestens jedoch nach fünf Jahren seit Ausrichtung der Leistung. kannten Heimen richtet sich nach den Bestimmungen des Bildungsgesetzes.<sup>3</sup>
-
-<sup>3</sup> Rückzahlungsforderungen, die aufgrund einer strafbaren Handlung bestehen, verjähren nach Massgabe des Strafrechts, sofern dieses eine längere Verjährungsfrist vorsieht.
-
-## I. Allgemeine Bestimmungen
-
-### § 41 Beiträge an private Sozialinstitutionen <a id="art-41"></a>
-
-### § 37 Sozialhilfebehörde <a id="art-37"></a>
-
-Die Gemeinden können privaten Sozialinstitutionen Beiträge ausrichten.
-
-<sup>1</sup> Die Gemeinden bestellen eine besondere Behörde für den Vollzug der Gemeindeaufgaben dieses Gesetzes (kurz: Sozialhilfebehörde).
-
-### § 42 Aufsicht, Fortbildung und Missbrauchsbekämpfung <a id="art-42"></a>
-
-<sup>2</sup> Die Gemeindeordnung bestimmt die Zahl der Mitglieder der Sozialhilfebehörde.
-
-<sup>1</sup> Der Kanton überprüft die Gemeinden hinsichtlich des ordnungsgemässen und Ein Mitglied muss dem Gemeinderat angehören. angemessenen Vollzugs dieses Gesetzes und trifft gegebenenfalls die notwendigen Massnahmen.
-
-<sup>1</sup> <sup>Fassung vom 23. Juni 2005 (GS 35.688), in Kraft seit 1. Januar 2006.</sup>
-
-Fassung vom 5. Juni 2003 (GS 34.1130), in Kraft seit 1. August 2003. <sup>Ergänzung vom 10. Juni 2004 (GS 35.304), in Kraft seit 1. Januar 2005.</sup>
-
-Fassung vom 5. Juni 2003 (GS 34.1130), in Kraft seit 1. August 2003. <sup>GS 29.677, SGS 175</sup>
-
-78 - 1.1.2007 13 14
-
-| Er sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem | § 49 | Änderung des Steuer- und Finanzgesetzes |
-|---|---|---|
-
-Vollzug dieses Gesetzes betraut sind. Das Gesetz vom 7. Februar 1974 über die Staats- und Gemeindesteuern und
-
-<sup>1</sup>
-
-<sup>3</sup> den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...<sup>2</sup> Kanton und Gemeinden bekämpfen den Missbrauch von Sozialhilfe.
-
-### § 43 Statistik § 50 Aufhebung bisherigen Rechts <a id="art-43"></a>
-
-<sup>1</sup> Der Kanton erhebt für die Überprüfung seiner Sozialpolitik statistische Daten Es werden aufgehoben: aus dem Bereich der Sozialhilfe. <sup>3</sup> a. das Gesetz vom 24. September 1951 über die Kinder- und Erziehungs-
-
-<sup>2</sup> Die Stellen des Kantons und der Gemeinden sind zur Datenbekanntgabe heime; verpflichtet. <sup>4</sup> b. das Gesetz vom 29. April 1965 betreffend das Fürsorgewesen für Alkoholgefährdete;
-
-- c. das Dekret vom 27. September 1965 über das Fürsorgewesen für Alkohol-
-
-<sup>5</sup>
-
-gefährdete;
-
-## K. Schlussbestimmungen
+<sup>1</sup> Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und a. sich im Kanton aufhalten und keinen Unterstützungswohnsitz im Kanton Betreuungskosten in anerkannten Heimen, sofern sie keine oder reduzierte haben; Ergänzungsleistungen erhalten und ihre finanzielle Leistungskraft nicht ausreicht.<sup>3</sup> <sup>bis</sup> <sup>5</sup> a . sich ausserhalb des Kantons aufhalten und aufgrund des Zuständigkeitsgesetzes Unterstützungswohnsitz im Kanton haben;
 
 <sup>6</sup>
 
-- d. das Fürsorgegesetz vom 6. Mai 1974 ;
+<sup>1</sup> <sup>bis</sup>  Er kann die Beiträge, die er wegen eines Einkünfte- oder Vermögenswerte-
 
-<sup>7</sup>
+| verzichts auszurichten hat, bei den Begünstigten zurückfordern. Der zulässige | b. | Kantonsbürgerinnen oder Kantonsbürger sind, die sich ausserhalb des |
+|---|---|---|
+| Umfang der Rückforderung nimmt in demjenigen Mass ab, wie die Bundesge- | Kantons aufhalten, und der Kanton für sie aufgrund des Zuständigkeits- |
+| setzgebung über die Ergänzungsleistungen die Abnahme der Anrechnung von | 7 |
 
-- e. das Fürsorgedekret vom 17. April 1975 ;
+gesetzes vergütungspflichtig ist. verzichteten Einkünften und Vermögenswerten regelt.<sup>4</sup>
 
-### § 44 Änderung des Einführungsgesetzes zur AHV und IV <a id="art-44"></a>
+<sup>4</sup> Die Definition des Unterstützungswohnsitzes richtet sich nach den Bestimmun-
 
-<sup>8</sup>
+<sup>2</sup> Er kann an anerkannte Werkstätten, Wohnheime und Tagesstätten gemäss der gen des Zuständigkeitsgesetzes. Bundesgesetzgebung über die Institutionen zur Förderung der Eingliederung von invaliden Personen sowie an andere, anerkannte Behinderteneinrichtungen
 
-| 1 | f. | die Verordnung von 17. Oktober 1983 über die Bevorschussung von Alimen- |
+### § 32 Im Bereich der Unterstützung Asylsuchender <a id="art-32"></a>
+
+Planungs-, Bau- und Betriebsbeiträge ausrichten.<sup>5</sup>
+
+<sup>1</sup> <sup>Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.</sup>
+
+<sup>2</sup> <sup>Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.</sup>
+
+| 1 | Fassung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. | 3 | Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. |
+|---|---|---|---|
+| 2 | Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. | 4 | Ergänzung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008. |
+| 3 | Fassung vom 21. Juni 2007 (GS 36.271), in Kraft seit 1. Januar 2008. | 5 | Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1 Januar 2007. |
+| Ergänzung vom 21. Juni 2007 (GS 36.371), in Kraft seit 1. Januar 2008. | SR 851.1 |
+| Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008. | SR 851.1 |
+
+80 - 1.1.2008 11 12
+
+Die Gemeinden betreuen und unterstützen die Personen, die der Asylgesetz- Der Kanton vollzieht die Bestimmungen über die Jugendhilfe und trägt die damit gebung unterstehen und keine Aufenthaltsbewilligung haben (kurz: Asylsuchen- zusammenhängenden Kosten. Vorbehalten bleibt Absatz 2. de). Dabei gilt die bundesrechtliche Asylgesetzgebung sowie die Verordnung <sup>2</sup> Die Gemeinden vergüten dem Kanton die Kosten für die Jugendhilfe. Der gemäss Absatz 3. einzelne Gemeindeanteil richtet sich nach der Finanzausgleichsgesetzgebung.<sup>1</sup>
+
+<sup>2</sup> Der Kanton
+
+<sup>3</sup> Die Trägerschaft für die Schulkosten von Kindern und Jugendlichen in anerkannten Heimen richtet sich nach den Bestimmungen des Bildungsgesetzes.<sup>2</sup> a. weist den Gemeinden die Asylsuchenden anteilsmässig zu,
+
+b. richtet den Gemeinden die bundesrechtlliche Entschädigung aus,
+
+c. sorgt für die Bereitstellung der bundesrechtlichen Programme für Asylsuchende,
+
+## I. Allgemeine Bestimmungen
+
+d. kann Erstaufnahmeheime führen.
+
+| 3 | § 37 | Sozialhilfebehörde |
 |---|---|---|
 
-Das Einführungsgesetz vom 22. September 1994 zu den Bundesgesetzen über ten; die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird wie folgt geändert: ...<sup>2</sup> <sup>9</sup> g. die Verordnung vom 27. Mai 1997 über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
+Der Regierungsrat regelt die Einzelheiten.
 
-- h. §13 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973 zur
+<sup>1</sup> Die Gemeinden bestellen eine besondere Behörde für den Vollzug der Gemeindeaufgaben dieses Gesetzes (kurz: Sozialhilfebehörde).
 
-### 10
+### § 33 Im Bereich der Rückerstattung und der <a id="art-33"></a>
 
-### 11 12
+<sup>2</sup> Die Gemeindeordnung bestimmt die Zahl der Mitglieder der Sozialhilfebehörde.
 
-#### § 45 Änderung des Einführungsgesetzes zur Krankenversicherung <a id="art-45"></a>
+## Verwandtenunterstützung
 
-AHV und IV,
+Ein Mitglied muss dem Gemeinderat angehören.
 
-<sup>3</sup> Das Einführungsgesetz vom 25. März 1996 zum Bundesgesetz über die Kran-
+<sup>1</sup> Die Gemeinde des Unterstützungswohnsitzes vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund Leistungen Dritter.
 
-| kenversicherung wird wie folgt geändert: ...4 | i. | § 16a Absatz 4 des Spitalgesetzes vom 24. Juni 1976 ; |
+| 2 | § 38 | Schweigepflicht |
 |---|---|---|
-| k. | § 22 Satz 2 des Gesetzes vom 7. Januar 1980 über die Erbschafts- und die |
 
-Schenkungssteuer.
+Der Kanton vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund wirtschaftlicher Verhältnisse sowie die Bestimmungen über die Private, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmun- Verwandtenunterstützung. gen betraut sind, unterstehen gegenüber Dritten derselben Schweigepflicht wie
+
+<sup>3</sup> die Behördemitglieder und die Mitarbeiterinnen und Mitarbeiter von Kanton und Er richtet die vereinnahmten Beträge nach Einbehalt einer Aufwandspauschale Gemeinden. der Gemeinde des Unterstützungswohnsitzes aus. Die Aufwandspauschale für eine Rückerstattung aufgrund wirtschaftlicher Verhältnisse beträgt höchstens 5'000 Fr., diejenige für eine Verwandtenunterstützung höchstens 2'000 Fr.<sup>1</sup>
+
+### § 39 Verfügungen und Einsprache <a id="art-39"></a>
+
+<sup>1</sup> Die Begründung, Aufhebung oder Änderung von Rechten und Pflichten auf-
+
+### § 34 <a id="art-34"></a>
+
+Im Bereich der Eingliederung unterstützungsberechtigter grund dieses Gesetzes erfolgt in Form von Verfügungen. Vorbehalten bleibt § 18.
+
+## Personen
+
+<sup>2</sup> Erstinstanzliche Verfügungen der Gemeinden im Bereich der Unterstützung
+
+<sup>1</sup> Die Gemeinden vollziehen die Bestimmungen über die Eingliederung unterstütbedürftiger Personen sind durch Einsprache anfechtbar. zungsberechtigter Personen und tragen die damit zusammenhängenden Kosten.
+
+<sup>2</sup> Der Kanton vergütet der Gemeinde des Unterstützungswohnsitzes die Hälfte
+
+<sup>3</sup>
+
+### § 39a Kosten der Rechtsmittelverfahren und der unentgeltlichen <a id="art-39a"></a>
+
+der angefallenen Kosten.
+
+## Rechtspflege
+
+<sup>1</sup> Das Einspracheverfahren ist kostenlos.
+
+### 4
+
+#### § 35 Im Bereich der Unterstützungen für stationäre Drogentherapien <a id="art-35"></a>
+
+<sup>2</sup> Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Ver-
+
+<sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Unterstützungen für stationäre waltungsverfahrensgesetzes vom 13. Juni 1988 kostenlos. Drogentherapien und trägt die damit zusammenhängenden Kosten. Vorbehalten
+
+<sup>3</sup> Die Kosten der unentgeltlichen Rechtspflege gehen bleibt Absatz 2. a. für das Einspracheverfahren zu Lasten der Gemeinde,
+
+<sup>2</sup> Die Gemeinde des Unterstützungswohnsitzes vergütet dem Kanton einen b. für das Beschwerdeverfahren zu Lasten des Kantons. Viertel seiner Kosten für die Unterstützungen für eine stationäre Drogentherapie.
+
+#### § 36 Im Bereich der Jugendhilfe <sup>1</sup> <sup>Fassung vom 5. Juni 2003 (GS 34.1130), in Kraft seit 1. August 2003.</sup> <a id="art-36"></a>
+
+<sup>2</sup> <sup>Fassung vom 5. Juni 2003 (GS 34.1130), in Kraft seit 1. August 2003.</sup>
+
+Ergänzung vom 10. Juni 2004 (GS 35.304), in Kraft seit 1. Januar 2005.
+
+Fassung vom 23. Juni 2005 (GS 35.688), in Kraft seit 1. Januar 2006. <sup>GS 29.677, SGS 175</sup>
+
+80 - 1.1.2008 13 14
+
+kenversicherung wird wie folgt geändert: ...<sup>1</sup>
+
+#### § 40 Rückzahlung <a id="art-40"></a>
+
+<sup>1</sup> Unrechtmässig bezogene Leistungen sind zurückzuzahlen. In Fällen grosser Härte ist die Rückzahlungsforderung auf Gesuch hin ganz oder teilweise zu
+
+### 2 3
 
 #### § 46 Änderung des Gesundheitsgesetzes <a id="art-46"></a>
 
-<sup>5</sup> <sup>6</sup> Das Gesundheitsgesetz vom 10. Dezember 1973 wird wie folgt geändert: ...
+erlassen. Das Gesundheitsgesetz vom 10. Dezember 1973 wird wie folgt geändert: ...
 
-#### § 51 Inkrafttreten <a id="art-51"></a>
-
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes . Er kann ein
-
-### 13
+<sup>2</sup> Die Rückzahlungsforderung verjährt innert eines Jahres seit Bekanntwerden ihres Grundes, spätestens jedoch nach fünf Jahren seit Ausrichtung der Leistung.
 
 #### § 47 Änderung des Jugendstrafrechtspflegegesetzes <a id="art-47"></a>
 
-gestaffeltes Inkrafttreten vorsehen. Das Gesetz vom 1. Dezember 1980 über die Jugendstrafrechtspflege wird wie
+<sup>3</sup> Rückzahlungsforderungen, die aufgrund einer strafbaren Handlung bestehen,
 
-<sup>7</sup>
-
-folgt geändert: ...<sup>8</sup>
-
-#### § 52 Evaluation der Bestimmungen über die Eingliederung unterstützungsberechtigter Personen <a id="art-52"></a>
+<sup>4</sup> Das Gesetz vom 1. Dezember 1980 über die Jugendstrafrechtspflege wird wie verjähren nach Massgabe des Strafrechts, sofern dieses eine längere Verjähfolgt geändert: ...<sup>5</sup> rungsfrist vorsieht.
 
 #### § 48 Änderung des Gemeindegesetzes <a id="art-48"></a>
 
-<sup>9</sup> Das Gesetz vom 28. Mai 1970 über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...<sup>10</sup>
+#### § 41 Beiträge an private Sozialinstitutionen <a id="art-41"></a>
 
-<sup>1</sup> <sup>GS 25.427, SGS 331</sup>
+<sup>6</sup> Das Gesetz vom 28. Mai 1970 über die Organisation und die Verwaltung der Die Gemeinden können privaten Sozialinstitutionen Beiträge ausrichten. Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...<sup>7</sup>
 
-<sup>2</sup> <sup>GS 34.156</sup>
+#### § 42 Aufsicht, Fortbildung und Missbrauchsbekämpfung <a id="art-42"></a>
 
-<sup>3</sup> <sup>GS 20.352, SGS 855</sup>
+#### § 49 Änderung des Steuer- und Finanzgesetzes <a id="art-49"></a>
 
-| 1 | GS 31.882, SGS 831 | 4 | GS 23.164, SGS 852 |
-|---|---|---|---|
-| 2 | GS 34.154 | 5 | GS 23.183, SGS 852.1 |
-| 3 | GS 32.474, SGS 362 | 6 | GS 25.568, SGS 851 |
-| 4 | GS 34.154 | 7 | GS 25.829, SGS 851.1 |
-| 5 | GS 25.379, SGS 901 | 8 | GS 28.514, SGS 851.2 |
-| 6 | GS 34.154 | 9 | GS 32.822, SGS 837.11 |
-| 7 | GS 27.672, SGS 242 | 10 GS 25.130, SGS 833 |
-| 8 | GS 34.155 | 11 GS 26.187, SGS 930 |
-| GS 24.293, SGS 180 | 12 GS 27.476, SGS 334 |
-| 10 GS 34.155 | 13 Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt. |
+<sup>1</sup> Der Kanton überprüft die Gemeinden hinsichtlich des ordnungsgemässen und
 
-78 - 1.1.2007 15
+<sup>8</sup> Das Gesetz vom 7. Februar 1974 über die Staats- und Gemeindesteuern und angemessenen Vollzugs dieses Gesetzes und trifft gegebenenfalls die notwendiden Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...<sup>9</sup> gen Massnahmen.
 
-Die §§ 16 - 19 und 34 gelten nur während 7 Jahren seit In-Kraft-Treten der
+<sup>2</sup> Er sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem
 
-<sup>1</sup> <sup>2</sup> Änderung vom 22. Juni 2006 .
+#### § 50 Aufhebung bisherigen Rechts <a id="art-50"></a>
+
+Vollzug dieses Gesetzes betraut sind. Es werden aufgehoben:
+
+<sup>3</sup> Kanton und Gemeinden bekämpfen den Missbrauch von Sozialhilfe.
+
+<sup>10</sup>
+
+- a. das Gesetz vom 24. September 1951 über die Kinder- und Erziehungsheime;
+
+#### § 43 Statistik <a id="art-43"></a>
+
+<sup>11</sup>
+
+- b. das Gesetz vom 29. April 1965 betreffend das Fürsorgewesen für Alkohol-
+
+<sup>1</sup> Der Kanton erhebt für die Überprüfung seiner Sozialpolitik statistische Daten gefährdete; aus dem Bereich der Sozialhilfe.
+
+<sup>12</sup>
+
+- c. das Dekret vom 27. September 1965 über das Fürsorgewesen für Alkohol-
+
+<sup>2</sup> Die Stellen des Kantons und der Gemeinden sind zur Datenbekanntgabe gefährdete; verpflichtet.
+
+<sup>13</sup>
+
+- d. das Fürsorgegesetz vom 6. Mai 1974 ;
+
+<sup>14</sup>
+
+- e. das Fürsorgedekret vom 17. April 1975 ;
+
+<sup>15</sup>
+
+- f. die Verordnung von 17. Oktober 1983 über die Bevorschussung von Ali-
+
+## K. Schlussbestimmungen
+
+menten;
+
+### § 44 Änderung des Einführungsgesetzes zur AHV und IV <a id="art-44"></a>
+
+<sup>1</sup> <sup>GS 34.154</sup>
+
+<sup>1</sup>
+
+| Das Einführungsgesetz vom 22. September 1994 zu den Bundesgesetzen über | 2 | GS 25.379, SGS 901 |
+|---|---|---|
+| 3 | GS 34.154 |
+
+die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG
+
+<sup>4</sup> <sup>GS 27.672, SGS 242</sup> AHVG/IVG - BL) wird wie folgt geändert: ...<sup>2</sup>
+
+<sup>5</sup> <sup>GS 34.155</sup>
+
+<sup>6</sup> <sup>GS 24.293, SGS 180</sup>
+
+<sup>7</sup> <sup>GS 34.155</sup>
+
+### 2
+
+#### § 45 Änderung des Einführungsgesetzes zur Krankenversicherung <sup>8</sup> <sup>GS 25.427, SGS 331</sup> <a id="art-45"></a>
+
+<sup>9</sup> <sup>GS 34.156</sup>
+
+<sup>3</sup> Das Einführungsgesetz vom 25. März 1996 zum Bundesgesetz über die Kran-
+
+<sup>10</sup> <sup>GS 20.352, SGS 855</sup>
+
+<sup>11</sup> <sup>GS 23.164, SGS 852</sup>
+
+<sup>12</sup> <sup>GS 23.183, SGS 852.1</sup>
+
+| 1 | GS 31.882, SGS 831 | 13 GS 25.568, SGS 851 |
+|---|---|---|
+| GS 34.154 | 14 GS 25.829, SGS 851.1 |
+| GS 32.474, SGS 362 | 15 GS 28.514, SGS 851.2 |
+
+80 - 1.1.2008 15
+
+g. die Verordnung vom 27. Mai 1997 über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
+
+h. §13 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973 zur AHV und IV,
+
+<sup>3</sup> i. § 16a Absatz 4 des Spitalgesetzes vom 24. Juni 1976 ;
+
+<sup>4</sup> k. § 22 Satz 2 des Gesetzes vom 7. Januar 1980 über die Erbschafts- und die Schenkungssteuer.
+
+### 5
+
+#### § 51 Inkrafttreten <a id="art-51"></a>
+
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes . Er kann ein gestaffeltes Inkrafttreten vorsehen.
+
+#### § 52 Evaluation der Bestimmungen über die Eingliederung unterstützungsberechtigter Personen <a id="art-52"></a>
+
+<sup>1</sup> Die §§ 16 - 19 und 34 gelten nur während 7 Jahren seit In-Kraft-Treten der
+
+<sup>6</sup> <sup>7</sup> Änderung vom 22. Juni 2006 .
 
 <sup>2</sup> Der Kanton prüft während der Geltungsdauer die Wirksamkeit dieser Bestimmungen.
 
-<sup>3</sup> Der Regierungsrat regelt die Methode der Wirksamkeitsprüfung und legt die Indikatoren der Zielerreichung fest.<sup>3</sup>
+<sup>3</sup> Der Regierungsrat regelt die Methode der Wirksamkeitsprüfung und legt die Indikatoren der Zielerreichung fest.<sup>8</sup>
 
-<sup>1</sup> <sup>In Kraft seit 1. Januar 2007.</sup>
+<sup>1</sup> <sup>GS 32.822, SGS 837.11</sup>
+
+<sup>2</sup> <sup>GS 25.130, SGS 833</sup>
+
+<sup>3</sup> <sup>GS 26.187, SGS 930</sup>
+
+<sup>4</sup> <sup>GS 27.476, SGS 334</sup>
+
+<sup>5</sup> <sup>Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.</sup>
+
+<sup>6</sup> <sup>In Kraft seit 1. Januar 2007.</sup>
 
 Fassung vom 22. Juni 2006 (GS 35.969), in Kraft seit 1. Januar 2007.
 
 Ergänzung vom 22. Juni 2006 (GS 35.969), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007
+80 - 1.1.2008

@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [813](813%20Gesetz%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 1989-01-01 | 1989-01-01 |
+| [814](814%20Gesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schwarzarbeit%20%28GSA%29.md) | Gesetz über die Bekämpfung der Schwarzarbeit | GSA | 2008-01-01 | 2008-01-01 |
 | [814.11](814.11%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schwarzarbeit%20%28VSA%29.md) | Verordnung über die Bekämpfung der Schwarzarbeit | VSA | 2004-02-01 | 2004-02-01 |
 | [815.11](815.11%20Verordnung%20%C3%BCber%20die%20flankierenden%20Massnahmen%20im%20Arbeitsmarkt%20%28FLAMAV%29.md) | Verordnung über die flankierenden Massnahmen im Arbeitsmarkt | FLAMAV | 2004-02-01 | 2004-02-01 |

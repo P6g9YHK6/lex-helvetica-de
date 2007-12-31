@@ -15,7 +15,7 @@
 | [170.31](170.31%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gerichte%20%28Geb%C3%BChrentarif%2C%20GebT%29.md) | Verordnung über die Gebühren der Gerichte | Gebührentarif, GebT | 2004-07-01 | 2007-07-01 |
 | [170.4](170.4%20Verordnung%20%C3%BCber%20das%20Verfahren%20im%20Bereich%20des%20Konsumentenschutzes.md) | Verordnung über das Verfahren im Bereich des Konsumentenschutzes |  | 1984-03-01 | 1984-03-01 |
 | [175](175%20Verwaltungsverfahrensgesetz%20Basel-Landschaft%20%28VwVG%20BL%29.md) | Verwaltungsverfahrensgesetz Basel-Landschaft | VwVG BL | 2005-01-01 | 2007-08-01 |
-| [175.11](175.11%20Verordnung%20zum%20Verwaltungsverfahrensgesetz%20Basel-Landschaft%20%28Vo%20VwVG%20BL%29.md) | Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft | Vo VwVG BL | 2005-01-01 | 2006-10-01 |
+| [175.11](175.11%20Verordnung%20zum%20Verwaltungsverfahrensgesetz%20Basel-Landschaft%20%28Vo%20VwVG%20BL%29.md) | Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft | Vo VwVG BL | 2005-01-01 | 2008-01-01 |
 | [178](178%20Anwaltsgesetz%20Basel-Landschaft.md) | Anwaltsgesetz Basel-Landschaft |  | 2003-01-01 | 2003-01-01 |
 | [178.11](178.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Anwaltsgesetz.md) | Verordnung über die Gebühren zum Anwaltsgesetz |  | 2002-11-07 | 2002-11-07 |
 | [178.111](178.111%20Reglement%20%C3%BCber%20die%20Anwaltspr%C3%BCfung%20und%20die%20Erteilung%20des%20Anwaltspatentes%20%28Anwaltspr%C3%BCfungsreglement%29.md) | Reglement über die Anwaltsprüfung und die Erteilung des Anwaltspatentes | Anwaltsprüfungsreglement | 2003-01-01 | 2007-10-01 |
