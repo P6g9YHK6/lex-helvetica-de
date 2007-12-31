@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [194.1](194.1%20Bundesgesetz%20%C3%BCber%20die%20Pflege%20des%20schweizerischen%20Erscheinungsbildes%20im%20Ausland.md) | Bundesgesetz vom 24. März 2000 über die Pflege des schweizerischen Erscheinungsbildes im Ausland |  | 2000-11-15 | 2007-01-01 ([AS 2006 5599](https://fedlex.data.admin.ch/eli/oc/2006/826)) |
-| [194.2](194.2%20Bundesgesetz%20zur%20F%C3%B6rderung%20der%20Information%20%C3%BCber%20den%20Unternehmensstandort%20Schweiz%20%282005%29.md) | Bundesgesetz vom 16. Dezember 2005 zur Förderung der Information über den Unternehmensstandort Schweiz |  | 2006-03-01 | 2006-03-01 ([AS 2006 1273](https://fedlex.data.admin.ch/eli/oc/2006/226)) |
+| [194.2](194.2%20Bundesgesetz%20zur%20F%C3%B6rderung%20der%20Information%20%C3%BCber%20den%20Unternehmensstandort%20Schweiz.md) | Bundesgesetz vom 5. Oktober 2007 zur Förderung der Information über den Unternehmensstandort Schweiz |  | 2008-01-01 | 2008-01-01 ([AS 2008 303](https://fedlex.data.admin.ch/eli/oc/2008/75)) |
