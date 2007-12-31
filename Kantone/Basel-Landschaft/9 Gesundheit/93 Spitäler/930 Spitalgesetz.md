@@ -3,14 +3,22 @@ canton: "BL"
 nr: "930"
 title: "Spitalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/930"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2011-11-17"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-1
+| Erlasstitel | Spitalgesetz |
+|---|---|
+| SGS-Nr. | 930 |
+| GS-Nr. | 26.187 |
+| Erlass-Datum | 24. Juni 1976 |
+| In Kraft seit | 1. Januar 1977 |
+| Inkrafttreten der letzten Änderung | 1. Januar 2008 |
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft 1
 
 # Spitalgesetz[^spitalgesetz1-1]
 
@@ -36,7 +44,7 @@ Der Kanton ermöglicht die Behandlung und Pflege seiner Einwohnerinnen und Einwo
 
 a. Bau und Betrieb kantonaler Spitäler, Kliniken, Heime und Institute;
 
-b. ...[^art_2-1]
+...[^art_2-1] b.
 
 c.[^art_2-2] Abschluss von Verträgen mit anderen Kantonen, mit Spitälern, Kliniken, Heimen, Instituten und Anstalten der Gesundheitsvor- und -fürsorge, der Eingliederung und Rehabilitierung über Patientenaufnahme, medizinische Dienste und über Beitragsleistungen sowie von Verträgen über Schulen für Berufe im Gesundheitswesen;
 
@@ -44,7 +52,7 @@ d. Schaffung und Betrieb von Ausbildungsstätten für Berufe im Gesundheitswesen
 
 <sup>2</sup> Er kann Beiträge leisten an Grundlagenbeschaffung, Lehre und Forschung auf dem Gebiet der Gesundheitsvor- und -fürsorge.
 
-<sup>3</sup> Er beteiligt sich an der Regionalen Spitalplanung. Der Regierungsrat beschliesst die nach dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung in Art. 39 geforderte bedarfsgerechte Spitalplanung und die Spitalliste.[^art_2-3]
+<sup>3</sup> Er beteiligt sich an der Regionalen Spitalplanung. Der Regierungsrat beschliesst die nach dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung in Art. 39 geforderte bedarfsgerechte Spitalplanung und die Spitalliste.[^art_2-3] 2
 
 [^art_2-1]: Aufgehoben am 20. Oktober 2005 (GS 35.840), mit Wirkung ab 1. Januar 2006.
 [^art_2-2]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
@@ -102,7 +110,7 @@ In den Kantonsspitälern und den Kantonalen Psychiatrischen Diensten wird klinis
 
 <sup>1</sup> Die Betriebskosten werden gedeckt durch: 3
 
-Patienten und/oder deren Garanten;
+a. Patienten und/oder deren Garanten;
 
 b. den Kanton;
 
@@ -140,15 +148,55 @@ Die Führungsstruktur der einzelnen Kantonsspitäler und der Kantonalen Psychiat
 
 ### § 10[^art_10-1] Ärztinnen und Ärzte <a id="art-10"></a>
 
-<sup>1</sup> Als Chefärztinnen bzw. Chefärzte, Chefarzt-Stellvertreterinnen bzw. Chefarzt- Stellvertreter und leitende Ärztinnen bzw. leitende Ärzte werden in der Regel Ärztinnen bzw. Ärzte mit eidgenössischem Diplom angestellt. Privatärztliche Leistungen an den kantonalen Krankenanstalten und Instituten sind als Nebentätigkeit gestattet.
+<sup>1</sup> Als Chefärztinnen oder Chefärzte und Leitende Ärztinnen oder Leitende Ärzte werden in der Regel Ärztinnen oder Ärzte mit eidgenössischem Diplom angestellt.[^art_10-2]
 
-<sup>2</sup> Aufgaben, Verantwortung und Kompetenzen sowie der Umfang der privatärztli- 4
-
-chen Tätigkeit und deren Abgeltung werden vertraglich durch den Regierungsrat geregelt.
+<sup>2</sup> …[^art_10-3]
 
 <sup>3</sup> Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte müssen in der Regel das eidgenössische Diplom besitzen.
 
 [^art_10-1]: Fassung vom 25. September 1997 (GS 32.1029), in Kraft seit 1. April 1998.
+[^art_10-2]: Fassung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
+[^art_10-3]: Aufgehoben am 12. Dezember 2007 (GS 36.530), mit Wirkung ab 1. Januar 2008.
+
+### § 10a[^art_10a-1] Privatärztliche Leistungserbringung <a id="art-10a"></a>
+
+<sup>1</sup> Die Anstellungsbehörde kann Chefärztinnen und Chefärzten sowie Leitenden Ärztinnen und Leitenden Ärzten die privatärztliche Leistungserbringung als vergütungsberechtigte Nebentätigkeit gestatten.
+
+<sup>2</sup> Die vergütungsberechtigte Nebentätigkeit wird im Arbeitsvertrag vereinbart.
+
+<sup>3</sup> Die vergütungsberechtigte Nebentätigkeit wird im Namen der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste erbracht und von diesen abgerechnet.
+
+<sup>4</sup> Die Einnahmen aus der privatärztlichen Leistungerbringung werden wie folgt verwendet:
+
+a. zur Mitfinanzierung der Betriebskosten der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste;
+
+b. zur Finanzierung der vergütungsberechtigten Nebentätigkeit der Chefärztinnen und Chefärzte sowie der Leitenden Ärztinnen und Leitenden Ärzte;
+
+c. zur Speisung der Kaderarztfonds der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste.
+
+[^art_10a-1]: Ergänzung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
+
+### § 10b[^art_10b-1] Kaderarztfonds <a id="art-10b"></a>
+
+<sup>1</sup> Die Kantonsspitäler und die Kantonalen Psychiatrischen Dienste führen Kaderarztfonds.
+
+<sup>2</sup> Die Kaderarztfonds sind zweckbestimmt und dienen
+
+a. zur Finanzierung der fachlichen Fort- und Weiterbildung der Chefärztinnen und Chefärzte und der Leitenden Ärztinnen und Leitenden Ärzte sowie der fachlichen Fort- und Weiterbildung der übrigen ärztlichen Mitarbeiterinnen und Mitarbeiter;
+
+b. zur Finanzierung von besonderen Leistungen von Ärztinnen und Ärzten sowie Psychologinnen und Psychologen;
+
+c. zur Finanzierung von Personalanlässen der Kliniken, Abteilungen, Institute und Dienste.
+
+<sup>3</sup> Die Chefärztinnen und Chefärzte entscheiden über die Verwendung der Mittel.
+
+<sup>4</sup> Bei Abteilungen, die von Leitenden Ärztinnen oder Leitenden Ärzten geführt werden, entscheiden die Leitenden Ärztinnen oder Leitenden Ärzte über die Verwendung der Mittel.
+
+<sup>5</sup> Die Kaderarztfonds können als Ganzes auf Stufe Kantonsspitäler oder Kantonale Psychiatrische Dienste oder einzeln auf Stufe Klinik, Abteilung, Institut oder Dienst geführt werden.
+
+<sup>6</sup> Der Regierungsrat regelt die Bewirtschaftung der Fonds. 5
+
+[^art_10b-1]: Ergänzung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
 
 ## III. Patienten
 
@@ -186,13 +234,13 @@ bis
 
 ### § 15a[^art_15a-1] Trägerschaft <a id="art-15a"></a>
 
-<sup>1</sup> Die kinder- und jugendmedizinische Spitalversorgung wird vom Universitäts- Kinderspital beider Basel wahrgenommen. 5
+<sup>1</sup> Die kinder- und jugendmedizinische Spitalversorgung wird vom Universitäts- Kinderspital beider Basel wahrgenommen.
 
-Das Universitäts-Kinderspital beider Basel ist eine von den Kantonen Basel- Stadt und Basel-Landschaft getragene öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und dem Recht auf Selbstverwaltung. Es hat Sitz in Liestal.
+<sup>2</sup> Das Universitäts-Kinderspital beider Basel ist eine von den Kantonen Basel- Stadt und Basel-Landschaft getragene öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und dem Recht auf Selbstverwaltung. Es hat Sitz in Liestal.
 
-<sup>3</sup> Durch Staatsvertrag können weitere Kantone an der Trägerschaft des Universitäts-Kinderspitals beteiligt werden.
+<sup>3</sup> Durch Staatsvertrag können weitere Kantone an der Trägerschaft des Universitäts-Kinderspitals beteiligt werden. 6
 
-<sup>4</sup> Die Regierungen der Trägerkantone führen gemeinsam die Aufsicht über das Universitäts-Kinderspital.[^art_15a-2]
+Die Regierungen der Trägerkantone führen gemeinsam die Aufsicht über das Universitäts-Kinderspital.[^art_15a-2]
 
 <sup>5</sup> Das verfassungsmässige Oberaufsichtsrecht der Parlamente der Trägerkantone bleibt gewährleistet.[^art_15a-3]
 
@@ -226,15 +274,15 @@ Das Universitäts-Kinderspital beider Basel ist eine von den Kantonen Basel- Sta
 
 ### § 15d[^art_15d-1] Staatsvertrag <a id="art-15d"></a>
 
-Das Nähere bestimmt ein Staatsvertrag (Kinderspitalvertrag). Dieser regelt insbesondere: 6
+Das Nähere bestimmt ein Staatsvertrag (Kinderspitalvertrag). Dieser regelt insbesondere:
 
-Die Finanzierungs- und Tarifgrundsätze;
+a. Die Finanzierungs- und Tarifgrundsätze;
 
 b. Die Modalitäten von Leistungsauftrag, Globalbeiträgen, Controlling und Berichtswesen;
 
 c. die Rechnungsrevision;
 
-d. die Nutzung von staatlichen Liegenschaften durch das Universitäts-Kinderspital;
+d. die Nutzung von staatlichen Liegenschaften durch das Universitäts-Kinderspital; 7
 
 e. die Grundzüge der Spitalorganisation, einschliesslich der öffentlich-rechtlichen Arbeitsverhältnisse für das Personal;
 
@@ -270,9 +318,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Be-
 
 ### § 18 Ergänzung und Änderung bisherigen Rechts <a id="art-18"></a>
 
-<sup>1</sup> Das Gesetz vom 10. Dezember 1973 über das Gesundheitswesen wird wie folgt 7
-
-ergänzt: ...[^art_18-1]
+<sup>1</sup> Das Gesetz vom 10. Dezember 1973 über das Gesundheitswesen wird wie folgt ergänzt: ...[^art_18-1]
 
 <sup>2</sup> Im Gesetz vom 12. Dezember 1955 über den gesundheitlichen Dienst in den Schulen lautet § 6 Absatz 1 neu: ...[^art_18-2]
 
@@ -281,7 +327,15 @@ ergänzt: ...[^art_18-1]
 
 ### § 19 Verhältnis zu anderen Erlassen <a id="art-19"></a>
 
-Wird in anderen Erlassen auf Bestimmungen hingewiesen, welche durch dieses Gesetz aufgehoben werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
+Wird in anderen Erlassen auf Bestimmungen hingewiesen, welche durch dieses 8
+
+Gesetz aufgehoben werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
+
+### § 19a[^art_19a-1] Übergangsbestimmung zur Änderung vom 12. Dezember 2007 <a id="art-19a"></a>
+
+Die bisherigen vertraglichen Regelungen mit den Chefärztinnen und Chefärzten sowie den Leitenden Ärztinnen und Leitenden Ärzten betreffend Aufgaben, Verantwortung und Kompetenzen sowie betreffend den Umfang der privatärztlichen Tätigkeit und deren Abgeltung treten mit dem Inkrafttreten dieser Änderung ausser Kraft.
+
+[^art_19a-1]: Ergänzung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
 
 ### § 20 Inkrafttreten <a id="art-20"></a>
 
