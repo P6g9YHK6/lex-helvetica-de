@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [420](420%20Bibliotheksgesetz.md) | Bibliotheksgesetz |  | 2008-01-01 | 2008-01-01 ([LU 2007-65](https://srl.lu.ch/api/de/change_documents/file_dictionaries/839/pdf_file)) |
+| [421](421%20Verordnung%20%C3%BCber%20das%20kantonale%20Bibliotheksangebot.md) | Verordnung über das kantonale Bibliotheksangebot |  | 2008-01-01 | 2008-01-01 ([LU 2007-76](https://srl.lu.ch/api/de/change_documents/file_dictionaries/850/pdf_file)) |
