@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [645.1](645.1%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Tierschutz%20%5B1%5D%20%28VTs%29.md) | Vollzugsverordnung zur Bundesgesetzgebung über den Tierschutz [1] | VTs | 1996-03-01 | 1996-03-01 |
+| [645.1](645.1%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Tierschutz%20%5B1%5D%20%28VTs%29.md) | Vollzugsverordnung zur Bundesgesetzgebung über den Tierschutz [1] | VTs | 1996-03-01 | 2008-01-01 |

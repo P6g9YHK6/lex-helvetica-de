@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,3 @@
 | [314.114](314.114%20Geb%C3%BChrentarif%20Herstellungskontrolle%20der%20Interkantonalen%20Kontrollstelle%20f%C3%BCr%20Heilmittel%20%28IKS%29%E2%80%A6.md) | Gebührentarif Herstellungskontrolle der Interkantonalen Kontrollstelle für Heilmittel (IKS) für Inspektionen auf Verlangen eines Kantons |  | 1978-01-01 | 1978-01-01 |
 | [314.3](314.3%20Heilmittelverordnung.md) | Heilmittelverordnung |  | 1996-07-01 | 1996-07-01 |
 | [314.5](314.5%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel%20%28VBetmG%29.md) | Vollzugsverordnung zur Bundesgesetzgebung über die Betäubungsmittel | VBetmG | 1996-01-15 | 1996-01-15 |
-| [314.7](314.7%20Vollzugsverordnung%20zu%20den%20eidgen%C3%B6ssischen%20Vorschriften%20%C3%BCber%20den%20Verkehr%20mit%20Giften.md) | Vollzugsverordnung zu den eidgenössischen Vorschriften über den Verkehr mit Giften |  | 1997-07-01 | 1997-07-01 |
