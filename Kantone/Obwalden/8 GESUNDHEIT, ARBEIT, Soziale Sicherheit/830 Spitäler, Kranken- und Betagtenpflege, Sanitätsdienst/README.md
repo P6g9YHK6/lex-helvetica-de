@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [830.611](830.611%20Taxordnung%20des%20Kantonsspitals%20--%20830.113.md) | Taxordnung des Kantonsspitals --> 830.113 |  | 2005-07-01 | 2005-07-01 |
 | [830.612](830.612%20Tarif%20des%20Kantonsspitals%20f%C3%BCr%20den%20Rettungsdienst%20--%20830.114.md) | Tarif des Kantonsspitals für den Rettungsdienst --> 830.114 |  | 2005-09-01 | 2005-09-01 |
 | [830.711](830.711%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Personen%20in%20wirtschaftlicher%20Notlage%20--%20830.115%20%281999%29.md) | Reglement über den Fonds für Personen in wirtschaftlicher Notlage --> 830.115 |  | 1999-01-01 | 2007-06-01 |
+| [831.111](831.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beitr%C3%A4ge%20des%20Kantons%20an%20die%20Organisationen%20der%20Hilfe%20und%20Pflege%E2%80%A6.md) | Ausführungsbestimmungen über die Beiträge des Kantons an die Organisationen der Hilfe und Pflege zu Hause --> 830.711 |  | 2008-01-01 | 2008-01-01 |
