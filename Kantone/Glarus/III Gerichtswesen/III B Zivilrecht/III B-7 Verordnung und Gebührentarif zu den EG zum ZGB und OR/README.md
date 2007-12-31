@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [III B/7/1](III%20B-7-1%20Verordnung%20mit%20Geb%C3%BChrentarif%20zum%20Schweizerischen%20Zivilgesetzbuch%E2%80%A6%20%28Geb%C3%BChrentarif%20ZGB%2C%20GebT%20ZGB%29.md) | Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht | Gebührentarif ZGB, GebT ZGB | 2006-05-07 | 2006-05-07 |
+| [III B/7/1](III%20B-7-1%20Verordnung%20mit%20Geb%C3%BChrentarif%20zum%20Schweizerischen%20Zivilgesetzbuch%E2%80%A6%20%28Geb%C3%BChrentarif%20ZGB%2C%20GebT%20ZGB%29.md) | Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht | Gebührentarif ZGB, GebT ZGB | 2006-05-07 | 2008-01-01 |
