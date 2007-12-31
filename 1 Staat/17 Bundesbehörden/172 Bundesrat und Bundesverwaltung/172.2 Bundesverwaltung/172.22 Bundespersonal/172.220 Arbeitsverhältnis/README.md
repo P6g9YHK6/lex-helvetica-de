@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [172.220.111.71](172.220.111.71%20Verordnung%20des%20EFD%20%C3%BCber%20das%20Unterhaltsreinigungspersonal%20%28Unterhaltsreinigungspersonalverordnung%E2%80%A6.md) | Verordnung des EFD vom 22. Mai 2002 über das Unterhaltsreinigungspersonal (Unterhaltsreinigungspersonalverordnung EFD) |  | 2002-07-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [172.220.111.8](172.220.111.8%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20einer%20einmaligen%20Zulage%202002%20f%C3%BCr%20das%20Personal%20der%20Bundesverwaltung%20%282001%29.md) | Verordnung vom 7. Dezember 2001 über die Ausrichtung einer einmaligen Zulage 2002 für das Personal der Bundesverwaltung |  | 2002-01-01 | 2002-01-01 ([AS 2002 58](https://fedlex.data.admin.ch/eli/oc/2002/11)) |
 | [172.220.111.8](172.220.111.8%20Verordnung%20%C3%BCber%20eine%20Lohnzulage%20f%C3%BCr%20das%20Bundespersonal%20im%20Jahr%202007%20%282004%29.md) | Verordnung vom 10. Dezember 2004 über eine Lohnzulage für das Bundespersonal im Jahr 2007 |  | 2005-01-01 | 2007-01-01 ([AS 2006 5625](https://fedlex.data.admin.ch/eli/oc/2006/830)) |
+| [172.220.111.8](172.220.111.8%20Verordnung%20%C3%BCber%20eine%20versicherte%20Lohnzulage%20f%C3%BCr%20das%20Bundespersonal%20im%20Jahr%202008.md) | Verordnung vom 7. Dezember 2007 über eine versicherte Lohnzulage für das Bundespersonal im Jahr 2008 |  | 2008-01-01 | 2008-01-01 ([AS 2007 7017](https://fedlex.data.admin.ch/eli/oc/2007/908)) |
 | [172.220.111.82](172.220.111.82%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20eine%20Lohnzulage%20f%C3%BCr%20das%20Personal%20des%20ETH-Bereichs%20im%20Jahr%202007%20%282006%29.md) | Verordnung des ETH-Rates vom 14. Dezember 2006 über eine Lohnzulage für das Personal des ETH-Bereichs im Jahr 2007 |  | 2007-01-01 | 2007-01-01 ([AS 2007 463](https://fedlex.data.admin.ch/eli/oc/2007/94)) |
 | [172.220.111.82](172.220.111.82%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20einer%20einmaligen%20Zulage%202002%20f%C3%BCr%20das%20Personal%20des%20ETH-Bereichs.md) | Verordnung vom 24. Januar 2002 über die Ausrichtung einer einmaligen Zulage 2002 für das Personal des ETH-Bereichs |  | 2002-03-01 | 2002-03-01 ([AS 2002 361](https://fedlex.data.admin.ch/eli/oc/2002/80)) |
 | [172.220.111.9](172.220.111.9%20Verordnung%20%C3%BCber%20das%20Personal%20f%C3%BCr%20die%20Friedensf%C3%B6rderung%2C%20die%20St%C3%A4rkung%20der%20Menschenrechte%E2%80%A6%20%28PVFMH%29.md) | Verordnung vom 2. Dezember 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH) | PVFMH | 2006-01-01 | 2006-01-01 ([AS 2005 5607](https://fedlex.data.admin.ch/eli/oc/2005/764)) |
