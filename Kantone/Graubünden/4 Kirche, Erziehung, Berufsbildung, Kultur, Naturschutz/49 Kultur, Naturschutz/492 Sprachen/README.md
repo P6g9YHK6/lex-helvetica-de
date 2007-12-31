@@ -1,4 +1,4 @@
-# 📂 GR 543: Berufliche Vorsorge
+# 📂 GR 492: Sprachen
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [543.100](543.100%20Gesetz%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Gesetz über die berufliche Vorsorge |  | 2005-01-01 | 2007-01-01 |
+| [492.110](492.110%20Sprachenverordnung%20des%20Kantons%20Graub%C3%BCnden%20%28SpV%29.md) | Sprachenverordnung des Kantons Graubünden | SpV | 2008-01-01 | 2008-01-01 |
