@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [841.712](841.712%20Verordnung%20betreffend%20%C3%9Cbergangsrecht%20zum%20Bundesgesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters%E2%80%A6%20%28VO%20ELG%29%20%282008%29.md) | Verordnung betreffend Übergangsrecht zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung | VO ELG | 2008-01-01 | 2008-01-01 |
 | [841.714](841.714%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%E2%80%A6%20%28ELKV%29.md) | Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen | ELKV | 2008-01-01 | 2008-01-01 |
 | [841.8](841.8%20Kantonsratsbeschluss%20betreffend%20Abgabe%20des%20Verbundabonnements%20%C2%ABZuger%20Pass%C2%BB%20an%20IV-Bez%C3%BCgerinnen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Abgabe des Verbundabonnements «Zuger Pass» an IV-Bezügerinnen und -Bezüger sowie an blinde und sehbehinderte Personen |  | 2000-12-09 | 2000-12-09 ([ZG 26/197](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1078/pdf_file)) |
+| [841.714-A1](841.714-A1%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%E2%80%A6%20%28%C2%A7%2019%20Abs.%201%2C%20ELKV%29.md) | Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (Anhang: Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (§ 19 Abs. 1) | ELKV | 2008-01-01 | 2008-01-01 ([ZG 29/193](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/435/pdf_file)) |
