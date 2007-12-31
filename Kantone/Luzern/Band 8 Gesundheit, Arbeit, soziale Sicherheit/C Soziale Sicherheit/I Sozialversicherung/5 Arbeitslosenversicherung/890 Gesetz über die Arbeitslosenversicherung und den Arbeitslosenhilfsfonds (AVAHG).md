@@ -4,7 +4,7 @@ nr: "890"
 title: "Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 short: "AVAHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/890"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2000-01-18"
 in_force_since: "2004-04-01"
@@ -25,13 +25,15 @@ beschliesst:
 
 I. Vollzug der Arbeitslosenversicherung
 
-1\. Organe und Aufgaben
+- 1. Organe und Aufgaben
 
 # § 1 <sup>Regierungsrat</sup> <a id="art-1"></a>
 
 Der Regierungsrat legt die Arbeitsvermittlungsregionen in einer Verordnung gemäss den Richtlinien des Bundes fest. In jeder Arbeitsvermittlungsregion besteht ein regionales Arbeitsvermittlungszentrum.
 
-## § 2 <sup>3</sup> <sup>Kantonale Behörde</sup> <a id="art-2"></a>
+## § 2 <sup>3</sup> <a id="art-2"></a>
+
+<sup>Kantonale Behörde</sup>
 
 <sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle ist die Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung <sup>4</sup>   (Bundesgesetz). Sie erfüllt die ihr durch das Bundesgesetz übertragenen Aufgaben.
 
@@ -39,7 +41,9 @@ Der Regierungsrat legt die Arbeitsvermittlungsregionen in einer Verordnung gemä
 
 <sup>3</sup> Er kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
-## § 3 <sup>5</sup> <sup>Regionale Arbeitsvermittlungszentren</sup> <a id="art-3"></a>
+## § 3 <sup>5</sup> <a id="art-3"></a>
+
+<sup>Regionale Arbeitsvermittlungszentren</sup>
 
 <sup>1</sup> Die regionalen Arbeitsvermittlungszentren (RAV) sorgen für die Wiedereingliederung der Arbeitslosen und die Besetzung offener Stellen. Sie stehen zu diesem Zweck in engem Kontakt mit der Arbeitgeberschaft.
 
@@ -83,13 +87,9 @@ Der Regierungsrat legt die Arbeitsvermittlungsregionen in einer Verordnung gemä
 
 Zusätzlich zu den in Artikel 19 des Bundesgesetzes genannten Feiertagen besteht ein Entschädigungsanspruch an folgenden Feiertagen: Karfreitag, Fronleichnam, Mariä Himmelfahrt, Allerheiligen und Stefanstag.
 
-<sup>3.</sup> Finanzierung arbeitsmarktlicher Massnahmen
+Zwischentitel <sup>9</sup>
 
-## § 8 <sup>Aufteilung auf Kanton und Gemeinden</sup> <a id="art-8"></a>
-
-<sup>1</sup> Die Bürgergemeinden tragen die Hälfte der Kosten für arbeitsmarktliche Massnahmen gemäss Artikel 72c Absatz 1 des Bundesgesetzes. Besteht keine Bürgergemeinde, trägt die Einwohnergemeinde die Kosten.
-
-<sup>2</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahrs gemäss den Erhebungen der Dienststelle Statistik <sup>8a</sup>   des Kantons Luzern auf der Grundlage des Gesetzes über die Bevölkerungsstatistik vom 23. Juni 1986 <sup>9</sup>  .
+## § 8 <sup>9</sup> <a id="art-8"></a>
 
 II. Arbeitslosenhilfsfonds
 
@@ -107,15 +107,15 @@ c.    die Integration ausgesteuerter Arbeitnehmerinnen und Arbeitnehmer zu förd
 
 <sup>3</sup> Auf Beiträge besteht kein Anspruch.
 
-## § 10 <sup>10</sup> <sup>Ausrichtung von Beiträgen</sup> <a id="art-10"></a>
+## § 10 <sup>10</sup> <a id="art-10"></a>
+
+<sup>Ausrichtung von Beiträgen</sup>
 
 Über die Ausrichtung von Beiträgen aus dem Arbeitslosenhilfsfonds entscheidet der Regierungsrat.
 
 ## § 11 <sup>Äufnung des Fonds</sup> <a id="art-11"></a>
 
-Der Arbeitslosenhilfsfonds wird geäufnet durch
-
-a.    Beiträge der Arbeitgeberschaft,
+Der Arbeitslosenhilfsfonds wird geäufnet durch a.    Beiträge der Arbeitgeberschaft,
 
 b.   Verzinsung des Fonds,
 
@@ -201,9 +201,7 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 153 und G 2000 144
 
 8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
 
-8a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 3 und 4 die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
-
-9 SRL Nr. 7a
+9 Der Zwischentitel «3. Finanzierung arbeitsmarktlicher Massnahmen» sowie § 8 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 
 10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
 
@@ -220,3 +218,4 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 153 und G 2000 144
 | Änderung | Jahrgang | Jahrgang | Änderung |
 | Seite | Seite |
 | 1. | Änderung | 19. 1. 04 | K 2004 215 | G 2004 143 | §§ 2–5, 10, 14 | geändert |
+| 2. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | Titel vor § 8, § 8 | aufgehoben |
