@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [853](853%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%E2%80%A6.md) | Vollziehungsverordnung zum Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 |  | 1957-04-01 | 1957-04-01 |
+| [853](853%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%E2%80%A6.md) | Vollziehungsverordnung zum Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 |  | 1957-04-01 | 2008-01-01 |
 | [854](854%20Normalarbeitsvertrag%20f%C3%BCr%20das%20hauswirtschaftliche%20Arbeitsverh%C3%A4ltnis.md) | Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis |  | 1990-02-01 | 1990-02-01 |
 | [854a](854a%20Normalarbeitsvertrag%20f%C3%BCr%20das%20landwirtschaftliche%20Arbeitsverh%C3%A4ltnis.md) | Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis |  | 2000-05-15 | 2007-01-01 ([LU 2006-73](https://srl.lu.ch/api/de/change_documents/file_dictionaries/958/pdf_file)) |
