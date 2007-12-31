@@ -4,71 +4,110 @@ nr: "342"
 title: "Gesetz über das Halten von Hunden"
 short: "Hundegesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/342"
-version_date: "2003-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1995-06-22"
 in_force_since: "2003-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1
+# Gesetz über das Halten von Hunden
 
-# Gesetz über das Halten von Hunden (Hundegesetz)[^preamble-1]
+(Hundegesetz)
 
-Vom 22. Juni 1995[^preamble-2]
+Vom 22.06.1995 (Stand 01.01.2008)
 
-GS 32.289
+Der Landrat des Kantons Basel-Landschaft gestützt auf § 63 Absatz 1 der Kantonsverfassung vom 17. Mai 1984[^preamble-1] beschliesst:[^preamble-2]
 
-Der Landrat des Kantons Basel-Landschaft gestützt auf § 63 Absatz 1 der Kantonsverfassung vom 17. Mai 1984[^preamble-3] beschliesst:
-
-[^preamble-1]: Fassung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
+[^preamble-1]: GS 29.276, SGS 100
 [^preamble-2]: In der Volksabstimmung vom 24. September 1995 angenommen.
-[^preamble-3]: GS 29.276, SGS 100
 
 ## § 1 Geltungsbereich <a id="art-1"></a>
 
 <sup>1</sup> Dieses Gesetz regelt die polizeilichen Belange der Hundehaltung.
 
-<sup>2</sup> Für die tierschützerischen Belange gelten die Bestimmungen der Tierschutzgesetzgebung.
+<sup>2</sup> Für die tierschützerischen Belange gelten die Bestimmungen der Tierschutzgesetzgebung, für die tierseuchenpolizeilichen Belange die der Tierseuchengesetzgebung.
 
-## § 2 Grundsatz <a id="art-2"></a>
+## § 2 Grundsätze <a id="art-2"></a>
 
-Hunde müssen so gehalten werden, dass sie die Öffentlichkeit nicht gefährden oder belästigen.
+<sup>1</sup> Hunde müssen so gehalten werden, dass sie Menschen nicht gefährden oder belästigen und Tiere nicht gefährden.
 
-## § 2a[^art_2a-1] Bewilligung <a id="art-2a"></a>
+<sup>2</sup> Hunde, die nicht unter Kontrolle gehalten werden können, sind generell an der Leine zu führen.
+
+<sup>3</sup> Wer seinen Hund einer anderen Person anvertraut, muss sich vergewissern, dass diese in der Lage ist, den Hund zu kontrollieren.
+
+<sup>4</sup> Hundehalterinnen und Hundehalter müssen für ihren Hund eine Haftpflichtversicherung abschliessen, die die Risiken der Hundehaltenden, sowie derjenigen Person, die den Hund tatsächlich beaufsichtigt, abdeckt.
+
+<sup>5</sup> Die Haftpflichtversicherung, welche die Ersatzrechte der Geschädigten abdeckt, muss mindestens bis zum Betrag von drei Millionen Franken je Unfallereignis für Personen-, Tier- und Sachschäden aufkommen.
+
+<sup>6</sup> Hundehalterinnen und Hundehalter müssen den Kot ihrer Hunde auf öffentlichem Grund und landwirtschaftlich genutztem Land aufnehmen.
+
+## § 2a Bewilligung <a id="art-2a"></a>
 
 <sup>1</sup> Das Halten potenziell gefährlicher Hunde bedarf einer Bewilligung. Diese muss vor der geplanten Anschaffung eingeholt werden.
 
 <sup>2</sup> Das Halten von Diensthunden der Polizei, des Militärs und des Grenzschutzes ist von der Bewilligungspflicht dieses Gesetzes ausgenommen.
 
-[^art_2a-1]: Ergänzung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
+## § 2b Anzahl Hunde pro Haushalt <a id="art-2b"></a>
+
+<sup>1</sup> In einem Haushalt mit einem potenziell gefährlichen Hund dürfen keine weiteren Hunde im Alter von mehr als 16 Wochen gehalten werden.
+
+<sup>2</sup> Die Bewilligungsbehörde kann nach Anhören der Gemeinde Ausnahmen gewähren, wenn sichergestellt ist, dass damit keine Gefährdung verbunden ist.
+
+## § 2c Meldestelle für Hundebisse und aggressive Hunde <a id="art-2c"></a>
+
+<sup>1</sup> Tierärztinnen und Tierärzte, Ärztinnen und Ärzte, die Polizei Basel-Landschaft, die Gemeinden, Zollorgane und Hundeausbildende sind verpflichtet, der Meldestelle Vorfälle zu melden, bei denen ein Hund:
+
+- a. Menschen oder Tiere erheblich verletzt hat;
+- b. Anzeichen eines übermässigen Aggressionsverhaltens zeigt.
+
+<sup>2</sup> Die Meldestelle nimmt ebenfalls Meldungen von geschädigten Personen und aus der Bevölkerung entgegen.
+
+<sup>3</sup> Geht eine Meldung ein, so trifft die Meldestelle die erforderlichen Abklärungen zur Feststellung
+
+- a. der Besitzverhältnisse am Hund;
+- b. der Ursache und des Verlaufs des Vorfalls;
+- c. der Wesenseigenschaften des Hundes;
+- d. der potenziellen oder tatsächlichen Gefährlichkeit des Hundes;
+- e. der Eignung der Hundehalterin oder des Hundehalters, den fraglichen Hund zu halten oder auszuführen.
+
+<sup>4</sup> Gestützt auf die Abklärungen ordnet die Kantonstierärztin oder der Kantonstierarzt die erforderlichen Massnahmen gemäss § 9 und § 9a an und teilt diese der Gemeinde mit.
+
+<sup>5</sup> Ergeben die Abklärungen, dass ein Hund potenziell oder tatsächlich gefährlich ist, kommen darüber hinaus die Bestimmungen über die potenziell gefährlichen Hunde zur Anwendung.
 
 ## § 3 Zuständigkeit <a id="art-3"></a>
 
-<sup>1</sup> Die Gemeinden sind unter Vorbehalt von Absatz 3 für den Vollzug dieses Gesetzes zuständig.[^art_3-1] Sie treffen im Einvernehmen mit dem Kantonstierarzt oder mit der Kantonstierärztin die notwendigen Massnahmen.
+<sup>1</sup> Die Gemeinden sind unter Vorbehalt von Absatz 3 für den Vollzug dieses Gesetzes zuständig. Sie treffen im Einvernehmen mit dem Kantonstierarzt oder mit der Kantonstierärztin die notwendigen Massnahmen.
 
-<sup>2</sup> Die Gemeinden erlassen ergänzende Bestimmungen über das Halten von Hunden.
+<sup>2</sup> Die Gemeinden können ergänzende Bestimmungen erlassen über
 
-<sup>3</sup> Die Bewilligungen für das Halten potenziell gefährlicher Hunde erteilt der Kan- 2
+- a. das Zutrittsrecht von Hunden in öffentlichen Gebäuden und auf öffentlichen Arealen;
+- b. die generelle Leinenpflicht wie z.B. bei Dunkelheit, an verkehrsreichen Stellen, in bestimmten Gebieten oder Arealen.
 
-ton. Der Regierungsrat bestimmt, welche Hunde als potenziell gefährlich einzustufen sind und ordnet das Bewilligungsverfahren.[^art_3-2]
+<sup>3</sup> Der Kanton erteilt die Bewilligungen für das Halten potenziell gefährlicher Hunde und betreibt die Meldestelle.
 
-[^art_3-1]: Fassung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
-[^art_3-2]: Ergänzung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
+<sup>4</sup> Der Regierungsrat bestimmt, welche Hunde als potenziell gefährlich gelten und ordnet das Bewilligungsverfahren.
 
-## § 3a[^art_3a-1] Bewilligungsvoraussetzungen <a id="art-3a"></a>
+## § 3a Bewilligungsvoraussetzungen <a id="art-3a"></a>
 
-<sup>1</sup> Die Bewilligung für das Halten potenziell gefährlicher Hunde wird erteilt, wenn a. die Hundehalterin bzw. der Hundehalter handlungsfähig ist, über einen guten Leumund verfügt, den Nachweis über ausreichende kynologische Fachkenntnisse erbringt und nicht wegen Gewaltdelikten oder Förderung der Pro-stitution vorbestraft ist; b. die Tiere aus einer Zucht stammen, die den kynologischen Ansprüchen genügt und die Anforderungen der schweizerischen Tierschutzgesetzgebung erfüllt; c. mit den Welpen bzw. Hunden vom Kanton anerkannte und durch erfahrene Kynologinnen und Kynologen geleitete Welpenspiel- und Hundeerziehungskurse besucht werden; d. eine Haftpflichtversicherung abgeschlossen worden ist, die die Risiken der Haltung eines potenziell gefährlichen Hundes einschliesst und sowohl die Haftpflicht der Hundehalterin bzw. des Hundehalters wie derjenigen Person, die den Hund tatsächlich beaufsichtigt, abdeckt.
+<sup>1</sup> Die Bewilligung für das Halten potenziell gefährlicher Hunde wird erteilt, wenn
 
-<sup>2</sup> Der Regierungsrat erlässt ergänzende Bestimmungen über die Kursanerkennung, die Versicherungssumme und den Nachweis der kynologischen Fachkenntnisse.
+- a. die Hundehalterin bzw. der Hundehalter handlungsfähig ist, einen Auszug aus dem schweizerischen Strafregister beibringt, den Nachweis über ausreichende kynologische Fachkenntnisse erbringt und nicht wegen Delikten vorbestraft ist, welche das Halten eines potenziell gefährlichen Hundes als problematisch für das Leben, die Gesundheit oder das Eigentum Dritter erscheinen lässt;
+- b. die Tiere aus einer Zucht stammen, die den kynologischen Ansprüchen genügt und die Anforderungen der schweizerischen Tierschutzgesetzgebung erfüllt;
+- c. mit den Welpen bzw. Hunden vom Kanton anerkannte und durch erfahrene Kynologinnen und Kynologen geleitete Welpenspiel- und Hundeerziehungskurse besucht werden;
+- d. eine Haftpflichtversicherung gemäss § 2 abgeschlossen worden ist.
+
+<sup>2</sup> Der Regierungsrat erlässt ergänzende Bestimmungen über die Kursanerkennung und den Nachweis der kynologischen Fachkenntnisse.
 
 <sup>3</sup> Die Kantonstierärztin bzw. der Kantonstierarzt kann weitere Auflagen und Bedingungen verfügen, wenn sich dies im Einzelfall als notwendig erweist.
 
-[^art_3a-1]: Ergänzung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
+## § 3b Verbot potenziell gefährlicher Hunde <a id="art-3b"></a>
 
-## § 4[^art_4-1] Meldepflicht <a id="art-4"></a>
+<sup>1</sup> Der Regierungsrat kann den Import, die Zucht und die Haltung von potenziell gefährlichen Hunden verbieten oder einschränken. Insbesondere kann er für Hunde bestimmter Rassen einen Maulkorb- und Leinenzwang beschliessen.
 
-<sup>1</sup> Die Hundehalterinnen und Hundehalter sind verpflichtet, ihre Hunde der Gemeinde zu melden. Ebenso ist die Weitergabe oder der Tod des Hundes zu melden.
+## § 4 Meldepflicht <a id="art-4"></a>
+
+<sup>1</sup> Die Hundehalterinnen und Hundehalter sind verpflichtet, ihre Hunde der Gemeinde zu melden. Ebenso ist die Weitergabe oder der Tod des Hundes zu melden. Davon ausgenommen sind Hunde, die für Tierversuche gezüchtet und gehalten werden.
 
 <sup>2</sup> Die Meldung bei der Gemeinde hat innert 14 Tagen zu erfolgen.
 
@@ -76,23 +115,13 @@ ton. Der Regierungsrat bestimmt, welche Hunde als potenziell gefährlich einzust
 
 <sup>4</sup> Die Gemeinden übermitteln dem Kanton jährlich sämtliche Daten des Hunderegisters in elektronischer Form. Die Daten potenziell gefährlicher Hunde sind laufend zu melden.
 
-[^art_4-1]: Fassung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
-
-## § 5[^art_5-1] Kennzeichnungspflicht <a id="art-5"></a>
-
-3
+## § 5 Kennzeichnungspflicht <a id="art-5"></a>
 
 <sup>1</sup> Alle Hundehalterinnen und Hundehalter sind verpflichtet, ihre Hunde mit einem Mikrochip zu kennzeichnen.
 
 <sup>2</sup> Die Gemeinden können neben der Mikrochipidentifikation ein zusätzliches Kennzeichen verlangen.
 
-[^art_5-1]: Fassung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
-
-## § 6 Seuchenpolizeiliche Vorschriften <a id="art-6"></a>
-
-<sup>1</sup> Die Volkswirtschafts- und Sanitätsdirektion erlässt die bei der Einschreibung der Hunde zu beachtenden seuchenpolizeilichen Vorschriften.
-
-<sup>2</sup> Hunde, die Menschen gebissen haben, sind unverzüglich durch einen Tierarzt oder eine Tierärztin untersuchen zu lassen.
+## § 6 … <a id="art-6"></a>
 
 ## § 7 Entlaufene, zugelaufene und herrenlose Hunde <a id="art-7"></a>
 
@@ -108,50 +137,109 @@ ton. Der Regierungsrat bestimmt, welche Hunde als potenziell gefährlich einzust
 
 <sup>1</sup> Die Gemeinden können für die auf ihrem Gebiet gehaltenen Hunde Gebühren erheben.
 
-<sup>2</sup> Keine Gebühren dürfen erhoben werden für a. Diensthunde der Armee, b. Diensthunde der Polizei, c. Diensthunde des Grenzwachtkorps, d. Blindenführhunde, e. den ersten Hund auf landwirtschaftlich genutzten Nebenhöfen.
+<sup>2</sup> Keine Gebühren dürfen erhoben werden für
+
+- a. Diensthunde der Armee,
+- b. Diensthunde der Polizei,
+- c. Diensthunde des Grenzwachtkorps,
+- d. Blindenführhunde,
+- e. den ersten Hund auf landwirtschaftlich genutzten Nebenhöfen.
+- f. ausgebildete Rettungs- und Katastrophenhunde;
+- g. Hunde, die für Tierversuche gezüchtet oder gehalten werden;
+- h. geprüfte Schweisshunde, wenn sie zur Nachsuche eingesetzt werden.
 
 <sup>3</sup> Die Gemeinden können weitere Gründe für die Gebührenbefreiung oder -reduktion vorsehen.
 
-<sup>4</sup> Der Kanton erhebt für die Bearbeitung von Bewilligungsgesuchen betreffend das Halten potenziell gefährlicher Hunde eine Gebühr von 250 bis 450 Franken.[^art_8-1]
+<sup>4</sup> Der Kanton erhebt für die Bearbeitung von Bewilligungsgesuchen betreffend das Halten potenziell gefährlicher Hunde eine Gebühr von 250 bis 450 Franken.
 
-<sup>5</sup> Für angeordnete Massnahmen wird der Zeitaufwand mit einem Stundenansatz 4
+<sup>5</sup> Für angeordnete Massnahmen wird der Zeitaufwand mit einem Stundenansatz von 100 bis 150 Franken verrechnet.
 
-von 100 bis 150 Franken verrechnet.[^art_8-2]
+## § 9 Administrative Massnahmen <a id="art-9"></a>
 
-[^art_8-1]: Ergänzung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
-[^art_8-2]: Ergänzung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
+<sup>1</sup> Zur Wahrung der öffentlichen Sicherheit kann die Kantonstierärztin oder der Kantonstierarzt oder die Gemeinde einen Hund auf Kosten der Hundehalterin oder des Hundehalters bis zu einem rechtskräftigen Entscheid beschlagnahmen und anderweitig platzieren, wenn
 
-## § 9 Administrative Massnahmen und Strafbestimmungen <a id="art-9"></a>
+- a. Gefahr im Verzug ist;
+- b. anderweitig dringender und begründeter Verdacht besteht, dass von einem Hund eine ernsthafte Gefahr ausgeht.
 
-<sup>1</sup> Die Gemeinden erlassen Bestimmungen über die Massnahmen und Bussen im Falle der Verletzung dieses Gesetzes oder der kommunalen Vorschriften.
+<sup>2</sup> Gefährdet ein Hund Personen oder Tiere, so kann er zu Lasten der Hundehalterin bzw. des Hundehalters unter Beobachtung gestellt werden. Es können weitere Massnahmen, die der Sicherheit der Bevölkerung dienen, angeordnet werden wie zum Beispiel
 
-<sup>2</sup> Das Verfahren für die Anordnung von Bussen richtet sich nach den Bestimmungen des Gemeindegesetzes über das Strafverfahren.
+- a. Verpflichtung zum Besuch einer Verhaltenstherapie;
+- b. Durchführen eines Wesenstests;
+- c. Bezeichnung bzw. Festlegung der Personen, die den Hund ausführen dürfen;
+- d. Maulkorb- und/oder Leinenzwang;
+- e. Verbote der Ausbildung und des Einsatzes des Hundes zum Schutzdienst;
+- f. Anordnung des Wechsels in der Hundehaltung.
 
-<sup>3</sup> Gefährdet ein Hund Personen, so kann er zu Lasten der Hundehalterin bzw. des Hundehalters unter Beobachtung gestellt werden. Es können weitere Massnahmen angeordnet werden, die der Sicherheit der Bevölkerung dienen.[^art_9-1]
+<sup>3</sup> Kann die Sicherheit nicht gewährt werden, so kann der Hund auf Kosten der Hundehalterin bzw. des Hundehalters weiterplatziert oder eingeschläfert werden.
 
-<sup>4</sup> Kann die Sicherheit nicht gewährt werden, so kann der Hund auf Kosten der Hundehalterin bzw. des Hundehalters weiterplatziert oder eingeschläfert werden.[^art_9-2]
+<sup>4</sup> Angeordnete Massnahmen gelten für das ganze Kantonsgebiet.
 
-<sup>5</sup> Werden die in der Bewilligung für potenziell gefährliche Hunde verfügten Auflagen oder die Bewilligungsvoraussetzungen nicht mehr erfüllt, entzieht die Kantonstierärztin bzw. der Kantonstierarzt die Bewilligung und lässt den Hund auf Kosten der Halterin bzw. des Halters weiterplatzieren oder einschläfern.[^art_9-3]
+## § 9a Zusätzliche administrative Massnahmen bei potenziell gefährlichen Hunden <a id="art-9a"></a>
 
-<sup>6</sup> Angeordnete Massnahmen gelten für das ganze Kantonsgebiet.[^art_9-4]
+<sup>1</sup> Werden die in der Bewilligung für potenziell gefährliche Hunde verfügten Auflagen oder die Bewilligungsvoraussetzungen nicht mehr erfüllt, entzieht die Kantonstierärztin oder der Kantonstierarzt die Bewilligung und lässt den Hund auf Kosten der Halterin bzw. des Halters weiterplatzieren oder einschläfern.
 
-[^art_9-1]: Ergänzung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
-[^art_9-2]: Ergänzung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
-[^art_9-3]: Ergänzung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
-[^art_9-4]: Ergänzung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
+<sup>2</sup> Wird ein potenziell gefährlicher Hund angeschafft, ohne dass vorgängig eine Bewilligung eingeholt worden ist, so beschlagnahmt die Kantonstierärztin oder der Kantonstierarzt ohne weiteres Verfahren und auf Kosten der Hundehalterin oder des Hundehalters den Hund solange, bis die Angaben für die Bewilligungsvoraussetzung gemäss § 3a gemacht bzw. gegeben sind. Können diese nicht beigebracht werden, entscheidet die Kantonstierärztin oder der Kantonstierarzt über das weitere Vorgehen.
+
+<sup>3</sup> Die Kantonstierärztin oder der Kantonstierarzt kann ohne weiteres Verfahren den oder die Hunde beschlagnahmen und auf Kosten der Hundehalterin oder des Hundehalters solange anderweitig platzieren, wenn diese trotz Mahnung innerhalb der gesetzten Fristen
+
+- a. die Angaben gemäss § 3a nicht erbringen;
+- b. die Abklärungen gemäss § 2c Absatz 3 verunmöglichen oder die dafür notwendigen Angaben verweigern oder nicht beibringen.
+
+<sup>4</sup> Werden die erforderlichen Angaben auch dann nicht gemacht oder die Abklärungen weiterhin verunmöglicht oder die dafür notwendigen Angaben verweigert oder nicht beigebracht, so kann die Kantonstierärztin oder der Kantonstierarzt den oder die Hunde weiterplatzieren oder aber einschläfern lassen.
 
 ## § 10 Aufhebung bisherigen Rechts <a id="art-10"></a>
 
-Das Gesetz vom 10. Mai 1973[^art_10-1] über das Halten von Hunden und die Verordnung vom 17. Oktober 1974[^art_10-2] über das Halten von Hunden werden aufgehoben.[^art_10-3]
+<sup>1</sup> Das Gesetz vom 10. Mai 1973[^art_10-1] über das Halten von Hunden und die Verordnung vom 17. Oktober 1974[^art_10-2] über das Halten von Hunden werden aufgehoben.[^art_10-3]
 
 [^art_10-1]: GS 25.261, SGS 342
 [^art_10-2]: GS 25.561, SGS 342.1
 [^art_10-3]: Vom Regierungsrat am 17. Dezember 1996 (GS 32.722) auf den 1. Januar 1997 in Kraft gesetzt.
 
-## Übergangsbestimmungen[^übergangsbestimmungen9-1]
+## § 11 Strafbestimmungen <a id="art-11"></a>
 
-<sup>1</sup> Potenziell gefährliche Hunde müssen innerhalb von 6 Monaten, alle übrigen Hunde innerhalb von 12 Monaten nach Inkrafttreten dieser Bestimmungen mit einem Mikrochip gekennzeichnet werden.
+<sup>1</sup> Widerhandlungen gegen dieses Gesetz oder gegen die Ausführungsbestimmungen werden mit Busse bestraft.
 
-<sup>2</sup> Personen, die beim Inkrafttreten dieser Bestimmungen einen potenziell gefährlichen Hund halten, müssen innerhalb von 6 Monaten eine Bewilligung beantragen. Können die Bedingungen gemäss § 3a Absatz 1 Buchstaben b und c nicht vollumfänglich erfüllt werden, darf der Hund mit Bewilligung der Kantonstierärztin bzw. des Kantonstierarztes behalten werden, wenn die Beurteilung des Hundes keine offensichtlichen Anzeichen einer Gefährdung ergeben hat.
+## § 12 Übergangsbestimmungen der Änderungen vom 21. Juni 2007 <a id="art-12"></a>
 
-[^übergangsbestimmungen9-1]: Ergänzung vom 20. Februar 2003 (GS 34.937), in Kraft seit 1. Juli 2003.
+<sup>1</sup> Personen und Haushalte, die beim Inkrafttreten dieser Bestimmungen mehr als einen bewilligten potenziell gefährlichen Hund halten, dürfen diese Hunde behalten.
+
+<sup>2</sup> Hundehaltende erbringen den Nachweis der Haftpflichtversicherung innerhalb von 12 Monaten nach Inkrafttreten dieser Gesetzesänderungen. Die Gemeinden regeln das Verfahren.
+
+Fundstelle: GS 32.289
+
+## Anhänge
+
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/96)
+
+## Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 22.06.1995 | 01.01.1997 | Erlass | Erstfassung | GS 32.289 |
+| 20.02.2003 | 01.07.2003 | Erlasstitel | geändert | GS 34.937 |
+| 20.02.2003 | 01.07.2003 | § 2a | eingefügt | GS 34.937 |
+| 20.02.2003 | 01.07.2003 | § 3 Abs. 1 | geändert | GS 34.937 |
+| 20.02.2003 | 01.07.2003 | § 3a | eingefügt | GS 34.937 |
+| 20.02.2003 | 01.07.2003 | § 4 | totalrevidiert | GS 34.937 |
+| 20.02.2003 | 01.07.2003 | § 5 | totalrevidiert | GS 34.937 |
+| 20.02.2003 | 01.07.2003 | § 8 Abs. 4 | eingefügt | GS 34.937 |
+| 20.02.2003 | 01.07.2003 | § 8 Abs. 5 | eingefügt | GS 34.937 |
+| 21.06.2007 | 01.01.2008 | § 1 Abs. 2 | geändert | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 2 | totalrevidiert | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 2b | eingefügt | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 2c | eingefügt | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 3 Abs. 2 | geändert | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 3 Abs. 3 | geändert | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 3 Abs. 4 | eingefügt | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 3a Abs. 1, Bst. a. | geändert | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 3a Abs. 1, Bst. d. | geändert | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 3b | eingefügt | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 4 Abs. 1 | geändert | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 6 | aufgehoben | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 8 Abs. 2, Bst. f. | eingefügt | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 8 Abs. 2, Bst. g. | eingefügt | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 8 Abs. 2, Bst. h. | eingefügt | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 9 | totalrevidiert | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 9a | eingefügt | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 11 | eingefügt | GS 36.425 |
+| 21.06.2007 | 01.01.2008 | § 12 | eingefügt | GS 36.425 |
