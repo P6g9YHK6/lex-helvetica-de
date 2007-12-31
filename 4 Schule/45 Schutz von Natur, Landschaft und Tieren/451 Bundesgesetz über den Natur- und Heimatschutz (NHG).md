@@ -3,8 +3,8 @@ sr: "451"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20071201/de"
-version_date: "2007-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20080101/de"
+version_date: "2008-01-01"
 type: "Bundesgesetz"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (NHG)[^nhg_1-1]
 
-vom 1. Juli 1966 (Stand am 1. Dezember 2007)
+vom 1. Juli 1966 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -191,7 +191,7 @@ Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4 des Militä
 
 [^art_12-1]: Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst.  b Ziff. 2 tritt am 1. Juli 2010 in Kraft (siehe Ziff. III Abs. 3 der genannten Änd.). 
 
-### 2. Unzulässige Beschwerden gegen den Entscheid über die Gewährung
+### 2. Unzulässige Beschwerden gegen den Entscheid über die Gewährung eines Bundesbeitrages
 
 #### Art. 12a[^art_12a-1] <a id="art-12a"></a>
 
@@ -257,7 +257,7 @@ Unterliegt die Organisation im Verfahren, so werden ihr für die Beschwerdeführ
 
 [^art_12f-1]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701 2709; BBl 2005 5351 5391). 
 
-#### Beschwerderecht der Kantone und des zuständigen Bundesamtes
+#### Beschwerderecht der Kantone und
 
 ##### Art. 12g[^art_12g-1] <a id="art-12g"></a>
 
@@ -271,26 +271,22 @@ Unterliegt die Organisation im Verfahren, so werden ihr für die Beschwerdeführ
 
 [^2_abschnitt-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
-### Beiträge zur Erhaltung von
+### Finanzhilfen zur Erhaltung von schützenswerten Objekten
 
-#### Art. 13 <a id="art-13"></a>
+#### Art. 13[^art_13-1] <a id="art-13"></a>
 
-<sup>1</sup> Der Bund kann Naturschutz, Heimatschutz und Denkmalpflege unterstützen, indem er an die Kosten der Erhaltung, des Erwerbs, der Pflege, Erforschung und Dokumentation von schützenswerten Landschaften, Ortsbildern, geschichtlichen Stätten oder Natur- und Kulturdenkmälern Beiträge bis höchstens 35 Prozent gewährt.[^art_13-1] Diese werden nur bewilligt, wenn sich auch der Kanton in angemessener Weise an den Kosten beteiligt. Der Beitragssatz richtet sich nach der Bedeutung des zu schützenden Objektes (Art. 4), der Höhe der Kosten und der Finanzkraft des Kantons.[^art_13-2]
+<sup>1</sup> Der Bund kann Naturschutz, Heimatschutz und Denkmalpflege unterstützen, indem er den Kantonen im Rahmen der bewilligten Kredite und auf der Grundlage von Programmvereinbarungen globale Finanzhilfen für die Erhaltung, den Erwerb, die Pflege, die Erforschung und die Dokumentation von schützenswerten Landschaften, Ortsbildern, geschichtlichen Stätten sowie Natur- und Kulturdenkmälern gewährt.
 
-<sup>1bis</sup> Wird nachgewiesen, dass die unerlässlichen Massnahmen mit dem Beitragssatz nach Absatz 1 nicht finanziert werden können, so kann der Beitragssatz bis auf höchstens 45 Prozent hinaufgesetzt werden.[^art_13-3]
+<sup>2</sup> Ausnahmsweise kann er für Projekte, die eine Beurteilung durch den Bund im Einzelfall erfordern, Finanzhilfen durch Verfügung gewähren.
 
-<sup>2</sup> An die Beiträge können Bedingungen für die Erhaltung, den Unterhalt und die Pflege des Objektes sowie seiner Umgebung geknüpft werden.
+<sup>3</sup> Die Höhe der Finanzhilfen richtet sich nach der Bedeutung der zu schützenden Objekte und der Wirksamkeit der Massnahmen.
 
-<sup>3</sup> Die angeordneten Schutz- und Unterhaltsmassnahmen bilden öffentlich-rechtliche Eigentumsbeschränkungen (Art. 702 ZGB[^art_13-4]). Sie verpflichten den jeweiligen Grundeigentümer und sind auf Anmeldung des Kantons im Grundbuch anzumerken. Der Bundesrat regelt die Ausnahmen von der Anmerkungspflicht.[^art_13-5]
+<sup>4</sup> Finanzhilfen werden nur gewährt, wenn die Massnahmen wirtschaftlich sind und fachkundig durchgeführt werden.
 
-<sup>4</sup> Die Kantone sichten und bewerten die einzelnen Vorhaben und staffeln sie zeitlich. Gestützt darauf erstellen Bund und Kantone eine gemeinsame Finanzplanung. Der Bundesrat regelt das Verfahren und die Mitwirkung der Kantone bei der Durchführung seiner Unterstützungsmassnahmen.[^art_13-6]
+<sup>5</sup> Die angeordneten Schutz- und Unterhaltsmassnahmen bilden öffentlich-rechtliche Eigentumsbeschränkungen (Art. 702 ZGB[^art_13-2]). Sie verpflichten den jeweiligen Grundeigentümer und sind auf Anmeldung des Kantons im Grundbuch anzumerken. Der Bundesrat regelt die Ausnahmen von der Anmerkungspflicht.
 
-[^art_13-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
-[^art_13-2]: Fassung gemäss Ziff. I 421 des BG vom 5. Mai 1977 über Massnahmen zum Ausgleich des Bundeshaushaltes, in Kraft seit 1. Jan. 1978 (AS 1977 2249 Ziff. I 421; BBl 1977 I 789). 
-[^art_13-3]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
-[^art_13-4]: SR 210 
-[^art_13-5]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
-[^art_13-6]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
+[^art_13-1]: Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029). 
+[^art_13-2]: SR 210 
 
 ### Beiträge an Organisationen
 
@@ -334,13 +330,13 @@ Droht einer Naturlandschaft im Sinne von Artikel 15, einer geschichtlichen Stät
 [^art_16-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257, BBl 1985 II 1445). 
 [^art_16-2]: Der Kreis der betroffenen Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
 
-### Beitragszusicherungen
+### Bereitstellung der Beiträge
 
 #### Art. 16a[^art_16a-1] <a id="art-16a"></a>
 
-Die Bundesversammlung setzt jeweils mit dem Voranschlag den Höchstbetrag fest, bis zu dem im Voranschlagsjahr Zusicherungen von Beiträgen abgegeben werden dürfen.
+Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss befristete Rahmenkredite für die Zusicherung von Beiträgen.
 
-[^art_16a-1]: Eingefügt durch Anhang Ziff. 9 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (SR 616.1). 
+[^art_16a-1]: Eingefügt durch Anhang Ziff. 9 des Subventionsgesetzes vom 5. Okt. 1990 (SR 616.1). Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029). 
 
 ### Rückerstattung von Beiträgen
 
@@ -402,7 +398,7 @@ Der Bundesrat umschreibt die Fälle, in denen eine Kommission mit Zustimmung des
 
 [^art_18b-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
 
-### Stellung der Grundeigentümer und Bewirtschafter
+### Stellung der Grundeigen-
 
 #### Art. 18c[^art_18c-1] <a id="art-18c"></a>
 
@@ -421,13 +417,17 @@ Der Bundesrat umschreibt die Fälle, in denen eine Kommission mit Zustimmung des
 
 #### Art. 18d[^art_18d-1] <a id="art-18d"></a>
 
-<sup>1</sup> Der Bund finanziert die Bezeichnung der Biotope von nationaler Bedeutung und beteiligt sich mit einer Abgeltung von 60–90 Prozent an den Kosten der Schutz- und Unterhaltsmassnahmen. In Ausnahmefällen kann er die gesamten Kosten übernehmen.
+<sup>1</sup> Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite und auf der Grundlage von Programmvereinbarungen globale Abgeltungen für den Schutz und Unterhalt der Biotope von nationaler, regionaler und lokaler Bedeutung sowie für den ökologischen Ausgleich.
 
-<sup>2</sup> Die Kosten für Schutz und Unterhalt der Biotope von regionaler und lokaler Bedeutung sowie für den ökologischen Ausgleich tragen die Kantone. Der Bund beteiligt sich daran mit Abgeltungen bis 50 Prozent.
+<sup>2</sup> Ausnahmsweise kann er für Projekte, die eine Beurteilung durch den Bund im Einzelfall erfordern, Abgeltungen durch Verfügung gewähren.
 
-<sup>3</sup> Bei der Festlegung der Abgeltungen nach den Absätzen 1 und 2 berücksichtigt der Bund die Finanzkraft der Kantone sowie ihre Gesamtbelastung durch den Moorlandschafts- und den Biotopschutz.
+<sup>3</sup> Die Höhe der Abgeltungen richtet sich nach der Bedeutung der zu schützenden Objekte und der Wirksamkeit der Massnahmen.
 
-[^art_18d-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445). Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
+<sup>4</sup> Abgeltungen werden nur gewährt, wenn die Massnahmen wirtschaftlich sind und fachkundig durchgeführt werden.
+
+<sup>5</sup> Der Bund trägt die Kosten für die Bezeichnung der Biotope von nationaler Bedeutung.
+
+[^art_18d-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445). Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029). 
 
 ### Sammeln wildwachsender Pflanzen und Fangen von Tieren; Bewilligungspflicht
 
@@ -481,9 +481,9 @@ Das Ansiedeln von Tieren und Pflanzen landes- oder standortfremder Arten, Untera
 
 [^art_23-1]: Fassung gemäss Art. 27 Ziff. 2 des Jagdgesetzes vom 20. Juni 1986, in Kraft seit 1. April 1988 (SR 922.0). 
 
-### Abschnitt 3a:[^abschnitt_3a_70-1]
+### Abschnitt 3a:[^abschnitt_3a_66-1]
 
-[^abschnitt_3a_70-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
+[^abschnitt_3a_66-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
 ### Moore und Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung 
 
@@ -516,9 +516,20 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 <sup>2</sup> Die Kantone sorgen für die Konkretisierung und Durchsetzung der Schutzziele. Sie treffen rechtzeitig die zweckmässigen Schutz- und Unterhaltsmassnahmen. Die Artikel 18a Absatz 3 und 18c sind sinngemäss anwendbar.
 
-<sup>3</sup> Der Bund beteiligt sich mit einer Abgeltung von 60–90 Prozent an den Kosten der Schutz- und Unterhaltsmassnahmen. Er berücksichtigt bei der Festlegung der Abgeltung die Finanzkraft der Kantone sowie ihre Gesamtbelastung durch den Moorlandschafts- und den Biotopschutz.
+<sup>3</sup> Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite und auf der Grundlage von Programmvereinbarungen globale Abgeltungen für die Schutz- und Unterhaltsmassnahmen.[^art_23c-1]
 
-#### Gestaltung und Nutzung der Moorlandschaften
+<sup>4</sup> Ausnahmsweise kann er für Projekte, die eine Beurteilung durch den  Bund im Einzelfall erfordern, Abgeltungen durch Verfügung gewähren.[^art_23c-2]
+
+<sup>5</sup> Die Höhe der Abgeltungen richtet sich nach der Wirksamkeit der Massnahmen.[^art_23c-3]
+
+<sup>6</sup> Abgeltungen werden nur gewährt, wenn die Massnahmen wirtschaftlich sind und fachkundig durchgeführt werden.[^art_23c-4]
+
+[^art_23c-1]: Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029). 
+[^art_23c-2]: Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029). 
+[^art_23c-3]: Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029). 
+[^art_23c-4]: Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029). 
+
+#### Gestaltung und Nutzung der Moorland-
 
 ##### Art. 23d <a id="art-23d"></a>
 
@@ -628,7 +639,8 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 Der Bundesrat erlässt Vorschriften über:
 
 - a. die Anforderungen für die Erteilung von Park- und Produktelabels an Pärke von nationaler Bedeutung, insbesondere über die Grösse des Gebiets, die zulässigen Nutzungen, die Schutzmassnahmen und die langfristige Sicherung der Pärke;
-- b. die Verleihung und Verwendung der Park- und Produktelabel; c. den Abschluss von Programmvereinbarungen und die Kontrolle der Wirksamkeit der globalen Finanzhilfen des Bundes;
+- b. die Verleihung und Verwendung der Park- und Produktelabel;
+- c. den Abschluss von Programmvereinbarungen und die Kontrolle der Wirksamkeit der globalen Finanzhilfen des Bundes;
 - d. die Unterstützung der wissenschaftlichen Forschung über Pärke von nationaler Bedeutung.
 
 #### Bestehender Nationalpark im Kanton Graubünden
@@ -674,8 +686,7 @@ Der Bundesrat erlässt Vorschriften über:
 
 Mit Busse bis zu 20 000 Franken wird bestraft, wer:
 
-- a. eine Bedingung oder eine Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmung an die Gewährung eines Bundesbeitrages geknüpft wurde;
-- b.[^art_24a-2] gegen eine Ausführungsvorschrift verstösst, die aufgrund der Artikel 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d und 25a erlassen und deren Übertretung als strafbar erklärt worden ist.
+- a. eine Bedingung oder eine Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmung an die Gewährung eines Bundesbeitrages geknüpft wurde; b.[^art_24a-2] gegen eine Ausführungsvorschrift verstösst, die aufgrund der Artikel 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d und 25a erlassen und deren Übertretung als strafbar erklärt worden ist.
 - c. unbefugt eine Handlung vornimmt, für die nach den Artikeln 19, 22 Absatz 1 oder 23 eine Bewilligung erforderlich ist.
 
 [^art_24a-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
@@ -712,7 +723,7 @@ Artikel 58 des Strafgesetzbuches[^art_24c-2] über die Einziehung unrechtmässig
 [^art_24d-3]: SR 313.0 
 [^art_24d-4]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 
 
-### Wiederherstellung des rechtmässigen Zustandes
+### Wiederherstellung des rechtmässigen
 
 #### Art. 24e[^art_24e-1] <a id="art-24e"></a>
 
@@ -754,7 +765,7 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^6_abschnitt_schlussbestimmungen96-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
-### Wiederherstellung von Mooren und Moorlandschaften
+### Wiederherstellung von Mooren und Moorland-
 
 #### Art. 25b[^art_25b-1] [^art_25b-2] <a id="art-25b"></a>
 
