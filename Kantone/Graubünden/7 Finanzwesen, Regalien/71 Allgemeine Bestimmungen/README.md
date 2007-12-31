@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [710.100](710.100%20Gesetz%20%C3%BCber%20den%20Finanzhaushalt%20des%20Kantons%20Graub%C3%BCnden%20%28Finanzhaushaltsgesetz%29.md) | Gesetz über den Finanzhaushalt des Kantons Graubünden | Finanzhaushaltsgesetz | 2005-01-01 | 2007-05-01 |
+| [710.100](710.100%20Gesetz%20%C3%BCber%20den%20Finanzhaushalt%20und%20die%20Finanzaufsicht%20des%20Kantons%20Graub%C3%BCnden%20%28FFG%29.md) | Gesetz über den Finanzhaushalt und die Finanzaufsicht des Kantons Graubünden | FFG | 2005-01-01 | 2008-01-01 |
 | [710.110](710.110%20Verordnung%20%C3%BCber%20den%20kantonalen%20Finanzhaushalt%20%28FHVO%29.md) | Verordnung über den kantonalen Finanzhaushalt | FHVO | 2005-12-31 | 2008-01-01 |
 | [710.300](710.300%20Verordnung%20%C3%BCber%20die%20Finanzkontrolle%20des%20Kantons%20Graub%C3%BCnden.md) | Verordnung über die Finanzkontrolle des Kantons Graubünden |  | 1997-01-01 | 2008-01-01 |
 | [710.500](710.500%20Verordnung%20%C3%BCber%20den%20Sport-Fonds.md) | Verordnung über den Sport-Fonds |  | 2004-01-01 | 2007-01-01 |
