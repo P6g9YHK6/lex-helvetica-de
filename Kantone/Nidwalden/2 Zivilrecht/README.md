@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
+![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [24](24%20Unlauterer%20Wettbewerb%20und%20Kartelle/) | Unlauterer Wettbewerb und Kartelle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="24%20Unlauterer%20Wettbewerb%20und%20Kartelle/241.1%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20gegen%20den%20unlauteren%20Wettbewerb.md">241.1</a> Einführungsverordnung zum Bundesgesetz gegen den unlauteren Wettbewerb</details> |
 | [25](25%20Strafrecht/) | Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="25%20Strafrecht/251.1%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20%28Kantonales%20Strafgesetz%2C%20kStG%29.md">251.1</a> Gesetz über das kantonale Strafrecht</details> |
 | [26](26%20Rechtspflege/) | Rechtspflege | <details><summary>28 Erlasse, Inhalt anzeigen</summary>📂 <a href="26%20Rechtspflege/261%20Allgemeines/">261</a> Allgemeines (2)<br>📂 <a href="26%20Rechtspflege/262%20Zivilrechtspflege/">262</a> Zivilrechtspflege (6)<br>📂 <a href="26%20Rechtspflege/263%20Strafrechtspflege/">263</a> Strafrechtspflege (6)<br>📂 <a href="26%20Rechtspflege/264%20Sozialversicherungsrechtspflege/">264</a> Sozialversicherungsrechtspflege (1)<br>📂 <a href="26%20Rechtspflege/265%20Verwaltungs-%20und%20Verfassungsrechtspflege/">265</a> Verwaltungs- und Verfassungsrechtspflege (5)<br>📂 <a href="26%20Rechtspflege/266%20Enteignung/">266</a> Enteignung (2)<br>📂 <a href="26%20Rechtspflege/267%20Anwaltsrecht/">267</a> Anwaltsrecht (2)<br>📂 <a href="26%20Rechtspflege/268%20Beurkundungsrecht/">268</a> Beurkundungsrecht (4)</details> |
-| [27](27%20Vollstreckung%20und%20Vollzug/) | Vollstreckung und Vollzug | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="27%20Vollstreckung%20und%20Vollzug/271%20Schuldbetreibungs-%20und%20Konkursrecht/">271</a> Schuldbetreibungs- und Konkursrecht (3)<br>📂 <a href="27%20Vollstreckung%20und%20Vollzug/272%20Rechtshilfe/">272</a> Rechtshilfe (3)<br>📂 <a href="27%20Vollstreckung%20und%20Vollzug/273%20Vollzug%20von%20Strafen%20und%20Massnahmen/">273</a> Vollzug von Strafen und Massnahmen (3)</details> |
+| [27](27%20Vollstreckung%20und%20Vollzug/) | Vollstreckung und Vollzug | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="27%20Vollstreckung%20und%20Vollzug/271%20Schuldbetreibungs-%20und%20Konkursrecht/">271</a> Schuldbetreibungs- und Konkursrecht (3)<br>📂 <a href="27%20Vollstreckung%20und%20Vollzug/272%20Rechtshilfe/">272</a> Rechtshilfe (3)<br>📂 <a href="27%20Vollstreckung%20und%20Vollzug/273%20Vollzug%20von%20Strafen%20und%20Massnahmen/">273</a> Vollzug von Strafen und Massnahmen (4)</details> |
