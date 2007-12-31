@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -45,11 +45,9 @@ Geltungsbereich
 
 ## 4 Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen und die Fachpersonen der schulischen Dienste, sie gilt jedoch für die an den Zusatzangeboten der Volksschulen tätigen Angestellten. Die §§ 65, 68, 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden.
 
-## 5 Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses
+## 5 Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss anzuwenden.
 
-## Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss anzuwenden.
-
-## 6 Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Gesundheitsgesetzes 2 und des Bildungsrechts, bleiben vorbehalten.
+## 6 Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Spitalrechts und des Bildungsrechts, bleiben vorbehalten. 2 
 
 ### § 2 <a id="art-2"></a>
 
@@ -89,7 +87,9 @@ Personalpolitische Grundsätze
 
 ## a. ein sozialpartnerschaftliches Verhalten zwischen Kanton und Personal anstreben,
 
-## b. das Gewinnen, Erhalten, Aus- und Weiterbilden der zur Erfüllung der Aufgaben des Kantons geeigneten Angestellten ermöglichen,
+## b. das Gewinnen, Erhalten, Aus- und Weiterbilden der zur Erfüllung der Aufgaben des Kantons geeigneten
+
+## Angestellten ermöglichen,
 
 ## c. das Potenzial der Angestellten nutzen und entwickeln, indem diese entsprechend ihren Eignungen und Fähigkeiten eingesetzt und gefördert werden,
 
@@ -307,7 +307,9 @@ Auflösung im gegenseitigen Einvernehmen
 
 Auflösung oder Umgestaltung des Arbeitsverhältnisses infolge dauernder Arbeitsunfähigkeit
 
-## 1 Ist die oder der Angestellte wegen Krankheit oder Unfall dauernd ausserstande, die Dienstpflichten voll zu erfüllen, wird das Arbeitsverhältnis unter Einhaltung der vorgeschriebenen Fristen und Termine aufgelöst oder umgestaltet.
+## 1 Ist die oder der Angestellte wegen Krankheit oder Unfall dauernd ausserstande, die Dienstpflichten voll zu erfüllen, wird das Arbeitsverhältnis unter Einhaltung der vorgeschriebenen Fristen und Termine aufgelöst
+
+## oder umgestaltet.
 
 ## 2 Die volle oder teilweise Arbeitsunfähigkeit gilt als dauernd, wenn die zuständige Behörde, gestützt auf ein Gutachten der Vertrauensärztin oder des Vertrauensarztes des Gemeinwesens sie so beurteilt oder wenn sie länger als zwölf Monate dauert. Die zuständige Behörde kann die Frist in Ausnahmefällen verlängern.
 
@@ -429,7 +431,9 @@ Besoldung
 
 ## 1 Der Grosse Rat legt in der Besoldungsordnung die Lohnklassen und deren Mindest- und Höchstansätze fest. Er ordnet den Lohnklassen die Funktionsgruppen zu.
 
-## 2 Der Regierungsrat regelt das Nähere in der Besoldungsverordnung. Dabei berücksichtigt er insbesondere Art und Umfang der Aufgaben, die Arbeitsbedingungen und die von der Stelleninhaberin oder dem Stelleninhaber geforderte Selbständigkeit, Verantwortung, Vorbildung und Erfahrung sowie die Lage auf dem Arbeitsmarkt.
+## 2 Der Regierungsrat regelt das Nähere in der Besoldungsverordnung. Dabei berücksichtigt er insbesondere Art und Umfang der Aufgaben, die Arbeitsbedingungen und die von der Stelleninhaberin oder dem
+
+## Stelleninhaber geforderte Selbständigkeit, Verantwortung, Vorbildung und Erfahrung sowie die Lage auf dem Arbeitsmarkt.
 
 ## 3 Ist eine berufliche Tätigkeit in der Besoldungsverordnung nicht vorgesehen, nimmt die zuständige Behörde die vorläufige Einreihung für ein Jahr vor.
 
@@ -557,7 +561,9 @@ Koalitionsfreiheit
 
 Streik
 
-## Die oberste Verwaltungsbehörde des Gemeinwesens kann das Streikrecht für bestimmte Gruppen von Angestellten beschränken oder aufheben, soweit höherrangige öffentliche Interessen das Interesse der Angestellten an der Durchsetzung von kollektiven Ansprüchen mit den Mitteln des Streiks überwiegen. Als höherrangige öffentliche Interessen gelten insbesondere die Aufrechterhaltung der öffentlichen Ruhe und Sicherheit und der Schutz der Gesundheit und des Eigentums der Bevölkerung.
+## Die oberste Verwaltungsbehörde des Gemeinwesens kann das Streikrecht für bestimmte Gruppen von Angestellten beschränken oder aufheben, soweit höherrangige öffentliche Interessen das Interesse der
+
+## Angestellten an der Durchsetzung von kollektiven Ansprüchen mit den Mitteln des Streiks überwiegen. Als höherrangige öffentliche Interessen gelten insbesondere die Aufrechterhaltung der öffentlichen Ruhe und Sicherheit und der Schutz der Gesundheit und des Eigentums der Bevölkerung.
 
 ### § 47 <a id="art-47"></a>
 
@@ -785,7 +791,7 @@ Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung
 
 ## c. die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
 
-## d. die Schulpflege für die Lehrpersonen und die Fachpersonen der schulischen Dienste an den öffentlichen Schulen der Gemeinden, die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons und der kommunalen Berufsschulen.
+## d. die Schulpflege oder ein anderes von der Gemeinde bestimmtes Organ für die Lehrpersonen und die Fachpersonen der schulischen Dienste an den öffentlichen Schulen der Gemeinden, die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons. 6a 
 
 ### § 67 <a id="art-67"></a>
 
@@ -813,9 +819,7 @@ Grundsatz
 
 Schlichtungsstelle
 
-## 1 Die Schlichtungsstelle behandelt auf Gesuch der oder des Angestellten oder der zuständigen Behörde
-
-## sämtliche Streitigkeiten aus einem Arbeitsverhältnis.
+## 1 Die Schlichtungsstelle behandelt auf Gesuch der oder des Angestellten oder der zuständigen Behörde sämtliche Streitigkeiten aus einem Arbeitsverhältnis.
 
 ## 2 Sie versucht, zwischen den am Verfahren Beteiligten eine Einigung zu erzielen. Gelingt dies nicht, stellt sie dies schriftlich fest und kann Empfehlungen abgeben.
 
@@ -843,7 +847,9 @@ Gerichtliche Entscheide über Beschwerden gegen die Umgestaltung oder die Beendi
 
 ## 1 Hält eine gerichtliche Beschwerdeinstanz einen Entscheid über die Umgestaltung oder die Beendigung eines Arbeitsverhältnisses für rechtswidrig, erlässt sie einen entsprechenden Feststellungsentscheid.
 
-## 2 Ändert die zuständige Behörde in der Folge ihren Entscheid nicht, hat die oder der Betroffene Anspruch auf Ersatz des entstandenen Schadens.
+## 2 Ändert die zuständige Behörde in der Folge ihren Entscheid nicht, hat die oder der Betroffene Anspruch auf
+
+## Ersatz des entstandenen Schadens.
 
 ## 3 Vorbehalten bleibt die Nichtigkeit einer Beendigung zur Unzeit.
 
@@ -897,7 +903,9 @@ Aufhebung bisherigen Rechts
 
 ## d. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 15 ,
 
-## e. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 16 ,
+## e. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom
+
+## 17. November 1970 16 ,
 
 ## f. Besoldungsordnung für das Staatspersonal vom 29. November 1988 17 ,
 
@@ -971,7 +979,7 @@ Inkrafttreten
 
 1 GR 2001 429
 
-2 SRL Nr. 800
+2 Fassung gemäss dem Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
 
 3 SRL Nr. 885
 
@@ -982,6 +990,8 @@ Inkrafttreten
 5 SR 832.20
 
 6 SRL Nr. 40
+
+6a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 7 SR 151.1
 
@@ -1015,9 +1025,9 @@ Inkrafttreten
 
 22 SRL Nr. 278
 
-23 SRL Nr. 400
+23 SRL Nr. 400 24 SRL Nr. 740
 
-24 SRL Nr. 740 25 SRL Nr. 880
+25 SRL Nr. 880
 
 26 SRL Nr. 882
 
@@ -1025,4 +1035,11 @@ Inkrafttreten
 
 28 Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das Staatspersonal (inkl. Lehrpersonen der Schulen im Gesundheitswesen und im landwirtschaftlichen Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2003 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2003 (K 2002 2587).
 
-29 Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239).
+29 Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239). Tabelle der Änderungen des Gesetzes über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 2001 (G 2002 305)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 11. 3. 06 | K 2006 2129 | G 2007 95 | § 1 | geändert |
+| 2. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | § 66 | geändert |

@@ -4,7 +4,7 @@ nr: "255"
 title: "Gesetz über die öffentlichen Beurkundungen"
 short: "Beurkundungsgesetz, BeurkG"
 link: "https://srl.lu.ch/app/de/texts_of_law/255"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1973-09-18"
 in_force_since: "2005-01-01"
@@ -159,7 +159,7 @@ Beglaubigungsbeamte
 
 ## b. die Gerichtsschreiber und ihre vollamtlichen Substituten;
 
-## c. die im Amte stehenden Gemeindeschreiber und die vom Gemeinderat bezeichneten Angestellten der Gemeindeverwaltung 7 .
+## c. die im Amte stehenden Gemeindeschreiber und die von der Gemeinde bezeichneten Angestellten der Gemeindeverwaltung 7 .
 
 ### § 11 <a id="art-11"></a>
 
@@ -169,7 +169,7 @@ Protestbeamte
 
 ## Unterabsatz a 8
 
-## b. die im Amte stehenden Gemeindeschreiber und die vom Gemeinderat bezeichneten Angestellten der Gemeindeverwaltung 9 .
+## b. die im Amte stehenden Gemeindeschreiber und die von der Gemeinde bezeichneten Angestellten der Gemeindeverwaltung 9 .
 
 ### § 12 <a id="art-12"></a>
 
@@ -493,9 +493,7 @@ Formale Bestandteile
 
 Änderungen
 
-## 1 Wollen die Urkundsparteien an der ihnen vorgelegten Urkunde Änderungen vornehmen, so sind diese am
-
-## Rande, im Text oder am Schlusse der Urkunde anzubringen und in die Beurkundung einzubeziehen.
+## 1 Wollen die Urkundsparteien an der ihnen vorgelegten Urkunde Änderungen vornehmen, so sind diese am Rande, im Text oder am Schlusse der Urkunde anzubringen und in die Beurkundung einzubeziehen.
 
 ## 2 Jede einzelne Änderung ist von den Urkundsparteien zu unterschreiben. Entsprechendes gilt für die nach den §§ 47–51 mitwirkenden Nebenpersonen.
 
@@ -571,7 +569,9 @@ Versammlungsbeschlüsse
 
 ## d. die Feststellung der Identität der an der Versammlung teilnehmenden Personen, falls dies gefordert wird;
 
-## e. die einzelnen Beschlüsse im Wortlaut, das Stimmenverhältnis und die Erwähnung der den Beschlüssen zu Grunde liegenden Belege;
+## e. die einzelnen Beschlüsse im Wortlaut, das Stimmenverhältnis und die Erwähnung der den Beschlüssen
+
+## zu Grunde liegenden Belege;
 
 ## f. auf Verlangen von Teilnehmern: deren Anträge und sonstige zu Protokoll erklärte Äusserungen;
 
@@ -581,9 +581,7 @@ Versammlungsbeschlüsse
 
 ## i. die Unterschrift des Notars mit der Bescheinigung, dass er an der Versammlung von Anfang an bis zum Ende teilgenommen hat.
 
-## 4 Der Notar ist berechtigt, die Urkunde erst nach Abschluss der Versammlung zu verfassen und sie nach Einholen der Unterschriften des Vorsitzenden und des Protokollführers zu unterzeichnen. Verweigern Vorsitzender oder Protokollführer ihre Unterschrift, so hat der Notar dies am Schluss der Urkunde unter
-
-## Angabe der ihm allenfalls genannten Gründe festzuhalten.
+## 4 Der Notar ist berechtigt, die Urkunde erst nach Abschluss der Versammlung zu verfassen und sie nach Einholen der Unterschriften des Vorsitzenden und des Protokollführers zu unterzeichnen. Verweigern Vorsitzender oder Protokollführer ihre Unterschrift, so hat der Notar dies am Schluss der Urkunde unter Angabe der ihm allenfalls genannten Gründe festzuhalten.
 
 ## 5 Der Notar hat die Beurkundung auch dann vorzunehmen, wenn er Zweifel an der Gültigkeit der Beschlüsse hat. Er kann seine Zweifel in der Urkunde zum Ausdruck bringen.
 
@@ -747,9 +745,7 @@ Streitige Vergütungen
 
 Zurückbehaltungsrecht
 
-## 1 Die Urkundsperson darf die von ihr errichtete öffentliche Urkunde sowie die ihr von den Urkundsparteien
-
-## im Zusammenhang mit der Beurkundung anvertrauten Akten bis zur Bezahlung der Vergütung zurückbehalten.
+## 1 Die Urkundsperson darf die von ihr errichtete öffentliche Urkunde sowie die ihr von den Urkundsparteien im Zusammenhang mit der Beurkundung anvertrauten Akten bis zur Bezahlung der Vergütung zurückbehalten.
 
 ## 2 Streitigkeiten hierüber werden von der Aufsichtsbehörde entschieden.
 
@@ -787,9 +783,7 @@ Aufsichtsbehörde
 
 Handeln der Aufsichtsbehörde, Anzeigen, Beschwerden
 
-## 1 Die Aufsichtsbehörde handelt auf Grund von Anzeigen, Beschwerden oder eigenen Feststellungen, im Falle
-
-## von § 20 Abs. 2 nur auf Beschwerde hin; sie kann den Urkundspersonen allgemein und für den Einzelfall verbindliche Weisungen erteilen.
+## 1 Die Aufsichtsbehörde handelt auf Grund von Anzeigen, Beschwerden oder eigenen Feststellungen, im Falle von § 20 Abs. 2 nur auf Beschwerde hin; sie kann den Urkundspersonen allgemein und für den Einzelfall verbindliche Weisungen erteilen.
 
 ## 2 Alle Behörden und Beamten des Kantons und der Gemeinden haben der Aufsichtsbehörde grobe Pflichtverletzungen von Urkundspersonen, von denen sie in amtlicher Stellung erfahren, anzuzeigen.
 
@@ -851,7 +845,9 @@ Vorbehalte
 
 Übergangsrecht
 
-## 1 Wer beim Inkrafttreten dieses Gesetzes nach § 6 Abs. 1 Ziff. 2 und 4 des Gesetzes über die öffentlichen Beurkundungen vom 8. Mai 1944 35 Urkundsperson ist, wird Notar, sofern er die vom neuen Recht verlangte Sicherheit leistet und dem Obergericht mitteilt, die Beurkundungsbefugnis behalten zu wollen.
+## 1 Wer beim Inkrafttreten dieses Gesetzes nach § 6 Abs. 1 Ziff. 2 und 4 des Gesetzes über die öffentlichen Beurkundungen vom 8. Mai 1944 35 Urkundsperson ist, wird Notar, sofern er die vom neuen Recht verlangte
+
+## Sicherheit leistet und dem Obergericht mitteilt, die Beurkundungsbefugnis behalten zu wollen.
 
 ## 2 Erfolgen Sicherheitsleistung und Mitteilung nicht innert dreier Monate seit Inkrafttreten dieses Gesetzes, so erlischt die Beurkundungsbefugnis.
 
@@ -925,11 +921,11 @@ Inkrafttreten
 
 6 Fassung gemäss Änderung vom 28. Juni 1983, in Kraft seit dem 1. September 1983 (G 1983 149).
 
-7 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+7 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 8 Aufgehoben durch Änderung vom 28. Juni 1983, in Kraft seit dem 1. September 1983 (G 1983 149).
 
-9 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+9 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 10 Aufgehoben durch Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
@@ -1021,3 +1017,4 @@ ordnung, Änderung
 
 | 9. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 21 | geändert |
 |---|---|---|---|---|---|---|
+| 10. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 10, 11 | geändert |

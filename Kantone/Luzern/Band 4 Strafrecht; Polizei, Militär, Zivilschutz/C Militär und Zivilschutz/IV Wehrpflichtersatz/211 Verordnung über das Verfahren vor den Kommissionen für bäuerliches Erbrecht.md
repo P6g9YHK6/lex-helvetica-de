@@ -3,7 +3,7 @@ canton: "LU"
 nr: "211"
 title: "Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht"
 link: "https://www.lexfind.ch/fe/de/tol/10545"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -29,7 +29,7 @@ Organisation
 
 ## 2 Das Obergericht wählt für die Amtsdauer der gerichtlichen Behörden den Präsidenten, ein ständiges Mitglied und zwei Ersatzmitglieder.
 
-## 3 Das dritte Mitglied wird von Fall zu Fall vom Gemeinderat jener Gemeinde gewählt, in der das landwirtschaftliche Gewerbe oder Grundstück gelegen ist.
+## 3 Das dritte Mitglied wird von Fall zu Fall von jener Gemeinde gewählt, in der das landwirtschaftliche Grundstück gelegen ist. 2a 
 
 ## 4 Die Kommission kann als weiteres Mitglied mit beratender Stimme einen Aktuaren beiziehen, der über juristische Kenntnisse verfügt. Sofern ein Amtsgerichtsschreiber als Aktuar beigezogen werden soll, ist dies mit dem zuständigen Amtsgerichtspräsidenten abzusprechen.
 
@@ -133,15 +133,15 @@ Eintretensvoraussetzung
 
 ## 1 Die Behandlung einer Streitsache durch die Kommission setzt eine rechtskräftige Ertragswertschatzung durch das Schatzungsamt voraus.
 
-## 2 Liegt bei Einleitung des Verfahrens die Schatzung nicht vor, so lehnt der Präsident die Durchführung des Verfahrens ab.
+## 2 Liegt bei Einleitung des Verfahrens die Schatzung nicht vor, so lehnt der Präsident die Durchführung des
+
+## Verfahrens ab.
 
 ## 3 Das Gesuch kann, sobald der Mangel behoben ist, erneuert werden.
 
-### § 9 <a id="art-9"></a>
+§ 9 6a           Ernennung eines nichtständigen Mitglieds
 
-Ernennung eines nichtständigen Mitgliedes
-
-## Sind die Voraussetzungen zur Einleitung des Verfahrens gegeben, so ersucht der Präsident den Gemeinderat jener Gemeinde, in der das landwirtschaftliche Gewerbe oder Grundstück gelegen ist, um Ernennung des nichtständigen Kommissionsmitgliedes.
+## Sind die Voraussetzungen zur Einleitung des Verfahrens gegeben, so ersucht der Präsident jene Gemeinde, in der das landwirtschaftliche Grundstück gelegen ist, um Ernennung des nichtständigen Kommissionsmitgliedes.
 
 ### § 10 <a id="art-10"></a>
 
@@ -177,7 +177,9 @@ Mündliche Verhandlung
 
 ## 2 Er eröffnet hierauf die von den Erben innert der Frist von 20 Tagen gestellten schriftlichen Anträge.
 
-## 3 Er gibt den persönlich anwesenden und den vertretenen Erben Gelegenheit, Anträge zu stellen. Die schriftlichen Anträge können dabei ergänzt oder abgeändert werden.
+## 3 Er gibt den persönlich anwesenden und den vertretenen Erben Gelegenheit, Anträge zu stellen. Die
+
+## schriftlichen Anträge können dabei ergänzt oder abgeändert werden.
 
 ## 4 Die Erben sind berechtigt, ihre Anträge mündlich zu begründen und sich dabei auch zur Frage zu äussern, ob die Voraussetzungen zur Anwendung des bäuerlichen Erbrechts nach Artikel 11 ff. BGBB gegeben sind.
 
@@ -321,9 +323,7 @@ Verfahrenskosten
 
 Entscheidsgebühr
 
-## 1 Die Entscheidsgebühr beträgt in den Streitsachen, die mit einem Entscheid (§ 18) erledigt werden, 1 bis 3
-
-## Promille des Anrechnungswertes des streitigen Gewerbes oder Grundstücks, jedoch mindestens 500 Franken.
+## 1 Die Entscheidsgebühr beträgt in den Streitsachen, die mit einem Entscheid (§ 18) erledigt werden, 1 bis 3 Promille des Anrechnungswertes des streitigen Gewerbes oder Grundstücks, jedoch mindestens 500 Franken.
 
 ## 2 Wird eine Streitsache gütlich erledigt (§ 21), so beträgt die Entscheidsgebühr höchstens zwei Drittel dieser Ansätze.
 
@@ -409,6 +409,8 @@ Inkrafttreten
 
 2 Fassung des Ingresses gemäss Änderung vom 17. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 141).
 
+2a Fassung gemäss Änderung vom 29. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 401).
+
 3 SRL Nr. 200
 
 4 Fassung des Einleitungssatzes gemäss Änderung vom 17. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 141).
@@ -416,6 +418,8 @@ Inkrafttreten
 5 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 6 Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 259).
+
+6a Fassung gemäss Änderung vom 29. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 401).
 
 7 SRL Nr. 260a
 
@@ -427,3 +431,4 @@ Inkrafttreten
 | Seite | Seite |
 | 1. | Änderung | 17. 5. 01 | — | G 2001 141 | Ingress, § 2 | geändert |
 | 2. | Änderung | 5. 10. 06 | — | G 2006 259 | § 4 | geändert |
+| 3. | Änderung | 29. 11. 07 | — | G 2007 401 | §§ 1, 9 | geändert |

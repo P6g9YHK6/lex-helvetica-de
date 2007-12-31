@@ -4,7 +4,7 @@ nr: "27"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 short: "Publikationsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/27"
-version_date: "2003-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1984-03-20"
 in_force_since: "2003-07-01"
@@ -55,9 +55,7 @@ Wirkung
 
 Zweck
 
-## Das Luzerner Kantonsblatt dient als allgemeines Publikationsorgan für die amtlichen Veröffentlichungen im
-
-## Kanton.
+## Das Luzerner Kantonsblatt dient als allgemeines Publikationsorgan für die amtlichen Veröffentlichungen im Kanton.
 
 ### § 5 <a id="art-5"></a>
 
@@ -121,7 +119,7 @@ Zweck
 
 ## c. einer Auswahl von Entscheiden der obersten Verwaltungs- und Gerichtsbehörden.
 
-a. Veröffentlichung der Erlasse mit rechtsetzendem Inhalt
+## a. Veröffentlichung der Erlasse mit rechtsetzendem Inhalt
 
 ### § 9 <a id="art-9"></a>
 
@@ -147,7 +145,7 @@ Erscheinungsweise
 
 ## 3 Zu jedem Jahrgang werden ein Sachregister und ein chronologisches Register erstellt.
 
-b. Veröffentlichung der Berichte über die Beratungen des Grossen Rates
+## b. Veröffentlichung der Berichte über die Beratungen des Grossen Rates
 
 ### § 11 <a id="art-11"></a>
 
@@ -163,7 +161,7 @@ Erscheinungsweise
 
 ## 2 Zu jedem Jahrgang wird ein Sachregister erstellt.
 
-c. Veröffentlichung einer Auswahl von Entscheiden der obersten Gerichts- und Verwaltungsbehörden
+## c. Veröffentlichung einer Auswahl von Entscheiden der obersten Gerichts- und Verwaltungsbehörden
 
 ### § 13 <a id="art-13"></a>
 
@@ -217,7 +215,7 @@ Herausgabe
 
 Auflage zur Einsicht
 
-## 1 Die Staatskanzlei, das Staatsarchiv und die Gemeindekanzleien legen das Luzerner Kantonsblatt und dessen Beilagen zur Einsicht auf. Die Gemeindekanzleien bewahren das Luzerner Kantonsblatt und dessen Beilagen während mindestens zehn Jahren auf.
+## 1 Die Staatskanzlei, das Staatsarchiv und die Gemeinden legen das Luzerner Kantonsblatt und dessen Beilagen zur Einsicht auf. Die Gemeinden bewahren das Luzerner Kantonsblatt und dessen Beilagen während mindestens zehn Jahren auf. 1a 
 
 ## 2 In den Gastgewerbebetrieben ist das Luzerner Kantonsblatt, ohne Beilagen, zur Einsicht aufzulegen.
 
@@ -327,6 +325,8 @@ Inkrafttreten
 
 1 GR 1983 356
 
+1a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 2 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
 
 3 G VII 10 und Z I 328
@@ -338,3 +338,4 @@ Inkrafttreten
 | Änderung | Jahrgang | Jahrgang | Änderung |
 | Seite | Seite |
 | 1. | Änderung | 17. 2. 03 | K 2003 479 | G 2003 89 | § 19 | geändert |
+| 2. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | § 17 | geändert |

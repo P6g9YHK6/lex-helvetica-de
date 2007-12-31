@@ -4,7 +4,7 @@ nr: "626"
 title: "Gesetz über die amtliche Schatzung des unbeweglichen Vermögens"
 short: "Schatzungsgesetz, SchG"
 link: "https://www.lexfind.ch/fe/de/tol/9787"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -34,19 +34,15 @@ Sachlicher Geltungsbereich 2
 
 ## 3. die folgenden im Schweizerischen Zivilgesetzbuch 5 vorgesehenen Werte:
 
-## a. der für die Erbteilung massgebende Anrechnungswert der Grundstücke
-
-## (Art. 617 und 618 ZGB);
+## a. der für die Erbteilung massgebende Anrechnungswert der Grundstücke (Art. 617 und 618 ZGB);
 
 ## b. die Belastungsgrenze für die Errichtung von Gülten (Art. 848 ZGB); 4a
 
-## c. der durchschnittliche Jahresertrag eines landwirtschaftlichen Gewerbes oder
-
-## Grundstücks bei Bildung einer Ertragsgemeinderschaft (Art. 347 ZGB) 4a ;
+## c. der durchschnittliche Jahresertrag eines landwirtschaftlichen Gewerbes oder Grundstücks bei Bildung einer Ertragsgemeinderschaft (Art. 347 ZGB) 4a ;
 
 ## d. die Belastungsgrenze für die Errichtung von Gülten (Art. 848 ZGB) 4a ;
 
-## 4. der Verkehrswert des unbeweglichen Vermögens, sofern er von einer kantonalen oder kommunalen Behörde verlangt wird. Ausgeschlossen sind Fälle, in denen ein Enteignungsverfahren eingeleitet werden kann.3 
+## 4. der Verkehrswert des unbeweglichen Vermögens, sofern er von einer kantonalen oder kommunalen Behörde verlangt wird. Ausgeschlossen sind Fälle, in denen ein Enteignungsverfahren eingeleitet werden kann. 3 
 
 ### § 2 <a id="art-2"></a>
 
@@ -59,6 +55,10 @@ Begriffsbestimmungen
 ## 3 Bei Dauerbauten besteht die Absicht ihrer bleibenden Verbindung mit dem Boden; fehlt diese Absicht, so handelt es sich um Fahrnisbauten (Art. 677 ZGB).
 
 ## Absatz 4 6
+
+§ 2a 6a         Zuständigkeit in den Gemeinden
+
+## Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für das Schatzungswesen zuständige Stelle der Gemeinde der Gemeinderat.
 
 ## II. Katasterschatzung
 
@@ -124,7 +124,7 @@ Revisionsschatzung
 
 ## b. bei Wegfall der Voraussetzungen für eine Ertrags- oder Verkehrswertschatzung. 11
 
-## 2 Der Regierungsrat regelt den Umfang der Revisionsschatzung.11
+## 2 Der Regierungsrat regelt den Umfang der Revisionsschatzung. 11
 
 ## 3 Der neue Katasterwert wird in Kraft gesetzt auf den Zeitpunkt, da der Revisionsgrund eingetreten ist. 11
 
@@ -152,21 +152,19 @@ Allgemeine Anpassung der Katasterwerte
 
 ## § 13 13 <a id="art-13"></a>
 
-§ 14 14         Landwirtschaftliche Grundstücke
-
-## a. Begriff
+§ 14 14         Landwirtschaftliche Grundstücke a. Begriff
 
 ## 1 Als landwirtschaftlich im Sinn dieses Gesetzes gilt ein Grundstück, wenn sein Erwerbspreis oder Anrechnungswert bei der letzten Handänderung durch die landwirtschaftliche Bewirtschaftung bestimmt wurde und wenn es landwirtschaftlich genutzt wird.
 
 ## 2 Wird die landwirtschaftliche Nutzung weniger als sechs Jahre unterbrochen, gilt das Grundstück weiterhin als landwirtschaftlich gemäss Absatz 1. 14a 
 
-## § 15 <a id="art-15"></a>
+### § 15 <a id="art-15"></a>
 
-## b. Bewertung
+b. Bewertung
 
-## 1 Der Katasterwert landwirtschaftlicher Grundstücke ist nach dem Ertragswert festzusetzen.15
+## 1 Der Katasterwert landwirtschaftlicher Grundstücke ist nach dem Ertragswert festzusetzen. 15
 
-## 2 Der Ertragswert ist nach den für die bundesrechtlichen Schatzungen geltenden Vorschriften zu ermitteln.16
+## 2 Der Ertragswert ist nach den für die bundesrechtlichen Schatzungen geltenden Vorschriften zu ermitteln. 16
 
 ### § 16 <a id="art-16"></a>
 
@@ -174,9 +172,9 @@ Waldungen
 
 ## 1 Der Katasterwert der Waldungen entspricht dem nach forstwirtschaftlichen Grundsätzen berechneten Ertragswert.
 
-## 2 Der Ertragswert ist nach den für die bundesrechtlichen Schatzungen geltenden Vorschriften zu ermitteln.17
+## 2 Der Ertragswert ist nach den für die bundesrechtlichen Schatzungen geltenden Vorschriften zu ermitteln. 17
 
-## 3 Soweit erforderlich, erlässt der Regierungsrat ergänzende Vorschriften.17
+## 3 Soweit erforderlich, erlässt der Regierungsrat ergänzende Vorschriften. 17
 
 ## § 17 18 <a id="art-17"></a>
 
@@ -264,7 +262,7 @@ Schatzungsbehörden 29
 
 ## 1 Der Regierungsrat teilt den Kanton in Schatzungskreise ein.
 
-## 2 Die Schatzungen werden unter Vorbehalt von Absatz 3 durch Kommissionen oder Einzelschätzer vorgenommen, die vom Regierungsrat für die Amtsdauer der administrativen Behörden gewählt werden. Der Gemeinderat wählt Sachverständige, die bei den Schatzungen mitwirken; wählbar sind auch Mitglieder des Gemeinderates.
+## 2 Die Schatzungen werden unter Vorbehalt von Absatz 3 durch Kommissionen oder Einzelschätzer vorgenommen, die vom Regierungsrat für die Amtsdauer der administrativen Behörden gewählt werden. Die Gemeinde wählt Sachverständige, die bei den Schatzungen mitwirken; wählbar sind auch Mitglieder des Gemeinderates. 29a 
 
 ## 3 Der Regierungsrat kann durch Verordnung auch dem Schatzungsamt und der Gebäudeversicherung Schatzungsaufgaben übertragen. 29 
 
@@ -276,11 +274,9 @@ Schatzungsbehörden 29
 
 Örtliche Zuständigkeit
 
-## 1 Örtlich zuständig sind die Gemeindebehörden der Gemeinde und die Schatzungsbehörden des Schatzungskreises, in welchen der Schatzungsgegenstand gelegen ist.
+## 1 Örtlich zuständig sind die Gemeinde und die Schatzungsbehörden des Schatzungskreises, in welchen der Schatzungsgegenstand gelegen ist. 30a 
 
-## 2 Liegt der Schatzungsgegenstand in mehr als einer Gemeinde oder in mehr als einem Schatzungskreis, so
-
-## richtet sich die örtliche Zuständigkeit nach dem Standort der Wohngebäude, der wichtigsten Bauten oder, wenn solche fehlen, nach der grössern Fläche.
+## 2 Liegt der Schatzungsgegenstand in mehr als einer Gemeinde oder in mehr als einem Schatzungskreis, so richtet sich die örtliche Zuständigkeit nach dem Standort der Wohngebäude, der wichtigsten Bauten oder, wenn solche fehlen, nach der grössern Fläche.
 
 ## 3 In Zweifelsfällen entscheidet die Dienststelle Steuern endgültig über die örtliche Zuständigkeit. 31
 
@@ -288,7 +284,7 @@ Schatzungsbehörden 29
 
 Parteien
 
-## 1 Parteien sind bei der Katasterschatzung der Eigentümer, der Nutzniesser und, soweit sie Einsprache oder Beschwerde erheben, der Gemeinderat und die Dienststelle Steuern. 32 
+## 1 Parteien sind bei der Katasterschatzung der Eigentümer, der Nutzniesser und, soweit sie Einsprache oder Beschwerde erheben, die Gemeinde und die Dienststelle Steuern. 32 
 
 ## 2 Bei den bundesrechtlichen Schatzungen bestimmt sich die Parteistellung nach dem Bundesrecht.
 
@@ -304,15 +300,13 @@ Auskunftspflicht
 
 ## Die Gebäudeversicherung stellt dem Schatzungsamt die Unterlagen zur Ermittlung der Bauwerte zur Verfügung und meldet ihm die Neubauten und baulichen Veränderungen.
 
-### § 36 <a id="art-36"></a>
+§ 36 34a       Meldung der Revisionsgründe
 
-Meldung der Revisionsgründe
+## 1 Der Eigentümer hat den Eintritt eines Revisionsgrundes nach § 9 der Gemeinde zu melden, welche die Anzeige mit ihrem Bericht an das Schatzungsamt weiterleitet.
 
-## 1 Der Eigentümer hat den Eintritt eines Revisionsgrundes nach § 9 dem Gemeinderat zu melden, der die Anzeige mit seinem Bericht an das Schatzungsamt weiterleitet.
+## 2 Wenn die Gemeinde einen Revisionsgrund feststellt, hat sie ihn von Amtes wegen dem Schatzungsamt zu melden.
 
-## 2 Wenn der Gemeinderat einen Revisionsgrund feststellt, hat er ihn von Amtes wegen dem Schatzungsamt zu melden.
-
-## 3 Der Gemeinderat prüft alljährlich, ob alle erforderlichen Revisionsschatzungen durchgeführt wurden, und erstattet hierüber dem Schatzungsamt Bericht.
+## 3 Die Gemeinde prüft alljährlich, ob alle erforderlichen Revisionsschatzungen durchgeführt wurden, und erstattet hierüber dem Schatzungsamt Bericht.
 
 ### § 37 <a id="art-37"></a>
 
@@ -352,17 +346,19 @@ Eröffnung des Schatzungsverfahrens
 
 Grundlage für die Pfandhaftverteilung 42
 
-## 1 Der Gemeinderat ist zuständig für die Aufteilung des Katasterwertes zuhanden des Grundbuchamtes bei Teilverkauf oder Zerstückelung eines Grundstücks gemäss Artikel 833 Absatz 1 ZGB 43 .42 
+## 1 Die Gemeinde ist zuständig für die Aufteilung des Katasterwertes zuhanden des Grundbuchamtes bei Teilverkauf oder Zerstückelung eines Grundstücks gemäss Artikel 833 Absatz 1 ZGB 43 . 43a 
 
-## 2 Eigentümer, Nutzniesser und Schatzungsamt können gegen die Schatzungsverteilung Einsprache und gegen den Einspracheentscheid Verwaltungsgerichtsbeschwerde erheben.44 
+## 2 Eigentümer, Nutzniesser und Schatzungsamt können gegen die Schatzungsverteilung Einsprache und gegen den Einspracheentscheid Verwaltungsgerichtsbeschwerde erheben. 44 
 
-## 3 Der Gemeinderat kann die Schatzungsverteilung dem Schatzungsamt übertragen. In diesem Fall ist der Gemeinderat einsprache- und beschwerdeberechtigt.44 
+## 3 Die Gemeinde kann die Schatzungsverteilung dem Schatzungsamt übertragen. In diesem Fall ist die
+
+## Gemeinde einsprache- und beschwerdeberechtigt. 43a
 
 ### § 46 <a id="art-46"></a>
 
 Öffentlichkeit der Schatzungsakten
 
-## 1 Schatzungsamt und Gemeindekanzlei erteilen auf Verlangen Auskunft über den geltenden Kataster- oder Schätzungswert eines näher zu bezeichnenden Schatzungsgegenstandes.
+## 1 Schatzungsamt und Gemeinden erteilen auf Verlangen Auskunft über den geltenden Kataster- oder Schätzungswert eines näher zu bezeichnenden Schatzungsgegenstandes. 44a 
 
 ## 2 Wer ein berechtigtes Interesse glaubhaft macht, kann auf dem Schatzungsamt das Schatzungsprotokoll eines näher zu bezeichnenden Schatzungsgegenstandes einsehen oder eine Abschrift verlangen. Das gleiche Recht steht dem Eigentümer und seinem Bevollmächtigten zu.
 
@@ -384,7 +380,7 @@ Gebührenpflicht
 
 ## 3 Die Parteien haben für Schatzungen nach dem Zivilgesetzbuch und dem Bundesgesetz über das bäuerliche Bodenrecht 47 (§ 1 Ziff. 2 und 3 sowie § 45) eine Gebühr zu entrichten, desgleichen die gesuchstellende Behörde für Verkehrswertschatzungen (§ 1 Ziff. 4). 48 
 
-## 4 Schatzungsamt und Gemeindekanzleien erheben für Auskünfte, Gewährung von Akteneinsicht und Auszüge eine Gebühr.
+## 4 Schatzungsamt und Gemeinden erheben für Auskünfte, Gewährung von Akteneinsicht und Auszüge eine Gebühr. 48a 
 
 § 48 49         Gebührentarif und Gebührenbezug
 
@@ -404,17 +400,15 @@ Gebührenpflicht
 
 ## c. für Schatzungen nach dem Zivilgesetzbuch die Hälfte der für die Ermittlung des Schatzungswertes zu entrichtenden Gebühr. 51 
 
-## 3 Die Spruchgebühren gemäss Absatz 2b und c können im Einzelfall je nach Arbeitsaufwand um höchstens
+## 3 Die Spruchgebühren gemäss Absatz 2b und c können im Einzelfall je nach Arbeitsaufwand um höchstens 25 Prozent erhöht oder herabgesetzt werden.
 
-## 25 Prozent erhöht oder herabgesetzt werden.
-
-## 4 Alle Gebühren, ausgenommen die in § 47 Absatz 4 vorgesehenen Gebühren der Gemeindekanzleien, fallen in die Staatskasse.
+## 4 Alle Gebühren, ausgenommen die in § 47 Absatz 4 vorgesehenen Gebühren der Gemeinden, fallen in die Staatskasse. 51a 
 
 ## 5 Näheres regelt der Regierungsrat durch Verordnung. Er ist insbesondere befugt, die Ansätze gemäss den Absätzen 1 und 2 der Geldwertveränderung anzupassen.
 
 § 49 52         Kostenverteilung zwischen Staat und Gemeinden
 
-## 1 Von den Kosten der Katasterschatzung tragen die Gemeinden die Aufwendungen für die Tätigkeit ihrer Sachverständigen und der Gemeindekanzleien.
+## 1 Von den Kosten der Katasterschatzung tragen die Gemeinden neben ihren Aufwendungen auch die Aufwendungen für die Tätigkeit ihrer Sachverständigen. 52a 
 
 ## 2 Der Staat trägt alle übrigen Kosten des Schatzungswesens.
 
@@ -430,13 +424,15 @@ Abänderung des Gesetzes betreffend die Einführung des ZGB
 
 ## 2 § 84 dieses Gesetzes soll lauten:
 
-## 11. Kommissionen für bäuerliches Erbrecht a. Zuständigkeit
+## 11. Kommissionen für bäuerliches Erbrecht
+
+## a. Zuständigkeit
 
 ## 1 In jedem Amt besteht eine Kommission für bäuerliches Erbrecht mit folgenden Befugnissen:
 
 ## 1. Bestimmung des Übernehmers eines landwirtschaftlichen Gewerbes im Sinn des Artikels 621 ZGB;
 
-## 2. Entscheid über die Teilung landwirtschaftlicher Gewerbe und Bestimmung des Übernehmers im Sinn des Artikels 621 <sup>ter</sup> ZGB;
+## 2. Entscheid über die Teilung landwirtschaftlicher Gewerbe und Bestimmung des Übernehmers im Sinn des Artikels 621ter ZGB;
 
 ## 3. Entscheid über die Zuweisung, Veräusserung oder Abtrennung von Nebengewerben im Sinn des Artikels 625 ZGB.
 
@@ -474,7 +470,7 @@ Inkrafttreten
 
 ## Die Sekretäre: P. Brünisholz, A. Lischer
 
-Übergangsbestimmung der Änderung vom 21. Juni 1988 57
+## Übergangsbestimmung der Änderung vom 21. Juni 1988 57
 
 ## Die aufgrund des bisherigen Rechts festgesetzten Katasterwerte bleiben in Kraft, bis sie nach den Vorschriften des geänderten Gesetzes neu festgelegt werden.
 
@@ -493,6 +489,8 @@ Inkrafttreten
 5 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 6 Aufgehoben durch Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+
+6a Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 7 Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 
@@ -526,9 +524,9 @@ Inkrafttreten
 
 21 Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 
-22  Aufgehoben durch Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989(G 1988 125).
+22  Aufgehoben durch Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989(G 1988 125). 23  Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 
-23  Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125). 24  Aufgehoben durch Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+24  Aufgehoben durch Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 
 25  Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 
@@ -542,15 +540,21 @@ Inkrafttreten
 
 29 Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 
+29a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 30 Aufgehoben durch Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+
+30a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 31 Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 
-32 Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+32 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 33 Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 
 34 Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+
+34a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 35 Fassung gemäss Landwirtschaftsgesetz vom 12. September 1995, in Kraft seit dem1. Januar 1996 (G 1995 421).
 
@@ -570,7 +574,9 @@ Inkrafttreten
 
 43 SR 210
 
-44 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+43a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+44 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40). 44a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 45 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde der Ausdruck «Rekursverfahren» durch «Beschwerdeverfahren» ersetzt.
 
@@ -580,11 +586,19 @@ Inkrafttreten
 
 48 Fassung gemäss Landwirtschaftsgesetz vom 12. September 1995, in Kraft seit dem 1. Januar 1996 (G 1995 421).
 
-49 Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125). 50 SR 211.412.11
+48a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+49 Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+
+50 SR 211.412.11
 
 51 Fassung gemäss Landwirtschaftsgesetz vom 12. September 1995, in Kraft seit dem1. Januar 1996 (G 1995 421).
 
+51a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 52 Fassung gemäss Änderung vom 24. Juni 1980, in Kraft seit dem 1. Januar 1981 (G 1980 123).
+
+52a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 53 Aufgehoben durch Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 
@@ -628,3 +642,8 @@ Landwirtschaftsgesetz
 
 | 7. | Steuergesetz | 22. 11. 99 | K 1999 3078 | G 2000 1 | § 14 | geändert |
 |---|---|---|---|---|---|---|
+| 8. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 30, 32, 33, 36, 45–49 | geändert |
+
+### § 2a <a id="art-2a"></a>
+
+eingefügt

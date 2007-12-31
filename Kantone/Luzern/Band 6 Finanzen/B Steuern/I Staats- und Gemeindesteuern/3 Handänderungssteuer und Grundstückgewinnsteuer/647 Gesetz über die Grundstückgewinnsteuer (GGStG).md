@@ -4,7 +4,7 @@ nr: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 short: "GGStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/647"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1961-10-31"
 in_force_since: "2005-01-01"
@@ -131,9 +131,7 @@ Anlagewert
 
 ### § 9 <a id="art-9"></a>
 
-Erwerbspreis
-
-## a. Grundsatz
+Erwerbspreis a. Grundsatz
 
 ## 1 Als Erwerbspreis gilt der Wert der Leistungen, die für den Erwerb des Grundstücks erbracht worden sind. Sofern keine Nachsteuer mehr erhoben werden kann und die erwerbende Person die ungenügende Versteuerung mitverursacht hat, sind bei der Veranlagung der letzten steuerbegründenden Veräusserung nicht berücksichtigte Leistungen nicht anrechenbar. 14 
 
@@ -159,9 +157,7 @@ c. Altbesitz
 
 ### § 12 <a id="art-12"></a>
 
-Anrechnungen zum Erwerbspreis
-
-## a. Abzüge
+Anrechnungen zum Erwerbspreis a. Abzüge
 
 ## Vom Erwerbspreis wird abgezogen das Entgelt für Errichtung einer Dienstbarkeit oder Grundlast auf dem Grundstück oder für den Verzicht auf eine Dienstbarkeit oder Grundlast zugunsten des Grundstücks.
 
@@ -209,9 +205,9 @@ Veräusserungswert
 
 ## 2 Bei Überführung von Grundstücken oder von Anteilen an solchen aus dem Privatvermögen in das Geschäftsvermögen gilt als Veräusserungswert der Wert, zu dem das Vermögensobjekt in der Unternehmung aktiviert wird. 23 
 
-## 3 Bei der ganz oder teilweise unentgeltlichen Zuwendung eines Grundstücks an eine Person, die der Gewinnsteuer unterliegt, gilt als Veräusserungswert der Wert, zu dem das Grundstück bei dieser Person
+## 3 Bei der ganz oder teilweise unentgeltlichen Zuwendung eines Grundstücks an eine Person, die der
 
-## aktiviert wird. 24
+## Gewinnsteuer unterliegt, gilt als Veräusserungswert der Wert, zu dem das Grundstück bei dieser Person aktiviert wird. 24 
 
 ### § 18 <a id="art-18"></a>
 
@@ -257,9 +253,11 @@ Verlustausgleich
 
 ## 3. Steuermass
 
-§ 22 29            Steuerberechnung
+## § 22 29 <a id="art-22"></a>
 
-## a. Steuersatz
+Steuerberechnung
+
+- a. Steuersatz
 
 ## 1 Die einfache Steuer wird nach dem Einkommenssteuertarif (§ 57 Absätze 1 und 3 des Steuergesetzes) zu dem Satz berechnet, der sich für den Gewinn allein ergibt.
 
@@ -283,21 +281,21 @@ Verlustausgleich
 
 ## 4. Steuerfestsetzung 34
 
-§ 25 35            Veranlagungsbehörde und Delegation
+§ 25 35         Veranlagungsbehörde und Delegation
 
-## 1 Der Gemeinderat ist Veranlagungsbehörde.
+## 1 Die Gemeinde ist Veranlagungsbehörde.
 
-## 2 Er kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, eine Verwaltungsstelle bezeichnen.
+## 2 Sie kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
 
-## 3 Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
+## 3 Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Grundstückgewinnsteuer zuständige Stelle der Gemeinde der Gemeinderat.
 
 ### § 26 <a id="art-26"></a>
 
 Selbsteinschätzung
 
-## 1 Der Gemeinderat fordert, sobald er von der Veräusserung Kenntnis erhalten hat, den Veräusserer auf, binnen 30 Tagen die zur Berechnung der Grundstückgewinnsteuer notwendigen Angaben zu machen und die entsprechenden Beweismittel aufzulegen. Die Frist kann erstreckt werden. 36 
+## 1 Die Gemeinde fordert, sobald sie von der Veräusserung Kenntnis erhalten hat, den Veräusserer auf, binnen 30 Tagen die zur Berechnung der Grundstückgewinnsteuer notwendigen Angaben zu machen und die entsprechenden Beweismittel aufzulegen. Die Frist kann erstreckt werden. 36 
 
-## 2 In den Fällen, in denen kein Grundbucheintrag erfolgt, hat der Veräusserer innert 30 Tagen seit der Veräusserung dem Gemeinderat den Abgabetatbestand zu melden und die entsprechenden Beweismittel vorzulegen. Die Frist für die Vorlage von Beweismitteln kann erstreckt werden. 36 
+## 2 In den Fällen, in denen kein Grundbucheintrag erfolgt, hat der Veräusserer innert 30 Tagen seit der Veräusserung der Gemeinde den Abgabetatbestand zu melden und die entsprechenden Beweismittel vorzulegen. Die Frist für die Vorlage von Beweismitteln kann erstreckt werden. 36 
 
 ## Absätze 3–5 37
 
@@ -323,9 +321,7 @@ Selbsteinschätzung
 
 ## 1 Gegen die Veranlagung kann bei der Veranlagungsbehörde innert 30 Tagen nach Zustellung schriftlich Einsprache erhoben werden. Die Bestimmungen von § 154 des Steuergesetzes gelten sinngemäss.
 
-## 2 Einspracheberechtigt sind der Veräusserer, die Dienststelle Steuern des Kantons 40a , der
-
-## Regierungsstatthalter sowie der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer übernommen hat.
+## 2 Einspracheberechtigt sind der Veräusserer, die Dienststelle Steuern des Kantons 40a , der Regierungsstatthalter sowie der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer übernommen hat.
 
 ## 3 Wird das gesetzliche Pfandrecht beansprucht, ist auch der Grundeigentümer einspracheberechtigt.
 
@@ -361,9 +357,9 @@ Selbsteinschätzung
 
 ## 1 Für Zahlungserleichterungen und Erlass sind die Bestimmungen des Steuergesetzes sinngemäss anzuwenden. 
 
-## 2 Gesuche um Zahlungserleichterungen oder Erlass sind beim Gemeinderat einzureichen. Er entscheidet endgültig über die Gewährung von Zahlungserleichterungen.
+## 2 Gesuche um Zahlungserleichterungen oder Erlass sind bei der Gemeinde einzureichen. Sie entscheidet endgültig über die Gewährung von Zahlungserleichterungen. 44a 
 
-## 3 Der Gemeinderat kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den übrigen Fällen.
+## 3 Die Gemeinde kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den übrigen Fällen. 44a 
 
 ### § 32 <a id="art-32"></a>
 
@@ -393,9 +389,7 @@ Pfandrecht
 
 ## 6. Revision und Berichtigung der Steuerfestsetzung
 
-§ 34a 49         1. Revision
-
-## a. allgemein
+§ 34a 49          1. Revision a. allgemein
 
 ## Für die Revision sind unter Vorbehalt der Regelung dieses Gesetzes die Bestimmungen des Steuergesetzes sinngemäss anzuwenden.
 
@@ -429,11 +423,9 @@ c. von Amtes wegen
 
 d. Befristung
 
-## 1 Der Anspruch auf Revision erlischt in den Fällen von § 35 Ziffer 1, 2 und 4 und § 36 Ziffer 1 und 2 ein Jahr nach dem Zeitpunkt, in dem er entstanden ist, jedenfalls aber fünf Jahre nach Rechtskraft der Veranlagung. 54
+## 1 Der Anspruch auf Revision erlischt in den Fällen von § 35 Ziffer 1, 2 und 4 und § 36 Ziffer 1 und 2 ein Jahr nach dem Zeitpunkt, in dem er entstanden ist, jedenfalls aber fünf Jahre nach Rechtskraft der Veranlagung. 54 
 
-## 2 Die Revision gemäss § 35 Ziffer 3 ist binnen einem Jahr, nachdem sie sich als notwendig herausgestellt hat, zu verlangen und erstreckt sich auf Steuerfestsetzungen, die nicht mehr als fünf Jahre vor dem mit Verlust
-
-## getätigten Rechtsgeschäft zurückliegen.
+## 2 Die Revision gemäss § 35 Ziffer 3 ist binnen einem Jahr, nachdem sie sich als notwendig herausgestellt hat, zu verlangen und erstreckt sich auf Steuerfestsetzungen, die nicht mehr als fünf Jahre vor dem mit Verlust getätigten Rechtsgeschäft zurückliegen.
 
 ## 3 Vorbehalten bleiben Nachsteuer und Busse gemäss den §§ 38a und 39. 54
 
@@ -443,7 +435,7 @@ d. Befristung
 
 ## 2 Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden.
 
-## § 38 <sup>bis</sup>56 <a id="art-38bis"></a>
+## § 38 bis 56 <a id="art-38bis"></a>
 
 § 38a 57       3. Nachsteuer
 
@@ -465,9 +457,7 @@ d. Befristung
 
 ## 2 Die Busse wird von der Veranlagungsbehörde oder der Beschwerdeinstanz ausgesprochen.
 
-## 3 Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre nach der
-
-## steuerbegründenden Veräusserung, für welche die Steuer nicht oder unvollständig veranlagt wurde, oder zehn Jahre nachdem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde.
+## 3 Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre nach der steuerbegründenden Veräusserung, für welche die Steuer nicht oder unvollständig veranlagt wurde, oder zehn Jahre nachdem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde.
 
 ## 4 Für die Bezugsverjährung gilt § 34.
 
@@ -499,13 +489,15 @@ d. Befristung
 
 § 48 67         Beschwerde an das Bundesgericht
 
-## Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 67a können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
+## Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 67a können die betroffene Person, die
+
+## Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
 
 ## 9. Aufteilung des Steuerertrags 68
 
 § 49 69         Aufteilung
 
-## 1 Der Anteil der Einwohnergemeinde am Steuerertrag einschliesslich der Bussen beträgt sieben Neuntel, derjenige des Kantons zwei Neuntel.
+## 1 Der Steuerertrag, einschliesslich der Bussen, geht zur einen Hälfte an die Einwohnergemeinde und zur andern an den Kanton. 69a 
 
 ## 2 Die Einwohnergemeinde, welche die Veranlagung und den Bezug vornimmt, erhält eine vom Regierungsrat festzulegende Veranlagungs- und Inkassoprovision.
 
@@ -531,7 +523,9 @@ d. Befristung
 
 § 52a 75       Übergangsbestimmung der Änderung vom 22. November 1999
 
-## 1 Die vor Inkrafttreten dieser Änderung erfolgten Veräusserungen werden ohne Rücksicht auf den Zeitpunkt der Veranlagung nach dem bisherigen Recht besteuert. Stichtag ist der Tag der Anmeldung beim Grundbuch oder der Tag des jeweiligen Vertragsabschlusses, sofern kein Grundbucheintrag erfolgt. Für das Verfahren gelten die neuen Bestimmungen.
+## 1 Die vor Inkrafttreten dieser Änderung erfolgten Veräusserungen werden ohne Rücksicht auf den Zeitpunkt der Veranlagung nach dem bisherigen Recht besteuert. Stichtag ist der Tag der Anmeldung beim Grundbuch
+
+## oder der Tag des jeweiligen Vertragsabschlusses, sofern kein Grundbucheintrag erfolgt. Für das Verfahren gelten die neuen Bestimmungen.
 
 ## 2 Bei Veräusserung von Grundstücken, die als Realersatz gemäss § 4 Absatz 1 Ziffer4 in der vom 1. Januar 1975 bis 31. Dezember 2000 gültigen Fassung erworben wurden, ist der wieder angelegte Gewinn vom Anlagewert abzurechnen.
 
@@ -627,9 +621,9 @@ d. Befristung
 
 34 Gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der bisherige Zwischentitel vor § 26 neu zu Zwischentitel vor § 25.
 
-35 Der am 17. September 1974 (G XVIII 639) aufgehobene § 25 wurde durch das Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, in neuer Fassung wieder eingefügt.
+35 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-36 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden die Absätze 1 und 2 neu gefasst.
+36 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 37 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
@@ -649,6 +643,8 @@ d. Befristung
 
 44 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
+44a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 45 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben.
 
 46 Eingefügt durch Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
@@ -657,9 +653,7 @@ d. Befristung
 
 48 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
-49 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
-
-50 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz neu gefasst sowie Ziffer 4 eingefügt.
+49 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 50 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz neu gefasst sowie Ziffer 4 eingefügt.
 
 51 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95).
 
@@ -703,15 +697,17 @@ d. Befristung
 
 69 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
+69a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
 70 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 50 durch Änderung der Paragraphierung zu § 53; gleichzeitig wurde ein neuer § 50 eingefügt.
 
 71 Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
 
 72 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
 
-73 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+73 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639). 74 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 49 durch Änderung der Paragraphierung zu § 52.
 
-74 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 49 durch Änderung der Paragraphierung zu § 52. 75 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+75 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 76 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 50 durch Änderung der Paragraphierung zu § 53.
 
@@ -773,3 +769,5 @@ Baugesetz
 | 10. | Steuergesetz, | 11. 9. 06 | K 2006 2181 | G 2007 9 | §§ 4, 47 | geändert |
 |---|---|---|---|---|---|---|
 | Änderung | § 48 | eingefügt |
+| 11. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 25, 26, 31a | geändert |
+| 12. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 49 | geändert |

@@ -3,7 +3,7 @@ canton: "LU"
 nr: "901"
 title: "Einführungsgesetz zum Bundesbeschluss zugunsten wirtschaftlicher Erneuerungsgebiete vom 6. Oktober 1995"
 link: "https://www.lexfind.ch/fe/de/tol/10889"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 in_force_since: "2004-04-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ Voraussetzungen
 
 ## 1 Der Kanton kann Vorhaben der privaten Wirtschaft zur Schaffung und Neuausrichtung von Arbeitsplätzen in den wirtschaftlichen Erneuerungsgebieten fördern, wenn der Bund seinerseits in Anwendung des Bundesbeschlusses zugunsten wirtschaftlicher Erneuerungsgebiete vom 6. Oktober 1995 2 Bürgschaften, Zinskostenbeiträge oder Steuererleichterungen gewährt.
 
-## 2 Steuererleichterungen können nur im Einvernehmen mit dem Gemeinderat der Gemeinde, in der das Vorhaben ausgeführt wird, gewährt werden.
+## 2 Steuererleichterungen können nur im Einvernehmen mit der Gemeinde, in der das Vorhaben ausgeführt wird, gewährt werden. 2a 
 
 ## 3 Im übrigen richten sich die Voraussetzungen nach den Bundesvorschriften.
 
@@ -59,7 +59,7 @@ Entscheid
 
 ## 1 Gesuche nach Artikel 7 des Bundesbeschlusses zugunsten wirtschaftlicher Erneuerungsgebiete 4 sind mit den nach den Bundesvorschriften erforderlichen Unterlagen der vom Regierungsrat als zuständig bezeichneten Dienststelle einzureichen.
 
-## 2 Die zuständige Dienststelle unterbreitet das Gesuch dem Finanzdepartement zur Vernehmlassung und holt bei Gesuchen um Gewährung von Steuererleichterungen die Stellungnahme des Gemeinderates der Gemeinde ein, in der das Vorhaben ausgeführt wird.
+## 2 Die zuständige Dienststelle unterbreitet das Gesuch dem Finanzdepartement zur Vernehmlassung und holt bei Gesuchen um Gewährung von Steuererleichterungen die Stellungnahme der Gemeinde ein, in der das Vorhaben ausgeführt wird. 4a 
 
 ## 3 Die zuständige Dienststelle leitet das Gesuch mit dem Entscheid des Regierungsrates der zuständigen Bundesstelle weiter.
 
@@ -67,7 +67,7 @@ Entscheid
 
 Vollzug
 
-## 1 Die Dienststelle Steuern des Kantons 4a verfügt nach dem Entscheid des Eidgenössischen Volkswirtschaftsdepartementes die Steuererleichterungen bei der direkten Bundessteuer.
+## 1 Die Dienststelle Steuern des Kantons 4b verfügt nach dem Entscheid des Eidgenössischen Volkswirtschaftsdepartementes die Steuererleichterungen bei der direkten Bundessteuer.
 
 ## 2 Im Übrigen trifft die zuständige Dienststelle die erforderlichen Anordnungen und Massnahmen und überwacht insbesondere die Verwendung der staatlichen Mittel. 5 
 
@@ -99,11 +99,15 @@ Inkrafttreten
 
 2 SR 951.93
 
+2a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 148).
 
 4 SR 951.93
 
-4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
+4a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+4b Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 
 5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 148).
 
@@ -114,3 +118,4 @@ Inkrafttreten
 | Änderung | Jahrgang | Jahrgang | Änderung |
 | Seite | Seite |
 | 1. | Änderung | 19. 1. 04 | K 2004 219 | G 2004 148 | §§ 5, 6 | geändert |
+| 2. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 3, 5 | geändert |

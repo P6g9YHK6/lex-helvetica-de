@@ -4,7 +4,7 @@ nr: "892a"
 title: "Sozialhilfeverordnung"
 short: "SHV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892a"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2005-07-01"
@@ -17,9 +17,9 @@ source_format: "pdf"
 
 ## Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 69 Absatz 1 des Organisationsgesetzes vom 13. März 1995 1 sowie die §§ 30 Absatz 2, 56, 70 und 78 des Sozialhilfegesetzes vom 24. Oktober 1989 2 , 3 
+## gestützt auf die §§ 30 Absatz 3, 56 Absatz 2 und 70 des Sozialhilfegesetzes vom 24. Oktober 1989 1 , 2
 
-## auf Antrag des Gesundheits- und Sozialdepartementes, 4
+## auf Antrag des Gesundheits- und Sozialdepartementes, 3
 
 ## beschliesst:
 
@@ -31,9 +31,9 @@ source_format: "pdf"
 
 Wohnsitz
 
-## 1 Wohnsitz im Sinn dieser Verordnung ist der Wohnsitz nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger 5 (§ 5 Absatz 1 des Sozialhilfegesetzes).
+## 1 Wohnsitz im Sinn dieser Verordnung ist der Wohnsitz nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger 4 (§ 5 Absatz 1 des Sozialhilfegesetzes).
 
-## 2 Zivilrechtlicher Wohnsitz im Sinn dieser Verordnung ist der Wohnsitz nach den Bestimmungen des Schweizerischen Zivilgesetzbuches (ZGB) 6 .
+## 2 Zivilrechtlicher Wohnsitz im Sinn dieser Verordnung ist der Wohnsitz nach den Bestimmungen des Schweizerischen Zivilgesetzbuches (ZGB) 5 .
 
 ## 2. Einreichen der Gesuche
 
@@ -41,9 +41,9 @@ Wohnsitz
 
 Fördernde Hilfe
 
-## 1 Das Gesuch um fördernde Hilfe des Kantons ist beim Gesundheits- und Sozialdepartement einzureichen. 7
+## 1 Das Gesuch um fördernde Hilfe des Kantons ist beim Gesundheits- und Sozialdepartement einzureichen. 6
 
-## 2 Das Gesuch um fördernde Hilfe der Einwohnergemeinde 8 ist beim Sozialamt einzureichen.
+## 2 Das Gesuch um fördernde Hilfe der Einwohnergemeinde 7 ist beim Sozialamt einzureichen.
 
 ### § 3 <a id="art-3"></a>
 
@@ -61,7 +61,7 @@ Wirtschaftliche Sozialhilfe
 
 ## 3 Ein Notfall besteht, wenn jemand ausserhalb seiner Wohnsitzgemeinde wegen Erkrankung, Unfall oder aus andern Gründen unaufschiebbarer Hilfe bedarf.
 
-§ 5 8a           Inkassohilfe
+§ 5 8             Inkassohilfe
 
 ## Der unterhaltsberechtigte Ehegatte oder eingetragene Partner und das unterhaltsberechtigte Kind haben das Gesuch um unentgeltliche Inkassohilfe beim Sozialamt ihres zivilrechtlichen Wohnsitzes einzureichen.
 
@@ -77,13 +77,9 @@ Mutterschaftsbeihilfe
 
 ## Die Mutter hat das Gesuch um Mutterschaftsbeihilfe beim Sozialamt ihres zivilrechtlichen Wohnsitzes einzureichen.
 
-### § 8 <a id="art-8"></a>
+## § 8 9 <a id="art-8"></a>
 
-Beiträge an die Baukosten von Heimen und sonstigen Einrichtungen
-
-## Das Gesuch um Baukostenbeiträge ist beim Kantonalen Sozialamt einzureichen.
-
-## § 9 9 <a id="art-9"></a>
+## § 9 10 <a id="art-9"></a>
 
 ### § 10 <a id="art-10"></a>
 
@@ -91,9 +87,9 @@ Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen
 
 ## 1 Das Gesuch um die Bewilligung, bis zu drei Betagten über 65 Jahren, Behinderten oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege zu gewähren, ist beim Sozialamt der Gemeinde einzureichen, in der diese Tätigkeit ausgeübt werden soll.
 
-## 2 Das Gesuch um die Bewilligung, mehr als drei Betagten über 65 Jahren, Behinderten oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege zu gewähren, ist beim Kantonalen Sozialamt einzureichen.
+## 2 Das Gesuch um die Bewilligung, mehr als drei Betagten über 65 Jahren, Behinderten oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege zu gewähren, ist bei der Dienststelle Soziales und Gesellschaft 11 einzureichen.
 
-§ 11 10         Andere zuständige Stellen
+§ 11 12         Andere zuständige Stellen
 
 ## Das Gesundheits- und Sozialdepartement und andere zuständige Stellen und die Gemeinden können für die Entgegennahme der Gesuche andere öffentliche oder private Stellen als zuständig bezeichnen.
 
@@ -109,7 +105,7 @@ Begründung und Rechtsbehelf
 
 ## 3 Einspracheentscheide sind zu begründen und mit einer Rechtsmittelbelehrung zu versehen.
 
-## 4 Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes vom 3. Juli 1972 11 .
+## 4 Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes vom 3. Juli 1972 13 .
 
 ## 4. Auszahlung
 
@@ -121,13 +117,13 @@ Grundsatz
 
 ## II. Wirtschaftliche Sozialhilfe
 
-## 1. Umfang der wirtschaftlichen Sozialhilfe 12
+## 1. Umfang der wirtschaftlichen Sozialhilfe 14
 
-§ 13a 13       Integrationszulage für Nichterwerbstätige
+§ 13a 15       Integrationszulage für Nichterwerbstätige
 
 ## In Abweichung von den Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) beträgt die Integrationszulage für Nichterwerbstätige, die das 16. Altersjahr vollendet haben, je nach der erbrachten Leistung und ihrer Bedeutung für den Integrationsprozess Fr. 100.– bis 200.– pro Person und Monat.
 
-§ 13b 14       Einkommens-Freibeträge für Erwerbstätige
+§ 13b 16       Einkommens-Freibeträge für Erwerbstätige
 
 ## 1 In Konkretisierung der SKOS-Richtlinien wird die Obergrenze für den Einkommens-Freibetrag für Erwerbstätige im ersten Arbeitsmarkt, welche das 16. Altersjahr vollendet haben, auf Fr. 500.– pro Person und Monat festgelegt. Die Freibeträge werden, abhängig vom Beschäftigungsumfang, wie folgt festgelegt:
 
@@ -137,11 +133,9 @@ Beschäftigungsumfang <sup>Einkommens-Freibetrag</sup> (100 Prozent = 180 oder m
 
 ## 2 Erwerbseinkommen von weniger als Fr. 100.– pro Person und Monat gelten als Freibeträge und werden nicht mit der wirtschaftlichen Sozialhilfe verrechnet.
 
-§ 13c 15       Obergrenze der kumulierten Integrationszulagen und der Erwerbsfreibeträge
+§ 13c 17       Obergrenze der kumulierten Integrationszulagen und der Erwerbsfreibeträge
 
-## Die Obergrenze der kumulierten Integrationszulagen und der Erwerbsfreibeträge beträgt pro Haushalt und
-
-## pro Monat Fr. 850.–.
+## Die Obergrenze der kumulierten Integrationszulagen und der Erwerbsfreibeträge beträgt pro Haushalt und pro Monat Fr. 850.–.
 
 ## 2. Kostenersatzpflicht nach kantonalem Recht
 
@@ -151,25 +145,27 @@ Beschäftigungsumfang <sup>Einkommens-Freibetrag</sup> (100 Prozent = 180 oder m
 
 Meldung an die kostenersatzpflichtige Gemeinde
 
-## 1 Ist die Gemeinde des Wohnsitzes oder des Aufenthaltsorts des Hilfebedürftigen nicht kostenpflichtig (§§ 34 und 35 des Sozialhilfegesetzes), meldet das Sozialamt innert 20 Tagen seit der Gewährung der wirtschaftlichen Sozialhilfe den Entscheid an das Sozialamt der kostenersatzpflichtigen Gemeinde (§ 74 Sozialhilfegesetz). 16 
+## 1 Ist die Gemeinde des Wohnsitzes oder des Aufenthaltsorts des Hilfebedürftigen nicht kostenpflichtig (§§ 34 und 35 des Sozialhilfegesetzes), meldet das Sozialamt innert 20 Tagen seit der Gewährung der wirtschaftlichen Sozialhilfe den Entscheid an das Sozialamt der kostenersatzpflichtigen Gemeinde (§ 74 Sozialhilfegesetz). 18 
 
 ## 2 Bestehen Zweifel über die Kostenersatzpflicht einer Gemeinde, meldet das Sozialamt den Entscheid an das Sozialamt der vorherigen Wohnsitzgemeinde und der Heimatgemeinde des Hilfebedürftigen.
 
-## 3 Das meldende Sozialamt teilt dem Sozialamt der kostenersatzpflichtigen Gemeinde oder der vorherigen Wohnsitzgemeinde sowie der Heimatgemeinde die Gründe für die Gewährung der wirtschaftlichen Sozialhilfe und für die Kostenersatzpflicht mit. 17 
+## 3 Das meldende Sozialamt teilt dem Sozialamt der kostenersatzpflichtigen Gemeinde oder der vorherigen Wohnsitzgemeinde sowie der Heimatgemeinde die Gründe für die Gewährung der wirtschaftlichen Sozialhilfe und für die Kostenersatzpflicht mit. 19 
 
-§ 15 18         Nichtanerkennung
+§ 15 20         Nichtanerkennung
 
 ## 1 Anerkennt das Sozialamt den Entscheid des meldenden Sozialamtes über die wirtschaftliche Sozialhilfe oder das Begehren auf Kostenersatzpflicht nicht, hat es beim meldenden Sozialamt innert 20 Tagen begründet Widerspruch zu erheben.
 
 ## 2 Wird die Frist nicht eingehalten, kann das meldende Sozialamt die von ihm geleistete wirtschaftliche Sozialhilfe bis zum Eingang des Widerspruchs in Rechnung stellen.
 
-## 3 Streitige Ansprüche auf Kostenersatz sind mit verwaltungsrechtlicher Klage nach den §§ 164–172 des Gesetzes über die Verwaltungsrechtspflege 19 geltend zu machen.
+## 3 Streitige Ansprüche auf Kostenersatz sind mit verwaltungsrechtlicher Klage nach den §§ 164–172 des Gesetzes über die Verwaltungsrechtspflege 21 geltend zu machen.
 
-§ 16 20              Meldung an die vorletzte Wohnsitzgemeinde
+§ 16 22              Meldung an die vorletzte Wohnsitzgemeinde
 
 ## 1 Wird im Widerspruch dargetan, die vorletzte Wohnsitzgemeinde des Hilfebedürftigen sei kostenersatzpflichtig, hat das meldende Sozialamt dies der vorletzten Wohnsitzgemeinde des Hilfebedürftigen innert 20 Tagen seit Eingang des Widerspruchs anzuzeigen. § 14 Absatz 3 der Verordnung gilt sinngemäss.
 
-## 2 Anerkennt das Sozialamt der vorletzten Wohnsitzgemeinde den Entscheid über die wirtschaftliche Sozialhilfe oder die Kostenersatzpflicht nicht, gilt das Verfahren gemäss § 15.
+## 2 Anerkennt das Sozialamt der vorletzten Wohnsitzgemeinde den Entscheid über die wirtschaftliche
+
+## Sozialhilfe oder die Kostenersatzpflicht nicht, gilt das Verfahren gemäss § 15.
 
 ### § 17 <a id="art-17"></a>
 
@@ -179,19 +175,19 @@ Rechnungsstellung
 
 ## 2 Die Rechnung ist innert 30 Tagen zu begleichen.
 
-## Absatz 3 21
+## Absatz 3 23
 
 ## b. Verfahren zwischen den Gemeinden und dem Kanton
 
-§ 18 22         Meldung bei Kostenersatzpflicht des Kantons
+§ 18 24         Meldung bei Kostenersatzpflicht des Kantons
 
-## Ist der Kanton kostenersatzpflichtig (§ 33 Sozialhilfegesetz), erlässt das Sozialamt der Wohnsitzgemeinde oder des Aufenthaltsorts des Hilfebedürftigen innert 20 Tagen seit der Gewährung der wirtschaftlichen Sozialhilfe eine Meldung an das Kantonale Sozialamt.
+## Ist der Kanton kostenersatzpflichtig (§ 33 Sozialhilfegesetz), erlässt das Sozialamt der Wohnsitzgemeinde oder des Aufenthaltsorts des Hilfebedürftigen innert 20 Tagen seit der Gewährung der wirtschaftlichen Sozialhilfe eine Meldung an die Dienststelle Soziales und Gesellschaft.
 
-§ 19 23         Meldung bei Kostenersatzpflicht einer Gemeinde
+§ 19 25         Meldung bei Kostenersatzpflicht einer Gemeinde
 
-## Ist eine Gemeinde gegenüber dem Kanton kostenersatzpflichtig (§ 34 Sozialhilfegesetz), erlässt das Kantonale Sozialamt innert 20 Tagen seit der Meldung des Wohnsitz- oder Aufenthaltskantons eine Meldung an das Sozialamt der kostenersatzpflichtigen Gemeinde.
+## Ist eine Gemeinde gegenüber dem Kanton kostenersatzpflichtig (§ 34 Sozialhilfegesetz), erlässt die Dienststelle Soziales und Gesellschaft innert 20 Tagen seit der Meldung des Wohnsitz- oder Aufenthaltskantons eine Meldung an das Sozialamt der kostenersatzpflichtigen Gemeinde.
 
-§ 20 24         Rechtsverweis
+§ 20 26         Rechtsverweis
 
 ## Im Verhältnis zwischen den Gemeinden und dem Kanton sind im übrigen die Bestimmungen des § 14 Absätze 2 und 3 und der §§ 15–17 sinngemäss anzuwenden.
 
@@ -201,11 +197,11 @@ Rechnungsstellung
 
 Zuständigkeiten
 
-## 1 Zuständige kantonale Stelle nach den Artikeln 29 und 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 25 ist das Kantonale Sozialamt.
+## 1 Zuständige kantonale Stelle nach den Artikeln 29 und 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 27 ist die Dienststelle Soziales und Gesellschaft.
 
-## 2 Zuständig zum Erlass von Abweisungsbeschlüssen und zur Beschwerdeführung nach Artikel 34 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger 25 ist das Gesundheits- und Sozialdepartement.
+## 2 Zuständig zum Erlass von Abweisungsbeschlüssen und zur Beschwerdeführung nach Artikel 34 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger 27 ist das Gesundheits- und Sozialdepartement.
 
-## 4. Rückerstattung und Verwandtenunterstützung 26
+## 4. Rückerstattung und Verwandtenunterstützung 28
 
 ### § 22 <a id="art-22"></a>
 
@@ -213,7 +209,7 @@ Zuständigkeiten
 
 ## 1 Für Rückerstattungsentscheide ist die Sozialbehörde der Gemeinde zuständig, welche die wirtschaftliche Sozialhilfe zuletzt geleistet hat.
 
-## 2 Für die Geltendmachung der Verwandtenunterstützung (§ 36 Sozialhilfegesetz) ist die Sozialbehörde der Gemeinde zuständig, welche die wirtschaftliche Sozialhilfe leistet. 27 
+## 2 Für die Geltendmachung der Verwandtenunterstützung (§ 36 Sozialhilfegesetz) ist die Sozialbehörde der Gemeinde zuständig, welche die wirtschaftliche Sozialhilfe leistet. 29 
 
 ## III. Inkassohilfe und Bevorschussung
 
@@ -249,11 +245,11 @@ Rechtstitel
 
 ## d. Entscheide über vorsorgliche Massnahmen im Vaterschaftsverfahren (Art. 283 ZGB),
 
-## e. rechtskräftige Unterhaltsurteile (Art. 279 ZGB) oder Entscheide über vorsorgliche Massnahmen im Unterhaltsverfahren (Art. 281 ZGB).
+## e. rechtskräftige Unterhaltsurteile (Art. 279 ZGB) oder Entscheide über vorsorgliche Massnahmen im
 
-## 3 Andere Rechtstitel berechtigen nur zu einer Bevorschussung, wenn sie vorher von der Sozialbehörde
+## Unterhaltsverfahren (Art. 281 ZGB).
 
-## anerkannt worden sind. Dazu gehören insbesondere
+## 3 Andere Rechtstitel berechtigen nur zu einer Bevorschussung, wenn sie vorher von der Sozialbehörde anerkannt worden sind. Dazu gehören insbesondere
 
 ## a. schriftliche Vereinbarungen oder Schuldanerkennungen über Unterhaltsbeiträge ohne vormundschaftliche oder richterliche Genehmigung,
 
@@ -267,9 +263,9 @@ Einkommensgrenze
 
 ## a. des Elternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, Fr. 33000.– pro Jahr übersteigt oder
 
-## b. des Stiefelternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, Fr. 50000.– pro Jahr übersteigt. 28 
+## b. des Stiefelternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, Fr. 50000.– pro Jahr übersteigt. 30 
 
-## 2 Für jedes Kind, das vom Eltern- beziehungsweise Stiefelternteil unterhalten wird, erhöhen sich die in Absatz 1 festgesetzten Einkommensgrenzen um Fr. 10000.– pro Jahr. 29 
+## 2 Für jedes Kind, das vom Eltern- beziehungsweise Stiefelternteil unterhalten wird, erhöhen sich die in Absatz 1 festgesetzten Einkommensgrenzen um Fr. 10000.– pro Jahr. 31 
 
 ## 3 Massgebend ist das Reineinkommen gemäss der letzten Steuerveranlagung.
 
@@ -279,11 +275,11 @@ Einkommensgrenze
 
 Vermögensgrenze
 
-## 1 Kein Anspruch auf Bevorschussung besteht, wenn das Reinvermögen nach Steuergesetz 30 , 31
+## 1 Kein Anspruch auf Bevorschussung besteht, wenn das Reinvermögen nach Steuergesetz 32 , 33
 
 ## a. des Elternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, Fr. 33000.– übersteigt oder
 
-## b. des Stiefelternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, Fr. 55000.– übersteigt. 32
+## b. des Stiefelternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, Fr. 55000.– übersteigt. 34
 
 ## 2 Massgebend ist das Reinvermögen gemäss der letzten Steuerveranlagung.
 
@@ -345,47 +341,23 @@ Unterzeichnen von Unterlagen
 
 Verwendung eingehender Zahlungen
 
-## 1 Die Verwendung eingehender Zahlungen richtet sich nach den Artikeln 85 ff. des Schweizerischen Obligationenrechts (OR) vom 30. März 1911 33 .
+## 1 Die Verwendung eingehender Zahlungen richtet sich nach den Artikeln 85 ff. des Schweizerischen Obligationenrechts (OR) vom 30. März 1911 35 .
 
 ## 2 Das Sozialamt hat dem unterhaltsberechtigten Kind einen allfälligen Überschuss auszubezahlen.
 
 ## IV. Mutterschaftsbeihilfe
 
-## § 33 Höhe <a id="art-33"></a>
+## §§ 33 und 34 36
 
-## Die Höhe der Mutterschaftsbeihilfe ergibt sich aus der Differenz zwischen dem sozialen Existenzminimum der Familie und der Summe des anrechenbaren Einkommens und des anrechenbaren Vermögens.
+§ 35 37         Umfang
 
-§ 34 34         Soziales Existenzminimum der Familie
-
-## Das soziale Existenzminimum der Familie berechnet sich nach den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe. Wenn die anspruchsberechtigte Mutter während der Dauer des Anspruchs auf Mutterschaftsbeihilfe ihre Erwerbstätigkeit aufgibt oder keine solche aufnimmt, dürfen die Beiträge nicht gekürzt werden.
-
-### § 35 <a id="art-35"></a>
-
-Anrechenbares Einkommen
-
-## Anrechenbares Einkommen sind 34a
-
-## a. das Erwerbseinkommen nach Abzug der Sozialversicherungsbeiträge,
-
-## b. familien-, ehe- und partnerschaftsrechtliche Unterhaltsbeiträge, 34a
-
-## c. Kinder- und Familienzulagen,
-
-## d. Leistungen der AHV, IV, EL, SUVA, EMV, ALV und von privaten Versicherungen und Krankenkassen,
-
-## e. Leistungen des Arbeitgebers,
-
-## f. bevorschusste Unterhaltsbeiträge,
-
-## g. bevorschusste Krankenkassenprämien, 35
-
-## h. Leistungen Dritter 35 .
+## Für den Umfang der Mutterschaftsbeihilfe gelten die SKOS-Richtlinien sowie die §§ 13a–13c.
 
 ### § 36 <a id="art-36"></a>
 
 Vermögensgrenze
 
-## 1 Der Anspruch auf Mutterschaftsbeihilfe entfällt, wenn das Reinvermögen nach Steuergesetz bei der alleinstehenden Mutter Fr. 33000.– und bei im gleichen Haushalt lebenden Eltern Fr. 44000.– übersteigt. 36 
+## 1 Der Anspruch auf Mutterschaftsbeihilfe entfällt, wenn das Reinvermögen nach Steuergesetz bei der alleinstehenden Mutter Fr. 33000.– und bei im gleichen Haushalt lebenden Eltern Fr. 44000.– übersteigt. 38 
 
 ## 2 Massgebend ist das Reinvermögen gemäss der letzten Steuerrechnung.
 
@@ -413,195 +385,41 @@ Unterlagen zum Gesuch
 
 ## 2 Das Sozialamt kann weitere Unterlagen einverlangen.
 
-## §§ 38 und 39 37
+## §§ 38 und 39 39
 
-## V. Beiträge an die Baukosten von Heimen und sonstigen Einrichtungen
+## V. Sozialhilfe für Personen aus dem Asylbereich 40
 
-## 1. Verfahren
+## Zwischentitel 41
 
-## a. Ordentliches Verfahren
+## § 40 42 <a id="art-40"></a>
 
-### § 40 <a id="art-40"></a>
+## Die Einzelheiten der Sozialhilfe für Personen aus dem Asylbereich sind in der Kantonalen Asylverordnung vom 30. November 2007 43 geregelt. 
 
-Projektanmeldung
+## §§ 41 und 42 44
 
-## 1 Wer vom Kanton für den Bau, Umbau oder Ausbau eines Heims oder einer sonstigen Einrichtung Beiträge beansprucht, hat das Projekt dem Kantonalen Sozialamt anzumelden.
+## Zwischentitel 45
 
-## 2 Mit der Anmeldung sind folgende Unterlagen beizubringen:
-
-## a. Angaben über die Trägerschaft, den Standort, das Heimkonzept und das Bedürfnis für das Projekt,
-
-## b. ein Raumprogramm,
-
-## c. eine Kostenschätzung,
-
-## d. Angaben über die Finanzierung des Projekts.
-
-## 3 Das Kantonale Sozialamt kann weitere Unterlagen einverlangen.
-
-## 4 Es prüft, ob dem Projekt grundsätzlich zugestimmt werden kann, und erstattet dem Gesundheits- und Sozialdepartement Bericht.
-
-### § 41 <a id="art-41"></a>
-
-Vorprojekt
-
-## 1 Nach der grundsätzlichen Zustimmung zum Projekt im Sinn des § 46 Unterabsatz a der Verordnung ist dem Kantonalen Sozialamt ein Vorprojekt einzureichen.
-
-## 2 Mit dem Vorprojekt sind folgende Unterlagen beizubringen:
-
-## a. ein genauer Projektbeschrieb,
-
-## b. die Situations- und Baupläne,
-
-## c. die kubischen Berechnungen,
-
-## d. die Kostenschätzung.
-
-## 3 Das Kantonale Sozialamt kann weitere Unterlagen einverlangen.
-
-## 4 Es bereinigt mit dem Gesuchsteller das Vorprojekt.
-
-### § 42 <a id="art-42"></a>
-
-Definitives Projekt
-
-## 1 Nach der Bereinigung des Vorprojekts ist dem Kantonalen Sozialamt das definitive Projekt einzureichen.
-
-## 2 Mit dem definitiven Projekt sind beizubringen
-
-## a. der definitive Projektbeschrieb,
-
-## b. die definitiven Situations- und Baupläne,
-
-## c. die definitiven kubischen Berechnungen,
-
-## d. der detaillierte Kostenvoranschlag,
-
-## e. der definitive Finanzierungsplan.
-
-## 3 Das Kantonale Sozialamt kann weitere Unterlagen einverlangen.
-
-## 4 Es prüft das definitive Projekt und erstattet dem Gesundheits- und Sozialdepartement Bericht.
-
-## b. Vereinfachtes Verfahren
-
-### § 43 <a id="art-43"></a>
-
-Grundsatz
-
-## 1 Bei Projekten mit veranschlagten Kosten bis 500000 Franken ist keine Projektanmeldung und kein Vorprojekt einzureichen.
-
-## 2 Die Begutachtung und die Zusicherung des Baukostenbeitrages erfolgt aufgrund des definitiven Projekts gemäss § 42 der Verordnung.
-
-## 2. Zuständigkeiten
-
-§ 44 38         Kantonale Dienststelle Immobilien 39
-
-## 1 Die kantonale Dienststelle Immobilien 39 begutachtet das angemeldete Projekt, das Vorprojekt und das definitive Projekt, ermittelt die anrechenbaren Baukosten und prüft die Bauabrechnung. Sie kann verwaltungsexterne Baufachleute beiziehen.
-
-## 2 Begutachtet werden insbesondere der Standort, das Konzept, das Raumprogramm und die Einrichtungen.
-
-## 3 Die Kosten der Begutachtung gehen zu Lasten der Trägerschaft des Heims.
-
-## 4 Die kantonale Dienststelle Immobilien 39 erstattet dem Kantonalen Sozialamt Bericht.
-
-### § 45 <a id="art-45"></a>
-
-Gesundheits- und Sozialdepartement
-
-## Das Gesundheits- und Sozialdepartement ist zuständig,
-
-## a. Baukostenbeiträge an das definitive Projekt bis zu 75000 Franken zuzusichern,
-
-## b. Projektänderungen mit zusätzlichen Kosten bis zu 150000 Franken zu genehmigen.
-
-### § 46 <a id="art-46"></a>
-
-Regierungsrat
-
-## Der Regierungsrat ist zuständig,
-
-## a. dem Projekt im Sinn von § 40 Absatz 4 der Verordnung grundsätzlich zuzustimmen, wenn es insbesondere in bezug auf das Bedürfnis, den Standort, das Konzept und das Raumprogramm dem öffentlichen Interesse entspricht,
-
-## b. Baukostenbeiträge an das definitive Projekt über 75 000 Franken zuzusichern,
-
-## c. Projektänderungen mit zusätzlichen Kosten über 150000 Franken zu genehmigen.
-
-## 3. Höhe und Berechnung der Baukostenbeiträge
-
-§ 47 40        Abstufung der Baukostenbeiträge
-
-## 1 Bei Altersheimen betragen die Baukostenbeiträge für
-
-## a. Gemeinden mit einem Steuerbedarf unter dem Maximalsteuerfuss bei einer Abweichung von mehr als 0,3 bis 0,4 Einheiten 5 Prozent bei einer Abweichung von mehr als 0,2 bis 0,3 Einheiten 7 Prozent bei einer Abweichung bis 0,2 Einheiten 9 Prozent
-
-## b. Gemeinden mit einem Steuerbedarf in der Höhe des Maximalsteuerfusses oder über dem Maximalsteuerfuss bei einer Abweichung bis 0,2 Einheiten 11 Prozent bei einer Abweichung von mehr als 0,2 bis 0,3 Einheiten 14 Prozent bei einer Abweichung von mehr als 0,3 bis 0,4 Einheiten 17 Prozent
-
-## bei einer Abweichung von mehr als 0,4 Einheiten 20 Prozent
-
-## 2 Bei Pflegeheimen und Pflegeabteilungen in Altersheimen betragen die Baukostenbeiträge für
-
-## a. Gemeinden mit einem Steuerbedarf unter dem Maximalsteuerfuss bei einer Abweichung von mehr als 0,3 bis 0,4 Einheiten 5 Prozent bei einer Abweichung von mehr als 0,2 bis 0,3 Einheiten 10 Prozent bei einer Abweichung bis 0,2 Einheiten 15 Prozent
-
-## b. Gemeinden mit einem Steuerbedarf in der Höhe des Maximalsteuerfusses oder über dem Maximalsteuerfuss bei einer Abweichung bis 0,2 Einheiten 21 Prozent bei einer Abweichung von mehr als 0,2 bis 0,3 Einheiten 27 Prozent bei einer Abweichung von mehr als 0,3 bis 0,4 Einheiten 33 Prozent bei einer Abweichung von mehr als 0,4 Einheiten 40 Prozent
-
-## 3 Sind mehrere Gemeinden Träger des Heims, ist für die Berechnung des Baukostenbeitrages der mittlere Steuerfuss massgebend. Er ist das mit der absoluten Steuerkraft (§ 7 Absatz 1 des Gesetzes über den direkten Finanzausgleich 41 ) der beteiligten Gemeinden gewogene arithmetische Mittel ihrer massgeblichen Steuerfüsse (§ 5 des Gesetzes über den direkten Finanzausgleich 41 ).
-
-§ 48 42            Anrechenbare Kosten
-
-## 1 Die Kosten des Landerwerbes oder des Baurechts, der Vorbereitungsarbeiten und der Umgebungsarbeiten werden angerechnet, soweit sie angemessen sind.
-
-## 2 Die Kosten für die Gebäude und die Betriebseinrichtungen werden angerechnet bis Fr. 179800.– pro Platz.
-
-## 3 Die Kosten für die erste Ausstattung werden angerechnet bis zu
-
-## a. Fr. 16000.– pro Altersheimplatz,
-
-## b. Fr. 24000.– pro Pflegeheimplatz.
-
-## 4 Die anrechenbaren Kosten gemäss den Absätzen 2 und 3 basieren auf dem Luzerner Baukostenindex (Wohnbaukostenindex der Gebäudeversicherung des Kantons Luzern), Stand Oktober 1990: 121,1 Punkte (1. April 1985: 100 Punkte). Sie werden periodisch der Teuerung angepasst.
-
-## 5 Die Kosten für die Erneuerung bestehender Bauten sind nur insoweit anrechenbar, als es sich um wertvermehrende Investitionen handelt.
-
-## 6 Bei allen Projekten sind die teuerungsbedingten Mehrkosten anrechenbar.
-
-## § 49 43 <a id="art-49"></a>
-
-### § 50 <a id="art-50"></a>
-
-Nicht anrechenbare Kosten
-
-## 1 Kosten, welche den Höchstansatz von § 49 der Verordnung übersteigen, sind nicht anrechenbar.
-
-## 2 Des weiteren sind folgende Kosten nicht anrechenbar:
-
-## a. Bundessubventionen und Subventionen der AHV und IV,
-
-## b. Kosten, die unter einem andern Titel subventioniert werden,
-
-## c. Finanzierungskosten,
-
-## d. Baunebenkosten mit Ausnahme von Kosten für Projektwettbewerbe und für Projektstudien von mehreren Architekten,
-
-## e. Kosten für den ordentlichen Unterhalt bestehender Bauten, fester Einrichtungen und Ausstattungen sowie deren Ersatz.
-
-### § 51 <a id="art-51"></a>
-
-Festlegung der anrechenbaren Kosten
-
-## Die anrechenbaren Kosten werden bei der Zustimmung zum definitiven Projekt provisorisch und aufgrund der Bauabrechnung definitiv festgelegt.
-
-## 4. Auszahlung der Baukostenbeiträge
-
-### § 52 <a id="art-52"></a>
-
-Rechtsverweis
-
-## Für die Auszahlung der Baukostenbeiträge und die Teilzahlungen gelten die Bestimmungen des Finanzhaushaltgesetzes vom 13. September 1977 44 und der Verordnung über die Berechtigung zur Verfügung über Kredite vom 24. Februar 1989 45 .
+## § 43 45 <a id="art-43"></a>
 
 ## Zwischentitel 46
 
-## § 53 46 <a id="art-53"></a>
+## §§ 44–46 46
+
+## Zwischentitel 47
+
+## §§ 47 und 48 47
+
+## § 49 47a <a id="art-49"></a>
+
+## §§ 50 und 51 47b
+
+## Zwischentitel 48
+
+## § 52 48 <a id="art-52"></a>
+
+## Zwischentitel 49
+
+## § 53 49 <a id="art-53"></a>
 
 ## VII. Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen
 
@@ -609,7 +427,7 @@ Rechtsverweis
 
 Bewilligungsvoraussetzungen
 
-## 1 Der Gemeinderat beziehungsweise das Gesundheits- und Sozialdepartement erteilt die Bewilligung zur Aufnahme von Betagten über 65 Jahren, Behinderten und Betreuungsbedürftigen, wenn der Gesuchsteller nachweist, dass 47 
+## 1 Die Gemeinde beziehungsweise das Gesundheits- und Sozialdepartement erteilt die Bewilligung zur Aufnahme von Betagten über 65 Jahren, Behinderten und Betreuungsbedürftigen, wenn der Gesuchsteller nachweist, dass 50 
 
 ## a. der Leiter und die Mitarbeiter aufgrund ihrer Persönlichkeit, Gesundheit und Ausbildung für die vorgesehene Aufgabe geeignet sind,
 
@@ -627,7 +445,7 @@ Bewilligungsvoraussetzungen
 
 ## 2 Die Bewilligung kann mit Auflagen verbunden und befristet werden.
 
-## 3 Vorbehalten bleiben die Bestimmungen des Wirtschaftsgesetzes vom 14. Mai 1974 48 .
+## 3 Vorbehalten bleiben die Bestimmungen des Gastgewerbegesetzes vom 15. September 1997 51 . 52
 
 ### § 55 <a id="art-55"></a>
 
@@ -645,7 +463,7 @@ Aufnahmeverbot
 
 Aufsicht
 
-## 1 Die Mitarbeiter des Sozialamtes beziehungsweise des Kantonalen Sozialamtes besuchen periodisch mindestens alle zwei Jahre diejenigen Privathaushalte, Heime und sonstigen Einrichtungen, die Betagte über 65 Jahre, Behinderte und Betreuungsbedürftige aufnehmen. Sie prüfen, ob deren Wohlergehen gewährleistet ist, und erstatten der Bewilligungsinstanz Bericht.
+## 1 Die Mitarbeiter des Sozialamtes beziehungsweise der Dienststelle Soziales und Gesellschaft besuchen periodisch mindestens alle zwei Jahre diejenigen Privathaushalte, Heime und sonstigen Einrichtungen, die Betagte über 65 Jahre, Behinderte und Betreuungsbedürftige aufnehmen. Sie prüfen, ob deren Wohlergehen gewährleistet ist, und erstatten der Bewilligungsinstanz Bericht.
 
 ## 2 Ihnen ist jederzeit Einsicht zu geben in
 
@@ -677,33 +495,13 @@ Grundsätze
 
 ## 2 Sie prüfen, ob die Qualität der Heime gesichert ist. Die §§ 54 Absatz 1 und 57 Absätze 2 und 3 der Verordnung gelten sinngemäss.
 
-## IX. Lastenausgleich 49
+## Zwischentitel 53
 
-§ 58a 50       Buchungsvorschriften
-
-## 1 Die Gemeinden haben die Aufwendungen und Erträge aus der wirtschaftlichen Sozialhilfe und der Mutterschaftsbeihilfe im Kontenplan unter «Gesetzliche Fürsorge», Konto 581, zu verbuchen. Die Kosten aus dem Massnahmenvollzug (Justizkosten) dürfen nicht diesem Konto belastet werden.
-
-## 2 Sie haben Beiträge an den Lastenausgleichspool im Kontenplan unter dem Kapitel «Gesetzliche Fürsorge», Konto 581.00.361.10 (Beitrag an den Lastenausgleichspool), zu verbuchen. Beiträge aus dem Lastenausgleichspool sind im Kontenplan unter dem Konto 581.00.461.10 (Beitrag aus dem Lastenausgleichspool) zu verbuchen.
-
-§ 58b 51       Berechnungsgrundsätze
-
-## 1 Massgebend ist der Stand der mittleren Bevölkerung im Durchschnitt der drei Jahre, die dem Abrechnungsjahr vorangehen (§ 72a Abs. 1 des Sozialhilfegesetzes). 52 
-
-## 2 Die Nettoaufwendungen gemäss § 72a Absatz 1 des Sozialhilfegesetzes sind aufgrund der Funktionsnummer 581 der Gemeinderechnung zu ermitteln. Massgebend ist der Durchschnitt der drei Jahre, die dem Abrechnungsjahr vorangehen. Beiträge an den Lastenausgleichspool (Konto 581.00.361.10) sind abzuziehen. 53 
-
-## Absatz 3 53
-
-§ 58c 54       Rechnungsstellung
-
-## 1 Das Kantonale Sozialamt erstellt in Zusammenarbeit mit der Dienststelle Statistik 54a eine Übersicht über die Beiträge des Lastenausgleichspools. Diese ist den Gemeinden bis 30. September des Abrechnungsjahres zuzustellen.
-
-## 2 Das Finanzdepartement stellt den Gemeinden bis 30. November des Abrechnungsjahres Rechnung für die zu leistenden Beiträge an den Lastenausgleichspool. Die Rechnung ist bis 20. Dezember zu begleichen.
-
-## 3 Der Kanton richtet den zu entlastenden Gemeinden die Beiträge aus dem Pool bis 31. Dezember des Abrechnungsjahres aus.
+## §§ 58a–58c 53
 
 ## X. Übergangs- und Schlussbestimmungen
 
-## § 59 54b <a id="art-59"></a>
+## § 59 54 <a id="art-59"></a>
 
 ### § 60 <a id="art-60"></a>
 
@@ -713,29 +511,13 @@ Weisungen und Formulare
 
 ## § 60a 55 <a id="art-60a"></a>
 
-§ 60b 56       Poolausgleich
-
-## 1 Vorschüsse, die der Kanton zum Ausgleich einer Unterdeckung im Lastenausgleichspool geleistet hat, sind von denjenigen Gemeinden, die aufgrund der Pool-Regelung vom 5. März 2002 in den Jahren 2003 und 2004 zahlungspflichtig waren, zurückzuerstatten. 
-
-## 2 Die Rückerstattungsforderung berechnet sich nach dem prozentualen Anteil der zahlungspflichtigen Gemeinde an der jeweiligen Gesamtbelastung aller zahlungspflichtigen Gemeinden in den Jahren 2003 und 2004. 
-
-## 3 Der Vorschuss für den Lastenausgleich 2003 ist im Jahr 2005, derjenige für den Lastenausgleich 2004 im Jahr 2006 zurückzuerstatten. Die Rückerstattung erfolgt im Rahmen der ordentlichen Rechnungsstellung gemäss § 58c.
-
-### § 61 <a id="art-61"></a>
-
-Änderung der Verordnung über die Berechtigung zur Verfügung über Kredite
-
-## Die Verordnung über die Berechtigung zur Verfügung über Kredite vom 24. Februar 1989 57 wird wie folgt geändert:
-
-## § 8 Unterabsatz d <a id="art-8"></a>
-
-## d. bis zu Fr. 75000.– durch das Gesundheits- und Sozialdepartement für Beiträge an die Baukosten von Heimen und sonstigen Einrichtungen gemäss den §§ 62 und 63 des Sozialhilfegesetzes.
+## §§ 60b und 6156
 
 ### § 62 <a id="art-62"></a>
 
 Aufhebung eines Erlasses
 
-## Die Vollzugsverordnung zum Armengesetz vom 11. Dezember 1978 58 wird aufgehoben.
+## Die Vollzugsverordnung zum Armengesetz vom 11. Dezember 1978 57 wird aufgehoben.
 
 ### § 63 <a id="art-63"></a>
 
@@ -753,125 +535,119 @@ Inkrafttreten
 
 \* G 1990 471
 
-1 SRL Nr. 20
+1 SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-2 SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 Fassung des Ingresses gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 
-3 Fassung des Ingresses gemäss Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172).
+3 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2, 11, 21, 40, 42, 45, 54, 60 und 61 die Bezeichnung «Sozialdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
 
-4 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2, 11, 21, 40, 42, 45, 54, 60 und 61 die Bezeichnung «Sozialdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+4 SR 851.1
 
-5 SR 851.1
+5 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-6 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+6 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 
-7 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+7 Gemäss Ziffer II der Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172), wurden in den §§ 2, 38 und 39 die Begriffe «Bürgergemeinde bzw. Bürgergemeinden» durch «Einwohnergemeinde bzw. Einwohnergemeinden» ersetzt.
 
-8 Gemäss Ziffer II der Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172), wurden in den §§ 2, 38 und 39 die Begriffe «Bürgergemeinde bzw. Bürgergemeinden» durch «Einwohnergemeinde bzw. Einwohnergemeinden» ersetzt.
+8 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
-8a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+9 Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 
-9 Aufgehoben durch Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172).
+10 Aufgehoben durch Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172).
 
-10 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+11 Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde in den §§ 10, 18, 19, 21, 40–42, 44, 57 und 58c die Bezeichnung «Kantonales Sozialamt» durch «Dienststelle Soziales und Gesellschaft» ersetzt.
 
-11 SRL Nr. 40
+12 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 
-12 Eingefügt durch Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172).
+13 SRL Nr. 40
 
-13 Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
-
-14 Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+14 Eingefügt durch Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172).
 
 15 Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 
-16 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
+16 Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 
-17 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500), wurde Absatz 3 eingefügt.
+17 Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 
-18 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+18 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
 
-19 SRL Nr. 40
+19 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500), wurde Absatz 3 eingefügt.
 
 20 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 
-21 Aufgehoben durch Änderung vom 1. September 1998, in Kraft seit dem 1. Juli 1998 (G 1998 306).
+21 SRL Nr. 40
 
-22 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
+22 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 
-23 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
+23 Aufgehoben durch Änderung vom 1. September 1998, in Kraft seit dem 1. Juli 1998 (G 1998 306).
 
-24 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+24 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
 
-25 SR 851.1 26 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+25 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298). 26 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 
-27 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+27 SR 851.1
 
-28 Fassung gemäss Änderung vom 22. Dezember 1992, in Kraft seit dem 1. Januar 1993 (G 1993 112).
+28 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 
-29 Fassung gemäss Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+29 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 
-30 SRL Nr. 620
+30 Fassung gemäss Änderung vom 22. Dezember 1992, in Kraft seit dem 1. Januar 1993 (G 1993 112).
 
-31 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
+31 Fassung gemäss Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
 
-32 Fassung gemäss Änderung vom 22. Dezember 1992, in Kraft seit dem 1. Januar 1993 (G 1993 112).
+32 SRL Nr. 620
 
-33 SR 220
+33 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
 
-34 Fassung gemäss Änderung vom 21. Januar 2005, in Kraft seit dem 1. Februar 2005 (G 2005 15).
+34 Fassung gemäss Änderung vom 22. Dezember 1992, in Kraft seit dem 1. Januar 1993 (G 1993 112).
 
-34a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+35 SR 220
 
-35 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500), wurde Unterabsatz g eingefügt. Der bisherige Unterabsatz g wurde zu Unterabsatz h.
+36 Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 
-36 Fassung gemäss Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+37 Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 
-37 Aufgehoben durch Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
+38 Fassung gemäss Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
 
-38 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 366).
+39 Aufgehoben durch Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
 
-39 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
+40 Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 
-40 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+41 Die Zwischentitel «1. Verfahren» sowie «a. Ordentliches Verfahren» wurden gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 
-41 SRL Nr. 610
+42 Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 
-42 Gemäss Änderung vom 9. April 1991, in Kraft seit dem 1. Mai 1991 (G 1991 130), wurden die Absätze 1 –3 neu gefasst und die Absätze 4 –6 neu eingefügt.
+43 SRL Nr. 892b
 
-43 Aufgehoben durch Änderung vom 9. April 1991, in Kraft seit dem 1. Mai 1991 (G 1991 130).
+44 Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 
-44 SRL Nr. 600
+45 Der Zwischentitel «b. Vereinfachtes Verfahren» sowie § 43 wurden gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 
-45 SRL Nr. 603
+46 Der Zwischentitel «2. Zuständigkeiten» sowie die §§ 44–46 wurden gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 
-46 Der Zwischentitel «VI. Betriebskostenbeiträge an Pflegeheime» und § 53 wurden durch Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172), aufgehoben.
+47 Der Zwischentitel «3. Höhe und Berechnung der Baukostenbeiträge» und die §§ 47 und 48 wurden gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 
-47 Fassung gemäss Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172).
+47a Aufgehoben durch Änderung vom 9. April 1991, in Kraft seit dem 1. Mai 1991 (G 1991 130).
 
-48 SRL Nr. 980
+47b Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 
-49 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+48 Der Zwischentitel «4. Auszahlung der Baukostenbeiträge» sowie § 52 wurden gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 
-50 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501). 51 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+49 Der Zwischentitel «VI. Betriebskostenbeiträge an Pflegeheime» und § 53 wurden durch Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172), aufgehoben. 50 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-52 Fassung gemäss Änderung vom 24. August 2004, in Kraft seit dem 1. Januar 2003 (G 2004 375).
+51 SRL Nr. 980
 
-53 Gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298), wurde Absatz 2 neu gefasst und Absatz 3 aufgehoben.
+52 Fassung gemäss Änderung vom 30 .November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 
-54 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+53 Der Zwischentitel «IX. Lastenausgleich» sowie die §§ 58a–58c wurden gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 
-54a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
-
-54b Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+54 Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 
 55 Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 
-56 Eingefügt durch Änderung vom 21. Januar 2005, in Kraft seit dem 1. Februar 2005 (G 2005 15).
+56 Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 
-57 SRL Nr. 603
-
-58 G 1978 197 (SRL Nr. 892a) Tabelle der Änderungen der Sozialhilfeverordnung vom 13. Juli 1990 (G 1990 471)
+57 G 1978 197 (SRL Nr. 892a) Tabelle der Änderungen der Sozialhilfeverordnung vom 13. Juli 1990 (G 1990 471)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -914,3 +690,9 @@ eingefügt
 |---|---|---|---|---|---|---|
 | §§ 13a–13c | geändert |
 | 16. | Änderung | 1. 12. 06 | — | G 2006 377 | §§ 5, 35 | geändert |
+| 17. | Änderung | 30. 11. 07 | — | G 2007 422 | §§ 8, 33, 34, Titel vor § 40, aufgehoben |
+
+§§ 41, 42, Titel vor § 43, § 43, Titel vor § 44, §§ 44–46, Titel vor § 47, §§ 47–51, Titel vor § 52, § 52, Titel vor § 58a, §§ 58a–58c, 60b, 61 Ingress, § 35, Titel nach geändert § 37, §§ 40, 54
+
+| 18. | Änderung | 11. 12. 07 | — | G 2007 445 | § 54 | geändert |
+|---|---|---|---|---|---|---|

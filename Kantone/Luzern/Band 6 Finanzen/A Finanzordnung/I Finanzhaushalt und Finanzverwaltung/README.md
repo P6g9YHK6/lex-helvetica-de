@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [600](600%20Gesetz%20%C3%BCber%20die%20Steuerung%20der%20Finanzen%20und%20Leistungen%20%28FLG%29.md) | Gesetz über die Steuerung der Finanzen und Leistungen | FLG | 2006-01-01 | 2006-01-01 |
-| [601](601%20Staatsbeitragsgesetz.md) | Staatsbeitragsgesetz |  | 1997-01-01 | 1997-01-01 |
+| [600](600%20Gesetz%20%C3%BCber%20die%20Steuerung%20der%20Finanzen%20und%20Leistungen%20%28FLG%29.md) | Gesetz über die Steuerung der Finanzen und Leistungen | FLG | 2006-01-01 | 2008-01-01 |
+| [601](601%20Staatsbeitragsgesetz.md) | Staatsbeitragsgesetz |  | 1997-01-01 | 2008-01-01 |

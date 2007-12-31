@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [725](725%20Kantonales%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%E2%80%A6%20%28Kantonales%20Jagdgesetz%2C%20KJSG%29.md) | Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Kantonales Jagdgesetz, KJSG | 2004-04-01 | 2007-01-01 |
+| [725](725%20Kantonales%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%E2%80%A6%20%28Kantonales%20Jagdgesetz%2C%20KJSG%29.md) | Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Kantonales Jagdgesetz, KJSG | 2004-04-01 | 2008-01-01 |
 | [726](726%20Reglement%20%C3%BCber%20die%20Jagdpr%C3%BCfung.md) | Reglement über die Jagdprüfung |  | 2004-04-01 | 2004-04-01 |
 | [727](727%20Verordnung%20%C3%BCber%20die%20Absch%C3%A4tzung%20von%20Wildschaden.md) | Verordnung über die Abschätzung von Wildschaden |  | 1976-04-01 | 1976-04-01 |
 | [725a](725a%20Kantonale%20Verordnung%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%E2%80%A6%20%28Kantonale%20Jagdverordnung%2C%20KJSV%29.md) | Kantonale Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Kantonale Jagdverordnung, KJSV | 2004-04-01 | 2008-01-01 ([LU 2007-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |

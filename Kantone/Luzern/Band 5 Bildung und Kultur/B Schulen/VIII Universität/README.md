@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -13,12 +13,11 @@
 | [542](542%20Reglement%20der%20Kultur-%20und%20Sozialwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6%20%28Fakult%C3%A4tsreglement%20KSF%29.md) | Reglement der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern | Fakultätsreglement KSF | 2002-11-01 | 2007-09-01 ([LU 2007-38](https://srl.lu.ch/api/de/change_documents/file_dictionaries/813/pdf_file)) |
 | [543](543%20Dekret%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20klinischen%20Unterrichts%20am%20Kantonsspital%20Luzern.md) | Dekret über die Durchführung des klinischen Unterrichts am Kantonsspital Luzern |  | 1973-06-25 | 1973-09-09 |
 | [545](545%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20und%20die%20Gesundheitserziehung%20an%20den%20Schulen%20%281993%29.md) | Verordnung über den schulärztlichen Dienst und die Gesundheitserziehung an den Schulen |  | 1993-08-01 | 2003-07-01 |
-| [546](546%20Gesetz%20%C3%BCber%20die%20Schulzahnpflege%20%282005%29.md) | Gesetz über die Schulzahnpflege |  | 2005-01-01 | 2005-01-01 |
 | [539a](539a%20Personalverordnung%20der%20Universit%C3%A4t%20Luzern.md) | Personalverordnung der Universität Luzern |  | 2006-01-01 | 2006-01-01 |
 | [539c](539c%20Statut%20der%20Universit%C3%A4t%20Luzern%20%28Universit%C3%A4tsstatut%29.md) | Statut der Universität Luzern | Universitätsstatut | 2005-10-01 | 2007-07-01 ([LU 2007-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/807/pdf_file)) |
 | [539d](539d%20Berufungsreglement%20der%20Universit%C3%A4t%20Luzern.md) | Berufungsreglement der Universität Luzern |  | 2006-11-01 | 2006-11-01 ([LU 2006-50](https://srl.lu.ch/api/de/change_documents/file_dictionaries/935/pdf_file)) |
 | [539e](539e%20Rahmenreglement%20f%C3%BCr%20die%20Institute%2C%20Zentren%20und%20Akademien%20der%20Fakult%C3%A4ten%20der%20Universit%C3%A4t%20Luzern.md) | Rahmenreglement für die Institute, Zentren und Akademien der Fakultäten der Universität Luzern |  | 2003-07-01 | 2006-10-01 ([LU 2006-78](https://srl.lu.ch/api/de/change_documents/file_dictionaries/964/pdf_file)) |
-| [539f](539f%20Habilitationsordnung%20der%20Universit%C3%A4t%20Luzern.md) | Habilitationsordnung der Universität Luzern |  | 2003-10-01 | 2003-10-01 |
+| [539f](539f%20Habilitationsordnung%20der%20Universit%C3%A4t%20Luzern.md) | Habilitationsordnung der Universität Luzern |  | 2003-10-01 | 2008-01-01 |
 | [539g](539g%20Reglement%20%C3%BCber%20die%20wissenschaftlichen%20Assistentinnen%20und%20Assistenten%20an%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über die wissenschaftlichen Assistentinnen und Assistenten an der Universität Luzern |  | 2005-08-01 | 2005-08-01 ([LU 2005-63](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1037/pdf_file)) |
 | [539h](539h%20Reglement%20%C3%BCber%20die%20Anstellung%20von%20Assistenzprofessorinnen%20und%20Assistenzprofessoren.md) | Reglement über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren |  | 2006-06-01 | 2006-06-01 ([LU 2006-25](https://srl.lu.ch/api/de/change_documents/file_dictionaries/910/pdf_file)) |
 | [539i](539i%20Rahmenreglement%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Universit%C3%A4t%20Luzern.md) | Rahmenreglement für die Weiterbildung an der Universität Luzern |  | 2007-01-01 | 2007-01-01 |

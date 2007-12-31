@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [150](150%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2005-01-01 | 2007-07-01 |
+| [150](150%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2005-01-01 | 2008-01-01 |

@@ -3,7 +3,7 @@ canton: "LU"
 nr: "846a"
 title: "Beschluss über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis)"
 link: "https://www.lexfind.ch/fe/de/tol/11076"
-version_date: "2006-01-01"
+version_date: "2008-01-01"
 type: "Anderes"
 in_force_since: "1983-01-01"
 source_format: "pdf"
@@ -27,7 +27,7 @@ source_format: "pdf"
 
 ## 1 Die Milchviehbestände sind jährlich zweimal durch serologische Untersuchung von Kannenmilchproben auf IBR-IPV-Infektionen zu kontrollieren.
 
-## 2 Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz 2a untersucht die Kannenmilchproben, die durch die Ortsexperten in den Milchannahmestellen erhoben werden, und meldet die Befunde dem Kantonstierarzt.
+## 2 Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz 2a untersucht die Kannenmilchproben, die durch die Ortsexperten in den Milchannahmestellen erhoben werden, und meldet die Befunde dem Kantonstierarzt.
 
 ## 3 Der Kantonstierarzt beauftragt den Kontrolltierarzt, verdächtige und verseuchte Bestände blutserologisch zu untersuchen.
 
@@ -101,7 +101,7 @@ Inkrafttreten
 
 2 SR 916.401
 
-2a Gemäss Änderung vom 17. Februar 2006 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde die Bezeichnung «Kantonales Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+2a Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 
 3 SR 916.401
 

@@ -3,80 +3,100 @@ canton: "LU"
 nr: "5a"
 title: "Verordnung zur Einführung des Bundesgesetzes über die Ausländerinnen und Ausländer"
 link: "https://www.lexfind.ch/fe/de/tol/11607"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 in_force_since: "2007-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung zur Einführung des am 16. Dezember 2005 geänderten eidgenössischen Asylrechtes
+SRL-Nummer 5a
 
-## vom 19. Dezember 2006*
+Verordnung zur Einführung des Bundesgesetzes über die Ausländerinnen und Titel Ausländer
 
-## Der Regierungsrat des Kantons Luzern,
+Abkürzung
 
-## gestützt auf § 67bis Absatz 3 der Staatsverfassung des Kantons Luzern vom 29. Januar 1875 1 ,
+Datum 13. November 2007
 
-## auf Antrag des Justiz- und Sicherheitsdepartementes,
+Inkrafttreten 1. Januar 2008
 
-## beschliesst:
+Fundstelle G 2007 322
+
+Änderungen
+
+| Rechtstext | HTML | PDF (89KB) |
+|---|---|---|
+
+# SRL Nr. 5a
+
+## Verordnung zur Einführung des Bundesgesetzes über die Ausländerinnen und Ausländer 
+
+## vom 13. November 2007*
+
+Der Regierungsrat des Kantons Luzern,
+
+gestützt auf die Artikel 98 Absatz 3 und 124 Absatz 2 und des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005[^vom_13_november_2007-1] sowie § 67<sup>bis</sup> Absatz 3 der Staatsverfassung des Kantons Luzern vom 29. Januar 1875[^vom_13_november_2007-2], auf Antrag des Justiz- und Sicherheitsdepartementes,
+
+beschliesst:
+
+[^vom_13_november_2007-1]: BBl 2005 7365 (SR 142.20)
+[^vom_13_november_2007-2]: SRL Nr. 1
 
 ### § 1 <a id="art-1"></a>
 
 Zweck
 
-## Die Verordnung bezweckt die Umsetzung der Änderungen des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer (ANAG) vom 26. März 1931 2 im kantonalen Recht, welche mit der Revision des Asylgesetzes am 16. Dezember 2005 3 beschlossen und auf den 1. Januar 2007 in Kraft gesetzt worden sind. 
+<sup>1</sup> Die Verordnung bezweckt die Einführung des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^art_1-1].
+
+<sup>2</sup> Für die Einführung des geänderten Asylrechtes und der dazugehörenden Teile des AuG wird auf die Kantonale Asylverordnung[^art_1-2] verwiesen.
+
+[^art_1-1]: BBl 2005 7365 (SR 142.20). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-2]: SRL Nr. 892b
 
 ### § 2 <a id="art-2"></a>
 
-Durchsetzungshaft
+2
 
-## Das Verfahren bei der Anordnung der Haft nach Artikel 13g ANAG (Durchsetzungshaft) richtet sich nach den §§ 23–31 des Gesetzes über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948 4 .
+<sup>3</sup> Die Kantonspolizei ist die zuständige kantonale Behörde gemäss den Artikeln 16 und 111 Absatz 5c AuG.
 
-### § 3 <a id="art-3"></a>
+### Ansprechstelle für Integrationsfragen
 
-Haftumwandlung
+#### § 3 <a id="art-3"></a>
 
-## Das Verfahren bei der Umwandlung einer Vorbereitungs- oder Ausschaffungshaft in eine Durchsetzungshaft und bei der Umwandlung einer Durchsetzungshaft in eine Vorbereitungs- oder Ausschaffungshaft richtet sich nach § 29 des Gesetzes über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht.
+Kantonale Ansprechstelle für Integrationsfragen gemäss Artikel 57 Absatz 3 AuG ist die Fachstelle Gesellschaftsfragen der Dienststelle Soziales und Gesellschaft.
 
-### § 4 <a id="art-4"></a>
+### Durchsetzungshaft
 
-Meldungen
+#### § 4 <a id="art-4"></a>
 
-## Das Amt für Migration meldet den zuständigen Bundesbehörden die Anordnung, die Überprüfung und die Verlängerung der Durchsetzungshaft sowie die Entlassung aus der Durchsetzungshaft unverzüglich.
+Das Verfahren bei der Anordnung der Durchsetzungshaft richtet sich nach den §§ 23–31 des Gesetzes über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948[^art_4-1].
 
-### KANTON LUZERN
+[^art_4-1]: SRL Nr. 5. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+### Meldungen
 
 #### § 5 <a id="art-5"></a>
 
+Das Amt für Migration meldet den zuständigen Bundesbehörden die Anordnung, die Überprüfung und die Verlängerung der Durchsetzungshaft sowie die Entlassung aus der Durchsetzungshaft unverzüglich.
+
+### Rechtsverweis
+
+#### § 6 <a id="art-6"></a>
+
+Soweit diese Verordnung nichts anderes bestimmt, bleiben die Regelungen des Gesetzes über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht und der Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer und zum Asylgesetz vom 12. Dezember 2000[^art_6-1] anwendbar. Die darin enthaltenen Verweise auf das Bundesgesetz über Aufenthalt und Niederlassung der Ausländer (ANAG) vom 26. März 1931[^art_6-2] gelten neu als Verweise auf das AuG.
+
+[^art_6-1]: SRL Nr. 7
+[^art_6-2]: SR 142.20
+
+#### § 7 <a id="art-7"></a>
+
+3
+
+#### § 8 <a id="art-8"></a>
+
 Inkrafttreten
 
-## Die Verordnung tritt am 1. Januar 2007 in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Januar 2008 in Kraft. Sie ist zu veröffentlichen.
 
-## Luzern, 19. Dezember 2006
+Luzern, 13. November 2007
 
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Anton Schwingruber
-
-## Der Staatsschreiber: Viktor Baumeler
-
-\* G 2006 469
-
-1 SRL Nr. 1
-
-2 SR 142.20 und BBl 7425. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-3 SR 142.31 und BBl 2005 7425
-
-4 SRL Nr. 5. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. HOME
-
-## Störung im Webhosting Umfeld
-
-Wegen einer technischen Störung ist die Webseite zur Zeit nicht in Betrieb.
-
-Wir beheben den Fehler so schnell wie möglich.
-
-Besten Dank für Ihr Verständnis
-
-Helpdesk, OID, Kanton Luzern
+Im Namen des Regierungsrates Schultheiss: Yvonne Schärli-Gerig Staatsschreiber: Viktor Baumeler

@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -95,7 +95,7 @@ Ausnahmen von der Steuerpflicht
 
 Steuermass
 
-## Die Handänderungssteuer beträgt 1<sup>1</sup>/<sup>2</sup> Prozent des Handänderungswerts.
+## Die Handänderungssteuer beträgt 1½ Prozent des Handänderungswerts.
 
 ### § 7 <a id="art-7"></a>
 
@@ -129,13 +129,13 @@ Sonderfälle
 
 § 10 13                      Veranlagung und Delegation
 
-## 1 Die Handänderungssteuer veranlagt der Gemeinderat jener Gemeinde, in der das Grundstück liegt.
+## 1 Die Handänderungssteuer veranlagt jene Gemeinde, in der das Grundstück liegt. 13a
 
 ## 2 Bilden Grundstücke, die in verschiedenen Gemeinden liegen, Gegenstand einer Handänderung, sind Veranlagung und Bezug der Steuer von der Veranlagungsbehörde jener Gemeinde vorzunehmen, in welcher der wertmässig grössere Teil liegt. Der Steuerertrag wird im Verhältnis der auf die einzelnen Grundstücke entfallenden Steuern verteilt. Die Verteilung des Steuerertrags kann von den übrigen Gemeinden innert 30 Tagen mittels Einsprache angefochten werden.
 
-## 3 Der Gemeinderat kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, eine Verwaltungsstelle bezeichnen.
+## 3 Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen. 13a 
 
-## 4 Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
+## 4 Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Handänderungssteuer zuständige Stelle der Gemeinde der Gemeinderat. 13a 
 
 ## 5 Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des Steuergesetzes 14 sinngemäss.
 
@@ -241,9 +241,9 @@ Fälligkeit und Verzinsung
 
 ## 1 Für Zahlungserleichterungen und Erlass sind die Bestimmungen des Steuergesetzes sinngemäss anzuwenden.
 
-## 2 Gesuche um Zahlungserleichterungen oder Erlass sind beim Gemeinderat einzureichen. Er entscheidet endgültig über die Gewährung von Zahlungserleichterungen.
+## 2 Gesuche um Zahlungserleichterungen oder Erlass sind bei der Gemeinde einzureichen. Sie entscheidet endgültig über die Gewährung von Zahlungserleichterungen. 27a 
 
-## 3 Der Gemeinderat kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den übrigen Fällen.
+## 3 Die Gemeinde kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den übrigen Fällen. 27a 
 
 ## VII. Aufteilung des Steuerertrags
 
@@ -251,11 +251,13 @@ Fälligkeit und Verzinsung
 
 Anteile am Steuerertrag
 
-## Der Steuerertrag einschliesslich der Bussen wird wie folgt aufgeteilt:
+## Der Steuerertrag, einschliesslich der Bussen, wird wie folgt aufgeteilt:
 
-## 1/<sup>3</sup> an die Einwohnergemeinde, in welcher das Grundstück liegt;
+## ½ an die Einwohnergemeinde, in welcher das Grundstück liegt;
 
-## 2/<sup>3</sup> an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
+## ½ an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
+
+27b
 
 ## § 23 28 <a id="art-23"></a>
 
@@ -279,9 +281,9 @@ Abrechnung
 
 ## 1 Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Handänderungssteuerwesen aus.
 
-## 2 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren
+## 2 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und
 
-## Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
+## Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
 
 ## 3 Sie kann für die Veranlagungsbehörde verbindliche Vorbescheide erlassen. Die Veranlagungsbehörde ist in der Regel vorher anzuhören.
 
@@ -323,9 +325,7 @@ Aufhebung bestehenden Rechts
 
 ## 1 Die vor Inkrafttreten dieser Änderung erfolgten Handänderungen werden ohne Rücksicht auf den Zeitpunkt der Veranlagung nach dem bisherigen Recht besteuert. Stichtag ist der Tag der Anmeldung beim Grundbuch oder der Tag des jeweiligen Vertragsabschlusses, sofern kein Grundbucheintrag erfolgt. Für das Verfahren gelten die neuen Bestimmungen.
 
-## 2 Nachsteuern werden für Handänderungen, welche vor dem 1. Januar 2001 erfolgen, nach altem Recht
-
-## festgesetzt. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach altem Recht noch nicht eingetreten ist.
+## 2 Nachsteuern werden für Handänderungen, welche vor dem 1. Januar 2001 erfolgen, nach altem Recht festgesetzt. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach altem Recht noch nicht eingetreten ist.
 
 ## 3 Bussen nach § 14 werden für Handänderungen, die vor dem 1. Januar 2001 erfolgen, nach altem Recht ausgesprochen, sofern das neue Recht für die betroffene Person nicht milder ist. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 noch nicht eingetreten ist.
 
@@ -373,6 +373,8 @@ Inkrafttreten
 
 13 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
+13a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 14 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 15 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
@@ -393,13 +395,17 @@ Inkrafttreten
 
 22a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 18 und 26 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 
-23 Aufgehoben durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+23 Aufgehoben durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245). 24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
-24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
 
 26 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 27 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+27a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+27b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 28 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
@@ -472,3 +478,7 @@ Finanzausgleich
 |---|---|---|---|---|---|---|
 
 Änderung
+
+| 10. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 10, 21 | geändert |
+|---|---|---|---|---|---|---|
+| 11. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 22 | geändert |

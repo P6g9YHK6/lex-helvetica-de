@@ -3,7 +3,7 @@ canton: "LU"
 nr: "39"
 title: "Informatikverordnung --> 26a"
 link: "https://www.lexfind.ch/fe/de/tol/32242"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Verordnung"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -83,7 +83,7 @@ Konzern-Informatik und Departements-Informatik
 
 Leistungserbringer und -bezüger
 
-## 1 Leistungserbringer ist in erster Linie die Dienststelle Informatik und Dienste 2a . Weitere Leistungserbringer sind andere interne oder externe Dienstleister.
+## 1 Leistungserbringer ist in erster Linie die Dienststelle Informatik 2a . Weitere Leistungserbringer sind andere interne oder externe Dienstleister.
 
 ## 2 Leistungsbezüger sind die Departemente, die Staatskanzlei, die Gerichte, die Dienststellen und Dritte.
 
@@ -121,7 +121,7 @@ Organisation
 
 ## b. Mitglieder mit beratender Funktion:
 
-## – der Vorsteher oder die Vorsteherin der Dienststelle Informatik und Dienste,
+## – der Vorsteher oder die Vorsteherin der Dienststelle Informatik,
 
 ## – der oder die Datenschutzbeauftragte.
 
@@ -173,7 +173,7 @@ Funktion und Zuständigkeit
 
 ## – Beantragung der Voranschlagskredite (Laufende Rechnung und Investitionsrechnung) und der Sonderkredite mit Umlagerung auf die Departemente, die Staatskanzlei, das Obergericht und das Verwaltungsgericht oder mit Weiterverrechnung an Dritte,
 
-## c. betreffend Dienststelle Informatik und Dienste:
+## c. betreffend Dienststelle Informatik:
 
 ## – Empfehlung für deren Leistungsauftrag.
 
@@ -183,7 +183,7 @@ Funktion und Zuständigkeit
 
 Funktion und Zuständigkeit
 
-## 1 Der oder die Informatikgesamtverantwortliche (IGV) berät den Regierungsrat in allen Informatikfragen, hat den Vorsitz in der Informatikkommission und ist ausführendes Organ im Bereich der Konzern-Informatik.
+## 1 Der oder die Informatikgesamtverantwortliche (IGV) berät den Regierungsrat in allen Informatikfragen, hat den Vorsitz in der Informatikkommission und ist ausführendes Organ im Bereich der Konzern- Informatik.
 
 ## 2 Er oder sie hat insbesondere folgende Aufgaben und Befugnisse:
 
@@ -205,13 +205,13 @@ Funktion und Zuständigkeit
 
 ## – Durchführung des Informatik-Controllings gemäss den Controlling-Vorgaben der Informatikkommission.
 
-## 4. Dienststelle Informatik und Dienste
+## 4. Dienststelle Informatik
 
 ### § 15 <a id="art-15"></a>
 
 Funktion und Zuständigkeit
 
-## 1 Die Dienststelle Informatik und Dienste erbringt im Rahmen ihres Leistungsauftrags Organisations- und Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
+## 1 Die Dienststelle Informatik erbringt im Rahmen ihres Leistungsauftrags Organisations- und Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
 
 ## 2 Insbesondere erbringt sie ihre Dienstleistungen im Rahmen von Leistungsvereinbarungen und stellt für den Informatikbetrieb Infrastrukturen und personelle Ressourcen bereit.
 

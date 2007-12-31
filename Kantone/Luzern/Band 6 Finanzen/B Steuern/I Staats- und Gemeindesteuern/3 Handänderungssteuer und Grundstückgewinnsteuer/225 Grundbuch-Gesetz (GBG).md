@@ -4,7 +4,7 @@ nr: "225"
 title: "Grundbuch-Gesetz"
 short: "GBG"
 link: "https://www.lexfind.ch/fe/de/tol/10528"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -16,9 +16,9 @@ vom 14. Juli 1930<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-in teilweiser Abänderung des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, vom 21. März 1911 <sup>1</sup> , sowie unter Hinweis auf Art. 5 und 953 des Zivilgesetzbuches und Art. 52 seiner Anwendungs- und Einführungsbestimmungen <sup>2</sup> ;
+in teilweiser Abänderung des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, vom 21. März 1911 <sup>1</sup>  , sowie unter Hinweis auf Art. 5 und 953 des Zivilgesetzbuches und Art. 52 seiner Anwendungs- und Einführungsbestimmungen <sup>2</sup>  ;
 
-auf den Vorschlag des Regierungsrates <sup>3</sup>  und das Gutachten einer Kommission,
+auf den Vorschlag des Regierungsrates <sup>3</sup>   und das Gutachten einer Kommission,
 
 beschliesst:
 
@@ -76,15 +76,13 @@ Die Bereinigung der bestehenden Eintragungen und die Anlage des Grundbuches erfo
 
 <sup>1</sup> Das Obergericht kann die Vorarbeiten für die Einführung des Grundbuches und die Aufsicht über die Anlage und Verwaltung der Grundbücher einem besondern Beamten – Grundbuchinspektor – übertragen.
 
-<sup>2</sup> Es ist befugt, diesen Beamten auch mit der unmittelbaren Aufsicht über die Hypothekarbehörden zu betrauen, die nach Massgabe des kantonalen Einführungsgesetzes zum Zivilgesetzbuch <sup>8</sup>  bis zur Einführung des Grundbuches Amtshandlungen mit grundbuchlicher Wirkung vorzunehmen haben.
+<sup>2</sup> Es ist befugt, diesen Beamten auch mit der unmittelbaren Aufsicht über die Hypothekarbehörden zu betrauen, die nach Massgabe des kantonalen Einführungsgesetzes zum Zivilgesetzbuch <sup>8</sup>   bis zur Einführung des Grundbuches Amtshandlungen mit grundbuchlicher Wirkung vorzunehmen haben.
 
 § 11
 
 Die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauche dienenden Grundstücke sind in das Grundbuch aufzunehmen.
 
-§ 12
-
-Die öffentlich-rechtlichen Beschränkungen des Grundeigentums bestehen ohne Eintragung im Grundbuche. Dagegen sind sie auf Verlangen der zuständigen Behörden im Grundbuche anzumerken.
+§ 12 Die öffentlich-rechtlichen Beschränkungen des Grundeigentums bestehen ohne Eintragung im Grundbuche. Dagegen sind sie auf Verlangen der zuständigen Behörden im Grundbuche anzumerken.
 
 § 13
 
@@ -120,9 +118,11 @@ Die Prioritätsgülten sind inskünftig unter die Pfandrechte einzustellen, sofe
 
 § 19
 
-Der Staat und die Gemeinden leisten an die Kosten, die bei der Ablösung der Einzinsereien und der alten Reallasten sowie bei der in § 15 vorgesehenen Umwandlung oder Neuausfertigung von Pfandtiteln entstehen, die gleichen Beiträge wie an die Kosten der Bereinigung der dinglichen Rechte überhaupt. § 20
+Der Staat und die Gemeinden leisten an die Kosten, die bei der Ablösung der Einzinsereien und der alten Reallasten sowie bei der in § 15 vorgesehenen Umwandlung oder Neuausfertigung von Pfandtiteln entstehen, die gleichen Beiträge wie an die Kosten der Bereinigung der dinglichen Rechte überhaupt.
 
-<sup>1</sup> Die Kosten der Bereinigung der dinglichen Rechte und der Einführung des Grundbuches sind, soweit damit die Grundeigentümer belastet werden, vom Gemeinderate, spätestens nachdem das Grundbuch für die Gemeinde in Kraft gesetzt ist, einzuziehen.
+§ 20
+
+<sup>1</sup> Die Kosten der Bereinigung der dinglichen Rechte und der Einführung des Grundbuches sind, soweit damit die Grundeigentümer belastet werden, von der Gemeinde, spätestens nachdem das Grundbuch für die Gemeinde in Kraft gesetzt ist, einzuziehen. <sup>8a</sup>
 
 <sup>2</sup> Für die Betreffnisse der Grundeigentümer besteht zugunsten der Gemeinde ein gesetzliches Grundpfandrecht ohne Eintragung auf die Dauer von zwei Jahren seit Verfall.
 
@@ -170,7 +170,7 @@ Die Grundbuchverwalter haben dem Staate Sicherheit im Betrage von 10000 bis 2000
 
 § 25
 
-<sup>1</sup> Die Amtsgerichtspräsidenten haben im Sinne von Art. 857 Abs. 2 des Zivilgesetzbuches <sup>13</sup>  neben dem Grundbuchverwalter die Gülten und Schuldbriefe zu unterzeichnen.
+<sup>1</sup> Die Amtsgerichtspräsidenten haben im Sinne von Art. 857 Abs. 2 des Zivilgesetzbuches <sup>13</sup>   neben dem Grundbuchverwalter die Gülten und Schuldbriefe zu unterzeichnen.
 
 <sup>2</sup> Das Obergericht kann die vorübergehende oder dauernde Übertragung dieser Obliegenheit an ein anderes Mitglied des Amtsgerichtes verfügen.
 
@@ -184,7 +184,7 @@ Absatz 1 <sup>15</sup>
 
 § 28
 
-<sup>1</sup> Die Grundbuchämter sind verpflichtet, den Gemeinderatskanzleien <sup>16</sup>  kostenlos die für die Durchführung der Verwaltungsaufgaben der Gemeindebehörden erforderlichen Mitteilungen über den Grundstückverkehr und die Grundbucheintragungen zu machen.
+<sup>1</sup> Die Grundbuchämter sind verpflichtet, den Gemeinden kostenlos die für die Durchführung ihrer Verwaltungsaufgaben erforderlichen Mitteilungen über den Grundstückverkehr und die Grundbucheintragungen zu machen. <sup>16</sup>
 
 <sup>2</sup> Das Nähere bestimmt eine Verordnung des Regierungsrates.
 
@@ -196,7 +196,7 @@ Absatz 1 <sup>15</sup>
 
 <sup>1</sup> Das Obergericht ist die kantonale Aufsichtsbehörde für die Grundbuchämter, den Grundbuchinspektor und die Tätigkeit der öffentlichen Urkundspersonen im Grundstückverkehr.
 
-<sup>2</sup> Es erlässt die für den Vollzug der kantonalen Gesetzesbestimmungen über das Grundbuch erforderlichen Weisungen und Reglemente, beeidigt die Grundbuchverwalter und den Grundbuchinspektor und verfügt die in Art. 957 des Zivilgesetzbuches <sup>19</sup>  vorgesehenen Ordnungsstrafen.
+<sup>2</sup> Es erlässt die für den Vollzug der kantonalen Gesetzesbestimmungen über das Grundbuch erforderlichen Weisungen und Reglemente, beeidigt die Grundbuchverwalter und den Grundbuchinspektor und verfügt die in Art. 957 des Zivilgesetzbuches <sup>19</sup>   vorgesehenen Ordnungsstrafen.
 
 <sup>3</sup> Ebenso regelt es auf dem Verordnungswege die Übertragung des Eigentums an kleinen Grundstücken und setzt die Gebühren fest für die öffentliche Beurkundung und die grundbuchliche Behandlung dieser Eigentumsübertragungen.
 
@@ -208,17 +208,17 @@ Absatz 1 <sup>15</sup>
 
 Durch dieses Gesetz werden alle ihm widersprechenden Bestimmungen anderer Gesetze und Verordnungen aufgehoben, insbesondere:
 
-1\.   der Abschnitt «Grundbuch», §§ 112–122, mit Ausnahme des § 117, der für die Gemeinden in Geltung bleibt, in denen das Grundbuch noch nicht eingeführt ist, sowie die §§ 128 und 130 des Einführungsgesetzes vom 21. März 1911 zum Zivilgesetzbuch <sup>22</sup> ;
+1\.   der Abschnitt «Grundbuch», §§ 112–122, mit Ausnahme des § 117, der für die Gemeinden in Geltung bleibt, in denen das Grundbuch noch nicht eingeführt ist, sowie die §§ 128 und 130 des Einführungsgesetzes vom 21. März 1911 zum Zivilgesetzbuch <sup>22</sup>  ;
 
-2\.   das Gesetz betreffend die Grundbuchkreise und die Einführung des Grundbuches vom 29. November 1922 <sup>23</sup> .
+2\.   das Gesetz betreffend die Grundbuchkreise und die Einführung des Grundbuches vom 29. November 1922 <sup>23</sup>  .
 
 § 35
 
-Dieses Gesetz ist dem Regierungsrate zur Bekanntmachung <sup>24</sup>  sowie – vorbehältlich einer allfälligen Volksabstimmung – zur Vollziehung mitzuteilen und urschriftlich in das Staatsarchiv niederzulegen.
+Dieses Gesetz ist dem Regierungsrate zur Bekanntmachung <sup>24</sup>   sowie – vorbehältlich einer allfälligen Volksabstimmung – zur Vollziehung mitzuteilen und urschriftlich in das Staatsarchiv niederzulegen. Luzern, 14. Juli 1930
 
-Luzern, 14. Juli 1930
+Namens des Grossen Rates
 
-Namens des Grossen Rates Der Präsident: J. Wismer
+Der Präsident: J. Wismer
 
 Die Sekretäre: Jos. Theiler, J. Wüest * G XI 218. Vom Bundesrat am 29. September 1930 genehmigt.
 
@@ -238,6 +238,8 @@ Die Sekretäre: Jos. Theiler, J. Wüest * G XI 218. Vom Bundesrat am 29. Septemb
 
 8 SRL Nr. 200
 
+8a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 9 Fassung gemäss Änderung vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 287). Vom Bund genehmigt am 2. Juni 1998.
 
 10 Fassung gemäss Änderung vom 2. Dezember 1991, in Kraft seit dem 1. April 1992 (G 1992 34).
@@ -254,7 +256,7 @@ Die Sekretäre: Jos. Theiler, J. Wüest * G XI 218. Vom Bundesrat am 29. Septemb
 
 15 Aufgehoben durch G über die öffentlichen Beurkundungen vom 8. Mai 1944, in Kraft seit dem 1. Januar 1945 (G XIII 107).
 
-16 Gemäss Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) ist der Ausdruck «Gemeinderatskanzlei» überholt; neue Bezeichnung: «Gemeindekanzlei».
+16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 17 Aufgehoben durch Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
 
@@ -268,9 +270,7 @@ Die Sekretäre: Jos. Theiler, J. Wüest * G XI 218. Vom Bundesrat am 29. Septemb
 
 22 G IX 186
 
-23 G X 461
-
-24 Dieses Gesetz wurde am 18. Juli 1930 im Kantonsblatt veröffentlicht (K 1930 740). Die Referendumsfrist lief am 27. August 1930 unbenützt ab (K 1930 1125). Tabelle der Änderungen des Grundbuch-Gesetzes vom 14. Juli 1930 (G XI 218)
+23 G X 461 24 Dieses Gesetz wurde am 18. Juli 1930 im Kantonsblatt veröffentlicht (K 1930 740). Die Referendumsfrist lief am 27. August 1930 unbenützt ab (K 1930 1125). Tabelle der Änderungen des Grundbuch-Gesetzes vom 14. Juli 1930 (G XI 218)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -325,3 +325,4 @@ Handänderungssteuer
 | 12. | Personalgesetz | 26. 6. 01 | K 2001 1707 | G 2002 305 | § 2 | geändert |
 |---|---|---|---|---|---|---|
 | 13. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 23 | geändert |
+| 14. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 20, 28 | geändert |

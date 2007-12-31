@@ -4,7 +4,7 @@ nr: "627"
 title: "Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens"
 short: "Schatzungsverordnung, SchV"
 link: "https://www.lexfind.ch/fe/de/tol/9785"
-version_date: "2004-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -110,7 +110,7 @@ Umfang der Schatzung
 
 ## 3 Steht der nach Absatz 2 festgestellte Bodenwert in einem offenbaren Missverhältnis zum Verkehrswert des Bodens, den das Grundstück in unüberbautem Zustand aufweisen würde (z. B. Abbruchobjekt), ist der Bodenwert nach Absatz 1 zu ermitteln, wobei die Abbruchkosten von Bauten in Abzug zu bringen sind.
 
-§ 8 11                             c. Kleinbauten unter Fr. 5000.–
+§ 8 11                c. Kleinbauten unter Fr. 5000.–
 
 ## Bei der Bewertung nichtlandwirtschaftlicher Grundstücke (§§ 17–20 SchG) fallen Kleinbauten, deren Neubauwert gemäss Gebäudeschatzung gesamthaft weniger als Fr. 5000.– beträgt, ausser Betracht.
 
@@ -118,13 +118,11 @@ Umfang der Schatzung
 
 ## Nichtlandwirtschaftliche Grundstücke mit Kleinbauten, deren Neubauwert gemäss Gebäudeschatzung gesamthaft Fr. 5000.– bis Fr. 50 000.– beträgt, sind in der Regel nach dem Realwert (§ 19 SchG) zu schätzen.
 
-## § 9 bis 13 <a id="art-9bis"></a>
+## § 9bis 13 <a id="art-9bis"></a>
 
 § 10 14         Land- und forstwirtschaftliche Grundstücke
 
-## 1 Der Ertragswert land- und forstwirtschaftlicher Grundstücke (§§ 15 und 16 SchG) wird gemäss der
-
-## Verordnung des Bundesrates über das bäuerliche Bodenrecht vom 4. Oktober 1993 15 und der dazugehörigen Schätzungsanleitung des Bundesrates in der jeweils geltenden Fassung ermittelt. 16 
+## 1 Der Ertragswert land- und forstwirtschaftlicher Grundstücke (§§ 15 und 16 SchG) wird gemäss der Verordnung des Bundesrates über das bäuerliche Bodenrecht vom 4. Oktober 1993 15 und der dazugehörigen Schätzungsanleitung des Bundesrates in der jeweils geltenden Fassung ermittelt. 16 
 
 ## 2 Bei der Ermittlung des Ertragswertes forstwirtschaftlicher Grundstücke, die im Eigentum juristischer Personen stehen, ist zusätzlich deren Verwaltungsaufwand zu berücksichtigen; der Mindestertragswert pro Hektare beträgt Fr. 100.–.
 
@@ -136,7 +134,7 @@ Umfang der Schatzung
 
 ## Zwischentitel 18
 
-## § 11 <sup>bis</sup> 19 <a id="art-11bis"></a>
+## § 11<sup>bis</sup> 19 <a id="art-11bis"></a>
 
 ## II. Organisation
 
@@ -160,11 +158,9 @@ Erstinstanzliche Schatzungsbehörden
 
 ## d. das Schatzungsamt 20 .
 
-### § 14 <a id="art-14"></a>
+§14 20a         Sachverständige der Gemeinden
 
-Sachverständige der Gemeinden
-
-## Für jede Gemeinde ernennt der Gemeinderat für die landwirtschaftlichen und die nichtlandwirtschaftlichen Grundstücke mindestens je einen Sachverständigen (§ 30 Abs. 2 SchG).
+## Jede Gemeinde ernennt für die landwirtschaftlichen und die nichtlandwirtschaftlichen Grundstücke mindestens je einen Sachverständigen (§ 30 Abs. 2 SchG).
 
 ### § 15 <a id="art-15"></a>
 
@@ -184,9 +180,7 @@ b. Zuständigkeit
 
 ## 2 Dem Schätzer steht bei den Schatzungen ein Sachverständiger der Gemeinde (§ 14) beratend zur Seite.
 
-### § 16 <sup>bis</sup> 22 <a id="art-16bis"></a>
-
-Schatzungsobmänner
+§ 16bis 22        Schatzungsobmänner
 
 ## 1 Das Finanzdepartement ernennt aus dem Kreis der Schätzer die Schatzungsobmänner.
 
@@ -292,7 +286,7 @@ Protokoll
 
 § 28 32         Schatzungsentscheid
 
-## 1 Das Schatzungsamt eröffnet den Parteien und dem Gemeinderat das Ergebnis der Schatzung in einem schriftlichen Entscheid.
+## 1 Das Schatzungsamt eröffnet den Parteien und der Gemeinde das Ergebnis der Schatzung in einem schriftlichen Entscheid. 32a 
 
 ## 2 Der Entscheid enthält den Katasterwert, das Datum seiner Inkraftsetzung, den Grund seiner Änderung, das Datum des Entscheids und seines Versands sowie eine Rechtsmittelbelehrung. Zudem ist auf das Recht zur Akteneinsicht gemäss § 32 hinzuweisen.
 
@@ -314,11 +308,11 @@ Einspracheverfahren 33
 
 § 31 34         Eröffnung des Einspracheentscheids
 
-## 1 Das Schatzungsamt eröffnet den Parteien und dem Gemeinderat den Einspracheentscheid der Schatzungsbehörde.
+## 1 Das Schatzungsamt eröffnet den Parteien und der Gemeinde den Einspracheentscheid der Schatzungsbehörde. 34a 
 
 ## 2 Im Entscheid ist auf das Recht zur Akteneinsicht (§ 32) und das Beschwerderecht hinzuweisen.
 
-## 3 Wenn der Einsprecher die angefochtene Schatzung unterschriftlich anerkennt, erklärt das Schatzungsamt die Einsprache als erledigt und macht hievon den Parteien und dem Gemeinderat Mitteilung.
+## 3 Wenn der Einsprecher die angefochtene Schatzung unterschriftlich anerkennt, erklärt das Schatzungsamt die Einsprache als erledigt und macht hievon den Parteien und der Gemeinde Mitteilung. 34a 
 
 ### § 32 <a id="art-32"></a>
 
@@ -328,11 +322,9 @@ Akteneinsicht
 
 ## Absatz 2 35
 
-### § 33 <a id="art-33"></a>
+§33 35a         Zustellung an die Parteien
 
-Zustellung an die Parteien
-
-## Für die Zustellung von Schatzungsaufträgen, Mitteilungen und Entscheiden an die Parteien kann das Schatzungsamt die Mithilfe der Gemeindekanzleien in Anspruch nehmen.
+## Für die Zustellung von Schatzungsaufträgen, Mitteilungen und Entscheiden an die Parteien kann das Schatzungsamt die Mithilfe der Gemeinden in Anspruch nehmen.
 
 ### § 34 <a id="art-34"></a>
 
@@ -358,11 +350,11 @@ Meldung a. Mutationen
 
 § 38 40a       b. Schatzungsentscheide
 
-## Das Schatzungsamt meldet den Grundbuchämtern bzw. den Hypothekarkanzleien die rechtskräftigen Schatzungsentscheide von Neu- und Revisionsschatzungen, von Berichtigungen sowie von Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht 40a <sup>,</sup>41 .
+## Das Schatzungsamt meldet den Grundbuchämtern bzw. den Hypothekarkanzleien die rechtskräftigen Schatzungsentscheide von Neu- und Revisionsschatzungen, von Berichtigungen sowie von Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht 40a , 41 .
 
-§ 39 42                      c. Schatzungsaufteilungen
+§ 39 42            c. Schatzungsaufteilungen
 
-## 1 Die Gemeinderäte melden den Grundbuchämtern bzw. den Hypothekarkanzleien die gemäss § 45 SchG vorgenommenen Schatzungsaufteilungen.
+## 1 Die Gemeinden melden den Grundbuchämtern die gemäss § 45 SchG vorgenommenen Schatzungsaufteilungen. 42a 
 
 ## 2 Soweit diese Aufgabe dem Schatzungsamt übertragen worden ist (§ 45 Abs. 3 SchG), obliegt diesem die Meldepflicht.
 
@@ -372,7 +364,7 @@ Aufbewahren der Schatzungsakten
 
 ## 1 Das Schatzungsamt bewahrt sämtliche Schatzungsakten auf.
 
-## 2 Die Gemeindekanzleien haben für ihre Gemeinde die in Kraft stehenden Schatzungsentscheide und - verteilungen in übersichtlicher Anordnung aufzubewahren.
+## 2 Die Gemeinden haben für ihre Gemeinde die in Kraft stehenden Schatzungsentscheide und -verteilungen in übersichtlicher Anordnung aufzubewahren. 42b 
 
 ## V. Schlussbestimmungen
 
@@ -392,7 +384,7 @@ Aufhebung bisherigen Rechts
 
 ## 5. Beschluss betreffend die Vornahme der Kataster-Revisionsschatzungen und die Aufteilung der Katasterschatzungen bei Handänderungen nach Inkrafttreten der Verordnung über die Neuschatzung der Grundstücke vom 16. Juli 1953, vom 30. Oktober 1953 47 ,
 
-## 6. Beschluss über die Organisation des Schatzungswesens vom 4. Januar 1962 4 8 ,
+## 6. Beschluss über die Organisation des Schatzungswesens vom 4. Januar 1962 48 ,
 
 ## 7. Beschluss über die Schatzung von Fahrnis- und Reversbauten vom 20. Oktober 1958 49 .
 
@@ -462,9 +454,11 @@ Inkrafttreten
 
 20 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden der Unterabsatz b eingefügt und die Unterabsätze b und c zu den Unterabsätzen c und d.
 
-21 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+20a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-22 Eingefügt durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252). 23 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+21 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252). 22 Eingefügt durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+
+23 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
 24 SR 211.412.11
 
@@ -492,13 +486,19 @@ Inkrafttreten
 
 32 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
+32a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 33 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
 33a Fassung gemäss Änderung vom 16. Januar 2004, in Kraft seit dem 1. Januar 2004 (G 2004 19).
 
 34 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
+34a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
 35 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden Absatz 1 geändert und Absatz 2 aufgehoben.
+
+35a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 36 Fassung gemäss Änderung vom 24. April 1972, in Kraft seit dem 1. Mai 1972 (V XVIII 299).
 
@@ -508,15 +508,19 @@ Inkrafttreten
 
 39 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-40 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
-
-40a Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
+40 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252). 40a Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
 
 41 SR 211.412.11
 
 42 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-43 V XIV 849 44 V XV 537
+42a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+42b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+43 V XIV 849
+
+44 V XV 537
 
 45 V XIV 65
 
@@ -571,3 +575,4 @@ Titel vor § 11<sup>bis</sup>,
 | 7. | Steuerverordnung | 12. 12. 00 | — | G 2000 430 | § 3 | geändert |
 |---|---|---|---|---|---|---|
 | 8. | Änderung | 16. 1. 04 | — | G 2004 19 | §§ 21, 30 | geändert |
+| 9. | Änderung | 11. 12. 07 | — | G 2007 445 | §§ 14, 28, 31, 33, 39, 40 | geändert |

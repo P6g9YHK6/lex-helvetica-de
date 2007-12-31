@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -47,7 +47,9 @@ Grundsatz
 
 Allgemeines Bildungsziel
 
-## 1 Ziel der Bildung ist die dauernde, gezielte und systematische Förderung des Wissens, des Könnens, der ethisch und religiös begründeten Werthaltungen, der Gemeinschaftsfähigkeit, der Lernfähigkeit und der Lernbereitschaft des Einzelnen im Hinblick auf eine sinnvolle Bewältigung und Gestaltung des Lebens.
+## 1 Ziel der Bildung ist die dauernde, gezielte und systematische Förderung des Wissens, des Könnens, der ethisch und religiös begründeten Werthaltungen, der Gemeinschaftsfähigkeit, der Lernfähigkeit und der
+
+## Lernbereitschaft des Einzelnen im Hinblick auf eine sinnvolle Bewältigung und Gestaltung des Lebens.
 
 ## 2 Bildung fördert die Reflexions-, Handlungs- und Entwicklungsfähigkeit der einzelnen Menschen, ihrer Gemeinschaften und der Gesellschaft.
 
@@ -135,7 +137,9 @@ Schulische Dienste
 
 ## d. Berufsberatung.
 
-## 2 Der Regierungsrat regelt die schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit zur Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
+## 2 Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005 1b . Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
+
+1c
 
 ## IV. Lernende
 
@@ -149,7 +153,7 @@ Begriff
 
 ## b. obligatorisch die Primarschule und drei Jahre der Sekundarstufe I,
 
-## Unterabsatz c 1b
+## Unterabsatz c 1d
 
 ## d. nach Bedarf eine Sonderschule, ein Förderangebot oder einen schulischen Dienst besuchen.
 
@@ -165,9 +169,7 @@ Besuch der Volksschule
 
 ## 2 Sie haben die Schule gemäss den in Lehrplänen festgehaltenen Anforderungen zu besuchen und abzuschliessen.
 
-## 3 Die Schulpflege kann Lernende vom obligatorischen Besuch des Kindergartens in Ausnahmefällen
-
-## dispensieren.
+## 3 Die Schulpflege kann Lernende vom obligatorischen Besuch des Kindergartens in Ausnahmefällen dispensieren.
 
 ## 4 Der Regierungsrat regelt die Einzelheiten des Schulbesuchs, insbesondere die Aufnahmebedingungen, in Reglementen.
 
@@ -203,13 +205,13 @@ Schulaustritt
 
 ## b. das 18. Altersjahr vollendet ist.
 
-## 2 Die Schulpflege kann in begründeten Ausnahmefällen nach Anhören der Schulleitung den vorzeitigen Schulaustritt
+## 2 Die Schulpflege kann in begründeten Ausnahmefällen nach Anhören der Schulleitung den vorzeitigen
+
+## Schulaustritt
 
 ## a. auf Gesuch hin bewilligen oder
 
-## b. ihn verfügen, insbesondere nach dem Besuch von neun Schuljahren an der Primar- und der
-
-## Sekundarstufe I.
+## b. ihn verfügen, insbesondere nach dem Besuch von neun Schuljahren an der Primar- und der Sekundarstufe I.
 
 ### § 15 <a id="art-15"></a>
 
@@ -381,9 +383,7 @@ Aufgaben
 
 ## 1 Der Kanton trägt die Gesamtverantwortung für die Volksschule, die aus dem kantonalen und dem kommunalen Volksschulangebot besteht.
 
-## 2 Das kommunale Volksschulangebot ist eine gemeinsame Aufgabe des Kantons und der Gemeinden
-
-## (Verbundaufgabe).
+## 2 Das kommunale Volksschulangebot ist eine gemeinsame Aufgabe des Kantons und der Gemeinden (Verbundaufgabe).
 
 ## 3 Der Kanton setzt die von der Volksschule zu erreichenden Ziele fest und kontrolliert sie, sorgt für ein in allen Gemeinden vergleichbares, gutes Volksschulangebot, entwickelt das Bildungssystem laufend weiter und legt die Anstellungsbedingungen und die Besoldung der Lehrpersonen und der Fachpersonen der schulischen Dienste fest.
 
@@ -453,9 +453,7 @@ Schulkreise und Schulorte
 
 ## 4 Die Lernenden besuchen den öffentlichen Kindergarten und die öffentliche Primarschule in der Regel an ihrem Wohnort.
 
-## 5 Wird der Besuch des Unterrichts ausserhalb des Wohnorts beabsichtigt, kann die Schulpflege beim Vorliegen spezieller Gründe und nach Anhören der Schulpflege des Wohnortes die Aufnahme in ihren
-
-## Primarschulkreis bewilligen.
+## 5 Wird der Besuch des Unterrichts ausserhalb des Wohnorts beabsichtigt, kann die Schulpflege beim Vorliegen spezieller Gründe und nach Anhören der Schulpflege des Wohnortes die Aufnahme in ihren Primarschulkreis bewilligen.
 
 ## 6 Der Regierungsrat legt auf Vorschlag des Gemeinderates und der Schulpflege die Schulkreise und Schulorte (regionale Schulzentren) für die Sekundarstufe I, die Sonderschulen, die Förderangebote und die schulischen Dienste fest.
 
@@ -499,9 +497,7 @@ Regierungsrat
 
 ## i. arbeitet mit anderen Kantonen im Rahmen von regionalen und schweizerischen Konferenzen zusammen,
 
-## k. kann eine Gemeinde unter Wahrung ihrer Mitwirkungsrechte dazu verpflichten, das kommunale Volksschulangebot für eine oder mehrere andere Gemeinden gegen Entschädigung der vollen Kosten zu
-
-## erbringen,
+## k. kann eine Gemeinde unter Wahrung ihrer Mitwirkungsrechte dazu verpflichten, das kommunale Volksschulangebot für eine oder mehrere andere Gemeinden gegen Entschädigung der vollen Kosten zu erbringen,
 
 ## l. bezeichnet die für die Volksschulbildung zuständigen Dienststellen.
 
@@ -637,9 +633,7 @@ Schulpflege
 
 ## 1 Die Schulpflege
 
-## a. legt die Ausgestaltung und die Organisation des vom Gemeinderat festgelegten kommunalen Volksschulangebots der Gemeinde im Rahmen der kantonalen Vorgaben und des Voranschlags auf Antrag
-
-## der Schulleitung fest,
+## a. legt die Ausgestaltung und die Organisation des vom Gemeinderat festgelegten kommunalen Volksschulangebots der Gemeinde im Rahmen der kantonalen Vorgaben und des Voranschlags auf Antrag der Schulleitung fest,
 
 ## b. legt die Leistungsaufträge mit den zu erreichenden Zielen fest,
 
@@ -819,23 +813,27 @@ Abgeltung zwischen Gemeinden
 
 ## 1 Für Lernende, die das kommunale Volksschulangebot (Kindergarten- und Primarstufe) ausserhalb des Primarschulkreises besuchen, entrichten die Wohnortsgemeinden den Standortgemeinden Beiträge, die untereinander vereinbart werden.
 
-## 2 Für den Besuch von regionalen Schulzentren (Sekundarstufe I, Sonderschule), von Förderangeboten und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern der
-
-## Förderangebote und der schulischen Dienste Beiträge, die untereinander vereinbart werden.
+## 2 Für den Besuch von regionalen Schulzentren der Sekundarstufe I, von Förderangeboten und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern Beiträge, die untereinander vereinbart werden. 3a 
 
 ## 3 Der Regierungsrat legt die Höhe der Abgeltung fest, sofern sich die Wohnortsgemeinde und die Standortgemeinde oder die Träger der Förderangebote und der schulischen Dienste nicht einigen können.
 
-§ 62 3a         Kantonsbeiträge
+## 4 Die Beiträge der Gemeinden an die Sonderschulen werden vom Regierungsrat festgelegt. Die Hälfte dieser Beiträge leisten die Wohnortsgemeinden pro Lernende und Lernenden und pro Schultag. Die andere Hälfte wird von der Gesamtheit der Gemeinden nach Massgabe der Einwohnerzahl getragen. 3a 
 
-## 1 Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Zusätzlich wird der Betrag ausgerichtet, welcher im Sinn von § 10 Absatz 2a des Gesetzes über den Finanzausgleich vom 5. März 2002 4 dem Ausgleich höherer Bildungslasten dient.
+§ 62 3b         Kantonsbeiträge
 
-## 2 Der Kanton entrichtet den Gemeinden seinen Anteil in der Form von pauschalen Pro-Kopf-Beiträgen für Lernende der Kindergartenstufe, der Primarstufe und der Sekundarstufe I sowie für Lernende fremder Sprache. Den Trägerinnen von kommunalen Sonderschulen richtet er seinen Anteil in Form von Beiträgen pro Lernende oder Lernenden und pro Schultag aus.
+## 1 Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 22,5 Prozent der gesamten im Kanton entstehenden Betriebskosten. 4 
 
-## 3 Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein Bildungsangebot erbringen.
+## 2 Der Kanton entrichtet den Gemeinden seinen Anteil in der Form von pauschalen Pro-Kopf-Beiträgen für Lernende der Kindergartenstufe, der Primarstufe und der Sekundarstufe I sowie für Lernende fremder Sprache. 4 
 
-## 4 Der Kanton kann Beiträge an private Anbieterinnen ausrichten.
+## 3 An die Kosten des Sonderschulangebots gemäss § 7 entrichtet der Kanton Staatsbeiträge an die Betriebskosten im Umfang von 50 Prozent. Den Trägerinnen von kommunalen und privaten Sonderschulen richtet er seinen Anteil in Form von Beiträgen pro Lernende oder Lernenden und pro Schultag aus. 4 
 
-## 5 Der Regierungsrat regelt das Nähere in einer Verordnung.
+## 4 Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein Bildungsangebot erbringen.
+
+4
+
+## 5 Der Kanton kann Beiträge an private Anbieterinnen ausrichten. 4
+
+## 6 Der Regierungsrat regelt das Nähere in einer Verordnung. 4
 
 ## XIV. Disziplinar-, Straf- und Rechtsmittelbestimmungen
 
@@ -893,9 +891,7 @@ Aufhebung des Erziehungsgesetzes
 
 ## 2 Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes 8 alle vier Jahre, zusammen mit den übrigen Gemeindebehörden.
 
-## 3 Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen
-
-## an.
+## 3 Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen an.
 
 ### § 67 <a id="art-67"></a>
 
@@ -907,11 +903,7 @@ Aufhebung des Erziehungsgesetzes
 
 ## 3 Bei der erstmaligen Festlegung der Kantonsbeiträge an die Gemeinden nach neuem Finanzierungssystem gemäss § 62 dieses Gesetzes dürfen die Abweichungen gegenüber dem bisher geltenden System nicht mehr als 10 Prozent betragen.
 
-§ 67a 8a       Übergangsbestimmung zu § 62
-
-## 1 Die Staatsbeiträge an die Betriebskosten basieren auf dem Beitragsvolumen für das Jahr 2002. Diese Summe wird vom Regierungsrat ab 2003 nach Verhandlungen mit dem Verband Luzerner Gemeinden jährlich an die Kostenentwicklung im Volksschulwesen angepasst.
-
-## 2 Nach Einführung einer einheitlichen Betriebsrechnung werden die Staatsbeiträge, basierend auf Normkosten, als fester Anteil an den gesamten Betriebskosten bemessen. Der prozentuale Anteil des Staates an den gesamten Betriebskosten wird nach Verhandlungen mit dem Verband Luzerner Gemeinden auf Antrag des Regierungsrates durch Beschluss des Grossen Rates festgelegt.
+## § 67a 8a <a id="art-67a"></a>
 
 ### § 68 <a id="art-68"></a>
 
@@ -935,7 +927,11 @@ Inkrafttreten
 
 1a Fassung gemäss Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006.
 
-1b Aufgehoben durch Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006.
+1b SRL Nr. 800
+
+1c Fassung gemäss Gesundheitsgesetz vom 13. September 2005, in Kraft seit dem 1. Januar 2008 (G 2005 445).
+
+1d Aufgehoben durch Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006.
 
 2 SR 210
 
@@ -943,7 +939,11 @@ Inkrafttreten
 
 3 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 
-3a Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+3a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst und Absatz 4 eingefügt.
+
+3b Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+
+4 Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurden die Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–5 wurden neu zu den Absätzen 4–6.
 
 4 SRL Nr. 610
 
@@ -955,7 +955,7 @@ Inkrafttreten
 
 8 SRL Nr. 10
 
-8a Eingefügt durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+8a Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 9 Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In der Volksabstimmung vom 12. September 1999 wurde das Gesetz angenommen (K 1999 2314). Der Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G 1999 366; SRL Nr. 400y). Tabelle der Änderungen des Gesetzes über die Volksschulbildung vom 22. März 1999 (G 1999 429)
 
@@ -969,5 +969,8 @@ Inkrafttreten
 
 Berufsbildung und die Weiterbildung
 
-| 3. | Änderung | 19. 3. 07 | K 2007 802 | G 2007 171 | § 49a | eingefügt |
-|---|---|---|---|---|---|---|
+| 3. | Gesundheitsgesetz 13. 9. 05 | K 2005 2263 | G 2005 445 | § 9 | geändert |
+|---|---|---|---|---|---|
+| 4. | Änderung | 19. 3. 07 | K 2007 802 | G 2007 171 | § 49a | eingefügt |
+| 5. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 67a | aufgehoben |
+| §§ 61, 62 | geändert |

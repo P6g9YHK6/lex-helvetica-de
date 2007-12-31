@@ -4,7 +4,7 @@ nr: "945"
 title: "Kantonales Waldgesetz"
 short: "KWaG"
 link: "https://srl.lu.ch/app/de/texts_of_law/945"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1999-02-01"
 in_force_since: "2004-04-01"
@@ -51,7 +51,7 @@ Begriff des Waldes
 
 ## 2 Folgende Mindestkriterien müssen erfüllt sein:
 
-## a. Fläche mit Einschluss eines zweckmässigen Waldsaumes: 800 m <sup>2</sup>,
+## a. Fläche mit Einschluss eines zweckmässigen Waldsaumes: 800 m2,
 
 ## b. Breite mit Einschluss eines zweckmässigen Waldsaumes: 12 m,
 
@@ -61,7 +61,9 @@ Begriff des Waldes
 
 § 2a 4          Zuständigkeit
 
-## Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die waldrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
+## 1 Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die waldrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
+
+## 2 Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat. 4a 
 
 ## II. Schutz des Waldes vor Eingriffen
 
@@ -95,9 +97,7 @@ Ausgleichsbeitrag
 
 ## 1 Soweit das Begehren um Waldfeststellung nicht im Zusammenhang mit einem Rodungsgesuch steht, entscheidet darüber die zuständige Dienststelle.
 
-## 2 Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz über die Raumplanung vom
-
-## 22. Juni 1979 9 hat der Gemeinderat bei der zuständigen Dienststelle Waldfeststellungen in jenen Bereichen zu beantragen, in denen Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen.
+## 2 Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz über die Raumplanung vom 22. Juni 1979 9 hat die Gemeinde bei der zuständigen Dienststelle Waldfeststellungen in jenen Bereichen zu beantragen, in denen Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen. 9a 
 
 ## 2. Betreten und Befahren des Waldes
 
@@ -143,9 +143,7 @@ Motorisierter Verkehr
 
 ## c. Ausübung der Jagd und der Wildhut durch Pächterinnen oder Pächter und vereidigte Jagdaufseherinnen oder -aufseher des jeweiligen Jagdreviers.
 
-## 2 Die zuständige Revierförsterin oder der zuständige Revierförster kann das Befahren von Waldstrassen
-
-## überdies in begründeten Einzelfällen befristet bewilligen.
+## 2 Die zuständige Revierförsterin oder der zuständige Revierförster kann das Befahren von Waldstrassen überdies in begründeten Einzelfällen befristet bewilligen.
 
 ## 3. Schutz vor anderen Beeinträchtigungen
 
@@ -233,7 +231,7 @@ Holznutzung
 
 ## 2 Die Bewilligung ist gebührenfrei. Sie wird erteilt, wenn der Eingriff den waldbaulichen Zielen und den massgebenden Waldfunktionen gemäss der übergeordneten Planung entspricht.
 
-## 3 Die Bewilligung kann ohne Anzeichnung erteilt werden. Bei einer jährlichen Nutzungsmenge von weniger als 10 m<sup>3</sup> für den Eigenbedarf entfällt die Anzeichnungspflicht.
+## 3 Die Bewilligung kann ohne Anzeichnung erteilt werden. Bei einer jährlichen Nutzungsmenge von weniger als 10 m3 für den Eigenbedarf entfällt die Anzeichnungspflicht.
 
 ## 4 Nach ausserordentlichen Schadenereignissen im Wald kann die zuständige Dienststelle Ausnahmen von der Bewilligungspflicht verfügen. 22 
 
@@ -309,7 +307,9 @@ Ausbildung
 
 Holzförderung
 
-## 1 Der Kanton fördert die Verwendung von einheimischem Holz als Bau- und Werkstoff sowie als Energieträger bei allen seinen Tätigkeiten. Er unterstützt Massnahmen zur Förderung der Holzverwendung und der Holzforschung.
+## 1 Der Kanton fördert die Verwendung von einheimischem Holz als Bau- und Werkstoff sowie als Energieträger bei allen seinen Tätigkeiten. Er unterstützt Massnahmen zur Förderung der Holzverwendung
+
+## und der Holzforschung.
 
 ## 2 Bei der Projektierung von kantonalen und kommunalen sowie vom Kanton subventionierten Bauten ist die Holzbauweise und die Nutzung der Holzenergie in die Evaluation einzubeziehen. Dabei sind auch ökologische Kriterien zu gewichten.
 
@@ -325,21 +325,19 @@ Förderung von Vereinigungen
 
 Grundsatz
 
-## 1 Der Kanton fördert im Rahmen der verfügbaren Kredite
+## 1 Der Kanton fördert im Rahmen der verfügbaren Kredite vorab
 
-## a. Massnahmen zur Erhaltung des Waldes und seiner Funktionen sowie seiner Artenvielfalt,
+## a. Massnahmen, die Menschen und erhebliche Sachwerte vor Naturereignissen schützen,
 
-## b. Massnahmen zum Schutz von Menschen und erheblichen Sachwerten vor Naturereignissen,
+## b. Massnahmen, die zur Erfüllung der Schutzfunktion des Waldes notwendig sind,
 
-## c. Massnahmen zur Strukturverbesserung in der Waldwirtschaft,
+## c. Massnahmen, die zur Erhaltung und Verbesserung der biologischen Vielfalt im Wald beitragen,
 
-## d. Massnahmen zur Förderung des Absatzes von einheimischem Holz,
+## d. Massnahmen, welche die Wirtschaftlichkeit der Waldbewirtschaftung verbessern,
 
 ## e. die forstliche Aus- und Weiterbildung,
 
-## f. die Grundlagenbeschaffung für die forstliche Planung,
-
-## g. die Öffentlichkeitsarbeit.
+## f. die Öffentlichkeitsarbeit. 29a
 
 ## 2 Die Massnahmen müssen wirtschaftlich, fachkundig und nach den Grundsätzen des naturnahen Waldbaus ausgeführt werden.
 
@@ -347,9 +345,7 @@ Grundsatz
 
 ## a. sich die Empfängerinnen und Empfänger angemessen an den Kosten beteiligen,
 
-## b. sich die Einwohnergemeinden angemessen an den Kosten beteiligen,
-
-## c. sich der Bund an den Kosten beteiligt,
+## Unterabsätze b und c29a
 
 ## d. Dritte, insbesondere Nutzniesserinnen und Nutzniesser oder Schadenverursacherinnen und -verursacher, zur Mitfinanzierung herangezogen werden,
 
@@ -357,37 +353,31 @@ Grundsatz
 
 ## f. sich die Empfängerinnen und Empfänger an Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen.
 
-### § 32 <a id="art-32"></a>
+§ 32 30         Beiträge
 
-Beiträge
+## 1 An die Kosten der Massnahmen gemäss § 31 Absatz 1 kann der Kanton Beiträge von 10 bis 50 Prozent
 
-## 1 An die Kosten der in den Artikeln 36–39 des Waldgesetzes genannten Massnahmen kann der Kanton Beiträge von 10–50 Prozent leisten.
+## leisten. In Härtefällen können diese Beiträge um bis zu 10 Prozent erhöht werden.
 
-## 2 Im Weiteren kann der Kanton Beiträge von 10–50 Prozent an die Kosten von Waldzusammenlegungen, der überbetrieblichen Waldpflege und der Anschaffung von grösseren Maschinen durch Waldgenossenschaften oder vergleichbare Zusammenschlüsse leisten.
+## 2 Der Kanton trägt die nach Abzug allfälliger Beiträge Dritter verbleibenden Restkosten für Massnahmen in Wäldern mit besonderer Schutzfunktion. Vorbehalten bleibt § 31 Absatz 3.
 
-## 3 Die in Absatz 1 und 2 aufgeführten Beiträge können in Härtefällen um bis zu 10 Prozent erhöht werden.
-
-## 4 Der Kanton trägt die nach Abzug der Bundessubventionen und allfälliger Beiträge Dritter verbleibenden Restkosten für Massnahmen in Wäldern mit besonderer Schutzfunktion. Vorbehalten bleibt § 31 Absatz 3.
-
-## 5 Beiträge für forstliche Projekte werden ausgerichtet, sofern sie nach den Vorschriften der zuständigen Stellen des Bundes oder des Kantons ausgearbeitet werden. 30 
-
-## 6 An Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald kann der Kanton Beiträge aufgrund vertraglicher Vereinbarungen leisten.
+## 3 An Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald kann der Kanton Beiträge aufgrund vertraglicher Vereinbarungen leisten.
 
 ### § 33 <a id="art-33"></a>
 
 Forstliche Investitionskredite des Bundes
 
-## 1 Der Vorstand der Landwirtschaftlichen Kreditkasse des Kantons Luzern entscheidet im Rahmen der verfügbaren Kredite sowie im Einvernehmen mit der zuständigen Dienststelle über die Gewährung von Investitionskrediten des Bundes und legt nach den Bestimmungen des Bundesrechts die Darlehensbedingungen fest. 31 
+## 1 Die zuständige Dienststelle entscheidet im Rahmen der verfügbaren Kredite über die Gewährung von Investitionskrediten des Bundes und legt nach den Bestimmungen des Bundesrechts die Darlehensbedingungen fest. 31 
 
 ## 2 Der Regierungsrat regelt das Nähere in der Verordnung.
 
-## 4. Forstreservefonds
+§ 33a 31a     Beiträge der Gemeinden
 
-## § 34 <a id="art-34"></a>
+## An Massnahmen nach § 31 Absatz 1 mit hohem Nutzen für einzelne Gemeinden können diese Beiträge leisten.
 
-## 1 Um die nachhaltige Bewirtschaftung der Wälder sicherzustellen, haben die öffentlichen Eigentümerinnen und Eigentümer von Wäldern mit einem geschätzten jährlichen Holzzuwachs von über 100 m<sup>3</sup> ausserordentliche forstliche Erträge zweckgebunden in eigene Forstreservefonds einzulegen.
+## Zwischentitel 31b
 
-## 2 Der Regierungsrat erlässt Vorschriften über die Äufnung der Fonds und die Verwendung der Mittel.
+## § 34 31b <a id="art-34"></a>
 
 ## 5. Fonds für Walderhaltung
 
@@ -423,19 +413,7 @@ Staatliche Forstbetriebe
 
 ## Der Kanton führt eigene Forstbetriebe für die Erfüllung von Aufgaben der Waldpflege, des Forstschutzes, des Natur- und Landschaftsschutzes und der Bewirtschaftung des Staatswaldes. Die staatlichen Forstbetriebe stellen insbesondere die Ausbildung von forstlichen Arbeitskräften sicher.
 
-§ 40 38         Gemeinsame Anstellung und Besoldung
-
-## 1 Die zuständige Dienststelle schliesst mit Waldeigentümerinnen und -eigentümern Verträge über die gemeinsame Anstellung und Besoldung von Forstpersonal sowie die Übertragung von hoheitlichen Aufgaben ab, sofern dies zum Nutzen von Wald, Staat und Waldeigentümerinnen und -eigentümern ist.
-
-## 2 Die Verträge bedürfen der Genehmigung des zuständigen Departementes.
-
-### § 41 <a id="art-41"></a>
-
-Beiträge an die Besoldungskosten des Kantons
-
-## 1 Die Einwohnergemeinden übernehmen 60 Prozent der auf den Kanton entfallenden Besoldungskosten der Revierförsterinnen und -förster.
-
-## 2 Die Kosten werden mittels eines Schlüssels, der von der zuständigen Dienststelle auszuarbeiten und vom zuständigen Departement zu beschliessen ist, auf die Einwohnergemeinden verteilt. Dabei werden insbesondere die Waldfläche, die Bevölkerungsdichte und die Eigentumsstruktur der Gemeinden berücksichtigt. 39 
+## §§ 40 und 4138
 
 ## VII. Strafbestimmungen
 
@@ -445,7 +423,7 @@ Beiträge an die Besoldungskosten des Kantons
 
 ## 1 Mit Busse bis zu 20000 Franken wird bestraft, wer vorsätzlich ohne Bewilligung Veranstaltungen gemäss § 9 durchführt, nachteilige Nutzungen gemäss § 13 vornimmt, gegen die §§ 10, 12, 15 oder 16 dieses Gesetzes oder gegen ein Verbot, das in einer gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, verstösst.
 
-39a
+39
 
 ## 2 Handelt die Täterin oder der Täter fahrlässig, ist die Strafe Busse.
 
@@ -519,9 +497,7 @@ Aufhebung des Forstgesetzes
 
 ## 2 Wo keine Baulinien bestehen, haben neue Bauten und Anlagen mindestens einen Abstand von 20 m zum Waldrand einzuhalten.
 
-## 3 Über die Bewilligung von Ausnahmen bis minimal 15 m Waldabstand für Wohn- und Arbeitsräume sowie
-
-## 10 m für übrige Bauten und Anlagen entscheidet die Baubewilligungsbehörde unter Berücksichtigung der Wohnhygiene, der Sicherheit und der Erhaltung des Waldes und seiner Funktionen. Vor ihrem Entscheid holt die Baubewilligungsbehörde die Stellungnahme der betroffenen Waldeigentümerinnen und -eigentümer sowie des zuständigen Kreisforstamtes ein.
+## 3 Über die Bewilligung von Ausnahmen bis minimal 15 m Waldabstand für Wohn- und Arbeitsräume sowie 10 m für übrige Bauten und Anlagen entscheidet die Baubewilligungsbehörde unter Berücksichtigung der Wohnhygiene, der Sicherheit und der Erhaltung des Waldes und seiner Funktionen. Vor ihrem Entscheid holt die Baubewilligungsbehörde die Stellungnahme der betroffenen Waldeigentümerinnen und -eigentümer sowie des zuständigen Kreisforstamtes ein.
 
 ## 4 Für Bauten und Anlagen unterhalb der Minimalabstände gemäss Absatz 3 bedarf es einer Sonderbewilligung des Kantonsforstamtes. Diese kann nur erteilt werden, wenn die für eine Rodungsbewilligung bestehenden Voraussetzungen sinngemäss erfüllt sind. Die Bewilligung kann durch das Volkswirtschaftsdepartement erteilt werden, wenn in ausserordentlichen Fällen historische oder wichtige raumplanerische Gründe für ein Bauvorhaben sprechen und diese Gründe gegenüber den forstlichen Interessen überwiegen.
 
@@ -565,6 +541,8 @@ Inkrafttreten
 
 4 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
+4a Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
 6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
@@ -574,6 +552,8 @@ Inkrafttreten
 8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
 9 SR 700
+
+9a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
@@ -605,17 +585,23 @@ Inkrafttreten
 
 24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
-25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155). 26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
-26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
-27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155). 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
 29 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
-30 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+29a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde der Absatz 1 neu gefasst und der Absatz 3b und c aufgehoben.
 
-31 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+30 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+31 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+31a Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
+31b Der Zwischentitel «4. Forstreservefonds» sowie § 34 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 
 32 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
@@ -629,11 +615,9 @@ Inkrafttreten
 
 37 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
-38 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+38 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-39 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
-
-39a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+39 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
 40 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 
@@ -653,9 +637,7 @@ Inkrafttreten
 
 48 G XVII 475 (SRL Nr. 945)
 
-49 SRL Nr. 735
-
-50 SRL Nr. 755
+49 SRL Nr. 735 50 SRL Nr. 755
 
 51 Der Regierungsrat setzte das Gesetz auf den 1. September 1999 in Kraft (K 1999 2110). Vom Bund genehmigt am 5. Mai 1999.
 
@@ -675,3 +657,12 @@ Inkrafttreten
 |---|---|---|---|---|---|---|
 
 ordnung, Änderung
+
+| 4. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 2a, 6 | geändert |
+|---|---|---|---|---|---|---|
+| 5. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | Titel vor § 34, §§ 34, 40, 41 aufgehoben |
+| §§ 31–33, | geändert |
+
+### § 33a <a id="art-33a"></a>
+
+eingefügt

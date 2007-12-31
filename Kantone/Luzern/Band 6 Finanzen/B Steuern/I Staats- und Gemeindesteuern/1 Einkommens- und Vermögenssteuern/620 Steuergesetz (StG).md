@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 # Steuergesetz
 
-## vom 22. November 1 999*
+## vom 22. November 1999*
 
 ## Der Grosse Rat des Kantons Luzern,
 
@@ -47,11 +47,11 @@ Steuereinheiten
 
 ## 2 Der Grosse Rat setzt jährlich im Anschluss an die Genehmigung des Voranschlags auf Antrag des Regierungsrates durch Grossratsbeschluss die zu beziehenden Staatssteuern in Einheiten oder Bruchteilen von Einheiten für Vermögen, Einkommen, Gewinn und Kapital fest.
 
-## 3 Der Beschluss des Grossen Rates, aufgrund dieses Gesetzes eine Staatssteuer von mehr als 1,60 Einheiten zu beziehen, unterliegt dem fakultativen Referendum nach § 40 der Staatsverfassung 4 . 4a 
+## 3 Der Beschluss des Grossen Rates, aufgrund dieses Gesetzes eine Staatssteuer von mehr als 1,60 Einheiten zu beziehen, unterliegt dem fakultativen Referendum nach § 40 der Staatsverfassung 4 . 5 
 
-## 4 Liegt nach Ablauf des Rechnungsjahres kein Beschluss zu den Steuereinheiten vor, gelten die letzten gültig festgesetzten Steuereinheiten. 4a 
+## 4 Liegt nach Ablauf des Rechnungsjahres kein Beschluss zu den Steuereinheiten vor, gelten die letzten gültig festgesetzten Steuereinheiten. 5 
 
-## 5 Ist die Steuer unabhängig von den Steuereinheiten gesamthaft zu berechnen, wird sie nach Massgabe der am Ende der Steuerperiode geltenden Einheiten unter Kanton und Gemeinden aufgeteilt. Die gleiche Regelung gilt für die Bussen mit Ausnahme der Bussen gemäss § 208. 4a 
+## 5 Ist die Steuer unabhängig von den Steuereinheiten gesamthaft zu berechnen, wird sie nach Massgabe der am Ende der Steuerperiode geltenden Einheiten unter Kanton und Gemeinden aufgeteilt. Die gleiche Regelung gilt für die Bussen mit Ausnahme der Bussen gemäss § 208. 5 
 
 ### § 3 <a id="art-3"></a>
 
@@ -87,9 +87,9 @@ Steuererleichterungen
 
 ## 1 Neu eröffneten Unternehmen, die dem volkswirtschaftlichen Interesse des Kantons dienen, können für das Eröffnungsjahr und die neun folgenden Jahre angemessene Steuererleichterungen gewährt werden. Eine wesentliche Änderung der betrieblichen Tätigkeit ist einer Neueröffnung gleichgestellt. 
 
-## 2 Das Bau-, Umwelt- und Wirtschaftsdepartement 5 entscheidet über die Gewährung von Steuererleichterungen im Einvernehmen mit dem Finanzdepartement. Die betroffenen Einwohnergemeinden sind anzuhören.
+## 2 Das Bau-, Umwelt- und Wirtschaftsdepartement 6 entscheidet über die Gewährung von Steuererleichterungen im Einvernehmen mit dem Finanzdepartement. Die betroffenen Einwohnergemeinden sind anzuhören.
 
-## 3 Die Steuererleichterung kann auf den Zeitpunkt der Gewährung oder auf einen späteren Zeitpunkt widerrufen werden, wenn die Bedingungen nicht eingehalten werden. Die Bestimmungen der §§ 174ff. über die Nachsteuer gelten sinngemäss.
+## 3 Die Steuererleichterung kann auf den Zeitpunkt der Gewährung oder auf einen späteren Zeitpunkt widerrufen werden, wenn die Bedingungen nicht eingehalten werden. Die Bestimmungen der §§ 174 ff. über die Nachsteuer gelten sinngemäss.
 
 ### § 6 <a id="art-6"></a>
 
@@ -99,9 +99,9 @@ Verhältnis zu anderen Kantonen und zum Ausland
 
 ## a. mit anderen Kantonen oder mit fremden Staaten Vereinbarungen über gegenseitige Steuerbefreiungen oder andere gegenseitige Beschränkungen der Steuerhoheit abzuschliessen,
 
-## b. im Interesse einer gesamtschweizerischen Harmonisierung der direkten Steuern mit anderen Kantonen Vereinbarungen über alle Gegenstände abzuschliessen, die im Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 6 geregelt worden sind,
+## b. im Interesse einer gesamtschweizerischen Harmonisierung der direkten Steuern mit anderen Kantonen Vereinbarungen über alle Gegenstände abzuschliessen, die im Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 7 geregelt worden sind,
 
-## c. Änderungen des Konkordats über den Ausschluss von Steuerabkommen vom 10. Dezember 1948 7 zuzustimmen oder dieses Konkordat zu kündigen,
+## c. Änderungen des Konkordats über den Ausschluss von Steuerabkommen vom 10. Dezember 1948 8 zuzustimmen oder dieses Konkordat zu kündigen,
 
 ## d. im Verhältnis zu fremden Staaten Vergeltungsmassnahmen anzuordnen,
 
@@ -111,9 +111,11 @@ Verhältnis zu anderen Kantonen und zum Ausland
 
 Delegationskompetenz der Gemeinden
 
-## 1 Der Gemeinderat kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, ein Gemeindesteueramt, eine andere Verwaltungsstelle oder eine Kommission bezeichnen.
+## 1 Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, ein Gemeindesteueramt, eine andere Verwaltungsstelle oder eine Kommission bezeichnen. 9 
 
 ## 2 Mehrere Gemeinden können gemeinsam ein Gemeindesteueramt führen.
+
+## 3 Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für das Steuerwesen zuständige Stelle der Gemeinde der Gemeinderat. 9 
 
 ## II. Besteuerung der natürlichen Personen
 
@@ -177,9 +179,7 @@ Umfang der Steuerpflicht
 
 ## 1 Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke ausserhalb des Kantons.
 
-## 2 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf die Teile des Einkommens und
-
-## Vermögens, für die gemäss den §§ 9–11 eine Steuerpflicht im Kanton besteht.
+## 2 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf die Teile des Einkommens und Vermögens, für die gemäss den §§ 9–11 eine Steuerpflicht im Kanton besteht.
 
 ## 3 Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz haben für Geschäftsbetriebe, Betriebsstätten und Grundstücke im Kanton mindestens das im Kanton erzielte Einkommen und das im Kanton gelegene Vermögen zu versteuern.
 
@@ -217,13 +217,13 @@ Steuerausscheidung
 
 ### § 16 <a id="art-16"></a>
 
-Ehegatten; Kinder unter elterlicher Sorge, eingetragene Partner 7a
+Ehegatten, Kinder unter elterlicher Sorge, eingetragene Partner 10
 
 ## 1 Einkommen und Vermögen der Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden ohne Rücksicht auf den Güterstand zusammengerechnet.
 
 ## 2 Einkommen und Vermögen von Kindern unter elterlicher Sorge werden bis zum Beginn der Steuerperiode, in der sie mündig werden, den Personen, die diese Sorge ausüben, zugerechnet. Für Einkünfte aus einer Erwerbstätigkeit wird das Kind selbständig besteuert.
 
-## 3 Das Einkommen und das Vermögen von Personen, die in rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft leben, wird zusammengerechnet. Die Stellung eingetragener Partner entspricht in diesem Gesetz derjenigen von Ehegatten. Dies gilt auch bezüglich der Unterhaltsbeiträge während des Bestehens der eingetragenen Partnerschaft sowie der Unterhaltsbeiträge und der vermögensrechtlichen Auseinandersetzung bei Getrenntleben und Auflösung der eingetragenen Partnerschaft. 7a 
+## 3 Das Einkommen und das Vermögen von Personen, die in rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft leben, wird zusammengerechnet. Die Stellung eingetragener Partner entspricht in diesem Gesetz derjenigen von Ehegatten. Dies gilt auch bezüglich der Unterhaltsbeiträge während des Bestehens der eingetragenen Partnerschaft sowie der Unterhaltsbeiträge und der vermögensrechtlichen Auseinandersetzung bei Getrenntleben und Auflösung der eingetragenen Partnerschaft. 10 
 
 ### § 17 <a id="art-17"></a>
 
@@ -251,7 +251,7 @@ Steuernachfolge
 
 ## 2 Der überlebende Ehegatte haftet mit seinem Erbteil und dem Betrag, den er aufgrund ehelichen Güterrechts vom Vorschlag oder Gesamtgut über den gesetzlichen Anteil nach schweizerischem Recht hinaus erhält.
 
-## 3 Die überlebenden eingetragenen Partner haften mit ihrem Erbteil und dem Betrag, den sie aufgrund einer vermögensrechtlichen Regelung im Sinn von Artikel 25 Absatz 1 des Partnerschaftsgesetzes vom 18. Juni 2004 7b erhalten haben. 7c 
+## 3 Die überlebenden eingetragenen Partner haften mit ihrem Erbteil und dem Betrag, den sie aufgrund einer vermögensrechtlichen Regelung im Sinn von Artikel 25 Absatz 1 des Partnerschaftsgesetzes vom 18. Juni 2004 11 erhalten haben. 12 
 
 ### § 20 <a id="art-20"></a>
 
@@ -273,9 +273,7 @@ Haftung und Mithaftung für die Steuer
 
 ## 4 Die Erbinnen und Erben haften solidarisch für die Steuern der nach § 17 besteuerten Erbengemeinschaft.
 
-## 5 Für die Steuern der verstorbenen Person haften neben den Erbinnen und Erben die mit der Erbschaftsverwaltung oder Willensvollstreckung betrauten Personen solidarisch bis zum Betrag, der nach
-
-## dem Stand des Nachlassvermögens zum Zeitpunkt des Todes auf die Steuer entfällt. Die Haftung entfällt, wenn die haftende Person nachweist, dass sie alle nach den Umständen gebotene Sorgfalt angewendet hat.
+## 5 Für die Steuern der verstorbenen Person haften neben den Erbinnen und Erben die mit der Erbschaftsverwaltung oder Willensvollstreckung betrauten Personen solidarisch bis zum Betrag, der nach dem Stand des Nachlassvermögens zum Zeitpunkt des Todes auf die Steuer entfällt. Die Haftung entfällt, wenn die haftende Person nachweist, dass sie alle nach den Umständen gebotene Sorgfalt angewendet hat.
 
 ### § 21 <a id="art-21"></a>
 
@@ -341,11 +339,9 @@ Selbständige Erwerbstätigkeit
 
 ## 4 Kapitalgewinne im Sinn von Absatz 2 auf land- und forstwirtschaftlichen Grundstücken sind im Umfang der Differenz zwischen dem massgeblichen Einkommenssteuerwert und den Anlagekosten steuerbar. 
 
-§ 26 8          Umstrukturierungen
+§ 26 13         Umstrukturierungen
 
-## 1 Stille Reserven einer Personenunternehmung (Einzelfirma, Personengesellschaft) werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit
-
-## die Steuerpflicht in der Schweiz fortbesteht und die bisher für die Einkommenssteuer massgeblichen Werte übernommen werden:
+## 1 Stille Reserven einer Personenunternehmung (Einzelfirma, Personengesellschaft) werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz fortbesteht und die bisher für die Einkommenssteuer massgeblichen Werte übernommen werden:
 
 ## a. bei der Übertragung von Vermögenswerten auf eine andere Personenunternehmung,
 
@@ -365,11 +361,13 @@ Bewegliches Vermögen
 
 ## b. Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung (globalverzinsliche Obligationen, Diskont-Obligationen), die beim Inhaber oder bei der Inhaberin anfallen,
 
-## c. Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Beteiligungen aller Art (einschliesslich Gratisaktien, Gratisnennwerterhöhungen und dergleichen); ein bei der Rückgabe von Beteiligungsrechten im Sinn von Artikel 4a des Bundesgesetzes über die Verrechnungssteuer an die Kapitalgesellschaft oder Genossenschaft erzielter Vermögensertrag gilt in dem Jahr als realisiert, in welchem die Verrechnungssteuerforderung entsteht (Art. 12 Abs. 1 und 1<sup>bis</sup> des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965 9 ),
+## c. Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Beteiligungen aller Art (einschliesslich Gratisaktien, Gratisnennwerterhöhungen und dergleichen); ein bei der Rückgabe von Beteiligungsrechten im Sinn von Artikel 4a des Bundesgesetzes über die Verrechnungssteuer an die Kapitalgesellschaft oder Genossenschaft erzielter Vermögensertrag gilt in dem Jahr als realisiert, in welchem die Verrechnungssteuerforderung entsteht (Art. 12 Abs. 1 und 1bis des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965 14 ),
 
 ## d. Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung beweglicher Sachen oder nutzbarer Rechte,
 
-## e. Einkünfte aus Anteilen an Anlagefonds, soweit die Gesamterträge des Anlagefonds die Erträge aus direktem Grundbesitz übersteigen,
+## e. Einkünfte aus Anteilen an Anlagefonds, soweit die Gesamterträge des Anlagefonds die Erträge aus
+
+## direktem Grundbesitz übersteigen,
 
 ## f. Einkünfte aus immateriellen Gütern.
 
@@ -449,7 +447,7 @@ Steuerfrei sind
 
 ## i. die Kapitalgewinne aus Veräusserung von Privatvermögen; vorbehalten bleiben die Bestimmungen des Grundstückgewinnsteuergesetzes,
 
-## k. die Gewinne aus Glückspielen in Spielbanken im Sinn des Bundesgesetzes über Glückspiele und Spielbanken 10 .
+## k. die Gewinne aus Glückspielen in Spielbanken im Sinn des Bundesgesetzes über Glückspiele und Spielbanken 15 .
 
 ## c. Ermittlung des Reineinkommens
 
@@ -473,13 +471,13 @@ Unselbständige Erwerbstätigkeit
 
 ## d. die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten.
 
-## 2 Für die Berufskosten nach Absatz 1a –c legt das Finanzdepartement Pauschalen fest; im Fall von Absatz 1a und Absatz 1c steht den Steuerpflichtigen der Nachweis höherer Kosten offen.
+## 2 Für die Berufskosten nach Absatz 1a–c legt das Finanzdepartement Pauschalen fest; im Fall von Absatz 1a und Absatz 1c steht den Steuerpflichtigen der Nachweis höherer Kosten offen.
 
 ### § 34 <a id="art-34"></a>
 
 Selbständige Erwerbstätigkeit
 
-## 1 Bei selbständiger Erwerbstätigkeit werden die geschäfts- oder berufsmässig begründeten Kosten abgezogen.
+## 1 Bei selbständiger Erwerbstätigkeit werden die geschäfts- oder berufsmässig begründeten Kosten abgezogen. 
 
 ## 2 Dazu gehören insbesondere
 
@@ -491,7 +489,7 @@ Selbständige Erwerbstätigkeit
 
 ## d. die Zinsen auf Geschäftsschulden sowie die Zinsen, die auf Beteiligungen nach § 25 Absatz 2 entfallen.
 
-## 3 Nicht zu den geschäfts- oder berufsmässig begründeten Kosten gehören Zahlungen von Bestechungsgeldern im Sinn des schweizerischen Strafrechts an schweizerische und fremde Amtsträgerinnen und Amtsträger. 10a 
+## 3 Nicht zu den geschäfts- oder berufsmässig begründeten Kosten gehören Zahlungen von Bestechungsgeldern im Sinn des schweizerischen Strafrechts an schweizerische und fremde Amtsträgerinnen und Amtsträger. 16 
 
 ### § 35 <a id="art-35"></a>
 
@@ -551,35 +549,35 @@ Allgemeine Abzüge
 
 ## 1 Von den Einkünften werden abgezogen:
 
-## a. die privaten Schuldzinsen im Umfang der nach den §§ 27 und 28 steuerbaren Vermögenserträge und weiterer 50000 Franken; nicht abzugsfähig sind die Baukreditzinsen sowie die Zinsen für Darlehen, die eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr sonstwie nahestehenden natürlichen Person zu Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen,
+## a. die privaten Schuldzinsen im Umfang der nach den §§ 27 und 28 steuerbaren Vermögenserträge und weiterer 50 000 Franken; nicht abzugsfähig sind die Baukreditzinsen sowie die Zinsen für Darlehen, die eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr sonstwie nahestehenden natürlichen Person zu Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen,
 
 ## b. die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten,
 
 ## c. die Unterhaltsbeiträge an den geschiedenen, gerichtlich oder tatsächlich getrennten Ehegatten sowie die Unterhaltsbeiträge an einen Elternteil für die unter dessen elterlicher Sorge oder Obhut stehenden Kinder, nicht jedoch Leistungen in Erfüllung anderer familienrechtlicher Unterhalts- oder Unterstützungspflichten,
 
-## d. die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge, 10b 
+## d. die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge, 17 
 
-## e. Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der Selbstvorsorge im Sinn und im Umfang von Artikel 82 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 11 ,
+## e. Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der Selbstvorsorge im Sinn und im Umfang von Artikel 82 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 18 ,
 
 ## f. die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung,
 
-## g. die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Buchstabe f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr unterhaltenen Personen bis zum Gesamtbetrag von
+## g. die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Absatz 1f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr unterhaltenen Personen bis zum Gesamtbetrag von 
 
-## – 4400 Franken für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben;
+## – 4700 Franken für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben;
 
-## – 2200 Franken für die übrigen Steuerpflichtigen;
+## – 2400 Franken für die übrigen Steuerpflichtigen;
 
-## die Abzüge von 4400 Franken bzw. 2200 Franken erhöhen sich um 1200 Franken bzw. 600 Franken für steuerpflichtige Personen ohne Beiträge gemäss Absatz 1d und e sowie um 600 Franken für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind; tragen beide Eltern, denen die elterliche Sorge für ein Kind gemeinsam zusteht, Versicherungskosten, steht ihnen der Abzug von 600 Franken je zur Hälfte zu, 12 
+## die Abzüge von 4700 Franken beziehungsweise 2400 Franken erhöhen sich um 1300 Franken beziehungsweise 600 Franken für steuerpflichtige Personen ohne Beiträge gemäss Absatz 1d und 1e sowie
 
-## h. die Krankheits- und Unfallkosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, soweit die steuerpflichtige Person die Kosten selber trägt und diese fünf Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte übersteigen, sowie die behinderungsbedingten Kosten der steuerpflichtigen Person oder der von ihr unterhaltenen Personen mit Behinderungen im Sinn des Behindertengleichstellungsgesetzes 13 , soweit die steuerpflichtige Person die Kosten selber trägt; der Regierungsrat ist ermächtigt, ergänzende Vorschriften zu erlassen; das Finanzdepartement kann für die anrechenbaren Kosten Pauschalansätze festlegen, 12 
+## um 600 Franken für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind, 19
 
-## i. die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 70 Abs. 1h), wenn diese Leistungen in der Steuerperiode 100 Franken erreichen und insgesamt 20 Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen; im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kanton, Gemeinden und deren Anstalten (§ 70 Abs. 1a–c); der Regierungsrat kann bei Vorliegen eines erheblichen öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in beträchtlichem Mass durch den Staat oder die Gemeinden unterstützt werden, 13a 
+## h. die Krankheits- und Unfallkosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, soweit die steuerpflichtige Person die Kosten selber trägt und diese fünf Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte übersteigen, sowie die behinderungsbedingten Kosten der steuerpflichtigen Person oder der von ihr unterhaltenen Personen mit Behinderungen im Sinn des Behindertengleichstellungsgesetzes 20 , soweit die steuerpflichtige Person die Kosten selber trägt; der Regierungsrat ist ermächtigt, ergänzende Vorschriften zu erlassen; das Finanzdepartement kann für die anrechenbaren Kosten Pauschalansätze festlegen, 21 
 
-## k. die Zuwendungen und Beiträge an die im Grossen Rat vertretenen Parteien, wenn die Zuwendungen in
+## i. die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 70 Abs. 1h), wenn diese Leistungen in der Steuerperiode 100 Franken erreichen und insgesamt 20 Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen; im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kanton, Gemeinden und deren Anstalten (§ 70 Abs. 1a–c); der Regierungsrat kann bei Vorliegen eines erheblichen öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in beträchtlichem Mass durch den Staat oder die Gemeinden unterstützt werden, 22 
 
-## der Steuerperiode 100 Franken erreichen und insgesamt zehn Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen, höchstens aber 5000 Franken 10b .
+## k. die Zuwendungen und Beiträge an die im Grossen Rat vertretenen Parteien, wenn die Zuwendungen in der Steuerperiode 100 Franken erreichen und insgesamt zehn Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen, höchstens aber 5000 Franken 17 .
 
-## 2 Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, werden vom Erwerbseinkommen, das ein Ehegatte unabhängig vom Beruf, Geschäft oder Gewerbe des andern Ehegatten erzielt, 4200 Franken abgezogen. Ein gleicher Abzug ist zulässig bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten. Die beiden Abzüge können nicht gleichzeitig geltend gemacht werden.
+## 2 Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, werden vom Erwerbseinkommen, das ein Ehegatte unabhängig vom Beruf, Geschäft oder Gewerbe des andern Ehegatten erzielt, 4500 Franken abgezogen. Ein gleicher Abzug ist zulässig bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten. Die beiden Abzüge können nicht gleichzeitig geltend gemacht werden. 19 
 
 ### § 41 <a id="art-41"></a>
 
@@ -603,19 +601,23 @@ Nicht abziehbare Kosten und Aufwendungen
 
 ## 1 Vom Reineinkommen werden abgezogen:
 
-## a. für jedes unmündige oder in Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige Person sorgt,
+## a. für jedes unmündige oder in Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige Person
 
-## – 5200 Franken, wenn das Kind noch nicht in schulischer Ausbildung steht,
+## sorgt,
 
-## – 5700 Franken, wenn das Kind in schulischer oder beruflicher Ausbildung steht,
+## – 6400 Franken, wenn das Kind das sechste Altersjahr noch nicht vollendet hat,
 
-## – 9700 Franken, wenn das Kind in schulischer oder beruflicher Ausbildung steht und sich dafür ständig am auswärtigen Ausbildungsort aufhalten muss, 14 
+## – 6900 Franken, wenn das Kind das sechste Altersjahr vollendet hat,
 
-## b. für jedes im eigenen Haushalt lebende Kind höchstens 3000 Franken für Fremdbetreuungskosten, die infolge Berufstätigkeit entstehen; der gleiche Abzug ist zulässig, wenn ungedeckte Fremdbetreuungskosten anfallen wegen schwerer Erkrankung oder Invalidität der das Kind betreuenden Person, 14 
+## – 12 000 Franken, wenn das Kind in schulischer oder beruflicher Ausbildung steht und sich dafür ständig am auswärtigen Ausbildungsort aufhalten muss,
 
-## c. für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, an deren Unterhalt die steuerpflichtige Person mindestens einen Beitrag in der Höhe des Abzugs leistet, 2300 Franken; der Abzug kann nicht beansprucht werden für den Ehegatten oder für Kinder, für die der steuerpflichtigen Person ein Abzug gemäss Unterabsatz a oder § 40 Absatz 1c zusteht; verwitweten, in getrennter Ehe lebenden, geschiedenen und ledigen Steuerpflichtigen ohne Kinder, denen der Tarif nach § 57 Absatz 2 zusteht, wird der Abzug nur für unterstützungsbedürftige Personen gewährt, die nicht im Haushalt der steuerpflichtigen Person leben.
+## b. für jedes im eigenen Haushalt lebende Kind höchstens 6400 Franken für Fremdbetreuungskosten, die infolge Berufstätigkeit entstehen,
 
-## 2 Ehegatten in rechtlich und tatsächlich ungetrennter Ehe können die Abzüge gemäss Absatz 1a –c nur einmal beanspruchen. In getrennter Ehe lebende, geschiedene oder alleinstehende Personen, denen die elterliche Sorge für ein Kind gemeinsam zusteht, können die Abzüge gemäss Absatz 1a und 1b je zur Hälfte beanspruchen.
+## c. ungedeckte Fremdbetreuungskosten für jedes im eigenen Haushalt lebende Kind, welche infolge schwerer Erkrankung der das Kind betreuenden Person anfallen,
+
+## d. für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, an deren Unterhalt die steuerpflichtige Person mindestens einen Beitrag in der Höhe des Abzugs leistet, 2500 Franken; der Abzug kann nicht beansprucht werden für den Ehegatten oder für Kinder, für die der steuerpflichtigen Person ein Abzug gemäss Absatz 1a oder § 40 Absatz 1c zusteht; verwitweten, in getrennter Ehe lebenden, geschiedenen und ledigen Steuerpflichtigen ohne Kinder, denen der Tarif nach § 57 Absatz 2 zusteht, wird der Abzug nur für unterstützungsbedürftige Personen gewährt, die nicht im Haushalt der steuerpflichtigen Person leben. 23 
+
+## 2 Ehegatten in rechtlich und tatsächlich ungetrennter Ehe können die Abzüge gemäss Absatz 1a–d nur einmal beanspruchen. 23 
 
 ## 3 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.
 
@@ -631,7 +633,9 @@ Nicht abziehbare Kosten und Aufwendungen
 
 ## 2 Nutzniessungsvermögen wird dem Nutzniesser oder der Nutzniesserin zugerechnet.
 
-## 3 Bei Anteilen an Anlagefonds gemäss § 63 Absatz 2 ist die Wertdifferenz zwischen den Gesamtaktiven des Anlagefonds und dessen direktem Grundbesitz steuerbar.
+## 3 Bei Anteilen an Anlagefonds gemäss § 63 Absatz 2 ist die Wertdifferenz zwischen den Gesamtaktiven des
+
+## Anlagefonds und dessen direktem Grundbesitz steuerbar.
 
 ## b. Bewertung
 
@@ -675,7 +679,7 @@ Unbewegliches Vermögen
 
 ## 3 Sind im massgebenden Bemessungszeitpunkt (§ 55) Investitionen getätigt, für die noch keine Katasterschatzung vorliegt, sind diese mit ihrem vollen Wert zu berücksichtigen. Bei selbstbewohnten Liegenschaften im Sinn von Absatz 2a sind sie mit 75 Prozent ihres Wertes zu berücksichtigen. Steht eine landwirtschaftliche Ertragswertschatzung in Aussicht, sind die Investitionen mit einem Drittel ihres Wertes zu erfassen.
 
-## § 49 15 <a id="art-49"></a>
+## § 49 24 <a id="art-49"></a>
 
 ## c. Abzug von Schulden
 
@@ -697,11 +701,11 @@ Steuerfreie Beträge
 
 ## 1 Vom Reinvermögen werden für die Berechnung des steuerbaren Vermögens abgezogen:
 
-## a. für in ungetrennter Ehe lebende Steuerpflichtige 100000 Franken,
+## a. für in ungetrennter Ehe lebende Steuerpflichtige 100 000 Franken,
 
-## b. für die übrigen Steuerpflichtigen 50000 Franken,
+## b. für die übrigen Steuerpflichtigen 50 000 Franken,
 
-## c. für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind 10000 Franken; Personen, denen die elterliche Sorge für ein Kind gemeinsam zusteht, können den Abzug je zur Hälfte beanspruchen.
+## c. für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind 10 000 Franken 25 .
 
 ## 2 Die steuerfreien Beträge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 
@@ -725,7 +729,9 @@ Bemessung des Einkommens
 
 ## 2 Für die Ermittlung des Einkommens aus selbständiger Erwerbstätigkeit ist das Ergebnis der in die Steuerperiode fallenden Geschäftsabschlüsse massgebend.
 
-## 3 Steuerpflichtige mit selbständiger Erwerbstätigkeit müssen in jeder Steuerperiode und am Ende der Steuerpflicht einen Geschäftsabschluss erstellen. Kein Geschäftsabschluss ist zu erstellen, wenn die Erwerbstätigkeit erst im letzten Quartal der Steuerperiode aufgenommen wird.
+## 3 Steuerpflichtige mit selbständiger Erwerbstätigkeit müssen in jeder Steuerperiode und am Ende der Steuerpflicht einen Geschäftsabschluss erstellen. Kein Geschäftsabschluss ist zu erstellen, wenn die
+
+## Erwerbstätigkeit erst im letzten Quartal der Steuerperiode aufgenommen wird.
 
 ## 4 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, wird die Steuer auf den in diesem Zeitraum erzielten Einkünften erhoben. Dabei bestimmt sich der Steuersatz für regelmässig fliessende Einkünfte nach dem auf zwölf Monate berechneten Einkommen; nicht regelmässig fliessende Einkünfte werden für die Satzbestimmung nicht umgerechnet. § 58 bleibt vorbehalten.
 
@@ -761,65 +767,61 @@ Einkommenssteuertarife
 
 ## 1 Die Steuer je Einheit beträgt für eine Steuerperiode
 
-## 0,0 Prozent der ersten Fr. 8 500.–
+## 0,0 Prozent der ersten Fr. 9 100.–
 
-## 0,5 Prozent der nächsten Fr. 2 500.–
+## 0,5 Prozent der nächsten Fr. 2 000.–
 
-## 1,0 Prozent der nächsten Fr. 2 000.–
-
-## 1,5 Prozent der nächsten Fr. 1 000.–
+## 1,0 Prozent der nächsten Fr. 3 000.–
 
 ## 2,0 Prozent der nächsten Fr. 1 000.–
 
 ## 3,0 Prozent der nächsten Fr. 1 000.–
 
-## 4,5 Prozent der nächsten Fr. 1 500.–
+## 4,0 Prozent der nächsten Fr. 2 500.–
 
-## 5,0 Prozent der nächsten Fr. 14 000.–
+## 4,5 Prozent der nächsten Fr. 3 900.–
 
-## 5,5 Prozent der nächsten Fr. 21 000.–
+## 5,0 Prozent der nächsten Fr. 38 100.–
 
-## 6,0 Prozent der nächsten Fr. 96 500.–
+## 5,5 Prozent der nächsten Fr. 31 500.–
 
-## 6,5 Prozent der nächsten Fr. 319 800.–
+## 6,0 Prozent der nächsten Fr. 69 000.–
 
-## Bei Einkommen über 468 800 Franken beträgt die Steuer je Einheit 6,1 Prozent des Einkommens. 16
+## 6,5 Prozent der nächsten Fr. 421 000.–
 
-## 2 Für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, in getrennter Ehe lebende, geschiedene und ledige Steuerpflichtige, die ausschliesslich mit Kindern, für die ihnen der Kinderabzug zusteht, oder mit unterstützungsbedürftigen Personen, für deren Unterhalt sie zur
+## Bei Einkommen über 582 100 Franken beträgt die Steuer je Einheit 6,1 Prozent des Einkommens. 26
 
-## Hauptsache aufkommen, in einem selbständigen Haushalt zusammenleben, beträgt die Steuer je Einheit für eine Steuerperiode
+## 2 Für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, beträgt die Steuer je Einheit für eine Steuerperiode
 
-## 0,0 Prozent der ersten Fr. 17 000.–
+## 0,0 Prozent der ersten Fr. 18 200.–
 
-## 0,5 Prozent der nächsten Fr. 4 000.–
+## 0,5 Prozent der nächsten Fr. 3 500.–
 
-## 1,5 Prozent der nächsten Fr. 500.–
+## 1,5 Prozent der nächsten Fr. 1 000.–
 
-## 2,5 Prozent der nächsten Fr. 500.–
+## 2,5 Prozent der nächsten Fr. 1 000.–
 
-## 3,0 Prozent der nächsten Fr. 1 000.–
+## 3,0 Prozent der nächsten Fr. 2 000.–
 
-## 3,5 Prozent der nächsten Fr. 1 500.–
+## 3,5 Prozent der nächsten Fr. 3 300.–
 
-## 4,5 Prozent der nächsten Fr. 14 500.–
+## 4,5 Prozent der nächsten Fr. 42 000.–
 
-## 5,0 Prozent der nächsten Fr. 26 000.–
+## 5,5 Prozent der nächsten Fr. 45 000.–
 
-## 5,5 Prozent der nächsten Fr. 12 000.–
+## 6,0 Prozent der nächsten Fr. 89 000.–
 
-## 6,0 Prozent der nächsten Fr. 134 000.–
+## 6,5 Prozent der nächsten Fr. 359 500.–
 
-## 6,5 Prozent der nächsten Fr. 279 000.–
-
-## Bei Einkommen über 490 000 Franken beträgt die Steuer je Einheit 5,9 Prozent des Einkommens. 16
+## Bei Einkommen über 564 500 Franken beträgt die Steuer je Einheit 5,9 Prozent des Einkommens. 26
 
 ## 3 Ein Restbetrag von weniger als 100 Franken fällt bei der Festsetzung des steuerbaren Einkommens ausser Betracht.
 
 ## 4 Der Tarif wird nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 
-## 5 Erfüllen allein stehende, geschiedene oder getrennt lebende Personen, denen die elterliche Sorge für ein Kind gemeinsam zusteht, je die Voraussetzungen für den Tarif nach Absatz 2, steht dieser derjenigen Person zu, mit der das Kind überwiegend zusammenlebt.
+## Absatz 5 26
 
-## 6 Für ausgeschüttete, versteuerte Gewinne aus in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und Genossenschaften, an denen die steuerpflichtige Person mit mindestens fünf Prozent am Aktien-, Grund- oder Stammkapital beteiligt ist oder an denen ihre Beteiligung an solchem Kapital einen Verkehrswert von mindestens fünf Millionen Franken ausmacht, ermässigt sich die Steuer nach den Absätzen 1–3 auf der Grundlage des Steuersatzes, der dem gesamten steuerbaren Einkommen entspricht, um die Hälfte. 16 
+## 6 Für ausgeschüttete, versteuerte Gewinne aus in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und Genossenschaften, an denen die steuerpflichtige Person mit mindestens fünf Prozent am Aktien-, Grund- oder Stammkapital beteiligt ist oder an denen ihre Beteiligung an solchem Kapital einen Verkehrswert von mindestens fünf Millionen Franken ausmacht, ermässigt sich die Steuer nach den Absätzen 1–3 auf der Grundlage des Steuersatzes, der dem gesamten steuerbaren Einkommen entspricht, um die Hälfte. 27 
 
 ### § 58 <a id="art-58"></a>
 
@@ -838,6 +840,24 @@ Kapitalabfindungen für wiederkehrende Leistungen
 ## 1 Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen, wird die Steuer unter Berücksichtigung der übrigen Einkünfte zu dem Satz berechnet, der sich ergäbe, wenn anstelle der einmaligen Leistung eine entsprechende jährliche Leistung ausgerichtet würde.
 
 ## 2 Die Steuer beträgt mindestens 0,5 Prozent.
+
+§ 59a 28     Vereinfachtes Abrechnungsverfahren
+
+## 1 Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben. Voraussetzung ist, dass die Arbeitgeberinnen und Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005 29 entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinde abgegolten. 
+
+## 2 Die Bestimmungen von § 114 Absätze 1a sowie 2–4 gelten sinngemäss.
+
+## 3 Die Steuern sind periodisch der zuständigen AHV-Ausgleichskasse abzuliefern. Diese stellt den Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den Steuerabzug aus. Sie überweist der
+
+## zuständigen Steuerbehörde die einkassierten Steuerzahlungen.
+
+## 4 Sind Arbeitnehmerinnen und Arbeitnehmer nicht im Kanton steuerpflichtig, überweist die Dienststelle Steuern des Kantons die eingegangenen Steuerbeträge der Steuerbehörde des Kantons, in welchem diese steuerpflichtig sind.
+
+## 5 Hat die zuständige Ausgleichskasse ihren Sitz nicht im Kanton, sind jedoch die Arbeitnehmerinnen und Arbeitnehmer im Kanton steuerpflichtig, erstattet ihnen die Dienststelle Steuern des Kantons zu viel bezogene Steuern zurück oder fordert von ihnen zu wenig bezogene Steuern nach.
+
+## 6 Vorbehalten bleibt die direkte Abrechnung zwischen der zuständigen AHV-Ausgleichskasse und der Steuerbehörde des Wohnsitzkantons. 
+
+## 7 Der Regierungsrat ist befugt, zur Schaffung eines einheitlichen Steuersatzes in der Schweiz einen von Absatz 1 abweichenden Steuersatz festzulegen.
 
 ### § 60 <a id="art-60"></a>
 
@@ -859,17 +879,19 @@ Vermögenssteuertarif
 
 ## 2 Ein Restbetrag von weniger als 1000 Franken fällt bei der Festsetzung des steuerbaren Vermögens ausser Betracht.
 
-## 3 Für Beteiligungen an in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und Genossenschaften, an denen die steuerpflichtige Person zu mindestens fünf Prozent am Aktien-, Grund- oder Stammkapital beteiligt ist oder an denen ihre Beteiligung an solchem Kapital einen Verkehrswert von mindestens fünf Millionen Franken ausmacht, ermässigt sich die Steuer nach den Absätzen 1 und 2 auf der Grundlage des Steuersatzes, der dem gesamten steuerbaren Vermögen entspricht, um 40 Prozent. 17 
+## 3 Für Beteiligungen an in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und Genossenschaften, an denen die steuerpflichtige Person zu mindestens fünf Prozent am Aktien-, Grund- oder Stammkapital beteiligt ist oder an denen ihre Beteiligung an solchem Kapital einen Verkehrswert von mindestens fünf Millionen Franken ausmacht, ermässigt sich die Steuer nach den Absätzen 1 und 2 auf der Grundlage des Steuersatzes, der dem gesamten steuerbaren Vermögen entspricht, um 40 Prozent. 30 
 
 ### § 61 <a id="art-61"></a>
 
 Anpassung an die Teuerung
 
-## 1 Hat sich der Landesindex der Konsumentenpreise seit der letzten Anpassung bis zum 30. Juni des der Steuerperiode vorangehenden Kalenderjahres um mindestens sieben Prozent erhöht, erfolgt auf den Beginn der Steuerperiode eine Anpassung an die Teuerung gemäss Absatz 2.
+## 1 Hat sich der Landesindex der Konsumentenpreise seit der letzten Anpassung bis zum 30. Juni des der
 
-## 2 Der Regierungsrat passt die Abzüge und die steuerfreien Beträge, die in Franken festgesetzt sind, sowie die Steuertarife gemäss den §§ 57 und 60 in der Weise an, dass die Auswirkungen der Geldwertveränderung voll ausgeglichen werden.
+## Steuerperiode vorangehenden Kalenderjahres um mindestens sieben Prozent erhöht, erfolgt auf den Beginn der Steuerperiode eine Anpassung an die Teuerung gemäss Absatz 2. Eine Anpassung an die Teuerung erfolgt zudem unabhängig von der Erhöhung des Landesindexes der Konsumentenpreise spätestens vier Jahre nach der letzten Anpassung. 31 
 
-## 3 Bei Änderung der Abzüge sind Restbeträge von 50 Franken und mehr auf 100 Franken, bei Änderung der steuerfreien Beträge Restbeträge von 500 Franken und mehr auf 1000 Franken aufzurunden. Die anderen Restbeträge werden abgerundet.
+## 2 Der Regierungsrat passt die Abzüge, die in Franken festgesetzt sind, sowie die Steuertarife gemäss § 57 in der Weise an, dass die Auswirkungen der Geldwertveränderung voll ausgeglichen werden. 31 
+
+## 3 Bei der Änderung der Abzüge sind Restbeträge von 50 Franken und mehr auf 100 Franken aufzurunden. Die anderen Restbeträge werden abgerundet. 31 
 
 ## 4 Massgebend für die Berechnung ist der gewogene Durchschnitt des Landesindexes der Konsumentenpreise von Januar bis Ende Juni des der Steuerperiode vorangehenden Kalenderjahres, verglichen mit dem Index der gleichen Zeitspanne vor der letzten Anpassung.
 
@@ -877,7 +899,7 @@ Anpassung an die Teuerung
 
 Höchstbelastung
 
-## 1 Die Gesamtbelastung der im Kanton Luzern unbeschränkt steuerpflichtigen natürlichen Personen durch die Einkommenssteuer des Staates, der Einwohner-, Bürger- und Kirchgemeinden (Steuersatz x Gesamtsteuerfuss) darf 25 Prozent des steuerbaren Einkommens und diejenige durch die Vermögenssteuer bei einem Reinvermögen von über 200000 Franken 7 Promille dieses Vermögens nicht übersteigen.
+## 1 Die Gesamtbelastung der im Kanton Luzern unbeschränkt steuerpflichtigen natürlichen Personen durch die Einkommenssteuer des Staates, der Einwohner-, Bürger- und Kirchgemeinden (Steuersatz x Gesamtsteuerfuss) darf 25 Prozent des steuerbaren Einkommens und diejenige durch die Vermögenssteuer bei einem Reinvermögen von über 200 000 Franken 7 Promille dieses Vermögens nicht übersteigen.
 
 ## 2 Übersteigt bei im Kanton Luzern unbeschränkt steuerpflichtigen natürlichen Personen der Gesamtbetrag der Einkommens- und Vermögenssteuer des Staates, der Einwohner-, Bürger- und Kirchgemeinde, berechnet auf dem gesamten steuerbaren Einkommen und Vermögen, 35 Prozent des gesamten Reineinkommens, wird die Mehrbelastung um die Hälfte und im Verhältnis des im Kanton steuerbaren zum gesamten steuerbaren Einkommen herabgesetzt. Die Gesamtbelastung durch die Staats-, Gemeinde- und Kirchensteuern darf 50 Prozent des Reineinkommens nicht übersteigen, muss aber mindestens 5 Promille des steuerbaren Vermögens betragen.
 
@@ -897,9 +919,7 @@ Höchstbelastung
 
 ## 2 Den übrigen juristischen Personen gleichgestellt sind die Anlagefonds mit direktem Grundbesitz.
 
-## 3 Ausländische juristische Personen sowie gemäss § 18 Absatz 2 steuerpflichtige ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit
-
-## werden den inländischen juristischen Personen gleichgestellt, denen sie rechtlich oder tatsächlich am ähnlichsten sind.
+## 3 Ausländische juristische Personen sowie gemäss § 18 Absatz 2 steuerpflichtige ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit werden den inländischen juristischen Personen gleichgestellt, denen sie rechtlich oder tatsächlich am ähnlichsten sind.
 
 ## b. Steuerliche Zugehörigkeit
 
@@ -921,9 +941,9 @@ Wirtschaftliche Zugehörigkeit
 
 ## c. an Grundstücken im Kanton Luzern Eigentum, dingliche Rechte oder diesen wirtschaftlich gleichkommende persönliche Nutzungsrechte haben,
 
-## d. im Kanton Luzern gelegene Grundstücke vermitteln 17a .
+## d. im Kanton Luzern gelegene Grundstücke vermitteln 32 .
 
-## 2 Juristische Personen mit Sitz oder mit tatsächlicher Verwaltung im Ausland sind steuerpflichtig, wenn sie Gläubigerinnen oder Nutzniesserinnen von Forderungen sind, die durch Grund- oder Faustpfand auf Grundstücken im Kanton Luzern gesichert sind. 17a 
+## 2 Juristische Personen mit Sitz oder mit tatsächlicher Verwaltung im Ausland sind steuerpflichtig, wenn sie Gläubigerinnen oder Nutzniesserinnen von Forderungen sind, die durch Grund- oder Faustpfand auf Grundstücken im Kanton Luzern gesichert sind. 32 
 
 ### § 66 <a id="art-66"></a>
 
@@ -941,9 +961,7 @@ Steuerausscheidung
 
 ## 1 Die Steuerausscheidung erfolgt im Verhältnis zu anderen Kantonen nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung, im Verhältnis zum Ausland nach den zwischenstaatlichen Abkommen zur Vermeidung der Doppelbesteuerung.
 
-## 2 Verluste aus ausländischen Liegenschaften können nur dann berücksichtigt werden, wenn im betreffenden Land auch eine Betriebsstätte unterhalten wird. Ein schweizerisches Unternehmen kann Verluste aus einer
-
-## ausländischen Betriebsstätte mit inländischen Gewinnen verrechnen, soweit diese Verluste im Betriebsstättenstaat nicht bereits berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden sieben Geschäftsjahre Gewinne, wird in diesen Geschäftsjahren im Ausmass der im Betriebsstättenstaat verrechneten Verlustvorträge eine Besteuerung vorgenommen. Im Übrigen sind Auslandverluste nur in den von Doppelbesteuerungsabkommen vorgeschriebenen Fällen zu berücksichtigen.
+## 2 Verluste aus ausländischen Liegenschaften können nur dann berücksichtigt werden, wenn im betreffenden Land auch eine Betriebsstätte unterhalten wird. Ein schweizerisches Unternehmen kann Verluste aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnen, soweit diese Verluste im Betriebsstättenstaat nicht bereits berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden sieben Geschäftsjahre Gewinne, wird in diesen Geschäftsjahren im Ausmass der im Betriebsstättenstaat verrechneten Verlustvorträge eine Besteuerung vorgenommen. Im Übrigen sind Auslandverluste nur in den von Doppelbesteuerungsabkommen vorgeschriebenen Fällen zu berücksichtigen.
 
 ## 3 Betriebsstätten im Ausland werden nur anerkannt, wenn für sie dort die ordentlichen Steuern entrichtet werden. 
 
@@ -963,7 +981,9 @@ Steuerausscheidung
 
 ## § 69 <a id="art-69"></a>
 
-## 1 Endet die Steuerpflicht einer juristischen Person, haften die mit ihrer Verwaltung und die mit ihrer Liquidation betrauten Personen solidarisch für die von ihr geschuldeten Steuern bis zum Betrag des Liquidationsergebnisses oder, falls die juristische Person ihren Sitz oder die tatsächliche Verwaltung ins Ausland verlegt, bis zum Betrag des Reinvermögens der juristischen Person.
+## 1 Endet die Steuerpflicht einer juristischen Person, haften die mit ihrer Verwaltung und die mit ihrer
+
+## Liquidation betrauten Personen solidarisch für die von ihr geschuldeten Steuern bis zum Betrag des Liquidationsergebnisses oder, falls die juristische Person ihren Sitz oder die tatsächliche Verwaltung ins Ausland verlegt, bis zum Betrag des Reinvermögens der juristischen Person.
 
 ## 2 Für die Steuern einer aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtigen juristischen Person haften bis zum Betrag des Reinerlöses Personen solidarisch, die
 
@@ -995,7 +1015,9 @@ Steuerausscheidung
 
 ## g. die Krankenkassen und Versicherungsgesellschaften, soweit ihre Einkünfte und Vermögenswerte ausschliesslich der Durchführung der sozialen Krankenversicherung und der Erbringung oder der Sicherstellung ihrer Leistungen dienen, nach Massgabe des Bundesrechts,
 
-## h. die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind; unternehmerische Zwecke sind grundsätzlich nicht gemeinnützig; der Erwerb und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und keine geschäftsleitenden Tätigkeiten ausgeübt werden,
+## h. die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind; unternehmerische Zwecke
+
+## sind grundsätzlich nicht gemeinnützig; der Erwerb und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und keine geschäftsleitenden Tätigkeiten ausgeübt werden,
 
 ## i. die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind,
 
@@ -1039,9 +1061,7 @@ Allgemeines
 
 ## – offene und verdeckte Gewinnausschüttungen und geschäftsmässig nicht begründete Zuwendungen an Dritte,
 
-## c. den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Aufwertungs- und Liquidationsgewinne; der Liquidation ist die Verlegung des Sitzes, der Verwaltung, eines
-
-## Geschäftsbetriebes oder einer Betriebsstätte ins Ausland sowie die Überführung in eine nicht der ordentlichen Gewinn- und Kapitalsteuer unterliegende juristische Person gleichgestellt; die §§ 78 und 84 bleiben vorbehalten; 
+## c. den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Aufwertungs- und Liquidationsgewinne; der Liquidation ist die Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland sowie die Überführung in eine nicht der ordentlichen Gewinn- und Kapitalsteuer unterliegende juristische Person gleichgestellt; die §§ 78 und 84 bleiben vorbehalten; 
 
 ## d. den Zinsen auf verdecktem Eigenkapital.
 
@@ -1057,11 +1077,11 @@ Geschäftsmässig begründeter Aufwand
 
 ## b. die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist,
 
-## c. die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu 20 Prozent des Reingewinns an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 70 Abs. 1h), sowie an Bund, Kanton, Gemeinden und deren Anstalten (§ 70 Abs. 1a–c); der Regierungsrat kann bei Vorliegen eines erheblichen öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in beträchtlichem Mass durch den Kanton oder die Gemeinden unterstützt werden 17b .
+## c. die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu 20 Prozent des Reingewinns an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 70 Abs. 1h), sowie an Bund, Kanton, Gemeinden und deren Anstalten (§ 70 Abs. 1a–c); der Regierungsrat kann bei Vorliegen eines erheblichen öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in beträchtlichem Mass durch den Kanton oder die Gemeinden unterstützt werden 33 .
 
 ## 2 Dem geschäftsmässig begründeten Aufwand gleichgestellt sind die Rabatte, die Skonti, die Umsatzbonifikationen und die Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie die zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften.
 
-## 3 Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinn des schweizerischen Strafrechts an schweizerische und fremde Amtsträgerinnen und Amtsträger. 17c 
+## 3 Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinn des schweizerischen Strafrechts an schweizerische und fremde Amtsträgerinnen und Amtsträger. 34 
 
 ### § 74 <a id="art-74"></a>
 
@@ -1075,7 +1095,7 @@ Erfolgsneutrale Vorgänge
 
 ## c. Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
 
-§ 75 18         Umstrukturierungen
+§ 75 35         Umstrukturierungen
 
 ## 1 Stille Reserven einer juristischen Person werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz fortbesteht und die bisher für die Gewinnsteuer massgeblichen Werte übernommen werden:
 
@@ -1093,7 +1113,9 @@ Erfolgsneutrale Vorgänge
 
 ## 4 Werden im Fall einer Übertragung nach Absatz 3 während der nachfolgenden fünf Jahre die übertragenen Vermögenswerte veräussert oder wird während dieser Zeit die einheitliche Leitung aufgegeben, werden die übertragenen stillen Reserven im Verfahren nach den §§ 174–178 nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende als Gewinn versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
 
-## 5 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der Beteiligung, kann dieser steuerlich nicht abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird besteuert.
+## 5 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer
+
+## Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der Beteiligung, kann dieser steuerlich nicht abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird besteuert.
 
 ### § 76 <a id="art-76"></a>
 
@@ -1125,11 +1147,13 @@ Ersatzbeschaffungen
 
 ## 1 Beim Ersatz von Gegenständen des betriebsnotwendigen Anlagevermögens können die stillen Reserven auf ein Ersatzobjekt mit gleicher Funktion übertragen werden; ausgeschlossen ist die Übertragung auf Vermögen ausserhalb der Schweiz.
 
-## 2 Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt, kann im Umfang der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden oder zugunsten der Erfolgsrechnung aufzulösen.
+## 2 Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt, kann im Umfang der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf
+
+## dem Ersatzobjekt zu verwenden oder zugunsten der Erfolgsrechnung aufzulösen.
 
 ## 3 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind insbesondere Vermögensobjekte, die dem Unternehmen nur als Vermögensanlage oder nur durch ihren Ertrag dienen.
 
-## 4 Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 20 Prozent des Grund- oder Stammkapitals der anderen Gesellschaft ausmacht und als solche während mindestens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war. 19 
+## 4 Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 20 Prozent des Grund- oder Stammkapitals der anderen Gesellschaft ausmacht und als solche während mindestens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war. 36 
 
 ### § 79 <a id="art-79"></a>
 
@@ -1161,7 +1185,9 @@ Kapitalgesellschaften und Genossenschaften
 
 Beteiligungsgesellschaften
 
-## 1 Ist eine Kapitalgesellschaft oder eine Genossenschaft zu mindestens zwanzig Prozent am Grund- oder Stammkapital anderer Gesellschaften beteiligt oder macht ihre Beteiligung an solchem Kapital einen Verkehrswert von mindestens zwei Millionen Franken aus, ermässigt sich die Gewinnsteuer im Verhältnis des Nettoertrags aus diesen Beteiligungen zum gesamten Reingewinn. Für die Berechnung der Ermässigung ist der auf ein Jahr umgerechnete Reingewinn massgebend.
+## 1 Ist eine Kapitalgesellschaft oder eine Genossenschaft zu mindestens zwanzig Prozent am Grund- oder Stammkapital anderer Gesellschaften beteiligt oder macht ihre Beteiligung an solchem Kapital einen Verkehrswert von mindestens zwei Millionen Franken aus, ermässigt sich die Gewinnsteuer im Verhältnis des Nettoertrags aus diesen Beteiligungen zum gesamten Reingewinn. Für die Berechnung der Ermässigung
+
+## ist der auf ein Jahr umgerechnete Reingewinn massgebend.
 
 ## 2 Der Nettoertrag aus Beteiligungen nach Absatz 1 entspricht dem Ertrag dieser Beteiligungen abzüglich des darauf entfallenden Finanzierungsaufwands und eines Beitrags von fünf Prozent zur Deckung des Verwaltungsaufwands. Der Nachweis des tatsächlichen Verwaltungsaufwands bleibt vorbehalten. Als Finanzierungsaufwand gelten Schuldzinsen sowie weiterer Aufwand, der wirtschaftlich den Schuldzinsen gleichzustellen ist.
 
@@ -1235,7 +1261,7 @@ Vereine, Stiftungen und übrige juristische Personen
 
 ## 1 Die Steuer je Einheit der Vereine, Stiftungen und übrigen juristischen Personen beträgt vier Prozent des Reingewinns.
 
-## 2 Gewinne unter 10000 Franken werden nicht besteuert.
+## 2 Gewinne unter 10 000 Franken werden nicht besteuert.
 
 ### § 88 <a id="art-88"></a>
 
@@ -1281,7 +1307,7 @@ Vereine, Stiftungen und übrige juristische Personen
 
 ## 2 Die Vermögenswerte werden nach den für die Vermögenssteuer natürlicher Personen geltenden Grundsätzen bewertet.
 
-## Absatz 3 19a
+## Absatz 3 37
 
 ## b. Steuerberechnung
 
@@ -1289,11 +1315,11 @@ Vereine, Stiftungen und übrige juristische Personen
 
 Grundsatz
 
-## 1 Die Steuer je Einheit beträgt ein Promille des steuerbaren Eigenkapitals. Ab einem steuerbaren Eigenkapital von fünf Millionen Franken beträgt die Steuer je Einheit 0,5 Promille. 20 
+## 1 Die Steuer je Einheit beträgt ein Promille des steuerbaren Eigenkapitals. Ab einem steuerbaren Eigenkapital von fünf Millionen Franken beträgt die Steuer je Einheit 0,5 Promille. 38 
 
-## 2 Eigenkapital unter 50000 Franken von Vereinen, Stiftungen und übrigen juristischen Personen mit Ausnahme der Anlagefonds wird nicht besteuert.
+## 2 Eigenkapital unter 50 000 Franken von Vereinen, Stiftungen und übrigen juristischen Personen mit Ausnahme der Anlagefonds wird nicht besteuert.
 
-§ 94 21         Holding-, Domizil- und Verwaltungsgesellschaften
+§ 94 39         Holding-, Domizil- und Verwaltungsgesellschaften
 
 ## Holding-, Domizil- und Verwaltungsgesellschaften entrichten eine feste Steuer von 0,01 Promille des steuerbaren Eigenkapitals, mindestens aber 500 Franken.
 
@@ -1357,7 +1383,7 @@ Steuereinheiten
 
 Quellensteuerpflichtige Personen
 
-## 1 Ausländische Arbeitnehmerinnen und Arbeitnehmer, welche die fremdenpolizeiliche Niederlassung nicht besitzen, im Kanton Luzern jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für Einkünfte im Sinn von § 102 einem Steuerabzug an der Quelle.
+## 1 Ausländische Arbeitnehmerinnen und Arbeitnehmer, welche die fremdenpolizeiliche Niederlassung nicht besitzen, im Kanton Luzern jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für Einkünfte im Sinn von § 102 einem Steuerabzug an der Quelle. Dieser tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern. Davon ausgenommen sind Einkünfte, die der Besteuerung nach § 59a unterstehen. Vorbehalten bleibt die ordentliche Veranlagung nach § 122. 40 
 
 ## 2 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
 
@@ -1443,9 +1469,7 @@ Künstlerinnen, Künstler, Sportlerinnen, Sportler, Referentinnen und Referenten
 
 Organe juristischer Personen
 
-## 1 Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit
-
-## Sitz oder tatsächlicher Verwaltung im Kanton Luzern sowie von ausländischen Unternehmen, die im Kanton Luzern Betriebsstätten unterhalten, unterliegen für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen und ähnlichen Vergütungen einem Steuerabzug an der Quelle.
+## 1 Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit Sitz oder tatsächlicher Verwaltung im Kanton Luzern sowie von ausländischen Unternehmen, die im Kanton Luzern Betriebsstätten unterhalten, unterliegen für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen und ähnlichen Vergütungen einem Steuerabzug an der Quelle.
 
 ## 2 Als steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge. Dazu gehören auch die Entschädigungen, die nicht der steuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
 
@@ -1481,9 +1505,7 @@ Empfängerinnen und Empfänger von Vorsorgeleistungen
 
 Begriffsbestimmung
 
-## Als im Ausland wohnhafte Steuerpflichtige nach den §§ 106–111 gelten natürliche Personen ohne
-
-## steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.
+## Als im Ausland wohnhafte Steuerpflichtige nach den §§ 106–111 gelten natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.
 
 ### § 113 <a id="art-113"></a>
 
@@ -1503,9 +1525,9 @@ Schuldnerinnen und Schuldner der steuerbaren Leistung
 
 ## b. der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung über die Höhe des Steuerabzugs sowie auf Verlangen einen Lohnausweis auszustellen,
 
-## c. die Steuern der Dienststelle Steuern des Kantons 21a abzuliefern, mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren sowie auf Verlangen mündlich oder schriftlich Auskunft zu erteilen,
+## c. die Steuern der Dienststelle Steuern des Kantons 41 abzuliefern, mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren sowie auf Verlangen mündlich oder schriftlich Auskunft zu erteilen,
 
-## d. Personen, die nach § 122 Absatz 2 der nachträglichen ordentlichen Veranlagung unterliegen, der Dienststelle Steuern des Kantons unaufgefordert zu melden.
+## d. Personen, die nach § 122 Absatz 2 der nachträglichen ordentlichen Veranlagung unterliegen, der Dienststelle Steuern des Kantons 41 unaufgefordert zu melden.
 
 ## 2 Der Steuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem andern Kanton der Besteuerung unterliegt.
 
@@ -1521,9 +1543,7 @@ Steuerpflichtige Person
 
 ## 2 Bei einer ordentlichen Veranlagung gemäss § 122 Absatz 1 hat die steuerpflichtige Person fristgerecht eine Steuererklärung einzureichen.
 
-## 3 Die steuerpflichtige Person kann von der Dienststelle Steuern des Kantons zur Nachzahlung verpflichtet
-
-## werden, wenn die steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt ausbezahlt worden ist und ein Nachbezug bei der Schuldnerin oder beim Schuldner der steuerbaren Leistung nicht möglich ist.
+## 3 Die steuerpflichtige Person kann von der Dienststelle Steuern des Kantons zur Nachzahlung verpflichtet werden, wenn die steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt ausbezahlt worden ist und ein Nachbezug bei der Schuldnerin oder beim Schuldner der steuerbaren Leistung nicht möglich ist.
 
 ## 4 Im Übrigen gelten die §§ 144–149 sinngemäss.
 
@@ -1577,7 +1597,9 @@ Steuerveranlagung und -bezug
 
 ## 1 Der Regierungsrat bestimmt die Veranlagungs- und die Bezugsbehörde.
 
-## 2 Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, der Überweisung, der Gutschrift oder der Verrechnung der steuerbaren Leistung fällig.
+## 2 Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, der Überweisung, der Gutschrift oder
+
+## der Verrechnung der steuerbaren Leistung fällig.
 
 ## 3 Der Steuerbetrag ist innert 30 Tagen nach Fälligkeit von der Schuldnerin oder vom Schuldner der steuerbaren Leistung der Bezugsbehörde zu überweisen. Die Bezugsbehörde kann besondere Ablieferungstermine festlegen.
 
@@ -1627,7 +1649,7 @@ Einwohnergemeinden
 
 ## 1 Den Einwohnergemeinden obliegen die für die Veranlagung der natürlichen Personen erforderlichen Vorarbeiten. Sie arbeiten zuhanden der Dienststelle Steuern des Kantons Einschätzungsvorschläge für die natürlichen Personen aus. Ausgenommen sind die Selbständigerwerbenden, soweit sie nicht in der Land- und Forstwirtschaft tätig sind, sowie die nach § 21 besteuerten Personen.
 
-## 2 Die Dienststelle Steuern kann auf Gesuch des Gemeinderates die Kompetenz zur Veranlagung von natürlichen Personen generell oder beschränkt auf einzelne Personenkategorien der Einwohnergemeinde übertragen. Der Regierungsrat regelt die Voraussetzungen in der Verordnung.
+## 2 Die Dienststelle Steuern kann Gemeinden auf deren Gesuch die Kompetenz zur Veranlagung von natürlichen Personen generell oder beschränkt auf einzelne Personenkategorien übertragen. Der Regierungsrat regelt die Voraussetzungen in der Verordnung. 42 
 
 ### § 126 <a id="art-126"></a>
 
@@ -1649,7 +1671,7 @@ Steuerkommissionen
 
 ## § 128 <a id="art-128"></a>
 
-## Das Verwaltungsgericht ist Beschwerdeinstanz in Steuersachen. Das Beschwerdeverfahren richtet sich nach § 132 Absatz 2 und den §§ 164ff.
+## Das Verwaltungsgericht ist Beschwerdeinstanz in Steuersachen. Das Beschwerdeverfahren richtet sich nach § 132 Absatz 2 und den §§ 164 ff.
 
 ## d. Örtliche Zuständigkeit
 
@@ -1721,7 +1743,9 @@ Geheimhaltungspflicht
 
 ## 2 Eine Auskunft, einschliesslich der Edition von Akten, ist zulässig, wenn dafür eine ausdrückliche gesetzliche Grundlage im Recht des Bundes oder des Kantons besteht. Fehlt eine solche Grundlage, ist eine Auskunft an Verwaltungsbehörden und Gerichte zulässig, soweit sie im öffentlichen Interesse geboten ist. 
 
-## 3 Über Auskunftsbegehren entscheidet das Finanzdepartement endgültig. Es kann für bestimmte Auskünfte generelle Ermächtigungen erteilen oder die Entscheidbefugnis der Dienststelle Steuern des Kantons übertragen.
+## 3 Über Auskunftsbegehren entscheidet das Finanzdepartement endgültig. Es kann für bestimmte Auskünfte generelle Ermächtigungen erteilen oder die Entscheidbefugnis der Dienststelle Steuern des Kantons
+
+## übertragen.
 
 ### § 135 <a id="art-135"></a>
 
@@ -1773,9 +1797,7 @@ Akteneinsicht
 
 ## 2 Die übrigen Akten stehen den Steuerpflichtigen zur Einsicht offen, sofern die Ermittlung des Sachverhalts abgeschlossen ist und soweit nicht öffentliche oder private Interessen entgegenstehen.
 
-## 3 Wird einer steuerpflichtigen Person die Einsichtnahme in ein Aktenstück verweigert, so darf darauf zu ihrem Nachteil nur abgestellt werden, wenn ihr die Behörde von dem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis gegeben und ausserdem Gelegenheit gegeben hat, sich zu äussern und
-
-## Gegenbeweismittel zu bezeichnen.
+## 3 Wird einer steuerpflichtigen Person die Einsichtnahme in ein Aktenstück verweigert, so darf darauf zu ihrem Nachteil nur abgestellt werden, wenn ihr die Behörde von dem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis gegeben und ausserdem Gelegenheit gegeben hat, sich zu äussern und Gegenbeweismittel zu bezeichnen.
 
 ## 4 Auf Wunsch der steuerpflichtigen Person bestätigt die Behörde die Verweigerung der Akteneinsicht durch eine Verfügung, die durch Verwaltungsgerichtsbeschwerde angefochten werden kann.
 
@@ -1851,9 +1873,7 @@ Steuererklärung
 
 ## 2 Die Steuerpflichtigen müssen das Formular für die Steuererklärung wahrheitsgemäss und vollständig ausfüllen, persönlich unterzeichnen und samt den vorgeschriebenen Beilagen fristgerecht der zuständigen Behörde einreichen.
 
-## 3 Die Steuerpflichtigen, die ihren Pflichten nicht nachkommen, werden aufgefordert, das Versäumte innert
-
-## angemessener Frist nachzuholen.
+## 3 Die Steuerpflichtigen, die ihren Pflichten nicht nachkommen, werden aufgefordert, das Versäumte innert angemessener Frist nachzuholen. 
 
 ## 4 Mahnungen sind im Wiederholungsfall gebührenpflichtig. Der Regierungsrat setzt die Gebühren fest und regelt deren Aufteilung.
 
@@ -1936,6 +1956,10 @@ Meldepflicht Dritter
 ## 3 Den Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
 
 ## 4 Die Anlagefonds müssen den Veranlagungsbehörden für jede Steuerperiode eine Bescheinigung über alle Verhältnisse einreichen, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind.
+
+## 5 Arbeitgeberinnen und Arbeitgeber haben der Dienststelle Steuern des Kantons für jede Steuerperiode eine
+
+## Bescheinigung über ihre Leistungen an Arbeitnehmerinnen und Arbeitnehmer in Form eines Exemplars des Lohnausweises oder in einer anderen von der Dienststelle Steuern des Kantons genehmigten Form einzureichen. 43 
 
 ## b. Veranlagung
 
@@ -2031,7 +2055,7 @@ Staatssteuerregister
 
 ## 2 Für jede Steuerperiode setzt die Dienststelle Steuern im Anschluss an die durchgeführte Veranlagung und unter Bekanntmachung im Kantonsblatt den Zeitpunkt fest, in dem die Gemeinde das Staatssteuerregister zur unentgeltlichen öffentlichen Einsichtnahme während 20 Tagen aufzulegen hat.
 
-## 3 Die Gemeindesteuerämter erteilen gegen eine vom Regierungsrat festgelegte Gebühr Auskunft über Einkommen und Vermögen oder Gewinn und Kapital gemäss letzter rechtskräftiger Veranlagung oder gemäss letzter Steuererklärung. Ausnahmsweise können auch Auskünfte über frühere Veranlagungen erteilt werden.
+## 3 Die Gemeinden erteilen gegen eine vom Regierungsrat festgelegte Gebühr Auskunft über Einkommen und Vermögen oder Gewinn und Kapital gemäss letzter rechtskräftiger Veranlagung oder gemäss letzter Steuererklärung. Ausnahmsweise können auch Auskünfte über frühere Veranlagungen erteilt werden. 44 
 
 ### § 161 <a id="art-161"></a>
 
@@ -2089,13 +2113,11 @@ Entscheid
 
 ## 3 Der Beschwerdeentscheid ist der beschwerdeführenden Partei, der Behörde, die den angefochtenen Entscheid erlassen hat, und der Dienststelle Steuern des Kantons zuzustellen.
 
-## b. Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht 21b
+## b. Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht 45
 
 ## § 167 <a id="art-167"></a>
 
-## 1 Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 21c können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
-
-21d
+## 1 Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 46 können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben. 47
 
 ## 2 Im Quellensteuerverfahren steht das Beschwerderecht auch dem Schuldner oder der Schuldnerin der steuerbaren Leistung zu.
 
@@ -2121,7 +2143,9 @@ Gründe
 
 ## § 169 Frist <a id="art-169"></a>
 
-## Das Revisionsgesuch muss innert 90 Tagen nach Entdeckung des Revisionsgrundes, spätestens aber innert zehn Jahren nach Eröffnung des Entscheids eingereicht werden.
+## Das Revisionsgesuch muss innert 90 Tagen nach Entdeckung des Revisionsgrundes, spätestens aber innert
+
+## zehn Jahren nach Eröffnung des Entscheids eingereicht werden.
 
 ### § 170 <a id="art-170"></a>
 
@@ -2195,9 +2219,7 @@ Einleitung
 
 ## 2 Die Eröffnung der Strafverfolgung wegen Steuerhinterziehung oder Steuervergehens gilt zugleich als Einleitung des Nachsteuerverfahrens.
 
-## 3 Das Verfahren, das beim Tod der steuerpflichtigen Person noch nicht eingeleitet oder noch nicht
-
-## abgeschlossen ist, wird gegenüber den Erbinnen und Erben eingeleitet oder fortgesetzt.
+## 3 Das Verfahren, das beim Tod der steuerpflichtigen Person noch nicht eingeleitet oder noch nicht abgeschlossen ist, wird gegenüber den Erbinnen und Erben eingeleitet oder fortgesetzt. 
 
 ### § 177 <a id="art-177"></a>
 
@@ -2237,7 +2259,9 @@ Entscheid
 
 ## 2 Er ist der steuerpflichtigen Person, den am Steuerrechtsverhältnis beteiligten Einwohnergemeinden und der Dienststelle Steuern des Kantons zuzustellen. 
 
-## 3 Gegen den Entscheid stehen der steuerpflichtigen Person, den am Steuerrechtsverhältnis beteiligten Einwohnergemeinden und der Dienststelle Steuern des Kantons das Einsprache- und das Beschwerderecht zu.
+## 3 Gegen den Entscheid stehen der steuerpflichtigen Person, den am Steuerrechtsverhältnis beteiligten
+
+## Einwohnergemeinden und der Dienststelle Steuern des Kantons das Einsprache- und das Beschwerderecht zu.
 
 ## 8. Inventar
 
@@ -2267,7 +2291,9 @@ Entscheid
 
 ## 3 Ordnet die Vormundschaftsbehörde oder das Gericht eine Inventaraufnahme an, ist eine Ausfertigung des Inventars der Teilungsbehörde zuzustellen. Diese kann es übernehmen oder nötigenfalls ergänzen.
 
-## 4 Die Zivilstandsämter informieren bei einem Todesfall unverzüglich die Teilungsbehörde und das Steueramt am letzten steuerrechtlichen Wohnsitz oder Aufenthalt der verstorbenen Person. 
+## 4 Die Zivilstandsämter informieren bei einem Todesfall unverzüglich die Teilungsbehörde und das Steueramt
+
+## am letzten steuerrechtlichen Wohnsitz oder Aufenthalt der verstorbenen Person.
 
 ## d. Verfahren
 
@@ -2327,7 +2353,7 @@ Bezugsbehörde
 
 ## 1 Die Staatssteuern werden von der Einwohnergemeinde des Veranlagungsortes zuhanden des Staates bezogen.
 
-## 2 Der Regierungsrat kann den Bezug für bestimmte Personenkategorien der Dienststelle Steuern des Kantons übertragen. 22 
+## 2 Der Regierungsrat kann den Bezug für bestimmte Personenkategorien der Dienststelle Steuern des Kantons übertragen. 48 
 
 ### § 190 <a id="art-190"></a>
 
@@ -2345,7 +2371,7 @@ Verantwortlichkeit
 
 Fälligkeit
 
-## 1 Allgemeiner Fälligkeitstermin für die periodisch geschuldeten Einkommens-, Vermögens-, Gewinn- und Kapitalsteuern sowie die Personalsteuer ist der 31. Dezember des Kalenderjahres, in dem die Steuerperiode endet. 22a 
+## 1 Allgemeiner Fälligkeitstermin für die periodisch geschuldeten Einkommens-, Vermögens-, Gewinn- und Kapitalsteuern sowie die Personalsteuer ist der 31. Dezember des Kalenderjahres, in dem die Steuerperiode endet. 49 
 
 ## 2 Die übrigen Steuern, die Bussen und die Mahngebühren werden mit der Zustellung der Rechnung fällig.
 
@@ -2413,13 +2439,13 @@ Schlussrechnung
 
 ## 2 Die Schlussrechnung enthält die Abrechnung über die Voraus- und die Akontozahlungen sowie die Zinsen.
 
-## 3 Beträge, die mit der Schlussrechnung in Rechnung gestellt werden, sind innert 30 Tagen zu bezahlen. Auf unbezahlten Beträgen ist nach Ablauf der Zahlungsfrist ein Verzugszins geschuldet. 22b 
+## 3 Beträge, die mit der Schlussrechnung in Rechnung gestellt werden, sind innert 30 Tagen zu bezahlen. Auf unbezahlten Beträgen ist nach Ablauf der Zahlungsfrist ein Verzugszins geschuldet. 50 
 
 ### § 197 <a id="art-197"></a>
 
 Zinssätze
 
-## 1 Der Regierungsrat legt die von ihm zu bestimmenden Zinssätze anhand der Verhältnisse auf dem Kapitalmarkt periodisch neu fest. 
+## 1 Der Regierungsrat legt die von ihm zu bestimmenden Zinssätze anhand der Verhältnisse auf dem Kapitalmarkt periodisch neu fest.
 
 ## 2 Er kann dabei unterschiedliche Sätze für aktive und passive Zinsbetreffnisse festlegen.
 
@@ -2431,7 +2457,7 @@ Vollstreckung
 
 ## 2 Hat die zahlungspflichtige Person keinen Wohnsitz in der Schweiz oder sind ihr gehörende Vermögenswerte mit Arrest belegt, kann die Betreibung ohne vorherige Mahnung eingeleitet werden. 
 
-## 3 Rechtskräftige Verfügungen und Entscheide der Steuerbehörden und des Verwaltungsgerichtes sind vollstreckbaren gerichtlichen Urteilen im Sinn von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs 23 gleichgestellt. 
+## 3 Rechtskräftige Verfügungen und Entscheide der Steuerbehörden und des Verwaltungsgerichtes sind vollstreckbaren gerichtlichen Urteilen im Sinn von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs 51 gleichgestellt. 
 
 ## 4 Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
 
@@ -2499,7 +2525,7 @@ Sicherstellung
 
 Arrest
 
-## 1 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs 24 . Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+## 1 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs 52 . Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 
 ## 2 Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes über Schuldbetreibung und Konkurs ist nicht zulässig.
 
@@ -2533,9 +2559,7 @@ Sicherstellung der für die Vermittlungstätigkeit an Grundstücken geschuldeten
 
 ## § 208 <a id="art-208"></a>
 
-## 1 Wer einer Pflicht, die ihr oder ihm nach den Vorschriften dieses Gesetzes oder nach einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trotz Mahnung vorsätzlich oder fahrlässig nicht nachkommt,
-
-## insbesondere
+## 1 Wer einer Pflicht, die ihr oder ihm nach den Vorschriften dieses Gesetzes oder nach einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trotz Mahnung vorsätzlich oder fahrlässig nicht nachkommt, insbesondere
 
 ## a. die Steuererklärung oder die dazu verlangten Beilagen nicht einreicht,
 
@@ -2543,7 +2567,7 @@ Sicherstellung der für die Vermittlungstätigkeit an Grundstücken geschuldeten
 
 ## c. Pflichten verletzt, die ihr oder ihm als Erbin oder Erben oder Drittperson im Inventarverfahren obliegen,
 
-## wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 10000 Franken bestraft. Das Nachsteuerverfahren und das Strafverfahren wegen Steuerhinterziehung bleiben vorbehalten.
+## wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 10 000 Franken bestraft. Das Nachsteuerverfahren und das Strafverfahren wegen Steuerhinterziehung bleiben vorbehalten.
 
 ## 2 Eine Mahnung ist nicht erforderlich bei Verletzung der Aufbewahrungspflicht gemäss § 147 Absatz 3 und der Meldepflicht gemäss § 150 Absatz 2.
 
@@ -2555,15 +2579,15 @@ Sicherstellung der für die Vermittlungstätigkeit an Grundstücken geschuldeten
 
 ## § 209 <a id="art-209"></a>
 
-## 1 Bussen können von der Veranlagungsbehörde, von der Dienststelle Steuern des Kantons und von der Beschwerdeinstanz ausgesprochen werden. Die Verfahrenskosten können der gebüssten Person auferlegt werden. 
+## 1 Bussen können von der Veranlagungsbehörde, von der Dienststelle Steuern des Kantons und von der Beschwerdeinstanz ausgesprochen werden. Die Verfahrenskosten können der gebüssten Person auferlegt
+
+## werden.
 
 ## 2 Gegen den Bussenentscheid kann die betroffene Person innert 30 Tagen seit Zustellung schriftlich Einsprache erheben. Das Einspracheverfahren ist kostenpflichtig.
 
 ## 3 Gegen den Einspracheentscheid kann innert 30 Tagen seit Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.
 
-## 4 Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
-
-24a
+## 4 Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben. 53
 
 ## c. Verjährung und Bezug
 
@@ -2611,7 +2635,7 @@ Anstiftung, Gehilfenschaft, Mitwirkung
 
 ## 1 Wer vorsätzlich zu einer Steuerhinterziehung anstiftet, dabei Hilfe leistet oder als Vertreterin oder Vertreter der steuerpflichtigen Person eine Steuerhinterziehung bewirkt oder an einer solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit der steuerpflichtigen Person mit Busse bestraft und haftet solidarisch für die hinterzogene Steuer.
 
-## 2 Die Busse beträgt bis zu 10000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 50000 Franken. In besonders leichten Fällen kann von der Erhebung einer Busse abgesehen werden.
+## 2 Die Busse beträgt bis zu 10 000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 50 000 Franken. In besonders leichten Fällen kann von der Erhebung einer Busse abgesehen werden.
 
 ### § 214 <a id="art-214"></a>
 
@@ -2619,13 +2643,13 @@ Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren
 
 ## 1 Wer als Erbin oder Erbe, als Person, die mit der Erbenvertretung oder der Testamentsvollstreckung betraut ist, oder als Drittperson Nachlasswerte, zu deren Bekanntgabe sie oder er im Inventarverfahren verpflichtet ist, verheimlicht oder beiseite schafft in der Absicht, sie der Inventaraufnahme zu entziehen, oder wer zu einer solchen Handlung anstiftet oder dazu Hilfe leistet, wird ohne Rücksicht auf die Strafbarkeit der steuerpflichtigen Person mit Busse bestraft.
 
-## 2 Die Busse beträgt bis zu 10000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 50000 Franken. In besonders leichten Fällen kann von der Erhebung einer Busse abgesehen werden.
+## 2 Die Busse beträgt bis zu 10 000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 50 000 Franken. In besonders leichten Fällen kann von der Erhebung einer Busse abgesehen werden.
 
 ## 3 Der Versuch einer Verheimlichung oder Beiseiteschaffung von Nachlasswerten ist ebenfalls strafbar. Die Strafe kann milder sein als bei vollendeter Begehung.
 
 ## b. Besondere Fälle
 
-## § 215 24b <a id="art-215"></a>
+## § 215 54 <a id="art-215"></a>
 
 ### § 216 <a id="art-216"></a>
 
@@ -2695,9 +2719,7 @@ Rechtsmittel
 
 ## 2 Gegen den Einspracheentscheid kann innert 30 Tagen seit Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.
 
-## 3 Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
-
-24c
+## 3 Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben. 55
 
 ## d. Verjährung der Strafverfolgung
 
@@ -2713,7 +2735,7 @@ Rechtsmittel
 
 ## § 224 <a id="art-224"></a>
 
-## 1 Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden nach den §§ 189ff. bezogen.
+## 1 Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden nach den §§ 189 ff. bezogen.
 
 ## 2 Die Bezugsverjährung richtet sich nach § 143.
 
@@ -2725,7 +2747,7 @@ Steuerbetrug
 
 ## 1 Wer zum Zweck der Steuerhinterziehung vorsätzlich gefälschte, verfälschte oder inhaltlich unwahre Urkunden zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
-24d
+56
 
 ## 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 
@@ -2733,7 +2755,7 @@ Steuerbetrug
 
 Veruntreuung von Quellensteuern
 
-## 1 Wer als zum Steuerabzug an der Quelle verpflichtete Person vorsätzlich abgezogene Steuern zu ihrem oder zum Nutzen einer andern Person verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. 24e 
+## 1 Wer als zum Steuerabzug an der Quelle verpflichtete Person vorsätzlich abgezogene Steuern zu ihrem oder zum Nutzen einer andern Person verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. 57 
 
 ## 2 Werden Quellensteuern im Geschäftsbereich einer juristischen Person, eines Personenunternehmens oder einer Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Absatz 1 dieser Bestimmung auf die Personen anwendbar, die für sie gehandelt haben oder hätten handeln sollen.
 
@@ -2751,7 +2773,7 @@ Verfahren
 
 ## 2 Entscheide der letzten kantonalen Instanz unterliegen der Beschwerde in Strafsachen an das Bundesgericht.
 
-24f
+58
 
 ### § 229 <a id="art-229"></a>
 
@@ -2787,7 +2809,7 @@ Steuerbefreiung
 
 ## 1 Die Personalsteuer beträgt 50 Franken.
 
-## 2 Der Ertrag fällt zu drei Fünfteln dem Staat und zu zwei Fünfteln der Einwohnergemeinde zu.
+## 2 Der Ertrag fällt zur einen Hälfte dem Staat und zur andern der Einwohnergemeinde zu. 59
 
 ## III. Steuerbezug
 
@@ -2833,7 +2855,7 @@ Zuständigkeit
 
 ## 1 Zuständig für die Erhebung der Gemeindesteuern ist die Gemeinde, in der eine Person am Ende der Steuerperiode oder der Steuerpflicht im Sinn der §§ 8–10 oder der §§ 64 und 65 steuerpflichtig ist.
 
-## 2 Gehen die Voraussetzungen der Steuerpflicht während der Steuerperiode von einer luzernischen Gemeinde auf eine andere Gemeinde des Kantons über, bewirkt dies unter Vorbehalt von § 239 Absatz 1 keine Teilung des Steueranspruchs zwischen den betreffenden Gemeinden. 24g 
+## 2 Gehen die Voraussetzungen der Steuerpflicht während der Steuerperiode von einer luzernischen Gemeinde auf eine andere Gemeinde des Kantons über, bewirkt dies unter Vorbehalt von § 239 Absatz 1 keine Teilung des Steueranspruchs zwischen den betreffenden Gemeinden. 60 
 
 ## 2. Bestand und Umfang der Steuerpflicht
 
@@ -2849,9 +2871,7 @@ Steuerausscheidung
 
 ## 1 Ist eine Person in mehreren Gemeinden steuerpflichtig, hat unter diesen eine Steuerausscheidung zu erfolgen. Der Regierungsrat erlässt die entsprechenden Bestimmungen.
 
-## 2 Gegen den Entscheid über die Steuerausscheidung steht der steuerpflichtigen Person sowie den am
-
-## Steuerrechtsverhältnis beteiligten Einwohnergemeinden das Einspracherecht zu. Die Einsprachefrist beträgt 30 Tage.
+## 2 Gegen den Entscheid über die Steuerausscheidung steht der steuerpflichtigen Person sowie den am Steuerrechtsverhältnis beteiligten Einwohnergemeinden das Einspracherecht zu. Die Einsprachefrist beträgt 30 Tage.
 
 ### § 240 <a id="art-240"></a>
 
@@ -2863,7 +2883,9 @@ Kirchensteuer
 
 ## 3 Die Steuerpflicht endet am Tag, an dem die schriftliche Erklärung über den Austritt aus der Religionsgemeinschaft der zuständigen Kirchgemeinde zugeht.
 
-## 4 Bestehen in einer Einwohnergemeinde mehrere Kirchgemeinden verschiedener Konfessionen, sind die von den juristischen Personen zu entrichtenden Kirchensteuern unter die beteiligten Kirchgemeinden im Verhältnis der Konfessionsangehörigen aufzuteilen. Die juristischen Personen mit konfessionellem Zweck können nur von der Kirchgemeinde ihrer Konfession besteuert werden.
+## 4 Bestehen in einer Einwohnergemeinde mehrere Kirchgemeinden verschiedener Konfessionen, sind die von den juristischen Personen zu entrichtenden Kirchensteuern unter die beteiligten Kirchgemeinden im Verhältnis der Konfessionsangehörigen aufzuteilen. Die juristischen Personen mit konfessionellem Zweck
+
+## können nur von der Kirchgemeinde ihrer Konfession besteuert werden.
 
 ## III. Liegenschaftssteuer
 
@@ -2905,7 +2927,7 @@ Steuerbefreiung
 
 ## 1 Die Liegenschaftssteuer beträgt 0,5 Promille des Steuerwerts gemäss § 48.
 
-## 2 Vom Ertrag fallen drei Fünftel an die Einwohnergemeinden, zwei Fünftel an den Staat. 25
+## 2 Der Ertrag fällt zur einen Hälfte der Einwohnergemeinde und zur andern dem Staat zu. 61
 
 ## 4. Einsprache
 
@@ -2937,41 +2959,41 @@ Aufhebung von Erlassen
 
 ## Folgende Erlasse werden aufgehoben:
 
-## a. Steuergesetz vom 27. Mai 1946 26 ,
+## a. Steuergesetz vom 27. Mai 1946 62 ,
 
-## b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928 27 .
+## b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928 63 .
 
 ### § 249 <a id="art-249"></a>
 
 Änderung von Erlassen
 
-## Folgende Erlasse werden gemäss Anhang 28 geändert:
+## Folgende Erlasse werden gemäss Anhang 64 geändert:
 
-## a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911 29 ,
+## a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911 65 ,
 
-## b. Übertretungsstrafgesetz vom 14. September 1976 30 ,
+## b. Übertretungsstrafgesetz vom 14. September 1976 66 ,
 
-## c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 31 ,
+## c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 67 ,
 
-## d. Gesetz über die Handänderungssteuer vom 28. Juni 1983 32 ,
+## d. Gesetz über die Handänderungssteuer vom 28. Juni 1983 68 ,
 
-## e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961 33 ,
+## e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961 69 ,
 
-## f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988 34 ,
+## f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988 70 ,
 
-## g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987 35 ,
+## g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987 71 ,
 
-## h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996 36 ,
+## h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996 72 ,
 
-## i. Gesetz über den Feuerschutz vom 5. November 1957 37 ,
+## i. Gesetz über den Feuerschutz vom 5. November 1957 73 ,
 
-## k. Energiegesetz vom 7. März 1989 38 ,
+## k. Energiegesetz vom 7. März 1989 74 ,
 
-## l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 39 ,
+## l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 75 ,
 
-## m. Gesetz über die Familienzulagen vom 10. März 1981 40 ,
+## m. Gesetz über die Familienzulagen vom 10. März 1981 76 ,
 
-## n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961 41 .
+## n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961 77 .
 
 ## III. Übergangsbestimmungen
 
@@ -2981,9 +3003,9 @@ Aufhebung von Erlassen
 
 ## Das neue Recht findet erstmals Anwendung auf die im Kalenderjahr 2001 zu Ende gehende Steuerperiode. Veranlagung und Bezug von Steuerforderungen der Kalenderjahre bis und mit 2000 werden nach altem Recht vorgenommen. Vorbehalten bleiben die nachstehenden Bestimmungen. 
 
-## Zwischentitel 41a
+## Zwischentitel 78
 
-## §§ 251 und 252 41a
+## §§ 251 und 252 78
 
 ## 3. Vorsorge
 
@@ -2991,7 +3013,9 @@ Aufhebung von Erlassen
 
 Renten und Kapitalabfindungen aus Einrichtungen der beruflichen Vorsorge
 
-## 1 Von den Renten und Kapitalabfindungen aus beruflicher Vorsorge, die vor dem 1. Januar 2002 zu laufen beginnen oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das am 31. Dezember 1986 bereits bestand, sind steuerbar
+## 1 Von den Renten und Kapitalabfindungen aus beruflicher Vorsorge, die vor dem 1. Januar 2002 zu laufen beginnen oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das am 31. Dezember 1986 bereits
+
+## bestand, sind steuerbar
 
 ## 1. 60 Prozent der Einkünfte, wenn die Leistungen (wie Einlagen, Beiträge, Prämienzahlungen), auf denen der Anspruch der steuerpflichtigen Person beruht, ausschliesslich von dieser erbracht worden sind,
 
@@ -3001,7 +3025,7 @@ Renten und Kapitalabfindungen aus Einrichtungen der beruflichen Vorsorge
 
 ## 2 Den Leistungen der steuerpflichtigen Person im Sinn von Absatz 1 Ziffern 1 und 2 sind die Leistungen von Angehörigen gleichgestellt; dasselbe gilt für die Leistungen von Dritten, wenn die steuerpflichtige Person den Versicherungsanspruch durch Erbgang, Vermächtnis oder Schenkung erworben hat.
 
-## § 254 41b <a id="art-254"></a>
+## § 254 79 <a id="art-254"></a>
 
 ### § 255 <a id="art-255"></a>
 
@@ -3015,9 +3039,9 @@ Kapitalversicherungen mit Einmalprämie
 
 ## Für Renten, die aufgrund einer vor dem 1. Januar 2001 ohne Besteuerung des Liquidationsgewinns erfolgten Geschäftsübergabe an einen Familienangehörigen ausgerichtet werden, gilt das alte Recht.
 
-## Zwischentitel 41c
+## Zwischentitel 80
 
-## § 257 41c <a id="art-257"></a>
+## § 257 80 <a id="art-257"></a>
 
 ## 6. Nach- und Strafsteuern
 
@@ -3027,7 +3051,9 @@ Kapitalversicherungen mit Einmalprämie
 
 ## 2 Bussen wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung werden für Steuerperioden, die vor dem 1. Januar 2001 enden, nach altem Recht festgesetzt, sofern das neue Recht für die betroffene Person nicht milder ist. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach altem Recht noch nicht eingetreten ist.
 
-## 3 Bussen von Erbinnen und Erben nach § 215 sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden. Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen Person gelöscht. 41d 
+## 3 Bussen von Erbinnen und Erben nach § 215 sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden. Entsprechende Eintragungen im
+
+## Betreibungsregister werden auf Antrag der betroffenen Person gelöscht. 81
 
 ## 7. Kapitalgewinne von Beteiligungsgesellschaften
 
@@ -3039,9 +3065,7 @@ Kapitalversicherungen mit Einmalprämie
 
 ## 3 Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften, welche vor dem 1. Januar 1997 in ihrem Besitz war, auf eine ausländische Konzerngesellschaft, wird die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligung. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinn dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 
-## 4 Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet, wird die Gewinnsteuer für dieses
-
-## Geschäftsjahr nach neuem Recht festgesetzt.
+## 4 Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet, wird die Gewinnsteuer für dieses Geschäftsjahr nach neuem Recht festgesetzt.
 
 ## IV. Direkte Bundessteuer
 
@@ -3051,19 +3075,19 @@ Kapitalversicherungen mit Einmalprämie
 
 ## 2 Der Abzug der in den Jahren 1999 und 2000 angefallenen ausserordentlichen Aufwendungen erfolgt von den der Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
 
-## Zwischentitel 41e
+## Zwischentitel 82
 
-## § 261 41e <a id="art-261"></a>
+## § 261 82 <a id="art-261"></a>
 
-## Zwischentitel 41f
+## Zwischentitel 83
 
-## § 262 41f <a id="art-262"></a>
+## § 262 83 <a id="art-262"></a>
 
 ## VII. Inkrafttreten
 
 ## § 263 <a id="art-263"></a>
 
-## Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum 42 .
+## Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum 84 .
 
 ## Luzern, 22. November 1999
 
@@ -3083,139 +3107,161 @@ Kapitalversicherungen mit Einmalprämie
 
 4 SRL Nr. 1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-4a Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde Absatz 3 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
+5 Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde Absatz 3 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
 
-5 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+6 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-6 SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+7 SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-7 SRL Nr. 660
+8 SRL Nr. 660
 
-7a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+9 Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Absatz 1 neu gefasst und Absatz 3 eingefügt.
 
-7b SR 211.231
+10 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-7c Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+11 SR 211.231
 
-8 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+12 Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-9 SR 642.2
+13 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 
-10 SR 935.52
+14 SR 642.2
 
-10a Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+15 SR 935.52
 
-10b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+16 Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-11 SR 831.4
+17 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-12 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+18 SR 831.4
 
-13 SR 151.3
+19 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
 
-13a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2006 (G 2007 9).
-
-14 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
-
-15 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
-
-16 Gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513), wurden die Absätze 1 und 2 neu gefasst und der Absatz 6 eingefügt.
-
-17 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
-
-17a Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde Absatz 1d eingefügt und Absatz 2 neu gefasst. 17b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2006 (G 2007 9).
-
-17c Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
-
-18 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
-
-19 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
-
-19a Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
-
-20 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+20 SR 151.3
 
 21 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 
-21a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 114–117, 119, 120, 122, 124– 127, 131, 133, 134, 150, 158–161, 164–167, 170, 175, 178, 181, 189, 202, 203, 205, 207, 209, 218, 220 und 222 die Bezeichnungen «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
+22 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2006 (G 2007 9).
 
-21b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+23 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
 
-21c SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+24 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-21d Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+25 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
 
-22 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+26 Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9), wurden die Absätze 1 und 2 neu gefasst und Absatz 5 aufgehoben.
 
-22a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+27 Gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513), wurden die Absätze 1 und 2 neu gefasst und der Absatz 6 eingefügt.
 
-22b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+28 Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9 und G 2007 286).
 
-23 SR 281.1
+29 SR 822.41 (BBl 2005 4193)
 
-24 SR 281.1
+30 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 
-24a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+31 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
 
-24b Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+32 Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde Absatz 1d eingefügt und Absatz 2 neu gefasst.
 
-24c Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+33 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2006 (G 2007 9).
 
-24d Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+34 Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-24e Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+35 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 
-24f Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+36 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 
-24g Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+37 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-25 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+38 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 
-26 G XIII 243 (SRL Nr. 620)
+39 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 
-27 G XI 117 (SRL Nr. 186)
+40 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9 und G 2007 286).
 
-28 Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
+41 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 114–117, 119, 120, 122, 124–127, 131, 133, 134, 150, 158–161, 164–167, 170, 175, 178, 181, 189, 202, 203, 205, 207, 209, 218, 220 und 222 die Bezeichnungen «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
 
-29 SRL Nr. 200
+42 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-30 SRL Nr. 300
+43 Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
 
-31 SRL Nr. 630
+44 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-32 SRL Nr. 645
+45 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-33 SRL Nr. 647
+46 SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-34 SRL Nr. 861
+47 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-35 SRL Nr. 610
+48 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 
-36 SRL Nr. 650
+49 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-37 SRL Nr. 740
+50 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-38 SRL Nr. 773
+51 SR 281.1
 
-39 SRL Nr. 866
+52 SR 281.1 53 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-40 SRL Nr. 885
+54 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-41 SRL Nr. 626
+55 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-41a Der Zwischentitel «2. Wechsel der zeitlichen Bemessung» und die §§ 251 und 252 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+56 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-41b Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+57 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-41c Der Zwischentitel «5. Vereine» und § 257 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+58 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-41d Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+59 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-41e Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+60 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-41f Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+61 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-42 Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287). 121
+62 G XIII 243 (SRL Nr. 620)
+
+63 G XI 117 (SRL Nr. 186)
+
+64 Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
+
+65 SRL Nr. 200
+
+66 SRL Nr. 300
+
+67 SRL Nr. 630
+
+68 SRL Nr. 645
+
+69 SRL Nr. 647
+
+70 SRL Nr. 861
+
+71 SRL Nr. 610
+
+72 SRL Nr. 650
+
+73 SRL Nr. 740
+
+74 SRL Nr. 773
+
+75 SRL Nr. 866
+
+76 SRL Nr. 885
+
+77 SRL Nr. 626
+
+78 Der Zwischentitel «2. Wechsel der zeitlichen Bemessung» und die §§ 251 und 252 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 79 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+
+80 Der Zwischentitel «5. Vereine» und § 257 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+
+81 Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+
+82 Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+
+83 Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+
+84 Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287). 123
 
 IV. Berechnungstabelle zu § 57 des Steuergesetzes
 
@@ -3223,3288 +3269,4062 @@ Einkommenssteuertarife
 
 <sup>1</sup> Die Steuer je Einheit beträgt für eine Steuerperiode
 
-| 0,0% der ersten | Fr. | 8 500.– | 4,5% der nächsten | Fr. | 1 500.– |
+| 0,0% der ersten | Fr. | 9 100.– | 4,5% der nächsten | Fr. | 3 900.– |
 |---|---|---|---|---|---|
-| 0,5% der nächsten | Fr. | 2 500.– | 5,0% der nächsten | Fr. 14 000.– |
-| 1,0% der nächsten | Fr. | 2 000.– | 5,5% der nächsten | Fr. 21 000.– |
-| 1,5% der nächsten | Fr. | 1 000.– | 6,0% der nächsten | Fr. 96 500.– |
-| 2,0% der nächsten | Fr. | 1 000.– | 6,5% der nächsten | Fr. 319 800.– |
-| 3,0% der nächsten | Fr. | 1 000.– |
+| 0,5% der nächsten | Fr. | 2 000.– | 5,0% der nächsten | Fr. 38 100.– |
+| 1,0% der nächsten | Fr. | 3 000.– | 5,5% der nächsten | Fr. 31 500.– |
+| 2,0% der nächsten | Fr. | 1 000.– | 6,0% der nächsten | Fr. 69 000.– |
+| 3,0% der nächsten | Fr. | 1 000.– | 6,5% der nächsten | Fr. 421 000.– |
+| 4,0% der nächsten | Fr. | 2 500.– |
 
-Bei Einkommen über 468 800 Franken beträgt die Steuer je Einheit 6,1 Prozent des Einkommens.
+Bei Einkommen über 582 100 Franken beträgt die Steuer je Einheit 6,1 Prozent des Einkommens.
 
-<sup>2</sup> Für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, in getrennter Ehe lebende, geschiedene und ledige Steuerpflichtige, die ausschliesslich mit Kindern, für die ihnen der Kinderabzug zusteht, oder mit unterstützungsbedürftigen Personen, für deren Unterhalt sie zur Hauptsache aufkommen, in einem selbständigen Haushalt zusammenleben, beträgt die Steuer je Einheit für eine Steuerperiode
+<sup>2</sup> Für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, beträgt die Steuer je Einheit für eine Steuerperiode
 
-| 0,0% der ersten | Fr. 17 000.– | 4,5% der nächsten | Fr. 14 500.– |
-|---|---|---|---|
-| 0,5% der nächsten | Fr. | 4 000.– | 5,0% der nächsten | Fr. 26 000.– |
-| 1,5% der nächsten | Fr. | 500.– | 5,5% der nächsten | Fr. 12 000.– |
-| 2,5% der nächsten | Fr. | 500.– | 6,0% der nächsten | Fr. 134 000.– |
-| 3,0% der nächsten | Fr. | 1 000.– | 6,5% der nächsten | Fr. 279 000.– |
-| 3,5% der nächsten | Fr. | 1 500.– |
+| 0,0% der ersten | Fr. 18 200.– | 3,5% der nächsten | Fr. | 3 300.– |
+|---|---|---|---|---|
+| 0,5% der nächsten | Fr. | 3 500.– | 4,5% der nächsten | Fr. 42 000.– |
+| 1,5% der nächsten | Fr. | 1 000.– | 5,5% der nächsten | Fr. 45 000.– |
+| 2,5% der nächsten | Fr. | 1 000.– | 6,0% der nächsten | Fr. 89 000.– |
+| 3,0% der nächsten | Fr. | 2 000.– | 6,5% der nächsten | Fr. 359 500.– |
 
-Bei Einkommen über 490 000 Franken beträgt die Steuer je Einheit 5,9 Prozent des Einkommens.
+Bei Einkommen über 564 500 Franken beträgt die Steuer je Einheit 5,9 Prozent des Einkommens.
 
 <sup>3</sup> Ein Restbetrag von weniger als 100 Franken fällt bei der Festsetzung des steuerbaren Einkommens ausser Betracht.
 
-<sup>4</sup> Der Tarif wird nach denVerhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
+<sup>4</sup> Der Tarif wird nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 
-<sup>5</sup> Erfüllen allein stehende, geschiedene oder getrennt lebende Personen, denen die elterliche Sorge für ein Kind gemeinsam zusteht, je die Voraussetzungen für den Tarif nachAbsatz 2, steht dieser derjenigen Person zu, mit der das Kind überwiegend zusammenlebt.
+Absatz 5 aufgehoben
 
-<sup>6</sup> Für ausgeschüttete, versteuerte Gewinne aus in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und Genossenschaften, an denen die steuerpflichtige Person mit mindestens fünf Prozent am Aktien-, Grund- oder Stammkapital beteiligt ist oder an denen ihre Beteiligung an solchem Kapital einen Verkehrswert von mindestens fünf Millionen Franken ausmacht, ermässigt sich die Steuer nach den Absätzen 1–3 auf der Grundlage des Steuersatzes, der dem gesamten steuerbaren Einkommen entspricht, um die Hälfte. 122
+<sup>6</sup> Für ausgeschüttete, versteuerte Gewinne aus in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und Genossenschaften, an denen die steuerpflichtige Person mit mindestens fünf Prozent am Aktien-, Grund- oder Stammkapital beteiligt ist oder an denen ihre Beteiligung an solchem Kapital einen Verkehrswert von mindestens fünf Millionen Franken ausmacht, ermässigt sich die Steuer nach den Absätzen 1–3 auf der Grundlage des Steuersatzes, der dem gesamten steuerbaren Einkommen entspricht, um die Hälfte. 124
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 8500 | 0.00 | 0.0000 | 0.00 | 0.0000 | 11000 | 12.50 | 0.1136 | 0.00 | 0.0000 |
-| 8600 | 0.50 | 0.0058 | 0.00 | 0.0000 | 11100 | 13.50 | 0.1216 | 0.00 | 0.0000 |
-| 8700 | 1.00 | 0.0115 | 0.00 | 0.0000 | 11200 | 14.50 | 0.1295 | 0.00 | 0.0000 |
-| 8800 | 1.50 | 0.0170 | 0.00 | 0.0000 | 11300 | 15.50 | 0.1372 | 0.00 | 0.0000 |
-| 8900 | 2.00 | 0.0225 | 0.00 | 0.0000 | 11400 | 16.50 | 0.1447 | 0.00 | 0.0000 |
-| 11500 | 17.50 | 0.1522 | 0.00 | 0.0000 |
-| 9000 | 2.50 | 0.0278 | 0.00 | 0.0000 | 11600 | 18.50 | 0.1595 | 0.00 | 0.0000 |
-| 9100 | 3.00 | 0.0330 | 0.00 | 0.0000 | 11700 | 19.50 | 0.1667 | 0.00 | 0.0000 |
-| 9200 | 3.50 | 0.0380 | 0.00 | 0.0000 | 11800 | 20.50 | 0.1737 | 0.00 | 0.0000 |
-| 9300 | 4.00 | 0.0430 | 0.00 | 0.0000 | 11900 | 21.50 | 0.1807 | 0.00 | 0.0000 |
-| 9400 | 4.50 | 0.0479 | 0.00 | 0.0000 |
-| 9500 | 5.00 | 0.0526 | 0.00 | 0.0000 | 12000 | 22.50 | 0.1875 | 0.00 | 0.0000 |
-| 9600 | 5.50 | 0.0573 | 0.00 | 0.0000 | 12100 | 23.50 | 0.1942 | 0.00 | 0.0000 |
-| 9700 | 6.00 | 0.0619 | 0.00 | 0.0000 | 12200 | 24.50 | 0.2008 | 0.00 | 0.0000 |
-| 9800 | 6.50 | 0.0663 | 0.00 | 0.0000 | 12300 | 25.50 | 0.2073 | 0.00 | 0.0000 |
-| 9900 | 7.00 | 0.0707 | 0.00 | 0.0000 | 12400 | 26.50 | 0.2137 | 0.00 | 0.0000 |
-| 12500 | 27.50 | 0.2200 | 0.00 | 0.0000 |
-| 10000 | 7.50 | 0.0750 | 0.00 | 0.0000 | 12600 | 28.50 | 0.2262 | 0.00 | 0.0000 |
-| 10100 | 8.00 | 0.0792 | 0.00 | 0.0000 | 12700 | 29.50 | 0.2323 | 0.00 | 0.0000 |
-| 10200 | 8.50 | 0.0833 | 0.00 | 0.0000 | 12800 | 30.50 | 0.2383 | 0.00 | 0.0000 |
-| 10300 | 9.00 | 0.0874 | 0.00 | 0.0000 | 12900 | 31.50 | 0.2442 | 0.00 | 0.0000 |
-| 10400 | 9.50 | 0.0913 | 0.00 | 0.0000 |
-| 10500 | 10.00 | 0.0952 | 0.00 | 0.0000 | 13000 | 32.50 | 0.2500 | 0.00 | 0.0000 |
-| 10600 | 10.50 | 0.0991 | 0.00 | 0.0000 | 13100 | 34.00 | 0.2595 | 0.00 | 0.0000 |
-| 10700 | 11.00 | 0.1028 | 0.00 | 0.0000 | 13200 | 35.50 | 0.2689 | 0.00 | 0.0000 |
-| 10800 | 11.50 | 0.1065 | 0.00 | 0.0000 | 13300 | 37.00 | 0.2782 | 0.00 | 0.0000 |
-| 10900 | 12.00 | 0.1101 | 0.00 | 0.0000 | 13400 | 38.50 | 0.2873 | 0.00 | 0.0000 |
+| 9100 | 0.00 | 0.0000 | 0.00 | 0.0000 | 11500 | 14.00 | 0.1217 | 0.00 | 0.0000 |
+| 9200 | 0.50 | 0.0054 | 0.00 | 0.0000 | 11600 | 15.00 | 0.1293 | 0.00 | 0.0000 |
+| 9300 | 1.00 | 0.0108 | 0.00 | 0.0000 | 11700 | 16.00 | 0.1368 | 0.00 | 0.0000 |
+| 9400 | 1.50 | 0.0160 | 0.00 | 0.0000 | 11800 | 17.00 | 0.1441 | 0.00 | 0.0000 |
+| 9500 | 2.00 | 0.0211 | 0.00 | 0.0000 | 11900 | 18.00 | 0.1513 | 0.00 | 0.0000 |
+| 9600 | 2.50 | 0.0260 | 0.00 | 0.0000 |
+| 9700 | 3.00 | 0.0309 | 0.00 | 0.0000 | 12000 | 19.00 | 0.1583 | 0.00 | 0.0000 |
+| 9800 | 3.50 | 0.0357 | 0.00 | 0.0000 | 12100 | 20.00 | 0.1653 | 0.00 | 0.0000 |
+| 9900 | 4.00 | 0.0404 | 0.00 | 0.0000 | 12200 | 21.00 | 0.1721 | 0.00 | 0.0000 |
+| 12300 | 22.00 | 0.1789 | 0.00 | 0.0000 |
+| 10000 | 4.50 | 0.0450 | 0.00 | 0.0000 | 12400 | 23.00 | 0.1855 | 0.00 | 0.0000 |
+| 10100 | 5.00 | 0.0495 | 0.00 | 0.0000 | 12500 | 24.00 | 0.1920 | 0.00 | 0.0000 |
+| 10200 | 5.50 | 0.0539 | 0.00 | 0.0000 | 12600 | 25.00 | 0.1984 | 0.00 | 0.0000 |
+| 10300 | 6.00 | 0.0583 | 0.00 | 0.0000 | 12700 | 26.00 | 0.2047 | 0.00 | 0.0000 |
+| 10400 | 6.50 | 0.0625 | 0.00 | 0.0000 | 12800 | 27.00 | 0.2109 | 0.00 | 0.0000 |
+| 10500 | 7.00 | 0.0667 | 0.00 | 0.0000 | 12900 | 28.00 | 0.2171 | 0.00 | 0.0000 |
+| 10600 | 7.50 | 0.0708 | 0.00 | 0.0000 |
+| 10700 | 8.00 | 0.0748 | 0.00 | 0.0000 | 13000 | 29.00 | 0.2231 | 0.00 | 0.0000 |
+| 10800 | 8.50 | 0.0787 | 0.00 | 0.0000 | 13100 | 30.00 | 0.2290 | 0.00 | 0.0000 |
+| 10900 | 9.00 | 0.0826 | 0.00 | 0.0000 | 13200 | 31.00 | 0.2349 | 0.00 | 0.0000 |
+| 13300 | 32.00 | 0.2406 | 0.00 | 0.0000 |
+| 11000 | 9.50 | 0.0864 | 0.00 | 0.0000 | 13400 | 33.00 | 0.2463 | 0.00 | 0.0000 |
+| 11100 | 10.00 | 0.0901 | 0.00 | 0.0000 | 13500 | 34.00 | 0.2519 | 0.00 | 0.0000 |
+| 11200 | 11.00 | 0.0982 | 0.00 | 0.0000 | 13600 | 35.00 | 0.2574 | 0.00 | 0.0000 |
+| 11300 | 12.00 | 0.1062 | 0.00 | 0.0000 | 13700 | 36.00 | 0.2628 | 0.00 | 0.0000 |
+| 11400 | 13.00 | 0.1140 | 0.00 | 0.0000 | 13800 | 37.00 | 0.2681 | 0.00 | 0.0000 |
+| 13900 | 38.00 | 0.2734 | 0.00 | 0.0000 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 13500 | 40.00 | 0.2963 | 0.00 | 0.0000 | 16000 | 97.50 | 0.6094 | 0.00 | 0.0000 |
-| 13600 | 41.50 | 0.3051 | 0.00 | 0.0000 | 16100 | 102.00 | 0.6335 | 0.00 | 0.0000 |
-| 13700 | 43.00 | 0.3139 | 0.00 | 0.0000 | 16200 | 106.50 | 0.6574 | 0.00 | 0.0000 |
-| 13800 | 44.50 | 0.3225 | 0.00 | 0.0000 | 16300 | 111.00 | 0.6810 | 0.00 | 0.0000 |
-| 13900 | 46.00 | 0.3309 | 0.00 | 0.0000 | 16400 | 115.50 | 0.7043 | 0.00 | 0.0000 |
-| 16500 | 120.00 | 0.7273 | 0.00 | 0.0000 |
-| 14000 | 47.50 | 0.3393 | 0.00 | 0.0000 | 16600 | 124.50 | 0.7500 | 0.00 | 0.0000 |
-| 14100 | 49.50 | 0.3511 | 0.00 | 0.0000 | 16700 | 129.00 | 0.7725 | 0.00 | 0.0000 |
-| 14200 | 51.50 | 0.3627 | 0.00 | 0.0000 | 16800 | 133.50 | 0.7946 | 0.00 | 0.0000 |
-| 14300 | 53.50 | 0.3741 | 0.00 | 0.0000 | 16900 | 138.00 | 0.8166 | 0.00 | 0.0000 |
-| 14400 | 55.50 | 0.3854 | 0.00 | 0.0000 |
-| 14500 | 57.50 | 0.3966 | 0.00 | 0.0000 | 17000 | 142.50 | 0.8382 | 0.00 | 0.0000 |
-| 14600 | 59.50 | 0.4075 | 0.00 | 0.0000 | 17100 | 147.00 | 0.8596 | 0.50 | 0.0029 |
-| 14700 | 61.50 | 0.4184 | 0.00 | 0.0000 | 17200 | 151.50 | 0.8808 | 1.00 | 0.0058 |
-| 14800 | 63.50 | 0.4291 | 0.00 | 0.0000 | 17300 | 156.00 | 0.9017 | 1.50 | 0.0087 |
-| 14900 | 65.50 | 0.4396 | 0.00 | 0.0000 | 17400 | 160.50 | 0.9224 | 2.00 | 0.0115 |
-| 17500 | 165.00 | 0.9429 | 2.50 | 0.0143 |
-| 15000 | 67.50 | 0.4500 | 0.00 | 0.0000 | 17600 | 170.00 | 0.9659 | 3.00 | 0.0170 |
-| 15100 | 70.50 | 0.4669 | 0.00 | 0.0000 | 17700 | 175.00 | 0.9887 | 3.50 | 0.0198 |
-| 15200 | 73.50 | 0.4836 | 0.00 | 0.0000 | 17800 | 180.00 | 1.0112 | 4.00 | 0.0225 |
-| 15300 | 76.50 | 0.5000 | 0.00 | 0.0000 | 17900 | 185.00 | 1.0335 | 4.50 | 0.0251 |
-| 15400 | 79.50 | 0.5162 | 0.00 | 0.0000 |
-| 15500 | 82.50 | 0.5323 | 0.00 | 0.0000 | 18000 | 190.00 | 1.0556 | 5.00 | 0.0278 |
-| 15600 | 85.50 | 0.5481 | 0.00 | 0.0000 | 18100 | 195.00 | 1.0773 | 5.50 | 0.0304 |
-| 15700 | 88.50 | 0.5637 | 0.00 | 0.0000 | 18200 | 200.00 | 1.0989 | 6.00 | 0.0330 |
-| 15800 | 91.50 | 0.5791 | 0.00 | 0.0000 | 18300 | 205.00 | 1.1202 | 6.50 | 0.0355 |
-
-123
-
-| 15900 | 94.50 | 0.5943 | 0.00 | 0.0000 | 18400 | 210.00 | 1.1413 | 7.00 | 0.0380 |
-|---|---|---|---|---|---|---|---|---|---|
-
-124
-
-| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 18500 | 215.00 | 1.1622 | 7.50 | 0.0405 | 21000 | 340.00 | 1.6190 | 20.00 | 0.0952 |
-| 18600 | 220.00 | 1.1828 | 8.00 | 0.0430 | 21100 | 345.00 | 1.6351 | 21.50 | 0.1019 |
-| 18700 | 225.00 | 1.2032 | 8.50 | 0.0455 | 21200 | 350.00 | 1.6509 | 23.00 | 0.1085 |
-| 18800 | 230.00 | 1.2234 | 9.00 | 0.0479 | 21300 | 355.00 | 1.6667 | 24.50 | 0.1150 |
-| 18900 | 235.00 | 1.2434 | 9.50 | 0.0503 | 21400 | 360.00 | 1.6822 | 26.00 | 0.1215 |
-| 21500 | 365.00 | 1.6977 | 27.50 | 0.1279 |
-| 19000 | 240.00 | 1.2632 | 10.00 | 0.0526 | 21600 | 370.00 | 1.7130 | 30.00 | 0.1389 |
-| 19100 | 245.00 | 1.2827 | 10.50 | 0.0550 | 21700 | 375.00 | 1.7281 | 32.50 | 0.1498 |
-| 19200 | 250.00 | 1.3021 | 11.00 | 0.0573 | 21800 | 380.00 | 1.7431 | 35.00 | 0.1606 |
-| 19300 | 255.00 | 1.3212 | 11.50 | 0.0596 | 21900 | 385.00 | 1.7580 | 37.50 | 0.1712 |
-| 19400 | 260.00 | 1.3402 | 12.00 | 0.0619 |
-| 19500 | 265.00 | 1.3590 | 12.50 | 0.0641 | 22000 | 390.00 | 1.7727 | 40.00 | 0.1818 |
-| 19600 | 270.00 | 1.3776 | 13.00 | 0.0663 | 22100 | 395.00 | 1.7873 | 43.00 | 0.1946 |
-| 19700 | 275.00 | 1.3959 | 13.50 | 0.0685 | 22200 | 400.00 | 1.8018 | 46.00 | 0.2072 |
-| 19800 | 280.00 | 1.4141 | 14.00 | 0.0707 | 22300 | 405.00 | 1.8161 | 49.00 | 0.2197 |
-| 19900 | 285.00 | 1.4322 | 14.50 | 0.0729 | 22400 | 410.00 | 1.8304 | 52.00 | 0.2321 |
-| 22500 | 415.00 | 1.8444 | 55.00 | 0.2444 |
-| 20000 | 290.00 | 1.4500 | 15.00 | 0.0750 | 22600 | 420.00 | 1.8584 | 58.00 | 0.2566 |
-| 20100 | 295.00 | 1.4677 | 15.50 | 0.0771 | 22700 | 425.00 | 1.8722 | 61.00 | 0.2687 |
-| 20200 | 300.00 | 1.4851 | 16.00 | 0.0792 | 22800 | 430.00 | 1.8860 | 64.00 | 0.2807 |
-| 20300 | 305.00 | 1.5025 | 16.50 | 0.0813 | 22900 | 435.00 | 1.8996 | 67.00 | 0.2926 |
-| 20400 | 310.00 | 1.5196 | 17.00 | 0.0833 |
-| 20500 | 315.00 | 1.5366 | 17.50 | 0.0854 | 23000 | 440.00 | 1.9130 | 70.00 | 0.3043 |
-| 20600 | 320.00 | 1.5534 | 18.00 | 0.0874 | 23100 | 445.00 | 1.9264 | 73.50 | 0.3182 |
-| 20700 | 325.00 | 1.5700 | 18.50 | 0.0894 | 23200 | 450.00 | 1.9397 | 77.00 | 0.3319 |
-| 20800 | 330.00 | 1.5865 | 19.00 | 0.0913 | 23300 | 455.00 | 1.9528 | 80.50 | 0.3455 |
-| 20900 | 335.00 | 1.6029 | 19.50 | 0.0933 | 23400 | 460.00 | 1.9658 | 84.00 | 0.3590 |
-| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
-| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
-| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 23500 | 465.00 | 1.9787 | 87.50 | 0.3723 | 26000 | 590.00 | 2.2692 | 190.00 | 0.7308 |
-| 23600 | 470.00 | 1.9915 | 91.00 | 0.3856 | 26100 | 595.00 | 2.2797 | 194.50 | 0.7452 |
-| 23700 | 475.00 | 2.0042 | 94.50 | 0.3987 | 26200 | 600.00 | 2.2901 | 199.00 | 0.7595 |
-| 23800 | 480.00 | 2.0168 | 98.00 | 0.4118 | 26300 | 605.00 | 2.3004 | 203.50 | 0.7738 |
-| 23900 | 485.00 | 2.0293 | 101.50 | 0.4247 | 26400 | 610.00 | 2.3106 | 208.00 | 0.7879 |
-| 26500 | 615.00 | 2.3208 | 212.50 | 0.8019 |
-| 24000 | 490.00 | 2.0417 | 105.00 | 0.4375 | 26600 | 620.00 | 2.3308 | 217.00 | 0.8158 |
-| 24100 | 495.00 | 2.0539 | 108.50 | 0.4502 | 26700 | 625.00 | 2.3408 | 221.50 | 0.8296 |
-| 24200 | 500.00 | 2.0661 | 112.00 | 0.4628 | 26800 | 630.00 | 2.3507 | 226.00 | 0.8433 |
-| 24300 | 505.00 | 2.0782 | 115.50 | 0.4753 | 26900 | 635.00 | 2.3606 | 230.50 | 0.8569 |
-| 24400 | 510.00 | 2.0902 | 119.00 | 0.4877 |
-| 24500 | 515.00 | 2.1020 | 122.50 | 0.5000 | 27000 | 640.00 | 2.3704 | 235.00 | 0.8704 |
-| 24600 | 520.00 | 2.1138 | 127.00 | 0.5163 | 27100 | 645.00 | 2.3801 | 239.50 | 0.8838 |
-| 24700 | 525.00 | 2.1255 | 131.50 | 0.5324 | 27200 | 650.00 | 2.3897 | 244.00 | 0.8971 |
-| 24800 | 530.00 | 2.1371 | 136.00 | 0.5484 | 27300 | 655.00 | 2.3993 | 248.50 | 0.9103 |
-| 24900 | 535.00 | 2.1486 | 140.50 | 0.5643 | 27400 | 660.00 | 2.4088 | 253.00 | 0.9234 |
-| 27500 | 665.00 | 2.4182 | 257.50 | 0.9364 |
-| 25000 | 540.00 | 2.1600 | 145.00 | 0.5800 | 27600 | 670.00 | 2.4275 | 262.00 | 0.9493 |
-| 25100 | 545.00 | 2.1713 | 149.50 | 0.5956 | 27700 | 675.00 | 2.4368 | 266.50 | 0.9621 |
-| 25200 | 550.00 | 2.1825 | 154.00 | 0.6111 | 27800 | 680.00 | 2.4460 | 271.00 | 0.9748 |
-| 25300 | 555.00 | 2.1937 | 158.50 | 0.6265 | 27900 | 685.00 | 2.4552 | 275.50 | 0.9875 |
-| 25400 | 560.00 | 2.2047 | 163.00 | 0.6417 |
-| 25500 | 565.00 | 2.2157 | 167.50 | 0.6569 | 28000 | 690.00 | 2.4643 | 280.00 | 1.0000 |
-| 25600 | 570.00 | 2.2266 | 172.00 | 0.6719 | 28100 | 695.00 | 2.4733 | 284.50 | 1.0125 |
-| 25700 | 575.00 | 2.2374 | 176.50 | 0.6868 | 28200 | 700.00 | 2.4823 | 289.00 | 1.0248 |
-| 25800 | 580.00 | 2.2481 | 181.00 | 0.7016 | 28300 | 705.00 | 2.4912 | 293.50 | 1.0371 |
+| 14000 | 39.00 | 0.2786 | 0.00 | 0.0000 | 16500 | 106.00 | 0.6424 | 0.00 | 0.0000 |
+| 14100 | 40.00 | 0.2837 | 0.00 | 0.0000 | 16600 | 110.00 | 0.6627 | 0.00 | 0.0000 |
+| 14200 | 42.00 | 0.2958 | 0.00 | 0.0000 | 16700 | 114.00 | 0.6826 | 0.00 | 0.0000 |
+| 14300 | 44.00 | 0.3077 | 0.00 | 0.0000 | 16800 | 118.00 | 0.7024 | 0.00 | 0.0000 |
+| 14400 | 46.00 | 0.3194 | 0.00 | 0.0000 | 16900 | 122.00 | 0.7219 | 0.00 | 0.0000 |
+| 14500 | 48.00 | 0.3310 | 0.00 | 0.0000 |
+| 14600 | 50.00 | 0.3425 | 0.00 | 0.0000 | 17000 | 126.00 | 0.7412 | 0.00 | 0.0000 |
+| 14700 | 52.00 | 0.3537 | 0.00 | 0.0000 | 17100 | 130.00 | 0.7602 | 0.00 | 0.0000 |
+| 14800 | 54.00 | 0.3649 | 0.00 | 0.0000 | 17200 | 134.00 | 0.7791 | 0.00 | 0.0000 |
+| 14900 | 56.00 | 0.3758 | 0.00 | 0.0000 | 17300 | 138.00 | 0.7977 | 0.00 | 0.0000 |
+| 17400 | 142.00 | 0.8161 | 0.00 | 0.0000 |
+| 15000 | 58.00 | 0.3867 | 0.00 | 0.0000 | 17500 | 146.00 | 0.8343 | 0.00 | 0.0000 |
+| 15100 | 60.00 | 0.3974 | 0.00 | 0.0000 | 17600 | 150.00 | 0.8523 | 0.00 | 0.0000 |
+| 15200 | 63.00 | 0.4145 | 0.00 | 0.0000 | 17700 | 154.00 | 0.8701 | 0.00 | 0.0000 |
+| 15300 | 66.00 | 0.4314 | 0.00 | 0.0000 | 17800 | 158.00 | 0.8876 | 0.00 | 0.0000 |
+| 15400 | 69.00 | 0.4481 | 0.00 | 0.0000 | 17900 | 162.00 | 0.9050 | 0.00 | 0.0000 |
+| 15500 | 72.00 | 0.4645 | 0.00 | 0.0000 |
+| 15600 | 75.00 | 0.4808 | 0.00 | 0.0000 | 18000 | 166.00 | 0.9222 | 0.00 | 0.0000 |
+| 15700 | 78.00 | 0.4968 | 0.00 | 0.0000 | 18100 | 170.00 | 0.9392 | 0.00 | 0.0000 |
+| 15800 | 81.00 | 0.5127 | 0.00 | 0.0000 | 18200 | 174.00 | 0.9560 | 0.00 | 0.0000 |
+| 15900 | 84.00 | 0.5283 | 0.00 | 0.0000 | 18300 | 178.00 | 0.9727 | 0.50 | 0.0027 |
+| 18400 | 182.00 | 0.9891 | 1.00 | 0.0054 |
+| 16000 | 87.00 | 0.5438 | 0.00 | 0.0000 | 18500 | 186.00 | 1.0054 | 1.50 | 0.0081 |
+| 16100 | 90.00 | 0.5590 | 0.00 | 0.0000 | 18600 | 190.00 | 1.0215 | 2.00 | 0.0108 |
+| 16200 | 94.00 | 0.5803 | 0.00 | 0.0000 | 18700 | 194.50 | 1.0401 | 2.50 | 0.0134 |
+| 16300 | 98.00 | 0.6012 | 0.00 | 0.0000 | 18800 | 199.00 | 1.0585 | 3.00 | 0.0160 |
 
 125
 
-| 25900 | 585.00 | 2.2587 | 185.50 | 0.7162 | 28400 | 710.00 | 2.5000 | 298.00 | 1.0493 |
+| 16400 | 102.00 | 0.6220 | 0.00 | 0.0000 | 18900 | 203.50 | 1.0767 | 3.50 | 0.0185 |
 |---|---|---|---|---|---|---|---|---|---|
 
 126
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 28500 | 715.00 | 2.5088 | 302.50 | 1.0614 | 31000 | 840.00 | 2.7097 | 415.00 | 1.3387 |
-| 28600 | 720.00 | 2.5175 | 307.00 | 1.0734 | 31100 | 845.00 | 2.7170 | 419.50 | 1.3489 |
-| 28700 | 725.00 | 2.5261 | 311.50 | 1.0854 | 31200 | 850.00 | 2.7244 | 424.00 | 1.3590 |
-| 28800 | 730.00 | 2.5347 | 316.00 | 1.0972 | 31300 | 855.00 | 2.7316 | 428.50 | 1.3690 |
-| 28900 | 735.00 | 2.5433 | 320.50 | 1.1090 | 31400 | 860.00 | 2.7389 | 433.00 | 1.3790 |
-| 31500 | 865.00 | 2.7460 | 437.50 | 1.3889 |
-| 29000 | 740.00 | 2.5517 | 325.00 | 1.1207 | 31600 | 870.50 | 2.7547 | 442.00 | 1.3987 |
-| 29100 | 745.00 | 2.5601 | 329.50 | 1.1323 | 31700 | 876.00 | 2.7634 | 446.50 | 1.4085 |
-| 29200 | 750.00 | 2.5685 | 334.00 | 1.1438 | 31800 | 881.50 | 2.7720 | 451.00 | 1.4182 |
-| 29300 | 755.00 | 2.5768 | 338.50 | 1.1553 | 31900 | 887.00 | 2.7806 | 455.50 | 1.4279 |
-| 29400 | 760.00 | 2.5850 | 343.00 | 1.1667 |
-| 29500 | 765.00 | 2.5932 | 347.50 | 1.1780 | 32000 | 892.50 | 2.7891 | 460.00 | 1.4375 |
-| 29600 | 770.00 | 2.6014 | 352.00 | 1.1892 | 32100 | 898.00 | 2.7975 | 464.50 | 1.4470 |
-| 29700 | 775.00 | 2.6094 | 356.50 | 1.2003 | 32200 | 903.50 | 2.8059 | 469.00 | 1.4565 |
-| 29800 | 780.00 | 2.6174 | 361.00 | 1.2114 | 32300 | 909.00 | 2.8142 | 473.50 | 1.4659 |
-| 29900 | 785.00 | 2.6254 | 365.50 | 1.2224 | 32400 | 914.50 | 2.8225 | 478.00 | 1.4753 |
-| 32500 | 920.00 | 2.8308 | 482.50 | 1.4846 |
-| 30000 | 790.00 | 2.6333 | 370.00 | 1.2333 | 32600 | 925.50 | 2.8390 | 487.00 | 1.4939 |
-| 30100 | 795.00 | 2.6412 | 374.50 | 1.2442 | 32700 | 931.00 | 2.8471 | 491.50 | 1.5031 |
-| 30200 | 800.00 | 2.6490 | 379.00 | 1.2550 | 32800 | 936.50 | 2.8552 | 496.00 | 1.5122 |
-| 30300 | 805.00 | 2.6568 | 383.50 | 1.2657 | 32900 | 942.00 | 2.8632 | 500.50 | 1.5213 |
-| 30400 | 810.00 | 2.6645 | 388.00 | 1.2763 |
-| 30500 | 815.00 | 2.6721 | 392.50 | 1.2869 | 33000 | 947.50 | 2.8712 | 505.00 | 1.5303 |
-| 30600 | 820.00 | 2.6797 | 397.00 | 1.2974 | 33100 | 953.00 | 2.8792 | 509.50 | 1.5393 |
-| 30700 | 825.00 | 2.6873 | 401.50 | 1.3078 | 33200 | 958.50 | 2.8870 | 514.00 | 1.5482 |
-| 30800 | 830.00 | 2.6948 | 406.00 | 1.3182 | 33300 | 964.00 | 2.8949 | 518.50 | 1.5571 |
-| 30900 | 835.00 | 2.7023 | 410.50 | 1.3285 | 33400 | 969.50 | 2.9027 | 523.00 | 1.5659 |
+| 19000 | 208.00 | 1.0947 | 4.00 | 0.0211 | 21500 | 320.50 | 1.4907 | 16.50 | 0.0767 |
+| 19100 | 212.50 | 1.1126 | 4.50 | 0.0236 | 21600 | 325.00 | 1.5046 | 17.00 | 0.0787 |
+| 19200 | 217.00 | 1.1302 | 5.00 | 0.0260 | 21700 | 329.50 | 1.5184 | 17.50 | 0.0807 |
+| 19300 | 221.50 | 1.1477 | 5.50 | 0.0285 | 21800 | 334.00 | 1.5321 | 19.00 | 0.0872 |
+| 19400 | 226.00 | 1.1650 | 6.00 | 0.0309 | 21900 | 338.50 | 1.5457 | 20.50 | 0.0936 |
+| 19500 | 230.50 | 1.1821 | 6.50 | 0.0333 |
+| 19600 | 235.00 | 1.1990 | 7.00 | 0.0357 | 22000 | 343.00 | 1.5591 | 22.00 | 0.1000 |
+| 19700 | 239.50 | 1.2157 | 7.50 | 0.0381 | 22100 | 347.50 | 1.5724 | 23.50 | 0.1063 |
+| 19800 | 244.00 | 1.2323 | 8.00 | 0.0404 | 22200 | 352.00 | 1.5856 | 25.00 | 0.1126 |
+| 19900 | 248.50 | 1.2487 | 8.50 | 0.0427 | 22300 | 356.50 | 1.5987 | 26.50 | 0.1188 |
+| 22400 | 361.00 | 1.6116 | 28.00 | 0.1250 |
+| 20000 | 253.00 | 1.2650 | 9.00 | 0.0450 | 22500 | 365.50 | 1.6244 | 29.50 | 0.1311 |
+| 20100 | 257.50 | 1.2811 | 9.50 | 0.0473 | 22600 | 370.50 | 1.6394 | 31.00 | 0.1372 |
+| 20200 | 262.00 | 1.2970 | 10.00 | 0.0495 | 22700 | 375.50 | 1.6542 | 32.50 | 0.1432 |
+| 20300 | 266.50 | 1.3128 | 10.50 | 0.0517 | 22800 | 380.50 | 1.6689 | 35.00 | 0.1535 |
+| 20400 | 271.00 | 1.3284 | 11.00 | 0.0539 | 22900 | 385.50 | 1.6834 | 37.50 | 0.1638 |
+| 20500 | 275.50 | 1.3439 | 11.50 | 0.0561 |
+| 20600 | 280.00 | 1.3592 | 12.00 | 0.0583 | 23000 | 390.50 | 1.6978 | 40.00 | 0.1739 |
+| 20700 | 284.50 | 1.3744 | 12.50 | 0.0604 | 23100 | 395.50 | 1.7121 | 42.50 | 0.1840 |
+| 20800 | 289.00 | 1.3894 | 13.00 | 0.0625 | 23200 | 400.50 | 1.7263 | 45.00 | 0.1940 |
+| 20900 | 293.50 | 1.4043 | 13.50 | 0.0646 | 23300 | 405.50 | 1.7403 | 47.50 | 0.2039 |
+| 23400 | 410.50 | 1.7543 | 50.00 | 0.2137 |
+| 21000 | 298.00 | 1.4191 | 14.00 | 0.0667 | 23500 | 415.50 | 1.7681 | 52.50 | 0.2234 |
+| 21100 | 302.50 | 1.4337 | 14.50 | 0.0687 | 23600 | 420.50 | 1.7818 | 55.00 | 0.2331 |
+| 21200 | 307.00 | 1.4481 | 15.00 | 0.0708 | 23700 | 425.50 | 1.7954 | 57.50 | 0.2426 |
+| 21300 | 311.50 | 1.4624 | 15.50 | 0.0728 | 23800 | 430.50 | 1.8088 | 60.50 | 0.2542 |
+| 21400 | 316.00 | 1.4766 | 16.00 | 0.0748 | 23900 | 435.50 | 1.8222 | 63.50 | 0.2657 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 33500 | 975.00 | 2.9104 | 527.50 | 1.5746 | 36000 | 1112.50 | 3.0903 | 640.00 | 1.7778 |
-| 33600 | 980.50 | 2.9182 | 532.00 | 1.5833 | 36100 | 1118.00 | 3.0970 | 644.50 | 1.7853 |
-| 33700 | 986.00 | 2.9258 | 536.50 | 1.5920 | 36200 | 1123.50 | 3.1036 | 649.00 | 1.7928 |
-| 33800 | 991.50 | 2.9334 | 541.00 | 1.6006 | 36300 | 1129.00 | 3.1102 | 653.50 | 1.8003 |
-| 33900 | 997.00 | 2.9410 | 545.50 | 1.6091 | 36400 | 1134.50 | 3.1168 | 658.00 | 1.8077 |
-| 36500 | 1140.00 | 3.1233 | 662.50 | 1.8151 |
-| 34000 | 1002.50 | 2.9485 | 550.00 | 1.6176 | 36600 | 1145.50 | 3.1298 | 667.00 | 1.8224 |
-| 34100 | 1008.00 | 2.9560 | 554.50 | 1.6261 | 36700 | 1151.00 | 3.1362 | 671.50 | 1.8297 |
-| 34200 | 1013.50 | 2.9635 | 559.00 | 1.6345 | 36800 | 1156.50 | 3.1427 | 676.00 | 1.8370 |
-| 34300 | 1019.00 | 2.9708 | 563.50 | 1.6429 | 36900 | 1162.00 | 3.1491 | 680.50 | 1.8442 |
-| 34400 | 1024.50 | 2.9782 | 568.00 | 1.6512 |
-| 34500 | 1030.00 | 2.9855 | 572.50 | 1.6594 | 37000 | 1167.50 | 3.1554 | 685.00 | 1.8514 |
-| 34600 | 1035.50 | 2.9928 | 577.00 | 1.6676 | 37100 | 1173.00 | 3.1617 | 689.50 | 1.8585 |
-| 34700 | 1041.00 | 3.0000 | 581.50 | 1.6758 | 37200 | 1178.50 | 3.1680 | 694.00 | 1.8656 |
-| 34800 | 1046.50 | 3.0072 | 586.00 | 1.6839 | 37300 | 1184.00 | 3.1743 | 698.50 | 1.8727 |
-| 34900 | 1052.00 | 3.0143 | 590.50 | 1.6920 | 37400 | 1189.50 | 3.1805 | 703.00 | 1.8797 |
-| 37500 | 1195.00 | 3.1867 | 707.50 | 1.8867 |
-| 35000 | 1057.50 | 3.0214 | 595.00 | 1.7000 | 37600 | 1200.50 | 3.1928 | 712.00 | 1.8936 |
-| 35100 | 1063.00 | 3.0285 | 599.50 | 1.7080 | 37700 | 1206.00 | 3.1989 | 716.50 | 1.9005 |
-| 35200 | 1068.50 | 3.0355 | 604.00 | 1.7159 | 37800 | 1211.50 | 3.2050 | 721.00 | 1.9074 |
-| 35300 | 1074.00 | 3.0425 | 608.50 | 1.7238 | 37900 | 1217.00 | 3.2111 | 725.50 | 1.9142 |
-| 35400 | 1079.50 | 3.0494 | 613.00 | 1.7316 |
-| 35500 | 1085.00 | 3.0563 | 617.50 | 1.7394 | 38000 | 1222.50 | 3.2171 | 730.00 | 1.9211 |
-| 35600 | 1090.50 | 3.0632 | 622.00 | 1.7472 | 38100 | 1228.00 | 3.2231 | 734.50 | 1.9278 |
-| 35700 | 1096.00 | 3.0700 | 626.50 | 1.7549 | 38200 | 1233.50 | 3.2291 | 739.00 | 1.9346 |
-| 35800 | 1101.50 | 3.0768 | 631.00 | 1.7626 | 38300 | 1239.00 | 3.2350 | 743.50 | 1.9413 |
+| 24000 | 440.50 | 1.8354 | 66.50 | 0.2771 | 26500 | 565.50 | 2.1340 | 145.50 | 0.5491 |
+| 24100 | 445.50 | 1.8486 | 69.50 | 0.2884 | 26600 | 570.50 | 2.1447 | 149.00 | 0.5602 |
+| 24200 | 450.50 | 1.8616 | 72.50 | 0.2996 | 26700 | 575.50 | 2.1554 | 152.50 | 0.5712 |
+| 24300 | 455.50 | 1.8745 | 75.50 | 0.3107 | 26800 | 580.50 | 2.1660 | 156.00 | 0.5821 |
+| 24400 | 460.50 | 1.8873 | 78.50 | 0.3217 | 26900 | 585.50 | 2.1766 | 159.50 | 0.5929 |
+| 24500 | 465.50 | 1.9000 | 81.50 | 0.3327 |
+| 24600 | 470.50 | 1.9126 | 84.50 | 0.3435 | 27000 | 590.50 | 2.1870 | 163.00 | 0.6037 |
+| 24700 | 475.50 | 1.9251 | 87.50 | 0.3543 | 27100 | 595.50 | 2.1974 | 166.50 | 0.6144 |
+| 24800 | 480.50 | 1.9375 | 90.50 | 0.3649 | 27200 | 600.50 | 2.2077 | 170.00 | 0.6250 |
+| 24900 | 485.50 | 1.9498 | 93.50 | 0.3755 | 27300 | 605.50 | 2.2180 | 173.50 | 0.6355 |
+| 27400 | 610.50 | 2.2281 | 177.00 | 0.6460 |
+| 25000 | 490.50 | 1.9620 | 96.50 | 0.3860 | 27500 | 615.50 | 2.2382 | 180.50 | 0.6564 |
+| 25100 | 495.50 | 1.9741 | 99.50 | 0.3964 | 27600 | 620.50 | 2.2482 | 184.00 | 0.6667 |
+| 25200 | 500.50 | 1.9861 | 102.50 | 0.4068 | 27700 | 625.50 | 2.2581 | 187.50 | 0.6769 |
+| 25300 | 505.50 | 1.9980 | 105.50 | 0.4170 | 27800 | 630.50 | 2.2680 | 191.00 | 0.6871 |
+| 25400 | 510.50 | 2.0098 | 108.50 | 0.4272 | 27900 | 635.50 | 2.2778 | 194.50 | 0.6971 |
+| 25500 | 515.50 | 2.0216 | 111.50 | 0.4373 |
+| 25600 | 520.50 | 2.0332 | 114.50 | 0.4473 | 28000 | 640.50 | 2.2875 | 198.00 | 0.7071 |
+| 25700 | 525.50 | 2.0448 | 117.50 | 0.4572 | 28100 | 645.50 | 2.2972 | 201.50 | 0.7171 |
+| 25800 | 530.50 | 2.0562 | 121.00 | 0.4690 | 28200 | 650.50 | 2.3067 | 205.00 | 0.7270 |
+| 25900 | 535.50 | 2.0676 | 124.50 | 0.4807 | 28300 | 655.50 | 2.3163 | 208.50 | 0.7368 |
+| 28400 | 660.50 | 2.3257 | 212.00 | 0.7465 |
+| 26000 | 540.50 | 2.0789 | 128.00 | 0.4923 | 28500 | 665.50 | 2.3351 | 215.50 | 0.7561 |
+| 26100 | 545.50 | 2.0900 | 131.50 | 0.5038 | 28600 | 670.50 | 2.3444 | 219.00 | 0.7657 |
+| 26200 | 550.50 | 2.1012 | 135.00 | 0.5153 | 28700 | 675.50 | 2.3537 | 222.50 | 0.7753 |
+| 26300 | 555.50 | 2.1122 | 138.50 | 0.5266 | 28800 | 680.50 | 2.3629 | 226.00 | 0.7847 |
 
 127
 
-| 35900 | 1107.00 | 3.0836 | 635.50 | 1.7702 | 38400 | 1244.50 | 3.2409 | 748.00 | 1.9479 |
+| 26400 | 560.50 | 2.1231 | 142.00 | 0.5379 | 28900 | 685.50 | 2.3720 | 229.50 | 0.7941 |
 |---|---|---|---|---|---|---|---|---|---|
 
 128
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 38500 | 1250.00 | 3.2468 | 752.50 | 1.9545 | 41000 | 1387.50 | 3.3841 | 875.00 | 2.1341 |
-| 38600 | 1255.50 | 3.2526 | 757.00 | 1.9611 | 41100 | 1393.00 | 3.3893 | 880.00 | 2.1411 |
-| 38700 | 1261.00 | 3.2584 | 761.50 | 1.9677 | 41200 | 1398.50 | 3.3944 | 885.00 | 2.1481 |
-| 38800 | 1266.50 | 3.2642 | 766.00 | 1.9742 | 41300 | 1404.00 | 3.3995 | 890.00 | 2.1550 |
-| 38900 | 1272.00 | 3.2699 | 770.50 | 1.9807 | 41400 | 1409.50 | 3.4046 | 895.00 | 2.1618 |
-| 41500 | 1415.00 | 3.4096 | 900.00 | 2.1687 |
-| 39000 | 1277.50 | 3.2756 | 775.00 | 1.9872 | 41600 | 1420.50 | 3.4147 | 905.00 | 2.1755 |
-| 39100 | 1283.00 | 3.2813 | 780.00 | 1.9949 | 41700 | 1426.00 | 3.4197 | 910.00 | 2.1823 |
-| 39200 | 1288.50 | 3.2870 | 785.00 | 2.0026 | 41800 | 1431.50 | 3.4246 | 915.00 | 2.1890 |
-| 39300 | 1294.00 | 3.2926 | 790.00 | 2.0102 | 41900 | 1437.00 | 3.4296 | 920.00 | 2.1957 |
-| 39400 | 1299.50 | 3.2982 | 795.00 | 2.0178 |
-| 39500 | 1305.00 | 3.3038 | 800.00 | 2.0253 | 42000 | 1442.50 | 3.4345 | 925.00 | 2.2024 |
-| 39600 | 1310.50 | 3.3093 | 805.00 | 2.0328 | 42100 | 1448.00 | 3.4394 | 930.00 | 2.2090 |
-| 39700 | 1316.00 | 3.3149 | 810.00 | 2.0403 | 42200 | 1453.50 | 3.4443 | 935.00 | 2.2156 |
-| 39800 | 1321.50 | 3.3204 | 815.00 | 2.0477 | 42300 | 1459.00 | 3.4492 | 940.00 | 2.2222 |
-| 39900 | 1327.00 | 3.3258 | 820.00 | 2.0551 | 42400 | 1464.50 | 3.4540 | 945.00 | 2.2288 |
-| 42500 | 1470.00 | 3.4588 | 950.00 | 2.2353 |
-| 40000 | 1332.50 | 3.3313 | 825.00 | 2.0625 | 42600 | 1475.50 | 3.4636 | 955.00 | 2.2418 |
-| 40100 | 1338.00 | 3.3367 | 830.00 | 2.0698 | 42700 | 1481.00 | 3.4684 | 960.00 | 2.2482 |
-| 40200 | 1343.50 | 3.3420 | 835.00 | 2.0771 | 42800 | 1486.50 | 3.4731 | 965.00 | 2.2547 |
-| 40300 | 1349.00 | 3.3474 | 840.00 | 2.0844 | 42900 | 1492.00 | 3.4779 | 970.00 | 2.2611 |
-| 40400 | 1354.50 | 3.3527 | 845.00 | 2.0916 |
-| 40500 | 1360.00 | 3.3580 | 850.00 | 2.0988 | 43000 | 1497.50 | 3.4826 | 975.00 | 2.2674 |
-| 40600 | 1365.50 | 3.3633 | 855.00 | 2.1059 | 43100 | 1503.00 | 3.4872 | 980.00 | 2.2738 |
-| 40700 | 1371.00 | 3.3686 | 860.00 | 2.1130 | 43200 | 1508.50 | 3.4919 | 985.00 | 2.2801 |
-| 40800 | 1376.50 | 3.3738 | 865.00 | 2.1201 | 43300 | 1514.00 | 3.4965 | 990.00 | 2.2864 |
-| 40900 | 1382.00 | 3.3790 | 870.00 | 2.1271 | 43400 | 1519.50 | 3.5012 | 995.00 | 2.2926 |
+| 29000 | 690.50 | 2.3810 | 233.00 | 0.8035 | 31500 | 815.50 | 2.5889 | 345.50 | 1.0968 |
+| 29100 | 695.50 | 2.3900 | 237.50 | 0.8162 | 31600 | 820.50 | 2.5965 | 350.00 | 1.1076 |
+| 29200 | 700.50 | 2.3990 | 242.00 | 0.8288 | 31700 | 825.50 | 2.6041 | 354.50 | 1.1183 |
+| 29300 | 705.50 | 2.4079 | 246.50 | 0.8413 | 31800 | 830.50 | 2.6116 | 359.00 | 1.1289 |
+| 29400 | 710.50 | 2.4167 | 251.00 | 0.8537 | 31900 | 835.50 | 2.6191 | 363.50 | 1.1395 |
+| 29500 | 715.50 | 2.4254 | 255.50 | 0.8661 |
+| 29600 | 720.50 | 2.4341 | 260.00 | 0.8784 | 32000 | 840.50 | 2.6266 | 368.00 | 1.1500 |
+| 29700 | 725.50 | 2.4428 | 264.50 | 0.8906 | 32100 | 845.50 | 2.6340 | 372.50 | 1.1604 |
+| 29800 | 730.50 | 2.4513 | 269.00 | 0.9027 | 32200 | 850.50 | 2.6413 | 377.00 | 1.1708 |
+| 29900 | 735.50 | 2.4599 | 273.50 | 0.9147 | 32300 | 855.50 | 2.6486 | 381.50 | 1.1811 |
+| 32400 | 860.50 | 2.6559 | 386.00 | 1.1914 |
+| 30000 | 740.50 | 2.4683 | 278.00 | 0.9267 | 32500 | 865.50 | 2.6631 | 390.50 | 1.2015 |
+| 30100 | 745.50 | 2.4767 | 282.50 | 0.9385 | 32600 | 870.50 | 2.6703 | 395.00 | 1.2117 |
+| 30200 | 750.50 | 2.4851 | 287.00 | 0.9503 | 32700 | 875.50 | 2.6774 | 399.50 | 1.2217 |
+| 30300 | 755.50 | 2.4934 | 291.50 | 0.9621 | 32800 | 880.50 | 2.6845 | 404.00 | 1.2317 |
+| 30400 | 760.50 | 2.5016 | 296.00 | 0.9737 | 32900 | 885.50 | 2.6915 | 408.50 | 1.2416 |
+| 30500 | 765.50 | 2.5098 | 300.50 | 0.9853 |
+| 30600 | 770.50 | 2.5180 | 305.00 | 0.9967 | 33000 | 890.50 | 2.6985 | 413.00 | 1.2515 |
+| 30700 | 775.50 | 2.5261 | 309.50 | 1.0081 | 33100 | 895.50 | 2.7054 | 417.50 | 1.2613 |
+| 30800 | 780.50 | 2.5341 | 314.00 | 1.0195 | 33200 | 900.50 | 2.7124 | 422.00 | 1.2711 |
+| 30900 | 785.50 | 2.5421 | 318.50 | 1.0307 | 33300 | 905.50 | 2.7192 | 426.50 | 1.2808 |
+| 33400 | 910.50 | 2.7261 | 431.00 | 1.2904 |
+| 31000 | 790.50 | 2.5500 | 323.00 | 1.0419 | 33500 | 915.50 | 2.7328 | 435.50 | 1.3000 |
+| 31100 | 795.50 | 2.5579 | 327.50 | 1.0531 | 33600 | 920.50 | 2.7396 | 440.00 | 1.3095 |
+| 31200 | 800.50 | 2.5657 | 332.00 | 1.0641 | 33700 | 925.50 | 2.7463 | 444.50 | 1.3190 |
+| 31300 | 805.50 | 2.5735 | 336.50 | 1.0751 | 33800 | 930.50 | 2.7530 | 449.00 | 1.3284 |
+| 31400 | 810.50 | 2.5812 | 341.00 | 1.0860 | 33900 | 935.50 | 2.7596 | 453.50 | 1.3378 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 43500 | 1525.00 | 3.5057 | 1000.00 | 2.2989 | 46000 | 1662.50 | 3.6141 | 1125.00 | 2.4457 |
-| 43600 | 1530.50 | 3.5103 | 1005.00 | 2.3050 | 46100 | 1668.00 | 3.6182 | 1130.00 | 2.4512 |
-| 43700 | 1536.00 | 3.5149 | 1010.00 | 2.3112 | 46200 | 1673.50 | 3.6223 | 1135.00 | 2.4567 |
-| 43800 | 1541.50 | 3.5194 | 1015.00 | 2.3174 | 46300 | 1679.00 | 3.6263 | 1140.00 | 2.4622 |
-| 43900 | 1547.00 | 3.5239 | 1020.00 | 2.3235 | 46400 | 1684.50 | 3.6304 | 1145.00 | 2.4677 |
-| 46500 | 1690.00 | 3.6344 | 1150.00 | 2.4731 |
-| 44000 | 1552.50 | 3.5284 | 1025.00 | 2.3295 | 46600 | 1695.50 | 3.6384 | 1155.00 | 2.4785 |
-| 44100 | 1558.00 | 3.5329 | 1030.00 | 2.3356 | 46700 | 1701.00 | 3.6424 | 1160.00 | 2.4839 |
-| 44200 | 1563.50 | 3.5373 | 1035.00 | 2.3416 | 46800 | 1706.50 | 3.6464 | 1165.00 | 2.4893 |
-| 44300 | 1569.00 | 3.5418 | 1040.00 | 2.3476 | 46900 | 1712.00 | 3.6503 | 1170.00 | 2.4947 |
-| 44400 | 1574.50 | 3.5462 | 1045.00 | 2.3536 |
-| 44500 | 1580.00 | 3.5506 | 1050.00 | 2.3596 | 47000 | 1717.50 | 3.6543 | 1175.00 | 2.5000 |
-| 44600 | 1585.50 | 3.5549 | 1055.00 | 2.3655 | 47100 | 1723.00 | 3.6582 | 1180.00 | 2.5053 |
-| 44700 | 1591.00 | 3.5593 | 1060.00 | 2.3714 | 47200 | 1728.50 | 3.6621 | 1185.00 | 2.5106 |
-| 44800 | 1596.50 | 3.5636 | 1065.00 | 2.3772 | 47300 | 1734.00 | 3.6660 | 1190.00 | 2.5159 |
-| 44900 | 1602.00 | 3.5679 | 1070.00 | 2.3831 | 47400 | 1739.50 | 3.6698 | 1195.00 | 2.5211 |
-| 47500 | 1745.00 | 3.6737 | 1200.00 | 2.5263 |
-| 45000 | 1607.50 | 3.5722 | 1075.00 | 2.3889 | 47600 | 1750.50 | 3.6775 | 1205.00 | 2.5315 |
-| 45100 | 1613.00 | 3.5765 | 1080.00 | 2.3947 | 47700 | 1756.00 | 3.6813 | 1210.00 | 2.5367 |
-| 45200 | 1618.50 | 3.5808 | 1085.00 | 2.4004 | 47800 | 1761.50 | 3.6851 | 1215.00 | 2.5418 |
-| 45300 | 1624.00 | 3.5850 | 1090.00 | 2.4062 | 47900 | 1767.00 | 3.6889 | 1220.00 | 2.5470 |
-| 45400 | 1629.50 | 3.5892 | 1095.00 | 2.4119 |
-| 45500 | 1635.00 | 3.5934 | 1100.00 | 2.4176 | 48000 | 1772.50 | 3.6927 | 1225.00 | 2.5521 |
-| 45600 | 1640.50 | 3.5976 | 1105.00 | 2.4232 | 48100 | 1778.00 | 3.6965 | 1230.00 | 2.5572 |
-| 45700 | 1646.00 | 3.6018 | 1110.00 | 2.4289 | 48200 | 1783.50 | 3.7002 | 1235.00 | 2.5622 |
-| 45800 | 1651.50 | 3.6059 | 1115.00 | 2.4345 | 48300 | 1789.00 | 3.7039 | 1240.00 | 2.5673 |
+| 34000 | 940.50 | 2.7662 | 458.00 | 1.3471 | 36500 | 1065.50 | 2.9192 | 570.50 | 1.5630 |
+| 34100 | 945.50 | 2.7727 | 462.50 | 1.3563 | 36600 | 1070.50 | 2.9249 | 575.00 | 1.5710 |
+| 34200 | 950.50 | 2.7792 | 467.00 | 1.3655 | 36700 | 1075.50 | 2.9305 | 579.50 | 1.5790 |
+| 34300 | 955.50 | 2.7857 | 471.50 | 1.3746 | 36800 | 1080.50 | 2.9361 | 584.00 | 1.5870 |
+| 34400 | 960.50 | 2.7922 | 476.00 | 1.3837 | 36900 | 1085.50 | 2.9417 | 588.50 | 1.5949 |
+| 34500 | 965.50 | 2.7986 | 480.50 | 1.3928 |
+| 34600 | 970.50 | 2.8049 | 485.00 | 1.4017 | 37000 | 1090.50 | 2.9473 | 593.00 | 1.6027 |
+| 34700 | 975.50 | 2.8112 | 489.50 | 1.4107 | 37100 | 1095.50 | 2.9528 | 597.50 | 1.6105 |
+| 34800 | 980.50 | 2.8175 | 494.00 | 1.4195 | 37200 | 1100.50 | 2.9583 | 602.00 | 1.6183 |
+| 34900 | 985.50 | 2.8238 | 498.50 | 1.4284 | 37300 | 1105.50 | 2.9638 | 606.50 | 1.6260 |
+| 37400 | 1110.50 | 2.9693 | 611.00 | 1.6337 |
+| 35000 | 990.50 | 2.8300 | 503.00 | 1.4371 | 37500 | 1115.50 | 2.9747 | 615.50 | 1.6413 |
+| 35100 | 995.50 | 2.8362 | 507.50 | 1.4459 | 37600 | 1120.50 | 2.9801 | 620.00 | 1.6489 |
+| 35200 | 1000.50 | 2.8423 | 512.00 | 1.4546 | 37700 | 1125.50 | 2.9854 | 624.50 | 1.6565 |
+| 35300 | 1005.50 | 2.8484 | 516.50 | 1.4632 | 37800 | 1130.50 | 2.9907 | 629.00 | 1.6640 |
+| 35400 | 1010.50 | 2.8545 | 521.00 | 1.4718 | 37900 | 1135.50 | 2.9960 | 633.50 | 1.6715 |
+| 35500 | 1015.50 | 2.8606 | 525.50 | 1.4803 |
+| 35600 | 1020.50 | 2.8666 | 530.00 | 1.4888 | 38000 | 1140.50 | 3.0013 | 638.00 | 1.6790 |
+| 35700 | 1025.50 | 2.8726 | 534.50 | 1.4972 | 38100 | 1145.50 | 3.0066 | 642.50 | 1.6864 |
+| 35800 | 1030.50 | 2.8785 | 539.00 | 1.5056 | 38200 | 1150.50 | 3.0118 | 647.00 | 1.6937 |
+| 35900 | 1035.50 | 2.8844 | 543.50 | 1.5139 | 38300 | 1155.50 | 3.0170 | 651.50 | 1.7010 |
+| 38400 | 1160.50 | 3.0221 | 656.00 | 1.7083 |
+| 36000 | 1040.50 | 2.8903 | 548.00 | 1.5222 | 38500 | 1165.50 | 3.0273 | 660.50 | 1.7156 |
+| 36100 | 1045.50 | 2.8961 | 552.50 | 1.5305 | 38600 | 1170.50 | 3.0324 | 665.00 | 1.7228 |
+| 36200 | 1050.50 | 2.9019 | 557.00 | 1.5387 | 38700 | 1175.50 | 3.0375 | 669.50 | 1.7300 |
+| 36300 | 1055.50 | 2.9077 | 561.50 | 1.5468 | 38800 | 1180.50 | 3.0425 | 674.00 | 1.7371 |
 
 129
 
-| 45900 | 1657.00 | 3.6100 | 1120.00 | 2.4401 | 48400 | 1794.50 | 3.7076 | 1245.00 | 2.5723 |
+| 36400 | 1060.50 | 2.9135 | 566.00 | 1.5550 | 38900 | 1185.50 | 3.0476 | 678.50 | 1.7442 |
 |---|---|---|---|---|---|---|---|---|---|
 
 130
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 48500 | 1800.00 | 3.7113 | 1250.00 | 2.5773 | 51000 | 1937.50 | 3.7990 | 1375.00 | 2.6961 |
-| 48600 | 1805.50 | 3.7150 | 1255.00 | 2.5823 | 51100 | 1943.00 | 3.8023 | 1380.00 | 2.7006 |
-| 48700 | 1811.00 | 3.7187 | 1260.00 | 2.5873 | 51200 | 1948.50 | 3.8057 | 1385.00 | 2.7051 |
-| 48800 | 1816.50 | 3.7223 | 1265.00 | 2.5922 | 51300 | 1954.00 | 3.8090 | 1390.00 | 2.7096 |
-| 48900 | 1822.00 | 3.7260 | 1270.00 | 2.5971 | 51400 | 1959.50 | 3.8123 | 1395.00 | 2.7140 |
-| 51500 | 1965.00 | 3.8155 | 1400.00 | 2.7184 |
-| 49000 | 1827.50 | 3.7296 | 1275.00 | 2.6020 | 51600 | 1970.50 | 3.8188 | 1405.00 | 2.7229 |
-| 49100 | 1833.00 | 3.7332 | 1280.00 | 2.6069 | 51700 | 1976.00 | 3.8221 | 1410.00 | 2.7273 |
-| 49200 | 1838.50 | 3.7368 | 1285.00 | 2.6118 | 51800 | 1981.50 | 3.8253 | 1415.00 | 2.7317 |
-| 49300 | 1844.00 | 3.7404 | 1290.00 | 2.6166 | 51900 | 1987.00 | 3.8285 | 1420.00 | 2.7360 |
-| 49400 | 1849.50 | 3.7439 | 1295.00 | 2.6215 |
-| 49500 | 1855.00 | 3.7475 | 1300.00 | 2.6263 | 52000 | 1992.50 | 3.8317 | 1425.00 | 2.7404 |
-| 49600 | 1860.50 | 3.7510 | 1305.00 | 2.6310 | 52100 | 1998.00 | 3.8349 | 1430.00 | 2.7447 |
-| 49700 | 1866.00 | 3.7545 | 1310.00 | 2.6358 | 52200 | 2003.50 | 3.8381 | 1435.00 | 2.7490 |
-| 49800 | 1871.50 | 3.7580 | 1315.00 | 2.6406 | 52300 | 2009.00 | 3.8413 | 1440.00 | 2.7533 |
-| 49900 | 1877.00 | 3.7615 | 1320.00 | 2.6453 | 52400 | 2014.50 | 3.8445 | 1445.00 | 2.7576 |
-| 52500 | 2020.00 | 3.8476 | 1450.00 | 2.7619 |
-| 50000 | 1882.50 | 3.7650 | 1325.00 | 2.6500 | 52600 | 2026.00 | 3.8517 | 1455.00 | 2.7662 |
-| 50100 | 1888.00 | 3.7685 | 1330.00 | 2.6547 | 52700 | 2032.00 | 3.8558 | 1460.00 | 2.7704 |
-| 50200 | 1893.50 | 3.7719 | 1335.00 | 2.6594 | 52800 | 2038.00 | 3.8598 | 1465.00 | 2.7746 |
-| 50300 | 1899.00 | 3.7753 | 1340.00 | 2.6640 | 52900 | 2044.00 | 3.8639 | 1470.00 | 2.7788 |
-| 50400 | 1904.50 | 3.7788 | 1345.00 | 2.6687 |
-| 50500 | 1910.00 | 3.7822 | 1350.00 | 2.6733 | 53000 | 2050.00 | 3.8679 | 1475.00 | 2.7830 |
-| 50600 | 1915.50 | 3.7856 | 1355.00 | 2.6779 | 53100 | 2056.00 | 3.8719 | 1480.00 | 2.7872 |
-| 50700 | 1921.00 | 3.7890 | 1360.00 | 2.6824 | 53200 | 2062.00 | 3.8759 | 1485.00 | 2.7914 |
-| 50800 | 1926.50 | 3.7923 | 1365.00 | 2.6870 | 53300 | 2068.00 | 3.8799 | 1490.00 | 2.7955 |
-| 50900 | 1932.00 | 3.7957 | 1370.00 | 2.6916 | 53400 | 2074.00 | 3.8839 | 1495.00 | 2.7996 |
+| 39000 | 1190.50 | 3.0526 | 683.00 | 1.7513 | 41500 | 1315.50 | 3.1699 | 795.50 | 1.9169 |
+| 39100 | 1195.50 | 3.0575 | 687.50 | 1.7583 | 41600 | 1320.50 | 3.1743 | 800.00 | 1.9231 |
+| 39200 | 1200.50 | 3.0625 | 692.00 | 1.7653 | 41700 | 1325.50 | 3.1787 | 804.50 | 1.9293 |
+| 39300 | 1205.50 | 3.0674 | 696.50 | 1.7723 | 41800 | 1330.50 | 3.1830 | 809.00 | 1.9354 |
+| 39400 | 1210.50 | 3.0723 | 701.00 | 1.7792 | 41900 | 1335.50 | 3.1874 | 813.50 | 1.9415 |
+| 39500 | 1215.50 | 3.0772 | 705.50 | 1.7861 |
+| 39600 | 1220.50 | 3.0821 | 710.00 | 1.7929 | 42000 | 1340.50 | 3.1917 | 818.00 | 1.9476 |
+| 39700 | 1225.50 | 3.0869 | 714.50 | 1.7998 | 42100 | 1345.50 | 3.1960 | 822.50 | 1.9537 |
+| 39800 | 1230.50 | 3.0917 | 719.00 | 1.8065 | 42200 | 1350.50 | 3.2002 | 827.00 | 1.9597 |
+| 39900 | 1235.50 | 3.0965 | 723.50 | 1.8133 | 42300 | 1355.50 | 3.2045 | 831.50 | 1.9657 |
+| 42400 | 1360.50 | 3.2087 | 836.00 | 1.9717 |
+| 40000 | 1240.50 | 3.1013 | 728.00 | 1.8200 | 42500 | 1365.50 | 3.2129 | 840.50 | 1.9777 |
+| 40100 | 1245.50 | 3.1060 | 732.50 | 1.8267 | 42600 | 1370.50 | 3.2171 | 845.00 | 1.9836 |
+| 40200 | 1250.50 | 3.1107 | 737.00 | 1.8333 | 42700 | 1375.50 | 3.2213 | 849.50 | 1.9895 |
+| 40300 | 1255.50 | 3.1154 | 741.50 | 1.8400 | 42800 | 1380.50 | 3.2255 | 854.00 | 1.9953 |
+| 40400 | 1260.50 | 3.1201 | 746.00 | 1.8465 | 42900 | 1385.50 | 3.2296 | 858.50 | 2.0012 |
+| 40500 | 1265.50 | 3.1247 | 750.50 | 1.8531 |
+| 40600 | 1270.50 | 3.1293 | 755.00 | 1.8596 | 43000 | 1390.50 | 3.2337 | 863.00 | 2.0070 |
+| 40700 | 1275.50 | 3.1339 | 759.50 | 1.8661 | 43100 | 1395.50 | 3.2378 | 867.50 | 2.0128 |
+| 40800 | 1280.50 | 3.1385 | 764.00 | 1.8726 | 43200 | 1400.50 | 3.2419 | 872.00 | 2.0185 |
+| 40900 | 1285.50 | 3.1430 | 768.50 | 1.8790 | 43300 | 1405.50 | 3.2460 | 876.50 | 2.0243 |
+| 43400 | 1410.50 | 3.2500 | 881.00 | 2.0300 |
+| 41000 | 1290.50 | 3.1476 | 773.00 | 1.8854 | 43500 | 1415.50 | 3.2540 | 885.50 | 2.0356 |
+| 41100 | 1295.50 | 3.1521 | 777.50 | 1.8917 | 43600 | 1420.50 | 3.2580 | 890.00 | 2.0413 |
+| 41200 | 1300.50 | 3.1566 | 782.00 | 1.8981 | 43700 | 1425.50 | 3.2620 | 894.50 | 2.0469 |
+| 41300 | 1305.50 | 3.1610 | 786.50 | 1.9044 | 43800 | 1430.50 | 3.2660 | 899.00 | 2.0525 |
+| 41400 | 1310.50 | 3.1655 | 791.00 | 1.9106 | 43900 | 1435.50 | 3.2699 | 903.50 | 2.0581 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 53500 | 2080.00 | 3.8879 | 1500.00 | 2.8037 | 56000 | 2230.00 | 3.9821 | 1625.00 | 2.9018 |
-| 53600 | 2086.00 | 3.8918 | 1505.00 | 2.8078 | 56100 | 2236.00 | 3.9857 | 1630.00 | 2.9055 |
-| 53700 | 2092.00 | 3.8957 | 1510.00 | 2.8119 | 56200 | 2242.00 | 3.9893 | 1635.00 | 2.9093 |
-| 53800 | 2098.00 | 3.8996 | 1515.00 | 2.8160 | 56300 | 2248.00 | 3.9929 | 1640.00 | 2.9130 |
-| 53900 | 2104.00 | 3.9035 | 1520.00 | 2.8200 | 56400 | 2254.00 | 3.9965 | 1645.00 | 2.9167 |
-| 56500 | 2260.00 | 4.0000 | 1650.00 | 2.9204 |
-| 54000 | 2110.00 | 3.9074 | 1525.00 | 2.8241 | 56600 | 2266.00 | 4.0035 | 1655.00 | 2.9240 |
-| 54100 | 2116.00 | 3.9113 | 1530.00 | 2.8281 | 56700 | 2272.00 | 4.0071 | 1660.00 | 2.9277 |
-| 54200 | 2122.00 | 3.9151 | 1535.00 | 2.8321 | 56800 | 2278.00 | 4.0106 | 1665.00 | 2.9313 |
-| 54300 | 2128.00 | 3.9190 | 1540.00 | 2.8361 | 56900 | 2284.00 | 4.0141 | 1670.00 | 2.9350 |
-| 54400 | 2134.00 | 3.9228 | 1545.00 | 2.8401 |
-| 54500 | 2140.00 | 3.9266 | 1550.00 | 2.8440 | 57000 | 2290.00 | 4.0175 | 1675.00 | 2.9386 |
-| 54600 | 2146.00 | 3.9304 | 1555.00 | 2.8480 | 57100 | 2296.00 | 4.0210 | 1680.00 | 2.9422 |
-| 54700 | 2152.00 | 3.9342 | 1560.00 | 2.8519 | 57200 | 2302.00 | 4.0245 | 1685.00 | 2.9458 |
-| 54800 | 2158.00 | 3.9380 | 1565.00 | 2.8558 | 57300 | 2308.00 | 4.0279 | 1690.00 | 2.9494 |
-| 54900 | 2164.00 | 3.9417 | 1570.00 | 2.8597 | 57400 | 2314.00 | 4.0314 | 1695.00 | 2.9530 |
-| 57500 | 2320.00 | 4.0348 | 1700.00 | 2.9565 |
-| 55000 | 2170.00 | 3.9455 | 1575.00 | 2.8636 | 57600 | 2326.00 | 4.0382 | 1705.00 | 2.9601 |
-| 55100 | 2176.00 | 3.9492 | 1580.00 | 2.8675 | 57700 | 2332.00 | 4.0416 | 1710.00 | 2.9636 |
-| 55200 | 2182.00 | 3.9529 | 1585.00 | 2.8714 | 57800 | 2338.00 | 4.0450 | 1715.00 | 2.9671 |
-| 55300 | 2188.00 | 3.9566 | 1590.00 | 2.8752 | 57900 | 2344.00 | 4.0484 | 1720.00 | 2.9706 |
-| 55400 | 2194.00 | 3.9603 | 1595.00 | 2.8791 |
-| 55500 | 2200.00 | 3.9640 | 1600.00 | 2.8829 | 58000 | 2350.00 | 4.0517 | 1725.00 | 2.9741 |
-| 55600 | 2206.00 | 3.9676 | 1605.00 | 2.8867 | 58100 | 2356.00 | 4.0551 | 1730.00 | 2.9776 |
-| 55700 | 2212.00 | 3.9713 | 1610.00 | 2.8905 | 58200 | 2362.00 | 4.0584 | 1735.00 | 2.9811 |
-| 55800 | 2218.00 | 3.9749 | 1615.00 | 2.8943 | 58300 | 2368.00 | 4.0617 | 1740.00 | 2.9846 |
+| 44000 | 1440.50 | 3.2739 | 908.00 | 2.0636 | 46500 | 1565.50 | 3.3667 | 1020.50 | 2.1946 |
+| 44100 | 1445.50 | 3.2778 | 912.50 | 2.0692 | 46600 | 1570.50 | 3.3702 | 1025.00 | 2.1996 |
+| 44200 | 1450.50 | 3.2817 | 917.00 | 2.0747 | 46700 | 1575.50 | 3.3737 | 1029.50 | 2.2045 |
+| 44300 | 1455.50 | 3.2856 | 921.50 | 2.0801 | 46800 | 1580.50 | 3.3771 | 1034.00 | 2.2094 |
+| 44400 | 1460.50 | 3.2894 | 926.00 | 2.0856 | 46900 | 1585.50 | 3.3806 | 1038.50 | 2.2143 |
+| 44500 | 1465.50 | 3.2933 | 930.50 | 2.0910 |
+| 44600 | 1470.50 | 3.2971 | 935.00 | 2.0964 | 47000 | 1590.50 | 3.3840 | 1043.00 | 2.2192 |
+| 44700 | 1475.50 | 3.3009 | 939.50 | 2.1018 | 47100 | 1595.50 | 3.3875 | 1047.50 | 2.2240 |
+| 44800 | 1480.50 | 3.3047 | 944.00 | 2.1071 | 47200 | 1600.50 | 3.3909 | 1052.00 | 2.2288 |
+| 44900 | 1485.50 | 3.3085 | 948.50 | 2.1125 | 47300 | 1605.50 | 3.3943 | 1056.50 | 2.2336 |
+| 47400 | 1610.50 | 3.3977 | 1061.00 | 2.2384 |
+| 45000 | 1490.50 | 3.3122 | 953.00 | 2.1178 | 47500 | 1615.50 | 3.4011 | 1065.50 | 2.2432 |
+| 45100 | 1495.50 | 3.3160 | 957.50 | 2.1231 | 47600 | 1620.50 | 3.4044 | 1070.00 | 2.2479 |
+| 45200 | 1500.50 | 3.3197 | 962.00 | 2.1283 | 47700 | 1625.50 | 3.4078 | 1074.50 | 2.2526 |
+| 45300 | 1505.50 | 3.3234 | 966.50 | 2.1336 | 47800 | 1630.50 | 3.4111 | 1079.00 | 2.2573 |
+| 45400 | 1510.50 | 3.3271 | 971.00 | 2.1388 | 47900 | 1635.50 | 3.4144 | 1083.50 | 2.2620 |
+| 45500 | 1515.50 | 3.3308 | 975.50 | 2.1440 |
+| 45600 | 1520.50 | 3.3344 | 980.00 | 2.1491 | 48000 | 1640.50 | 3.4177 | 1088.00 | 2.2667 |
+| 45700 | 1525.50 | 3.3381 | 984.50 | 2.1543 | 48100 | 1645.50 | 3.4210 | 1092.50 | 2.2713 |
+| 45800 | 1530.50 | 3.3417 | 989.00 | 2.1594 | 48200 | 1650.50 | 3.4243 | 1097.00 | 2.2759 |
+| 45900 | 1535.50 | 3.3453 | 993.50 | 2.1645 | 48300 | 1655.50 | 3.4275 | 1101.50 | 2.2805 |
+| 48400 | 1660.50 | 3.4308 | 1106.00 | 2.2851 |
+| 46000 | 1540.50 | 3.3489 | 998.00 | 2.1696 | 48500 | 1665.50 | 3.4340 | 1110.50 | 2.2897 |
+| 46100 | 1545.50 | 3.3525 | 1002.50 | 2.1746 | 48600 | 1670.50 | 3.4372 | 1115.00 | 2.2942 |
+| 46200 | 1550.50 | 3.3561 | 1007.00 | 2.1797 | 48700 | 1675.50 | 3.4405 | 1119.50 | 2.2988 |
+| 46300 | 1555.50 | 3.3596 | 1011.50 | 2.1847 | 48800 | 1680.50 | 3.4437 | 1124.00 | 2.3033 |
 
 131
 
-| 55900 | 2224.00 | 3.9785 | 1620.00 | 2.8980 | 58400 | 2374.00 | 4.0651 | 1745.00 | 2.9880 |
+| 46400 | 1560.50 | 3.3632 | 1016.00 | 2.1897 | 48900 | 1685.50 | 3.4468 | 1128.50 | 2.3078 |
 |---|---|---|---|---|---|---|---|---|---|
 
 132
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 58500 | 2380.00 | 4.0684 | 1750.00 | 2.9915 | 61000 | 2530.00 | 4.1475 | 1875.00 | 3.0738 |
-| 58600 | 2386.00 | 4.0717 | 1755.00 | 2.9949 | 61100 | 2536.00 | 4.1506 | 1880.00 | 3.0769 |
-| 58700 | 2392.00 | 4.0750 | 1760.00 | 2.9983 | 61200 | 2542.00 | 4.1536 | 1885.00 | 3.0801 |
-| 58800 | 2398.00 | 4.0782 | 1765.00 | 3.0017 | 61300 | 2548.00 | 4.1566 | 1890.00 | 3.0832 |
-| 58900 | 2404.00 | 4.0815 | 1770.00 | 3.0051 | 61400 | 2554.00 | 4.1596 | 1895.00 | 3.0863 |
-| 61500 | 2560.00 | 4.1626 | 1900.00 | 3.0894 |
-| 59000 | 2410.00 | 4.0847 | 1775.00 | 3.0085 | 61600 | 2566.00 | 4.1656 | 1905.00 | 3.0925 |
-| 59100 | 2416.00 | 4.0880 | 1780.00 | 3.0118 | 61700 | 2572.00 | 4.1686 | 1910.00 | 3.0956 |
-| 59200 | 2422.00 | 4.0912 | 1785.00 | 3.0152 | 61800 | 2578.00 | 4.1715 | 1915.00 | 3.0987 |
-| 59300 | 2428.00 | 4.0944 | 1790.00 | 3.0185 | 61900 | 2584.00 | 4.1745 | 1920.00 | 3.1018 |
-| 59400 | 2434.00 | 4.0976 | 1795.00 | 3.0219 |
-| 59500 | 2440.00 | 4.1008 | 1800.00 | 3.0252 | 62000 | 2590.00 | 4.1774 | 1925.00 | 3.1048 |
-| 59600 | 2446.00 | 4.1040 | 1805.00 | 3.0285 | 62100 | 2596.00 | 4.1804 | 1930.00 | 3.1079 |
-| 59700 | 2452.00 | 4.1072 | 1810.00 | 3.0318 | 62200 | 2602.00 | 4.1833 | 1935.00 | 3.1109 |
-| 59800 | 2458.00 | 4.1104 | 1815.00 | 3.0351 | 62300 | 2608.00 | 4.1862 | 1940.00 | 3.1140 |
-| 59900 | 2464.00 | 4.1135 | 1820.00 | 3.0384 | 62400 | 2614.00 | 4.1891 | 1945.00 | 3.1170 |
-| 62500 | 2620.00 | 4.1920 | 1950.00 | 3.1200 |
-| 60000 | 2470.00 | 4.1167 | 1825.00 | 3.0417 | 62600 | 2626.00 | 4.1949 | 1955.00 | 3.1230 |
-| 60100 | 2476.00 | 4.1198 | 1830.00 | 3.0449 | 62700 | 2632.00 | 4.1978 | 1960.00 | 3.1260 |
-| 60200 | 2482.00 | 4.1229 | 1835.00 | 3.0482 | 62800 | 2638.00 | 4.2006 | 1965.00 | 3.1290 |
-| 60300 | 2488.00 | 4.1260 | 1840.00 | 3.0514 | 62900 | 2644.00 | 4.2035 | 1970.00 | 3.1320 |
-| 60400 | 2494.00 | 4.1291 | 1845.00 | 3.0546 |
-| 60500 | 2500.00 | 4.1322 | 1850.00 | 3.0579 | 63000 | 2650.00 | 4.2063 | 1975.00 | 3.1349 |
-| 60600 | 2506.00 | 4.1353 | 1855.00 | 3.0611 | 63100 | 2656.00 | 4.2092 | 1980.00 | 3.1379 |
-| 60700 | 2512.00 | 4.1384 | 1860.00 | 3.0643 | 63200 | 2662.00 | 4.2120 | 1985.00 | 3.1408 |
-| 60800 | 2518.00 | 4.1414 | 1865.00 | 3.0674 | 63300 | 2668.00 | 4.2148 | 1990.00 | 3.1438 |
-| 60900 | 2524.00 | 4.1445 | 1870.00 | 3.0706 | 63400 | 2674.00 | 4.2177 | 1995.00 | 3.1467 |
+| 49000 | 1690.50 | 3.4500 | 1133.00 | 2.3122 | 51500 | 1815.50 | 3.5252 | 1245.50 | 2.4185 |
+| 49100 | 1695.50 | 3.4532 | 1137.50 | 2.3167 | 51600 | 1820.50 | 3.5281 | 1250.00 | 2.4225 |
+| 49200 | 1700.50 | 3.4563 | 1142.00 | 2.3211 | 51700 | 1825.50 | 3.5310 | 1254.50 | 2.4265 |
+| 49300 | 1705.50 | 3.4594 | 1146.50 | 2.3256 | 51800 | 1830.50 | 3.5338 | 1259.00 | 2.4305 |
+| 49400 | 1710.50 | 3.4626 | 1151.00 | 2.3300 | 51900 | 1835.50 | 3.5366 | 1263.50 | 2.4345 |
+| 49500 | 1715.50 | 3.4657 | 1155.50 | 2.3343 |
+| 49600 | 1720.50 | 3.4688 | 1160.00 | 2.3387 | 52000 | 1840.50 | 3.5394 | 1268.00 | 2.4385 |
+| 49700 | 1725.50 | 3.4718 | 1164.50 | 2.3431 | 52100 | 1845.50 | 3.5422 | 1272.50 | 2.4424 |
+| 49800 | 1730.50 | 3.4749 | 1169.00 | 2.3474 | 52200 | 1850.50 | 3.5450 | 1277.00 | 2.4464 |
+| 49900 | 1735.50 | 3.4780 | 1173.50 | 2.3517 | 52300 | 1855.50 | 3.5478 | 1281.50 | 2.4503 |
+| 52400 | 1860.50 | 3.5506 | 1286.00 | 2.4542 |
+| 50000 | 1740.50 | 3.4810 | 1178.00 | 2.3560 | 52500 | 1865.50 | 3.5533 | 1290.50 | 2.4581 |
+| 50100 | 1745.50 | 3.4840 | 1182.50 | 2.3603 | 52600 | 1870.50 | 3.5561 | 1295.00 | 2.4620 |
+| 50200 | 1750.50 | 3.4871 | 1187.00 | 2.3645 | 52700 | 1875.50 | 3.5588 | 1299.50 | 2.4658 |
+| 50300 | 1755.50 | 3.4901 | 1191.50 | 2.3688 | 52800 | 1880.50 | 3.5616 | 1304.00 | 2.4697 |
+| 50400 | 1760.50 | 3.4931 | 1196.00 | 2.3730 | 52900 | 1885.50 | 3.5643 | 1308.50 | 2.4735 |
+| 50500 | 1765.50 | 3.4960 | 1200.50 | 2.3772 |
+| 50600 | 1770.50 | 3.4990 | 1205.00 | 2.3814 | 53000 | 1890.50 | 3.5670 | 1313.00 | 2.4774 |
+| 50700 | 1775.50 | 3.5020 | 1209.50 | 2.3856 | 53100 | 1895.50 | 3.5697 | 1317.50 | 2.4812 |
+| 50800 | 1780.50 | 3.5049 | 1214.00 | 2.3898 | 53200 | 1900.50 | 3.5724 | 1322.00 | 2.4850 |
+| 50900 | 1785.50 | 3.5079 | 1218.50 | 2.3939 | 53300 | 1905.50 | 3.5751 | 1326.50 | 2.4887 |
+| 53400 | 1910.50 | 3.5777 | 1331.00 | 2.4925 |
+| 51000 | 1790.50 | 3.5108 | 1223.00 | 2.3980 | 53500 | 1915.50 | 3.5804 | 1335.50 | 2.4963 |
+| 51100 | 1795.50 | 3.5137 | 1227.50 | 2.4022 | 53600 | 1920.50 | 3.5830 | 1340.00 | 2.5000 |
+| 51200 | 1800.50 | 3.5166 | 1232.00 | 2.4063 | 53700 | 1925.50 | 3.5857 | 1344.50 | 2.5037 |
+| 51300 | 1805.50 | 3.5195 | 1236.50 | 2.4103 | 53800 | 1930.50 | 3.5883 | 1349.00 | 2.5074 |
+| 51400 | 1810.50 | 3.5224 | 1241.00 | 2.4144 | 53900 | 1935.50 | 3.5909 | 1353.50 | 2.5111 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 63500 | 2680.00 | 4.2205 | 2000.00 | 3.1496 | 66000 | 2830.00 | 4.2879 | 2130.00 | 3.2273 |
-| 63600 | 2686.00 | 4.2233 | 2005.00 | 3.1525 | 66100 | 2836.00 | 4.2905 | 2135.50 | 3.2307 |
-| 63700 | 2692.00 | 4.2261 | 2010.00 | 3.1554 | 66200 | 2842.00 | 4.2931 | 2141.00 | 3.2341 |
-| 63800 | 2698.00 | 4.2288 | 2015.00 | 3.1583 | 66300 | 2848.00 | 4.2956 | 2146.50 | 3.2376 |
-| 63900 | 2704.00 | 4.2316 | 2020.00 | 3.1612 | 66400 | 2854.00 | 4.2982 | 2152.00 | 3.2410 |
-| 66500 | 2860.00 | 4.3008 | 2157.50 | 3.2444 |
-| 64000 | 2710.00 | 4.2344 | 2025.00 | 3.1641 | 66600 | 2866.00 | 4.3033 | 2163.00 | 3.2477 |
-| 64100 | 2716.00 | 4.2371 | 2030.00 | 3.1669 | 66700 | 2872.00 | 4.3058 | 2168.50 | 3.2511 |
-| 64200 | 2722.00 | 4.2399 | 2035.00 | 3.1698 | 66800 | 2878.00 | 4.3084 | 2174.00 | 3.2545 |
-| 64300 | 2728.00 | 4.2426 | 2040.00 | 3.1726 | 66900 | 2884.00 | 4.3109 | 2179.50 | 3.2578 |
-| 64400 | 2734.00 | 4.2453 | 2045.00 | 3.1755 |
-| 64500 | 2740.00 | 4.2481 | 2050.00 | 3.1783 | 67000 | 2890.00 | 4.3134 | 2185.00 | 3.2612 |
-| 64600 | 2746.00 | 4.2508 | 2055.00 | 3.1811 | 67100 | 2896.00 | 4.3159 | 2190.50 | 3.2645 |
-| 64700 | 2752.00 | 4.2535 | 2060.00 | 3.1839 | 67200 | 2902.00 | 4.3185 | 2196.00 | 3.2679 |
-| 64800 | 2758.00 | 4.2562 | 2065.00 | 3.1867 | 67300 | 2908.00 | 4.3210 | 2201.50 | 3.2712 |
-| 64900 | 2764.00 | 4.2589 | 2070.00 | 3.1895 | 67400 | 2914.00 | 4.3234 | 2207.00 | 3.2745 |
-| 67500 | 2920.00 | 4.3259 | 2212.50 | 3.2778 |
-| 65000 | 2770.00 | 4.2615 | 2075.00 | 3.1923 | 67600 | 2926.00 | 4.3284 | 2218.00 | 3.2811 |
-| 65100 | 2776.00 | 4.2642 | 2080.50 | 3.1959 | 67700 | 2932.00 | 4.3309 | 2223.50 | 3.2843 |
-| 65200 | 2782.00 | 4.2669 | 2086.00 | 3.1994 | 67800 | 2938.00 | 4.3333 | 2229.00 | 3.2876 |
-| 65300 | 2788.00 | 4.2695 | 2091.50 | 3.2029 | 67900 | 2944.00 | 4.3358 | 2234.50 | 3.2909 |
-| 65400 | 2794.00 | 4.2722 | 2097.00 | 3.2064 |
-| 65500 | 2800.00 | 4.2748 | 2102.50 | 3.2099 | 68000 | 2950.00 | 4.3382 | 2240.00 | 3.2941 |
-| 65600 | 2806.00 | 4.2774 | 2108.00 | 3.2134 | 68100 | 2956.00 | 4.3407 | 2245.50 | 3.2974 |
-| 65700 | 2812.00 | 4.2801 | 2113.50 | 3.2169 | 68200 | 2962.00 | 4.3431 | 2251.00 | 3.3006 |
-| 65800 | 2818.00 | 4.2827 | 2119.00 | 3.2204 | 68300 | 2968.00 | 4.3455 | 2256.50 | 3.3038 |
+| 54000 | 1940.50 | 3.5935 | 1358.00 | 2.5148 | 56500 | 2065.50 | 3.6558 | 1470.50 | 2.6027 |
+| 54100 | 1945.50 | 3.5961 | 1362.50 | 2.5185 | 56600 | 2070.50 | 3.6581 | 1475.00 | 2.6060 |
+| 54200 | 1950.50 | 3.5987 | 1367.00 | 2.5221 | 56700 | 2075.50 | 3.6605 | 1479.50 | 2.6094 |
+| 54300 | 1955.50 | 3.6013 | 1371.50 | 2.5258 | 56800 | 2080.50 | 3.6629 | 1484.00 | 2.6127 |
+| 54400 | 1960.50 | 3.6039 | 1376.00 | 2.5294 | 56900 | 2085.50 | 3.6652 | 1488.50 | 2.6160 |
+| 54500 | 1965.50 | 3.6064 | 1380.50 | 2.5330 |
+| 54600 | 1970.50 | 3.6090 | 1385.00 | 2.5366 | 57000 | 2090.50 | 3.6675 | 1493.00 | 2.6193 |
+| 54700 | 1975.50 | 3.6115 | 1389.50 | 2.5402 | 57100 | 2095.50 | 3.6699 | 1497.50 | 2.6226 |
+| 54800 | 1980.50 | 3.6141 | 1394.00 | 2.5438 | 57200 | 2100.50 | 3.6722 | 1502.00 | 2.6259 |
+| 54900 | 1985.50 | 3.6166 | 1398.50 | 2.5474 | 57300 | 2105.50 | 3.6745 | 1506.50 | 2.6291 |
+| 57400 | 2110.50 | 3.6768 | 1511.00 | 2.6324 |
+| 55000 | 1990.50 | 3.6191 | 1403.00 | 2.5509 | 57500 | 2115.50 | 3.6791 | 1515.50 | 2.6357 |
+| 55100 | 1995.50 | 3.6216 | 1407.50 | 2.5545 | 57600 | 2120.50 | 3.6814 | 1520.00 | 2.6389 |
+| 55200 | 2000.50 | 3.6241 | 1412.00 | 2.5580 | 57700 | 2125.50 | 3.6837 | 1524.50 | 2.6421 |
+| 55300 | 2005.50 | 3.6266 | 1416.50 | 2.5615 | 57800 | 2130.50 | 3.6860 | 1529.00 | 2.6453 |
+| 55400 | 2010.50 | 3.6291 | 1421.00 | 2.5650 | 57900 | 2135.50 | 3.6883 | 1533.50 | 2.6485 |
+| 55500 | 2015.50 | 3.6315 | 1425.50 | 2.5685 |
+| 55600 | 2020.50 | 3.6340 | 1430.00 | 2.5719 | 58000 | 2140.50 | 3.6905 | 1538.00 | 2.6517 |
+| 55700 | 2025.50 | 3.6365 | 1434.50 | 2.5754 | 58100 | 2145.50 | 3.6928 | 1542.50 | 2.6549 |
+| 55800 | 2030.50 | 3.6389 | 1439.00 | 2.5789 | 58200 | 2150.50 | 3.6950 | 1547.00 | 2.6581 |
+| 55900 | 2035.50 | 3.6413 | 1443.50 | 2.5823 | 58300 | 2155.50 | 3.6973 | 1551.50 | 2.6612 |
+| 58400 | 2160.50 | 3.6995 | 1556.00 | 2.6644 |
+| 56000 | 2040.50 | 3.6438 | 1448.00 | 2.5857 | 58500 | 2165.50 | 3.7017 | 1560.50 | 2.6675 |
+| 56100 | 2045.50 | 3.6462 | 1452.50 | 2.5891 | 58600 | 2170.50 | 3.7039 | 1565.00 | 2.6707 |
+| 56200 | 2050.50 | 3.6486 | 1457.00 | 2.5925 | 58700 | 2175.50 | 3.7061 | 1569.50 | 2.6738 |
+| 56300 | 2055.50 | 3.6510 | 1461.50 | 2.5959 | 58800 | 2180.50 | 3.7083 | 1574.00 | 2.6769 |
 
 133
 
-| 65900 | 2824.00 | 4.2853 | 2124.50 | 3.2238 | 68400 | 2974.00 | 4.3480 | 2262.00 | 3.3070 |
+| 56400 | 2060.50 | 3.6534 | 1466.00 | 2.5993 | 58900 | 2185.50 | 3.7105 | 1578.50 | 2.6800 |
 |---|---|---|---|---|---|---|---|---|---|
 
 134
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 68500 | 2980.00 | 4.3504 | 2267.50 | 3.3102 | 71000 | 3130.00 | 4.4085 | 2405.00 | 3.3873 |
-| 68600 | 2986.00 | 4.3528 | 2273.00 | 3.3134 | 71100 | 3136.00 | 4.4107 | 2410.50 | 3.3903 |
-| 68700 | 2992.00 | 4.3552 | 2278.50 | 3.3166 | 71200 | 3142.00 | 4.4129 | 2416.00 | 3.3933 |
-| 68800 | 2998.00 | 4.3576 | 2284.00 | 3.3198 | 71300 | 3148.00 | 4.4151 | 2421.50 | 3.3962 |
-| 68900 | 3004.00 | 4.3599 | 2289.50 | 3.3229 | 71400 | 3154.00 | 4.4174 | 2427.00 | 3.3992 |
-| 71500 | 3160.00 | 4.4196 | 2432.50 | 3.4021 |
-| 69000 | 3010.00 | 4.3623 | 2295.00 | 3.3261 | 71600 | 3166.00 | 4.4218 | 2438.00 | 3.4050 |
-| 69100 | 3016.00 | 4.3647 | 2300.50 | 3.3292 | 71700 | 3172.00 | 4.4240 | 2443.50 | 3.4079 |
-| 69200 | 3022.00 | 4.3671 | 2306.00 | 3.3324 | 71800 | 3178.00 | 4.4262 | 2449.00 | 3.4109 |
-| 69300 | 3028.00 | 4.3694 | 2311.50 | 3.3355 | 71900 | 3184.00 | 4.4284 | 2454.50 | 3.4138 |
-| 69400 | 3034.00 | 4.3718 | 2317.00 | 3.3386 |
-| 69500 | 3040.00 | 4.3741 | 2322.50 | 3.3417 | 72000 | 3190.00 | 4.4306 | 2460.00 | 3.4167 |
-| 69600 | 3046.00 | 4.3764 | 2328.00 | 3.3448 | 72100 | 3196.00 | 4.4327 | 2465.50 | 3.4196 |
-| 69700 | 3052.00 | 4.3788 | 2333.50 | 3.3479 | 72200 | 3202.00 | 4.4349 | 2471.00 | 3.4224 |
-| 69800 | 3058.00 | 4.3811 | 2339.00 | 3.3510 | 72300 | 3208.00 | 4.4371 | 2476.50 | 3.4253 |
-| 69900 | 3064.00 | 4.3834 | 2344.50 | 3.3541 | 72400 | 3214.00 | 4.4392 | 2482.00 | 3.4282 |
-| 72500 | 3220.00 | 4.4414 | 2487.50 | 3.4310 |
-| 70000 | 3070.00 | 4.3857 | 2350.00 | 3.3571 | 72600 | 3226.00 | 4.4435 | 2493.00 | 3.4339 |
-| 70100 | 3076.00 | 4.3880 | 2355.50 | 3.3602 | 72700 | 3232.00 | 4.4457 | 2498.50 | 3.4367 |
-| 70200 | 3082.00 | 4.3903 | 2361.00 | 3.3632 | 72800 | 3238.00 | 4.4478 | 2504.00 | 3.4396 |
-| 70300 | 3088.00 | 4.3926 | 2366.50 | 3.3663 | 72900 | 3244.00 | 4.4499 | 2509.50 | 3.4424 |
-| 70400 | 3094.00 | 4.3949 | 2372.00 | 3.3693 |
-| 70500 | 3100.00 | 4.3972 | 2377.50 | 3.3723 | 73000 | 3250.00 | 4.4521 | 2515.00 | 3.4452 |
-| 70600 | 3106.00 | 4.3994 | 2383.00 | 3.3754 | 73100 | 3256.00 | 4.4542 | 2520.50 | 3.4480 |
-| 70700 | 3112.00 | 4.4017 | 2388.50 | 3.3784 | 73200 | 3262.00 | 4.4563 | 2526.00 | 3.4508 |
-| 70800 | 3118.00 | 4.4040 | 2394.00 | 3.3814 | 73300 | 3268.00 | 4.4584 | 2531.50 | 3.4536 |
-| 70900 | 3124.00 | 4.4062 | 2399.50 | 3.3843 | 73400 | 3274.00 | 4.4605 | 2537.00 | 3.4564 |
+| 59000 | 2190.50 | 3.7127 | 1583.00 | 2.6831 | 61500 | 2320.00 | 3.7724 | 1695.50 | 2.7569 |
+| 59100 | 2195.50 | 3.7149 | 1587.50 | 2.6861 | 61600 | 2325.50 | 3.7752 | 1700.00 | 2.7597 |
+| 59200 | 2200.50 | 3.7171 | 1592.00 | 2.6892 | 61700 | 2331.00 | 3.7780 | 1704.50 | 2.7626 |
+| 59300 | 2205.50 | 3.7192 | 1596.50 | 2.6922 | 61800 | 2336.50 | 3.7807 | 1709.00 | 2.7654 |
+| 59400 | 2210.50 | 3.7214 | 1601.00 | 2.6953 | 61900 | 2342.00 | 3.7835 | 1713.50 | 2.7682 |
+| 59500 | 2215.50 | 3.7235 | 1605.50 | 2.6983 |
+| 59600 | 2220.50 | 3.7257 | 1610.00 | 2.7013 | 62000 | 2347.50 | 3.7863 | 1718.00 | 2.7710 |
+| 59700 | 2225.50 | 3.7278 | 1614.50 | 2.7044 | 62100 | 2353.00 | 3.7891 | 1722.50 | 2.7738 |
+| 59800 | 2230.50 | 3.7299 | 1619.00 | 2.7074 | 62200 | 2358.50 | 3.7918 | 1727.00 | 2.7765 |
+| 59900 | 2235.50 | 3.7321 | 1623.50 | 2.7104 | 62300 | 2364.00 | 3.7945 | 1731.50 | 2.7793 |
+| 62400 | 2369.50 | 3.7973 | 1736.00 | 2.7821 |
+| 60000 | 2240.50 | 3.7342 | 1628.00 | 2.7133 | 62500 | 2375.00 | 3.8000 | 1740.50 | 2.7848 |
+| 60100 | 2245.50 | 3.7363 | 1632.50 | 2.7163 | 62600 | 2380.50 | 3.8027 | 1745.00 | 2.7875 |
+| 60200 | 2250.50 | 3.7384 | 1637.00 | 2.7193 | 62700 | 2386.00 | 3.8054 | 1749.50 | 2.7903 |
+| 60300 | 2255.50 | 3.7405 | 1641.50 | 2.7222 | 62800 | 2391.50 | 3.8081 | 1754.00 | 2.7930 |
+| 60400 | 2260.50 | 3.7426 | 1646.00 | 2.7252 | 62900 | 2397.00 | 3.8108 | 1758.50 | 2.7957 |
+| 60500 | 2265.50 | 3.7446 | 1650.50 | 2.7281 |
+| 60600 | 2270.50 | 3.7467 | 1655.00 | 2.7310 | 63000 | 2402.50 | 3.8135 | 1763.00 | 2.7984 |
+| 60700 | 2276.00 | 3.7496 | 1659.50 | 2.7339 | 63100 | 2408.00 | 3.8162 | 1767.50 | 2.8011 |
+| 60800 | 2281.50 | 3.7525 | 1664.00 | 2.7368 | 63200 | 2413.50 | 3.8188 | 1772.00 | 2.8038 |
+| 60900 | 2287.00 | 3.7553 | 1668.50 | 2.7397 | 63300 | 2419.00 | 3.8215 | 1776.50 | 2.8065 |
+| 63400 | 2424.50 | 3.8241 | 1781.00 | 2.8092 |
+| 61000 | 2292.50 | 3.7582 | 1673.00 | 2.7426 | 63500 | 2430.00 | 3.8268 | 1785.50 | 2.8118 |
+| 61100 | 2298.00 | 3.7611 | 1677.50 | 2.7455 | 63600 | 2435.50 | 3.8294 | 1790.00 | 2.8145 |
+| 61200 | 2303.50 | 3.7639 | 1682.00 | 2.7484 | 63700 | 2441.00 | 3.8320 | 1794.50 | 2.8171 |
+| 61300 | 2309.00 | 3.7667 | 1686.50 | 2.7512 | 63800 | 2446.50 | 3.8346 | 1799.00 | 2.8198 |
+| 61400 | 2314.50 | 3.7695 | 1691.00 | 2.7541 | 63900 | 2452.00 | 3.8373 | 1803.50 | 2.8224 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 73500 | 3280.00 | 4.4626 | 2542.50 | 3.4592 | 76000 | 3430.00 | 4.5132 | 2680.00 | 3.5263 |
-| 73600 | 3286.00 | 4.4647 | 2548.00 | 3.4620 | 76100 | 3436.00 | 4.5151 | 2685.50 | 3.5289 |
-| 73700 | 3292.00 | 4.4668 | 2553.50 | 3.4647 | 76200 | 3442.00 | 4.5171 | 2691.00 | 3.5315 |
-| 73800 | 3298.00 | 4.4688 | 2559.00 | 3.4675 | 76300 | 3448.00 | 4.5190 | 2696.50 | 3.5341 |
-| 73900 | 3304.00 | 4.4709 | 2564.50 | 3.4702 | 76400 | 3454.00 | 4.5209 | 2702.00 | 3.5366 |
-| 76500 | 3460.00 | 4.5229 | 2707.50 | 3.5392 |
-| 74000 | 3310.00 | 4.4730 | 2570.00 | 3.4730 | 76600 | 3466.00 | 4.5248 | 2713.00 | 3.5418 |
-| 74100 | 3316.00 | 4.4750 | 2575.50 | 3.4757 | 76700 | 3472.00 | 4.5267 | 2718.50 | 3.5443 |
-| 74200 | 3322.00 | 4.4771 | 2581.00 | 3.4784 | 76800 | 3478.00 | 4.5286 | 2724.00 | 3.5469 |
-| 74300 | 3328.00 | 4.4791 | 2586.50 | 3.4812 | 76900 | 3484.00 | 4.5306 | 2729.50 | 3.5494 |
-| 74400 | 3334.00 | 4.4812 | 2592.00 | 3.4839 |
-| 74500 | 3340.00 | 4.4832 | 2597.50 | 3.4866 | 77000 | 3490.00 | 4.5325 | 2735.00 | 3.5519 |
-| 74600 | 3346.00 | 4.4853 | 2603.00 | 3.4893 | 77100 | 3496.00 | 4.5344 | 2741.00 | 3.5551 |
-| 74700 | 3352.00 | 4.4873 | 2608.50 | 3.4920 | 77200 | 3502.00 | 4.5363 | 2747.00 | 3.5583 |
-| 74800 | 3358.00 | 4.4893 | 2614.00 | 3.4947 | 77300 | 3508.00 | 4.5382 | 2753.00 | 3.5614 |
-| 74900 | 3364.00 | 4.4913 | 2619.50 | 3.4973 | 77400 | 3514.00 | 4.5401 | 2759.00 | 3.5646 |
-| 77500 | 3520.00 | 4.5419 | 2765.00 | 3.5677 |
-| 75000 | 3370.00 | 4.4933 | 2625.00 | 3.5000 | 77600 | 3526.00 | 4.5438 | 2771.00 | 3.5709 |
-| 75100 | 3376.00 | 4.4953 | 2630.50 | 3.5027 | 77700 | 3532.00 | 4.5457 | 2777.00 | 3.5740 |
-| 75200 | 3382.00 | 4.4973 | 2636.00 | 3.5053 | 77800 | 3538.00 | 4.5476 | 2783.00 | 3.5771 |
-| 75300 | 3388.00 | 4.4993 | 2641.50 | 3.5080 | 77900 | 3544.00 | 4.5494 | 2789.00 | 3.5802 |
-| 75400 | 3394.00 | 4.5013 | 2647.00 | 3.5106 |
-| 75500 | 3400.00 | 4.5033 | 2652.50 | 3.5132 | 78000 | 3550.00 | 4.5513 | 2795.00 | 3.5833 |
-| 75600 | 3406.00 | 4.5053 | 2658.00 | 3.5159 | 78100 | 3556.00 | 4.5531 | 2801.00 | 3.5864 |
-| 75700 | 3412.00 | 4.5073 | 2663.50 | 3.5185 | 78200 | 3562.00 | 4.5550 | 2807.00 | 3.5895 |
-| 75800 | 3418.00 | 4.5092 | 2669.00 | 3.5211 | 78300 | 3568.00 | 4.5568 | 2813.00 | 3.5926 |
+| 64000 | 2457.50 | 3.8398 | 1808.00 | 2.8250 | 66500 | 2595.00 | 3.9023 | 1920.50 | 2.8880 |
+| 64100 | 2463.00 | 3.8424 | 1812.50 | 2.8276 | 66600 | 2600.50 | 3.9047 | 1925.00 | 2.8904 |
+| 64200 | 2468.50 | 3.8450 | 1817.00 | 2.8302 | 66700 | 2606.00 | 3.9071 | 1929.50 | 2.8928 |
+| 64300 | 2474.00 | 3.8476 | 1821.50 | 2.8328 | 66800 | 2611.50 | 3.9094 | 1934.00 | 2.8952 |
+| 64400 | 2479.50 | 3.8502 | 1826.00 | 2.8354 | 66900 | 2617.00 | 3.9118 | 1938.50 | 2.8976 |
+| 64500 | 2485.00 | 3.8527 | 1830.50 | 2.8380 |
+| 64600 | 2490.50 | 3.8553 | 1835.00 | 2.8406 | 67000 | 2622.50 | 3.9142 | 1943.00 | 2.9000 |
+| 64700 | 2496.00 | 3.8578 | 1839.50 | 2.8431 | 67100 | 2628.00 | 3.9165 | 1947.50 | 2.9024 |
+| 64800 | 2501.50 | 3.8603 | 1844.00 | 2.8457 | 67200 | 2633.50 | 3.9189 | 1952.00 | 2.9048 |
+| 64900 | 2507.00 | 3.8629 | 1848.50 | 2.8482 | 67300 | 2639.00 | 3.9213 | 1956.50 | 2.9071 |
+| 67400 | 2644.50 | 3.9236 | 1961.00 | 2.9095 |
+| 65000 | 2512.50 | 3.8654 | 1853.00 | 2.8508 | 67500 | 2650.00 | 3.9259 | 1965.50 | 2.9119 |
+| 65100 | 2518.00 | 3.8679 | 1857.50 | 2.8533 | 67600 | 2655.50 | 3.9283 | 1970.00 | 2.9142 |
+| 65200 | 2523.50 | 3.8704 | 1862.00 | 2.8558 | 67700 | 2661.00 | 3.9306 | 1974.50 | 2.9165 |
+| 65300 | 2529.00 | 3.8729 | 1866.50 | 2.8584 | 67800 | 2666.50 | 3.9329 | 1979.00 | 2.9189 |
+| 65400 | 2534.50 | 3.8754 | 1871.00 | 2.8609 | 67900 | 2672.00 | 3.9352 | 1983.50 | 2.9212 |
+| 65500 | 2540.00 | 3.8779 | 1875.50 | 2.8634 |
+| 65600 | 2545.50 | 3.8803 | 1880.00 | 2.8659 | 68000 | 2677.50 | 3.9375 | 1988.00 | 2.9235 |
+| 65700 | 2551.00 | 3.8828 | 1884.50 | 2.8683 | 68100 | 2683.00 | 3.9398 | 1992.50 | 2.9258 |
+| 65800 | 2556.50 | 3.8853 | 1889.00 | 2.8708 | 68200 | 2688.50 | 3.9421 | 1997.00 | 2.9282 |
+| 65900 | 2562.00 | 3.8877 | 1893.50 | 2.8733 | 68300 | 2694.00 | 3.9444 | 2001.50 | 2.9305 |
+| 68400 | 2699.50 | 3.9466 | 2006.00 | 2.9328 |
+| 66000 | 2567.50 | 3.8902 | 1898.00 | 2.8758 | 68500 | 2705.00 | 3.9489 | 2010.50 | 2.9350 |
+| 66100 | 2573.00 | 3.8926 | 1902.50 | 2.8782 | 68600 | 2710.50 | 3.9512 | 2015.00 | 2.9373 |
+| 66200 | 2578.50 | 3.8950 | 1907.00 | 2.8807 | 68700 | 2716.00 | 3.9534 | 2019.50 | 2.9396 |
+| 66300 | 2584.00 | 3.8974 | 1911.50 | 2.8831 | 68800 | 2721.50 | 3.9557 | 2024.00 | 2.9419 |
 
 135
 
-| 75900 | 3424.00 | 4.5112 | 2674.50 | 3.5237 | 78400 | 3574.00 | 4.5587 | 2819.00 | 3.5957 |
+| 66400 | 2589.50 | 3.8999 | 1916.00 | 2.8855 | 68900 | 2727.00 | 3.9579 | 2028.50 | 2.9441 |
 |---|---|---|---|---|---|---|---|---|---|
 
 136
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 78500 | 3580.00 | 4.5605 | 2825.00 | 3.5987 | 81000 | 3730.00 | 4.6049 | 2975.00 | 3.6728 |
-| 78600 | 3586.00 | 4.5623 | 2831.00 | 3.6018 | 81100 | 3736.00 | 4.6067 | 2981.00 | 3.6757 |
-| 78700 | 3592.00 | 4.5642 | 2837.00 | 3.6048 | 81200 | 3742.00 | 4.6084 | 2987.00 | 3.6786 |
-| 78800 | 3598.00 | 4.5660 | 2843.00 | 3.6079 | 81300 | 3748.00 | 4.6101 | 2993.00 | 3.6814 |
-| 78900 | 3604.00 | 4.5678 | 2849.00 | 3.6109 | 81400 | 3754.00 | 4.6118 | 2999.00 | 3.6843 |
-| 81500 | 3760.00 | 4.6135 | 3005.00 | 3.6871 |
-| 79000 | 3610.00 | 4.5696 | 2855.00 | 3.6139 | 81600 | 3766.00 | 4.6152 | 3011.00 | 3.6900 |
-| 79100 | 3616.00 | 4.5714 | 2861.00 | 3.6169 | 81700 | 3772.00 | 4.6169 | 3017.00 | 3.6928 |
-| 79200 | 3622.00 | 4.5732 | 2867.00 | 3.6199 | 81800 | 3778.00 | 4.6186 | 3023.00 | 3.6956 |
-| 79300 | 3628.00 | 4.5750 | 2873.00 | 3.6230 | 81900 | 3784.00 | 4.6203 | 3029.00 | 3.6984 |
-| 79400 | 3634.00 | 4.5768 | 2879.00 | 3.6259 |
-| 79500 | 3640.00 | 4.5786 | 2885.00 | 3.6289 | 82000 | 3790.00 | 4.6220 | 3035.00 | 3.7012 |
-| 79600 | 3646.00 | 4.5804 | 2891.00 | 3.6319 | 82100 | 3796.00 | 4.6236 | 3041.00 | 3.7040 |
-| 79700 | 3652.00 | 4.5822 | 2897.00 | 3.6349 | 82200 | 3802.00 | 4.6253 | 3047.00 | 3.7068 |
-| 79800 | 3658.00 | 4.5840 | 2903.00 | 3.6378 | 82300 | 3808.00 | 4.6270 | 3053.00 | 3.7096 |
-| 79900 | 3664.00 | 4.5857 | 2909.00 | 3.6408 | 82400 | 3814.00 | 4.6286 | 3059.00 | 3.7124 |
-| 82500 | 3820.00 | 4.6303 | 3065.00 | 3.7152 |
-| 80000 | 3670.00 | 4.5875 | 2915.00 | 3.6438 | 82600 | 3826.00 | 4.6320 | 3071.00 | 3.7179 |
-| 80100 | 3676.00 | 4.5893 | 2921.00 | 3.6467 | 82700 | 3832.00 | 4.6336 | 3077.00 | 3.7207 |
-| 80200 | 3682.00 | 4.5910 | 2927.00 | 3.6496 | 82800 | 3838.00 | 4.6353 | 3083.00 | 3.7234 |
-| 80300 | 3688.00 | 4.5928 | 2933.00 | 3.6526 | 82900 | 3844.00 | 4.6369 | 3089.00 | 3.7262 |
-| 80400 | 3694.00 | 4.5945 | 2939.00 | 3.6555 |
-| 80500 | 3700.00 | 4.5963 | 2945.00 | 3.6584 | 83000 | 3850.00 | 4.6386 | 3095.00 | 3.7289 |
-| 80600 | 3706.00 | 4.5980 | 2951.00 | 3.6613 | 83100 | 3856.00 | 4.6402 | 3101.00 | 3.7316 |
-| 80700 | 3712.00 | 4.5998 | 2957.00 | 3.6642 | 83200 | 3862.00 | 4.6418 | 3107.00 | 3.7344 |
-| 80800 | 3718.00 | 4.6015 | 2963.00 | 3.6671 | 83300 | 3868.00 | 4.6435 | 3113.00 | 3.7371 |
-| 80900 | 3724.00 | 4.6032 | 2969.00 | 3.6700 | 83400 | 3874.00 | 4.6451 | 3119.00 | 3.7398 |
+| 69000 | 2732.50 | 3.9601 | 2033.00 | 2.9464 | 71500 | 2870.00 | 4.0140 | 2150.50 | 3.0077 |
+| 69100 | 2738.00 | 3.9624 | 2037.50 | 2.9486 | 71600 | 2875.50 | 4.0161 | 2156.00 | 3.0112 |
+| 69200 | 2743.50 | 3.9646 | 2042.00 | 2.9509 | 71700 | 2881.00 | 4.0181 | 2161.50 | 3.0146 |
+| 69300 | 2749.00 | 3.9668 | 2046.50 | 2.9531 | 71800 | 2886.50 | 4.0202 | 2167.00 | 3.0181 |
+| 69400 | 2754.50 | 3.9690 | 2051.00 | 2.9553 | 71900 | 2892.00 | 4.0223 | 2172.50 | 3.0216 |
+| 69500 | 2760.00 | 3.9712 | 2055.50 | 2.9576 |
+| 69600 | 2765.50 | 3.9734 | 2060.00 | 2.9598 | 72000 | 2897.50 | 4.0243 | 2178.00 | 3.0250 |
+| 69700 | 2771.00 | 3.9756 | 2064.50 | 2.9620 | 72100 | 2903.00 | 4.0264 | 2183.50 | 3.0284 |
+| 69800 | 2776.50 | 3.9778 | 2069.00 | 2.9642 | 72200 | 2908.50 | 4.0284 | 2189.00 | 3.0319 |
+| 69900 | 2782.00 | 3.9800 | 2073.50 | 2.9664 | 72300 | 2914.00 | 4.0304 | 2194.50 | 3.0353 |
+| 72400 | 2919.50 | 4.0325 | 2200.00 | 3.0387 |
+| 70000 | 2787.50 | 3.9821 | 2078.00 | 2.9686 | 72500 | 2925.00 | 4.0345 | 2205.50 | 3.0421 |
+| 70100 | 2793.00 | 3.9843 | 2082.50 | 2.9708 | 72600 | 2930.50 | 4.0365 | 2211.00 | 3.0455 |
+| 70200 | 2798.50 | 3.9865 | 2087.00 | 2.9729 | 72700 | 2936.00 | 4.0385 | 2216.50 | 3.0488 |
+| 70300 | 2804.00 | 3.9886 | 2091.50 | 2.9751 | 72800 | 2941.50 | 4.0405 | 2222.00 | 3.0522 |
+| 70400 | 2809.50 | 3.9908 | 2096.00 | 2.9773 | 72900 | 2947.00 | 4.0425 | 2227.50 | 3.0556 |
+| 70500 | 2815.00 | 3.9929 | 2100.50 | 2.9794 |
+| 70600 | 2820.50 | 3.9950 | 2105.00 | 2.9816 | 73000 | 2952.50 | 4.0445 | 2233.00 | 3.0589 |
+| 70700 | 2826.00 | 3.9972 | 2109.50 | 2.9837 | 73100 | 2958.00 | 4.0465 | 2238.50 | 3.0622 |
+| 70800 | 2831.50 | 3.9993 | 2114.00 | 2.9859 | 73200 | 2963.50 | 4.0485 | 2244.00 | 3.0656 |
+| 70900 | 2837.00 | 4.0014 | 2118.50 | 2.9880 | 73300 | 2969.00 | 4.0505 | 2249.50 | 3.0689 |
+| 73400 | 2974.50 | 4.0525 | 2255.00 | 3.0722 |
+| 71000 | 2842.50 | 4.0035 | 2123.00 | 2.9901 | 73500 | 2980.00 | 4.0544 | 2260.50 | 3.0755 |
+| 71100 | 2848.00 | 4.0056 | 2128.50 | 2.9937 | 73600 | 2985.50 | 4.0564 | 2266.00 | 3.0788 |
+| 71200 | 2853.50 | 4.0077 | 2134.00 | 2.9972 | 73700 | 2991.00 | 4.0583 | 2271.50 | 3.0821 |
+| 71300 | 2859.00 | 4.0098 | 2139.50 | 3.0007 | 73800 | 2996.50 | 4.0603 | 2277.00 | 3.0854 |
+| 71400 | 2864.50 | 4.0119 | 2145.00 | 3.0042 | 73900 | 3002.00 | 4.0623 | 2282.50 | 3.0886 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 83500 | 3880.00 | 4.6467 | 3125.00 | 3.7425 | 86000 | 4030.00 | 4.6860 | 3275.00 | 3.8081 |
-| 83600 | 3886.00 | 4.6483 | 3131.00 | 3.7452 | 86100 | 4036.00 | 4.6876 | 3281.00 | 3.8107 |
-| 83700 | 3892.00 | 4.6499 | 3137.00 | 3.7479 | 86200 | 4042.00 | 4.6891 | 3287.00 | 3.8132 |
-| 83800 | 3898.00 | 4.6516 | 3143.00 | 3.7506 | 86300 | 4048.00 | 4.6906 | 3293.00 | 3.8158 |
-| 83900 | 3904.00 | 4.6532 | 3149.00 | 3.7533 | 86400 | 4054.00 | 4.6921 | 3299.00 | 3.8183 |
-| 86500 | 4060.00 | 4.6936 | 3305.00 | 3.8208 |
-| 84000 | 3910.00 | 4.6548 | 3155.00 | 3.7560 | 86600 | 4066.00 | 4.6952 | 3311.00 | 3.8233 |
-| 84100 | 3916.00 | 4.6564 | 3161.00 | 3.7586 | 86700 | 4072.00 | 4.6967 | 3317.00 | 3.8258 |
-| 84200 | 3922.00 | 4.6580 | 3167.00 | 3.7613 | 86800 | 4078.00 | 4.6982 | 3323.00 | 3.8283 |
-| 84300 | 3928.00 | 4.6595 | 3173.00 | 3.7639 | 86900 | 4084.00 | 4.6997 | 3329.00 | 3.8308 |
-| 84400 | 3934.00 | 4.6611 | 3179.00 | 3.7666 |
-| 84500 | 3940.00 | 4.6627 | 3185.00 | 3.7692 | 87000 | 4090.00 | 4.7011 | 3335.00 | 3.8333 |
-| 84600 | 3946.00 | 4.6643 | 3191.00 | 3.7719 | 87100 | 4096.00 | 4.7026 | 3341.00 | 3.8358 |
-| 84700 | 3952.00 | 4.6659 | 3197.00 | 3.7745 | 87200 | 4102.00 | 4.7041 | 3347.00 | 3.8383 |
-| 84800 | 3958.00 | 4.6675 | 3203.00 | 3.7771 | 87300 | 4108.00 | 4.7056 | 3353.00 | 3.8408 |
-| 84900 | 3964.00 | 4.6690 | 3209.00 | 3.7797 | 87400 | 4114.00 | 4.7071 | 3359.00 | 3.8432 |
-| 87500 | 4120.00 | 4.7086 | 3365.00 | 3.8457 |
-| 85000 | 3970.00 | 4.6706 | 3215.00 | 3.7824 | 87600 | 4126.00 | 4.7100 | 3371.00 | 3.8482 |
-| 85100 | 3976.00 | 4.6722 | 3221.00 | 3.7850 | 87700 | 4132.00 | 4.7115 | 3377.00 | 3.8506 |
-| 85200 | 3982.00 | 4.6737 | 3227.00 | 3.7876 | 87800 | 4138.00 | 4.7130 | 3383.00 | 3.8531 |
-| 85300 | 3988.00 | 4.6753 | 3233.00 | 3.7902 | 87900 | 4144.00 | 4.7144 | 3389.00 | 3.8555 |
-| 85400 | 3994.00 | 4.6768 | 3239.00 | 3.7927 |
-| 85500 | 4000.00 | 4.6784 | 3245.00 | 3.7953 | 88000 | 4150.00 | 4.7159 | 3395.00 | 3.8580 |
-| 85600 | 4006.00 | 4.6799 | 3251.00 | 3.7979 | 88100 | 4156.00 | 4.7174 | 3401.00 | 3.8604 |
-| 85700 | 4012.00 | 4.6814 | 3257.00 | 3.8005 | 88200 | 4162.00 | 4.7188 | 3407.00 | 3.8628 |
-| 85800 | 4018.00 | 4.6830 | 3263.00 | 3.8030 | 88300 | 4168.00 | 4.7203 | 3413.00 | 3.8652 |
+| 74000 | 3007.50 | 4.0642 | 2288.00 | 3.0919 | 76500 | 3145.00 | 4.1111 | 2425.50 | 3.1706 |
+| 74100 | 3013.00 | 4.0661 | 2293.50 | 3.0951 | 76600 | 3150.50 | 4.1129 | 2431.00 | 3.1736 |
+| 74200 | 3018.50 | 4.0681 | 2299.00 | 3.0984 | 76700 | 3156.00 | 4.1147 | 2436.50 | 3.1767 |
+| 74300 | 3024.00 | 4.0700 | 2304.50 | 3.1016 | 76800 | 3161.50 | 4.1165 | 2442.00 | 3.1797 |
+| 74400 | 3029.50 | 4.0719 | 2310.00 | 3.1048 | 76900 | 3167.00 | 4.1183 | 2447.50 | 3.1827 |
+| 74500 | 3035.00 | 4.0738 | 2315.50 | 3.1081 |
+| 74600 | 3040.50 | 4.0757 | 2321.00 | 3.1113 | 77000 | 3172.50 | 4.1201 | 2453.00 | 3.1857 |
+| 74700 | 3046.00 | 4.0776 | 2326.50 | 3.1145 | 77100 | 3178.00 | 4.1219 | 2458.50 | 3.1887 |
+| 74800 | 3051.50 | 4.0796 | 2332.00 | 3.1177 | 77200 | 3183.50 | 4.1237 | 2464.00 | 3.1917 |
+| 74900 | 3057.00 | 4.0814 | 2337.50 | 3.1208 | 77300 | 3189.00 | 4.1255 | 2469.50 | 3.1947 |
+| 77400 | 3194.50 | 4.1273 | 2475.00 | 3.1977 |
+| 75000 | 3062.50 | 4.0833 | 2343.00 | 3.1240 | 77500 | 3200.00 | 4.1290 | 2480.50 | 3.2007 |
+| 75100 | 3068.00 | 4.0852 | 2348.50 | 3.1272 | 77600 | 3205.50 | 4.1308 | 2486.00 | 3.2036 |
+| 75200 | 3073.50 | 4.0871 | 2354.00 | 3.1303 | 77700 | 3211.00 | 4.1326 | 2491.50 | 3.2066 |
+| 75300 | 3079.00 | 4.0890 | 2359.50 | 3.1335 | 77800 | 3216.50 | 4.1343 | 2497.00 | 3.2095 |
+| 75400 | 3084.50 | 4.0909 | 2365.00 | 3.1366 | 77900 | 3222.00 | 4.1361 | 2502.50 | 3.2125 |
+| 75500 | 3090.00 | 4.0927 | 2370.50 | 3.1397 |
+| 75600 | 3095.50 | 4.0946 | 2376.00 | 3.1429 | 78000 | 3227.50 | 4.1378 | 2508.00 | 3.2154 |
+| 75700 | 3101.00 | 4.0964 | 2381.50 | 3.1460 | 78100 | 3233.00 | 4.1396 | 2513.50 | 3.2183 |
+| 75800 | 3106.50 | 4.0983 | 2387.00 | 3.1491 | 78200 | 3238.50 | 4.1413 | 2519.00 | 3.2212 |
+| 75900 | 3112.00 | 4.1001 | 2392.50 | 3.1522 | 78300 | 3244.00 | 4.1430 | 2524.50 | 3.2241 |
+| 78400 | 3249.50 | 4.1448 | 2530.00 | 3.2270 |
+| 76000 | 3117.50 | 4.1020 | 2398.00 | 3.1553 | 78500 | 3255.00 | 4.1465 | 2535.50 | 3.2299 |
+| 76100 | 3123.00 | 4.1038 | 2403.50 | 3.1583 | 78600 | 3260.50 | 4.1482 | 2541.00 | 3.2328 |
+| 76200 | 3128.50 | 4.1056 | 2409.00 | 3.1614 | 78700 | 3266.00 | 4.1499 | 2546.50 | 3.2357 |
+| 76300 | 3134.00 | 4.1075 | 2414.50 | 3.1645 | 78800 | 3271.50 | 4.1517 | 2552.00 | 3.2386 |
 
 137
 
-| 85900 | 4024.00 | 4.6845 | 3269.00 | 3.8056 | 88400 | 4174.00 | 4.7217 | 3419.00 | 3.8676 |
+| 76400 | 3139.50 | 4.1093 | 2420.00 | 3.1675 | 78900 | 3277.00 | 4.1534 | 2557.50 | 3.2414 |
 |---|---|---|---|---|---|---|---|---|---|
 
 138
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 88500 | 4180.00 | 4.7232 | 3425.00 | 3.8701 | 91000 | 4330.00 | 4.7582 | 3575.00 | 3.9286 |
-| 88600 | 4186.00 | 4.7246 | 3431.00 | 3.8725 | 91100 | 4336.00 | 4.7596 | 3581.00 | 3.9308 |
-| 88700 | 4192.00 | 4.7260 | 3437.00 | 3.8749 | 91200 | 4342.00 | 4.7610 | 3587.00 | 3.9331 |
-| 88800 | 4198.00 | 4.7275 | 3443.00 | 3.8773 | 91300 | 4348.00 | 4.7623 | 3593.00 | 3.9354 |
-| 88900 | 4204.00 | 4.7289 | 3449.00 | 3.8796 | 91400 | 4354.00 | 4.7637 | 3599.00 | 3.9376 |
-| 91500 | 4360.00 | 4.7650 | 3605.00 | 3.9399 |
-| 89000 | 4210.00 | 4.7303 | 3455.00 | 3.8820 | 91600 | 4366.00 | 4.7664 | 3611.00 | 3.9421 |
-| 89100 | 4216.00 | 4.7318 | 3461.00 | 3.8844 | 91700 | 4372.00 | 4.7677 | 3617.00 | 3.9444 |
-| 89200 | 4222.00 | 4.7332 | 3467.00 | 3.8868 | 91800 | 4378.00 | 4.7691 | 3623.00 | 3.9466 |
-| 89300 | 4228.00 | 4.7346 | 3473.00 | 3.8891 | 91900 | 4384.00 | 4.7704 | 3629.00 | 3.9489 |
-| 89400 | 4234.00 | 4.7360 | 3479.00 | 3.8915 |
-| 89500 | 4240.00 | 4.7374 | 3485.00 | 3.8939 | 92000 | 4390.00 | 4.7717 | 3635.00 | 3.9511 |
-| 89600 | 4246.00 | 4.7388 | 3491.00 | 3.8962 | 92100 | 4396.00 | 4.7731 | 3641.00 | 3.9533 |
-| 89700 | 4252.00 | 4.7402 | 3497.00 | 3.8986 | 92200 | 4402.00 | 4.7744 | 3647.00 | 3.9555 |
-| 89800 | 4258.00 | 4.7416 | 3503.00 | 3.9009 | 92300 | 4408.00 | 4.7757 | 3653.00 | 3.9577 |
-| 89900 | 4264.00 | 4.7430 | 3509.00 | 3.9032 | 92400 | 4414.00 | 4.7771 | 3659.00 | 3.9600 |
-| 92500 | 4420.00 | 4.7784 | 3665.00 | 3.9622 |
-| 90000 | 4270.00 | 4.7444 | 3515.00 | 3.9056 | 92600 | 4426.00 | 4.7797 | 3671.00 | 3.9644 |
-| 90100 | 4276.00 | 4.7458 | 3521.00 | 3.9079 | 92700 | 4432.00 | 4.7810 | 3677.00 | 3.9666 |
-| 90200 | 4282.00 | 4.7472 | 3527.00 | 3.9102 | 92800 | 4438.00 | 4.7823 | 3683.00 | 3.9688 |
-| 90300 | 4288.00 | 4.7486 | 3533.00 | 3.9125 | 92900 | 4444.00 | 4.7836 | 3689.00 | 3.9709 |
-| 90400 | 4294.00 | 4.7500 | 3539.00 | 3.9148 |
-| 90500 | 4300.00 | 4.7514 | 3545.00 | 3.9171 | 93000 | 4450.00 | 4.7849 | 3695.00 | 3.9731 |
-| 90600 | 4306.00 | 4.7528 | 3551.00 | 3.9194 | 93100 | 4456.00 | 4.7863 | 3701.00 | 3.9753 |
-| 90700 | 4312.00 | 4.7541 | 3557.00 | 3.9217 | 93200 | 4462.00 | 4.7876 | 3707.00 | 3.9775 |
-| 90800 | 4318.00 | 4.7555 | 3563.00 | 3.9240 | 93300 | 4468.00 | 4.7889 | 3713.00 | 3.9796 |
-| 90900 | 4324.00 | 4.7569 | 3569.00 | 3.9263 | 93400 | 4474.00 | 4.7901 | 3719.00 | 3.9818 |
+| 79000 | 3282.50 | 4.1551 | 2563.00 | 3.2443 | 81500 | 3420.00 | 4.1963 | 2700.50 | 3.3135 |
+| 79100 | 3288.00 | 4.1568 | 2568.50 | 3.2472 | 81600 | 3425.50 | 4.1979 | 2706.00 | 3.3162 |
+| 79200 | 3293.50 | 4.1585 | 2574.00 | 3.2500 | 81700 | 3431.00 | 4.1995 | 2711.50 | 3.3189 |
+| 79300 | 3299.00 | 4.1602 | 2579.50 | 3.2528 | 81800 | 3436.50 | 4.2011 | 2717.00 | 3.3215 |
+| 79400 | 3304.50 | 4.1618 | 2585.00 | 3.2557 | 81900 | 3442.00 | 4.2027 | 2722.50 | 3.3242 |
+| 79500 | 3310.00 | 4.1635 | 2590.50 | 3.2585 |
+| 79600 | 3315.50 | 4.1652 | 2596.00 | 3.2613 | 82000 | 3447.50 | 4.2043 | 2728.00 | 3.3268 |
+| 79700 | 3321.00 | 4.1669 | 2601.50 | 3.2641 | 82100 | 3453.00 | 4.2059 | 2733.50 | 3.3295 |
+| 79800 | 3326.50 | 4.1686 | 2607.00 | 3.2669 | 82200 | 3458.50 | 4.2074 | 2739.00 | 3.3321 |
+| 79900 | 3332.00 | 4.1702 | 2612.50 | 3.2697 | 82300 | 3464.00 | 4.2090 | 2744.50 | 3.3348 |
+| 82400 | 3469.50 | 4.2106 | 2750.00 | 3.3374 |
+| 80000 | 3337.50 | 4.1719 | 2618.00 | 3.2725 | 82500 | 3475.00 | 4.2121 | 2755.50 | 3.3400 |
+| 80100 | 3343.00 | 4.1735 | 2623.50 | 3.2753 | 82600 | 3480.50 | 4.2137 | 2761.00 | 3.3426 |
+| 80200 | 3348.50 | 4.1752 | 2629.00 | 3.2781 | 82700 | 3486.00 | 4.2152 | 2766.50 | 3.3452 |
+| 80300 | 3354.00 | 4.1768 | 2634.50 | 3.2808 | 82800 | 3491.50 | 4.2168 | 2772.00 | 3.3478 |
+| 80400 | 3359.50 | 4.1785 | 2640.00 | 3.2836 | 82900 | 3497.00 | 4.2183 | 2777.50 | 3.3504 |
+| 80500 | 3365.00 | 4.1801 | 2645.50 | 3.2863 |
+| 80600 | 3370.50 | 4.1818 | 2651.00 | 3.2891 | 83000 | 3502.50 | 4.2199 | 2783.00 | 3.3530 |
+| 80700 | 3376.00 | 4.1834 | 2656.50 | 3.2918 | 83100 | 3508.00 | 4.2214 | 2788.50 | 3.3556 |
+| 80800 | 3381.50 | 4.1850 | 2662.00 | 3.2946 | 83200 | 3513.50 | 4.2230 | 2794.00 | 3.3582 |
+| 80900 | 3387.00 | 4.1867 | 2667.50 | 3.2973 | 83300 | 3519.00 | 4.2245 | 2799.50 | 3.3607 |
+| 83400 | 3524.50 | 4.2260 | 2805.00 | 3.3633 |
+| 81000 | 3392.50 | 4.1883 | 2673.00 | 3.3000 | 83500 | 3530.00 | 4.2275 | 2810.50 | 3.3659 |
+| 81100 | 3398.00 | 4.1899 | 2678.50 | 3.3027 | 83600 | 3535.50 | 4.2291 | 2816.00 | 3.3684 |
+| 81200 | 3403.50 | 4.1915 | 2684.00 | 3.3054 | 83700 | 3541.00 | 4.2306 | 2821.50 | 3.3710 |
+| 81300 | 3409.00 | 4.1931 | 2689.50 | 3.3081 | 83800 | 3546.50 | 4.2321 | 2827.00 | 3.3735 |
+| 81400 | 3414.50 | 4.1947 | 2695.00 | 3.3108 | 83900 | 3552.00 | 4.2336 | 2832.50 | 3.3760 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 93500 | 4480.00 | 4.7914 | 3725.00 | 3.9840 | 96000 | 4630.00 | 4.8229 | 3875.00 | 4.0365 |
-| 93600 | 4486.00 | 4.7927 | 3731.00 | 3.9861 | 96100 | 4636.00 | 4.8241 | 3881.00 | 4.0385 |
-| 93700 | 4492.00 | 4.7940 | 3737.00 | 3.9883 | 96200 | 4642.00 | 4.8254 | 3887.00 | 4.0405 |
-| 93800 | 4498.00 | 4.7953 | 3743.00 | 3.9904 | 96300 | 4648.00 | 4.8266 | 3893.00 | 4.0426 |
-| 93900 | 4504.00 | 4.7966 | 3749.00 | 3.9925 | 96400 | 4654.00 | 4.8278 | 3899.00 | 4.0446 |
-| 96500 | 4660.00 | 4.8290 | 3905.00 | 4.0466 |
-| 94000 | 4510.00 | 4.7979 | 3755.00 | 3.9947 | 96600 | 4666.00 | 4.8302 | 3911.00 | 4.0487 |
-| 94100 | 4516.00 | 4.7991 | 3761.00 | 3.9968 | 96700 | 4672.00 | 4.8314 | 3917.00 | 4.0507 |
-| 94200 | 4522.00 | 4.8004 | 3767.00 | 3.9989 | 96800 | 4678.00 | 4.8326 | 3923.00 | 4.0527 |
-| 94300 | 4528.00 | 4.8017 | 3773.00 | 4.0011 | 96900 | 4684.00 | 4.8338 | 3929.00 | 4.0547 |
-| 94400 | 4534.00 | 4.8030 | 3779.00 | 4.0032 |
-| 94500 | 4540.00 | 4.8042 | 3785.00 | 4.0053 | 97000 | 4690.00 | 4.8351 | 3935.00 | 4.0567 |
-| 94600 | 4546.00 | 4.8055 | 3791.00 | 4.0074 | 97100 | 4696.00 | 4.8363 | 3941.00 | 4.0587 |
-| 94700 | 4552.00 | 4.8068 | 3797.00 | 4.0095 | 97200 | 4702.00 | 4.8374 | 3947.00 | 4.0607 |
-| 94800 | 4558.00 | 4.8080 | 3803.00 | 4.0116 | 97300 | 4708.00 | 4.8386 | 3953.00 | 4.0627 |
-| 94900 | 4564.00 | 4.8093 | 3809.00 | 4.0137 | 97400 | 4714.00 | 4.8398 | 3959.00 | 4.0647 |
-| 97500 | 4720.00 | 4.8410 | 3965.00 | 4.0667 |
-| 95000 | 4570.00 | 4.8105 | 3815.00 | 4.0158 | 97600 | 4726.00 | 4.8422 | 3971.00 | 4.0686 |
-| 95100 | 4576.00 | 4.8118 | 3821.00 | 4.0179 | 97700 | 4732.00 | 4.8434 | 3977.00 | 4.0706 |
-| 95200 | 4582.00 | 4.8130 | 3827.00 | 4.0200 | 97800 | 4738.00 | 4.8446 | 3983.00 | 4.0726 |
-| 95300 | 4588.00 | 4.8143 | 3833.00 | 4.0220 | 97900 | 4744.00 | 4.8458 | 3989.00 | 4.0746 |
-| 95400 | 4594.00 | 4.8155 | 3839.00 | 4.0241 |
-| 95500 | 4600.00 | 4.8168 | 3845.00 | 4.0262 | 98000 | 4750.00 | 4.8469 | 3995.00 | 4.0765 |
-| 95600 | 4606.00 | 4.8180 | 3851.00 | 4.0282 | 98100 | 4756.00 | 4.8481 | 4001.00 | 4.0785 |
-| 95700 | 4612.00 | 4.8192 | 3857.00 | 4.0303 | 98200 | 4762.00 | 4.8493 | 4007.00 | 4.0804 |
-| 95800 | 4618.00 | 4.8205 | 3863.00 | 4.0324 | 98300 | 4768.00 | 4.8505 | 4013.00 | 4.0824 |
+| 84000 | 3557.50 | 4.2351 | 2838.00 | 3.3786 | 86500 | 3695.00 | 4.2717 | 2975.50 | 3.4399 |
+| 84100 | 3563.00 | 4.2366 | 2843.50 | 3.3811 | 86600 | 3700.50 | 4.2731 | 2981.00 | 3.4423 |
+| 84200 | 3568.50 | 4.2381 | 2849.00 | 3.3836 | 86700 | 3706.00 | 4.2745 | 2986.50 | 3.4446 |
+| 84300 | 3574.00 | 4.2396 | 2854.50 | 3.3861 | 86800 | 3711.50 | 4.2759 | 2992.00 | 3.4470 |
+| 84400 | 3579.50 | 4.2411 | 2860.00 | 3.3886 | 86900 | 3717.00 | 4.2773 | 2997.50 | 3.4494 |
+| 84500 | 3585.00 | 4.2426 | 2865.50 | 3.3911 |
+| 84600 | 3590.50 | 4.2441 | 2871.00 | 3.3936 | 87000 | 3722.50 | 4.2787 | 3003.00 | 3.4517 |
+| 84700 | 3596.00 | 4.2456 | 2876.50 | 3.3961 | 87100 | 3728.00 | 4.2801 | 3008.50 | 3.4541 |
+| 84800 | 3601.50 | 4.2471 | 2882.00 | 3.3986 | 87200 | 3733.50 | 4.2815 | 3014.00 | 3.4564 |
+| 84900 | 3607.00 | 4.2485 | 2887.50 | 3.4011 | 87300 | 3739.00 | 4.2829 | 3019.50 | 3.4588 |
+| 87400 | 3744.50 | 4.2843 | 3025.00 | 3.4611 |
+| 85000 | 3612.50 | 4.2500 | 2893.00 | 3.4035 | 87500 | 3750.00 | 4.2857 | 3030.50 | 3.4634 |
+| 85100 | 3618.00 | 4.2515 | 2898.50 | 3.4060 | 87600 | 3755.50 | 4.2871 | 3036.00 | 3.4658 |
+| 85200 | 3623.50 | 4.2529 | 2904.00 | 3.4085 | 87700 | 3761.00 | 4.2885 | 3041.50 | 3.4681 |
+| 85300 | 3629.00 | 4.2544 | 2909.50 | 3.4109 | 87800 | 3766.50 | 4.2899 | 3047.00 | 3.4704 |
+| 85400 | 3634.50 | 4.2559 | 2915.00 | 3.4134 | 87900 | 3772.00 | 4.2912 | 3052.50 | 3.4727 |
+| 85500 | 3640.00 | 4.2573 | 2920.50 | 3.4158 |
+| 85600 | 3645.50 | 4.2588 | 2926.00 | 3.4182 | 88000 | 3777.50 | 4.2926 | 3058.00 | 3.4750 |
+| 85700 | 3651.00 | 4.2602 | 2931.50 | 3.4207 | 88100 | 3783.00 | 4.2940 | 3063.50 | 3.4773 |
+| 85800 | 3656.50 | 4.2617 | 2937.00 | 3.4231 | 88200 | 3788.50 | 4.2954 | 3069.00 | 3.4796 |
+| 85900 | 3662.00 | 4.2631 | 2942.50 | 3.4255 | 88300 | 3794.00 | 4.2967 | 3074.50 | 3.4819 |
+| 88400 | 3799.50 | 4.2981 | 3080.00 | 3.4842 |
+| 86000 | 3667.50 | 4.2645 | 2948.00 | 3.4279 | 88500 | 3805.00 | 4.2994 | 3085.50 | 3.4864 |
+| 86100 | 3673.00 | 4.2660 | 2953.50 | 3.4303 | 88600 | 3810.50 | 4.3008 | 3091.00 | 3.4887 |
+| 86200 | 3678.50 | 4.2674 | 2959.00 | 3.4327 | 88700 | 3816.00 | 4.3021 | 3096.50 | 3.4910 |
+| 86300 | 3684.00 | 4.2688 | 2964.50 | 3.4351 | 88800 | 3821.50 | 4.3035 | 3102.00 | 3.4932 |
 
 139
 
-| 95900 | 4624.00 | 4.8217 | 3869.00 | 4.0344 | 98400 | 4774.00 | 4.8516 | 4019.00 | 4.0843 |
+| 86400 | 3689.50 | 4.2703 | 2970.00 | 3.4375 | 88900 | 3827.00 | 4.3048 | 3107.50 | 3.4955 |
 |---|---|---|---|---|---|---|---|---|---|
 
 140
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 98500 | 4780.00 | 4.8528 | 4025.00 | 4.0863 | 101000 | 4930.00 | 4.8812 | 4175.00 | 4.1337 |
-| 98600 | 4786.00 | 4.8540 | 4031.00 | 4.0882 | 101100 | 4936.00 | 4.8823 | 4181.00 | 4.1355 |
-| 98700 | 4792.00 | 4.8551 | 4037.00 | 4.0902 | 101200 | 4942.00 | 4.8834 | 4187.00 | 4.1374 |
-| 98800 | 4798.00 | 4.8563 | 4043.00 | 4.0921 | 101300 | 4948.00 | 4.8845 | 4193.00 | 4.1392 |
-| 98900 | 4804.00 | 4.8574 | 4049.00 | 4.0940 | 101400 | 4954.00 | 4.8856 | 4199.00 | 4.1410 |
-| 101500 | 4960.00 | 4.8867 | 4205.00 | 4.1429 |
-| 99000 | 4810.00 | 4.8586 | 4055.00 | 4.0960 | 101600 | 4966.00 | 4.8878 | 4211.00 | 4.1447 |
-| 99100 | 4816.00 | 4.8597 | 4061.00 | 4.0979 | 101700 | 4972.00 | 4.8889 | 4217.00 | 4.1465 |
-| 99200 | 4822.00 | 4.8609 | 4067.00 | 4.0998 | 101800 | 4978.00 | 4.8900 | 4223.00 | 4.1483 |
-| 99300 | 4828.00 | 4.8620 | 4073.00 | 4.1017 | 101900 | 4984.00 | 4.8911 | 4229.00 | 4.1501 |
-| 99400 | 4834.00 | 4.8632 | 4079.00 | 4.1036 |
-| 99500 | 4840.00 | 4.8643 | 4085.00 | 4.1055 | 102000 | 4990.00 | 4.8922 | 4235.00 | 4.1520 |
-| 99600 | 4846.00 | 4.8655 | 4091.00 | 4.1074 | 102100 | 4996.00 | 4.8932 | 4241.00 | 4.1538 |
-| 99700 | 4852.00 | 4.8666 | 4097.00 | 4.1093 | 102200 | 5002.00 | 4.8943 | 4247.00 | 4.1556 |
-| 99800 | 4858.00 | 4.8677 | 4103.00 | 4.1112 | 102300 | 5008.00 | 4.8954 | 4253.00 | 4.1574 |
-| 99900 | 4864.00 | 4.8689 | 4109.00 | 4.1131 | 102400 | 5014.00 | 4.8965 | 4259.00 | 4.1592 |
-| 102500 | 5020.00 | 4.8976 | 4265.00 | 4.1610 |
-| 100000 | 4870.00 | 4.8700 | 4115.00 | 4.1150 | 102600 | 5026.00 | 4.8986 | 4271.00 | 4.1628 |
-| 100100 | 4876.00 | 4.8711 | 4121.00 | 4.1169 | 102700 | 5032.00 | 4.8997 | 4277.00 | 4.1646 |
-| 100200 | 4882.00 | 4.8723 | 4127.00 | 4.1188 | 102800 | 5038.00 | 4.9008 | 4283.00 | 4.1663 |
-| 100300 | 4888.00 | 4.8734 | 4133.00 | 4.1206 | 102900 | 5044.00 | 4.9018 | 4289.00 | 4.1681 |
-| 100400 | 4894.00 | 4.8745 | 4139.00 | 4.1225 |
-| 100500 | 4900.00 | 4.8756 | 4145.00 | 4.1244 | 103000 | 5050.00 | 4.9029 | 4295.00 | 4.1699 |
-| 100600 | 4906.00 | 4.8767 | 4151.00 | 4.1262 | 103100 | 5056.00 | 4.9040 | 4301.00 | 4.1717 |
-| 100700 | 4912.00 | 4.8779 | 4157.00 | 4.1281 | 103200 | 5062.00 | 4.9050 | 4307.00 | 4.1734 |
-| 100800 | 4918.00 | 4.8790 | 4163.00 | 4.1300 | 103300 | 5068.00 | 4.9061 | 4313.00 | 4.1752 |
-| 100900 | 4924.00 | 4.8801 | 4169.00 | 4.1318 | 103400 | 5074.00 | 4.9072 | 4319.00 | 4.1770 |
+| 89000 | 3832.50 | 4.3062 | 3113.00 | 3.4978 | 91500 | 3970.00 | 4.3388 | 3250.50 | 3.5525 |
+| 89100 | 3838.00 | 4.3075 | 3118.50 | 3.5000 | 91600 | 3975.50 | 4.3401 | 3256.00 | 3.5546 |
+| 89200 | 3843.50 | 4.3089 | 3124.00 | 3.5022 | 91700 | 3981.00 | 4.3413 | 3261.50 | 3.5567 |
+| 89300 | 3849.00 | 4.3102 | 3129.50 | 3.5045 | 91800 | 3986.50 | 4.3426 | 3267.00 | 3.5588 |
+| 89400 | 3854.50 | 4.3115 | 3135.00 | 3.5067 | 91900 | 3992.00 | 4.3439 | 3272.50 | 3.5609 |
+| 89500 | 3860.00 | 4.3129 | 3140.50 | 3.5089 |
+| 89600 | 3865.50 | 4.3142 | 3146.00 | 3.5112 | 92000 | 3997.50 | 4.3451 | 3278.00 | 3.5630 |
+| 89700 | 3871.00 | 4.3155 | 3151.50 | 3.5134 | 92100 | 4003.00 | 4.3464 | 3283.50 | 3.5652 |
+| 89800 | 3876.50 | 4.3168 | 3157.00 | 3.5156 | 92200 | 4009.00 | 4.3482 | 3289.00 | 3.5673 |
+| 89900 | 3882.00 | 4.3181 | 3162.50 | 3.5178 | 92300 | 4015.00 | 4.3500 | 3294.50 | 3.5693 |
+| 92400 | 4021.00 | 4.3517 | 3300.00 | 3.5714 |
+| 90000 | 3887.50 | 4.3194 | 3168.00 | 3.5200 | 92500 | 4027.00 | 4.3535 | 3305.50 | 3.5735 |
+| 90100 | 3893.00 | 4.3208 | 3173.50 | 3.5222 | 92600 | 4033.00 | 4.3553 | 3311.00 | 3.5756 |
+| 90200 | 3898.50 | 4.3221 | 3179.00 | 3.5244 | 92700 | 4039.00 | 4.3571 | 3316.50 | 3.5777 |
+| 90300 | 3904.00 | 4.3234 | 3184.50 | 3.5266 | 92800 | 4045.00 | 4.3588 | 3322.00 | 3.5797 |
+| 90400 | 3909.50 | 4.3247 | 3190.00 | 3.5288 | 92900 | 4051.00 | 4.3606 | 3327.50 | 3.5818 |
+| 90500 | 3915.00 | 4.3260 | 3195.50 | 3.5309 |
+| 90600 | 3920.50 | 4.3273 | 3201.00 | 3.5331 | 93000 | 4057.00 | 4.3624 | 3333.00 | 3.5839 |
+| 90700 | 3926.00 | 4.3286 | 3206.50 | 3.5353 | 93100 | 4063.00 | 4.3641 | 3338.50 | 3.5859 |
+| 90800 | 3931.50 | 4.3299 | 3212.00 | 3.5374 | 93200 | 4069.00 | 4.3659 | 3344.00 | 3.5880 |
+| 90900 | 3937.00 | 4.3311 | 3217.50 | 3.5396 | 93300 | 4075.00 | 4.3676 | 3349.50 | 3.5900 |
+| 93400 | 4081.00 | 4.3694 | 3355.00 | 3.5921 |
+| 91000 | 3942.50 | 4.3324 | 3223.00 | 3.5418 | 93500 | 4087.00 | 4.3711 | 3360.50 | 3.5941 |
+| 91100 | 3948.00 | 4.3337 | 3228.50 | 3.5439 | 93600 | 4093.00 | 4.3729 | 3366.00 | 3.5962 |
+| 91200 | 3953.50 | 4.3350 | 3234.00 | 3.5461 | 93700 | 4099.00 | 4.3746 | 3371.50 | 3.5982 |
+| 91300 | 3959.00 | 4.3363 | 3239.50 | 3.5482 | 93800 | 4105.00 | 4.3763 | 3377.00 | 3.6002 |
+| 91400 | 3964.50 | 4.3375 | 3245.00 | 3.5503 | 93900 | 4111.00 | 4.3781 | 3382.50 | 3.6022 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 103500 | 5080.00 | 4.9082 | 4325.00 | 4.1787 | 106000 | 5230.00 | 4.9340 | 4475.00 | 4.2217 |
-| 103600 | 5086.00 | 4.9093 | 4331.00 | 4.1805 | 106100 | 5236.00 | 4.9350 | 4481.00 | 4.2234 |
-| 103700 | 5092.00 | 4.9103 | 4337.00 | 4.1823 | 106200 | 5242.00 | 4.9360 | 4487.00 | 4.2250 |
-| 103800 | 5098.00 | 4.9114 | 4343.00 | 4.1840 | 106300 | 5248.00 | 4.9370 | 4493.00 | 4.2267 |
-| 103900 | 5104.00 | 4.9124 | 4349.00 | 4.1858 | 106400 | 5254.00 | 4.9380 | 4499.00 | 4.2284 |
-| 106500 | 5260.00 | 4.9390 | 4505.00 | 4.2300 |
-| 104000 | 5110.00 | 4.9135 | 4355.00 | 4.1875 | 106600 | 5266.00 | 4.9400 | 4511.00 | 4.2317 |
-| 104100 | 5116.00 | 4.9145 | 4361.00 | 4.1892 | 106700 | 5272.00 | 4.9410 | 4517.00 | 4.2334 |
-| 104200 | 5122.00 | 4.9155 | 4367.00 | 4.1910 | 106800 | 5278.00 | 4.9419 | 4523.00 | 4.2350 |
-| 104300 | 5128.00 | 4.9166 | 4373.00 | 4.1927 | 106900 | 5284.00 | 4.9429 | 4529.00 | 4.2367 |
-| 104400 | 5134.00 | 4.9176 | 4379.00 | 4.1944 |
-| 104500 | 5140.00 | 4.9187 | 4385.00 | 4.1962 | 107000 | 5290.00 | 4.9439 | 4535.00 | 4.2383 |
-| 104600 | 5146.00 | 4.9197 | 4391.00 | 4.1979 | 107100 | 5296.00 | 4.9449 | 4541.00 | 4.2400 |
-| 104700 | 5152.00 | 4.9207 | 4397.00 | 4.1996 | 107200 | 5302.00 | 4.9459 | 4547.00 | 4.2416 |
-| 104800 | 5158.00 | 4.9218 | 4403.00 | 4.2013 | 107300 | 5308.00 | 4.9469 | 4553.00 | 4.2432 |
-| 104900 | 5164.00 | 4.9228 | 4409.00 | 4.2031 | 107400 | 5314.00 | 4.9479 | 4559.00 | 4.2449 |
-| 107500 | 5320.00 | 4.9488 | 4565.00 | 4.2465 |
-| 105000 | 5170.00 | 4.9238 | 4415.00 | 4.2048 | 107600 | 5326.00 | 4.9498 | 4571.00 | 4.2481 |
-| 105100 | 5176.00 | 4.9248 | 4421.00 | 4.2065 | 107700 | 5332.00 | 4.9508 | 4577.00 | 4.2498 |
-| 105200 | 5182.00 | 4.9259 | 4427.00 | 4.2082 | 107800 | 5338.00 | 4.9518 | 4583.00 | 4.2514 |
-| 105300 | 5188.00 | 4.9269 | 4433.00 | 4.2099 | 107900 | 5344.00 | 4.9527 | 4589.00 | 4.2530 |
-| 105400 | 5194.00 | 4.9279 | 4439.00 | 4.2116 |
-| 105500 | 5200.00 | 4.9289 | 4445.00 | 4.2133 | 108000 | 5350.00 | 4.9537 | 4595.00 | 4.2546 |
-| 105600 | 5206.00 | 4.9299 | 4451.00 | 4.2150 | 108100 | 5356.00 | 4.9547 | 4601.00 | 4.2562 |
-| 105700 | 5212.00 | 4.9309 | 4457.00 | 4.2167 | 108200 | 5362.00 | 4.9556 | 4607.00 | 4.2579 |
-| 105800 | 5218.00 | 4.9319 | 4463.00 | 4.2183 | 108300 | 5368.00 | 4.9566 | 4613.00 | 4.2595 |
+| 94000 | 4117.00 | 4.3798 | 3388.00 | 3.6043 | 96500 | 4267.00 | 4.4218 | 3525.50 | 3.6534 |
+| 94100 | 4123.00 | 4.3815 | 3393.50 | 3.6063 | 96600 | 4273.00 | 4.4234 | 3531.00 | 3.6553 |
+| 94200 | 4129.00 | 4.3832 | 3399.00 | 3.6083 | 96700 | 4279.00 | 4.4250 | 3536.50 | 3.6572 |
+| 94300 | 4135.00 | 4.3849 | 3404.50 | 3.6103 | 96800 | 4285.00 | 4.4267 | 3542.00 | 3.6591 |
+| 94400 | 4141.00 | 4.3867 | 3410.00 | 3.6123 | 96900 | 4291.00 | 4.4283 | 3547.50 | 3.6610 |
+| 94500 | 4147.00 | 4.3884 | 3415.50 | 3.6143 |
+| 94600 | 4153.00 | 4.3901 | 3421.00 | 3.6163 | 97000 | 4297.00 | 4.4299 | 3553.00 | 3.6629 |
+| 94700 | 4159.00 | 4.3918 | 3426.50 | 3.6183 | 97100 | 4303.00 | 4.4315 | 3558.50 | 3.6648 |
+| 94800 | 4165.00 | 4.3935 | 3432.00 | 3.6203 | 97200 | 4309.00 | 4.4331 | 3564.00 | 3.6667 |
+| 94900 | 4171.00 | 4.3952 | 3437.50 | 3.6222 | 97300 | 4315.00 | 4.4347 | 3569.50 | 3.6686 |
+| 97400 | 4321.00 | 4.4363 | 3575.00 | 3.6704 |
+| 95000 | 4177.00 | 4.3968 | 3443.00 | 3.6242 | 97500 | 4327.00 | 4.4380 | 3580.50 | 3.6723 |
+| 95100 | 4183.00 | 4.3985 | 3448.50 | 3.6262 | 97600 | 4333.00 | 4.4396 | 3586.00 | 3.6742 |
+| 95200 | 4189.00 | 4.4002 | 3454.00 | 3.6282 | 97700 | 4339.00 | 4.4412 | 3591.50 | 3.6761 |
+| 95300 | 4195.00 | 4.4019 | 3459.50 | 3.6301 | 97800 | 4345.00 | 4.4427 | 3597.00 | 3.6779 |
+| 95400 | 4201.00 | 4.4036 | 3465.00 | 3.6321 | 97900 | 4351.00 | 4.4443 | 3602.50 | 3.6798 |
+| 95500 | 4207.00 | 4.4052 | 3470.50 | 3.6340 |
+| 95600 | 4213.00 | 4.4069 | 3476.00 | 3.6360 | 98000 | 4357.00 | 4.4459 | 3608.00 | 3.6816 |
+| 95700 | 4219.00 | 4.4086 | 3481.50 | 3.6379 | 98100 | 4363.00 | 4.4475 | 3613.50 | 3.6835 |
+| 95800 | 4225.00 | 4.4102 | 3487.00 | 3.6399 | 98200 | 4369.00 | 4.4491 | 3619.00 | 3.6853 |
+| 95900 | 4231.00 | 4.4119 | 3492.50 | 3.6418 | 98300 | 4375.00 | 4.4507 | 3624.50 | 3.6872 |
+| 98400 | 4381.00 | 4.4522 | 3630.00 | 3.6890 |
+| 96000 | 4237.00 | 4.4135 | 3498.00 | 3.6438 | 98500 | 4387.00 | 4.4538 | 3635.50 | 3.6909 |
+| 96100 | 4243.00 | 4.4152 | 3503.50 | 3.6457 | 98600 | 4393.00 | 4.4554 | 3641.00 | 3.6927 |
+| 96200 | 4249.00 | 4.4168 | 3509.00 | 3.6476 | 98700 | 4399.00 | 4.4569 | 3646.50 | 3.6945 |
+| 96300 | 4255.00 | 4.4185 | 3514.50 | 3.6495 | 98800 | 4405.00 | 4.4585 | 3652.00 | 3.6964 |
 
 141
 
-| 105900 | 5224.00 | 4.9330 | 4469.00 | 4.2200 | 108400 | 5374.00 | 4.9576 | 4619.00 | 4.2611 |
+| 96400 | 4261.00 | 4.4201 | 3520.00 | 3.6515 | 98900 | 4411.00 | 4.4601 | 3657.50 | 3.6982 |
 |---|---|---|---|---|---|---|---|---|---|
 
 142
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 108500 | 5380.00 | 4.9585 | 4625.00 | 4.2627 | 111000 | 5530.00 | 4.9820 | 4775.00 | 4.3018 |
-| 108600 | 5386.00 | 4.9595 | 4631.00 | 4.2643 | 111100 | 5536.00 | 4.9829 | 4781.00 | 4.3033 |
-| 108700 | 5392.00 | 4.9604 | 4637.00 | 4.2659 | 111200 | 5542.00 | 4.9838 | 4787.00 | 4.3049 |
-| 108800 | 5398.00 | 4.9614 | 4643.00 | 4.2675 | 111300 | 5548.00 | 4.9847 | 4793.00 | 4.3064 |
-| 108900 | 5404.00 | 4.9624 | 4649.00 | 4.2691 | 111400 | 5554.00 | 4.9856 | 4799.00 | 4.3079 |
-| 111500 | 5560.00 | 4.9865 | 4805.00 | 4.3094 |
-| 109000 | 5410.00 | 4.9633 | 4655.00 | 4.2706 | 111600 | 5566.00 | 4.9875 | 4811.00 | 4.3109 |
-| 109100 | 5416.00 | 4.9643 | 4661.00 | 4.2722 | 111700 | 5572.00 | 4.9884 | 4817.00 | 4.3124 |
-| 109200 | 5422.00 | 4.9652 | 4667.00 | 4.2738 | 111800 | 5578.00 | 4.9893 | 4823.00 | 4.3140 |
-| 109300 | 5428.00 | 4.9661 | 4673.00 | 4.2754 | 111900 | 5584.00 | 4.9902 | 4829.00 | 4.3155 |
-| 109400 | 5434.00 | 4.9671 | 4679.00 | 4.2770 |
-| 109500 | 5440.00 | 4.9680 | 4685.00 | 4.2785 | 112000 | 5590.00 | 4.9911 | 4835.00 | 4.3170 |
-| 109600 | 5446.00 | 4.9690 | 4691.00 | 4.2801 | 112100 | 5596.00 | 4.9920 | 4841.00 | 4.3185 |
-| 109700 | 5452.00 | 4.9699 | 4697.00 | 4.2817 | 112200 | 5602.00 | 4.9929 | 4847.00 | 4.3200 |
-| 109800 | 5458.00 | 4.9709 | 4703.00 | 4.2832 | 112300 | 5608.00 | 4.9938 | 4853.00 | 4.3215 |
-| 109900 | 5464.00 | 4.9718 | 4709.00 | 4.2848 | 112400 | 5614.00 | 4.9947 | 4859.00 | 4.3230 |
-| 112500 | 5620.00 | 4.9956 | 4865.00 | 4.3244 |
-| 110000 | 5470.00 | 4.9727 | 4715.00 | 4.2864 | 112600 | 5626.00 | 4.9964 | 4871.00 | 4.3259 |
-| 110100 | 5476.00 | 4.9737 | 4721.00 | 4.2879 | 112700 | 5632.00 | 4.9973 | 4877.00 | 4.3274 |
-| 110200 | 5482.00 | 4.9746 | 4727.00 | 4.2895 | 112800 | 5638.00 | 4.9982 | 4883.00 | 4.3289 |
-| 110300 | 5488.00 | 4.9755 | 4733.00 | 4.2910 | 112900 | 5644.00 | 4.9991 | 4889.00 | 4.3304 |
-| 110400 | 5494.00 | 4.9764 | 4739.00 | 4.2926 |
-| 110500 | 5500.00 | 4.9774 | 4745.00 | 4.2941 | 113000 | 5650.00 | 5.0000 | 4895.00 | 4.3319 |
-| 110600 | 5506.00 | 4.9783 | 4751.00 | 4.2957 | 113100 | 5656.00 | 5.0009 | 4901.00 | 4.3333 |
-| 110700 | 5512.00 | 4.9792 | 4757.00 | 4.2972 | 113200 | 5662.00 | 5.0018 | 4907.00 | 4.3348 |
-| 110800 | 5518.00 | 4.9801 | 4763.00 | 4.2987 | 113300 | 5668.00 | 5.0026 | 4913.00 | 4.3363 |
-| 110900 | 5524.00 | 4.9811 | 4769.00 | 4.3003 | 113400 | 5674.00 | 5.0035 | 4919.00 | 4.3377 |
+| 99000 | 4417.00 | 4.4616 | 3663.00 | 3.7000 | 101500 | 4567.00 | 4.4995 | 3800.50 | 3.7443 |
+| 99100 | 4423.00 | 4.4632 | 3668.50 | 3.7018 | 101600 | 4573.00 | 4.5010 | 3806.00 | 3.7461 |
+| 99200 | 4429.00 | 4.4647 | 3674.00 | 3.7036 | 101700 | 4579.00 | 4.5025 | 3811.50 | 3.7478 |
+| 99300 | 4435.00 | 4.4663 | 3679.50 | 3.7054 | 101800 | 4585.00 | 4.5039 | 3817.00 | 3.7495 |
+| 99400 | 4441.00 | 4.4678 | 3685.00 | 3.7072 | 101900 | 4591.00 | 4.5054 | 3822.50 | 3.7512 |
+| 99500 | 4447.00 | 4.4694 | 3690.50 | 3.7091 |
+| 99600 | 4453.00 | 4.4709 | 3696.00 | 3.7108 | 102000 | 4597.00 | 4.5069 | 3828.00 | 3.7529 |
+| 99700 | 4459.00 | 4.4724 | 3701.50 | 3.7126 | 102100 | 4603.00 | 4.5083 | 3833.50 | 3.7547 |
+| 99800 | 4465.00 | 4.4740 | 3707.00 | 3.7144 | 102200 | 4609.00 | 4.5098 | 3839.00 | 3.7564 |
+| 99900 | 4471.00 | 4.4755 | 3712.50 | 3.7162 | 102300 | 4615.00 | 4.5112 | 3844.50 | 3.7581 |
+| 102400 | 4621.00 | 4.5127 | 3850.00 | 3.7598 |
+| 100000 | 4477.00 | 4.4770 | 3718.00 | 3.7180 | 102500 | 4627.00 | 4.5142 | 3855.50 | 3.7615 |
+| 100100 | 4483.00 | 4.4785 | 3723.50 | 3.7198 | 102600 | 4633.00 | 4.5156 | 3861.00 | 3.7632 |
+| 100200 | 4489.00 | 4.4800 | 3729.00 | 3.7216 | 102700 | 4639.00 | 4.5170 | 3866.50 | 3.7649 |
+| 100300 | 4495.00 | 4.4816 | 3734.50 | 3.7233 | 102800 | 4645.00 | 4.5185 | 3872.00 | 3.7665 |
+| 100400 | 4501.00 | 4.4831 | 3740.00 | 3.7251 | 102900 | 4651.00 | 4.5199 | 3877.50 | 3.7682 |
+| 100500 | 4507.00 | 4.4846 | 3745.50 | 3.7269 |
+| 100600 | 4513.00 | 4.4861 | 3751.00 | 3.7286 | 103000 | 4657.00 | 4.5214 | 3883.00 | 3.7699 |
+| 100700 | 4519.00 | 4.4876 | 3756.50 | 3.7304 | 103100 | 4663.00 | 4.5228 | 3888.50 | 3.7716 |
+| 100800 | 4525.00 | 4.4891 | 3762.00 | 3.7321 | 103200 | 4669.00 | 4.5242 | 3894.00 | 3.7733 |
+| 100900 | 4531.00 | 4.4906 | 3767.50 | 3.7339 | 103300 | 4675.00 | 4.5257 | 3899.50 | 3.7749 |
+| 103400 | 4681.00 | 4.5271 | 3905.00 | 3.7766 |
+| 101000 | 4537.00 | 4.4921 | 3773.00 | 3.7356 | 103500 | 4687.00 | 4.5285 | 3910.50 | 3.7783 |
+| 101100 | 4543.00 | 4.4936 | 3778.50 | 3.7374 | 103600 | 4693.00 | 4.5299 | 3916.00 | 3.7799 |
+| 101200 | 4549.00 | 4.4951 | 3784.00 | 3.7391 | 103700 | 4699.00 | 4.5313 | 3921.50 | 3.7816 |
+| 101300 | 4555.00 | 4.4965 | 3789.50 | 3.7409 | 103800 | 4705.00 | 4.5328 | 3927.00 | 3.7832 |
+| 101400 | 4561.00 | 4.4980 | 3795.00 | 3.7426 | 103900 | 4711.00 | 4.5342 | 3932.50 | 3.7849 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 113500 | 5680.00 | 5.0044 | 4925.00 | 4.3392 | 116000 | 5830.00 | 5.0259 | 5075.00 | 4.3750 |
-| 113600 | 5686.00 | 5.0053 | 4931.00 | 4.3407 | 116100 | 5836.00 | 5.0267 | 5081.00 | 4.3764 |
-| 113700 | 5692.00 | 5.0062 | 4937.00 | 4.3421 | 116200 | 5842.00 | 5.0275 | 5087.00 | 4.3778 |
-| 113800 | 5698.00 | 5.0070 | 4943.00 | 4.3436 | 116300 | 5848.00 | 5.0284 | 5093.00 | 4.3792 |
-| 113900 | 5704.00 | 5.0079 | 4949.00 | 4.3450 | 116400 | 5854.00 | 5.0292 | 5099.00 | 4.3806 |
-| 116500 | 5860.00 | 5.0300 | 5105.00 | 4.3820 |
-| 114000 | 5710.00 | 5.0088 | 4955.00 | 4.3465 | 116600 | 5866.00 | 5.0309 | 5111.00 | 4.3834 |
-| 114100 | 5716.00 | 5.0096 | 4961.00 | 4.3479 | 116700 | 5872.00 | 5.0317 | 5117.00 | 4.3847 |
-| 114200 | 5722.00 | 5.0105 | 4967.00 | 4.3494 | 116800 | 5878.00 | 5.0325 | 5123.00 | 4.3861 |
-| 114300 | 5728.00 | 5.0114 | 4973.00 | 4.3508 | 116900 | 5884.00 | 5.0334 | 5129.00 | 4.3875 |
-| 114400 | 5734.00 | 5.0122 | 4979.00 | 4.3523 |
-| 114500 | 5740.00 | 5.0131 | 4985.00 | 4.3537 | 117000 | 5890.00 | 5.0342 | 5135.00 | 4.3889 |
-| 114600 | 5746.00 | 5.0140 | 4991.00 | 4.3551 | 117100 | 5896.00 | 5.0350 | 5141.00 | 4.3903 |
-| 114700 | 5752.00 | 5.0148 | 4997.00 | 4.3566 | 117200 | 5902.00 | 5.0358 | 5147.00 | 4.3916 |
-| 114800 | 5758.00 | 5.0157 | 5003.00 | 4.3580 | 117300 | 5908.00 | 5.0367 | 5153.00 | 4.3930 |
-| 114900 | 5764.00 | 5.0165 | 5009.00 | 4.3594 | 117400 | 5914.00 | 5.0375 | 5159.00 | 4.3944 |
-| 117500 | 5920.00 | 5.0383 | 5165.00 | 4.3957 |
-| 115000 | 5770.00 | 5.0174 | 5015.00 | 4.3609 | 117600 | 5926.00 | 5.0391 | 5171.00 | 4.3971 |
-| 115100 | 5776.00 | 5.0182 | 5021.00 | 4.3623 | 117700 | 5932.00 | 5.0399 | 5177.00 | 4.3985 |
-| 115200 | 5782.00 | 5.0191 | 5027.00 | 4.3637 | 117800 | 5938.00 | 5.0407 | 5183.00 | 4.3998 |
-| 115300 | 5788.00 | 5.0199 | 5033.00 | 4.3651 | 117900 | 5944.00 | 5.0416 | 5189.00 | 4.4012 |
-| 115400 | 5794.00 | 5.0208 | 5039.00 | 4.3666 |
-| 115500 | 5800.00 | 5.0216 | 5045.00 | 4.3680 | 118000 | 5950.00 | 5.0424 | 5195.00 | 4.4025 |
-| 115600 | 5806.00 | 5.0225 | 5051.00 | 4.3694 | 118100 | 5956.00 | 5.0432 | 5201.00 | 4.4039 |
-| 115700 | 5812.00 | 5.0233 | 5057.00 | 4.3708 | 118200 | 5962.00 | 5.0440 | 5207.00 | 4.4052 |
-| 115800 | 5818.00 | 5.0242 | 5063.00 | 4.3722 | 118300 | 5968.00 | 5.0448 | 5213.00 | 4.4066 |
+| 104000 | 4717.00 | 4.5356 | 3938.00 | 3.7865 | 106500 | 4867.00 | 4.5700 | 4075.50 | 3.8268 |
+| 104100 | 4723.00 | 4.5370 | 3943.50 | 3.7882 | 106600 | 4873.00 | 4.5713 | 4081.00 | 3.8283 |
+| 104200 | 4729.00 | 4.5384 | 3949.00 | 3.7898 | 106700 | 4879.00 | 4.5726 | 4086.50 | 3.8299 |
+| 104300 | 4735.00 | 4.5398 | 3954.50 | 3.7915 | 106800 | 4885.00 | 4.5740 | 4092.00 | 3.8315 |
+| 104400 | 4741.00 | 4.5412 | 3960.00 | 3.7931 | 106900 | 4891.00 | 4.5753 | 4097.50 | 3.8330 |
+| 104500 | 4747.00 | 4.5426 | 3965.50 | 3.7947 |
+| 104600 | 4753.00 | 4.5440 | 3971.00 | 3.7964 | 107000 | 4897.00 | 4.5766 | 4103.00 | 3.8346 |
+| 104700 | 4759.00 | 4.5454 | 3976.50 | 3.7980 | 107100 | 4903.00 | 4.5780 | 4108.50 | 3.8361 |
+| 104800 | 4765.00 | 4.5468 | 3982.00 | 3.7996 | 107200 | 4909.00 | 4.5793 | 4114.00 | 3.8377 |
+| 104900 | 4771.00 | 4.5481 | 3987.50 | 3.8012 | 107300 | 4915.00 | 4.5806 | 4119.50 | 3.8392 |
+| 107400 | 4921.00 | 4.5819 | 4125.00 | 3.8408 |
+| 105000 | 4777.00 | 4.5495 | 3993.00 | 3.8029 | 107500 | 4927.00 | 4.5833 | 4130.50 | 3.8423 |
+| 105100 | 4783.00 | 4.5509 | 3998.50 | 3.8045 | 107600 | 4933.00 | 4.5846 | 4136.00 | 3.8439 |
+| 105200 | 4789.00 | 4.5523 | 4004.00 | 3.8061 | 107700 | 4939.00 | 4.5859 | 4141.50 | 3.8454 |
+| 105300 | 4795.00 | 4.5537 | 4009.50 | 3.8077 | 107800 | 4945.00 | 4.5872 | 4147.00 | 3.8469 |
+| 105400 | 4801.00 | 4.5550 | 4015.00 | 3.8093 | 107900 | 4951.00 | 4.5885 | 4152.50 | 3.8485 |
+| 105500 | 4807.00 | 4.5564 | 4020.50 | 3.8109 |
+| 105600 | 4813.00 | 4.5578 | 4026.00 | 3.8125 | 108000 | 4957.00 | 4.5898 | 4158.00 | 3.8500 |
+| 105700 | 4819.00 | 4.5591 | 4031.50 | 3.8141 | 108100 | 4963.00 | 4.5911 | 4163.50 | 3.8515 |
+| 105800 | 4825.00 | 4.5605 | 4037.00 | 3.8157 | 108200 | 4969.00 | 4.5924 | 4169.00 | 3.8531 |
+| 105900 | 4831.00 | 4.5619 | 4042.50 | 3.8173 | 108300 | 4975.00 | 4.5937 | 4174.50 | 3.8546 |
+| 108400 | 4981.00 | 4.5950 | 4180.00 | 3.8561 |
+| 106000 | 4837.00 | 4.5632 | 4048.00 | 3.8189 | 108500 | 4987.00 | 4.5963 | 4185.50 | 3.8576 |
+| 106100 | 4843.00 | 4.5646 | 4053.50 | 3.8205 | 108600 | 4993.00 | 4.5976 | 4191.00 | 3.8591 |
+| 106200 | 4849.00 | 4.5659 | 4059.00 | 3.8220 | 108700 | 4999.00 | 4.5989 | 4196.50 | 3.8606 |
+| 106300 | 4855.00 | 4.5673 | 4064.50 | 3.8236 | 108800 | 5005.00 | 4.6002 | 4202.00 | 3.8621 |
 
 143
 
-| 115900 | 5824.00 | 5.0250 | 5069.00 | 4.3736 | 118400 | 5974.00 | 5.0456 | 5219.00 | 4.4079 |
+| 106400 | 4861.00 | 4.5686 | 4070.00 | 3.8252 | 108900 | 5011.00 | 4.6015 | 4207.50 | 3.8636 |
 |---|---|---|---|---|---|---|---|---|---|
 
 144
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 118500 | 5980.00 | 5.0464 | 5225.00 | 4.4093 | 121000 | 6130.00 | 5.0661 | 5375.00 | 4.4421 |
-| 118600 | 5986.00 | 5.0472 | 5231.00 | 4.4106 | 121100 | 6136.00 | 5.0669 | 5381.00 | 4.4434 |
-| 118700 | 5992.00 | 5.0480 | 5237.00 | 4.4120 | 121200 | 6142.00 | 5.0677 | 5387.00 | 4.4447 |
-| 118800 | 5998.00 | 5.0488 | 5243.00 | 4.4133 | 121300 | 6148.00 | 5.0684 | 5393.00 | 4.4460 |
-| 118900 | 6004.00 | 5.0496 | 5249.00 | 4.4146 | 121400 | 6154.00 | 5.0692 | 5399.00 | 4.4473 |
-| 121500 | 6160.00 | 5.0700 | 5405.00 | 4.4486 |
-| 119000 | 6010.00 | 5.0504 | 5255.00 | 4.4160 | 121600 | 6166.00 | 5.0707 | 5411.00 | 4.4498 |
-| 119100 | 6016.00 | 5.0512 | 5261.00 | 4.4173 | 121700 | 6172.00 | 5.0715 | 5417.00 | 4.4511 |
-| 119200 | 6022.00 | 5.0520 | 5267.00 | 4.4186 | 121800 | 6178.00 | 5.0722 | 5423.00 | 4.4524 |
-| 119300 | 6028.00 | 5.0528 | 5273.00 | 4.4199 | 121900 | 6184.00 | 5.0730 | 5429.00 | 4.4537 |
-| 119400 | 6034.00 | 5.0536 | 5279.00 | 4.4213 |
-| 119500 | 6040.00 | 5.0544 | 5285.00 | 4.4226 | 122000 | 6190.00 | 5.0738 | 5435.00 | 4.4549 |
-| 119600 | 6046.00 | 5.0552 | 5291.00 | 4.4239 | 122100 | 6196.00 | 5.0745 | 5441.00 | 4.4562 |
-| 119700 | 6052.00 | 5.0560 | 5297.00 | 4.4252 | 122200 | 6202.00 | 5.0753 | 5447.00 | 4.4574 |
-| 119800 | 6058.00 | 5.0568 | 5303.00 | 4.4265 | 122300 | 6208.00 | 5.0760 | 5453.00 | 4.4587 |
-| 119900 | 6064.00 | 5.0575 | 5309.00 | 4.4279 | 122400 | 6214.00 | 5.0768 | 5459.00 | 4.4600 |
-| 122500 | 6220.00 | 5.0776 | 5465.00 | 4.4612 |
-| 120000 | 6070.00 | 5.0583 | 5315.00 | 4.4292 | 122600 | 6226.00 | 5.0783 | 5471.00 | 4.4625 |
-| 120100 | 6076.00 | 5.0591 | 5321.00 | 4.4305 | 122700 | 6232.00 | 5.0791 | 5477.00 | 4.4637 |
-| 120200 | 6082.00 | 5.0599 | 5327.00 | 4.4318 | 122800 | 6238.00 | 5.0798 | 5483.00 | 4.4650 |
-| 120300 | 6088.00 | 5.0607 | 5333.00 | 4.4331 | 122900 | 6244.00 | 5.0806 | 5489.00 | 4.4662 |
-| 120400 | 6094.00 | 5.0615 | 5339.00 | 4.4344 |
-| 120500 | 6100.00 | 5.0622 | 5345.00 | 4.4357 | 123000 | 6250.00 | 5.0813 | 5495.00 | 4.4675 |
-| 120600 | 6106.00 | 5.0630 | 5351.00 | 4.4370 | 123100 | 6256.00 | 5.0820 | 5501.00 | 4.4687 |
-| 120700 | 6112.00 | 5.0638 | 5357.00 | 4.4383 | 123200 | 6262.00 | 5.0828 | 5507.00 | 4.4700 |
-| 120800 | 6118.00 | 5.0646 | 5363.00 | 4.4396 | 123300 | 6268.00 | 5.0835 | 5513.00 | 4.4712 |
-| 120900 | 6124.00 | 5.0653 | 5369.00 | 4.4409 | 123400 | 6274.00 | 5.0843 | 5519.00 | 4.4724 |
+| 109000 | 5017.00 | 4.6028 | 4213.00 | 3.8651 | 111500 | 5167.00 | 4.6341 | 4350.50 | 3.9018 |
+| 109100 | 5023.00 | 4.6040 | 4218.50 | 3.8666 | 111600 | 5173.00 | 4.6353 | 4356.00 | 3.9032 |
+| 109200 | 5029.00 | 4.6053 | 4224.00 | 3.8681 | 111700 | 5179.00 | 4.6365 | 4361.50 | 3.9047 |
+| 109300 | 5035.00 | 4.6066 | 4229.50 | 3.8696 | 111800 | 5185.00 | 4.6378 | 4367.00 | 3.9061 |
+| 109400 | 5041.00 | 4.6079 | 4235.00 | 3.8711 | 111900 | 5191.00 | 4.6390 | 4372.50 | 3.9075 |
+| 109500 | 5047.00 | 4.6091 | 4240.50 | 3.8726 |
+| 109600 | 5053.00 | 4.6104 | 4246.00 | 3.8741 | 112000 | 5197.00 | 4.6402 | 4378.00 | 3.9089 |
+| 109700 | 5059.00 | 4.6117 | 4251.50 | 3.8756 | 112100 | 5203.00 | 4.6414 | 4383.50 | 3.9104 |
+| 109800 | 5065.00 | 4.6129 | 4257.00 | 3.8771 | 112200 | 5209.00 | 4.6426 | 4389.00 | 3.9118 |
+| 109900 | 5071.00 | 4.6142 | 4262.50 | 3.8785 | 112300 | 5215.00 | 4.6438 | 4394.50 | 3.9132 |
+| 112400 | 5221.00 | 4.6450 | 4400.00 | 3.9146 |
+| 110000 | 5077.00 | 4.6155 | 4268.00 | 3.8800 | 112500 | 5227.00 | 4.6462 | 4405.50 | 3.9160 |
+| 110100 | 5083.00 | 4.6167 | 4273.50 | 3.8815 | 112600 | 5233.00 | 4.6474 | 4411.00 | 3.9174 |
+| 110200 | 5089.00 | 4.6180 | 4279.00 | 3.8829 | 112700 | 5239.00 | 4.6486 | 4416.50 | 3.9188 |
+| 110300 | 5095.00 | 4.6192 | 4284.50 | 3.8844 | 112800 | 5245.00 | 4.6498 | 4422.00 | 3.9202 |
+| 110400 | 5101.00 | 4.6205 | 4290.00 | 3.8859 | 112900 | 5251.00 | 4.6510 | 4427.50 | 3.9216 |
+| 110500 | 5107.00 | 4.6217 | 4295.50 | 3.8873 |
+| 110600 | 5113.00 | 4.6230 | 4301.00 | 3.8888 | 113000 | 5257.00 | 4.6522 | 4433.00 | 3.9230 |
+| 110700 | 5119.00 | 4.6242 | 4306.50 | 3.8902 | 113100 | 5263.00 | 4.6534 | 4438.50 | 3.9244 |
+| 110800 | 5125.00 | 4.6255 | 4312.00 | 3.8917 | 113200 | 5269.00 | 4.6546 | 4444.00 | 3.9258 |
+| 110900 | 5131.00 | 4.6267 | 4317.50 | 3.8932 | 113300 | 5275.00 | 4.6558 | 4449.50 | 3.9272 |
+| 113400 | 5281.00 | 4.6570 | 4455.00 | 3.9286 |
+| 111000 | 5137.00 | 4.6279 | 4323.00 | 3.8946 | 113500 | 5287.00 | 4.6582 | 4460.50 | 3.9300 |
+| 111100 | 5143.00 | 4.6292 | 4328.50 | 3.8960 | 113600 | 5293.00 | 4.6593 | 4466.00 | 3.9313 |
+| 111200 | 5149.00 | 4.6304 | 4334.00 | 3.8975 | 113700 | 5299.00 | 4.6605 | 4471.50 | 3.9327 |
+| 111300 | 5155.00 | 4.6316 | 4339.50 | 3.8989 | 113800 | 5305.00 | 4.6617 | 4477.00 | 3.9341 |
+| 111400 | 5161.00 | 4.6329 | 4345.00 | 3.9004 | 113900 | 5311.00 | 4.6629 | 4482.50 | 3.9355 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 123500 | 6280.00 | 5.0850 | 5525.00 | 4.4737 | 126000 | 6430.00 | 5.1032 | 5675.00 | 4.5040 |
-| 123600 | 6286.00 | 5.0858 | 5531.00 | 4.4749 | 126100 | 6436.00 | 5.1039 | 5681.00 | 4.5052 |
-| 123700 | 6292.00 | 5.0865 | 5537.00 | 4.4762 | 126200 | 6442.00 | 5.1046 | 5687.00 | 4.5063 |
-| 123800 | 6298.00 | 5.0872 | 5543.00 | 4.4774 | 126300 | 6448.00 | 5.1053 | 5693.00 | 4.5075 |
-| 123900 | 6304.00 | 5.0880 | 5549.00 | 4.4786 | 126400 | 6454.00 | 5.1060 | 5699.00 | 4.5087 |
-| 126500 | 6460.00 | 5.1067 | 5705.00 | 4.5099 |
-| 124000 | 6310.00 | 5.0887 | 5555.00 | 4.4798 | 126600 | 6466.00 | 5.1074 | 5711.00 | 4.5111 |
-| 124100 | 6316.00 | 5.0894 | 5561.00 | 4.4811 | 126700 | 6472.00 | 5.1081 | 5717.00 | 4.5122 |
-| 124200 | 6322.00 | 5.0902 | 5567.00 | 4.4823 | 126800 | 6478.00 | 5.1088 | 5723.00 | 4.5134 |
-| 124300 | 6328.00 | 5.0909 | 5573.00 | 4.4835 | 126900 | 6484.00 | 5.1095 | 5729.00 | 4.5146 |
-| 124400 | 6334.00 | 5.0916 | 5579.00 | 4.4847 |
-| 124500 | 6340.00 | 5.0924 | 5585.00 | 4.4859 | 127000 | 6490.00 | 5.1102 | 5735.00 | 4.5157 |
-| 124600 | 6346.00 | 5.0931 | 5591.00 | 4.4872 | 127100 | 6496.00 | 5.1109 | 5741.00 | 4.5169 |
-| 124700 | 6352.00 | 5.0938 | 5597.00 | 4.4884 | 127200 | 6502.00 | 5.1116 | 5747.00 | 4.5181 |
-| 124800 | 6358.00 | 5.0946 | 5603.00 | 4.4896 | 127300 | 6508.00 | 5.1123 | 5753.00 | 4.5192 |
-| 124900 | 6364.00 | 5.0953 | 5609.00 | 4.4908 | 127400 | 6514.00 | 5.1130 | 5759.00 | 4.5204 |
-| 127500 | 6520.00 | 5.1137 | 5765.00 | 4.5216 |
-| 125000 | 6370.00 | 5.0960 | 5615.00 | 4.4920 | 127600 | 6526.00 | 5.1144 | 5771.00 | 4.5227 |
-| 125100 | 6376.00 | 5.0967 | 5621.00 | 4.4932 | 127700 | 6532.00 | 5.1151 | 5777.00 | 4.5239 |
-| 125200 | 6382.00 | 5.0974 | 5627.00 | 4.4944 | 127800 | 6538.00 | 5.1158 | 5783.00 | 4.5250 |
-| 125300 | 6388.00 | 5.0982 | 5633.00 | 4.4956 | 127900 | 6544.00 | 5.1165 | 5789.00 | 4.5262 |
-| 125400 | 6394.00 | 5.0989 | 5639.00 | 4.4968 |
-| 125500 | 6400.00 | 5.0996 | 5645.00 | 4.4980 | 128000 | 6550.00 | 5.1172 | 5795.00 | 4.5273 |
-| 125600 | 6406.00 | 5.1003 | 5651.00 | 4.4992 | 128100 | 6556.00 | 5.1179 | 5801.00 | 4.5285 |
-| 125700 | 6412.00 | 5.1010 | 5657.00 | 4.5004 | 128200 | 6562.00 | 5.1186 | 5807.00 | 4.5296 |
-| 125800 | 6418.00 | 5.1017 | 5663.00 | 4.5016 | 128300 | 6568.00 | 5.1193 | 5813.00 | 4.5308 |
+| 114000 | 5317.00 | 4.6640 | 4488.00 | 3.9368 | 116500 | 5467.00 | 4.6927 | 4628.00 | 3.9725 |
+| 114100 | 5323.00 | 4.6652 | 4493.50 | 3.9382 | 116600 | 5473.00 | 4.6938 | 4634.00 | 3.9743 |
+| 114200 | 5329.00 | 4.6664 | 4499.00 | 3.9396 | 116700 | 5479.00 | 4.6949 | 4640.00 | 3.9760 |
+| 114300 | 5335.00 | 4.6675 | 4504.50 | 3.9409 | 116800 | 5485.00 | 4.6961 | 4646.00 | 3.9777 |
+| 114400 | 5341.00 | 4.6687 | 4510.00 | 3.9423 | 116900 | 5491.00 | 4.6972 | 4652.00 | 3.9795 |
+| 114500 | 5347.00 | 4.6699 | 4515.50 | 3.9437 |
+| 114600 | 5353.00 | 4.6710 | 4521.00 | 3.9450 | 117000 | 5497.00 | 4.6983 | 4658.00 | 3.9812 |
+| 114700 | 5359.00 | 4.6722 | 4526.50 | 3.9464 | 117100 | 5503.00 | 4.6994 | 4664.00 | 3.9829 |
+| 114800 | 5365.00 | 4.6733 | 4532.00 | 3.9477 | 117200 | 5509.00 | 4.7005 | 4670.00 | 3.9846 |
+| 114900 | 5371.00 | 4.6745 | 4537.50 | 3.9491 | 117300 | 5515.00 | 4.7016 | 4676.00 | 3.9864 |
+| 117400 | 5521.00 | 4.7027 | 4682.00 | 3.9881 |
+| 115000 | 5377.00 | 4.6757 | 4543.00 | 3.9504 | 117500 | 5527.00 | 4.7038 | 4688.00 | 3.9898 |
+| 115100 | 5383.00 | 4.6768 | 4548.50 | 3.9518 | 117600 | 5533.00 | 4.7049 | 4694.00 | 3.9915 |
+| 115200 | 5389.00 | 4.6780 | 4554.00 | 3.9531 | 117700 | 5539.00 | 4.7060 | 4700.00 | 3.9932 |
+| 115300 | 5395.00 | 4.6791 | 4559.50 | 3.9545 | 117800 | 5545.00 | 4.7071 | 4706.00 | 3.9949 |
+| 115400 | 5401.00 | 4.6802 | 4565.00 | 3.9558 | 117900 | 5551.00 | 4.7082 | 4712.00 | 3.9966 |
+| 115500 | 5407.00 | 4.6814 | 4570.50 | 3.9571 |
+| 115600 | 5413.00 | 4.6825 | 4576.00 | 3.9585 | 118000 | 5557.00 | 4.7093 | 4718.00 | 3.9983 |
+| 115700 | 5419.00 | 4.6837 | 4581.50 | 3.9598 | 118100 | 5563.00 | 4.7104 | 4724.00 | 4.0000 |
+| 115800 | 5425.00 | 4.6848 | 4587.00 | 3.9611 | 118200 | 5569.00 | 4.7115 | 4730.00 | 4.0017 |
+| 115900 | 5431.00 | 4.6859 | 4592.50 | 3.9625 | 118300 | 5575.00 | 4.7126 | 4736.00 | 4.0034 |
+| 118400 | 5581.00 | 4.7137 | 4742.00 | 4.0051 |
+| 116000 | 5437.00 | 4.6871 | 4598.00 | 3.9638 | 118500 | 5587.00 | 4.7148 | 4748.00 | 4.0068 |
+| 116100 | 5443.00 | 4.6882 | 4604.00 | 3.9656 | 118600 | 5593.00 | 4.7159 | 4754.00 | 4.0084 |
+| 116200 | 5449.00 | 4.6893 | 4610.00 | 3.9673 | 118700 | 5599.00 | 4.7169 | 4760.00 | 4.0101 |
+| 116300 | 5455.00 | 4.6905 | 4616.00 | 3.9691 | 118800 | 5605.00 | 4.7180 | 4766.00 | 4.0118 |
 
 145
 
-| 125900 | 6424.00 | 5.1025 | 5669.00 | 4.5028 | 128400 | 6574.00 | 5.1199 | 5819.00 | 4.5319 |
+| 116400 | 5461.00 | 4.6916 | 4622.00 | 3.9708 | 118900 | 5611.00 | 4.7191 | 4772.00 | 4.0135 |
 |---|---|---|---|---|---|---|---|---|---|
 
 146
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 128500 | 6580.00 | 5.1206 | 5825.00 | 4.5331 | 131000 | 6730.00 | 5.1374 | 5975.00 | 4.5611 |
-| 128600 | 6586.00 | 5.1213 | 5831.00 | 4.5342 | 131100 | 6736.00 | 5.1381 | 5981.00 | 4.5622 |
-| 128700 | 6592.00 | 5.1220 | 5837.00 | 4.5354 | 131200 | 6742.00 | 5.1387 | 5987.00 | 4.5633 |
-| 128800 | 6598.00 | 5.1227 | 5843.00 | 4.5365 | 131300 | 6748.00 | 5.1394 | 5993.00 | 4.5644 |
-| 128900 | 6604.00 | 5.1234 | 5849.00 | 4.5376 | 131400 | 6754.00 | 5.1400 | 5999.00 | 4.5654 |
-| 131500 | 6760.00 | 5.1407 | 6005.00 | 4.5665 |
-| 129000 | 6610.00 | 5.1240 | 5855.00 | 4.5388 | 131600 | 6766.00 | 5.1413 | 6011.00 | 4.5676 |
-| 129100 | 6616.00 | 5.1247 | 5861.00 | 4.5399 | 131700 | 6772.00 | 5.1420 | 6017.00 | 4.5687 |
-| 129200 | 6622.00 | 5.1254 | 5867.00 | 4.5410 | 131800 | 6778.00 | 5.1426 | 6023.00 | 4.5698 |
-| 129300 | 6628.00 | 5.1261 | 5873.00 | 4.5422 | 131900 | 6784.00 | 5.1433 | 6029.00 | 4.5709 |
-| 129400 | 6634.00 | 5.1267 | 5879.00 | 4.5433 |
-| 129500 | 6640.00 | 5.1274 | 5885.00 | 4.5444 | 132000 | 6790.00 | 5.1439 | 6035.00 | 4.5720 |
-| 129600 | 6646.00 | 5.1281 | 5891.00 | 4.5455 | 132100 | 6796.00 | 5.1446 | 6041.00 | 4.5731 |
-| 129700 | 6652.00 | 5.1288 | 5897.00 | 4.5466 | 132200 | 6802.00 | 5.1452 | 6047.00 | 4.5741 |
-| 129800 | 6658.00 | 5.1294 | 5903.00 | 4.5478 | 132300 | 6808.00 | 5.1459 | 6053.00 | 4.5752 |
-| 129900 | 6664.00 | 5.1301 | 5909.00 | 4.5489 | 132400 | 6814.00 | 5.1465 | 6059.00 | 4.5763 |
-| 132500 | 6820.00 | 5.1472 | 6065.00 | 4.5774 |
-| 130000 | 6670.00 | 5.1308 | 5915.00 | 4.5500 | 132600 | 6826.00 | 5.1478 | 6071.00 | 4.5784 |
-| 130100 | 6676.00 | 5.1314 | 5921.00 | 4.5511 | 132700 | 6832.00 | 5.1485 | 6077.00 | 4.5795 |
-| 130200 | 6682.00 | 5.1321 | 5927.00 | 4.5522 | 132800 | 6838.00 | 5.1491 | 6083.00 | 4.5806 |
-| 130300 | 6688.00 | 5.1328 | 5933.00 | 4.5533 | 132900 | 6844.00 | 5.1497 | 6089.00 | 4.5816 |
-| 130400 | 6694.00 | 5.1334 | 5939.00 | 4.5544 |
-| 130500 | 6700.00 | 5.1341 | 5945.00 | 4.5556 | 133000 | 6850.00 | 5.1504 | 6095.00 | 4.5827 |
-| 130600 | 6706.00 | 5.1348 | 5951.00 | 4.5567 | 133100 | 6856.00 | 5.1510 | 6101.00 | 4.5838 |
-| 130700 | 6712.00 | 5.1354 | 5957.00 | 4.5578 | 133200 | 6862.00 | 5.1517 | 6107.00 | 4.5848 |
-| 130800 | 6718.00 | 5.1361 | 5963.00 | 4.5589 | 133300 | 6868.00 | 5.1523 | 6113.00 | 4.5859 |
-| 130900 | 6724.00 | 5.1367 | 5969.00 | 4.5600 | 133400 | 6874.00 | 5.1529 | 6119.00 | 4.5870 |
+| 119000 | 5617.00 | 4.7202 | 4778.00 | 4.0151 | 121500 | 5767.00 | 4.7465 | 4928.00 | 4.0560 |
+| 119100 | 5623.00 | 4.7212 | 4784.00 | 4.0168 | 121600 | 5773.00 | 4.7475 | 4934.00 | 4.0576 |
+| 119200 | 5629.00 | 4.7223 | 4790.00 | 4.0185 | 121700 | 5779.00 | 4.7486 | 4940.00 | 4.0592 |
+| 119300 | 5635.00 | 4.7234 | 4796.00 | 4.0201 | 121800 | 5785.00 | 4.7496 | 4946.00 | 4.0608 |
+| 119400 | 5641.00 | 4.7245 | 4802.00 | 4.0218 | 121900 | 5791.00 | 4.7506 | 4952.00 | 4.0624 |
+| 119500 | 5647.00 | 4.7255 | 4808.00 | 4.0234 |
+| 119600 | 5653.00 | 4.7266 | 4814.00 | 4.0251 | 122000 | 5797.00 | 4.7516 | 4958.00 | 4.0639 |
+| 119700 | 5659.00 | 4.7277 | 4820.00 | 4.0267 | 122100 | 5803.00 | 4.7527 | 4964.00 | 4.0655 |
+| 119800 | 5665.00 | 4.7287 | 4826.00 | 4.0284 | 122200 | 5809.00 | 4.7537 | 4970.00 | 4.0671 |
+| 119900 | 5671.00 | 4.7298 | 4832.00 | 4.0300 | 122300 | 5815.00 | 4.7547 | 4976.00 | 4.0687 |
+| 122400 | 5821.00 | 4.7557 | 4982.00 | 4.0703 |
+| 120000 | 5677.00 | 4.7308 | 4838.00 | 4.0317 | 122500 | 5827.00 | 4.7567 | 4988.00 | 4.0718 |
+| 120100 | 5683.00 | 4.7319 | 4844.00 | 4.0333 | 122600 | 5833.00 | 4.7578 | 4994.00 | 4.0734 |
+| 120200 | 5689.00 | 4.7330 | 4850.00 | 4.0349 | 122700 | 5839.00 | 4.7588 | 5000.00 | 4.0750 |
+| 120300 | 5695.00 | 4.7340 | 4856.00 | 4.0366 | 122800 | 5845.00 | 4.7598 | 5006.00 | 4.0766 |
+| 120400 | 5701.00 | 4.7351 | 4862.00 | 4.0382 | 122900 | 5851.00 | 4.7608 | 5012.00 | 4.0781 |
+| 120500 | 5707.00 | 4.7361 | 4868.00 | 4.0398 |
+| 120600 | 5713.00 | 4.7372 | 4874.00 | 4.0415 | 123000 | 5857.00 | 4.7618 | 5018.00 | 4.0797 |
+| 120700 | 5719.00 | 4.7382 | 4880.00 | 4.0431 | 123100 | 5863.00 | 4.7628 | 5024.00 | 4.0812 |
+| 120800 | 5725.00 | 4.7392 | 4886.00 | 4.0447 | 123200 | 5869.00 | 4.7638 | 5030.00 | 4.0828 |
+| 120900 | 5731.00 | 4.7403 | 4892.00 | 4.0463 | 123300 | 5875.00 | 4.7648 | 5036.00 | 4.0844 |
+| 123400 | 5881.00 | 4.7658 | 5042.00 | 4.0859 |
+| 121000 | 5737.00 | 4.7413 | 4898.00 | 4.0479 | 123500 | 5887.00 | 4.7668 | 5048.00 | 4.0875 |
+| 121100 | 5743.00 | 4.7424 | 4904.00 | 4.0496 | 123600 | 5893.00 | 4.7678 | 5054.00 | 4.0890 |
+| 121200 | 5749.00 | 4.7434 | 4910.00 | 4.0512 | 123700 | 5899.00 | 4.7688 | 5060.00 | 4.0905 |
+| 121300 | 5755.00 | 4.7444 | 4916.00 | 4.0528 | 123800 | 5905.00 | 4.7698 | 5066.00 | 4.0921 |
+| 121400 | 5761.00 | 4.7455 | 4922.00 | 4.0544 | 123900 | 5911.00 | 4.7708 | 5072.00 | 4.0936 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 133500 | 6880.00 | 5.1536 | 6125.00 | 4.5880 | 136000 | 7030.00 | 5.1691 | 6275.00 | 4.6140 |
-| 133600 | 6886.00 | 5.1542 | 6131.00 | 4.5891 | 136100 | 7036.00 | 5.1697 | 6281.00 | 4.6150 |
-| 133700 | 6892.00 | 5.1548 | 6137.00 | 4.5901 | 136200 | 7042.00 | 5.1703 | 6287.00 | 4.6160 |
-| 133800 | 6898.00 | 5.1555 | 6143.00 | 4.5912 | 136300 | 7048.00 | 5.1709 | 6293.00 | 4.6170 |
-| 133900 | 6904.00 | 5.1561 | 6149.00 | 4.5922 | 136400 | 7054.00 | 5.1716 | 6299.00 | 4.6180 |
-| 136500 | 7060.00 | 5.1722 | 6305.00 | 4.6190 |
-| 134000 | 6910.00 | 5.1567 | 6155.00 | 4.5933 | 136600 | 7066.00 | 5.1728 | 6311.00 | 4.6201 |
-| 134100 | 6916.00 | 5.1573 | 6161.00 | 4.5943 | 136700 | 7072.00 | 5.1734 | 6317.00 | 4.6211 |
-| 134200 | 6922.00 | 5.1580 | 6167.00 | 4.5954 | 136800 | 7078.00 | 5.1740 | 6323.00 | 4.6221 |
-| 134300 | 6928.00 | 5.1586 | 6173.00 | 4.5964 | 136900 | 7084.00 | 5.1746 | 6329.00 | 4.6231 |
-| 134400 | 6934.00 | 5.1592 | 6179.00 | 4.5975 |
-| 134500 | 6940.00 | 5.1599 | 6185.00 | 4.5985 | 137000 | 7090.00 | 5.1752 | 6335.00 | 4.6241 |
-| 134600 | 6946.00 | 5.1605 | 6191.00 | 4.5996 | 137100 | 7096.00 | 5.1758 | 6341.00 | 4.6251 |
-| 134700 | 6952.00 | 5.1611 | 6197.00 | 4.6006 | 137200 | 7102.00 | 5.1764 | 6347.00 | 4.6261 |
-| 134800 | 6958.00 | 5.1617 | 6203.00 | 4.6016 | 137300 | 7108.00 | 5.1770 | 6353.00 | 4.6271 |
-| 134900 | 6964.00 | 5.1623 | 6209.00 | 4.6027 | 137400 | 7114.00 | 5.1776 | 6359.00 | 4.6281 |
-| 137500 | 7120.00 | 5.1782 | 6365.00 | 4.6291 |
-| 135000 | 6970.00 | 5.1630 | 6215.00 | 4.6037 | 137600 | 7126.00 | 5.1788 | 6371.00 | 4.6301 |
-| 135100 | 6976.00 | 5.1636 | 6221.00 | 4.6047 | 137700 | 7132.00 | 5.1794 | 6377.00 | 4.6311 |
-| 135200 | 6982.00 | 5.1642 | 6227.00 | 4.6058 | 137800 | 7138.00 | 5.1800 | 6383.00 | 4.6321 |
-| 135300 | 6988.00 | 5.1648 | 6233.00 | 4.6068 | 137900 | 7144.00 | 5.1806 | 6389.00 | 4.6331 |
-| 135400 | 6994.00 | 5.1654 | 6239.00 | 4.6078 |
-| 135500 | 7000.00 | 5.1661 | 6245.00 | 4.6089 | 138000 | 7150.00 | 5.1812 | 6395.00 | 4.6341 |
-| 135600 | 7006.00 | 5.1667 | 6251.00 | 4.6099 | 138100 | 7156.00 | 5.1818 | 6401.00 | 4.6350 |
-| 135700 | 7012.00 | 5.1673 | 6257.00 | 4.6109 | 138200 | 7162.00 | 5.1823 | 6407.00 | 4.6360 |
-| 135800 | 7018.00 | 5.1679 | 6263.00 | 4.6119 | 138300 | 7168.00 | 5.1829 | 6413.00 | 4.6370 |
+| 124000 | 5917.00 | 4.7718 | 5078.00 | 4.0952 | 126500 | 6067.00 | 4.7961 | 5228.00 | 4.1328 |
+| 124100 | 5923.00 | 4.7728 | 5084.00 | 4.0967 | 126600 | 6073.00 | 4.7970 | 5234.00 | 4.1343 |
+| 124200 | 5929.00 | 4.7738 | 5090.00 | 4.0982 | 126700 | 6079.00 | 4.7980 | 5240.00 | 4.1358 |
+| 124300 | 5935.00 | 4.7747 | 5096.00 | 4.0998 | 126800 | 6085.00 | 4.7989 | 5246.00 | 4.1372 |
+| 124400 | 5941.00 | 4.7757 | 5102.00 | 4.1013 | 126900 | 6091.00 | 4.7998 | 5252.00 | 4.1387 |
+| 124500 | 5947.00 | 4.7767 | 5108.00 | 4.1028 |
+| 124600 | 5953.00 | 4.7777 | 5114.00 | 4.1043 | 127000 | 6097.00 | 4.8008 | 5258.00 | 4.1402 |
+| 124700 | 5959.00 | 4.7787 | 5120.00 | 4.1059 | 127100 | 6103.00 | 4.8017 | 5264.00 | 4.1416 |
+| 124800 | 5965.00 | 4.7797 | 5126.00 | 4.1074 | 127200 | 6109.00 | 4.8027 | 5270.00 | 4.1431 |
+| 124900 | 5971.00 | 4.7806 | 5132.00 | 4.1089 | 127300 | 6115.00 | 4.8036 | 5276.00 | 4.1445 |
+| 127400 | 6121.00 | 4.8046 | 5282.00 | 4.1460 |
+| 125000 | 5977.00 | 4.7816 | 5138.00 | 4.1104 | 127500 | 6127.00 | 4.8055 | 5288.00 | 4.1475 |
+| 125100 | 5983.00 | 4.7826 | 5144.00 | 4.1119 | 127600 | 6133.00 | 4.8064 | 5294.00 | 4.1489 |
+| 125200 | 5989.00 | 4.7836 | 5150.00 | 4.1134 | 127700 | 6139.00 | 4.8074 | 5300.00 | 4.1504 |
+| 125300 | 5995.00 | 4.7845 | 5156.00 | 4.1149 | 127800 | 6145.00 | 4.8083 | 5306.00 | 4.1518 |
+| 125400 | 6001.00 | 4.7855 | 5162.00 | 4.1164 | 127900 | 6151.00 | 4.8092 | 5312.00 | 4.1532 |
+| 125500 | 6007.00 | 4.7865 | 5168.00 | 4.1179 |
+| 125600 | 6013.00 | 4.7874 | 5174.00 | 4.1194 | 128000 | 6157.00 | 4.8102 | 5318.00 | 4.1547 |
+| 125700 | 6019.00 | 4.7884 | 5180.00 | 4.1209 | 128100 | 6163.00 | 4.8111 | 5324.00 | 4.1561 |
+| 125800 | 6025.00 | 4.7894 | 5186.00 | 4.1224 | 128200 | 6169.00 | 4.8120 | 5330.00 | 4.1576 |
+| 125900 | 6031.00 | 4.7903 | 5192.00 | 4.1239 | 128300 | 6175.00 | 4.8129 | 5336.00 | 4.1590 |
+| 128400 | 6181.00 | 4.8139 | 5342.00 | 4.1604 |
+| 126000 | 6037.00 | 4.7913 | 5198.00 | 4.1254 | 128500 | 6187.00 | 4.8148 | 5348.00 | 4.1619 |
+| 126100 | 6043.00 | 4.7922 | 5204.00 | 4.1269 | 128600 | 6193.00 | 4.8157 | 5354.00 | 4.1633 |
+| 126200 | 6049.00 | 4.7932 | 5210.00 | 4.1284 | 128700 | 6199.00 | 4.8166 | 5360.00 | 4.1647 |
+| 126300 | 6055.00 | 4.7941 | 5216.00 | 4.1299 | 128800 | 6205.00 | 4.8176 | 5366.00 | 4.1662 |
 
 147
 
-| 135900 | 7024.00 | 5.1685 | 6269.00 | 4.6130 | 138400 | 7174.00 | 5.1835 | 6419.00 | 4.6380 |
+| 126400 | 6061.00 | 4.7951 | 5222.00 | 4.1313 | 128900 | 6211.00 | 4.8185 | 5372.00 | 4.1676 |
 |---|---|---|---|---|---|---|---|---|---|
 
 148
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 138500 | 7180.00 | 5.1841 | 6425.00 | 4.6390 | 141000 | 7330.00 | 5.1986 | 6575.00 | 4.6631 |
-| 138600 | 7186.00 | 5.1847 | 6431.00 | 4.6400 | 141100 | 7336.00 | 5.1991 | 6581.00 | 4.6641 |
-| 138700 | 7192.00 | 5.1853 | 6437.00 | 4.6410 | 141200 | 7342.00 | 5.1997 | 6587.00 | 4.6650 |
-| 138800 | 7198.00 | 5.1859 | 6443.00 | 4.6419 | 141300 | 7348.00 | 5.2003 | 6593.00 | 4.6660 |
-| 138900 | 7204.00 | 5.1865 | 6449.00 | 4.6429 | 141400 | 7354.00 | 5.2008 | 6599.00 | 4.6669 |
-| 141500 | 7360.00 | 5.2014 | 6605.00 | 4.6678 |
-| 139000 | 7210.00 | 5.1871 | 6455.00 | 4.6439 | 141600 | 7366.00 | 5.2020 | 6611.00 | 4.6688 |
-| 139100 | 7216.00 | 5.1876 | 6461.00 | 4.6449 | 141700 | 7372.00 | 5.2025 | 6617.00 | 4.6697 |
-| 139200 | 7222.00 | 5.1882 | 6467.00 | 4.6458 | 141800 | 7378.00 | 5.2031 | 6623.00 | 4.6707 |
-| 139300 | 7228.00 | 5.1888 | 6473.00 | 4.6468 | 141900 | 7384.00 | 5.2037 | 6629.00 | 4.6716 |
-| 139400 | 7234.00 | 5.1894 | 6479.00 | 4.6478 |
-| 139500 | 7240.00 | 5.1900 | 6485.00 | 4.6487 | 142000 | 7390.00 | 5.2042 | 6635.00 | 4.6725 |
-| 139600 | 7246.00 | 5.1905 | 6491.00 | 4.6497 | 142100 | 7396.00 | 5.2048 | 6641.00 | 4.6735 |
-| 139700 | 7252.00 | 5.1911 | 6497.00 | 4.6507 | 142200 | 7402.00 | 5.2053 | 6647.00 | 4.6744 |
-| 139800 | 7258.00 | 5.1917 | 6503.00 | 4.6516 | 142300 | 7408.00 | 5.2059 | 6653.00 | 4.6753 |
-| 139900 | 7264.00 | 5.1923 | 6509.00 | 4.6526 | 142400 | 7414.00 | 5.2065 | 6659.00 | 4.6763 |
-| 142500 | 7420.00 | 5.2070 | 6665.00 | 4.6772 |
-| 140000 | 7270.00 | 5.1929 | 6515.00 | 4.6536 | 142600 | 7426.00 | 5.2076 | 6671.00 | 4.6781 |
-| 140100 | 7276.00 | 5.1934 | 6521.00 | 4.6545 | 142700 | 7432.00 | 5.2081 | 6677.00 | 4.6790 |
-| 140200 | 7282.00 | 5.1940 | 6527.00 | 4.6555 | 142800 | 7438.00 | 5.2087 | 6683.00 | 4.6800 |
-| 140300 | 7288.00 | 5.1946 | 6533.00 | 4.6565 | 142900 | 7444.00 | 5.2092 | 6689.00 | 4.6809 |
-| 140400 | 7294.00 | 5.1952 | 6539.00 | 4.6574 |
-| 140500 | 7300.00 | 5.1957 | 6545.00 | 4.6584 | 143000 | 7450.00 | 5.2098 | 6695.00 | 4.6818 |
-| 140600 | 7306.00 | 5.1963 | 6551.00 | 4.6593 | 143100 | 7456.00 | 5.2103 | 6701.00 | 4.6827 |
-| 140700 | 7312.00 | 5.1969 | 6557.00 | 4.6603 | 143200 | 7462.00 | 5.2109 | 6707.00 | 4.6837 |
-| 140800 | 7318.00 | 5.1974 | 6563.00 | 4.6612 | 143300 | 7468.00 | 5.2114 | 6713.00 | 4.6846 |
-| 140900 | 7324.00 | 5.1980 | 6569.00 | 4.6622 | 143400 | 7474.00 | 5.2120 | 6719.00 | 4.6855 |
+| 129000 | 6217.00 | 4.8194 | 5378.00 | 4.1690 | 131500 | 6367.00 | 4.8418 | 5528.00 | 4.2038 |
+| 129100 | 6223.00 | 4.8203 | 5384.00 | 4.1704 | 131600 | 6373.00 | 4.8427 | 5534.00 | 4.2052 |
+| 129200 | 6229.00 | 4.8212 | 5390.00 | 4.1718 | 131700 | 6379.00 | 4.8436 | 5540.00 | 4.2065 |
+| 129300 | 6235.00 | 4.8221 | 5396.00 | 4.1732 | 131800 | 6385.00 | 4.8445 | 5546.00 | 4.2079 |
+| 129400 | 6241.00 | 4.8230 | 5402.00 | 4.1747 | 131900 | 6391.00 | 4.8453 | 5552.00 | 4.2093 |
+| 129500 | 6247.00 | 4.8239 | 5408.00 | 4.1761 |
+| 129600 | 6253.00 | 4.8249 | 5414.00 | 4.1775 | 132000 | 6397.00 | 4.8462 | 5558.00 | 4.2106 |
+| 129700 | 6259.00 | 4.8258 | 5420.00 | 4.1789 | 132100 | 6403.00 | 4.8471 | 5564.00 | 4.2120 |
+| 129800 | 6265.00 | 4.8267 | 5426.00 | 4.1803 | 132200 | 6409.00 | 4.8480 | 5570.00 | 4.2133 |
+| 129900 | 6271.00 | 4.8276 | 5432.00 | 4.1817 | 132300 | 6415.00 | 4.8488 | 5576.00 | 4.2147 |
+| 132400 | 6421.00 | 4.8497 | 5582.00 | 4.2160 |
+| 130000 | 6277.00 | 4.8285 | 5438.00 | 4.1831 | 132500 | 6427.00 | 4.8506 | 5588.00 | 4.2174 |
+| 130100 | 6283.00 | 4.8294 | 5444.00 | 4.1845 | 132600 | 6433.00 | 4.8514 | 5594.00 | 4.2187 |
+| 130200 | 6289.00 | 4.8303 | 5450.00 | 4.1859 | 132700 | 6439.00 | 4.8523 | 5600.00 | 4.2201 |
+| 130300 | 6295.00 | 4.8312 | 5456.00 | 4.1873 | 132800 | 6445.00 | 4.8532 | 5606.00 | 4.2214 |
+| 130400 | 6301.00 | 4.8321 | 5462.00 | 4.1887 | 132900 | 6451.00 | 4.8540 | 5612.00 | 4.2227 |
+| 130500 | 6307.00 | 4.8330 | 5468.00 | 4.1900 |
+| 130600 | 6313.00 | 4.8338 | 5474.00 | 4.1914 | 133000 | 6457.00 | 4.8549 | 5618.00 | 4.2241 |
+| 130700 | 6319.00 | 4.8347 | 5480.00 | 4.1928 | 133100 | 6463.00 | 4.8558 | 5624.00 | 4.2254 |
+| 130800 | 6325.00 | 4.8356 | 5486.00 | 4.1942 | 133200 | 6469.00 | 4.8566 | 5630.00 | 4.2267 |
+| 130900 | 6331.00 | 4.8365 | 5492.00 | 4.1956 | 133300 | 6475.00 | 4.8575 | 5636.00 | 4.2281 |
+| 133400 | 6481.00 | 4.8583 | 5642.00 | 4.2294 |
+| 131000 | 6337.00 | 4.8374 | 5498.00 | 4.1970 | 133500 | 6487.00 | 4.8592 | 5648.00 | 4.2307 |
+| 131100 | 6343.00 | 4.8383 | 5504.00 | 4.1983 | 133600 | 6493.00 | 4.8600 | 5654.00 | 4.2320 |
+| 131200 | 6349.00 | 4.8392 | 5510.00 | 4.1997 | 133700 | 6499.00 | 4.8609 | 5660.00 | 4.2334 |
+| 131300 | 6355.00 | 4.8401 | 5516.00 | 4.2011 | 133800 | 6505.00 | 4.8617 | 5666.00 | 4.2347 |
+| 131400 | 6361.00 | 4.8409 | 5522.00 | 4.2024 | 133900 | 6511.00 | 4.8626 | 5672.00 | 4.2360 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 143500 | 7480.00 | 5.2125 | 6725.00 | 4.6864 | 146000 | 7630.00 | 5.2260 | 6875.00 | 4.7089 |
-| 143600 | 7486.00 | 5.2131 | 6731.00 | 4.6873 | 146100 | 7636.00 | 5.2266 | 6881.00 | 4.7098 |
-| 143700 | 7492.00 | 5.2136 | 6737.00 | 4.6882 | 146200 | 7642.00 | 5.2271 | 6887.00 | 4.7107 |
-| 143800 | 7498.00 | 5.2142 | 6743.00 | 4.6892 | 146300 | 7648.00 | 5.2276 | 6893.00 | 4.7116 |
-| 143900 | 7504.00 | 5.2147 | 6749.00 | 4.6901 | 146400 | 7654.00 | 5.2281 | 6899.00 | 4.7124 |
-| 146500 | 7660.00 | 5.2287 | 6905.00 | 4.7133 |
-| 144000 | 7510.00 | 5.2153 | 6755.00 | 4.6910 | 146600 | 7666.00 | 5.2292 | 6911.00 | 4.7142 |
-| 144100 | 7516.00 | 5.2158 | 6761.00 | 4.6919 | 146700 | 7672.00 | 5.2297 | 6917.00 | 4.7151 |
-| 144200 | 7522.00 | 5.2164 | 6767.00 | 4.6928 | 146800 | 7678.00 | 5.2302 | 6923.00 | 4.7159 |
-| 144300 | 7528.00 | 5.2169 | 6773.00 | 4.6937 | 146900 | 7684.00 | 5.2308 | 6929.00 | 4.7168 |
-| 144400 | 7534.00 | 5.2175 | 6779.00 | 4.6946 |
-| 144500 | 7540.00 | 5.2180 | 6785.00 | 4.6955 | 147000 | 7690.00 | 5.2313 | 6935.00 | 4.7177 |
-| 144600 | 7546.00 | 5.2185 | 6791.00 | 4.6964 | 147100 | 7696.00 | 5.2318 | 6941.00 | 4.7186 |
-| 144700 | 7552.00 | 5.2191 | 6797.00 | 4.6973 | 147200 | 7702.00 | 5.2323 | 6947.00 | 4.7194 |
-| 144800 | 7558.00 | 5.2196 | 6803.00 | 4.6982 | 147300 | 7708.00 | 5.2329 | 6953.00 | 4.7203 |
-| 144900 | 7564.00 | 5.2202 | 6809.00 | 4.6991 | 147400 | 7714.00 | 5.2334 | 6959.00 | 4.7212 |
-| 147500 | 7720.00 | 5.2339 | 6965.00 | 4.7220 |
-| 145000 | 7570.00 | 5.2207 | 6815.00 | 4.7000 | 147600 | 7726.00 | 5.2344 | 6971.00 | 4.7229 |
-| 145100 | 7576.00 | 5.2212 | 6821.00 | 4.7009 | 147700 | 7732.00 | 5.2349 | 6977.00 | 4.7238 |
-| 145200 | 7582.00 | 5.2218 | 6827.00 | 4.7018 | 147800 | 7738.00 | 5.2355 | 6983.00 | 4.7246 |
-| 145300 | 7588.00 | 5.2223 | 6833.00 | 4.7027 | 147900 | 7744.00 | 5.2360 | 6989.00 | 4.7255 |
-| 145400 | 7594.00 | 5.2228 | 6839.00 | 4.7036 |
-| 145500 | 7600.00 | 5.2234 | 6845.00 | 4.7045 | 148000 | 7750.00 | 5.2365 | 6995.00 | 4.7264 |
-| 145600 | 7606.00 | 5.2239 | 6851.00 | 4.7054 | 148100 | 7756.00 | 5.2370 | 7001.00 | 4.7272 |
-| 145700 | 7612.00 | 5.2244 | 6857.00 | 4.7062 | 148200 | 7762.00 | 5.2375 | 7007.00 | 4.7281 |
-| 145800 | 7618.00 | 5.2250 | 6863.00 | 4.7071 | 148300 | 7768.00 | 5.2380 | 7013.00 | 4.7289 |
+| 134000 | 6517.00 | 4.8634 | 5678.00 | 4.2373 | 136500 | 6667.00 | 4.8843 | 5828.00 | 4.2696 |
+| 134100 | 6523.00 | 4.8643 | 5684.00 | 4.2386 | 136600 | 6673.00 | 4.8851 | 5834.00 | 4.2709 |
+| 134200 | 6529.00 | 4.8651 | 5690.00 | 4.2399 | 136700 | 6679.00 | 4.8859 | 5840.00 | 4.2721 |
+| 134300 | 6535.00 | 4.8660 | 5696.00 | 4.2413 | 136800 | 6685.00 | 4.8867 | 5846.00 | 4.2734 |
+| 134400 | 6541.00 | 4.8668 | 5702.00 | 4.2426 | 136900 | 6691.00 | 4.8875 | 5852.00 | 4.2747 |
+| 134500 | 6547.00 | 4.8677 | 5708.00 | 4.2439 |
+| 134600 | 6553.00 | 4.8685 | 5714.00 | 4.2452 | 137000 | 6697.00 | 4.8883 | 5858.00 | 4.2759 |
+| 134700 | 6559.00 | 4.8693 | 5720.00 | 4.2465 | 137100 | 6703.00 | 4.8891 | 5864.00 | 4.2772 |
+| 134800 | 6565.00 | 4.8702 | 5726.00 | 4.2478 | 137200 | 6709.00 | 4.8899 | 5870.00 | 4.2784 |
+| 134900 | 6571.00 | 4.8710 | 5732.00 | 4.2491 | 137300 | 6715.00 | 4.8908 | 5876.00 | 4.2797 |
+| 137400 | 6721.00 | 4.8916 | 5882.00 | 4.2809 |
+| 135000 | 6577.00 | 4.8719 | 5738.00 | 4.2504 | 137500 | 6727.00 | 4.8924 | 5888.00 | 4.2822 |
+| 135100 | 6583.00 | 4.8727 | 5744.00 | 4.2517 | 137600 | 6733.00 | 4.8932 | 5894.00 | 4.2834 |
+| 135200 | 6589.00 | 4.8735 | 5750.00 | 4.2530 | 137700 | 6739.00 | 4.8940 | 5900.00 | 4.2847 |
+| 135300 | 6595.00 | 4.8744 | 5756.00 | 4.2543 | 137800 | 6745.00 | 4.8948 | 5906.00 | 4.2859 |
+| 135400 | 6601.00 | 4.8752 | 5762.00 | 4.2555 | 137900 | 6751.00 | 4.8956 | 5912.00 | 4.2872 |
+| 135500 | 6607.00 | 4.8760 | 5768.00 | 4.2568 |
+| 135600 | 6613.00 | 4.8768 | 5774.00 | 4.2581 | 138000 | 6757.00 | 4.8964 | 5918.00 | 4.2884 |
+| 135700 | 6619.00 | 4.8777 | 5780.00 | 4.2594 | 138100 | 6763.00 | 4.8972 | 5924.00 | 4.2897 |
+| 135800 | 6625.00 | 4.8785 | 5786.00 | 4.2607 | 138200 | 6769.00 | 4.8980 | 5930.00 | 4.2909 |
+| 135900 | 6631.00 | 4.8793 | 5792.00 | 4.2620 | 138300 | 6775.00 | 4.8988 | 5936.00 | 4.2921 |
+| 138400 | 6781.00 | 4.8996 | 5942.00 | 4.2934 |
+| 136000 | 6637.00 | 4.8802 | 5798.00 | 4.2632 | 138500 | 6787.00 | 4.9004 | 5948.00 | 4.2946 |
+| 136100 | 6643.00 | 4.8810 | 5804.00 | 4.2645 | 138600 | 6793.00 | 4.9012 | 5954.00 | 4.2958 |
+| 136200 | 6649.00 | 4.8818 | 5810.00 | 4.2658 | 138700 | 6799.00 | 4.9020 | 5960.00 | 4.2970 |
+| 136300 | 6655.00 | 4.8826 | 5816.00 | 4.2671 | 138800 | 6805.00 | 4.9027 | 5966.00 | 4.2983 |
 
 149
 
-| 145900 | 7624.00 | 5.2255 | 6869.00 | 4.7080 | 148400 | 7774.00 | 5.2385 | 7019.00 | 4.7298 |
+| 136400 | 6661.00 | 4.8834 | 5822.00 | 4.2683 | 138900 | 6811.00 | 4.9035 | 5972.00 | 4.2995 |
 |---|---|---|---|---|---|---|---|---|---|
 
 150
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 148500 | 7780.00 | 5.2391 | 7025.00 | 4.7306 | 151000 | 7940.00 | 5.2583 | 7175.00 | 4.7517 |
-| 148600 | 7786.00 | 5.2396 | 7031.00 | 4.7315 | 151100 | 7946.50 | 5.2591 | 7181.00 | 4.7525 |
-| 148700 | 7792.00 | 5.2401 | 7037.00 | 4.7323 | 151200 | 7953.00 | 5.2599 | 7187.00 | 4.7533 |
-| 148800 | 7798.00 | 5.2406 | 7043.00 | 4.7332 | 151300 | 7959.50 | 5.2607 | 7193.00 | 4.7541 |
-| 148900 | 7804.00 | 5.2411 | 7049.00 | 4.7340 | 151400 | 7966.00 | 5.2616 | 7199.00 | 4.7550 |
-| 151500 | 7972.50 | 5.2624 | 7205.00 | 4.7558 |
-| 149000 | 7810.00 | 5.2416 | 7055.00 | 4.7349 | 151600 | 7979.00 | 5.2632 | 7211.00 | 4.7566 |
-| 149100 | 7816.50 | 5.2425 | 7061.00 | 4.7357 | 151700 | 7985.50 | 5.2640 | 7217.00 | 4.7574 |
-| 149200 | 7823.00 | 5.2433 | 7067.00 | 4.7366 | 151800 | 7992.00 | 5.2648 | 7223.00 | 4.7582 |
-| 149300 | 7829.50 | 5.2441 | 7073.00 | 4.7374 | 151900 | 7998.50 | 5.2656 | 7229.00 | 4.7591 |
-| 149400 | 7836.00 | 5.2450 | 7079.00 | 4.7383 |
-| 149500 | 7842.50 | 5.2458 | 7085.00 | 4.7391 | 152000 | 8005.00 | 5.2664 | 7235.00 | 4.7599 |
-| 149600 | 7849.00 | 5.2467 | 7091.00 | 4.7400 | 152100 | 8011.50 | 5.2673 | 7241.00 | 4.7607 |
-| 149700 | 7855.50 | 5.2475 | 7097.00 | 4.7408 | 152200 | 8018.00 | 5.2681 | 7247.00 | 4.7615 |
-| 149800 | 7862.00 | 5.2483 | 7103.00 | 4.7417 | 152300 | 8024.50 | 5.2689 | 7253.00 | 4.7623 |
-| 149900 | 7868.50 | 5.2492 | 7109.00 | 4.7425 | 152400 | 8031.00 | 5.2697 | 7259.00 | 4.7631 |
-| 152500 | 8037.50 | 5.2705 | 7265.00 | 4.7639 |
-| 150000 | 7875.00 | 5.2500 | 7115.00 | 4.7433 | 152600 | 8044.00 | 5.2713 | 7271.00 | 4.7647 |
-| 150100 | 7881.50 | 5.2508 | 7121.00 | 4.7442 | 152700 | 8050.50 | 5.2721 | 7277.00 | 4.7656 |
-| 150200 | 7888.00 | 5.2517 | 7127.00 | 4.7450 | 152800 | 8057.00 | 5.2729 | 7283.00 | 4.7664 |
-| 150300 | 7894.50 | 5.2525 | 7133.00 | 4.7458 | 152900 | 8063.50 | 5.2737 | 7289.00 | 4.7672 |
-| 150400 | 7901.00 | 5.2533 | 7139.00 | 4.7467 |
-| 150500 | 7907.50 | 5.2542 | 7145.00 | 4.7475 | 153000 | 8070.00 | 5.2745 | 7295.00 | 4.7680 |
-| 150600 | 7914.00 | 5.2550 | 7151.00 | 4.7483 | 153100 | 8076.50 | 5.2753 | 7301.00 | 4.7688 |
-| 150700 | 7920.50 | 5.2558 | 7157.00 | 4.7492 | 153200 | 8083.00 | 5.2761 | 7307.00 | 4.7696 |
-| 150800 | 7927.00 | 5.2566 | 7163.00 | 4.7500 | 153300 | 8089.50 | 5.2769 | 7313.00 | 4.7704 |
-| 150900 | 7933.50 | 5.2575 | 7169.00 | 4.7508 | 153400 | 8096.00 | 5.2777 | 7319.00 | 4.7712 |
+| 139000 | 6817.00 | 4.9043 | 5978.00 | 4.3007 | 141500 | 6967.00 | 4.9237 | 6128.00 | 4.3307 |
+| 139100 | 6823.00 | 4.9051 | 5984.00 | 4.3019 | 141600 | 6973.00 | 4.9244 | 6134.00 | 4.3319 |
+| 139200 | 6829.00 | 4.9059 | 5990.00 | 4.3032 | 141700 | 6979.00 | 4.9252 | 6140.00 | 4.3331 |
+| 139300 | 6835.00 | 4.9067 | 5996.00 | 4.3044 | 141800 | 6985.00 | 4.9260 | 6146.00 | 4.3343 |
+| 139400 | 6841.00 | 4.9075 | 6002.00 | 4.3056 | 141900 | 6991.00 | 4.9267 | 6152.00 | 4.3355 |
+| 139500 | 6847.00 | 4.9082 | 6008.00 | 4.3068 |
+| 139600 | 6853.00 | 4.9090 | 6014.00 | 4.3080 | 142000 | 6997.00 | 4.9275 | 6158.00 | 4.3366 |
+| 139700 | 6859.00 | 4.9098 | 6020.00 | 4.3092 | 142100 | 7003.00 | 4.9282 | 6164.00 | 4.3378 |
+| 139800 | 6865.00 | 4.9106 | 6026.00 | 4.3104 | 142200 | 7009.00 | 4.9290 | 6170.00 | 4.3390 |
+| 139900 | 6871.00 | 4.9114 | 6032.00 | 4.3117 | 142300 | 7015.00 | 4.9297 | 6176.00 | 4.3401 |
+| 142400 | 7021.00 | 4.9305 | 6182.00 | 4.3413 |
+| 140000 | 6877.00 | 4.9121 | 6038.00 | 4.3129 | 142500 | 7027.00 | 4.9312 | 6188.00 | 4.3425 |
+| 140100 | 6883.00 | 4.9129 | 6044.00 | 4.3141 | 142600 | 7033.00 | 4.9320 | 6194.00 | 4.3436 |
+| 140200 | 6889.00 | 4.9137 | 6050.00 | 4.3153 | 142700 | 7039.00 | 4.9327 | 6200.00 | 4.3448 |
+| 140300 | 6895.00 | 4.9145 | 6056.00 | 4.3165 | 142800 | 7045.00 | 4.9335 | 6206.00 | 4.3459 |
+| 140400 | 6901.00 | 4.9152 | 6062.00 | 4.3177 | 142900 | 7051.00 | 4.9342 | 6212.00 | 4.3471 |
+| 140500 | 6907.00 | 4.9160 | 6068.00 | 4.3189 |
+| 140600 | 6913.00 | 4.9168 | 6074.00 | 4.3201 | 143000 | 7057.00 | 4.9350 | 6218.00 | 4.3483 |
+| 140700 | 6919.00 | 4.9176 | 6080.00 | 4.3213 | 143100 | 7063.00 | 4.9357 | 6224.00 | 4.3494 |
+| 140800 | 6925.00 | 4.9183 | 6086.00 | 4.3224 | 143200 | 7069.00 | 4.9365 | 6230.00 | 4.3506 |
+| 140900 | 6931.00 | 4.9191 | 6092.00 | 4.3236 | 143300 | 7075.00 | 4.9372 | 6236.00 | 4.3517 |
+| 143400 | 7081.00 | 4.9379 | 6242.00 | 4.3529 |
+| 141000 | 6937.00 | 4.9199 | 6098.00 | 4.3248 | 143500 | 7087.00 | 4.9387 | 6248.00 | 4.3540 |
+| 141100 | 6943.00 | 4.9206 | 6104.00 | 4.3260 | 143600 | 7093.00 | 4.9394 | 6254.00 | 4.3552 |
+| 141200 | 6949.00 | 4.9214 | 6110.00 | 4.3272 | 143700 | 7099.00 | 4.9402 | 6260.00 | 4.3563 |
+| 141300 | 6955.00 | 4.9222 | 6116.00 | 4.3284 | 143800 | 7105.00 | 4.9409 | 6266.00 | 4.3574 |
+| 141400 | 6961.00 | 4.9229 | 6122.00 | 4.3296 | 143900 | 7111.00 | 4.9416 | 6272.00 | 4.3586 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 153500 | 8102.50 | 5.2785 | 7325.00 | 4.7720 | 156000 | 8265.00 | 5.2981 | 7475.00 | 4.7917 |
-| 153600 | 8109.00 | 5.2793 | 7331.00 | 4.7728 | 156100 | 8271.50 | 5.2988 | 7481.00 | 4.7924 |
-| 153700 | 8115.50 | 5.2801 | 7337.00 | 4.7736 | 156200 | 8278.00 | 5.2996 | 7487.00 | 4.7932 |
-| 153800 | 8122.00 | 5.2809 | 7343.00 | 4.7744 | 156300 | 8284.50 | 5.3004 | 7493.00 | 4.7940 |
-| 153900 | 8128.50 | 5.2817 | 7349.00 | 4.7752 | 156400 | 8291.00 | 5.3012 | 7499.00 | 4.7948 |
-| 156500 | 8297.50 | 5.3019 | 7505.00 | 4.7955 |
-| 154000 | 8135.00 | 5.2825 | 7355.00 | 4.7760 | 156600 | 8304.00 | 5.3027 | 7511.00 | 4.7963 |
-| 154100 | 8141.50 | 5.2833 | 7361.00 | 4.7768 | 156700 | 8310.50 | 5.3034 | 7517.00 | 4.7971 |
-| 154200 | 8148.00 | 5.2840 | 7367.00 | 4.7776 | 156800 | 8317.00 | 5.3042 | 7523.00 | 4.7978 |
-| 154300 | 8154.50 | 5.2848 | 7373.00 | 4.7784 | 156900 | 8323.50 | 5.3050 | 7529.00 | 4.7986 |
-| 154400 | 8161.00 | 5.2856 | 7379.00 | 4.7791 |
-| 154500 | 8167.50 | 5.2864 | 7385.00 | 4.7799 | 157000 | 8330.00 | 5.3057 | 7535.00 | 4.7994 |
-| 154600 | 8174.00 | 5.2872 | 7391.00 | 4.7807 | 157100 | 8336.50 | 5.3065 | 7541.00 | 4.8001 |
-| 154700 | 8180.50 | 5.2880 | 7397.00 | 4.7815 | 157200 | 8343.00 | 5.3073 | 7547.00 | 4.8009 |
-| 154800 | 8187.00 | 5.2888 | 7403.00 | 4.7823 | 157300 | 8349.50 | 5.3080 | 7553.00 | 4.8017 |
-| 154900 | 8193.50 | 5.2895 | 7409.00 | 4.7831 | 157400 | 8356.00 | 5.3088 | 7559.00 | 4.8024 |
-| 157500 | 8362.50 | 5.3095 | 7565.00 | 4.8032 |
-| 155000 | 8200.00 | 5.2903 | 7415.00 | 4.7839 | 157600 | 8369.00 | 5.3103 | 7571.00 | 4.8039 |
-| 155100 | 8206.50 | 5.2911 | 7421.00 | 4.7847 | 157700 | 8375.50 | 5.3110 | 7577.00 | 4.8047 |
-| 155200 | 8213.00 | 5.2919 | 7427.00 | 4.7854 | 157800 | 8382.00 | 5.3118 | 7583.00 | 4.8054 |
-| 155300 | 8219.50 | 5.2927 | 7433.00 | 4.7862 | 157900 | 8388.50 | 5.3125 | 7589.00 | 4.8062 |
-| 155400 | 8226.00 | 5.2934 | 7439.00 | 4.7870 |
-| 155500 | 8232.50 | 5.2942 | 7445.00 | 4.7878 | 158000 | 8395.00 | 5.3133 | 7595.00 | 4.8070 |
-| 155600 | 8239.00 | 5.2950 | 7451.00 | 4.7886 | 158100 | 8401.50 | 5.3140 | 7601.00 | 4.8077 |
-| 155700 | 8245.50 | 5.2958 | 7457.00 | 4.7893 | 158200 | 8408.00 | 5.3148 | 7607.00 | 4.8085 |
-| 155800 | 8252.00 | 5.2965 | 7463.00 | 4.7901 | 158300 | 8414.50 | 5.3155 | 7613.00 | 4.8092 |
+| 144000 | 7117.00 | 4.9424 | 6278.00 | 4.3597 | 146500 | 7267.00 | 4.9604 | 6428.00 | 4.3877 |
+| 144100 | 7123.00 | 4.9431 | 6284.00 | 4.3609 | 146600 | 7273.00 | 4.9611 | 6434.00 | 4.3888 |
+| 144200 | 7129.00 | 4.9438 | 6290.00 | 4.3620 | 146700 | 7279.00 | 4.9618 | 6440.00 | 4.3899 |
+| 144300 | 7135.00 | 4.9446 | 6296.00 | 4.3631 | 146800 | 7285.00 | 4.9625 | 6446.00 | 4.3910 |
+| 144400 | 7141.00 | 4.9453 | 6302.00 | 4.3643 | 146900 | 7291.00 | 4.9632 | 6452.00 | 4.3921 |
+| 144500 | 7147.00 | 4.9460 | 6308.00 | 4.3654 |
+| 144600 | 7153.00 | 4.9468 | 6314.00 | 4.3665 | 147000 | 7297.00 | 4.9640 | 6458.00 | 4.3932 |
+| 144700 | 7159.00 | 4.9475 | 6320.00 | 4.3677 | 147100 | 7303.00 | 4.9647 | 6464.00 | 4.3943 |
+| 144800 | 7165.00 | 4.9482 | 6326.00 | 4.3688 | 147200 | 7309.00 | 4.9654 | 6470.00 | 4.3954 |
+| 144900 | 7171.00 | 4.9489 | 6332.00 | 4.3699 | 147300 | 7315.00 | 4.9661 | 6476.00 | 4.3965 |
+| 147400 | 7321.00 | 4.9668 | 6482.00 | 4.3976 |
+| 145000 | 7177.00 | 4.9497 | 6338.00 | 4.3710 | 147500 | 7327.00 | 4.9675 | 6488.00 | 4.3986 |
+| 145100 | 7183.00 | 4.9504 | 6344.00 | 4.3722 | 147600 | 7333.00 | 4.9682 | 6494.00 | 4.3997 |
+| 145200 | 7189.00 | 4.9511 | 6350.00 | 4.3733 | 147700 | 7339.00 | 4.9689 | 6500.00 | 4.4008 |
+| 145300 | 7195.00 | 4.9518 | 6356.00 | 4.3744 | 147800 | 7345.00 | 4.9696 | 6506.00 | 4.4019 |
+| 145400 | 7201.00 | 4.9525 | 6362.00 | 4.3755 | 147900 | 7351.00 | 4.9703 | 6512.00 | 4.4030 |
+| 145500 | 7207.00 | 4.9533 | 6368.00 | 4.3766 |
+| 145600 | 7213.00 | 4.9540 | 6374.00 | 4.3778 | 148000 | 7357.00 | 4.9710 | 6518.00 | 4.4041 |
+| 145700 | 7219.00 | 4.9547 | 6380.00 | 4.3789 | 148100 | 7363.00 | 4.9716 | 6524.00 | 4.4051 |
+| 145800 | 7225.00 | 4.9554 | 6386.00 | 4.3800 | 148200 | 7369.00 | 4.9723 | 6530.00 | 4.4062 |
+| 145900 | 7231.00 | 4.9561 | 6392.00 | 4.3811 | 148300 | 7375.00 | 4.9730 | 6536.00 | 4.4073 |
+| 148400 | 7381.00 | 4.9737 | 6542.00 | 4.4084 |
+| 146000 | 7237.00 | 4.9569 | 6398.00 | 4.3822 | 148500 | 7387.00 | 4.9744 | 6548.00 | 4.4094 |
+| 146100 | 7243.00 | 4.9576 | 6404.00 | 4.3833 | 148600 | 7393.00 | 4.9751 | 6554.00 | 4.4105 |
+| 146200 | 7249.00 | 4.9583 | 6410.00 | 4.3844 | 148700 | 7399.00 | 4.9758 | 6560.00 | 4.4116 |
+| 146300 | 7255.00 | 4.9590 | 6416.00 | 4.3855 | 148800 | 7405.00 | 4.9765 | 6566.00 | 4.4126 |
 
 151
 
-| 155900 | 8258.50 | 5.2973 | 7469.00 | 4.7909 | 158400 | 8421.00 | 5.3163 | 7619.00 | 4.8100 |
+| 146400 | 7261.00 | 4.9597 | 6422.00 | 4.3866 | 148900 | 7411.00 | 4.9772 | 6572.00 | 4.4137 |
 |---|---|---|---|---|---|---|---|---|---|
 
 152
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 158500 | 8427.50 | 5.3170 | 7625.00 | 4.8107 | 161000 | 8590.00 | 5.3354 | 7775.00 | 4.8292 |
-| 158600 | 8434.00 | 5.3178 | 7631.00 | 4.8115 | 161100 | 8596.50 | 5.3361 | 7781.00 | 4.8299 |
-| 158700 | 8440.50 | 5.3185 | 7637.00 | 4.8122 | 161200 | 8603.00 | 5.3368 | 7787.00 | 4.8306 |
-| 158800 | 8447.00 | 5.3193 | 7643.00 | 4.8130 | 161300 | 8609.50 | 5.3376 | 7793.00 | 4.8314 |
-| 158900 | 8453.50 | 5.3200 | 7649.00 | 4.8137 | 161400 | 8616.00 | 5.3383 | 7799.00 | 4.8321 |
-| 161500 | 8622.50 | 5.3390 | 7805.00 | 4.8328 |
-| 159000 | 8460.00 | 5.3208 | 7655.00 | 4.8145 | 161600 | 8629.00 | 5.3397 | 7811.00 | 4.8335 |
-| 159100 | 8466.50 | 5.3215 | 7661.00 | 4.8152 | 161700 | 8635.50 | 5.3404 | 7817.00 | 4.8343 |
-| 159200 | 8473.00 | 5.3222 | 7667.00 | 4.8160 | 161800 | 8642.00 | 5.3412 | 7823.00 | 4.8350 |
-| 159300 | 8479.50 | 5.3230 | 7673.00 | 4.8167 | 161900 | 8648.50 | 5.3419 | 7829.00 | 4.8357 |
-| 159400 | 8486.00 | 5.3237 | 7679.00 | 4.8174 |
-| 159500 | 8492.50 | 5.3245 | 7685.00 | 4.8182 | 162000 | 8655.00 | 5.3426 | 7835.00 | 4.8364 |
-| 159600 | 8499.00 | 5.3252 | 7691.00 | 4.8189 | 162100 | 8661.50 | 5.3433 | 7841.00 | 4.8371 |
-| 159700 | 8505.50 | 5.3259 | 7697.00 | 4.8197 | 162200 | 8668.00 | 5.3440 | 7847.00 | 4.8379 |
-| 159800 | 8512.00 | 5.3267 | 7703.00 | 4.8204 | 162300 | 8674.50 | 5.3447 | 7853.00 | 4.8386 |
-| 159900 | 8518.50 | 5.3274 | 7709.00 | 4.8211 | 162400 | 8681.00 | 5.3454 | 7859.00 | 4.8393 |
-| 162500 | 8687.50 | 5.3462 | 7865.00 | 4.8400 |
-| 160000 | 8525.00 | 5.3281 | 7715.00 | 4.8219 | 162600 | 8694.00 | 5.3469 | 7871.00 | 4.8407 |
-| 160100 | 8531.50 | 5.3289 | 7721.00 | 4.8226 | 162700 | 8700.50 | 5.3476 | 7877.00 | 4.8414 |
-| 160200 | 8538.00 | 5.3296 | 7727.00 | 4.8233 | 162800 | 8707.00 | 5.3483 | 7883.00 | 4.8421 |
-| 160300 | 8544.50 | 5.3303 | 7733.00 | 4.8241 | 162900 | 8713.50 | 5.3490 | 7889.00 | 4.8428 |
-| 160400 | 8551.00 | 5.3310 | 7739.00 | 4.8248 |
-| 160500 | 8557.50 | 5.3318 | 7745.00 | 4.8255 | 163000 | 8720.00 | 5.3497 | 7895.00 | 4.8436 |
-| 160600 | 8564.00 | 5.3325 | 7751.00 | 4.8263 | 163100 | 8726.50 | 5.3504 | 7901.00 | 4.8443 |
-| 160700 | 8570.50 | 5.3332 | 7757.00 | 4.8270 | 163200 | 8733.00 | 5.3511 | 7907.00 | 4.8450 |
-| 160800 | 8577.00 | 5.3340 | 7763.00 | 4.8277 | 163300 | 8739.50 | 5.3518 | 7913.00 | 4.8457 |
-| 160900 | 8583.50 | 5.3347 | 7769.00 | 4.8285 | 163400 | 8746.00 | 5.3525 | 7919.00 | 4.8464 |
+| 149000 | 7417.00 | 4.9779 | 6578.00 | 4.4148 | 151500 | 7567.00 | 4.9947 | 6728.00 | 4.4409 |
+| 149100 | 7423.00 | 4.9785 | 6584.00 | 4.4158 | 151600 | 7573.00 | 4.9954 | 6734.00 | 4.4420 |
+| 149200 | 7429.00 | 4.9792 | 6590.00 | 4.4169 | 151700 | 7579.00 | 4.9960 | 6740.00 | 4.4430 |
+| 149300 | 7435.00 | 4.9799 | 6596.00 | 4.4180 | 151800 | 7585.00 | 4.9967 | 6746.00 | 4.4440 |
+| 149400 | 7441.00 | 4.9806 | 6602.00 | 4.4190 | 151900 | 7591.00 | 4.9974 | 6752.00 | 4.4450 |
+| 149500 | 7447.00 | 4.9813 | 6608.00 | 4.4201 |
+| 149600 | 7453.00 | 4.9820 | 6614.00 | 4.4211 | 152000 | 7597.00 | 4.9980 | 6758.00 | 4.4461 |
+| 149700 | 7459.00 | 4.9826 | 6620.00 | 4.4222 | 152100 | 7603.00 | 4.9987 | 6764.00 | 4.4471 |
+| 149800 | 7465.00 | 4.9833 | 6626.00 | 4.4232 | 152200 | 7609.00 | 4.9993 | 6770.00 | 4.4481 |
+| 149900 | 7471.00 | 4.9840 | 6632.00 | 4.4243 | 152300 | 7615.00 | 5.0000 | 6776.00 | 4.4491 |
+| 152400 | 7621.00 | 5.0007 | 6782.00 | 4.4501 |
+| 150000 | 7477.00 | 4.9847 | 6638.00 | 4.4253 | 152500 | 7627.00 | 5.0013 | 6788.00 | 4.4512 |
+| 150100 | 7483.00 | 4.9853 | 6644.00 | 4.4264 | 152600 | 7633.00 | 5.0020 | 6794.00 | 4.4522 |
+| 150200 | 7489.00 | 4.9860 | 6650.00 | 4.4274 | 152700 | 7639.00 | 5.0026 | 6800.00 | 4.4532 |
+| 150300 | 7495.00 | 4.9867 | 6656.00 | 4.4285 | 152800 | 7645.00 | 5.0033 | 6806.00 | 4.4542 |
+| 150400 | 7501.00 | 4.9874 | 6662.00 | 4.4295 | 152900 | 7651.00 | 5.0039 | 6812.00 | 4.4552 |
+| 150500 | 7507.00 | 4.9880 | 6668.00 | 4.4306 |
+| 150600 | 7513.00 | 4.9887 | 6674.00 | 4.4316 | 153000 | 7657.00 | 5.0046 | 6818.00 | 4.4562 |
+| 150700 | 7519.00 | 4.9894 | 6680.00 | 4.4327 | 153100 | 7663.00 | 5.0052 | 6824.00 | 4.4572 |
+| 150800 | 7525.00 | 4.9901 | 6686.00 | 4.4337 | 153200 | 7669.00 | 5.0059 | 6830.00 | 4.4582 |
+| 150900 | 7531.00 | 4.9907 | 6692.00 | 4.4347 | 153300 | 7675.00 | 5.0065 | 6836.00 | 4.4592 |
+| 153400 | 7681.00 | 5.0072 | 6842.00 | 4.4602 |
+| 151000 | 7537.00 | 4.9914 | 6698.00 | 4.4358 | 153500 | 7687.00 | 5.0078 | 6848.00 | 4.4612 |
+| 151100 | 7543.00 | 4.9921 | 6704.00 | 4.4368 | 153600 | 7693.00 | 5.0085 | 6854.00 | 4.4622 |
+| 151200 | 7549.00 | 4.9927 | 6710.00 | 4.4378 | 153700 | 7699.00 | 5.0091 | 6860.00 | 4.4632 |
+| 151300 | 7555.00 | 4.9934 | 6716.00 | 4.4389 | 153800 | 7705.00 | 5.0098 | 6866.00 | 4.4642 |
+| 151400 | 7561.00 | 4.9941 | 6722.00 | 4.4399 | 153900 | 7711.00 | 5.0104 | 6872.00 | 4.4652 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 163500 | 8752.50 | 5.3532 | 7925.00 | 4.8471 | 166000 | 8915.00 | 5.3705 | 8075.00 | 4.8645 |
-| 163600 | 8759.00 | 5.3539 | 7931.00 | 4.8478 | 166100 | 8921.50 | 5.3712 | 8081.00 | 4.8651 |
-| 163700 | 8765.50 | 5.3546 | 7937.00 | 4.8485 | 166200 | 8928.00 | 5.3718 | 8087.00 | 4.8658 |
-| 163800 | 8772.00 | 5.3553 | 7943.00 | 4.8492 | 166300 | 8934.50 | 5.3725 | 8093.00 | 4.8665 |
-| 163900 | 8778.50 | 5.3560 | 7949.00 | 4.8499 | 166400 | 8941.00 | 5.3732 | 8099.00 | 4.8672 |
-| 166500 | 8947.50 | 5.3739 | 8105.00 | 4.8679 |
-| 164000 | 8785.00 | 5.3567 | 7955.00 | 4.8506 | 166600 | 8954.00 | 5.3745 | 8111.00 | 4.8685 |
-| 164100 | 8791.50 | 5.3574 | 7961.00 | 4.8513 | 166700 | 8960.50 | 5.3752 | 8117.00 | 4.8692 |
-| 164200 | 8798.00 | 5.3581 | 7967.00 | 4.8520 | 166800 | 8967.00 | 5.3759 | 8123.00 | 4.8699 |
-| 164300 | 8804.50 | 5.3588 | 7973.00 | 4.8527 | 166900 | 8973.50 | 5.3766 | 8129.00 | 4.8706 |
-| 164400 | 8811.00 | 5.3595 | 7979.00 | 4.8534 |
-| 164500 | 8817.50 | 5.3602 | 7985.00 | 4.8541 | 167000 | 8980.00 | 5.3772 | 8135.00 | 4.8713 |
-| 164600 | 8824.00 | 5.3609 | 7991.00 | 4.8548 | 167100 | 8986.50 | 5.3779 | 8141.00 | 4.8719 |
-| 164700 | 8830.50 | 5.3616 | 7997.00 | 4.8555 | 167200 | 8993.00 | 5.3786 | 8147.00 | 4.8726 |
-| 164800 | 8837.00 | 5.3623 | 8003.00 | 4.8562 | 167300 | 8999.50 | 5.3793 | 8153.00 | 4.8733 |
-| 164900 | 8843.50 | 5.3629 | 8009.00 | 4.8569 | 167400 | 9006.00 | 5.3799 | 8159.00 | 4.8740 |
-| 167500 | 9012.50 | 5.3806 | 8165.00 | 4.8746 |
-| 165000 | 8850.00 | 5.3636 | 8015.00 | 4.8576 | 167600 | 9019.00 | 5.3813 | 8171.00 | 4.8753 |
-| 165100 | 8856.50 | 5.3643 | 8021.00 | 4.8583 | 167700 | 9025.50 | 5.3819 | 8177.00 | 4.8760 |
-| 165200 | 8863.00 | 5.3650 | 8027.00 | 4.8590 | 167800 | 9032.00 | 5.3826 | 8183.00 | 4.8766 |
-| 165300 | 8869.50 | 5.3657 | 8033.00 | 4.8596 | 167900 | 9038.50 | 5.3833 | 8189.00 | 4.8773 |
-| 165400 | 8876.00 | 5.3664 | 8039.00 | 4.8603 |
-| 165500 | 8882.50 | 5.3671 | 8045.00 | 4.8610 | 168000 | 9045.00 | 5.3839 | 8195.00 | 4.8780 |
-| 165600 | 8889.00 | 5.3678 | 8051.00 | 4.8617 | 168100 | 9051.50 | 5.3846 | 8201.00 | 4.8786 |
-| 165700 | 8895.50 | 5.3684 | 8057.00 | 4.8624 | 168200 | 9058.00 | 5.3853 | 8207.00 | 4.8793 |
-| 165800 | 8902.00 | 5.3691 | 8063.00 | 4.8631 | 168300 | 9064.50 | 5.3859 | 8213.00 | 4.8800 |
+| 154000 | 7717.00 | 5.0110 | 6878.00 | 4.4662 | 156500 | 7867.00 | 5.0268 | 7028.00 | 4.4907 |
+| 154100 | 7723.00 | 5.0117 | 6884.00 | 4.4672 | 156600 | 7873.00 | 5.0275 | 7034.00 | 4.4917 |
+| 154200 | 7729.00 | 5.0123 | 6890.00 | 4.4682 | 156700 | 7879.00 | 5.0281 | 7040.00 | 4.4927 |
+| 154300 | 7735.00 | 5.0130 | 6896.00 | 4.4692 | 156800 | 7885.00 | 5.0287 | 7046.00 | 4.4936 |
+| 154400 | 7741.00 | 5.0136 | 6902.00 | 4.4702 | 156900 | 7891.00 | 5.0293 | 7052.00 | 4.4946 |
+| 154500 | 7747.00 | 5.0142 | 6908.00 | 4.4712 |
+| 154600 | 7753.00 | 5.0149 | 6914.00 | 4.4722 | 157000 | 7897.00 | 5.0299 | 7058.00 | 4.4955 |
+| 154700 | 7759.00 | 5.0155 | 6920.00 | 4.4732 | 157100 | 7903.00 | 5.0306 | 7064.00 | 4.4965 |
+| 154800 | 7765.00 | 5.0162 | 6926.00 | 4.4742 | 157200 | 7909.00 | 5.0312 | 7070.00 | 4.4975 |
+| 154900 | 7771.00 | 5.0168 | 6932.00 | 4.4752 | 157300 | 7915.00 | 5.0318 | 7076.00 | 4.4984 |
+| 157400 | 7921.00 | 5.0324 | 7082.00 | 4.4994 |
+| 155000 | 7777.00 | 5.0174 | 6938.00 | 4.4761 | 157500 | 7927.00 | 5.0330 | 7088.00 | 4.5003 |
+| 155100 | 7783.00 | 5.0181 | 6944.00 | 4.4771 | 157600 | 7933.00 | 5.0336 | 7094.00 | 4.5013 |
+| 155200 | 7789.00 | 5.0187 | 6950.00 | 4.4781 | 157700 | 7939.00 | 5.0342 | 7100.00 | 4.5022 |
+| 155300 | 7795.00 | 5.0193 | 6956.00 | 4.4791 | 157800 | 7945.00 | 5.0349 | 7106.00 | 4.5032 |
+| 155400 | 7801.00 | 5.0200 | 6962.00 | 4.4801 | 157900 | 7951.00 | 5.0355 | 7112.00 | 4.5041 |
+| 155500 | 7807.00 | 5.0206 | 6968.00 | 4.4810 |
+| 155600 | 7813.00 | 5.0212 | 6974.00 | 4.4820 | 158000 | 7957.00 | 5.0361 | 7118.00 | 4.5051 |
+| 155700 | 7819.00 | 5.0218 | 6980.00 | 4.4830 | 158100 | 7963.00 | 5.0367 | 7124.00 | 4.5060 |
+| 155800 | 7825.00 | 5.0225 | 6986.00 | 4.4840 | 158200 | 7969.00 | 5.0373 | 7130.00 | 4.5070 |
+| 155900 | 7831.00 | 5.0231 | 6992.00 | 4.4849 | 158300 | 7975.00 | 5.0379 | 7136.00 | 4.5079 |
+| 158400 | 7981.00 | 5.0385 | 7142.00 | 4.5088 |
+| 156000 | 7837.00 | 5.0237 | 6998.00 | 4.4859 | 158500 | 7987.00 | 5.0391 | 7148.00 | 4.5098 |
+| 156100 | 7843.00 | 5.0243 | 7004.00 | 4.4869 | 158600 | 7993.00 | 5.0397 | 7154.00 | 4.5107 |
+| 156200 | 7849.00 | 5.0250 | 7010.00 | 4.4878 | 158700 | 7999.00 | 5.0403 | 7160.00 | 4.5117 |
+| 156300 | 7855.00 | 5.0256 | 7016.00 | 4.4888 | 158800 | 8005.00 | 5.0409 | 7166.00 | 4.5126 |
 
 153
 
-| 165900 | 8908.50 | 5.3698 | 8069.00 | 4.8638 | 168400 | 9071.00 | 5.3866 | 8219.00 | 4.8806 |
+| 156400 | 7861.00 | 5.0262 | 7022.00 | 4.4898 | 158900 | 8011.00 | 5.0415 | 7172.00 | 4.5135 |
 |---|---|---|---|---|---|---|---|---|---|
 
 154
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 168500 | 9077.50 | 5.3872 | 8225.00 | 4.8813 | 171000 | 9240.00 | 5.4035 | 8375.00 | 4.8977 |
-| 168600 | 9084.00 | 5.3879 | 8231.00 | 4.8820 | 171100 | 9246.50 | 5.4041 | 8381.00 | 4.8983 |
-| 168700 | 9090.50 | 5.3886 | 8237.00 | 4.8826 | 171200 | 9253.00 | 5.4048 | 8387.00 | 4.8989 |
-| 168800 | 9097.00 | 5.3892 | 8243.00 | 4.8833 | 171300 | 9259.50 | 5.4054 | 8393.00 | 4.8996 |
-| 168900 | 9103.50 | 5.3899 | 8249.00 | 4.8840 | 171400 | 9266.00 | 5.4061 | 8399.00 | 4.9002 |
-| 171500 | 9272.50 | 5.4067 | 8405.00 | 4.9009 |
-| 169000 | 9110.00 | 5.3905 | 8255.00 | 4.8846 | 171600 | 9279.00 | 5.4073 | 8411.00 | 4.9015 |
-| 169100 | 9116.50 | 5.3912 | 8261.00 | 4.8853 | 171700 | 9285.50 | 5.4080 | 8417.00 | 4.9022 |
-| 169200 | 9123.00 | 5.3918 | 8267.00 | 4.8859 | 171800 | 9292.00 | 5.4086 | 8423.00 | 4.9028 |
-| 169300 | 9129.50 | 5.3925 | 8273.00 | 4.8866 | 171900 | 9298.50 | 5.4092 | 8429.00 | 4.9034 |
-| 169400 | 9136.00 | 5.3932 | 8279.00 | 4.8872 |
-| 169500 | 9142.50 | 5.3938 | 8285.00 | 4.8879 | 172000 | 9305.00 | 5.4099 | 8435.00 | 4.9041 |
-| 169600 | 9149.00 | 5.3945 | 8291.00 | 4.8886 | 172100 | 9311.50 | 5.4105 | 8441.00 | 4.9047 |
-| 169700 | 9155.50 | 5.3951 | 8297.00 | 4.8892 | 172200 | 9318.00 | 5.4111 | 8447.00 | 4.9053 |
-| 169800 | 9162.00 | 5.3958 | 8303.00 | 4.8899 | 172300 | 9324.50 | 5.4118 | 8453.00 | 4.9060 |
-| 169900 | 9168.50 | 5.3964 | 8309.00 | 4.8905 | 172400 | 9331.00 | 5.4124 | 8459.00 | 4.9066 |
-| 172500 | 9337.50 | 5.4130 | 8465.00 | 4.9072 |
-| 170000 | 9175.00 | 5.3971 | 8315.00 | 4.8912 | 172600 | 9344.00 | 5.4137 | 8471.00 | 4.9079 |
-| 170100 | 9181.50 | 5.3977 | 8321.00 | 4.8918 | 172700 | 9350.50 | 5.4143 | 8477.00 | 4.9085 |
-| 170200 | 9188.00 | 5.3984 | 8327.00 | 4.8925 | 172800 | 9357.00 | 5.4149 | 8483.00 | 4.9091 |
-| 170300 | 9194.50 | 5.3990 | 8333.00 | 4.8931 | 172900 | 9363.50 | 5.4156 | 8489.00 | 4.9098 |
-| 170400 | 9201.00 | 5.3996 | 8339.00 | 4.8938 |
-| 170500 | 9207.50 | 5.4003 | 8345.00 | 4.8944 | 173000 | 9370.00 | 5.4162 | 8495.00 | 4.9104 |
-| 170600 | 9214.00 | 5.4009 | 8351.00 | 4.8951 | 173100 | 9376.50 | 5.4168 | 8501.00 | 4.9110 |
-| 170700 | 9220.50 | 5.4016 | 8357.00 | 4.8957 | 173200 | 9383.00 | 5.4174 | 8507.00 | 4.9117 |
-| 170800 | 9227.00 | 5.4022 | 8363.00 | 4.8964 | 173300 | 9389.50 | 5.4181 | 8513.00 | 4.9123 |
-| 170900 | 9233.50 | 5.4029 | 8369.00 | 4.8970 | 173400 | 9396.00 | 5.4187 | 8519.00 | 4.9129 |
+| 159000 | 8017.00 | 5.0421 | 7178.00 | 4.5145 | 161500 | 8169.00 | 5.0582 | 7328.00 | 4.5375 |
+| 159100 | 8023.00 | 5.0427 | 7184.00 | 4.5154 | 161600 | 8175.50 | 5.0591 | 7334.00 | 4.5384 |
+| 159200 | 8029.00 | 5.0433 | 7190.00 | 4.5163 | 161700 | 8182.00 | 5.0600 | 7340.00 | 4.5393 |
+| 159300 | 8035.00 | 5.0439 | 7196.00 | 4.5173 | 161800 | 8188.50 | 5.0609 | 7346.00 | 4.5402 |
+| 159400 | 8041.00 | 5.0445 | 7202.00 | 4.5182 | 161900 | 8195.00 | 5.0618 | 7352.00 | 4.5411 |
+| 159500 | 8047.00 | 5.0451 | 7208.00 | 4.5191 |
+| 159600 | 8053.00 | 5.0457 | 7214.00 | 4.5201 | 162000 | 8201.50 | 5.0627 | 7358.00 | 4.5420 |
+| 159700 | 8059.00 | 5.0463 | 7220.00 | 4.5210 | 162100 | 8208.00 | 5.0635 | 7364.00 | 4.5429 |
+| 159800 | 8065.00 | 5.0469 | 7226.00 | 4.5219 | 162200 | 8214.50 | 5.0644 | 7370.00 | 4.5438 |
+| 159900 | 8071.00 | 5.0475 | 7232.00 | 4.5228 | 162300 | 8221.00 | 5.0653 | 7376.00 | 4.5447 |
+| 162400 | 8227.50 | 5.0662 | 7382.00 | 4.5456 |
+| 160000 | 8077.00 | 5.0481 | 7238.00 | 4.5238 | 162500 | 8234.00 | 5.0671 | 7388.00 | 4.5465 |
+| 160100 | 8083.00 | 5.0487 | 7244.00 | 4.5247 | 162600 | 8240.50 | 5.0680 | 7394.00 | 4.5474 |
+| 160200 | 8089.00 | 5.0493 | 7250.00 | 4.5256 | 162700 | 8247.00 | 5.0688 | 7400.00 | 4.5483 |
+| 160300 | 8095.00 | 5.0499 | 7256.00 | 4.5265 | 162800 | 8253.50 | 5.0697 | 7406.00 | 4.5491 |
+| 160400 | 8101.00 | 5.0505 | 7262.00 | 4.5274 | 162900 | 8260.00 | 5.0706 | 7412.00 | 4.5500 |
+| 160500 | 8107.00 | 5.0511 | 7268.00 | 4.5284 |
+| 160600 | 8113.00 | 5.0517 | 7274.00 | 4.5293 | 163000 | 8266.50 | 5.0715 | 7418.00 | 4.5509 |
+| 160700 | 8119.00 | 5.0523 | 7280.00 | 4.5302 | 163100 | 8273.00 | 5.0724 | 7424.00 | 4.5518 |
+| 160800 | 8125.00 | 5.0529 | 7286.00 | 4.5311 | 163200 | 8279.50 | 5.0732 | 7430.00 | 4.5527 |
+| 160900 | 8131.00 | 5.0535 | 7292.00 | 4.5320 | 163300 | 8286.00 | 5.0741 | 7436.00 | 4.5536 |
+| 163400 | 8292.50 | 5.0750 | 7442.00 | 4.5545 |
+| 161000 | 8137.00 | 5.0540 | 7298.00 | 4.5329 | 163500 | 8299.00 | 5.0758 | 7448.00 | 4.5554 |
+| 161100 | 8143.00 | 5.0546 | 7304.00 | 4.5338 | 163600 | 8305.50 | 5.0767 | 7454.00 | 4.5562 |
+| 161200 | 8149.50 | 5.0555 | 7310.00 | 4.5347 | 163700 | 8312.00 | 5.0776 | 7460.00 | 4.5571 |
+| 161300 | 8156.00 | 5.0564 | 7316.00 | 4.5357 | 163800 | 8318.50 | 5.0785 | 7466.00 | 4.5580 |
+| 161400 | 8162.50 | 5.0573 | 7322.00 | 4.5366 | 163900 | 8325.00 | 5.0793 | 7472.00 | 4.5589 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 173500 | 9402.50 | 5.4193 | 8525.00 | 4.9135 | 176000 | 9565.00 | 5.4347 | 8675.00 | 4.9290 |
-| 173600 | 9409.00 | 5.4199 | 8531.00 | 4.9142 | 176100 | 9571.50 | 5.4353 | 8681.00 | 4.9296 |
-| 173700 | 9415.50 | 5.4206 | 8537.00 | 4.9148 | 176200 | 9578.00 | 5.4359 | 8687.00 | 4.9302 |
-| 173800 | 9422.00 | 5.4212 | 8543.00 | 4.9154 | 176300 | 9584.50 | 5.4365 | 8693.00 | 4.9308 |
-| 173900 | 9428.50 | 5.4218 | 8549.00 | 4.9160 | 176400 | 9591.00 | 5.4371 | 8699.00 | 4.9314 |
-| 176500 | 9597.50 | 5.4377 | 8705.00 | 4.9320 |
-| 174000 | 9435.00 | 5.4224 | 8555.00 | 4.9167 | 176600 | 9604.00 | 5.4383 | 8711.00 | 4.9326 |
-| 174100 | 9441.50 | 5.4230 | 8561.00 | 4.9173 | 176700 | 9610.50 | 5.4389 | 8717.00 | 4.9332 |
-| 174200 | 9448.00 | 5.4237 | 8567.00 | 4.9179 | 176800 | 9617.00 | 5.4395 | 8723.00 | 4.9338 |
-| 174300 | 9454.50 | 5.4243 | 8573.00 | 4.9185 | 176900 | 9623.50 | 5.4401 | 8729.00 | 4.9344 |
-| 174400 | 9461.00 | 5.4249 | 8579.00 | 4.9192 |
-| 174500 | 9467.50 | 5.4255 | 8585.00 | 4.9198 | 177000 | 9630.00 | 5.4407 | 8735.00 | 4.9350 |
-| 174600 | 9474.00 | 5.4261 | 8591.00 | 4.9204 | 177100 | 9636.50 | 5.4413 | 8741.00 | 4.9356 |
-| 174700 | 9480.50 | 5.4267 | 8597.00 | 4.9210 | 177200 | 9643.00 | 5.4419 | 8747.00 | 4.9362 |
-| 174800 | 9487.00 | 5.4273 | 8603.00 | 4.9216 | 177300 | 9649.50 | 5.4425 | 8753.00 | 4.9368 |
-| 174900 | 9493.50 | 5.4280 | 8609.00 | 4.9222 | 177400 | 9656.00 | 5.4431 | 8759.00 | 4.9374 |
-| 177500 | 9662.50 | 5.4437 | 8765.00 | 4.9380 |
-| 175000 | 9500.00 | 5.4286 | 8615.00 | 4.9229 | 177600 | 9669.00 | 5.4443 | 8771.00 | 4.9386 |
-| 175100 | 9506.50 | 5.4292 | 8621.00 | 4.9235 | 177700 | 9675.50 | 5.4449 | 8777.00 | 4.9392 |
-| 175200 | 9513.00 | 5.4298 | 8627.00 | 4.9241 | 177800 | 9682.00 | 5.4454 | 8783.00 | 4.9398 |
-| 175300 | 9519.50 | 5.4304 | 8633.00 | 4.9247 | 177900 | 9688.50 | 5.4460 | 8789.00 | 4.9404 |
-| 175400 | 9526.00 | 5.4310 | 8639.00 | 4.9253 |
-| 175500 | 9532.50 | 5.4316 | 8645.00 | 4.9259 | 178000 | 9695.00 | 5.4466 | 8795.00 | 4.9410 |
-| 175600 | 9539.00 | 5.4322 | 8651.00 | 4.9265 | 178100 | 9701.50 | 5.4472 | 8801.00 | 4.9416 |
-| 175700 | 9545.50 | 5.4328 | 8657.00 | 4.9271 | 178200 | 9708.00 | 5.4478 | 8807.00 | 4.9422 |
-| 175800 | 9552.00 | 5.4334 | 8663.00 | 4.9278 | 178300 | 9714.50 | 5.4484 | 8813.00 | 4.9428 |
+| 164000 | 8331.50 | 5.0802 | 7478.00 | 4.5598 | 166500 | 8494.00 | 5.1015 | 7628.00 | 4.5814 |
+| 164100 | 8338.00 | 5.0811 | 7484.00 | 4.5606 | 166600 | 8500.50 | 5.1023 | 7634.00 | 4.5822 |
+| 164200 | 8344.50 | 5.0819 | 7490.00 | 4.5615 | 166700 | 8507.00 | 5.1032 | 7640.00 | 4.5831 |
+| 164300 | 8351.00 | 5.0828 | 7496.00 | 4.5624 | 166800 | 8513.50 | 5.1040 | 7646.00 | 4.5839 |
+| 164400 | 8357.50 | 5.0836 | 7502.00 | 4.5633 | 166900 | 8520.00 | 5.1049 | 7652.00 | 4.5848 |
+| 164500 | 8364.00 | 5.0845 | 7508.00 | 4.5641 |
+| 164600 | 8370.50 | 5.0854 | 7514.00 | 4.5650 | 167000 | 8526.50 | 5.1057 | 7658.00 | 4.5856 |
+| 164700 | 8377.00 | 5.0862 | 7520.00 | 4.5659 | 167100 | 8533.00 | 5.1065 | 7664.00 | 4.5865 |
+| 164800 | 8383.50 | 5.0871 | 7526.00 | 4.5668 | 167200 | 8539.50 | 5.1074 | 7670.00 | 4.5873 |
+| 164900 | 8390.00 | 5.0879 | 7532.00 | 4.5676 | 167300 | 8546.00 | 5.1082 | 7676.00 | 4.5882 |
+| 167400 | 8552.50 | 5.1090 | 7682.00 | 4.5890 |
+| 165000 | 8396.50 | 5.0888 | 7538.00 | 4.5685 | 167500 | 8559.00 | 5.1099 | 7688.00 | 4.5899 |
+| 165100 | 8403.00 | 5.0896 | 7544.00 | 4.5694 | 167600 | 8565.50 | 5.1107 | 7694.00 | 4.5907 |
+| 165200 | 8409.50 | 5.0905 | 7550.00 | 4.5702 | 167700 | 8572.00 | 5.1115 | 7700.00 | 4.5915 |
+| 165300 | 8416.00 | 5.0914 | 7556.00 | 4.5711 | 167800 | 8578.50 | 5.1123 | 7706.00 | 4.5924 |
+| 165400 | 8422.50 | 5.0922 | 7562.00 | 4.5720 | 167900 | 8585.00 | 5.1132 | 7712.00 | 4.5932 |
+| 165500 | 8429.00 | 5.0931 | 7568.00 | 4.5728 |
+| 165600 | 8435.50 | 5.0939 | 7574.00 | 4.5737 | 168000 | 8591.50 | 5.1140 | 7718.00 | 4.5941 |
+| 165700 | 8442.00 | 5.0948 | 7580.00 | 4.5745 | 168100 | 8598.00 | 5.1148 | 7724.00 | 4.5949 |
+| 165800 | 8448.50 | 5.0956 | 7586.00 | 4.5754 | 168200 | 8604.50 | 5.1156 | 7730.00 | 4.5957 |
+| 165900 | 8455.00 | 5.0964 | 7592.00 | 4.5763 | 168300 | 8611.00 | 5.1165 | 7736.00 | 4.5966 |
+| 168400 | 8617.50 | 5.1173 | 7742.00 | 4.5974 |
+| 166000 | 8461.50 | 5.0973 | 7598.00 | 4.5771 | 168500 | 8624.00 | 5.1181 | 7748.00 | 4.5982 |
+| 166100 | 8468.00 | 5.0981 | 7604.00 | 4.5780 | 168600 | 8630.50 | 5.1189 | 7754.00 | 4.5991 |
+| 166200 | 8474.50 | 5.0990 | 7610.00 | 4.5788 | 168700 | 8637.00 | 5.1197 | 7760.00 | 4.5999 |
+| 166300 | 8481.00 | 5.0998 | 7616.00 | 4.5797 | 168800 | 8643.50 | 5.1206 | 7766.00 | 4.6007 |
 
 155
 
-| 175900 | 9558.50 | 5.4341 | 8669.00 | 4.9284 | 178400 | 9721.00 | 5.4490 | 8819.00 | 4.9434 |
+| 166400 | 8487.50 | 5.1007 | 7622.00 | 4.5805 | 168900 | 8650.00 | 5.1214 | 7772.00 | 4.6015 |
 |---|---|---|---|---|---|---|---|---|---|
 
 156
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 178500 | 9727.50 | 5.4496 | 8825.00 | 4.9440 | 181000 | 9890.00 | 5.4641 | 8975.00 | 4.9586 |
-| 178600 | 9734.00 | 5.4502 | 8831.00 | 4.9446 | 181100 | 9896.50 | 5.4647 | 8981.00 | 4.9591 |
-| 178700 | 9740.50 | 5.4508 | 8837.00 | 4.9452 | 181200 | 9903.00 | 5.4652 | 8987.00 | 4.9597 |
-| 178800 | 9747.00 | 5.4513 | 8843.00 | 4.9457 | 181300 | 9909.50 | 5.4658 | 8993.00 | 4.9603 |
-| 178900 | 9753.50 | 5.4519 | 8849.00 | 4.9463 | 181400 | 9916.00 | 5.4664 | 8999.00 | 4.9609 |
-| 181500 | 9922.50 | 5.4669 | 9005.00 | 4.9614 |
-| 179000 | 9760.00 | 5.4525 | 8855.00 | 4.9469 | 181600 | 9929.00 | 5.4675 | 9011.00 | 4.9620 |
-| 179100 | 9766.50 | 5.4531 | 8861.00 | 4.9475 | 181700 | 9935.50 | 5.4681 | 9017.00 | 4.9626 |
-| 179200 | 9773.00 | 5.4537 | 8867.00 | 4.9481 | 181800 | 9942.00 | 5.4686 | 9023.00 | 4.9631 |
-| 179300 | 9779.50 | 5.4543 | 8873.00 | 4.9487 | 181900 | 9948.50 | 5.4692 | 9029.00 | 4.9637 |
-| 179400 | 9786.00 | 5.4548 | 8879.00 | 4.9493 |
-| 179500 | 9792.50 | 5.4554 | 8885.00 | 4.9499 | 182000 | 9955.00 | 5.4698 | 9035.00 | 4.9643 |
-| 179600 | 9799.00 | 5.4560 | 8891.00 | 4.9504 | 182100 | 9961.50 | 5.4703 | 9041.00 | 4.9649 |
-| 179700 | 9805.50 | 5.4566 | 8897.00 | 4.9510 | 182200 | 9968.00 | 5.4709 | 9047.00 | 4.9654 |
-| 179800 | 9812.00 | 5.4572 | 8903.00 | 4.9516 | 182300 | 9974.50 | 5.4715 | 9053.00 | 4.9660 |
-| 179900 | 9818.50 | 5.4578 | 8909.00 | 4.9522 | 182400 | 9981.00 | 5.4720 | 9059.00 | 4.9666 |
-| 182500 | 9987.50 | 5.4726 | 9065.00 | 4.9671 |
-| 180000 | 9825.00 | 5.4583 | 8915.00 | 4.9528 | 182600 | 9994.00 | 5.4732 | 9071.00 | 4.9677 |
-| 180100 | 9831.50 | 5.4589 | 8921.00 | 4.9534 | 182700 | 10000.50 | 5.4737 | 9077.00 | 4.9683 |
-| 180200 | 9838.00 | 5.4595 | 8927.00 | 4.9539 | 182800 | 10007.00 | 5.4743 | 9083.00 | 4.9688 |
-| 180300 | 9844.50 | 5.4601 | 8933.00 | 4.9545 | 182900 | 10013.50 | 5.4748 | 9089.00 | 4.9694 |
-| 180400 | 9851.00 | 5.4606 | 8939.00 | 4.9551 |
-| 180500 | 9857.50 | 5.4612 | 8945.00 | 4.9557 | 183000 | 10020.00 | 5.4754 | 9095.00 | 4.9699 |
-| 180600 | 9864.00 | 5.4618 | 8951.00 | 4.9563 | 183100 | 10026.50 | 5.4760 | 9101.00 | 4.9705 |
-| 180700 | 9870.50 | 5.4624 | 8957.00 | 4.9568 | 183200 | 10033.00 | 5.4765 | 9107.00 | 4.9711 |
-| 180800 | 9877.00 | 5.4629 | 8963.00 | 4.9574 | 183300 | 10039.50 | 5.4771 | 9113.00 | 4.9716 |
-| 180900 | 9883.50 | 5.4635 | 8969.00 | 4.9580 | 183400 | 10046.00 | 5.4776 | 9119.00 | 4.9722 |
+| 169000 | 8656.50 | 5.1222 | 7778.00 | 4.6024 | 171500 | 8819.00 | 5.1423 | 7928.00 | 4.6227 |
+| 169100 | 8663.00 | 5.1230 | 7784.00 | 4.6032 | 171600 | 8825.50 | 5.1431 | 7934.00 | 4.6235 |
+| 169200 | 8669.50 | 5.1238 | 7790.00 | 4.6040 | 171700 | 8832.00 | 5.1439 | 7940.00 | 4.6243 |
+| 169300 | 8676.00 | 5.1246 | 7796.00 | 4.6048 | 171800 | 8838.50 | 5.1446 | 7946.00 | 4.6252 |
+| 169400 | 8682.50 | 5.1254 | 7802.00 | 4.6057 | 171900 | 8845.00 | 5.1454 | 7952.00 | 4.6260 |
+| 169500 | 8689.00 | 5.1263 | 7808.00 | 4.6065 |
+| 169600 | 8695.50 | 5.1271 | 7814.00 | 4.6073 | 172000 | 8851.50 | 5.1462 | 7958.00 | 4.6267 |
+| 169700 | 8702.00 | 5.1279 | 7820.00 | 4.6081 | 172100 | 8858.00 | 5.1470 | 7964.00 | 4.6275 |
+| 169800 | 8708.50 | 5.1287 | 7826.00 | 4.6090 | 172200 | 8864.50 | 5.1478 | 7970.00 | 4.6283 |
+| 169900 | 8715.00 | 5.1295 | 7832.00 | 4.6098 | 172300 | 8871.00 | 5.1486 | 7976.00 | 4.6291 |
+| 172400 | 8877.50 | 5.1494 | 7982.00 | 4.6299 |
+| 170000 | 8721.50 | 5.1303 | 7838.00 | 4.6106 | 172500 | 8884.00 | 5.1501 | 7988.00 | 4.6307 |
+| 170100 | 8728.00 | 5.1311 | 7844.00 | 4.6114 | 172600 | 8890.50 | 5.1509 | 7994.00 | 4.6315 |
+| 170200 | 8734.50 | 5.1319 | 7850.00 | 4.6122 | 172700 | 8897.00 | 5.1517 | 8000.00 | 4.6323 |
+| 170300 | 8741.00 | 5.1327 | 7856.00 | 4.6130 | 172800 | 8903.50 | 5.1525 | 8006.00 | 4.6331 |
+| 170400 | 8747.50 | 5.1335 | 7862.00 | 4.6139 | 172900 | 8910.00 | 5.1533 | 8012.00 | 4.6339 |
+| 170500 | 8754.00 | 5.1343 | 7868.00 | 4.6147 |
+| 170600 | 8760.50 | 5.1351 | 7874.00 | 4.6155 | 173000 | 8916.50 | 5.1541 | 8018.00 | 4.6347 |
+| 170700 | 8767.00 | 5.1359 | 7880.00 | 4.6163 | 173100 | 8923.00 | 5.1548 | 8024.00 | 4.6355 |
+| 170800 | 8773.50 | 5.1367 | 7886.00 | 4.6171 | 173200 | 8929.50 | 5.1556 | 8030.00 | 4.6363 |
+| 170900 | 8780.00 | 5.1375 | 7892.00 | 4.6179 | 173300 | 8936.00 | 5.1564 | 8036.00 | 4.6371 |
+| 173400 | 8942.50 | 5.1572 | 8042.00 | 4.6378 |
+| 171000 | 8786.50 | 5.1383 | 7898.00 | 4.6187 | 173500 | 8949.00 | 5.1579 | 8048.00 | 4.6386 |
+| 171100 | 8793.00 | 5.1391 | 7904.00 | 4.6195 | 173600 | 8955.50 | 5.1587 | 8054.00 | 4.6394 |
+| 171200 | 8799.50 | 5.1399 | 7910.00 | 4.6203 | 173700 | 8962.00 | 5.1595 | 8060.00 | 4.6402 |
+| 171300 | 8806.00 | 5.1407 | 7916.00 | 4.6211 | 173800 | 8968.50 | 5.1602 | 8066.00 | 4.6410 |
+| 171400 | 8812.50 | 5.1415 | 7922.00 | 4.6219 | 173900 | 8975.00 | 5.1610 | 8072.00 | 4.6418 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 183500 | 10052.50 | 5.4782 | 9125.00 | 4.9728 | 186000 | 10215.00 | 5.4919 | 9275.00 | 4.9866 |
-| 183600 | 10059.00 | 5.4788 | 9131.00 | 4.9733 | 186100 | 10221.50 | 5.4925 | 9281.00 | 4.9871 |
-| 183700 | 10065.50 | 5.4793 | 9137.00 | 4.9739 | 186200 | 10228.00 | 5.4930 | 9287.00 | 4.9876 |
-| 183800 | 10072.00 | 5.4799 | 9143.00 | 4.9744 | 186300 | 10234.50 | 5.4936 | 9293.00 | 4.9882 |
-| 183900 | 10078.50 | 5.4804 | 9149.00 | 4.9750 | 186400 | 10241.00 | 5.4941 | 9299.00 | 4.9887 |
-| 186500 | 10247.50 | 5.4946 | 9305.00 | 4.9893 |
-| 184000 | 10085.00 | 5.4810 | 9155.00 | 4.9755 | 186600 | 10254.00 | 5.4952 | 9311.00 | 4.9898 |
-| 184100 | 10091.50 | 5.4815 | 9161.00 | 4.9761 | 186700 | 10260.50 | 5.4957 | 9317.00 | 4.9904 |
-| 184200 | 10098.00 | 5.4821 | 9167.00 | 4.9767 | 186800 | 10267.00 | 5.4963 | 9323.00 | 4.9909 |
-| 184300 | 10104.50 | 5.4826 | 9173.00 | 4.9772 | 186900 | 10273.50 | 5.4968 | 9329.00 | 4.9914 |
-| 184400 | 10111.00 | 5.4832 | 9179.00 | 4.9778 |
-| 184500 | 10117.50 | 5.4837 | 9185.00 | 4.9783 | 187000 | 10280.00 | 5.4973 | 9335.00 | 4.9920 |
-| 184600 | 10124.00 | 5.4843 | 9191.00 | 4.9789 | 187100 | 10286.50 | 5.4979 | 9341.00 | 4.9925 |
-| 184700 | 10130.50 | 5.4848 | 9197.00 | 4.9794 | 187200 | 10293.00 | 5.4984 | 9347.00 | 4.9931 |
-| 184800 | 10137.00 | 5.4854 | 9203.00 | 4.9800 | 187300 | 10299.50 | 5.4989 | 9353.00 | 4.9936 |
-| 184900 | 10143.50 | 5.4859 | 9209.00 | 4.9805 | 187400 | 10306.00 | 5.4995 | 9359.00 | 4.9941 |
-| 187500 | 10312.50 | 5.5000 | 9365.00 | 4.9947 |
-| 185000 | 10150.00 | 5.4865 | 9215.00 | 4.9811 | 187600 | 10319.00 | 5.5005 | 9371.00 | 4.9952 |
-| 185100 | 10156.50 | 5.4870 | 9221.00 | 4.9816 | 187700 | 10325.50 | 5.5011 | 9377.00 | 4.9957 |
-| 185200 | 10163.00 | 5.4876 | 9227.00 | 4.9822 | 187800 | 10332.00 | 5.5016 | 9383.00 | 4.9963 |
-| 185300 | 10169.50 | 5.4881 | 9233.00 | 4.9827 | 187900 | 10338.50 | 5.5021 | 9389.00 | 4.9968 |
-| 185400 | 10176.00 | 5.4887 | 9239.00 | 4.9833 |
-| 185500 | 10182.50 | 5.4892 | 9245.00 | 4.9838 | 188000 | 10345.00 | 5.5027 | 9395.00 | 4.9973 |
-| 185600 | 10189.00 | 5.4898 | 9251.00 | 4.9844 | 188100 | 10351.50 | 5.5032 | 9401.00 | 4.9979 |
-| 185700 | 10195.50 | 5.4903 | 9257.00 | 4.9849 | 188200 | 10358.00 | 5.5037 | 9407.00 | 4.9984 |
-| 185800 | 10202.00 | 5.4909 | 9263.00 | 4.9855 | 188300 | 10364.50 | 5.5042 | 9413.00 | 4.9989 |
+| 174000 | 8981.50 | 5.1618 | 8078.00 | 4.6425 | 176500 | 9144.00 | 5.1807 | 8228.00 | 4.6618 |
+| 174100 | 8988.00 | 5.1626 | 8084.00 | 4.6433 | 176600 | 9150.50 | 5.1815 | 8234.00 | 4.6625 |
+| 174200 | 8994.50 | 5.1633 | 8090.00 | 4.6441 | 176700 | 9157.00 | 5.1822 | 8240.00 | 4.6633 |
+| 174300 | 9001.00 | 5.1641 | 8096.00 | 4.6449 | 176800 | 9163.50 | 5.1830 | 8246.00 | 4.6640 |
+| 174400 | 9007.50 | 5.1649 | 8102.00 | 4.6456 | 176900 | 9170.00 | 5.1837 | 8252.00 | 4.6648 |
+| 174500 | 9014.00 | 5.1656 | 8108.00 | 4.6464 |
+| 174600 | 9020.50 | 5.1664 | 8114.00 | 4.6472 | 177000 | 9176.50 | 5.1845 | 8258.00 | 4.6655 |
+| 174700 | 9027.00 | 5.1671 | 8120.00 | 4.6480 | 177100 | 9183.00 | 5.1852 | 8264.00 | 4.6663 |
+| 174800 | 9033.50 | 5.1679 | 8126.00 | 4.6487 | 177200 | 9189.50 | 5.1860 | 8270.00 | 4.6670 |
+| 174900 | 9040.00 | 5.1687 | 8132.00 | 4.6495 | 177300 | 9196.00 | 5.1867 | 8276.00 | 4.6678 |
+| 177400 | 9202.50 | 5.1874 | 8282.00 | 4.6686 |
+| 175000 | 9046.50 | 5.1694 | 8138.00 | 4.6503 | 177500 | 9209.00 | 5.1882 | 8288.00 | 4.6693 |
+| 175100 | 9053.00 | 5.1702 | 8144.00 | 4.6511 | 177600 | 9215.50 | 5.1889 | 8294.00 | 4.6701 |
+| 175200 | 9059.50 | 5.1710 | 8150.00 | 4.6518 | 177700 | 9222.00 | 5.1897 | 8300.00 | 4.6708 |
+| 175300 | 9066.00 | 5.1717 | 8156.00 | 4.6526 | 177800 | 9228.50 | 5.1904 | 8306.00 | 4.6715 |
+| 175400 | 9072.50 | 5.1725 | 8162.00 | 4.6534 | 177900 | 9235.00 | 5.1911 | 8312.00 | 4.6723 |
+| 175500 | 9079.00 | 5.1732 | 8168.00 | 4.6541 |
+| 175600 | 9085.50 | 5.1740 | 8174.00 | 4.6549 | 178000 | 9241.50 | 5.1919 | 8318.00 | 4.6730 |
+| 175700 | 9092.00 | 5.1747 | 8180.00 | 4.6557 | 178100 | 9248.00 | 5.1926 | 8324.00 | 4.6738 |
+| 175800 | 9098.50 | 5.1755 | 8186.00 | 4.6564 | 178200 | 9254.50 | 5.1933 | 8330.00 | 4.6745 |
+| 175900 | 9105.00 | 5.1762 | 8192.00 | 4.6572 | 178300 | 9261.00 | 5.1941 | 8336.00 | 4.6753 |
+| 178400 | 9267.50 | 5.1948 | 8342.00 | 4.6760 |
+| 176000 | 9111.50 | 5.1770 | 8198.00 | 4.6580 | 178500 | 9274.00 | 5.1955 | 8348.00 | 4.6768 |
+| 176100 | 9118.00 | 5.1777 | 8204.00 | 4.6587 | 178600 | 9280.50 | 5.1963 | 8354.00 | 4.6775 |
+| 176200 | 9124.50 | 5.1785 | 8210.00 | 4.6595 | 178700 | 9287.00 | 5.1970 | 8360.00 | 4.6782 |
+| 176300 | 9131.00 | 5.1792 | 8216.00 | 4.6602 | 178800 | 9293.50 | 5.1977 | 8366.00 | 4.6790 |
 
 157
 
-| 185900 | 10208.50 | 5.4914 | 9269.00 | 4.9860 | 188400 | 10371.00 | 5.5048 | 9419.00 | 4.9995 |
+| 176400 | 9137.50 | 5.1800 | 8222.00 | 4.6610 | 178900 | 9300.00 | 5.1984 | 8372.00 | 4.6797 |
 |---|---|---|---|---|---|---|---|---|---|
 
 158
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 188500 | 10377.50 | 5.5053 | 9425.00 | 5.0000 | 191000 | 10540.00 | 5.5183 | 9575.00 | 5.0131 |
-| 188600 | 10384.00 | 5.5058 | 9431.00 | 5.0005 | 191100 | 10546.50 | 5.5188 | 9581.00 | 5.0136 |
-| 188700 | 10390.50 | 5.5064 | 9437.00 | 5.0011 | 191200 | 10553.00 | 5.5194 | 9587.00 | 5.0141 |
-| 188800 | 10397.00 | 5.5069 | 9443.00 | 5.0016 | 191300 | 10559.50 | 5.5199 | 9593.00 | 5.0146 |
-| 188900 | 10403.50 | 5.5074 | 9449.00 | 5.0021 | 191400 | 10566.00 | 5.5204 | 9599.00 | 5.0152 |
-| 191500 | 10572.50 | 5.5209 | 9605.00 | 5.0157 |
-| 189000 | 10410.00 | 5.5079 | 9455.00 | 5.0026 | 191600 | 10579.00 | 5.5214 | 9611.00 | 5.0162 |
-| 189100 | 10416.50 | 5.5085 | 9461.00 | 5.0032 | 191700 | 10585.50 | 5.5219 | 9617.00 | 5.0167 |
-| 189200 | 10423.00 | 5.5090 | 9467.00 | 5.0037 | 191800 | 10592.00 | 5.5224 | 9623.00 | 5.0172 |
-| 189300 | 10429.50 | 5.5095 | 9473.00 | 5.0042 | 191900 | 10598.50 | 5.5229 | 9629.00 | 5.0177 |
-| 189400 | 10436.00 | 5.5100 | 9479.00 | 5.0048 |
-| 189500 | 10442.50 | 5.5106 | 9485.00 | 5.0053 | 192000 | 10605.00 | 5.5234 | 9635.00 | 5.0182 |
-| 189600 | 10449.00 | 5.5111 | 9491.00 | 5.0058 | 192100 | 10611.50 | 5.5239 | 9641.00 | 5.0187 |
-| 189700 | 10455.50 | 5.5116 | 9497.00 | 5.0063 | 192200 | 10618.00 | 5.5245 | 9647.00 | 5.0193 |
-| 189800 | 10462.00 | 5.5121 | 9503.00 | 5.0068 | 192300 | 10624.50 | 5.5250 | 9653.00 | 5.0198 |
-| 189900 | 10468.50 | 5.5126 | 9509.00 | 5.0074 | 192400 | 10631.00 | 5.5255 | 9659.00 | 5.0203 |
-| 192500 | 10637.50 | 5.5260 | 9665.00 | 5.0208 |
-| 190000 | 10475.00 | 5.5132 | 9515.00 | 5.0079 | 192600 | 10644.00 | 5.5265 | 9671.00 | 5.0213 |
-| 190100 | 10481.50 | 5.5137 | 9521.00 | 5.0084 | 192700 | 10650.50 | 5.5270 | 9677.00 | 5.0218 |
-| 190200 | 10488.00 | 5.5142 | 9527.00 | 5.0089 | 192800 | 10657.00 | 5.5275 | 9683.00 | 5.0223 |
-| 190300 | 10494.50 | 5.5147 | 9533.00 | 5.0095 | 192900 | 10663.50 | 5.5280 | 9689.00 | 5.0228 |
-| 190400 | 10501.00 | 5.5152 | 9539.00 | 5.0100 |
-| 190500 | 10507.50 | 5.5157 | 9545.00 | 5.0105 | 193000 | 10670.00 | 5.5285 | 9695.00 | 5.0233 |
-| 190600 | 10514.00 | 5.5163 | 9551.00 | 5.0110 | 193100 | 10676.50 | 5.5290 | 9701.00 | 5.0238 |
-| 190700 | 10520.50 | 5.5168 | 9557.00 | 5.0115 | 193200 | 10683.00 | 5.5295 | 9707.00 | 5.0243 |
-| 190800 | 10527.00 | 5.5173 | 9563.00 | 5.0121 | 193300 | 10689.50 | 5.5300 | 9713.00 | 5.0248 |
-| 190900 | 10533.50 | 5.5178 | 9569.00 | 5.0126 | 193400 | 10696.00 | 5.5305 | 9719.00 | 5.0253 |
+| 179000 | 9306.50 | 5.1992 | 8378.00 | 4.6805 | 181500 | 9469.00 | 5.2171 | 8528.00 | 4.6986 |
+| 179100 | 9313.00 | 5.1999 | 8384.00 | 4.6812 | 181600 | 9475.50 | 5.2178 | 8534.00 | 4.6993 |
+| 179200 | 9319.50 | 5.2006 | 8390.00 | 4.6819 | 181700 | 9482.00 | 5.2185 | 8540.00 | 4.7001 |
+| 179300 | 9326.00 | 5.2013 | 8396.00 | 4.6827 | 181800 | 9488.50 | 5.2192 | 8546.00 | 4.7008 |
+| 179400 | 9332.50 | 5.2021 | 8402.00 | 4.6834 | 181900 | 9495.00 | 5.2199 | 8552.00 | 4.7015 |
+| 179500 | 9339.00 | 5.2028 | 8408.00 | 4.6841 |
+| 179600 | 9345.50 | 5.2035 | 8414.00 | 4.6849 | 182000 | 9501.50 | 5.2206 | 8558.00 | 4.7022 |
+| 179700 | 9352.00 | 5.2042 | 8420.00 | 4.6856 | 182100 | 9508.00 | 5.2213 | 8564.00 | 4.7029 |
+| 179800 | 9358.50 | 5.2050 | 8426.00 | 4.6863 | 182200 | 9514.50 | 5.2220 | 8570.00 | 4.7036 |
+| 179900 | 9365.00 | 5.2057 | 8432.00 | 4.6871 | 182300 | 9521.00 | 5.2227 | 8576.00 | 4.7043 |
+| 182400 | 9527.50 | 5.2234 | 8582.00 | 4.7050 |
+| 180000 | 9371.50 | 5.2064 | 8438.00 | 4.6878 | 182500 | 9534.00 | 5.2241 | 8588.00 | 4.7058 |
+| 180100 | 9378.00 | 5.2071 | 8444.00 | 4.6885 | 182600 | 9540.50 | 5.2248 | 8594.00 | 4.7065 |
+| 180200 | 9384.50 | 5.2078 | 8450.00 | 4.6892 | 182700 | 9547.00 | 5.2255 | 8600.00 | 4.7072 |
+| 180300 | 9391.00 | 5.2085 | 8456.00 | 4.6900 | 182800 | 9553.50 | 5.2262 | 8606.00 | 4.7079 |
+| 180400 | 9397.50 | 5.2093 | 8462.00 | 4.6907 | 182900 | 9560.00 | 5.2269 | 8612.00 | 4.7086 |
+| 180500 | 9404.00 | 5.2100 | 8468.00 | 4.6914 |
+| 180600 | 9410.50 | 5.2107 | 8474.00 | 4.6921 | 183000 | 9566.50 | 5.2276 | 8618.00 | 4.7093 |
+| 180700 | 9417.00 | 5.2114 | 8480.00 | 4.6929 | 183100 | 9573.00 | 5.2283 | 8624.00 | 4.7100 |
+| 180800 | 9423.50 | 5.2121 | 8486.00 | 4.6936 | 183200 | 9579.50 | 5.2290 | 8630.00 | 4.7107 |
+| 180900 | 9430.00 | 5.2128 | 8492.00 | 4.6943 | 183300 | 9586.00 | 5.2297 | 8636.00 | 4.7114 |
+| 183400 | 9592.50 | 5.2304 | 8642.00 | 4.7121 |
+| 181000 | 9436.50 | 5.2135 | 8498.00 | 4.6950 | 183500 | 9599.00 | 5.2311 | 8648.00 | 4.7128 |
+| 181100 | 9443.00 | 5.2143 | 8504.00 | 4.6958 | 183600 | 9605.50 | 5.2318 | 8654.00 | 4.7135 |
+| 181200 | 9449.50 | 5.2150 | 8510.00 | 4.6965 | 183700 | 9612.00 | 5.2324 | 8660.00 | 4.7142 |
+| 181300 | 9456.00 | 5.2157 | 8516.00 | 4.6972 | 183800 | 9618.50 | 5.2331 | 8666.00 | 4.7149 |
+| 181400 | 9462.50 | 5.2164 | 8522.00 | 4.6979 | 183900 | 9625.00 | 5.2338 | 8672.00 | 4.7156 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 193500 | 10702.50 | 5.5310 | 9725.00 | 5.0258 | 196000 | 10865.00 | 5.5434 | 9875.00 | 5.0383 |
-| 193600 | 10709.00 | 5.5315 | 9731.00 | 5.0263 | 196100 | 10871.50 | 5.5439 | 9881.00 | 5.0388 |
-| 193700 | 10715.50 | 5.5320 | 9737.00 | 5.0268 | 196200 | 10878.00 | 5.5443 | 9887.00 | 5.0392 |
-| 193800 | 10722.00 | 5.5325 | 9743.00 | 5.0273 | 196300 | 10884.50 | 5.5448 | 9893.00 | 5.0397 |
-| 193900 | 10728.50 | 5.5330 | 9749.00 | 5.0278 | 196400 | 10891.00 | 5.5453 | 9899.00 | 5.0402 |
-| 196500 | 10897.50 | 5.5458 | 9905.00 | 5.0407 |
-| 194000 | 10735.00 | 5.5335 | 9755.00 | 5.0284 | 196600 | 10904.00 | 5.5463 | 9911.00 | 5.0412 |
-| 194100 | 10741.50 | 5.5340 | 9761.00 | 5.0289 | 196700 | 10910.50 | 5.5468 | 9917.00 | 5.0417 |
-| 194200 | 10748.00 | 5.5345 | 9767.00 | 5.0294 | 196800 | 10917.00 | 5.5473 | 9923.00 | 5.0422 |
-| 194300 | 10754.50 | 5.5350 | 9773.00 | 5.0299 | 196900 | 10923.50 | 5.5477 | 9929.00 | 5.0427 |
-| 194400 | 10761.00 | 5.5355 | 9779.00 | 5.0303 |
-| 194500 | 10767.50 | 5.5360 | 9785.00 | 5.0308 | 197000 | 10930.00 | 5.5482 | 9935.00 | 5.0431 |
-| 194600 | 10774.00 | 5.5365 | 9791.00 | 5.0313 | 197100 | 10936.50 | 5.5487 | 9941.00 | 5.0436 |
-| 194700 | 10780.50 | 5.5370 | 9797.00 | 5.0318 | 197200 | 10943.00 | 5.5492 | 9947.00 | 5.0441 |
-| 194800 | 10787.00 | 5.5375 | 9803.00 | 5.0323 | 197300 | 10949.50 | 5.5497 | 9953.00 | 5.0446 |
-| 194900 | 10793.50 | 5.5380 | 9809.00 | 5.0328 | 197400 | 10956.00 | 5.5502 | 9959.00 | 5.0451 |
-| 197500 | 10962.50 | 5.5506 | 9965.00 | 5.0456 |
-| 195000 | 10800.00 | 5.5385 | 9815.00 | 5.0333 | 197600 | 10969.00 | 5.5511 | 9971.00 | 5.0461 |
-| 195100 | 10806.50 | 5.5390 | 9821.00 | 5.0338 | 197700 | 10975.50 | 5.5516 | 9977.00 | 5.0465 |
-| 195200 | 10813.00 | 5.5394 | 9827.00 | 5.0343 | 197800 | 10982.00 | 5.5521 | 9983.00 | 5.0470 |
-| 195300 | 10819.50 | 5.5399 | 9833.00 | 5.0348 | 197900 | 10988.50 | 5.5526 | 9989.00 | 5.0475 |
-| 195400 | 10826.00 | 5.5404 | 9839.00 | 5.0353 |
-| 195500 | 10832.50 | 5.5409 | 9845.00 | 5.0358 | 198000 | 10995.00 | 5.5530 | 9995.00 | 5.0480 |
-| 195600 | 10839.00 | 5.5414 | 9851.00 | 5.0363 | 198100 | 11001.50 | 5.5535 | 10001.00 | 5.0485 |
-| 195700 | 10845.50 | 5.5419 | 9857.00 | 5.0368 | 198200 | 11008.00 | 5.5540 | 10007.00 | 5.0489 |
-| 195800 | 10852.00 | 5.5424 | 9863.00 | 5.0373 | 198300 | 11014.50 | 5.5545 | 10013.00 | 5.0494 |
+| 184000 | 9631.50 | 5.2345 | 8678.00 | 4.7163 | 186500 | 9794.00 | 5.2515 | 8828.00 | 4.7335 |
+| 184100 | 9638.00 | 5.2352 | 8684.00 | 4.7170 | 186600 | 9800.50 | 5.2521 | 8834.00 | 4.7342 |
+| 184200 | 9644.50 | 5.2359 | 8690.00 | 4.7177 | 186700 | 9807.00 | 5.2528 | 8840.00 | 4.7349 |
+| 184300 | 9651.00 | 5.2366 | 8696.00 | 4.7184 | 186800 | 9813.50 | 5.2535 | 8846.00 | 4.7356 |
+| 184400 | 9657.50 | 5.2373 | 8702.00 | 4.7191 | 186900 | 9820.00 | 5.2542 | 8852.00 | 4.7362 |
+| 184500 | 9664.00 | 5.2379 | 8708.00 | 4.7198 |
+| 184600 | 9670.50 | 5.2386 | 8714.00 | 4.7205 | 187000 | 9826.50 | 5.2548 | 8858.00 | 4.7369 |
+| 184700 | 9677.00 | 5.2393 | 8720.00 | 4.7212 | 187100 | 9833.00 | 5.2555 | 8864.00 | 4.7376 |
+| 184800 | 9683.50 | 5.2400 | 8726.00 | 4.7219 | 187200 | 9839.50 | 5.2561 | 8870.00 | 4.7383 |
+| 184900 | 9690.00 | 5.2407 | 8732.00 | 4.7226 | 187300 | 9846.00 | 5.2568 | 8876.00 | 4.7389 |
+| 187400 | 9852.50 | 5.2575 | 8882.00 | 4.7396 |
+| 185000 | 9696.50 | 5.2414 | 8738.00 | 4.7232 | 187500 | 9859.00 | 5.2581 | 8888.00 | 4.7403 |
+| 185100 | 9703.00 | 5.2420 | 8744.00 | 4.7239 | 187600 | 9865.50 | 5.2588 | 8894.00 | 4.7409 |
+| 185200 | 9709.50 | 5.2427 | 8750.00 | 4.7246 | 187700 | 9872.00 | 5.2595 | 8900.00 | 4.7416 |
+| 185300 | 9716.00 | 5.2434 | 8756.00 | 4.7253 | 187800 | 9878.50 | 5.2601 | 8906.00 | 4.7423 |
+| 185400 | 9722.50 | 5.2441 | 8762.00 | 4.7260 | 187900 | 9885.00 | 5.2608 | 8912.00 | 4.7430 |
+| 185500 | 9729.00 | 5.2447 | 8768.00 | 4.7267 |
+| 185600 | 9735.50 | 5.2454 | 8774.00 | 4.7274 | 188000 | 9891.50 | 5.2614 | 8918.00 | 4.7436 |
+| 185700 | 9742.00 | 5.2461 | 8780.00 | 4.7281 | 188100 | 9898.00 | 5.2621 | 8924.00 | 4.7443 |
+| 185800 | 9748.50 | 5.2468 | 8786.00 | 4.7287 | 188200 | 9904.50 | 5.2628 | 8930.00 | 4.7450 |
+| 185900 | 9755.00 | 5.2474 | 8792.00 | 4.7294 | 188300 | 9911.00 | 5.2634 | 8936.00 | 4.7456 |
+| 188400 | 9917.50 | 5.2641 | 8942.00 | 4.7463 |
+| 186000 | 9761.50 | 5.2481 | 8798.00 | 4.7301 | 188500 | 9924.00 | 5.2647 | 8948.00 | 4.7470 |
+| 186100 | 9768.00 | 5.2488 | 8804.00 | 4.7308 | 188600 | 9930.50 | 5.2654 | 8954.00 | 4.7476 |
+| 186200 | 9774.50 | 5.2495 | 8810.00 | 4.7315 | 188700 | 9937.00 | 5.2660 | 8960.00 | 4.7483 |
+| 186300 | 9781.00 | 5.2501 | 8816.00 | 4.7322 | 188800 | 9943.50 | 5.2667 | 8966.00 | 4.7489 |
 
 159
 
-| 195900 | 10858.50 | 5.5429 | 9869.00 | 5.0378 | 198400 | 11021.00 | 5.5549 | 10019.00 | 5.0499 |
+| 186400 | 9787.50 | 5.2508 | 8822.00 | 4.7328 | 188900 | 9950.00 | 5.2673 | 8972.00 | 4.7496 |
 |---|---|---|---|---|---|---|---|---|---|
 
 160
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 198500 | 11027.50 | 5.5554 | 10025.00 | 5.0504 | 201000 | 11190.00 | 5.5672 | 10175.00 | 5.0622 |
-| 198600 | 11034.00 | 5.5559 | 10031.00 | 5.0509 | 201100 | 11196.50 | 5.5676 | 10181.00 | 5.0627 |
-| 198700 | 11040.50 | 5.5564 | 10037.00 | 5.0513 | 201200 | 11203.00 | 5.5681 | 10187.00 | 5.0631 |
-| 198800 | 11047.00 | 5.5568 | 10043.00 | 5.0518 | 201300 | 11209.50 | 5.5686 | 10193.00 | 5.0636 |
-| 198900 | 11053.50 | 5.5573 | 10049.00 | 5.0523 | 201400 | 11216.00 | 5.5690 | 10199.00 | 5.0641 |
-| 201500 | 11222.50 | 5.5695 | 10205.00 | 5.0645 |
-| 199000 | 11060.00 | 5.5578 | 10055.00 | 5.0528 | 201600 | 11229.00 | 5.5699 | 10211.00 | 5.0650 |
-| 199100 | 11066.50 | 5.5583 | 10061.00 | 5.0532 | 201700 | 11235.50 | 5.5704 | 10217.00 | 5.0654 |
-| 199200 | 11073.00 | 5.5587 | 10067.00 | 5.0537 | 201800 | 11242.00 | 5.5709 | 10223.00 | 5.0659 |
-| 199300 | 11079.50 | 5.5592 | 10073.00 | 5.0542 | 201900 | 11248.50 | 5.5713 | 10229.00 | 5.0664 |
-| 199400 | 11086.00 | 5.5597 | 10079.00 | 5.0547 |
-| 199500 | 11092.50 | 5.5602 | 10085.00 | 5.0551 | 202000 | 11255.00 | 5.5718 | 10235.00 | 5.0668 |
-| 199600 | 11099.00 | 5.5606 | 10091.00 | 5.0556 | 202100 | 11261.50 | 5.5722 | 10241.00 | 5.0673 |
-| 199700 | 11105.50 | 5.5611 | 10097.00 | 5.0561 | 202200 | 11268.00 | 5.5727 | 10247.00 | 5.0678 |
-| 199800 | 11112.00 | 5.5616 | 10103.00 | 5.0566 | 202300 | 11274.50 | 5.5732 | 10253.00 | 5.0682 |
-| 199900 | 11118.50 | 5.5620 | 10109.00 | 5.0570 | 202400 | 11281.00 | 5.5736 | 10259.00 | 5.0687 |
-| 202500 | 11287.50 | 5.5741 | 10265.00 | 5.0691 |
-| 200000 | 11125.00 | 5.5625 | 10115.00 | 5.0575 | 202600 | 11294.00 | 5.5745 | 10271.00 | 5.0696 |
-| 200100 | 11131.50 | 5.5630 | 10121.00 | 5.0580 | 202700 | 11300.50 | 5.5750 | 10277.00 | 5.0701 |
-| 200200 | 11138.00 | 5.5634 | 10127.00 | 5.0584 | 202800 | 11307.00 | 5.5754 | 10283.00 | 5.0705 |
-| 200300 | 11144.50 | 5.5639 | 10133.00 | 5.0589 | 202900 | 11313.50 | 5.5759 | 10289.00 | 5.0710 |
-| 200400 | 11151.00 | 5.5644 | 10139.00 | 5.0594 |
-| 200500 | 11157.50 | 5.5648 | 10145.00 | 5.0599 | 203000 | 11320.00 | 5.5764 | 10295.00 | 5.0714 |
-| 200600 | 11164.00 | 5.5653 | 10151.00 | 5.0603 | 203100 | 11326.50 | 5.5768 | 10301.00 | 5.0719 |
-| 200700 | 11170.50 | 5.5658 | 10157.00 | 5.0608 | 203200 | 11333.00 | 5.5773 | 10307.00 | 5.0723 |
-| 200800 | 11177.00 | 5.5662 | 10163.00 | 5.0613 | 203300 | 11339.50 | 5.5777 | 10313.00 | 5.0728 |
-| 200900 | 11183.50 | 5.5667 | 10169.00 | 5.0617 | 203400 | 11346.00 | 5.5782 | 10319.00 | 5.0733 |
+| 189000 | 9956.50 | 5.2680 | 8978.00 | 4.7503 | 191500 | 10119.00 | 5.2841 | 9128.00 | 4.7666 |
+| 189100 | 9963.00 | 5.2686 | 8984.00 | 4.7509 | 191600 | 10125.50 | 5.2847 | 9134.00 | 4.7672 |
+| 189200 | 9969.50 | 5.2693 | 8990.00 | 4.7516 | 191700 | 10132.00 | 5.2853 | 9140.00 | 4.7679 |
+| 189300 | 9976.00 | 5.2699 | 8996.00 | 4.7523 | 191800 | 10138.50 | 5.2860 | 9146.00 | 4.7685 |
+| 189400 | 9982.50 | 5.2706 | 9002.00 | 4.7529 | 191900 | 10145.00 | 5.2866 | 9152.00 | 4.7692 |
+| 189500 | 9989.00 | 5.2712 | 9008.00 | 4.7536 |
+| 189600 | 9995.50 | 5.2719 | 9014.00 | 4.7542 | 192000 | 10151.50 | 5.2872 | 9158.00 | 4.7698 |
+| 189700 | 10002.00 | 5.2725 | 9020.00 | 4.7549 | 192100 | 10158.00 | 5.2879 | 9164.00 | 4.7704 |
+| 189800 | 10008.50 | 5.2732 | 9026.00 | 4.7555 | 192200 | 10164.50 | 5.2885 | 9170.00 | 4.7711 |
+| 189900 | 10015.00 | 5.2738 | 9032.00 | 4.7562 | 192300 | 10171.00 | 5.2891 | 9176.00 | 4.7717 |
+| 192400 | 10177.50 | 5.2898 | 9182.00 | 4.7724 |
+| 190000 | 10021.50 | 5.2745 | 9038.00 | 4.7568 | 192500 | 10184.00 | 5.2904 | 9188.00 | 4.7730 |
+| 190100 | 10028.00 | 5.2751 | 9044.00 | 4.7575 | 192600 | 10190.50 | 5.2910 | 9194.00 | 4.7736 |
+| 190200 | 10034.50 | 5.2758 | 9050.00 | 4.7582 | 192700 | 10197.00 | 5.2917 | 9200.00 | 4.7743 |
+| 190300 | 10041.00 | 5.2764 | 9056.00 | 4.7588 | 192800 | 10203.50 | 5.2923 | 9206.00 | 4.7749 |
+| 190400 | 10047.50 | 5.2771 | 9062.00 | 4.7595 | 192900 | 10210.00 | 5.2929 | 9212.00 | 4.7755 |
+| 190500 | 10054.00 | 5.2777 | 9068.00 | 4.7601 |
+| 190600 | 10060.50 | 5.2783 | 9074.00 | 4.7608 | 193000 | 10216.50 | 5.2935 | 9218.00 | 4.7762 |
+| 190700 | 10067.00 | 5.2790 | 9080.00 | 4.7614 | 193100 | 10223.00 | 5.2942 | 9224.00 | 4.7768 |
+| 190800 | 10073.50 | 5.2796 | 9086.00 | 4.7621 | 193200 | 10229.50 | 5.2948 | 9230.00 | 4.7774 |
+| 190900 | 10080.00 | 5.2803 | 9092.00 | 4.7627 | 193300 | 10236.00 | 5.2954 | 9236.00 | 4.7781 |
+| 193400 | 10242.50 | 5.2960 | 9242.00 | 4.7787 |
+| 191000 | 10086.50 | 5.2809 | 9098.00 | 4.7634 | 193500 | 10249.00 | 5.2966 | 9248.00 | 4.7793 |
+| 191100 | 10093.00 | 5.2815 | 9104.00 | 4.7640 | 193600 | 10255.50 | 5.2973 | 9254.00 | 4.7800 |
+| 191200 | 10099.50 | 5.2822 | 9110.00 | 4.7646 | 193700 | 10262.00 | 5.2979 | 9260.00 | 4.7806 |
+| 191300 | 10106.00 | 5.2828 | 9116.00 | 4.7653 | 193800 | 10268.50 | 5.2985 | 9266.00 | 4.7812 |
+| 191400 | 10112.50 | 5.2834 | 9122.00 | 4.7659 | 193900 | 10275.00 | 5.2991 | 9272.00 | 4.7819 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 203500 | 11352.50 | 5.5786 | 10325.00 | 5.0737 | 206000 | 11515.00 | 5.5898 | 10475.00 | 5.0850 |
-| 203600 | 11359.00 | 5.5791 | 10331.00 | 5.0742 | 206100 | 11521.50 | 5.5902 | 10481.00 | 5.0854 |
-| 203700 | 11365.50 | 5.5795 | 10337.00 | 5.0746 | 206200 | 11528.00 | 5.5907 | 10487.00 | 5.0858 |
-| 203800 | 11372.00 | 5.5800 | 10343.00 | 5.0751 | 206300 | 11534.50 | 5.5911 | 10493.00 | 5.0863 |
-| 203900 | 11378.50 | 5.5804 | 10349.00 | 5.0755 | 206400 | 11541.00 | 5.5916 | 10499.00 | 5.0867 |
-| 206500 | 11547.50 | 5.5920 | 10505.00 | 5.0872 |
-| 204000 | 11385.00 | 5.5809 | 10355.00 | 5.0760 | 206600 | 11554.00 | 5.5924 | 10511.00 | 5.0876 |
-| 204100 | 11391.50 | 5.5813 | 10361.00 | 5.0764 | 206700 | 11560.50 | 5.5929 | 10517.00 | 5.0881 |
-| 204200 | 11398.00 | 5.5818 | 10367.00 | 5.0769 | 206800 | 11567.00 | 5.5933 | 10523.00 | 5.0885 |
-| 204300 | 11404.50 | 5.5822 | 10373.00 | 5.0773 | 206900 | 11573.50 | 5.5938 | 10529.00 | 5.0889 |
-| 204400 | 11411.00 | 5.5827 | 10379.00 | 5.0778 |
-| 204500 | 11417.50 | 5.5831 | 10385.00 | 5.0782 | 207000 | 11580.00 | 5.5942 | 10535.00 | 5.0894 |
-| 204600 | 11424.00 | 5.5836 | 10391.00 | 5.0787 | 207100 | 11586.50 | 5.5946 | 10541.00 | 5.0898 |
-| 204700 | 11430.50 | 5.5840 | 10397.00 | 5.0791 | 207200 | 11593.00 | 5.5951 | 10547.00 | 5.0903 |
-| 204800 | 11437.00 | 5.5845 | 10403.00 | 5.0796 | 207300 | 11599.50 | 5.5955 | 10553.00 | 5.0907 |
-| 204900 | 11443.50 | 5.5849 | 10409.00 | 5.0800 | 207400 | 11606.00 | 5.5959 | 10559.00 | 5.0911 |
-| 207500 | 11612.50 | 5.5964 | 10565.00 | 5.0916 |
-| 205000 | 11450.00 | 5.5854 | 10415.00 | 5.0805 | 207600 | 11619.00 | 5.5968 | 10571.00 | 5.0920 |
-| 205100 | 11456.50 | 5.5858 | 10421.00 | 5.0809 | 207700 | 11625.50 | 5.5973 | 10577.00 | 5.0924 |
-| 205200 | 11463.00 | 5.5863 | 10427.00 | 5.0814 | 207800 | 11632.00 | 5.5977 | 10583.00 | 5.0929 |
-| 205300 | 11469.50 | 5.5867 | 10433.00 | 5.0818 | 207900 | 11638.50 | 5.5981 | 10589.00 | 5.0933 |
-| 205400 | 11476.00 | 5.5871 | 10439.00 | 5.0823 |
-| 205500 | 11482.50 | 5.5876 | 10445.00 | 5.0827 | 208000 | 11645.00 | 5.5986 | 10595.00 | 5.0938 |
-| 205600 | 11489.00 | 5.5880 | 10451.00 | 5.0832 | 208100 | 11651.50 | 5.5990 | 10601.00 | 5.0942 |
-| 205700 | 11495.50 | 5.5885 | 10457.00 | 5.0836 | 208200 | 11658.00 | 5.5994 | 10607.00 | 5.0946 |
-| 205800 | 11502.00 | 5.5889 | 10463.00 | 5.0841 | 208300 | 11664.50 | 5.5999 | 10613.00 | 5.0951 |
+| 194000 | 10281.50 | 5.2997 | 9278.00 | 4.7825 | 196500 | 10444.00 | 5.3150 | 9428.00 | 4.7980 |
+| 194100 | 10288.00 | 5.3004 | 9284.00 | 4.7831 | 196600 | 10450.50 | 5.3156 | 9434.00 | 4.7986 |
+| 194200 | 10294.50 | 5.3010 | 9290.00 | 4.7837 | 196700 | 10457.00 | 5.3162 | 9440.00 | 4.7992 |
+| 194300 | 10301.00 | 5.3016 | 9296.00 | 4.7844 | 196800 | 10463.50 | 5.3168 | 9446.00 | 4.7998 |
+| 194400 | 10307.50 | 5.3022 | 9302.00 | 4.7850 | 196900 | 10470.00 | 5.3174 | 9452.00 | 4.8004 |
+| 194500 | 10314.00 | 5.3028 | 9308.00 | 4.7856 |
+| 194600 | 10320.50 | 5.3034 | 9314.00 | 4.7862 | 197000 | 10476.50 | 5.3180 | 9458.00 | 4.8010 |
+| 194700 | 10327.00 | 5.3041 | 9320.00 | 4.7869 | 197100 | 10483.00 | 5.3186 | 9464.00 | 4.8016 |
+| 194800 | 10333.50 | 5.3047 | 9326.00 | 4.7875 | 197200 | 10489.50 | 5.3192 | 9470.00 | 4.8022 |
+| 194900 | 10340.00 | 5.3053 | 9332.00 | 4.7881 | 197300 | 10496.00 | 5.3198 | 9476.00 | 4.8028 |
+| 197400 | 10502.50 | 5.3204 | 9482.00 | 4.8034 |
+| 195000 | 10346.50 | 5.3059 | 9338.00 | 4.7887 | 197500 | 10509.00 | 5.3210 | 9488.00 | 4.8041 |
+| 195100 | 10353.00 | 5.3065 | 9344.00 | 4.7893 | 197600 | 10515.50 | 5.3216 | 9494.00 | 4.8047 |
+| 195200 | 10359.50 | 5.3071 | 9350.00 | 4.7900 | 197700 | 10522.00 | 5.3222 | 9500.00 | 4.8053 |
+| 195300 | 10366.00 | 5.3077 | 9356.00 | 4.7906 | 197800 | 10528.50 | 5.3228 | 9506.00 | 4.8059 |
+| 195400 | 10372.50 | 5.3083 | 9362.00 | 4.7912 | 197900 | 10535.00 | 5.3234 | 9512.00 | 4.8065 |
+| 195500 | 10379.00 | 5.3090 | 9368.00 | 4.7918 |
+| 195600 | 10385.50 | 5.3096 | 9374.00 | 4.7924 | 198000 | 10541.50 | 5.3240 | 9518.00 | 4.8071 |
+| 195700 | 10392.00 | 5.3102 | 9380.00 | 4.7931 | 198100 | 10548.00 | 5.3246 | 9524.00 | 4.8077 |
+| 195800 | 10398.50 | 5.3108 | 9386.00 | 4.7937 | 198200 | 10554.50 | 5.3252 | 9530.00 | 4.8083 |
+| 195900 | 10405.00 | 5.3114 | 9392.00 | 4.7943 | 198300 | 10561.00 | 5.3258 | 9536.00 | 4.8089 |
+| 198400 | 10567.50 | 5.3264 | 9542.00 | 4.8095 |
+| 196000 | 10411.50 | 5.3120 | 9398.00 | 4.7949 | 198500 | 10574.00 | 5.3270 | 9548.00 | 4.8101 |
+| 196100 | 10418.00 | 5.3126 | 9404.00 | 4.7955 | 198600 | 10580.50 | 5.3275 | 9554.00 | 4.8107 |
+| 196200 | 10424.50 | 5.3132 | 9410.00 | 4.7961 | 198700 | 10587.00 | 5.3281 | 9560.00 | 4.8113 |
+| 196300 | 10431.00 | 5.3138 | 9416.00 | 4.7967 | 198800 | 10593.50 | 5.3287 | 9566.00 | 4.8119 |
 
 161
 
-| 205900 | 11508.50 | 5.5894 | 10469.00 | 5.0845 | 208400 | 11671.00 | 5.6003 | 10619.00 | 5.0955 |
+| 196400 | 10437.50 | 5.3144 | 9422.00 | 4.7974 | 198900 | 10600.00 | 5.3293 | 9572.00 | 4.8125 |
 |---|---|---|---|---|---|---|---|---|---|
 
 162
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 208500 | 11677.50 | 5.6007 | 10625.00 | 5.0959 | 211000 | 11840.00 | 5.6114 | 10775.00 | 5.1066 |
-| 208600 | 11684.00 | 5.6012 | 10631.00 | 5.0964 | 211100 | 11846.50 | 5.6118 | 10781.50 | 5.1073 |
-| 208700 | 11690.50 | 5.6016 | 10637.00 | 5.0968 | 211200 | 11853.00 | 5.6122 | 10788.00 | 5.1080 |
-| 208800 | 11697.00 | 5.6020 | 10643.00 | 5.0972 | 211300 | 11859.50 | 5.6126 | 10794.50 | 5.1086 |
-| 208900 | 11703.50 | 5.6024 | 10649.00 | 5.0977 | 211400 | 11866.00 | 5.6131 | 10801.00 | 5.1093 |
-| 211500 | 11872.50 | 5.6135 | 10807.50 | 5.1099 |
-| 209000 | 11710.00 | 5.6029 | 10655.00 | 5.0981 | 211600 | 11879.00 | 5.6139 | 10814.00 | 5.1106 |
-| 209100 | 11716.50 | 5.6033 | 10661.00 | 5.0985 | 211700 | 11885.50 | 5.6143 | 10820.50 | 5.1112 |
-| 209200 | 11723.00 | 5.6037 | 10667.00 | 5.0989 | 211800 | 11892.00 | 5.6147 | 10827.00 | 5.1119 |
-| 209300 | 11729.50 | 5.6042 | 10673.00 | 5.0994 | 211900 | 11898.50 | 5.6151 | 10833.50 | 5.1126 |
-| 209400 | 11736.00 | 5.6046 | 10679.00 | 5.0998 |
-| 209500 | 11742.50 | 5.6050 | 10685.00 | 5.1002 | 212000 | 11905.00 | 5.6156 | 10840.00 | 5.1132 |
-| 209600 | 11749.00 | 5.6054 | 10691.00 | 5.1007 | 212100 | 11911.50 | 5.6160 | 10846.50 | 5.1139 |
-| 209700 | 11755.50 | 5.6059 | 10697.00 | 5.1011 | 212200 | 11918.00 | 5.6164 | 10853.00 | 5.1145 |
-| 209800 | 11762.00 | 5.6063 | 10703.00 | 5.1015 | 212300 | 11924.50 | 5.6168 | 10859.50 | 5.1152 |
-| 209900 | 11768.50 | 5.6067 | 10709.00 | 5.1020 | 212400 | 11931.00 | 5.6172 | 10866.00 | 5.1158 |
-| 212500 | 11937.50 | 5.6176 | 10872.50 | 5.1165 |
-| 210000 | 11775.00 | 5.6071 | 10715.00 | 5.1024 | 212600 | 11944.00 | 5.6181 | 10879.00 | 5.1171 |
-| 210100 | 11781.50 | 5.6076 | 10721.00 | 5.1028 | 212700 | 11950.50 | 5.6185 | 10885.50 | 5.1178 |
-| 210200 | 11788.00 | 5.6080 | 10727.00 | 5.1032 | 212800 | 11957.00 | 5.6189 | 10892.00 | 5.1184 |
-| 210300 | 11794.50 | 5.6084 | 10733.00 | 5.1037 | 212900 | 11963.50 | 5.6193 | 10898.50 | 5.1191 |
-| 210400 | 11801.00 | 5.6088 | 10739.00 | 5.1041 |
-| 210500 | 11807.50 | 5.6093 | 10745.00 | 5.1045 | 213000 | 11970.00 | 5.6197 | 10905.00 | 5.1197 |
-| 210600 | 11814.00 | 5.6097 | 10751.00 | 5.1049 | 213100 | 11976.50 | 5.6201 | 10911.50 | 5.1204 |
-| 210700 | 11820.50 | 5.6101 | 10757.00 | 5.1054 | 213200 | 11983.00 | 5.6205 | 10918.00 | 5.1210 |
-| 210800 | 11827.00 | 5.6105 | 10763.00 | 5.1058 | 213300 | 11989.50 | 5.6210 | 10924.50 | 5.1217 |
-| 210900 | 11833.50 | 5.6110 | 10769.00 | 5.1062 | 213400 | 11996.00 | 5.6214 | 10931.00 | 5.1223 |
+| 199000 | 10606.50 | 5.3299 | 9578.00 | 4.8131 | 201500 | 10769.00 | 5.3444 | 9728.00 | 4.8278 |
+| 199100 | 10613.00 | 5.3305 | 9584.00 | 4.8137 | 201600 | 10775.50 | 5.3450 | 9734.00 | 4.8284 |
+| 199200 | 10619.50 | 5.3311 | 9590.00 | 4.8143 | 201700 | 10782.00 | 5.3456 | 9740.00 | 4.8290 |
+| 199300 | 10626.00 | 5.3317 | 9596.00 | 4.8149 | 201800 | 10788.50 | 5.3461 | 9746.00 | 4.8295 |
+| 199400 | 10632.50 | 5.3323 | 9602.00 | 4.8155 | 201900 | 10795.00 | 5.3467 | 9752.00 | 4.8301 |
+| 199500 | 10639.00 | 5.3328 | 9608.00 | 4.8160 |
+| 199600 | 10645.50 | 5.3334 | 9614.00 | 4.8166 | 202000 | 10801.50 | 5.3473 | 9758.00 | 4.8307 |
+| 199700 | 10652.00 | 5.3340 | 9620.00 | 4.8172 | 202100 | 10808.00 | 5.3479 | 9764.00 | 4.8313 |
+| 199800 | 10658.50 | 5.3346 | 9626.00 | 4.8178 | 202200 | 10814.50 | 5.3484 | 9770.00 | 4.8319 |
+| 199900 | 10665.00 | 5.3352 | 9632.00 | 4.8184 | 202300 | 10821.00 | 5.3490 | 9776.00 | 4.8324 |
+| 202400 | 10827.50 | 5.3496 | 9782.00 | 4.8330 |
+| 200000 | 10671.50 | 5.3358 | 9638.00 | 4.8190 | 202500 | 10834.00 | 5.3501 | 9788.00 | 4.8336 |
+| 200100 | 10678.00 | 5.3363 | 9644.00 | 4.8196 | 202600 | 10840.50 | 5.3507 | 9794.00 | 4.8342 |
+| 200200 | 10684.50 | 5.3369 | 9650.00 | 4.8202 | 202700 | 10847.00 | 5.3513 | 9800.00 | 4.8347 |
+| 200300 | 10691.00 | 5.3375 | 9656.00 | 4.8208 | 202800 | 10853.50 | 5.3518 | 9806.00 | 4.8353 |
+| 200400 | 10697.50 | 5.3381 | 9662.00 | 4.8214 | 202900 | 10860.00 | 5.3524 | 9812.00 | 4.8359 |
+| 200500 | 10704.00 | 5.3387 | 9668.00 | 4.8220 |
+| 200600 | 10710.50 | 5.3392 | 9674.00 | 4.8225 | 203000 | 10866.50 | 5.3530 | 9818.00 | 4.8365 |
+| 200700 | 10717.00 | 5.3398 | 9680.00 | 4.8231 | 203100 | 10873.00 | 5.3535 | 9824.00 | 4.8370 |
+| 200800 | 10723.50 | 5.3404 | 9686.00 | 4.8237 | 203200 | 10879.50 | 5.3541 | 9830.00 | 4.8376 |
+| 200900 | 10730.00 | 5.3410 | 9692.00 | 4.8243 | 203300 | 10886.00 | 5.3547 | 9836.00 | 4.8382 |
+| 203400 | 10892.50 | 5.3552 | 9842.00 | 4.8387 |
+| 201000 | 10736.50 | 5.3415 | 9698.00 | 4.8249 | 203500 | 10899.00 | 5.3558 | 9848.00 | 4.8393 |
+| 201100 | 10743.00 | 5.3421 | 9704.00 | 4.8255 | 203600 | 10905.50 | 5.3563 | 9854.00 | 4.8399 |
+| 201200 | 10749.50 | 5.3427 | 9710.00 | 4.8260 | 203700 | 10912.00 | 5.3569 | 9860.00 | 4.8405 |
+| 201300 | 10756.00 | 5.3433 | 9716.00 | 4.8266 | 203800 | 10918.50 | 5.3575 | 9866.00 | 4.8410 |
+| 201400 | 10762.50 | 5.3438 | 9722.00 | 4.8272 | 203900 | 10925.00 | 5.3580 | 9872.00 | 4.8416 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 213500 | 12002.50 | 5.6218 | 10937.50 | 5.1230 | 216000 | 12165.00 | 5.6319 | 11100.00 | 5.1389 |
-| 213600 | 12009.00 | 5.6222 | 10944.00 | 5.1236 | 216100 | 12171.50 | 5.6323 | 11106.50 | 5.1395 |
-| 213700 | 12015.50 | 5.6226 | 10950.50 | 5.1242 | 216200 | 12178.00 | 5.6327 | 11113.00 | 5.1401 |
-| 213800 | 12022.00 | 5.6230 | 10957.00 | 5.1249 | 216300 | 12184.50 | 5.6331 | 11119.50 | 5.1408 |
-| 213900 | 12028.50 | 5.6234 | 10963.50 | 5.1255 | 216400 | 12191.00 | 5.6335 | 11126.00 | 5.1414 |
-| 216500 | 12197.50 | 5.6339 | 11132.50 | 5.1420 |
-| 214000 | 12035.00 | 5.6238 | 10970.00 | 5.1262 | 216600 | 12204.00 | 5.6343 | 11139.00 | 5.1427 |
-| 214100 | 12041.50 | 5.6242 | 10976.50 | 5.1268 | 216700 | 12210.50 | 5.6347 | 11145.50 | 5.1433 |
-| 214200 | 12048.00 | 5.6246 | 10983.00 | 5.1275 | 216800 | 12217.00 | 5.6351 | 11152.00 | 5.1439 |
-| 214300 | 12054.50 | 5.6251 | 10989.50 | 5.1281 | 216900 | 12223.50 | 5.6355 | 11158.50 | 5.1445 |
-| 214400 | 12061.00 | 5.6255 | 10996.00 | 5.1287 |
-| 214500 | 12067.50 | 5.6259 | 11002.50 | 5.1294 | 217000 | 12230.00 | 5.6359 | 11165.00 | 5.1452 |
-| 214600 | 12074.00 | 5.6263 | 11009.00 | 5.1300 | 217100 | 12236.50 | 5.6363 | 11171.50 | 5.1458 |
-| 214700 | 12080.50 | 5.6267 | 11015.50 | 5.1306 | 217200 | 12243.00 | 5.6367 | 11178.00 | 5.1464 |
-| 214800 | 12087.00 | 5.6271 | 11022.00 | 5.1313 | 217300 | 12249.50 | 5.6371 | 11184.50 | 5.1470 |
-| 214900 | 12093.50 | 5.6275 | 11028.50 | 5.1319 | 217400 | 12256.00 | 5.6375 | 11191.00 | 5.1477 |
-| 217500 | 12262.50 | 5.6379 | 11197.50 | 5.1483 |
-| 215000 | 12100.00 | 5.6279 | 11035.00 | 5.1326 | 217600 | 12269.00 | 5.6383 | 11204.00 | 5.1489 |
-| 215100 | 12106.50 | 5.6283 | 11041.50 | 5.1332 | 217700 | 12275.50 | 5.6387 | 11210.50 | 5.1495 |
-| 215200 | 12113.00 | 5.6287 | 11048.00 | 5.1338 | 217800 | 12282.00 | 5.6391 | 11217.00 | 5.1501 |
-| 215300 | 12119.50 | 5.6291 | 11054.50 | 5.1345 | 217900 | 12288.50 | 5.6395 | 11223.50 | 5.1508 |
-| 215400 | 12126.00 | 5.6295 | 11061.00 | 5.1351 |
-| 215500 | 12132.50 | 5.6299 | 11067.50 | 5.1357 | 218000 | 12295.00 | 5.6399 | 11230.00 | 5.1514 |
-| 215600 | 12139.00 | 5.6303 | 11074.00 | 5.1364 | 218100 | 12301.50 | 5.6403 | 11236.50 | 5.1520 |
-| 215700 | 12145.50 | 5.6307 | 11080.50 | 5.1370 | 218200 | 12308.00 | 5.6407 | 11243.00 | 5.1526 |
-| 215800 | 12152.00 | 5.6311 | 11087.00 | 5.1376 | 218300 | 12314.50 | 5.6411 | 11249.50 | 5.1532 |
+| 204000 | 10931.50 | 5.3586 | 9878.00 | 4.8422 | 206500 | 11094.00 | 5.3724 | 10035.50 | 4.8598 |
+| 204100 | 10938.00 | 5.3591 | 9884.00 | 4.8427 | 206600 | 11100.50 | 5.3729 | 10042.00 | 4.8606 |
+| 204200 | 10944.50 | 5.3597 | 9890.00 | 4.8433 | 206700 | 11107.00 | 5.3735 | 10048.50 | 4.8614 |
+| 204300 | 10951.00 | 5.3603 | 9896.00 | 4.8439 | 206800 | 11113.50 | 5.3740 | 10055.00 | 4.8622 |
+| 204400 | 10957.50 | 5.3608 | 9902.00 | 4.8444 | 206900 | 11120.00 | 5.3746 | 10061.50 | 4.8630 |
+| 204500 | 10964.00 | 5.3614 | 9908.00 | 4.8450 |
+| 204600 | 10970.50 | 5.3619 | 9914.00 | 4.8456 | 207000 | 11126.50 | 5.3751 | 10068.00 | 4.8638 |
+| 204700 | 10977.00 | 5.3625 | 9920.00 | 4.8461 | 207100 | 11133.00 | 5.3757 | 10074.50 | 4.8646 |
+| 204800 | 10983.50 | 5.3630 | 9926.00 | 4.8467 | 207200 | 11139.50 | 5.3762 | 10081.00 | 4.8654 |
+| 204900 | 10990.00 | 5.3636 | 9932.00 | 4.8472 | 207300 | 11146.00 | 5.3768 | 10087.50 | 4.8661 |
+| 207400 | 11152.50 | 5.3773 | 10094.00 | 4.8669 |
+| 205000 | 10996.50 | 5.3642 | 9938.00 | 4.8478 | 207500 | 11159.00 | 5.3778 | 10100.50 | 4.8677 |
+| 205100 | 11003.00 | 5.3647 | 9944.50 | 4.8486 | 207600 | 11165.50 | 5.3784 | 10107.00 | 4.8685 |
+| 205200 | 11009.50 | 5.3653 | 9951.00 | 4.8494 | 207700 | 11172.00 | 5.3789 | 10113.50 | 4.8693 |
+| 205300 | 11016.00 | 5.3658 | 9957.50 | 4.8502 | 207800 | 11178.50 | 5.3795 | 10120.00 | 4.8701 |
+| 205400 | 11022.50 | 5.3664 | 9964.00 | 4.8510 | 207900 | 11185.00 | 5.3800 | 10126.50 | 4.8709 |
+| 205500 | 11029.00 | 5.3669 | 9970.50 | 4.8518 |
+| 205600 | 11035.50 | 5.3675 | 9977.00 | 4.8526 | 208000 | 11191.50 | 5.3805 | 10133.00 | 4.8716 |
+| 205700 | 11042.00 | 5.3680 | 9983.50 | 4.8534 | 208100 | 11198.00 | 5.3811 | 10139.50 | 4.8724 |
+| 205800 | 11048.50 | 5.3686 | 9990.00 | 4.8542 | 208200 | 11204.50 | 5.3816 | 10146.00 | 4.8732 |
+| 205900 | 11055.00 | 5.3691 | 9996.50 | 4.8550 | 208300 | 11211.00 | 5.3821 | 10152.50 | 4.8740 |
+| 208400 | 11217.50 | 5.3827 | 10159.00 | 4.8748 |
+| 206000 | 11061.50 | 5.3697 | 10003.00 | 4.8558 | 208500 | 11224.00 | 5.3832 | 10165.50 | 4.8755 |
+| 206100 | 11068.00 | 5.3702 | 10009.50 | 4.8566 | 208600 | 11230.50 | 5.3838 | 10172.00 | 4.8763 |
+| 206200 | 11074.50 | 5.3708 | 10016.00 | 4.8574 | 208700 | 11237.00 | 5.3843 | 10178.50 | 4.8771 |
+| 206300 | 11081.00 | 5.3713 | 10022.50 | 4.8582 | 208800 | 11243.50 | 5.3848 | 10185.00 | 4.8779 |
 
 163
 
-| 215900 | 12158.50 | 5.6315 | 11093.50 | 5.1383 | 218400 | 12321.00 | 5.6415 | 11256.00 | 5.1538 |
+| 206400 | 11087.50 | 5.3719 | 10029.00 | 4.8590 | 208900 | 11250.00 | 5.3854 | 10191.50 | 4.8787 |
 |---|---|---|---|---|---|---|---|---|---|
 
 164
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 218500 | 12327.50 | 5.6419 | 11262.50 | 5.1545 | 221000 | 12490.00 | 5.6516 | 11425.00 | 5.1697 |
-| 218600 | 12334.00 | 5.6423 | 11269.00 | 5.1551 | 221100 | 12496.50 | 5.6520 | 11431.50 | 5.1703 |
-| 218700 | 12340.50 | 5.6427 | 11275.50 | 5.1557 | 221200 | 12503.00 | 5.6524 | 11438.00 | 5.1709 |
-| 218800 | 12347.00 | 5.6431 | 11282.00 | 5.1563 | 221300 | 12509.50 | 5.6527 | 11444.50 | 5.1715 |
-| 218900 | 12353.50 | 5.6434 | 11288.50 | 5.1569 | 221400 | 12516.00 | 5.6531 | 11451.00 | 5.1721 |
-| 221500 | 12522.50 | 5.6535 | 11457.50 | 5.1727 |
-| 219000 | 12360.00 | 5.6438 | 11295.00 | 5.1575 | 221600 | 12529.00 | 5.6539 | 11464.00 | 5.1733 |
-| 219100 | 12366.50 | 5.6442 | 11301.50 | 5.1581 | 221700 | 12535.50 | 5.6543 | 11470.50 | 5.1739 |
-| 219200 | 12373.00 | 5.6446 | 11308.00 | 5.1588 | 221800 | 12542.00 | 5.6546 | 11477.00 | 5.1745 |
-| 219300 | 12379.50 | 5.6450 | 11314.50 | 5.1594 | 221900 | 12548.50 | 5.6550 | 11483.50 | 5.1751 |
-| 219400 | 12386.00 | 5.6454 | 11321.00 | 5.1600 |
-| 219500 | 12392.50 | 5.6458 | 11327.50 | 5.1606 | 222000 | 12555.00 | 5.6554 | 11490.00 | 5.1757 |
-| 219600 | 12399.00 | 5.6462 | 11334.00 | 5.1612 | 222100 | 12561.50 | 5.6558 | 11496.50 | 5.1763 |
-| 219700 | 12405.50 | 5.6466 | 11340.50 | 5.1618 | 222200 | 12568.00 | 5.6562 | 11503.00 | 5.1769 |
-| 219800 | 12412.00 | 5.6470 | 11347.00 | 5.1624 | 222300 | 12574.50 | 5.6565 | 11509.50 | 5.1775 |
-| 219900 | 12418.50 | 5.6473 | 11353.50 | 5.1630 | 222400 | 12581.00 | 5.6569 | 11516.00 | 5.1781 |
-| 222500 | 12587.50 | 5.6573 | 11522.50 | 5.1787 |
-| 220000 | 12425.00 | 5.6477 | 11360.00 | 5.1636 | 222600 | 12594.00 | 5.6577 | 11529.00 | 5.1792 |
-| 220100 | 12431.50 | 5.6481 | 11366.50 | 5.1642 | 222700 | 12600.50 | 5.6581 | 11535.50 | 5.1798 |
-| 220200 | 12438.00 | 5.6485 | 11373.00 | 5.1649 | 222800 | 12607.00 | 5.6584 | 11542.00 | 5.1804 |
-| 220300 | 12444.50 | 5.6489 | 11379.50 | 5.1655 | 222900 | 12613.50 | 5.6588 | 11548.50 | 5.1810 |
-| 220400 | 12451.00 | 5.6493 | 11386.00 | 5.1661 |
-| 220500 | 12457.50 | 5.6497 | 11392.50 | 5.1667 | 223000 | 12620.00 | 5.6592 | 11555.00 | 5.1816 |
-| 220600 | 12464.00 | 5.6500 | 11399.00 | 5.1673 | 223100 | 12626.50 | 5.6596 | 11561.50 | 5.1822 |
-| 220700 | 12470.50 | 5.6504 | 11405.50 | 5.1679 | 223200 | 12633.00 | 5.6599 | 11568.00 | 5.1828 |
-| 220800 | 12477.00 | 5.6508 | 11412.00 | 5.1685 | 223300 | 12639.50 | 5.6603 | 11574.50 | 5.1834 |
-| 220900 | 12483.50 | 5.6512 | 11418.50 | 5.1691 | 223400 | 12646.00 | 5.6607 | 11581.00 | 5.1840 |
+| 209000 | 11256.50 | 5.3859 | 10198.00 | 4.8794 | 211500 | 11419.00 | 5.3991 | 10360.50 | 4.8986 |
+| 209100 | 11263.00 | 5.3864 | 10204.50 | 4.8802 | 211600 | 11425.50 | 5.3996 | 10367.00 | 4.8993 |
+| 209200 | 11269.50 | 5.3870 | 10211.00 | 4.8810 | 211700 | 11432.00 | 5.4001 | 10373.50 | 4.9001 |
+| 209300 | 11276.00 | 5.3875 | 10217.50 | 4.8818 | 211800 | 11438.50 | 5.4006 | 10380.00 | 4.9009 |
+| 209400 | 11282.50 | 5.3880 | 10224.00 | 4.8825 | 211900 | 11445.00 | 5.4011 | 10386.50 | 4.9016 |
+| 209500 | 11289.00 | 5.3885 | 10230.50 | 4.8833 |
+| 209600 | 11295.50 | 5.3891 | 10237.00 | 4.8841 | 212000 | 11451.50 | 5.4017 | 10393.00 | 4.9024 |
+| 209700 | 11302.00 | 5.3896 | 10243.50 | 4.8848 | 212100 | 11458.00 | 5.4022 | 10399.50 | 4.9031 |
+| 209800 | 11308.50 | 5.3901 | 10250.00 | 4.8856 | 212200 | 11464.50 | 5.4027 | 10406.00 | 4.9039 |
+| 209900 | 11315.00 | 5.3907 | 10256.50 | 4.8864 | 212300 | 11471.00 | 5.4032 | 10412.50 | 4.9046 |
+| 212400 | 11477.50 | 5.4037 | 10419.00 | 4.9054 |
+| 210000 | 11321.50 | 5.3912 | 10263.00 | 4.8871 | 212500 | 11484.00 | 5.4042 | 10425.50 | 4.9061 |
+| 210100 | 11328.00 | 5.3917 | 10269.50 | 4.8879 | 212600 | 11490.50 | 5.4048 | 10432.00 | 4.9069 |
+| 210200 | 11334.50 | 5.3923 | 10276.00 | 4.8887 | 212700 | 11497.00 | 5.4053 | 10438.50 | 4.9076 |
+| 210300 | 11341.00 | 5.3928 | 10282.50 | 4.8894 | 212800 | 11503.50 | 5.4058 | 10445.00 | 4.9084 |
+| 210400 | 11347.50 | 5.3933 | 10289.00 | 4.8902 | 212900 | 11510.00 | 5.4063 | 10451.50 | 4.9091 |
+| 210500 | 11354.00 | 5.3938 | 10295.50 | 4.8910 |
+| 210600 | 11360.50 | 5.3944 | 10302.00 | 4.8917 | 213000 | 11516.50 | 5.4068 | 10458.00 | 4.9099 |
+| 210700 | 11367.00 | 5.3949 | 10308.50 | 4.8925 | 213100 | 11523.00 | 5.4073 | 10464.50 | 4.9106 |
+| 210800 | 11373.50 | 5.3954 | 10315.00 | 4.8933 | 213200 | 11529.50 | 5.4078 | 10471.00 | 4.9114 |
+| 210900 | 11380.00 | 5.3959 | 10321.50 | 4.8940 | 213300 | 11536.00 | 5.4084 | 10477.50 | 4.9121 |
+| 213400 | 11542.50 | 5.4089 | 10484.00 | 4.9128 |
+| 211000 | 11386.50 | 5.3965 | 10328.00 | 4.8948 | 213500 | 11549.00 | 5.4094 | 10490.50 | 4.9136 |
+| 211100 | 11393.00 | 5.3970 | 10334.50 | 4.8956 | 213600 | 11555.50 | 5.4099 | 10497.00 | 4.9143 |
+| 211200 | 11399.50 | 5.3975 | 10341.00 | 4.8963 | 213700 | 11562.00 | 5.4104 | 10503.50 | 4.9151 |
+| 211300 | 11406.00 | 5.3980 | 10347.50 | 4.8971 | 213800 | 11568.50 | 5.4109 | 10510.00 | 4.9158 |
+| 211400 | 11412.50 | 5.3985 | 10354.00 | 4.8978 | 213900 | 11575.00 | 5.4114 | 10516.50 | 4.9166 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 223500 | 12652.50 | 5.6611 | 11587.50 | 5.1846 | 226000 | 12815.00 | 5.6704 | 11750.00 | 5.1991 |
-| 223600 | 12659.00 | 5.6614 | 11594.00 | 5.1852 | 226100 | 12821.50 | 5.6707 | 11756.50 | 5.1997 |
-| 223700 | 12665.50 | 5.6618 | 11600.50 | 5.1857 | 226200 | 12828.00 | 5.6711 | 11763.00 | 5.2003 |
-| 223800 | 12672.00 | 5.6622 | 11607.00 | 5.1863 | 226300 | 12834.50 | 5.6715 | 11769.50 | 5.2008 |
-| 223900 | 12678.50 | 5.6626 | 11613.50 | 5.1869 | 226400 | 12841.00 | 5.6718 | 11776.00 | 5.2014 |
-| 226500 | 12847.50 | 5.6722 | 11782.50 | 5.2020 |
-| 224000 | 12685.00 | 5.6629 | 11620.00 | 5.1875 | 226600 | 12854.00 | 5.6726 | 11789.00 | 5.2026 |
-| 224100 | 12691.50 | 5.6633 | 11626.50 | 5.1881 | 226700 | 12860.50 | 5.6729 | 11795.50 | 5.2031 |
-| 224200 | 12698.00 | 5.6637 | 11633.00 | 5.1887 | 226800 | 12867.00 | 5.6733 | 11802.00 | 5.2037 |
-| 224300 | 12704.50 | 5.6641 | 11639.50 | 5.1893 | 226900 | 12873.50 | 5.6736 | 11808.50 | 5.2043 |
-| 224400 | 12711.00 | 5.6644 | 11646.00 | 5.1898 |
-| 224500 | 12717.50 | 5.6648 | 11652.50 | 5.1904 | 227000 | 12880.00 | 5.6740 | 11815.00 | 5.2048 |
-| 224600 | 12724.00 | 5.6652 | 11659.00 | 5.1910 | 227100 | 12886.50 | 5.6744 | 11821.50 | 5.2054 |
-| 224700 | 12730.50 | 5.6656 | 11665.50 | 5.1916 | 227200 | 12893.00 | 5.6747 | 11828.00 | 5.2060 |
-| 224800 | 12737.00 | 5.6659 | 11672.00 | 5.1922 | 227300 | 12899.50 | 5.6751 | 11834.50 | 5.2066 |
-| 224900 | 12743.50 | 5.6663 | 11678.50 | 5.1928 | 227400 | 12906.00 | 5.6755 | 11841.00 | 5.2071 |
-| 227500 | 12912.50 | 5.6758 | 11847.50 | 5.2077 |
-| 225000 | 12750.00 | 5.6667 | 11685.00 | 5.1933 | 227600 | 12919.00 | 5.6762 | 11854.00 | 5.2083 |
-| 225100 | 12756.50 | 5.6670 | 11691.50 | 5.1939 | 227700 | 12925.50 | 5.6765 | 11860.50 | 5.2088 |
-| 225200 | 12763.00 | 5.6674 | 11698.00 | 5.1945 | 227800 | 12932.00 | 5.6769 | 11867.00 | 5.2094 |
-| 225300 | 12769.50 | 5.6678 | 11704.50 | 5.1951 | 227900 | 12938.50 | 5.6773 | 11873.50 | 5.2100 |
-| 225400 | 12776.00 | 5.6681 | 11711.00 | 5.1957 |
-| 225500 | 12782.50 | 5.6685 | 11717.50 | 5.1962 | 228000 | 12945.00 | 5.6776 | 11880.00 | 5.2105 |
-| 225600 | 12789.00 | 5.6689 | 11724.00 | 5.1968 | 228100 | 12951.50 | 5.6780 | 11886.50 | 5.2111 |
-| 225700 | 12795.50 | 5.6693 | 11730.50 | 5.1974 | 228200 | 12958.00 | 5.6784 | 11893.00 | 5.2117 |
-| 225800 | 12802.00 | 5.6696 | 11737.00 | 5.1980 | 228300 | 12964.50 | 5.6787 | 11899.50 | 5.2122 |
+| 214000 | 11581.50 | 5.4119 | 10523.00 | 4.9173 | 216500 | 11744.00 | 5.4245 | 10685.50 | 4.9356 |
+| 214100 | 11588.00 | 5.4124 | 10529.50 | 4.9180 | 216600 | 11750.50 | 5.4250 | 10692.00 | 4.9363 |
+| 214200 | 11594.50 | 5.4129 | 10536.00 | 4.9188 | 216700 | 11757.00 | 5.4255 | 10698.50 | 4.9370 |
+| 214300 | 11601.00 | 5.4134 | 10542.50 | 4.9195 | 216800 | 11763.50 | 5.4260 | 10705.00 | 4.9377 |
+| 214400 | 11607.50 | 5.4140 | 10549.00 | 4.9202 | 216900 | 11770.00 | 5.4265 | 10711.50 | 4.9385 |
+| 214500 | 11614.00 | 5.4145 | 10555.50 | 4.9210 |
+| 214600 | 11620.50 | 5.4150 | 10562.00 | 4.9217 | 217000 | 11776.50 | 5.4270 | 10718.00 | 4.9392 |
+| 214700 | 11627.00 | 5.4155 | 10568.50 | 4.9225 | 217100 | 11783.00 | 5.4275 | 10724.50 | 4.9399 |
+| 214800 | 11633.50 | 5.4160 | 10575.00 | 4.9232 | 217200 | 11789.50 | 5.4280 | 10731.00 | 4.9406 |
+| 214900 | 11640.00 | 5.4165 | 10581.50 | 4.9239 | 217300 | 11796.00 | 5.4284 | 10737.50 | 4.9413 |
+| 217400 | 11802.50 | 5.4289 | 10744.00 | 4.9420 |
+| 215000 | 11646.50 | 5.4170 | 10588.00 | 4.9247 | 217500 | 11809.00 | 5.4294 | 10750.50 | 4.9428 |
+| 215100 | 11653.00 | 5.4175 | 10594.50 | 4.9254 | 217600 | 11815.50 | 5.4299 | 10757.00 | 4.9435 |
+| 215200 | 11659.50 | 5.4180 | 10601.00 | 4.9261 | 217700 | 11822.00 | 5.4304 | 10763.50 | 4.9442 |
+| 215300 | 11666.00 | 5.4185 | 10607.50 | 4.9269 | 217800 | 11828.50 | 5.4309 | 10770.00 | 4.9449 |
+| 215400 | 11672.50 | 5.4190 | 10614.00 | 4.9276 | 217900 | 11835.00 | 5.4314 | 10776.50 | 4.9456 |
+| 215500 | 11679.00 | 5.4195 | 10620.50 | 4.9283 |
+| 215600 | 11685.50 | 5.4200 | 10627.00 | 4.9290 | 218000 | 11841.50 | 5.4319 | 10783.00 | 4.9463 |
+| 215700 | 11692.00 | 5.4205 | 10633.50 | 4.9298 | 218100 | 11848.00 | 5.4324 | 10789.50 | 4.9470 |
+| 215800 | 11698.50 | 5.4210 | 10640.00 | 4.9305 | 218200 | 11854.50 | 5.4329 | 10796.00 | 4.9478 |
+| 215900 | 11705.00 | 5.4215 | 10646.50 | 4.9312 | 218300 | 11861.00 | 5.4334 | 10802.50 | 4.9485 |
+| 218400 | 11867.50 | 5.4338 | 10809.00 | 4.9492 |
+| 216000 | 11711.50 | 5.4220 | 10653.00 | 4.9319 | 218500 | 11874.00 | 5.4343 | 10815.50 | 4.9499 |
+| 216100 | 11718.00 | 5.4225 | 10659.50 | 4.9327 | 218600 | 11880.50 | 5.4348 | 10822.00 | 4.9506 |
+| 216200 | 11724.50 | 5.4230 | 10666.00 | 4.9334 | 218700 | 11887.00 | 5.4353 | 10828.50 | 4.9513 |
+| 216300 | 11731.00 | 5.4235 | 10672.50 | 4.9341 | 218800 | 11893.50 | 5.4358 | 10835.00 | 4.9520 |
 
 165
 
-| 225900 | 12808.50 | 5.6700 | 11743.50 | 5.1985 | 228400 | 12971.00 | 5.6791 | 11906.00 | 5.2128 |
+| 216400 | 11737.50 | 5.4240 | 10679.00 | 4.9348 | 218900 | 11900.00 | 5.4363 | 10841.50 | 4.9527 |
 |---|---|---|---|---|---|---|---|---|---|
 
 166
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 228500 | 12977.50 | 5.6794 | 11912.50 | 5.2133 | 231000 | 13140.00 | 5.6883 | 12075.00 | 5.2273 |
-| 228600 | 12984.00 | 5.6798 | 11919.00 | 5.2139 | 231100 | 13146.50 | 5.6887 | 12081.50 | 5.2278 |
-| 228700 | 12990.50 | 5.6801 | 11925.50 | 5.2145 | 231200 | 13153.00 | 5.6890 | 12088.00 | 5.2284 |
-| 228800 | 12997.00 | 5.6805 | 11932.00 | 5.2150 | 231300 | 13159.50 | 5.6894 | 12094.50 | 5.2289 |
-| 228900 | 13003.50 | 5.6809 | 11938.50 | 5.2156 | 231400 | 13166.00 | 5.6897 | 12101.00 | 5.2295 |
-| 231500 | 13172.50 | 5.6901 | 12107.50 | 5.2300 |
-| 229000 | 13010.00 | 5.6812 | 11945.00 | 5.2162 | 231600 | 13179.00 | 5.6904 | 12114.00 | 5.2306 |
-| 229100 | 13016.50 | 5.6816 | 11951.50 | 5.2167 | 231700 | 13185.50 | 5.6908 | 12120.50 | 5.2311 |
-| 229200 | 13023.00 | 5.6819 | 11958.00 | 5.2173 | 231800 | 13192.00 | 5.6911 | 12127.00 | 5.2317 |
-| 229300 | 13029.50 | 5.6823 | 11964.50 | 5.2178 | 231900 | 13198.50 | 5.6915 | 12133.50 | 5.2322 |
-| 229400 | 13036.00 | 5.6827 | 11971.00 | 5.2184 |
-| 229500 | 13042.50 | 5.6830 | 11977.50 | 5.2190 | 232000 | 13205.00 | 5.6918 | 12140.00 | 5.2328 |
-| 229600 | 13049.00 | 5.6834 | 11984.00 | 5.2195 | 232100 | 13211.50 | 5.6922 | 12146.50 | 5.2333 |
-| 229700 | 13055.50 | 5.6837 | 11990.50 | 5.2201 | 232200 | 13218.00 | 5.6925 | 12153.00 | 5.2339 |
-| 229800 | 13062.00 | 5.6841 | 11997.00 | 5.2206 | 232300 | 13224.50 | 5.6929 | 12159.50 | 5.2344 |
-| 229900 | 13068.50 | 5.6844 | 12003.50 | 5.2212 | 232400 | 13231.00 | 5.6932 | 12166.00 | 5.2349 |
-| 232500 | 13237.50 | 5.6935 | 12172.50 | 5.2355 |
-| 230000 | 13075.00 | 5.6848 | 12010.00 | 5.2217 | 232600 | 13244.00 | 5.6939 | 12179.00 | 5.2360 |
-| 230100 | 13081.50 | 5.6851 | 12016.50 | 5.2223 | 232700 | 13250.50 | 5.6942 | 12185.50 | 5.2366 |
-| 230200 | 13088.00 | 5.6855 | 12023.00 | 5.2228 | 232800 | 13257.00 | 5.6946 | 12192.00 | 5.2371 |
-| 230300 | 13094.50 | 5.6858 | 12029.50 | 5.2234 | 232900 | 13263.50 | 5.6949 | 12198.50 | 5.2377 |
-| 230400 | 13101.00 | 5.6862 | 12036.00 | 5.2240 |
-| 230500 | 13107.50 | 5.6866 | 12042.50 | 5.2245 | 233000 | 13270.00 | 5.6953 | 12205.00 | 5.2382 |
-| 230600 | 13114.00 | 5.6869 | 12049.00 | 5.2251 | 233100 | 13276.50 | 5.6956 | 12211.50 | 5.2387 |
-| 230700 | 13120.50 | 5.6873 | 12055.50 | 5.2256 | 233200 | 13283.00 | 5.6960 | 12218.00 | 5.2393 |
-| 230800 | 13127.00 | 5.6876 | 12062.00 | 5.2262 | 233300 | 13289.50 | 5.6963 | 12224.50 | 5.2398 |
-| 230900 | 13133.50 | 5.6880 | 12068.50 | 5.2267 | 233400 | 13296.00 | 5.6967 | 12231.00 | 5.2404 |
+| 219000 | 11906.50 | 5.4368 | 10848.00 | 4.9534 | 221500 | 12069.00 | 5.4488 | 11010.50 | 4.9709 |
+| 219100 | 11913.00 | 5.4372 | 10854.50 | 4.9541 | 221600 | 12075.50 | 5.4492 | 11017.00 | 4.9716 |
+| 219200 | 11919.50 | 5.4377 | 10861.00 | 4.9548 | 221700 | 12082.00 | 5.4497 | 11023.50 | 4.9723 |
+| 219300 | 11926.00 | 5.4382 | 10867.50 | 4.9555 | 221800 | 12088.50 | 5.4502 | 11030.00 | 4.9730 |
+| 219400 | 11932.50 | 5.4387 | 10874.00 | 4.9562 | 221900 | 12095.00 | 5.4507 | 11036.50 | 4.9736 |
+| 219500 | 11939.00 | 5.4392 | 10880.50 | 4.9570 |
+| 219600 | 11945.50 | 5.4397 | 10887.00 | 4.9577 | 222000 | 12101.50 | 5.4511 | 11043.00 | 4.9743 |
+| 219700 | 11952.00 | 5.4402 | 10893.50 | 4.9584 | 222100 | 12108.00 | 5.4516 | 11049.50 | 4.9750 |
+| 219800 | 11958.50 | 5.4406 | 10900.00 | 4.9591 | 222200 | 12114.50 | 5.4521 | 11056.00 | 4.9757 |
+| 219900 | 11965.00 | 5.4411 | 10906.50 | 4.9598 | 222300 | 12121.00 | 5.4525 | 11062.50 | 4.9764 |
+| 222400 | 12127.50 | 5.4530 | 11069.00 | 4.9771 |
+| 220000 | 11971.50 | 5.4416 | 10913.00 | 4.9605 | 222500 | 12134.00 | 5.4535 | 11075.50 | 4.9778 |
+| 220100 | 11978.00 | 5.4421 | 10919.50 | 4.9612 | 222600 | 12140.50 | 5.4540 | 11082.00 | 4.9784 |
+| 220200 | 11984.50 | 5.4426 | 10926.00 | 4.9619 | 222700 | 12147.00 | 5.4544 | 11088.50 | 4.9791 |
+| 220300 | 11991.00 | 5.4430 | 10932.50 | 4.9626 | 222800 | 12153.50 | 5.4549 | 11095.00 | 4.9798 |
+| 220400 | 11997.50 | 5.4435 | 10939.00 | 4.9633 | 222900 | 12160.00 | 5.4554 | 11101.50 | 4.9805 |
+| 220500 | 12004.00 | 5.4440 | 10945.50 | 4.9640 |
+| 220600 | 12010.50 | 5.4445 | 10952.00 | 4.9646 | 223000 | 12166.50 | 5.4558 | 11108.00 | 4.9812 |
+| 220700 | 12017.00 | 5.4450 | 10958.50 | 4.9653 | 223100 | 12173.00 | 5.4563 | 11114.50 | 4.9819 |
+| 220800 | 12023.50 | 5.4454 | 10965.00 | 4.9660 | 223200 | 12179.50 | 5.4568 | 11121.00 | 4.9825 |
+| 220900 | 12030.00 | 5.4459 | 10971.50 | 4.9667 | 223300 | 12186.00 | 5.4572 | 11127.50 | 4.9832 |
+| 223400 | 12192.50 | 5.4577 | 11134.00 | 4.9839 |
+| 221000 | 12036.50 | 5.4464 | 10978.00 | 4.9674 | 223500 | 12199.00 | 5.4582 | 11140.50 | 4.9846 |
+| 221100 | 12043.00 | 5.4469 | 10984.50 | 4.9681 | 223600 | 12205.50 | 5.4586 | 11147.00 | 4.9852 |
+| 221200 | 12049.50 | 5.4473 | 10991.00 | 4.9688 | 223700 | 12212.00 | 5.4591 | 11153.50 | 4.9859 |
+| 221300 | 12056.00 | 5.4478 | 10997.50 | 4.9695 | 223800 | 12218.50 | 5.4596 | 11160.00 | 4.9866 |
+| 221400 | 12062.50 | 5.4483 | 11004.00 | 4.9702 | 223900 | 12225.00 | 5.4600 | 11166.50 | 4.9873 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 233500 | 13302.50 | 5.6970 | 12237.50 | 5.2409 | 236000 | 13465.00 | 5.7055 | 12400.00 | 5.2542 |
-| 233600 | 13309.00 | 5.6973 | 12244.00 | 5.2414 | 236100 | 13471.50 | 5.7058 | 12406.50 | 5.2548 |
-| 233700 | 13315.50 | 5.6977 | 12250.50 | 5.2420 | 236200 | 13478.00 | 5.7062 | 12413.00 | 5.2553 |
-| 233800 | 13322.00 | 5.6980 | 12257.00 | 5.2425 | 236300 | 13484.50 | 5.7065 | 12419.50 | 5.2558 |
-| 233900 | 13328.50 | 5.6984 | 12263.50 | 5.2431 | 236400 | 13491.00 | 5.7069 | 12426.00 | 5.2563 |
-| 236500 | 13497.50 | 5.7072 | 12432.50 | 5.2569 |
-| 234000 | 13335.00 | 5.6987 | 12270.00 | 5.2436 | 236600 | 13504.00 | 5.7075 | 12439.00 | 5.2574 |
-| 234100 | 13341.50 | 5.6991 | 12276.50 | 5.2441 | 236700 | 13510.50 | 5.7079 | 12445.50 | 5.2579 |
-| 234200 | 13348.00 | 5.6994 | 12283.00 | 5.2447 | 236800 | 13517.00 | 5.7082 | 12452.00 | 5.2584 |
-| 234300 | 13354.50 | 5.6997 | 12289.50 | 5.2452 | 236900 | 13523.50 | 5.7085 | 12458.50 | 5.2590 |
-| 234400 | 13361.00 | 5.7001 | 12296.00 | 5.2457 |
-| 234500 | 13367.50 | 5.7004 | 12302.50 | 5.2463 | 237000 | 13530.00 | 5.7089 | 12465.00 | 5.2595 |
-| 234600 | 13374.00 | 5.7008 | 12309.00 | 5.2468 | 237100 | 13536.50 | 5.7092 | 12471.50 | 5.2600 |
-| 234700 | 13380.50 | 5.7011 | 12315.50 | 5.2473 | 237200 | 13543.00 | 5.7095 | 12478.00 | 5.2605 |
-| 234800 | 13387.00 | 5.7014 | 12322.00 | 5.2479 | 237300 | 13549.50 | 5.7099 | 12484.50 | 5.2611 |
-| 234900 | 13393.50 | 5.7018 | 12328.50 | 5.2484 | 237400 | 13556.00 | 5.7102 | 12491.00 | 5.2616 |
-| 237500 | 13562.50 | 5.7105 | 12497.50 | 5.2621 |
-| 235000 | 13400.00 | 5.7021 | 12335.00 | 5.2489 | 237600 | 13569.00 | 5.7109 | 12504.00 | 5.2626 |
-| 235100 | 13406.50 | 5.7025 | 12341.50 | 5.2495 | 237700 | 13575.50 | 5.7112 | 12510.50 | 5.2631 |
-| 235200 | 13413.00 | 5.7028 | 12348.00 | 5.2500 | 237800 | 13582.00 | 5.7115 | 12517.00 | 5.2637 |
-| 235300 | 13419.50 | 5.7031 | 12354.50 | 5.2505 | 237900 | 13588.50 | 5.7119 | 12523.50 | 5.2642 |
-| 235400 | 13426.00 | 5.7035 | 12361.00 | 5.2511 |
-| 235500 | 13432.50 | 5.7038 | 12367.50 | 5.2516 | 238000 | 13595.00 | 5.7122 | 12530.00 | 5.2647 |
-| 235600 | 13439.00 | 5.7042 | 12374.00 | 5.2521 | 238100 | 13601.50 | 5.7125 | 12536.50 | 5.2652 |
-| 235700 | 13445.50 | 5.7045 | 12380.50 | 5.2527 | 238200 | 13608.00 | 5.7128 | 12543.00 | 5.2657 |
-| 235800 | 13452.00 | 5.7048 | 12387.00 | 5.2532 | 238300 | 13614.50 | 5.7132 | 12549.50 | 5.2663 |
+| 224000 | 12231.50 | 5.4605 | 11173.00 | 4.9880 | 226500 | 12394.00 | 5.4720 | 11335.50 | 5.0046 |
+| 224100 | 12238.00 | 5.4610 | 11179.50 | 4.9886 | 226600 | 12400.50 | 5.4724 | 11342.00 | 5.0053 |
+| 224200 | 12244.50 | 5.4614 | 11186.00 | 4.9893 | 226700 | 12407.00 | 5.4729 | 11348.50 | 5.0060 |
+| 224300 | 12251.00 | 5.4619 | 11192.50 | 4.9900 | 226800 | 12413.50 | 5.4733 | 11355.00 | 5.0066 |
+| 224400 | 12257.50 | 5.4623 | 11199.00 | 4.9906 | 226900 | 12420.00 | 5.4738 | 11361.50 | 5.0073 |
+| 224500 | 12264.00 | 5.4628 | 11205.50 | 4.9913 |
+| 224600 | 12270.50 | 5.4633 | 11212.00 | 4.9920 | 227000 | 12426.50 | 5.4742 | 11368.00 | 5.0079 |
+| 224700 | 12277.00 | 5.4637 | 11218.50 | 4.9927 | 227100 | 12433.00 | 5.4747 | 11374.50 | 5.0086 |
+| 224800 | 12283.50 | 5.4642 | 11225.00 | 4.9933 | 227200 | 12439.50 | 5.4751 | 11381.00 | 5.0092 |
+| 224900 | 12290.00 | 5.4647 | 11231.50 | 4.9940 | 227300 | 12446.00 | 5.4756 | 11387.50 | 5.0099 |
+| 227400 | 12452.50 | 5.4760 | 11394.00 | 5.0106 |
+| 225000 | 12296.50 | 5.4651 | 11238.00 | 4.9947 | 227500 | 12459.00 | 5.4765 | 11400.50 | 5.0112 |
+| 225100 | 12303.00 | 5.4656 | 11244.50 | 4.9953 | 227600 | 12465.50 | 5.4769 | 11407.00 | 5.0119 |
+| 225200 | 12309.50 | 5.4660 | 11251.00 | 4.9960 | 227700 | 12472.00 | 5.4774 | 11413.50 | 5.0125 |
+| 225300 | 12316.00 | 5.4665 | 11257.50 | 4.9967 | 227800 | 12478.50 | 5.4778 | 11420.00 | 5.0132 |
+| 225400 | 12322.50 | 5.4670 | 11264.00 | 4.9973 | 227900 | 12485.00 | 5.4783 | 11426.50 | 5.0138 |
+| 225500 | 12329.00 | 5.4674 | 11270.50 | 4.9980 |
+| 225600 | 12335.50 | 5.4679 | 11277.00 | 4.9987 | 228000 | 12491.50 | 5.4787 | 11433.00 | 5.0145 |
+| 225700 | 12342.00 | 5.4683 | 11283.50 | 4.9993 | 228100 | 12498.00 | 5.4792 | 11439.50 | 5.0151 |
+| 225800 | 12348.50 | 5.4688 | 11290.00 | 5.0000 | 228200 | 12504.50 | 5.4796 | 11446.00 | 5.0158 |
+| 225900 | 12355.00 | 5.4692 | 11296.50 | 5.0007 | 228300 | 12511.00 | 5.4801 | 11452.50 | 5.0164 |
+| 228400 | 12517.50 | 5.4805 | 11459.00 | 5.0171 |
+| 226000 | 12361.50 | 5.4697 | 11303.00 | 5.0013 | 228500 | 12524.00 | 5.4810 | 11465.50 | 5.0177 |
+| 226100 | 12368.00 | 5.4702 | 11309.50 | 5.0020 | 228600 | 12530.50 | 5.4814 | 11472.00 | 5.0184 |
+| 226200 | 12374.50 | 5.4706 | 11316.00 | 5.0027 | 228700 | 12537.00 | 5.4819 | 11478.50 | 5.0190 |
+| 226300 | 12381.00 | 5.4711 | 11322.50 | 5.0033 | 228800 | 12543.50 | 5.4823 | 11485.00 | 5.0197 |
 
 167
 
-| 235900 | 13458.50 | 5.7052 | 12393.50 | 5.2537 | 238400 | 13621.00 | 5.7135 | 12556.00 | 5.2668 |
+| 226400 | 12387.50 | 5.4715 | 11329.00 | 5.0040 | 228900 | 12550.00 | 5.4827 | 11491.50 | 5.0203 |
 |---|---|---|---|---|---|---|---|---|---|
 
 168
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 238500 | 13627.50 | 5.7138 | 12562.50 | 5.2673 | 241000 | 13790.00 | 5.7220 | 12725.00 | 5.2801 |
-| 238600 | 13634.00 | 5.7142 | 12569.00 | 5.2678 | 241100 | 13796.50 | 5.7223 | 12731.50 | 5.2806 |
-| 238700 | 13640.50 | 5.7145 | 12575.50 | 5.2683 | 241200 | 13803.00 | 5.7226 | 12738.00 | 5.2811 |
-| 238800 | 13647.00 | 5.7148 | 12582.00 | 5.2688 | 241300 | 13809.50 | 5.7230 | 12744.50 | 5.2816 |
-| 238900 | 13653.50 | 5.7152 | 12588.50 | 5.2694 | 241400 | 13816.00 | 5.7233 | 12751.00 | 5.2821 |
-| 241500 | 13822.50 | 5.7236 | 12757.50 | 5.2826 |
-| 239000 | 13660.00 | 5.7155 | 12595.00 | 5.2699 | 241600 | 13829.00 | 5.7239 | 12764.00 | 5.2831 |
-| 239100 | 13666.50 | 5.7158 | 12601.50 | 5.2704 | 241700 | 13835.50 | 5.7242 | 12770.50 | 5.2836 |
-| 239200 | 13673.00 | 5.7161 | 12608.00 | 5.2709 | 241800 | 13842.00 | 5.7246 | 12777.00 | 5.2841 |
-| 239300 | 13679.50 | 5.7165 | 12614.50 | 5.2714 | 241900 | 13848.50 | 5.7249 | 12783.50 | 5.2846 |
-| 239400 | 13686.00 | 5.7168 | 12621.00 | 5.2719 |
-| 239500 | 13692.50 | 5.7171 | 12627.50 | 5.2724 | 242000 | 13855.00 | 5.7252 | 12790.00 | 5.2851 |
-| 239600 | 13699.00 | 5.7174 | 12634.00 | 5.2730 | 242100 | 13861.50 | 5.7255 | 12796.50 | 5.2856 |
-| 239700 | 13705.50 | 5.7178 | 12640.50 | 5.2735 | 242200 | 13868.00 | 5.7258 | 12803.00 | 5.2861 |
-| 239800 | 13712.00 | 5.7181 | 12647.00 | 5.2740 | 242300 | 13874.50 | 5.7262 | 12809.50 | 5.2866 |
-| 239900 | 13718.50 | 5.7184 | 12653.50 | 5.2745 | 242400 | 13881.00 | 5.7265 | 12816.00 | 5.2871 |
-| 242500 | 13887.50 | 5.7268 | 12822.50 | 5.2876 |
-| 240000 | 13725.00 | 5.7188 | 12660.00 | 5.2750 | 242600 | 13894.00 | 5.7271 | 12829.00 | 5.2881 |
-| 240100 | 13731.50 | 5.7191 | 12666.50 | 5.2755 | 242700 | 13900.50 | 5.7274 | 12835.50 | 5.2886 |
-| 240200 | 13738.00 | 5.7194 | 12673.00 | 5.2760 | 242800 | 13907.00 | 5.7278 | 12842.00 | 5.2891 |
-| 240300 | 13744.50 | 5.7197 | 12679.50 | 5.2765 | 242900 | 13913.50 | 5.7281 | 12848.50 | 5.2896 |
-| 240400 | 13751.00 | 5.7200 | 12686.00 | 5.2770 |
-| 240500 | 13757.50 | 5.7204 | 12692.50 | 5.2775 | 243000 | 13920.00 | 5.7284 | 12855.00 | 5.2901 |
-| 240600 | 13764.00 | 5.7207 | 12699.00 | 5.2781 | 243100 | 13926.50 | 5.7287 | 12861.50 | 5.2906 |
-| 240700 | 13770.50 | 5.7210 | 12705.50 | 5.2786 | 243200 | 13933.00 | 5.7290 | 12868.00 | 5.2911 |
-| 240800 | 13777.00 | 5.7213 | 12712.00 | 5.2791 | 243300 | 13939.50 | 5.7293 | 12874.50 | 5.2916 |
-| 240900 | 13783.50 | 5.7217 | 12718.50 | 5.2796 | 243400 | 13946.00 | 5.7297 | 12881.00 | 5.2921 |
+| 229000 | 12556.50 | 5.4832 | 11498.00 | 5.0210 | 231500 | 12719.00 | 5.4942 | 11660.50 | 5.0369 |
+| 229100 | 12563.00 | 5.4836 | 11504.50 | 5.0216 | 231600 | 12725.50 | 5.4946 | 11667.00 | 5.0376 |
+| 229200 | 12569.50 | 5.4841 | 11511.00 | 5.0223 | 231700 | 12732.00 | 5.4950 | 11673.50 | 5.0382 |
+| 229300 | 12576.00 | 5.4845 | 11517.50 | 5.0229 | 231800 | 12738.50 | 5.4955 | 11680.00 | 5.0388 |
+| 229400 | 12582.50 | 5.4850 | 11524.00 | 5.0235 | 231900 | 12745.00 | 5.4959 | 11686.50 | 5.0395 |
+| 229500 | 12589.00 | 5.4854 | 11530.50 | 5.0242 |
+| 229600 | 12595.50 | 5.4858 | 11537.00 | 5.0248 | 232000 | 12751.50 | 5.4963 | 11693.00 | 5.0401 |
+| 229700 | 12602.00 | 5.4863 | 11543.50 | 5.0255 | 232100 | 12758.00 | 5.4968 | 11699.50 | 5.0407 |
+| 229800 | 12608.50 | 5.4867 | 11550.00 | 5.0261 | 232200 | 12764.50 | 5.4972 | 11706.00 | 5.0413 |
+| 229900 | 12615.00 | 5.4872 | 11556.50 | 5.0268 | 232300 | 12771.00 | 5.4976 | 11712.50 | 5.0420 |
+| 232400 | 12777.50 | 5.4981 | 11719.00 | 5.0426 |
+| 230000 | 12621.50 | 5.4876 | 11563.00 | 5.0274 | 232500 | 12784.00 | 5.4985 | 11725.50 | 5.0432 |
+| 230100 | 12628.00 | 5.4881 | 11569.50 | 5.0280 | 232600 | 12790.50 | 5.4989 | 11732.00 | 5.0439 |
+| 230200 | 12634.50 | 5.4885 | 11576.00 | 5.0287 | 232700 | 12797.00 | 5.4994 | 11738.50 | 5.0445 |
+| 230300 | 12641.00 | 5.4889 | 11582.50 | 5.0293 | 232800 | 12803.50 | 5.4998 | 11745.00 | 5.0451 |
+| 230400 | 12647.50 | 5.4894 | 11589.00 | 5.0300 | 232900 | 12810.00 | 5.5002 | 11751.50 | 5.0457 |
+| 230500 | 12654.00 | 5.4898 | 11595.50 | 5.0306 |
+| 230600 | 12660.50 | 5.4902 | 11602.00 | 5.0312 | 233000 | 12816.50 | 5.5006 | 11758.00 | 5.0464 |
+| 230700 | 12667.00 | 5.4907 | 11608.50 | 5.0319 | 233100 | 12823.00 | 5.5011 | 11764.50 | 5.0470 |
+| 230800 | 12673.50 | 5.4911 | 11615.00 | 5.0325 | 233200 | 12829.50 | 5.5015 | 11771.00 | 5.0476 |
+| 230900 | 12680.00 | 5.4916 | 11621.50 | 5.0331 | 233300 | 12836.00 | 5.5019 | 11777.50 | 5.0482 |
+| 233400 | 12842.50 | 5.5024 | 11784.00 | 5.0488 |
+| 231000 | 12686.50 | 5.4920 | 11628.00 | 5.0338 | 233500 | 12849.00 | 5.5028 | 11790.50 | 5.0495 |
+| 231100 | 12693.00 | 5.4924 | 11634.50 | 5.0344 | 233600 | 12855.50 | 5.5032 | 11797.00 | 5.0501 |
+| 231200 | 12699.50 | 5.4929 | 11641.00 | 5.0350 | 233700 | 12862.00 | 5.5036 | 11803.50 | 5.0507 |
+| 231300 | 12706.00 | 5.4933 | 11647.50 | 5.0357 | 233800 | 12868.50 | 5.5041 | 11810.00 | 5.0513 |
+| 231400 | 12712.50 | 5.4937 | 11654.00 | 5.0363 | 233900 | 12875.00 | 5.5045 | 11816.50 | 5.0520 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 243500 | 13952.50 | 5.7300 | 12887.50 | 5.2926 | 246000 | 14115.00 | 5.7378 | 13050.00 | 5.3049 |
-| 243600 | 13959.00 | 5.7303 | 12894.00 | 5.2931 | 246100 | 14121.50 | 5.7381 | 13056.50 | 5.3054 |
-| 243700 | 13965.50 | 5.7306 | 12900.50 | 5.2936 | 246200 | 14128.00 | 5.7384 | 13063.00 | 5.3058 |
-| 243800 | 13972.00 | 5.7309 | 12907.00 | 5.2941 | 246300 | 14134.50 | 5.7387 | 13069.50 | 5.3063 |
-| 243900 | 13978.50 | 5.7312 | 12913.50 | 5.2946 | 246400 | 14141.00 | 5.7390 | 13076.00 | 5.3068 |
-| 246500 | 14147.50 | 5.7394 | 13082.50 | 5.3073 |
-| 244000 | 13985.00 | 5.7316 | 12920.00 | 5.2951 | 246600 | 14154.00 | 5.7397 | 13089.00 | 5.3078 |
-| 244100 | 13991.50 | 5.7319 | 12926.50 | 5.2956 | 246700 | 14160.50 | 5.7400 | 13095.50 | 5.3083 |
-| 244200 | 13998.00 | 5.7322 | 12933.00 | 5.2961 | 246800 | 14167.00 | 5.7403 | 13102.00 | 5.3088 |
-| 244300 | 14004.50 | 5.7325 | 12939.50 | 5.2966 | 246900 | 14173.50 | 5.7406 | 13108.50 | 5.3092 |
-| 244400 | 14011.00 | 5.7328 | 12946.00 | 5.2971 |
-| 244500 | 14017.50 | 5.7331 | 12952.50 | 5.2975 | 247000 | 14180.00 | 5.7409 | 13115.00 | 5.3097 |
-| 244600 | 14024.00 | 5.7334 | 12959.00 | 5.2980 | 247100 | 14186.50 | 5.7412 | 13121.50 | 5.3102 |
-| 244700 | 14030.50 | 5.7338 | 12965.50 | 5.2985 | 247200 | 14193.00 | 5.7415 | 13128.00 | 5.3107 |
-| 244800 | 14037.00 | 5.7341 | 12972.00 | 5.2990 | 247300 | 14199.50 | 5.7418 | 13134.50 | 5.3112 |
-| 244900 | 14043.50 | 5.7344 | 12978.50 | 5.2995 | 247400 | 14206.00 | 5.7421 | 13141.00 | 5.3116 |
-| 247500 | 14212.50 | 5.7424 | 13147.50 | 5.3121 |
-| 245000 | 14050.00 | 5.7347 | 12985.00 | 5.3000 | 247600 | 14219.00 | 5.7427 | 13154.00 | 5.3126 |
-| 245100 | 14056.50 | 5.7350 | 12991.50 | 5.3005 | 247700 | 14225.50 | 5.7430 | 13160.50 | 5.3131 |
-| 245200 | 14063.00 | 5.7353 | 12998.00 | 5.3010 | 247800 | 14232.00 | 5.7433 | 13167.00 | 5.3136 |
-| 245300 | 14069.50 | 5.7356 | 13004.50 | 5.3015 | 247900 | 14238.50 | 5.7436 | 13173.50 | 5.3140 |
-| 245400 | 14076.00 | 5.7359 | 13011.00 | 5.3020 |
-| 245500 | 14082.50 | 5.7363 | 13017.50 | 5.3024 | 248000 | 14245.00 | 5.7440 | 13180.00 | 5.3145 |
-| 245600 | 14089.00 | 5.7366 | 13024.00 | 5.3029 | 248100 | 14251.50 | 5.7443 | 13186.50 | 5.3150 |
-| 245700 | 14095.50 | 5.7369 | 13030.50 | 5.3034 | 248200 | 14258.00 | 5.7446 | 13193.00 | 5.3155 |
-| 245800 | 14102.00 | 5.7372 | 13037.00 | 5.3039 | 248300 | 14264.50 | 5.7449 | 13199.50 | 5.3159 |
+| 234000 | 12881.50 | 5.5049 | 11823.00 | 5.0526 | 236500 | 13044.00 | 5.5154 | 11985.50 | 5.0679 |
+| 234100 | 12888.00 | 5.5053 | 11829.50 | 5.0532 | 236600 | 13050.50 | 5.5159 | 11992.00 | 5.0685 |
+| 234200 | 12894.50 | 5.5058 | 11836.00 | 5.0538 | 236700 | 13057.00 | 5.5163 | 11998.50 | 5.0691 |
+| 234300 | 12901.00 | 5.5062 | 11842.50 | 5.0544 | 236800 | 13063.50 | 5.5167 | 12005.00 | 5.0697 |
+| 234400 | 12907.50 | 5.5066 | 11849.00 | 5.0550 | 236900 | 13070.00 | 5.5171 | 12011.50 | 5.0703 |
+| 234500 | 12914.00 | 5.5070 | 11855.50 | 5.0557 |
+| 234600 | 12920.50 | 5.5075 | 11862.00 | 5.0563 | 237000 | 13076.50 | 5.5175 | 12018.00 | 5.0709 |
+| 234700 | 12927.00 | 5.5079 | 11868.50 | 5.0569 | 237100 | 13083.00 | 5.5179 | 12024.50 | 5.0715 |
+| 234800 | 12933.50 | 5.5083 | 11875.00 | 5.0575 | 237200 | 13089.50 | 5.5183 | 12031.00 | 5.0721 |
+| 234900 | 12940.00 | 5.5087 | 11881.50 | 5.0581 | 237300 | 13096.00 | 5.5188 | 12037.50 | 5.0727 |
+| 237400 | 13102.50 | 5.5192 | 12044.00 | 5.0733 |
+| 235000 | 12946.50 | 5.5092 | 11888.00 | 5.0587 | 237500 | 13109.00 | 5.5196 | 12050.50 | 5.0739 |
+| 235100 | 12953.00 | 5.5096 | 11894.50 | 5.0593 | 237600 | 13115.50 | 5.5200 | 12057.00 | 5.0745 |
+| 235200 | 12959.50 | 5.5100 | 11901.00 | 5.0600 | 237700 | 13122.00 | 5.5204 | 12063.50 | 5.0751 |
+| 235300 | 12966.00 | 5.5104 | 11907.50 | 5.0606 | 237800 | 13128.50 | 5.5208 | 12070.00 | 5.0757 |
+| 235400 | 12972.50 | 5.5108 | 11914.00 | 5.0612 | 237900 | 13135.00 | 5.5212 | 12076.50 | 5.0763 |
+| 235500 | 12979.00 | 5.5113 | 11920.50 | 5.0618 |
+| 235600 | 12985.50 | 5.5117 | 11927.00 | 5.0624 | 238000 | 13141.50 | 5.5216 | 12083.00 | 5.0769 |
+| 235700 | 12992.00 | 5.5121 | 11933.50 | 5.0630 | 238100 | 13148.00 | 5.5221 | 12089.50 | 5.0775 |
+| 235800 | 12998.50 | 5.5125 | 11940.00 | 5.0636 | 238200 | 13154.50 | 5.5225 | 12096.00 | 5.0781 |
+| 235900 | 13005.00 | 5.5129 | 11946.50 | 5.0642 | 238300 | 13161.00 | 5.5229 | 12102.50 | 5.0787 |
+| 238400 | 13167.50 | 5.5233 | 12109.00 | 5.0793 |
+| 236000 | 13011.50 | 5.5134 | 11953.00 | 5.0648 | 238500 | 13174.00 | 5.5237 | 12115.50 | 5.0799 |
+| 236100 | 13018.00 | 5.5138 | 11959.50 | 5.0654 | 238600 | 13180.50 | 5.5241 | 12122.00 | 5.0805 |
+| 236200 | 13024.50 | 5.5142 | 11966.00 | 5.0661 | 238700 | 13187.00 | 5.5245 | 12128.50 | 5.0811 |
+| 236300 | 13031.00 | 5.5146 | 11972.50 | 5.0667 | 238800 | 13193.50 | 5.5249 | 12135.00 | 5.0817 |
 
 169
 
-| 245900 | 14108.50 | 5.7375 | 13043.50 | 5.3044 | 248400 | 14271.00 | 5.7452 | 13206.00 | 5.3164 |
+| 236400 | 13037.50 | 5.5150 | 11979.00 | 5.0673 | 238900 | 13200.00 | 5.5253 | 12141.50 | 5.0823 |
 |---|---|---|---|---|---|---|---|---|---|
 
 170
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 248500 | 14277.50 | 5.7455 | 13212.50 | 5.3169 | 251000 | 14440.00 | 5.7530 | 13375.00 | 5.3287 |
-| 248600 | 14284.00 | 5.7458 | 13219.00 | 5.3174 | 251100 | 14446.50 | 5.7533 | 13381.50 | 5.3292 |
-| 248700 | 14290.50 | 5.7461 | 13225.50 | 5.3179 | 251200 | 14453.00 | 5.7536 | 13388.00 | 5.3296 |
-| 248800 | 14297.00 | 5.7464 | 13232.00 | 5.3183 | 251300 | 14459.50 | 5.7539 | 13394.50 | 5.3301 |
-| 248900 | 14303.50 | 5.7467 | 13238.50 | 5.3188 | 251400 | 14466.00 | 5.7542 | 13401.00 | 5.3305 |
-| 251500 | 14472.50 | 5.7545 | 13407.50 | 5.3310 |
-| 249000 | 14310.00 | 5.7470 | 13245.00 | 5.3193 | 251600 | 14479.00 | 5.7548 | 13414.00 | 5.3315 |
-| 249100 | 14316.50 | 5.7473 | 13251.50 | 5.3198 | 251700 | 14485.50 | 5.7551 | 13420.50 | 5.3319 |
-| 249200 | 14323.00 | 5.7476 | 13258.00 | 5.3202 | 251800 | 14492.00 | 5.7554 | 13427.00 | 5.3324 |
-| 249300 | 14329.50 | 5.7479 | 13264.50 | 5.3207 | 251900 | 14498.50 | 5.7557 | 13433.50 | 5.3329 |
-| 249400 | 14336.00 | 5.7482 | 13271.00 | 5.3212 |
-| 249500 | 14342.50 | 5.7485 | 13277.50 | 5.3216 | 252000 | 14505.00 | 5.7560 | 13440.00 | 5.3333 |
-| 249600 | 14349.00 | 5.7488 | 13284.00 | 5.3221 | 252100 | 14511.50 | 5.7562 | 13446.50 | 5.3338 |
-| 249700 | 14355.50 | 5.7491 | 13290.50 | 5.3226 | 252200 | 14518.00 | 5.7565 | 13453.00 | 5.3343 |
-| 249800 | 14362.00 | 5.7494 | 13297.00 | 5.3231 | 252300 | 14524.50 | 5.7568 | 13459.50 | 5.3347 |
-| 249900 | 14368.50 | 5.7497 | 13303.50 | 5.3235 | 252400 | 14531.00 | 5.7571 | 13466.00 | 5.3352 |
-| 252500 | 14537.50 | 5.7574 | 13472.50 | 5.3356 |
-| 250000 | 14375.00 | 5.7500 | 13310.00 | 5.3240 | 252600 | 14544.00 | 5.7577 | 13479.00 | 5.3361 |
-| 250100 | 14381.50 | 5.7503 | 13316.50 | 5.3245 | 252700 | 14550.50 | 5.7580 | 13485.50 | 5.3366 |
-| 250200 | 14388.00 | 5.7506 | 13323.00 | 5.3249 | 252800 | 14557.00 | 5.7583 | 13492.00 | 5.3370 |
-| 250300 | 14394.50 | 5.7509 | 13329.50 | 5.3254 | 252900 | 14563.50 | 5.7586 | 13498.50 | 5.3375 |
-| 250400 | 14401.00 | 5.7512 | 13336.00 | 5.3259 |
-| 250500 | 14407.50 | 5.7515 | 13342.50 | 5.3263 | 253000 | 14570.00 | 5.7589 | 13505.00 | 5.3379 |
-| 250600 | 14414.00 | 5.7518 | 13349.00 | 5.3268 | 253100 | 14576.50 | 5.7592 | 13511.50 | 5.3384 |
-| 250700 | 14420.50 | 5.7521 | 13355.50 | 5.3273 | 253200 | 14583.00 | 5.7595 | 13518.00 | 5.3389 |
-| 250800 | 14427.00 | 5.7524 | 13362.00 | 5.3278 | 253300 | 14589.50 | 5.7598 | 13524.50 | 5.3393 |
-| 250900 | 14433.50 | 5.7527 | 13368.50 | 5.3282 | 253400 | 14596.00 | 5.7601 | 13531.00 | 5.3398 |
+| 239000 | 13206.50 | 5.5257 | 12148.00 | 5.0829 | 241500 | 13369.00 | 5.5358 | 12310.50 | 5.0975 |
+| 239100 | 13213.00 | 5.5261 | 12154.50 | 5.0834 | 241600 | 13375.50 | 5.5362 | 12317.00 | 5.0981 |
+| 239200 | 13219.50 | 5.5266 | 12161.00 | 5.0840 | 241700 | 13382.00 | 5.5366 | 12323.50 | 5.0987 |
+| 239300 | 13226.00 | 5.5270 | 12167.50 | 5.0846 | 241800 | 13388.50 | 5.5370 | 12330.00 | 5.0993 |
+| 239400 | 13232.50 | 5.5274 | 12174.00 | 5.0852 | 241900 | 13395.00 | 5.5374 | 12336.50 | 5.0998 |
+| 239500 | 13239.00 | 5.5278 | 12180.50 | 5.0858 |
+| 239600 | 13245.50 | 5.5282 | 12187.00 | 5.0864 | 242000 | 13401.50 | 5.5378 | 12343.00 | 5.1004 |
+| 239700 | 13252.00 | 5.5286 | 12193.50 | 5.0870 | 242100 | 13408.00 | 5.5382 | 12349.50 | 5.1010 |
+| 239800 | 13258.50 | 5.5290 | 12200.00 | 5.0876 | 242200 | 13414.50 | 5.5386 | 12356.00 | 5.1016 |
+| 239900 | 13265.00 | 5.5294 | 12206.50 | 5.0882 | 242300 | 13421.00 | 5.5390 | 12362.50 | 5.1022 |
+| 242400 | 13427.50 | 5.5394 | 12369.00 | 5.1027 |
+| 240000 | 13271.50 | 5.5298 | 12213.00 | 5.0888 | 242500 | 13434.00 | 5.5398 | 12375.50 | 5.1033 |
+| 240100 | 13278.00 | 5.5302 | 12219.50 | 5.0893 | 242600 | 13440.50 | 5.5402 | 12382.00 | 5.1039 |
+| 240200 | 13284.50 | 5.5306 | 12226.00 | 5.0899 | 242700 | 13447.00 | 5.5406 | 12388.50 | 5.1045 |
+| 240300 | 13291.00 | 5.5310 | 12232.50 | 5.0905 | 242800 | 13453.50 | 5.5410 | 12395.00 | 5.1050 |
+| 240400 | 13297.50 | 5.5314 | 12239.00 | 5.0911 | 242900 | 13460.00 | 5.5414 | 12401.50 | 5.1056 |
+| 240500 | 13304.00 | 5.5318 | 12245.50 | 5.0917 |
+| 240600 | 13310.50 | 5.5322 | 12252.00 | 5.0923 | 243000 | 13466.50 | 5.5418 | 12408.00 | 5.1062 |
+| 240700 | 13317.00 | 5.5326 | 12258.50 | 5.0929 | 243100 | 13473.00 | 5.5422 | 12414.50 | 5.1068 |
+| 240800 | 13323.50 | 5.5330 | 12265.00 | 5.0934 | 243200 | 13479.50 | 5.5426 | 12421.00 | 5.1073 |
+| 240900 | 13330.00 | 5.5334 | 12271.50 | 5.0940 | 243300 | 13486.00 | 5.5430 | 12427.50 | 5.1079 |
+| 243400 | 13492.50 | 5.5433 | 12434.00 | 5.1085 |
+| 241000 | 13336.50 | 5.5338 | 12278.00 | 5.0946 | 243500 | 13499.00 | 5.5437 | 12440.50 | 5.1090 |
+| 241100 | 13343.00 | 5.5342 | 12284.50 | 5.0952 | 243600 | 13505.50 | 5.5441 | 12447.00 | 5.1096 |
+| 241200 | 13349.50 | 5.5346 | 12291.00 | 5.0958 | 243700 | 13512.00 | 5.5445 | 12453.50 | 5.1102 |
+| 241300 | 13356.00 | 5.5350 | 12297.50 | 5.0964 | 243800 | 13518.50 | 5.5449 | 12460.00 | 5.1108 |
+| 241400 | 13362.50 | 5.5354 | 12304.00 | 5.0969 | 243900 | 13525.00 | 5.5453 | 12466.50 | 5.1113 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 253500 | 14602.50 | 5.7604 | 13537.50 | 5.3402 | 256000 | 14765.00 | 5.7676 | 13700.00 | 5.3516 |
-| 253600 | 14609.00 | 5.7606 | 13544.00 | 5.3407 | 256100 | 14771.50 | 5.7679 | 13706.50 | 5.3520 |
-| 253700 | 14615.50 | 5.7609 | 13550.50 | 5.3412 | 256200 | 14778.00 | 5.7681 | 13713.00 | 5.3525 |
-| 253800 | 14622.00 | 5.7612 | 13557.00 | 5.3416 | 256300 | 14784.50 | 5.7684 | 13719.50 | 5.3529 |
-| 253900 | 14628.50 | 5.7615 | 13563.50 | 5.3421 | 256400 | 14791.00 | 5.7687 | 13726.00 | 5.3534 |
-| 256500 | 14797.50 | 5.7690 | 13732.50 | 5.3538 |
-| 254000 | 14635.00 | 5.7618 | 13570.00 | 5.3425 | 256600 | 14804.00 | 5.7693 | 13739.00 | 5.3542 |
-| 254100 | 14641.50 | 5.7621 | 13576.50 | 5.3430 | 256700 | 14810.50 | 5.7696 | 13745.50 | 5.3547 |
-| 254200 | 14648.00 | 5.7624 | 13583.00 | 5.3434 | 256800 | 14817.00 | 5.7699 | 13752.00 | 5.3551 |
-| 254300 | 14654.50 | 5.7627 | 13589.50 | 5.3439 | 256900 | 14823.50 | 5.7701 | 13758.50 | 5.3556 |
-| 254400 | 14661.00 | 5.7630 | 13596.00 | 5.3443 |
-| 254500 | 14667.50 | 5.7633 | 13602.50 | 5.3448 | 257000 | 14830.00 | 5.7704 | 13765.00 | 5.3560 |
-| 254600 | 14674.00 | 5.7636 | 13609.00 | 5.3452 | 257100 | 14836.50 | 5.7707 | 13771.50 | 5.3565 |
-| 254700 | 14680.50 | 5.7638 | 13615.50 | 5.3457 | 257200 | 14843.00 | 5.7710 | 13778.00 | 5.3569 |
-| 254800 | 14687.00 | 5.7641 | 13622.00 | 5.3462 | 257300 | 14849.50 | 5.7713 | 13784.50 | 5.3574 |
-| 254900 | 14693.50 | 5.7644 | 13628.50 | 5.3466 | 257400 | 14856.00 | 5.7716 | 13791.00 | 5.3578 |
-| 257500 | 14862.50 | 5.7718 | 13797.50 | 5.3583 |
-| 255000 | 14700.00 | 5.7647 | 13635.00 | 5.3471 | 257600 | 14869.00 | 5.7721 | 13804.00 | 5.3587 |
-| 255100 | 14706.50 | 5.7650 | 13641.50 | 5.3475 | 257700 | 14875.50 | 5.7724 | 13810.50 | 5.3591 |
-| 255200 | 14713.00 | 5.7653 | 13648.00 | 5.3480 | 257800 | 14882.00 | 5.7727 | 13817.00 | 5.3596 |
-| 255300 | 14719.50 | 5.7656 | 13654.50 | 5.3484 | 257900 | 14888.50 | 5.7730 | 13823.50 | 5.3600 |
-| 255400 | 14726.00 | 5.7659 | 13661.00 | 5.3489 |
-| 255500 | 14732.50 | 5.7661 | 13667.50 | 5.3493 | 258000 | 14895.00 | 5.7733 | 13830.00 | 5.3605 |
-| 255600 | 14739.00 | 5.7664 | 13674.00 | 5.3498 | 258100 | 14901.50 | 5.7735 | 13836.50 | 5.3609 |
-| 255700 | 14745.50 | 5.7667 | 13680.50 | 5.3502 | 258200 | 14908.00 | 5.7738 | 13843.00 | 5.3613 |
-| 255800 | 14752.00 | 5.7670 | 13687.00 | 5.3507 | 258300 | 14914.50 | 5.7741 | 13849.50 | 5.3618 |
+| 244000 | 13531.50 | 5.5457 | 12473.00 | 5.1119 | 246500 | 13694.00 | 5.5554 | 12635.50 | 5.1260 |
+| 244100 | 13538.00 | 5.5461 | 12479.50 | 5.1125 | 246600 | 13700.50 | 5.5558 | 12642.00 | 5.1265 |
+| 244200 | 13544.50 | 5.5465 | 12486.00 | 5.1130 | 246700 | 13707.00 | 5.5561 | 12648.50 | 5.1271 |
+| 244300 | 13551.00 | 5.5469 | 12492.50 | 5.1136 | 246800 | 13713.50 | 5.5565 | 12655.00 | 5.1276 |
+| 244400 | 13557.50 | 5.5473 | 12499.00 | 5.1142 | 246900 | 13720.00 | 5.5569 | 12661.50 | 5.1282 |
+| 244500 | 13564.00 | 5.5477 | 12505.50 | 5.1147 |
+| 244600 | 13570.50 | 5.5480 | 12512.00 | 5.1153 | 247000 | 13726.50 | 5.5573 | 12668.00 | 5.1287 |
+| 244700 | 13577.00 | 5.5484 | 12518.50 | 5.1159 | 247100 | 13733.00 | 5.5577 | 12674.50 | 5.1293 |
+| 244800 | 13583.50 | 5.5488 | 12525.00 | 5.1164 | 247200 | 13739.50 | 5.5581 | 12681.00 | 5.1299 |
+| 244900 | 13590.00 | 5.5492 | 12531.50 | 5.1170 | 247300 | 13746.00 | 5.5584 | 12687.50 | 5.1304 |
+| 247400 | 13752.50 | 5.5588 | 12694.00 | 5.1310 |
+| 245000 | 13596.50 | 5.5496 | 12538.00 | 5.1176 | 247500 | 13759.00 | 5.5592 | 12700.50 | 5.1315 |
+| 245100 | 13603.00 | 5.5500 | 12544.50 | 5.1181 | 247600 | 13765.50 | 5.5596 | 12707.00 | 5.1321 |
+| 245200 | 13609.50 | 5.5504 | 12551.00 | 5.1187 | 247700 | 13772.00 | 5.5600 | 12713.50 | 5.1326 |
+| 245300 | 13616.00 | 5.5508 | 12557.50 | 5.1192 | 247800 | 13778.50 | 5.5603 | 12720.00 | 5.1332 |
+| 245400 | 13622.50 | 5.5511 | 12564.00 | 5.1198 | 247900 | 13785.00 | 5.5607 | 12726.50 | 5.1337 |
+| 245500 | 13629.00 | 5.5515 | 12570.50 | 5.1204 |
+| 245600 | 13635.50 | 5.5519 | 12577.00 | 5.1209 | 248000 | 13791.50 | 5.5611 | 12733.00 | 5.1343 |
+| 245700 | 13642.00 | 5.5523 | 12583.50 | 5.1215 | 248100 | 13798.00 | 5.5615 | 12739.50 | 5.1348 |
+| 245800 | 13648.50 | 5.5527 | 12590.00 | 5.1221 | 248200 | 13804.50 | 5.5619 | 12746.00 | 5.1354 |
+| 245900 | 13655.00 | 5.5531 | 12596.50 | 5.1226 | 248300 | 13811.00 | 5.5622 | 12752.50 | 5.1359 |
+| 248400 | 13817.50 | 5.5626 | 12759.00 | 5.1365 |
+| 246000 | 13661.50 | 5.5535 | 12603.00 | 5.1232 | 248500 | 13824.00 | 5.5630 | 12765.50 | 5.1370 |
+| 246100 | 13668.00 | 5.5538 | 12609.50 | 5.1237 | 248600 | 13830.50 | 5.5634 | 12772.00 | 5.1376 |
+| 246200 | 13674.50 | 5.5542 | 12616.00 | 5.1243 | 248700 | 13837.00 | 5.5637 | 12778.50 | 5.1381 |
+| 246300 | 13681.00 | 5.5546 | 12622.50 | 5.1249 | 248800 | 13843.50 | 5.5641 | 12785.00 | 5.1387 |
 
 171
 
-| 255900 | 14758.50 | 5.7673 | 13693.50 | 5.3511 | 258400 | 14921.00 | 5.7744 | 13856.00 | 5.3622 |
+| 246400 | 13687.50 | 5.5550 | 12629.00 | 5.1254 | 248900 | 13850.00 | 5.5645 | 12791.50 | 5.1392 |
 |---|---|---|---|---|---|---|---|---|---|
 
 172
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 258500 | 14927.50 | 5.7747 | 13862.50 | 5.3627 | 261000 | 15090.00 | 5.7816 | 14025.00 | 5.3736 |
-| 258600 | 14934.00 | 5.7749 | 13869.00 | 5.3631 | 261100 | 15096.50 | 5.7819 | 14031.50 | 5.3740 |
-| 258700 | 14940.50 | 5.7752 | 13875.50 | 5.3635 | 261200 | 15103.00 | 5.7822 | 14038.00 | 5.3744 |
-| 258800 | 14947.00 | 5.7755 | 13882.00 | 5.3640 | 261300 | 15109.50 | 5.7824 | 14044.50 | 5.3749 |
-| 258900 | 14953.50 | 5.7758 | 13888.50 | 5.3644 | 261400 | 15116.00 | 5.7827 | 14051.00 | 5.3753 |
-| 261500 | 15122.50 | 5.7830 | 14057.50 | 5.3757 |
-| 259000 | 14960.00 | 5.7761 | 13895.00 | 5.3649 | 261600 | 15129.00 | 5.7833 | 14064.00 | 5.3761 |
-| 259100 | 14966.50 | 5.7763 | 13901.50 | 5.3653 | 261700 | 15135.50 | 5.7835 | 14070.50 | 5.3766 |
-| 259200 | 14973.00 | 5.7766 | 13908.00 | 5.3657 | 261800 | 15142.00 | 5.7838 | 14077.00 | 5.3770 |
-| 259300 | 14979.50 | 5.7769 | 13914.50 | 5.3662 | 261900 | 15148.50 | 5.7841 | 14083.50 | 5.3774 |
-| 259400 | 14986.00 | 5.7772 | 13921.00 | 5.3666 |
-| 259500 | 14992.50 | 5.7775 | 13927.50 | 5.3671 | 262000 | 15155.00 | 5.7844 | 14090.00 | 5.3779 |
-| 259600 | 14999.00 | 5.7777 | 13934.00 | 5.3675 | 262100 | 15161.50 | 5.7846 | 14096.50 | 5.3783 |
-| 259700 | 15005.50 | 5.7780 | 13940.50 | 5.3679 | 262200 | 15168.00 | 5.7849 | 14103.00 | 5.3787 |
-| 259800 | 15012.00 | 5.7783 | 13947.00 | 5.3684 | 262300 | 15174.50 | 5.7852 | 14109.50 | 5.3791 |
-| 259900 | 15018.50 | 5.7786 | 13953.50 | 5.3688 | 262400 | 15181.00 | 5.7854 | 14116.00 | 5.3796 |
-| 262500 | 15187.50 | 5.7857 | 14122.50 | 5.3800 |
-| 260000 | 15025.00 | 5.7788 | 13960.00 | 5.3692 | 262600 | 15194.00 | 5.7860 | 14129.00 | 5.3804 |
-| 260100 | 15031.50 | 5.7791 | 13966.50 | 5.3697 | 262700 | 15200.50 | 5.7863 | 14135.50 | 5.3809 |
-| 260200 | 15038.00 | 5.7794 | 13973.00 | 5.3701 | 262800 | 15207.00 | 5.7865 | 14142.00 | 5.3813 |
-| 260300 | 15044.50 | 5.7797 | 13979.50 | 5.3705 | 262900 | 15213.50 | 5.7868 | 14148.50 | 5.3817 |
-| 260400 | 15051.00 | 5.7800 | 13986.00 | 5.3710 |
-| 260500 | 15057.50 | 5.7802 | 13992.50 | 5.3714 | 263000 | 15220.00 | 5.7871 | 14155.00 | 5.3821 |
-| 260600 | 15064.00 | 5.7805 | 13999.00 | 5.3718 | 263100 | 15226.50 | 5.7873 | 14161.50 | 5.3826 |
-| 260700 | 15070.50 | 5.7808 | 14005.50 | 5.3723 | 263200 | 15233.00 | 5.7876 | 14168.00 | 5.3830 |
-| 260800 | 15077.00 | 5.7811 | 14012.00 | 5.3727 | 263300 | 15239.50 | 5.7879 | 14174.50 | 5.3834 |
-| 260900 | 15083.50 | 5.7813 | 14018.50 | 5.3731 | 263400 | 15246.00 | 5.7882 | 14181.00 | 5.3838 |
+| 249000 | 13856.50 | 5.5649 | 12798.00 | 5.1398 | 251500 | 14019.00 | 5.5742 | 12960.50 | 5.1533 |
+| 249100 | 13863.00 | 5.5652 | 12804.50 | 5.1403 | 251600 | 14025.50 | 5.5745 | 12967.00 | 5.1538 |
+| 249200 | 13869.50 | 5.5656 | 12811.00 | 5.1409 | 251700 | 14032.00 | 5.5749 | 12973.50 | 5.1544 |
+| 249300 | 13876.00 | 5.5660 | 12817.50 | 5.1414 | 251800 | 14038.50 | 5.5753 | 12980.00 | 5.1549 |
+| 249400 | 13882.50 | 5.5664 | 12824.00 | 5.1419 | 251900 | 14045.00 | 5.5756 | 12986.50 | 5.1554 |
+| 249500 | 13889.00 | 5.5667 | 12830.50 | 5.1425 |
+| 249600 | 13895.50 | 5.5671 | 12837.00 | 5.1430 | 252000 | 14051.50 | 5.5760 | 12993.00 | 5.1560 |
+| 249700 | 13902.00 | 5.5675 | 12843.50 | 5.1436 | 252100 | 14058.00 | 5.5764 | 12999.50 | 5.1565 |
+| 249800 | 13908.50 | 5.5679 | 12850.00 | 5.1441 | 252200 | 14064.50 | 5.5767 | 13006.00 | 5.1570 |
+| 249900 | 13915.00 | 5.5682 | 12856.50 | 5.1447 | 252300 | 14071.00 | 5.5771 | 13012.50 | 5.1576 |
+| 252400 | 14077.50 | 5.5775 | 13019.00 | 5.1581 |
+| 250000 | 13921.50 | 5.5686 | 12863.00 | 5.1452 | 252500 | 14084.00 | 5.5778 | 13025.50 | 5.1586 |
+| 250100 | 13928.00 | 5.5690 | 12869.50 | 5.1457 | 252600 | 14090.50 | 5.5782 | 13032.00 | 5.1591 |
+| 250200 | 13934.50 | 5.5693 | 12876.00 | 5.1463 | 252700 | 14097.00 | 5.5786 | 13038.50 | 5.1597 |
+| 250300 | 13941.00 | 5.5697 | 12882.50 | 5.1468 | 252800 | 14103.50 | 5.5789 | 13045.00 | 5.1602 |
+| 250400 | 13947.50 | 5.5701 | 12889.00 | 5.1474 | 252900 | 14110.00 | 5.5793 | 13051.50 | 5.1607 |
+| 250500 | 13954.00 | 5.5705 | 12895.50 | 5.1479 |
+| 250600 | 13960.50 | 5.5708 | 12902.00 | 5.1484 | 253000 | 14116.50 | 5.5796 | 13058.00 | 5.1613 |
+| 250700 | 13967.00 | 5.5712 | 12908.50 | 5.1490 | 253100 | 14123.00 | 5.5800 | 13064.50 | 5.1618 |
+| 250800 | 13973.50 | 5.5716 | 12915.00 | 5.1495 | 253200 | 14129.50 | 5.5804 | 13071.00 | 5.1623 |
+| 250900 | 13980.00 | 5.5719 | 12921.50 | 5.1501 | 253300 | 14136.00 | 5.5807 | 13077.50 | 5.1629 |
+| 253400 | 14142.50 | 5.5811 | 13084.00 | 5.1634 |
+| 251000 | 13986.50 | 5.5723 | 12928.00 | 5.1506 | 253500 | 14149.00 | 5.5815 | 13090.50 | 5.1639 |
+| 251100 | 13993.00 | 5.5727 | 12934.50 | 5.1511 | 253600 | 14155.50 | 5.5818 | 13097.00 | 5.1644 |
+| 251200 | 13999.50 | 5.5731 | 12941.00 | 5.1517 | 253700 | 14162.00 | 5.5822 | 13103.50 | 5.1650 |
+| 251300 | 14006.00 | 5.5734 | 12947.50 | 5.1522 | 253800 | 14168.50 | 5.5826 | 13110.00 | 5.1655 |
+| 251400 | 14012.50 | 5.5738 | 12954.00 | 5.1527 | 253900 | 14175.00 | 5.5829 | 13116.50 | 5.1660 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 263500 | 15252.50 | 5.7884 | 14187.50 | 5.3843 | 266000 | 15415.00 | 5.7951 | 14350.00 | 5.3947 |
-| 263600 | 15259.00 | 5.7887 | 14194.00 | 5.3847 | 266100 | 15421.50 | 5.7954 | 14356.50 | 5.3952 |
-| 263700 | 15265.50 | 5.7890 | 14200.50 | 5.3851 | 266200 | 15428.00 | 5.7956 | 14363.00 | 5.3956 |
-| 263800 | 15272.00 | 5.7892 | 14207.00 | 5.3855 | 266300 | 15434.50 | 5.7959 | 14369.50 | 5.3960 |
-| 263900 | 15278.50 | 5.7895 | 14213.50 | 5.3859 | 266400 | 15441.00 | 5.7962 | 14376.00 | 5.3964 |
-| 266500 | 15447.50 | 5.7964 | 14382.50 | 5.3968 |
-| 264000 | 15285.00 | 5.7898 | 14220.00 | 5.3864 | 266600 | 15454.00 | 5.7967 | 14389.00 | 5.3972 |
-| 264100 | 15291.50 | 5.7900 | 14226.50 | 5.3868 | 266700 | 15460.50 | 5.7970 | 14395.50 | 5.3976 |
-| 264200 | 15298.00 | 5.7903 | 14233.00 | 5.3872 | 266800 | 15467.00 | 5.7972 | 14402.00 | 5.3981 |
-| 264300 | 15304.50 | 5.7906 | 14239.50 | 5.3876 | 266900 | 15473.50 | 5.7975 | 14408.50 | 5.3985 |
-| 264400 | 15311.00 | 5.7908 | 14246.00 | 5.3880 |
-| 264500 | 15317.50 | 5.7911 | 14252.50 | 5.3885 | 267000 | 15480.00 | 5.7978 | 14415.00 | 5.3989 |
-| 264600 | 15324.00 | 5.7914 | 14259.00 | 5.3889 | 267100 | 15486.50 | 5.7980 | 14421.50 | 5.3993 |
-| 264700 | 15330.50 | 5.7917 | 14265.50 | 5.3893 | 267200 | 15493.00 | 5.7983 | 14428.00 | 5.3997 |
-| 264800 | 15337.00 | 5.7919 | 14272.00 | 5.3897 | 267300 | 15499.50 | 5.7985 | 14434.50 | 5.4001 |
-| 264900 | 15343.50 | 5.7922 | 14278.50 | 5.3901 | 267400 | 15506.00 | 5.7988 | 14441.00 | 5.4005 |
-| 267500 | 15512.50 | 5.7991 | 14447.50 | 5.4009 |
-| 265000 | 15350.00 | 5.7925 | 14285.00 | 5.3906 | 267600 | 15519.00 | 5.7993 | 14454.00 | 5.4013 |
-| 265100 | 15356.50 | 5.7927 | 14291.50 | 5.3910 | 267700 | 15525.50 | 5.7996 | 14460.50 | 5.4018 |
-| 265200 | 15363.00 | 5.7930 | 14298.00 | 5.3914 | 267800 | 15532.00 | 5.7999 | 14467.00 | 5.4022 |
-| 265300 | 15369.50 | 5.7933 | 14304.50 | 5.3918 | 267900 | 15538.50 | 5.8001 | 14473.50 | 5.4026 |
-| 265400 | 15376.00 | 5.7935 | 14311.00 | 5.3922 |
-| 265500 | 15382.50 | 5.7938 | 14317.50 | 5.3927 | 268000 | 15545.00 | 5.8004 | 14480.00 | 5.4030 |
-| 265600 | 15389.00 | 5.7941 | 14324.00 | 5.3931 | 268100 | 15551.50 | 5.8006 | 14486.50 | 5.4034 |
-| 265700 | 15395.50 | 5.7943 | 14330.50 | 5.3935 | 268200 | 15558.00 | 5.8009 | 14493.00 | 5.4038 |
-| 265800 | 15402.00 | 5.7946 | 14337.00 | 5.3939 | 268300 | 15564.50 | 5.8012 | 14499.50 | 5.4042 |
+| 254000 | 14181.50 | 5.5833 | 13123.00 | 5.1665 | 256500 | 14344.00 | 5.5922 | 13285.50 | 5.1795 |
+| 254100 | 14188.00 | 5.5836 | 13129.50 | 5.1671 | 256600 | 14350.50 | 5.5926 | 13292.00 | 5.1801 |
+| 254200 | 14194.50 | 5.5840 | 13136.00 | 5.1676 | 256700 | 14357.00 | 5.5929 | 13298.50 | 5.1806 |
+| 254300 | 14201.00 | 5.5844 | 13142.50 | 5.1681 | 256800 | 14363.50 | 5.5933 | 13305.00 | 5.1811 |
+| 254400 | 14207.50 | 5.5847 | 13149.00 | 5.1686 | 256900 | 14370.00 | 5.5936 | 13311.50 | 5.1816 |
+| 254500 | 14214.00 | 5.5851 | 13155.50 | 5.1692 |
+| 254600 | 14220.50 | 5.5854 | 13162.00 | 5.1697 | 257000 | 14376.50 | 5.5940 | 13318.00 | 5.1821 |
+| 254700 | 14227.00 | 5.5858 | 13168.50 | 5.1702 | 257100 | 14383.00 | 5.5943 | 13324.50 | 5.1826 |
+| 254800 | 14233.50 | 5.5862 | 13175.00 | 5.1707 | 257200 | 14389.50 | 5.5947 | 13331.00 | 5.1831 |
+| 254900 | 14240.00 | 5.5865 | 13181.50 | 5.1712 | 257300 | 14396.00 | 5.5950 | 13337.50 | 5.1836 |
+| 257400 | 14402.50 | 5.5954 | 13344.00 | 5.1842 |
+| 255000 | 14246.50 | 5.5869 | 13188.00 | 5.1718 | 257500 | 14409.00 | 5.5957 | 13350.50 | 5.1847 |
+| 255100 | 14253.00 | 5.5872 | 13194.50 | 5.1723 | 257600 | 14415.50 | 5.5961 | 13357.00 | 5.1852 |
+| 255200 | 14259.50 | 5.5876 | 13201.00 | 5.1728 | 257700 | 14422.00 | 5.5964 | 13363.50 | 5.1857 |
+| 255300 | 14266.00 | 5.5879 | 13207.50 | 5.1733 | 257800 | 14428.50 | 5.5968 | 13370.00 | 5.1862 |
+| 255400 | 14272.50 | 5.5883 | 13214.00 | 5.1738 | 257900 | 14435.00 | 5.5971 | 13376.50 | 5.1867 |
+| 255500 | 14279.00 | 5.5887 | 13220.50 | 5.1744 |
+| 255600 | 14285.50 | 5.5890 | 13227.00 | 5.1749 | 258000 | 14441.50 | 5.5975 | 13383.00 | 5.1872 |
+| 255700 | 14292.00 | 5.5894 | 13233.50 | 5.1754 | 258100 | 14448.00 | 5.5978 | 13389.50 | 5.1877 |
+| 255800 | 14298.50 | 5.5897 | 13240.00 | 5.1759 | 258200 | 14454.50 | 5.5982 | 13396.00 | 5.1882 |
+| 255900 | 14305.00 | 5.5901 | 13246.50 | 5.1764 | 258300 | 14461.00 | 5.5985 | 13402.50 | 5.1887 |
+| 258400 | 14467.50 | 5.5989 | 13409.00 | 5.1892 |
+| 256000 | 14311.50 | 5.5904 | 13253.00 | 5.1770 | 258500 | 14474.00 | 5.5992 | 13415.50 | 5.1898 |
+| 256100 | 14318.00 | 5.5908 | 13259.50 | 5.1775 | 258600 | 14480.50 | 5.5996 | 13422.00 | 5.1903 |
+| 256200 | 14324.50 | 5.5911 | 13266.00 | 5.1780 | 258700 | 14487.00 | 5.5999 | 13428.50 | 5.1908 |
+| 256300 | 14331.00 | 5.5915 | 13272.50 | 5.1785 | 258800 | 14493.50 | 5.6003 | 13435.00 | 5.1913 |
 
 173
 
-| 265900 | 15408.50 | 5.7948 | 14343.50 | 5.3943 | 268400 | 15571.00 | 5.8014 | 14506.00 | 5.4046 |
+| 256400 | 14337.50 | 5.5919 | 13279.00 | 5.1790 | 258900 | 14500.00 | 5.6006 | 13441.50 | 5.1918 |
 |---|---|---|---|---|---|---|---|---|---|
 
 174
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 268500 | 15577.50 | 5.8017 | 14512.50 | 5.4050 | 271000 | 15740.00 | 5.8081 | 14675.00 | 5.4151 |
-| 268600 | 15584.00 | 5.8019 | 14519.00 | 5.4054 | 271100 | 15746.50 | 5.8084 | 14681.50 | 5.4155 |
-| 268700 | 15590.50 | 5.8022 | 14525.50 | 5.4058 | 271200 | 15753.00 | 5.8086 | 14688.00 | 5.4159 |
-| 268800 | 15597.00 | 5.8025 | 14532.00 | 5.4063 | 271300 | 15759.50 | 5.8089 | 14694.50 | 5.4163 |
-| 268900 | 15603.50 | 5.8027 | 14538.50 | 5.4067 | 271400 | 15766.00 | 5.8091 | 14701.00 | 5.4167 |
-| 271500 | 15772.50 | 5.8094 | 14707.50 | 5.4171 |
-| 269000 | 15610.00 | 5.8030 | 14545.00 | 5.4071 | 271600 | 15779.00 | 5.8096 | 14714.00 | 5.4175 |
-| 269100 | 15616.50 | 5.8032 | 14551.50 | 5.4075 | 271700 | 15785.50 | 5.8099 | 14720.50 | 5.4179 |
-| 269200 | 15623.00 | 5.8035 | 14558.00 | 5.4079 | 271800 | 15792.00 | 5.8102 | 14727.00 | 5.4183 |
-| 269300 | 15629.50 | 5.8038 | 14564.50 | 5.4083 | 271900 | 15798.50 | 5.8104 | 14733.50 | 5.4187 |
-| 269400 | 15636.00 | 5.8040 | 14571.00 | 5.4087 |
-| 269500 | 15642.50 | 5.8043 | 14577.50 | 5.4091 | 272000 | 15805.00 | 5.8107 | 14740.00 | 5.4191 |
-| 269600 | 15649.00 | 5.8045 | 14584.00 | 5.4095 | 272100 | 15811.50 | 5.8109 | 14746.50 | 5.4195 |
-| 269700 | 15655.50 | 5.8048 | 14590.50 | 5.4099 | 272200 | 15818.00 | 5.8112 | 14753.00 | 5.4199 |
-| 269800 | 15662.00 | 5.8050 | 14597.00 | 5.4103 | 272300 | 15824.50 | 5.8114 | 14759.50 | 5.4203 |
-| 269900 | 15668.50 | 5.8053 | 14603.50 | 5.4107 | 272400 | 15831.00 | 5.8117 | 14766.00 | 5.4207 |
-| 272500 | 15837.50 | 5.8119 | 14772.50 | 5.4211 |
-| 270000 | 15675.00 | 5.8056 | 14610.00 | 5.4111 | 272600 | 15844.00 | 5.8122 | 14779.00 | 5.4215 |
-| 270100 | 15681.50 | 5.8058 | 14616.50 | 5.4115 | 272700 | 15850.50 | 5.8124 | 14785.50 | 5.4219 |
-| 270200 | 15688.00 | 5.8061 | 14623.00 | 5.4119 | 272800 | 15857.00 | 5.8127 | 14792.00 | 5.4223 |
-| 270300 | 15694.50 | 5.8063 | 14629.50 | 5.4123 | 272900 | 15863.50 | 5.8129 | 14798.50 | 5.4227 |
-| 270400 | 15701.00 | 5.8066 | 14636.00 | 5.4127 |
-| 270500 | 15707.50 | 5.8068 | 14642.50 | 5.4131 | 273000 | 15870.00 | 5.8132 | 14805.00 | 5.4231 |
-| 270600 | 15714.00 | 5.8071 | 14649.00 | 5.4135 | 273100 | 15876.50 | 5.8134 | 14811.50 | 5.4235 |
-| 270700 | 15720.50 | 5.8074 | 14655.50 | 5.4139 | 273200 | 15883.00 | 5.8137 | 14818.00 | 5.4239 |
-| 270800 | 15727.00 | 5.8076 | 14662.00 | 5.4143 | 273300 | 15889.50 | 5.8139 | 14824.50 | 5.4243 |
-| 270900 | 15733.50 | 5.8079 | 14668.50 | 5.4147 | 273400 | 15896.00 | 5.8142 | 14831.00 | 5.4247 |
+| 259000 | 14506.50 | 5.6010 | 13448.00 | 5.1923 | 261500 | 14669.00 | 5.6096 | 13610.50 | 5.2048 |
+| 259100 | 14513.00 | 5.6013 | 13454.50 | 5.1928 | 261600 | 14675.50 | 5.6099 | 13617.00 | 5.2053 |
+| 259200 | 14519.50 | 5.6017 | 13461.00 | 5.1933 | 261700 | 14682.00 | 5.6102 | 13623.50 | 5.2058 |
+| 259300 | 14526.00 | 5.6020 | 13467.50 | 5.1938 | 261800 | 14688.50 | 5.6106 | 13630.00 | 5.2063 |
+| 259400 | 14532.50 | 5.6024 | 13474.00 | 5.1943 | 261900 | 14695.00 | 5.6109 | 13636.50 | 5.2068 |
+| 259500 | 14539.00 | 5.6027 | 13480.50 | 5.1948 |
+| 259600 | 14545.50 | 5.6030 | 13487.00 | 5.1953 | 262000 | 14701.50 | 5.6113 | 13643.00 | 5.2073 |
+| 259700 | 14552.00 | 5.6034 | 13493.50 | 5.1958 | 262100 | 14708.00 | 5.6116 | 13649.50 | 5.2078 |
+| 259800 | 14558.50 | 5.6037 | 13500.00 | 5.1963 | 262200 | 14714.50 | 5.6119 | 13656.00 | 5.2082 |
+| 259900 | 14565.00 | 5.6041 | 13506.50 | 5.1968 | 262300 | 14721.00 | 5.6123 | 13662.50 | 5.2087 |
+| 262400 | 14727.50 | 5.6126 | 13669.00 | 5.2092 |
+| 260000 | 14571.50 | 5.6044 | 13513.00 | 5.1973 | 262500 | 14734.00 | 5.6130 | 13675.50 | 5.2097 |
+| 260100 | 14578.00 | 5.6048 | 13519.50 | 5.1978 | 262600 | 14740.50 | 5.6133 | 13682.00 | 5.2102 |
+| 260200 | 14584.50 | 5.6051 | 13526.00 | 5.1983 | 262700 | 14747.00 | 5.6136 | 13688.50 | 5.2107 |
+| 260300 | 14591.00 | 5.6055 | 13532.50 | 5.1988 | 262800 | 14753.50 | 5.6140 | 13695.00 | 5.2112 |
+| 260400 | 14597.50 | 5.6058 | 13539.00 | 5.1993 | 262900 | 14760.00 | 5.6143 | 13701.50 | 5.2117 |
+| 260500 | 14604.00 | 5.6061 | 13545.50 | 5.1998 |
+| 260600 | 14610.50 | 5.6065 | 13552.00 | 5.2003 | 263000 | 14766.50 | 5.6146 | 13708.00 | 5.2122 |
+| 260700 | 14617.00 | 5.6068 | 13558.50 | 5.2008 | 263100 | 14773.00 | 5.6150 | 13714.50 | 5.2127 |
+| 260800 | 14623.50 | 5.6072 | 13565.00 | 5.2013 | 263200 | 14779.50 | 5.6153 | 13721.00 | 5.2132 |
+| 260900 | 14630.00 | 5.6075 | 13571.50 | 5.2018 | 263300 | 14786.00 | 5.6157 | 13727.50 | 5.2136 |
+| 263400 | 14792.50 | 5.6160 | 13734.00 | 5.2141 |
+| 261000 | 14636.50 | 5.6079 | 13578.00 | 5.2023 | 263500 | 14799.00 | 5.6163 | 13740.50 | 5.2146 |
+| 261100 | 14643.00 | 5.6082 | 13584.50 | 5.2028 | 263600 | 14805.50 | 5.6167 | 13747.00 | 5.2151 |
+| 261200 | 14649.50 | 5.6085 | 13591.00 | 5.2033 | 263700 | 14812.00 | 5.6170 | 13753.50 | 5.2156 |
+| 261300 | 14656.00 | 5.6089 | 13597.50 | 5.2038 | 263800 | 14818.50 | 5.6173 | 13760.00 | 5.2161 |
+| 261400 | 14662.50 | 5.6092 | 13604.00 | 5.2043 | 263900 | 14825.00 | 5.6177 | 13766.50 | 5.2166 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 273500 | 15902.50 | 5.8144 | 14837.50 | 5.4250 | 276000 | 16065.00 | 5.8207 | 15000.00 | 5.4348 |
-| 273600 | 15909.00 | 5.8147 | 14844.00 | 5.4254 | 276100 | 16071.50 | 5.8209 | 15006.50 | 5.4352 |
-| 273700 | 15915.50 | 5.8149 | 14850.50 | 5.4258 | 276200 | 16078.00 | 5.8211 | 15013.00 | 5.4356 |
-| 273800 | 15922.00 | 5.8152 | 14857.00 | 5.4262 | 276300 | 16084.50 | 5.8214 | 15019.50 | 5.4359 |
-| 273900 | 15928.50 | 5.8154 | 14863.50 | 5.4266 | 276400 | 16091.00 | 5.8216 | 15026.00 | 5.4363 |
-| 276500 | 16097.50 | 5.8219 | 15032.50 | 5.4367 |
-| 274000 | 15935.00 | 5.8157 | 14870.00 | 5.4270 | 276600 | 16104.00 | 5.8221 | 15039.00 | 5.4371 |
-| 274100 | 15941.50 | 5.8159 | 14876.50 | 5.4274 | 276700 | 16110.50 | 5.8224 | 15045.50 | 5.4375 |
-| 274200 | 15948.00 | 5.8162 | 14883.00 | 5.4278 | 276800 | 16117.00 | 5.8226 | 15052.00 | 5.4379 |
-| 274300 | 15954.50 | 5.8164 | 14889.50 | 5.4282 | 276900 | 16123.50 | 5.8229 | 15058.50 | 5.4382 |
-| 274400 | 15961.00 | 5.8167 | 14896.00 | 5.4286 |
-| 274500 | 15967.50 | 5.8169 | 14902.50 | 5.4290 | 277000 | 16130.00 | 5.8231 | 15065.00 | 5.4386 |
-| 274600 | 15974.00 | 5.8172 | 14909.00 | 5.4294 | 277100 | 16136.50 | 5.8233 | 15071.50 | 5.4390 |
-| 274700 | 15980.50 | 5.8174 | 14915.50 | 5.4297 | 277200 | 16143.00 | 5.8236 | 15078.00 | 5.4394 |
-| 274800 | 15987.00 | 5.8177 | 14922.00 | 5.4301 | 277300 | 16149.50 | 5.8238 | 15084.50 | 5.4398 |
-| 274900 | 15993.50 | 5.8179 | 14928.50 | 5.4305 | 277400 | 16156.00 | 5.8241 | 15091.00 | 5.4402 |
-| 277500 | 16162.50 | 5.8243 | 15097.50 | 5.4405 |
-| 275000 | 16000.00 | 5.8182 | 14935.00 | 5.4309 | 277600 | 16169.00 | 5.8246 | 15104.00 | 5.4409 |
-| 275100 | 16006.50 | 5.8184 | 14941.50 | 5.4313 | 277700 | 16175.50 | 5.8248 | 15110.50 | 5.4413 |
-| 275200 | 16013.00 | 5.8187 | 14948.00 | 5.4317 | 277800 | 16182.00 | 5.8251 | 15117.00 | 5.4417 |
-| 275300 | 16019.50 | 5.8189 | 14954.50 | 5.4321 | 277900 | 16188.50 | 5.8253 | 15123.50 | 5.4421 |
-| 275400 | 16026.00 | 5.8192 | 14961.00 | 5.4325 |
-| 275500 | 16032.50 | 5.8194 | 14967.50 | 5.4328 | 278000 | 16195.00 | 5.8255 | 15130.00 | 5.4424 |
-| 275600 | 16039.00 | 5.8197 | 14974.00 | 5.4332 | 278100 | 16201.50 | 5.8258 | 15136.50 | 5.4428 |
-| 275700 | 16045.50 | 5.8199 | 14980.50 | 5.4336 | 278200 | 16208.00 | 5.8260 | 15143.00 | 5.4432 |
-| 275800 | 16052.00 | 5.8202 | 14987.00 | 5.4340 | 278300 | 16214.50 | 5.8263 | 15149.50 | 5.4436 |
+| 264000 | 14831.50 | 5.6180 | 13773.00 | 5.2171 | 266500 | 14994.00 | 5.6263 | 13935.50 | 5.2291 |
+| 264100 | 14838.00 | 5.6183 | 13779.50 | 5.2175 | 266600 | 15000.50 | 5.6266 | 13942.00 | 5.2296 |
+| 264200 | 14844.50 | 5.6187 | 13786.00 | 5.2180 | 266700 | 15007.00 | 5.6269 | 13948.50 | 5.2300 |
+| 264300 | 14851.00 | 5.6190 | 13792.50 | 5.2185 | 266800 | 15013.50 | 5.6273 | 13955.00 | 5.2305 |
+| 264400 | 14857.50 | 5.6193 | 13799.00 | 5.2190 | 266900 | 15020.00 | 5.6276 | 13961.50 | 5.2310 |
+| 264500 | 14864.00 | 5.6197 | 13805.50 | 5.2195 |
+| 264600 | 14870.50 | 5.6200 | 13812.00 | 5.2200 | 267000 | 15026.50 | 5.6279 | 13968.00 | 5.2315 |
+| 264700 | 14877.00 | 5.6203 | 13818.50 | 5.2204 | 267100 | 15033.00 | 5.6282 | 13974.50 | 5.2319 |
+| 264800 | 14883.50 | 5.6207 | 13825.00 | 5.2209 | 267200 | 15039.50 | 5.6286 | 13981.00 | 5.2324 |
+| 264900 | 14890.00 | 5.6210 | 13831.50 | 5.2214 | 267300 | 15046.00 | 5.6289 | 13987.50 | 5.2329 |
+| 267400 | 15052.50 | 5.6292 | 13994.00 | 5.2334 |
+| 265000 | 14896.50 | 5.6213 | 13838.00 | 5.2219 | 267500 | 15059.00 | 5.6295 | 14000.50 | 5.2338 |
+| 265100 | 14903.00 | 5.6217 | 13844.50 | 5.2224 | 267600 | 15065.50 | 5.6299 | 14007.00 | 5.2343 |
+| 265200 | 14909.50 | 5.6220 | 13851.00 | 5.2229 | 267700 | 15072.00 | 5.6302 | 14013.50 | 5.2348 |
+| 265300 | 14916.00 | 5.6223 | 13857.50 | 5.2233 | 267800 | 15078.50 | 5.6305 | 14020.00 | 5.2353 |
+| 265400 | 14922.50 | 5.6227 | 13864.00 | 5.2238 | 267900 | 15085.00 | 5.6308 | 14026.50 | 5.2357 |
+| 265500 | 14929.00 | 5.6230 | 13870.50 | 5.2243 |
+| 265600 | 14935.50 | 5.6233 | 13877.00 | 5.2248 | 268000 | 15091.50 | 5.6312 | 14033.00 | 5.2362 |
+| 265700 | 14942.00 | 5.6236 | 13883.50 | 5.2253 | 268100 | 15098.00 | 5.6315 | 14039.50 | 5.2367 |
+| 265800 | 14948.50 | 5.6240 | 13890.00 | 5.2257 | 268200 | 15104.50 | 5.6318 | 14046.00 | 5.2371 |
+| 265900 | 14955.00 | 5.6243 | 13896.50 | 5.2262 | 268300 | 15111.00 | 5.6321 | 14052.50 | 5.2376 |
+| 268400 | 15117.50 | 5.6325 | 14059.00 | 5.2381 |
+| 266000 | 14961.50 | 5.6246 | 13903.00 | 5.2267 | 268500 | 15124.00 | 5.6328 | 14065.50 | 5.2386 |
+| 266100 | 14968.00 | 5.6250 | 13909.50 | 5.2272 | 268600 | 15130.50 | 5.6331 | 14072.00 | 5.2390 |
+| 266200 | 14974.50 | 5.6253 | 13916.00 | 5.2277 | 268700 | 15137.00 | 5.6334 | 14078.50 | 5.2395 |
+| 266300 | 14981.00 | 5.6256 | 13922.50 | 5.2281 | 268800 | 15143.50 | 5.6337 | 14085.00 | 5.2400 |
 
 175
 
-| 275900 | 16058.50 | 5.8204 | 14993.50 | 5.4344 | 278400 | 16221.00 | 5.8265 | 15156.00 | 5.4440 |
+| 266400 | 14987.50 | 5.6259 | 13929.00 | 5.2286 | 268900 | 15150.00 | 5.6341 | 14091.50 | 5.2404 |
 |---|---|---|---|---|---|---|---|---|---|
 
 176
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 278500 | 16227.50 | 5.8268 | 15162.50 | 5.4443 | 281000 | 16390.00 | 5.8327 | 15325.00 | 5.4537 |
-| 278600 | 16234.00 | 5.8270 | 15169.00 | 5.4447 | 281100 | 16396.50 | 5.8330 | 15331.50 | 5.4541 |
-| 278700 | 16240.50 | 5.8272 | 15175.50 | 5.4451 | 281200 | 16403.00 | 5.8332 | 15338.00 | 5.4545 |
-| 278800 | 16247.00 | 5.8275 | 15182.00 | 5.4455 | 281300 | 16409.50 | 5.8335 | 15344.50 | 5.4549 |
-| 278900 | 16253.50 | 5.8277 | 15188.50 | 5.4459 | 281400 | 16416.00 | 5.8337 | 15351.00 | 5.4552 |
-| 281500 | 16422.50 | 5.8339 | 15357.50 | 5.4556 |
-| 279000 | 16260.00 | 5.8280 | 15195.00 | 5.4462 | 281600 | 16429.00 | 5.8342 | 15364.00 | 5.4560 |
-| 279100 | 16266.50 | 5.8282 | 15201.50 | 5.4466 | 281700 | 16435.50 | 5.8344 | 15370.50 | 5.4563 |
-| 279200 | 16273.00 | 5.8284 | 15208.00 | 5.4470 | 281800 | 16442.00 | 5.8346 | 15377.00 | 5.4567 |
-| 279300 | 16279.50 | 5.8287 | 15214.50 | 5.4474 | 281900 | 16448.50 | 5.8349 | 15383.50 | 5.4571 |
-| 279400 | 16286.00 | 5.8289 | 15221.00 | 5.4477 |
-| 279500 | 16292.50 | 5.8292 | 15227.50 | 5.4481 | 282000 | 16455.00 | 5.8351 | 15390.00 | 5.4574 |
-| 279600 | 16299.00 | 5.8294 | 15234.00 | 5.4485 | 282100 | 16461.50 | 5.8353 | 15396.50 | 5.4578 |
-| 279700 | 16305.50 | 5.8296 | 15240.50 | 5.4489 | 282200 | 16468.00 | 5.8356 | 15403.00 | 5.4582 |
-| 279800 | 16312.00 | 5.8299 | 15247.00 | 5.4492 | 282300 | 16474.50 | 5.8358 | 15409.50 | 5.4586 |
-| 279900 | 16318.50 | 5.8301 | 15253.50 | 5.4496 | 282400 | 16481.00 | 5.8360 | 15416.00 | 5.4589 |
-| 282500 | 16487.50 | 5.8363 | 15422.50 | 5.4593 |
-| 280000 | 16325.00 | 5.8304 | 15260.00 | 5.4500 | 282600 | 16494.00 | 5.8365 | 15429.00 | 5.4597 |
-| 280100 | 16331.50 | 5.8306 | 15266.50 | 5.4504 | 282700 | 16500.50 | 5.8368 | 15435.50 | 5.4600 |
-| 280200 | 16338.00 | 5.8308 | 15273.00 | 5.4507 | 282800 | 16507.00 | 5.8370 | 15442.00 | 5.4604 |
-| 280300 | 16344.50 | 5.8311 | 15279.50 | 5.4511 | 282900 | 16513.50 | 5.8372 | 15448.50 | 5.4608 |
-| 280400 | 16351.00 | 5.8313 | 15286.00 | 5.4515 |
-| 280500 | 16357.50 | 5.8316 | 15292.50 | 5.4519 | 283000 | 16520.00 | 5.8375 | 15455.00 | 5.4611 |
-| 280600 | 16364.00 | 5.8318 | 15299.00 | 5.4522 | 283100 | 16526.50 | 5.8377 | 15461.50 | 5.4615 |
-| 280700 | 16370.50 | 5.8320 | 15305.50 | 5.4526 | 283200 | 16533.00 | 5.8379 | 15468.00 | 5.4619 |
-| 280800 | 16377.00 | 5.8323 | 15312.00 | 5.4530 | 283300 | 16539.50 | 5.8382 | 15474.50 | 5.4622 |
-| 280900 | 16383.50 | 5.8325 | 15318.50 | 5.4534 | 283400 | 16546.00 | 5.8384 | 15481.00 | 5.4626 |
+| 269000 | 15156.50 | 5.6344 | 14098.00 | 5.2409 | 271500 | 15319.00 | 5.6424 | 14260.50 | 5.2525 |
+| 269100 | 15163.00 | 5.6347 | 14104.50 | 5.2414 | 271600 | 15325.50 | 5.6427 | 14267.00 | 5.2530 |
+| 269200 | 15169.50 | 5.6350 | 14111.00 | 5.2418 | 271700 | 15332.00 | 5.6430 | 14273.50 | 5.2534 |
+| 269300 | 15176.00 | 5.6354 | 14117.50 | 5.2423 | 271800 | 15338.50 | 5.6433 | 14280.00 | 5.2539 |
+| 269400 | 15182.50 | 5.6357 | 14124.00 | 5.2428 | 271900 | 15345.00 | 5.6436 | 14286.50 | 5.2543 |
+| 269500 | 15189.00 | 5.6360 | 14130.50 | 5.2432 |
+| 269600 | 15195.50 | 5.6363 | 14137.00 | 5.2437 | 272000 | 15351.50 | 5.6439 | 14293.00 | 5.2548 |
+| 269700 | 15202.00 | 5.6366 | 14143.50 | 5.2442 | 272100 | 15358.00 | 5.6443 | 14299.50 | 5.2552 |
+| 269800 | 15208.50 | 5.6370 | 14150.00 | 5.2446 | 272200 | 15364.50 | 5.6446 | 14306.00 | 5.2557 |
+| 269900 | 15215.00 | 5.6373 | 14156.50 | 5.2451 | 272300 | 15371.00 | 5.6449 | 14312.50 | 5.2562 |
+| 272400 | 15377.50 | 5.6452 | 14319.00 | 5.2566 |
+| 270000 | 15221.50 | 5.6376 | 14163.00 | 5.2456 | 272500 | 15384.00 | 5.6455 | 14325.50 | 5.2571 |
+| 270100 | 15228.00 | 5.6379 | 14169.50 | 5.2460 | 272600 | 15390.50 | 5.6458 | 14332.00 | 5.2575 |
+| 270200 | 15234.50 | 5.6382 | 14176.00 | 5.2465 | 272700 | 15397.00 | 5.6461 | 14338.50 | 5.2580 |
+| 270300 | 15241.00 | 5.6386 | 14182.50 | 5.2470 | 272800 | 15403.50 | 5.6464 | 14345.00 | 5.2584 |
+| 270400 | 15247.50 | 5.6389 | 14189.00 | 5.2474 | 272900 | 15410.00 | 5.6468 | 14351.50 | 5.2589 |
+| 270500 | 15254.00 | 5.6392 | 14195.50 | 5.2479 |
+| 270600 | 15260.50 | 5.6395 | 14202.00 | 5.2483 | 273000 | 15416.50 | 5.6471 | 14358.00 | 5.2593 |
+| 270700 | 15267.00 | 5.6398 | 14208.50 | 5.2488 | 273100 | 15423.00 | 5.6474 | 14364.50 | 5.2598 |
+| 270800 | 15273.50 | 5.6401 | 14215.00 | 5.2493 | 273200 | 15429.50 | 5.6477 | 14371.00 | 5.2603 |
+| 270900 | 15280.00 | 5.6405 | 14221.50 | 5.2497 | 273300 | 15436.00 | 5.6480 | 14377.50 | 5.2607 |
+| 273400 | 15442.50 | 5.6483 | 14384.00 | 5.2612 |
+| 271000 | 15286.50 | 5.6408 | 14228.00 | 5.2502 | 273500 | 15449.00 | 5.6486 | 14390.50 | 5.2616 |
+| 271100 | 15293.00 | 5.6411 | 14234.50 | 5.2507 | 273600 | 15455.50 | 5.6489 | 14397.00 | 5.2621 |
+| 271200 | 15299.50 | 5.6414 | 14241.00 | 5.2511 | 273700 | 15462.00 | 5.6493 | 14403.50 | 5.2625 |
+| 271300 | 15306.00 | 5.6417 | 14247.50 | 5.2516 | 273800 | 15468.50 | 5.6496 | 14410.00 | 5.2630 |
+| 271400 | 15312.50 | 5.6420 | 14254.00 | 5.2520 | 273900 | 15475.00 | 5.6499 | 14416.50 | 5.2634 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 283500 | 16552.50 | 5.8386 | 15487.50 | 5.4630 | 286000 | 16715.00 | 5.8444 | 15650.00 | 5.4720 |
-| 283600 | 16559.00 | 5.8389 | 15494.00 | 5.4633 | 286100 | 16721.50 | 5.8446 | 15656.50 | 5.4724 |
-| 283700 | 16565.50 | 5.8391 | 15500.50 | 5.4637 | 286200 | 16728.00 | 5.8449 | 15663.00 | 5.4727 |
-| 283800 | 16572.00 | 5.8393 | 15507.00 | 5.4641 | 286300 | 16734.50 | 5.8451 | 15669.50 | 5.4731 |
-| 283900 | 16578.50 | 5.8396 | 15513.50 | 5.4644 | 286400 | 16741.00 | 5.8453 | 15676.00 | 5.4735 |
-| 286500 | 16747.50 | 5.8455 | 15682.50 | 5.4738 |
-| 284000 | 16585.00 | 5.8398 | 15520.00 | 5.4648 | 286600 | 16754.00 | 5.8458 | 15689.00 | 5.4742 |
-| 284100 | 16591.50 | 5.8400 | 15526.50 | 5.4652 | 286700 | 16760.50 | 5.8460 | 15695.50 | 5.4745 |
-| 284200 | 16598.00 | 5.8403 | 15533.00 | 5.4655 | 286800 | 16767.00 | 5.8462 | 15702.00 | 5.4749 |
-| 284300 | 16604.50 | 5.8405 | 15539.50 | 5.4659 | 286900 | 16773.50 | 5.8465 | 15708.50 | 5.4753 |
-| 284400 | 16611.00 | 5.8407 | 15546.00 | 5.4662 |
-| 284500 | 16617.50 | 5.8409 | 15552.50 | 5.4666 | 287000 | 16780.00 | 5.8467 | 15715.00 | 5.4756 |
-| 284600 | 16624.00 | 5.8412 | 15559.00 | 5.4670 | 287100 | 16786.50 | 5.8469 | 15721.50 | 5.4760 |
-| 284700 | 16630.50 | 5.8414 | 15565.50 | 5.4673 | 287200 | 16793.00 | 5.8471 | 15728.00 | 5.4763 |
-| 284800 | 16637.00 | 5.8416 | 15572.00 | 5.4677 | 287300 | 16799.50 | 5.8474 | 15734.50 | 5.4767 |
-| 284900 | 16643.50 | 5.8419 | 15578.50 | 5.4681 | 287400 | 16806.00 | 5.8476 | 15741.00 | 5.4770 |
-| 287500 | 16812.50 | 5.8478 | 15747.50 | 5.4774 |
-| 285000 | 16650.00 | 5.8421 | 15585.00 | 5.4684 | 287600 | 16819.00 | 5.8481 | 15754.00 | 5.4777 |
-| 285100 | 16656.50 | 5.8423 | 15591.50 | 5.4688 | 287700 | 16825.50 | 5.8483 | 15760.50 | 5.4781 |
-| 285200 | 16663.00 | 5.8426 | 15598.00 | 5.4691 | 287800 | 16832.00 | 5.8485 | 15767.00 | 5.4785 |
-| 285300 | 16669.50 | 5.8428 | 15604.50 | 5.4695 | 287900 | 16838.50 | 5.8487 | 15773.50 | 5.4788 |
-| 285400 | 16676.00 | 5.8430 | 15611.00 | 5.4699 |
-| 285500 | 16682.50 | 5.8433 | 15617.50 | 5.4702 | 288000 | 16845.00 | 5.8490 | 15780.00 | 5.4792 |
-| 285600 | 16689.00 | 5.8435 | 15624.00 | 5.4706 | 288100 | 16851.50 | 5.8492 | 15786.50 | 5.4795 |
-| 285700 | 16695.50 | 5.8437 | 15630.50 | 5.4709 | 288200 | 16858.00 | 5.8494 | 15793.00 | 5.4799 |
-| 285800 | 16702.00 | 5.8439 | 15637.00 | 5.4713 | 288300 | 16864.50 | 5.8496 | 15799.50 | 5.4802 |
+| 274000 | 15481.50 | 5.6502 | 14423.00 | 5.2639 | 276500 | 15644.00 | 5.6579 | 14585.50 | 5.2751 |
+| 274100 | 15488.00 | 5.6505 | 14429.50 | 5.2643 | 276600 | 15650.50 | 5.6582 | 14592.00 | 5.2755 |
+| 274200 | 15494.50 | 5.6508 | 14436.00 | 5.2648 | 276700 | 15657.00 | 5.6585 | 14598.50 | 5.2759 |
+| 274300 | 15501.00 | 5.6511 | 14442.50 | 5.2652 | 276800 | 15663.50 | 5.6588 | 14605.00 | 5.2764 |
+| 274400 | 15507.50 | 5.6514 | 14449.00 | 5.2657 | 276900 | 15670.00 | 5.6591 | 14611.50 | 5.2768 |
+| 274500 | 15514.00 | 5.6517 | 14455.50 | 5.2661 |
+| 274600 | 15520.50 | 5.6520 | 14462.00 | 5.2666 | 277000 | 15676.50 | 5.6594 | 14618.00 | 5.2773 |
+| 274700 | 15527.00 | 5.6524 | 14468.50 | 5.2670 | 277100 | 15683.00 | 5.6597 | 14624.50 | 5.2777 |
+| 274800 | 15533.50 | 5.6527 | 14475.00 | 5.2675 | 277200 | 15689.50 | 5.6600 | 14631.00 | 5.2781 |
+| 274900 | 15540.00 | 5.6530 | 14481.50 | 5.2679 | 277300 | 15696.00 | 5.6603 | 14637.50 | 5.2786 |
+| 277400 | 15702.50 | 5.6606 | 14644.00 | 5.2790 |
+| 275000 | 15546.50 | 5.6533 | 14488.00 | 5.2684 | 277500 | 15709.00 | 5.6609 | 14650.50 | 5.2795 |
+| 275100 | 15553.00 | 5.6536 | 14494.50 | 5.2688 | 277600 | 15715.50 | 5.6612 | 14657.00 | 5.2799 |
+| 275200 | 15559.50 | 5.6539 | 14501.00 | 5.2693 | 277700 | 15722.00 | 5.6615 | 14663.50 | 5.2803 |
+| 275300 | 15566.00 | 5.6542 | 14507.50 | 5.2697 | 277800 | 15728.50 | 5.6618 | 14670.00 | 5.2808 |
+| 275400 | 15572.50 | 5.6545 | 14514.00 | 5.2702 | 277900 | 15735.00 | 5.6621 | 14676.50 | 5.2812 |
+| 275500 | 15579.00 | 5.6548 | 14520.50 | 5.2706 |
+| 275600 | 15585.50 | 5.6551 | 14527.00 | 5.2710 | 278000 | 15741.50 | 5.6624 | 14683.00 | 5.2817 |
+| 275700 | 15592.00 | 5.6554 | 14533.50 | 5.2715 | 278100 | 15748.00 | 5.6627 | 14689.50 | 5.2821 |
+| 275800 | 15598.50 | 5.6557 | 14540.00 | 5.2719 | 278200 | 15754.50 | 5.6630 | 14696.00 | 5.2825 |
+| 275900 | 15605.00 | 5.6560 | 14546.50 | 5.2724 | 278300 | 15761.00 | 5.6633 | 14702.50 | 5.2830 |
+| 278400 | 15767.50 | 5.6636 | 14709.00 | 5.2834 |
+| 276000 | 15611.50 | 5.6563 | 14553.00 | 5.2728 | 278500 | 15774.00 | 5.6639 | 14715.50 | 5.2838 |
+| 276100 | 15618.00 | 5.6567 | 14559.50 | 5.2733 | 278600 | 15780.50 | 5.6642 | 14722.00 | 5.2843 |
+| 276200 | 15624.50 | 5.6570 | 14566.00 | 5.2737 | 278700 | 15787.00 | 5.6645 | 14728.50 | 5.2847 |
+| 276300 | 15631.00 | 5.6573 | 14572.50 | 5.2742 | 278800 | 15793.50 | 5.6648 | 14735.00 | 5.2852 |
 
 177
 
-| 285900 | 16708.50 | 5.8442 | 15643.50 | 5.4717 | 288400 | 16871.00 | 5.8499 | 15806.00 | 5.4806 |
+| 276400 | 15637.50 | 5.6576 | 14579.00 | 5.2746 | 278900 | 15800.00 | 5.6651 | 14741.50 | 5.2856 |
 |---|---|---|---|---|---|---|---|---|---|
 
 178
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 288500 | 16877.50 | 5.8501 | 15812.50 | 5.4809 | 291000 | 17040.00 | 5.8557 | 15975.00 | 5.4897 |
-| 288600 | 16884.00 | 5.8503 | 15819.00 | 5.4813 | 291100 | 17046.50 | 5.8559 | 15981.50 | 5.4900 |
-| 288700 | 16890.50 | 5.8505 | 15825.50 | 5.4816 | 291200 | 17053.00 | 5.8561 | 15988.00 | 5.4904 |
-| 288800 | 16897.00 | 5.8508 | 15832.00 | 5.4820 | 291300 | 17059.50 | 5.8563 | 15994.50 | 5.4907 |
-| 288900 | 16903.50 | 5.8510 | 15838.50 | 5.4823 | 291400 | 17066.00 | 5.8566 | 16001.00 | 5.4911 |
-| 291500 | 17072.50 | 5.8568 | 16007.50 | 5.4914 |
-| 289000 | 16910.00 | 5.8512 | 15845.00 | 5.4827 | 291600 | 17079.00 | 5.8570 | 16014.00 | 5.4918 |
-| 289100 | 16916.50 | 5.8514 | 15851.50 | 5.4831 | 291700 | 17085.50 | 5.8572 | 16020.50 | 5.4921 |
-| 289200 | 16923.00 | 5.8517 | 15858.00 | 5.4834 | 291800 | 17092.00 | 5.8574 | 16027.00 | 5.4925 |
-| 289300 | 16929.50 | 5.8519 | 15864.50 | 5.4838 | 291900 | 17098.50 | 5.8577 | 16033.50 | 5.4928 |
-| 289400 | 16936.00 | 5.8521 | 15871.00 | 5.4841 |
-| 289500 | 16942.50 | 5.8523 | 15877.50 | 5.4845 | 292000 | 17105.00 | 5.8579 | 16040.00 | 5.4932 |
-| 289600 | 16949.00 | 5.8526 | 15884.00 | 5.4848 | 292100 | 17111.50 | 5.8581 | 16046.50 | 5.4935 |
-| 289700 | 16955.50 | 5.8528 | 15890.50 | 5.4852 | 292200 | 17118.00 | 5.8583 | 16053.00 | 5.4938 |
-| 289800 | 16962.00 | 5.8530 | 15897.00 | 5.4855 | 292300 | 17124.50 | 5.8585 | 16059.50 | 5.4942 |
-| 289900 | 16968.50 | 5.8532 | 15903.50 | 5.4859 | 292400 | 17131.00 | 5.8588 | 16066.00 | 5.4945 |
-| 292500 | 17137.50 | 5.8590 | 16072.50 | 5.4949 |
-| 290000 | 16975.00 | 5.8534 | 15910.00 | 5.4862 | 292600 | 17144.00 | 5.8592 | 16079.00 | 5.4952 |
-| 290100 | 16981.50 | 5.8537 | 15916.50 | 5.4866 | 292700 | 17150.50 | 5.8594 | 16085.50 | 5.4956 |
-| 290200 | 16988.00 | 5.8539 | 15923.00 | 5.4869 | 292800 | 17157.00 | 5.8596 | 16092.00 | 5.4959 |
-| 290300 | 16994.50 | 5.8541 | 15929.50 | 5.4873 | 292900 | 17163.50 | 5.8598 | 16098.50 | 5.4962 |
-| 290400 | 17001.00 | 5.8543 | 15936.00 | 5.4876 |
-| 290500 | 17007.50 | 5.8546 | 15942.50 | 5.4880 | 293000 | 17170.00 | 5.8601 | 16105.00 | 5.4966 |
-| 290600 | 17014.00 | 5.8548 | 15949.00 | 5.4883 | 293100 | 17176.50 | 5.8603 | 16111.50 | 5.4969 |
-| 290700 | 17020.50 | 5.8550 | 15955.50 | 5.4886 | 293200 | 17183.00 | 5.8605 | 16118.00 | 5.4973 |
-| 290800 | 17027.00 | 5.8552 | 15962.00 | 5.4890 | 293300 | 17189.50 | 5.8607 | 16124.50 | 5.4976 |
-| 290900 | 17033.50 | 5.8554 | 15968.50 | 5.4893 | 293400 | 17196.00 | 5.8609 | 16131.00 | 5.4980 |
+| 279000 | 15806.50 | 5.6654 | 14748.00 | 5.2860 | 281500 | 15969.00 | 5.6728 | 14910.50 | 5.2968 |
+| 279100 | 15813.00 | 5.6657 | 14754.50 | 5.2865 | 281600 | 15975.50 | 5.6731 | 14917.00 | 5.2972 |
+| 279200 | 15819.50 | 5.6660 | 14761.00 | 5.2869 | 281700 | 15982.00 | 5.6734 | 14923.50 | 5.2977 |
+| 279300 | 15826.00 | 5.6663 | 14767.50 | 5.2873 | 281800 | 15988.50 | 5.6737 | 14930.00 | 5.2981 |
+| 279400 | 15832.50 | 5.6666 | 14774.00 | 5.2878 | 281900 | 15995.00 | 5.6740 | 14936.50 | 5.2985 |
+| 279500 | 15839.00 | 5.6669 | 14780.50 | 5.2882 |
+| 279600 | 15845.50 | 5.6672 | 14787.00 | 5.2886 | 282000 | 16001.50 | 5.6743 | 14943.00 | 5.2989 |
+| 279700 | 15852.00 | 5.6675 | 14793.50 | 5.2891 | 282100 | 16008.00 | 5.6746 | 14949.50 | 5.2994 |
+| 279800 | 15858.50 | 5.6678 | 14800.00 | 5.2895 | 282200 | 16014.50 | 5.6749 | 14956.00 | 5.2998 |
+| 279900 | 15865.00 | 5.6681 | 14806.50 | 5.2899 | 282300 | 16021.00 | 5.6752 | 14962.50 | 5.3002 |
+| 282400 | 16027.50 | 5.6755 | 14969.00 | 5.3006 |
+| 280000 | 15871.50 | 5.6684 | 14813.00 | 5.2904 | 282500 | 16034.00 | 5.6758 | 14975.50 | 5.3011 |
+| 280100 | 15878.00 | 5.6687 | 14819.50 | 5.2908 | 282600 | 16040.50 | 5.6760 | 14982.00 | 5.3015 |
+| 280200 | 15884.50 | 5.6690 | 14826.00 | 5.2912 | 282700 | 16047.00 | 5.6763 | 14988.50 | 5.3019 |
+| 280300 | 15891.00 | 5.6693 | 14832.50 | 5.2917 | 282800 | 16053.50 | 5.6766 | 14995.00 | 5.3023 |
+| 280400 | 15897.50 | 5.6696 | 14839.00 | 5.2921 | 282900 | 16060.00 | 5.6769 | 15001.50 | 5.3028 |
+| 280500 | 15904.00 | 5.6699 | 14845.50 | 5.2925 |
+| 280600 | 15910.50 | 5.6702 | 14852.00 | 5.2929 | 283000 | 16066.50 | 5.6772 | 15008.00 | 5.3032 |
+| 280700 | 15917.00 | 5.6705 | 14858.50 | 5.2934 | 283100 | 16073.00 | 5.6775 | 15014.50 | 5.3036 |
+| 280800 | 15923.50 | 5.6708 | 14865.00 | 5.2938 | 283200 | 16079.50 | 5.6778 | 15021.00 | 5.3040 |
+| 280900 | 15930.00 | 5.6711 | 14871.50 | 5.2942 | 283300 | 16086.00 | 5.6781 | 15027.50 | 5.3045 |
+| 283400 | 16092.50 | 5.6784 | 15034.00 | 5.3049 |
+| 281000 | 15936.50 | 5.6714 | 14878.00 | 5.2947 | 283500 | 16099.00 | 5.6787 | 15040.50 | 5.3053 |
+| 281100 | 15943.00 | 5.6717 | 14884.50 | 5.2951 | 283600 | 16105.50 | 5.6790 | 15047.00 | 5.3057 |
+| 281200 | 15949.50 | 5.6719 | 14891.00 | 5.2955 | 283700 | 16112.00 | 5.6792 | 15053.50 | 5.3061 |
+| 281300 | 15956.00 | 5.6722 | 14897.50 | 5.2960 | 283800 | 16118.50 | 5.6795 | 15060.00 | 5.3066 |
+| 281400 | 15962.50 | 5.6725 | 14904.00 | 5.2964 | 283900 | 16125.00 | 5.6798 | 15066.50 | 5.3070 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 293500 | 17202.50 | 5.8612 | 16137.50 | 5.4983 | 296000 | 17365.00 | 5.8666 | 16300.00 | 5.5068 |
-| 293600 | 17209.00 | 5.8614 | 16144.00 | 5.4986 | 296100 | 17371.50 | 5.8668 | 16306.50 | 5.5071 |
-| 293700 | 17215.50 | 5.8616 | 16150.50 | 5.4990 | 296200 | 17378.00 | 5.8670 | 16313.00 | 5.5074 |
-| 293800 | 17222.00 | 5.8618 | 16157.00 | 5.4993 | 296300 | 17384.50 | 5.8672 | 16319.50 | 5.5078 |
-| 293900 | 17228.50 | 5.8620 | 16163.50 | 5.4997 | 296400 | 17391.00 | 5.8674 | 16326.00 | 5.5081 |
-| 296500 | 17397.50 | 5.8676 | 16332.50 | 5.5084 |
-| 294000 | 17235.00 | 5.8622 | 16170.00 | 5.5000 | 296600 | 17404.00 | 5.8678 | 16339.00 | 5.5088 |
-| 294100 | 17241.50 | 5.8625 | 16176.50 | 5.5003 | 296700 | 17410.50 | 5.8680 | 16345.50 | 5.5091 |
-| 294200 | 17248.00 | 5.8627 | 16183.00 | 5.5007 | 296800 | 17417.00 | 5.8683 | 16352.00 | 5.5094 |
-| 294300 | 17254.50 | 5.8629 | 16189.50 | 5.5010 | 296900 | 17423.50 | 5.8685 | 16358.50 | 5.5098 |
-| 294400 | 17261.00 | 5.8631 | 16196.00 | 5.5014 |
-| 294500 | 17267.50 | 5.8633 | 16202.50 | 5.5017 | 297000 | 17430.00 | 5.8687 | 16365.00 | 5.5101 |
-| 294600 | 17274.00 | 5.8635 | 16209.00 | 5.5020 | 297100 | 17436.50 | 5.8689 | 16371.50 | 5.5104 |
-| 294700 | 17280.50 | 5.8638 | 16215.50 | 5.5024 | 297200 | 17443.00 | 5.8691 | 16378.00 | 5.5108 |
-| 294800 | 17287.00 | 5.8640 | 16222.00 | 5.5027 | 297300 | 17449.50 | 5.8693 | 16384.50 | 5.5111 |
-| 294900 | 17293.50 | 5.8642 | 16228.50 | 5.5031 | 297400 | 17456.00 | 5.8695 | 16391.00 | 5.5114 |
-| 297500 | 17462.50 | 5.8697 | 16397.50 | 5.5118 |
-| 295000 | 17300.00 | 5.8644 | 16235.00 | 5.5034 | 297600 | 17469.00 | 5.8700 | 16404.00 | 5.5121 |
-| 295100 | 17306.50 | 5.8646 | 16241.50 | 5.5037 | 297700 | 17475.50 | 5.8702 | 16410.50 | 5.5124 |
-| 295200 | 17313.00 | 5.8648 | 16248.00 | 5.5041 | 297800 | 17482.00 | 5.8704 | 16417.00 | 5.5128 |
-| 295300 | 17319.50 | 5.8651 | 16254.50 | 5.5044 | 297900 | 17488.50 | 5.8706 | 16423.50 | 5.5131 |
-| 295400 | 17326.00 | 5.8653 | 16261.00 | 5.5047 |
-| 295500 | 17332.50 | 5.8655 | 16267.50 | 5.5051 | 298000 | 17495.00 | 5.8708 | 16430.00 | 5.5134 |
-| 295600 | 17339.00 | 5.8657 | 16274.00 | 5.5054 | 298100 | 17501.50 | 5.8710 | 16436.50 | 5.5138 |
-| 295700 | 17345.50 | 5.8659 | 16280.50 | 5.5057 | 298200 | 17508.00 | 5.8712 | 16443.00 | 5.5141 |
-| 295800 | 17352.00 | 5.8661 | 16287.00 | 5.5061 | 298300 | 17514.50 | 5.8714 | 16449.50 | 5.5144 |
+| 284000 | 16131.50 | 5.6801 | 15073.00 | 5.3074 | 286500 | 16294.00 | 5.6873 | 15235.50 | 5.3178 |
+| 284100 | 16138.00 | 5.6804 | 15079.50 | 5.3078 | 286600 | 16300.50 | 5.6875 | 15242.00 | 5.3182 |
+| 284200 | 16144.50 | 5.6807 | 15086.00 | 5.3082 | 286700 | 16307.00 | 5.6878 | 15248.50 | 5.3186 |
+| 284300 | 16151.00 | 5.6810 | 15092.50 | 5.3087 | 286800 | 16313.50 | 5.6881 | 15255.00 | 5.3190 |
+| 284400 | 16157.50 | 5.6813 | 15099.00 | 5.3091 | 286900 | 16320.00 | 5.6884 | 15261.50 | 5.3195 |
+| 284500 | 16164.00 | 5.6816 | 15105.50 | 5.3095 |
+| 284600 | 16170.50 | 5.6818 | 15112.00 | 5.3099 | 287000 | 16326.50 | 5.6887 | 15268.00 | 5.3199 |
+| 284700 | 16177.00 | 5.6821 | 15118.50 | 5.3103 | 287100 | 16333.00 | 5.6890 | 15274.50 | 5.3203 |
+| 284800 | 16183.50 | 5.6824 | 15125.00 | 5.3107 | 287200 | 16339.50 | 5.6892 | 15281.00 | 5.3207 |
+| 284900 | 16190.00 | 5.6827 | 15131.50 | 5.3112 | 287300 | 16346.00 | 5.6895 | 15287.50 | 5.3211 |
+| 287400 | 16352.50 | 5.6898 | 15294.00 | 5.3215 |
+| 285000 | 16196.50 | 5.6830 | 15138.00 | 5.3116 | 287500 | 16359.00 | 5.6901 | 15300.50 | 5.3219 |
+| 285100 | 16203.00 | 5.6833 | 15144.50 | 5.3120 | 287600 | 16365.50 | 5.6904 | 15307.00 | 5.3223 |
+| 285200 | 16209.50 | 5.6836 | 15151.00 | 5.3124 | 287700 | 16372.00 | 5.6907 | 15313.50 | 5.3227 |
+| 285300 | 16216.00 | 5.6838 | 15157.50 | 5.3128 | 287800 | 16378.50 | 5.6909 | 15320.00 | 5.3231 |
+| 285400 | 16222.50 | 5.6841 | 15164.00 | 5.3132 | 287900 | 16385.00 | 5.6912 | 15326.50 | 5.3236 |
+| 285500 | 16229.00 | 5.6844 | 15170.50 | 5.3137 |
+| 285600 | 16235.50 | 5.6847 | 15177.00 | 5.3141 | 288000 | 16391.50 | 5.6915 | 15333.00 | 5.3240 |
+| 285700 | 16242.00 | 5.6850 | 15183.50 | 5.3145 | 288100 | 16398.00 | 5.6918 | 15339.50 | 5.3244 |
+| 285800 | 16248.50 | 5.6853 | 15190.00 | 5.3149 | 288200 | 16404.50 | 5.6921 | 15346.00 | 5.3248 |
+| 285900 | 16255.00 | 5.6856 | 15196.50 | 5.3153 | 288300 | 16411.00 | 5.6923 | 15352.50 | 5.3252 |
+| 288400 | 16417.50 | 5.6926 | 15359.00 | 5.3256 |
+| 286000 | 16261.50 | 5.6858 | 15203.00 | 5.3157 | 288500 | 16424.00 | 5.6929 | 15365.50 | 5.3260 |
+| 286100 | 16268.00 | 5.6861 | 15209.50 | 5.3162 | 288600 | 16430.50 | 5.6932 | 15372.00 | 5.3264 |
+| 286200 | 16274.50 | 5.6864 | 15216.00 | 5.3166 | 288700 | 16437.00 | 5.6935 | 15378.50 | 5.3268 |
+| 286300 | 16281.00 | 5.6867 | 15222.50 | 5.3170 | 288800 | 16443.50 | 5.6937 | 15385.00 | 5.3272 |
 
 179
 
-| 295900 | 17358.50 | 5.8663 | 16293.50 | 5.5064 | 298400 | 17521.00 | 5.8716 | 16456.00 | 5.5147 |
+| 286400 | 16287.50 | 5.6870 | 15229.00 | 5.3174 | 288900 | 16450.00 | 5.6940 | 15391.50 | 5.3276 |
 |---|---|---|---|---|---|---|---|---|---|
 
 180
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 298500 | 17527.50 | 5.8719 | 16462.50 | 5.5151 | 301000 | 17690.00 | 5.8771 | 16625.00 | 5.5233 |
-| 298600 | 17534.00 | 5.8721 | 16469.00 | 5.5154 | 301100 | 17696.50 | 5.8773 | 16631.50 | 5.5236 |
-| 298700 | 17540.50 | 5.8723 | 16475.50 | 5.5157 | 301200 | 17703.00 | 5.8775 | 16638.00 | 5.5239 |
-| 298800 | 17547.00 | 5.8725 | 16482.00 | 5.5161 | 301300 | 17709.50 | 5.8777 | 16644.50 | 5.5242 |
-| 298900 | 17553.50 | 5.8727 | 16488.50 | 5.5164 | 301400 | 17716.00 | 5.8779 | 16651.00 | 5.5246 |
-| 301500 | 17722.50 | 5.8781 | 16657.50 | 5.5249 |
-| 299000 | 17560.00 | 5.8729 | 16495.00 | 5.5167 | 301600 | 17729.00 | 5.8783 | 16664.00 | 5.5252 |
-| 299100 | 17566.50 | 5.8731 | 16501.50 | 5.5171 | 301700 | 17735.50 | 5.8785 | 16670.50 | 5.5255 |
-| 299200 | 17573.00 | 5.8733 | 16508.00 | 5.5174 | 301800 | 17742.00 | 5.8787 | 16677.00 | 5.5258 |
-| 299300 | 17579.50 | 5.8735 | 16514.50 | 5.5177 | 301900 | 17748.50 | 5.8789 | 16683.50 | 5.5262 |
-| 299400 | 17586.00 | 5.8737 | 16521.00 | 5.5180 |
-| 299500 | 17592.50 | 5.8740 | 16527.50 | 5.5184 | 302000 | 17755.00 | 5.8791 | 16690.00 | 5.5265 |
-| 299600 | 17599.00 | 5.8742 | 16534.00 | 5.5187 | 302100 | 17761.50 | 5.8793 | 16696.50 | 5.5268 |
-| 299700 | 17605.50 | 5.8744 | 16540.50 | 5.5190 | 302200 | 17768.00 | 5.8795 | 16703.00 | 5.5271 |
-| 299800 | 17612.00 | 5.8746 | 16547.00 | 5.5193 | 302300 | 17774.50 | 5.8798 | 16709.50 | 5.5275 |
-| 299900 | 17618.50 | 5.8748 | 16553.50 | 5.5197 | 302400 | 17781.00 | 5.8800 | 16716.00 | 5.5278 |
-| 302500 | 17787.50 | 5.8802 | 16722.50 | 5.5281 |
-| 300000 | 17625.00 | 5.8750 | 16560.00 | 5.5200 | 302600 | 17794.00 | 5.8804 | 16729.00 | 5.5284 |
-| 300100 | 17631.50 | 5.8752 | 16566.50 | 5.5203 | 302700 | 17800.50 | 5.8806 | 16735.50 | 5.5287 |
-| 300200 | 17638.00 | 5.8754 | 16573.00 | 5.5207 | 302800 | 17807.00 | 5.8808 | 16742.00 | 5.5291 |
-| 300300 | 17644.50 | 5.8756 | 16579.50 | 5.5210 | 302900 | 17813.50 | 5.8810 | 16748.50 | 5.5294 |
-| 300400 | 17651.00 | 5.8758 | 16586.00 | 5.5213 |
-| 300500 | 17657.50 | 5.8760 | 16592.50 | 5.5216 | 303000 | 17820.00 | 5.8812 | 16755.00 | 5.5297 |
-| 300600 | 17664.00 | 5.8762 | 16599.00 | 5.5220 | 303100 | 17826.50 | 5.8814 | 16761.50 | 5.5300 |
-| 300700 | 17670.50 | 5.8765 | 16605.50 | 5.5223 | 303200 | 17833.00 | 5.8816 | 16768.00 | 5.5303 |
-| 300800 | 17677.00 | 5.8767 | 16612.00 | 5.5226 | 303300 | 17839.50 | 5.8818 | 16774.50 | 5.5307 |
-| 300900 | 17683.50 | 5.8769 | 16618.50 | 5.5229 | 303400 | 17846.00 | 5.8820 | 16781.00 | 5.5310 |
+| 289000 | 16456.50 | 5.6943 | 15398.00 | 5.3280 | 291500 | 16619.00 | 5.7012 | 15560.50 | 5.3381 |
+| 289100 | 16463.00 | 5.6946 | 15404.50 | 5.3284 | 291600 | 16625.50 | 5.7015 | 15567.00 | 5.3385 |
+| 289200 | 16469.50 | 5.6949 | 15411.00 | 5.3288 | 291700 | 16632.00 | 5.7018 | 15573.50 | 5.3389 |
+| 289300 | 16476.00 | 5.6951 | 15417.50 | 5.3292 | 291800 | 16638.50 | 5.7020 | 15580.00 | 5.3393 |
+| 289400 | 16482.50 | 5.6954 | 15424.00 | 5.3297 | 291900 | 16645.00 | 5.7023 | 15586.50 | 5.3397 |
+| 289500 | 16489.00 | 5.6957 | 15430.50 | 5.3301 |
+| 289600 | 16495.50 | 5.6960 | 15437.00 | 5.3305 | 292000 | 16651.50 | 5.7026 | 15593.00 | 5.3401 |
+| 289700 | 16502.00 | 5.6962 | 15443.50 | 5.3309 | 292100 | 16658.00 | 5.7028 | 15599.50 | 5.3405 |
+| 289800 | 16508.50 | 5.6965 | 15450.00 | 5.3313 | 292200 | 16664.50 | 5.7031 | 15606.00 | 5.3409 |
+| 289900 | 16515.00 | 5.6968 | 15456.50 | 5.3317 | 292300 | 16671.00 | 5.7034 | 15612.50 | 5.3413 |
+| 292400 | 16677.50 | 5.7037 | 15619.00 | 5.3417 |
+| 290000 | 16521.50 | 5.6971 | 15463.00 | 5.3321 | 292500 | 16684.00 | 5.7039 | 15625.50 | 5.3421 |
+| 290100 | 16528.00 | 5.6974 | 15469.50 | 5.3325 | 292600 | 16690.50 | 5.7042 | 15632.00 | 5.3425 |
+| 290200 | 16534.50 | 5.6976 | 15476.00 | 5.3329 | 292700 | 16697.00 | 5.7045 | 15638.50 | 5.3428 |
+| 290300 | 16541.00 | 5.6979 | 15482.50 | 5.3333 | 292800 | 16703.50 | 5.7048 | 15645.00 | 5.3432 |
+| 290400 | 16547.50 | 5.6982 | 15489.00 | 5.3337 | 292900 | 16710.00 | 5.7050 | 15651.50 | 5.3436 |
+| 290500 | 16554.00 | 5.6985 | 15495.50 | 5.3341 |
+| 290600 | 16560.50 | 5.6987 | 15502.00 | 5.3345 | 293000 | 16716.50 | 5.7053 | 15658.00 | 5.3440 |
+| 290700 | 16567.00 | 5.6990 | 15508.50 | 5.3349 | 293100 | 16723.00 | 5.7056 | 15664.50 | 5.3444 |
+| 290800 | 16573.50 | 5.6993 | 15515.00 | 5.3353 | 293200 | 16729.50 | 5.7058 | 15671.00 | 5.3448 |
+| 290900 | 16580.00 | 5.6996 | 15521.50 | 5.3357 | 293300 | 16736.00 | 5.7061 | 15677.50 | 5.3452 |
+| 293400 | 16742.50 | 5.7064 | 15684.00 | 5.3456 |
+| 291000 | 16586.50 | 5.6998 | 15528.00 | 5.3361 | 293500 | 16749.00 | 5.7066 | 15690.50 | 5.3460 |
+| 291100 | 16593.00 | 5.7001 | 15534.50 | 5.3365 | 293600 | 16755.50 | 5.7069 | 15697.00 | 5.3464 |
+| 291200 | 16599.50 | 5.7004 | 15541.00 | 5.3369 | 293700 | 16762.00 | 5.7072 | 15703.50 | 5.3468 |
+| 291300 | 16606.00 | 5.7007 | 15547.50 | 5.3373 | 293800 | 16768.50 | 5.7075 | 15710.00 | 5.3472 |
+| 291400 | 16612.50 | 5.7009 | 15554.00 | 5.3377 | 293900 | 16775.00 | 5.7077 | 15716.50 | 5.3476 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 303500 | 17852.50 | 5.8822 | 16787.50 | 5.5313 | 306000 | 18015.00 | 5.8873 | 16950.00 | 5.5392 |
-| 303600 | 17859.00 | 5.8824 | 16794.00 | 5.5316 | 306100 | 18021.50 | 5.8875 | 16956.50 | 5.5395 |
-| 303700 | 17865.50 | 5.8826 | 16800.50 | 5.5319 | 306200 | 18028.00 | 5.8877 | 16963.00 | 5.5398 |
-| 303800 | 17872.00 | 5.8828 | 16807.00 | 5.5323 | 306300 | 18034.50 | 5.8879 | 16969.50 | 5.5402 |
-| 303900 | 17878.50 | 5.8830 | 16813.50 | 5.5326 | 306400 | 18041.00 | 5.8881 | 16976.00 | 5.5405 |
-| 306500 | 18047.50 | 5.8883 | 16982.50 | 5.5408 |
-| 304000 | 17885.00 | 5.8832 | 16820.00 | 5.5329 | 306600 | 18054.00 | 5.8885 | 16989.00 | 5.5411 |
-| 304100 | 17891.50 | 5.8834 | 16826.50 | 5.5332 | 306700 | 18060.50 | 5.8887 | 16995.50 | 5.5414 |
-| 304200 | 17898.00 | 5.8836 | 16833.00 | 5.5335 | 306800 | 18067.00 | 5.8889 | 17002.00 | 5.5417 |
-| 304300 | 17904.50 | 5.8838 | 16839.50 | 5.5338 | 306900 | 18073.50 | 5.8891 | 17008.50 | 5.5420 |
-| 304400 | 17911.00 | 5.8840 | 16846.00 | 5.5342 |
-| 304500 | 17917.50 | 5.8842 | 16852.50 | 5.5345 | 307000 | 18080.00 | 5.8893 | 17015.00 | 5.5423 |
-| 304600 | 17924.00 | 5.8844 | 16859.00 | 5.5348 | 307100 | 18086.50 | 5.8894 | 17021.50 | 5.5427 |
-| 304700 | 17930.50 | 5.8846 | 16865.50 | 5.5351 | 307200 | 18093.00 | 5.8896 | 17028.00 | 5.5430 |
-| 304800 | 17937.00 | 5.8848 | 16872.00 | 5.5354 | 307300 | 18099.50 | 5.8898 | 17034.50 | 5.5433 |
-| 304900 | 17943.50 | 5.8850 | 16878.50 | 5.5357 | 307400 | 18106.00 | 5.8900 | 17041.00 | 5.5436 |
-| 307500 | 18112.50 | 5.8902 | 17047.50 | 5.5439 |
-| 305000 | 17950.00 | 5.8852 | 16885.00 | 5.5361 | 307600 | 18119.00 | 5.8904 | 17054.00 | 5.5442 |
-| 305100 | 17956.50 | 5.8854 | 16891.50 | 5.5364 | 307700 | 18125.50 | 5.8906 | 17060.50 | 5.5445 |
-| 305200 | 17963.00 | 5.8856 | 16898.00 | 5.5367 | 307800 | 18132.00 | 5.8908 | 17067.00 | 5.5448 |
-| 305300 | 17969.50 | 5.8858 | 16904.50 | 5.5370 | 307900 | 18138.50 | 5.8910 | 17073.50 | 5.5451 |
-| 305400 | 17976.00 | 5.8861 | 16911.00 | 5.5373 |
-| 305500 | 17982.50 | 5.8863 | 16917.50 | 5.5376 | 308000 | 18145.00 | 5.8912 | 17080.00 | 5.5455 |
-| 305600 | 17989.00 | 5.8865 | 16924.00 | 5.5380 | 308100 | 18151.50 | 5.8914 | 17086.50 | 5.5458 |
-| 305700 | 17995.50 | 5.8867 | 16930.50 | 5.5383 | 308200 | 18158.00 | 5.8916 | 17093.00 | 5.5461 |
-| 305800 | 18002.00 | 5.8869 | 16937.00 | 5.5386 | 308300 | 18164.50 | 5.8918 | 17099.50 | 5.5464 |
+| 294000 | 16781.50 | 5.7080 | 15723.00 | 5.3480 | 296500 | 16944.00 | 5.7147 | 15885.50 | 5.3577 |
+| 294100 | 16788.00 | 5.7083 | 15729.50 | 5.3484 | 296600 | 16950.50 | 5.7149 | 15892.00 | 5.3581 |
+| 294200 | 16794.50 | 5.7085 | 15736.00 | 5.3487 | 296700 | 16957.00 | 5.7152 | 15898.50 | 5.3584 |
+| 294300 | 16801.00 | 5.7088 | 15742.50 | 5.3491 | 296800 | 16963.50 | 5.7155 | 15905.00 | 5.3588 |
+| 294400 | 16807.50 | 5.7091 | 15749.00 | 5.3495 | 296900 | 16970.00 | 5.7157 | 15911.50 | 5.3592 |
+| 294500 | 16814.00 | 5.7093 | 15755.50 | 5.3499 |
+| 294600 | 16820.50 | 5.7096 | 15762.00 | 5.3503 | 297000 | 16976.50 | 5.7160 | 15918.00 | 5.3596 |
+| 294700 | 16827.00 | 5.7099 | 15768.50 | 5.3507 | 297100 | 16983.00 | 5.7163 | 15924.50 | 5.3600 |
+| 294800 | 16833.50 | 5.7101 | 15775.00 | 5.3511 | 297200 | 16989.50 | 5.7165 | 15931.00 | 5.3604 |
+| 294900 | 16840.00 | 5.7104 | 15781.50 | 5.3515 | 297300 | 16996.00 | 5.7168 | 15937.50 | 5.3608 |
+| 297400 | 17002.50 | 5.7171 | 15944.00 | 5.3611 |
+| 295000 | 16846.50 | 5.7107 | 15788.00 | 5.3519 | 297500 | 17009.00 | 5.7173 | 15950.50 | 5.3615 |
+| 295100 | 16853.00 | 5.7110 | 15794.50 | 5.3523 | 297600 | 17015.50 | 5.7176 | 15957.00 | 5.3619 |
+| 295200 | 16859.50 | 5.7112 | 15801.00 | 5.3526 | 297700 | 17022.00 | 5.7178 | 15963.50 | 5.3623 |
+| 295300 | 16866.00 | 5.7115 | 15807.50 | 5.3530 | 297800 | 17028.50 | 5.7181 | 15970.00 | 5.3627 |
+| 295400 | 16872.50 | 5.7118 | 15814.00 | 5.3534 | 297900 | 17035.00 | 5.7184 | 15976.50 | 5.3630 |
+| 295500 | 16879.00 | 5.7120 | 15820.50 | 5.3538 |
+| 295600 | 16885.50 | 5.7123 | 15827.00 | 5.3542 | 298000 | 17041.50 | 5.7186 | 15983.00 | 5.3634 |
+| 295700 | 16892.00 | 5.7126 | 15833.50 | 5.3546 | 298100 | 17048.00 | 5.7189 | 15989.50 | 5.3638 |
+| 295800 | 16898.50 | 5.7128 | 15840.00 | 5.3550 | 298200 | 17054.50 | 5.7192 | 15996.00 | 5.3642 |
+| 295900 | 16905.00 | 5.7131 | 15846.50 | 5.3554 | 298300 | 17061.00 | 5.7194 | 16002.50 | 5.3646 |
+| 298400 | 17067.50 | 5.7197 | 16009.00 | 5.3650 |
+| 296000 | 16911.50 | 5.7133 | 15853.00 | 5.3557 | 298500 | 17074.00 | 5.7199 | 16015.50 | 5.3653 |
+| 296100 | 16918.00 | 5.7136 | 15859.50 | 5.3561 | 298600 | 17080.50 | 5.7202 | 16022.00 | 5.3657 |
+| 296200 | 16924.50 | 5.7139 | 15866.00 | 5.3565 | 298700 | 17087.00 | 5.7205 | 16028.50 | 5.3661 |
+| 296300 | 16931.00 | 5.7141 | 15872.50 | 5.3569 | 298800 | 17093.50 | 5.7207 | 16035.00 | 5.3665 |
 
 181
 
-| 305900 | 18008.50 | 5.8871 | 16943.50 | 5.5389 | 308400 | 18171.00 | 5.8920 | 17106.00 | 5.5467 |
+| 296400 | 16937.50 | 5.7144 | 15879.00 | 5.3573 | 298900 | 17100.00 | 5.7210 | 16041.50 | 5.3669 |
 |---|---|---|---|---|---|---|---|---|---|
 
 182
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 308500 | 18177.50 | 5.8922 | 17112.50 | 5.5470 | 311000 | 18340.00 | 5.8971 | 17275.00 | 5.5547 |
-| 308600 | 18184.00 | 5.8924 | 17119.00 | 5.5473 | 311100 | 18346.50 | 5.8973 | 17281.50 | 5.5550 |
-| 308700 | 18190.50 | 5.8926 | 17125.50 | 5.5476 | 311200 | 18353.00 | 5.8975 | 17288.00 | 5.5553 |
-| 308800 | 18197.00 | 5.8928 | 17132.00 | 5.5479 | 311300 | 18359.50 | 5.8977 | 17294.50 | 5.5556 |
-| 308900 | 18203.50 | 5.8930 | 17138.50 | 5.5482 | 311400 | 18366.00 | 5.8979 | 17301.00 | 5.5559 |
-| 311500 | 18372.50 | 5.8981 | 17307.50 | 5.5562 |
-| 309000 | 18210.00 | 5.8932 | 17145.00 | 5.5485 | 311600 | 18379.00 | 5.8983 | 17314.00 | 5.5565 |
-| 309100 | 18216.50 | 5.8934 | 17151.50 | 5.5489 | 311700 | 18385.50 | 5.8985 | 17320.50 | 5.5568 |
-| 309200 | 18223.00 | 5.8936 | 17158.00 | 5.5492 | 311800 | 18392.00 | 5.8987 | 17327.00 | 5.5571 |
-| 309300 | 18229.50 | 5.8938 | 17164.50 | 5.5495 | 311900 | 18398.50 | 5.8988 | 17333.50 | 5.5574 |
-| 309400 | 18236.00 | 5.8940 | 17171.00 | 5.5498 |
-| 309500 | 18242.50 | 5.8942 | 17177.50 | 5.5501 | 312000 | 18405.00 | 5.8990 | 17340.00 | 5.5577 |
-| 309600 | 18249.00 | 5.8944 | 17184.00 | 5.5504 | 312100 | 18411.50 | 5.8992 | 17346.50 | 5.5580 |
-| 309700 | 18255.50 | 5.8946 | 17190.50 | 5.5507 | 312200 | 18418.00 | 5.8994 | 17353.00 | 5.5583 |
-| 309800 | 18262.00 | 5.8948 | 17197.00 | 5.5510 | 312300 | 18424.50 | 5.8996 | 17359.50 | 5.5586 |
-| 309900 | 18268.50 | 5.8950 | 17203.50 | 5.5513 | 312400 | 18431.00 | 5.8998 | 17366.00 | 5.5589 |
-| 312500 | 18437.50 | 5.9000 | 17372.50 | 5.5592 |
-| 310000 | 18275.00 | 5.8952 | 17210.00 | 5.5516 | 312600 | 18444.00 | 5.9002 | 17379.00 | 5.5595 |
-| 310100 | 18281.50 | 5.8954 | 17216.50 | 5.5519 | 312700 | 18450.50 | 5.9004 | 17385.50 | 5.5598 |
-| 310200 | 18288.00 | 5.8956 | 17223.00 | 5.5522 | 312800 | 18457.00 | 5.9006 | 17392.00 | 5.5601 |
-| 310300 | 18294.50 | 5.8957 | 17229.50 | 5.5525 | 312900 | 18463.50 | 5.9008 | 17398.50 | 5.5604 |
-| 310400 | 18301.00 | 5.8959 | 17236.00 | 5.5528 |
-| 310500 | 18307.50 | 5.8961 | 17242.50 | 5.5531 | 313000 | 18470.00 | 5.9010 | 17405.00 | 5.5607 |
-| 310600 | 18314.00 | 5.8963 | 17249.00 | 5.5534 | 313100 | 18476.50 | 5.9011 | 17411.50 | 5.5610 |
-| 310700 | 18320.50 | 5.8965 | 17255.50 | 5.5537 | 313200 | 18483.00 | 5.9013 | 17418.00 | 5.5613 |
-| 310800 | 18327.00 | 5.8967 | 17262.00 | 5.5541 | 313300 | 18489.50 | 5.9015 | 17424.50 | 5.5616 |
-| 310900 | 18333.50 | 5.8969 | 17268.50 | 5.5544 | 313400 | 18496.00 | 5.9017 | 17431.00 | 5.5619 |
+| 299000 | 17106.50 | 5.7212 | 16048.00 | 5.3672 | 301500 | 17269.00 | 5.7277 | 16210.50 | 5.3766 |
+| 299100 | 17113.00 | 5.7215 | 16054.50 | 5.3676 | 301600 | 17275.50 | 5.7280 | 16217.00 | 5.3770 |
+| 299200 | 17119.50 | 5.7218 | 16061.00 | 5.3680 | 301700 | 17282.00 | 5.7282 | 16223.50 | 5.3774 |
+| 299300 | 17126.00 | 5.7220 | 16067.50 | 5.3684 | 301800 | 17288.50 | 5.7285 | 16230.00 | 5.3777 |
+| 299400 | 17132.50 | 5.7223 | 16074.00 | 5.3687 | 301900 | 17295.00 | 5.7287 | 16236.50 | 5.3781 |
+| 299500 | 17139.00 | 5.7225 | 16080.50 | 5.3691 |
+| 299600 | 17145.50 | 5.7228 | 16087.00 | 5.3695 | 302000 | 17301.50 | 5.7290 | 16243.00 | 5.3785 |
+| 299700 | 17152.00 | 5.7231 | 16093.50 | 5.3699 | 302100 | 17308.00 | 5.7292 | 16249.50 | 5.3789 |
+| 299800 | 17158.50 | 5.7233 | 16100.00 | 5.3703 | 302200 | 17314.50 | 5.7295 | 16256.00 | 5.3792 |
+| 299900 | 17165.00 | 5.7236 | 16106.50 | 5.3706 | 302300 | 17321.00 | 5.7297 | 16262.50 | 5.3796 |
+| 302400 | 17327.50 | 5.7300 | 16269.00 | 5.3800 |
+| 300000 | 17171.50 | 5.7238 | 16113.00 | 5.3710 | 302500 | 17334.00 | 5.7303 | 16275.50 | 5.3803 |
+| 300100 | 17178.00 | 5.7241 | 16119.50 | 5.3714 | 302600 | 17340.50 | 5.7305 | 16282.00 | 5.3807 |
+| 300200 | 17184.50 | 5.7244 | 16126.00 | 5.3718 | 302700 | 17347.00 | 5.7308 | 16288.50 | 5.3811 |
+| 300300 | 17191.00 | 5.7246 | 16132.50 | 5.3721 | 302800 | 17353.50 | 5.7310 | 16295.00 | 5.3814 |
+| 300400 | 17197.50 | 5.7249 | 16139.00 | 5.3725 | 302900 | 17360.00 | 5.7313 | 16301.50 | 5.3818 |
+| 300500 | 17204.00 | 5.7251 | 16145.50 | 5.3729 |
+| 300600 | 17210.50 | 5.7254 | 16152.00 | 5.3733 | 303000 | 17366.50 | 5.7315 | 16308.00 | 5.3822 |
+| 300700 | 17217.00 | 5.7256 | 16158.50 | 5.3736 | 303100 | 17373.00 | 5.7318 | 16314.50 | 5.3826 |
+| 300800 | 17223.50 | 5.7259 | 16165.00 | 5.3740 | 303200 | 17379.50 | 5.7320 | 16321.00 | 5.3829 |
+| 300900 | 17230.00 | 5.7262 | 16171.50 | 5.3744 | 303300 | 17386.00 | 5.7323 | 16327.50 | 5.3833 |
+| 303400 | 17392.50 | 5.7325 | 16334.00 | 5.3837 |
+| 301000 | 17236.50 | 5.7264 | 16178.00 | 5.3748 | 303500 | 17399.00 | 5.7328 | 16340.50 | 5.3840 |
+| 301100 | 17243.00 | 5.7267 | 16184.50 | 5.3751 | 303600 | 17405.50 | 5.7330 | 16347.00 | 5.3844 |
+| 301200 | 17249.50 | 5.7269 | 16191.00 | 5.3755 | 303700 | 17412.00 | 5.7333 | 16353.50 | 5.3848 |
+| 301300 | 17256.00 | 5.7272 | 16197.50 | 5.3759 | 303800 | 17418.50 | 5.7335 | 16360.00 | 5.3851 |
+| 301400 | 17262.50 | 5.7274 | 16204.00 | 5.3762 | 303900 | 17425.00 | 5.7338 | 16366.50 | 5.3855 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 313500 | 18502.50 | 5.9019 | 17437.50 | 5.5622 | 316000 | 18665.00 | 5.9066 | 17600.00 | 5.5696 |
-| 313600 | 18509.00 | 5.9021 | 17444.00 | 5.5625 | 316100 | 18671.50 | 5.9068 | 17606.50 | 5.5699 |
-| 313700 | 18515.50 | 5.9023 | 17450.50 | 5.5628 | 316200 | 18678.00 | 5.9070 | 17613.00 | 5.5702 |
-| 313800 | 18522.00 | 5.9025 | 17457.00 | 5.5631 | 316300 | 18684.50 | 5.9072 | 17619.50 | 5.5705 |
-| 313900 | 18528.50 | 5.9027 | 17463.50 | 5.5634 | 316400 | 18691.00 | 5.9074 | 17626.00 | 5.5708 |
-| 316500 | 18697.50 | 5.9076 | 17632.50 | 5.5711 |
-| 314000 | 18535.00 | 5.9029 | 17470.00 | 5.5637 | 316600 | 18704.00 | 5.9078 | 17639.00 | 5.5714 |
-| 314100 | 18541.50 | 5.9031 | 17476.50 | 5.5640 | 316700 | 18710.50 | 5.9080 | 17645.50 | 5.5717 |
-| 314200 | 18548.00 | 5.9032 | 17483.00 | 5.5643 | 316800 | 18717.00 | 5.9081 | 17652.00 | 5.5720 |
-| 314300 | 18554.50 | 5.9034 | 17489.50 | 5.5646 | 316900 | 18723.50 | 5.9083 | 17658.50 | 5.5723 |
-| 314400 | 18561.00 | 5.9036 | 17496.00 | 5.5649 |
-| 314500 | 18567.50 | 5.9038 | 17502.50 | 5.5652 | 317000 | 18730.00 | 5.9085 | 17665.00 | 5.5726 |
-| 314600 | 18574.00 | 5.9040 | 17509.00 | 5.5655 | 317100 | 18736.50 | 5.9087 | 17671.50 | 5.5728 |
-| 314700 | 18580.50 | 5.9042 | 17515.50 | 5.5658 | 317200 | 18743.00 | 5.9089 | 17678.00 | 5.5731 |
-| 314800 | 18587.00 | 5.9044 | 17522.00 | 5.5661 | 317300 | 18749.50 | 5.9091 | 17684.50 | 5.5734 |
-| 314900 | 18593.50 | 5.9046 | 17528.50 | 5.5664 | 317400 | 18756.00 | 5.9093 | 17691.00 | 5.5737 |
-| 317500 | 18762.50 | 5.9094 | 17697.50 | 5.5740 |
-| 315000 | 18600.00 | 5.9048 | 17535.00 | 5.5667 | 317600 | 18769.00 | 5.9096 | 17704.00 | 5.5743 |
-| 315100 | 18606.50 | 5.9050 | 17541.50 | 5.5670 | 317700 | 18775.50 | 5.9098 | 17710.50 | 5.5746 |
-| 315200 | 18613.00 | 5.9051 | 17548.00 | 5.5673 | 317800 | 18782.00 | 5.9100 | 17717.00 | 5.5749 |
-| 315300 | 18619.50 | 5.9053 | 17554.50 | 5.5676 | 317900 | 18788.50 | 5.9102 | 17723.50 | 5.5752 |
-| 315400 | 18626.00 | 5.9055 | 17561.00 | 5.5679 |
-| 315500 | 18632.50 | 5.9057 | 17567.50 | 5.5681 | 318000 | 18795.00 | 5.9104 | 17730.00 | 5.5755 |
-| 315600 | 18639.00 | 5.9059 | 17574.00 | 5.5684 | 318100 | 18801.50 | 5.9106 | 17736.50 | 5.5758 |
-| 315700 | 18645.50 | 5.9061 | 17580.50 | 5.5687 | 318200 | 18808.00 | 5.9107 | 17743.00 | 5.5761 |
-| 315800 | 18652.00 | 5.9063 | 17587.00 | 5.5690 | 318300 | 18814.50 | 5.9109 | 17749.50 | 5.5763 |
+| 304000 | 17431.50 | 5.7341 | 16373.00 | 5.3859 | 306500 | 17594.00 | 5.7403 | 16535.50 | 5.3949 |
+| 304100 | 17438.00 | 5.7343 | 16379.50 | 5.3862 | 306600 | 17600.50 | 5.7405 | 16542.00 | 5.3953 |
+| 304200 | 17444.50 | 5.7346 | 16386.00 | 5.3866 | 306700 | 17607.00 | 5.7408 | 16548.50 | 5.3957 |
+| 304300 | 17451.00 | 5.7348 | 16392.50 | 5.3870 | 306800 | 17613.50 | 5.7410 | 16555.00 | 5.3960 |
+| 304400 | 17457.50 | 5.7351 | 16399.00 | 5.3873 | 306900 | 17620.00 | 5.7413 | 16561.50 | 5.3964 |
+| 304500 | 17464.00 | 5.7353 | 16405.50 | 5.3877 |
+| 304600 | 17470.50 | 5.7356 | 16412.00 | 5.3881 | 307000 | 17626.50 | 5.7415 | 16568.00 | 5.3967 |
+| 304700 | 17477.00 | 5.7358 | 16418.50 | 5.3884 | 307100 | 17633.00 | 5.7418 | 16574.50 | 5.3971 |
+| 304800 | 17483.50 | 5.7361 | 16425.00 | 5.3888 | 307200 | 17639.50 | 5.7420 | 16581.00 | 5.3975 |
+| 304900 | 17490.00 | 5.7363 | 16431.50 | 5.3891 | 307300 | 17646.00 | 5.7423 | 16587.50 | 5.3978 |
+| 307400 | 17652.50 | 5.7425 | 16594.00 | 5.3982 |
+| 305000 | 17496.50 | 5.7366 | 16438.00 | 5.3895 | 307500 | 17659.00 | 5.7428 | 16600.50 | 5.3985 |
+| 305100 | 17503.00 | 5.7368 | 16444.50 | 5.3899 | 307600 | 17665.50 | 5.7430 | 16607.00 | 5.3989 |
+| 305200 | 17509.50 | 5.7371 | 16451.00 | 5.3902 | 307700 | 17672.00 | 5.7433 | 16613.50 | 5.3993 |
+| 305300 | 17516.00 | 5.7373 | 16457.50 | 5.3906 | 307800 | 17678.50 | 5.7435 | 16620.00 | 5.3996 |
+| 305400 | 17522.50 | 5.7376 | 16464.00 | 5.3910 | 307900 | 17685.00 | 5.7438 | 16626.50 | 5.4000 |
+| 305500 | 17529.00 | 5.7378 | 16470.50 | 5.3913 |
+| 305600 | 17535.50 | 5.7381 | 16477.00 | 5.3917 | 308000 | 17691.50 | 5.7440 | 16633.00 | 5.4003 |
+| 305700 | 17542.00 | 5.7383 | 16483.50 | 5.3921 | 308100 | 17698.00 | 5.7442 | 16639.50 | 5.4007 |
+| 305800 | 17548.50 | 5.7386 | 16490.00 | 5.3924 | 308200 | 17704.50 | 5.7445 | 16646.00 | 5.4010 |
+| 305900 | 17555.00 | 5.7388 | 16496.50 | 5.3928 | 308300 | 17711.00 | 5.7447 | 16652.50 | 5.4014 |
+| 308400 | 17717.50 | 5.7450 | 16659.00 | 5.4018 |
+| 306000 | 17561.50 | 5.7391 | 16503.00 | 5.3931 | 308500 | 17724.00 | 5.7452 | 16665.50 | 5.4021 |
+| 306100 | 17568.00 | 5.7393 | 16509.50 | 5.3935 | 308600 | 17730.50 | 5.7455 | 16672.00 | 5.4025 |
+| 306200 | 17574.50 | 5.7396 | 16516.00 | 5.3939 | 308700 | 17737.00 | 5.7457 | 16678.50 | 5.4028 |
+| 306300 | 17581.00 | 5.7398 | 16522.50 | 5.3942 | 308800 | 17743.50 | 5.7460 | 16685.00 | 5.4032 |
 
 183
 
-| 315900 | 18658.50 | 5.9065 | 17593.50 | 5.5693 | 318400 | 18821.00 | 5.9111 | 17756.00 | 5.5766 |
+| 306400 | 17587.50 | 5.7401 | 16529.00 | 5.3946 | 308900 | 17750.00 | 5.7462 | 16691.50 | 5.4035 |
 |---|---|---|---|---|---|---|---|---|---|
 
 184
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 318500 | 18827.50 | 5.9113 | 17762.50 | 5.5769 | 321000 | 18990.00 | 5.9159 | 17925.00 | 5.5841 |
-| 318600 | 18834.00 | 5.9115 | 17769.00 | 5.5772 | 321100 | 18996.50 | 5.9161 | 17931.50 | 5.5844 |
-| 318700 | 18840.50 | 5.9117 | 17775.50 | 5.5775 | 321200 | 19003.00 | 5.9163 | 17938.00 | 5.5847 |
-| 318800 | 18847.00 | 5.9119 | 17782.00 | 5.5778 | 321300 | 19009.50 | 5.9164 | 17944.50 | 5.5850 |
-| 318900 | 18853.50 | 5.9120 | 17788.50 | 5.5781 | 321400 | 19016.00 | 5.9166 | 17951.00 | 5.5853 |
-| 321500 | 19022.50 | 5.9168 | 17957.50 | 5.5855 |
-| 319000 | 18860.00 | 5.9122 | 17795.00 | 5.5784 | 321600 | 19029.00 | 5.9170 | 17964.00 | 5.5858 |
-| 319100 | 18866.50 | 5.9124 | 17801.50 | 5.5787 | 321700 | 19035.50 | 5.9172 | 17970.50 | 5.5861 |
-| 319200 | 18873.00 | 5.9126 | 17808.00 | 5.5789 | 321800 | 19042.00 | 5.9173 | 17977.00 | 5.5864 |
-| 319300 | 18879.50 | 5.9128 | 17814.50 | 5.5792 | 321900 | 19048.50 | 5.9175 | 17983.50 | 5.5867 |
-| 319400 | 18886.00 | 5.9130 | 17821.00 | 5.5795 |
-| 319500 | 18892.50 | 5.9131 | 17827.50 | 5.5798 | 322000 | 19055.00 | 5.9177 | 17990.00 | 5.5870 |
-| 319600 | 18899.00 | 5.9133 | 17834.00 | 5.5801 | 322100 | 19061.50 | 5.9179 | 17996.50 | 5.5872 |
-| 319700 | 18905.50 | 5.9135 | 17840.50 | 5.5804 | 322200 | 19068.00 | 5.9181 | 18003.00 | 5.5875 |
-| 319800 | 18912.00 | 5.9137 | 17847.00 | 5.5807 | 322300 | 19074.50 | 5.9182 | 18009.50 | 5.5878 |
-| 319900 | 18918.50 | 5.9139 | 17853.50 | 5.5810 | 322400 | 19081.00 | 5.9184 | 18016.00 | 5.5881 |
-| 322500 | 19087.50 | 5.9186 | 18022.50 | 5.5884 |
-| 320000 | 18925.00 | 5.9141 | 17860.00 | 5.5813 | 322600 | 19094.00 | 5.9188 | 18029.00 | 5.5887 |
-| 320100 | 18931.50 | 5.9142 | 17866.50 | 5.5815 | 322700 | 19100.50 | 5.9190 | 18035.50 | 5.5889 |
-| 320200 | 18938.00 | 5.9144 | 17873.00 | 5.5818 | 322800 | 19107.00 | 5.9191 | 18042.00 | 5.5892 |
-| 320300 | 18944.50 | 5.9146 | 17879.50 | 5.5821 | 322900 | 19113.50 | 5.9193 | 18048.50 | 5.5895 |
-| 320400 | 18951.00 | 5.9148 | 17886.00 | 5.5824 |
-| 320500 | 18957.50 | 5.9150 | 17892.50 | 5.5827 | 323000 | 19120.00 | 5.9195 | 18055.00 | 5.5898 |
-| 320600 | 18964.00 | 5.9152 | 17899.00 | 5.5830 | 323100 | 19126.50 | 5.9197 | 18061.50 | 5.5901 |
-| 320700 | 18970.50 | 5.9153 | 17905.50 | 5.5833 | 323200 | 19133.00 | 5.9199 | 18068.00 | 5.5903 |
-| 320800 | 18977.00 | 5.9155 | 17912.00 | 5.5835 | 323300 | 19139.50 | 5.9200 | 18074.50 | 5.5906 |
-| 320900 | 18983.50 | 5.9157 | 17918.50 | 5.5838 | 323400 | 19146.00 | 5.9202 | 18081.00 | 5.5909 |
+| 309000 | 17756.50 | 5.7464 | 16698.00 | 5.4039 | 311500 | 17919.00 | 5.7525 | 16860.50 | 5.4127 |
+| 309100 | 17763.00 | 5.7467 | 16704.50 | 5.4042 | 311600 | 17925.50 | 5.7527 | 16867.00 | 5.4130 |
+| 309200 | 17769.50 | 5.7469 | 16711.00 | 5.4046 | 311700 | 17932.00 | 5.7530 | 16873.50 | 5.4134 |
+| 309300 | 17776.00 | 5.7472 | 16717.50 | 5.4050 | 311800 | 17938.50 | 5.7532 | 16880.00 | 5.4137 |
+| 309400 | 17782.50 | 5.7474 | 16724.00 | 5.4053 | 311900 | 17945.00 | 5.7535 | 16886.50 | 5.4141 |
+| 309500 | 17789.00 | 5.7477 | 16730.50 | 5.4057 |
+| 309600 | 17795.50 | 5.7479 | 16737.00 | 5.4060 | 312000 | 17951.50 | 5.7537 | 16893.00 | 5.4144 |
+| 309700 | 17802.00 | 5.7481 | 16743.50 | 5.4064 | 312100 | 17958.00 | 5.7539 | 16899.50 | 5.4148 |
+| 309800 | 17808.50 | 5.7484 | 16750.00 | 5.4067 | 312200 | 17964.50 | 5.7542 | 16906.00 | 5.4151 |
+| 309900 | 17815.00 | 5.7486 | 16756.50 | 5.4071 | 312300 | 17971.00 | 5.7544 | 16912.50 | 5.4155 |
+| 312400 | 17977.50 | 5.7546 | 16919.00 | 5.4158 |
+| 310000 | 17821.50 | 5.7489 | 16763.00 | 5.4074 | 312500 | 17984.00 | 5.7549 | 16925.50 | 5.4162 |
+| 310100 | 17828.00 | 5.7491 | 16769.50 | 5.4078 | 312600 | 17990.50 | 5.7551 | 16932.00 | 5.4165 |
+| 310200 | 17834.50 | 5.7494 | 16776.00 | 5.4081 | 312700 | 17997.00 | 5.7554 | 16938.50 | 5.4169 |
+| 310300 | 17841.00 | 5.7496 | 16782.50 | 5.4085 | 312800 | 18003.50 | 5.7556 | 16945.00 | 5.4172 |
+| 310400 | 17847.50 | 5.7498 | 16789.00 | 5.4088 | 312900 | 18010.00 | 5.7558 | 16951.50 | 5.4176 |
+| 310500 | 17854.00 | 5.7501 | 16795.50 | 5.4092 |
+| 310600 | 17860.50 | 5.7503 | 16802.00 | 5.4095 | 313000 | 18016.50 | 5.7561 | 16958.00 | 5.4179 |
+| 310700 | 17867.00 | 5.7506 | 16808.50 | 5.4099 | 313100 | 18023.00 | 5.7563 | 16964.50 | 5.4182 |
+| 310800 | 17873.50 | 5.7508 | 16815.00 | 5.4102 | 313200 | 18029.50 | 5.7566 | 16971.00 | 5.4186 |
+| 310900 | 17880.00 | 5.7511 | 16821.50 | 5.4106 | 313300 | 18036.00 | 5.7568 | 16977.50 | 5.4189 |
+| 313400 | 18042.50 | 5.7570 | 16984.00 | 5.4193 |
+| 311000 | 17886.50 | 5.7513 | 16828.00 | 5.4109 | 313500 | 18049.00 | 5.7573 | 16990.50 | 5.4196 |
+| 311100 | 17893.00 | 5.7515 | 16834.50 | 5.4113 | 313600 | 18055.50 | 5.7575 | 16997.00 | 5.4200 |
+| 311200 | 17899.50 | 5.7518 | 16841.00 | 5.4116 | 313700 | 18062.00 | 5.7577 | 17003.50 | 5.4203 |
+| 311300 | 17906.00 | 5.7520 | 16847.50 | 5.4120 | 313800 | 18068.50 | 5.7580 | 17010.00 | 5.4207 |
+| 311400 | 17912.50 | 5.7523 | 16854.00 | 5.4123 | 313900 | 18075.00 | 5.7582 | 17016.50 | 5.4210 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 323500 | 19152.50 | 5.9204 | 18087.50 | 5.5912 | 326000 | 19315.00 | 5.9248 | 18250.00 | 5.5982 |
-| 323600 | 19159.00 | 5.9206 | 18094.00 | 5.5915 | 326100 | 19321.50 | 5.9250 | 18256.50 | 5.5984 |
-| 323700 | 19165.50 | 5.9208 | 18100.50 | 5.5918 | 326200 | 19328.00 | 5.9252 | 18263.00 | 5.5987 |
-| 323800 | 19172.00 | 5.9209 | 18107.00 | 5.5920 | 326300 | 19334.50 | 5.9254 | 18269.50 | 5.5990 |
-| 323900 | 19178.50 | 5.9211 | 18113.50 | 5.5923 | 326400 | 19341.00 | 5.9256 | 18276.00 | 5.5993 |
-| 326500 | 19347.50 | 5.9257 | 18282.50 | 5.5995 |
-| 324000 | 19185.00 | 5.9213 | 18120.00 | 5.5926 | 326600 | 19354.00 | 5.9259 | 18289.00 | 5.5998 |
-| 324100 | 19191.50 | 5.9215 | 18126.50 | 5.5929 | 326700 | 19360.50 | 5.9261 | 18295.50 | 5.6001 |
-| 324200 | 19198.00 | 5.9217 | 18133.00 | 5.5932 | 326800 | 19367.00 | 5.9263 | 18302.00 | 5.6004 |
-| 324300 | 19204.50 | 5.9218 | 18139.50 | 5.5934 | 326900 | 19373.50 | 5.9264 | 18308.50 | 5.6006 |
-| 324400 | 19211.00 | 5.9220 | 18146.00 | 5.5937 |
-| 324500 | 19217.50 | 5.9222 | 18152.50 | 5.5940 | 327000 | 19380.00 | 5.9266 | 18315.00 | 5.6009 |
-| 324600 | 19224.00 | 5.9224 | 18159.00 | 5.5943 | 327100 | 19386.50 | 5.9268 | 18321.50 | 5.6012 |
-| 324700 | 19230.50 | 5.9225 | 18165.50 | 5.5945 | 327200 | 19393.00 | 5.9270 | 18328.00 | 5.6015 |
-| 324800 | 19237.00 | 5.9227 | 18172.00 | 5.5948 | 327300 | 19399.50 | 5.9271 | 18334.50 | 5.6017 |
-| 324900 | 19243.50 | 5.9229 | 18178.50 | 5.5951 | 327400 | 19406.00 | 5.9273 | 18341.00 | 5.6020 |
-| 327500 | 19412.50 | 5.9275 | 18347.50 | 5.6023 |
-| 325000 | 19250.00 | 5.9231 | 18185.00 | 5.5954 | 327600 | 19419.00 | 5.9277 | 18354.00 | 5.6026 |
-| 325100 | 19256.50 | 5.9233 | 18191.50 | 5.5957 | 327700 | 19425.50 | 5.9278 | 18360.50 | 5.6028 |
-| 325200 | 19263.00 | 5.9234 | 18198.00 | 5.5959 | 327800 | 19432.00 | 5.9280 | 18367.00 | 5.6031 |
-| 325300 | 19269.50 | 5.9236 | 18204.50 | 5.5962 | 327900 | 19438.50 | 5.9282 | 18373.50 | 5.6034 |
-| 325400 | 19276.00 | 5.9238 | 18211.00 | 5.5965 |
-| 325500 | 19282.50 | 5.9240 | 18217.50 | 5.5968 | 328000 | 19445.00 | 5.9284 | 18380.00 | 5.6037 |
-| 325600 | 19289.00 | 5.9241 | 18224.00 | 5.5971 | 328100 | 19451.50 | 5.9285 | 18386.50 | 5.6039 |
-| 325700 | 19295.50 | 5.9243 | 18230.50 | 5.5973 | 328200 | 19458.00 | 5.9287 | 18393.00 | 5.6042 |
-| 325800 | 19302.00 | 5.9245 | 18237.00 | 5.5976 | 328300 | 19464.50 | 5.9289 | 18399.50 | 5.6045 |
+| 314000 | 18081.50 | 5.7584 | 17023.00 | 5.4213 | 316500 | 18244.00 | 5.7643 | 17185.50 | 5.4299 |
+| 314100 | 18088.00 | 5.7587 | 17029.50 | 5.4217 | 316600 | 18250.50 | 5.7645 | 17192.00 | 5.4302 |
+| 314200 | 18094.50 | 5.7589 | 17036.00 | 5.4220 | 316700 | 18257.00 | 5.7648 | 17198.50 | 5.4305 |
+| 314300 | 18101.00 | 5.7592 | 17042.50 | 5.4224 | 316800 | 18263.50 | 5.7650 | 17205.00 | 5.4309 |
+| 314400 | 18107.50 | 5.7594 | 17049.00 | 5.4227 | 316900 | 18270.00 | 5.7652 | 17211.50 | 5.4312 |
+| 314500 | 18114.00 | 5.7596 | 17055.50 | 5.4231 |
+| 314600 | 18120.50 | 5.7599 | 17062.00 | 5.4234 | 317000 | 18276.50 | 5.7655 | 17218.00 | 5.4316 |
+| 314700 | 18127.00 | 5.7601 | 17068.50 | 5.4237 | 317100 | 18283.00 | 5.7657 | 17224.50 | 5.4319 |
+| 314800 | 18133.50 | 5.7603 | 17075.00 | 5.4241 | 317200 | 18289.50 | 5.7659 | 17231.00 | 5.4322 |
+| 314900 | 18140.00 | 5.7606 | 17081.50 | 5.4244 | 317300 | 18296.00 | 5.7662 | 17237.50 | 5.4326 |
+| 317400 | 18302.50 | 5.7664 | 17244.00 | 5.4329 |
+| 315000 | 18146.50 | 5.7608 | 17088.00 | 5.4248 | 317500 | 18309.00 | 5.7666 | 17250.50 | 5.4332 |
+| 315100 | 18153.00 | 5.7610 | 17094.50 | 5.4251 | 317600 | 18315.50 | 5.7669 | 17257.00 | 5.4336 |
+| 315200 | 18159.50 | 5.7613 | 17101.00 | 5.4254 | 317700 | 18322.00 | 5.7671 | 17263.50 | 5.4339 |
+| 315300 | 18166.00 | 5.7615 | 17107.50 | 5.4258 | 317800 | 18328.50 | 5.7673 | 17270.00 | 5.4342 |
+| 315400 | 18172.50 | 5.7617 | 17114.00 | 5.4261 | 317900 | 18335.00 | 5.7675 | 17276.50 | 5.4346 |
+| 315500 | 18179.00 | 5.7620 | 17120.50 | 5.4265 |
+| 315600 | 18185.50 | 5.7622 | 17127.00 | 5.4268 | 318000 | 18341.50 | 5.7678 | 17283.00 | 5.4349 |
+| 315700 | 18192.00 | 5.7624 | 17133.50 | 5.4272 | 318100 | 18348.00 | 5.7680 | 17289.50 | 5.4352 |
+| 315800 | 18198.50 | 5.7627 | 17140.00 | 5.4275 | 318200 | 18354.50 | 5.7682 | 17296.00 | 5.4356 |
+| 315900 | 18205.00 | 5.7629 | 17146.50 | 5.4278 | 318300 | 18361.00 | 5.7685 | 17302.50 | 5.4359 |
+| 318400 | 18367.50 | 5.7687 | 17309.00 | 5.4362 |
+| 316000 | 18211.50 | 5.7631 | 17153.00 | 5.4282 | 318500 | 18374.00 | 5.7689 | 17315.50 | 5.4366 |
+| 316100 | 18218.00 | 5.7634 | 17159.50 | 5.4285 | 318600 | 18380.50 | 5.7692 | 17322.00 | 5.4369 |
+| 316200 | 18224.50 | 5.7636 | 17166.00 | 5.4288 | 318700 | 18387.00 | 5.7694 | 17328.50 | 5.4373 |
+| 316300 | 18231.00 | 5.7638 | 17172.50 | 5.4292 | 318800 | 18393.50 | 5.7696 | 17335.00 | 5.4376 |
 
 185
 
-| 325900 | 19308.50 | 5.9247 | 18243.50 | 5.5979 | 328400 | 19471.00 | 5.9290 | 18406.00 | 5.6048 |
+| 316400 | 18237.50 | 5.7641 | 17179.00 | 5.4295 | 318900 | 18400.00 | 5.7698 | 17341.50 | 5.4379 |
 |---|---|---|---|---|---|---|---|---|---|
 
 186
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 328500 | 19477.50 | 5.9292 | 18412.50 | 5.6050 | 331000 | 19640.00 | 5.9335 | 18575.00 | 5.6118 |
-| 328600 | 19484.00 | 5.9294 | 18419.00 | 5.6053 | 331100 | 19646.50 | 5.9337 | 18581.50 | 5.6121 |
-| 328700 | 19490.50 | 5.9296 | 18425.50 | 5.6056 | 331200 | 19653.00 | 5.9339 | 18588.00 | 5.6123 |
-| 328800 | 19497.00 | 5.9297 | 18432.00 | 5.6058 | 331300 | 19659.50 | 5.9340 | 18594.50 | 5.6126 |
-| 328900 | 19503.50 | 5.9299 | 18438.50 | 5.6061 | 331400 | 19666.00 | 5.9342 | 18601.00 | 5.6129 |
-| 331500 | 19672.50 | 5.9344 | 18607.50 | 5.6131 |
-| 329000 | 19510.00 | 5.9301 | 18445.00 | 5.6064 | 331600 | 19679.00 | 5.9346 | 18614.00 | 5.6134 |
-| 329100 | 19516.50 | 5.9303 | 18451.50 | 5.6067 | 331700 | 19685.50 | 5.9347 | 18620.50 | 5.6137 |
-| 329200 | 19523.00 | 5.9304 | 18458.00 | 5.6069 | 331800 | 19692.00 | 5.9349 | 18627.00 | 5.6139 |
-| 329300 | 19529.50 | 5.9306 | 18464.50 | 5.6072 | 331900 | 19698.50 | 5.9351 | 18633.50 | 5.6142 |
-| 329400 | 19536.00 | 5.9308 | 18471.00 | 5.6075 |
-| 329500 | 19542.50 | 5.9310 | 18477.50 | 5.6077 | 332000 | 19705.00 | 5.9352 | 18640.00 | 5.6145 |
-| 329600 | 19549.00 | 5.9311 | 18484.00 | 5.6080 | 332100 | 19711.50 | 5.9354 | 18646.50 | 5.6147 |
-| 329700 | 19555.50 | 5.9313 | 18490.50 | 5.6083 | 332200 | 19718.00 | 5.9356 | 18653.00 | 5.6150 |
-| 329800 | 19562.00 | 5.9315 | 18497.00 | 5.6086 | 332300 | 19724.50 | 5.9358 | 18659.50 | 5.6153 |
-| 329900 | 19568.50 | 5.9316 | 18503.50 | 5.6088 | 332400 | 19731.00 | 5.9359 | 18666.00 | 5.6155 |
-| 332500 | 19737.50 | 5.9361 | 18672.50 | 5.6158 |
-| 330000 | 19575.00 | 5.9318 | 18510.00 | 5.6091 | 332600 | 19744.00 | 5.9363 | 18679.00 | 5.6161 |
-| 330100 | 19581.50 | 5.9320 | 18516.50 | 5.6094 | 332700 | 19750.50 | 5.9364 | 18685.50 | 5.6163 |
-| 330200 | 19588.00 | 5.9322 | 18523.00 | 5.6096 | 332800 | 19757.00 | 5.9366 | 18692.00 | 5.6166 |
-| 330300 | 19594.50 | 5.9323 | 18529.50 | 5.6099 | 332900 | 19763.50 | 5.9368 | 18698.50 | 5.6169 |
-| 330400 | 19601.00 | 5.9325 | 18536.00 | 5.6102 |
-| 330500 | 19607.50 | 5.9327 | 18542.50 | 5.6104 | 333000 | 19770.00 | 5.9369 | 18705.00 | 5.6171 |
-| 330600 | 19614.00 | 5.9328 | 18549.00 | 5.6107 | 333100 | 19776.50 | 5.9371 | 18711.50 | 5.6174 |
-| 330700 | 19620.50 | 5.9330 | 18555.50 | 5.6110 | 333200 | 19783.00 | 5.9373 | 18718.00 | 5.6176 |
-| 330800 | 19627.00 | 5.9332 | 18562.00 | 5.6112 | 333300 | 19789.50 | 5.9374 | 18724.50 | 5.6179 |
-| 330900 | 19633.50 | 5.9334 | 18568.50 | 5.6115 | 333400 | 19796.00 | 5.9376 | 18731.00 | 5.6182 |
+| 319000 | 18406.50 | 5.7701 | 17348.00 | 5.4382 | 321500 | 18569.00 | 5.7757 | 17510.50 | 5.4465 |
+| 319100 | 18413.00 | 5.7703 | 17354.50 | 5.4386 | 321600 | 18575.50 | 5.7760 | 17517.00 | 5.4468 |
+| 319200 | 18419.50 | 5.7705 | 17361.00 | 5.4389 | 321700 | 18582.00 | 5.7762 | 17523.50 | 5.4472 |
+| 319300 | 18426.00 | 5.7708 | 17367.50 | 5.4392 | 321800 | 18588.50 | 5.7764 | 17530.00 | 5.4475 |
+| 319400 | 18432.50 | 5.7710 | 17374.00 | 5.4396 | 321900 | 18595.00 | 5.7766 | 17536.50 | 5.4478 |
+| 319500 | 18439.00 | 5.7712 | 17380.50 | 5.4399 |
+| 319600 | 18445.50 | 5.7714 | 17387.00 | 5.4402 | 322000 | 18601.50 | 5.7769 | 17543.00 | 5.4481 |
+| 319700 | 18452.00 | 5.7717 | 17393.50 | 5.4406 | 322100 | 18608.00 | 5.7771 | 17549.50 | 5.4485 |
+| 319800 | 18458.50 | 5.7719 | 17400.00 | 5.4409 | 322200 | 18614.50 | 5.7773 | 17556.00 | 5.4488 |
+| 319900 | 18465.00 | 5.7721 | 17406.50 | 5.4412 | 322300 | 18621.00 | 5.7775 | 17562.50 | 5.4491 |
+| 322400 | 18627.50 | 5.7778 | 17569.00 | 5.4494 |
+| 320000 | 18471.50 | 5.7723 | 17413.00 | 5.4416 | 322500 | 18634.00 | 5.7780 | 17575.50 | 5.4498 |
+| 320100 | 18478.00 | 5.7726 | 17419.50 | 5.4419 | 322600 | 18640.50 | 5.7782 | 17582.00 | 5.4501 |
+| 320200 | 18484.50 | 5.7728 | 17426.00 | 5.4422 | 322700 | 18647.00 | 5.7784 | 17588.50 | 5.4504 |
+| 320300 | 18491.00 | 5.7730 | 17432.50 | 5.4426 | 322800 | 18653.50 | 5.7787 | 17595.00 | 5.4507 |
+| 320400 | 18497.50 | 5.7733 | 17439.00 | 5.4429 | 322900 | 18660.00 | 5.7789 | 17601.50 | 5.4511 |
+| 320500 | 18504.00 | 5.7735 | 17445.50 | 5.4432 |
+| 320600 | 18510.50 | 5.7737 | 17452.00 | 5.4435 | 323000 | 18666.50 | 5.7791 | 17608.00 | 5.4514 |
+| 320700 | 18517.00 | 5.7739 | 17458.50 | 5.4439 | 323100 | 18673.00 | 5.7793 | 17614.50 | 5.4517 |
+| 320800 | 18523.50 | 5.7742 | 17465.00 | 5.4442 | 323200 | 18679.50 | 5.7796 | 17621.00 | 5.4520 |
+| 320900 | 18530.00 | 5.7744 | 17471.50 | 5.4445 | 323300 | 18686.00 | 5.7798 | 17627.50 | 5.4524 |
+| 323400 | 18692.50 | 5.7800 | 17634.00 | 5.4527 |
+| 321000 | 18536.50 | 5.7746 | 17478.00 | 5.4449 | 323500 | 18699.00 | 5.7802 | 17640.50 | 5.4530 |
+| 321100 | 18543.00 | 5.7748 | 17484.50 | 5.4452 | 323600 | 18705.50 | 5.7804 | 17647.00 | 5.4533 |
+| 321200 | 18549.50 | 5.7751 | 17491.00 | 5.4455 | 323700 | 18712.00 | 5.7807 | 17653.50 | 5.4537 |
+| 321300 | 18556.00 | 5.7753 | 17497.50 | 5.4459 | 323800 | 18718.50 | 5.7809 | 17660.00 | 5.4540 |
+| 321400 | 18562.50 | 5.7755 | 17504.00 | 5.4462 | 323900 | 18725.00 | 5.7811 | 17666.50 | 5.4543 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 333500 | 19802.50 | 5.9378 | 18737.50 | 5.6184 | 336000 | 19965.00 | 5.9420 | 18900.00 | 5.6250 |
-| 333600 | 19809.00 | 5.9379 | 18744.00 | 5.6187 | 336100 | 19971.50 | 5.9421 | 18906.50 | 5.6253 |
-| 333700 | 19815.50 | 5.9381 | 18750.50 | 5.6190 | 336200 | 19978.00 | 5.9423 | 18913.00 | 5.6255 |
-| 333800 | 19822.00 | 5.9383 | 18757.00 | 5.6192 | 336300 | 19984.50 | 5.9425 | 18919.50 | 5.6258 |
-| 333900 | 19828.50 | 5.9385 | 18763.50 | 5.6195 | 336400 | 19991.00 | 5.9426 | 18926.00 | 5.6260 |
-| 336500 | 19997.50 | 5.9428 | 18932.50 | 5.6263 |
-| 334000 | 19835.00 | 5.9386 | 18770.00 | 5.6198 | 336600 | 20004.00 | 5.9430 | 18939.00 | 5.6266 |
-| 334100 | 19841.50 | 5.9388 | 18776.50 | 5.6200 | 336700 | 20010.50 | 5.9431 | 18945.50 | 5.6268 |
-| 334200 | 19848.00 | 5.9390 | 18783.00 | 5.6203 | 336800 | 20017.00 | 5.9433 | 18952.00 | 5.6271 |
-| 334300 | 19854.50 | 5.9391 | 18789.50 | 5.6206 | 336900 | 20023.50 | 5.9435 | 18958.50 | 5.6273 |
-| 334400 | 19861.00 | 5.9393 | 18796.00 | 5.6208 |
-| 334500 | 19867.50 | 5.9395 | 18802.50 | 5.6211 | 337000 | 20030.00 | 5.9436 | 18965.00 | 5.6276 |
-| 334600 | 19874.00 | 5.9396 | 18809.00 | 5.6213 | 337100 | 20036.50 | 5.9438 | 18971.50 | 5.6279 |
-| 334700 | 19880.50 | 5.9398 | 18815.50 | 5.6216 | 337200 | 20043.00 | 5.9440 | 18978.00 | 5.6281 |
-| 334800 | 19887.00 | 5.9400 | 18822.00 | 5.6219 | 337300 | 20049.50 | 5.9441 | 18984.50 | 5.6284 |
-| 334900 | 19893.50 | 5.9401 | 18828.50 | 5.6221 | 337400 | 20056.00 | 5.9443 | 18991.00 | 5.6286 |
-| 337500 | 20062.50 | 5.9444 | 18997.50 | 5.6289 |
-| 335000 | 19900.00 | 5.9403 | 18835.00 | 5.6224 | 337600 | 20069.00 | 5.9446 | 19004.00 | 5.6291 |
-| 335100 | 19906.50 | 5.9405 | 18841.50 | 5.6226 | 337700 | 20075.50 | 5.9448 | 19010.50 | 5.6294 |
-| 335200 | 19913.00 | 5.9406 | 18848.00 | 5.6229 | 337800 | 20082.00 | 5.9449 | 19017.00 | 5.6297 |
-| 335300 | 19919.50 | 5.9408 | 18854.50 | 5.6232 | 337900 | 20088.50 | 5.9451 | 19023.50 | 5.6299 |
-| 335400 | 19926.00 | 5.9410 | 18861.00 | 5.6234 |
-| 335500 | 19932.50 | 5.9411 | 18867.50 | 5.6237 | 338000 | 20095.00 | 5.9453 | 19030.00 | 5.6302 |
-| 335600 | 19939.00 | 5.9413 | 18874.00 | 5.6240 | 338100 | 20101.50 | 5.9454 | 19036.50 | 5.6304 |
-| 335700 | 19945.50 | 5.9415 | 18880.50 | 5.6242 | 338200 | 20108.00 | 5.9456 | 19043.00 | 5.6307 |
-| 335800 | 19952.00 | 5.9416 | 18887.00 | 5.6245 | 338300 | 20114.50 | 5.9458 | 19049.50 | 5.6309 |
+| 324000 | 18731.50 | 5.7813 | 17673.00 | 5.4546 | 326500 | 18894.00 | 5.7868 | 17835.50 | 5.4626 |
+| 324100 | 18738.00 | 5.7816 | 17679.50 | 5.4550 | 326600 | 18900.50 | 5.7871 | 17842.00 | 5.4630 |
+| 324200 | 18744.50 | 5.7818 | 17686.00 | 5.4553 | 326700 | 18907.00 | 5.7873 | 17848.50 | 5.4633 |
+| 324300 | 18751.00 | 5.7820 | 17692.50 | 5.4556 | 326800 | 18913.50 | 5.7875 | 17855.00 | 5.4636 |
+| 324400 | 18757.50 | 5.7822 | 17699.00 | 5.4559 | 326900 | 18920.00 | 5.7877 | 17861.50 | 5.4639 |
+| 324500 | 18764.00 | 5.7824 | 17705.50 | 5.4562 |
+| 324600 | 18770.50 | 5.7827 | 17712.00 | 5.4566 | 327000 | 18926.50 | 5.7879 | 17868.00 | 5.4642 |
+| 324700 | 18777.00 | 5.7829 | 17718.50 | 5.4569 | 327100 | 18933.00 | 5.7881 | 17874.50 | 5.4645 |
+| 324800 | 18783.50 | 5.7831 | 17725.00 | 5.4572 | 327200 | 18939.50 | 5.7884 | 17881.00 | 5.4649 |
+| 324900 | 18790.00 | 5.7833 | 17731.50 | 5.4575 | 327300 | 18946.00 | 5.7886 | 17887.50 | 5.4652 |
+| 327400 | 18952.50 | 5.7888 | 17894.00 | 5.4655 |
+| 325000 | 18796.50 | 5.7835 | 17738.00 | 5.4579 | 327500 | 18959.00 | 5.7890 | 17900.50 | 5.4658 |
+| 325100 | 18803.00 | 5.7838 | 17744.50 | 5.4582 | 327600 | 18965.50 | 5.7892 | 17907.00 | 5.4661 |
+| 325200 | 18809.50 | 5.7840 | 17751.00 | 5.4585 | 327700 | 18972.00 | 5.7894 | 17913.50 | 5.4664 |
+| 325300 | 18816.00 | 5.7842 | 17757.50 | 5.4588 | 327800 | 18978.50 | 5.7897 | 17920.00 | 5.4668 |
+| 325400 | 18822.50 | 5.7844 | 17764.00 | 5.4591 | 327900 | 18985.00 | 5.7899 | 17926.50 | 5.4671 |
+| 325500 | 18829.00 | 5.7846 | 17770.50 | 5.4595 |
+| 325600 | 18835.50 | 5.7849 | 17777.00 | 5.4598 | 328000 | 18991.50 | 5.7901 | 17933.00 | 5.4674 |
+| 325700 | 18842.00 | 5.7851 | 17783.50 | 5.4601 | 328100 | 18998.00 | 5.7903 | 17939.50 | 5.4677 |
+| 325800 | 18848.50 | 5.7853 | 17790.00 | 5.4604 | 328200 | 19004.50 | 5.7905 | 17946.00 | 5.4680 |
+| 325900 | 18855.00 | 5.7855 | 17796.50 | 5.4607 | 328300 | 19011.00 | 5.7907 | 17952.50 | 5.4683 |
+| 328400 | 19017.50 | 5.7910 | 17959.00 | 5.4686 |
+| 326000 | 18861.50 | 5.7857 | 17803.00 | 5.4610 | 328500 | 19024.00 | 5.7912 | 17965.50 | 5.4690 |
+| 326100 | 18868.00 | 5.7860 | 17809.50 | 5.4614 | 328600 | 19030.50 | 5.7914 | 17972.00 | 5.4693 |
+| 326200 | 18874.50 | 5.7862 | 17816.00 | 5.4617 | 328700 | 19037.00 | 5.7916 | 17978.50 | 5.4696 |
+| 326300 | 18881.00 | 5.7864 | 17822.50 | 5.4620 | 328800 | 19043.50 | 5.7918 | 17985.00 | 5.4699 |
 
 187
 
-| 335900 | 19958.50 | 5.9418 | 18893.50 | 5.6247 | 338400 | 20121.00 | 5.9459 | 19056.00 | 5.6312 |
+| 326400 | 18887.50 | 5.7866 | 17829.00 | 5.4623 | 328900 | 19050.00 | 5.7920 | 17991.50 | 5.4702 |
 |---|---|---|---|---|---|---|---|---|---|
 
 188
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 338500 | 20127.50 | 5.9461 | 19062.50 | 5.6315 | 341000 | 20290.00 | 5.9501 | 19225.00 | 5.6378 |
-| 338600 | 20134.00 | 5.9462 | 19069.00 | 5.6317 | 341100 | 20296.50 | 5.9503 | 19231.50 | 5.6381 |
-| 338700 | 20140.50 | 5.9464 | 19075.50 | 5.6320 | 341200 | 20303.00 | 5.9505 | 19238.00 | 5.6383 |
-| 338800 | 20147.00 | 5.9466 | 19082.00 | 5.6322 | 341300 | 20309.50 | 5.9506 | 19244.50 | 5.6386 |
-| 338900 | 20153.50 | 5.9467 | 19088.50 | 5.6325 | 341400 | 20316.00 | 5.9508 | 19251.00 | 5.6388 |
-| 341500 | 20322.50 | 5.9510 | 19257.50 | 5.6391 |
-| 339000 | 20160.00 | 5.9469 | 19095.00 | 5.6327 | 341600 | 20329.00 | 5.9511 | 19264.00 | 5.6393 |
-| 339100 | 20166.50 | 5.9471 | 19101.50 | 5.6330 | 341700 | 20335.50 | 5.9513 | 19270.50 | 5.6396 |
-| 339200 | 20173.00 | 5.9472 | 19108.00 | 5.6333 | 341800 | 20342.00 | 5.9514 | 19277.00 | 5.6398 |
-| 339300 | 20179.50 | 5.9474 | 19114.50 | 5.6335 | 341900 | 20348.50 | 5.9516 | 19283.50 | 5.6401 |
-| 339400 | 20186.00 | 5.9476 | 19121.00 | 5.6338 |
-| 339500 | 20192.50 | 5.9477 | 19127.50 | 5.6340 | 342000 | 20355.00 | 5.9518 | 19290.00 | 5.6404 |
-| 339600 | 20199.00 | 5.9479 | 19134.00 | 5.6343 | 342100 | 20361.50 | 5.9519 | 19296.50 | 5.6406 |
-| 339700 | 20205.50 | 5.9480 | 19140.50 | 5.6345 | 342200 | 20368.00 | 5.9521 | 19303.00 | 5.6409 |
-| 339800 | 20212.00 | 5.9482 | 19147.00 | 5.6348 | 342300 | 20374.50 | 5.9522 | 19309.50 | 5.6411 |
-| 339900 | 20218.50 | 5.9484 | 19153.50 | 5.6350 | 342400 | 20381.00 | 5.9524 | 19316.00 | 5.6414 |
-| 342500 | 20387.50 | 5.9526 | 19322.50 | 5.6416 |
-| 340000 | 20225.00 | 5.9485 | 19160.00 | 5.6353 | 342600 | 20394.00 | 5.9527 | 19329.00 | 5.6419 |
-| 340100 | 20231.50 | 5.9487 | 19166.50 | 5.6355 | 342700 | 20400.50 | 5.9529 | 19335.50 | 5.6421 |
-| 340200 | 20238.00 | 5.9489 | 19173.00 | 5.6358 | 342800 | 20407.00 | 5.9530 | 19342.00 | 5.6424 |
-| 340300 | 20244.50 | 5.9490 | 19179.50 | 5.6361 | 342900 | 20413.50 | 5.9532 | 19348.50 | 5.6426 |
-| 340400 | 20251.00 | 5.9492 | 19186.00 | 5.6363 |
-| 340500 | 20257.50 | 5.9493 | 19192.50 | 5.6366 | 343000 | 20420.00 | 5.9534 | 19355.00 | 5.6429 |
-| 340600 | 20264.00 | 5.9495 | 19199.00 | 5.6368 | 343100 | 20426.50 | 5.9535 | 19361.50 | 5.6431 |
-| 340700 | 20270.50 | 5.9497 | 19205.50 | 5.6371 | 343200 | 20433.00 | 5.9537 | 19368.00 | 5.6434 |
-| 340800 | 20277.00 | 5.9498 | 19212.00 | 5.6373 | 343300 | 20439.50 | 5.9538 | 19374.50 | 5.6436 |
-| 340900 | 20283.50 | 5.9500 | 19218.50 | 5.6376 | 343400 | 20446.00 | 5.9540 | 19381.00 | 5.6439 |
+| 329000 | 19056.50 | 5.7923 | 17998.00 | 5.4705 | 331500 | 19219.00 | 5.7976 | 18160.50 | 5.4783 |
+| 329100 | 19063.00 | 5.7925 | 18004.50 | 5.4708 | 331600 | 19225.50 | 5.7978 | 18167.00 | 5.4786 |
+| 329200 | 19069.50 | 5.7927 | 18011.00 | 5.4711 | 331700 | 19232.00 | 5.7980 | 18173.50 | 5.4789 |
+| 329300 | 19076.00 | 5.7929 | 18017.50 | 5.4715 | 331800 | 19238.50 | 5.7982 | 18180.00 | 5.4792 |
+| 329400 | 19082.50 | 5.7931 | 18024.00 | 5.4718 | 331900 | 19245.00 | 5.7984 | 18186.50 | 5.4795 |
+| 329500 | 19089.00 | 5.7933 | 18030.50 | 5.4721 |
+| 329600 | 19095.50 | 5.7935 | 18037.00 | 5.4724 | 332000 | 19251.50 | 5.7986 | 18193.00 | 5.4798 |
+| 329700 | 19102.00 | 5.7938 | 18043.50 | 5.4727 | 332100 | 19258.00 | 5.7989 | 18199.50 | 5.4801 |
+| 329800 | 19108.50 | 5.7940 | 18050.00 | 5.4730 | 332200 | 19264.50 | 5.7991 | 18206.00 | 5.4804 |
+| 329900 | 19115.00 | 5.7942 | 18056.50 | 5.4733 | 332300 | 19271.00 | 5.7993 | 18212.50 | 5.4807 |
+| 332400 | 19277.50 | 5.7995 | 18219.00 | 5.4811 |
+| 330000 | 19121.50 | 5.7944 | 18063.00 | 5.4736 | 332500 | 19284.00 | 5.7997 | 18225.50 | 5.4814 |
+| 330100 | 19128.00 | 5.7946 | 18069.50 | 5.4740 | 332600 | 19290.50 | 5.7999 | 18232.00 | 5.4817 |
+| 330200 | 19134.50 | 5.7948 | 18076.00 | 5.4743 | 332700 | 19297.00 | 5.8001 | 18238.50 | 5.4820 |
+| 330300 | 19141.00 | 5.7950 | 18082.50 | 5.4746 | 332800 | 19303.50 | 5.8003 | 18245.00 | 5.4823 |
+| 330400 | 19147.50 | 5.7953 | 18089.00 | 5.4749 | 332900 | 19310.00 | 5.8005 | 18251.50 | 5.4826 |
+| 330500 | 19154.00 | 5.7955 | 18095.50 | 5.4752 |
+| 330600 | 19160.50 | 5.7957 | 18102.00 | 5.4755 | 333000 | 19316.50 | 5.8008 | 18258.00 | 5.4829 |
+| 330700 | 19167.00 | 5.7959 | 18108.50 | 5.4758 | 333100 | 19323.00 | 5.8010 | 18264.50 | 5.4832 |
+| 330800 | 19173.50 | 5.7961 | 18115.00 | 5.4761 | 333200 | 19329.50 | 5.8012 | 18271.00 | 5.4835 |
+| 330900 | 19180.00 | 5.7963 | 18121.50 | 5.4764 | 333300 | 19336.00 | 5.8014 | 18277.50 | 5.4838 |
+| 333400 | 19342.50 | 5.8016 | 18284.00 | 5.4841 |
+| 331000 | 19186.50 | 5.7965 | 18128.00 | 5.4767 | 333500 | 19349.00 | 5.8018 | 18290.50 | 5.4844 |
+| 331100 | 19193.00 | 5.7967 | 18134.50 | 5.4771 | 333600 | 19355.50 | 5.8020 | 18297.00 | 5.4847 |
+| 331200 | 19199.50 | 5.7970 | 18141.00 | 5.4774 | 333700 | 19362.00 | 5.8022 | 18303.50 | 5.4850 |
+| 331300 | 19206.00 | 5.7972 | 18147.50 | 5.4777 | 333800 | 19368.50 | 5.8024 | 18310.00 | 5.4853 |
+| 331400 | 19212.50 | 5.7974 | 18154.00 | 5.4780 | 333900 | 19375.00 | 5.8026 | 18316.50 | 5.4856 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 343500 | 20452.50 | 5.9541 | 19387.50 | 5.6441 | 346000 | 20615.00 | 5.9581 | 19550.00 | 5.6503 |
-| 343600 | 20459.00 | 5.9543 | 19394.00 | 5.6444 | 346100 | 20621.50 | 5.9582 | 19556.50 | 5.6505 |
-| 343700 | 20465.50 | 5.9545 | 19400.50 | 5.6446 | 346200 | 20628.00 | 5.9584 | 19563.00 | 5.6508 |
-| 343800 | 20472.00 | 5.9546 | 19407.00 | 5.6449 | 346300 | 20634.50 | 5.9586 | 19569.50 | 5.6510 |
-| 343900 | 20478.50 | 5.9548 | 19413.50 | 5.6451 | 346400 | 20641.00 | 5.9587 | 19576.00 | 5.6513 |
-| 346500 | 20647.50 | 5.9589 | 19582.50 | 5.6515 |
-| 344000 | 20485.00 | 5.9549 | 19420.00 | 5.6453 | 346600 | 20654.00 | 5.9590 | 19589.00 | 5.6518 |
-| 344100 | 20491.50 | 5.9551 | 19426.50 | 5.6456 | 346700 | 20660.50 | 5.9592 | 19595.50 | 5.6520 |
-| 344200 | 20498.00 | 5.9553 | 19433.00 | 5.6458 | 346800 | 20667.00 | 5.9593 | 19602.00 | 5.6522 |
-| 344300 | 20504.50 | 5.9554 | 19439.50 | 5.6461 | 346900 | 20673.50 | 5.9595 | 19608.50 | 5.6525 |
-| 344400 | 20511.00 | 5.9556 | 19446.00 | 5.6463 |
-| 344500 | 20517.50 | 5.9557 | 19452.50 | 5.6466 | 347000 | 20680.00 | 5.9597 | 19615.00 | 5.6527 |
-| 344600 | 20524.00 | 5.9559 | 19459.00 | 5.6468 | 347100 | 20686.50 | 5.9598 | 19621.50 | 5.6530 |
-| 344700 | 20530.50 | 5.9560 | 19465.50 | 5.6471 | 347200 | 20693.00 | 5.9600 | 19628.00 | 5.6532 |
-| 344800 | 20537.00 | 5.9562 | 19472.00 | 5.6473 | 347300 | 20699.50 | 5.9601 | 19634.50 | 5.6535 |
-| 344900 | 20543.50 | 5.9564 | 19478.50 | 5.6476 | 347400 | 20706.00 | 5.9603 | 19641.00 | 5.6537 |
-| 347500 | 20712.50 | 5.9604 | 19647.50 | 5.6540 |
-| 345000 | 20550.00 | 5.9565 | 19485.00 | 5.6478 | 347600 | 20719.00 | 5.9606 | 19654.00 | 5.6542 |
-| 345100 | 20556.50 | 5.9567 | 19491.50 | 5.6481 | 347700 | 20725.50 | 5.9607 | 19660.50 | 5.6544 |
-| 345200 | 20563.00 | 5.9568 | 19498.00 | 5.6483 | 347800 | 20732.00 | 5.9609 | 19667.00 | 5.6547 |
-| 345300 | 20569.50 | 5.9570 | 19504.50 | 5.6486 | 347900 | 20738.50 | 5.9611 | 19673.50 | 5.6549 |
-| 345400 | 20576.00 | 5.9572 | 19511.00 | 5.6488 |
-| 345500 | 20582.50 | 5.9573 | 19517.50 | 5.6491 | 348000 | 20745.00 | 5.9612 | 19680.00 | 5.6552 |
-| 345600 | 20589.00 | 5.9575 | 19524.00 | 5.6493 | 348100 | 20751.50 | 5.9614 | 19686.50 | 5.6554 |
-| 345700 | 20595.50 | 5.9576 | 19530.50 | 5.6496 | 348200 | 20758.00 | 5.9615 | 19693.00 | 5.6557 |
-| 345800 | 20602.00 | 5.9578 | 19537.00 | 5.6498 | 348300 | 20764.50 | 5.9617 | 19699.50 | 5.6559 |
+| 334000 | 19381.50 | 5.8028 | 18323.00 | 5.4859 | 336500 | 19544.00 | 5.8080 | 18485.50 | 5.4935 |
+| 334100 | 19388.00 | 5.8031 | 18329.50 | 5.4862 | 336600 | 19550.50 | 5.8082 | 18492.00 | 5.4938 |
+| 334200 | 19394.50 | 5.8033 | 18336.00 | 5.4865 | 336700 | 19557.00 | 5.8084 | 18498.50 | 5.4941 |
+| 334300 | 19401.00 | 5.8035 | 18342.50 | 5.4868 | 336800 | 19563.50 | 5.8086 | 18505.00 | 5.4944 |
+| 334400 | 19407.50 | 5.8037 | 18349.00 | 5.4871 | 336900 | 19570.00 | 5.8089 | 18511.50 | 5.4947 |
+| 334500 | 19414.00 | 5.8039 | 18355.50 | 5.4874 |
+| 334600 | 19420.50 | 5.8041 | 18362.00 | 5.4878 | 337000 | 19576.50 | 5.8091 | 18518.00 | 5.4950 |
+| 334700 | 19427.00 | 5.8043 | 18368.50 | 5.4881 | 337100 | 19583.00 | 5.8093 | 18524.50 | 5.4953 |
+| 334800 | 19433.50 | 5.8045 | 18375.00 | 5.4884 | 337200 | 19589.50 | 5.8095 | 18531.00 | 5.4956 |
+| 334900 | 19440.00 | 5.8047 | 18381.50 | 5.4887 | 337300 | 19596.00 | 5.8097 | 18537.50 | 5.4959 |
+| 337400 | 19602.50 | 5.8099 | 18544.00 | 5.4962 |
+| 335000 | 19446.50 | 5.8049 | 18388.00 | 5.4890 | 337500 | 19609.00 | 5.8101 | 18550.50 | 5.4964 |
+| 335100 | 19453.00 | 5.8051 | 18394.50 | 5.4893 | 337600 | 19615.50 | 5.8103 | 18557.00 | 5.4967 |
+| 335200 | 19459.50 | 5.8053 | 18401.00 | 5.4896 | 337700 | 19622.00 | 5.8105 | 18563.50 | 5.4970 |
+| 335300 | 19466.00 | 5.8056 | 18407.50 | 5.4899 | 337800 | 19628.50 | 5.8107 | 18570.00 | 5.4973 |
+| 335400 | 19472.50 | 5.8058 | 18414.00 | 5.4902 | 337900 | 19635.00 | 5.8109 | 18576.50 | 5.4976 |
+| 335500 | 19479.00 | 5.8060 | 18420.50 | 5.4905 |
+| 335600 | 19485.50 | 5.8062 | 18427.00 | 5.4908 | 338000 | 19641.50 | 5.8111 | 18583.00 | 5.4979 |
+| 335700 | 19492.00 | 5.8064 | 18433.50 | 5.4911 | 338100 | 19648.00 | 5.8113 | 18589.50 | 5.4982 |
+| 335800 | 19498.50 | 5.8066 | 18440.00 | 5.4914 | 338200 | 19654.50 | 5.8115 | 18596.00 | 5.4985 |
+| 335900 | 19505.00 | 5.8068 | 18446.50 | 5.4917 | 338300 | 19661.00 | 5.8117 | 18602.50 | 5.4988 |
+| 338400 | 19667.50 | 5.8119 | 18609.00 | 5.4991 |
+| 336000 | 19511.50 | 5.8070 | 18453.00 | 5.4920 | 338500 | 19674.00 | 5.8121 | 18615.50 | 5.4994 |
+| 336100 | 19518.00 | 5.8072 | 18459.50 | 5.4923 | 338600 | 19680.50 | 5.8123 | 18622.00 | 5.4997 |
+| 336200 | 19524.50 | 5.8074 | 18466.00 | 5.4926 | 338700 | 19687.00 | 5.8125 | 18628.50 | 5.5000 |
+| 336300 | 19531.00 | 5.8076 | 18472.50 | 5.4929 | 338800 | 19693.50 | 5.8127 | 18635.00 | 5.5003 |
 
 189
 
-| 345900 | 20608.50 | 5.9579 | 19543.50 | 5.6500 | 348400 | 20771.00 | 5.9618 | 19706.00 | 5.6561 |
+| 336400 | 19537.50 | 5.8078 | 18479.00 | 5.4932 | 338900 | 19700.00 | 5.8129 | 18641.50 | 5.5006 |
 |---|---|---|---|---|---|---|---|---|---|
 
 190
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 348500 | 20777.50 | 5.9620 | 19712.50 | 5.6564 | 351000 | 20940.00 | 5.9658 | 19875.00 | 5.6624 |
-| 348600 | 20784.00 | 5.9621 | 19719.00 | 5.6566 | 351100 | 20946.50 | 5.9660 | 19881.50 | 5.6626 |
-| 348700 | 20790.50 | 5.9623 | 19725.50 | 5.6569 | 351200 | 20953.00 | 5.9661 | 19888.00 | 5.6629 |
-| 348800 | 20797.00 | 5.9624 | 19732.00 | 5.6571 | 351300 | 20959.50 | 5.9663 | 19894.50 | 5.6631 |
-| 348900 | 20803.50 | 5.9626 | 19738.50 | 5.6574 | 351400 | 20966.00 | 5.9664 | 19901.00 | 5.6633 |
-| 351500 | 20972.50 | 5.9666 | 19907.50 | 5.6636 |
-| 349000 | 20810.00 | 5.9628 | 19745.00 | 5.6576 | 351600 | 20979.00 | 5.9667 | 19914.00 | 5.6638 |
-| 349100 | 20816.50 | 5.9629 | 19751.50 | 5.6578 | 351700 | 20985.50 | 5.9669 | 19920.50 | 5.6641 |
-| 349200 | 20823.00 | 5.9631 | 19758.00 | 5.6581 | 351800 | 20992.00 | 5.9670 | 19927.00 | 5.6643 |
-| 349300 | 20829.50 | 5.9632 | 19764.50 | 5.6583 | 351900 | 20998.50 | 5.9672 | 19933.50 | 5.6645 |
-| 349400 | 20836.00 | 5.9634 | 19771.00 | 5.6586 |
-| 349500 | 20842.50 | 5.9635 | 19777.50 | 5.6588 | 352000 | 21005.00 | 5.9673 | 19940.00 | 5.6648 |
-| 349600 | 20849.00 | 5.9637 | 19784.00 | 5.6590 | 352100 | 21011.50 | 5.9675 | 19946.50 | 5.6650 |
-| 349700 | 20855.50 | 5.9638 | 19790.50 | 5.6593 | 352200 | 21018.00 | 5.9676 | 19953.00 | 5.6652 |
-| 349800 | 20862.00 | 5.9640 | 19797.00 | 5.6595 | 352300 | 21024.50 | 5.9678 | 19959.50 | 5.6655 |
-| 349900 | 20868.50 | 5.9641 | 19803.50 | 5.6598 | 352400 | 21031.00 | 5.9679 | 19966.00 | 5.6657 |
-| 352500 | 21037.50 | 5.9681 | 19972.50 | 5.6660 |
-| 350000 | 20875.00 | 5.9643 | 19810.00 | 5.6600 | 352600 | 21044.00 | 5.9682 | 19979.00 | 5.6662 |
-| 350100 | 20881.50 | 5.9644 | 19816.50 | 5.6602 | 352700 | 21050.50 | 5.9684 | 19985.50 | 5.6664 |
-| 350200 | 20888.00 | 5.9646 | 19823.00 | 5.6605 | 352800 | 21057.00 | 5.9685 | 19992.00 | 5.6667 |
-| 350300 | 20894.50 | 5.9647 | 19829.50 | 5.6607 | 352900 | 21063.50 | 5.9687 | 19998.50 | 5.6669 |
-| 350400 | 20901.00 | 5.9649 | 19836.00 | 5.6610 |
-| 350500 | 20907.50 | 5.9650 | 19842.50 | 5.6612 | 353000 | 21070.00 | 5.9688 | 20005.00 | 5.6671 |
-| 350600 | 20914.00 | 5.9652 | 19849.00 | 5.6614 | 353100 | 21076.50 | 5.9690 | 20011.50 | 5.6674 |
-| 350700 | 20920.50 | 5.9654 | 19855.50 | 5.6617 | 353200 | 21083.00 | 5.9691 | 20018.00 | 5.6676 |
-| 350800 | 20927.00 | 5.9655 | 19862.00 | 5.6619 | 353300 | 21089.50 | 5.9693 | 20024.50 | 5.6678 |
-| 350900 | 20933.50 | 5.9657 | 19868.50 | 5.6622 | 353400 | 21096.00 | 5.9694 | 20031.00 | 5.6681 |
+| 339000 | 19706.50 | 5.8131 | 18648.00 | 5.5009 | 341500 | 19869.00 | 5.8182 | 18810.50 | 5.5082 |
+| 339100 | 19713.00 | 5.8133 | 18654.50 | 5.5012 | 341600 | 19875.50 | 5.8184 | 18817.00 | 5.5085 |
+| 339200 | 19719.50 | 5.8135 | 18661.00 | 5.5015 | 341700 | 19882.00 | 5.8186 | 18823.50 | 5.5088 |
+| 339300 | 19726.00 | 5.8137 | 18667.50 | 5.5018 | 341800 | 19888.50 | 5.8188 | 18830.00 | 5.5091 |
+| 339400 | 19732.50 | 5.8139 | 18674.00 | 5.5021 | 341900 | 19895.00 | 5.8190 | 18836.50 | 5.5094 |
+| 339500 | 19739.00 | 5.8141 | 18680.50 | 5.5024 |
+| 339600 | 19745.50 | 5.8143 | 18687.00 | 5.5027 | 342000 | 19901.50 | 5.8192 | 18843.00 | 5.5097 |
+| 339700 | 19752.00 | 5.8145 | 18693.50 | 5.5029 | 342100 | 19908.00 | 5.8194 | 18849.50 | 5.5099 |
+| 339800 | 19758.50 | 5.8147 | 18700.00 | 5.5032 | 342200 | 19914.50 | 5.8196 | 18856.00 | 5.5102 |
+| 339900 | 19765.00 | 5.8150 | 18706.50 | 5.5035 | 342300 | 19921.00 | 5.8198 | 18862.50 | 5.5105 |
+| 342400 | 19927.50 | 5.8200 | 18869.00 | 5.5108 |
+| 340000 | 19771.50 | 5.8152 | 18713.00 | 5.5038 | 342500 | 19934.00 | 5.8202 | 18875.50 | 5.5111 |
+| 340100 | 19778.00 | 5.8154 | 18719.50 | 5.5041 | 342600 | 19940.50 | 5.8203 | 18882.00 | 5.5114 |
+| 340200 | 19784.50 | 5.8156 | 18726.00 | 5.5044 | 342700 | 19947.00 | 5.8205 | 18888.50 | 5.5117 |
+| 340300 | 19791.00 | 5.8158 | 18732.50 | 5.5047 | 342800 | 19953.50 | 5.8207 | 18895.00 | 5.5120 |
+| 340400 | 19797.50 | 5.8160 | 18739.00 | 5.5050 | 342900 | 19960.00 | 5.8209 | 18901.50 | 5.5123 |
+| 340500 | 19804.00 | 5.8162 | 18745.50 | 5.5053 |
+| 340600 | 19810.50 | 5.8164 | 18752.00 | 5.5056 | 343000 | 19966.50 | 5.8211 | 18908.00 | 5.5125 |
+| 340700 | 19817.00 | 5.8166 | 18758.50 | 5.5059 | 343100 | 19973.00 | 5.8213 | 18914.50 | 5.5128 |
+| 340800 | 19823.50 | 5.8168 | 18765.00 | 5.5062 | 343200 | 19979.50 | 5.8215 | 18921.00 | 5.5131 |
+| 340900 | 19830.00 | 5.8170 | 18771.50 | 5.5065 | 343300 | 19986.00 | 5.8217 | 18927.50 | 5.5134 |
+| 343400 | 19992.50 | 5.8219 | 18934.00 | 5.5137 |
+| 341000 | 19836.50 | 5.8172 | 18778.00 | 5.5067 | 343500 | 19999.00 | 5.8221 | 18940.50 | 5.5140 |
+| 341100 | 19843.00 | 5.8174 | 18784.50 | 5.5070 | 343600 | 20005.50 | 5.8223 | 18947.00 | 5.5143 |
+| 341200 | 19849.50 | 5.8176 | 18791.00 | 5.5073 | 343700 | 20012.00 | 5.8225 | 18953.50 | 5.5146 |
+| 341300 | 19856.00 | 5.8178 | 18797.50 | 5.5076 | 343800 | 20018.50 | 5.8227 | 18960.00 | 5.5148 |
+| 341400 | 19862.50 | 5.8180 | 18804.00 | 5.5079 | 343900 | 20025.00 | 5.8229 | 18966.50 | 5.5151 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 353500 | 21102.50 | 5.9696 | 20037.50 | 5.6683 | 356000 | 21265.00 | 5.9733 | 20200.00 | 5.6742 |
-| 353600 | 21109.00 | 5.9697 | 20044.00 | 5.6686 | 356100 | 21271.50 | 5.9735 | 20206.50 | 5.6744 |
-| 353700 | 21115.50 | 5.9699 | 20050.50 | 5.6688 | 356200 | 21278.00 | 5.9736 | 20213.00 | 5.6746 |
-| 353800 | 21122.00 | 5.9700 | 20057.00 | 5.6690 | 356300 | 21284.50 | 5.9738 | 20219.50 | 5.6749 |
-| 353900 | 21128.50 | 5.9702 | 20063.50 | 5.6693 | 356400 | 21291.00 | 5.9739 | 20226.00 | 5.6751 |
-| 356500 | 21297.50 | 5.9741 | 20232.50 | 5.6753 |
-| 354000 | 21135.00 | 5.9703 | 20070.00 | 5.6695 | 356600 | 21304.00 | 5.9742 | 20239.00 | 5.6755 |
-| 354100 | 21141.50 | 5.9705 | 20076.50 | 5.6697 | 356700 | 21310.50 | 5.9743 | 20245.50 | 5.6758 |
-| 354200 | 21148.00 | 5.9706 | 20083.00 | 5.6700 | 356800 | 21317.00 | 5.9745 | 20252.00 | 5.6760 |
-| 354300 | 21154.50 | 5.9708 | 20089.50 | 5.6702 | 356900 | 21323.50 | 5.9746 | 20258.50 | 5.6762 |
-| 354400 | 21161.00 | 5.9709 | 20096.00 | 5.6704 |
-| 354500 | 21167.50 | 5.9711 | 20102.50 | 5.6707 | 357000 | 21330.00 | 5.9748 | 20265.00 | 5.6765 |
-| 354600 | 21174.00 | 5.9712 | 20109.00 | 5.6709 | 357100 | 21336.50 | 5.9749 | 20271.50 | 5.6767 |
-| 354700 | 21180.50 | 5.9714 | 20115.50 | 5.6711 | 357200 | 21343.00 | 5.9751 | 20278.00 | 5.6769 |
-| 354800 | 21187.00 | 5.9715 | 20122.00 | 5.6714 | 357300 | 21349.50 | 5.9752 | 20284.50 | 5.6772 |
-| 354900 | 21193.50 | 5.9717 | 20128.50 | 5.6716 | 357400 | 21356.00 | 5.9754 | 20291.00 | 5.6774 |
-| 357500 | 21362.50 | 5.9755 | 20297.50 | 5.6776 |
-| 355000 | 21200.00 | 5.9718 | 20135.00 | 5.6718 | 357600 | 21369.00 | 5.9757 | 20304.00 | 5.6779 |
-| 355100 | 21206.50 | 5.9720 | 20141.50 | 5.6721 | 357700 | 21375.50 | 5.9758 | 20310.50 | 5.6781 |
-| 355200 | 21213.00 | 5.9721 | 20148.00 | 5.6723 | 357800 | 21382.00 | 5.9760 | 20317.00 | 5.6783 |
-| 355300 | 21219.50 | 5.9723 | 20154.50 | 5.6725 | 357900 | 21388.50 | 5.9761 | 20323.50 | 5.6785 |
-| 355400 | 21226.00 | 5.9724 | 20161.00 | 5.6728 |
-| 355500 | 21232.50 | 5.9726 | 20167.50 | 5.6730 | 358000 | 21395.00 | 5.9763 | 20330.00 | 5.6788 |
-| 355600 | 21239.00 | 5.9727 | 20174.00 | 5.6732 | 358100 | 21401.50 | 5.9764 | 20336.50 | 5.6790 |
-| 355700 | 21245.50 | 5.9729 | 20180.50 | 5.6735 | 358200 | 21408.00 | 5.9765 | 20343.00 | 5.6792 |
-| 355800 | 21252.00 | 5.9730 | 20187.00 | 5.6737 | 358300 | 21414.50 | 5.9767 | 20349.50 | 5.6795 |
+| 344000 | 20031.50 | 5.8231 | 18973.00 | 5.5154 | 346500 | 20194.00 | 5.8280 | 19135.50 | 5.5225 |
+| 344100 | 20038.00 | 5.8233 | 18979.50 | 5.5157 | 346600 | 20200.50 | 5.8282 | 19142.00 | 5.5228 |
+| 344200 | 20044.50 | 5.8235 | 18986.00 | 5.5160 | 346700 | 20207.00 | 5.8284 | 19148.50 | 5.5231 |
+| 344300 | 20051.00 | 5.8237 | 18992.50 | 5.5163 | 346800 | 20213.50 | 5.8286 | 19155.00 | 5.5234 |
+| 344400 | 20057.50 | 5.8239 | 18999.00 | 5.5166 | 346900 | 20220.00 | 5.8288 | 19161.50 | 5.5236 |
+| 344500 | 20064.00 | 5.8241 | 19005.50 | 5.5168 |
+| 344600 | 20070.50 | 5.8243 | 19012.00 | 5.5171 | 347000 | 20226.50 | 5.8290 | 19168.00 | 5.5239 |
+| 344700 | 20077.00 | 5.8245 | 19018.50 | 5.5174 | 347100 | 20233.00 | 5.8292 | 19174.50 | 5.5242 |
+| 344800 | 20083.50 | 5.8247 | 19025.00 | 5.5177 | 347200 | 20239.50 | 5.8294 | 19181.00 | 5.5245 |
+| 344900 | 20090.00 | 5.8249 | 19031.50 | 5.5180 | 347300 | 20246.00 | 5.8295 | 19187.50 | 5.5248 |
+| 347400 | 20252.50 | 5.8297 | 19194.00 | 5.5250 |
+| 345000 | 20096.50 | 5.8251 | 19038.00 | 5.5183 | 347500 | 20259.00 | 5.8299 | 19200.50 | 5.5253 |
+| 345100 | 20103.00 | 5.8253 | 19044.50 | 5.5186 | 347600 | 20265.50 | 5.8301 | 19207.00 | 5.5256 |
+| 345200 | 20109.50 | 5.8255 | 19051.00 | 5.5188 | 347700 | 20272.00 | 5.8303 | 19213.50 | 5.5259 |
+| 345300 | 20116.00 | 5.8257 | 19057.50 | 5.5191 | 347800 | 20278.50 | 5.8305 | 19220.00 | 5.5262 |
+| 345400 | 20122.50 | 5.8259 | 19064.00 | 5.5194 | 347900 | 20285.00 | 5.8307 | 19226.50 | 5.5264 |
+| 345500 | 20129.00 | 5.8261 | 19070.50 | 5.5197 |
+| 345600 | 20135.50 | 5.8262 | 19077.00 | 5.5200 | 348000 | 20291.50 | 5.8309 | 19233.00 | 5.5267 |
+| 345700 | 20142.00 | 5.8264 | 19083.50 | 5.5203 | 348100 | 20298.00 | 5.8311 | 19239.50 | 5.5270 |
+| 345800 | 20148.50 | 5.8266 | 19090.00 | 5.5205 | 348200 | 20304.50 | 5.8313 | 19246.00 | 5.5273 |
+| 345900 | 20155.00 | 5.8268 | 19096.50 | 5.5208 | 348300 | 20311.00 | 5.8315 | 19252.50 | 5.5276 |
+| 348400 | 20317.50 | 5.8317 | 19259.00 | 5.5278 |
+| 346000 | 20161.50 | 5.8270 | 19103.00 | 5.5211 | 348500 | 20324.00 | 5.8319 | 19265.50 | 5.5281 |
+| 346100 | 20168.00 | 5.8272 | 19109.50 | 5.5214 | 348600 | 20330.50 | 5.8320 | 19272.00 | 5.5284 |
+| 346200 | 20174.50 | 5.8274 | 19116.00 | 5.5217 | 348700 | 20337.00 | 5.8322 | 19278.50 | 5.5287 |
+| 346300 | 20181.00 | 5.8276 | 19122.50 | 5.5220 | 348800 | 20343.50 | 5.8324 | 19285.00 | 5.5290 |
 
 191
 
-| 355900 | 21258.50 | 5.9732 | 20193.50 | 5.6739 | 358400 | 21421.00 | 5.9768 | 20356.00 | 5.6797 |
+| 346400 | 20187.50 | 5.8278 | 19129.00 | 5.5222 | 348900 | 20350.00 | 5.8326 | 19291.50 | 5.5292 |
 |---|---|---|---|---|---|---|---|---|---|
 
 192
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 358500 | 21427.50 | 5.9770 | 20362.50 | 5.6799 | 361000 | 21590.00 | 5.9806 | 20525.00 | 5.6856 |
-| 358600 | 21434.00 | 5.9771 | 20369.00 | 5.6801 | 361100 | 21596.50 | 5.9808 | 20531.50 | 5.6858 |
-| 358700 | 21440.50 | 5.9773 | 20375.50 | 5.6804 | 361200 | 21603.00 | 5.9809 | 20538.00 | 5.6860 |
-| 358800 | 21447.00 | 5.9774 | 20382.00 | 5.6806 | 361300 | 21609.50 | 5.9810 | 20544.50 | 5.6863 |
-| 358900 | 21453.50 | 5.9776 | 20388.50 | 5.6808 | 361400 | 21616.00 | 5.9812 | 20551.00 | 5.6865 |
-| 361500 | 21622.50 | 5.9813 | 20557.50 | 5.6867 |
-| 359000 | 21460.00 | 5.9777 | 20395.00 | 5.6811 | 361600 | 21629.00 | 5.9815 | 20564.00 | 5.6869 |
-| 359100 | 21466.50 | 5.9779 | 20401.50 | 5.6813 | 361700 | 21635.50 | 5.9816 | 20570.50 | 5.6872 |
-| 359200 | 21473.00 | 5.9780 | 20408.00 | 5.6815 | 361800 | 21642.00 | 5.9818 | 20577.00 | 5.6874 |
-| 359300 | 21479.50 | 5.9782 | 20414.50 | 5.6817 | 361900 | 21648.50 | 5.9819 | 20583.50 | 5.6876 |
-| 359400 | 21486.00 | 5.9783 | 20421.00 | 5.6820 |
-| 359500 | 21492.50 | 5.9784 | 20427.50 | 5.6822 | 362000 | 21655.00 | 5.9820 | 20590.00 | 5.6878 |
-| 359600 | 21499.00 | 5.9786 | 20434.00 | 5.6824 | 362100 | 21661.50 | 5.9822 | 20596.50 | 5.6881 |
-| 359700 | 21505.50 | 5.9787 | 20440.50 | 5.6827 | 362200 | 21668.00 | 5.9823 | 20603.00 | 5.6883 |
-| 359800 | 21512.00 | 5.9789 | 20447.00 | 5.6829 | 362300 | 21674.50 | 5.9825 | 20609.50 | 5.6885 |
-| 359900 | 21518.50 | 5.9790 | 20453.50 | 5.6831 | 362400 | 21681.00 | 5.9826 | 20616.00 | 5.6887 |
-| 362500 | 21687.50 | 5.9828 | 20622.50 | 5.6890 |
-| 360000 | 21525.00 | 5.9792 | 20460.00 | 5.6833 | 362600 | 21694.00 | 5.9829 | 20629.00 | 5.6892 |
-| 360100 | 21531.50 | 5.9793 | 20466.50 | 5.6836 | 362700 | 21700.50 | 5.9830 | 20635.50 | 5.6894 |
-| 360200 | 21538.00 | 5.9795 | 20473.00 | 5.6838 | 362800 | 21707.00 | 5.9832 | 20642.00 | 5.6896 |
-| 360300 | 21544.50 | 5.9796 | 20479.50 | 5.6840 | 362900 | 21713.50 | 5.9833 | 20648.50 | 5.6899 |
-| 360400 | 21551.00 | 5.9797 | 20486.00 | 5.6842 |
-| 360500 | 21557.50 | 5.9799 | 20492.50 | 5.6845 | 363000 | 21720.00 | 5.9835 | 20655.00 | 5.6901 |
-| 360600 | 21564.00 | 5.9800 | 20499.00 | 5.6847 | 363100 | 21726.50 | 5.9836 | 20661.50 | 5.6903 |
-| 360700 | 21570.50 | 5.9802 | 20505.50 | 5.6849 | 363200 | 21733.00 | 5.9838 | 20668.00 | 5.6905 |
-| 360800 | 21577.00 | 5.9803 | 20512.00 | 5.6851 | 363300 | 21739.50 | 5.9839 | 20674.50 | 5.6908 |
-| 360900 | 21583.50 | 5.9805 | 20518.50 | 5.6854 | 363400 | 21746.00 | 5.9840 | 20681.00 | 5.6910 |
+| 349000 | 20356.50 | 5.8328 | 19298.00 | 5.5295 | 351500 | 20519.00 | 5.8376 | 19460.50 | 5.5364 |
+| 349100 | 20363.00 | 5.8330 | 19304.50 | 5.5298 | 351600 | 20525.50 | 5.8377 | 19467.00 | 5.5367 |
+| 349200 | 20369.50 | 5.8332 | 19311.00 | 5.5301 | 351700 | 20532.00 | 5.8379 | 19473.50 | 5.5370 |
+| 349300 | 20376.00 | 5.8334 | 19317.50 | 5.5304 | 351800 | 20538.50 | 5.8381 | 19480.00 | 5.5372 |
+| 349400 | 20382.50 | 5.8336 | 19324.00 | 5.5306 | 351900 | 20545.00 | 5.8383 | 19486.50 | 5.5375 |
+| 349500 | 20389.00 | 5.8338 | 19330.50 | 5.5309 |
+| 349600 | 20395.50 | 5.8340 | 19337.00 | 5.5312 | 352000 | 20551.50 | 5.8385 | 19493.00 | 5.5378 |
+| 349700 | 20402.00 | 5.8341 | 19343.50 | 5.5315 | 352100 | 20558.00 | 5.8387 | 19499.50 | 5.5381 |
+| 349800 | 20408.50 | 5.8343 | 19350.00 | 5.5317 | 352200 | 20564.50 | 5.8389 | 19506.00 | 5.5383 |
+| 349900 | 20415.00 | 5.8345 | 19356.50 | 5.5320 | 352300 | 20571.00 | 5.8391 | 19512.50 | 5.5386 |
+| 352400 | 20577.50 | 5.8393 | 19519.00 | 5.5389 |
+| 350000 | 20421.50 | 5.8347 | 19363.00 | 5.5323 | 352500 | 20584.00 | 5.8394 | 19525.50 | 5.5392 |
+| 350100 | 20428.00 | 5.8349 | 19369.50 | 5.5326 | 352600 | 20590.50 | 5.8396 | 19532.00 | 5.5394 |
+| 350200 | 20434.50 | 5.8351 | 19376.00 | 5.5328 | 352700 | 20597.00 | 5.8398 | 19538.50 | 5.5397 |
+| 350300 | 20441.00 | 5.8353 | 19382.50 | 5.5331 | 352800 | 20603.50 | 5.8400 | 19545.00 | 5.5400 |
+| 350400 | 20447.50 | 5.8355 | 19389.00 | 5.5334 | 352900 | 20610.00 | 5.8402 | 19551.50 | 5.5402 |
+| 350500 | 20454.00 | 5.8357 | 19395.50 | 5.5337 |
+| 350600 | 20460.50 | 5.8359 | 19402.00 | 5.5339 | 353000 | 20616.50 | 5.8404 | 19558.00 | 5.5405 |
+| 350700 | 20467.00 | 5.8360 | 19408.50 | 5.5342 | 353100 | 20623.00 | 5.8406 | 19564.50 | 5.5408 |
+| 350800 | 20473.50 | 5.8362 | 19415.00 | 5.5345 | 353200 | 20629.50 | 5.8407 | 19571.00 | 5.5411 |
+| 350900 | 20480.00 | 5.8364 | 19421.50 | 5.5348 | 353300 | 20636.00 | 5.8409 | 19577.50 | 5.5413 |
+| 353400 | 20642.50 | 5.8411 | 19584.00 | 5.5416 |
+| 351000 | 20486.50 | 5.8366 | 19428.00 | 5.5350 | 353500 | 20649.00 | 5.8413 | 19590.50 | 5.5419 |
+| 351100 | 20493.00 | 5.8368 | 19434.50 | 5.5353 | 353600 | 20655.50 | 5.8415 | 19597.00 | 5.5421 |
+| 351200 | 20499.50 | 5.8370 | 19441.00 | 5.5356 | 353700 | 20662.00 | 5.8417 | 19603.50 | 5.5424 |
+| 351300 | 20506.00 | 5.8372 | 19447.50 | 5.5359 | 353800 | 20668.50 | 5.8419 | 19610.00 | 5.5427 |
+| 351400 | 20512.50 | 5.8374 | 19454.00 | 5.5361 | 353900 | 20675.00 | 5.8421 | 19616.50 | 5.5430 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 363500 | 21752.50 | 5.9842 | 20687.50 | 5.6912 | 366000 | 21915.00 | 5.9877 | 20850.00 | 5.6967 |
-| 363600 | 21759.00 | 5.9843 | 20694.00 | 5.6914 | 366100 | 21921.50 | 5.9878 | 20856.50 | 5.6969 |
-| 363700 | 21765.50 | 5.9845 | 20700.50 | 5.6916 | 366200 | 21928.00 | 5.9880 | 20863.00 | 5.6972 |
-| 363800 | 21772.00 | 5.9846 | 20707.00 | 5.6919 | 366300 | 21934.50 | 5.9881 | 20869.50 | 5.6974 |
-| 363900 | 21778.50 | 5.9847 | 20713.50 | 5.6921 | 366400 | 21941.00 | 5.9883 | 20876.00 | 5.6976 |
-| 366500 | 21947.50 | 5.9884 | 20882.50 | 5.6978 |
-| 364000 | 21785.00 | 5.9849 | 20720.00 | 5.6923 | 366600 | 21954.00 | 5.9885 | 20889.00 | 5.6980 |
-| 364100 | 21791.50 | 5.9850 | 20726.50 | 5.6925 | 366700 | 21960.50 | 5.9887 | 20895.50 | 5.6983 |
-| 364200 | 21798.00 | 5.9852 | 20733.00 | 5.6928 | 366800 | 21967.00 | 5.9888 | 20902.00 | 5.6985 |
-| 364300 | 21804.50 | 5.9853 | 20739.50 | 5.6930 | 366900 | 21973.50 | 5.9890 | 20908.50 | 5.6987 |
-| 364400 | 21811.00 | 5.9855 | 20746.00 | 5.6932 |
-| 364500 | 21817.50 | 5.9856 | 20752.50 | 5.6934 | 367000 | 21980.00 | 5.9891 | 20915.00 | 5.6989 |
-| 364600 | 21824.00 | 5.9857 | 20759.00 | 5.6936 | 367100 | 21986.50 | 5.9892 | 20921.50 | 5.6991 |
-| 364700 | 21830.50 | 5.9859 | 20765.50 | 5.6939 | 367200 | 21993.00 | 5.9894 | 20928.00 | 5.6993 |
-| 364800 | 21837.00 | 5.9860 | 20772.00 | 5.6941 | 367300 | 21999.50 | 5.9895 | 20934.50 | 5.6996 |
-| 364900 | 21843.50 | 5.9862 | 20778.50 | 5.6943 | 367400 | 22006.00 | 5.9897 | 20941.00 | 5.6998 |
-| 367500 | 22012.50 | 5.9898 | 20947.50 | 5.7000 |
-| 365000 | 21850.00 | 5.9863 | 20785.00 | 5.6945 | 367600 | 22019.00 | 5.9899 | 20954.00 | 5.7002 |
-| 365100 | 21856.50 | 5.9864 | 20791.50 | 5.6947 | 367700 | 22025.50 | 5.9901 | 20960.50 | 5.7004 |
-| 365200 | 21863.00 | 5.9866 | 20798.00 | 5.6950 | 367800 | 22032.00 | 5.9902 | 20967.00 | 5.7007 |
-| 365300 | 21869.50 | 5.9867 | 20804.50 | 5.6952 | 367900 | 22038.50 | 5.9904 | 20973.50 | 5.7009 |
-| 365400 | 21876.00 | 5.9869 | 20811.00 | 5.6954 |
-| 365500 | 21882.50 | 5.9870 | 20817.50 | 5.6956 | 368000 | 22045.00 | 5.9905 | 20980.00 | 5.7011 |
-| 365600 | 21889.00 | 5.9871 | 20824.00 | 5.6958 | 368100 | 22051.50 | 5.9906 | 20986.50 | 5.7013 |
-| 365700 | 21895.50 | 5.9873 | 20830.50 | 5.6961 | 368200 | 22058.00 | 5.9908 | 20993.00 | 5.7015 |
-| 365800 | 21902.00 | 5.9874 | 20837.00 | 5.6963 | 368300 | 22064.50 | 5.9909 | 20999.50 | 5.7017 |
+| 354000 | 20681.50 | 5.8422 | 19623.00 | 5.5432 | 356500 | 20844.00 | 5.8468 | 19785.50 | 5.5499 |
+| 354100 | 20688.00 | 5.8424 | 19629.50 | 5.5435 | 356600 | 20850.50 | 5.8470 | 19792.00 | 5.5502 |
+| 354200 | 20694.50 | 5.8426 | 19636.00 | 5.5438 | 356700 | 20857.00 | 5.8472 | 19798.50 | 5.5505 |
+| 354300 | 20701.00 | 5.8428 | 19642.50 | 5.5440 | 356800 | 20863.50 | 5.8474 | 19805.00 | 5.5507 |
+| 354400 | 20707.50 | 5.8430 | 19649.00 | 5.5443 | 356900 | 20870.00 | 5.8476 | 19811.50 | 5.5510 |
+| 354500 | 20714.00 | 5.8432 | 19655.50 | 5.5446 |
+| 354600 | 20720.50 | 5.8433 | 19662.00 | 5.5448 | 357000 | 20876.50 | 5.8478 | 19818.00 | 5.5513 |
+| 354700 | 20727.00 | 5.8435 | 19668.50 | 5.5451 | 357100 | 20883.00 | 5.8479 | 19824.50 | 5.5515 |
+| 354800 | 20733.50 | 5.8437 | 19675.00 | 5.5454 | 357200 | 20889.50 | 5.8481 | 19831.00 | 5.5518 |
+| 354900 | 20740.00 | 5.8439 | 19681.50 | 5.5457 | 357300 | 20896.00 | 5.8483 | 19837.50 | 5.5521 |
+| 357400 | 20902.50 | 5.8485 | 19844.00 | 5.5523 |
+| 355000 | 20746.50 | 5.8441 | 19688.00 | 5.5459 | 357500 | 20909.00 | 5.8487 | 19850.50 | 5.5526 |
+| 355100 | 20753.00 | 5.8443 | 19694.50 | 5.5462 | 357600 | 20915.50 | 5.8489 | 19857.00 | 5.5529 |
+| 355200 | 20759.50 | 5.8445 | 19701.00 | 5.5465 | 357700 | 20922.00 | 5.8490 | 19863.50 | 5.5531 |
+| 355300 | 20766.00 | 5.8446 | 19707.50 | 5.5467 | 357800 | 20928.50 | 5.8492 | 19870.00 | 5.5534 |
+| 355400 | 20772.50 | 5.8448 | 19714.00 | 5.5470 | 357900 | 20935.00 | 5.8494 | 19876.50 | 5.5537 |
+| 355500 | 20779.00 | 5.8450 | 19720.50 | 5.5473 |
+| 355600 | 20785.50 | 5.8452 | 19727.00 | 5.5475 | 358000 | 20941.50 | 5.8496 | 19883.00 | 5.5539 |
+| 355700 | 20792.00 | 5.8454 | 19733.50 | 5.5478 | 358100 | 20948.00 | 5.8498 | 19889.50 | 5.5542 |
+| 355800 | 20798.50 | 5.8456 | 19740.00 | 5.5481 | 358200 | 20954.50 | 5.8499 | 19896.00 | 5.5544 |
+| 355900 | 20805.00 | 5.8457 | 19746.50 | 5.5483 | 358300 | 20961.00 | 5.8501 | 19902.50 | 5.5547 |
+| 358400 | 20967.50 | 5.8503 | 19909.00 | 5.5550 |
+| 356000 | 20811.50 | 5.8459 | 19753.00 | 5.5486 | 358500 | 20974.00 | 5.8505 | 19915.50 | 5.5552 |
+| 356100 | 20818.00 | 5.8461 | 19759.50 | 5.5489 | 358600 | 20980.50 | 5.8507 | 19922.00 | 5.5555 |
+| 356200 | 20824.50 | 5.8463 | 19766.00 | 5.5491 | 358700 | 20987.00 | 5.8509 | 19928.50 | 5.5558 |
+| 356300 | 20831.00 | 5.8465 | 19772.50 | 5.5494 | 358800 | 20993.50 | 5.8510 | 19935.00 | 5.5560 |
 
 193
 
-| 365900 | 21908.50 | 5.9876 | 20843.50 | 5.6965 | 368400 | 22071.00 | 5.9910 | 21006.00 | 5.7020 |
+| 356400 | 20837.50 | 5.8467 | 19779.00 | 5.5497 | 358900 | 21000.00 | 5.8512 | 19941.50 | 5.5563 |
 |---|---|---|---|---|---|---|---|---|---|
 
 194
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 368500 | 22077.50 | 5.9912 | 21012.50 | 5.7022 | 371000 | 22240.00 | 5.9946 | 21175.00 | 5.7075 |
-| 368600 | 22084.00 | 5.9913 | 21019.00 | 5.7024 | 371100 | 22246.50 | 5.9947 | 21181.50 | 5.7078 |
-| 368700 | 22090.50 | 5.9915 | 21025.50 | 5.7026 | 371200 | 22253.00 | 5.9949 | 21188.00 | 5.7080 |
-| 368800 | 22097.00 | 5.9916 | 21032.00 | 5.7028 | 371300 | 22259.50 | 5.9950 | 21194.50 | 5.7082 |
-| 368900 | 22103.50 | 5.9917 | 21038.50 | 5.7030 | 371400 | 22266.00 | 5.9952 | 21201.00 | 5.7084 |
-| 371500 | 22272.50 | 5.9953 | 21207.50 | 5.7086 |
-| 369000 | 22110.00 | 5.9919 | 21045.00 | 5.7033 | 371600 | 22279.00 | 5.9954 | 21214.00 | 5.7088 |
-| 369100 | 22116.50 | 5.9920 | 21051.50 | 5.7035 | 371700 | 22285.50 | 5.9956 | 21220.50 | 5.7090 |
-| 369200 | 22123.00 | 5.9921 | 21058.00 | 5.7037 | 371800 | 22292.00 | 5.9957 | 21227.00 | 5.7093 |
-| 369300 | 22129.50 | 5.9923 | 21064.50 | 5.7039 | 371900 | 22298.50 | 5.9958 | 21233.50 | 5.7095 |
-| 369400 | 22136.00 | 5.9924 | 21071.00 | 5.7041 |
-| 369500 | 22142.50 | 5.9926 | 21077.50 | 5.7043 | 372000 | 22305.00 | 5.9960 | 21240.00 | 5.7097 |
-| 369600 | 22149.00 | 5.9927 | 21084.00 | 5.7045 | 372100 | 22311.50 | 5.9961 | 21246.50 | 5.7099 |
-| 369700 | 22155.50 | 5.9928 | 21090.50 | 5.7048 | 372200 | 22318.00 | 5.9962 | 21253.00 | 5.7101 |
-| 369800 | 22162.00 | 5.9930 | 21097.00 | 5.7050 | 372300 | 22324.50 | 5.9964 | 21259.50 | 5.7103 |
-| 369900 | 22168.50 | 5.9931 | 21103.50 | 5.7052 | 372400 | 22331.00 | 5.9965 | 21266.00 | 5.7105 |
-| 372500 | 22337.50 | 5.9966 | 21272.50 | 5.7107 |
-| 370000 | 22175.00 | 5.9932 | 21110.00 | 5.7054 | 372600 | 22344.00 | 5.9968 | 21279.00 | 5.7110 |
-| 370100 | 22181.50 | 5.9934 | 21116.50 | 5.7056 | 372700 | 22350.50 | 5.9969 | 21285.50 | 5.7112 |
-| 370200 | 22188.00 | 5.9935 | 21123.00 | 5.7058 | 372800 | 22357.00 | 5.9970 | 21292.00 | 5.7114 |
-| 370300 | 22194.50 | 5.9937 | 21129.50 | 5.7060 | 372900 | 22363.50 | 5.9972 | 21298.50 | 5.7116 |
-| 370400 | 22201.00 | 5.9938 | 21136.00 | 5.7063 |
-| 370500 | 22207.50 | 5.9939 | 21142.50 | 5.7065 | 373000 | 22370.00 | 5.9973 | 21305.00 | 5.7118 |
-| 370600 | 22214.00 | 5.9941 | 21149.00 | 5.7067 | 373100 | 22376.50 | 5.9975 | 21311.50 | 5.7120 |
-| 370700 | 22220.50 | 5.9942 | 21155.50 | 5.7069 | 373200 | 22383.00 | 5.9976 | 21318.00 | 5.7122 |
-| 370800 | 22227.00 | 5.9943 | 21162.00 | 5.7071 | 373300 | 22389.50 | 5.9977 | 21324.50 | 5.7124 |
-| 370900 | 22233.50 | 5.9945 | 21168.50 | 5.7073 | 373400 | 22396.00 | 5.9979 | 21331.00 | 5.7126 |
+| 359000 | 21006.50 | 5.8514 | 19948.00 | 5.5566 | 361500 | 21169.00 | 5.8559 | 20110.50 | 5.5631 |
+| 359100 | 21013.00 | 5.8516 | 19954.50 | 5.5568 | 361600 | 21175.50 | 5.8561 | 20117.00 | 5.5633 |
+| 359200 | 21019.50 | 5.8518 | 19961.00 | 5.5571 | 361700 | 21182.00 | 5.8562 | 20123.50 | 5.5636 |
+| 359300 | 21026.00 | 5.8519 | 19967.50 | 5.5573 | 361800 | 21188.50 | 5.8564 | 20130.00 | 5.5639 |
+| 359400 | 21032.50 | 5.8521 | 19974.00 | 5.5576 | 361900 | 21195.00 | 5.8566 | 20136.50 | 5.5641 |
+| 359500 | 21039.00 | 5.8523 | 19980.50 | 5.5579 |
+| 359600 | 21045.50 | 5.8525 | 19987.00 | 5.5581 | 362000 | 21201.50 | 5.8568 | 20143.00 | 5.5644 |
+| 359700 | 21052.00 | 5.8527 | 19993.50 | 5.5584 | 362100 | 21208.00 | 5.8570 | 20149.50 | 5.5646 |
+| 359800 | 21058.50 | 5.8528 | 20000.00 | 5.5586 | 362200 | 21214.50 | 5.8571 | 20156.00 | 5.5649 |
+| 359900 | 21065.00 | 5.8530 | 20006.50 | 5.5589 | 362300 | 21221.00 | 5.8573 | 20162.50 | 5.5651 |
+| 362400 | 21227.50 | 5.8575 | 20169.00 | 5.5654 |
+| 360000 | 21071.50 | 5.8532 | 20013.00 | 5.5592 | 362500 | 21234.00 | 5.8577 | 20175.50 | 5.5657 |
+| 360100 | 21078.00 | 5.8534 | 20019.50 | 5.5594 | 362600 | 21240.50 | 5.8578 | 20182.00 | 5.5659 |
+| 360200 | 21084.50 | 5.8536 | 20026.00 | 5.5597 | 362700 | 21247.00 | 5.8580 | 20188.50 | 5.5662 |
+| 360300 | 21091.00 | 5.8537 | 20032.50 | 5.5600 | 362800 | 21253.50 | 5.8582 | 20195.00 | 5.5664 |
+| 360400 | 21097.50 | 5.8539 | 20039.00 | 5.5602 | 362900 | 21260.00 | 5.8584 | 20201.50 | 5.5667 |
+| 360500 | 21104.00 | 5.8541 | 20045.50 | 5.5605 |
+| 360600 | 21110.50 | 5.8543 | 20052.00 | 5.5607 | 363000 | 21266.50 | 5.8585 | 20208.00 | 5.5669 |
+| 360700 | 21117.00 | 5.8545 | 20058.50 | 5.5610 | 363100 | 21273.00 | 5.8587 | 20214.50 | 5.5672 |
+| 360800 | 21123.50 | 5.8546 | 20065.00 | 5.5613 | 363200 | 21279.50 | 5.8589 | 20221.00 | 5.5675 |
+| 360900 | 21130.00 | 5.8548 | 20071.50 | 5.5615 | 363300 | 21286.00 | 5.8591 | 20227.50 | 5.5677 |
+| 363400 | 21292.50 | 5.8593 | 20234.00 | 5.5680 |
+| 361000 | 21136.50 | 5.8550 | 20078.00 | 5.5618 | 363500 | 21299.00 | 5.8594 | 20240.50 | 5.5682 |
+| 361100 | 21143.00 | 5.8552 | 20084.50 | 5.5620 | 363600 | 21305.50 | 5.8596 | 20247.00 | 5.5685 |
+| 361200 | 21149.50 | 5.8553 | 20091.00 | 5.5623 | 363700 | 21312.00 | 5.8598 | 20253.50 | 5.5687 |
+| 361300 | 21156.00 | 5.8555 | 20097.50 | 5.5626 | 363800 | 21318.50 | 5.8600 | 20260.00 | 5.5690 |
+| 361400 | 21162.50 | 5.8557 | 20104.00 | 5.5628 | 363900 | 21325.00 | 5.8601 | 20266.50 | 5.5693 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 373500 | 22402.50 | 5.9980 | 21337.50 | 5.7129 | 376000 | 22565.00 | 6.0013 | 21500.00 | 5.7181 |
-| 373600 | 22409.00 | 5.9981 | 21344.00 | 5.7131 | 376100 | 22571.50 | 6.0015 | 21506.50 | 5.7183 |
-| 373700 | 22415.50 | 5.9983 | 21350.50 | 5.7133 | 376200 | 22578.00 | 6.0016 | 21513.00 | 5.7185 |
-| 373800 | 22422.00 | 5.9984 | 21357.00 | 5.7135 | 376300 | 22584.50 | 6.0017 | 21519.50 | 5.7187 |
-| 373900 | 22428.50 | 5.9985 | 21363.50 | 5.7137 | 376400 | 22591.00 | 6.0019 | 21526.00 | 5.7189 |
-| 376500 | 22597.50 | 6.0020 | 21532.50 | 5.7191 |
-| 374000 | 22435.00 | 5.9987 | 21370.00 | 5.7139 | 376600 | 22604.00 | 6.0021 | 21539.00 | 5.7193 |
-| 374100 | 22441.50 | 5.9988 | 21376.50 | 5.7141 | 376700 | 22610.50 | 6.0023 | 21545.50 | 5.7195 |
-| 374200 | 22448.00 | 5.9989 | 21383.00 | 5.7143 | 376800 | 22617.00 | 6.0024 | 21552.00 | 5.7197 |
-| 374300 | 22454.50 | 5.9991 | 21389.50 | 5.7145 | 376900 | 22623.50 | 6.0025 | 21558.50 | 5.7200 |
-| 374400 | 22461.00 | 5.9992 | 21396.00 | 5.7147 |
-| 374500 | 22467.50 | 5.9993 | 21402.50 | 5.7150 | 377000 | 22630.00 | 6.0027 | 21565.00 | 5.7202 |
-| 374600 | 22474.00 | 5.9995 | 21409.00 | 5.7152 | 377100 | 22636.50 | 6.0028 | 21571.50 | 5.7204 |
-| 374700 | 22480.50 | 5.9996 | 21415.50 | 5.7154 | 377200 | 22643.00 | 6.0029 | 21578.00 | 5.7206 |
-| 374800 | 22487.00 | 5.9997 | 21422.00 | 5.7156 | 377300 | 22649.50 | 6.0030 | 21584.50 | 5.7208 |
-| 374900 | 22493.50 | 5.9999 | 21428.50 | 5.7158 | 377400 | 22656.00 | 6.0032 | 21591.00 | 5.7210 |
-| 377500 | 22662.50 | 6.0033 | 21597.50 | 5.7212 |
-| 375000 | 22500.00 | 6.0000 | 21435.00 | 5.7160 | 377600 | 22669.00 | 6.0034 | 21604.00 | 5.7214 |
-| 375100 | 22506.50 | 6.0001 | 21441.50 | 5.7162 | 377700 | 22675.50 | 6.0036 | 21610.50 | 5.7216 |
-| 375200 | 22513.00 | 6.0003 | 21448.00 | 5.7164 | 377800 | 22682.00 | 6.0037 | 21617.00 | 5.7218 |
-| 375300 | 22519.50 | 6.0004 | 21454.50 | 5.7166 | 377900 | 22688.50 | 6.0038 | 21623.50 | 5.7220 |
-| 375400 | 22526.00 | 6.0005 | 21461.00 | 5.7168 |
-| 375500 | 22532.50 | 6.0007 | 21467.50 | 5.7170 | 378000 | 22695.00 | 6.0040 | 21630.00 | 5.7222 |
-| 375600 | 22539.00 | 6.0008 | 21474.00 | 5.7173 | 378100 | 22701.50 | 6.0041 | 21636.50 | 5.7224 |
-| 375700 | 22545.50 | 6.0009 | 21480.50 | 5.7175 | 378200 | 22708.00 | 6.0042 | 21643.00 | 5.7226 |
-| 375800 | 22552.00 | 6.0011 | 21487.00 | 5.7177 | 378300 | 22714.50 | 6.0044 | 21649.50 | 5.7228 |
+| 364000 | 21331.50 | 5.8603 | 20273.00 | 5.5695 | 366500 | 21494.00 | 5.8647 | 20435.50 | 5.5759 |
+| 364100 | 21338.00 | 5.8605 | 20279.50 | 5.5698 | 366600 | 21500.50 | 5.8648 | 20442.00 | 5.5761 |
+| 364200 | 21344.50 | 5.8607 | 20286.00 | 5.5700 | 366700 | 21507.00 | 5.8650 | 20448.50 | 5.5764 |
+| 364300 | 21351.00 | 5.8608 | 20292.50 | 5.5703 | 366800 | 21513.50 | 5.8652 | 20455.00 | 5.5766 |
+| 364400 | 21357.50 | 5.8610 | 20299.00 | 5.5705 | 366900 | 21520.00 | 5.8654 | 20461.50 | 5.5769 |
+| 364500 | 21364.00 | 5.8612 | 20305.50 | 5.5708 |
+| 364600 | 21370.50 | 5.8614 | 20312.00 | 5.5710 | 367000 | 21526.50 | 5.8655 | 20468.00 | 5.5771 |
+| 364700 | 21377.00 | 5.8615 | 20318.50 | 5.5713 | 367100 | 21533.00 | 5.8657 | 20474.50 | 5.5774 |
+| 364800 | 21383.50 | 5.8617 | 20325.00 | 5.5716 | 367200 | 21539.50 | 5.8659 | 20481.00 | 5.5776 |
+| 364900 | 21390.00 | 5.8619 | 20331.50 | 5.5718 | 367300 | 21546.00 | 5.8661 | 20487.50 | 5.5779 |
+| 367400 | 21552.50 | 5.8662 | 20494.00 | 5.5781 |
+| 365000 | 21396.50 | 5.8621 | 20338.00 | 5.5721 | 367500 | 21559.00 | 5.8664 | 20500.50 | 5.5784 |
+| 365100 | 21403.00 | 5.8622 | 20344.50 | 5.5723 | 367600 | 21565.50 | 5.8666 | 20507.00 | 5.5786 |
+| 365200 | 21409.50 | 5.8624 | 20351.00 | 5.5726 | 367700 | 21572.00 | 5.8667 | 20513.50 | 5.5789 |
+| 365300 | 21416.00 | 5.8626 | 20357.50 | 5.5728 | 367800 | 21578.50 | 5.8669 | 20520.00 | 5.5791 |
+| 365400 | 21422.50 | 5.8628 | 20364.00 | 5.5731 | 367900 | 21585.00 | 5.8671 | 20526.50 | 5.5794 |
+| 365500 | 21429.00 | 5.8629 | 20370.50 | 5.5733 |
+| 365600 | 21435.50 | 5.8631 | 20377.00 | 5.5736 | 368000 | 21591.50 | 5.8673 | 20533.00 | 5.5796 |
+| 365700 | 21442.00 | 5.8633 | 20383.50 | 5.5738 | 368100 | 21598.00 | 5.8674 | 20539.50 | 5.5799 |
+| 365800 | 21448.50 | 5.8635 | 20390.00 | 5.5741 | 368200 | 21604.50 | 5.8676 | 20546.00 | 5.5801 |
+| 365900 | 21455.00 | 5.8636 | 20396.50 | 5.5743 | 368300 | 21611.00 | 5.8678 | 20552.50 | 5.5804 |
+| 368400 | 21617.50 | 5.8679 | 20559.00 | 5.5806 |
+| 366000 | 21461.50 | 5.8638 | 20403.00 | 5.5746 | 368500 | 21624.00 | 5.8681 | 20565.50 | 5.5809 |
+| 366100 | 21468.00 | 5.8640 | 20409.50 | 5.5748 | 368600 | 21630.50 | 5.8683 | 20572.00 | 5.5811 |
+| 366200 | 21474.50 | 5.8642 | 20416.00 | 5.5751 | 368700 | 21637.00 | 5.8685 | 20578.50 | 5.5814 |
+| 366300 | 21481.00 | 5.8643 | 20422.50 | 5.5754 | 368800 | 21643.50 | 5.8686 | 20585.00 | 5.5816 |
 
 195
 
-| 375900 | 22558.50 | 6.0012 | 21493.50 | 5.7179 | 378400 | 22721.00 | 6.0045 | 21656.00 | 5.7230 |
+| 366400 | 21487.50 | 5.8645 | 20429.00 | 5.5756 | 368900 | 21650.00 | 5.8688 | 20591.50 | 5.5819 |
 |---|---|---|---|---|---|---|---|---|---|
 
 196
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 378500 | 22727.50 | 6.0046 | 21662.50 | 5.7232 | 381000 | 22890.00 | 6.0079 | 21825.00 | 5.7283 |
-| 378600 | 22734.00 | 6.0048 | 21669.00 | 5.7235 | 381100 | 22896.50 | 6.0080 | 21831.50 | 5.7285 |
-| 378700 | 22740.50 | 6.0049 | 21675.50 | 5.7237 | 381200 | 22903.00 | 6.0081 | 21838.00 | 5.7288 |
-| 378800 | 22747.00 | 6.0050 | 21682.00 | 5.7239 | 381300 | 22909.50 | 6.0083 | 21844.50 | 5.7290 |
-| 378900 | 22753.50 | 6.0051 | 21688.50 | 5.7241 | 381400 | 22916.00 | 6.0084 | 21851.00 | 5.7292 |
-| 381500 | 22922.50 | 6.0085 | 21857.50 | 5.7294 |
-| 379000 | 22760.00 | 6.0053 | 21695.00 | 5.7243 | 381600 | 22929.00 | 6.0086 | 21864.00 | 5.7296 |
-| 379100 | 22766.50 | 6.0054 | 21701.50 | 5.7245 | 381700 | 22935.50 | 6.0088 | 21870.50 | 5.7298 |
-| 379200 | 22773.00 | 6.0055 | 21708.00 | 5.7247 | 381800 | 22942.00 | 6.0089 | 21877.00 | 5.7300 |
-| 379300 | 22779.50 | 6.0057 | 21714.50 | 5.7249 | 381900 | 22948.50 | 6.0090 | 21883.50 | 5.7302 |
-| 379400 | 22786.00 | 6.0058 | 21721.00 | 5.7251 |
-| 379500 | 22792.50 | 6.0059 | 21727.50 | 5.7253 | 382000 | 22955.00 | 6.0092 | 21890.00 | 5.7304 |
-| 379600 | 22799.00 | 6.0061 | 21734.00 | 5.7255 | 382100 | 22961.50 | 6.0093 | 21896.50 | 5.7306 |
-| 379700 | 22805.50 | 6.0062 | 21740.50 | 5.7257 | 382200 | 22968.00 | 6.0094 | 21903.00 | 5.7308 |
-| 379800 | 22812.00 | 6.0063 | 21747.00 | 5.7259 | 382300 | 22974.50 | 6.0095 | 21909.50 | 5.7310 |
-| 379900 | 22818.50 | 6.0064 | 21753.50 | 5.7261 | 382400 | 22981.00 | 6.0097 | 21916.00 | 5.7312 |
-| 382500 | 22987.50 | 6.0098 | 21922.50 | 5.7314 |
-| 380000 | 22825.00 | 6.0066 | 21760.00 | 5.7263 | 382600 | 22994.00 | 6.0099 | 21929.00 | 5.7316 |
-| 380100 | 22831.50 | 6.0067 | 21766.50 | 5.7265 | 382700 | 23000.50 | 6.0101 | 21935.50 | 5.7318 |
-| 380200 | 22838.00 | 6.0068 | 21773.00 | 5.7267 | 382800 | 23007.00 | 6.0102 | 21942.00 | 5.7320 |
-| 380300 | 22844.50 | 6.0070 | 21779.50 | 5.7269 | 382900 | 23013.50 | 6.0103 | 21948.50 | 5.7322 |
-| 380400 | 22851.00 | 6.0071 | 21786.00 | 5.7271 |
-| 380500 | 22857.50 | 6.0072 | 21792.50 | 5.7273 | 383000 | 23020.00 | 6.0104 | 21955.00 | 5.7324 |
-| 380600 | 22864.00 | 6.0074 | 21799.00 | 5.7275 | 383100 | 23026.50 | 6.0106 | 21961.50 | 5.7326 |
-| 380700 | 22870.50 | 6.0075 | 21805.50 | 5.7277 | 383200 | 23033.00 | 6.0107 | 21968.00 | 5.7328 |
-| 380800 | 22877.00 | 6.0076 | 21812.00 | 5.7279 | 383300 | 23039.50 | 6.0108 | 21974.50 | 5.7330 |
-| 380900 | 22883.50 | 6.0077 | 21818.50 | 5.7281 | 383400 | 23046.00 | 6.0110 | 21981.00 | 5.7332 |
+| 369000 | 21656.50 | 5.8690 | 20598.00 | 5.5821 | 371500 | 21819.00 | 5.8732 | 20760.50 | 5.5883 |
+| 369100 | 21663.00 | 5.8691 | 20604.50 | 5.5824 | 371600 | 21825.50 | 5.8734 | 20767.00 | 5.5885 |
+| 369200 | 21669.50 | 5.8693 | 20611.00 | 5.5826 | 371700 | 21832.00 | 5.8736 | 20773.50 | 5.5888 |
+| 369300 | 21676.00 | 5.8695 | 20617.50 | 5.5829 | 371800 | 21838.50 | 5.8737 | 20780.00 | 5.5890 |
+| 369400 | 21682.50 | 5.8697 | 20624.00 | 5.5831 | 371900 | 21845.00 | 5.8739 | 20786.50 | 5.5893 |
+| 369500 | 21689.00 | 5.8698 | 20630.50 | 5.5834 |
+| 369600 | 21695.50 | 5.8700 | 20637.00 | 5.5836 | 372000 | 21851.50 | 5.8741 | 20793.00 | 5.5895 |
+| 369700 | 21702.00 | 5.8702 | 20643.50 | 5.5839 | 372100 | 21858.00 | 5.8742 | 20799.50 | 5.5898 |
+| 369800 | 21708.50 | 5.8703 | 20650.00 | 5.5841 | 372200 | 21864.50 | 5.8744 | 20806.00 | 5.5900 |
+| 369900 | 21715.00 | 5.8705 | 20656.50 | 5.5844 | 372300 | 21871.00 | 5.8746 | 20812.50 | 5.5903 |
+| 372400 | 21877.50 | 5.8747 | 20819.00 | 5.5905 |
+| 370000 | 21721.50 | 5.8707 | 20663.00 | 5.5846 | 372500 | 21884.00 | 5.8749 | 20825.50 | 5.5907 |
+| 370100 | 21728.00 | 5.8709 | 20669.50 | 5.5848 | 372600 | 21890.50 | 5.8751 | 20832.00 | 5.5910 |
+| 370200 | 21734.50 | 5.8710 | 20676.00 | 5.5851 | 372700 | 21897.00 | 5.8752 | 20838.50 | 5.5912 |
+| 370300 | 21741.00 | 5.8712 | 20682.50 | 5.5853 | 372800 | 21903.50 | 5.8754 | 20845.00 | 5.5915 |
+| 370400 | 21747.50 | 5.8714 | 20689.00 | 5.5856 | 372900 | 21910.00 | 5.8756 | 20851.50 | 5.5917 |
+| 370500 | 21754.00 | 5.8715 | 20695.50 | 5.5858 |
+| 370600 | 21760.50 | 5.8717 | 20702.00 | 5.5861 | 373000 | 21916.50 | 5.8757 | 20858.00 | 5.5920 |
+| 370700 | 21767.00 | 5.8719 | 20708.50 | 5.5863 | 373100 | 21923.00 | 5.8759 | 20864.50 | 5.5922 |
+| 370800 | 21773.50 | 5.8720 | 20715.00 | 5.5866 | 373200 | 21929.50 | 5.8761 | 20871.00 | 5.5924 |
+| 370900 | 21780.00 | 5.8722 | 20721.50 | 5.5868 | 373300 | 21936.00 | 5.8762 | 20877.50 | 5.5927 |
+| 373400 | 21942.50 | 5.8764 | 20884.00 | 5.5929 |
+| 371000 | 21786.50 | 5.8724 | 20728.00 | 5.5871 | 373500 | 21949.00 | 5.8766 | 20890.50 | 5.5932 |
+| 371100 | 21793.00 | 5.8725 | 20734.50 | 5.5873 | 373600 | 21955.50 | 5.8767 | 20897.00 | 5.5934 |
+| 371200 | 21799.50 | 5.8727 | 20741.00 | 5.5876 | 373700 | 21962.00 | 5.8769 | 20903.50 | 5.5937 |
+| 371300 | 21806.00 | 5.8729 | 20747.50 | 5.5878 | 373800 | 21968.50 | 5.8771 | 20910.00 | 5.5939 |
+| 371400 | 21812.50 | 5.8731 | 20754.00 | 5.5881 | 373900 | 21975.00 | 5.8772 | 20916.50 | 5.5941 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 383500 | 23052.50 | 6.0111 | 21987.50 | 5.7334 | 386000 | 23215.00 | 6.0142 | 22150.00 | 5.7383 |
-| 383600 | 23059.00 | 6.0112 | 21994.00 | 5.7336 | 386100 | 23221.50 | 6.0144 | 22156.50 | 5.7385 |
-| 383700 | 23065.50 | 6.0113 | 22000.50 | 5.7338 | 386200 | 23228.00 | 6.0145 | 22163.00 | 5.7387 |
-| 383800 | 23072.00 | 6.0115 | 22007.00 | 5.7340 | 386300 | 23234.50 | 6.0146 | 22169.50 | 5.7389 |
-| 383900 | 23078.50 | 6.0116 | 22013.50 | 5.7342 | 386400 | 23241.00 | 6.0148 | 22176.00 | 5.7391 |
-| 386500 | 23247.50 | 6.0149 | 22182.50 | 5.7393 |
-| 384000 | 23085.00 | 6.0117 | 22020.00 | 5.7344 | 386600 | 23254.00 | 6.0150 | 22189.00 | 5.7395 |
-| 384100 | 23091.50 | 6.0118 | 22026.50 | 5.7346 | 386700 | 23260.50 | 6.0151 | 22195.50 | 5.7397 |
-| 384200 | 23098.00 | 6.0120 | 22033.00 | 5.7348 | 386800 | 23267.00 | 6.0153 | 22202.00 | 5.7399 |
-| 384300 | 23104.50 | 6.0121 | 22039.50 | 5.7350 | 386900 | 23273.50 | 6.0154 | 22208.50 | 5.7401 |
-| 384400 | 23111.00 | 6.0122 | 22046.00 | 5.7352 |
-| 384500 | 23117.50 | 6.0124 | 22052.50 | 5.7354 | 387000 | 23280.00 | 6.0155 | 22215.00 | 5.7403 |
-| 384600 | 23124.00 | 6.0125 | 22059.00 | 5.7356 | 387100 | 23286.50 | 6.0156 | 22221.50 | 5.7405 |
-| 384700 | 23130.50 | 6.0126 | 22065.50 | 5.7358 | 387200 | 23293.00 | 6.0158 | 22228.00 | 5.7407 |
-| 384800 | 23137.00 | 6.0127 | 22072.00 | 5.7360 | 387300 | 23299.50 | 6.0159 | 22234.50 | 5.7409 |
-| 384900 | 23143.50 | 6.0129 | 22078.50 | 5.7362 | 387400 | 23306.00 | 6.0160 | 22241.00 | 5.7411 |
-| 387500 | 23312.50 | 6.0161 | 22247.50 | 5.7413 |
-| 385000 | 23150.00 | 6.0130 | 22085.00 | 5.7364 | 387600 | 23319.00 | 6.0163 | 22254.00 | 5.7415 |
-| 385100 | 23156.50 | 6.0131 | 22091.50 | 5.7366 | 387700 | 23325.50 | 6.0164 | 22260.50 | 5.7417 |
-| 385200 | 23163.00 | 6.0132 | 22098.00 | 5.7368 | 387800 | 23332.00 | 6.0165 | 22267.00 | 5.7419 |
-| 385300 | 23169.50 | 6.0134 | 22104.50 | 5.7370 | 387900 | 23338.50 | 6.0166 | 22273.50 | 5.7421 |
-| 385400 | 23176.00 | 6.0135 | 22111.00 | 5.7372 |
-| 385500 | 23182.50 | 6.0136 | 22117.50 | 5.7374 | 388000 | 23345.00 | 6.0168 | 22280.00 | 5.7423 |
-| 385600 | 23189.00 | 6.0137 | 22124.00 | 5.7376 | 388100 | 23351.50 | 6.0169 | 22286.50 | 5.7425 |
-| 385700 | 23195.50 | 6.0139 | 22130.50 | 5.7377 | 388200 | 23358.00 | 6.0170 | 22293.00 | 5.7427 |
-| 385800 | 23202.00 | 6.0140 | 22137.00 | 5.7379 | 388300 | 23364.50 | 6.0171 | 22299.50 | 5.7429 |
+| 374000 | 21981.50 | 5.8774 | 20923.00 | 5.5944 | 376500 | 22144.00 | 5.8815 | 21085.50 | 5.6004 |
+| 374100 | 21988.00 | 5.8776 | 20929.50 | 5.5946 | 376600 | 22150.50 | 5.8817 | 21092.00 | 5.6006 |
+| 374200 | 21994.50 | 5.8777 | 20936.00 | 5.5949 | 376700 | 22157.00 | 5.8819 | 21098.50 | 5.6009 |
+| 374300 | 22001.00 | 5.8779 | 20942.50 | 5.5951 | 376800 | 22163.50 | 5.8820 | 21105.00 | 5.6011 |
+| 374400 | 22007.50 | 5.8781 | 20949.00 | 5.5954 | 376900 | 22170.00 | 5.8822 | 21111.50 | 5.6014 |
+| 374500 | 22014.00 | 5.8782 | 20955.50 | 5.5956 |
+| 374600 | 22020.50 | 5.8784 | 20962.00 | 5.5958 | 377000 | 22176.50 | 5.8824 | 21118.00 | 5.6016 |
+| 374700 | 22027.00 | 5.8786 | 20968.50 | 5.5961 | 377100 | 22183.00 | 5.8825 | 21124.50 | 5.6018 |
+| 374800 | 22033.50 | 5.8787 | 20975.00 | 5.5963 | 377200 | 22189.50 | 5.8827 | 21131.00 | 5.6021 |
+| 374900 | 22040.00 | 5.8789 | 20981.50 | 5.5966 | 377300 | 22196.00 | 5.8829 | 21137.50 | 5.6023 |
+| 377400 | 22202.50 | 5.8830 | 21144.00 | 5.6025 |
+| 375000 | 22046.50 | 5.8791 | 20988.00 | 5.5968 | 377500 | 22209.00 | 5.8832 | 21150.50 | 5.6028 |
+| 375100 | 22053.00 | 5.8792 | 20994.50 | 5.5970 | 377600 | 22215.50 | 5.8833 | 21157.00 | 5.6030 |
+| 375200 | 22059.50 | 5.8794 | 21001.00 | 5.5973 | 377700 | 22222.00 | 5.8835 | 21163.50 | 5.6033 |
+| 375300 | 22066.00 | 5.8796 | 21007.50 | 5.5975 | 377800 | 22228.50 | 5.8837 | 21170.00 | 5.6035 |
+| 375400 | 22072.50 | 5.8797 | 21014.00 | 5.5978 | 377900 | 22235.00 | 5.8838 | 21176.50 | 5.6037 |
+| 375500 | 22079.00 | 5.8799 | 21020.50 | 5.5980 |
+| 375600 | 22085.50 | 5.8801 | 21027.00 | 5.5982 | 378000 | 22241.50 | 5.8840 | 21183.00 | 5.6040 |
+| 375700 | 22092.00 | 5.8802 | 21033.50 | 5.5985 | 378100 | 22248.00 | 5.8842 | 21189.50 | 5.6042 |
+| 375800 | 22098.50 | 5.8804 | 21040.00 | 5.5987 | 378200 | 22254.50 | 5.8843 | 21196.00 | 5.6044 |
+| 375900 | 22105.00 | 5.8806 | 21046.50 | 5.5990 | 378300 | 22261.00 | 5.8845 | 21202.50 | 5.6047 |
+| 378400 | 22267.50 | 5.8847 | 21209.00 | 5.6049 |
+| 376000 | 22111.50 | 5.8807 | 21053.00 | 5.5992 | 378500 | 22274.00 | 5.8848 | 21215.50 | 5.6052 |
+| 376100 | 22118.00 | 5.8809 | 21059.50 | 5.5994 | 378600 | 22280.50 | 5.8850 | 21222.00 | 5.6054 |
+| 376200 | 22124.50 | 5.8811 | 21066.00 | 5.5997 | 378700 | 22287.00 | 5.8851 | 21228.50 | 5.6056 |
+| 376300 | 22131.00 | 5.8812 | 21072.50 | 5.5999 | 378800 | 22293.50 | 5.8853 | 21235.00 | 5.6059 |
 
 197
 
-| 385900 | 23208.50 | 6.0141 | 22143.50 | 5.7381 | 388400 | 23371.00 | 6.0173 | 22306.00 | 5.7430 |
+| 376400 | 22137.50 | 5.8814 | 21079.00 | 5.6002 | 378900 | 22300.00 | 5.8855 | 21241.50 | 5.6061 |
 |---|---|---|---|---|---|---|---|---|---|
 
 198
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 388500 | 23377.50 | 6.0174 | 22312.50 | 5.7432 | 391000 | 23540.00 | 6.0205 | 22475.00 | 5.7481 |
-| 388600 | 23384.00 | 6.0175 | 22319.00 | 5.7434 | 391100 | 23546.50 | 6.0206 | 22481.50 | 5.7483 |
-| 388700 | 23390.50 | 6.0176 | 22325.50 | 5.7436 | 391200 | 23553.00 | 6.0207 | 22488.00 | 5.7485 |
-| 388800 | 23397.00 | 6.0177 | 22332.00 | 5.7438 | 391300 | 23559.50 | 6.0208 | 22494.50 | 5.7487 |
-| 388900 | 23403.50 | 6.0179 | 22338.50 | 5.7440 | 391400 | 23566.00 | 6.0210 | 22501.00 | 5.7489 |
-| 391500 | 23572.50 | 6.0211 | 22507.50 | 5.7490 |
-| 389000 | 23410.00 | 6.0180 | 22345.00 | 5.7442 | 391600 | 23579.00 | 6.0212 | 22514.00 | 5.7492 |
-| 389100 | 23416.50 | 6.0181 | 22351.50 | 5.7444 | 391700 | 23585.50 | 6.0213 | 22520.50 | 5.7494 |
-| 389200 | 23423.00 | 6.0182 | 22358.00 | 5.7446 | 391800 | 23592.00 | 6.0214 | 22527.00 | 5.7496 |
-| 389300 | 23429.50 | 6.0184 | 22364.50 | 5.7448 | 391900 | 23598.50 | 6.0216 | 22533.50 | 5.7498 |
-| 389400 | 23436.00 | 6.0185 | 22371.00 | 5.7450 |
-| 389500 | 23442.50 | 6.0186 | 22377.50 | 5.7452 | 392000 | 23605.00 | 6.0217 | 22540.00 | 5.7500 |
-| 389600 | 23449.00 | 6.0187 | 22384.00 | 5.7454 | 392100 | 23611.50 | 6.0218 | 22546.50 | 5.7502 |
-| 389700 | 23455.50 | 6.0189 | 22390.50 | 5.7456 | 392200 | 23618.00 | 6.0219 | 22553.00 | 5.7504 |
-| 389800 | 23462.00 | 6.0190 | 22397.00 | 5.7458 | 392300 | 23624.50 | 6.0220 | 22559.50 | 5.7506 |
-| 389900 | 23468.50 | 6.0191 | 22403.50 | 5.7460 | 392400 | 23631.00 | 6.0222 | 22566.00 | 5.7508 |
-| 392500 | 23637.50 | 6.0223 | 22572.50 | 5.7510 |
-| 390000 | 23475.00 | 6.0192 | 22410.00 | 5.7462 | 392600 | 23644.00 | 6.0224 | 22579.00 | 5.7511 |
-| 390100 | 23481.50 | 6.0194 | 22416.50 | 5.7463 | 392700 | 23650.50 | 6.0225 | 22585.50 | 5.7513 |
-| 390200 | 23488.00 | 6.0195 | 22423.00 | 5.7465 | 392800 | 23657.00 | 6.0227 | 22592.00 | 5.7515 |
-| 390300 | 23494.50 | 6.0196 | 22429.50 | 5.7467 | 392900 | 23663.50 | 6.0228 | 22598.50 | 5.7517 |
-| 390400 | 23501.00 | 6.0197 | 22436.00 | 5.7469 |
-| 390500 | 23507.50 | 6.0198 | 22442.50 | 5.7471 | 393000 | 23670.00 | 6.0229 | 22605.00 | 5.7519 |
-| 390600 | 23514.00 | 6.0200 | 22449.00 | 5.7473 | 393100 | 23676.50 | 6.0230 | 22611.50 | 5.7521 |
-| 390700 | 23520.50 | 6.0201 | 22455.50 | 5.7475 | 393200 | 23683.00 | 6.0231 | 22618.00 | 5.7523 |
-| 390800 | 23527.00 | 6.0202 | 22462.00 | 5.7477 | 393300 | 23689.50 | 6.0233 | 22624.50 | 5.7525 |
-| 390900 | 23533.50 | 6.0203 | 22468.50 | 5.7479 | 393400 | 23696.00 | 6.0234 | 22631.00 | 5.7527 |
+| 379000 | 22306.50 | 5.8856 | 21248.00 | 5.6063 | 381500 | 22469.00 | 5.8897 | 21410.50 | 5.6122 |
+| 379100 | 22313.00 | 5.8858 | 21254.50 | 5.6066 | 381600 | 22475.50 | 5.8898 | 21417.00 | 5.6124 |
+| 379200 | 22319.50 | 5.8859 | 21261.00 | 5.6068 | 381700 | 22482.00 | 5.8900 | 21423.50 | 5.6127 |
+| 379300 | 22326.00 | 5.8861 | 21267.50 | 5.6070 | 381800 | 22488.50 | 5.8901 | 21430.00 | 5.6129 |
+| 379400 | 22332.50 | 5.8863 | 21274.00 | 5.6073 | 381900 | 22495.00 | 5.8903 | 21436.50 | 5.6131 |
+| 379500 | 22339.00 | 5.8864 | 21280.50 | 5.6075 |
+| 379600 | 22345.50 | 5.8866 | 21287.00 | 5.6077 | 382000 | 22501.50 | 5.8905 | 21443.00 | 5.6134 |
+| 379700 | 22352.00 | 5.8868 | 21293.50 | 5.6080 | 382100 | 22508.00 | 5.8906 | 21449.50 | 5.6136 |
+| 379800 | 22358.50 | 5.8869 | 21300.00 | 5.6082 | 382200 | 22514.50 | 5.8908 | 21456.00 | 5.6138 |
+| 379900 | 22365.00 | 5.8871 | 21306.50 | 5.6085 | 382300 | 22521.00 | 5.8909 | 21462.50 | 5.6141 |
+| 382400 | 22527.50 | 5.8911 | 21469.00 | 5.6143 |
+| 380000 | 22371.50 | 5.8872 | 21313.00 | 5.6087 | 382500 | 22534.00 | 5.8912 | 21475.50 | 5.6145 |
+| 380100 | 22378.00 | 5.8874 | 21319.50 | 5.6089 | 382600 | 22540.50 | 5.8914 | 21482.00 | 5.6147 |
+| 380200 | 22384.50 | 5.8876 | 21326.00 | 5.6092 | 382700 | 22547.00 | 5.8916 | 21488.50 | 5.6150 |
+| 380300 | 22391.00 | 5.8877 | 21332.50 | 5.6094 | 382800 | 22553.50 | 5.8917 | 21495.00 | 5.6152 |
+| 380400 | 22397.50 | 5.8879 | 21339.00 | 5.6096 | 382900 | 22560.00 | 5.8919 | 21501.50 | 5.6154 |
+| 380500 | 22404.00 | 5.8880 | 21345.50 | 5.6099 |
+| 380600 | 22410.50 | 5.8882 | 21352.00 | 5.6101 | 383000 | 22566.50 | 5.8920 | 21508.00 | 5.6157 |
+| 380700 | 22417.00 | 5.8884 | 21358.50 | 5.6103 | 383100 | 22573.00 | 5.8922 | 21514.50 | 5.6159 |
+| 380800 | 22423.50 | 5.8885 | 21365.00 | 5.6106 | 383200 | 22579.50 | 5.8924 | 21521.00 | 5.6161 |
+| 380900 | 22430.00 | 5.8887 | 21371.50 | 5.6108 | 383300 | 22586.00 | 5.8925 | 21527.50 | 5.6164 |
+| 383400 | 22592.50 | 5.8927 | 21534.00 | 5.6166 |
+| 381000 | 22436.50 | 5.8889 | 21378.00 | 5.6110 | 383500 | 22599.00 | 5.8928 | 21540.50 | 5.6168 |
+| 381100 | 22443.00 | 5.8890 | 21384.50 | 5.6113 | 383600 | 22605.50 | 5.8930 | 21547.00 | 5.6171 |
+| 381200 | 22449.50 | 5.8892 | 21391.00 | 5.6115 | 383700 | 22612.00 | 5.8932 | 21553.50 | 5.6173 |
+| 381300 | 22456.00 | 5.8893 | 21397.50 | 5.6117 | 383800 | 22618.50 | 5.8933 | 21560.00 | 5.6175 |
+| 381400 | 22462.50 | 5.8895 | 21404.00 | 5.6120 | 383900 | 22625.00 | 5.8935 | 21566.50 | 5.6177 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 393500 | 23702.50 | 6.0235 | 22637.50 | 5.7529 | 396000 | 23865.00 | 6.0265 | 22800.00 | 5.7576 |
-| 393600 | 23709.00 | 6.0236 | 22644.00 | 5.7530 | 396100 | 23871.50 | 6.0266 | 22806.50 | 5.7578 |
-| 393700 | 23715.50 | 6.0237 | 22650.50 | 5.7532 | 396200 | 23878.00 | 6.0268 | 22813.00 | 5.7580 |
-| 393800 | 23722.00 | 6.0239 | 22657.00 | 5.7534 | 396300 | 23884.50 | 6.0269 | 22819.50 | 5.7581 |
-| 393900 | 23728.50 | 6.0240 | 22663.50 | 5.7536 | 396400 | 23891.00 | 6.0270 | 22826.00 | 5.7583 |
-| 396500 | 23897.50 | 6.0271 | 22832.50 | 5.7585 |
-| 394000 | 23735.00 | 6.0241 | 22670.00 | 5.7538 | 396600 | 23904.00 | 6.0272 | 22839.00 | 5.7587 |
-| 394100 | 23741.50 | 6.0242 | 22676.50 | 5.7540 | 396700 | 23910.50 | 6.0274 | 22845.50 | 5.7589 |
-| 394200 | 23748.00 | 6.0244 | 22683.00 | 5.7542 | 396800 | 23917.00 | 6.0275 | 22852.00 | 5.7591 |
-| 394300 | 23754.50 | 6.0245 | 22689.50 | 5.7544 | 396900 | 23923.50 | 6.0276 | 22858.50 | 5.7593 |
-| 394400 | 23761.00 | 6.0246 | 22696.00 | 5.7546 |
-| 394500 | 23767.50 | 6.0247 | 22702.50 | 5.7548 | 397000 | 23930.00 | 6.0277 | 22865.00 | 5.7594 |
-| 394600 | 23774.00 | 6.0248 | 22709.00 | 5.7549 | 397100 | 23936.50 | 6.0278 | 22871.50 | 5.7596 |
-| 394700 | 23780.50 | 6.0250 | 22715.50 | 5.7551 | 397200 | 23943.00 | 6.0279 | 22878.00 | 5.7598 |
-| 394800 | 23787.00 | 6.0251 | 22722.00 | 5.7553 | 397300 | 23949.50 | 6.0281 | 22884.50 | 5.7600 |
-| 394900 | 23793.50 | 6.0252 | 22728.50 | 5.7555 | 397400 | 23956.00 | 6.0282 | 22891.00 | 5.7602 |
-| 397500 | 23962.50 | 6.0283 | 22897.50 | 5.7604 |
-| 395000 | 23800.00 | 6.0253 | 22735.00 | 5.7557 | 397600 | 23969.00 | 6.0284 | 22904.00 | 5.7606 |
-| 395100 | 23806.50 | 6.0254 | 22741.50 | 5.7559 | 397700 | 23975.50 | 6.0285 | 22910.50 | 5.7607 |
-| 395200 | 23813.00 | 6.0256 | 22748.00 | 5.7561 | 397800 | 23982.00 | 6.0287 | 22917.00 | 5.7609 |
-| 395300 | 23819.50 | 6.0257 | 22754.50 | 5.7563 | 397900 | 23988.50 | 6.0288 | 22923.50 | 5.7611 |
-| 395400 | 23826.00 | 6.0258 | 22761.00 | 5.7564 |
-| 395500 | 23832.50 | 6.0259 | 22767.50 | 5.7566 | 398000 | 23995.00 | 6.0289 | 22930.00 | 5.7613 |
-| 395600 | 23839.00 | 6.0260 | 22774.00 | 5.7568 | 398100 | 24001.50 | 6.0290 | 22936.50 | 5.7615 |
-| 395700 | 23845.50 | 6.0262 | 22780.50 | 5.7570 | 398200 | 24008.00 | 6.0291 | 22943.00 | 5.7617 |
-| 395800 | 23852.00 | 6.0263 | 22787.00 | 5.7572 | 398300 | 24014.50 | 6.0292 | 22949.50 | 5.7619 |
+| 384000 | 22631.50 | 5.8936 | 21573.00 | 5.6180 | 386500 | 22794.00 | 5.8975 | 21735.50 | 5.6237 |
+| 384100 | 22638.00 | 5.8938 | 21579.50 | 5.6182 | 386600 | 22800.50 | 5.8977 | 21742.00 | 5.6239 |
+| 384200 | 22644.50 | 5.8939 | 21586.00 | 5.6184 | 386700 | 22807.00 | 5.8979 | 21748.50 | 5.6241 |
+| 384300 | 22651.00 | 5.8941 | 21592.50 | 5.6187 | 386800 | 22813.50 | 5.8980 | 21755.00 | 5.6244 |
+| 384400 | 22657.50 | 5.8943 | 21599.00 | 5.6189 | 386900 | 22820.00 | 5.8982 | 21761.50 | 5.6246 |
+| 384500 | 22664.00 | 5.8944 | 21605.50 | 5.6191 |
+| 384600 | 22670.50 | 5.8946 | 21612.00 | 5.6193 | 387000 | 22826.50 | 5.8983 | 21768.00 | 5.6248 |
+| 384700 | 22677.00 | 5.8947 | 21618.50 | 5.6196 | 387100 | 22833.00 | 5.8985 | 21774.50 | 5.6250 |
+| 384800 | 22683.50 | 5.8949 | 21625.00 | 5.6198 | 387200 | 22839.50 | 5.8986 | 21781.00 | 5.6253 |
+| 384900 | 22690.00 | 5.8950 | 21631.50 | 5.6200 | 387300 | 22846.00 | 5.8988 | 21787.50 | 5.6255 |
+| 387400 | 22852.50 | 5.8989 | 21794.00 | 5.6257 |
+| 385000 | 22696.50 | 5.8952 | 21638.00 | 5.6203 | 387500 | 22859.00 | 5.8991 | 21800.50 | 5.6259 |
+| 385100 | 22703.00 | 5.8954 | 21644.50 | 5.6205 | 387600 | 22865.50 | 5.8993 | 21807.00 | 5.6262 |
+| 385200 | 22709.50 | 5.8955 | 21651.00 | 5.6207 | 387700 | 22872.00 | 5.8994 | 21813.50 | 5.6264 |
+| 385300 | 22716.00 | 5.8957 | 21657.50 | 5.6209 | 387800 | 22878.50 | 5.8996 | 21820.00 | 5.6266 |
+| 385400 | 22722.50 | 5.8958 | 21664.00 | 5.6212 | 387900 | 22885.00 | 5.8997 | 21826.50 | 5.6268 |
+| 385500 | 22729.00 | 5.8960 | 21670.50 | 5.6214 |
+| 385600 | 22735.50 | 5.8961 | 21677.00 | 5.6216 | 388000 | 22891.50 | 5.8999 | 21833.00 | 5.6271 |
+| 385700 | 22742.00 | 5.8963 | 21683.50 | 5.6219 | 388100 | 22898.00 | 5.9000 | 21839.50 | 5.6273 |
+| 385800 | 22748.50 | 5.8965 | 21690.00 | 5.6221 | 388200 | 22904.50 | 5.9002 | 21846.00 | 5.6275 |
+| 385900 | 22755.00 | 5.8966 | 21696.50 | 5.6223 | 388300 | 22911.00 | 5.9003 | 21852.50 | 5.6277 |
+| 388400 | 22917.50 | 5.9005 | 21859.00 | 5.6280 |
+| 386000 | 22761.50 | 5.8968 | 21703.00 | 5.6225 | 388500 | 22924.00 | 5.9006 | 21865.50 | 5.6282 |
+| 386100 | 22768.00 | 5.8969 | 21709.50 | 5.6228 | 388600 | 22930.50 | 5.9008 | 21872.00 | 5.6284 |
+| 386200 | 22774.50 | 5.8971 | 21716.00 | 5.6230 | 388700 | 22937.00 | 5.9010 | 21878.50 | 5.6286 |
+| 386300 | 22781.00 | 5.8972 | 21722.50 | 5.6232 | 388800 | 22943.50 | 5.9011 | 21885.00 | 5.6289 |
 
 199
 
-| 395900 | 23858.50 | 6.0264 | 22793.50 | 5.7574 | 398400 | 24021.00 | 6.0294 | 22956.00 | 5.7620 |
+| 386400 | 22787.50 | 5.8974 | 21729.00 | 5.6235 | 388900 | 22950.00 | 5.9013 | 21891.50 | 5.6291 |
 |---|---|---|---|---|---|---|---|---|---|
 
 200
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 398500 | 24027.50 | 6.0295 | 22962.50 | 5.7622 | 401000 | 24190.00 | 6.0324 | 23125.00 | 5.7668 |
-| 398600 | 24034.00 | 6.0296 | 22969.00 | 5.7624 | 401100 | 24196.50 | 6.0325 | 23131.50 | 5.7670 |
-| 398700 | 24040.50 | 6.0297 | 22975.50 | 5.7626 | 401200 | 24203.00 | 6.0327 | 23138.00 | 5.7672 |
-| 398800 | 24047.00 | 6.0298 | 22982.00 | 5.7628 | 401300 | 24209.50 | 6.0328 | 23144.50 | 5.7674 |
-| 398900 | 24053.50 | 6.0300 | 22988.50 | 5.7630 | 401400 | 24216.00 | 6.0329 | 23151.00 | 5.7676 |
-| 401500 | 24222.50 | 6.0330 | 23157.50 | 5.7677 |
-| 399000 | 24060.00 | 6.0301 | 22995.00 | 5.7632 | 401600 | 24229.00 | 6.0331 | 23164.00 | 5.7679 |
-| 399100 | 24066.50 | 6.0302 | 23001.50 | 5.7633 | 401700 | 24235.50 | 6.0332 | 23170.50 | 5.7681 |
-| 399200 | 24073.00 | 6.0303 | 23008.00 | 5.7635 | 401800 | 24242.00 | 6.0333 | 23177.00 | 5.7683 |
-| 399300 | 24079.50 | 6.0304 | 23014.50 | 5.7637 | 401900 | 24248.50 | 6.0335 | 23183.50 | 5.7685 |
-| 399400 | 24086.00 | 6.0305 | 23021.00 | 5.7639 |
-| 399500 | 24092.50 | 6.0307 | 23027.50 | 5.7641 | 402000 | 24255.00 | 6.0336 | 23190.00 | 5.7687 |
-| 399600 | 24099.00 | 6.0308 | 23034.00 | 5.7643 | 402100 | 24261.50 | 6.0337 | 23196.50 | 5.7688 |
-| 399700 | 24105.50 | 6.0309 | 23040.50 | 5.7644 | 402200 | 24268.00 | 6.0338 | 23203.00 | 5.7690 |
-| 399800 | 24112.00 | 6.0310 | 23047.00 | 5.7646 | 402300 | 24274.50 | 6.0339 | 23209.50 | 5.7692 |
-| 399900 | 24118.50 | 6.0311 | 23053.50 | 5.7648 | 402400 | 24281.00 | 6.0340 | 23216.00 | 5.7694 |
-| 402500 | 24287.50 | 6.0342 | 23222.50 | 5.7696 |
-| 400000 | 24125.00 | 6.0313 | 23060.00 | 5.7650 | 402600 | 24294.00 | 6.0343 | 23229.00 | 5.7697 |
-| 400100 | 24131.50 | 6.0314 | 23066.50 | 5.7652 | 402700 | 24300.50 | 6.0344 | 23235.50 | 5.7699 |
-| 400200 | 24138.00 | 6.0315 | 23073.00 | 5.7654 | 402800 | 24307.00 | 6.0345 | 23242.00 | 5.7701 |
-| 400300 | 24144.50 | 6.0316 | 23079.50 | 5.7656 | 402900 | 24313.50 | 6.0346 | 23248.50 | 5.7703 |
-| 400400 | 24151.00 | 6.0317 | 23086.00 | 5.7657 |
-| 400500 | 24157.50 | 6.0318 | 23092.50 | 5.7659 | 403000 | 24320.00 | 6.0347 | 23255.00 | 5.7705 |
-| 400600 | 24164.00 | 6.0320 | 23099.00 | 5.7661 | 403100 | 24326.50 | 6.0349 | 23261.50 | 5.7707 |
-| 400700 | 24170.50 | 6.0321 | 23105.50 | 5.7663 | 403200 | 24333.00 | 6.0350 | 23268.00 | 5.7708 |
-| 400800 | 24177.00 | 6.0322 | 23112.00 | 5.7665 | 403300 | 24339.50 | 6.0351 | 23274.50 | 5.7710 |
-| 400900 | 24183.50 | 6.0323 | 23118.50 | 5.7667 | 403400 | 24346.00 | 6.0352 | 23281.00 | 5.7712 |
+| 389000 | 22956.50 | 5.9014 | 21898.00 | 5.6293 | 391500 | 23119.00 | 5.9052 | 22060.50 | 5.6349 |
+| 389100 | 22963.00 | 5.9016 | 21904.50 | 5.6295 | 391600 | 23125.50 | 5.9054 | 22067.00 | 5.6351 |
+| 389200 | 22969.50 | 5.9017 | 21911.00 | 5.6298 | 391700 | 23132.00 | 5.9055 | 22073.50 | 5.6353 |
+| 389300 | 22976.00 | 5.9019 | 21917.50 | 5.6300 | 391800 | 23138.50 | 5.9057 | 22080.00 | 5.6355 |
+| 389400 | 22982.50 | 5.9020 | 21924.00 | 5.6302 | 391900 | 23145.00 | 5.9058 | 22086.50 | 5.6358 |
+| 389500 | 22989.00 | 5.9022 | 21930.50 | 5.6304 |
+| 389600 | 22995.50 | 5.9023 | 21937.00 | 5.6307 | 392000 | 23151.50 | 5.9060 | 22093.00 | 5.6360 |
+| 389700 | 23002.00 | 5.9025 | 21943.50 | 5.6309 | 392100 | 23158.00 | 5.9062 | 22099.50 | 5.6362 |
+| 389800 | 23008.50 | 5.9026 | 21950.00 | 5.6311 | 392200 | 23164.50 | 5.9063 | 22106.00 | 5.6364 |
+| 389900 | 23015.00 | 5.9028 | 21956.50 | 5.6313 | 392300 | 23171.00 | 5.9065 | 22112.50 | 5.6366 |
+| 392400 | 23177.50 | 5.9066 | 22119.00 | 5.6369 |
+| 390000 | 23021.50 | 5.9030 | 21963.00 | 5.6315 | 392500 | 23184.00 | 5.9068 | 22125.50 | 5.6371 |
+| 390100 | 23028.00 | 5.9031 | 21969.50 | 5.6318 | 392600 | 23190.50 | 5.9069 | 22132.00 | 5.6373 |
+| 390200 | 23034.50 | 5.9033 | 21976.00 | 5.6320 | 392700 | 23197.00 | 5.9071 | 22138.50 | 5.6375 |
+| 390300 | 23041.00 | 5.9034 | 21982.50 | 5.6322 | 392800 | 23203.50 | 5.9072 | 22145.00 | 5.6377 |
+| 390400 | 23047.50 | 5.9036 | 21989.00 | 5.6324 | 392900 | 23210.00 | 5.9074 | 22151.50 | 5.6380 |
+| 390500 | 23054.00 | 5.9037 | 21995.50 | 5.6327 |
+| 390600 | 23060.50 | 5.9039 | 22002.00 | 5.6329 | 393000 | 23216.50 | 5.9075 | 22158.00 | 5.6382 |
+| 390700 | 23067.00 | 5.9040 | 22008.50 | 5.6331 | 393100 | 23223.00 | 5.9077 | 22164.50 | 5.6384 |
+| 390800 | 23073.50 | 5.9042 | 22015.00 | 5.6333 | 393200 | 23229.50 | 5.9078 | 22171.00 | 5.6386 |
+| 390900 | 23080.00 | 5.9043 | 22021.50 | 5.6335 | 393300 | 23236.00 | 5.9080 | 22177.50 | 5.6388 |
+| 393400 | 23242.50 | 5.9081 | 22184.00 | 5.6390 |
+| 391000 | 23086.50 | 5.9045 | 22028.00 | 5.6338 | 393500 | 23249.00 | 5.9083 | 22190.50 | 5.6393 |
+| 391100 | 23093.00 | 5.9046 | 22034.50 | 5.6340 | 393600 | 23255.50 | 5.9084 | 22197.00 | 5.6395 |
+| 391200 | 23099.50 | 5.9048 | 22041.00 | 5.6342 | 393700 | 23262.00 | 5.9086 | 22203.50 | 5.6397 |
+| 391300 | 23106.00 | 5.9049 | 22047.50 | 5.6344 | 393800 | 23268.50 | 5.9087 | 22210.00 | 5.6399 |
+| 391400 | 23112.50 | 5.9051 | 22054.00 | 5.6346 | 393900 | 23275.00 | 5.9089 | 22216.50 | 5.6401 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 403500 | 24352.50 | 6.0353 | 23287.50 | 5.7714 | 406000 | 24515.00 | 6.0382 | 23450.00 | 5.7759 |
-| 403600 | 24359.00 | 6.0354 | 23294.00 | 5.7716 | 406100 | 24521.50 | 6.0383 | 23456.50 | 5.7760 |
-| 403700 | 24365.50 | 6.0355 | 23300.50 | 5.7717 | 406200 | 24528.00 | 6.0384 | 23463.00 | 5.7762 |
-| 403800 | 24372.00 | 6.0357 | 23307.00 | 5.7719 | 406300 | 24534.50 | 6.0385 | 23469.50 | 5.7764 |
-| 403900 | 24378.50 | 6.0358 | 23313.50 | 5.7721 | 406400 | 24541.00 | 6.0386 | 23476.00 | 5.7766 |
-| 406500 | 24547.50 | 6.0387 | 23482.50 | 5.7768 |
-| 404000 | 24385.00 | 6.0359 | 23320.00 | 5.7723 | 406600 | 24554.00 | 6.0389 | 23489.00 | 5.7769 |
-| 404100 | 24391.50 | 6.0360 | 23326.50 | 5.7725 | 406700 | 24560.50 | 6.0390 | 23495.50 | 5.7771 |
-| 404200 | 24398.00 | 6.0361 | 23333.00 | 5.7726 | 406800 | 24567.00 | 6.0391 | 23502.00 | 5.7773 |
-| 404300 | 24404.50 | 6.0362 | 23339.50 | 5.7728 | 406900 | 24573.50 | 6.0392 | 23508.50 | 5.7775 |
-| 404400 | 24411.00 | 6.0364 | 23346.00 | 5.7730 |
-| 404500 | 24417.50 | 6.0365 | 23352.50 | 5.7732 | 407000 | 24580.00 | 6.0393 | 23515.00 | 5.7776 |
-| 404600 | 24424.00 | 6.0366 | 23359.00 | 5.7734 | 407100 | 24586.50 | 6.0394 | 23521.50 | 5.7778 |
-| 404700 | 24430.50 | 6.0367 | 23365.50 | 5.7735 | 407200 | 24593.00 | 6.0395 | 23528.00 | 5.7780 |
-| 404800 | 24437.00 | 6.0368 | 23372.00 | 5.7737 | 407300 | 24599.50 | 6.0397 | 23534.50 | 5.7782 |
-| 404900 | 24443.50 | 6.0369 | 23378.50 | 5.7739 | 407400 | 24606.00 | 6.0398 | 23541.00 | 5.7784 |
-| 407500 | 24612.50 | 6.0399 | 23547.50 | 5.7785 |
-| 405000 | 24450.00 | 6.0370 | 23385.00 | 5.7741 | 407600 | 24619.00 | 6.0400 | 23554.00 | 5.7787 |
-| 405100 | 24456.50 | 6.0372 | 23391.50 | 5.7743 | 407700 | 24625.50 | 6.0401 | 23560.50 | 5.7789 |
-| 405200 | 24463.00 | 6.0373 | 23398.00 | 5.7744 | 407800 | 24632.00 | 6.0402 | 23567.00 | 5.7791 |
-| 405300 | 24469.50 | 6.0374 | 23404.50 | 5.7746 | 407900 | 24638.50 | 6.0403 | 23573.50 | 5.7792 |
-| 405400 | 24476.00 | 6.0375 | 23411.00 | 5.7748 |
-| 405500 | 24482.50 | 6.0376 | 23417.50 | 5.7750 | 408000 | 24645.00 | 6.0404 | 23580.00 | 5.7794 |
-| 405600 | 24489.00 | 6.0377 | 23424.00 | 5.7751 | 408100 | 24651.50 | 6.0406 | 23586.50 | 5.7796 |
-| 405700 | 24495.50 | 6.0378 | 23430.50 | 5.7753 | 408200 | 24658.00 | 6.0407 | 23593.00 | 5.7798 |
-| 405800 | 24502.00 | 6.0379 | 23437.00 | 5.7755 | 408300 | 24664.50 | 6.0408 | 23599.50 | 5.7799 |
+| 394000 | 23281.50 | 5.9090 | 22223.00 | 5.6404 | 396500 | 23444.00 | 5.9127 | 22385.50 | 5.6458 |
+| 394100 | 23288.00 | 5.9092 | 22229.50 | 5.6406 | 396600 | 23450.50 | 5.9129 | 22392.00 | 5.6460 |
+| 394200 | 23294.50 | 5.9093 | 22236.00 | 5.6408 | 396700 | 23457.00 | 5.9130 | 22398.50 | 5.6462 |
+| 394300 | 23301.00 | 5.9095 | 22242.50 | 5.6410 | 396800 | 23463.50 | 5.9132 | 22405.00 | 5.6464 |
+| 394400 | 23307.50 | 5.9096 | 22249.00 | 5.6412 | 396900 | 23470.00 | 5.9133 | 22411.50 | 5.6466 |
+| 394500 | 23314.00 | 5.9098 | 22255.50 | 5.6414 |
+| 394600 | 23320.50 | 5.9099 | 22262.00 | 5.6417 | 397000 | 23476.50 | 5.9135 | 22418.00 | 5.6469 |
+| 394700 | 23327.00 | 5.9101 | 22268.50 | 5.6419 | 397100 | 23483.00 | 5.9136 | 22424.50 | 5.6471 |
+| 394800 | 23333.50 | 5.9102 | 22275.00 | 5.6421 | 397200 | 23489.50 | 5.9138 | 22431.00 | 5.6473 |
+| 394900 | 23340.00 | 5.9104 | 22281.50 | 5.6423 | 397300 | 23496.00 | 5.9139 | 22437.50 | 5.6475 |
+| 397400 | 23502.50 | 5.9141 | 22444.00 | 5.6477 |
+| 395000 | 23346.50 | 5.9105 | 22288.00 | 5.6425 | 397500 | 23509.00 | 5.9142 | 22450.50 | 5.6479 |
+| 395100 | 23353.00 | 5.9107 | 22294.50 | 5.6428 | 397600 | 23515.50 | 5.9144 | 22457.00 | 5.6481 |
+| 395200 | 23359.50 | 5.9108 | 22301.00 | 5.6430 | 397700 | 23522.00 | 5.9145 | 22463.50 | 5.6484 |
+| 395300 | 23366.00 | 5.9110 | 22307.50 | 5.6432 | 397800 | 23528.50 | 5.9147 | 22470.00 | 5.6486 |
+| 395400 | 23372.50 | 5.9111 | 22314.00 | 5.6434 | 397900 | 23535.00 | 5.9148 | 22476.50 | 5.6488 |
+| 395500 | 23379.00 | 5.9113 | 22320.50 | 5.6436 |
+| 395600 | 23385.50 | 5.9114 | 22327.00 | 5.6438 | 398000 | 23541.50 | 5.9150 | 22483.00 | 5.6490 |
+| 395700 | 23392.00 | 5.9116 | 22333.50 | 5.6441 | 398100 | 23548.00 | 5.9151 | 22489.50 | 5.6492 |
+| 395800 | 23398.50 | 5.9117 | 22340.00 | 5.6443 | 398200 | 23554.50 | 5.9152 | 22496.00 | 5.6494 |
+| 395900 | 23405.00 | 5.9119 | 22346.50 | 5.6445 | 398300 | 23561.00 | 5.9154 | 22502.50 | 5.6496 |
+| 398400 | 23567.50 | 5.9155 | 22509.00 | 5.6499 |
+| 396000 | 23411.50 | 5.9120 | 22353.00 | 5.6447 | 398500 | 23574.00 | 5.9157 | 22515.50 | 5.6501 |
+| 396100 | 23418.00 | 5.9121 | 22359.50 | 5.6449 | 398600 | 23580.50 | 5.9158 | 22522.00 | 5.6503 |
+| 396200 | 23424.50 | 5.9123 | 22366.00 | 5.6451 | 398700 | 23587.00 | 5.9160 | 22528.50 | 5.6505 |
+| 396300 | 23431.00 | 5.9124 | 22372.50 | 5.6453 | 398800 | 23593.50 | 5.9161 | 22535.00 | 5.6507 |
 
 201
 
-| 405900 | 24508.50 | 6.0381 | 23443.50 | 5.7757 | 408400 | 24671.00 | 6.0409 | 23606.00 | 5.7801 |
+| 396400 | 23437.50 | 5.9126 | 22379.00 | 5.6456 | 398900 | 23600.00 | 5.9163 | 22541.50 | 5.6509 |
 |---|---|---|---|---|---|---|---|---|---|
 
 202
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 408500 | 24677.50 | 6.0410 | 23612.50 | 5.7803 | 411000 | 24840.00 | 6.0438 | 23775.00 | 5.7847 |
-| 408600 | 24684.00 | 6.0411 | 23619.00 | 5.7805 | 411100 | 24846.50 | 6.0439 | 23781.50 | 5.7848 |
-| 408700 | 24690.50 | 6.0412 | 23625.50 | 5.7806 | 411200 | 24853.00 | 6.0440 | 23788.00 | 5.7850 |
-| 408800 | 24697.00 | 6.0413 | 23632.00 | 5.7808 | 411300 | 24859.50 | 6.0441 | 23794.50 | 5.7852 |
-| 408900 | 24703.50 | 6.0415 | 23638.50 | 5.7810 | 411400 | 24866.00 | 6.0442 | 23801.00 | 5.7854 |
-| 411500 | 24872.50 | 6.0443 | 23807.50 | 5.7855 |
-| 409000 | 24710.00 | 6.0416 | 23645.00 | 5.7812 | 411600 | 24879.00 | 6.0445 | 23814.00 | 5.7857 |
-| 409100 | 24716.50 | 6.0417 | 23651.50 | 5.7813 | 411700 | 24885.50 | 6.0446 | 23820.50 | 5.7859 |
-| 409200 | 24723.00 | 6.0418 | 23658.00 | 5.7815 | 411800 | 24892.00 | 6.0447 | 23827.00 | 5.7861 |
-| 409300 | 24729.50 | 6.0419 | 23664.50 | 5.7817 | 411900 | 24898.50 | 6.0448 | 23833.50 | 5.7862 |
-| 409400 | 24736.00 | 6.0420 | 23671.00 | 5.7819 |
-| 409500 | 24742.50 | 6.0421 | 23677.50 | 5.7821 | 412000 | 24905.00 | 6.0449 | 23840.00 | 5.7864 |
-| 409600 | 24749.00 | 6.0422 | 23684.00 | 5.7822 | 412100 | 24911.50 | 6.0450 | 23846.50 | 5.7866 |
-| 409700 | 24755.50 | 6.0423 | 23690.50 | 5.7824 | 412200 | 24918.00 | 6.0451 | 23853.00 | 5.7868 |
-| 409800 | 24762.00 | 6.0425 | 23697.00 | 5.7826 | 412300 | 24924.50 | 6.0452 | 23859.50 | 5.7869 |
-| 409900 | 24768.50 | 6.0426 | 23703.50 | 5.7828 | 412400 | 24931.00 | 6.0453 | 23866.00 | 5.7871 |
-| 412500 | 24937.50 | 6.0455 | 23872.50 | 5.7873 |
-| 410000 | 24775.00 | 6.0427 | 23710.00 | 5.7829 | 412600 | 24944.00 | 6.0456 | 23879.00 | 5.7874 |
-| 410100 | 24781.50 | 6.0428 | 23716.50 | 5.7831 | 412700 | 24950.50 | 6.0457 | 23885.50 | 5.7876 |
-| 410200 | 24788.00 | 6.0429 | 23723.00 | 5.7833 | 412800 | 24957.00 | 6.0458 | 23892.00 | 5.7878 |
-| 410300 | 24794.50 | 6.0430 | 23729.50 | 5.7835 | 412900 | 24963.50 | 6.0459 | 23898.50 | 5.7880 |
-| 410400 | 24801.00 | 6.0431 | 23736.00 | 5.7836 |
-| 410500 | 24807.50 | 6.0432 | 23742.50 | 5.7838 | 413000 | 24970.00 | 6.0460 | 23905.00 | 5.7881 |
-| 410600 | 24814.00 | 6.0434 | 23749.00 | 5.7840 | 413100 | 24976.50 | 6.0461 | 23911.50 | 5.7883 |
-| 410700 | 24820.50 | 6.0435 | 23755.50 | 5.7841 | 413200 | 24983.00 | 6.0462 | 23918.00 | 5.7885 |
-| 410800 | 24827.00 | 6.0436 | 23762.00 | 5.7843 | 413300 | 24989.50 | 6.0463 | 23924.50 | 5.7887 |
-| 410900 | 24833.50 | 6.0437 | 23768.50 | 5.7845 | 413400 | 24996.00 | 6.0464 | 23931.00 | 5.7888 |
+| 399000 | 23606.50 | 5.9164 | 22548.00 | 5.6511 | 401500 | 23769.00 | 5.9201 | 22710.50 | 5.6564 |
+| 399100 | 23613.00 | 5.9166 | 22554.50 | 5.6513 | 401600 | 23775.50 | 5.9202 | 22717.00 | 5.6566 |
+| 399200 | 23619.50 | 5.9167 | 22561.00 | 5.6516 | 401700 | 23782.00 | 5.9203 | 22723.50 | 5.6568 |
+| 399300 | 23626.00 | 5.9169 | 22567.50 | 5.6518 | 401800 | 23788.50 | 5.9205 | 22730.00 | 5.6570 |
+| 399400 | 23632.50 | 5.9170 | 22574.00 | 5.6520 | 401900 | 23795.00 | 5.9206 | 22736.50 | 5.6573 |
+| 399500 | 23639.00 | 5.9172 | 22580.50 | 5.6522 |
+| 399600 | 23645.50 | 5.9173 | 22587.00 | 5.6524 | 402000 | 23801.50 | 5.9208 | 22743.00 | 5.6575 |
+| 399700 | 23652.00 | 5.9174 | 22593.50 | 5.6526 | 402100 | 23808.00 | 5.9209 | 22749.50 | 5.6577 |
+| 399800 | 23658.50 | 5.9176 | 22600.00 | 5.6528 | 402200 | 23814.50 | 5.9211 | 22756.00 | 5.6579 |
+| 399900 | 23665.00 | 5.9177 | 22606.50 | 5.6530 | 402300 | 23821.00 | 5.9212 | 22762.50 | 5.6581 |
+| 402400 | 23827.50 | 5.9214 | 22769.00 | 5.6583 |
+| 400000 | 23671.50 | 5.9179 | 22613.00 | 5.6533 | 402500 | 23834.00 | 5.9215 | 22775.50 | 5.6585 |
+| 400100 | 23678.00 | 5.9180 | 22619.50 | 5.6535 | 402600 | 23840.50 | 5.9216 | 22782.00 | 5.6587 |
+| 400200 | 23684.50 | 5.9182 | 22626.00 | 5.6537 | 402700 | 23847.00 | 5.9218 | 22788.50 | 5.6589 |
+| 400300 | 23691.00 | 5.9183 | 22632.50 | 5.6539 | 402800 | 23853.50 | 5.9219 | 22795.00 | 5.6591 |
+| 400400 | 23697.50 | 5.9185 | 22639.00 | 5.6541 | 402900 | 23860.00 | 5.9221 | 22801.50 | 5.6593 |
+| 400500 | 23704.00 | 5.9186 | 22645.50 | 5.6543 |
+| 400600 | 23710.50 | 5.9188 | 22652.00 | 5.6545 | 403000 | 23866.50 | 5.9222 | 22808.00 | 5.6596 |
+| 400700 | 23717.00 | 5.9189 | 22658.50 | 5.6547 | 403100 | 23873.00 | 5.9224 | 22814.50 | 5.6598 |
+| 400800 | 23723.50 | 5.9190 | 22665.00 | 5.6549 | 403200 | 23879.50 | 5.9225 | 22821.00 | 5.6600 |
+| 400900 | 23730.00 | 5.9192 | 22671.50 | 5.6552 | 403300 | 23886.00 | 5.9226 | 22827.50 | 5.6602 |
+| 403400 | 23892.50 | 5.9228 | 22834.00 | 5.6604 |
+| 401000 | 23736.50 | 5.9193 | 22678.00 | 5.6554 | 403500 | 23899.00 | 5.9229 | 22840.50 | 5.6606 |
+| 401100 | 23743.00 | 5.9195 | 22684.50 | 5.6556 | 403600 | 23905.50 | 5.9231 | 22847.00 | 5.6608 |
+| 401200 | 23749.50 | 5.9196 | 22691.00 | 5.6558 | 403700 | 23912.00 | 5.9232 | 22853.50 | 5.6610 |
+| 401300 | 23756.00 | 5.9198 | 22697.50 | 5.6560 | 403800 | 23918.50 | 5.9234 | 22860.00 | 5.6612 |
+| 401400 | 23762.50 | 5.9199 | 22704.00 | 5.6562 | 403900 | 23925.00 | 5.9235 | 22866.50 | 5.6614 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 413500 | 25002.50 | 6.0466 | 23937.50 | 5.7890 | 416000 | 25165.00 | 6.0493 | 24100.00 | 5.7933 |
-| 413600 | 25009.00 | 6.0467 | 23944.00 | 5.7892 | 416100 | 25171.50 | 6.0494 | 24106.50 | 5.7934 |
-| 413700 | 25015.50 | 6.0468 | 23950.50 | 5.7893 | 416200 | 25178.00 | 6.0495 | 24113.00 | 5.7936 |
-| 413800 | 25022.00 | 6.0469 | 23957.00 | 5.7895 | 416300 | 25184.50 | 6.0496 | 24119.50 | 5.7938 |
-| 413900 | 25028.50 | 6.0470 | 23963.50 | 5.7897 | 416400 | 25191.00 | 6.0497 | 24126.00 | 5.7939 |
-| 416500 | 25197.50 | 6.0498 | 24132.50 | 5.7941 |
-| 414000 | 25035.00 | 6.0471 | 23970.00 | 5.7899 | 416600 | 25204.00 | 6.0499 | 24139.00 | 5.7943 |
-| 414100 | 25041.50 | 6.0472 | 23976.50 | 5.7900 | 416700 | 25210.50 | 6.0500 | 24145.50 | 5.7945 |
-| 414200 | 25048.00 | 6.0473 | 23983.00 | 5.7902 | 416800 | 25217.00 | 6.0501 | 24152.00 | 5.7946 |
-| 414300 | 25054.50 | 6.0474 | 23989.50 | 5.7904 | 416900 | 25223.50 | 6.0503 | 24158.50 | 5.7948 |
-| 414400 | 25061.00 | 6.0475 | 23996.00 | 5.7905 |
-| 414500 | 25067.50 | 6.0476 | 24002.50 | 5.7907 | 417000 | 25230.00 | 6.0504 | 24165.00 | 5.7950 |
-| 414600 | 25074.00 | 6.0478 | 24009.00 | 5.7909 | 417100 | 25236.50 | 6.0505 | 24171.50 | 5.7951 |
-| 414700 | 25080.50 | 6.0479 | 24015.50 | 5.7911 | 417200 | 25243.00 | 6.0506 | 24178.00 | 5.7953 |
-| 414800 | 25087.00 | 6.0480 | 24022.00 | 5.7912 | 417300 | 25249.50 | 6.0507 | 24184.50 | 5.7955 |
-| 414900 | 25093.50 | 6.0481 | 24028.50 | 5.7914 | 417400 | 25256.00 | 6.0508 | 24191.00 | 5.7956 |
-| 417500 | 25262.50 | 6.0509 | 24197.50 | 5.7958 |
-| 415000 | 25100.00 | 6.0482 | 24035.00 | 5.7916 | 417600 | 25269.00 | 6.0510 | 24204.00 | 5.7960 |
-| 415100 | 25106.50 | 6.0483 | 24041.50 | 5.7917 | 417700 | 25275.50 | 6.0511 | 24210.50 | 5.7961 |
-| 415200 | 25113.00 | 6.0484 | 24048.00 | 5.7919 | 417800 | 25282.00 | 6.0512 | 24217.00 | 5.7963 |
-| 415300 | 25119.50 | 6.0485 | 24054.50 | 5.7921 | 417900 | 25288.50 | 6.0513 | 24223.50 | 5.7965 |
-| 415400 | 25126.00 | 6.0486 | 24061.00 | 5.7922 |
-| 415500 | 25132.50 | 6.0487 | 24067.50 | 5.7924 | 418000 | 25295.00 | 6.0514 | 24230.00 | 5.7967 |
-| 415600 | 25139.00 | 6.0488 | 24074.00 | 5.7926 | 418100 | 25301.50 | 6.0515 | 24236.50 | 5.7968 |
-| 415700 | 25145.50 | 6.0490 | 24080.50 | 5.7928 | 418200 | 25308.00 | 6.0516 | 24243.00 | 5.7970 |
-| 415800 | 25152.00 | 6.0491 | 24087.00 | 5.7929 | 418300 | 25314.50 | 6.0518 | 24249.50 | 5.7972 |
+| 404000 | 23931.50 | 5.9236 | 22873.00 | 5.6616 | 406500 | 24094.00 | 5.9272 | 23035.50 | 5.6668 |
+| 404100 | 23938.00 | 5.9238 | 22879.50 | 5.6618 | 406600 | 24100.50 | 5.9273 | 23042.00 | 5.6670 |
+| 404200 | 23944.50 | 5.9239 | 22886.00 | 5.6621 | 406700 | 24107.00 | 5.9275 | 23048.50 | 5.6672 |
+| 404300 | 23951.00 | 5.9241 | 22892.50 | 5.6623 | 406800 | 24113.50 | 5.9276 | 23055.00 | 5.6674 |
+| 404400 | 23957.50 | 5.9242 | 22899.00 | 5.6625 | 406900 | 24120.00 | 5.9278 | 23061.50 | 5.6676 |
+| 404500 | 23964.00 | 5.9244 | 22905.50 | 5.6627 |
+| 404600 | 23970.50 | 5.9245 | 22912.00 | 5.6629 | 407000 | 24126.50 | 5.9279 | 23068.00 | 5.6678 |
+| 404700 | 23977.00 | 5.9246 | 22918.50 | 5.6631 | 407100 | 24133.00 | 5.9280 | 23074.50 | 5.6680 |
+| 404800 | 23983.50 | 5.9248 | 22925.00 | 5.6633 | 407200 | 24139.50 | 5.9282 | 23081.00 | 5.6682 |
+| 404900 | 23990.00 | 5.9249 | 22931.50 | 5.6635 | 407300 | 24146.00 | 5.9283 | 23087.50 | 5.6684 |
+| 407400 | 24152.50 | 5.9285 | 23094.00 | 5.6686 |
+| 405000 | 23996.50 | 5.9251 | 22938.00 | 5.6637 | 407500 | 24159.00 | 5.9286 | 23100.50 | 5.6688 |
+| 405100 | 24003.00 | 5.9252 | 22944.50 | 5.6639 | 407600 | 24165.50 | 5.9287 | 23107.00 | 5.6690 |
+| 405200 | 24009.50 | 5.9254 | 22951.00 | 5.6641 | 407700 | 24172.00 | 5.9289 | 23113.50 | 5.6692 |
+| 405300 | 24016.00 | 5.9255 | 22957.50 | 5.6643 | 407800 | 24178.50 | 5.9290 | 23120.00 | 5.6695 |
+| 405400 | 24022.50 | 5.9256 | 22964.00 | 5.6645 | 407900 | 24185.00 | 5.9292 | 23126.50 | 5.6697 |
+| 405500 | 24029.00 | 5.9258 | 22970.50 | 5.6647 |
+| 405600 | 24035.50 | 5.9259 | 22977.00 | 5.6649 | 408000 | 24191.50 | 5.9293 | 23133.00 | 5.6699 |
+| 405700 | 24042.00 | 5.9261 | 22983.50 | 5.6652 | 408100 | 24198.00 | 5.9294 | 23139.50 | 5.6701 |
+| 405800 | 24048.50 | 5.9262 | 22990.00 | 5.6654 | 408200 | 24204.50 | 5.9296 | 23146.00 | 5.6703 |
+| 405900 | 24055.00 | 5.9263 | 22996.50 | 5.6656 | 408300 | 24211.00 | 5.9297 | 23152.50 | 5.6705 |
+| 408400 | 24217.50 | 5.9299 | 23159.00 | 5.6707 |
+| 406000 | 24061.50 | 5.9265 | 23003.00 | 5.6658 | 408500 | 24224.00 | 5.9300 | 23165.50 | 5.6709 |
+| 406100 | 24068.00 | 5.9266 | 23009.50 | 5.6660 | 408600 | 24230.50 | 5.9301 | 23172.00 | 5.6711 |
+| 406200 | 24074.50 | 5.9268 | 23016.00 | 5.6662 | 408700 | 24237.00 | 5.9303 | 23178.50 | 5.6713 |
+| 406300 | 24081.00 | 5.9269 | 23022.50 | 5.6664 | 408800 | 24243.50 | 5.9304 | 23185.00 | 5.6715 |
 
 203
 
-| 415900 | 25158.50 | 6.0492 | 24093.50 | 5.7931 | 418400 | 25321.00 | 6.0519 | 24256.00 | 5.7973 |
+| 406400 | 24087.50 | 5.9270 | 23029.00 | 5.6666 | 408900 | 24250.00 | 5.9306 | 23191.50 | 5.6717 |
 |---|---|---|---|---|---|---|---|---|---|
 
 204
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 418500 | 25327.50 | 6.0520 | 24262.50 | 5.7975 | 421000 | 25490.00 | 6.0546 | 24425.00 | 5.8017 |
-| 418600 | 25334.00 | 6.0521 | 24269.00 | 5.7977 | 421100 | 25496.50 | 6.0547 | 24431.50 | 5.8018 |
-| 418700 | 25340.50 | 6.0522 | 24275.50 | 5.7978 | 421200 | 25503.00 | 6.0548 | 24438.00 | 5.8020 |
-| 418800 | 25347.00 | 6.0523 | 24282.00 | 5.7980 | 421300 | 25509.50 | 6.0549 | 24444.50 | 5.8022 |
-| 418900 | 25353.50 | 6.0524 | 24288.50 | 5.7982 | 421400 | 25516.00 | 6.0551 | 24451.00 | 5.8023 |
-| 421500 | 25522.50 | 6.0552 | 24457.50 | 5.8025 |
-| 419000 | 25360.00 | 6.0525 | 24295.00 | 5.7983 | 421600 | 25529.00 | 6.0553 | 24464.00 | 5.8027 |
-| 419100 | 25366.50 | 6.0526 | 24301.50 | 5.7985 | 421700 | 25535.50 | 6.0554 | 24470.50 | 5.8028 |
-| 419200 | 25373.00 | 6.0527 | 24308.00 | 5.7987 | 421800 | 25542.00 | 6.0555 | 24477.00 | 5.8030 |
-| 419300 | 25379.50 | 6.0528 | 24314.50 | 5.7988 | 421900 | 25548.50 | 6.0556 | 24483.50 | 5.8032 |
-| 419400 | 25386.00 | 6.0529 | 24321.00 | 5.7990 |
-| 419500 | 25392.50 | 6.0530 | 24327.50 | 5.7992 | 422000 | 25555.00 | 6.0557 | 24490.00 | 5.8033 |
-| 419600 | 25399.00 | 6.0531 | 24334.00 | 5.7993 | 422100 | 25561.50 | 6.0558 | 24496.50 | 5.8035 |
-| 419700 | 25405.50 | 6.0533 | 24340.50 | 5.7995 | 422200 | 25568.00 | 6.0559 | 24503.00 | 5.8036 |
-| 419800 | 25412.00 | 6.0534 | 24347.00 | 5.7997 | 422300 | 25574.50 | 6.0560 | 24509.50 | 5.8038 |
-| 419900 | 25418.50 | 6.0535 | 24353.50 | 5.7998 | 422400 | 25581.00 | 6.0561 | 24516.00 | 5.8040 |
-| 422500 | 25587.50 | 6.0562 | 24522.50 | 5.8041 |
-| 420000 | 25425.00 | 6.0536 | 24360.00 | 5.8000 | 422600 | 25594.00 | 6.0563 | 24529.00 | 5.8043 |
-| 420100 | 25431.50 | 6.0537 | 24366.50 | 5.8002 | 422700 | 25600.50 | 6.0564 | 24535.50 | 5.8045 |
-| 420200 | 25438.00 | 6.0538 | 24373.00 | 5.8003 | 422800 | 25607.00 | 6.0565 | 24542.00 | 5.8046 |
-| 420300 | 25444.50 | 6.0539 | 24379.50 | 5.8005 | 422900 | 25613.50 | 6.0566 | 24548.50 | 5.8048 |
-| 420400 | 25451.00 | 6.0540 | 24386.00 | 5.8007 |
-| 420500 | 25457.50 | 6.0541 | 24392.50 | 5.8008 | 423000 | 25620.00 | 6.0567 | 24555.00 | 5.8050 |
-| 420600 | 25464.00 | 6.0542 | 24399.00 | 5.8010 | 423100 | 25626.50 | 6.0568 | 24561.50 | 5.8051 |
-| 420700 | 25470.50 | 6.0543 | 24405.50 | 5.8012 | 423200 | 25633.00 | 6.0569 | 24568.00 | 5.8053 |
-| 420800 | 25477.00 | 6.0544 | 24412.00 | 5.8013 | 423300 | 25639.50 | 6.0571 | 24574.50 | 5.8055 |
-| 420900 | 25483.50 | 6.0545 | 24418.50 | 5.8015 | 423400 | 25646.00 | 6.0572 | 24581.00 | 5.8056 |
+| 409000 | 24256.50 | 5.9307 | 23198.00 | 5.6719 | 411500 | 24419.00 | 5.9341 | 23360.50 | 5.6769 |
+| 409100 | 24263.00 | 5.9308 | 23204.50 | 5.6721 | 411600 | 24425.50 | 5.9343 | 23367.00 | 5.6771 |
+| 409200 | 24269.50 | 5.9310 | 23211.00 | 5.6723 | 411700 | 24432.00 | 5.9344 | 23373.50 | 5.6773 |
+| 409300 | 24276.00 | 5.9311 | 23217.50 | 5.6725 | 411800 | 24438.50 | 5.9346 | 23380.00 | 5.6775 |
+| 409400 | 24282.50 | 5.9312 | 23224.00 | 5.6727 | 411900 | 24445.00 | 5.9347 | 23386.50 | 5.6777 |
+| 409500 | 24289.00 | 5.9314 | 23230.50 | 5.6729 |
+| 409600 | 24295.50 | 5.9315 | 23237.00 | 5.6731 | 412000 | 24451.50 | 5.9348 | 23393.00 | 5.6779 |
+| 409700 | 24302.00 | 5.9317 | 23243.50 | 5.6733 | 412100 | 24458.00 | 5.9350 | 23399.50 | 5.6781 |
+| 409800 | 24308.50 | 5.9318 | 23250.00 | 5.6735 | 412200 | 24464.50 | 5.9351 | 23406.00 | 5.6783 |
+| 409900 | 24315.00 | 5.9319 | 23256.50 | 5.6737 | 412300 | 24471.00 | 5.9352 | 23412.50 | 5.6785 |
+| 412400 | 24477.50 | 5.9354 | 23419.00 | 5.6787 |
+| 410000 | 24321.50 | 5.9321 | 23263.00 | 5.6739 | 412500 | 24484.00 | 5.9355 | 23425.50 | 5.6789 |
+| 410100 | 24328.00 | 5.9322 | 23269.50 | 5.6741 | 412600 | 24490.50 | 5.9357 | 23432.00 | 5.6791 |
+| 410200 | 24334.50 | 5.9324 | 23276.00 | 5.6743 | 412700 | 24497.00 | 5.9358 | 23438.50 | 5.6793 |
+| 410300 | 24341.00 | 5.9325 | 23282.50 | 5.6745 | 412800 | 24503.50 | 5.9359 | 23445.00 | 5.6795 |
+| 410400 | 24347.50 | 5.9326 | 23289.00 | 5.6747 | 412900 | 24510.00 | 5.9361 | 23451.50 | 5.6797 |
+| 410500 | 24354.00 | 5.9328 | 23295.50 | 5.6749 |
+| 410600 | 24360.50 | 5.9329 | 23302.00 | 5.6751 | 413000 | 24516.50 | 5.9362 | 23458.00 | 5.6799 |
+| 410700 | 24367.00 | 5.9330 | 23308.50 | 5.6753 | 413100 | 24523.00 | 5.9363 | 23464.50 | 5.6801 |
+| 410800 | 24373.50 | 5.9332 | 23315.00 | 5.6755 | 413200 | 24529.50 | 5.9365 | 23471.00 | 5.6803 |
+| 410900 | 24380.00 | 5.9333 | 23321.50 | 5.6757 | 413300 | 24536.00 | 5.9366 | 23477.50 | 5.6805 |
+| 413400 | 24542.50 | 5.9367 | 23484.00 | 5.6807 |
+| 411000 | 24386.50 | 5.9335 | 23328.00 | 5.6759 | 413500 | 24549.00 | 5.9369 | 23490.50 | 5.6809 |
+| 411100 | 24393.00 | 5.9336 | 23334.50 | 5.6761 | 413600 | 24555.50 | 5.9370 | 23497.00 | 5.6811 |
+| 411200 | 24399.50 | 5.9337 | 23341.00 | 5.6763 | 413700 | 24562.00 | 5.9372 | 23503.50 | 5.6813 |
+| 411300 | 24406.00 | 5.9339 | 23347.50 | 5.6765 | 413800 | 24568.50 | 5.9373 | 23510.00 | 5.6815 |
+| 411400 | 24412.50 | 5.9340 | 23354.00 | 5.6767 | 413900 | 24575.00 | 5.9374 | 23516.50 | 5.6817 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 423500 | 25652.50 | 6.0573 | 24587.50 | 5.8058 | 426000 | 25815.00 | 6.0599 | 24750.00 | 5.8099 |
-| 423600 | 25659.00 | 6.0574 | 24594.00 | 5.8059 | 426100 | 25821.50 | 6.0600 | 24756.50 | 5.8100 |
-| 423700 | 25665.50 | 6.0575 | 24600.50 | 5.8061 | 426200 | 25828.00 | 6.0601 | 24763.00 | 5.8102 |
-| 423800 | 25672.00 | 6.0576 | 24607.00 | 5.8063 | 426300 | 25834.50 | 6.0602 | 24769.50 | 5.8103 |
-| 423900 | 25678.50 | 6.0577 | 24613.50 | 5.8064 | 426400 | 25841.00 | 6.0603 | 24776.00 | 5.8105 |
-| 426500 | 25847.50 | 6.0604 | 24782.50 | 5.8107 |
-| 424000 | 25685.00 | 6.0578 | 24620.00 | 5.8066 | 426600 | 25854.00 | 6.0605 | 24789.00 | 5.8108 |
-| 424100 | 25691.50 | 6.0579 | 24626.50 | 5.8068 | 426700 | 25860.50 | 6.0606 | 24795.50 | 5.8110 |
-| 424200 | 25698.00 | 6.0580 | 24633.00 | 5.8069 | 426800 | 25867.00 | 6.0607 | 24802.00 | 5.8112 |
-| 424300 | 25704.50 | 6.0581 | 24639.50 | 5.8071 | 426900 | 25873.50 | 6.0608 | 24808.50 | 5.8113 |
-| 424400 | 25711.00 | 6.0582 | 24646.00 | 5.8073 |
-| 424500 | 25717.50 | 6.0583 | 24652.50 | 5.8074 | 427000 | 25880.00 | 6.0609 | 24815.00 | 5.8115 |
-| 424600 | 25724.00 | 6.0584 | 24659.00 | 5.8076 | 427100 | 25886.50 | 6.0610 | 24821.50 | 5.8116 |
-| 424700 | 25730.50 | 6.0585 | 24665.50 | 5.8077 | 427200 | 25893.00 | 6.0611 | 24828.00 | 5.8118 |
-| 424800 | 25737.00 | 6.0586 | 24672.00 | 5.8079 | 427300 | 25899.50 | 6.0612 | 24834.50 | 5.8120 |
-| 424900 | 25743.50 | 6.0587 | 24678.50 | 5.8081 | 427400 | 25906.00 | 6.0613 | 24841.00 | 5.8121 |
-| 427500 | 25912.50 | 6.0614 | 24847.50 | 5.8123 |
-| 425000 | 25750.00 | 6.0588 | 24685.00 | 5.8082 | 427600 | 25919.00 | 6.0615 | 24854.00 | 5.8124 |
-| 425100 | 25756.50 | 6.0589 | 24691.50 | 5.8084 | 427700 | 25925.50 | 6.0616 | 24860.50 | 5.8126 |
-| 425200 | 25763.00 | 6.0590 | 24698.00 | 5.8086 | 427800 | 25932.00 | 6.0617 | 24867.00 | 5.8128 |
-| 425300 | 25769.50 | 6.0591 | 24704.50 | 5.8087 | 427900 | 25938.50 | 6.0618 | 24873.50 | 5.8129 |
-| 425400 | 25776.00 | 6.0592 | 24711.00 | 5.8089 |
-| 425500 | 25782.50 | 6.0593 | 24717.50 | 5.8090 | 428000 | 25945.00 | 6.0619 | 24880.00 | 5.8131 |
-| 425600 | 25789.00 | 6.0594 | 24724.00 | 5.8092 | 428100 | 25951.50 | 6.0620 | 24886.50 | 5.8132 |
-| 425700 | 25795.50 | 6.0595 | 24730.50 | 5.8094 | 428200 | 25958.00 | 6.0621 | 24893.00 | 5.8134 |
-| 425800 | 25802.00 | 6.0597 | 24737.00 | 5.8095 | 428300 | 25964.50 | 6.0622 | 24899.50 | 5.8136 |
+| 414000 | 24581.50 | 5.9376 | 23523.00 | 5.6819 | 416500 | 24744.00 | 5.9409 | 23685.50 | 5.6868 |
+| 414100 | 24588.00 | 5.9377 | 23529.50 | 5.6821 | 416600 | 24750.50 | 5.9411 | 23692.00 | 5.6870 |
+| 414200 | 24594.50 | 5.9378 | 23536.00 | 5.6823 | 416700 | 24757.00 | 5.9412 | 23698.50 | 5.6872 |
+| 414300 | 24601.00 | 5.9380 | 23542.50 | 5.6825 | 416800 | 24763.50 | 5.9413 | 23705.00 | 5.6874 |
+| 414400 | 24607.50 | 5.9381 | 23549.00 | 5.6827 | 416900 | 24770.00 | 5.9415 | 23711.50 | 5.6876 |
+| 414500 | 24614.00 | 5.9382 | 23555.50 | 5.6829 |
+| 414600 | 24620.50 | 5.9384 | 23562.00 | 5.6831 | 417000 | 24776.50 | 5.9416 | 23718.00 | 5.6878 |
+| 414700 | 24627.00 | 5.9385 | 23568.50 | 5.6833 | 417100 | 24783.00 | 5.9417 | 23724.50 | 5.6880 |
+| 414800 | 24633.50 | 5.9387 | 23575.00 | 5.6835 | 417200 | 24789.50 | 5.9419 | 23731.00 | 5.6882 |
+| 414900 | 24640.00 | 5.9388 | 23581.50 | 5.6837 | 417300 | 24796.00 | 5.9420 | 23737.50 | 5.6884 |
+| 417400 | 24802.50 | 5.9421 | 23744.00 | 5.6886 |
+| 415000 | 24646.50 | 5.9389 | 23588.00 | 5.6839 | 417500 | 24809.00 | 5.9423 | 23750.50 | 5.6887 |
+| 415100 | 24653.00 | 5.9391 | 23594.50 | 5.6841 | 417600 | 24815.50 | 5.9424 | 23757.00 | 5.6889 |
+| 415200 | 24659.50 | 5.9392 | 23601.00 | 5.6843 | 417700 | 24822.00 | 5.9425 | 23763.50 | 5.6891 |
+| 415300 | 24666.00 | 5.9393 | 23607.50 | 5.6844 | 417800 | 24828.50 | 5.9427 | 23770.00 | 5.6893 |
+| 415400 | 24672.50 | 5.9395 | 23614.00 | 5.6846 | 417900 | 24835.00 | 5.9428 | 23776.50 | 5.6895 |
+| 415500 | 24679.00 | 5.9396 | 23620.50 | 5.6848 |
+| 415600 | 24685.50 | 5.9397 | 23627.00 | 5.6850 | 418000 | 24841.50 | 5.9429 | 23783.00 | 5.6897 |
+| 415700 | 24692.00 | 5.9399 | 23633.50 | 5.6852 | 418100 | 24848.00 | 5.9431 | 23789.50 | 5.6899 |
+| 415800 | 24698.50 | 5.9400 | 23640.00 | 5.6854 | 418200 | 24854.50 | 5.9432 | 23796.00 | 5.6901 |
+| 415900 | 24705.00 | 5.9401 | 23646.50 | 5.6856 | 418300 | 24861.00 | 5.9433 | 23802.50 | 5.6903 |
+| 418400 | 24867.50 | 5.9435 | 23809.00 | 5.6905 |
+| 416000 | 24711.50 | 5.9403 | 23653.00 | 5.6858 | 418500 | 24874.00 | 5.9436 | 23815.50 | 5.6907 |
+| 416100 | 24718.00 | 5.9404 | 23659.50 | 5.6860 | 418600 | 24880.50 | 5.9437 | 23822.00 | 5.6909 |
+| 416200 | 24724.50 | 5.9405 | 23666.00 | 5.6862 | 418700 | 24887.00 | 5.9439 | 23828.50 | 5.6911 |
+| 416300 | 24731.00 | 5.9407 | 23672.50 | 5.6864 | 418800 | 24893.50 | 5.9440 | 23835.00 | 5.6913 |
 
 205
 
-| 425900 | 25808.50 | 6.0598 | 24743.50 | 5.8097 | 428400 | 25971.00 | 6.0623 | 24906.00 | 5.8137 |
+| 416400 | 24737.50 | 5.9408 | 23679.00 | 5.6866 | 418900 | 24900.00 | 5.9441 | 23841.50 | 5.6915 |
 |---|---|---|---|---|---|---|---|---|---|
 
 206
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 428500 | 25977.50 | 6.0624 | 24912.50 | 5.8139 | 431000 | 26140.00 | 6.0650 | 25075.00 | 5.8179 |
-| 428600 | 25984.00 | 6.0625 | 24919.00 | 5.8140 | 431100 | 26146.50 | 6.0651 | 25081.50 | 5.8180 |
-| 428700 | 25990.50 | 6.0626 | 24925.50 | 5.8142 | 431200 | 26153.00 | 6.0652 | 25088.00 | 5.8182 |
-| 428800 | 25997.00 | 6.0627 | 24932.00 | 5.8144 | 431300 | 26159.50 | 6.0653 | 25094.50 | 5.8183 |
-| 428900 | 26003.50 | 6.0628 | 24938.50 | 5.8145 | 431400 | 26166.00 | 6.0654 | 25101.00 | 5.8185 |
-| 431500 | 26172.50 | 6.0655 | 25107.50 | 5.8187 |
-| 429000 | 26010.00 | 6.0629 | 24945.00 | 5.8147 | 431600 | 26179.00 | 6.0656 | 25114.00 | 5.8188 |
-| 429100 | 26016.50 | 6.0630 | 24951.50 | 5.8148 | 431700 | 26185.50 | 6.0657 | 25120.50 | 5.8190 |
-| 429200 | 26023.00 | 6.0631 | 24958.00 | 5.8150 | 431800 | 26192.00 | 6.0658 | 25127.00 | 5.8191 |
-| 429300 | 26029.50 | 6.0632 | 24964.50 | 5.8152 | 431900 | 26198.50 | 6.0659 | 25133.50 | 5.8193 |
-| 429400 | 26036.00 | 6.0633 | 24971.00 | 5.8153 |
-| 429500 | 26042.50 | 6.0634 | 24977.50 | 5.8155 | 432000 | 26205.00 | 6.0660 | 25140.00 | 5.8194 |
-| 429600 | 26049.00 | 6.0635 | 24984.00 | 5.8156 | 432100 | 26211.50 | 6.0661 | 25146.50 | 5.8196 |
-| 429700 | 26055.50 | 6.0636 | 24990.50 | 5.8158 | 432200 | 26218.00 | 6.0662 | 25153.00 | 5.8198 |
-| 429800 | 26062.00 | 6.0638 | 24997.00 | 5.8160 | 432300 | 26224.50 | 6.0663 | 25159.50 | 5.8199 |
-| 429900 | 26068.50 | 6.0639 | 25003.50 | 5.8161 | 432400 | 26231.00 | 6.0664 | 25166.00 | 5.8201 |
-| 432500 | 26237.50 | 6.0665 | 25172.50 | 5.8202 |
-| 430000 | 26075.00 | 6.0640 | 25010.00 | 5.8163 | 432600 | 26244.00 | 6.0666 | 25179.00 | 5.8204 |
-| 430100 | 26081.50 | 6.0641 | 25016.50 | 5.8164 | 432700 | 26250.50 | 6.0667 | 25185.50 | 5.8205 |
-| 430200 | 26088.00 | 6.0642 | 25023.00 | 5.8166 | 432800 | 26257.00 | 6.0668 | 25192.00 | 5.8207 |
-| 430300 | 26094.50 | 6.0643 | 25029.50 | 5.8168 | 432900 | 26263.50 | 6.0669 | 25198.50 | 5.8209 |
-| 430400 | 26101.00 | 6.0644 | 25036.00 | 5.8169 |
-| 430500 | 26107.50 | 6.0645 | 25042.50 | 5.8171 | 433000 | 26270.00 | 6.0670 | 25205.00 | 5.8210 |
-| 430600 | 26114.00 | 6.0646 | 25049.00 | 5.8172 | 433100 | 26276.50 | 6.0671 | 25211.50 | 5.8212 |
-| 430700 | 26120.50 | 6.0647 | 25055.50 | 5.8174 | 433200 | 26283.00 | 6.0672 | 25218.00 | 5.8213 |
-| 430800 | 26127.00 | 6.0648 | 25062.00 | 5.8175 | 433300 | 26289.50 | 6.0673 | 25224.50 | 5.8215 |
-| 430900 | 26133.50 | 6.0649 | 25068.50 | 5.8177 | 433400 | 26296.00 | 6.0674 | 25231.00 | 5.8216 |
+| 419000 | 24906.50 | 5.9443 | 23848.00 | 5.6917 | 421500 | 25069.00 | 5.9476 | 24010.50 | 5.6964 |
+| 419100 | 24913.00 | 5.9444 | 23854.50 | 5.6918 | 421600 | 25075.50 | 5.9477 | 24017.00 | 5.6966 |
+| 419200 | 24919.50 | 5.9445 | 23861.00 | 5.6920 | 421700 | 25082.00 | 5.9478 | 24023.50 | 5.6968 |
+| 419300 | 24926.00 | 5.9447 | 23867.50 | 5.6922 | 421800 | 25088.50 | 5.9480 | 24030.00 | 5.6970 |
+| 419400 | 24932.50 | 5.9448 | 23874.00 | 5.6924 | 421900 | 25095.00 | 5.9481 | 24036.50 | 5.6972 |
+| 419500 | 24939.00 | 5.9449 | 23880.50 | 5.6926 |
+| 419600 | 24945.50 | 5.9451 | 23887.00 | 5.6928 | 422000 | 25101.50 | 5.9482 | 24043.00 | 5.6974 |
+| 419700 | 24952.00 | 5.9452 | 23893.50 | 5.6930 | 422100 | 25108.00 | 5.9484 | 24049.50 | 5.6976 |
+| 419800 | 24958.50 | 5.9453 | 23900.00 | 5.6932 | 422200 | 25114.50 | 5.9485 | 24056.00 | 5.6978 |
+| 419900 | 24965.00 | 5.9455 | 23906.50 | 5.6934 | 422300 | 25121.00 | 5.9486 | 24062.50 | 5.6980 |
+| 422400 | 25127.50 | 5.9488 | 24069.00 | 5.6982 |
+| 420000 | 24971.50 | 5.9456 | 23913.00 | 5.6936 | 422500 | 25134.00 | 5.9489 | 24075.50 | 5.6983 |
+| 420100 | 24978.00 | 5.9457 | 23919.50 | 5.6938 | 422600 | 25140.50 | 5.9490 | 24082.00 | 5.6985 |
+| 420200 | 24984.50 | 5.9459 | 23926.00 | 5.6940 | 422700 | 25147.00 | 5.9491 | 24088.50 | 5.6987 |
+| 420300 | 24991.00 | 5.9460 | 23932.50 | 5.6942 | 422800 | 25153.50 | 5.9493 | 24095.00 | 5.6989 |
+| 420400 | 24997.50 | 5.9461 | 23939.00 | 5.6943 | 422900 | 25160.00 | 5.9494 | 24101.50 | 5.6991 |
+| 420500 | 25004.00 | 5.9463 | 23945.50 | 5.6945 |
+| 420600 | 25010.50 | 5.9464 | 23952.00 | 5.6947 | 423000 | 25166.50 | 5.9495 | 24108.00 | 5.6993 |
+| 420700 | 25017.00 | 5.9465 | 23958.50 | 5.6949 | 423100 | 25173.00 | 5.9497 | 24114.50 | 5.6995 |
+| 420800 | 25023.50 | 5.9467 | 23965.00 | 5.6951 | 423200 | 25179.50 | 5.9498 | 24121.00 | 5.6997 |
+| 420900 | 25030.00 | 5.9468 | 23971.50 | 5.6953 | 423300 | 25186.00 | 5.9499 | 24127.50 | 5.6999 |
+| 423400 | 25192.50 | 5.9501 | 24134.00 | 5.7001 |
+| 421000 | 25036.50 | 5.9469 | 23978.00 | 5.6955 | 423500 | 25199.00 | 5.9502 | 24140.50 | 5.7002 |
+| 421100 | 25043.00 | 5.9470 | 23984.50 | 5.6957 | 423600 | 25205.50 | 5.9503 | 24147.00 | 5.7004 |
+| 421200 | 25049.50 | 5.9472 | 23991.00 | 5.6959 | 423700 | 25212.00 | 5.9504 | 24153.50 | 5.7006 |
+| 421300 | 25056.00 | 5.9473 | 23997.50 | 5.6961 | 423800 | 25218.50 | 5.9506 | 24160.00 | 5.7008 |
+| 421400 | 25062.50 | 5.9474 | 24004.00 | 5.6963 | 423900 | 25225.00 | 5.9507 | 24166.50 | 5.7010 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 433500 | 26302.50 | 6.0675 | 25237.50 | 5.8218 | 436000 | 26465.00 | 6.0700 | 25400.00 | 5.8257 |
-| 433600 | 26309.00 | 6.0676 | 25244.00 | 5.8220 | 436100 | 26471.50 | 6.0701 | 25406.50 | 5.8258 |
-| 433700 | 26315.50 | 6.0677 | 25250.50 | 5.8221 | 436200 | 26478.00 | 6.0702 | 25413.00 | 5.8260 |
-| 433800 | 26322.00 | 6.0678 | 25257.00 | 5.8223 | 436300 | 26484.50 | 6.0702 | 25419.50 | 5.8262 |
-| 433900 | 26328.50 | 6.0679 | 25263.50 | 5.8224 | 436400 | 26491.00 | 6.0703 | 25426.00 | 5.8263 |
-| 436500 | 26497.50 | 6.0704 | 25432.50 | 5.8265 |
-| 434000 | 26335.00 | 6.0680 | 25270.00 | 5.8226 | 436600 | 26504.00 | 6.0705 | 25439.00 | 5.8266 |
-| 434100 | 26341.50 | 6.0681 | 25276.50 | 5.8227 | 436700 | 26510.50 | 6.0706 | 25445.50 | 5.8268 |
-| 434200 | 26348.00 | 6.0682 | 25283.00 | 5.8229 | 436800 | 26517.00 | 6.0707 | 25452.00 | 5.8269 |
-| 434300 | 26354.50 | 6.0683 | 25289.50 | 5.8230 | 436900 | 26523.50 | 6.0708 | 25458.50 | 5.8271 |
-| 434400 | 26361.00 | 6.0684 | 25296.00 | 5.8232 |
-| 434500 | 26367.50 | 6.0685 | 25302.50 | 5.8234 | 437000 | 26530.00 | 6.0709 | 25465.00 | 5.8272 |
-| 434600 | 26374.00 | 6.0686 | 25309.00 | 5.8235 | 437100 | 26536.50 | 6.0710 | 25471.50 | 5.8274 |
-| 434700 | 26380.50 | 6.0687 | 25315.50 | 5.8237 | 437200 | 26543.00 | 6.0711 | 25478.00 | 5.8275 |
-| 434800 | 26387.00 | 6.0688 | 25322.00 | 5.8238 | 437300 | 26549.50 | 6.0712 | 25484.50 | 5.8277 |
-| 434900 | 26393.50 | 6.0689 | 25328.50 | 5.8240 | 437400 | 26556.00 | 6.0713 | 25491.00 | 5.8278 |
-| 437500 | 26562.50 | 6.0714 | 25497.50 | 5.8280 |
-| 435000 | 26400.00 | 6.0690 | 25335.00 | 5.8241 | 437600 | 26569.00 | 6.0715 | 25504.00 | 5.8282 |
-| 435100 | 26406.50 | 6.0691 | 25341.50 | 5.8243 | 437700 | 26575.50 | 6.0716 | 25510.50 | 5.8283 |
-| 435200 | 26413.00 | 6.0692 | 25348.00 | 5.8244 | 437800 | 26582.00 | 6.0717 | 25517.00 | 5.8285 |
-| 435300 | 26419.50 | 6.0693 | 25354.50 | 5.8246 | 437900 | 26588.50 | 6.0718 | 25523.50 | 5.8286 |
-| 435400 | 26426.00 | 6.0694 | 25361.00 | 5.8248 |
-| 435500 | 26432.50 | 6.0695 | 25367.50 | 5.8249 | 438000 | 26595.00 | 6.0719 | 25530.00 | 5.8288 |
-| 435600 | 26439.00 | 6.0696 | 25374.00 | 5.8251 | 438100 | 26601.50 | 6.0720 | 25536.50 | 5.8289 |
-| 435700 | 26445.50 | 6.0697 | 25380.50 | 5.8252 | 438200 | 26608.00 | 6.0721 | 25543.00 | 5.8291 |
-| 435800 | 26452.00 | 6.0698 | 25387.00 | 5.8254 | 438300 | 26614.50 | 6.0722 | 25549.50 | 5.8292 |
+| 424000 | 25231.50 | 5.9508 | 24173.00 | 5.7012 | 426500 | 25394.00 | 5.9540 | 24335.50 | 5.7059 |
+| 424100 | 25238.00 | 5.9510 | 24179.50 | 5.7014 | 426600 | 25400.50 | 5.9542 | 24342.00 | 5.7061 |
+| 424200 | 25244.50 | 5.9511 | 24186.00 | 5.7016 | 426700 | 25407.00 | 5.9543 | 24348.50 | 5.7062 |
+| 424300 | 25251.00 | 5.9512 | 24192.50 | 5.7017 | 426800 | 25413.50 | 5.9544 | 24355.00 | 5.7064 |
+| 424400 | 25257.50 | 5.9513 | 24199.00 | 5.7019 | 426900 | 25420.00 | 5.9546 | 24361.50 | 5.7066 |
+| 424500 | 25264.00 | 5.9515 | 24205.50 | 5.7021 |
+| 424600 | 25270.50 | 5.9516 | 24212.00 | 5.7023 | 427000 | 25426.50 | 5.9547 | 24368.00 | 5.7068 |
+| 424700 | 25277.00 | 5.9517 | 24218.50 | 5.7025 | 427100 | 25433.00 | 5.9548 | 24374.50 | 5.7070 |
+| 424800 | 25283.50 | 5.9519 | 24225.00 | 5.7027 | 427200 | 25439.50 | 5.9549 | 24381.00 | 5.7072 |
+| 424900 | 25290.00 | 5.9520 | 24231.50 | 5.7029 | 427300 | 25446.00 | 5.9551 | 24387.50 | 5.7074 |
+| 427400 | 25452.50 | 5.9552 | 24394.00 | 5.7075 |
+| 425000 | 25296.50 | 5.9521 | 24238.00 | 5.7031 | 427500 | 25459.00 | 5.9553 | 24400.50 | 5.7077 |
+| 425100 | 25303.00 | 5.9523 | 24244.50 | 5.7033 | 427600 | 25465.50 | 5.9555 | 24407.00 | 5.7079 |
+| 425200 | 25309.50 | 5.9524 | 24251.00 | 5.7034 | 427700 | 25472.00 | 5.9556 | 24413.50 | 5.7081 |
+| 425300 | 25316.00 | 5.9525 | 24257.50 | 5.7036 | 427800 | 25478.50 | 5.9557 | 24420.00 | 5.7083 |
+| 425400 | 25322.50 | 5.9526 | 24264.00 | 5.7038 | 427900 | 25485.00 | 5.9558 | 24426.50 | 5.7085 |
+| 425500 | 25329.00 | 5.9528 | 24270.50 | 5.7040 |
+| 425600 | 25335.50 | 5.9529 | 24277.00 | 5.7042 | 428000 | 25491.50 | 5.9560 | 24433.00 | 5.7086 |
+| 425700 | 25342.00 | 5.9530 | 24283.50 | 5.7044 | 428100 | 25498.00 | 5.9561 | 24439.50 | 5.7088 |
+| 425800 | 25348.50 | 5.9532 | 24290.00 | 5.7046 | 428200 | 25504.50 | 5.9562 | 24446.00 | 5.7090 |
+| 425900 | 25355.00 | 5.9533 | 24296.50 | 5.7047 | 428300 | 25511.00 | 5.9563 | 24452.50 | 5.7092 |
+| 428400 | 25517.50 | 5.9565 | 24459.00 | 5.7094 |
+| 426000 | 25361.50 | 5.9534 | 24303.00 | 5.7049 | 428500 | 25524.00 | 5.9566 | 24465.50 | 5.7096 |
+| 426100 | 25368.00 | 5.9535 | 24309.50 | 5.7051 | 428600 | 25530.50 | 5.9567 | 24472.00 | 5.7098 |
+| 426200 | 25374.50 | 5.9537 | 24316.00 | 5.7053 | 428700 | 25537.00 | 5.9569 | 24478.50 | 5.7099 |
+| 426300 | 25381.00 | 5.9538 | 24322.50 | 5.7055 | 428800 | 25543.50 | 5.9570 | 24485.00 | 5.7101 |
 
 207
 
-| 435900 | 26458.50 | 6.0699 | 25393.50 | 5.8255 | 438400 | 26621.00 | 6.0723 | 25556.00 | 5.8294 |
+| 426400 | 25387.50 | 5.9539 | 24329.00 | 5.7057 | 428900 | 25550.00 | 5.9571 | 24491.50 | 5.7103 |
 |---|---|---|---|---|---|---|---|---|---|
 
 208
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 438500 | 26627.50 | 6.0724 | 25562.50 | 5.8295 | 441000 | 26790.00 | 6.0748 | 25725.00 | 5.8333 |
-| 438600 | 26634.00 | 6.0725 | 25569.00 | 5.8297 | 441100 | 26796.50 | 6.0749 | 25731.50 | 5.8335 |
-| 438700 | 26640.50 | 6.0726 | 25575.50 | 5.8298 | 441200 | 26803.00 | 6.0750 | 25738.00 | 5.8336 |
-| 438800 | 26647.00 | 6.0727 | 25582.00 | 5.8300 | 441300 | 26809.50 | 6.0751 | 25744.50 | 5.8338 |
-| 438900 | 26653.50 | 6.0728 | 25588.50 | 5.8301 | 441400 | 26816.00 | 6.0752 | 25751.00 | 5.8339 |
-| 441500 | 26822.50 | 6.0753 | 25757.50 | 5.8341 |
-| 439000 | 26660.00 | 6.0729 | 25595.00 | 5.8303 | 441600 | 26829.00 | 6.0754 | 25764.00 | 5.8342 |
-| 439100 | 26666.50 | 6.0730 | 25601.50 | 5.8304 | 441700 | 26835.50 | 6.0755 | 25770.50 | 5.8344 |
-| 439200 | 26673.00 | 6.0731 | 25608.00 | 5.8306 | 441800 | 26842.00 | 6.0756 | 25777.00 | 5.8345 |
-| 439300 | 26679.50 | 6.0732 | 25614.50 | 5.8308 | 441900 | 26848.50 | 6.0757 | 25783.50 | 5.8347 |
-| 439400 | 26686.00 | 6.0733 | 25621.00 | 5.8309 |
-| 439500 | 26692.50 | 6.0734 | 25627.50 | 5.8311 | 442000 | 26855.00 | 6.0758 | 25790.00 | 5.8348 |
-| 439600 | 26699.00 | 6.0735 | 25634.00 | 5.8312 | 442100 | 26861.50 | 6.0759 | 25796.50 | 5.8350 |
-| 439700 | 26705.50 | 6.0736 | 25640.50 | 5.8314 | 442200 | 26868.00 | 6.0760 | 25803.00 | 5.8351 |
-| 439800 | 26712.00 | 6.0737 | 25647.00 | 5.8315 | 442300 | 26874.50 | 6.0761 | 25809.50 | 5.8353 |
-| 439900 | 26718.50 | 6.0738 | 25653.50 | 5.8317 | 442400 | 26881.00 | 6.0762 | 25816.00 | 5.8354 |
-| 442500 | 26887.50 | 6.0763 | 25822.50 | 5.8356 |
-| 440000 | 26725.00 | 6.0739 | 25660.00 | 5.8318 | 442600 | 26894.00 | 6.0764 | 25829.00 | 5.8357 |
-| 440100 | 26731.50 | 6.0740 | 25666.50 | 5.8320 | 442700 | 26900.50 | 6.0765 | 25835.50 | 5.8359 |
-| 440200 | 26738.00 | 6.0741 | 25673.00 | 5.8321 | 442800 | 26907.00 | 6.0766 | 25842.00 | 5.8360 |
-| 440300 | 26744.50 | 6.0742 | 25679.50 | 5.8323 | 442900 | 26913.50 | 6.0767 | 25848.50 | 5.8362 |
-| 440400 | 26751.00 | 6.0743 | 25686.00 | 5.8324 |
-| 440500 | 26757.50 | 6.0743 | 25692.50 | 5.8326 | 443000 | 26920.00 | 6.0767 | 25855.00 | 5.8363 |
-| 440600 | 26764.00 | 6.0744 | 25699.00 | 5.8327 | 443100 | 26926.50 | 6.0768 | 25861.50 | 5.8365 |
-| 440700 | 26770.50 | 6.0745 | 25705.50 | 5.8329 | 443200 | 26933.00 | 6.0769 | 25868.00 | 5.8366 |
-| 440800 | 26777.00 | 6.0746 | 25712.00 | 5.8330 | 443300 | 26939.50 | 6.0770 | 25874.50 | 5.8368 |
-| 440900 | 26783.50 | 6.0747 | 25718.50 | 5.8332 | 443400 | 26946.00 | 6.0771 | 25881.00 | 5.8369 |
+| 429000 | 25556.50 | 5.9572 | 24498.00 | 5.7105 | 431500 | 25719.00 | 5.9604 | 24660.50 | 5.7151 |
+| 429100 | 25563.00 | 5.9574 | 24504.50 | 5.7107 | 431600 | 25725.50 | 5.9605 | 24667.00 | 5.7153 |
+| 429200 | 25569.50 | 5.9575 | 24511.00 | 5.7109 | 431700 | 25732.00 | 5.9606 | 24673.50 | 5.7154 |
+| 429300 | 25576.00 | 5.9576 | 24517.50 | 5.7110 | 431800 | 25738.50 | 5.9608 | 24680.00 | 5.7156 |
+| 429400 | 25582.50 | 5.9577 | 24524.00 | 5.7112 | 431900 | 25745.00 | 5.9609 | 24686.50 | 5.7158 |
+| 429500 | 25589.00 | 5.9579 | 24530.50 | 5.7114 |
+| 429600 | 25595.50 | 5.9580 | 24537.00 | 5.7116 | 432000 | 25751.50 | 5.9610 | 24693.00 | 5.7160 |
+| 429700 | 25602.00 | 5.9581 | 24543.50 | 5.7118 | 432100 | 25758.00 | 5.9611 | 24699.50 | 5.7162 |
+| 429800 | 25608.50 | 5.9582 | 24550.00 | 5.7120 | 432200 | 25764.50 | 5.9612 | 24706.00 | 5.7163 |
+| 429900 | 25615.00 | 5.9584 | 24556.50 | 5.7121 | 432300 | 25771.00 | 5.9614 | 24712.50 | 5.7165 |
+| 432400 | 25777.50 | 5.9615 | 24719.00 | 5.7167 |
+| 430000 | 25621.50 | 5.9585 | 24563.00 | 5.7123 | 432500 | 25784.00 | 5.9616 | 24725.50 | 5.7169 |
+| 430100 | 25628.00 | 5.9586 | 24569.50 | 5.7125 | 432600 | 25790.50 | 5.9617 | 24732.00 | 5.7171 |
+| 430200 | 25634.50 | 5.9587 | 24576.00 | 5.7127 | 432700 | 25797.00 | 5.9619 | 24738.50 | 5.7172 |
+| 430300 | 25641.00 | 5.9589 | 24582.50 | 5.7129 | 432800 | 25803.50 | 5.9620 | 24745.00 | 5.7174 |
+| 430400 | 25647.50 | 5.9590 | 24589.00 | 5.7131 | 432900 | 25810.00 | 5.9621 | 24751.50 | 5.7176 |
+| 430500 | 25654.00 | 5.9591 | 24595.50 | 5.7132 |
+| 430600 | 25660.50 | 5.9592 | 24602.00 | 5.7134 | 433000 | 25816.50 | 5.9622 | 24758.00 | 5.7178 |
+| 430700 | 25667.00 | 5.9594 | 24608.50 | 5.7136 | 433100 | 25823.00 | 5.9624 | 24764.50 | 5.7180 |
+| 430800 | 25673.50 | 5.9595 | 24615.00 | 5.7138 | 433200 | 25829.50 | 5.9625 | 24771.00 | 5.7181 |
+| 430900 | 25680.00 | 5.9596 | 24621.50 | 5.7140 | 433300 | 25836.00 | 5.9626 | 24777.50 | 5.7183 |
+| 433400 | 25842.50 | 5.9627 | 24784.00 | 5.7185 |
+| 431000 | 25686.50 | 5.9597 | 24628.00 | 5.7142 | 433500 | 25849.00 | 5.9629 | 24790.50 | 5.7187 |
+| 431100 | 25693.00 | 5.9599 | 24634.50 | 5.7143 | 433600 | 25855.50 | 5.9630 | 24797.00 | 5.7189 |
+| 431200 | 25699.50 | 5.9600 | 24641.00 | 5.7145 | 433700 | 25862.00 | 5.9631 | 24803.50 | 5.7191 |
+| 431300 | 25706.00 | 5.9601 | 24647.50 | 5.7147 | 433800 | 25868.50 | 5.9632 | 24810.00 | 5.7192 |
+| 431400 | 25712.50 | 5.9603 | 24654.00 | 5.7149 | 433900 | 25875.00 | 5.9634 | 24816.50 | 5.7194 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 443500 | 26952.50 | 6.0772 | 25887.50 | 5.8371 | 446000 | 27115.00 | 6.0796 | 26050.00 | 5.8408 |
-| 443600 | 26959.00 | 6.0773 | 25894.00 | 5.8372 | 446100 | 27121.50 | 6.0797 | 26056.50 | 5.8410 |
-| 443700 | 26965.50 | 6.0774 | 25900.50 | 5.8374 | 446200 | 27128.00 | 6.0798 | 26063.00 | 5.8411 |
-| 443800 | 26972.00 | 6.0775 | 25907.00 | 5.8375 | 446300 | 27134.50 | 6.0799 | 26069.50 | 5.8413 |
-| 443900 | 26978.50 | 6.0776 | 25913.50 | 5.8377 | 446400 | 27141.00 | 6.0800 | 26076.00 | 5.8414 |
-| 446500 | 27147.50 | 6.0801 | 26082.50 | 5.8415 |
-| 444000 | 26985.00 | 6.0777 | 25920.00 | 5.8378 | 446600 | 27154.00 | 6.0802 | 26089.00 | 5.8417 |
-| 444100 | 26991.50 | 6.0778 | 25926.50 | 5.8380 | 446700 | 27160.50 | 6.0803 | 26095.50 | 5.8418 |
-| 444200 | 26998.00 | 6.0779 | 25933.00 | 5.8381 | 446800 | 27167.00 | 6.0803 | 26102.00 | 5.8420 |
-| 444300 | 27004.50 | 6.0780 | 25939.50 | 5.8383 | 446900 | 27173.50 | 6.0804 | 26108.50 | 5.8421 |
-| 444400 | 27011.00 | 6.0781 | 25946.00 | 5.8384 |
-| 444500 | 27017.50 | 6.0782 | 25952.50 | 5.8386 | 447000 | 27180.00 | 6.0805 | 26115.00 | 5.8423 |
-| 444600 | 27024.00 | 6.0783 | 25959.00 | 5.8387 | 447100 | 27186.50 | 6.0806 | 26121.50 | 5.8424 |
-| 444700 | 27030.50 | 6.0784 | 25965.50 | 5.8389 | 447200 | 27193.00 | 6.0807 | 26128.00 | 5.8426 |
-| 444800 | 27037.00 | 6.0785 | 25972.00 | 5.8390 | 447300 | 27199.50 | 6.0808 | 26134.50 | 5.8427 |
-| 444900 | 27043.50 | 6.0786 | 25978.50 | 5.8392 | 447400 | 27206.00 | 6.0809 | 26141.00 | 5.8429 |
-| 447500 | 27212.50 | 6.0810 | 26147.50 | 5.8430 |
-| 445000 | 27050.00 | 6.0787 | 25985.00 | 5.8393 | 447600 | 27219.00 | 6.0811 | 26154.00 | 5.8432 |
-| 445100 | 27056.50 | 6.0787 | 25991.50 | 5.8395 | 447700 | 27225.50 | 6.0812 | 26160.50 | 5.8433 |
-| 445200 | 27063.00 | 6.0788 | 25998.00 | 5.8396 | 447800 | 27232.00 | 6.0813 | 26167.00 | 5.8435 |
-| 445300 | 27069.50 | 6.0789 | 26004.50 | 5.8398 | 447900 | 27238.50 | 6.0814 | 26173.50 | 5.8436 |
-| 445400 | 27076.00 | 6.0790 | 26011.00 | 5.8399 |
-| 445500 | 27082.50 | 6.0791 | 26017.50 | 5.8401 | 448000 | 27245.00 | 6.0815 | 26180.00 | 5.8438 |
-| 445600 | 27089.00 | 6.0792 | 26024.00 | 5.8402 | 448100 | 27251.50 | 6.0816 | 26186.50 | 5.8439 |
-| 445700 | 27095.50 | 6.0793 | 26030.50 | 5.8404 | 448200 | 27258.00 | 6.0817 | 26193.00 | 5.8440 |
-| 445800 | 27102.00 | 6.0794 | 26037.00 | 5.8405 | 448300 | 27264.50 | 6.0818 | 26199.50 | 5.8442 |
+| 434000 | 25881.50 | 5.9635 | 24823.00 | 5.7196 | 436500 | 26044.00 | 5.9666 | 24985.50 | 5.7241 |
+| 434100 | 25888.00 | 5.9636 | 24829.50 | 5.7198 | 436600 | 26050.50 | 5.9667 | 24992.00 | 5.7242 |
+| 434200 | 25894.50 | 5.9637 | 24836.00 | 5.7199 | 436700 | 26057.00 | 5.9668 | 24998.50 | 5.7244 |
+| 434300 | 25901.00 | 5.9639 | 24842.50 | 5.7201 | 436800 | 26063.50 | 5.9669 | 25005.00 | 5.7246 |
+| 434400 | 25907.50 | 5.9640 | 24849.00 | 5.7203 | 436900 | 26070.00 | 5.9670 | 25011.50 | 5.7248 |
+| 434500 | 25914.00 | 5.9641 | 24855.50 | 5.7205 |
+| 434600 | 25920.50 | 5.9642 | 24862.00 | 5.7207 | 437000 | 26076.50 | 5.9672 | 25018.00 | 5.7249 |
+| 434700 | 25927.00 | 5.9643 | 24868.50 | 5.7208 | 437100 | 26083.00 | 5.9673 | 25024.50 | 5.7251 |
+| 434800 | 25933.50 | 5.9645 | 24875.00 | 5.7210 | 437200 | 26089.50 | 5.9674 | 25031.00 | 5.7253 |
+| 434900 | 25940.00 | 5.9646 | 24881.50 | 5.7212 | 437300 | 26096.00 | 5.9675 | 25037.50 | 5.7255 |
+| 437400 | 26102.50 | 5.9677 | 25044.00 | 5.7257 |
+| 435000 | 25946.50 | 5.9647 | 24888.00 | 5.7214 | 437500 | 26109.00 | 5.9678 | 25050.50 | 5.7258 |
+| 435100 | 25953.00 | 5.9648 | 24894.50 | 5.7216 | 437600 | 26115.50 | 5.9679 | 25057.00 | 5.7260 |
+| 435200 | 25959.50 | 5.9650 | 24901.00 | 5.7217 | 437700 | 26122.00 | 5.9680 | 25063.50 | 5.7262 |
+| 435300 | 25966.00 | 5.9651 | 24907.50 | 5.7219 | 437800 | 26128.50 | 5.9681 | 25070.00 | 5.7264 |
+| 435400 | 25972.50 | 5.9652 | 24914.00 | 5.7221 | 437900 | 26135.00 | 5.9683 | 25076.50 | 5.7265 |
+| 435500 | 25979.00 | 5.9653 | 24920.50 | 5.7223 |
+| 435600 | 25985.50 | 5.9655 | 24927.00 | 5.7225 | 438000 | 26141.50 | 5.9684 | 25083.00 | 5.7267 |
+| 435700 | 25992.00 | 5.9656 | 24933.50 | 5.7226 | 438100 | 26148.00 | 5.9685 | 25089.50 | 5.7269 |
+| 435800 | 25998.50 | 5.9657 | 24940.00 | 5.7228 | 438200 | 26154.50 | 5.9686 | 25096.00 | 5.7271 |
+| 435900 | 26005.00 | 5.9658 | 24946.50 | 5.7230 | 438300 | 26161.00 | 5.9687 | 25102.50 | 5.7272 |
+| 438400 | 26167.50 | 5.9689 | 25109.00 | 5.7274 |
+| 436000 | 26011.50 | 5.9659 | 24953.00 | 5.7232 | 438500 | 26174.00 | 5.9690 | 25115.50 | 5.7276 |
+| 436100 | 26018.00 | 5.9661 | 24959.50 | 5.7233 | 438600 | 26180.50 | 5.9691 | 25122.00 | 5.7278 |
+| 436200 | 26024.50 | 5.9662 | 24966.00 | 5.7235 | 438700 | 26187.00 | 5.9692 | 25128.50 | 5.7280 |
+| 436300 | 26031.00 | 5.9663 | 24972.50 | 5.7237 | 438800 | 26193.50 | 5.9694 | 25135.00 | 5.7281 |
 
 209
 
-| 445900 | 27108.50 | 6.0795 | 26043.50 | 5.8407 | 448400 | 27271.00 | 6.0818 | 26206.00 | 5.8443 |
+| 436400 | 26037.50 | 5.9664 | 24979.00 | 5.7239 | 438900 | 26200.00 | 5.9695 | 25141.50 | 5.7283 |
 |---|---|---|---|---|---|---|---|---|---|
 
 210
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 448500 | 27277.50 | 6.0819 | 26212.50 | 5.8445 | 451000 | 27440.00 | 6.0843 | 26375.00 | 5.8481 |
-| 448600 | 27284.00 | 6.0820 | 26219.00 | 5.8446 | 451100 | 27446.50 | 6.0843 | 26381.50 | 5.8483 |
-| 448700 | 27290.50 | 6.0821 | 26225.50 | 5.8448 | 451200 | 27453.00 | 6.0844 | 26388.00 | 5.8484 |
-| 448800 | 27297.00 | 6.0822 | 26232.00 | 5.8449 | 451300 | 27459.50 | 6.0845 | 26394.50 | 5.8485 |
-| 448900 | 27303.50 | 6.0823 | 26238.50 | 5.8451 | 451400 | 27466.00 | 6.0846 | 26401.00 | 5.8487 |
-| 451500 | 27472.50 | 6.0847 | 26407.50 | 5.8488 |
-| 449000 | 27310.00 | 6.0824 | 26245.00 | 5.8452 | 451600 | 27479.00 | 6.0848 | 26414.00 | 5.8490 |
-| 449100 | 27316.50 | 6.0825 | 26251.50 | 5.8454 | 451700 | 27485.50 | 6.0849 | 26420.50 | 5.8491 |
-| 449200 | 27323.00 | 6.0826 | 26258.00 | 5.8455 | 451800 | 27492.00 | 6.0850 | 26427.00 | 5.8493 |
-| 449300 | 27329.50 | 6.0827 | 26264.50 | 5.8456 | 451900 | 27498.50 | 6.0851 | 26433.50 | 5.8494 |
-| 449400 | 27336.00 | 6.0828 | 26271.00 | 5.8458 |
-| 449500 | 27342.50 | 6.0829 | 26277.50 | 5.8459 | 452000 | 27505.00 | 6.0852 | 26440.00 | 5.8496 |
-| 449600 | 27349.00 | 6.0830 | 26284.00 | 5.8461 | 452100 | 27511.50 | 6.0853 | 26446.50 | 5.8497 |
-| 449700 | 27355.50 | 6.0831 | 26290.50 | 5.8462 | 452200 | 27518.00 | 6.0854 | 26453.00 | 5.8498 |
-| 449800 | 27362.00 | 6.0831 | 26297.00 | 5.8464 | 452300 | 27524.50 | 6.0855 | 26459.50 | 5.8500 |
-| 449900 | 27368.50 | 6.0832 | 26303.50 | 5.8465 | 452400 | 27531.00 | 6.0855 | 26466.00 | 5.8501 |
-| 452500 | 27537.50 | 6.0856 | 26472.50 | 5.8503 |
-| 450000 | 27375.00 | 6.0833 | 26310.00 | 5.8467 | 452600 | 27544.00 | 6.0857 | 26479.00 | 5.8504 |
-| 450100 | 27381.50 | 6.0834 | 26316.50 | 5.8468 | 452700 | 27550.50 | 6.0858 | 26485.50 | 5.8506 |
-| 450200 | 27388.00 | 6.0835 | 26323.00 | 5.8470 | 452800 | 27557.00 | 6.0859 | 26492.00 | 5.8507 |
-| 450300 | 27394.50 | 6.0836 | 26329.50 | 5.8471 | 452900 | 27563.50 | 6.0860 | 26498.50 | 5.8509 |
-| 450400 | 27401.00 | 6.0837 | 26336.00 | 5.8472 |
-| 450500 | 27407.50 | 6.0838 | 26342.50 | 5.8474 | 453000 | 27570.00 | 6.0861 | 26505.00 | 5.8510 |
-| 450600 | 27414.00 | 6.0839 | 26349.00 | 5.8475 | 453100 | 27576.50 | 6.0862 | 26511.50 | 5.8511 |
-| 450700 | 27420.50 | 6.0840 | 26355.50 | 5.8477 | 453200 | 27583.00 | 6.0863 | 26518.00 | 5.8513 |
-| 450800 | 27427.00 | 6.0841 | 26362.00 | 5.8478 | 453300 | 27589.50 | 6.0864 | 26524.50 | 5.8514 |
-| 450900 | 27433.50 | 6.0842 | 26368.50 | 5.8480 | 453400 | 27596.00 | 6.0865 | 26531.00 | 5.8516 |
+| 439000 | 26206.50 | 5.9696 | 25148.00 | 5.7285 | 441500 | 26369.00 | 5.9726 | 25310.50 | 5.7328 |
+| 439100 | 26213.00 | 5.9697 | 25154.50 | 5.7287 | 441600 | 26375.50 | 5.9727 | 25317.00 | 5.7330 |
+| 439200 | 26219.50 | 5.9698 | 25161.00 | 5.7288 | 441700 | 26382.00 | 5.9728 | 25323.50 | 5.7332 |
+| 439300 | 26226.00 | 5.9700 | 25167.50 | 5.7290 | 441800 | 26388.50 | 5.9730 | 25330.00 | 5.7334 |
+| 439400 | 26232.50 | 5.9701 | 25174.00 | 5.7292 | 441900 | 26395.00 | 5.9731 | 25336.50 | 5.7335 |
+| 439500 | 26239.00 | 5.9702 | 25180.50 | 5.7294 |
+| 439600 | 26245.50 | 5.9703 | 25187.00 | 5.7295 | 442000 | 26401.50 | 5.9732 | 25343.00 | 5.7337 |
+| 439700 | 26252.00 | 5.9704 | 25193.50 | 5.7297 | 442100 | 26408.00 | 5.9733 | 25349.50 | 5.7339 |
+| 439800 | 26258.50 | 5.9706 | 25200.00 | 5.7299 | 442200 | 26414.50 | 5.9734 | 25356.00 | 5.7341 |
+| 439900 | 26265.00 | 5.9707 | 25206.50 | 5.7301 | 442300 | 26421.00 | 5.9736 | 25362.50 | 5.7342 |
+| 442400 | 26427.50 | 5.9737 | 25369.00 | 5.7344 |
+| 440000 | 26271.50 | 5.9708 | 25213.00 | 5.7302 | 442500 | 26434.00 | 5.9738 | 25375.50 | 5.7346 |
+| 440100 | 26278.00 | 5.9709 | 25219.50 | 5.7304 | 442600 | 26440.50 | 5.9739 | 25382.00 | 5.7348 |
+| 440200 | 26284.50 | 5.9710 | 25226.00 | 5.7306 | 442700 | 26447.00 | 5.9740 | 25388.50 | 5.7349 |
+| 440300 | 26291.00 | 5.9712 | 25232.50 | 5.7308 | 442800 | 26453.50 | 5.9741 | 25395.00 | 5.7351 |
+| 440400 | 26297.50 | 5.9713 | 25239.00 | 5.7309 | 442900 | 26460.00 | 5.9743 | 25401.50 | 5.7353 |
+| 440500 | 26304.00 | 5.9714 | 25245.50 | 5.7311 |
+| 440600 | 26310.50 | 5.9715 | 25252.00 | 5.7313 | 443000 | 26466.50 | 5.9744 | 25408.00 | 5.7354 |
+| 440700 | 26317.00 | 5.9716 | 25258.50 | 5.7315 | 443100 | 26473.00 | 5.9745 | 25414.50 | 5.7356 |
+| 440800 | 26323.50 | 5.9718 | 25265.00 | 5.7316 | 443200 | 26479.50 | 5.9746 | 25421.00 | 5.7358 |
+| 440900 | 26330.00 | 5.9719 | 25271.50 | 5.7318 | 443300 | 26486.00 | 5.9747 | 25427.50 | 5.7360 |
+| 443400 | 26492.50 | 5.9749 | 25434.00 | 5.7361 |
+| 441000 | 26336.50 | 5.9720 | 25278.00 | 5.7320 | 443500 | 26499.00 | 5.9750 | 25440.50 | 5.7363 |
+| 441100 | 26343.00 | 5.9721 | 25284.50 | 5.7322 | 443600 | 26505.50 | 5.9751 | 25447.00 | 5.7365 |
+| 441200 | 26349.50 | 5.9722 | 25291.00 | 5.7323 | 443700 | 26512.00 | 5.9752 | 25453.50 | 5.7367 |
+| 441300 | 26356.00 | 5.9724 | 25297.50 | 5.7325 | 443800 | 26518.50 | 5.9753 | 25460.00 | 5.7368 |
+| 441400 | 26362.50 | 5.9725 | 25304.00 | 5.7327 | 443900 | 26525.00 | 5.9754 | 25466.50 | 5.7370 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 453500 | 27602.50 | 6.0865 | 26537.50 | 5.8517 | 456000 | 27765.00 | 6.0888 | 26700.00 | 5.8553 |
-| 453600 | 27609.00 | 6.0866 | 26544.00 | 5.8519 | 456100 | 27771.50 | 6.0889 | 26706.50 | 5.8554 |
-| 453700 | 27615.50 | 6.0867 | 26550.50 | 5.8520 | 456200 | 27778.00 | 6.0890 | 26713.00 | 5.8555 |
-| 453800 | 27622.00 | 6.0868 | 26557.00 | 5.8521 | 456300 | 27784.50 | 6.0891 | 26719.50 | 5.8557 |
-| 453900 | 27628.50 | 6.0869 | 26563.50 | 5.8523 | 456400 | 27791.00 | 6.0892 | 26726.00 | 5.8558 |
-| 456500 | 27797.50 | 6.0893 | 26732.50 | 5.8560 |
-| 454000 | 27635.00 | 6.0870 | 26570.00 | 5.8524 | 456600 | 27804.00 | 6.0894 | 26739.00 | 5.8561 |
-| 454100 | 27641.50 | 6.0871 | 26576.50 | 5.8526 | 456700 | 27810.50 | 6.0894 | 26745.50 | 5.8563 |
-| 454200 | 27648.00 | 6.0872 | 26583.00 | 5.8527 | 456800 | 27817.00 | 6.0895 | 26752.00 | 5.8564 |
-| 454300 | 27654.50 | 6.0873 | 26589.50 | 5.8529 | 456900 | 27823.50 | 6.0896 | 26758.50 | 5.8565 |
-| 454400 | 27661.00 | 6.0874 | 26596.00 | 5.8530 |
-| 454500 | 27667.50 | 6.0875 | 26602.50 | 5.8531 | 457000 | 27830.00 | 6.0897 | 26765.00 | 5.8567 |
-| 454600 | 27674.00 | 6.0875 | 26609.00 | 5.8533 | 457100 | 27836.50 | 6.0898 | 26771.50 | 5.8568 |
-| 454700 | 27680.50 | 6.0876 | 26615.50 | 5.8534 | 457200 | 27843.00 | 6.0899 | 26778.00 | 5.8570 |
-| 454800 | 27687.00 | 6.0877 | 26622.00 | 5.8536 | 457300 | 27849.50 | 6.0900 | 26784.50 | 5.8571 |
-| 454900 | 27693.50 | 6.0878 | 26628.50 | 5.8537 | 457400 | 27856.00 | 6.0901 | 26791.00 | 5.8572 |
-| 457500 | 27862.50 | 6.0902 | 26797.50 | 5.8574 |
-| 455000 | 27700.00 | 6.0879 | 26635.00 | 5.8538 | 457600 | 27869.00 | 6.0903 | 26804.00 | 5.8575 |
-| 455100 | 27706.50 | 6.0880 | 26641.50 | 5.8540 | 457700 | 27875.50 | 6.0903 | 26810.50 | 5.8577 |
-| 455200 | 27713.00 | 6.0881 | 26648.00 | 5.8541 | 457800 | 27882.00 | 6.0904 | 26817.00 | 5.8578 |
-| 455300 | 27719.50 | 6.0882 | 26654.50 | 5.8543 | 457900 | 27888.50 | 6.0905 | 26823.50 | 5.8579 |
-| 455400 | 27726.00 | 6.0883 | 26661.00 | 5.8544 |
-| 455500 | 27732.50 | 6.0884 | 26667.50 | 5.8546 | 458000 | 27895.00 | 6.0906 | 26830.00 | 5.8581 |
-| 455600 | 27739.00 | 6.0885 | 26674.00 | 5.8547 | 458100 | 27901.50 | 6.0907 | 26836.50 | 5.8582 |
-| 455700 | 27745.50 | 6.0885 | 26680.50 | 5.8548 | 458200 | 27908.00 | 6.0908 | 26843.00 | 5.8584 |
-| 455800 | 27752.00 | 6.0886 | 26687.00 | 5.8550 | 458300 | 27914.50 | 6.0909 | 26849.50 | 5.8585 |
+| 444000 | 26531.50 | 5.9756 | 25473.00 | 5.7372 | 446500 | 26694.00 | 5.9785 | 25635.50 | 5.7414 |
+| 444100 | 26538.00 | 5.9757 | 25479.50 | 5.7373 | 446600 | 26700.50 | 5.9786 | 25642.00 | 5.7416 |
+| 444200 | 26544.50 | 5.9758 | 25486.00 | 5.7375 | 446700 | 26707.00 | 5.9787 | 25648.50 | 5.7418 |
+| 444300 | 26551.00 | 5.9759 | 25492.50 | 5.7377 | 446800 | 26713.50 | 5.9789 | 25655.00 | 5.7419 |
+| 444400 | 26557.50 | 5.9760 | 25499.00 | 5.7379 | 446900 | 26720.00 | 5.9790 | 25661.50 | 5.7421 |
+| 444500 | 26564.00 | 5.9762 | 25505.50 | 5.7380 |
+| 444600 | 26570.50 | 5.9763 | 25512.00 | 5.7382 | 447000 | 26726.50 | 5.9791 | 25668.00 | 5.7423 |
+| 444700 | 26577.00 | 5.9764 | 25518.50 | 5.7384 | 447100 | 26733.00 | 5.9792 | 25674.50 | 5.7425 |
+| 444800 | 26583.50 | 5.9765 | 25525.00 | 5.7385 | 447200 | 26739.50 | 5.9793 | 25681.00 | 5.7426 |
+| 444900 | 26590.00 | 5.9766 | 25531.50 | 5.7387 | 447300 | 26746.00 | 5.9794 | 25687.50 | 5.7428 |
+| 447400 | 26752.50 | 5.9796 | 25694.00 | 5.7430 |
+| 445000 | 26596.50 | 5.9767 | 25538.00 | 5.7389 | 447500 | 26759.00 | 5.9797 | 25700.50 | 5.7431 |
+| 445100 | 26603.00 | 5.9769 | 25544.50 | 5.7391 | 447600 | 26765.50 | 5.9798 | 25707.00 | 5.7433 |
+| 445200 | 26609.50 | 5.9770 | 25551.00 | 5.7392 | 447700 | 26772.00 | 5.9799 | 25713.50 | 5.7435 |
+| 445300 | 26616.00 | 5.9771 | 25557.50 | 5.7394 | 447800 | 26778.50 | 5.9800 | 25720.00 | 5.7436 |
+| 445400 | 26622.50 | 5.9772 | 25564.00 | 5.7396 | 447900 | 26785.00 | 5.9801 | 25726.50 | 5.7438 |
+| 445500 | 26629.00 | 5.9773 | 25570.50 | 5.7397 |
+| 445600 | 26635.50 | 5.9775 | 25577.00 | 5.7399 | 448000 | 26791.50 | 5.9803 | 25733.00 | 5.7440 |
+| 445700 | 26642.00 | 5.9776 | 25583.50 | 5.7401 | 448100 | 26798.00 | 5.9804 | 25739.50 | 5.7441 |
+| 445800 | 26648.50 | 5.9777 | 25590.00 | 5.7402 | 448200 | 26804.50 | 5.9805 | 25746.00 | 5.7443 |
+| 445900 | 26655.00 | 5.9778 | 25596.50 | 5.7404 | 448300 | 26811.00 | 5.9806 | 25752.50 | 5.7445 |
+| 448400 | 26817.50 | 5.9807 | 25759.00 | 5.7447 |
+| 446000 | 26661.50 | 5.9779 | 25603.00 | 5.7406 | 448500 | 26824.00 | 5.9808 | 25765.50 | 5.7448 |
+| 446100 | 26668.00 | 5.9780 | 25609.50 | 5.7408 | 448600 | 26830.50 | 5.9809 | 25772.00 | 5.7450 |
+| 446200 | 26674.50 | 5.9782 | 25616.00 | 5.7409 | 448700 | 26837.00 | 5.9811 | 25778.50 | 5.7452 |
+| 446300 | 26681.00 | 5.9783 | 25622.50 | 5.7411 | 448800 | 26843.50 | 5.9812 | 25785.00 | 5.7453 |
 
 211
 
-| 455900 | 27758.50 | 6.0887 | 26693.50 | 5.8551 | 458400 | 27921.00 | 6.0910 | 26856.00 | 5.8586 |
+| 446400 | 26687.50 | 5.9784 | 25629.00 | 5.7413 | 448900 | 26850.00 | 5.9813 | 25791.50 | 5.7455 |
 |---|---|---|---|---|---|---|---|---|---|
 
 212
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 458500 | 27927.50 | 6.0911 | 26862.50 | 5.8588 | 461000 | 28090.00 | 6.0933 | 27025.00 | 5.8623 |
-| 458600 | 27934.00 | 6.0911 | 26869.00 | 5.8589 | 461100 | 28096.50 | 6.0934 | 27031.50 | 5.8624 |
-| 458700 | 27940.50 | 6.0912 | 26875.50 | 5.8591 | 461200 | 28103.00 | 6.0935 | 27038.00 | 5.8625 |
-| 458800 | 27947.00 | 6.0913 | 26882.00 | 5.8592 | 461300 | 28109.50 | 6.0935 | 27044.50 | 5.8627 |
-| 458900 | 27953.50 | 6.0914 | 26888.50 | 5.8593 | 461400 | 28116.00 | 6.0936 | 27051.00 | 5.8628 |
-| 461500 | 28122.50 | 6.0937 | 27057.50 | 5.8629 |
-| 459000 | 27960.00 | 6.0915 | 26895.00 | 5.8595 | 461600 | 28129.00 | 6.0938 | 27064.00 | 5.8631 |
-| 459100 | 27966.50 | 6.0916 | 26901.50 | 5.8596 | 461700 | 28135.50 | 6.0939 | 27070.50 | 5.8632 |
-| 459200 | 27973.00 | 6.0917 | 26908.00 | 5.8598 | 461800 | 28142.00 | 6.0940 | 27077.00 | 5.8634 |
-| 459300 | 27979.50 | 6.0918 | 26914.50 | 5.8599 | 461900 | 28148.50 | 6.0941 | 27083.50 | 5.8635 |
-| 459400 | 27986.00 | 6.0919 | 26921.00 | 5.8600 |
-| 459500 | 27992.50 | 6.0919 | 26927.50 | 5.8602 | 462000 | 28155.00 | 6.0942 | 27090.00 | 5.8636 |
-| 459600 | 27999.00 | 6.0920 | 26934.00 | 5.8603 | 462100 | 28161.50 | 6.0942 | 27096.50 | 5.8638 |
-| 459700 | 28005.50 | 6.0921 | 26940.50 | 5.8605 | 462200 | 28168.00 | 6.0943 | 27103.00 | 5.8639 |
-| 459800 | 28012.00 | 6.0922 | 26947.00 | 5.8606 | 462300 | 28174.50 | 6.0944 | 27109.50 | 5.8640 |
-| 459900 | 28018.50 | 6.0923 | 26953.50 | 5.8607 | 462400 | 28181.00 | 6.0945 | 27116.00 | 5.8642 |
-| 462500 | 28187.50 | 6.0946 | 27122.50 | 5.8643 |
-| 460000 | 28025.00 | 6.0924 | 26960.00 | 5.8609 | 462600 | 28194.00 | 6.0947 | 27129.00 | 5.8645 |
-| 460100 | 28031.50 | 6.0925 | 26966.50 | 5.8610 | 462700 | 28200.50 | 6.0948 | 27135.50 | 5.8646 |
-| 460200 | 28038.00 | 6.0926 | 26973.00 | 5.8611 | 462800 | 28207.00 | 6.0949 | 27142.00 | 5.8647 |
-| 460300 | 28044.50 | 6.0927 | 26979.50 | 5.8613 | 462900 | 28213.50 | 6.0949 | 27148.50 | 5.8649 |
-| 460400 | 28051.00 | 6.0927 | 26986.00 | 5.8614 |
-| 460500 | 28057.50 | 6.0928 | 26992.50 | 5.8616 | 463000 | 28220.00 | 6.0950 | 27155.00 | 5.8650 |
-| 460600 | 28064.00 | 6.0929 | 26999.00 | 5.8617 | 463100 | 28226.50 | 6.0951 | 27161.50 | 5.8651 |
-| 460700 | 28070.50 | 6.0930 | 27005.50 | 5.8618 | 463200 | 28233.00 | 6.0952 | 27168.00 | 5.8653 |
-| 460800 | 28077.00 | 6.0931 | 27012.00 | 5.8620 | 463300 | 28239.50 | 6.0953 | 27174.50 | 5.8654 |
-| 460900 | 28083.50 | 6.0932 | 27018.50 | 5.8621 | 463400 | 28246.00 | 6.0954 | 27181.00 | 5.8656 |
+| 449000 | 26856.50 | 5.9814 | 25798.00 | 5.7457 | 451500 | 27019.00 | 5.9843 | 25960.50 | 5.7498 |
+| 449100 | 26863.00 | 5.9815 | 25804.50 | 5.7458 | 451600 | 27025.50 | 5.9844 | 25967.00 | 5.7500 |
+| 449200 | 26869.50 | 5.9816 | 25811.00 | 5.7460 | 451700 | 27032.00 | 5.9845 | 25973.50 | 5.7502 |
+| 449300 | 26876.00 | 5.9818 | 25817.50 | 5.7462 | 451800 | 27038.50 | 5.9846 | 25980.00 | 5.7503 |
+| 449400 | 26882.50 | 5.9819 | 25824.00 | 5.7463 | 451900 | 27045.00 | 5.9847 | 25986.50 | 5.7505 |
+| 449500 | 26889.00 | 5.9820 | 25830.50 | 5.7465 |
+| 449600 | 26895.50 | 5.9821 | 25837.00 | 5.7467 | 452000 | 27051.50 | 5.9849 | 25993.00 | 5.7507 |
+| 449700 | 26902.00 | 5.9822 | 25843.50 | 5.7468 | 452100 | 27058.00 | 5.9850 | 25999.50 | 5.7508 |
+| 449800 | 26908.50 | 5.9823 | 25850.00 | 5.7470 | 452200 | 27064.50 | 5.9851 | 26006.00 | 5.7510 |
+| 449900 | 26915.00 | 5.9824 | 25856.50 | 5.7472 | 452300 | 27071.00 | 5.9852 | 26012.50 | 5.7512 |
+| 452400 | 27077.50 | 5.9853 | 26019.00 | 5.7513 |
+| 450000 | 26921.50 | 5.9826 | 25863.00 | 5.7473 | 452500 | 27084.00 | 5.9854 | 26025.50 | 5.7515 |
+| 450100 | 26928.00 | 5.9827 | 25869.50 | 5.7475 | 452600 | 27090.50 | 5.9855 | 26032.00 | 5.7517 |
+| 450200 | 26934.50 | 5.9828 | 25876.00 | 5.7477 | 452700 | 27097.00 | 5.9856 | 26038.50 | 5.7518 |
+| 450300 | 26941.00 | 5.9829 | 25882.50 | 5.7478 | 452800 | 27103.50 | 5.9858 | 26045.00 | 5.7520 |
+| 450400 | 26947.50 | 5.9830 | 25889.00 | 5.7480 | 452900 | 27110.00 | 5.9859 | 26051.50 | 5.7522 |
+| 450500 | 26954.00 | 5.9831 | 25895.50 | 5.7482 |
+| 450600 | 26960.50 | 5.9832 | 25902.00 | 5.7483 | 453000 | 27116.50 | 5.9860 | 26058.00 | 5.7523 |
+| 450700 | 26967.00 | 5.9834 | 25908.50 | 5.7485 | 453100 | 27123.00 | 5.9861 | 26064.50 | 5.7525 |
+| 450800 | 26973.50 | 5.9835 | 25915.00 | 5.7487 | 453200 | 27129.50 | 5.9862 | 26071.00 | 5.7527 |
+| 450900 | 26980.00 | 5.9836 | 25921.50 | 5.7488 | 453300 | 27136.00 | 5.9863 | 26077.50 | 5.7528 |
+| 453400 | 27142.50 | 5.9864 | 26084.00 | 5.7530 |
+| 451000 | 26986.50 | 5.9837 | 25928.00 | 5.7490 | 453500 | 27149.00 | 5.9866 | 26090.50 | 5.7531 |
+| 451100 | 26993.00 | 5.9838 | 25934.50 | 5.7492 | 453600 | 27155.50 | 5.9867 | 26097.00 | 5.7533 |
+| 451200 | 26999.50 | 5.9839 | 25941.00 | 5.7493 | 453700 | 27162.00 | 5.9868 | 26103.50 | 5.7535 |
+| 451300 | 27006.00 | 5.9841 | 25947.50 | 5.7495 | 453800 | 27168.50 | 5.9869 | 26110.00 | 5.7536 |
+| 451400 | 27012.50 | 5.9842 | 25954.00 | 5.7497 | 453900 | 27175.00 | 5.9870 | 26116.50 | 5.7538 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 463500 | 28252.50 | 6.0955 | 27187.50 | 5.8657 | 466000 | 28415.00 | 6.0976 | 27350.00 | 5.8691 |
-| 463600 | 28259.00 | 6.0956 | 27194.00 | 5.8658 | 466100 | 28421.50 | 6.0977 | 27356.50 | 5.8692 |
-| 463700 | 28265.50 | 6.0956 | 27200.50 | 5.8660 | 466200 | 28428.00 | 6.0978 | 27363.00 | 5.8694 |
-| 463800 | 28272.00 | 6.0957 | 27207.00 | 5.8661 | 466300 | 28434.50 | 6.0979 | 27369.50 | 5.8695 |
-| 463900 | 28278.50 | 6.0958 | 27213.50 | 5.8662 | 466400 | 28441.00 | 6.0980 | 27376.00 | 5.8696 |
-| 466500 | 28447.50 | 6.0981 | 27382.50 | 5.8698 |
-| 464000 | 28285.00 | 6.0959 | 27220.00 | 5.8664 | 466600 | 28454.00 | 6.0982 | 27389.00 | 5.8699 |
-| 464100 | 28291.50 | 6.0960 | 27226.50 | 5.8665 | 466700 | 28460.50 | 6.0982 | 27395.50 | 5.8700 |
-| 464200 | 28298.00 | 6.0961 | 27233.00 | 5.8667 | 466800 | 28467.00 | 6.0983 | 27402.00 | 5.8702 |
-| 464300 | 28304.50 | 6.0962 | 27239.50 | 5.8668 | 466900 | 28473.50 | 6.0984 | 27408.50 | 5.8703 |
-| 464400 | 28311.00 | 6.0963 | 27246.00 | 5.8669 |
-| 464500 | 28317.50 | 6.0963 | 27252.50 | 5.8671 | 467000 | 28480.00 | 6.0985 | 27415.00 | 5.8704 |
-| 464600 | 28324.00 | 6.0964 | 27259.00 | 5.8672 | 467100 | 28486.50 | 6.0986 | 27421.50 | 5.8706 |
-| 464700 | 28330.50 | 6.0965 | 27265.50 | 5.8673 | 467200 | 28493.00 | 6.0987 | 27428.00 | 5.8707 |
-| 464800 | 28337.00 | 6.0966 | 27272.00 | 5.8675 | 467300 | 28499.50 | 6.0988 | 27434.50 | 5.8709 |
-| 464900 | 28343.50 | 6.0967 | 27278.50 | 5.8676 | 467400 | 28506.00 | 6.0988 | 27441.00 | 5.8710 |
-| 467500 | 28512.50 | 6.0989 | 27447.50 | 5.8711 |
-| 465000 | 28350.00 | 6.0968 | 27285.00 | 5.8677 | 467600 | 28519.00 | 6.0990 | 27454.00 | 5.8713 |
-| 465100 | 28356.50 | 6.0969 | 27291.50 | 5.8679 | 467700 | 28525.50 | 6.0991 | 27460.50 | 5.8714 |
-| 465200 | 28363.00 | 6.0969 | 27298.00 | 5.8680 | 467800 | 28532.00 | 6.0992 | 27467.00 | 5.8715 |
-| 465300 | 28369.50 | 6.0970 | 27304.50 | 5.8681 | 467900 | 28538.50 | 6.0993 | 27473.50 | 5.8717 |
-| 465400 | 28376.00 | 6.0971 | 27311.00 | 5.8683 |
-| 465500 | 28382.50 | 6.0972 | 27317.50 | 5.8684 | 468000 | 28545.00 | 6.0994 | 27480.00 | 5.8718 |
-| 465600 | 28389.00 | 6.0973 | 27324.00 | 5.8686 | 468100 | 28551.50 | 6.0994 | 27486.50 | 5.8719 |
-| 465700 | 28395.50 | 6.0974 | 27330.50 | 5.8687 | 468200 | 28558.00 | 6.0995 | 27493.00 | 5.8721 |
-| 465800 | 28402.00 | 6.0975 | 27337.00 | 5.8688 | 468300 | 28564.50 | 6.0996 | 27499.50 | 5.8722 |
+| 454000 | 27181.50 | 5.9871 | 26123.00 | 5.7540 | 456500 | 27344.00 | 5.9899 | 26285.50 | 5.7581 |
+| 454100 | 27188.00 | 5.9872 | 26129.50 | 5.7541 | 456600 | 27350.50 | 5.9900 | 26292.00 | 5.7582 |
+| 454200 | 27194.50 | 5.9873 | 26136.00 | 5.7543 | 456700 | 27357.00 | 5.9902 | 26298.50 | 5.7584 |
+| 454300 | 27201.00 | 5.9875 | 26142.50 | 5.7545 | 456800 | 27363.50 | 5.9903 | 26305.00 | 5.7585 |
+| 454400 | 27207.50 | 5.9876 | 26149.00 | 5.7546 | 456900 | 27370.00 | 5.9904 | 26311.50 | 5.7587 |
+| 454500 | 27214.00 | 5.9877 | 26155.50 | 5.7548 |
+| 454600 | 27220.50 | 5.9878 | 26162.00 | 5.7550 | 457000 | 27376.50 | 5.9905 | 26318.00 | 5.7589 |
+| 454700 | 27227.00 | 5.9879 | 26168.50 | 5.7551 | 457100 | 27383.00 | 5.9906 | 26324.50 | 5.7590 |
+| 454800 | 27233.50 | 5.9880 | 26175.00 | 5.7553 | 457200 | 27389.50 | 5.9907 | 26331.00 | 5.7592 |
+| 454900 | 27240.00 | 5.9881 | 26181.50 | 5.7554 | 457300 | 27396.00 | 5.9908 | 26337.50 | 5.7594 |
+| 457400 | 27402.50 | 5.9909 | 26344.00 | 5.7595 |
+| 455000 | 27246.50 | 5.9882 | 26188.00 | 5.7556 | 457500 | 27409.00 | 5.9910 | 26350.50 | 5.7597 |
+| 455100 | 27253.00 | 5.9884 | 26194.50 | 5.7558 | 457600 | 27415.50 | 5.9912 | 26357.00 | 5.7598 |
+| 455200 | 27259.50 | 5.9885 | 26201.00 | 5.7559 | 457700 | 27422.00 | 5.9913 | 26363.50 | 5.7600 |
+| 455300 | 27266.00 | 5.9886 | 26207.50 | 5.7561 | 457800 | 27428.50 | 5.9914 | 26370.00 | 5.7602 |
+| 455400 | 27272.50 | 5.9887 | 26214.00 | 5.7563 | 457900 | 27435.00 | 5.9915 | 26376.50 | 5.7603 |
+| 455500 | 27279.00 | 5.9888 | 26220.50 | 5.7564 |
+| 455600 | 27285.50 | 5.9889 | 26227.00 | 5.7566 | 458000 | 27441.50 | 5.9916 | 26383.00 | 5.7605 |
+| 455700 | 27292.00 | 5.9890 | 26233.50 | 5.7568 | 458100 | 27448.00 | 5.9917 | 26389.50 | 5.7606 |
+| 455800 | 27298.50 | 5.9891 | 26240.00 | 5.7569 | 458200 | 27454.50 | 5.9918 | 26396.00 | 5.7608 |
+| 455900 | 27305.00 | 5.9893 | 26246.50 | 5.7571 | 458300 | 27461.00 | 5.9919 | 26402.50 | 5.7610 |
+| 458400 | 27467.50 | 5.9920 | 26409.00 | 5.7611 |
+| 456000 | 27311.50 | 5.9894 | 26253.00 | 5.7572 | 458500 | 27474.00 | 5.9922 | 26415.50 | 5.7613 |
+| 456100 | 27318.00 | 5.9895 | 26259.50 | 5.7574 | 458600 | 27480.50 | 5.9923 | 26422.00 | 5.7615 |
+| 456200 | 27324.50 | 5.9896 | 26266.00 | 5.7576 | 458700 | 27487.00 | 5.9924 | 26428.50 | 5.7616 |
+| 456300 | 27331.00 | 5.9897 | 26272.50 | 5.7577 | 458800 | 27493.50 | 5.9925 | 26435.00 | 5.7618 |
 
 213
 
-| 465900 | 28408.50 | 6.0976 | 27343.50 | 5.8690 | 468400 | 28571.00 | 6.0997 | 27506.00 | 5.8723 |
+| 456400 | 27337.50 | 5.9898 | 26279.00 | 5.7579 | 458900 | 27500.00 | 5.9926 | 26441.50 | 5.7619 |
 |---|---|---|---|---|---|---|---|---|---|
 
 214
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 468500 | 28577.50 | 6.0998 | 27512.50 | 5.8725 | 471000 | 28731.00 | 6.1000 | 27675.00 | 5.8758 |
-| 468600 | 28584.00 | 6.0999 | 27519.00 | 5.8726 | 471100 | 28737.10 | 6.1000 | 27681.50 | 5.8759 |
-| 468700 | 28590.50 | 6.1000 | 27525.50 | 5.8727 | 471200 | 28743.20 | 6.1000 | 27688.00 | 5.8761 |
-| 468800 | 28597.00 | 6.1000 | 27532.00 | 5.8729 | 471300 | 28749.30 | 6.1000 | 27694.50 | 5.8762 |
-| 468900 | 28602.90 | 6.1000 | 27538.50 | 5.8730 | 471400 | 28755.40 | 6.1000 | 27701.00 | 5.8763 |
-| 471500 | 28761.50 | 6.1000 | 27707.50 | 5.8765 |
-| 469000 | 28609.00 | 6.1000 | 27545.00 | 5.8731 | 471600 | 28767.60 | 6.1000 | 27714.00 | 5.8766 |
-| 469100 | 28615.10 | 6.1000 | 27551.50 | 5.8733 | 471700 | 28773.70 | 6.1000 | 27720.50 | 5.8767 |
-| 469200 | 28621.20 | 6.1000 | 27558.00 | 5.8734 | 471800 | 28779.80 | 6.1000 | 27727.00 | 5.8769 |
-| 469300 | 28627.30 | 6.1000 | 27564.50 | 5.8735 | 471900 | 28785.90 | 6.1000 | 27733.50 | 5.8770 |
-| 469400 | 28633.40 | 6.1000 | 27571.00 | 5.8737 |
-| 469500 | 28639.50 | 6.1000 | 27577.50 | 5.8738 | 472000 | 28792.00 | 6.1000 | 27740.00 | 5.8771 |
-| 469600 | 28645.60 | 6.1000 | 27584.00 | 5.8739 | 472100 | 28798.10 | 6.1000 | 27746.50 | 5.8773 |
-| 469700 | 28651.70 | 6.1000 | 27590.50 | 5.8741 | 472200 | 28804.20 | 6.1000 | 27753.00 | 5.8774 |
-| 469800 | 28657.80 | 6.1000 | 27597.00 | 5.8742 | 472300 | 28810.30 | 6.1000 | 27759.50 | 5.8775 |
-| 469900 | 28663.90 | 6.1000 | 27603.50 | 5.8743 | 472400 | 28816.40 | 6.1000 | 27766.00 | 5.8776 |
-| 472500 | 28822.50 | 6.1000 | 27772.50 | 5.8778 |
-| 470000 | 28670.00 | 6.1000 | 27610.00 | 5.8745 | 472600 | 28828.60 | 6.1000 | 27779.00 | 5.8779 |
-| 470100 | 28676.10 | 6.1000 | 27616.50 | 5.8746 | 472700 | 28834.70 | 6.1000 | 27785.50 | 5.8780 |
-| 470200 | 28682.20 | 6.1000 | 27623.00 | 5.8747 | 472800 | 28840.80 | 6.1000 | 27792.00 | 5.8782 |
-| 470300 | 28688.30 | 6.1000 | 27629.50 | 5.8749 | 472900 | 28846.90 | 6.1000 | 27798.50 | 5.8783 |
-| 470400 | 28694.40 | 6.1000 | 27636.00 | 5.8750 |
-| 470500 | 28700.50 | 6.1000 | 27642.50 | 5.8751 | 473000 | 28853.00 | 6.1000 | 27805.00 | 5.8784 |
-| 470600 | 28706.60 | 6.1000 | 27649.00 | 5.8753 | 473100 | 28859.10 | 6.1000 | 27811.50 | 5.8786 |
-| 470700 | 28712.70 | 6.1000 | 27655.50 | 5.8754 | 473200 | 28865.20 | 6.1000 | 27818.00 | 5.8787 |
-| 470800 | 28718.80 | 6.1000 | 27662.00 | 5.8755 | 473300 | 28871.30 | 6.1000 | 27824.50 | 5.8788 |
-| 470900 | 28724.90 | 6.1000 | 27668.50 | 5.8757 | 473400 | 28877.40 | 6.1000 | 27831.00 | 5.8790 |
+| 459000 | 27506.50 | 5.9927 | 26448.00 | 5.7621 | 461500 | 27669.00 | 5.9955 | 26610.50 | 5.7661 |
+| 459100 | 27513.00 | 5.9928 | 26454.50 | 5.7623 | 461600 | 27675.50 | 5.9956 | 26617.00 | 5.7663 |
+| 459200 | 27519.50 | 5.9929 | 26461.00 | 5.7624 | 461700 | 27682.00 | 5.9957 | 26623.50 | 5.7664 |
+| 459300 | 27526.00 | 5.9930 | 26467.50 | 5.7626 | 461800 | 27688.50 | 5.9958 | 26630.00 | 5.7666 |
+| 459400 | 27532.50 | 5.9931 | 26474.00 | 5.7627 | 461900 | 27695.00 | 5.9959 | 26636.50 | 5.7667 |
+| 459500 | 27539.00 | 5.9933 | 26480.50 | 5.7629 |
+| 459600 | 27545.50 | 5.9934 | 26487.00 | 5.7631 | 462000 | 27701.50 | 5.9960 | 26643.00 | 5.7669 |
+| 459700 | 27552.00 | 5.9935 | 26493.50 | 5.7632 | 462100 | 27708.00 | 5.9961 | 26649.50 | 5.7670 |
+| 459800 | 27558.50 | 5.9936 | 26500.00 | 5.7634 | 462200 | 27714.50 | 5.9962 | 26656.00 | 5.7672 |
+| 459900 | 27565.00 | 5.9937 | 26506.50 | 5.7635 | 462300 | 27721.00 | 5.9963 | 26662.50 | 5.7674 |
+| 462400 | 27727.50 | 5.9964 | 26669.00 | 5.7675 |
+| 460000 | 27571.50 | 5.9938 | 26513.00 | 5.7637 | 462500 | 27734.00 | 5.9965 | 26675.50 | 5.7677 |
+| 460100 | 27578.00 | 5.9939 | 26519.50 | 5.7639 | 462600 | 27740.50 | 5.9967 | 26682.00 | 5.7678 |
+| 460200 | 27584.50 | 5.9940 | 26526.00 | 5.7640 | 462700 | 27747.00 | 5.9968 | 26688.50 | 5.7680 |
+| 460300 | 27591.00 | 5.9941 | 26532.50 | 5.7642 | 462800 | 27753.50 | 5.9969 | 26695.00 | 5.7682 |
+| 460400 | 27597.50 | 5.9942 | 26539.00 | 5.7643 | 462900 | 27760.00 | 5.9970 | 26701.50 | 5.7683 |
+| 460500 | 27604.00 | 5.9944 | 26545.50 | 5.7645 |
+| 460600 | 27610.50 | 5.9945 | 26552.00 | 5.7647 | 463000 | 27766.50 | 5.9971 | 26708.00 | 5.7685 |
+| 460700 | 27617.00 | 5.9946 | 26558.50 | 5.7648 | 463100 | 27773.00 | 5.9972 | 26714.50 | 5.7686 |
+| 460800 | 27623.50 | 5.9947 | 26565.00 | 5.7650 | 463200 | 27779.50 | 5.9973 | 26721.00 | 5.7688 |
+| 460900 | 27630.00 | 5.9948 | 26571.50 | 5.7651 | 463300 | 27786.00 | 5.9974 | 26727.50 | 5.7689 |
+| 463400 | 27792.50 | 5.9975 | 26734.00 | 5.7691 |
+| 461000 | 27636.50 | 5.9949 | 26578.00 | 5.7653 | 463500 | 27799.00 | 5.9976 | 26740.50 | 5.7693 |
+| 461100 | 27643.00 | 5.9950 | 26584.50 | 5.7655 | 463600 | 27805.50 | 5.9977 | 26747.00 | 5.7694 |
+| 461200 | 27649.50 | 5.9951 | 26591.00 | 5.7656 | 463700 | 27812.00 | 5.9978 | 26753.50 | 5.7696 |
+| 461300 | 27656.00 | 5.9952 | 26597.50 | 5.7658 | 463800 | 27818.50 | 5.9980 | 26760.00 | 5.7697 |
+| 461400 | 27662.50 | 5.9953 | 26604.00 | 5.7659 | 463900 | 27825.00 | 5.9981 | 26766.50 | 5.7699 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 473500 | 28883.50 | 6.1000 | 27837.50 | 5.8791 | 476000 | 29036.00 | 6.1000 | 28000.00 | 5.8824 |
-| 473600 | 28889.60 | 6.1000 | 27844.00 | 5.8792 | 476100 | 29042.10 | 6.1000 | 28006.50 | 5.8825 |
-| 473700 | 28895.70 | 6.1000 | 27850.50 | 5.8794 | 476200 | 29048.20 | 6.1000 | 28013.00 | 5.8826 |
-| 473800 | 28901.80 | 6.1000 | 27857.00 | 5.8795 | 476300 | 29054.30 | 6.1000 | 28019.50 | 5.8827 |
-| 473900 | 28907.90 | 6.1000 | 27863.50 | 5.8796 | 476400 | 29060.40 | 6.1000 | 28026.00 | 5.8829 |
-| 476500 | 29066.50 | 6.1000 | 28032.50 | 5.8830 |
-| 474000 | 28914.00 | 6.1000 | 27870.00 | 5.8797 | 476600 | 29072.60 | 6.1000 | 28039.00 | 5.8831 |
-| 474100 | 28920.10 | 6.1000 | 27876.50 | 5.8799 | 476700 | 29078.70 | 6.1000 | 28045.50 | 5.8833 |
-| 474200 | 28926.20 | 6.1000 | 27883.00 | 5.8800 | 476800 | 29084.80 | 6.1000 | 28052.00 | 5.8834 |
-| 474300 | 28932.30 | 6.1000 | 27889.50 | 5.8801 | 476900 | 29090.90 | 6.1000 | 28058.50 | 5.8835 |
-| 474400 | 28938.40 | 6.1000 | 27896.00 | 5.8803 |
-| 474500 | 28944.50 | 6.1000 | 27902.50 | 5.8804 | 477000 | 29097.00 | 6.1000 | 28065.00 | 5.8836 |
-| 474600 | 28950.60 | 6.1000 | 27909.00 | 5.8805 | 477100 | 29103.10 | 6.1000 | 28071.50 | 5.8838 |
-| 474700 | 28956.70 | 6.1000 | 27915.50 | 5.8807 | 477200 | 29109.20 | 6.1000 | 28078.00 | 5.8839 |
-| 474800 | 28962.80 | 6.1000 | 27922.00 | 5.8808 | 477300 | 29115.30 | 6.1000 | 28084.50 | 5.8840 |
-| 474900 | 28968.90 | 6.1000 | 27928.50 | 5.8809 | 477400 | 29121.40 | 6.1000 | 28091.00 | 5.8842 |
-| 477500 | 29127.50 | 6.1000 | 28097.50 | 5.8843 |
-| 475000 | 28975.00 | 6.1000 | 27935.00 | 5.8811 | 477600 | 29133.60 | 6.1000 | 28104.00 | 5.8844 |
-| 475100 | 28981.10 | 6.1000 | 27941.50 | 5.8812 | 477700 | 29139.70 | 6.1000 | 28110.50 | 5.8846 |
-| 475200 | 28987.20 | 6.1000 | 27948.00 | 5.8813 | 477800 | 29145.80 | 6.1000 | 28117.00 | 5.8847 |
-| 475300 | 28993.30 | 6.1000 | 27954.50 | 5.8814 | 477900 | 29151.90 | 6.1000 | 28123.50 | 5.8848 |
-| 475400 | 28999.40 | 6.1000 | 27961.00 | 5.8816 |
-| 475500 | 29005.50 | 6.1000 | 27967.50 | 5.8817 | 478000 | 29158.00 | 6.1000 | 28130.00 | 5.8849 |
-| 475600 | 29011.60 | 6.1000 | 27974.00 | 5.8818 | 478100 | 29164.10 | 6.1000 | 28136.50 | 5.8851 |
-| 475700 | 29017.70 | 6.1000 | 27980.50 | 5.8820 | 478200 | 29170.20 | 6.1000 | 28143.00 | 5.8852 |
-| 475800 | 29023.80 | 6.1000 | 27987.00 | 5.8821 | 478300 | 29176.30 | 6.1000 | 28149.50 | 5.8853 |
+| 464000 | 27831.50 | 5.9982 | 26773.00 | 5.7700 | 466500 | 27994.00 | 6.0009 | 26935.50 | 5.7740 |
+| 464100 | 27838.00 | 5.9983 | 26779.50 | 5.7702 | 466600 | 28000.50 | 6.0010 | 26942.00 | 5.7741 |
+| 464200 | 27844.50 | 5.9984 | 26786.00 | 5.7704 | 466700 | 28007.00 | 6.0011 | 26948.50 | 5.7743 |
+| 464300 | 27851.00 | 5.9985 | 26792.50 | 5.7705 | 466800 | 28013.50 | 6.0012 | 26955.00 | 5.7744 |
+| 464400 | 27857.50 | 5.9986 | 26799.00 | 5.7707 | 466900 | 28020.00 | 6.0013 | 26961.50 | 5.7746 |
+| 464500 | 27864.00 | 5.9987 | 26805.50 | 5.7708 |
+| 464600 | 27870.50 | 5.9988 | 26812.00 | 5.7710 | 467000 | 28026.50 | 6.0014 | 26968.00 | 5.7747 |
+| 464700 | 27877.00 | 5.9989 | 26818.50 | 5.7711 | 467100 | 28033.00 | 6.0015 | 26974.50 | 5.7749 |
+| 464800 | 27883.50 | 5.9990 | 26825.00 | 5.7713 | 467200 | 28039.50 | 6.0016 | 26981.00 | 5.7750 |
+| 464900 | 27890.00 | 5.9991 | 26831.50 | 5.7715 | 467300 | 28046.00 | 6.0017 | 26987.50 | 5.7752 |
+| 467400 | 28052.50 | 6.0018 | 26994.00 | 5.7754 |
+| 465000 | 27896.50 | 5.9993 | 26838.00 | 5.7716 | 467500 | 28059.00 | 6.0019 | 27000.50 | 5.7755 |
+| 465100 | 27903.00 | 5.9994 | 26844.50 | 5.7718 | 467600 | 28065.50 | 6.0020 | 27007.00 | 5.7757 |
+| 465200 | 27909.50 | 5.9995 | 26851.00 | 5.7719 | 467700 | 28072.00 | 6.0021 | 27013.50 | 5.7758 |
+| 465300 | 27916.00 | 5.9996 | 26857.50 | 5.7721 | 467800 | 28078.50 | 6.0022 | 27020.00 | 5.7760 |
+| 465400 | 27922.50 | 5.9997 | 26864.00 | 5.7722 | 467900 | 28085.00 | 6.0024 | 27026.50 | 5.7761 |
+| 465500 | 27929.00 | 5.9998 | 26870.50 | 5.7724 |
+| 465600 | 27935.50 | 5.9999 | 26877.00 | 5.7726 | 468000 | 28091.50 | 6.0025 | 27033.00 | 5.7763 |
+| 465700 | 27942.00 | 6.0000 | 26883.50 | 5.7727 | 468100 | 28098.00 | 6.0026 | 27039.50 | 5.7764 |
+| 465800 | 27948.50 | 6.0001 | 26890.00 | 5.7729 | 468200 | 28104.50 | 6.0027 | 27046.00 | 5.7766 |
+| 465900 | 27955.00 | 6.0002 | 26896.50 | 5.7730 | 468300 | 28111.00 | 6.0028 | 27052.50 | 5.7768 |
+| 468400 | 28117.50 | 6.0029 | 27059.00 | 5.7769 |
+| 466000 | 27961.50 | 6.0003 | 26903.00 | 5.7732 | 468500 | 28124.00 | 6.0030 | 27065.50 | 5.7771 |
+| 466100 | 27968.00 | 6.0004 | 26909.50 | 5.7733 | 468600 | 28130.50 | 6.0031 | 27072.00 | 5.7772 |
+| 466200 | 27974.50 | 6.0005 | 26916.00 | 5.7735 | 468700 | 28137.00 | 6.0032 | 27078.50 | 5.7774 |
+| 466300 | 27981.00 | 6.0006 | 26922.50 | 5.7736 | 468800 | 28143.50 | 6.0033 | 27085.00 | 5.7775 |
 
 215
 
-| 475900 | 29029.90 | 6.1000 | 27993.50 | 5.8822 | 478400 | 29182.40 | 6.1000 | 28156.00 | 5.8855 |
+| 466400 | 27987.50 | 6.0008 | 26929.00 | 5.7738 | 468900 | 28150.00 | 6.0034 | 27091.50 | 5.7777 |
 |---|---|---|---|---|---|---|---|---|---|
 
 216
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 478500 | 29188.50 | 6.1000 | 28162.50 | 5.8856 | 481000 | 29341.00 | 6.1000 | 28325.00 | 5.8888 |
-| 478600 | 29194.60 | 6.1000 | 28169.00 | 5.8857 | 481100 | 29347.10 | 6.1000 | 28331.50 | 5.8889 |
-| 478700 | 29200.70 | 6.1000 | 28175.50 | 5.8858 | 481200 | 29353.20 | 6.1000 | 28338.00 | 5.8890 |
-| 478800 | 29206.80 | 6.1000 | 28182.00 | 5.8860 | 481300 | 29359.30 | 6.1000 | 28344.50 | 5.8892 |
-| 478900 | 29212.90 | 6.1000 | 28188.50 | 5.8861 | 481400 | 29365.40 | 6.1000 | 28351.00 | 5.8893 |
-| 481500 | 29371.50 | 6.1000 | 28357.50 | 5.8894 |
-| 479000 | 29219.00 | 6.1000 | 28195.00 | 5.8862 | 481600 | 29377.60 | 6.1000 | 28364.00 | 5.8895 |
-| 479100 | 29225.10 | 6.1000 | 28201.50 | 5.8863 | 481700 | 29383.70 | 6.1000 | 28370.50 | 5.8897 |
-| 479200 | 29231.20 | 6.1000 | 28208.00 | 5.8865 | 481800 | 29389.80 | 6.1000 | 28377.00 | 5.8898 |
-| 479300 | 29237.30 | 6.1000 | 28214.50 | 5.8866 | 481900 | 29395.90 | 6.1000 | 28383.50 | 5.8899 |
-| 479400 | 29243.40 | 6.1000 | 28221.00 | 5.8867 |
-| 479500 | 29249.50 | 6.1000 | 28227.50 | 5.8869 | 482000 | 29402.00 | 6.1000 | 28390.00 | 5.8900 |
-| 479600 | 29255.60 | 6.1000 | 28234.00 | 5.8870 | 482100 | 29408.10 | 6.1000 | 28396.50 | 5.8902 |
-| 479700 | 29261.70 | 6.1000 | 28240.50 | 5.8871 | 482200 | 29414.20 | 6.1000 | 28403.00 | 5.8903 |
-| 479800 | 29267.80 | 6.1000 | 28247.00 | 5.8872 | 482300 | 29420.30 | 6.1000 | 28409.50 | 5.8904 |
-| 479900 | 29273.90 | 6.1000 | 28253.50 | 5.8874 | 482400 | 29426.40 | 6.1000 | 28416.00 | 5.8905 |
-| 482500 | 29432.50 | 6.1000 | 28422.50 | 5.8907 |
-| 480000 | 29280.00 | 6.1000 | 28260.00 | 5.8875 | 482600 | 29438.60 | 6.1000 | 28429.00 | 5.8908 |
-| 480100 | 29286.10 | 6.1000 | 28266.50 | 5.8876 | 482700 | 29444.70 | 6.1000 | 28435.50 | 5.8909 |
-| 480200 | 29292.20 | 6.1000 | 28273.00 | 5.8878 | 482800 | 29450.80 | 6.1000 | 28442.00 | 5.8911 |
-| 480300 | 29298.30 | 6.1000 | 28279.50 | 5.8879 | 482900 | 29456.90 | 6.1000 | 28448.50 | 5.8912 |
-| 480400 | 29304.40 | 6.1000 | 28286.00 | 5.8880 |
-| 480500 | 29310.50 | 6.1000 | 28292.50 | 5.8881 | 483000 | 29463.00 | 6.1000 | 28455.00 | 5.8913 |
-| 480600 | 29316.60 | 6.1000 | 28299.00 | 5.8883 | 483100 | 29469.10 | 6.1000 | 28461.50 | 5.8914 |
-| 480700 | 29322.70 | 6.1000 | 28305.50 | 5.8884 | 483200 | 29475.20 | 6.1000 | 28468.00 | 5.8916 |
-| 480800 | 29328.80 | 6.1000 | 28312.00 | 5.8885 | 483300 | 29481.30 | 6.1000 | 28474.50 | 5.8917 |
-| 480900 | 29334.90 | 6.1000 | 28318.50 | 5.8886 | 483400 | 29487.40 | 6.1000 | 28481.00 | 5.8918 |
+| 469000 | 28156.50 | 6.0035 | 27098.00 | 5.7778 | 471500 | 28319.00 | 6.0062 | 27260.50 | 5.7817 |
+| 469100 | 28163.00 | 6.0036 | 27104.50 | 5.7780 | 471600 | 28325.50 | 6.0063 | 27267.00 | 5.7818 |
+| 469200 | 28169.50 | 6.0037 | 27111.00 | 5.7781 | 471700 | 28332.00 | 6.0064 | 27273.50 | 5.7820 |
+| 469300 | 28176.00 | 6.0038 | 27117.50 | 5.7783 | 471800 | 28338.50 | 6.0065 | 27280.00 | 5.7821 |
+| 469400 | 28182.50 | 6.0039 | 27124.00 | 5.7784 | 471900 | 28345.00 | 6.0066 | 27286.50 | 5.7823 |
+| 469500 | 28189.00 | 6.0041 | 27130.50 | 5.7786 |
+| 469600 | 28195.50 | 6.0042 | 27137.00 | 5.7788 | 472000 | 28351.50 | 6.0067 | 27293.00 | 5.7824 |
+| 469700 | 28202.00 | 6.0043 | 27143.50 | 5.7789 | 472100 | 28358.00 | 6.0068 | 27299.50 | 5.7826 |
+| 469800 | 28208.50 | 6.0044 | 27150.00 | 5.7791 | 472200 | 28364.50 | 6.0069 | 27306.00 | 5.7827 |
+| 469900 | 28215.00 | 6.0045 | 27156.50 | 5.7792 | 472300 | 28371.00 | 6.0070 | 27312.50 | 5.7829 |
+| 472400 | 28377.50 | 6.0071 | 27319.00 | 5.7830 |
+| 470000 | 28221.50 | 6.0046 | 27163.00 | 5.7794 | 472500 | 28384.00 | 6.0072 | 27325.50 | 5.7832 |
+| 470100 | 28228.00 | 6.0047 | 27169.50 | 5.7795 | 472600 | 28390.50 | 6.0073 | 27332.00 | 5.7833 |
+| 470200 | 28234.50 | 6.0048 | 27176.00 | 5.7797 | 472700 | 28397.00 | 6.0074 | 27338.50 | 5.7835 |
+| 470300 | 28241.00 | 6.0049 | 27182.50 | 5.7798 | 472800 | 28403.50 | 6.0075 | 27345.00 | 5.7836 |
+| 470400 | 28247.50 | 6.0050 | 27189.00 | 5.7800 | 472900 | 28410.00 | 6.0076 | 27351.50 | 5.7838 |
+| 470500 | 28254.00 | 6.0051 | 27195.50 | 5.7801 |
+| 470600 | 28260.50 | 6.0052 | 27202.00 | 5.7803 | 473000 | 28416.50 | 6.0077 | 27358.00 | 5.7839 |
+| 470700 | 28267.00 | 6.0053 | 27208.50 | 5.7804 | 473100 | 28423.00 | 6.0078 | 27364.50 | 5.7841 |
+| 470800 | 28273.50 | 6.0054 | 27215.00 | 5.7806 | 473200 | 28429.50 | 6.0079 | 27371.00 | 5.7842 |
+| 470900 | 28280.00 | 6.0055 | 27221.50 | 5.7807 | 473300 | 28436.00 | 6.0080 | 27377.50 | 5.7844 |
+| 473400 | 28442.50 | 6.0081 | 27384.00 | 5.7845 |
+| 471000 | 28286.50 | 6.0056 | 27228.00 | 5.7809 | 473500 | 28449.00 | 6.0082 | 27390.50 | 5.7847 |
+| 471100 | 28293.00 | 6.0057 | 27234.50 | 5.7810 | 473600 | 28455.50 | 6.0083 | 27397.00 | 5.7848 |
+| 471200 | 28299.50 | 6.0058 | 27241.00 | 5.7812 | 473700 | 28462.00 | 6.0084 | 27403.50 | 5.7850 |
+| 471300 | 28306.00 | 6.0059 | 27247.50 | 5.7814 | 473800 | 28468.50 | 6.0086 | 27410.00 | 5.7851 |
+| 471400 | 28312.50 | 6.0061 | 27254.00 | 5.7815 | 473900 | 28475.00 | 6.0087 | 27416.50 | 5.7853 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 483500 | 29493.50 | 6.1000 | 28487.50 | 5.8919 | 486000 | 29646.00 | 6.1000 | 28650.00 | 5.8951 |
-| 483600 | 29499.60 | 6.1000 | 28494.00 | 5.8921 | 486100 | 29652.10 | 6.1000 | 28656.50 | 5.8952 |
-| 483700 | 29505.70 | 6.1000 | 28500.50 | 5.8922 | 486200 | 29658.20 | 6.1000 | 28663.00 | 5.8953 |
-| 483800 | 29511.80 | 6.1000 | 28507.00 | 5.8923 | 486300 | 29664.30 | 6.1000 | 28669.50 | 5.8954 |
-| 483900 | 29517.90 | 6.1000 | 28513.50 | 5.8924 | 486400 | 29670.40 | 6.1000 | 28676.00 | 5.8956 |
-| 486500 | 29676.50 | 6.1000 | 28682.50 | 5.8957 |
-| 484000 | 29524.00 | 6.1000 | 28520.00 | 5.8926 | 486600 | 29682.60 | 6.1000 | 28689.00 | 5.8958 |
-| 484100 | 29530.10 | 6.1000 | 28526.50 | 5.8927 | 486700 | 29688.70 | 6.1000 | 28695.50 | 5.8959 |
-| 484200 | 29536.20 | 6.1000 | 28533.00 | 5.8928 | 486800 | 29694.80 | 6.1000 | 28702.00 | 5.8961 |
-| 484300 | 29542.30 | 6.1000 | 28539.50 | 5.8929 | 486900 | 29700.90 | 6.1000 | 28708.50 | 5.8962 |
-| 484400 | 29548.40 | 6.1000 | 28546.00 | 5.8931 |
-| 484500 | 29554.50 | 6.1000 | 28552.50 | 5.8932 | 487000 | 29707.00 | 6.1000 | 28715.00 | 5.8963 |
-| 484600 | 29560.60 | 6.1000 | 28559.00 | 5.8933 | 487100 | 29713.10 | 6.1000 | 28721.50 | 5.8964 |
-| 484700 | 29566.70 | 6.1000 | 28565.50 | 5.8934 | 487200 | 29719.20 | 6.1000 | 28728.00 | 5.8966 |
-| 484800 | 29572.80 | 6.1000 | 28572.00 | 5.8936 | 487300 | 29725.30 | 6.1000 | 28734.50 | 5.8967 |
-| 484900 | 29578.90 | 6.1000 | 28578.50 | 5.8937 | 487400 | 29731.40 | 6.1000 | 28741.00 | 5.8968 |
-| 487500 | 29737.50 | 6.1000 | 28747.50 | 5.8969 |
-| 485000 | 29585.00 | 6.1000 | 28585.00 | 5.8938 | 487600 | 29743.60 | 6.1000 | 28754.00 | 5.8970 |
-| 485100 | 29591.10 | 6.1000 | 28591.50 | 5.8939 | 487700 | 29749.70 | 6.1000 | 28760.50 | 5.8972 |
-| 485200 | 29597.20 | 6.1000 | 28598.00 | 5.8941 | 487800 | 29755.80 | 6.1000 | 28767.00 | 5.8973 |
-| 485300 | 29603.30 | 6.1000 | 28604.50 | 5.8942 | 487900 | 29761.90 | 6.1000 | 28773.50 | 5.8974 |
-| 485400 | 29609.40 | 6.1000 | 28611.00 | 5.8943 |
-| 485500 | 29615.50 | 6.1000 | 28617.50 | 5.8944 | 488000 | 29768.00 | 6.1000 | 28780.00 | 5.8975 |
-| 485600 | 29621.60 | 6.1000 | 28624.00 | 5.8946 | 488100 | 29774.10 | 6.1000 | 28786.50 | 5.8977 |
-| 485700 | 29627.70 | 6.1000 | 28630.50 | 5.8947 | 488200 | 29780.20 | 6.1000 | 28793.00 | 5.8978 |
-| 485800 | 29633.80 | 6.1000 | 28637.00 | 5.8948 | 488300 | 29786.30 | 6.1000 | 28799.50 | 5.8979 |
+| 474000 | 28481.50 | 6.0088 | 27423.00 | 5.7854 | 476500 | 28644.00 | 6.0113 | 27585.50 | 5.7892 |
+| 474100 | 28488.00 | 6.0089 | 27429.50 | 5.7856 | 476600 | 28650.50 | 6.0114 | 27592.00 | 5.7893 |
+| 474200 | 28494.50 | 6.0090 | 27436.00 | 5.7857 | 476700 | 28657.00 | 6.0115 | 27598.50 | 5.7895 |
+| 474300 | 28501.00 | 6.0091 | 27442.50 | 5.7859 | 476800 | 28663.50 | 6.0116 | 27605.00 | 5.7896 |
+| 474400 | 28507.50 | 6.0092 | 27449.00 | 5.7861 | 476900 | 28670.00 | 6.0117 | 27611.50 | 5.7898 |
+| 474500 | 28514.00 | 6.0093 | 27455.50 | 5.7862 |
+| 474600 | 28520.50 | 6.0094 | 27462.00 | 5.7864 | 477000 | 28676.50 | 6.0118 | 27618.00 | 5.7899 |
+| 474700 | 28527.00 | 6.0095 | 27468.50 | 5.7865 | 477100 | 28683.00 | 6.0120 | 27624.50 | 5.7901 |
+| 474800 | 28533.50 | 6.0096 | 27475.00 | 5.7867 | 477200 | 28689.50 | 6.0121 | 27631.00 | 5.7902 |
+| 474900 | 28540.00 | 6.0097 | 27481.50 | 5.7868 | 477300 | 28696.00 | 6.0122 | 27637.50 | 5.7904 |
+| 477400 | 28702.50 | 6.0123 | 27644.00 | 5.7905 |
+| 475000 | 28546.50 | 6.0098 | 27488.00 | 5.7870 | 477500 | 28709.00 | 6.0124 | 27650.50 | 5.7907 |
+| 475100 | 28553.00 | 6.0099 | 27494.50 | 5.7871 | 477600 | 28715.50 | 6.0125 | 27657.00 | 5.7908 |
+| 475200 | 28559.50 | 6.0100 | 27501.00 | 5.7873 | 477700 | 28722.00 | 6.0126 | 27663.50 | 5.7910 |
+| 475300 | 28566.00 | 6.0101 | 27507.50 | 5.7874 | 477800 | 28728.50 | 6.0127 | 27670.00 | 5.7911 |
+| 475400 | 28572.50 | 6.0102 | 27514.00 | 5.7876 | 477900 | 28735.00 | 6.0128 | 27676.50 | 5.7913 |
+| 475500 | 28579.00 | 6.0103 | 27520.50 | 5.7877 |
+| 475600 | 28585.50 | 6.0104 | 27527.00 | 5.7879 | 478000 | 28741.50 | 6.0129 | 27683.00 | 5.7914 |
+| 475700 | 28592.00 | 6.0105 | 27533.50 | 5.7880 | 478100 | 28748.00 | 6.0130 | 27689.50 | 5.7916 |
+| 475800 | 28598.50 | 6.0106 | 27540.00 | 5.7882 | 478200 | 28754.50 | 6.0131 | 27696.00 | 5.7917 |
+| 475900 | 28605.00 | 6.0107 | 27546.50 | 5.7883 | 478300 | 28761.00 | 6.0132 | 27702.50 | 5.7919 |
+| 478400 | 28767.50 | 6.0133 | 27709.00 | 5.7920 |
+| 476000 | 28611.50 | 6.0108 | 27553.00 | 5.7885 | 478500 | 28774.00 | 6.0134 | 27715.50 | 5.7922 |
+| 476100 | 28618.00 | 6.0109 | 27559.50 | 5.7886 | 478600 | 28780.50 | 6.0135 | 27722.00 | 5.7923 |
+| 476200 | 28624.50 | 6.0110 | 27566.00 | 5.7887 | 478700 | 28787.00 | 6.0136 | 27728.50 | 5.7925 |
+| 476300 | 28631.00 | 6.0111 | 27572.50 | 5.7889 | 478800 | 28793.50 | 6.0137 | 27735.00 | 5.7926 |
 
 217
 
-| 485900 | 29639.90 | 6.1000 | 28643.50 | 5.8949 | 488400 | 29792.40 | 6.1000 | 28806.00 | 5.8980 |
+| 476400 | 28637.50 | 6.0112 | 27579.00 | 5.7890 | 478900 | 28800.00 | 6.0138 | 27741.50 | 5.7928 |
 |---|---|---|---|---|---|---|---|---|---|
 
 218
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-|---|---|---|---|---|---|---|---|---|---|
-| 488500 | 29798.50 | 6.1000 | 28812.50 | 5.8982 | 491000 | 29951.00 | 6.1000 | 28969.00 | 5.9000 |
-| 488600 | 29804.60 | 6.1000 | 28819.00 | 5.8983 | 491100 | 29957.10 | 6.1000 | 28974.90 | 5.9000 |
-| 488700 | 29810.70 | 6.1000 | 28825.50 | 5.8984 | 491200 | 29963.20 | 6.1000 | 28980.80 | 5.9000 |
-| 488800 | 29816.80 | 6.1000 | 28832.00 | 5.8985 | 491300 | 29969.30 | 6.1000 | 28986.70 | 5.9000 |
-| 488900 | 29822.90 | 6.1000 | 28838.50 | 5.8987 | 491400 | 29975.40 | 6.1000 | 28992.60 | 5.9000 |
-| 491500 | 29981.50 | 6.1000 | 28998.50 | 5.9000 |
-| 489000 | 29829.00 | 6.1000 | 28845.00 | 5.8988 | 491600 | 29987.60 | 6.1000 | 29004.40 | 5.9000 |
-| 489100 | 29835.10 | 6.1000 | 28851.50 | 5.8989 | 491700 | 29993.70 | 6.1000 | 29010.30 | 5.9000 |
-| 489200 | 29841.20 | 6.1000 | 28858.00 | 5.8990 | 491800 | 29999.80 | 6.1000 | 29016.20 | 5.9000 |
-| 489300 | 29847.30 | 6.1000 | 28864.50 | 5.8991 | 491900 | 30005.90 | 6.1000 | 29022.10 | 5.9000 |
-| 489400 | 29853.40 | 6.1000 | 28871.00 | 5.8993 |
-| 489500 | 29859.50 | 6.1000 | 28877.50 | 5.8994 | 492000 | 30012.00 | 6.1000 | 29028.00 | 5.9000 |
-| 489600 | 29865.60 | 6.1000 | 28884.00 | 5.8995 | 492100 | 30018.10 | 6.1000 | 29033.90 | 5.9000 |
-| 489700 | 29871.70 | 6.1000 | 28890.50 | 5.8996 | 492200 | 30024.20 | 6.1000 | 29039.80 | 5.9000 |
-| 489800 | 29877.80 | 6.1000 | 28897.00 | 5.8998 | 492300 | 30030.30 | 6.1000 | 29045.70 | 5.9000 |
-| 489900 | 29883.90 | 6.1000 | 28903.50 | 5.8999 | 492400 | 30036.40 | 6.1000 | 29051.60 | 5.9000 |
-| 492500 | 30042.50 | 6.1000 | 29057.50 | 5.9000 |
-| 490000 | 29890.00 | 6.1000 | 28910.00 | 5.9000 | 492600 | 30048.60 | 6.1000 | 29063.40 | 5.9000 |
-| 490100 | 29896.10 | 6.1000 | 28915.90 | 5.9000 | 492700 | 30054.70 | 6.1000 | 29069.30 | 5.9000 |
-| 490200 | 29902.20 | 6.1000 | 28921.80 | 5.9000 | 492800 | 30060.80 | 6.1000 | 29075.20 | 5.9000 |
-| 490300 | 29908.30 | 6.1000 | 28927.70 | 5.9000 | 492900 | 30066.90 | 6.1000 | 29081.10 | 5.9000 |
-| 490400 | 29914.40 | 6.1000 | 28933.60 | 5.9000 |
-| 490500 | 29920.50 | 6.1000 | 28939.50 | 5.9000 | 493000 | 30073.00 | 6.1000 | 29087.00 | 5.9000 |
-| 490600 | 29926.60 | 6.1000 | 28945.40 | 5.9000 | 493100 | 30079.10 | 6.1000 | 29092.90 | 5.9000 |
-| 490700 | 29932.70 | 6.1000 | 28951.30 | 5.9000 | 493200 | 30085.20 | 6.1000 | 29098.80 | 5.9000 |
-| 490800 | 29938.80 | 6.1000 | 28957.20 | 5.9000 | 493300 | 30091.30 | 6.1000 | 29104.70 | 5.9000 |
-| 490900 | 29944.90 | 6.1000 | 28963.10 | 5.9000 | 493400 | 30097.40 | 6.1000 | 29110.60 | 5.9000 |
+| 479000 | 28806.50 | 6.0139 | 27748.00 | 5.7929 | 481500 | 28969.00 | 6.0164 | 27910.50 | 5.7966 |
+| 479100 | 28813.00 | 6.0140 | 27754.50 | 5.7931 | 481600 | 28975.50 | 6.0165 | 27917.00 | 5.7967 |
+| 479200 | 28819.50 | 6.0141 | 27761.00 | 5.7932 | 481700 | 28982.00 | 6.0166 | 27923.50 | 5.7969 |
+| 479300 | 28826.00 | 6.0142 | 27767.50 | 5.7933 | 481800 | 28988.50 | 6.0167 | 27930.00 | 5.7970 |
+| 479400 | 28832.50 | 6.0143 | 27774.00 | 5.7935 | 481900 | 28995.00 | 6.0168 | 27936.50 | 5.7972 |
+| 479500 | 28839.00 | 6.0144 | 27780.50 | 5.7936 |
+| 479600 | 28845.50 | 6.0145 | 27787.00 | 5.7938 | 482000 | 29001.50 | 6.0169 | 27943.00 | 5.7973 |
+| 479700 | 28852.00 | 6.0146 | 27793.50 | 5.7939 | 482100 | 29008.00 | 6.0170 | 27949.50 | 5.7975 |
+| 479800 | 28858.50 | 6.0147 | 27800.00 | 5.7941 | 482200 | 29014.50 | 6.0171 | 27956.00 | 5.7976 |
+| 479900 | 28865.00 | 6.0148 | 27806.50 | 5.7942 | 482300 | 29021.00 | 6.0172 | 27962.50 | 5.7977 |
+| 482400 | 29027.50 | 6.0173 | 27969.00 | 5.7979 |
+| 480000 | 28871.50 | 6.0149 | 27813.00 | 5.7944 | 482500 | 29034.00 | 6.0174 | 27975.50 | 5.7980 |
+| 480100 | 28878.00 | 6.0150 | 27819.50 | 5.7945 | 482600 | 29040.50 | 6.0175 | 27982.00 | 5.7982 |
+| 480200 | 28884.50 | 6.0151 | 27826.00 | 5.7947 | 482700 | 29047.00 | 6.0176 | 27988.50 | 5.7983 |
+| 480300 | 28891.00 | 6.0152 | 27832.50 | 5.7948 | 482800 | 29053.50 | 6.0177 | 27995.00 | 5.7985 |
+| 480400 | 28897.50 | 6.0153 | 27839.00 | 5.7950 | 482900 | 29060.00 | 6.0178 | 28001.50 | 5.7986 |
+| 480500 | 28904.00 | 6.0154 | 27845.50 | 5.7951 |
+| 480600 | 28910.50 | 6.0155 | 27852.00 | 5.7953 | 483000 | 29066.50 | 6.0179 | 28008.00 | 5.7988 |
+| 480700 | 28917.00 | 6.0156 | 27858.50 | 5.7954 | 483100 | 29073.00 | 6.0180 | 28014.50 | 5.7989 |
+| 480800 | 28923.50 | 6.0157 | 27865.00 | 5.7956 | 483200 | 29079.50 | 6.0181 | 28021.00 | 5.7991 |
+| 480900 | 28930.00 | 6.0158 | 27871.50 | 5.7957 | 483300 | 29086.00 | 6.0182 | 28027.50 | 5.7992 |
+| 483400 | 29092.50 | 6.0183 | 28034.00 | 5.7993 |
+| 481000 | 28936.50 | 6.0159 | 27878.00 | 5.7958 | 483500 | 29099.00 | 6.0184 | 28040.50 | 5.7995 |
+| 481100 | 28943.00 | 6.0160 | 27884.50 | 5.7960 | 483600 | 29105.50 | 6.0185 | 28047.00 | 5.7996 |
+| 481200 | 28949.50 | 6.0161 | 27891.00 | 5.7961 | 483700 | 29112.00 | 6.0186 | 28053.50 | 5.7998 |
+| 481300 | 28956.00 | 6.0162 | 27897.50 | 5.7963 | 483800 | 29118.50 | 6.0187 | 28060.00 | 5.7999 |
+| 481400 | 28962.50 | 6.0163 | 27904.00 | 5.7964 | 483900 | 29125.00 | 6.0188 | 28066.50 | 5.8001 |
 | Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
 | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
-| 493500 | 30103.50 | 6.1000 | 29116.50 | 5.9000 | 496000 | 30256.00 | 6.1000 | 29264.00 | 5.9000 |
-| 493600 | 30109.60 | 6.1000 | 29122.40 | 5.9000 | 496100 | 30262.10 | 6.1000 | 29269.90 | 5.9000 |
-| 493700 | 30115.70 | 6.1000 | 29128.30 | 5.9000 | 496200 | 30268.20 | 6.1000 | 29275.80 | 5.9000 |
-| 493800 | 30121.80 | 6.1000 | 29134.20 | 5.9000 | 496300 | 30274.30 | 6.1000 | 29281.70 | 5.9000 |
-| 493900 | 30127.90 | 6.1000 | 29140.10 | 5.9000 | 496400 | 30280.40 | 6.1000 | 29287.60 | 5.9000 |
-| 496500 | 30286.50 | 6.1000 | 29293.50 | 5.9000 |
-| 494000 | 30134.00 | 6.1000 | 29146.00 | 5.9000 | 496600 | 30292.60 | 6.1000 | 29299.40 | 5.9000 |
-| 494100 | 30140.10 | 6.1000 | 29151.90 | 5.9000 | 496700 | 30298.70 | 6.1000 | 29305.30 | 5.9000 |
-| 494200 | 30146.20 | 6.1000 | 29157.80 | 5.9000 | 496800 | 30304.80 | 6.1000 | 29311.20 | 5.9000 |
-| 494300 | 30152.30 | 6.1000 | 29163.70 | 5.9000 | 496900 | 30310.90 | 6.1000 | 29317.10 | 5.9000 |
-| 494400 | 30158.40 | 6.1000 | 29169.60 | 5.9000 |
-| 494500 | 30164.50 | 6.1000 | 29175.50 | 5.9000 | 497000 | 30317.00 | 6.1000 | 29323.00 | 5.9000 |
-| 494600 | 30170.60 | 6.1000 | 29181.40 | 5.9000 | 497100 | 30323.10 | 6.1000 | 29328.90 | 5.9000 |
-| 494700 | 30176.70 | 6.1000 | 29187.30 | 5.9000 | 497200 | 30329.20 | 6.1000 | 29334.80 | 5.9000 |
-| 494800 | 30182.80 | 6.1000 | 29193.20 | 5.9000 | 497300 | 30335.30 | 6.1000 | 29340.70 | 5.9000 |
-| 494900 | 30188.90 | 6.1000 | 29199.10 | 5.9000 | 497400 | 30341.40 | 6.1000 | 29346.60 | 5.9000 |
-| 497500 | 30347.50 | 6.1000 | 29352.50 | 5.9000 |
-| 495000 | 30195.00 | 6.1000 | 29205.00 | 5.9000 | 497600 | 30353.60 | 6.1000 | 29358.40 | 5.9000 |
-| 495100 | 30201.10 | 6.1000 | 29210.90 | 5.9000 | 497700 | 30359.70 | 6.1000 | 29364.30 | 5.9000 |
-| 495200 | 30207.20 | 6.1000 | 29216.80 | 5.9000 | 497800 | 30365.80 | 6.1000 | 29370.20 | 5.9000 |
-| 495300 | 30213.30 | 6.1000 | 29222.70 | 5.9000 | 497900 | 30371.90 | 6.1000 | 29376.10 | 5.9000 |
-| 495400 | 30219.40 | 6.1000 | 29228.60 | 5.9000 |
-| 495500 | 30225.50 | 6.1000 | 29234.50 | 5.9000 | 498000 | 30378.00 | 6.1000 | 29382.00 | 5.9000 |
-| 495600 | 30231.60 | 6.1000 | 29240.40 | 5.9000 | 498100 | 30384.10 | 6.1000 | 29387.90 | 5.9000 |
-| 495700 | 30237.70 | 6.1000 | 29246.30 | 5.9000 | 498200 | 30390.20 | 6.1000 | 29393.80 | 5.9000 |
-| 495800 | 30243.80 | 6.1000 | 29252.20 | 5.9000 | 498300 | 30396.30 | 6.1000 | 29399.70 | 5.9000 |
+| 484000 | 29131.50 | 6.0189 | 28073.00 | 5.8002 | 486500 | 29294.00 | 6.0214 | 28235.50 | 5.8038 |
+| 484100 | 29138.00 | 6.0190 | 28079.50 | 5.8004 | 486600 | 29300.50 | 6.0215 | 28242.00 | 5.8040 |
+| 484200 | 29144.50 | 6.0191 | 28086.00 | 5.8005 | 486700 | 29307.00 | 6.0216 | 28248.50 | 5.8041 |
+| 484300 | 29151.00 | 6.0192 | 28092.50 | 5.8006 | 486800 | 29313.50 | 6.0217 | 28255.00 | 5.8042 |
+| 484400 | 29157.50 | 6.0193 | 28099.00 | 5.8008 | 486900 | 29320.00 | 6.0218 | 28261.50 | 5.8044 |
+| 484500 | 29164.00 | 6.0194 | 28105.50 | 5.8009 |
+| 484600 | 29170.50 | 6.0195 | 28112.00 | 5.8011 | 487000 | 29326.50 | 6.0219 | 28268.00 | 5.8045 |
+| 484700 | 29177.00 | 6.0196 | 28118.50 | 5.8012 | 487100 | 29333.00 | 6.0220 | 28274.50 | 5.8047 |
+| 484800 | 29183.50 | 6.0197 | 28125.00 | 5.8014 | 487200 | 29339.50 | 6.0221 | 28281.00 | 5.8048 |
+| 484900 | 29190.00 | 6.0198 | 28131.50 | 5.8015 | 487300 | 29346.00 | 6.0222 | 28287.50 | 5.8050 |
+| 487400 | 29352.50 | 6.0223 | 28294.00 | 5.8051 |
+| 485000 | 29196.50 | 6.0199 | 28138.00 | 5.8017 | 487500 | 29359.00 | 6.0224 | 28300.50 | 5.8052 |
+| 485100 | 29203.00 | 6.0200 | 28144.50 | 5.8018 | 487600 | 29365.50 | 6.0225 | 28307.00 | 5.8054 |
+| 485200 | 29209.50 | 6.0201 | 28151.00 | 5.8019 | 487700 | 29372.00 | 6.0226 | 28313.50 | 5.8055 |
+| 485300 | 29216.00 | 6.0202 | 28157.50 | 5.8021 | 487800 | 29378.50 | 6.0227 | 28320.00 | 5.8057 |
+| 485400 | 29222.50 | 6.0203 | 28164.00 | 5.8022 | 487900 | 29385.00 | 6.0228 | 28326.50 | 5.8058 |
+| 485500 | 29229.00 | 6.0204 | 28170.50 | 5.8024 |
+| 485600 | 29235.50 | 6.0205 | 28177.00 | 5.8025 | 488000 | 29391.50 | 6.0229 | 28333.00 | 5.8059 |
+| 485700 | 29242.00 | 6.0206 | 28183.50 | 5.8027 | 488100 | 29398.00 | 6.0230 | 28339.50 | 5.8061 |
+| 485800 | 29248.50 | 6.0207 | 28190.00 | 5.8028 | 488200 | 29404.50 | 6.0230 | 28346.00 | 5.8062 |
+| 485900 | 29255.00 | 6.0208 | 28196.50 | 5.8029 | 488300 | 29411.00 | 6.0231 | 28352.50 | 5.8064 |
+| 488400 | 29417.50 | 6.0232 | 28359.00 | 5.8065 |
+| 486000 | 29261.50 | 6.0209 | 28203.00 | 5.8031 | 488500 | 29424.00 | 6.0233 | 28365.50 | 5.8067 |
+| 486100 | 29268.00 | 6.0210 | 28209.50 | 5.8032 | 488600 | 29430.50 | 6.0234 | 28372.00 | 5.8068 |
+| 486200 | 29274.50 | 6.0211 | 28216.00 | 5.8034 | 488700 | 29437.00 | 6.0235 | 28378.50 | 5.8069 |
+| 486300 | 29281.00 | 6.0212 | 28222.50 | 5.8035 | 488800 | 29443.50 | 6.0236 | 28385.00 | 5.8071 |
 
 219
 
-| 495900 | 30249.90 | 6.1000 | 29258.10 | 5.9000 | 498400 | 30402.40 | 6.1000 | 29405.60 | 5.9000 |
+| 486400 | 29287.50 | 6.0213 | 28229.00 | 5.8037 | 488900 | 29450.00 | 6.0237 | 28391.50 | 5.8072 |
 |---|---|---|---|---|---|---|---|---|---|
 
 220
 
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
 | Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 489000 | 29456.50 | 6.0238 | 28398.00 | 5.8074 | 491500 | 29619.00 | 6.0263 | 28560.50 | 5.8109 |
+| 489100 | 29463.00 | 6.0239 | 28404.50 | 5.8075 | 491600 | 29625.50 | 6.0263 | 28567.00 | 5.8110 |
+| 489200 | 29469.50 | 6.0240 | 28411.00 | 5.8077 | 491700 | 29632.00 | 6.0264 | 28573.50 | 5.8112 |
+| 489300 | 29476.00 | 6.0241 | 28417.50 | 5.8078 | 491800 | 29638.50 | 6.0265 | 28580.00 | 5.8113 |
+| 489400 | 29482.50 | 6.0242 | 28424.00 | 5.8079 | 491900 | 29645.00 | 6.0266 | 28586.50 | 5.8115 |
+| 489500 | 29489.00 | 6.0243 | 28430.50 | 5.8081 |
+| 489600 | 29495.50 | 6.0244 | 28437.00 | 5.8082 | 492000 | 29651.50 | 6.0267 | 28593.00 | 5.8116 |
+| 489700 | 29502.00 | 6.0245 | 28443.50 | 5.8084 | 492100 | 29658.00 | 6.0268 | 28599.50 | 5.8117 |
+| 489800 | 29508.50 | 6.0246 | 28450.00 | 5.8085 | 492200 | 29664.50 | 6.0269 | 28606.00 | 5.8119 |
+| 489900 | 29515.00 | 6.0247 | 28456.50 | 5.8086 | 492300 | 29671.00 | 6.0270 | 28612.50 | 5.8120 |
+| 492400 | 29677.50 | 6.0271 | 28619.00 | 5.8121 |
+| 490000 | 29521.50 | 6.0248 | 28463.00 | 5.8088 | 492500 | 29684.00 | 6.0272 | 28625.50 | 5.8123 |
+| 490100 | 29528.00 | 6.0249 | 28469.50 | 5.8089 | 492600 | 29690.50 | 6.0273 | 28632.00 | 5.8124 |
+| 490200 | 29534.50 | 6.0250 | 28476.00 | 5.8091 | 492700 | 29697.00 | 6.0274 | 28638.50 | 5.8126 |
+| 490300 | 29541.00 | 6.0251 | 28482.50 | 5.8092 | 492800 | 29703.50 | 6.0275 | 28645.00 | 5.8127 |
+| 490400 | 29547.50 | 6.0252 | 28489.00 | 5.8093 | 492900 | 29710.00 | 6.0276 | 28651.50 | 5.8128 |
+| 490500 | 29554.00 | 6.0253 | 28495.50 | 5.8095 |
+| 490600 | 29560.50 | 6.0254 | 28502.00 | 5.8096 | 493000 | 29716.50 | 6.0277 | 28658.00 | 5.8130 |
+| 490700 | 29567.00 | 6.0255 | 28508.50 | 5.8098 | 493100 | 29723.00 | 6.0278 | 28664.50 | 5.8131 |
+| 490800 | 29573.50 | 6.0256 | 28515.00 | 5.8099 | 493200 | 29729.50 | 6.0279 | 28671.00 | 5.8133 |
+| 490900 | 29580.00 | 6.0257 | 28521.50 | 5.8100 | 493300 | 29736.00 | 6.0280 | 28677.50 | 5.8134 |
+| 493400 | 29742.50 | 6.0281 | 28684.00 | 5.8135 |
+| 491000 | 29586.50 | 6.0258 | 28528.00 | 5.8102 | 493500 | 29749.00 | 6.0282 | 28690.50 | 5.8137 |
+| 491100 | 29593.00 | 6.0259 | 28534.50 | 5.8103 | 493600 | 29755.50 | 6.0283 | 28697.00 | 5.8138 |
+| 491200 | 29599.50 | 6.0260 | 28541.00 | 5.8105 | 493700 | 29762.00 | 6.0284 | 28703.50 | 5.8140 |
+| 491300 | 29606.00 | 6.0261 | 28547.50 | 5.8106 | 493800 | 29768.50 | 6.0285 | 28710.00 | 5.8141 |
+| 491400 | 29612.50 | 6.0262 | 28554.00 | 5.8107 | 493900 | 29775.00 | 6.0286 | 28716.50 | 5.8142 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 494000 | 29781.50 | 6.0286 | 28723.00 | 5.8144 | 496500 | 29944.00 | 6.0310 | 28885.50 | 5.8178 |
+| 494100 | 29788.00 | 6.0287 | 28729.50 | 5.8145 | 496600 | 29950.50 | 6.0311 | 28892.00 | 5.8180 |
+| 494200 | 29794.50 | 6.0288 | 28736.00 | 5.8147 | 496700 | 29957.00 | 6.0312 | 28898.50 | 5.8181 |
+| 494300 | 29801.00 | 6.0289 | 28742.50 | 5.8148 | 496800 | 29963.50 | 6.0313 | 28905.00 | 5.8182 |
+| 494400 | 29807.50 | 6.0290 | 28749.00 | 5.8149 | 496900 | 29970.00 | 6.0314 | 28911.50 | 5.8184 |
+| 494500 | 29814.00 | 6.0291 | 28755.50 | 5.8151 |
+| 494600 | 29820.50 | 6.0292 | 28762.00 | 5.8152 | 497000 | 29976.50 | 6.0315 | 28918.00 | 5.8185 |
+| 494700 | 29827.00 | 6.0293 | 28768.50 | 5.8153 | 497100 | 29983.00 | 6.0316 | 28924.50 | 5.8187 |
+| 494800 | 29833.50 | 6.0294 | 28775.00 | 5.8155 | 497200 | 29989.50 | 6.0317 | 28931.00 | 5.8188 |
+| 494900 | 29840.00 | 6.0295 | 28781.50 | 5.8156 | 497300 | 29996.00 | 6.0318 | 28937.50 | 5.8189 |
+| 497400 | 30002.50 | 6.0319 | 28944.00 | 5.8191 |
+| 495000 | 29846.50 | 6.0296 | 28788.00 | 5.8158 | 497500 | 30009.00 | 6.0320 | 28950.50 | 5.8192 |
+| 495100 | 29853.00 | 6.0297 | 28794.50 | 5.8159 | 497600 | 30015.50 | 6.0321 | 28957.00 | 5.8193 |
+| 495200 | 29859.50 | 6.0298 | 28801.00 | 5.8160 | 497700 | 30022.00 | 6.0322 | 28963.50 | 5.8195 |
+| 495300 | 29866.00 | 6.0299 | 28807.50 | 5.8162 | 497800 | 30028.50 | 6.0322 | 28970.00 | 5.8196 |
+| 495400 | 29872.50 | 6.0300 | 28814.00 | 5.8163 | 497900 | 30035.00 | 6.0323 | 28976.50 | 5.8197 |
+| 495500 | 29879.00 | 6.0301 | 28820.50 | 5.8165 |
+| 495600 | 29885.50 | 6.0302 | 28827.00 | 5.8166 | 498000 | 30041.50 | 6.0324 | 28983.00 | 5.8199 |
+| 495700 | 29892.00 | 6.0303 | 28833.50 | 5.8167 | 498100 | 30048.00 | 6.0325 | 28989.50 | 5.8200 |
+| 495800 | 29898.50 | 6.0304 | 28840.00 | 5.8169 | 498200 | 30054.50 | 6.0326 | 28996.00 | 5.8202 |
+| 495900 | 29905.00 | 6.0305 | 28846.50 | 5.8170 | 498300 | 30061.00 | 6.0327 | 29002.50 | 5.8203 |
+| 498400 | 30067.50 | 6.0328 | 29009.00 | 5.8204 |
+| 496000 | 29911.50 | 6.0305 | 28853.00 | 5.8171 | 498500 | 30074.00 | 6.0329 | 29015.50 | 5.8206 |
+| 496100 | 29918.00 | 6.0306 | 28859.50 | 5.8173 | 498600 | 30080.50 | 6.0330 | 29022.00 | 5.8207 |
+| 496200 | 29924.50 | 6.0307 | 28866.00 | 5.8174 | 498700 | 30087.00 | 6.0331 | 29028.50 | 5.8208 |
+| 496300 | 29931.00 | 6.0308 | 28872.50 | 5.8176 | 498800 | 30093.50 | 6.0332 | 29035.00 | 5.8210 |
+
+221
+
+| 496400 | 29937.50 | 6.0309 | 28879.00 | 5.8177 | 498900 | 30100.00 | 6.0333 | 29041.50 | 5.8211 |
 |---|---|---|---|---|---|---|---|---|---|
-| 498500 | 30408.50 | 6.1000 | 29411.50 | 5.9000 |
-| 498600 | 30414.60 | 6.1000 | 29417.40 | 5.9000 |
-| 498700 | 30420.70 | 6.1000 | 29423.30 | 5.9000 |
-| 498800 | 30426.80 | 6.1000 | 29429.20 | 5.9000 |
-| 498900 | 30432.90 | 6.1000 | 29435.10 | 5.9000 |
-| 499000 | 30439.00 | 6.1000 | 29441.00 | 5.9000 |
-| 499100 | 30445.10 | 6.1000 | 29446.90 | 5.9000 |
-| 499200 | 30451.20 | 6.1000 | 29452.80 | 5.9000 |
-| 499300 | 30457.30 | 6.1000 | 29458.70 | 5.9000 |
-| 499400 | 30463.40 | 6.1000 | 29464.60 | 5.9000 |
-| 499500 | 30469.50 | 6.1000 | 29470.50 | 5.9000 |
-| 499600 | 30475.60 | 6.1000 | 29476.40 | 5.9000 |
-| 499700 | 30481.70 | 6.1000 | 29482.30 | 5.9000 |
-| 499800 | 30487.80 | 6.1000 | 29488.20 | 5.9000 |
-| 499900 | 30493.90 | 6.1000 | 29494.10 | 5.9000 |
-| 500000 | 30500.00 | 6.1000 | 29500.00 | 5.9000 |
+
+222
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 499000 | 30106.50 | 6.0334 | 29048.00 | 5.8212 | 501500 | 30269.00 | 6.0357 | 29210.50 | 5.8246 |
+| 499100 | 30113.00 | 6.0335 | 29054.50 | 5.8214 | 501600 | 30275.50 | 6.0358 | 29217.00 | 5.8248 |
+| 499200 | 30119.50 | 6.0336 | 29061.00 | 5.8215 | 501700 | 30282.00 | 6.0359 | 29223.50 | 5.8249 |
+| 499300 | 30126.00 | 6.0337 | 29067.50 | 5.8217 | 501800 | 30288.50 | 6.0360 | 29230.00 | 5.8250 |
+| 499400 | 30132.50 | 6.0337 | 29074.00 | 5.8218 | 501900 | 30295.00 | 6.0361 | 29236.50 | 5.8252 |
+| 499500 | 30139.00 | 6.0338 | 29080.50 | 5.8219 |
+| 499600 | 30145.50 | 6.0339 | 29087.00 | 5.8221 | 502000 | 30301.50 | 6.0362 | 29243.00 | 5.8253 |
+| 499700 | 30152.00 | 6.0340 | 29093.50 | 5.8222 | 502100 | 30308.00 | 6.0363 | 29249.50 | 5.8254 |
+| 499800 | 30158.50 | 6.0341 | 29100.00 | 5.8223 | 502200 | 30314.50 | 6.0363 | 29256.00 | 5.8256 |
+| 499900 | 30165.00 | 6.0342 | 29106.50 | 5.8225 | 502300 | 30321.00 | 6.0364 | 29262.50 | 5.8257 |
+| 502400 | 30327.50 | 6.0365 | 29269.00 | 5.8258 |
+| 500000 | 30171.50 | 6.0343 | 29113.00 | 5.8226 | 502500 | 30334.00 | 6.0366 | 29275.50 | 5.8260 |
+| 500100 | 30178.00 | 6.0344 | 29119.50 | 5.8227 | 502600 | 30340.50 | 6.0367 | 29282.00 | 5.8261 |
+| 500200 | 30184.50 | 6.0345 | 29126.00 | 5.8229 | 502700 | 30347.00 | 6.0368 | 29288.50 | 5.8262 |
+| 500300 | 30191.00 | 6.0346 | 29132.50 | 5.8230 | 502800 | 30353.50 | 6.0369 | 29295.00 | 5.8264 |
+| 500400 | 30197.50 | 6.0347 | 29139.00 | 5.8231 | 502900 | 30360.00 | 6.0370 | 29301.50 | 5.8265 |
+| 500500 | 30204.00 | 6.0348 | 29145.50 | 5.8233 |
+| 500600 | 30210.50 | 6.0349 | 29152.00 | 5.8234 | 503000 | 30366.50 | 6.0371 | 29308.00 | 5.8266 |
+| 500700 | 30217.00 | 6.0350 | 29158.50 | 5.8236 | 503100 | 30373.00 | 6.0372 | 29314.50 | 5.8268 |
+| 500800 | 30223.50 | 6.0350 | 29165.00 | 5.8237 | 503200 | 30379.50 | 6.0373 | 29321.00 | 5.8269 |
+| 500900 | 30230.00 | 6.0351 | 29171.50 | 5.8238 | 503300 | 30386.00 | 6.0374 | 29327.50 | 5.8270 |
+| 503400 | 30392.50 | 6.0375 | 29334.00 | 5.8272 |
+| 501000 | 30236.50 | 6.0352 | 29178.00 | 5.8240 | 503500 | 30399.00 | 6.0375 | 29340.50 | 5.8273 |
+| 501100 | 30243.00 | 6.0353 | 29184.50 | 5.8241 | 503600 | 30405.50 | 6.0376 | 29347.00 | 5.8274 |
+| 501200 | 30249.50 | 6.0354 | 29191.00 | 5.8242 | 503700 | 30412.00 | 6.0377 | 29353.50 | 5.8276 |
+| 501300 | 30256.00 | 6.0355 | 29197.50 | 5.8244 | 503800 | 30418.50 | 6.0378 | 29360.00 | 5.8277 |
+| 501400 | 30262.50 | 6.0356 | 29204.00 | 5.8245 | 503900 | 30425.00 | 6.0379 | 29366.50 | 5.8278 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 504000 | 30431.50 | 6.0380 | 29373.00 | 5.8280 | 506500 | 30594.00 | 6.0403 | 29535.50 | 5.8313 |
+| 504100 | 30438.00 | 6.0381 | 29379.50 | 5.8281 | 506600 | 30600.50 | 6.0404 | 29542.00 | 5.8314 |
+| 504200 | 30444.50 | 6.0382 | 29386.00 | 5.8282 | 506700 | 30607.00 | 6.0405 | 29548.50 | 5.8316 |
+| 504300 | 30451.00 | 6.0383 | 29392.50 | 5.8284 | 506800 | 30613.50 | 6.0406 | 29555.00 | 5.8317 |
+| 504400 | 30457.50 | 6.0384 | 29399.00 | 5.8285 | 506900 | 30620.00 | 6.0406 | 29561.50 | 5.8318 |
+| 504500 | 30464.00 | 6.0385 | 29405.50 | 5.8286 |
+| 504600 | 30470.50 | 6.0386 | 29412.00 | 5.8288 | 507000 | 30626.50 | 6.0407 | 29568.00 | 5.8320 |
+| 504700 | 30477.00 | 6.0386 | 29418.50 | 5.8289 | 507100 | 30633.00 | 6.0408 | 29574.50 | 5.8321 |
+| 504800 | 30483.50 | 6.0387 | 29425.00 | 5.8290 | 507200 | 30639.50 | 6.0409 | 29581.00 | 5.8322 |
+| 504900 | 30490.00 | 6.0388 | 29431.50 | 5.8292 | 507300 | 30646.00 | 6.0410 | 29587.50 | 5.8324 |
+| 507400 | 30652.50 | 6.0411 | 29594.00 | 5.8325 |
+| 505000 | 30496.50 | 6.0389 | 29438.00 | 5.8293 | 507500 | 30659.00 | 6.0412 | 29600.50 | 5.8326 |
+| 505100 | 30503.00 | 6.0390 | 29444.50 | 5.8294 | 507600 | 30665.50 | 6.0413 | 29607.00 | 5.8327 |
+| 505200 | 30509.50 | 6.0391 | 29451.00 | 5.8296 | 507700 | 30672.00 | 6.0414 | 29613.50 | 5.8329 |
+| 505300 | 30516.00 | 6.0392 | 29457.50 | 5.8297 | 507800 | 30678.50 | 6.0415 | 29620.00 | 5.8330 |
+| 505400 | 30522.50 | 6.0393 | 29464.00 | 5.8298 | 507900 | 30685.00 | 6.0415 | 29626.50 | 5.8331 |
+| 505500 | 30529.00 | 6.0394 | 29470.50 | 5.8300 |
+| 505600 | 30535.50 | 6.0395 | 29477.00 | 5.8301 | 508000 | 30691.50 | 6.0416 | 29633.00 | 5.8333 |
+| 505700 | 30542.00 | 6.0396 | 29483.50 | 5.8302 | 508100 | 30698.00 | 6.0417 | 29639.50 | 5.8334 |
+| 505800 | 30548.50 | 6.0396 | 29490.00 | 5.8304 | 508200 | 30704.50 | 6.0418 | 29646.00 | 5.8335 |
+| 505900 | 30555.00 | 6.0397 | 29496.50 | 5.8305 | 508300 | 30711.00 | 6.0419 | 29652.50 | 5.8337 |
+| 508400 | 30717.50 | 6.0420 | 29659.00 | 5.8338 |
+| 506000 | 30561.50 | 6.0398 | 29503.00 | 5.8306 | 508500 | 30724.00 | 6.0421 | 29665.50 | 5.8339 |
+| 506100 | 30568.00 | 6.0399 | 29509.50 | 5.8308 | 508600 | 30730.50 | 6.0422 | 29672.00 | 5.8341 |
+| 506200 | 30574.50 | 6.0400 | 29516.00 | 5.8309 | 508700 | 30737.00 | 6.0423 | 29678.50 | 5.8342 |
+| 506300 | 30581.00 | 6.0401 | 29522.50 | 5.8310 | 508800 | 30743.50 | 6.0424 | 29685.00 | 5.8343 |
+
+223
+
+| 506400 | 30587.50 | 6.0402 | 29529.00 | 5.8312 | 508900 | 30750.00 | 6.0424 | 29691.50 | 5.8345 |
+|---|---|---|---|---|---|---|---|---|---|
+
+224
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 509000 | 30756.50 | 6.0425 | 29698.00 | 5.8346 | 511500 | 30919.00 | 6.0448 | 29860.50 | 5.8378 |
+| 509100 | 30763.00 | 6.0426 | 29704.50 | 5.8347 | 511600 | 30925.50 | 6.0449 | 29867.00 | 5.8380 |
+| 509200 | 30769.50 | 6.0427 | 29711.00 | 5.8348 | 511700 | 30932.00 | 6.0450 | 29873.50 | 5.8381 |
+| 509300 | 30776.00 | 6.0428 | 29717.50 | 5.8350 | 511800 | 30938.50 | 6.0450 | 29880.00 | 5.8382 |
+| 509400 | 30782.50 | 6.0429 | 29724.00 | 5.8351 | 511900 | 30945.00 | 6.0451 | 29886.50 | 5.8384 |
+| 509500 | 30789.00 | 6.0430 | 29730.50 | 5.8352 |
+| 509600 | 30795.50 | 6.0431 | 29737.00 | 5.8354 | 512000 | 30951.50 | 6.0452 | 29893.00 | 5.8385 |
+| 509700 | 30802.00 | 6.0432 | 29743.50 | 5.8355 | 512100 | 30958.00 | 6.0453 | 29899.50 | 5.8386 |
+| 509800 | 30808.50 | 6.0433 | 29750.00 | 5.8356 | 512200 | 30964.50 | 6.0454 | 29906.00 | 5.8387 |
+| 509900 | 30815.00 | 6.0433 | 29756.50 | 5.8358 | 512300 | 30971.00 | 6.0455 | 29912.50 | 5.8389 |
+| 512400 | 30977.50 | 6.0456 | 29919.00 | 5.8390 |
+| 510000 | 30821.50 | 6.0434 | 29763.00 | 5.8359 | 512500 | 30984.00 | 6.0457 | 29925.50 | 5.8391 |
+| 510100 | 30828.00 | 6.0435 | 29769.50 | 5.8360 | 512600 | 30990.50 | 6.0458 | 29932.00 | 5.8393 |
+| 510200 | 30834.50 | 6.0436 | 29776.00 | 5.8361 | 512700 | 30997.00 | 6.0458 | 29938.50 | 5.8394 |
+| 510300 | 30841.00 | 6.0437 | 29782.50 | 5.8363 | 512800 | 31003.50 | 6.0459 | 29945.00 | 5.8395 |
+| 510400 | 30847.50 | 6.0438 | 29789.00 | 5.8364 | 512900 | 31010.00 | 6.0460 | 29951.50 | 5.8396 |
+| 510500 | 30854.00 | 6.0439 | 29795.50 | 5.8365 |
+| 510600 | 30860.50 | 6.0440 | 29802.00 | 5.8367 | 513000 | 31016.50 | 6.0461 | 29958.00 | 5.8398 |
+| 510700 | 30867.00 | 6.0441 | 29808.50 | 5.8368 | 513100 | 31023.00 | 6.0462 | 29964.50 | 5.8399 |
+| 510800 | 30873.50 | 6.0442 | 29815.00 | 5.8369 | 513200 | 31029.50 | 6.0463 | 29971.00 | 5.8400 |
+| 510900 | 30880.00 | 6.0442 | 29821.50 | 5.8371 | 513300 | 31036.00 | 6.0464 | 29977.50 | 5.8402 |
+| 513400 | 31042.50 | 6.0465 | 29984.00 | 5.8403 |
+| 511000 | 30886.50 | 6.0443 | 29828.00 | 5.8372 | 513500 | 31049.00 | 6.0465 | 29990.50 | 5.8404 |
+| 511100 | 30893.00 | 6.0444 | 29834.50 | 5.8373 | 513600 | 31055.50 | 6.0466 | 29997.00 | 5.8405 |
+| 511200 | 30899.50 | 6.0445 | 29841.00 | 5.8374 | 513700 | 31062.00 | 6.0467 | 30003.50 | 5.8407 |
+| 511300 | 30906.00 | 6.0446 | 29847.50 | 5.8376 | 513800 | 31068.50 | 6.0468 | 30010.00 | 5.8408 |
+| 511400 | 30912.50 | 6.0447 | 29854.00 | 5.8377 | 513900 | 31075.00 | 6.0469 | 30016.50 | 5.8409 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 514000 | 31081.50 | 6.0470 | 30023.00 | 5.8411 | 516500 | 31244.00 | 6.0492 | 30185.50 | 5.8442 |
+| 514100 | 31088.00 | 6.0471 | 30029.50 | 5.8412 | 516600 | 31250.50 | 6.0493 | 30192.00 | 5.8444 |
+| 514200 | 31094.50 | 6.0472 | 30036.00 | 5.8413 | 516700 | 31257.00 | 6.0494 | 30198.50 | 5.8445 |
+| 514300 | 31101.00 | 6.0473 | 30042.50 | 5.8414 | 516800 | 31263.50 | 6.0494 | 30205.00 | 5.8446 |
+| 514400 | 31107.50 | 6.0473 | 30049.00 | 5.8416 | 516900 | 31270.00 | 6.0495 | 30211.50 | 5.8448 |
+| 514500 | 31114.00 | 6.0474 | 30055.50 | 5.8417 |
+| 514600 | 31120.50 | 6.0475 | 30062.00 | 5.8418 | 517000 | 31276.50 | 6.0496 | 30218.00 | 5.8449 |
+| 514700 | 31127.00 | 6.0476 | 30068.50 | 5.8420 | 517100 | 31283.00 | 6.0497 | 30224.50 | 5.8450 |
+| 514800 | 31133.50 | 6.0477 | 30075.00 | 5.8421 | 517200 | 31289.50 | 6.0498 | 30231.00 | 5.8451 |
+| 514900 | 31140.00 | 6.0478 | 30081.50 | 5.8422 | 517300 | 31296.00 | 6.0499 | 30237.50 | 5.8453 |
+| 517400 | 31302.50 | 6.0500 | 30244.00 | 5.8454 |
+| 515000 | 31146.50 | 6.0479 | 30088.00 | 5.8423 | 517500 | 31309.00 | 6.0501 | 30250.50 | 5.8455 |
+| 515100 | 31153.00 | 6.0480 | 30094.50 | 5.8425 | 517600 | 31315.50 | 6.0501 | 30257.00 | 5.8456 |
+| 515200 | 31159.50 | 6.0480 | 30101.00 | 5.8426 | 517700 | 31322.00 | 6.0502 | 30263.50 | 5.8458 |
+| 515300 | 31166.00 | 6.0481 | 30107.50 | 5.8427 | 517800 | 31328.50 | 6.0503 | 30270.00 | 5.8459 |
+| 515400 | 31172.50 | 6.0482 | 30114.00 | 5.8428 | 517900 | 31335.00 | 6.0504 | 30276.50 | 5.8460 |
+| 515500 | 31179.00 | 6.0483 | 30120.50 | 5.8430 |
+| 515600 | 31185.50 | 6.0484 | 30127.00 | 5.8431 | 518000 | 31341.50 | 6.0505 | 30283.00 | 5.8461 |
+| 515700 | 31192.00 | 6.0485 | 30133.50 | 5.8432 | 518100 | 31348.00 | 6.0506 | 30289.50 | 5.8463 |
+| 515800 | 31198.50 | 6.0486 | 30140.00 | 5.8434 | 518200 | 31354.50 | 6.0507 | 30296.00 | 5.8464 |
+| 515900 | 31205.00 | 6.0487 | 30146.50 | 5.8435 | 518300 | 31361.00 | 6.0507 | 30302.50 | 5.8465 |
+| 518400 | 31367.50 | 6.0508 | 30309.00 | 5.8466 |
+| 516000 | 31211.50 | 6.0487 | 30153.00 | 5.8436 | 518500 | 31374.00 | 6.0509 | 30315.50 | 5.8468 |
+| 516100 | 31218.00 | 6.0488 | 30159.50 | 5.8437 | 518600 | 31380.50 | 6.0510 | 30322.00 | 5.8469 |
+| 516200 | 31224.50 | 6.0489 | 30166.00 | 5.8439 | 518700 | 31387.00 | 6.0511 | 30328.50 | 5.8470 |
+| 516300 | 31231.00 | 6.0490 | 30172.50 | 5.8440 | 518800 | 31393.50 | 6.0512 | 30335.00 | 5.8472 |
+
+225
+
+| 516400 | 31237.50 | 6.0491 | 30179.00 | 5.8441 | 518900 | 31400.00 | 6.0513 | 30341.50 | 5.8473 |
+|---|---|---|---|---|---|---|---|---|---|
+
+226
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 519000 | 31406.50 | 6.0514 | 30348.00 | 5.8474 | 521500 | 31569.00 | 6.0535 | 30510.50 | 5.8505 |
+| 519100 | 31413.00 | 6.0514 | 30354.50 | 5.8475 | 521600 | 31575.50 | 6.0536 | 30517.00 | 5.8507 |
+| 519200 | 31419.50 | 6.0515 | 30361.00 | 5.8477 | 521700 | 31582.00 | 6.0537 | 30523.50 | 5.8508 |
+| 519300 | 31426.00 | 6.0516 | 30367.50 | 5.8478 | 521800 | 31588.50 | 6.0538 | 30530.00 | 5.8509 |
+| 519400 | 31432.50 | 6.0517 | 30374.00 | 5.8479 | 521900 | 31595.00 | 6.0538 | 30536.50 | 5.8510 |
+| 519500 | 31439.00 | 6.0518 | 30380.50 | 5.8480 |
+| 519600 | 31445.50 | 6.0519 | 30387.00 | 5.8482 | 522000 | 31601.50 | 6.0539 | 30543.00 | 5.8512 |
+| 519700 | 31452.00 | 6.0520 | 30393.50 | 5.8483 | 522100 | 31608.00 | 6.0540 | 30549.50 | 5.8513 |
+| 519800 | 31458.50 | 6.0520 | 30400.00 | 5.8484 | 522200 | 31614.50 | 6.0541 | 30556.00 | 5.8514 |
+| 519900 | 31465.00 | 6.0521 | 30406.50 | 5.8485 | 522300 | 31621.00 | 6.0542 | 30562.50 | 5.8515 |
+| 522400 | 31627.50 | 6.0543 | 30569.00 | 5.8517 |
+| 520000 | 31471.50 | 6.0522 | 30413.00 | 5.8487 | 522500 | 31634.00 | 6.0544 | 30575.50 | 5.8518 |
+| 520100 | 31478.00 | 6.0523 | 30419.50 | 5.8488 | 522600 | 31640.50 | 6.0544 | 30582.00 | 5.8519 |
+| 520200 | 31484.50 | 6.0524 | 30426.00 | 5.8489 | 522700 | 31647.00 | 6.0545 | 30588.50 | 5.8520 |
+| 520300 | 31491.00 | 6.0525 | 30432.50 | 5.8490 | 522800 | 31653.50 | 6.0546 | 30595.00 | 5.8521 |
+| 520400 | 31497.50 | 6.0526 | 30439.00 | 5.8492 | 522900 | 31660.00 | 6.0547 | 30601.50 | 5.8523 |
+| 520500 | 31504.00 | 6.0526 | 30445.50 | 5.8493 |
+| 520600 | 31510.50 | 6.0527 | 30452.00 | 5.8494 | 523000 | 31666.50 | 6.0548 | 30608.00 | 5.8524 |
+| 520700 | 31517.00 | 6.0528 | 30458.50 | 5.8495 | 523100 | 31673.00 | 6.0549 | 30614.50 | 5.8525 |
+| 520800 | 31523.50 | 6.0529 | 30465.00 | 5.8497 | 523200 | 31679.50 | 6.0550 | 30621.00 | 5.8526 |
+| 520900 | 31530.00 | 6.0530 | 30471.50 | 5.8498 | 523300 | 31686.00 | 6.0550 | 30627.50 | 5.8528 |
+| 523400 | 31692.50 | 6.0551 | 30634.00 | 5.8529 |
+| 521000 | 31536.50 | 6.0531 | 30478.00 | 5.8499 | 523500 | 31699.00 | 6.0552 | 30640.50 | 5.8530 |
+| 521100 | 31543.00 | 6.0532 | 30484.50 | 5.8500 | 523600 | 31705.50 | 6.0553 | 30647.00 | 5.8531 |
+| 521200 | 31549.50 | 6.0532 | 30491.00 | 5.8502 | 523700 | 31712.00 | 6.0554 | 30653.50 | 5.8533 |
+| 521300 | 31556.00 | 6.0533 | 30497.50 | 5.8503 | 523800 | 31718.50 | 6.0555 | 30660.00 | 5.8534 |
+| 521400 | 31562.50 | 6.0534 | 30504.00 | 5.8504 | 523900 | 31725.00 | 6.0555 | 30666.50 | 5.8535 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 524000 | 31731.50 | 6.0556 | 30673.00 | 5.8536 | 526500 | 31894.00 | 6.0577 | 30835.50 | 5.8567 |
+| 524100 | 31738.00 | 6.0557 | 30679.50 | 5.8538 | 526600 | 31900.50 | 6.0578 | 30842.00 | 5.8568 |
+| 524200 | 31744.50 | 6.0558 | 30686.00 | 5.8539 | 526700 | 31907.00 | 6.0579 | 30848.50 | 5.8569 |
+| 524300 | 31751.00 | 6.0559 | 30692.50 | 5.8540 | 526800 | 31913.50 | 6.0580 | 30855.00 | 5.8571 |
+| 524400 | 31757.50 | 6.0560 | 30699.00 | 5.8541 | 526900 | 31920.00 | 6.0581 | 30861.50 | 5.8572 |
+| 524500 | 31764.00 | 6.0561 | 30705.50 | 5.8542 |
+| 524600 | 31770.50 | 6.0561 | 30712.00 | 5.8544 | 527000 | 31926.50 | 6.0582 | 30868.00 | 5.8573 |
+| 524700 | 31777.00 | 6.0562 | 30718.50 | 5.8545 | 527100 | 31933.00 | 6.0582 | 30874.50 | 5.8574 |
+| 524800 | 31783.50 | 6.0563 | 30725.00 | 5.8546 | 527200 | 31939.50 | 6.0583 | 30881.00 | 5.8576 |
+| 524900 | 31790.00 | 6.0564 | 30731.50 | 5.8547 | 527300 | 31946.00 | 6.0584 | 30887.50 | 5.8577 |
+| 527400 | 31952.50 | 6.0585 | 30894.00 | 5.8578 |
+| 525000 | 31796.50 | 6.0565 | 30738.00 | 5.8549 | 527500 | 31959.00 | 6.0586 | 30900.50 | 5.8579 |
+| 525100 | 31803.00 | 6.0566 | 30744.50 | 5.8550 | 527600 | 31965.50 | 6.0587 | 30907.00 | 5.8580 |
+| 525200 | 31809.50 | 6.0567 | 30751.00 | 5.8551 | 527700 | 31972.00 | 6.0588 | 30913.50 | 5.8582 |
+| 525300 | 31816.00 | 6.0567 | 30757.50 | 5.8552 | 527800 | 31978.50 | 6.0588 | 30920.00 | 5.8583 |
+| 525400 | 31822.50 | 6.0568 | 30764.00 | 5.8554 | 527900 | 31985.00 | 6.0589 | 30926.50 | 5.8584 |
+| 525500 | 31829.00 | 6.0569 | 30770.50 | 5.8555 |
+| 525600 | 31835.50 | 6.0570 | 30777.00 | 5.8556 | 528000 | 31991.50 | 6.0590 | 30933.00 | 5.8585 |
+| 525700 | 31842.00 | 6.0571 | 30783.50 | 5.8557 | 528100 | 31998.00 | 6.0591 | 30939.50 | 5.8586 |
+| 525800 | 31848.50 | 6.0572 | 30790.00 | 5.8558 | 528200 | 32004.50 | 6.0592 | 30946.00 | 5.8588 |
+| 525900 | 31855.00 | 6.0572 | 30796.50 | 5.8560 | 528300 | 32011.00 | 6.0593 | 30952.50 | 5.8589 |
+| 528400 | 32017.50 | 6.0593 | 30959.00 | 5.8590 |
+| 526000 | 31861.50 | 6.0573 | 30803.00 | 5.8561 | 528500 | 32024.00 | 6.0594 | 30965.50 | 5.8591 |
+| 526100 | 31868.00 | 6.0574 | 30809.50 | 5.8562 | 528600 | 32030.50 | 6.0595 | 30972.00 | 5.8593 |
+| 526200 | 31874.50 | 6.0575 | 30816.00 | 5.8563 | 528700 | 32037.00 | 6.0596 | 30978.50 | 5.8594 |
+| 526300 | 31881.00 | 6.0576 | 30822.50 | 5.8565 | 528800 | 32043.50 | 6.0597 | 30985.00 | 5.8595 |
+
+227
+
+| 526400 | 31887.50 | 6.0577 | 30829.00 | 5.8566 | 528900 | 32050.00 | 6.0598 | 30991.50 | 5.8596 |
+|---|---|---|---|---|---|---|---|---|---|
+
+228
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 529000 | 32056.50 | 6.0598 | 30998.00 | 5.8597 | 531500 | 32219.00 | 6.0619 | 31160.50 | 5.8628 |
+| 529100 | 32063.00 | 6.0599 | 31004.50 | 5.8599 | 531600 | 32225.50 | 6.0620 | 31167.00 | 5.8629 |
+| 529200 | 32069.50 | 6.0600 | 31011.00 | 5.8600 | 531700 | 32232.00 | 6.0621 | 31173.50 | 5.8630 |
+| 529300 | 32076.00 | 6.0601 | 31017.50 | 5.8601 | 531800 | 32238.50 | 6.0622 | 31180.00 | 5.8631 |
+| 529400 | 32082.50 | 6.0602 | 31024.00 | 5.8602 | 531900 | 32245.00 | 6.0622 | 31186.50 | 5.8632 |
+| 529500 | 32089.00 | 6.0603 | 31030.50 | 5.8603 |
+| 529600 | 32095.50 | 6.0603 | 31037.00 | 5.8605 | 532000 | 32251.50 | 6.0623 | 31193.00 | 5.8634 |
+| 529700 | 32102.00 | 6.0604 | 31043.50 | 5.8606 | 532100 | 32258.00 | 6.0624 | 31199.50 | 5.8635 |
+| 529800 | 32108.50 | 6.0605 | 31050.00 | 5.8607 | 532200 | 32264.50 | 6.0625 | 31206.00 | 5.8636 |
+| 529900 | 32115.00 | 6.0606 | 31056.50 | 5.8608 | 532300 | 32271.00 | 6.0626 | 31212.50 | 5.8637 |
+| 532400 | 32277.50 | 6.0626 | 31219.00 | 5.8638 |
+| 530000 | 32121.50 | 6.0607 | 31063.00 | 5.8609 | 532500 | 32284.00 | 6.0627 | 31225.50 | 5.8639 |
+| 530100 | 32128.00 | 6.0607 | 31069.50 | 5.8611 | 532600 | 32290.50 | 6.0628 | 31232.00 | 5.8641 |
+| 530200 | 32134.50 | 6.0608 | 31076.00 | 5.8612 | 532700 | 32297.00 | 6.0629 | 31238.50 | 5.8642 |
+| 530300 | 32141.00 | 6.0609 | 31082.50 | 5.8613 | 532800 | 32303.50 | 6.0630 | 31245.00 | 5.8643 |
+| 530400 | 32147.50 | 6.0610 | 31089.00 | 5.8614 | 532900 | 32310.00 | 6.0631 | 31251.50 | 5.8644 |
+| 530500 | 32154.00 | 6.0611 | 31095.50 | 5.8616 |
+| 530600 | 32160.50 | 6.0612 | 31102.00 | 5.8617 | 533000 | 32316.50 | 6.0631 | 31258.00 | 5.8645 |
+| 530700 | 32167.00 | 6.0612 | 31108.50 | 5.8618 | 533100 | 32323.00 | 6.0632 | 31264.50 | 5.8647 |
+| 530800 | 32173.50 | 6.0613 | 31115.00 | 5.8619 | 533200 | 32329.50 | 6.0633 | 31271.00 | 5.8648 |
+| 530900 | 32180.00 | 6.0614 | 31121.50 | 5.8620 | 533300 | 32336.00 | 6.0634 | 31277.50 | 5.8649 |
+| 533400 | 32342.50 | 6.0635 | 31284.00 | 5.8650 |
+| 531000 | 32186.50 | 6.0615 | 31128.00 | 5.8622 | 533500 | 32349.00 | 6.0635 | 31290.50 | 5.8651 |
+| 531100 | 32193.00 | 6.0616 | 31134.50 | 5.8623 | 533600 | 32355.50 | 6.0636 | 31297.00 | 5.8653 |
+| 531200 | 32199.50 | 6.0617 | 31141.00 | 5.8624 | 533700 | 32362.00 | 6.0637 | 31303.50 | 5.8654 |
+| 531300 | 32206.00 | 6.0617 | 31147.50 | 5.8625 | 533800 | 32368.50 | 6.0638 | 31310.00 | 5.8655 |
+| 531400 | 32212.50 | 6.0618 | 31154.00 | 5.8626 | 533900 | 32375.00 | 6.0639 | 31316.50 | 5.8656 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 534000 | 32381.50 | 6.0640 | 31323.00 | 5.8657 | 536500 | 32544.00 | 6.0660 | 31485.50 | 5.8687 |
+| 534100 | 32388.00 | 6.0640 | 31329.50 | 5.8659 | 536600 | 32550.50 | 6.0661 | 31492.00 | 5.8688 |
+| 534200 | 32394.50 | 6.0641 | 31336.00 | 5.8660 | 536700 | 32557.00 | 6.0661 | 31498.50 | 5.8689 |
+| 534300 | 32401.00 | 6.0642 | 31342.50 | 5.8661 | 536800 | 32563.50 | 6.0662 | 31505.00 | 5.8690 |
+| 534400 | 32407.50 | 6.0643 | 31349.00 | 5.8662 | 536900 | 32570.00 | 6.0663 | 31511.50 | 5.8692 |
+| 534500 | 32414.00 | 6.0644 | 31355.50 | 5.8663 |
+| 534600 | 32420.50 | 6.0644 | 31362.00 | 5.8664 | 537000 | 32576.50 | 6.0664 | 31518.00 | 5.8693 |
+| 534700 | 32427.00 | 6.0645 | 31368.50 | 5.8666 | 537100 | 32583.00 | 6.0665 | 31524.50 | 5.8694 |
+| 534800 | 32433.50 | 6.0646 | 31375.00 | 5.8667 | 537200 | 32589.50 | 6.0666 | 31531.00 | 5.8695 |
+| 534900 | 32440.00 | 6.0647 | 31381.50 | 5.8668 | 537300 | 32596.00 | 6.0666 | 31537.50 | 5.8696 |
+| 537400 | 32602.50 | 6.0667 | 31544.00 | 5.8697 |
+| 535000 | 32446.50 | 6.0648 | 31388.00 | 5.8669 | 537500 | 32609.00 | 6.0668 | 31550.50 | 5.8699 |
+| 535100 | 32453.00 | 6.0649 | 31394.50 | 5.8670 | 537600 | 32615.50 | 6.0669 | 31557.00 | 5.8700 |
+| 535200 | 32459.50 | 6.0649 | 31401.00 | 5.8672 | 537700 | 32622.00 | 6.0670 | 31563.50 | 5.8701 |
+| 535300 | 32466.00 | 6.0650 | 31407.50 | 5.8673 | 537800 | 32628.50 | 6.0670 | 31570.00 | 5.8702 |
+| 535400 | 32472.50 | 6.0651 | 31414.00 | 5.8674 | 537900 | 32635.00 | 6.0671 | 31576.50 | 5.8703 |
+| 535500 | 32479.00 | 6.0652 | 31420.50 | 5.8675 |
+| 535600 | 32485.50 | 6.0653 | 31427.00 | 5.8676 | 538000 | 32641.50 | 6.0672 | 31583.00 | 5.8705 |
+| 535700 | 32492.00 | 6.0653 | 31433.50 | 5.8677 | 538100 | 32648.00 | 6.0673 | 31589.50 | 5.8706 |
+| 535800 | 32498.50 | 6.0654 | 31440.00 | 5.8679 | 538200 | 32654.50 | 6.0674 | 31596.00 | 5.8707 |
+| 535900 | 32505.00 | 6.0655 | 31446.50 | 5.8680 | 538300 | 32661.00 | 6.0674 | 31602.50 | 5.8708 |
+| 538400 | 32667.50 | 6.0675 | 31609.00 | 5.8709 |
+| 536000 | 32511.50 | 6.0656 | 31453.00 | 5.8681 | 538500 | 32674.00 | 6.0676 | 31615.50 | 5.8710 |
+| 536100 | 32518.00 | 6.0657 | 31459.50 | 5.8682 | 538600 | 32680.50 | 6.0677 | 31622.00 | 5.8712 |
+| 536200 | 32524.50 | 6.0657 | 31466.00 | 5.8683 | 538700 | 32687.00 | 6.0678 | 31628.50 | 5.8713 |
+| 536300 | 32531.00 | 6.0658 | 31472.50 | 5.8685 | 538800 | 32693.50 | 6.0678 | 31635.00 | 5.8714 |
+
+229
+
+| 536400 | 32537.50 | 6.0659 | 31479.00 | 5.8686 | 538900 | 32700.00 | 6.0679 | 31641.50 | 5.8715 |
+|---|---|---|---|---|---|---|---|---|---|
+
+230
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 539000 | 32706.50 | 6.0680 | 31648.00 | 5.8716 | 541500 | 32869.00 | 6.0700 | 31810.50 | 5.8745 |
+| 539100 | 32713.00 | 6.0681 | 31654.50 | 5.8717 | 541600 | 32875.50 | 6.0701 | 31817.00 | 5.8746 |
+| 539200 | 32719.50 | 6.0682 | 31661.00 | 5.8719 | 541700 | 32882.00 | 6.0702 | 31823.50 | 5.8748 |
+| 539300 | 32726.00 | 6.0682 | 31667.50 | 5.8720 | 541800 | 32888.50 | 6.0702 | 31830.00 | 5.8749 |
+| 539400 | 32732.50 | 6.0683 | 31674.00 | 5.8721 | 541900 | 32895.00 | 6.0703 | 31836.50 | 5.8750 |
+| 539500 | 32739.00 | 6.0684 | 31680.50 | 5.8722 |
+| 539600 | 32745.50 | 6.0685 | 31687.00 | 5.8723 | 542000 | 32901.50 | 6.0704 | 31843.00 | 5.8751 |
+| 539700 | 32752.00 | 6.0686 | 31693.50 | 5.8724 | 542100 | 32908.00 | 6.0705 | 31849.50 | 5.8752 |
+| 539800 | 32758.50 | 6.0686 | 31700.00 | 5.8726 | 542200 | 32914.50 | 6.0706 | 31856.00 | 5.8753 |
+| 539900 | 32765.00 | 6.0687 | 31706.50 | 5.8727 | 542300 | 32921.00 | 6.0706 | 31862.50 | 5.8754 |
+| 542400 | 32927.50 | 6.0707 | 31869.00 | 5.8756 |
+| 540000 | 32771.50 | 6.0688 | 31713.00 | 5.8728 | 542500 | 32934.00 | 6.0708 | 31875.50 | 5.8757 |
+| 540100 | 32778.00 | 6.0689 | 31719.50 | 5.8729 | 542600 | 32940.50 | 6.0709 | 31882.00 | 5.8758 |
+| 540200 | 32784.50 | 6.0690 | 31726.00 | 5.8730 | 542700 | 32947.00 | 6.0709 | 31888.50 | 5.8759 |
+| 540300 | 32791.00 | 6.0690 | 31732.50 | 5.8731 | 542800 | 32953.50 | 6.0710 | 31895.00 | 5.8760 |
+| 540400 | 32797.50 | 6.0691 | 31739.00 | 5.8732 | 542900 | 32960.00 | 6.0711 | 31901.50 | 5.8761 |
+| 540500 | 32804.00 | 6.0692 | 31745.50 | 5.8734 |
+| 540600 | 32810.50 | 6.0693 | 31752.00 | 5.8735 | 543000 | 32966.50 | 6.0712 | 31908.00 | 5.8762 |
+| 540700 | 32817.00 | 6.0694 | 31758.50 | 5.8736 | 543100 | 32973.00 | 6.0713 | 31914.50 | 5.8764 |
+| 540800 | 32823.50 | 6.0694 | 31765.00 | 5.8737 | 543200 | 32979.50 | 6.0713 | 31921.00 | 5.8765 |
+| 540900 | 32830.00 | 6.0695 | 31771.50 | 5.8738 | 543300 | 32986.00 | 6.0714 | 31927.50 | 5.8766 |
+| 543400 | 32992.50 | 6.0715 | 31934.00 | 5.8767 |
+| 541000 | 32836.50 | 6.0696 | 31778.00 | 5.8739 | 543500 | 32999.00 | 6.0716 | 31940.50 | 5.8768 |
+| 541100 | 32843.00 | 6.0697 | 31784.50 | 5.8741 | 543600 | 33005.50 | 6.0717 | 31947.00 | 5.8769 |
+| 541200 | 32849.50 | 6.0698 | 31791.00 | 5.8742 | 543700 | 33012.00 | 6.0717 | 31953.50 | 5.8771 |
+| 541300 | 32856.00 | 6.0698 | 31797.50 | 5.8743 | 543800 | 33018.50 | 6.0718 | 31960.00 | 5.8772 |
+| 541400 | 32862.50 | 6.0699 | 31804.00 | 5.8744 | 543900 | 33025.00 | 6.0719 | 31966.50 | 5.8773 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 544000 | 33031.50 | 6.0720 | 31973.00 | 5.8774 | 546500 | 33194.00 | 6.0739 | 32135.50 | 5.8802 |
+| 544100 | 33038.00 | 6.0721 | 31979.50 | 5.8775 | 546600 | 33200.50 | 6.0740 | 32142.00 | 5.8804 |
+| 544200 | 33044.50 | 6.0721 | 31986.00 | 5.8776 | 546700 | 33207.00 | 6.0741 | 32148.50 | 5.8805 |
+| 544300 | 33051.00 | 6.0722 | 31992.50 | 5.8777 | 546800 | 33213.50 | 6.0742 | 32155.00 | 5.8806 |
+| 544400 | 33057.50 | 6.0723 | 31999.00 | 5.8779 | 546900 | 33220.00 | 6.0742 | 32161.50 | 5.8807 |
+| 544500 | 33064.00 | 6.0724 | 32005.50 | 5.8780 |
+| 544600 | 33070.50 | 6.0724 | 32012.00 | 5.8781 | 547000 | 33226.50 | 6.0743 | 32168.00 | 5.8808 |
+| 544700 | 33077.00 | 6.0725 | 32018.50 | 5.8782 | 547100 | 33233.00 | 6.0744 | 32174.50 | 5.8809 |
+| 544800 | 33083.50 | 6.0726 | 32025.00 | 5.8783 | 547200 | 33239.50 | 6.0745 | 32181.00 | 5.8810 |
+| 544900 | 33090.00 | 6.0727 | 32031.50 | 5.8784 | 547300 | 33246.00 | 6.0746 | 32187.50 | 5.8811 |
+| 547400 | 33252.50 | 6.0746 | 32194.00 | 5.8813 |
+| 545000 | 33096.50 | 6.0728 | 32038.00 | 5.8785 | 547500 | 33259.00 | 6.0747 | 32200.50 | 5.8814 |
+| 545100 | 33103.00 | 6.0728 | 32044.50 | 5.8787 | 547600 | 33265.50 | 6.0748 | 32207.00 | 5.8815 |
+| 545200 | 33109.50 | 6.0729 | 32051.00 | 5.8788 | 547700 | 33272.00 | 6.0749 | 32213.50 | 5.8816 |
+| 545300 | 33116.00 | 6.0730 | 32057.50 | 5.8789 | 547800 | 33278.50 | 6.0749 | 32220.00 | 5.8817 |
+| 545400 | 33122.50 | 6.0731 | 32064.00 | 5.8790 | 547900 | 33285.00 | 6.0750 | 32226.50 | 5.8818 |
+| 545500 | 33129.00 | 6.0731 | 32070.50 | 5.8791 |
+| 545600 | 33135.50 | 6.0732 | 32077.00 | 5.8792 | 548000 | 33291.50 | 6.0751 | 32233.00 | 5.8819 |
+| 545700 | 33142.00 | 6.0733 | 32083.50 | 5.8793 | 548100 | 33298.00 | 6.0752 | 32239.50 | 5.8821 |
+| 545800 | 33148.50 | 6.0734 | 32090.00 | 5.8794 | 548200 | 33304.50 | 6.0753 | 32246.00 | 5.8822 |
+| 545900 | 33155.00 | 6.0735 | 32096.50 | 5.8796 | 548300 | 33311.00 | 6.0753 | 32252.50 | 5.8823 |
+| 548400 | 33317.50 | 6.0754 | 32259.00 | 5.8824 |
+| 546000 | 33161.50 | 6.0735 | 32103.00 | 5.8797 | 548500 | 33324.00 | 6.0755 | 32265.50 | 5.8825 |
+| 546100 | 33168.00 | 6.0736 | 32109.50 | 5.8798 | 548600 | 33330.50 | 6.0756 | 32272.00 | 5.8826 |
+| 546200 | 33174.50 | 6.0737 | 32116.00 | 5.8799 | 548700 | 33337.00 | 6.0756 | 32278.50 | 5.8827 |
+| 546300 | 33181.00 | 6.0738 | 32122.50 | 5.8800 | 548800 | 33343.50 | 6.0757 | 32285.00 | 5.8828 |
+
+231
+
+| 546400 | 33187.50 | 6.0739 | 32129.00 | 5.8801 | 548900 | 33350.00 | 6.0758 | 32291.50 | 5.8830 |
+|---|---|---|---|---|---|---|---|---|---|
+
+232
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 549000 | 33356.50 | 6.0759 | 32298.00 | 5.8831 | 551500 | 33519.00 | 6.0778 | 32460.50 | 5.8859 |
+| 549100 | 33363.00 | 6.0759 | 32304.50 | 5.8832 | 551600 | 33525.50 | 6.0779 | 32467.00 | 5.8860 |
+| 549200 | 33369.50 | 6.0760 | 32311.00 | 5.8833 | 551700 | 33532.00 | 6.0779 | 32473.50 | 5.8861 |
+| 549300 | 33376.00 | 6.0761 | 32317.50 | 5.8834 | 551800 | 33538.50 | 6.0780 | 32480.00 | 5.8862 |
+| 549400 | 33382.50 | 6.0762 | 32324.00 | 5.8835 | 551900 | 33545.00 | 6.0781 | 32486.50 | 5.8863 |
+| 549500 | 33389.00 | 6.0763 | 32330.50 | 5.8836 |
+| 549600 | 33395.50 | 6.0763 | 32337.00 | 5.8837 | 552000 | 33551.50 | 6.0782 | 32493.00 | 5.8864 |
+| 549700 | 33402.00 | 6.0764 | 32343.50 | 5.8839 | 552100 | 33558.00 | 6.0783 | 32499.50 | 5.8865 |
+| 549800 | 33408.50 | 6.0765 | 32350.00 | 5.8840 | 552200 | 33564.50 | 6.0783 | 32506.00 | 5.8866 |
+| 549900 | 33415.00 | 6.0766 | 32356.50 | 5.8841 | 552300 | 33571.00 | 6.0784 | 32512.50 | 5.8868 |
+| 552400 | 33577.50 | 6.0785 | 32519.00 | 5.8869 |
+| 550000 | 33421.50 | 6.0766 | 32363.00 | 5.8842 | 552500 | 33584.00 | 6.0786 | 32525.50 | 5.8870 |
+| 550100 | 33428.00 | 6.0767 | 32369.50 | 5.8843 | 552600 | 33590.50 | 6.0786 | 32532.00 | 5.8871 |
+| 550200 | 33434.50 | 6.0768 | 32376.00 | 5.8844 | 552700 | 33597.00 | 6.0787 | 32538.50 | 5.8872 |
+| 550300 | 33441.00 | 6.0769 | 32382.50 | 5.8845 | 552800 | 33603.50 | 6.0788 | 32545.00 | 5.8873 |
+| 550400 | 33447.50 | 6.0769 | 32389.00 | 5.8846 | 552900 | 33610.00 | 6.0789 | 32551.50 | 5.8874 |
+| 550500 | 33454.00 | 6.0770 | 32395.50 | 5.8847 |
+| 550600 | 33460.50 | 6.0771 | 32402.00 | 5.8849 | 553000 | 33616.50 | 6.0789 | 32558.00 | 5.8875 |
+| 550700 | 33467.00 | 6.0772 | 32408.50 | 5.8850 | 553100 | 33623.00 | 6.0790 | 32564.50 | 5.8876 |
+| 550800 | 33473.50 | 6.0773 | 32415.00 | 5.8851 | 553200 | 33629.50 | 6.0791 | 32571.00 | 5.8877 |
+| 550900 | 33480.00 | 6.0773 | 32421.50 | 5.8852 | 553300 | 33636.00 | 6.0792 | 32577.50 | 5.8879 |
+| 553400 | 33642.50 | 6.0792 | 32584.00 | 5.8880 |
+| 551000 | 33486.50 | 6.0774 | 32428.00 | 5.8853 | 553500 | 33649.00 | 6.0793 | 32590.50 | 5.8881 |
+| 551100 | 33493.00 | 6.0775 | 32434.50 | 5.8854 | 553600 | 33655.50 | 6.0794 | 32597.00 | 5.8882 |
+| 551200 | 33499.50 | 6.0776 | 32441.00 | 5.8855 | 553700 | 33662.00 | 6.0795 | 32603.50 | 5.8883 |
+| 551300 | 33506.00 | 6.0776 | 32447.50 | 5.8856 | 553800 | 33668.50 | 6.0795 | 32610.00 | 5.8884 |
+| 551400 | 33512.50 | 6.0777 | 32454.00 | 5.8858 | 553900 | 33675.00 | 6.0796 | 32616.50 | 5.8885 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 554000 | 33681.50 | 6.0797 | 32623.00 | 5.8886 | 556500 | 33844.00 | 6.0816 | 32785.50 | 5.8914 |
+| 554100 | 33688.00 | 6.0798 | 32629.50 | 5.8887 | 556600 | 33850.50 | 6.0817 | 32792.00 | 5.8915 |
+| 554200 | 33694.50 | 6.0798 | 32636.00 | 5.8889 | 556700 | 33857.00 | 6.0817 | 32798.50 | 5.8916 |
+| 554300 | 33701.00 | 6.0799 | 32642.50 | 5.8890 | 556800 | 33863.50 | 6.0818 | 32805.00 | 5.8917 |
+| 554400 | 33707.50 | 6.0800 | 32649.00 | 5.8891 | 556900 | 33870.00 | 6.0819 | 32811.50 | 5.8918 |
+| 554500 | 33714.00 | 6.0801 | 32655.50 | 5.8892 |
+| 554600 | 33720.50 | 6.0802 | 32662.00 | 5.8893 | 557000 | 33876.50 | 6.0820 | 32818.00 | 5.8919 |
+| 554700 | 33727.00 | 6.0802 | 32668.50 | 5.8894 | 557100 | 33883.00 | 6.0820 | 32824.50 | 5.8920 |
+| 554800 | 33733.50 | 6.0803 | 32675.00 | 5.8895 | 557200 | 33889.50 | 6.0821 | 32831.00 | 5.8921 |
+| 554900 | 33740.00 | 6.0804 | 32681.50 | 5.8896 | 557300 | 33896.00 | 6.0822 | 32837.50 | 5.8923 |
+| 557400 | 33902.50 | 6.0823 | 32844.00 | 5.8924 |
+| 555000 | 33746.50 | 6.0805 | 32688.00 | 5.8897 | 557500 | 33909.00 | 6.0823 | 32850.50 | 5.8925 |
+| 555100 | 33753.00 | 6.0805 | 32694.50 | 5.8898 | 557600 | 33915.50 | 6.0824 | 32857.00 | 5.8926 |
+| 555200 | 33759.50 | 6.0806 | 32701.00 | 5.8900 | 557700 | 33922.00 | 6.0825 | 32863.50 | 5.8927 |
+| 555300 | 33766.00 | 6.0807 | 32707.50 | 5.8901 | 557800 | 33928.50 | 6.0826 | 32870.00 | 5.8928 |
+| 555400 | 33772.50 | 6.0808 | 32714.00 | 5.8902 | 557900 | 33935.00 | 6.0826 | 32876.50 | 5.8929 |
+| 555500 | 33779.00 | 6.0808 | 32720.50 | 5.8903 |
+| 555600 | 33785.50 | 6.0809 | 32727.00 | 5.8904 | 558000 | 33941.50 | 6.0827 | 32883.00 | 5.8930 |
+| 555700 | 33792.00 | 6.0810 | 32733.50 | 5.8905 | 558100 | 33948.00 | 6.0828 | 32889.50 | 5.8931 |
+| 555800 | 33798.50 | 6.0811 | 32740.00 | 5.8906 | 558200 | 33954.50 | 6.0829 | 32896.00 | 5.8932 |
+| 555900 | 33805.00 | 6.0811 | 32746.50 | 5.8907 | 558300 | 33961.00 | 6.0829 | 32902.50 | 5.8933 |
+| 558400 | 33967.50 | 6.0830 | 32909.00 | 5.8935 |
+| 556000 | 33811.50 | 6.0812 | 32753.00 | 5.8908 | 558500 | 33974.00 | 6.0831 | 32915.50 | 5.8936 |
+| 556100 | 33818.00 | 6.0813 | 32759.50 | 5.8909 | 558600 | 33980.50 | 6.0832 | 32922.00 | 5.8937 |
+| 556200 | 33824.50 | 6.0814 | 32766.00 | 5.8911 | 558700 | 33987.00 | 6.0832 | 32928.50 | 5.8938 |
+| 556300 | 33831.00 | 6.0814 | 32772.50 | 5.8912 | 558800 | 33993.50 | 6.0833 | 32935.00 | 5.8939 |
+
+233
+
+| 556400 | 33837.50 | 6.0815 | 32779.00 | 5.8913 | 558900 | 34000.00 | 6.0834 | 32941.50 | 5.8940 |
+|---|---|---|---|---|---|---|---|---|---|
+
+234
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 559000 | 34006.50 | 6.0835 | 32948.00 | 5.8941 | 561500 | 34169.00 | 6.0853 | 33110.50 | 5.8968 |
+| 559100 | 34013.00 | 6.0835 | 32954.50 | 5.8942 | 561600 | 34175.50 | 6.0854 | 33117.00 | 5.8969 |
+| 559200 | 34019.50 | 6.0836 | 32961.00 | 5.8943 | 561700 | 34182.00 | 6.0855 | 33123.50 | 5.8970 |
+| 559300 | 34026.00 | 6.0837 | 32967.50 | 5.8944 | 561800 | 34188.50 | 6.0855 | 33130.00 | 5.8971 |
+| 559400 | 34032.50 | 6.0838 | 32974.00 | 5.8945 | 561900 | 34195.00 | 6.0856 | 33136.50 | 5.8972 |
+| 559500 | 34039.00 | 6.0838 | 32980.50 | 5.8946 |
+| 559600 | 34045.50 | 6.0839 | 32987.00 | 5.8948 | 562000 | 34201.50 | 6.0857 | 33143.00 | 5.8973 |
+| 559700 | 34052.00 | 6.0840 | 32993.50 | 5.8949 | 562100 | 34208.00 | 6.0858 | 33149.50 | 5.8974 |
+| 559800 | 34058.50 | 6.0841 | 33000.00 | 5.8950 | 562200 | 34214.50 | 6.0858 | 33156.00 | 5.8976 |
+| 559900 | 34065.00 | 6.0841 | 33006.50 | 5.8951 | 562300 | 34221.00 | 6.0859 | 33162.50 | 5.8977 |
+| 562400 | 34227.50 | 6.0860 | 33169.00 | 5.8978 |
+| 560000 | 34071.50 | 6.0842 | 33013.00 | 5.8952 | 562500 | 34234.00 | 6.0860 | 33175.50 | 5.8979 |
+| 560100 | 34078.00 | 6.0843 | 33019.50 | 5.8953 | 562600 | 34240.50 | 6.0861 | 33182.00 | 5.8980 |
+| 560200 | 34084.50 | 6.0843 | 33026.00 | 5.8954 | 562700 | 34247.00 | 6.0862 | 33188.50 | 5.8981 |
+| 560300 | 34091.00 | 6.0844 | 33032.50 | 5.8955 | 562800 | 34253.50 | 6.0863 | 33195.00 | 5.8982 |
+| 560400 | 34097.50 | 6.0845 | 33039.00 | 5.8956 | 562900 | 34260.00 | 6.0863 | 33201.50 | 5.8983 |
+| 560500 | 34104.00 | 6.0846 | 33045.50 | 5.8957 |
+| 560600 | 34110.50 | 6.0846 | 33052.00 | 5.8958 | 563000 | 34266.50 | 6.0864 | 33208.00 | 5.8984 |
+| 560700 | 34117.00 | 6.0847 | 33058.50 | 5.8959 | 563100 | 34273.00 | 6.0865 | 33214.50 | 5.8985 |
+| 560800 | 34123.50 | 6.0848 | 33065.00 | 5.8960 | 563200 | 34279.50 | 6.0866 | 33221.00 | 5.8986 |
+| 560900 | 34130.00 | 6.0849 | 33071.50 | 5.8962 | 563300 | 34286.00 | 6.0866 | 33227.50 | 5.8987 |
+| 563400 | 34292.50 | 6.0867 | 33234.00 | 5.8988 |
+| 561000 | 34136.50 | 6.0849 | 33078.00 | 5.8963 | 563500 | 34299.00 | 6.0868 | 33240.50 | 5.8989 |
+| 561100 | 34143.00 | 6.0850 | 33084.50 | 5.8964 | 563600 | 34305.50 | 6.0869 | 33247.00 | 5.8990 |
+| 561200 | 34149.50 | 6.0851 | 33091.00 | 5.8965 | 563700 | 34312.00 | 6.0869 | 33253.50 | 5.8992 |
+| 561300 | 34156.00 | 6.0852 | 33097.50 | 5.8966 | 563800 | 34318.50 | 6.0870 | 33260.00 | 5.8993 |
+| 561400 | 34162.50 | 6.0852 | 33104.00 | 5.8967 | 563900 | 34325.00 | 6.0871 | 33266.50 | 5.8994 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 564000 | 34331.50 | 6.0872 | 33273.00 | 5.8995 | 566500 | 34494.00 | 6.0890 | 33423.50 | 5.9000 |
+| 564100 | 34338.00 | 6.0872 | 33279.50 | 5.8996 | 566600 | 34500.50 | 6.0890 | 33429.40 | 5.9000 |
+| 564200 | 34344.50 | 6.0873 | 33286.00 | 5.8997 | 566700 | 34507.00 | 6.0891 | 33435.30 | 5.9000 |
+| 564300 | 34351.00 | 6.0874 | 33292.50 | 5.8998 | 566800 | 34513.50 | 6.0892 | 33441.20 | 5.9000 |
+| 564400 | 34357.50 | 6.0874 | 33299.00 | 5.8999 | 566900 | 34520.00 | 6.0893 | 33447.10 | 5.9000 |
+| 564500 | 34364.00 | 6.0875 | 33305.50 | 5.9000 |
+| 564600 | 34370.50 | 6.0876 | 33311.40 | 5.9000 | 567000 | 34526.50 | 6.0893 | 33453.00 | 5.9000 |
+| 564700 | 34377.00 | 6.0877 | 33317.30 | 5.9000 | 567100 | 34533.00 | 6.0894 | 33458.90 | 5.9000 |
+| 564800 | 34383.50 | 6.0877 | 33323.20 | 5.9000 | 567200 | 34539.50 | 6.0895 | 33464.80 | 5.9000 |
+| 564900 | 34390.00 | 6.0878 | 33329.10 | 5.9000 | 567300 | 34546.00 | 6.0896 | 33470.70 | 5.9000 |
+| 567400 | 34552.50 | 6.0896 | 33476.60 | 5.9000 |
+| 565000 | 34396.50 | 6.0879 | 33335.00 | 5.9000 | 567500 | 34559.00 | 6.0897 | 33482.50 | 5.9000 |
+| 565100 | 34403.00 | 6.0880 | 33340.90 | 5.9000 | 567600 | 34565.50 | 6.0898 | 33488.40 | 5.9000 |
+| 565200 | 34409.50 | 6.0880 | 33346.80 | 5.9000 | 567700 | 34572.00 | 6.0898 | 33494.30 | 5.9000 |
+| 565300 | 34416.00 | 6.0881 | 33352.70 | 5.9000 | 567800 | 34578.50 | 6.0899 | 33500.20 | 5.9000 |
+| 565400 | 34422.50 | 6.0882 | 33358.60 | 5.9000 | 567900 | 34585.00 | 6.0900 | 33506.10 | 5.9000 |
+| 565500 | 34429.00 | 6.0882 | 33364.50 | 5.9000 |
+| 565600 | 34435.50 | 6.0883 | 33370.40 | 5.9000 | 568000 | 34591.50 | 6.0901 | 33512.00 | 5.9000 |
+| 565700 | 34442.00 | 6.0884 | 33376.30 | 5.9000 | 568100 | 34598.00 | 6.0901 | 33517.90 | 5.9000 |
+| 565800 | 34448.50 | 6.0885 | 33382.20 | 5.9000 | 568200 | 34604.50 | 6.0902 | 33523.80 | 5.9000 |
+| 565900 | 34455.00 | 6.0885 | 33388.10 | 5.9000 | 568300 | 34611.00 | 6.0903 | 33529.70 | 5.9000 |
+| 568400 | 34617.50 | 6.0903 | 33535.60 | 5.9000 |
+| 566000 | 34461.50 | 6.0886 | 33394.00 | 5.9000 | 568500 | 34624.00 | 6.0904 | 33541.50 | 5.9000 |
+| 566100 | 34468.00 | 6.0887 | 33399.90 | 5.9000 | 568600 | 34630.50 | 6.0905 | 33547.40 | 5.9000 |
+| 566200 | 34474.50 | 6.0888 | 33405.80 | 5.9000 | 568700 | 34637.00 | 6.0906 | 33553.30 | 5.9000 |
+| 566300 | 34481.00 | 6.0888 | 33411.70 | 5.9000 | 568800 | 34643.50 | 6.0906 | 33559.20 | 5.9000 |
+
+235
+
+| 566400 | 34487.50 | 6.0889 | 33417.60 | 5.9000 | 568900 | 34650.00 | 6.0907 | 33565.10 | 5.9000 |
+|---|---|---|---|---|---|---|---|---|---|
+
+236
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 569000 | 34656.50 | 6.0908 | 33571.00 | 5.9000 | 571500 | 34819.00 | 6.0926 | 33718.50 | 5.9000 |
+| 569100 | 34663.00 | 6.0909 | 33576.90 | 5.9000 | 571600 | 34825.50 | 6.0926 | 33724.40 | 5.9000 |
+| 569200 | 34669.50 | 6.0909 | 33582.80 | 5.9000 | 571700 | 34832.00 | 6.0927 | 33730.30 | 5.9000 |
+| 569300 | 34676.00 | 6.0910 | 33588.70 | 5.9000 | 571800 | 34838.50 | 6.0928 | 33736.20 | 5.9000 |
+| 569400 | 34682.50 | 6.0911 | 33594.60 | 5.9000 | 571900 | 34845.00 | 6.0929 | 33742.10 | 5.9000 |
+| 569500 | 34689.00 | 6.0911 | 33600.50 | 5.9000 |
+| 569600 | 34695.50 | 6.0912 | 33606.40 | 5.9000 | 572000 | 34851.50 | 6.0929 | 33748.00 | 5.9000 |
+| 569700 | 34702.00 | 6.0913 | 33612.30 | 5.9000 | 572100 | 34858.00 | 6.0930 | 33753.90 | 5.9000 |
+| 569800 | 34708.50 | 6.0914 | 33618.20 | 5.9000 | 572200 | 34864.50 | 6.0931 | 33759.80 | 5.9000 |
+| 569900 | 34715.00 | 6.0914 | 33624.10 | 5.9000 | 572300 | 34871.00 | 6.0931 | 33765.70 | 5.9000 |
+| 572400 | 34877.50 | 6.0932 | 33771.60 | 5.9000 |
+| 570000 | 34721.50 | 6.0915 | 33630.00 | 5.9000 | 572500 | 34884.00 | 6.0933 | 33777.50 | 5.9000 |
+| 570100 | 34728.00 | 6.0916 | 33635.90 | 5.9000 | 572600 | 34890.50 | 6.0934 | 33783.40 | 5.9000 |
+| 570200 | 34734.50 | 6.0916 | 33641.80 | 5.9000 | 572700 | 34897.00 | 6.0934 | 33789.30 | 5.9000 |
+| 570300 | 34741.00 | 6.0917 | 33647.70 | 5.9000 | 572800 | 34903.50 | 6.0935 | 33795.20 | 5.9000 |
+| 570400 | 34747.50 | 6.0918 | 33653.60 | 5.9000 | 572900 | 34910.00 | 6.0936 | 33801.10 | 5.9000 |
+| 570500 | 34754.00 | 6.0919 | 33659.50 | 5.9000 |
+| 570600 | 34760.50 | 6.0919 | 33665.40 | 5.9000 | 573000 | 34916.50 | 6.0936 | 33807.00 | 5.9000 |
+| 570700 | 34767.00 | 6.0920 | 33671.30 | 5.9000 | 573100 | 34923.00 | 6.0937 | 33812.90 | 5.9000 |
+| 570800 | 34773.50 | 6.0921 | 33677.20 | 5.9000 | 573200 | 34929.50 | 6.0938 | 33818.80 | 5.9000 |
+| 570900 | 34780.00 | 6.0921 | 33683.10 | 5.9000 | 573300 | 34936.00 | 6.0938 | 33824.70 | 5.9000 |
+| 573400 | 34942.50 | 6.0939 | 33830.60 | 5.9000 |
+| 571000 | 34786.50 | 6.0922 | 33689.00 | 5.9000 | 573500 | 34949.00 | 6.0940 | 33836.50 | 5.9000 |
+| 571100 | 34793.00 | 6.0923 | 33694.90 | 5.9000 | 573600 | 34955.50 | 6.0941 | 33842.40 | 5.9000 |
+| 571200 | 34799.50 | 6.0924 | 33700.80 | 5.9000 | 573700 | 34962.00 | 6.0941 | 33848.30 | 5.9000 |
+| 571300 | 34806.00 | 6.0924 | 33706.70 | 5.9000 | 573800 | 34968.50 | 6.0942 | 33854.20 | 5.9000 |
+| 571400 | 34812.50 | 6.0925 | 33712.60 | 5.9000 | 573900 | 34975.00 | 6.0943 | 33860.10 | 5.9000 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 574000 | 34981.50 | 6.0943 | 33866.00 | 5.9000 | 576500 | 35144.00 | 6.0961 | 34013.50 | 5.9000 |
+| 574100 | 34988.00 | 6.0944 | 33871.90 | 5.9000 | 576600 | 35150.50 | 6.0962 | 34019.40 | 5.9000 |
+| 574200 | 34994.50 | 6.0945 | 33877.80 | 5.9000 | 576700 | 35157.00 | 6.0962 | 34025.30 | 5.9000 |
+| 574300 | 35001.00 | 6.0946 | 33883.70 | 5.9000 | 576800 | 35163.50 | 6.0963 | 34031.20 | 5.9000 |
+| 574400 | 35007.50 | 6.0946 | 33889.60 | 5.9000 | 576900 | 35170.00 | 6.0964 | 34037.10 | 5.9000 |
+| 574500 | 35014.00 | 6.0947 | 33895.50 | 5.9000 |
+| 574600 | 35020.50 | 6.0948 | 33901.40 | 5.9000 | 577000 | 35176.50 | 6.0965 | 34043.00 | 5.9000 |
+| 574700 | 35027.00 | 6.0948 | 33907.30 | 5.9000 | 577100 | 35183.00 | 6.0965 | 34048.90 | 5.9000 |
+| 574800 | 35033.50 | 6.0949 | 33913.20 | 5.9000 | 577200 | 35189.50 | 6.0966 | 34054.80 | 5.9000 |
+| 574900 | 35040.00 | 6.0950 | 33919.10 | 5.9000 | 577300 | 35196.00 | 6.0967 | 34060.70 | 5.9000 |
+| 577400 | 35202.50 | 6.0967 | 34066.60 | 5.9000 |
+| 575000 | 35046.50 | 6.0950 | 33925.00 | 5.9000 | 577500 | 35209.00 | 6.0968 | 34072.50 | 5.9000 |
+| 575100 | 35053.00 | 6.0951 | 33930.90 | 5.9000 | 577600 | 35215.50 | 6.0969 | 34078.40 | 5.9000 |
+| 575200 | 35059.50 | 6.0952 | 33936.80 | 5.9000 | 577700 | 35222.00 | 6.0969 | 34084.30 | 5.9000 |
+| 575300 | 35066.00 | 6.0953 | 33942.70 | 5.9000 | 577800 | 35228.50 | 6.0970 | 34090.20 | 5.9000 |
+| 575400 | 35072.50 | 6.0953 | 33948.60 | 5.9000 | 577900 | 35235.00 | 6.0971 | 34096.10 | 5.9000 |
+| 575500 | 35079.00 | 6.0954 | 33954.50 | 5.9000 |
+| 575600 | 35085.50 | 6.0955 | 33960.40 | 5.9000 | 578000 | 35241.50 | 6.0972 | 34102.00 | 5.9000 |
+| 575700 | 35092.00 | 6.0955 | 33966.30 | 5.9000 | 578100 | 35248.00 | 6.0972 | 34107.90 | 5.9000 |
+| 575800 | 35098.50 | 6.0956 | 33972.20 | 5.9000 | 578200 | 35254.50 | 6.0973 | 34113.80 | 5.9000 |
+| 575900 | 35105.00 | 6.0957 | 33978.10 | 5.9000 | 578300 | 35261.00 | 6.0974 | 34119.70 | 5.9000 |
+| 578400 | 35267.50 | 6.0974 | 34125.60 | 5.9000 |
+| 576000 | 35111.50 | 6.0958 | 33984.00 | 5.9000 | 578500 | 35274.00 | 6.0975 | 34131.50 | 5.9000 |
+| 576100 | 35118.00 | 6.0958 | 33989.90 | 5.9000 | 578600 | 35280.50 | 6.0976 | 34137.40 | 5.9000 |
+| 576200 | 35124.50 | 6.0959 | 33995.80 | 5.9000 | 578700 | 35287.00 | 6.0976 | 34143.30 | 5.9000 |
+| 576300 | 35131.00 | 6.0960 | 34001.70 | 5.9000 | 578800 | 35293.50 | 6.0977 | 34149.20 | 5.9000 |
+
+237
+
+| 576400 | 35137.50 | 6.0960 | 34007.60 | 5.9000 | 578900 | 35300.00 | 6.0978 | 34155.10 | 5.9000 |
+|---|---|---|---|---|---|---|---|---|---|
+
+238
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 579000 | 35306.50 | 6.0978 | 34161.00 | 5.9000 | 581500 | 35469.00 | 6.0996 | 34308.50 | 5.9000 |
+| 579100 | 35313.00 | 6.0979 | 34166.90 | 5.9000 | 581600 | 35475.50 | 6.0996 | 34314.40 | 5.9000 |
+| 579200 | 35319.50 | 6.0980 | 34172.80 | 5.9000 | 581700 | 35482.00 | 6.0997 | 34320.30 | 5.9000 |
+| 579300 | 35326.00 | 6.0981 | 34178.70 | 5.9000 | 581800 | 35488.50 | 6.0998 | 34326.20 | 5.9000 |
+| 579400 | 35332.50 | 6.0981 | 34184.60 | 5.9000 | 581900 | 35495.00 | 6.0999 | 34332.10 | 5.9000 |
+| 579500 | 35339.00 | 6.0982 | 34190.50 | 5.9000 |
+| 579600 | 35345.50 | 6.0983 | 34196.40 | 5.9000 | 582000 | 35501.50 | 6.0999 | 34338.00 | 5.9000 |
+| 579700 | 35352.00 | 6.0983 | 34202.30 | 5.9000 | 582100 | 35508.00 | 6.1000 | 34343.90 | 5.9000 |
+| 579800 | 35358.50 | 6.0984 | 34208.20 | 5.9000 | 582200 | 35514.20 | 6.1000 | 34349.80 | 5.9000 |
+| 579900 | 35365.00 | 6.0985 | 34214.10 | 5.9000 | 582300 | 35520.30 | 6.1000 | 34355.70 | 5.9000 |
+| 582400 | 35526.40 | 6.1000 | 34361.60 | 5.9000 |
+| 580000 | 35371.50 | 6.0985 | 34220.00 | 5.9000 | 582500 | 35532.50 | 6.1000 | 34367.50 | 5.9000 |
+| 580100 | 35378.00 | 6.0986 | 34225.90 | 5.9000 | 582600 | 35538.60 | 6.1000 | 34373.40 | 5.9000 |
+| 580200 | 35384.50 | 6.0987 | 34231.80 | 5.9000 | 582700 | 35544.70 | 6.1000 | 34379.30 | 5.9000 |
+| 580300 | 35391.00 | 6.0987 | 34237.70 | 5.9000 | 582800 | 35550.80 | 6.1000 | 34385.20 | 5.9000 |
+| 580400 | 35397.50 | 6.0988 | 34243.60 | 5.9000 | 582900 | 35556.90 | 6.1000 | 34391.10 | 5.9000 |
+| 580500 | 35404.00 | 6.0989 | 34249.50 | 5.9000 |
+| 580600 | 35410.50 | 6.0990 | 34255.40 | 5.9000 | 583000 | 35563.00 | 6.1000 | 34397.00 | 5.9000 |
+| 580700 | 35417.00 | 6.0990 | 34261.30 | 5.9000 | 583100 | 35569.10 | 6.1000 | 34402.90 | 5.9000 |
+| 580800 | 35423.50 | 6.0991 | 34267.20 | 5.9000 | 583200 | 35575.20 | 6.1000 | 34408.80 | 5.9000 |
+| 580900 | 35430.00 | 6.0992 | 34273.10 | 5.9000 | 583300 | 35581.30 | 6.1000 | 34414.70 | 5.9000 |
+| 583400 | 35587.40 | 6.1000 | 34420.60 | 5.9000 |
+| 581000 | 35436.50 | 6.0992 | 34279.00 | 5.9000 | 583500 | 35593.50 | 6.1000 | 34426.50 | 5.9000 |
+| 581100 | 35443.00 | 6.0993 | 34284.90 | 5.9000 | 583600 | 35599.60 | 6.1000 | 34432.40 | 5.9000 |
+| 581200 | 35449.50 | 6.0994 | 34290.80 | 5.9000 | 583700 | 35605.70 | 6.1000 | 34438.30 | 5.9000 |
+| 581300 | 35456.00 | 6.0994 | 34296.70 | 5.9000 | 583800 | 35611.80 | 6.1000 | 34444.20 | 5.9000 |
+| 581400 | 35462.50 | 6.0995 | 34302.60 | 5.9000 | 583900 | 35617.90 | 6.1000 | 34450.10 | 5.9000 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 584000 | 35624.00 | 6.1000 | 34456.00 | 5.9000 | 586500 | 35776.50 | 6.1000 | 34603.50 | 5.9000 |
+| 584100 | 35630.10 | 6.1000 | 34461.90 | 5.9000 | 586600 | 35782.60 | 6.1000 | 34609.40 | 5.9000 |
+| 584200 | 35636.20 | 6.1000 | 34467.80 | 5.9000 | 586700 | 35788.70 | 6.1000 | 34615.30 | 5.9000 |
+| 584300 | 35642.30 | 6.1000 | 34473.70 | 5.9000 | 586800 | 35794.80 | 6.1000 | 34621.20 | 5.9000 |
+| 584400 | 35648.40 | 6.1000 | 34479.60 | 5.9000 | 586900 | 35800.90 | 6.1000 | 34627.10 | 5.9000 |
+| 584500 | 35654.50 | 6.1000 | 34485.50 | 5.9000 |
+| 584600 | 35660.60 | 6.1000 | 34491.40 | 5.9000 | 587000 | 35807.00 | 6.1000 | 34633.00 | 5.9000 |
+| 584700 | 35666.70 | 6.1000 | 34497.30 | 5.9000 | 587100 | 35813.10 | 6.1000 | 34638.90 | 5.9000 |
+| 584800 | 35672.80 | 6.1000 | 34503.20 | 5.9000 | 587200 | 35819.20 | 6.1000 | 34644.80 | 5.9000 |
+| 584900 | 35678.90 | 6.1000 | 34509.10 | 5.9000 | 587300 | 35825.30 | 6.1000 | 34650.70 | 5.9000 |
+| 587400 | 35831.40 | 6.1000 | 34656.60 | 5.9000 |
+| 585000 | 35685.00 | 6.1000 | 34515.00 | 5.9000 | 587500 | 35837.50 | 6.1000 | 34662.50 | 5.9000 |
+| 585100 | 35691.10 | 6.1000 | 34520.90 | 5.9000 | 587600 | 35843.60 | 6.1000 | 34668.40 | 5.9000 |
+| 585200 | 35697.20 | 6.1000 | 34526.80 | 5.9000 | 587700 | 35849.70 | 6.1000 | 34674.30 | 5.9000 |
+| 585300 | 35703.30 | 6.1000 | 34532.70 | 5.9000 | 587800 | 35855.80 | 6.1000 | 34680.20 | 5.9000 |
+| 585400 | 35709.40 | 6.1000 | 34538.60 | 5.9000 | 587900 | 35861.90 | 6.1000 | 34686.10 | 5.9000 |
+| 585500 | 35715.50 | 6.1000 | 34544.50 | 5.9000 |
+| 585600 | 35721.60 | 6.1000 | 34550.40 | 5.9000 | 588000 | 35868.00 | 6.1000 | 34692.00 | 5.9000 |
+| 585700 | 35727.70 | 6.1000 | 34556.30 | 5.9000 | 588100 | 35874.10 | 6.1000 | 34697.90 | 5.9000 |
+| 585800 | 35733.80 | 6.1000 | 34562.20 | 5.9000 | 588200 | 35880.20 | 6.1000 | 34703.80 | 5.9000 |
+| 585900 | 35739.90 | 6.1000 | 34568.10 | 5.9000 | 588300 | 35886.30 | 6.1000 | 34709.70 | 5.9000 |
+| 588400 | 35892.40 | 6.1000 | 34715.60 | 5.9000 |
+| 586000 | 35746.00 | 6.1000 | 34574.00 | 5.9000 | 588500 | 35898.50 | 6.1000 | 34721.50 | 5.9000 |
+| 586100 | 35752.10 | 6.1000 | 34579.90 | 5.9000 | 588600 | 35904.60 | 6.1000 | 34727.40 | 5.9000 |
+| 586200 | 35758.20 | 6.1000 | 34585.80 | 5.9000 | 588700 | 35910.70 | 6.1000 | 34733.30 | 5.9000 |
+| 586300 | 35764.30 | 6.1000 | 34591.70 | 5.9000 | 588800 | 35916.80 | 6.1000 | 34739.20 | 5.9000 |
+
+239
+
+| 586400 | 35770.40 | 6.1000 | 34597.60 | 5.9000 | 588900 | 35922.90 | 6.1000 | 34745.10 | 5.9000 |
+|---|---|---|---|---|---|---|---|---|---|
+
+240
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 589000 | 35929.00 | 6.1000 | 34751.00 | 5.9000 | 591500 | 36081.50 | 6.1000 | 34898.50 | 5.9000 |
+| 589100 | 35935.10 | 6.1000 | 34756.90 | 5.9000 | 591600 | 36087.60 | 6.1000 | 34904.40 | 5.9000 |
+| 589200 | 35941.20 | 6.1000 | 34762.80 | 5.9000 | 591700 | 36093.70 | 6.1000 | 34910.30 | 5.9000 |
+| 589300 | 35947.30 | 6.1000 | 34768.70 | 5.9000 | 591800 | 36099.80 | 6.1000 | 34916.20 | 5.9000 |
+| 589400 | 35953.40 | 6.1000 | 34774.60 | 5.9000 | 591900 | 36105.90 | 6.1000 | 34922.10 | 5.9000 |
+| 589500 | 35959.50 | 6.1000 | 34780.50 | 5.9000 |
+| 589600 | 35965.60 | 6.1000 | 34786.40 | 5.9000 | 592000 | 36112.00 | 6.1000 | 34928.00 | 5.9000 |
+| 589700 | 35971.70 | 6.1000 | 34792.30 | 5.9000 | 592100 | 36118.10 | 6.1000 | 34933.90 | 5.9000 |
+| 589800 | 35977.80 | 6.1000 | 34798.20 | 5.9000 | 592200 | 36124.20 | 6.1000 | 34939.80 | 5.9000 |
+| 589900 | 35983.90 | 6.1000 | 34804.10 | 5.9000 | 592300 | 36130.30 | 6.1000 | 34945.70 | 5.9000 |
+| 592400 | 36136.40 | 6.1000 | 34951.60 | 5.9000 |
+| 590000 | 35990.00 | 6.1000 | 34810.00 | 5.9000 | 592500 | 36142.50 | 6.1000 | 34957.50 | 5.9000 |
+| 590100 | 35996.10 | 6.1000 | 34815.90 | 5.9000 | 592600 | 36148.60 | 6.1000 | 34963.40 | 5.9000 |
+| 590200 | 36002.20 | 6.1000 | 34821.80 | 5.9000 | 592700 | 36154.70 | 6.1000 | 34969.30 | 5.9000 |
+| 590300 | 36008.30 | 6.1000 | 34827.70 | 5.9000 | 592800 | 36160.80 | 6.1000 | 34975.20 | 5.9000 |
+| 590400 | 36014.40 | 6.1000 | 34833.60 | 5.9000 | 592900 | 36166.90 | 6.1000 | 34981.10 | 5.9000 |
+| 590500 | 36020.50 | 6.1000 | 34839.50 | 5.9000 |
+| 590600 | 36026.60 | 6.1000 | 34845.40 | 5.9000 | 593000 | 36173.00 | 6.1000 | 34987.00 | 5.9000 |
+| 590700 | 36032.70 | 6.1000 | 34851.30 | 5.9000 | 593100 | 36179.10 | 6.1000 | 34992.90 | 5.9000 |
+| 590800 | 36038.80 | 6.1000 | 34857.20 | 5.9000 | 593200 | 36185.20 | 6.1000 | 34998.80 | 5.9000 |
+| 590900 | 36044.90 | 6.1000 | 34863.10 | 5.9000 | 593300 | 36191.30 | 6.1000 | 35004.70 | 5.9000 |
+| 593400 | 36197.40 | 6.1000 | 35010.60 | 5.9000 |
+| 591000 | 36051.00 | 6.1000 | 34869.00 | 5.9000 | 593500 | 36203.50 | 6.1000 | 35016.50 | 5.9000 |
+| 591100 | 36057.10 | 6.1000 | 34874.90 | 5.9000 | 593600 | 36209.60 | 6.1000 | 35022.40 | 5.9000 |
+| 591200 | 36063.20 | 6.1000 | 34880.80 | 5.9000 | 593700 | 36215.70 | 6.1000 | 35028.30 | 5.9000 |
+| 591300 | 36069.30 | 6.1000 | 34886.70 | 5.9000 | 593800 | 36221.80 | 6.1000 | 35034.20 | 5.9000 |
+| 591400 | 36075.40 | 6.1000 | 34892.60 | 5.9000 | 593900 | 36227.90 | 6.1000 | 35040.10 | 5.9000 |
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 594000 | 36234.00 | 6.1000 | 35046.00 | 5.9000 | 596500 | 36386.50 | 6.1000 | 35193.50 | 5.9000 |
+| 594100 | 36240.10 | 6.1000 | 35051.90 | 5.9000 | 596600 | 36392.60 | 6.1000 | 35199.40 | 5.9000 |
+| 594200 | 36246.20 | 6.1000 | 35057.80 | 5.9000 | 596700 | 36398.70 | 6.1000 | 35205.30 | 5.9000 |
+| 594300 | 36252.30 | 6.1000 | 35063.70 | 5.9000 | 596800 | 36404.80 | 6.1000 | 35211.20 | 5.9000 |
+| 594400 | 36258.40 | 6.1000 | 35069.60 | 5.9000 | 596900 | 36410.90 | 6.1000 | 35217.10 | 5.9000 |
+| 594500 | 36264.50 | 6.1000 | 35075.50 | 5.9000 |
+| 594600 | 36270.60 | 6.1000 | 35081.40 | 5.9000 | 597000 | 36417.00 | 6.1000 | 35223.00 | 5.9000 |
+| 594700 | 36276.70 | 6.1000 | 35087.30 | 5.9000 | 597100 | 36423.10 | 6.1000 | 35228.90 | 5.9000 |
+| 594800 | 36282.80 | 6.1000 | 35093.20 | 5.9000 | 597200 | 36429.20 | 6.1000 | 35234.80 | 5.9000 |
+| 594900 | 36288.90 | 6.1000 | 35099.10 | 5.9000 | 597300 | 36435.30 | 6.1000 | 35240.70 | 5.9000 |
+| 597400 | 36441.40 | 6.1000 | 35246.60 | 5.9000 |
+| 595000 | 36295.00 | 6.1000 | 35105.00 | 5.9000 | 597500 | 36447.50 | 6.1000 | 35252.50 | 5.9000 |
+| 595100 | 36301.10 | 6.1000 | 35110.90 | 5.9000 | 597600 | 36453.60 | 6.1000 | 35258.40 | 5.9000 |
+| 595200 | 36307.20 | 6.1000 | 35116.80 | 5.9000 | 597700 | 36459.70 | 6.1000 | 35264.30 | 5.9000 |
+| 595300 | 36313.30 | 6.1000 | 35122.70 | 5.9000 | 597800 | 36465.80 | 6.1000 | 35270.20 | 5.9000 |
+| 595400 | 36319.40 | 6.1000 | 35128.60 | 5.9000 | 597900 | 36471.90 | 6.1000 | 35276.10 | 5.9000 |
+| 595500 | 36325.50 | 6.1000 | 35134.50 | 5.9000 |
+| 595600 | 36331.60 | 6.1000 | 35140.40 | 5.9000 | 598000 | 36478.00 | 6.1000 | 35282.00 | 5.9000 |
+| 595700 | 36337.70 | 6.1000 | 35146.30 | 5.9000 | 598100 | 36484.10 | 6.1000 | 35287.90 | 5.9000 |
+| 595800 | 36343.80 | 6.1000 | 35152.20 | 5.9000 | 598200 | 36490.20 | 6.1000 | 35293.80 | 5.9000 |
+| 595900 | 36349.90 | 6.1000 | 35158.10 | 5.9000 | 598300 | 36496.30 | 6.1000 | 35299.70 | 5.9000 |
+| 598400 | 36502.40 | 6.1000 | 35305.60 | 5.9000 |
+| 596000 | 36356.00 | 6.1000 | 35164.00 | 5.9000 | 598500 | 36508.50 | 6.1000 | 35311.50 | 5.9000 |
+| 596100 | 36362.10 | 6.1000 | 35169.90 | 5.9000 | 598600 | 36514.60 | 6.1000 | 35317.40 | 5.9000 |
+| 596200 | 36368.20 | 6.1000 | 35175.80 | 5.9000 | 598700 | 36520.70 | 6.1000 | 35323.30 | 5.9000 |
+| 596300 | 36374.30 | 6.1000 | 35181.70 | 5.9000 | 598800 | 36526.80 | 6.1000 | 35329.20 | 5.9000 |
+
+241
+
+| 596400 | 36380.40 | 6.1000 | 35187.60 | 5.9000 | 598900 | 36532.90 | 6.1000 | 35335.10 | 5.9000 |
+|---|---|---|---|---|---|---|---|---|---|
+
+242
+
+| Steuerbares | Steuer je Einheit | Steuer je Einheit | Steuerbares | Steuer je Einheit | Steuer je Einheit |
+|---|---|---|---|---|---|
+| Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) | Einkommen | Alleinstehende (§ 57 Abs.1) | Familien (§ 57 Abs. 2) |
+| Fr. | Fr. | Prozent | Fr. | Prozent | Fr. | Fr. | Prozent | Fr. | Prozent |
+| 599000 | 36539.00 | 6.1000 | 35341.00 | 5.9000 |
+| 599100 | 36545.10 | 6.1000 | 35346.90 | 5.9000 |
+| 599200 | 36551.20 | 6.1000 | 35352.80 | 5.9000 |
+| 599300 | 36557.30 | 6.1000 | 35358.70 | 5.9000 |
+| 599400 | 36563.40 | 6.1000 | 35364.60 | 5.9000 |
+| 599500 | 36569.50 | 6.1000 | 35370.50 | 5.9000 |
+| 599600 | 36575.60 | 6.1000 | 35376.40 | 5.9000 |
+| 599700 | 36581.70 | 6.1000 | 35382.30 | 5.9000 |
+| 599800 | 36587.80 | 6.1000 | 35388.20 | 5.9000 |
+| 599900 | 36593.90 | 6.1000 | 35394.10 | 5.9000 |
+| 600000 | 36600.00 | 6.1000 | 35400.00 | 5.9000 |
 
 221
 
@@ -6983,11 +7803,15 @@ Finanzausgleich
 
 Strafprozessordnung, Änderung
 
-| 4. | Änderung | 11.9.06 | K 2006 2181 | G 2007 9 | §§ 49,215, Titel vor § 251, aufgehoben |
+| 4. | Änderung | 11.9.06 | K 2006 2181 | G 2007 9 | §§ 49, 215, Titel vor § 251, aufgehoben |
 |---|---|---|---|---|---|
 
-§§ 251, 252, 254, Titel vor § 257, § 257, Titel vor § 261, § 261, Titel vor § 262, § 262 §§ 2, 16, 19, 34, 40, 42, 52, geändert 57, 60, 61, 62, 65, 73, 81, 87, 92, 93, 101, 150, 165, Titel vor § 167, §§ 167, 191, 196, 201, 209, 222, 228, 237, 258
+§§ 251, 252, 254, Titel vor § 257, § 257, Titel vor § 261, § 261, Titel vor § 262, § 262 §§ 2, 16, 19, 34, 40, 42, 52, geändert 57, 60–62, 65, 73, 81, 87, 92, 93, 101, 150, 165, Titel vor § 167, §§ 167, 191, 196, 201, 209, 222, 228, 237, 258
 
 ### § 59a <a id="art-59a"></a>
 
 eingefügt
+
+| 5. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 7, 125, 160 | geändert |
+|---|---|---|---|---|---|---|
+| 6. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | §§ 232, 244 | geändert |
