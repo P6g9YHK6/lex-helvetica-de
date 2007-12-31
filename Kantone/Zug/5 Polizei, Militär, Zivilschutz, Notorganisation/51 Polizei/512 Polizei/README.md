@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [512.1](512.1%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2005-01-01 | 2005-01-01 |
 | [512.14](512.14%20Verordnung%20%C3%BCber%20die%20Ausr%C3%BCstung%20der%20Polizei.md) | Verordnung über die Ausrüstung der Polizei |  | 2008-01-01 | 2008-01-01 ([ZG 29/104](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/346/pdf_file)) |
+| [512.22](512.22%20Verordnung%20%C3%BCber%20die%20Festlegung%20des%20Wohnsitzrayons%20f%C3%BCr%20Mitarbeitende%20der%20Polizei%20%28Rayon-Verordnung%29.md) | Verordnung über die Festlegung des Wohnsitzrayons für Mitarbeitende der Polizei | Rayon-Verordnung | 2008-01-01 | 2008-01-01 ([ZG 29/118](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/360/pdf_file)) |
 | [512.25](512.25%20Verordnung%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Verordnung zum Konkordat vom 15. November 2007 über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2007-07-01 | 2007-07-01 |
 | [512.26](512.26%20Verordnung%20%C3%BCber%20den%20Kostenersatz%20f%C3%BCr%20polizeiliche%20Leistungen.md) | Verordnung über den Kostenersatz für polizeiliche Leistungen |  | 2008-01-01 | 2008-01-01 ([ZG 29/105](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/347/pdf_file)) |
 | [512.3](512.3%20Dienstreglement%20f%C3%BCr%20die%20Zuger%20Polizei.md) | Dienstreglement für die Zuger Polizei |  | 2003-09-01 | 2003-09-01 |
