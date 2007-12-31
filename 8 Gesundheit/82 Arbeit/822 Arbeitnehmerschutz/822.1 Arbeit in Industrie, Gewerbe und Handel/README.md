@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [822.113](822.113%20Verordnung%203%20zum%20Arbeitsgesetz%20%28ArGV%203%29%20%28Gesundheitsschutz%29.md) | Verordnung 3 vom 18. August 1993 zum Arbeitsgesetz (ArGV 3) (Gesundheitsschutz) | ArGV 3 | 1993-10-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [822.114](822.114%20Verordnung%204%20zum%20Arbeitsgesetz%20%28ArGV%204%29%20%28Industrielle%20Betriebe%2C%20Plangenehmigung%E2%80%A6.md) | Verordnung 4 vom 18. August 1993 zum Arbeitsgesetz (ArGV 4) (Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung) | ArGV 4 | 1993-10-01 | 2006-11-01 ([AS 2006 4183](https://fedlex.data.admin.ch/eli/oc/2006/622)) |
 | [822.115](822.115%20Verordnung%205%20zum%20Arbeitsgesetz%20%28Jugendarbeitsschutzverordnung%2C%20ArGV%205%29.md) | Verordnung 5 vom 28. September 2007 zum Arbeitsgesetz (Jugendarbeitsschutzverordnung, ArGV 5) | ArGV 5 | 2008-01-01 | 2008-01-01 ([AS 2007 4959](https://fedlex.data.admin.ch/eli/oc/2007/692)) |
+| [822.115.4](822.115.4%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Ausnahmen%20vom%20Verbot%20von%20Nacht-%20und%20Sonntagsarbeit%20w%C3%A4hrend%E2%80%A6%20%282007%29.md) | Verordnung des EVD vom 4. Dezember 2007 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung |  | 2008-01-01 | 2008-01-01 ([AS 2007 6833](https://fedlex.data.admin.ch/eli/oc/2007/880)) |
 | [822.116](822.116%20Verordnung%20%C3%BCber%20die%20Eignung%20der%20Spezialistinnen%20und%20Spezialisten%20der%20Arbeitssicherheit.md) | Verordnung vom 25. November 1996 über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit |  | 1997-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [822.117](822.117%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Erteilung%20von%20Arbeitszeitbewilligungen%20gem%C3%A4ss%E2%80%A6%20%28GebV-ArG%29.md) | Verordnung vom 16. Juni 2006 über die Gebühren für die Erteilung von Arbeitszeitbewilligungen gemäss Arbeitsgesetz (GebV-ArG) | GebV-ArG | 2006-08-01 | 2006-08-01 ([AS 2006 2683](https://fedlex.data.admin.ch/eli/oc/2006/412)) |
 | [822.14](822.14%20Bundesgesetz%20%C3%BCber%20die%20Information%20und%20Mitsprache%20der%20Arbeitnehmerinnen%E2%80%A6%20%28Mitwirkungsgesetz%29.md) | Bundesgesetz vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) |  | 1994-05-01 | 2004-04-01 ([AS 2004 1677](https://fedlex.data.admin.ch/eli/oc/2004/207)) |
