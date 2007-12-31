@@ -4,7 +4,7 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2003-08-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
@@ -19,9 +19,9 @@ Vom 5. Juni 2003
 
 GS 34.1130
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Kantonsverfassung vom 17. Mai 1984[^preamble-1], beschliesst:
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Kantons-
 
-[^preamble-1]: GS 29.276, SGS 100
+<sup>1</sup> verfassung vom 17. Mai 1984 , beschliesst:
 
 ## A. Allgemeine Bestimmungen
 
@@ -41,7 +41,13 @@ Dieses Gesetz regelt den Finanzausgleich für die Gemeinden sowie die Beiträge 
 
 ### § 3 Elemente <a id="art-3"></a>
 
-Der Finanzausgleich besteht aus den Elementen: a. ungebundene Beiträge an die Einwohnergemeinden, b. ausserordentliche Beiträge an die Einwohner-, Bürger- und Burgergemeinden, c. zweckgebundene Beiträge an die Einwohnergemeinden. 2
+Der Finanzausgleich besteht aus den Elementen:
+
+a. ungebundene Beiträge an die Einwohnergemeinden,
+
+b. ausserordentliche Beiträge an die Einwohner-, Bürger- und Burgergemeinden,
+
+c. zweckgebundene Beiträge an die Einwohnergemeinden. 2
 
 ### § 4 Ungebundene Beiträge <a id="art-4"></a>
 
@@ -55,7 +61,11 @@ Der Finanzausgleich besteht aus den Elementen: a. ungebundene Beiträge an die E
 
 <sup>1</sup> Der Regierungsrat kann in Ausnahmefällen Einwohner-, Bürger- und Burgergemeinden ausserordentliche Beiträge als Restfinanzierung an einzelne ihrer Aufgaben leisten, wenn die Aufgaben sonst nicht erfüllt werden können oder wenn unzumutbare Belastungen entstehen.
 
-<sup>2</sup> Voraussetzungen für die Ausrichtung von ausserordentlichen Beiträgen sind: a. eine angemessene Ausschöpfung der Eigenfinanzierungsmöglichkeiten, b. ein gemäss der Gemeindefinanzverordnung geführtes Rechnungswesen.
+<sup>2</sup> Voraussetzungen für die Ausrichtung von ausserordentlichen Beiträgen sind:
+
+a. eine angemessene Ausschöpfung der Eigenfinanzierungsmöglichkeiten,
+
+b. ein gemäss der Gemeindefinanzverordnung geführtes Rechnungswesen.
 
 <sup>3</sup> Für die ausserordentlichen Beiträge besteht ein Fonds (Ausgleichsfonds).
 
@@ -69,11 +79,13 @@ Der Finanzausgleich besteht aus den Elementen: a. ungebundene Beiträge an die E
 
 ### § 7 Zweckgebundene Beiträge <a id="art-7"></a>
 
-<sup>1</sup> Der Kanton leistet den Einwohnergemeinden, die ungebundene Beiträge erhalten, zweckgebundene Beiträge an die Personalkosten der Lehrerinnen und Lehrer der Kindergärten und der Primarschulen, an die Personalkosten der Schulleitungen sowie an die von ihm anerkannten Kosten für das Schulsekretariat. 3
+<sup>1</sup> Der Kanton leistet den Einwohnergemeinden, die ungebundene Beiträge erhalten, zweckgebundene Beiträge an die Personalkosten der Lehrerinnen und Lehrer der Kindergärten und der Primarschulen, an die Personalkosten der Schulleitungen sowie an die von ihm anerkannten Kosten für das Schulsekretariat.
 
 <sup>2</sup> Der Beitragssatz basiert auf der Steuerkraft und ist mit einem Kinderindex modifiziert. Er beträgt höchstens 75% der anrechenbaren Kosten.
 
-<sup>3</sup> Der Regierungsrat regelt die Beitragssatzberechnung bei gemeinsam geführten Schulen sowie die weiteren Einzelheiten.
+Der Regierungsrat regelt die Beitragssatzberechnung bei gemeinsam geführten 3
+
+Schulen sowie die weiteren Einzelheiten.
 
 ## C. Beiträge der Einwohnergemeinden
 
@@ -84,6 +96,14 @@ Der Finanzausgleich besteht aus den Elementen: a. ungebundene Beiträge an die E
 <sup>2</sup> Die Beiträge basieren auf der Finanzausstattung.
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+
+### § 8a[^art_8a-1] Zusätzlicher Beitrag im Jahr 2008 <a id="art-8a"></a>
+
+<sup>1</sup> Im Jahr 2008 leisten die Einwohnergemeinden an den Kanton einen Beitrag von 1 Mio Fr. an dessen Kosten für Lohnnachzahlungen an die Lehrpersonen Textiles Werken und Hauswirtschaft.
+
+<sup>2</sup> Der Beitrag basiert auf der Finanzausstattung.
+
+[^art_8a-1]: Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Januar 2008.
 
 ## D. Gesetzesevaluation
 
@@ -103,7 +123,9 @@ Das Gesetz vom 23. Juni 1982[^art_10-1] über die Aufgaben- und Lastenverteilung
 
 ### § 11 Änderung des Steuer- und Finanzgesetzes <a id="art-11"></a>
 
-Das Gesetz vom 7. Februar 1974[^art_11-1] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_11-2] 4
+Das Gesetz vom 7. Februar 1974[^art_11-1] über die Staats- und Gemeindesteuern und 4
+
+den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_11-2]
 
 [^art_11-1]: GS 25.427, SGS 331
 [^art_11-2]: GS 34.1132
@@ -152,11 +174,16 @@ Das Gesetz vom 21. Juni 2001[^art_17-1] über die Sozial-, die Jugend- und die B
 
 ### § 18 Änderung des Bildungsgesetzes <a id="art-18"></a>
 
-Das Bildungsgesetz vom 6. Juni 2002[^art_18-1] wird wie folgt geändert: ...[^art_18-2] 5
+Das Bildungsgesetz vom 6. Juni 2002 wird wie folgt geändert: ...[^art_18-1]
 
-[^art_18-1]: GS 34.637, SGS 640
-[^art_18-2]: GS 34.1134
+<sup>14</sup> 5
+
+[^art_18-1]: GS 34.1134
 
 ### § 19 <a id="art-19"></a>
 
 Dieses Gesetz tritt am 1. August 2003 in Kraft.
+
+<sup>1</sup> GS 29.276, SGS 100
+
+<sup>14</sup> GS 34.637, SGS 640
