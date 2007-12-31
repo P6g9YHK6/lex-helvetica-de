@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [182.32](182.32%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Beh%C3%B6rden%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft.md) | Verordnung über die Entschädigung der Behörden der römisch-katholischen Körperschaft |  | 2002-01-01 | 2002-01-01 |
 | [182.33](182.33%20Verordnung%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6.md) | Verordnung der römisch-katholischen Körperschaft des Kantons Zürich über die Beiträge an die Finanzierung regionaler Jugendseelsorger |  | 1987-06-12 | 1987-06-12 |
 | [182.34](182.34%20Verordnung%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%20%C3%BCber%20die%20Finanzierung%E2%80%A6.md) | Verordnung der römisch-katholischen Körperschaft des Kantons Zürich über die Finanzierung der Migrantenseelsorge |  | 2006-01-01 | 2006-01-01 |
+| [182.41](182.41%20Anstellungsordnung%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich.md) | Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich |  | 2008-01-01 | 2008-01-01 |
 | [182.5](182.5%20Gesch%C3%A4ftsordnung%20der%20Synode%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich.md) | Geschäftsordnung der Synode der römisch-katholischen Körperschaft des Kantons Zürich |  | 2006-01-01 | 2006-01-01 |
