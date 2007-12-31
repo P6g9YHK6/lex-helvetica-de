@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [431.841](431.841%20Verordnung%20%C3%BCber%20das%20eidgen%C3%B6ssische%20Geb%C3%A4ude-%20und%20Wohnungsregister%20%28GWR-VO%29%20%282000%29.md) | Verordnung vom 31. Mai 2000 über das eidgenössische Gebäude- und Wohnungsregister | GWR-VO | 2000-07-01 | 2007-08-01 ([AS 2007 3399](https://fedlex.data.admin.ch/eli/oc/2007/413)) |
+| [431.841](431.841%20Verordnung%20%C3%BCber%20das%20eidgen%C3%B6ssische%20Geb%C3%A4ude-%20und%20Wohnungsregister%20%28GWR-VO%29%20%282000%29.md) | Verordnung vom 31. Mai 2000 über das eidgenössische Gebäude- und Wohnungsregister | GWR-VO | 2000-07-01 | 2008-01-01 ([AS 2007 6719](https://fedlex.data.admin.ch/eli/oc/2007/868)) |
