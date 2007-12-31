@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [512.1](512.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 2005-01-01 | 2005-01-01 |
+| [512.14](512.14%20Verordnung%20%C3%BCber%20die%20Ausr%C3%BCstung%20der%20Polizei.md) | Verordnung über die Ausrüstung der Polizei |  | 2008-01-01 | 2008-01-01 ([ZG 29/104](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/346/pdf_file)) |
 | [512.25](512.25%20Verordnung%20zur%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%E2%80%A6.md) | Verordnung zur Ausführung des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) (Massnahmen gegen Gewalt bei Sportveranstaltungen) |  | 2007-07-01 | 2007-07-01 |
 | [512.3](512.3%20Dienstreglement%20f%C3%BCr%20die%20Zuger%20Polizei.md) | Dienstreglement für die Zuger Polizei |  | 2003-09-01 | 2003-09-01 |
 | [512.32](512.32%20Vereinbarung%20der%20KKJPD%20und%20des%20EJPD%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20begleiteten%E2%80%A6%20%28Aufgebotsvereinbarung%29.md) | Vereinbarung der KKJPD und des EJPD über die Durchführung von begleiteten Rückführungen auf dem Luftweg | Aufgebotsvereinbarung | 2003-07-01 | 2003-07-01 |
