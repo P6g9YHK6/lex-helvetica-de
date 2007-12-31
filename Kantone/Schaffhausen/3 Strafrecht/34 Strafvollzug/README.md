@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [341.101](341.101%20Justizvollzugsverordnung%20%28JVV%29.md) | Justizvollzugsverordnung | JVV | 2007-01-01 | 2007-01-01 |
-| [341.202](341.202%20Hausordnung%20f%C3%BCr%20das%20kantonale%20Gef%C3%A4ngnis.md) | Hausordnung für das kantonale Gefängnis |  | 2001-06-01 | 2001-06-01 |
+| [341.202](341.202%20Hausordnung%20f%C3%BCr%20das%20kantonale%20Gef%C3%A4ngnis.md) | Hausordnung für das kantonale Gefängnis |  | 2001-06-01 | 2008-01-01 |
 | [343.110](343.110%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen |  | 1989-01-01 | 2007-01-01 |
 | [343.120](343.120%20Beschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%E2%80%A6.md) | Beschluss über den Beitritt zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen |  | 1975-11-17 | 2007-01-01 |
 | [343.130](343.130%20Vereinbarung%20%C3%BCber%20das%20Rehabilitationszentrum%20f%C3%BCr%20Drogenabh%C3%A4ngige%20Lutzenberg%20%28Drogenheim%29.md) | Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim) |  | 1982-07-01 | 1982-07-01 |

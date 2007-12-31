@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-01-01 | 2007-08-01 |
+| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-01-01 | 2008-01-01 |
 | [410.101](410.101%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20Inkraftsetzung%20und%20Promulgation%20des%20Schulgesetzes.md) | Beschluss des Regierungsrates betreffend die Inkraftsetzung und Promulgation des Schulgesetzes vom 27. April 1981 |  | 1982-04-19 | 1982-04-19 |
-| [410.110](410.110%20Schuldekret.md) | Schuldekret |  | 2005-01-01 | 2007-08-01 |
+| [410.110](410.110%20Schuldekret.md) | Schuldekret |  | 2005-01-01 | 2008-01-01 |
 | [410.111](410.111%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20Inkraftsetzung%20und%20Promulgation%20des%20Schuldekretes.md) | Beschluss des Regierungsrates betreffend die Inkraftsetzung und Promulgation des Schuldekretes vom 27. April 1981 |  | 1982-04-19 | 1983-01-01 |
 | [410.114](410.114%20Verf%C3%BCgung%20%C3%BCber%20die%20Festlegung%20der%20Schulferien.md) | Verfügung über die Festlegung der Schulferien |  | 1999-02-01 | 1999-02-01 |
