@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [723.110](723.110%20Dekret%20%C3%BCber%20die%20Grundbuchvermessung.md) | Dekret über die Grundbuchvermessung |  | 2004-01-01 | 2007-06-25 |
+| [723.110](723.110%20Dekret%20%C3%BCber%20die%20Grundbuchvermessung.md) | Dekret über die Grundbuchvermessung |  | 2004-01-01 | 2008-01-01 |
 | [723.111](723.111%20Vollziehungsverordnung%20zur%20Grossratsverordnung%20%C3%BCber%20die%20Grundbuchvermessung.md) | Vollziehungsverordnung zur Grossratsverordnung über die Grundbuchvermessung |  | 2005-09-01 | 2005-09-01 |
 | [723.112](723.112%20Regulativ%20zur%20Vollziehungsverordnung%20%C3%BCber%20die%20Grundbuchvermessung.md) | Regulativ zur Vollziehungsverordnung über die Grundbuchvermessung |  | 2005-09-01 | 2005-09-01 |
 | [723.113](723.113%20Regulativ%20%C3%BCber%20die%20G%C3%BCterregulierungen%20und%20Vermessungen.md) | Regulativ über die Güterregulierungen und Vermessungen |  | 2006-01-01 | 2007-01-01 |
