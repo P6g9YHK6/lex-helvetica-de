@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [773.11](773.11%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte.md) | Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte |  | 1918-01-01 | 2005-04-01 ([FR 2005_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1981/pdf_file)) |
+| [773.11](773.11%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte.md) | Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte |  | 1918-01-01 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
