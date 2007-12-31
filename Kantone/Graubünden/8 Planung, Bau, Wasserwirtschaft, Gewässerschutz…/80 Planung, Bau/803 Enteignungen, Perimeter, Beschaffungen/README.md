@@ -11,7 +11,7 @@
 | [803.100](803.100%20Enteignungsgesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Enteignungsgesetz des Kantons Graubünden |  | 2005-11-01 | 2008-01-01 |
 | [803.110](803.110%20Enteignungsverordnung%20des%20Kantons%20Graub%C3%BCnden%20%28EntV%29.md) | Enteignungsverordnung des Kantons Graubünden | EntV | 2000-03-28 | 2007-01-01 |
 | [803.200](803.200%20Perimetergesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Perimetergesetz des Kantons Graubünden |  | 2005-11-01 | 2007-01-01 |
-| [803.210](803.210%20Richtlinien%20f%C3%BCr%20die%20von%20der%20Regierung%20gew%C3%A4hlten%20Perimeterkommissionen.md) | Richtlinien für die von der Regierung gewählten Perimeterkommissionen |  | 1981-01-01 | 2007-01-01 |
+| [803.210](803.210%20Richtlinien%20f%C3%BCr%20die%20von%20der%20Regierung%20gew%C3%A4hlten%20Perimeterkommissionen.md) | Richtlinien für die von der Regierung gewählten Perimeterkommissionen |  | 1981-01-01 | 2008-01-01 |
 | [803.300](803.300%20Submissionsgesetz%20%28SubG%29.md) | Submissionsgesetz | SubG | 2004-07-01 | 2007-04-01 |
 | [803.310](803.310%20Submissionsverordnung%20%28SubV%29.md) | Submissionsverordnung | SubV | 2004-07-01 | 2004-07-01 |
 | [803.400](803.400%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 |  | 2004-07-01 | 2004-07-01 |
