@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [661.101](661.101%20Verordnung%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung über die Wehrpflichtersatzabgabe |  | 2000-01-01 | 2000-01-01 |
+| [661.101](661.101%20Verordnung%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung über die Wehrpflichtersatzabgabe |  | 2000-01-01 | 2008-01-01 |
