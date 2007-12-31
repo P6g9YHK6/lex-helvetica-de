@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -14,15 +14,13 @@
 | [217.27](217.27%20Kantonsratsbeschluss%20%C3%BCber%20Sanierung%20und%20Erweiterung%20der%20Universit%C3%A4t%20St.Gallen.md) | Kantonsratsbeschluss über Sanierung und Erweiterung der Universität St.Gallen |  | 2005-06-06 | 2005-06-06 |
 | [217.28](217.28%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erweiterung%20des%20Weiterbildungszentrums%20Holzweid%20der%20Universit%C3%A4t%E2%80%A6.md) | Kantonsratsbeschluss über die Erweiterung des Weiterbildungszentrums Holzweid der Universität St.Gallen |  | 2004-06-29 | 2004-06-29 |
 | [217.29](217.29%20Grossratsbeschluss%20%C3%BCber%20den%20Erg%C3%A4nzungsbau%20der%20Hochschule%20St.Gallen%20f%C3%BCr%20Wirtschafts%E2%80%A6.md) | Grossratsbeschluss über den Ergänzungsbau der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1985-09-23 | 1985-09-23 |
-| [217.31](217.31%20Gehaltsordnung%20f%C3%BCr%20den%20Lehrk%C3%B6rper%20und%20das%20Verwaltungspersonal%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Gehaltsordnung für den Lehrkörper und das Verwaltungspersonal der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1998-01-01 | 1998-01-01 |
+| [217.31](217.31%20Gehaltsordnung%20f%C3%BCr%20den%20Lehrk%C3%B6rper%20und%20das%20Verwaltungspersonal%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Gehaltsordnung für den Lehrkörper und das Verwaltungspersonal der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1998-01-01 | 2008-01-01 |
 | [217.311](217.311%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1984-01-01 | 1984-01-01 |
 | [217.312](217.312%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen |  | 1989-01-01 | 1989-01-01 |
 | [217.313](217.313%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen |  | 1993-01-01 | 1993-01-01 |
 | [217.43](217.43%20Geb%C3%BChrenordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28GebR%29.md) | Gebührenordnung der Universität St.Gallen | GebR | 2003-07-01 | 2006-05-03 |
 | [217.51](217.51%20Reglement%20f%C3%BCr%20die%20Forschungskommission%20an%20der%20Hochschule%20St.Gallen.md) | Reglement für die Forschungskommission an der Hochschule St.Gallen |  | 1977-03-01 | 1977-03-01 |
-| [217.52](217.52%20Reglement%20der%20Forschungskommission%20f%C3%BCr%20den%20Schweizerischen%20Nationalfonds%20zur%20F%C3%B6rderung%E2%80%A6.md) | Reglement der Forschungskommission für den Schweizerischen Nationalfonds zur Förderung der wissenschaftlichen Forschung an der Hochschule St.Gallen |  | 1977-09-24 | 1977-09-24 |
 | [217.54](217.54%20Satzung%20f%C3%BCr%20die%20Nachdiplomstudieng%C3%A4nge%20Executive%20MBA%20HSG.md) | Satzung für die Nachdiplomstudiengänge Executive MBA HSG |  | 2003-07-05 | 2003-07-05 |
-| [217.55](217.55%20Satzung%20f%C3%BCr%20das%20Intensivstudium%20f%C3%BCr%20F%C3%BChrungskr%C3%A4fte%20in%20Klein-%20und%20Mittelunternehmen%20an%20der%20Hochschule%E2%80%A6.md) | Satzung für das Intensivstudium für Führungskräfte in Klein- und Mittelunternehmen an der Hochschule St.Gallen |  | 1995-10-01 | 1995-10-01 |
 | [217.637](217.637%20Satzung%20f%C3%BCr%20ein%20Aufbaustudium%20in%20Finanzmarkttheorie.md) | Satzung für ein Aufbaustudium in Finanzmarkttheorie |  | 1996-01-01 | 1996-01-01 |
 | [217.638](217.638%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20im%20Europ%C3%A4ischen%20und%20Internationalen%20Wirtschaftsrecht.md) | Satzung für das Nachdiplomstudium im Europäischen und Internationalen Wirtschaftsrecht |  | 2001-01-01 | 2001-01-01 |
 | [217.641](217.641%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20in%20International%20Retail%20Management%20der%20Universit%C3%A4t%20St.Gallen%E2%80%A6.md) | Satzung für das Nachdiplomstudium in International Retail Management der Universität St.Gallen und der University of Florida |  | 2002-05-01 | 2002-05-01 |
