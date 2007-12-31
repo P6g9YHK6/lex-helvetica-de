@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2007-07-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -245,7 +245,7 @@ source_format: "pdf"
 
 ### 1 Der Gemeinderat ermöglicht den Stimmberechtigten, bei der politischen Führung der Gemeinde in der von der Rechtsordnung vorgeschriebenen Form mitzuwirken.
 
-### 2 Der Gemeinderat entwickelt die politische Planung und bereitet die Wahlen und Sachgeschäfte zuhanden der Stimmberechtigten vor, informiert diese periodisch in angemessener Weise über seine Tätigkeit und schlägt die erforderlichen Steuerungsmassnahmen vor.
+### 2 Der Gemeinderat entwickelt die politische Planung und ist verantwortlich für die Vorbereitung der Wahlen und Sachgeschäfte der Stimmberechtigten, informiert diese periodisch in angemessener Weise über seine Tätigkeit und schlägt die erforderlichen Steuerungsmassnahmen vor. 3a 
 
 #### § 18 Gesamtverantwortung für die Gemeindeverwaltung <a id="art-18"></a>
 
@@ -273,11 +273,11 @@ source_format: "pdf"
 
 ## § 22 Wahl <a id="art-22"></a>
 
-### 1 Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre und im gleichen Jahr wie den Gemeinderat. Die neu gewählte Schulpflege tritt ihr Amt am 1. August nach der Wahl an.
+### 1 Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes alle vier
 
-### 2 Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen
+## Jahre und im gleichen Jahr wie den Gemeinderat. Die neu gewählte Schulpflege tritt ihr Amt am 1. August nach der Wahl an.
 
-## an.
+### 2 Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen an.
 
 ### 3 Die Stimmberechtigten können die Wahl der Schulpflege in der Gemeindeordnung dem Gemeinderat übertragen.
 
@@ -311,9 +311,7 @@ source_format: "pdf"
 
 ### 1 Das Rechnungsprüfungsorgan kann zur Erfüllung seiner Aufgaben Einsicht in Akten der Gemeinde nehmen.
 
-### 2 Die Gemeindeorgane sind verpflichtet, dem Rechnungsprüfungsorgan zur Erfüllung seiner Aufgaben
-
-## Auskunft zu geben.
+### 2 Die Gemeindeorgane sind verpflichtet, dem Rechnungsprüfungsorgan zur Erfüllung seiner Aufgaben Auskunft zu geben.
 
 ## b. Controlling-Kommission
 
@@ -371,9 +369,11 @@ source_format: "pdf"
 
 ### 1 Jede Gemeinde ist verpflichtet, ein Archiv mit den archivwürdigen Unterlagen der Gemeinde zu führen.
 
-### 2 Die Archivierung soll mit der dauernden Aufbewahrung und der Aufbereitung von Unterlagen einen Beitrag leisten zur Rechtssicherheit, zu einer kontinuierlichen und rationellen Verwaltungsführung, zur Schaffung von Transparenz und Nachvollziehbarkeit staatlichen Handelns sowie zur Bereitstellung von Grundlagen für die Forschung.
+### 2 Die Archivierung soll mit der dauernden Aufbewahrung und der Aufbereitung von Unterlagen einen
 
-#### § 33 Sicherung und Benutzung des Archivguts <a id="art-33"></a>
+## Beitrag leisten zur Rechtssicherheit, zu einer kontinuierlichen und rationellen Verwaltungsführung, zur Schaffung von Transparenz und Nachvollziehbarkeit staatlichen Handelns sowie zur Bereitstellung von Grundlagen für die Forschung.
+
+### § 33 Sicherung und Benutzung des Archivguts <a id="art-33"></a>
 
 ## Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003 6 .
 
@@ -477,7 +477,9 @@ source_format: "pdf"
 
 #### § 43 Vorgehen in Gemeinden mit Gemeindeparlament <a id="art-43"></a>
 
-## In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976 8 .
+## In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen
+
+## (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976 8 .
 
 ## IV. Übertragung von Aufgaben, Zusammenarbeit
 
@@ -507,7 +509,9 @@ source_format: "pdf"
 
 ## a. Rechtssätze,
 
-## b. die Übertragung von hoheitlichen Befugnissen, insbesondere die Befugnisse zur Rechtsetzung oder zum Erlass von Entscheiden im Sinn des Gesetzes über die Verwaltungsrechtspflege.
+## b. die Übertragung von hoheitlichen Befugnissen, insbesondere die Befugnisse zur Rechtsetzung oder zum
+
+## Erlass von Entscheiden im Sinn des Gesetzes über die Verwaltungsrechtspflege.
 
 ### § 47 Öffentlich-rechtliche Verträge <a id="art-47"></a>
 
@@ -705,9 +709,7 @@ source_format: "pdf"
 
 ### 1 Bei Veränderungen im Gemeindegebiet sind die Ausgestaltung und die Nebenfolgen in einem öffentlichrechtlichen Vertrag zu regeln. Dieser bedarf der Genehmigung der Stimmberechtigten.
 
-### 2 Der Beschluss über die Veränderung im Gemeindegebiet unterliegt der Genehmigung des Regierungsrates.
-
-## Der Regierungsrat genehmigt den Beschluss, sofern keine überwiegenden öffentlichen Interessen des Kantons oder der Nachbargemeinden entgegenstehen.
+### 2 Der Beschluss über die Veränderung im Gemeindegebiet unterliegt der Genehmigung des Regierungsrates. Der Regierungsrat genehmigt den Beschluss, sofern keine überwiegenden öffentlichen Interessen des Kantons oder der Nachbargemeinden entgegenstehen.
 
 ## VI. Finanzhaushalt
 
@@ -723,9 +725,11 @@ source_format: "pdf"
 
 ### 4 Den Erfordernissen einer konjunktur- und wachstumsgerechten Finanzpolitik ist nach Möglichkeit Rechnung zu tragen.
 
-### 5 Gemeinden, welche die Grundsätze der WOV für die ganze Verwaltung oder Teile davon anwenden, beachten für jene Teile, die sie nach WOV führen, den Grundsatz der Wirksamkeit. Sie können vom Bruttoprinzip und vom Grundsatz der Spezifikation abweichen.
+### 5 Gemeinden, welche die Grundsätze der WOV für die ganze Verwaltung oder Teile davon anwenden, beachten für jene Teile, die sie nach WOV führen, den Grundsatz der Wirksamkeit. Sie können vom
 
-#### § 70 Verbände, Anstalten und Körperschaften <a id="art-70"></a>
+## Bruttoprinzip und vom Grundsatz der Spezifikation abweichen.
+
+### § 70 Verbände, Anstalten und Körperschaften <a id="art-70"></a>
 
 ### 1 Die Bestimmungen über den Finanzhaushalt gelten sinngemäss auch für die Gemeinde- und die Zweckverbände sowie für die öffentlich-rechtlichen Anstalten und Körperschaften der Gemeinden.
 
@@ -813,9 +817,7 @@ source_format: "pdf"
 
 ### 1 Der Voranschlag der Laufenden Rechnung ist so zu gestalten, dass sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben.
 
-### 2 Der Voranschlag der Investitionsrechnung ist so festzusetzen, dass sich aus den Folgekosten der Investition,
-
-## deren Verzinsung und deren Abschreibung für die Laufende Rechnung eine tragbare Belastung ergibt.
+### 2 Der Voranschlag der Investitionsrechnung ist so festzusetzen, dass sich aus den Folgekosten der Investition, deren Verzinsung und deren Abschreibung für die Laufende Rechnung eine tragbare Belastung ergibt.
 
 ## d. Kredite
 
@@ -937,7 +939,9 @@ Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgabe
 
 #### § 89 Rechnungsüberschüsse <a id="art-89"></a>
 
-### 1 Aufwandüberschüsse sind dem Eigenkapital zu belasten. Ist kein solches vorhanden, sind sie als Bilanzfehlbetrag zu aktivieren.
+### 1 Aufwandüberschüsse sind dem Eigenkapital zu belasten. Ist kein solches vorhanden, sind sie als
+
+## Bilanzfehlbetrag zu aktivieren.
 
 ### 2 Ertragsüberschüsse sind zur Abtragung des Bilanzfehlbetrags zu verwenden. Ist kein solcher vorhanden, ist Verwaltungsvermögen zusätzlich abzuschreiben, frei verfügbares Eigenkapital zu bilden oder es sind Vorfinanzierungen zu tätigen.
 
@@ -957,9 +961,9 @@ Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgabe
 
 #### § 92 Gemeindefinanzstatistik <a id="art-92"></a>
 
-### 1 Die Dienststelle Statistik 10a berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
+### 1 Die Lustat Statistik Luzern 10a berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
 
-### 2 Die Gemeinden sind verpflichtet, der Dienststelle Statistik 10a die dafür notwendigen Daten zu übermitteln.
+### 2 Die Gemeinden sind verpflichtet, der Lustat Statistik Luzern 10a die dafür notwendigen Daten zu übermitteln.
 
 ### 3. Verfahren
 
@@ -1029,7 +1033,7 @@ Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgabe
 
 #### § 101 Dokumentationspflicht <a id="art-101"></a>
 
-## Der Gemeinderat reicht dem Regierungsstatthalter oder der Regierungsstatthalterin folgende Unterlagen ein:
+## Die Gemeinde reicht dem Regierungsstatthalter oder der Regierungsstatthalterin folgende Unterlagen ein: 10b
 
 ## a. organisationsrechtliche Unterlagen: Gemeindeordnung und Beschreibung des Controlling-Systems der Gemeindeverwaltung,
 
@@ -1129,9 +1133,11 @@ Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin
 
 ### 2 Kommt eine Gemeinde dieser Verpflichtung nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen und Regelungen. Der Gemeinderat ist vor entsprechenden Anordnungen anzuhören. Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist unzulässig.
 
-### 3 Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962 11 . Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
+### 3 Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962 11 . Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über
 
-#### § 111 Landeskirchen <a id="art-111"></a>
+## die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
+
+### § 111 Landeskirchen <a id="art-111"></a>
 
 ### 1 Die Landeskirchen haben ihre gesetzlichen Grundlagen spätestens auf den 31. Dezember 2007 an dieses Gesetz anzupassen. Der Regierungsrat kann in begründeten Fällen die Frist erstrecken.
 
@@ -1169,7 +1175,9 @@ Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin
 
 ## d. Gemeindegesetz vom 9. Oktober 1962 17 ,
 
-## e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 18 ,
+## e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21.
+
+## Dezember 1964 18 ,
 
 ## f. Beurkundungsgesetz vom 18. September 1973 19 ,
 
@@ -1207,6 +1215,8 @@ Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin
 
 3 SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+3a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 4 SRL Nr. 400a
 
 5 SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -1221,7 +1231,9 @@ Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin
 
 10 SRL Nr. 29
 
-10a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Statistik» durch «Dienststelle Statistik» ersetzt.
+10a Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt.
+
+10b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 11 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -1245,11 +1257,11 @@ Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin
 
 21 SRL Nr. 400a
 
-22 SRL Nr. 546
+22 SRL Nr. 546 23 SRL Nr. 770
 
-23 SRL Nr. 770
+24 SRL Nr. 775
 
-24 SRL Nr. 775 25 SRL Nr. 892
+25 SRL Nr. 892
 
 26 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202).
 
@@ -1305,3 +1317,6 @@ Vereinigung der Einwohnergemeinden Ettiswil und Kottwil
 |---|---|---|---|---|---|---|
 
 Vereinigung der Einwohnergemeinden Hohenrain und Lieli
+
+| 7. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 17, 101 | geändert |
+|---|---|---|---|---|---|---|

@@ -4,7 +4,7 @@ nr: "773"
 title: "Energiegesetz"
 short: "KEnG"
 link: "https://srl.lu.ch/app/de/texts_of_law/773"
-version_date: "2007-01-01"
+version_date: "2008-01-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2005-01-01"
@@ -51,9 +51,7 @@ source_format: "pdf"
 
 § 6 3             Zuständiges Departement
 
-## Das zuständige Departement führt die Aufsicht über den Vollzug der Energiepolitik und trifft die
-
-## erforderlichen Massnahmen, soweit nicht die Einwohnergemeinden damit beauftragt sind.
+## Das zuständige Departement führt die Aufsicht über den Vollzug der Energiepolitik und trifft die erforderlichen Massnahmen, soweit nicht die Einwohnergemeinden damit beauftragt sind.
 
 § 7 4             Zuständige Dienststellen
 
@@ -65,11 +63,13 @@ source_format: "pdf"
 
 ### 2 Sie bestimmen einen Energiebeauftragten, der die Tätigkeiten in der Gemeinde im Bereich der Energie koordiniert.
 
+### 3 Sofern die Gemeinden in ihren rechtsetzenden Erlassen nichts anderes geregelt haben, ist die zuständige Stelle der Gemeinde der Gemeinderat. 6 
+
 ## III. Energiesparmassnahmen
 
 ### § 9 Wärmeisolation von Gebäuden, Ausnützung der Energie <a id="art-9"></a>
 
-## Die Mindestanforderungen an die Wärmeisolation von Gebäuden und die Ausnützung der Energie in Gesamtüberbauungen und Einzelbauten richten sich nach dem Planungs- und Baugesetz 6 .
+## Die Mindestanforderungen an die Wärmeisolation von Gebäuden und die Ausnützung der Energie in Gesamtüberbauungen und Einzelbauten richten sich nach dem Planungs- und Baugesetz 7 .
 
 ### § 10 Erstellen einer Grobanalyse <a id="art-10"></a>
 
@@ -89,7 +89,7 @@ source_format: "pdf"
 
 #### § 12 Klima- und Lüftungsanlagen <a id="art-12"></a>
 
-### 1 Der Einbau von Klima- und Lüftungsanlagen bedarf einer Bewilligung des Gemeinderates.
+### 1 Der Einbau von Klima- und Lüftungsanlagen bedarf einer Bewilligung der Gemeinde. 8
 
 ### 2 Die Bewilligung wird nur erteilt, wenn ein Gebäude wegen seines Verwendungszwecks oder Standorts auf eine solche Anlage angewiesen und die Anlage mit Einrichtungen zur Wärmerückgewinnung versehen ist.
 
@@ -97,11 +97,11 @@ source_format: "pdf"
 
 ### 4 Der Regierungsrat erlässt Vorschriften über technische Anforderungen an solche Anlagen.
 
-### 5 Anlagen mit geringer Leistung werden von der Bewilligungspflicht befreit und benötigen keine Einrichtungen zur Wärmerückgewinnung. Sie sind vor ihrer Ausführung dem Gemeinderat zu melden.
+### 5 Anlagen mit geringer Leistung werden von der Bewilligungspflicht befreit und benötigen keine Einrichtungen zur Wärmerückgewinnung. Sie sind vor ihrer Ausführung der Gemeinde zu melden. 8 
 
 #### § 13 Beheizte Schwimmbäder <a id="art-13"></a>
 
-### 1 Die Erstellung und der Ersatz von Heizungen in Freiluft- und Hallenbädern bedürfen einer Bewilligung des Gemeinderates.
+### 1 Die Erstellung und der Ersatz von Heizungen in Freiluft- und Hallenbädern bedürfen einer Bewilligung der Gemeinde. 9 
 
 ### 2 Heizungen für Freiluftbäder werden nur bewilligt, wenn die Anlagen mit Sonnenenergie oder nicht anders nutzbarer Abwärme beheizt werden.
 
@@ -111,21 +111,21 @@ source_format: "pdf"
 
 #### § 14 Heizungen im Freien <a id="art-14"></a>
 
-### 1 Das Heizen offener baulicher Anlagen, wie Rampen, Passagen, Brücken und dergleichen, bedarf einer Bewilligung des Gemeinderates.
+### 1 Das Heizen offener baulicher Anlagen, wie Rampen, Passagen, Brücken und dergleichen, bedarf einer Bewilligung der Gemeinde. 10 
 
 ### 2 Die Bewilligung wird erteilt, wenn der Gesuchsteller nachweist, dass die Sicherheit einer offenen Anlage mit baulichen Massnahmen nicht erreicht und ohne Heizung nicht gewährleistet ist. Dabei sind zumutbare Massnahmen für eine sparsame Energieverwendung, wie automatische Regelung und dergleichen, vorzusehen.
 
 #### § 15 Beschneiungsanlagen <a id="art-15"></a>
 
-### 1 Bau und Betrieb von Beschneiungsanlagen bedürfen einer Bewilligung des Gemeinderates.
+### 1 Bau und Betrieb von Beschneiungsanlagen bedürfen einer Bewilligung der Gemeinde. 11
 
-## Absätze 2 und 3 7
+## Absätze 2 und 3 1 2
 
 ## § 16 Verbrauchsabhängige Wärmekostenverteilung <a id="art-16"></a>
 
-### 1 Der Regierungsrat erlässt für zentral beheizte Neubauten mit mehr als sechs Wärmebezügern Vorschriften für den Einbau von Einrichtungen zur Ermittlung und Regulierung des Wärmeverbrauchs für Heizung und Warmwasser der einzelnen Bezüger. 8 
+### 1 Der Regierungsrat erlässt für zentral beheizte Neubauten mit mehr als sechs Wärmebezügern Vorschriften für den Einbau von Einrichtungen zur Ermittlung und Regulierung des Wärmeverbrauchs für Heizung und Warmwasser der einzelnen Bezüger. 13 
 
-### 2 Die Wärmekosten sind zu einem angemessenen Teil nach dem tatsächlichen Verbrauch der einzelnen Bezüger abzurechnen. 8 
+### 2 Die Wärmekosten sind zu einem angemessenen Teil nach dem tatsächlichen Verbrauch der einzelnen Bezüger abzurechnen. 13 
 
 #### § 17 Abwärmenutzung <a id="art-17"></a>
 
@@ -143,11 +143,13 @@ source_format: "pdf"
 
 #### § 19 Öffentliche Gebäude <a id="art-19"></a>
 
-### 1 Neubauten und grössere Renovationen von Gebäuden des Kantons und der Gemeinden sind so auszulegen, dass eine sparsame und rationelle Energieverwendung gewährleistet ist. Dabei sind nach Möglichkeit erneuerbare Energien zu verwenden.
+### 1 Neubauten und grössere Renovationen von Gebäuden des Kantons und der Gemeinden sind so auszulegen, dass eine sparsame und rationelle Energieverwendung gewährleistet ist. Dabei sind nach Möglichkeit
 
-### 2 Kanton und Gemeinden erlassen Weisungen über die Raumtemperaturen in ihren öffentlichen Gebäuden. 9
+## erneuerbare Energien zu verwenden.
 
-§ 20 10         Ausnahmen
+### 2 Kanton und Gemeinden erlassen Weisungen über die Raumtemperaturen in ihren öffentlichen Gebäuden. 14
+
+§ 20 15         Ausnahmen
 
 ## Die zuständigen Dienststellen können Ausnahmen zulassen, wenn die Einhaltung der Vorschriften dieses Gesetzes zu einer unzumutbaren Härte, einem unverhältnismässigen Erschwernis oder einem sinnwidrigen Ergebnis führt.
 
@@ -159,19 +161,19 @@ source_format: "pdf"
 
 ### 2 Der Regierungsrat kann zu diesem Zweck, soweit nötig, neutrale Auskunftsstellen für Energiefragen unterstützen.
 
-## § 22 11 <a id="art-22"></a>
+## § 22 16 <a id="art-22"></a>
 
 ### § 23 Gebührenreduktion <a id="art-23"></a>
 
 ## Private, kleine und umweltschonende Energieerzeugungsanlagen, die dem eigenen Betrieb dienen, können auf Gesuch hin ganz oder teilweise von den Konzessionsgebühren und weiteren Abgaben befreit werden.
 
-§ 24 12         Energieforschung, Energienutzung
+§ 24 17         Energieforschung, Energienutzung
 
 ### 1 Der Kanton fördert im Rahmen der verfügbaren Mittel in Zusammenarbeit mit den Fachverbänden und der Fachhochschule Zentralschweiz die angewandte Energieforschung.
 
 ### 2 Neben der Erstellung von Pilot- und Demonstrationsanlagen kann er dabei insbesondere Massnahmen zur sparsamen und rationellen Energienutzung sowie zur Nutzung von erneuerbaren Energien und Abwärme finanziell unterstützen.
 
-## Absatz 3 12a
+## Absatz 3 18
 
 ### 4 Ausgaben für Massnahmen gemäss Absatz 2 setzen in der Regel die Gewährung finanzieller Mittel durch den Bund voraus.
 
@@ -179,21 +181,21 @@ source_format: "pdf"
 
 ### § 25 Strafbestimmungen <a id="art-25"></a>
 
-### 1 Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 10 Absatz 1, 12 Absätze 1, 3 und 5, 13 Absätze 1 und 4, 14 Absatz 1, 15 Absatz 1, 16 Absatz 2, 17 Absatz 1 und 18 Absatz 3 dieses Gesetzes und die entsprechenden Vollzugsvorschriften übertritt, wird mit Busse bis zu 20000 Franken bestraft. 13 
+### 1 Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 10 Absatz 1, 12 Absätze 1, 3 und 5, 13 Absätze 1 und 4, 14 Absatz 1, 15 Absatz 1, 16 Absatz 2, 17 Absatz 1 und 18 Absatz 3 dieses Gesetzes und die entsprechenden Vollzugsvorschriften übertritt, wird mit Busse bis zu 20000 Franken bestraft. 19 
 
 ### 2 Anstiftung und Gehilfenschaft sind strafbar.
 
 #### § 26 Herstellung des rechtmässigen Zustandes <a id="art-26"></a>
 
-## Unabhängig von einer allfälligen Strafverfolgung hat die zuständige Instanz nach den Vorschriften des Verwaltungsrechtspflegegesetzes 14 für die Herstellung des rechtmässigen Zustandes zu sorgen.
+## Unabhängig von einer allfälligen Strafverfolgung hat die zuständige Instanz nach den Vorschriften des Verwaltungsrechtspflegegesetzes 20 für die Herstellung des rechtmässigen Zustandes zu sorgen.
 
-§ 27 15         Rechtsmittel
+§ 27 21         Rechtsmittel
 
 ## Alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse können innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden.
 
 ### § 28 Inkrafttreten <a id="art-28"></a>
 
-## Dieses Gesetz tritt am 1. Januar 1990 in Kraft. Es unterliegt dem fakultativen Referendum 16 .
+## Dieses Gesetz tritt am 1. Januar 1990 in Kraft. Es unterliegt dem fakultativen Referendum 22 .
 
 ## Luzern, 7. März 1989
 
@@ -215,29 +217,39 @@ source_format: "pdf"
 
 5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
 
-6 SRL Nr. 735
+6 Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-7 Aufgehoben durch Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268).
+7 SRL Nr. 735
 
-8 Gemäss Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268), wurde Absatz 1 neu gefasst, Absatz 2 aufgehoben und der bisherige Absatz 3 wurde neu zu Absatz 2.
+8 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+9 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+10 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-11 Aufgehoben durch Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+11 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-12 Fassung gemäss Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+12 Aufgehoben durch Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268).
 
-12a Aufgehoben durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 367).
+13 Gemäss Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268), wurde Absatz 1 neu gefasst, Absatz 2 aufgehoben und der bisherige Absatz 3 wurde neu zu Absatz 2.
 
-13 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
-
-14 SRL Nr. 40
+14 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
 
 15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
 
-16 Dieses Gesetz wurde am 18. März 1989 im Kantonsblatt veröffentlicht (K 1989 517). Die Referendumsfrist lief am 1 7. Mai 1989 unbenützt ab. Tabelle der Änderungen des Energiegesetzes vom 7. März 1989 (G 1989 220)
+16 Aufgehoben durch Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+
+17 Fassung gemäss Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+
+18 Aufgehoben durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 367).
+
+19 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+20 SRL Nr. 40
+
+21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+22 Dieses Gesetz wurde am 18. März 1989 im Kantonsblatt veröffentlicht (K 1989 517). Die Referendumsfrist lief am 1 7. Mai 1989 unbenützt ab. Tabelle der Änderungen des Energiegesetzes vom 7. März 1989 (G 1989 220)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -261,3 +273,6 @@ gesetz, Änderung
 | 6. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 25 | geändert |
 
 ordnung, Änderung
+
+| 7. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 8, 12–15 | geändert |
+|---|---|---|---|---|---|---|
