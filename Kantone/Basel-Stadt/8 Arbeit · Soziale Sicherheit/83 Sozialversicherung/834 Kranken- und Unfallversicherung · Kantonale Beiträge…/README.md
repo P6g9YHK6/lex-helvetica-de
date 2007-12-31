@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [834.400](834.400%20Gesetz%20%C3%BCber%20die%20Krankenversicherung%20im%20Kanton%20Basel-Stadt%20%28GKV%29.md) | Gesetz über die Krankenversicherung im Kanton Basel-Stadt | GKV | 2005-01-23 | 2007-01-01 |
 | [834.410](834.410%20Verordnung%20%C3%BCber%20die%20Krankenversicherung%20im%20Kanton%20Basel-Stadt%20%28KVO%29.md) | Verordnung über die Krankenversicherung im Kanton Basel-Stadt | KVO | 2006-01-01 | 2007-09-30 |
-| [834.420](834.420%20Entfernung%20der%20Pflegeheimliste%20aus%20der%20Gesetzessammlung.md) | Entfernung der Pflegeheimliste aus der Gesetzessammlung |  | 2005-07-01 | 2007-01-01 |
+| [834.420](834.420%20Entfernung%20der%20Pflegeheimliste%20aus%20der%20Gesetzessammlung.md) | Entfernung der Pflegeheimliste aus der Gesetzessammlung |  | 2005-07-01 | 2008-01-01 |
 | [834.800](834.800%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28UVG%29.md) | Verordnung zum Bundesgesetz über die Unfallversicherung (UVG) |  | 2003-06-08 | 2004-01-01 |

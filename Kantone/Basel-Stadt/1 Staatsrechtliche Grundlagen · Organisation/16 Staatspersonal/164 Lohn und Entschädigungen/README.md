@@ -2,20 +2,19 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [164.100](164.100%20Lohngesetz%20%28LG%29.md) | Lohngesetz | LG | 2005-01-01 | 2007-01-01 |
+| [164.100](164.100%20Lohngesetz%20%28LG%29.md) | Lohngesetz | LG | 2005-01-01 | 2008-01-01 |
 | [164.150](164.150%20Verordnung%20%C3%BCber%20die%20Einreihung%20von%20Stellen%20sowie%20die%20Einstufung%E2%80%A6%20%28Einreihungsverordnung%2C%20EVO%29.md) | Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeitenden des Kantons Basel-Stadt | Einreihungsverordnung, EVO | 2001-01-01 | 2001-01-01 |
 | [164.160](164.160%20Verordnung%20%C3%BCber%20die%20Beschleunigung%20und%20die%20Verz%C3%B6gerung%20des%20Stufenaufstiegs%20gem%C3%A4ss%20%C2%A7%2010%E2%80%A6.md) | Verordnung über die Beschleunigung und die Verzögerung des Stufenaufstiegs gemäss § 10 des Lohngesetzes |  | 2000-11-19 | 2007-07-01 |
 | [164.170](164.170%20Verordnung%20betreffend%20ad%20personam-Einreihung%20und%20ad%20personam-Einstufung%20%28ad%20personam-Verordnung%29.md) | Verordnung betreffend ad personam-Einreihung und ad personam-Einstufung | ad personam-Verordnung | 2001-12-23 | 2001-12-23 |
 | [164.180](164.180%20Verordnung%20betreffend%20Wahl%20und%20Organisation%20der%20Begutachtungskommission%20%28BKV%29.md) | Verordnung betreffend Wahl und Organisation der Begutachtungskommission | BKV | 2001-12-23 | 2001-12-23 |
 | [164.200](164.200%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Anerkennungspr%C3%A4mien%E2%80%A6%20%28Anerkennungspr%C3%A4mien-Verordnung%29.md) | Verordnung über die Ausrichtung von Anerkennungsprämien an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | Anerkennungsprämien-Verordnung | 1999-12-09 | 2007-07-01 |
-| [164.320](164.320%20Verordnung%20betreffend%20Lohnzahlung%20an%20definitiv%20angestellte%20Mitarbeiter%20des%20Kantons%20Basel-Stadt%E2%80%A6.md) | Verordnung betreffend Lohnzahlung an definitiv angestellte Mitarbeiter des Kantons Basel-Stadt während des Militärdienstes |  | 1976-02-03 | 1976-02-03 |
-| [164.340](164.340%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Unterhaltszulagen%20an%20die%20Mitarbeiterinnen%20und%20Mitarbeiter%E2%80%A6.md) | Verordnung über die Ausrichtung von Unterhaltszulagen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt |  | 2005-01-01 | 2007-01-01 |
+| [164.340](164.340%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Unterhaltszulagen%20an%20die%20Mitarbeiterinnen%20und%20Mitarbeiter%E2%80%A6.md) | Verordnung über die Ausrichtung von Unterhaltszulagen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt |  | 2005-01-01 | 2008-01-01 |
 | [164.360](164.360%20Verordnung%20betreffend%20Anwendbarkeit%20des%20Lohngesetzes%20auf%20nicht%20definitiv%20Besch%C3%A4ftigte%20oder%20nur%E2%80%A6.md) | Verordnung betreffend Anwendbarkeit des Lohngesetzes auf nicht definitiv Beschäftigte oder nur nebenamtlich im Staatsdienst tätige Mitarbeiterinnen und Mitarbeiter |  | 1995-07-23 | 1995-07-23 |
 | [164.420](164.420%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Spesen%20und%20Entsch%C3%A4digungen%20an%20die%20Mitarbeitenden%E2%80%A6%20%28Spesenverordnung%29.md) | Verordnung über die Ausrichtung von Spesen und Entschädigungen an die Mitarbeitenden des Kantons Basel-Stadt | Spesenverordnung | 2005-01-01 | 2005-01-01 |
 | [164.440](164.440%20Verordnung%20betreffend%20Entsch%C3%A4digung%20der%20Stellvertretung%20bei%20Abwesenheit%E2%80%A6%20%28Stellvertretungsverordnung%29.md) | Verordnung betreffend Entschädigung der Stellvertretung bei Abwesenheit von Mitarbeitern und Mitarbeiterinnen des Kantons Basel-Stadt | Stellvertretungsverordnung | 1998-03-01 | 1998-03-01 |
