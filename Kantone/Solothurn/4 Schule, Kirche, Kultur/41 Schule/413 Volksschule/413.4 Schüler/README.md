@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.411](413.411%20%C3%9Cbergangsreglement%20zur%20Promotion%20in%20der%20Volksschule.md) | Übergangsreglement zur Promotion in der Volksschule |  | 2003-08-01 | 2007-08-01 |
+| [413.411](413.411%20%C3%9Cbergangsreglement%20zur%20Promotion%20in%20der%20Volksschule.md) | Übergangsreglement zur Promotion in der Volksschule |  | 2003-08-01 | 2008-01-11 |
 | [413.451](413.451%20Reglement%20zum%20%C3%9Cbertritt%20von%20der%20Primarstufe%20in%20die%20Sekundarstufe%20I.md) | Reglement zum Übertritt von der Primarstufe in die Sekundarstufe I |  | 1995-08-01 | 2007-01-01 |
 | [413.461](413.461%20Weisungen%20%C3%BCber%20die%20Begutachtung%20und%20Bewilligung%20von%20Dispensationsgesuchen%20vom%20Schulbesuch%E2%80%A6.md) | Weisungen über die Begutachtung und Bewilligung von Dispensationsgesuchen vom Schulbesuch an Volksschulen |  | 1997-08-14 | 1997-08-14 |
