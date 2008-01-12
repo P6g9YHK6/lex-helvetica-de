@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [212.400](212.400%20Kindes-%20und%20Erwachsenenschutzgesetz%20%5B1%5D%20%28KESG%29.md) | Kindes- und Erwachsenenschutzgesetz [1] | KESG | 2001-03-11 | 2001-03-11 |
 | [212.470](212.470%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Kinder%2C%20Jugendlichen%E2%80%A6%20%28Kinderbetreuungsbeitragsverordnung%2C%20KBBV%29.md) | Verordnung über die Beiträge der Kinder, Jugendlichen und Eltern an die Kosten der Unterbringung von Kindern und Jugendlichen in Heimen und in Pflegefamilien | Kinderbetreuungsbeitragsverordnung, KBBV | 2004-01-01 | 2004-01-01 |
 | [212.500](212.500%20Verordnung%20%C3%BCber%20die%20Ausbildung%20der%20mit%20Kindesanh%C3%B6rungen%20und%20Kindesvertretung%20beauftragten%20Personen.md) | Verordnung über die Ausbildung der mit Kindesanhörungen und Kindesvertretung beauftragten Personen |  | 2001-09-02 | 2001-09-02 |
+| [212.600](212.600%20Verordnung%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Voraussetzungen%20und%20Verfahren%20bei%E2%80%A6.md) | Verordnung betreffend Einführung des Bundesgesetzes über Voraussetzungen und Verfahren bei Sterilisationen |  | 2008-01-13 | 2008-01-13 |
 | [212.700](212.700%20Verordnung%20betreffend%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Mitglieder%20des%20Jugendrates.md) | Verordnung betreffend Entschädigung der nebenamtlichen Mitglieder des Jugendrates |  | 2001-07-01 | 2001-07-01 |
 | [212.800](212.800%20Verordnung%20zur%20Einf%C3%BChrung%20des%20Bundesgesetzes%20zum%20Haager%20Adoptions%C3%BCbereinkommen.md) | Verordnung zur Einführung des Bundesgesetzes zum Haager Adoptionsübereinkommen |  | 2003-02-20 | 2008-01-01 |
 | [212.900](212.900%20Verordnung%20%C3%BCber%20die%20Stiftungsaufsicht.md) | Verordnung über die Stiftungsaufsicht |  | 2004-02-01 | 2006-05-01 |
