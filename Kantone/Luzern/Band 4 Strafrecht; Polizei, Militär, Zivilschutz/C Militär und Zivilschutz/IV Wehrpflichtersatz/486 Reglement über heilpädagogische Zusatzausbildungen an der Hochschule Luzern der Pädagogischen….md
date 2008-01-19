@@ -3,7 +3,7 @@ canton: "LU"
 nr: "486"
 title: "Reglement über heilpädagogische Zusatzausbildungen an der Hochschule Luzern der Pädagogischen Hochschule Zentralschweiz"
 link: "https://www.lexfind.ch/fe/de/tol/10068"
-version_date: "2006-08-01"
+version_date: "2008-01-20"
 type: "Reglement"
 in_force_since: "2006-08-01"
 source_format: "pdf"
@@ -43,7 +43,9 @@ source_format: "pdf"
 
 ### 1 Die Aufsicht über die heilpädagogischen Zusatzausbildungen obliegt einer vom Regierungsrat gewählten Aufsichtskommission. Diese besteht aus fünf bis neun Mitgliedern. Der Regierungsrat bestimmt ihre Präsidentin oder ihren Präsidenten. 4 
 
-### 2 Die Vereinbarungskantone und die heilpädagogische Lehrerschaft haben Anspruch auf eine angemessene Vertretung.
+### 2 Die Vereinbarungskantone und die heilpädagogische Lehrerschaft haben Anspruch auf eine angemessene
+
+## Vertretung.
 
 ### 3 Die Aufsichtskommission
 
@@ -173,7 +175,9 @@ source_format: "pdf"
 
 ### § 14 Ausschluss <a id="art-14"></a>
 
-### 1 Studierende, die wiederholt in schwerwiegender Weise gegen Vorschriften oder gegen Anordnungen der zuständigen Organe verstossen oder Desinteresse zeigen, können aus einer heilpädagogischen Zusatzausbildung ausgeschlossen werden. Zuständig ist die Aufsichtskommission.
+### 1 Studierende, die wiederholt in schwerwiegender Weise gegen Vorschriften oder gegen Anordnungen der
+
+## zuständigen Organe verstossen oder Desinteresse zeigen, können aus einer heilpädagogischen Zusatzausbildung ausgeschlossen werden. Zuständig ist die Aufsichtskommission.
 
 ### 2 Betroffene Studierende sind vor dem Ausschluss anzuhören.
 
@@ -209,13 +213,13 @@ source_format: "pdf"
 
 ### 1 Die Diplomarbeit wird in der Regel durch eine Dozentin oder einen Dozenten begleitet.
 
-### 2 Sie wird durch die Begleiterin oder den Begleiter unter Einbezug einer Expertin oder eines Experten bewertet. 
+### 2 Sie wird durch die Begleiterin oder den Begleiter unter Einbezug einer Expertin oder eines Experten
+
+## bewertet.
 
 § 17 12         Beurteilung der Unterrichtspraxis
 
-### 1 Bei der Zusatzausbildung in Schulischer Heilpädagogik werden im Verlauf eines von der Studiengangleitung bezeichneten Semesters neunzig Minuten Unterricht mit den eigenen Schülerinnen und Schülern in drei unterschiedlichen Fächern oder Förderbereichen beurteilt. Bestandteil der Prüfung ist eine
-
-## schriftliche Unterrichtsvorbereitung, in der die Planungsarbeit für den beurteilten Unterricht dargestellt wird.
+### 1 Bei der Zusatzausbildung in Schulischer Heilpädagogik werden im Verlauf eines von der Studiengangleitung bezeichneten Semesters neunzig Minuten Unterricht mit den eigenen Schülerinnen und Schülern in drei unterschiedlichen Fächern oder Förderbereichen beurteilt. Bestandteil der Prüfung ist eine schriftliche Unterrichtsvorbereitung, in der die Planungsarbeit für den beurteilten Unterricht dargestellt wird.
 
 ### 2 Die Unterrichtspraxis wird durch eine Dozentin oder einen Dozenten und eine Expertin oder einen Experten der Zusatzausbildung je einzeln beurteilt. Daraus ergibt sich die Gesamtqualifikation, wobei die Qualifikation des praktischen Teils doppelt, jene des schriftlichen Teils einfach zählt.
 
@@ -243,17 +247,19 @@ source_format: "pdf"
 
 ### 1 Wer in einem oder zwei Prüfungsbereichen die Qualifikation «FX» oder «F» aufweist, kann innerhalb von sechs Monaten die Prüfungen in diesen Bereichen einmal wiederholen. 17 
 
-### 2 Wer in der Diplomprüfung mehr als zwei Qualifikationen «FX» oder «F» aufweist, kann innerhalb einer von der Aufsichtskommission festgesetzten Frist die ganze Diplomprüfung einmal wiederholen. 17 
+### 2 Wer in der Diplomprüfung mehr als zwei Qualifikationen «FX» oder «F» aufweist, kann innerhalb einer
+
+## von der Aufsichtskommission festgesetzten Frist die ganze Diplomprüfung einmal wiederholen. 17
 
 ### 3 Eine weitere Wiederholung einzelner Prüfungsbereiche oder der ganzen Diplomprüfung ist ausgeschlossen.
 
 #### § 23 Diplomurkunde <a id="art-23"></a>
 
-### 1 Die Diplomurkunde enthält eine Umschreibung des abgeschlossenen Ausbildungsbereichs, die
+### 1 Die Diplomurkunde enthält eine Umschreibung des abgeschlossenen Ausbildungsbereichs, die Prüfungsteile und die erreichten Qualifikationen.
 
-## Prüfungsteile und die erreichten Qualifikationen.
+### 2 Sie wird von der Dienststelle Hochschulbildung, Kultur und Sport des Bildungs- und Kulturdepartementes
 
-### 2 Sie wird vom Bildungs- und Kulturdepartement 18 des Kantons Luzern ausgestellt und von der Studiengangleitung mitunterzeichnet.
+### 18 des Kantons Luzern ausgestellt und von der Studiengangleitung mitunterzeichnet.
 
 § 24 19         Zulassung zur Unterrichtstätigkeit
 
@@ -281,7 +287,9 @@ source_format: "pdf"
 
 #### § 28 Aufnahme <a id="art-28"></a>
 
-### 1 In die Zusatzausbildung aufgenommen werden in erster Linie Bewerberinnen und Bewerber aus den Vereinbarungskantonen, die über ein Handarbeits-, Hauswirtschafts-, Kindergarten- oder ein Primarlehrdiplom beziehungsweise ein Lehrdiplom für die Sekundarstufe I verfügen und bereits mit mindestens einem 50-Prozent-Pensum im heilpädagogischen Bereich unterrichten. 21 
+### 1 In die Zusatzausbildung aufgenommen werden in erster Linie Bewerberinnen und Bewerber aus den
+
+## Vereinbarungskantonen, die über ein Handarbeits-, Hauswirtschafts-, Kindergarten- oder ein Primarlehrdiplom beziehungsweise ein Lehrdiplom für die Sekundarstufe I verfügen und bereits mit mindestens einem 50-Prozent-Pensum im heilpädagogischen Bereich unterrichten. 21 
 
 ### 2 Sind genügend Studienplätze vorhanden, können geeignete Bewerberinnen und Bewerber aufgenommen werden, welche die Voraussetzungen gemäss Absatz 1 nicht erfüllen. Die Aufsichtkommission entscheidet.
 
@@ -375,9 +383,7 @@ source_format: "pdf"
 
 ### § 54 Aufnahme <a id="art-54"></a>
 
-### 1 In die Zusatzausbildung aufgenommen werden in erster Linie Bewerberinnen und Bewerber aus den
-
-## Vereinbarungskantonen, die über ein Handarbeits-, Hauswirtschafts-, Kindergarten- oder ein Primarlehrdiplom beziehungsweise ein Lehrdiplom für die Sekundarstufe I verfügen und bereits mit mindestens einem 50-Prozent-Pensum an einer Werk- oder Sonderschule unterrichten oder Integrative Förderung auf der Sekundarstufe I erteilen. 27 
+### 1 In die Zusatzausbildung aufgenommen werden in erster Linie Bewerberinnen und Bewerber aus den Vereinbarungskantonen, die über ein Handarbeits-, Hauswirtschafts-, Kindergarten- oder ein Primarlehrdiplom beziehungsweise ein Lehrdiplom für die Sekundarstufe I verfügen und bereits mit mindestens einem 50-Prozent-Pensum an einer Werk- oder Sonderschule unterrichten oder Integrative Förderung auf der Sekundarstufe I erteilen. 27 
 
 ### 2 Sind genügend Studienplätze vorhanden, können geeignete Bewerberinnen und Bewerber aufgenommen werden, welche die Voraussetzungen gemäss Absatz 1 nicht erfüllen. Die Aufsichtskommission entscheidet.
 
@@ -455,9 +461,7 @@ source_format: "pdf"
 
 #### § 62 Rückerstattungspflicht <a id="art-62"></a>
 
-### 1 Wer innerhalb von drei Jahren nach Beendigung einer heilpädagogischen Zusatzausbildung aus dem
-
-## öffentlichen Schuldienst ausscheidet, hat die Kosten für die Stellvertretungen anteilsmässig zurückzuerstatten.
+### 1 Wer innerhalb von drei Jahren nach Beendigung einer heilpädagogischen Zusatzausbildung aus dem öffentlichen Schuldienst ausscheidet, hat die Kosten für die Stellvertretungen anteilsmässig zurückzuerstatten.
 
 ### 2 Das Bildungs- und Kulturdepartement 28 kann in Absprache mit der betroffenen Gemeinde in begründeten Fällen auf eine Rückerstattung der Kosten verzichten.
 
@@ -531,7 +535,7 @@ source_format: "pdf"
 
 17 Fassung gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. August 2006 (G 2006 244).
 
-18 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+18 Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Hochschulbildung, Kultur und Sport des Bildungs- und Kulturdepartementes» ersetzt.
 
 19 Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 421).
 
