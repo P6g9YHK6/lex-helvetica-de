@@ -3,7 +3,7 @@ canton: "LU"
 nr: "444"
 title: "Reglement über die Berufsmaturität"
 link: "https://srl.lu.ch/app/de/texts_of_law/444"
-version_date: "2006-08-01"
+version_date: "2008-01-20"
 type: "Reglement"
 adopted: "2013-07-02"
 in_force_since: "2006-08-01"
@@ -344,7 +344,7 @@ Berufsmaturitätszeugnis
 
 ### 1 Wer die vorgeschriebene Ausbildung an einer Berufsmittelschule erfolgreich besucht hat, über einen Berufsabschluss verfügt und die Berufsmaturitätsprüfung bestanden hat, erhält das Berufsmaturitätszeugnis. 
 
-### 2 Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird vom Bildungs- und Kulturdepartement ausgestellt und von der Schulleitung mitunterzeichnet. 
+### 2 Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird von der Dienststelle Berufs- und Weiterbildung 2a ausgestellt und von der Schulleitung mitunterzeichnet. 
 
 ### 3 Der Notenausweis enthält die Fachnoten der Berufsmaturitätsfächer und die Gesamtnote der Maturitätsprüfung. 
 
@@ -437,6 +437,8 @@ Inkrafttreten
 1 SRL Nr. 430
 
 2 SR 412.103.1
+
+2a Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
 
 3 SRL Nr. 544. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 

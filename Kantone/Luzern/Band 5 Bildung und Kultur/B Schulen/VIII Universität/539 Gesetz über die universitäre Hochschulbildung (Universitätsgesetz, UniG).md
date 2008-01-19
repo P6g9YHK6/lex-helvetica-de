@@ -4,7 +4,7 @@ nr: "539"
 title: "Gesetz über die universitäre Hochschulbildung"
 short: "Universitätsgesetz, UniG"
 link: "https://srl.lu.ch/app/de/texts_of_law/539"
-version_date: "2000-10-01"
+version_date: "2008-01-20"
 type: "Gesetz"
 adopted: "2000-01-17"
 in_force_since: "2000-10-01"
@@ -35,7 +35,22 @@ Grundsatz
 
 Einbettung der Hochschulbildung
 
-## Die universitäre Hochschulbildung ist wie folgt in das Bildungswesen eingebettet:
+## Die universitäre Hochschulbildung ist wie folgt in das Bildungswesen eingebettet: 2
+
+| Kindergartenstufe | Primarstufe | Sekundarstufe I | Sekundarstufe II | Tertiärstufe | Quartärstufe |
+|---|---|---|---|---|---|
+
+höhere Berufsbildung Berufsbildung
+
+Fachhochschulbildung
+
+Weiterbildung
+
+Volksschulbildung Lehrerinnen- und Lehrerbildung
+
+Gymnasialbildung universitäre Hochschulbildung
+
+Weiterbildung
 
 ## II. Bildungsziele
 
@@ -43,7 +58,9 @@ Einbettung der Hochschulbildung
 
 Allgemeines Bildungsziel
 
-### 1 Ziel der Bildung ist die dauernde, gezielte und systematische Förderung des Wissens, des Könnens, der ethisch begründeten Handlungsorientierungen, der Gemeinschaftsfähigkeit, der Lernfähigkeit und der Lernbereitschaft des Einzelnen im Hinblick auf eine sinnvolle Bewältigung und Gestaltung des Lebens. 
+### 1 Ziel der Bildung ist die dauernde, gezielte und systematische Förderung des Wissens, des Könnens, der ethisch begründeten Handlungsorientierungen, der Gemeinschaftsfähigkeit, der Lernfähigkeit und der
+
+## Lernbereitschaft des Einzelnen im Hinblick auf eine sinnvolle Bewältigung und Gestaltung des Lebens.
 
 ### 2 Bildung fördert die Reflexions-, Handlungs- und Entwicklungsfähigkeit der einzelnen Menschen, ihrer Gemeinschaften und der Gesellschaft. 
 
@@ -395,9 +412,9 @@ Rechtsmittel
 
 ### 1 Gegen Entscheide der Universitätsorgane kann beim zuständigen Departement Verwaltungsbeschwerde geführt werden. 
 
-### 2 Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege 2 nicht ausschliesst. 
+### 2 Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege 3 nicht ausschliesst. 
 
-### 3 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspfleg e 2 .
+### 3 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspfleg e 3 .
 
 ## X. Schlussbestimmungen
 
@@ -405,7 +422,7 @@ Rechtsmittel
 
 Aufhebung von Bestimmungen
 
-### 1 Die §§ 56 und 123 des Erziehungsgesetzes vom 28. Oktober 1953 3 werden aufgehoben.
+### 1 Die §§ 56 und 123 des Erziehungsgesetzes vom 28. Oktober 1953 4 werden aufgehoben.
 
 ### 2 Die §§ 1–5, 88, 126, 127, 141, 142, 146, 147, 147<sup>bis</sup>, 149 und 151 des Erziehungsgesetzes werden aufgehoben, soweit sie die universitäre Hochschulbildung betreffen.
 
@@ -419,9 +436,9 @@ Aufhebung von Bestimmungen
 
 Inkrafttreten
 
-### 1 Der Regierungsrat bestimmt das Inkrafttreten. 4
+### 1 Der Regierungsrat bestimmt das Inkrafttreten. 5
 
-### 2 Das Gesetz unterliegt der Volksabstimmung. 5
+### 2 Das Gesetz unterliegt der Volksabstimmung. 6
 
 ## Luzern, 17. Januar 2000
 
@@ -435,10 +452,20 @@ Inkrafttreten
 
 1 GR 1999 1535
 
-2 SRL Nr. 40
+2 Fassung der Grafik gemäss Beschluss über die Änderung des Gesetzes über die Gymnasialbildung sowie des Gesetzes über die Berufsbildung und die Weiterbildung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
 
-3 SRL Nr. 400
+3 SRL Nr. 40
 
-4 Der Regierungsrat hat am 30. Juni 2000 beschlossen, das Gesetz auf den 1. Oktober 2000 in Kraft zu setzen (K 2000 1749).
+4 SRL Nr. 400
 
-5 In der Volksabstimmung vom 21. Mai 2000 wurde das Gesetz über die universitäre Hochschulbildung (Universitätsgesetz) angenommen (K 2000 1361).
+5 Der Regierungsrat hat am 30. Juni 2000 beschlossen, das Gesetz auf den 1. Oktober 2000 in Kraft zu setzen (K 2000 1749).
+
+6 In der Volksabstimmung vom 21. Mai 2000 wurde das Gesetz über die universitäre Hochschulbildung (Universitätsgesetz) angenommen (K 2000 1361). Tabelle der Änderungen des Gesetzes über die universitäre Hochschulbildung (Universitätsgesetz) vom 17. Januar 2000 (G 2000 257)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Beschluss über die 6. 11. 07 | K 2007 3057 | G 2008 3 | § 2 | geändert |
+
+Änderung des Gesetzes über die Gymnasialbildung sowie des Gesetzes über die Berufsbildung und die Weiterbildung

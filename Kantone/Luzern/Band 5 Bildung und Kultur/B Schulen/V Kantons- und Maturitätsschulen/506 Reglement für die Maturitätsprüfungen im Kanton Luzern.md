@@ -3,7 +3,7 @@ canton: "LU"
 nr: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/506"
-version_date: "2006-10-01"
+version_date: "2008-01-20"
 type: "Reglement"
 adopted: "2008-04-15"
 in_force_since: "2006-10-01"
@@ -134,7 +134,9 @@ Maturaarbeit
 
 Prüfungsinhalte
 
-## Bei den Maturitätsprüfungen an den Gymnasien ist im Wesentlichen das Unterrichtsprogramm der letzten vier Semester zu berücksichtigen. Bei sämtlichen Prüfungen werden in ausgewogenem Mass Kenntnisse und Fertigkeiten gemäss den auf Bundesebene und auf kantonaler Ebene formulierten Richtzielen geprüft. 
+## Bei den Maturitätsprüfungen an den Gymnasien ist im Wesentlichen das Unterrichtsprogramm der letzten vier Semester zu berücksichtigen. Bei sämtlichen Prüfungen werden in ausgewogenem Mass Kenntnisse und
+
+## Fertigkeiten gemäss den auf Bundesebene und auf kantonaler Ebene formulierten Richtzielen geprüft.
 
 ## IV. Schriftliche Prüfungen
 
@@ -206,9 +208,9 @@ Leistungsbeurteilung
 
 ### 1 = sehr schwach
 
-### 2 Ergibt sich bei der Berechnung einer Durchschnittsnote ein Wert, der über oder unter einem Viertelswert (<sup>1</sup>/<sup>4</sup>, <sup>3</sup>/<sup>4</sup>) liegt, wird nach der Seite der nächsten ganzen oder halben Note gerundet. 
+### 2 Ergibt sich bei der Berechnung einer Durchschnittsnote ein Wert, der über oder unter einem Viertelswert ( ¼ , ¾ ) liegt, wird nach der Seite der nächsten ganzen oder halben Note gerundet. 
 
-### 3 Ergibt sich bei der Berechnung einer Durchschnittsnote ein exakter Viertelswert (<sup>1</sup>/<sup>4</sup>, <sup>3</sup>/<sup>4</sup>), wird bei der Ermittlung der Maturitätsnoten in den Prüfungsfächern in Richtung der Prüfungsnote gerundet. 
+### 3 Ergibt sich bei der Berechnung einer Durchschnittsnote ein exakter Viertelswert ( ¼ , ¾ ), wird bei der Ermittlung der Maturitätsnoten in den Prüfungsfächern in Richtung der Prüfungsnote gerundet. 
 
 ### 4 Ist eine Rundung gemäss Absatz 3 nicht möglich, so entscheidet die Maturitätskonferenz unter Würdigung aller Leistungen der Kandidatin oder des Kandidaten, nach welcher Seite zu runden ist. 
 
@@ -236,7 +238,7 @@ Maturitätsnoten
 
 ### 2 In den prüfungsfreien Fächern wird die Maturitätsnote aus der Erfahrungsnote gebildet.
 
-### 3 In den Prüfungsfächern wird die Note aus dem Durchschnitt der Erfahrungs- und der Prüfungsnote gebildet.
+## 3In den Prüfungsfächern wird die Note aus dem Durchschnitt der Erfahrungs- und der Prüfungsnote gebildet.
 
 ### 4 Bei der Maturaarbeit gilt die gestützt auf § 9 Absatz 2 gesetzte Note als Maturitätsnote.
 
@@ -264,7 +266,9 @@ Bestehen der Maturitätsprüfung
 
 Maturitätszeugnis
 
-### 1 Das Maturitätszeugnis bestätigt das Bestehen der Maturität. Es wird vom Bildungs- und Kulturdepartement ausgestellt und von der Schulleitung mitunterzeichnet. 6 
+### 1 Das Maturitätszeugnis bestätigt das Bestehen der Maturität. Es wird von der Dienststelle Gymnasialbildung
+
+### 6 ausgestellt und von der Schulleitung mitunterzeichnet. 6a
 
 ### 2 Das Maturitätszeugnis enthält
 
@@ -300,11 +304,11 @@ Wiederholung
 
 ### § 25 <a id="art-25"></a>
 
-Unredlichkeiten 6a
+Unredlichkeiten 6b
 
-### 1 Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung vom Bildungs- und Kulturdepartement als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand vom Bildungs- und Kulturdepartement von den weiteren Prüfungen ausgeschlossen. 7 
+### 1 Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Dienststelle Gymnasialbildung als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand von der Dienststelle Gymnasialbildung von den weiteren Prüfungen ausgeschlossen. 7 
 
-### 2 Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann. 7 
+### 2 Die Dienststelle Gymnasialbildung entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann. 7 
 
 ### 3 Liegt der begründete Verdacht eines Prüfungsbetrugs vor, kann die Maturitätskommission der Maturandin oder dem Maturanden im betreffenden Fach neue Aufgaben stellen. 
 
@@ -314,7 +318,9 @@ Unredlichkeiten 6a
 
 Rechtsmittel
 
-### 1 Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung 8 und des Gesetzes über die Verwaltungsrechtspflege 9 schriftlich und begründet Beschwerde geführt werden. 10 
+### 1 Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den
+
+## Bestimmungen des Gesetzes über die Gymnasialbildung 8 und des Gesetzes über die Verwaltungsrechtspflege 9 schriftlich und begründet Beschwerde geführt werden. 10 
 
 ### 2 Die Beschwerdefrist beträgt 20 Tage.
 
@@ -352,9 +358,11 @@ Inkrafttreten
 
 5 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-6 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
+6 Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde in den §§ 23 und 25 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Gymnasialbildung» ersetzt.
 
-6a Fassung gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 247).
+6a Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
+
+6b Fassung gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 247).
 
 7 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
 
