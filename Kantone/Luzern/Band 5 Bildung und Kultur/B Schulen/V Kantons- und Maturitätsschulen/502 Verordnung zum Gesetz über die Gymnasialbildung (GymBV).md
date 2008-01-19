@@ -4,7 +4,7 @@ nr: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 short: "GymBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/502"
-version_date: "2005-10-01"
+version_date: "2008-01-20"
 type: "Verordnung"
 adopted: "2001-06-19"
 in_force_since: "2005-10-01"
@@ -17,7 +17,7 @@ source_format: "pdf"
 
 ## Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 200 1 1 ,
+## gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001 1 ,
 
 ## auf Antrag des Bildungsdepartementes,
 
@@ -31,13 +31,19 @@ Standorte der Kantonsschulen
 
 ## 1 Der Kanton führt Gymnasien an folgenden Standorten:
 
-## Kantonsschule Beromünster Langzeitgymnasium Kantonsschule Luzern Langzeitgymnasium/Kurzzeitgymnasium Kantonsschule Reussbühl Langzeitgymnasium/Kurzzeitgymnasium
+## Kantonsschule Langzeitgymnasium Beromünster Kantonsschule Luzern Langzeitgymnasium Kantonsschule Musegg, Kurzzeitgymnasium Luzern Kantonsschule Langzeitgymnasium/Kurzzeitgymnasium Reussbühl Maturitätsschule für Erwachsene Kantonsschule Kurzzeitgymnasium inklusive Schüpfheim Gymnasium Plus Kantonale Mittelschule Langzeitgymnasium/Kurzzeitgymnasium Seetal,
 
-## Maturitätsschule für Erwachsene Kantonsschule Schüpfheim Kurzzeitgymnasium Kantonale Mittelschule Hitzkirch: Kurzzeitgymnasium Seetal Hochdorf: Langzeitgymnasium Kantonsschule Sursee Langzeitgymnasium/Kurzzeitgymnasium Kantonsschule Willisau Langzeitgymnasium/Kurzzeitgymnasium Pädagogisches Ausbildungszentrum Kurzzeitgymnasium Musegg Luzern
+## Baldegg Kantonsschule Sursee Langzeitgymnasium/Kurzzeitgymnasium Kantonsschule Willisau Langzeitgymnasium/Kurzzeitgymnasium
+
+2
 
 ## 2 Die Lernenden haben beim Übertritt aus der Volksschule ins Gymnasium die Möglichkeit zur freien Wahl des Schulstandortes. Ein Schulwechsel ist möglich im Zusammenhang mit der Wahl des Schwerpunktfachs, wenn das gewünschte Schwerpunktfach an der besuchten Schule nicht angeboten wird.
 
-## 3 Vorbehalten bleiben zeitlich befristete Schulortszuweisungen durch das Bildungs- und Kulturdepartement 1a .
+## 3 Vorbehalten bleiben in begründeten Fällen Schulortszuweisungen durch die Dienststelle Gymnasialbildung.
+
+2
+
+## 4 Die einzelnen Kantonsschulen sind Abteilungen der Dienststelle Gymnasialbildung. 2
 
 ### § 2 <a id="art-2"></a>
 
@@ -45,7 +51,7 @@ Ausbildungsgänge
 
 ## 1 Langzeitgymnasium, Kurzzeitgymnasium und Maturitätsschule führen zur schweizerisch anerkannten Maturität.
 
-## 2 Die Maturitätsprüfungen richten sich nach dem Reglement über die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999 2 .
+## 2 Die Maturitätsprüfungen richten sich nach dem Reglement über die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999 3 .
 
 ### § 3 <a id="art-3"></a>
 
@@ -63,15 +69,15 @@ Grundlagen- und Zusatzfächer
 
 ## 1 Grundlagenfächer sind Deutsch, Französisch oder Italienisch, Englisch oder Latein oder Griechisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geographie, Wirtschaft und Recht, Bildnerisches Gestalten und/oder Musik.
 
-## 2 Zusatzfächer sind Philosophie, Informatik, Turnen und Sport, katholische oder evangelische Religionslehre oder Ethik, Religionskunde und Ethik, Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind.
+## 2 Zusatzfächer sind Philosophie, Informatik, Turnen und Sport, Religionskunde und Ethik, Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind. 4 
 
 ### § 5 <a id="art-5"></a>
 
 Schwerpunkt- und Ergänzungsfächer
 
-## 1 Das Bildungs- und Kulturdepartement legt auf Antrag jeder Schulleitung für jede Schule die Schwerpunkt- und die Ergänzungsfächer fest.
+## 1 Die Dienststelle Gymnasialbildung 5 legt auf Antrag jeder Schulleitung für jede Schule die Schwerpunkt- und die Ergänzungsfächer fest.
 
-## 2 Mit der Wahl des Schwerpunkt- und des Ergänzungsfachs verleihen die Lernenden ihrer Ausbildung am Gymnasium den Bildungsschwerpunkt. Ein Wechsel des Schwerpunkt- und des Ergänzungsfachs ist im Ausnahmefall auf begründetes Gesuch hin möglich.
+## 2 Mit der Wahl des Schwerpunkt- und des Ergänzungsfachs verleihen die Lernenden ihrer Ausbildung am Gymnasium den Bildungsschwerpunkt. Ein Wechsel des Schwerpunkt- und/oder des Ergänzungsfachs ist im Ausnahmefall auf begründetes Gesuch hin möglich. 6 
 
 ### § 6 <a id="art-6"></a>
 
@@ -87,9 +93,7 @@ Freifächer
 
 ## 1 Neben den obligatorischen Fächern können Freifächer angeboten werden.
 
-## 2 Die Schulleitung entscheidet, welche Fächer angeboten werden und ab welcher Klasse sie besucht werden
-
-## können.
+## 2 Die Schulleitung entscheidet, welche Fächer angeboten werden und ab welcher Klasse sie besucht werden können.
 
 ## 3 Bei der Festlegung des Angebots werden die finanziellen und die räumlichen Möglichkeiten der Schule und die Bedürfnisse der Lernenden berücksichtigt.
 
@@ -115,11 +119,17 @@ Klassenbestände
 
 ## 1 Die Klassenbestände betragen mindestens 14 Lernende und höchstens 24 Lernende.
 
-## 2 Das Bildungs- und Kulturdepartement kann Ausnahmen bewilligen.
+## 2 Die Dienststelle Gymnasialbildung kann Ausnahmen bewilligen.
 
 ## II. Organe
 
-## 1. Schulkommission
+## 1. Dienststelle Gymnasialbildung 7
+
+## § 9a 8 <a id="art-9a"></a>
+
+## Die Dienststelle Gymnasialbildung ist die zuständige Dienststelle gemäss § 26a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001 9 .
+
+## 2. Schulkommission
 
 ### § 10 <a id="art-10"></a>
 
@@ -127,49 +137,45 @@ Wahl und Zusammensetzung
 
 ## 1 Der Regierungsrat wählt für jede Kantonsschule eine Schulkommission von mindestens fünf Mitgliedern für eine Amtszeit von vier Jahren. Er bestimmt den Präsidenten bzw. die Präsidentin. Im Übrigen konstituiert und organisiert sich die Kommission selber.
 
-## 2 Das Bildungs- und Kulturdepartement erstellt ein Anforderungsprofil für die Mitglieder der Schulkommission.
+## 2 Das Bildungs- und Kulturdepartement 10 erstellt ein Anforderungsprofil für die Mitglieder der Schulkommission.
 
-## 3 In der Regel nimmt die Schulleitung mit beratender Stimme an den Sitzungen der Schulkommission teil.
+## 3 In der Regel nehmen die Schulleitung und, sofern dies von der Schulkommission angeordnet wurde, eine Vertretung der Lehrpersonen mit beratender Stimme an den Sitzungen der Schulkommission teil. 11 
 
-### § 11 <a id="art-11"></a>
-
-Aufgaben
+§ 11 12         Aufgaben
 
 ## 1 Die Schulkommission
 
-## a. legt die Strategie der Schule fest und überprüft deren Umsetzung,
+## a. überprüft die Umsetzung der kantonalen Strategie sowie des Konzeptes für die Qualitätssicherung und - entwicklung an der Schule,
 
-## b. wird von der Schulleitung regelmässig über das Angebot, die Organisation und den Schulbetrieb informiert,
+## b. sorgt im Rahmen der kantonalen Mittelschulpolitik zusammen mit der Schulleitung für die Verankerung der Schule in der Region, 
 
-## c. sorgt für die Erarbeitung eines Qualitätssicherungs- und Qualitätsentwicklungskonzepts an der Schule, genehmigt es, stellt dessen Umsetzung sicher und ordnet bei Bedarf Massnahmen an,
+## c. arbeitet mit der Schulleitung zusammen und wird von ihr regelmässig über das Angebot, die Organisation und den Schulbetrieb informiert, 
 
-## d. wählt auf Antrag der Schulleitung die Lehrpersonen,
+## d. pflegt den Kontakt zu den Lehrpersonen,
 
-## e. pflegt den regelmässigen Kontakt zu den Lehrpersonen und den Lernenden,
+## e. gibt sich ein Geschäftsreglement.
 
-## f. kann nach Rücksprache mit der Schulleitung den Erziehungsberechtigten weitere Mitwirkungs- und Informationsrechte einräumen,
-
-## g. sorgt zusammen mit der Schulleitung für die Abstützung der Schule in der Region,
-
-## h. gibt sich ein Geschäftsreglement.
-
-## 2 Die Entschädigung für die Kommissionstätigkeit richtet sich nach der Verordnung über die Vergütungen im Erziehungswesen 3 .
+## 2 Die Entschädigung für die Kommissionstätigkeit richtet sich nach der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 13 .
 
 ### § 12 <a id="art-12"></a>
 
 Qualifizierung
 
-## 1 Neumitglieder werden durch das Bildungs- und Kulturdepartement in ihre Aufgabe eingeführt.
+## 1 Neumitglieder werden durch die Dienststelle Gymnasialbildung in ihre Aufgabe eingeführt.
 
-## 2 Das Bildungs- und Kulturdepartement bietet regelmässig Weiterbildungskurse für Schulkommissionsmitglieder an.
+## 2 Die Dienststelle Gymnasialbildung sorgt für ein bedarfsgerechtes Weiterbildungsangebot für Schulkommissionsmitglieder. 14 
 
-### § 13 <a id="art-13"></a>
+§ 13 15         Präsidentenkonferenz
 
-Präsidentenkonferenz
+## 1 Die Präsidentinnen und Präsidenten der Schulkommissionen bilden die Präsidentenkonferenz.
 
-## Die Präsidenten und Präsidentinnen der Schulkommissionen bilden die Präsidentenkonferenz. Sie dient der Information, dem Erfahrungsaustausch und der Koordination in gymnasialen Fragen. Die Konferenz wird von einer Vertreterin oder einem Vertreter des Bildungs- und Kulturdepartementes geleitet.
+## 2 Diese berät das Bildungs- und Kulturdepartement sowie die Dienststelle Gymnasialbildung in Fragen der Strategie der kantonalen Mittelschulpolitik.
 
-## 2. Schulleitung, Schulkonferenz und Klassenkonferenz
+## 3 Sie dient weiter der Information, dem Erfahrungsaustausch und der Koordination in gymnasialen Fragen.
+
+## 4 Die Präsidentenkonferenz wird von der Dienststelle Gymnasialbildung geleitet.
+
+## 3. Schulleitung, Schulkonferenz und Klassenkonferenz
 
 ### § 14 <a id="art-14"></a>
 
@@ -215,13 +221,11 @@ Grundsatz
 
 ## 2 Während eines Schuljahres werden Lernende nur aufgenommen, wenn besondere Gründe vorliegen.
 
-### § 18 <a id="art-18"></a>
+§ 18 16         Übertritt aus der Volksschule
 
-Übertritt aus der Volksschule
+## 1 Für die Aufnahme in ein Langzeit- oder Kurzzeitgymnasium gelten die Bestimmungen der Verordnung über die Übertrittsverfahren in der Volksschule vom 15. Mai 2007 17 .
 
-## 1 Für die Aufnahme in ein Langzeit- oder Kurzzeitgymnasium gelten die Bestimmungen der Verordnung über die Beurteilung der Lernenden in der Volksschule und über die Übertrittsverfahren vom 21. Dezember 1999
-
-## 2 Der Übertritt von der Sekundarschule in die 2. oder 3. Klasse eines Langzeitgymnasiums ist in begründeten Fällen möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs sowie der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung und/oder eine Eignungsabklärung durch den Schulpsychologischen Dienst anordnen.
+## 2 Der Übertritt von der Sekundarschule in die 2. oder 3. Klasse eines Langzeitgymnasiums ist in begründeten Fällen möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs sowie der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung und/oder eine schulpsychologische Eignungsabklärung anordnen.
 
 ### § 19 <a id="art-19"></a>
 
@@ -231,7 +235,7 @@ Grundsatz
 
 ## 2 Der Übertritt von einem Langzeitgymnasium des Kantons Luzern in ein Kurzzeitgymnasium des Kantons Luzern ist in begründeten Fällen möglich. Voraussetzung ist in jedem Fall die Promotion an der bisherigen Schule. Die Schulleitung entscheidet über die Aufnahme.
 
-## 3 Die Aufnahme von Lernenden aus nichtgymnasialen Mittelschulen, ausserkantonalen Gymnasien und Privatschulen ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung und/oder eine Eignungsabklärung durch den Schulpsychologischen Dienst anordnen.
+## 3 Die Aufnahme von Lernenden aus nichtgymnasialen Mittelschulen, ausserkantonalen Gymnasien und Privatschulen ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung und/oder eine schulpsychologische Eignungsabklärung anordnen. 18 
 
 ### § 20 <a id="art-20"></a>
 
@@ -239,7 +243,7 @@ Probezeit
 
 ## 1 Die Aufnahme gemäss § 19 Absatz 3 erfolgt probeweise.
 
-## 2 Nach einem Semester entscheidet die Klassenkonferenz über die definitive Promotion, die Verlängerung der Probezeit oder die Entlassung. In begründeten Fällen ist mit einem positiven Gutachten des Schulpsychologischen Dienstes die Versetzung in eine tiefere Klasse möglich.
+## 2 Nach einem Semester entscheidet die Klassenkonferenz über die definitive Promotion, die Verlängerung der Probezeit oder die Entlassung. In begründeten Fällen ist die Versetzung in eine tiefere Klasse möglich, sofern dafür eine schulpsychologische Empfehlung vorliegt. 19 
 
 ## 3 Definitiv aufgenommen wird, wer die Voraussetzungen der definitiven Promotion gemäss § 35 erfüllt.
 
@@ -363,7 +367,9 @@ Festlegung der Noten
 
 ## 3 Die Zeugnisnoten an der Maturitätsschule für Erwachsene setzen sich aus mindestens vier Einzelnoten, im Vorkurs aus mindestens zwei Einzelnoten, zusammen.
 
-## 4 Liegen wichtige Gründe wie Krankheit, Unfall oder begründete Ortsabwesenheit über längere Zeit vor, kann die Schulleitung auf die Notengebung ganz oder teilweise verzichten.
+## 4 Liegen wichtige Gründe wie Krankheit, Unfall oder begründete Ortsabwesenheit über längere Zeit vor,
+
+## kann die Schulleitung auf die Notengebung ganz oder teilweise verzichten.
 
 ### § 31 <a id="art-31"></a>
 
@@ -437,7 +443,7 @@ Rückversetzung
 
 Wiederholung von Schuljahren
 
-## 1 Lernende dürfen in der Regel nur einmal ein Schuljahr wiederholen. Eine zweite Wiederholung ist nur mit einem positiven Gutachten des Schulpsychologischen Dienstes möglich.
+## 1 Lernende dürfen in der Regel nur einmal ein Schuljahr wiederholen. Eine zweite Wiederholung ist nur möglich, wenn dafür eine schulpsychologische Empfehlung vorliegt. 20 
 
 ## 2 Eine Wiederholung des ersten Schuljahres an Langzeit- und Kurzzeitgymnasien ist in der Regel nicht möglich.
 
@@ -455,7 +461,7 @@ Lehrmittel und Schulmaterial
 
 ## 1 Lehrmittel wie Bücher und Kopien, die zum Erreichen der Lernziele während der obligatorischen Schulzeit notwendig sind, sind unentgeltlich.
 
-## 2 Für das Schulmaterial kommen die Lernenden selber auf. Das Bildungs- und Kulturdepartement legt einen Höchstbetrag fest.
+## 2 Für das Schulmaterial kommen die Lernenden selber auf. Die Dienststelle Gymnasialbildung legt einen Höchstbetrag fest.
 
 ### § 40 <a id="art-40"></a>
 
@@ -505,9 +511,17 @@ Austritt aus der Schule
 
 ## 2 Lernende, die während der obligatorischen Schulpflicht austreten oder austreten müssen, haben ihre Schulpflicht in einer anderen Schule zu erfüllen.
 
-§ 45a 4a       Sicherheit beim Schwimmen und Baden
+§ 45a 21       Sicherheit beim Schwimmen und Baden
 
 ## Bei den Langzeit- und den Kurzzeitgymnasien muss das Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, von mindestens einer erwachsenen Person überwacht werden, die über das Brevet I (Rettungsschwimmen) der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt.
+
+§ 45b 22       Betriebliche Sicherheit
+
+## 1 Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
+
+## 2 Kann die betriebliche Sicherheit nicht durch andere Schutzmassnahmen gewährleistet werden, kann die Schulleitung zur Verhinderung oder Ahndung von Straftaten nach Rücksprache mit dem oder der kantonalen Datenschutzbeauftragten und im Einverständnis mit der Leitung der Dienststelle Gymnasialbildung Videoanlagen zur Überwachung von Teilen der Schulanlage anbringen.
+
+## 3 Bei der Videoüberwachung sind die Empfehlungen des oder der kantonalen Datenschutzbeauftragten zu beachten. Die erhobenen Daten sind, sofern sie in konkreten Fällen nicht den Strafverfolgungsbehörden übergeben werden müssen, innert fünf Tagen zu vernichten.
 
 ## VII. Erziehungsberechtigte
 
@@ -581,9 +595,11 @@ Staatliche Anerkennung von Maturitätsdiplomen
 
 ## c. der Lehrplan den kantonalen Vorschriften entspricht.
 
-## 2 Das Bildungs- und Kulturdepartement erteilt privaten Anbieterinnen, welche ein staatlich anerkanntes Maturitätsdiplom abgeben wollen, einen Leistungsauftrag.
+## d. die Privatschule mindestens zwei Jahrgänge von Lernenden erfolgreich auf die eidgenössischen Maturitätsprüfungen vorbereitet hat 23 .
 
-## 3 Das Bildungs- und Kulturdepartement prüft, ob das für die Kantonsschulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen erreicht wird. Bei ungenügendem Unterricht wird die staatliche Anerkennung entzogen. Zudem kann die Einweisung der Lernenden, die sich noch in der obligatorischen Schulzeit befinden, in eine öffentliche Schule verfügt werden.
+## Absatz 2 23
+
+## 3 Die Dienststelle Gymnasialbildung prüft, ob das für die Kantonsschulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen erreicht wird. Bei ungenügendem Unterricht wird die staatliche Anerkennung entzogen. Zudem kann die Einweisung der Lernenden, die sich noch in der obligatorischen Schulzeit befinden, in eine öffentliche Schule verfügt werden.
 
 ### § 51 <a id="art-51"></a>
 
@@ -651,11 +667,9 @@ Angebote
 
 ## 3. Schuldienste
 
-### § 56 <a id="art-56"></a>
+§ 56 24         Schulberatung
 
-Schulpsychologischer Dienst
-
-## Die Inanspruchnahme des kantonalen Schulpsychologischen Dienstes richtet sich nach der Verordnung über die Schuldienste vom 21. Dezember 1999 5 .
+## Die Inanspruchnahme der kantonalen Schulberatung richtet sich nach der Verordnung über die Schuldienste vom 21. Dezember 1999 25 .
 
 ## XI. Schlussbestimmungen
 
@@ -663,7 +677,7 @@ Schulpsychologischer Dienst
 
 Rechtsmittel
 
-## 1 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung 6 und des Gesetzes über die Verwaltungsrechtspflege 7 schriftlich und begründet Beschwerde geführt werden.
+## 1 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung 26 und des Gesetzes über die Verwaltungsrechtspflege 27 schriftlich und begründet Beschwerde geführt werden.
 
 ## 2 Die Beschwerdefrist beträgt 20 Tage.
 
@@ -673,19 +687,17 @@ Aufhebung von Erlassen und Bestimmungen
 
 ## Folgende Erlasse und Bestimmungen werden aufgehoben:
 
-## a. Aufnahme- und Promotionsreglement der Gymnasien des Kantons Luzern vom 1. Juli 199 8 8
+## a. Aufnahme- und Promotionsreglement der Gymnasien des Kantons Luzern vom 1. Juli 1998 28 ,
 
-## b. Schulordnung für die Luzerner Kantonsschulen vom 24. Oktober 1973 9
+## b. Schulordnung für die Luzerner Kantonsschulen vom 24. Oktober 1973 29 ,
 
-## c. Aufnahme- und Promotionsreglement der Maturitätsschule für Erwachsene vom 7. Januar 1999 10
+## c. Aufnahme- und Promotionsreglement der Maturitätsschule für Erwachsene vom 7. Januar 1999 30 ,
 
-## d. Reglement über die Freifächer an den Gymnasien des Kantons Luzern vom 5. November 199 8 11
+## d. Reglement über die Freifächer an den Gymnasien des Kantons Luzern vom 5. November 1998 31 ,
 
-## e. Reglement für die Aufsichtskommissionen der Kantonsschulen und der Seminare vom 24. Februar 1972 12 , soweit es die Kantonsschulen betrifft.
+## e. Reglement für die Aufsichtskommissionen der Kantonsschulen und der Seminare vom 24. Februar 1972 32 , soweit es die Kantonsschulen betrifft.
 
-§ 58a 13       Übergangsbestimmung
-
-## Für Lernende, die sich bei Inkrafttreten dieser Verordnung in der siebten Klasse eines Gymnasiums des Kantons Luzern befinden, gelten im Schuljahr 2001/2002 die Bestimmungen des Aufnahme- und Promotionsreglements der Gymnasien des Kantons Luzern vom 1. Juli 1998 1 4 .
+## § 58a 33 <a id="art-58a"></a>
 
 ### § 59 <a id="art-59"></a>
 
@@ -705,38 +717,75 @@ Inkrafttreten
 
 1 SRL Nr. 501
 
-1a Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 1, 5, 9, 10, 12, 13, 39 und 50 die Bezeichnung «Bildungsdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+2 Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurden die Absätze 1 und 3 neu gefasst sowie Absatz 4 eingefügt.
 
-2 SRL Nr. 506
+3 SRL Nr. 506
 
-3 SRL Nr. 91
+4 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-4 SRL Nr. 412
+5 Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurde in den §§ 5, 9, 12, 39 und 50 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Gymnasialbildung» ersetzt.
 
-4a Eingefügt durch Änderung vom 20. September 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 295).
+6 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-5 SRL Nr. 408
+7 Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-6 SRL Nr. 501
+8 Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-7 SRL Nr. 40
+9 SRL Nr. 501
 
-8 G 1998 205 (SRL Nr. 505)
+10 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 1, 5, 9, 10, 12, 13, 39 und 50 die Bezeichnung «Bildungsdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
 
-9 V XVIII 727 (SRL Nr. 508)
+11 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-10 G 1999 5 (SRL Nr. 510)
+12 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-11 G 1998 431 (SRL Nr. 508a)
+13 SRL Nr. 73a
 
-12 G 1997 332 (SRL Nr. 504)
+14 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-13 Eingefügt durch Änderung vom 28. August 2001, in Kraft seit dem 1. August 2001 (G 2001 270).
+15 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-14 G 1998 205 (SRL Nr. 505) Tabelle der Änderungen der Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001 (G 2001 170)
+16 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+
+17 SRL Nr. 405b
+
+18 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+
+19 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+
+20 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+
+21 Eingefügt durch Änderung vom 20. September 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 295).
+
+22 Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+
+23 Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurden der Unterabsatz d eingefügt und Absatz 2 aufgehoben.
+
+24 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+
+25 SRL Nr. 408 26 SRL Nr. 501
+
+27 SRL Nr. 40
+
+28 G 1998 205 (SRL Nr. 505)
+
+29 V XVIII 727 (SRL Nr. 508)
+
+30 G 1999 5 (SRL Nr. 510)
+
+31 G 1998 431 (SRL Nr. 508a)
+
+32 G 1997 332 (SRL Nr. 504)
+
+33 Aufgehoben durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13). Tabelle der Änderungen der Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001 (G 2001 170)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
 | Änderung | Jahrgang | Jahrgang | Änderung |
 | Seite | Seite |
 | 1. | Änderung | 28. 8. 01 | — | G 2001 270 | § 58a | eingefügt |
+| 2. | Änderung | 20. 9. 05 | — | G 2005 295 | § 45a | eingefügt |
+| 3. | Änderung | 15. 1. 08 | — | G 2008 13 | § 58a | aufgehoben |
+| §§ 1, 4, 5, 10–13, 18–20, | geändert |
+
+38, 50, 56 Titel nach Titel II., §§ 9a, eingefügt 45b
