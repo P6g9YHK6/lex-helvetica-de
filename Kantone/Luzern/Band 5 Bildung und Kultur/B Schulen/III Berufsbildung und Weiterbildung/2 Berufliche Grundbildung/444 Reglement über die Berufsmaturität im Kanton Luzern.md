@@ -3,7 +3,7 @@ canton: "LU"
 nr: "444"
 title: "Reglement über die Berufsmaturität im Kanton Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/444"
-version_date: "2006-08-01"
+version_date: "2008-01-20"
 type: "Reglement"
 adopted: "2013-07-02"
 in_force_since: "2006-08-01"
@@ -16,7 +16,7 @@ vom 13. Juni 2006<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 <sup>1</sup>  ,
+gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 <sup>1</sup>   ,
 
 auf Antrag des Bildungs- und Kulturdepartementes,
 
@@ -28,7 +28,7 @@ I. Allgemeine Bestimmungen
 
 <sup>1</sup> Die Ausbildung an den Berufsmittelschulen bereitet auf die Berufsmaturität vor.
 
-<sup>2</sup> Inhalt, Struktur und Umfang des Unterrichts sowie die Berufsmaturitätsprüfung richten sich nach den Bestimmungen der eidgenössischen Verordnung über die Berufsmaturität (Berufsmaturitätsverordnung) vom 30. November 1998 <sup>2</sup>  , soweit diese im Folgenden nicht ergänzt werden.
+<sup>2</sup> Inhalt, Struktur und Umfang des Unterrichts sowie die Berufsmaturitätsprüfung richten sich nach den Bestimmungen der eidgenössischen Verordnung über die Berufsmaturität (Berufsmaturitätsverordnung) vom 30. November 1998 <sup>2</sup>   , soweit diese im Folgenden nicht ergänzt werden.
 
 <sup>3</sup> Es werden folgende Fachrichtungen angeboten:
 
@@ -100,11 +100,11 @@ i.    erlässt Wegleitungen über Prüfungsverlauf und -dauer in jedem Prüfungs
 
 Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken:
 
-6 = sehr gut   3 = ungenügend
+6 = sehr gut         3 = ungenügend
 
-5 = gut           2 = schwach
+5 = gut                 2 = schwach
 
-4 = genügend 1 = sehr schwach
+4 = genügend       1 = sehr schwach
 
 II. Lehrbegleitende Ausbildung zur Berufsmaturität
 
@@ -278,7 +278,7 @@ c.    die Summe der negativen Notenabweichungen von 4 höchstens zwei Mangelpunk
 
 <sup>1</sup> Wer die vorgeschriebene Ausbildung an einer Berufsmittelschule erfolgreich besucht hat, über einen Berufsabschluss verfügt und die Berufsmaturitätsprüfung bestanden hat, erhält das Berufsmaturitätszeugnis.
 
-<sup>2</sup> Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird vom Bildungs- und Kulturdepartement ausgestellt und von der Schulleitung mitunterzeichnet.
+<sup>2</sup> Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird von der Dienststelle Berufs- und Weiterbildung <sup>2a</sup>    ausgestellt und von der Schulleitung mitunterzeichnet.
 
 <sup>3</sup> Der Notenausweis enthält die Fachnoten der Berufsmaturitätsfächer und die Gesamtnote der Maturitätsprüfung.
 
@@ -314,7 +314,7 @@ VII. Besondere Bestimmungen
 
 ## § 33 Gebühr für das Aufnahmeverfahren <a id="art-33"></a>
 
-<sup>1</sup> Der Staat erhebt eine Gebühr für das Aufnahmeverfahren. Diese richtet sich nach der Schulgeldverordnung des Kantons Luzern <sup>3</sup>  .
+<sup>1</sup> Der Staat erhebt eine Gebühr für das Aufnahmeverfahren. Diese richtet sich nach der Schulgeldverordnung des Kantons Luzern <sup>3</sup>   .
 
 <sup>2</sup> Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist oder bei Nichterscheinen an der Aufnahmeprüfung wird die Prüfungsgebühr nicht zurückerstattet.
 
@@ -330,7 +330,7 @@ VII. Besondere Bestimmungen
 
 <sup>1</sup> Gegen Entscheide über die Ergebnisse der Berufsmaturitätsprüfung kann innert 20 Tagen bei der Berufs- und Fachmaturitätskommission Einsprache erhoben werden.
 
-<sup>2</sup> Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung <sup>4</sup>   schriftlich und begründet Beschwerde geführt werden.
+<sup>2</sup> Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung <sup>4</sup>    schriftlich und begründet Beschwerde geführt werden.
 
 <sup>3</sup> Die Beschwerdefrist beträgt 20 Tage.
 
@@ -338,7 +338,7 @@ VIII. Schlussbestimmungen
 
 ## § 36 Aufhebung eines Erlasses <a id="art-36"></a>
 
-Das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 <sup>5</sup>   wird aufgehoben.
+Das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 <sup>5</sup>    wird aufgehoben.
 
 ## § 37 Inkrafttreten <a id="art-37"></a>
 
@@ -353,6 +353,8 @@ Der Staatsschreiber: Viktor Baumeler * G 2006 143
 1 SRL Nr. 430
 
 2 SR 412.103.1
+
+2a Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
 
 3 SRL Nr. 544. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
