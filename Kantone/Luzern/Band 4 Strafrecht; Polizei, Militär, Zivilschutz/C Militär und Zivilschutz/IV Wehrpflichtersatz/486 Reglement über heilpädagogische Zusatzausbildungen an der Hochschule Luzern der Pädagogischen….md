@@ -3,7 +3,7 @@ canton: "LU"
 nr: "486"
 title: "Reglement über heilpädagogische Zusatzausbildungen an der Hochschule Luzern der Pädagogischen Hochschule Zentralschweiz"
 link: "https://www.lexfind.ch/fe/de/tol/10068"
-version_date: "2006-08-01"
+version_date: "2008-01-20"
 type: "Reglement"
 in_force_since: "2006-08-01"
 source_format: "pdf"
@@ -249,7 +249,9 @@ Im Rahmen jeder Ausbildung ist eine Diplomarbeit zu verfassen. Mit der Diplomarb
 
 <sup>1</sup> Die Diplomurkunde enthält eine Umschreibung des abgeschlossenen Ausbildungsbereichs, die Prüfungsteile und die erreichten Qualifikationen.
 
-<sup>2</sup> Sie wird vom Bildungs- und Kulturdepartement <sup>18</sup>    des Kantons Luzern ausgestellt und von der Studiengangleitung mitunterzeichnet.
+<sup>2</sup> Sie wird von der Dienststelle Hochschulbildung, Kultur und Sport des Bildungs- und Kulturdepartementes
+
+<sup>18</sup> des Kantons Luzern ausgestellt und von der Studiengangleitung mitunterzeichnet.
 
 ## § 24 <sup>19</sup> Zulassung zur Unterrichtstätigkeit <a id="art-24"></a>
 
@@ -327,7 +329,9 @@ c.    Psychologie.
 
 Die Diplomprüfung umfasst als Prüfungsbereiche
 
-a.    je eine Prüfung in den Hauptfächern Didaktik/Pädagogik, Heilpädagogik und Psychologie gemäss § 33, b.   die Wahlpflichtlektüre gemäss den §§ 18 und 34,
+a.    je eine Prüfung in den Hauptfächern Didaktik/Pädagogik, Heilpädagogik und Psychologie gemäss § 33,
+
+b.   die Wahlpflichtlektüre gemäss den §§ 18 und 34,
 
 c.    die Diplomarbeit gemäss § 20,
 
@@ -395,9 +399,7 @@ e.    Selbststudium.
 
 <sup>2</sup> Hauptfächer sind
 
-a.    Didaktik/Pädagogik,
-
-b.   Heilpädagogik/Heilpädagogische Praxisberatung,
+a.    Didaktik/Pädagogik, b.   Heilpädagogik/Heilpädagogische Praxisberatung,
 
 c.    Psychologie.
 
@@ -449,7 +451,7 @@ VI. Besondere Bestimmungen
 
 <sup>1</sup> Wer innerhalb von drei Jahren nach Beendigung einer heilpädagogischen Zusatzausbildung aus dem öffentlichen Schuldienst ausscheidet, hat die Kosten für die Stellvertretungen anteilsmässig zurückzuerstatten.
 
-<sup>2</sup> Das Bildungs- und Kulturdepartement <sup>28</sup>    kann in Absprache mit der betroffenen Gemeinde in begründeten Fällen auf eine Rückerstattung der Kosten verzichten.
+<sup>2</sup> Das Bildungs- und Kulturdepartement <sup>28</sup> kann in Absprache mit der betroffenen Gemeinde in begründeten Fällen auf eine Rückerstattung der Kosten verzichten.
 
 ## § 63 Rechtsmittel <a id="art-63"></a>
 
@@ -473,9 +475,7 @@ d.   Reglement für die Zusatzausbildung von Lehrpersonen für Werkschulen und f
 
 ## § 65 Inkrafttreten <a id="art-65"></a>
 
-Das Reglement tritt am 1. Juli 2000 in Kraft. Es ist zu veröffentlichen.
-
-Luzern, 30. Mai 2000
+Das Reglement tritt am 1. Juli 2000 in Kraft. Es ist zu veröffentlichen. Luzern, 30. Mai 2000
 
 Im Namen des Regierungsrates
 
@@ -517,7 +517,7 @@ Der Staatsschreiber: Viktor Baumeler * G 2000 209. Fassung des Titels gemäss Ä
 
 17 Fassung gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. August 2006 (G 2006 244).
 
-18 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+18 Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Hochschulbildung, Kultur und Sport des Bildungs- und Kulturdepartementes» ersetzt.
 
 19 Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 421).
 

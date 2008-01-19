@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2006-08-01"
+version_date: "2008-01-20"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -16,7 +16,7 @@ vom 6. Juni 2006<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 <sup>1</sup>  ,
+gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 <sup>1</sup>   ,
 
 auf Antrag des Bildungs- und Kulturdepartementes,
 
@@ -26,7 +26,11 @@ I. Allgemeines
 
 ## § 1 Zweck und Geltungsbereich <a id="art-1"></a>
 
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 <sup>2</sup> und des kantonalen Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 <sup>3</sup>  .
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002
+
+<sup>2</sup> und des kantonalen Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 <sup>3</sup>   .
+
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung ist die zuständige Dienststelle gemäss § 38 des Gesetzes über die Berufsbildung und die Weiterbildung <sup>3</sup>   . <sup>3a</sup>
 
 ## § 2 Berufsbildungspartner <a id="art-2"></a>
 
@@ -38,37 +42,37 @@ Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Berufsbildung v
 
 <sup>1</sup> Der Kanton unterstützt die Zusammenarbeit der Berufsbildungspartner bezüglich Information, Bildungsangeboten, Einrichtungen, Qualitätssicherung und Qualifizierung durch die Förderung von Synergieeffekten, durch den Einbezug der Partner bei der Planung und Vorbereitung von wichtigen Entscheiden und durch die Förderung von Vereinbarungen über gemeinsame Bildungs- und Beratungsangebote.
 
-<sup>2</sup> Der Kanton erfüllt seine Aufgaben in enger Zusammenarbeit mit den anderen Kantonen. Er wirkt in interkantonalen Einrichtungen mit und sorgt durch Vereinbarungen und Absprachen für den bedarfsgerechten Zugang der Bevölkerung zu den Bildungseinrichtungen.
+<sup>2</sup> Der Kanton erfüllt seine Aufgaben in enger Zusammenarbeit mit den anderen Kantonen. Er wirkt in interkantonalen Einrichtungen mit und sorgt durch Vereinbarungen und Absprachen für den bedarfsgerechten Zugang der Bevölkerung zu den Bildungseinrichtungen. II. Berufliche Grundbildung
 
-II. Berufliche Grundbildung 1. Bildung in beruflicher Praxis
+1\. Bildung in beruflicher Praxis
 
 ## § 4 Zulassung zur Berufslehre <a id="art-4"></a>
 
-Zur Berufslehre wird zugelassen, wer die allgemeine Schulpflicht erfüllt hat, mindestens 15 Jahre alt ist und die Anforderungen an den gewählten Beruf erfüllt. Über Ausnahmen entscheidet das Amt für Berufsbildung.
+Zur Berufslehre wird zugelassen, wer die allgemeine Schulpflicht erfüllt hat, mindestens 15 Jahre alt ist und die Anforderungen an den gewählten Beruf erfüllt. Über Ausnahmen entscheidet die Dienststelle Berufs- und Weiterbildung <sup>3b</sup>   .
 
 ## § 5 Lehrvertrag <a id="art-5"></a>
 
-<sup>1</sup> Der Lehrvertrag ist mit dem vom Kanton zur Verfügung gestellten Vertragsformular abzuschliessen und dem Amt für Berufsbildung in der Regel bis Ende Mai, spätestens jedoch vor Beginn des Schuljahres zur Genehmigung einzureichen.
+<sup>1</sup> Der Lehrvertrag ist mit dem vom Kanton zur Verfügung gestellten Vertragsformular abzuschliessen und der Dienststelle Berufs- und Weiterbildung in der Regel bis Ende Mai, spätestens jedoch vor Beginn des Schuljahres zur Genehmigung einzureichen.
 
-<sup>2</sup> Das Amt für Berufsbildung genehmigt den Lehrvertrag, wenn die gesetzlichen Voraussetzungen erfüllt sind.
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung genehmigt den Lehrvertrag, wenn die gesetzlichen Voraussetzungen erfüllt sind.
 
 ## § 6 Beginn der Berufslehre <a id="art-6"></a>
 
-Die Lehre beginnt frühestens am 1. Juli und spätestens bei Unterrichtsaufnahme der Berufsfachschulen und der Berufsmittelschulen im Kanton Luzern. Über Ausnahmen entscheidet das Amt für Berufsbildung nach Anhören der zu besuchenden Schulen.
+Die Lehre beginnt frühestens am 1. Juli und spätestens bei Unterrichtsaufnahme der Berufsfachschulen und der Berufsmittelschulen im Kanton Luzern. Über Ausnahmen entscheidet die Dienststelle Berufs- und Weiterbildung nach Anhören der zu besuchenden Schulen.
 
 ## § 7 Erteilung der Bildungsbewilligung <a id="art-7"></a>
 
-<sup>1</sup> Anbieter der Bildung in beruflicher Praxis haben vor dem Abschluss von Lehrverträgen beim Amt für Berufsbildung um eine Bildungsbewilligung nachzusuchen.
+<sup>1</sup> Anbieter der Bildung in beruflicher Praxis haben vor dem Abschluss von Lehrverträgen bei der Dienststelle Berufs- und Weiterbildung um eine Bildungsbewilligung nachzusuchen.
 
-<sup>2</sup> Das Amt für Berufsbildung erteilt die Bildungsbewilligung, wenn die gesetzlichen Voraussetzungen erfüllt sind. Die Bildungsbewilligung kann befristet oder mit Auflagen verbunden werden, um den Ausbildungserfolg sicherzustellen.
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung erteilt die Bildungsbewilligung, wenn die gesetzlichen Voraussetzungen erfüllt sind. Die Bildungsbewilligung kann befristet oder mit Auflagen verbunden werden, um den Ausbildungserfolg sicherzustellen.
 
 ## § 8 Verweigerung und Entzug der Bildungsbewilligung <a id="art-8"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung kann die Bildungsbewilligung verweigern oder entziehen, wenn die Bildung in beruflicher Praxis ungenügend ist oder wenn die Berufsbildnerinnen und Berufsbildner nicht über die notwendigen fachlichen und persönlichen Eigenschaften verfügen, sie betriebliche oder andere gesetzliche Voraussetzungen nicht erfüllen oder ihre Pflichten verletzen.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kann die Bildungsbewilligung verweigern oder entziehen, wenn die Bildung in beruflicher Praxis ungenügend ist oder wenn die Berufsbildnerinnen und Berufsbildner nicht über die notwendigen fachlichen und persönlichen Eigenschaften verfügen, sie betriebliche oder andere gesetzliche Voraussetzungen nicht erfüllen oder ihre Pflichten verletzen.
 
-<sup>2</sup> Wird die Bildungsbewilligung entzogen, haben die Parteien den Lehrvertrag unverzüglich aufzulösen. Will die lernende Person die Ausbildung weiterführen, ist das Amt für Berufsbildung bei der Suche nach einem neuen Lernort behilflich.
+<sup>2</sup> Wird die Bildungsbewilligung entzogen, haben die Parteien den Lehrvertrag unverzüglich aufzulösen. Will die lernende Person die Ausbildung weiterführen, ist die Dienststelle Berufs- und Weiterbildung bei der Suche nach einem neuen Lernort behilflich.
 
-<sup>3</sup> Bei Lehrbetriebsverbünden kann sich der Entzug der Bildungsbewilligung auf einzelne fehlbare Lehrbetriebe beschränken, sofern die übrigen Lehrbetriebe in der Lage sind, die gesetzlichen Anforderungen zu erfüllen. Das Amt für Berufsbildung unterstützt diese Lehrbetriebe bei der Weiterführung der Bildung in beruflicher Praxis.
+<sup>3</sup> Bei Lehrbetriebsverbünden kann sich der Entzug der Bildungsbewilligung auf einzelne fehlbare Lehrbetriebe beschränken, sofern die übrigen Lehrbetriebe in der Lage sind, die gesetzlichen Anforderungen zu erfüllen. Die Dienststelle Berufs- und Weiterbildung unterstützt diese Lehrbetriebe bei der Weiterführung der Bildung in beruflicher Praxis.
 
 <sup>2.</sup> Überbetriebliche Kurse
 
@@ -84,23 +88,23 @@ Die Lehre beginnt frühestens am 1. Juli und spätestens bei Unterrichtsaufnahme
 
 ## § 10 Kontrollrechte <a id="art-10"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung überwacht die Qualität der überbetrieblichen Kurse. Hat es Zweifel an deren Qualität, kann es bei den Lernenden und den Anbietern der Bildung in beruflicher Praxis Erhebungen durchführen.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung überwacht die Qualität der überbetrieblichen Kurse. Hat sie Zweifel an deren Qualität, kann sie bei den Lernenden und den Anbietern der Bildung in beruflicher Praxis Erhebungen durchführen.
 
-<sup>2</sup> Bei Mängeln ergreift das Amt für Berufsbildung die notwendigen Verbesserungsmassnahmen. Es kann im Bedarfsfall die Durchführung überbetrieblicher Kurse anderen Organisationen der Arbeitswelt, Berufsfachschulen oder Dritten übertragen.
+<sup>2</sup> Bei Mängeln ergreift die Dienststelle Berufs- und Weiterbildung die notwendigen Verbesserungsmassnahmen. Sie kann im Bedarfsfall die Durchführung überbetrieblicher Kurse anderen Organisationen der Arbeitswelt, Berufsfachschulen oder Dritten übertragen.
 
-<sup>3</sup> Dem Amt für Berufsbildung ist Zutritt zu den Einrichtungen der überbetrieblichen Kurse und Einsitz in die Kurskommissionen zu gewähren.
+<sup>3</sup> Der Dienststelle Berufs- und Weiterbildung ist Zutritt zu den Einrichtungen der überbetrieblichen Kurse und Einsitz in die Kurskommissionen zu gewähren.
 
 <sup>3.</sup> Aufsicht und Beratung
 
 ## § 11 Allgemeines <a id="art-11"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung beaufsichtigt und berät die Anbieter der Bildung in beruflicher Praxis und der überbetrieblichen Kurse gemäss den gesetzlichen Vorgaben. Die dafür eingesetzten betrieblichen Ausbildungsberaterinnen und -berater werden bei Bedarf durch Fachberaterinnen und -berater unterstützt.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung beaufsichtigt und berät die Anbieter der Bildung in beruflicher Praxis und der überbetrieblichen Kurse gemäss den gesetzlichen Vorgaben. Die dafür eingesetzten betrieblichen Ausbildungsberaterinnen und -berater werden bei Bedarf durch Fachberaterinnen und -berater unterstützt.
 
-<sup>2</sup> Die Anbieter der Bildung in beruflicher Praxis haben dem Amt für Berufsbildung die erforderlichen Auskünfte zu erteilen und den Besuch der Lernorte zuzulassen.
+<sup>2</sup> Die Anbieter der Bildung in beruflicher Praxis haben der Dienststelle Berufs- und Weiterbildung die erforderlichen Auskünfte zu erteilen und den Besuch der Lernorte zuzulassen.
 
-<sup>3</sup> Das Amt für Berufsbildung kann den Anbietern der Bildung in beruflicher Praxis die Anwendung bestimmter Instrumente vorschreiben, um einen geordneten und effizienten Vollzug der beruflichen Grundbildung zu gewährleisten.
+<sup>3</sup> Die Dienststelle Berufs- und Weiterbildung kann den Anbietern der Bildung in beruflicher Praxis die Anwendung bestimmter Instrumente vorschreiben, um einen geordneten und effizienten Vollzug der beruflichen Grundbildung zu gewährleisten.
 
-<sup>4</sup> Das Amt für Berufsbildung erteilt Anbietern der Bildung in beruflicher Praxis und Lernenden Auskunft und Beratung in allen Fragen der beruflichen Grundbildung.
+<sup>4</sup> Die Dienststelle Berufs- und Weiterbildung erteilt Anbietern der Bildung in beruflicher Praxis und Lernenden Auskunft und Beratung in allen Fragen der beruflichen Grundbildung.
 
 ## § 12 Lehraufsicht <a id="art-12"></a>
 
@@ -116,19 +120,19 @@ d.   Auswertung der Ergebnisse der Qualifikationsverfahren.
 
 <sup>2</sup> Die betrieblichen Ausbildungsberaterinnen und -berater können in begründeten Fällen auch Betriebe ohne Bildungsbewilligung besuchen, um festzustellen, ob nicht genehmigte Ausbildungsverhältnisse bestehen, die der Berufsbildungsgesetzgebung unterstellt sind.
 
-<sup>3</sup> Bei Streitigkeiten der Lehrvertragsparteien versucht das Amt für Berufsbildung zu vermitteln. Für Entscheide in solchen Streitsachen sind die Gerichte zuständig.
+<sup>3</sup> Bei Streitigkeiten der Lehrvertragsparteien versucht die Dienststelle Berufs- und Weiterbildung zu vermitteln. Für Entscheide in solchen Streitsachen sind die Gerichte zuständig.
 
 ## § 13 Zwischenqualifizierungen <a id="art-13"></a>
 
-<sup>1</sup> Auf Antrag der Berufsfachschule, des Anbieters der Bildung in beruflicher Praxis, des oder der Lernenden oder der Erziehungsberechtigten kann das Amt für Berufsbildung eine Zwischenqualifizierung anordnen, um allfällige Ausbildungsmängel, welche den Erfolg der beruflichen Grundbildung gefährden, festzustellen und Massnahmen dagegen zu ergreifen.
+<sup>1</sup> Auf Antrag der Berufsfachschule, des Anbieters der Bildung in beruflicher Praxis, des oder der Lernenden oder der Erziehungsberechtigten kann die Dienststelle Berufs- und Weiterbildung eine Zwischenqualifizierung anordnen, um allfällige Ausbildungsmängel, welche den Erfolg der beruflichen Grundbildung gefährden, festzustellen und Massnahmen dagegen zu ergreifen.
 
-<sup>2</sup> Werden Ausbildungsmängel festgestellt, für die der Anbieter der Bildung in beruflicher Praxis einzustehen hat, werden ihm die Kosten der Zwischenqualifizierung auferlegt. Der Entscheid liegt beim Amt für Berufsbildung.
+<sup>2</sup> Werden Ausbildungsmängel festgestellt, für die der Anbieter der Bildung in beruflicher Praxis einzustehen hat, werden ihm die Kosten der Zwischenqualifizierung auferlegt. Der Entscheid liegt bei der Dienststelle Berufs- und Weiterbildung.
 
 ## § 14 Anordnung von qualitätssichernden Massnahmen <a id="art-14"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung kann einen Anbieter der Bildung in beruflicher Praxis, dessen Bildungsangebot mangelhaft ist, zum Einsatz qualitätssichernder Instrumente verpflichten oder selber qualitätssichernde Massnahmen treffen. Die entstehenden Kosten können dem Anbieter der Bildung in beruflicher Praxis auferlegt werden.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kann einen Anbieter der Bildung in beruflicher Praxis, dessen Bildungsangebot mangelhaft ist, zum Einsatz qualitätssichernder Instrumente verpflichten oder selber qualitätssichernde Massnahmen treffen. Die entstehenden Kosten können dem Anbieter der Bildung in beruflicher Praxis auferlegt werden.
 
-<sup>2</sup> Ist der Erfolg der beruflichen Grundbildung wegen mangelnder Leistungen der oder des Lernenden in Frage gestellt, treffen der Anbieter der Bildung in beruflicher Praxis und die Berufsfachschule die notwendigen Massnahmen. Das Amt für Berufsbildung kann beigezogen werden.
+<sup>2</sup> Ist der Erfolg der beruflichen Grundbildung wegen mangelnder Leistungen der oder des Lernenden in Frage gestellt, treffen der Anbieter der Bildung in beruflicher Praxis und die Berufsfachschule die notwendigen Massnahmen. Die Dienststelle Berufs- und Weiterbildung kann beigezogen werden.
 
 <sup>4.</sup> Schulische Bildungsangebote
 
@@ -158,7 +162,9 @@ c.    Integrations-Brückenangebote mit dem Schwerpunkt auf der soziokulturell-s
 
 ## § 17 Aufnahme <a id="art-17"></a>
 
-<sup>1</sup> Schulabgängerinnen und -abgänger ohne Ausbildungsplatz werden im Rahmen der bewilligten Klassen in ein Brückenangebot aufgenommen, wenn a.    sie nachweisen können, dass sie sich in zumutbarem Rahmen um eine Lehrstelle oder um die Aufnahme in eine weiterführende Schule bemüht haben, und
+<sup>1</sup> Schulabgängerinnen und -abgänger ohne Ausbildungsplatz werden im Rahmen der bewilligten Klassen in ein Brückenangebot aufgenommen, wenn
+
+a.    sie nachweisen können, dass sie sich in zumutbarem Rahmen um eine Lehrstelle oder um die Aufnahme in eine weiterführende Schule bemüht haben, und
 
 b.   ersichtlich ist, dass sie die für ein ganzjähriges Brückenangebot nötige Lernbereitschaft und Motivation mitbringen.
 
@@ -188,15 +194,13 @@ e.    die Zusammenarbeit mit allen wichtigen Partnern.
 
 ## § 21 Koordinationsorgan <a id="art-21"></a>
 
-<sup>1</sup> Je eine Vertretung des Amtes für Volksschulbildung, des Amtes für Berufsbildung und der Berufs-, Studien- und Laufbahnberatung sowie die Leitung der Brückenangebote, die den Vorsitz hat, bilden das Koordinationsorgan für die Brückenangebote. Kantonale Vertretungen der Bereiche Wirtschaft und Arbeit sowie Soziales können beigezogen werden. Sie wirken beratend mit.
+<sup>1</sup> Eine Vertretung der Dienststelle Volksschulbildung, mindestens eine Vertretung der Dienststelle Berufs- und Weiterbildung sowie die Leitung der Brückenangebote, die den Vorsitz hat, bilden das Koordinationsorgan für die Brückenangebote. Kantonale Vertretungen der Bereiche Wirtschaft und Arbeit sowie Soziales können beigezogen werden. Sie wirken beratend mit. <sup>3c</sup>
 
 <sup>2</sup> Das Koordinationsorgan nimmt insbesondere folgende Aufgaben wahr:
 
-a.    es wirkt im Rahmen der Zusammenarbeit der Zentralschweizer Kantone bei der Weiterentwicklung der Brückenangebote mit,
+a.    es wirkt im Rahmen der Zusammenarbeit der Zentralschweizer Kantone bei der Weiterentwicklung der Brückenangebote mit, b.   es koordiniert das quantitative und qualitative Angebot an Brückenangeboten und nimmt bei beschränkten Ausbildungsplätzen gegebenenfalls Umteilungen an andere Brückenangebote oder Standorte vor,
 
-b.   es koordiniert das quantitative und qualitative Angebot an Brückenangeboten und nimmt bei beschränkten Ausbildungsplätzen gegebenenfalls Umteilungen an andere Brückenangebote oder Standorte vor,
-
-c.    es nimmt zuhanden des Amtes für Berufsbildung oder des Bildungs- und Kulturdepartementes Stellung zu inhaltlichen und organisatorischen Fragen der Brückenangebote.
+c.    es nimmt zuhanden der Dienststelle Berufs- und Weiterbildung oder des Bildungs- und Kulturdepartementes Stellung zu inhaltlichen und organisatorischen Fragen der Brückenangebote.
 
 b. Berufsfachschulen
 
@@ -218,25 +222,25 @@ c. Berufsmittelschulen
 
 ## § 25 <a id="art-25"></a>
 
-<sup>1</sup> Für die Berufsmittelschulen gilt das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 <sup>4</sup>  .
+<sup>1</sup> Für die Berufsmittelschulen gilt das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 <sup>4</sup>   .
 
-<sup>2</sup> Für die Vorbereitung, Durchführung und Überwachung der Berufsmaturität und der Fachmaturität sowie für weitere übertragene Aufgaben im Berufs- und Fachmittelschulbereich wählt der Regierungsrat eine Berufs- und Fachmaturitätskommission mit neun bis dreizehn Mitgliedern und bezeichnet deren Präsidenten oder Präsidentin. Eine Vertretung des Amtes für Berufsbildung gehört der Kommission von Amtes wegen an.
+<sup>2</sup> Für die Vorbereitung, Durchführung und Überwachung der Berufsmaturität und der Fachmaturität sowie für weitere übertragene Aufgaben im Berufs- und Fachmittelschulbereich wählt der Regierungsrat eine Berufs- und Fachmaturitätskommission mit neun bis dreizehn Mitgliedern und bezeichnet deren Präsidenten oder Präsidentin. Eine Vertretung der Dienststelle Berufs- und Weiterbildung gehört der Kommission von Amtes wegen an.
 
-<sup>3</sup> Die Berufs- und Fachmaturitätskommission bildet aus ihrer Mitte einen leitenden Ausschuss von fünf Mitgliedern, der insbesondere über die Aufnahme, die Schlussprüfungen sowie über Einsprachen entscheidet. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder die Kommissionspräsidentin. Die Vertretung des Amtes für Berufsbildung gehört dem Ausschuss an.
+<sup>3</sup> Die Berufs- und Fachmaturitätskommission bildet aus ihrer Mitte einen leitenden Ausschuss von fünf Mitgliedern, der insbesondere über die Aufnahme, die Schlussprüfungen sowie über Einsprachen entscheidet. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder die Kommissionspräsidentin. Die Vertretung der Dienststelle Berufs- und Weiterbildung gehört dem Ausschuss an. d. Fachmittelschulen
 
-d. Fachmittelschulen
+## § 26 <sup>4a</sup> Schulorte <a id="art-26"></a>
 
-## § 26 Schulorte <a id="art-26"></a>
+Der Kanton Luzern führt Fachmittelschulen in Baldegg, Luzern und Sursee sowie Wirtschaftsmittelschulen in Luzern und Willisau.
 
-Im Kanton Luzern bestehen Fachmittelschulen in Baldegg und Sursee (Träger: Kanton Luzern) und in Luzern (Trägerin: Stadt Luzern) sowie Handelsmittelschulen in Willisau (Träger: Kanton Luzern) und in Luzern (Trägerin: Stadt Luzern).
+## . 6a
 
-## § 27 Rechtsverweis <a id="art-27"></a>
+### § 27 Rechtsverweis <a id="art-27"></a>
 
-<sup>1</sup> Für die Fachmittelschulen gilt das Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 <sup>5</sup>  . Führt der Besuch der Schule zu einem Berufsabschluss im Sinn des Berufsbildungsgesetzes, finden zusätzlich die Vorschriften über die berufliche Grundbildung sinngemäss Anwendung.
+<sup>1</sup> Für die Fachmittelschulen gilt das Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 <sup>5</sup>   . Führt der Besuch der Schule zu einem Berufsabschluss im Sinn des Berufsbildungsgesetzes, finden zusätzlich die Vorschriften über die berufliche Grundbildung sinngemäss Anwendung.
 
-<sup>2</sup> Für die Handelsmittelschulen gilt das Reglement über die Handelsmittelschulen des Kantons Luzern vom 6. Mai 1999 <sup>6</sup>  .
+<sup>2</sup> Für die Wirtschaftsmittelschulen gilt das Reglement über die Aufnahme, die Promotion und die Diplomprüfungen an den Wirtschaftsmittelschulen des Kantons Luzern vom 3. Juli 2007 <sup>6</sup>
 
-## § 28 Praktikum <a id="art-28"></a>
+### § 28 Praktikum <a id="art-28"></a>
 
 <sup>1</sup> Die Schule sorgt für eine genügende Anzahl geeigneter Praktikumsplätze für die berufspraktische Ausbildung.
 
@@ -244,79 +248,79 @@ Im Kanton Luzern bestehen Fachmittelschulen in Baldegg und Sursee (Träger: Kant
 
 <sup>3</sup> Der Praktikumsvertrag ist mit dem vom Kanton zur Verfügung gestellten Vertragsformular abzuschliessen.
 
-<sup>4</sup> Der Praktikumsvertrag ist dem Amt für Berufsbildung zur Genehmigung einzureichen, sofern das Praktikum länger als sechs Monate dauert. Das Amt für Berufsbildung genehmigt den Vertrag, wenn die gesetzlichen Voraussetzungen erfüllt sind.
+<sup>4</sup> Der Praktikumsvertrag ist der Dienststelle Berufs- und Weiterbildung zur Genehmigung einzureichen, sofern das Praktikum länger als sechs Monate dauert. Die Dienststelle Berufs- und Weiterbildung genehmigt den Vertrag, wenn die gesetzlichen Voraussetzungen erfüllt sind.
 
 <sup>5.</sup> Unterricht
 
-## § 29 Geltungsbereich <a id="art-29"></a>
+### § 29 Geltungsbereich <a id="art-29"></a>
 
 Die Bestimmungen der §§ 30–45 gelten für die Berufsfachschulen und sinngemäss auch für die Berufsmittelschulen, die Fachmittelschulen und die Brückenangebote, soweit nichts anders geregelt wird.
 
 a. Organisation
 
-## § 30 Schulorte <a id="art-30"></a>
+### § 30 Schulorte <a id="art-30"></a>
 
-<sup>1</sup> Das Bildungs- und Kulturdepartement legt auf Antrag des Amtes für Berufsbildung die Schulorte für die einzelnen Berufe fest. Vorbehalten bleiben ausserkantonale Schulorte, die durch interkantonale Absprache festgelegt werden.
+<sup>1</sup> Das Bildungs- und Kulturdepartement legt auf Antrag der Dienststelle Berufs- und Weiterbildung die Schulorte für die einzelnen Berufe fest. Vorbehalten bleiben ausserkantonale Schulorte, die durch interkantonale Absprache festgelegt werden.
 
-<sup>2</sup> Lernende mit Lehrvertrag haben den Unterricht an jener Berufsfachschule zu besuchen, welcher der Beruf zugewiesen ist. Über Ausnahmen entscheidet im Einzelfall das Amt für Berufsbildung nach Rücksprache mit den betroffenen Schulleitungen und den Anbietern der Bildung in beruflicher Praxis.
+<sup>2</sup> Lernende mit Lehrvertrag haben den Unterricht an jener Berufsfachschule zu besuchen, welcher der Beruf zugewiesen ist. Über Ausnahmen entscheidet im Einzelfall die Dienststelle Berufs- und Weiterbildung nach Rücksprache mit den betroffenen Schulleitungen und den Anbietern der Bildung in beruflicher Praxis.
 
-## § 31 Ausserkantonale Lernende <a id="art-31"></a>
+### § 31 Ausserkantonale Lernende <a id="art-31"></a>
 
 <sup>1</sup> Die Aufnahme von Lernenden mit ausserkantonalem Lehrbetriebsort an Berufsfachschulen des Kantons Luzern richtet sich nach den interkantonalen Abkommen.
 
-<sup>2</sup> Über die Aufnahme ausserkantonaler Lernender im Einzelfall entscheidet das Amt für Berufsbildung.
+<sup>2</sup> Über die Aufnahme ausserkantonaler Lernender im Einzelfall entscheidet die Dienststelle Berufs- und Weiterbildung.
 
-## § 32 Schulbesuch <a id="art-32"></a>
+### § 32 Schulbesuch <a id="art-32"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung meldet die Lernenden nach der Genehmigung des Lehrvertrags bei der Berufsfachschule an.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung meldet die Lernenden nach der Genehmigung des Lehrvertrags bei der Berufsfachschule an.
 
-<sup>2</sup> Die Lernenden haben den Unterricht von Lehrbeginn weg zu besuchen. Kann der Unterricht aus betrieblichen Gründen nicht von Anfang an besucht werden, ist vorher die Bewilligung des Amtes für Berufsbildung einzuholen.
+<sup>2</sup> Die Lernenden haben den Unterricht von Lehrbeginn weg zu besuchen. Kann der Unterricht aus betrieblichen Gründen nicht von Anfang an besucht werden, ist vorher die Bewilligung der Dienststelle Berufs- und Weiterbildung einzuholen.
 
-<sup>3</sup> Können sich die Lehrvertragsparteien über den Besuch von Förderangeboten oder der Berufsmittelschule nicht einigen, entscheidet das Amt für Berufsbildung.
+<sup>3</sup> Können sich die Lehrvertragsparteien über den Besuch von Förderangeboten oder der Berufsmittelschule nicht einigen, entscheidet die Dienststelle Berufs- und Weiterbildung.
 
 b. Betriebliche Bestimmungen
 
-## § 33 Lehrmittel und Schulmaterial <a id="art-33"></a>
+### § 33 Lehrmittel und Schulmaterial <a id="art-33"></a>
 
 <sup>1</sup> In der beruflichen Grundbildung tragen die Lernenden die Kosten für persönliche Lehrmittel, wie Bücher und Kopien, und persönliches Schulmaterial, soweit dafür gemäss Lehrvertrag nicht der Anbieter der Bildung in beruflicher Praxis aufkommt. Das Bildungs- und Kulturdepartement legt einen Höchstbetrag fest.
 
 <sup>2</sup> In der höheren Berufsbildung und in der Weiterbildung tragen die Lernenden die Kosten für Lehrmittel und persönliches Schulmaterial.
 
-## § 34 Prüfungen <a id="art-34"></a>
+### § 34 Prüfungen <a id="art-34"></a>
 
 <sup>1</sup> Die Lernenden haben die von den Lehrpersonen angeordneten Prüfungen zu absolvieren.
 
 <sup>2</sup> Gegen Lernende, die gegen Prüfungsregeln oder Anordnungen von Prüfenden verstossen, können Disziplinarmassnahmen verfügt werden.
 
-## § 35 Urlaub und Dispensation <a id="art-35"></a>
+### § 35 Urlaub und Dispensation <a id="art-35"></a>
 
 <sup>1</sup> Die Schulleitung kann Lernenden auf begründetes Gesuch hin und mit dem Einverständnis des Anbieters der Bildung in beruflicher Praxis Urlaub erteilen oder sie vom Besuch einzelner Fächer dispensieren.
 
 <sup>2</sup> Die Schulleitung erlässt dazu Richtlinien.
 
-## § 36 Absenzen <a id="art-36"></a>
+### § 36 Absenzen <a id="art-36"></a>
 
 <sup>1</sup> Lernende, die dem Unterricht fernbleiben, ohne vorher Urlaub oder Dispens erhalten zu haben, haben ihre Absenz nachträglich schriftlich zu begründen. In der beruflichen Grundbildung sind die Anbieter der Bildung in beruflicher Praxis über unbegründete Absenzen umgehend zu informieren. Die Schulleitung erlässt dazu Richtlinien.
 
 <sup>2</sup> Gegen Lernende, die dem Unterricht unbegründet fernbleiben, können Disziplinarmassnahmen verfügt werden.
 
-## § 37 Sicherheit <a id="art-37"></a>
+### § 37 Sicherheit <a id="art-37"></a>
 
 <sup>1</sup> Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
 
-<sup>2</sup> Kann die betriebliche Sicherheit durch andere Schutzmassnahmen nicht gewährleistet werden, kann die Schulleitung zur Verhinderung oder Ahndung von Straftaten nach Rücksprache mit dem Amt für Berufsbildung und dem kantonalen Datenschutzbeauftragten Videoanlagen zur Überwachung einzelner Bereiche der Schulanlage anbringen.
+<sup>2</sup> Kann die betriebliche Sicherheit nicht durch andere Schutzmassnahmen gewährleistet werden, kann die Schulleitung zur Verhinderung oder Ahndung von Straftaten nach Rücksprache mit dem kantonalen Datenschutzbeauftragten und im Einverständnis mit der Leitung der Dienststelle Berufs- und Weiterbildung Videoanlagen zur Überwachung von Teilen der Schulanlage anbringen. <sup>6b</sup>
 
 <sup>3</sup> Bei der Durchführung der Videoüberwachung sind die Empfehlungen des kantonalen Datenschutzbeauftragten zu beachten. Die erhobenen Daten sind, sofern sie in konkreten Fällen nicht den Strafverfolgungsbehörden übergeben werden müssen, innert fünf Tagen zu vernichten.
 
 <sup>6.</sup> Förderangebote
 
-## § 38 Organisation <a id="art-38"></a>
+### § 38 Organisation <a id="art-38"></a>
 
 <sup>1</sup> Die Organisation der Förderangebote liegt bei der einzelnen Schule. Die Angebote werden kantonal koordiniert.
 
 <sup>2</sup> Stütz- und Freikurse sind nach Möglichkeit so anzusetzen, dass sie die Arbeitszeit im Betrieb nicht beeinträchtigen. Die Anbieter der Bildung in beruflicher Praxis sind vorher anzuhören. In jedem Fall darf der Umfang der Kurse während der Arbeitszeit durchschnittlich einen halben Tag pro Woche nicht übersteigen.
 
-## § 39 Lernende mit besonderen Begabungen <a id="art-39"></a>
+### § 39 Lernende mit besonderen Begabungen <a id="art-39"></a>
 
 <sup>1</sup> Die Schule sorgt dafür, dass Lernende mit besonderen schulischen Fähigkeiten oder besonders hoher Leistungsbereitschaft entsprechend gefördert werden.
 
@@ -326,11 +330,11 @@ a.    im Rahmen des Unterrichts,
 
 b.   durch Anreicherung der Unterrichtsangebote,
 
-c.    mittels Verkürzung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung des Amtes für Berufsbildung bedarf.
+c.    mittels Verkürzung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung der Dienststelle Berufs- und Weiterbildung bedarf.
 
 <sup>3</sup> Die Kosten beschränken sich für die Lernenden auf die vom Kanton festgelegten Einschreibegebühren sowie auf jene für allfällige Lehrmittel und Unterrichtsmaterialien.
 
-## § 40 Lernende mit schulischen Defiziten <a id="art-40"></a>
+### § 40 Lernende mit schulischen Defiziten <a id="art-40"></a>
 
 <sup>1</sup> Die Schule sorgt dafür, dass Lernende mit schulischen Defiziten in einzelnen Fächern über einen bestimmten Zeitraum gefördert werden.
 
@@ -338,33 +342,33 @@ c.    mittels Verkürzung der Lehrzeit durch Vereinbarung unter den Lehrvertrags
 
 a.    im Rahmen des Unterrichts,
 
-b.   durch Stützkurse; über die Anordnung von Stützkursen entscheidet bei Uneinigkeit das Amt für Berufsbildung,
+b.   durch Stützkurse; über die Anordnung von Stützkursen entscheidet bei Uneinigkeit die Dienststelle Berufs- und Weiterbildung,
 
-c.    mittels Verlängerung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung des Amtes für Berufsbildung bedarf.
+c.    mittels Verlängerung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung der Dienststelle Berufs- und Weiterbildung bedarf.
 
 <sup>3</sup> Der angeordnete Besuch von Stützkursen ist für die Lernenden unentgeltlich. Sie haben die Kosten für Lehrmittel und Unterrichtsmaterialien zu bezahlen.
 
-## § 41 Fachkundige individuelle Begleitung <a id="art-41"></a>
+### § 41 Fachkundige individuelle Begleitung <a id="art-41"></a>
 
-<sup>1</sup> Ist bei der zweijährigen Grundbildung (Attest) der Bildungserfolg in Frage gestellt, entscheidet das Amt für Berufsbildung über die Gewährung einer fachkundigen individuellen Begleitung. Der oder die Lernende, die Berufsfachschule und der Anbieter der Bildung in beruflicher Praxis sind anzuhören.
+<sup>1</sup> Ist bei der zweijährigen Grundbildung (Attest) der Bildungserfolg in Frage gestellt, entscheidet die Dienststelle Berufs- und Weiterbildung über die Gewährung einer fachkundigen individuellen Begleitung. Der oder die Lernende, die Berufsfachschule und der Anbieter der Bildung in beruflicher Praxis sind anzuhören.
 
-<sup>2</sup> Das Amt für Berufsbildung sorgt in Absprache mit den Berufsbildungspartnern dafür, dass entsprechende Fachleute für die fachkundige individuelle Begleitung zur Verfügung stehen.
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung sorgt in Absprache mit den Berufsbildungspartnern dafür, dass entsprechende Fachleute für die fachkundige individuelle Begleitung zur Verfügung stehen.
 
 <sup>3</sup> Die Begleitung umfasst alle Lernorte und auch das Umfeld der Lernenden, soweit es mit der Ausbildung zusammenhängt.
 
 <sup>7.</sup> Schuldienste
 
-## § 42 <a id="art-42"></a>
+### § 42 <a id="art-42"></a>
 
-Die Inanspruchnahme der schulpsychologischen Dienste richtet sich nach der Verordnung über die Schuldienste vom 21. Dezember 1999 <sup>7</sup>
+Die Inanspruchnahme der schulpsychologischen Dienste richtet sich nach der Verordnung über die Schuldienste vom 21. Dezember 1999 <sup>7</sup>   .
 
-8\. Disziplinarordnung
+<sup>8.</sup> Disziplinarordnung
 
-## § 43 Disziplinartatbestand <a id="art-43"></a>
+### § 43 Disziplinartatbestand <a id="art-43"></a>
 
 Gegen Lernende können an den Schulen Disziplinarmassnahmen verfügt werden, wenn sie den Schulbetrieb stören, mutwillig Sacheigentum der Schule zerstören oder beschädigen, gegen die Schul- oder Hausordnung und ähnliche Bestimmungen oder gegen Anordnungen der zuständigen Organe oder der Lehrpersonen verstossen.
 
-## § 44 Disziplinarmassnahmen <a id="art-44"></a>
+### § 44 Disziplinarmassnahmen <a id="art-44"></a>
 
 <sup>1</sup> Gegen Lernende, die in einem Lehrverhältnis stehen, können folgende Disziplinarmassnahmen verfügt werden:
 
@@ -378,9 +382,9 @@ d.   Orientierung des Anbieters der Bildung in beruflicher Praxis und der Erzieh
 
 e.    Wegweisung vom Unterricht für mehrere Tage oder Wochen,
 
-f.    Androhung, beim Amt für Berufsbildung eine Auflösung des Lehrverhältnisses zu beantragen (Ultimatum),
+f.    Androhung, bei der Dienststelle Berufs- und Weiterbildung eine Auflösung des Lehrverhältnisses zu beantragen (Ultimatum),
 
-g.    Antrag beim Amt für Berufsbildung auf Auflösung des Lehrverhältnisses.
+g.    Antrag bei der Dienststelle Berufs- und Weiterbildung auf Auflösung des Lehrverhältnisses.
 
 <sup>2</sup> Gegen Lernende an Berufsmittelschulen und solche ohne Lehrverhältnis, welche eine Vollzeitschule besuchen, können folgende Disziplinarmassnahmen verfügt werden:
 
@@ -396,7 +400,7 @@ e.    Ausschluss aus der Schule mit oder ohne Eintrag im Zeugnis.
 
 <sup>3</sup> Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren. Bei Disziplinarmassnahmen gemäss Absatz 1e–g und Absatz 2c–e sind die Erziehungsberechtigten unmündiger Lernender und, sofern vorhanden, der Anbieter der Bildung in beruflicher Praxis ebenfalls anzuhören.
 
-## § 45 Disziplinarkompetenzen <a id="art-45"></a>
+### § 45 Disziplinarkompetenzen <a id="art-45"></a>
 
 <sup>1</sup> Lehrpersonen sind befugt, Lernenden Verweise zu erteilen und sie von Unterrichtsstunden wegzuweisen.
 
@@ -404,39 +408,39 @@ e.    Ausschluss aus der Schule mit oder ohne Eintrag im Zeugnis.
 
 III. Ausbildung der Berufsbildnerinnen und Berufsbildner
 
-## § 46 Kurse für Berufsbildnerinnen und Berufsbildner <a id="art-46"></a>
+### § 46 Kurse für Berufsbildnerinnen und Berufsbildner <a id="art-46"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung sorgt für ein ausreichendes Angebot an Kursen für Berufsbildnerinnen und Berufsbildner.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung sorgt für ein ausreichendes Angebot an Kursen für Berufsbildnerinnen und Berufsbildner.
 
 <sup>2</sup> Die Berufsbildnerinnen und Berufsbildner haben die Kurse gemäss den Vorgaben des Bundes zu besuchen.
 
-<sup>3</sup> Über Gesuche um vollständige oder teilweise Befreiung vom Kursbesuch entscheidet das Amt für Berufsbildung.
+<sup>3</sup> Über Gesuche um vollständige oder teilweise Befreiung vom Kursbesuch entscheidet die Dienststelle Berufs- und Weiterbildung.
 
-## § 47 Übertragung an Dritte <a id="art-47"></a>
+### § 47 Übertragung an Dritte <a id="art-47"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung kann die Durchführung von Kursen Dritten übertragen.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kann die Durchführung von Kursen Dritten übertragen.
 
-<sup>2</sup> Die Kurse sind unter Aufsicht des Amtes für Berufsbildung von ausgebildeten Fachpersonen durchzuführen. Der Kursinhalt richtet sich nach den Mindestvorschriften des Bundes.
+<sup>2</sup> Die Kurse sind unter Aufsicht der Dienststelle Berufs- und Weiterbildung von ausgebildeten Fachpersonen durchzuführen. Der Kursinhalt richtet sich nach den Mindestvorschriften des Bundes.
 
 <sup>3</sup> Die Dritten haben die nach Abzug der Bundes- und Kantonsbeiträge und der Beiträge der Teilnehmerinnen und Teilnehmer verbleibenden Kosten zu tragen.
 
-## § 48 Bewilligung von Kursen Dritter <a id="art-48"></a>
+### § 48 Bewilligung von Kursen Dritter <a id="art-48"></a>
 
-<sup>1</sup> Kurse für Berufsbildnerinnen und Berufsbildner von Dritten können vom Amt für Berufsbildung bewilligt werden, wenn sie den Mindestvorschriften des Bundes genügen.
+<sup>1</sup> Kurse für Berufsbildnerinnen und Berufsbildner von Dritten können von der Dienststelle Berufs- und Weiterbildung bewilligt werden, wenn sie den Mindestvorschriften des Bundes genügen.
 
-<sup>2</sup> Das Amt für Berufsbildung kann bewilligte Kurse durch Kontrollbesuche und Befragungen der Teilnehmerinnen und Teilnehmer überprüfen und Einblick in die Kursunterlagen verlangen.
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung kann bewilligte Kurse durch Kontrollbesuche und Befragungen der Teilnehmerinnen und Teilnehmer überprüfen und Einblick in die Kursunterlagen verlangen.
 
-## § 49 Kursausweis <a id="art-49"></a>
+### § 49 Kursausweis <a id="art-49"></a>
 
-Den Teilnehmerinnen und Teilnehmern von kantonalen oder in kantonalem Auftrag durchgeführten Kursen für Berufsbildnerinnen und Berufsbildner stellt das Amt für Berufsbildung einen Kursausweis aus.
+Den Teilnehmerinnen und Teilnehmern von kantonalen oder in kantonalem Auftrag durchgeführten Kursen für Berufsbildnerinnen und Berufsbildner stellt die Dienststelle Berufs- und Weiterbildung einen Kursausweis aus.
 
-## § 50 Weiterbildungskurse <a id="art-50"></a>
+### § 50 Weiterbildungskurse <a id="art-50"></a>
 
-<sup>1</sup> Freiwillige Weiterbildungskurse für Berufsbildnerinnen und Berufsbildner können vom Amt für Berufsbildung oder von Dritten durchgeführt werden.
+<sup>1</sup> Freiwillige Weiterbildungskurse für Berufsbildnerinnen und Berufsbildner können von der Dienststelle Berufs- und Weiterbildung oder von Dritten durchgeführt werden.
 
 <sup>2</sup> Angebote Dritter können vom Kanton unterstützt werden.
 
-## § 51 Kursgebühren <a id="art-51"></a>
+### § 51 Kursgebühren <a id="art-51"></a>
 
 <sup>1</sup> Die Teilnehmerinnen und Teilnehmer haben die Kursgebühren und die Kursunterlagen zu bezahlen.
 
@@ -446,25 +450,25 @@ IV. Höhere Berufsbildung
 
 1\. Höhere Fachschulen
 
-## § 52 Kantonales Angebot <a id="art-52"></a>
+### § 52 Kantonales Angebot <a id="art-52"></a>
 
 <sup>1</sup> Der Kanton Luzern führt folgende höheren Fachschulen:
 
-a.    Höhere Fachschule für Tourismus, eingegliedert in die Hochschule für Wirtschaft Luzern, geregelt in der Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern vom 17. September 2002 <sup>8</sup>  ,
+a.    Höhere Fachschule für Tourismus, eingegliedert in die Hochschule für Wirtschaft Luzern, geregelt in der Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern vom 17. September 2002 <sup>8</sup>   ,
 
-b.   Höhere Fachschule Gesundheit Zentralschweiz Luzern, eingegliedert in das Ausbildungszentrum für Gesundheitsberufe Luzern, geregelt in der Verordnung für das Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern vom 5. Dezember 2000 <sup>9</sup>  .
+b.   Höhere Fachschule Gesundheit Zentralschweiz Luzern, eingegliedert in das Ausbildungszentrum für Gesundheitsberufe Luzern, geregelt in der Verordnung für das Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern vom 5. Dezember 2000 <sup>9</sup>   .
 
 <sup>2</sup> Der Kanton kann private Träger mit der Führung einer höheren Fachschule beauftragen.
 
-## § 53 Anerkennung und Controlling <a id="art-53"></a>
+### § 53 Anerkennung und Controlling <a id="art-53"></a>
 
-<sup>1</sup> Bildungsgänge an einer höheren Fachschule bedürfen einer eidgenössischen Anerkennung. Entsprechende Gesuche sind gemäss den Vorgaben des Bundes dem Amt für Berufsbildung einzureichen.
+<sup>1</sup> Bildungsgänge an einer höheren Fachschule bedürfen einer eidgenössischen Anerkennung. Entsprechende Gesuche sind gemäss den Vorgaben des Bundes der Dienststelle Berufs- und Weiterbildung einzureichen.
 
-<sup>2</sup> Das Amt für Berufsbildung sorgt für die Einhaltung der Bundesvorschriften.
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung sorgt für die Einhaltung der Bundesvorschriften.
 
 <sup>2.</sup> Eidgenössische Berufs- und höhere Fachprüfungen
 
-## § 54 Vorbereitungsangebote <a id="art-54"></a>
+### § 54 Vorbereitungsangebote <a id="art-54"></a>
 
 <sup>1</sup> Berufsverbände, weitere Bildungsinstitutionen sowie subsidiär auch kantonale Berufsfachschulen können Vorbereitungsangebote für eidgenössische Berufs- und höhere Fachprüfungen bereitstellen.
 
@@ -474,7 +478,7 @@ V. Weiterbildung
 
 1\. Berufsorientierte Weiterbildung
 
-## § 55 <a id="art-55"></a>
+### § 55 <a id="art-55"></a>
 
 <sup>1</sup> Der Kanton fördert die berufsorientierte Weiterbildung durch Information und Beiträge im Rahmen der verfügbaren Mittel. Er kann gegen Entschädigung Räume und Einrichtungen zur Verfügung stellen.
 
@@ -486,7 +490,7 @@ V. Weiterbildung
 
 <sup>2.</sup> Allgemeine Weiterbildung
 
-## § 56 <a id="art-56"></a>
+### § 56 <a id="art-56"></a>
 
 <sup>1</sup> Der Kanton fördert die allgemeine Weiterbildung durch Information und Beiträge im Rahmen der verfügbaren Mittel.
 
@@ -494,9 +498,11 @@ V. Weiterbildung
 
 <sup>3</sup> Er kann sich an Weiterbildungsprojekten beteiligen.
 
-VI. Qualifikationsverfahren 1. Organisation und Aufgaben
+VI. Qualifikationsverfahren
 
-## § 57 Kompetenzzentrum <a id="art-57"></a>
+1\. Organisation und Aufgaben
+
+### § 57 Kompetenzzentrum <a id="art-57"></a>
 
 <sup>1</sup> Zur Durchführung von Qualifikationsverfahren in der beruflichen Grundbildung führt der Kanton ein Kompetenzzentrum mit folgenden Aufgaben:
 
@@ -504,9 +510,9 @@ a.    Durchführung der Qualifikationsverfahren in der beruflichen Grundbildung,
 
 b.   Durchführung von Zwischenqualifizierungen in der beruflichen Grundbildung,
 
-c.    Stellungnahme zu Gesuchen um Anrechnung von Lernleistungen und Gleichwertigkeitserklärungen zuhanden des Amtes für Berufsbildung,
+c.    Stellungnahme zu Gesuchen um Anrechnung von Lernleistungen und Gleichwertigkeitserklärungen zuhanden der Dienststelle Berufs- und Weiterbildung,
 
-d.   Durchführung von besonderen Qualifikationsverfahren nach Anordnung des Amtes für Berufsbildung,
+d.   Durchführung von besonderen Qualifikationsverfahren nach Anordnung der Dienststelle Berufs- und Weiterbildung,
 
 e.    Validierung von Prüfungsaufgaben.
 
@@ -514,9 +520,9 @@ e.    Validierung von Prüfungsaufgaben.
 
 <sup>3</sup> Das Kompetenzzentrum wird durch die Prüfungsleitung geführt. Diese ist zusammen mit dem Prüfungssekretariat für die operative Abwicklung der Qualifikationsverfahren zuständig.
 
-## § 58 Kantonale Kommission für Qualifikationsverfahren <a id="art-58"></a>
+### § 58 Kantonale Kommission für Qualifikationsverfahren <a id="art-58"></a>
 
-<sup>1</sup> Für die Aufsicht über die Qualifikationsverfahren wählt der Regierungsrat eine kantonale Kommission für Qualifikationsverfahren mit maximal 17 Mitgliedern. In der Kommission sind die Organisationen der Arbeitswelt, das Kompetenzzentrum, die Berufsfachschulen und das Amt für Berufsbildung vertreten. Der Regierungsrat bestimmt den Präsidenten oder die Präsidentin.
+<sup>1</sup> Für die Aufsicht über die Qualifikationsverfahren wählt der Regierungsrat eine kantonale Kommission für Qualifikationsverfahren mit maximal 17 Mitgliedern. In der Kommission sind die Organisationen der Arbeitswelt, das Kompetenzzentrum, die Berufsfachschulen und die Dienststelle Berufs- und Weiterbildung vertreten. Der Regierungsrat bestimmt den Präsidenten oder die Präsidentin.
 
 <sup>2</sup> Die kantonale Kommission für Qualifikationsverfahren
 
@@ -528,11 +534,11 @@ c.    erlässt die notwendigen Anordnungen und Weisungen,
 
 d.   erstattet dem Bildungs- und Kulturdepartement jährlich Bericht über Ablauf und Ergebnis der Qualifikationsverfahren.
 
-<sup>3</sup> Die Kommission für Qualifikationsverfahren wählt aus ihrer Mitte einen Vizepräsidenten oder eine Vizepräsidentin. Sie gibt sich eine Geschäftsordnung, die der Genehmigung des Amtes für Berufsbildung bedarf.
+<sup>3</sup> Die Kommission für Qualifikationsverfahren wählt aus ihrer Mitte einen Vizepräsidenten oder eine Vizepräsidentin. Sie gibt sich eine Geschäftsordnung, die der Genehmigung der Dienststelle Berufs- und Weiterbildung bedarf.
 
-## § 59 Leitender Ausschuss <a id="art-59"></a>
+### § 59 Leitender Ausschuss <a id="art-59"></a>
 
-<sup>1</sup> Die Kommission für Qualifikationsverfahren bildet aus ihrer Mitte einen leitenden Ausschuss mit fünf Mitgliedern. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder die Kommissionspräsidentin. Das Amt für Berufsbildung und das Kompetenzzentrum sind im Ausschuss vertreten.
+<sup>1</sup> Die Kommission für Qualifikationsverfahren bildet aus ihrer Mitte einen leitenden Ausschuss mit fünf Mitgliedern. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder die Kommissionspräsidentin. Die Dienststelle Berufs- und Weiterbildung und das Kompetenzzentrum sind im Ausschuss vertreten.
 
 <sup>2</sup> Der Ausschuss
 
@@ -548,73 +554,73 @@ e.    stellt Antrag für die Ernennung von Expertinnen und Experten und sorgt f�
 
 f.    erfüllt weitere ihm übertragene Aufgaben.
 
-## § 60 Amt für Berufsbildung <a id="art-60"></a>
+### § 60 Dienststelle Berufs- und Weiterbildung <a id="art-60"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung überwacht den Vollzug der gesetzlichen Bestimmungen sowie die Einhaltung der Anordnungen und Weisungen der Kommission für Qualifikationsverfahren. Es vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und den andern Kantonen.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung überwacht den Vollzug der gesetzlichen Bestimmungen sowie die Einhaltung der Anordnungen und Weisungen der Kommission für Qualifikationsverfahren. Es vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und den andern Kantonen.
 
-<sup>2</sup> Der Vorsteher oder die Vorsteherin des Amtes für Berufsbildung unterzeichnet mit dem Präsidenten oder der Präsidentin der Kommission für Qualifikationsverfahren die Fähigkeitszeugnisse und Berufsatteste.
+<sup>2</sup> Der Vorsteher oder die Vorsteherin der Dienststelle Berufs- und Weiterbildung unterzeichnet mit dem Präsidenten oder der Präsidentin der Kommission für Qualifikationsverfahren die Fähigkeitszeugnisse und Berufsatteste.
 
-## § 61 Benutzung der Infrastruktur <a id="art-61"></a>
+### § 61 Benutzung der Infrastruktur <a id="art-61"></a>
 
 Bei Bedarf sind die Räume und Einrichtungen von überbetrieblichen Kursen und Berufsfachschulen gegen entsprechende Abgeltung auch für Qualifikationsverfahren zur Verfügung zu stellen.
 
-## § 62 Übrige Qualifikationsverfahren <a id="art-62"></a>
+### § 62 Übrige Qualifikationsverfahren <a id="art-62"></a>
 
 Die Qualifikationsverfahren an Berufsmittelschulen und Fachmittelschulen sowie an höheren Fachschulen richten sich nach den entsprechenden eidgenössischen und kantonalen Bestimmungen. Die Bestimmungen der §§ 57–69 kommen sinngemäss zur Anwendung, soweit sie dem übergeordneten Recht nicht widersprechen.
 
 <sup>2.</sup> Rechte und Pflichten der Lernenden
 
-## § 63 Verhinderung <a id="art-63"></a>
+### § 63 Verhinderung <a id="art-63"></a>
 
-<sup>1</sup> Wer ein Qualifikationsverfahren oder Teile davon aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Prüfungsleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Amt für Berufsbildung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+<sup>1</sup> Wer ein Qualifikationsverfahren oder Teile davon aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Prüfungsleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Die Dienststelle Berufs- und Weiterbildung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
 
 <sup>2</sup> Bei unbegründeter Absenz hat die angemeldete Person die verursachten Kosten zu tragen. Die verpassten Teile des Qualifikationsverfahrens gelten als nicht bestanden.
 
-## § 64 Unredlichkeiten <a id="art-64"></a>
+### § 64 Unredlichkeiten <a id="art-64"></a>
 
 Bei Verstoss gegen Prüfungsvorschriften oder Anweisungen der Prüfungsorgane und bei Betrug im Rahmen von Qualifikationsverfahren, insbesondere bei Gebrauch unerlaubter Hilfsmittel, bei unerlaubter Kommunikation mit Dritten, bei nicht selbständiger Erarbeitung von schriftlichen Arbeiten und bei der Erstellung von Plagiaten, können die Qualifikationsverfahren ganz oder teilweise für nicht bestanden erklärt werden.
 
-## § 65 Verwendung der Prüfungsstücke <a id="art-65"></a>
+### § 65 Verwendung der Prüfungsstücke <a id="art-65"></a>
 
 Über die Verwendung der Prüfungsstücke bei Qualifikationsverfahren in der beruflichen Grundbildung entscheidet die Kommission für Qualifikationsverfahren. Der oder die Kandidatin kann die Prüfungsstücke in der Regel gegen Vergütung des Materialwertes beanspruchen.
 
 <sup>3.</sup> Zusammenarbeit
 
-## § 66 <a id="art-66"></a>
+### § 66 <a id="art-66"></a>
 
 Der Kanton nimmt seine Aufgaben bei den Qualifikationsverfahren in enger Zusammenarbeit mit den Organisationen der Arbeitswelt und den andern Kantonen wahr.
 
-## § 67 Übertragung der Qualifikationsverfahren <a id="art-67"></a>
+### § 67 Übertragung der Qualifikationsverfahren <a id="art-67"></a>
 
 <sup>1</sup> Der Regierungsrat kann auf Antrag hin und nach Anhören der kantonalen Kommission für Qualifikationsverfahren Organisationen der Arbeitswelt mittels Leistungsauftrag die Durchführung der Qualifikationsverfahren in einem oder mehreren Berufen übertragen.
 
-<sup>2</sup> Das Amt für Berufsbildung nimmt in dem für die Qualifikationsverfahren zuständigen Organ der beauftragten Organisationen Einsitz.
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung nimmt in dem für die Qualifikationsverfahren zuständigen Organ der beauftragten Organisationen Einsitz.
 
 <sup>3</sup> Die Bestimmungen der §§ 57–65 gelten sinngemäss.
 
 <sup>4.</sup> Anrechnung von Lernleistungen und Nachholbildung
 
-## § 68 Anrechnung von Lernleistungen <a id="art-68"></a>
+### § 68 Anrechnung von Lernleistungen <a id="art-68"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung entscheidet in Zusammenarbeit mit den betroffenen Organisationen der Arbeitswelt über die Anerkennung nicht formal erworbener Bildung und die Zulassung zu Qualifikationsverfahren.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung entscheidet in Zusammenarbeit mit den betroffenen Organisationen der Arbeitswelt über die Anerkennung nicht formal erworbener Bildung und die Zulassung zu Qualifikationsverfahren.
 
-<sup>2</sup> Es stellt einen Ausweis für die nicht formal erworbene Bildung aus (Validierung), wenn
+<sup>2</sup> Sie stellt einen Ausweis für die nicht formal erworbene Bildung aus (Validierung), wenn
 
 a.    die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche Praxiserfahrung erworben worden sind, zusammengestellt und dokumentiert sind (Selbstevaluation) und
 
 b.   diese Kompetenzen durch die zuständige Stelle (Betrieb, Schule, Organisation der Arbeitswelt) institutionell überprüft und anerkannt worden sind (Fremdevaluation).
 
-## § 69 Nachholbildung <a id="art-69"></a>
+### § 69 Nachholbildung <a id="art-69"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung sorgt in Zusammenarbeit mit den Berufsfachschulen für ein genügendes Angebot in der Nachholbildung.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung sorgt in Zusammenarbeit mit den Berufsfachschulen für ein genügendes Angebot in der Nachholbildung.
 
-<sup>2</sup> Es prüft die Voraussetzungen, welche die Lernenden mitbringen, und legt die noch zu erbringenden Lernleistungen fest.
+<sup>2</sup> Sie prüft die Voraussetzungen, welche die Lernenden mitbringen, und legt die noch zu erbringenden Lernleistungen fest.
 
 <sup>3</sup> Für Lernende ohne Abschluss auf der Sekundarstufe II ist die Nachholbildung kostenlos. Alle übrigen haben sich an den Kosten zu beteiligen. Die Kostenbeteiligung ist so zu bemessen, dass sie den Zugang zu den Angeboten und deren interkantonale Konkurrenzfähigkeit nicht beeinträchtigt.
 
 VII. Berufs-, Studien- und Laufbahnberatung
 
-## § 70 Aufgaben <a id="art-70"></a>
+### § 70 Aufgaben <a id="art-70"></a>
 
 <sup>1</sup> Die Berufs-, Studien- und Laufbahnberatung dient der Information und Beratung Jugendlicher und Erwachsener sowie beteiligter Dritter (Erziehungsberechtigte, Lehrpersonen) im Zusammenhang mit der Wahl des Berufs, der Ausbildung, des Studiums, der Laufbahn und der Weiterbildung.
 
@@ -626,53 +632,57 @@ VII. Berufs-, Studien- und Laufbahnberatung
 
 <sup>5</sup> Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden sowie anderen Institutionen im Bereich der beruflichen Integration ab.
 
-## § 71 Angebot <a id="art-71"></a>
+### § 71 Angebot <a id="art-71"></a>
 
 Zur Berufs-, Studien- und Laufbahnberatung gehören Beratungsstellen sowie Bildungsinformationszentren in Luzern und Sursee.
 
-## § 72 Fachpersonen <a id="art-72"></a>
+### § 72 Fachpersonen <a id="art-72"></a>
 
 <sup>1</sup> Die Fachpersonen für Information und Beratung arbeiten mit den Bildungspartnern und den kantonalen Stellen zusammen.
 
-<sup>2</sup> Sie dürfen ohne ausdrückliche Zustimmung der Ratsuchenden keine Beratungs- und Abklärungsergebnisse an Dritte weitergeben. Für die Bearbeitung von Personendaten gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 <sup>10</sup>
+<sup>2</sup> Sie dürfen ohne ausdrückliche Zustimmung der Ratsuchenden keine Beratungs- und Abklärungsergebnisse an Dritte weitergeben. Für die Bearbeitung von Personendaten gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 <sup>10</sup>   .
 
-## § 73 Kosten <a id="art-73"></a>
+### § 73 Kosten <a id="art-73"></a>
 
 <sup>1</sup> Die Information und Beratung für Lernende in der beruflichen Grundbildung, die Information an Bildungseinrichtungen und alle Angebote für Jugendliche sind kostenlos.
 
-<sup>2</sup> Erwachsene mit abgeschlossener beruflicher Grundbildung haben für Angebote die vom Regierungsrat festgelegten Gebühren <sup>11</sup>   zu entrichten.
+<sup>2</sup> Erwachsene mit abgeschlossener beruflicher Grundbildung haben für Angebote die vom Regierungsrat festgelegten Gebühren <sup>11</sup>    zu entrichten.
 
 VIII. Private Anbieterinnen
 
-## § 74 Anerkennung <a id="art-74"></a>
+### § 74 Anerkennung <a id="art-74"></a>
 
 <sup>1</sup> Abschlüsse privater Anbieterinnen können anerkannt werden, wenn diese die gesetzlichen Vorgaben und die erforderlichen Qualitätsstandards erfüllen.
 
-<sup>2</sup> Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht des Amtes für Berufsbildung. Dieses kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
+<sup>2</sup> Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der Dienststelle Berufs- und Weiterbildung. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
 
-## § 75 Beiträge an private Anbieterinnen <a id="art-75"></a>
+### § 74a <sup>11a</sup> Zulassung zu Qualifikationsverfahren <a id="art-74a"></a>
+
+<sup>1</sup> Private Anbieterinnen, die ihren Lernenden den Zugang zu den Qualifikationsverfahren gemäss § 57 gewährleisten wollen, haben bei der Dienststelle Berufs- und Weiterbildung um eine Bildungsbewilligung nachzusuchen.
+
+<sup>2</sup> Die Erteilung, die Verweigerung und der Entzug der Bildungsbewilligung richten sich sinngemäss nach den §§ 7 und 8 Absatz 1.
+
+### § 75 Beiträge an private Anbieterinnen <a id="art-75"></a>
 
 Beiträge an private Anbieterinnen können gewährt werden, wenn
 
-a.    die Angebote einem öffentlichen Bedürfnis entsprechen,
-
-b.   die Angebote allgemein offen stehen,
+a.    die Angebote einem öffentlichen Bedürfnis entsprechen, b.   die Angebote allgemein offen stehen,
 
 c.    die privaten Anbieterinnen während mindestens vier Jahren erfolgreich als Bildungsinstitution tätig waren.
 
-## § 76 Ausländische Studierende <a id="art-76"></a>
+### § 76 Ausländische Studierende <a id="art-76"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung kontrolliert, ob die Qualität der Angebote von privaten Anbieterinnen, welche ausländische Studierende aufnehmen, die einer Aufenthaltsbewilligung bedürfen, den fremdenpolizeilichen Anforderungen genügt.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kontrolliert, ob die Qualität der Angebote von privaten Anbieterinnen, welche ausländische Studierende aufnehmen, die einer Aufenthaltsbewilligung bedürfen, den fremdenpolizeilichen Anforderungen genügt.
 
-<sup>2</sup> Verfügen die privaten Anbieterinnen für die einzelnen Angebote über eine Eduqua-Zertifizierung oder ein gleichwertiges Qualitätssicherungssystem, gelten die Anforderungen in der Regel als erfüllt. Bei neu tätig werdenden Anbieterinnen sowie in anderen begründeten Fällen kann der Nachweis genügender Qualität für höchstens zwei Jahre auf andere Weise erbracht werden.
+<sup>2</sup> Verfügen die privaten Anbieterinnen für die einzelnen Angebote über ein Qualitätssicherungssystem, das von der Dienststelle Berufs- und Weiterbildung gestützt auf die Vorgaben oder Empfehlungen des Bundes als angemessen beurteilt wird, gelten die Anforderungen in der Regel als erfüllt. Bei neu tätig werdenden Anbieterinnen sowie in anderen begründeten Fällen kann der Nachweis genügender Qualität für höchstens zwei Jahre auf andere Weise erbracht werden. <sup>11b</sup>
 
-<sup>3</sup> Private Anbieterinnen, welche die Qualitätsanforderungen nicht mehr erfüllen, meldet das Amt für Berufsbildung der zuständigen fremdenpolizeilichen Behörde.
+<sup>3</sup> Private Anbieterinnen, welche die Qualitätsanforderungen nicht mehr erfüllen, meldet die Dienststelle Berufs- und Weiterbildung der zuständigen fremdenpolizeilichen Behörde.
 
-## § 77 Aufsicht <a id="art-77"></a>
+### § 77 Aufsicht <a id="art-77"></a>
 
-<sup>1</sup> Das Bildungs- und Kulturdepartement kann das Amt für Berufsbildung oder Dritte mit der Aufsicht über private Anbieterinnen beauftragen. Die privaten Anbieterinnen werden darüber in Kenntnis gesetzt.
+<sup>1</sup> Das Bildungs- und Kulturdepartement kann die Dienststelle Berufs- und Weiterbildung oder Dritte mit der Aufsicht über private Anbieterinnen beauftragen. Die privaten Anbieterinnen werden darüber in Kenntnis gesetzt.
 
-<sup>2</sup> Das Amt für Berufsbildung oder die mit der Aufsicht beauftragten Dritten erstatten dem Bildungs- und Kulturdepartement Bericht und stellen Antrag für zu ergreifende Massnahmen.
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung oder die mit der Aufsicht beauftragten Dritten erstatten dem Bildungs- und Kulturdepartement Bericht und stellen Antrag für zu ergreifende Massnahmen.
 
 <sup>3</sup> Das Bildungs- und Kulturdepartement ordnet nach vorgängiger Anhörung der privaten Anbieterinnen gegebenenfalls Massnahmen an. Bei Mängeln oder Verstössen gegen die Auflagen kann es den Anbieterinnen verbieten, im Kanton Luzern bestimmte Angebote zu führen.
 
@@ -682,7 +692,7 @@ IX. Finanzierung
 
 1\. Bildungsangebote
 
-## § 78 Grundsätze <a id="art-78"></a>
+### § 78 Grundsätze <a id="art-78"></a>
 
 <sup>1</sup> Für Bildungsangebote und Massnahmen, die Dritte im Auftrag des Kantons durchführen, trägt der Kanton die Restkosten gemäss den gesetzlichen Bestimmungen.
 
@@ -692,29 +702,29 @@ a.    bei schulischen Angeboten und Kursen nach der Anzahl der Teilnehmerinnen u
 
 b.   bei Informations- und Beratungsangeboten als Kostenbeitrag an die erbrachten Leistungen.
 
-## § 79 Investitionsbeiträge <a id="art-79"></a>
+### § 79 Investitionsbeiträge <a id="art-79"></a>
 
 <sup>1</sup> Für Investitionen in Gebäude und Mobiliar von Organisationen der Arbeitswelt und privaten Anbieterinnen, welche im Auftrag des Kantons Leistungen in der beruflichen Grundbildung und der höheren Berufsbildung erbringen, leistet der Kanton Investitionsbeiträge. Diese decken höchstens 50 Prozent der Kosten.
 
-<sup>2</sup> Gesuche um Investitionsbeiträge sind beim Amt für Berufsbildung nach dessen Richtlinien einzureichen.
+<sup>2</sup> Gesuche um Investitionsbeiträge sind bei der Dienststelle Berufs- und Weiterbildung nach dessen Richtlinien einzureichen.
 
-## § 80 Betriebsbeiträge an private Berufsfachschulen <a id="art-80"></a>
+### § 80 Betriebsbeiträge an private Berufsfachschulen <a id="art-80"></a>
 
 Bei privaten Berufsfachschulen richtet sich die Gewährung von Betriebsbeiträgen nach der mit dem Träger abgeschlossenen Leistungsvereinbarung. Die vom Kanton ausgerichteten Pauschalen decken höchstens 90 Prozent der Kosten. Mindestens 10 Prozent der Kosten sind vom privaten Träger zu übernehmen.
 
-## § 81 Betriebsbeiträge an überbetriebliche Kurse <a id="art-81"></a>
+### § 81 Betriebsbeiträge an überbetriebliche Kurse <a id="art-81"></a>
 
-<sup>1</sup> An überbetriebliche Kurse richtet das Amt für Berufsbildung Pauschalbeiträge nach Massgabe der in der Bildungsverordnung des Bundes vorgeschriebenen Anzahl Kursstunden und unter Berücksichtigung der interkantonal vereinbarten Ansätze aus. Die Pauschalbeiträge decken höchstens 50 Prozent der Kosten.
+<sup>1</sup> An überbetriebliche Kurse richtet die Dienststelle Berufs- und Weiterbildung Pauschalbeiträge nach Massgabe der in der Bildungsverordnung des Bundes vorgeschriebenen Anzahl Kursstunden und unter Berücksichtigung der interkantonal vereinbarten Ansätze aus. Die Pauschalbeiträge decken höchstens 50 Prozent der Kosten.
 
 <sup>2</sup> Die Pauschalen orientieren sich am effektiven Aufwand und können je nach Beruf unterschiedlich hoch sein.
 
 <sup>3</sup> Das Bildungs- und Kulturdepartement kann aus wichtigen Gründen befristet höhere Pauschalen bewilligen, namentlich wenn wegen Investitionen höhere Betriebskosten entstehen.
 
-## § 82 Betriebsbeiträge an Kurse für Berufsbildnerinnen und Berufsbildner <a id="art-82"></a>
+### § 82 Betriebsbeiträge an Kurse für Berufsbildnerinnen und Berufsbildner <a id="art-82"></a>
 
 Der Kanton trägt höchstens 80 Prozent der Kosten der obligatorischen Kurse für Berufsbildnerinnen und Berufsbildner gemäss Artikel 45 des Bundesgesetzes über die Berufsbildung.
 
-## § 83 Betriebsbeiträge an die höhere Berufsbildung und die Weiterbildung <a id="art-83"></a>
+### § 83 Betriebsbeiträge an die höhere Berufsbildung und die Weiterbildung <a id="art-83"></a>
 
 <sup>1</sup> Angebote zur Vorbereitung auf eidgenössische Berufsprüfungen und höhere Fachprüfungen, die von privaten Trägern bereitgestellt werden, sowie Lehrgänge höherer Fachschulen mit privater Trägerschaft werden mit Betriebsbeiträgen unterstützt. Diese berücksichtigen die interkantonal vereinbarten Ansätze und decken höchstens 50 Prozent der Kosten.
 
@@ -730,17 +740,17 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 
 <sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten.
 
-## § 84 Qualifikationsverfahren <a id="art-84"></a>
+### § 84 Qualifikationsverfahren <a id="art-84"></a>
 
-<sup>1</sup> Die Anbieter der Bildung in beruflicher Praxis übernehmen die Kosten für die Infrastrukturbenützung, das Werkzeug und das Material für die Qualifikationsverfahren. In begründeten Einzelfällen kann das Amt für Berufsbildung ihnen diese Kosten ganz oder teilweise erlassen.
+<sup>1</sup> Die Anbieter der Bildung in beruflicher Praxis übernehmen die Kosten für die Infrastrukturbenützung, das Werkzeug und das Material für die Qualifikationsverfahren. In begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen diese Kosten ganz oder teilweise erlassen.
 
 <sup>2</sup> Die Entschädigung der Kommission für Qualifikationsverfahren und der Prüfungsexpertinnen und - experten wird vom Regierungsrat festgelegt.
 
 <sup>3</sup> Kandidatinnen und Kandidaten ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
 
-## § 85 Beiträge an Projekte <a id="art-85"></a>
+### § 85 Beiträge an Projekte <a id="art-85"></a>
 
-<sup>1</sup> Das Amt für Berufsbildung kann im Rahmen der verfügbaren Mittel Pilotprojekte und Lehrstellenförderungsprojekte unterstützen, wenn
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kann im Rahmen der verfügbaren Mittel Pilotprojekte und Lehrstellenförderungsprojekte unterstützen, wenn
 
 a.    die Ziele des Projektes mittel- und langfristig der Berufsbildung oder der Weiterbildung dienen,
 
@@ -750,33 +760,35 @@ c.    es eine wirkungsorientierte Erfolgskontrolle aufweist.
 
 <sup>2</sup> Die Projektbeiträge an Dritte decken höchstens 60 Prozent der Kosten.
 
-## § 86 Übergangsbestimmung <a id="art-86"></a>
+### § 86 Übergangsbestimmung <a id="art-86"></a>
 
 Für Bildungsangebote, die vom Bund gestützt auf Artikel 73 des Bundesgesetzes über die Berufsbildung und die dazugehörigen Vollzugsbestimmungen finanziert werden, gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
 
 <sup>2.</sup> Gebühren und Schulgelder
 
-## § 87 <a id="art-87"></a>
+### § 87 <a id="art-87"></a>
 
-Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern <sup>12</sup>  .
+Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern <sup>12</sup>   .
 
 X. Schlussbestimmungen
 
-## § 88 Aufhebung von Erlassen <a id="art-88"></a>
+### § 88 Aufhebung von Erlassen <a id="art-88"></a>
 
 Folgende Erlasse werden aufgehoben:
 
-a.    Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982 <sup>13</sup>  ,
+a.    Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982 <sup>13</sup>   ,
 
-b.   Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 <sup>14</sup>  ,
+b.   Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 <sup>14</sup>   ,
 
-c.    Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 <sup>15</sup>  ,
+c.    Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 <sup>15</sup>   ,
 
-d.   Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994 <sup>16</sup>  .
+d.   Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994 <sup>16</sup>   .
 
-## § 89 Inkrafttreten <a id="art-89"></a>
+### § 89 Inkrafttreten <a id="art-89"></a>
 
-Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen. Luzern, 6. Juni 2006
+Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 6. Juni 2006
 
 Im Namen des Regierungsrates
 
@@ -790,11 +802,23 @@ Der Staatsschreiber: Viktor Baumeler * G 2006 116
 
 3 SRL Nr. 430
 
+3a Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+
+3b Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10), wurde in den §§ 4 <sup>–8, 10–14, 21, 25, 28, 30–32,</sup> 39–41, 44, 46–50, 53, 57–60, 63, 67–69, 74, 76, 77, 79, 81, 84 und 85 die Bezeichnung «Amt für Berufsbildung» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
+
+3c Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+
 4 SRL Nr. 444
+
+4a Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
 
 5 SRL Nr. 438
 
-6 SRL Nr. 511
+6 SRL Nr. 440
+
+6a Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+
+6b Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
 
 7 SRL Nr. 408
 
@@ -806,6 +830,10 @@ Der Staatsschreiber: Viktor Baumeler * G 2006 116
 
 11 Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs- und Studienberatung vom 22. März 2005, SRL Nr. 426.
 
+11a Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+
+11b Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+
 12 SRL Nr. 544
 
 13 G 1982 125 (SRL Nr. 425)
@@ -814,4 +842,11 @@ Der Staatsschreiber: Viktor Baumeler * G 2006 116
 
 15 G 1998 62 (SRL Nr. 411)
 
-16 G 1994 69 (SRL Nr. 450)
+16 G 1994 69 (SRL Nr. 450) Tabelle der Änderungen der Verordnung zum Gesetz über die Berufsbildung und Weiterbildung vom 6. Juni 2006 (G 2006 116)
+
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Änderung 15. 1. 08 | — | G 2008 10 §§ 1, 21, 26, 27, 37, 76 | geändert |
+
+### § 74a eingefügt <a id="art-74a-2"></a>
