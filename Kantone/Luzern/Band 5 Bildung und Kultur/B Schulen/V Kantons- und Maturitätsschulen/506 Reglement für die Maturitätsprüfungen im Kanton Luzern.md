@@ -3,7 +3,7 @@ canton: "LU"
 nr: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/506"
-version_date: "2006-10-01"
+version_date: "2008-01-20"
 type: "Reglement"
 adopted: "2008-04-15"
 in_force_since: "2006-10-01"
@@ -70,9 +70,7 @@ II. Organe
 
 <sup>3</sup> Sie können sich nach den Weisungen der Maturitätskommission an mündlichen Maturitätsprüfungen beteiligen.
 
-<sup>4</sup> Sie setzen auf Antrag der Examinierenden die mündliche Maturitätsprüfungsnote fest.
-
-III. Prüfungsfächer
+<sup>4</sup> Sie setzen auf Antrag der Examinierenden die mündliche Maturitätsprüfungsnote fest. III. Prüfungsfächer
 
 ## § 7 Maturitätsfächer <a id="art-7"></a>
 
@@ -172,9 +170,9 @@ VI. Bewertung der Leistungen
 
 1 = sehr schwach
 
-<sup>2</sup> Ergibt sich bei der Berechnung einer Durchschnittsnote ein Wert, der über oder unter einem Viertelswert (<sup>1</sup>/<sup>4</sup>, <sup>3</sup>/<sup>4</sup>) liegt, wird nach der Seite der nächsten ganzen oder halben Note gerundet.
+<sup>2</sup> Ergibt sich bei der Berechnung einer Durchschnittsnote ein Wert, der über oder unter einem Viertelswert ( ¼ , ¾ ) liegt, wird nach der Seite der nächsten ganzen oder halben Note gerundet.
 
-<sup>3</sup> Ergibt sich bei der Berechnung einer Durchschnittsnote ein exakter Viertelswert (<sup>1</sup>/<sup>4</sup>, <sup>3</sup>/<sup>4</sup>), wird bei der Ermittlung der Maturitätsnoten in den Prüfungsfächern in Richtung der Prüfungsnote gerundet.
+<sup>3</sup> Ergibt sich bei der Berechnung einer Durchschnittsnote ein exakter Viertelswert ( ¼ , ¾ ), wird bei der Ermittlung der Maturitätsnoten in den Prüfungsfächern in Richtung der Prüfungsnote gerundet.
 
 <sup>4</sup> Ist eine Rundung gemäss Absatz 3 nicht möglich, so entscheidet die Maturitätskonferenz unter Würdigung aller Leistungen der Kandidatin oder des Kandidaten, nach welcher Seite zu runden ist.
 
@@ -218,19 +216,21 @@ b.   nicht mehr als drei Noten unter 4 erteilt wurden.
 
 ## § 23 Maturitätszeugnis <a id="art-23"></a>
 
-<sup>1</sup> Das Maturitätszeugnis bestätigt das Bestehen der Maturität. Es wird vom Bildungs- und Kulturdepartement ausgestellt und von der Schulleitung mitunterzeichnet. <sup>6</sup>
+<sup>1</sup> Das Maturitätszeugnis bestätigt das Bestehen der Maturität. Es wird von der Dienststelle Gymnasialbildung
+
+<sup>6</sup> ausgestellt und von der Schulleitung mitunterzeichnet. <sup>6a</sup>
 
 <sup>2</sup> Das Maturitätszeugnis enthält
 
-a.    die Hauptaufschrift «Schweizerische Eidgenossenschaft», den Untertitel «Kanton Luzern», darunter den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995»,
-
-b.   den Namen der Schule,
+a.    die Hauptaufschrift «Schweizerische Eidgenossenschaft», den Untertitel «Kanton Luzern», darunter den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995», b.   den Namen der Schule,
 
 c.    den Familiennamen, den Vornamen, den Heimatort (für Ausländerinnen und Ausländer die Staatsangehörigkeit und den Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers,
 
 d.   die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat,
 
-e.    die Noten der Maturitätsfächer nach § 7 Unterabsätze a–c und den Durchschnitt, f.    das Thema und die Maturitätsnote der Maturaarbeit,
+e.    die Noten der Maturitätsfächer nach § 7 Unterabsätze a–c und den Durchschnitt,
+
+f.    das Thema und die Maturitätsnote der Maturaarbeit,
 
 g.    die Maturitätsnote des kantonalen Maturitätsfaches Philosophie,
 
@@ -248,11 +248,11 @@ k.   gegebenenfalls der Hinweis auf die Zweisprachigkeit der Matur mit Angabe de
 
 VIII. Schlussbestimmungen
 
-## § 25 Unredlichkeiten <sup>6a</sup> <a id="art-25"></a>
+## § 25 Unredlichkeiten <sup>6b</sup> <a id="art-25"></a>
 
-<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung vom Bildungs- und Kulturdepartement als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand vom Bildungs- und Kulturdepartement von den weiteren Prüfungen ausgeschlossen. <sup>7</sup>
+<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Dienststelle Gymnasialbildung als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand von der Dienststelle Gymnasialbildung von den weiteren Prüfungen ausgeschlossen. <sup>7</sup>
 
-<sup>2</sup> Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann. <sup>7</sup>
+<sup>2</sup> Die Dienststelle Gymnasialbildung entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann. <sup>7</sup>
 
 <sup>3</sup> Liegt der begründete Verdacht eines Prüfungsbetrugs vor, kann die Maturitätskommission der Maturandin oder dem Maturanden im betreffenden Fach neue Aufgaben stellen.
 
@@ -260,7 +260,7 @@ VIII. Schlussbestimmungen
 
 ## § 26 Rechtsmittel <a id="art-26"></a>
 
-<sup>1</sup> Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung <sup>8</sup> und des Gesetzes über die Verwaltungsrechtspflege <sup>9</sup> schriftlich und begründet Beschwerde geführt werden. <sup>10</sup>
+<sup>1</sup> Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung <sup>8</sup>    und des Gesetzes über die Verwaltungsrechtspflege <sup>9</sup>    schriftlich und begründet Beschwerde geführt werden. <sup>10</sup>
 
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
@@ -292,9 +292,11 @@ Der Sekretär: Hans Ambühl * G 1999 158
 
 5 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-6 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
+6 Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde in den §§ 23 und 25 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Gymnasialbildung» ersetzt.
 
-6a Fassung gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 247).
+6a Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
+
+6b Fassung gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 247).
 
 7 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
 
