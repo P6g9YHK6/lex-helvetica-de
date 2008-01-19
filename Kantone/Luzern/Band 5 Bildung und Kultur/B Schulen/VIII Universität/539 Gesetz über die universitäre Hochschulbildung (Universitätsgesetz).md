@@ -4,7 +4,7 @@ nr: "539"
 title: "Gesetz über die universitäre Hochschulbildung"
 short: "Universitätsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/539"
-version_date: "2000-10-01"
+version_date: "2008-01-20"
 type: "Gesetz"
 adopted: "2000-01-17"
 in_force_since: "2000-10-01"
@@ -17,7 +17,7 @@ vom 1 7. Januar 2000<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999 <sup>1</sup>  ,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999 <sup>1</sup>   ,
 
 beschliesst:
 
@@ -31,7 +31,22 @@ I. Allgemeines
 
 ## § 2 Einbettung der Hochschulbildung <a id="art-2"></a>
 
-Die universitäre Hochschulbildung ist wie folgt in das Bildungswesen eingebettet:
+Die universitäre Hochschulbildung ist wie folgt in das Bildungswesen eingebettet: <sup>2</sup>
+
+| Kindergartenstufe | Primarstufe | Sekundarstufe I | Sekundarstufe II | Tertiärstufe | Quartärstufe |
+|---|---|---|---|---|---|
+
+höhere Berufsbildung Berufsbildung
+
+Fachhochschulbildung
+
+Weiterbildung
+
+Volksschulbildung Lehrerinnen- und Lehrerbildung
+
+Gymnasialbildung universitäre Hochschulbildung
+
+Weiterbildung
 
 II. Bildungsziele
 
@@ -79,7 +94,9 @@ Der Grosse Rat
 
 a.    nimmt den Jahresbericht und den Entwicklungsplan zur Kenntnis,
 
-b.   genehmigt den politischen Leistungsauftrag, der die von der Universität zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel (Globalbudget) umschreibt, c.    bewilligt mit einem Globalbudget die Ausgaben für den Betrieb und die betrieblichen Investitionskosten der Universität,
+b.   genehmigt den politischen Leistungsauftrag, der die von der Universität zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel (Globalbudget) umschreibt,
+
+c.    bewilligt mit einem Globalbudget die Ausgaben für den Betrieb und die betrieblichen Investitionskosten der Universität,
 
 d.   beschliesst den Beitritt zur Interkantonalen Universitätsvereinbarung sowie zu weiteren Konkordaten, soweit nicht der Regierungsrat zuständig ist.
 
@@ -261,7 +278,9 @@ VII. Universitätspersonal
 
 <sup>2</sup> Bei der Nutzung und dem Transfer von urheberrechtlich geschützten Werken sind die Interessen der beteiligten Mitarbeiterinnen und Mitarbeiter angemessen zu berücksichtigen.
 
-<sup>3</sup> Das Nähere wird im Universitätsstatut festgelegt. VIII. Planung und Finanzen
+<sup>3</sup> Das Nähere wird im Universitätsstatut festgelegt.
+
+VIII. Planung und Finanzen
 
 ## § 26 Hochschulplanung <a id="art-26"></a>
 
@@ -323,15 +342,15 @@ IX. Disziplinar- und Rechtsmittelbestimmungen
 
 <sup>1</sup> Gegen Entscheide der Universitätsorgane kann beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
 
-<sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege <sup>2</sup>   nicht ausschliesst.
+<sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege <sup>3</sup>    nicht ausschliesst.
 
-<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspfleg e <sup>2</sup>  .
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspfleg e <sup>3</sup> .
 
 X. Schlussbestimmungen
 
 ## § 35 Aufhebung von Bestimmungen <a id="art-35"></a>
 
-<sup>1</sup> Die §§ 56 und 123 des Erziehungsgesetzes vom 28. Oktober 1953 <sup>3</sup>   werden aufgehoben.
+<sup>1</sup> Die §§ 56 und 123 des Erziehungsgesetzes vom 28. Oktober 1953 <sup>4</sup> werden aufgehoben.
 
 <sup>2</sup> Die §§ 1–5, 88, 126, 127, 141, 142, 146, 147, 147<sup>bis</sup>, 149 und 151 des Erziehungsgesetzes werden aufgehoben, soweit sie die universitäre Hochschulbildung betreffen.
 
@@ -341,13 +360,11 @@ Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sin
 
 ## § 37 Inkrafttreten <a id="art-37"></a>
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten. <sup>4</sup>
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten. <sup>5</sup>
 
-<sup>2</sup> Das Gesetz unterliegt der Volksabstimmung. <sup>5</sup>
+<sup>2</sup> Das Gesetz unterliegt der Volksabstimmung. <sup>6</sup>
 
-Luzern, 17. Januar 2000
-
-Im Namen des Grossen Rates
+Luzern, 17. Januar 2000 Im Namen des Grossen Rates
 
 Der Präsident: Ruedy Scheidegger
 
@@ -355,10 +372,19 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 125 und G 2000 257
 
 1 GR 1999 1535
 
-2 SRL Nr. 40
+2 Fassung der Grafik gemäss Beschluss über die Änderung des Gesetzes über die Gymnasialbildung sowie des Gesetzes über die Berufsbildung und die Weiterbildung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
 
-3 SRL Nr. 400
+3 SRL Nr. 40
 
-4 Der Regierungsrat hat am 30. Juni 2000 beschlossen, das Gesetz auf den 1. Oktober 2000 in Kraft zu setzen (K 2000 1749).
+4 SRL Nr. 400
 
-5 In der Volksabstimmung vom 21. Mai 2000 wurde das Gesetz über die universitäre Hochschulbildung (Universitätsgesetz) angenommen (K 2000 1361).
+5 Der Regierungsrat hat am 30. Juni 2000 beschlossen, das Gesetz auf den 1. Oktober 2000 in Kraft zu setzen (K 2000 1749).
+
+6 In der Volksabstimmung vom 21. Mai 2000 wurde das Gesetz über die universitäre Hochschulbildung (Universitätsgesetz) angenommen (K 2000 1361). Tabelle der Änderungen des Gesetzes über die universitäre Hochschulbildung (Universitätsgesetz) vom 17. Januar 2000 (G 2000 257)
+
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Beschluss über die 6. 11. 07 | K 2007 3057 | G 2008 3 § 2 | geändert |
+
+Änderung des Gesetzes über die Gymnasialbildung sowie des Gesetzes über die Berufsbildung und die Weiterbildung
