@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [552.1](552.1%20Gesetz%20%C3%BCber%20Ruhetag%20und%20Laden%C3%B6ffnung%20%28RLG%29.md) | Gesetz über Ruhetag und Ladenöffnung | RLG | 2004-07-01 | 2007-01-01 |
+| [552.1](552.1%20Gesetz%20%C3%BCber%20Ruhetag%20und%20Laden%C3%B6ffnung%20%28RLG%29.md) | Gesetz über Ruhetag und Ladenöffnung | RLG | 2004-07-01 | 2008-01-22 |
 | [552.11](552.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ruhetag%20und%20Laden%C3%B6ffnung.md) | Verordnung zum Gesetz über Ruhetag und Ladenöffnung |  | 2004-10-01 | 2004-10-01 |
 | [552.21](552.21%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20das%20Gewerbe%20der%20Reisenden.md) | Verordnung zur Bundesgesetzgebung über das Gewerbe der Reisenden |  | 2003-01-01 | 2003-01-01 |
 | [552.4](552.4%20Wandergewerbegesetz.md) | Wandergewerbegesetz |  | 2004-07-01 | 2004-07-01 |
