@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [32.1](32.1%20Strafprozessordnung%20%28StPO%29.md) | Strafprozessordnung | StPO | 2006-01-01 | 2007-01-01 |
-| [32.12](32.12%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20in%20Strafsachen.md) | Reglement über die Information der Öffentlichkeit in Strafsachen |  | 2001-07-01 | 2001-07-01 |
+| [32.12](32.12%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20in%20Strafsachen.md) | Reglement über die Information der Öffentlichkeit in Strafsachen |  | 2001-07-01 | 2008-02-01 |
 | [32.15](32.15%20Beschluss%20zur%20Bezeichnung%20der%20Offiziere%20der%20Kantonspolizei%2C%20denen%20die%20Aufgaben%20von%20Offizieren%E2%80%A6.md) | Beschluss zur Bezeichnung der Offiziere der Kantonspolizei, denen die Aufgaben von Offizieren der Gerichtspolizei übertragen werden |  | 1998-12-01 | 1998-12-01 |
 | [32.16](32.16%20Tarif%20der%20Parteientsch%C3%A4digungen%20in%20Strafsachen.md) | Tarif der Parteientschädigungen in Strafsachen |  | 1998-12-01 | 1998-12-01 |
 | [32.18](32.18%20DNA-Profile%20im%20Strafverfahren.md) | DNA-Profile im Strafverfahren |  | 2006-05-11 | 2006-05-11 |
