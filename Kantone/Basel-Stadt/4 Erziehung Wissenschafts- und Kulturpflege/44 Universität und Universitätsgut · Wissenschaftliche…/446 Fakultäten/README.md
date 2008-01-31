@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [446.330](446.330%20Ordnung%20f%C3%BCr%20das%20Bachelorstudium%20Medizin%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Ordnung für das Bachelorstudium Medizin an der Medizinischen Fakultät der Universität Basel |  | 2006-10-01 | 2007-08-01 |
 | [446.350](446.350%20Ordnung%20f%C3%BCr%20die%20Ausstellung%20akademischer%20Zeugnisse%20an%20der%20Medizinischen%20Fakult%C3%A4t%20Basel.md) | Ordnung für die Ausstellung akademischer Zeugnisse an der Medizinischen Fakultät Basel |  | 2004-08-29 | 2004-08-29 |
 | [446.360](446.360%20Ordnung%20f%C3%BCr%20den%20Erwerb%20der%20Doktorw%C3%BCrde%20Dr.%20med.%2C%20Dr.%20med.%20dent.%20und%20Dr.%20h.c.%20an%20der%20Medizinischen%E2%80%A6.md) | Ordnung für den Erwerb der Doktorwürde Dr. med., Dr. med. dent. und Dr. h.c. an der Medizinischen Fakultät der Universität Basel |  | 2004-08-29 | 2006-04-09 |
+| [446.365](446.365%20Ordnung%20f%C3%BCr%20den%20Erwerb%20der%20Doktorw%C3%BCrde%20Dr.%20sc.%20med.%20%28scientiarum%20medicarum%29%20an%20der%20Medizinischen%E2%80%A6.md) | Ordnung für den Erwerb der Doktorwürde Dr. sc. med. (scientiarum medicarum) an der Medizinischen Fakultät der Universität Basel |  | 2008-02-01 | 2008-02-01 |
 | [446.370](446.370%20Ordnung%20f%C3%BCr%20das%20Bachelorstudium%20%C2%ABSports%20Sciences%C2%BB%20%28Sportwissenschaften%29%20an%20der%20Medizinischen%E2%80%A6.md) | Ordnung für das Bachelorstudium «Sports Sciences» (Sportwissenschaften) an der Medizinischen Fakultät der Universität Basel |  | 2003-06-15 | 2006-10-01 |
 | [446.380](446.380%20Ordnung%20f%C3%BCr%20das%20Masterstudium%20%C2%ABSports%20Sciences%C2%BB%20%28Sportwissenschaften%29%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6.md) | Ordnung für das Masterstudium «Sports Sciences» (Sportwissenschaften) an der Medizinischen Fakultät der Universität Basel |  | 2005-01-01 | 2006-10-01 |
 | [446.420](446.420%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Aargau%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Aargau über die Zusammenarbeit zwischen der Medizinischen Fakultät der Universität Basel und den an der Ausbildung von Medizinstudenten beteiligten Spitälern im Kanton Aargau |  | 1985-06-11 | 1985-06-11 |
