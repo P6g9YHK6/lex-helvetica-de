@@ -4,7 +4,7 @@ nr: "280"
 title: "Gesetz über das Anwaltspatent und die Parteivertretung"
 short: "Anwaltsgesetz, AnwG"
 link: "https://srl.lu.ch/app/de/texts_of_law/280"
-version_date: "2002-06-01"
+version_date: "2008-02-01"
 type: "Gesetz"
 adopted: "2002-03-04"
 in_force_since: "2002-06-01"
@@ -13,239 +13,125 @@ source_format: "pdf"
 
 # Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz)
 
-\*
+## vom 4. März 2002*
 
-## vom 4. März 2002
+## Der Grosse Rat des Kantons Luzern,
 
-Der Grosse Rat des Kantons Luzern,
+## gestützt auf Artikel 34 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 1 und § 20 Absatz 1 der Staatsverfassung des Kantons Luzern vom 29. Januar 1875 2 ,
 
-## und § 20 Absatz 1
+## nach Einsicht in die Botschaft des Regierungsrates vom 18. September 2001 3 ,
 
-gestützt auf Artikel 34 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000
-
-## der Staatsverfassung des Kantons Luzern vom 29. Januar 1875 ,
-
-2
-
-3   , nach Einsicht in die Botschaft des Regierungsrates vom 18. September 2001
-
-beschliesst:
+## beschliesst:
 
 ## I. Anwaltspatent
 
-### 1
+### § 1 Anwältin und Anwalt <a id="art-1"></a>
 
-#### § 1 Anwältin und Anwalt <a id="art-1"></a>
+## Anwältin oder Anwalt ist, wer das Anwaltspatent besitzt.
 
-Anwältin oder Anwalt ist, wer das Anwaltspatent besitzt.
+### § 2 Erteilung des Anwaltspatents <a id="art-2"></a>
 
-#### § 2 Erteilung des Anwaltspatents <a id="art-2"></a>
+## Das Anwaltspatent wird Bewerberinnen und Bewerbern erteilt, welche die Voraussetzungen der Artikel 7 und 8 Absatz 1a–c des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (BGFA) vom
 
-Das Anwaltspatent wird Bewerberinnen und Bewerbern erteilt, welche die Voraussetzungen der Artikel 7 und 8 Absatz 1a–c des 4    erfüllen und die Anwaltsprüfung Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (BGFA) vom 23. Juni 2000
+### 23. Juni 2000 4 erfüllen und die Anwaltsprüfung bestanden haben.
 
-## bestanden haben.
+#### § 3 Anwaltspraktikum <a id="art-3"></a>
 
-### § 3 Anwaltspraktikum <a id="art-3"></a>
+### 1 Bewerberinnen und Bewerber, welche die Voraussetzungen der Artikel 7 Absatz 1a und 8 Absatz 1a–c BGFA erfüllen, haben vor der Zulassung zur Anwaltsprüfung ein Anwaltspraktikum von mindestens einem Jahr zu absolvieren.
 
-## Bewerberinnen und Bewerber, welche die Voraussetzungen der Artikel 7 Absatz 1a und 8 Absatz 1a–c
+### 2 Das Obergericht bestimmt, welche Dienststellen und Gerichte neben den im kantonalen Anwaltsregister eingetragenen Anwältinnen und Anwälte Anwaltspraktikantinnen und -praktikanten ausbilden dürfen. Wer Anwaltspraktikantinnen oder -praktikanten beschäftigt, übernimmt die Verpflichtung, sie in die berufliche Tätigkeit einzuführen.
 
-<sup>1</sup>
+### 3 Anwaltspraktikantinnen und -praktikanten, welche bei Anwältinnen und Anwälten tätig sind, können deren Klientschaft vor den in § 6 genannten Behörden vertreten. Sie unterstehen der Aufsicht der Aufsichtsbehörde über die Anwältinnen und Anwälte.
 
-## Bgfa erfüllen, haben vor der Zulassung zur Anwaltsprüfung ein Anwaltspraktikum von mindestens einem Jahr zu absolvieren.
+### 4 Das Obergericht regelt das Nähere über das Anwaltspraktikum durch Verordnung und bezeichnet insbesondere die für die Zulassung zum Anwaltspraktikum zuständige Behörde.
 
-## Das Obergericht bestimmt, welche Dienststellen und Gerichte neben den im kantonalen Anwaltsregister
+#### § 4 Prüfungen <a id="art-4"></a>
 
-<sup>2</sup>
+### 1 Das Obergericht regelt das Nähere über die Anwaltsprüfung, die Eignungsprüfung nach Artikel 31 BGFA und das Gespräch zur Prüfung der beruflichen Fähigkeiten (Prüfungsgespräch) nach Artikel 32 BGFA durch Verordnung, insbesondere die Zulassung von Bewerberinnen und Bewerbern zu den Prüfungen, den Gegenstand und die Durchführung der Prüfungen sowie die Prüfungsgebühren.
 
-## eingetragenen Anwältinnen und Anwälte Anwaltspraktikantinnen und -praktikanten ausbilden dürfen. Wer Anwaltspraktikantinnen oder -praktikanten beschäftigt, übernimmt die Verpflichtung, sie in die berufliche Tätigkeit einzuführen.
+### 2 Es bezeichnet die für die Zulassung zu den Prüfungen und zum Prüfungsgespräch zuständige Behörde.
 
-## Anwaltspraktikantinnen und -praktikanten, welche bei Anwältinnen und Anwälten tätig sind, können deren
+#### § 5 Prüfungskommission <a id="art-5"></a>
 
-<sup>3</sup>
+### 1 Das Obergericht wählt für eine Amtsdauer von vier Jahren eine Prüfungskommission, bestehend aus mindestens fünf Mitgliedern und aus Ersatzmitgliedern. Den Vorsitz führt ein vom Obergericht bezeichnetes Mitglied. 4a 
 
-## Klientschaft vor den in § 6 genannten Behörden vertreten. Sie unterstehen der Aufsicht der Aufsichtsbehörde über die Anwältinnen und Anwälte.
+### 2 Als Mitglieder der Prüfungskommission können Anwältinnen und Anwälte nur gewählt werden, wenn sie im kantonalen Anwaltsregister eingetragen sind. Dem Luzernischen Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorschlagsrecht zu.
 
-## Das Obergericht regelt das Nähere über das Anwaltspraktikum durch Verordnung und bezeichnet
+### 3 Das Obergericht bezeichnet aus der Mitte seiner Gerichtsschreiberinnen und Gerichtsschreiber die Aktuarin oder den Aktuar der Prüfungskommission.
 
-<sup>4</sup>
+### 4 Bei der Abnahme der Prüfungen wirken in der Regel zwei Anwältinnen oder Anwälte mit. 4a
 
-## insbesondere die für die Zulassung zum Anwaltspraktikum zuständige Behörde.
-
-### § 4 Prüfungen <a id="art-4"></a>
-
-## Das Obergericht regelt das Nähere über die Anwaltsprüfung, die Eignungsprüfung nach Artikel 31 BGFA
-
-<sup>1</sup>
-
-## und das Gespräch zur Prüfung der beruflichen Fähigkeiten (Prüfungsgespräch) nach Artikel 32 BGFA durch Verordnung, insbesondere die Zulassung von Bewerberinnen und Bewerbern zu den Prüfungen, den Gegenstand und die Durchführung der Prüfungen sowie die Prüfungsgebühren.
-
-## Es bezeichnet die für die Zulassung zu den Prüfungen und zum Prüfungsgespräch zuständige Behörde.
-
-<sup>2</sup>
-
-### § 5 Prüfungskommission <a id="art-5"></a>
-
-## Das Obergericht wählt für eine Amtsdauer von vier Jahren eine Prüfungskommission, bestehend aus
-
-<sup>1</sup>
-
-## mindestens fünf Mitgliedern und Ersatzmitgliedern. Die Prüfungskommission amtet in Fünferbesetzung, darunter wenigstens zwei Anwältinnen oder Anwälte und je ein Mitglied des Obergerichts und des Verwaltungsgerichts. Den Vorsitz führt ein vom Obergericht bezeichnetes Mitglied.
-
-## Als Mitglieder der Prüfungskommission können Anwältinnen und Anwälte nur gewählt werden, wenn sie
-
-<sup>2</sup>
-
-## im kantonalen Anwaltsregister eingetragen sind. Dem Luzernischen Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorschlagsrecht zu.
-
-## Das Obergericht bezeichnet aus der Mitte seiner Gerichtsschreiberinnen und Gerichtsschreiber die Aktuarin
-
-<sup>3</sup>
-
-## oder den Aktuar der Prüfungskommission.
-
-## Die Prüfungskommission entscheidet über die Erteilung des Anwaltspatents sowie über das Bestehen der
-
-<sup>4</sup>
-
-## Eignungsprüfung nach Artikel 31 BGFA und des Prüfungsgesprächs nach Artikel 32 BGFA.
+### 5 Die Prüfungskommission entscheidet über die Erteilung des Anwaltspatents sowie über das Bestehen der Eignungsprüfung nach Artikel 31 BGFA und des Prüfungsgesprächs nach Artikel 32 BGFA. 4a 
 
 ## II. Parteivertretung
 
 ### § 6 Zulassung <a id="art-6"></a>
 
-Soweit die Rechtsordnung nichts anderes vorsieht, ist zur Parteivertretung vor den Gerichtsbehörden, den Strafverfolgungs- und Anklagebehörden sowie den Aufsichtsbehörden über Schuldbetreibung und Konkurs nur zugelassen, wer im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach dem BGFA geniesst.
+## Soweit die Rechtsordnung nichts anderes vorsieht, ist zur Parteivertretung vor den Gerichtsbehörden, den Strafverfolgungs- und Anklagebehörden sowie den Aufsichtsbehörden über Schuldbetreibung und Konkurs nur zugelassen, wer im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach dem BGFA geniesst.
 
-### 5
+### § 7 Anwaltsregister und öffentliche Liste <a id="art-7"></a>
 
-#### § 7 Anwaltsregister und öffentliche Liste <a id="art-7"></a>
-
-## Die Aufsichtsbehörde über die Anwältinnen und Anwälte führt das kantonale Anwaltsregister nach Artikel
-
-<sup>1</sup>
+### 1 Die Aufsichtsbehörde über die Anwältinnen und Anwälte führt das kantonale Anwaltsregister nach Artikel
 
 ### 5 Absatz 3 BGFA und die öffentliche Liste nach Artikel 28 Absatz 1 BGFA.
 
-## Sie entscheidet über die Einträge und die Löschungen.
+### 2 Sie entscheidet über die Einträge und die Löschungen.
 
-<sup>2</sup>
-
-## Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege .
-
-<sup>3</sup>
+### 3 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 5 .
 
 ## III. Aufsichts- und Disziplinarwesen
 
 ### § 8 Aufsicht <a id="art-8"></a>
 
-## Die Anwältinnen und Anwälte unterstehen der Aufsicht der Aufsichtsbehörde über die Anwältinnen und
+### 1 Die Anwältinnen und Anwälte unterstehen der Aufsicht der Aufsichtsbehörde über die Anwältinnen und Anwälte.
 
-<sup>1</sup>
+### 2 Auf die nicht zur Parteivertretung zugelassenen Anwältinnen und Anwälte sind als kantonales Recht Artikel 12 BGFA über die Berufsregeln, Artikel 13 BGFA über das Berufsgeheimnis sowie die Artikel 14–
 
-## Anwälte.
-
-## Auf die nicht zur Parteivertretung zugelassenen Anwältinnen und Anwälte sind als kantonales Recht Artikel
-
-### 12 BGFA über die Berufsregeln, Artikel 13 BGFA über das Berufsgeheimnis sowie die Artikel 14–20 BGFA über das Disziplinarwesen sinngemäss anwendbar.
+### 20 BGFA über das Disziplinarwesen sinngemäss anwendbar.
 
 #### § 9 Aufsichtsbehörde <a id="art-9"></a>
 
-## Aufsichtsbehörde ist eine vom Obergericht für eine Amtsdauer von vier Jahren gewählte Kommission. Sie
+### 1 Aufsichtsbehörde ist eine vom Obergericht für eine Amtsdauer von vier Jahren gewählte Kommission. Sie besteht aus fünf Mitgliedern, darunter wenigstens zwei Anwältinnen oder Anwälte und je ein Mitglied des Obergerichts und des Verwaltungsgerichts, sowie Ersatzmitgliedern. Den Vorsitz führt ein vom Obergericht bezeichnetes Mitglied.
 
-<sup>1</sup>
+### 2 Als Mitglieder der Aufsichtsbehörde können Anwältinnen und Anwälte nur gewählt werden, wenn sie im kantonalen Anwaltsregister eingetragen sind. Dem Luzernischen Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorschlagsrecht zu.
 
-## besteht aus fünf Mitgliedern, darunter wenigstens zwei Anwältinnen oder Anwälte und je ein Mitglied des Obergerichts und des Verwaltungsgerichts, sowie Ersatzmitgliedern. Den Vorsitz führt ein vom Obergericht bezeichnetes Mitglied.
+### 3 Das Obergericht bezeichnet aus der Mitte seiner Gerichtsschreiberinnen und Gerichtsschreiber die Aktuarin oder den Aktuar der Aufsichtsbehörde.
 
-## Als Mitglieder der Aufsichtsbehörde können Anwältinnen und Anwälte nur gewählt werden, wenn sie im
+#### § 10 Zuständigkeit <a id="art-10"></a>
 
-<sup>2</sup>
+### 1 Die Aufsichtsbehörde ahndet Verletzungen der Berufsregeln nach Artikel 12 BGFA. Sie kann Weisungen erteilen und die Anwältin oder den Anwalt mit Disziplinarmassnahmen belegen.
 
-## kantonalen Anwaltsregister eingetragen sind. Dem Luzernischen Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorschlagsrecht zu.
-
-## Das Obergericht bezeichnet aus der Mitte seiner Gerichtsschreiberinnen und Gerichtsschreiber die Aktuarin
-
-<sup>3</sup>
-
-## oder den Aktuar der Aufsichtsbehörde.
-
-### § 10 Zuständigkeit <a id="art-10"></a>
-
-## Die Aufsichtsbehörde ahndet Verletzungen der Berufsregeln nach Artikel 12 BGFA. Sie kann Weisungen
-
-<sup>1</sup>
-
-## erteilen und die Anwältin oder den Anwalt mit Disziplinarmassnahmen belegen.
-
-## Sie ist zuständig, wenn die Verletzung im Kanton Luzern begangen worden ist. Vorbehalten bleibt Artikel
-
-<sup>2</sup>
+### 2 Sie ist zuständig, wenn die Verletzung im Kanton Luzern begangen worden ist. Vorbehalten bleibt Artikel
 
 ### 15 Absatz 2 BGFA.
 
 #### § 11 Disziplinarmassnahmen <a id="art-11"></a>
 
-## Die Disziplinarmassnahmen ergeben sich aus Artikel 17 BGFA.
+### 1 Die Disziplinarmassnahmen ergeben sich aus Artikel 17 BGFA.
 
-<sup>1</sup>
+### 2 Die Art der Disziplinarmassnahme richtet sich nach der Schwere der Verfehlung und dem Verschulden. Das bisherige Verhalten der Anwältin oder des Anwalts ist angemessen zu berücksichtigen.
 
-## Die Art der Disziplinarmassnahme richtet sich nach der Schwere der Verfehlung und dem Verschulden. Das
+### 3 Die disziplinarische Verantwortlichkeit besteht grundsätzlich unabhängig von einem Strafverfahren oder einem Zivilprozess.
 
-<sup>2</sup>
+#### § 12 Handeln der Aufsichtsbehörde und Verfahren <a id="art-12"></a>
 
-## bisherige Verhalten der Anwältin oder des Anwalts ist angemessen zu berücksichtigen.
+### 1 Die Aufsichtsbehörde über die Anwältinnen und Anwälte handelt aufgrund von Beschwerden, Anzeigen oder eigenen Feststellungen.
 
-## Die disziplinarische Verantwortlichkeit besteht grundsätzlich unabhängig von einem Strafverfahren oder
+### 2 Zur Beschwerde ist berechtigt, wer durch das berufliche Verhalten einer Anwältin oder eines Anwalts betroffen ist.
 
-<sup>3</sup>
+### 3 Behörden sind zur Anzeige verpflichtet, wenn sie von Vorfällen Kenntnis erhalten, welche die Berufsregeln verletzen könnten.
 
-## einem Zivilprozess.
+### 4 Wer sich auf eine blosse Anzeige beschränkt, ist am Verfahren nicht als Partei beteiligt. Auf Verlangen kann ihm oder ihr mitgeteilt werden, wie das Verfahren erledigt wurde.
 
-### § 12 Handeln der Aufsichtsbehörde und Verfahren <a id="art-12"></a>
-
-## Die Aufsichtsbehörde über die Anwältinnen und Anwälte handelt aufgrund von Beschwerden, Anzeigen
-
-<sup>1</sup>
-
-## oder eigenen Feststellungen.
-
-## Zur Beschwerde ist berechtigt, wer durch das berufliche Verhalten einer Anwältin oder eines Anwalts
-
-<sup>2</sup>
-
-## betroffen ist.
-
-## Behörden sind zur Anzeige verpflichtet, wenn sie von Vorfällen Kenntnis erhalten, welche die Berufsregeln
-
-<sup>3</sup>
-
-## verletzen könnten.
-
-## Wer sich auf eine blosse Anzeige beschränkt, ist am Verfahren nicht als Partei beteiligt. Auf Verlangen
-
-<sup>4</sup>
-
-## kann ihm oder ihr mitgeteilt werden, wie das Verfahren erledigt wurde.
-
-## Das Verfahren richtet sich nach den Artikeln 15 ff. BGFA. Im Übrigen gelten sinngemäss die
-
-<sup>5</sup>
-
-## Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
+### 5 Das Verfahren richtet sich nach den Artikeln 15 ff. BGFA. Im Übrigen gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege. 
 
 ## IV. Rechtsschutz
 
 ## § 13 <a id="art-13"></a>
 
-## Gegen die in Anwendung dieses Gesetzes oder des BGFA ergangenen Entscheide ist die
+### 1 Gegen die in Anwendung dieses Gesetzes oder des BGFA ergangenen Entscheide ist die Verwaltungsgerichtsbeschwerde an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu, ausgenommen bei Beschwerden gegen Prüfungsentscheide gemäss § 5 Absatz 4.
 
-<sup>1</sup>
-
-## Verwaltungsgerichtsbeschwerde an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu, ausgenommen bei Beschwerden gegen Prüfungsentscheide gemäss § 5 Absatz 4.
-
-## Soweit das Bundesrecht keine besonderen Vorschriften enthält, richtet sich das Verfahren nach den
-
-<sup>2</sup>
-
-## Bestimmungen über die Verwaltungsgerichtsbeschwerde des Gesetzes über die Verwaltungsrechtspflege (§§
+### 2 Soweit das Bundesrecht keine besonderen Vorschriften enthält, richtet sich das Verfahren nach den Bestimmungen über die Verwaltungsgerichtsbeschwerde des Gesetzes über die Verwaltungsrechtspflege (§§
 
 ### 148 ff.).
 
@@ -253,185 +139,113 @@ Soweit die Rechtsordnung nichts anderes vorsieht, ist zur Parteivertretung vor d
 
 ### § 14 Kostenbemessung <a id="art-14"></a>
 
-## Die Behörden erheben Kosten für die Amtshandlungen, die sie aufgrund dieses Gesetzes vornehmen. Die
+### 1 Die Behörden erheben Kosten für die Amtshandlungen, die sie aufgrund dieses Gesetzes vornehmen. Die Kosten bestehen aus den Gebühren für die amtliche Tätigkeit, allfälligen Beweiskosten und anderen Barauslagen.
 
-<sup>1</sup>
-
-## Kosten bestehen aus den Gebühren für die amtliche Tätigkeit, allfälligen Beweiskosten und anderen Barauslagen.
-
-## Das Obergericht legt die Höhe der Gebühren für die einzelnen Amtshandlungen in der Kostenverordnung
-
-<sup>2</sup>
-
-## fest.
-
-### 6
+### 2 Das Obergericht legt die Höhe der Gebühren für die einzelnen Amtshandlungen in der Kostenverordnung fest.
 
 #### § 15 Kostentragung <a id="art-15"></a>
 
-## Wer Anlass zu einem Verfahren gibt, trägt in der Regel die Kosten.
+### 1 Wer Anlass zu einem Verfahren gibt, trägt in der Regel die Kosten.
 
-<sup>1</sup>
-
-## In Disziplinarverfahren finden die Bestimmungen des Gesetzes über die Strafprozessordnung über die
-
-<sup>2</sup>
-
-## Kostentragung (§§ 270 ff.) und des Gerichtskostengesetzes sinngemäss Anwendung.
-
-7
+### 2 In Disziplinarverfahren finden die Bestimmungen des Gesetzes über die Strafprozessordnung 6 über die Kostentragung (§§ 270 ff.) und des Gerichtskostengesetzes 7 sinngemäss Anwendung.
 
 ## VI. Weitere Vorschriften
 
 ### § 16 Weitere Aufgaben der Aufsichtsbehörde <a id="art-16"></a>
 
-## Die Aufsichtsbehörde über die Anwältinnen und Anwälte entscheidet über die Befreiung vom
+### 1 Die Aufsichtsbehörde über die Anwältinnen und Anwälte entscheidet über die Befreiung vom Berufsgeheimnis.
 
-<sup>1</sup>
+### 2 Sie erfüllt die weiteren Aufgaben, die ihr das BGFA zuweist.
 
-## Berufsgeheimnis.
+#### § 17 Veröffentlichungen <a id="art-17"></a>
 
-## Sie erfüllt die weiteren Aufgaben, die ihr das BGFA zuweist.
+### 1 Die Aufsichtsbehörde veröffentlicht im Kantonsblatt
 
-### § 17 Veröffentlichungen <a id="art-17"></a>
+## a. die Einträge und die Löschungen im Anwaltsregister und in der öffentlichen Liste,
 
-## Die Aufsichtsbehörde veröffentlicht im Kantonsblatt
+## b. die Berufsausübungsverbote.
 
-a.    die Einträge und die Löschungen im Anwaltsregister und in der öffentlichen Liste,
+### 2 Sie kann auch die vorsorglich oder befristet ausgesprochenen Berufsausübungsverbote veröffentlichen.
 
-b.   die Berufsausübungsverbote.
+### 3 Sie kann die nach den Artikeln 10 Absatz 2 und 28 Absatz 1 BGFA jeder Person zugänglichen Informationen auch in elektronischen Medien veröffentlichen.
 
-## Sie kann auch die vorsorglich oder befristet ausgesprochenen Berufsausübungsverbote veröffentlichen.
+#### § 18 Ausstand <a id="art-18"></a>
 
-<sup>2</sup>
-
-## Sie kann die nach den Artikeln 10 Absatz 2 und 28 Absatz 1 BGFA jeder Person zugänglichen
-
-<sup>3</sup>
-
-## Informationen auch in elektronischen Medien veröffentlichen.
-
-### § 18 Ausstand <a id="art-18"></a>
-
-Für den Ausstand von Mitgliedern und der Aktuarin oder des Aktuars der Aufsichtsbehörde über die Anwältinnen und Anwälte sowie der Prüfungskommission gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
+## Für den Ausstand von Mitgliedern und der Aktuarin oder des Aktuars der Aufsichtsbehörde über die Anwältinnen und Anwälte sowie der Prüfungskommission gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 
 ### § 19 Geschäftsordnungen <a id="art-19"></a>
 
-## Das Obergericht erlässt Geschäftsordnungen für die Aufsichtsbehörde über die Anwältinnen und Anwälte
+### 1 Das Obergericht erlässt Geschäftsordnungen für die Aufsichtsbehörde über die Anwältinnen und Anwälte sowie für die Prüfungskommission.
 
-<sup>1</sup>
+### 2 In den Geschäftsordnungen kann die Erledigung einfacher Angelegenheiten der Präsidentin oder dem Präsidenten oder einem Ausschuss von drei Mitgliedern übertragen werden.
 
-## sowie für die Prüfungskommission.
-
-## In den Geschäftsordnungen kann die Erledigung einfacher Angelegenheiten der Präsidentin oder dem
-
-<sup>2</sup>
-
-## Präsidenten oder einem Ausschuss von drei Mitgliedern übertragen werden.
-
-## Ein Ausschuss besteht aus der Präsidentin oder dem Präsidenten, einer Anwältin oder einem Anwalt und
-
-<sup>3</sup>
-
-## einem weiteren Mitglied.
+### 3 Ein Ausschuss besteht aus der Präsidentin oder dem Präsidenten, einer Anwältin oder einem Anwalt und einem weiteren Mitglied.
 
 ## VII. Schlussbestimmungen
 
 ### § 20 Ausführungsbestimmungen <a id="art-20"></a>
 
-Das Obergericht erlässt die Ausführungsbestimmungen.
+## Das Obergericht erlässt die Ausführungsbestimmungen.
 
 ### § 21 Aufhebung bisherigen Rechts <a id="art-21"></a>
 
-8    wird aufgehoben. Das Gesetz über den Beruf des Rechtsanwaltes (Anwaltsgesetz) vom 30. November 1981
+## Das Gesetz über den Beruf des Rechtsanwaltes (Anwaltsgesetz) vom 30. November 1981 8 wird aufgehoben.
 
 ### § 22 Änderung von Erlassen <a id="art-22"></a>
 
-## geändert:
+## Folgende Erlasse werden gemäss Anhang 9 geändert:
 
-9 Folgende Erlasse werden gemäss Anhang
+## a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 10 ,
 
-## ,
+## b. Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973 11 ,
 
-10 a.    Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972
+## c. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 12 ,
 
-## ,
+## d. Gesetz über die Zivilprozessordnung vom 27. Juni 1994 13 ,
 
-11 b.   Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973
+## e. Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskostengesetz) vom 8. März 1966 14 ,
 
-## ,
+## f. Gesetz über das Arbeitsgericht vom 8. März 1977 15 ,
 
-12 c.    Gesetz über die Gerichtsorganisation vom 28. Januar 1913
+## g. Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996 16 ,
 
-## ,
-
-d.   Gesetz über die Zivilprozessordnung vom 27. Juni 1994
-
-## ,
-
-e.    Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskostengesetz) vom 8. März 1966
-
-## ,
-
-15 f.    Gesetz über das Arbeitsgericht vom 8. März 1977
-
-## ,
-
-16 g.    Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996
-
-17   . h.   Gesetz über die Strafprozessordnung vom 3. Juni 1957
+## h. Gesetz über die Strafprozessordnung vom 3. Juni 1957 17 .
 
 ### § 23 Übergangsbestimmungen <a id="art-23"></a>
 
-## Wer die Voraussetzungen nach § 6 dieses Gesetzes nicht erfüllt und im Zeitpunkt des Inkrafttretens dieses
+### 1 Wer die Voraussetzungen nach § 6 dieses Gesetzes nicht erfüllt und im Zeitpunkt des Inkrafttretens dieses Gesetzes eine Partei in einem Verfahren vertritt, darf die Vertretung bis zum Entscheid oder Urteil der betreffenden Instanz weiterführen. Für das Aufsichts- und Disziplinarwesen gelten die Bestimmungen dieses Gesetzes sinngemäss.
 
-<sup>1</sup>
+### 2 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Disziplinarverfahren werden nach dem bisherigen Recht behandelt. Sofern für Betroffene die Bestimmungen dieses Gesetzes günstiger sind, sind diese anwendbar.
 
-## Gesetzes eine Partei in einem Verfahren vertritt, darf die Vertretung bis zum Entscheid oder Urteil der betreffenden Instanz weiterführen. Für das Aufsichts- und Disziplinarwesen gelten die Bestimmungen dieses Gesetzes sinngemäss.
+### 3 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes vor der Aufsichtsbehörde als Schiedsgericht oder dem Obergericht als Rechtsmittelinstanz hängigen zivilrechtlichen Streitigkeiten zwischen Anwältinnen und Anwälten und ihren Auftraggeberinnen und -gebern werden nach bisherigem Recht zu Ende geführt.
 
-## Die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Disziplinarverfahren werden nach dem
+### 4 Die im Zeitpunkt des Inkrafttretens mit Geschäftsadresse im Kanton Luzern zur Berufsausübung zugelassenen Anwältinnen und Anwälte werden in einem vereinfachten Verfahren kostenlos in das Register aufgenommen.
 
-<sup>2</sup>
+#### § 24 Inkrafttreten <a id="art-24"></a>
 
-## bisherigen Recht behandelt. Sofern für Betroffene die Bestimmungen dieses Gesetzes günstiger sind, sind diese anwendbar.
+### 1 Das Gesetz unterliegt dem fakultativen Referendum. 18
 
-## Die im Zeitpunkt des Inkrafttretens dieses Gesetzes vor der Aufsichtsbehörde als Schiedsgericht oder dem
+### 2 Der Regierungsrat bestimmt das Inkrafttreten. 19
 
-<sup>3</sup>
+## Luzern, 4. März 2002
 
-## Obergericht als Rechtsmittelinstanz hängigen zivilrechtlichen Streitigkeiten zwischen Anwältinnen und Anwälten und ihren Auftraggeberinnen und -gebern werden nach bisherigem Recht zu Ende geführt.
+## Im Namen des Grossen Rates
 
-## Die im Zeitpunkt des Inkrafttretens mit Geschäftsadresse im Kanton Luzern zur Berufsausübung
+## Die Präsidentin: Yvonne Schärli-Gerig
 
-<sup>4</sup>
+## Der Staatsschreiber: Viktor Baumeler
 
-## zugelassenen Anwältinnen und Anwälte werden in einem vereinfachten Verfahren kostenlos in das Register aufgenommen.
+\* K 2002 567 und G 2002 129; Abkürzung AnwG
 
-### § 24 Inkrafttreten <a id="art-24"></a>
-
-## Das Gesetz unterliegt dem fakultativen Referendum. 18
-
-<sup>1</sup>
-
-## Der Regierungsrat bestimmt das Inkrafttreten. 19
-
-<sup>2</sup>
-
-Luzern, 4. März 2002
-
-Im Namen des Grossen Rates
-
-Die Präsidentin: Yvonne Schärli-Gerig
-
-Der Staatsschreiber: Viktor Baumeler * K 2002 567 und G 2002 129; Abkürzung AnwG
-
-SR 935.61
+1 SR 935.61
 
 2 SRL Nr. 1
 
 3 GR 2002 272
 
 4 SR 935.61. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4a Gemäss Änderung vom 6. November 2007, in Kraft seit dem 1. Februar 2008 (G 2008 1), wurde der Absatz 1 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
 
 5 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -461,4 +275,10 @@ SR 935.61
 
 18 Die Referendumsfrist lief am 8. Mai 2002 unbenützt ab (K 2002 1187).
 
-19 Der Regierungsrat setzte das Gesetz am 14. Mai 2002 auf den 1. Juni 2002 in Kraft (K 2002 1244).
+19 Der Regierungsrat setzte das Gesetz am 14. Mai 2002 auf den 1. Juni 2002 in Kraft (K 2002 1244). Tabelle der Änderungen des Gesetzes über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 (G 2002 129)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 6. 11. 07 | K 2007 3055 | G 2008 1 | § 5 | geändert |
