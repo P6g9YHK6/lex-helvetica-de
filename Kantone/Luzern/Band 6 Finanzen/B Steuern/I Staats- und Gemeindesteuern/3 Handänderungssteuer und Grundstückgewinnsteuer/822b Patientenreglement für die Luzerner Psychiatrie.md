@@ -1,0 +1,529 @@
+---
+canton: "LU"
+nr: "822b"
+title: "Patientenreglement für die Luzerner Psychiatrie"
+link: "https://www.lexfind.ch/fe/de/tol/11683"
+version_date: "2008-02-01"
+type: "Reglement"
+in_force_since: "2008-02-01"
+source_format: "pdf"
+---
+
+## Nr. 822b Patientenreglement für die Luzerner Psychiatrie 
+
+## vom 18. Januar 2008 * (Stand 1. Februar 2008)
+
+Der Spitalrat der Luzerner Psychiatrie,
+
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_februar_2008-1]
+
+beschliesst:
+
+[^vom_18_januar_2008_stand_1_februar_2008-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+## I. Allgemeines
+
+### ,
+
+#### § 1 <a id="art-1"></a>
+
+Geltungsbereich Das Reglement regelt die Rechte und Pflichten der Patientinnen und Patienten der Luzerner Psychiatrie.
+
+#### § 2 <a id="art-2"></a>
+
+Patient oder Patientin Patient oder Patientin ist, wer sich ambulant oder stationär in der Luzerner Psychiatrie einer Untersuchung, Behandlung oder Pflege unterzieht.
+
+#### § 3 <a id="art-3"></a>
+
+2
+
+d. der Vater und die Mutter, e. die Geschwister.
+
+<sup>3</sup> Ist ein fehlender Bezug des Patienten oder der Patientin zu den aufgeführten Personengruppen eindeutig bekannt, ist dies im Sinne des Patienten oder der Patientin zu berücksichtigen.
+
+<sup>4</sup> Aus medizinischen oder betrieblichen Gründen kann die Zahl der von dem Patienten oder der Patientin genannten Angehörigen vom zuständigen Arzt oder von der zuständigen Ärztin beschränkt werden.
+
+#### § 4 <a id="art-4"></a>
+
+Zuständiger Arzt oder zuständige Ärztin Als zuständiger Arzt oder zuständige Ärztin im Sinne dieses Reglements gelten die Chef- und Co-Chefärztinnen und -ärzte sowie die Kaderärztinnen und -ärzte in ihren Aufgabenbereichen. Bei ihrer Abwesenheit sind es die jeweiligen Stellvertreterinnen und Stellvertreter.
+
+### als kantonales öffentliches Recht an-
+
+### .
+
+#### § 5 <a id="art-5"></a>
+
+Anwendbares Recht und Gerichtsstand
+
+<sup>1</sup> Auf das Rechtsverhältnis zwischen den Patientinnen und Patienten einerseits und der Luzerner Psychiatrie anderseits sind das Spitalgesetz, das Patientenreglement, das Tarifreglement und die Informationen zum Klinikaufenthalt anwendbar. Kann diesen Erlassen keine Vorschrift entnommen werden, sind die Bestimmungen des Schweizerischen Zivilgesetzbuches[^art_5-1] und des Obligationenrechts[^art_5-2] wendbar.
+
+<sup>2</sup> Vorbehalten bleiben insbesondere die Bestimmungen des Gesetzes über die Strafprozessordnung [^art_5-3], des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^art_5-4], des Gesetzes über die Betreuung Erwachsener[^art_5-5] und des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)[^art_5-6]
+
+<sup>3</sup> Für Streitigkeiten zuständig ist das Amtsgericht Willisau.
+
+[^art_5-1]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_5-2]: SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_5-3]: SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_5-4]: SRL Nr. 200. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_5-5]: SRL Nr. 209. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_5-6]: SR 818.101. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+## II. Aufnahme
+
+### 3
+
+#### § 6 <a id="art-6"></a>
+
+a. Bewohnerinnen und Bewohner des Kantons Luzern, b. Bewohnerinnen und Bewohner eines Kantons mit dem ein entsprechender Vertrag besteht, c. andere Personen, die einen entsprechenden Vertrag (Zusatzversicherung) abgeschlossen haben, d. andere Personen im Rahmen der betrieblichen Möglichkeiten.
+
+<sup>2</sup> Notfallpatientinnen und -patienten werden ungeachtet des Wohnsitzes in der Luzerner Psychiatrie aufgenommen. Ob ein Notfall vorliegt, entscheidet der zuständige Arzt oder die zuständige Ärztin aufgrund einer ersten Beurteilung.
+
+### Zuständigkeit
+
+#### § 7 <a id="art-7"></a>
+
+<sup>1</sup> Über die Aufnahme in die Luzerner Psychiatrie entscheidet der zuständige Arzt oder die zuständige Ärztin gemäss diesem Reglement.
+
+<sup>2</sup> Vorbehalten bleiben Vorschriften über die behördliche Einweisung.
+
+### Ordentlicher Eintritt
+
+#### § 8 <a id="art-8"></a>
+
+<sup>1</sup> Die Patientinnen und Patienten können auf eigenen Wunsch in die Klinik eintreten. Sie haben den Willen, sich untersuchen, behandeln und pflegen zu lassen, in der Regel schriftlich zu erklären.
+
+<sup>2</sup> Patientinnen und Patienten können auch aufgrund einer ordentlichen fürsorgerischen Freiheitsentziehung in die Klinik eingewiesen werden.
+
+### Vorsorgliche Einweisung
+
+#### § 9 <a id="art-9"></a>
+
+<sup>1</sup> Die vorsorgliche Einweisung gegen den Willen der Patientinnen und Patienten ist nur zulässig, wenn der einweisende Arzt oder die einweisende Ärztin die betroffene Person persönlich untersucht, angehört und über den Entscheid und die Beschwerdemöglichkeiten informiert hat.
+
+<sup>2</sup> Die besonderen Vorschriften über die fürsorgerische Freiheitsentziehung und die medizinischen Zwangsmassnahmen sind zu beachten.
+
+<sup>3</sup> Vorsorglich eingewiesene Patientinnen oder Patienten können ohne Verlängerungsentscheid des Regierungsstatthalters maximal 30 Tage in der Klinik zurückbehalten werden.
+
+#### § 10 <a id="art-10"></a>
+
+4
+
+<sup>2</sup> Nach Ablauf von 30 Tagen seit der Einweisung oder bei Vorliegen eines behördlichen Entscheides über die Weiterführung der Massnahme ist die schriftliche Einwilligung nicht mehr möglich.
+
+#### § 11 <a id="art-11"></a>
+
+Formelle Aufnahmekriterien
+
+<sup>1</sup> Die Aufnahme erfolgt in der Regel aufgrund: a. des Zeugnisses eines einweisenden Arztes oder einer einweisenden Ärztin oder b. der Veranlassung einer Behörde, insbesondere im Rahmen eines fürsorgerischen Freiheitsentzugs, auf Anordnung von Strafverfolgungs- oder Strafvollzugsbehörden oder in Anwendung der Vorschriften über die Bekämpfung übertragbarer Krankheiten.
+
+<sup>2</sup> Notfallpatientinnen und -patienten sind ohne ärztliches Zeugnis oder behördlich verfügte Einweisung aufzunehmen.
+
+<sup>3</sup> Bei einer behördlichen Einweisung werden die Patientinnen und Patienten im Rahmen des Eintrittsgespräches über die Art der Einweisung, die einweisende Behörde und die Rechte informiert.
+
+#### § 12 <a id="art-12"></a>
+
+Materielle Aufnahmekriterien
+
+<sup>1</sup> Der zuständige Arzt oder die zuständige Ärztin entscheidet nach pflichtgemässem Ermessen über die Aufnahme. Er oder sie berücksichtigt dabei a. die medizinische Dringlichkeit, b. die betrieblichen Möglichkeiten, c. die Wünsche des Patienten oder der Patientin, des einweisenden Arztes oder der einweisenden Ärztin beziehungsweise der einweisenden Behörde.
+
+<sup>2</sup> Die Patientinnen und Patienten haben bei entsprechender Versicherung im Rahmen der betrieblichen Möglichkeiten Anspruch auf Unterbringung in der Privatabteilung.
+
+<sup>3</sup> Patientinnen und Patienten, die einen Klassenwechsel wünschen, haben dies schriftlich zu bestätigen.
+
+## III. Entlassung und Verlegung
+
+### 5
+
+#### § 13 <a id="art-13"></a>
+
+<sup>2</sup> Bei einer ordentlichen Einweisung und nach dem Weiterführungsentscheid ist der Regierungsstatthalter für die Entlassung zuständig.
+
+<sup>3</sup> Zuständig für die Entlassung während den ersten 30 Tagen nach der vorsorglichen Einweisung ist der Chefarzt oder die Chefärztin oder die Stellvertretung. Er oder sie entscheidet schriftlich mit Rechtsmittelbelehrung über das Entlassungsgesuch.
+
+#### § 14 <a id="art-14"></a>
+
+Ordentliche Entlassung
+
+<sup>1</sup> Die Patientinnen und Patienten müssen entlassen werden, sobald es ihr Zustand erlaubt.
+
+<sup>2</sup> Der zuständige Arzt oder die zuständige Ärztin ist verantwortlich dafür, dass die erforderlichen Vorbereitungen für die Entlassung getroffen werden.
+
+<sup>3</sup> Die Patientinnen und Patienten oder gegebenenfalls deren gesetzliche Vertretung sind vorgängig anzuhören.
+
+<sup>4</sup> Die Patientinnen und Patienten sowie deren nahe Angehörigen haben das Recht, ein Entlassungsgesuch zu stellen.
+
+#### § 15 <a id="art-15"></a>
+
+Entlassung bei behördlicher Einweisung
+
+<sup>1</sup> Patienten oder Patientinnen, die auf Veranlassung einer Behörde eingewiesen wurden, können nur auf Entscheid dieser Behörde entlassen werden.
+
+<sup>2</sup> Der zuständige Arzt oder die zuständige Ärztin muss die Entlassung bei der einweisenden Behörde beantragen.
+
+<sup>3</sup> Die Patientinnen und Patienten und deren nahe Angehörigen haben das Recht, ein Entlassungsgesuch zu stellen.
+
+## IV. Allgemeine Rechte und Pflichten
+
+### § 16 <a id="art-16"></a>
+
+Grundsätze
+
+<sup>1</sup> Die Patientinnen oder Patienten und das Personal respektieren sich gegenseitig in ihrer Persönlichkeit und Menschenwürde. Sie nehmen aufeinander und auf den Betrieb Rücksicht.
+
+<sup>2</sup> Die Patientinnen und Patienten haben Anspruch auf Untersuchung, Behandlung und Pflege nach den anerkannten fachlichen und ethischen Grundsätzen der jeweiligen Fachkunde, der Menschenwürde und der Wirtschaftlichkeit.
+
+### § 17 <a id="art-17"></a>
+
+6
+
+ten Massnahmen und Anweisungen des Personals zu halten und die im Haus geltenden Vorschriften zu beachten.
+
+<sup>2</sup> Sie haben dem behandelnden Personal wahrheitsgemäss im Rahmen ihrer Möglichkeiten selbständig Informationen insbesondere über Person, Gesundheitszustand, familiäre Verhältnisse anzugeben, soweit dies für Untersuchung, Behandlung und Pflege von Bedeutung ist.
+
+### Persönliche Freiheit des Patienten oder der Patientin
+
+#### § 18 <a id="art-18"></a>
+
+Die Mitarbeiterinnen und Mitarbeiter der Luzerner Psychiatrie sind verpflichtet, die Privatsphäre der Patientinnen und Patienten zu respektieren und ihnen so viel Freiheit zu belassen, wie es der Betrieb und die Sicherheit für sie und die andern Patientinnen und Patienten zulassen.
+
+### Beschäftigung
+
+#### § 19 <a id="art-19"></a>
+
+Der zuständige Arzt oder die zuständige Ärztin kann die Patientinnen und Patienten aus therapeutischen Gründen beschäftigen. Für die geleistete Arbeit kann eine Entschädigung ausgerichtet werden. Ein Rechtsanspruch auf Beschäftigung oder Entschädigung besteht nicht.
+
+### Ausgang, Urlaub und auswärtige Arbeit
+
+#### § 20 <a id="art-20"></a>
+
+<sup>1</sup> Der zuständige Arzt oder die zuständige Ärztin kann den Patientinnen und Patienten Ausgang oder Urlaub gewähren oder die Aufnahme von Arbeit ausserhalb der Klinik gestatten, wenn es ihr Zustand erlaubt.
+
+<sup>2</sup> Bei behördlich eingewiesenen Patientinnen und Patienten ist dafür die Zustimmung der Einweisungsbehörde erforderlich.
+
+### Patientenwünsche
+
+#### § 21 <a id="art-21"></a>
+
+Patientenwünschen und berechtigten Wünschen der nahen Angehörigen ist im Rahmen der medizinischen, pflegerischen und betrieblichen Möglichkeiten Rechnung zu tragen.
+
+### 7
+
+#### § 22 <a id="art-22"></a>
+
+### Seelsorge
+
+#### § 23 <a id="art-23"></a>
+
+<sup>1</sup> Die Patientinnen und Patienten haben das Recht, sich durch den eigenen Seelsorger oder die eigene Seelsorgerin oder durch die Klinikseelsorge betreuen zu lassen. Die Klinikseelsorge darf sie nur mit deren Einwilligung besuchen.
+
+<sup>2</sup> Die Seelsorge hat den Willen der Patientinnen und Patienten zu achten. Sie nimmt Rücksicht auf den Klinikbetrieb.
+
+### Sozialdienst
+
+#### § 24 <a id="art-24"></a>
+
+Die Patientinnen und Patienten, die aufgrund des Klinikaufenthaltes in familiäre, berufliche, finanzielle oder andere soziale Probleme geraten, können den Sozialdienst der Klinik anfordern.
+
+### Besuche
+
+#### § 25 <a id="art-25"></a>
+
+<sup>1</sup> Die Patientinnen und Patienten haben das Recht, Besuche zu empfangen oder Besuche zu verbieten.
+
+<sup>2</sup> Der zuständige Arzt oder die zuständige Ärztin kann aus medizinischen Gründen das Besuchsrecht einschränken.
+
+<sup>3</sup> Die Direktion kann das Besuchsrecht aus betrieblichen Gründen, bei unverhältnismässiger Behinderung des Klinikbetriebes einschränken.
+
+### Übrige Kontakte
+
+#### § 26 <a id="art-26"></a>
+
+<sup>1</sup> Der zuständige Arzt oder die zuständige Ärztin kann den mündlichen oder schriftlichen Verkehr der Patientinnen und Patienten mit ihren nahen Angehörigen oder Dritten unter ärztliche Kontrolle stellen oder einschränken, wenn es für eigenen Schutz, den Schutz der anderen Patientinnen und Patienten, Dritter oder des Betriebes erforderlich ist.
+
+<sup>2</sup> Die Patientinnen und Patienten sind über die Massnahme vom zuständigen Arzt oder von der zuständigen Ärztin vorgängig zu informieren. Sie haben das Recht, die Massnahmen innert 24 Stunden vom Chefarzt oder von der Chefärztin bzw. deren Stellvertretung überprüfen zu lassen.
+
+### Körperlicher Zwang
+
+#### § 27 <a id="art-27"></a>
+
+Körperlicher Zwang ist nur als ausserordentliche Massnahme zulässig. Über die Anwendung ist ein Protokoll zu führen, das über Grund, Dauer und Art der Massnahme Aufschluss gibt. Zu beachten sind die §§ 52 ff. dieses Reglements.
+
+#### § 28 <a id="art-28"></a>
+
+8
+
+## V. Aufklärung und Information
+
+### § 29 <a id="art-29"></a>
+
+Inhalt
+
+<sup>1</sup> Der zuständige Arzt oder die zuständige Ärztin klärt die Patientinnen und Patienten unaufgefordert, rechtzeitig, wahrheitsgetreu und bei Bedarf auf über a. die Diagnose, b. den Behandlungsplan (Untersuchungen und Behandlungen) und die damit verbundenen Vor- und Nachteile sowie Risiken, c. die Folgen der Ablehnung des Behandlungsplans, d. mögliche Alternativen zum Behandlungsplan, e. die Medikamente und deren Wirkungen sowie Folgen der Ablehnung, f. die fortlaufenden Ergebnisse aus den durchgeführten Massnahmen.
+
+<sup>2</sup> Das Pflegepersonal informiert die Patientin oder den Patienten in geeigneter Form über die Pflege.
+
+### § 30 <a id="art-30"></a>
+
+Ausnahmen
+
+<sup>1</sup> Die Aufklärung unterbleibt, wenn der Patient oder die Patientin urteilsfähig ist und sich dagegen ausspricht. Er oder sie bestätigt dies mit Unterschrift.
+
+<sup>2</sup> Eine Aufklärung kann insoweit unterbleiben, als Gründe zur Annahme bestehen, dass die Folgen der Aufklärung dem Patienten oder der Patientin Schaden zufügen könnte. Sie erfolgt aber trotzdem, wenn dies ausdrücklich gewünscht wird.
+
+<sup>3</sup> Kann die Aufklärung in Notfallsituationen nicht oder nur unzureichend vorgenommen werden, ist sie nachzuholen, sobald es der Gesundheitszustand des Patienten oder der Patientin erlaubt.
+
+### § 31 <a id="art-31"></a>
+
+Informationen gegenüber Dritten
+
+<sup>1</sup> Dritten dürfen Auskünfte über Patientinnen und Patienten nur erteilt werden, wenn diese das Einverständnis dazu gegeben haben. Das Einverständnis für die Information an die nahen Angehörigen urteilsfähiger Patientinnen und Patienten wird vermutet.
+
+<sup>2</sup> Auskünfte auf Grund besonderer gesetzlicher Meldepflichten und -rechte bleiben vorbehalten.
+
+<sup>3</sup> Ist der Patient oder die Patientin unmündig oder entmündigt, steht das Recht auf Einsicht und Auskunft auch dem gesetzlichen Vertreter zu, soweit der urteilsfähige Patient oder die urteilsfähige Patientin nicht vorgängig widerspricht.
+
+### 9
+
+#### § 32 <a id="art-32"></a>
+
+den Gesundheitszustand und die weiteren erforderlichen Massnahmen orientiert, sofern aus den Umständen nicht auf einen Geheimhaltungswillen des Patienten oder der Patientin geschlossen werden muss.
+
+<sup>2</sup> Der Patient oder die Patientin und gegebenenfalls auch seine nahen Angehörigen oder andere ihn pflegende Personen werden über die Pflege und die Behandlung nach der Entlassung informiert.
+
+## VI. Behandlungsdokumentation
+
+### § 33 <a id="art-33"></a>
+
+Dokumentationspflicht
+
+<sup>1</sup> Über alle ambulanten und stationären Patientinnen und Patienten wird eine laufend nachzuführende Behandlungsdokumentation angelegt.
+
+<sup>2</sup> Zur Behandlungsdokumentation gehören sämtliche Aufzeichnungen und Berichte aus dem Behandlungsverhältnis, insbesondere über a. die eigenen anamnestischen Angaben, b. die Aufklärung, c. die Ergebnisse von Untersuchungen wie z.B. Röntgenbilder oder Laborbefunde, d. die Diagnose, e. die medizinischen, therapeutischen und pflegerischen Massnahmen, f. den klinischen Status, g. die Ergebnisse von Tests.
+
+<sup>3</sup> Aus der Behandlungsdokumentation muss hervorgehen, wer die Daten erhoben hat. Werden nachträglich Änderungen an den Unterlagen vorgenommen, sind diese hervorzuheben.
+
+<sup>4</sup> Die Patientinnen und Patienten können Ergänzungen verlangen, wenn ein schützenswertes Interesse besteht.
+
+<sup>5</sup> Die Behandlungsunterlagen einschliesslich der entsprechenden Datenträger sind Eigentum der Luzerner Psychiatrie.
+
+### § 34 <a id="art-34"></a>
+
+10
+
+<sup>4</sup> Behandlungsunterlagen von besonderem medizinischem oder historischem Interesse, sowie Unterlagen, die über Behandlungen erstellt wurden, deren Risiken sich nach dem gewöhnlichen Lauf der Dinge erst später verwirklichen, können länger aufbewahrt werden.
+
+<sup>5</sup> Während der gesamten Aufbewahrungsdauer bleibt das Einsichtsrecht des Patienten oder der Patientin in die Krankengeschichte gewahrt.
+
+<sup>6</sup> Diese Aufbewahrungsvorschriften gelten auch im Falle einer Betriebsaufgabe.
+
+### Bearbeitung und Verwendung
+
+#### § 35 <a id="art-35"></a>
+
+<sup>1</sup> Patientendaten, die Rückschlüsse auf die betroffenen Personen zulassen, dürfen nur bearbeitet und verwendet werden, soweit dies für die Erfüllung der übertragenen Aufgaben erforderlich oder gesetzlich vorgeschrieben ist oder wenn die ausdrückliche Zustimmung des urteilsfähigen Patienten oder der urteilsfähigen Patientin vorliegt.
+
+<sup>2</sup> Bei urteilsunfähigen Patientinnen und Patienten hat die Zustimmung durch die gesetzliche Vertretung zu erfolgen.
+
+<sup>3</sup> Für wissenschaftliche Zwecke und Planungszwecke dürfen anonymisierte Daten, die keine Rückschlüsse auf die Person zulassen, auch ohne deren Zustimmung weitergegeben oder bearbeitet werden.
+
+<sup>4</sup> Der zuständige Arzt oder die zuständige Ärztin entscheidet über die wissenschaftliche Auswertung der medizinischen Unterlagen. Er oder sie entscheidet ferner unter Berücksichtigung der Datenschutzrechte in welchem Umfang und unter welchen Bedingungen die medizinischen Unterlagen Dritten zur Einsicht überlassen werden.
+
+<sup>5</sup> Die Bearbeitung oder Weitergabe von Daten ist zu dokumentieren.
+
+### Einsichtsrecht
+
+#### § 36 <a id="art-36"></a>
+
+<sup>1</sup> Den Patientinnen und Patienten wird auf Gesuch hin Einsicht in die Behandlungsdokumentation gewährt. Auf Verlangen hat der behandelnde Arzt oder die behandelnde Ärztin die Unterlagen zu erläutern.
+
+<sup>2</sup> Der Vertretung des Patienten oder der Patientin und anderen Dritten wird das Einsichtsrecht nur gewährt, wenn sie eine gesetzliche Berechtigung haben oder wenn sie eine vom Patienten oder von der Patientin unterzeichnete Vollmacht vorweisen können.
+
+<sup>3</sup> Die Bestimmungen zum Informationsrecht Dritter werden analog angewendet.
+
+### 11
+
+#### § 37 <a id="art-37"></a>
+
+<sup>2</sup> Das Einsichtsrecht kann aufgrund eines schutzwürdigen Interesses Dritter eingeschränkt werden.
+
+<sup>3</sup> Die erste Einsichtnahme sowie die erste Kopie der Behandlungsunterlagen sind unentgeltlich. Für die wiederholte Einsichtnahme oder für die Erstellung weiterer Kopien kann eine kostendeckende Entschädigung verlangt werden.
+
+## VII. Behandlungen, Untersuchungen und Pflege
+
+### § 38 <a id="art-38"></a>
+
+Behandlungsauftrag
+
+<sup>1</sup> Der Behandlungsauftrag umfasst die Massnahmen, die nach den Erkenntnissen der Fachkunde der Besserung des Gesundheitszustandes dienen.
+
+<sup>2</sup> Die Patientinnen und Patienten oder die berechtigte Vertretung kann jederzeit die Vornahme einzelner medizinischer Vorkehren ablehnen oder den Behandlungsplan gänzlich widerrufen. Wird entgegen dem ärztlichen Rat auf dem Abbruch der Behandlung bestanden, so hat dies der Patient oder die Patientin mit Unterschrift zu bestätigen.
+
+<sup>3</sup> Ärzte und Ärztinnen sowie Pflegefachpersonen sind nicht verpflichtet, verlangte Behandlungen durchzuführen, wenn sie dies aus medizinischer, therapeutischer und pflegerischer Sicht oder aus ethischen Gründen nicht verantworten können oder wenn diese den Behandlungsgrundsätzen der Klinik widersprechen.
+
+### § 39 <a id="art-39"></a>
+
+12
+
+### Nicht urteilsfähige Patientinnen und Patienten mit gesetzlicher Vertretung
+
+#### § 40 <a id="art-40"></a>
+
+<sup>1</sup> Ist der Patient oder die Patientin nicht urteilsfähig, hat die gesetzliche Vertretung die Zustimmung zur Vornahme der nötigen medizinischen Massnahmen zu erteilen.
+
+<sup>2</sup> Auf die Zustimmung kann verzichtet werden, wenn in Notfallsituationen ein Entscheid der zustimmungsberechtigten Person nicht rechtzeitig eingeholt werden kann. Der mutmassliche Wille des Patienten oder der Patientin ist zu berücksichtigen.
+
+<sup>3</sup> Verweigert die gesetzliche Vertretung die Zustimmung, ist diejenige der Vormundschaftsbehörde notwendig. In dringenden Fällen entscheidet der zuständige Arzt oder die zuständige Ärztin, ob die Verweigerung der Zustimmung missbräuchlich ist und deshalb nicht zu beachten ist.
+
+### Nicht urteilsfähige Patientinnen und Patienten ohne gesetzliche Vertretung
+
+#### § 41 <a id="art-41"></a>
+
+<sup>1</sup> Haben nicht urteilsfähige Patientinnen und Patienten keine gesetzliche Vertretung, entscheidet der zuständige Arzt oder die zuständige Ärztin nach pflichtgemässem Ermessen.
+
+<sup>2</sup> Er oder sie berücksichtigt dabei den mutmasslichen Willen und die Interessen des Patienten oder der Patientin.
+
+<sup>3</sup> Der von Patientinnen und Patienten in urteilsfähigem Zustand zum Voraus geäusserte Wille ist zu beachten, wenn er klar dokumentiert ist und keine Anhaltspunkte dafür bestehen, dass er sich seit seiner Äusserung geändert hat.
+
+### Urteilsfähige unmündige und entmündigte Patientinnen und Patienten
+
+#### § 42 <a id="art-42"></a>
+
+Urteilsfähige unmündige und entmündigte Patientinnen und Patienten entscheiden selbst über die Durchführung medizinischer und pflegerischer Massnahmen.
+
+### 13
+
+#### § 43 <a id="art-43"></a>
+
+<sup>4</sup> Wenn eine Klarstellung mit dem Patienten oder der Patientin nicht möglich ist, ist der Arzt oder die Ärztin berechtigt, die nahen Angehörigen anzuhören.
+
+<sup>5</sup> Im Übrigen sind die entsprechenden Richtlinien der Schweizerischen Akademie der medizinischen Wissenschaften massgebend.
+
+#### § 44 <a id="art-44"></a>
+
+Benachrichtigung der Vormundschaftsbehörde Der zuständige Arzt oder die zuständige Ärztin benachrichtigt die Vormundschaftsbehörde, wenn die Interessen des Patienten oder der Patientin vormundschaftliche Massnahmen nahelegen.
+
+## VIII. Unterricht und Forschung
+
+### § 45 <a id="art-45"></a>
+
+Begriffe
+
+<sup>1</sup> Als Unterricht gelten Lehrveranstaltungen, bei denen Befunde an Patienten oder Patientinnen öffentlich gezeigt werden. Nicht als Unterricht gelten Lehrveranstaltungen und Visitationen durch Fachpersonal, soweit sie vorwiegend im Behandlungsinteresse der Patientinnen und Patienten liegen.
+
+<sup>2</sup> Als Forschungsuntersuchungen gelten unter anderem: a. Behandlungen ohne entsprechende Indikation und solche mit erkennbarer Gefährdung der Gesundheit, b. Behandlungen mit neuartigen, wissenschaftlich noch nicht abgesicherten Methoden und Mitteln, um eine Heilung oder Besserung des Gesundheitszustandes zu erreichen, c. Behandlungen mit neuartigen, wissenschaftlich noch nicht abgesicherten Methoden und Mitteln zu ausschliesslich oder vorwiegend wissenschaftlichen Zwecken, d. erste Tests am Menschen zur Prüfung der Verträglichkeit einer Substanz, e. weiter gehende Tests zur Prüfung der Wirksamkeit, der Nebenwirkungen, der optimalen Dosierung usw. von Substanzen.
+
+### § 46 <a id="art-46"></a>
+
+14
+
+### § 47 <a id="art-47"></a>
+
+Einwilligung
+
+<sup>1</sup> Ärzte und Ärztinnen dürfen Patientinnen und Patienten für Unterricht und Forschung nur heranziehen a. bei Urteilsfähigkeit und Mündigkeit, wenn sie einwilligen, b. bei Urteilsfähigkeit und Unmündigkeit oder Entmündigung, wenn die gesetzliche Vertretung zustimmt, oder c. bei Urteilsunfähigkeit, wenn die gesetzliche Vertretung zustimmt. Wo diese fehlt, kann in begründeten Fällen die Ethikkommission oder ein naher Angehöriger oder eine nahe Angehörige, zu dem der Patient oder die Patientin einen engen Bezug hat, die schriftliche Einwilligung erteilen.
+
+<sup>2</sup> Die Einwilligung muss schriftlich erteilt werden: a. bei Forschungsprojekten, b. beim Unterricht, wenn der Patient oder die Patientin von Dritten identifiziert werden kann.
+
+<sup>3</sup> Die Einwilligung ist jederzeit widerrufbar.
+
+### § 48 <a id="art-48"></a>
+
+Rahmenbedingungen
+
+<sup>1</sup> Forschungsuntersuchungen an Patientinnen und Patienten bedürfen einer Bewilligung durch die kantonale Ethikkommission.
+
+<sup>2</sup> Die Heranziehung zu Unterricht und Forschung ist auf das wissenschaftlich notwendige Mass zu beschränken.
+
+<sup>3</sup> An Patientinnen und Patienten, die sich für ein Forschungsprojekt zur Verfügung stellen, darf kein Entgelt ausgerichtet werden. Erlaubt sind Entschädigungen für entstandene Kosten und Erwerbsausfall.
+
+<sup>4</sup> Im Übrigen sind die Richtlinien der Schweizerischen Akademie der medizinischen Wissenschaften zu befolgen.
+
+<sup>5</sup> Für die Forschung an Toten gelten die Bestimmungen über die Obduktion.
+
+## IX. Sterben und Sterbebegleitung
+
+### 15
+
+#### § 49 <a id="art-49"></a>
+
+<sup>2</sup> Die nahen Angehörigen und Bezugspersonen werden in der Sterbebegleitung unterstützt und betreut. Ihnen wird ein würdevolles Abschiednehmen von der verstorbenen Person ermöglicht.
+
+<sup>3</sup> Bei tödlich erkrankten oder im Sterben liegenden Patienten oder Patientinnen können die Ärzte und Ärztinnen die auf Heilung ausgerichtete Behandlung einschränken oder einstellen, wenn a. die Prognose aussichtslos ist und der Patient oder die Patientin in absehbarer Zeit versterben wird und b. ein Hinausschieben des Todes für die oder den Sterbenden eine nicht zumutbare Verlängerung des Leidens bedeutet und c. eine Weiterführung der Behandlung im Widerspruch mit dem mutmasslichen Willen des Patienten oder der Patientin wäre.
+
+<sup>4</sup> Die nahen Angehörigen oder die gesetzliche Vertretung sind vom behandelnden Arzt oder von der behandelnden Ärztin beim Entscheid mit einzubeziehen. Bei unmündigen oder entmündigten Patienten oder Patientinnen darf die Behandlung nur dann gegen den Willen der gesetzlichen Vertretung eingeschränkt oder eingestellt werden, wenn dies eine gültige Patientenverfügung festlegt.
+
+#### § 50 <a id="art-50"></a>
+
+Todesfeststellung Für die Todesfeststellung sind die entsprechenden Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften massgebend.
+
+## X. Zwangsmassnahmen für stationäre Patientinnen und Patienten 
+
+### § 51 <a id="art-51"></a>
+
+16
+
+<sup>3</sup> Der behandelnde Arzt oder die behandelnde Ärztin sorgt für eine angemessene Betreuung und Überwachung des Patienten oder der Patientin. Er oder sie überprüft die angewendeten Mittel regelmässig auf ihre Verhältnismässigkeit. Er oder sie informiert den zuständigen Arzt oder die zuständige Ärztin.
+
+<sup>4</sup> Die allgemeinen Rechte und Pflichten der Patienten oder Patientinnen gelten auch bei Anordnung von medizinischen Zwangsmassnahmen, soweit dieser Abschnitt nichts Abweichendes bestimmt.
+
+<sup>5</sup> Die behandelnden Fachkräfte können zur Durchsetzung von gebotenen Zwangsmassnahmen die Polizei aufbieten.
+
+### Zwangsbehandlung
+
+#### § 52 <a id="art-52"></a>
+
+<sup>1</sup> Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung in der Klinik befinden, dürfen gegen ihren Willen untersucht, behandelt und gepflegt werden, wenn dies: a. im Interesse des Patienten oder der Patientin notwendig ist und b. in einem sachlichen Zusammenhang mit dem Einweisungsgrund steht und c. verhältnismässig ist.
+
+<sup>2</sup> In Notsituationen können Zwangsbehandlungen durchgeführt werden, wenn damit eine ernsthafte und unmittelbare Gefahr für die Gesundheit oder das Leben der betroffenen Personen oder von Dritten abgewendet wird.
+
+### Anordnung
+
+#### § 53 <a id="art-53"></a>
+
+<sup>1</sup> Erachtet der behandelnde Arzt oder die behandelnde Ärztin medizinische Zwangsmassnahmen als unumgänglich, unterbreiten sie dem zuständigen Arzt oder der zuständigen Ärztin einen Vorschlag für die vorzunehmenden medizinischen Zwangsmassnahmen.
+
+<sup>2</sup> Der zuständige Arzt oder die zuständige Ärztin ordnet die Durchführung der medizinischen Zwangsmassnahmen schriftlich an, sofern die Voraussetzungen dafür erfüllt sind.
+
+<sup>3</sup> Die Einwilligung des zuständigen Arztes oder der zuständigen Ärztin kann im Verlaufe der Zwangsbehandlung eingeholt werden, wenn diese keinen Aufschub erlaubt, weil vom Patienten oder von der Patientin eine akute Gefahr gemäss § 51 droht.
+
+<sup>4</sup> Medizinische Zwangsmassnahmen sind nur solange anwendbar, wie die sie verursachende Situation andauert.
+
+### 17
+
+#### § 54 <a id="art-54"></a>
+
+<sup>2</sup> Die Aufklärung erfolgt in gleicher Form auch gegenüber den nahen Angehörigen, sofern der urteilsfähige Patient oder die urteilsfähige Patientin dem nicht widerspricht.
+
+<sup>3</sup> Patientenverfügungen sind zu beachten, sofern dadurch der Zweck der medizinischen Zwangsmassnahme nicht verunmöglicht wird.
+
+#### § 55 <a id="art-55"></a>
+
+Behandlungsdokumentation Die medizinischen Zwangsmassnahmen werden in der Behandlungsdokumentation ausführlich festgehalten und speziell gekennzeichnet. Insbesondere müssen folgende Angaben und Schriftstücke in die Behandlungsdokumentation aufgenommen werden: a. die schriftliche Anordnung der medizinischen Zwangsmassnahmen, b. die an der Durchführung der medizinischen Zwangsmassnahmen beteiligten Personen, c. der Behandlungsplan, d. Dokumente über die vorgenommene Aufklärung, e. die Beendigung der medizinischen Zwangsmassnahmen.
+
+## XI. Anregungen und Beschwerden
+
+### .
+
+#### § 56 <a id="art-56"></a>
+
+Beschwerdestelle
+
+<sup>1</sup> Anregungen und Beschwerden können der Direktion eingereicht werden. Sie können im Einvernehmen mit dem Beschwerdeführer oder der Beschwerdeführerin direkt erledigt werden. Kann keine gütliche Einigung erreicht werden, entscheidet die Direktion.
+
+<sup>2</sup> Soweit es sich nicht um die Erledigung einer Aufsichtsbeschwerde handelt, kann der Entscheid der Direktion mit Verwaltungsbeschwerde beim Spitalrat angefochten werden.
+
+<sup>3</sup> Entscheide des Spitalrates über Verwaltungsbeschwerden können mit Verwaltungsgerichtsbeschwerde angefochten werden.
+
+<sup>4</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_56-1]
+
+[^art_56-1]: SRL Nr. 40
+
+## XII. Schlussbestimmungen
+
+### § 57 <a id="art-57"></a>
+
+18
+
+St. Urban, 18. Januar 2008
+
+Im Namen des Spitalrates der Luzerner Psychiatrie Der Präsident: Walter Bachmann Der Sekretär: Thomas Lemp
