@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [414.26](414.26%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste%20%28ZHdK%29/) | Zürcher Hochschule der Künste (ZHdK) | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.26%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste%20%28ZHdK%29/414.262%20Allgemeine%20Studienordnung%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md">414.262</a> Allgemeine Studienordnung der Zürcher Hochschule der Künste</details> |
 
 ## Erlasse
 
