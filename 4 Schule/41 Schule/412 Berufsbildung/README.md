@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Erlasse
 
@@ -73,6 +73,7 @@
 | [412.101.220.72](412.101.220.72%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Spenglerin-Spengler%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 12. Dezember 2007 über die berufliche Grundbildung Spenglerin/Spengler mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-02-01 | 2008-02-01 ([AS 2008 107](https://fedlex.data.admin.ch/eli/oc/2008/42)) |
 | [412.101.220.73](412.101.220.73%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Sanit%C3%A4rinstallateurin-Sanit%C3%A4rinstallateur%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 12. Dezember 2007 über die berufliche Grundbildung Sanitärinstallateurin/Sanitärinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-02-01 | 2008-02-01 ([AS 2008 109](https://fedlex.data.admin.ch/eli/oc/2008/43)) |
 | [412.101.220.74](412.101.220.74%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Heizungsinstallateurin-Heizungsinstallateur%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 12. Dezember 2007 über die berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-02-01 | 2008-02-01 ([AS 2008 111](https://fedlex.data.admin.ch/eli/oc/2008/44)) |
+| [412.101.220.75](412.101.220.75%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20L%C3%BCftungsanlagenbauerin-L%C3%BCftungsanlagenbauer%E2%80%A6%20%28EFZ%29%20%282007%29.md) | Verordnung des SBFI vom 12. Dezember 2007 über die berufliche Grundbildung Lüftungsanlagenbauerin/Lüftungsanlagenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-02-01 | 2008-02-01 ([AS 2008 113](https://fedlex.data.admin.ch/eli/oc/2008/45)) |
 | [412.101.220.79](412.101.220.79%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 12. Dezember 2007 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Spengler-Sanitärinstallateure und des Lehrplans für den beruflichen Unterricht |  | 2008-01-01 | 2008-01-01 ([AS 2008 197](https://fedlex.data.admin.ch/eli/oc/2008/61)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29%20%282005%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
