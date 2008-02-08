@@ -11,7 +11,7 @@
 | [161.1](161.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Zivil-%20und%20Strafrechtspflege%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der Zivil- und Strafrechtspflege | Gerichtsorganisationsgesetz, GOG | 2006-04-01 | 2008-01-01 |
 | [161.111](161.111%20Gesch%C3%A4ftsordnung%20des%20Kantonsgerichts%20%28GO%20KG%29.md) | Geschäftsordnung des Kantonsgerichts | GO KG | 2001-01-01 | 2001-01-01 |
 | [161.112](161.112%20Gesch%C3%A4ftsordnung%20des%20Obergerichts%20%28GO%20OG%29.md) | Geschäftsordnung des Obergerichts | GO OG | 2001-04-07 | 2008-01-01 |
-| [161.113](161.113%20Gesch%C3%A4ftsordnung%20des%20Strafgerichts%20%28GO%20SG%29.md) | Geschäftsordnung des Strafgerichts | GO SG | 2001-04-07 | 2001-04-07 |
+| [161.113](161.113%20Gesch%C3%A4ftsordnung%20des%20Strafgerichts%20%28GO%20SG%29.md) | Geschäftsordnung des Strafgerichts | GO SG | 2001-04-07 | 2008-02-09 |
 | [161.2](161.2%20Gesetz%20%C3%BCber%20den%20Ablauf%20von%20Fristen%20im%20Gerichts-%20und%20Verwaltungsverfahren.md) | Gesetz über den Ablauf von Fristen im Gerichts- und Verwaltungsverfahren |  | 1964-06-15 | 1964-06-15 |
 | [161.3](161.3%20Verordnung%20%C3%BCber%20die%20Staatsanwaltschaft%20%28VO%20STA%29.md) | Verordnung über die Staatsanwaltschaft | VO STA | 1999-07-01 | 2008-01-01 |
 | [161.7](161.7%20Verordnung%20%C3%BCber%20die%20Kosten%20in%20der%20Zivil-%20und%20Strafrechtspflege%20%28Kostenverordnung%20Obergericht%2C%20KoV%20OG%29.md) | Verordnung über die Kosten in der Zivil- und Strafrechtspflege | Kostenverordnung Obergericht, KoV OG | 1996-01-01 | 2007-01-01 |
