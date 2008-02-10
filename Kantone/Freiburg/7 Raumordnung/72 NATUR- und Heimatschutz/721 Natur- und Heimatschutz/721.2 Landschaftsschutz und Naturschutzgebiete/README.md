@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [721.2.96](721.2.96%20Verordnung%20%C3%BCber%20das%20Waldreservat%20La%20Leyte-Mot%C3%A9lon%2C%20auf%20dem%20Gebiet%20der%20Gemeinde%20Charmey%20--%20721.3.16.md) | Verordnung über das Waldreservat La Leyte-Motélon, auf dem Gebiet der Gemeinde Charmey --> 721.3.16 |  | 2003-11-01 | 2003-11-01 |
 | [721.2.97](721.2.97%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Grand-Paine-Auta-Chia%2C%20auf%20dem%20Gebiet%20der%20Gemeinde%20Cerniat%20%E2%80%A6.md) | Verordnung über das Waldreservat Grand-Paine-Auta-Chia, auf dem Gebiet der Gemeinde Cerniat --> 721.3.17 |  | 2003-12-01 | 2003-12-01 |
 | [721.2.98](721.2.98%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Galm%20S%C3%BCd%2C%20auf%20dem%20Gebiet%20der%20Gemeinden%20Gurmels%2C%20Jeuss%E2%80%A6.md) | Verordnung über das Waldreservat Galm Süd, auf dem Gebiet der Gemeinden Gurmels, Jeuss und des Staatswalds Galm --> 721.3.18 |  | 2003-12-16 | 2003-12-16 |
+| [721.2.99](721.2.99%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Tannholz-Remlitswilholz%20auf%20dem%20Gebiet%20der%20Gemeinde%20St.%20Ursen%20%E2%80%A6.md) | Verordnung über das Waldreservat Tannholz-Remlitswilholz auf dem Gebiet der Gemeinde St. Ursen --> 721.3.19 |  | 2008-02-11 | 2008-02-11 |
