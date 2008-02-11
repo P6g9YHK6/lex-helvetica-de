@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [812.11](812.11%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Krankenpflege%20%28Krankenpflegegesetz%29%20%282000%29.md) | Gesetz über die öffentliche Krankenpflege | Krankenpflegegesetz | 2000-03-12 | 2000-03-12 |
 | [812.111](812.111%20Verordnung%20%C3%BCber%20den%20Betrieb%20des%20Spitalverbundes%20AR%20%28Betriebsverordnung%29.md) | Verordnung über den Betrieb des Spitalverbundes AR | Betriebsverordnung | 2000-06-08 | 2008-01-01 |
 | [812.111.2](812.111.2%20Verordnung%20%C3%BCber%20die%20privat%C3%A4rztliche%20T%C3%A4tigkeit%20der%20angestellten%20honorarberechtigten%20%C3%84rztinnen%E2%80%A6.md) | Verordnung über die privatärztliche Tätigkeit der angestellten honorarberechtigten Ärztinnen und Ärzte am Spitalverbund Appenzell Ausserrhoden |  | 1998-01-01 | 2008-01-01 |
 | [812.113](812.113%20Verordnung%20%C3%BCber%20die%20spitalexterne%20Kranken-%20und%20Gesundheitspflege%20%28Spitex-Verordnung%29.md) | Verordnung über die spitalexterne Kranken- und Gesundheitspflege | Spitex-Verordnung | 1994-01-01 | 2008-01-01 |
