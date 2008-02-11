@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,6 @@
 | [916.407](916.407%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20die%20Kosten%20der%20Entsorgung%20von%20tierischen%E2%80%A6.md) | Verordnung vom 10. November 2004 über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten |  | 2005-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20tierischen%20Nebenprodukten%20%28VTNP%29%20%282004%29.md) | Verordnung vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten (VTNP) | VTNP | 2004-07-01 | 2007-07-01 ([AS 2007 2711](https://fedlex.data.admin.ch/eli/oc/2007/358)) |
 | [916.443.10](916.443.10%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29%20%282007%29.md) | Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 2007-05-01 | 2007-07-01 ([AS 2007 1847](https://fedlex.data.admin.ch/eli/oc/2007/269)) |
-| [916.443.105.2](916.443.105.2%20Verordnung%20des%20BVET%20%283-07%29%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20Maul-%20und%20Klauenseuche.md) | Verordnung des BVET (3/07) vom 7. November 2007 über Massnahmen zur Bekämpfung der Maul- und Klauenseuche |  | 2007-11-08 | 2008-01-24 ([AS 2008 253](https://fedlex.data.admin.ch/eli/oc/2008/65)) |
 | [916.443.106](916.443.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kontrolle%20der%20Ein-%20und%20Durchfuhr%20von%20Tieren%E2%80%A6%20%28EDAV-Kontrollverordnung%29%20%282007%29.md) | Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung) |  | 2007-07-01 | 2008-02-01 ([AS 2008 333](https://fedlex.data.admin.ch/eli/oc/2008/86)) |
 | [916.443.12](916.443.12%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Durchfuhr%20von%20Tieren%20aus%20Drittstaaten%20im%20Luftverkehr%20%28EDTV%29.md) | Verordnung vom 18. April 2007 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr (EDTV) | EDTV | 2007-07-01 | 2007-07-01 ([AS 2007 2743](https://fedlex.data.admin.ch/eli/oc/2007/360)) |
 | [916.443.13](916.443.13%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Durchfuhr%20von%20Tierprodukten%20aus%20Drittstaaten%20im%20Luftverkehr%20%28EDTpV%29%20%282007%29.md) | Verordnung vom 18. April 2007 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (EDTpV) | EDTpV | 2007-07-01 | 2007-07-01 ([AS 2007 2755](https://fedlex.data.admin.ch/eli/oc/2007/361)) |
