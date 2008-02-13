@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VIII A/3/8](VIII%20A-3-8%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2007-01-01 ([GL SBE 2018 42](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/327/pdf_file)) |
+| [VIII A/3/9](VIII%20A-3-9%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen |  | 2008-02-14 | 2008-02-14 ([GL SBE 2018 43](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/328/pdf_file)) |
