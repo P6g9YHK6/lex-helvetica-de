@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [419.905](419.905%20Reglement%20der%20GDK%20f%C3%BCr%20die%20interkantonale%20Pr%C3%BCfung%20von%20Osteopathinnen%20und%20Osteopathen%20in%20der%20Schweiz.md) | Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2007-01-01 |
 | [419.910](419.910%20Verordnung%20des%20Bundesrates-Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28MAR%29.md) | Verordnung des Bundesrates / Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 2007-08-01 |
 | [419.990](419.990%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) |  | 2008-01-01 | 2008-01-01 |
+| [419.995](419.995%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen |  | 2008-02-14 | 2008-02-14 |
