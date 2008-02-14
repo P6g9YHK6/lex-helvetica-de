@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Gerichtsorganisation"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2008-01-01"
+version_date: "2008-02-15"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -583,6 +583,10 @@ Amtsdauer 1993–1997
 
 <sup>2</sup> Scheidet ein Oberrichter oder Amtsrichter während der Amtsdauer 1993–1997 aus dem Amt aus oder ist in dieser Zeit die Zahl der Mitglieder des Obergerichts oder eines Amtsgerichts zu erhöhen, fasst der Grosse Rat einen Beschluss gemäss § 17 Absatz 2.
 
+## § 40 <sup>67a</sup> Amtsdauer bei den Erneuerungswahlen in den Jahren 2008 und 2009 <a id="art-40"></a>
+
+Die Mitglieder, Ersatzmitglieder und der Präsident des Kriminalgerichtes, die Mitglieder, Ersatzmitglieder und Präsidenten der Amtsgerichte, die Mitglieder und der Präsident des Arbeitsgerichtes, die Mitglieder und der Präsident der Schlichtungsbehörde für Miete und Pacht und die Friedensrichter werden anlässlich der Erneuerungswahlen in den Jahren 2008 und 2009 für eine Amtsdauer von vier Jahren gewählt. Vorbehalten bleibt eine kürzere Amtsdauer, wenn sich im Zusammenhang mit der Umsetzung der neuen schweizerischen Prozessordnungen (Schweizerische Strafprozessordnung, Schweizerische Zivilprozessordnung) im Kanton Luzern Funktion oder Stellung der Amtsträgerinnen und -träger wesentlich ändert.
+
 Hauptteil «B. Zivilprozessordnung» (§§ 1–379) <sup>68</sup>
 
 C. Schlusstitel
@@ -615,11 +619,11 @@ g.    alle weitern mit diesem Gesetze in Widerspruch stehenden Gesetzesbestimmun
 
 ## § 4 C. Vollziehung <a id="art-4-2"></a>
 
-Dieses Gesetz über die Gerichtsorganisation und die Zivilprozessordnung ist dem Regierungsrate zur Bekanntmachung <sup>76</sup>    und – vorbehältlich einer allfälligen Volksabstimmung <sup>77</sup>    – zur Vollziehung mitzuteilen und urschriftlich ins Staatsarchiv niederzulegen.
+Dieses Gesetz über die Gerichtsorganisation und die Zivilprozessordnung ist dem Regierungsrate zur Bekanntmachung <sup>76</sup>    und – vorbehältlich einer allfälligen Volksabstimmung <sup>77</sup>    – zur Vollziehung mitzuteilen und urschriftlich ins Staatsarchiv niederzulegen. Luzern, 28. Januar 1913
 
-Luzern, 28. Januar 1913
+Namens des Grossen Rates
 
-Namens des Grossen Rates Der Präsident: Dr. J. Schmid
+Der Präsident: Dr. J. Schmid
 
 Die Sekretäre: J. Banz, Andr. Zimmermann * G IX 315. Fassung des Titels gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229); Abkürzung GOG.
 
@@ -780,6 +784,8 @@ Die Sekretäre: J. Banz, Andr. Zimmermann * G IX 315. Fassung des Titels gemäss
 66 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
 
 67 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+67a Eingefügt durch Änderung vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106).
 
 68 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 
@@ -967,3 +973,4 @@ gung der Einwohnergemeinden Hohenrain und Lieli
 
 | 44. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 29 | aufgehoben |
 |---|---|---|---|---|---|---|
+| 45. | Änderung | 3. 12. 07 | K 2007 3413 | G 2008 106 | § 40 | eingefügt |

@@ -4,7 +4,7 @@ nr: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EGZGB"
 link: "https://srl.lu.ch/app/de/texts_of_law/200"
-version_date: "2008-01-01"
+version_date: "2008-02-15"
 type: "Gesetz"
 adopted: "2000-11-20"
 in_force_since: "2006-01-01"
@@ -671,7 +671,9 @@ c.    Teilung landwirtschaftlicher Gewerbe gemäss Artikel 16 BGBB.
 
 <sup>2</sup> Das Obergericht wählt für die Amtsdauer der nicht vom Volk gewählten richterlichen Behörden die Präsidentin oder den Präsidenten, ein ständiges Mitglied und zwei Ersatzmitglieder.
 
-<sup>3</sup> Das dritte Mitglied wird von Fall zu Fall von jener Gemeinde ernannt, in der das landwirtschaftliche Gewerbe oder Grundstück liegt. <sup>17a</sup>
+<sup>3</sup> Die Amtsdauer bei den Erneuerungswahlen im Jahr 2009 dauert vier Jahre. Vorbehalten bleibt eine kürzere Amtsdauer, wenn sich im Zusammenhang mit der Umsetzung des neuen schweizerischen Zivilprozessrechts im Kanton Luzern Funktion oder Stellung der Gewählten wesentlich ändert. <sup>17a</sup>
+
+<sup>4</sup> Das dritte Mitglied wird von Fall zu Fall von jener Gemeinde ernannt, in der das landwirtschaftliche Gewerbe oder Grundstück liegt. <sup>17b</sup>  <sup>,</sup><sup>17a</sup>
 
 ## § 80 c. Verfahren <a id="art-80c"></a>
 
@@ -709,9 +711,9 @@ c.    die Erbenvertreterinnen und -vertreter.
 
 <sup>1</sup> Gegen Entscheide der Teilungsbehörde ist die Verwaltungsbeschwerde an die Regierungsstatthalterin oder den Regierungsstatthalter zulässig.
 
-<sup>2</sup> Gegen Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
+<sup>2</sup> Gegen Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu. VII. Sachenrecht
 
-VII. Sachenrecht
+1\. Allgemeines
 
 ## § 84 Rechtsverhältnisse an neu gebildetem Land <a id="art-84"></a>
 
@@ -776,6 +778,8 @@ a.    der Erwerb durch Erbgang,
 b.   der Erwerb, wenn die betroffene Fläche weniger als 100 m<sup>2</sup> beträgt und die Gegenleistung der Käuferschaft einen Wert von weniger als 50000 Franken hat.
 
 <sup>3</sup> Die Kosten der Veröffentlichung trägt, wer beim Grundbuchamt die Anmeldung der Eigentumsübertragung veranlasst.
+
+<sup>4.</sup> Fahrnispfandrecht
 
 ## § 91 Viehverpfändung <a id="art-91"></a>
 
@@ -863,11 +867,15 @@ d.   Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972 <sup>
 
 Folgende Erlasse werden gemäss Anhang <sup>24</sup>    geändert:
 
-a.    Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995 , b.   Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>26</sup>
+a.    Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995
+
+<sup>25</sup> ,
+
+b.   Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>26</sup>   ,
 
 c.    Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981
 
-<sup>27</sup>
+<sup>27</sup> ,
 
 d.   Dekret über die Grundbuchvermessung vom 18. Februar 1930 <sup>28</sup>   ,
 
@@ -997,7 +1005,9 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 2916 und G 2001 1; Abkürzung EGZG
 
 17 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-17a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+17a Gemäss Änderung des Gesetzes über die Gerichtsorganisation vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106), wurde ein neuer Absatz 3 eingefügt und der bisherige Absatz 3 wurde zu Absatz 4.
+
+17b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 18 SRL Nr. 626
 
@@ -1011,7 +1021,9 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 2916 und G 2001 1; Abkürzung EGZG
 
 23 G XVIII 174 (SRL Nr. 859)
 
-24 Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 25 SRL Nr. 20
+24 Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+
+25 SRL Nr. 20
 
 26 SRL Nr. 40
 
@@ -1072,5 +1084,6 @@ Der Staatsschreiber: Viktor Baumeler * K 2000 2916 und G 2001 1; Abkürzung EGZG
 
 §§ 27, 43
 
-| 4. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 26, 79 | geändert |
-|---|---|---|---|---|---|---|
+| 4.  Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 26, 79 | geändert |
+|---|---|---|---|---|---|
+| 5.  Gesetz über die Gerichtsorganisation, Änderung | 3. 12. 07 | K 2007 3413 | G 2008 106 | § 79 | geändert |
