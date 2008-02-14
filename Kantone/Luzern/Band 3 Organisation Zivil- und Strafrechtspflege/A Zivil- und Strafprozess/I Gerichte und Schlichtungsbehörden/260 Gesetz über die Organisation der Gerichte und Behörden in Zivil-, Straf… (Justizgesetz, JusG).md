@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2008-01-01"
+version_date: "2008-02-15"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -575,6 +575,10 @@ Beeidigung
 
 ### dieser Zeit die Zahl der Mitglieder des Obergerichts oder eines Amtsgerichts zu erhöhen, fasst der Grosse Rat einen Beschluss gemäss § 17 Absatz 2.
 
+§ 40 67a        Amtsdauer bei den Erneuerungswahlen in den Jahren 2008 und 2009
+
+### Die Mitglieder, Ersatzmitglieder und der Präsident des Kriminalgerichtes, die Mitglieder, Ersatzmitglieder und Präsidenten der Amtsgerichte, die Mitglieder und der Präsident des Arbeitsgerichtes, die Mitglieder und der Präsident der Schlichtungsbehörde für Miete und Pacht und die Friedensrichter werden anlässlich der Erneuerungswahlen in den Jahren 2008 und 2009 für eine Amtsdauer von vier Jahren gewählt. Vorbehalten bleibt eine kürzere Amtsdauer, wenn sich im Zusammenhang mit der Umsetzung der neuen schweizerischen Prozessordnungen (Schweizerische Strafprozessordnung, Schweizerische Zivilprozessordnung) im Kanton Luzern Funktion oder Stellung der Amtsträgerinnen und -träger wesentlich ändert.
+
 ### Hauptteil «B. Zivilprozessordnung» (§§ 1–379) 68
 
 ### C. Schlusstitel
@@ -780,6 +784,8 @@ C. Vollziehung
 66 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
 
 67 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+67a Eingefügt durch Änderung vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106).
 
 68 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 
@@ -1015,3 +1021,4 @@ gung der Einwohnergemeinden Hohenrain und Lieli
 
 | 44. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 29 | aufgehoben |
 |---|---|---|---|---|---|---|
+| 45. | Änderung | 3. 12. 07 | K 2007 3413 | G 2008 106 | § 40 | eingefügt |
