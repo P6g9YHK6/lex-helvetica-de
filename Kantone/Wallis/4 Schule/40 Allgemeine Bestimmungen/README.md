@@ -17,7 +17,7 @@
 | [400.106](400.106%20Reglement%20%C3%BCber%20die%20Anerkennung%20einer%20privaten%20Sekundar-%20oder%20Mittelschule.md) | Reglement über die Anerkennung einer privaten Sekundar- oder Mittelschule |  | 1965-11-01 | 1965-11-01 |
 | [400.107](400.107%20Reglement%20%C3%BCber%20das%20Schulinspektorat%20der%20obligatorischen%20Schulzeit%20und%20des%20Unterrichts%E2%80%A6.md) | Reglement über das Schulinspektorat der obligatorischen Schulzeit und des Unterrichts der Sekundarstufe II |  | 2005-01-01 | 2005-01-01 |
 | [400.108](400.108%20Reglement%20betreffend%20das%20Statut%20der%20Schulkommission%20%281991%29.md) | Reglement betreffend das Statut der Schulkommission |  | 1991-01-09 | 1991-01-09 |
-| [400.109](400.109%20Reglement%20betreffend%20den%20Erziehungsrat.md) | Reglement betreffend den Erziehungsrat |  | 1985-12-27 | 1985-12-27 |
+| [400.109](400.109%20Reglement%20betreffend%20den%20Erziehungsrat.md) | Reglement betreffend den Erziehungsrat |  | 1985-12-27 | 2008-02-15 |
 | [400.110](400.110%20Reglement%20f%C3%BCr%20die%20Studien-%20und%20Berufsberatung%20%281985%29.md) | Reglement für die Studien- und Berufsberatung |  | 1985-03-08 | 1985-03-08 |
 | [400.200](400.200%20Reglement%20zur%20Festlegung%20der%20Weisungen%20und%20Richtlinien%20%C3%BCber%20Schulhausbauten%20der%20obligatorischen%E2%80%A6%20%28RSB%29.md) | Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten der obligatorischen Schule | RSB | 2006-01-01 | 2006-01-01 |
 | [400.9](400.9%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-05-12 | 1972-05-01 |
