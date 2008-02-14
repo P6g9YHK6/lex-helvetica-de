@@ -4,7 +4,7 @@ nr: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 short: "Organisationsgesetz, OG"
 link: "https://srl.lu.ch/app/de/texts_of_law/20"
-version_date: "2003-07-01"
+version_date: "2008-02-15"
 type: "Gesetz"
 adopted: "1995-03-13"
 in_force_since: "2003-07-01"
@@ -17,9 +17,9 @@ vom 13. März 1995<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 67<sup>quinquies</sup> Absatz 3 und 68<sup>quater</sup> der Staatsverfassung vom 29. Januar 1875 <sup>1</sup> ,
+gestützt auf die §§ 67<sup>quinquies</sup> Absatz 3 und 68<sup>quater</sup> der Staatsverfassung vom 29. Januar 1875 <sup>1</sup>  ,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994 <sup>2</sup> ,
+nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994 <sup>2</sup>  ,
 
 beschliesst:
 
@@ -201,9 +201,11 @@ d.   den Bedürfnissen der Bevölkerung genügen.
 
 <sup>2</sup> Durch die Rechtsordnung können Verwaltungsaufgaben an selbständige Anstalten, interkantonale oder interkommunale Organisationen, gemischtwirtschaftliche Unternehmen oder privatrechtliche Organisationen übertragen werden.
 
-## § 23 <sup>6</sup> <sup>Gliederung in Departemente</sup> <a id="art-23"></a>
+§ 23 <sup>6</sup>          <sup>Gliederung in Departemente</sup>
 
-Zur Vorbereitung der Geschäfte des Regierungsrates und zur selbständigen Erledigung der ihnen durch die Rechtsordnung übertragenen Aufgaben bestehen folgende Departemente: a.    Bau-, Umwelt- und Wirtschaftsdepartement,
+Zur Vorbereitung der Geschäfte des Regierungsrates und zur selbständigen Erledigung der ihnen durch die Rechtsordnung übertragenen Aufgaben bestehen folgende Departemente:
+
+a.    Bau-, Umwelt- und Wirtschaftsdepartement,
 
 b.   Bildungs- und Kulturdepartement,
 
@@ -243,7 +245,9 @@ e.    Justiz- und Sicherheitsdepartement.
 
 <sup>1</sup> Der Departementsvorsteher oder die Departementsvorsteherin leitet das Departement nach den Grundsätzen gemäss § 21 des Gesetzes und im Rahmen der vom Regierungsrat vorgegebenen Ziele. Er oder sie informiert den Regierungsrat über alle wichtigen Vorgänge im Departement.
 
-<sup>2</sup> Der Departementsvorsteher oder die Departementsvorsteherin ist insbesondere für folgende Bereiche verantwortlich: a.    die Kontrolle und Begleitung der Verwaltungseinheiten des Departements,
+<sup>2</sup> Der Departementsvorsteher oder die Departementsvorsteherin ist insbesondere für folgende Bereiche verantwortlich:
+
+a.    die Kontrolle und Begleitung der Verwaltungseinheiten des Departements,
 
 b.   die Vorbereitung der Regierungsgeschäfte,
 
@@ -265,7 +269,7 @@ c.    die Führung des Personals und die Vorbereitung personeller Entscheidungen
 
 d.   die Sicherstellung des Controllings im Departement, <sup>7</sup>
 
-e.    den Informationsdienst des Departements <sup>7</sup> .
+e.    den Informationsdienst des Departements <sup>7</sup>  .
 
 ## § 30 <sup>Persönliche Mitarbeiter oder Mitarbeiterinnen</sup> <a id="art-30"></a>
 
@@ -343,9 +347,7 @@ Das federführende Departement holt vor dem Entscheid oder der Antragstellung an
 
 <sup>2</sup> Der Leistungsauftrag umfasst insbesondere
 
-a.    die zu erbringenden Leistungen, gegliedert in Leistungsgruppen,
-
-b.   die geplanten gewerblichen Leistungen,
+a.    die zu erbringenden Leistungen, gegliedert in Leistungsgruppen, b.   die geplanten gewerblichen Leistungen,
 
 c.    die bei jeder Leistung oder Leistungsgruppe zu erreichenden Ziele und Leistungszahlen,
 
@@ -389,7 +391,9 @@ Der Regierungsrat wählt für jedes Amt einen Regierungsstatthalter oder eine Re
 
 Die Regierungsstatthalter und die Regierungsstatthalterinnen erfüllen insbesondere folgende Aufgaben:
 
-a.    Sie üben die unmittelbare Aufsicht über die Gemeinden und Gemeindeverbände aus, b.   sie prüfen deren Organisation, die Geschäftsführung, den Voranschlag und die Gemeinderechnung auf Rechtmässigkeit,
+a.    Sie üben die unmittelbare Aufsicht über die Gemeinden und Gemeindeverbände aus,
+
+b.   sie prüfen deren Organisation, die Geschäftsführung, den Voranschlag und die Gemeinderechnung auf Rechtmässigkeit,
 
 c.    sie entscheiden über den Ausstand von Mitgliedern der Gemeindebehörden, soweit nicht diese selber dazu befugt sind, und treffen bei Beschlussunfähigkeit an ihrer Stelle den Sachentscheid,
 
@@ -397,13 +401,13 @@ d.   sie sind Aufsichtsbehörde über die Teilungsbehörde und die kommunalen ö
 
 e.    sie amten als Aufsichtsbehörde im Kindesschutz- und im Vormundschaftswesen und sie nehmen im Rahmen der Rechtsordnung einzelne Aufgaben der Aufsicht im Zivilstandswesen wahr, <sup>16</sup>
 
-f.    sie entscheiden über Adoptionen, den Entzug und die Wiederherstellung der elterlichen Sorge gemäss den Artikeln 311 und 313 des Schweizerischen Zivilgesetzbuches (ZGB) <sup>17</sup> , die fürsorgerische Freiheitsentziehung bei Mündigen und Entmündigten sowie über Gesuche betreffend den Grundstückerwerb durch Personen im Ausland, <sup>16</sup>
+f.    sie entscheiden über Adoptionen, den Entzug und die Wiederherstellung der elterlichen Sorge gemäss den Artikeln 311 und 313 des Schweizerischen Zivilgesetzbuches (ZGB) <sup>17</sup>  , die fürsorgerische Freiheitsentziehung bei Mündigen und Entmündigten sowie über Gesuche betreffend den Grundstückerwerb durch Personen im Ausland, <sup>16</sup>
 
 g.    sie beurteilen Aufsichtsbeschwerden gegen die Mitglieder der Gemeindebehörden, <sup>16</sup>
 
 h.   sie entscheiden über Verwaltungsbeschwerden gegen Entscheide der Vormundschaftsbehörden im Zusammenhang mit der Vormundschaft, dem Kindesrecht, der Pflegekinderaufsicht und der Betreuung Erwachsener,
 
-i.    sie sorgen für die Vollstreckung in Verwaltungssachen durch unmittelbaren Zwang und Ersatzvornahme und leisten nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege (VRG) <sup>18</sup>  Rechtshilfe,
+i.    sie sorgen für die Vollstreckung in Verwaltungssachen durch unmittelbaren Zwang und Ersatzvornahme und leisten nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege (VRG) <sup>18</sup>   Rechtshilfe,
 
 Unterabsatz j <sup>19</sup>
 
@@ -413,7 +417,7 @@ k.   sie sind Anlaufstelle für die Gemeinden und die Bevölkerung bei Fragen in
 
 <sup>1</sup> Der Regierungsstatthalter oder die Regierungsstatthalterin untersteht der Fachaufsicht des Departements, in dessen Aufgabenbereich er oder sie tätig ist.
 
-<sup>2</sup> Die Dienstaufsicht führt das Justiz- und Sicherheitsdepartement <sup>20</sup> . <sup>21</sup>
+<sup>2</sup> Die Dienstaufsicht führt das Justiz- und Sicherheitsdepartement <sup>20</sup>  . <sup>21</sup>
 
 <sup>3</sup> Das Departement, dem die Fachaufsicht zukommt, ist auch für die Behandlung von Aufsichtsbeschwerden zuständig.
 
@@ -447,11 +451,11 @@ Das Obergericht wählt aus den Reihen der Staatsanwälte und Staatsanwältinnen 
 
 ## § 49 <sup>Unterstellung</sup> <a id="art-49"></a>
 
-<sup>1</sup> Die Staatsanwaltschaft ist der Dienstaufsicht des Justiz- und Sicherheitsdepartementes <sup>22</sup>  unterstellt. Sie orientiert das Departement regelmässig über den Geschäftsgang bei den Strafverfolgungsbehörden. <sup>23</sup>
+<sup>1</sup> Die Staatsanwaltschaft ist der Dienstaufsicht des Justiz- und Sicherheitsdepartementes <sup>22</sup>   unterstellt. Sie orientiert das Departement regelmässig über den Geschäftsgang bei den Strafverfolgungsbehörden. <sup>23</sup>
 
 <sup>2</sup> Die Fachaufsicht übt das Obergericht aus.
 
-<sup>3</sup> Das Obergericht und das Justiz- und Sicherheitsdepartement <sup>22</sup>  arbeiten bei der Wahrnehmung der Aufsichtsfunktionen zusammen. <sup>23</sup>
+<sup>3</sup> Das Obergericht und das Justiz- und Sicherheitsdepartement <sup>22</sup>   arbeiten bei der Wahrnehmung der Aufsichtsfunktionen zusammen. <sup>23</sup>
 
 ## § 50 <sup>Organisation</sup> <a id="art-50"></a>
 
@@ -497,7 +501,9 @@ Die Amtsstatthalterämter sind der Staatsanwaltschaft unterstellt.
 
 <sup>4</sup> Der Regierungsrat wählt zur Abnahme der Prüfung eine Prüfungskommission auf eine Amtsdauer von vier Jahren. Sie besteht aus einem Mitglied der Staatsanwaltschaft als Präsident oder als Präsidentin, einem Amtsstatthalter oder einer Amtsstatthalterin sowie einem Amtsschreiber oder einer Amtsschreiberin. <sup>25</sup>
 
-<sup>5</sup> Der Regierungsrat regelt das Nähere über die Erteilung des Fähigkeitszeugnisses in einem Reglement. c. Kantonales Untersuchungsrichteramt
+<sup>5</sup> Der Regierungsrat regelt das Nähere über die Erteilung des Fähigkeitszeugnisses in einem Reglement.
+
+c. Kantonales Untersuchungsrichteramt
 
 ## § 57 <sup>Funktion, Bestand und Wahl</sup> <a id="art-57"></a>
 
@@ -553,13 +559,15 @@ Die Jugendanwaltschaft ist der Staatsanwaltschaft unterstellt.
 
 ## § 66 <a id="art-66"></a>
 
-Die Aufgaben und Befugnisse der Strafverfolgungsbehörden bestimmt das Gesetz über die Strafprozessordnung <sup>28</sup> .
+Die Aufgaben und Befugnisse der Strafverfolgungsbehörden bestimmt das Gesetz über die Strafprozessordnung <sup>28</sup>  .
 
-<sup>4.</sup> Amtsdauer
-
-## § 67 <a id="art-67"></a>
+## § 67 <sup>Grundsatz</sup><sup>28a</sup> <a id="art-67"></a>
 
 Die Amtsdauer der Strafverfolgungsbehörden und der Geschäftsleiter oder Geschäfsleiterinnen fällt mit derjenigen der Amtsgerichte zusammen.
+
+§ 67a <sup>28b</sup>      <sup>Erneuerungswahlen im Jahr 2008</sup>
+
+Die Strafverfolgungsbehörden und die Geschäftsleiterinnen und -leiter werden bei den Erneuerungswahlen im Jahr 2008 für die Zeit bis zum Inkrafttreten der Schweizerischen Strafprozessordnung gewählt, längstens aber für eine Amtsdauer von vier Jahren.
 
 <sup>5.</sup> Ausserordentliche Bestellung
 
@@ -575,7 +583,7 @@ V. Übergangs- und Schlussbestimmungen
 
 Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung, der Beteiligung am Abschluss und der Kontrolle der kantonalen Verwaltung in einer Verordnung (Organisationsverordnung).
 
-§ 70 <sup>30</sup>    <sup>Neue Departementsbezeichnungen</sup>
+## § 70 <sup>30</sup> <sup>Neue Departementsbezeichnungen</sup> <a id="art-70"></a>
 
 <sup>1</sup> Die neuen Departementsbezeichnungen nach diesem Gesetz ersetzen die bisherigen Departementsbezeichnungen in den geltenden Erlassen grundsätzlich wie folgt: Bau-, Umwelt- und Wirtschaftsdepartement statt Bau- und Verkehrsdepartement oder Wirtschaftsdepartement, Bildungs- und Kulturdepartement statt Bildungsdepartement, Justiz- und Sicherheitsdepartement statt Justiz-, Gemeinde- und Kulturdepartement oder Sicherheitsdepartement.
 
@@ -589,11 +597,13 @@ Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung, der Be
 
 ## § 71 <sup>Gesetzesänderungen</sup> <a id="art-71"></a>
 
-Das Grossratsgesetz <sup>31</sup> , das Behördengesetz <sup>32</sup> , das Personalgesetz <sup>33</sup> , das Gemeindegesetz <sup>34</sup> , das Gesetz über die Gerichtsorganisation <sup>35</sup> , das Gesetz über die Strafprozessordnung <sup>36</sup>  und das Finanzhaushaltgesetz <sup>37</sup> werden gemäss Anhang <sup>38</sup>  geändert.
+Das Grossratsgesetz <sup>31</sup>  , das Behördengesetz <sup>32</sup>  , das Personalgesetz <sup>33</sup>  , das Gemeindegesetz <sup>34</sup>  , das Gesetz über die Gerichtsorganisation <sup>35</sup>  , das Gesetz über die Strafprozessordnung <sup>36</sup>   und das Finanzhaushaltgesetz
+
+<sup>37</sup> werden gemäss Anhang <sup>38</sup>   geändert.
 
 ## § 72 <sup>Aufhebung eines Erlasses</sup> <a id="art-72"></a>
 
-Das Organisations-Gesetz des Kantons Luzern vom 8. März 1899 <sup>39</sup>  wird aufgehoben.
+Das Organisations-Gesetz des Kantons Luzern vom 8. März 1899 <sup>39</sup>   wird aufgehoben.
 
 ## § 73 <sup>Wahlen der Strafverfolgungsbehörden</sup> <a id="art-73"></a>
 
@@ -601,9 +611,11 @@ Die Strafverfolgungsbehörden werden erstmals auf Beginn der Amtsdauer 1997 bis 
 
 ## § 74 <sup>Inkrafttreten</sup> <a id="art-74"></a>
 
-<sup>1</sup> Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der Neuorganisation des Regierungsrates und der kantonalen Verwaltung <sup>40</sup> , frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum <sup>41</sup> .
+<sup>1</sup> Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der Neuorganisation des Regierungsrates und der kantonalen Verwaltung <sup>40</sup>  , frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum <sup>41</sup>  .
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten <sup>42</sup> . Luzern, 13. März 1995
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten <sup>42</sup>  .
+
+Luzern, 13. März 1995
 
 Im Namen des Grossen Rates
 
@@ -665,6 +677,10 @@ Der Staatsschreiber: Viktor Baumeler * K 1995 739 und G 1995 263
 
 28 SRL Nr. 305
 
+28a Eingefügt durch Änderung des Gesetzes über die Gerichtsorganisation vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106).
+
+28b Eingefügt durch Änderung des Gesetzes über die Gerichtsorganisation vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106).
+
 29 Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
 30 Fassung gemäss Änderung vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
@@ -721,3 +737,7 @@ vor § 39, §§ 39, 40, 69 §§ 33a, 40a <sup>eingefügt</sup>
 
 | 7. | Änderung | 17. 2. 03 | K 2003 479 | G 2003 89 | §§ 4, 5, 23, 70 | geändert |
 |---|---|---|---|---|---|---|
+| 8. | Gesetz über die | 3. 12. 07 | K 2007 3413 | G 2008 106 | § 67 | geändert |
+| Gerichtsorgani- | §67a | eingefügt |
+
+sation, Änderung
