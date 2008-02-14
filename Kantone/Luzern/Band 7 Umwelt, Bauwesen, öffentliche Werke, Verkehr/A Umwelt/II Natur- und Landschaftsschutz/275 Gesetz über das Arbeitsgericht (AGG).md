@@ -4,7 +4,7 @@ nr: "275"
 title: "Gesetz über das Arbeitsgericht"
 short: "AGG"
 link: "https://www.lexfind.ch/fe/de/tol/32254"
-version_date: "2003-10-01"
+version_date: "2008-02-15"
 type: "Gesetz"
 in_force_since: "2003-10-01"
 source_format: "pdf"
@@ -16,9 +16,7 @@ vom 8. März 1977<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf § 82 der Staatsverfassung <sup>1</sup>   und in Vollziehung von Artikel 343 des Schweizerischen Obligationenrechts
-
-<sup>2</sup> ,
+gestützt auf § 82 der Staatsverfassung <sup>1</sup>   und in Vollziehung von Artikel 343 des Schweizerischen Obligationenrechts <sup>2</sup>  ,
 
 nach Einsicht in die Botschaft des Regierungsrates vom 2. Juli 1976, <sup>3</sup>
 
@@ -52,7 +50,7 @@ Der Gerichtsschreiber oder sein Stellvertreter hat während der vom Obergericht 
 
 ### § 6 Dokumentationsstelle <a id="art-6"></a>
 
-Das Arbeitsgericht unterhält eine arbeitsrechtliche Dokumentationsstelle.
+<sup>1</sup> Das Arbeitsgericht unterhält eine arbeitsrechtliche Dokumentationsstelle.
 
 <sup>2</sup> Die Berufsorganisationen haben ihre Gesamtarbeitsverträge und deren Änderungen unverzüglich dem Arbeitsgericht zuzustellen.
 
@@ -76,7 +74,23 @@ Absätze 2 und 3 <sup>6</sup>
 
 <sup>2</sup> Für jede Gruppe sind aus der Mitte der Arbeitgeber und Arbeitnehmer je 5–12 Fachrichter zu wählen.
 
-<sup>3</sup> Auf die Vertretung der Minderheiten, der einzelnen Kantonsteile und der beiden Geschlechter ist bei der Wahl angemessen Rücksicht zu nehmen. Der Regierungsrat erlässt entsprechende Richtlinien. <sup>7</sup> Behörden zusammen.
+<sup>3</sup> Auf die Vertretung der Minderheiten, der einzelnen Kantonsteile und der beiden Geschlechter ist bei der Wahl angemessen Rücksicht zu nehmen. Der Regierungsrat erlässt entsprechende Richtlinien. <sup>7</sup>
+
+### § 10 <sup>8</sup> Passives Wahlrecht <a id="art-10"></a>
+
+Wählbar ist, wer einer Berufsgruppe als Arbeitgeber oder Arbeitnehmer angehört und in kantonalen Angelegenheiten das Stimmrecht besitzt.
+
+### § 11 <sup>9</sup> Wahl <a id="art-11"></a>
+
+Der Regierungsrat wählt auf Vorschlag von Verbänden und andern Organisationen oder aufgrund freier Bewerbungen für jede Berufsgruppe aus der Mitte der Arbeitgeber und der Arbeitnehmer je 5–12 Fachrichter.
+
+§§ 12–14 <sup>10</sup>
+
+### § 15 <sup>11</sup> Amtsdauer <a id="art-15"></a>
+
+<sup>1</sup> Die Amtsdauer der Mitglieder des Arbeitsgerichts beträgt vier Jahre. Sie fällt mit derjenigen der nicht vom Volk gewählten richterlichen Behörden zusammen.
+
+<sup>2</sup> Bei den Erneuerungswahlen im Jahr 2009 werden die Mitglieder des Arbeitsgerichtes für eine Amtsdauer von vier Jahren gewählt. Vorbehalten bleibt eine kürzere Amtsdauer, wenn sich im Zusammenhang mit der Umsetzung des neuen schweizerischen Zivilprozessrechts im Kanton Luzern Funktion oder Stellung der Gewählten wesentlich ändert. <sup>11a</sup>
 
 ### § 16 <sup>12</sup> Ersatzwahlen <a id="art-16"></a>
 
@@ -92,7 +106,7 @@ Ersatzwahlen für Fachrichter finden während der Amtsdauer des Arbeitsgerichts 
 
 Zwischentitel <sup>13</sup>
 
-### §§ 18–23 <sup>14</sup> <a id="art-18"></a> <a id="art-19"></a> <a id="art-20"></a> <a id="art-21"></a> <a id="art-22"></a> <a id="art-23"></a>
+§§ 18–23 <sup>14</sup>
 
 1\. Parteien und Parteivertreter <sup>15</sup>
 
@@ -100,9 +114,7 @@ Zwischentitel <sup>13</sup>
 
 <sup>1</sup> Die Berechtigung zur Parteivertretung regelt das Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 <sup>17</sup>  .
 
-<sup>2</sup> Zusätzlich sind zur Vertretung berechtigt:
-
-a.    Familienmitglieder,
+<sup>2</sup> Zusätzlich sind zur Vertretung berechtigt: a.    Familienmitglieder,
 
 b.   Berufs- und Betriebsangehörige,
 
@@ -113,6 +125,12 @@ c.    Verbandsvertreter.
 ### § 25 <sup>18</sup> Unentgeltlicher Rechtsbeistand <a id="art-25"></a>
 
 <sup>1</sup> Eine Partei kann beim Gerichtspräsidenten die Bestellung eines unentgeltlichen Rechtsbeistands im Sinn des § 135 ZPO <sup>19</sup>   verlangen,
+
+a.    wenn ihr die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die Prozesskosten aufzubringen,
+
+b.   wenn der Prozess nicht aussichtslos erscheint,
+
+c.    wenn ein Rechtsbeistand trotz Offizialtätigkeit des Gerichts zur gehörigen Führung des Prozesses benötigt wird.
 
 <sup>2</sup> Zuständigkeit und Verfahren richten sich sinngemäss nach den §§ 132 ff. des Gesetzes über die Zivilprozessordnung (ZPO) <sup>19</sup>  .
 
@@ -128,7 +146,7 @@ c.    Verbandsvertreter.
 
 Wohnt eine Partei nicht in der Schweiz, so hat sie einen Vertreter in der Schweiz zu bezeichnen, der zur Entgegennahme der gerichtlichen Akten bevollmächtigt ist.
 
-2\. Fristen <sup>21</sup>
+<sup>2.</sup> Fristen <sup>21</sup>
 
 ### § 28 <sup>22</sup> Fristenlauf <a id="art-28"></a>
 
@@ -142,7 +160,7 @@ Wohnt eine Partei nicht in der Schweiz, so hat sie einen Vertreter in der Schwei
 
 Die Frist ist gewahrt, wenn die Handlung am letzten Tag vorgenommen wird. Schriftliche Eingaben müssen spätestens am letzten Tag der Frist eintreffen oder der schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben sein.
 
-3\. Verhandlungen <sup>24</sup>
+<sup>3.</sup> Verhandlungen <sup>24</sup>
 
 ### § 30 Ort und Zeit der Verhandlung <a id="art-30"></a>
 
@@ -166,7 +184,7 @@ Die Frist ist gewahrt, wenn die Handlung am letzten Tag vorgenommen wird. Schrif
 
 Über jede Verhandlung führt der Gerichtsschreiber oder der ihn vertretende Protokollführer ein Protokoll nach § 67 ZPO.
 
-4\. Übrige Vorschriften <sup>27</sup>
+<sup>4.</sup> Übrige Vorschriften <sup>27</sup>
 
 ### § 34 <sup>28</sup> Rechtsmittelbelehrung <a id="art-34"></a>
 
@@ -218,7 +236,15 @@ Die örtliche Zuständigkeit richtet sich nach Artikel 24 des Bundesgesetzes üb
 
 <sup>1</sup> Der Prozess wird ohne vorgängigen Aussöhnungsversuch durch Einreichung der Klage beim Arbeitsgericht anhängig gemacht.
 
-<sup>2</sup> Die Klage hat zu enthalten d.   die Angabe des Streitwerts,
+<sup>2</sup> Die Klage hat zu enthalten
+
+a.    Namen und Wohnort der Parteien und allfälliger Vertreter,
+
+b.   Beruf und betriebliche Stellung des Arbeitnehmers, Berufsart des Arbeitgebers,
+
+c.    die Begehren des Klägers,
+
+d.   die Angabe des Streitwerts,
 
 e.    eine kurze Schilderung des Sachverhalts,
 
@@ -264,7 +290,7 @@ Der Gerichtspräsident kann die Parteien jederzeit zu einer Instruktionsverhandl
 
 <sup>3</sup> Eine unverschuldet säumige Partei kann innert zehn Tagen nach Wegfall des Hindernisses beim Arbeitsgericht ein Gesuch um Wiederherstellung einreichen; die versäumte Rechtshandlung ist innert gleicher Frist nachzuholen (§ 90 ZPO).
 
-### §§ 45 <sup>und</sup> 46 <sup>47</sup> <a id="art-45"></a> <a id="art-46"></a>
+§§ 45 <sup>und</sup> 46 <sup>47</sup>
 
 ### § 47 <sup>48</sup> Aussöhnungsversuch <a id="art-47"></a>
 
@@ -288,11 +314,13 @@ Der Gerichtspräsident bemüht sich an einer Instruktionsverhandlung oder zu Beg
 
 ### § 50 <sup>52</sup> Beweismittel und Beweisabnahme <a id="art-50"></a>
 
-<sup>1</sup> Beweismittel sind b.   Parteibefragung,
+<sup>1</sup> Beweismittel sind
 
-c.    Zeugen,
+a.    Urkunden,
 
-d.   Augenschein,
+b.   Parteibefragung,
+
+c.    Zeugen, d.   Augenschein,
 
 e.    Sachverständige.
 
@@ -300,7 +328,7 @@ e.    Sachverständige.
 
 <sup>3</sup> Ergänzende Beweisabnahmen kann der Gerichtspräsident auch nach der Hauptverhandlung durchführen.
 
-### §§ 51–53 <sup>53</sup> <a id="art-51"></a> <a id="art-52"></a> <a id="art-53"></a>
+§§ 51–53 <sup>53</sup>
 
 ### § 54 <sup>54</sup> Beratung und Abstimmung <a id="art-54"></a>
 
@@ -320,7 +348,7 @@ b.   die schriftliche Eröffnung auf die Zustellung des Rechtsspruchs beschränk
 
 ### § 56 <sup>56</sup> <a id="art-56"></a>
 
-2\. Das summarische Verfahren <sup>57</sup>
+<sup>2.</sup> Das summarische Verfahren <sup>57</sup>
 
 ### § 56a <sup>58</sup> Verweisung <a id="art-56a"></a>
 
@@ -330,6 +358,8 @@ Im Befehlsverfahren, über vorsorgliche Massnahmen, über vorsorgliche Beweisauf
 
 ## VI. Rechtsmittel <sup>60</sup>
 
+1\. Appellation <sup>61</sup>
+
 ### § 57a <sup>62</sup> Zulässigkeit und Frist <a id="art-57a"></a>
 
 <sup>1</sup> Gegen Urteile des Arbeitsgerichts ist die Appellation an das Obergericht zulässig, wenn der Streitwert 8000 Franken übersteigt oder nach der Natur der Sache nicht geschätzt werden kann. Die Appellation ist ausgeschlossen, wenn das Urteil nur im Kostenpunkt angefochten wird.
@@ -338,7 +368,7 @@ Im Befehlsverfahren, über vorsorgliche Massnahmen, über vorsorgliche Beweisauf
 
 <sup>3</sup> Die Appellationserklärung muss die Anträge auf Änderung des erstinstanzlichen Rechtsspruchs enthalten.
 
-2\. Rekurs <sup>63</sup>
+<sup>2.</sup> Rekurs <sup>63</sup>
 
 ### § 58 <sup>64</sup> Zulässigkeit und Geltendmachung <a id="art-58"></a>
 
@@ -358,7 +388,7 @@ e.    Revisionsentscheide.
 
 <sup>3</sup> Der Rekurs ist innert zehn Tagen seit der Zustellung des begründeten Entscheids mit Anträgen und Begründung schriftlich beim Obergericht einzureichen. Der angefochtene Entscheid ist beizulegen.
 
-3\. Nichtigkeitsbeschwerde <sup>65</sup>
+<sup>3.</sup> Nichtigkeitsbeschwerde <sup>65</sup>
 
 ### § 59 <sup>66</sup> Zulässigkeit <a id="art-59"></a>
 
@@ -390,13 +420,13 @@ b.   die Begründung des Antrags mit der Angabe der Nichtigkeitsgründe.
 
 <sup>2</sup> Neue Begehren, Tatsachenbehauptungen und Beweisanträge sind ausgeschlossen.
 
-4\. Revision <sup>70</sup>
+<sup>4.</sup> Revision <sup>70</sup>
 
 ### § 63 <sup>71</sup> <a id="art-63"></a>
 
 Die Revision formell und materiell rechtskräftiger Endentscheide des Arbeitsgerichts richtet sich nach den Bestimmungen der §§ 273–281 ZPO.
 
-### §§ 64 <sup>und</sup> 65 <sup>72</sup> <a id="art-64"></a> <a id="art-65"></a>
+§§ 64 <sup>und</sup> 65 <sup>72</sup>
 
 5\. Erläuterung und Berichtigung <sup>73</sup>
 
@@ -404,13 +434,15 @@ Die Revision formell und materiell rechtskräftiger Endentscheide des Arbeitsger
 
 Erläuterung und Berichtigung von Entscheiden des Arbeitsgerichts richten sich nach den Bestimmungen der §§ 282–285 ZPO.
 
-6\. Aufsichtsbeschwerde <sup>75</sup>
+<sup>6.</sup> Aufsichtsbeschwerde <sup>75</sup>
 
 ### § 66 <sup>76</sup> <a id="art-66"></a>
 
 Die Aufsichtsbeschwerde gegen das Arbeitsgericht, seine Mitglieder und Mitarbeiter richtet sich nach den Bestimmungen der §§ 286–290 ZPO.
 
 ## VII. Kosten
+
+### § 67 <sup>77</sup> Kostenlosigkeit <a id="art-67"></a>
 
 <sup>1</sup> Verfahren vor Arbeitsgericht und daran anschliessende Rechtsmittelverfahren sind kostenlos. Parteikosten werden nicht vergütet.
 
@@ -432,7 +464,7 @@ Zeugen, Übersetzer, Sachverständige und unentgeltliche Rechtsbeistände werden
 
 ## IX. Schlussbestimmungen
 
-### §§ 70 <sup>und</sup> 71 <sup>81</sup> <a id="art-70"></a> <a id="art-71"></a>
+§§ 70 <sup>und</sup> 71 <sup>81</sup>
 
 ### § 72 Aufgehobene Gesetze <a id="art-72"></a>
 
@@ -458,27 +490,7 @@ b.   §§ 1 und 2 des Gesetzes vom 29. November 1926 betreffend die Einführung 
 
 <sup>2</sup> Sofern das Referendum zustande kommt, bestimmt der Regierungsrat den Zeitpunkt des Inkrafttretens.
 
-<sup>3</sup> Das Gesetz unterliegt dem fakultativen Referendum <sup>85</sup>  .
-
-Wählbar ist, wer einer Berufsgruppe als Arbeitgeber oder Arbeitnehmer angehört und in kantonalen Angelegenheiten das Stimmrecht besitzt.
-
-Der Regierungsrat wählt auf Vorschlag von Verbänden und andern Organisationen oder aufgrund freier Bewerbungen für jede Berufsgruppe aus
-
-der Mitte der Arbeitgeber und der Arbeitnehmer je 5–12 Fachrichter.
-
-Die Amtsdauer der Mitglieder des Arbeitsgerichts beträgt vier Jahre. Sie fällt mit derjenigen der nicht vom Volk gewählten richterlichen
-
-a. wenn ihr die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die Prozesskosten aufzubringen,
-
-b. wenn der Prozess nicht aussichtslos erscheint,
-
-c. wenn ein Rechtsbeistand trotz Offizialtätigkeit des Gerichts zur gehörigen Führung des Prozesses benötigt wird.
-
-a. Namen und Wohnort der Parteien und allfälliger Vertreter,
-
-b. Beruf und betriebliche Stellung des Arbeitnehmers, Berufsart des Arbeitgebers,
-
-c. die Begehren des Klägers,
+<sup>3</sup> Das Gesetz unterliegt dem fakultativen Referendum <sup>85</sup>  . Luzern, 8. März 1977
 
 Im Namen des Grossen Rates
 
