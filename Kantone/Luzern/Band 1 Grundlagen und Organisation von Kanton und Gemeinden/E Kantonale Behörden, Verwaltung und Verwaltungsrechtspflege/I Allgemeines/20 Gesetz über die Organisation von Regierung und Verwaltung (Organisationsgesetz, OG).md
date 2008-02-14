@@ -4,7 +4,7 @@ nr: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 short: "Organisationsgesetz, OG"
 link: "https://srl.lu.ch/app/de/texts_of_law/20"
-version_date: "2003-07-01"
+version_date: "2008-02-15"
 type: "Gesetz"
 adopted: "1995-03-13"
 in_force_since: "2003-07-01"
@@ -123,9 +123,9 @@ Stellvertretung
 
 ### 5. Stabsstellen des Regierungsrates
 
-a. Staatskanzlei
+## a. Staatskanzlei
 
-#### § 13 <a id="art-13"></a>
+### § 13 <a id="art-13"></a>
 
 Aufgaben
 
@@ -143,7 +143,9 @@ Aufgaben
 
 Stellung
 
-### 1 Die Staatskanzlei gilt organisations- und personalrechtlich als Dienststelle, soweit nichts anderes geregelt ist.
+### 1 Die Staatskanzlei gilt organisations- und personalrechtlich als Dienststelle, soweit nichts anderes geregelt
+
+## ist.
 
 ### 2 Sie ist dem Regierungsrat und, soweit sie Aufgaben des Grossen Rates zu besorgen hat, diesem unterstellt.
 
@@ -177,9 +179,9 @@ Rechtskonsulent, Rechtskonsulentin
 
 ### 2 Er oder sie ist administrativ der Staatskanzlei zugeordnet und fachlich dem Regierungsrat oder, soweit Aufgaben für den Grossen Rat wahrgenommen werden, diesem unterstellt.
 
-b. Weitere Stabsstellen
+## b. Weitere Stabsstellen
 
-#### § 18 <a id="art-18"></a>
+### § 18 <a id="art-18"></a>
 
 Besondere Stabsstellen
 
@@ -241,7 +243,7 @@ Verwaltungsorgane
 
 ### 2 Durch die Rechtsordnung können Verwaltungsaufgaben an selbständige Anstalten, interkantonale oder interkommunale Organisationen, gemischtwirtschaftliche Unternehmen oder privatrechtliche Organisationen übertragen werden.
 
-§ 23 6     Gliederung in Departemente
+§ 23 6          Gliederung in Departemente
 
 ## Zur Vorbereitung der Geschäfte des Regierungsrates und zur selbständigen Erledigung der ihnen durch die Rechtsordnung übertragenen Aufgaben bestehen folgende Departemente:
 
@@ -335,7 +337,9 @@ Persönliche Mitarbeiter oder Mitarbeiterinnen
 
 Departementssekretariat
 
-### 1 Das Departementssekretariat ist die allgemeine Stabsstelle des Departements und steht unter der Leitung des Departementssekretärs oder der Departementssekretärin.
+### 1 Das Departementssekretariat ist die allgemeine Stabsstelle des Departements und steht unter der Leitung
+
+## des Departementssekretärs oder der Departementssekretärin.
 
 ### 2 Es besorgt die allgemeinen Geschäfte des Departements und erfüllt weitere Sachaufgaben, die ihm durch die Rechtsordnung zugewiesen sind.
 
@@ -361,7 +365,7 @@ Stellung und Funktion
 
 ### 2 Der Regierungsrat weist den Dienststellen durch Verordnung möglichst zusammenhängende Sachbereiche zu und legt ihre Aufgaben fest, soweit diese nicht bereits durch die Rechtsordnung bestimmt sind.
 
-§ 33a 9   Gewerbliche Leistungen
+§ 33a 9        Gewerbliche Leistungen
 
 ### 1 Dienststellen können fallweise gewerbliche Leistungen an Dritte erbringen, soweit diese mit den Hauptaufgaben in einem sachlichen Zusammenhang stehen, keine zusätzliche Infrastruktur erfordern und im Vergleich zu den Hauptaufgaben lediglich von geringem Umfang sind. Sie stellen dafür auf der Basis der Vollkosten und zu marktgerechten Preisen Rechnung.
 
@@ -377,7 +381,7 @@ Gliederung
 
 ### 3 Abteilungen sind unselbständig und besorgen die Verwaltungsgeschäfte in ihrem Zuständigkeitsbereich im Namen der Dienststelle.
 
-§ 35 11    Dienststellenleiter, Dienststellenleiterinnen
+§ 35 11         Dienststellenleiter, Dienststellenleiterinnen
 
 ## Die Dienststellenleiter und -leiterinnen sind gegenüber ihren Vorgesetzten für die Erfüllung der ihren Dienststellen erteilten Leistungsaufträge verantwortlich.
 
@@ -409,7 +413,7 @@ Interdepartementale Projektorganisationen
 
 ### 6. Leistungsauftrag, Controlling und Beteiligung am Abschluss 12
 
-§ 39 13    Leistungsauftrag
+§ 39 13         Leistungsauftrag
 
 ### 1 Die Departemente und die Staatskanzlei geben ihren nachgeordneten Verwaltungseinheiten im Rahmen ihrer rechtlichen Zuständigkeiten einen Leistungsauftrag. Sie legen darin auch die Art und Weise der Auftragserfüllung fest.
 
@@ -427,13 +431,13 @@ Interdepartementale Projektorganisationen
 
 ### 3 Die Leistungsaufträge bedürfen der Genehmigung des Regierungsrates.
 
-§ 40 14    Verwaltungscontrolling
+§ 40 14         Verwaltungscontrolling
 
 ### 1 Verwaltungscontrolling ist der Prozess von Planung, Zielfestlegung, Berichterstattung, Steuerung und Kontrolle in den Bereichen Personal, Finanzen und Leistungen.
 
 ### 2 Der Regierungsrat, die Departementsvorsteher und -vorsteherinnen sowie die Leiter und Leiterinnen von Verwaltungseinheiten nehmen im Rahmen ihrer Führungsverantwortung das Controlling wahr und sorgen für die ordnungsgemässe und wirksame Erfüllung der Leistungsaufträge.
 
-§ 40a 15 Beteiligung am Abschluss
+§ 40a 15       Beteiligung am Abschluss
 
 ### 1 Übertrifft der Abschluss einzelner Dienststellen die Vorgaben in ihrem Leistungsauftrag, kann der Regierungsrat eine angemessene Erfolgsbeteiligung vorsehen. Maximal steht dem Regierungsrat dafür pro Jahr eine Summe von einem Prozent des Ertrags einer Einheit der Staatssteuer zur Verfügung. Der Regierungsrat kann zusammen mit der Staatsrechnung dem Grossen Rat Antrag auf die Erhöhung dieser Summe auf maximal zwei Prozent stellen.
 
@@ -507,9 +511,9 @@ Unterstellung
 
 ### 2. Behörden
 
-a. Staatsanwaltschaft
+## a. Staatsanwaltschaft
 
-#### § 46 <a id="art-46"></a>
+### § 46 <a id="art-46"></a>
 
 Funktion, Bestand und Wahl
 
@@ -547,7 +551,7 @@ Organisation
 
 ## Das Obergericht erlässt ein Reglement über die interne Organisation der Staatsanwaltschaft.
 
-b. Amtsstatthalterämter
+## b. Amtsstatthalterämter
 
 ### § 51 <a id="art-51"></a>
 
@@ -599,9 +603,9 @@ Amtsschreiber, Amtsschreiberinnen
 
 ### 5 Der Regierungsrat regelt das Nähere über die Erteilung des Fähigkeitszeugnisses in einem Reglement.
 
-c. Kantonales Untersuchungsrichteramt
+## c. Kantonales Untersuchungsrichteramt
 
-#### § 57 <a id="art-57"></a>
+### § 57 <a id="art-57"></a>
 
 Funktion, Bestand und Wahl
 
@@ -623,7 +627,7 @@ Unterstellung
 
 ## Das kantonale Untersuchungsrichteramt ist der Staatsanwaltschaft unterstellt.
 
-§ 60 26      Organisation
+§ 60 26            Organisation
 
 ## Das Obergericht erlässt auf Antrag der Staatsanwaltschaft ein Reglement über die interne Organisation und den Pikettdienst des kantonalen Untersuchungsrichteramtes.
 
@@ -635,9 +639,9 @@ Untersuchungsbeamte, Untersuchungsbeamtinnen
 
 ### 2 Für die Wahlvoraussetzungen und die Ablegung der Prüfung gelten § 56 Absätze 2–5 dieses Gesetzes sinngemäss.
 
-d. Jugendanwaltschaft
+## d. Jugendanwaltschaft
 
-#### § 62 <a id="art-62"></a>
+### § 62 <a id="art-62"></a>
 
 Funktion, Bestand und Wahl
 
@@ -675,9 +679,15 @@ Organisation
 
 ### 4. Amtsdauer
 
-## § 67 <a id="art-67"></a>
+#### § 67 <a id="art-67"></a>
+
+Grundsatz 28a
 
 ## Die Amtsdauer der Strafverfolgungsbehörden und der Geschäftsleiter oder Geschäfsleiterinnen fällt mit derjenigen der Amtsgerichte zusammen.
+
+§ 67a 28b      Erneuerungswahlen im Jahr 2008
+
+## Die Strafverfolgungsbehörden und die Geschäftsleiterinnen und -leiter werden bei den Erneuerungswahlen im Jahr 2008 für die Zeit bis zum Inkrafttreten der Schweizerischen Strafprozessordnung gewählt, längstens aber für eine Amtsdauer von vier Jahren.
 
 ### 5. Ausserordentliche Bestellung
 
@@ -689,11 +699,11 @@ Organisation
 
 ## V. Übergangs- und Schlussbestimmungen
 
-§ 69 29    Organisationsverordnung
+§ 69 29         Organisationsverordnung
 
 ## Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung, der Beteiligung am Abschluss und der Kontrolle der kantonalen Verwaltung in einer Verordnung (Organisationsverordnung).
 
-§ 70 30    Neue Departementsbezeichnungen
+§ 70 30         Neue Departementsbezeichnungen
 
 ### 1 Die neuen Departementsbezeichnungen nach diesem Gesetz ersetzen die bisherigen Departementsbezeichnungen in den geltenden Erlassen grundsätzlich wie folgt: Bau-, Umwelt- und Wirtschaftsdepartement statt Bau- und Verkehrsdepartement oder Wirtschaftsdepartement, Bildungs- und Kulturdepartement statt Bildungsdepartement, Justiz- und Sicherheitsdepartement statt Justiz-, Gemeinde- und Kulturdepartement oder Sicherheitsdepartement.
 
@@ -709,9 +719,11 @@ Organisation
 
 Gesetzesänderungen
 
-## Das Grossratsgesetz 31 , das Behördengesetz 32 , das Personalgesetz 33 , das Gemeindegesetz 34 , das Gesetz über die Gerichtsorganisation 35 , das Gesetz über die Strafprozessordnung 36 und das Finanzhaushaltgesetz 37 werden gemäss Anhang 38 geändert.
+## Das Grossratsgesetz 31 , das Behördengesetz 32 , das Personalgesetz 33 , das Gemeindegesetz 34 , das Gesetz über die Gerichtsorganisation 35 , das Gesetz über die Strafprozessordnung 36 und das Finanzhaushaltgesetz
 
-### § 72 <a id="art-72"></a>
+### 37 werden gemäss Anhang 38 geändert.
+
+#### § 72 <a id="art-72"></a>
 
 Aufhebung eines Erlasses
 
@@ -795,6 +807,10 @@ Inkrafttreten
 
 28 SRL Nr. 305
 
+28a Eingefügt durch Änderung des Gesetzes über die Gerichtsorganisation vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106).
+
+28b Eingefügt durch Änderung des Gesetzes über die Gerichtsorganisation vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106).
+
 29 Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
 30 Fassung gemäss Änderung vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
@@ -851,3 +867,7 @@ vor § 39, §§ 39, 40, 69 §§ 33a, 40a eingefügt
 
 | 7. | Änderung | 17. 2. 03 | K 2003 479 | G 2003 89 | §§ 4, 5, 23, 70 | geändert |
 |---|---|---|---|---|---|---|
+| 8. | Gesetz über die | 3. 12. 07 | K 2007 3413 | G 2008 106 | § 67 | geändert |
+| Gerichtsorgani- | §67a | eingefügt |
+
+sation, Änderung
