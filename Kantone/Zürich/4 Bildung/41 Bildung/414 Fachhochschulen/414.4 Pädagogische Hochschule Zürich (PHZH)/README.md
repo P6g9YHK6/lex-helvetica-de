@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2003-07-01 | 2007-08-01 |
 | [414.411.9](414.411.9%20Weisung%20zur%20externen%20Nutzung%20von%20R%C3%A4umen%20und%20Anlagen%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zur externen Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich |  | 2003-01-01 | 2007-12-01 |
-| [414.412](414.412%20Reglement%20%C3%BCber%20die%20Zulassung%20zum%20Studium%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Zulassung zum Studium an der Pädagogischen Hochschule Zürich |  | 2005-01-01 | 2007-09-17 |
+| [414.412](414.412%20Reglement%20%C3%BCber%20die%20Zulassung%20zum%20Studium%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Zulassung zum Studium an der Pädagogischen Hochschule Zürich |  | 2005-01-01 | 2008-02-18 |
 | [414.412.1](414.412.1%20Reglement%20zum%20Aufnahme-%20und%20Immatrikulationsverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2005-06-01 |
 | [414.412.2](414.412.2%20Reglement%20zum%20ausserschulischen%20Praktikum.md) | Reglement zum ausserschulischen Praktikum |  | 2007-01-01 | 2007-01-01 |
 | [414.413](414.413%20Verordnung%20%C3%BCber%20das%20besondere%20Aufnahmeverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule.md) | Verordnung über das besondere Aufnahmeverfahren an der Pädagogischen Hochschule |  | 2002-10-01 | 2002-10-01 |
