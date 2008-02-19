@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [0.814.285.1](0.814.285.1%20Abkommen%20mit%20der%20Italienischen%20Regierung%20%C3%BCber%20gemeinsame%20Massnahmen%20zum%20Schutz%20gegen%E2%80%A6%20%281985%29.md) | Abkommen vom 13. November 1985 zwischen dem Schweizerischen Bundesrat und der Italienischen Regierung über gemeinsame Massnahmen zum Schutz gegen Gewässerverunreinigung |  | 1990-12-26 | 1990-12-26 ([AS 1991 237](https://fedlex.data.admin.ch/eli/oc/1991/237_237_237)) |
 | [0.814.287](0.814.287%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Verh%C3%BCtung%20der%20Meeresverschmutzung%20durch%20das%20Versenken%20von%20Abf%C3%A4llen%E2%80%A6%20%281972%29.md) | Übereinkommen vom 29. Dezember 1972 über die Verhütung der Meeresverschmutzung durch das Versenken von Abfällen und anderen Stoffen (mit Anlagen und Memorandum) |  | 1979-08-30 | 1994-02-20 ([AS 2005 73](https://fedlex.data.admin.ch/eli/oc/2005/14)) |
 | [0.814.287.1](0.814.287.1%20Protokoll%20von%201996%20zum%20%C3%9Cbereinkommen%20von%201972%20%C3%BCber%20die%20Verh%C3%BCtung%20der%20Meeresverschmutzung%20durch%E2%80%A6%20%281996%29.md) | Protokoll von 1996 vom 7. November 1996 zum Übereinkommen von 1972 über die Verhütung der Meeresverschmutzung durch das Einbringen von Abfällen und anderen Stoffen (mit Anlagen) |  | 2006-03-24 | 2007-02-10 ([AS 2024 56](https://fedlex.data.admin.ch/eli/oc/2024/56)) |
+| [0.814.288.1](0.814.288.1%20Internationales%20%C3%9Cbereinkommen%20zur%20Verh%C3%BCtung%20der%20Verschmutzung%20der%20See%20durch%20%C3%96l%2C%201954%20%281954%29.md) | Internationales Übereinkommen vom 12. Mai 1954 zur Verhütung der Verschmutzung der See durch Öl, 1954 |  | 1966-04-12 | 2008-02-20 ([AS 1966 1210](https://fedlex.data.admin.ch/eli/oc/1966/1210_1253_1244)) |
 | [0.814.288.2](0.814.288.2%20Protokoll%20von%201978%20zu%20den%20Internationalen%20%C3%9Cbereinkommen%20von%201973%20zur%20Verh%C3%BCtung%E2%80%A6%20%281978%29.md) | Protokoll von 1978 zu den Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, vom 17. Februar 1978 (mit Anlagen) |  | 1988-03-15 | 2007-05-31 ([AS 2007 5199](https://fedlex.data.admin.ch/eli/oc/2007/732)) |
 | [0.814.289](0.814.289%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20Massnahmen%20auf%20Hoher%20See%20bei%20%C3%96lverschmutzungsunf%C3%A4llen%20%281969%29.md) | Internationales Übereinkommen vom 29. November 1969 über Massnahmen auf Hoher See bei Ölverschmutzungsunfällen (mit Anlage) |  | 1988-03-14 | 2007-07-18 ([AS 2007 5201](https://fedlex.data.admin.ch/eli/oc/2007/733)) |
 | [0.814.289.1](0.814.289.1%20Protokoll%20von%201973%20%C3%BCber%20Massnahmen%20auf%20Hoher%20See%20bei%20F%C3%A4llen%20von%20Verschmutzung%20durch%20andere%E2%80%A6%20%281973%29.md) | Protokoll von 1973 vom 2. November 1973 über Massnahmen auf Hoher See bei Fällen von Verschmutzung durch andere Stoffe als Öl (mit Anlage) |  | 1988-03-14 | 2007-07-18 ([AS 2007 5203](https://fedlex.data.admin.ch/eli/oc/2007/734)) |
