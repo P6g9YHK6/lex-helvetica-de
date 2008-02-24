@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [420.1](420.1%20Bundesgesetz%20%C3%BCber%20die%20Forschung%20%28Forschungsgesetz%20%5BFG%5D%29.md) | Bundesgesetz über die Forschung (Forschungsgesetz [FG]) |  | 1984-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [420.1](420.1%20Bundesgesetz%20%C3%BCber%20die%20Forschung%20%28Forschungsgesetz%2C%20FG%29.md) | Bundesgesetz über die Forschung (Forschungsgesetz, FG) | FG | 1984-01-01 | 2008-02-25 ([AS 2008 433](https://fedlex.data.admin.ch/eli/oc/2008/109)) |
 | [420.11](420.11%20Verordnung%20zum%20Forschungsgesetz%20%28Forschungsverordnung%29.md) | Verordnung zum Forschungsgesetz (Forschungsverordnung) | Forschungsverordnung | 1985-07-01 | 2005-01-01 ([AS 2004 4871](https://fedlex.data.admin.ch/eli/oc/2004/730)) |
 | [420.123](420.123%20Verordnung%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Beitr%C3%A4gen%20f%C3%BCr%20die%20internationale%20Zusammenarbeit%20in%20Bildung%E2%80%A6.md) | Verordnung vom 4. Juli 2001 über die Gewährung von Beiträgen für die internationale Zusammenarbeit in Bildung und Wissenschaft |  | 2001-08-01 | 2005-01-01 ([AS 2004 4873](https://fedlex.data.admin.ch/eli/oc/2004/731)) |
 | [420.132](420.132%20Verordnung%20%C3%BCber%20die%20Begleitmassnahmen%20f%C3%BCr%20die%20Beteiligung%20der%20Schweiz%E2%80%A6.md) | Verordnung vom 22. November 2006 über die Begleitmassnahmen für die Beteiligung der Schweiz an den Forschungsrahmenprogrammen der Europäischen Gemeinschaften |  | 2007-01-01 | 2007-01-01 ([AS 2006 5699](https://fedlex.data.admin.ch/eli/oc/2006/847)) |
