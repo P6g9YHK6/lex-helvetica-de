@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Erlasse
 
@@ -71,4 +71,5 @@
 | [331.557](331.557%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20sant%C3%A9suisse%20-%20Die%20Schweizer%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen santésuisse - Die Schweizer Krankenversicherer und den beigetretenen Ärztinnen und Ärzten betreffend paramedizinische Leistungen in der Arztpraxis |  | 2006-10-01 | 2006-10-01 |
 | [331.558](331.558%20Regierungsbeschluss%20%C3%BCber%20die%20Zusatzvereinbarung%20zum%20jeweils%20geltenden%20Tarifvertrag%E2%80%A6.md) | Regierungsbeschluss über die Zusatzvereinbarung zum jeweils geltenden Tarifvertrag über den Taxpunktwert zu TARMED betreffend die Abrechnung von Radiopharmaka für PET zwischen dem Kantonsspital St.Gallen und santésuisse - Die Schweizer Krankenversicherer |  | 2004-01-01 | 2004-01-01 |
 | [331.561](331.561%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20der%20Stiftung%20Pro%20Senectute%20und%20sant%C3%A9suisse%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen der Stiftung Pro Senectute und santésuisse über die Spitex-Pflichtleistungen nach dem Bundesgesetz über die Krankenversicherung |  | 2008-01-01 | 2008-01-01 |
+| [331.562](331.562%20Regierungsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Tarifvertrags%20zwischen%20dem%20Ostschweizerischen%E2%80%A6.md) | Regierungsbeschluss über die Genehmigung des Tarifvertrags zwischen dem Ostschweizerischen Ophthalmochirurgieverein und santésuisse - Die Schweizer Krankenversicherer betreffend Vergütung der Fallpreispauschale für ambulante Kataraktoperationen |  | 2008-03-01 | 2008-03-01 |
 | [331.563](331.563%20Regierungsbeschluss%20%C3%BCber%20die%20Tarifvertr%C3%A4ge%20betreffend%20Behandlung%20und%20Pflege%20in%20Alters%E2%80%A6.md) | Regierungsbeschluss über die Tarifverträge betreffend Behandlung und Pflege in Alters- und Pflegeheimen |  | 2008-01-01 | 2008-01-01 |
