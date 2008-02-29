@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [921.1](921.1%20%C3%9Cbertretungsstrafgesetz%20%28UeStG%29.md) | Übertretungsstrafgesetz | UeStG | 2005-01-01 | 2007-01-01 |
+| [921.1](921.1%20%C3%9Cbertretungsstrafgesetz%20%28UeStG%29.md) | Übertretungsstrafgesetz | UeStG | 2005-01-01 | 2008-03-01 |
