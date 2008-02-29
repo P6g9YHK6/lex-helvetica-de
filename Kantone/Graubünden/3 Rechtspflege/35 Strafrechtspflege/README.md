@@ -13,7 +13,7 @@
 | [350.035](350.035%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1996-08-06 | 1996-08-06 |
 | [350.050](350.050%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%20der%20Staatsanwaltschaft%20%28OV%29.md) | Verordnung über die Organisation und Geschäftsführung der Staatsanwaltschaft | OV | 1998-10-27 | 2008-01-01 |
 | [350.070](350.070%20Verordnung%20%C3%BCber%20die%20Mitwirkung%20der%20Medizinalpersonen%20im%20Strafverfahren%20und%20%C3%BCber%20die%20Abkl%C3%A4rung%E2%80%A6.md) | Verordnung über die Mitwirkung der Medizinalpersonen im Strafverfahren und über die Abklärung aussergewöhnlicher Todesfälle |  | 1975-01-01 | 1975-01-01 |
-| [350.100](350.100%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20auf%20der%20Stelle%20%281998%29.md) | Verordnung über die Erhebung von Ordnungsbussen auf der Stelle |  | 1998-10-27 | 1998-10-27 |
+| [350.100](350.100%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20auf%20der%20Stelle%20%281998%29.md) | Verordnung über die Erhebung von Ordnungsbussen auf der Stelle |  | 1998-10-27 | 2008-03-01 |
 | [350.140](350.140%20Verordnung%20%C3%BCber%20die%20Leumundszeugnisse.md) | Verordnung über die Leumundszeugnisse |  | 1992-09-01 | 2007-04-01 |
 | [350.150](350.150%20Verordnung%20zur%20DNA-Profil-Gesetzgebung%20des%20Bundes.md) | Verordnung zur DNA-Profil-Gesetzgebung des Bundes |  | 2008-01-01 | 2008-01-01 |
 | [350.200](350.200%20Verordnung%20%C3%BCber%20die%20Kosten%20im%20Strafverfahren.md) | Verordnung über die Kosten im Strafverfahren |  | 2001-01-01 | 2001-01-01 |
