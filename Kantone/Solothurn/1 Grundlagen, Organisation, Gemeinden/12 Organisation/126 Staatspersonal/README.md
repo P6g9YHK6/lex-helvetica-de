@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [126.1](126.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 1996-01-01 | 2007-05-25 |
+| [126.1](126.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 1996-01-01 | 2008-03-01 |
 | [126.161](126.161%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20des%20Staatspersonals.md) | Verordnung über die Bearbeitung von Personendaten des Staatspersonals |  | 1995-01-01 | 2003-01-01 |
 | [126.2](126.2%20Verordnung%20zum%20Gesetz%20%C3%BCber%20das%20Staatspersonal.md) | Verordnung zum Gesetz über das Staatspersonal |  | 2002-09-27 | 2002-09-27 |
 | [126.3](126.3%20Gesamtarbeitsvertrag%20%28GAV%29.md) | Gesamtarbeitsvertrag | GAV | 2005-07-01 | 2007-09-01 ([SO GS 101, 173](https://bgs.so.ch/api/de/change_documents/file_dictionaries/436/pdf_file)) |
