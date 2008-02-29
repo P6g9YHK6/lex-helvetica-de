@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [818.1](818.1%20Veterin%C3%A4rgesetz%20%28VetG%29.md) | Veterinärgesetz | VetG | 2004-01-01 | 2007-08-01 |
+| [818.1](818.1%20Veterin%C3%A4rgesetz%20%28VetG%29.md) | Veterinärgesetz | VetG | 2004-01-01 | 2008-03-01 |
 | [818.111](818.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Tierseuchenkasse%20%282006%29.md) | Ausführungsbestimmungen über die Tierseuchenkasse |  | 2006-01-01 | 2008-01-01 |
 | [818.211](818.211%20Ausf%C3%BChrungsbestimmungen%20zum%20eidgen%C3%B6ssischen%20Tierschutzgesetz.md) | Ausführungsbestimmungen zum eidgenössischen Tierschutzgesetz |  | 1999-07-01 | 1999-07-01 |
 | [818.3](818.3%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden%20und%20die%20Hundesteuer.md) | Gesetz über das Halten von Hunden und die Hundesteuer |  | 1981-01-01 | 2007-08-01 ([OW OGS 2007, 013 - ABl 2007, 420](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/946/pdf_file)) |
