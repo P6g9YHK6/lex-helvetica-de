@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [258.100](258.100%20Gesetz%20%C3%BCber%20die%20Begnadigung%20%28Begnadigungsgesetz%29.md) | Gesetz über die Begnadigung | Begnadigungsgesetz | 2005-01-01 | 2008-03-01 |
 | [258.170](258.170%20Verordnung%20betreffend%20die%20Strafvollzugskommission.md) | Verordnung betreffend die Strafvollzugskommission |  | 1942-01-01 | 1942-01-01 |
+| [258.200](258.200%20Gesetz%20%C3%BCber%20den%20Justizvollzug%20%28Justizvollzugsgesetz%2C%20JVG%29.md) | Gesetz über den Justizvollzug | Justizvollzugsgesetz, JVG | 2008-03-01 | 2008-03-01 |
 | [258.300](258.300%20Konkordat%20der%20Kantone%20der%20Nordwest-%20und%20Innerschweiz%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen |  | 1960-07-01 | 2008-01-01 |
 | [258.340](258.340%20Verordnung%20%C3%BCber%20den%20Vollzug%20kurzer%20Freiheitsstrafen%20in%20der%20Form%20der%20gemeinn%C3%BCtzigen%20Arbeit.md) | Verordnung über den Vollzug kurzer Freiheitsstrafen in der Form der gemeinnützigen Arbeit |  | 1996-10-13 | 1996-10-13 |
 | [258.350](258.350%20Verordnung%20f%C3%BCr%20den%20Vollzug%20von%20Freiheitsstrafen%20in%20der%20Form%20des%20Electronic%20Monitoring.md) | Verordnung für den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring |  | 2002-09-17 | 2002-09-17 |
