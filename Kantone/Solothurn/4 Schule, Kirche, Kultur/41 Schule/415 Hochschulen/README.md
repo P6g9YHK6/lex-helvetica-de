@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.211](415.211%20Fachhochschulgesetz%20%28FHG%29.md) | Fachhochschulgesetz | FHG | 2002-04-19 | 2005-01-01 |
+| [415.211](415.211%20Fachhochschulgesetz%20%28FHG%29.md) | Fachhochschulgesetz | FHG | 2002-04-19 | 2008-03-01 ([SO GS 102, 264](https://bgs.so.ch/api/de/change_documents/file_dictionaries/533/pdf_file)) |
 | [415.212](415.212%20Verordnung%20%C3%BCber%20die%20Fachhochschule%20des%20Kantons%20Solothurn%20%28Fachhochschulverordnung%29.md) | Verordnung über die Fachhochschule des Kantons Solothurn | Fachhochschulverordnung | 1998-05-01 | 1998-05-01 |
 | [415.215](415.215%20Verordnung%20%C3%BCber%20pers%C3%B6nliche%20Schulgelder%20und%20Schulgeb%C3%BChren%20an%20der%20Fachhochschule%2C%20der%20P%C3%A4dagogischen%E2%80%A6.md) | Verordnung über persönliche Schulgelder und Schulgebühren an der Fachhochschule, der Pädagogischen Fachhochschule und den Höheren Fachschulen |  | 2005-10-01 | 2005-10-01 |
 | [415.217](415.217%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 1999-08-01 | 2008-01-01 |
