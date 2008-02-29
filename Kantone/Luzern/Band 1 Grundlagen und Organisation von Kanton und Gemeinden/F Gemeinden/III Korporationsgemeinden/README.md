@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [177a](177a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Korporationsgemeinden%20Wetzwil-Schlierbach.md) | Gesetz über die Vereinigung der Korporationsgemeinden Wetzwil/Schlierbach |  | 1971-02-10 | 1971-02-10 |
 | [178a](178a%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Langnau.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau |  | 2005-04-01 | 2005-04-01 |
 | [178b](178b%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Ottenhusen.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Ottenhusen |  | 2005-04-01 | 2005-04-01 |
+| [178c](178c%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Hochdorf.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Hochdorf |  | 2008-03-01 | 2008-03-01 |
