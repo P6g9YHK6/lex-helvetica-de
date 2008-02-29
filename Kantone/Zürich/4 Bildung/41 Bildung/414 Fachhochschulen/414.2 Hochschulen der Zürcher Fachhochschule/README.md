@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [414.25](414.25%20Hochschule%20f%C3%BCr%20Angewandte%20Wissenschaften%20%28ZHAW%29/) | Hochschule für Angewandte Wissenschaften (ZHAW) | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.25%20Hochschule%20f%C3%BCr%20Angewandte%20Wissenschaften%20%28ZHAW%29/414.252.3%20Rahmenpr%C3%BCfungsordnung%20f%C3%BCr%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6%20%28RPO%20ZHAW%29.md">414.252.3</a> Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften</details> |
 | [414.26](414.26%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste%20%28ZHdK%29/) | Zürcher Hochschule der Künste (ZHdK) | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.26%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste%20%28ZHdK%29/414.262%20Allgemeine%20Studienordnung%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md">414.262</a> Allgemeine Studienordnung der Zürcher Hochschule der Künste</details> |
 
 ## Erlasse
