@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 238](https://img.shields.io/badge/Erlasse-238-A3261F)
+![Erlasse: 237](https://img.shields.io/badge/Erlasse-237-A3261F)
 
 ## Bereiche
 
@@ -33,7 +33,6 @@
 | [305a](305a%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-07-06 | 1994-07-06 |
 | [309a](309a%20Reglement%20%C3%BCber%20den%20Pikettdienst%20der%20Amtsstatthalter%C3%A4mter%20und%20des%20kantonalen%E2%80%A6.md) | Reglement über den Pikettdienst der Amtsstatthalterämter und des kantonalen Untersuchungsrichteramtes |  | 1999-02-01 | 1999-02-01 |
 | [400f](400f%20Verordnung%20%C3%BCber%20die%20Kommission%20f%C3%BCr%20Erziehungs-%20und%20Bildungsfragen.md) | Verordnung über die Kommission für Erziehungs- und Bildungsfragen |  | 2001-11-15 | 2003-07-01 |
-| [401a](401a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen%20--%20401m.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen --> 401m |  | 1995-01-01 | 1995-01-01 |
 | [901a](901a%20Dekret%20%C3%BCber%20die%20Finanzierung%20der%20Massnahmen%20zugunsten%20wirtschaftlicher%20Erneuerungsgebiete%E2%80%A6.md) | Dekret über die Finanzierung der Massnahmen zugunsten wirtschaftlicher Erneuerungsgebiete des Kantons Luzern |  | 1998-10-01 | 1998-10-01 |
 | [901b](901b%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20nach%20dem%20Einf%C3%BChrungsgesetz%20zum%20Bundesbeschluss%20zugunsten%E2%80%A6.md) | Beschluss über die Zuständigkeiten nach dem Einführungsgesetz zum Bundesbeschluss zugunsten wirtschaftlicher Erneuerungsgebiete |  | 2004-04-01 | 2004-04-01 |
 | [901e](901e%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20sektoriellen%20Abkommen%20Schweiz-EG%20und%20Schweiz-EFTA.md) | Verordnung über die Einführung der sektoriellen Abkommen Schweiz-EG und Schweiz-EFTA |  | 2004-11-30 | 2004-11-30 |
