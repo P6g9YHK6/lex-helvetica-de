@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [921.1](921.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Landwirtschaft%E2%80%A6%20%28kantonales%20Landwirtschaftsgesetz%2C%20kLwG%29.md) | Einführungsgesetz zum Bundesgesetz über die Landwirtschaft sowie zum bäuerlichen Boden- und Pachtrecht | kantonales Landwirtschaftsgesetz, kLwG | 2005-07-01 | 2007-08-01 |
+| [921.1](921.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Landwirtschaft%E2%80%A6%20%28kantonales%20Landwirtschaftsgesetz%2C%20kLwG%29.md) | Einführungsgesetz zum Bundesgesetz über die Landwirtschaft sowie zum bäuerlichen Boden- und Pachtrecht | kantonales Landwirtschaftsgesetz, kLwG | 2005-07-01 | 2008-03-01 ([OW OGS 2008, 015 - ABl 2008, 154](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1043/pdf_file)) |
 | [921.111](921.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Tierzucht%2C%20der%20arbeitsteiligen%20Jungviehaufzucht%E2%80%A6.md) | Ausführungsbestimmungen über die Förderung der Tierzucht, der arbeitsteiligen Jungviehaufzucht und des Viehabsatzes |  | 2005-03-01 | 2007-08-01 |
 | [921.112](921.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Strukturverbesserungen%20mit%20Finanzhilfen.md) | Ausführungsbestimmungen über die Strukturverbesserungen mit Finanzhilfen |  | 2004-02-01 | 2004-02-01 |
 | [921.113](921.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Landschaftsqualit%C3%A4t%20und%20Vernetzung.md) | Ausführungsbestimmungen über die Förderung der Landschaftsqualität und Vernetzung |  | 2005-11-01 | 2005-11-01 |
