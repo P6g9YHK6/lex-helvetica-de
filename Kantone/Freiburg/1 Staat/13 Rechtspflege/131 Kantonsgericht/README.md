@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [131.1.3](131.1.3%20Geh%C3%A4lter%20und%20berufliche%20Vorsorge%20der%20Kantonsrichter.md) | Gehälter und berufliche Vorsorge der Kantonsrichter |  | 2006-05-11 | 2006-05-11 |
 | [131.11](131.11%20Reglement%20des%20Kantonsgerichts%20betreffend%20seine%20Organisation%20und%20seine%20Arbeitsweise%20%28RKG%29.md) | Reglement des Kantonsgerichts betreffend seine Organisation und seine Arbeitsweise | RKG | 1992-01-01 | 1992-01-01 ([FR 2008_010](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/551/pdf_file)) |
 | [131.3.11](131.3.11%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20Arbeitsweise%20des%20Untersuchungsrichteramtes.md) | Reglement über die Organisation und die Arbeitsweise des Untersuchungsrichteramtes |  | 1998-12-01 | 1998-12-01 |
+| [131.5.0](131.5.0%20Friedensgerichte%20und%20Friedensrichter.md) | Friedensgerichte und Friedensrichter |  | 2008-03-05 | 2008-03-05 |
