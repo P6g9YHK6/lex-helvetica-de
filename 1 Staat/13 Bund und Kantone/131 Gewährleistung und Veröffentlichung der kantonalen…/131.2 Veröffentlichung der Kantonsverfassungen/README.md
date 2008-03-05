@@ -22,7 +22,7 @@
 | [131.223](131.223%20Verfassung%20des%20Kantons%20Schaffhausen.md) | Verfassung des Kantons Schaffhausen, vom 17. Juni 2002 |  | 2003-01-01 | 2008-03-06 |
 | [131.224.2](131.224.2%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872 |  | 1873-04-27 | 2008-03-06 |
 | [131.225](131.225%20Verfassung%20des%20Kantons%20St.%20Gallen.md) | Verfassung des Kantons St. Gallen, vom 10. Juni 2001 |  | 2003-01-01 | 2008-03-06 |
-| [131.226](131.226%20Verfassung%20des%20Kantons%20Graub%C3%BCnden.md) | Verfassung des Kantons Graubünden, vom 14. September 2003 |  | 2004-01-01 | 2005-10-06 |
+| [131.226](131.226%20Verfassung%20des%20Kantons%20Graub%C3%BCnden.md) | Verfassung des Kantons Graubünden, vom 14. September 2003 |  | 2004-01-01 | 2008-03-06 |
 | [131.227](131.227%20Verfassung%20des%20Kantons%20Aargau.md) | Verfassung des Kantons Aargau, vom 25. Juni 1980 |  | 1982-01-01 | 2008-03-06 |
 | [131.229](131.229%20Verfassung%20von%20Republik%20und%20Kanton%20Tessin.md) | Verfassung von Republik und Kanton Tessin, vom 14. Dezember 1997 |  | 1998-01-01 | 2006-06-12 |
 | [131.231](131.231%20Verfassung%20des%20Kantons%20Waadt.md) | Verfassung des Kantons Waadt, vom 14. April 2003 |  | 2003-04-14 | 2007-06-18 |
