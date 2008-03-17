@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.747.71](0.747.71%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20widerrechtlicher%20Handlungen%20gegen%20die%20Sicherheit%20der%20Seeschifffahrt%20%281988%29.md) | Übereinkommen vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt |  | 1993-06-10 | 2007-10-04 ([AS 2008 629](https://fedlex.data.admin.ch/eli/oc/2008/145)) |
+| [0.747.71](0.747.71%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20widerrechtlicher%20Handlungen%20gegen%20die%20Sicherheit%20der%20Seeschifffahrt%20%281988%29.md) | Übereinkommen vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt |  | 1993-06-10 | 2008-03-18 ([AS 2008 2381](https://fedlex.data.admin.ch/eli/oc/2008/339)) |
 | [0.747.711](0.747.711%20Protokoll%20zur%20Bek%C3%A4mpfung%20widerrechtlicher%20Handlungen%20gegen%20die%20Sicherheit%20fester%20Plattformen%E2%80%A6%20%281988%29.md) | Protokoll vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden |  | 1993-06-10 | 2007-12-19 ([AS 2008 101](https://fedlex.data.admin.ch/eli/oc/2008/39)) |
