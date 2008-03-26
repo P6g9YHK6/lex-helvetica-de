@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [813.114.1](813.114.1%20Verordnung%20%C3%BCber%20die%20F%C3%BChrungsstruktur%20der%20Psychiatrischen%20Universit%C3%A4tsklinik%20Z%C3%BCrich.md) | Verordnung über die Führungsstruktur der Psychiatrischen Universitätsklinik Zürich |  | 2005-10-01 | 2005-10-01 |
 | [813.115](813.115%20Verordnung%20%C3%BCber%20die%20Aufsichtskommissionen%20der%20kantonalen%20Krankenh%C3%A4user.md) | Verordnung über die Aufsichtskommissionen der kantonalen Krankenhäuser |  | 2003-07-01 | 2003-07-01 |
 | [813.116](813.116%20Allgemeine%20Hausordnung%20f%C3%BCr%20die%20kantonalen%20Krankenh%C3%A4user.md) | Allgemeine Hausordnung für die kantonalen Krankenhäuser |  | 1980-05-01 | 1980-05-01 |
-| [813.118](813.118%20Verf%C3%BCgung%20der%20Direktion%20des%20Gesundheitswesens%20%C3%BCber%20die%20Personalaussch%C3%BCsse%E2%80%A6%20%28Personalausschussverf%C3%BCgung%29.md) | Verfügung der Direktion des Gesundheitswesens über die Personalausschüsse in den kantonalen Krankenhäusern | Personalausschussverfügung | 1999-07-01 | 1999-07-01 |
 | [813.121](813.121%20Verordnung%20%C3%BCber%20die%20Pauschalierung%20von%20Staatsbeitr%C3%A4gen%20im%20Gesundheitswesen.md) | Verordnung über die Pauschalierung von Staatsbeiträgen im Gesundheitswesen |  | 2006-01-01 | 2006-01-01 |
 | [813.13](813.13%20Patientinnen-%20und%20Patientengesetz.md) | Patientinnen- und Patientengesetz |  | 2005-01-01 | 2005-01-01 |
 | [813.14](813.14%20Gesetz%20%C3%BCber%20die%20%C3%A4rztlichen%20Zusatzhonorare.md) | Gesetz über die ärztlichen Zusatzhonorare |  | 2008-01-01 | 2008-01-01 |
