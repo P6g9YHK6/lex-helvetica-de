@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [0.362.31](0.362.31%20Abkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%2C%20der%20Europ%C3%A4ischen%20Union%E2%80%A6%20%282004%29.md) | Abkommen vom 26. Oktober 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (mit Anhängen und Schlussakte) |  | 2008-03-01 | 2008-03-01 ([AS 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [0.362.32](0.362.32%20%C3%9Cbereinkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%2C%20der%20Republik%20Island%E2%80%A6%20%28mit%20Schlussakte%29.md) | Übereinkommen vom 17. Dezember 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (mit Schlussakte) |  | 2008-03-01 | 2008-03-01 ([AS 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [0.362.33](0.362.33%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20D%C3%A4nemark%20%C3%BCber%20die%20Umsetzung%2C%20Anwendung%20und%20Entwicklung%20derjenigen%E2%80%A6%20%282005%29.md) | Abkommen vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren |  | 2008-03-01 | 2008-03-01 ([AS 2008 513](https://fedlex.data.admin.ch/eli/oc/2008/114)) |
+| [0.362.380.001](0.362.380.001%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282008%29.md) | Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 851/2005 des Rates vom 2. Juni 2005 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2008-03-28 | 2008-03-28 ([AS 2008 1201](https://fedlex.data.admin.ch/eli/oc/2008/216)) |
