@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [RiE 64](RiE%2064%20Steuern/) | Steuern | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%2064%20Steuern/RiE%20640.110%20Reglement%20zur%20Steuerordnung%20der%20Gemeinde%20Riehen%20%28Steuerreglement%29.md">RiE 640.110</a> Reglement zur Steuerordnung der Gemeinde Riehen</details> |
 | [RiE 68](RiE%2068%20Grundst%C3%BCcke/) | Grundstücke | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%2068%20Grundst%C3%BCcke/RiE%20681.300%20Ordnung%20f%C3%BCr%20die%20Ben%C3%BCtzung%20von%20Lokalit%C3%A4ten%20im%20Verwaltungsgeb%C3%A4ude%20durch%20Vereine%2C%20Gesellschaften%E2%80%A6.md">RiE 681.300</a> Ordnung für die Benützung von Lokalitäten im Verwaltungsgebäude durch Vereine, Gesellschaften und Privatpersonen<br>📄 <a href="RiE%2068%20Grundst%C3%BCcke/RiE%20681.700%20Reglement%20f%C3%BCr%20die%20Ben%C3%BCtzung%20der%20Sportanlage%20Grendelmatte%20%28Sportplatzreglement%29.md">RiE 681.700</a> Reglement für die Benützung der Sportanlage Grendelmatte</details> |
