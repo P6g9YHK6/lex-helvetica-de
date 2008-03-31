@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [70.1101](70.1101%20GESETZ%20%C3%BCber%20die%20Berufs-%20und%20Weiterbildung%20%28BWG%29.md) | GESETZ über die Berufs- und Weiterbildung | BWG | 2007-08-01 | 2007-08-01 |
-| [70.1103](70.1103%20Verordnung%20%C3%BCber%20die%20Berufs-%20und%20Weiterbildung%20%28BWV%29.md) | Verordnung über die Berufs- und Weiterbildung | BWV | 2007-08-01 | 2007-08-01 |
+| [70.1103](70.1103%20Verordnung%20%C3%BCber%20die%20Berufs-%20und%20Weiterbildung%20%28BWV%29.md) | Verordnung über die Berufs- und Weiterbildung | BWV | 2007-08-01 | 2008-04-01 |
 | [70.1105](70.1105%20Reglement%20%C3%BCber%20die%20Berufs-%20und%20Weiterbildung%20%28BWR%29.md) | Reglement über die Berufs- und Weiterbildung | BWR | 2008-01-01 | 2008-01-01 |
 | [70.1111](70.1111%20GESETZ%20%C3%BCber%20das%20berufliche%20Bildungswesen%20%28GBB%29.md) | GESETZ über das berufliche Bildungswesen | GBB | 1995-06-01 | 1995-06-01 |
 | [70.1112](70.1112%20VERORDNUNG%20%C3%BCber%20das%20berufliche%20Bildungswesen%20%28VBB%29.md) | VERORDNUNG über das berufliche Bildungswesen | VBB | 2001-01-01 | 2001-01-05 |
