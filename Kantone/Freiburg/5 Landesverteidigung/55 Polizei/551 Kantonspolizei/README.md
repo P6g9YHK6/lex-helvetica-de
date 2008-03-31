@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [551.33](551.33%20Reglement%20betreffend%20die%20Pensionierung%20der%20Beamten%20der%20Kantonspolizei.md) | Reglement betreffend die Pensionierung der Beamten der Kantonspolizei |  | 2005-01-01 | 2008-01-01 |
 | [551.34](551.34%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20f%C3%BCr%20den%20Kauf%20und%20den%20Unterhalt%20von%20Polizeihunden.md) | Verordnung über die Entschädigungen für den Kauf und den Unterhalt von Polizeihunden |  | 2004-01-01 | 2004-01-01 ([FR 2004_004](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2143/pdf_file)) |
 | [551.38](551.38%20Verordnung%20%C3%BCber%20die%20Arbeitsmarktzulage%20f%C3%BCr%20die%20Polizeibeamtinnen%20und%20-beamten.md) | Verordnung über die Arbeitsmarktzulage für die Polizeibeamtinnen und -beamten |  | 2003-02-01 | 2008-01-01 |
+| [551.42](551.42%20Verordnung%20%C3%BCber%20die%20%C3%9Cberwachung%20des%20Fernmeldeverkehrs%20bei%20der%20Suche%20nach%20einer%20vermissten%20Person.md) | Verordnung über die Überwachung des Fernmeldeverkehrs bei der Suche nach einer vermissten Person |  | 2008-04-01 | 2008-04-01 |
 | [551.61](551.61%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Kantonspolizei.md) | Verordnung über die Kosten der Kantonspolizei |  | 2003-01-01 | 2008-01-01 |
 | [551.62](551.62%20Beschluss%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Kantonspolizei%20f%C3%BCr%20Dienstleistungen%20bei%20interkantonalen%E2%80%A6.md) | Beschluss über die Gebühren der Kantonspolizei für Dienstleistungen bei interkantonalen Sportveranstaltungen |  | 2003-01-01 | 2003-01-01 |
 | [551.78](551.78%20Beschluss%20%C3%BCber%20die%20Beteiligung%20des%20Staates%20an%20den%20Kosten%20der%20Krankenversicherung%E2%80%A6%20%28%C3%9Cbergangsregelung%29.md) | Beschluss über die Beteiligung des Staates an den Kosten der Krankenversicherung der mit Polizeigewalt ausgestatteten Beamten (Übergangsregelung) |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
