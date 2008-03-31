@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [832.103](832.103%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%20zu%20Lasten%E2%80%A6%20%28VEZL%29%20%282002%29.md) | Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (VEZL) | VEZL | 2002-07-04 | 2006-05-10 ([AS 2006 1727](https://fedlex.data.admin.ch/eli/oc/2006/270)) |
 | [832.104](832.104%20Verordnung%20%C3%BCber%20die%20Kostenermittlung%20und%20die%20Leistungserfassung%20durch%20Spit%C3%A4ler%2C%20Geburtsh%C3%A4user%E2%80%A6%20%28VKL%29.md) | Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL) | VKL | 2003-01-01 | 2003-01-01 ([AS 2002 2835](https://fedlex.data.admin.ch/eli/oc/2002/418)) |
 | [832.105](832.105%20Verordnung%20%C3%BCber%20die%20Versichertenkarte%20f%C3%BCr%20die%20obligatorische%20Krankenpflegeversicherung%20%28VVK%29.md) | Verordnung vom 14. Februar 2007 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK) | VVK | 2007-03-01 | 2007-12-01 ([AS 2007 5271](https://fedlex.data.admin.ch/eli/oc/2007/748)) |
+| [832.105.1](832.105.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20technischen%20und%20grafischen%20Anforderungen%20an%20die%20Versichertenkarte%E2%80%A6%20%28VVK-EDI%29.md) | Verordnung des EDI vom 20. März 2008 über die technischen und grafischen Anforderungen an die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK-EDI) | VVK-EDI | 2008-04-01 | 2008-04-01 ([AS 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.112.1](832.112.1%20Verordnung%20%C3%BCber%20den%20Risikoausgleich%20in%20der%20Krankenversicherung%20%28VORA%29%20%281995%29.md) | Verordnung vom 12. April 1995 über den Risikoausgleich in der Krankenversicherung (VORA) | VORA | 1996-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [832.112.31](832.112.31%20Verordnung%20des%20EDI%20%C3%BCber%20Leistungen%20in%20der%20obligatorischen%E2%80%A6%20%28Krankenpflege-Leistungsverordnung%2C%20KLV%29.md) | Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) | KLV | 1996-01-01 | 2008-01-01 ([AS 2007 3581](https://fedlex.data.admin.ch/eli/oc/2007/440)) |
 | [832.112.4](832.112.4%20Verordnung%20%C3%BCber%20den%20Bundesbeitrag%20zur%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20%28VPVK%29%20%282007%29.md) | Verordnung vom 7. November 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung (VPVK) | VPVK | 2008-01-01 | 2008-01-01 ([AS 2007 6071](https://fedlex.data.admin.ch/eli/oc/2007/805)) |
