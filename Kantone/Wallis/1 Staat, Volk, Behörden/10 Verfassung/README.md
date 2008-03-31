@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [101.1](101.1%20Verfassung%20des%20Kantons%20Wallis%20%28KV%29.md) | Verfassung des Kantons Wallis | KV | 2006-02-01 | 2006-02-01 |
+| [101.1](101.1%20Verfassung%20des%20Kantons%20Wallis%20%28KV%29.md) | Verfassung des Kantons Wallis | KV | 2006-02-01 | 2008-04-01 |
