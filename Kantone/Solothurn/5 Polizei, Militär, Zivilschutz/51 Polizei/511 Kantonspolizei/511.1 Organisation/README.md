@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [511.11](511.11%20Gesetz%20%C3%BCber%20die%20Kantonspolizei.md) | Gesetz über die Kantonspolizei |  | 1991-01-01 | 2007-10-01 ([SO GS 102, 116](https://bgs.so.ch/api/de/change_documents/file_dictionaries/489/pdf_file)) |
+| [511.11](511.11%20Gesetz%20%C3%BCber%20die%20Kantonspolizei.md) | Gesetz über die Kantonspolizei |  | 1991-01-01 | 2008-04-01 ([SO GS 102, 270](https://bgs.so.ch/api/de/change_documents/file_dictionaries/535/pdf_file)) |
 | [511.12](511.12%20Dienstreglement%20f%C3%BCr%20die%20Kantonspolizei.md) | Dienstreglement für die Kantonspolizei |  | 1991-09-01 | 2007-09-01 ([SO GS 102, 143](https://bgs.so.ch/api/de/change_documents/file_dictionaries/498/pdf_file)) |
 | [511.13](511.13%20Verordnung%20%C3%BCber%20die%20polizeiliche%20Datenerhebung%2C%20-bearbeitung%20und%20%E2%80%93speicherung%20%28PolDaVO%29.md) | Verordnung über die polizeiliche Datenerhebung, -bearbeitung und –speicherung | PolDaVO | 2003-08-01 | 2003-08-01 ([SO GS 98, 82](https://bgs.so.ch/api/de/change_documents/file_dictionaries/123/pdf_file)) |
 | [511.131](511.131%20Verordnung%20%C3%BCber%20Privatdetektive%20und%20Sicherheitsunternehmen.md) | Verordnung über Privatdetektive und Sicherheitsunternehmen |  | 1991-09-01 | 1991-09-01 |
