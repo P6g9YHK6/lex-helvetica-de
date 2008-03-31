@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -23,4 +23,3 @@
 | [927.11](927.11%20Vertrag%20zwischen%20dem%20Schweizerischen%20Apothekerverein%20%28SAV%29%20und%20dem%20Konkordat%20der%20Schweizerischen%E2%80%A6%20%28KSK%29.md) | Vertrag zwischen dem Schweizerischen Apothekerverein (SAV) und dem Konkordat der Schweizerischen Krankenkassen (KSK) |  | 1994-07-01 | 1994-07-01 |
 | [928.11](928.11%20Vertrag%20zwischen%20der%20Schweizerischen%20Zahn%C3%A4rzte-Gesellschaft%20und%20der%20Union%20Schweizerischer%E2%80%A6.md) | Vertrag zwischen der Schweizerischen Zahnärzte-Gesellschaft und der Union Schweizerischer Krankenkassenverbände |  | 1979-01-01 | 1979-01-01 |
 | [928.13](928.13%20Vereinbarung%20zwischen%20der%20Schweizerischen%20Zahn%C3%A4rztegesellschaft%20%28SSO%29%20und%20dem%20Konkordat%E2%80%A6.md) | Vereinbarung zwischen der Schweizerischen Zahnärztegesellschaft (SSO) und dem Konkordat der Schweizerischen Krankenkassen (KSK) über den Taxpunktwert |  | 1991-05-15 | 1991-05-15 |
-| [929.11](929.11%20Vereinbarung%20%C3%BCber%20die%20Helikopterrettung%20nach%20Strassenverkehrsunf%C3%A4llen.md) | Vereinbarung über die Helikopterrettung nach Strassenverkehrsunfällen |  | 1979-03-01 | 1979-03-01 |
