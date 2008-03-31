@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2007-11-01"
+version_date: "2008-04-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -39,7 +39,7 @@ c. die Rechnungslegung.
 
 <sup>2</sup> Es gilt für den Regierungsrat, die kantonale Verwaltung und, soweit dies andere Gesetze vorsehen, andere Behörden sowie für Organisationen des kantonalen öffentlichen Rechts.
 
-[^art_1-1]: Noch nicht in Kraft.
+[^art_1-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Allgemeine Grundsätze
 
@@ -61,7 +61,7 @@ d. Globalbudgetierung,
 
 e. Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
 
-[^art_2-1]: Noch nicht in Kraft.
+[^art_2-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### b. Verursacherprinzip
 
@@ -71,7 +71,7 @@ e. Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
 
 <sup>2</sup> Bei der Kostenüberwälzung wird insbesondere auf die sozialen und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-[^art_3-1]: Noch nicht in Kraft.
+[^art_3-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### c. Haushaltsgleichgewicht
 
@@ -83,7 +83,7 @@ e. Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
 
 <sup>3</sup> Weist die konsolidierte Rechnung einen Bilanzfehlbetrag aus, wird dieser jährlich um mindestens 20 Prozent abgetragen. Die entsprechenden Beträge werden in das Budget aufgenommen.
 
-[^art_4-1]: Noch nicht in Kraft.
+[^art_4-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### d. Verbot der Zweckbindung von Hauptsteuern
 
@@ -91,7 +91,7 @@ e. Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
 
 Zur Deckung einzelner Ausgaben dürfen keine festen Anteile der Einkommens- und Vermögenssteuern der natürlichen Personen, der Ertrags- und Kapitalsteuern der juristischen Personen sowie der Erbschafts- und Schenkungssteuern verwendet werden.
 
-[^art_5-1]: Noch nicht in Kraft.
+[^art_5-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## B. Controlling
 
@@ -103,7 +103,7 @@ Zur Deckung einzelner Ausgaben dürfen keine festen Anteile der Einkommens- und 
 
 Die staatlichen Tätigkeiten werden durch ein zweckmässiges Controlling gesteuert. Dieses umfasst Zielfestlegung, Planung der Massnahmen, Steuerung und Überprüfung staatlichen Handelns.
 
-[^art_6-1]: Noch nicht in Kraft.
+[^art_6-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Controlling des Regierungsrates
 
@@ -125,7 +125,7 @@ f. Umgang mit Risiken, die den Staat betreffen,
 
 g. Substanzerhaltung des kantonalen Vermögens.
 
-[^art_7-1]: Noch nicht in Kraft.
+[^art_7-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Controlling der Verwaltung
 
@@ -133,7 +133,7 @@ g. Substanzerhaltung des kantonalen Vermögens.
 
 Direktionen, Staatskanzlei und nachgeordnete Verwaltungseinheiten führen ein stufengerechtes Controlling, das auf das Controlling des Regierungsrates und der anderen Verwaltungseinheiten abgestimmt ist.
 
-[^art_8-1]: Noch nicht in Kraft.
+[^art_8-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## II. Konsolidierter Entwicklungs- und Finanzplan
 
@@ -145,7 +145,7 @@ Direktionen, Staatskanzlei und nachgeordnete Verwaltungseinheiten führen ein st
 
 <sup>2</sup> Der KEF dient als Grundlage für die Festlegung von Budget und Steuerfuss.
 
-[^art_9-1]: Noch nicht in Kraft.
+[^art_9-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Inhalt
 
@@ -167,7 +167,7 @@ e. eine Übersicht über die strategischen Ziele und die finanzielle Entwicklung
 
 <sup>3</sup> Wesentliche Veränderungen gegenüber dem KEF des Vorjahres sowie innerhalb der Planperiode werden ausgewiesen und begründet.
 
-[^art_10-1]: Noch nicht in Kraft.
+[^art_10-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Leistungsgruppen
 
@@ -177,7 +177,7 @@ e. eine Übersicht über die strategischen Ziele und die finanzielle Entwicklung
 
 <sup>2</sup> Er berücksichtigt dabei den Zusammenhang und den Umfang der einzelnen Leistungen sowie den organisatorischen Aufbau der Verwaltung.
 
-[^art_11-1]: Noch nicht in Kraft.
+[^art_11-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Darstellung der Leistungsgruppen
 
@@ -197,7 +197,7 @@ e. die benötigten finanziellen Mittel.
 
 <sup>2</sup> Erbringt eine Leistungsgruppe ausschliesslich finanzielle Leistungen, hat sie eine blosse Verrechnungsfunktion oder werden deren Wirkungen bei anderen Leistungsgruppen dargestellt, werden einzig die benötigten finanziellen Mittel ausgewiesen.
 
-[^art_12-1]: Noch nicht in Kraft.
+[^art_12-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Verfahren
 
@@ -207,7 +207,7 @@ e. die benötigten finanziellen Mittel.
 
 <sup>2</sup> Der Kantonsrat kann zum KEF Erklärungen beschliessen. Der Regierungsrat setzt sie im nächsten KEF um. Kann oder will er eine Erklärung nicht umsetzen, so begründet er dies schriftlich zuhanden des Kantonsrates innert dreier Monate nach dessen Beschluss.[^art_13-2]
 
-[^art_13-1]: Noch nicht in Kraft.
+[^art_13-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 [^art_13-2]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
 
 ## III. Budget
@@ -222,7 +222,7 @@ e. die benötigten finanziellen Mittel.
 
 <sup>2</sup> Der Budgetentwurf des Regierungsrates entspricht dem ersten Planjahr des KEF.
 
-[^art_14-1]: Noch nicht in Kraft.
+[^art_14-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 #### Inhalt
 
@@ -236,7 +236,7 @@ e. die benötigten finanziellen Mittel.
 
 <sup>4</sup> Budgetkredite dürfen nur verwendet werden, um die Aufgaben der Leistungsgruppe zu erfüllen.
 
-[^art_15-1]: Noch nicht in Kraft.
+[^art_15-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 #### Budgetierung noch nicht beschlossener Vorhaben
 
@@ -246,7 +246,7 @@ e. die benötigten finanziellen Mittel.
 
 <sup>2</sup> Die gesperrte Budgetposition darf nur für den ursprünglichen Zweck verwendet werden.
 
-[^art_16-1]: Noch nicht in Kraft.
+[^art_16-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### 2. Verfahren
 
@@ -256,7 +256,7 @@ e. die benötigten finanziellen Mittel.
 
 Der Regierungsrat erstellt den Budgetentwurf und legt ihn dem Kantonsrat vor.
 
-[^art_17-1]: Noch nicht in Kraft.
+[^art_17-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 #### Nachträge zum Budgetentwurf
 
@@ -272,7 +272,7 @@ b. in den übrigen Fällen: mindestens 1 Million Franken.
 
 Bei Nachträgen für Investitionsausgaben gilt Abs. 2 sinngemäss.
 
-[^art_18-1]: Noch nicht in Kraft.
+[^art_18-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 #### Beschluss
 
@@ -282,7 +282,7 @@ Bei Nachträgen für Investitionsausgaben gilt Abs. 2 sinngemäss.
 
 <sup>2</sup> Liegt am 1. Januar kein Budget vor, ist der Regierungsrat ermächtigt, die für die ordentliche und wirtschaftliche Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen.
 
-[^art_19-1]: Noch nicht in Kraft.
+[^art_19-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### 3. Nachtragskredite und Kreditüberschreitungen
 
@@ -292,7 +292,7 @@ Bei Nachträgen für Investitionsausgaben gilt Abs. 2 sinngemäss.
 
 Budgetkredite dürfen grundsätzlich nicht überschritten werden.
 
-[^art_20-1]: Noch nicht in Kraft.
+[^art_20-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 #### Nachtragskredite
 
@@ -302,7 +302,7 @@ Budgetkredite dürfen grundsätzlich nicht überschritten werden.
 
 <sup>2</sup> Nachtragskreditbegehren unterhalb der Beträge gemäss § 18 Abs. 2 sind nicht zulässig.
 
-[^art_21-1]: Noch nicht in Kraft.
+[^art_21-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 #### Kreditüberschreitungen
 
@@ -324,7 +324,7 @@ e. für Abschreibungen sowie Wertberichtigungen.
 
 <sup>3</sup> Die vom Regierungsrat bewilligten Kreditüberschreitungen werden dem Kantonsrat in den Zwischenberichten und im Geschäftsbericht zur Kenntnis gebracht.
 
-[^art_22-1]: Noch nicht in Kraft.
+[^art_22-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## IV. Rücklagen und Kreditübertragung
 
@@ -338,7 +338,7 @@ e. für Abschreibungen sowie Wertberichtigungen.
 
 <sup>3</sup> Der Regierungsrat regelt die Verwendung und die Auflösung von Rücklagen. Er sorgt dafür, dass die Rücklagen eine angemessene Höhe nicht übersteigen.
 
-[^art_23-1]: Noch nicht in Kraft.
+[^art_23-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Ausserordentliche Rücklagen
 
@@ -350,7 +350,7 @@ e. für Abschreibungen sowie Wertberichtigungen.
 
 <sup>3</sup> Der Kantonsrat beschliesst über den Antrag des Regierungsrates zusammen mit den Rücklagen gemäss § 23.
 
-[^art_24-1]: Noch nicht in Kraft.
+[^art_24-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Kreditübertragung
 
@@ -364,7 +364,7 @@ e. für Abschreibungen sowie Wertberichtigungen.
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
 
-[^art_25-1]: Noch nicht in Kraft.
+[^art_25-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## V. Berichterstattung
 
@@ -376,7 +376,7 @@ e. für Abschreibungen sowie Wertberichtigungen.
 
 <sup>2</sup> Er leitet die Zwischenberichte dem Kantonsrat zur Kenntnisnahme zu und unterbreitet diesem Vorschläge zur nachhaltigen Senkung des Aufwands.
 
-[^art_26-1]: Noch nicht in Kraft.
+[^art_26-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Geschäftsbericht
 
@@ -398,7 +398,7 @@ e. einer konsolidierten Rechnung.
 
 <sup>3</sup> Der Regierungsrat leitet dem Kantonsrat den Geschäftsbericht zur Genehmigung zu.
 
-[^art_27-1]: Noch nicht in Kraft.
+[^art_27-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## VI. Kosten-Leistungs-Rechnung
 
@@ -410,7 +410,7 @@ e. einer konsolidierten Rechnung.
 
 <sup>2</sup> Die Kosten-Leistungs-Rechnung unterstützt die operative Führung und liefert Grundlagen für die Erarbeitung und die Beurteilung von Budget und Rechenschaftsablage.
 
-[^art_28-1]: Noch nicht in Kraft.
+[^art_28-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Interne Verrechnungen
 
@@ -420,7 +420,7 @@ e. einer konsolidierten Rechnung.
 
 <sup>2</sup> Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich sind.
 
-[^art_29-1]: Noch nicht in Kraft.
+[^art_29-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## VII. Sonderfragen der Leistungserbringung
 
@@ -440,7 +440,7 @@ c. im Vergleich zu den Hauptaufgaben von geringem Umfang sind.
 
 <sup>3</sup> Die Verwaltungseinheit stellt marktgerechte Preise in Rechnung.
 
-[^art_30-1]: Noch nicht in Kraft.
+[^art_30-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## VIII. Fonds
 
@@ -452,7 +452,7 @@ c. im Vergleich zu den Hauptaufgaben von geringem Umfang sind.
 
 <sup>2</sup> Das Gesetz regelt die Schaffung von Fonds sowie die Zuweisung und Verwendung der Mittel.
 
-[^art_31-1]: Noch nicht in Kraft.
+[^art_31-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Vorschüsse
 
@@ -462,7 +462,7 @@ c. im Vergleich zu den Hauptaufgaben von geringem Umfang sind.
 
 <sup>2</sup> Fonds, die ausschliesslich auf Grund von Bundesrecht finanziert werden, dürfen höchstens für zwei Jahre bevorschusst werden.
 
-[^art_32-1]: Noch nicht in Kraft.
+[^art_32-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Buchführung
 
@@ -476,7 +476,7 @@ c. im Vergleich zu den Hauptaufgaben von geringem Umfang sind.
 
 <sup>4</sup> Alle Aufwände und Erträge aus der Nutzung von vorsorglich erworbenen Liegenschaften, Wertverluste oder -gewinne sowie kalkulatorische Zinsen werden den Fonds belastet oder gutgeschrieben.
 
-[^art_33-1]: Noch nicht in Kraft.
+[^art_33-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## C. Ausgaben
 
@@ -486,7 +486,7 @@ c. im Vergleich zu den Hauptaufgaben von geringem Umfang sind.
 
 Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben.
 
-[^art_34-1]: Noch nicht in Kraft.
+[^art_34-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Voraussetzungen
 
@@ -502,7 +502,7 @@ b. Gerichtsentscheid,
 
 c. referendumsfähigen Kantonsratsbeschluss oder einem Entscheid der Stimmberechtigten.
 
-[^art_35-1]: Noch nicht in Kraft.
+[^art_35-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Ausgabenbewilligung
 
@@ -514,7 +514,7 @@ a. bei neuen einmaligen Ausgaben für einen bestimmten Zweck über 3 Millionen F
 
 b. in den übrigen Bereichen durch Beschluss des Regierungsrates.
 
-[^art_36-1]: Noch nicht in Kraft.
+[^art_36-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Neue und gebundene Ausgaben
 
@@ -532,7 +532,7 @@ c. sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Au
 
 d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens betrifft.
 
-[^art_37-1]: Noch nicht in Kraft.
+[^art_37-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Verpflichtungskredit
 
@@ -548,7 +548,7 @@ d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens b
 
 <sup>4</sup> Verpflichtungskredite können eine Bestimmung enthalten, wonach sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-[^art_38-1]: Noch nicht in Kraft.
+[^art_38-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### b. Formen
 
@@ -562,7 +562,7 @@ b. bei einem Programm als Rahmenkredit für die gesamten Ausgaben und als Objekt
 
 <sup>2</sup> Der Regierungsrat entscheidet über die Aufteilung eines Rahmenkredits in einzelne Objektkredite. Der Kantonsrat kann sich bei der Bewilligung eines Rahmenkredits die Aufteilung in einzelne Objektkredite vorbehalten.
 
-[^art_39-1]: Noch nicht in Kraft.
+[^art_39-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### c. Grundsatz der Einheit
 
@@ -570,7 +570,7 @@ b. bei einem Programm als Rahmenkredit für die gesamten Ausgaben und als Objekt
 
 Ausgaben für ein bestimmtes Vorhaben, die in einem sachlichen und zeitlichen Zusammenhang stehen oder die sich gegenseitig bedingen, werden in denselben Verpflichtungskredit aufgenommen.
 
-[^art_40-1]: Noch nicht in Kraft.
+[^art_40-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### d. Zusatzkredit
 
@@ -580,7 +580,7 @@ Ausgaben für ein bestimmtes Vorhaben, die in einem sachlichen und zeitlichen Zu
 
 <sup>2</sup> Über den Zusatzkredit entscheidet der Kantonsrat. Bei dringlichen Vorhaben entscheidet der Regierungsrat. Er informiert den Kantonsrat unverzüglich.
 
-[^art_41-1]: Noch nicht in Kraft.
+[^art_41-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### e. Kürzung und Aufhebung
 
@@ -592,7 +592,7 @@ a. der Kantonsrat auf Antrag des Regierungsrates, sofern die Herabsetzung die Gr
 
 b. der Regierungsrat in den übrigen Fällen.
 
-[^art_42-1]: Noch nicht in Kraft.
+[^art_42-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### f. Verwendung
 
@@ -606,7 +606,7 @@ b. der Regierungsrat in den übrigen Fällen.
 
 <sup>4</sup> Der Kantonsrat genehmigt die Abrechnung.
 
-[^art_43-1]: Noch nicht in Kraft.
+[^art_43-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## D. Rechnungslegung
 
@@ -618,7 +618,7 @@ b. der Regierungsrat in den übrigen Fällen.
 
 Die Rechnungslegung vermittelt ein den tatsächlichen Gegebenheiten entsprechendes Bild der Vermögens-, Finanz- und Ertragslage des Kantons.
 
-[^art_44-1]: Noch nicht in Kraft.
+[^art_44-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Grundsätze
 
@@ -628,7 +628,7 @@ Die Rechnungslegung vermittelt ein den tatsächlichen Gegebenheiten entsprechend
 
 <sup>2</sup> Alle Aufwände und Erträge werden in der Periode ihrer Verursachung erfasst.
 
-[^art_45-1]: Noch nicht in Kraft.
+[^art_45-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Anwendbare Normen
 
@@ -638,7 +638,7 @@ Die Rechnungslegung vermittelt ein den tatsächlichen Gegebenheiten entsprechend
 
 <sup>2</sup> Der Regierungsrat bezeichnet das anzuwendende Regelwerk in einer Verordnung und weist Abweichungen davon aus. Diese Verordnung ist dem Kantonsrat zur Genehmigung vorzulegen.
 
-[^art_46-1]: Noch nicht in Kraft.
+[^art_46-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## II. Jahresrechnung
 
@@ -648,7 +648,7 @@ Die Rechnungslegung vermittelt ein den tatsächlichen Gegebenheiten entsprechend
 
 Die Jahresrechnung umfasst den Regierungsrat und die kantonale Verwaltung, ausgenommen die unselbstständigen Anstalten mit eigener Rechnung.
 
-[^art_47-1]: Noch nicht in Kraft.
+[^art_47-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Elemente der Jahresrechnung
 
@@ -666,7 +666,7 @@ d. die Geldflussrechnung unter Einschluss der Investitionsrechnung,
 
 e. den Anhang.
 
-[^art_48-1]: Noch nicht in Kraft.
+[^art_48-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Bilanz
 
@@ -678,7 +678,7 @@ e. den Anhang.
 
 <sup>3</sup> Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
 
-[^art_49-1]: Noch nicht in Kraft.
+[^art_49-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Erfolgsrechnung
 
@@ -698,7 +698,7 @@ c. das ausserordentliche Ergebnis.
 
 <sup>4</sup> Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen in keiner Art und Weise gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen.
 
-[^art_50-1]: Noch nicht in Kraft.
+[^art_50-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Eigenkapitalnachweis
 
@@ -706,7 +706,7 @@ c. das ausserordentliche Ergebnis.
 
 Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals auf.
 
-[^art_51-1]: Noch nicht in Kraft.
+[^art_51-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Geldflussrechnung
 
@@ -716,7 +716,7 @@ Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals a
 
 <sup>2</sup> Die Investitionsrechnung ist Bestandteil der Geldflussrechnung.
 
-[^art_52-1]: Noch nicht in Kraft.
+[^art_52-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Anhang
 
@@ -732,7 +732,7 @@ c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
 
 d. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
 
-[^art_53-1]: Noch nicht in Kraft.
+[^art_53-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## III. Konsolidierte Rechnung
 
@@ -752,7 +752,7 @@ c. Anstalten und weitere Organisationen, denen der Kanton wesentliche Betriebsbe
 
 <sup>4</sup> Der Regierungsrat kann Vorschriften über die Rechnungslegung erlassen, soweit das für die konsolidierte Rechnung erforderlich ist.
 
-[^art_54-1]: Noch nicht in Kraft.
+[^art_54-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## IV. Bilanzierung und Bewertung
 
@@ -768,7 +768,7 @@ b. deren Wert verlässlich ermittelt werden kann.
 
 <sup>2</sup> Verpflichtungen werden passiviert, wenn deren Ursprung in einem Ereignis der Vergangenheit liegt, ein Mittelabfluss zur Erfüllung sicher oder wahrscheinlich ist und dessen Höhe zuverlässig ermittelt werden kann.
 
-[^art_55-1]: Noch nicht in Kraft.
+[^art_55-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Bewertungsgrundsätze
 
@@ -780,7 +780,7 @@ b. deren Wert verlässlich ermittelt werden kann.
 
 <sup>3</sup> Vermögenswerte werden zum Verkehrswert an Dritte veräussert. Bei überwiegendem öffentlichem Interesse kann ein niedrigerer Wert festgelegt werden.
 
-[^art_56-1]: Noch nicht in Kraft.
+[^art_56-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Abschreibungen und Wertminderungen
 
@@ -792,7 +792,7 @@ b. deren Wert verlässlich ermittelt werden kann.
 
 <sup>3</sup> Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-[^art_57-1]: Noch nicht in Kraft.
+[^art_57-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## E. Zuständigkeiten
 
@@ -812,7 +812,7 @@ d. die Aufnahme von Mitteln.
 
 <sup>2</sup> Der Regierungsrat kann seine Kompetenzen an die Direktionen und nachgeordnete Verwaltungseinheiten delegieren.
 
-[^art_58-1]: Noch nicht in Kraft.
+[^art_58-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Direktionen und Staatskanzlei
 
@@ -828,7 +828,7 @@ c. die vorschriftsgemässe Belegerstellung, Belegarchivierung und Inventarführu
 
 d. Bereitstellung der Unterlagen und Abrechnungen für die Rechnungslegung.
 
-[^art_59-1]: Noch nicht in Kraft.
+[^art_59-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Für die Finanzen zuständige Direktion
 
@@ -844,7 +844,7 @@ c. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögen
 
 d. die Erstellung der Staatsfinanzstatistik.
 
-[^art_60-1]: Noch nicht in Kraft.
+[^art_60-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ## F. Schlussbestimmungen
 
@@ -858,7 +858,7 @@ d. die Erstellung der Staatsfinanzstatistik.
 
 <sup>3</sup> Der Regierungsrat entscheidet über Ausgaben bis 500 000 Franken pro Vorhaben und insgesamt bis 10 Millionen Franken pro Jahr.
 
-[^art_61-1]: Noch nicht in Kraft.
+[^art_61-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Sportfonds
 
@@ -870,7 +870,7 @@ d. die Erstellung der Staatsfinanzstatistik.
 
 <sup>3</sup> Die Mittel werden vom Regierungsrat für die Förderung des Jugend-, Breiten- und Amateursports verwendet.
 
-[^art_62-1]: Noch nicht in Kraft.
+[^art_62-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Aufhebung bisherigen Rechts
 
@@ -878,7 +878,7 @@ d. die Erstellung der Staatsfinanzstatistik.
 
 Das Finanzhaushaltsgesetz vom 2. September 1979 wird aufgehoben.
 
-[^art_63-1]: Noch nicht in Kraft.
+[^art_63-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
 ### Änderung bisherigen Rechts
 
@@ -896,21 +896,29 @@ e.[^anhang-13] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^anhang-14]: . 
 
 f.[^anhang-16] Das Finanzkontrollgesetz vom 30. Oktober 2000[^anhang-17]: . . .[^anhang-18]
 
-[^anhang-1]: Noch nicht in Kraft.
+[^anhang-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 [^anhang-2]: LS 131.1.
 [^anhang-3]: Text siehe OS 62, 354.
-[^anhang-4]: Noch nicht in Kraft.
+[^anhang-4]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 [^anhang-5]: LS 132.2.
 [^anhang-6]: Text siehe OS 62, 354.
-[^anhang-7]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420).
+[^anhang-7]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
 [^anhang-8]: LS 171.1.
 [^anhang-9]: Text siehe OS 62, 354.
-[^anhang-10]: Noch nicht in Kraft.
+[^anhang-10]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 [^anhang-11]: LS 175.2.
 [^anhang-12]: Text siehe OS 62, 354.
-[^anhang-13]: Noch nicht in Kraft.
+[^anhang-13]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 [^anhang-14]: LS 211.1.
 [^anhang-15]: Text siehe OS 62, 354.
-[^anhang-16]: Noch nicht in Kraft.
+[^anhang-16]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 [^anhang-17]: LS 614.
 [^anhang-18]: Text siehe OS 62, 354.
+
+## Übergangsbestimmungen
+
+zum Inkraftsetzungsbeschluss vom 12. März 2008 (OS 63, 134)
+
+Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008, für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung 2008 durch den Kantonsrat weiter.
+
+Die mit dem CRG, der Rechnungslegungsverordnung vom 29.August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung entfernt.
