@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [230.311](230.311%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4tsanerkennungsreglement%2C%20MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen (Maturitätsanerkennungsreglement) | MAR | 2007-08-01 | 2007-08-01 |
 | [230.312](230.312%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2007-10-26 | 2007-10-26 |
 | [230.313](230.313%20Reglement%20%C3%BCber%20die%20Erg%C3%A4nzungspr%C3%BCfung%20f%C3%BCr%20die%20Zulassung%20von%20Inhaberinnen%20und%20Inhabern%20eines%E2%80%A6.md) | Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen |  | 2004-04-01 | 2004-04-01 |
+| [230.321](230.321%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20f%C3%BCr%20Maturit%C3%A4tsschulen.md) | Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen |  | 2008-04-01 | 2008-04-01 |
 | [230.323](230.323%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 2008-01-01 | 2008-01-01 |
 | [230.324](230.324%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2008-01-01 | 2008-01-01 |
 | [230.325](230.325%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Hochschuldiplome%20in%20Logop%C3%A4die%20und%20der%20Hochschuldiplome%E2%80%A6.md) | Reglement über die Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psychomotoriktherapie |  | 2008-01-01 | 2008-01-01 |
