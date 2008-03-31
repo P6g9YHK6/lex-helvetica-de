@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,8 @@
 | [321.3](321.3%20Verordnung%20%C3%BCber%20den%20Einsatz%20des%20Einzelgerichts%20als%20Zwangsmassnahmengericht%E2%80%A6%20%28Haftrichterverordnung%29.md) | Verordnung über den Einsatz des Einzelgerichts als Zwangsmassnahmengericht in Haftsachen | Haftrichterverordnung | 2007-01-01 | 2007-01-01 |
 | [321.4](321.4%20Verordnung%20%C3%BCber%20psychiatrische%20und%20psychologische%20Gutachten%20in%20Straf-%20und%20Zivilverfahren%20%28PPGV%29.md) | Verordnung über psychiatrische und psychologische Gutachten in Straf- und Zivilverfahren | PPGV | 2005-01-01 | 2005-01-01 |
 | [321.5](321.5%20DNA-Verordnung%20%28DNAV%29.md) | DNA-Verordnung | DNAV | 2005-11-01 | 2005-11-01 |
-| [322](322%20Verordnung%20%C3%BCber%20die%20Jugendstrafrechtspflege%20%28JStV%29.md) | Verordnung über die Jugendstrafrechtspflege | JStV | 2005-01-01 | 2007-01-01 |
+| [321.6](321.6%20Verordnung%20%C3%BCber%20die%20Mediation%20im%20Jugendstrafverfahren.md) | Verordnung über die Mediation im Jugendstrafverfahren |  | 2008-04-01 | 2008-04-01 |
+| [322](322%20Verordnung%20%C3%BCber%20die%20Jugendstrafrechtspflege%20%28JStV%29.md) | Verordnung über die Jugendstrafrechtspflege | JStV | 2005-01-01 | 2008-04-01 |
 | [322.1](322.1%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren-%20und%20Kostenans%C3%A4tze%20im%20Jugendstrafverfahren.md) | Verordnung über die Gebühren- und Kostenansätze im Jugendstrafverfahren |  | 2005-01-01 | 2007-01-01 |
 | [322.2](322.2%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Amtskreise%20der%20Jugendanwaltschaften.md) | Beschluss des Regierungsrates über die Amtskreise der Jugendanwaltschaften |  | 2006-04-01 | 2007-06-01 |
 | [323.1](323.1%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%2C%20Auslagen%20und%20Entsch%C3%A4digungen%20der%20Strafverfolgungsbeh%C3%B6rden%20%28GebV%20StrV%29.md) | Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgungsbehörden | GebV StrV | 2005-01-01 | 2008-01-01 |

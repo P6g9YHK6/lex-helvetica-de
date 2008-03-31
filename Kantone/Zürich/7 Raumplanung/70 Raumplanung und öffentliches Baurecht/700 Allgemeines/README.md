@@ -16,5 +16,5 @@
 | [700.3](700.3%20Sondergebrauchsverordnung%20%28SGV%29.md) | Sondergebrauchsverordnung | SGV | 1996-06-01 | 1996-06-01 |
 | [700.4](700.4%20Verkehrserschliessungsverordnung%20%28VErV%29.md) | Verkehrserschliessungsverordnung | VErV | 1987-01-01 | 1987-01-01 |
 | [700.5](700.5%20Normalien%20%C3%BCber%20die%20Anforderungen%20an%20Zug%C3%A4nge%20%28Zugangsnormalien%29%20%281988%29.md) | Normalien über die Anforderungen an Zugänge | Zugangsnormalien | 1988-01-01 | 1988-01-01 |
-| [700.6](700.6%20Bauverfahrensverordnung%20%28BVV%29.md) | Bauverfahrensverordnung | BVV | 2006-05-01 | 2006-05-15 |
+| [700.6](700.6%20Bauverfahrensverordnung%20%28BVV%29.md) | Bauverfahrensverordnung | BVV | 2006-05-01 | 2008-04-01 |
 | [700.7](700.7%20Organisationsverordnung%20des%20Baurekursgerichts%20%28OV%20BRG%29.md) | Organisationsverordnung des Baurekursgerichts | OV BRG | 1998-01-01 | 1998-01-01 |

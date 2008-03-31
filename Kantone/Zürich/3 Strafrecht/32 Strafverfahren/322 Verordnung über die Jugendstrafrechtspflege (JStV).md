@@ -4,7 +4,7 @@ nr: "322"
 title: "Verordnung über die Jugendstrafrechtspflege"
 short: "JStV"
 link: "https://www.lexfind.ch/fe/de/tol/22826"
-version_date: "2007-01-01"
+version_date: "2008-04-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -387,11 +387,13 @@ Die Jugendstaatsanwaltschaft bezeichnet jene Untersuchungen, die gestützt auf  
 
 ##### § 31. <a id="art-31"></a>
 
-<sup>1</sup> Die Jugendstaatsanwaltschaft bezeichnet die Organisationen und Personen, denen Aufträge für Mediationsverfahren im Sinne von Art. 8 JStG[^art_31-1] erteilt werden können.
+<sup>1</sup> Die Jugendstaatsanwaltschaft bezeichnet die Organisationen und Personen nach § 1 Abs. 2 Satz 2 der Verordnung über die Strafmediation[^art_31-1], denen Aufträge für Mediationsverfahren im Sinne von Art. 8 JStG[^art_31-2] erteilt werden können.[^art_31-3]
 
 <sup>2</sup> Sie erlässt die nötigen Weisungen.
 
-[^art_31-1]: SR 311.1.
+[^art_31-1]: LS 321.6.
+[^art_31-2]: SR 311.1.
+[^art_31-3]: Fassung gemäss RRB vom 5. März 2008 (OS 63, 106; ABl 2008, 410). In Kraft seit 1. April 2008.
 
 ## 4. Abschnitt: Vollzug
 
