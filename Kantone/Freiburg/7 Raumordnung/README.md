@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 122](https://img.shields.io/badge/Erlasse-122-A3261F)
+![Erlasse: 123](https://img.shields.io/badge/Erlasse-123-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [71](71%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Raumplanung%20und%20Bauwesen/710%20Allgemeine%20Bestimmungen/">710</a> Allgemeine Bestimmungen (5)<br>📂 <a href="71%20Raumplanung%20und%20Bauwesen/717%20Feuerpolizei/">717</a> Feuerpolizei (1)</details> |
+| [71](71%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Raumplanung%20und%20Bauwesen/710%20Allgemeine%20Bestimmungen/">710</a> Allgemeine Bestimmungen (6)<br>📂 <a href="71%20Raumplanung%20und%20Bauwesen/717%20Feuerpolizei/">717</a> Feuerpolizei (1)</details> |
 | [72](72%20NATUR-%20und%20Heimatschutz/) | NATUR- und Heimatschutz - Tierschutz | <details><summary>34 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20NATUR-%20und%20Heimatschutz/721%20Natur-%20und%20Heimatschutz/">721</a> Natur- und Heimatschutz (31)<br>📂 <a href="72%20NATUR-%20und%20Heimatschutz/725%20Tierschutz/">725</a> Tierschutz (3)</details> |
 | [73](73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/) | Schutz Gegen FEUER- und Elementarschäden | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/731%20Verh%C3%BCtung%20und%20Bek%C3%A4mpfung/">731</a> Verhütung und Bekämpfung (9)<br>📂 <a href="73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/732%20Versicherungen/">732</a> Versicherungen (8)</details> |
 | [74](74%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20%C3%96ffentliche%20Werke/741%20Strassen/">741</a> Strassen (8)<br>📂 <a href="74%20%C3%96ffentliche%20Werke/743%20Wasserbau/">743</a> Wasserbau (7)<br>📂 <a href="74%20%C3%96ffentliche%20Werke/744%20Bodenverbesserungen%20%28Meliorationen%29/">744</a> Bodenverbesserungen (Meliorationen) (1)</details> |
