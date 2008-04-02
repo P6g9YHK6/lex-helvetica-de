@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 93](https://img.shields.io/badge/Erlasse-93-A3261F)
+![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
 
 ## Bereiche
 
@@ -14,5 +14,5 @@
 | [65](65%20Steuern/) | Steuern | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="65%20Steuern/651%20Allgemeines/">651</a> Allgemeines (9)</details> |
 | [66](66%20Abgaben%20und%20Geb%C3%BChren/) | Abgaben und Gebühren | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="66%20Abgaben%20und%20Geb%C3%BChren/661%20Kantonale%20und%20kommunale%20Abgaben%20und%20Geb%C3%BChren/">661</a> Kantonale und kommunale Abgaben und Gebühren (11)</details> |
 | [67](67%20Staatliche%20Monopole/) | Staatliche Monopole | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="67%20Staatliche%20Monopole/671%20Bodensch%C3%A4tze/">671</a> Bodenschätze (5)<br>📂 <a href="67%20Staatliche%20Monopole/673%20Geb%C3%A4udeversicherung/">673</a> Gebäudeversicherung (10)</details> |
-| [68](68%20Kantonalbank/) | Kantonalbank | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Kantonalbank/681%20Allgemeines/">681</a> Allgemeines – Organisation – Reglemente (2)</details> |
+| [68](68%20Kantonalbank/) | Kantonalbank | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Kantonalbank/681%20Allgemeines/">681</a> Allgemeines – Organisation – Reglemente (3)</details> |
 | [69](69%20Aufgabenteilung/) | Aufgabenteilung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="69%20Aufgabenteilung/691.100%20Gesetz%20I%20zur%20Aufgabenteilung%20zwischen%20Kanton%20und%20Gemeinden%20%28GAT%20I%29.md">691.100</a> Gesetz I zur Aufgabenteilung zwischen Kanton und Gemeinden<br>📄 <a href="69%20Aufgabenteilung/693.100%20Gesetz%20III%20zur%20Aufgabenteilung%20zwischen%20Kanton%20und%20Gemeinden%20%28GAT%20III%29.md">693.100</a> Gesetz III zur Aufgabenteilung zwischen Kanton und Gemeinden</details> |
