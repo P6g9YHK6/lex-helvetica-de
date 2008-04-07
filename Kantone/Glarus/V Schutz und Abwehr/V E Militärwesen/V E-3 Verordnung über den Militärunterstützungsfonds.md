@@ -3,27 +3,49 @@ canton: "GL"
 nr: "V E/3"
 title: "Verordnung über den Militärunterstützungsfonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-E.3"
-version_date: "2006-05-07"
+version_date: "2008-04-08"
 type: "Verordnung"
 adopted: "1994-02-15"
 in_force_since: "1994-02-15"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# V E/3
+# Reglement über den Militärunterstützungsfonds
 
-## Reglement über den Militärunterstützungsfonds
+Vom 15.02.1994 (Stand 08.04.2008)
 
 (Erlassen vom Regierungsrat am 15. Februar 1994)
 
-### Art. 1 Grundlage Unter der Bezeichnung «Militärunterstützungsfonds» besteht beim Departement für Sicherheit und Justiz (Departement) ein Fonds, der auf eine Liebesgaben-Sammlung für die im Neuenburger-Handel 1856/57 einberufenen Truppen und verschiedene weitere Vergabungen zurückgeht. <a id="art-1"></a>
+## Art. 1 Grundlage <a id="art-1"></a>
 
-### Art. 2 Zweck Der Fonds unterstützt: a. bedürftige Angehörige, b. die Durchführung militärischer Anlässe; er fördert ausserdem c. ausserdienstliche Tätigkeiten. <a id="art-2"></a>
+<sup>1</sup> Unter der Bezeichnung «Militärunterstützungsfonds» besteht beim Departement für Sicherheit und Justiz (Departement) ein Fonds, der auf eine Liebesgaben-Sammlung für die im Neuenburger-Handel 1856/57 einberufenen Truppen und verschiedene weitere Vergabungen zurückgeht.
 
-### Art. 3 Verfügbare Mittel 1 Der jährliche Zinsertrag sowie die aus Schiesspflichtversäumnissen und anderen Dienstpflichtverletzungen anfallenden Bussenerträge dürfen verwendet werden. 2 Das Kapital darf nicht angegriffen werden. <a id="art-3"></a>
+## Art. 2 Zweck <a id="art-2"></a>
 
-### Art. 4 Verfügung und Verwaltung 1 Das Departement verfügt über die Verwendung der Fondsmittel. 2 Die Verwaltung obliegt der Staatskasse. <a id="art-4"></a>
+<sup>1</sup> Der Fonds unterstützt:
 
-### Art. 5 Gesuche Gesuche um Beiträge aus diesem Fonds sind dem Departement einzureichen. <a id="art-5"></a>
+- a. bedürftige Angehörige,
+- b. die Durchführung militärischer und ausserdienstlicher Anlässe,
+- c. Projekte, die eine wesentliche Verbindung zum Militär aufweisen.
 
-### Art. 6 Inkrafttreten Dieses Reglement tritt sofort in Kraft. <a id="art-6"></a>
+## Art. 3 Verfügbare Mittel <a id="art-3"></a>
+
+<sup>1</sup> Der jährliche Zinsertrag sowie die aus Schiesspflichtversäumnissen und anderen Dienstpflichtverletzungen anfallenden Bussenerträge dürfen verwendet werden.
+
+<sup>2</sup> Das Kapital darf nur in Ausnahmefällen angegriffen und nicht unter den Betrag von 400'000 Franken vermindert werden.
+
+## Art. 4 Verfügung und Verwaltung <a id="art-4"></a>
+
+<sup>1</sup> Das Departement verfügt über die Verwendung der Fondsmittel. Das Kapital darf nur mit Zustimmung des Regierungsrates angegriffen werden.
+
+<sup>2</sup> Die Verwaltung obliegt der Staatskasse.
+
+## Art. 5 Gesuche <a id="art-5"></a>
+
+<sup>1</sup> Gesuche um Beiträge aus diesem Fonds sind dem Departement einzureichen.
+
+## Art. 6 Inkrafttreten <a id="art-6"></a>
+
+<sup>1</sup> Dieses Reglement tritt sofort in Kraft.
+
+SBE V/7 347
