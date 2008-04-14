@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [539i](539i%20Rahmenreglement%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Universit%C3%A4t%20Luzern.md) | Rahmenreglement für die Weiterbildung an der Universität Luzern |  | 2007-01-01 | 2007-01-01 |
 | [540a](540a%20Reglement%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%20RF%29.md) | Reglement der Rechtswissenschaftlichen Fakultät der Universität Luzern | Fakultätsreglement RF | 2006-01-01 | 2007-08-01 ([LU 2007-4](https://srl.lu.ch/api/de/change_documents/file_dictionaries/779/pdf_file)) |
 | [540b](540b%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern |  | 2006-10-01 | 2007-09-01 |
+| [540c](540c%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%C2%ABHaftpflicht-%20und%20Versicherungsrecht%C2%BB%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatsstudiengang «Haftpflicht- und Versicherungsrecht» an der Universität Luzern |  | 2008-04-15 | 2008-04-15 |
 | [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Diplom-%2C%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20der%20Theologischen%E2%80%A6.md) | Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern |  | 2004-10-01 | 2007-09-01 |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 1999-03-01 |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
