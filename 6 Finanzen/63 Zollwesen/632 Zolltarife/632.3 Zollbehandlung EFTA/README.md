@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [632.319](632.319%20Verordnung%20%C3%BCber%20die%20Zollans%C3%A4tze%20f%C3%BCr%20Waren%20im%20Verkehr%20mit%20Freihandelspartnern%E2%80%A6%20%28Freihandelsverordnung%202%29.md) | Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2) |  | 1995-07-01 | 2008-02-01 ([AS 2008 203](https://fedlex.data.admin.ch/eli/oc/2008/63)) |
+| [632.319](632.319%20Verordnung%20%C3%BCber%20die%20Zollans%C3%A4tze%20f%C3%BCr%20Waren%20im%20Verkehr%20mit%20Freihandelspartnern%E2%80%A6%20%28Freihandelsverordnung%202%29.md) | Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2) |  | 1995-07-01 | 2008-04-15 ([AS 2008 1661](https://fedlex.data.admin.ch/eli/oc/2008/244)) |
