@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.951.951.4](0.951.951.4%20W%C3%A4hrungsvertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20chsel%29%20%281980%29.md) | Währungsvertrag vom 19. Juni 1980 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein (mit Anlage und Briefwechsel) |  | 1981-11-25 | 1998-11-03 ([AS 1998 2534](https://fedlex.data.admin.ch/eli/oc/1998/2534_2534_2534)) |
+| [0.955.146.31](0.955.146.31%20Briefwechsel%20mit%20Japan%20%C3%BCber%20die%20Teilung%20eingezogener%20Verm%C3%B6genswerte%20und%20das%20Gegenrecht%20%282008%29.md) | Briefwechsel vom 22. April 2008 zwischen der Schweiz und Japan über die Teilung eingezogener Vermögenswerte und das Gegenrecht |  | 2008-04-22 | 2008-04-22 ([AS 2008 2539](https://fedlex.data.admin.ch/eli/oc/2008/361)) |
