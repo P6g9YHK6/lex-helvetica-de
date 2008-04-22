@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VII A/1/2](VII%20A-1-2%20Richtplan%20des%20Kantons%20Glarus.md) | Richtplan des Kantons Glarus |  | 1988-12-14 | 2004-08-17 |
+| [VII A/1/2](VII%20A-1-2%20Richtplan%20des%20Kantons%20Glarus%202004.md) | Richtplan des Kantons Glarus 2004 |  | 1988-12-14 | 2008-04-23 |
 | [VII A/1/3](VII%20A-1-3%20Kantonaler%20Richtplan%20Glarus%202004%20-%20Text.md) | Kantonaler Richtplan Glarus 2004 - Text |  | 2007-12-18 | 2007-12-18 |
