@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [935.500](935.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%E2%80%A6%20%28Lotteriegesetz%2C%20LG%29.md) | Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten | Lotteriegesetz, LG | 2008-04-27 | 2008-04-27 |
 | [935.511](935.511%20Standeskommissionsbeschluss%20betreffend%20die%20Aufteilung%20des%20Gewinnanteiles%20aus%20Zahlenlotto%E2%80%A6.md) | Standeskommissionsbeschluss betreffend die Aufteilung des Gewinnanteiles aus Zahlenlotto und Sport-Toto |  | 2004-08-16 | 2004-08-16 |
 | [935.512](935.512%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Verwendung%20und%20Verteilung%20der%20Sport-Toto-Gewinnanteile.md) | Standeskommissionsbeschluss über die Verwendung und Verteilung der Sport-Toto-Gewinnanteile |  | 2004-11-23 | 2004-11-23 |
 | [935.520](935.520%20Verordnung%20betreffend%20Spielautomaten%20und%20Spiellokale.md) | Verordnung betreffend Spielautomaten und Spiellokale |  | 1995-06-19 | 2007-01-01 |
