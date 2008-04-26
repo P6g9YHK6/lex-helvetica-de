@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [935.500](935.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28EG%20BGS%29.md) | Einführungsgesetz zum Bundesgesetz über Geldspiele | EG BGS | 2008-04-27 | 2008-04-27 |
 | [935.511](935.511%20Standeskommissionsbeschluss%20betreffend%20die%20Aufteilung%20des%20Gewinnanteiles%20aus%20Zahlenlotto%E2%80%A6.md) | Standeskommissionsbeschluss betreffend die Aufteilung des Gewinnanteiles aus Zahlenlotto und Sport-Toto |  | 2004-08-16 | 2004-08-16 |
 | [935.512](935.512%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Sportfonds.md) | Standeskommissionsbeschluss über den Sportfonds |  | 2004-11-23 | 2004-11-23 |
 | [935.520](935.520%20Verordnung%20betreffend%20Spielautomaten%20und%20Spiellokale.md) | Verordnung betreffend Spielautomaten und Spiellokale |  | 1995-06-19 | 2007-01-01 |
