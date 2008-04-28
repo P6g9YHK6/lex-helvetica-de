@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.973.224.53](0.973.224.53%20Konsolidierungsabkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%281975%29.md) | Konsolidierungsabkommen vom 7. Januar 1975 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Chile |  | 1975-01-30 | 1975-01-30 ([AS 1975 315](https://fedlex.data.admin.ch/eli/oc/1975/315_315_315)) |
 | [0.973.224.54](0.973.224.54%20Konsolidierungsabkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%281976%29.md) | Konsolidierungsabkommen vom 11. Februar 1976 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Chile |  | 1976-03-18 | 1976-03-18 ([AS 1976 808](https://fedlex.data.admin.ch/eli/oc/1976/808_808_808)) |
 | [0.973.228.11](0.973.228.11%20Abkommen%20zwischen%20dem%20Schweizerischen%20Bundesrat%2C%20vertreten%20durch%20das%20Bundesamt%E2%80%A6%20%281980%29.md) | Abkommen vom 29. April 1980 zwischen dem Schweizerischen Bundesrat, vertreten durch das Bundesamt für Aussenwirtschaft, und der Korea Exchange Bank über die Gewährung von Transferkrediten (mit Durchführungsprotokoll und Briefwechsel) |  | 1980-04-29 | 1980-04-29 ([AS 1980 1123](https://fedlex.data.admin.ch/eli/oc/1980/1123_1123_1123)) |
+| [0.973.233.41](0.973.233.41%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Republik%20Estland%20betreffend%20die%20Durchf%C3%BChrung%E2%80%A6%20%282007%29.md) | Rahmenabkommen vom 20. Dezember 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Estland betreffend die Durchführung des schweizerisch-estnischen Zusammenarbeitsprogramms zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union (mit Anhängen) |  | 2008-04-29 | 2008-04-29 ([AS 2008 2395](https://fedlex.data.admin.ch/eli/oc/2008/343)) |
 | [0.973.242.31](0.973.242.31%20Abkommen%20mit%20der%20Regierung%20Indiens%20%C3%BCber%20die%20Er%C3%B6ffnung%20von%20Transferkrediten%E2%80%A6%20%281960%29.md) | Abkommen vom 30. Juli 1960 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Indiens über die Eröffnung von Transferkrediten (mit Durchführungsprotokoll und Briefwechsel) |  | 1960-07-30 | 1960-07-30 ([AS 1960 1617](https://fedlex.data.admin.ch/eli/oc/1960/1617_1678_1678)) |
 | [0.973.242.311](0.973.242.311%20Notenaustausch%20mit%20der%20Regierung%20Indiens%20betreffend%20Freigabe%20der%202.%20Tranche%20und%20Erh%C3%B6hung%E2%80%A6%20%281962%29.md) | Notenaustausch vom 14. Mai 1962 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Indiens betreffend Freigabe der 2. Tranche und Erhöhung der Transferkredite |  | 1962-05-14 | 1962-05-14 ([AS 1962 438](https://fedlex.data.admin.ch/eli/oc/1962/438_443_456)) |
 | [0.973.242.312](0.973.242.312%20Notenaustausch%20mit%20der%20Regierung%20Indiens%20betreffend%20Erh%C3%B6hung%20der%20Transferkredite%20%281963%29.md) | Notenaustausch vom 17. Juli 1963 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Indiens betreffend Erhöhung der Transferkredite |  | 1963-07-17 | 1963-07-17 ([AS 1963 737](https://fedlex.data.admin.ch/eli/oc/1963/737_729_756)) |
