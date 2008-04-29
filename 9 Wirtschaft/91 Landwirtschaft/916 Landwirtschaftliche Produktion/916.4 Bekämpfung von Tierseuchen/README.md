@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2008-04-01 ([AS 2008 1189](https://fedlex.data.admin.ch/eli/oc/2008/214)) |
 | [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rdienst.md) | Verordnung vom 24. Januar 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst |  | 2007-04-01 | 2007-04-01 ([AS 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Gefl%C3%BCgelpest.md) | Verordnung vom 28. September 2007 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Geflügelpest |  | 2007-10-15 | 2007-10-15 ([AS 2007 4547](https://fedlex.data.admin.ch/eli/oc/2007/642)) |
-| [916.403.11](916.403.11%20Verordnung%20des%20BVET%20%282-07%29%20%C3%BCber%20die%20Festlegung%20der%20Gebiete%20mit%20erh%C3%B6htem%20Risiko%20f%C3%BCr%20die%20Einschleppung%E2%80%A6.md) | Verordnung des BVET (2/07) vom 28. September 2007 über die Festlegung der Gebiete mit erhöhtem Risiko für die Einschleppung der Geflügelpest |  | 2007-10-15 | 2007-10-15 ([AS 2007 4551](https://fedlex.data.admin.ch/eli/oc/2007/643)) |
 | [916.404](916.404%20Verordnung%20%C3%BCber%20die%20Tierverkehr-Datenbank%20%28TVD-Verordnung%29.md) | Verordnung vom 23. November 2005 über die Tierverkehr-Datenbank (TVD-Verordnung) |  | 2006-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [916.404.2](916.404.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Tierverkehr%20%28GebV-TVD%29.md) | Verordnung vom 16. Juni 2006 über die Gebühren für den Tierverkehr (GebV-TVD) | GebV-TVD | 2006-08-01 | 2008-01-01 ([AS 2007 6437](https://fedlex.data.admin.ch/eli/oc/2007/842)) |
 | [916.405.4](916.405.4%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Beratungs-%20und%20Gesundheitsdienstes%20f%C3%BCr%20Kleinwiederk%C3%A4uer%20%28BGKV%29.md) | Verordnung vom 13. Januar 1999 über die Unterstützung des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (BGKV) | BGKV | 1999-02-01 | 2008-01-01 ([AS 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
