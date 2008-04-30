@@ -4,12 +4,22 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2008-01-01"
+version_date: "2008-05-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
 source_format: "pdf"
 ---
+
+| Erlasstitel | Raumplanungs- und Baugesetz (RBG) |
+|---|---|
+| SGS-Nr. | 400 |
+| GS-Nr. | 33.0289 |
+| Erlass-Datum | 8. Januar 1998 |
+| In Kraft seit | 1. Januar 1999 |
+| Inkrafttreten der letzten Änderung | 1. Mai 2008 |
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft 1
 
 # Raumplanungs- und Baugesetz (RBG)
 
@@ -119,9 +129,7 @@ b. die wesentlichen Bestandteile der künftigen räumlichen Ordnung des Kantonsg
 
 #### § 11 Verfahren <a id="art-11"></a>
 
-<sup>1</sup> Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen Spezialrichtpläne. 4
-
-Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung und erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
+<sup>1</sup> Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen Spezialrichtpläne. Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung und erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
 
 <sup>3</sup> Kantonale Richtpläne unterstehen dem fakultativen Planungsreferendum.
 
@@ -164,9 +172,9 @@ d. Baulinien entlang der Leitungen von regionaler Bedeutung, der Gewässer und d
 
 <sup>5</sup> Die kantonalen Nutzungspläne sind für jedermann verbindlich.
 
-#### § 13 Verfahren <a id="art-13"></a>
+#### § 13 <a id="art-13"></a>
 
-Der Regierungsrat sorgt für die Ausarbeitung der kantonalen Nutzungspläne.
+<sup>1</sup> Der Regierungsrat sorgt für die Ausarbeitung der kantonalen Nutzungspläne.
 
 <sup>2</sup> Die kantonalen Nutzungspläne sind von der Bau- und Umweltschutzdirektion zu erlassen. Diejenigen, die sich nicht auf den kantonalen Richtplan oder einen kantonalen Spezialrichtplan stützen, sind vom Landrat zu genehmigen; ausgenommen von der Genehmigung durch den Landrat sind die Baulinien entlang der Leitungen von regionaler Bedeutung, der Gewässer und der kantonalen Schutzzonen.
 
@@ -193,11 +201,9 @@ I. Kommunale Richtplanung
 
 <sup>1</sup> Die Gemeinden können einen kommunalen Richtplan erlassen. Er zeigt in einer Gesamtschau die künftige räumliche Ordnung des ganzen Gemeindegebietes nach den Vorstellungen über die anzustrebende räumliche Entwicklung der Gemeinde.
 
-<sup>2</sup> Der kommunale Richtplan dient als Grundlage und konzeptioneller Rahmen für die kommunale Nutzungsplanung.
+<sup>2</sup> Der kommunale Richtplan dient als Grundlage und konzeptioneller Rahmen für die kommunale Nutzungsplanung. 6
 
-<sup>3</sup> Der kommunale Richtplan macht generelle Angaben zu den wesentlichen 6
-
-Bestandteilen der räumlichen Ordnung, insbesondere:
+Der kommunale Richtplan macht generelle Angaben zu den wesentlichen Bestandteilen der räumlichen Ordnung, insbesondere:
 
 a. zur Nutzungsstruktur, zur Gestaltung, zur Pflege und zum Schutz der Siedlung und der Landschaft;
 
@@ -243,7 +249,7 @@ e. die Förderung von durchlässig bewachsenen Plätzen,
 
 f. die lufthygienischen und klimaökologischen Aspekte. 7
 
-#### § 17 Verfahren <a id="art-17"></a>
+#### § 17 <a id="art-17"></a>
 
 <sup>1</sup> Der Gemeinderat sorgt für die Ausarbeitung des kommunalen Richtplans.
 
@@ -448,11 +454,9 @@ b. kantonale Vereinigungen in Form einer juristischen Person, die sich nach den 
 
 <sup>1</sup> Die Gemeinden planen, projektieren und erstellen die Erschliessungsanlagen.
 
-<sup>2</sup> Die Gemeinden sorgen insbesondere dafür, dass die Bauzonen nach dem voraussichtlichen Bedarf in angemessenen Etappen erschlossen werden.
+<sup>2</sup> Die Gemeinden sorgen insbesondere dafür, dass die Bauzonen nach dem voraussichtlichen Bedarf in angemessenen Etappen erschlossen werden. 12
 
-<sup>3</sup> Die Erschliessungsplanung sorgt dafür, dass die einzelnen Bauparzellen 12
-
-zweckmässig und haushälterisch genutzt werden können.
+Die Erschliessungsplanung sorgt dafür, dass die einzelnen Bauparzellen zweckmässig und haushälterisch genutzt werden können.
 
 ##### § 34 Kommunale Strassennetzpläne <a id="art-34"></a>
 
@@ -645,13 +649,11 @@ c. Gegen die Planungszone kann innert zehn Tagen beim Regierungsrat Beschwerde e
 
 <sup>3</sup> Die Bausperre kann durch eine Planungszone abgelöst werden. Die Bausperre und die nachfolgende Planungszone dürfen zusammen nicht länger als fünf Jahre dauern.
 
-<sup>4</sup> Sofern nach Ablauf der Bausperre keine Planungszone erlassen wird, behandelt die Baubewilligungsbehörde das Baugesuch weiter.
+<sup>4</sup> Sofern nach Ablauf der Bausperre keine Planungszone erlassen wird, behandelt die Baubewilligungsbehörde das Baugesuch weiter. 18
 
 ## Zweiter Teil: Baulandumlegung und Grenzmutationen
 
 ### A. Grundsätze der Baulandumlegung
-
-18
 
 #### § 55 Zweck <a id="art-55"></a>
 
@@ -691,13 +693,11 @@ b. der Regierungsrat es beantragen, oder
 
 c. er es selbst als zweckmässig erachtet.
 
-<sup>2</sup> Der Beschluss, eine Baulandumlegung einzuleiten, kann nur zusammen mit dem Umlegungsperimeter angefochten werden.
+Der Beschluss, eine Baulandumlegung einzuleiten, kann nur zusammen mit dem Umlegungsperimeter angefochten werden. 19
 
 #### § 59 Umlegungsperimeter <a id="art-59"></a>
 
-<sup>1</sup> Nachdem der Gemeinderat die in Frage kommenden Grundeigentümerinnen 19
-
-und Grundeigentümer angehört hat, bestimmt er innerhalb von drei Monaten seit dem Einleitungsbeschluss den Umlegungsperimeter und gibt ihn der zuständigen kantonalen Behörde zur Vorprüfung.
+<sup>1</sup> Nachdem der Gemeinderat die in Frage kommenden Grundeigentümerinnen und Grundeigentümer angehört hat, bestimmt er innerhalb von drei Monaten seit dem Einleitungsbeschluss den Umlegungsperimeter und gibt ihn der zuständigen kantonalen Behörde zur Vorprüfung.
 
 <sup>2</sup> Der Umlegungsperimeter ist während dreissig Tagen öffentlich aufzulegen. Die Auflage wird im Amtsblatt und auf andere geeignete Weise bekannt gemacht. Die betroffenen Grundeigentümerinnen und Grundeigentümer werden mit eingeschriebenem Brief auf die Auflage hingewiesen.
 
@@ -724,13 +724,13 @@ und Grundeigentümer angehört hat, bestimmt er innerhalb von drei Monaten seit 
 
 <sup>3</sup> Die Versammlung der Genossenschafterinnen und Genossenschafter wählt eine Vollzugskommission als ausführendes Organ sowie eine Schätzungskommission, die alle Bewertungsentscheide trifft.
 
-<sup>4</sup> Den beiden Kommissionen dürfen nicht die gleichen Mitglieder angehören. Die an der Baulandumlegung beteiligten Grundeigentümerinnen und Grundeigentümer dürfen nicht in die Schätzungskommission gewählt werden.
+<sup>4</sup> Den beiden Kommissionen dürfen nicht die gleichen Mitglieder angehören. Die an der Baulandumlegung beteiligten Grundeigentümerinnen und Grundeigentümer dürfen nicht in die Schätzungskommission gewählt werden. 20
 
 #### § 62 Massnahmen zur Sicherung der Baulandumlegung <a id="art-62"></a>
 
-<sup>1</sup> Nach Einleitung des Baulandumlegungsverfahrens kann der Gemeinderat über das Umlegungsgebiet eine Planungszone beschliessen oder Bausperren beantragen. 20
+<sup>1</sup> Nach Einleitung des Baulandumlegungsverfahrens kann der Gemeinderat über das Umlegungsgebiet eine Planungszone beschliessen oder Bausperren beantragen.
 
-Ist der Umlegungsperimeter rechtskräftig, dürfen an den Grundstücken des Umlegungsgebietes ohne Zustimmung der Vollzugskommission und der zuständigen kantonalen Behörde weder tatsächliche noch rechtliche Änderungen vorgenommen werden, welche die Baulandumlegung erschweren könnten (Umlegungsbann).
+<sup>2</sup> Ist der Umlegungsperimeter rechtskräftig, dürfen an den Grundstücken des Umlegungsgebietes ohne Zustimmung der Vollzugskommission und der zuständigen kantonalen Behörde weder tatsächliche noch rechtliche Änderungen vorgenommen werden, welche die Baulandumlegung erschweren könnten (Umlegungsbann).
 
 ### C. Durchführung der Baulandumlegung
 
@@ -760,13 +760,11 @@ e. die wertbestimmenden Faktoren wie Baugrund, Vorzugslage oder besondere Invest
 
 <sup>2</sup> Dinglich Berechtigten, welchen aus der Baulandumlegung ein besonderer Nutzen erwächst, kann ein angemessener Vorteilsausgleich auferlegt werden. Erwächst ihnen ein besonderer Nachteil, werden sie entschädigt.
 
-<sup>3</sup> Grundeigentümerinnen und Grundeigentümer, deren Anteil an der Verteilungsfläche nicht ausreicht, um ein Grundstück zu bilden, welches sich zur zonen- oder quartierplanmässigen Überbauung eignet, haben keinen Anspruch auf Neuzuteilung von Land. Sie erhalten stattdessen volle Entschädigung in Geld.
+<sup>3</sup> Grundeigentümerinnen und Grundeigentümer, deren Anteil an der Verteilungsfläche nicht ausreicht, um ein Grundstück zu bilden, welches sich zur zonen- oder quartierplanmässigen Überbauung eignet, haben keinen Anspruch auf Neuzuteilung von Land. Sie erhalten stattdessen volle Entschädigung in Geld. 21
 
 #### § 65 Flächen für den Gemeinbedarf <a id="art-65"></a>
 
-<sup>1</sup> Flächen für Verkehrsanlagen, die der Erschliessung der einzelnen Grundstücke 21
-
-im Umlegungsgebiet dienen und Kinderspielplätze, die den Bedürfnissen der Bevölkerung im Umlegungsgebiet dienen, sind entweder dem Gemeinwesen entschädigungslos abzutreten oder unentgeltlich als Anmerkungsgrundstücke auszuscheiden.
+<sup>1</sup> Flächen für Verkehrsanlagen, die der Erschliessung der einzelnen Grundstücke im Umlegungsgebiet dienen und Kinderspielplätze, die den Bedürfnissen der Bevölkerung im Umlegungsgebiet dienen, sind entweder dem Gemeinwesen entschädigungslos abzutreten oder unentgeltlich als Anmerkungsgrundstücke auszuscheiden.
 
 <sup>2</sup> Zu den Verkehrsanlagen zählen insbesondere die Strassen sowie die gemäss Strassengesetz dazugehörenden Anlagen.
 
@@ -794,11 +792,9 @@ Voraussetzung für die Auflage des Neuzuteilungsplanes ist eine rechtskräftige 
 
 <sup>2</sup> Nach Vorprüfung durch den Kanton und die Gemeinde ist der Neuzuteilungsplan mit den bereinigten Rechten und Lasten während dreissig Tagen öffentlich aufzulegen. Die Auflage wird im Amtsblatt und auf andere geeignete Weise bekannt gemacht. Die betroffenen Grundeigentümerinnen und Grundeigentümer werden mit eingeschriebenem Brief auf die Auflage hingewiesen.
 
-<sup>3</sup> Mit der Auflage des Neuzuteilungsplanes werden ebenfalls die Entscheide der Schätzungskommission aufgelegt, welche für die Neuzuteilung massgebend sind.
+<sup>3</sup> Mit der Auflage des Neuzuteilungsplanes werden ebenfalls die Entscheide der Schätzungskommission aufgelegt, welche für die Neuzuteilung massgebend sind. 22
 
-<sup>4</sup> Dinglich Berechtigte, welche von der Baulandumlegung unmittelbar betroffen 22
-
-sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission soweit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet der Regierungsrat. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_69-1] kostenlos.[^art_69-2]
+Dinglich Berechtigte, welche von der Baulandumlegung unmittelbar betroffen sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission soweit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet der Regierungsrat. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_69-1] kostenlos.[^art_69-2]
 
 [^art_69-1]: GS 29.677, SGS 175
 [^art_69-2]: Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
@@ -821,11 +817,9 @@ sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und
 
 <sup>4</sup> Für die Umlegungskosten und für die Ausgleichszahlungen besteht ohne Eintrag im Grundbuch zugunsten der Baulandumlegungsgenossenschaft ein gesetzliches Grundpfandrecht, das allen anderen Pfandrechten vorangeht. Dieses Pfandrecht kann von der Genossenschaft an einen anderen Gläubiger abgetreten werden.
 
-<sup>5</sup> Die Betroffenen können innert der Auflagefrist bei der Schätzungskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Schätzungskommission soweit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet das Enteignungsgericht.
+<sup>5</sup> Die Betroffenen können innert der Auflagefrist bei der Schätzungskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Schätzungskommission soweit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet das Enteignungsgericht. 23
 
 ### D. Vereinfachtes Verfahren
-
-23
 
 #### § 72 Grenzregulierung <a id="art-72"></a>
 
@@ -1061,13 +1055,11 @@ b. Reihenhäuser oder Bauten gemäss Quartierplan oder Ausnahmeüberbauung nach 
 
 c. bereits an der Grenze ein Gebäude steht (gesetzliches Grenzbaurecht).
 
-<sup>5</sup> In allen anderen Fällen bestimmt sich der Umfang des Grenzbaurechtes nach der der Bestellung des Grenzbaurechtes zugrundeliegenden Vereinbarung.
+<sup>5</sup> In allen anderen Fällen bestimmt sich der Umfang des Grenzbaurechtes nach der der Bestellung des Grenzbaurechtes zugrundeliegenden Vereinbarung. 30
 
 III. Vorschriften über Abstände zu Verkehrswegen, Wäldern, Gewässern und Friedhöfen
 
 ##### § 95 Abstand der Bauten von Verkehrswegen, Wäldern, Gewässern und Friedhöfen <a id="art-95"></a>
-
-30
 
 Wo die Baulinien nichts anderes vorsehen, gelten folgende Minimalabstände für Bauten:
 
@@ -1105,7 +1097,7 @@ IV. Bau- und Strassenlinien
 
 <sup>1</sup> Baulinien bilden die Grenze, über die hinaus nicht gebaut werden darf.
 
-<sup>2</sup> Baulinien gehen den Vorschriften über den Abstand der Bauten von Verkehrswegen, Wäldern, Gewässern und Friedhöfen vor.
+<sup>2</sup> Baulinien gehen den Vorschriften über den Abstand der Bauten von Verkehrswegen, Wäldern, Gewässern und Friedhöfen vor. 31
 
 ##### § 97 Baulinienarten <a id="art-97"></a>
 
@@ -1113,9 +1105,9 @@ IV. Bau- und Strassenlinien
 
 a. von bestehenden und geplanten Strassen, Wegen, Plätzen und Parkierungsflächen;
 
-b. entlang von Schienenwegen; 31
+b. entlang von Schienenwegen;
 
-entlang von Leitungen von regionaler Bedeutung;
+c. entlang von Leitungen von regionaler Bedeutung;
 
 d. entlang von Gewässern;
 
@@ -1147,15 +1139,13 @@ Strassenlinien begrenzen das Gebiet der bestehenden oder projektierten öffentli
 
 ##### § 99 Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen im Bereich von Verkehrsflächen <a id="art-99"></a>
 
-<sup>1</sup> Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen entlang von Verkehrsflächen unterliegen den Abstandsvorschriften zwischen Nachbargrundstücken.
+<sup>1</sup> Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen entlang von Verkehrsflächen unterliegen den Abstandsvorschriften zwischen Nachbargrundstücken. 32
 
-<sup>2</sup> Massgebend ist die Strassenlinie oder, wo keine festgelegt ist, die Grundstücksgrenze.
+Massgebend ist die Strassenlinie oder, wo keine festgelegt ist, die Grundstücksgrenze.
 
 <sup>3</sup> Wo Strassenlinien festgelegt sind, dürfen Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen nicht vor dieser Linie errichtet werden.
 
-<sup>4</sup> Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen für den öffentlichen Strassen- und Wasserbau unterliegen nicht den Abstandsvorschriften 32
-
-dieses Gesetzes. Dies gilt auch für Stützmauern, Aufschüttungen und Anlagen Privater, die nachweisbar dem Lärmschutz (Lärmschutzwände) dienen. Der Regierungsrat regelt in der Verordnung die Voraussetzungen, die in diesem Falle lärmschutzmässig erfüllt sein müssen.
+<sup>4</sup> Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen für den öffentlichen Strassen- und Wasserbau unterliegen nicht den Abstandsvorschriften dieses Gesetzes. Dies gilt auch für Stützmauern, Aufschüttungen und Anlagen Privater, die nachweisbar dem Lärmschutz (Lärmschutzwände) dienen. Der Regierungsrat regelt in der Verordnung die Voraussetzungen, die in diesem Falle lärmschutzmässig erfüllt sein müssen.
 
 ##### § 100 Verordnung <a id="art-100"></a>
 
@@ -1179,13 +1169,11 @@ a. Wohn- und Arbeitsräume durch geeignete Massnahmen gegen Feuchtigkeit, Temper
 
 b. Baumaterialien, die zu schädlichen oder lästigen Einwirkungen führen können, nicht zu verwenden.
 
-<sup>2</sup> Ausfahrten und Ausgänge auf Strassen und Plätze dürfen nicht zu einer Behinderung und Gefährdung der Verkehrsteilnehmer führen. Garagen mit direkter Ausfahrt müssen mindestens einen Abstand von fünf Metern zur Strassenlinie einhalten.
+<sup>2</sup> Ausfahrten und Ausgänge auf Strassen und Plätze dürfen nicht zu einer Behinderung und Gefährdung der Verkehrsteilnehmer führen. Garagen mit direkter Ausfahrt müssen mindestens einen Abstand von fünf Metern zur Strassenlinie einhalten. 33
 
-<sup>3</sup> Die Baubewilligungsbehörde kann auf Kosten der Bauherrschaft Untersuchungen über die Baugrundverhältnisse verlangen, wenn die Stabilität des Baugrundes in Frage gestellt ist.
+Die Baubewilligungsbehörde kann auf Kosten der Bauherrschaft Untersuchungen über die Baugrundverhältnisse verlangen, wenn die Stabilität des Baugrundes in Frage gestellt ist.
 
-<sup>4</sup> Bewilligungen für den Bau oder für wesentliche Änderungen von Grossüberbauungen oder von Läden für Güter des täglichen Bedarfs mit mehr als 500 m[^art_101-1] 33
-
-Nettoverkaufsfläche werden nur erteilt, wenn:
+<sup>4</sup> Bewilligungen für den Bau oder für wesentliche Änderungen von Grossüberbauungen oder von Läden für Güter des täglichen Bedarfs mit mehr als 500 m[^art_101-1] Nettoverkaufsfläche werden nur erteilt, wenn:
 
 a. ein angemessener Platz für die Einrichtung von Sammelstellen für wiederverwertbare Abfälle und Sonderabfälle aus Haushalten und
 
@@ -1223,13 +1211,11 @@ c. für das Siedlungsbild wichtige Baumbestände.
 
 #### § 105 Reklamen <a id="art-105"></a>
 
-<sup>1</sup> Im Interesse der Verkehrssicherheit sowie des Orts- und Landschaftsbildes ist das Aufstellen, Anbringen, Versetzen oder Ändern von Reklamen bewilligungspflichtig.
+<sup>1</sup> Im Interesse der Verkehrssicherheit sowie des Orts- und Landschaftsbildes ist das Aufstellen, Anbringen, Versetzen oder Ändern von Reklamen bewilligungspflichtig. 34
 
-<sup>2</sup> Der Regierungsrat erlässt die näheren Bestimmungen in einer Verordnung. Er kann Ausnahmen von der Bewilligungspflicht vorsehen.
+Der Regierungsrat erlässt die näheren Bestimmungen in einer Verordnung. Er kann Ausnahmen von der Bewilligungspflicht vorsehen.
 
-<sup>3</sup> Die Gemeinden können im Rahmen des Bundesrechts und des kantonalen Rechts eigene Reklamevorschriften erlassen. Soweit die Gemeinden keine 34
-
-Reklamevorschriften erlassen, gelten die Bestimmungen der Verordnung.
+<sup>3</sup> Die Gemeinden können im Rahmen des Bundesrechts und des kantonalen Rechts eigene Reklamevorschriften erlassen. Soweit die Gemeinden keine Reklamevorschriften erlassen, gelten die Bestimmungen der Verordnung.
 
 <sup>4</sup> Bewilligungsbehörde ist der Gemeinderat.
 
@@ -1255,15 +1241,13 @@ Reklamevorschriften erlassen, gelten die Bestimmungen der Verordnung.
 
 <sup>3</sup> Die Baubewilligungsbehörde bestimmt in der Baubewilligung den Normalbedarf, eine allfällige Reduktion sowie die entsprechende Ersatzabgabe nach Massgabe des Ersatzabgabereglementes.
 
-<sup>4</sup> Die Ersatzabgabe wird mit der Rechtskraft der Baubewilligung fällig. Ihr Ertrag ist zweckgebunden zu verwenden für die Erschliessung, den Bau, den Unterhalt sowie den Betrieb von öffentlichen Parkplätzen oder von privaten Parkplätzen, die der Öffentlichkeit zur Verfügung stehen. Die Ersatzabgabe kann innert 5 Jahren zurückgefordert werden, wenn die notwendigen Abstellplätze nachträglich erstellt werden.
+<sup>4</sup> Die Ersatzabgabe wird mit der Rechtskraft der Baubewilligung fällig. Ihr Ertrag ist zweckgebunden zu verwenden für die Erschliessung, den Bau, den Unterhalt sowie den Betrieb von öffentlichen Parkplätzen oder von privaten Parkplätzen, die der Öffentlichkeit zur Verfügung stehen. Die Ersatzabgabe kann innert 5 Jahren zurückgefordert werden, wenn die notwendigen Abstellplätze nachträglich erstellt werden. 35
 
-<sup>5</sup> Die Baubewilligungsbehörde kann auf Antrag der Gemeinde die Sicherstellung der Ersatzabgabe vor der Erteilung der Baubewilligung verlangen.
+Die Baubewilligungsbehörde kann auf Antrag der Gemeinde die Sicherstellung der Ersatzabgabe vor der Erteilung der Baubewilligung verlangen.
 
 #### § 108 Behindertengerechte Bauweise <a id="art-108"></a>
 
-35
-
-Bauten und Anlagen mit Publikumsverkehr und öffentlichem Zugang sind so zu gestalten, dass ihre Benützung auch Behinderten möglich ist.
+<sup>1</sup> Bauten und Anlagen mit Publikumsverkehr und öffentlichem Zugang sind so zu gestalten, dass ihre Benützung auch Behinderten möglich ist.
 
 <sup>2</sup> In Mehrfamilienhäusern mit mehr als sechs Wohnungen sind die Wohnungen im Erdgeschoss, bei solchen mit Erschliessung durch Lift zum Teil auch in den Obergeschossen, so zu erstellen, dass eine Anpassung an die Bedürfnisse Behinderter möglich ist. Die Zugänge zu den Wohnungen und Nebenräumen sowie Aussenanlagen sind hindernisfrei (rollstuhlgängig) zu gestalten. In schwierigen topographischen Verhältnissen können Ausnahmen gestattet werden.
 
@@ -1283,15 +1267,13 @@ Bestehende, rechtmässig erstellte, aber zonenfremd gewordene Bauten und Anlagen
 
 #### § 110 Bestehende bauvorschriftswidrige Bauten und Anlagen <a id="art-110"></a>
 
-Bestehende, rechtmässig erstellte Bauten und Anlagen, die den allgemeinen Bauvorschriften widersprechen, dürfen unterhalten und angemessen erneuert werden.
+Bestehende, rechtmässig erstellte Bauten und Anlagen, die den allgemeinen Bauvorschriften widersprechen, dürfen unterhalten und angemessen erneuert werden. 36
 
 ### B. Ausnahmen von den allgemeinen Bauvorschriften
 
 #### § 111 Härtefall <a id="art-111"></a>
 
-Die Baubewilligungsbehörde kann in Abwägung der öffentlichen und privaten 36
-
-Interessen Ausnahmen gestatten, wenn die Anwendung der allgemeinen Bauvorschriften bei der Veränderung bestehender oder beim Wiederaufbau zerstörter Bauten und Anlagen für die Bauherrschaft mit erheblichen Nachteilen verbunden ist.
+<sup>1</sup> Die Baubewilligungsbehörde kann in Abwägung der öffentlichen und privaten Interessen Ausnahmen gestatten, wenn die Anwendung der allgemeinen Bauvorschriften bei der Veränderung bestehender oder beim Wiederaufbau zerstörter Bauten und Anlagen für die Bauherrschaft mit erheblichen Nachteilen verbunden ist.
 
 <sup>2</sup> Vorbehalten bleiben die Ausnahmeregelungen im Rahmen der kantonalen und kommunalen Nutzungsplanung.
 
@@ -1323,13 +1305,13 @@ e. für Bauten innerhalb von Industrie- und Gewerbezonen, unter Berücksichtigun
 
 f. wenn auf der Nachbarparzelle bei Inkrafttreten dieses Gesetzes bereits ein Gebäude mit geringerem Abstand, als dieses Gesetz vorschreibt, steht;
 
-g. bei nachträglichen, energietechnisch bedingten Aussendämmungen;
+g. bei nachträglichen, energietechnisch bedingten Aussendämmungen; 37
 
 h. für unterirdische Einstellhallen und Garagen, welche das gewachsene Terrain geringfügig überragen.
 
-Die Baubewilligungsbehörde kann Ausnahmen von den Abstandsvorschriften für Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen gestatten: 37
+<sup>2</sup> Die Baubewilligungsbehörde kann Ausnahmen von den Abstandsvorschriften für Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen gestatten:
 
-im Bereich öffentlicher Verkehrsflächen mit Zustimmung des Eigentümers;
+a. im Bereich öffentlicher Verkehrsflächen mit Zustimmung des Eigentümers;
 
 b. innerhalb von Industrie- und Gewerbezonen;
 
@@ -1357,13 +1339,11 @@ c. im Interesse des Lärmschutzes, wenn Parzellen an gewerblich oder industriell
 
 <sup>1</sup> Ausnahmebewilligungen für die Errichtung und Zweckänderung von Bauten und Anlagen ausserhalb der Bauzonen richten sich nach den Vorschriften des Bundesrechtes.
 
-<sup>2</sup> Ausnahmen gemäss Artikel 24 d des Bundesgesetzes über die Raumplanung werden zugelassen.
+<sup>2</sup> Ausnahmen gemäss Artikel 24 d des Bundesgesetzes über die Raumplanung werden zugelassen. 38
 
 [^art_115-1]: Fassung vom 8. Juni 2006 (GS 35.954), in Kraft seit 1. September 2006.
 
 #### § 116[^art_116-1] <a id="art-116"></a>
-
-38
 
 [^art_116-1]: Aufgehoben am 8. Juni 2006 (GS 35.954), mit Wirkung ab 1. September 2006.
 
@@ -1397,13 +1377,13 @@ c. im Interesse des Lärmschutzes, wenn Parzellen an gewerblich oder industriell
 
 #### § 120 Bewilligungserfordernis <a id="art-120"></a>
 
-<sup>1</sup> Eine Baubewilligung ist erforderlich für:
+<sup>1</sup> Eine Baubewilligung ist erforderlich für: 39
 
-a. das Erstellen neuer Bauten, die Erweiterung oder Abänderung bestehender Bauten und Bauteile sowie für alle baulichen Anlagen über oder unter der Erde;
+das Erstellen neuer Bauten, die Erweiterung oder Abänderung bestehender Bauten und Bauteile sowie für alle baulichen Anlagen über oder unter der Erde;
 
-b. die Änderung der Benützungsart bestehender Bauten und Anlagen, insbesondere bei wesentlicher Änderung der gewerblichen Nutzung; 39
+b. die Änderung der Benützungsart bestehender Bauten und Anlagen, insbesondere bei wesentlicher Änderung der gewerblichen Nutzung;
 
-Deponien, Ablagerungsplätze, Materialgruben und Steinbrüche;
+c. Deponien, Ablagerungsplätze, Materialgruben und Steinbrüche;
 
 d. Stützmauern, Abgrabungen und Aufschüttungen sowie bauliche Anlagen, die dem Lärmschutz dienen;
 
@@ -1435,9 +1415,11 @@ Zur Abklärung wichtiger Baufragen kann die Baubewilligungsbehörde um einen Vor
 
 #### § 123 Haftung <a id="art-123"></a>
 
-Mit der Erteilung der Baubewilligung, der amtlichen Prüfung von Bauten, Einrichtungen oder Betrieben und mit der Kontrolle der Bauarbeiten übernimmt die Behörde keine Verantwortung für den Baugrund oder für die Schäden, die aus der Anlage oder ihrem Betrieb entstehen. Dagegen trägt das Gemeinwesen die Verantwortung für die von ihr getroffenen Anordnungen nach Massgabe der Bestimmungen über die Verantwortung der Behörden und Beamten. 40
+Mit der Erteilung der Baubewilligung, der amtlichen Prüfung von Bauten, Einrichtungen oder Betrieben und mit der Kontrolle der Bauarbeiten übernimmt die 40
 
-### Baubewilligungsverfahren
+Behörde keine Verantwortung für den Baugrund oder für die Schäden, die aus der Anlage oder ihrem Betrieb entstehen. Dagegen trägt das Gemeinwesen die Verantwortung für die von ihr getroffenen Anordnungen nach Massgabe der Bestimmungen über die Verantwortung der Behörden und Beamten.
+
+### C. Baubewilligungsverfahren
 
 #### § 124 Gesuche <a id="art-124"></a>
 
@@ -1471,9 +1453,11 @@ c. für welche baulichen Massnahmen Bauprofile aufzustellen sind.
 
 <sup>4</sup> Der Regierungsrat legt in der Verordnung fest, bei welchen bewilligungspflichtigen Massnahmen von Publikation und öffentlicher Auflage abgesehen werden kann.
 
-<sup>5</sup> Der Gemeinderat zeigt den Eigentümern und Eigentümerinnen der an das Baugrundstück anstossenden Parzellen die öffentliche Auflage unter Bekanntgabe der Auflagefrist mit eingeschriebenem Brief oder auf andere geeignete Weise an.
+<sup>5</sup> Der Gemeinderat zeigt den Eigentümern und Eigentümerinnen der an das 41
 
-Während der Dauer der öffentlichen Auflage müssen die Bauprofile aufgestellt sein. 41
+Baugrundstück anstossenden Parzellen die öffentliche Auflage unter Bekanntgabe der Auflagefrist mit eingeschriebenem Brief oder auf andere geeignete Weise an.
+
+<sup>6</sup> Während der Dauer der öffentlichen Auflage müssen die Bauprofile aufgestellt sein.
 
 #### § 127 Einsprachen <a id="art-127"></a>
 
@@ -1503,15 +1487,13 @@ b. nicht innert Frist begründet wurden.
 
 <sup>4</sup> Die Baubewilligungsbehörde kann die am Einspracheverfahren beteiligten Parteien zu einer Einigungsverhandlung einladen. Sie hat dazu einzuladen, sofern eine Partei es beantragt.
 
-<sup>5</sup> Die Baubewilligungsbehörde entscheidet über das Baugesuch sowie über die eingegangenen Einsprachen spätestens innert drei Monaten. Bei komplizierten Bauvorhaben mit Umweltverträglichkeitsprüfung oder bei Vorliegen eines Antrages der Bauherrschaft entscheidet die Baubewilligungsbehörde spätestens nach Ablauf eines Jahres seit Einreichung des Baugesuches.
+<sup>5</sup> Die Baubewilligungsbehörde entscheidet über das Baugesuch sowie über die eingegangenen Einsprachen spätestens innert drei Monaten. Bei komplizierten Bauvorhaben mit Umweltverträglichkeitsprüfung oder bei Vorliegen eines Antrages der Bauherrschaft entscheidet die Baubewilligungsbehörde spätestens nach Ablauf eines Jahres seit Einreichung des Baugesuches. 42
 
 #### § 129 Erteilung der Baubewilligung <a id="art-129"></a>
 
 <sup>1</sup> Die Baubewilligung wird unter Vorbehalt der privaten Rechte erteilt, wenn das Bauvorhaben den gesetzlichen Bestimmungen entspricht und über die Einsprachen öffentlich-rechtlicher Natur rechtskräftig entschieden worden ist.
 
-Die Baubewilligungsbehörde knüpft an die Baubewilligung die erforderlichen 42
-
-Nebenbestimmungen wie Auflagen, Bedingungen und Befristungen.
+<sup>2</sup> Die Baubewilligungsbehörde knüpft an die Baubewilligung die erforderlichen Nebenbestimmungen wie Auflagen, Bedingungen und Befristungen.
 
 <sup>3</sup> Bei Bauvorhaben, für die eine Umweltverträglichkeitsprüfung vorgenommen wurde, werden der Umweltverträglichkeitsbericht, die Beurteilung durch die kantonale Umweltschutzfachstelle und der Entscheid der Baubewilligungsbehörde (Einsprache- oder Bewilligungsentscheid) nach vorgängiger Ankündigung im Amtsblatt während dreissig Tagen öffentlich aufgelegt.
 
@@ -1537,15 +1519,15 @@ b. wenn überwiegendes öffentliches Interesse es erfordert.
 
 <sup>2</sup> Die Baubewilligungsbehörde widerruft ohne Kostenfolge die Baubewilligung oder trifft andere Anordnungen, wenn die Baugesuchstellerin oder der Baugesuchsteller die Erteilung der Baubewilligung durch unrichtige Angaben erschlichen hat.
 
-<sup>3</sup> Die Beschwerde gegen eine Widerrufsverfügung hat keine aufschiebende Wirkung.
+<sup>3</sup> Die Beschwerde gegen eine Widerrufsverfügung hat keine aufschiebende Wirkung. 43
 
 #### § 132 Erlöschen <a id="art-132"></a>
 
 <sup>1</sup> Die Baubewilligung erlischt, wenn mit den Bauarbeiten nicht innerhalb zweier Jahre seit Eintritt der Rechtskraft begonnen wurde.
 
-<sup>2</sup> Die Frist kann auf schriftliches Gesuch hin aus wichtigen Gründen von der Baubewilligungsbehörde um ein Jahr verlängert werden. 43
+<sup>2</sup> Die Frist kann auf schriftliches Gesuch hin aus wichtigen Gründen von der Baubewilligungsbehörde um ein Jahr verlängert werden.
 
-Wird der Bau nicht innert nützlicher Frist beendet, setzt die Baubewilligungsbehörde unter Androhung des Erlöschens der Baubewilligung eine Fertigstellungsfrist an.
+<sup>3</sup> Wird der Bau nicht innert nützlicher Frist beendet, setzt die Baubewilligungsbehörde unter Androhung des Erlöschens der Baubewilligung eine Fertigstellungsfrist an.
 
 <sup>4</sup> Verstreicht die angesetzte Frist ungenutzt, erklärt die Baubewilligungsbehörde die Baubewilligung für erloschen und verfügt gleichzeitig über die Beseitigung schon erstellter Bauteile.
 
@@ -1573,16 +1555,17 @@ Wird der Bau nicht innert nützlicher Frist beendet, setzt die Baubewilligungsbe
 
 <sup>2</sup> Der Regierungsrat wählt die Präsidentin oder den Präsidenten sowie die übrigen Mitglieder und Ersatzmitglieder. Die Baurekurskommission konstituiert sich im übrigen selbst.
 
-<sup>3</sup> Die Baurekurskommission entscheidet über Beschwerden in der Regel innert drei Monaten.
+<sup>3</sup> Die Baurekurskommission entscheidet über Beschwerden in der Regel innert drei Monaten. 44
 
-<sup>4</sup> Der Regierungsrat regelt in der Verordnung die Organisation und das Verfahren der Baurekurskommission.
+Der Regierungsrat regelt in der Verordnung die Organisation und das Verfahren der Baurekurskommission.
 
-<sup>5</sup> Entscheide der Baurekurskommission können beim Kantonsgericht angefochten 44
+<sup>5</sup> Entscheide der Baurekurskommission können durch die Betroffenen und die Gemeinden beim Kantonsgericht angefochten werden.[^art_134-2]
 
-werden.[^art_134-2]
+<sup>6</sup> Kostenentscheide können die Gemeinden nicht selbständig anfechten.[^art_134-3]
 
 [^art_134-1]: Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
-[^art_134-2]: Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
+[^art_134-2]: Fassung vom 24. Januar 2008 (GS 36.579), in Kraft seit 1. Mai 2008.
+[^art_134-3]: Ergänzung vom 24. Januar 2008 (GS 36.579), in Kraft seit 1. Mai 2008.
 
 ### E. Gebühren, Strafen und Verwaltungsmassnahmen
 
@@ -1611,11 +1594,13 @@ werden.[^art_134-2]
 
 #### § 137 Einstellung der Bauarbeiten und Benützungsverbot <a id="art-137"></a>
 
-<sup>1</sup> Wird mit den Bauarbeiten unberechtigterweise begonnen oder werden Bauten nicht den genehmigten Plänen entsprechend oder entgegen gesetzlichen Vorschriften gebaut oder genutzt, verfügt die Baubewilligungsbehörde die Baueinstellung oder nötigenfalls ein Benutzungsverbot unter Androhung der Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch.
+<sup>1</sup> Wird mit den Bauarbeiten unberechtigterweise begonnen oder werden Bauten 45
 
-<sup>2</sup> Baueinstellungen und Benutzungsverbote sind sofort vollstreckbar. 45
+nicht den genehmigten Plänen entsprechend oder entgegen gesetzlichen Vorschriften gebaut oder genutzt, verfügt die Baubewilligungsbehörde die Baueinstellung oder nötigenfalls ein Benutzungsverbot unter Androhung der Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch.
 
-Falls eine nachträgliche Baubewilligung nicht erteilt werden kann, ordnet die Baubewilligungsbehörde unter Ansetzung einer angemessenen Frist die Wiederherstellung des rechtmässigen Zustandes an.
+<sup>2</sup> Baueinstellungen und Benutzungsverbote sind sofort vollstreckbar.
+
+<sup>3</sup> Falls eine nachträgliche Baubewilligung nicht erteilt werden kann, ordnet die Baubewilligungsbehörde unter Ansetzung einer angemessenen Frist die Wiederherstellung des rechtmässigen Zustandes an.
 
 #### § 138 Beseitigung und Ersatzvornahme <a id="art-138"></a>
 
@@ -1641,14 +1626,12 @@ Falls eine nachträgliche Baubewilligung nicht erteilt werden kann, ordnet die B
 
 #### § 140 Änderung des Verwaltungsverfahrensgesetzes <a id="art-140"></a>
 
-Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^art_140-1] wird wie folgt geändert: ...[^art_140-2]
+Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^art_140-1] wird wie folgt geändert: ...[^art_140-2] 46
 
 [^art_140-1]: GS 29.677, SGS 175
 [^art_140-2]: GS 33.331
 
 #### § 141 Änderung des Gesetzes über die Verfassungs- und Verwaltungsprozessordnung <a id="art-141"></a>
-
-46
 
 Das Gesetz vom 16. Dezember 1993[^art_141-1] über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...[^art_141-2]
 
@@ -1684,14 +1667,14 @@ Das Gesetz vom 2. September 1974[^art_145-1] über den Wasserbau und die Nutzung
 
 #### § 146 Änderung des Umweltschutzgesetzes Basel-Landschaft <a id="art-146"></a>
 
-Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991[^art_146-1] wird wie folgt geändert: ...[^art_146-2]
+Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991[^art_146-1] wird wie folgt geändert: ...[^art_146-2] 47
 
 [^art_146-1]: GS 30.787, SGS 780
 [^art_146-2]: GS 33.335
 
 #### § 147 Änderung des Gesetzes über die Erbschafts- und Schenkungssteuer <a id="art-147"></a>
 
-Das Gesetz vom 7. Januar 1980[^art_147-1] über die Erbschafts- und Schenkungssteuer wird wie folgt geändert: ...[^art_147-2] 47
+Das Gesetz vom 7. Januar 1980[^art_147-1] über die Erbschafts- und Schenkungssteuer wird wie folgt geändert: ...[^art_147-2]
 
 [^art_147-1]: GS 27.476, SGS 334
 [^art_147-2]: GS 33.335
@@ -1732,11 +1715,11 @@ Durch dieses Gesetz werden insbesondere aufgehoben:
 
 a. das Baugesetz vom 15. Juni 1967 ;
 
-<sup>9</sup>
+<sup>11</sup>
 
 b. das Dekret vom 27. Januar 1969[^art_152-1] zum Baugesetz vom 15. Juni 1967;
 
-c. der Landratsbeschluss vom 13. März 1975[^art_152-2] über das Verfahren bei Schaffung neuer Verkaufsflächen;
+c. der Landratsbeschluss vom 13. März 1975[^art_152-2] über das Verfahren bei Schaffung neuer Verkaufsflächen; 48
 
 d. die Verordnung vom 24. Mai 1988[^art_152-3] über das Bauen ausserhalb der Bauzonen.
 
@@ -1746,10 +1729,10 @@ d. die Verordnung vom 24. Mai 1988[^art_152-3] über das Bauen ausserhalb der Ba
 
 #### § 153 Inkrafttreten <a id="art-153"></a>
 
-<sup>13</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes . 48
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes .
 
 <sup>2</sup> GS 29.276, SGS 100
 
-<sup>9</sup> GS 23.607, SGS 400
+<sup>11</sup> GS 23.607, SGS 400
 
-<sup>13</sup> Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.
+<sup>2</sup> Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.

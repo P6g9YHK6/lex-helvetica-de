@@ -4,12 +4,22 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2007-08-01"
+version_date: "2008-05-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
+
+| Erlasstitel | Verwaltungsverfahrensgesetz Basel-Landschaft (VwVG BL) |
+|---|---|
+| SGS-Nr. | 175 |
+| GS-Nr. | 29.677 |
+| Erlass-Datum | 13. Juni 1988 |
+| In Kraft seit | 1. Januar 1989 |
+| Inkrafttreten der letzten Änderung | 1. Mai 2008 |
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft 1
 
 # Verwaltungsverfahrensgesetz Basel-Landschaft (VwVG BL)[^preamble-1]
 
@@ -136,7 +146,7 @@ zu schaffen oder zu erhalten.
 
 <sup>1</sup> Wer eine Verfügung zu treffen oder diese vorzubereiten hat, tritt in den Ausstand, wenn er: 4
 
-in der Sache ein persönliches Interesse hat;
+a. in der Sache ein persönliches Interesse hat;
 
 b.[^art_8-1] mit einer Partei in gerader Linie oder in der Seitenlinie bis zum dritten Grade verwandt oder verschwägert oder durch Ehe, Verlobung, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden ist; die Auflösung einer Ehe, einer Verlobung, einer eingetragenen Partnerschaft oder einer faktischen Lebensgemeinschaft hebt den Ausstandsgrund nicht auf;
 
@@ -234,7 +244,11 @@ Im Falle eines Parteiwechsels hat der Rechtsnachfolger keinen Anspruch auf Wahrn
 
 <sup>1</sup> Verfügungen werden ausdrücklich als solche bezeichnet, begründet und mit einer Rechtsmittelbelehrung versehen.
 
+1 bis Verfügungen, die Private zu Geldleistungen verpflichten, können als Rechnungen bezeichnet werden.[^art_18-1]
+
 <sup>2</sup> Die Behörde kann auf Begründung und Rechtsmittelbelehrung verzichten, wenn die Verfügung den Begehren aller Parteien voll entspricht.
+
+[^art_18-1]: Ergänzung vom 24. Januar 2008 (GS 36.579), in Kraft seit 1. Mai 2008.
 
 ### § 19 Eröffnung <a id="art-19"></a>
 
@@ -250,11 +264,11 @@ Im Falle eines Parteiwechsels hat der Rechtsnachfolger keinen Anspruch auf Wahrn
 
 ### § 20[^art_20-1] Kosten der erstinstanzlichen Verfahren <a id="art-20"></a>
 
-<sup>1</sup> Das erstinstanzliche Verfahren ist unter Vorbehalt abweichender Vorschriften in anderen Erlassen kostenlos.
+<sup>1</sup> Das erstinstanzliche Verfahren ist unter Vorbehalt abweichender Vorschriften in anderen Erlassen kostenlos. 7
 
-<sup>2</sup> Die Verfahrenskosten können einer Partei auferlegt werden: 7
+Die Verfahrenskosten können einer Partei auferlegt werden:
 
-wenn sie ihre gesetzliche Mitwirkungspflicht verletzt hat;
+a. wenn sie ihre gesetzliche Mitwirkungspflicht verletzt hat;
 
 b. wenn sie ein offensichtlich unzulässiges oder offensichtlich unbegründetes Begehren gestellt hat;
 
@@ -298,6 +312,8 @@ h. Beschwerden gegen den Perimeter gemäss § 28 Absatz 2 des Landwirtschaftsges
 
 i. Beschwerden gegen Einsprachen gemäss § 29a Absatz 5 des Landwirtschaftsgesetzes Basel-Landschaft vom 8. Januar 1998[^art_20a-9] (LG BL).
 
+<sup>6</sup> Wenn nichts anderes bestimmt wird, haben mehrere Personen die ihnen gemeinsam auferlegten Verfahrenskosten zu gleichen Teilen und in solidarischer Haftung zu tragen.[^art_20a-10]
+
 [^art_20a-1]: Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 [^art_20a-2]: GS 34.143, SGS 850
 [^art_20a-3]: Berichtigung vom 16. November 2004 (GS 35.313), in Kraft seit 1. Januar 2005.
@@ -307,6 +323,7 @@ i. Beschwerden gegen Einsprachen gemäss § 29a Absatz 5 des Landwirtschaftsgese
 [^art_20a-7]: GS 33.289, SGS 400
 [^art_20a-8]: GS 33.73, SGS 510
 [^art_20a-9]: GS 33.73, SGS 510
+[^art_20a-10]: Ergänzung vom 24. Januar 2008 (GS 36.579), in Kraft seit 1. Mai 2008.
 
 ### § 21 Kostenvorschuss <a id="art-21"></a>
 
@@ -332,11 +349,11 @@ b. andere Parteien, die mit ihrem Anliegen ganz oder teilweise durchdringen.
 
 <sup>4</sup> Parteientschädigungen werden nur für den Beizug einer Anwältin oder eines Anwalts zugesprochen.
 
-<sup>5</sup> Der Anspruch auf Parteientschädigung entfällt, wenn die Partei die Fehlerhaftigkeit der angefochtenen Verfügung durch eine Verletzung ihrer gesetzlichen Mitwirkungspflicht mitverursacht hat oder der Beizug einer Anwältin oder eines Anwalts offensichtlich unbegründet war.
+<sup>5</sup> Der Anspruch auf Parteientschädigung entfällt, wenn die Partei die Fehlerhaftig- 9
 
-<sup>6</sup> Die Parteientschädigung geht zu Lasten des Gemeinwesens, dem die Vorins- 9
+keit der angefochtenen Verfügung durch eine Verletzung ihrer gesetzlichen Mitwirkungspflicht mitverursacht hat oder der Beizug einer Anwältin oder eines Anwalts offensichtlich unbegründet war.
 
-tanz angehört. Sie kann ganz oder teilweise der unterliegenden Gegenpartei auferlegt werden, sofern diese das Verfahren durch eigene Begehren eingeleitet oder darin selbständige Begehren gestellt hat.
+<sup>6</sup> Die Parteientschädigung geht zu Lasten des Gemeinwesens, dem die Vorinstanz angehört. Sie kann ganz oder teilweise der unterliegenden Gegenpartei auferlegt werden, sofern diese das Verfahren durch eigene Begehren eingeleitet oder darin selbständige Begehren gestellt hat.
 
 [^art_22-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
@@ -360,7 +377,7 @@ tanz angehört. Sie kann ganz oder teilweise der unterliegenden Gegenpartei aufe
 
 <sup>5</sup> Aufwandgebühren und Auslagen über 500 Fr. können bis maximal auf diesen Betrag erlassen werden, wenn ein finanzieller Härtefall vorliegt oder wenn diese unter Würdigung der gesamten Umstände als zu hoch erscheinen.[^art_24-1]
 
-<sup>6</sup> Das Gesuch muss innert 60 Tagen seit Erlass der Verfügung, bei Weiterzug innert 30 Tagen seit Rechtskraft der Verfügung gestellt werden.[^art_24-2]
+<sup>6</sup> Das Gesuch muss innert 60 Tagen seit Erlass der Verfügung, bei Weiterzug innert 30 Tagen seit Rechtskraft der Verfügung gestellt werden.[^art_24-2] 10
 
 [^art_24-1]: Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
 [^art_24-2]: Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
@@ -371,9 +388,7 @@ tanz angehört. Sie kann ganz oder teilweise der unterliegenden Gegenpartei aufe
 
 <sup>1</sup> Die Behörde führt das Verfahren auf Erlass einer Verfügung auf Begehren oder von Amtes wegen durch.
 
-<sup>2</sup> Dem Begehren um Erlass einer Verfügung ist zu entsprechen, wenn ein schutz- 10
-
-würdiges Interesse nachgewiesen wird.
+<sup>2</sup> Dem Begehren um Erlass einer Verfügung ist zu entsprechen, wenn ein schutzwürdiges Interesse nachgewiesen wird.
 
 <sup>3</sup> Fehlt ein schutzwürdiges Interesse, so tritt die Behörde auf das Begehren nicht ein.
 
@@ -409,7 +424,7 @@ c.[^art_27-1] Verfügungen der Schulräte des Kantons und der Einwohnergemeinden
 
 ...[^art_27-2] d.
 
-<sup>2</sup> Ist eine Verfügung durch Einsprache anfechtbar, unterliegt erst der Einspracheentscheid der Beschwerde.
+<sup>2</sup> Ist eine Verfügung durch Einsprache anfechtbar, unterliegt erst der Einspracheentscheid der Beschwerde. 11
 
 [^art_27-1]: Fassung vom 6. Juni 2002 (GS 34.666), in Kraft seit 1. August 2003.
 [^art_27-2]: Aufgehoben am 16. Dezember 1993 (GS 31.868), mit Wirkung ab 1. Januar 1995.
@@ -422,7 +437,7 @@ a. die Zuständigkeit,
 
 b. den Ausstand,
 
-c. die Auskunfts- oder Editionspflicht, 11
+c. die Auskunfts- oder Editionspflicht,
 
 d. die Verweigerung der Akteneinsicht,
 
@@ -463,7 +478,7 @@ f. Verfügungen der übrigen Verwaltungsbehörden.
 
 <sup>4</sup> Untere Beschwerdeinstanzen sind die Schulräte des Kantons und der Einwohnergemeinden. Ihre Verfügungen können an den Regierungsrat weitergezogen werden.[^art_29-4]
 
-<sup>5</sup> Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen, die Rekurskommissionen oder Verwaltungsbehörden als besondere Beschwerdeinstanzen oder Gerichte als einzige Beschwerdeinstanz vorsehen.[^art_29-5]
+<sup>5</sup> Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen, die Rekurskommissionen oder Verwaltungsbehörden als besondere Beschwerdeinstanzen oder Gerichte als einzige Beschwerdeinstanz vorsehen.[^art_29-5] 12
 
 [^art_29-1]: Ergänzung vom 19. Juni 2003 (GS 34.1224), in Kraft seit 1. Januar 2004.
 [^art_29-2]: Ergänzung vom 19. Juni 2003 (GS 34.1224), in Kraft seit 1. Januar 2004.
@@ -473,7 +488,7 @@ f. Verfügungen der übrigen Verwaltungsbehörden.
 
 ### § 30[^art_30-1] Sprungbeschwerde an das Kantonsgericht <a id="art-30"></a>
 
-Der Regierungsrat ist befugt, eine Verwaltungsbeschwerde dem Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) zum Entscheid zu überweisen, sofern dieses zuständig ist, und die beschwerdeführende Person nur die vor Kantonsgericht zulässigen Rügen erhebt. 12
+Der Regierungsrat ist befugt, eine Verwaltungsbeschwerde dem Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) zum Entscheid zu überweisen, sofern dieses zuständig ist, und die beschwerdeführende Person nur die vor Kantonsgericht zulässigen Rügen erhebt.
 
 [^art_30-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
@@ -509,7 +524,7 @@ c. Unangemessenheit.
 
 <sup>2</sup> Beschwerdeberechtigte Dritte, die der Behörde nicht bekannt sind, haben die Beschwerde innert 10 Tagen seit Kenntnis der Verfügung oder Entdeckung des durch die Verfügung geregelten Sachverhalts schriftlich bei der Beschwerdeinstanz einzureichen. Nach Ablauf von 6 Monaten seit Eröffnung der Verfügung gegenüber den Parteien kann keine Beschwerde mehr erhoben werden.
 
-<sup>3</sup> Auf Gesuch der beschwerdeführenden Person kann die verfahrensleitende Instanz eine Frist für die nachträgliche Begründung der Beschwerde gewähren.[^art_33-1]
+<sup>3</sup> Auf Gesuch der beschwerdeführenden Person kann die verfahrensleitende Instanz eine Frist für die nachträgliche Begründung der Beschwerde gewähren.[^art_33-1] 13
 
 [^art_33-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
@@ -517,9 +532,7 @@ c. Unangemessenheit.
 
 <sup>1</sup> Der Lauf der Beschwerdefrist und die Beschwerdeeinreichung haben aufschiebende Wirkung. Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen.
 
-<sup>2</sup> Die Beschwerdeinstanz kann die aufschiebende Wirkung aus wichtigen Grün- 13
-
-den ganz oder teilweise entziehen. Als wichtige Gründe gelten insbesondere:
+<sup>2</sup> Die Beschwerdeinstanz kann die aufschiebende Wirkung aus wichtigen Gründen ganz oder teilweise entziehen. Als wichtige Gründe gelten insbesondere:
 
 a. die offensichtliche Unzulässigkeit der Beschwerde;
 
@@ -556,7 +569,7 @@ e. den Erlass von Abschreibungsverfügungen, wenn
 
 <sup>2</sup> Die Beschwerdeinstanz darf keine Mitarbeiterinnen und Mitarbeiter einer Vorinstanz mit der Behandlung der Beschwerde beauftragen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet durch Verordnung die verfahrensleitenden Instanzen.
+<sup>3</sup> Der Regierungsrat bezeichnet durch Verordnung die verfahrensleitenden Instanzen. 14
 
 [^art_35-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
@@ -564,7 +577,7 @@ e. den Erlass von Abschreibungsverfügungen, wenn
 
 <sup>1</sup> Erweist sich die Beschwerde nicht offensichtlich als unzulässig, so wird sie der Vorinstanz sowie allfälligen Gegenparteien zur Vernehmlassung zugestellt.
 
-<sup>2</sup> Zusammen mit ihrer Vernehmlassung reicht die Vorinstanz die Akten ein. 14
+<sup>2</sup> Zusammen mit ihrer Vernehmlassung reicht die Vorinstanz die Akten ein.
 
 ### § 36a[^art_36a-1] Wiedererwägung der Verfügung während des <a id="art-36a"></a>
 
@@ -601,11 +614,11 @@ Die Vorinstanz kann während des Beschwerdeverfahrens die angefochtene Verfügun
 
 <sup>1</sup> Mit der Wiederaufnahme eines abgeschlossenen Verfahrens wird geprüft, ob eine rechtskräftige Verfügung zu ändern oder aufzuheben sei.[^art_39-1]
 
-<sup>2</sup> Das Wiedererwägungsverfahren vor der erstinstanzlich zuständigen Behörde kann auf Begehren einer Partei oder von Amtes wegen, das Revisionsverfahren vor der Beschwerdeinstanz nur auf Begehren einer Partei durchgeführt werden.
+<sup>2</sup> Das Wiedererwägungsverfahren vor der erstinstanzlich zuständigen Behörde 15
 
-<sup>3</sup> Tritt die Behörde auf ein Wiedererwägungs- oder Revisionsbegehren ein und erachtet sie es als begründet, so hebt sie die Verfügung ganz oder teilweise auf 15
+kann auf Begehren einer Partei oder von Amtes wegen, das Revisionsverfahren vor der Beschwerdeinstanz nur auf Begehren einer Partei durchgeführt werden.
 
-und entscheidet neu.
+<sup>3</sup> Tritt die Behörde auf ein Wiedererwägungs- oder Revisionsbegehren ein und erachtet sie es als begründet, so hebt sie die Verfügung ganz oder teilweise auf und entscheidet neu.
 
 [^art_39-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
@@ -639,13 +652,11 @@ d. die Verfügung mit einem schweren und offensichtlichen Rechtsmangel behaftet 
 
 ### § 42 Beschwerde wegen Rechtsverweigerung oder Rechtsverzögerung <a id="art-42"></a>
 
-<sup>1</sup> Wird der Erlass einer Verfügung zu Unrecht verweigert oder verzögert, so kann dagegen Beschwerde geführt werden.
+<sup>1</sup> Wird der Erlass einer Verfügung zu Unrecht verweigert oder verzögert, so kann dagegen Beschwerde geführt werden. 16
 
-<sup>2</sup> Zur Beschwerde ist berechtigt, wer durch die Untätigkeit der Behörde berührt ist und ein schutzwürdiges Interesse am Erlass der Verfügung hat.
+Zur Beschwerde ist berechtigt, wer durch die Untätigkeit der Behörde berührt ist und ein schutzwürdiges Interesse am Erlass der Verfügung hat.
 
-Die Beschwerde wegen Rechtsverweigerung und Rechtsverzögerung ist an keine Frist gebunden; im übrigen sind die Vorschriften über das Beschwerde- 16
-
-verfahren sinngemäss anwendbar.
+<sup>3</sup> Die Beschwerde wegen Rechtsverweigerung und Rechtsverzögerung ist an keine Frist gebunden; im übrigen sind die Vorschriften über das Beschwerdeverfahren sinngemäss anwendbar.
 
 ### § 43 Aufsichtsrechtliche Anzeige <a id="art-43"></a>
 
@@ -675,16 +686,14 @@ verfahren sinngemäss anwendbar.
 
 <sup>2</sup> Verfügungen, die Private zur Geldzahlung oder Sicherheitsleistung verpflichten, werden bei Verzug der pflichtigen Person nach den Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_46-2] (SchKG) vollzogen; sie sind gerichtlichen Urteilen im Sinne von Artikel 80 SchKG gleichgestellt.
 
-<sup>3</sup> In allen anderen Fällen lässt die Behörde bei Verzug der pflichtigen Person den durch die Verfügung angeordneten Zustand auf Kosten der pflichtigen Person durch die Justiz-, Polizei- und Militärdirektion herstellen.
+<sup>3</sup> In allen anderen Fällen lässt die Behörde bei Verzug der pflichtigen Person den durch die Verfügung angeordneten Zustand auf Kosten der pflichtigen Person durch die Justiz-, Polizei- und Militärdirektion herstellen. 17
 
 [^art_46-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 [^art_46-2]: SR 281.1
 
 ### § 46a[^art_46a-1] Verjährung öffentlich-rechtlicher Geldforderungen des Kantons <a id="art-46a"></a>
 
-17
-
-Öffentlich-rechtliche Geldforderungen des Kantons können spätestens 5 Jahre, bei Stillstand oder Unterbrechung der Verjährung spätestens 15 Jahre nach Erfüllung des Forderungstatbestands festgesetzt werden.
+<sup>1</sup> Öffentlich-rechtliche Geldforderungen des Kantons können spätestens 5 Jahre, bei Stillstand oder Unterbrechung der Verjährung spätestens 15 Jahre nach Erfüllung des Forderungstatbestands festgesetzt werden.
 
 <sup>2</sup> Öffentlich-rechtliche Geldforderungen des Kantons verjähren 5 Jahre, nachdem sie rechtskräftig festgesetzt worden sind, bei Stillstand oder Unterbrechung der Verjährung, jedoch spätestens 10 Jahre nach Ablauf des Jahres, in dem sie rechtskräftig festgesetzt worden sind.
 
@@ -720,16 +729,14 @@ Für die bei Inkrafttreten dieser Gesetzesänderung vom 10. Juni 2004 hängigen 
 
 ### § 48 Änderung des Gemeindegesetzes <a id="art-48"></a>
 
-Das Gesetz vom 28. Mai 1970[^art_48-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_48-2]
+Das Gesetz vom 28. Mai 1970[^art_48-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_48-2] 18
 
 [^art_48-1]: GS 24.293, SGS 180
 [^art_48-2]: GS 29.690
 
 ### § 49 Änderung des Steuer- und Finanzgesetzes <a id="art-49"></a>
 
-Das Gesetz vom 7. Februar 1974[^art_49-1] über die Staats- und Gemeindesteuern und 18
-
-den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_49-2]
+Das Gesetz vom 7. Februar 1974[^art_49-1] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_49-2]
 
 [^art_49-1]: GS 25.427, SGS 331
 [^art_49-2]: GS 29.694
@@ -741,9 +748,9 @@ Das Gesetz vom 12. Januar 1981[^art_50-1] über die Versicherung von Gebäuden, 
 [^art_50-1]: GS 27.690, SGS 350
 [^art_50-2]: GS 29.694
 
-## ...[^4-1]
+## ...[^5-1]
 
-[^4-1]: Aufgehoben am 8. Januar 1998 (GS 33.331), mit Wirkung ab 1. Januar 1999.
+[^5-1]: Aufgehoben am 8. Januar 1998 (GS 33.331), mit Wirkung ab 1. Januar 1999.
 
 ### § 51 <a id="art-51"></a>
 
@@ -770,13 +777,13 @@ Das kantonale Einführungsgesetz vom 9. Oktober 1952[^art_54-1] zum Bundesgesetz
 
 ### § 55 Änderung des Jagdgesetzes <a id="art-55"></a>
 
-<sup>11</sup> Das Jagdgesetz vom 14. September 1967 wird wie folgt geändert: ...[^art_55-1]
+<sup>12</sup> Das Jagdgesetz vom 14. September 1967 wird wie folgt geändert: ...[^art_55-1]
 
 [^art_55-1]: GS 29.696
 
 ### § 56 Änderung des Fischereigesetzes <a id="art-56"></a>
 
-<sup>13</sup> Das Fischereigesetz vom 24. Juni 1981 wird wie folgt geändert: ...[^art_56-1] 19
+<sup>14</sup> Das Fischereigesetz vom 24. Juni 1981 wird wie folgt geändert: ...[^art_56-1] 19
 
 [^art_56-1]: GS 29.696
 
@@ -921,9 +928,9 @@ Der Regierungsrat beschliesst das Inkrafttreten[^art_75-1] dieses Gesetzes.
 
 <sup>1</sup> SGS 170
 
-<sup>11</sup> GS 23.527, SGS 520
+<sup>12</sup> GS 23.527, SGS 520
 
-<sup>13</sup> GS 27.753, SGS 530
+<sup>14</sup> GS 27.753, SGS 530
 
 <sup>2</sup> GS 22.627, SGS 844
 
