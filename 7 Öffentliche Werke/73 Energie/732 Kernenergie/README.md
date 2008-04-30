@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [732.1](732.1%20Kernenergiegesetz%20%28KEG%29.md) | Kernenergiegesetz vom 21. März 2003 (KEG) | KEG | 2005-01-01 | 2008-01-01 ([AS 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
 | [732.11](732.11%20Kernenergieverordnung%20%28KEV%29.md) | Kernenergieverordnung vom 10. Dezember 2004 (KEV) | KEV | 2005-02-01 | 2007-05-01 ([AS 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
+| [732.112.1](732.112.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Gef%C3%A4hrdungsannahmen%20und%20Sicherungsmassnahmen%20f%C3%BCr%20Kernanlagen%E2%80%A6.md) | Verordnung des UVEK vom 16. April 2008 über die Gefährdungsannahmen und Sicherungsmassnahmen für Kernanlagen und Kernmaterialien |  | 2008-05-01 | 2008-05-01 ([AS 2008 1813](https://fedlex.data.admin.ch/eli/oc/2008/268)) |
 | [732.12](732.12%20Safeguardsverordnung%20%282004%29.md) | Safeguardsverordnung vom 18. August 2004 |  | 2005-02-01 | 2007-05-01 ([AS 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [732.13](732.13%20Verordnung%20%C3%BCber%20sicherheitstechnisch%20klassierte%20Beh%C3%A4lter%20und%20Rohrleitungen%20in%20Kernanlagen%20%28VBRK%29.md) | Verordnung vom 9. Juni 2006 über sicherheitstechnisch klassierte Behälter und Rohrleitungen in Kernanlagen (VBRK) | VBRK | 2006-07-01 | 2006-07-01 ([AS 2006 2437](https://fedlex.data.admin.ch/eli/oc/2006/376)) |
 | [732.143.1](732.143.1%20Verordnung%20%C3%BCber%20die%20Anforderungen%20an%20das%20Personal%20von%20Kernanlagen%20%28VAPK%29.md) | Verordnung vom 9. Juni 2006 über die Anforderungen an das Personal von Kernanlagen (VAPK) | VAPK | 2006-07-01 | 2006-07-01 ([AS 2006 2451](https://fedlex.data.admin.ch/eli/oc/2006/377)) |
