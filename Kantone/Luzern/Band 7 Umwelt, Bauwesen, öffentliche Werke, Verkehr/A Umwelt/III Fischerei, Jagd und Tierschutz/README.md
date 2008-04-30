@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Bereiche
 
@@ -24,7 +24,6 @@
 | [177](177%20Gesetz%20%C3%BCber%20die%20Korporationsgemeinden.md) | Gesetz über die Korporationsgemeinden |  | 2005-01-01 | 2005-01-01 |
 | [207](207%20Verordnung%20%C3%BCber%20die%20f%C3%BCrsorgerische%20Freiheitsentziehung%20%28VoFFE%29.md) | Verordnung über die fürsorgerische Freiheitsentziehung | VoFFE | 2004-01-01 | 2005-01-01 |
 | [209](209%20Gesetz%20%C3%BCber%20die%20Betreuung%20Erwachsener%20%28BetrG%29.md) | Gesetz über die Betreuung Erwachsener | BetrG | 2002-01-01 | 2008-01-01 |
-| [374](374%20Verordnung%20%C3%BCber%20die%20Bestellung%20und%20die%20T%C3%A4tigkeit%20der%20Vertrauens%C3%A4rzte%20im%20Zivilschutz.md) | Verordnung über die Bestellung und die Tätigkeit der Vertrauensärzte im Zivilschutz |  | 1994-01-01 | 2007-07-01 |
 | [39](39%20Informatikverordnung%20--%2026a%20%282003%29.md) | Informatikverordnung --> 26a |  | 2003-01-01 | 2008-01-01 |
 | [746](746%20Kaminfegertarif.md) | Kaminfegertarif |  | 1996-03-01 | 2007-01-01 |
 | [170b](170b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Mauensee%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Mauensee mit ihrer Einwohnergemeinde |  | 1989-11-28 | 1989-11-28 |
