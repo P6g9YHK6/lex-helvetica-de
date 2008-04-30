@@ -12,7 +12,7 @@
 | [145.12](145.12%20Dienstordnung%20des%20Generalsekretariats%20der%20Sicherheitsdirektion.md) | Dienstordnung des Generalsekretariats der Sicherheitsdirektion |  | 2003-09-01 | 2008-01-01 |
 | [145.14](145.14%20Verordnung%20%C3%BCber%20Organisation%20und%20Aus%C3%BCbung%20der%20Schutzaufsicht.md) | Verordnung über Organisation und Ausübung der Schutzaufsicht |  | 1988-07-01 | 1988-07-01 |
 | [145.15](145.15%20Dienstordnung%20des%20Rechtsdienstes%20des%20Regierungsrates.md) | Dienstordnung des Rechtsdienstes des Regierungsrates |  | 2003-10-01 | 2003-10-01 |
-| [145.35](145.35%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Polizei%20Basel-Landschaft.md) | Verordnung über die Gebühren der Polizei Basel-Landschaft |  | 2005-03-01 | 2005-03-01 |
+| [145.35](145.35%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Polizei%20Basel-Landschaft.md) | Verordnung über die Gebühren der Polizei Basel-Landschaft |  | 2005-03-01 | 2008-05-01 |
 | [145.36](145.36%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20besonderen%20Abgaben%20der%20Motorfahrzeugkontrolle.md) | Verordnung über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle |  | 2006-04-01 | 2007-01-01 |
 | [145.37](145.37%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2001-01-01 | 2006-11-09 |
 | [145.38](145.38%20Verordnung%20%C3%BCber%20die%20Zuteilung%20von%20Kontrollschildern.md) | Verordnung über die Zuteilung von Kontrollschildern |  | 2005-01-01 | 2007-01-01 |
