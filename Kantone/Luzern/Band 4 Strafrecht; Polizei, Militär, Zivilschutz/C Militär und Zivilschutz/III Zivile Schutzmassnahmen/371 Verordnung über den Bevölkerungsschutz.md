@@ -1,0 +1,155 @@
+---
+canton: "LU"
+nr: "371"
+title: "Verordnung über den Bevölkerungsschutz"
+link: "https://srl.lu.ch/app/de/texts_of_law/371"
+version_date: "2008-05-01"
+type: "Verordnung"
+adopted: "2008-04-08"
+in_force_since: "2008-05-01"
+source_format: "pdf"
+---
+
+# Nr. 371 Verordnung über den Bevölkerungsschutz 
+
+## vom 8. April 2008* (Stand 1. Mai 2008)
+
+Der Regierungsrat des Kantons Luzern,
+
+gestützt auf die §§ 3, 5 Absätze 1 und 3, 6, 8 Absatz 1, 10 und 13 des Gesetzes über den Bevölkerungsschutz vom 19. Juni 2007[^vom_8_april_2008_stand_1_mai_2008-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+
+beschliesst:
+
+[^vom_8_april_2008_stand_1_mai_2008-1]: SRL Nr. 370. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+## I. Zuständigkeiten
+
+### § 1 <a id="art-1"></a>
+
+Justiz- und Sicherheitsdepartement Das Justiz- und Sicherheitsdepartement vollzieht alle Aufgaben im Zusammenhang mit dem Gesetz und der Verordnung über den Bevölkerungsschutz, wenn nichts anderes vorgesehen ist.
+
+### § 2 <a id="art-2"></a>
+
+2
+
+<sup>3</sup> Die fachliche Führungsinstanz gemäss Absatz 1 und der kantonale Führungsstab vereinbaren, zu welchem Zeitpunkt die Zuständigkeit auf den kantonalen Führungsstab übergeht. Kommt keine Einigung zustande, entscheidet der Regierungsrat.
+
+### .
+
+#### § 3 <a id="art-3"></a>
+
+Leistungsaufträge
+
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement regelt in einem Leistungsauftrag Aufgaben, Ausbildung, Entschädigung und Organisation der Notfallseelsorge.
+
+<sup>2</sup> Aufgabe, Ausbildung, Entschädigung und Organisation der Notfallärzte richten sich nach § 32 des Gesundheitsgesetzes vom 13. September 2005[^art_3-1]
+
+<sup>3</sup> Das Gesundheits- und Sozialdepartement und das Justiz- und Sicherheitsdepartement können mit weiteren Organisationen Leistungsverträge abschliessen.
+
+[^art_3-1]: SRL Nr. 800
+
+## II. Kantonaler Führungsstab
+
+### § 4 <a id="art-4"></a>
+
+Kantonaler Führungsstab und Stabschef oder Stabschefin
+
+<sup>1</sup> Der kantonale Führungsstab (KFS) besteht aus einem Kernstab und weiteren Fachpersonen.
+
+<sup>2</sup> Der Stabschef oder die Stabschefin und deren Stellvertretung führen den kantonalen Führungsstab und sind verantwortlich für dessen Organisation und Ausbildung.
+
+<sup>3</sup> Sie werden von einem Sekretariat unterstützt.
+
+### § 5 <a id="art-5"></a>
+
+Kernstab Im Kernstab sind mindestens folgende Fachbereiche vertreten: a. Polizei, b. Feuerwehr, c. koordinierter Sanitätsdienst, d. Zivilschutz, e. Naturgefahren, f. Information, g. Vertretung des Justiz- und Sicherheitsdepartementes, h. kantonaler Territorialverbindungsstab.
+
+### 3
+
+#### § 6 <a id="art-6"></a>
+
+<sup>2</sup> Das Justiz- und Sicherheitsdepartement bestimmt die Fachbereiche und die dafür verantwortlichen Fachpersonen im Einvernehmen mit den zuständigen Departementen.
+
+<sup>3</sup> Der Stabschef oder die Stabschefin kann Fachpersonen ausserhalb der kantonalen Verwaltung zur Mitarbeit anfragen.
+
+<sup>4</sup> Die Fachpersonen haben die Erreichbarkeit ihres Fachbereiches im Ereignisfall sicherzustellen.
+
+<sup>5</sup> Sie sind verantwortlich für ihre fachliche Aus- und Weiterbildung.
+
+<sup>6</sup> Als Fachpersonen werden auch die Katastropheneinsatzleiterinnen und -leiter der Gebäudeversicherung, der Polizei und des Zivilschutzes eingesetzt. Diese werden von der Gebäudeversicherung des Kantons Luzern in Absprache mit dem Stabschef oder der Stabschefin ausgebildet.
+
+### . Bei
+
+#### § 7 <a id="art-7"></a>
+
+Einsatz und Verantwortung
+
+<sup>1</sup> Der kantonale Führungsstab wird tätig, sobald der Stabschef oder die Stabschefin dies für notwendig erachtet. Er informiert darüber den Regierungsrat.
+
+<sup>2</sup> Der kantonale Führungsstab kann auch durch den Regierungsrat oder das Justiz- und Sicherheitsdepartement aufgeboten werden.
+
+<sup>3</sup> Der kantonale Führungsstab schlägt dem Regierungsrat die notwendigen Massnahmen vor. Dieser entscheidet gemäss dem Organisationsgesetz vom 13. März 1995[^art_7-1] Gefahr im Verzug können der Stabschef oder die Stabschefin oder deren Stellvertretung Massnahmen anordnen, wobei sie über eine Finanzkompetenz von maximal 200000 Franken verfügen. Danach ist unverzüglich der Regierungsrat zu informieren.
+
+<sup>4</sup> Für Drittpersonen, die zur Unterstützung aufgeboten werden oder die sich zur Verfügung stellen, schliesst der Kanton eine Personenversicherung ab.
+
+[^art_7-1]: SRL Nr. 20
+
+## III. Gemeindeführungsstäbe
+
+### § 8 <a id="art-8"></a>
+
+4
+
+<sup>4</sup> Der Stabschef oder die Stabschefin des kantonalen Führungsstabes ist für die Ausbildung der Chefinnen und Chefs Bevölkerungsschutz der Gemeinden verantwortlich.
+
+### § 9 <a id="art-9"></a>
+
+Gemeindeführungsstab
+
+<sup>1</sup> Bei plötzlichen Katastrophen und Notlagen (sog. Blaulichtereignissen) wird der Gemeindeführungsstab (GFS) in der Regel von einem Katastropheneinsatzleiter oder einer Katastropheneinsatzleiterin geführt und beraten.
+
+<sup>2</sup> Bei schleichend sich entwickelnden Katastrophen und Notlagen (z.B. Seuchen, Wasserknappheit) wird der Gemeindeführungsstab je nach Bedarf aufgebaut. Die Gemeinde bestimmt, ob und wann sie einen Katastropheneinsatzleiter oder eine Katastropheneinsatzleiterin benötigt.
+
+<sup>3</sup> Im Gemeindeführungsstab sind alle notwendigen Fachpersonen vertreten.
+
+<sup>4</sup> Die Arbeit des Gemeindeführungsstabes wird nach den Vorgaben des kantonalen Führungsstabes organisiert. Diese betreffen namentlich Organisation, Abläufe, Einrichtungen, Verbindungen und Aufgebot.
+
+<sup>5</sup> Das Justiz- und Sicherheitsdepartement bewilligt auf Gesuch hin von den Vorgaben nach Absatz 1 bis 4 abweichende Führungsorganisationen.
+
+### 5
+
+#### § 10 <a id="art-10"></a>
+
+Kompetenzen
+
+<sup>1</sup> Sofern die Gemeinde die Kompetenzen des Gemeindeführungsstabes nicht in einem Reglement geregelt hat, gilt die folgende Kompetenzordnung: a. Der Gemeinderat ordnet die notwendigen Massnahmen an, b. wenn der Gemeinderat nicht erreichbar ist, ordnen dessen erreichbare Mitglieder die notwendigen Massnahmen an, c. sofern kein Gemeinderatsmitglied erreichbar ist, werden die Massnahmen vom Chef oder von der Chefin Bevölkerungsschutz und bei deren Verhinderung durch den Einsatzleiter oder die Einsatzleiterin angeordnet.
+
+<sup>2</sup> Die Gemeinde kann zur Bewältigung von Notfällen und Katastrophen weitere kommunale Organisationen zuziehen. Sie kann deren Einbezug mit Leistungsaufträgen regeln.
+
+<sup>3</sup> Das Justiz- und Sicherheitsdepartement, der Stabschef oder die Stabschefin des kantonalen Führungsstabes und deren Stellvertretung, der Gemeinderat, der Chef oder die Chefin Bevölkerungsschutz sowie der Einsatzleiter oder die Einsatzleiterin der Feuerwehr und der Polizei können den Gemeindeführungsstab aufbieten.
+
+## IV. Partnerorganisationen und Alarmierung
+
+### § 11 <a id="art-11"></a>
+
+Übertragung von Aufgaben an Partnerorganisationen
+
+<sup>1</sup> Die Polizei bildet bei Bedarf Personen aus der Feuerwehr und dem Zivilschutz in der Verkehrsleitung, Absperrung oder Überwachung und Personen der Feuerwehr für Suchaktionen aus und setzt sie ein.
+
+<sup>2</sup> Der koordinierte Sanitätsdienst bildet Personen aus der Feuerwehr als Transporthelferinnen und -helfer für den Blauen Pool aus.
+
+### § 12 <a id="art-12"></a>
+
+Alarmierung der Bevölkerung
+
+<sup>1</sup> Die Polizei ist zuständig für die Auslösung der stationären Sirenen über die Sirenenfernsteuerung.
+
+<sup>2</sup> Die Feuerwehr betreibt die nicht ferngesteuerten Sirenen und stellt die Auslösung der ferngesteuerten und der nicht ferngesteuerten Sirenen sicher.
+
+<sup>3</sup> Der Zivilschutz plant und koordiniert die Alarmierung. Er überprüft die Einsatzbereitschaft der Alarmierungsmittel und führt unter Mithilfe der Partnerorganisationen den jährlichen Test des Bundes durch.
+
+<sup>4</sup> Verhaltensanweisungen an die Bevölkerung werden vom kantonalen Führungsstab oder von der Gemeinde in der Regel nach Rücksprache mit der Polizei oder dem kantonalen Führungsstab erlassen.
+
+## V. Schlussbestimmung
+
+### § 13 <a id="art-13"></a>
