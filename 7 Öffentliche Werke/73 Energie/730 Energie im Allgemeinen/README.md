@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [730.0](730.0%20Energiegesetz%20%28EnG%29%20%281998%29.md) | Energiegesetz vom 26. Juni 1998 (EnG) | EnG | 1999-01-01 | 2008-04-01 ([AS 2008 775](https://fedlex.data.admin.ch/eli/oc/2008/191)) |
+| [730.0](730.0%20Energiegesetz%20%28EnG%29%20%281998%29.md) | Energiegesetz vom 26. Juni 1998 (EnG) | EnG | 1999-01-01 | 2008-05-01 ([AS 2008 775](https://fedlex.data.admin.ch/eli/oc/2008/191)) |
 | [730.01](730.01%20Energieverordnung%20%28EnV%29%20%281998%29.md) | Energieverordnung vom 7. Dezember 1998 (EnV) | EnV | 1999-01-01 | 2008-04-01 |
 | [730.010.1](730.010.1%20Verordnung%20des%20UVEK%20%C3%BCber%20den%20Nachweis%20der%20Produktionsart%E2%80%A6%20%28Herkunftsnachweis-Verordnung%2C%20HKNV%29%20%282006%29.md) | Verordnung des UVEK vom 24. November 2006 über den Nachweis der Produktionsart und der Herkunft von Elektrizität (Herkunftsnachweis-Verordnung, HKNV) | HKNV | 2006-12-20 | 2008-04-01 ([AS 2008 1221](https://fedlex.data.admin.ch/eli/oc/2008/225)) |
 | [730.011.1](730.011.1%20Verordnung%20des%20UVEK%20%C3%BCber%20Angaben%20auf%20der%20Energieetikette%20von%20neuen%20Personenwagen%20%28VEE-PW%29%20%282004%29.md) | Verordnung des UVEK vom 8. September 2004 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW) | VEE-PW | 2004-10-01 | 2006-07-01 ([AS 2006 2435](https://fedlex.data.admin.ch/eli/oc/2006/375)) |
