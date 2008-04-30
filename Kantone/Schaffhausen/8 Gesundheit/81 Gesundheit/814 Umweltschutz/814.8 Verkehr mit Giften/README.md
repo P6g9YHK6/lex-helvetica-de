@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.801](814.801%20Verordnung%20zu%20den%20eidgen%C3%B6ssischen%20Erlassen%20%C3%BCber%20Gifte%2C%20Bodenschutz%E2%80%A6%20%28Chemikalienverordnung%29.md) | Verordnung zu den eidgenössischen Erlassen über Gifte, Bodenschutz, umweltgefährdende Stoffe und Sonderabfälle | Chemikalienverordnung | 2006-02-01 | 2006-02-01 |
+| [814.801](814.801%20Kantonale%20Chemikalienverordnung.md) | Kantonale Chemikalienverordnung | Chemikalienverordnung | 2006-02-01 | 2008-05-01 |
