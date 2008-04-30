@@ -3,30 +3,31 @@ canton: "BL"
 nr: "421"
 title: "Rheinhafengesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/421"
-version_date: "2007-01-01"
+version_date: "2008-05-01"
 type: "Gesetz"
 adopted: "1992-03-30"
 in_force_since: "2003-01-07"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
 # Rheinhafengesetz
 
-Vom 30. März 1992[^preamble-1]
+Vom 30.03.1992 (Stand 01.05.2008)
 
-GS 31.323
+Der Landrat des Kantons Basel-Landschaft,
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 127a der Verfassung
+gestützt auf § 127a der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
-<sup>2</sup> des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
+beschliesst:[^preamble-2]
 
-[^preamble-1]: In der Volksabstimmung vom 6. Dezember 1992 angenommen.
+[^preamble-1]: SGS [100](https://bl.clex.ch/data/100/de), GS 29.276
+[^preamble-2]: In der Volksabstimmung vom 6. Dezember 1992 angenommen.
 
-## A. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
 ### § 1 Zweck <a id="art-1"></a>
 
-Dieses Gesetz bezweckt, die Rheinhäfen des Kantons Basel-Landschaft in Birsfelden und Muttenz im Rahmen der Entwicklung der Rheinhäfen beider Basel einer optimalen Nutzung zuzuführen.
+<sup>1</sup> Dieses Gesetz bezweckt, die Rheinhäfen des Kantons Basel-Landschaft in Birsfelden und Muttenz im Rahmen der Entwicklung der Rheinhäfen beider Basel einer optimalen Nutzung zuzuführen.
 
 ### § 2 Grundsätze <a id="art-2"></a>
 
@@ -38,15 +39,13 @@ Dieses Gesetz bezweckt, die Rheinhäfen des Kantons Basel-Landschaft in Birsfeld
 
 ### § 3 Geltungsbereich <a id="art-3"></a>
 
-Die Bestimmungen dieses Gesetzes gelten für das Gebiet, welches durch die §§ 4 und 5 dieses Gesetzes als Hafengebiet bezeichnet wird. Vorbehalten bleiben die Bestimmungen der §§ 14, 26, 27 und 29.
+<sup>1</sup> Die Bestimmungen dieses Gesetzes gelten für das Gebiet, welches durch die §§ 4 und 5 dieses Gesetzes als Hafengebiet bezeichnet wird. Vorbehalten bleiben die Bestimmungen der §§ 14, 26, 27 und 29.
 
-## B. Das Hafengebiet
+## 2 Das Hafengebiet
 
-## I. Abgrenzung des Hafengebietes
+### 2.1 Abgrenzung des Hafengebietes
 
-2
-
-### § 4 Landseite <a id="art-4"></a>
+#### § 4 Landseite <a id="art-4"></a>
 
 <sup>1</sup> Die Landseite des Hafengebietes umfasst die Rheinhäfen Birsfelden und Muttenz.
 
@@ -54,52 +53,39 @@ Die Bestimmungen dieses Gesetzes gelten für das Gebiet, welches durch die §§ 
 
 <sup>3</sup> Der Rheinhafen Muttenz umfasst die Stammparzellen 2929, 2930 bis und mit bestehendem Auhafentor, 2935, 2937 und 4602.
 
-<sup>4</sup> Massgebend für die genaue Gebietsausscheidung der Landseite ist der Situationsplan aus den Grundbüchern der Gemeinden Birsfelden und Muttenz im Massstab 1 : 13 500 vom 11.6.1991 im Anhang.
+<sup>4</sup> Massgebend für die genaue Gebietsausscheidung der Landseite ist der Situationsplan aus den Grundbüchern der Gemeinden Birsfelden und Muttenz im Massstab 1:13 500 vom 11.6.1991 im Anhang.
 
-### § 5 Wasserseite <a id="art-5"></a>
+#### § 5 Wasserseite <a id="art-5"></a>
 
 <sup>1</sup> Die Wasserseite des Hafengebietes erstreckt sich linksrheinisch von Rheinkilometer (R-km) 159.15 bis R-km 162.89 und ist wie folgt gegliedert:
 
-a. Von R-km 159.15 bis R-km 159.40 in einer Breite von 40 m ab Ufer in Schiffsliegeplätze zur besonderen Verfügung;
-
-b. von R-km 159.15 bis R-km 159.35 in einer Breite von 40 m ab Ufer bis 60 m ab Ufer in den Schiffsbelüftungsplatz;
-
-c. von R-km 159.40 bis R-km 160.83 in die Umschlagsplätze Auhafen, in einer Breite von 50 m ab Ufer;
-
-d. von R-km 160.83 bis R-km 161.33 in die ordentlichen Schiffsliegeplätze, in einer Breite von 50 m ab Ufer;
-
-e. von R-km 161.33 bis R-km 162.89 in die Umschlagsplätze des Birsfelderhafens, und zwar von R-km 161.33 bis R-km 162.80 in einer Breite von 50 m ab Ufer und von R-km 162.80 bis 162.89 in einer Breite von 12 m ab Ufer.
+- a. Von R-km 159.15 bis R-km 159.40 in einer Breite von 40 m ab Ufer in Schiffsliegeplätze zur besonderen Verfügung;
+- b. von R-km 159.15 bis R-km 159.35 in einer Breite von 40 m ab Ufer bis 60 m ab Ufer in den Schiffsbelüftungsplatz;
+- c. von R-km 159.40 bis R-km 160.83 in die Umschlagsplätze Auhafen, in einer Breite von 50 m ab Ufer;
+- d. von R-km 160.83 bis R-km 161.33 in die ordentlichen Schiffsliegeplätze, in einer Breite von 50 m ab Ufer;
+- e. von R-km 161.33 bis R-km 162.89 in die Umschlagsplätze des Birsfelderhafens, und zwar von R-km 161.33 bis R-km 162.80 in einer Breite von 50 m ab Ufer und von R-km 162.80 bis 162.89 in einer Breite von 12 m ab Ufer.
 
 <sup>2</sup> Bei den Umschlagsinseln verläuft diese Grenzlinie von 10 m bergwärts der Umschlagsinsel bis 10 m talwärts der Umschlagsinsel in einer Breite von 12 m ausserhalb des wasserseitig äussersten Punktes der Umschlagsinsel. Als berg- und talwärtige Endpunkte der Umschlagsinsel zählen die obersten und untersten Punkte der Hilfsanlagen (z.B. Dalben) einer jeden Insel.
 
-## II. Nutzung des Hafengebietes
+### 2.2 Nutzung des Hafengebietes
 
-### § 6 Spezialzone Hafengebiet <a id="art-6"></a>
+#### § 6 Spezialzone Hafengebiet <a id="art-6"></a>
 
-3
-
-Das Hafengebiet bildet eine Spezialzone.
+<sup>1</sup> Das Hafengebiet bildet eine Spezialzone.
 
 <sup>2</sup> In dieser Zone sind Bauten, Anlagen und Installationen zulässig, die der industriellen und gewerblichen Nutzung, der gewerblichen Schiffahrt, dem Güterumschlag sowie Handels- und Dienstleistungsunternehmen dienen. Gestattet sind ferner Wohnungen für Betriebsinhaber, Betriebsinhaberinnen, standortgebundenes Personal und deren Familien.
 
 <sup>3</sup> Provisorische Unterkünfte können ausnahmsweise zugelassen werden.
 
-## Kantonaler Nutzungsplan[^kantonaler_nutzungsplan1-1]
+#### § 7 Kantonaler Nutzungsplan <a id="art-7"></a>
 
-[^kantonaler_nutzungsplan1-1]: Fassung vom 8. Januar 1998 (GS 33.338), in Kraft seit 1. Januar 1999.
+<sup>1</sup> Der Landrat scheidet das vom Gesetz festgelegte Hafengebiet mit den bestehenden öffentlichen Erschliessungsstrassen und den Hafenbahnanlagen in einem kantonalen Nutzungsplan aus.
 
-### § 7 <a id="art-7"></a>
-
-<sup>1</sup> Der Landrat scheidet das vom Gesetz festgelegte Hafengebiet mit den bestehenden öffentlichen Erschliessungsstrassen und den Hafenbahnanlagen in einem kantonalen Nutzungsplan aus.[^art_7-1]
-
-<sup>2</sup> Der kantonale Nutzungsplan berücksichtigt die Belange des Naturschutzes.[^art_7-2]
+<sup>2</sup> Der kantonale Nutzungsplan berücksichtigt die Belange des Naturschutzes.
 
 <sup>3</sup> Bei Änderungen und Ergänzungen der öffentlichen Erschliessungsstrassen und der Hafenbahnanlagen sind die Interessen der Rheinhäfen und der Standortgemeinden zu berücksichtigen.
 
-[^art_7-1]: Fassung vom 8. Januar 1998 (GS 33.338), in Kraft seit 1. Januar 1999.
-[^art_7-2]: Fassung vom 8. Januar 1998 (GS 33.338), in Kraft seit 1. Januar 1999.
-
-### § 8 Erschliessungsnetzpläne <a id="art-8"></a>
+#### § 8 Erschliessungsnetzpläne <a id="art-8"></a>
 
 <sup>1</sup> Die Standortgemeinden beschliessen die Erschliessungsnetzpläne für Trinkwasser und Abwasser, soweit sie Eigentümerinnen der betreffenden Netze sind.
 
@@ -107,7 +93,7 @@ Das Hafengebiet bildet eine Spezialzone.
 
 <sup>3</sup> Die Erschliessungsnetzpläne für Trinkwasser und Abwasser bedürfen der Genehmigung der zuständigen Direktion.
 
-### § 9 Erstellung der Erschliessungsanlagen <a id="art-9"></a>
+#### § 9 Erstellung der Erschliessungsanlagen <a id="art-9"></a>
 
 <sup>1</sup> Die Anlagen der öffentlichen Erschliessung für Strassen, Wasser, Abwasser und dergleichen werden von den Eigentümern und Eigentümerinnen der bestehenden Netze nach den genehmigten Projekten gebaut.
 
@@ -115,64 +101,56 @@ Das Hafengebiet bildet eine Spezialzone.
 
 <sup>3</sup> Der Kanton kann an die Erstellung der Erschliessungsanlagen Investitionsbeiträge gewähren. Die Höhe allfälliger Beiträge ist im Verhältnis des Interesses des Kantons zu den Interessen der Pflichtigen zu bemessen.
 
-### § 10 Betrieb und Unterhalt der Erschliessungsanlagen <a id="art-10"></a>
+#### § 10 Betrieb und Unterhalt der Erschliessungsanlagen <a id="art-10"></a>
 
-4
+<sup>1</sup> Betrieb und Unterhalt der Erschliessungsanlagen im Hafengebiet sind Aufgabe der jeweiligen Anlageeigentümer und Anlageeigentümerinnen.
 
-Betrieb und Unterhalt der Erschliessungsanlagen im Hafengebiet sind Aufgabe der jeweiligen Anlageeigentümer und Anlageeigentümerinnen.
+#### § 11 Gebühren <a id="art-11"></a>
 
-### § 11 Gebühren <a id="art-11"></a>
+<sup>1</sup> Der Kanton erhebt Gebühren für die Deckung der Kosten von Betrieb und Unterhalt seiner Erschliessungsanlagen in Berücksichtigung des Verursacherprinzips.
 
-Der Kanton erhebt Gebühren für die Deckung der Kosten von Betrieb und Unterhalt seiner Erschliessungsanlagen in Berücksichtigung des Verursacherprinzips.
+#### § 12 Erschliessungsbeiträge und Anschlussgebühren <a id="art-12"></a>
 
-### § 12 Erschliessungs- und Anschlussbeiträge[^art_12-1] <a id="art-12"></a>
+<sup>1</sup> Der Kanton ist befugt, von Grundeigentümern, Grundeigentümerinnen, Baurechtsnehmern und Baurechtsnehmerinnen Erschliessungsbeiträge und Anschlussgebühren für die Erstellung und die Erneuerung seiner Erschliessungsanlagen zu erheben. Für diese Abgaben besteht ohne Eintragung in das Grundbuch ein gesetzliches Grundpfandrecht gemäss § 94 des Gesetzes vom 19. Juni 1950[^art_12-1] über die Enteignung.
 
-<sup>1</sup> Der Kanton ist befugt, von Grundeigentümern, Grundeigentümerinnen, Baurechtsnehmern und Baurechtsnehmerinnen Erschliessungs- und Anschlussbeiträge für die Erstellung und die Erneuerung seiner Erschliessungsanlagen zu erheben. Für diese Beiträge besteht ohne Eintragung in das Grundbuch ein gesetzliches Grundpfandrecht im Sinne von § 94 des Gesetzes vom 19. Juni 1950[^art_12-2] über die Enteignung.[^art_12-3]
+<sup>2</sup> Die Abgaben gemäss Absatz 1 werden aufgrund der Erstellungs- oder Erneuerungskosten der Erschliessungsanlagen und der durch sie erschlossenen Flächen erhoben. Der Regierungsrat regelt die Höhe der Abgaben. Die zuständige Direktion erlässt die jeweiligen Verfügungen.
 
-<sup>2</sup> Die Beiträge gemäss Absatz 1 werden aufgrund der Erstellungs- oder Erneuerungskosten der Erschliessungsanlagen und der durch sie erschlossenen Flächen erhoben. Der Regierungsrat regelt die Höhe der Beiträge. Die zuständige Direktion erlässt die Beitragsverfügungen.[^art_12-4]
+<sup>3</sup> Die Anfechtung richtet sich nach den Bestimmungen über die Erschliessungsabgaben des Gesetzes vom 19. Juni 1950[^art_12-2] über die Enteignung.
 
-<sup>3</sup> Für die Anfechtung der Beitragspflicht oder der Beitragsverfügung gelten die Bestimmungen des kantonalen Enteignungsrechtes über die Vorteilsausgleichung.
+[^art_12-1]: SGS [410](https://bl.clex.ch/data/410/de), GS 29.169
+[^art_12-2]: SGS [410](https://bl.clex.ch/data/410/de), GS 29.169
 
-[^art_12-1]: Fassung vom 31. Oktober 2002 (GS 34.791), in Kraft seit 7. Januar 2003.
-[^art_12-2]: GS 20.169, SGS 410
-[^art_12-3]: Fassung vom 31. Oktober 2002 (GS 34.791), in Kraft seit 7. Januar 2003.
-[^art_12-4]: Fassung vom 31. Oktober 2002 (GS 34.791), in Kraft seit 7. Januar 2003.
+#### § 13 Investitionsbeiträge an Dritte <a id="art-13"></a>
 
-### § 13 Investitionsbeiträge an Dritte <a id="art-13"></a>
+<sup>1</sup> Der Kanton kann an die Neuerstellung, die Erneuerung oder Sanierung von Hafen- und Schiffahrtsanlagen Beiträge an Dritte gewähren.
 
-Der Kanton kann an die Neuerstellung, die Erneuerung oder Sanierung von Hafen- und Schiffahrtsanlagen Beiträge an Dritte gewähren.
+#### § 14 Unterhalts- und Betriebsbeiträge an Dritte <a id="art-14"></a>
 
-### § 14 Unterhalts- und Betriebsbeiträge an Dritte <a id="art-14"></a>
+<sup>1</sup> Der Kanton kann an den Unterhalt und Betrieb von Schiffahrts- und Erschliessungsanlagen Dritter Beiträge gewähren. Sie können für Anlagen ausserhalb des Hafengebietes gewährt werden, sofern diese Anlagen dem Betrieb der Rheinhäfen oder der gewerblichen Schiffahrt dienen.
 
-Der Kanton kann an den Unterhalt und Betrieb von Schiffahrts- und Erschliessungsanlagen Dritter Beiträge gewähren. Sie können für Anlagen ausserhalb des Hafengebietes gewährt werden, sofern diese Anlagen dem Betrieb der Rheinhäfen oder der gewerblichen Schiffahrt dienen.
+### 2.3 Bewilligungswesen
 
-## III. Bewilligungswesen
+#### § 15 Hafen- und Landungsanlagen <a id="art-15"></a>
 
-### § 15 Hafen- und Landungsanlagen <a id="art-15"></a>
-
-5
-
-Der Regierungsrat erteilt die vom Bundesrecht vorgesehenen Bewilligungen für Bau, Änderung und Betrieb von Hafen-, Umschlags- und Landungsanlagen innerhalb und ausserhalb des Hafengebietes (Art. 8 Absatz 1 des Bundesgesetzes vom 3. Oktober 1975[^art_15-1] über die Binnenschiffahrt).
+<sup>1</sup> Der Regierungsrat erteilt die vom Bundesrecht vorgesehenen Bewilligungen für Bau, Änderung und Betrieb von Hafen-, Umschlags- und Landungsanlagen innerhalb und ausserhalb des Hafengebietes (Art. 8 Absatz 1 des Bundesgesetzes vom 3. Oktober 1975[^art_15-1] über die Binnenschiffahrt).
 
 <sup>2</sup> Er kann diese Aufgabe mittels Vereinbarung den zuständigen Stellen anderer Kantone übertragen.
 
 [^art_15-1]: SR 747.201
 
-### § 16 Versorgungsleitungen <a id="art-16"></a>
+#### § 16 Versorgungsleitungen <a id="art-16"></a>
 
-<sup>1</sup> Das Verlegen von Energietransportleitungen (Elektrizität, Gas, Fernwärme), von Fernmelde-, Datenübertragungsleitungen und dergleichen auf den Parzellen im Eigentum des Kantons bedarf einer Bewilligung der zuständigen Direktion.[^art_16-1]
+<sup>1</sup> Das Verlegen von Energietransportleitungen (Elektrizität, Gas, Fernwärme), von Fernmelde-, Datenübertragungsleitungen und dergleichen auf den Parzellen im Eigentum des Kantons bedarf einer Bewilligung der zuständigen Direktion.
 
 <sup>2</sup> Der Kanton ist berechtigt, für die Benutzung seines öffentlichen Areals Konzessionen zu gewähren und Gebühren zu erheben. Die Höhe der Gebühren richtet sich nach den entsprechenden Gebühren für Kantonsstrassen.
 
 <sup>3</sup> Vorbehalten bleiben die bundesrechtlichen Bestimmungen.
 
-[^art_16-1]: Fassung vom 31. Oktober 2002 (GS 34.791), in Kraft seit 7. Januar 2003.
+## 3 Betrieb der Rheinhäfen
 
-## C. Betrieb der Rheinhäfen
+### 3.1 Aufgaben und Befugnisse
 
-## I. Aufgaben und Befugnisse
-
-### § 17 Zusammenarbeit und Wahrung der Parität mit den Rheinhäfen Basel-Stadt <a id="art-17"></a>
+#### § 17 Zusammenarbeit und Wahrung der Parität mit den Rheinhäfen Basel-Stadt <a id="art-17"></a>
 
 <sup>1</sup> Die Rheinhäfen des Kantons Basel-Landschaft sind nach den Grundsätzen einer grösstmöglichen Parität mit den Rheinhäfen Basel-Stadt zu betreiben.
 
@@ -182,63 +160,59 @@ Der Regierungsrat erteilt die vom Bundesrecht vorgesehenen Bewilligungen für Ba
 
 <sup>4</sup> Die Hafenordnung ist in gegenseitiger Absprache zu erlassen.
 
-<sup>5</sup> Die Propaganda für die "Rheinhäfen beider Basel" ist zu koordinieren.
+<sup>5</sup> Die Propaganda für die «Rheinhäfen beider Basel» ist zu koordinieren.
 
 <sup>6</sup> Die Hafenabgaben und Baurechtszinse sind zu koordinieren.
 
-### § 18 Bewirtschaftung der Rheinhäfen <a id="art-18"></a>
+#### § 18 Bewirtschaftung der Rheinhäfen <a id="art-18"></a>
 
-6
-
-Die Rheinhäfen sind nach betriebswirtschaftlichen Grundsätzen und mit eigener Rechnung zu führen. Der Kanton stellt der gewerblichen Schiffahrt Hafenanlagen mit den zugehörigen Diensten der Hafenverwaltung zur Verfügung.
+<sup>1</sup> Die Rheinhäfen sind nach betriebswirtschaftlichen Grundsätzen und mit eigener Rechnung zu führen. Der Kanton stellt der gewerblichen Schiffahrt Hafenanlagen mit den zugehörigen Diensten der Hafenverwaltung zur Verfügung.
 
 <sup>2</sup> Der Kanton überlässt Unternehmungen der gewerblichen Schiffahrt, Umschlagsfirmen sowie andern geeigneten Gewerbe- und Industriebetrieben Grundstücke im Baurecht.
 
-### § 19 Zusammenarbeit mit den Standortgemeinden <a id="art-19"></a>
+#### § 19 Zusammenarbeit mit den Standortgemeinden <a id="art-19"></a>
 
-Der Kanton gewährt den Standortgemeinden das Mitspracherecht über Belange von gemeinsamem Interesse. Er nimmt beim Betrieb der Rheinhäfen Rücksicht auf ihre Bedürfnisse.
+<sup>1</sup> Der Kanton gewährt den Standortgemeinden das Mitspracherecht über Belange von gemeinsamem Interesse. Er nimmt beim Betrieb der Rheinhäfen Rücksicht auf ihre Bedürfnisse.
 
-### § 20 Hafen- und Schiffahrtspolizei <a id="art-20"></a>
+#### § 20 Hafen- und Schiffahrtspolizei <a id="art-20"></a>
 
 <sup>1</sup> Die Aufgaben der Schiffahrts- und Hafenpolizei obliegen der Hafenverwaltung unter Vorbehalt von Absatz 2. Sie vollzieht die Vorschriften der Hafenordnung soweit in interkantonalen Vereinbarungen oder in diesem Gesetz nicht eine andere Stelle als zuständig bezeichnet wird.
 
 <sup>2</sup> Aufgaben der Schiffahrts- oder der Hafenpolizei können den zuständigen Stellen anderer Kantone übertragen werden. Der Regierungsrat schliesst die entsprechenden Vereinbarungen ab.
 
-## II. Baurechtsverträge
+### 3.2 Baurechtsverträge
 
-### § 21 Zweckbindung <a id="art-21"></a>
+#### § 21 Zweckbindung <a id="art-21"></a>
 
 <sup>1</sup> Der Kanton gibt Baurechtsparzellen zu den im Gesetz vorgesehenen Zwecken ab. Nachträgliche Zweckänderungen bedürfen der Zustimmung der zuständigen Direktion.
 
 <sup>2</sup> Die Baurechtnehmer und Baurechtnehmerinnen haben die vorgesehenen Bauten und Anlagen fristgemäss zu erstellen. Baurechtsparzellen, Bauten und Anlagen sind in sauberem und betriebsfähigem Zustand zu halten.
 
-### § 22 Belastungsgrenze, Amortisationspflicht <a id="art-22"></a>
+#### § 22 Belastungsgrenze, Amortisationspflicht <a id="art-22"></a>
 
-<sup>1</sup> Die Verpfändung der Baurechtsparzelle über den Betrag, der zwei Drittel der Erstellungskosten der errichteten Anlagen übersteigt, bedarf der Zustimmung der zuständigen Direktion.
+<sup>1</sup> Die Verpfändung der Baurechtsparzelle über den Betrag, der 2/3 der Erstellungskosten der errichteten Anlagen übersteigt, bedarf der Zustimmung der zuständigen Direktion.
 
 <sup>2</sup> Die Grundpfandlasten sind vom Bauberechtigten jährlich im Umfang der Abschreibungssätze zu amortisieren. Die Abschreibungssätze sind im Rahmen von Art. 665 OR festzulegen.
 
-### § 23 Baurechtszins <a id="art-23"></a>
+#### § 23 Baurechtszins <a id="art-23"></a>
 
-7
-
-Der Baurechtszins soll jenen für vergleichbares Industrieareal nicht überschreiten.
+<sup>1</sup> Der Baurechtszins soll jenen für vergleichbares Industrieareal nicht überschreiten.
 
 <sup>2</sup> Bei der Festsetzung der Baurechtszinse sind Lage im Hafengebiet, Nutzungszweck, Erschliessungsqualität, Baugrundverhältnisse, Investitionsvolumen, Gefahren des Umschlagsgutes und Umschlagsmenge angemessen zu berücksichtigen. Unternehmungen mit hohen Hafenabgaben können Zinsreduktionen gewährt werden.
 
-<sup>3</sup> Versteigerung und Zuschlag an den Meistbietenden oder die Meistbietende sind im Rahmen des gesetzlichen Zweckes und der Wahrung des öffentlichen Inter-esses zulässig.
+<sup>3</sup> Versteigerung und Zuschlag an den Meistbietenden oder die Meistbietende sind im Rahmen des gesetzlichen Zweckes und der Wahrung des öffentlichen Interesses zulässig.
 
-### § 24 Versicherungspflicht <a id="art-24"></a>
+#### § 24 Versicherungspflicht <a id="art-24"></a>
 
-Die Baurechtnehmer und Baurechtnehmerinnen haben ihre Anlagen bestmöglich gegen Feuer, Elementarschäden, Haftpflichtrisiken und die öffentlich-rechtliche Haftung aus der Umweltschutz- und Gewässerschutzgesetzgebung zu versichern.
+<sup>1</sup> Die Baurechtnehmer und Baurechtnehmerinnen haben ihre Anlagen bestmöglich gegen Feuer, Elementarschäden, Haftpflichtrisiken und die öffentlich-rechtliche Haftung aus der Umweltschutz- und Gewässerschutzgesetzgebung zu versichern.
 
-### § 25 Heimfall <a id="art-25"></a>
+#### § 25 Heimfall <a id="art-25"></a>
 
-Der Heimfall infolge Zeitablaufs und der vorzeitige Heimfall sind im Rahmen der Bestimmungen des Zivilgesetzbuches vertraglich zu vereinbaren.
+<sup>1</sup> Der Heimfall infolge Zeitablaufs und der vorzeitige Heimfall sind im Rahmen der Bestimmungen des Zivilgesetzbuches vertraglich zu vereinbaren.
 
-## III. Hafenabgaben
+### 3.3 Hafenabgaben
 
-### § 26 Gegenstand der Abgabe <a id="art-26"></a>
+#### § 26 Gegenstand der Abgabe <a id="art-26"></a>
 
 <sup>1</sup> Der Kanton erhebt eine Hafenabgabe.
 
@@ -248,29 +222,27 @@ Der Heimfall infolge Zeitablaufs und der vorzeitige Heimfall sind im Rahmen der 
 
 <sup>4</sup> Die zuständige Direktion kann Waren von der Hafenabgabe ganz oder teilweise befreien, sofern die vorhandene Hafeninfrastruktur nicht benutzt werden muss.
 
-### § 27[^art_27-1] Besonderheit im Bahnverkehr <a id="art-27"></a>
+#### § 27 Besonderheit im Bahnverkehr <a id="art-27"></a>
 
-Die Hafenabgaben für die im Bahnverkehr zugelassenen und transportierten Güter werden entsprechend dem Betriebsvertrag mit dem Bund erhoben. 8
+<sup>1</sup> Die Hafenabgaben für die im Bahnverkehr zugelassenen und transportierten Güter werden entsprechend dem Betriebsvertrag mit dem Bund erhoben.
 
-[^art_27-1]: Fassung vom 31. Oktober 2002 (GS 34.791), in Kraft seit 7. Januar 2003.
+#### § 28 Abgabepflichtige <a id="art-28"></a>
 
-### § 28 Abgabepflichtige <a id="art-28"></a>
+<sup>1</sup> Abgabepflichtig sind Lager-, Umschlags- und Fabrikationsbetriebe oder andere Unternehmungen, die in den Rheinhäfen Güter umschlagen.
 
-Abgabepflichtig sind Lager-, Umschlags- und Fabrikationsbetriebe oder andere Unternehmungen, die in den Rheinhäfen Güter umschlagen.
-
-### § 29 Gebühren für Infrastrukturbenutzung <a id="art-29"></a>
+#### § 29 Gebühren für Infrastrukturbenutzung <a id="art-29"></a>
 
 <sup>1</sup> Von Unternehmungen, welche die Hafeninfrastruktur benützen, wird eine Gebühr erhoben, sofern anderweitig keine Hafenabgabe geschuldet ist.
 
 <sup>2</sup> Der Regierungsrat erlässt den Gebührentarif.
 
-### § 30 Erlass der Tarifordnung <a id="art-30"></a>
+#### § 30 Erlass der Tarifordnung <a id="art-30"></a>
 
-Der Regierungsrat erlässt die Tarifordnung. Die im Hafengebiet abgabepflichtigen Unternehmungen sind anzuhören.
+<sup>1</sup> Der Regierungsrat erlässt die Tarifordnung. Die im Hafengebiet abgabepflichtigen Unternehmungen sind anzuhören.
 
-### § 31 Grundsätze der Tarifgestaltung <a id="art-31"></a>
+#### § 31 Grundsätze der Tarifgestaltung <a id="art-31"></a>
 
-<sup>1</sup> Bei der Festsetzung der Tarifordnung sind die Aufwendungen, insbesondere für Erstellung, Betrieb und Unterhalt der Anlagen, für Verzinsung und Abschreibungen, der Aufwand für die Hafenverwaltung sowie die Absicherung der Risiken zu berücksichtigen. Allfällige Mehrerträge sind zulässig. Der Tarifrahmen beträgt Fr. 1.65 bis Fr. 2.50 pro Tonne. Dieser kann vom Regierungsrat alle zwei Jahre der Teuerung gemäss Landesindex der Konsumentenpreise angepasst werden. Der Regierungsrat kann bei Gütern mit geringem Anlieferungswert den Tarifrahmen unterschreiten.
+<sup>1</sup> Bei der Festsetzung der Tarifordnung sind die Aufwendungen, insbesondere für Erstellung, Betrieb und Unterhalt der Anlagen, für Verzinsung und Abschreibungen, der Aufwand für die Hafenverwaltung sowie die Absicherung der Risiken zu berücksichtigen. Allfällige Mehrerträge sind zulässig. Der Tarifrahmen beträgt 1.65 Fr. bis 2.50 Fr. pro Tonne. Dieser kann vom Regierungsrat alle 2 Jahre der Teuerung gemäss Landesindex der Konsumentenpreise angepasst werden. Der Regierungsrat kann bei Gütern mit geringem Anlieferungswert den Tarifrahmen unterschreiten.
 
 <sup>2</sup> Die Tarife können in Abhängigkeit von Umschlagsmenge oder Abgabenertrag degressiv ausgestaltet werden. In besonderen Fällen kann eine Pauschale vereinbart werden.
 
@@ -278,71 +250,67 @@ Der Regierungsrat erlässt die Tarifordnung. Die im Hafengebiet abgabepflichtige
 
 <sup>4</sup> Mehrkosten der Schiffahrt von Basel nach den basellandschaftlichen Rheinhäfen können teilweise vergütet werden. Zum Ausgleich dieser Mehrkosten kann ein prozentualer Zuschlag auf der Hafenabgabe von maximal 25% erhoben werden. Der Regierungsrat bestimmt den Prozentsatz im Rahmen der Tarifordnung.
 
-## IV. Hafenordnung
+### 3.4 Hafenordnung
 
-### § 32 Inhalt, Zuständigkeit <a id="art-32"></a>
+#### § 32 Inhalt, Zuständigkeit <a id="art-32"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt nach Anhörung der Standortgemeinden eine Hafenordnung.
 
-Die Hafenordnung regelt die allgemeine polizeiliche Ordnung innerhalb des 9
+<sup>2</sup> Die Hafenordnung regelt die allgemeine polizeiliche Ordnung innerhalb des Hafengebietes.
 
-Hafengebietes.
+#### § 33 Verkehrsbeschränkungen <a id="art-33"></a>
 
-### § 33 Verkehrsbeschränkungen <a id="art-33"></a>
+<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion in Verbindung mit der Bau- und Umweltschutzdirektion sind zuständig für den Erlass von Fahrverboten, Verkehrsbeschränkungen und Anordnungen gestützt auf das Bundesgesetz über den Strassenverkehr[^art_33-1]. Die Hafenverwaltung und die Standortgemeinden sind anzuhören. Auf ihre Interessen ist gebührend Rücksicht zu nehmen.
 
-Die Justiz-, Polizei- und Militärdirektion in Verbindung mit der Bau- und Umweltschutzdirektion sind zuständig für den Erlass von Fahrverboten, Verkehrsbeschränkungen und Anordnungen gestützt auf das Bundesgesetz über den Stras-
+[^art_33-1]: SR 741.01
 
-<sup>1</sup> senverkehr . Die Hafenverwaltung und die Standortgemeinden sind anzuhören. Auf ihre Interessen ist gebührend Rücksicht zu nehmen.
-
-### § 34 Parkieren auf öffentlichen Strassen und Plätzen <a id="art-34"></a>
+#### § 34 Parkieren auf öffentlichen Strassen und Plätzen <a id="art-34"></a>
 
 <sup>1</sup> Lastwagen und Anhänger dürfen auf öffentlichen Strassen und Plätzen nur parkieren, sofern sie das Hafengebiet zwecks Güterumschlag befahren.
 
 <sup>2</sup> Die Justiz-, Polizei- und Militärdirektion kann nach Anhören der Hafenverwaltung und des Gemeinderates der Standortgemeinden Parkierungsvorschriften erlassen.
 
-### § 35 Betriebsfremde Veranstaltungen <a id="art-35"></a>
+#### § 35 Betriebsfremde Veranstaltungen <a id="art-35"></a>
 
 <sup>1</sup> Veranstaltungen, die mit Zweck und Betrieb der Häfen oder der niedergelassenen Unternehmungen in keinem Zusammenhang stehen, wie Festlichkeiten oder Sportveranstaltungen und dergleichen, sind bewilligungspflichtig.
 
 <sup>2</sup> Die Hafenverwaltung kann in Absprache mit den Standortgemeinden Bewilligungen erteilen, sofern Sicherheit und Betrieb der Häfen und übrigen Unternehmungen nicht beeinträchtigt werden.
 
-### § 36 Entsorgung der Schiffsabfälle <a id="art-36"></a>
+#### § 36 Entsorgung der Schiffsabfälle <a id="art-36"></a>
 
 <sup>1</sup> Die Hafenverwaltung sorgt für das Sammeln, Verwerten und Beseitigen der Siedlungs- und Sonderabfälle aus Schiffshaushalten.
 
 <sup>2</sup> Die Hafenverwaltung überbindet die Entsorgungskosten den Umschlagsfirmen im Verhältnis zum Gewicht der umgeschlagenen Gütermengen.
 
-### § 37 Verkauf von Waren <a id="art-37"></a>
+#### § 37 Verkauf von Waren <a id="art-37"></a>
 
-Wer von Versorgungsbooten aus Betriebsmittel, Lebens- und Genussmittel an Schiffsleute verkaufen will, braucht eine Bewilligung der Hafenverwaltung. Sie kann aus polizeilichen Gründen verweigert werden.
+<sup>1</sup> Wer von Versorgungsbooten aus Betriebsmittel, Lebens- und Genussmittel an Schiffsleute verkaufen will, braucht eine Bewilligung der Hafenverwaltung. Sie kann aus polizeilichen Gründen verweigert werden.
 
-### § 38 Haftung für Schäden <a id="art-38"></a>
+#### § 38 Haftung für Schäden <a id="art-38"></a>
 
-Die Eigentümer und Eigentümerinnen von öffentlichen Hafenanlagen oder andern öffentlichen Anlagen sind befugt, Beschädigungen ihrer Anlagen auf Kosten des Verursachers oder der Verursacherin beheben zu lassen. 10
+<sup>1</sup> Die Eigentümer und Eigentümerinnen von öffentlichen Hafenanlagen oder andern öffentlichen Anlagen sind befugt, Beschädigungen ihrer Anlagen auf Kosten des Verursachers oder der Verursacherin beheben zu lassen.
 
-### § 39 Sicherheitsleistung <a id="art-39"></a>
+#### § 39 Sicherheitsleistung <a id="art-39"></a>
 
 <sup>1</sup> Die geschädigten Eigentümer und Eigentümerinnen einer Anlage können vom Verursacher oder der Verursacherin der Beschädigung Sicherheit verlangen, sofern dieser oder diese den Sitz im Ausland hat.
 
 <sup>2</sup> Die Hafenverwaltung kann vom Verursacher oder von der Verursacherin einer Gewässer- oder Umweltverschmutzung Sicherheit verlangen für die Kosten von Massnahmen, die zur Abwehr einer unmittelbar drohenden Einwirkung sowie zu deren Feststellung und Behebung nötig sind, sofern der Verursacher oder die Verursacherin den Sitz im Ausland hat.
 
-### § 40 Strafbestimmungen <a id="art-40"></a>
+#### § 40 Strafbestimmungen <a id="art-40"></a>
 
-<sup>1</sup> Wer den Vorschriften der Hafenordnung oder den Anordnungen der Hafenpolizeiorgane zuwiderhandelt, wird mit Busse bestraft.[^art_40-1]
+<sup>1</sup> Wer den Vorschriften der Hafenordnung oder den Anordnungen der Hafenpolizeiorgane zuwiderhandelt, wird mit Busse bestraft.
 
 <sup>2</sup> Die Hafenordnung bezeichnet diejenigen Übertretungen, die mit einer kantonalen Ordnungsbusse bis zu 200 Fr. belegt werden können.
 
 <sup>3</sup> Der Regierungsrat kann den Organen der Hafenpolizei das Ordnungsbussenverfahren im Strassenverkehr übertragen.
 
-[^art_40-1]: Fassung vom 21. April 2005 (GS 35.1085), in Kraft seit 1. Januar 2007.
+### 3.5 Sicherheit
 
-## V. Sicherheit
+#### § 41 Sicherheitskonzept <a id="art-41"></a>
 
-### § 41 Sicherheitskonzept <a id="art-41"></a>
+<sup>1</sup> Der Regierungsrat beschliesst nach Anhörung der Standortgemeinden für das Hafengebiet ein Sicherheitskonzept, das laufend den neuen Anforderungen anzupassen ist. Das Sicherheitskonzept bezweckt den Schutz der Personen, Sachen und der Umwelt im Hafengebiet und in der angrenzenden Umgebung.
 
-Der Regierungsrat beschliesst nach Anhörung der Standortgemeinden für das Hafengebiet ein Sicherheitskonzept, das laufend den neuen Anforderungen anzupassen ist. Das Sicherheitskonzept bezweckt den Schutz der Personen, Sachen und der Umwelt im Hafengebiet und in der angrenzenden Umgebung.
-
-### § 42 Brand- und Betriebsschutzorganisation <a id="art-42"></a>
+#### § 42 Brand- und Betriebsschutzorganisation <a id="art-42"></a>
 
 <sup>1</sup> Die im Hafengebiet angesiedelten Unternehmungen und Betriebe sind verpflichtet, eine Brand- und Betriebsschutzorganisation zu bilden oder einer solchen beizutreten.
 
@@ -350,9 +318,9 @@ Der Regierungsrat beschliesst nach Anhörung der Standortgemeinden für das Hafe
 
 <sup>3</sup> Die Kosten der Brand- und Betriebsschutzorganisation gehen zu Lasten der Pflichtigen und sind nach dem Verursacherprinzip zu belasten.
 
-<sup>4</sup> Die Vereinbarungen und Reglemente sind vom Regierungsrat zu genehmigen. 11
+<sup>4</sup> Die Vereinbarungen und Reglemente sind vom Regierungsrat zu genehmigen.
 
-### § 43 Sicherheitsvorkehrungen <a id="art-43"></a>
+#### § 43 Sicherheitsvorkehrungen <a id="art-43"></a>
 
 <sup>1</sup> Je nach Bedarf ist das Hafengebiet durch bauliche Massnahmen und technische Vorrichtungen abzugrenzen und zu sichern.
 
@@ -360,17 +328,17 @@ Der Regierungsrat beschliesst nach Anhörung der Standortgemeinden für das Hafe
 
 <sup>3</sup> Auf die Bedürfnisse und Wünsche der Betroffenen ist Rücksicht zu nehmen, soweit dies das Sicherheitskonzept zulässt.
 
-### § 44 Sicherheitsmassnahmen <a id="art-44"></a>
+#### § 44 Sicherheitsmassnahmen <a id="art-44"></a>
 
 <sup>1</sup> Kontrollgänge durch Beauftragte des Kantons auf Privatareal sind zu dulden.
 
 <sup>2</sup> Zur Aufrechterhaltung der Sicherheit im Hafengebiet kann der Regierungsrat je nach Bedrohungslage geeignete Massnahmen wie Personenkontrolle oder Zutrittsbeschränkungen verfügen.
 
-### § 45 Kostentragung, Verursacherprinzip <a id="art-45"></a>
+#### § 45 Kostentragung, Verursacherprinzip <a id="art-45"></a>
 
-Der Regierungsrat kann Inhaber oder Inhaberinnen stark gefährdeter Anlagen verpflichten, im Rahmen ihres Risikopotentials Sicherheitsvorkehrungen wie Zäune, Beleuchtungs- und Überwachungsanlagen oder Sicherheitsmassnahmen wie das Ausstellen von Personalausweisen oder die Installation von Zutrittsbeschränkungen auf eigene Kosten durchzuführen.
+<sup>1</sup> Der Regierungsrat kann Inhaber oder Inhaberinnen stark gefährdeter Anlagen verpflichten, im Rahmen ihres Risikopotentials Sicherheitsvorkehrungen wie Zäune, Beleuchtungs- und Überwachungsanlagen oder Sicherheitsmassnahmen wie das Ausstellen von Personalausweisen oder die Installation von Zutrittsbeschränkungen auf eigene Kosten durchzuführen.
 
-## D. Übergangs- und Schlussbestimmungen
+## 4 Übergangs- und Schlussbestimmungen
 
 ### § 46 Übertragung von Vollzugsaufgaben <a id="art-46"></a>
 
@@ -380,27 +348,39 @@ Der Regierungsrat kann Inhaber oder Inhaberinnen stark gefährdeter Anlagen verp
 
 ### § 47 Änderung des Einführungsgesetzes zum StGB <a id="art-47"></a>
 
-Das Gesetz vom 30. Oktober 1941[^art_47-1] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...[^art_47-2] 12
+<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^art_47-1] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...[^art_47-2]
 
 [^art_47-1]: GS 18.592, SGS 241
 [^art_47-2]: GS 31.334
 
 ### § 48 Aufhebung bisherigen Rechts <a id="art-48"></a>
 
-Das Gesetz vom 26. Oktober 1936[^art_48-1] betreffend Errichtung von Hafen-, Geleise- und Strassenanlagen auf dem "Sternenfeld" Birsfelden und der "Au" Muttenz wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 26. Oktober 1936[^art_48-1] betreffend Errichtung von Hafen-, Geleise- und Strassenanlagen auf dem «Sternenfeld» Birsfelden und der «Au» Muttenz wird aufgehoben.
 
 [^art_48-1]: GS 18.191, SGS 421
 
-### 2
+### § 49 Inkrafttreten <a id="art-49"></a>
 
-#### § 49 Inkrafttreten <a id="art-49"></a>
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^art_49-1].
 
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes . 13
+[^art_49-1]: Vom Regierungsrat am 17. August 1993 rückwirkend auf den 1. August 1993 in Kraft gesetzt.
 
-## Anhang: Situationsplan
+Fundstelle: GS 31.323
 
-<sup>2</sup> GS 29.276, SGS 100
+## Anhänge
 
-<sup>1</sup> SR 741.01
+- [Anhang 1: Situationsplan](https://bl.clex.ch/api/annex_document_dictionaries/770)
+- [Anhang 2: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/771)
 
-<sup>2</sup> Vom Regierungsrat am 17. August 1993 rückwirkend auf den 1. August 1993 in Kraft gesetzt.
+## Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 30.03.1992 | 01.08.1993 | Erlass | Erstfassung | GS 31.323 |
+| 08.01.1998 | 01.01.1999 | § 7 | Titel geändert | GS 33.338 |
+| 08.01.1998 | 01.01.1999 | § 7 Abs. 1 | geändert | GS 33.338 |
+| 08.01.1998 | 01.01.1999 | § 7 Abs. 2 | geändert | GS 33.338 |
+| 31.10.2002 | 07.01.2003 | § 16 Abs. 1 | geändert | GS 34.791 |
+| 31.10.2002 | 07.01.2003 | § 27 | totalrevidiert | GS 34.791 |
+| 21.04.2005 | 01.01.2007 | § 40 Abs. 1 | geändert | GS 35.1085 |
+| 24.01.2008 | 01.05.2008 | § 12 | totalrevidiert | GS 36.579 |
