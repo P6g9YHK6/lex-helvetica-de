@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211](211%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz über die Einführung des Zivilgesetzbuches | EG ZGB | 2005-01-01 | 2007-08-01 |
+| [211](211%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz über die Einführung des Zivilgesetzbuches | EG ZGB | 2005-01-01 | 2008-05-01 |
 | [211.1](211.1%20Dekret%20%C3%BCber%20das%20Zivilstandswesen.md) | Dekret über das Zivilstandswesen |  | 1995-04-01 | 1995-04-01 |
 | [211.22](211.22%20Verordnung%20%C3%BCber%20die%20Beaufsichtigung%20der%20Stiftungen%20und%20der%20Vorsorgeeinrichtungen%20%28VBSV%29.md) | Verordnung über die Beaufsichtigung der Stiftungen und der Vorsorgeeinrichtungen | VBSV | 2005-01-01 | 2005-01-01 |
 | [211.3](211.3%20Gesetz%20%C3%BCber%20die%20Anpassung%20von%20Gesetzen%20an%20die%20Bundesgesetzgebung%20%C3%BCber%20die%20eingetragene%20Partnerschaft%E2%80%A6.md) | Gesetz über die Anpassung von Gesetzen an die Bundesgesetzgebung über die eingetragene Partnerschaft gleichgeschlechtlicher Paare |  | 2007-01-01 | 2007-01-01 |
