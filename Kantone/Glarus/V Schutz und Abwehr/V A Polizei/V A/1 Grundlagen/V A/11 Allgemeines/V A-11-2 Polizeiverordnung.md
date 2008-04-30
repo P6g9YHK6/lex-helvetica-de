@@ -3,441 +3,387 @@ canton: "GL"
 nr: "V A/11/2"
 title: "Polizeiverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.2"
-version_date: "2002-10-29"
+version_date: "2008-05-01"
 type: "Verordnung"
 adopted: "2008-04-29"
 in_force_since: "2002-10-29"
 source_format: "pdf"
 ---
 
+Kanton Glarus
+
 # V A/11/2
 
-## Dienstreglement für das Polizeikorps des Kantons Glarus
+1995
 
-(Erlassen vom Regierungsrat am 30. November 1964)
+## Polizeiverordnung
 
-## A. Allgemeine Dienstvorschriften
+(Vom 29. April 2008)
 
-### Aufgabe
+Der Regierungsrat,
 
-#### Art. 1 Das Polizeikorps ist Kriminal- und Ordnungspolizei. Es hat gemäss Artikel 1 der Verordnung über die Organisation des Polizeikorps (VO) [^art_1-1] die Aufgabe, die Behörden in der Hand- <a id="art-1"></a>
+gestützt auf Artikel 45 des Polizeigesetzes vom 7. Mai 2007,[^polizeiverordnung-1]
 
-[^art_1-1]: GS V A/11/1
+beschliesst:
 
-## habung der Gesetze und Verordnungen zu unterstützen, für Aufrechterhaltung der öffentlichen Ruhe und Ordnung und für die Sicherheit von Personen und Eigentum zu sorgen, Zuwiderhandlungen festzustellen und die Fehlbaren sowie allfällige Beweismittel zu sichern und den zuständigen Amtsstellen zuzuführen.
+[^polizeiverordnung-1]: GS V A/11/1
 
-### Anzeigepflicht
+## I. Führung, Organisation
 
-#### Art. 2 Die Polizei ist gemäss Strafprozessordnung[^art_2-1] pflichtig, alle ihr <a id="art-2"></a>
+### Art. 1 <a id="art-1"></a>
 
-[^art_2-1]: GS III F/1 7.5.2006–30/31
+Unterstellung, Leitung, Zusammensetzung
 
-## bekannt gewordenen Verbrechen und Vergehen sowie jeden weitern Rechtsbruch ohne Ansehen der Person anzuzeigen.
+<sup>1</sup> Die Kantonspolizei ist dem Departement Sicherheit und Justiz (Departement) unterstellt. Sie steht unter der Leitung des Polizeikommandanten[^art_1-1].
 
-### Militärische Organisation
+<sup>2</sup> Die Kantonspolizei setzt sich aus Korpsangehörigen (Polizeifunktionären), Sicherheitsassistenten und Zivilangestellten zusammen.
 
-#### Art. 3 Die Polizei steht unter militärischer Disziplin. Die Polizisten haben die Weisungen des Departements für Sicherheit und Justiz (Departement), des Polizeikommandos, der Dienstchefs sowie des Verhöramtes im Sinne von Artikel 2 der VO zu befolgen. <a id="art-3"></a>
+<sup>3</sup> Die Kantonspolizei kann zu ihrer Unterstützung die Zivilschutzpolizei beiziehen. Sie ist bei einem von der Kantonspolizei geführten Einsatz dieser unterstellt.
 
-### Dienstweg
+[^art_1-1]: Die in dieser Verordnung verwendeten Personen- und Funktionsbezeichnungen beziehen sich auf beide Geschlechter. 1.7. 2008–33
 
-#### Art. 4 Für die Erteilung von Aufträgen an die Korpsangehörigen sowie für alle dienstlichen Angelegenheiten ist der Dienstweg einzuhalten. <a id="art-4"></a>
+### Art. 2 <a id="art-2"></a>
 
-### Waffengebrauch
+Organisation
 
-#### Art. 5 <a id="art-5"></a>
+<sup>1</sup> Die Kantonspolizei gliedert sich in Abteilungen und einen Stab.
 
-### 1 Die Polizei hat ihren Dienst bewaffnet auszuüben. Über Ausnahmen entscheidet das Kommando. Von der Waffe ist nur im Notfall Gebrauch zu machen. Der Waffengebrauch soll den Umständen angepasst und angemessen sein. Die Polizei hat in der
+<sup>2</sup> Der Regierungsrat genehmigt die Schaffung sowie Aufhebung von Abteilungen und des Stabes. Er entscheidet des Weiteren über die Bildung und Aufhebung von Aussenstandorten.
 
-## V A/11/2
+<sup>3</sup> Die Aufgabenzuteilung, Gliederung und Personenstärke der Abteilungen und des Stabes sowie die räumliche und örtliche Zuständigkeit bestimmt der Polizeikommandant.
 
-## Ausübung ihrer Dienstpflicht als letztes Mittel von der Waffe Gebrauch zu machen: a. wenn sie gefährlich angegriffen oder mit einem gefährlichen Angriff unmittelbar bedroht ist; b. wenn die dienstlichen Aufgaben – namentlich erhaltene Befehle wegen gewaltsamer Widersetzung – nicht anders als mit Waffengewalt durchgesetzt werden können; c. wenn Personen, welche ein schweres Verbrechen begangen haben oder eines solchen dringend verdächtigt sind, sich durch Flucht der Festnahme zu entziehen suchen; d. zur Verhinderung eines schweren Verbrechens oder eines schweren Vergehens.
+### Art. 3 <a id="art-3"></a>
 
-### 2 Besteht eine unmittelbare, nicht anders abwendbare Gefahr, so hat dem Waffengebrauch ein deutlicher Warnruf vorauszugehen.
+Führung
 
-### 3 Die Polizei hat dem durch Waffengebrauch Verletzten den nötigen Beistand zu leisten.
+<sup>1</sup> Der Polizeikommandant sowie die ihm direkt unterstellten Abteilungsleiter und Stabsmitarbeiter bilden zusammen den Führungsstab der Kantonspolizei (Polizeikommando). Er steht unter der Leitung des Polizeikommandanten.
 
-### 4 In jedem Fall von Waffengebrauch ist dem Vorgesetzten unverzüglich Meldung zu machen.
-
-#### Pflichterfüllung
-
-##### Art. 6 Die Korpsangehörigen haben die ihnen übertragenen Aufgaben treu und gewissenhaft zu erfüllen. Die polizeilichen Feststellungen sind so zu fördern, dass sie raschmöglichst den zuständigen Amtsstellen übermittelt werden können. <a id="art-6"></a>
-
-#### Vorgehen der Polizei
-
-##### Art. 7 <a id="art-7"></a>
-
-### 1 Die Polizei hat die Pflicht, bei der Ausübung des Dienstes taktvoll und entschlossen zu handeln. Jede Beschimpfung, widerrechtliche Drohung, Gewalttätigkeit oder unnötige Gewaltanwendung ist untersagt.
-
-### 2 Die Korpsangehörigen haben auch ausser Dienst alles zu unterlassen, was geeignet ist, dem Ansehen und dem Ruf der Polizei zu schaden.
-
-#### Dienstkleidung
-
-##### Art. 8 Die Uniform gilt als Legitimation. Der Dienst ist in der Regel in Uniform auszuüben, wo dies zweckmässiger in Zivilkleidung geschieht, hat sich der Korpsangehörige vor jeder Amtshandlung auszuweisen. <a id="art-8"></a>
-
-#### Aufgabenkreis
-
-##### Art. 9 <a id="art-9"></a>
-
-### 1 Besorgung von Diensten, die nicht in den Aufgabenkreis der Polizei fallen, sind nicht gestattet.
+<sup>2</sup> Die Stellvertreter des Polizeikommandanten rekrutieren sich aus den Direktunterstellten.
 
 ## V A/11/2
 
-### 2 Ebenso darf sich die Polizei im Dienst nicht mit Privatangelegenheiten befassen.
+<sup>3</sup> Zur Sicherstellung der permanenten Polizeiführung setzt der Polizeikommandant Pikettchefs ein.
 
-#### Verbot von Nebenbeschäftigungen
+### Art. 4 <a id="art-4"></a>
 
-##### Art. 10 Den Korpsangehörigen ist die Ausübung einer bezahlten oder zeitraubenden Nebenbeschäftigung untersagt. Der Regierungsrat oder das Departement können zeitlich begrenzte Ausnahmen bewilligen. Erteilte Bewilligungen können jederzeit entzogen werden, wenn die Ausübung der Nebenbeschäftigung den Dienst beeinträchtigt. Im Übrigen gilt Artikel 29 des Gesetzes vom 5. Mai 1957 über die Behörden und Beamten des Kantons Glarus mit seitherigen Änderungen[^art_10-1]. <a id="art-10"></a>
+Dienstweg
 
-[^art_10-1]: Gesetz per LG 2006 aufgehoben; Grundlage Art. 27 Personalgesetz 7.5.2006–30/31
+Polizeiliche Aufträge und Ersuchen von Behörden und Verwaltungsstellen sind an das Polizeikommando zu richten.
 
-#### Verbot der Annahme von Geschenken
+## II. Bestand, Dienstgrad
 
-##### Art. 11 <a id="art-11"></a>
+### Art. 5 <a id="art-5"></a>
 
-### 1 Den Korpsangehörigen ist es untersagt, im Hinblick auf ihre dienstliche Stellung, Geschenke oder sonstige Vergünstigungen für sich oder andere anzunehmen oder sich versprechen zu lassen. Wird ein Geschenk angeboten, so ist der Anbietende an das Polizeikommando zu weisen.
+Dienstgradeinstufung, Lohnbandzuordnung
 
-### 2 Die Zuteilung von Belohnungen und Geschenken für Dienstleistungen erfolgt durch das Polizeikommando.
+<sup>1</sup> Dienstgradeinstufung und Lohnbandzuordnung erfolgen getrennt.
 
-#### Nebenberuf der Ehefrau
+<sup>2</sup> Die Lohnbandzuordnung richtet sich nach den Bestimmungen der Lohnverordnung[^art_5-1], die Gradeinstufung gemäss den Bestimmungen der vorliegenden Verordnung.
 
-##### Art. 12 Zur Ausübung eines Nebenberufes durch die Ehefrau bedarf es einer Bewilligung des Departements, die nur erteilt wird, wenn diese Tätigkeit mit der Stellung und den Pflichten des Korpsangehörigen vereinbar ist. <a id="art-12"></a>
+[^art_5-1]: GS II/C/1/1
 
-#### Amtsgeheimnis
+### Art. 6 <a id="art-6"></a>
 
-##### Art. 13 Über dienstliche Angelegenheiten sind die Korpsangehörigen zur absoluten Verschwiegenheit verpflichtet. Die Pflicht zur Wahrung des Amtsgeheimnisses bleibt auch nach Auflösung des Dienstverhältnisses bestehen. <a id="art-13"></a>
+Bezeichnung der Dienstgrade
 
-#### Dienstabteilungen
-
-##### Art. 14 <a id="art-14"></a>
-
-### 1 Der Regierungsrat verfügt die Zuteilung des Aufgabenkreises an einzelne Dienstabteilungen, insbesondere für die Abteilungen Verkehrspolizei, Personelles, Kriminaldienst und Verwaltungspolizei, und er ernennt die entsprechenden Dienstchefs.
+Es bestehen folgende Dienstgrade: Abkürzung Sicherheitsassistent Sichas Polizist Pol Gefreiter Gfr Gefreiter mit besonderen Aufgaben Gfr mbA Korporal Kpl Korporal mit besonderen Aufgaben Kpl mbA Wachtmeister Wm Wachtmeister mit besonderen Aufgaben Wm mbA Feldweibel Fw Feldweibel mit besonderen Aufgaben Fw mbA Adjutant Adj Adjutant mit besonderen Aufgaben Adj mbA Leutnant Lt Oberleutnant Oblt Hauptmann Hptm Major Maj
 
 ## V A/11/2
 
-### 2 Das Departement kann innerhalb der Dienstabteilungen einzelne Aufgaben verschieben oder neue Aufgaben zuteilen. Für die Koordination und den Einsatz sind die Vorgesetzten der Dienstabteilungen unter sich und nötigenfalls das Kommando verantwortlich.
+### Art. 7 <a id="art-7"></a>
 
-#### Aufgabenkreis der Dienstchefs
+Dienstgrad, Funktion
 
-##### Art. 15 Die Chefs der einzelnen Dienstabteilungen haben die zugeteilten Funktionen ohne weitere Weisungen in eigener Kompetenz zu erfüllen. Soweit nötig können sie Korpsangehörige des Postens Glarus oder der Stationen aufbieten. Sind solche Korpsangehörigen durch andere Dienstzweige beansprucht, so ist deren Einsatz durch den Chef des Personellen oder das Kommando nach Massgabe der Dringlichkeit zu regeln. <a id="art-15"></a>
+<sup>1</sup> Die Dienstgrade werden den bei der Kantonspolizei ausgeübten Funktionen zugewiesen.
 
-#### Rapportbuch Kontrolle
+<sup>2</sup> Das Departement legt die Zuweisung der Dienstgrade zu den Funktionen in einem separaten Funktionsraster fest.
 
-##### Art. 16 Alle Korpsangehörigen haben ihre Dienstleistungen täglich in ein Rapportbuch mit den nötigen Angaben einzutragen. Der Chef des Personellen kontrolliert mindestens wöchentlich einmal die Eintragungen der Postenmannschaft. Ausserdem haben alle Korpsangehörigen monatlich einen Rapport dem Kommando zuhanden des Departements abzuliefern. <a id="art-16"></a>
+### Art. 8 <a id="art-8"></a>
 
-## B. Dienstpflichten
+Dienstgradeinstufung, Dienstgradanstieg
 
-## I. Allgemeine Aufgaben
+<sup>1</sup> Die Dienstgradeinstufung und der Dienstgradanstieg richten sich nach Eignung, Leistung und Funktion der Korpsangehörigen.
 
-### Aufgabe der stationierten Polizisten
+<sup>2</sup> Sind für eine Funktion mehrere Dienstgrade vorgesehen, erfolgt bei der Funktionsübernahme die Einstufung in der Regel im niedrigsten dafür vorgesehenen Grad.
 
-#### Art. 17 <a id="art-17"></a>
+<sup>3</sup> Bei der Übernahme einer Funktion mit tieferer Dienstgradeinstufung wird der bisherige Dienstgrad beibehalten.
 
-### 1 Der stationierte Polizist besorgt den Dienst in seinem Dienstkreis. Er hat sich mit allen Obliegenheiten zu befassen, die sowohl nach den gesetzlichen Bestimmungen als auch ihrer Natur nach in das Gebiet der polizeilichen Tätigkeit fallen. Dazu gehören Verhütung und Verfolgung von Verbrechen und strafbaren Handlungen, Feststellung, Verfolgung und Verzeigung begangener Gesetzesübertretungen, Personen- und Sachfahndung sowie Ausführung von Aufträgen zuständiger Amtsstellen.
+### Art. 9 <a id="art-9"></a>
 
-### 2 Die Polizeiämter der Gemeinden können die stationierten Polizisten nur mit Zustimmung des Departements zur Erledigung fremdenpolizeilicher Aufträge beiziehen.
+Dienstgradanstieg innerhalb der gleichen Funktion
 
-#### Begehung des Dienstkreises
+Sind für eine Funktion mehrere Dienstgrade vorgesehen, kann der Anstieg in den nächst höheren Grad frühestens nach vier Jahren im aktuellen Grad und konstant guter Mitarbeiterbeurteilung erfolgen.
 
-##### Art. 18 Die stationierten Polizisten haben, soweit sie nicht durch andere Dienstvorrichtungen beansprucht werden, täglich ihren Dienstkreis zu begehen. Wöchentlich sind mindestens zwei Nachttouren (inkl. Wirtschaftskontrollen) durchzuführen. Ist <a id="art-18"></a>
+### Art. 10 <a id="art-10"></a>
 
-## V A/11/2
+Festlegung Dienstgradeinstufung und Dienstgradanstieg
 
-## dem Dienstkreis eines Polizisten mehr als eine Gemeinde zugeteilt, so hat er in der Regel alle zwei Tage eine Diensttour in den betreffenden Gemeinden durchzuführen. Ferner hat der stationierte Polizist in seinem Dienstkreis als Verkehrspolizist (siehe auch Art. 29 Ziff. 4) zu funktionieren.
+<sup>1</sup> Dienstgradeinstufung und der Dienstgradanstieg werden durch das Departement verfügt.
 
-### Stellvertretung
+<sup>2</sup> Dienstgradanstiege erfolgen in der Regel auf den 1. Januar.
 
-#### Art. 19 Die Polizisten haben sich untereinander gemäss den Weisungen des Polizeikommandos zu vertreten. In den nächstgelegenen Polizeistationen sind zur Vertretung der dort stationierten Polizisten an Ruhe- oder Ferientagen Diensttouren zur Erledigung der Aufträge durchzuführen. Dies gilt auch gegenüber der Polizei benachbarter Kantone. Die Polizisten haben auch die Organe der Jagd-, Fischerei- und Forstaufsicht nach Möglichkeit zu unterstützen. <a id="art-19"></a>
+## III. Rechte, Pflichten
 
-### Ortskontrolle
+### Art. 11 <a id="art-11"></a>
 
-#### Art. 20 Die Polizisten haben sich umfassende Personen- und Ortskenntnisse zu verschaffen. Orten, die als Schlupfwinkel oder zur Besammlung für Rechtsbrecher dienen, wie auch dem Jugendschutz ist besondere Aufmerksamkeit zu schenken. <a id="art-20"></a>
+Verhalten, Disziplin
 
-### Kontrolle von Gaststätten und Passanten
+Die Mitarbeitenden der Kantonspolizei haben innerhalb und ausserhalb des Dienstes alles zu unterlassen, was dem Ansehen des Korps schaden könnte.
 
-#### Art. 21 <a id="art-21"></a>
+### Art. 12 <a id="art-12"></a>
 
-### 1 Verdächtige Gäste, welche sich in Hotels, Gasthäusern und Fremdenpensionen aufhalten, sind nach Überprüfung der Fremdenbücher und Meldezettel durch die Polizei zu kontrollieren.
+Pikettdienst, Alarmbereitschaft
 
-### 2 Nach Tunlichkeit sollen Passantenkontrollen durchgeführt werden.
-
-### 3 Die Polizei ist befugt, Personen anzuhalten, von ihnen die Angabe der Personalien und die Vorlage von Ausweisen, die diese allenfalls auf sich tragen, zu verlangen oder auf andere Weise deren Identität festzustellen.
-
-#### Verhaftungen
-
-##### Art. 22 <a id="art-22"></a>
-
-### 1 Die persönliche Freiheit ist gemäss Artikel 5 der Kantonsverfassung[^1_die_persönliche_freiheit_ist_gemäss_ar-1] gewährleistet. Verhaftungen sind durch die Polizisten
-
-[^1_die_persönliche_freiheit_ist_gemäss_ar-1]: GS I A/1/1
-
-## im Sinne der Strafprozessordnung[^im_sinne_der_strafprozessordnung2_aufgru-1] aufgrund eines Haftbefehls
-
-[^im_sinne_der_strafprozessordnung2_aufgru-1]: GS III F/1 7.5.2006–30/31
-
-## des Verhörrichters in folgenden Fällen vorzunehmen: a. wenn jemand bei einem Verbrechen betroffen worden ist oder sich selbst eines solchen anklagt;
+<sup>1</sup> Soweit erforderlich haben die Korpsangehörigen Pikettdienst zu leisten.
 
 ## V A/11/2
 
-## b. wenn der Tatbestand eines Verbrechens oder Vergehens in hohem Grade wahrscheinlich ist und Fluchtgefahr besteht; c. wenn sich mit Grund befürchten lässt, dass die Freiheit des Angeschuldigten zur Verdunkelung der Wahrheit oder zur Erschwerung der Untersuchung missbraucht werden kann.
+<sup>2</sup> Die Korpsangehörigen können bei Bedarf stets, auch ausserhalb des Pikettdienstes bzw. der Arbeitszeit, aufgeboten werden.
 
-### 2 Ohne Haftbefehl sind zu verhaften: a. Personen, die zur Verhaftung ausgeschrieben und steckbrieflich verfolgt oder des Landes verwiesen sind; b. Personen, gegen welche ein dringender Verdacht eines schweren Verbrechens oder Vergehens besteht (gemäss StPO).
+<sup>3</sup> Der Polizeikommandant regelt die Einzelheiten der Pikettstellung und der Alarmbereitschaft.
 
-### 3 Jedes unnötige Aufsehen ist zu verhüten. Verhaftete sind korrekt zu behandeln und vor Angriffen Dritter zu schützen. Ebenso ist darauf zu achten, dass sich Verhaftete kein Leid antun. Die verhaftete Person ist streng zu überwachen; Misshandlungen sind verboten.
+### Art. 13 <a id="art-13"></a>
 
-#### Leibesvisitation
+Versetzungspflicht
 
-##### Art. 23 <a id="art-23"></a>
+<sup>1</sup> Mitarbeiter der Kantonspolizei sind verpflichtet, sich versetzen zu lassen.
 
-### 1 Verbrecher, ausgeschriebene Personen, Bettler und Vaganten sind dem Polizeikommando zum Weitertransport an die zuständige Amtsstelle zuzuführen. Sämtliche Arrestanten sind sofort einer Kleider- und Körpervisitation zu unterziehen. Zur Durchsuchung von weiblichen Personen ist eine Frau beizuziehen.
+<sup>2</sup> Über Versetzungen entscheidet der Polizeikommandant aufgrund der dienstlichen Bedürfnisse.
 
-### 2 Die dem Arrestanten abgenommenen Effekten sind in einem Verzeichnis aufzuführen, das vom Häftling unterschriftlich bestätigt werden muss.
+### Art. 14 <a id="art-14"></a>
 
-### 3 Eines Verbrechens oder Vergehens dringend verdächtigte Personen sind in jedem Falle zu durchsuchen.
+Wohnsitzpflicht
 
-#### Festnahmerapport
+Wenn es die dienstlichen Bedürfnisse erfordern, kann der Polizeikommandant über den Wohn- und Aufenthaltsort der Korpsangehörigen entscheiden.
 
-##### Art. 24 Über jede Festnahme ist ein Rapport zu erstellen, der nebst den vollständigen Personalien, Ort und Zeit der Verhaftung, auch den genauen Verhaftungsgrund enthalten muss. Der Rapport ist gleichzeitig mit dem Arrestanten dem Polizeikommando abzuliefern. Das Polizeikommando hat der zuständigen Amtsstelle von der Verhaftung sofort Kenntnis zu geben. <a id="art-24"></a>
+### Art. 15 <a id="art-15"></a>
 
-#### Verfolgung von ausgeschriebenen Personen
+Uniform, Ausrüstung, Bewaffnung
 
-##### Art 25 <a id="art-25"></a>
+<sup>1</sup> Korpsangehörige werden uniformiert, ausgerüstet und bewaffnet.
 
-### 1 Die Verfolgung von ausgeschriebenen und gesuchten Personen ist auch in denjenigen Gemeinden gestattet, denen der beauftragte Polizist nicht zugeteilt ist. Werden solche Personen in einer andern Gemeinde ermittelt, so ist dem stationierten Polizisten Kenntnis zu geben.
+<sup>2</sup> Die Verwendung von Uniform und Waffen erfolgt nach Anweisung des Polizeikommandanten. Vorbehalten bleibt die Vorschrift über den Einsatz von Waffen gemäss Artikel 29 des Polizeigesetzes.
 
-## V A/11/2
+<sup>3</sup> Bei Austritt aus dem Korps entscheidet der Polizeikommandant über die Rückgabe der Uniform, Ausrüstung und Bewaffnung.
 
-### 2 Verhaftungen ausserhalb des Kantons dürfen nur mit Bewilligung der zuständigen auswärtigen Behörden erfolgen. Ausnahmsweise sind in dringenden Fällen, namentlich bei direkter Verfolgung flüchtiger Verbrecher, Grenzüberschreitungen gestattet, unter Mitteilung an die zuständige Behörde, welcher verhaftete Personen zuzuführen sind.
+### Art. 16 <a id="art-16"></a>
 
-#### Gemeinsame Streiftouren
+Rechtsbeistand
 
-##### Art. 26 Gemeinsame Streiftouren mehrerer Polizisten zu Fahndungen oder Erhebungen werden in der Regel durch das Polizeikommando angeordnet. Ohne Einwilligung des Kommandos dürfen solche Diensttouren nicht durchgeführt werden. Diensttouren eines Polizisten in Berge und Alpen sind vorgängig dem Kommando mitzuteilen. <a id="art-26"></a>
+Bei Eröffnung eines Strafverfahrens gegen Korpsangehörige wegen einer Handlung, die sie in Ausübung ihres Dienstes begangen haben, kann ihnen der Polizeikommandant auf Kosten des Kantons einen Rechtsbeistand zur Verfügung stellen.
 
-#### Erste Erhebungen
+## IV. Aufnahme in das Polizeikorps, Rekrutierung
 
-##### Art. 27 <a id="art-27"></a>
+### Art. 17 <a id="art-17"></a>
 
-### 1 Erhält ein Polizist Kenntnis von einem Verbrechen oder Vergehen, so nimmt er die ersten Erhebungen und Feststellungen vor, welche ohne Gefahr nicht verschoben werden können und benachrichtigt sofort das Kommando. Die Spuren der Tat sind aufzunehmen und zu sichern.
+Voraussetzungen
 
-### 2 In den vom Verhöramt zu bestimmenden Fällen avisiert das Kommando unverzüglich den Verhörrichter. Das Kommando setzt nach Bedarf die ihm zur Verfügung stehenden Mittel für Erhebung und Fahndung ein.
-
-### 3 Die Polizisten haben den allenfalls vom Verhöramt direkt erteilten Weisungen bezüglich der weitern Untersuchung oder auch Aufträgen für Leumundserhebungen und Zustellung von Vorladungen Folge zu geben.
-
-### 4 Bei jedem Verkehrsunfall hat die Polizei den Tatbestand aufzunehmen und dem Kommando so rasch als möglich den Rapport zu übermitteln. Ein Doppel davon ist nachher dem Departement zur Prüfung administrativer Massnahmen weiterzuleiten.
-
-### 5 Von Strafanzeigen ist das Original an das Verhöramt und eine Kopie an das Kommando zu leiten. Berichte und Rapporte sind von den Polizisten in der nötigen Anzahl von Exemplaren an das Kommando zu leiten, welches das Original dem Verhöramt übermittelt.
-
-#### Hausdurchsuchung
-
-##### Art. 28 <a id="art-28"></a>
-
-### 1 Das Hausrecht ist gewährleistet. Eine Hausdurchsuchung darf durch die Polizei nur vorgenommen werden, sofern der schrift-
+<sup>1</sup> In das Polizeikorps kann aufgenommen werden, wer das Schweizer Bürgerrecht besitzt, die erforderlichen geistigen, charakterlichen und körperlichen Voraussetzungen erfüllt, mündig ist sowie eine polizeiliche
 
 ## V A/11/2
 
-## liche Befehl einer zuständigen Amtsstelle vorliegt. Die Durchsuchung ist gründlich, nach einem bestimmten Plan und mit aller Schonung von Bewohnern und Sachen durchzuführen. Verschlossene Räume dürfen erst nach erfolgloser Aufforderung an deren Inhaber mit Gewalt geöffnet werden. Zur Hausdurchsuchung ist die Person, deren Räumlichkeiten durchsucht werden oder wenn diese nicht anwesend ist, ein Verwandter, Hausgenosse oder eine Amtsperson beizuziehen. Zur Nachtzeit sowie an Sonn- und Feiertagen darf eine Hausdurchsuchung nur vorgenommen werden, wenn dringende Gefahr besteht.
+oder eine für die Erfüllung der in Frage stehenden Aufgaben ausreichende andere Ausbildung absolviert hat.
 
-### 2 Vor und während der Hausdurchsuchung sind die nötigen Vorsichtsmassnahmen zu treffen, um das Entweichen der aufzusuchenden Person oder das Entfernen und Verändern von Sachen zu verhindern. Über jede Hausdurchsuchung ist ein ausführlicher Bericht zu erstellen, in welchem aufzuführen ist, welche Sachen beschlagnahmt und wo sie aufgefunden worden sind.
+<sup>2</sup> Nicht erforderlich ist das Schweizer Bürgerrecht oder die Absolvierung einer polizeilichen Grundausbildung bei Sicherheitsassistenten und Zivilangestellten.
 
-### 3 Bei Uebertretungen des eidgenössischen und kantonalen Jagdgesetzes wird die Bewilligung zur Durchführung einer Hausdurchsuchung gemäss den einschlägigen Bestimmungen von Artikel 24 des VG zum BG über Jagd und Vogelschutz[^3_bei_uebertretungen_des_eidgenössischen-1]
+### Art. 18 <a id="art-18"></a>
 
-[^3_bei_uebertretungen_des_eidgenössischen-1]: GS VI E/21/1
+Ausbildung
 
-## durch das Polizeikommando, in dringlichen Fällen durch die Polizeivorsteher, ausgestellt.
+<sup>1</sup> Die Ausbildung der Polizeiaspiranten erfolgt in einer anerkannten Polizeischule. Die Voraussetzungen für die Aufnahme entsprechen denjenigen von Artikel 19 Absatz 1 für die Aufnahme in das Polizeikorps.
 
-## II. Spezialdienste
+<sup>2</sup> Die Anstellung der Polizeiaspiranten erfolgt für die Dauer der Grundausbildung an der Polizeischule provisorisch. Deren Bestehen ist zusammen mit den übrigen Qualifikationen massgeblich für die definitive Anstellung.
 
-### Einteilung der Spezialdienste
+### Art. 19 <a id="art-19"></a>
 
-#### Art. 29 <a id="art-29"></a>
+Rückererstattung von Ausbildungskosten
 
-### 1 Die Spezialdienste werden eingeteilt wie folgt:
+<sup>1</sup> Polizeiaspiranten haben sich für vier Jahre bei der Kantonspolizei zu verpflichten. Bei einem vorzeitigen Austritt aus dem Polizeikorps sind die Ausbildungskosten anteilsmässig zurückzuerstatten. Vor Beginn der Polizeischule sind entsprechende Vereinbarungen abzuschliessen.
 
-### 1. Erkennungsdienst:
+<sup>2</sup> Kommt es zu keiner definitiven Anstellung des Polizeiaspiranten, insbesondere weil die Ausbildung abgebrochen oder nicht erfolgreich abgeschlossen wurde, werden die entstandenen Ausbildungskosten zurückgefordert.
 
-### 2 Dem Erkennungsdienst sind folgende Aufgaben übertragen: Daktyloskopierung und Signalementsabnahme eingebrachter Personen, Identitätsfeststellungen, Feststellung unbekannter Täter, Sicherung und Auswertung von Tatortspuren, Durchführung kriminaltechnischer Untersuchungen aller Art, soweit dies nicht Sache des Gerichts-Mediziners oder anderer Spezialexperten ist, Sachfahndung.
+<sup>3</sup> Bei Vorliegen wichtiger Gründe für die Beendigung des Anstellungsverhältnisses kann auf die Rückerstattung der Ausbildungskosten verzichtet werden.
 
-### 3 Der Erkennungsdienst führt die Personal- und Signalementskartenregistratur, Finger- und Handflächenregistratur, Tatortspurenregistratur, Spezialistenregistratur, Sachenregistratur, Straftatenregistratur usw.
+### Art. 20 <a id="art-20"></a>
 
-## V A/11/2
+Amtseid
 
-### 4 Folgende Personen sind erkennungsdienstlich zu behandeln: a. zu einer Zuchthaus- oder Gefängsnisstrafe Verurteilte; b. Personen, die wegen Verbrechen oder Vergehen verhaftet worden sind; c. Personen, die wegen liederlichem Lebenswandel eingebracht worden sind oder in eine Arbeitserziehungsanstalt eingewiesen werden; d. internationale Verbrecher; e. unerwünschte Ausländer; f. gerichtlich oder administrativ des Landes oder des Kantons Verwiesene; g. Personen, deren Indentität nicht feststeht; h. Personen, welche zu Vergleichszwecken daktyloskopiert werden müssen; i. unbekannte Tote.
+<sup>1</sup> Vor der Aufnahme des praktischen Dienstes während der Ausbildung werden die Polizeiaspiranten vom Polizeikommandanten zu gewissenhafter Erfüllung der Dienstpflichten, zur Wahrheit in allen Dienstangaben und Verschwiegenheit in dienstlichen Angelegenheiten zwischenvereidigt.
 
-### 5 Andere Personen dürfen in der Regel nur mit Einwilligung des Verhörrichters erkennungsdienstlich behandelt werden. Die Aufnahmen des Erkennungsdienstes sind zu vernichten, sofern die betreffende Person zu Unrecht erkennungsdienstlich behandelt worden ist.
-
-### 2. Photodienst:
-
-### 6 Dem Photodienst sind folgende Aufgaben übertragen: Photographische und zeichnerische Tatbestandsaufnahmen, Personenphotographie, Durchführung kriminaltechnischer Untersuchungen in Zusammenarbeit mit dem Erkennungsdienst, Aufnahmen.
-
-### 3. Meldedienst:
-
-### 7 Der Meldedienst sammelt und verbreitet polizeiliche Nachrichten. Zu diesem Zwecke stehen ihm hauptsächlich zur Verfügung: Polizeifunk, Fernschreiber, Telephon, Polizeianzeiger.
-
-### 8 Ausschreibungen sämtlicher Amtsstellen sind an das Polizeikommando zu richten. Das Polizeikommando entscheidet, in welchem Polizeianzeiger die Ausschreibung veröffentlicht werden muss.
-
-### 9 Ausschreibungsbegehren und Revokationen sind schriftlich an das Kommando zu richten.
-
-### 4. Verkehrspolizei
-
-### 10 Die Verkehrspolizei hat sich mit der Kontrolle und Überwachung des Strassenverkehrs, Unfallaufnahmen, Verkehrserziehung und Strassensignalisation und dem Parkdienst der Polizeifahrzeuge zu befassen.
-
-### 5. Seepolizei
-
-### 11 Der Seepolizei sind der Seerettungsdienst und die Überwachung der Badestrände am Walen- und Klöntalersee übertra-
+<sup>2</sup> Die neu in das Polizeikorps aufgenommenen Polizisten haben dem Departementsvorsteher folgenden Amtseid zu leisten: «Ich gelobe und schwöre, die Verfassung und verfassungsmässigen Gesetze strenge zu befolgen, die Rechte und Freiheiten des Volkes und der Bürger zu achten und die Vorschriften und Pflichten meines Amtes oder meiner Bedienstung treu und gewissenhaft zu erfüllen, so wahr als ich bitte, dass mir Gott helfe.»
 
 ## V A/11/2
 
-## gen. Der Seepolizei ist ferner in Verbindung mit einem technischen Experten die Kontrolle der Schiffe auf den glarnerischen Gewässern übertragen.
+## V. Arbeitszeit, Mehrstunden, Urlaub, Feiertage
 
-### 6. Nachrichtendienst
+### Art. 21 <a id="art-21"></a>
 
-### 12 Der Nachrichtendienst befasst sich mit allen Handlungen, die gegen die innere und äussere Sicherheit des Staates gerichtet sind.
+Arbeitszeit
 
-### 7. Geschäftskontrolle und Personalaktenarchiv
+<sup>1</sup> Bei der Kantonspolizei wird täglich 8,5 Stunden nach festen Arbeitszeiten gearbeitet.
 
-### 13 In der Geschäftskontrolle werden die Geschäftseingänge sowie die Zwischenverfügungen und Erledigungen vorgemerkt. Im Personalaktenarchiv werden Akten und Kopien, die für das Polizeikommando bestimmt sind, abgelegt.
+<sup>2</sup> Korpsangehörige können auch zu unregelmässigen Zeiten sowie an Feiertagen und arbeitsfreien Tagen zum Einsatz aufgeboten werden.
 
-### 14 Das Polizeikommando entscheidet über die Herausgabe der Personalakten an Amtsstellen.
+<sup>3</sup> Der Polizeikommandant regelt die Einzelheiten der Arbeits- und Dienstplanung. Er kann in besonderen Fällen die Anwendung der Bestimmungen des kantonalen Arbeitszeitreglementes vorsehen.
 
-### 8. Transportdienst
+### Art. 22 <a id="art-22"></a>
 
-### 15 Als Polizeitransporte gelten die begleiteten und unbegleiteten Beförderungen von: a. gerichtspolizeilichen Arrestanten; b. administrativpolizeilichen Arrestanten; c. Bedürftigen.
+Ausgleichsruhetage
 
-#### Organisation der Transporte
+<sup>1</sup> Korpsangehörigen, die während der Feiertage oder an arbeitsfreien Tagen arbeiten müssen, wird entsprechender Ersatz in Form von Ausgleichsruhetagen gewährt.
 
-##### Art. 30 <a id="art-30"></a>
+<sup>2</sup> Es besteht grundsätzlich Anspruch auf zwei Ausgleichsruhetage pro Woche, wobei diese nicht auf einen Samstag, Sonntag oder einen Feiertag gelegt werden müssen.
 
-### 1 Die Polizeitransporte erfolgen nach den Bestimmungen von Bund und Kanton.
+<sup>3</sup> Krankheits- und Unfalltage sowie Urlaubstage, die auf Ausgleichsruhetage fallen, werden nicht nachgewährt.
 
-### 2 Für jeden Transport ist vom Polizeikommandanten ein Transportbefehl auszufertigen.
+### Art. 23 <a id="art-23"></a>
 
-### 3 Personen, welche unbegleitet mit der Bahn transportiert werden, sind vorschriftsgemäss in der Zelle des Gepäckwagens einzuschliessen, unter Meldung an das Zugspersonal und Bekanntgabe des Bestimmungsortes.
+Bezug von Ausgleichsruhetagen
 
-### 4 Der Transportbefehl ist mit allfälligen Effekten dem Zugspersonal zu übergeben.
+<sup>1</sup> Ausgleichsruhetage sind grundsätzlich innerhalb eines Monats zu beziehen. Sie beginnen um 06.00 Uhr eines Tages und enden um 06.00 Uhr des nächsten Tages.
 
-### 5 Weibliche Personen dürfen nicht zusammen mit Männern in der Zelle transportiert werden.
+<sup>2</sup> Über den Zeitpunkt des Bezuges befindet das Polizeikommando im Rahmen der Arbeits- und Dienstplanung. Es berücksichtigt nach Möglichkeit die Wünsche und Bedürfnisse der Korpsangehörigen, wobei der Dienstbetrieb vorgeht.
 
-### 6 Personen, für welche Fluchtgefahr besteht, werden in Begleitung eines Polizisten transportiert, ebenso Personen, deren Zustand es als angezeigt erscheinen lässt (Jugendliche, alte Leute, Gebrechliche, Kranke usw.).
-
-### 7 Der Begleiter ist für den Transport verantwortlich. Er hat die Person samt allfälligen Akten und Effekten der im Transportbefehl angeführten Amtsstelle abzuliefern und dafür eine Bescheinigung zu verlangen.
+<sup>3</sup> Ausgleichsruhetage für an den arbeitsfreien Nachmittagen des 24. und 31. Dezember geleisteten Dienst können beliebig bezogen werden. Gleiches gilt für den Ausgleich der um eine Stunde reduzierten Arbeitszeit vor dem Fahrtsfest, dem Karfreitag, der Auffahrt, dem 1. August und dem 1. November sowie des infolge der festen täglichen Arbeitszeit von 8,5 Stunden zusätzlich geleisteten Dienstes von 0,5 Stunden wöchentlich.
 
 ## V A/11/2
 
-### 8 Sofern kein anderer Befehl vorliegt, sind die Transporte in Zivilkleidung auszuführen.
+### Art. 24 <a id="art-24"></a>
 
-### 9 In der Regel erfolgt der Transport in der zweiten Wagenklasse. Sofern der begleitete Transport in der Zelle des Gepäckwagens durchgeführt werden muss, hat sich der Begleiter ebenfalls im Gepäckwagen aufzuhalten. Er ist für sichere Unterbringung der zu transportierenden Personen verantwortlich.
+Mehrstunden
 
-### 10 Bei Transporten mit Motorfahrzeugen hat nebst dem Fahrzeugführer ein Polizist die Bewachung des Arrestanten zu übernehmen.
+<sup>1</sup> Geleistete Mehrstunden sind grundsätzlich mit Freizeit von gleicher Dauer zu kompensieren, wobei höchstens 40 Mehrstunden auf ein neues Kalenderjahr übertragen werden dürfen.
 
-### 11 Der Polizeibeamte darf sich mit dem Arrestanten nicht über den Gang der Untersuchung unterhalten. Es ist untersagt, unberufene Personen mit dem Arrestanten in Verbindung treten zu lassen. Geständnisse und Angaben von Bedeutung sind dem Polizeikommando auf dem Dienstwege zu melden.
+<sup>2</sup> Die Kompensation von Mehrstunden ist mit dem Polizeikommando frühzeitig abzusprechen.
 
-#### Fesselung
+### Art. 25 <a id="art-25"></a>
 
-##### Art. 31 Die Fesselung von Personen ist gestattet: a. auf besonderen Befehl des zuständigen Gerichtspräsidenten, des Verhörrichters oder des Kommandanten; b. bei Widersetzlichkeit; c. bei Fluchtverdacht; d. bei Transport von Schwerverbrechern. <a id="art-31"></a>
+Abwesenheiten, Urlaube
 
-#### Verfolgung Entwichener
+<sup>1</sup> Abwesenheiten für private Zwecke (gelegentliche Arzt- und Zahnarztbesuche usw.) gelten nicht als Arbeitszeit und haben grundsätzlich ausserhalb derselben zu erfolgen.
 
-##### Art. 32 <a id="art-32"></a>
+<sup>2</sup> Der Bezug von bezahlten Urlaubstagen gemäss Artikel 30 Absatz 1 der Personalverordnung[^art_25-1] ist so früh wie möglich mit dem Polizeikommando abzusprechen.
 
-### 1 Auf dem Transport entwichene Gefangene sind solange zu verfolgen, als begründete Aussicht auf deren Einbringung besteht.
+<sup>3</sup> Unbezahlter Urlaub bis zu einem Monat kann vom Polizeikommandanten gewährt werden, wenn die betrieblichen Verhältnisse es gestatten.
 
-### 2 Bleibt die Verfolgung ergebnislos, sind unverzüglich der nächste Polizeiposten und das Polizeikommando zu verständigen.
+[^art_25-1]: GS II A/6/2 1.7. 2008–33
 
-## III. Ausbildung
+### Art. 26 <a id="art-26"></a>
 
-### Rekrutenschule
+Zeiterfassung
 
-#### Art. 33 <a id="art-33"></a>
+Die Zeiterfassung erfolgt durch alle Mitarbeiter der Kantonspolizei persönlich mit den dafür bestimmten Zeiterfassungsgeräten oder manuell auf Zeiterfassungsbogen. Der Polizeikommandant regelt die weiteren Einzelheiten.
 
-### 1 Die Polizeirekruten werden in einer Rekrutenschule von 12–14 Monaten Dauer für den Polizeidienst vorbereitet. Das Ausbildungsprogramm umfasst theoretische und militärische Ausbildung, körperliche Erziehung und praktischen Polizeidienst.
+## VI. Zuständigkeiten, Verfahren
 
-### 2 Die Prüfungsresultate und die Führung im Allgemeinen sind massgebend für die Aufnahme in das Polizeikorps. Bei Nichteignung erfolgt Entlassung unter Einhaltung der gesetzlichen Kündigungsfrist.
+### Art. 27 <a id="art-27"></a>
 
-## V A/11/2
+Weisungsbefugnisse
 
-### 3 Das in der Rekrutenschule angelegte Theoriematerial bleibt Eigentum des Staates.
+Der Polizeikommandant erlässt die erforderlichen Dienstbefehle und -anweisungen, insbesondere betreffend Führung, Organisation, Rekrutierung, Aus- und Weiterbildung, Kommunikation, Führung im Polizeieinsatz sowie Bekleidung und Ausrüstung.
 
-#### Weiterausbildung
+### Art. 28 <a id="art-28"></a>
 
-##### Art. 34 <a id="art-34"></a>
+Massnahmen bei Verletzung von Pflichten
 
-### 1 Das Polizeikommando ist für die weitere Ausbildung der Korpsangehörigen verantwortlich. Nach Bedarf werden Dienstrapporte angeordnet.
-
-### 2 Korpsangehörige können zum Besuche von Schulen, Kursen, Vorträgen sowie zur Ausbildung bei andern Amtsstellen kommandiert werden.
-
-## IV. Rapport- und Kontrollwesen
-
-### Form der Rapporte
-
-#### Art. 35 Im Polizeirapport sind alle Feststellungen klar, übersichtlich und sachlich zusammenzufassen. Nebensächliches ist wegzulassen. Eigene Wahrnehmungen und fremde Angaben sind auseinanderzuhalten. Die Rapporterstattung erfolgt im Übrigen nach besonderen Dienstvorschriften. <a id="art-35"></a>
-
-### Registratur
-
-#### Art. 36 Die Registrierung der Akten auf den einzelnen Stationen hat nach den durch das Polizeikommando erteilten Weisungen zu erfolgen. <a id="art-36"></a>
-
-### Inspektion
-
-#### Art. 37 In jeder Polizeistation wird jährlich wenigstens eine Inspektion durchgeführt. Über die Erfüllung der Dienstpflichten, Zustand der Bewaffnung, Ausrüstung und Bekleidung sowie die Nachführung der verschiedenen Registraturen, Kontrollen usw. ist dem Polizeikommando schriftlich Bericht zu erstatten. <a id="art-37"></a>
-
-## V. Bekleidung, Bewaffnung und Ausrüstung
-
-### Abgabe der Ausrüstung und Kontrolle
-
-#### Art. 38 Den Korpsangehörigen werden auf Kosten des Kantons Uniform, Waffen und Ausrüstungsgegenstände abgegeben. Die Uniformierung, Bewaffnung und Ausrüstung erfolgt gemäss Weisung des Departements durch das Kommando. Jedes Jahr findet eine Waffen- und Kleiderinspektion statt. <a id="art-38"></a>
-
-### Pflege der Ausrüstung
-
-#### Art. 39 Die Korpsangehörigen sind verpflichtet, zu den gefassten Gegenständen Sorge zu tragen. Ausrüstungsgegenstände, <a id="art-39"></a>
+Der Polizeikommandant kann Mitarbeitern der Kantonspolizei, die ihre Pflichten vorsätzlich oder fahrlässig verletzen schriftliche Verweise erteilen
 
 ## V A/11/2
 
-## welche infolge mangelhafter Pflege ersetzt werden müssen, gehen zu Lasten des betr. Korpsangehörigen.
+oder deren Versetzung anordnen. Für weitergehende Disziplinarmassnahmen ist das Departement zuständig.
 
-### Rückgabe von Ausrüstungsgegenständen
+### Art. 29 <a id="art-29"></a>
 
-#### Art. 40 Bei vorzeitigem Austritt aus dem Korps entscheidet die Polizeidirektion, wieweit Bekleidung, Bewaffnung und Ausrüstung zurückzugeben sind. <a id="art-40"></a>
+Massnahmen zur Wahrung der inneren Sicherheit
 
-## VI. Ferien, Ruhetage, Krankheit
+Zuständig für polizeiliche Massnahmen gemäss Artikel 24b (Rayonverbot), 24d (Meldeauflage) und 24e (Polizeigewahrsam) des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit ist die Kantonspolizei.
 
-### Ferien
+### Art. 30 <a id="art-30"></a>
 
-#### Art. 41 Die Ferien richten sich nach dem Gesetz über die Behörden und Beamten des Kantons Glarus[^art_41-1]. Sie sind auf das ganze Jahr <a id="art-41"></a>
+Überwachung des Fernmeldeverkehrs bei einer Notsuche
 
-[^art_41-1]: GS II A/1/2; nun GS II A/6/1 Personalgesetz
+<sup>1</sup> Zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gestützt auf das Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs ist die Kantonspolizei zuständig.
 
-## so zu verteilen, dass sich die Korpsangehörigen gegenseitig vertreten können und der Dienstbetrieb keine Einbusse erleidet.
+<sup>2</sup> Die Überwachungsanordnung ist dem Kantonsgerichtspräsidenten innert 24 Stunden zur Genehmigung zu unterbreiten.
 
-### Ruhetage
+### Art. 31 <a id="art-31"></a>
 
-#### Art. 42 Der Regierungsrat bestimmt die Zahl der Ruhetage. <a id="art-42"></a>
+Auflagen
 
-### Meldepflicht bei Krankheit und Unfall
+Die Kantonspolizei kann im Rahmen der Erfüllung ihrer gesetzlichen Aufgaben, für die Durchführung von Veranstaltungen sowie die Erteilung von Bewilligungen Auflagen machen.
 
-#### Art. 43 Für die Meldepflicht bei Krankheit und Unfall gilt das Gesetz über die Behörden und Beamten des Kantons Glarus. <a id="art-43"></a>
+## VII. Zusammenarbeit mit Ortsgemeinden
 
-### Dienstregelung
+### Art. 32 <a id="art-32"></a>
 
-#### Art. 44 Das Kommando regelt den Einsatz für Stellvertretungen. Alle Korpsangehörigen sind auch in der dienstfreien Zeit, ausgenommen die Ferien- und Ruhetage, auf Pikett gestellt. <a id="art-44"></a>
+Die Kantonspolizei kann nach Rücksprache mit dem Departement mit den Gemeinden gegen kostendeckende Entschädigung spezifische Dienstleistungspakete im Bereich der polizeilichen Aufgaben vereinbaren.
 
-## VII. Disziplinarwesen
+## VIII. Bearbeiten von Personendaten
 
-### Disziplinarregelung
+### Art. 33 <a id="art-33"></a>
 
-#### Art. 45 Korpsangehörige, welche ihrer Dienstpflicht nicht nachkommen, sich gegen ihre Vorgesetzten nicht korrekt benehmen, werden gemäss Artikel 10 der VO disziplinarisch bestraft. <a id="art-45"></a>
+Geltungsbereich
 
-## VIII. Inkrafttreten
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bearbeitung von personen-, fall- und sachbezogener Daten durch die Kantonspolizei, soweit sie nicht als Gerichtspolizei tätig ist.
 
-### Schlussbestimmungen
+<sup>2</sup> Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung[^art_33-1]. Dies betrifft sämtliche Daten, welche zur Abklärung einer strafbaren Handlung erhoben werden.
 
-#### Art. 46 <a id="art-46"></a>
-
-### 1 Dieses Dienstreglement ersetzt die Verordnung über die Dienstobliegenheiten der Landjäger, erlassen vom Regierungsrat am 22. August 1923[^1_dieses_dienstreglement_ersetzt_die_ver-1].
-
-[^1_dieses_dienstreglement_ersetzt_die_ver-1]: LB 2 14 7.5.2006–30/31
-
-### 2 Es tritt am 1. Januar 1965 in Kraft.
+[^art_33-1]: GS III F/1
 
 ## V A/11/2
 
-## IX. Vorläufige Übergangsbestimmung
+### 3 Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die bundesrechtlichen Bestimmungen.
 
-### Art. 47 Die von der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren am 11. April 2002 gutgeheissenen Richtlinien betreffend die zwangsweise Rückführung auf dem Luftweg sind als vorläufige Übergangsbestimmung anzuwenden, soweit sie kantonalem Recht nicht widersprechen. <a id="art-47"></a>
+#### Art. 34 Datenerhebung <a id="art-34"></a>
+
+### 1 Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres gesetzlichen Auftrags aus offenen, privaten und amtlichen Quellen erheben oder entgegennehmen.
+
+### 2 Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-, Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren anfragen.
+
+### 3 Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei relevante Daten im Abrufverfahren zugänglich machen.
+
+#### Art. 35 Datenzugriff <a id="art-35"></a>
+
+### 1 Mitarbeitende der Kantonspolizei haben Zugang zu den Daten, soweit dies für die Erfüllung gerichts- oder sicherheitspolizeilicher Aufgaben notwendig ist.
+
+### 2 Das Polizeikommando regelt die Verantwortlichkeiten und weiteren Einzelheiten.
+
+#### Art. 36 Datenaufbewahrung, Löschung <a id="art-36"></a>
+
+### 1 Sicherheitspolizeiliche Daten sind zu vernichten, sofern innert fünf Jahren keine sicherheitsrelevanten Erkenntnisse mehr anfallen.
+
+### 2 Verwaltungspolizeiliche Daten unterliegen keinen Löschungsfristen.
+
+#### Art. 37 Organisation, Aufsicht <a id="art-37"></a>
+
+### 1 Für die Datensicherheit gelten die allgemeinen kantonalen Vorschriften.[^1_für_die_datensicherheit_gelten_die_all-1]
+
+[^1_für_die_datensicherheit_gelten_die_all-1]: GS I F 1.7. 2008–33
+
+### 2 Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie trifft die notwendigen Massnahmen zum Schutz der Daten vor unberechtigtem Zugriff und Verlust.
+
+## V A/11/2
+
+## IX. Schlussbestimmungen
+
+### Art. 38 <a id="art-38"></a>
+
+Übergangsbestimmungen
+
+Die Überführung der Dienstgrade in die neue Gradstruktur gemäss den Artikeln 5 ff. erfolgt auf den 1. Januar 2010 (Zeitpunkt auf den die Löhne der Staatsangestellten gemäss Art. 29 Abs. 3 Lohnverordnung in die neuen Lohnbänder überführt werden). Bis zu diesem Zeitpunkt gilt insoweit das bisherige Recht.
+
+### Art. 39 <a id="art-39"></a>
+
+Änderung bisherigen Rechts
+
+Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben: a. Dienstreglement vom 30. November 1964 für das Polizeikorps des Kantons Glarus; b. Reglement vom 1. Dezember 1997 über die Beförderungen bei der Kantonspolizei (mit Ausnahme der Übergangsregelung gemäss Art. 38 der vorliegenden Verordnung); c. Verordnung vom 20. Dezember 1988 über die Arbeitszeit, Ruhetage, Ferien und Urlaube der Angehörigen der Kantonspolizei Glarus; d. sämtliche weiteren im Widerspruch mit dieser Verordnung stehenden Bestimmungen und Beschlüsse zur Kantonspolizei.
+
+### Art. 40 <a id="art-40"></a>
+
+Inkrafttreten
+
+Der Regierungsrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Mai 2008[^art_40-1]
+
+[^art_40-1]: B des RR vom 29. April 2008
