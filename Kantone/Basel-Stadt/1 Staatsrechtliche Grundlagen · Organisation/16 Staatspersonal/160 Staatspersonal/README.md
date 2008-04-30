@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [160.100](160.100%20Verordnung%20%C3%BCber%20die%20Personaldienste%20des%20Kantons%20Basel-Stadt%20%28Human%20Resources%20Management-Verordnung%29.md) | Verordnung über die Personaldienste des Kantons Basel-Stadt | Human Resources Management-Verordnung | 2005-01-01 | 2005-01-01 |
+| [160.100](160.100%20Verordnung%20%C3%BCber%20die%20Personaldienste%20des%20Kantons%20Basel-Stadt%20%28Human%20Resources%20Management-Verordnung%29.md) | Verordnung über die Personaldienste des Kantons Basel-Stadt | Human Resources Management-Verordnung | 2005-01-01 | 2008-05-01 |
