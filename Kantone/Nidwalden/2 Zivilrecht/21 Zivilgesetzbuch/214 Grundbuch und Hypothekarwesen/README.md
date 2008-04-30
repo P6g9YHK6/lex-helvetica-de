@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [214.1](214.1%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28Grundbuchgesetz%2C%20GBG%29.md) | Gesetz über das Grundbuch | Grundbuchgesetz, GBG | 2002-01-01 | 2002-01-01 |
-| [214.11](214.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28Kantonale%20Grundbuchverordnung%2C%20kGBV%29.md) | Vollziehungsverordnung zum Gesetz über das Grundbuch | Kantonale Grundbuchverordnung, kGBV | 1998-02-13 | 1998-02-13 |
+| [214.11](214.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28Kantonale%20Grundbuchverordnung%2C%20kGBV%29.md) | Vollziehungsverordnung zum Gesetz über das Grundbuch | Kantonale Grundbuchverordnung, kGBV | 1998-02-13 | 2008-05-01 |
 | [214.12](214.12%20Vollzugsverordnung%20%C3%BCber%20die%20Grundbuchgeb%C3%BChren%20%28Grundbuchgeb%C3%BChrenverordnung%2C%20GBGebV%29.md) | Vollzugsverordnung über die Grundbuchgebühren | Grundbuchgebührenverordnung, GBGebV | 2002-01-01 | 2002-01-01 |
 | [214.2](214.2%20Gesetz%20%C3%BCber%20Geoinformation%20%28Kantonales%20Geoinformationsgesetz%2C%20kGeoIG%29.md) | Gesetz über Geoinformation | Kantonales Geoinformationsgesetz, kGeoIG | 1999-01-01 | 2007-01-01 |
 | [214.21](214.21%20Verordnung%20%C3%BCber%20die%20Erhebung%20und%20Schreibweise%20der%20Lokalnamen%20%28Nomenklaturverordnung%29%20%282002%29.md) | Verordnung über die Erhebung und Schreibweise der Lokalnamen | Nomenklaturverordnung | 2002-01-01 | 2002-01-01 |
