@@ -3,394 +3,286 @@ canton: "LU"
 nr: "372a"
 title: "Verordnung über den Zivilschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/372a"
-version_date: "2007-07-01"
+version_date: "2008-05-01"
 type: "Verordnung"
 adopted: "2008-04-08"
 in_force_since: "2007-07-01"
 source_format: "pdf"
 ---
 
-# Verordnung über zivile Schutzmassnahmen
+## Nr. 372a Verordnung über den Zivilschutz 
 
-## vom 15. Dezember 1987*
+## vom 8. April 2008* (Stand 1. Mai 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 28 des Gesetzes über zivile Schutzmassnahmen 1 ,
+gestützt auf die §§ 1 Absatz 2, 3 Absatz 2, 4 Absatz 1, 5 Absatz 2, 7 Absatz 3 und 11 Absatz 2 des Gesetzes über den Zivilschutz vom 19. Juni 2007[^vom_8_april_2008_stand_1_mai_2008-1] auf Antrag des Justiz- und Sicherheitsdepartementes,
 
-## auf Antrag des Militärdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_8_april_2008_stand_1_mai_2008-1]: SRL Nr. 372. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## I. Zivilschutz
+## I. Zuständigkeiten
 
-## 1. Allgemeine Zuständigkeitsordnung
+### ,
 
-### § 1 <a id="art-1"></a>
+#### § 1 <a id="art-1"></a>
 
-Justiz- und Sicherheitsdepartement 2
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist das zuständige Departement gemäss dem Gesetz über den Zivilschutz, sofern nicht etwas anderes vorgesehen ist.
 
-## Das Justiz- und Sicherheitsdepartement 2 ist zuständig für alle Entscheide und Massnahmen, die nicht einer andern Instanz zugewiesen sind.
+<sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug vollzieht alle Aufgaben im Zusammenhang mit dem Gesetz und der Verordnung über den Zivilschutz, wenn nichts anderes vorgesehen ist. Sie ist auch die fachlich zuständige Behörde nach Bundesrecht.
+
+## II. Organisation und Material
 
 ### § 2 <a id="art-2"></a>
 
-Dienststelle Militär, Zivilschutz und Justizvollzug 3
+2
 
-## 1 Die Dienststelle Militär, Zivilschutz und Justizvollzug 3 ist Leitungs- und Vollzugsorgan. Sie kontrolliert die Massnahmen der Gemeinden, Betriebe und Privaten.
+<sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug legt auch die Dienstgrade im Zivilschutz fest.
 
-## 2 Sie ist die fachlich vorgesetzte Dienststelle für die Ortschefs, Zivilschutzstellenleiter und die regionalen Ausbildungschefs.
+### Zivilschutzkommando
 
-## 3 Sie vollzieht die eidgenössische Zivilschutzverordnung (ZSV) 4 und die eidgenössische Schutzbautenverordnung (BMV) 5 , soweit der Vollzug nicht Sache des Bundes oder der Gemeinden ist.
+#### § 3 <a id="art-3"></a>
 
-## 4 Sie kann Weisungen administrativer, organisatorischer und technischer Art erlassen.
+<sup>1</sup> Das Zivilschutzkommando setzt sich aus einem Zivilschutzkommandanten oder einer Zivilschutzkommandantin und mindestens einer Zivilschutzkommandanten- Stellvertretung zusammen.
 
-## 5 In die Zuständigkeit der Dienststelle fallen die folgenden Entscheide:
+<sup>2</sup> Kader und Spezialistinnen und Spezialisten dürfen erst nach absolvierter funktionsbezogener Ausbildung befördert werden.
 
-## a. Bezeichnung grösserer Gemeinden als Leitgemeinden mit Dienstleistungsfunktionen gegenüber kleineren Anschlussgemeinden ohne die erforderliche Infrastruktur gemäss Artikel 17 Bundesgesetz über den Zivilschutz (ZSG) 6 ,
+<sup>3</sup> Der Kommandant oder die Kommandantin und deren Stellvertretung sind fachlich der Dienststelle Militär, Zivilschutz und Justizvollzug, ansonsten der Gemeinde unterstellt.
 
-## b. Zustimmung zur freiwilligen Errichtung einer Betriebsschutzorganisation gemäss Artikel 18 Absatz 3
+### Kontrollführung und Administration
 
-## ZSG,
+#### § 4 <a id="art-4"></a>
 
-## c. endgültiger Entscheid über Beschwerden wegen der Übertragung von Funktionen gemäss Artikel 82 Absatz 2 ZSG,
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug führt die Kontrolle über alle Schutzdienstpflichtigen und Freiwilligen und teilt den Zivilschutzorganisationen das Personal gemäss Gliederung und Soll-Bestand zu.
 
-## d. abweichende Regelungen über die Einteilung von Dienstpflichtigen gemäss Artikel 42 Absatz 2 ZSG,
+<sup>2</sup> Die Zivilschutzorganisation ist für die Administration der zugewiesenen Schutzdienstpflichtigen verantwortlich. Die Administration ist fachlich der Dienststelle Militär, Zivilschutz und Justizvollzug unterstellt.
 
-## e. endgültiger Entscheid über Einteilung, Entlassung und Ausschluss von Dienstpflichtigen gemäss Artikel 45 Absatz 1 ZSG,
+<sup>3</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug stellt die entsprechenden Datensätze zur Verfügung.
 
-## f. Entscheid über eine Dispensation von Instruktionsdiensten nach Erlass eines Aufgebotes gemäss Artikel 53 und 54 ZSG,
+### Ärztliche Beurteilung der Schutzdienstpflichtigen
 
-## g. Zustimmung betreffend Zurverfügungstellung von Zivilschutzanlagen und Einrichtungen an die Armee gemäss Artikel 76 Absatz 3 ZSG,
+#### § 5 <a id="art-5"></a>
 
-## h. Bestimmung der baulichen Massnahmen für Bauten ohne Kellergeschoss gemäss Artikel 2 Absatz 2 des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz (BMG) 7 ,
+<sup>1</sup> Für die Neubeurteilung der Schutzdiensttauglichkeit ist der Dienststelle Militär, Zivilschutz und Justizvollzug ein schriftliches Gesuch mit den erforderlichen Belegen einzureichen.
 
-## i. Ausnahmen von der Baupflicht gemäss Artikel 2 Absatz 3 BMG,
+<sup>2</sup> Die aufbietende Stelle bezeichnet einen Kursarzt oder eine Kursärztin für die Beurteilung der Dienstfähigkeit vor und während der Dienstleistung. Die Dienststelle Militär, Zivilschutz und Justizvollzug erlässt dazu Weisungen.
 
-## k. Befreiung der Gemeinden von der Pflicht zur Bereitstellung öffentlicher Schutzräume gemäss Artikel 4 Absatz 3 BMG.
+### 3
 
-## 2. Ausbildung
+#### § 6 <a id="art-6"></a>
 
-### § 3 <a id="art-3"></a>
-
-Ausbildungskonzept
-
-## 1 Die Dienststelle Militär, Zivilschutz und Justizvollzug stellt ein langfristiges Ausbildungskonzept auf, das die Ausbildungsziele sowie den Umfang und die Durchführung der Ausbildung im kantonalen, regionalen und kommunalen Bereich festhält.
-
-## 2 Die Gemeinden und Regionen legen ihre Ausbildungsprogramme im Rahmen des kantonalen Ausbildungskonzeptes fest. Diese sind über den regionalen Ausbildungschef der Dienststelle Militär, Zivilschutz und Justizvollzug zur Genehmigung vorzulegen. Vom Konzept darf nur mit Zustimmung der Dienststelle Militär, Zivilschutz und Justizvollzug abgewichen werden.
-
-### § 4 <a id="art-4"></a>
-
-Zuständigkeit für die Ausbildung
-
-## 1 Der Kanton bildet alle Vorgesetzten und Spezialisten der Zivilschutzorganisation aus, soweit dies nicht Sache des Bundes ist. Er behält sich vor, spezielle Einführungskurse auf seine Kosten selber durchzuführen.
-
-## 2 Die Gemeinden bilden die übrigen Angehörigen der Zivilschutzorganisation aus und führen insbesondere die Einführungskurse für neu eingeteilte Zivilschutzpflichtige gemäss Artikel 53 Absatz 1 ZSG und die Übungen und Rapporte gemäss Artikel 54 ZSG durch.
-
-## 3 Die Betriebe bilden die übrigen Angehörigen der Betriebsschutzorganisationen aus. Die Gemeinden können diese Ausbildung im Einvernehmen mit der Dienststelle Militär, Zivilschutz und Justizvollzug selbst durchführen. Die Kosten können den Betrieben belastet werden.
-
-### § 5 <a id="art-5"></a>
-
-Ausbildung durch den Kanton
-
-## 1 Die Dienststelle Militär, Zivilschutz und Justizvollzug führt die Ausbildung, für die der Kanton zuständig ist, durch.
-
-## 2 Sie ermittelt bei den Gemeinden die jährlichen Ausbildungsbedürfnisse und legt die Instruktionsdienste fest.
-
-## 3 Die Ausbildung findet in der Regel im kantonalen Ausbildungszentrum statt. Im Einvernehmen mit den Gemeinden und auf Kosten des Kantons können sie auch auf regionalen Ausbildungszentren durchgeführt werden.
-
-### § 6 <a id="art-6"></a>
-
-Ausbildung durch die Gemeinden
-
-## 1 Die Gemeinden führen in der Regel die Einführungskurse gemäss Artikel 53 ZSG im regionalen Ausbildungszentrum durch.
-
-## 2 Vorbereitung, Durchführung und Auswertung von Übungen und Rapporten erfolgen in der Regel in der Gemeinde.
-
-## 3 Zusätzliche, über das Ausbildungskonzept hinausgehende Dienstanlässe bedürfen der Bewilligung durch die Dienststelle Militär, Zivilschutz und Justizvollzug. Die Bewilligung kann verweigert werden, wenn die Notwendigkeit nicht ausgewiesen ist.
-
-## 4 Die Dienststelle Militär, Zivilschutz und Justizvollzug ist befugt, im Einvernehmen mit dem Justiz- und Sicherheitsdepartement örtliche und überörtliche Übungen, allenfalls unter Mitwirkung von Luftschutztruppen, anzuordnen.
+## III. Ausbildung, Einsatz und Aufgebot
 
 ### § 7 <a id="art-7"></a>
 
-Ausbildung durch die Betriebe
-
-## Die Ausbildung der Betriebsschutzorganisationen hat in Zusammenarbeit mit der Zivilschutzorganisation zu erfolgen. Übungen sind unter Aufsicht der Zivilschutzorganisation durchzuführen.
-
-## 3. Ausbildungsregionen und regionale Ausbildungszentren
+Grundausbildung Die Grundausbildung dauert zwei Wochen.
 
 ### § 8 <a id="art-8"></a>
 
-Ausbildungsregionen
+Ausbildungskonzepte
 
-## 1 Es bestehen vier Ausbildungsregionen.
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug erstellt das Ausbildungskonzept für die Grundausbildung, die Zusatzausbildung, die Kaderausbildung und die Weiterbildung.
 
-## 2 Die Ausbildungsregion See umfasst die Trägergemeinde Luzern mit den Anschlussgemeinden Greppen, Horw, Kriens, Littau, Malters, Meggen, Schwarzenberg, Vitznau und Weggis.
+<sup>2</sup> Die Zivilschutzorganisation legt das Ausbildungskonzept für den Wiederholungskurs aufgrund der Qualitätsvorgaben der Dienststelle Militär, Zivilschutz und Justizvollzug fest.
 
-## 3 Die Ausbildungsregion Süd umfasst die Trägergemeinde Schüpfheim mit den Anschlussgemeinden
+<sup>3</sup> Das Justiz- und Sicherheitsdepartement genehmigt die Ausbildungskonzepte.
 
-## Doppleschwand, Entlebuch, Escholzmatt, Flühli, Hasle, Marbach, Romoos, Werthenstein und Wolhusen.
-
-## 4 Die Ausbildungsregion West umfasst die Trägergemeinde Schötz mit den Anschlussgemeinden Alberswil, Altbüron, Altishofen, Büron, Buttisholz, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Fischbach, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hergiswil, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Reiden, Roggliswil, Ruswil, Schenkon, Schlierbach, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Wikon, Willisau, Winikon und Zell. 8 
-
-## 5 Die Ausbildungsregion Ost umfasst die Trägergemeinde Hitzkirch mit den Anschlussgemeinden Adligenswil, Aesch, Altwis, Ballwil, Beromünster, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gelfingen, Gisikon, Gunzwil, Hämikon, Hildisrieden, Hochdorf, Hohenrain, Honau, Inwil, Meierskappel, Mosen, Müswangen, Neudorf, Pfeffikon, Rain, Retschwil, Rickenbach, Römerswil, Root, Rothenburg, Schongau, Sulz und Udligenswil. 9 
-
-## 6 Die Gemeinden regeln ihre Verhältnisse in der Ausbildungsregion selber. Eine Gemeinde kann sich nur mit Zustimmung des Justiz- und Sicherheitsdepartementes einer andern Region anschliessen.
+<sup>4</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug erstattet dem Justiz- und Sicherheitsdepartement periodisch Bericht über die Zielerreichung.
 
 ### § 9 <a id="art-9"></a>
 
-Ausbildungszentren
+Aufgebot
 
-## Die zu einer Ausbildungsregion zusammengeschlossenen Gemeinden betreiben gemeinsam ein Ausbildungszentrum.
+<sup>1</sup> Die aufbietende Stelle informiert die Schutzdienstpflichtigen in der Regel bis spätestens 30. November des Vorjahres mit einer Dienstvoranzeige über die geplanten Dienstleistungen.
+
+<sup>2</sup> Sie stellt den Schutzdienstpflichtigen das Aufgebot für alle Ausbildungsdienste und für die Einsätze zu Gunsten der Gemeinschaft mindestens sechs Wochen vor Dienstbeginn zu.
 
 ### § 10 <a id="art-10"></a>
 
-Leitung und Ausbildung
-
-## 1 Die Leitung des regionalen Ausbildungszentrums obliegt einem von den Gemeinden ernannten regionalen Ausbildungschef. Fachtechnisch untersteht der regionale Ausbildungschef der kantonalen Dienststelle Militär, Zivilschutz und Justizvollzug.
-
-## 2 In den regionalen Ausbildungszentren bilden haupt- oder nebenamtliche Instruktoren die Zivilschutzpflichtigen aus.
-
-## 4. Gemeinsame Anlagen und Einrichtungen der Zivilschutz-organisation
+4
 
 ### § 11 <a id="art-11"></a>
 
-Bestimmung des Standortes und der Trägergemeinde
+Einsätze zu Gunsten der Gemeinschaft
 
-## 1 Das Justiz- und Sicherheitsdepartement bestimmt Standort und Trägergemeinde für Anlagen und Einrichtungen der örtlichen Schutzorganisation, die mehreren Gemeinden zur Verfügung stehen sollen (Artikel 17 ZSG).
+<sup>1</sup> Die Schutzdienstpflichtigen können pro Jahr für höchstens zwei Wochen zu Einsätzen zu Gunsten der Gemeinschaft aufgeboten werden. Die Dienststelle Militär, Zivilschutz und Justizvollzug kann Ausnahmen bewilligen.
 
-## 2 Bei der Wahl des Standortes sind zivilschutztaktische und geographische Gesichtspunkte zu berücksichtigen.
+<sup>2</sup> Die Kosten für die Einsätze zu Gunsten der Gemeinschaft sind vorgängig zu schätzen. Die Dienststelle Militär, Zivilschutz und Justizvollzug oder die Zivilschutzorganisation legt die Höhe des Kostenanteils fest, der durch den Verursacher oder die Verursacherin des Einsatzes zu übernehmen ist.
 
-## 3 Die betroffenen Gemeinden sind vor dem Entscheid anzuhören.
+<sup>3</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug kann Zivilschutzorganisationen zu Einsätzen zu Gunsten der Gemeinschaft im kantonalen und nationalen Interesse verpflichten.
 
 ### § 12 <a id="art-12"></a>
 
-Regelung der rechtlichen Verhältnisse
+Meldung über Ausbildung und Einsätze
 
-## 1 Die beteiligten Gemeinden regeln die rechtlichen Verhältnisse für den Bau, den Unterhalt und die Benützung der gemeinsamen Anlagen und Einrichtungen durch öffentlich-rechtlichen Vertrag. Dieser bedarf der Genehmigung des Justiz- und Sicherheitsdepartementes.
+<sup>1</sup> Die Zivilschutzorganisationen melden der Dienststelle Militär, Zivilschutz und Justizvollzug im Jahr vor der Durchführung die geplanten Wiederholungskurse und Einsätze zur Bewilligung an.
 
-## 2 Wenn zwischen den beteiligten Gemeinden innert nützlicher Frist keine vertragliche Regelung zustande kommt, ordnet das Justiz- und Sicherheitsdepartement die Rechtsverhältnisse.
+<sup>2</sup> Kurzfristig angeordnete zusätzliche Wiederholungskurse und Einsätze bedürfen ebenfalls der vorgängigen Bewilligung der Dienststelle Militär, Zivilschutz und Justizvollzug.
+
+<sup>3</sup> Die Abrechnungen der Wiederholungskurse und Einsätze sind der Dienststelle Militär, Zivilschutz und Justizvollzug innert zweier Wochen einzureichen.
+
+## IV. Schutzbauten, Kulturgüter und Alarmierung
 
 ### § 13 <a id="art-13"></a>
 
-Trägergemeinde und Baukommission
+Schutzanlagen
 
-## 1 Die Trägergemeinde erstellt die Anlagen und Einrichtungen als Bauherrin. Der Gemeinderat der Trägergemeinde gibt den Gemeinderäten der angeschlossenen Gemeinden Gelegenheit, vor der Beschlussfassung zum Bauprojekt und zum Kostenvoranschlag Stellung zu nehmen.
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Umnutzung der Schutzanlagen.
 
-## 2 Der Gemeinderat der Trägergemeinde lässt sich bei der Ausführung des Bauvorhabens durch eine besondere Baukommission beraten. Die Gemeinderäte der angeschlossenen Gemeinden ordnen je einen Vertreter in diese Kommission ab.
+<sup>2</sup> Die Gemeinden sind für die Wartung und den Unterhalt der Schutzanlagen gemäss den Vorgaben des Bundes zuständig.
 
-### § 14 <a id="art-14"></a>
+### 5
 
-Baukosten
+#### § 14 <a id="art-14"></a>
 
-## 1 Die Trägergemeinde beschafft die für die Ausführung des Bauvorhabens erforderlichen finanziellen Mittel.
+<sup>3</sup> Sie stellt die erforderliche Software zur Verfügung und erlässt Weisungen über die Zusammenarbeit zwischen Kanton und Gemeinden.
 
-## 2 Die nach Abzug der Bundes- und Kantonsbeiträge verbleibenden subventionsberechtigten Kosten sind unter den beteiligten Gemeinden im Verhältnis der der Anlage oder Einrichtung zugewiesenen Einwohner zu verteilen. Die nicht subventionsberechtigten Kosten gehen ausschliesslich zu Lasten der Trägergemeinde.
+### Ersatzbeiträge
 
-## 3 Die angeschlossenen Gemeinden haben ihre Kostenanteile der Trägergemeinde zu dem von der Kantonalbank für Gemeindekredite geltenden Zinsfuss zu verzinsen und spätestens innert 15 Jahren abzuzahlen.
+#### § 15 <a id="art-15"></a>
 
-### § 15 <a id="art-15"></a>
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bestimmt, ob Schutzräume gebaut oder Ersatzbeiträge entrichtet werden müssen.
 
-Unterhalt
+<sup>2</sup> Die Höhe der Ersatzbeiträge richtet sich nach dem Anhang dieser Verordnung.
 
-## 1 Die Trägergemeinde hat die Anlagen und Einrichtungen vorschriftsgemäss zu unterhalten.
+<sup>3</sup> Die Gemeinde stellt bei der Dienststelle Militär, Zivilschutz und Justizvollzug mit den erforderlichen Unterlagen ein Gesuch über die Verwendung der Ersatzbeiträge.
 
-## 2 Die Unterhaltskosten werden unter alle beteiligten Gemeinden im Verhältnis der zugewiesenen Einwohner verteilt.
+<sup>4</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Verwendung der Ersatzbeiträge nach folgender Prioritätenordnung, wobei die Finanzierung für die nächsten Jahre für die jeweils vorgehenden Aufgaben nachgewiesen sein muss: a. Erstellung, Ausrüstung, Betrieb, Unterhalt und Werterhaltung der öffentlichen Schutzräume, b. Betriebs- und Unterhaltskosten der Schutzanlagen, soweit sie den jährlichen Pauschalbeitrag des Bundes übersteigen, c. Alarmierungs- und Telematikeinrichtungen, d. Zivilschutzmaterial und Fahrzeuge, e. Kosten weiterer Zivilschutzmassnahmen, wie Beiträge der Gemeinden an die Zivilschutzorganisation.
 
-### § 16 <a id="art-16"></a>
+### Kulturgüterschutz
 
-Zuteilung des Personals
+#### § 16 <a id="art-16"></a>
 
-## 1 Zur Sicherstellung des Betriebes haben die beteiligten Gemeinden das notwendige Personal zuzuteilen.
+<sup>1</sup> Die Gemeinden erstellen das Inventar der beweglichen und unbeweglichen, der privaten und öffentlichen lokalen Kulturobjekte der Kategorie C unter Beratung der kantonalen Denkmalpflege.
 
-## 2 Die Personalzuteilungen der Gemeinden richten sich soweit möglich nach der einer Anlage zugewiesenen Anzahl Einwohner.
+<sup>2</sup> Die Zivilschutzorganisationen sind für die Planung und Durchführung der Evakuation oder der Sicherung im Katastrophenfall der internationalen (AA), nationalen (A), regionalen (B) und lokalen (C) Kulturgüter verantwortlich. Die Evakuation und die Sicherung der AA-, A- und B-Objekte sind im Einvernehmen mit der kantonalen Denkmalpflege zu planen.
 
-## 3 Die kantonale Dienststelle Militär, Zivilschutz und Justizvollzug überwacht die Zuteilung des Personals und trifft nach Rücksprache mit den Ortschefs die notwendigen Anordnungen.
+#### § 17 <a id="art-17"></a>
 
-## 5. Verschiedene Bestimmungen
+6
 
-### § 17 <a id="art-17"></a>
+<sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug führt das Inventar der Alarmierungsmittel und ist für die Koordination unter den Partnerorganisationen zuständig.
 
-Aufgebot und Alarmierung
-
-## Das Aufgebot des Zivilschutzes durch den Kanton und die Gemeinden erfolgt nach den Regeln des Bundesrechts gemäss Artikel 31–36 der Verordnung über den Zivilschutz (ZSV).
+## V. Strafbestimmungen
 
 ### § 18 <a id="art-18"></a>
 
-Erstellung gemeinsamer Schutzräume
+<sup>1</sup> Widerhandlungen gegen die Strafbestimmungen gemäss den Artikeln 68 und 69 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002[^art_18-1]  sind der Dienststelle Militär, Zivilschutz und Justizvollzug durch die Zivilschutzorganisationen zu melden. Diese leitet die Anzeige den zuständigen Untersuchungsbehörden weiter.
 
-## 1 Der Gemeinderat kann anordnen, dass gemeinsame Schutzräume (Sammelschutzräume) erstellt werden (Artikel 2 Absatz 4 BMG). Anstelle des Gemeinderates kann die Dienststelle Militär, Zivilschutz und Justizvollzug diese Anordnung treffen.
+<sup>2</sup> Bei leichten Fällen kann die Zivilschutzorganisation auf eine Meldung an die Dienststelle Militär, Zivilschutz und Justizvollzug und auf eine Strafanzeige verzichten und eine Verwarnung aussprechen.
 
-## 2 Der Gemeinderat hat in den Baubewilligungen entsprechende Verfügungen zu erlassen und, soweit notwendig, das Verhältnis unter den beteiligten Hauseigentümern, insbesondere die Kostenaufteilung für Bau und Ausrüstung, zu regeln.
+<sup>3</sup> Die Zivilschutzorganisation ist über getroffene Strafmassnahmen zu orientieren.
 
-## 3 Der Gemeinderat hat die Rechte und Pflichten über den Sammelschutzraum auf Kosten der Beteiligten im Grundbuch anmerken zu lassen.
+[^art_18-1]: SR 520.1
 
-§ 18a 10       Daten-Abrufverfahren
+## VI. Schlussbestimmungen
 
-## 1 Die Gemeinden können der Dienststelle Militär, Zivilschutz und Justizvollzug mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für die Erfüllung ihrer Aufgaben erforderlichen Daten bei den Einwohnerkontrollen elektronisch abzurufen. 
+### ,
 
-## 2 Der Zugriff kann auf folgende Daten eingeräumt werden:
+#### § 19 <a id="art-19"></a>
 
-## a. Name,
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über zivile Schutzmassnahmen vom 15. Dezember 1987[^art_19-1] b. Verordnung über die Bestellung und Tätigkeit der Vertrauensärzte im Zivilschutz vom 6. Juli 1993 [^art_19-2] .
 
-## b. Vorname,
+[^art_19-1]: G 1987 316 (SRL Nr. 372a; bis 31. Dezember 2007 Nr. 372)
+[^art_19-2]: G 1993 307 (SRL Nr. 374)
 
-## c. Geschlecht,
+#### § 20 <a id="art-20"></a>
 
-## d. Geburtsdatum,
+7
 
-## e. Adresse,
+#### § 21 <a id="art-21"></a>
 
-## f. Wohnungsnummer,
+Inkrafttreten Die Verordnung tritt am 1. Mai 2008 in Kraft. Sie ist zu veröffentlichen.
 
-## g. Haushalt- oder Familiennummer,
+Luzern, 8. April 2008
 
-## h. Ansprechperson innerhalb eines Haushalts.
+Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Viktor Baumeler 8
 
-## 3 Folgende Suchkriterien sind zulässig:
+Anhang
 
-## a. Adresse,
+## Schutzraumbaupflicht-Ersatzbeiträge
 
-## b. Wohnungsnummer,
+gemäss § 15 Absatz 2 Verordnung über den Zivilschutz
 
-## c. Haushalt- oder Familiennummer,
+SP = Schutzplatz/-plätze
 
-## d. Suche nach Strassenzügen.
+Anzahl SP      Fr. total    Fr. pro SP <sup>Anzahl SP      Fr. total    Fr. pro SP</sup>
 
-## 4 Die Abrufung von Daten ist zu protokollieren.
+| 1, 2 Zimmer | 1      1 350.00    1 350.00 | 47 Zimmer | 31    18 625.00       600.80 |
+|---|---|---|---|
+| 3, 4 Zimmer | 2      2 700.00    1 350.00 | 48, 49 Zimmer   32    18 950.00       592.20 |
+| 5 Zimmer | 3      4 050.00    1 350.00 | 50 Zimmer | 33    19 275.00       584.10 |
+| 6, 7 Zimmer | 4      5 400.00    1 350.00 |
 
-### § 19 <a id="art-19"></a>
+51, 52 Zimmer   34    19 600.00       576.45 8 Zimmer <sup>5      6 750.00    1 350.00</sup> 53 Zimmer <sup>35    19 925.00       569.30</sup>
 
-Befreiung, Dispensation und Beurlaubung
+| 9, 10 Zimmer | 6      8 100.00    1 350.00 | 54, 55 Zimmer   36    20 250.00       562.50 |
+|---|---|---|
+| 11 Zimmer | 7      8 200.00    1 171.40 | 56 Zimmer | 37    20 575.00       556.10 |
 
-## 1 Für die Befreiung von der Schutzdienstleistung für öffentliche Aufgaben gemäss Artikel 44 ZSV und für die Dispensation von der Schutzdienstleistung im aktiven Dienst gemäss Artikel 46 ZSV ist die Dienststelle Militär, Zivilschutz und Justizvollzug zuständig.
+12, 13 Zimmer     8      8 400.00    1 050.00 57, 58 Zimmer   38    20 900.00       550.00
 
-## 2 Die Dienststelle Militär, Zivilschutz und Justizvollzug erlässt Richtlinien an die Gemeinden über befristete Beurlaubungen im aktiven Dienst.
+| 14 Zimmer | 9      8 600.00       955.55 | 59 Zimmer | 39    21 225.00       544.25 |
+|---|---|---|---|
+| 15, 16 Zimmer   10      8 800.00       880.00 | 60, 61 Zimmer   40    21 550.00       538.75 |
+| 17 Zimmer | 11      9 125.00       829.55 | 62 Zimmer | 41    21 875.00       533.55 |
 
-### § 20 <a id="art-20"></a>
+18, 19 Zimmer   12      9 450.00       787.50 63, 64 Zimmer   42    22 200.00       528.55
 
-Strafbestimmung
+| 20 Zimmer | 13      9 775.00       751.90 | 65 Zimmer | 43    22 525.00       523.85 |
+|---|---|---|---|
+| 21, 22 Zimmer   14    11 600.00       828.55 | 66, 67 Zimmer   44    22 850.00       519.30 |
+| 23 Zimmer | 15    11 925.00       795.00 | 68 Zimmer | 45    23 175.00       515.00 |
 
-## 1 Der Gemeinderat oder die Dienststelle Militär, Zivilschutz und Justizvollzug verwarnen im Sinne von Artikel 84 Absatz 1 und 85 Absatz 2 ZSG bzw. Artikel 16 BMG.
+24, 25 Zimmer   16    12 250.00       765.65 69, 70 Zimmer   46    23 500.00       510.85
 
-## 2 Widerhandlungen gegen das Zivilschutzrecht und Verwarnungen sind vom Gemeinderat der Dienststelle Militär, Zivilschutz und Justizvollzug mitzuteilen. Die Dienststelle kann über die Verwarnung hinaus Strafanzeige stellen.
+| 26 Zimmer | 17    12 575.00       739.70 | 71 Zimmer | 47    23 825.00       506.90 |
+|---|---|---|---|
+| 27, 28 Zimmer   18    12 900.00       716.65 | 72, 73 Zimmer   48    24 150.00       503.15 |
+| 29 Zimmer | 19    13 225.00       696.05 | 74 Zimmer | 49    24 475.00       499.50 |
+| 30, 31 Zimmer   20    13 550.00       677.50 | 75, 76 Zimmer   50    24 800.00       496.00 |
+| 32 Zimmer | 21    13 875.00       660.70 | 77 Zimmer | 51    32 125.00       629.90 |
+| 33, 34 Zimmer   22    14 200.00       645.45 | 78, 79 Zimmer   52    32 450.00       624.05 |
+| 35 Zimmer | 23    14 525.00       631.50 | 80  Zimmer | 53    32 775.00       618.40 |
 
-## II. Kulturgüterschutz
+36, 37 Zimmer   24    14 850.00       618.75 81, 82 Zimmer   54    33 100.00       612.95 38 Zimmer <sup>25    15 175.00       607.00</sup> 83  Zimmer <sup>55    33 425.00       607.75</sup>
 
-### § 21 <a id="art-21"></a>
+39, 40 Zimmer   26    15 500.00       596.15 <sup>84, 85 Zimmer   56    33 750.00       602.70</sup>
 
-Zuständigkeiten
+| 41 Zimmer | 27    15 825.00       586.10 | 86 Zimmer | 57    34 075.00       597.80 |
+|---|---|---|---|
 
-## 1 Der Regierungsrat bezeichnet die Kulturgüter von nationaler und regionaler Bedeutung auf Antrag einer Kulturgüterkommission. Der Eigentümer oder Besitzer des Kulturgutes ist anzuhören.
+42, 43 Zimmer   28    16 150.00       576.80 87, 88 Zimmer   58    34 400.00       593.10
 
-## 2 Der Regierungsrat schlägt dem Bundesrat vor, welchen Kulturgütern das einfache Kulturgüterschild als Schutzzeichen zuzuerkennen sei.
+| 44 Zimmer | 29    16 475.00       568.10 | 89 Zimmer | 59    34 725.00       588.55 |
+|---|---|---|---|
+| 45, 46 Zimmer   30    16 800.00       560.00 | 90, 91 Zimmer   60    35 050.00       584.15 |
 
-## 3 Das Bildungs- und Kulturdepartement 11 führt das Kulturgüterschutzverzeichnis.
+9
 
-### § 22 <a id="art-22"></a>
+Anzahl SP      Fr. total    Fr. pro SP <sup>Anzahl SP      Fr. total    Fr. pro SP</sup>
 
-Fachstelle
-
-## 1 Die kantonale Dienststelle Militär, Zivilschutz und Justizvollzug ist die Fachstelle für Kulturgüterschutz. Sie vollzieht die Kulturgüterschutzverordnung 12 , soweit der Vollzug nicht Sache des Bundes oder der Gemeinden ist.
-
-## 2 Das Bundesgesetz über die baulichen Massnahmen ist anwendbar.
-
-### § 23 <a id="art-23"></a>
-
-Sicherstellungsdokumente und Sicherheitskopien
-
-## Die Sicherstellungsdokumente und Sicherheitskopien für die Kulturgüter, die im kantonalen Eigentum stehen, sind von der kantonalen Denkmalpflege zu erstellen und nachzuführen.
-
-### § 24 <a id="art-24"></a>
-
-Gliederung und Sollbestand
-
-## Die Dienststelle Militär, Zivilschutz und Justizvollzug legt die Gliederung und den Sollbestand der Kulturgüterschutzformationen fest und kann deren Ergänzung mit anderen Schutzdienstpflichtigen anordnen.
-
-### § 25 <a id="art-25"></a>
-
-Aufklärung
-
-## Die Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in Zusammenarbeit mit der Kulturgüterkommission, der Denkmalpflege und den Gemeinden für die Aufklärung der Bevölkerung über Sinn und Zweck des Kulturgüterschutzes.
-
-### § 26 <a id="art-26"></a>
-
-Beitragsgesuche
-
-## Beitragsgesuche für Kantons- oder Bundesbeiträge sind an die Dienststelle Militär, Zivilschutz und Justizvollzug zu richten.
-
-## III. Schlussbestimmungen
-
-### § 27 <a id="art-27"></a>
-
-Aufhebung bisherigen Rechts
-
-## Es werden aufgehoben:
-
-## a. die Verordnung über gemeinsame Anlagen und Einrichtungen des Zivilschutzes vom 28. Januar 1974 13 ,
-
-## b. die Verordnung über die Ausbildungsregionen des Zivilschutzes im Kanton Luzern vom 12. Januar 1970
-
-14  ,
-
-## c. die Verordnung über die Unterstellung der Gemeinden unter die Zivilschutzpflicht vom 12. Januar 1970
-
-15  ,
-
-## d. die Verordnung über die Hauswehren vom 8. Oktober 1951 16 .
-
-### § 28 <a id="art-28"></a>
-
-Inkrafttreten
-
-## Diese Verordnung tritt am 1. Januar 1988 in Kraft. Sie ist zu veröffentlichen.
-
-## Luzern, 15. Dezember 1987
-
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Egli
-
-## Der Staatsschreiber: Schwegler
-
-\* G 1987 316. Mit Inkrafttreten des Gesetzes über den Zivilschutz vom 19. Juni 2007 auf den 1. Januar 2008 (G 2007 277) wurde die Verordnung über zivile Schutzmassnahmen vom 15. Dezember 1987 von Nr. 372 auf Nr. 372a umnummeriert.
-
-1 SRL Nr. 370
-
-2 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 1, 6, 8, 11 und 12 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-
-3 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 2–6, 10, 16, 18–20, 22 und 24–26 die Bezeichnung «Amt für Militär und Zivilschutz» durch «Dienststelle Militär, Zivilschutz und Justizvollzug» ersetzt.
-
-4 SR 520.11. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-5 SR 520.21
-
-6 SR 520.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-7 SR 520.2. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-8 Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
-
-9 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
-
-10 Eingefügt durch Änderung vom 31. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 269).
-
-11 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
-
-12 SR 520.31
-
-13 V XVIII 829
-
-14 V XVII 819
-
-15 V XVII 825
-
-16 V XIV 626 Tabelle der Änderungen der Verordnung über zivile Schutzmassnahmen vom 15. Dezember 1987 (G 1987 316)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 24. 8. 04 | — | G 2004 376 | § 8 | geändert |
-| 2. | Änderung | 13. 12. 05 | — | G 2005 501 | § 8 | geändert |
-| 3. | Änderung | 31. 10. 06 | — | G 2006 269 | § 18a | eingefügt |
-| 4. | Änderung | 12. 12. 06 | — | G 2006 404 | § 8 | geändert |
+| 92 Zimmer | 61    35 375.00       579.90 | 122 Zimmer | 81    41 875.00       517.00 |
+|---|---|---|---|
+| 93, 94 Zimmer   62    35 700.00       575.80 | 123, 124 Zimmer   82    42 200.00       514.65 |
+| 95 Zimmer | 63    36 025.00       571.85 | 125 Zimmer | 83    42 525.00       512.35 |
+| 96, 97 Zimmer   64    36 350.00       567.95 | 126, 127 Zimmer   84    42 850.00       510.10 |
+| 98 Zimmer | 65    36 675.00       564.25 | 128 Zimmer | 85    43 175.00       507.95 |
+| 99, 100 Zimmer   66    37 000.00       560.60 | 129, 130 Zimmer   86    43 500.00       505.80 |
+| 101 Zimmer | 67    37 325.00       557.10 | 131 Zimmer | 87    43 825.00       503.75 |
+| 102, 103 Zimmer   68    37 650.00       553.70 | 132, 133 Zimmer   88    44 150.00       501.70 |
+| 104 Zimmer | 69    37 975.00       550.35 | 134 Zimmer | 89    44 475.00       499.70 |
+| 105, 106 Zimmer   70    38 300.00       547.15 | 135, 136 Zimmer   90    44 800.00       497.80 |
+| 107 Zimmer | 71    38 625.00       544.00 | 137 Zimmer | 91    45 125.00       495.90 |
+| 108, 109 Zimmer   72    38 950.00       540.95 | 138, 139 Zimmer   92    45 450.00       494.00 |
+| 110 Zimmer | 73    39 275.00       538.00 | 140 Zimmer | 93    45 775.00       492.20 |
+| 111, 112 Zimmer   74    39 600.00       535.15 | 141, 142 Zimmer   94    46 100.00       490.45 |
+| 113 Zimmer | 75    39 925.00       532.35 | 143 Zimmer | 95    46 425.00       488.70 |
+| 114, 115 Zimmer   76    40 250.00       529.60 | 144, 145 Zimmer   96    46 750.00       487.00 |
+| 116 Zimmer | 77    40 575.00       526.95 | 146 Zimmer | 97    47 075.00       485.30 |
+| 117, 118 Zimmer   78    40 900.00       524.35 | 147, 148 Zimmer   98    47 400.00       483.65 |
+| 119 Zimmer | 79    41 225.00       521.85 | 149 Zimmer | 99    47 725.00       482.05 |
+| 120, 121 Zimmer   80    41 550.00       519.40 | 150, 151 Zimmer 100    48 050.00       480.50 |
+
+Der Ersatzbeitragstarif für über 100 Schutzplätze wird analog dieser Tabelle errechnet und kann bei der Dienststelle Militär, Zivilschutz und Justizvollzug angefragt werden.
