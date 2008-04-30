@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [III F/1](III%20F-1%20Strafprozessordnung%20des%20Kantons%20Glarus%20%28EG%20StPO%29.md) | Strafprozessordnung des Kantons Glarus | EG StPO | 2003-05-04 | 2006-05-07 |
-| [III F/2](III%20F-2%20Verordnung%20%C3%BCber%20die%20Schutzaufsicht.md) | Verordnung über die Schutzaufsicht |  | 2003-01-28 | 2006-05-07 |
+| [III F/1](III%20F-1%20Strafprozessordnung%20des%20Kantons%20Glarus%20%28EG%20StPO%29.md) | Strafprozessordnung des Kantons Glarus | EG StPO | 2003-05-04 | 2008-05-01 |
 | [III F/3](III%20F-3%20Gef%C3%A4ngnisreglement%20%28Gef%C3%A4ngnisverordnung%29.md) | Gefängnisreglement | Gefängnisverordnung | 1997-07-01 | 2007-01-01 |
 | [III F/4](III%20F-4%20Beschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%E2%80%A6.md) | Beschluss über den Beitritt zum Konkordat vom 29. Oktober 2004 der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen |  | 1976-07-01 | 2006-12-19 |
 | [III F/4/1](III%20F-4-1%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen |  | 2007-01-01 | 2007-01-01 |
