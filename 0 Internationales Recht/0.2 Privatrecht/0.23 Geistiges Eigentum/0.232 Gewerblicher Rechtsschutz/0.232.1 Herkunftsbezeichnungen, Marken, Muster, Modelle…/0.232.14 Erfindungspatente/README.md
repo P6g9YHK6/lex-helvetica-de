@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.232.141.1](0.232.141.1%20Vertrag%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20auf%20dem%20Gebiet%20des%20Patentwesens%20%28PCT%29.md) | Vertrag vom 19. Juni 1970 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT) | PCT | 1978-01-24 | 2007-03-06 ([AS 2007 1335](https://fedlex.data.admin.ch/eli/oc/2007/219)) |
 | [0.232.142.1](0.232.142.1%20%C3%9Cbereinkommen%20zur%20Vereinheitlichung%20gewisser%20Begriffe%20des%20materiellen%20Rechts%E2%80%A6%20%281963%29.md) | Übereinkommen vom 27. November 1963 zur Vereinheitlichung gewisser Begriffe des materiellen Rechts der Erfindungspatente |  | 1980-08-01 | 2006-06-02 ([AS 1977 1709](https://fedlex.data.admin.ch/eli/oc/1977/1709_1709_1709)) |
 | [0.232.142.2](0.232.142.2%20Europ%C3%A4isches%20Patent%C3%BCbereinkommen%2C%20revidiert%20in%20M%C3%BCnchen%20am%2029.%20November%202000%20%28EP%C3%9C%202000%29.md) | Europäisches Patentübereinkommen vom 5. Oktober 1973, revidiert in München am 29. November 2000 (EPÜ 2000) | EPÜ 2000 | 2007-12-13 | 2007-12-13 ([AS 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
+| [0.232.142.202](0.232.142.202%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Anwendung%20des%20Artikels%2065%20des%20%C3%9Cbereinkommens%E2%80%A6%20%28Sprachen%C3%BCbereinkommen%29.md) | Übereinkommen vom 17. Oktober 2000 über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente (Sprachenübereinkommen) |  | 2008-05-01 | 2008-05-01 ([AS 2008 1739](https://fedlex.data.admin.ch/eli/oc/2008/251)) |
 | [0.232.142.21](0.232.142.21%20Ausf%C3%BChrungsordnung%20zum%20Europ%C3%A4ischen%20Patent%C3%BCbereinkommen%20%28AO%20EP%C3%9C%202000%29%20%28mit%20Geb%C3%BChrenordnung%29.md) | Ausführungsordnung vom 7. Dezember 2006 zum Europäischen Patentübereinkommen (AO EPÜ 2000) (mit Gebührenordnung) | AO EPÜ 2000 | 2007-12-13 | 2008-04-01 ([AS 2008 1745](https://fedlex.data.admin.ch/eli/oc/2008/253)) |
 | [0.232.142.22](0.232.142.22%20Protokoll%20%C3%BCber%20die%20gerichtliche%20Zust%C3%A4ndigkeit%20und%20die%20Anerkennung%E2%80%A6%20%28Anerkennungsprotokoll%29.md) | Protokoll vom 5. Oktober 1973 über die gerichtliche Zuständigkeit und die Anerkennung von Entscheidungen über den Anspruch auf Erteilung eines europäischen Patents (Anerkennungsprotokoll) |  | 1977-10-07 | 1977-10-07 ([AS 1977 1831](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
 | [0.232.142.24](0.232.142.24%20Protokoll%20%C3%BCber%20die%20Zentralisierung%20des%20europ%C3%A4ischen%20Patentsystems%20und%20seine%E2%80%A6%20%28Zentralisierungsprotokoll%29.md) | Protokoll vom 29. November 2000 über die Zentralisierung des europäischen Patentsystems und seine Einführung (Zentralisierungsprotokoll) |  | 2007-12-13 | 2007-12-13 ([AS 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
