@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -12,11 +12,8 @@
 | [714.11](714.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20%28Spitalverordnung%29.md) | Vollziehungsverordnung zum Gesetz über das Kantonsspital | Spitalverordnung | 2001-01-01 | 2001-01-01 |
 | [714.111](714.111%20Landratsbeschluss%20%C3%BCber%20das%20Dotationskapital%20der%20Spital%20Nidwalden%20Immobilien-Gesellschaft%E2%80%A6.md) | Landratsbeschluss über das Dotationskapital der Spital Nidwalden Immobilien-Gesellschaft und des Kantonsspitals Nidwalden |  | 2001-01-01 | 2001-01-01 |
 | [714.12](714.12%20Aufnahmebedingungen%20und%20Taxen.md) | Aufnahmebedingungen und Taxen |  | 2006-09-26 | 2006-09-26 |
-| [714.121](714.121%20Spitalratsbeschluss%20%C3%BCber%20die%20Taxen%20des%20Kantonsspitals.md) | Spitalratsbeschluss über die Taxen des Kantonsspitals |  | 1995-01-01 | 1995-01-01 |
-| [714.122](714.122%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20selbstzahlende%20station%C3%A4re%E2%80%A6.md) | Regierungsratsbeschluss über die Tarife des Kantonsspitals für selbstzahlende stationäre und ambulante Patientinnen und Patienten |  | 2000-10-01 | 2000-10-01 |
-| [714.123](714.123%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20Patientinnen%20und%20Patienten%E2%80%A6.md) | Regierungsratsbeschluss über die Tarife des Kantonsspitals für Patientinnen und Patienten der Privatabteilung |  | 1997-11-01 | 1997-11-01 |
+| [714.121](714.121%20Spitalratsbeschluss%20%C3%BCber%20die%20Taxen%20des%20Kantonsspitals.md) | Spitalratsbeschluss über die Taxen des Kantonsspitals |  | 1995-01-01 | 2008-05-13 |
 | [714.125](714.125%20Spitalratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20Ambulanzfahrten.md) | Spitalratsbeschluss über die Tarife des Kantonsspitals für Ambulanzfahrten |  | 2005-07-01 | 2005-07-01 |
-| [714.127](714.127%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20des%20Kantonsspitals%20Nidwalden%20betreffend%20Patienten%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif des Kantonsspitals Nidwalden betreffend Patienten der Allgemeinen Abteilung, für welche die Gemeinden Kostengutsprache leisten |  | 1992-01-01 | 1992-01-01 |
 | [714.13](714.13%20Verordnung%20%C3%BCber%20den%20Patientenfonds%20des%20Kantonsspitals.md) | Verordnung über den Patientenfonds des Kantonsspitals |  | 1983-10-10 | 1983-10-10 |
 | [714.153](714.153%20Spitalabkommen%20%C3%BCber%20die%20Behandlung%20von%20Engelberger%20Patientinnen%E2%80%A6%20%28Spitalabkommen%20Engelberg%29.md) | Spitalabkommen über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden | Spitalabkommen Engelberg | 2004-02-03 | 2004-02-03 |
 | [714.3](714.3%20Gesetz%20%C3%BCber%20die%20Beitragsleistung%20an%20station%C3%A4re%20Einrichtungen%E2%80%A6%20%28Heimbeitragsgesetz%2C%20HBG%29.md) | Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden | Heimbeitragsgesetz, HBG | 1999-01-01 | 1999-01-01 |
@@ -33,5 +30,4 @@
 | [714.346](714.346%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Altersf%C3%BCrsorge%20Ennetb%C3%BCrgen%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Altersfürsorge Ennetbürgen betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
 | [714.347](714.347%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Politischen%20Gemeinde%20Stans%20betreffend%20die%20Leistung%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Politischen Gemeinde Stans betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
 | [714.349](714.349%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Behinderten-Wohnheim%20Nidwalden%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Behinderten-Wohnheim Nidwalden betreffend die Leistung von Betriebskostenbeiträgen für die Betreuung von Hilfebedürftigen aus Nidwalden |  | 1989-08-01 | 1989-08-01 |
-| [714.121_Anhang](714.121_Anhang%20Spitalratsbeschluss%20%C3%BCber%20die%20Taxen%20des%20Kantonsspitals%20%28Anhang%20-%20Taxtarif%20des%20Kantonsspitals%29.md) | Spitalratsbeschluss über die Taxen des Kantonsspitals (Anhang: Taxtarif des Kantonsspitals) |  | 2003-01-01 | 2003-01-01 |
 | [714.31_Anhang](714.31_Anhang%20Vollzugsverordnung%20zum%20Gesetz%E2%80%A6%20%28Anhang%20-%20Tarif%20der%20R%C3%BCckerstattungspflicht%2C%20Heimbeitragsverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden (Anhang: Tarif der Rückerstattungspflicht) | Heimbeitragsverordnung | 2005-01-01 | 2005-01-01 |
