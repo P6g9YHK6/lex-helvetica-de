@@ -2,11 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [330.211](330.211%20Kantonale%20Vollzugsverordnung%20zum%20Messgesetz.md) | Kantonale Vollzugsverordnung zum Messgesetz |  | 1975-12-19 | 2007-01-01 |
-| [330.311](330.311%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Handelsreisenden.md) | Kantonale Vollziehungsverordnung zum Bundesgesetz über die Handelsreisenden |  | 1936-08-11 | 1936-08-11 |
