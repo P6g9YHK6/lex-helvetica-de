@@ -3,7 +3,7 @@ canton: "LU"
 nr: "444"
 title: "Reglement über die Berufsmaturität"
 link: "https://srl.lu.ch/app/de/texts_of_law/444"
-version_date: "2008-01-20"
+version_date: "2008-05-15"
 type: "Reglement"
 adopted: "2013-07-02"
 in_force_since: "2006-08-01"
@@ -116,13 +116,15 @@ Expertinnen und Experten
 
 Leistungsbeurteilung
 
-## Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken: 
+## Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken:
 
-## 6 = sehr gut 3 = ungenügend
+## 6 = sehr gut 3 = ungenügend 5 = gut 2 = schwach 4 = 1 = sehr schwach genügend
 
-## 5 = gut 2 = schwach
+§ 8a 3          Verhaltensbeurteilung
 
-## 4 = genügend 1 = sehr schwach
+## Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden ganzen Noten beurteilt:
+
+## I = gut II = mangelhaft III = ungenügend
 
 ## II. Lehrbegleitende Ausbildung zur Berufsmaturität
 
@@ -138,7 +140,9 @@ Voraussetzungen für die Aufnahme
 
 ## a. Lehrvertrag für eine mindestens dreijährige Berufslehre,
 
-## b. Bestehen eines Aufnahmeverfahrens in den Fächern Deutsch, Französisch, Englisch und Mathematik oder ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium sowie 
+## b. Bestehen eines Aufnahmeverfahrens in den Fächern Deutsch, Französisch, Englisch und Mathematik
+
+## oder ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium sowie
 
 ## c. bei der Berufsmaturität gestalterischer Richtung zusätzlich Bestehen einer gestalterischen Eignungsprüfung. 
 
@@ -188,7 +192,9 @@ Voraussetzungen für die Aufnahme
 
 ## 1 Voraussetzung für die Aufnahme in die Ausbildung zur Berufsmaturität für Berufsleute ist das Bestehen eines Aufnahmeverfahrens 
 
-## a. in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Berufsmaturität technischer Richtung, 
+## a. in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Berufsmaturität technischer
+
+## Richtung,
 
 ## b. in den Fächern Deutsch, Französisch, Englisch, Mathematik sowie Wirtschaft und Recht für die Berufsmaturität kaufmännischer Richtung, 
 
@@ -342,7 +348,7 @@ Berufsmaturitätszeugnis
 
 ## 1 Wer die vorgeschriebene Ausbildung an einer Berufsmittelschule erfolgreich besucht hat, über einen Berufsabschluss verfügt und die Berufsmaturitätsprüfung bestanden hat, erhält das Berufsmaturitätszeugnis. 
 
-## 2 Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird von der Dienststelle Berufs- und Weiterbildung 2a ausgestellt und von der Schulleitung mitunterzeichnet. 
+## 2 Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird von der Dienststelle Berufs- und Weiterbildung 4 ausgestellt und von der Schulleitung mitunterzeichnet. 
 
 ## 3 Der Notenausweis enthält die Fachnoten der Berufsmaturitätsfächer und die Gesamtnote der Maturitätsprüfung. 
 
@@ -384,7 +390,7 @@ Unredlichkeit
 
 Gebühr für das Aufnahmeverfahren
 
-## 1 Der Staat erhebt eine Gebühr für das Aufnahmeverfahren. Diese richtet sich nach der Schulgeldverordnung des Kantons Luzern 3 . 
+## 1 Der Staat erhebt eine Gebühr für das Aufnahmeverfahren. Diese richtet sich nach der Schulgeldverordnung des Kantons Luzern 5 . 
 
 ## 2 Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist oder bei Nichterscheinen an der Aufnahmeprüfung wird die Prüfungsgebühr nicht zurückerstattet. 
 
@@ -404,7 +410,7 @@ Rechtsmittel
 
 ## 1 Gegen Entscheide über die Ergebnisse der Berufsmaturitätsprüfung kann innert 20 Tagen bei der Berufs- und Fachmaturitätskommission Einsprache erhoben werden. 
 
-## 2 Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung 4 schriftlich und begründet Beschwerde geführt werden.
+## 2 Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung 6 schriftlich und begründet Beschwerde geführt werden.
 
 ## 3 Die Beschwerdefrist beträgt 20 Tage.
 
@@ -414,7 +420,7 @@ Rechtsmittel
 
 Aufhebung eines Erlasses
 
-## Das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 5 wird aufgehoben.
+## Das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 7 wird aufgehoben.
 
 ### § 37 <a id="art-37"></a>
 
@@ -436,10 +442,18 @@ Inkrafttreten
 
 2 SR 412.103.1
 
-2a Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
+3 Eingefügt durch Änderung vom 6. Mai 2008, in Kraft seit dem 15. Mai 2008 (G 2008 177).
 
-3 SRL Nr. 544. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+4 Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
 
-4 SRL Nr. 430
+5 SRL Nr. 544. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-5 G 1997 67 (SRL Nr. 444)
+6 SRL Nr. 430
+
+7 G 1997 67 (SRL Nr. 444) Tabelle der Änderungen des Reglements über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006 (G 2006 143)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 6. 5. 08 | — | G 2008 177 | § 8a | eingefügt |
