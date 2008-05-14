@@ -3,7 +3,7 @@ canton: "LU"
 nr: "444"
 title: "Reglement über die Berufsmaturität im Kanton Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/444"
-version_date: "2008-01-20"
+version_date: "2008-05-15"
 type: "Reglement"
 adopted: "2013-07-02"
 in_force_since: "2006-08-01"
@@ -100,11 +100,16 @@ i.    erlässt Wegleitungen über Prüfungsverlauf und -dauer in jedem Prüfungs
 
 Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken:
 
-6 = sehr gut         3 = ungenügend
+| 6 = sehr gut | 3 = ungenügend |
+|---|---|
+| 5 = gut | 2 = schwach |
+| 4 = genügend | 1 = sehr schwach |
 
-5 = gut                 2 = schwach
+## § 8a <sup>3</sup> Verhaltensbeurteilung <a id="art-8a"></a>
 
-4 = genügend       1 = sehr schwach
+Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden ganzen Noten beurteilt:
+
+I    =  gut II   =  mangelhaft III  =  ungenügend
 
 II. Lehrbegleitende Ausbildung zur Berufsmaturität
 
@@ -160,7 +165,9 @@ a.    in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Be
 
 b.   in den Fächern Deutsch, Französisch, Englisch, Mathematik sowie Wirtschaft und Recht für die Berufsmaturität kaufmännischer Richtung,
 
-c.    in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung für die Berufsmaturität gestalterischer Richtung, d.   in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Berufsmaturität gesundheitlicher und sozialer Richtung.
+c.    in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung für die Berufsmaturität gestalterischer Richtung,
+
+d.   in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Berufsmaturität gesundheitlicher und sozialer Richtung.
 
 <sup>2</sup> Die Schulleitung entscheidet über Gesuche um Aufnahme in ein höheres Semester.
 
@@ -190,7 +197,9 @@ c.    die Summe der negativen Notenabweichungen von 4 höchstens zwei Mangelpunk
 
 <sup>3</sup> Bei der Vollzeitberufsmaturität nach der Berufslehre ist eine provisorische Promotion nicht möglich. Wer die Voraussetzungen für die definitive Promotion nicht erfüllt, wird aus der Berufsmittelschule ausgeschlossen.
 
-<sup>4</sup> Wer bei der schulbegleitenden Ausbildung zur Berufsmaturität an Handelsmittelschulen, Wirtschaftsmittelschulen und Fachmittelschulen ein Semester nach einer provisorischen Promotion die Bedingungen der definitiven Promotion nicht erfüllt, kann einmal ein Schuljahr wiederholen. Bei allen anderen Angeboten der Ausbildung zur Berufsmaturität ist eine Wiederholung nicht möglich und der oder die Lernende wird aus der Berufsmittelschule ausgeschlossen. VI. Berufsmaturität
+<sup>4</sup> Wer bei der schulbegleitenden Ausbildung zur Berufsmaturität an Handelsmittelschulen, Wirtschaftsmittelschulen und Fachmittelschulen ein Semester nach einer provisorischen Promotion die Bedingungen der definitiven Promotion nicht erfüllt, kann einmal ein Schuljahr wiederholen. Bei allen anderen Angeboten der Ausbildung zur Berufsmaturität ist eine Wiederholung nicht möglich und der oder die Lernende wird aus der Berufsmittelschule ausgeschlossen.
+
+VI. Berufsmaturität
 
 ## § 19 Berufsmaturitätsprüfung <a id="art-19"></a>
 
@@ -278,7 +287,7 @@ c.    die Summe der negativen Notenabweichungen von 4 höchstens zwei Mangelpunk
 
 <sup>1</sup> Wer die vorgeschriebene Ausbildung an einer Berufsmittelschule erfolgreich besucht hat, über einen Berufsabschluss verfügt und die Berufsmaturitätsprüfung bestanden hat, erhält das Berufsmaturitätszeugnis.
 
-<sup>2</sup> Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird von der Dienststelle Berufs- und Weiterbildung <sup>2a</sup>    ausgestellt und von der Schulleitung mitunterzeichnet.
+<sup>2</sup> Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird von der Dienststelle Berufs- und Weiterbildung <sup>4</sup>    ausgestellt und von der Schulleitung mitunterzeichnet.
 
 <sup>3</sup> Der Notenausweis enthält die Fachnoten der Berufsmaturitätsfächer und die Gesamtnote der Maturitätsprüfung.
 
@@ -308,13 +317,11 @@ c.    die Summe der negativen Notenabweichungen von 4 höchstens zwei Mangelpunk
 
 <sup>4</sup> Bleibt jemand unentschuldigt einer Prüfung fern, gilt diese als abgelegt und wird mit der Note 1 bewertet.
 
-<sup>5</sup> Liegt der begründete Verdacht eines Prüfungsbetruges vor, stellt die Berufs- und Fachmaturitätskommission der Kandidatin oder dem Kandidaten im betreffenden Fach neue Prüfungsaufgaben.
-
-VII. Besondere Bestimmungen
+<sup>5</sup> Liegt der begründete Verdacht eines Prüfungsbetruges vor, stellt die Berufs- und Fachmaturitätskommission der Kandidatin oder dem Kandidaten im betreffenden Fach neue Prüfungsaufgaben. VII. Besondere Bestimmungen
 
 ## § 33 Gebühr für das Aufnahmeverfahren <a id="art-33"></a>
 
-<sup>1</sup> Der Staat erhebt eine Gebühr für das Aufnahmeverfahren. Diese richtet sich nach der Schulgeldverordnung des Kantons Luzern <sup>3</sup>   .
+<sup>1</sup> Der Staat erhebt eine Gebühr für das Aufnahmeverfahren. Diese richtet sich nach der Schulgeldverordnung des Kantons Luzern <sup>5</sup>   .
 
 <sup>2</sup> Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist oder bei Nichterscheinen an der Aufnahmeprüfung wird die Prüfungsgebühr nicht zurückerstattet.
 
@@ -330,7 +337,7 @@ VII. Besondere Bestimmungen
 
 <sup>1</sup> Gegen Entscheide über die Ergebnisse der Berufsmaturitätsprüfung kann innert 20 Tagen bei der Berufs- und Fachmaturitätskommission Einsprache erhoben werden.
 
-<sup>2</sup> Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung <sup>4</sup>    schriftlich und begründet Beschwerde geführt werden.
+<sup>2</sup> Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung <sup>6</sup>    schriftlich und begründet Beschwerde geführt werden.
 
 <sup>3</sup> Die Beschwerdefrist beträgt 20 Tage.
 
@@ -338,15 +345,15 @@ VIII. Schlussbestimmungen
 
 ## § 36 Aufhebung eines Erlasses <a id="art-36"></a>
 
-Das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 <sup>5</sup>    wird aufgehoben.
+Das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 <sup>7</sup>    wird aufgehoben.
 
 ## § 37 Inkrafttreten <a id="art-37"></a>
 
-Das Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen.
+Das Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen. Luzern, 13. Juni 2006
 
-Luzern, 13. Juni 2006
+Im Namen des Regierungsrates
 
-Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber
+Der Schultheiss: Anton Schwingruber
 
 Der Staatsschreiber: Viktor Baumeler * G 2006 143
 
@@ -354,10 +361,17 @@ Der Staatsschreiber: Viktor Baumeler * G 2006 143
 
 2 SR 412.103.1
 
-2a Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
+3 Eingefügt durch Änderung vom 6. Mai 2008, in Kraft seit dem 15. Mai 2008 (G 2008 177).
 
-3 SRL Nr. 544. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+4 Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
 
-4 SRL Nr. 430
+5 SRL Nr. 544. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-5 G 1997 67 (SRL Nr. 444)
+6 SRL Nr. 430
+
+7 G 1997 67 (SRL Nr. 444) Tabelle der Änderungen des Reglements über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006 (G 2006 143)
+
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Änderung 6. 5. 08 | — | G 2008 177 § 8a | eingefügt |
