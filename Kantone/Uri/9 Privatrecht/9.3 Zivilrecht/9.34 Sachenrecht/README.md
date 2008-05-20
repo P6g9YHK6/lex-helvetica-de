@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,3 @@
 | [9.3431](9.3431%20Verordnung%20%C3%BCber%20Geoinformation%20%28Kantonale%20Geoinformationsverordnung%2C%20kGeoIV%29.md) | Verordnung über Geoinformation | Kantonale Geoinformationsverordnung, kGeoIV | 1996-01-01 | 2007-01-01 |
 | [9.3436](9.3436%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20laufende%20Nachf%C3%BChrung%20der%20amtlichen%20Vermessung.md) | Reglement über die Gebühren für die laufende Nachführung der amtlichen Vermessung |  | 2005-09-01 | 2005-09-01 |
 | [9.3441](9.3441%20Reglement%20%C3%BCber%20das%20Verfahren%20vor%20der%20Zivilsch%C3%A4tzungskommission.md) | Reglement über das Verfahren vor der Zivilschätzungskommission |  | 1995-06-01 | 1995-06-01 |
-| [9.3445](9.3445%20F%C3%9CHRUNG%20des%20eidgen%C3%B6ssischen%20Schiffsregisters%20--%2050.2513.md) | FÜHRUNG des eidgenössischen Schiffsregisters --> 50.2513 |  | 1939-04-06 | 1939-04-06 |
