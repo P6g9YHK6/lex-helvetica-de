@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [648.924](648.924%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20I.Rh.%20und%20St.%20Gallen%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Appenzell I.Rh. und St. Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1998-01-06 | 1998-01-06 |
 | [648.925](648.925%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20I.Rh.%20und%20Uri%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Appenzell I.Rh. und Uri über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1997-01-01 | 1997-01-01 |
 | [648.926](648.926%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Appenzell%20I.Rh.%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Basel-Stadt und Appenzell I.Rh. über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 2007-04-17 | 2007-04-17 |
+| [648.927](648.927%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Appenzell%20I.Rh.%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Basel-Landschaft und Appenzell I.Rh. über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 2008-05-26 | 2008-05-26 |
