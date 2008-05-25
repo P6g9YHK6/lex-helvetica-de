@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.1](211.1%20Gerichtsverfassungsgesetz%20%28GVG%29.md) | Gerichtsverfassungsgesetz | GVG | 2006-01-01 | 2008-04-01 |
+| [211.1](211.1%20Gerichtsverfassungsgesetz%20%28GVG%29.md) | Gerichtsverfassungsgesetz | GVG | 2006-01-01 | 2008-05-26 |
 | [211.11](211.11%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren%20%28GebV%20OG%29.md) | Verordnung des Obergerichts über die Gerichtsgebühren | GebV OG | 1994-03-01 | 2008-01-01 |
 | [211.112](211.112%20Verordnung%20%C3%BCber%20das%20Inkasso%20von%20Geb%C3%BChren%20und%20Kosten%20%28Inkassoverordnung%20der%20obersten%20Gerichte%29.md) | Verordnung über das Inkasso von Gebühren und Kosten | Inkassoverordnung der obersten Gerichte | 2003-08-01 | 2007-07-01 |
 | [211.12](211.12%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Zeugen%20und%20Zeuginnen%E2%80%A6.md) | Verordnung der obersten kantonalen Gerichte über die Entschädigung der Zeugen und Zeuginnen, Auskunftspersonen und Sachverständigen | Entschädigungsverordnung der obersten Gerichte | 2002-07-01 | 2002-07-01 |
