@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [783.11](783.11%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%E2%80%A6%20%28kantonale%20Gew%C3%A4sserschutzverordnung%2C%20VV%20GSchG%29.md) | Vollziehungsverordnung zum Bundesgesetz über den Schutz der Gewässer | kantonale Gewässerschutzverordnung, VV GSchG | 2006-05-01 | 2008-01-01 ([OW OGS 2007, 038 - ABl 2007, 1114](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/971/pdf_file)) |
-| [783.111](783.111%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ausscheidung%20einer%20Trinkwasserschutzzone%20in%20der%20Gemeinde%20Sarnen.md) | Regierungsratsbeschluss über die Ausscheidung einer Trinkwasserschutzzone in der Gemeinde Sarnen |  | 1982-02-16 | 1982-02-16 |
 | [783.112](783.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Ausscheidung%20von%20Schutzzonen%20bei%20Grundwasserfassungen.md) | Ausführungsbestimmungen über die Ausscheidung von Schutzzonen bei Grundwasserfassungen |  | 1990-07-01 | 2006-06-01 ([OW OGS 2006, 042 - ABl 2006, 735](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/880/pdf_file)) |
 | [783.113](783.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Ausscheidung%20von%20Grundwasserschutzarealen.md) | Ausführungsbestimmungen über die Ausscheidung von Grundwasserschutzarealen |  | 1992-04-01 | 2006-06-01 ([OW OGS 2006, 043 - ABl 2006, 738](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/881/pdf_file)) |
 | [783.21](783.21%20%C3%96lwehrverordnung.md) | Ölwehrverordnung |  | 1976-05-01 | 2007-08-01 |

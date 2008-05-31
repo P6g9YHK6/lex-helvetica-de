@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [752.211](752.211%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bewilligungspraxis%20f%C3%BCr%20die%20Erstellung%20von%20W%C3%A4rmepumpenanlagen.md) | Regierungsratsbeschluss über die Bewilligungspraxis für die Erstellung von Wärmepumpenanlagen |  | 1976-10-26 | 2007-08-01 |
 | [752.3](752.3%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Lungerersees%20sowie%20der%20Kleinen%20und%20Grossen%20Melchaa%20%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkräfte des Lungerersees sowie der Kleinen und Grossen Melchaa --> 752.51 |  | 1982-07-01 | 1982-07-01 |
 | [752.4](752.4%20Staatsvertrag%20%C3%BCber%20die%20Nutzung%20der%20Gew%C3%A4sser%20im%20Engelbergertal.md) | Staatsvertrag über die Nutzung der Gewässer im Engelbergertal |  | 1959-05-30 | 1959-05-30 ([OW OGS 1962, 006 - LB X, 016](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2867/pdf_file)) |
 | [752.5](752.5%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Sarneraa%20in%20Sarnen%20und%20Alpnach%20%28Kraftwerk%20Sarneraa%29%20%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkraft der Sarneraa in Sarnen und Alpnach (Kraftwerk Sarneraa) --> 752.52 |  | 2006-04-06 | 2006-04-06 |
