@@ -4,7 +4,7 @@ nr: "892a"
 title: "Sozialhilfeverordnung"
 short: "SHV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892a"
-version_date: "2008-01-01"
+version_date: "2008-06-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2005-07-01"
@@ -17,7 +17,7 @@ vom 13. Juli 1990<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 30 Absatz 3, 56 Absatz 2 und 70 des Sozialhilfegesetzes vom 24. Oktober 1989 <sup>1</sup>   , <sup>2</sup>
+gestützt auf die §§ 30 Absatz 3, 46 Unterabsatz d, 56 Absatz 2 und 70 des Sozialhilfegesetzes vom 24. Oktober 1989 <sup>1</sup>   , <sup>2</sup>
 
 auf Antrag des Gesundheits- und Sozialdepartementes, <sup>3</sup>
 
@@ -375,7 +375,7 @@ Zwischentitel <sup>49</sup>
 
 VII. Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen
 
-## . 52
+## . 51
 
 ### § 54 Bewilligungsvoraussetzungen <a id="art-54"></a>
 
@@ -387,23 +387,27 @@ b.   die Anzahl Mitarbeiter dafür ausreicht,
 
 c.    für gesunde und abwechslungsreiche Ernährung und für gute Pflege gesorgt ist,
 
-d.   die ärztliche Versorgung jederzeit gewährleistet ist, e.    der Pensionspreis angemessen ist,
+d.   die ärztliche Versorgung jederzeit gewährleistet ist, e.    das Betreuungsverhältnis hinreichend geregelt und die Taxe angemessen ist, <sup>51</sup>
 
 f.    die Gebäulichkeiten und Einrichtungen den Erfordernissen einer sachgerechten Pflege, der Wohnhygiene und des Brandschutzes entsprechen,
 
-g.    eine ausreichende wirtschaftliche Grundlage vorhanden ist.
+g.    eine ausreichende wirtschaftliche Grundlage vorhanden ist,
 
-<sup>2</sup> Die Bewilligung kann mit Auflagen verbunden und befristet werden.
+h.   ein angemessener Versicherungsschutz besteht <sup>51</sup>   .
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Gastgewerbegesetzes vom 15. September 1997 <sup>51</sup>
+<sup>2</sup> Einrichtungen, die mehr als drei Personen aufnehmen, haben eine prozessorientierte Qualitätssicherung einzurichten, die Aussagen über die Qualität der Betriebsstruktur, der Arbeitsabläufe und der Dienstleistungen ermöglicht. <sup>51</sup>
+
+<sup>3</sup> Die Bewilligung kann mit Auflagen verbunden und befristet werden. <sup>51</sup>
+
+<sup>4</sup> Vorbehalten bleiben die Bestimmungen des Gastgewerbegesetzes vom 15. September 1997 <sup>52</sup>
 
 ### § 55 Meldepflicht <a id="art-55"></a>
 
 Der Bewilligungsinhaber hat der Bewilligungsinstanz wesentliche Änderungen in der Organisation oder an den Gebäulichkeiten und Einrichtungen rechtzeitig vorher zu melden. Dies gilt insbesondere für eine allfällige Erweiterung, Verlegung oder Einstellung des Betriebs sowie für den Wechsel des Leiters.
 
-### § 56 Aufnahmeverbot <a id="art-56"></a>
+### § 56 <sup>52a</sup> Aufnahmeverbot <a id="art-56"></a>
 
-Die bewilligungsfreie Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen gemäss § 71 des Sozialhilfegesetzes wird untersagt, wenn die Voraussetzungen von § 54 Absatz 1 der Verordnung nicht erfüllt sind.
+Die bewilligungsfreie Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen gemäss § 71 des Sozialhilfegesetzes wird untersagt, wenn die Voraussetzungen von § 54 Absätze 1 und 2 der Verordnung nicht erfüllt sind.
 
 ### § 57 Aufsicht <a id="art-57"></a>
 
@@ -417,23 +421,39 @@ b.   die Liste der vorhandenen und belegten Plätze,
 
 c.    die Liste der Pensionäre, aus der Name, Herkunft, Eintrittsdatum, Art der Pflege und gegebenenfalls der gesetzliche Vertreter und der Versorger ersichtlich sind,
 
-d.   die Taxordnung,
+d.   die Regelung des Betreuungsverhältnisses und die Taxordnung, <sup>52b</sup>
 
-e.    die Hausordnung.
-
-Die Unterlagen gemäss Absatz 2a–c sind stets nachzuführen.
+e.    die Hausordnung. Die Unterlagen gemäss Absatz 2a–c sind stets nachzuführen.
 
 <sup>3</sup> Ihnen ist Auskunft zu geben über
 
-a.    die ärztliche Versorgung und b.   die Gebäulichkeiten und Einrichtungen.
+a.    die ärztliche Versorgung und
 
-VIII. Alters- und Pflegeheime der Gemeinden und der Gemeindeverbände
+b.   die Gebäulichkeiten und Einrichtungen
 
-### § 58 Grundsätze <a id="art-58"></a>
+c.    die Versicherungen <sup>52b</sup>   .
 
-<sup>1</sup> Die Regierungsstatthalter besuchen periodisch mindestens alle vier Jahre die Alters- und Pflegeheime der Gemeinden und der Gemeindeverbände.
+<sup>4</sup> Einrichtungen, die mehr als drei Personen aufnehmen, haben die Aufsichtsbehörde zu dokumentieren über
 
-<sup>2</sup> Sie prüfen, ob die Qualität der Heime gesichert ist. Die §§ 54 Absatz 1 und 57 Absätze 2 und 3 der Verordnung gelten sinngemäss.
+a.    die Rechtsform der Trägerschaft,
+
+b.   das Leistungsprofil,
+
+c.    die Organisation,
+
+d.   die Qualitätssicherung,
+
+e.    die periodischen Beurteilungsberichte und die daraus abgeleiteten Massnahmen,
+
+f.    die letzte abgeschlossene Rechnung mit Genehmigung des zuständigen Organs. <sup>52b</sup>
+
+VIII. Alters- und Pflegeheime sowie Pflegewohnungen <sup>52c</sup>
+
+### § 58 <sup>52d</sup> <a id="art-58"></a>
+
+<sup>1</sup> Die Regierungsstatthalter besuchen periodisch mindestens alle vier Jahre die Alters- und Pflegeheime der Gemeinden und der Gemeindeverbände. Das Gesundheits- und Sozialdepartement kann die Regierungsstatthalter zusätzlich mit der Aufsicht über die übrigen Alters- und Pflegeheime sowie die Pflegewohnungen beauftragen.
+
+<sup>2</sup> Die Regierungsstatthalter prüfen, ob die Heime und die Pflegewohnungen über eine Qualitätssicherung verfügen und sie wirksam anwenden. Sie überprüfen insbesondere die Anwendung von Zwangsmassnahmen und den Umgang mit vollständig oder teilweise urteilsunfähigen Personen. Die §§ 54 Absätze 1 und 2 sowie 57 Absätze 2–4 der Verordnung gelten sinngemäss.
 
 Zwischentitel <sup>53</sup>
 
@@ -461,13 +481,15 @@ Die Verordnung tritt am 1. Januar 1991 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 13. Juli 1990
 
-Im Namen des Regierungsrates Der Schultheiss: Muff
+Im Namen des Regierungsrates
+
+Der Schultheiss: Muff
 
 Der Staatsschreiber: Baumeler * G 1990 471
 
 1 SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-2 Fassung des Ingresses gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
+2 Fassung des Ingresses gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
 
 3 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2, 11, 21, 40, 42, 45, 54, 60 und 61 die Bezeichnung «Sozialdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
 
@@ -565,9 +587,17 @@ Der Staatsschreiber: Baumeler * G 1990 471
 
 49 Der Zwischentitel «VI. Betriebskostenbeiträge an Pflegeheime» und § 53 wurden durch Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172), aufgehoben. 50 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-51 SRL Nr. 980
+51 Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden neu zu den Absätzen 3 und 4.
 
-52 Fassung gemäss Änderung vom 30 .November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
+52 SRL Nr. 980
+
+52a Fassung gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
+
+52b Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 2d neu gefasst und die Absätze 3c und 4 wurden eingefügt.
+
+52c Fassung gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
+
+52d Fassung gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
 
 53 Der Zwischentitel «IX. Lastenausgleich» sowie die §§ 58a–58c wurden gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 
@@ -618,5 +648,6 @@ Der Staatsschreiber: Baumeler * G 1990 471
 
 §§ 41, 42, Titel vor § 43, § 43, Titel vor § 44, §§ 44–46, Titel vor § 47, §§ 47–51, Titel vor § 52, § 52, Titel vor § 58a, §§ 58a–58c, 60b, 61 Ingress, § 35, Titel nach geändert § 37, §§ 40, 54
 
-| 18. | Änderung | 11. 12. 07 | — | G 2007 445 | § 54 | geändert |
-|---|---|---|---|---|---|---|
+| 18.  Änderung | 11. 12. 07 | — | G 2007 445 | § 54 | geändert |
+|---|---|---|---|---|---|
+| 19.  Änderung | 13. 5. 08 | K 2008 1395 | G 2008 210 | Ingress, §§ 54, 56, 57, Titel vor § 58, § 58 | geändert |
