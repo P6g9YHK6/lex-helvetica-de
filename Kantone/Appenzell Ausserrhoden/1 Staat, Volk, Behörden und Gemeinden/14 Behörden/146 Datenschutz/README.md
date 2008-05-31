@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [146.1](146.1%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28Datenschutzgesetz%29.md) | Gesetz über den Datenschutz | Datenschutzgesetz | 2002-01-01 | 2002-01-01 |
+| [146.1](146.1%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28Datenschutzgesetz%29.md) | Gesetz über den Datenschutz | Datenschutzgesetz | 2002-01-01 | 2008-06-01 |
