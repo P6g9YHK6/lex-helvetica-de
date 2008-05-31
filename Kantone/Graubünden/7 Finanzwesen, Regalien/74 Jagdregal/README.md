@@ -14,7 +14,7 @@
 | [740.030](740.030%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20bei%20Jagdrechts%C3%BCbertretungen%20%28OBVJ%29.md) | Verordnung über die Erhebung von Ordnungsbussen bei Jagdrechtsübertretungen | OBVJ | 2004-09-01 | 2007-01-01 |
 | [740.040](740.040%20Verordnung%20%C3%BCber%20die%20Wildschadenverh%C3%BCtung%20und%20Wildschadenverg%C3%BCtung%20in%20der%20Landwirtschaft%20%28VWL%29.md) | Verordnung über die Wildschadenverhütung und Wildschadenvergütung in der Landwirtschaft | VWL | 1999-04-01 | 2007-01-01 |
 | [740.050](740.050%20Verordnung%20%C3%BCber%20die%20Wildschadenverh%C3%BCtung%20und%20Wildschadenverg%C3%BCtung%20im%20Wald%20%28VWW%29.md) | Verordnung über die Wildschadenverhütung und Wildschadenvergütung im Wald | VWW | 1999-04-01 | 2007-01-01 |
-| [740.060](740.060%20Verordnung%20%C3%BCber%20die%20Jagdpatentgeb%C3%BChren%20%28JPGV%29.md) | Verordnung über die Jagdpatentgebühren | JPGV | 2007-06-01 | 2007-06-01 |
+| [740.060](740.060%20Verordnung%20%C3%BCber%20die%20Jagdpatentgeb%C3%BChren%20%28JPGV%29.md) | Verordnung über die Jagdpatentgebühren | JPGV | 2007-06-01 | 2008-06-01 ([GR 2010-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2146/pdf_file)) |
 | [740.100](740.100%20Kantonale%20Jagdpr%C3%BCfungsverordnung%20%28KJPV%29.md) | Kantonale Jagdprüfungsverordnung | KJPV | 2005-02-01 | 2007-06-01 |
 | [740.300](740.300%20Kantonale%20Hegeverordnung%20%28KHV%29.md) | Kantonale Hegeverordnung | KHV | 1998-10-27 | 2007-06-01 |
 | [740.330](740.330%20Kantonale%20Steinwildverordnung%20%28KStV%29.md) | Kantonale Steinwildverordnung | KStV | 2005-01-01 | 2007-06-01 |
