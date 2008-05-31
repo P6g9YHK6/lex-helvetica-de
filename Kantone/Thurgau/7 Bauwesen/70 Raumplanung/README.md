@@ -15,4 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [700](700%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2002-04-01 | 2007-01-01 |
-| [700.1](700.1%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20und%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28PBV%29.md) | Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe | PBV | 2002-03-19 | 2002-03-19 |
+| [700.1](700.1%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20und%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28PBV%29.md) | Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe | PBV | 2002-03-19 | 2008-06-01 |
