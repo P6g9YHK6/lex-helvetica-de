@@ -3,53 +3,45 @@ canton: "LU"
 nr: "219"
 title: "Beschluss über die Bezeichnung der Fremdenverkehrsorte im Sinn des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland"
 link: "https://srl.lu.ch/app/de/texts_of_law/219"
-version_date: "2004-01-01"
+version_date: "2008-06-01"
 type: "Anderes"
 adopted: "2019-11-19"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-# Beschluss über die Bezeichnung der Fremdenverkehrsorte im Sinn des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland
+# Nr. 219
 
-vom 27. Januar 2004<sup>*</sup>
+## Beschluss über die Bezeichnung der Fremdenverkehrsorte im Sinn des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland 
+
+## vom 27. Januar 2004* (Stand 1. Juni 2008)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 9 Absatz 1b des Gesetzes zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland vom 14. September 1987 <sup>1</sup>   ,
-
-auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf § 9 Absatz 1b des Gesetzes zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland vom 14. September 1987[^vom_27_januar_2004_stand_1_juni_2008-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-## § 1 Fremdenverkehrsorte <a id="art-1"></a>
+[^vom_27_januar_2004_stand_1_juni_2008-1]: SRL Nr. 218
 
-Als Fremdenverkehrsorte werden für die nachgenannte Dauer bezeichnet:
+### § 1 <a id="art-1"></a>
 
-a.    Gemeinde Flühli vom 1. Januar 2004 bis 31. Dezember 2011,
+Fremdenverkehrsorte Als Fremdenverkehrsorte werden für die nachgenannte Dauer bezeichnet: a. Gemeinde Flühli vom 1. Januar 2004 bis 31. Dezember 2011, b. Gemeinde Marbach vom 1. Januar 2004 bis 31. Dezember 2011, c. Gemeinde Vitznau vom 1. Juni 2008 bis 31. Mai 2016[^art_1-1] .
 
-b.   Gemeinde Marbach vom 1. Januar 2004 bis 31. Dezember 2011,
+[^art_1-1]: Fassung gemäss Änderung vom 19. August 2008, in Kraft seit dem 1. Juni 2008 (G 2008 351).
 
-c.    Gemeinde Vitznau vom 1. Januar 2000 bis 31. Mai 2008.
+### § 2 <a id="art-2"></a>
 
-## § 2 Aufhebung eines Erlasses <a id="art-2"></a>
+Aufhebung eines Erlasses Der Beschluss über die Bezeichnung der Fremdenverkehrsorte im Sinn des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland vom 28. Mai 1996[^art_2-1]  wird aufgehoben. 2
 
-Der Beschluss über die Bezeichnung der Fremdenverkehrsorte im Sinn des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland vom 28. Mai 1996 <sup>2</sup>    wird aufgehoben.
+[^art_2-1]: G 1996 105 (SRL Nr. 219)
 
-## § 3 Inkrafttreten <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
-Der Beschluss tritt unter Vorbehalt der Genehmigung durch den Bund <sup>3</sup>    rückwirkend auf den 1. Januar 2004 in Kraft. Er ist zu veröffentlichen.
+Inkrafttreten Der Beschluss tritt unter Vorbehalt der Genehmigung durch den Bund[^art_3-1]  rückwirkend auf den 1. Januar 2004 in Kraft. Er ist zu veröffentlichen.
 
 Luzern, 27. Januar 2004
 
-Im Namen des Regierungsrates
+Im Namen des Regierungsrates Der Schultheiss: Kurt Meyer Der Staatsschreiber: Viktor Baumeler
 
-Der Schultheiss: Kurt Meyer
-
-Der Staatsschreiber: Viktor Baumeler * G 2004 275
-
-1 SRL Nr. 218
-
-2 G 1996 105 (SRL Nr. 219)
-
-3 Vom Bund genehmigt am 23. März 2004.
+[^art_3-1]: Vom Bund genehmigt am 23. März 2004.
