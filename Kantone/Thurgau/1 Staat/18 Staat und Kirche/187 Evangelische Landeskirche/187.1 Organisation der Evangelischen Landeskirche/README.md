@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [187.13](187.13%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Rechtspflege%E2%80%A6%20%28Rechtspflegeverordnung%29.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche | Rechtspflegeverordnung | 2004-06-01 | 2004-06-01 |
 | [187.131](187.131%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Organisation%E2%80%A6.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Organisation der Aufsichtskommission der Kirchgemeinde |  | 2004-06-01 | 2004-06-01 |
 | [187.14](187.14%20Gesch%C3%A4ftsreglement%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau.md) | Geschäftsreglement der Evangelischen Synode des Kantons Thurgau |  | 2003-11-24 | 2006-09-01 |
+| [187.141](187.141%20Gesch%C3%A4ftsreglement%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau.md) | Geschäftsreglement des Evangelischen Kirchenrates des Kantons Thurgau |  | 2008-06-01 | 2008-06-01 |
 | [187.143](187.143%20Verordnung%20der%20Synode%20%C3%BCber%20Entsch%C3%A4digungen%20in%20der%20Evangelischen%20Landeskirche%E2%80%A6%20%28Entsch%C3%A4digungsverordnung%29.md) | Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau | Entschädigungsverordnung | 2004-01-01 | 2006-01-01 |
 | [187.144](187.144%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Abgeltung%20von%20kirchlichen%20Diensten%E2%80%A6.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Abgeltung von kirchlichen Diensten zwischen Kirchgemeinden |  | 2002-04-01 | 2002-04-01 |
 | [187.15](187.15%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Einteilung%20der%20Dekanatskreise%E2%80%A6.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Einteilung der Dekanatskreise und die Organisation der Kapitel --> 187.151 |  | 2004-01-01 | 2004-01-01 |
