@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2008-06-01 ([AS 2008 2269](https://fedlex.data.admin.ch/eli/oc/2008/328)) |
 | [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2008-06-01 ([AS 2008 2275](https://fedlex.data.admin.ch/eli/oc/2008/329)) |
+| [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahre%202008.md) | Verordnung des BVET vom 23. Mai 2008 über Impfungen gegen die Blauzungenkrankheit im Jahre 2008 |  | 2008-06-01 | 2008-06-01 ([AS 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
 | [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rdienst%20%282007%29.md) | Verordnung vom 24. Januar 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst |  | 2007-04-01 | 2007-04-01 ([AS 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Gefl%C3%BCgelpest%20%282007%29.md) | Verordnung vom 28. September 2007 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Geflügelpest |  | 2007-10-15 | 2007-10-15 ([AS 2007 4547](https://fedlex.data.admin.ch/eli/oc/2007/642)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%E2%80%A6%20%282006-601%29.md) | Verordnung vom 29. September 2006 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Klassischen Geflügelpest |  | 2006-10-15 | 2006-10-15 ([AS 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
