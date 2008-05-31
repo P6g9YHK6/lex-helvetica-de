@@ -3,8 +3,8 @@ sr: "680"
 title: "Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG)"
 short: "AlkG"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20080101/de"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20080601/de"
+version_date: "2008-06-01"
 type: "Bundesgesetz"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Alkoholgesetz)
 
-vom 21. Juni 1932 (Stand am 1. Januar 2008)
+vom 21. Juni 1932 (Stand am 1. Juni 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -187,7 +187,7 @@ II. Begriffs- [^art_2-1] Als «gebrannte Wasser» im Sinne dieses Gesetzes gilt 
 
 <sup>3</sup> Die Preise für gebrannte Wasser, welche die Eidgenössische Alkoholverwaltung zur Marktentlastung übernimmt, werden nach der Menge gestaffelt festgesetzt. Sie müssen tiefer sein als die nach Absatz 2 festgesetzten Preise.[^art_11-2]
 
-4–5 ...[^art_11-3]
+4–5 …[^art_11-3]
 
 <sup>6</sup> Der den Industriebrennereien und Alkoholfabriken zu bezahlende Übernahmepreis soll in der Regel den mittleren Einstandskosten des von der Eidgenössischen Alkoholverwaltung eingeführten Auslandsprites gleicher Qualität entsprechen. Dabei können die nachgewiesenen Herstellungskosten einschliesslich Verzinsung und Abschreibung des Anlagekapitals angemessen berücksichtigt werden.
 
@@ -213,7 +213,7 @@ II. Begriffs- [^art_2-1] Als «gebrannte Wasser» im Sinne dieses Gesetzes gilt 
 
 <sup>3</sup> Die aus inländischen Rohstoffen hergestellten Erzeugnisse der Spezialitätenbrennereien unterliegen der Besteuerung gemäss den Artikeln 20–23.
 
-4–5 ...[^art_12-2]
+4–5 …[^art_12-2]
 
 [^art_12-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
 [^art_12-2]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369). 
@@ -266,7 +266,7 @@ II. Begriffs- [^art_2-1] Als «gebrannte Wasser» im Sinne dieses Gesetzes gilt 
 
 <sup>2</sup> Vor jeder Änderung der Brennereianlage hat der Inhaber der örtlichen Aufsichtstelle die vorgeschriebenen Angaben zu machen.
 
-3–4 ...[^art_15-1]
+3–4 …[^art_15-1]
 
 [^art_15-1]: Aufgehoben durch Art. 12 Abs. 3 des BG vom 23. Juni 1944 über die Konzessionierung der Hausbrennerei (SR 680.1). 
 
@@ -649,21 +649,9 @@ Gebrannte Wasser und alkoholhaltige Erzeugnisse, die nicht zu Trink- und Genussz
 [^art_41a-2]: Begriff gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
 [^art_41a-3]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369). 
 
-#### 3. Kleinhandel über die Kantonsgrenze hinaus
-
 ##### Art. 42[^art_42-1] <a id="art-42"></a>
 
-<sup>1</sup> Für den Kleinhandel über die Kantonsgrenze hinaus bedarf es neben der Kleinhandelsbewilligung des Kantons, in dem sich der Geschäftssitz befindet, einer eidgenössischen Bewilligung der Eidgenössischen Alkoholverwaltung.
-
-<sup>2</sup> Werden gebrannte Wasser von einer Abgabestelle aus geliefert, die sich ausserhalb des Kantons des Geschäftssitzes befindet, so ist für diese auch die Kleinhandelsbewilligung des betreffenden Kantons erforderlich.
-
-<sup>3</sup> Die eidgenössische Kleinhandelsbewilligung wird für ein Kalenderjahr gegen Vorauszahlung von 2000 Franken erteilt. Der Bundesrat kann bei einer wesentlichen Änderung der Verhältnisse die Gebühr entsprechend erhöhen oder herabsetzen.
-
-<sup>4</sup> Die Eidgenössische Alkoholverwaltung entzieht die Bewilligung, wenn der Inhaber keine kantonale Kleinhandelsbewilligung mehr besitzt. Sie kann überdies die Bewilligung aus den in Artikel 40 Absatz 4 genannten Gründen verweigern oder entziehen.
-
-<sup>5</sup> Eine eidgenössische Bewilligung ist nicht erforderlich, wenn die Kleinhandelsbewilligung jedes Kantons vorliegt, in den gebrannte Wasser geliefert werden.
-
-[^art_42-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983 (AS 1982 694 700; BBl 1979 I 53). 
+[^art_42-1]: Aufgehoben durch Ziff. I 1 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008 (AS 2008 2265 2268; BBl 2007 315). 
 
 ### V. Kontrollvorschriften
 
@@ -687,7 +675,8 @@ Wer Handel mit gebrannten Wassern betreibt, muss den zuständigen Kontrollorgane
 - b. in und an öffentlichen Zwecken dienenden Gebäuden oder Gebäudeteilen und auf ihren Arealen;
 - c. in und an öffentlichen Verkehrsmitteln;
 - d. auf Sportplätzen sowie an Sportveranstaltungen;
-- e. an Veranstaltungen, an denen vorwiegend Kinder und Jugendliche teilnehmen oder die vorwiegend für diese bestimmt sind; f. in Betrieben, die Heilmittel verkaufen oder deren Geschäftstätigkeit vorwiegend auf die Gesundheitspflege ausgerichtet ist;
+- e. an Veranstaltungen, an denen vorwiegend Kinder und Jugendliche teilnehmen oder die vorwiegend für diese bestimmt sind;
+- f. in Betrieben, die Heilmittel verkaufen oder deren Geschäftstätigkeit vorwiegend auf die Gesundheitspflege ausgerichtet ist;
 - g. auf Packungen und Gebrauchsgegenständen, die keine gebrannten Wasser enthalten oder damit nicht im Zusammenhang stehen.
 
 <sup>4</sup> Es dürfen keine Wettbewerbe durchgeführt werden, bei denen gebrannte Wasser als Werbeobjekt oder Preis dienen oder ihr Erwerb Teilnahmebedingung ist.
@@ -731,11 +720,8 @@ Die Eidgenössische Alkoholverwaltung fördert die Koordination unter den Kanton
 
 <sup>3</sup> Der Anteil der Kantone wird aufgrund der Bevölkerungszahlen der letzten eidgenössischen Volkszählung verteilt. In den Zwischenjahren kann auf die Zahlen der Fortschreibung der Bevölkerungsstatistik abgestellt werden.
 
-<sup>4</sup> …[^art_44-3]
-
 [^art_44-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986 (AS 1985 1965 1966; BBl 1981 III 737). 
 [^art_44-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
-[^art_44-3]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369). 
 
 #### 2. Verwendung
 
@@ -749,13 +735,11 @@ Die Eidgenössische Alkoholverwaltung fördert die Koordination unter den Kanton
 
 [^art_45-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986 (AS 1985 1965 1966; BBl 1981 III 737). 
 
-### II. Einnahmen aus eidgenössischen Kleinhandelsbewilligungen
+### II. ...
 
 #### Art. 46[^art_46-1] <a id="art-46"></a>
 
-Die Einnahmen aus den Jahresgebühren für die eidgenössischen Kleinhandelsbewilligungen werden unter die Kantone verteilt. Sie werden in gleicher Weise verteilt wie der Anteil der Kantone an den Reineinnahmen aus der fiskalischen Belastung gebrannter Wasser.
-
-[^art_46-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983 (AS 1982 694 700 BBl 1979 I 53). 
+[^art_46-1]: Aufgehoben durch Ziff. I 1 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008 (AS 2008 2265 2268; BBl 2007 315). 
 
 ## Siebenter Abschnitt: Beschwerden
 
@@ -863,7 +847,7 @@ erwirbt, sich schenken lässt, zum Pfand oder sonst wie in Gewahrsam nimmt, verh
 
 <sup>1</sup> Wer vorsätzlich oder fahrlässig
 
-- a. ohne die erforderliche eidgenössische Bewilligung oder sonst vorschriftswidrig mit gebrannten Wassern Grosshandel oder über die Kantonsgrenze hinaus Kleinhandel betreibt,
+- a.[^art_57-2] ohne die erforderliche eidgenössische Bewilligung oder sonst vorschriftswidrig mit gebrannten Wassern Grosshandel betreibt;
 - b. die Kontrollvorschriften missachtet,
 
 wird mit Busse bis zu 5000 Franken bestraft. Geringfügige Widerhandlungen können mit einer Verwarnung geahndet werden, die mit Kostenauflage verbunden werden kann.
@@ -878,6 +862,7 @@ wird mit Busse bis zu 10 000 Franken bestraft.
 <sup>3</sup> Die Aufstellung von Strafbestimmungen wegen Widerhandlungen gegen die Vorschriften des Artikels 41a Absätze 1 und 2 sowie die Verfolgung und Beurteilung dieser Widerhandlungen und der im kantonalen Kleinhandel begangenen Verletzungen der Handelsverbote nach Artikel 41 sind Sache der Kantone.
 
 [^art_57-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983 (AS 1982 694 700; BBl 1979 I 53). 
+[^art_57-2]: Fassung gemäss Ziff. I 1 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265 2268; BBl 2007 315). 
 
 #### VI. Andere Widerhandlungen
 
@@ -962,10 +947,7 @@ Wer der Eidgenössischen Alkoholverwaltung durch eine Widerhandlung in anderer W
 
 <sup>2</sup> Die rechtskräftig gewordenen Verfügungen und Entscheide der Verwaltungsbehörden, die eine Forderung feststellen, stehen einem vollstreckbaren gerichtlichen Urteil im Sinne des Artikels 80 des Schuldbetreibungs- und Konkursgesetzes (SchKG)[^art_66-1] gleich.
 
-<sup>3</sup> …[^art_66-2]
-
 [^art_66-1]: SR 281.1 
-[^art_66-2]: Aufgehoben durch Anhang Ziff. 11 VStrR (SR 313.0). 
 
 ### III. Sicherstellungsverfügung
 
@@ -983,7 +965,7 @@ Wer der Eidgenössischen Alkoholverwaltung durch eine Widerhandlung in anderer W
 [^art_67-2]: Letzter Satz aufgehoben durch Ziff. II Abs. 1 Ziff. 8 des BG vom 20. Dez. 1968 über die Änderung des OG (AS 1969 767). 
 [^art_67-3]: SR 281.1 
 
-### IV. Eingezogene Gegenstände
+### IV. ...
 
 #### Art. 68[^art_68-1] <a id="art-68"></a>
 
@@ -1044,13 +1026,14 @@ Wer der Eidgenössischen Alkoholverwaltung durch eine Widerhandlung in anderer W
 
 <sup>6</sup> Für die Ausübung der Kontrolle der konzessionspflichtigen Brennereien und der Aufsicht über die Hausbrennerei, für die Übernahme gebrannter Wasser oder die Mitwirkung dabei sowie für die Veranlagung und Erhebung der Steuer auf Spezialitätenbrand werden von der Eidgenössischen Alkoholverwaltung örtliche Brennereiaufsichtstellen geschaffen. Der Bundesrat wird die Aufgabe und die Verantwortlichkeit dieser Organe sowie die Entschädigung für ihren Mühewalt festsetzen. Die Kosten trägt die Eidgenössische Alkoholverwaltung.
 
+<sup>7</sup> …[^art_71-6]
+
 [^art_71-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
 [^art_71-2]: SR 172.221.10. Siehe heute das Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1). 
 [^art_71-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
 [^art_71-4]: Fassung gemäss Anhang Ziff. II 8 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (SR 171.10). 
 [^art_71-5]: Aufgehoben durch Ziff. III Abs. 2 Bst. a des BG vom 21. Dez. 1966 über die Änderung des Postverkehrsgesetzes vom 2. Okt. 1924 (AS 1967 1485 am Schluss, SchlB Änd. vom 21. Dez. 1966). 
-
-#### 3. ...
+[^art_71-6]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369). 
 
 ##### Art. 72[^art_72-1] <a id="art-72"></a>
 
@@ -1060,7 +1043,7 @@ Wer der Eidgenössischen Alkoholverwaltung durch eine Widerhandlung in anderer W
 
 ##### Art. 73 <a id="art-73"></a>
 
-<sup>1</sup> Der Bundesrat kann mit der Durchführung bestimmter Aufgaben auch andere Verwaltungsabteilungen des Bundes sowie die Behörden der Kantone und Gemeinden beauftragen. Er setzt die Kostenbeiträge fest, welche die Eidgenössische Alkoholverwaltung dafür zu leisten hat. ...[^art_73-1].[^art_73-2]
+<sup>1</sup> Der Bundesrat kann mit der Durchführung bestimmter Aufgaben auch andere Verwaltungsabteilungen des Bundes sowie die Behörden der Kantone und Gemeinden beauftragen. Er setzt die Kostenbeiträge fest, welche die Eidgenössische Alkoholverwaltung dafür zu leisten hat. …[^art_73-1].[^art_73-2]
 
 <sup>2</sup> Überdies haben die Amtsstellen des Bundes, der Kantone, Bezirke, Kreise und Gemeinden im Rahmen ihres Wirkungskreises die Eidgenössische Alkoholverwaltung bei der Durchführung ihrer Aufgaben zu unterstützen. Insbesondere haben sie Widerhandlungen, die ihnen amtlich zur Kenntnis gelangen, der Eidgenössischen Alkoholverwaltung anzuzeigen und dieser bei der Feststellung des Tatbestandes und der Verfolgung des Täters beizustehen.
 
@@ -1085,11 +1068,11 @@ Die Beamten und Angestellten des Bundes sowie alle andern mit der Durchführung 
 
 #### Art. 76 <a id="art-76"></a>
 
-<sup>1</sup> Alle aus der Alkoholgesetzgebung des Bundes herrührenden Rechte und Verpflichtungen richten sich nach den Vorschriften dieses Gesetzes. ...[^art_76-1]
+<sup>1</sup> Alle aus der Alkoholgesetzgebung des Bundes herrührenden Rechte und Verpflichtungen richten sich nach den Vorschriften dieses Gesetzes. …[^art_76-1]
 
 <sup>2</sup> Die aus der Anwendung von Artikel 18 des Bundesgesetzes vom 23. Dezember 1886[^art_76-2] betreffend gebrannte Wasser und die seither durch Abfindung von Losbrennereien entstandenen Rechtsverhältnisse bleiben bestehen.
 
-<sup>3</sup> Für die Durchführung der behördlichen Obliegenheiten gilt vom Zeitpunkt des Inkrafttretens dieses Gesetzes das darin vorgeschriebene Verfahren. ...[^art_76-3]
+<sup>3</sup> Für die Durchführung der behördlichen Obliegenheiten gilt vom Zeitpunkt des Inkrafttretens dieses Gesetzes das darin vorgeschriebene Verfahren. …[^art_76-3]
 
 <sup>4</sup> Beim Inkrafttreten dieses Gesetzes werden die verfügbaren Reserven der Eidgenössischen Alkoholverwaltung gemäss Artikel 22 des Bundesgesetzes vom 29. Juni 1900[^art_76-4] über gebrannte Wasser unter die Kantone verteilt. Der Betrag wird durch Bundesbeschluss festgesetzt. Das übrige Vermögen gilt als Betriebsfonds der Eidgenössischen Alkoholverwaltung.
 
