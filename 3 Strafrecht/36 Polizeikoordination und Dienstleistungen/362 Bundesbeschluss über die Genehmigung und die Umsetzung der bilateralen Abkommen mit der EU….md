@@ -2,8 +2,8 @@
 sr: "362"
 title: "Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/112"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/112/20080301/de"
-version_date: "2008-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/112/20080601/de"
+version_date: "2008-06-01"
 type: "Bundesbeschluss der dem fakultativen Referendum untersteht (Verträge)"
 adopted: "2004-12-17"
 in_force_since: "2008-03-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Bundesbeschluss über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin 
 
-vom 17. Dezember 2004 (Stand am 1. März 2008)
+vom 17. Dezember 2004 (Stand am 1. Juni 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -168,7 +168,7 @@ Beschwerden gegen Nichteintretensentscheide bei Gesuchen von Asylsuchenden, die 
 
 Gliederungstitel vor Art. 115
 
-[^art_107a-1]: SR 0.101 
+[^art_107a-1]: SR 0.101       
 
 ## 10. Kapitel: Strafbestimmungen
 
@@ -229,77 +229,12 @@ Der Bund haftet gegenüber geschädigten Drittpersonen ohne Nachweis einer Wider
 
 [^art_355-1]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1). 
 
-##### e. Zusammenarbeit im Rahmen der Schengen- Assoziierungsabkommen Zuständigkeit
+##### Art. 355c-355e [^art_355c-1] <a id="art-355c"></a> <a id="art-355d"></a> <a id="art-355e"></a>
 
-###### Art. 355a <a id="art-355a"></a>
+…[^art_355c-2]
 
-Die Polizeiorgane des Bundes und der Kantone vollziehen die Bestimmungen der Schengen-Assoziierungsabkommen[^art_355a-1] nach Massgabe des innerstaatlichen Rechts.
-
-[^art_355a-1]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1). 
-
-###### Nationaler Teil des Schengener Informationssystems
-
-###### Art. 355b <a id="art-355b"></a>
-
-<sup>1</sup> Das Bundesamt für Polizei errichtet und betreibt unter Mitwirkung anderer Behörden des Bundes und der Kantone den nationalen Teil des Schengener Informationssystems (N-SIS). Der N-SIS ist ein automatisiertes Datenverarbeitungssystem zur Speicherung internationaler Ausschreibungen und enthält Daten bezüglich gesuchter Personen, Fahrzeuge und weiterer Sachen.
-
-<sup>2</sup> Der N-SIS dient der Unterstützung von Stellen des Bundes und der Kantone bei der Erfüllung folgender gesetzlicher Aufgaben:
-
-- a. Verhaftung von Personen oder, falls eine Verhaftung nicht möglich ist, Ermittlung ihres Aufenthaltes zu Zwecken der Strafuntersuchung, des Straf- und Massnahmenvollzugs oder der Auslieferung;
-- b. Anordnung und Kontrolle von Einreisesperren und Einreisebeschränkungen gegenüber Personen, die nicht Angehörige eines Staates sind, der durch eines der Schengen-Assoziierungsabkommen[^art_355b-1] gebunden ist;
-- c. Ermittlung des Aufenthaltes vermisster Personen;
-- d. Anhaltung und Gewahrsamsnahme von Personen im Interesse ihres eigenen Schutzes oder zwecks vormundschaftlicher Massnahmen, fürsorgerischen Freiheitsentzugs sowie zur Gefahrenabwehr;
-- e. Ermittlung des Wohnsitzes oder Aufenthaltes von Zeugen sowie von Angeklagten, Beschuldigten oder Verurteilten im Rahmen eines Strafverfahrens oder im Anschluss an ein solches;
-- f. verdeckte Registrierung oder gezielte Kontrolle von Personen und Fahrzeugen zur Strafverfolgung oder zur Abwehr von Gefahren für die öffentliche Sicherheit;
-- g. Fahndung nach abhanden gekommenen Fahrzeugen und weiteren Sachen.
-
-<sup>3</sup> Folgende Stellen können zur Erfüllung der Aufgaben nach Absatz 2 Ausschreibungen für die Eingabe in den N-SIS melden:
-
-- a. das Bundesamt für Polizei;
-- b. die Bundesanwaltschaft;
-- c. das Bundesamt für Justiz;
-- d. die Polizei- und Strafverfolgungsbehörden der Kantone;
-- e. die Strafvollzugsbehörden;
-- f. die Militärjustizbehörden;
-- g. das Bundesamt für Migration;
-- h. die schweizerischen Vertretungen im Ausland;
-- i. die Fremdenpolizeibehörden der Kantone und Gemeinden;
-- j. andere vom Bundesrat durch Verordnung bezeichnete kantonale Behörden, die Aufgaben nach Absatz 2 Buchstaben c und d wahrnehmen.
-
-<sup>4</sup> Daten aus dem N-SIS können für die Erfüllung der Aufgaben nach Absatz 2 folgenden Stellen durch ein automatisiertes Abrufverfahren bekannt gegeben werden:
-
-- a. dem Bundesamt für Polizei, der Bundesanwaltschaft, dem Bundesamt für Justiz, den Polizei- und Strafverfolgungsbehörden der Kantone sowie den Zoll- und Grenzbehörden;
-- b. dem Bundesamt für Migration, den schweizerischen Vertretungen im Ausland sowie den Fremdenpolizeibehörden der Kantone und Gemeinden, soweit diese Behörden die Daten zur Kontrolle der Ausschreibungen nach Absatz 2 Buchstabe b benötigen.
-
-<sup>5</sup> Die Abfrage von Daten des N-SIS kann über eine gemeinsame Schnittstelle auf andere polizeiliche Informationssysteme erfolgen, soweit die Benützer die entsprechenden Berechtigungen haben.
-
-<sup>6</sup> Daten aus dem RIPOL und aus dem Zentralen Ausländerregister (ZAR) dürfen, soweit erforderlich, in einem automatisierten Verfahren in den N-SIS überführt werden.
-
-<sup>7</sup> Der Bundesrat regelt gestützt auf die Schengen-Assoziierungsabkommen:
-
-- a. die Zugriffsberechtigung für die Bearbeitung der verschiedenen Datenkategorien;
-- b. die Aufbewahrungsdauer der Daten, die Datensicherheit und die Zusammenarbeit mit anderen Bundesbehörden und den Kantonen;
-- c. welche Behörden nach Absatz 3 welche Datenkategorien direkt in den N-SIS eingeben dürfen;
-- d. welchen Behörden und welchen Dritten Daten im Einzelfall bekannt gegeben werden können;
-- e. die Rechte der betroffenen Personen, insbesondere auf Auskunftserteilung, Einsichtnahme, Berichtigung und Vernichtung ihrer Daten;
-- f. die Pflicht, betroffene Personen über die Vernichtung von Ausschreibungen im N-SIS nach Absatz 3 nachträglich zu informieren, wenn: 1. die Aufnahme der Ausschreibung in den N-SIS für diese Personen nicht erkennbar war,
-- 2. nicht überwiegende Interessen der Strafverfolgung oder Dritter entgegenstehen, und
-- 3. die nachträgliche Mitteilung nicht mit einem unverhältnismässigen Aufwand verbunden ist;
-- g. die Verantwortung der Organe des Bundes und der Kantone für den Datenschutz.
-
-<sup>8</sup> Betreffend die Rechte nach Absatz 7 Buchstaben e und f bleiben Artikel 18 des Bundesgesetzes vom 21. März 1997[^art_355b-2] über Massnahmen zur Wahrung der inneren Sicherheit und Artikel 14 des Bundesgesetzes vom 7. Oktober 1994[^art_355b-3] über kriminalpolizeiliche Zentralstellen des Bundes vorbehalten.
-
-[^art_355b-1]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1). 
-[^art_355b-2]: SR 120 
-[^art_355b-3]: SR 360 
-
-###### Art. 355c <a id="art-355c"></a>
-
-<sup>1</sup> Das Bundesamt für Polizei führt eine zentrale Stelle (SIRENE- SIRENE-Büro Büro[^art_355c-1], die für den N-SIS zuständig ist.
-
-<sup>2</sup> Das SIRENE-Büro ist Anlauf-, Koordinations- und Konsultationsstelle für den Informationsaustausch im Zusammenhang mit den Ausschreibungen im SIS. Es überprüft die formelle Zulässigkeit der in- und ausländischen Ausschreibungen im SIS.
-
-[^art_355c-1]: Supplementary Information REquest at the National Entry (Anträge auf Zusatzinformationen bei der nationalen Eingangsstelle). 
+[^art_355c-1]: AS 2008 2179 
+[^art_355c-2]: Diese Änd. sind eingefügt im genannten BG. 
 
 #### 5. Kriegsmaterialgesetz vom 13. Dezember 1996[^5_kriegsmaterialgesetz_vom_13_dezember_1-1]
 
@@ -309,9 +244,9 @@ Die Polizeiorgane des Bundes und der Kantone vollziehen die Bestimmungen der Sch
 
 <sup>3bis</sup> Er kann für die Aus- und Durchfuhr aus oder nach bestimmten Ländern erleichterte Bewilligungsverfahren oder Ausnahmen von der Bewilligungspflicht vorsehen.
 
-#### 6. Waffengesetz vom 20. Juni 1997[^6_waffengesetz_vom_20_juni_199727-1]
+#### 6. Waffengesetz vom 20. Juni 1997[^6_waffengesetz_vom_20_juni_199724-1]
 
-[^6_waffengesetz_vom_20_juni_199727-1]: SR 514.54 
+[^6_waffengesetz_vom_20_juni_199724-1]: SR 514.54 
 
 ##### Art. 1 Abs. 2 Einleitungssatz <a id="art-1-2"></a>
 
@@ -319,9 +254,7 @@ Die Polizeiorgane des Bundes und der Kantone vollziehen die Bestimmungen der Sch
 
 ##### Art. 4 Abs. 1 Bst. a und 4 <a id="art-4"></a>
 
-<sup>1</sup> Als Waffen gelten:
-
-- a. Geräte, mit denen durch Treibladung Geschosse abgegeben werden können und die eine einzige Person tragen und bedienen kann, oder Gegenstände, die zu solchen Geräten umgebaut werden können (Feuerwaffen);
+<sup>1</sup> Als Waffen gelten: a. Geräte, mit denen durch Treibladung Geschosse abgegeben werden können und die eine einzige Person tragen und bedienen kann, oder Gegenstände, die zu solchen Geräten umgebaut werden können (Feuerwaffen);
 
 <sup>4</sup> Als Munition gilt Schiessmaterial mit einer Treibladung, deren Energie durch Zündung in einer Feuerwaffe auf ein Geschoss übertragen wird.
 
@@ -642,7 +575,9 @@ Der Eidgenössische Datenschutzbeauftragte kann einen nach Artikel 27 Absatz 5 D
 
 f<sup>bis</sup>. seinen Pflichten nach Artikel 22b nicht nachkommt oder den Begleitschein mit falschen oder unvollständigen Angaben erschleicht;
 
-f<sup>ter</sup>. als Reisender aus einem Staat, der durch eines der Schengen-Assoziierungsabkommen[^art_34-1] gebunden ist, Feuerwaffen, wesentliche Waffenbestandteile oder Munition ohne Europäischen Feuerwaffenpass mit sich führt (Art. 25a Abs. 4); i. seinen Meldepflichten nach den Artikeln 6a, 8 Absatz 2<sup>bis</sup>, 9c sowie 11 Absätze 3 und 4 nicht nachkommt.
+f<sup>ter</sup>. als Reisender aus einem Staat, der durch eines der Schengen-Assoziierungsabkommen[^art_34-1] gebunden ist, Feuerwaffen, wesentliche Waffenbestandteile oder Munition ohne Europäischen Feuerwaffenpass mit sich führt (Art. 25a Abs. 4);
+
+- i. seinen Meldepflichten nach den Artikeln 6a, 8 Absatz 2<sup>bis</sup>, 9c sowie 11 Absätze 3 und 4 nicht nachkommt.
 
 [^art_34-1]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1). 
 
@@ -668,22 +603,21 @@ f<sup>ter</sup>. als Reisender aus einem Staat, der durch eines der Schengen-Ass
 
 <sup>1</sup> Wer bereits im Besitz einer Feuerwaffe oder eines wesentlichen Waffenbestandteils nach Artikel 10 ist, muss den Gegenstand innerhalb eines Jahres nach Inkrafttreten der Änderung vom 17. Dezember 2004 dieses Gesetzes der Meldestelle des Wohnsitzkantons anmelden.
 
-<sup>2</sup> Nach Absatz 1 nicht anzumelden sind:
+<sup>2</sup> Nach Absatz 1 nicht anzumelden sind: a. Feuerwaffen oder wesentliche Waffenbestandteile, die von einem Inhaber oder einer Inhaberin einer Waffenhandelsbewilligung seinerzeit erworben wurden;
 
-- a. Feuerwaffen oder wesentliche Waffenbestandteile, die von einem Inhaber oder einer Inhaberin einer Waffenhandelsbewilligung seinerzeit erworben wurden;
 - b. Ordonnanzfeuerwaffen, die von der Militärverwaltung seinerzeit zu Eigentum abgegeben wurden.
 
-#### 7. Bundesgesetz vom 14. Dezember 1990[^7_bundesgesetz_vom_14_dezember_199039_üb-1] über die direkte Bundessteuer
+#### 7. Bundesgesetz vom 14. Dezember 1990[^7_bundesgesetz_vom_14_dezember_199036_üb-1] über die direkte Bundessteuer
 
-[^7_bundesgesetz_vom_14_dezember_199039_üb-1]: SR 642.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^7_bundesgesetz_vom_14_dezember_199036_üb-1]: SR 642.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
 ##### Art. 182 Abs. 1 und 2 <a id="art-182"></a>
 
 …
 
-#### 8. Bundesgesetz vom 14. Dezember 1990[^8_bundesgesetz_vom_14_dezember_199040_üb-1] über die Harmonisierung der
+#### 8. Bundesgesetz vom 14. Dezember 1990[^8_bundesgesetz_vom_14_dezember_199037_üb-1] über die Harmonisierung der
 
-[^8_bundesgesetz_vom_14_dezember_199040_üb-1]: SR 642.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^8_bundesgesetz_vom_14_dezember_199037_üb-1]: SR 642.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
 #### direkten Steuern der Kantone und Gemeinden
 
@@ -749,10 +683,14 @@ Der Eidgenössische Datenschutzbeauftragte kann einen nach Artikel 27 Absatz 5 D
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten der in Artikel 3 aufgeführten Bundesgesetze.
 
-Datum des Inkrafttretens:46
+Datum des Inkrafttretens:
 
-Art. 3 Ziff. 7 und 8: 1. März 2008
+Art. 3 Ziff. 7 und 8: 1. März 200843
+
+Art. 3 Ziff. 4 (Art. 355c-355e): 1. Juni 200844
 
 Die übrigen Gesetzesänderungen zu einem späteren Zeitpunkt.
 
-<sup>46</sup> BRB vom 13. Febr. 2008 (AS 2008 478). 
+<sup>43</sup> BRB vom 13. Febr. 2008 (AS 2008 479) 
+
+<sup>44</sup> V vom 7. Mai 2008 (AS 2008 2227) 
