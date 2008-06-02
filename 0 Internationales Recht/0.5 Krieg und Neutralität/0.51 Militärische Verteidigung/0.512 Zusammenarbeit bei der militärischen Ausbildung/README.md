@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [0.512.145.41](0.512.145.41%20Vereinbarung%20mit%20der%20Regierung%20der%20italienischen%20Republik%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20gemeinsamen%E2%80%A6%20%282004%29.md) | Vereinbarung vom 24. Mai 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der italienischen Republik über die Durchführung von gemeinsamen Aktivitäten im Rahmen der militärischen Schulung und Ausbildung ihrer Streitkräfte |  | 2006-04-11 | 2006-04-11 ([AS 2006 1775](https://fedlex.data.admin.ch/eli/oc/2006/276)) |
 | [0.512.159.81](0.512.159.81%20Vereinbarung%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Departement%20f%C3%BCr%20Verteidigung%2C%20Bev%C3%B6lkerungsschutz%E2%80%A6%20%282005%29.md) | Vereinbarung vom 31. Januar 2005 zwischen dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport, handelnd für den Schweizerischen Bundesrat und dem Ministerium für Verteidigung des Königreichs Norwegen betreffend militärische Übungen, Ausbildung und Schulung |  | 2005-01-31 | 2005-01-31 ([AS 2005 5219](https://fedlex.data.admin.ch/eli/oc/2005/721)) |
 | [0.512.163.61](0.512.163.61%20Vereinbarung%20zwischen%20dem%20Vorsteher%20des%20Eidgen%C3%B6ssischen%20Departements%20f%C3%BCr%20Verteidigung%E2%80%A6%20%282004%29.md) | Vereinbarung vom 26. Mai 2004 zwischen dem Vorsteher des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport, handelnd für den Schweizerischen Bundesrat, und dem Verteidigungsminister des Königreichs der Niederlande betreffend gemeinsame Aktivitäten zwischen der Schweizer Luftwaffe und der Königlichen Niederländischen Luftwaffe |  | 2004-05-26 | 2004-05-26 ([AS 2006 637](https://fedlex.data.admin.ch/eli/oc/2006/91)) |
+| [0.512.163.62](0.512.163.62%20Abkommen%20mit%20der%20Regierung%20des%20Vereinigten%20K%C3%B6nigreichs%20der%20Niederlande%20betreffend%20milit%C3%A4rische%E2%80%A6%20%282007%29.md) | Abkommen vom 12. April 2007 zwischen dem Schweizerischen Bundesrat und der Regierung des Vereinigten Königreichs der Niederlande betreffend militärische Übungen, Ausbildung und Schulung |  | 2008-06-03 | 2008-06-03 ([AS 2008 3199](https://fedlex.data.admin.ch/eli/oc/2008/427)) |
 | [0.512.176.71](0.512.176.71%20Zusammenarbeitsabkommen%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Departement%20f%C3%BCr%20Verteidigung%E2%80%A6%20%282002%29.md) | Zusammenarbeitsabkommen vom 2. September 2002 zwischen dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Verteidigungsministerium der Ukraine |  | 2002-09-02 | 2002-09-02 ([AS 2003 2681](https://fedlex.data.admin.ch/eli/oc/2003/414)) |
