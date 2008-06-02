@@ -3,7 +3,7 @@ canton: "LU"
 nr: "628a"
 title: "Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte"
 link: "https://www.lexfind.ch/fe/de/tol/9782"
-version_date: "2008-01-01"
+version_date: "2008-06-03"
 type: "Verordnung"
 in_force_since: "1976-10-15"
 source_format: "pdf"
@@ -25,7 +25,7 @@ source_format: "pdf"
 
 Organisation
 
-### 1 Die Durchführung der allgemeinen Anpassung der Katasterwerte der nichtlandwirtschaftlichen Grundstücke wird dem Schatzungsamt übertragen.
+### 1 Die Durchführung der allgemeinen Anpassung der Katasterwerte der nichtlandwirtschaftlichen Grundstücke wird der Abteilung Immobilienbewertung der Dienststelle Steuern 2a übertragen.
 
 ### 2 Die Gemeinden haben nach den Vorschriften dieser Verordnung mitzuwirken. 3
 
@@ -43,19 +43,19 @@ Grundlage der Zuschlagsberechnung
 
 Erstinstanzlicher Entscheid: a. Zuständigkeit
 
-## Über die Anpassung der Katasterwerte entscheidet erstinstanzlich das Schatzungsamt.
+## Über die Anpassung der Katasterwerte entscheidet erstinstanzlich die Abteilung Immobilienbewertung der Dienststelle Steuern.
 
 §4 6              b. Eröffnung
 
 ### 1 Der Entscheid über die Erhöhung des Katasterwertes ist der Gemeinde und den einspracheberechtigten Grundeigentümern durch eine Schatzungsanzeige zu eröffnen.
 
-### 2 Das Schatzungsamt übermittelt der zuständigen Gemeinde die Schatzungsanzeigen für den eigenen Bedarf und zuhanden der Grundeigentümer.
+### 2 Die Abteilung Immobilienbewertung der Dienststelle Steuern übermittelt der zuständigen Gemeinde die Schatzungsanzeigen für den eigenen Bedarf und zuhanden der Grundeigentümer.
 
-### 3 Die Gemeinde besorgt die Zustellung an die einspracheberechtigten Grundeigentümer unter Verwendung des vom Schatzungsamt gelieferten Formulars.
+### 3 Die Gemeinde besorgt die Zustellung an die einspracheberechtigten Grundeigentümer unter Verwendung des von der Abteilung Immobilienbewertung der Dienststelle Steuern gelieferten Formulars.
 
 §5 7              Einsprache a. Frist und Einreichungsstelle
 
-## Die Gemeinde und der Grundeigentümer können gegen den Schatzungsentscheid innert 20 Tagen seit der Zustellung beim Schatzungsamt schriftlich Einsprache erheben.
+## Die Gemeinde und der Grundeigentümer können gegen den Schatzungsentscheid innert 20 Tagen seit der Zustellung bei der Abteilung Immobilienbewertung der Dienststelle Steuern schriftlich Einsprache erheben.
 
 ### § 6 <a id="art-6"></a>
 
@@ -67,15 +67,15 @@ b. Form und Inhalt
 
 §7 9              c. Vernehmlassung
 
-### 1 Das Schatzungsamt unterbreitet die Einsprache des Grundeigentümers der Gemeinde zur Stellungnahme.
+### 1 Die Abteilung Immobilienbewertung der Dienststelle Steuern unterbreitet die Einsprache des Grundeigentümers der Gemeinde zur Stellungnahme.
 
-### 2 Das Schatzungsamt gibt dem Grundeigentümer Gelegenheit zur Stellungnahme, wenn die Gemeinde Einsprache erhoben hat.
+### 2 Die Abteilung Immobilienbewertung der Dienststelle Steuern gibt dem Grundeigentümer Gelegenheit zur Stellungnahme, wenn die Gemeinde Einsprache erhoben hat.
 
 #### § 8 <a id="art-8"></a>
 
 d. Einspracheentscheid
 
-## Das Schatzungsamt erlässt den Einspracheentscheid und stellt ihn den Einspracheberechtigten zu.
+## Die Abteilung Immobilienbewertung der Dienststelle Steuern erlässt den Einspracheentscheid und stellt ihn den Einspracheberechtigten zu.
 
 ### § 9 <a id="art-9"></a>
 
@@ -87,9 +87,9 @@ Verwaltungsgerichtsbeschwerde
 
 Neufestsetzung
 
-### 1 Verlangt der Grundeigentümer in der Einsprache an Stelle des Pauschalzuschlages die Neufestsetzung, so sorgt das Schatzungsamt für deren beförderliche Durchführung im ordentlichen Schatzungsverfahren.
+### 1 Verlangt der Grundeigentümer in der Einsprache an Stelle des Pauschalzuschlages die Neufestsetzung, so sorgt die Abteilung Immobilienbewertung der Dienststelle Steuern für deren beförderliche Durchführung im ordentlichen Schatzungsverfahren.
 
-### 2 Ergibt sich aus den Akten, dass der Katasterwert auf der bisherigen Höhe zu belassen ist, so kann das Schatzungsamt auf Grund der Akten ohne Augenschein entscheiden.
+### 2 Ergibt sich aus den Akten, dass der Katasterwert auf der bisherigen Höhe zu belassen ist, so kann die Abteilung Immobilienbewertung der Dienststelle Steuern auf Grund der Akten ohne Augenschein entscheiden.
 
 #### § 11 <a id="art-11"></a>
 
@@ -110,6 +110,8 @@ Inkrafttreten
 1 SRL Nr. 626
 
 2 SRL Nr. 628
+
+2a Gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde in den §§ 1, 3–5, 7, 8 und 10 die Bezeichnung «Schatzungsamt»durch die Bezeichnung «Abteilung Immobilienbewertung der Dienststelle Steuern» ersetzt. Die Änderung trat am 3. Juni 2008 in Kraft.
 
 3 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
