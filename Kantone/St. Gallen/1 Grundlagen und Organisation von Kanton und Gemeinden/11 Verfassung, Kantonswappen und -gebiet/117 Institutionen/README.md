@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [117.1](117.1%20Gesetz%20%C3%BCber%20die%20Amtsdauer%20%28ADG%29.md) | Gesetz über die Amtsdauer | ADG | 2004-01-01 | 2008-06-01 |
+| [117.1](117.1%20Gesetz%20%C3%BCber%20die%20Amtsdauer%20%28ADG%29.md) | Gesetz über die Amtsdauer | ADG | 2004-01-01 | 2008-06-10 |
