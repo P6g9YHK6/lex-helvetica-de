@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.1](811.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-11-29 | 2008-01-01 |
+| [811.1](811.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-11-29 | 2008-06-10 |
 | [811.11](811.11%20Steuerverordnung%20%28StV%29.md) | Steuerverordnung | StV | 2006-01-01 | 2008-01-01 |
 | [811.14](811.14%20Regierungsbeschluss%20%C3%BCber%20die%20Ausgleichs-%2C%20Verzugs-%20und%20R%C3%BCckerstattungszinsen%20f%C3%BCr%20Steuerbetr%C3%A4ge.md) | Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge |  | 2003-01-01 | 2008-01-01 |
 | [811.15](811.15%20Regierungsbeschluss%20%C3%BCber%20Tarife%20der%20Quellensteuer%20f%C3%BCr%20das%20Jahr%202026.md) | Regierungsbeschluss über Tarife der Quellensteuer für das Jahr 2026 |  | 2006-01-01 | 2008-01-01 |
