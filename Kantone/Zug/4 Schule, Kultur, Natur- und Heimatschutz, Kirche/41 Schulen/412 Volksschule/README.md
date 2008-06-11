@@ -11,7 +11,7 @@
 | [412.11](412.11%20Schulgesetz.md) | Schulgesetz | SchulG | 2006-01-01 | 2008-01-01 |
 | [412.111](412.111%20Verordnung%20zum%20Schulgesetz%20%28Schulverordnung%3B%20SchulV%29.md) | Verordnung zum Schulgesetz | Schulverordnung; SchulV | 2005-08-01 | 2008-01-01 |
 | [412.112](412.112%20Reglement%20zum%20Schulgesetz%20%28Schulreglement%3B%20SchulR%29.md) | Reglement zum Schulgesetz | Schulreglement; SchulR | 2002-08-01 | 2007-08-01 |
-| [412.113](412.113%20Reglement%20%C3%BCber%20die%20Promotion%20an%20den%20%C3%B6ffentlichen%20Schulen%20%28Promotionsreglement%2C%20PromR%29.md) | Reglement über die Promotion an den öffentlichen Schulen | Promotionsreglement, PromR | 2005-08-01 | 2007-08-01 |
+| [412.113](412.113%20Reglement%20%C3%BCber%20die%20Promotion%20an%20den%20%C3%B6ffentlichen%20Schulen%20%28Promotionsreglement%2C%20PromR%29.md) | Reglement über die Promotion an den öffentlichen Schulen | Promotionsreglement, PromR | 2005-08-01 | 2008-06-12 |
 | [412.114](412.114%20Reglement%20betreffend%20das%20%C3%9Cbertrittsverfahren.md) | Reglement betreffend das Übertrittsverfahren |  | 2003-03-01 | 2007-08-01 |
 | [412.116](412.116%20Reglement%20%C3%BCber%20die%20Handelsdiplompr%C3%BCfungen%20an%20den%20privaten%20Wirtschaftsmittelschulen%20im%20Kanton%20Zug.md) | Reglement über die Handelsdiplomprüfungen an den privaten Wirtschaftsmittelschulen im Kanton Zug |  | 1999-01-01 | 1999-01-01 |
 | [412.31](412.31%20Gesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20und%20die%20Besoldung%20der%20Lehrpersonen%E2%80%A6%20%28Lehrpersonalgesetz%29.md) | Gesetz über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen | Lehrpersonalgesetz | 2003-08-01 | 2008-01-01 |
