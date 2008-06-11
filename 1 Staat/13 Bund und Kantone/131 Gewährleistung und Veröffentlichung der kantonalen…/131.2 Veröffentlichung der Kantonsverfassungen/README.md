@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -27,4 +27,5 @@
 | [131.229](131.229%20Verfassung%20von%20Republik%20und%20Kanton%20Tessin.md) | Verfassung von Republik und Kanton Tessin, vom 14. Dezember 1997 |  | 1998-01-01 | 2006-06-12 |
 | [131.231](131.231%20Verfassung%20des%20Kantons%20Waadt.md) | Verfassung des Kantons Waadt, vom 14. April 2003 |  | 2003-04-14 | 2007-06-18 |
 | [131.232](131.232%20Verfassung%20des%20Kantons%20Wallis.md) | Verfassung des Kantons Wallis, vom 8. März 1907 |  | 1907-06-02 | 2008-06-12 |
+| [131.233](131.233%20Verfassung%20von%20Republik%20und%20Kanton%20Neuenburg.md) | Verfassung von Republik und Kanton Neuenburg, vom 24. September 2000 |  | 2002-01-01 | 2008-06-12 |
 | [131.235](131.235%20Verfassung%20der%20Republik%20und%20des%20Kantons%20Jura.md) | Verfassung der Republik und des Kantons Jura, vom 20. März 1977 |  | 1977-03-20 | 2005-10-06 ([fga/1977/2_264_259_261](https://fedlex.data.admin.ch/eli/fga/1977/2_264_259_261)) |
