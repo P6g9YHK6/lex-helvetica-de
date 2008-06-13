@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [832.10](832.10%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVG%29.md) | Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) | KVG | 1996-01-01 | 2008-01-01 ([AS 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
+| [832.10](832.10%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVG%29.md) | Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) | KVG | 1996-01-01 | 2008-06-14 ([AS 2008 2917](https://fedlex.data.admin.ch/eli/oc/2008/401)) |
 | [832.102](832.102%20Verordnung%20%C3%BCber%20die%20Krankenversicherung%20%28KVV%29.md) | Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV) | KVV | 1996-01-01 | 2008-01-01 ([AS 2007 3573](https://fedlex.data.admin.ch/eli/oc/2007/439)) |
 | [832.102.4](832.102.4%20Verordnung%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20Programmen%20zur%20Fr%C3%BCherkennung%20von%20Brustkrebs%20durch%E2%80%A6.md) | Verordnung vom 23. Juni 1999 über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie |  | 1999-07-01 | 1999-07-01 ([AS 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
 | [832.103](832.103%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%20zu%20Lasten%E2%80%A6%20%28VEZL%29%20%282002%29.md) | Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (VEZL) | VEZL | 2002-07-04 | 2006-05-10 ([AS 2006 1727](https://fedlex.data.admin.ch/eli/oc/2006/270)) |
