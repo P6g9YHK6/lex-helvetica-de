@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -41,7 +41,6 @@
 | [446.720](446.720%20Diplompr%C3%BCfungsordnung%20der%20Philosophisch-Naturwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Diplomprüfungsordnung der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel |  | 1999-09-16 | 1999-09-16 |
 | [446.729](446.729%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20an%20der%20Philosophisch-Naturwissenschaftlichen%20Fakult%C3%A4t%E2%80%A6.md) | Reglement für die Diplomprüfungen an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel |  | 1999-09-16 | 1999-09-16 |
 | [446.730](446.730%20Promotionsordnung%20der%20Philosophisch-Naturwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Promotionsordnung der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel |  | 2004-02-29 | 2004-02-29 |
-| [446.770](446.770%20Gesch%C3%A4ftsordnung%20des%20Fakult%C3%A4tsausschusses%20f%C3%BCr%20pharmazeutische%20Pr%C3%BCfungen.md) | Geschäftsordnung des Fakultätsausschusses für pharmazeutische Prüfungen |  | 1951-04-01 | 1951-04-01 |
 | [446.800](446.800%20Ordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20an%20der%20Fakult%C3%A4t%20f%C3%BCr%20Psychologie%20der%20Universit%C3%A4t%E2%80%A6.md) | Ordnung für die Bachelor- und Masterstudiengänge an der Fakultät für Psychologie der Universität Basel |  | 2003-12-21 | 2003-12-21 |
 | [446.810](446.810%20Promotionsordnung%20der%20Fakult%C3%A4t%20f%C3%BCr%20Psychologie%20der%20Universit%C3%A4t%20Basel.md) | Promotionsordnung der Fakultät für Psychologie der Universität Basel |  | 2003-12-21 | 2003-12-21 |
 | [446.910](446.910%20Ordnung%20f%C3%BCr%20das%20spezialisierte%20Masterstudium%20%C2%ABSustainable%20Development%C2%BB%E2%80%A6.md) | Ordnung für das spezialisierte Masterstudium «Sustainable Development» an der Philosophisch-Historischen, der Philosophisch-Naturwissenschaftlichen und der Wirtschaftswissenschaftlichen Fakultät der Universität Basel |  | 2005-10-01 | 2006-04-06 |
