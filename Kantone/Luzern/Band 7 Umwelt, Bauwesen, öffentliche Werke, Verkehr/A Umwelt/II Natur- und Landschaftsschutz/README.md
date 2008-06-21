@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
+![Erlasse: 93](https://img.shields.io/badge/Erlasse-93-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [156](156%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Gemeinden%20Littau%20und%20Luzern.md) | Kantonsratsbeschluss über die Genehmigung der Vereinigung der Gemeinden Littau und Luzern |  | 2008-06-22 | 2008-06-22 |
 | [157](157%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Berom%C3%BCnster%20und%20Schwarzenbach.md) | Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach |  | 2004-01-01 | 2004-01-01 |
 | [158](158%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Kulmerau%2C%20Triengen%20und%20Wilihof.md) | Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof |  | 2004-07-10 | 2004-07-10 |
 | [159](159%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Herlisberg%20und%20R%C3%B6merswil.md) | Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil |  | 2004-07-10 | 2004-07-10 |
@@ -34,6 +35,8 @@
 | [716](716%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Pilatusgebiet.md) | Verordnung über den Pflanzenschutz im Pilatusgebiet |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [717](717%20Verordnung%20zum%20Schutz%20der%20Hecken%2C%20Feldgeh%C3%B6lze%20und%20Uferbestockungen.md) | Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen |  | 2004-04-01 | 2008-01-01 ([LU 2007-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
 | [8](8%20Beschluss%20%C3%BCber%20das%20Niederlassungswesen%20%28Verzicht%20auf%20neue%20Kantonsverweisungen%20und%20Aufhebung%E2%80%A6%20%281972%29.md) | Beschluss über das Niederlassungswesen (Verzicht auf neue Kantonsverweisungen und Aufhebung der bestehenden) |  | 1972-01-03 | 1972-01-03 |
+| [156a](156a%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Gemeinden%20Gelfingen%2C%20H%C3%A4mikon%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinigung der Gemeinden Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz |  | 2008-06-22 | 2008-06-22 |
+| [156b](156b%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Gemeinden%20Triengen%20und%20Winikon.md) | Kantonsratsbeschluss über die Genehmigung der Vereinigung der Gemeinden Triengen und Winikon |  | 2008-06-22 | 2008-06-22 |
 | [157a](157a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Willisau-Land%20und%20Willisau-Stadt.md) | Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt |  | 2006-01-01 | 2006-01-01 |
 | [157b](157b%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Buchs%2C%20Dagmersellen%20und%20Uffikon.md) | Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon |  | 2006-01-01 | 2006-01-01 |
 | [158a](158a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Langnau%2C%20Reiden%20und%20Richenthal.md) | Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und Richenthal |  | 2006-01-01 | 2006-01-01 |
