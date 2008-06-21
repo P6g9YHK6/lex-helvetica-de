@@ -3,41 +3,45 @@ canton: "LU"
 nr: "297a"
 title: "Beschluss über die Genehmigung der Bildung der Betreibungskreise Hitzkirch, Hochdorf-Hohenrain-Römerswil und Aesch-Altwis-Ermensee-Schongau"
 link: "https://srl.lu.ch/app/de/texts_of_law/297a"
-version_date: "1998-11-27"
+version_date: "2008-06-22"
 type: "Anderes"
 adopted: "2008-06-03"
 in_force_since: "1998-11-27"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Hochdorf, Hohenrain, Lieli, Retschwil/Herlisberg und Römerswil zu einem Betreibungskreis
+# Beschluss über die Genehmigung der Bildung der Betreibungskreise Hitzkirch, Hochdorf-Hohenrain-Römerswil und Aesch-Altwis-Ermensee-Schongau
 
-\*
-
-## vom 27. November 1998
+vom 03.06.2008 (Stand 22.06.2008)
 
 Der Regierungsrat des Kantons Luzern,
 
-## ,
+gestützt auf § 1 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^preamble-1],
 
-gestützt auf § 1 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 199 6
-
-auf Antrag des Justizdepartementes,
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-1\.   Der Beschluss der Gemeinderäte von Hochdorf, Hohenrain, Lieli, Retschwil, Herlisberg und Römerswil über die Vereinigung der Betreibungskreise Hochdorf, Hohenrain, Lieli, Retschwil /Herlisberg und Römerswil per 1. Januar 1999 zu einem einzigen Betreibungskreis wird genehmigt.
+[^preamble-1]: SRL Nr. [290](https://srl.lu.ch/data/290/de)
 
-2\.   Dieser Beschluss ist zu veröffentlichen.
+## Ziff. 1
 
-Luzern, 27. November 1998
+<sup>1</sup> Der Beschluss der Gemeinderäte von Hochdorf, Hohenrain und Römerswil, per 1. September 2008 den Betreibungskreis Hochdorf-Hohenrain-Römerswil zu bilden, wird genehmigt.
 
-Im Namen des Regierungsrates
+## Ziff. 2
 
-Der Schultheiss: Paul Huber
+<sup>1</sup> Der Beschluss der Gemeinderäte Aesch, Altwis, Ermensee und Schongau, per 1. September 2008 den Betreibungskreis Aesch-Altwis-Ermensee-Schongau zu bilden, wird genehmigt.
 
-Der Staatsschreiber: Viktor Baumeler * K 1998 2977 und G 1998 481
+## Ziff. 3
 
-1 SRL Nr. 290
+<sup>1</sup> Der Beschluss der Gemeinderäte Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz, per 1. September 2008 den Betreibungskreis Hitzkirch zu bilden, wird genehmigt.
 
-### 1
+## Ziff. 4
+
+<sup>1</sup> Die Regierungsratsbeschlüsse über die Genehmigung der Vereinigung der Betreibungskreise Hochdorf, Hohenrain, Lieli, Retschwil/Herlisberg und Römerswil vom 27. November 1998; Hitzkirch/Sulz, Gelfingen, Hämikon und Müswangen vom 22. September 1998 sowie Aesch, Altwis, Ermensee, Mosen und Schongau vom 22. Februar 2000 zu je einem Betreibungskreis werden auf den Zeitpunk der neuen Kreiseinteilung aufgehoben.
+
+## Ziff. 5
+
+<sup>1</sup> Dieser Beschluss ist zu veröffentlichen.
+
+G 2008 221
