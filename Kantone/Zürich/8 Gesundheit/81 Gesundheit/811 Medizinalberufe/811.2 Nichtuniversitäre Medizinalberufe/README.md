@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.21](811.21%20Zahn%C3%A4rzteverordnung%20%282002%29.md) | Zahnärzteverordnung |  | 2002-06-01 | 2002-06-01 |
 | [811.22](811.22%20Zahnprothetikverordnung.md) | Zahnprothetikverordnung |  | 2002-06-01 | 2002-06-01 |
 | [811.23](811.23%20Dentalhygieneverordnung.md) | Dentalhygieneverordnung |  | 2002-06-01 | 2002-06-01 |
 | [811.241](811.241%20Reglement%20der%20GDK%20f%C3%BCr%20die%20interkantonale%20Pr%C3%BCfung%20von%20Osteopathinnen%20und%20Osteopathen%20in%20der%20Schweiz.md) | Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2007-01-01 |
