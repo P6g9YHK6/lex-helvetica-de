@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [150.300](150.300%20Unvereinbarkeitsgesetz%20%28UG%29.md) | Unvereinbarkeitsgesetz | UG | 2005-08-01 | 2008-01-01 |
 | [150.500](150.500%20Gesetz%20%C3%BCber%20die%20Gesetzessammlungen%20und%20das%20Amtsblatt%20%28Publikationsgesetz%2C%20PuG%29.md) | Gesetz über die Gesetzessammlungen und das Amtsblatt | Publikationsgesetz, PuG | 1996-01-01 | 1996-01-01 |
 | [150.511](150.511%20Verordnung%20%C3%BCber%20die%20Gesetzessammlungen%20und%20das%20Amtsblatt%20%28Publikationsverordnung%2C%20PuV%29.md) | Verordnung über die Gesetzessammlungen und das Amtsblatt | Publikationsverordnung, PuV | 1996-01-01 | 1996-01-01 |
+| [150.700](150.700%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%20und%20das%20Archivwesen%20%28IDAG%29.md) | Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen | IDAG | 2008-07-01 | 2008-07-01 |
 | [150.711](150.711%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%E2%80%A6%20%28VIDAG%29.md) | Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen | VIDAG | 2005-09-01 | 2005-09-01 |
 | [150.910](150.910%20Submissionsdekret%20%28SubmD%29.md) | Submissionsdekret | SubmD | 2006-01-01 | 2006-12-31 |
 | [150.950](150.950%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2006-01-01 | 2006-01-01 |
