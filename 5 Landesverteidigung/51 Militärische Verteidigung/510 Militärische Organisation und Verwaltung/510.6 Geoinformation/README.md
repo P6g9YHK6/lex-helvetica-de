@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [510.624.1](510.624.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20geologische%20Fachkommission%20%28EGKV%29.md) | Verordnung des VBS vom 5. Juni 2008 über die Eidgenössische geologische Fachkommission (EGKV) | EGKV | 2008-07-01 | 2008-07-01 ([AS 2008 2857](https://fedlex.data.admin.ch/eli/oc/2008/392)) |
 | [510.625](510.625%20Verordnung%20%C3%BCber%20die%20geografischen%20Namen%20%28GeoNV%29.md) | Verordnung vom 21. Mai 2008 über die geografischen Namen (GeoNV) | GeoNV | 2008-07-01 | 2008-07-01 ([AS 2008 2861](https://fedlex.data.admin.ch/eli/oc/2008/393)) |
 | [510.626](510.626%20Verordnung%20%C3%BCber%20die%20Landesvermessung%20%28Landesvermessungsverordnung%2C%20LVV%29.md) | Verordnung vom 21. Mai 2008 über die Landesvermessung (Landesvermessungsverordnung, LVV) | LVV | 2008-07-01 | 2008-07-01 ([AS 2008 2871](https://fedlex.data.admin.ch/eli/oc/2008/394)) |
+| [510.626.1](510.626.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Landesvermessung%20%28LVV-VBS%29.md) | Verordnung des VBS vom 5. Juni 2008 über die Landesvermessung (LVV-VBS) | LVV-VBS | 2008-07-01 | 2008-07-01 ([AS 2008 2883](https://fedlex.data.admin.ch/eli/oc/2008/395)) |
