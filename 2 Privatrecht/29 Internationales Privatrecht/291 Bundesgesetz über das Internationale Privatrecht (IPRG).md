@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20080101/de"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20080701/de"
+version_date: "2008-07-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Januar 2008)
+vom 18. Dezember 1987 (Stand am 1. Juli 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -46,7 +46,7 @@ beschliesst:
 
 ### 2. Abschnitt: Zuständigkeit
 
-#### I. Im allgemeinen
+#### I. Im Allgemeinen
 
 ##### Art. 2 <a id="art-2"></a>
 
@@ -451,7 +451,7 @@ Unmündige mit Wohnsitz in der Schweiz werden mit der Eheschliessung in der Schw
 
 [^art_45a-1]: Eingefügt durch Ziff. II 2 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169). 
 
-### 2. Abschnitt: Wirkungen der Ehe im allgemeinen
+### 2. Abschnitt: Wirkungen der Ehe im Allgemeinen
 
 #### I. Zuständigkeit
 
@@ -1084,13 +1084,15 @@ Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeu
 
 ### I. Zuständigkeit
 
-#### Art. 109 <a id="art-109"></a>
+#### Art. 109[^art_109-1] <a id="art-109"></a>
 
-<sup>1</sup> Für Klagen betreffend Immaterialgüterrechte sind die schweizerischen Gerichte am Wohnsitz des Beklagten zuständig. Fehlt ein solcher, so sind die schweizerischen Gerichte am Ort zuständig, wo der Schutz beansprucht wird. Ausgenommen sind Klagen betreffend die Gültigkeit oder die Eintragung von Immaterialgüterrechten im Ausland.
+<sup>1</sup> Für Klagen betreffend die Gültigkeit oder die Eintragung von Immaterialgüterrechten in der Schweiz sind die schweizerischen Gerichte am Wohnsitz des Beklagten zuständig. Hat der Beklagte keinen Wohnsitz in der Schweiz, so sind die schweizerischen Gerichte am Geschäftssitz des im Register eingetragenen Vertreters oder, wenn ein solcher fehlt, diejenigen am Sitz der schweizerischen Registerbehörde zuständig.
 
-<sup>2</sup> Können mehrere Beklagte in der Schweiz belangt werden und stützen sich die Ansprüche im wesentlichen auf die gleichen Tatsachen und Rechtsgründe, so kann bei jedem zuständigen Richter gegen alle geklagt werden; der zuerst angerufene Richter ist ausschliesslich zuständig.
+<sup>2</sup> Für Klagen betreffend Verletzung von Immaterialgüterrechten sind die schweizerischen Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt, diejenigen an seinem gewöhnlichen Aufenthaltsort zuständig. Überdies sind die schweizerischen Gerichte am Handlungs- und Erfolgsort sowie für Klagen aufgrund der Tätigkeit einer Niederlassung in der Schweiz die Gerichte am Ort der Niederlassung zuständig.
 
-<sup>3</sup> Hat der Beklagte keinen Wohnsitz in der Schweiz, so sind für Klagen betreffend die Gültigkeit oder die Eintragung von Immaterialgüterrechten in der Schweiz die schweizerischen Gerichte am Geschäftssitz des im Register eingetragenen Vertreters oder, wenn ein solcher fehlt, diejenigen am Sitz der schweizerischen Registerbehörde zuständig.
+<sup>3</sup> Können mehrere Beklagte in der Schweiz belangt werden und stützen sich die Ansprüche im Wesentlichen auf die gleichen Tatsachen und Rechtsgründe, so kann bei jedem zuständigen Richter gegen alle geklagt werden; der zuerst angerufene Richter ist ausschliesslich zuständig.
+
+[^art_109-1]: Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551 2567; BBl 2006 1). 
 
 ### II. Anwendbares Recht
 
@@ -1106,12 +1108,14 @@ Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeu
 
 #### Art. 111 <a id="art-111"></a>
 
-<sup>1</sup> Ausländische Entscheidungen betreffend Immaterialgüterrechte werden in der Schweiz anerkannt:
+<sup>1</sup> Ausländische Entscheidungen betreffend Immaterialgüterrechte werden in der Schweiz anerkannt, wenn sie:
 
-- a. wenn sie im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz hatte, oder
-- b. wenn sie im Staat ergangen sind, für den der Schutz der Immaterialgüter beansprucht wird, und der Beklagte keinen Wohnsitz in der Schweiz hat.
+- a. im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz hatte; oder
+- b. am Handlungs- oder Erfolgsort ergangen sind und der Beklagte keinen Wohnsitz in der Schweiz hatte.[^art_111-1]
 
 <sup>2</sup> Ausländische Entscheidungen betreffend Gültigkeit oder Eintragung von Immaterialgüterrechten werden nur anerkannt, wenn sie im Staat ergangen sind, für den der Schutz beansprucht wird, oder wenn sie dort anerkannt werden.
+
+[^art_111-1]: Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551 2567; BBl 2006 1). 
 
 ## 9. Kapitel: Obligationenrecht
 
@@ -1139,7 +1143,8 @@ Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt, noch eine Niederl
 
 <sup>1</sup> Für die Klagen eines Konsumenten aus einem Vertrag, der den Voraussetzungen von Artikel 120 Absatz 1 entspricht, sind nach Wahl des Konsumenten die schweizerischen Gerichte zuständig:
 
-- a. am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten, oder b. am Wohnsitz des Anbieters oder, wenn ein solcher fehlt, an dessen gewöhnlichem Aufenthalt.
+- a. am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten, oder
+- b. am Wohnsitz des Anbieters oder, wenn ein solcher fehlt, an dessen gewöhnlichem Aufenthalt.
 
 <sup>2</sup> Der Konsument kann nicht zum voraus auf den Gerichtsstand an seinem Wohnsitz oder an seinem gewöhnlichen Aufenthalt verzichten.
 
@@ -1157,7 +1162,7 @@ Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt, noch eine Niederl
 
 #### II. Anwendbares Recht
 
-##### 1. Im allgemeinen
+##### 1. Im Allgemeinen
 
 ###### a. Rechtswahl
 
@@ -1185,7 +1190,7 @@ Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt, noch eine Niederl
 - d. bei Verwahrungsverträgen die Leistung des Verwahrers;
 - e. bei Garantie- oder Bürgschaftsverträgen die Leistung des Garanten oder des Bürgen.
 
-##### 2. Im besonderen
+##### 2. Im Besonderen
 
 ###### a. Kauf beweglicher körperlicher Sachen
 
@@ -1213,8 +1218,8 @@ Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt, noch eine Niederl
 
 <sup>1</sup> Verträge über Leistungen des üblichen Verbrauchs, die für den persönlichen oder familiären Gebrauch des Konsumenten bestimmt sind und nicht im Zusammenhang mit der beruflichen oder gewerblichen Tätigkeit des Konsumenten stehen, unterstehen dem Recht des Staates, in dem der Konsument seinen gewöhnlichen Aufenthalt hat:
 
-- a. wenn der Anbieter die Bestellung in diesem Staat entgegengenommen hat;
-- b. wenn in diesem Staat dem Vertragsabschluss ein Angebot oder eine Werbung vorausgegangen ist und der Konsument in diesem Staat die zum Vertragsabschluss erforderlichen Rechtshandlungen vorgenommen hat, oder c. wenn der Anbieter den Konsumenten veranlasst hat, sich ins Ausland zu begeben und seine Bestellung dort abzugeben.
+- a. wenn der Anbieter die Bestellung in diesem Staat entgegengenommen hat; b. wenn in diesem Staat dem Vertragsabschluss ein Angebot oder eine Werbung vorausgegangen ist und der Konsument in diesem Staat die zum Vertragsabschluss erforderlichen Rechtshandlungen vorgenommen hat, oder
+- c. wenn der Anbieter den Konsumenten veranlasst hat, sich ins Ausland zu begeben und seine Bestellung dort abzugeben.
 
 <sup>2</sup> Eine Rechtswahl ist ausgeschlossen.
 
@@ -1278,9 +1283,11 @@ Erfüllungs- und Untersuchungsmodalitäten unterstehen dem Recht des Staates, in
 
 #### I. Zuständigkeit
 
-##### Art. 127 <a id="art-127"></a>
+##### Art. 127[^art_127-1] <a id="art-127"></a>
 
-Für Klagen aus ungerechtfertigter Bereicherung sind die schweizerischen Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt, diejenigen an seinem gewöhnlichen Aufenthalt oder am Ort seiner Niederlassung zuständig.
+Für Klagen aus ungerechtfertigter Bereicherung sind die schweizerischen Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt, diejenigen an seinem gewöhnlichen Aufenthaltsort zuständig. Überdies sind für Klagen aufgrund der Tätigkeit einer Niederlassung in der Schweiz die Gerichte am Ort der Niederlassung zuständig.
+
+[^art_127-1]: Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551 2567; BBl 2006 1). 
 
 #### II. Anwendbares Recht
 
@@ -1296,15 +1303,15 @@ Für Klagen aus ungerechtfertigter Bereicherung sind die schweizerischen Gericht
 
 ##### 1. Grundsatz
 
-###### Art. 129 <a id="art-129"></a>
+###### Art. 129[^art_129-1] <a id="art-129"></a>
 
-<sup>1</sup> Für Klagen aus unerlaubter Handlung sind die schweizerischen Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt, diejenigen an seinem gewöhnlichen Aufenthalt oder am Ort seiner Niederlassung zuständig.
+<sup>1</sup> Für Klagen aus unerlaubter Handlung sind die schweizerischen Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt, diejenigen an seinem gewöhnlichen Aufenthaltsort zuständig. Überdies sind die schweizerischen Gerichte am Handlungs- oder Erfolgsort sowie für Klagen aufgrund der Tätigkeit einer Niederlassung in der Schweiz die Gerichte am Ort der Niederlassung zuständig.
 
-<sup>2</sup> Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt, noch eine Niederlassung in der Schweiz, so kann beim schweizerischen Gericht am Handlungs- oder am Erfolgsort geklagt werden.
+<sup>2</sup> Können mehrere Beklagte in der Schweiz belangt werden und stützen sich die Ansprüche im Wesentlichen auf die gleichen Tatsachen und Rechtsgründe, so kann bei jedem zuständigen Richter gegen alle geklagt werden; der zuerst angerufene Richter ist ausschliesslich zuständig.
 
-<sup>3</sup> Können mehrere Beklagte in der Schweiz belangt werden und stützen sich die Ansprüche im wesentlichen auf die gleichen Tatsachen und Rechtsgründe, so kann bei jedem zuständigen Richter gegen alle geklagt werden; der zuerst angerufene Richter ist ausschliesslich zuständig.
+[^art_129-1]: Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551 2567; BBl 2006 1). 
 
-##### 2. Im besonderen
+##### 2. Im Besonderen
 
 ###### Art. 130 <a id="art-130"></a>
 
@@ -1327,7 +1334,7 @@ Für Klagen aufgrund eines unmittelbaren Forderungsrechts gegen den Haftpflichtv
 
 #### II. Anwendbares Recht
 
-##### 1. Im allgemeinen
+##### 1. Im Allgemeinen
 
 ###### a. Rechtswahl
 
@@ -1345,9 +1352,9 @@ Die Parteien können nach Eintritt des schädigenden Ereignisses stets vereinbar
 
 <sup>3</sup> Wird durch eine unerlaubte Handlung ein zwischen Schädiger und Geschädigtem bestehendes Rechtsverhältnis verletzt, so unterstehen Ansprüche aus unerlaubter Handlung, ungeachtet der Absätze 1 und 2, dem Recht, dem das vorbestehende Rechtsverhältnis unterstellt ist.
 
-##### 2. Im besonderen
+##### 2. Im Besonderen
 
-###### a. Strassenverkehrsunfälle
+###### a. Strassen-
 
 ###### Art. 134 <a id="art-134"></a>
 
@@ -1502,15 +1509,14 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 <sup>2</sup> Eine ausländische Entscheidung wird ferner anerkannt:
 
 - a. wenn sie eine vertragliche Leistung betrifft, im Staat der Erfüllung dieser Leistung ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte;
-- b. wenn sie Ansprüche aus Verträgen mit Konsumenten betrifft und am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten ergangen ist, und die Voraussetzungen von Artikel 120 Absatz 1 erfüllt sind;
-- c. wenn sie Ansprüche aus einem Arbeitsvertrag betrifft, am Arbeits- oder Betriebsort ergangen ist und der Arbeitnehmer seinen Wohnsitz nicht in der Schweiz hatte;
+- b. wenn sie Ansprüche aus Verträgen mit Konsumenten betrifft und am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten ergangen ist, und die Voraussetzungen von Artikel 120 Absatz 1 erfüllt sind; c. wenn sie Ansprüche aus einem Arbeitsvertrag betrifft, am Arbeits- oder Betriebsort ergangen ist und der Arbeitnehmer seinen Wohnsitz nicht in der Schweiz hatte;
 - d. wenn sie Ansprüche aus dem Betrieb einer Niederlassung betrifft und am Sitz dieser Niederlassung ergangen ist;
 - e. wenn sie Ansprüche aus ungerechtfertigter Bereicherung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte, oder
 - f. wenn sie Ansprüche aus unerlaubter Handlung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
-## 9a. Kapitel:[^9a_kapitel_24_trusts-1] Trusts
+## 9a. Kapitel:[^9a_kapitel_28_trusts-1] Trusts
 
-[^9a_kapitel_24_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551). 
+[^9a_kapitel_28_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551). 
 
 ### I. Begriff
 
@@ -1565,8 +1571,7 @@ Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des Haager Übe
 
 <sup>1</sup> Ausländische Entscheidungen in trustrechtlichen Angelegenheiten werden in der Schweiz anerkannt, wenn:
 
-- a. sie von einem nach Artikel 149b Absatz 1 gültig bezeichneten Gericht getroffen worden sind;
-- b. sie im Staat ergangen sind, in dem die beklagte Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder ihre Niederlassung hatte;
+- a. sie von einem nach Artikel 149b Absatz 1 gültig bezeichneten Gericht getroffen worden sind; b. sie im Staat ergangen sind, in dem die beklagte Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder ihre Niederlassung hatte;
 - c. sie im Staat ergangen sind, in dem der Trust seinen Sitz hatte;
 - d. sie im Staat ergangen sind, dessen Recht der Trust untersteht, oder
 - e. sie im Staat anerkannt werden, in dem der Trust seinen Sitz hat, und die beklagte Partei ihren Wohnsitz nicht in der Schweiz hatte.
@@ -1779,7 +1784,8 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 <sup>2</sup> Übernimmt eine ausländische Gesellschaft eine schweizerische, schliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft zusammen oder spaltet sich eine schweizerische Gesellschaft in ausländische Gesellschaften auf, so muss überdies:
 
-- a. nachgewiesen werden, dass die Fusion oder die Spaltung gemäss dem auf die ausländische Gesellschaft anwendbaren Recht rechtsgültig geworden ist; und b.[^art_164-4] ein zugelassener Revisionsexperte bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
+- a. nachgewiesen werden, dass die Fusion oder die Spaltung gemäss dem auf die ausländische Gesellschaft anwendbaren Recht rechtsgültig geworden ist; und
+- b.[^art_164-4] ein zugelassener Revisionsexperte bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
 
 [^art_164-1]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
 [^art_164-2]: SR 221.301 
@@ -1866,7 +1872,7 @@ Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das
 
 ### III. Rechtsfolgen
 
-#### 1. Im allgemeinen
+#### 1. Im Allgemeinen
 
 ##### Art. 170 <a id="art-170"></a>
 
@@ -1963,7 +1969,9 @@ Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung ein
 
 ### IV. Schiedsgericht
 
-#### Art. 179 <a id="art-179"></a>
+#### 1. Bestellung
+
+##### Art. 179 <a id="art-179"></a>
 
 <sup>1</sup> Die Schiedsrichter werden gemäss der Vereinbarung der Parteien ernannt, abberufen oder ersetzt.
 
@@ -2021,7 +2029,7 @@ Das Schiedsverfahren ist hängig, sobald eine Partei mit einem Rechtsbegehren de
 
 <sup>2</sup> Ist für die Durchführung des Beweisverfahrens staatliche Rechtshilfe erforderlich, so kann das Schiedsgericht oder eine Partei mit Zustimmung des Schiedsgerichtes den staatlichen Richter am Sitz des Schiedsgerichtes um Mitwirkung ersuchen; dieser wendet sein eigenes Recht an.
 
-#### 4. Weitere Mitwirkung des staatlichen Richters
+#### 4. Weitere Mitwirkung
 
 ##### Art. 185 <a id="art-185"></a>
 
@@ -2075,8 +2083,7 @@ Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilent
 
 <sup>2</sup> Der Entscheid kann nur angefochten werden:
 
-- a. wenn der Einzelschiedsrichter vorschriftswidrig ernannt oder das Schiedsgericht vorschriftswidrig zusammengesetzt wurde;
-- b. wenn sich das Schiedsgericht zu Unrecht für zuständig oder unzuständig erklärt hat;
+- a. wenn der Einzelschiedsrichter vorschriftswidrig ernannt oder das Schiedsgericht vorschriftswidrig zusammengesetzt wurde; b. wenn sich das Schiedsgericht zu Unrecht für zuständig oder unzuständig erklärt hat;
 - c. wenn das Schiedsgericht über Streitpunkte entschieden hat, die ihm nicht unterbreitet wurden oder wenn es Rechtsbegehren unbeurteilt gelassen hat;
 - d. wenn der Grundsatz der Gleichbehandlung der Parteien oder der Grundsatz des rechtlichen Gehörs verletzt wurde;
 - e. wenn der Entscheid mit dem Ordre public unvereinbar ist.
@@ -2180,7 +2187,7 @@ Es werden aufgehoben:
 - d. Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^i_aufhebung_des_geltenden_bundesrechts-3];
 - e. Artikel 30 des Bundesgesetzes vom 26. September 1890[^i_aufhebung_des_geltenden_bundesrechts-4] betreffend den Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 - f. Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 1900[^i_aufhebung_des_geltenden_bundesrechts-5] betreffend die gewerblichen Muster und Modelle;
-- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>66</sup> über den Schutz von Pflanzenzüchtungen.
+- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>70</sup> über den Schutz von Pflanzenzüchtungen.
 
 [^i_aufhebung_des_geltenden_bundesrechts-1]: [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1] 
 [^i_aufhebung_des_geltenden_bundesrechts-2]: SR 220 
@@ -2224,9 +2231,7 @@ Es werden aufgehoben:
 
 ###### Art. 61 Abs. 1 <a id="art-61-2"></a>
 
-…
-
-###### Art. 68 Abs. 1 und 1<sup>bis</sup> <a id="art-68-2"></a>
+… Art. 68 Abs. 1 und 1<sup>bis</sup>
 
 …
 
@@ -2234,15 +2239,15 @@ Es werden aufgehoben:
 
 …
 
-##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195468_betref-1] betreffend die Erfindungspatente
+##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195472_betref-1] betreffend die Erfindungspatente
 
-[^2_bundesgesetz_vom_25_juni_195468_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^2_bundesgesetz_vom_25_juni_195472_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
 ###### Art. 75 Abs. 1 Bst. b <a id="art-75-2"></a>
 
 …
 
-##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>69</sup>
+##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>73</sup>
 
 ###### Art. 2 Abs. 2 <a id="art-2-2"></a>
 
@@ -2250,6 +2255,6 @@ Es werden aufgehoben:
 
 <sup>1994</sup> 1634 Ziff. I 8.1 2876, 1995 146 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999 2262 Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (SR 142.31). 
 
-Datum des Inkrafttretens: 1. Januar 198960
+Datum des Inkrafttretens: 1. Januar 198964
 
-<sup>60</sup> BRB vom 27. Okt. 1988 (AS 1988 1831) 
+<sup>64</sup> BRB vom 27. Okt. 1988 (AS 1988 1831) 
