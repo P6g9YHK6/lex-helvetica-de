@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.222.011](172.222.011%20Verordnung%20%C3%BCber%20die%20der%20Pensionskasse%20des%20Bundes%20PUBLICA%E2%80%A6%20%28Verordnung%20angeschlossene%20Organisationen%29.md) | Verordnung vom 29. August 2001 über die der Pensionskasse des Bundes PUBLICA angeschlossenen Organisationen (Verordnung angeschlossene Organisationen) |  | 2001-10-01 | 2007-10-01 ([AS 2007 4381](https://fedlex.data.admin.ch/eli/oc/2007/593)) |
-| [172.222.021](172.222.021%20Verordnung%20%C3%BCber%20die%20Versicherung%20der%20Angestellten%20des%20ETH-Bereichs%E2%80%A6%20%28VVAP%20ETH-Bereich%29.md) | Verordnung vom 19. September 2002 über die Versicherung der Angestellten des ETH-Bereichs in der Pensionskasse des Bundes PUBLICA (VVAP ETH-Bereich) |  | 2003-06-01 | 2007-01-01 ([AS 2007 463](https://fedlex.data.admin.ch/eli/oc/2007/94)) |
 | [172.222.023](172.222.023%20Verordnung%20%C3%BCber%20den%20Unterst%C3%BCtzungsfonds%20f%C3%BCr%20das%20Bundespersonal%20%28VUFB%29.md) | Verordnung vom 18. Dezember 2002 über den Unterstützungsfonds für das Bundespersonal (VUFB) | VUFB | 2003-06-01 | 2008-07-01 ([AS 2008 2181](https://fedlex.data.admin.ch/eli/oc/2008/319)) |
 | [172.222.032](172.222.032%20Verordnung%20%C3%BCber%20die%20Kassenkommission%20der%20Pensionskasse%20des%20Bundes%E2%80%A6%20%28Kassenkommissionsverordnung%20PUBLICA%29.md) | Verordnung vom 29. August 2001 über die Kassenkommission der Pensionskasse des Bundes PUBLICA (Kassenkommissionsverordnung PUBLICA) |  | 2001-10-01 | 2007-01-01 ([AS 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
 | [172.222.1](172.222.1%20Bundesgesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28Publica-Gesetz%29.md) | Bundesgesetz vom 20. Dezember 2006 über die Pensionskasse des Bundes (Publica-Gesetz) |  | 2007-05-01 | 2008-07-01 ([AS 2008 577](https://fedlex.data.admin.ch/eli/oc/2008/131)) |
