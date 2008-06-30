@@ -2,16 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.100](122.100%20Gesetz%20%C3%BCber%20die%20Niederlassung%20und%20den%20Aufenthalt%20der%20Schweizer.md) | Gesetz über die Niederlassung und den Aufenthalt der Schweizer |  | 1984-05-01 | 1984-05-01 |
+| [122.100](122.100%20Gesetz%20%C3%BCber%20die%20Niederlassung%20und%20den%20Aufenthalt%20der%20Schweizer.md) | Gesetz über die Niederlassung und den Aufenthalt der Schweizer |  | 1984-05-01 | 2008-07-01 |
 | [122.111](122.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Niederlassung%20und%20den%20Aufenthalt%20der%20Schweizer.md) | Verordnung zum Gesetz über die Niederlassung und den Aufenthalt der Schweizer |  | 2005-05-01 | 2007-01-01 |
 | [122.315](122.315%20Vollziehungsverordnung%20zum%20Ausl%C3%A4nder-%20und%20Integrationsrecht%20%28VAIR%29.md) | Vollziehungsverordnung zum Ausländer- und Integrationsrecht | VAIR | 2008-01-01 | 2008-01-01 |
-| [122.387](122.387%20Verordnung%20%C3%BCber%20die%20Unterbringung%20und%20Betreuung%20von%20Asylsuchenden.md) | Verordnung über die Unterbringung und Betreuung von Asylsuchenden |  | 2005-01-01 | 2005-01-01 |
 | [122.500](122.500%20Einf%C3%BChrungsgesetz%20zum%20Ausl%C3%A4nderrecht%20%28EGAR%29.md) | Einführungsgesetz zum Ausländerrecht | EGAR | 2006-03-01 | 2007-01-01 |
 | [122.511](122.511%20Verordnung%20zu%20den%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht%20%28VZwAR%29.md) | Verordnung zu den Zwangsmassnahmen im Ausländerrecht | VZwAR | 2003-07-01 | 2003-07-01 |
 | [122.513](122.513%20%C3%9Cbergangsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Ausl%C3%A4nderrecht%20%28VEGAR%29.md) | Übergangsverordnung zum Einführungsgesetz zum Ausländerrecht | VEGAR | 2007-05-01 | 2007-05-01 |
