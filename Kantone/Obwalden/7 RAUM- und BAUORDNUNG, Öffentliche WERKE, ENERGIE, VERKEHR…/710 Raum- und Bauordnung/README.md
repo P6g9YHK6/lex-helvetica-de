@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [710.1](710.1%20Baugesetz%20%28PBG%29.md) | Baugesetz | PBG | 2004-01-01 | 2007-08-01 |
 | [710.11](710.11%20Verordnung%20zum%20Baugesetz%20%28BauV%29.md) | Verordnung zum Baugesetz | BauV | 1994-09-01 | 1994-09-01 |
-| [710.111](710.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Verfahrenskoordination%20im%20Baurecht%20%28AB%20VK%29.md) | Ausführungsbestimmungen über die Verfahrenskoordination im Baurecht | AB VK | 1995-01-01 | 2006-11-01 |
+| [710.111](710.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Verfahrenskoordination%20im%20Baurecht%20%28AB%20VK%29.md) | Ausführungsbestimmungen über die Verfahrenskoordination im Baurecht | AB VK | 1995-01-01 | 2008-07-01 |
 | [710.211](710.211%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28%C3%9Cbergangsrechtliche%20Schutzmassnahmen%29.md) | Ausführungsbestimmungen zum Bundesgesetz über die Raumplanung (Übergangsrechtliche Schutzmassnahmen) |  | 1994-09-01 | 2007-01-01 |
 | [710.212](710.212%20Richtlinien%20%C3%BCber%20das%20Bauen%20ausserhalb%20der%20Bauzonen.md) | Richtlinien über das Bauen ausserhalb der Bauzonen |  | 2007-09-01 | 2007-09-01 |
 | [710.221](710.221%20Regierungsratsbeschluss%20%C3%BCber%20eine%20Planungszone%20zur%20Sicherung%20des%20Hochwasserschutzes%E2%80%A6.md) | Regierungsratsbeschluss über eine Planungszone zur Sicherung des Hochwasserschutzes und der Gewässerräume bei Sofortmassnahmen nach der Hochwasserkatastrophe 2005 |  | 2005-09-20 | 2005-09-20 |
