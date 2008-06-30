@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [153.712](153.712%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Aufsichts-%20und%20Entscheidbefugnisse%20der%20Direktion%E2%80%A6%20%28DelV%20ZiB%C3%BC%29.md) | Verfügung über die Delegation der Aufsichts- und Entscheidbefugnisse der Direktion des Innern an das Direktionssekretariat und an den Zivilstands- und Bürgerrechtsdienst in den Bereichen Zivilstandsrecht, Bürgerrecht sowie Namensänderungen | DelV ZiBü | 2000-03-20 | 2000-03-20 ([ZG 2016/016](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2438/pdf_file)) |
 | [153.714](153.714%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Direktion%20des%20Innern%20an%20das%20Amt%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild |  | 2003-04-30 | 2003-04-30 |
 | [153.715](153.715%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Direktion%20des%20Innern%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Direktionssekretariat |  | 2004-02-13 | 2004-02-13 |
+| [153.716](153.716%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Direktion%20des%20Innern%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Befugnissen der Direktion des Innern im Bereich des Denkmalschutzes und der Archäologie an das Amt für Denkmalpflege und Archäologie |  | 2008-07-01 | 2008-07-01 |
 | [153.721](153.721%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20in%20der%20Direktion%20f%C3%BCr%20Bildung%20und%20Kultur.md) | Verfügung über die Delegation von Entscheidbefugnissen in der Direktion für Bildung und Kultur |  | 2007-03-01 | 2008-03-01 |
 | [153.731](153.731%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Volkswirtschaftsdirektion%20an%20das%20Amt%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Amt für Wirtschaft und Arbeit |  | 2005-01-01 | 2008-01-01 |
 | [153.732](153.732%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Befugnis%20f%C3%BCr%20verfahrensleitende%20Verf%C3%BCgungen%E2%80%A6.md) | Verfügung über die Delegation der Befugnis für verfahrensleitende Verfügungen der Volkswirtschaftsdirektion in Verwaltungs- und Beschwerdeverfahren |  | 2005-09-26 | 2005-09-26 ([ZG 28/127](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/132/pdf_file)) |
