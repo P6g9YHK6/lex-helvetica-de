@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [231.110](231.110%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2006-01-01 | 2008-05-01 |
+| [231.110](231.110%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2006-01-01 | 2008-07-01 |
 | [231.211](231.211%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Jugendanwaltschaft.md) | Verordnung über die Organisation der Jugendanwaltschaft |  | 2007-01-01 | 2007-01-01 |

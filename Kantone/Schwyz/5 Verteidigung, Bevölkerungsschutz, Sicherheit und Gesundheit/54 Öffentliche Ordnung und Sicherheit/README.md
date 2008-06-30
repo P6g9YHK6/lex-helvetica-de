@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [541.211](541.211%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition.md) | Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition |  | 1999-01-01 | 1999-01-01 |
-| [541.320](541.320%20Kantonale%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20explosionsgef%C3%A4hrliche%20Stoffe.md) | Kantonale Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe |  | 2002-02-15 | 2002-02-15 |
+| [541.320](541.320%20Kantonale%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20explosionsgef%C3%A4hrliche%20Stoffe.md) | Kantonale Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe |  | 2002-02-15 | 2008-07-01 |
 | [542.110](542.110%20Gesetz%20%C3%BCber%20die%20gewerbsm%C3%A4ssige%20Verwendung%20von%20Spiel-%20und%20Unterhaltungsautomaten.md) | Gesetz über die gewerbsmässige Verwendung von Spiel- und Unterhaltungsautomaten |  | 2002-01-01 | 2002-01-01 |
 | [542.210](542.210%20Kantonales%20Gesetz%20%C3%BCber%20die%20Lotterien%20und%20Wetten%20%281998%29.md) | Kantonales Gesetz über die Lotterien und Wetten |  | 1998-10-01 | 2006-12-01 |
 | [542.220](542.220%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20betreffend%20die%20gemeinsame%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen |  | 2006-12-01 | 2006-12-01 |

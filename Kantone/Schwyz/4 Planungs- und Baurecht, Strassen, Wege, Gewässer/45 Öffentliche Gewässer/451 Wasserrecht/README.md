@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [451.100](451.100%20Wasserrechtsgesetz%20%28KWRG%29.md) | Wasserrechtsgesetz | KWRG | 2001-01-01 | 2008-01-01 |
-| [451.111](451.111%20Wasserverordnung.md) | Wasserverordnung |  | 2002-01-01 | 2008-01-01 |
+| [451.100](451.100%20Wasserrechtsgesetz%20%28KWRG%29.md) | Wasserrechtsgesetz | KWRG | 2001-01-01 | 2008-07-01 |
+| [451.111](451.111%20Wasserverordnung.md) | Wasserverordnung |  | 2002-01-01 | 2008-07-01 |
