@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [BeE 329.400](BeE%20329.400%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20der%20Einwohnergemeinde%20Riehen%20sowie%20der%20Einwohnergemeinde%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Riehen sowie der Einwohnergemeinde Bettingen betreffend Planung des Angebots an Pflegeheimplätzen und Pflegeberatung |  | 2002-07-01 | 2002-07-01 |
 | [BeE 365.100](BeE%20365.100%20Beschluss%20der%20Einwohnergemeindeversammlung%20betreffend%20Festsetzung%20der%20Hundesteuer.md) | Beschluss der Einwohnergemeindeversammlung betreffend Festsetzung der Hundesteuer |  | 1994-01-01 | 1994-01-01 |
 | [BeE 370.700](BeE%20370.700%20Reglement%20f%C3%BCr%20das%20Gartenbad%20Bettingen%20%28Gartenbad-Reglement%29.md) | Reglement für das Gartenbad Bettingen | Gartenbad-Reglement | 2004-02-08 | 2004-02-08 |
+| [BeE 390.880](BeE%20390.880%20Ordnung%20%C3%BCber%20die%20Bestattungen%20in%20der%20Gemeinde%20Bettingen%20%28Bestattungsordnung%29.md) | Ordnung über die Bestattungen in der Gemeinde Bettingen | Bestattungsordnung | 2008-07-01 | 2008-07-01 |
