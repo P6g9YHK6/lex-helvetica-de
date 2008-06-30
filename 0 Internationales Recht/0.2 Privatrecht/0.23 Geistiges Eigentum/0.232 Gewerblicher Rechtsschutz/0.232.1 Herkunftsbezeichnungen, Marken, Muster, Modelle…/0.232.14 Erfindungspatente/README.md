@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.232.141.1](0.232.141.1%20Vertrag%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20auf%20dem%20Gebiet%20des%20Patentwesens%20%28PCT%29.md) | Vertrag vom 19. Juni 1970 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT) | PCT | 1978-01-24 | 2007-03-06 ([AS 2007 1335](https://fedlex.data.admin.ch/eli/oc/2007/219)) |
 | [0.232.141.2](0.232.141.2%20Patentrechtsvertrag%20%282000%29.md) | Patentrechtsvertrag vom 1. Juni 2000 |  | 2008-07-01 | 2008-07-01 ([AS 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
 | [0.232.141.21](0.232.141.21%20Ausf%C3%BChrungsordnung%20zum%20Patentrechtsvertrag%20%282000%29.md) | Ausführungsordnung vom 1. Juni 2000 zum Patentrechtsvertrag |  | 2008-07-01 | 2008-07-01 ([AS 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
+| [0.232.141.22](0.232.141.22%20Gemeinsame%20Erkl%C3%A4rungen%20der%20diplomatischen%20Konferenz%20zum%20Patentrechtsvertrag%E2%80%A6%20%282000%29.md) | Gemeinsame Erklärungen vom 1. Juni 2000 der diplomatischen Konferenz zum Patentrechtsvertrag und zur Ausführungsordnung |  | 2008-07-01 | 2008-07-01 ([AS 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
 | [0.232.142.1](0.232.142.1%20%C3%9Cbereinkommen%20zur%20Vereinheitlichung%20gewisser%20Begriffe%20des%20materiellen%20Rechts%E2%80%A6%20%281963%29.md) | Übereinkommen vom 27. November 1963 zur Vereinheitlichung gewisser Begriffe des materiellen Rechts der Erfindungspatente |  | 1980-08-01 | 2006-06-02 ([AS 1977 1709](https://fedlex.data.admin.ch/eli/oc/1977/1709_1709_1709)) |
 | [0.232.142.2](0.232.142.2%20Europ%C3%A4isches%20Patent%C3%BCbereinkommen%2C%20revidiert%20in%20M%C3%BCnchen%20am%2029.%20November%202000%20%28EP%C3%9C%202000%29.md) | Europäisches Patentübereinkommen vom 5. Oktober 1973, revidiert in München am 29. November 2000 (EPÜ 2000) | EPÜ 2000 | 2007-12-13 | 2007-12-13 ([AS 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
 | [0.232.142.202](0.232.142.202%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Anwendung%20des%20Artikels%2065%20des%20%C3%9Cbereinkommens%E2%80%A6%20%28Sprachen%C3%BCbereinkommen%29.md) | Übereinkommen vom 17. Oktober 2000 über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente (Sprachenübereinkommen) |  | 2008-05-01 | 2008-05-01 ([AS 2008 1739](https://fedlex.data.admin.ch/eli/oc/2008/251)) |
