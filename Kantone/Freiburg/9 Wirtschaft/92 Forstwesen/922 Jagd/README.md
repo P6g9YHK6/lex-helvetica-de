@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [922.12](922.12%20Reglement%20%C3%BCber%20die%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20die%20Jagd.md) | Reglement über die Fähigkeitsprüfung für die Jagd |  | 1999-05-10 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.121](922.121%20Verordnung%20ILFD%20%C3%BCber%20die%20Teilpr%C3%BCfungen%20der%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20die%20Jagd%20und%20die%20Bedingungen%E2%80%A6.md) | Verordnung ILFD über die Teilprüfungen der Fähigkeitsprüfung für die Jagd und die Bedingungen für den Prüfungserfolg |  | 1999-06-01 | 2007-06-01 ([FR 2007_062](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/965/pdf_file)) |
 | [922.13](922.13%20Verordnung%20%C3%BCber%20das%20regelm%C3%A4ssige%20%C3%9Cbungsschiessen%20f%C3%BCr%20J%C3%A4ger%20%282008%29.md) | Verordnung über das regelmässige Übungsschiessen für Jäger |  | 2008-07-01 | 2008-07-01 |
+| [922.13](922.13%20Verordnung%20%C3%BCber%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20und%20ihrer%20Lebensr%C3%A4ume%20%28SchutzV%29.md) | Verordnung über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume | SchutzV | 2008-07-01 | 2008-07-01 ([FR 2008_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/923/pdf_file)) |
 | [922.14](922.14%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20%28JaAusR%29%20%282004%29.md) | Reglement über die Ausübung der Jagd | JaAusR | 2004-07-01 | 2007-08-01 |
 | [922.14](922.14%20Verordnung%20%C3%BCber%20die%20Jagd%20auf%20das%20Wildschwein.md) | Verordnung über die Jagd auf das Wildschwein |  | 2000-08-01 | 2007-08-01 ([FR 2007_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1011/pdf_file)) |
 | [922.142](922.142%20Verordnung%20%C3%BCber%20die%20besonderen%20Rechte%20der%20Schweisshundef%C3%BChrer.md) | Verordnung über die besonderen Rechte der Schweisshundeführer |  | 2004-07-01 | 2004-07-01 |
