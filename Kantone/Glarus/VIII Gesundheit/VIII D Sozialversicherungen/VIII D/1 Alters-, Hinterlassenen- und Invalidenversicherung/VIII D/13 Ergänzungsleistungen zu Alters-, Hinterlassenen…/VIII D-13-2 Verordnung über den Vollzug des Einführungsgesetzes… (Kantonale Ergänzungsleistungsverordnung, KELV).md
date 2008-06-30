@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Kantonale Ergänzungsleistungsverordnung, KELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "1990-01-01"
+version_date: "2008-07-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -17,230 +17,306 @@ Kanton Glarus
 
 1995
 
-## Vollziehungsverordnung zum Gesetz vom
+## Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 
 
-### 1. Mai 1966 über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+(Vom 27. November 2007)
 
-(Erlassen vom Landrat am 19. Oktober 1966)
+(Genehmigt vom Eidg. Departement des Innern am 13. Januar 2009)
 
-(Genehmigt durch das Eidg. Departement des Innern am 2. Dezember 1966)
+## Der Regierungsrat, gestützt auf die Artikel 2, 4, 6 und 7 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^der_regierungsrat-1],
 
-## A. Persönliche Voraussetzungen
+[^der_regierungsrat-1]: GS VIII D/13/1 1.7. 2008–33
 
-### Wohnsitz
+## verordnet:
 
-#### Art. 1 <a id="art-1"></a>
+## I. Leistungen bei stationärer Betreuung
 
-<sup>1</sup> Als im Kanton wohnhaft gelten Personen, die im Kanton Glarus zivilrechtlichen Wohnsitz haben.
+### Art. 1* Begrenzung der Kosten in der stationären Altersbetreuung Bei Aufenthalt in einem Alters- oder Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung. Über die Begründetheit allfälliger Taxerhöhungen entscheidet das Departement. <a id="art-1"></a>
 
-<sup>2</sup> Wer sich mehr als sechs Monate ununterbrochen im Ausland aufhält, ohne den Wohnsitz im Kanton aufzugeben, gilt vom Zeitpunkt des Wegzuges an nicht mehr als im Kanton wohnhaft und verliert den Anspruch auf Ergänzungsleistungen.
+### Art. 2 Persönliche Auslagen für Heimbewohner Bei Aufenthalt in einem Alters-, Pflege- oder Invalidenheim werden als Beiträge pro Jahr für persönliche Auslagen anerkannt: a. bei BESA-Stufen 0 bis 2: 5448 Franken b. bei BESA-Stufen 3 bis 4: 3636 Franken <a id="art-2"></a>
 
-<sup>3</sup> Bei der Berechnung der Aufenthaltsdauer für Ausländer, Staatenlose und Flüchtlinge gemäss Artikel 2 Absätze 2 und 3 des kantonalen Gesetzes werden Unterbrechungen bis zu drei Monaten im Kalenderjahr, gesamthaft aber höchstens zwei Jahre, ausser acht gelassen.
+## II. Krankheits- und Behinderungskosten
 
-### Rechtsanspruch
+### 1. Allgemeine Bestimmungen
 
-#### Art. 2* <a id="art-2"></a>
+#### Art. 3 Zeitlich massgebende Kosten <a id="art-3"></a>
 
-<sup>1</sup> Wer um eine Ergänzungsleistung nachsucht, muss einen eigenen Anspruch auf eine Rente der eidgenössischen Alters- und Hinterlassenenversicherung oder auf eine Rente oder Hilflosenentschädigung der eidgenössischen Invalidenversicherung haben.
+### 1 Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes. 
 
-<sup>2</sup> . . . . . .**
+### 2 Massgebend ist das Datum der Rechnungsstellung. Ist keine Rechnung vorhanden, wird auf das Datum der Abrechnung der Krankenversicherung abgestellt. Vorbehalten bleibt Absatz 3.
 
-## B. Materielle Voraussetzungen
-
-### Ermittlung des Einkommens und der Einkommensgrenzen von Ehe-
-
-### a. mit Wohnsitz im Kanton
-
-#### Art. 3 <a id="art-3"></a>
-
-<sup>1</sup> Einkommen und Einkommensgrenzen von im Kanton wohnhaften Ehegatten, Eltern und Kindern werden nach Massgabe der Bestimmungen in den Artikeln 3–7 des kantonalen Gesetzes berechnet.
+### 3 Fällt die jährliche Ergänzungsleistung für den Berechtigten oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden
 
 ## VIII D/13/2
 
-<sup>2</sup> Sind beide rentenberechtigten Ehegatten im Kanton wohnhaft und leben sie getrennt, so werden die Einkommen gesondert berechnet und die Einkommensgrenzen für alleinstehende Personen angewendet, a. wenn die Ehe gerichtlich getrennt ist; b. wenn eine Scheidungs- oder Trennungsklage anhängig ist; c. wenn eine tatsächliche Trennung mindestens ein Jahr ohne Unterbruch gedauert hat.
+## Kosten nach Absatz 1 zu erfolgen. Das Gleiche gilt bei Wohnsitzverlegung des Berechtigten, wenn der alte und der neue Wohnsitzkanton für die zeitlich massgebenden Kosten voneinander abweichende Kriterien nach den Absätzen 1 und 2 anwenden. 
 
-<sup>3</sup> Bei Mutterwaisen wird das Einkommen des Vaters ungeachtet seines Wohnsitzes in dem Ausmass angerechnet, als es den für seinen eigenen Unterhalt und den Unterhalt der übrigen Familienangehörigen erforderlichen Betrag übersteigt.
+### Art. 4 Einreichung der Originalbelege <a id="art-4"></a>
 
-### b. mit Wohnsitz ausserhalb des Kantons
+### 1 Für die Rückvergütung der Krankheits-, Behinderungs- und Hilfsmittelkosten müssen die Originalbelege eingereicht werden. 
 
-#### Art. 4* <a id="art-4"></a>
+### 2 Die Rückvergütung erfolgt mit gesonderter Auszahlung.
 
-<sup>1</sup> Rentenberechtigte Ehegatten, Eltern und Kinder mit Wohnsitz ausserhalb des Kantons fallen bei der Feststellung des Einkommens, des Vermögens und der Einkommensgrenzen ausser Betracht. Wohnt nur einer der rentenberechtigten Ehegatten im Kanton, so wird für diesen die Einkommensgrenze für Alleinstehende angewendet.
+#### Art. 5 Verhältnis zu Leistungen anderer Versicherungen <a id="art-5"></a>
 
-<sup>2</sup> Hat der in einem andern Kanton wohnhafte Ehegatte keinen eigenen Rentenanspruch, so wird sein Einkommen demjenigen des andern Ehegatten hinzugerechnet und die Einkommensgrenze für Ehepaare angewendet.
+### 1 Anspruch auf Vergütung der Kosten nach Artikel 14 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) besteht nur, soweit nicht andere Versicherungen für die Kosten aufkommen. Der Bezug einer Hilflosenentschädigung der AHV, der IV, der Unfall- oder der Militärversicherung gilt nicht als Kostenvergütung einer anderen Versicherung. 
 
-<sup>3</sup> Wohnen Kinder, die einen Anspruch auf eine Zusatzrente der eidgenössischen Alters- und Hinterlassenenversicherung oder der eidgenössischen Invalidenversicherung begründen, ausserhalb des Kantons, so werden die Einkommensgrenzen und Einkommen den Eltern angerechnet. Leben diese getrennt, so sind die Einkommensgrenzen und Einkommen demjenigen Elternteil hinzuzurechnen, der überwiegend für die Kinder aufkommt.
+### 2 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG, so wird die Hilflosenentschädigung der IV und der Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten nach den Artikeln 14–16 dieser Verordnung abgezogen. Der Höchstbetrag nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden. 
 
-#### Zeitlich massgebendes Einkommen und Vermögen
+### 3 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen. 
 
-##### Art. 5 <a id="art-5"></a>
+### 4 Bei Anwendung von Artikel 14 Absatz 5 ELG gelten die Absätze 2 und 3 sinngemäss.
 
-<sup>1</sup> Für die Bemessung der Ergänzungsleistung ist in der Regel das Einkommen des der Anmeldung vorangegangenen Kalenderjahres und das am 1. Januar des Bezugsjahres vorhandene Vermögen massgebend.
+#### Art. 6 Vergütung nach dem Tod des Versicherten Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden die von ihr verursachten Krankheits- und Behinderungskosten sowie Kosten für Hilfsmittel vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach ihrem Tod verlangen.  <a id="art-6"></a>
 
-<sup>2</sup> Bei Eintritt einer wesentlichen Aenderung gemäss den Absätzen 3 und 4 kann die Ergänzungsleistung auch im Laufe des Kalenderjahres zugesprochen, erhöht, herabgesetzt oder aufgehoben werden.
+#### Art. 7 Im Ausland entstandene Krankheits-, Behinderungs- und Hilfsmittelkosten <a id="art-7"></a>
 
-<sup>3</sup> Eine wesentliche Aenderung des Einkommens und Vermögens liegt vor, wenn sich infolge dieser Aenderung die Ergän-
-
-## VIII D/13/2
-
-zungsleistung für längere Zeit um mindestens 10 Prozent der massgebenden Einkommensgrenze verändert.
-
-<sup>4</sup> Bei Personen mit rentenberechtigten oder an der Rente beteiligten Kindern ist die Leistung auch dann neu festzusetzen, wenn die Aenderung im Einkommen und Vermögen eine Aenderung der Ergänzungsleistung von jährlich 600 Franken oder mehr zur Folge hat.
-
-<sup>5</sup> Kurzfristige Aenderungen, beispielsweise infolge Einkommensschwankungen oder wegen einmaliger Krankheitskosten, fallen für eine Anpassung der Ergänzungsleistung im Laufe des Kalenderjahres ausser Betracht.
-
-### Ausführungsbestimmungen des Regierungsrates
-
-#### Art. 6 <a id="art-6"></a>
-
-Der Regierungsrat erlässt in Befolgung von Artikel 9 des kantonalen Gesetzes Ausführungsbestimmungen über das anrechenbare und das nicht anrechenbare Einkommen und Vermögen sowie über die Abzüge vom Einkommen.
-
-## C. Höhe und Auszahlung der Leistungen
-
-### Erhöhung der Leistungen
-
-#### Art. 7 <a id="art-7"></a>
-
-<sup>1</sup> Wird ein Gesuch um Erhöhung der Ergänzungsleistung gestellt, so wird eine allenfalls erhöhte Leistung in der Regel ab Beginn des der Gesuchseinreichung folgenden Monats ausgerichtet.
-
-<sup>2</sup> Ergibt eine im Sinne von Artikel 14 Absatz 2 dieser Verordnung von Amtes wegen vorgenommene Ueberprüfung, dass die Ergänzungsleistung heraufgesetzt werden muss, so wird die erhöhte Leistung in der Regel ab 1. Januar des laufenden Jahres ausgerichtet.
-
-### Herabsetzung der Leistungen
-
-#### Art. 8 <a id="art-8"></a>
-
-Muss die Ergänzungsleistung herabgesetzt werden, so wird die gekürzte Leistung vom Beginn des dem Erlass der Verfügung folgenden Monats an ausgerichtet.
-
-### Ausnahme bei unwesentlicher Aenderung
-
-#### Art. 9 <a id="art-9"></a>
-
-Ergibt die Ueberprüfung eine Aenderung der Ergänzungsleistung von weniger als jährlich 60 Franken, so wird sie weiterhin in der bisherigen Höhe ausgerichtet.
-
-### Auszahlung
-
-### a. Beginn
-
-#### Art. 10 <a id="art-10"></a>
-
-<sup>1</sup> Ergänzungsleistungen werden in der Regel für den Monat, in dem die Anmeldung eingegangen ist, ausgerichtet.
+### 1 In der Schweiz entstandene Krankheits- und Behinderungskosten werden vergütet. 
 
 ## VIII D/13/2
 
-<sup>2</sup> Wird das Gesuch innert 30 Tagen seit der Zustellung einer Rentenverfügung der eidgenössischen Alters- oder Hinterlassenenversicherung oder der eidgenössischen Invalidenversicherung eingereicht, so beginnt der Anspruch mit der Einreichung des Anmeldeformulars zum Bezug der Rente, frühestens aber vom Beginn der Rentenberechtigung an, jedoch nicht weiter rückwirkend als zwölf Monate vor der Geltendmachung des Anspruches.
+### 2 Krankheits- und Behinderungskosten, die im Ausland entstanden sind, werden ausnahmsweise vergütet, wenn sie während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden können. Anerkannt werden jedoch nur die Kosten im Umfang, wie wenn sie in der Schweiz entstanden wären. 
 
-### b. Zahlungsanweisung
+### 3 Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werden nicht vergütet. 
 
-### c. halbe Ergänzungsleistungen
+### 4 Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so ist der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich niedriger ist.
 
-#### Art. 11 <a id="art-11"></a>
+### 2. Ärztliche und zahnärztliche Kosten, Kosten für Arznei, Pflege und Betreuung
 
-<sup>1</sup> Wird die AHV- oder IV-Rente durch die kantonale Ausgleichskasse ausgerichtet, so wird in der Regel die monatliche Ergänzungsleistung gemeinsam mit der Rente ausbezahlt.
+#### Art. 8 Kostenbeteiligungen nach KVG <a id="art-8"></a>
 
-<sup>2</sup> Die monatliche Ergänzungsleistung wird von der kantonalen Ausgleichskasse separat ausgerichtet, wenn der Empfänger seine AHV- oder IV-Rente von einer Verbandsausgleichskasse bezieht.
+### 1 Die Beteiligung nach Artikel 64 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet.
 
-<sup>3</sup> Auf Gesuch hin und vorbehältlich abweichender richterlicher Anordnung wird je die halbe Ergänzungsleistung ausgerichtet, wenn a. der Ehemann nicht für die Ehefrau sorgt; b. glaubhaft gemacht wird, dass eine tatsächliche Trennung längere Zeit dauern wird.
+### 2 Wird eine Versicherung mit höherer Franchise nach Artikel 93 der Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV) gewählt, so wird höchstens die Franchise gemäss Artikel 103 Absatz 1 KVV vergütet.
 
-## D. Meldepflicht und Ueberprüfung der Anspruchsvoraussetzungen
+#### Art. 9 Zahnbehandlungskosten <a id="art-9"></a>
 
-### Meldepflicht
+### 1 Kosten für einfache, wirtschaftliche und zweckmässige Zahnbehandlungen werden vergütet. 
 
-### a. des Anspruchsberechtigten und Leistungsempfängers
+### 2 Für die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend. 
 
-#### Art. 12 <a id="art-12"></a>
+### 3 Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 1500 Franken, so ist der Ausgleichskasse vor der Behandlung ein Kostenvoranschlag zur Genehmigung einzureichen. Andernfalls kann die Vergütung begrenzt oder verweigert werden.
 
-Von jeder Aenderung in den persönlichen Verhältnissen wie auch von jeder Aenderung in den wirtschaftlichen Verhältnissen des Anspruchsberechtigten hat dieser bzw. sein gesetzlicher Vertreter oder die Drittperson oder Behörde, welcher die Ergänzungsleistung ausbezahlt wird, der AHV-Gemeindezweigstelle zuhanden der kantonalen Ausgleichskasse oder dieser direkt sofort Meldung zu erstatten.
+### 4 Die Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
 
-### b. der AHV- Gemeindezweigstellen
+### 5 Dentalhygienebehandlungen werden, soweit nicht häufiger indiziert, einmal jährlich vergütet. 
 
-#### Art. 13 <a id="art-13"></a>
-
-<sup>1</sup> Die AHV-Gemeindezweigstelle am Wohnsitz des Anspruchsberechtigten hat in bezug auf diesen und seine Familienglieder, soweit sie für die Berechnung der Einkommensgrenze und des Einkommens mitbestimmend sind, von sich aus der kantonalen Ausgleichskasse folgende Meldungen zu erstatten: a. jede Adressänderung; b. jede Veränderung in den persönlichen Verhältnissen;
+### 6 In Rechnung gestellte Zahnarztkosten, die von den Versicherten noch nicht bezahlt worden sind, können direkt dem Rechnungssteller oder der Rechnungsstellerin vergütet werden.
 
 ## VIII D/13/2
 
-c. das Ableben; d. jede wesentliche Aenderung im Einkommen oder Vermögen, von welcher sie Kenntnis erhalten hat; e. jede nachweisbare oder auch nur vermutete Unstimmigkeit der beim Leistungsanspruch gemachten Angaben.
+### Art. 10 Diätkosten Bei ärztlich verordneten lebensnotwendigen Diäten für Personen, die nicht in einem Heim leben, gelten die ausgewiesenen Mehrkosten als Krankheitskosten. Es ist ein jährlicher Pauschalbetrag von 2100 Franken zu vergüten.  <a id="art-10"></a>
 
-<sup>2</sup> Nötigenfalls beschafft sich die AHV-Gemeindezweigstelle die erforderlichen Unterlagen bei den zuständigen Amtsstellen.
+### Art. 11 Kosten bei vorübergehendem Aufenthalt in einem Spital Bei vorübergehendem Aufenthalt in einem Spital wird von der Kostenbeteiligung nach Artikel 8 dieser Verordnung ein angemessener Betrag für den Lebensunterhalt abgezogen.  <a id="art-11"></a>
 
-### Ueberprüfung
+### Art. 12 Kosten von Erholungs- und Badekuren <a id="art-12"></a>
 
-#### Art. 14 <a id="art-14"></a>
+### 1 Kosten für ärztlich verordnete Erholungskuren und ärztlich verordnete Badekuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem Heim oder Spital durchgeführt wurde; bei Badekuren, wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle stand.
 
-<sup>1</sup> Die persönlichen Verhältnisse des Anspruchsberechtigten sind laufend zu überwachen.
+### 2 Die Begrenzung der Heimtaxen gemäss Artikel 1 dieser Verordnung gilt sinngemäss auch für Erholungskuren und bei Aufenthalt in einem Heilbad.
 
-<sup>2</sup> Die wirtschaftlichen Verhältnisse des Anspruchsberechtigten sind periodisch zu überprüfen.
+#### Art. 13 Kosten für Hilfe, Pflege und Betreuung zu Hause <a id="art-13"></a>
 
-<sup>3</sup> Im übrigen finden die Vorschriften von Artikel 5 Absatz 5 und der Artikel 7–9 dieser Verordnung Anwendung.
+### 1 Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig sind und von anerkannten gemeinnützigen Institutionen erbracht werden, werden vergütet.
 
-## E. Organisation und Verfahren
+### 2 Bei einem nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif wird nur der tiefste Tarif angerechnet. 
 
-### Weisungsrecht der Ausgleichskasse
+### 3 Pflege- und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen Tagesheim, Tagesspital oder Ambulatorium entstanden sind, werden ebenfalls vergütet.
 
-#### Art. 15 <a id="art-15"></a>
+### 4 Kosten für Leistungen privater Träger werden vergütet, soweit sie den Kosten öffentlicher oder gemeinnütziger Träger entsprechen. 
 
-Die Ausgleichskasse erlässt die zur Durchführung erforderlichen administrativen Weisungen.
-
-### Geltendmachung des Anspruches
-
-### Mitwirkung der AHV- Gemeindezweigstellen
-
-#### Art. 16 <a id="art-16"></a>
-
-<sup>1</sup> Zur Einreichung des Anmeldeformulars sind der Anspruchsberechtigte bzw. sein gesetzlicher Vertreter, sein Ehegatte, seine Blutsverwandten in auf- und absteigender Linie, seine Geschwister sowie die Fürsorge- und Vormundschaftsbehörden befugt.
-
-<sup>2</sup> Die wohnörtliche Gemeindezweigstelle hat der Person, die Anspruch auf Ergänzungsleistungen erhebt, nötigenfalls beim Ausfüllen des Anmeldeformulars behilflich zu sein.
-
-<sup>3</sup> Sie hat alle für die Beurteilung des Gesuches erheblichen Tatsachen, insbesondere die persönlichen und wirtschaftlichen Verhältnisse des Leistungsansprechers zu überprüfen, nötigenfalls in Verbindung mit den Gemeindeämtern; fehlende Ausweise und Unterlagen sind einzuverlangen.
-
-### Eröffnung der Entscheide
-
-#### Art. 17* <a id="art-17"></a>
-
-Die kantonale Ausgleichskasse hat ihren Entscheid folgenden Personen und Stellen zu eröffnen: a. dem Leistungsansprecher bzw. seinem gesetzlichen Vertreter;
+### 5 Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden bis höchstens 4800 Franken pro Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche: a. nicht im gleichen Haushalt lebt; oder b. nicht über eine anerkannte gemeinnützige Institution eingesetzt wird.
 
 ## VIII D/13/2
 
-b. derjenigen Person oder Behörde, welche das Gesuch gestellt hat oder welcher die Ergänzungsleistung ausbezahlt wird; c. der zuständigen AHV-Gemeindezweigstelle.
+### 6 Bei einer Vergütung nach Absatz 5 werden Kosten bis 25 Franken pro Stunde berücksichtigt. 
 
-### Buchführung, Jahresrechnung und Jahresbericht, Revision
+#### Art. 14 Kosten für direkt angestelltes Pflegepersonal <a id="art-14"></a>
 
-#### Art. 18 <a id="art-18"></a>
+### 1 Zu Hause wohnenden Bezügern mit einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit werden die Kosten für direkt angestelltes Pflegepersonal nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation im Sinne von Artikel 51 KVV erbracht werden kann.
 
-<sup>1</sup> Die kantonale Ausgleichskasse hat über die Ergänzungsleistungen Buch zu führen und über den Zahlungsverkehr und die Schuld- und Forderungsverhältnisse jederzeit Aufschluss zu geben.
+### 2 Der Spitex-Kantonalverband Glarus legt die Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann, und das Anforderungsprofil der anzustellenden Person fest. Wird der Spitex-Kantonalverband Glarus nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet. 
 
-<sup>2</sup> Sie erstellt die Jahresrechnung und erstattet dem Regierungsrat und dem Bundesamt für Sozialversicherung den Jahresbericht.
+#### Art. 15 Kosten für Pflege und Betreuung durch Familienangehörige <a id="art-15"></a>
 
-<sup>3</sup> Der Kontrollstelle der Ausgleichskasse obliegt auch die Revision der Ergänzungsleistungen. Sie erstreckt sich auf die materielle Rechtsanwendung, die Buchhaltung und die allgemeine Geschäftsführung.
+### 1 Kosten für Pflege und Betreuung, die durch Familienangehörige erbracht wird, werden nur vergütet, wenn die betreffenden Familienangehörigen: a. nicht in der EL-Berechnung eingeschlossen sind und b. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden. 
 
-<sup>4</sup> Die Kosten der Revisionen gelten als Verwaltungskosten im Sinne von Artikel 17 Absatz 1 des Gesetzes.
+### 2 Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet.
 
-## F. Finanzierung
+#### Art. 16 Kosten für Hilfe, Pflege und Betreuung von behinderten Personen in Tagesstrukturen <a id="art-16"></a>
 
-### Bundes-, Gemeinde- und Verwaltungskostenbeiträge
+### 1 Kosten für Hilfe, Pflege und Betreuung von behinderten Personen in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagesstrukturen werden vergütet, wenn: a. sich die behinderte Person mehr als fünf Stunden pro Tag dort aufhält; und b. die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger betrieben wird. 
 
-#### Art. 19 <a id="art-19"></a>
+### 2 Angerechnet werden Kosten bis höchstens 45 Franken pro Tag, an dem sich die behinderte Person in der Tagesstruktur aufgehalten hat. 
 
-<sup>1</sup> Die kantonale Ausgleichskasse macht den Bundesbeitrag geltend und stellt den Orts- und Fürsorgegemeinden für ihren Anteil jährlich Rechnung.
-
-<sup>2</sup> Als Empfangsstelle der Bundes- und Gemeindebeiträge wird die Staatskasse des Kantons Glarus bezeichnet.
-
-<sup>3</sup> Die Staatskasse des Kantons Glarus überweist der kantonalen Ausgleichskasse rechtzeitig die zur Auszahlung der Ergänzungsleistungen erforderlichen Mittel.
-
-<sup>4</sup> Die Bevorschussung der Durchführungskosten durch die Staatskasse richtet sich nach dem vom Regierungsrat zu erlassenden Reglement über die Vergütung der Verwaltungskosten an die kantonale Ausgleichskasse zu Lasten des Kantons.
-
-## G. Schlussbestimmungen
-
-### Inkrafttreten
-
-### Publikation, Aufruf zur Anmeldung
-
-#### Art. 20 <a id="art-20"></a>
-
-<sup>1</sup> Diese Vollziehungsverordnung tritt nach Genehmigung durch das Eidgenössische Departement des Innern mit dem Gesetz über kantonale Ergänzungsleistungen auf den 1. Juli 1966 rückwirkend in Kraft.
+### 3 Keine Kosten werden vergütet: a. bei Beschäftigung mit einer Entlöhnung in Geld von über 50 Franken pro Monat; b. bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 ELG. 
 
 ## VIII D/13/2
 
-<sup>2</sup> Auf den 1. Juli 1966 rückwirkende Ansprüche auf Ergänzungsleistungen können bis 31. Dezember 1967 geltend gemacht werden.
+### Art. 17 Transportkosten <a id="art-17"></a>
 
-<sup>3</sup> Die kantonale Ausgleichskasse erlässt gleichzeitig mit den gelegentlichen Publikationen über die Geltendmachung des Anspruchs auf die Leistungen der AHV und IV den Aufruf zur Anmeldung zum Bezug von Ergänzungsleistungen zur AHV- oder IV-Rente.
+### 1 Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz durch einen Notfalltransport oder durch eine notwendige Verlegung entstanden sind. 
+
+### 2 Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet. 
+
+### 3 Tagesstrukturen nach Artikel 16 dieser Verordnung sind den medizinischen Behandlungsorten im Sinne von Absatz 2 gleichgestellt.
+
+### 3. Hilfsmittel und Hilfsgeräte
+
+#### Art. 18 Anspruch <a id="art-18"></a>
+
+### 1 Bezügerinnen und Bezüger von Ergänzungsleistungen haben im Rahmen von Artikel 14 Absatz 1 Buchstabe f ELG Anspruch auf die Vergütung der Anschaffungskosten oder auf die leihweise Abgabe der im Anhang 2 aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die im Anhang 2 bezeichneten Hilfsmittel und Hilfsgeräte Nummern 11, 16, 20–24 sowie 26 und 27 werden nur leihweise abgegeben. 
+
+### 2 Bezügerinnen und Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln: a. die im Anhang zur Verordnung vom 28. August 1978 über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA) aufgeführt sind; und b. an welche die AHV einen Kostenbeitrag geleistet hat. 
+
+### 3 Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffes eingesetzt werden. 
+
+### 4 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden. Die Pflegehilfs- und Behandlungsgeräte nach
+
+## Abschnitt II des Anhanges 2 werden nur für die Hauspflege leihweise abgegeben. 
+
+### 5 Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung des Hilfsmittels einfach und zweckmässig ist.
+
+### 6 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung. 
+
+### VIII D/13/2
+
+#### Art. 19 Abklärung <a id="art-19"></a>
+
+#### 1 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder dessen Ausführung einfach und zweckmässig ist, hat die versicherte Person die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
+
+#### 2 Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes durch von der Invalidenversicherung für die Begutachtung von Hörmitteln anerkannten Expertinnen oder Experten bescheinigt sein. 
+
+#### 3 Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 14 Absatz 1 Buchstabe f ELG. 
+
+##### Art. 20 Abgabe aus IV-Depots und Rücknahme <a id="art-20"></a>
+
+#### 1 Ist das leihweise abzugebende Hilfsmittel oder Hilfsgerät in einem IV- Depot vorhanden, so besteht kein Anspruch auf die Abgabe eines neuen Gerätes.
+
+#### 2 Für die Rücknahme, Einlagerung und Weiterverwendung leihweise abgegebener Hilfsmittel oder Hilfsgeräte sind die Vorschriften der Invalidenversicherung massgebend. 
+
+### III. Organisation und Verfahren
+
+#### Art. 21 Die Ausgleichskasse erlässt die erforderlichen administrativen Weisungen. <a id="art-21"></a>
+
+### IV. Schlussbestimmungen
+
+#### Art. 22 Aufhebung bisherigen Rechts Die Vollziehungsverordnung vom 19. Oktober 1966 zum Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen und Invalidenversicherung sowie die Ausführungsbestimmung vom 20. Oktober 1966 zu Artikel 9 des Gesetzes über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen und Invalidenversicherung werden aufgehoben.  <a id="art-22"></a>
+
+#### Art. 23 Inkrafttreten Diese Verordnung tritt am 1. Januar 2008 in Kraft. <a id="art-23"></a>
+
+### VIII D/13/2
+
+Änderung der Vollziehungsverordnung:
+
+RR 27. Mai 2008 (SBE 10. Bd. Heft 7 S. 524)
+
+#### Art. 1, Tabelle zu Anhang 1 in Kraft ab 1. Juli 2008 <a id="art-1"></a>
+
+### Anhang 1: maximal anrechenbare Heimtaxen (Art. 1)*
+
+| Pflege- und | BESA-Punkte | Pension | Betreuung + Pflege[^anhang_1_maximal_anrechenbare_heimtaxen_-1] |
+|---|---|---|---|
+| Betreuungsstufe | Fr. | Fr. |
+
+[^anhang_1_maximal_anrechenbare_heimtaxen_-1]: Für die «Betreuung» gilt ein Stufenausgleich auf der Basis von 18 Fr. Für die Pflege ist auf den jeweiligen Mittelwert anhand einer Basis von 2.75 Fr./BESA-Punkt abzustellen. Die Summe bildet das Maximum dessen, was die EL – abgesehen von den einheitlichen Ansätzen für die Pension (85.50 Fr.) – pro BESA-Stufe abdeckt.
+
+#### 0 0 85.50 0 1a 1 bis 3 85.50 28.50 1b 4 bis 6 85.50 37.75 1c 7 bis 11 85.50 48.75 2a 12 bis 16 85.50 62.50 2b 17 bis 21 85.50 76.25 2c 22 bis 26 85.50 89.00 3a 27 bis 32 85.50 103.15 3b 33 bis 38 85.50 118.65 3c 39 bis 44 85.50 132.15 4a 45 bis 57 85.50 150.25 4b 58 bis 74 85.50 184.50 4c über 75 85.50 206.25
+
+#### 1 Bei der Berechnung der Ergänzungsleistungen wird grundsätzlich diejenige plausibilisierte Pensionstaxe übernommen, die im jeweiligen Heim im Jahr
+
+#### 2005 Gültigkeit hatte, jedoch höchstens bis zu den in der Tabelle genannten Maximalbeträgen.
+
+#### 2 Die Tarife werden indexiert anhand des Landesindexes der Konsumentenpreise (Stand November 2006 100,6 Punkte, Basis Dezember 2005). Eine Anpassung erfolgt bei einer Veränderung um mehr als 5 Punkte des Standes per Ende November jeweils auf den 1. Januar des Folgejahres.
+
+#### 3 Im Grundsatz sind begründete Anpassungen der Tarife gemäss Absatz 2 möglich.
+
+### VIII D/13/2
+
+### Anhang 2: Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (Art. 20 Abs. 1)
+
+### Abschnitt I: Hilfsmittel
+
+#### 2 Orthesen
+
+##### 2.03 Rumpforthesen sofern eine funktionelle Insuffizienz der Wirbelsäule mit erheblichen Rückenbeschwerden sowie klinisch und radiologisch nachweisbare Veränderungen der Wirbelsäule vorliegen, die durch medizinische Massnahmen nicht oder nur ungenügend zu beeinflussen sind.
+
+#### 4 Schuhwerk
+
+##### 4.02 Kostspielige orthopädische Änderungen / Schuhzurichtungen an Konfektionsschuhen
+
+#### 7 Starbrillen oder Kontaktlinsen nach Staroperationen Für provisorische Starbrillen direkt nach der Operation wird nur eine Leihgebühr von höchstens 60 Franken vergütet.
+
+#### 11 Hilfsmittel für blinde und hochgradig sehschwache Personen 11.01[^11_hilfsmittel_für_blinde_und_hochgradig-1] Blindenlangstöcke
+
+[^11_hilfsmittel_für_blinde_und_hochgradig-1]: leihweise 1.7. 2008–33
+
+### 11.02[^11_021_blindenführhunde-1] Blindenführhunde
+
+[^11_021_blindenführhunde-1]: leihweise 1.7. 2008–33
+
+### sofern die Eignung des Versicherten als Führhundehalter erwiesen ist und er sich dank dieser Hilfe ausserhalb des Hauses selbstständig fortbewegen kann. Die Versicherung übernimmt die Mietkosten. 11.03[^sofern_die_eignung_des_versicherten_als_-1] Punktschriftschreibmaschinen
+
+[^sofern_die_eignung_des_versicherten_als_-1]: leihweise 1.7. 2008–33
+
+### 11.04[^11_041_tonbandgeräte-1] Tonbandgeräte
+
+[^11_041_tonbandgeräte-1]: leihweise 1.7. 2008–33
+
+### für Blinde und hochgradig Sehschwache zum Abspielen von auf Tonband gesprochener Literatur.
+
+#### 16 Hilfsmittel für den Kontakt mit der Umwelt 16.01[^16_hilfsmittel_für_den_kontakt_mit_der_u-1] Elektrische Schreibmaschinen
+
+[^16_hilfsmittel_für_den_kontakt_mit_der_u-1]: leihweise 1.7. 2008–33
+
+### sofern ein Versicherter wegen Lähmung oder anderer Gebrechen der oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche Schreibmaschine bedienen kann. 16.02[^sofern_ein_versicherter_wegen_lähmung_od-1] Automatische Schreibgeräte
+
+[^sofern_ein_versicherter_wegen_lähmung_od-1]: leihweise 1.7. 2008–33
+
+### sofern ein Versicherter wegen Lähmung sprech- und schreibunfähig ist und nur mit Hilfe eines solchen Gerätes mit der Umwelt in Kontakt treten kann. 16.03[^sofern_ein_versicherter_wegen_lähmung_sp-1] Tonbandgeräte
+
+[^sofern_ein_versicherter_wegen_lähmung_sp-1]: leihweise 1.7. 2008–33
+
+### sofern ein gelähmter Versicherter, der nicht in der Lage ist, selbstständig Bücher zu lesen, zum Abspielen von auf Tonband gesprochener Literatur auf einen solchen Behelf angewiesen ist.
+
+### VIII D/13/2
+
+### 16.04[^16_041_seitenwendegeräte-1] Seitenwendegeräte
+
+[^16_041_seitenwendegeräte-1]: leihweise
+
+### sofern ein Versicherter, der die Voraussetzungen für ein Tonbandgerät erfüllt, dieses Gerät anstelle eines Tonbandes benötigt. 16.05[^sofern_ein_versicherter_der_die_vorausse-1] Steuergeräte zur selbstständigen Bedienung des Telefons
+
+[^sofern_ein_versicherter_der_die_vorausse-1]: leihweise
+
+### sofern ein schwerstgelähmter Versicherter, der nicht in einem Spital oder einer spezialisierten Institution für Chronischkranke untergebracht ist, nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann.
+
+### Abschnitt II: Pflegehilfsgeräte und Behandlungsgeräte 20[^abschnitt_ii_pflegehilfsgeräte_und_behan-1] Atmungsapparate bei Ateminsuffizienz
+
+[^abschnitt_ii_pflegehilfsgeräte_und_behan-1]: leihweise
+
+### 21[^211_inhalationsapparate-1] Inhalationsapparate
+
+[^211_inhalationsapparate-1]: leihweise
+
+### 22[^221_automatische_zusätze_zu_sanitäreinri-1] Automatische Zusätze zu Sanitäreinrichtungen
+
+[^221_automatische_zusätze_zu_sanitäreinri-1]: leihweise
+
+### sofern ein Versicherter ohne diesen Behelf allein nicht zur betreffenden Körperhygiene fähig ist. 23[^sofern_ein_versicherter_ohne_diesen_behe-1] Krankenheber
+
+[^sofern_ein_versicherter_ohne_diesen_behe-1]: leihweise
+
+### sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege notwendig ist. 24[^sofern_ärztlich_bescheinigt_ist_dass_ein-1] Elektrobetten
+
+[^sofern_ärztlich_bescheinigt_ist_dass_ein-1]: leihweise
+
+### sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege eine absolute Notwendigkeit darstellt.
+
+#### 25 Nachtstühle 26[^25_nachtstühle-1] Coxarthrosestühle
+
+[^25_nachtstühle-1]: leihweise
+
+### 27[^271_aufzugständer_bettgalgen-1] Aufzugständer (Bettgalgen)
+
+[^271_aufzugständer_bettgalgen-1]: leihweise
