@@ -4,16 +4,37 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2008-01-01"
+version_date: "2008-07-01"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
 source_format: "pdf"
 ---
 
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+# Erlasstitel Finanzausgleichsgesetz (FAG)
+
+SGS-Nr. 185
+
+GS-Nr. 34.1130
+
+Erlassdatum 5. Juni 2003 (LRV 2002-223)
+
+In Kraft seit 1. August 2003
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 21.06.2007 | 36.273 | 01.01.2008 | LRV 2007-021 |
+| 19.04.2007 | 36.554 | 01.07.2008 | LRV 2005-300 |
+
 1
 
-# Finanzausgleichsgesetz (FAG)
+## Finanzausgleichsgesetz (FAG)
 
 Vom 5. Juni 2003
 
@@ -47,7 +68,7 @@ a. ungebundene Beiträge an die Einwohnergemeinden,
 
 b. ausserordentliche Beiträge an die Einwohner-, Bürger- und Burgergemeinden,
 
-c. zweckgebundene Beiträge an die Einwohnergemeinden. 2
+c. zweckgebundene Beiträge an die Einwohnergemeinden.
 
 ### § 4 Ungebundene Beiträge <a id="art-4"></a>
 
@@ -73,19 +94,21 @@ b. ein gemäss der Gemeindefinanzverordnung geführtes Rechnungswesen.
 
 <sup>1</sup> Die ungebundenen Beiträge und die Einlage in den Ausgleichsfonds betragen zusammen jährlich 7% der Staatssteuererträge auf dem Einkommen und Vermögen der natürlichen Personen sowie auf dem Ertrag und Kapital der juristischen Personen.
 
+1 bis  Die Berechnung des Staatssteuerertrags auf dem Einkommen der natürlichen Personen richtet sich nach einem kantonalen Einkommenssteuerfuss von 100%.[^art_6-1]
+
 <sup>2</sup> Der Regierungsrat bestimmt die Aufteilung. Für die Einlage in den Ausgleichsfonds darf er höchstens 0,5% der Staatssteuererträge gemäss Absatz 1 verwenden.
 
 <sup>3</sup> Die Summe der ungebundenen Beiträge wird auf der Basis der Steuerkraft so auf die Einwohnergemeinden verteilt, dass alle Einwohnergemeinden, die ungebundene Beiträge erhalten, die gleiche minimale Finanzausstattung pro Kopf erreichen (Ausgleichsniveau).
 
+[^art_6-1]: Ergänzung vom 19. April 2007 (GS 36.552), in Kraft seit 1. Juli 2008.
+
 ### § 7 Zweckgebundene Beiträge <a id="art-7"></a>
 
-<sup>1</sup> Der Kanton leistet den Einwohnergemeinden, die ungebundene Beiträge erhalten, zweckgebundene Beiträge an die Personalkosten der Lehrerinnen und Lehrer der Kindergärten und der Primarschulen, an die Personalkosten der Schulleitungen sowie an die von ihm anerkannten Kosten für das Schulsekretariat.
+<sup>1</sup> Der Kanton leistet den Einwohnergemeinden, die ungebundene Beiträge erhalten, zweckgebundene Beiträge an die Personalkosten der Lehrerinnen und Lehrer der Kindergärten und der Primarschulen, an die Personalkosten der Schulleitungen sowie an die von ihm anerkannten Kosten für das Schulsekretariat. 3
 
-<sup>2</sup> Der Beitragssatz basiert auf der Steuerkraft und ist mit einem Kinderindex modifiziert. Er beträgt höchstens 75% der anrechenbaren Kosten.
+Der Beitragssatz basiert auf der Steuerkraft und ist mit einem Kinderindex modifiziert. Er beträgt höchstens 75% der anrechenbaren Kosten.
 
-Der Regierungsrat regelt die Beitragssatzberechnung bei gemeinsam geführten 3
-
-Schulen sowie die weiteren Einzelheiten.
+<sup>3</sup> Der Regierungsrat regelt die Beitragssatzberechnung bei gemeinsam geführten Schulen sowie die weiteren Einzelheiten.
 
 ## C. Beiträge der Einwohnergemeinden
 
@@ -117,15 +140,13 @@ Schulen sowie die weiteren Einzelheiten.
 
 ### § 10 Aufhebung des Aufgabenverteilungsgesetzes <a id="art-10"></a>
 
-Das Gesetz vom 23. Juni 1982[^art_10-1] über die Aufgaben- und Lastenverteilung und über die Zusammenarbeit zwischen dem Kanton und den Gemeinden (Gesetz über die Aufgabenverteilung) wird aufgehoben.
+Das Gesetz vom 23. Juni 1982[^art_10-1] über die Aufgaben- und Lastenverteilung und über die Zusammenarbeit zwischen dem Kanton und den Gemeinden (Gesetz über die Aufgabenverteilung) wird aufgehoben. 4
 
 [^art_10-1]: 28.151, SGS 107
 
 ### § 11 Änderung des Steuer- und Finanzgesetzes <a id="art-11"></a>
 
-Das Gesetz vom 7. Februar 1974[^art_11-1] über die Staats- und Gemeindesteuern und 4
-
-den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_11-2]
+Das Gesetz vom 7. Februar 1974[^art_11-1] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_11-2]
 
 [^art_11-1]: GS 25.427, SGS 331
 [^art_11-2]: GS 34.1132
@@ -167,23 +188,20 @@ Das Ergänzungsleistungsgesetz vom 15. Februar 1973[^art_16-1] zur AHV und zur I
 
 ### § 17 Änderung des Sozialhilfegesetzes <a id="art-17"></a>
 
-Das Gesetz vom 21. Juni 2001[^art_17-1] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHF) wird wie folgt geändert: ...[^art_17-2]
+Das Gesetz vom 21. Juni 2001[^art_17-1] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHF) wird wie folgt geändert: ...[^art_17-2] 5
 
 [^art_17-1]: GS 34.143, SGS 850
 [^art_17-2]: GS 34.1134
 
 ### § 18 Änderung des Bildungsgesetzes <a id="art-18"></a>
 
-Das Bildungsgesetz vom 6. Juni 2002 wird wie folgt geändert: ...[^art_18-1]
+Das Bildungsgesetz vom 6. Juni 2002[^art_18-1] wird wie folgt geändert: ...[^art_18-2]
 
-<sup>14</sup> 5
-
-[^art_18-1]: GS 34.1134
+[^art_18-1]: GS 34.637, SGS 640
+[^art_18-2]: GS 34.1134
 
 ### § 19 <a id="art-19"></a>
 
 Dieses Gesetz tritt am 1. August 2003 in Kraft.
 
 <sup>1</sup> GS 29.276, SGS 100
-
-<sup>14</sup> GS 34.637, SGS 640
