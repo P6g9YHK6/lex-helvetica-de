@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [520.11](520.11%20Verordnung%20%C3%BCber%20den%20Zivilschutz%20%28Zivilschutzverordnung%2C%20ZSV%29%20%282003%29.md) | Verordnung vom 5. Dezember 2003 über den Zivilschutz (Zivilschutzverordnung, ZSV) | ZSV | 2004-01-01 | 2008-07-01 ([AS 2008 2887](https://fedlex.data.admin.ch/eli/oc/2008/396)) |
 | [520.112](520.112%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Funktionen%2C%20die%20Grade%20und%20den%20Sold%20im%20Zivilschutz%20%28FGSV%29.md) | Verordnung des VBS vom 9. Dezember 2003 über die Funktionen, die Grade und den Sold im Zivilschutz (FGSV) | FGSV | 2004-01-01 | 2004-01-01 ([AS 2003 5161](https://fedlex.data.admin.ch/eli/oc/2003/759)) |
 | [520.12](520.12%20Verordnung%20%C3%BCber%20die%20Warnung%2C%20Alarmierung%20und%20Verbreitung%E2%80%A6%20%28Alarmierungsverordnung%2C%20AV%29%20%282003%29.md) | Verordnung vom 5. Dezember 2003 über die Warnung, Alarmierung und Verbreitung von Verhaltensanweisungen an die Bevölkerung (Alarmierungsverordnung, AV) | AV | 2004-01-01 | 2006-01-01 ([AS 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
+| [520.14](520.14%20Verordnung%20%C3%BCber%20Eins%C3%A4tze%20des%20Zivilschutzes%20zugunsten%20der%20Gemeinschaft%20%28VEZG%29.md) | Verordnung vom 6. Juni 2008 über Einsätze des Zivilschutzes zugunsten der Gemeinschaft (VEZG) | VEZG | 2008-07-01 | 2008-07-01 ([AS 2008 2887](https://fedlex.data.admin.ch/eli/oc/2008/396)) |
 | [520.15](520.15%20Verordnung%20%C3%BCber%20die%20medizinische%20Beurteilung%20der%20Schutzdiensttauglichkeit%E2%80%A6%20%28VMBS%29.md) | Verordnung vom 5. Dezember 2003 über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit (VMBS) | VMBS | 2004-01-01 | 2005-07-01 ([AS 2005 2885](https://fedlex.data.admin.ch/eli/oc/2005/473)) |
 | [520.16](520.16%20Verordnung%20%C3%BCber%20die%20Koordination%20des%20Verkehrswesens%20im%20Ereignisfall%20%28VKOVE%29%20%282004%29.md) | Verordnung vom 1. September 2004 über die Koordination des Verkehrswesens im Ereignisfall (VKOVE) | VKOVE | 2004-10-01 | 2004-10-01 ([AS 2004 4163](https://fedlex.data.admin.ch/eli/oc/2004/622)) |
 | [520.17](520.17%20Verordnung%20%C3%BCber%20die%20Einsatzorganisation%20bei%20erh%C3%B6hter%20Radioaktivit%C3%A4t%20%28VEOR%29%20%282007%29.md) | Verordnung vom 17. Oktober 2007 über die Einsatzorganisation bei erhöhter Radioaktivität (VEOR) | VEOR | 2007-11-01 | 2007-11-01 ([AS 2007 4943](https://fedlex.data.admin.ch/eli/oc/2007/689)) |
