@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.600](814.600%20Technische%20Verordnung%20%C3%BCber%20Abf%C3%A4lle%20%28TVA%29%20%281990%29.md) | Technische Verordnung vom 10. Dezember 1990 über Abfälle (TVA) | TVA | 1991-02-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
+| [814.600](814.600%20Technische%20Verordnung%20%C3%BCber%20Abf%C3%A4lle%20%28TVA%29%20%281990%29.md) | Technische Verordnung vom 10. Dezember 1990 über Abfälle (TVA) | TVA | 1991-02-01 | 2008-07-01 |
 | [814.610](814.610%20Verordnung%20%C3%BCber%20den%20Verkehr%20mit%20Abf%C3%A4llen%20%28VeVA%29.md) | Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen (VeVA) | VeVA | 2006-01-01 | 2006-01-01 ([AS 2005 4199](https://fedlex.data.admin.ch/eli/oc/2005/551)) |
 | [814.610.1](814.610.1%20Verordnung%20des%20UVEK%20%C3%BCber%20Listen%20zum%20Verkehr%20mit%20Abf%C3%A4llen.md) | Verordnung des UVEK vom 18. Oktober 2005 über Listen zum Verkehr mit Abfällen |  | 2006-01-01 | 2006-01-01 ([AS 2005 5149](https://fedlex.data.admin.ch/eli/oc/2005/714)) |
 | [814.620](814.620%20Verordnung%20%C3%BCber%20die%20R%C3%BCckgabe%2C%20die%20R%C3%BCcknahme%20und%20die%20Entsorgung%20elektrischer%20und%20elektronischer%E2%80%A6%20%28VREG%29%20%281998%29.md) | Verordnung vom 14. Januar 1998 über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte (VREG) | VREG | 1998-07-01 | 2006-01-01 ([AS 1999 1408](https://fedlex.data.admin.ch/eli/oc/1999/207)) |
