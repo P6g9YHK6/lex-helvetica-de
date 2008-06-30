@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [172.220.111.310.1](172.220.111.310.1%20Verordnung%20des%20EDA%20%C3%BCber%20die%20den%20Bundesangestellten%20bei%20ihrem%20Einsatz%20in%20internationalen%E2%80%A6.md) | Verordnung des EDA vom 8. März 2002 über die den Bundesangestellten bei ihrem Einsatz in internationalen Organisationen ausgerichteten Leistungen |  | 2002-01-01 | 2002-01-01 ([AS 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Verordnung%20des%20VBS%20%C3%BCber%20das%20milit%C3%A4rische%20Personal%20%28V%20Mil%20Pers%29%20%282003%29.md) | Verordnung des VBS vom 9. Dezember 2003 über das militärische Personal (V Mil Pers) | V Mil Pers | 2004-01-01 | 2008-01-01 ([AS 2007 6631](https://fedlex.data.admin.ch/eli/oc/2007/858)) |
 | [172.220.111.310.3](172.220.111.310.3%20Verordnung%20des%20EFD%20%C3%BCber%20Hypothekardarlehen%20aus%20Mitteln%20von%20PUBLICA%20%28Hypothekardarlehensverordnung%20EFD%29.md) | Verordnung des EFD vom 10. Dezember 2001 über Hypothekardarlehen aus Mitteln von PUBLICA (Hypothekardarlehensverordnung EFD) |  | 2002-01-01 | 2006-01-01 ([AS 2005 2321](https://fedlex.data.admin.ch/eli/oc/2005/392)) |
+| [172.220.111.341](172.220.111.341%20Verordnung%20%C3%BCber%20Reallohnerh%C3%B6hungen%20f%C3%BCr%20das%20Bundespersonal.md) | Verordnung vom 18. Juni 2008 über Reallohnerhöhungen für das Bundespersonal |  | 2008-07-01 | 2008-07-01 ([AS 2008 2919](https://fedlex.data.admin.ch/eli/oc/2008/402)) |
 | [172.220.111.342.1](172.220.111.342.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Zulagen%20im%20Flug-%20und%20Fallschirmsprungdienst%E2%80%A6%20%28Flugzulagenverordnung%20VBS%29%20%282003%29.md) | Verordnung des VBS vom 15. Mai 2003 über die Zulagen im Flug- und Fallschirmsprungdienst des VBS (Flugzulagenverordnung VBS) |  | 2003-06-01 | 2008-07-01 ([AS 2008 2741](https://fedlex.data.admin.ch/eli/oc/2008/383)) |
 | [172.220.111.342.2](172.220.111.342.2%20Verordnung%20des%20VBS%20%C3%BCber%20Lohnmassnahmen%20zu%20Gunsten%20des%20milit%C3%A4rischen%20Personals%20in%20den%20Jahren%E2%80%A6.md) | Verordnung des VBS vom 11. November 2005 über Lohnmassnahmen zu Gunsten des militärischen Personals in den Jahren 20062010 |  | 2006-01-01 | 2008-07-01 ([AS 2008 2743](https://fedlex.data.admin.ch/eli/oc/2008/384)) |
 | [172.220.111.342.3](172.220.111.342.3%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Abgeltung%20der%20Betriebsfeuerwehrdienste%20von%20Angestellten%20des%20VBS%20%282006%29.md) | Verordnung des VBS vom 5. September 2006 über die Abgeltung der Betriebsfeuerwehrdienste von Angestellten des VBS |  | 2006-10-01 | 2006-10-01 ([AS 2006 3855](https://fedlex.data.admin.ch/eli/oc/2006/574)) |
