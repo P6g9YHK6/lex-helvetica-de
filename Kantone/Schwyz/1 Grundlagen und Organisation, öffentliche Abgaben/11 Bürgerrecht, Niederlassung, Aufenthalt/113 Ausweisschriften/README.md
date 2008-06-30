@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [113.111](113.111%20Verordnung%20%C3%BCber%20die%20Ausstellung%20von%20Ausweisschriften%20%28KAV%29.md) | Verordnung über die Ausstellung von Ausweisschriften | KAV | 2004-01-01 | 2004-01-01 |
+| [113.111](113.111%20Verordnung%20%C3%BCber%20die%20Ausstellung%20von%20Ausweisschriften%20%28KAV%29.md) | Verordnung über die Ausstellung von Ausweisschriften | KAV | 2004-01-01 | 2008-07-01 |
