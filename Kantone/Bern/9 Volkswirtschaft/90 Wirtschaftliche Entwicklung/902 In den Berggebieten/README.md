@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [902.1](902.1%20Kantonales%20Gesetz%20%C3%BCber%20Investitionshilfe%20f%C3%BCr%20Berggebiete%20%28KIHG%29.md) | Kantonales Gesetz über Investitionshilfe für Berggebiete | KIHG | 2006-01-01 | 2006-01-01 |
+| [902.1](902.1%20Kantonales%20Gesetz%20%C3%BCber%20Investitionshilfe%20f%C3%BCr%20Berggebiete%20%28KIHG%29.md) | Kantonales Gesetz über Investitionshilfe für Berggebiete | KIHG | 2006-01-01 | 2008-07-01 |

@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [721.0](721.0%20Baugesetz.md) | Baugesetz | BauG | 2006-07-01 | 2008-01-01 |
-| [721.1](721.1%20Bauverordnung.md) | Bauverordnung | BauV | 2006-01-01 | 2008-01-01 |
+| [721.1](721.1%20Bauverordnung.md) | Bauverordnung | BauV | 2006-01-01 | 2008-07-01 |
 | [721.119](721.119%20Regierungsratsbeschluss%20betreffend%20die%20Bezeichnung%20der%20Fl%C3%BCsse%20nach%20Artikel%2011%20Absatz%201%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Bezeichnung der Flüsse nach Artikel 11 Absatz 1 des Baugesetzes vom 9. Juni 1985 |  | 1986-01-08 | 1986-01-08 |
 | [721.2](721.2%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28IVHB%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe und Messweisen (IVHB) |  | 2008-03-12 | 2008-03-12 |
 | [722.51](722.51%20Verordnung%20%C3%BCber%20die%20Aussen-%20und%20Strassenreklame.md) | Verordnung über die Aussen- und Strassenreklame |  | 2001-01-01 | 2001-01-01 |
