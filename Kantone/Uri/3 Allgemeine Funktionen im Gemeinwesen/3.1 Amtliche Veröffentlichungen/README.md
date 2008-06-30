@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [3.1311](3.1311%20Reglement%20%C3%BCber%20die%20amtliche%20Publikation%20%28Publikationsreglement%2C%20PuR%29.md) | Reglement über die amtliche Publikation | Publikationsreglement, PuR | 1993-08-01 | 1993-08-01 |
+| [3.1311](3.1311%20Reglement%20%C3%BCber%20die%20amtliche%20Publikation%20%28Publikationsreglement%2C%20PuR%29.md) | Reglement über die amtliche Publikation | Publikationsreglement, PuR | 1993-08-01 | 2008-07-01 |
