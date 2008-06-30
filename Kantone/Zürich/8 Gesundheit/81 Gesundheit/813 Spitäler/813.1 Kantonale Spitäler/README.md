@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,9 @@
 | [813.115](813.115%20Verordnung%20%C3%BCber%20die%20Aufsichtskommissionen%20der%20kantonalen%20Krankenh%C3%A4user.md) | Verordnung über die Aufsichtskommissionen der kantonalen Krankenhäuser |  | 2003-07-01 | 2003-07-01 |
 | [813.116](813.116%20Allgemeine%20Hausordnung%20f%C3%BCr%20die%20kantonalen%20Krankenh%C3%A4user.md) | Allgemeine Hausordnung für die kantonalen Krankenhäuser |  | 1980-05-01 | 1980-05-01 |
 | [813.121](813.121%20Verordnung%20%C3%BCber%20die%20Pauschalierung%20von%20Staatsbeitr%C3%A4gen%20im%20Gesundheitswesen.md) | Verordnung über die Pauschalierung von Staatsbeiträgen im Gesundheitswesen |  | 2006-01-01 | 2006-01-01 |
-| [813.13](813.13%20Patientinnen-%20und%20Patientengesetz.md) | Patientinnen- und Patientengesetz |  | 2005-01-01 | 2005-01-01 |
+| [813.13](813.13%20Patientinnen-%20und%20Patientengesetz.md) | Patientinnen- und Patientengesetz |  | 2005-01-01 | 2008-07-01 |
 | [813.14](813.14%20Gesetz%20%C3%BCber%20die%20%C3%A4rztlichen%20Zusatzhonorare.md) | Gesetz über die ärztlichen Zusatzhonorare |  | 2008-01-01 | 2008-01-01 |
 | [813.15](813.15%20Gesetz%20%C3%BCber%20das%20Universit%C3%A4tsspital%20Z%C3%BCrich%20%28USZG%29.md) | Gesetz über das Universitätsspital Zürich | USZG | 2007-01-01 | 2008-01-01 |
 | [813.16](813.16%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20Winterthur%20%28KSWG%29.md) | Gesetz über das Kantonsspital Winterthur | KSWG | 2007-01-01 | 2008-01-01 |
+| [813.165](813.165%20Taxordnung%20%C3%BCber%20Leistungen%20und%20Geb%C3%BChren%20des%20Kantonsspitals%20Winterthur%20%28TO%20KSW%29.md) | Taxordnung über Leistungen und Gebühren des Kantonsspitals Winterthur | TO KSW | 2008-07-01 | 2008-07-01 |
+| [813.165.1](813.165.1%20Vollzugsverordnung%20zur%20Taxordnung%20des%20Kantonsspitals%20Winterthur%20%28VVO%20TO%20KSW%29.md) | Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur | VVO TO KSW | 2008-07-01 | 2008-07-01 |
