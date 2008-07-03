@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -24,7 +24,6 @@
 | [809](809%20Psychotherapeutenverordnung%20--%20806a%20%281986%29.md) | Psychotherapeutenverordnung --> 806a |  | 1986-01-01 | 2007-01-01 |
 | [810](810%20Reglement%20%C3%BCber%20die%20Ausbildung%20zur%20diplomierten%20Biomedizinischen%20Analytikerin%20oder%20zum%20diplomierten%E2%80%A6%20%282005%29.md) | Reglement über die Ausbildung zur diplomierten Biomedizinischen Analytikerin oder zum diplomierten Biomedizinischen Analytiker am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2005-10-01 | 2005-10-01 |
 | [895](895%20Verordnung%20%C3%BCber%20die%20Anerkennung%20und%20finanzielle%20F%C3%B6rderung%20sozialp%C3%A4dagogischer%20Pflegefamilien%20%28HFGV%29.md) | Verordnung über die Anerkennung und finanzielle Förderung sozialpädagogischer Pflegefamilien | HFGV | 2001-01-01 | 2001-01-01 |
-| [911](911%20Dekret%20%C3%BCber%20die%20Umwandlung%20der%20privatrechtlichen%20Genossenschaft%20%C2%ABLuzerner%20Bauernhilfskasse%C2%BB%20in%20eine%E2%80%A6.md) | Dekret über die Umwandlung der privatrechtlichen Genossenschaft «Luzerner Bauernhilfskasse» in eine Genossenschaft des kantonalen Rechts |  | 1953-12-26 | 1953-12-26 |
 | [628a](628a%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20allgemeinen%20Anpassung%20der%20Katasterwerte.md) | Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte |  | 1976-10-15 | 2008-06-03 |
 | [628b](628b%20Beschluss%20%C3%BCber%20die%20Neuschatzung%20der%20land-%20und%20forstwirtschaftlichen%20Grundst%C3%BCcke.md) | Beschluss über die Neuschatzung der land- und forstwirtschaftlichen Grundstücke |  | 1982-12-18 | 1982-12-18 |
 | [628c](628c%20Beschluss%20%C3%BCber%20die%20Neuschatzung%20der%20forstwirtschaftlichen%20Grundst%C3%BCcke.md) | Beschluss über die Neuschatzung der forstwirtschaftlichen Grundstücke |  | 1987-01-01 | 1987-01-01 |
