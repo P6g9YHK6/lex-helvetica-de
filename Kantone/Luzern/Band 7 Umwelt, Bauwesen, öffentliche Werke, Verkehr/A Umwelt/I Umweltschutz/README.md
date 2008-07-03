@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Erlasse
 
@@ -32,7 +32,6 @@
 | [733](733%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28%C3%B6BG%29.md) | Gesetz über die öffentlichen Beschaffungen | öBG | 2005-08-01 | 2005-08-01 |
 | [765](765%20Beschluss%20betreffend%20das%20%C3%96ffnen%20und%20Schliessen%20des%20Reusswehres%20in%20Luzern.md) | Beschluss betreffend das Öffnen und Schliessen des Reusswehres in Luzern |  | 1868-10-14 | 1868-10-14 |
 | [767](767%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Sondernutzung%20der%20%C3%B6ffentlichen%20Gew%C3%A4sser.md) | Gebührentarif für die Sondernutzung der öffentlichen Gewässer |  | 2003-07-01 | 2003-07-01 |
-| [904](904%20Dekret%20betreffend%20die%20Ausf%C3%BChrung%20des%202.%20Teils%20des%20Bundesgesetzes%20%C3%BCber%20die%20Entschuldung%E2%80%A6.md) | Dekret betreffend die Ausführung des 2. Teils des Bundesgesetzes über die Entschuldung landwirtschaftlicher Heimwesen vom 12. Dezember 1940 und der dazu gehörigen Verordnung des Bundesrates vom 16. November 1945 |  | 1948-01-01 | 1948-01-01 |
 | [260a](260a%20Gesetz%20%C3%BCber%20die%20Zivilprozessordnung%20%28ZPO%29.md) | Gesetz über die Zivilprozessordnung | ZPO | 2004-01-01 | 2007-01-01 |
 | [260c](260c%20Grossratsbeschluss%20%C3%BCber%20die%20Anwendung%20des%20summarischen%20Verfahrens%20bei%20bundesrechtlichen%E2%80%A6%20%28GRB%20SV%29.md) | Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten | GRB SV | 2002-02-01 | 2007-01-01 |
 | [260d](260d%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1995-01-10 | 1995-01-10 |
