@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [BeE 365.100](BeE%20365.100%20Beschluss%20der%20Einwohnergemeindeversammlung%20betreffend%20Festsetzung%20der%20Hundesteuer.md) | Beschluss der Einwohnergemeindeversammlung betreffend Festsetzung der Hundesteuer |  | 1994-01-01 | 1994-01-01 |
 | [BeE 370.700](BeE%20370.700%20Reglement%20f%C3%BCr%20das%20Gartenbad%20Bettingen%20%28Gartenbad-Reglement%29.md) | Reglement für das Gartenbad Bettingen | Gartenbad-Reglement | 2004-02-08 | 2004-02-08 |
 | [BeE 390.880](BeE%20390.880%20Ordnung%20%C3%BCber%20die%20Bestattungen%20in%20der%20Gemeinde%20Bettingen%20%28Bestattungsordnung%29.md) | Ordnung über die Bestattungen in der Gemeinde Bettingen | Bestattungsordnung | 2008-07-01 | 2008-07-01 |
+| [BeE 390.890](BeE%20390.890%20Geb%C3%BChrenreglement%20f%C3%BCr%20die%20Bestattung%20Ausw%C3%A4rtiger.md) | Gebührenreglement für die Bestattung Auswärtiger |  | 2008-07-06 | 2008-07-06 |
