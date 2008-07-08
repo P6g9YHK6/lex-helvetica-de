@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [861.1](861.1%20Gesetz%20%C3%BCber%20die%20Feuerpolizei%20und%20das%20Feuerwehrwesen%20%28FFG%29.md) | Gesetz über die Feuerpolizei und das Feuerwehrwesen | FFG | 2000-01-01 | 2000-01-01 |
 | [861.12](861.12%20Verordnung%20%C3%BCber%20den%20vorbeugenden%20Brandschutz%20%28VVB%29.md) | Verordnung über den vorbeugenden Brandschutz | VVB | 2005-01-01 | 2005-01-01 |
-| [861.122](861.122%20Verordnung%20%C3%BCber%20Aufstellung%20und%20Betrieb%20von%20Dampfkesseln%20und%20Dampfgef%C3%A4ssen.md) | Verordnung über Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen |  | 2005-01-01 | 2005-01-01 |
 | [861.2](861.2%20Feuerwehrverordnung.md) | Feuerwehrverordnung |  | 2003-01-01 | 2007-04-01 |
 | [861.21](861.21%20Verordnung%20%C3%BCber%20die%20Subventionen%20der%20Geb%C3%A4udeversicherung%20an%20den%20Brandschutz%20%28VSGB%29.md) | Verordnung über die Subventionen der Gebäudeversicherung an den Brandschutz | VSGB | 2004-01-01 | 2004-01-01 |
 | [861.211](861.211%20Vollzugsvorschriften%20f%C3%BCr%20das%20Feuerwehrwesen.md) | Vollzugsvorschriften für das Feuerwehrwesen |  | 1995-01-01 | 1995-01-01 |
