@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [257.100](257.100%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Schweizerischen%20Strafprozessordnung%20%28EG%20StPO%29.md) | Gesetz über die Einführung der Schweizerischen Strafprozessordnung | EG StPO | 2003-06-29 | 2007-01-01 |
-| [257.110](257.110%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20polizeilichen%20Ermittlungsverfahrens%20bei%20Vergehen%E2%80%A6.md) | Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen |  | 2005-07-01 | 2008-01-01 |
+| [257.110](257.110%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20polizeilichen%20Ermittlungsverfahrens%20bei%20Vergehen%E2%80%A6.md) | Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen |  | 2005-07-01 | 2008-07-13 |
 | [257.115](257.115%20Verordnung%20%C3%BCber%20das%20kantonale%20Ordnungsbussenverfahren%20%28Kantonale%20Ordnungsbussenverordnung%2C%20KOBV%29.md) | Verordnung über das kantonale Ordnungsbussenverfahren | Kantonale Ordnungsbussenverordnung, KOBV | 2006-01-01 | 2007-07-01 |
 | [257.120](257.120%20Verordnung%20%C3%BCber%20die%20Zusammensetzung%2C%20Organisation%20und%20Befugnisse%20der%20Staatsanwaltschaft.md) | Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft |  | 1998-01-01 | 1998-01-01 |
 | [257.130](257.130%20Verordnung%20%C3%BCber%20die%20erkennungsdienstliche%20Behandlung%20gem%C3%A4ss%20%C2%A7%2076%20der%20Strafprozessordnung.md) | Verordnung über die erkennungsdienstliche Behandlung gemäss § 76 der Strafprozessordnung |  | 1998-01-01 | 2005-12-22 |
