@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [531.200](531.200%20Gesetz%20%C3%BCber%20die%20Gew%C3%A4hrleistung%20der%20%C3%B6ffentlichen%20Sicherheit%20%28Polizeigesetz%2C%20PolG%29.md) | Gesetz über die Gewährleistung der öffentlichen Sicherheit | Polizeigesetz, PolG | 2007-01-01 | 2007-01-01 |
 | [531.210](531.210%20Dekret%20%C3%BCber%20die%20Gew%C3%A4hrleistung%20der%20%C3%B6ffentlichen%20Sicherheit%20%28Polizeidekret%2C%20PolD%29.md) | Dekret über die Gewährleistung der öffentlichen Sicherheit | Polizeidekret, PolD | 2007-01-01 | 2007-01-01 ([AG 2015/6-13](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/905/pdf_file)) |
 | [531.215](531.215%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%E2%80%A6.md) | Vollziehungsverordnung zur Bundesgesetzgebung über Massnahmen zur Wahrung der inneren Sicherheit --> 531.216 |  | 2008-01-01 | 2008-01-01 |
+| [531.216](531.216%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit.md) | Vollziehungsverordnung zur Bundesgesetzgebung über Massnahmen zur Wahrung der inneren Sicherheit |  | 2008-07-14 | 2008-07-14 |
