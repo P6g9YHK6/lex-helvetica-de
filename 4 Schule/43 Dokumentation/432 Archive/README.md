@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [432.51](432.51%20Bundesgesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Finanzhilfen%20an%20das%20Verkehrshaus%20der%20Schweiz.md) | Bundesgesetz vom 20. März 2008 über die Ausrichtung von Finanzhilfen an das Verkehrshaus der Schweiz |  | 2008-07-18 | 2008-07-18 ([AS 2008 3517](https://fedlex.data.admin.ch/eli/oc/2008/454)) |
 | [432.61](432.61%20Bundesgesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Finanzhilfen%20an%20den%20Verein%20Memoriav.md) | Bundesgesetz vom 16. Dezember 2005 über die Ausrichtung von Finanzhilfen an den Verein Memoriav |  | 2006-05-01 | 2006-05-01 ([AS 2006 1255](https://fedlex.data.admin.ch/eli/oc/2006/219)) |
