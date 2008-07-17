@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -17,4 +17,5 @@
 |---|---|---|---|---|
 | [432.51](432.51%20Bundesbeschluss%20%C3%BCber%20die%20Ausrichtung%20einer%20Finanzhilfe%20an%20das%20Verkehrshaus%20der%20Schweiz%20%281998%29.md) | Bundesbeschluss vom 18. Dezember 1998 über die Ausrichtung einer Finanzhilfe an das Verkehrshaus der Schweiz |  | 1999-07-01 | 1999-07-01 ([AS 1999 1703](https://fedlex.data.admin.ch/eli/oc/1999/261)) |
 | [432.51](432.51%20Bundesgesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Finanzhilfen%20an%20das%20Verkehrshaus%20der%20Schweiz%20%282003%29.md) | Bundesgesetz vom 19. Dezember 2003 über die Ausrichtung von Finanzhilfen an das Verkehrshaus der Schweiz |  | 2004-05-01 | 2004-05-01 ([AS 2004 2017](https://fedlex.data.admin.ch/eli/oc/2004/227)) |
+| [432.51](432.51%20Bundesgesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Finanzhilfen%20an%20das%20Verkehrshaus%20der%20Schweiz.md) | Bundesgesetz vom 20. März 2008 über die Ausrichtung von Finanzhilfen an das Verkehrshaus der Schweiz |  | 2008-07-18 | 2008-07-18 ([AS 2008 3517](https://fedlex.data.admin.ch/eli/oc/2008/454)) |
 | [432.61](432.61%20Bundesgesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Finanzhilfen%20an%20den%20Verein%20Memoriav.md) | Bundesgesetz vom 16. Dezember 2005 über die Ausrichtung von Finanzhilfen an den Verein Memoriav |  | 2006-05-01 | 2006-05-01 ([AS 2006 1255](https://fedlex.data.admin.ch/eli/oc/2006/219)) |
