@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
@@ -16,9 +16,8 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [313.1](313.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Berufsbildung%20%28Kantonales%20Berufsbildungsgesetz%2C%20kBBG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | Kantonales Berufsbildungsgesetz, kBBG | 2002-08-01 | 2008-01-01 |
-| [313.11](313.11%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%E2%80%A6%20%28Kantonale%20Berufsbildungsverordnung%2C%20kBBV%29.md) | Vollzugsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | Kantonale Berufsbildungsverordnung, kBBV | 2002-08-01 | 2002-08-01 |
+| [313.11](313.11%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%E2%80%A6%20%28Kantonale%20Berufsbildungsverordnung%2C%20kBBV%29.md) | Vollzugsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | Kantonale Berufsbildungsverordnung, kBBV | 2002-08-01 | 2008-08-01 |
 | [313.111](313.111%20Reglement%20%C3%BCber%20die%20kaufm%C3%A4nnische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsreglement%29.md) | Reglement über die kaufmännische Berufsmaturität | Berufsmaturitätsreglement | 2003-12-01 | 2008-01-01 |
-| [313.112](313.112%20Reglement%20%C3%BCber%20die%20Lehrabschlusspr%C3%BCfung%20im%20Fach%20Allgemeinbildung%E2%80%A6%20%28Pr%C3%BCfungsreglement%20ABU%29.md) | Reglement über die Lehrabschlussprüfung im Fach Allgemeinbildung für gewerblich-industrielle Berufe | Prüfungsreglement ABU | 2003-10-01 | 2003-10-01 |
 | [313.113](313.113%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20schulisch%20organisierte%E2%80%A6%20%28Aufnahmeverordnung%20SOG-FMS%2C%20AVSOG%29.md) | Verordnung über die Aufnahme in schulisch organisierte Grundbildungen sowie in Fachmittelschulen | Aufnahmeverordnung SOG/FMS, AVSOG | 2008-01-01 | 2008-01-01 |
 | [313.21](313.21%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20den%20Austausch%20von%20Sch%C3%BClern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 |
 | [313.264](313.264%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%E2%80%A6%20%28Landwirtschaftliche%20Schulgeldvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 1998-09-01 | 1998-09-01 |
