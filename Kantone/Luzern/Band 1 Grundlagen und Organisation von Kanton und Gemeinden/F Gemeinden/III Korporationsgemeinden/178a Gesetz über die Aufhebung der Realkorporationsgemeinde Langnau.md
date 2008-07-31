@@ -3,43 +3,33 @@ canton: "LU"
 nr: "178a"
 title: "Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau"
 link: "https://srl.lu.ch/app/de/texts_of_law/178a"
-version_date: "2005-04-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2005-01-24"
 in_force_since: "2005-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau
+# Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau
 
-vom 24. Januar 2005<sup>*</sup>
+vom 24.01.2005 (Stand 01.08.2008)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf § 94<sup>bis</sup> der Staatsverfassung <sup>1</sup>  ,
-
-nach Einsicht in die Botschaft des Regierungsrates vom 6. Juli 2004 <sup>2</sup>  ,
+nach Einsicht in die Botschaft des Regierungsrates vom 6. Juli 2004[^preamble-1],
 
 beschliesst:
 
-§ 1
+[^preamble-1]: GR 2004 1999
 
-Die Realkorporationsgemeinde Langnau wird aufgehoben.
+## § 1 <a id="art-1"></a>
 
-§ 2
+<sup>1</sup> Die Realkorporationsgemeinde Langnau wird aufgehoben.
 
-Das Gesetz tritt am 1. April 2005 in Kraft. Es unterliegt dem fakultativen Referendum <sup>3</sup>  .
+## § 2 <a id="art-2"></a>
 
-Luzern, 24. Januar 2005
+<sup>1</sup> Das Gesetz tritt am 1. April 2005 in Kraft. Es unterliegt dem fakultativen Referendum[^art_2-1].
 
-Im Namen des Grossen Rates
+[^art_2-1]: Die Referendumsfrist lief am 30. März 2005 unbenützt ab (K 2005 769).
 
-Die Präsidentin: Bernadette Schaller-Kurmann
-
-Der Staatsschreiber: Viktor Baumeler * K 2005 205 und G 2005 65
-
-1 SRL Nr. 1
-
-2 GR 2004 1999
-
-3 Die Referendumsfrist lief am 30. März 2005 unbenützt ab (K 2005 769).
+K 2005 205 | G 2005 65
