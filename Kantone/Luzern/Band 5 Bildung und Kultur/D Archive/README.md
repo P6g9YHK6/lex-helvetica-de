@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [585](585%20Gesetz%20%C3%BCber%20das%20Archivwesen%20%28Archivgesetz%29.md) | Gesetz über das Archivwesen | Archivgesetz | 2004-01-01 | 2007-01-01 |
+| [585](585%20Gesetz%20%C3%BCber%20das%20Archivwesen%20%28Archivgesetz%29.md) | Gesetz über das Archivwesen | Archivgesetz | 2004-01-01 | 2008-08-01 |
 | [586](586%20Verordnung%20zum%20Archivgesetz%20%28Archivverordnung%29.md) | Verordnung zum Archivgesetz | Archivverordnung | 2004-01-01 | 2004-01-01 |
