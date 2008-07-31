@@ -14,7 +14,7 @@
 | [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%E2%80%A6%20%28Schatzungsverordnung%2C%20SchV%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung, SchV | 2001-01-01 | 2008-06-03 |
 | [628](628%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1977-01-01 | 1977-01-01 |
 | [629](629%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1991-01-01 | 1991-01-01 |
-| [720](720%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 2004-04-01 | 2007-01-01 |
+| [720](720%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 2004-04-01 | 2008-08-01 ([LU 2008-63](https://srl.lu.ch/api/de/change_documents/file_dictionaries/707/pdf_file)) |
 | [721](721%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2004-04-01 | 2007-01-01 |
 | [722](722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md) | Konkordat betreffend den Fischfang im Hallwyler-See |  | 1904-05-29 | 1904-05-29 |
 | [723](723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
