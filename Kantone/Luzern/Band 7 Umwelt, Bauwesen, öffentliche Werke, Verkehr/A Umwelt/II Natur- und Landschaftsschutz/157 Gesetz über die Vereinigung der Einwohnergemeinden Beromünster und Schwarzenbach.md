@@ -3,142 +3,87 @@ canton: "LU"
 nr: "157"
 title: "Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach"
 link: "https://www.lexfind.ch/fe/de/tol/10755"
-version_date: "2004-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-# Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach
+# Nr. 157 Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach 
 
-\*
+## vom 16. Juni 2003* (Stand 1. August 2008)
 
-## vom 16. Juni 2003
+Der Grosse Rat des Kantons Luzern,
 
-## Der Grosse Rat des Kantons Luzern,
+nach Einsicht in die Botschaft des Regierungsrates vom 11. Februar 2003[^vom_16_juni_2003_stand_1_august_2008-1],[^vom_16_juni_2003_stand_1_august_2008-2]
 
-## gestützt auf § 94 Absatz 1 der Staatsverfassung ,
+beschliesst:
 
-1 bis
-
-## nach Einsicht in die Botschaft des Regierungsrates vom 11. Februar 2003 ,
-
-2
-
-## beschliesst:
+[^vom_16_juni_2003_stand_1_august_2008-1]: GR 2003 452
+[^vom_16_juni_2003_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeine Bestimmungen
 
 ### § 1 Vereinigung <a id="art-1"></a>
 
-## Die Einwohnergemeinden Beromünster und Schwarzenbach haben mit Vertrag vom 9. Dezember 2002
+<sup>1</sup> Die Einwohnergemeinden Beromünster und Schwarzenbach haben mit Vertrag vom 9. Dezember 2002 vereinbart, sich per 1. September 2004 zu vereinigen. Die Einwohnergemeinde Schwarzenbach schliesst sich als Ortsteil der Einwohnergemeinde Beromünster an.
 
-<sup>1</sup>
+<sup>2</sup> Durch ihre Vereinigung mit der Einwohnergemeinde Beromünster wird die Einwohnergemeinde Schwarzenbach aufgelöst.
 
-## vereinbart, sich per 1. September 2004 zu vereinigen. Die Einwohnergemeinde Schwarzenbach schliesst sich als Ortsteil der Einwohnergemeinde Beromünster an.
+### § 2 <a id="art-2"></a>
 
-## Durch ihre Vereinigung mit der Einwohnergemeinde Beromünster wird die Einwohnergemeinde
+Gesamtrechtsnachfolge Die Einwohnergemeinde Beromünster übernimmt durch Gesamtrechtsnachfolge alle Aufgaben und Befugnisse der mit ihr vereinigten Einwohnergemeinde Schwarzenbach sowie ohne Liquidation deren gesamtes Vermögen mit Aktiven und Passiven. 2
 
-<sup>2</sup>
+### § 3 <a id="art-3"></a>
 
-## Schwarzenbach aufgelöst.
-
-### § 2 Gesamtrechtsnachfolge <a id="art-2"></a>
-
-## Die Einwohnergemeinde Beromünster übernimmt durch Gesamtrechtsnachfolge alle Aufgaben und Befugnisse der mit ihr vereinigten Einwohnergemeinde Schwarzenbach sowie ohne Liquidation deren gesamtes Vermögen mit Aktiven und Passiven.
-
-### § 3 Gemeindebürgerrecht <a id="art-3"></a>
-
-## Das Gemeindebürgerrecht von Schwarzenbach wird durch das Gemeindebürgerrecht von Beromünster ersetzt.
+Gemeindebürgerrecht Das Gemeindebürgerrecht von Schwarzenbach wird durch das Gemeindebürgerrecht von Beromünster ersetzt.
 
 ### § 4 Verzicht auf Abgaben <a id="art-4"></a>
 
-## Für zwingend notwendige und unaufschiebbare Amtshandlungen und Vorkehrungen, die durch die
+<sup>1</sup> Für zwingend notwendige und unaufschiebbare Amtshandlungen und Vorkehrungen, die durch die Vereinigung der beiden Einwohnergemeinden veranlasst werden, werden weder Gebühren noch sonstige Abgaben erhoben, noch Auslagen geltend gemacht.
 
-<sup>1</sup>
-
-## Vereinigung der beiden Einwohnergemeinden veranlasst werden, werden weder Gebühren noch sonstige Abgaben erhoben, noch Auslagen geltend gemacht.
-
-## Die Erhebung von Abgaben des eidgenössischen Rechts bleibt vorbehalten.
-
-<sup>2</sup>
+<sup>2</sup> Die Erhebung von Abgaben des eidgenössischen Rechts bleibt vorbehalten.
 
 ## II. Übergangsbestimmungen
 
 ### § 5 Bestellung der Organe für die Amtsdauer 2004–2008 <a id="art-5"></a>
 
-## Die Stimmberechtigten der Einwohnergemeinden Beromünster und Schwarzenbach wählen die von ihnen zu bestellenden Organe der vereinigten Einwohnergemeinde für die Amtsdauer 2004–2008 gemeinsam.
+<sup>1</sup> Die Stimmberechtigten der Einwohnergemeinden Beromünster und Schwarzenbach wählen die von ihnen zu bestellenden Organe der vereinigten Einwohnergemeinde für die Amtsdauer 2004–2008 gemeinsam.
 
-## Für die Wahlen im Urnenverfahren bilden die Gemeinden einen gemeinsamen Wahlkreis.
+<sup>2</sup> Für die Wahlen im Urnenverfahren bilden die Gemeinden einen gemeinsamen Wahlkreis.
 
-<sup>2</sup>
+<sup>3</sup> Für die Wahlen im Versammlungsverfahren führen die Einwohnergemeinden Beromünster und Schwarzenbach eine gemeinsame Gemeindeversammlung durch. Die Stimmberechtigten bestimmen den Vorsitz der Gemeindeversammlung.
 
-## Für die Wahlen im Versammlungsverfahren führen die Einwohnergemeinden Beromünster und
+### § 6 <a id="art-6"></a>
 
-<sup>3</sup>
+Amtsdauerverlängerung der Schulpflegen Die Amtsdauer 2000–2004 der Schulpflegen der Einwohnergemeinden Beromünster und Schwarzenbach wird bis 31. August 2004 verlängert.
 
-## Schwarzenbach eine gemeinsame Gemeindeversammlung durch. Die Stimmberechtigten bestimmen den Vorsitz der Gemeindeversammlung.
+### § 7 <a id="art-7"></a>
 
-### § 6 Amtsdauerverlängerung der Schulpflegen <a id="art-6"></a>
-
-## Die Amtsdauer 2000–2004 der Schulpflegen der Einwohnergemeinden Beromünster und Schwarzenbach wird bis 31. August 2004 verlängert.
-
-### § 7 Reglemente der Einwohnergemeinde Schwarzenbach <a id="art-7"></a>
-
-## Folgende Reglemente der Einwohnergemeinde Schwarzenbach bleiben nach der Vereinigung für den Ortsteil Schwarzenbach bis zu einer Neuregelung in Kraft:
-
-## a. Bau- und Zonenreglement samt Zonenplan vom 27. April 2000, ausgenommen Artikel 36,
-
-## b. Friedhof- und Bestattungsreglement vom 1. Dezember 1981,
-
-## c. Wasserreglement vom 11. März 1996.
+Reglemente der Einwohnergemeinde Schwarzenbach Folgende Reglemente der Einwohnergemeinde Schwarzenbach bleiben nach der Vereinigung für den Ortsteil Schwarzenbach bis zu einer Neuregelung in Kraft: a. Bau- und Zonenreglement samt Zonenplan vom 27. April 2000, ausgenommen Artikel 36, b. Friedhof- und Bestattungsreglement vom 1. Dezember 1981, c. Wasserreglement vom 11. März 1996. 3
 
 ## III. Schlussbestimmungen
 
-### § 8 Aufhebung eines Erlasses <a id="art-8"></a>
+### § 8 <a id="art-8"></a>
 
-## Der Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Beromünster und Schwarzenbach zu einem Friedensrichterkreis vom 9. Mai 2000 wird aufgehoben.
+Aufhebung eines Erlasses Der Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Beromünster und wird aufgehoben. Schwarzenbach zu einem Friedensrichterkreis vom 9. Mai 2000[^art_8-1]
 
-3
+[^art_8-1]: G 2000 202 (SRL Nr. 271)
 
-### § 9 Änderung von Erlassen <a id="art-9"></a>
+### § 9 <a id="art-9"></a>
 
-## Folgende Erlasse werden gemäss Anhang geändert:
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_9-1]  geändert: a. Gemeindegesetz vom 9. Oktober 1962 [^art_9-2] , b. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 [^art_9-3] .
 
-4
+[^art_9-1]: Die Erlassänderungen, die der Grosse Rat am 16. Juni 2003 zusammen mit dem Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach beschlossen hat, bilden gemäss § 9 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 30. August 2003 in der Gesetzessammlung veröffentlicht wurde (G 2003 270). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
+[^art_9-2]: SRL Nr. 150
+[^art_9-3]: SRL Nr. 260
 
-## a. Gemeindegesetz vom 9. Oktober 1962 ,
+### § 10 <a id="art-10"></a>
 
-5
+Inkrafttreten Die §§ 5 und 6 treten am 1. Januar 2004 und die übrigen Bestimmungen am 1. September 2004 in Kraft. Das Gesetz unterliegt dem fakultativen Referendum[^art_10-1] .
 
-## b. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 .
+Luzern, 16. Juni 2003
 
-6
+Im Namen des Grossen Rates Der Präsident: Räto Camenisch Der Staatsschreiber: Viktor Baumeler
 
-### § 10 Inkrafttreten <a id="art-10"></a>
-
-## Die §§ 5 und 6 treten am 1. Januar 2004 und die übrigen Bestimmungen am 1. September 2004 in Kraft. Das Gesetz unterliegt dem fakultativen Referendum .
-
-## Luzern, 16. Juni 2003
-
-## Im Namen des Grossen Rates
-
-## Der Präsident: Räto Camenisch
-
-## Der Staatsschreiber: Viktor Baumeler
-
-\* K 2003 1628 und G 2003 267
-
-SRL Nr. 1
-
-2 Erscheint in den Verhandlungen des Grossen Rates 2003.
-
-3 G 2000 202 (SRL Nr. 271)
-
-4 Die Erlassänderungen, die der Grosse Rat am 16. Juni 2003 zusammen mit dem Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach beschlossen hat, bilden gemäss § 9 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 30. August 2003 in der Gesetzessammlung veröffentlicht wurde (G 2003 270). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-
-5 SRL Nr. 150
-
-6 SRL Nr. 260
-
-7 Die Referendumsfrist lief am 20. August 2003 unbenützt ab (K 2003 2109).
+[^art_10-1]: Die Referendumsfrist lief am 20. August 2003 unbenützt ab (K 2003 2109).
