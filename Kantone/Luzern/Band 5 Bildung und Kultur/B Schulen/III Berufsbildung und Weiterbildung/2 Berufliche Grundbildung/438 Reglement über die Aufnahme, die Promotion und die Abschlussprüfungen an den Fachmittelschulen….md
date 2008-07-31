@@ -3,254 +3,225 @@ canton: "LU"
 nr: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/438"
-version_date: "2008-01-20"
+version_date: "2008-08-01"
 type: "Reglement"
 adopted: "2004-12-14"
 in_force_since: "2006-08-01"
 source_format: "pdf"
 ---
 
-# Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
+## Nr. 438 Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern 
 
-## vom 14. Dezember 2004*
+## vom 14. Dezember 2004 * (Stand 1. August 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 1 , 1a 
+gestützt auf die §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_14_dezember_2004_stand_1_august_2008-1],[^vom_14_dezember_2004_stand_1_august_2008-2] auf Antrag des Bildungs- und Kulturdepartementes,
 
-## auf Antrag des Bildungs- und Kulturdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_14_dezember_2004_stand_1_august_2008-1]: SRL Nr. 430
+[^vom_14_dezember_2004_stand_1_august_2008-2]: Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
 
 ## I. Allgemeine Bestimmungen
 
 ### § 1 <a id="art-1"></a>
 
-Grundsätze
+2
 
-## 1 Fachmittelschulen sind Vollzeitschulen der Sekundarstufe II, die
+a. mit dem Fachmittelschulausweis den Zugang zu den entsprechenden höheren Fachschulen, b. mit dem Fachmaturitätszeugnis oder dem Berufsmaturitätszeugnis unter Vorbehalt der entsprechenden Aufnahmebedingungen den Zugang zu den entsprechenden Fachhochschulen.
 
-## a. eine vertiefte Allgemeinbildung vermitteln und berufsfeldbezogene Fächer anbieten,
+### § 2[^art_2-1] <a id="art-2"></a>
 
-## b. die Persönlichkeitsentwicklung durch die Stärkung der Sozial- und der Selbstkompetenz fördern und
+Fachmittelschulangebot Der Kanton Luzern führt Fachmittelschulen in Baldegg, Luzern und Sursee.
 
-## c. auf Studiengänge im nichtuniversitären Tertiärbereich vorbereiten.
-
-## 2 Im Kanton Luzern werden Studiengänge für die Berufsfelder Gesundheit und Soziales, Pädagogik und Musik angeboten. Sie werden mit dem Fachmittelschulausweis sowie zusätzlich mit der Fachmaturität (Studiengänge Pädagogik und Musik) oder der Berufsmaturität (Studiengang Gesundheit und Soziales) abgeschlossen. 2 
-
-## 3 Der Abschluss an einer Fachmittelschule öffnet
-
-## a. mit dem Fachmittelschulausweis den Zugang zu den entsprechenden höheren Fachschulen,
-
-## b. mit dem Fachmaturitätszeugnis oder dem Berufsmaturitätszeugnis unter Vorbehalt der entsprechenden Aufnahmebedingungen den Zugang zu den entsprechenden Fachhochschulen.
-
-§ 2 3             Fachmittelschulangebot
-
-## Der Kanton Luzern führt Fachmittelschulen in Baldegg, Luzern und Sursee.
+[^art_2-1]: Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
 
 ### § 3 <a id="art-3"></a>
 
 Rechtsverweis
 
-## 1 Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des Reglementes über
+<sup>1</sup> Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren[^art_3-1] (EDK- Reglement). Wo es die Abschlüsse erfordern, kommt das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997[^art_3-2]  zur Anwendung.
 
-## die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren 4 (EDK-Reglement). Wo es die Abschlüsse erfordern, kommt das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 5 zur Anwendung.
+<sup>2</sup> … [^art_3-3]
 
-## Absatz 2 6
+[^art_3-1]: vgl. www.edk.ch, Sammlung der Rechtsgrundlagen, 4.3.1.2
+[^art_3-2]: SRL Nr. 444
+[^art_3-3]: Aufgehoben durch Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
 
 ## II. Schulorganisatorische Bestimmungen
 
-### § 4 <a id="art-4"></a>
+### 3
 
-Ausbildungsdauer
+#### § 4 <a id="art-4"></a>
 
-## 1 Die Ausbildung an Fachmittelschulen schliesst in der Regel an die 3. Klasse der Sekundarschule an und dauert bis zum Erwerb des Fachmittelschulausweises drei Jahre.
+### Wochenstundentafel und Lehrpläne
 
-## 2 In den Studiengängen Pädagogik und Musik erwerben die Lernenden in einem vierten Ausbildungsjahr die notwendigen Qualifikationen zum Bestehen der Fachmaturität, welche zum Eintritt in eine pädagogische Hochschule oder eine Fachhochschule für Musik vorbereiten. 7 
+#### § 5 <a id="art-5"></a>
 
-## 3 Im Studiengang Gesundheit und Soziales wird während eines vierten Ausbildungsjahres die praktische Ausbildung für den Erwerb des eidgenössischen Fähigkeitszeugnisses als Voraussetzung für die Zulassung zur Berufsmaturität absolviert. 7 
+Der Regierungsrat erlässt die Wochenstundentafel und die Lehrpläne, welche sich nach dem EDK-Reglement richten.
 
-### § 5 <a id="art-5"></a>
+### Allgemeinbildende und berufsfeldbezogene Fächer, Instrumentalunterricht und Freifächer
 
-Wochenstundentafel und Lehrpläne
+#### § 6 <a id="art-6"></a>
 
-## Der Regierungsrat erlässt die Wochenstundentafel und die Lehrpläne, welche sich nach dem EDK- Reglement richten.
+<sup>1</sup> Allgemeinbildende Fächer sind Deutsch, Französisch, Italienisch, Englisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Wirtschaft und Recht, Informatik, Religionskunde und Ethik, Sport sowie weitere im Rahmen der Wochenstundentafel genehmigte Fächer.
 
-### § 6 <a id="art-6"></a>
+<sup>2</sup> Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan in dem gewählten Profil.
 
-Allgemeinbildende und berufsfeldbezogene Fächer, Instrumentalunterricht und Freifächer
+<sup>3</sup> Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet werden, in einem Ensemble der Schule mitzuwirken.[^art_6-1]
 
-## 1 Allgemeinbildende Fächer sind Deutsch, Französisch, Italienisch, Englisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Wirtschaft und Recht, Informatik, Religionskunde und Ethik, Sport sowie weitere im Rahmen der Wochenstundentafel genehmigte Fächer.
+<sup>4</sup> Lernende, die in den Semesterzeugnissen einen Durchschnitt von mindestens 4,5 erreichen, können von der Schulleitung zu den an der Schule angebotenen Freifächern zugelassen werden. Die Schulleitung kann Ausnahmen bewilligen.
 
-## 2 Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan in dem gewählten Profil.
+[^art_6-1]: Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
 
-## 3 Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet werden, in einem Ensemble der Schule mitzuwirken. 8 
+### Klassenbestände
 
-## 4 Lernende, die in den Semesterzeugnissen einen Durchschnitt von mindestens 4,5 erreichen, können von der Schulleitung zu den an der Schule angebotenen Freifächern zugelassen werden. Die Schulleitung kann Ausnahmen bewilligen. 
+### kann Ausnahmen bewilligen.
 
-### § 7 <a id="art-7"></a>
+#### § 7 <a id="art-7"></a>
 
-Klassenbestände
+<sup>1</sup> Die Klassenbestände betragen mindestens 14 und höchstens 24 Lernende.
 
-## 1 Die Klassenbestände betragen mindestens 14 und höchstens 24 Lernende.
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung[^art_7-1]
 
-## 2 Die Dienststelle Berufs- und Weiterbildung 8a kann Ausnahmen bewilligen.
+[^art_7-1]: Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde in den §§ 7, 16a, 29 und 32 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt. 
 
-### § 8 <a id="art-8"></a>
+### Leistungsbewertung
 
-Leistungsbewertung
+### 3 = ungenügend 2 = schwach 1 = sehr schwach
 
-## Leistungsbewertungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken:
+#### § 8 <a id="art-8"></a>
 
-## 6 = sehr gut 3 = ungenügend 5 = gut 2 = schwach 4 = genügend 1 = sehr schwach
+Leistungsbewertungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken: 6  =  sehr gut 5  =  gut 4  =  genügend
 
-### § 9 <a id="art-9"></a>
+#### § 9 <a id="art-9"></a>
 
-Verhaltensbeurteilungen
-
-## Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden ganzen Noten beurteilt:
-
-## I = gut II = mangelhaft III = ungenügend
+4
 
 ## III. Organe
 
-### § 10 <a id="art-10"></a>
+### . 13
+
+#### § 10[^art_10-1] <a id="art-10"></a>
 
 Berufs- und Fachmaturitätskommission
 
-## Die Berufs- und Fachmaturitätskommission hat neben der Vorbereitung, der Durchführung und der Überwachung der Aufnahme und der Abschlussprüfungen an Fachmittelschulen unter anderem folgende Aufgaben: Sie
+<sup>1</sup> Die Berufs- und Fachmaturitätskommission erfüllt die Aufgaben gemäss § 2 des Reglementes über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006
 
-## a. wählt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten,
+<sup>2</sup> Sie hat namentlich folgende Aufgaben: Sie a. ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Abschlussprüfungen an Fachmittelschulen, b. wählt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten und c. erlässt Weisungen über das Verfassen der selbständigen Abschlussarbeit und der Fachmaturitätsarbeit.
 
-## b. erlässt Weisungen über das Verfassen der selbständigen Abschlussarbeit und der Fachmaturitätsarbeit.
+[^art_10-1]: Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 324).
 
-### § 11 <a id="art-11"></a>
+#### § 10a[^art_10a-1] <a id="art-10a"></a>
+
+Koordinationsgruppe Aufnahmeprüfungen Die Dienststelle Berufs- und Weiterbildung setzt für die Vorbereitung, Durchführung und Überwachung der Aufnahmeprüfungen an die Fachmittelschulen sowie für weitere ihr übertragene Aufgaben eine Koordinationsgruppe von fünf bis sieben Mitgliedern ein.
+
+[^art_10a-1]: Eingefügt durch Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 324).
+
+#### § 11 <a id="art-11"></a>
 
 Schulleitung
 
-## 1 Die Schulleitung ist zuständig für die pädagogische, personelle, organisatorische und administrative Führung der Fachmittelschule sowie für die Schulentwicklung vor Ort. Sie kann Befugnisse und Aufgaben delegieren.
+<sup>1</sup> Die Schulleitung ist zuständig für die pädagogische, personelle, organisatorische und administrative Führung der Fachmittelschule sowie für die Schulentwicklung vor Ort. Sie kann Befugnisse und Aufgaben delegieren.
 
-## 2 Die Schulleitung
+<sup>2</sup> Die Schulleitung a. ...[^art_11-1] b. entscheidet über die Aufnahme der Lernenden, c. entscheidet über die Zulassung der Lernenden zu den Abschlussprüfungen und über die Dispensationsgesuche in einzelnen Fächern, d. entscheidet über alle übrigen Fragen des Angebots, der Organisation und des Betriebs, soweit dieses Reglement keine anderen Zuständigkeiten vorsieht.
 
-## a. ist für die Durchführung des Aufnahmeverfahrens verantwortlich,
+[^art_11-1]: Aufgehoben durch Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 324).
 
-## b. entscheidet über die Aufnahme der Lernenden,
+### 5
 
-## c. entscheidet über die Zulassung der Lernenden zu den Abschlussprüfungen und über die Dispensationsgesuche in einzelnen Fächern, 
+#### § 12 <a id="art-12"></a>
 
-## d. entscheidet über alle übrigen Fragen des Angebots, der Organisation und des Betriebs, soweit dieses Reglement keine anderen Zuständigkeiten vorsieht.
+<sup>3</sup> In der Regel nimmt die Schulleitung mit beratender Stimme an den Sitzungen der Klassenkonferenz teil.
 
-### § 12 <a id="art-12"></a>
-
-Klassenkonferenz
-
-## 1 Die Klassenkonferenz besteht aus allen Fachlehrpersonen einer Klasse und wird von der Klassenlehrperson geleitet.
-
-## 2 Sie entscheidet über die Promotion der Lernenden.
-
-## 3 In der Regel nimmt die Schulleitung mit beratender Stimme an den Sitzungen der Klassenkonferenz teil.
-
-### § 13 <a id="art-13"></a>
+#### § 13 <a id="art-13"></a>
 
 Fachlehrpersonen
 
-## 1 Die Fachlehrpersonen nehmen als Examinierende die Aufnahme- und die Abschlussprüfungen ab.
+<sup>1</sup> Die Fachlehrpersonen nehmen als Examinierende die Aufnahme- und die Abschlussprüfungen ab.
 
-## 2 Sie beantragen den Expertinnen und Experten die Noten der Abschlussprüfungen.
+<sup>2</sup> Sie beantragen den Expertinnen und Experten die Noten der Abschlussprüfungen.
 
-### § 14 <a id="art-14"></a>
+#### § 14 <a id="art-14"></a>
 
 Expertinnen und Experten
 
-## 1 Die Expertinnen und Experten begutachten an den Abschlussprüfungen die schriftlichen Arbeiten und überwachen den ordnungsgemässen Verlauf der mündlichen und der praktischen Prüfungen.
+<sup>1</sup> Die Expertinnen und Experten begutachten an den Abschlussprüfungen die schriftlichen Arbeiten und überwachen den ordnungsgemässen Verlauf der mündlichen und der praktischen Prüfungen.
 
-## 2 Sie können sich an den mündlichen und den praktischen Prüfungen beteiligen.
+<sup>2</sup> Sie können sich an den mündlichen und den praktischen Prüfungen beteiligen.
 
-## 3 Sie setzen auf Antrag der Fachlehrpersonen die Prüfungsnoten fest.
+<sup>3</sup> Sie setzen auf Antrag der Fachlehrpersonen die Prüfungsnoten fest.
 
-### § 15 <a id="art-15"></a>
+#### § 15[^art_15-1] <a id="art-15"></a>
 
-Abschlussprüfungskonferenz
+Notenkonferenz
 
-## 1 Die Abschlussprüfungskonferenz besteht aus mindestens einer Vertreterin oder einem Vertreter der Berufs- und Fachmaturitätskommission sowie der Schulleitung und allen Lehrpersonen, die Abschlussnoten erteilen. Die Schulleitung hat den Vorsitz. 9 
+<sup>1</sup> Die Notenkonferenz setzt sich aus mindestens einer von der Berufs- und Fachmaturitätskommission beauftragten Fachperson, der Schulleitung und den Fachlehrpersonen zusammen. Die Schulleitung hat den Vorsitz.
 
-## 2 Die Abschlussprüfungskonferenz entscheidet unter Würdigung der Gesamtleistungen über das Bestehen der Abschlüsse mit Fachmittelschulausweis und Fachmaturitäts- beziehungsweise Berufsmaturitätszeugnis.
+<sup>2</sup> Die Notenkonferenz entscheidet unter Würdigung der Gesamtleistungen über das Bestehen der Abschlüsse mit Fachmittelschulausweis und legt die Fachnoten der Fachmaturität beziehungsweise der Berufsmaturität fest.
+
+[^art_15-1]: Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 324).
 
 ## IV. Aufnahme und Promotion
 
-### § 16 <a id="art-16"></a>
+### 18
 
-Aufnahme
+#### § 16 <a id="art-16"></a>
 
-## 1 Voraussetzungen für die Aufnahme in eine Fachmittelschule sind
+6
 
-## a. ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium,
+<sup>3</sup> Die Aufnahme in den Studiengang Musik ist provisorisch. Die definitive Aufnahme hängt vom Bestehen einer Eignungsabklärung ab, welche in der Regel im zweiten Semester des ersten Schuljahres durchgeführt wird. Bei Nichtbestehen dieser Eignungsabklärung ist ein Wechsel in einen anderen Studiengang möglich. Die Eignungsabklärung kann nicht wiederholt werden.[^art_16-1]
 
-## b. ein bestandenes Aufnahmeverfahren an eine Berufmaturitätsschule oder
+<sup>4</sup> Die Schulleitung entscheidet über die Aufnahme.
 
-## c. das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch und Englisch sowie Mathematik.
+[^art_16-1]: Gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129), wurde ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4. 
 
-## 2 Die Aufnahme in die Ausbildung mit Ziel Berufsmaturität Gesundheit und Soziales hängt zudem davon ab, ob genügend praktische Ausbildungsplätze vorhanden sind.
+### Beschränkte Platzzahl
 
-## 3 Die Aufnahme in den Studiengang Musik ist provisorisch. Die definitive Aufnahme hängt vom Bestehen einer Eignungsabklärung ab, welche in der Regel im zweiten Semester des ersten Schuljahres durchgeführt wird. Bei Nichtbestehen dieser Eignungsabklärung ist ein Wechsel in einen anderen Studiengang möglich. Die Eignungsabklärung kann nicht wiederholt werden. 10 
+#### § 16a [^art_16a-1] <a id="art-16a"></a>
 
-## 4 Die Schulleitung entscheidet über die Aufnahme. 10
+<sup>1</sup> Bei beschränkter Platzzahl sind für die Aufnahme folgende Kriterien massgebend: a. Wohnort im Kanton Luzern oder in einem Vereinbarungskanton, b. Rangierung in der Aufnahmeprüfung.
 
-§ 16a 11       Beschränkte Platzzahl
+<sup>2</sup> Bei beschränkter Platzzahl an einer Schule kann die Dienststelle Berufs- und Weiterbildung Lernende einer anderen Schule im Kanton Luzern mit entsprechendem Fachmittelschulangebot zuteilen.
 
-## 1 Bei beschränkter Platzzahl sind für die Aufnahme folgende Kriterien massgebend:
+[^art_16a-1]: Eingefügt durch Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
 
-## a. Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
+### Ausserordentliche Aufnahme
 
-## b. Rangierung in der Aufnahmeprüfung.
+#### § 16b[^art_16b-1] <a id="art-16b"></a>
 
-## 2 Bei beschränkter Platzzahl an einer Schule kann die Dienststelle Berufs- und Weiterbildung Lernende einer anderen Schule im Kanton Luzern mit entsprechendem Fachmittelschulangebot zuteilen.
+Die Aufnahme von Lernenden aus anderen Mittelschulen und ausserkantonalen Fachmittelschulen ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung, eine Eignungsabklärung durch den Schulpsychologischen Dienst oder beides anordnen. Die Aufnahme erfolgt probeweise für ein Semester.
 
-§ 16b 12       Ausserordentliche Aufnahme
+[^art_16b-1]: Eingefügt durch Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
 
-## Die Aufnahme von Lernenden aus anderen Mittelschulen und ausserkantonalen Fachmittelschulen ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung, eine Eignungsabklärung durch den Schulpsychologischen Dienst oder beides anordnen. Die Aufnahme erfolgt probeweise für ein Semester.
+### 7
 
-### § 17 <a id="art-17"></a>
+#### § 17 <a id="art-17"></a>
 
-Zeugnis und Promotion
+#### § 18 <a id="art-18"></a>
 
-## 1 Am Ende jedes Semesters entscheidet die Klassenkonferenz gestützt auf die Fachnoten über die Promotion der Lernenden in das nächste Semester.
+Definitive Promotion Lernende werden definitiv promoviert, wenn ihr Zeugnis a. einen Durchschnitt von mindestens 4,0, b. höchstens drei ungenügende Noten und c. nicht mehr als zwei Mangelpunkte aufweist.
 
-## 2 Die Fachnoten der Semesterzeugnisse ergeben sich aus schriftlichen und mündlichen Arbeiten, die sich über das ganze Semester angemessen verteilen. Fachnoten werden in ganzen und in den dazwischenliegenden halben Noten ausgedrückt.
-
-## 3 Pro Semester und Fach sind in der Regel mindestens drei Arbeiten durchzuführen. Davon sind mindestens zwei schriftliche oder praktische Arbeiten zu benoten. Bei Fächern mit einer oder zwei Wochenstunden genügen zwei Bewertungen.
-
-## 4 Der Notendurchschnitt errechnet sich aus allen in der betreffenden Klasse gemäss Lehrplan unterrichteten Fächern und wird auf eine Dezimalstelle gerundet.
-
-### § 18 <a id="art-18"></a>
-
-Definitive Promotion
-
-## Lernende werden definitiv promoviert, wenn ihr Zeugnis
-
-## a. einen Durchschnitt von mindestens 4,0,
-
-## b. höchstens drei ungenügende Noten und
-
-## c. nicht mehr als zwei Mangelpunkte aufweist.
-
-### § 19 <a id="art-19"></a>
+#### § 19 <a id="art-19"></a>
 
 Provisorische Promotion
 
-## 1 Wer die Voraussetzungen für die definitive Promotion nicht erfüllt, wird provisorisch promoviert.
+<sup>1</sup> Wer die Voraussetzungen für die definitive Promotion nicht erfüllt, wird provisorisch promoviert.
 
-## 2 Wer provisorisch promoviert wird, muss im folgenden Semester die Bedingungen für die definitive Promotion erfüllen. Andernfalls müssen die beiden vorausgegangenen Semester wiederholt werden, wobei das erste Semester nach der Rückversetzung als Probezeit gilt. § 20 bleibt vorbehalten. 12a 
+<sup>2</sup> Wer provisorisch promoviert wird, muss im folgenden Semester die Bedingungen für die definitive Promotion erfüllen. Andernfalls müssen die beiden vorausgegangenen Semester wiederholt werden, wobei das erste Semester nach der Rückversetzung als Probezeit gilt. § 20 bleibt vorbehalten.[^art_19-1]
 
-## 3 Aus wichtigen Gründen kann die Klassenkonferenz das Provisorium um längstens ein Semester verlängern.
+<sup>3</sup> Aus wichtigen Gründen kann die Klassenkonferenz das Provisorium um längstens ein Semester verlängern.
 
-### § 20 <a id="art-20"></a>
+[^art_19-1]: Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
+
+#### § 20 <a id="art-20"></a>
 
 Wiederholung
 
-## 1 Lernende dürfen nur einmal ein Schuljahr wiederholen.
+<sup>1</sup> Lernende dürfen nur einmal ein Schuljahr wiederholen.
 
-## 2 Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich.
+<sup>2</sup> Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich.
 
 ## V. Abschlussprüfungen
 
@@ -258,288 +229,139 @@ Wiederholung
 
 ### § 21 <a id="art-21"></a>
 
-Zulassung
-
-## Zu den Abschlussprüfungen werden Lernende zugelassen, die im dritten Studienjahr eine Fachmittelschule besuchen.
+Zulassung Zu den Abschlussprüfungen werden Lernende zugelassen, die im dritten Studienjahr eine Fachmittelschule besuchen.
 
 ### § 22 <a id="art-22"></a>
 
-Abschlussprüfungen
+8
 
-## 1 Die schulischen Abschlussprüfungen finden nach drei Jahren statt. Sie sind auch Teil der Fach- und der Berufsmaturität.
-
-## 2 Höchstens drei Prüfungsfächer können vorher, frühestens Ende des vierten Semesters abgeschlossen werden. Die Berufs- und Fachmaturitätskommission legt die vorgängig abzuschliessenden Prüfungsfächer
-
-## fest.
-
-## 3 In den Prüfungen wird im Wesentlichen der Unterrichtsstoff der beiden letzten Jahre geprüft.
+<sup>3</sup> In den Prüfungen wird im Wesentlichen der Unterrichtsstoff der beiden letzten Jahre geprüft.
 
 ### § 23 <a id="art-23"></a>
 
 Abschlussnoten
 
-## 1 Die Abschlussnoten der einzelnen Prüfungsfächer ergeben sich aus dem Durchschnitt der Erfahrungsnote und der Prüfungsnote im entsprechenden Fach. Sie werden auf eine Dezimalstelle gerundet.
+<sup>1</sup> Die Abschlussnoten der einzelnen Prüfungsfächer ergeben sich aus dem Durchschnitt der Erfahrungsnote und der Prüfungsnote im entsprechenden Fach. Sie werden auf eine Dezimalstelle gerundet.
 
-## 2 Die Prüfungsnote ergibt sich bei den Prüfungsfächern, die schriftlich sowie mündlich oder praktisch geprüft werden, aus dem Durchschnitt der beiden Noten. Sie wird auf eine Dezimalstelle gerundet.
+<sup>2</sup> Die Prüfungsnote ergibt sich bei den Prüfungsfächern, die schriftlich sowie mündlich oder praktisch geprüft werden, aus dem Durchschnitt der beiden Noten. Sie wird auf eine Dezimalstelle gerundet.
 
-## 3 Die Erfahrungsnote ergibt sich aus dem Durchschnitt der beiden Semesternoten des letzten Jahres. Sie wird auf eine Dezimalstelle gerundet.
+<sup>3</sup> Die Erfahrungsnote ergibt sich aus dem Durchschnitt der beiden Semesternoten des letzten Jahres. Sie wird auf eine Dezimalstelle gerundet.
 
-## 4 In den prüfungsfreien Fächern ist die Erfahrungsnote zugleich die Abschlussnote.
+<sup>4</sup> In den prüfungsfreien Fächern ist die Erfahrungsnote zugleich die Abschlussnote.
 
 ### § 24 <a id="art-24"></a>
 
 Wiederholung der Abschlussprüfung
 
-## 1 Wer die Abschlussprüfung nicht besteht, kann sich frühestens nach einem Jahr erneut dazu anmelden.
+<sup>1</sup> Wer die Abschlussprüfung nicht besteht, kann sich frühestens nach einem Jahr erneut dazu anmelden.
 
-## 2 Eine zweite Wiederholung ist ausgeschlossen.
+<sup>2</sup> Eine zweite Wiederholung ist ausgeschlossen.
 
-### § 25 <a id="art-25"></a>
+### 23
 
-Unredlichkeiten 12b
+### 24
 
-## 1 Bei Verstoss gegen Prüfungsvorschriften und bei betrügerischen Handlungen an der Diplomprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Berufs- und Fachmaturitätskommission als nicht bestanden erklärt. 12b 
+#### § 25 <a id="art-25"></a>
 
-## 2 Die Berufs- und Fachmaturitätskommission entscheidet auf Antrag der Schulleitung, ob die Prüfung wiederholt werden kann.
+Unredlichkeiten[^art_25-1]
 
-## 3 Über jeden Vorfall ist ein Protokoll zuhanden der Berufs- und Fachmaturitätskommission aufzunehmen.
+<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der selbständigen Arbeit, der Fachmaturitätsarbeit oder der Abschlussprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der Berufs- und Fachmaturitätskommission als nicht bestanden erklärt werden.
+
+<sup>2</sup> Die Berufs- und Fachmaturitätskommission entscheidet auf Antrag der Notenkonferenz, ob die Prüfung wiederholt werden kann.
+
+<sup>3</sup> Über jeden Vorfall ist ein Protokoll zuhanden der Berufs- und Fachmaturitätskommission aufzunehmen.
+
+[^art_25-1]: Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
 
 ## 2. Fachmittelschulausweis
 
 ### § 26 <a id="art-26"></a>
 
-Abschluss mit Fachmittelschulausweis
+9
 
-## 1 Der Abschluss mit Fachmittelschulausweis umfasst neun Noten, nämlich in
+a. Deutsch, b. Französisch oder Italienisch, c. Englisch, d. Mathematik, e. den drei Lernbereichen Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie und Wirtschaft) sowie Musische Aktivitäten und Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem Gestalten/Technischem Gestalten und Sport),<sup>25</sup> f. einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss den Unterabsätzen a bis e (z.B. Pädagogische Psychologie, Religionskunde, Ethik, Philosophie, berufsfeldbezogene Sozialwissenschaften oder berufsfeldbezogene Naturwissenschaften), g. einer selbständigen Arbeit.
 
-## a. Deutsch,
-
-## b. Französisch oder Italienisch,
-
-## c. Englisch,
-
-## d. Mathematik,
-
-## e. den drei Lernbereichen Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie und Wirtschaft) sowie Musische Aktivitäten und Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem Gestalten/Technischem Gestalten und Sport), 13 
-
-## f. einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss den Unterabsätzen a bis e (z.B. Pädagogische Psychologie, Religionskunde, Ethik, Philosophie, berufsfeldbezogene Sozialwissenschaften oder berufsfeldbezogene Naturwissenschaften),
-
-## g. einer selbständigen Arbeit.
-
-## 2 Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
-
-## a. der Durchschnitt aus allen Fachnoten mindestens 4,0 erreicht,
-
-## b. höchstens drei Fachnoten ungenügend sind und
-
-## c. die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 Punkte beträgt.
+<sup>2</sup> Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig a. der Durchschnitt aus allen Fachnoten mindestens 4,0 erreicht, b. höchstens drei Fachnoten ungenügend sind und c. die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 Punkte beträgt.
 
 ### § 27 <a id="art-27"></a>
 
 Selbständige Arbeit
 
-## 1 Mit der selbständigen Arbeit sollen die Lernenden nachweisen, dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus dem Bereich der Allgemeinbildung oder des Berufsfeldes selbständig zu lösen und zu präsentieren.
+<sup>1</sup> Mit der selbständigen Arbeit sollen die Lernenden nachweisen, dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus dem Bereich der Allgemeinbildung oder des Berufsfeldes selbständig zu lösen und zu präsentieren.
 
-## 2 Die selbständige Arbeit muss innert einer bestimmten Frist verfasst und präsentiert werden. Die Lernenden werden dabei von einer oder mehreren Lehrpersonen begleitet.
+<sup>2</sup> Die selbständige Arbeit muss innert einer bestimmten Frist verfasst und präsentiert werden. Die Lernenden werden dabei von einer oder mehreren Lehrpersonen begleitet.
 
 ### § 28 <a id="art-28"></a>
 
 Abschlussprüfung
 
-## 1 Geprüft werden sechs Fächer, nämlich
+<sup>1</sup> Geprüft werden sechs Fächer, nämlich a. Deutsch, b. eine Fremdsprache, c. Mathematik und d. drei Fächer aus je einem der Lernbereiche – Sprachen, – Naturwissenschaften, – Sozialwissenschaften und – Musik, Bildnerisches Gestalten/Technisches Gestalten, Sport<sup>26</sup> .
 
-## a. Deutsch,
+<sup>25</sup> <sup>Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).</sup>
 
-## b. eine Fremdsprache,
+<sup>26</sup> <sup>Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).</sup> 10
 
-## c. Mathematik und
+<sup>2</sup> Von den Fächern gemäss Unterabsatz d sind eines oder zwei Fächer berufsfeldbezogen.
 
-## d. drei Fächer aus je einem der Lernbereiche
-
-## – Sprachen,
-
-## – Naturwissenschaften,
-
-## – Sozialwissenschaften und
-
-## – Musik, Bildnerisches Gestalten/Technisches Gestalten, Sport 14 .
-
-## 2 Von den Fächern gemäss Unterabsatz d sind eines oder zwei Fächer berufsfeldbezogen.
-
-## 3 Die Prüfung wird in Deutsch und der gewählten Fremdsprache schriftlich und mündlich, in Mathematik schriftlich, in den übrigen Fächern schriftlich oder mündlich oder praktisch durchgeführt.
+<sup>3</sup> Die Prüfung wird in Deutsch und der gewählten Fremdsprache schriftlich und mündlich, in Mathematik schriftlich, in den übrigen Fächern schriftlich oder mündlich oder praktisch durchgeführt.
 
 ### § 29 <a id="art-29"></a>
 
 Fachmittelschulausweis
 
-## 1 Der Fachmittelschulausweis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der Schulleitung mitunterzeichnet.
+<sup>1</sup> Der Fachmittelschulausweis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der Schulleitung mitunterzeichnet.
 
-## 2 Der Fachmittelschulausweis enthält
-
-## a. die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»,
-
-## b. die persönlichen Angaben der Absolventin oder des Absolventen,
-
-## c. die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
-
-## d. das Thema und die Bewertung der selbständigen Arbeit.
+<sup>2</sup> Der Fachmittelschulausweis enthält a. die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis», b. die persönlichen Angaben der Absolventin oder des Absolventen, c. die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern, d. das Thema und die Bewertung der selbständigen Arbeit.
 
 ## 3. Fachmaturität
 
-### § 30 <a id="art-30"></a>
+### 11
 
-Abschluss mit Fachmaturität
+#### § 30 <a id="art-30"></a>
 
-## 1 Das Fachmaturitätszeugnis umfasst
-
-## a. den Fachmittelschulausweis in Allgemeinbildung mit gewähltem Berufsfeld,
-
-## b. den Ausweis von Praktika im gewählten Berufsfeld von mindestens 12 und höchstens 40 Wochen Dauer oder von praktischen individuellen Leistungen von mindestens 120 Lektionen Dauer oder einer ergänzenden Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen und 
-
-## c. den Nachweis einer Fachmaturitätsarbeit im gewählten Berufsfeld in Form eines Praktikumsberichtes mit Evaluation oder in Form einer Arbeit aus dem Bereich der praktischen Leistungen, die schriftlich oder praktisch abzulegen und schriftlich oder mündlich zu verteidigen ist.
-
-## 2 An Stelle von ausgewiesenen Praktika beziehungsweise praktischen Leistungen zählt für das Berufsfeld Pädagogik eine ergänzte Allgemeinbildung.
-
-## 3 Die praktischen Leistungen und die Fachmaturitätsarbeit werden von der Fachmittelschule in Zusammenarbeit mit den Betreuerinnen und Betreuern des Praktikums oder der individuellen Leistungen bewertet.
-
-## 4 Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und die praktischen Leistungen sowie die Fachmaturitätsarbeit mindestens mit genügend bewertet wurden.
-
-### § 31 <a id="art-31"></a>
+#### § 31 <a id="art-31"></a>
 
 Fachmaturitätsarbeit
 
-## 1 Die Lernenden verfassen und präsentieren eine Fachmaturitätsarbeit. Diese kann in Form eines Praktikumsberichtes mit Evaluation oder in Form einer Arbeit aus dem Bereich der praktischen Leistungen vorgelegt werden. Sie ist schriftlich oder praktisch abzulegen und mündlich zu verteidigen.
+<sup>1</sup> Die Lernenden verfassen und präsentieren eine Fachmaturitätsarbeit. Diese kann in Form eines Praktikumsberichtes mit Evaluation oder in Form einer Arbeit aus dem Bereich der praktischen Leistungen vorgelegt werden. Sie ist schriftlich oder praktisch abzulegen und mündlich zu verteidigen.
 
-## 2 Sie wird von der betreuenden Lehrperson und von einer weiteren, von der Schulleitung bestimmten Fachlehrperson beurteilt und bewertet.
+<sup>2</sup> Sie wird von der betreuenden Lehrperson und von einer weiteren, von der Schulleitung bestimmten Fachlehrperson beurteilt und bewertet.
 
-## 3 Ist die Fachmaturitätsarbeit ungenügend, kann innerhalb eines Jahres eine neue Arbeit vorgelegt werden. Eine weitere Wiederholung ist ausgeschlossen. 
+<sup>3</sup> Ist die Fachmaturitätsarbeit ungenügend, kann innerhalb eines Jahres eine neue Arbeit vorgelegt werden. Eine weitere Wiederholung ist ausgeschlossen.
 
-### § 32 <a id="art-32"></a>
+#### § 32 <a id="art-32"></a>
 
 Fachmaturitätszeugnis
 
-## 1 Das Fachmaturitätszeugnis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der Schulleitung mitunterzeichnet.
+<sup>1</sup> Das Fachmaturitätszeugnis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der Schulleitung mitunterzeichnet.
 
-## 2 Das Fachmaturitätszeugnis enthält
-
-## a. die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»,
-
-## b. die persönlichen Angaben der Absolventin oder des Absolventen,
-
-## c. die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
-
-## d. das Thema und die Bewertung der selbständigen Arbeit,
-
-## e. die Beurteilung der praktischen Leistungen beziehungsweise der zusätzlichen Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen,
-
-## f. das Thema und die Bewertung der Fachmaturitätsarbeit.
+<sup>2</sup> Das Fachmaturitätszeugnis enthält a. die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis», b. die persönlichen Angaben der Absolventin oder des Absolventen, c. die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern, d. das Thema und die Bewertung der selbständigen Arbeit, e. die Beurteilung der praktischen Leistungen beziehungsweise der zusätzlichen Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen, f. das Thema und die Bewertung der Fachmaturitätsarbeit.
 
 ## 4. Berufsmaturität
 
 ### § 33 <a id="art-33"></a>
 
-Abschluss mit Berufsmaturität
-
-## 1 Lernende mit Berufsfeld Gesundheit und Soziales können an der Fachmittelschule schulbegleitend die Berufsmaturität erwerben.
-
-## 2 Voraussetzungen für das Erlangen der Berufsmaturität Gesundheit und Soziales sind der Fachmittelschulausweis mit Berufsfeld Gesundheit und Soziales, der dem allgemein bildenden Teil der Berufsmaturität entspricht, sowie ein eidgenössisches Fähigkeitszeugnis im Gesundheits- oder Sozialbereich.
-
-## 3 In der Ausbildungszeit ist die praktische Ausbildung mit eingeschlossen.
-
-## 4 Der Abschluss mit Berufsmatura richtet sich nach dem Reglement über die Berufsmaturität im Kanton Luzern 15 .
+12
 
 ## VI. Schlussbestimmungen
 
-### § 34 <a id="art-34"></a>
+### .
 
-Kosten
+#### § 34 <a id="art-34"></a>
 
-## Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern 16 .
+Kosten Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^art_34-1]
 
-### § 35 <a id="art-35"></a>
+[^art_34-1]: SRL Nr. 544
+
+#### § 35 <a id="art-35"></a>
 
 Rechtsmittel
 
-## 1 Gegen Verfügungen und Entscheide nach diesem Reglement kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung 17 schriftlich und begründet Beschwerde geführt werden. 18 
+<sup>1</sup> Gegen Verfügungen und Entscheide nach diesem Reglement kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung[^art_35-1] schriftlich und begründet Beschwerde geführt werden.[^art_35-2]
 
-## 2 Die Beschwerdefrist beträgt 20 Tage.
+<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
-### § 36 <a id="art-36"></a>
+[^art_35-1]: SRL Nr. 430
+[^art_35-2]: Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
 
-Inkraftsetzung
-
-## Das Reglement tritt rückwirkend auf den 1. August 2004 in Kraft. Es ist zu veröffentlichen.
-
-## Luzern, 14. Dezember 2004
-
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Kurt Meyer
-
-## Der Staatsschreiber: Viktor Baumeler
-
-\* G 2004 612
-
-1 SRL Nr. 430
-
-1a Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
-
-2 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
-
-3 Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
-
-4 vgl. www.edk.ch, Sammlung der Rechtsgrundlagen, 4.3.1.2
-
-5 SRL Nr. 444
-
-6 Aufgehoben durch Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
-
-7 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
-
-8 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
-
-8a Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde in den §§ 7, 16a, 29 und 32 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
-
-9 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
-
-10 Gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129), wurde ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4.
-
-11 Eingefügt durch Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
-
-12 Eingefügt durch Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
-
-12a Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
-
-12b Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
-
-13 Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
-
-14 Fassung gemäss Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
-
-15 SRL Nr. 444
-
-16 SRL Nr. 544
-
-## 17 SRL Nr. 430
-
-18 Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221). Tabelle der Änderungen des Reglements über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 (G 2004 612)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 7. 6. 05 | — | G 2005 129 | §§ 1–4, 6, 15, 16 | geändert |
-
-### § 16a <a id="art-16a"></a>
-
-eingefügt
-
-| 2. | Änderung | 13. 6. 06 | — | G 2006 141 | Ingress, §§ 3, 26, 28 | geändert |
-|---|---|---|---|---|---|---|
-
-### § 16b <a id="art-16b"></a>
-
-eingefügt
-
-| 3. | Änderung | 3. 7. 07 | — | G 2007 221 | Ingress, §§ 2, 19, 25, 35 | geändert |
-|---|---|---|---|---|---|---|
+#### § 36 <a id="art-36"></a>
