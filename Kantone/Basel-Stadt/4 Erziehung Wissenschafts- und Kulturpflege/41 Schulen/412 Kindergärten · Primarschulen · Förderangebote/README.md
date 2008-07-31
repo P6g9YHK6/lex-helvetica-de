@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [412.500](412.500%20Verordnung%20%C3%BCber%20die%20Lernbeurteilung%20und%20die%20Klassenwiederholung%20an%20der%20Primarschule.md) | Verordnung über die Lernbeurteilung und die Klassenwiederholung an der Primarschule |  | 2004-08-09 | 2004-08-09 |
 | [412.700](412.700%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20das%20TSM%20Schulzentrum%20f%C3%BCr%20Kinder%E2%80%A6.md) | Vertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das TSM Schulzentrum für Kinder und Jugendliche mit Behinderungen in Münchenstein |  | 2003-01-01 | 2003-01-01 |
 | [412.701](412.701%20Zusatzvertrag%20zum%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20das%20TSM%E2%80%A6.md) | Zusatzvertrag zum Vertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft vom 11./12. März 2002 über das TSM Schulzentrum für Kinder und Jugendliche mit Behinderungen in Münchenstein über die Abgeltung der Leistungen des TSM Schulzentrums |  | 2005-01-01 | 2005-01-01 |
+| [412.750](412.750%20Verordnung%20%C3%BCber%20die%20Schulung%20und%20F%C3%B6rderung%20von%20Sch%C3%BClerinnen%E2%80%A6%20%28Sonderp%C3%A4dagogikverordnung%2C%20SPV%29.md) | Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf | Sonderpädagogikverordnung, SPV | 2008-08-01 | 2008-08-01 |
