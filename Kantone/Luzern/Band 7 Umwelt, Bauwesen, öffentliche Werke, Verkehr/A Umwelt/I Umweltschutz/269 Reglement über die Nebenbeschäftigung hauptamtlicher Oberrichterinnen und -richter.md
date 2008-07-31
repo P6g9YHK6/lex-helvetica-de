@@ -3,61 +3,50 @@ canton: "LU"
 nr: "269"
 title: "Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und -richter"
 link: "https://www.lexfind.ch/fe/de/tol/10438"
-version_date: "1997-01-01"
+version_date: "2008-08-01"
 type: "Reglement"
 in_force_since: "1997-01-01"
 source_format: "pdf"
 ---
 
-# Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und -richter
+| SRL-Nummer | 269 Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und |
+|---|---|
+| Titel | richter |
+| Abkürzung |  |
+| Datum | 11. November 1996 |
+| Inkrafttreten | 1. Januar 1997 |
+| Fundstelle | G 1996 329 |
+| Änderungen |  |
+| Rechtstext | HTML PDF (87KB) |
 
-\*
+# SRL Nr. 269
 
-## vom 11 . November 1 996
+## Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und -richter 
+
+## vom 11. November 1996*
 
 Das Obergericht des Kantons Luzern,
 
-## Absatz 5 des Gesetzes über die Gerichtsorganisation vom 28. Januar 1913 ,
-
-gestützt auf § 2 <sup>bis</sup>
+gestützt auf § 2<sup>bis</sup> Absatz 5 des Gesetzes über die Gerichtsorganisation vom 28. Januar 1913[^vom_11_november_1996-1],
 
 beschliesst:
 
-### 1
+[^vom_11_november_1996-1]: SRL Nr. 260
 
-### 2
+### § 1 Bewilligungspflicht <a id="art-1"></a>
 
-#### § 1 Bewilligungspflicht <a id="art-1"></a>
+<sup>1</sup> Die Übernahme oder eine wesentliche Veränderung einer Nebenerwerbstätigkeit durch eine hauptamtliche Oberrichterin oder einen hauptamtlichen Oberrichter bedarf der Bewilligung des Gesamtgerichts.
 
-## Die Übernahme oder eine wesentliche Veränderung einer Nebenerwerbstätigkeit durch eine hauptamtliche
+<sup>2</sup> Die Bewilligung kann im Rahmen der nachfolgenden Bestimmungen erteilt werden, wenn die Tätigkeit die gesetzlichen Unvereinbarkeitsbestimmungen (§ 2<sup>bis</sup> des Gesetzes über die Gerichtsorganisation[^art_1-1] und §§ 3–5 des Behördengesetzes[^art_1-2] nicht verletzt.
 
-<sup>1</sup>
-
-## Oberrichterin oder einen hauptamtlichen Oberrichter bedarf der Bewilligung des Gesamtgerichts.
-
-## Die Bewilligung kann im Rahmen der nachfolgenden Bestimmungen erteilt werden, wenn die Tätigkeit die
-
-<sup>2</sup>
-
-## gesetzlichen Unvereinbarkeitsbestimmungen (§ 2 des Gesetzes über die Gerichtsorganisation und §§ 3–5
-
-bis
-
-## des Behördengesetzes3 ) nicht verletzt.
+[^art_1-1]: SRL Nr. 260
+[^art_1-2]: SRL Nr. 50
 
 ### § 2 Unabhängigkeit und Vertrauenswürdigkeit <a id="art-2"></a>
 
-Die Unabhängigkeit und die Vertrauenswürdigkeit gelten neben den gesetzlichen Ausschlussgründen auch bei folgenden entgeltlichen Tätigkeiten in der Regel als beeinträchtigt:
+Die Unabhängigkeit und die Vertrauenswürdigkeit gelten neben den gesetzlichen Ausschlussgründen auch bei folgenden entgeltlichen Tätigkeiten in der Regel als beeinträchtigt: a. Mitgliedschaft im Verwaltungsrat einer Erwerbsgesellschaft, b. Mitarbeit in Organisationen und Verbänden, die in Bereichen tätig sind, die regelmässig Gegenstand gerichtlicher Beurteilung bilden, c. Mitarbeit bei Vorinstanzen des Gerichts, 2 Nr. 269
 
-a.    Mitgliedschaft im Verwaltungsrat einer Erwerbsgesellschaft,
-
-b.   Mitarbeit in Organisationen und Verbänden, die in Bereichen tätig sind, die regelmässig Gegenstand gerichtlicher Beurteilung bilden,
-
-c.    Mitarbeit bei Vorinstanzen des Gerichts,
-
-d.   Erstellung von Rechtsgutachten in Bereichen, welche zum Aufgabenbereich des Obergerichts gehören,
-
-e.    Rechtsberatungen und ähnliche Tätigkeiten.
+d. Erstellung von Rechtsgutachten in Bereichen, welche zum Aufgabenbereich des Obergerichts gehören, e. Rechtsberatungen und ähnliche Tätigkeiten.
 
 ### § 3 Umfang der Tätigkeit <a id="art-3"></a>
 
@@ -69,37 +58,21 @@ Die Nebenerwerbstätigkeit muss in der Regel ausserhalb des Gerichts ausgeübt u
 
 ### § 5 Verfahren <a id="art-5"></a>
 
-## Das Gesuch ist bei der Verwaltungskommission einzureichen. Es hat alle notwendigen Angaben zu
+<sup>1</sup> Das Gesuch ist bei der Verwaltungskommission einzureichen. Es hat alle notwendigen Angaben zu enthalten über Art und Gegenstand der Nebenbeschäftigung sowie über den Zeitaufwand, der voraussichtlich damit verbunden sein wird.
 
-<sup>1</sup>
+<sup>2</sup> Die Verwaltungskommission leitet das Gesuch mit einem Antrag zum Entscheid an das Gesamtgericht weiter.
 
-## enthalten über Art und Gegenstand der Nebenbeschäftigung sowie über den Zeitaufwand, der voraussichtlich damit verbunden sein wird.
-
-## Die Verwaltungskommission leitet das Gesuch mit einem Antrag zum Entscheid an das Gesamtgericht
-
-<sup>2</sup>
-
-## weiter.
-
-## Vor einer Wahl kann ein Gesuch um verbindliche Vorprüfung eingereicht werden.
-
-<sup>3</sup>
+3Vor einer Wahl kann ein Gesuch um verbindliche Vorprüfung eingereicht werden.
 
 ### § 6 Kontrolle <a id="art-6"></a>
 
-## Die Entscheide sind der Geschäftsprüfungskommission des Grossen Rates zuzustellen.
+<sup>1</sup> Die Entscheide sind der Geschäftsprüfungskommission des Kantonsrates[^art_6-1] zuzustellen.
 
-<sup>1</sup>
+<sup>2</sup> Der Kanzleichef führt eine Kontrolle der erteilten Bewilligungen.
 
-## Der Kanzleichef führt eine Kontrolle der erteilten Bewilligungen.
+<sup>3</sup> Die Verwaltungskommission kann von Mitgliedern des Gerichts Auskunft über die zeitliche Beanspruchung der Nebenbeschäftigung verlangen.
 
-<sup>2</sup>
-
-## Die Verwaltungskommission kann von Mitgliedern des Gerichts Auskunft über die zeitliche
-
-<sup>3</sup>
-
-## Beanspruchung der Nebenbeschäftigung verlangen.
+[^art_6-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
 ### § 7 Inkrafttreten <a id="art-7"></a>
 
@@ -107,12 +80,4 @@ Das Reglement tritt am 1. Januar 1997 in Kraft. Es ist zu veröffentlichen.
 
 Luzern, 11. November 1996
 
-Im Namen des Obergerichts
-
-Der Präsident: Wey
-
-Der Kanzleichef: Meier * G 1996 329
-
-1–2 SRL Nr. 260
-
-3 SRL Nr. 50
+Im Namen des Obergerichts Der Präsident: Wey Der Kanzleichef: Meier
