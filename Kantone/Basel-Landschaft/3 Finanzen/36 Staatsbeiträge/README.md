@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -25,7 +25,6 @@
 | [366.13](366.13%20Verordnung%20%C3%BCber%20den%20Kulturrat%20und%20die%20Fachkommissionen%20im%20Bereich%20der%20zeitgen%C3%B6ssischen%20Kultur%E2%80%A6.md) | Verordnung über den Kulturrat und die Fachkommissionen im Bereich der zeitgenössischen Kultur- und Kunstförderung |  | 1990-04-01 | 2007-07-01 |
 | [366.14](366.14%20Verordnung%20%C3%BCber%20die%20Benutzung%20des%20K%C3%BCnstlerateliers%20des%20Kantons%20Basel-Landschaft%20in%20der%20Cit%C3%A9%E2%80%A6.md) | Verordnung über die Benutzung des Künstlerateliers des Kantons Basel-Landschaft in der Cité Internationale des Arts in Paris |  | 1987-07-01 | 1987-07-01 |
 | [366.15](366.15%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%20%C3%BCber%20die%20Abgeltung%E2%80%A6%20%28Kulturvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Abgeltung kultureller Zentrumsleistungen | Kulturvertrag | 1997-01-01 | 1997-01-01 |
-| [366.16](366.16%20Vereinbarung%20%C3%BCber%20den%20gemeinsamen%20Fachausschuss%20Literatur%20in%20der%20Region%20Basel.md) | Vereinbarung über den gemeinsamen Fachausschuss Literatur in der Region Basel |  | 1998-03-24 | 1998-03-24 |
 | [367](367%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Gesetz über Beiträge an Schiessanlagen |  | 2003-08-01 | 2003-08-01 |
 | [367.11](367.11%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Verordnung über Beiträge an Schiessanlagen |  | 1983-01-01 | 1983-01-01 |
 | [369.11](369.11%20Verordnung%20%C3%BCber%20den%20Swisslos%20Sportfonds.md) | Verordnung über den Swisslos Sportfonds |  | 2004-04-01 | 2004-04-01 |
