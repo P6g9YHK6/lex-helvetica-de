@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [2](2%20Kantonales%20B%C3%BCrgerrechtsgesetz%20%28KB%C3%BCG%29.md) | Kantonales Bürgerrechtsgesetz | KBüG | 2005-01-01 | 2008-01-01 |
+| [2](2%20Kantonales%20B%C3%BCrgerrechtsgesetz%20%28KB%C3%BCG%29.md) | Kantonales Bürgerrechtsgesetz | KBüG | 2005-01-01 | 2008-08-01 |
 | [3](3%20Kantonale%20B%C3%BCrgerrechtsverordnung%20%28KB%C3%BCV%29.md) | Kantonale Bürgerrechtsverordnung | KBüV | 2003-07-01 | 2008-01-01 |

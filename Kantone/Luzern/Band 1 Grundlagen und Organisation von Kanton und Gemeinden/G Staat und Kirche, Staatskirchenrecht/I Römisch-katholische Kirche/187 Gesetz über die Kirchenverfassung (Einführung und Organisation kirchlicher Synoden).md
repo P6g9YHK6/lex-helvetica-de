@@ -3,7 +3,7 @@ canton: "LU"
 nr: "187"
 title: "Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden)"
 link: "https://srl.lu.ch/app/de/texts_of_law/187"
-version_date: "2005-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1964-12-21"
 in_force_since: "2005-01-01"
@@ -16,15 +16,13 @@ source_format: "pdf"
 
 ## Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf § 92 der Staatsverfassung 1 ,
-
-## auf den Vorschlag des Regierungsrates 2 und den Bericht einer Kommission,
+## auf den Vorschlag des Regierungsrates 1 und den Bericht einer Kommission, 2
 
 ## beschliesst:
 
 ## I. Gemeinsame Bestimmungen
 
-§ 1 3        Landeskirche 4
+§ 1 3            Landeskirche 4
 
 ### 1 Die stimmberechtigten Angehörigen einer Konfession können eine kantonale Kirchenverfassung (Synodalverfassung) beschliessen, die der Genehmigung durch den Grossen Rat bedarf.
 
@@ -32,7 +30,7 @@ source_format: "pdf"
 
 ### 3 Die Landeskirche ist eine Körperschaft des kantonalen öffentlichen Rechts.
 
-### 4 Die auf der Kirchenverfassung beruhende Organisation tritt an die Stelle der durch Staatsverfassung und Gesetz vorgesehenen Organisation.
+### 4 Die auf der Kirchenverfassung beruhende Organisation tritt an die Stelle der durch Kantonsverfassung 4a und Gesetz vorgesehenen Organisation.
 
 ### 5 Soweit das Recht der Landeskirche keine Regelungen zur Organisation, zur Zusammenarbeit und zum Finanzhaushalt enthält, gelten die Bestimmungen des Gemeindegesetzes 5 sinngemäss. 6 
 
@@ -94,7 +92,9 @@ Synode
 
 ### 8. Festsetzung der Beiträge der Kirchgemeinden an die Landeskirche gleichzeitig mit dem Voranschlag; 9
 
-### 9. Beschlussfassung über frei bestimmbare Ausgaben für einen bestimmten Zweck, welche eine angemessene, durch die Kirchenverfassung zu bestimmende Höhe übersteigen; 9 
+### 9. Beschlussfassung über frei bestimmbare Ausgaben für einen bestimmten Zweck, welche eine
+
+## angemessene, durch die Kirchenverfassung zu bestimmende Höhe übersteigen; 9
 
 ### 10. Abnahme der Rechnungen der Landeskirche; 9
 
@@ -134,11 +134,11 @@ Weitere Befugnisse der Synode und des Synodalrates
 
 Wahlen und Abstimmungen
 
-### 1 Für die Wahlen und Abstimmungen, die Wählbarkeit und die Amtsdauer gelten sinngemäss die Vorschriften der Staatsverfassung und der Gesetze, sofern die Kirchenverfassung hierüber keine besonderen Bestimmungen enthält.
+### 1 Für die Wahlen und Abstimmungen, die Wählbarkeit und die Amtsdauer gelten sinngemäss die Vorschriften der Kantonsverfassung und der Gesetze, sofern die Kirchenverfassung hierüber keine besonderen Bestimmungen enthält.
 
 ### 2 Die Kirchenverfassung kann für die Wahl der Behörden der Landeskirche und der Kirchgemeinden stille Wahlen vorsehen. 12 
 
-§ 8 13       Initiativrecht
+§ 8 13           Initiativrecht
 
 ### 1 Ein Zehntel der stimmberechtigten Konfessionsangehörigen kann jederzeit bei der Synode die Abänderung oder die Aufhebung der Kirchenverfassung oder den Erlass, die Abänderung oder die Aufhebung von Rechtssätzen nach § 4 Abs. 3 Ziff. 4 verlangen. Die Kirchenverfassung kann das Initiativrecht auf weitere Gegenstände ausdehnen.
 
@@ -154,7 +154,7 @@ Behörden und Beamte
 
 ### 3 Wo eine besondere Beschwerdeinstanz gemäss § 5 Abs. 4 besteht, kann die Kirchenverfassung an Stelle der in § 32 des Beamtengesetzes 14 vorgesehenen gerichtlichen Anfechtung bestimmen, dass gegen Disziplinarmassnahmen des Kirchenrates bzw. Kirchenvorstandes und des Synodalrates die Beschwerde an diese Instanz gegeben und dass deren Entscheid endgültig ist. 15 
 
-§ 9 <sup>bis</sup>16     Aufsicht über kirchliche Stiftungen
+§ 9 bis 16    Aufsicht über kirchliche Stiftungen
 
 ### 1 Die Aufsicht der Kirchgemeinden über kirchliche Stiftungen, die nach ihrer Zweckbestimmung durch ihre finanziellen Leistungen den Gemeindehaushalt entlasten oder belasten, ist durch die Kirchenverfassung sinngemäss nach den Bestimmungen des Gemeindegesetzes zu ordnen.
 
@@ -164,11 +164,11 @@ Behörden und Beamte
 
 ### 1. Römisch-katholische Kirchenverfassung
 
-§ 10 17     Innerkirchlicher Bereich
+§ 10 17         Innerkirchlicher Bereich
 
 ## Im innerkirchlichen Bereich ist die römisch-katholische Landeskirche dem Staate gegenüber selbständig.
 
-§ 11 18     Übertragung von Rechten und Pflichten
+§ 11 18         Übertragung von Rechten und Pflichten
 
 ## Der Regierungsrat kann Rechte und Pflichten, die ihm auf kirchlichem Gebiet zustehen, im Einverständnis mit den zuständigen kirchlichen Amtsträgern und der Synode den Kirchgemeinden oder der römischkatholischen Landeskirche ganz oder teilweise übertragen.
 
@@ -212,7 +212,7 @@ Schlussbestimmung
 
 ## Die Sekretäre: F. Birrer, G. Dennler
 
-Einführungs- und Übergangsbestimmungen des Gesetzes betreffend Abänderung des Gesetzes über die Kirchenverfassung vom 1. Juli 1969 (G XVII 516)
+## Einführungs- und Übergangsbestimmungen des Gesetzes betreffend Abänderung des Gesetzes über die Kirchenverfassung vom 1. Juli 1969 (G XVII 516)
 
 ### 1 Die Einwohnergemeinden stellen den Kirchgemeinden der Landeskirchen ihre allgemeinen Stimmregister sowie auf Grund ihrer Einwohnerkontrollen gegen angemessene Entschädigung die weitern Angaben zur Verfügung, welche die Kirchgemeinden für die Anlage ihrer besondern Stimmregister benötigen.
 
@@ -220,13 +220,15 @@ Einführungs- und Übergangsbestimmungen des Gesetzes betreffend Abänderung des
 
 \* G XVI 604
 
-1 SRL Nr. 1
+1 GR 1963 9
 
-2 GR 1963 9
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
 3 Fassung gemäss Änderung vom 1. Juli 1969, in Kraft seit dem 1. September 1969 (G XVII 516).
 
 4 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+
+4a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 7 die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt.
 
 5 SRL Nr. 150. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -264,8 +266,10 @@ Einführungs- und Übergangsbestimmungen des Gesetzes betreffend Abänderung des
 | Seite | Seite |
 | 1. | G betreffend | 1. 7. 69 | K 1969 958 | G XVII 516 | §§ 1, 3, 4, 5, 7, 8, | geändert |
 | Abänderung des | 9, 10, 11 |
+| G über die Kirchen- | § 9bis | eingefügt |
 
-§ 9<sup>bis</sup> G über die Kirchen- eingefügt verfassung (Einführung und Organisation kirchlicher Synoden)
+verfassung (Einführung und Organisation kirchlicher Synoden)
 
 | 2. | Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | §§ 1, 3, 4 | geändert |
 |---|---|---|---|---|---|---|
+| 3. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |

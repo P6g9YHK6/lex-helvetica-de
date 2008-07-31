@@ -3,7 +3,7 @@ canton: "LU"
 nr: "601"
 title: "Staatsbeitragsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/601"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1996-09-17"
 in_force_since: "1997-01-01"
@@ -54,9 +54,7 @@ Begriffe
 
 ### 2 Geldwerte Vorteile und Leistungen sind insbesondere nichtrückzahlbare Geldleistungen, Vorzugsbedingungen bei Darlehen und Beteiligungen, Bürgschaften sowie unentgeltliche oder verbilligte Dienst- oder Sachleistungen. 
 
-### 3 Abgeltungen sind Leistungen, die gewährt werden, um die finanziellen Lasten, die sich aus der Erfüllung
-
-## vorgeschriebener oder übertragener öffentlich-rechtlicher Aufgaben ergeben, zu mildern oder auszugleichen.
+### 3 Abgeltungen sind Leistungen, die gewährt werden, um die finanziellen Lasten, die sich aus der Erfüllung vorgeschriebener oder übertragener öffentlich-rechtlicher Aufgaben ergeben, zu mildern oder auszugleichen.
 
 ### 4 Finanzhilfen sind geldwerte Vorteile, die gewährt werden, um die freiwillige Erfüllung von Aufgaben im öffentlichen Interesse zu fördern oder zu erhalten.
 
@@ -104,9 +102,7 @@ Weitere Grundsätze
 
 ## a. Die Ziele sind im Erlass zu umschreiben.
 
-## b. Die Lenkung der Ausgaben für Staatsbeiträge ist durch Kreditvorbehalte und Höchstsätze in den
-
-## Beitragserlassen sicherzustellen.
+## b. Die Lenkung der Ausgaben für Staatsbeiträge ist durch Kreditvorbehalte und Höchstsätze in den Beitragserlassen sicherzustellen.
 
 ## c. Staatsbeitragsrecht für Finanzhilfen ist in der Regel zu befristen.
 
@@ -224,7 +220,9 @@ Mehrfache Ansprüche
 
 ### 1 Bestehen aufgrund verschiedener Vorschriften mehrere Ansprüche auf Staatsbeiträge an dieselben Aufwendungen, werden die anrechenbaren Aufwendungen in der Regel auf die verschiedenen Interessen aufgeteilt und anteilsmässig ausgerichtet.
 
-### 2 Ist eine Aufteilung der anrechenbaren Aufwendungen unmöglich oder unzweckmässig, wird ein durchschnittlicher Beitragssatz oder derjenige Beitragssatz angewendet, für den ein überwiegendes Interesse besteht. In besonderen Fällen können Beiträge Dritter oder Staatsbeiträge aufgrund anderer kantonaler Erlasse in Abzug gebracht werden.
+### 2 Ist eine Aufteilung der anrechenbaren Aufwendungen unmöglich oder unzweckmässig, wird ein durchschnittlicher Beitragssatz oder derjenige Beitragssatz angewendet, für den ein überwiegendes Interesse besteht. In besonderen Fällen können Beiträge Dritter oder Staatsbeiträge aufgrund anderer kantonaler
+
+## Erlasse in Abzug gebracht werden.
 
 ### 3 Sprechen mehrere Behörden Staatsbeiträge zu, koordiniert in der Regel jene Behörde das Vorgehen, die voraussichtlich den höchsten Staatsbeitrag zuspricht.
 
@@ -272,21 +270,23 @@ Staatsbeiträge an Bauvorhaben
 
 ### 1 Die Regierung sichert Investitionsbeiträge im Rahmen der vorhandenen Kredite zu. Sie kann die Zusicherung vom Nachweis der vollständigen Finanzierung abhängig machen.
 
-### 2 Die Investitionsbeiträge sind im Zeitpunkt der Zusicherung in der Investitionsrechnung als Ausgaben zu verbuchen. Zugesicherte Beiträge werden in einem Auszahlungskonto der Bilanz passiviert.
+### 2 Die Investitionsbeiträge sind im Zeitpunkt der Zusicherung in der Investitionsrechnung als Ausgaben zu
 
-### 3 Die Auszahlung erfolgt nach Genehmigung der Bauabrechnung ab diesem Auszahlungskonto. Für Teil- und Vorschusszahlungen gelten die Bestimmungen von § 19 Absätze 2 und 3.
+### verbuchen. Zugesicherte Beiträge werden in einem Auszahlungskonto der Bilanz passiviert.
 
-#### § 21 <a id="art-21"></a>
+#### 3 Die Auszahlung erfolgt nach Genehmigung der Bauabrechnung ab diesem Auszahlungskonto. Für Teil- und Vorschusszahlungen gelten die Bestimmungen von § 19 Absätze 2 und 3.
+
+##### § 21 <a id="art-21"></a>
 
 Beginn der Tätigkeiten
 
-### 1 Die Gesuchstellerin oder der Gesuchsteller darf erst mit dem Bau beginnen oder grössere Anschaffungen tätigen, wenn der Staatsbeitrag endgültig oder dem Grundsatz nach zugesichert ist oder wenn die zuständige Behörde dafür die Erlaubnis erteilt hat.
+#### 1 Die Gesuchstellerin oder der Gesuchsteller darf erst mit dem Bau beginnen oder grössere Anschaffungen tätigen, wenn der Staatsbeitrag endgültig oder dem Grundsatz nach zugesichert ist oder wenn die zuständige Behörde dafür die Erlaubnis erteilt hat.
 
-### 2 Die zuständige Behörde kann ausnahmsweise die Erlaubnis zu vorzeitigem Baubeginn oder vorzeitigen Anschaffungen erteilen, wenn es für die Gesuchstellerin oder den Gesuchsteller mit schwerwiegenden Nachteilen verbunden wäre, die Zusicherung des Staatsbeitrags abzuwarten. Die Erlaubnis gibt keinen Anspruch auf einen Staatsbeitrag.
+#### 2 Die zuständige Behörde kann ausnahmsweise die Erlaubnis zu vorzeitigem Baubeginn oder vorzeitigen Anschaffungen erteilen, wenn es für die Gesuchstellerin oder den Gesuchsteller mit schwerwiegenden Nachteilen verbunden wäre, die Zusicherung des Staatsbeitrags abzuwarten. Die Erlaubnis gibt keinen Anspruch auf einen Staatsbeitrag.
 
-### 3 Wer vor der Zusicherung oder Erlaubnis mit dem Bau beginnt oder Anschaffungen tätigt, verwirkt den Anspruch auf einen Staatsbeitrag.
+#### 3 Wer vor der Zusicherung oder Erlaubnis mit dem Bau beginnt oder Anschaffungen tätigt, verwirkt den Anspruch auf einen Staatsbeitrag.
 
-#### § 22 <a id="art-22"></a>
+##### § 22 <a id="art-22"></a>
 
 Projektänderungen
 
@@ -410,13 +410,13 @@ Erfolgskontrollen
 
 #### 2 Sie unterziehen die einzelnen Staatsbeitragsverhältnisse regelmässig einer Erfolgskontrolle.
 
-#### 3 Sie unterbreiten die Ergebnisse der Erfolgskontrollen mit ihren Anträgen dem Regierungsrat. Dieser trifft die notwendigen Massnahmen und erstattet dem Grossen Rat periodisch Bericht über das Ergebnis der Prüfung.
+#### 3 Sie unterbreiten die Ergebnisse der Erfolgskontrollen mit ihren Anträgen dem Regierungsrat. Dieser trifft die notwendigen Massnahmen und erstattet dem Kantonsrat 2 periodisch Bericht über das Ergebnis der Prüfung.
 
 ##### § 33 <a id="art-33"></a>
 
 Kürzung von Staatsbeiträgen
 
-#### 1 Damit sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben, kann der Grosse Rat in Gesetzen oder Dekreten festgelegte Beitragssätze mit Dekret bis zu 20 Prozent kürzen.
+#### 1 Damit sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben, kann der Kantonsrat in Gesetzen oder Dekreten festgelegte Beitragssätze mit Dekret bis zu 20 Prozent kürzen.
 
 #### 2 Den Kürzungen gehen in der Regel Erfolgskontrollen voraus.
 
@@ -426,7 +426,7 @@ Kürzung von Staatsbeiträgen
 
 #### 5 Das Dekret gilt für zwei Jahre. Es kann verlängert werden.
 
-#### 6 Der Regierungsrat kann die im Rahmen einer Programmvereinbarung zugesicherten Beiträge maximal im gleichen Umfang kürzen, wie der Bund seine Beiträge an den Kanton kürzt. 2 
+#### 6 Der Regierungsrat kann die im Rahmen einer Programmvereinbarung zugesicherten Beiträge maximal im gleichen Umfang kürzen, wie der Bund seine Beiträge an den Kanton kürzt. 3 
 
 ### V. Zuständigkeit, Rechtsschutz und Strafen
 
@@ -434,7 +434,7 @@ Kürzung von Staatsbeiträgen
 
 Zuständigkeit
 
-### Über Gesuche um Staatsbeiträge entscheidet der Regierungsrat, soweit nicht aufgrund von § 36 Absatz 4 des Finanzhaushaltgesetzes vom 13. September 1977 3 eine andere Zuständigkeit festgelegt ist.
+### Über Gesuche um Staatsbeiträge entscheidet der Regierungsrat, soweit nicht aufgrund von § 36 Absatz 4 des Finanzhaushaltgesetzes vom 13. September 1977 4 eine andere Zuständigkeit festgelegt ist.
 
 #### § 35 <a id="art-35"></a>
 
@@ -442,9 +442,9 @@ Rechtsschutz
 
 #### 1 Entscheide können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli
 
-#### 1972 4 angefochten werden.
+#### 1972 5 angefochten werden.
 
-#### 2 Für Streitigkeiten aus Verträgen ist die verwaltungsgerichtliche Klage nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 4 gegeben.
+#### 2 Für Streitigkeiten aus Verträgen ist die verwaltungsgerichtliche Klage nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 5 gegeben.
 
 ##### § 36 <a id="art-36"></a>
 
@@ -472,7 +472,7 @@ Strafbestimmung
 
 ### Folgende Erlasse werden geändert:
 
-### a. Finanzhaushaltgesetz vom 13. September 1977 5
+### a. Finanzhaushaltgesetz vom 13. September 1977 6
 
 ### § 14 Absatz 2f (neu) <a id="art-14"></a>
 
@@ -490,13 +490,13 @@ Strafbestimmung
 
 ### werden aufgehoben.
 
-### b. Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 6
+### b. Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 7
 
 ### § 35 Absatz 2 <a id="art-35"></a>
 
 #### 2 Das Nähere regelt das Staatsbeitragsgesetz vom 17. September 1996.
 
-### c. Sozialhilfegesetz vom 24. Oktober 1989 7
+### c. Sozialhilfegesetz vom 24. Oktober 1989 8
 
 ### § 68 Verjährung <a id="art-68"></a>
 
@@ -512,7 +512,7 @@ Strafbestimmung
 
 Inkrafttreten
 
-### Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendum 8 .
+### Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendum 9 .
 
 ### Luzern, 17. September 1996
 
@@ -526,19 +526,21 @@ Inkrafttreten
 
 1 GR 1996 466
 
-2 Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+2 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 32 und 33 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 
-3 SRL Nr. 600
+3 Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-4 SRL Nr. 40
+4 SRL Nr. 600
 
-5 SRL Nr. 600
+5 SRL Nr. 40
 
-6 SRL Nr. 709a
+6 SRL Nr. 600
 
-7 SRL Nr. 892
+7 SRL Nr. 709a
 
-8 Die Referendumsfrist lief am 20. November 1996 unbenützt ab (K 1996 3207). Tabelle der Änderungen des Staatsbeitragsgesetzes vom 17. September 1996 (G 1996 275)
+8 SRL Nr. 892
+
+9 Die Referendumsfrist lief am 20. November 1996 unbenützt ab (K 1996 3207). Tabelle der Änderungen des Staatsbeitragsgesetzes vom 17. September 1996 (G 1996 275)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|

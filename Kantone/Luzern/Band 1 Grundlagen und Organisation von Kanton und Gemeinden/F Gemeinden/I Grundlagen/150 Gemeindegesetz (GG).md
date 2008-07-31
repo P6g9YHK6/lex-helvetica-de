@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -17,9 +17,7 @@ source_format: "pdf"
 
 ## Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf die §§ 87–89 der Staatsverfassung vom 29. Januar 1875 1 ,
-
-## nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 2 ,
+## nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 1 , 2
 
 ## beschliesst:
 
@@ -35,7 +33,7 @@ Gegenstand
 
 Geltungsbereich
 
-### 1 Das Gesetz ist anwendbar auf die Einwohnergemeinden und die Bürgergemeinden des Kantons Luzern.
+### 1 Das Gesetz ist anwendbar auf die Einwohnergemeinden des Kantons Luzern. 2a
 
 ### 2 Für die römisch-katholischen und die evangelisch-reformierten Kirchgemeinden, die ihren Landeskirchen unterstellt sind, gilt das eigene landeskirchliche Recht. Soweit dieses keine Regelungen zur Organisation, zur Zusammenarbeit und zum Finanzhaushalt enthält, gelten die Bestimmungen dieses Gesetzes sinngemäss.
 
@@ -311,9 +309,7 @@ Aufgaben, Mitgliederzahl
 
 ## § 22 Wahl <a id="art-22"></a>
 
-### 1 Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes alle vier
-
-## Jahre und im gleichen Jahr wie den Gemeinderat. Die neu gewählte Schulpflege tritt ihr Amt am 1. August nach der Wahl an.
+### 1 Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre und im gleichen Jahr wie den Gemeinderat. Die neu gewählte Schulpflege tritt ihr Amt am 1. August nach der Wahl an.
 
 ### 2 Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen an.
 
@@ -425,11 +421,9 @@ Grundsätze
 
 ### 1 Jede Gemeinde ist verpflichtet, ein Archiv mit den archivwürdigen Unterlagen der Gemeinde zu führen.
 
-### 2 Die Archivierung soll mit der dauernden Aufbewahrung und der Aufbereitung von Unterlagen einen
+### 2 Die Archivierung soll mit der dauernden Aufbewahrung und der Aufbereitung von Unterlagen einen Beitrag leisten zur Rechtssicherheit, zu einer kontinuierlichen und rationellen Verwaltungsführung, zur Schaffung von Transparenz und Nachvollziehbarkeit staatlichen Handelns sowie zur Bereitstellung von Grundlagen für die Forschung.
 
-## Beitrag leisten zur Rechtssicherheit, zu einer kontinuierlichen und rationellen Verwaltungsführung, zur Schaffung von Transparenz und Nachvollziehbarkeit staatlichen Handelns sowie zur Bereitstellung von Grundlagen für die Forschung.
-
-### § 33 <a id="art-33"></a>
+#### § 33 <a id="art-33"></a>
 
 Sicherung und Benutzung des Archivguts
 
@@ -451,7 +445,7 @@ Unvereinbarkeiten
 
 ## d. im Gemeindeparlament mit einem Amt im Gemeinderat.
 
-### 2 Die Unvereinbarkeiten gemäss Staatsverfassung wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
+### 2 Die Unvereinbarkeiten gemäss Staatsverfassung 5a wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
 
 ### 3 Die Gemeinde kann in einem rechtsetzenden Erlass weitere Unvereinbarkeitsgründe vorsehen.
 
@@ -555,9 +549,7 @@ Anwendbarkeit des Stimmrechtsgesetzes
 
 Vorgehen in Gemeinden mit Gemeindeparlament
 
-## In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen
-
-## (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976 8 .
+## In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976 8 .
 
 ## IV. Übertragung von Aufgaben, Zusammenarbeit
 
@@ -593,9 +585,7 @@ Privatrechtliche Verträge
 
 ## a. Rechtssätze,
 
-## b. die Übertragung von hoheitlichen Befugnissen, insbesondere die Befugnisse zur Rechtsetzung oder zum
-
-## Erlass von Entscheiden im Sinn des Gesetzes über die Verwaltungsrechtspflege.
+## b. die Übertragung von hoheitlichen Befugnissen, insbesondere die Befugnisse zur Rechtsetzung oder zum Erlass von Entscheiden im Sinn des Gesetzes über die Verwaltungsrechtspflege.
 
 ### § 47 <a id="art-47"></a>
 
@@ -731,7 +721,9 @@ Haftung
 
 Begriff
 
-### 1 Zweckverbände sind Körperschaften des kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit. Mitglieder sind die beigetretenen Gemeinden und der Kanton.
+### 1 Zweckverbände sind Körperschaften des kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit.
+
+## Mitglieder sind die beigetretenen Gemeinden und der Kanton.
 
 ### 2 Soweit nicht ein Spezialgesetz abweichende Vorschriften enthält, gelten die Vorschriften über den Gemeindeverband auch für den Zweckverband. Auf die Beschlussfassung und die Vertretung des Kantons sind sinngemäss die für interkantonale Vereinbarungen geltenden Regeln anwendbar.
 
@@ -853,11 +845,9 @@ Grundsätze
 
 ### 4 Den Erfordernissen einer konjunktur- und wachstumsgerechten Finanzpolitik ist nach Möglichkeit Rechnung zu tragen.
 
-### 5 Gemeinden, welche die Grundsätze der WOV für die ganze Verwaltung oder Teile davon anwenden, beachten für jene Teile, die sie nach WOV führen, den Grundsatz der Wirksamkeit. Sie können vom
+### 5 Gemeinden, welche die Grundsätze der WOV für die ganze Verwaltung oder Teile davon anwenden, beachten für jene Teile, die sie nach WOV führen, den Grundsatz der Wirksamkeit. Sie können vom Bruttoprinzip und vom Grundsatz der Spezifikation abweichen.
 
-## Bruttoprinzip und vom Grundsatz der Spezifikation abweichen.
-
-### § 70 <a id="art-70"></a>
+#### § 70 <a id="art-70"></a>
 
 Verbände, Anstalten und Körperschaften
 
@@ -899,7 +889,9 @@ Finanz- und Verwaltungsvermögen
 
 Inhalt
 
-### 1 Der Finanz- und Aufgabenplan gibt Aufschluss über die voraussichtliche Aufgaben- und Finanzentwicklung der Gemeinde in den nächsten fünf Jahren. Er wird jährlich überarbeitet.
+### 1 Der Finanz- und Aufgabenplan gibt Aufschluss über die voraussichtliche Aufgaben- und
+
+## Finanzentwicklung der Gemeinde in den nächsten fünf Jahren. Er wird jährlich überarbeitet.
 
 ### 2 Die Angaben zum ersten Jahr der Planungsperiode entsprechen dem Voranschlag und dem Jahresprogramm.
 
@@ -1351,15 +1343,9 @@ Landeskirchen
 
 ### 2 Solange und soweit die Kirchgemeinden und die kirchlichen Stiftungen der Landeskirchen ihre gesetzlichen Grundlagen noch nicht angepasst und in Kraft gesetzt haben, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962.
 
-#### § 112 <a id="art-112"></a>
+## § 112 11a <a id="art-112"></a>
 
-Bürgergemeinden
-
-### 1 Für die Vereinigung der Bürger- mit der Einwohnergemeinde und deren Folgen gelten die Bestimmungen der §§ 24a und 24b des Gemeindegesetzes vom 9. Oktober 1962.
-
-### 2 Wo eine Bürgergemeinde ohne eigene Behördenorganisation besteht, verwaltet ein Gemeinderatsmitglied unter Aufsicht des Gemeinderates das Vermögen der Bürgergemeinde.
-
-#### § 113 <a id="art-113"></a>
+### § 113 <a id="art-113"></a>
 
 Statuten der Gemeinde- und der Zweckverbände
 
@@ -1393,9 +1379,7 @@ Aufhebung eines Erlasses
 
 ## d. Gemeindegesetz vom 9. Oktober 1962 17 ,
 
-## e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21.
-
-## Dezember 1964 18 ,
+## e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 18 ,
 
 ## f. Beurkundungsgesetz vom 18. September 1973 19 ,
 
@@ -1429,9 +1413,11 @@ Inkrafttreten
 
 \* K 2004 1205 und G 2004 381
 
-1 SRL Nr. 1
+1 GR 2004 403
 
-2 GR 2004 403
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+
+3a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
 3 SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -1440,6 +1426,8 @@ Inkrafttreten
 4 SRL Nr. 400a
 
 5 SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+5a § 17 der Staatsverfassung von 1875 (G VI 79 und Z I 41, SRL Nr. 1 alt) gilt übergangsrechtlich weiter (§ 84 Abs. 6 Kantonsverfassung vom 17. Juni 2007, SRL Nr. 1).
 
 6 SRL Nr. 585
 
@@ -1457,6 +1445,8 @@ Inkrafttreten
 
 11 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+11a Aufgehoben durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+
 12 G 2003 265 (SRL Nr. 156)
 
 13 Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang (Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
@@ -1471,13 +1461,13 @@ Inkrafttreten
 
 18 SRL Nr. 187
 
-19 SRL Nr. 255
-
-20 SRL Nr. 260
+19 SRL Nr. 255 20 SRL Nr. 260
 
 21 SRL Nr. 400a
 
-22 SRL Nr. 546 23 SRL Nr. 770
+22 SRL Nr. 546
+
+23 SRL Nr. 770
 
 24 SRL Nr. 775
 
@@ -1540,3 +1530,9 @@ Vereinigung der Einwohnergemeinden Hohenrain und Lieli
 
 | 7. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 17, 101 | geändert |
 |---|---|---|---|---|---|---|
+| 8. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+| 9. | Änderung | 28. 4. 08 | K 2008 1187 | G 2008 294 | § 112 | aufgehoben |
+
+#### § 2 <a id="art-2"></a>
+
+geändert

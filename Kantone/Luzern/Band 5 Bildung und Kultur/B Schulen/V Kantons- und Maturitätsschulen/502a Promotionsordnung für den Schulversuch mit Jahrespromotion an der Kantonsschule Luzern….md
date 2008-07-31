@@ -3,13 +3,13 @@ canton: "LU"
 nr: "502a"
 title: "Promotionsordnung für den Schulversuch mit Jahrespromotion an der Kantonsschule Luzern und an der Kantonalen Mittelschule Seetal"
 link: "https://www.lexfind.ch/fe/de/tol/10037"
-version_date: "2006-08-01"
+version_date: "2008-08-01"
 type: "Anderes"
 in_force_since: "2006-08-01"
 source_format: "pdf"
 ---
 
-# Promotionsordnung für den Schulversuch mit Jahrespromotion an der Kantonsschule Luzern und an der Kantonalen Mittelschule Seetal
+# Promotionsordnung für den Schulversuch mit Jahrespromotion an der Kantonsschule Luzern und an der Kantonsschule Seetal
 
 ## vom 4. April 2006*
 
@@ -25,11 +25,13 @@ source_format: "pdf"
 
 Grundsatz
 
-### 1 Für Lernende an der Kantonsschule Luzern sowie an der Kantonalen Mittelschule Seetal, die vom Schulversuch mit Jahrespromotion gemäss Regierungsratsbeschluss Nr. 172 vom 7. Februar 2006 betroffen sind, gilt – unter Vorbehalt der folgenden Bestimmungen – die Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001 2 (GymBV).
+### 1 Für Lernende an der Kantonsschule Luzern sowie an der Kantonsschule Seetal 2 , die vom Schulversuch mit Jahrespromotion gemäss Regierungsratsbeschluss Nr. 172 vom 7. Februar 2006 betroffen sind, gilt – unter Vorbehalt der folgenden Bestimmungen – die Verordnung zum Gesetz über die Gymnasialbildung vom
+
+### 19. Juni 2001 3 (GymBV).
 
 ### 2 Für die Kantonsschule Luzern wird die Jahrespromotion ab der vierten Klasse eingeführt. Wer am Ende der dritten Klasse nicht definitiv promoviert ist, muss, sofern es die Verordnung zum Gesetz über die Gymnasialbildung erlaubt, die dritte Klasse wiederholen.
 
-### 3 Für die Kantonale Mittelschule Seetal wird die Jahrespromotion ab der ersten Klasse eingeführt. Wer am Ende der ersten Klasse des Langzeit- und des Kurzzeitgymnasiums nicht definitiv promoviert ist, muss die Schule verlassen.
+### 3 Für die Kantonsschule Seetal 2 wird die Jahrespromotion ab der ersten Klasse eingeführt. Wer am Ende der ersten Klasse des Langzeit- und des Kurzzeitgymnasiums nicht definitiv promoviert ist, muss die Schule verlassen.
 
 #### § 2 <a id="art-2"></a>
 
@@ -73,7 +75,7 @@ Absenzen
 
 ### § 7 <a id="art-7"></a>
 
-Übergangsbestimmung Kantonale Mittelschule Seetal
+Übergangsbestimmung Kantonsschule Seetal
 
 ### 1 Wer am Ende des Sommersemesters des Schuljahres 2005/06 bedingt promoviert wird, hat am Ende des Schuljahres 2006/07 die Promotionsbedingungen dieser Promotionsordnung zu erfüllen. 
 
@@ -93,8 +95,18 @@ Inkrafttreten
 
 ## Der Staatsschreiber: Viktor Baumeler
 
-\* G 2006 53
+\* G 2006 53. Fassung des Titels gemäss Änderung der Verordnung zum Gesetz über die Gymnasialbildung vom 15. April 2008, in Kraft seit dem 1. August 2008 (G 2008 162).
 
 1 SRL Nr. 501
 
-2 SRL Nr. 502. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+2 Gemäss Änderung der Verordnung zum Gesetz über die Gymnasialbildung vom 15. April 2008, in Kraft seit dem 1. August 2008 (G 2008 162), wurde in den §§ 1 und 7 die Bezeichnung «Kantonale Mittelschule Seetal» durch «Kantonsschule Seetal» ersetzt.
+
+3 SRL Nr. 502. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen. Tabelle der Änderungen der Promotionsordnung für den Schulversuch mit Jahrespromotion an der Kantonsschule Luzern und an der Kantonsschule Seetal vom 4. April 2006 (G 2006 53)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Verordnung zum | 15. 4. 08 | — | G 2008 162 | Titel, §§ 1, 7 | geändert |
+
+Gesetz über die Gymnasialbildung, Änderung

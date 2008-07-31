@@ -4,7 +4,7 @@ nr: "305"
 title: "Gesetz über den Justizvollzug"
 short: "JVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/305"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2015-09-14"
 in_force_since: "2006-09-01"
@@ -55,7 +55,7 @@ Verfolgung von Amtes wegen 2
 
 Parlamentarische Immunität
 
-### Mitglieder des Grossen Rates können wegen Äusserungen an den Verhandlungen des Rates und seiner
+### Mitglieder des Kantonsrates 6a können wegen Äusserungen an den Verhandlungen des Rates und seiner
 
 ### Kommissionen strafrechtlich nicht zur Verantwortung gezogen werden.
 
@@ -63,11 +63,11 @@ Parlamentarische Immunität
 
 Vorverfahren gegen Mitglieder des Regierungsrates, des Obergerichtes und des Verwaltungsgerichtes 7
 
-#### 1 Die Strafverfolgung der Mitglieder des Regierungsrates, des Obergerichtes oder des Verwaltungsgerichtes wegen Verbrechen oder Vergehen im Amte hängt von der Zustimmung des Grossen Rates ab. 7 
+#### 1 Die Strafverfolgung der Mitglieder des Regierungsrates, des Obergerichtes oder des Verwaltungsgerichtes wegen Verbrechen oder Vergehen im Amte hängt von der Zustimmung des Kantonsrates ab. 7 
 
-#### 2 Der Grosse Rat bestellt eine Kommission, die den Angeschuldigten einvernimmt, die nötigen Erhebungen durchführt und dem Grossen Rat Bericht erstattet, worauf dieser in geheimer Abstimmung beschliesst, ob eine Strafverfolgung stattfinden soll.
+#### 2 Der Kantonsrat bestellt eine Kommission, die den Angeschuldigten einvernimmt, die nötigen Erhebungen durchführt und dem Kantonsrat Bericht erstattet, worauf dieser in geheimer Abstimmung beschliesst, ob eine Strafverfolgung stattfinden soll.
 
-#### 3 Dringende Beweiserhebungen kann die Untersuchungsbehörde schon vor dem Entscheid des Grossen Rates vornehmen.
+#### 3 Dringende Beweiserhebungen kann die Untersuchungsbehörde schon vor dem Entscheid des Kantonsrates vornehmen.
 
 ## II. Titel: Zivilansprüche im Strafverfahren 8
 
@@ -3475,7 +3475,7 @@ Verfahren
 
 § 315 419     Zuständigkeit, Verfahren
 
-### 1 Der Grosse Rat ist kantonale Begnadigungsbehörde.
+### 1 Der Kantonsrat ist kantonale Begnadigungsbehörde.
 
 ### 2 Er ordnet das Begnadigungsverfahren in seiner Geschäftsordnung.
 

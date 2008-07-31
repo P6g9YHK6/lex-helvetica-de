@@ -4,7 +4,7 @@ nr: "610"
 title: "Gesetz über den Finanzausgleich"
 short: "FAG"
 link: "https://srl.lu.ch/app/de/texts_of_law/610"
-version_date: "2002-10-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2002-03-05"
 in_force_since: "2002-10-01"
@@ -35,7 +35,7 @@ Zweck
 
 ## c. eine Verringerung der Unterschiede bei der Steuerbelastung innerhalb des Kantons.
 
-### 2 Der Regierungsrat unterbreitet dem Grossen Rat alle vier Jahre einen Bericht über die Wirkungen und die Zielerreichung des Finanzausgleichs und schlägt allenfalls Massnahmen vor.
+### 2 Der Regierungsrat unterbreitet dem Kantonsrat 1a alle vier Jahre einen Bericht über die Wirkungen und die Zielerreichung des Finanzausgleichs und schlägt allenfalls Massnahmen vor.
 
 #### § 2 <a id="art-2"></a>
 
@@ -49,7 +49,7 @@ Gegenstand
 
 ## c. Sonderbeiträge.
 
-### 2 Die Finanzausgleichsleistungen dieses Gesetzes werden den Einwohnergemeinden ausgerichtet. Für die Bemessung einzelner Leistungen können die Verhältnisse in den Bürgergemeinden mitberücksichtigt werden.
+### 2 Die Finanzausgleichsleistungen dieses Gesetzes werden den Gemeinden ausgerichtet. 1b
 
 ## II. Ressourcenausgleich
 
@@ -57,7 +57,9 @@ Gegenstand
 
 Grundsatz
 
-### 1 Mit dem Ressourcenausgleich wird den Gemeinden ein Grundbetrag an nicht zweckgebundenen Finanzmitteln gewährleistet. Dadurch sollen die Unterschiede in der finanziellen Leistungsfähigkeit und in der Steuerbelastung verringert werden.
+### 1 Mit dem Ressourcenausgleich wird den Gemeinden ein Grundbetrag an nicht zweckgebundenen Finanzmitteln gewährleistet. Dadurch sollen die Unterschiede in der finanziellen Leistungsfähigkeit und in
+
+## der Steuerbelastung verringert werden.
 
 ### 2 Der Ressourcenausgleich wird aufgrund des Ressourcenpotenzials der einzelnen Gemeinden, ihrer Einwohnerzahl sowie ihrer zentralörtlichen Funktionen festgelegt.
 
@@ -87,7 +89,7 @@ Ressourcenpotenzial und Ressourcenindex
 
 ## h. die positiven Nettovermögenserträge.
 
-### 3 Der mittlere Steuerfuss ist das mit der absoluten Steuerkraft der Gemeinden gewogene arithmetische Mittel der Steuerfüsse von Einwohner- und Bürgergemeinden, abzüglich allfälliger Steuerrabatte. Die absolute Steuerkraft ist der Ertrag einer Einheit der ordentlichen Gemeindesteuern.
+### 3 Der mittlere Steuerfuss ist das mit der absoluten Steuerkraft der Gemeinden gewogene arithmetische Mittel der Steuerfüsse der Gemeinden, abzüglich allfälliger Steuerrabatte. Die absolute Steuerkraft ist der Ertrag einer Einheit der ordentlichen Gemeindesteuern. 1c 
 
 ### 4 Die Nettovermögenserträge werden ermittelt, indem von den Vermögenserträgen der Aufwand für Liegenschaften des Finanzvermögens und die Passivzinsen abgezogen werden. Als Vermögenserträge gelten Aktivzinsen und andere Erträge aus den Geld- und Kapitalanlagen des Finanz- und Verwaltungsvermögens, inklusive abgelieferte Gewinne der unselbständigen eigenen Anstalten sowie Liegenschaftserträge des Finanz- und Verwaltungsvermögens. Buchgewinne auf Anlagen des Finanzvermögens werden nicht berücksichtigt.
 
@@ -137,11 +139,11 @@ Horizontaler Finanzausgleich
 
 ## d. für die übrigen Gemeinden 30 Prozent.
 
-### 4 Der Korrekturfaktor stellt sicher, dass die Abschöpfung insgesamt dem in § 6 festgelegten Anteil von einem
+### 4 Der Korrekturfaktor stellt sicher, dass die Abschöpfung insgesamt dem in § 6 festgelegten Anteil von einem Drittel entspricht. Er wird durch den Regierungsrat jährlich neu festgelegt.
 
-## Drittel entspricht. Er wird durch den Regierungsrat jährlich neu festgelegt.
+### 5 Der Beitrag, den eine Gemeinde an den Disparitätenabbau zu bezahlen hat, ist im Maximum begrenzt auf
 
-### 5 Der Beitrag, den eine Gemeinde an den Disparitätenabbau zu bezahlen hat, ist im Maximum begrenzt auf 40 Prozent des Ertrags einer Einheit der Gemeindesteuern in den für die Berechnung des Beitrags massgebenden Jahren.
+### 40 Prozent des Ertrags einer Einheit der Gemeindesteuern in den für die Berechnung des Beitrags massgebenden Jahren.
 
 ## III. Lastenausgleich
 
@@ -211,7 +213,7 @@ Fonds
 
 ### 1 Der Kanton unterhält für Sonderbeiträge an Gemeinden einen Fonds.
 
-### 2 Über Einlagen in den Fonds beschliesst der Grosse Rat im Rahmen seiner Zuständigkeit.
+### 2 Über Einlagen in den Fonds beschliesst der Kantonsrat im Rahmen seiner Zuständigkeit.
 
 ### 3 Der Regierungsrat verfügt über den Fonds.
 
@@ -347,7 +349,9 @@ Ausgleich des Mittelverlustes
 
 ### 4 Der den angemessenen Wert des Ressourcenpotenzials übersteigende Mittelverlust ist von jenen Gemeinden zu tragen, denen gemäss Globalbilanz mehr Mittel zufliessen. Die Deckung des aufzubringenden Betrags erfolgt anteilsmässig nach dem Saldo der Globalbilanz.
 
-### 5 Ab dem dritten Jahr der Übergangsregelung vermindert sich die Deckung des Mittelverlustes jährlich um 20 Prozent. Die Übergangsregelung fällt ab dem siebten Jahr dahin.
+### 5 Ab dem dritten Jahr der Übergangsregelung vermindert sich die Deckung des Mittelverlustes jährlich um
+
+### 20 Prozent. Die Übergangsregelung fällt ab dem siebten Jahr dahin.
 
 #### § 23 <a id="art-23"></a>
 
@@ -411,6 +415,12 @@ Inkrafttreten
 
 1 GR 2002 74
 
+1a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
+1b Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+
+1c Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+
 2 G 1987 214 (SRL Nr. 610)
 
 3 Die Erlassänderungen, die der Grosse Rat am 5. März 2002 zusammen mit dem Gesetz über den Finanzausgleich beschlossen hat, bilden gemäss § 20 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 5. Oktober 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 267). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
@@ -445,4 +455,10 @@ Inkrafttreten
 
 18 In der Volksabstimmung vom 2. Juni 2002 wurde das Gesetz über den Finanzausgleich angenommen (K 2002 1454).
 
-19 Der Regierungsrat setzte das Finanzausgleichsgesetz am 24. September 2002 auf den 1. Januar 2003 in Kraft. Mit dem Gesetz wurde auch das Erziehungsgesetz geändert. Den mit dieser Änderung in das Erziehungsgesetz eingefügten § 153<sup>bis</sup> setzte der Regierungsrat auf den 1. Oktober 2002 in Kraft (K 2002 2333).
+19 Der Regierungsrat setzte das Finanzausgleichsgesetz am 24. September 2002 auf den 1. Januar 2003 in Kraft. Mit dem Gesetz wurde auch das Erziehungsgesetz geändert. Den mit dieser Änderung in das Erziehungsgesetz eingefügten § 153<sup>bis</sup> setzte der Regierungsrat auf den 1. Oktober 2002 in Kraft (K 2002 2333). Tabelle der Änderungen des Gesetzes über den Finanzausgleich vom 5. März 2002 (G 2002 257)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 28. 4. 08 | K 2008 1187 | G 2008 294 | §§ 2, 4 | geändert |

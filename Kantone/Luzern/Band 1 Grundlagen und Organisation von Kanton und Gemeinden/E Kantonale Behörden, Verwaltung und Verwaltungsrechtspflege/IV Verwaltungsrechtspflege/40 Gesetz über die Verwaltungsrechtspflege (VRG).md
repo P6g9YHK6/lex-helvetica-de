@@ -4,7 +4,7 @@ nr: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "VRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/40"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1972-07-03"
 in_force_since: "2006-01-01"
@@ -17,9 +17,7 @@ source_format: "pdf"
 
 ## Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf § 68bis der Staatsverfassung 1 ,
-
-## nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971 2 ,
+## nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971 1 , 2
 
 ## beschliesst:
 
@@ -59,7 +57,9 @@ c. Verwaltungssache
 
 d. Entscheide
 
-#### 1 Ein Entscheid im Sinne dieses Gesetzes (Verfügung, Rechtsmittelentscheid, verwaltungsgerichtliches Urteil) ergeht, wenn eine diesem Gesetz unterstellte Behörde mit hoheitlicher Wirkung für den Einzelfall
+#### 1 Ein Entscheid im Sinne dieses Gesetzes (Verfügung, Rechtsmittelentscheid, verwaltungsgerichtliches
+
+### Urteil) ergeht, wenn eine diesem Gesetz unterstellte Behörde mit hoheitlicher Wirkung für den Einzelfall
 
 ### a. Rechte und Pflichten bestimmter Personen begründet, ändert oder aufhebt;
 
@@ -83,7 +83,7 @@ e. Rechtsvorkehren
 
 ### a. der Regierungsrat, der Erziehungsrat und die untern Instanzen der kantonalen Verwaltung wie Departemente, Amtsstellen, Verwaltungen der unselbständigen Anstalten und Regierungsstatthalter;
 
-### b. die Gemeindebehörden (Gemeinderäte, Bürgerräte, Kirchenräte unter Vorbehalt von § 10, Korporationsräte) und die andern Instanzen der Gemeindeverwaltungen;
+### b. die Gemeindebehörden (Gemeinderäte, Kirchenräte unter Vorbehalt von § 10, Korporationsräte) und die andern Instanzen der Gemeindeverwaltungen; 4a 
 
 ### c. die Verwaltungs- und Rechtspflegeinstanzen der vermögensfähigen Verwaltungseinheiten des Kantons und der Gemeinden;
 
@@ -1909,7 +1909,7 @@ b. Neue Tatsachen und Beweismittel
 
 #### 2 Ausgenommen von dieser Prüfung sind:
 
-### a. die Staatsverfassung, die kantonalen Gesetze sowie die Dekrete, die dem Referendum unterstellt worden sind;
+### a. die Kantonsverfassung, die kantonalen Gesetze und die Dekrete, 34a
 
 ### b. Erlasse der Landeskirchen und ihrer nachgeordneten Gemeinwesen, wenn der Streitgegenstand ausschliesslich das eigene Recht der Landeskirchen oder ihrer nachgeordneten Gemeinwesen betrifft.
 
@@ -1919,7 +1919,9 @@ b. Neue Tatsachen und Beweismittel
 
 ### Den Prüfungsantrag können stellen:
 
-### a. jedermann, dessen schutzwürdige Interessen in absehbarer Zeit durch die Anwendung der angefochtenen Rechtssätze verletzt werden können;
+### a. jedermann, dessen schutzwürdige Interessen in absehbarer Zeit durch die Anwendung der angefochtenen
+
+### Rechtssätze verletzt werden können;
 
 ### b. die obersten Verwaltungsbehörden der Gemeinwesen (§ 1), wenn der Vollzug des Erlasses zu ihrem Geschäftsbereich gehört oder schutzwürdige Interessen ihres Gemeinwesens beeinträchtigen könnte.
 
@@ -2231,13 +2233,15 @@ Inkrafttreten
 
 \* G XVIII 193; Abkürzung VRG
 
-1 SRL Nr. 1
+1GR 1972 179
 
-2 GR 1972 179
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
 3 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
 
 4 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+
+4a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
 5 SRL Nr. 730
 
@@ -2279,9 +2283,9 @@ Inkrafttreten
 
 23 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 
-24 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+24 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169). 25 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 
-25 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169). 25a Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Unterabsatz a aufgehoben und Unterabsatz b neu gefasst.
+25a Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Unterabsatz a aufgehoben und Unterabsatz b neu gefasst.
 
 26 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 
@@ -2301,6 +2305,8 @@ Inkrafttreten
 
 34 Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
 
+34a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 266).
+
 35 Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
 
 36 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
@@ -2311,7 +2317,7 @@ Inkrafttreten
 
 38 Die Gesetzesänderungen, die der Grosse Rat am 3. Juli 1972 zusammen mit dem Gesetz über die Verwaltungsrechtspflege beschlossen hat, bilden gemäss § 219 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 22. Juli 1972 im Luzerner Kantonsblatt (S. 1173–1214) und in der Gesetzessammlung des Kantons Luzern 1972 (G XVIII 251–292) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
 
-39 Das Gesetz wurde am 22. Juli 1972 im Kantonsblatt veröffentlicht (K 1972 1115). Die Referendumsfrist lief am 20. September 1972 unbenützt ab (K 1972 1110, 1592 und 1656). Tabelle der Änderungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 (G XVIII 193)
+39 Das Gesetz wurde am 22. Juli 1972 im Kantonsblatt veröffentlicht (K 1972 1115). Die Referendumsfrist lief am 20. September 1972 unbenützt ab (K 1972 1110, 1592 und 1656).
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -2361,3 +2367,56 @@ prozessordnung, Änderung
 | 14. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 14 | geändert |
 |---|---|---|---|---|---|---|
 | 15. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | § 142 | geändert |
+| 16. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+| 17. | Änderung | 28. 4. 08 | K 2008 1154 | G 2008 266 | § 188 | geändert |
+| 18. | Änderung | 28. 4. 08 | K 2008 1187 | G 2008 294 | § 6 | geändert |
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Übertretungs- | 14. 9. 76 | K 1976 1065 | G 1976 223 | §§ 71, 95 | geändert |
+
+strafgesetz
+
+| 2. | Ruhetags- und | 23. 11. 87 | K 1987 1863 | G 1988 93 | § 34 | geändert |
+|---|---|---|---|---|---|---|
+
+Ladenschlussgesetz
+
+| 3. | Personalgesetz | 13. 9. 88 | K 1988 1257 | G 1988 163 | §§ 158, 159 | aufgehoben |
+|---|---|---|---|---|---|---|
+| §§ 8, 10, 150 | geändert |
+| 4. | Sozialhilfegesetz | 24. 10. 89 | K 1989 2004 | G 1990 225 | § 150 | geändert |
+| 5. | Änderung | 13. 3. 95 | K 1995 769 | G 1995 169 | §§ 112, 129, 138, 142, | geändert |
+
+143, 148, 149
+
+#### § 161a <a id="art-161a"></a>
+
+eingefügt
+
+| 6. | Umwandlungs- | 8. 5. 00 | K 2000 1205 | G 2000 305 | § 1 | geändert |
+|---|---|---|---|---|---|---|
+
+gesetz
+
+| 7. | EGZGB | 20. 11. 00 | K 2000 2916 | G 2001 1 | § 183 | geändert |
+|---|---|---|---|---|---|---|
+| 8. | Personalgesetz | 26. 6. 01 | K 2001 1707 | G 2002 305 | §§ 10, 78 | geändert |
+| 9. | Anwaltsgesetz | 4. 3. 02 | K 2002 567 | G 2002 129 | §§ 23, 204 | geändert |
+| 10. | Wassernutzungs- | 20. 1. 03 | K 2003 177 | G 2003 163 | § 150 | geändert |
+
+und Wasserversorgungsgesetz
+
+| 11. | Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | §§ 1, 28 | geändert |
+|---|---|---|---|---|---|---|
+| 12. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | § 205a | eingefügt |
+| 13. | G über die Straf- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 211 | geändert |
+
+prozessordnung, Änderung
+
+| 14. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 14 | geändert |
+|---|---|---|---|---|---|---|
+| 15. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | § 142 | geändert |
+| 16. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+| 17. | Änderung | 28. 4. 08 | K 2008 1154 | G 2008 266 | § 188 | geändert |
+| 18. | Änderung | 28. 4. 08 | K 2008 1187 | G 2008 294 | § 6 | geändert |
