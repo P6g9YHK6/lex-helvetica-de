@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.221.31](211.221.31%20Bundesgesetz%20zum%20Haager%20Adoptions%C3%BCbereinkommen%20und%20%C3%BCber%20Massnahmen%20zum%20Schutz%20des%20Kindes%20bei%E2%80%A6%20%28BG-HA%C3%9C%29.md) | Bundesgesetz vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ) | BG-HAÜ | 2003-01-01 | 2003-01-01 ([AS 2002 3988](https://fedlex.data.admin.ch/eli/oc/2002/639)) |
+| [211.221.31](211.221.31%20Bundesgesetz%20zum%20Haager%20Adoptions%C3%BCbereinkommen%20und%20%C3%BCber%20Massnahmen%20zum%20Schutz%20des%20Kindes%20bei%E2%80%A6%20%28BG-HA%C3%9C%29.md) | Bundesgesetz vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ) | BG-HAÜ | 2003-01-01 | 2008-08-01 ([AS 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
 | [211.221.312.3](211.221.312.3%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20bei%20internationalen%20Adoptionen.md) | Verordnung vom 29. November 2002 über die Gebühren bei internationalen Adoptionen |  | 2003-01-01 | 2007-01-01 ([AS 2006 3385](https://fedlex.data.admin.ch/eli/oc/2006/536)) |
 | [211.221.36](211.221.36%20Verordnung%20%C3%BCber%20die%20Adoptionsvermittlung%20%28VAdoV%29%20%282002%29.md) | Verordnung vom 29. November 2002 über die Adoptionsvermittlung (VAdoV) | VAdoV | 2003-01-01 | 2003-01-01 ([AS 2002 4160](https://fedlex.data.admin.ch/eli/oc/2002/671)) |

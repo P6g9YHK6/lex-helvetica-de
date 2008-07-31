@@ -3,8 +3,8 @@ sr: "843"
 title: "Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 (WEG)"
 short: "WEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20080801/de"
+version_date: "2008-08-01"
 type: "Bundesgesetz"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WEG)[^weg_1-1]
 
-vom 4. Oktober 1974 (Stand am 13. Juni 2006)
+vom 4. Oktober 1974 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -561,17 +561,9 @@ Bundesamt für Wohnungswesen
 
 <sup>3</sup> Das Bundesamt stimmt die Vollzugstätigkeit des Bundes und der Kantone aufeinander ab.
 
-### Art. 55 <a id="art-55"></a>
+### Art. 55[^art_55-1] <a id="art-55"></a>
 
-Eidgenössische Wohnbaukommission
-
-<sup>1</sup> Als beratendes Organ des Bundes für Fragen des Wohnungswesens besteht die Eidgenössische Wohnbaukommission.
-
-<sup>2</sup> Die Kommission überwacht die Auswirkungen dieses Gesetzes, beobachtet die Entwicklung des Wohnungsmarktes und unterbreitet dem Bundesrat und den zuständigen Departementen Vorschläge für Gesetzesänderungen und für die Vollzugstätigkeit.
-
-<sup>3</sup> Der Kommission gehören 15–21 vom Bundesrat gewählte Mitglieder aus Kreisen der Kantone, Wirtschaft, Wissenschaft, Mieter und Vermieter an.
-
-<sup>4</sup> Das Sekretariat der Kommission wird durch das Bundesamt geführt.
+[^art_55-1]: Aufgehoben durch Ziff. II 47 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121). 
 
 ### Art. 56 <a id="art-56"></a>
 
@@ -680,15 +672,14 @@ Mietzinsfestsetzung bei früher verbilligten Wohnungen
 
 <sup>3</sup> Bis zum Inkrafttreten des Raumplanungsgesetzes vom 22. Juni 1979[^art_65-2] gewährt der Bund auf Grund dieses Gesetzes Beiträge an die Kosten der Landesplanung und der Regional- und Ortsplanungen, soweit sie der Förderung einer auf längere Sicht zweckmässigen Besiedlung dienen.
 
-<sup>4</sup> Solange die Kantone über Mittel zur Förderung des Wohnungsbaues nach dem Bundesgesetz vom 19. März 1965 verfügen, längstens jedoch bis 31. Dezember 1976, kann Bundeshilfe auf Grund jenes Gesetzes zugesichert werden. Zu diesem Zweck werden für Beiträge nach Artikel 7 Absätze 1–3[^art_65-3] und Artikel 9 Absatz 3 des genannten Gesetzes weitere 50 Millionen Franken zur Verfügung gestellt.
+<sup>4</sup> Solange die Kantone über Mittel zur Förderung des Wohnungsbaues nach dem Bundesgesetz vom 19. März 1965 verfügen, längstens jedoch bis 31. Dezember 1976, kann Bundeshilfe auf Grund jenes Gesetzes zugesichert werden. Zu diesem Zweck werden für Beiträge nach Artikel 7 Absätze 1–3 und Artikel 9 Absatz 3 des genannten Gesetzes weitere 50 Millionen Franken zur Verfügung gestellt.
 
-<sup>5</sup> Mit Inkrafttreten des Wohnraumförderungsgesetzes vom 21. März 2003[^art_65-4] wird Bundeshilfe nur noch nach neuem Recht zugesichert.[^art_65-5]
+<sup>5</sup> Mit Inkrafttreten des Wohnraumförderungsgesetzes vom 21. März 2003[^art_65-3] wird Bundeshilfe nur noch nach neuem Recht zugesichert.[^art_65-4]
 
 [^art_65-1]: [AS 1966 433, 1970 891, 1973 448 1116, 1977 2249 Ziff. I 622, 1991 362 Ziff. II 415, 1992 288 Anhang Ziff. 40. AS 2003 3083 Art 58 Ziff. 1]. Siehe heute das Wohnraumförderungsgesetz vom 21. März 2003 (SR 842). 
 [^art_65-2]: SR 700 
-[^art_65-3]: Abs. 3 ist aufgehoben. 
-[^art_65-4]: SR 842 
-[^art_65-5]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829). 
+[^art_65-3]: SR 842 
+[^art_65-4]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829). 
 
 ### Art. 66 <a id="art-66"></a>
 

@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [852.1](852.1%20Bundesgesetz%20%C3%BCber%20Sozialhilfe%20und%20Darlehen%20an%20Schweizer%20Staatsangeh%C3%B6rige%20im%20Ausland%20%28BSDA%29.md) | Bundesgesetz vom 21. März 1973 über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland (BSDA) | BSDA | 1974-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [852.1](852.1%20Bundesgesetz%20%C3%BCber%20Sozialhilfe%20und%20Darlehen%20an%20Schweizer%20Staatsangeh%C3%B6rige%20im%20Ausland%20%28BSDA%29.md) | Bundesgesetz vom 21. März 1973 über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland (BSDA) | BSDA | 1974-01-01 | 2008-08-01 ([AS 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
