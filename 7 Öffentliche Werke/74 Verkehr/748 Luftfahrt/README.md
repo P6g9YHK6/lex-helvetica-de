@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [748.126.3](748.126.3%20Verordnung%20%C3%BCber%20die%20Untersuchung%20von%20Flugunf%C3%A4llen%20und%20schweren%20Vorf%C3%A4llen%20%28VFU%29.md) | Verordnung vom 23. November 1994 über die Untersuchung von Flugunfällen und schweren Vorfällen (VFU) | VFU | 1995-01-01 | 2003-12-01 ([AS 2003 4039](https://fedlex.data.admin.ch/eli/oc/2003/588)) |
 | [748.127.1](748.127.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Betriebsregeln%20im%20gewerbsm%C3%A4ssigen%20Luftverkehr%20%28VBR%20I%29.md) | Verordnung des UVEK  vom 23. November 1973 über die Betriebsregeln im gewerbsmässigen Luftverkehr (VBR I) | VBR I | 1974-01-01 | 2007-08-01 ([AS 2007 3653](https://fedlex.data.admin.ch/eli/oc/2007/455)) |
 | [748.127.2](748.127.2%20Verordnung%20des%20UVEK%20%C3%BCber%20das%20Luftfahrzeug-Instandhaltungspersonal%20%28VLIp%29.md) | Verordnung des UVEK vom 25. August 2000 über das Luftfahrzeug-Instandhaltungspersonal (VLIp) | VLIp | 2000-10-01 | 2000-10-01 ([AS 2000 2412](https://fedlex.data.admin.ch/eli/oc/2000/385)) |
-| [748.127.23](748.127.23%20Verordnung%20%C3%BCber%20Ausbildungsbetriebe%20f%C3%BCr%20Luftfahrzeug-Unterhaltspersonal%20%28VJAR-147%29.md) | Verordnung vom 25. August 2000 über Ausbildungsbetriebe für Luftfahrzeug-Unterhaltspersonal (VJAR-147) | VJAR-147 | 2000-10-01 | 2000-10-01 ([AS 2000 2424](https://fedlex.data.admin.ch/eli/oc/2000/386)) |
 | [748.127.3](748.127.3%20Verordnung%201%20%C3%BCber%20Luftfahrzeug-Unterhaltsbetriebe%20%28VJAR-145%29.md) | Verordnung 1 vom 20. Oktober 1995 über Luftfahrzeug-Unterhaltsbetriebe (VJAR-145) | VJAR-145 | 1996-01-01 | 2004-04-01 ([AS 2004 1661](https://fedlex.data.admin.ch/eli/oc/2004/206)) |
 | [748.127.4](748.127.4%20Verordnung%20des%20UVEK%20%C3%BCber%20Luftfahrzeug-Instandhaltungsbetriebe%20%28VLIb%29.md) | Verordnung des UVEK vom 19. März 2004 über Luftfahrzeug-Instandhaltungsbetriebe (VLIb) | VLIb | 2004-04-01 | 2004-04-01 ([AS 2004 1661](https://fedlex.data.admin.ch/eli/oc/2004/206)) |
 | [748.127.6](748.127.6%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Anwendbarkeit%20von%20EG-Vorschriften%20im%20Bereich%20der%20Flugsicherheit.md) | Verordnung des UVEK vom 20. November 2006 über die Anwendbarkeit von EG-Vorschriften im Bereich der Flugsicherheit |  | 2006-12-01 | 2006-12-01 ([AS 2006 4663](https://fedlex.data.admin.ch/eli/oc/2006/710)) |
