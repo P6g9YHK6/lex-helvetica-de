@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -21,5 +21,3 @@
 | [211.82](211.82%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2002-08-01 | 2002-08-01 |
 | [211.83](211.83%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch%20strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 |
 | [211.9](211.9%20Schulbautenverordnung.md) | Schulbautenverordnung |  | 2003-01-01 | 2008-01-01 |
-| [212.1](212.1%20Kindergartengesetz.md) | Kindergartengesetz |  | 2004-06-01 | 2006-04-01 |
-| [212.11](212.11%20Kindergartenverordnung.md) | Kindergartenverordnung |  | 1997-08-01 | 1997-08-01 |
