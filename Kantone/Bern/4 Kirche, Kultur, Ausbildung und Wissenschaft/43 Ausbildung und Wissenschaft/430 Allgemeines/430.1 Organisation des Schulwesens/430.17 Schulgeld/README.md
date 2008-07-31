@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [430.171.1](430.171.1%20Schulgeldverordnung%20%28SGV%29.md) | Schulgeldverordnung | SGV | 2004-08-01 | 2004-08-01 |
+| [430.171.1](430.171.1%20Schulgeldverordnung%20%28SGV%29.md) | Schulgeldverordnung | SGV | 2004-08-01 | 2008-08-01 |
