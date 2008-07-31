@@ -3,12 +3,36 @@ canton: "BL"
 nr: "341"
 title: "Gesetz über die Verkehrsabgaben"
 link: "https://bl.clex.ch/app/de/texts_of_law/341"
-version_date: "2006-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2013-10-17"
 in_force_since: "1992-09-28"
 source_format: "pdf"
 ---
+
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Erlasstitel Gesetz über die Verkehrsabgaben
+
+SGS-Nr. 341
+
+GS-Nr. 27.762
+
+Erlassdatum 25. Juni 1981 (LRV 1979-078)
+
+In Kraft seit 1. Januar 1982
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 24.01.2008 | 36.683 | 01.08.2008 | LRV 2007-153 |
+| 18.05.2006 | 35.1007 | 01.01.2006 | LRV 2006-034 |
+| 27.09.1992 | 31.131 | 28.09.1992 | Landratsprotokoll nicht elektronisch |
+| 13.06.1988 | 29.700 | 01.01.1989 | LRV 1986-119 |
+| 19.09.1985 | 29.148 | 01.01.1986 |
 
 1
 
@@ -43,9 +67,9 @@ Steuer- bzw. gebührenpflichtig ist der Fahrzeughalter.
 
 <sup>1</sup> Der Gesamtertrag der Verkehrssteuern zuzüglich weiterer, anrechenbarer Erträge darf die über einen mehrjährigen Zeitraum gerechneten durchschnittlichen Aufwendungen des Kantons für Strassenbau, einschliesslich Zinsen und Abschreibungen, Strassenunterhalt, Verkehrspolizei und weitere, in Zusammenhang mit dem Motorfahrzeugverkehr stehende Dienste nicht übersteigen.
 
-<sup>2</sup> Der Landrat gleicht allfällige Ertragsüberschüsse durch Herabsetzung der Verkehrssteuern einzelner oder aller Fahrzeugkategorien aus. 2
+<sup>2</sup> Der Landrat gleicht allfällige Ertragsüberschüsse durch Herabsetzung der Verkehrssteuern einzelner oder aller Fahrzeugkategorien aus.
 
-Der Gesamtertrag der Gebühren darf den Aufwand nicht übersteigen.
+<sup>3</sup> Der Gesamtertrag der Gebühren darf den Aufwand nicht übersteigen. 2
 
 ## § 5 Fälligkeit und Steuerperiode <a id="art-5"></a>
 
@@ -92,10 +116,14 @@ Die jährliche Pauschalsteuer beträgt für:
 | a. | Arbeitsanhänger bis 3,5 t Gesamtgewicht | 60 Fr. |
 |---|---|---|
 | b. | Arbeitsanhänger über 3,5 t Gesamtgewicht | 96 Fr. |
-| Arbeitskarren bis 3,5 t Gesamtgewicht | 114 Fr. |
+| c. | Arbeitskarren bis 3,5 t Gesamtgewicht | 114 Fr. |
 | d. | Arbeitskarren über 3,5 t Gesamtgewicht | 228 Fr. |
 | e. | Arbeitsmaschinen bis 3,5 t Gesamtgewicht | 192 Fr. |
+
+3
+
 | f. | Arbeitsmaschinen über 3,5 t Gesamtgewicht | 384 Fr. |
+|---|---|---|
 | g. | Händlerschilder für Motor- und Kleinmotorräder, Anhänger, |
 
 240 Fr.[^art_8-1] Arbeitsmotorwagen und landwirtschaftliche Fahrzeuge
@@ -108,11 +136,8 @@ Die jährliche Pauschalsteuer beträgt für:
 | m. Landwirtschaftliche Ausnahmefahrzeuge | 228 Fr. |
 | n. | Motorkarren bis 3,5 t Gesamtgewicht | 192 Fr. |
 | o. | Motorkarren über 3,5 t Gesamtgewicht | 384 Fr. |
-
-24 Fr.[^art_8-2] p. Motorrad- und Einachsanhänger
-
+| p. | Motorrad- und Einachsanhänger | 24 Fr.[^art_8-2] |
 | q. | Sattelschlepper (ab 2. Immatrikulation) | 120 Fr. |
-|---|---|---|
 | r. | Schaustelleranhänger | 48 Fr. |
 | s. | Industrietraktoren | 550 Fr. |
 | t. | Gemischtwirtschaftstraktoren | 275 Fr. |
@@ -134,14 +159,14 @@ Die Verkehrssteuern werden der jährlichen Geldwertänderung angepasst. Diese wi
 
 <sup>1</sup> Die Sätze der Verkehrssteuern gemäss den §§ 7–10 werden ab 1991 um 20% gesenkt.
 
-<sup>2</sup> Sollte die Volksabstimmung[^art_10a-2] über das Initiativbegehren nach 1990 erfolgen, so wird die Jahrzahl 1991 gemäss Absatz 1 durch die Jahrzahl 1992 ersetzt. 4
+<sup>2</sup> Sollte die Volksabstimmung[^art_10a-2] über das Initiativbegehren nach 1990 erfolgen, so wird die Jahrzahl 1991 gemäss Absatz 1 durch die Jahrzahl 1992 ersetzt.
 
 [^art_10a-1]: Ergänzung vom 27. September 1992 (GS 31.131), in Kraft seit 28. September 1992.
 [^art_10a-2]: Die Volksabstimmung fand am 27. September 1992 statt.
 
 ## § 11 Verjährung <a id="art-11"></a>
 
-Die Steuer verjährt 5 Jahre nach Ablauf des Kalenderjahres, in dem sie fällig geworden ist.
+Die Steuer verjährt 5 Jahre nach Ablauf des Kalenderjahres, in dem sie fällig geworden ist. 4
 
 ## § 12 Meldepflicht, Ermessensveranlagung, Busse <a id="art-12"></a>
 
@@ -163,33 +188,19 @@ Gegen Verfügungen der Motorfahrzeugkontrolle kann innert 10 Tagen beim Regierun
 
 ## § 14 Steuererlass <a id="art-14"></a>
 
-<sup>1</sup> Auf Gesuch kann die Verkehrssteuer ganz oder teilweise erlassen werden:
+<sup>1</sup> Auf Gesuch kann die Verkehrssteuer ganz oder teilweise erlassen werden: a. wenn invalide Personen in bedrängten finanziellen Verhältnissen auf ein Motorfahrzeug angewiesen sind, b. wenn die Verkehrssteuer eine unzumutbare Härte für den Steuerpflichtigen bedeutet.
 
-a. wenn invalide Personen in bedrängten finanziellen Verhältnissen auf ein Motorfahrzeug angewiesen sind,
+<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion entscheidet über Gesuche um vollständigen oder teilweisen Steuererlass.[^art_14-1]
 
-b. wenn die Verkehrssteuer eine unzumutbare Härte für den Steuerpflichtigen bedeutet.
-
-<sup>2</sup> Die Polizeidirektion entscheidet über Gesuche um vollständigen oder teilweisen Steuererlass endgültig.
+[^art_14-1]: Fassung vom 24. Januar 2008 (GS 36.683), in Kraft seit 1. August 2008.
 
 ## § 15[^art_15-1] Verordnungskompetenzen <a id="art-15"></a>
 
-<sup>1</sup> Der Landrat kann:
-
-a. kantonale Abgasnormen als Grundlage für den teilweisen oder vollständigen Erlass der Verkehrssteuern festlegen;
-
-b. einen befristeten Erlass der ganzen oder eines Teils der Verkehrssteuern beschliessen, um die Einführung technischer Verfahren zu fördern, die den Schadstoffausstoss der Motorfahrzeuge wesentlich vermindern; 5
-
-bei Schaffung neuer oder bei Untergliederung bestehender Fahrzeugkategorien durch den Bund die Verkehrssteuern in Anlehnung an vergleichbare Fahrzeugkategorien festlegen;
+<sup>1</sup> Der Landrat kann: a. kantonale Abgasnormen als Grundlage für den teilweisen oder vollständigen Erlass der Verkehrssteuern festlegen; b. einen befristeten Erlass der ganzen oder eines Teils der Verkehrssteuern beschliessen, um die Einführung technischer Verfahren zu fördern, die den Schadstoffausstoss der Motorfahrzeuge wesentlich vermindern; c. bei Schaffung neuer oder bei Untergliederung bestehender Fahrzeugkategorien durch den Bund die Verkehrssteuern in Anlehnung an vergleichbare Fahrzeugkategorien festlegen; 5
 
 d. Zuschläge zur Verkehrssteuer für Fahrzeuge erheben, welche die Anforderungen der eidgenössischen Abgasverordnung 1986 nicht erfüllen; diese Zuschläge dürfen auf höchstens 50% der Verkehrssteuer ansteigen und nicht vor 1991 erhoben werden.
 
-<sup>2</sup> Der Regierungsrat ist zuständig für:
-
-a. den Abschluss von Vereinbarungen mit dem Kanton Basel-Stadt über die Festsetzung der Gebühren für die amtliche Führerprüfung, die Motorfahrzeugprüfungen sowie die Fahrzeug-, Führer- und Lernfahrausweise;
-
-b. die Festsetzung der Gebühren für Fahrräder, Motorfahrräder und Motorhandwagen;
-
-c. den Erlass von Ausführungsbestimmungen.
+<sup>2</sup> Der Regierungsrat ist zuständig für: a. den Abschluss von Vereinbarungen mit dem Kanton Basel-Stadt über die Festsetzung der Gebühren für die amtliche Führerprüfung, die Motorfahrzeugprüfungen sowie die Fahrzeug-, Führer- und Lernfahrausweise; b. die Festsetzung der Gebühren für Fahrräder, Motorfahrräder und Motorhandwagen; c. den Erlass von Ausführungsbestimmungen.
 
 [^art_15-1]: Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986.
 
@@ -201,23 +212,17 @@ c. den Erlass von Ausführungsbestimmungen.
 
 <sup>3</sup> Reichen nach Ablauf der Frist gemäss Absatz 1 die Fondsmittel für die Fertigstellung der H2 Pratteln-Liestal gemäss § 1 des Gesetzes über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal nicht aus und kann zu diesem Zeitpunkt der Fehlbetrag nicht durch rechtskräftig zugesicherte Beiträge des Bundes gedeckt werden, so verlängert sich die befristete Ausser-Kraft-Setzung des Verkehrssteuer-Rabattes so lange, bis die Finanzierung gemäss § 2 dieses Gesetzes (Fonds zum Bau der H2 Pratteln-Liestal) gesichert ist, im Maximum jedoch um weitere 5 Jahre.
 
-[^art_15a-1]: Fassung vom 18. Mai 2006 (GS 35.1007), in Kraft seit 1. Januar 2006.
+[^art_15a-1]: Fassung vom 18. Mai 2006 (GS 35.1007), in Kraft seit 1. Januar 2007.
 
 ## § 16 Aufhebung bisherigen Rechts <a id="art-16"></a>
 
-Es werden aufgehoben:
-
-a. das Gesetz vom 19. Mai 1910[^art_16-1] betreffend den Motorwagen- und Fahrradverkehr,
-
-b. die §§ 26, 31, 32 und 34–36 der Verordnung vom 4. April 1968[^art_16-2] zum Bundesgesetz über den Strassenverkehr.
+Es werden aufgehoben: das Gesetz vom 19. Mai 1910[^art_16-1] betreffend den Motorwagen- und Fahrradvera. kehr, b. die §§ 26, 31, 32 und 34–36 der Verordnung vom 4. April 1968[^art_16-2] zum Bundesgesetz über den Strassenverkehr.
 
 [^art_16-1]: GS 16.71
 [^art_16-2]: SGS 481.1, GS 23.665 und 688, GS 26.60 und 586, GS 27.495
 
 ## § 17 Inkrafttreten <a id="art-17"></a>
 
-6
+Der Regierungsrat beschliesst das Inkrafttreten[^art_17-1] dieses Gesetzes.
 
-Der Regierungsrat beschliesst das Inkrafttreten<sup>1</sup> dieses Gesetzes.
-
-<sup>1</sup> Durch RRB vom 13. Oktober 1981 auf den 1. Januar 1982 in Kraft gesetzt.
+[^art_17-1]: Durch RRB vom 13. Oktober 1981 auf den 1. Januar 1982 in Kraft gesetzt.
