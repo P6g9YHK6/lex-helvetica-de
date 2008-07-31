@@ -3,63 +3,63 @@ canton: "LU"
 nr: "55"
 title: "Verordnung über die Eides- und Gelübdeformel"
 link: "https://srl.lu.ch/app/de/texts_of_law/55"
-version_date: "1920-03-16"
+version_date: "2008-08-01"
 type: "Verordnung"
 adopted: "2008-04-28"
 in_force_since: "1920-03-16"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Dekret betreffend die Abänderung der Amtseide
+# Verordnung über die Eides- und Gelübdeformel
 
-\*
+vom 28.04.2008 (Stand 01.08.2008)
 
-## vom 16. März 1920
+Der Kantonsrat des Kantons Luzern,
 
-Der Grosse Rat des Kantons Luzern,
+gestützt auf § 11 Absatz 2 des Kantonsratsgesetzes vom 28. Juni 1976[^preamble-1] und auf § 8 Absatz 2 des Beurkundungsgesetzes vom 18. September 1973[^preamble-2],
 
-nach Kenntnisnahme von einer Botschaft des Regierungsrates vom 17. Dezember 1919 , 1
-
-auf Bericht und Antrag einer niedergesetzten Kommission,
+nach Einsicht in die Botschaft des Regierungsrates vom 27. November 2007[^preamble-3],
 
 beschliesst:
 
-### 1. Sämtliche im Organisationsgesetze und im Dekrete über die Abänderung der Amtseide vom 16. April 1848
+[^preamble-1]: SRL Nr. [30](https://srl.lu.ch/data/30/de)
+[^preamble-2]: SRL Nr. [255](https://srl.lu.ch/data/255/de)
+[^preamble-3]: KR 2008 132
 
-2
+## § 1 Zweck <a id="art-1"></a>
 
-## enthaltenen Amtseide seien in ihrer gegenwärtigen Fassung aufgehoben und durch folgende, für die
+<sup>1</sup> Die Verordnung regelt die Ablegung des Eides und des Gelübdes.
 
-3
+## § 2 Eid <a id="art-2"></a>
 
-## Mitglieder aller Behörden und alle Beamten einheitliche Formel ersetzt:
+<sup>1</sup> Der Vorsprecher oder die Vorsprecherin verliest die folgende Eidesformel:
 
-«Ich schwöre, die Rechte und Freiheiten des Volkes und der Bürger zu achten, die Verfassung und verfassungsmässigen Gesetze streng zu befolgen und die Pflichten meines Amtes getreu und gewissenhaft zu erfüllen, so wahr mir Gott helfe.»
+«Sie schwören, die Rechte und Freiheiten des Volkes zu achten, die Verfassung und die Gesetze zu befolgen und die Pflichten Ihres Amtes gewissenhaft zu erfüllen.»
 
-2\.   Diejenigen, welche statt des Eides ein Gelübde ablegen wollen, haben dies in folgender Form zu tun:
+<sup>2</sup> Wer den Eid ablegt, spricht nach dem Verlesen der Eidesformel mit den erhobenen Schwurfingern der rechten Hand:
 
-«Ich gelobe, die Rechte und Freiheiten des Volkes und der Bürger zu achten, die Verfassung und verfassungsmässigen Gesetze streng zu befolgen und die Pflichten meines Amtes getreu und gewissenhaft zu erfüllen.»
+«Das alles schwöre ich, so wahr mir Gott helfe.»
 
-3\.   An Stelle dieses mündlichen Gelübdes kann eine gleichlautende schriftliche Erklärung abgegeben werden.
+## § 3 Gelübde <a id="art-3"></a>
 
-4\.   Die Anwesenden haben der Leistung des Eides oder Gelübdes stehend und entblössten Hauptes beizuwohnen.
+<sup>1</sup> Der Vorsprecher oder die Vorsprecherin verliest die folgende Gelübdeformel:
 
-5\.   Ein Mitglied einer Behörde, welches sich weigert, den vorgeschriebenen Eid oder das Gelübde zu leisten, kann an den Verhandlungen dieser Behörde nicht teilnehmen.
+«Sie geloben, die Rechte und Freiheiten des Volkes zu achten, die Verfassung und die Gesetze zu befolgen und die Pflichten Ihres Amtes gewissenhaft zu erfüllen.»
 
-Ein Beamter, welcher sich weigert, den vorgeschriebenen Eid oder das Gelübde zu leisten, kann sein Amt nicht antreten.
+<sup>2</sup> Wer das Gelübde ablegt, spricht nach dem Verlesen der Gelübdeformel:
 
-6\.   Gegenwärtiges Dekret soll dem Regierungsrate zur Bekanntmachung behufs allgemeiner Nachachtung mitgeteilt und urschriftlich ins Staatsarchiv niedergelegt werden.
+«Das alles gelobe ich.»
 
-Luzern, 16. März 1920
+## § 4 Aufhebung eines Erlasses <a id="art-4"></a>
 
-Namens des Grossen Rates
+<sup>1</sup> Das Dekret betreffend die Abänderung der Amtseide vom 16. März 1920[^art_4-1] wird aufgehoben.
 
-Der Präsident: Felber
+[^art_4-1]: G X 300 (SRL Nr. 55)
 
-Die Sekretäre: Xaver Brunner, Andr. Zimmermann * G X 300. Dieser Erlass ist durch § 11 des Beamtengesetzes (SRL Nr. 51) und die gestützt darauf erlassene Verordnung über die Beeidigung von Behörden und Beamten (SRL Nr. 56) sowie verschiedene weitere Erlasse (SRL Nrn. 30, 31, 43, 50, 150, 225, 260 und 266) weitgehend überholt.
+## § 5 Inkrafttreten <a id="art-5"></a>
 
-1 GR 1919 316
+<sup>1</sup> Die Verordnung tritt gleichzeitig mit der Änderung des Grossratsgesetzes vom 28. April 2008[^art_5-1] in Kraft. Sie ist zu veröffentlichen.
 
-2 SRL Nr. 20
+[^art_5-1]: Diese Änderung trat am 1. August 2008 in Kraft (G 2008 256).
 
-3 G I 45
+K 2008 1160 | G 2008 272
