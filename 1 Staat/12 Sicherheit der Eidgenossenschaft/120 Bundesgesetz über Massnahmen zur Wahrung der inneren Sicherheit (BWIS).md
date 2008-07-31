@@ -3,8 +3,8 @@ sr: "120"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080101/de"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080801/de"
+version_date: "2008-08-01"
 type: "Bundesgesetz"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (BWIS)
 
-vom 21. März 1997 (Stand am 1. Januar 2008)
+vom 21. März 1997 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -312,13 +312,15 @@ Die Kantone erstatten dem Bundesamt unaufgefordert Meldung, wenn sie konkrete Ge
 
 <sup>2</sup> Die Fachstelle teilt der geprüften Person das Ergebnis der Abklärungen und ihre Beurteilung des Sicherheitsrisikos mit. Diese kann innert zehn Tagen Einsicht in die Prüfungsunterlagen nehmen und die Berichtigung falscher Daten verlangen sowie bei Akten des Bundes die Entfernung überholter Daten verlangen oder einen Bestreitungsvermerk anbringen lassen. Für die Einschränkung der Auskunft gilt Artikel 9 DSG[^art_2-1].
 
-<sup>3</sup> Wird die Sicherheitserklärung nicht erteilt oder mit Vorbehalten versehen, so kann die betroffene Person Beschwerde bei einer verwaltungsunabhängigen Beschwerdeinstanz führen.
+<sup>3</sup> Wird die Sicherheitserklärung nicht erteilt oder mit Vorbehalten versehen, so kann die betroffene Person Beschwerde beim Bundesverwaltungsgericht führen.[^art_2-2]
 
 <sup>4</sup> Die Fachstelle unterbreitet ihre Beurteilung des Sicherheitsrisikos schriftlich der Behörde, die für die Wahl oder die Übertragung der Funktion zuständig ist. Die Behörde ist an die Beurteilung der Fachstelle nicht gebunden. Der Bundesrat regelt die Zuständigkeiten bei den Sicherheitsprüfungen nach Artikel 19 Absatz 1 Buchstabe d.
 
-<sup>5</sup> Der Bundesrat regelt die Einzelheiten der Sicherheitsprüfung, insbesondere die Einsichtsrechte der Betroffenen und der ernennenden Behörde, sowie Aufbewahrung, weitere Verwendung und Löschung der Daten. Er ernennt die Beschwerdeinstanz und regelt deren Verfahren.
+<sup>5</sup> Der Bundesrat regelt die Einzelheiten der Sicherheitsprüfung, insbesondere die Einsichtsrechte der Betroffenen und der ernennenden Behörde, sowie Aufbewahrung, weitere Verwendung und Löschung der Daten.[^art_2-3]
 
 [^art_2-1]: SR 235.1
+[^art_2-2]: Fassung gemäss Ziff. II 1 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+[^art_2-3]: Zweiter Satz aufgehoben durch Ziff. II 1 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 ## 5. Abschnitt: Aufgaben zum Schutz von Personen und Gebäuden
 
@@ -409,9 +411,9 @@ Die Kantone treffen in Absprache mit dem Bundesamt die Massnahmen auf ihrem Gebi
 
 <sup>5</sup> Das Bundesamt verfügt die Ausreisebeschränkung. Die Kantone und die Zentralstelle können Ausreisebeschränkungen beantragen.
 
-<sup>6</sup> Die Ausreisebeschränkung wird im Fahndungssystem RIPOL (Art. 351bis StGB[^art_2-2]) ausgeschrieben.
+<sup>6</sup> Die Ausreisebeschränkung wird im Fahndungssystem RIPOL (Art. 351bis StGB[^art_2-4]) ausgeschrieben.
 
-[^art_2-2]: SR 311.0. Mit Inkrafttreten der Revision vom 13. Dez. 2002 des Strafgesetzbuches (BBl 2002 8240) wird Art. 351bis zu Art. 349.
+[^art_2-4]: SR 311.0. Mit Inkrafttreten der Revision vom 13. Dez. 2002 des Strafgesetzbuches (BBl 2002 8240) wird Art. 351bis zu Art. 349.
 
 ### Art. 24*d*[^art_24dmeldeauflage-1] Meldeauflage <a id="art-24d"></a>
 
@@ -458,7 +460,7 @@ Einer Beschwerde gegen eine Verfügung über Massnahmen nach den Artikeln 24*b*�
 
 <sup>1</sup> Die Kantone bezeichnen die zuständige Behörde für die Massnahmen nach den Artikeln 24*b*, 24*d* und 24*e*.
 
-<sup>2</sup> Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen nach diesem Abschnitt auf die Strafdrohung von Artikel 292 des Strafgesetzbuches[^art_2-3] hin.
+<sup>2</sup> Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen nach diesem Abschnitt auf die Strafdrohung von Artikel 292 des Strafgesetzbuches[^art_2-5] hin.
 
 <sup>3</sup> Die Kantone melden dem Bundesamt:
 
@@ -466,7 +468,7 @@ Einer Beschwerde gegen eine Verfügung über Massnahmen nach den Artikeln 24*b*�
 - b. Verstösse gegen Massnahmen nach den Artikeln 24*b*, 24*d* und 24*e* sowie die entsprechenden Strafentscheide;
 - c. die von ihnen festgelegten Rayons.
 
-[^art_2-3]: SR 311.0
+[^art_2-5]: SR 311.0
 
 ## 6. Abschnitt: Organisatorische Bestimmungen
 
