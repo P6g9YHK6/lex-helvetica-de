@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [314.1](314.1%20Gesetz%20%C3%BCber%20die%20kantonale%20Mittelschule%20%28Mittelschulgesetz%29.md) | Gesetz über die kantonale Mittelschule | Mittelschulgesetz | 2002-08-01 | 2007-08-01 |
 | [314.11](314.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20kantonale%20Mittelschule%20%28Mittelschulverordnung%2C%20MSV%29.md) | Vollzugsverordnung zum Gesetz über die kantonale Mittelschule | Mittelschulverordnung, MSV | 2002-08-01 | 2008-08-01 |
-| [314.12](314.12%20Vollzugsverordnung%20betreffend%20die%20Maturit%C3%A4tspr%C3%BCfung%20%28Kantonale%20Maturit%C3%A4tsverordnung%29.md) | Vollzugsverordnung betreffend die Maturitätsprüfung | Kantonale Maturitätsverordnung | 2007-08-01 | 2007-08-01 |
+| [314.12](314.12%20Vollzugsverordnung%20betreffend%20die%20Maturit%C3%A4tspr%C3%BCfung%20%28Kantonale%20Maturit%C3%A4tsverordnung%29.md) | Vollzugsverordnung betreffend die Maturitätsprüfung | Kantonale Maturitätsverordnung | 2007-08-01 | 2008-08-01 |
 | [314.21](314.21%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement MAR | 1995-08-01 | 1995-08-01 |
