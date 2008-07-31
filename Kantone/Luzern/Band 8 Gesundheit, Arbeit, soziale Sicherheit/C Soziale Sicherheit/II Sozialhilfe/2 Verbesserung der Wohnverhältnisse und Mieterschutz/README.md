@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [897](897%20Gesetz%20%C3%BCber%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md) | Gesetz über Wohnbau- und Eigentumsförderung |  | 2001-01-01 | 2001-01-01 |
+| [897](897%20Gesetz%20%C3%BCber%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md) | Gesetz über Wohnbau- und Eigentumsförderung |  | 2001-01-01 | 2008-08-01 ([LU 2008-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/711/pdf_file)) |
 | [898](898%20Gesetz%20%C3%BCber%20die%20Erhaltung%20von%20Wohnraum.md) | Gesetz über die Erhaltung von Wohnraum |  | 1990-05-01 | 2007-01-01 ([LU 2006-59](https://srl.lu.ch/api/de/change_documents/file_dictionaries/944/pdf_file)) |
 | [897a](897a%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%28Verordnung%20I%20zum%20Gesetz%20%C3%BCber%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung%29.md) | Verordnung über die Förderung des preisgünstigen Wohnungsbaus, der Erneuerung bestehender Wohnungen und des Erwerbs von Wohnungs- und Hauseigentum | Verordnung I zum Gesetz über Wohnbau- und Eigentumsförderung | 2003-10-01 | 2008-01-01 ([LU 2007-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
 | [897b](897b%20Verordnung%20%C3%BCber%20die%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20in%20Berggebieten%20%28VWBV%29.md) | Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten | VWBV | 2004-04-01 | 2008-01-01 ([LU 2007-85](https://srl.lu.ch/api/de/change_documents/file_dictionaries/858/pdf_file)) |
