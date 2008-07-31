@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [35](35%20Gesch%C3%A4ftsordnung%20des%20Regierungsrates%20%28GORR%29.md) | Geschäftsordnung des Regierungsrates | GORR | 2005-08-01 | 2008-08-01 |
 | [36](36%20Verordnung%20%C3%BCber%20die%20Organisation%2C%20die%20F%C3%BChrung%20und%20die%20Kontrolle%E2%80%A6%20%28Organisationsverordnung%2C%20OV%29.md) | Verordnung über die Organisation, die Führung und die Kontrolle der kantonalen Verwaltung | Organisationsverordnung, OV | 2005-06-01 | 2008-08-01 |
-| [37](37%20Verordnung%20%C3%BCber%20die%20Aufgaben%20der%20Departemente%20und%20der%20Staatskanzlei%20sowie%20die%20Gliederung%E2%80%A6.md) | Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen |  | 2006-04-01 | 2008-01-01 |
+| [37](37%20Verordnung%20%C3%BCber%20die%20Aufgaben%20der%20Departemente%20und%20der%20Staatskanzlei%20sowie%20die%20Gliederung%E2%80%A6.md) | Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen |  | 2006-04-01 | 2008-08-01 |
 | [38](38%20Kantonales%20Gesetz%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20%28Kantonales%20Datenschutzgesetz%2C%20KDSG%29.md) | Kantonales Gesetz über den Schutz von Personendaten | Kantonales Datenschutzgesetz, KDSG | 2005-07-01 | 2008-01-01 |
 | [37a](37a%20Verordnung%20%C3%BCber%20die%20Zuordnung%20der%20Anstalten%20zu%20den%20Departementen.md) | Verordnung über die Zuordnung der Anstalten zu den Departementen |  | 2003-07-01 | 2008-01-01 |
 | [38b](38b%20Kantonale%20Datenschutzverordnung%20%28KDSV%29.md) | Kantonale Datenschutzverordnung | KDSV | 2005-10-01 | 2008-01-01 ([LU 2007-31](https://srl.lu.ch/api/de/change_documents/file_dictionaries/806/pdf_file)) |
