@@ -3,7 +3,7 @@ canton: "LU"
 nr: "601"
 title: "Staatsbeitragsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/601"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1996-09-17"
 in_force_since: "1997-01-01"
@@ -88,9 +88,7 @@ c.    die zweckentsprechende Verwendung der Finanzhilfe gewährleisten, namentli
 
 <sup>1</sup> Bestimmungen über Staatsbeiträge sind nach folgenden Grundsätzen auszugestalten:
 
-a.    Die Ziele sind im Erlass zu umschreiben.
-
-b.   Die Lenkung der Ausgaben für Staatsbeiträge ist durch Kreditvorbehalte und Höchstsätze in den Beitragserlassen sicherzustellen.
+a.    Die Ziele sind im Erlass zu umschreiben. b.   Die Lenkung der Ausgaben für Staatsbeiträge ist durch Kreditvorbehalte und Höchstsätze in den Beitragserlassen sicherzustellen.
 
 c.    Staatsbeitragsrecht für Finanzhilfen ist in der Regel zu befristen.
 
@@ -120,9 +118,9 @@ III. Allgemeine Bestimmungen für die Staatsbeiträge
 
 ## § 8 Voraussetzungen <a id="art-8"></a>
 
-<sup>1</sup> Staatsbeiträge setzen voraus, dass
+<sup>1</sup> Staatsbeiträge setzen voraus, dass a.    eine genügende Rechtsgrundlage besteht,
 
-a.    eine genügende Rechtsgrundlage besteht, b.   ein schriftliches Gesuch eingereicht und
+b.   ein schriftliches Gesuch eingereicht und
 
 c.    die Gewähr für eine sachgerechte und wirtschaftliche Erfüllung der Aufgaben und allfälliger Bedingungen und Auflagen geboten wird.
 
@@ -340,11 +338,11 @@ IV. Steuerung der Staatsbeiträge und Erfolgskontrollen
 
 <sup>2</sup> Sie unterziehen die einzelnen Staatsbeitragsverhältnisse regelmässig einer Erfolgskontrolle.
 
-<sup>3</sup> Sie unterbreiten die Ergebnisse der Erfolgskontrollen mit ihren Anträgen dem Regierungsrat. Dieser trifft die notwendigen Massnahmen und erstattet dem Grossen Rat periodisch Bericht über das Ergebnis der Prüfung.
+<sup>3</sup> Sie unterbreiten die Ergebnisse der Erfolgskontrollen mit ihren Anträgen dem Regierungsrat. Dieser trifft die notwendigen Massnahmen und erstattet dem Kantonsrat <sup>2</sup>    periodisch Bericht über das Ergebnis der Prüfung.
 
 ## § 33 Kürzung von Staatsbeiträgen <a id="art-33"></a>
 
-<sup>1</sup> Damit sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben, kann der Grosse Rat in Gesetzen oder Dekreten festgelegte Beitragssätze mit Dekret bis zu 20 Prozent kürzen.
+<sup>1</sup> Damit sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben, kann der Kantonsrat in Gesetzen oder Dekreten festgelegte Beitragssätze mit Dekret bis zu 20 Prozent kürzen.
 
 <sup>2</sup> Den Kürzungen gehen in der Regel Erfolgskontrollen voraus.
 
@@ -354,17 +352,19 @@ IV. Steuerung der Staatsbeiträge und Erfolgskontrollen
 
 <sup>5</sup> Das Dekret gilt für zwei Jahre. Es kann verlängert werden.
 
-<sup>6</sup> Der Regierungsrat kann die im Rahmen einer Programmvereinbarung zugesicherten Beiträge maximal im gleichen Umfang kürzen, wie der Bund seine Beiträge an den Kanton kürzt. <sup>2</sup> V. Zuständigkeit, Rechtsschutz und Strafen
+<sup>6</sup> Der Regierungsrat kann die im Rahmen einer Programmvereinbarung zugesicherten Beiträge maximal im gleichen Umfang kürzen, wie der Bund seine Beiträge an den Kanton kürzt. <sup>3</sup>
+
+V. Zuständigkeit, Rechtsschutz und Strafen
 
 ## § 34 Zuständigkeit <a id="art-34"></a>
 
-Über Gesuche um Staatsbeiträge entscheidet der Regierungsrat, soweit nicht aufgrund von § 36 Absatz 4 des Finanzhaushaltgesetzes vom 13. September 1977 <sup>3</sup>    eine andere Zuständigkeit festgelegt ist.
+Über Gesuche um Staatsbeiträge entscheidet der Regierungsrat, soweit nicht aufgrund von § 36 Absatz 4 des Finanzhaushaltgesetzes vom 13. September 1977 <sup>4</sup>    eine andere Zuständigkeit festgelegt ist.
 
 ## § 35 Rechtsschutz <a id="art-35"></a>
 
-<sup>1</sup> Entscheide können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>4</sup>    angefochten werden.
+<sup>1</sup> Entscheide können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>5</sup>    angefochten werden.
 
-<sup>2</sup> Für Streitigkeiten aus Verträgen ist die verwaltungsgerichtliche Klage nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege <sup>4</sup>    gegeben.
+<sup>2</sup> Für Streitigkeiten aus Verträgen ist die verwaltungsgerichtliche Klage nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege <sup>5</sup>    gegeben.
 
 ## § 36 Strafbestimmung <a id="art-36"></a>
 
@@ -388,11 +388,11 @@ VI. Schlussbestimmungen
 
 Folgende Erlasse werden geändert:
 
-a. Finanzhaushaltgesetz vom 13. September 1977 <sup>5</sup>
+a. Finanzhaushaltgesetz vom 13. September 1977 <sup>6</sup> § 14 Absatz 2f (neu)
 
-§ 14 Absatz 2f (neu)
+<sup>2</sup> Die Staatsrechnung enthält namentlich:
 
-<sup>2</sup> Die Staatsrechnung enthält namentlich: f.    eine Übersicht über die zugesicherten Staatsbeiträge,
+f.    eine Übersicht über die zugesicherten Staatsbeiträge,
 
 Der bisherige Unterabsatz f wird zu Unterabsatz g.
 
@@ -404,13 +404,13 @@ Für die Ausrichtung von Staatsbeiträgen gelten die Vorschriften des Staatsbeit
 
 werden aufgehoben.
 
-b. Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 <sup>6</sup>
+b. Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 <sup>7</sup>
 
 § 35 Absatz 2
 
 <sup>2</sup> Das Nähere regelt das Staatsbeitragsgesetz vom 17. September 1996.
 
-c. Sozialhilfegesetz vom 24. Oktober 1989 <sup>7</sup>
+c. Sozialhilfegesetz vom 24. Oktober 1989 <sup>8</sup>
 
 § 68 Verjährung
 
@@ -422,31 +422,31 @@ Das Gesetz ist auf alle Verfahren anzuwenden, die im Zeitpunkt des Inkrafttreten
 
 ## § 39 Inkrafttreten <a id="art-39"></a>
 
-Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendum <sup>8</sup>   .
+Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendum <sup>9</sup>   .
 
 Luzern, 17. September 1996
 
-Im Namen des Grossen Rates
-
-Der Präsident: Oswin Bättig
+Im Namen des Grossen Rates Der Präsident: Oswin Bättig
 
 Der Staatsschreiber: Viktor Baumeler * K 1996 2542 und G 1996 275
 
 1 GR 1996 466
 
-2 Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+2 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 32 und 33 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 
-3 SRL Nr. 600
+3 Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-4 SRL Nr. 40
+4 SRL Nr. 600
 
-5 SRL Nr. 600
+5 SRL Nr. 40
 
-6 SRL Nr. 709a
+6 SRL Nr. 600
 
-7 SRL Nr. 892
+7 SRL Nr. 709a
 
-8 Die Referendumsfrist lief am 20. November 1996 unbenützt ab (K 1996 3207). Tabelle der Änderungen des Staatsbeitragsgesetzes vom 17. September 1996 (G 1996 275)
+8 SRL Nr. 892
+
+9 Die Referendumsfrist lief am 20. November 1996 unbenützt ab (K 1996 3207). Tabelle der Änderungen des Staatsbeitragsgesetzes vom 17. September 1996 (G 1996 275)
 
 | Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
 |---|---|---|---|

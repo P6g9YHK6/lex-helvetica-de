@@ -4,7 +4,7 @@ nr: "2"
 title: "Bürgerrechtsgesetz"
 short: "KBüG"
 link: "https://srl.lu.ch/app/de/texts_of_law/2"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2017-05-15"
 in_force_since: "2005-01-01"
@@ -17,9 +17,7 @@ vom 21. November 1994<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf § 48 der Staatsverfassung <sup>1</sup>    und auf die Artikel 6 Absatz 2 und 29 Absatz 2 des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts <sup>2</sup>   ,
-
-nach Einsicht in die Botschaften des Regierungsrates vom 15. Dezember 1992 und vom 3. Mai 1994 <sup>3</sup>   ,
+nach Einsicht in die Botschaften des Regierungsrates vom 15. Dezember 1992 und vom 3. Mai 1994 <sup>1</sup>   , <sup>2</sup>
 
 beschliesst:
 
@@ -31,11 +29,11 @@ Die nachstehenden Begriffe haben im Bürgerrechtsgesetz folgende Bedeutung:
 
 a.    Kantonsbürgerrecht: Bürgerrecht des Kantons Luzern,
 
-b.   Gemeindebürgerrecht: Bürgerrecht in einer luzernischen Bürgergemeinde oder, wo diese aufgelöst ist, in einer luzernischen Einwohnergemeinde, <sup>4</sup>
+b.   Gemeindebürgerrecht: Bürgerrecht in einer luzernischen Einwohnergemeinde, <sup>4</sup>
 
 c.    Korporationsbürgerrecht: Bürgerrecht in einer luzernischen Personalkorporationsgemeinde,
 
-d.   Gemeinden sind die Bürgergemeinden oder, wo diese aufgelöst sind, die Einwohnergemeinden, <sup>4</sup>
+d.   Gemeinden sind die Einwohnergemeinden, <sup>4</sup>
 
 e.    Bundesgesetz: Bundesgesetz über Erwerb und Verlust des Schweizer Bürgerrechts vom 29. September 1952 <sup>5</sup>   .
 
@@ -49,7 +47,9 @@ Dieses Gesetz gilt für den Erwerb und den Verlust des Kantonsbürgerrechts, des
 
 <sup>2</sup> Das Einbürgerungsverfahren richtet sich nach den Mindestvorschriften der Bundesgesetzgebung über das Schweizer Bürgerrecht und nach den Bestimmungen des vorliegenden Gesetzes.
 
-II. Erwerb und Verlust des Kantons- und Gemeindebürgerrechts durch behördlichen Beschluss 1. Allgemeines
+II. Erwerb und Verlust des Kantons- und Gemeindebürgerrechts durch behördlichen Beschluss
+
+1\. Allgemeines
 
 ## § 4 Grundsatz <a id="art-4"></a>
 
@@ -87,7 +87,9 @@ Schweizer und Schweizerinnen erwerben das Kantonsbürgerrecht mit der Erteilung 
 
 ## § 10 Ausländer und Ausländerinnen <a id="art-10"></a>
 
-Ausländern und Ausländerinnen erteilt das Justiz- und Sicherheitsdepartement <sup>7</sup>    das Kantonsbürgerrecht aufgrund des von einer Gemeinde zugesicherten Gemeindebürgerrechts, wenn die Voraussetzungen gemäss § 13 erfüllt sind und die eidgenössische Einbürgerungsbewilligung vorliegt. b. Gemeindebürgerrecht
+Ausländern und Ausländerinnen erteilt das Justiz- und Sicherheitsdepartement <sup>7</sup>    das Kantonsbürgerrecht aufgrund des von einer Gemeinde zugesicherten Gemeindebürgerrechts, wenn die Voraussetzungen gemäss § 13 erfüllt sind und die eidgenössische Einbürgerungsbewilligung vorliegt.
+
+b. Gemeindebürgerrecht
 
 ## § 11 Gesuch <a id="art-11"></a>
 
@@ -245,7 +247,7 @@ IV. Verfahren
 
 a.    die Gemeindeversammlung für die Zusicherung des Gemeindebürgerrechts an ausländische Gesuchsteller und Gesuchstellerinnen gemäss § 13;
 
-b.   der Gemeinde- oder der Bürgerrat für die
+b.   der Gemeinderat für die
 
 –    Erteilung des Gemeindebürgerrechts an schweizerische Gesuchsteller und Gesuchstellerinnen gemäss § 12,
 
@@ -267,7 +269,7 @@ d.   das Justiz- und Sicherheitsdepartement für die
 
 –    Nichtigerklärung nach Artikel 41 Absatz 2 des Bundesgesetzes.
 
-<sup>2</sup> Die Stimmberechtigten können das Recht auf Erteilung des Gemeindebürgerrechts gemäss den Unterabsätzen 1a und b ganz oder teilweise dem Gemeinde- oder dem Bürgerrat, der Gemeindeversammlung, dem Gemeindeparlament oder einer durch die Gemeinde geschaffenen Kommission übertragen.
+<sup>2</sup> Die Stimmberechtigten können das Recht auf Erteilung des Gemeindebürgerrechts gemäss den Unterabsätzen 1a und b ganz oder teilweise dem Gemeinderat, der Gemeindeversammlung, dem Gemeindeparlament oder einer durch die Gemeinde geschaffenen Kommission übertragen. <sup>17</sup>
 
 <sup>3</sup> Die Stimmberechtigten können das Recht auf Erteilung des Korporationsbürgerrechts gemäss Unterabsatz 1c der Korporationsversammlung oder einer durch die Korporationsgemeinde geschaffenen Kommission übertragen.
 
@@ -301,7 +303,7 @@ Die Gesuchsteller und Gesuchstellerinnen sowie die in die Einbürgerung miteinbe
 
 ## § 35 Verfahrensordnung <a id="art-35"></a>
 
-<sup>1</sup> Soweit das Justiz- und Sicherheitsdepartement, der Gemeinderat, der Bürgerrat, der Korporationsrat oder eine Kommission gemäss § 30 Absätze 2 und 3 gestützt auf dieses Gesetz entscheiden, ist das Verwaltungsrechtspflegegesetz sinngemäss anwendbar.
+<sup>1</sup> Soweit das Justiz- und Sicherheitsdepartement, der Gemeinderat, der Korporationsrat oder eine Kommission gemäss § 30 Absätze 2 und 3 gestützt auf dieses Gesetz entscheiden, ist das Verwaltungsrechtspflegegesetz sinngemäss anwendbar. <sup>19</sup>
 
 <sup>2</sup> Gegen Entscheide aufgrund dieses Gesetzes ist die Verwaltungsgerichtsbeschwerde ausgeschlossen.
 
@@ -313,11 +315,11 @@ V. Schlussbestimmungen
 
 ## § 37 Aufhebung von Erlassen <a id="art-37"></a>
 
-Alle diesem Gesetz widersprechenden Vorschriften, insbesondere das Bürgerrechtsgesetz vom 29. Dezember 1922 <sup>19</sup>    und die sich darauf beziehende Verordnung <sup>20</sup>   , sowie das Gesetz über die Einführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 9. Oktober 1956 <sup>21</sup>    werden aufgehoben.
+Alle diesem Gesetz widersprechenden Vorschriften, insbesondere das Bürgerrechtsgesetz vom 29. Dezember 1922 <sup>20</sup>    und die sich darauf beziehende Verordnung <sup>21</sup>   , sowie das Gesetz über die Einführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 9. Oktober 1956 <sup>22</sup>    werden aufgehoben.
 
 ## § 38 Änderung des Gemeindegesetzes <a id="art-38"></a>
 
-Das Gemeindegesetz vom 9. Oktober 1962 <sup>22</sup>    wird wie folgt geändert:
+Das Gemeindegesetz vom 9. Oktober 1962 <sup>23</sup>    wird wie folgt geändert:
 
 § 40 Unterabsatz 1d
 
@@ -333,7 +335,7 @@ Einbürgerungsgesuche, die beim Inkrafttreten dieses Gesetzes noch nicht entschi
 
 ## § 41 Inkrafttreten <a id="art-41"></a>
 
-Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum  <sup>23</sup>   .
+Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum  <sup>24</sup>   .
 
 Luzern, 21. November 1994
 
@@ -343,13 +345,11 @@ Der Präsident: Anton F. Steffen
 
 Der Staatsschreiber: Viktor Baumeler * K 1994 3261 und G 1995 21
 
-1 SRL Nr. 1
+1 GR 1993 98 und 1994 765
 
-2 SR 141.0
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
-3 GR 1993 98 und 1994 765
-
-4 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+4 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
 5 SR 141.0
 
@@ -375,26 +375,28 @@ Der Staatsschreiber: Viktor Baumeler * K 1994 3261 und G 1995 21
 
 16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-17 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
+17 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
 18 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
 
-19G X 487 (SRL Nr. 2)
+19 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
-20 V XV 647 (SRL Nr. 3)
+20 G X 487 (SRL Nr. 2)
 
-21 G XV 164 (SRL Nr. 4)
+21 V XV 647 (SRL Nr. 3)
 
-22 SRL Nr. 150
+22 G XV 164 (SRL Nr. 4)
 
-23 Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325). Tabelle der Änderungen des Bürgerrechtsgesetzes vom 21. November 1994 (G 1995 21)
+23 SRL Nr. 150
 
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der | |
-|---|---|---|---|---|---|---|
+24 Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325). Tabelle der Änderungen des Bürgerrechtsgesetzes vom 21. November 1994 (G 1995 21)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
 | Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
 | 1.  Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | § 1 | geändert |
 | 2.  Änderung | 11. 9. 06 | K 2006 2143 | G 2006 273 | Titel vor § 18, § 18 | aufgehoben |
 | §§ 30, 33 | geändert |
-| 3. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 11, 14, 16, 17, 19, | geändert |
-
-20, 27, 28
+| 3.  Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 11, 14, 16, 17, 19, 20, 27, 28 | geändert |
+| 4.  Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+| 5.  Änderung | 28. 4. 08 | K 2008 1187 | G 2008 294 | §§ 1, 30, 35 | geändert |
