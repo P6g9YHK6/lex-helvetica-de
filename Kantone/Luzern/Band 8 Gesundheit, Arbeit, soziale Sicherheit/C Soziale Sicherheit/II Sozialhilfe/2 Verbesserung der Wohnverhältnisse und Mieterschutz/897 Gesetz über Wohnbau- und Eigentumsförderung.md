@@ -3,44 +3,39 @@ canton: "LU"
 nr: "897"
 title: "Gesetz über Wohnbau- und Eigentumsförderung"
 link: "https://srl.lu.ch/app/de/texts_of_law/897"
-version_date: "2001-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2001-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Gesetz über Wohnbau- und Eigentumsförderung
+# Gesetz über Wohnbau- und Eigentumsförderung
 
-\* vom 28. Juni 1983
+vom 28.06.1983 (Stand 01.08.2008)
 
 Der Grosse Rat des Kantons Luzern,
 
-<sup>1</sup> , nach Einsicht in die Botschaft des Regierungsrates vom 15. November 1982
+nach Einsicht in die Botschaft des Regierungsrates vom 15. November 1982[^preamble-1],
 
 beschliesst:
 
-# § 1 Zweck <a id="art-1"></a>
+[^preamble-1]: GR 1983 67
+
+## § 1 Zweck <a id="art-1"></a>
 
 <sup>1</sup> Das Gesetz bezweckt die Förderung des Wohnungsbaues und des Erwerbs von Wohnungs- und Hauseigentum vornehmlich für Bevölkerungskreise in beschränkten finanziellen Verhältnissen, insbesondere für Familien, Betagte und Invalide.
 
 <sup>2</sup> Zu diesem Zweck kann der Kanton, je nach Wohnungsmarkt- und Wirtschaftslage, Massnahmen treffen, um
 
-a.    den Bau von preisgünstigen Wohnungen zu fördern,
-
-b.   die Erneuerung bestehender Wohnungen zu unterstützen,
-
-c.    die Wohnverhältnisse in Berggebieten zu verbessern,
-
-d.   die Wohnverhältnisse in landwirtschaftlichen Betrieben zu verbessern,
-
-e.    den Erwerb von Wohnungs- und Hauseigentum zu fördern,
-
-f.    den Erwerb und die Erschliessung von Land für den Wohnungsbau zu fördern,
-
-g.    Dachorganisationen und Bauträger des gemeinnützigen Wohnungsbaues zu fördern,
-
-h.   durch Förderung des Wohnungsbaues Arbeitsplätze zu erhalten.
+- a. den Bau von preisgünstigen Wohnungen zu fördern,
+- b. die Erneuerung bestehender Wohnungen zu unterstützen,
+- c. die Wohnverhältnisse in Berggebieten zu verbessern,
+- d. die Wohnverhältnisse in landwirtschaftlichen Betrieben zu verbessern,
+- e. den Erwerb von Wohnungs- und Hauseigentum zu fördern,
+- f. den Erwerb und die Erschliessung von Land für den Wohnungsbau zu fördern,
+- g. Dachorganisationen und Bauträger des gemeinnützigen Wohnungsbaues zu fördern,
+- h. durch Förderung des Wohnungsbaues Arbeitsplätze zu erhalten.
 
 <sup>3</sup> Leistungen aufgrund dieses Gesetzes können nicht für Zweit- und Ferienwohnungen beansprucht werden.
 
@@ -54,21 +49,20 @@ h.   durch Förderung des Wohnungsbaues Arbeitsplätze zu erhalten.
 
 <sup>1</sup> Als gemeinnützig gelten Organisationen und Träger, deren Tätigkeit nicht gewinnstrebig ist und deren statutarischer Zweck auf die Deckung des Bedarfs an preisgünstigen Wohnungen ausgerichtet ist.
 
-Die Statuten müssen vorsehen, dass ein allfälliger Gewinn bzw. Erlös bei einer Liquidation des Trägers oder der Organisation zweckgebunden verwendet wird.
+<sup>2</sup> Die Statuten müssen vorsehen, dass ein allfälliger Gewinn bzw. Erlös bei einer Liquidation des Trägers oder der Organisation zweckgebunden verwendet wird.
 
-<sup>3</sup> Statuten und Statutenänderungen sind dem Finanzdepartement<sup>2</sup>  zur Genehmigung vorzulegen.
+<sup>3</sup> Statuten und Statutenänderungen sind dem Finanzdepartement[^art_3-1] zur Genehmigung vorzulegen.
+
+[^art_3-1]: Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde die Bezeichnung «Baudepartement» durch «Finanzdepartement» ersetzt.
 
 ## § 4 Massnahmen <a id="art-4"></a>
 
 <sup>1</sup> Zur Erreichung des Zweckes können insbesondere:
 
-a.    Nachgangshypotheken vermittelt und verbürgt werden,
-
-b.   Kapitalzinsbeiträge geleistet werden,
-
-c.    Baukostenbeiträge ausgerichtet werden,
-
-d.   zinsgünstige oder zinslose Darlehen gewährt werden.
+- a. Nachgangshypotheken vermittelt und verbürgt werden,
+- b. Kapitalzinsbeiträge geleistet werden,
+- c. Baukostenbeiträge ausgerichtet werden,
+- d. zinsgünstige oder zinslose Darlehen gewährt werden.
 
 <sup>2</sup> Die einzelnen Massnahmen können nur im Rahmen der verfügbaren Kredite durchgeführt werden.
 
@@ -84,17 +78,23 @@ d.   zinsgünstige oder zinslose Darlehen gewährt werden.
 
 ## § 6 Eigene Massnahmen der Gemeinden <a id="art-6"></a>
 
-Die Gemeinden können unabhängig oder ergänzend zu denjenigen des Kantons eigene Massnahmen im Sinne von § 1 dieses Gesetzes treffen. Sie können hiefür eigene Vorschriften erlassen und die Bestimmungen dieses Gesetzes sinngemäss als anwendbar erklären.
+<sup>1</sup> Die Gemeinden können unabhängig oder ergänzend zu denjenigen des Kantons eigene Massnahmen im Sinne von § 1 dieses Gesetzes treffen. Sie können hiefür eigene Vorschriften erlassen und die Bestimmungen dieses Gesetzes sinngemäss als anwendbar erklären.
 
 ## § 7 Zuständigkeiten <a id="art-7"></a>
 
-<sup>1</sup> Der Grosse Rat bewilligt durch Dekrete die finanziellen Mittel für die einzelnen Massnahmen. Baukostenbeiträge werden über den Voranschlag festgesetzt.
+<sup>1</sup> Der Kantonsrat bewilligt die finanziellen Mittel für die einzelnen Massnahmen im Rahmen seiner Finanzkompetenzen. Baukostenbeiträge werden über den Voranschlag festgesetzt.
 
 <sup>2</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnungen, so insbesondere:
 
+- a. den Kreis der Leistungsempfänger,
+- b. die Art und den Umfang der einzelnen Leistungen,
+- c. die Voraussetzungen für Leistungen,
+- d. die Auflagen und Bedingungen,
+- e. das Verfahren.
+
 ## § 8 Zweckerhaltung und Sicherstellung <a id="art-8"></a>
 
-Für Objekte, für die Leistungen aus diesem Gesetz beansprucht werden, kann ein auf höchstens 25 Jahre befristetes Zweckentfremdungsverbot festgelegt werden. Die Handänderung eines Objektes, das mit einem Zweckentfremdungsverbot belegt ist, bedarf der schriftlichen Zustimmung des Kantons und der Standortgemeinde.
+<sup>1</sup> Für Objekte, für die Leistungen aus diesem Gesetz beansprucht werden, kann ein auf höchstens 25 Jahre befristetes Zweckentfremdungsverbot festgelegt werden. Die Handänderung eines Objektes, das mit einem Zweckentfremdungsverbot belegt ist, bedarf der schriftlichen Zustimmung des Kantons und der Standortgemeinde.
 
 <sup>2</sup> Zur Sicherung des Zweckes kann sich der Kanton für bestimmte Massnahmen ein auf höchstens 25 Jahre befristetes Kaufs- und Vorkaufsrecht zu den Selbstkosten, erhöht um den Mehrwert des Eigenkapitals, vorbehalten. Eine auf diese Weise erworbene Liegenschaft ist der Standortgemeinde oder Trägern des gemeinnützigen Wohnungsbaues zu den gleichen Bedingungen abzutreten.
 
@@ -112,9 +112,9 @@ Für Objekte, für die Leistungen aus diesem Gesetz beansprucht werden, kann ein
 
 ## § 10 Gesetzliches Pfandrecht <a id="art-10"></a>
 
-Für Rückforderungen im Sinne von § 8 Abs. 4 und § 9 Abs. 2 dieses Gesetzes besteht ein gesetzliches, den eingetragenen Belastungen .
+<sup>1</sup> Für Rückforderungen im Sinne von § 8 Abs. 4 und § 9 Abs. 2 dieses Gesetzes besteht ein gesetzliches, den eingetragenen Belastungen nachgehendes Pfandrecht der Gemeinwesen gemäss Art. 836 des Schweizerischen Zivilgesetzbuches[^art_10-1].
 
-<sup>3</sup> nachgehendes Pfandrecht der Gemeinwesen gemäss Art. 836 des Schweizerischen Zivilgesetzbuches
+[^art_10-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
 
 ## § 11 Anmerkung im Grundbuch <a id="art-11"></a>
 
@@ -122,86 +122,51 @@ Für Rückforderungen im Sinne von § 8 Abs. 4 und § 9 Abs. 2 dieses Gesetzes b
 
 <sup>2</sup> Anmerkungen nach diesem Gesetz sind gebührenfrei.
 
+## § 12 Finanzierung <a id="art-12"></a>
+
+<sup>1</sup> Die dem Kanton aus diesem Gesetz erwachsenden Ausgaben sind in den Staatsvoranschlag aufzunehmen.
+
 ## § 13 Vollzug <a id="art-13"></a>
 
-Der Regierungsrat vollzieht das Gesetz. Er kann das zuständige Departement oder das zuständige Verwaltungsorgan mit dem Vollzug beauftragen. Er wählt als beratendes Organ eine Wohnbaukommission<sup>5</sup>.
+<sup>1</sup> Der Regierungsrat vollzieht das Gesetz. Er kann das zuständige Departement oder das zuständige Verwaltungsorgan mit dem Vollzug beauftragen. Er wählt als beratendes Organ eine Wohnbaukommission.
 
 <sup>2</sup> Die Gemeinden können zur Mitwirkung beim Vollzug herangezogen werden.
 
 <sup>3</sup> Der Kanton arbeitet mit den interessierten Organisationen zusammen.
 
-## 11
-
-### § 14 Aufhebung von Erlassen; Übergangsbestimmung <a id="art-14"></a>
+## § 14 Aufhebung von Erlassen; Übergangsbestimmung <a id="art-14"></a>
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden folgende Vorschriften aufgehoben:
 
-<sup>6</sup> , a.    Gesetz über die Arbeitsbeschaffungsmassnahmen vom 7. Februar 1945
-
-b.   Dekret über die Durchführung einer Wohnbau-Hilfsaktion zur Beschaffung von Wohnungen zu verbilligten Mietzinsen vom 29. Juni 1954 ,
-
-<sup>7</sup>
-
-,
-
-<sup>8</sup> c.    Dekret über Massnahmen zur Förderung des sozialen Wohnungsbaues vom 1. Juli 1958
-
-,
-
-<sup>9</sup> d.   Dekret über die zusätzliche Förderung des Wohnungsbaues vom 21. April 1959
-
-,
-
-<sup>10</sup> e.    Dekret über Massnahmen zur Förderung des Wohnungsbaues vom 8. März 1966
-
-. f.    sämtliche Paragraphen des Dekretes über Massnahmen zur Förderung des Wohnungsbaues vom 19. April 1971, ausgenommen § 9
+- a. Gesetz über die Arbeitsbeschaffungsmassnahmen vom 7. Februar 1945[^art_14-1],
+- b. Dekret über die Durchführung einer Wohnbau-Hilfsaktion zur Beschaffung von Wohnungen zu verbilligten Mietzinsen vom 29. Juni 1954[^art_14-2],
+- c. Dekret über Massnahmen zur Förderung des sozialen Wohnungsbaues vom 1. Juli 1958[^art_14-3],
+- d. Dekret über die zusätzliche Förderung des Wohnungsbaues vom 21. April 1959[^art_14-4],
+- e. Dekret über Massnahmen zur Förderung des Wohnungsbaues vom 8. März 1966[^art_14-5],
+- f. sämtliche Paragraphen des Dekretes über Massnahmen zur Förderung des Wohnungsbaues vom 19. April 1971, ausgenommen § 9[^art_14-6].
 
 <sup>2</sup> Für Leistungsverhältnisse, die gestützt auf diese Vorschriften begründet wurden, behalten diese ihre Gültigkeit.
 
-### § 15 Inkrafttreten <a id="art-15"></a>
+[^art_14-1]: G XIII 145
+[^art_14-2]: G XV 29
+[^art_14-3]: G XV 427
+[^art_14-4]: G XV 485
+[^art_14-5]: G XVII 35
+[^art_14-6]: § 9 wurde durch § 222 Absatz 1b des Planungs- und Baugesetzes vom 7. März 1989, in Kraft seit dem 1. Januar 1990 (G 1989 97), aufgehoben.
 
-. * G 1983 160
+## § 15 Inkrafttreten <a id="art-15"></a>
 
-GR 1983 67
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1984 in Kraft. Es unterliegt dem fakultativen Referendum[^art_15-1].
 
-<sup>2</sup> Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde die Bezeichnung «Baudepartement» durch «Finanzdepartement» ersetzt.
+[^art_15-1]: Dieses Gesetz wurde am 2. Juli 1983 im Kantonsblatt veröffentlicht (K 1983 845). Die Referendumsfrist lief am 31. August 1983 unbenützt ab.
 
-<sup>3</sup> SR 210
+G 1983 160
 
-<sup>4</sup> Fassung gemäss Änderung vom 22. Juni 1987 des Finanzhaushaltgesetzes, in Kraft seit dem 1. Januar 1988 (G 1987 205).
+## Änderungstabelle - nach Beschlussdatum
 
-<sup>5</sup> Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
-
-<sup>6</sup> G XIII 145
-
-<sup>7</sup> G XV 29
-
-<sup>8</sup> G XV 427
-
-<sup>9</sup> G XV 485
-
-<sup>10</sup> G XVII 35
-
-<sup>11</sup> § 9 wurde durch § 222 Absatz 1b des Planungs- und Baugesetzes vom 7. März 1989, in Kraft seit dem 1. Januar 1990 (G 1989 97), aufgehoben.
-
-<sup>12</sup> Dieses Gesetz wurde am 2. Juli 1983 im Kantonsblatt veröffentlicht (K 1983 845). Die Referendumsfrist lief am 31. August 1983 unbenützt ab. Tabelle der Änderungen des Gesetzes über Wohnbau- und Eigentumsförderung vom 28. Juni 1983 (G 1983 160)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Finanzhaushaltgesetz, Änderung | 22. 6. 87 | K 1987 1038 | G 1987 205 | § 12 | geändert |
-| 2.  Organisations- | 5. 6. 00 | K 2000 1492 | G 2000 273 | § 13 | geändert |
-
-gesetz, Änderung
-
-a. den Kreis der Leistungsempfänger,
-
-b. die Art und den Umfang der einzelnen Leistungen,
-
-c. die Voraussetzungen für Leistungen,
-
-d. die Auflagen und Bedingungen,
-
-Die dem Kanton aus diesem Gesetz erwachsenden Ausgaben sind in den Staatsvoranschlag aufzunehmen.
-
-<sup>12</sup> Dieses Gesetz tritt am 1. Januar 1984 in Kraft. Es unterliegt dem fakultativen Referendum Luzern, 28. Juni 1983 Im Namen des Grossen Rates Der Präsident: Kurt J. Stalder Der Staatsschreiber: Franz Schwegler
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 28.06.1983 | 01.01.1984 | Erlass | Erstfassung | G 1983 160 |
+| 22.06.1987 | 01.01.1988 | § 12 | geändert | G 1987 205 |
+| 05.06.2000 | 01.01.2001 | § 13 Abs. 1 | geändert | G 2000 273 |
+| 28.04.2008 | 01.08.2008 | § 7 Abs. 1 | geändert | G 2008 290 |
