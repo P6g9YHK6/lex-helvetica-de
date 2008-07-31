@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [622.110](622.110%20Gesetz%20%C3%BCber%20die%20Berufsbildung%2C%20Berufsberatung%20und%20Weiterbildung%20%28BBWG%29.md) | Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung | BBWG | 2004-01-01 | 2007-01-01 |
-| [622.111](622.111%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Berufsbildung%2C%20Berufsberatung%20und%20Weiterbildung.md) | Vollzugsverordnung zum Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung |  | 1984-01-01 | 2007-01-01 |
+| [622.111](622.111%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Berufsbildung%2C%20Berufsberatung%20und%20Weiterbildung.md) | Vollzugsverordnung zum Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung |  | 1984-01-01 | 2008-08-01 |
+| [622.112](622.112%20Reglement%20%C3%BCber%20die%20Br%C3%BCckenangebote%20an%20den%20Berufsfachschulen.md) | Reglement über die Brückenangebote an den Berufsfachschulen |  | 2008-08-01 | 2008-08-01 |
 | [622.211](622.211%20Reglement%20%C3%BCber%20die%20Berufsmaturit%C3%A4t.md) | Reglement über die Berufsmaturität |  | 2006-04-01 | 2008-07-01 |
 | [622.310](622.310%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20zwischen%20den%20Kantonen%20Luzern%2C%20Schwyz%20und%20Zug%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat zwischen den Kantonen Luzern, Schwyz und Zug über den Betrieb einer Schule für Praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1982-12-01 | 1982-12-01 |
 | [622.310.1](622.310.1%20Konkordat%20zwischen%20den%20Kantonen%20Luzern%2C%20Schwyz%20und%20Zug%20%C3%BCber%20den%20Betrieb%20einer%20Schule%20f%C3%BCr%20Praktische%E2%80%A6.md) | Konkordat zwischen den Kantonen Luzern, Schwyz und Zug über den Betrieb einer Schule für Praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1983-05-26 | 1983-05-26 |
