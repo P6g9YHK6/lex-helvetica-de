@@ -3,93 +3,82 @@ canton: "LU"
 nr: "667"
 title: "Verordnung über die pauschale Steueranrechnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/667"
-version_date: "2007-07-01"
+version_date: "2008-08-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung über die pauschale Steueranrechnung
+# Nr. 667 Verordnung über die pauschale Steueranrechnung 
 
-vom 25. September 2001<sup>*</sup>
+## vom 25. September 2001* (Stand 1. August 2008)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 15 der Verordnung des Bundes über die pauschale Steueranrechnung vom 22. August 1967 <sup>1</sup>   ,
-
-auf Antrag des Finanzdepartementes,
+gestützt auf Artikel 15 der Verordnung des Bundes über die pauschale Steueranrechnung vom 22. August 1967[^vom_25_september_2001_stand_1_august_200-1] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-I. Behörden
+[^vom_25_september_2001_stand_1_august_200-1]: SR 672.201
 
-## § 1 Dienststelle Steuern des Kantons <sup>1a</sup> <a id="art-1"></a>
+## I. Behörden
 
-<sup>1</sup> Die Dienststelle Steuern des Kantons <sup>1a</sup>    führt die pauschale Steueranrechnung durch.
+### § 1 Dienststelle Steuern des Kantons[^art_1-1] <a id="art-1"></a>
 
-<sup>2</sup> Sie ist insbesondere zuständig für
+<sup>1</sup> Die Dienststelle Steuern des Kantons führt die pauschale Steueranrechnung durch.
 
-a.    die Führung des Registers über die pauschale Steueranrechnung nach Artikel 19 Absatz 2 der Verordnung des Bundes über die pauschale Steueranrechnung vom 22. August 1967 <sup>2</sup>   ,
+<sup>2</sup> Sie ist insbesondere zuständig für a. die Führung des Registers über die pauschale Steueranrechnung nach Artikel 19 Absatz 2 der Verordnung des Bundes über die pauschale Steueranrechnung vom
 
-b.   die Entgegennahme und Entscheidung der Anträge auf pauschale Steueranrechnung,
+- 22. August 1967[^art_1-2] ,
 
-c.    die Festsetzung und die Geltendmachung von Rückleistungen nach Artikel 20 der Verordnung des Bundes über die pauschale Steueranrechnung <sup>2</sup>   , wenn die Eidgenössische Steuerverwaltung eine vorsorgliche Kürzung vorgenommen hat,
+b. die Entgegennahme und Entscheidung der Anträge auf pauschale Steueranrechnung, c. die Festsetzung und die Geltendmachung von Rückleistungen nach Artikel 20 der Verordnung des Bundes über die pauschale Steueranrechnung, wenn die Eidgenössische Steuerverwaltung eine vorsorgliche Kürzung vorgenommen hat, d. den Verkehr mit der Eidgenössischen Steuerverwaltung und mit den Rechtsmittelinstanzen, 2
 
-d.   den Verkehr mit der Eidgenössischen Steuerverwaltung und mit den Rechtsmittelinstanzen,
+e. die Abrechnung mit der Eidgenössischen Steuerverwaltung und den Einwohnergemeinden.
 
-e.    die Abrechnung mit der Eidgenössischen Steuerverwaltung und den Einwohnergemeinden.
+[^art_1-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 1 und 3 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 
+[^art_1-2]: SR 672.201. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-## § 2 Rekurskommission <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
-Rekurskommission ist das Verwaltungsgericht.
+Rekurskommission Rekurskommission ist das Verwaltungsgericht.
 
-II. Verfahren
+## II. Verfahren
 
-## § 3 Antrag <a id="art-3"></a>
+### § 3 Antrag <a id="art-3"></a>
 
 <sup>1</sup> Der Antrag auf pauschale Steueranrechnung wird unter Verwendung des amtlichen Formulars zusammen mit dem Wertschriftenverzeichnis bei jener Einwohnergemeinde eingereicht, in der die antragsberechtigte natürliche Person am Ende der Steuerperiode, in der die Erträgnisse fällig wurden, ihren Wohnsitz hat.
 
 <sup>2</sup> Juristische Personen, die am Ende der Steuerperiode ihren Sitz im Kanton Luzern haben, reichen den Antrag auf pauschale Steueranrechnung bei der Dienststelle Steuern des Kantons ein.
 
-## § 4 Rückerstattung <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
-Der festgesetzte Betrag der pauschalen Steueranrechnung wird mit den Staats- und Gemeindesteuern verrechnet. Die Barauszahlung wird vorbehalten.
+Rückerstattung Der festgesetzte Betrag der pauschalen Steueranrechnung wird mit den Staats- und Gemeindesteuern verrechnet. Die Barauszahlung wird vorbehalten.
 
-## § 5 Aufteilung <a id="art-5"></a>
+### § 5[^art_5-1] <a id="art-5"></a>
 
-Der gemäss Artikel 20 der Verordnung des Bundes über die pauschale Steueranrechnung <sup>3</sup>    dem Bund nicht zu belastende Teil der pauschalen Steueranrechnung wird entsprechend den Steuereinheiten auf den Kanton und die Einwohner- und die Bürgergemeinden aufgeteilt.
+Aufteilung Der gemäss Artikel 20 der Verordnung des Bundes über die pauschale Steueranrechnung dem Bund nicht zu belastende Teil der pauschalen Steueranrechnung wird entsprechend den Steuereinheiten auf den Kanton und die Einwohnergemeinden aufgeteilt.
 
-## § 6 Ergänzende Vorschriften <a id="art-6"></a>
+[^art_5-1]: Fassung gemäss Änderung vom 19. August 2008, in Kraft seit dem 1. August 2008 (G 2008 356).
 
-Die Vorschriften der Verordnung zum Bundesgesetz über die Verrechnungssteuer vom 12. Dezember 2000 <sup>4</sup> über das Verfahren, die Abrechnung mit dem Bund und die Widerhandlungen sind sinngemäss anzuwenden.
+### § 6 <a id="art-6"></a>
 
-III. Schlussbestimmungen
+Ergänzende Vorschriften Die Vorschriften der Verordnung zum Bundesgesetz über die Verrechnungssteuer vom 12. Dezember 2000[^art_6-1]  über das Verfahren, die Abrechnung mit dem Bund und die Widerhandlungen sind sinngemäss anzuwenden. 3
 
-## § 7 Aufhebung eines Erlasses <a id="art-7"></a>
+[^art_6-1]: SRL Nr. 666
 
-Die Verordnung über die pauschale Steueranrechnung vom 17. Juni 1968 <sup>5</sup>    wird aufgehoben.
+## III. Schlussbestimmungen
 
-## § 8 Inkrafttreten <a id="art-8"></a>
+### § 7 <a id="art-7"></a>
 
-Die Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
+Aufhebung eines Erlasses Die Verordnung über die pauschale Steueranrechnung vom 17. Juni 1968[^art_7-1]  wird aufgehoben.
+
+[^art_7-1]: V XVII 510 (SRL Nr. 667)
+
+### § 8 <a id="art-8"></a>
+
+Inkrafttreten Die Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 25. September 2001
 
-Im Namen des Regierungsrates
-
-Der Schultheiss: Anton Schwingruber
-
-Der Staatsschreiber: Viktor Baumeler * G 2001 319
-
-1 SR 672.201
-
-1a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 1 und 3 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
-
-2 SR 672.201
-
-3 SR 672.201
-
-4 SRL Nr. 666
-
-5 V XVII 510 (SRL Nr. 667)
+Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler
