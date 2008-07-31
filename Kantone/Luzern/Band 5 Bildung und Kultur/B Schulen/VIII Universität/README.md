@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [539](539%20Gesetz%20%C3%BCber%20die%20universit%C3%A4re%20Hochschulbildung%20%28Universit%C3%A4tsgesetz%29.md) | Gesetz über die universitäre Hochschulbildung | Universitätsgesetz | 2000-10-01 | 2008-01-20 |
+| [539](539%20Gesetz%20%C3%BCber%20die%20universit%C3%A4re%20Hochschulbildung%20%28Universit%C3%A4tsgesetz%2C%20UniG%29.md) | Gesetz über die universitäre Hochschulbildung | Universitätsgesetz, UniG | 2000-10-01 | 2008-08-01 |
 | [541](541%20Reglement%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%29.md) | Reglement der Fakultät I für Römisch-katholische Theologie der Universität Luzern | Fakultätsreglement | 2003-01-01 | 2003-01-01 ([LU 2002-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1514/pdf_file)) |
 | [542](542%20Reglement%20der%20Fakult%C3%A4t%20II%20f%C3%BCr%20Kultur-%20und%20Sozialwissenschaften%20der%20Universit%C3%A4t%E2%80%A6%20%28Fakult%C3%A4tsreglement%29.md) | Reglement der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern | Fakultätsreglement | 2002-11-01 | 2007-09-01 ([LU 2007-38](https://srl.lu.ch/api/de/change_documents/file_dictionaries/813/pdf_file)) |
 | [543](543%20Dekret%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20klinischen%20Unterrichts%20am%20Kantonsspital%20Luzern.md) | Dekret über die Durchführung des klinischen Unterrichts am Kantonsspital Luzern |  | 1973-06-25 | 1973-09-09 |
