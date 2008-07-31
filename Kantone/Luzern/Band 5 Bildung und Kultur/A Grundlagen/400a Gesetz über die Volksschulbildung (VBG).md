@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2008-01-20"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -184,9 +184,7 @@ b.   die Primarstufe und die Sekundarstufe I entweder in der öffentlichen oder 
 
 <sup>1</sup> Lernende treten aus der Schule aus, wenn
 
-a.    die Sekundarstufe I während mindestens dreier Jahre besucht wurde oder
-
-b.   das 18. Altersjahr vollendet ist.
+a.    die Sekundarstufe I während mindestens dreier Jahre besucht wurde oder b.   das 18. Altersjahr vollendet ist.
 
 <sup>2</sup> Die Schulpflege kann in begründeten Ausnahmefällen nach Anhören der Schulleitung den vorzeitigen Schulaustritt
 
@@ -350,7 +348,7 @@ VII. Organisation
 
 <sup>4</sup> Die Gemeinden erbringen das kommunale Volksschulangebot als Trägerinnen selber oder durch den Zusammenschluss mehrerer Gemeinden; sie können es an öffentlich-rechtliche oder privatrechtliche Dritte als Leistungserbringer übertragen.
 
-<sup>5</sup> Der Grosse Rat kann durch Dekret neue Sonderschulheime errichten und bestehende Sonderschulheime aufheben.
+<sup>5</sup> Der Kantonsrat <sup>7a</sup> kann durch Dekret neue Sonderschulheime errichten und bestehende Sonderschulheime aufheben.
 
 ## § 31 Kommunales Volksschulangebot der Gemeinde <a id="art-31"></a>
 
@@ -514,11 +512,9 @@ a.    eine Schulpflege, die mit dem Gemeinderat nicht identisch ist,
 
 b.   eine Schulleitung, die mit der Schulpflege nicht identisch ist.
 
-<sup>3</sup> Die Schulpflege ist unter Vorbehalt der Zuständigkeit des Gemeinderates die oberste kommunale Führungs- und Aufsichtsbehörde für die Volksschule.
+Absätze 3 und 4 <sup>8a</sup>
 
-<sup>4</sup> Die Schulleitung ist für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule verantwortlich.
-
-<sup>5</sup> Die Stimmberechtigten der Einwohnergemeinden können in der Gemeindeordnung oder in Reglementen von den nachfolgenden Grundsätzen über die Organe der Gemeinden abweichen; diese Reglemente unterliegen der Genehmigung durch den Regierungsrat.
+<sup>5</sup> Die Stimmberechtigten der Einwohnergemeinden können in der Gemeindeordnung oder in Reglementen von den nachfolgenden Grundsätzen über die Organe der Gemeinden abweichen. <sup>8b</sup>
 
 ## § 45 Zusammenarbeit <a id="art-45"></a>
 
@@ -528,7 +524,9 @@ Der Gemeinderat und die Schulpflege arbeiten eng zusammen.
 
 <sup>1</sup> Der Gemeinderat gewichtet die Bedürfnisse der Volksschule innerhalb der Gesamtpolitik der Gemeinde.
 
-<sup>2</sup> Der Gemeinderat a.    legt das kommunale Volksschulangebot der Gemeinde auf Antrag der Schulpflege und unter Berücksichtigung der kantonalen Vorgaben fest,
+<sup>2</sup> Der Gemeinderat
+
+a.    legt das kommunale Volksschulangebot der Gemeinde auf Antrag der Schulpflege und unter Berücksichtigung der kantonalen Vorgaben fest,
 
 b.   genehmigt den von der Schulpflege erstellten Leistungsauftrag,
 
@@ -542,7 +540,9 @@ f.    genehmigt die von der Schulpflege mit weiteren Anbietern abgeschlossenen V
 
 ## § 47 Schulpflege <a id="art-47"></a>
 
-<sup>1</sup> Die Schulpflege
+<sup>1</sup> Die Schulpflege ist unter Vorbehalt der Zuständigkeit des Gemeinderates die oberste kommunale Führungs- und Aufsichtsbehörde für die Volksschule. <sup>8c</sup>
+
+<sup>2</sup> Die Schulpflege
 
 a.    legt die Ausgestaltung und die Organisation des vom Gemeinderat festgelegten kommunalen Volksschulangebots der Gemeinde im Rahmen der kantonalen Vorgaben und des Voranschlags auf Antrag der Schulleitung fest,
 
@@ -564,15 +564,19 @@ i.    sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde 
 
 k.   nimmt weitere von der Gemeinde übertragene Aufgaben wahr,
 
-l.    sorgt für ihre Aus- und Weiterbildung.
+l.    sorgt für ihre Aus- und Weiterbildung. <sup>8c</sup>
 
-<sup>2</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in Reglementen oder Verordnungen geregelt.
+<sup>3</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in Reglementen oder Verordnungen geregelt. <sup>8c</sup>
 
 ## § 48 Schulleitung <a id="art-48"></a>
 
-<sup>1</sup> Die Schulleitung
+<sup>1</sup> Die Schulleitung ist für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule verantwortlich. <sup>8d</sup>
 
-a.    plant und gestaltet die Angebote der Schule und fördert deren Entwicklung, b.   informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
+<sup>2</sup> Die Schulleitung
+
+a.    plant und gestaltet die Angebote der Schule und fördert deren Entwicklung,
+
+b.   informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
 
 c.    sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen,
 
@@ -582,9 +586,9 @@ e.    vertritt die Schule gegen aussen und sucht die Zusammenarbeit mit Institut
 
 f.    nimmt weitere von der Schulpflege übertragene Aufgaben wahr,
 
-g.    bildet sich aus und weiter.
+g.    bildet sich aus und weiter. <sup>8d</sup>
 
-<sup>2</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen geregelt.
+<sup>3</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen geregelt. <sup>8d</sup>
 
 X. Zusammenarbeit zwischen Kanton und Gemeinden
 
@@ -608,7 +612,9 @@ b.   unterbreiten Vorschläge für die Schulkreiseinteilung und die Schulorte be
 
 <sup>1</sup> Der Verband Luzerner Gemeinden wählt eine Volksschuldelegation.
 
-<sup>2</sup> Die Volksschuldelegation vertritt die allgemeinen Interessen der Gemeinden im Bereich der Volksschule. XI. Private Anbieterinnen
+<sup>2</sup> Die Volksschuldelegation vertritt die allgemeinen Interessen der Gemeinden im Bereich der Volksschule.
+
+XI. Private Anbieterinnen
 
 ## § 51 Begriff <a id="art-51"></a>
 
@@ -802,7 +808,17 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 745 und G 1999 429; Abkürzung VBG
 
 7 SR 210
 
+7a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
 8 Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen und gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt. Die Änderung trat am 1. Januar 2008 in Kraft (G 2007 383).
+
+8a Aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
+
+8b Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
+
+8c Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
+
+8d Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
 
 9 Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 171).
 
@@ -822,23 +838,22 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 745 und G 1999 429; Abkürzung VBG
 
 17 SRL Nr. 10
 
-18 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-19 Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In der Volksabstimmung vom 12. September 1999 wurde das Gesetz angenommen (K 1999 2314). Der Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G 1999 366; SRL Nr. 400y). Tabelle der Änderungen des Gesetzes über die Volksschulbildung vom 22. März 1999 (G 1999 429)
+18 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 19 Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In der Volksabstimmung vom 12. September 1999 wurde das Gesetz angenommen (K 1999 2314). Der Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G 1999 366; SRL Nr. 400y). Tabelle der Änderungen des Gesetzes über die Volksschulbildung vom 22. März 1999 (G 1999 429)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
 | Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
 | 1.  Gesetz über den Finanzausgleich | 5. 3. 02 | K 2002 549 | G 2002 257 | §§ 60, 62 § 67a | geändert eingefügt |
-| 2.  Gesetz über die | 12. 9. 05 | K 2005 2243 | G 2006 97 | §§ 6, 10 | geändert |
+| 2.  Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | §§ 44, 47, 48 | geändert |
+| 3.  Gesetz über die | 12. 9. 05 | K 2005 2243 | G 2006 97 | §§ 6, 10 | geändert |
 
 Berufsbildung und die Weiterbildung
 
-| 3. | Gesundheitsgesetz 13. 9. 05 | K 2005 2263 | G 2005 445 | § 9 | geändert | |
+| 4. | Gesundheitsgesetz 13. 9. 05 | K 2005 2263 | G 2005 445 | § 9 | geändert | |
 |---|---|---|---|---|---|---|
-| 4. | Änderung | 19. 3. 07 | K 2007 802 | G 2007 171 | § 49a | eingefügt |
-| 5. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 67a | aufgehoben |
+| 5. | Änderung | 19. 3. 07 | K 2007 802 | G 2007 171 | § 49a | eingefügt |
+| 6. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 67a | aufgehoben |
 | §§ 61, 62 | geändert |
-| 6. | Beschluss über die 6. 11. 07 | K 2007 3057 | G 2008 3 | § 2 | geändert |
+| 7. | Beschluss über die 6. 11. 07 | K 2007 3057 | G 2008 3 | § 2 | geändert |
 
 Änderung des Gesetzes über die Gymnasialbildung sowie des Gesetzes über die Berufsbildung und die Weiterbildung

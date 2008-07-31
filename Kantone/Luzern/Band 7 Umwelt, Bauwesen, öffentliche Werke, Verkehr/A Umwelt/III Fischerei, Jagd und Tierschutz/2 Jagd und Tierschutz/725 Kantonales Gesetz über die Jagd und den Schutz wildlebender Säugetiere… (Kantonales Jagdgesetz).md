@@ -4,7 +4,7 @@ nr: "725"
 title: "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Kantonales Jagdgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/725"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2004-04-01"
@@ -17,9 +17,7 @@ vom 5. Dezember 1989<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die Artikel 3, 4 Absatz 3, 5 Absätze 4 und 5, 6 Absatz 1, 7 Absätze 2, 4 und 5, 11 Absatz 4, 12, 13 Absatz 2, 14 Absätze 1 und 2, 18 Absatz 5, 20 Absatz 3, 25 Absatz 1, 28 Absatz 1 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 20. Juni 1986 <sup>1</sup>   ,
-
-nach Einsicht in die Botschaft des Regierungsrates vom 30. September 1988 <sup>2</sup>   ,
+nach Einsicht in die Botschaft des Regierungsrates vom 30. September 1988 <sup>1</sup>   , <sup>2</sup>
 
 beschliesst:
 
@@ -307,7 +305,7 @@ In den kantonalen Jagdbanngebieten werden Jagdaufsicht, Wildhut und Hege von Wil
 
 ## § 37 Gemeinsame Vorschriften <a id="art-37"></a>
 
-<sup>1</sup> Jagdaufseher und Wildhüter müssen Schweizer Bürger sein und einen Jahresjagdpass haben. Sie sind vom Amtsstatthalter zu vereidigen.
+<sup>1</sup> Jagdaufseher und Wildhüter müssen Schweizer Bürger sein und einen Jahresjagdpass haben. <sup>25a</sup>
 
 <sup>2</sup> Die Organe der Jagdaufsicht überwachen in ihren Jagdrevieren die Befolgung der bundes- und kantonalrechtlichen Jagdvorschriften. Die Polizei- und Forstorgane des Kantons und der Gemeinden unterstützen sie in diesen Aufgaben.
 
@@ -513,9 +511,9 @@ Im Namen des Grossen Rates
 
 Der Präsident: Martin Senn Der Staatsschreiber: Viktor Baumeler * K 1989 2304 und G 1990 365. Vom Bundesrat am 28. Juni 1990 genehmigt.
 
-1 SR 922.0
+1 GR 1988 985
 
-2 GR 1988 985
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
 3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
@@ -565,7 +563,9 @@ Der Präsident: Martin Senn Der Staatsschreiber: Viktor Baumeler * K 1989 2304 u
 
 25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
-26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97). 27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+25a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 287). 26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
@@ -608,5 +608,7 @@ Der Präsident: Martin Senn Der Staatsschreiber: Viktor Baumeler * K 1989 2304 u
 
 ordnung, Änderung
 
-| 4. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 11, 46 | geändert |
+| 3. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 11, 46 | geändert |
 |---|---|---|---|---|---|---|
+| 4. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+| 5. | Änderung | 28. 4. 08 | K 2008 1176 | G 2008 287 | § 37 | geändert |

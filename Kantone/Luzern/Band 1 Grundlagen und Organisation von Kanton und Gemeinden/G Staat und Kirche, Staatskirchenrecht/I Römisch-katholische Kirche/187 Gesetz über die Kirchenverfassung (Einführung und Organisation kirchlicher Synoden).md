@@ -3,7 +3,7 @@ canton: "LU"
 nr: "187"
 title: "Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden)"
 link: "https://srl.lu.ch/app/de/texts_of_law/187"
-version_date: "2005-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1964-12-21"
 in_force_since: "2005-01-01"
@@ -16,9 +16,7 @@ vom 21. Dezember 1964<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf § 92 der Staatsverfassung <sup>1</sup>   ,
-
-auf den Vorschlag des Regierungsrates <sup>2</sup>    und den Bericht einer Kommission,
+auf den Vorschlag des Regierungsrates <sup>1</sup>    und den Bericht einer Kommission, <sup>2</sup>
 
 beschliesst:
 
@@ -32,7 +30,7 @@ I. Gemeinsame Bestimmungen
 
 <sup>3</sup> Die Landeskirche ist eine Körperschaft des kantonalen öffentlichen Rechts.
 
-<sup>4</sup> Die auf der Kirchenverfassung beruhende Organisation tritt an die Stelle der durch Staatsverfassung und Gesetz vorgesehenen Organisation.
+<sup>4</sup> Die auf der Kirchenverfassung beruhende Organisation tritt an die Stelle der durch Kantonsverfassung <sup>4a</sup> und Gesetz vorgesehenen Organisation.
 
 <sup>5</sup> Soweit das Recht der Landeskirche keine Regelungen zur Organisation, zur Zusammenarbeit und zum Finanzhaushalt enthält, gelten die Bestimmungen des Gemeindegesetzes <sup>5</sup>    sinngemäss. <sup>6</sup>
 
@@ -90,7 +88,9 @@ I. Gemeinsame Bestimmungen
 
 9\.    Beschlussfassung über frei bestimmbare Ausgaben für einen bestimmten Zweck, welche eine angemessene, durch die Kirchenverfassung zu bestimmende Höhe übersteigen; <sup>9</sup>
 
-10\.    Abnahme der Rechnungen der Landeskirche; <sup>9</sup> 11.    Bewilligung von Anleihen der Landeskirche <sup>9</sup>   .
+10\.    Abnahme der Rechnungen der Landeskirche; <sup>9</sup>
+
+11\.    Bewilligung von Anleihen der Landeskirche <sup>9</sup>   .
 
 <sup>4</sup> Beschlüsse gemäss Abs. 3 Ziff. 5 unterliegen dem obligatorischen Referendum. <sup>9</sup>
 
@@ -120,7 +120,7 @@ Die Kirchenverfassung kann der Synode und dem Synodalrat weitere Befugnisse übe
 
 ## § 7 Wahlen und Abstimmungen <a id="art-7"></a>
 
-<sup>1</sup> Für die Wahlen und Abstimmungen, die Wählbarkeit und die Amtsdauer gelten sinngemäss die Vorschriften der Staatsverfassung und der Gesetze, sofern die Kirchenverfassung hierüber keine besonderen Bestimmungen enthält.
+<sup>1</sup> Für die Wahlen und Abstimmungen, die Wählbarkeit und die Amtsdauer gelten sinngemäss die Vorschriften der Kantonsverfassung und der Gesetze, sofern die Kirchenverfassung hierüber keine besonderen Bestimmungen enthält.
 
 <sup>2</sup> Die Kirchenverfassung kann für die Wahl der Behörden der Landeskirche und der Kirchgemeinden stille Wahlen vorsehen. <sup>12</sup>
 
@@ -144,13 +144,11 @@ Aufsicht über kirchliche Stiftungen
 
 <sup>1</sup> Die Aufsicht der Kirchgemeinden über kirchliche Stiftungen, die nach ihrer Zweckbestimmung durch ihre finanziellen Leistungen den Gemeindehaushalt entlasten oder belasten, ist durch die Kirchenverfassung sinngemäss nach den Bestimmungen des Gemeindegesetzes zu ordnen.
 
-<sup>2</sup> Durch die Kirchenverfassung können andere kirchliche Stiftungen sowie die Verwaltung andern Kirchengutes der eigenen Konfession der Aufsicht der Landeskirche oder der Kirchgemeinden unterstellt werden.
-
-II. Besondere Bestimmungen
+<sup>2</sup> Durch die Kirchenverfassung können andere kirchliche Stiftungen sowie die Verwaltung andern Kirchengutes der eigenen Konfession der Aufsicht der Landeskirche oder der Kirchgemeinden unterstellt werden. II. Besondere Bestimmungen
 
 1\. Römisch-katholische Kirchenverfassung
 
-## § 10 <sup>17</sup> <a id="art-10"></a>
+## § 10 <sup>17</sup> Innerkirchlicher Bereich <a id="art-10"></a>
 
 Im innerkirchlichen Bereich ist die römisch-katholische Landeskirche dem Staate gegenüber selbständig.
 
@@ -198,13 +196,15 @@ Einführungs- und Übergangsbestimmungen des Gesetzes betreffend Abänderung des
 
 <sup>2</sup> Der Regierungsrat ordnet das Nähere durch Verordnung. * G XVI 604
 
-1 SRL Nr. 1
+1 GR 1963 9
 
-2 GR 1963 9
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
 3 Fassung gemäss Änderung vom 1. Juli 1969, in Kraft seit dem 1. September 1969 (G XVII 516).
 
 4 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+
+4a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 7 die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt.
 
 5 SRL Nr. 150. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -240,8 +240,10 @@ Einführungs- und Übergangsbestimmungen des Gesetzes betreffend Abänderung des
 |---|---|---|---|---|---|
 | Änderung |  | Jahrgang Seite | Band/Jahrgang Seite |  | Änderung |
 | 1.  G betreffend Abänderung des | 1. 7. 69 | K 1969 958 | G XVII 516 | §§ 1, 3, 4, 5, 7, 8, 9, 10, 11 | geändert |
+| G über die Kirchen- | § 9<sup>bis</sup> | eingefügt |
 
-§ 9<sup>bis</sup> G über die Kirchen- eingefügt verfassung (Einführung und Organisation kirchlicher Synoden)
+verfassung (Einführung und Organisation kirchlicher Synoden)
 
 | 2. | Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | §§ 1, 3, 4 | geändert |
 |---|---|---|---|---|---|---|
+| 3. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |

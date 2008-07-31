@@ -4,7 +4,7 @@ nr: "5"
 title: "Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht"
 short: "NG"
 link: "https://srl.lu.ch/app/de/texts_of_law/5"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1948-12-01"
 in_force_since: "2005-04-01"
@@ -15,27 +15,23 @@ source_format: "pdf"
 
 vom 1. Dezember 1948<sup>*</sup>
 
-Der Grosse Rat des Kantons Luzern,
+Der Grosse Rat des Kantons Luzern beschliesst: <sup>1</sup>
 
-gestützt auf Artikel 25 Absatz 3 des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931 <sup>1</sup>   und auf Artikel 1 Absatz 2 der Verordnung über den Heimatschein vom 22. Dezember 1980 <sup>2</sup>  , <sup>3</sup>
+I. Niederlassung und Aufenthalt <sup>2</sup>
 
-beschliesst:
+## § 1 Umfang des Niederlassungsrechtes <sup>3</sup> <a id="art-1"></a>
 
-## I. Niederlassung und Aufenthalt <sup>4</sup>
-
-### § 1 Umfang des Niederlassungsrechtes <sup>5</sup> <a id="art-1"></a>
-
-<sup>1</sup> Die freie Niederlassung in den Gemeinden des Kantons Luzern ist nach Massgabe der Bundesverfassung, der Staatsverfassung, der Niederlassungsverträge und dieses Gesetzes gewährleistet.
+<sup>1</sup> Die freie Niederlassung in den Gemeinden des Kantons Luzern ist nach Massgabe der Bundesverfassung, der Kantonsverfassung <sup>4</sup>   , der Niederlassungsverträge und dieses Gesetzes gewährleistet.
 
 <sup>2</sup> Jeder Schweizer Bürger sowie jeder Ausländer, auf den der Niederlassungsvertrag seines Heimatstaates Anwendung findet, hat das Recht, sich in jeder Gemeinde des Kantons aufzuhalten oder niederzulassen.
 
-### § 2 Verweigerung und Entzug der Niederlassung <a id="art-2"></a>
+## § 2 Verweigerung und Entzug der Niederlassung <a id="art-2"></a>
 
-<sup>1</sup> Für die Verweigerung und den Entzug der Niederlassung gelten die Vorschriften des Artikels 45 der Bundesverfassung <sup>6</sup>  . Verträge mit andern Kantonen bleiben vorbehalten.
+<sup>1</sup> Für die Verweigerung und den Entzug der Niederlassung gelten die Vorschriften des Artikels 45 der Bundesverfassung <sup>6</sup>   . Verträge mit andern Kantonen bleiben vorbehalten.
 
 <sup>2</sup> Für die Ausländer gelten die besonderen Vorschriften des Bundesrechtes.
 
-### § 3 Niederlassung <a id="art-3"></a>
+## § 3 Niederlassung <a id="art-3"></a>
 
 - a. Allgemeine Vorschriften
 
@@ -43,11 +39,13 @@ Wer in einer Gemeinde des Kantons Wohnsitz nimmt oder dort länger als zwei Mona
 
 a.    Schweizer Bürger, die nicht Kantonsbürger sind, müssen ihren Heimatschein oder eine andere gleichbedeutende Ausweisschrift einlegen;
 
-b.   Kantonsbürger, die sich nicht in ihrer Heimatgemeinde niederlassen, müssen den Heimatschein einlegen. Ein vor Inkrafttreten dieses Gesetzes ausgestelltes Heimatzeugnis gilt als vollwertige Ausweisschrift. c.    Ausländer müssen die Reisepässe oder die in Niederlassungsverträgen vorgesehenen besonderen Ausweise abgeben;
+b.   Kantonsbürger, die sich nicht in ihrer Heimatgemeinde niederlassen, müssen den Heimatschein einlegen. Ein vor Inkrafttreten dieses Gesetzes ausgestelltes Heimatzeugnis gilt als vollwertige Ausweisschrift.
+
+c.    Ausländer müssen die Reisepässe oder die in Niederlassungsverträgen vorgesehenen besonderen Ausweise abgeben;
 
 d.   von den neu zuziehenden zusammenlebenden Familien müssen neben dem Vater auch die volljährigen Kinder Ausweisschriften abgeben.
 
-### § 4 b. Besondere Vorschriften <a id="art-4b"></a>
+## § 4 b. Besondere Vorschriften <a id="art-4b"></a>
 
 <sup>1</sup> Verheiratete Schweizer Bürger, die zur Einlage von Ausweisschriften verpflichtet sind, sollen zudem den Familienausweis vorlegen. Verheiratete Ausländer sind gehalten, die entsprechenden Ausweise für die Ehefrau und allfällige Kinder abzugeben. In eingetragener Partnerschaft lebende Personen weisen sich zusätzlich mit dem Partnerschaftsausweis oder mit einer entsprechenden Bescheinigung aus. <sup>7</sup>
 
@@ -57,17 +55,17 @@ d.   von den neu zuziehenden zusammenlebenden Familien müssen neben dem Vater a
 
 <sup>4</sup> Bürger, die sich während der Dauer ihrer Niederlassung in der Heimatgemeinde Ausweisschriften ausstellen liessen, haben diese bei der Gemeinde zu hinterlegen, sobald sie diese nicht mehr benötigen. <sup>8</sup>
 
-### § 5 <sup>9</sup> Aufenthalt <a id="art-5"></a>
+## § 5 <sup>9</sup> Aufenthalt <a id="art-5"></a>
 
 Wer in einer Gemeinde vorübergehend verweilen will, ohne Niedergelassener gemäss § 3 zu sein, gilt als Aufenthalter. Als solcher bedarf er einer Aufenthaltsbewilligung der Gemeinde, falls er nicht Bürger dieser Gemeinde ist. Aufenthalter müssen sich innert zehn Tagen bei der Gemeinde anmelden und den Ausweis hinterlegen, dass sie ihre Niederlassung gesetzlich geregelt haben.
 
-### § 6 <sup>10</sup> Zuständigkeit <a id="art-6"></a>
+## § 6 <sup>10</sup> Zuständigkeit <a id="art-6"></a>
 
 <sup>1</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes regelt, ist die für Niederlassung und Aufenthalt zuständige Stelle der Gemeinde der Gemeinderat.
 
 <sup>2</sup> Für die Gewährung der Aufenthalts- oder Niederlassungsbewilligung an Ausländer ist das kantonale Amt für Migration zuständig.
 
-### § 7 Aufenthalter in Gast- und Ferienhäusern, Pensionen und bei Privaten <a id="art-7"></a>
+## § 7 Aufenthalter in Gast- und Ferienhäusern, Pensionen und bei Privaten <a id="art-7"></a>
 
 <sup>1</sup> Wer sich in Gast- und Ferienhäusern, Pensionen oder zu Besuchszwecken bei Privaten aufhält, ist für die Dauer von zwei Monaten von der Abgabe der Ausweispapiere und der Anmeldepflicht gemäss § 5 entbunden.
 
@@ -75,7 +73,7 @@ Wer in einer Gemeinde vorübergehend verweilen will, ohne Niedergelassener gemä
 
 <sup>3</sup> Ausländer, die sich bei Privaten oder in Ferienhäusern aufhalten, sind verpflichtet, sich innert zehn Tagen unter Vorweisung gültiger Ausweispapiere bei der Gemeinde zu melden. <sup>11</sup>
 
-### § 8 Erwerbstätige Aufenthalter <a id="art-8"></a>
+## § 8 Erwerbstätige Aufenthalter <a id="art-8"></a>
 
 <sup>1</sup> Arbeitnehmer, die in einer Gemeinde arbeiten und sich aufhalten, das Wochenende und die sonstige gesetzliche Ruhezeit jedoch regelmässig an ihrem Wohnsitz im gemeinsamen Haushalt ihrer Eltern oder ihrer Familien verbringen, können anstelle des Heimatscheines den Ausweis hinterlegen, dass sie in einer andern Gemeinde niedergelassen sind. Dieser Ausweis ist innert Monatsfrist bei der Gemeinde des Arbeitsortes einzulegen. <sup>12</sup>
 
@@ -83,25 +81,27 @@ Wer in einer Gemeinde vorübergehend verweilen will, ohne Niedergelassener gemä
 
 <sup>3</sup> Arbeitnehmer, die sich nur während der Arbeitszeit in einer Gemeinde aufhalten und regelmässig an ihren Wohnsitz zurückkehren, gelten nicht als Aufenthalter im Sinne dieses Gesetzes und sind an ihrem Arbeitsort von Anmeldung und Schrifteneinlage befreit.
 
-### § 9 Studenten, Zöglinge und Anstaltsinsassen <a id="art-9"></a>
+## § 9 Studenten, Zöglinge und Anstaltsinsassen <a id="art-9"></a>
 
 Der Regierungsrat erlässt auf dem Verordnungswege Vorschriften über die Regelung der Niederlassung und des Aufenthaltes für Studenten, Zöglinge und Anstaltsinsassen.
 
-### § 10 Empfangsschein <a id="art-10"></a>
+## § 10 Empfangsschein <a id="art-10"></a>
 
 <sup>1</sup> Die Gemeinde stellt für die Einlage der Ausweisschriften den Schriftenempfangsschein aus. Dieser gilt, sofern ihn die Gemeinde nicht binnen Monatsfrist widerruft, als Ausweis über die erfolgte gesetzliche Regelung der Niederlassung und soll folgende Angaben enthalten: Tag der Ausstellung, Name und Vorname, Geburtsdatum, Familienstand, Heimatort, genaue Wohnortsangabe, Bezeichnung und eventuelle Gültigkeitsdauer der Ausweispapiere und Höhe der erhobenen Gebühr. <sup>13</sup>
 
-<sup>2</sup> Die Ausländer erhalten vom Amt für Migration <sup>14</sup>   anstelle des Empfangsscheines den vorgeschriebenen Ausländerausweis.
+<sup>2</sup> Die Ausländer erhalten vom Amt für Migration <sup>14</sup> anstelle des Empfangsscheines den vorgeschriebenen Ausländerausweis.
 
-### § 11 Meldepflicht an den Sektionschef <a id="art-11"></a>
+## § 11 Meldepflicht an den Sektionschef <a id="art-11"></a>
 
 Bei dienst- und ersatzpflichtigen Schweizer Bürgern muss entsprechend den Vorschriften über das militärische Kontrollwesen von jeder Einlage oder Abhebung der Ausweisschriften dem zuständigen Sektionschef sofort Anzeige gemacht werden.
+
+## . 15
 
 ### § 12 Aufbewahrung der Schriften; Auskunfts- und Einsichtsrecht <sup>15</sup> <a id="art-12"></a>
 
 <sup>1</sup> Die Gemeinden verwahren die Schriften und führen über deren Ein- und Ausgang und über die ausgestellten Schriftenempfangsscheine genaue chronologische und alphabetische Kontrolle nach einheitlichen, vom Regierungsrat festgelegten Formularen. <sup>16</sup>
 
-<sup>2</sup> Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten vom 2. Juli 1990 <sup>17</sup>  . <sup>15</sup>
+<sup>2</sup> Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten vom 2. Juli 1990 <sup>17</sup>
 
 Absatz 3 <sup>18</sup>
 
@@ -117,7 +117,7 @@ Die Gemeinden haben zudem eine Einwohnerkontrolle in Karteiform zu führen. Sie 
 
 Sperre
 
-<sup>3</sup> Das Justiz- und Sicherheitsdepartement <sup>20</sup>   und die zuständigen Strafbehörden können gegenüber strafrechtlich Angeschuldigten oder Verdächtigen die Pass- oder Schriftensperre verfügen.
+<sup>3</sup> Das Justiz- und Sicherheitsdepartement <sup>20</sup> und die zuständigen Strafbehörden können gegenüber strafrechtlich Angeschuldigten oder Verdächtigen die Pass- oder Schriftensperre verfügen.
 
 ### § 15 Gebühren <a id="art-15"></a>
 
@@ -165,7 +165,7 @@ b.   Widerruf von Bewilligungen.
 
 ### § 20 <sup>25</sup> Aufsicht <a id="art-20"></a>
 
-<sup>1</sup> Die Aufsicht auf dem Gebiet der Fremdenpolizei und des Niederlassungswesens obliegt dem Justiz- und Sicherheitsdepartement <sup>26</sup>  .
+<sup>1</sup> Die Aufsicht auf dem Gebiet der Fremdenpolizei und des Niederlassungswesens obliegt dem Justiz- und Sicherheitsdepartement <sup>26</sup>   .
 
 <sup>2</sup> Das Justiz- und Sicherheitsdepartement ist insbesondere berechtigt, die Kontrollen und Ausweisschriften zur Einsicht sowie Kontrollauszüge zu verlangen und durch seine Organe die vorschriftsgemässe Führung der Kontrolle prüfen zu lassen. Die Regierungsstatthalter haben bei der ordentlichen Untersuchung der Gemeinden die Führung dieser Kontrollen zu prüfen und über Mängel dem Justiz- und Sicherheitsdepartement einen schriftlichen Bericht einzureichen. <sup>27</sup>
 
@@ -173,11 +173,7 @@ b.   Widerruf von Bewilligungen.
 
 ### § 20b <sup>29</sup> <a id="art-20b"></a>
 
-## II. Zwangsmassnahmen im Ausländerrecht <sup>30</sup>
-
-1\. Allgemeines <sup>31</sup>
-
-### § 21 <sup>32</sup> Zuständigkeiten <a id="art-21"></a>
+II. Zwangsmassnahmen im Ausländerrecht <sup>30</sup> § 21 <sup>32</sup>            Zuständigkeiten
 
 <sup>1</sup> Kantonale richterliche Behörde im Sinne der Artikel 13a ff. des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931 (ANAG) ist ein Einzelrichter des Verwaltungsgerichtes.
 
@@ -275,7 +271,9 @@ Die inhaftierte Person und ein Vertreter des Amtes für Migration haben an der V
 
 <sup>3.</sup> Gebietsverbot <sup>44</sup>
 
-### § 32 <sup>45</sup> Verfahren <a id="art-32"></a>
+### § 32 <sup>45</sup> <a id="art-32"></a>
+
+Verfahren
 
 <sup>1</sup> Das Amt für Migration verbietet das Verlassen eines zugewiesenen Gebietes oder das Betreten eines verbotenen Gebietes. Die betroffene Person ist vorgängig anzuhören. Die Bestimmungen des § 23 sind sinngemäss anzuwenden.
 
@@ -303,25 +301,25 @@ Das Amt für Migration ordnet die Durchsuchung von Personen und Sachen an und f�
 
 <sup>2</sup> Die Kantonspolizei nimmt die Durchsuchung vor.
 
-<sup>3</sup> Die Vorschriften der §§ 120–122 des Gesetzes über die Strafprozessordnung vom 3. Juni 1957 <sup>50</sup>   sind sinngemäss anwendbar.
+<sup>3</sup> Die Vorschriften der §§ 120–122 des Gesetzes über die Strafprozessordnung vom 3. Juni 1957 <sup>50</sup> sind sinngemäss anwendbar.
 
 <sup>5.</sup> Ergänzende Verfahrens- und Strafbestimmungen <sup>51</sup>
 
 ### § 36 <sup>52</sup> Ergänzende Verfahrensregeln <a id="art-36"></a>
 
-Auf das Verfahren bezüglich der Zwangsmassnahmen im Ausländerrecht ist, sofern nichts Abweichendes geregelt ist, das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>53</sup>   sinngemäss anwendbar.
+Auf das Verfahren bezüglich der Zwangsmassnahmen im Ausländerrecht ist, sofern nichts Abweichendes geregelt ist, das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>53</sup>    sinngemäss anwendbar.
 
 ### § 37 <sup>54</sup> Strafbestimmung <a id="art-37"></a>
 
 Widerhandlungen nach Artikel 23a ANAG werden durch den Strafrichter beurteilt.
 
-## III. Vollzug <sup>55</sup>
+III. Vollzug <sup>55</sup>
 
 ### § 38 <sup>56</sup> <a id="art-38"></a>
 
-<sup>1</sup> Mit diesem Gesetz wird das Gesetz über das Niederlassungswesen vom 30. Mai 1894 <sup>57</sup>   aufgehoben. Es ist vom Regierungsrat zu veröffentlichen und zu vollziehen.
+<sup>1</sup> Mit diesem Gesetz wird das Gesetz über das Niederlassungswesen vom 30. Mai 1894 <sup>57</sup> aufgehoben. Es ist vom Regierungsrat zu veröffentlichen und zu vollziehen.
 
-<sup>2</sup> Der Zeitpunkt seines Inkrafttretens wird vom Regierungsrate, nach Genehmigung durch den Bundesrat <sup>58</sup>  , festgesetzt.
+<sup>2</sup> Der Zeitpunkt seines Inkrafttretens wird vom Regierungsrate, nach Genehmigung durch den Bundesrat <sup>58</sup> , festgesetzt.
 
 Luzern, 1. Dezember 1948
 
@@ -329,4 +327,138 @@ Im Namen des Grossen Rates
 
 Der Präsident: A. Stalder
 
-Die Sekretäre: J. Niffeler, A. Ackermann
+Die Sekretäre: J. Niffeler, A. Ackermann * G XIV 115. Fassung des Titels gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+1 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+
+2 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+3 Durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305) wurden die Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+
+4 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt.
+
+6 SR 101
+
+7 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+8 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+9 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+10 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+11 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+12 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+13 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+14 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 10, 15a, 21–26, 29 und 31–35 die Bezeichnung «Fremdenpolizei» durch «Amt für Migration» ersetzt.
+
+15 Fassung gemäss Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G 1990 513).
+
+16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+17 SRL Nr. 38
+
+18 Aufgehoben durch Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G 1990 513).
+
+19 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+20 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 14, 20 und 30 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+21 Eingefügt durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305).
+
+22 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+23 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+24 Fassung gemäss VRG, Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+
+25 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
+
+26 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden die Bezeichnungen «Wirtschaftsdepartement» und «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+27 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+28 Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+29 Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+30 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+31 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+32 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+33 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+34 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+35 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+36 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+37 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+38 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+39 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+40 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+41 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+42 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+43 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+44 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+45 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+46 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+47 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+48 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+49 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+50 SRL Nr. 305
+
+51 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+52 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+53 SRL Nr. 40
+
+54 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5). 55 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+56 Gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5), wurde der frühere § 21 durch Änderung der Paragraphierung zu § 38. Die Sachüberschrift wurde gestrichen.
+
+57 G VII 293
+
+58 Das Gesetz über das Niederlassungswesen wurde am 4. Dezember 1948 im Kantonsblatt veröffentlicht (K 1948 1066). Es wurde am 15. Februar 1949 vom Bundesrat genehmigt und vom Regierungsrat auf den 1. April 1949 in Kraft erklärt. Die Referendumsfrist lief am 13. Januar 1949 unbenützt ab (K 1949 95). Tabelle der Änderungen des Gesetzes über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948 (G XIV 115)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Band/Jahrgang Seite |  | Änderung |
+| 1.  Departementsgesetz | 30. 3. 71 | K 1971 593 | G XVIII 64 | §§ 14, 19, 20 | geändert |
+| 2.  VRG | 3. 7. 72 | K 1972 1115 | G XVIII 193, Anhang | § 19 | geändert |
+| 3.  EGUSG | 6. 3. 89 | K 1989 494 | G 1989 197 | §§ 14, 20 | geändert |
+| 4.  Änderung | 22. 5. 89 | K 1989 946 | G 1989 305 | Ingress Die Randtitel (Marginalien) wurden zu Sachüberschriften. Der Ausdruck «Amtsgehilfe» wird durch «Regierungsstatthalter» ersetzt | geändert |
+| §§ 15a, 20a, 20b | eingefügt |
+| 5.  Datenschutzgesetz | 2. 7. 90 | K 1990 1338 | G 1990 513 | § 12 | geändert |
+| 6.  VRG | 13. 3. 95 | K 1995 769 | G 1995 169 | § 19 | geändert |
+| 7.  Änderung | 22. 10. 96 | K 1996 2890 | G 1997 5 | §§ 20a, 20b Titel, Ingress Titel vor § 1, Titel und Untertitel vor § 21, | aufgehoben geändert eingefügt |
+
+§§ 21, 22, Untertitel vor § 23, §§ 23–31, Untertitel vor § 32, §§ 32, 33, Untertitel vor § 34, §§ 34, 35, Untertitel vor § 36, §§ 36, 37, Titel vor § 38 § 21 wurde § 38 Änderung
+
+|  |  |  |  |  | der Paragraphierung |
+|---|---|---|---|---|---|
+| 8.  Organisationsgesetz | 5. 6. 00 | K 2000 1492 | G 2000 273 | § 20 | geändert |
+| 9.  Gewerbepolizeigesetz, Änderung | 3. 11. 04 | K 2004 2797 | G 2005 33 | § 8 | geändert |
+| 10.  Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 4 | geändert |
+| 11.  Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 4–8, 10, 12, 13, 16, 18, 20 | geändert |
+| 12.  Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |

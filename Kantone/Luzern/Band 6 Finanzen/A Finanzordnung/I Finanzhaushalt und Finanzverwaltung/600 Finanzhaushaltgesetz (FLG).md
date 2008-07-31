@@ -4,7 +4,7 @@ nr: "600"
 title: "Finanzhaushaltgesetz"
 short: "FLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/600"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2006-01-01"
@@ -17,9 +17,7 @@ vom 13. September 1977<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 39<sup>bis</sup>, 52, 52<sup>bis</sup>, 53 und 55 der Staatsverfassung <sup>1</sup> , <sup>2</sup>
-
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Dezember 1976 <sup>3</sup>   ,
+nach Einsicht in die Botschaft des Regierungsrates vom 27. Dezember 1976 <sup>1</sup>   , <sup>2</sup>
 
 beschliesst:
 
@@ -31,19 +29,19 @@ I. Allgemeine Bestimmungen
 
 <sup>2</sup> Für den Finanzhaushalt der vermögensfähigen Verwaltungseinheiten des Kantons gilt das Gesetz sinngemäss unter Vorbehalt abweichender Vorschriften.
 
-<sup>3</sup> Das Luzerner Kantonsspital, die Luzerner Psychiatrie, die Ausgleichskasse Luzern, die Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem Gesetz nicht unterstellt. <sup>4</sup>
+<sup>3</sup> Das Luzerner Kantonsspital, die Luzerner Psychiatrie, die Ausgleichskasse Luzern, die Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem Gesetz nicht unterstellt. <sup>3</sup>
 
 ## § 2 Grundsätze <a id="art-2"></a>
 
-<sup>1</sup> Der Grosse Rat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den Grundsätzen der Gesetzmässigkeit, Dringlichkeit, Sparsamkeit, Wirtschaftlichkeit, Wirksamkeit und Vorteilsabgeltung (Verursacherprinzip), nach anerkannten Buchführungsprinzipien und nach dem Grundsatz des Haushaltausgleichs im Sinn von § 52<sup>bis</sup> der Staatsverfassung. <sup>5</sup>
+<sup>1</sup> Der Kantonsrat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den Grundsätzen der Gesetzmässigkeit, Dringlichkeit, Sparsamkeit, Wirtschaftlichkeit, Wirksamkeit und Vorteilsabgeltung (Verursacherprinzip), nach anerkannten Buchführungsprinzipien und nach dem Grundsatz des Haushaltausgleichs im Sinn von § 76 Absatz 2 der Kantonsverfassung. <sup>4</sup>
 
-<sup>2</sup> Unter Beachtung von Artikel 100 der Bundesverfassung <sup>6</sup> ist bei der Einnahmen- und Ausgabenpolitik die Konjunkturlage zu berücksichtigen. <sup>7</sup>
+<sup>2</sup> Unter Beachtung von Artikel 100 der Bundesverfassung <sup>5</sup> ist bei der Einnahmen- und Ausgabenpolitik die Konjunkturlage zu berücksichtigen. <sup>6</sup>
 
-<sup>3</sup> Die Verschuldung ist zu begrenzen, damit deren Verzinsung und Abschreibung eine tragbare Belastung des Staatshaushaltes nicht übersteigen. In das Legislaturprogramm und den Integrierten Finanz- und Aufgabenplan sind jeweils entsprechende Richtlinien aufzunehmen. <sup>5</sup>
+<sup>3</sup> Die Verschuldung ist zu begrenzen, damit deren Verzinsung und Abschreibung eine tragbare Belastung des Staatshaushaltes nicht übersteigen. In das Legislaturprogramm und den Integrierten Finanz- und Aufgabenplan sind jeweils entsprechende Richtlinien aufzunehmen. <sup>7</sup>
 
 <sup>4</sup> Rechnungsjahr ist das Kalenderjahr. <sup>8</sup>
 
-## § 3 <sup>9</sup> Gliederung der Staatsrechnung <a id="art-3"></a>
+## § 3 <sup>9</sup> <a id="art-3"></a>
 
 <sup>1</sup> Die Staatsrechnung ist wie folgt gegliedert:
 
@@ -111,7 +109,7 @@ e.    eine zusammengefasste Aufstellung des Aufwands und des Ertrags der Laufend
 
 ## § 8 Grundsätze für den Voranschlag <a id="art-8"></a>
 
-<sup>1</sup> Der Regierungsrat unterbreitet dem Grossen Rat jährlich den Voranschlag. Er übernimmt darin die vom Obergericht und vom Verwaltungsgericht zuhanden des Grossen Rates beschlossenen Globalbudgets. <sup>16</sup>
+<sup>1</sup> Der Regierungsrat unterbreitet dem Kantonsrat <sup>15a</sup> jährlich den Voranschlag. Er übernimmt darin die vom Obergericht und vom Verwaltungsgericht zuhanden des Kantonsrates <sup>15a</sup>    beschlossenen Globalbudgets. <sup>16</sup>
 
 <sup>2</sup> Der Voranschlag ist nach den Grundsätzen der Vollständigkeit, Klarheit, Wahrheit, Genauigkeit, Spezifikation und Sollverbuchung aufzustellen. <sup>17</sup>
 
@@ -139,9 +137,7 @@ Absatz 1 <sup>21</sup>
 
 <sup>2</sup> Weist die Staatsrechnung einen tieferen Selbstfinanzierungsgrad aus, als für den entsprechenden Voranschlag vorgeschrieben war, ist der Selbstfinanzierungsgrad im Voranschlag für das übernächste Rechnungsjahr um die fehlenden Prozentpunkte zu erhöhen.
 
-<sup>3</sup> Der Selbstfinanzierungsgrad entspricht der Selbstfinanzierung in Prozenten der Nettoinvestitionen ohne Darlehen des Verwaltungsvermögens.
-
-Die Selbstfinanzierung setzt sich zusammen aus:
+<sup>3</sup> Der Selbstfinanzierungsgrad entspricht der Selbstfinanzierung in Prozenten der Nettoinvestitionen ohne Darlehen des Verwaltungsvermögens. Die Selbstfinanzierung setzt sich zusammen aus:
 
 a.    dem Saldo der Laufenden Rechnung,
 
@@ -171,11 +167,11 @@ Voranschlagskredite sind die beschlossenen Globalbudgets je Leistungsgruppe, die
 
 ## § 12 <sup>30</sup> Nachtragskredite <a id="art-12"></a>
 
-<sup>1</sup> Reichen die Voranschlagskredite gemäss § 11 nicht aus, ist dem Grossen Rat unter Vorbehalt von § 13 rechtzeitig ein Nachtragskredit zu beantragen.
+<sup>1</sup> Reichen die Voranschlagskredite gemäss § 11 nicht aus, ist dem Kantonsrat unter Vorbehalt von § 13 rechtzeitig ein Nachtragskredit zu beantragen.
 
 <sup>2</sup> Bei Nachtragskrediten für Globalbudgets ist der Antrag zu begründen und wenn notwendig der Leistungsauftrag pro Leistungsgruppe anzupassen.
 
-## § 13 <sup>31</sup> Ausnahmen <a id="art-13"></a>
+## § 13 <sup>31</sup> <a id="art-13"></a>
 
 <sup>1</sup> Nachtragskredite brauchen nicht verlangt zu werden:
 
@@ -189,7 +185,7 @@ d.   für freibestimmbaren Aufwand und freibestimmbare Ausgaben, denen im Rechnu
 
 <sup>2</sup> Der im Voranschlag für das laufende Rechnungsjahr eingesetzte Steuerertrag dient als Grundlage für die Bestimmung der Zuständigkeit nach Absatz 1c.
 
-<sup>3</sup> Für Aufwand und Ausgaben gemäss Absatz 1 haben der Regierungsrat, das Obergericht und das Verwaltungsgericht den Grossen Rat bei der Rechnungsablage um Entlastung zu ersuchen. <sup>32</sup>
+<sup>3</sup> Für Aufwand und Ausgaben gemäss Absatz 1 haben der Regierungsrat, das Obergericht und das Verwaltungsgericht den Kantonsrat bei der Rechnungsablage um Entlastung zu ersuchen. <sup>32</sup>
 
 <sup>4</sup> Der Regierungsrat kann Ausgabenbefugnisse, für die er gemäss § 13 Absatz 1c keine Nachtragskredite einholen muss, in bestimmtem Ausmass an die Departemente übertragen. <sup>33</sup>
 
@@ -197,7 +193,7 @@ d.   für freibestimmbaren Aufwand und freibestimmbare Ausgaben, denen im Rechnu
 
 ## § 14 <sup>34</sup> Rechnungsablage <a id="art-14"></a>
 
-<sup>1</sup> Der Regierungsrat legt dem Grossen Rat jährlich die Staatsrechnung zur Genehmigung vor. Die Laufende Rechnung und die Investitionsrechnung sind gleich darzustellen wie im Voranschlag.
+<sup>1</sup> Der Regierungsrat legt dem Kantonsrat jährlich die Staatsrechnung zur Genehmigung vor. Die Laufende Rechnung und die Investitionsrechnung sind gleich darzustellen wie im Voranschlag.
 
 <sup>2</sup> Die Staatsrechnung enthält namentlich:
 
@@ -207,11 +203,11 @@ b.   Informationen über die Erfüllung des Grundauftrags und die Erreichung der
 
 c.    Informationen zur Finanzierung,
 
-d.   Informationen zu den gewerblichen Leistungen, e.    eine zusammengefasste Aufstellung des Aufwands und des Ertrags der Laufenden Rechnung sowie der Investitionsrechnung der Verwaltung und der gerichtlichen Behörden,
+d.   Informationen zu den gewerblichen Leistungen,
 
-f.    die Aktiven und Passiven der Bestandesrechnung,
+e.    eine zusammengefasste Aufstellung des Aufwands und des Ertrags der Laufenden Rechnung sowie der Investitionsrechnung der Verwaltung und der gerichtlichen Behörden,
 
-g.    einen Ausweis der Bestände von verwalteten Fonds, Stiftungen und Legaten,
+f.    die Aktiven und Passiven der Bestandesrechnung, g.    einen Ausweis der Bestände von verwalteten Fonds, Stiftungen und Legaten,
 
 h.   eine Übersicht über Bürgschafts- und andere Eventual-Verpflichtungen,
 
@@ -241,7 +237,7 @@ Die Passiven der Bestandesrechnung setzen sich zusammen aus dem Fremdkapital, de
 
 <sup>3</sup> Verwaltungsvermögen von Anstalten und eigenwirtschaftlich geführten Dienststellen sowie spezialfinanziertes Verwaltungsvermögen können in Abweichung von Absatz 2 abgeschrieben werden, wenn es bundesrechtliche Regelungen oder Bestimmungen in Spezialgesetzen vorsehen oder wenn es sachlich angezeigt ist.
 
-## § 18 <sup>41</sup> <a id="art-18"></a>
+## § 18 <sup>41</sup> Rechnungsüberschüsse <a id="art-18"></a>
 
 <sup>1</sup> Sofern ein Aufwandüberschuss im Rechnungsabschluss nicht einem allfälligen Eigenkapital belastet werden kann, ist er zu aktivieren und längstens innert vier Jahren mittels linearer Abschreibungen von 25 Prozent pro Jahr zu tilgen. Bei schlechter Konjunkturlage beträgt die Abschreibungsdauer längstens acht Jahre und die lineare Abschreibung mindestens 12,5 Prozent pro Jahr.
 
@@ -249,13 +245,13 @@ Die Passiven der Bestandesrechnung setzen sich zusammen aus dem Fremdkapital, de
 
 <sup>3</sup> Ertragsüberschüsse sind zur Abtragung des Bilanzfehlbetrages zu verwenden. Ist kein solcher vorhanden, ist Verwaltungsvermögen zusätzlich abzuschreiben oder freiverfügbares Eigenkapital zu bilden. Für eine anderweitige Verwendung von Ertragsüberschüssen gelten sinngemäss die Vorschriften über den Sonderkredit.
 
-<sup>4</sup> Die Beschlussfassung über die Deckung von Aufwandüberschüssen gemäss den Absätzen 1 und 2 und über die Verwendung von Ertragsüberschüssen gemäss Absatz 3 obliegt dem Grossen Rat. Der Regierungsrat stellt Antrag.
+<sup>4</sup> Die Beschlussfassung über die Deckung von Aufwandüberschüssen gemäss den Absätzen 1 und 2 und über die Verwendung von Ertragsüberschüssen gemäss Absatz 3 obliegt dem Kantonsrat. Der Regierungsrat stellt Antrag.
 
 <sup>3.</sup> Integrierter Finanz- und Aufgabenplan <sup>42</sup>
 
 ## § 19 <sup>43</sup> Auftrag <a id="art-19"></a>
 
-Der Regierungsrat unterbreitet dem Grossen Rat gleichzeitig mit dem Voranschlag den Integrierten Finanz- und Aufgabenplan.
+Der Regierungsrat unterbreitet dem Kantonsrat gleichzeitig mit dem Voranschlag den Integrierten Finanz- und Aufgabenplan.
 
 ## § 20 <sup>44</sup> Inhalt <a id="art-20"></a>
 
@@ -273,9 +269,11 @@ d.   enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses <su
 
 <sup>3</sup> Die Angaben über das erste Jahr der Planungsperiode entsprechen dem Voranschlag.
 
+<sup>4.</sup> Sonderkredite
+
 ## § 21 Form und Voraussetzung <a id="art-21"></a>
 
-<sup>1</sup> Sonderkredite werden durch Dekrete oder durch Grossratsbeschlüsse erteilt. <sup>45</sup>
+<sup>1</sup> Sonderkredite werden durch Dekrete oder durch Kantonsratsbeschlüsse <sup>44b</sup> erteilt. <sup>45</sup>
 
 <sup>2</sup> Sie sind erforderlich für freibestimmbaren Aufwand und freibestimmbare Ausgaben, die
 
@@ -285,11 +283,11 @@ b.   weniger als 3 Millionen Franken betragen, nicht im Voranschlag oder als Nac
 
 <sup>3</sup> Der Zahlungsbedarf ist jeweils in den jährlichen Voranschlag einzustellen.
 
-<sup>4</sup> Bei Vorhaben von erheblicher finanzieller Bedeutung sind, gestützt auf Wirtschaftlichkeitsuntersuchungen, in der Botschaft an den Grossen Rat die Folgekosten und deren Finanzierung auszuweisen.
+<sup>4</sup> Bei Vorhaben von erheblicher finanzieller Bedeutung sind, gestützt auf Wirtschaftlichkeitsuntersuchungen, in der Botschaft an den Kantonsrat die Folgekosten und deren Finanzierung auszuweisen.
 
 ## § 22 Zusatzkredit <a id="art-22"></a>
 
-Reicht ein Sonderkredit nicht aus, so ist unter Vorbehalt von § 23 beim Grossen Rat ein Zusatzkredit anzufordern.
+Reicht ein Sonderkredit nicht aus, so ist unter Vorbehalt von § 23 beim Kantonsrat ein Zusatzkredit anzufordern.
 
 ## § 23 <sup>47</sup> <a id="art-23"></a>
 
@@ -303,65 +301,57 @@ b.   für gebundenen Aufwand und gebundene Ausgaben,
 
 c.    für freibestimmbaren nicht voraussehbaren Aufwand und freibestimmbare nicht voraussehbare Ausgaben in Überschreitung eines Sonderkredites je bis zu 10 Prozent der bewilligten Kreditsumme, höchstens jedoch 1 Million Franken <sup>48</sup>   .
 
-<sup>2</sup> Für Aufwand und Ausgaben gemäss Absatz 1 hat der Regierungsrat den Grossen Rat bei der Rechnungsablage um Entlastung zu ersuchen.
+<sup>2</sup> Für Aufwand und Ausgaben gemäss Absatz 1 hat der Regierungsrat den Kantonsrat bei der Rechnungsablage um Entlastung zu ersuchen.
 
 ## § 24 Kontrolle, Abrechnung und Verfall <a id="art-24"></a>
 
 <sup>1</sup> Über die Beanspruchung der Sonder- und Zusatzkredite hat die mit der Durchführung des Vorhabens betraute Dienststelle eine Kontrolle zu führen, aus welcher der Stand der eingegangenen und zur Vollendung des Vorhabens voraussichtlich noch erforderlichen Verpflichtungen sowie die geleisteten Zahlungen jederzeit ersichtlich sind.
 
-<sup>2</sup> Die Abrechnung über die Beanspruchung von Sonder- und Zusatzkrediten ist dem Grossen Rat innert drei Jahren nach Inbetriebnahme des Werkes zur Genehmigung vorzulegen. Wird der Kredit bei der Bewilligung in seiner Höhe definitiv und abschliessend festgelegt, ist keine Abrechnung vorzulegen. <sup>49</sup>
+<sup>2</sup> Die Abrechnung über die Beanspruchung von Sonder- und Zusatzkrediten ist dem Kantonsrat innert drei Jahren nach Inbetriebnahme des Werkes zur Genehmigung vorzulegen. Wird der Kredit bei der Bewilligung in seiner Höhe definitiv und abschliessend festgelegt, ist keine Abrechnung vorzulegen. <sup>49</sup>
 
 <sup>3</sup> Ein nicht beanspruchter Sonderkredit verfällt.
 
 <sup>5.</sup> Finanz-, Grundstück- und Raumbeschaffungsgeschäfte <sup>50</sup>
 
-## § 25 Anleihen und Darlehen <a id="art-25"></a>
+## § 25 <sup>51</sup> Anleihen und Darlehen <a id="art-25"></a>
 
-Der Regierungsrat beschliesst die Aufnahme von Anleihen und Darlehen durch den Staat gestützt auf die Ermächtigung des Grossen Rates.
+Der Regierungsrat beschliesst die Aufnahme von Anleihen und Darlehen durch den Staat.
 
 ## § 26 Bürgschaftsverpflichtungen <a id="art-26"></a>
 
 <sup>1</sup> Über Bürgschaftsverpflichtungen des Staates beschliesst der Regierungsrat.
 
-<sup>2</sup> Wenn die vom Staat zu übernehmenden Verpflichtungen den Betrag von einer Million Franken übersteigen, ist die Genehmigung des Grossen Rates erforderlich.
+<sup>2</sup> Wenn die vom Staat zu übernehmenden Verpflichtungen den Betrag von einer Million Franken übersteigen, ist die Genehmigung des Kantonsrates erforderlich.
 
-## § 27 Genehmigung von Grundstückgeschäften <a id="art-27"></a>
-
-<sup>1</sup> Rechtsgeschäfte über den entgeltlichen Erwerb und über die Veräusserung von Grundstücken durch den Staat bedürfen der Genehmigung des Grossen Rates, wenn der Vertragswert 3 Millionen Franken übersteigt.
-
-<sup>51</sup>
-
-<sup>2</sup> Der Veräusserung sind Rechtsgeschäfte gleichgestellt, durch die der Wert des Grundstückes ganz oder teilweise umgesetzt wird, wie insbesondere die Begründung eines Baurechts (Art. 779 ZGB) <sup>52</sup>   .
-
-<sup>3</sup> Der Vertragswert entspricht dem Wert der Leistungen des Erwerbers, mindestens jedoch dem Katasterwert des Grundstücks, das der Staat erwirbt, veräussert oder belastet.
+## § 27 <sup>52</sup> <a id="art-27"></a>
 
 ## § 28 <sup>53</sup> Ermächtigung zum Grundstückerwerb und zur Büroraumbeschaffung <a id="art-28"></a>
 
-<sup>1</sup> Der Grosse Rat kann den Regierungsrat mit Dekret ermächtigen, für den Staat bis zu einem bestimmten Gesamtbetrag, jedoch für höchstens 10 Millionen Franken im Jahr, Rechtsgeschäfte über den Erwerb von Grundstücken oder zur Beschaffung von Büroraum für die kantonale Verwaltung mit einem Vertragswert von mehr als 3 Millionen Franken abzuschliessen.
+<sup>1</sup> Der Kantonsrat kann den Regierungsrat mit Dekret ermächtigen, für den Staat bis zu einem bestimmten Gesamtbetrag, jedoch für höchstens 10 Millionen Franken im Jahr, Rechtsgeschäfte über den Erwerb von Grundstücken oder zur Beschaffung von Büroraum für die kantonale Verwaltung mit einem Vertragswert von mehr als 3 Millionen Franken abzuschliessen.
 
-<sup>2</sup> Aufgrund dieser Ermächtigung getätigte Rechtsgeschäfte bedürfen keiner Genehmigung des Grossen Rates. Der Regierungsrat hat jedoch Rechtsgeschäfte über den Erwerb von Grundstücken der Aufsichts- und Kontrollkommission zu melden. <sup>54</sup>
+<sup>2</sup> Aufgrund dieser Ermächtigung getätigte Rechtsgeschäfte bedürfen keiner Genehmigung des Kantonsrates. Der Regierungsrat hat jedoch Rechtsgeschäfte über den Erwerb von Grundstücken der Aufsichts- und Kontrollkommission zu melden. <sup>54</sup>
 
 ## § 29 Übrige Finanzgeschäfte <a id="art-29"></a>
 
-<sup>1</sup> Sofern dieses Gesetz nichts anderes bestimmt, beschliesst der Regierungsrat über die Anlage des Finanzvermögens.
+<sup>1</sup> Der Regierungsrat beschliesst über die Anlage des Finanzvermögens. <sup>54a</sup>
 
 <sup>2</sup> Die kreditrechtliche Befugnis zum Abschluss von Rechtsgeschäften über die Beteiligungen an Unternehmungen mit öffentlichen Aufgaben richtet sich unter Vorbehalt von Absatz 3 nach den Vorschriften über den Sonderkredit.
 
 <sup>3</sup> Über die Erhöhung bestehender Beteiligungen durch Ausübung von Bezugsrechten entscheidet der Regierungsrat.
 
-<sup>6.</sup> Staatsbeiträge und Programmvereinbarungen <sup>54a</sup>
+<sup>6.</sup> Staatsbeiträge und Programmvereinbarungen <sup>54b</sup>
 
 ## § 30 <sup>55</sup> Bewilligung und Ausrichtung von Staatsbeiträgen <a id="art-30"></a>
 
-<sup>1</sup> Der Grosse Rat stellt im Voranschlag jährlich Mittel für die Staatsbeiträge bereit. Er kann diese Mittel für einzelne Sachbereiche in Sammelrubriken bewilligen. Die Zusicherung von Staatsbeiträgen ab 3 Millionen Franken bedarf nach Massgabe der Staatsverfassung eines Dekrets.
+<sup>1</sup> Der Kantonsrat stellt im Voranschlag jährlich Mittel für die Staatsbeiträge bereit. Er kann diese Mittel für einzelne Sachbereiche in Sammelrubriken bewilligen. Die Zusicherung von Staatsbeiträgen ab 3 Millionen Franken bedarf nach Massgabe der Kantonsverfassung <sup>55a</sup>    eines Dekrets.
 
-<sup>2</sup> Für die Ausrichtung der Staatsbeiträge sind die Vorschriften des Staatsbeitragsgesetzes vom 17. September 1996 <sup>55a</sup>    massgeblich, soweit nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften bestehen.
+<sup>2</sup> Für die Ausrichtung der Staatsbeiträge sind die Vorschriften des Staatsbeitragsgesetzes vom 17. September 1996 <sup>55b</sup>    massgeblich, soweit nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften bestehen.
 
-## § 31 <sup>55b</sup> Programmvereinbarungen mit dem Bund <a id="art-31"></a>
+## § 31 <sup>55c</sup> Programmvereinbarungen mit dem Bund <a id="art-31"></a>
 
 <sup>1</sup> Programmvereinbarungen mit dem Bund schliesst der Regierungsrat ab.
 
-<sup>2</sup> Der Grosse Rat bewilligt die dafür erforderlichen Mittel, soweit nötig, mit Grossratsbeschluss.
+<sup>2</sup> Der Kantonsrat bewilligt die dafür erforderlichen Mittel, soweit nötig, mit Kantonsratsbeschluss.
 
 §§ 32 <sup>und</sup> 33 <sup>56</sup>
 
@@ -377,7 +367,9 @@ III. Organisation und Verfahren
 
 a.    Erlass von Weisungen an die Dienststellen über die Finanzverwaltung,
 
-b.   Entwurf von Voranschlag und Nachtragskreditbegehren, Staatsrechnung und Integriertem Finanz- und Aufgabenplan zuhanden des Regierungsrates, <sup>57</sup> c.    Mitbericht an den Regierungsrat zu Vorlagen mit finanziellen Auswirkungen, <sup>57</sup>
+b.   Entwurf von Voranschlag und Nachtragskreditbegehren, Staatsrechnung und Integriertem Finanz- und Aufgabenplan zuhanden des Regierungsrates, <sup>57</sup>
+
+c.    Mitbericht an den Regierungsrat zu Vorlagen mit finanziellen Auswirkungen, <sup>57</sup>
 
 d.   periodische Überprüfung aller wiederkehrenden Ausgaben auf Notwendigkeit und Zweckmässigkeit,
 
@@ -413,7 +405,9 @@ Durch dieses Gesetz werden aufgehoben:
 
 a.    das Finanzgesetz vom 9. März 1859, <sup>63</sup>
 
-b.   das Dekret über die Einführung der Finanzkontrolle vom 4. Februar 1947, <sup>64</sup> c.    das Reglement über die Finanzkontrolle des Kantons Luzern vom 13. Juni 1947, <sup>65</sup>
+b.   das Dekret über die Einführung der Finanzkontrolle vom 4. Februar 1947, <sup>64</sup>
+
+c.    das Reglement über die Finanzkontrolle des Kantons Luzern vom 13. Juni 1947, <sup>65</sup>
 
 d.   die §§ 90, 91 und 92 des Grossratsgesetzes vom 28. Juni 1976 <sup>66</sup>   .
 
@@ -427,9 +421,7 @@ Die vor dem Inkrafttreten der Gesetzesänderung vom 3. Juli 2000 <sup>68</sup>  
 
 ## § 45 Inkrafttreten <a id="art-45"></a>
 
-Dieses Gesetz tritt am 1. Januar 1978 in Kraft. Es unterliegt dem fakultativen Referendum <sup>69</sup>   .
-
-Luzern, 13. September 1977
+Dieses Gesetz tritt am 1. Januar 1978 in Kraft. Es unterliegt dem fakultativen Referendum <sup>69</sup>   . Luzern, 13. September 1977
 
 Im Namen des Grossen Rates
 
@@ -437,19 +429,19 @@ Der Präsident: Manfred Aregger
 
 Der Staatsschreiber: Franz Schwegler * G 1977 138 und G 1978 34
 
-1 SRL Nr. 1
+1 GR 1977 34
 
-2 Fassung des Ingresses gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
-3 GR 1977 34
+3 Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
 
-4 Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
+4 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).
 
-5 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
+5 SR 101
 
-6 SR 101
+6 Fassung gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).
 
-7 Fassung gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).
+7 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
 8 Gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205), wurden die Absätze 1 und 3 neu gefasst sowie Absatz 4 eingefügt.
 
@@ -467,6 +459,8 @@ Der Staatsschreiber: Franz Schwegler * G 1977 138 und G 1978 34
 
 15 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Unterabsätze a und b neu gefasst und Absatz 2 wurde eingefügt.
 
+15a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 8, 12–14, 18, 19, 21–24, 26, 28, 30 und 31 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
 16 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
 17 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
@@ -483,9 +477,7 @@ Der Staatsschreiber: Franz Schwegler * G 1977 138 und G 1978 34
 
 23 Eingefügt durch Änderung vom 23. Oktober 1995, in Kraft seit dem 1. Januar 1996 (G 1996 1).
 
-24 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
-
-25 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+24 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205). 25 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
 26 Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt.
 
@@ -529,31 +521,37 @@ Der Staatsschreiber: Franz Schwegler * G 1977 138 und G 1978 34
 
 44a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde ein neuer Unterabsatz c eingefügt und der bisherige Unterabsatz c wurde zu Unterabsatz d.
 
+44b Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 21 und 31 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
+
 45 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
 
 46 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 
 47 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
 
-48 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
-
-49 Gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205), wurde in Absatz 2 ein zweiter Satz eingefügt.
+48 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 49 Gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205), wurde in Absatz 2 ein zweiter Satz eingefügt.
 
 50 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 
-51 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 52 SR 210
+51 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).
+
+52 Aufgehoben durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).
 
 53 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 
 54 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
-54a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+54a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).
+
+54b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 55 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-55a SRL Nr. 601
+55a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt.
 
-55b Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche § 31 wurde durch das Staatsbeitragsgesetz vom 17. September 1996 aufgehoben.
+55b SRL Nr. 601
+
+55c Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche § 31 wurde durch das Staatsbeitragsgesetz vom 17. September 1996 aufgehoben.
 
 56 Aufgehoben durch Staatsbeitragsgesetz vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
 
@@ -615,3 +613,10 @@ Der Staatsschreiber: Franz Schwegler * G 1977 138 und G 1978 34
 | 13.  Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | §§ 14, 20, Zwischentitel vor § 30, § 30 | geändert |
 
 ## § 31 eingefügt <a id="art-31-2"></a>
+
+| 14. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+|---|---|---|---|---|---|---|
+| 15. | Änderung | 28. 4. 08 | K 2008 1172 | G 2008 283 | § 27 | aufgehoben |
+| §§ 2, 25, 29 | geändert |
+
+Gliederung der Staatsrechnung

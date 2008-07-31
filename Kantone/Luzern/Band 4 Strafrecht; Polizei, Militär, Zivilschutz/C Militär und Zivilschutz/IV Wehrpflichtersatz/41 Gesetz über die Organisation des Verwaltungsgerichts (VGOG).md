@@ -4,7 +4,7 @@ nr: "41"
 title: "Gesetz über die Organisation des Verwaltungsgerichts"
 short: "VGOG"
 link: "https://www.lexfind.ch/fe/de/tol/10121"
-version_date: "2006-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -16,9 +16,7 @@ vom 3. Juli 1972<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf § 86 <sup>bis</sup> der Staatsverfassung <sup>1</sup>   ,
-
-nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971 <sup>2</sup>   , <sup>3</sup>
+nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971 <sup>1</sup>   , <sup>2</sup>
 
 beschliesst:
 
@@ -38,7 +36,7 @@ b.   nebenamtliche Fachrichter
 
 c.    Ersatzrichter.
 
-<sup>2</sup> Der Grosse Rat bestimmt die Zahl der vollamtlichen Verwaltungsrichter, die Zahl und den Beschäftigungsgrad der hauptamtlichen Verwaltungsrichter sowie die Zahl der Fachrichter und Ersatzrichter durch Grossratsbeschluss. <sup>7</sup>
+<sup>2</sup> Der Kantonsrat <sup>7a</sup> bestimmt die Zahl der vollamtlichen Verwaltungsrichter, die Zahl und den Beschäftigungsgrad der hauptamtlichen Verwaltungsrichter sowie die Zahl der Fachrichter und Ersatzrichter durch Kantonsratsbeschluss <sup>7b</sup>   . <sup>7</sup>
 
 <sup>3</sup> Das Gesamtgericht kann das Pensum der Mitglieder des Gerichts mit deren Zustimmung im Umfang von maximal 20 Stellenprozenten bis höchstens zum Ende der laufenden Amtsperiode ändern. Die Summe der Stellenprozente der Mitglieder des Gerichts darf dadurch nicht erhöht werden. <sup>8</sup>
 
@@ -50,17 +48,19 @@ c.    Ersatzrichter.
 
 ## § 4 <sup>10</sup> Wahl <a id="art-4"></a>
 
-<sup>1</sup> Der Grosse Rat wählt die Mitglieder und Ersatzrichter des Verwaltungsgerichts für eine Amtsdauer von vier Jahren.
+<sup>1</sup> Der Kantonsrat wählt die Mitglieder und Ersatzrichter des Verwaltungsgerichts für eine Amtsdauer von vier Jahren.
 
-<sup>2</sup> Er wählt aus den vollamtlichen Verwaltungsrichtern den Präsidenten und einen oder mehrere Vizepräsidenten.
+<sup>2</sup> Er wählt aus den vollamtlichen Verwaltungsrichtern den Präsidenten und einen oder mehrere Vizepräsidenten für eine Amtsdauer von zwei Jahren. <sup>10a</sup>
 
 <sup>3</sup> Die Amtsdauer fällt mit derjenigen des Obergerichts zusammen.
 
-<sup>4</sup> Das Verwaltungsgericht kann sich vor der Wahl von nebenamtlichen Fachrichtern und von Ersatzrichtern zu seinen Bedürfnissen (fachspezifische Anforderungen, zeitliche Verfügbarkeit usw.) gegenüber dem Grossen Rat äussern. <sup>11</sup>
+<sup>4</sup> Das Verwaltungsgericht kann sich vor der Wahl von nebenamtlichen Fachrichtern und von Ersatzrichtern zu seinen Bedürfnissen (fachspezifische Anforderungen, zeitliche Verfügbarkeit usw.) gegenüber dem Kantonsrat äussern. <sup>11</sup>
 
 ## § 4a <sup>12</sup> Vereidigung <a id="art-4a"></a>
 
-Die Ersatzrichter, Fachrichter und Gerichtsschreiber leisten beim Amtsantritt vor dem Verwaltungsgericht den Amtseid oder das Amtsgelübde.
+<sup>1</sup> Die Ersatzrichter, Fachrichter und Gerichtsschreiber leisten beim Amtsantritt vor dem Verwaltungsgericht den Amtseid oder das Amtsgelübde.
+
+<sup>2</sup> Wer den Amtseid oder das Amtsgelübde nicht leistet, verzichtet auf das Amt. <sup>12a</sup>
 
 ## § 5 <sup>13</sup> <a id="art-5"></a>
 
@@ -68,7 +68,7 @@ Unvereinbarkeit
 
 <sup>1</sup> Die Verwaltungsrichter dürfen keine andere Erwerbstätigkeit ausüben und weder der kantonalen noch einer kommunalen Legislative oder Exekutive angehören.
 
-<sup>2</sup> Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission <sup>14</sup>    des Grossen Rates durch Zustellung sämtlicher Entscheide.
+<sup>2</sup> Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission <sup>14</sup>    des Kantonsrates durch Zustellung sämtlicher Entscheide.
 
 <sup>3</sup> Durch die Nebenerwerbstätigkeit dürfen die Unabhängigkeit und die Vertrauenswürdigkeit des Verwaltungsrichters nicht beeinträchtigt werden. Ausgeschlossen ist insbesondere die Tätigkeit als Anwalt, Sachwalter, Treuhänder, Notar oder ähnliches sowie als Mitarbeiter in der kantonalen Verwaltung.
 
@@ -78,7 +78,7 @@ Unvereinbarkeit
 
 ## § 6 Geschäftsordnung <a id="art-6"></a>
 
-Das Verwaltungsgericht ordnet im Rahmen der Gesetzgebung seine Organisation und den Geschäftsgang durch eine Geschäftsordnung, die der Genehmigung des Grossen Rates bedarf.
+Das Verwaltungsgericht ordnet im Rahmen der Gesetzgebung seine Organisation und den Geschäftsgang durch eine Geschäftsordnung, die der Genehmigung des Kantonsrates bedarf.
 
 ## § 6a <sup>16</sup> Gesamtbehörde <a id="art-6a"></a>
 
@@ -140,7 +140,7 @@ c.    das zur Verfügung stehende Globalbudget,
 
 d.   die allgemeinen Rahmenbedingungen.
 
-<sup>3</sup> Die Leistungsaufträge haben gegenüber dem Grossen Rat informativen Charakter, ausgenommen die Globalbudgets, die der Grosse Rat beschliesst.
+<sup>3</sup> Die Leistungsaufträge haben gegenüber dem Kantonsrat informativen Charakter, ausgenommen die Globalbudgets, die der Kantonsrat beschliesst.
 
 ## § 9b <sup>24</sup> Leistungsgruppen <a id="art-9b"></a>
 
@@ -148,9 +148,9 @@ d.   die allgemeinen Rahmenbedingungen.
 
 <sup>2</sup> Das Verwaltungsgericht kann entsprechende Reglemente oder Weisungen erlassen.
 
-## § 9c <sup>25</sup> Globalbudget <a id="art-9c"></a>
+## § 9c <sup>25</sup> <a id="art-9c"></a>
 
-Das Verwaltungsgericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Grossen Rates ein oder mehrere Globalbudgets für sich und die ihm unterstellten Schätzungskommissionen.
+Das Verwaltungsgericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Kantonsrates ein oder mehrere Globalbudgets für sich und die ihm unterstellten Schätzungskommissionen.
 
 ## § 9d <sup>26</sup> Controlling <a id="art-9d"></a>
 
@@ -164,9 +164,9 @@ Das Verwaltungsgericht und die ihm unterstellten Schätzungskommissionen nehmen 
 
 ## § 11 Oberaufsicht <a id="art-11"></a>
 
-<sup>1</sup> Das Verwaltungsgericht steht unter der Oberaufsicht des Grossen Rates.
+<sup>1</sup> Das Verwaltungsgericht steht unter der Oberaufsicht des Kantonsrates.
 
-<sup>2</sup> Über seine Geschäftsführung erstattet das Verwaltungsgericht dem Grossen Rat alle zwei Jahre und auf dessen Verlangen auch in der Zwischenzeit Bericht.
+<sup>2</sup> Über seine Geschäftsführung erstattet das Verwaltungsgericht dem Kantonsrat alle zwei Jahre und auf dessen Verlangen auch in der Zwischenzeit Bericht.
 
 ## § 12 Inkrafttreten <a id="art-12"></a>
 
@@ -180,11 +180,9 @@ Der Präsident: Dr. Hans Frei
 
 Die Sekretäre: Peter Emmenegger, Kurt Stalder * G XVIII 189
 
-1 SRL Nr. 1
+1 GR 1972 179
 
-2 GR 1972 179
-
-3 Fassung des Ingresses gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173).
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
 4 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
 
@@ -194,15 +192,23 @@ Die Sekretäre: Peter Emmenegger, Kurt Stalder * G XVIII 189
 
 7 Gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173), wurden Unterabsatz a und Absatz 2 neu gefasst sowie Absatz 3 eingefügt.
 
+7a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 4, 5, 6, 9a, 9c und 11 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
+7b Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
+
 8 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
 9 Fassung gemäss Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981, in Kraft seit dem 1. Juni 1981 (G 1981 53).
 
 10 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173).
 
+10a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 268).
+
 11 Eingefügt durch Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 97).
 
 12 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+12a Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 268).
 
 13 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173).
 
@@ -222,7 +228,9 @@ Die Sekretäre: Peter Emmenegger, Kurt Stalder * G XVIII 189
 
 21 Fassung gemäss Änderung vom 17. Juni 1991, in Kraft seit dem 1. Oktober 1991 (G 1991 245).
 
-22 Eingefügt durch Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 15. September 1996 (G 1996 173). 23 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+22 Eingefügt durch Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 15. September 1996 (G 1996 173).
+
+23 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
 24 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
@@ -267,3 +275,5 @@ richtsorganisation, Änderung
 | 8. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 2, 9a | geändert |
 |---|---|---|---|---|---|---|
 | §§ 4a, 9b–9d | eingefügt |
+| 9. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+| 10. | Änderung | 28. 4. 08 | K 2008 1156 | G 2008 268 | §§ 4, 4a | geändert |
