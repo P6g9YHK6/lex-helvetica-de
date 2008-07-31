@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [600](600%20Finanzhaushaltgesetz%20%28FLG%29.md) | Finanzhaushaltgesetz | FLG | 2006-01-01 | 2008-01-01 |
-| [601](601%20Staatsbeitragsgesetz.md) | Staatsbeitragsgesetz |  | 1997-01-01 | 2008-01-01 |
+| [600](600%20Finanzhaushaltgesetz%20%28FLG%29.md) | Finanzhaushaltgesetz | FLG | 2006-01-01 | 2008-08-01 |
+| [601](601%20Staatsbeitragsgesetz.md) | Staatsbeitragsgesetz |  | 1997-01-01 | 2008-08-01 |

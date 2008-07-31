@@ -4,7 +4,7 @@ nr: "610"
 title: "Gesetz über den Finanzausgleich"
 short: "FAG"
 link: "https://srl.lu.ch/app/de/texts_of_law/610"
-version_date: "2002-10-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2002-03-05"
 in_force_since: "2002-10-01"
@@ -33,7 +33,7 @@ b.   eine Stärkung der finanziellen Autonomie der Gemeinden,
 
 c.    eine Verringerung der Unterschiede bei der Steuerbelastung innerhalb des Kantons.
 
-<sup>2</sup> Der Regierungsrat unterbreitet dem Grossen Rat alle vier Jahre einen Bericht über die Wirkungen und die Zielerreichung des Finanzausgleichs und schlägt allenfalls Massnahmen vor.
+<sup>2</sup> Der Regierungsrat unterbreitet dem Kantonsrat <sup>1a</sup> alle vier Jahre einen Bericht über die Wirkungen und die Zielerreichung des Finanzausgleichs und schlägt allenfalls Massnahmen vor.
 
 ## § 2 Gegenstand <a id="art-2"></a>
 
@@ -45,7 +45,7 @@ b.   den Lastenausgleich durch den Kanton, bestehend aus dem topografischen Last
 
 c.    Sonderbeiträge.
 
-<sup>2</sup> Die Finanzausgleichsleistungen dieses Gesetzes werden den Einwohnergemeinden ausgerichtet. Für die Bemessung einzelner Leistungen können die Verhältnisse in den Bürgergemeinden mitberücksichtigt werden.
+<sup>2</sup> Die Finanzausgleichsleistungen dieses Gesetzes werden den Gemeinden ausgerichtet. <sup>1b</sup>
 
 II. Ressourcenausgleich
 
@@ -79,7 +79,7 @@ g.    der Gemeindeanteil an der Motorfahrzeugsteuer,
 
 h.   die positiven Nettovermögenserträge.
 
-<sup>3</sup> Der mittlere Steuerfuss ist das mit der absoluten Steuerkraft der Gemeinden gewogene arithmetische Mittel der Steuerfüsse von Einwohner- und Bürgergemeinden, abzüglich allfälliger Steuerrabatte. Die absolute Steuerkraft ist der Ertrag einer Einheit der ordentlichen Gemeindesteuern.
+<sup>3</sup> Der mittlere Steuerfuss ist das mit der absoluten Steuerkraft der Gemeinden gewogene arithmetische Mittel der Steuerfüsse der Gemeinden, abzüglich allfälliger Steuerrabatte. Die absolute Steuerkraft ist der Ertrag einer Einheit der ordentlichen Gemeindesteuern. <sup>1c</sup>
 
 <sup>4</sup> Die Nettovermögenserträge werden ermittelt, indem von den Vermögenserträgen der Aufwand für Liegenschaften des Finanzvermögens und die Passivzinsen abgezogen werden. Als Vermögenserträge gelten Aktivzinsen und andere Erträge aus den Geld- und Kapitalanlagen des Finanz- und Verwaltungsvermögens, inklusive abgelieferte Gewinne der unselbständigen eigenen Anstalten sowie Liegenschaftserträge des Finanz- und Verwaltungsvermögens. Buchgewinne auf Anlagen des Finanzvermögens werden nicht berücksichtigt.
 
@@ -157,7 +157,9 @@ c.    einen Ausgleich für höhere Lasten aus der Infrastruktur.
 
 <sup>3</sup> Der soziodemografische Lastenausgleich bemisst sich insbesondere anhand der Faktoren
 
-a.    Anteil der Schülerinnen und Schüler in der obligatorischen Schulpflicht an der Wohnbevölkerung, b.   Anteil der Wohnbevölkerung, die das 80. Altersjahr überschritten hat,
+a.    Anteil der Schülerinnen und Schüler in der obligatorischen Schulpflicht an der Wohnbevölkerung,
+
+b.   Anteil der Wohnbevölkerung, die das 80. Altersjahr überschritten hat,
 
 c.    Anteil der ausländischen Wohnbevölkerung,
 
@@ -181,7 +183,7 @@ IV. Sonderbeiträge
 
 <sup>1</sup> Der Kanton unterhält für Sonderbeiträge an Gemeinden einen Fonds.
 
-<sup>2</sup> Über Einlagen in den Fonds beschliesst der Grosse Rat im Rahmen seiner Zuständigkeit.
+<sup>2</sup> Über Einlagen in den Fonds beschliesst der Kantonsrat im Rahmen seiner Zuständigkeit.
 
 <sup>3</sup> Der Regierungsrat verfügt über den Fonds.
 
@@ -189,9 +191,7 @@ IV. Sonderbeiträge
 
 <sup>1</sup> Der Regierungsrat kann einer Gemeinde auf Gesuch hin im Rahmen der verfügbaren Mittel einen Sonderbeitrag zusprechen:
 
-a.    für gezielte Entschuldungsmassnahmen,
-
-b.   wenn die Gemeinde unverschuldet in eine finanzielle Notlage geraten ist,
+a.    für gezielte Entschuldungsmassnahmen, b.   wenn die Gemeinde unverschuldet in eine finanzielle Notlage geraten ist,
 
 c.    für Sondermassnahmen.
 
@@ -329,7 +329,9 @@ Alle Ansprüche nach dem Gesetz über den direkten Finanzausgleich vom 22. Juni 
 
 <sup>1</sup> Das Gesetz unterliegt der Volksabstimmung. <sup>18</sup>
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten. <sup>19</sup> Luzern, 5. März 2002
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten. <sup>19</sup>
+
+Luzern, 5. März 2002
 
 Im Namen des Grossen Rates
 
@@ -338,6 +340,12 @@ Die Präsidentin: Yvonne Schärli-Gerig
 Der Staatsschreiber: Viktor Baumeler * K 2002 549 und G 2002 257
 
 1 GR 2002 74
+
+1a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
+1b Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+
+1c Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
 2 G 1987 214 (SRL Nr. 610)
 
@@ -373,4 +381,9 @@ Der Staatsschreiber: Viktor Baumeler * K 2002 549 und G 2002 257
 
 18 In der Volksabstimmung vom 2. Juni 2002 wurde das Gesetz über den Finanzausgleich angenommen (K 2002 1454).
 
-19 Der Regierungsrat setzte das Finanzausgleichsgesetz am 24. September 2002 auf den 1. Januar 2003 in Kraft. Mit dem Gesetz wurde auch das Erziehungsgesetz geändert. Den mit dieser Änderung in das Erziehungsgesetz eingefügten § 153<sup>bis</sup> setzte der Regierungsrat auf den 1. Oktober 2002 in Kraft (K 2002 2333).
+19 Der Regierungsrat setzte das Finanzausgleichsgesetz am 24. September 2002 auf den 1. Januar 2003 in Kraft. Mit dem Gesetz wurde auch das Erziehungsgesetz geändert. Den mit dieser Änderung in das Erziehungsgesetz eingefügten § 153<sup>bis</sup> setzte der Regierungsrat auf den 1. Oktober 2002 in Kraft (K 2002 2333). Tabelle der Änderungen des Gesetzes über den Finanzausgleich vom 5. März 2002 (G 2002 257)
+
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Änderung 28. 4. 08 | K 2008 1187 | G 2008 294 §§ 2, 4 | geändert |
