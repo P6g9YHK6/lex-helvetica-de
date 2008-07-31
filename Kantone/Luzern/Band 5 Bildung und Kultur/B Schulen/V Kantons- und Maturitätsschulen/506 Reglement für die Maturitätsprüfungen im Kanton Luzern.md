@@ -3,383 +3,266 @@ canton: "LU"
 nr: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/506"
-version_date: "2008-01-20"
+version_date: "2008-08-01"
 type: "Reglement"
 adopted: "2008-04-15"
 in_force_since: "2006-10-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
 # Reglement für die Maturitätsprüfungen im Kanton Luzern
 
-## vom 27. Mai 1999*
+vom 15.04.2008 (Stand 01.08.2008)
 
-## Der Erziehungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 5 Absatz 1, 25 Unterabsatz a und 31 Absatz 2 des Gesetzes über die Gymnasialbildung vom 12. Februar 2001 1 , 2 
+gestützt auf die §§ 5 Absatz 1, 25 Unterabsatz a und 31 Absatz 2 des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^preamble-1],
 
-## auf Antrag des Erziehungs- und Kulturdepartementes,
+auf Antrag des Bildungs- und Kulturdepartementes,
 
-## beschliesst:
+beschliesst:
 
-## I. Allgemeines
+[^preamble-1]: SRL Nr. [501](https://srl.lu.ch/data/501/de)
 
-### § 1 <a id="art-1"></a>
+## 1 Allgemeines
 
-Geltungsbereich
+### § 1 Geltungsbereich <a id="art-1"></a>
 
-### 1 Dieses Reglement gilt für die Maturitätsprüfungen an den kantonalen Gymnasien und an der Maturitätsschule für Erwachsene sowie für die anerkannten Maturitätsprüfungen an privaten Gymnasien.
+<sup>1</sup> Dieses Reglement gilt für die Maturitätsprüfungen an den kantonalen Gymnasien und an der Maturitätsschule für Erwachsene sowie für die anerkannten Maturitätsprüfungen an privaten Gymnasien.
 
-### 2 Die Maturitätsprüfungen werden nach den Bestimmungen der Verordnung des Bundesrates/des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) vom 16. Januar/15. Februar 1995 3 durchgeführt, sofern diese im Folgenden nicht ergänzt werden.
+<sup>2</sup> Die Maturitätsprüfungen werden nach den Bestimmungen der Verordnung des Bundesrates/des Reglementes der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) vom 16. Januar/15. Februar 1995[^art_1-1] durchgeführt, sofern diese im Folgenden nicht ergänzt werden.
 
-#### § 2 <a id="art-2"></a>
+[^art_1-1]: Nr. 4.3.1.1. in der Sammlung der Rechtsgrundlagen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (vgl. [www.edk.ch](http://www.edk.ch)). Dieser Erlass entspricht der eidgenössischen Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 1995 (SR [413.11](https://db.clex.ch/link/Bund/413.11/de)).
 
-Zulassung zur Prüfung
+### § 2 Zulassung zur Prüfung <a id="art-2"></a>
 
-## Voraussetzungen für die Zulassung zu den Maturitätsprüfungen sind
+<sup>1</sup> Voraussetzungen für die Zulassung zu den Maturitätsprüfungen sind
 
-## a. an den Gymnasien der Besuch der betreffenden Schule mindestens während des ganzen der Maturitätsprüfung vorangehenden Schuljahres,
+- a. an den Gymnasien der Besuch der betreffenden Schule mindestens während des ganzen der Maturitätsprüfung vorangehenden Schuljahres,
+- b. an der Maturitätsschule für Erwachsene der ordentliche Besuch der Schule im Kanton Luzern seit Beginn des dritten Semesters.
 
-## b. an der Maturitätsschule für Erwachsene der ordentliche Besuch der Schule im Kanton Luzern seit Beginn des dritten Semesters.
+## 2 Organe
 
-## II. Organe
+### § 3 Maturitätskommission <a id="art-3"></a>
 
-### § 3 <a id="art-3"></a>
+<sup>1</sup> Der Regierungsrat wählt eine kantonale Maturitätskommission mit neun Mitgliedern und bestimmt deren Präsidentin oder deren Präsidenten. Die Schulleitungen der Maturitätsschulen sind mit drei Mitgliedern vertreten.
 
-Maturitätskommission
+<sup>2</sup> Die Maturitätskommission koordiniert und beaufsichtigt die Maturitätsprüfung, setzt sich mit Fragen im Zusammenhang mit den Maturitätsschulen auseinander und übt gegenüber dem Bildungs- und Kulturdepartement eine Beratungsfunktion aus. Sie kann bei Bedarf Arbeitsgruppen und Expertengruppen einsetzen.
 
-### 1 Der Regierungsrat wählt eine kantonale Maturitätskommission mit neun Mitgliedern und bestimmt deren Präsidentin oder deren Präsidenten. Die Schulleitungen der Maturitätsschulen sind mit drei Mitgliedern vertreten. 4 
+<sup>3</sup> Sie erlässt Weisungen über die Organisation der Prüfungen, die Prüfungstermine, die Dauer der Prüfungen, die Prüfungsaufgaben, die Maturaarbeit, die Abschlussprüfung im Freifach und die Tätigkeit der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren.
 
-### 2 Die Maturitätskommission koordiniert und beaufsichtigt die Maturitätsprüfung, setzt sich mit Fragen im Zusammenhang mit den Maturitätsschulen auseinander und übt gegenüber dem Bildungs- und Kulturdepartement 5 eine Beratungsfunktion aus. Sie kann bei Bedarf Arbeitsgruppen und Expertengruppen einsetzen.
+### § 4 Maturitätskonferenz <a id="art-4"></a>
 
-### 3 Sie erlässt Weisungen über die Organisation der Prüfungen, die Prüfungstermine, die Dauer der Prüfungen, die Prüfungsaufgaben, die Maturaarbeit, die Abschlussprüfung im Freifach und die Tätigkeit der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren.
+<sup>1</sup> Die Maturitätskonferenz besteht aus allen Fachlehrpersonen, welche Maturitätsnoten erteilen, und den zuständigen Mitgliedern der Schulleitung. Sie steht unter dem Vorsitz einer oder eines Delegierten der Maturitätskommission.
 
-#### § 4 <a id="art-4"></a>
+<sup>2</sup> Sie entscheidet aufgrund der Einzelnoten über das Bestehen oder das Nichtbestehen der Maturitätsprüfung.
 
-Maturitätskonferenz
+<sup>3</sup> Stimmberechtigt sind jene Lehrpersonen, die den betreffenden Maturandinnen und Maturanden Maturitätsnoten erteilt haben.
 
-### 1 Die Maturitätskonferenz besteht aus allen Fachlehrpersonen, welche Maturitätsnoten erteilen und den zuständigen Mitgliedern der Schulleitung. Sie steht unter dem Vorsitz einer oder eines Delegierten der Maturitätskommission. 
+### § 5 Examinierende <a id="art-5"></a>
 
-### 2 Sie entscheidet aufgrund der Einzelnoten über das Bestehen oder das Nichtbestehen der Maturitätsprüfung.
+<sup>1</sup> Die Fachlehrpersonen nehmen als Examinierende die Maturitätsprüfungen ab.
 
-### 3 Stimmberechtigt sind jene Lehrpersonen, die den betreffenden Maturandinnen und Maturanden Maturitätsnoten erteilt haben. 
+<sup>2</sup> Sie legen die Noten der schriftlichen Maturitätsprüfungen fest.
 
-#### § 5 <a id="art-5"></a>
+### § 6 Expertinnen und Experten <a id="art-6"></a>
 
-Examinierende
+<sup>1</sup> Die Expertinnen und Experten sind in der Regel Fachleute des entsprechenden Prüfungsfaches.
 
-### 1 Die Fachlehrpersonen nehmen als Examinierende die Maturitätsprüfungen ab.
+<sup>2</sup> Sie begutachten die im Rahmen der schriftlichen Maturitätsprüfungen abgelegten Prüfungsarbeiten und überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen.
 
-### 2 Sie legen die Noten der schriftlichen Maturitätsprüfungen fest.
+<sup>3</sup> Sie können sich nach den Weisungen der Maturitätskommission an mündlichen Maturitätsprüfungen beteiligen.
 
-#### § 6 <a id="art-6"></a>
+<sup>4</sup> Sie setzen auf Antrag der Examinierenden die mündliche Maturitätsprüfungsnote fest.
 
-Expertinnen und Experten
+## 3 Prüfungsfächer
 
-### 1 Die Expertinnen und Experten sind in der Regel Fachleute des entsprechenden Prüfungsfachs.
+### § 7 Maturitätsfächer <a id="art-7"></a>
 
-### 2 Sie begutachten die im Rahmen der schriftlichen Maturitätsprüfungen abgelegten Prüfungsarbeiten und überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen.
+<sup>1</sup> Maturitätsfächer sind
 
-### 3 Sie können sich nach den Weisungen der Maturitätskommission an mündlichen Maturitätsprüfungen beteiligen.
+- a. die elf Grundlagenfächer Deutsch, Französisch oder Italienisch, Italienisch oder Englisch oder eine alte Sprache, Mathematik, Biologie, Chemie, Physik, Geschichte, Geografie, Philosophie sowie Bildnerisches Gestalten und/oder Musik,
+- b. das gewählte Schwerpunktfach,
+- c. das gewählte Ergänzungsfach und
+- d. die Maturaarbeit.
 
-### 4 Sie setzen auf Antrag der Examinierenden die mündliche Maturitätsprüfungsnote fest.
+### § 8 Prüfungsfächer <a id="art-8"></a>
 
-## III. Prüfungsfächer
+<sup>1</sup> In den folgenden Fächern finden schriftliche und mündliche Maturitätsprüfungen statt:
 
-### § 7 <a id="art-7"></a>
+- a. Deutsch,
+- b. Französisch oder Italienisch,
+- c. Mathematik,
+- d. Schwerpunktfach,
+- e. dritte Sprache oder Ergänzungsfach.
 
-Maturitätsfächer
+<sup>2</sup> Das fünfte Prüfungsfach gemäss Absatz 1e wird von der Maturandin oder dem Maturanden gewählt.
 
-## Maturitätsfächer sind
+<sup>3</sup> In den Fächern Bildnerisches Gestalten, Musik und Sport wird anstelle der mündlichen eine praktische Prüfung durchgeführt. Die Maturitätskommission regelt das Nähere in Weisungen.
 
-## a. die sieben Grundlagenfächer Deutsch, Französisch oder Italienisch, Italienisch oder Englisch oder eine alte Sprache, Mathematik, Naturwissenschaften (Biologie, Chemie, Physik), Geistes- und Sozialwissenschaften (Geschichte, Geographie, Einführung in Wirtschaft und Recht) sowie Bildnerisches Gestalten oder Musik,
+### § 9 Maturaarbeit <a id="art-9"></a>
 
-## b. das gewählte Schwerpunktfach,
+<sup>1</sup> Die Maturandinnen und Maturanden erarbeiten allein oder in einer Gruppe nach wissenschaftspropädeutischen Kriterien eine eigenständige schriftliche Maturaarbeit gemäss den Weisungen der Maturitätskommission.
 
-## c. das gewählte Ergänzungsfach und
+<sup>2</sup> Die Maturaarbeit wird von der betreuenden Lehrperson sowie von einer weiteren von der Schulleitung bestimmten Fachlehrperson beurteilt und bewertet.
 
-## d. das kantonale Maturitätsfach Philosophie,
+### § 10 Prüfungsinhalte <a id="art-10"></a>
 
-## e. die Maturaarbeit.
+<sup>1</sup> Bei den Maturitätsprüfungen an den Gymnasien ist im Wesentlichen das Unterrichtsprogramm der letzten vier Semester zu berücksichtigen. Bei sämtlichen Prüfungen werden in ausgewogenem Mass Kenntnisse und Fertigkeiten gemäss den auf Bundesebene und auf kantonaler Ebene formulierten Richtzielen geprüft.
 
-### § 8 <a id="art-8"></a>
+## 4 Schriftliche Prüfungen
 
-Prüfungsfächer
+### § 11 Grundsatz <a id="art-11"></a>
 
-### 1 In den folgenden Fächern finden schriftliche und mündliche Maturitätsprüfungen statt:
+<sup>1</sup> Die Maturandinnen und Maturanden werden am gleichen Tag nur in einem Fach geprüft.
 
-## a. Deutsch,
+### § 12 Prüfungsaufgaben <a id="art-12"></a>
 
-## b. Französisch oder Italienisch,
+<sup>1</sup> Die Examinierenden reichen der Schulleitung für jedes Prüfungsfach unter Angabe der erlaubten Hilfsmittel einen Vorschlag für die schriftliche Prüfung ein.
 
-## c. Mathematik,
+<sup>2</sup> Die Schulleitung unterbreitet die Vorschläge der Maturitätskommission, welche die Aufgaben für die einzelnen Schulen festlegt.
 
-## d. Schwerpunktfach,
+### § 13 Bewertung <a id="art-13"></a>
 
-## e. dritte Sprache oder Ergänzungsfach.
+<sup>1</sup> Die schriftlichen Prüfungen werden von der Fachlehrperson der einzelnen Klasse korrigiert sowie von einer Fachlehrperson gegenkorrigiert.
 
-### 2 Das fünfte Prüfungsfach gemäss Absatz 1e wird von der Maturandin oder dem Maturanden gewählt.
+<sup>2</sup> Die Note wird nach der Gegenkorrektur von der zuständigen Fachlehrperson festgesetzt.
 
-### 3 In den Fächern Bildnerisches Gestalten, Musik und Sport wird anstelle der mündlichen eine praktische Prüfung durchgeführt. Die Maturitätskommission regelt das Nähere in Weisungen.
+<sup>3</sup> Die korrigierten Prüfungen sind spätestens einen Tag vor Beginn der mündlichen Prüfungen im betreffenden Fach den Expertinnen und Experten zur Begutachtung zur Verfügung zu stellen.
 
-#### § 9 <a id="art-9"></a>
+## 5 Mündliche Prüfungen
 
-Maturaarbeit
+### § 14 Termine <a id="art-14ter"></a>
 
-### 1 Die Maturandinnen und Maturanden erarbeiten allein oder in einer Gruppe nach wissenschaftspropädeutischen Kriterien eine eigenständige schriftliche Maturaarbeit gemäss den Weisungen der Maturitätskommission.
+<sup>1</sup> Die mündlichen Prüfungen beginnen frühestens am sechsten Tag nach Abschluss der schriftlichen Prüfungen.
 
-### 2 Die Maturaarbeit wird von der betreuenden Lehrperson sowie von einer weiteren von der Schulleitung bestimmten Fachlehrperson beurteilt und bewertet. 
+### § 15 Dauer <a id="art-15"></a>
 
-#### § 10 <a id="art-10"></a>
+<sup>1</sup> Maturandinnen und Maturanden sind in jedem Fach einzeln während fünfzehn Minuten und mindestens in je zwei verschiedenen Teilgebieten zu prüfen.
 
-Prüfungsinhalte
+<sup>2</sup> Das erste Thema wird durch das Los bestimmt.
 
-## Bei den Maturitätsprüfungen an den Gymnasien ist im Wesentlichen das Unterrichtsprogramm der letzten vier Semester zu berücksichtigen. Bei sämtlichen Prüfungen werden in ausgewogenem Mass Kenntnisse und
+<sup>3</sup> Die Maturitätskommission kann auf Antrag der Schulleitung andere Formen der mündlichen Prüfung zulassen.
 
-## Fertigkeiten gemäss den auf Bundesebene und auf kantonaler Ebene formulierten Richtzielen geprüft.
+### § 16 Moderne Fremdsprachen <a id="art-16"></a>
 
-## IV. Schriftliche Prüfungen
+<sup>1</sup> Die mündlichen Prüfungen in den modernen Fremdsprachen werden in der betreffenden Sprache geführt.
 
-### § 11 <a id="art-11"></a>
+## 6 Bewertung der Leistungen
 
-Grundsatz
+### § 17 Leistungsbeurteilung <a id="art-17"></a>
 
-## Die Maturandinnen und Maturanden werden am gleichen Tag nur in einem Fach geprüft.
+<sup>1</sup> Die Leistungsbeurteilungen sind in den folgenden ganzen oder in den dazwischenliegenden halben Noten auszudrücken:
 
-### § 12 <a id="art-12"></a>
+| Note | Bedeutung |
+|---|---|
+| 6 | sehr gut |
+| 5 | gut |
+| 4 | genügend |
+| 3 | ungenügend |
+| 2 | schwach |
+| 1 | sehr schwach |
 
-Prüfungsaufgaben
+<sup>2</sup> Ergibt sich bei der Berechnung einer Durchschnittsnote ein Wert, der über oder unter einem Viertelswert (¼, ¾) liegt, wird nach der Seite der nächsten ganzen oder halben Note gerundet.
 
-### 1 Die Examinierenden reichen der Schulleitung für jedes Prüfungsfach unter Angabe der erlaubten Hilfsmittel einen Vorschlag für die schriftliche Prüfung ein.
+<sup>3</sup> Ergibt sich bei der Berechnung einer Durchschnittsnote ein exakter Viertelswert (¼, ¾), wird bei der Ermittlung der Maturitätsnoten in den Prüfungsfächern in Richtung der Prüfungsnote gerundet.
 
-### 2 Die Schulleitung unterbreitet die Vorschläge der Maturitätskommission, welche die Aufgaben für die einzelnen Schulen festlegt.
+<sup>4</sup> Ist eine Rundung gemäss Absatz 3 nicht möglich, so entscheidet die Maturitätskonferenz unter Würdigung aller Leistungen der Kandidatin oder des Kandidaten, nach welcher Seite zu runden ist.
 
-#### § 13 <a id="art-13"></a>
+### § 18 Erfahrungsnoten <a id="art-18"></a>
 
-Bewertung
+<sup>1</sup> An den Gymnasien wird die Erfahrungsnote in allen Maturitätsfächern aus dem Durchschnitt der Zeugnisnoten der letzten beiden Semester, in denen das Fach unterrichtet wurde, ermittelt.
 
-### 1 Die schriftlichen Prüfungen werden von der Fachlehrperson der einzelnen Klasse korrigiert sowie von einer Fachlehrperson gegenkorrigiert.
+<sup>2</sup> Bei Schulen mit Jahrespromotion besteht die Erfahrungsnote aus der Zeugnisnote des letzten Schuljahres, in dem das Fach unterrichtet wurde.
 
-### 2 Die Note wird nach der Gegenkorrektur von der zuständigen Fachlehrperson festgesetzt.
+### § 19 Prüfungsnoten <a id="art-19"></a>
 
-### 3 Die korrigierten Prüfungen sind spätestens einen Tag vor Beginn der mündlichen Prüfungen im betreffenden Fach den Expertinnen und Experten zur Begutachtung zur Verfügung zu stellen. 
+<sup>1</sup> In den Prüfungsfächern wird für jede schriftliche und mündliche Teilprüfung eine Note erteilt.
 
-## V. Mündliche Prüfungen
+<sup>2</sup> Die Prüfungsnote entspricht dem Durchschnitt der in den Teilprüfungen erreichten Noten.
 
-### § 14 <a id="art-14"></a>
+### § 20 Maturitätsnoten <a id="art-20"></a>
 
-Termine
+<sup>1</sup> Die Maturitätsnoten sind in ganzen oder halben Zahlen auszudrücken.
 
-## Die mündlichen Prüfungen beginnen frühestens am sechsten Tag nach Abschluss der schriftlichen Prüfungen.
+<sup>2</sup> In den prüfungsfreien Fächern wird die Maturitätsnote aus der Erfahrungsnote gebildet.
 
-### § 15 <a id="art-15"></a>
+<sup>3</sup> In den Prüfungsfächern wird die Note aus dem Durchschnitt der Erfahrungs- und der Prüfungsnote gebildet.
 
-Dauer
+<sup>4</sup> Bei der Maturaarbeit gilt die gestützt auf § 9 Absatz 2 gesetzte Note als Maturitätsnote.
 
-### 1 Maturandinnen und Maturanden sind in jedem Fach einzeln während fünfzehn Minuten und mindestens in je zwei verschiedenen Teilgebieten zu prüfen. 
+### § 21 Freifachnoten <a id="art-21"></a>
 
-### 2 Das erste Thema wird durch das Los bestimmt.
+<sup>1</sup> Als Maturitätsnote eines Freifachs, welches während mindestens acht Semesterstunden besucht und nicht früher als zwei Jahre vor den Maturitätsprüfungen abgeschlossen wurde, kann im Maturitätszeugnis die Erfahrungsnote eingetragen werden, sofern sich die Maturandinnen und Maturanden einer Abschlussprüfung gemäss den Weisungen der Maturitätskommission unterziehen.
 
-### 3 Die Maturitätskommission kann auf Antrag der Schulleitung andere Formen der mündlichen Prüfung zulassen.
+## 7 Maturitätszeugnisse
 
-#### § 16 <a id="art-16"></a>
+### § 22 Bestehen der Maturitätsprüfung <a id="art-22"></a>
 
-Moderne Fremdsprachen
+<sup>1</sup> Die Maturitätsprüfung ist bestanden, wenn in den 14 Maturitätsfächern gemäss § 7 Unterabsätze a–d je
 
-## Die mündlichen Prüfungen in den modernen Fremdsprachen werden in der betreffenden Sprache geführt.
+- a. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und
+- b. nicht mehr als vier Noten unter 4 erteilt wurden.
 
-## VI. Bewertung der Leistungen
+<sup>2</sup> Die Maturitätsnoten aller Fächer zählen einfach.
 
-### § 17 <a id="art-17"></a>
+### § 23 Maturitätszeugnis <a id="art-23"></a>
 
-Leistungsbeurteilung
+<sup>1</sup> Das Maturitätszeugnis bestätigt das Bestehen der Maturität. Es wird von der Dienststelle Gymnasialbildung ausgestellt und von der Schulleitung mitunterzeichnet.
 
-### 1 Die Leistungsbeurteilungen sind in den folgenden ganzen oder in den dazwischenliegenden halben Noten auszudrücken: 
+<sup>2</sup> Das Maturitätszeugnis enthält
 
-### 6 = sehr gut
+- a. die Hauptaufschrift «Schweizerische Eidgenossenschaft», den Untertitel «Kanton Luzern», darunter den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995»,
+- b. den Namen der Schule,
+- c. den Familiennamen, den Vornamen, den Heimatort (für Ausländerinnen und Ausländer die Staatsangehörigkeit und den Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers,
+- d. die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat,
+- e. die Noten der Maturitätsfächer nach § 7 Unterabsätze a–d und den Durchschnitt,
+- f. das Thema der Maturaarbeit,
+- g. die Maturitätsnote in den Fächern Turnen und Sport sowie Wirtschaft und Recht,
+- h. die Freifachnoten mit Angabe der besuchten Semesterstunden,
+- i. gegebenenfalls den Hinweis auf die Zweisprachigkeit der Matur mit Angabe der zweiten Sprache.
 
-### 5 = gut
+### § 24 Wiederholung <a id="art-24"></a>
 
-### 4 = genügend
+<sup>1</sup> Wer die Maturitätsprüfung nicht bestanden hat, kann sie nach erneuter Absolvierung des letzten Schuljahres wiederholen.
 
-### 3 = ungenügend
+<sup>2</sup> Eine zweite Wiederholung ist nicht möglich.
 
-### 2 = schwach
+## 8 Schlussbestimmungen
 
-### 1 = sehr schwach
+### § 25 Unredlichkeiten <a id="art-25"></a>
 
-### 2 Ergibt sich bei der Berechnung einer Durchschnittsnote ein Wert, der über oder unter einem Viertelswert ( ¼ , ¾ ) liegt, wird nach der Seite der nächsten ganzen oder halben Note gerundet. 
+<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Dienststelle Gymnasialbildung als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand von der Dienststelle Gymnasialbildung von den weiteren Prüfungen ausgeschlossen.
 
-### 3 Ergibt sich bei der Berechnung einer Durchschnittsnote ein exakter Viertelswert ( ¼ , ¾ ), wird bei der Ermittlung der Maturitätsnoten in den Prüfungsfächern in Richtung der Prüfungsnote gerundet. 
+<sup>2</sup> Die Dienststelle Gymnasialbildung entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann.
 
-### 4 Ist eine Rundung gemäss Absatz 3 nicht möglich, so entscheidet die Maturitätskonferenz unter Würdigung aller Leistungen der Kandidatin oder des Kandidaten, nach welcher Seite zu runden ist. 
+<sup>3</sup> Liegt der begründete Verdacht einer Unredlichkeit vor, kann die Maturitätskommission der Maturandin oder dem Maturanden im betreffenden Fach neue Aufgaben stellen.
 
-#### § 18 <a id="art-18"></a>
+<sup>4</sup> Über jeden Vorfall ist ein Protokoll aufzunehmen.
 
-Erfahrungsnoten
+### § 26 Rechtsmittel <a id="art-26"></a>
 
-### 1 An den Gymnasien wird die Erfahrungsnote in allen Maturitätsfächern aus dem Durchschnitt der Zeugnisnoten des letzten Schuljahres, in dem das Fach unterrichtet wurde, ermittelt. Für die Noten in den Naturwissenschaften (Biologie, Chemie, Physik) und den Geistes- und Sozialwissenschaften (Geschichte, Geographie, Wirtschaft und Recht) haben alle drei Fächer das gleiche Gewicht. 
+<sup>1</sup> Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung[^art_26-1] und des Gesetzes über die Verwaltungsrechtspflege[^art_26-2] schriftlich und begründet Beschwerde geführt werden.
 
-### 2 Bei der Maturitätsschule für Erwachsene besteht die Erfahrungsnote aus der Zeugnisnote des letzten Schuljahres, in dem das Fach unterrichtet wurde. 
+<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
-#### § 19 <a id="art-19"></a>
+[^art_26-1]: SRL Nr. [501](https://srl.lu.ch/data/501/de)
+[^art_26-2]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-Prüfungsnoten
+### § 27 Aufhebung eines Erlasses <a id="art-27"></a>
 
-### 1 In den Prüfungsfächern wird für jede schriftliche und mündliche Teilprüfung eine Note erteilt.
+<sup>1</sup> Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^art_27-1] wird aufgehoben.
 
-### 2 Die Prüfungsnote entspricht dem Durchschnitt der in den Teilprüfungen erreichten Noten.
+[^art_27-1]: G 1999 158 (SRL Nr. 506)
 
-#### § 20 <a id="art-20"></a>
+### § 28 Übergangsbestimmung <a id="art-28"></a>
 
-Maturitätsnoten
+<sup>1</sup> Lernende, die sich im Schuljahr 2008/09 in der letzten oder vorletzten Klasse eines Gymnasiums befinden, legen die Maturitätsprüfungen nach den Bestimmungen des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^art_28-1] ab.
 
-### 1 Die Maturitätsnoten sind in ganzen oder halben Zahlen auszudrücken.
+[^art_28-1]: G 1999 158 (SRL Nr. 506)
 
-### 2 In den prüfungsfreien Fächern wird die Maturitätsnote aus der Erfahrungsnote gebildet.
+### § 29 Inkrafttreten <a id="art-29"></a>
 
-## 3In den Prüfungsfächern wird die Note aus dem Durchschnitt der Erfahrungs- und der Prüfungsnote gebildet.
+<sup>1</sup> Das Reglement tritt am 1. August 2008 in Kraft. Es ist zu veröffentlichen.
 
-### 4 Bei der Maturaarbeit gilt die gestützt auf § 9 Absatz 2 gesetzte Note als Maturitätsnote.
-
-#### § 21 <a id="art-21"></a>
-
-Freifachnoten
-
-## Als Maturitätsnote eines Freifachs, welches während mindestens acht Semesterstunden besucht und nicht früher als zwei Jahre vor den Maturitätsprüfungen abgeschlossen wurde, kann im Maturitätszeugnis die Erfahrungsnote eingetragen werden, sofern sich die Maturandinnen und Maturanden einer Abschlussprüfung gemäss den Weisungen der Maturitätskommission unterziehen.
-
-## VII. Maturitätszeugnisse
-
-### § 22 <a id="art-22"></a>
-
-Bestehen der Maturitätsprüfung
-
-### 1 Die Maturitätsprüfung ist bestanden, wenn in den neun Maturitätsfächern gemäss § 7 Unterabsätze a–c wie auch in den elf Maturitätsfächern gemäss § 7 Unterabsätze a–e je
-
-## a. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und 
-
-## b. nicht mehr als drei Noten unter 4 erteilt wurden.
-
-### 2 Die Maturitätsnoten aller Fächer zählen einfach.
-
-#### § 23 <a id="art-23"></a>
-
-Maturitätszeugnis
-
-### 1 Das Maturitätszeugnis bestätigt das Bestehen der Maturität. Es wird von der Dienststelle Gymnasialbildung
-
-### 6 ausgestellt und von der Schulleitung mitunterzeichnet. 6a
-
-### 2 Das Maturitätszeugnis enthält
-
-## a. die Hauptaufschrift «Schweizerische Eidgenossenschaft», den Untertitel «Kanton Luzern», darunter den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995», 
-
-## b. den Namen der Schule,
-
-## c. den Familiennamen, den Vornamen, den Heimatort (für Ausländerinnen und Ausländer die Staatsangehörigkeit und den Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers, 
-
-## d. die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat,
-
-## e. die Noten der Maturitätsfächer nach § 7 Unterabsätze a–c und den Durchschnitt,
-
-## f. das Thema und die Maturitätsnote der Maturaarbeit,
-
-## g. die Maturitätsnote des kantonalen Maturitätsfaches Philosophie,
-
-## h. die Maturitätsnote im Fach Turnen und Sport,
-
-## i. die Freifachnoten mit Angabe der besuchten Semesterstunden,
-
-## k. gegebenenfalls der Hinweis auf die Zweisprachigkeit der Matur mit Angabe der zweiten Sprache.
-
-### § 24 <a id="art-24"></a>
-
-Wiederholung
-
-### 1 Wer die Maturitätsprüfung nicht bestanden hat, kann sie nach erneuter Absolvierung des letzten Schuljahres wiederholen.
-
-### 2 Eine zweite Wiederholung ist nicht möglich.
-
-## VIII. Schlussbestimmungen
-
-### § 25 <a id="art-25"></a>
-
-Unredlichkeiten 6b
-
-### 1 Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Dienststelle Gymnasialbildung als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand von der Dienststelle Gymnasialbildung von den weiteren Prüfungen ausgeschlossen. 7 
-
-### 2 Die Dienststelle Gymnasialbildung entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann. 7 
-
-### 3 Liegt der begründete Verdacht eines Prüfungsbetrugs vor, kann die Maturitätskommission der Maturandin oder dem Maturanden im betreffenden Fach neue Aufgaben stellen. 
-
-### 4 Über jeden Vorfall ist ein Protokoll aufzunehmen.
-
-#### § 26 <a id="art-26"></a>
-
-Rechtsmittel
-
-### 1 Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den
-
-## Bestimmungen des Gesetzes über die Gymnasialbildung 8 und des Gesetzes über die Verwaltungsrechtspflege 9 schriftlich und begründet Beschwerde geführt werden. 10 
-
-### 2 Die Beschwerdefrist beträgt 20 Tage.
-
-#### § 27 <a id="art-27"></a>
-
-Aufhebung eines Erlasses
-
-## Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 23. Mai 1970 11 wird aufgehoben.
-
-## § 28 12 <a id="art-28"></a>
-
-### § 29 <a id="art-29"></a>
-
-Inkrafttreten
-
-## Das Reglement tritt am 30. Juni 1999 in Kraft. Es ist zu veröffentlichen.
-
-## Luzern, 27. Mai 1999
-
-## Im Namen des Erziehungsrates
-
-## Die Präsidentin: Brigitte Mürner
-
-## Der Sekretär: Hans Ambühl
-
-\* G 1999 158
-
-1 SRL Nr. 501
-
-2 Fassung des Ingresses gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
-
-3 Dieser Erlass entspricht der eidgenössischen Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts- Anerkennungsverordnung, MAV) vom 15. Februar 1995 (SR 413.11).
-
-4 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
-
-5 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-
-6 Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde in den §§ 23 und 25 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Gymnasialbildung» ersetzt.
-
-6a Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
-
-6b Fassung gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 247).
-
-7 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
-
-8 SRL Nr. 501
-
-9 SRL Nr. 40
-
-10 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565).
-
-11 Das Reglement wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert (SRL Nr. 506 alt).
-
-12 Aufgehoben durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 565). Tabelle der Änderungen des Reglements für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999 (G 1999 158)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 7. 12. 04 | — | G 2004 565 | § 28 | aufgehoben |
-| Ingress, §§ 3, 23, 25, 26 | geändert |
-| 2. | Änderung | 26. 9. 06 | — | G 2006 247 | § 25 | geändert |
+G 2008 164
