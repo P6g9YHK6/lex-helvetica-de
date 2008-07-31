@@ -4,26 +4,28 @@ nr: "902"
 title: "Kantonales Landwirtschaftsgesetz"
 short: "KLwG"
 link: "https://srl.lu.ch/app/de/texts_of_law/902"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1995-09-12"
 in_force_since: "2006-08-01"
 source_format: "pdf"
 ---
 
-# Kantonales Landwirtschaftsgesetz
+# Nr. 902 Kantonales Landwirtschaftsgesetz 
 
-vom 12. September 1995<sup>*</sup>
+## vom 12. September 1995* (Stand 1. August 2008)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 16. August 1994 <sup>1</sup>   ,
+nach Einsicht in die Botschaft des Regierungsrates vom 16. August 1994[^vom_12_september_1995_stand_1_august_200-1] ,
 
 beschliesst:
 
-A. Allgemeines
+[^vom_12_september_1995_stand_1_august_200-1]: GR 1994 1228
 
-## § 1 Zweck <a id="art-1"></a>
+## A. Allgemeines
+
+### § 1 Zweck <a id="art-1"></a>
 
 <sup>1</sup> Dieses Gesetz bezweckt die Erhaltung und Förderung einer unternehmerisch ausgerichteten und gleichzeitig umwelt- und marktgerecht produzierenden Landwirtschaft, die der Landesversorgung und dem Gemeinnutzen dient.
 
@@ -31,19 +33,19 @@ A. Allgemeines
 
 <sup>3</sup> Bei allen Förderungsmassnahmen ist die Würde der Natur zu respektieren.
 
-## § 2 Kantonale Beteiligung <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
-Der Kanton beteiligt sich im Rahmen seiner finanziellen Möglichkeiten auch an den Massnahmen des Bundes, die einen kantonalen Beitrag voraussetzen.
+Kantonale Beteiligung Der Kanton beteiligt sich im Rahmen seiner finanziellen Möglichkeiten auch an den Massnahmen des Bundes, die einen kantonalen Beitrag voraussetzen.
 
-## § 3 Einsatz von kantonalen Beiträgen und Darlehen <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
-Kantonale Beiträge und Darlehen, die unabhängig von Förderungsmassnahmen des Bundes geleistet werden, sind zur Sicherstellung einer markt-, umwelt- und tierschutzgerechten sowie landschaftsschonenden Produktion einzusetzen.
+Einsatz von kantonalen Beiträgen und Darlehen Kantonale Beiträge und Darlehen, die unabhängig von Förderungsmassnahmen des Bundes geleistet werden, sind zur Sicherstellung einer markt-, umwelt- und tierschutzgerechten sowie landschaftsschonenden Produktion einzusetzen. 2
 
-## § 4 Anspruch auf Beiträge und Darlehen <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
-Ein Anspruch auf Beiträge und Darlehen besteht, soweit das Recht nichts anderes bestimmt, im Rahmen der verfügbaren Mittel.
+Anspruch auf Beiträge und Darlehen Ein Anspruch auf Beiträge und Darlehen besteht, soweit das Recht nichts anderes bestimmt, im Rahmen der verfügbaren Mittel.
 
-## § 5 <sup>2</sup> Zuständigkeit, Aufsicht <a id="art-5"></a>
+### § 5[^art_5-1] Zuständigkeit, Aufsicht <a id="art-5"></a>
 
 <sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die landwirtschaftsrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
 
@@ -51,273 +53,300 @@ Ein Anspruch auf Beiträge und Darlehen besteht, soweit das Recht nichts anderes
 
 <sup>3</sup> Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
-<sup>4</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat. <sup>2a</sup>
+<sup>4</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat.[^art_5-2]
 
-## § 6 Erhebung und Kontrolle von Daten <a id="art-6"></a>
+[^art_5-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+[^art_5-2]: Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+### § 6 Erhebung und Kontrolle von Daten <a id="art-6"></a>
 
 <sup>1</sup> Der Kanton erhebt und kontrolliert in Zusammenarbeit mit den Gemeinden die landwirtschaftlichen Betriebsdaten, die für bundesrechtliche und kantonalrechtliche Massnahmen benötigt werden. Er führt diese Daten nach.
 
 <sup>2</sup> Die Gemeinden bezeichnen eine verantwortliche Person. Diese kann auch für Kontrollaufgaben (Erstkontrollen) beigezogen werden.
 
-<sup>3</sup> Die Betriebsdaten sind entsprechend den Bestimmungen des Datenschutzgesetzes <sup>3</sup> den vom Regierungsrat in der Verordnung angeführten Stellen und Organisationen vollständig oder in Teilen zugänglich. <sup>4</sup>
+<sup>3</sup> Die Betriebsdaten sind entsprechend den Bestimmungen des Datenschutzgesetzes[^art_6-1] den vom Regierungsrat in der Verordnung angeführten Stellen und Organisationen vollständig oder in Teilen zugänglich.[^art_6-2]
 
-<sup>4</sup> Der Regierungsrat kann im Interesse einer effizienten Verwaltung auch Dritten, die mit dem Vollzug der Landwirtschaftsgesetzgebung gemäss § 7 betraut sind, Einsicht in die Daten gewähren. <sup>4</sup>
+<sup>4</sup> Der Regierungsrat kann im Interesse einer effizienten Verwaltung auch Dritten, die mit dem Vollzug der Landwirtschaftsgesetzgebung gemäss § 7 betraut sind, Einsicht in die Daten gewähren.[^art_6-3]
 
 <sup>5</sup> Personen, von denen Daten erhoben werden, sind über deren Verwendung zu informieren.
 
-## § 7 Übertragung von Aufgaben <a id="art-7"></a>
+[^art_6-1]: SRL Nr. 38
+[^art_6-2]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+[^art_6-3]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-Der Kanton kann Aufgaben an Dritte übertragen und sie dafür entschädigen.
+### § 7 <a id="art-7"></a>
 
-B. Grundlagenverbesserung
+Übertragung von Aufgaben Der Kanton kann Aufgaben an Dritte übertragen und sie dafür entschädigen. 3
 
-I. Landwirtschaftliche und bäuerlich-hauswirtschaftliche Berufsbildung und Beratung
+## B. Grundlagenverbesserung
 
-1\. Allgemeine Bestimmungen
+## I. Landwirtschaftliche und bäuerlichhauswirtschaftliche Berufsbildung und Beratung 
 
-§§ 8 <sup>und</sup> 9 <sup>4a</sup>
+### 1. Allgemeine Bestimmungen
 
-## § 10 Landwirtschaftliche Bildungs- und Beratungszentren <sup>5</sup> <a id="art-10"></a>
+#### §§ 8 und 9[^art_8-1] <a id="art-8"></a> <a id="art-9"></a>
 
-<sup>1</sup> Der Kanton unterhält landwirtschaftliche Bildungs- und Beratungszentren sowie ein milchwirtschaftliches Bildungszentrum. Diese Zentren unterstehen dem Gesetz über die Berufsbildung und die Weiterbildung. <sup>5a</sup> Absatz 2 <sup>5</sup>
+[^art_8-1]: Aufgehoben durch Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006. 
+
+#### § 10 Landwirtschaftliche Bildungs- und Beratungszentren[^art_10-1] <a id="art-10"></a>
+
+<sup>1</sup> Der Kanton unterhält landwirtschaftliche Bildungs- und Beratungszentren sowie ein milchwirtschaftliches Bildungszentrum. Diese Zentren unterstehen dem Gesetz über die Berufsbildung und die Weiterbildung.[^art_10-2]
+
+<sup>2</sup> … [^art_10-3]
 
 <sup>3</sup> Den landwirtschaftlichen Bildungs- und Beratungszentren ist ein landwirtschaftlicher Betrieb angegliedert, der den Bedürfnissen der Schule, der praktischen Landwirtschaft, der nachhaltigen Bewirtschaftung sowie der Information der Bevölkerung zu dienen hat.
 
-Absatz 4 <sup>5a</sup>
+<sup>4</sup> …[^art_10-4]
 
 <sup>5</sup> Die landwirtschaftlichen Bildungs- und Beratungszentren können einen Konvikt und ein Internat führen.
 
-<sup>6</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+<sup>6</sup> Der Regierungsrat regelt das Nähere in einer Verordnung. 4
 
-Zwischentitel <sup>5b</sup>
+…[^art_10-5]
 
-§§ 11-20 <sup>5b</sup>
+[^art_10-1]: Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150), wurde die Sachüberschrift neu gefasst und Absatz 2 aufgehoben. 
+[^art_10-2]: Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurde Absatz 1 neu gefasst und Absatz 4 aufgehoben. 
+[^art_10-3]: Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150), wurde die Sachüberschrift neu gefasst und Absatz 2 aufgehoben. 
+[^art_10-4]: Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurde Absatz 1 neu gefasst und Absatz 4 aufgehoben. 
+[^art_10-5]: Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurden die Paragraphen 11–26 sowie die Zwischentitel B.2–B.4 (2. Landwirtschaftliche und Spezialberufe; 3. Bäuerlich-hauswirtschaftliche Bildung; 4. Weiterbildung) aufgehoben. 
 
-Zwischentitel <sup>5b</sup>
+#### §§ 11−20[^art_11-1] <a id="art-11"></a>
 
-§§ 21-24 <sup>5b</sup>
+…[^art_11-2]
 
-Zwischentitel <sup>5b</sup>
+[^art_11-1]: Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurden die Paragraphen 11–26 sowie die Zwischentitel B.2–B.4 (2. Landwirtschaftliche und Spezialberufe; 3. Bäuerlich-hauswirtschaftliche Bildung; 4. Weiterbildung) aufgehoben. 
+[^art_11-2]: Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurden die Paragraphen 11–26 sowie die Zwischentitel B.2–B.4 (2. Landwirtschaftliche und Spezialberufe; 3. Bäuerlich-hauswirtschaftliche Bildung; 4. Weiterbildung) aufgehoben. 
 
-§§ 25-26 <sup>5b</sup>
+#### §§ 21−24[^art_21-1] <a id="art-21"></a>
 
-5\. Betriebsberatung
+…[^art_21-2]
 
-## § 27 Aufgabe <a id="art-27"></a>
+[^art_21-1]: Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurden die Paragraphen 11–26 sowie die Zwischentitel B.2–B.4 (2. Landwirtschaftliche und Spezialberufe; 3. Bäuerlich-hauswirtschaftliche Bildung; 4. Weiterbildung) aufgehoben. 
+[^art_21-2]: Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurden die Paragraphen 11–26 sowie die Zwischentitel B.2–B.4 (2. Landwirtschaftliche und Spezialberufe; 3. Bäuerlich-hauswirtschaftliche Bildung; 4. Weiterbildung) aufgehoben. 
 
-<sup>1</sup> Die Beratung dient dazu, Personen, die in der Landwirtschaft, in der bäuerlichen Hauswirtschaft, in landwirtschaftlichen Organisationen oder im Rahmen der Entwicklung des ländlichen Raums tätig sind, zu informieren und in der berufsorientierten Weiterbildung zu unterstützen. <sup>5c</sup>
+#### §§ 25−26[^art_25-1] <a id="art-25"></a>
+
+5
+
+[^art_25-1]: Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurden die Paragraphen 11–26 sowie die Zwischentitel B.2–B.4 (2. Landwirtschaftliche und Spezialberufe; 3. Bäuerlich-hauswirtschaftliche Bildung; 4. Weiterbildung) aufgehoben. 
+
+### 5. Betriebsberatung
+
+#### § 27 Aufgabe <a id="art-27"></a>
+
+<sup>1</sup> Die Beratung dient dazu, Personen, die in der Landwirtschaft, in der bäuerlichen Hauswirtschaft, in landwirtschaftlichen Organisationen oder im Rahmen der Entwicklung des ländlichen Raums tätig sind, zu informieren und in der berufsorientierten Weiterbildung zu unterstützen.[^art_27-1]
 
 <sup>2</sup> Sie fördert insbesondere auch die überbetriebliche Zusammenarbeit und die volkswirtschaftliche Vernetzung.
 
-## § 28 Beratungsdienste <a id="art-28"></a>
+[^art_27-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-<sup>1</sup> Der Kanton stellt die Beratung auf kantonaler Ebene sicher. Er kann selber Beratungsdienste unterhalten, die in der Regel den landwirtschaftlichen Bildungszentren angegliedert sind. <sup>5d</sup>
+#### § 28 Beratungsdienste <a id="art-28"></a>
+
+<sup>1</sup> Der Kanton stellt die Beratung auf kantonaler Ebene sicher. Er kann selber Beratungsdienste unterhalten, die in der Regel den landwirtschaftlichen Bildungszentren angegliedert sind.[^art_28-1]
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere die Erhebung von Beratungsgebühren.
 
-## § 29 <sup>6</sup> Koordination <a id="art-29"></a>
+[^art_28-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-Die zuständige Dienststelle koordiniert die Betriebsberatung.
+#### § 29[^art_29-1] <a id="art-29"></a>
 
-## § 30 <sup>6a</sup> Beiträge <a id="art-30"></a>
+Koordination Die zuständige Dienststelle koordiniert die Betriebsberatung.
 
-Der Kanton kann an kantonal oder regional tätige Beratungs- und Kontrolldienste beziehungsweise Fachstellen sowie an Qualitätskontrollen und besondere Leistungen auf dem Gebiet der Beratung Beiträge ausrichten.
+[^art_29-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-<sup>6.</sup> Versuche und Studien
+#### § 30[^art_30-1] <a id="art-30"></a>
 
-## § 31 Durchführung, Unterstützung <a id="art-31"></a>
+Beiträge Der Kanton kann an kantonal oder regional tätige Beratungs- und Kontrolldienste beziehungsweise Fachstellen sowie an Qualitätskontrollen und besondere Leistungen auf dem Gebiet der Beratung Beiträge ausrichten.
 
-Der Kanton kann landwirtschaftliche Versuche und Studien durchführen oder unterstützen. Er bemüht sich um die Koordination mit den vom Bund durchgeführten Forschungsarbeiten.
+[^art_30-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-II. Strukturverbesserungen
+### 6. Versuche und Studien
 
-1\. Beitragsberechtigte Massnahmen und Werke
+#### § 31 <a id="art-31"></a>
 
-## § 32 Grundsatz <a id="art-32"></a>
+Durchführung, Unterstützung Der Kanton kann landwirtschaftliche Versuche und Studien durchführen oder unterstützen. Er bemüht sich um die Koordination mit den vom Bund durchgeführten Forschungsarbeiten. 6
+
+## II. Strukturverbesserungen
+
+### 1. Beitragsberechtigte Massnahmen und Werke
+
+#### § 32 Grundsatz <a id="art-32"></a>
 
 <sup>1</sup> Als Strukturverbesserungen kann der Kanton Massnahmen und Werke unterstützen, welche die nachhaltige Nutzung und die Ertragsfähigkeit des Bodens gewährleisten, seine Bewirtschaftung erleichtern, ihn vor Verwüstung durch Naturereignisse schützen und einer gegliederten und artenreichen Kulturlandschaft förderlich sind.
 
 <sup>2</sup> Bei der Durchführung sind ganzheitliche Lösungen anzustreben, die auch auf eine reichgegliederte Kulturlandschaft Rücksicht nehmen.
 
-## § 33 Arten <a id="art-33"></a>
+#### § 33 Arten <a id="art-33"></a>
 
 <sup>1</sup> Strukturverbesserungen sind Bodenverbesserungen, Erschliessungen und landwirtschaftliche Hochbauten.
 
-<sup>2</sup> Bodenverbesserungen sind:
+<sup>2</sup> Bodenverbesserungen sind: a. Güterzusammenlegungen, Gesamtmeliorationen, freiwillige Arrondierungen, b. Entwässerungen von Kulturland, Bachverbauungen, Rekultivierungen, c. Massnahmen zur Verhinderung und Behebung von Verwüstungen oder von Gefährdungen des Kulturlands und landwirtschaftlicher Bauten und Anlagen durch Naturereignisse, d. Massnahmen zur Verhinderung von Erosion.
 
-a.    Güterzusammenlegungen, Gesamtmeliorationen, freiwillige Arrondierungen,
+<sup>3</sup> Erschliessungen sind: a. Güterstrassen, b. Seilbahnen, c. Wasserversorgungen im Berggebiet, d. Elektrizitätsversorgungen im Berggebiet.
 
-b.   Entwässerungen von Kulturland, Bachverbauungen, Rekultivierungen,
+<sup>4</sup> Landwirtschaftliche Hochbauten sind: a. Aus- und Neusiedlungen, b. bauliche Massnahmen zur rationelleren Bewirtschaftung von bäuerlichen Betrieben und zur Erfüllung von neuen Tier- und Gewässerschutzvorschriften, c. …[^art_33-1] d. Alpgebäude. 7
 
-c.    Massnahmen zur Verhinderung und Behebung von Verwüstungen oder von Gefährdungen des Kulturlands und landwirtschaftlicher Bauten und Anlagen durch Naturereignisse, d.   Massnahmen zur Verhinderung von Erosion.
+[^art_33-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-<sup>3</sup> Erschliessungen sind:
+#### § 34 Beitragskürzungen und nichtbeitragsberechtigte Kosten <a id="art-34"></a>
 
-a.    Güterstrassen,
+<sup>1</sup> Die Kostenpflicht der an Strukturverbesserungen beteiligten Eigentümerinnen und Eigentümer richtet sich nach der Perimeterverordnung[^art_34-1] .
 
-b.   Seilbahnen,
+<sup>2</sup> Werden bei gemeinschaftlichen Unternehmen Beiträge wegen einzelner Grundstücke, Werke oder Anlagen gekürzt oder Kostenanteile als nichtbeitragsberechtigt ausgeschieden, sind die entsprechenden Kostenanteile an deren Grundeigentümerin oder -eigentümer zu überbinden.
 
-c.    Wasserversorgungen im Berggebiet,
+[^art_34-1]: SRL Nr. 732
 
-d.   Elektrizitätsversorgungen im Berggebiet.
+#### § 34a[^art_34a-1] <a id="art-34a"></a>
 
-<sup>4</sup> Landwirtschaftliche Hochbauten sind:
+Pfandrecht Für die Beiträge der Eigentümerinnen und Eigentümer an Strukturverbesserungen besteht ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch, und zwar für Baukostenbeiträge für die Dauer von zehn Jahren und für Betriebs- und Unterhaltskosten für die Dauer von zwei Jahren je seit Fälligkeit.
 
-a.    Aus- und Neusiedlungen,
+[^art_34a-1]: Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1). 
 
-b.   bauliche Massnahmen zur rationelleren Bewirtschaftung von bäuerlichen Betrieben und zur Erfüllung von neuen Tier- und Gewässerschutzvorschriften,
+### 2. Beiträge des Kantons
 
-Unterabsatz c <sup>6b</sup>
+#### § 35 Ansätze <a id="art-35"></a>
 
-d.   Alpgebäude.
-
-## § 34 Beitragskürzungen und nichtbeitragsberechtigte Kosten <a id="art-34"></a>
-
-<sup>1</sup> Die Kostenpflicht der an Strukturverbesserungen beteiligten Eigentümerinnen und Eigentümer richtet sich nach der Perimeterverordnung <sup>7</sup>   .
-
-<sup>2</sup> Werden bei gemeinschaftlichen Unternehmen Beiträge wegen einzelner Grundstücke, Werke oder Anlagen gekürzt oder Kostenanteile als nichtbeitragsberechtigt ausgeschieden, sind die entsprechenden Kostenanteile an deren Grundeigentümerin oder -eigen-tümer zu überbinden.
-
-## § 34a <sup>8</sup> Pfandrecht <a id="art-34a"></a>
-
-Für die Beiträge der Eigentümerinnen und Eigentümer an Strukturverbesserungen besteht ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch, und zwar für Baukostenbeiträge für die Dauer von zehn Jahren und für Betriebs- und Unterhaltskosten für die Dauer von zwei Jahren je seit Fälligkeit.
-
-<sup>2.</sup> Beiträge des Kantons
-
-## § 35 Ansätze <a id="art-35"></a>
-
-<sup>1</sup> Der Kanton kann unter Einschluss des Gemeindeanteils gemäss § 38 Beiträge gewähren
-
-a.    an die anrechenbaren Kosten der landwirtschaftlichen Hochbauten nach den bundesrechtlichen Vorgaben,
-
-b.   bei allen übrigen Strukturverbesserungen im Umfang von höchstens 55 Prozent der anrechenbaren Kosten. <sup>8a</sup>
+<sup>1</sup> Der Kanton kann unter Einschluss des Gemeindeanteils gemäss § 38 Beiträge gewähren a. an die anrechenbaren Kosten der landwirtschaftlichen Hochbauten nach den bundesrechtlichen Vorgaben, b. bei allen übrigen Strukturverbesserungen im Umfang von höchstens 55 Prozent der anrechenbaren Kosten.[^art_35-1]
 
 <sup>2</sup> Wenn möglich sind die Beiträge pauschal zu gewähren.
 
 <sup>3</sup> Der Regierungsrat regelt die Höchstansätze für die einzelnen Massnahmen und Werke in der Verordnung.
 
-## § 36 Verfahren und Voraussetzungen <a id="art-36"></a>
+[^art_35-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-Das Verfahren und die Voraussetzungen zur Gewährung von Beiträgen regelt der Regierungsrat.
+#### § 36 <a id="art-36"></a>
 
-## § 37 Finanzierung <a id="art-37"></a>
+Verfahren und Voraussetzungen Das Verfahren und die Voraussetzungen zur Gewährung von Beiträgen regelt der Regierungsrat. 8
 
-Der Grosse Rat stellt alljährlich im Voranschlag einen Rahmenkredit für die Unterstützung von Strukturverbesserungen bereit.
+#### § 37 <a id="art-37"></a>
 
-<sup>3.</sup> Beiträge der Gemeinden
+Der Kantonsrat[^art_37-1]  stellt alljährlich im Voranschlag einen Rahmenkredit für die Unterstützung von Strukturverbesserungen bereit.
 
-## § 38 <sup>8b</sup> Beitragshöhe <a id="art-38"></a>
+[^art_37-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 37 und 63 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+
+### 3. Beiträge der Gemeinden
+
+#### § 38[^art_38-1] Beitragshöhe <a id="art-38"></a>
 
 <sup>1</sup> Die Gemeinden beteiligen sich mit einem Anteil von 25 Prozent am Beitrag gemäss § 35 Absatz 1.
 
 <sup>2</sup> An Massnahmen mit hohem Nutzen für einzelne Gemeinden können diese zusätzliche Beiträge leisten.
 
-<sup>4.</sup> Durchführung von Strukturverbesserungen
+[^art_38-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-## § 39 Verfahren <a id="art-39"></a>
+### 4. Durchführung von Strukturverbesserungen
 
-<sup>1</sup> Der Regierungsrat regelt das Verfahren bei Strukturverbesserungen. Die Mitsprache der Gemeinden bei der Durchführung der einzelnen Massnahmen und Werke ist sicherzustellen. <sup>8c</sup>
+#### § 39 Verfahren <a id="art-39"></a>
+
+<sup>1</sup> Der Regierungsrat regelt das Verfahren bei Strukturverbesserungen. Die Mitsprache der Gemeinden bei der Durchführung der einzelnen Massnahmen und Werke ist sicherzustellen.[^art_39-1]
 
 <sup>2</sup> Gemeinschaftliche Massnahmen und Werke gelten als beschlossen, wenn mindestens ein Drittel der Grundeigentümerinnen und -eigentümer, denen zugleich mehr als die Hälfte des betroffenen Bodens gehört, dem Unternehmen zustimmt. Grundeigentümerinnen und -eigentümer, die an der Beschlussfassung nicht mitwirken, gelten als zustimmend.
 
 <sup>3</sup> Der Regierungsrat kann Strukturverbesserungen von sich aus anordnen, wenn sie offensichtlich im allgemeinen Interesse liegen.
 
-<sup>4</sup> Der Kanton kann Vorprojekte vorfinanzieren.
+<sup>4</sup> Der Kanton kann Vorprojekte vorfinanzieren. 9
 
-## § 40 Duldung von Massnahmen <a id="art-40"></a>
+[^art_39-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
+
+#### § 40 Duldung von Massnahmen <a id="art-40"></a>
 
 <sup>1</sup> Die beteiligten Grundeigentümerinnen und -eigentümer haben alle für Strukturverbesserungen erforderlichen Arbeiten und Anlagen auf ihren Grundstücken kostenlos zu dulden.
 
 <sup>2</sup> Vorbehalten bleiben Ansprüche aus enteignungsähnlichen Eigentumsbeschränkungen.
 
-<sup>5.</sup> Güterstrassen
+### 5. Güterstrassen
 
-## § 41 Rechtsverweis <a id="art-41"></a>
+#### § 41 <a id="art-41"></a>
 
-Für Güterstrassen gilt das Strassengesetz <sup>9</sup>   , soweit dieses nicht besondere Regelungen vorbehält.
+Rechtsverweis Für Güterstrassen gilt das Strassengesetz[^art_41-1] , soweit dieses nicht besondere Regelungen vorbehält.
 
-<sup>6.</sup> Besondere Bestimmungen für landwirtschaftliche Güterzusammenlegungen
+[^art_41-1]: SRL Nr. 755
 
-## § 42 Verfahren <a id="art-42"></a>
+### 6. Besondere Bestimmungen für landwirtschaftliche Güterzusammenlegungen 
+
+#### § 42 Verfahren <a id="art-42"></a>
 
 <sup>1</sup> Der Regierungsrat regelt das Verfahren bei Güterzusammenlegungen.
 
 <sup>2</sup> Er ernennt für die Güterzusammenlegungen eine Schätzungskommission, eine Güterzusammenlegungskommission und eine Kostenverteilerkommission.
 
-## § 43 <sup>10</sup> Bewilligungspflicht <a id="art-43"></a>
+#### § 43[^art_43-1] <a id="art-43"></a>
 
-Während der Güterzusammenlegung bedürfen Handänderungen an Grundstücken im Beizugsgebiet, deren Belastung mit Ausbeuterechten sowie deren Überbauung mit neuen Bauten und Betriebsanlagen der Bewilligung der zuständigen Dienststelle. Die Bewilligung ist zu verweigern, wenn sie die Güterzusammenlegung erschwert.
+Bewilligungspflicht Während der Güterzusammenlegung bedürfen Handänderungen an Grundstücken im Beizugsgebiet, deren Belastung mit Ausbeuterechten sowie deren Überbauung mit neuen Bauten und Betriebsanlagen der Bewilligung der zuständigen Dienststelle. Die Bewilligung ist zu verweigern, wenn sie die Güterzusammenlegung erschwert.
 
-## § 44 Schutzzonen und ökologische Ausgleichsflächen <a id="art-44"></a>
+[^art_43-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-Vor dem Beschluss zur Durchführung einer Güterzusammenlegung hat die Gemeinde in Zusammenarbeit mit den zuständigen kantonalen Amtsstellen Schutzzonen, besondere Nutzungszonen und vernetzte ökologische Ausgleichsflächen provisorisch zu bezeichnen.
+#### § 44 <a id="art-44"></a>
 
-## § 45 Prozentualer Abzug für allgemeine Anlagen <a id="art-45"></a>
+Schutzzonen und ökologische Ausgleichsflächen Vor dem Beschluss zur Durchführung einer Güterzusammenlegung hat die Gemeinde in Zusammenarbeit mit den zuständigen kantonalen Amtsstellen Schutzzonen, besondere Nutzungszonen und vernetzte ökologische Ausgleichsflächen provisorisch zu bezeichnen. 10
 
-<sup>1</sup> Für die Erstellung von Güterstrassen, Bewirtschaftungswegen und andern für die Neuzuteilung des Landes erforderlichen allgemeinen Anlagen ist bei allen Grundeigentümerinnen und -eigentümern von deren eingeworfenem Bodenwert ein gleichmässiger prozentualer Abzug zu machen.
+#### § 45 Prozentualer Abzug für allgemeine Anlagen <a id="art-45"></a>
+
+<sup>1</sup> Für die Erstellung von Güterstrassen, Bewirtschaftungswegen und andern für die Neuzuteilung des Landes erforderlichen allgemeinen Anlagen ist bei allen Grundeigentümerinnen und -eigentümern von deren eingeworfenem Bodenwert ein gleichmässiger pro-zentualer Abzug zu machen.
 
 <sup>2</sup> Der Landbedarf für öffentliche Zwecke sowie für Schutzzonen und ökologische Ausgleichsflächen ist durch einen freihändigen Erwerb oder Einwurf andern Landes zu decken. Soweit dies nicht möglich ist, ist der Regierungsrat berechtigt, vom eingeworfenen Wert des Bodens einen weiteren prozentualen Abzug zu machen, der zum Verkehrswert zu entschädigen ist.
 
 <sup>3</sup> Die Kostentragung richtet sich nach den Bestimmungen der Natur- und Landschaftsschutzgesetzgebung.
 
-<sup>7.</sup> Vorkaufsrecht
+### 7. Vorkaufsrecht
 
-## § 46 <sup>11</sup> Vorkaufsrecht von Körperschaften <a id="art-46"></a>
+#### § 46[^art_46-1] <a id="art-46"></a>
 
-Gestützt auf Artikel 56 Absatz 1a des Bundesgesetzes über das bäuerliche Bodenrecht <sup>12</sup>    haben Körperschaften, die zum Zweck von Bodenverbesserungen gegründet worden sind, an land- und forstwirtschaftlichen Grundstücken in ihrem Beizugsgebiet das Vorkaufsrecht, sofern der Erwerb dem Zweck der Körperschaft dient.
+Vorkaufsrecht von Körperschaften Gestützt auf Artikel 56 Absatz 1a des Bundesgesetzes über das bäuerliche Bodenrecht[^art_46-2] haben Körperschaften, die zum Zweck von Bodenverbesserungen gegründet worden sind, an land- und forstwirtschaftlichen Grundstücken in ihrem Beizugsgebiet das Vorkaufsrecht, sofern der Erwerb dem Zweck der Körperschaft dient.
 
-<sup>8.</sup> Bewirtschaftungs- und Unterhaltspflicht, Zweckentfremdungs- und Zerstückelungsverbot, Rückerstattung der Beiträge
+[^art_46-1]: Vom Bund genehmigt am 23. Juni 1997.
+[^art_46-2]: SR 211.412.11
 
-## § 47 Rechtsverweis <a id="art-47"></a>
+### 8. Bewirtschaftungs- und Unterhaltspflicht, Zweckentfremdungs- und Zerstückelungsverbot, Rückerstattung der Beiträge 
 
-Für die Bewirtschaftungs- und Unterhaltspflicht, das Verbot der Zweckentfremdung und der erneuten Zerstückelung sowie die Rückerstattung von Beiträgen sind sinngemäss die bundesrechtlichen Vorschriften
+#### § 47 <a id="art-47"></a>
 
-<sup>13</sup> anwendbar.
+Rechtsverweis Für die Bewirtschaftungs- und Unterhaltspflicht, das Verbot der Zweckentfremdung und der erneuten Zerstückelung sowie die Rückerstattung von Beiträgen sind sinngemäss die bundesrechtlichen Vorschriften[^art_47-1]  anwendbar.
 
-## § 48 Zurückerstattete Beiträge <a id="art-48"></a>
+[^art_47-1]: SR 910.1
 
-Zurückerstattete Beiträge sind erneut für die Unterstützung von Strukturverbesserungen zu verwenden.
+#### § 48 <a id="art-48"></a>
 
-<sup>9.</sup> Forstverbesserungen
+Zurückerstattete Beiträge Zurückerstattete Beiträge sind erneut für die Unterstützung von Strukturverbesserungen zu verwenden. 11
 
-## § 49 Anwendung von Vorschriften <a id="art-49"></a>
+### 9. Forstverbesserungen
 
-Die §§ 39, 40, 42, 43 und 45 dieses Gesetzes sind auch für Forstverbesserungen anwendbar.
+#### § 49 <a id="art-49"></a>
 
-III. Agrarkredite
+Anwendung von Vorschriften Die §§ 39, 40, 42, 43 und 45 dieses Gesetzes sind auch für Forstverbesserungen anwendbar.
 
-1\. Allgemeine Bestimmungen
+## III. Agrarkredite
 
-## § 50 Zuständigkeit <a id="art-50"></a>
+### 1. Allgemeine Bestimmungen
 
-<sup>1</sup> Die Landwirtschaftliche Kreditkasse des Kantons Luzern vollzieht die Bestimmungen über Betriebshilfen und Investitionskredite des Bundesgesetzes über die Landwirtschaft <sup>14</sup>    und verwaltet den Kantonalen Agrarfonds. <sup>15</sup>
+#### § 50 Zuständigkeit <a id="art-50"></a>
+
+<sup>1</sup> Die Landwirtschaftliche Kreditkasse des Kantons Luzern vollzieht die Bestimmungen über Betriebshilfen und Investitionskredite des Bundesgesetzes über die Landwirtschaft[^art_50-1] und verwaltet den Kantonalen Agrarfonds.[^art_50-2]
 
 <sup>2</sup> Für die Verbürgung von Darlehen ist die «Luzerner Bäuerliche Bürgschaftsstiftung» zuständig.
 
-## § 51 Mittel zur Auslösung von Betriebshilfegeldern des Bundes <a id="art-51"></a>
+[^art_50-1]: SR 910.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_50-2]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-Der Kanton stellt der Landwirtschaftlichen Kreditkasse im Bedarfsfall die erforderlichen finanziellen Mittel zur Auslösung von Betriebshilfegeldern des Bundes zur Verfügung.
+#### § 51 <a id="art-51"></a>
 
-<sup>2.</sup> Kantonaler Agrarfonds
+Mittel zur Auslösung von Betriebshilfegeldern des Bundes Der Kanton stellt der Landwirtschaftlichen Kreditkasse im Bedarfsfall die erforderlichen finanziellen Mittel zur Auslösung von Betriebshilfegeldern des Bundes zur Verfügung.
 
-## § 52 Zweck <a id="art-52"></a>
+### 2. Kantonaler Agrarfonds
+
+#### § 52 Zweck <a id="art-52"></a>
 
 <sup>1</sup> Der Kanton unterhält einen Agrarfonds.
 
 <sup>2</sup> Der Kantonale Agrarfonds bezweckt die finanzielle Unterstützung von Landwirtinnen und Landwirten sowie kleineren bäuerlichen Selbsthilfeorganisationen.
 
-<sup>3</sup> Die finanzielle Unterstützung erfolgt ausschliesslich durch die Gewährung von zinsfreien, rückzahlbaren Darlehen. Die maximale Höhe dieser Darlehen ist je Fall auf das Dreifache des Ertragswertes der landwirtschaftlichen Liegenschaft begrenzt.
+<sup>3</sup> Die finanzielle Unterstützung erfolgt ausschliesslich durch die Gewährung von zinsfreien, rückzahlbaren Darlehen. Die maximale Höhe dieser Darlehen ist je Fall auf das Dreifache des Ertragswertes der landwirtschaftlichen Liegenschaft begrenzt. 12
 
-## § 53 Finanzierung <a id="art-53"></a>
+#### § 53 <a id="art-53"></a>
 
-Der Fonds wird finanziert durch
+Der Fonds wird finanziert durch a. zinsfreie Einlagen des Kantons aufgrund eines Rahmenkredits zu Lasten der Investitionsrechnung, b. zinsfreie Einlagen oder Schenkungen natürlicher und juristischer Personen, c. Rückzahlungen gewährter Darlehen.
 
-a.    zinsfreie Einlagen des Kantons aufgrund eines Rahmenkredits zu Lasten der Investitionsrechnung,
-
-b.   zinsfreie Einlagen oder Schenkungen natürlicher und juristischer Personen,
-
-c.    Rückzahlungen gewährter Darlehen.
-
-## § 54 Voraussetzungen für die Gewährung von Darlehen <a id="art-54"></a>
+#### § 54 Voraussetzungen für die Gewährung von Darlehen <a id="art-54"></a>
 
 <sup>1</sup> Gelder aus dem Fonds können nur ausgerichtet werden, wenn die eigenen Mittel und Kreditmöglichkeiten, soweit zumutbar, ausgeschöpft sind.
 
@@ -325,123 +354,127 @@ c.    Rückzahlungen gewährter Darlehen.
 
 <sup>3</sup> Gelder, die ausschliesslich der inneren Aufstockung dienen, werden nur ausgerichtet, wenn eine ausgeglichene Nährstoffbilanz vorliegt.
 
-## § 55 Gewährung von Darlehen <a id="art-55"></a>
+#### § 55 Gewährung von Darlehen <a id="art-55"></a>
 
-<sup>1</sup> Mit Geldern des Agrarfonds können Darlehen gewährt werden für
-
-a.    Massnahmen gemäss den Artikeln 79 Absatz 1 und 105 Absatz 1 des Bundesgesetzes über die Landwirtschaft, <sup>16</sup>
-
-b.   die Erstellung von Anlagen zur Nutzbarmachung alternativer Energiequellen,
-
-c.    die Erstellung oder Sanierung von Hofdüngeranlagen und Abwasserentsorgungsanlagen,
-
-d.   die Förderung von Spezialkulturen, neuen Produktionszweigen und naturnahen Produktionsmethoden,
-
-e.    die Förderung der überbetrieblichen Zusammenarbeit.
+<sup>1</sup> Mit Geldern des Agrarfonds können Darlehen gewährt werden für a. Massnahmen gemäss den Artikeln 79 Absatz 1 und 105 Absatz 1 des Bundesgesetzes über die Landwirtschaft,[^art_55-1] b. die Erstellung von Anlagen zur Nutzbarmachung alternativer Energiequellen, c. die Erstellung oder Sanierung von Hofdüngeranlagen und Abwasserentsorgungsanlagen, d. die Förderung von Spezialkulturen, neuen Produktionszweigen und naturnahen Pro-duktionsmethoden, e. die Förderung der überbetrieblichen Zusammenarbeit.
 
 <sup>2</sup> Darlehen können auch als Ergänzung zu anderen öffentlichen und privaten Investitionshilfen und Beiträgen gewährt werden.
 
-<sup>3</sup> Für die Gewährung von kantonalen Agrarkrediten sind, sofern in diesem Gesetz nicht anders geregelt, die Bestimmungen des Bundesgesetzes über die Landwirtschaft sinngemäss anwendbar. <sup>16</sup>
+<sup>3</sup> Für die Gewährung von kantonalen Agrarkrediten sind, sofern in diesem Gesetz nicht anders geregelt, die Bestimmungen des Bundesgesetzes über die Landwirtschaft sinngemäss anwendbar.[^art_55-2] 13
 
-IV. Bäuerliches Bodenrecht und landwirtschaftliche Pacht
+[^art_55-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+[^art_55-2]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-## § 56 <sup>17</sup> <a id="art-56"></a>
+## IV. Bäuerliches Bodenrecht und landwirtschaftliche Pacht 
 
-<sup>1.</sup> Bäuerliches Bodenrecht
+### § 56[^art_56-1] <a id="art-56"></a>
 
-## § 57 <sup>18</sup> Zuständigkeit <a id="art-57"></a>
+[^art_56-1]: Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-Zuständige Behörden im Sinn des Artikels 90 des Bundesgesetzes über das bäuerliche Bodenrecht <sup>19</sup> (BGBB) sind
+### 1. Bäuerliches Bodenrecht
 
-a.    die zuständige Dienststelle als Bewilligungsbehörde nach den Artikeln 60–65 und 76 Absatz 2 BGBB; sie zieht bei Bedarf zur Beratung Fachleute bei,
+#### § 57[^art_57-1] <a id="art-57"></a>
 
-b.   das zuständige Departement als Aufsichtsbehörde nach Artikel 83 Absatz 3 BGBB,
+Zuständigkeit Zuständige Behörden im Sinn des Artikels 90 des Bundesgesetzes über das bäuerliche Bodenrecht[^art_57-2]  (BGBB) sind a. die zuständige Dienststelle als Bewilligungsbehörde nach den Artikeln 60–65 und 76 Absatz 2 BGBB; sie zieht bei Bedarf zur Beratung Fachleute bei, b. das zuständige Departement als Aufsichtsbehörde nach Artikel 83 Absatz 3 BGBB, c. die Gemeinde für die Anmerkung im Grundbuch nach Artikel 86 BGBB[^art_57-3] .
 
-c.    die Gemeinde für die Anmerkung im Grundbuch nach Artikel 86 BGBB <sup>19a</sup>   .
+[^art_57-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+[^art_57-2]: SR 211.412.11
+[^art_57-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## § 58 <sup>20</sup> Landwirtschaftliches Gewerbe <a id="art-58"></a>
+#### § 58[^art_58-1] <a id="art-58"></a>
 
-Als landwirtschaftliches Gewerbe gilt eine Gesamtheit von landwirtschaftlichen Grundstücken, Bauten und Anlagen, die als Grundlage der landwirtschaftlichen Produktion dient und die im Berggebiet und in der Voralpinen Hügelzone gemäss Eidgenössischem Landwirtschaftlichem Produktionskataster mindestens zwei Fünftel Arbeitskraft einer bäuerlichen Familie, in den übrigen Zonen mindestens die halbe Arbeitskraft einer bäuerlichen Familie beansprucht.
+Landwirtschaftliches Gewerbe Als landwirtschaftliches Gewerbe gilt eine Gesamtheit von landwirtschaftlichen Grundstücken, Bauten und Anlagen, die als Grundlage der landwirtschaftlichen Produktion dient und die im Berggebiet und in der Voralpinen Hügelzone gemäss Eidgenössischem Landwirtschaftlichem Produktionskataster mindestens zwei Fünftel Arbeitskraft einer bäuerlichen Familie, in den übrigen Zonen mindestens die halbe Arbeitskraft einer bäuerlichen Familie beansprucht.
 
-<sup>2.</sup> Landwirtschaftliche Pacht
+[^art_58-1]: Vom Bund genehmigt am 23. Juni 1997.
 
-## § 59 <sup>21</sup> Zuständigkeit <a id="art-59"></a>
+### 2. Landwirtschaftliche Pacht
 
-Zuständige Behörden im Sinn des Artikels 53 des Bundesgesetzes über die landwirtschaftliche Pacht <sup>22</sup>    sind
+#### § 59[^art_59-1] <a id="art-59"></a>
 
-a.    die zuständige Dienststelle als Bewilligungsbehörde; sie zieht bei Bedarf zur Beratung Fachleute bei,
+Zuständigkeit Zuständige Behörden im Sinn des Artikels 53 des Bundesgesetzes über die landwirtschaftliche Pacht[^art_59-2]  sind a. die zuständige Dienststelle als Bewilligungsbehörde; sie zieht bei Bedarf zur Beratung Fachleute bei, 14
 
-b.   die Gemeinde als einspracheberechtigte Behörde <sup>22a</sup>   .
+b. die Gemeinde als einspracheberechtigte Behörde[^art_59-3] .
 
-## § 60 <sup>23</sup> Vorpachtrecht <a id="art-60"></a>
+[^art_59-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+[^art_59-2]: SR 221.213.2
+[^art_59-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-Die Nachkommen des Verpächters eines landwirtschaftlichen Gewerbes, welche dieses selber bewirtschaften wollen und dafür geeignet sind, haben das Vorpachtrecht im Sinn des landwirtschaftlichen Pachtrechts.
+#### § 60[^art_60-1] <a id="art-60"></a>
 
-C. Produktionsgestaltung I. Landwirtschaft und Umwelt
+Vorpachtrecht Die Nachkommen des Verpächters eines landwirtschaftlichen Gewerbes, welche dieses selber bewirtschaften wollen und dafür geeignet sind, haben das Vorpachtrecht im Sinn des landwirtschaftlichen Pachtrechts.
 
-## § 61 <sup>24</sup> Ökologie in der Landwirtschaft <a id="art-61"></a>
+[^art_60-1]: Vom Bund genehmigt am 23. Juni 1997.
 
-Die zuständige Dienststelle fördert durch Ausbildung, Beratung und Aufklärung die ökologische Bewirtschaftung. Sie arbeitet eng mit den landwirtschaftlichen Bildungszentren und den Beratungsdiensten zusammen.
+## C. Produktionsgestaltung
 
-## § 62 Förderung umweltschonender Produktionsformen <a id="art-62"></a>
+## I. Landwirtschaft und Umwelt
 
-Der Kanton fördert umweltschonende Produktionsformen, die einer reichgegliederten Kulturlandschaft dienlich sind, insbesondere den Biologischen Landbau und die Integrierte Produktion. Ebenso fördert er Massnahmen, die eine ausgeglichene Nährstoffbilanz zum Ziel haben, beispielsweise die Reduktion des Tierbesatzes, durch
+### § 61[^art_61-1] <a id="art-61"></a>
 
-a.    Beiträge und Darlehen,
+Ökologie in der Landwirtschaft Die zuständige Dienststelle fördert durch Ausbildung, Beratung und Aufklärung die ökologische Bewirtschaftung. Sie arbeitet eng mit den landwirtschaftlichen Bildungszentren und den Beratungsdiensten zusammen.
 
-b.   Überbrückungsbeiträge für die Zeit der Umstellung an Betriebe, die auf den Biologischen Landbau umstellen,
+[^art_61-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-c.    Beratung, Weiterbildung, Erhebungen und Versuche sowie
+### § 62 <a id="art-62"></a>
 
-d.   Bodenuntersuchungen.
+Förderung umweltschonender Produktionsformen Der Kanton fördert umweltschonende Produktionsformen, die einer reichgegliederten Kulturlandschaft dienlich sind, insbesondere den Biologischen Landbau und die Integrierte Produktion. Ebenso fördert er Massnahmen, die eine ausgeglichene Nährstoffbilanz zum Ziel haben, beispielsweise die Reduktion des Tierbesatzes, durch a. Beiträge und Darlehen, b. Überbrückungsbeiträge für die Zeit der Umstellung an Betriebe, die auf den Biologischen Landbau umstellen, c. Beratung, Weiterbildung, Erhebungen und Versuche sowie d. Bodenuntersuchungen.
 
-## § 63 Rahmenkredite <a id="art-63"></a>
+### § 63 <a id="art-63"></a>
 
-Der Grosse Rat stellt mehrjährige Rahmenkredite für kantonale Beiträge und Darlehen bereit.
+Rahmenkredite Der Kantonsrat stellt mehrjährige Rahmenkredite für kantonale Beiträge und Darlehen bereit. 15
 
-## § 63a <sup>24a</sup> Öko-Qualitätsbeiträge <a id="art-63a"></a>
+### § 63a[^art_63a-1] <a id="art-63a"></a>
 
-Die Standortgemeinden tragen die nach Abzug der Finanzhilfen des Bundes verbleibenden Restkosten für die Öko-Qualitätsbeiträge, die nach der Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft vom 4. April 2001 <sup>24b</sup>    an die Bewirtschafterinnen und die Bewirtschafter ausgerichtet werden.
+Öko-Qualitätsbeiträge Die Standortgemeinden tragen die nach Abzug der Finanzhilfen des Bundes verbleibenden Restkosten für die Öko-Qualitätsbeiträge, die nach der Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft vom 4. April 2001[^art_63a-2]  an die Bewirtschafterinnen und die Bewirtschafter ausgerichtet werden.
 
-## § 64 Förderung der Erhaltung von Erbgut <a id="art-64"></a>
+[^art_63a-1]: Eingefügt durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 371).
+[^art_63a-2]: SR 910.14
 
-Der Kanton kann die Erhaltung gefährdeten wertvollen und regionaltypischen Erbgutes von Tieren und Pflanzen fördern.
+### § 64 <a id="art-64"></a>
 
-## § 65 Bewirtschaftung staatseigener Betriebe <a id="art-65"></a>
+Förderung der Erhaltung von Erbgut Der Kanton kann die Erhaltung gefährdeten wertvollen und regionaltypischen Erbgutes von Tieren und Pflanzen fördern.
 
-Der Regierungsrat erlässt Weisungen über die ökologischen Mindestanforderungen an die Bewirtschaftung der staatseigenen Landwirtschaftsbetriebe. Die staatseigenen Betriebe sollen nach den Richtlinien der IP oder des Biologischen Landbaus bewirtschaftet werden. Diese Weisungen sind in den Pachtverträgen zu berücksichtigen.
+### § 65 <a id="art-65"></a>
 
-II. Tierproduktion
+Bewirtschaftung staatseigener Betriebe Der Regierungsrat erlässt Weisungen über die ökologischen Mindestanforderungen an die Bewirtschaftung der staatseigenen Landwirtschaftsbetriebe. Die staatseigenen Betriebe sollen nach den Richtlinien der IP oder des Biologischen Landbaus bewirtschaftet werden. Diese Weisungen sind in den Pachtverträgen zu berücksichtigen.
 
-## § 66 <sup>24c</sup> Förderung der Tierzucht <a id="art-66"></a>
+## II. Tierproduktion
 
-Der Kanton kann kantonal oder regional tätige Zuchtorganisationen im Rahmen von Leistungsvereinbarungen unterstützen. Er kann zudem Beiträge an kantonale und regionale Tierausstellungen und zur Förderung von Selbsthilfemassnahmen für die Vermarktung von Zuchtvieh ausrichten.
+### § 66[^art_66-1] <a id="art-66"></a>
 
-## § 67 Förderung arbeitsteiliger Produktion <a id="art-67"></a>
+Förderung der Tierzucht Der Kanton kann kantonal oder regional tätige Zuchtorganisationen im Rahmen von Leistungsvereinbarungen unterstützen. Er kann zudem Beiträge an kantonale und regionale Tierausstellungen und zur Förderung von Selbsthilfemassnahmen für die Vermarktung von Zuchtvieh ausrichten.
+
+[^art_66-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
+
+### § 67 Förderung arbeitsteiliger Produktion <a id="art-67"></a>
 
 <sup>1</sup> Der Kanton fördert arbeitsteilige Produktionsformen zwischen Berg und Tal in der Viehwirtschaft.
 
-<sup>2</sup> Er kann Massnahmen zur Erhaltung eines gut funktionierenden Marktsystems unterstützen.
+<sup>2</sup> Er kann Massnahmen zur Erhaltung eines gut funktionierenden Marktsystems unterstützen. 16
 
-## § 68 <sup>25</sup> <a id="art-68"></a>
+### § 68[^art_68-1] <a id="art-68"></a>
 
-## § 69 <sup>26</sup> <a id="art-69"></a>
+[^art_68-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-## § 70 Viehversicherung <a id="art-70"></a>
+### § 69[^art_69-1] <a id="art-69"></a>
+
+[^art_69-1]: Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+
+### § 70 Viehversicherung <a id="art-70"></a>
 
 <sup>1</sup> Zur Deckung des Schadens, den Eigentümerinnen und Eigentümer von Zuchttieren durch Abgang zufolge Krankheit und Unfall erleiden, können Viehversicherungen als Genossenschaften des öffentlichen Rechts errichtet werden.
 
 <sup>2</sup> Die Organisation, die Versicherungspflicht, den Umfang der Versicherung, die Mitgliederbeiträge, die Aufsicht sowie die Schätzung und die Schadenvergütung regelt der Regierungsrat in der Verordnung.
 
-III. Pflanzenproduktion
+## III. Pflanzenproduktion
 
-1\. Pflanzenbau
+### 1. Pflanzenbau
 
-## § 71 Förderung des Pflanzenbaus <a id="art-71"></a>
+#### § 71 <a id="art-71"></a>
 
-Der Kanton fördert den Pflanzenbau insbesondere durch Aus- und Weiterbildung der Landwirtinnen und Landwirte sowie durch den Vollzug von bundesrechtlich und kantonalrechtlich vorgeschriebenen Massnahmen.
+Förderung des Pflanzenbaus Der Kanton fördert den Pflanzenbau insbesondere durch Aus- und Weiterbildung der Landwirtinnen und Landwirte sowie durch den Vollzug von bundesrechtlich und kantonalrechtlich vorgeschriebenen Massnahmen.
 
-## § 72 <sup>27</sup> Vollzug <a id="art-72"></a>
+#### § 72[^art_72-1] Vollzug <a id="art-72"></a>
 
 <sup>1</sup> Die zuständige Dienststelle arbeitet zur Förderung des Pflanzenbaus und des Pflanzenschutzes mit den Gemeinden zusammen.
 
@@ -449,402 +482,249 @@ Der Kanton fördert den Pflanzenbau insbesondere durch Aus- und Weiterbildung de
 
 <sup>3</sup> Sie erstellt ein amtliches Verzeichnis der empfohlenen Rebsorten und legt die Bedingungen für die Produktion und die Klassifizierung von Weinen fest.
 
-<sup>4</sup> Der Regierungsrat regelt das Nähere.
+<sup>4</sup> Der Regierungsrat regelt das Nähere. 17
 
-§§ 73 <sup>und</sup> 74 <sup>28</sup>
+[^art_72-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-## § 75 Staatsrebberg <a id="art-75"></a>
+#### §§ 73 und 74[^art_73-1] <a id="art-73"></a> <a id="art-74"></a>
 
-Der Kanton unterhält einen Staatsrebberg.
+[^art_73-1]: Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-<sup>2.</sup> Pflanzenschutz
+#### § 75 <a id="art-75"></a>
 
-## § 76 Schutz der Kulturpflanzen <a id="art-76"></a>
+Staatsrebberg Der Kanton unterhält einen Staatsrebberg.
 
-Der Kanton fördert im Rahmen der bundesrechtlichen Vorschriften den Schutz der Kulturpflanzen gegen gemeingefährliche Krankheiten und Schädlinge und achtet dabei auf die Erhaltung eines bestmöglichen biologischen und ökologischen Gleichgewichts.
+### 2. Pflanzenschutz
 
-## § 77 Gemeingefährliche Krankheiten und Schädlinge <a id="art-77"></a>
+#### § 76 <a id="art-76"></a>
 
-Der Regierungsrat kann Krankheiten und Schädlinge von lokaler Bedeutung als gemeingefährlich erklären.
+Schutz der Kulturpflanzen Der Kanton fördert im Rahmen der bundesrechtlichen Vorschriften den Schutz der Kulturpflanzen gegen gemeingefährliche Krankheiten und Schädlinge und achtet dabei auf die Erhaltung eines bestmöglichen biologischen und ökologischen Gleichgewichts.
 
-## § 78 <sup>29</sup> Meldepflicht <a id="art-78"></a>
+#### § 77 <a id="art-77"></a>
 
-Wer auf dem von ihm bewirtschafteten Grundstück oder beim Inverkehrbringen von Pflanzen, Pflanzenteilen und Pflanzenerzeugnissen sowie Produktionsmitteln und Gegenständen aller Art gemeingefährliche Krankheiten und Schädlinge feststellt oder wahrzunehmen glaubt, hat dies unverzüglich der zuständigen Dienststelle zu melden.
+Gemeingefährliche Krankheiten und Schädlinge Der Regierungsrat kann Krankheiten und Schädlinge von lokaler Bedeutung als gemeingefährlich erklären.
 
-## § 79 <sup>30</sup> Massnahmen <a id="art-79"></a>
+#### § 78[^art_78-1] <a id="art-78"></a>
 
-Die zuständige Dienststelle kann zur Verhinderung der Verbreitung meldepflichtiger gemeingefährlicher Krankheiten und Schädlinge für den ganzen Kanton oder für begrenzte Gebiete die erforderlichen Abwehrmassnahmen anordnen. Ist keine andere geeignete und wirtschaftlich tragbare Bekämpfung möglich, kann es die Vernichtung der Befallsherde verfügen.
+Meldepflicht Wer auf dem von ihm bewirtschafteten Grundstück oder beim Inverkehrbringen von Pflanzen, Pflanzenteilen und Pflanzenerzeugnissen sowie Produktionsmitteln und Gegenständen aller Art gemeingefährliche Krankheiten und Schädlinge feststellt oder wahrzunehmen glaubt, hat dies unverzüglich der zuständigen Dienststelle zu melden.
 
-<sup>3.</sup> Beiträge für erschwerte Produktionsverhältnisse
+[^art_78-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-## § 80 Kantonale Beiträge <a id="art-80"></a>
+#### § 79[^art_79-1] <a id="art-79"></a>
 
-Absätze 1 und 2 <sup>31</sup>
+Massnahmen Die zuständige Dienststelle kann zur Verhinderung der Verbreitung meldepflichtiger gemeingefährlicher Krankheiten und Schädlinge für den ganzen Kanton oder für begrenzte Gebiete die erforderlichen Abwehrmassnahmen anordnen. Ist keine andere geeignete und wirtschaftlich tragbare Bekämpfung möglich, kann es die Vernichtung der Befallsherde verfügen. 18
+
+[^art_79-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+
+### 3. Beiträge für erschwerte Produktionsverhältnisse
+
+#### § 80 Kantonale Beiträge <a id="art-80"></a>
+
+<sup>1</sup> …[^art_80-1]
+
+<sup>2</sup> … [^art_80-2]
 
 <sup>3</sup> Der Kanton kann die Alpung und Sömmerung von Vieh mit geeigneten Mitteln unterstützen.
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere, insbesondere legt er im Rahmen der Voranschlagskredite die Höhe der Beiträge fest.
 
-IV. Waldwirtschaft
+[^art_80-1]: Aufgehoben durch Änderung vom 30. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 304).
+[^art_80-2]: Aufgehoben durch Änderung vom 30. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 304).
 
-## § 81 Grundsatz <a id="art-81"></a>
+## IV. Waldwirtschaft
 
-Waldgrundstücke, die zu einem landwirtschaftlichen Gewerbe gehören, sind Bestandteil der bäuerlichen Existenz.
+### § 81 <a id="art-81"></a>
 
-## § 82 Förderung <a id="art-82"></a>
+Grundsatz Waldgrundstücke, die zu einem landwirtschaftlichen Gewerbe gehören, sind Bestandteil der bäuerlichen Existenz.
 
-Der Kanton unterstützt im Interesse der Erhaltung und Pflege der Kulturlandschaft sowie zur Sicherung der gesetzlich verankerten Schutz- und Ausgleichsfunktionen des Waldes die bäuerliche Waldwirtschaft. Er fördert mit flankierenden Massnahmen die Bewirtschaftung des Waldes sowie den Absatz und den Gebrauch von einheimischem Holz.
+### § 82 <a id="art-82"></a>
 
-D. Allgemeine und soziale Förderungsmassnahmen
+Förderung Der Kanton unterstützt im Interesse der Erhaltung und Pflege der Kulturlandschaft so- wie zur Sicherung der gesetzlich verankerten Schutz- und Ausgleichsfunktionen des Waldes die bäuerliche Waldwirtschaft. Er fördert mit flankierenden Massnahmen die Bewirtschaftung des Waldes sowie den Absatz und den Gebrauch von einheimischem Holz.
 
-I. Ursprungsbezeichnung, Produktequalität
+## D. Allgemeine und soziale Förderungsmassnahmen
 
-## § 83 Förderung <a id="art-83"></a>
+## I. Ursprungsbezeichnung, Produktequalität
 
-<sup>1</sup> Der Kanton kann Bestrebungen zum Schutz der Bezeichnung von Luzerner Qualitätsprodukten, insbesondere Ursprungsbezeichnungen, regionale Herkunftsbezeichnungen, Qualitätsmarken und Gütezeichen, unterstützen.
+### § 83 Förderung <a id="art-83"></a>
+
+<sup>1</sup> Der Kanton kann Bestrebungen zum Schutz der Bezeichnung von Luzerner Qualitätsprodukten, insbesondere Ursprungsbezeichnungen, regionale Herkunftsbezeichnungen, Qualitätsmarken und Gütezeichen, unterstützen. 19
 
 <sup>2</sup> Der Kanton kann Massnahmen, die im Hinblick auf die Echtheits- und Qualitätsgarantie der Luzerner Landwirtschaftsprodukte getroffen werden, unterstützen.
 
-II. Alternative Produktionszweige, Absatzförderung einheimischer Spezialitäten
+## II. Alternative Produktionszweige, Absatzförderung einheimischer Spezialitäten 
 
-## § 84 Förderung von Produktion und Absatz <a id="art-84"></a>
+### § 84 Förderung von Produktion und Absatz <a id="art-84"></a>
 
 <sup>1</sup> Der Kanton fördert neue Produktionszweige, Spezialkulturen und Produktionsverfahren sowie weitere Erwerbsmöglichkeiten, insbesondere wenn diese zur Marktentlastung in andern Sektoren und zur Einkommensverbesserung auf einzelnen bäuerlichen Betrieben beitragen.
 
 <sup>2</sup> Der Kanton kann zudem die Verarbeitung und den Absatz von landwirtschaftlichen Produkten, namentlich von einheimischen Spezialitäten, mit geeigneten Massnahmen fördern.
 
-III. Öffentlichkeitsarbeit
+## III. Öffentlichkeitsarbeit
 
-## § 85 Beiträge an Veranstaltungen <a id="art-85"></a>
+### § 85 <a id="art-85"></a>
 
-Der Kanton kann Beiträge an Veranstaltungen und landwirtschaftliche Ausstellungen von regionaler und überregionaler Bedeutung gewähren, welche Produktion und Absatz landwirtschaftlicher Erzeugnisse fördern und bei den Konsumentinnen und Konsumenten das Verständnis für die Landwirtschaft verbessern helfen.
+Beiträge an Veranstaltungen Der Kanton kann Beiträge an Veranstaltungen und landwirtschaftliche Ausstellungen von regionaler und überregionaler Bedeutung gewähren, welche Produktion und Absatz landwirtschaftlicher Erzeugnisse fördern und bei den Konsumentinnen und Konsumenten das Verständnis für die Landwirtschaft verbessern helfen.
 
-IV. Energiesparen, Alternativenergien
+## IV. Energiesparen, Alternativenergien
 
-## § 86 Förderung <a id="art-86"></a>
+### § 86 <a id="art-86"></a>
 
-Der Kanton fördert Massnahmen zur Einsparung von Energie und zur Produktion von Alternativenergien in der Landwirtschaft. V. Elementarschäden
+Förderung Der Kanton fördert Massnahmen zur Einsparung von Energie und zur Produktion von Alternativenergien in der Landwirtschaft. 20
 
-## § 87 Beiträge bei Elementarschäden <a id="art-87"></a>
+## V. Elementarschäden
+
+### § 87 Beiträge bei Elementarschäden <a id="art-87"></a>
 
 <sup>1</sup> Der Kanton zahlt an die anrechenbaren Kosten zur Behebung von Elementarschäden Beiträge. Der Regierungsrat regelt das Nähere, insbesondere die Höhe der Beiträge. Kürzungen sind möglich, wenn die zumutbaren Versicherungen nicht abgeschlossen wurden.
 
-<sup>2</sup> Die zuständige Dienststelle bestimmt, gestützt auf die Richtlinien und die Praxis des Schweizerischen Fonds für Hilfe bei nichtversicherbaren Elementarschäden, in Zusammenarbeit mit den Gemeinden die Schadenhöhe. <sup>32</sup>
+<sup>2</sup> Die zuständige Dienststelle bestimmt, gestützt auf die Richtlinien und die Praxis des Schweizerischen Fonds für Hilfe bei nichtversicherbaren Elementarschäden, in Zusammenarbeit mit den Gemeinden die Schadenhöhe.[^art_87-1]
 
 <sup>3</sup> Die Gemeinden bezeichnen eine für die Schätzung verantwortliche Person.
 
-VI. Zuerwerbsmöglichkeiten
+[^art_87-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-## § 88 Förderung ergänzender Aktivitäten <a id="art-88"></a>
+## VI. Zuerwerbsmöglichkeiten
 
-Der Kanton kann im Rahmen der Raumplanungs- und Umweltschutzgesetzgebung für die bäuerliche Bevölkerung ergänzende Erwerbsmöglichkeiten auf Landwirtschaftsbetrieben ermöglichen.
+### § 88 <a id="art-88"></a>
 
-## § 89 <sup>33</sup> <a id="art-89"></a>
+Förderung ergänzender Aktivitäten Der Kanton kann im Rahmen der Raumplanungs- und Umweltschutzgesetzgebung für die bäuerliche Bevölkerung ergänzende Erwerbsmöglichkeiten auf Landwirtschaftsbetrieben ermöglichen.
 
-VII. Selbsthilfe- und Sozialmassnahmen
+### § 89[^art_89-1] <a id="art-89"></a>
 
-## § 90 Förderung von Selbsthilfemassnahmen <a id="art-90"></a>
+[^art_89-1]: Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-Der Kanton fördert
+## VII. Selbsthilfe- und Sozialmassnahmen
 
-a.    Selbsthilfemassnahmen von Berufsorganisationen zugunsten der Produktion und des Absatzes von Agrarprodukten sowie
+### § 90 <a id="art-90"></a>
 
-b.   die Organisation und den Einsatz von bäuerlichen Betriebs- und Familienhilfen.
+Förderung von Selbsthilfemassnahmen Der Kanton fördert a. Selbsthilfemassnahmen von Berufsorganisationen zugunsten der Produktion und des Absatzes von Agrarprodukten sowie b. die Organisation und den Einsatz von bäuerlichen Betriebs- und Familienhilfen. 21
 
-## § 91 <sup>34</sup> <a id="art-91"></a>
+### § 91[^art_91-1] <a id="art-91"></a>
 
-## § 92 Förderung der bäuerlichen Kultur <a id="art-92"></a>
+[^art_91-1]: Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-Der Kanton kann Tätigkeiten zur Erhaltung und Fortentwicklung der bäuerlichen Kultur, welche von allgemeinem Interesse sind, fördern.
+### § 92 <a id="art-92"></a>
 
-VIII. Landwirtschaftliches Arbeitsverhältnis
+Förderung der bäuerlichen Kultur Der Kanton kann Tätigkeiten zur Erhaltung und Fortentwicklung der bäuerlichen Kultur, welche von allgemeinem Interesse sind, fördern.
 
-## § 93 Normalarbeitsvertrag <a id="art-93"></a>
+## VIII. Landwirtschaftliches Arbeitsverhältnis
 
-<sup>1</sup> Der Regierungsrat erlässt gemäss Artikel 359 des schweizerischen Obligationenrechts (OR) <sup>35</sup> einen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis.
+### § 93 Normalarbeitsvertrag <a id="art-93"></a>
+
+<sup>1</sup> Der Regierungsrat erlässt gemäss Artikel 359 des schweizerischen Obligationenrechts (OR)[^art_93-1]  einen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis.
 
 <sup>2</sup> Der Normalarbeitsvertrag gilt auch für landwirtschaftliche Lehrverhältnisse, soweit er für die Lehrlinge im Vergleich zum Lehrvertrag günstiger ist.
 
-E. Rechtsschutz, Straf- und Schlussbestimmungen
+[^art_93-1]: SR 220
 
-I. Rechtsschutz
+## E. Rechtsschutz, Straf- und Schlussbestimmungen
 
-## § 94 <sup>36</sup> Rechtsmittel <a id="art-94"></a>
+## I. Rechtsschutz
 
-<sup>1</sup> Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege <sup>37</sup>    angefochten werden.
+### § 94[^art_94-1] Rechtsmittel <a id="art-94"></a>
 
-<sup>2</sup> Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes <sup>38</sup>   , des Strassengesetzes <sup>39</sup>   , des Weggesetzes <sup>40</sup> oder des Wasserbaugesetzes <sup>41</sup>    anfechtbar.
+<sup>1</sup> Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_94-2]  angefochten werden.
+
+<sup>2</sup> Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes [^art_94-3], des Strassengesetzes[^art_94-4], des Weggesetzes[^art_94-5] oder des Wasserbaugesetzes[^art_94-6] anfechtbar. 22
 
 <sup>3</sup> Verfügungen im Verfahren für landwirtschaftliche Güterzusammenlegungen sind nach den massgebenden Vorschriften des Planungs- und Baugesetzes anfechtbar, soweit für dieses Verfahren die §§ 86–101 des Planungs- und Baugesetzes Anwendung finden.
 
 <sup>4</sup> Vorbehalten bleiben anders lautende Vorschriften des Bundes.
 
-II. Sanktionen
+[^art_94-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
+[^art_94-2]: SRL Nr. 40
+[^art_94-3]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_94-4]: SRL Nr. 755
+[^art_94-5]: SRL Nr. 758a
+[^art_94-6]: SRL Nr. 760
 
-## § 95 Unrechtmässig bezogene Beiträge <a id="art-95"></a>
+## II. Sanktionen
+
+### § 95 Unrechtmässig bezogene Beiträge <a id="art-95"></a>
 
 <sup>1</sup> Wer sich durch betrügerische Handlungen und Mittel, durch unwahre Angaben oder durch Widerhandlungen gegen dieses Gesetz und dessen Vollzugsbestimmungen Vorteile verschafft oder zu verschaffen versucht, verliert, ohne Rücksicht auf ein Strafverfahren, die Ansprüche auf Beiträge und Prämien. Bereits bezogene Beiträge und Prämien sind zurückzuerstatten.
 
-<sup>2</sup> Die zuständige Dienststelle kann für eine bestimmte Zeit Beitragszahlungen verweigern. <sup>42</sup>
+<sup>2</sup> Die zuständige Dienststelle kann für eine bestimmte Zeit Beitragszahlungen verweigern.[^art_95-1]
 
-III. Schlussbestimmungen
+[^art_95-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
 
-## § 96 Vollzug <a id="art-96"></a>
+## III. Schlussbestimmungen
+
+### § 96 Vollzug <a id="art-96"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Verordnungen und Reglemente, wenn nicht andere Behörden als zuständig erklärt sind.
 
 <sup>2</sup> Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz nicht widersprechen.
 
-## § 97 Änderung von Erlassen <a id="art-97"></a>
+### § 97 <a id="art-97"></a>
 
-Folgende Erlasse werden geändert:
+Änderung von Erlassen Folgende Erlasse werden geändert:
 
-a.    Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961 <sup>43</sup>
+a. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961[^art_97-1]
 
-## § 1 Ziffern 2 und 3b–e <a id="art-1-2"></a>
+§ 1 Ziffern 2 und 3b–e 23
 
 Nach diesem Gesetz werden ermittelt:
 
 <sup>2.</sup> die nach dem Bundesgesetz über das bäuerliche Bodenrecht (BGBB) zu ermittelnden Grundstückwerte und Anrechnungswerte des Betriebsinventars;
 
-<sup>3.</sup> die folgenden im Schweizerischen Zivilgesetzbuch vorgesehenen Werte:
+<sup>3.</sup> die folgenden im Schweizerischen Zivilgesetzbuch vorgesehenen Werte: b. die Belastungsgrenze für die Errichtung von Gülten (Art. 848 ZGB)[^art_97-2]
 
-b.   die Belastungsgrenze für die Errichtung von Gülten (Art. 848 ZGB) <sup>44</sup>
+- c. der durchschnittliche Jahresertrag eines landwirtschaftlichen Gewerbes oder Grundstücks bei Bildung einer Ertragsgemeinderschaft (Art. 347 ZGB)
+- d. wird aufgehoben
 
-c.    der durchschnittliche Jahresertrag eines landwirtschaftlichen Gewerbes oder Grundstücks bei Bildung einer Ertragsgemeinderschaft (Art. 347 ZGB)
+Ziffer 3e wird zu Ziffer 3d § 38 Absatz 1
 
-d.   wird aufgehoben
+- 1.Die Katasterschatzung erfolgt von Amtes wegen oder auf Antrag, die übrigen Schatzungen werden auf Antrag vorgenommen.
 
-Ziffer 3e wird zu Ziffer 3d
+§ 47 Absatz 3
 
-## § 38 Absatz 1 <a id="art-38-2"></a>
+- 3.Die Parteien haben für Schatzungen nach dem Zivilgesetzbuch und dem Bundesgesetz über das bäuerliche Bodenrecht (§ 1 Ziff. 2 und 3 sowie § 45) eine Gebühr zu entrichten, desgleichen die gesuchstellende Behörde für Verkehrswertschatzungen (§ 1 Ziff. 4).
 
-<sup>1</sup> Die Katasterschatzung erfolgt von Amtes wegen oder auf Antrag, die übrigen Schatzungen werden auf Antrag vorgenommen.
+§ 48 Absätze 1b, 1c, 2b und 2c
 
-## § 47 Absatz 3 <a id="art-47-2"></a>
+- 1.Die Spruchgebühren im Schatzungsverfahren betragen:
 
-<sup>3</sup> Die Parteien haben für Schatzungen nach dem Zivilgesetzbuch und dem Bundesgesetz über das bäuerliche Bodenrecht (§ 1 Ziff. 2 und 3 sowie § 45) eine Gebühr zu entrichten, desgleichen die gesuchstellende Behörde für Verkehrswertschatzungen (§ 1 Ziff. 4).
+b. für die Ermittlung der Schatzungswerte nach dem Bundesgesetz über das bäuerliche Bodenrecht Fr. 200.– bis maximal 1,875 Promille des zu ermittelnden Schatzungswertes; c. für Schatzungen nach dem Zivilgesetzbuch Fr. 300.– bis maximal 1,875 Promille des ermittelten Schatzungswertes. Befinden sich mehrere Gebäude auf einem Grundstück, kann die Spruchgebühr für jedes zusätzliche Gebäude um höchstens 25 Prozent erhöht werden.
 
-## § 48 Absätze 1b, 1c, 2b und 2c <a id="art-48-2"></a>
+<sup>2</sup> Die Spruchgebühren im Einspracheverfahren betragen: b. für Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht die Hälfte der für die Ermittlung des Schatzungswertes zu entrichtenden Gebühr; c. für Schatzungen nach dem Zivilgesetzbuch die Hälfte der für die Ermittlung des Schatzungswertes zu entrichtenden Gebühr.
 
-<sup>1</sup> Die Spruchgebühren im Schatzungsverfahren betragen:
+b. Erziehungsgesetz vom 28. Oktober 1953[^art_97-3] §§ 37–37<sup>ter</sup> werden aufgehoben. 24
 
-b.   für die Ermittlung der Schatzungswerte nach dem Bundesgesetz über das bäuerliche Bodenrecht Fr. 200.– bis maximal 1,875 Promille des zu ermittelnden Schatzungswertes;
+[^art_97-1]: SRL Nr. 626
+[^art_97-2]: SR 210
+[^art_97-3]: SRL Nr. 400
 
-c.    für Schatzungen nach dem Zivilgesetzbuch Fr. 300.– bis maximal 1,875 Promille des ermittelten Schatzungswertes. Befinden sich mehrere Gebäude auf einem Grundstück, kann die Spruchgebühr für jedes zusätzliche Gebäude um höchstens 25 Prozent erhöht werden.
+### § 98 <a id="art-98"></a>
 
-<sup>2</sup> Die Spruchgebühren im Einspracheverfahren betragen:
+Aufhebung von Gesetzen Folgende Erlasse werden aufgehoben: a. Gesetz über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Hang- und Steillagen vom 30. November 1981[^art_98-1] , b. Gesetz über die Unterstützung der Bodenverbesserungen vom 14. Mai 1957[^art_98-2] , c. Gesetz betreffend Güterzusammenlegungen und Siedelungen vom 14. Juli 1930[^art_98-3] , d. Gesetz über die Förderung der Tierzucht vom 27. Juni 1961[^art_98-4] , e. Gesetz über die Viehversicherung vom 15. Mai 1946[^art_98-5] , f. Gesetz über den Schutz von Pflanzen vor gemeingefährlichen Krankheiten vom 5. Dezember 1989[^art_98-6] .
 
-b.   für Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht die Hälfte der für die Ermittlung des Schatzungswertes zu entrichtenden Gebühr;
+[^art_98-1]: G 1982 57 (SRL Nr. 914)
+[^art_98-2]: G XV 212 (SRL Nr. 920)
+[^art_98-3]: G XI 227 (SRL Nr. 922)
+[^art_98-4]: G XVI 160 (SRL Nr. 923)
+[^art_98-5]: G XIII 236 (SRL Nr. 938)
+[^art_98-6]: G 1990 340 (SRL Nr. 941)
 
-c.    für Schatzungen nach dem Zivilgesetzbuch die Hälfte der für die Ermittlung des Schatzungswertes zu entrichtenden Gebühr.
+### § 99 <a id="art-99"></a>
 
-b.   Erziehungsgesetz vom 28. Oktober 1953 <sup>45</sup>
+Hängige Verfahren Die bei Inkrafttreten dieses Gesetzes noch nicht entschiedenen Gesuche und die beim Regierungsrat hängigen Rechtsmittel sind nach dem neuen Recht, die hängigen Verwaltungsgerichtsbeschwerden nach dem bisherigen Recht zu entscheiden.
 
-§§ 37–37<sup>ter</sup>
+### § 99a[^art_99a-1] <a id="art-99a"></a>
 
-werden aufgehoben.
+Übergangsbestimmung Steillagen Wer bisher jährliche Bewirtschaftungsbeiträge für die landwirtschaftliche Nutzung von Steillagen bezogen hat, ist bis zum 1. Juli 2001 im Hinblick auf Pflegevereinbarungen nach dem Gesetz über den Natur- und Landschaftsschutz[^art_99a-2]  prioritär zu berücksichtigen.
 
-## § 98 Aufhebung von Gesetzen <a id="art-98"></a>
+[^art_99a-1]: Eingefügt durch Änderung vom 30. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 304).
+[^art_99a-2]: SRL Nr. 709a
 
-Folgende Erlasse werden aufgehoben:
+### § 100 <a id="art-100"></a>
 
-a.    Gesetz über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Hang- und Steillagen vom 30. November 1981 <sup>46</sup>   ,
-
-b.   Gesetz über die Unterstützung der Bodenverbesserungen vom 14. Mai 1957 <sup>47</sup>   ,
-
-c.    Gesetz betreffend Güterzusammenlegungen und Siedelungen vom 14. Juli 1930 <sup>48</sup>   ,
-
-d.   Gesetz über die Förderung der Tierzucht vom 27. Juni 1961 <sup>49</sup>   ,
-
-e.    Gesetz über die Viehversicherung vom 15. Mai 1946 <sup>50</sup>   ,
-
-f.    Gesetz über den Schutz von Pflanzen vor gemeingefährlichen Krankheiten vom 5. Dezember 1989 <sup>51</sup>   .
-
-## § 99 Hängige Verfahren <a id="art-99"></a>
-
-Die bei Inkrafttreten dieses Gesetzes noch nicht entschiedenen Gesuche und die beim Regierungsrat hängigen Rechtsmittel sind nach dem neuen Recht, die hängigen Verwaltungsgerichtsbeschwerden nach dem bisherigen Recht zu entscheiden.
-
-## § 99a <sup>52</sup> Übergangsbestimmung Steillagen <a id="art-99a"></a>
-
-Wer bisher jährliche Bewirtschaftungsbeiträge für die landwirtschaftliche Nutzung von Steillagen bezogen hat, ist bis zum 1. Juli 2001 im Hinblick auf Pflegevereinbarungen nach dem Gesetz über den Natur- und Landschaftsschutz <sup>53</sup>    prioritär zu berücksichtigen.
-
-## § 100 Inkrafttreten <a id="art-100"></a>
-
-Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum <sup>54</sup>   .
+Inkrafttreten Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum[^art_100-1] .
 
 Luzern, 12. September 1995
 
-Im Namen des Grossen Rates
+Im Namen des Grossen Rates Der Präsident: Rolf Friedrich Der Staatsschreiber: Viktor Baumeler
 
-Der Präsident: Rolf Friedrich
+[^art_100-1]: Die Referendumsfrist lief am 17. November 1995 unbenützt ab (K 1995 3328).
 
-Der Staatsschreiber: Viktor Baumeler * K 1995 2576 und G 1995 421
-
-1 GR 1994 1228
-
-2 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-2a Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-3 SRL Nr. 38
-
-4 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-4a Aufgehoben durch Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006.
-
-5 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150), wurde die Sachüberschrift neu gefasst und Absatz 2 aufgehoben.
-
-5a Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurde Absatz 1 neu gefasst und Absatz 4 aufgehoben.
-
-5b Mit dem Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97), in Kraft seit dem 1. August 2006, wurden die Paragraphen 11–26 sowie die Zwischentitel B.2–B.4 (2. Landwirtschaftliche und Spezialberufe; 3. Bäuerlichhauswirtschaftliche Bildung; 4. Weiterbildung) aufgehoben.
-
-5c Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-5d Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-6a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-6b Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-7 SRL Nr. 732
-
-8 Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
-
-8a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-8b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-8c Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-9 SRL Nr. 755
-
-10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-11 Vom Bund genehmigt am 23. Juni 1997.
-
-12 SR 211.412.11
-
-13 SR 910.1
-
-14 SR 910.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-16 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-17 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-19 SR 211.412.11
-
-19a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-20 Vom Bund genehmigt am 23. Juni 1997.
-
-21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-22 SR 221.213.2
-
-22a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-23 Vom Bund genehmigt am 23. Juni 1997.
-
-24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-24a Eingefügt durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 371).
-
-24b SR 910.14
-
-24c Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-25 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-26 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-28 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-29 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-30 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-31 Aufgehoben durch Änderung vom 30. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 304).
-
-32 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-33 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-34 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-35 SR 220
-
-36 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-37 SRL Nr. 40 38 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-39 SRL Nr. 755
-
-40 SRL Nr. 758a
-
-41 SRL Nr. 760
-
-42 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 150).
-
-43 SRL Nr. 626
-
-44 SR 210
-
-45 SRL Nr. 400
-
-46 G 1982 57 (SRL Nr. 914)
-
-47 G XV 212 (SRL Nr. 920)
-
-48 G XI 227 (SRL Nr. 922)
-
-49 G XVI 160 (SRL Nr. 923)
-
-50 G XIII 236 (SRL Nr. 938)
-
-51 G 1990 340 (SRL Nr. 941)
-
-52 Eingefügt durch Änderung vom 30. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 304).
-
-53 SRL Nr. 709a
-
-54 Die Referendumsfrist lief am 17. November 1995 unbenützt ab (K 1995 3328). Tabelle der Änderungen des kantonalen Landwirtschaftsgesetzes vom 12. September 1995 (G 1995 421)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Änderung | 30. 6. 98 | K 1998 1679 | G 1998 304 | § 80 | geändert |
-
-## § 99a eingefügt <a id="art-99a-2"></a>
-
-| 2. | EGZGB | 20. 11. 00 | K 2000 2916 | G 2001 1 | § 34a | eingefügt |
-|---|---|---|---|---|---|---|
-| 3. | Änderung | 19. 1. 04 | K 2004 221 | G 2004 150 | §§ 56, 69, 73, 74, 89, 91 | aufgehoben |
-| §§ 5, 6, 10, 29, 43, 50, 55, | geändert |
-
-57, 59, 61, 68, 72, 78, 79, 87, 94, 95
-
-| 4. | Änderung | 14. 6. 04 | K 2004 1654 | G 2004 371 | § 63a | eingefügt |
-|---|---|---|---|---|---|---|
-
-§§ 8, 9, 11<sup>−</sup>26; Zwischen-
-
-| 5. | Gesetz über die | 12. 9. 05 | K 2005 2243 | G 2006 97 | aufgehoben |
-|---|---|---|---|---|---|
-
-titel B.2<sup>−</sup><sup>B.4</sup> Berufsbildung und
-
-| die Weiterbildung | § 10 | geändert | | | | |
-|---|---|---|---|---|---|---|
-| 6. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 5, 57, 59 | geändert |
-| 7. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 68 | aufgehoben |
-| §§ 27, 28, 30, 33, 35, | geändert |
-
-38, 39, 66
+\* K 1995 2576 und G 1995 421; Abkürzung KLwG
