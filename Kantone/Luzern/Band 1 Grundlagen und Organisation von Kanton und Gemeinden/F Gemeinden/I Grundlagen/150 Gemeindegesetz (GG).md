@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -17,9 +17,7 @@ vom 4. Mai 2004<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 87–89 der Staatsverfassung vom 29. Januar 1875 <sup>1</sup>   ,
-
-nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 <sup>2</sup>   ,
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 <sup>1</sup>   , <sup>2</sup>
 
 beschliesst:
 
@@ -31,7 +29,7 @@ Das Gesetz regelt die Grundzüge der Organisation, der Zusammenarbeit und des Fi
 
 ## § 2 Geltungsbereich <a id="art-2"></a>
 
-<sup>1</sup> Das Gesetz ist anwendbar auf die Einwohnergemeinden und die Bürgergemeinden des Kantons Luzern.
+<sup>1</sup> Das Gesetz ist anwendbar auf die Einwohnergemeinden des Kantons Luzern. <sup>2a</sup>
 
 <sup>2</sup> Für die römisch-katholischen und die evangelisch-reformierten Kirchgemeinden, die ihren Landeskirchen unterstellt sind, gilt das eigene landeskirchliche Recht. Soweit dieses keine Regelungen zur Organisation, zur Zusammenarbeit und zum Finanzhaushalt enthält, gelten die Bestimmungen dieses Gesetzes sinngemäss.
 
@@ -117,9 +115,7 @@ e.    Kenntnisnahme von allfälligen Leitbildern.
 
 ## § 10 Wahlen und Sachgeschäfte <a id="art-10"></a>
 
-Die Stimmberechtigten haben bei Wahlen und Sachgeschäften mindestens folgende Befugnisse:
-
-a.    Wahl
+Die Stimmberechtigten haben bei Wahlen und Sachgeschäften mindestens folgende Befugnisse: a.    Wahl
 
 - 1.   des Gemeinderates,
 - 2.   der Schulpflege, soweit die Wahl nicht gemäss § 22 Absatz 3 dem Gemeinderat übertragen ist,
@@ -157,9 +153,9 @@ d.   Veränderungen im Gemeindebestand und im Gemeindegebiet: Beschluss über Ve
 
 a.    Genehmigung der Rechnung sowie der Abrechnungen über Sonder- und Zusatzkredite,
 
-b.   Kenntnisnahme von den Berichten des Rechnungsprüfungsorgans und der allfälligen Controlling- Kommission, c.    Kenntnisnahme vom Jahresbericht des Gemeinderates,
+b.   Kenntnisnahme von den Berichten des Rechnungsprüfungsorgans und der allfälligen Controlling- Kommission,
 
-d.   Anregung einer Planung oder einer Änderung der Planung.
+c.    Kenntnisnahme vom Jahresbericht des Gemeinderates, d.   Anregung einer Planung oder einer Änderung der Planung.
 
 <sup>2</sup> Das Rechnungsprüfungsorgan und die allfällige Controlling-Kommission unterstützen die Stimmberechtigten bei der Kontrolle und Steuerung.
 
@@ -195,7 +191,9 @@ d.   Genehmigung folgender Finanzgeschäfte, sofern der Wert den Ertrag einer Ze
 
 –    Leistung von Eventualverpflichtungen,
 
-–    Abschluss von Konzessionsverträgen, –    Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften.
+–    Abschluss von Konzessionsverträgen,
+
+–    Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften.
 
 <sup>3.</sup> Gemeinderat
 
@@ -319,7 +317,11 @@ b. Controlling-Kommission
 
 <sup>1</sup> In Gemeinden ohne Controlling-Kommission nimmt die Rechnungskommission die Aufgaben gemäss § 26 Absatz 2 wahr. Sie kontrolliert die Geschäftstätigkeit des Gemeinderates.
 
-<sup>2</sup> Diese Aufgaben dürfen weder einem selbständigen und unabhängigen Fachorgan der Verwaltung noch einer externen Revisionsstelle übertragen werden. a. Aufgaben
+<sup>2</sup> Diese Aufgaben dürfen weder einem selbständigen und unabhängigen Fachorgan der Verwaltung noch einer externen Revisionsstelle übertragen werden.
+
+<sup>6.</sup> Gemeindeverwaltung
+
+a. Aufgaben
 
 ## § 29 <a id="art-29"></a>
 
@@ -371,7 +373,7 @@ c.    in der Schulpflege mit einem Amt im Gemeinderat unter Vorbehalt von § 22 
 
 d.   im Gemeindeparlament mit einem Amt im Gemeinderat.
 
-<sup>2</sup> Die Unvereinbarkeiten gemäss Staatsverfassung wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
+<sup>2</sup> Die Unvereinbarkeiten gemäss Staatsverfassung <sup>5a</sup> wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
 
 <sup>3</sup> Die Gemeinde kann in einem rechtsetzenden Erlass weitere Unvereinbarkeitsgründe vorsehen.
 
@@ -389,9 +391,7 @@ d.   im Gemeindeparlament mit einem Amt im Gemeinderat.
 
 ## § 37 Ausstand <a id="art-37"></a>
 
-<sup>1</sup> Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>7</sup>    auch für
-
-a.    das Gemeindeparlament,
+<sup>1</sup> Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>7</sup>    auch für a.    das Gemeindeparlament,
 
 b.   das Rechnungsprüfungsorgan, die Controlling-Kommission und weitere Kommissionen,
 
@@ -455,9 +455,7 @@ Ist es dem Gemeinderat nicht möglich, eine Gemeindeinitiative fristgemäss zu b
 
 ## § 43 Vorgehen in Gemeinden mit Gemeindeparlament <a id="art-43"></a>
 
-In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976 <sup>8</sup>   .
-
-IV. Übertragung von Aufgaben, Zusammenarbeit
+In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976 <sup>8</sup>   . IV. Übertragung von Aufgaben, Zusammenarbeit
 
 1\. Allgemeines
 
@@ -517,7 +515,9 @@ Der Gemeindeverband verfügt über mindestens folgende Organe:
 
 a.    Delegiertenversammlung, bestehend aus mindestens einer delegierten Person pro Mitglied (Gemeindevertretung); die Delegiertenversammlung tagt öffentlich,
 
-b.   Verbandsleitung, bestehend aus mindestens einer Person; diese darf nicht der Delegiertenversammlung angehören, c.    Kontrollstelle mit den in diesem Gesetz umschriebenen Aufgaben des Rechnungsprüfungsorgans.
+b.   Verbandsleitung, bestehend aus mindestens einer Person; diese darf nicht der Delegiertenversammlung angehören,
+
+c.    Kontrollstelle mit den in diesem Gesetz umschriebenen Aufgaben des Rechnungsprüfungsorgans.
 
 ## § 51 Statuten <a id="art-51"></a>
 
@@ -559,7 +559,9 @@ b.   die Befugnis des Gemeindeverbands, Entscheide im Sinn des Gesetzes über di
 
 a.    den Willen, den Gemeindeverband zu gründen und als öffentlich-rechtliche Körperschaft zu bestehen,
 
-b.   die Annahme der Statuten, c.    die Bestellung der Verbandsleitung und der Kontrollstelle,
+b.   die Annahme der Statuten,
+
+c.    die Bestellung der Verbandsleitung und der Kontrollstelle,
 
 d.   allfällige Bestimmungen über Geld- oder Sacheinlagen.
 
@@ -1095,11 +1097,7 @@ VIII. Schlussbestimmungen
 
 <sup>2</sup> Solange und soweit die Kirchgemeinden und die kirchlichen Stiftungen der Landeskirchen ihre gesetzlichen Grundlagen noch nicht angepasst und in Kraft gesetzt haben, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962.
 
-## § 112 Bürgergemeinden <a id="art-112"></a>
-
-<sup>1</sup> Für die Vereinigung der Bürger- mit der Einwohnergemeinde und deren Folgen gelten die Bestimmungen der §§ 24a und 24b des Gemeindegesetzes vom 9. Oktober 1962.
-
-<sup>2</sup> Wo eine Bürgergemeinde ohne eigene Behördenorganisation besteht, verwaltet ein Gemeinderatsmitglied unter Aufsicht des Gemeinderates das Vermögen der Bürgergemeinde.
+## § 112 <sup>11a</sup> <a id="art-112"></a>
 
 ## § 113 Statuten der Gemeinde- und der Zweckverbände <a id="art-113"></a>
 
@@ -1127,17 +1125,15 @@ c.    Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>16</sup>   
 
 d.   Gemeindegesetz vom 9. Oktober 1962 <sup>17</sup>   ,
 
-e.    Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>18</sup>
+e.    Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>18</sup>   ,
 
-f.    Beurkundungsgesetz vom 18. September 1973 <sup>19</sup>
+f.    Beurkundungsgesetz vom 18. September 1973 <sup>19</sup>   ,
 
 g.    Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>20</sup>   ,
 
-h.   Gesetz über die Volksschulbildung vom 22. März 1999 <sup>21</sup>   ,
+h.   Gesetz über die Volksschulbildung vom 22. März 1999 <sup>21</sup>   , i.    Gesetz über die Schulzahnpflege vom 15. Mai 1946 <sup>22</sup>
 
-i.    Gesetz über die Schulzahnpflege vom 15. Mai 1946 <sup>22</sup>   ,
-
-j.    Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 <sup>23</sup>   ,
+j.    Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 <sup>23</sup>
 
 k.   Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996 <sup>24</sup>   ,
 
@@ -1157,9 +1153,11 @@ Der Präsident: Hans Lustenberger
 
 Der Staatsschreiber: Viktor Baumeler * K 2004 1205 und G 2004 381
 
-1 SRL Nr. 1
+1 GR 2004 403
 
-2 GR 2004 403
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+
+3a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
 3 SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -1168,6 +1166,8 @@ Der Staatsschreiber: Viktor Baumeler * K 2004 1205 und G 2004 381
 4 SRL Nr. 400a
 
 5 SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+5a § 17 der Staatsverfassung von 1875 (G VI 79 und Z I 41, SRL Nr. 1 alt) gilt übergangsrechtlich weiter (§ 84 Abs. 6 Kantonsverfassung vom 17. Juni 2007, SRL Nr. 1).
 
 6 SRL Nr. 585
 
@@ -1185,6 +1185,8 @@ Der Staatsschreiber: Viktor Baumeler * K 2004 1205 und G 2004 381
 
 11 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+11a Aufgehoben durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+
 12 G 2003 265 (SRL Nr. 156)
 
 13 Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang (Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
@@ -1199,13 +1201,13 @@ Der Staatsschreiber: Viktor Baumeler * K 2004 1205 und G 2004 381
 
 18 SRL Nr. 187
 
-19 SRL Nr. 255
-
-20 SRL Nr. 260
+19 SRL Nr. 255 20 SRL Nr. 260
 
 21 SRL Nr. 400a
 
-22 SRL Nr. 546 23 SRL Nr. 770
+22 SRL Nr. 546
+
+23 SRL Nr. 770
 
 24 SRL Nr. 775
 
@@ -1263,7 +1265,7 @@ Amt Entlebuch
 | Entlebuch | Hasle | Schüpfheim |
 | Escholzmatt | Marbach | Werthenstein |
 
-<sup>1</sup> Fassung gemäss Änderung vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225). Tabelle der Änderungen des Gemeindegesetzes vom 4. Mai 2004 (G 2004 381)
+Fassung gemäss Änderung vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225). Tabelle der Änderungen des Gemeindegesetzes vom 4. Mai 2004 (G 2004 381)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -1299,3 +1301,7 @@ Vereinigung der Einwohnergemeinden Hohenrain und Lieli
 
 | 7. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 17, 101 | geändert |
 |---|---|---|---|---|---|---|
+| 8. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+| 9. | Änderung | 28. 4. 08 | K 2008 1187 | G 2008 294 | § 112 | aufgehoben |
+
+## § 2 geändert <a id="art-2-2"></a>

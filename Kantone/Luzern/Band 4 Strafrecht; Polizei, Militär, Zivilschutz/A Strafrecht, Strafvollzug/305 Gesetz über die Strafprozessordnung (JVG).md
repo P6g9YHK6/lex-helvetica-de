@@ -4,7 +4,7 @@ nr: "305"
 title: "Gesetz über die Strafprozessordnung"
 short: "JVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/305"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2015-09-14"
 in_force_since: "2006-09-01"
@@ -51,15 +51,15 @@ Ist eine Strafverfolgung durch Urteil erledigt worden, so darf wegen der gleiche
 
 ### § 3 Parlamentarische Immunität <a id="art-3"></a>
 
-Mitglieder des Grossen Rates können wegen Äusserungen an den Verhandlungen des Rates und seiner Kommissionen strafrechtlich nicht zur Verantwortung gezogen werden.
+Mitglieder des Kantonsrates <sup>6a</sup>   können wegen Äusserungen an den Verhandlungen des Rates und seiner Kommissionen strafrechtlich nicht zur Verantwortung gezogen werden.
 
 ### § 4 Vorverfahren gegen Mitglieder des Regierungsrates, des Obergerichtes und des Verwaltungsgerichtes <sup>7</sup> <a id="art-4"></a>
 
-<sup>1</sup> Die Strafverfolgung der Mitglieder des Regierungsrates, des Obergerichtes oder des Verwaltungsgerichtes wegen Verbrechen oder Vergehen im Amte hängt von der Zustimmung des Grossen Rates ab. <sup>7</sup>
+<sup>1</sup> Die Strafverfolgung der Mitglieder des Regierungsrates, des Obergerichtes oder des Verwaltungsgerichtes wegen Verbrechen oder Vergehen im Amte hängt von der Zustimmung des Kantonsrates ab. <sup>7</sup>
 
-<sup>2</sup> Der Grosse Rat bestellt eine Kommission, die den Angeschuldigten einvernimmt, die nötigen Erhebungen durchführt und dem Grossen Rat Bericht erstattet, worauf dieser in geheimer Abstimmung beschliesst, ob eine Strafverfolgung stattfinden soll.
+<sup>2</sup> Der Kantonsrat bestellt eine Kommission, die den Angeschuldigten einvernimmt, die nötigen Erhebungen durchführt und dem Kantonsrat Bericht erstattet, worauf dieser in geheimer Abstimmung beschliesst, ob eine Strafverfolgung stattfinden soll.
 
-<sup>3</sup> Dringende Beweiserhebungen kann die Untersuchungsbehörde schon vor dem Entscheid des Grossen Rates vornehmen.
+<sup>3</sup> Dringende Beweiserhebungen kann die Untersuchungsbehörde schon vor dem Entscheid des Kantonsrates vornehmen.
 
 ## II. Titel: Zivilansprüche im Strafverfahren <sup>8</sup>
 
@@ -3049,7 +3049,7 @@ Der Regierungsrat regelt den Vollzug der Art. 365–371 StGB über das automatis
 
 ### § 315 <sup>419</sup> Zuständigkeit, Verfahren <a id="art-315"></a>
 
-<sup>1</sup> Der Grosse Rat ist kantonale Begnadigungsbehörde.
+<sup>1</sup> Der Kantonsrat ist kantonale Begnadigungsbehörde.
 
 <sup>2</sup> Er ordnet das Begnadigungsverfahren in seiner Geschäftsordnung.
 
