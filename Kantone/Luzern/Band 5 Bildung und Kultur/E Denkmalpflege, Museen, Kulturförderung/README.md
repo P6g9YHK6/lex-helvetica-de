@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [595](595%20Gesetz%20%C3%BCber%20den%20Schutz%20der%20Kulturdenkm%C3%A4ler%20%28DSchG%29.md) | Gesetz über den Schutz der Kulturdenkmäler | DSchG | 2003-07-01 | 2008-01-01 |
+| [595](595%20Gesetz%20%C3%BCber%20den%20Schutz%20der%20Kulturdenkm%C3%A4ler%20%28DSchG%29.md) | Gesetz über den Schutz der Kulturdenkmäler | DSchG | 2003-07-01 | 2008-08-01 ([LU 2008-69](https://srl.lu.ch/api/de/change_documents/file_dictionaries/713/pdf_file)) |
 | [597](597%20Reglement%20f%C3%BCr%20das%20Museum%20Luzern%20%28Museumsreglement%29.md) | Reglement für das Museum Luzern | Museumsreglement | 2000-01-01 | 2003-07-01 |
 | [598](598%20Verordnung%20zum%20Kulturf%C3%B6rderungsgesetz%20%28Kulturf%C3%B6rderungsverordnung%29.md) | Verordnung zum Kulturförderungsgesetz | Kulturförderungsverordnung | 2003-07-01 | 2008-01-01 ([LU 2007-72](https://srl.lu.ch/api/de/change_documents/file_dictionaries/846/pdf_file)) |
