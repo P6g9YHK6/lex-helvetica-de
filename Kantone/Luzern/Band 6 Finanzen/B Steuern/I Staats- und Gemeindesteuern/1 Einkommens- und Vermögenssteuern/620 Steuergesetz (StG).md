@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -17,9 +17,7 @@ vom 22. November 1999<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 72 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG) vom 14. Dezember 1990 <sup>1</sup>   sowie § 11 der Staatsverfassung vom 29. Januar 1875 <sup>2</sup>  ,
-
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999 <sup>3</sup>  ,
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999 <sup>1</sup>  , <sup>2</sup>
 
 beschliesst:
 
@@ -41,9 +39,9 @@ c.    eine Quellensteuer von bestimmten natürlichen und juristischen Personen.
 
 <sup>1</sup> Die aufgrund der Steuersätze dieses Gesetzes berechnete Steuer entspricht der Steuer je Einheit, sofern nicht ausdrücklich eine andere Regelung getroffen wird.
 
-<sup>2</sup> Der Grosse Rat setzt jährlich im Anschluss an die Genehmigung des Voranschlags auf Antrag des Regierungsrates durch Grossratsbeschluss die zu beziehenden Staatssteuern in Einheiten oder Bruchteilen von Einheiten für Vermögen, Einkommen, Gewinn und Kapital fest.
+<sup>2</sup> Der Kantonsrat <sup>3</sup>   setzt jährlich im Anschluss an die Genehmigung des Voranschlags auf Antrag des Regierungsrates durch Kantonsratsbeschluss <sup>3a</sup>   die zu beziehenden Staatssteuern in Einheiten oder Bruchteilen von Einheiten für Vermögen, Einkommen, Gewinn und Kapital fest.
 
-<sup>3</sup> Der Beschluss des Grossen Rates, aufgrund dieses Gesetzes eine Staatssteuer von mehr als 1,60 Einheiten zu beziehen, unterliegt dem fakultativen Referendum nach § 40 der Staatsverfassung <sup>4</sup>  . <sup>5</sup>
+<sup>3</sup> Der Beschluss des Kantonsrates, aufgrund dieses Gesetzes eine Staatssteuer von mehr als 1,60 Einheiten zu beziehen, unterliegt dem fakultativen Referendum nach § 24 Unterabsatz e der Kantonsverfassung <sup>4</sup>  . <sup>4a</sup>
 
 <sup>4</sup> Liegt nach Ablauf des Rechnungsjahres kein Beschluss zu den Steuereinheiten vor, gelten die letzten gültig festgesetzten Steuereinheiten. <sup>5</sup>
 
@@ -83,9 +81,9 @@ g.    Bau- oder Montagestellen von mindestens zwölf Monaten Dauer.
 
 ## § 6 <sup>Verhältnis zu anderen Kantonen und zum Ausland</sup> <a id="art-6"></a>
 
-Der Regierungsrat ist befugt, a.    mit anderen Kantonen oder mit fremden Staaten Vereinbarungen über gegenseitige Steuerbefreiungen oder andere gegenseitige Beschränkungen der Steuerhoheit abzuschliessen,
+Der Regierungsrat ist befugt,
 
-b.   im Interesse einer gesamtschweizerischen Harmonisierung der direkten Steuern mit anderen Kantonen Vereinbarungen über alle Gegenstände abzuschliessen, die im Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 <sup>7</sup>   geregelt worden sind,
+a.    mit anderen Kantonen oder mit fremden Staaten Vereinbarungen über gegenseitige Steuerbefreiungen oder andere gegenseitige Beschränkungen der Steuerhoheit abzuschliessen, b.   im Interesse einer gesamtschweizerischen Harmonisierung der direkten Steuern mit anderen Kantonen Vereinbarungen über alle Gegenstände abzuschliessen, die im Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 <sup>7</sup>   geregelt worden sind,
 
 c.    Änderungen des Konkordats über den Ausschluss von Steuerabkommen vom 10. Dezember 1948 <sup>8</sup> zuzustimmen oder dieses Konkordat zu kündigen,
 
@@ -173,9 +171,9 @@ d. Steuerberechnung bei beschränkter Steuerpflicht
 
 <sup>1</sup> Steuerpflichtige, die im Kanton nur für einen Teil ihres Einkommens und Vermögens steuerpflichtig sind, entrichten die Steuern für die im Kanton steuerbaren Werte nach dem Steuersatz, der ihrem gesamten Einkommen und Vermögen entspricht.
 
-<sup>2</sup> Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz entrichten die Steuern für Geschäftsbetriebe, Betriebsstätten und Grundstücke im Kanton mindestens zu dem Steuersatz, der dem im Kanton erzielten Einkommen und dem im Kanton gelegenen Vermögen entspricht. e. Beginn und Ende der Steuerpflicht
+<sup>2</sup> Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz entrichten die Steuern für Geschäftsbetriebe, Betriebsstätten und Grundstücke im Kanton mindestens zu dem Steuersatz, der dem im Kanton erzielten Einkommen und dem im Kanton gelegenen Vermögen entspricht.
 
-## § 15 <a id="art-15"></a>
+e. Beginn und Ende der Steuerpflicht § 15
 
 <sup>1</sup> Die Steuerpflicht beginnt mit dem Tag, an dem die steuerpflichtige Person im Kanton Luzern steuerrechtlichen Wohnsitz oder Aufenthalt nimmt oder im Kanton steuerbare Werte erwirbt. Vorbehalten bleibt Absatz 3.
 
@@ -227,7 +225,9 @@ a.    die unter elterlicher Sorge stehenden Kinder bis zum Betrag des auf sie en
 
 b.   die in der Schweiz wohnenden Teilhaberinnen und Teilhaber an einer einfachen Gesellschaft, Kollektiv- oder Kommanditgesellschaft bis zum Betrag ihrer Gesellschaftsanteile für die Steuern der im Ausland wohnenden Teilhaberinnen und Teilhaber,
 
-c.    die Partei eines Kaufvertrags über eine im Kanton gelegene Liegenschaft bis zu drei Prozent der Kaufsumme für die von einer vermittelnden Person, die von der Partei beigezogen worden ist, aus dieser Tätigkeit geschuldeten Steuern, sofern diese Person in der Schweiz keinen steuerrechtlichen Wohnsitz hat, d.   die Personen, die Geschäftsbetriebe oder Betriebsstätten in der Schweiz auflösen oder in der Schweiz gelegene Grundstücke oder durch solche gesicherte Forderungen veräussern oder verwerten, bis zum Betrag des Reinerlöses, wenn die steuerpflichtige Person keinen steuerrechtlichen Wohnsitz in der Schweiz hat.
+c.    die Partei eines Kaufvertrags über eine im Kanton gelegene Liegenschaft bis zu drei Prozent der Kaufsumme für die von einer vermittelnden Person, die von der Partei beigezogen worden ist, aus dieser Tätigkeit geschuldeten Steuern, sofern diese Person in der Schweiz keinen steuerrechtlichen Wohnsitz hat,
+
+d.   die Personen, die Geschäftsbetriebe oder Betriebsstätten in der Schweiz auflösen oder in der Schweiz gelegene Grundstücke oder durch solche gesicherte Forderungen veräussern oder verwerten, bis zum Betrag des Reinerlöses, wenn die steuerpflichtige Person keinen steuerrechtlichen Wohnsitz in der Schweiz hat.
 
 <sup>4</sup> Die Erbinnen und Erben haften solidarisch für die Steuern der nach § 17 besteuerten Erbengemeinschaft.
 
@@ -253,7 +253,9 @@ e.    der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen f
 
 f.    der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.
 
-<sup>4</sup> Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten Steuerpflichtigen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat. g. Steuerbefreiung
+<sup>4</sup> Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten Steuerpflichtigen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.
+
+g. Steuerbefreiung
 
 ## § 22 <a id="art-22"></a>
 
@@ -311,9 +313,7 @@ c.    Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteil
 
 d.   Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung beweglicher Sachen oder nutzbarer Rechte,
 
-e.    Einkünfte aus Anteilen an Anlagefonds, soweit die Gesamterträge des Anlagefonds die Erträge aus direktem Grundbesitz übersteigen,
-
-f.    Einkünfte aus immateriellen Gütern.
+e.    Einkünfte aus Anteilen an Anlagefonds, soweit die Gesamterträge des Anlagefonds die Erträge aus direktem Grundbesitz übersteigen, f.    Einkünfte aus immateriellen Gütern.
 
 <sup>2</sup> Der Erlös aus Bezugsrechten gilt nicht als Vermögensertrag, sofern diese zum Privatvermögen der steuerpflichtigen Person gehören.
 
@@ -383,7 +383,9 @@ h.   die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen 
 
 i.    die Kapitalgewinne aus Veräusserung von Privatvermögen; vorbehalten bleiben die Bestimmungen des Grundstückgewinnsteuergesetzes,
 
-k.   die Gewinne aus Glückspielen in Spielbanken im Sinn des Bundesgesetzes über Glückspiele und Spielbanken <sup>15</sup>  . c. Ermittlung des Reineinkommens
+k.   die Gewinne aus Glückspielen in Spielbanken im Sinn des Bundesgesetzes über Glückspiele und Spielbanken <sup>15</sup>  .
+
+c. Ermittlung des Reineinkommens
 
 ## § 32 <sup>Grundsatz</sup> <a id="art-32"></a>
 
@@ -483,13 +485,11 @@ g.    die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und di
 
 –    2400 Franken für die übrigen Steuerpflichtigen;
 
-die Abzüge von 4700 Franken beziehungsweise 2400 Franken erhöhen sich um 1300 Franken beziehungsweise 600 Franken für steuerpflichtige Personen ohne Beiträge gemäss Absatz 1d und 1e sowie um 600 Franken für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind, <sup>19</sup>
-
-h.   die Krankheits- und Unfallkosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, soweit die steuerpflichtige Person die Kosten selber trägt und diese fünf Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte übersteigen, sowie die behinderungsbedingten Kosten der steuerpflichtigen Person oder der von ihr unterhaltenen Personen mit Behinderungen im Sinn des Behindertengleichstellungsgesetzes <sup>20</sup>  , soweit die steuerpflichtige Person die Kosten selber trägt; der Regierungsrat ist ermächtigt, ergänzende Vorschriften zu erlassen; das Finanzdepartement kann für die anrechenbaren Kosten Pauschalansätze festlegen, <sup>21</sup>
+die Abzüge von 4700 Franken beziehungsweise 2400 Franken erhöhen sich um 1300 Franken beziehungsweise 600 Franken für steuerpflichtige Personen ohne Beiträge gemäss Absatz 1d und 1e sowie um 600 Franken für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind, <sup>19</sup> h.   die Krankheits- und Unfallkosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, soweit die steuerpflichtige Person die Kosten selber trägt und diese fünf Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte übersteigen, sowie die behinderungsbedingten Kosten der steuerpflichtigen Person oder der von ihr unterhaltenen Personen mit Behinderungen im Sinn des Behindertengleichstellungsgesetzes <sup>20</sup>  , soweit die steuerpflichtige Person die Kosten selber trägt; der Regierungsrat ist ermächtigt, ergänzende Vorschriften zu erlassen; das Finanzdepartement kann für die anrechenbaren Kosten Pauschalansätze festlegen, <sup>21</sup>
 
 i.    die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 70 Abs. 1h), wenn diese Leistungen in der Steuerperiode 100 Franken erreichen und insgesamt 20 Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen; im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kanton, Gemeinden und deren Anstalten (§ 70 Abs. 1a–c); der Regierungsrat kann bei Vorliegen eines erheblichen öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in beträchtlichem Mass durch den Staat oder die Gemeinden unterstützt werden, <sup>22</sup>
 
-k.   die Zuwendungen und Beiträge an die im Grossen Rat vertretenen Parteien, wenn die Zuwendungen in der Steuerperiode 100 Franken erreichen und insgesamt zehn Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen, höchstens aber 5000 Franken <sup>17</sup>  .
+k.   die Zuwendungen und Beiträge an die im Kantonsrat vertretenen Parteien, wenn die Zuwendungen in der Steuerperiode 100 Franken erreichen und insgesamt zehn Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen, höchstens aber 5000 Franken <sup>17</sup>  .
 
 <sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, werden vom Erwerbseinkommen, das ein Ehegatte unabhängig vom Beruf, Geschäft oder Gewerbe des andern Ehegatten erzielt, 4500 Franken abgezogen. Ein gleicher Abzug ist zulässig bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten. Die beiden Abzüge können nicht gleichzeitig geltend gemacht werden. <sup>19</sup>
 
@@ -513,9 +513,7 @@ d. Sozialabzüge
 
 <sup>1</sup> Vom Reineinkommen werden abgezogen:
 
-a.    für jedes unmündige oder in Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige Person sorgt,
-
-–    6400 Franken, wenn das Kind das sechste Altersjahr noch  nicht vollendet hat,
+a.    für jedes unmündige oder in Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige Person sorgt, –    6400 Franken, wenn das Kind das sechste Altersjahr noch  nicht vollendet hat,
 
 –    6900 Franken, wenn das Kind das sechste Altersjahr vollendet hat,
 
@@ -543,9 +541,7 @@ a. Steuerobjekt
 
 <sup>2</sup> Nutzniessungsvermögen wird dem Nutzniesser oder der Nutzniesserin zugerechnet.
 
-<sup>3</sup> Bei Anteilen an Anlagefonds gemäss § 63 Absatz 2 ist die Wertdifferenz zwischen den Gesamtaktiven des Anlagefonds und dessen direktem Grundbesitz steuerbar.
-
-b. Bewertung
+<sup>3</sup> Bei Anteilen an Anlagefonds gemäss § 63 Absatz 2 ist die Wertdifferenz zwischen den Gesamtaktiven des Anlagefonds und dessen direktem Grundbesitz steuerbar. b. Bewertung
 
 ## § 44 <sup>Grundsatz</sup> <a id="art-44"></a>
 
@@ -579,7 +575,9 @@ b.   dem Katasterwert in den übrigen Fällen.
 
 ## § 49 <sup>24</sup> <a id="art-49"></a>
 
-c. Abzug von Schulden § 50
+c. Abzug von Schulden
+
+## § 50 <a id="art-50"></a>
 
 Schulden, für die eine steuerpflichtige Person allein haftet, werden voll abgezogen, andere Schulden nur insoweit, als sie von der steuerpflichtigen Person getragen werden müssen.
 
@@ -647,9 +645,9 @@ c.    für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind 10 000 Frank
 
 <sup>1</sup> Die Steuer je Einheit beträgt für eine Steuerperiode
 
-0,0 Prozent der ersten              Fr.     9 100.– 0,5 Prozent der nächsten         Fr.     2 000.–
+0,0 Prozent der ersten              Fr.     9 100.–
 
-1,0 Prozent der nächsten         Fr.     3 000.–
+0,5 Prozent der nächsten         Fr.     2 000.– 1,0 Prozent der nächsten         Fr.     3 000.–
 
 2,0 Prozent der nächsten         Fr.     1 000.–
 
@@ -695,9 +693,7 @@ Bei Einkommen über 564 500 Franken beträgt die Steuer je Einheit 5,9 Prozent d
 
 <sup>3</sup> Ein Restbetrag von weniger als 100 Franken fällt bei der Festsetzung des steuerbaren Einkommens ausser Betracht.
 
-<sup>4</sup> Der Tarif wird nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
-
-Absatz 5 <sup>26</sup>
+<sup>4</sup> Der Tarif wird nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt. Absatz 5 <sup>26</sup>
 
 <sup>6</sup> Für ausgeschüttete, versteuerte Gewinne aus in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und Genossenschaften, an denen die steuerpflichtige Person mit mindestens fünf Prozent am Aktien-, Grund- oder Stammkapital beteiligt ist oder an denen ihre Beteiligung an solchem Kapital einen Verkehrswert von mindestens fünf Millionen Franken ausmacht, ermässigt sich die Steuer nach den Absätzen 1–3 auf der Grundlage des Steuersatzes, der dem gesamten steuerbaren Einkommen entspricht, um die Hälfte. <sup>27</sup>
 
@@ -761,11 +757,11 @@ Wenn das Vermögen eine Million Franken übersteigt, beträgt die Steuer je Einh
 
 <sup>4</sup> Massgebend für die Berechnung ist der gewogene Durchschnitt des Landesindexes der Konsumentenpreise von Januar bis Ende Juni des der Steuerperiode vorangehenden Kalenderjahres, verglichen mit dem Index der gleichen Zeitspanne vor der letzten Anpassung.
 
-## § 62 <sup>Höchstbelastung</sup> <a id="art-62"></a>
+## § 62 <sup>31a</sup> <sup>Höchstbelastung</sup> <a id="art-62"></a>
 
-<sup>1</sup> Die Gesamtbelastung der im Kanton Luzern unbeschränkt steuerpflichtigen natürlichen Personen durch die Einkommenssteuer des Staates, der Einwohner-, Bürger- und Kirchgemeinden (Steuersatz x Gesamtsteuerfuss) darf 25 Prozent des steuerbaren Einkommens und diejenige durch die Vermögenssteuer bei einem Reinvermögen von über 200 000 Franken 7 Promille dieses Vermögens nicht übersteigen.
+<sup>1</sup> Die Gesamtbelastung der im Kanton Luzern unbeschränkt steuerpflichtigen natürlichen Personen durch die Einkommenssteuer des Staates, der Einwohner- und Kirchgemeinden (Steuersatz x Gesamtsteuerfuss) darf 25 Prozent des steuerbaren Einkommens und diejenige durch die Vermögenssteuer bei einem Reinvermögen von über 200000 Franken 7 Promille dieses Vermögens nicht übersteigen.
 
-<sup>2</sup> Übersteigt bei im Kanton Luzern unbeschränkt steuerpflichtigen natürlichen Personen der Gesamtbetrag der Einkommens- und Vermögenssteuer des Staates, der Einwohner-, Bürger- und Kirchgemeinde, berechnet auf dem gesamten steuerbaren Einkommen und Vermögen, 35 Prozent des gesamten Reineinkommens, wird die Mehrbelastung um die Hälfte und im Verhältnis des im Kanton steuerbaren zum gesamten steuerbaren Einkommen herabgesetzt. Die Gesamtbelastung durch die Staats-, Gemeinde- und Kirchensteuern darf 50 Prozent des Reineinkommens nicht übersteigen, muss aber mindestens 5 Promille des steuerbaren Vermögens betragen.
+<sup>2</sup> Übersteigt bei im Kanton Luzern unbeschränkt steuerpflichtigen natürlichen Personen der Gesamtbetrag der Einkommens- und Vermögenssteuer des Staates, der Einwohner- und Kirchgemeinde, berechnet auf dem gesamten steuerbaren Einkommen und Vermögen, 35 Prozent des gesamten Reineinkommens, wird die Mehrbelastung um die Hälfte und im Verhältnis des im Kanton steuerbaren zum gesamten steuerbaren Einkommen herabgesetzt. Die Gesamtbelastung durch die Staats-, Gemeinde- und Kirchensteuern darf 50 Prozent des Reineinkommens nicht übersteigen, muss aber mindestens 5 Promille des steuerbaren Vermögens betragen.
 
 III. Besteuerung der juristischen Personen
 
@@ -777,7 +773,9 @@ a. Begriff der juristischen Person
 
 <sup>1</sup> Als juristische Personen werden besteuert:
 
-a.    die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung) und die Genossenschaften; b.   die Vereine, die Stiftungen und die übrigen juristischen Personen.
+a.    die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung) und die Genossenschaften;
+
+b.   die Vereine, die Stiftungen und die übrigen juristischen Personen.
 
 <sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die Anlagefonds mit direktem Grundbesitz.
 
@@ -857,7 +855,7 @@ a.    der Bund und seine Anstalten nach Massgabe des Bundesrechts,
 
 b.   der Kanton und seine Anstalten unter Vorbehalt der Absätze 2 und 3,
 
-c.    die Einwohner- und Bürgergemeinden sowie die Gemeindeverbände des Kantons Luzern für ihr Einkommen und Vermögen unter Vorbehalt der Absätze 2 und 3,
+c.    die Einwohnergemeinden und die Gemeindeverbände des Kantons Luzern für ihr Einkommen und Vermögen unter Vorbehalt der Absätze 2 und 3, <sup>32a</sup>
 
 d.   die Kirchgemeinden für das Vermögen und Einkommen, soweit es kirchlichen Zwecken dient,
 
@@ -875,13 +873,13 @@ k.   die ausländischen Staaten für ihre inländischen, ausschliesslich dem unm
 
 l.    konzessionierte Verkehrsunternehmen, die von verkehrspolitischer Bedeutung sind und im Steuerjahr keinen Reingewinn erzielt oder im Steuerjahr und den zwei vorangegangenen Jahren keine Dividenden oder ähnliche Gewinnanteile ausgerichtet haben,
 
-m.  die im Grossen Rat vertretenen politischen Parteien.
+m.  die im Kantonsrat vertretenen politischen Parteien.
 
-<sup>2</sup> Der Kanton Luzern, die Einwohner- und Bürgergemeinden sowie die Gemeindeverbände entrichten die Gewinnsteuer vom Reingewinn ihrer gewerblichen und industriellen Betriebe nach den für die Kapitalgesellschaften und Genossenschaften geltenden Grundsätzen.
+<sup>2</sup> Der Kanton Luzern, die Einwohnergemeinden und die Gemeindeverbände entrichten die Gewinnsteuer vom Reingewinn ihrer gewerblichen und industriellen Betriebe nach den für die Kapitalgesellschaften und Genossenschaften geltenden Grundsätzen. <sup>32a</sup>
 
-<sup>3</sup> Der Kanton Luzern, die Einwohner- und Bürgergemeinden sowie die Gemeindeverbände entrichten eine Kapitalsteuer vom Reinvermögen ihrer gewerblichen und industriellen Betriebe nach den für die Kapitalgesellschaften und Genossenschaften geltenden Grundsätzen.
+<sup>3</sup> Der Kanton Luzern, die Einwohnergemeinden und die Gemeindeverbände entrichten eine Kapitalsteuer vom Reinvermögen ihrer gewerblichen und industriellen Betriebe nach den für die Kapitalgesellschaften und Genossenschaften geltenden Grundsätzen. <sup>32a</sup>
 
-<sup>2.</sup> Gewinnsteuer
+2\. Gewinnsteuer
 
 a. Steuerobjekt
 
@@ -899,9 +897,9 @@ a.    dem Saldo der Erfolgsrechnung unter Berücksichtigung des Saldovortrages d
 
 b.   allen vor Berechnung des Saldos der Erfolgsrechnung ausgeschiedenen Teilen des Geschäftsergebnisses, die nicht zur Deckung von geschäftsmässig begründetem Aufwand verwendet werden, wie insbesondere
 
-–    Kosten für die Anschaffung, Herstellung oder Wertvermehrung von Gegenständen des Anlagevermögens; –    geschäftsmässig nicht begründete Abschreibungen, Wertberichtigungen und Rückstellungen;
+–    Kosten für die Anschaffung, Herstellung oder Wertvermehrung von Gegenständen des Anlagevermögens;
 
-–    Einlagen in die Reserven;
+–    geschäftsmässig nicht begründete Abschreibungen, Wertberichtigungen und Rückstellungen; –    Einlagen in die Reserven;
 
 –    Einzahlungen auf das Eigenkapital aus Mitteln der juristischen Person, soweit sie nicht aus als Gewinn versteuerten Reserven erfolgen;
 
@@ -931,9 +929,9 @@ c.    die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu 
 
 Kein steuerbarer Gewinn entsteht durch
 
-a.    Kapitaleinlagen von Mitgliedern von Kapitalgesellschaften und Genossenschaften, einschliesslich Aufgelder und Leistungen à fonds perdu, b.   Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte innerhalb der Schweiz, soweit keine Veräusserungen oder buchmässige Aufwertungen vorgenommen werden,
+a.    Kapitaleinlagen von Mitgliedern von Kapitalgesellschaften und Genossenschaften, einschliesslich Aufgelder und Leistungen à fonds perdu,
 
-c.    Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
+b.   Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte innerhalb der Schweiz, soweit keine Veräusserungen oder buchmässige Aufwertungen vorgenommen werden, c.    Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
 
 ## § 75 <sup>35</sup> <sup>Umstrukturierungen</sup> <a id="art-75"></a>
 
@@ -1129,7 +1127,9 @@ Holding-, Domizil- und Verwaltungsgesellschaften entrichten eine feste Steuer vo
 
 <sup>2</sup> Von der Minimalsteuer gemäss Absatz 1 sind ausgenommen:
 
-a.    Grundstücke von Kapitalgesellschaften und Genossenschaften, welche die Voraussetzungen für die Bundeshilfe gemäss den Artikeln 51 und 52 des Wohnbau- und Eigentumsförderungsgesetzes erfüllen, b.   Grundstücke von Kapitalgesellschaften und Genossenschaften, auf denen sich zur Hauptsache der Betrieb eines nach kaufmännischer Art geführten Unternehmens der Eigentümerin oder einer diese beherrschenden natürlichen oder juristischen Person abwickelt, sofern letztere mindestens einen Viertel des Steuerwertes des Grundstücks selber als Kapital eingelegt hat. Die blosse Verwaltung und Nutzung des Grundstücks als Kapitalanlage oder der Handel damit gelten nicht als Betrieb.
+a.    Grundstücke von Kapitalgesellschaften und Genossenschaften, welche die Voraussetzungen für die Bundeshilfe gemäss den Artikeln 51 und 52 des Wohnbau- und Eigentumsförderungsgesetzes erfüllen,
+
+b.   Grundstücke von Kapitalgesellschaften und Genossenschaften, auf denen sich zur Hauptsache der Betrieb eines nach kaufmännischer Art geführten Unternehmens der Eigentümerin oder einer diese beherrschenden natürlichen oder juristischen Person abwickelt, sofern letztere mindestens einen Viertel des Steuerwertes des Grundstücks selber als Kapital eingelegt hat. Die blosse Verwaltung und Nutzung des Grundstücks als Kapitalanlage oder der Handel damit gelten nicht als Betrieb.
 
 <sup>5.</sup> Zeitliche Bemessung
 
@@ -2359,7 +2359,7 @@ II. Ordentliche Gemeindesteuern
 
 ## § 236 <sup>Grundsatz</sup> <a id="art-236"></a>
 
-<sup>1</sup> Die Einwohnergemeinden, die Bürgergemeinden und die staatlich anerkannten Kirchgemeinden erheben zur Deckung ihrer Ausgaben die in § 1 genannten Steuern.
+<sup>1</sup> Die Einwohnergemeinden und die staatlich anerkannten Kirchgemeinden erheben zur Deckung ihrer Ausgaben die in § 1 genannten Steuern. <sup>59a</sup>
 
 <sup>2</sup> Die Stimmberechtigten der Gemeinden setzen jährlich im Anschluss an die Genehmigung des Voranschlags die zu beziehenden Gemeindesteuern in gleichen Einheiten oder Bruchteilen von Einheiten für Vermögen und Einkommen, Gewinn und Kapital fest.
 
@@ -2417,7 +2417,7 @@ a.    die Grundstücke des Bundes, soweit das Bundesrecht die Besteuerung aussch
 
 b.   die Grundstücke des Kantons und seiner Anstalten, soweit sie zu dem gemäss § 70 Absatz 1b steuerbefreiten Vermögen gehören,
 
-c.    die Grundstücke der Einwohner-, der Bürger- und der Kirchgemeinden sowie der Gemeindeverbände, soweit sie zu deren gemäss § 70 Absatz 1c und d steuerbefreiten Vermögen gehören,
+c.    die Grundstücke der Einwohner- und der Kirchgemeinden sowie der Gemeindeverbände, soweit sie zu deren gemäss § 70 Absatz 1c und d steuerbefreiten Vermögen gehören, <sup>60a</sup>
 
 d.   die Grundstücke der gemäss § 70 Absatz 1h und i von der Steuerpflicht befreiten juristischen Personen, soweit sie ausschliesslich den steuerbefreiten Zwecken gewidmet sind.
 
@@ -2585,13 +2585,17 @@ Der Präsident: Ruedi Lustenberger
 
 Der Staatsschreiber: Viktor Baumeler * K 1999 3078 und G 2000 1
 
-1 SR 642.14
+1 GR 1999 405
 
-2 SRL Nr. 1
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
-3 GR 1999 405
+3 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 40 und 70 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
+3a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
 
 4 SRL Nr. 1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 285).
 
 5 Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde Absatz 3 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
 
@@ -2629,9 +2633,7 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 3078 und G 2000 1
 
 22 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2006 (G 2007 9).
 
-23 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
-
-24 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+23 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9). 24 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
 25 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
 
@@ -2647,7 +2649,11 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 3078 und G 2000 1
 
 31 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
 
+31a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+
 32 Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde Absatz 1d eingefügt und Absatz 2 neu gefasst.
+
+32a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
 33 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2006 (G 2007 9).
 
@@ -2677,9 +2683,7 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 3078 und G 2000 1
 
 46 SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-47 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
-
-48 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+47 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9). 48 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 
 49 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
@@ -2687,7 +2691,9 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 3078 und G 2000 1
 
 51 SR 281.1
 
-52 SR 281.1 53 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+52 SR 281.1
+
+53 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
 54 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
@@ -2701,7 +2707,11 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 3078 und G 2000 1
 
 59 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
+59a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+
 60 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+
+60a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
 61 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
@@ -2725,9 +2735,7 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 3078 und G 2000 1
 
 71 SRL Nr. 610
 
-72 SRL Nr. 650
-
-73 SRL Nr. 740
+72 SRL Nr. 650 73 SRL Nr. 740
 
 74 SRL Nr. 773
 
@@ -2737,7 +2745,9 @@ Der Staatsschreiber: Viktor Baumeler * K 1999 3078 und G 2000 1
 
 77 SRL Nr. 626
 
-78 Der Zwischentitel «2. Wechsel der zeitlichen Bemessung» und die §§ 251 und 252 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 79 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+78 Der Zwischentitel «2. Wechsel der zeitlichen Bemessung» und die §§ 251 und 252 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+
+79 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
 80 Der Zwischentitel «5. Vereine» und § 257 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
 
@@ -7305,3 +7315,6 @@ Strafprozessordnung, Änderung
 | 5. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 7, 125, 160 | geändert |
 |---|---|---|---|---|---|---|
 | 6. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | §§ 232, 244 | geändert |
+| 7. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+| 8. | Änderung | 28. 4. 08 | K 2008 1174 | G 2008 285 | § 2 | geändert |
+| 9. | Änderung | 28. 4. 08 | K 2008 1187 | G 2008 294 | §§ 62, 70, 236, 243 | geändert |
