@@ -4,137 +4,94 @@ nr: "72"
 title: "Besoldungsordnung für die Magistratspersonen und den Staatsschreiber oder die Staatsschreiberin"
 short: "BOM"
 link: "https://srl.lu.ch/app/de/texts_of_law/72"
-version_date: "2003-01-01"
+version_date: "2008-08-01"
 type: "Anderes"
 adopted: "1989-09-11"
 in_force_since: "2003-01-01"
 source_format: "pdf"
 ---
 
-# Besoldungsordnung für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber
+# Nr. 72 Besoldungsordnung für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber 
 
-## vom 11. September 1989*
+## vom 11. September 1989* (Stand 1. August 2008)
 
-## Der Grosse Rat des Kantons Luzern,
+Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf § 13 Absatz 1 des Behördengesetzes vom 17. November 1970 1 ,
+gestützt auf § 13 Absatz 1 des Behördengesetzes vom 17. November 1970[^vom_11_september_1989_stand_1_august_200-1] nach Einsicht in die Botschaft des Regierungsrates vom 6. Juni 1989 [^vom_11_september_1989_stand_1_august_200-2]
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 6. Juni 1989 2 ,
+beschliesst:
 
-## beschliesst:
+[^vom_11_september_1989_stand_1_august_200-1]: SRL Nr. 50
+[^vom_11_september_1989_stand_1_august_200-2]: GR 1989 738
 
-### § 1 <a id="art-1"></a>
+### , ,
 
-Mitglieder des Regierungsrates
+#### § 1 <a id="art-1"></a>
 
-## 1 Jedes Mitglied des Regierungsrates bezieht eine jährliche Besoldung von 112 bis 120 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal 3 . 4 
+2
 
-## 2 Der Schultheiss erhält eine Zulage von 8 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+#### § 2[^art_2-1] <a id="art-2"></a>
 
-## § 2 5 <a id="art-2"></a>
+[^art_2-1]: Aufgehoben durch Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
 
-§ 3 6         Staatsschreiber
+### Staatsschreiber
 
-## Der Staatsschreiber bezieht eine jährliche Besoldung von 101 bis 109 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+#### § 3 [^art_3-1] <a id="art-3"></a>
 
-### § 4 <a id="art-4"></a>
+Der Staatsschreiber bezieht eine jährliche Besoldung von 101 bis 109 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
 
-Mitglieder des Obergerichts
+[^art_3-1]: Fassung gemäss Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
 
-## 1 Jedes Mitglied des Obergerichts bezieht eine jährliche Besoldung von 99 bis 107 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. 7 
+### Mitglieder des Obergerichts
 
-## 2 Der Präsident des Obergerichts erhält eine Zulage von 7 Prozent, der Vizepräsident eine Zulage von 3 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+#### § 4 <a id="art-4"></a>
 
-### § 5 <a id="art-5"></a>
+<sup>1</sup> Jedes Mitglied des Obergerichts bezieht eine jährliche Besoldung von 99 bis 107 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.[^art_4-1]
 
-Mitglieder des Verwaltungsgerichts 8
+<sup>2</sup> Der Präsident des Obergerichts erhält eine Zulage von 7 Prozent, der Vizepräsident eine Zulage von 3 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
 
-## 1 Jedes Mitglied des Verwaltungsgerichts bezieht eine jährliche Besoldung von 99 bis 107 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. Vorbehalten bleiben die besonderen Bestimmungen für die Fachrichter des Verwaltungsgerichts. 9 
+[^art_4-1]: Fassung gemäss Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
 
-## 2 Der Präsident des Verwaltungsgerichts erhält eine Zulage von 7 Prozent, der Vizepräsident eine Zulage von 3 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+### Mitglieder des Verwaltungsgerichts[^mitglieder_des_verwaltungsgerichts-1]
 
-§ 5a 10       Anteilmässiger Besoldungsanspruch
+[^mitglieder_des_verwaltungsgerichts-1]: Fassung gemäss Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 191).
 
-## Bei Teilzeitarbeit besteht ein anteilmässiger Besoldungsanspruch entsprechend dem Beschäftigungsgrad.
+### 10
 
-§ 5b 11     Besoldungsentwicklung
+#### § 5 <a id="art-5"></a>
 
-## 1 Im ersten Amtsjahr richtet sich die Besoldung nach dem niedrigsten Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+<sup>1</sup> Jedes Mitglied des Verwaltungsgerichts bezieht eine jährliche Besoldung von 99 bis 107 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal. Vorbehalten bleiben die besonderen Bestimmungen für die Fachrichter des Verwaltungsgerichts.
 
-## 2 Danach erfolgt jährlich auf Beginn des Kalenderjahres eine Erhöhung der Besoldung um einen Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal bis zum Erreichen des maximalen Prozentsatzes nach acht Amtsjahren.
+<sup>2</sup> Der Präsident des Verwaltungsgerichts erhält eine Zulage von 7 Prozent, der Vizepräsident eine Zulage von 3 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
 
-### § 6 <a id="art-6"></a>
+### Anteilmässiger Besoldungsanspruch
 
-Sozialzulagen und Dienstaltersgeschenk
+#### § 5a[^art_5a-1] <a id="art-5a"></a>
 
-## Für die Sozialzulagen und das Dienstaltersgeschenk gelten die Bestimmungen für das Staatspersonal.
+Bei Teilzeitarbeit besteht ein anteilmässiger Besoldungsanspruch entsprechend dem Beschäftigungsgrad.
 
-### § 7 <a id="art-7"></a>
+[^art_5a-1]: Eingefügt durch Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 191).
 
-Aufhebung eines Erlasses
+### 3
 
-## Die Besoldungsordnung für die obersten Verwaltungs- und Gerichtsbehörden vom 1. Juli 1974 12 wird aufgehoben.
+#### § 5b[^art_5b-1] <a id="art-5b"></a>
 
-### § 8 <a id="art-8"></a>
+<sup>2</sup> Danach erfolgt jährlich auf Beginn des Kalenderjahres eine Erhöhung der Besoldung um einen Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal bis zum Erreichen des maximalen Prozentsatzes nach acht Amtsjahren.
 
-Inkrafttreten
+[^art_5b-1]: Eingefügt durch Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
 
-## Dieser Grossratsbeschluss tritt am 1. Januar 1990 in Kraft. Er ist zu veröffentlichen.
+### Sozialzulagen und Dienstaltersgeschenk
 
-## Luzern, 11. September 1989
+#### § 6 <a id="art-6"></a>
 
-## Im Namen des Grossen Rates
+Für die Sozialzulagen und das Dienstaltersgeschenk gelten die Bestimmungen für das Staatspersonal.
 
-## Der Präsident: Martin Senn
+### Aufhebung eines Erlasses wird aufgehoben.
 
-## Der Staatsschreiber: Viktor Baumeler
+#### § 7 <a id="art-7"></a>
 
-Übergangsbestimmung der Änderung vom 24. Juni 2002 (G 2002 336)
+Die Besoldungsordnung für die obersten Verwaltungs- und Gerichtsbehörden vom 1. Juli 1974[^art_7-1]
 
-## 1 Alle im Amt stehenden Verwaltungs- und Gerichtsbehörden gemäss diesem Beschluss werden beim Inkrafttreten gemäss dem minimalen Prozentwert besoldet.
+[^art_7-1]: G XVIII 468 (SRL Nr. 72)
 
-## 2 Den beim Inkrafttreten im Amt stehenden Behördenmitgliedern wird ihre bisherige Besoldung garantiert.
-
-\* K 1989 1734 und G 1989 318. Fassung des Titels gemäss Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
-
-1 SRL Nr. 50
-
-2 GR 1989 738
-
-3 SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-
-4 Fassung gemäss Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
-
-5 Aufgehoben durch Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
-
-6 Fassung gemäss Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
-
-7 Fassung gemäss Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
-
-8 Fassung gemäss Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 191).
-
-9 Fassung gemäss Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
-
-10 Eingefügt durch Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 191).
-
-11 Eingefügt durch Änderung vom 24. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 336).
-
-12 G XVIII 468 (SRL Nr. 72) Tabelle der Änderungen der Besoldungsordnung für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber vom 11. September 1989 (G 1989 318)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 25. 6. 96 | K 1996 1798 | G 1996 191 | § 5 | geändert |
-
-### § 5a <a id="art-5a"></a>
-
-eingefügt
-
-| 2. | Änderung | 24. 6. 02 | K 2002 1637 | G 2002 336 | § 2 | aufgehoben |
-|---|---|---|---|---|---|---|
-| Erlasstitel; §§ 1, 3–5 | geändert |
-
-### § 5b <a id="art-5b"></a>
-
-eingefügt
+#### § 8 <a id="art-8"></a>
