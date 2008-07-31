@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [120](120%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28BWIS%29.md) | Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) | BWIS | 1998-07-01 | 2008-01-01 ([AS 2007 6637](https://fedlex.data.admin.ch/eli/oc/2007/860)) |
+| [120](120%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28BWIS%29.md) | Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) | BWIS | 1998-07-01 | 2008-08-01 ([AS 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
 | [120.1](120.1%20Verordnung%20betreffend%20die%20Ausdehnung%20der%20Auskunftspflichten%20und%20des%20Melderechts%20von%20Beh%C3%B6rden%E2%80%A6.md) | Verordnung vom 7. November 2001 betreffend die Ausdehnung der Auskunftspflichten und des Melderechts von Behörden, Amtsstellen und Organisationen zur Gewährleistung der inneren und äusseren Sicherheit |  | 2001-11-08 | 2006-01-01 ([AS 2005 5423](https://fedlex.data.admin.ch/eli/oc/2005/738)) |
 | [120.2](120.2%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28VWIS%29.md) | Verordnung vom 27. Juni 2001 über Massnahmen zur Wahrung der inneren Sicherheit (VWIS) | VWIS | 2001-08-01 | 2007-01-01 ([AS 2006 3711](https://fedlex.data.admin.ch/eli/oc/2006/564)) |
 | [120.3](120.3%20Verordnung%20%C3%BCber%20das%20Staatsschutz-Informations-System%20%28ISIS-Verordnung%29.md) | Verordnung vom 30. November 2001 über das Staatsschutz-Informations-System (ISIS-Verordnung) |  | 2002-01-01 | 2006-04-01 ([AS 2006 921](https://fedlex.data.admin.ch/eli/oc/2006/162)) |

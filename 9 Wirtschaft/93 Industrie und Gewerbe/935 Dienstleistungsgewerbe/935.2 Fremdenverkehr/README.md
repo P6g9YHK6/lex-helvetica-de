@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [935.21](935.21%20Bundesgesetz%20%C3%BCber%20Schweiz%20Tourismus.md) | Bundesgesetz vom 21. Dezember 1955 über Schweiz Tourismus |  | 1961-01-01 | 2008-08-01 ([AS 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
 | [935.211](935.211%20Verordnung%20%C3%BCber%20Schweiz%20Tourismus%20%281963%29.md) | Verordnung vom 22. November 1963 über Schweiz Tourismus |  | 1963-12-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [935.22](935.22%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Innovation%20und%20Zusammenarbeit%20im%20Tourismus%20%281997%29.md) | Bundesgesetz vom 10. Oktober 1997 über die Förderung von Innovation und Zusammenarbeit im Tourismus |  | 1998-02-01 | 2008-02-01 ([AS 2008 337](https://fedlex.data.admin.ch/eli/oc/2008/88)) |
 | [935.221](935.221%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Innovation%20und%20Zusammenarbeit%20im%20Tourismus%20%282003%29.md) | Verordnung vom 15. Oktober 2003 über die Förderung von Innovation und Zusammenarbeit im Tourismus |  | 2003-11-01 | 2003-11-01 ([AS 2003 3749](https://fedlex.data.admin.ch/eli/oc/2003/535)) |
