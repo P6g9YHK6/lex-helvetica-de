@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [615](615%20Finanzkontrollgesetz.md) | Finanzkontrollgesetz |  | 2004-06-01 | 2004-06-01 |
+| [615](615%20Finanzkontrollgesetz.md) | Finanzkontrollgesetz |  | 2004-06-01 | 2008-08-01 |
