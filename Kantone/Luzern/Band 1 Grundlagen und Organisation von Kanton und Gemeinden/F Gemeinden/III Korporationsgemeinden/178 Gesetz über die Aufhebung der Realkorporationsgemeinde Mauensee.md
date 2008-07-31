@@ -3,51 +3,35 @@ canton: "LU"
 nr: "178"
 title: "Gesetz über die Aufhebung der Realkorporationsgemeinde Mauensee"
 link: "https://srl.lu.ch/app/de/texts_of_law/178"
-version_date: "1977-02-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1976-11-30"
 in_force_since: "1977-02-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
 # Gesetz über die Aufhebung der Realkorporationsgemeinde Mauensee
 
-\*
-
-## vom 30. November 1976
+vom 30.11.1976 (Stand 01.08.2008)
 
 Der Grosse Rat des Kantons Luzern,
 
-## der Staatsverfassung ,
-
-1 gestützt auf § 94  <sup>bis</sup>
-
-nach Einsicht in die Botschaft des Regierungsrates vom 21. Juni 1976 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 21. Juni 1976[^preamble-1],
 
 beschliesst:
 
+[^preamble-1]: GR 1976 402
+
 ## § 1 <a id="art-1"></a>
 
-Die Realkorporationsgemeinde Mauensee wird aufgehoben.
+<sup>1</sup> Die Realkorporationsgemeinde Mauensee wird aufgehoben.
 
 ## § 2 <a id="art-2"></a>
 
-Dieses Gesetz tritt am 1. Februar 1977 in Kraft. Es unterliegt dem fakultativen
+<sup>1</sup> Dieses Gesetz tritt am 1. Februar 1977 in Kraft. Es unterliegt dem fakultativen
 
-3 Referendum.
+Referendum[^art_2-1].
 
-Luzern, 30. November 1976
+[^art_2-1]: Dieses Gesetz wurde am 4. Dezember 1976 im Kantonsblatt veröffentlicht (K 1976 1355). Die Referendumsfrist lief am 2. Februar 1977 unbenützt ab (K 1977 176).
 
-Im Namen des Grossen Rates
-
-Der Präsident: Hans Hägi
-
-Die Sekretäre: Heinz Brönnimann, Kurt Stalder * G 1977 11
-
-1 SRL Nr. 1
-
-2 GR 1976 402
-
-3 Dieses Gesetz wurde am 4. Dezember 1976 im Kantonsblatt veröffentlicht (K 1976 1355). Die Referendumsfrist lief am 2. Februar 1977 unbenützt ab (K 1977 176).
-
-### 2
+G 1977 11
