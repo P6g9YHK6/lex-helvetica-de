@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [461.113](461.113%20Verordnung%20%C3%BCber%20%C2%ABJugend%20und%20Sport%C2%BB%20%28J%2BS%29%20und%20den%20freiwilligen%20Schulsport.md) | Verordnung über «Jugend und Sport» (J+S) und den freiwilligen Schulsport |  | 2005-09-01 | 2005-09-01 |
+| [461.113](461.113%20Verordnung%20%C3%BCber%20%C2%ABJugend%20und%20Sport%C2%BB%20%28J%2BS%29%20und%20den%20freiwilligen%20Schulsport.md) | Verordnung über «Jugend und Sport» (J+S) und den freiwilligen Schulsport |  | 2005-09-01 | 2008-08-01 |
 | [461.120](461.120%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20im%20freiwilligen%20Schulsport.md) | Dekret über die Entschädigung im freiwilligen Schulsport |  | 2005-01-01 | 2005-01-01 |
