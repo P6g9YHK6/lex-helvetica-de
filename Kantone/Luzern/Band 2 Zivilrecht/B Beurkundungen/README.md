@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [255](255%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beurkundungen%20%28Beurkundungsgesetz%2C%20BeurkG%29.md) | Gesetz über die öffentlichen Beurkundungen | Beurkundungsgesetz, BeurkG | 2005-01-01 | 2008-01-01 |
+| [255](255%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beurkundungen%20%28Beurkundungsgesetz%2C%20BeurkG%29.md) | Gesetz über die öffentlichen Beurkundungen | Beurkundungsgesetz, BeurkG | 2005-01-01 | 2008-08-01 ([LU 2008-58](https://srl.lu.ch/api/de/change_documents/file_dictionaries/702/pdf_file)) |
 | [256](256%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beurkundungen%20%28Beurkundungsverordnung%2C%20BeurkV%29.md) | Verordnung über die öffentlichen Beurkundungen | Beurkundungsverordnung, BeurkV | 2006-01-01 | 2007-01-01 ([LU 2006-53](https://srl.lu.ch/api/de/change_documents/file_dictionaries/938/pdf_file)) |
 | [257](257%20Verordnung%20%C3%BCber%20die%20Pr%C3%BCfung%20der%20Notare.md) | Verordnung über die Prüfung der Notare |  | 2005-07-01 | 2005-07-01 |
 | [258](258%20Verordnung%20%C3%BCber%20die%20Beurkundungsgeb%C3%BChren%20%28BeurkGebV%29.md) | Verordnung über die Beurkundungsgebühren | BeurkGebV | 2005-07-01 | 2007-01-01 ([LU 2006-54](https://srl.lu.ch/api/de/change_documents/file_dictionaries/939/pdf_file)) |
