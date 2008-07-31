@@ -4,85 +4,97 @@ nr: "263"
 title: "Gesetz über die Schlichtungsbehörde für Miete und Pacht"
 short: "GSMP"
 link: "https://www.lexfind.ch/fe/de/tol/32253"
-version_date: "2003-10-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 in_force_since: "2003-10-01"
 source_format: "pdf"
 ---
 
-# Gesetz über die Schlichtungsbehörde für Miete und Pacht
+# SRL- 263 Nummer
+
+## Gesetz über die Schlichtungsbehörde für Miete und Pacht Titel
+
+## Abkürzung GSMP
+
+## Datum 27. Juni 1994
+
+## Inkrafttreten 1. Januar 1995
+
+## Fundstelle K 1994 2111 und G 1994 339
+
+## Tabelle (20KB) Änderungen
+
+## Rechtstext HTML PDF (139KB)
+
+Tabelle der Änderungen des Gesetzes über die Schlichtungsbehörde für Miete und Pacht vom 27. Juni 1994 (G 1994 339)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der | |
+|---|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Änderung | 1. 2. 99 | K 1999 270 | G 1999 81 | §§ 5, 9, 11, 33 | geändert |
+| 2.  G über die Zivilprozessordnung, Änderung | 19. 11. 01 | K 2001 2963 | G 2002 25 | § 33 | geändert |
+| 3.  Änderung | 16. 6. 03 | K 2003 1632 | G 2003 271 | §§ 16, 22 | geändert |
+| §§ 16a, 23a | eingefügt |
+| 4. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+
+## SRL Nr. 263
+
+## Gesetz über die Schlichtungsbehörde für Miete und Pacht 
 
 ## vom 27. Juni 1994*
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf § 86 der Staatsverfassung des Kantons Luzern vom 29. Januar 1875 1   und die Artikel 274 ff. des schweizerischen
-
-## Obligationenrechts 2 ,
-
-nach Einsicht in die Botschaft des Regierungsrates vom 8. Mai 1992 3  ,
+nach Einsicht in die Botschaft des Regierungsrates vom 8. Mai 1992[^vom_27_juni_1994-1],[^vom_27_juni_1994-2]
 
 beschliesst:
+
+[^vom_27_juni_1994-1]: GR 1992 752
+[^vom_27_juni_1994-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines
 
 ### § 1 Inhalt <a id="art-1"></a>
 
-Das Gesetz regelt die Zuständigkeit der Schlichtungsbehörde bei Streitigkeiten aus Miete und nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen sowie das zugehörige Verfahren, insbesondere
-
-a.    die Organisation der Schlichtungsbehörde,
-
-b.   die Beratung durch die Schlichtungsbehörde,
-
-c.    das Einigungsverfahren vor der Schlichtungsbehörde,
-
-d.   das Verfahren vor der Schlichtungsbehörde als Entscheidsinstanz,
-
-e.    das Verfahren vor der Schlichtungsbehörde als Schiedsgericht.
+Das Gesetz regelt die Zuständigkeit der Schlichtungsbehörde bei Streitigkeiten aus Miete und nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen sowie das zugehörige Verfahren, insbesondere a. die Organisation der Schlichtungsbehörde, b. die Beratung durch die Schlichtungsbehörde, c. das Einigungsverfahren vor der Schlichtungsbehörde, d. das Verfahren vor der Schlichtungsbehörde als Entscheidsinstanz, e. das Verfahren vor der Schlichtungsbehörde als Schiedsgericht.
 
 ### § 2 Sinngemässe Anwendung von Bestimmungen der Zivilprozessordnung <a id="art-2"></a>
 
-Soweit das Gesetz nichts anderes bestimmt, sind die folgenden Bestimmungen des Gesetzes über die Zivilprozessordnung (ZPO) vom 27. Juni
+Soweit das Gesetz nichts anderes bestimmt, sind die folgenden Bestimmungen des Gesetzes über die Zivilprozessordnung (ZPO) vom 27. Juni 1994[^art_2-1] auf die Verfahren vor der Schlichtungsbehörde sinngemäss anzuwenden: 2
 
-### 1994 4 auf die Verfahren vor der Schlichtungsbehörde sinngemäss anzuwenden:
+a. die §§ 38–43 über den Ausstand, b. die §§ 44–56 über die Parteien, c. die §§ 74–78 über Zustellungen und Vorladungen, d. die §§ 79–83 über die Fristen, e. die §§ 90 und 91 Absatz 1 über die Wiederherstellung.
 
-a.    die §§ 38–43 über den Ausstand,
-
-b.   die §§ 44–56 über die Parteien,
-
-c.    die §§ 74–78 über Zustellungen und Vorladungen,
-
-d.   die §§ 79–83 über die Fristen,
-
-e.    die §§ 90 und 91 Absatz 1 über die Wiederherstellung.
+[^art_2-1]: SRL Nr. 260a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## II. Organisation der Schlichtungsbehörde
 
 ### § 3 Sitz und Aufgaben <a id="art-3"></a>
 
-### 1 Im Kanton Luzern besteht eine Schlichtungsbehörde mit Sitz in Luzern.
+<sup>1</sup> Im Kanton Luzern besteht eine Schlichtungsbehörde mit Sitz in Luzern.
 
-### 2 Sie erfüllt alle Aufgaben, die ihr das schweizerische Obligationenrecht (OR) im Zusammenhang mit der Ordnung der Miete und der nichtlandwirtschaftlichen Pacht von Wohn- und Geschäftsräumen überträgt.
+<sup>2</sup> Sie erfüllt alle Aufgaben, die ihr das schweizerische Obligationenrecht (OR)[^art_3-1] im Zusammenhang mit der Ordnung der Miete und der nichtlandwirtschaftlichen Pacht von Wohn- und Geschäftsräumen überträgt.
 
-### 3 Sie ist Hinterlegungsstelle gemäss Artikel 259g Absatz 1 OR und genehmigt die Formulare zur Mitteilung von Kündigungen und Mietzinserhöhungen (Art. 266l Abs. 2 und 269d Abs. 1 OR).
+<sup>3</sup> Sie ist Hinterlegungsstelle gemäss Artikel 259g Absatz 1 OR und genehmigt die Formulare zur Mitteilung von Kündigungen und Mietzinserhöhungen (Art. 266l Abs. 2 und 269d Abs. 1 OR).
 
-#### § 4 Zusammensetzung <a id="art-4"></a>
+[^art_3-1]: SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### 1 Soweit das Gesetz nichts anderes bestimmt, amtet die Schlichtungsbehörde in Dreierbesetzung, bestehend aus dem Präsidenten oder einem Vizepräsidenten und je einem Mitglied als Interessenvertreter der Vermieter und der Mieter.
+### § 4 Zusammensetzung <a id="art-4"></a>
 
-### 2 Der Präsident und bei seiner Verhinderung ein Vizepräsident bezeichnet im Einzelfall die Mitglieder der Schlichtungsbehörde.
+<sup>1</sup> Soweit das Gesetz nichts anderes bestimmt, amtet die Schlichtungsbehörde in Dreierbesetzung, bestehend aus dem Präsidenten oder einem Vizepräsidenten und je einem Mitglied als Interessenvertreter der Vermieter und der Mieter.
 
-#### § 5 5 <a id="art-5"></a>
+<sup>2</sup> Der Präsident und bei seiner Verhinderung ein Vizepräsident bezeichnet im Einzelfall die Mitglieder der Schlichtungsbehörde.
 
-Wahl
+### § 5[^art_5-1] Wahl <a id="art-5"></a>
 
 Der Regierungsrat wählt den Präsidenten, einen oder mehrere Vizepräsidenten sowie auf Vorschlag von Verbänden und andern Organisationen, die hauptsächlich die Interessen der Vermieter oder der Mieter wahrnehmen, je sechs bis zehn Mitglieder der Schlichtungsbehörde.
 
-#### § 6 Verfahrensleitung <a id="art-6"></a>
+[^art_5-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 81).
 
-Der Präsident oder ein Vizepräsident leitet das Verfahren. Er kann einzelne Aufgaben delegieren.
+### § 6 Verfahrensleitung <a id="art-6"></a>
 
-#### § 7 Geschäftsordnung <a id="art-7"></a>
+Der Präsident oder ein Vizepräsident leitet das Verfahren. Er kann einzelne Aufgaben delegieren. 3
+
+### § 7 Geschäftsordnung <a id="art-7"></a>
 
 Der Regierungsrat erlässt eine Geschäftsordnung für die Schlichtungsbehörde.
 
@@ -92,37 +104,41 @@ Der Regierungsrat erlässt eine Geschäftsordnung für die Schlichtungsbehörde.
 
 #### § 8 <a id="art-8"></a>
 
-### 1 Der Präsident, die Vizepräsidenten oder die Mitarbeiter der Schlichtungsbehörde beraten die Parteien in Miet- und Pachtfragen.
+<sup>1</sup> Der Präsident, die Vizepräsidenten oder die Mitarbeiter der Schlichtungsbehörde beraten die Parteien in Miet- und Pachtfragen.
 
-### 2 Die Beratung kann auch an den andern Amtshauptorten durchgeführt werden. Orte und Zeiten der Beratung werden öffentlich bekanntgemacht.
+<sup>2</sup> Die Beratung kann auch an den andern Amtshauptorten durchgeführt werden. Orte und Zeiten der Beratung werden öffentlich bekanntgemacht.
 
 ### 2. Einigungsverfahren
 
 #### § 9 Einigungsversuch <a id="art-9"></a>
 
-### 1 Wird eine Kündigung angefochten, die Erstreckung von Miet- oder Pachtverhältnissen beantragt oder die Herausgabe hinterlegter Mietzinse verlangt, führt die Schlichtungsbehörde den Einigungsversuch durch. 6 
+<sup>1</sup> Wird eine Kündigung angefochten, die Erstreckung von Miet- oder Pachtverhältnissen beantragt oder die Herausgabe hinterlegter Mietzinse verlangt, führt die Schlichtungsbehörde den Einigungsversuch durch.[^art_9-1]
 
-### 2 In allen andern Fällen versucht der Präsident oder ein Vizepräsident eine Einigung. Kommt keine Einigung zustande, führt die Schlichtungsbehörde in Dreierbesetzung einen Einigungsversuch durch, soweit die Parteien nicht darauf verzichten.
+<sup>2</sup> In allen andern Fällen versucht der Präsident oder ein Vizepräsident eine Einigung. Kommt keine Einigung zustande, führt die Schlichtungsbehörde in Dreierbesetzung einen Einigungsversuch durch, soweit die Parteien nicht darauf verzichten.
+
+[^art_9-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 81).
 
 #### § 10 Gesuch <a id="art-10"></a>
 
-### 1 Das Gesuch um ein Einigungsverfahren ist schriftlich bei der Schlichtungsbehörde einzureichen. In besondern Fällen kann das Gesuch mündlich gestellt werden.
+<sup>1</sup> Das Gesuch um ein Einigungsverfahren ist schriftlich bei der Schlichtungsbehörde einzureichen. In besondern Fällen kann das Gesuch mündlich gestellt werden.
 
-### 2 Das Gesuch hat ein Rechtsbegehren zu enthalten.
+<sup>2</sup> Das Gesuch hat ein Rechtsbegehren zu enthalten.
 
 #### § 11 Unterlagen <a id="art-11"></a>
 
-### 1 Dem Gesuch um ein Einigungsverfahren sind die anspruchsbegründenden Unterlagen beizulegen.
+<sup>1</sup> Dem Gesuch um ein Einigungsverfahren sind die anspruchsbegründenden Unterlagen beizulegen. 4
 
-### 2 Die Schlichtungsbehörde kann die Parteien auffordern, innert Frist ergänzende Unterlagen einzureichen.
+<sup>2</sup> Die Schlichtungsbehörde kann die Parteien auffordern, innert Frist ergänzende Unterlagen einzureichen.
 
-### 3 Kommt eine Partei dieser Aufforderung nicht nach, kann sie gemäss § 30 als kostenpflichtig erklärt werden. 7 
+<sup>3</sup> Kommt eine Partei dieser Aufforderung nicht nach, kann sie gemäss § 30 als kostenpflichtig erklärt werden.[^art_11-1]
+
+[^art_11-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 81).
 
 #### § 12 Rechtshängigkeit <a id="art-12"></a>
 
-### 1 Die Streitigkeit wird mit der Einreichung des Gesuchs rechtshängig.
+<sup>1</sup> Die Streitigkeit wird mit der Einreichung des Gesuchs rechtshängig.
 
-### 2 Das Gesuch gilt als eingereicht, wenn es der Schlichtungsbehörde oder der schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben ist.
+<sup>2</sup> Das Gesuch gilt als eingereicht, wenn es der Schlichtungsbehörde oder der schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben ist.
 
 #### § 13 Aufschiebende Wirkung <a id="art-13"></a>
 
@@ -136,37 +152,30 @@ Erachtet sich die Schlichtungsbehörde als unzuständig, fällt sie einen Erledi
 
 Die Schlichtungsbehörde lädt die Parteien zur Verhandlung vor. Sie teilt der Gegenpartei spätestens mit der Vorladung die Rechtsbegehren des Gesuchstellers mit.
 
-#### § 16 8 <a id="art-16"></a>
+#### § 16[^art_16-1] Vertretung <a id="art-16"></a>
 
-Vertretung
+<sup>1</sup> Die Berechtigung zur Parteivertretung regelt das Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002[^art_16-2].
 
-### 1 Die Berechtigung zur Parteivertretung regelt das Gesetz über das Anwaltspatent und die Parteivertretung
+<sup>2</sup> Zusätzlich sind zur Vertretung berechtigt: a. Familienmitglieder, b. Liegenschaftsverwaltungen der betroffenen Mietobjekte, c. Verbandsvertreter.
 
-## (Anwaltsgesetz) vom 4. März 2002 9 .
+<sup>3</sup> Der Vertreter hat sich durch schriftliche Vollmacht auszuweisen. 5
 
-### 2 Zusätzlich sind zur Vertretung berechtigt:
+[^art_16-1]: Fassung gemäss Änderung vom 16. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 271).
+[^art_16-2]: SRL Nr. 280
 
-a.    Familienmitglieder,
+#### § 16a[^art_16a-1] Persönliches Erscheinen <a id="art-16a"></a>
 
-b.   Liegenschaftsverwaltungen der betroffenen Mietobjekte,
+<sup>1</sup> Die Parteien haben persönlich vor der Schlichtungsbehörde zu erscheinen.
 
-c.    Verbandsvertreter.
+<sup>2</sup> Lässt sich eine Partei vertreten, kann sie bei Vorliegen besonderer Gründe von der persönlichen Erscheinungspflicht entbunden werden.
 
-### 3 Der Vertreter hat sich durch schriftliche Vollmacht auszuweisen.
-
-#### § 16a 10 <a id="art-16a"></a>
-
-Persönliches Erscheinen
-
-### 1 Die Parteien haben persönlich vor der Schlichtungsbehörde zu erscheinen.
-
-### 2 Lässt sich eine Partei vertreten, kann sie bei Vorliegen besonderer Gründe von der persönlichen Erscheinungspflicht entbunden werden.
+[^art_16a-1]: Eingefügt durch Änderung vom 16. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 271).
 
 #### § 17 Ausbleiben der Parteien <a id="art-17"></a>
 
-### 1 Erscheint der Gesuchsteller ohne genügende Entschuldigung nicht, wird das Verfahren durch Erledigungsentscheid beendet. Erscheint die Gegenpartei ohne genügende Entschuldigung nicht, gilt der Einigungsversuch als gescheitert.
+<sup>1</sup> Erscheint der Gesuchsteller ohne genügende Entschuldigung nicht, wird das Verfahren durch Erledigungsentscheid beendet. Erscheint die Gegenpartei ohne genügende Entschuldigung nicht, gilt der Einigungsversuch als gescheitert.
 
-### 2 Die nichterschienene Partei wird gemäss § 30 kostenpflichtig.
+<sup>2</sup> Die nichterschienene Partei wird gemäss § 30 kostenpflichtig.
 
 #### § 18 Verhandlung <a id="art-18"></a>
 
@@ -174,21 +183,19 @@ Die Verhandlung ist nicht öffentlich.
 
 #### § 19 Verhandlungsprotokoll und Weisungsschein <a id="art-19"></a>
 
-### 1 Die Schlichtungsbehörde führt über den Einigungsversuch ein Protokoll in sinngemässer Anwendung des §
+<sup>1</sup> Die Schlichtungsbehörde führt über den Einigungsversuch ein Protokoll in sinngemässer Anwendung des § 193 ZPO.
 
-### 193 ZPO.
+<sup>2</sup> Wird zwischen den Parteien eine Einigung erzielt, ist sie in ihrem vollen Wortlaut in das Protokoll aufzunehmen und von den Parteien sowie vom verfahrensleitenden Präsidenten oder Vizepräsidenten zu unterzeichnen. Die Parteien erhalten einen Auszug aus dem Protokoll.
 
-### 2 Wird zwischen den Parteien eine Einigung erzielt, ist sie in ihrem vollen Wortlaut in das Protokoll aufzunehmen und von den Parteien sowie vom verfahrensleitenden Präsidenten oder Vizepräsidenten zu unterzeichnen. Die Parteien erhalten einen Auszug aus dem Protokoll.
+<sup>3</sup> Kommt keine Einigung zustande, ist dies im Protokoll zu vermerken. Der verfahrensleitende Präsident oder Vizepräsident stellt den Weisungsschein aus, soweit die Schlichtungsbehörde nicht einen Entscheid zu fällen hat.
 
-### 3 Kommt keine Einigung zustande, ist dies im Protokoll zu vermerken. Der verfahrensleitende Präsident oder Vizepräsident stellt den Weisungsschein aus, soweit die Schlichtungsbehörde nicht einen Entscheid zu fällen hat.
-
-### 4 Ausführungen der Parteien, die nicht zu protokollieren sind, dürfen im nachfolgenden Prozess nicht berücksichtigt werden.
+<sup>4</sup> Ausführungen der Parteien, die nicht zu protokollieren sind, dürfen im nachfolgenden Prozess nicht berücksichtigt werden.
 
 #### § 20 Offenhalten des Protokolls <a id="art-20"></a>
 
-### 1 Mit Zustimmung der Parteien kann die Schlichtungsbehörde während längstens zweier Monate das Protokoll offenhalten.
+<sup>1</sup> Mit Zustimmung der Parteien kann die Schlichtungsbehörde während längstens zweier Monate das Protokoll offenhalten.
 
-### 2 Die Offenhaltungsfrist ist im Protokoll und im Weisungsschein festzuhalten.
+<sup>2</sup> Die Offenhaltungsfrist ist im Protokoll und im Weisungsschein festzuhalten. 6
 
 ### 3. Entscheidsverfahren
 
@@ -198,63 +205,61 @@ Soweit die Schlichtungsbehörde Entscheide zu fällen hat, leitet sie unmittelba
 
 #### § 22 Verhandlung <a id="art-22"></a>
 
-### 1 Soweit notwendig, lädt die Schlichtungsbehörde die Parteien zu einer weiteren Verhandlung vor.
+<sup>1</sup> Soweit notwendig, lädt die Schlichtungsbehörde die Parteien zu einer weiteren Verhandlung vor.
 
-### 2 Für das Erscheinen und die Vertretung der Parteien gelten die §§ 16 und 16a. 11
+<sup>2</sup> Für das Erscheinen und die Vertretung der Parteien gelten die §§ 16 und 16a.[^art_22-1]
 
-### 3 Die Verhandlung ist nicht öffentlich.
+<sup>3</sup> Die Verhandlung ist nicht öffentlich.
+
+[^art_22-1]: Fassung gemäss Änderung vom 16. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 271).
 
 #### § 23 Ausbleiben der Parteien <a id="art-23"></a>
 
-### 1 Erscheint der Gesuchsteller ohne genügende Entschuldigung nicht, wird das Verfahren durch Erledigungsentscheid beendet.
+<sup>1</sup> Erscheint der Gesuchsteller ohne genügende Entschuldigung nicht, wird das Verfahren durch Erledigungsentscheid beendet.
 
-### 2 Erscheint die Gegenpartei ohne genügende Entschuldigung nicht, wird gemäss § 25 entschieden.
+<sup>2</sup> Erscheint die Gegenpartei ohne genügende Entschuldigung nicht, wird gemäss § 25 entschieden.
 
-#### § 23a 12 <a id="art-23a"></a>
+#### § 23a[^art_23a-1] Unentgeltlicher Rechtsbeistand <a id="art-23a"></a>
 
-Unentgeltlicher Rechtsbeistand
+<sup>1</sup> Eine Partei kann beim Präsidenten oder bei einem Vizepräsidenten die Bestellung eines unentgeltlichen Rechtsbeistands im Sinn des § 135 ZPO verlangen, wenn a. ihr die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die Verfahrenskosten aufzubringen, b. das Verfahren nicht aussichtslos erscheint, c. ein Rechtsbeistand trotz Offizialtätigkeit der Schlichtungsbehörde zur gehörigen Führung des Verfahrens benötigt wird.
 
-### 1 Eine Partei kann beim Präsidenten oder bei einem Vizepräsidenten die Bestellung eines unentgeltlichen Rechtsbeistands im Sinn des § 135 ZPO verlangen, wenn
+<sup>2</sup> Zuständigkeit und Verfahren richten sich sinngemäss nach den §§ 132 ff. ZPO.
 
-a.    ihr die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die Verfahrenskosten aufzubringen,
-
-b.   das Verfahren nicht aussichtslos erscheint,
-
-c.    ein Rechtsbeistand trotz Offizialtätigkeit der Schlichtungsbehörde zur gehörigen Führung des Verfahrens benötigt wird.
-
-### 2 Zuständigkeit und Verfahren richten sich sinngemäss nach den §§ 132 ff. ZPO.
+[^art_23a-1]: Eingefügt durch Änderung vom 16. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 271).
 
 #### § 24 Entzug der aufschiebenden Wirkung <a id="art-24"></a>
 
-### 1 Offensichtlich verspätet eingereichten Gesuchen kann die Schlichtungsbehörde die aufschiebende Wirkung gemäss § 13 entziehen.
+<sup>1</sup> Offensichtlich verspätet eingereichten Gesuchen kann die Schlichtungsbehörde die aufschiebende Wirkung gemäss § 13 entziehen.
 
-### 2 Der Entzug der aufschiebenden Wirkung kann nur mit der Hauptsache zusammen angefochten werden.
+<sup>2</sup> Der Entzug der aufschiebenden Wirkung kann nur mit der Hauptsache zusammen angefochten werden. 7
 
 #### § 25 Entscheid <a id="art-25"></a>
 
-### 1 Die Schlichtungsbehörde entscheidet aufgrund der Akten, der Vorbringen der Parteien und allfälliger eigener Abklärungen.
+<sup>1</sup> Die Schlichtungsbehörde entscheidet aufgrund der Akten, der Vorbringen der Parteien und allfälliger eigener Abklärungen.
 
-### 2 Das Verhalten der Parteien im Verfahren, namentlich die Verweigerung der Mitwirkung bei der Sachverhaltsermittlung, kann mitberücksichtigt werden.
+<sup>2</sup> Das Verhalten der Parteien im Verfahren, namentlich die Verweigerung der Mitwirkung bei der Sachverhaltsermittlung, kann mitberücksichtigt werden.
 
-### 3 Der Entscheid ist kurz zu begründen.
+<sup>3</sup> Der Entscheid ist kurz zu begründen.
 
 #### § 26 Eröffnung <a id="art-26"></a>
 
-### 1 Der Entscheid wird den Parteien in der Regel mündlich eröffnet.
+<sup>1</sup> Der Entscheid wird den Parteien in der Regel mündlich eröffnet.
 
-### 2 Der Entscheid ist schriftlich auszufertigen und unter Hinweis auf die Möglichkeit eines Weiterzugs an den Richter gemäss § 35 Absatz 1b zuzustellen.
+<sup>2</sup> Der Entscheid ist schriftlich auszufertigen und unter Hinweis auf die Möglichkeit eines Weiterzugs an den Richter gemäss § 35 Absatz 1b zuzustellen.
 
 ### 4. Schiedsgerichtsverfahren
 
 #### § 27 Verweis <a id="art-27"></a>
 
-Für das Verfahren vor der Schlichtungsbehörde als Schiedsgericht gilt das Konkordat über die Schiedsgerichtsbarkeit 13  .
+Für das Verfahren vor der Schlichtungsbehörde als Schiedsgericht gilt das Konkordat über die Schiedsgerichtsbarkeit[^art_27-1].
+
+[^art_27-1]: SRL Nr. 260d
 
 #### § 28 Einigungsversuch <a id="art-28"></a>
 
-### 1 Dem Schiedsgerichtsverfahren hat in jedem Fall ein Einigungsversuch gemäss § 9 Absatz 2 voranzugehen.
+<sup>1</sup> Dem Schiedsgerichtsverfahren hat in jedem Fall ein Einigungsversuch gemäss § 9 Absatz 2 voranzugehen.
 
-### 2 Das Gesuch um ein Einigungsverfahren ist gemäss § 10 bei der Schlichtungsbehörde einzureichen.
+<sup>2</sup> Das Gesuch um ein Einigungsverfahren ist gemäss § 10 bei der Schlichtungsbehörde einzureichen.
 
 ### 5. Kosten
 
@@ -264,11 +269,11 @@ Das Verfahren vor der Schlichtungsbehörde ist kostenlos.
 
 #### § 30 Ausnahme <a id="art-30"></a>
 
-### 1 Bei leichtfertiger oder mutwilliger Prozessführung können der fehlbaren Partei die amtlichen Kosten und
+<sup>1</sup> Bei leichtfertiger oder mutwilliger Prozessführung können der fehlbaren Partei die amtlichen Kosten und eine Entschädigung für Parteikosten der Gegenpartei ganz oder teilweise auferlegt werden. 8
 
-## eine Entschädigung für Parteikosten der Gegenpartei ganz oder teilweise auferlegt werden.
+<sup>2</sup> Die Bemessung dieser Kosten richtet sich nach den für das Vermittlungsverfahren vor dem Friedensrichter geltenden Ansätzen der Verordnung über die Kosten in den Zivil- und Strafverfahren (Kostenverordnung)[^art_30-1].
 
-### 2 Die Bemessung dieser Kosten richtet sich nach den für das Vermittlungsverfahren vor dem Friedensrichter geltenden Ansätzen der Verordnung über die Kosten in den Zivil- und Strafverfahren (Kostenverordnung) 14 .
+[^art_30-1]: SRL Nr. 265
 
 ### 6. Rechtsmittel
 
@@ -286,11 +291,15 @@ Gegen Mitglieder und Mitarbeiter der Schlichtungsbehörde kann wegen verweigerte
 
 #### § 33 <a id="art-33"></a>
 
-### 1 Örtlich zuständig ist nach Artikel 23 Absatz 1 des Bundesgesetzes über den Gerichtsstand in Zivilsachen vom 24. März 2000 15 der Richter am Ort der Sache. 16 
+<sup>1</sup> Örtlich zuständig ist nach Artikel 23 Absatz 1 des Bundesgesetzes über den Gerichtsstand in Zivilsachen vom 24. März 2000[^art_33-1] der Richter am Ort der Sache.[^art_33-2]
 
-### 2 Die sachliche Zuständigkeit richtet sich nach den Bestimmungen der ZPO. Ausweisungsbehörde nach Artikel 274g OR ist der gemäss ZPO zuständige Richter.
+<sup>2</sup> Die sachliche Zuständigkeit richtet sich nach den Bestimmungen der ZPO. Ausweisungsbehörde nach Artikel 274g OR ist der gemäss ZPO zuständige Richter.
 
-### 3 Das Obergericht und das Amtsgericht stellen ein Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen der Vermieter dem Eidgenössischen Volkswirtschaftsdepartement zu. 17 
+<sup>3</sup> Das Obergericht und das Amtsgericht stellen ein Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen der Vermieter dem Eidgenössischen Volkswirtschaftsdepartement zu.[^art_33-3] 9
+
+[^art_33-1]: SR 272
+[^art_33-2]: Fassung gemäss Änderung des Gesetzes über die Zivilprozessordnung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25). 
+[^art_33-3]: Eingefügt durch Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 81).
 
 ### 2. Besonderheiten des Gerichtsverfahrens
 
@@ -300,44 +309,44 @@ Das Verfahren, das vor dem erstinstanzlichen Richter und der Rechtsmittelinstanz
 
 #### § 35 Einleitung erstinstanzlicher Prozesse <a id="art-35"></a>
 
-### 1 Der Prozess wird eingeleitet
+<sup>1</sup> Der Prozess wird eingeleitet a. durch Einreichung einer Klage gemäss den §§ 69 und 70 ZPO innert 30 Tagen nach dem Einigungsversuch vor der Schlichtungsbehörde oder nach unbenütztem Ablauf der Offenhaltungsfrist des Protokolls, b. durch Einreichung einer als Rechtsschrift gemäss den §§ 69 und 70 ZPO verfassten Weiterzugserklärung innert 30 Tagen seit Zustellung des Entscheids der Schlichtungsbehörde.
 
-a.    durch Einreichung einer Klage gemäss den §§ 69 und 70 ZPO innert 30 Tagen nach dem Einigungsversuch vor der Schlichtungsbehörde oder nach unbenütztem Ablauf der Offenhaltungsfrist des Protokolls,
-
-b.   durch Einreichung einer als Rechtsschrift gemäss den §§ 69 und 70 ZPO verfassten Weiterzugserklärung innert 30 Tagen seit Zustellung des Entscheids der Schlichtungsbehörde.
-
-### 2 Die Fristen werden durch Gerichtsferien nicht verlängert.
+<sup>2</sup> Die Fristen werden durch Gerichtsferien nicht verlängert.
 
 #### § 36 Widerklage <a id="art-36"></a>
 
-### 1 Der Beklagte kann Widerklage erheben, soweit es sich um Ansprüche gleicher Art aus dem Miet- oder nichtlandwirtschaftlichen Pachtrecht handelt und diese bereits im Einigungsverfahren vor der Schlichtungsbehörde geltend gemacht wurden.
+<sup>1</sup> Der Beklagte kann Widerklage erheben, soweit es sich um Ansprüche gleicher Art aus dem Miet- oder nichtlandwirtschaftlichen Pachtrecht handelt und diese bereits im Einigungsverfahren vor der Schlichtungsbehörde geltend gemacht wurden.
 
-### 2 Die Widerklage ist ausgeschlossen, wenn der Beklagte keine Klageantwort einreicht.
+<sup>2</sup> Die Widerklage ist ausgeschlossen, wenn der Beklagte keine Klageantwort einreicht.
 
 #### § 37 Aufschiebende Wirkung <a id="art-37"></a>
 
-### 1 Die Kündigungsanfechtung und Begehren um Erstreckung des Miet- und Pachtverhältnisses haben aufschiebende Wirkung.
+<sup>1</sup> Die Kündigungsanfechtung und Begehren um Erstreckung des Miet- und Pachtverhältnisses haben aufschiebende Wirkung.
 
-### 2 Der Richter kann die aufschiebende Wirkung entziehen, wenn die Begehren offensichtlich unzulässig sind.
+<sup>2</sup> Der Richter kann die aufschiebende Wirkung entziehen, wenn die Begehren offensichtlich unzulässig sind.
 
 ## V. Schlussbestimmungen
 
 ### § 38 Aufhebung von Erlassen <a id="art-38"></a>
 
-Die Verordnung über Zuständigkeiten und Verfahren zur Erledigung von Streitigkeiten aus Miete und nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen vom 29. Mai 1990 18   wird aufgehoben.
+Die Verordnung über Zuständigkeiten und Verfahren zur Erledigung von Streitigkeiten aus Miete und nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen vom 29. Mai 1990[^art_38-1] wird aufgehoben. 10
+
+[^art_38-1]: G 1990 448 (SRL Nr. 263a)
 
 ### § 39 Hängige Verfahren <a id="art-39"></a>
 
-### 1 Die Zuständigkeit einer Instanz, bei welcher ein Verfahren im Zeitpunkt des Inkrafttretens des Gesetzes rechtshängig ist, besteht nach bisherigem Recht fort. Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre Wirkung.
+<sup>1</sup> Die Zuständigkeit einer Instanz, bei welcher ein Verfahren im Zeitpunkt des Inkrafttretens des Gesetzes rechtshängig ist, besteht nach bisherigem Recht fort. Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre Wirkung.
 
-### 2 Im übrigen wird dieses Gesetz auch auf Verfahren angewendet, die im Zeitpunkt des Inkrafttretens rechtshängig sind.
+<sup>2</sup> Im übrigen wird dieses Gesetz auch auf Verfahren angewendet, die im Zeitpunkt des Inkrafttretens rechtshängig sind.
 
-#### § 40 Inkrafttreten <a id="art-40"></a>
+### § 40 Inkrafttreten <a id="art-40"></a>
 
-Das Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt dem fakultativen Referendum 19  . Luzern, 27. Juni 1994
+Das Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt dem fakultativen Referendum[^art_40-1].
 
-Im Namen des Grossen Rates
+Luzern, 27. Juni 1994
 
-Der Präsident: Anton F. Steffen
+Im Namen des Grossen Rates Der Präsident: Anton F. Steffen Der Staatsschreiber: Viktor Baumeler
 
-Der Staatsschreiber: Viktor Baumeler
+[^art_40-1]: Die Referendumsfrist lief am 23. September 1994 unbenützt ab (K 1994 2746).
+
+\* K 1994 2111 und G 1994 339; Abkürzung GSMP

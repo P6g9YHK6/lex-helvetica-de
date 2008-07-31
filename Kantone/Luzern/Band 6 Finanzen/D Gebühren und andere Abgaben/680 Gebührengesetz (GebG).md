@@ -4,7 +4,7 @@ nr: "680"
 title: "Gebührengesetz"
 short: "GebG"
 link: "https://srl.lu.ch/app/de/texts_of_law/680"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1993-09-14"
 in_force_since: "1994-01-01"
@@ -107,7 +107,7 @@ III. Gebührenordnungen
 
 <sup>1</sup> Die zuständigen Behörden passen ihre Gebührenordnungen in der Regel alle zwei Jahre der Kostenentwicklung an.
 
-<sup>2</sup> Der Regierungsrat passt die Höhe der vom Grossen Rat festgelegten Gebühren der Kostenentwicklung an.
+<sup>2</sup> Der Regierungsrat passt die Höhe der vom Kantonsrat <sup>1a</sup> festgelegten Gebühren der Kostenentwicklung an.
 
 IV. Gebührenerhebung
 
@@ -278,6 +278,8 @@ Der Präsident: Julius Schmid
 Der Staatsschreiber: Viktor Baumeler * K 1993 2211 und G 1993 394
 
 1 GR 1993 403
+
+1a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 
 2 SR 281.1
 
