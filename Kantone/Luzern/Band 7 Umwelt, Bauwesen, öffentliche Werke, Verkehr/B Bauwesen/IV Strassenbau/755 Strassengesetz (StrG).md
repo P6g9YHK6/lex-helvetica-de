@@ -4,22 +4,24 @@ nr: "755"
 title: "Strassengesetz"
 short: "StrG"
 link: "https://srl.lu.ch/app/de/texts_of_law/755"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1995-03-21"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Strassengesetz
+# Nr. 755 Strassengesetz 
 
-## vom 21. März 1995*
+## vom 21. März 1995* (Stand 1. August 2008)
 
-## Der Grosse Rat des Kantons Luzern,
+Der Grosse Rat des Kantons Luzern,
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 12. April 1994 1 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 12. April 1994[^vom_21_märz_1995_stand_1_august_2008-1],
 
-## beschliesst:
+beschliesst:
+
+[^vom_21_märz_1995_stand_1_august_2008-1]: GR 1994 561
 
 ## I. Allgemeine Bestimmungen
 
@@ -27,403 +29,350 @@ source_format: "pdf"
 
 Geltungsbereich
 
-### 1 Das Gesetz gilt für das ganze Kantonsgebiet.
+<sup>1</sup> Das Gesetz gilt für das ganze Kantonsgebiet.
 
-### 2 Es regelt die Planung und Projektierung, den Bau, den Unterhalt, die Benützung und die Finanzierung der öffentlichen und privaten Strassen.
+<sup>2</sup> Es regelt die Planung und Projektierung, den Bau, den Unterhalt, die Benützung und die Finanzierung der öffentlichen und privaten Strassen.
 
-### 3 Für die Wege gelten das Wegrecht und die strassenpolizeilichen Bestimmungen dieses Gesetzes (§§ 84 ff.). Ist der Weg Bestandteil einer Strasse, ist das Strassengesetz anzuwenden.
+<sup>3</sup> Für die Wege gelten das Wegrecht und die strassenpolizeilichen Bestimmungen dieses Gesetzes (§§ 84 ff.). Ist der Weg Bestandteil einer Strasse, ist das Strassengesetz anzuwenden.
 
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
-Grundsätze
+2
 
-### 1 Kanton, Gemeinden, Körperschaften und Private planen, projektieren, bauen und unterhalten im Rahmen dieses Gesetzes das Strassennetz, um die Verkehrsverbindungen und die Erschliessung sicherzustellen.
+b. Der motorisierte Verkehr ist auf das übergeordnete Strassennetz zu führen, um die Wohngebiete zu entlasten. c. Der motorisierte Verkehr ist vom übrigen Verkehr zu trennen, soweit es die Verkehrssicherheit erfordert und die örtlichen Verhältnisse zulassen. d. Ausserordentliche Gefahrenstellen sind rasch zu sanieren. e. Die schwächeren Verkehrsteilnehmer sind durch planerische, bauliche und gestalterische Massnahmen zu schützen. f. Der öffentliche Verkehr ist durch planerische, bauliche und gestalterische Massnahmen zu fördern. g. Die Gesichtspunkte der Bauökologie sind mitzubeachten. h. Die finanziellen Möglichkeiten der Gemeinwesen, Körperschaften und Privaten sowie die wirtschaftliche Verwendung der Mittel sind mitzubeachten.
 
-### 2 Dabei sind unter Beachtung der Raumplanung, des Umwelt-, Natur-, Landschafts- und Ortsbildschutzes sowie der Verkehrssicherheit und der Koordination des öffentlichen und des privaten Verkehrs insbesondere folgende Grundsätze zu berücksichtigen:
+### Zuständigkeit[^zuständigkeit-1]
 
-## a. Das Strassennetz hat den Bedürfnissen aller Verkehrsteilnehmer zu genügen und entsprechend leistungsfähig zu sein.
+[^zuständigkeit-1]: Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde die Sachüberschrift neu gefasst und Absatz 3 eingefügt. 
 
-## b. Der motorisierte Verkehr ist auf das übergeordnete Strassennetz zu führen, um die Wohngebiete zu entlasten.
+#### § 2a[^art_2a-1] <a id="art-2a"></a>
 
-## c. Der motorisierte Verkehr ist vom übrigen Verkehr zu trennen, soweit es die Verkehrssicherheit erfordert und die örtlichen Verhältnisse zulassen.
+<sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die strassenrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
 
-## d. Ausserordentliche Gefahrenstellen sind rasch zu sanieren.
+<sup>2</sup> Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
-## e. Die schwächeren Verkehrsteilnehmer sind durch planerische, bauliche und gestalterische Massnahmen zu schützen.
+<sup>3</sup> Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die zuständige Stelle der Gemeinde der Gemeinderat.[^art_2a-2]
 
-## f. Der öffentliche Verkehr ist durch planerische, bauliche und gestalterische Massnahmen zu fördern.
+[^art_2a-1]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_2a-2]: Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde die Sachüberschrift neu gefasst und Absatz 3 eingefügt. 
 
-## g. Die Gesichtspunkte der Bauökologie sind mitzubeachten.
-
-## h. Die finanziellen Möglichkeiten der Gemeinwesen, Körperschaften und Privaten sowie die wirtschaftliche Verwendung der Mittel sind mitzubeachten.
-
-§ 2a 2          Zuständigkeit 2a
-
-### 1 Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die strassenrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
-
-### 2 Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
-
-### 3 Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die zuständige Stelle der Gemeinde der Gemeinderat. 2a 
+### Öffentliche und private Strassen
 
 #### § 3 <a id="art-3"></a>
 
-Öffentliche und private Strassen
+<sup>1</sup> Öffentliche Strassen im Sinn dieses Gesetzes sind Strassen, die dem Gemeingebrauch gewidmet sind.
 
-### 1 Öffentliche Strassen im Sinn dieses Gesetzes sind Strassen, die dem Gemeingebrauch gewidmet sind.
+<sup>2</sup> Private Strassen sind alle Strassen, die nicht dem Gemeingebrauch gewidmet sind.
 
-### 2 Private Strassen sind alle Strassen, die nicht dem Gemeingebrauch gewidmet sind.
+<sup>3</sup> Die National-, die Kantons- und die Gemeindestrassen sind öffentliche Strassen. Die Güterstrassen können öffentlich oder privat sein.
 
-### 3 Die National-, die Kantons- und die Gemeindestrassen sind öffentliche Strassen. Die Güterstrassen können öffentlich oder privat sein.
+### 3
 
 #### § 4 <a id="art-4"></a>
 
-Strassenkategorien
+### Nationalstrassen
 
-## Es bestehen nach der Funktion und der Verkehrsbedeutung folgende Strassenkategorien:
+#### § 5 <a id="art-5"></a>
 
-## a. Nationalstrassen,
+<sup>1</sup> Die Nationalstrassen sind die wichtigsten Strassenverbindungen von gesamtschweizerischer Bedeutung. Sie werden vom Bund festgelegt und unterstehen dem Nationalstrassenrecht.
 
-## b. Kantonsstrassen,
+<sup>2</sup> Der Staat kann den Bau, den Unterhalt und den Betrieb der Nationalstrassen, einschliesslich der Nebenanlagen, übernehmen, soweit dies im Bundesrecht vorgesehen ist. Zu diesem Zweck schliesst der Regierungsrat mit dem Bund Leistungsvereinbarungen ab. Er kann zur wirtschaftlichen und fachkundigen Erfüllung der Vereinbarungen auch eine Zusammenarbeit mit anderen Kantonen oder Dritten vereinbaren, einem Konkordat beitreten oder eine privat- oder öffentlich-rechtliche Trägerschaft errichten.[^art_5-1]
 
-## c. Gemeindestrassen,
+[^art_5-1]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-## d. Güterstrassen,
+### Kantonsstrassen
 
-## e. Privatstrassen.
+#### § 6 <a id="art-6"></a>
 
-### § 5 <a id="art-5"></a>
+<sup>1</sup> Die Kantonsstrassen bilden zusammen mit den Nationalstrassen das übergeordnete Strassennetz. Sie dienen dem überregionalen Verkehr und sind die regionalen Hauptverbindungen.
 
-Nationalstrassen
+<sup>2</sup> Der Regierungsrat kann in einer Verordnung verschiedene Klassen von Kantonsstrassen nach ihrer Funktion und ihrer Verkehrsbedeutung festlegen und die Kantonsstrassen in die jeweilige Klasse einteilen.
 
-### 1 Die Nationalstrassen sind die wichtigsten Strassenverbindungen von gesamtschweizerischer Bedeutung. Sie werden vom Bund festgelegt und unterstehen dem Nationalstrassenrecht.
-
-### 2 Der Staat kann den Bau, den Unterhalt und den Betrieb der Nationalstrassen, einschliesslich der Nebenanlagen, übernehmen, soweit dies im Bundesrecht vorgesehen ist. Zu diesem Zweck schliesst der
-
-## Regierungsrat mit dem Bund Leistungsvereinbarungen ab. Er kann zur wirtschaftlichen und fachkundigen Erfüllung der Vereinbarungen auch eine Zusammenarbeit mit anderen Kantonen oder Dritten vereinbaren, einem Konkordat beitreten oder eine privat- oder öffentlich-rechtliche Trägerschaft errichten. 2b 
-
-### § 6 <a id="art-6"></a>
-
-Kantonsstrassen
-
-### 1 Die Kantonsstrassen bilden zusammen mit den Nationalstrassen das übergeordnete Strassennetz. Sie dienen dem überregionalen Verkehr und sind die regionalen Hauptverbindungen.
-
-### 2 Der Regierungsrat kann in einer Verordnung verschiedene Klassen von Kantonsstrassen nach ihrer Funktion und ihrer Verkehrsbedeutung festlegen und die Kantonsstrassen in die jeweilige Klasse einteilen.
+### Gemeindestrassen
 
 #### § 7 <a id="art-7"></a>
 
-Gemeindestrassen
+<sup>1</sup> Die Gemeindestrassen sind vorwiegend für den Verkehr innerhalb der Gemeinde und für die Erschliessung des Siedlungsgebietes bestimmt. Sie können die Verbindung zu den Strassen einer übergeordneten Kategorie bilden und dem Regionalverkehr dienen.
 
-### 1 Die Gemeindestrassen sind vorwiegend für den Verkehr innerhalb der Gemeinde und für die Erschliessung des Siedlungsgebietes bestimmt. Sie können die Verbindung zu den Strassen einer übergeordneten Kategorie bilden und dem Regionalverkehr dienen.
-
-### 2 Der Regierungsrat umschreibt in einer Verordnung verschiedene Klassen von Gemeindestrassen. Die Gemeinden können in einem Reglement die Gemeindestrassen in diese Klassen einteilen und namentlich den Ausbau, den Unterhalt und die Finanzierung für diese Klassen regeln.
+<sup>2</sup> Der Regierungsrat umschreibt in einer Verordnung verschiedene Klassen von Gemeindestrassen. Die Gemeinden können in einem Reglement die Gemeindestrassen in diese Klassen einteilen und namentlich den Ausbau, den Unterhalt und die Finanzierung für diese Klassen regeln.
 
 #### § 8 <a id="art-8"></a>
 
-Güterstrassen
+4
 
-### 1 Die Güterstrassen sind Strassen und Bewirtschaftungswege, die landwirtschaftliche Liegenschaften, offenes Land, Wälder und Alpen erschliessen. Sie dienen vorwiegend der Land- und Waldwirtschaft.
-
-### 2 Der Regierungsrat umschreibt in einer Verordnung verschiedene Klassen von Güterstrassen. Die Gemeinden können in einem Reglement die Güterstrassen in diese Klassen einteilen und namentlich den Ausbau, den Unterhalt und die Finanzierung für diese Klassen regeln.
+### Privatstrassen
 
 #### § 9 <a id="art-9"></a>
 
-Privatstrassen
+Privatstrassen dienen der Erschliessung des Baugebiets. Sie sind nicht dem Gemeingebrauch gewidmet. Sie können durch Dienstbarkeiten oder durch Öffentlicherklärung einer beschränkten öffentlichen Nutzung zur Verfügung gestellt werden.
 
-## Privatstrassen dienen der Erschliessung des Baugebiets. Sie sind nicht dem Gemeingebrauch gewidmet. Sie können durch Dienstbarkeiten oder durch Öffentlicherklärung einer beschränkten öffentlichen Nutzung zur Verfügung gestellt werden.
+### Einreihung
 
-§ 10 3          Einreihung
+#### § 10[^art_10-1] <a id="art-10"></a>
 
-### 1 Für die Einreihung der Strassen in die einzelnen Kategorien sind zuständig:
+<sup>1</sup> Für die Einreihung der Strassen in die einzelnen Kategorien sind zuständig: a. der Kantonsrat[^art_10-2] für die Kantonsstrassen, b. die Gemeinde für die Gemeinde-, Güter- und Privatstrassen[^art_10-3].
 
-## a. der Grosse Rat für die Kantonsstrassen,
+<sup>2</sup> Die von der Einreihung Betroffenen sind anzuhören.
 
-## b. die Gemeinde für die Gemeinde-, Güter- und Privatstrassen 3a .
+<sup>3</sup> Der Einreihungsbeschluss der Gemeinde kann mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.[^art_10-4]
 
-### 2 Die von der Einreihung Betroffenen sind anzuhören.
+<sup>4</sup> Bei Güterstrassen bedarf der Einreihungsbeschluss der Genehmigung des Regierungsrates. Dieser entscheidet mit der Genehmigung über allfällige Verwaltungsbeschwerden.
 
-### 3 Der Einreihungsbeschluss der Gemeinde kann mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen. 3a 
+[^art_10-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_10-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 10, 45, 46, 83a und 105 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+[^art_10-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_10-4]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 10, 45, 46, 83a und 105 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
-### 4 Bei Güterstrassen bedarf der Einreihungsbeschluss der Genehmigung des Regierungsrates. Dieser entscheidet mit der Genehmigung über allfällige Verwaltungsbeschwerden.
+### Änderung der Einreihung und Aufhebung von Strassen
 
 #### § 11 <a id="art-11"></a>
 
-Änderung der Einreihung und Aufhebung von Strassen
+<sup>1</sup> Strassen sind in eine andere Kategorie einzureihen, wenn sich ihre Funktion und ihre Verkehrsbedeutung geändert haben.
 
-### 1 Strassen sind in eine andere Kategorie einzureihen, wenn sich ihre Funktion und ihre Verkehrsbedeutung geändert haben.
+<sup>2</sup> Für den Wegfall der Unterhaltspflicht wird keine Ablösesumme erhoben, sofern der gesetzliche Strassenunterhalt geleistet wurde. Andernfalls ist eine Ablösesumme zu bezahlen, deren Höhe im Streitfall im Verfahren gemäss Enteignungsgesetz[^art_11-1] festzulegen ist.
 
-### 2 Für den Wegfall der Unterhaltspflicht wird keine Ablösesumme erhoben, sofern der gesetzliche Strassenunterhalt geleistet wurde. Andernfalls ist eine Ablösesumme zu bezahlen, deren Höhe im Streitfall im Verfahren gemäss Enteignungsgesetz 4 festzulegen ist.
+<sup>3</sup> Hat eine Strasse jede Bedeutung verloren, so ist sie als solche aufzuheben.
 
-### 3 Hat eine Strasse jede Bedeutung verloren, so ist sie als solche aufzuheben.
+<sup>4</sup> Für die Änderung der Einreihung und die Aufhebung von Strassen gilt die Zuständigkeits- und Verfahrensordnung gemäss § 10.[^art_11-2]
 
-### 4 Für die Änderung der Einreihung und die Aufhebung von Strassen gilt die Zuständigkeits- und Verfahrensordnung gemäss § 10. 5 
+[^art_11-1]: SRL Nr. 730. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_11-2]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
 #### § 12 <a id="art-12"></a>
 
-Bestandteile der Strasse
+5
 
-### 1 Bestandteile der Strasse sind alle Bauten und Anlagen, die zu ihrer Funktion aus technischen, betrieblichen oder gestalterischen Gründen notwendig sind.
+<sup>2</sup> Strassenbestandteile im Sinn dieses Gesetzes sind insbesondere a. Fahrbahnen, Plätze, Trottoirs, Gehwege, Radstreifen, Parkierungsflächen, Grünstreifen, Fuss- und Radwege, soweit sie mit einer Strasse im Zusammenhang stehen und mit dieser gleichlaufen; Ausweichstellen, Haltebuchten für den öffentlichen und privaten Verkehr, Busspuren; Fuss- und Radwege, die von der Strasse getrennt geführt werden, soweit sie in einem Nutzungsplan oder Strassenprojekt enthalten sind, b. Strassenkörper, Kunstbauten, Strassenentwässerungsanlagen, Beleuchtungsanlagen, Mittelstreifen und Bankette, Verkehrsinseln, Wendeschleifen, Schutzbauten, Sicherheitsanlagen, Böschungen, c. Signale, Markierungen, Verkehrseinrichtungen und -anlagen aller Art, Bepflanzungen, d. bauliche Anlagen zur Verkehrsberuhigung oder -lenkung, e. Massnahmen nach dem Umweltschutz- und dem Naturschutzrecht, soweit sie an der Strasse umgesetzt werden.
 
-### 2 Strassenbestandteile im Sinn dieses Gesetzes sind insbesondere
-
-## a. Fahrbahnen, Plätze, Trottoirs, Gehwege, Radstreifen, Parkierungsflächen, Grünstreifen, Fuss- und Radwege, soweit sie mit einer Strasse im Zusammenhang stehen und mit dieser gleichlaufen; Ausweichstellen, Haltebuchten für den öffentlichen und privaten Verkehr, Busspuren; Fuss- und Radwege, die von der Strasse getrennt geführt werden, soweit sie in einem Nutzungsplan oder Strassenprojekt enthalten sind,
-
-## b. Strassenkörper, Kunstbauten, Strassenentwässerungsanlagen, Beleuchtungsanlagen, Mittelstreifen und Bankette, Verkehrsinseln, Wendeschleifen, Schutzbauten, Sicherheitsanlagen, Böschungen,
-
-## c. Signale, Markierungen, Verkehrseinrichtungen und -anlagen aller Art, Bepflanzungen,
-
-## d. bauliche Anlagen zur Verkehrsberuhigung oder -lenkung,
-
-## e. Massnahmen nach dem Umweltschutz- und dem Naturschutzrecht, soweit sie an der Strasse umgesetzt werden.
-
-### § 13 <a id="art-13"></a>
+#### § 13 <a id="art-13"></a>
 
 Öffentlicherklärung von privaten Güterstrassen und Privatstrassen
 
-### 1 Mit der Öffentlicherklärung wird eine Strasse dem Gemeingebrauch gewidmet.
+<sup>1</sup> Mit der Öffentlicherklärung wird eine Strasse dem Gemeingebrauch gewidmet.
 
-### 2 Bei privaten Güterstrassen und bei Privatstrassen erfordert die Öffentlicherklärung die schriftliche Zustimmung des Strasseneigentümers oder die Erteilung des Enteignungsrechts.
+<sup>2</sup> Bei privaten Güterstrassen und bei Privatstrassen erfordert die Öffentlicherklärung die schriftliche Zustimmung des Strasseneigentümers oder die Erteilung des Enteignungsrechts.
 
-§ 14 6          Verfahren der Öffentlicherklärung
+#### § 14<sup>12</sup> <a id="art-1412"></a>
 
-### 1 Die Absicht, eine private Güterstrasse oder eine Privatstrasse öffentlich zu erklären, ist von der Gemeinde öffentlich bekannt zu machen und den betroffenen Grundeigentümern durch eingeschriebenen Brief bekannt zu geben. Während 20 Tagen seit der Bekanntmachung kann Einsprache erhoben werden. Nach Ablauf der Frist entscheidet die Gemeinde über die Öffentlicherklärung und die Einsprachen. 6a 
+Verfahren der Öffentlicherklärung
 
-### 2 Müssen dingliche Rechte enteignet werden, bedarf der Entscheid über die Öffentlicherklärung der Genehmigung des Regierungsrates. Dieser entscheidet mit der Genehmigung über allfällige in diesem Fall zulässige Verwaltungsbeschwerden. 6a 
+<sup>1</sup> Die Absicht, eine private Güterstrasse oder eine Privatstrasse öffentlich zu erklären, ist von der Gemeinde öffentlich bekannt zu machen und den betroffenen Grundeigentümern durch eingeschriebenen Brief bekannt zu geben. Während 20 Tagen seit der Bekanntmachung kann Einsprache erhoben werden. Nach Ablauf der Frist entscheidet die Gemeinde über die Öffentlicherklärung und die Einsprachen.<sup>13</sup>
 
-### 3 Mit seinem Genehmigungsentscheid erteilt der Regierungsrat der Gemeinde oder der zuständigen Genossenschaft das Enteignungsrecht. Umstrittene Entschädigungsforderungen werden im Schätzungsverfahren nach dem Enteignungsgesetz beurteilt.
+<sup>2</sup> Müssen dingliche Rechte enteignet werden, bedarf der Entscheid über die Öffentlicherklärung der Genehmigung des Regierungsrates. Dieser entscheidet mit der Genehmigung über allfällige in diesem Fall zulässige Verwaltungsbeschwerden.<sup>14</sup>
 
-### 4 Die Gemeinde veröffentlicht den Entscheid über die Öffentlicherklärung oder, in den Fällen von Absatz 2, den Genehmigungsentscheid des Regierungsrates. 6a 
+<sup>3</sup> Mit seinem Genehmigungsentscheid erteilt der Regierungsrat der Gemeinde oder der zuständigen Genossenschaft das Enteignungsrecht. Umstrittene Entschädigungsforderungen werden im Schätzungsverfahren nach dem Enteignungsgesetz beurteilt.
 
-### 5 Auf die Änderung und die Aufhebung der Öffentlicherklärung ist dieses Verfahren sinngemäss anzuwenden.
+<sup>4</sup> Die Gemeinde veröffentlicht den Entscheid über die Öffentlicherklärung oder, in den Fällen von Absatz 2, den Genehmigungsentscheid des Regierungsrates.<sup>15</sup>
 
-§ 15 7          Strassenverzeichnis
+<sup>12</sup> <sup>Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).</sup>
 
-### 1 Die zuständige Dienststelle führt ein Verzeichnis für die Kantonsstrassen. Die Gemeinde führt das Verzeichnis der übrigen Strassen.
+<sup>13</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-### 2 Das Strassenverzeichnis sowie alle Änderungen und Ergänzungen sind zu veröffentlichen. Die Gemeinde hat das Strassenverzeichnis sowie alle Änderungen und Ergänzungen der zuständigen Dienststelle zuzustellen.
+<sup>14</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+
+<sup>15</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup> 6
+
+<sup>5</sup> Auf die Änderung und die Aufhebung der Öffentlicherklärung ist dieses Verfahren sinngemäss anzuwenden.
+
+### Strassenverzeichnis
+
+#### § 15[^art_15-1] <a id="art-15"></a>
+
+<sup>1</sup> Die zuständige Dienststelle führt ein Verzeichnis für die Kantonsstrassen. Die Gemeinde führt das Verzeichnis der übrigen Strassen.
+
+<sup>2</sup> Das Strassenverzeichnis sowie alle Änderungen und Ergänzungen sind zu veröffentlichen. Die Gemeinde hat das Strassenverzeichnis sowie alle Änderungen und Ergänzungen der zuständigen Dienststelle zuzustellen.
+
+[^art_15-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+### Aufsicht über das Strassenwesen
 
 #### § 16 <a id="art-16"></a>
 
-Aufsicht über das Strassenwesen
+Der Regierungsrat übt die Aufsicht über das Strassenwesen aus. Er überwacht die Erfüllung der Aufgaben, die sich aus diesem Gesetz ergeben.
 
-## Der Regierungsrat übt die Aufsicht über das Strassenwesen aus. Er überwacht die Erfüllung der Aufgaben, die sich aus diesem Gesetz ergeben.
+### Strassenverwaltung
 
-### § 17 <a id="art-17"></a>
+#### § 17 <a id="art-17"></a>
 
-Strassenverwaltung
+<sup>1</sup> Die Strassenverwaltung umfasst Bau und Unterhalt der Strassen und die Ausübung der hoheitlichen Befugnisse.
 
-### 1 Die Strassenverwaltung umfasst Bau und Unterhalt der Strassen und die Ausübung der hoheitlichen Befugnisse.
+<sup>2</sup> Strassenverwaltungsbehörden sind, soweit das Gesetz nicht ausdrücklich eine andere Regelung vorsieht, a. bei den Kantonsstrassen die zuständigen Dienststellen, b. bei den Gemeindestrassen die Gemeinde,[^art_17-1] c. bei den Güterstrassen die Gemeinde für die Ausübung der hoheitlichen Befugnisse, für die übrigen Aufgaben der Vorstand der Genossenschaft oder, wo eine solche nicht besteht, der Strasseneigentümer[^art_17-2].
 
-### 2 Strassenverwaltungsbehörden sind, soweit das Gesetz nicht ausdrücklich eine andere Regelung vorsieht,
+<sup>3</sup> Die Gemeinde übt die hoheitlichen Befugnisse über die Privatstrassen aus.[^art_17-3]
 
-## a. bei den Kantonsstrassen die zuständigen Dienststellen,
+<sup>4</sup> Vorbehalten bleiben die Zuständigkeitsbestimmungen des Strassenverkehrsrechts.
 
-## b. bei den Gemeindestrassen die Gemeinde, 8
+[^art_17-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_17-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_17-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## c. bei den Güterstrassen die Gemeinde für die Ausübung der hoheitlichen Befugnisse, für die übrigen Aufgaben der Vorstand der Genossenschaft oder, wo eine solche nicht besteht, der Strasseneigentümer 8 .
+#### § 18[^art_18-1] <a id="art-18"></a>
 
-### 3 Die Gemeinde übt die hoheitlichen Befugnisse über die Privatstrassen aus. 8
+[^art_18-1]: Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
-### 4 Vorbehalten bleiben die Zuständigkeitsbestimmungen des Strassenverkehrsrechts.
+### 7
 
-## § 18 9 <a id="art-18"></a>
+#### § 19 <a id="art-19"></a>
 
-### § 19 <a id="art-19"></a>
+b. die Einteilung der Gemeinde- und Güterstrassen in verschiedene Klassen (§§ 7 Abs. 2 und 8 Abs. 2), c. die Gebühren für den gesteigerten Gemeingebrauch und die Sondernutzung, zeitlich beschränktes Parkieren und Dauerparkieren (§§ 25–28), d. …[^art_19-1] e. die Beiträge der Gemeinden an die Kosten für den Bau und Unterhalt von Güterstrassen (§§ 57 Abs. 2 und 82 Abs. 4), f. die Beiträge an die Kosten der Erstellung von Privatstrassen (§ 61 Abs. 2), g. die Übertragung der Pflicht zur Reinigung und zur Schneeräumung des Trottoirs oder Gehwegs innerorts an die Eigentümer der angrenzenden Grundstücke (§ 80 Abs. 3), h. die Übernahme der Unterhaltskosten bei Privatstrassen (§ 82 Abs. 5), i. die Abstände (§§ 84 Abs. 5 und 88 Abs. 3),[^art_19-2] k. die Abstellflächen für Fahrzeuge und die Ersatzabgaben (§§ 93–97).
 
-Strassenreglemente der Gemeinden
+<sup>2</sup> Die Gemeinden können im Rahmen dieses Gesetzes weitere Bestimmungen in das Reglement aufnehmen.
 
-### 1 Die Gemeinden können in einem Strassenreglement oder einem andern Reglement Vorschriften erlassen über
+[^art_19-1]: Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Unterabsatz d aufgehoben und Unterabsatz i neu gefasst. 
+[^art_19-2]: Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Unterabsatz d aufgehoben und Unterabsatz i neu gefasst. 
 
-## Absatz a 9a
+#### § 20[^art_20-1] <a id="art-20"></a>
 
-## b. die Einteilung der Gemeinde- und Güterstrassen in verschiedene Klassen (§§ 7 Abs. 2 und 8 Abs. 2),
+Vorprüfung und Genehmigung von Strassenreglementen
 
-## c. die Gebühren für den gesteigerten Gemeingebrauch und die Sondernutzung, zeitlich beschränktes Parkieren und Dauerparkieren (§§ 25–28),
+<sup>1</sup> Die Strassenreglemente der Gemeinden sind dem zuständigen Departement zur Vorprüfung einzureichen.
 
-## Unterabsatz d 10
+<sup>2</sup> Nach ihrem Erlass durch die Stimmberechtigten oder das Gemeindeparlament sind sie dem Regierungsrat zur Genehmigung einzureichen. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.[^art_20-2]
 
-## e. die Beiträge der Gemeinden an die Kosten für den Bau und Unterhalt von Güterstrassen (§§ 57 Abs. 2 und 82 Abs. 4),
-
-## f. die Beiträge an die Kosten der Erstellung von Privatstrassen (§ 61 Abs. 2),
-
-## g. die Übertragung der Pflicht zur Reinigung und zur Schneeräumung des Trottoirs oder Gehwegs innerorts an die Eigentümer der angrenzenden Grundstücke (§ 80 Abs. 3),
-
-## h. die Übernahme der Unterhaltskosten bei Privatstrassen (§ 82 Abs. 5),
-
-## i. die Abstände (§§ 84 Abs. 5 und 88 Abs. 3), 10
-
-## k. die Abstellflächen für Fahrzeuge und die Ersatzabgaben (§§ 93–97).
-
-### 2 Die Gemeinden können im Rahmen dieses Gesetzes weitere Bestimmungen in das Reglement aufnehmen.
-
-§ 20 11         Vorprüfung und Genehmigung von Strassenreglementen
-
-### 1 Die Strassenreglemente der Gemeinden sind dem zuständigen Departement zur Vorprüfung einzureichen.
-
-### 2 Nach ihrem Erlass durch die Stimmberechtigten oder das Gemeindeparlament sind sie dem Regierungsrat zur Genehmigung einzureichen. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen. 11a 
+[^art_20-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_20-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ## II. Benützung der Strasse
 
 ### § 21 <a id="art-21"></a>
 
-Gemeingebrauch
+8
 
-### 1 Die öffentliche Strasse darf im Rahmen ihrer Zweckbestimmung, ihres Ausbaus, der örtlichen Verhältnisse und der geltenden Vorschriften von jedermann unentgeltlich und ohne besondere Bewilligung benützt werden.
+<sup>2</sup> Der Gemeingebrauch kann im öffentlichen Interesse beschränkt oder aufgehoben werden. Im öffentlichen Interesse liegen insbesondere die Verkehrssicherheit, die Bedürfnisse des öffentlichen Verkehrs, Bau- und Unterhaltsarbeiten, die Durchführung von Veranstaltungen, der Schutz von Wohngebieten, der Natur- und Umweltschutz, der Schutz der Strassenanlage und die Bedürfnisse der Land- und Waldwirtschaft. Vorbehalten bleiben die Vorschriften des Strassenverkehrsrechts und des Zivilrechts.
 
-### 2 Der Gemeingebrauch kann im öffentlichen Interesse beschränkt oder aufgehoben werden. Im öffentlichen Interesse liegen insbesondere die Verkehrssicherheit, die Bedürfnisse des öffentlichen Verkehrs, Bau- und Unterhaltsarbeiten, die Durchführung von Veranstaltungen, der Schutz von Wohngebieten, der Natur- und Umweltschutz, der Schutz der Strassenanlage und die Bedürfnisse der Land- und Waldwirtschaft. Vorbehalten bleiben die Vorschriften des Strassenverkehrsrechts und des Zivilrechts.
+<sup>3</sup> Auf die Aufrechterhaltung des Gemeingebrauchs besteht kein Rechtsanspruch.
 
-### 3 Auf die Aufrechterhaltung des Gemeingebrauchs besteht kein Rechtsanspruch.
-
-#### § 22 <a id="art-22"></a>
+### § 22 <a id="art-22"></a>
 
 Gesteigerter Gemeingebrauch
 
-### 1 Der gesteigerte Gemeingebrauch der Strasse bedarf der Bewilligung. Bewilligungsbedürftig sind insbesondere Veranstaltungen, das vorübergehende Aufstellen von Verkaufs- und Informationsständen, vorübergehende Lagerplätze und Bauinstallationen.
+<sup>1</sup> Der gesteigerte Gemeingebrauch der Strasse bedarf der Bewilligung. Bewilligungsbedürftig sind insbesondere Veranstaltungen, das vorübergehende Aufstellen von Verkaufs- und Informationsständen, vorübergehende Lagerplätze und Bauinstallationen.
 
-### 2 Zuständig für die Erteilung der Bewilligung ist die Strassenverwaltungsbehörde. Bei Kantonsstrassen kann das zuständige Departement die Bewilligungskompetenz der Gemeinde delegieren. 12 
+<sup>2</sup> Zuständig für die Erteilung der Bewilligung ist die Strassenverwaltungsbehörde. Bei Kantonsstrassen kann das zuständige Departement die Bewilligungskompetenz der Gemeinde delegieren.<sup>26</sup>
 
-### 3 Die Bewilligungskompetenz kann an eine untergeordnete Stelle oder die Polizeiorgane delegiert werden.
+<sup>3</sup> Die Bewilligungskompetenz kann an eine untergeordnete Stelle oder die Polizeiorgane delegiert werden.
 
-### 4 Die Bewilligung wird erteilt, wenn keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen. Sie kann befristet und mit Auflagen und Bedingungen versehen werden.
+<sup>4</sup> Die Bewilligung wird erteilt, wenn keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen. Sie kann befristet und mit Auflagen und Bedingungen versehen werden.
 
-### 5 Die Bewilligung kann entschädigungslos entzogen werden, wenn die Voraussetzungen für die Erteilung nicht mehr erfüllt sind oder wenn Vorschriften, Auflagen oder Bedingungen nicht eingehalten werden.
+<sup>5</sup> Die Bewilligung kann entschädigungslos entzogen werden, wenn die Voraussetzungen für die Erteilung nicht mehr erfüllt sind oder wenn Vorschriften, Auflagen oder Bedingungen nicht eingehalten werden.
+
+### 9
 
 #### § 23 <a id="art-23"></a>
 
 Sondernutzung
 
-### 1 Die Sondernutzung bedarf der Konzession. Konzessionsbedürftig sind insbesondere ständige Bauten und Anlagen auf, über, unter oder in der Strasse.
+<sup>1</sup> Die Sondernutzung bedarf der Konzession. Konzessionsbedürftig sind insbesondere ständige Bauten und Anlagen auf, über, unter oder in der Strasse.
 
-### 2 Zuständig für die Erteilung der Konzessionsbewilligung ist die Strassenverwaltungsbehörde. Bei Kantonsstrassen kann das zuständige Departement die Konzessionskompetenz der Gemeinde delegieren. 13 
+<sup>2</sup> Zuständig für die Erteilung der Konzessionsbewilligung ist die Strassenverwaltungsbehörde. Bei Kantonsstrassen kann das zuständige Departement die Konzessionskompetenz der Gemeinde delegieren.<sup>27</sup>
 
-### 3 Die Kompetenz für die Erteilung von Konzessionen für Werkleitungen, Baugrubenumschliessungen, Schlitzwände, Erdanker usw. kann an eine untergeordnete Stelle delegiert werden.
+<sup>3</sup> Die Kompetenz für die Erteilung von Konzessionen für Werkleitungen, Baugrubenumschliessungen, Schlitzwände, Erdanker usw. kann an eine untergeordnete Stelle delegiert werden.
 
-### 4 Die Konzession kann erteilt werden, wenn keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen. Sie ist zu befristen und mit den notwendigen Auflagen und Bedingungen zu versehen.
+<sup>4</sup> Die Konzession kann erteilt werden, wenn keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen. Sie ist zu befristen und mit den notwendigen Auflagen und Bedingungen zu versehen.
 
-### 5 Die Konzession kann vor Ablauf der Zeit nur aus den in ihr genannten Gründen oder durch Enteignung entzogen werden.
+<sup>26</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+
+<sup>27</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+
+<sup>5</sup> Die Konzession kann vor Ablauf der Zeit nur aus den in ihr genannten Gründen oder durch Enteignung entzogen werden.
+
+### Gemeinsame Bestimmungen für den gesteigerten Gemeingebrauch und die Sondernutzung
 
 #### § 24 <a id="art-24"></a>
 
-Gemeinsame Bestimmungen für den gesteigerten Gemeingebrauch und die Sondernutzung
+<sup>1</sup> Bewilligte und konzessionierte Bauten und Anlagen stehen im Eigentum des Berechtigten und werden von diesem unterhalten.
 
-### 1 Bewilligte und konzessionierte Bauten und Anlagen stehen im Eigentum des Berechtigten und werden von diesem unterhalten.
+<sup>2</sup> Der Berechtigte trägt alle Mehrkosten, die wegen seiner Bauten und Anlagen entstehen. Er hat die bewilligten und konzessionierten Bauten auf seine Kosten zu verlegen, zu ändern oder anzupassen, wenn es sich infolge des Strassenbaus oder -unterhalts als notwendig erweist.
 
-### 2 Der Berechtigte trägt alle Mehrkosten, die wegen seiner Bauten und Anlagen entstehen. Er hat die bewilligten und konzessionierten Bauten auf seine Kosten zu verlegen, zu ändern oder anzupassen, wenn es sich infolge des Strassenbaus oder -unterhalts als notwendig erweist.
+<sup>3</sup> Vor Erteilung der Bewilligung oder Konzession können vom Berechtigten Sicherheiten oder Vorschüsse verlangt werden.
 
-### 3 Vor Erteilung der Bewilligung oder Konzession können vom Berechtigten Sicherheiten oder Vorschüsse verlangt werden.
+### Gebühren für den gesteigerten Gemeingebrauch und die Sondernutzung
 
 #### § 25 <a id="art-25"></a>
 
-Gebühren für den gesteigerten Gemeingebrauch und die Sondernutzung
+<sup>1</sup> Für den gesteigerten Gemeingebrauch und die Sondernutzung kann die Bewilligungs- oder Konzessionsbehörde vom Berechtigten Gebühren erheben.
 
-### 1 Für den gesteigerten Gemeingebrauch und die Sondernutzung kann die Bewilligungs- oder Konzessionsbehörde vom Berechtigten Gebühren erheben.
+<sup>2</sup> Für die Bemessung der Gebühr ist insbesondere auf folgende Kriterien abzustellen: a. Nutzungsintensität, b. Nutzungsdauer, c. wirtschaftlicher Vorteil für den Berechtigten.
 
-### 2 Für die Bemessung der Gebühr ist insbesondere auf folgende Kriterien abzustellen:
+<sup>3</sup> Für die dauernde Beanspruchung von Kantonsstrassen ist eine einmalige Gebühr zu bezahlen, die sich nach dem Ausmass der beanspruchten Fläche richtet. Massgebend für die Berechnung ist der Quadratmeterpreis des Verkehrswerts des an die Kantonsstrasse anstossenden Grundstücks (Bezugswert). Die Benützungsgebühr beträgt maximal 25 Prozent des Bezugswerts.
 
-## a. Nutzungsintensität,
+<sup>4</sup> Die Höhe der Gebühren für die vorübergehende Beanspruchung von Kantonsstrassen wird vom Regierungsrat aufgrund der in Absatz 2 genannten Kriterien in einer Verordnung festgelegt.
 
-## b. Nutzungsdauer,
-
-## c. wirtschaftlicher Vorteil für den Berechtigten.
-
-### 3 Für die dauernde Beanspruchung von Kantonsstrassen ist eine einmalige Gebühr zu bezahlen, die sich nach dem Ausmass der beanspruchten Fläche richtet. Massgebend für die Berechnung ist der Quadratmeterpreis des Verkehrswerts des an die Kantonsstrasse anstossenden Grundstücks (Bezugswert). Die
-
-## Benützungsgebühr beträgt maximal 25 Prozent des Bezugswerts.
-
-### 4 Die Höhe der Gebühren für die vorübergehende Beanspruchung von Kantonsstrassen wird vom Regierungsrat aufgrund der in Absatz 2 genannten Kriterien in einer Verordnung festgelegt.
-
-### 5 Die Höhe der Gebühren und die Art der Erhebung bei den übrigen öffentlichen Strassen werden von den Gemeinden in einem Reglement geregelt.
+<sup>5</sup> Die Höhe der Gebühren und die Art der Erhebung bei den übrigen öffentlichen Strassen werden von den Gemeinden in einem Reglement geregelt.
 
 #### § 26 <a id="art-26"></a>
 
-Befreiung von Gebühren und Verzicht auf Gebührenerhebung
+10
 
-### 1 Für Bauten und Anlagen des öffentlichen Verkehrs sowie für Leitungen, die der Ver- oder Entsorgung mit Wasser dienen, werden keine Gebühren erhoben.
+<sup>3</sup> Im Einzelfall kann auf die Erhebung einer Gebühr verzichtet werden, wenn a. Nutzungsintensität und -dauer gering sind, oder b. dem Berechtigten nur ein unbedeutender wirtschaftlicher Vorteil erwächst, oder c. dadurch ein gemeinnütziger Zweck gefördert wird, oder d. ein überwiegendes öffentliches Interesse an der Beanspruchung des öffentlichen Grundes besteht.
 
-### 2 Der Regierungsrat kann in einer Verordnung für die Kantonsstrassen, die Gemeinde in einem Reglement für die übrigen Strassen, bestimmte Bauten und Anlagen wie Vordächer, Dachvorsprünge, Isolationen gegen Wärmeverlust von Gebühren befreien.
+### Zeitlich beschränktes Parkieren
 
-### 3 Im Einzelfall kann auf die Erhebung einer Gebühr verzichtet werden, wenn
+#### § 27 <a id="art-27"></a>
 
-## a. Nutzungsintensität und -dauer gering sind, oder
+<sup>1</sup> Wer ein Fahrzeug, mit Ausnahme der Fahrräder und Motorfahrräder, zeitlich beschränkt auf öffentlichem Grund parkiert, kann von der Gemeinde zu einer Gebühr verpflichtet werden.
 
-## b. dem Berechtigten nur ein unbedeutender wirtschaftlicher Vorteil erwächst, oder
+<sup>2</sup> Bei der Bemessung der Gebühr sind insbesondere zu berücksichtigen a. die Kosten für die Erstellung von Parkplätzen und Trottoirs, einschliesslich des Bodenwerts, sowie die Kosten für deren Betrieb und Unterhalt, b. die Aufwendungen für die Kontrolle des Parkierens, für die Anschaffung, die Installation und den Unterhalt der dafür notwendigen Einrichtungen sowie für das Ausscheiden und Kennzeichnen der entsprechenden Parkflächen, c. das Ausmass und die Dauer der Beanspruchung, d. der wirtschaftliche Sondervorteil für die Parkierenden und die allfälligen Nachteile für das Gemeinwesen.
 
-## c. dadurch ein gemeinnütziger Zweck gefördert wird, oder
+<sup>3</sup> Die Höhe der Gebühren, die Art der Erhebung und die Verwendung sind von der Gemeinde in einem Reglement festzulegen.
 
-## d. ein überwiegendes öffentliches Interesse an der Beanspruchung des öffentlichen Grundes besteht.
-
-### § 27 <a id="art-27"></a>
-
-Zeitlich beschränktes Parkieren
-
-### 1 Wer ein Fahrzeug, mit Ausnahme der Fahrräder und Motorfahrräder, zeitlich beschränkt auf öffentlichem Grund parkiert, kann von der Gemeinde zu einer Gebühr verpflichtet werden.
-
-### 2 Bei der Bemessung der Gebühr sind insbesondere zu berücksichtigen
-
-## a. die Kosten für die Erstellung von Parkplätzen und Trottoirs, einschliesslich des Bodenwerts, sowie die Kosten für deren Betrieb und Unterhalt,
-
-## b. die Aufwendungen für die Kontrolle des Parkierens, für die Anschaffung, die Installation und den Unterhalt der dafür notwendigen Einrichtungen sowie für das Ausscheiden und Kennzeichnen der entsprechenden Parkflächen,
-
-## c. das Ausmass und die Dauer der Beanspruchung,
-
-## d. der wirtschaftliche Sondervorteil für die Parkierenden und die allfälligen Nachteile für das Gemeinwesen.
-
-### 3 Die Höhe der Gebühren, die Art der Erhebung und die Verwendung sind von der Gemeinde in einem Reglement festzulegen.
+### Dauerparkieren
 
 #### § 28 <a id="art-28"></a>
 
-Dauerparkieren
+<sup>1</sup> Wer ein Fahrzeug, mit Ausnahme der Fahrräder und Motorfahrräder, dauernd oder übermässig lang auf öffentlichem Grund parkiert, kann von der Gemeinde zu einer Gebühr verpflichtet werden. Die Höhe der Gebühren, die Art der Erhebung und die Verwendung sind von der Gemeinde in einem Reglement festzulegen.
 
-### 1 Wer ein Fahrzeug, mit Ausnahme der Fahrräder und Motorfahrräder, dauernd oder übermässig lang auf öffentlichem Grund parkiert, kann von der Gemeinde zu einer Gebühr verpflichtet werden. Die Höhe der Gebühren, die Art der Erhebung und die Verwendung sind von der Gemeinde in einem Reglement festzulegen.
+<sup>2</sup> Die Bemessung der Gebühr richtet sich nach den in § 27 Absatz 2 genannten Kriterien.
 
-### 2 Die Bemessung der Gebühr richtet sich nach den in § 27 Absatz 2 genannten Kriterien.
+### Benützung der Strassen
 
 #### § 29 <a id="art-29"></a>
 
-Benützung der Strassen
+<sup>1</sup> Die Strassen sind schonend und unter Rücksichtnahme auf die übrigen Verkehrsteilnehmer zu benützen.
 
-### 1 Die Strassen sind schonend und unter Rücksichtnahme auf die übrigen Verkehrsteilnehmer zu benützen.
-
-### 2 Handlungen, die den Verkehr beeinträchtigen oder die Sicherheit gefährden, sind untersagt.
+<sup>2</sup> Handlungen, die den Verkehr beeinträchtigen oder die Sicherheit gefährden, sind untersagt.
 
 #### § 30 <a id="art-30"></a>
 
-Verschmutzung und Beschädigung der Strassen
+11
 
-### 1 Beschädigungen und Verunreinigungen der Strassen sind zu vermeiden.
+<sup>2</sup> Werden Strassen über das übliche Mass hinaus verschmutzt, hat sie der Verursacher sofort zu reinigen. Kommt er dieser Verpflichtung nicht nach, kann die Strassenverwaltungsbehörde die Verunreinigung auf seine Kosten beseitigen lassen.
 
-### 2 Werden Strassen über das übliche Mass hinaus verschmutzt, hat sie der Verursacher sofort zu reinigen. Kommt er dieser Verpflichtung nicht nach, kann die Strassenverwaltungsbehörde die Verunreinigung auf seine Kosten beseitigen lassen.
-
-### 3 Werden Strassen beschädigt oder durch aussergewöhnlich starken Gebrauch übermässig abgenutzt, hat der Verursacher die Kosten der Instandstellung zu übernehmen. Der Verursacher hat auch dann Ersatz zu leisten, wenn auf die sofortige Behebung des Schadens ganz oder teilweise verzichtet wird.
+<sup>3</sup> Werden Strassen beschädigt oder durch aussergewöhnlich starken Gebrauch übermässig abgenutzt, hat der Verursacher die Kosten der Instandstellung zu übernehmen. Der Verursacher hat auch dann Ersatz zu leisten, wenn auf die sofortige Behebung des Schadens ganz oder teilweise verzichtet wird.
 
 #### § 31 <a id="art-31"></a>
 
 Verkehrsunterbrechungen
 
-### 1 Bei Verkehrsunterbrechungen auf öffentlichen Strassen wegen Naturereignissen, Bau- und Unterhaltsarbeiten, Veranstaltungen oder wegen ähnlicher Gründe kann der Verkehr auf andere Strassen umgeleitet werden. Die Eigentümer der betroffenen Strasse haben die Umleitung zu dulden.
+<sup>1</sup> Bei Verkehrsunterbrechungen auf öffentlichen Strassen wegen Naturereignissen, Bau- und Unterhaltsarbeiten, Veranstaltungen oder wegen ähnlicher Gründe kann der Verkehr auf andere Strassen umgeleitet werden. Die Eigentümer der betroffenen Strasse haben die Umleitung zu dulden.
 
-### 2 Wird die durch die Umleitung beanspruchte Strasse beschädigt, hat derjenige den Schaden zu ersetzen, in dessen Interesse die Umleitung erfolgte. Er hat auch die durch die Umleitung entstehenden Mehrkosten zu tragen.
+<sup>2</sup> Wird die durch die Umleitung beanspruchte Strasse beschädigt, hat derjenige den Schaden zu ersetzen, in dessen Interesse die Umleitung erfolgte. Er hat auch die durch die Umleitung entstehenden Mehrkosten zu tragen.
 
 #### § 32 <a id="art-32"></a>
 
 Zufahrten und Zugänge
 
-### 1 Die Erstellung oder Änderung einer privaten Zufahrt oder eines privaten Zugangs zu einer öffentlichen Strasse bedarf der Bewilligung. Eine Bewilligung ist auch dann erforderlich, wenn eine bestehende Zufahrt einem wesentlich grösseren oder andersartigen Verkehr als bisher dienen soll. Zuständig für die Erteilung der Bewilligung ist die Strassenverwaltungsbehörde. Bei Kantonsstrassen kann das zuständige Departement die Bewilligungskompetenz der Gemeinde delegieren. 14 
+<sup>1</sup> Die Erstellung oder Änderung einer privaten Zufahrt oder eines privaten Zugangs zu einer öffentlichen Strasse bedarf der Bewilligung. Eine Bewilligung ist auch dann erforderlich, wenn eine bestehende Zufahrt einem wesentlich grösseren oder andersartigen Verkehr als bisher dienen soll. Zuständig für die Erteilung der Bewilligung ist die Strassenverwaltungsbehörde. Bei Kantonsstrassen kann das zuständige Departement die Bewilligungskompetenz der Gemeinde delegieren.<sup>28</sup>
 
-### 2 Die Bewilligung ist zu erteilen, wenn die Verkehrssicherheit gewährleistet ist.
+<sup>2</sup> Die Bewilligung ist zu erteilen, wenn die Verkehrssicherheit gewährleistet ist.
 
-### 3 Bewilligungen können mit Auflagen und Bedingungen versehen werden. Die Bewilligungsbehörde kann insbesondere Vorschriften über die Lage und Gestaltung der Zufahrt oder des Zugangs machen.
+<sup>3</sup> Bewilligungen können mit Auflagen und Bedingungen versehen werden. Die Bewilligungsbehörde kann insbesondere Vorschriften über die Lage und Gestaltung der Zufahrt oder des Zugangs machen.
 
-### 4 Einzuhalten sind die Bestimmungen über die Sichtzonen (§ 90).
+<sup>4</sup> Einzuhalten sind die Bestimmungen über die Sichtzonen (§ 90).
 
-### 5 Der Gesuchsteller trägt die Kosten für die Massnahmen an der öffentlichen Strasse, soweit sie durch die Zufahrt oder den Zugang bedingt sind.
+<sup>5</sup> Der Gesuchsteller trägt die Kosten für die Massnahmen an der öffentlichen Strasse, soweit sie durch die Zufahrt oder den Zugang bedingt sind.
+
+<sup>28</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup> 12
 
 #### § 33 <a id="art-33"></a>
 
 Strasseneinmündungen
 
-### 1 Sieht ein Strassenprojekt die Einmündung einer öffentlichen Strasse in eine Kantonsstrasse vor, ist vor der Projektbewilligung die Bewilligung der zuständigen Dienststelle einzuholen. Das zuständige Departement kann die Bewilligungskompetenz der Gemeinde delegieren. § 32 Absätze 2–5 gelten sinngemäss. 15 
+<sup>1</sup> Sieht ein Strassenprojekt die Einmündung einer öffentlichen Strasse in eine Kantonsstrasse vor, ist vor der Projektbewilligung die Bewilligung der zuständigen Dienststelle einzuholen. Das zuständige Departement kann die Bewilligungskompetenz der Gemeinde delegieren. § 32 Absätze 2–5 gelten sinngemäss.[^art_33-1]
 
-### 2 Für die Einmündung einer privaten Strasse in eine öffentliche Strasse gilt § 32. Die Erstellung oder Änderung der Einmündung bedarf der Bewilligung. Eine Bewilligung ist auch dann erforderlich, wenn eine bestehende Einmündung einem wesentlich grösseren oder andersartigen Verkehr als bisher dienen soll.
+<sup>2</sup> Für die Einmündung einer privaten Strasse in eine öffentliche Strasse gilt § 32. Die Erstellung oder Änderung der Einmündung bedarf der Bewilligung. Eine Bewilligung ist auch dann erforderlich, wenn eine bestehende Einmündung einem wesentlich grösseren oder andersartigen Verkehr als bisher dienen soll.
+
+[^art_33-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ## III. Strassenbau
 
@@ -433,135 +382,118 @@ Strasseneinmündungen
 
 Begriffsbestimmung
 
-### 1 Als Strassenbau gelten Neubau und Änderung von Strassen.
+<sup>1</sup> Als Strassenbau gelten Neubau und Änderung von Strassen.
 
-### 2 Der Strassenbau umfasst Planung, Projektierung und Ausführung.
+<sup>2</sup> Der Strassenbau umfasst Planung, Projektierung und Ausführung.
 
-### 3 Zu den Baukosten zählen alle Aufwendungen für Planung, Projektierung, Landerwerb, Bauarbeiten, Bauleitung, Vermarkung und Vermessung der Strasse.
+<sup>3</sup> Zu den Baukosten zählen alle Aufwendungen für Planung, Projektierung, Landerwerb, Bauarbeiten, Bauleitung, Vermarkung und Vermessung der Strasse.
 
 #### § 35 <a id="art-35"></a>
 
-Schutz von Wohngebieten
+Schutz von Wohngebieten Die Auswirkungen des Verkehrs sind insbesondere in Wohnquartieren gering zu halten. Durch planerische, bauliche und gestalterische Massnahmen ist auf eine angepasste Fahrweise hinzuwirken.
 
-## Die Auswirkungen des Verkehrs sind insbesondere in Wohnquartieren gering zu halten. Durch planerische, bauliche und gestalterische Massnahmen ist auf eine angepasste Fahrweise hinzuwirken.
+#### 13
 
-### § 36 <a id="art-36"></a>
+##### § 36 <a id="art-36"></a>
 
-Eingliederung, Erhaltung schutzwürdiger Lebensräume
+#### Bauliche Massnahmen für schwächere Verkehrsteilnehmer
 
-### 1 Strassen sind in die bauliche und landschaftliche Umgebung einzugliedern. Sie sollen durch ihre Ausmasse oder ihre Gestaltung das Orts- und Landschaftsbild möglichst wenig beeinträchtigen. Wertvolle Bausubstanz ist in der Regel zu erhalten.
+##### § 37 <a id="art-37"></a>
 
-### 2 Die Landschaft und die Lebensräume der Tiere und Pflanzen sind im Sinn des Gesetzes über den Natur- und Landschaftsschutz 16 zu schonen und grundsätzlich zu erhalten.
+<sup>1</sup> Für Fussgänger und Radfahrer sind die erforderlichen Anlagen zu erstellen, wo dies die örtlichen Verhältnisse zulassen.
 
-#### § 37 <a id="art-37"></a>
+<sup>2</sup> Fussgängerübergänge und Fusswege sind behindertengerecht zu gestalten. Die Überquerung breiter, schnell oder stark befahrener Strassen ist zu erleichtern. Auf Unter- und Überführungen ist nach Möglichkeit zu verzichten.
 
-Bauliche Massnahmen für schwächere Verkehrsteilnehmer
+<sup>3</sup> Auf öffentlichen Abstellflächen ist eine angemessene Anzahl Parkfelder für Behinderte vorzusehen und zu kennzeichnen.
 
-### 1 Für Fussgänger und Radfahrer sind die erforderlichen Anlagen zu erstellen, wo dies die örtlichen Verhältnisse zulassen.
+#### Baumaterialien
 
-### 2 Fussgängerübergänge und Fusswege sind behindertengerecht zu gestalten. Die Überquerung breiter, schnell oder stark befahrener Strassen ist zu erleichtern. Auf Unter- und Überführungen ist nach Möglichkeit zu verzichten.
+##### § 38 <a id="art-38"></a>
 
-### 3 Auf öffentlichen Abstellflächen ist eine angemessene Anzahl Parkfelder für Behinderte vorzusehen und zu kennzeichnen.
+Beim Strassenbau sind umweltverträgliche Materialien zu verwenden. Umweltbelastende Stoffe dürfen nur eingesetzt werden, soweit dies aus technischen Gründen notwendig ist und die erforderlichen Sicherheitsmassnahmen getroffen werden.
 
-#### § 38 <a id="art-38"></a>
+#### Koordination mit dem öffentlichen Verkehr
 
-Baumaterialien
+##### § 39 <a id="art-39"></a>
 
-## Beim Strassenbau sind umweltverträgliche Materialien zu verwenden. Umweltbelastende Stoffe dürfen nur eingesetzt werden, soweit dies aus technischen Gründen notwendig ist und die erforderlichen Sicherheitsmassnahmen getroffen werden.
+<sup>1</sup> Die Planungen nach diesem Gesetz und nach dem Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr[^art_39-1] sind auf allen Planungs- und Entscheidungsstufen aufeinander abzustimmen. Beim Strassenbau sind mögliche Verkehrsleistungen des öffentlichen Verkehrs zu berücksichtigen.[^art_39-2]
 
-### § 39 <a id="art-39"></a>
+<sup>2</sup> Strassen sind so auszugestalten, dass die Planungsziele des öffentlichen Verkehrs erreicht werden können.
 
-Koordination mit dem öffentlichen Verkehr
+<sup>3</sup> Bestehende Strassen sind den Bedürfnissen des öffentlichen Verkehrs anzupassen, soweit dies möglich und für die Erreichung der Planungsziele des öffentlichen Verkehrs erforderlich ist.
 
-### 1 Die Planungen nach diesem Gesetz und nach dem Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr 17 sind auf allen Planungs- und Entscheidungsstufen aufeinander abzustimmen. Beim Strassenbau sind mögliche Verkehrsleistungen des öffentlichen Verkehrs zu berücksichtigen. 18 
+<sup>4</sup> Zugunsten des öffentlichen Verkehrs sind flankierende Massnahmen zu treffen.
 
-### 2 Strassen sind so auszugestalten, dass die Planungsziele des öffentlichen Verkehrs erreicht werden können.
+[^art_39-1]: SRL Nr. 775
+[^art_39-2]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
-### 3 Bestehende Strassen sind den Bedürfnissen des öffentlichen Verkehrs anzupassen, soweit dies möglich und für die Erreichung der Planungsziele des öffentlichen Verkehrs erforderlich ist.
+##### § 40 <a id="art-40"></a>
 
-### 4 Zugunsten des öffentlichen Verkehrs sind flankierende Massnahmen zu treffen.
+14
 
-#### § 40 <a id="art-40"></a>
+<sup>2</sup> Grundeigentum ist schonend zu beanspruchen. Der Grundeigentümer ist vorgängig zu benachrichtigen, sofern dies zeitlich möglich ist.
 
-Vorübergehende Beanspruchung von privatem Grundeigentum
+<sup>3</sup> Der durch solche Vorkehren entstandene Schaden ist zu ersetzen. Im Streitfall wird die Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgelegt. Schadenersatzforderungen verjähren innert Jahresfrist seit Kenntnis des Schadens, spätestens aber nach Ablauf von fünf Jahren seit dem schädigenden Ereignis.
 
-### 1 Privates Grundeigentum darf für folgende vorübergehende Vorkehren beansprucht werden, sofern diese sonst nicht oder nur mit unverhältnismässigem Aufwand getroffen werden können:
+<sup>4</sup> Das Anbringen von Zeichen und Einrichtungen auf privatem Grund richtet sich nach dem Planungs- und Baugesetz.
 
-## a. Massnahmen zur Vorbereitung von Planung und Projektierung wie Begehungen, Planaufnahmen, Vermessungen, Bodenuntersuchungen und Aussteckungen,
+##### § 41 <a id="art-41"></a>
 
-## b. Bau- und Unterhaltsmassnahmen,
+Massnahmen zum Schutz der Strasse und des Verkehrs Zum Schutz der Strasse und des Verkehrs vor nachteiligen Einwirkungen von Naturereignissen, insbesondere Schneeverwehungen, Steinschlag, Erdrutschen und Überschwemmungen, haben die Eigentümer von benachbarten Grundstücken die erforderlichen Einrichtungen zu dulden.
 
-## c. Aufrechterhaltung des Verkehrs,
-
-## d. Schneeräumung und -ablagerung,
-
-## e. Massnahmen zur Abwendung von Gefahren für Strasse und Verkehr.
-
-### 2 Grundeigentum ist schonend zu beanspruchen. Der Grundeigentümer ist vorgängig zu benachrichtigen, sofern dies zeitlich möglich ist.
-
-### 3 Der durch solche Vorkehren entstandene Schaden ist zu ersetzen. Im Streitfall wird die Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgelegt. Schadenersatzforderungen verjähren innert Jahresfrist seit Kenntnis des Schadens, spätestens aber nach Ablauf von fünf Jahren seit dem schädigenden Ereignis.
-
-### 4 Das Anbringen von Zeichen und Einrichtungen auf privatem Grund richtet sich nach dem Planungs- und Baugesetz.
-
-#### § 41 <a id="art-41"></a>
-
-Massnahmen zum Schutz der Strasse und des Verkehrs
-
-## Zum Schutz der Strasse und des Verkehrs vor nachteiligen Einwirkungen von Naturereignissen, insbesondere Schneeverwehungen, Steinschlag, Erdrutschen und Überschwemmungen, haben die Eigentümer von benachbarten Grundstücken die erforderlichen Einrichtungen zu dulden.
-
-### § 42 <a id="art-42"></a>
+##### § 42 <a id="art-42"></a>
 
 Wasserabfluss
 
-### 1 Ausserhalb der Bauzone ist das von der Strasse natürlich abfliessende Wasser vom Eigentümer des anstossenden Grundstücks entschädigungslos aufzunehmen. Innerhalb bestehender Bauzonen hat der Strasseneigentümer für die Entwässerung zu sorgen. Werden Grundstücke entlang bestehender Strassen neu in die Bauzone aufgenommen und muss bei ihrer Überbauung eine Strassenentwässerung erstellt oder ausgebaut werden, tragen die Eigentümer der an die Strasse grenzenden Grundstücke die Kosten.
+<sup>1</sup> Ausserhalb der Bauzone ist das von der Strasse natürlich abfliessende Wasser vom Eigentümer des anstossenden Grundstücks entschädigungslos aufzunehmen. Innerhalb bestehender Bauzonen hat der Strasseneigentümer für die Entwässerung zu sorgen. Werden Grundstücke entlang bestehender Strassen neu in die Bauzone aufgenommen und muss bei ihrer Überbauung eine Strassenentwässerung erstellt oder ausgebaut werden, tragen die Eigentümer der an die Strasse grenzenden Grundstücke die Kosten.
 
-### 2 Verändert der Anstösser die Abflussverhältnisse auf seinem Grundstück, hat er dafür zu sorgen, dass die Strasse nicht beeinträchtigt wird.
+<sup>2</sup> Verändert der Anstösser die Abflussverhältnisse auf seinem Grundstück, hat er dafür zu sorgen, dass die Strasse nicht beeinträchtigt wird.
 
-### 3 Die Aufnahme des Wassers aus Strassenentwässerungsanlagen hat der Eigentümer des anstossenden
-
-## Grundstücks gegen Entschädigung zu dulden. Vorbehalten bleiben besondere Vereinbarungen und Verpflichtungen.
+<sup>3</sup> Die Aufnahme des Wassers aus Strassenentwässerungsanlagen hat der Eigentümer des anstossenden Grundstücks gegen Entschädigung zu dulden. Vorbehalten bleiben besondere Vereinbarungen und Verpflichtungen.
 
 ### 2. Kantonsstrassen
 
-#### § 43 <a id="art-43"></a>
+#### 15
 
-Erstellung, Hoheit und Eigentum
+##### § 43 <a id="art-43"></a>
 
-## Die Kantonsstrassen werden vom Staat erstellt und stehen in seinem Eigentum und unter seiner Hoheit. Vorbehalten bleiben besondere Rechtsverhältnisse.
+##### § 44[^art_44-1] <a id="art-44"></a>
 
-## § 44 18a <a id="art-44"></a>
+[^art_44-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
-§ 45 18b        Bauprogramm
+#### Bauprogramm
 
-### 1 Der Grosse Rat beschliesst ein Bauprogramm für die Kantonsstrassen. Dieses bezeichnet alle Bauvorhaben, die in der Programmperiode geplant, ausgeführt oder fortgesetzt werden sollen.
+##### § 45[^art_45-1] <a id="art-45"></a>
 
-### 2 Das Bauprogramm bezeichnet anhand von Übersichtsplänen und Beschreibungen die Linienführung, den Ausbaustandard in den Grundzügen und die mutmasslichen Kosten der Bauvorhaben. Kleinere Bauvorhaben können in Sammelrubriken zusammengefasst werden.
+<sup>1</sup> Der Kantonsrat beschliesst ein Bauprogramm für die Kantonsstrassen. Dieses bezeichnet alle Bauvorhaben, die in der Programmperiode geplant, ausgeführt oder fortgesetzt werden sollen.
 
-### 3 Im Besonderen stellt das Bauprogramm die Umsetzung der im kantonalen Radroutenkonzept 1994 aufgezeigten Massnahmen sicher, sodass die darin enthaltenen Radwege bis Ende 2013 zu 90 Prozent ihrer Gesamtlänge realisiert sind. Die Prioritäten richten sich nach den Kriterien des Konzeptes. Für die Radfahrerinnen und Radfahrer sind damit sichere, zusammenhängende, direkte und attraktive Pendlerverbindungen, Schul- und Arbeitswege zu gestalten.
+<sup>2</sup> Das Bauprogramm bezeichnet anhand von Übersichtsplänen und Beschreibungen die Linienführung, den Ausbaustandard in den Grundzügen und die mutmasslichen Kosten der Bauvorhaben. Kleinere Bauvorhaben können in Sammelrubriken zusammengefasst werden.
 
-### 4 Die betroffenen Gemeinden und die interessierten Regionalplanungsverbände können sich vernehmen lassen; dabei können weitere Interessierte über ihre Gemeinden Vorschläge und Anregungen einbringen. Diese Möglichkeit ist von der Gemeinde auf geeignete Weise bekanntzugeben.
+<sup>3</sup> Im Besonderen stellt das Bauprogramm die Umsetzung der im kantonalen Radroutenkonzept 1994 aufgezeigten Massnahmen sicher, sodass die darin enthaltenen Radwege bis Ende 2013 zu 90 Prozent ihrer Gesamtlänge realisiert sind. Die Prioritäten richten sich nach den Kriterien des Konzeptes. Für die Radfahrerinnen und Radfahrer sind damit sichere, zusammenhängende, direkte und attraktive Pendlerverbindungen, Schul- und Arbeitswege zu gestalten.
 
-### 5 Das Bauprogramm ist mindestens alle vier Jahre zu überarbeiten. Allfällige Änderungen oder Ergänzungen sind neu zu beschliessen.
+<sup>4</sup> Die betroffenen Gemeinden und die interessierten Regionalplanungsverbände können sich vernehmen lassen; dabei können weitere Interessierte über ihre Gemeinden Vorschläge und Anregungen einbringen. Diese Möglichkeit ist von der Gemeinde auf geeignete Weise bekanntzugeben.
 
-§ 46 19         Baubeschluss
+<sup>5</sup> Das Bauprogramm ist mindestens alle vier Jahre zu überarbeiten. Allfällige Änderungen oder Ergänzungen sind neu zu beschliessen.
 
-### 1 Gestützt auf das Bauprogramm beschliesst der Regierungsrat oder, bei vereinfachten Projektbewilligungsverfahren, das zuständige Departement im Rahmen der verfügbaren Kredite die einzelnen Bauvorhaben. Erreichen die damit bewilligten Kosten die Höhe von 3 Millionen Franken, ist dafür der Grosse Rat zuständig. 19a 
+[^art_45-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-### 2 Wird ein Bauvorhaben aufgeteilt, sind die Kosten des im Bauprogramm beschriebenen Projekts für die Baubeschlusskompetenz massgebend.
+##### § 46[^art_46-1] <a id="art-46"></a>
 
-### 3 Der Regierungsrat räumt den Gemeinden vor dem Baubeschluss die Möglichkeit ein, sich vernehmen zu lassen. 19b 
+16
 
-### 4 Die Verwaltungsgerichtsbeschwerde gegen Baubeschlüsse nach Absatz 1 ist ausgeschlossen.
+<sup>4</sup> Die Verwaltungsgerichtsbeschwerde gegen Baubeschlüsse nach Absatz 1 ist ausgeschlossen.
 
-#### § 47 <a id="art-47"></a>
+[^art_46-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+
+##### § 47 <a id="art-47"></a>
 
 Kosten
 
-### 1 Der Staat trägt die Kosten für den Kantonsstrassenbau. Vorbehalten bleiben die §§ 32 Absatz 5 und 42 Absatz 1.
+<sup>1</sup> Der Staat trägt die Kosten für den Kantonsstrassenbau. Vorbehalten bleiben die §§ 32 Absatz 5 und 42 Absatz 1.
 
-### 2 Wird auf Verlangen von Gemeinden oder Privaten eine Ausführung beschlossen, die über den erforderlichen Standard hinausgeht, haben sie die Mehrkosten selber zu bezahlen.
+<sup>2</sup> Wird auf Verlangen von Gemeinden oder Privaten eine Ausführung beschlossen, die über den erforderlichen Standard hinausgeht, haben sie die Mehrkosten selber zu bezahlen.
 
-### 3 Sind wegen Bauten und Anlagen, die ein grosses Verkehrsaufkommen mit sich bringen, wie Einkaufszentren, Parkhäuser, Industrie- und Gewerbebetriebe, Lagerhäuser, Kiesgruben, Deponien, Geschäfts- und Bürobauten, Hotels, Vergnügungszentren oder Grossüberbauungen, Kantonsstrassen zu erstellen oder zu ändern, sind die dadurch entstehenden Kosten ganz oder teilweise den Verursachern zu überbinden.
+<sup>3</sup> Sind wegen Bauten und Anlagen, die ein grosses Verkehrsaufkommen mit sich bringen, wie Einkaufszentren, Parkhäuser, Industrie- und Gewerbebetriebe, Lagerhäuser, Kiesgruben, Deponien, Geschäfts- und Bürobauten, Hotels, Vergnügungszentren oder Grossüberbauungen, Kantonsstrassen zu erstellen oder zu ändern, sind die dadurch entstehenden Kosten ganz oder teilweise den Verursachern zu überbinden.
 
 ### 3. Gemeindestrassen
 
@@ -569,97 +501,100 @@ Kosten
 
 Erstellung, Hoheit und Eigentum
 
-### 1 Die Gemeindestrassen werden von der Gemeinde erstellt und stehen unter ihrer Hoheit. Sie stehen unter Vorbehalt besonderer Rechtsverhältnisse im Eigentum der Gemeinde.
+<sup>1</sup> Die Gemeindestrassen werden von der Gemeinde erstellt und stehen unter ihrer Hoheit. Sie stehen unter Vorbehalt besonderer Rechtsverhältnisse im Eigentum der Gemeinde.
 
-### 2 Der Regierungsrat kann eine Gemeinde zum Bau einer Gemeindestrasse verpflichten, wenn die Strasse auch für eine andere Gemeinde von wesentlicher Bedeutung ist und das Verkehrsinteresse einen durchgehenden Strassenzug erfordert.
+<sup>2</sup> Der Regierungsrat kann eine Gemeinde zum Bau einer Gemeindestrasse verpflichten, wenn die Strasse auch für eine andere Gemeinde von wesentlicher Bedeutung ist und das Verkehrsinteresse einen durchgehenden Strassenzug erfordert.
 
-§ 49 20         Kommunaler Erschliessungsrichtplan
+#### § 49[^art_49-1] <a id="art-49"></a>
 
-## Der kommunale Erschliessungsrichtplan gemäss § 40 des Planungs- und Baugesetzes enthält die bestehenden und die geplanten Gemeindestrassen.
+Kommunaler Erschliessungsrichtplan Der kommunale Erschliessungsrichtplan gemäss § 40 des Planungs- und Baugesetzes enthält die bestehenden und die geplanten Gemeindestrassen.
 
-§ 50 21         Baubeschluss
+[^art_49-1]: Fassung gemäss Änderung des Planungs- und Baugesetzes vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201). 
 
-### 1 Die Gemeinde beschliesst den Bau von Gemeindestrassen aufgrund des bewilligten Strassenprojekts und gestützt auf den Kreditbeschluss nach Massgabe des kommunalen Rechts. 21a 
+#### 17
 
-### 2 Die Verwaltungsgerichtsbeschwerde gegen Baubeschlüsse nach Absatz 1 ist ausgeschlossen.
+##### § 50[^art_50-1] <a id="art-50"></a>
 
-#### § 51 <a id="art-51"></a>
+<sup>2</sup> Die Verwaltungsgerichtsbeschwerde gegen Baubeschlüsse nach Absatz 1 ist ausgeschlossen.
+
+[^art_50-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+
+##### § 51 <a id="art-51"></a>
 
 Kosten und Beiträge
 
-### 1 Die Kosten für den Bau von Gemeindestrassen trägt unter Vorbehalt der nachfolgenden Bestimmungen die
+<sup>1</sup> Die Kosten für den Bau von Gemeindestrassen trägt unter Vorbehalt der nachfolgenden Bestimmungen die Gemeinde.
 
-## Gemeinde.
+<sup>2</sup> Die Gemeinde kann die Kosten für den Bau von Gemeindestrassen nach dem Perimeterverfahren ganz oder teilweise den Interessierten überbinden.
 
-### 2 Die Gemeinde kann die Kosten für den Bau von Gemeindestrassen nach dem Perimeterverfahren ganz oder teilweise den Interessierten überbinden.
+<sup>3</sup> Sind wegen Bauten und Anlagen, die ein grosses Verkehrsaufkommen mit sich bringen, wie Einkaufszentren, Parkhäuser, Industrie- und Gewerbebetriebe, Lagerhäuser, Kiesgruben, Deponien, Geschäfts- und Bürobauten, Hotels, Vergnügungszentren oder Grossüberbauungen, Gemeindestrassen zu erstellen oder zu ändern, sind die dadurch entstehenden Kosten ganz oder teilweise den Verursachern zu überbinden.
 
-### 3 Sind wegen Bauten und Anlagen, die ein grosses Verkehrsaufkommen mit sich bringen, wie Einkaufszentren, Parkhäuser, Industrie- und Gewerbebetriebe, Lagerhäuser, Kiesgruben, Deponien, Geschäfts- und Bürobauten, Hotels, Vergnügungszentren oder Grossüberbauungen, Gemeindestrassen zu erstellen oder zu ändern, sind die dadurch entstehenden Kosten ganz oder teilweise den Verursachern zu überbinden.
-
-#### § 52 <a id="art-52"></a>
+##### § 52 <a id="art-52"></a>
 
 Staatsbeiträge bei ausserordentlichen Naturereignissen
 
-### 1 Der Kanton kann an den Bau von Gemeindestrassen Beiträge leisten, wenn Strassen durch ausserordentliche Naturereignisse gefährdet oder beschädigt werden und die Kosten für die Gemeinde und die Grundeigentümer nicht tragbar sind.
+<sup>1</sup> Der Kanton kann an den Bau von Gemeindestrassen Beiträge leisten, wenn Strassen durch ausserordentliche Naturereignisse gefährdet oder beschädigt werden und die Kosten für die Gemeinde und die Grundeigentümer nicht tragbar sind.
 
-### 2 Der Regierungsrat regelt das Nähere. Er legt die Beiträge fest. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen. 22 
+<sup>2</sup> Der Regierungsrat regelt das Nähere. Er legt die Beiträge fest. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.[^art_52-1]
 
-#### § 53 <a id="art-53"></a>
+[^art_52-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+
+##### § 53 <a id="art-53"></a>
 
 Beiträge anderer Gemeinden
 
-### 1 Gemeinden leisten einen angemessenen Beitrag an den Bau von Gemeindestrassen, die nicht in ihrem Gebiet liegen, an denen sie aber ein besonderes Interesse haben.
+<sup>1</sup> Gemeinden leisten einen angemessenen Beitrag an den Bau von Gemeindestrassen, die nicht in ihrem Gebiet liegen, an denen sie aber ein besonderes Interesse haben.
 
-### 2 Können sich die Gemeinden nicht einigen, setzt der Regierungsrat die Beiträge fest. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen. 23 
+<sup>2</sup> Können sich die Gemeinden nicht einigen, setzt der Regierungsrat die Beiträge fest. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.[^art_53-1]
+
+[^art_53-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
 ### 4. Güterstrassen
 
 #### § 54 <a id="art-54"></a>
 
-Erstellung, Hoheit und Eigentum
+18
 
-### 1 Die Güterstrassen werden von der Strassengenossenschaft erstellt und stehen in ihrem Eigentum. Vorbehalten bleiben besondere Rechtsverhältnisse.
+#### Baubeschluss
 
-### 2 Die Gemeinde übt die hoheitlichen Befugnisse aus. 23a
+##### § 55[^art_55-1] <a id="art-55"></a>
 
-§ 55 24         Baubeschluss
+<sup>1</sup> Der Bau von Güterstrassen wird von der Strassengenossenschaft beschlossen. Vorbehalten bleiben die Projektbewilligung und der Kreditbeschluss.
 
-### 1 Der Bau von Güterstrassen wird von der Strassengenossenschaft beschlossen. Vorbehalten bleiben die Projektbewilligung und der Kreditbeschluss.
+<sup>2</sup> Der Bau durch die Strassengenossenschaft gilt als beschlossen, wenn mindestens ein Drittel der Grundeigentümer, denen zugleich mehr als die Hälfte des beteiligten Bodens gehört, dem Bau zustimmt. Grundeigentümer, die an der Beschlussfassung nicht mitwirken, gelten als zustimmend.
 
-### 2 Der Bau durch die Strassengenossenschaft gilt als beschlossen, wenn mindestens ein Drittel der
+<sup>3</sup> Die Gemeinde kann, wenn das öffentliche Interesse es erfordert, Güterstrassen bauen, sofern die Grundeigentümer sich nicht einigen und einer von ihnen ein Gesuch stellt. Die Gemeinde entscheidet nach dem Auflage- und Einspracheverfahren (§ 71a Abs. 2 und 3) über das Gesuch und über das Projekt. Sie kann vorweg auch nur über das Gesuch befinden.[^art_55-2]
 
-## Grundeigentümer, denen zugleich mehr als die Hälfte des beteiligten Bodens gehört, dem Bau zustimmt. Grundeigentümer, die an der Beschlussfassung nicht mitwirken, gelten als zustimmend.
+<sup>4</sup> Die Gemeinde kann Güterstrassen gegen den Willen privater Grundeigentümer selber bauen, wenn das öffentliche Interesse es erfordert. Sie entscheidet nach dem Auflage- und Einspracheverfahren (§ 71a Abs. 2 und 3) über den Bau und über das von ihr erstellte Projekt.[^art_55-3]
 
-### 3 Die Gemeinde kann, wenn das öffentliche Interesse es erfordert, Güterstrassen bauen, sofern die Grundeigentümer sich nicht einigen und einer von ihnen ein Gesuch stellt. Die Gemeinde entscheidet nach dem Auflage- und Einspracheverfahren (§ 71a Abs. 2 und 3) über das Gesuch und über das Projekt. Sie kann vorweg auch nur über das Gesuch befinden. 24a 
+<sup>5</sup> Die Verwaltungsgerichtsbeschwerde gegen Baubeschlüsse der Strassengenossenschaft oder der Gemeinde zu Güterstrassen ist ausgeschlossen.[^art_55-4]
 
-### 4 Die Gemeinde kann Güterstrassen gegen den Willen privater Grundeigentümer selber bauen, wenn das öffentliche Interesse es erfordert. Sie entscheidet nach dem Auflage- und Einspracheverfahren (§ 71a Abs. 2 und 3) über den Bau und über das von ihr erstellte Projekt. 24a 
+[^art_55-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_55-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_55-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_55-4]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### 5 Die Verwaltungsgerichtsbeschwerde gegen Baubeschlüsse der Strassengenossenschaft oder der Gemeinde zu Güterstrassen ist ausgeschlossen. 24a 
+#### Verpflichtung zur Gründung einer Strassengenossenschaft
 
-#### § 56 <a id="art-56"></a>
+##### § 56 <a id="art-56"></a>
 
-Verpflichtung zur Gründung einer Strassengenossenschaft
+<sup>1</sup> Die Gemeinde kann die interessierten Grundeigentümer zur Gründung einer Strassengenossenschaft oder zum Beitritt zu einer bestehenden Genossenschaft verpflichten.[^art_56-1]
 
-### 1 Die Gemeinde kann die interessierten Grundeigentümer zur Gründung einer Strassengenossenschaft oder zum Beitritt zu einer bestehenden Genossenschaft verpflichten. 24b 
+<sup>2</sup> Mit dem Eintritt der Rechtskraft des Verpflichtungsentscheids gilt die Beitrittserklärung als abgegeben.
 
-### 2 Mit dem Eintritt der Rechtskraft des Verpflichtungsentscheids gilt die Beitrittserklärung als abgegeben.
+<sup>3</sup> Der Regierungsrat regelt das Verfahren.
 
-### 3 Der Regierungsrat regelt das Verfahren.
+[^art_56-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-#### § 57 <a id="art-57"></a>
+#### 19
 
-Kosten
+##### § 57 <a id="art-57"></a>
 
-### 1 Die Kosten für den Bau von Güterstrassen trägt unter Vorbehalt der nachfolgenden Bestimmungen die Strassengenossenschaft.
+<sup>4</sup> Erstellt die Gemeinde als Eigentümerin oder Dienstbarkeitsberechtigte eine Güterstrasse, hat sie von den interessierten Grundeigentümern im Perimeterverfahren Beiträge an die Baukosten von mindestens 10 Prozent im Berggebiet, 15 Prozent in der voralpinen Hügelzone und 20 Prozent im Talgebiet zu erheben.
 
-### 2 Die Gemeinde leistet Beiträge an die Kosten für den Bau von Güterstrassen.
+<sup>5</sup> Die Gemeinde kann die gemäss den Absätzen 3 und 4 auf die einzelnen Grundeigentümer entfallenden Beiträge herabsetzen oder erlassen, wenn der einzelne Grundeigentümer durch die Beitragsleistung übermässig stark belastet würde.
 
-### 3 Die Gemeinde verteilt die Kosten nach dem Perimeterverfahren auf die interessierten Grundeigentümer, sofern sich diese nicht einigen. 24c 
-
-### 4 Erstellt die Gemeinde als Eigentümerin oder Dienstbarkeitsberechtigte eine Güterstrasse, hat sie von den interessierten Grundeigentümern im Perimeterverfahren Beiträge an die Baukosten von mindestens 10 Prozent im Berggebiet, 15 Prozent in der voralpinen Hügelzone und 20 Prozent im Talgebiet zu erheben.
-
-### 5 Die Gemeinde kann die gemäss den Absätzen 3 und 4 auf die einzelnen Grundeigentümer entfallenden Beiträge herabsetzen oder erlassen, wenn der einzelne Grundeigentümer durch die Beitragsleistung übermässig stark belastet würde.
-
-### 6 Besondere Regelungen über die Beiträge von Bund, Kanton und Gemeinden bleiben vorbehalten.
+<sup>6</sup> Besondere Regelungen über die Beiträge von Bund, Kanton und Gemeinden bleiben vorbehalten.
 
 ### 5. Privatstrassen
 
@@ -667,37 +602,42 @@ Kosten
 
 Erstellung, Hoheit und Eigentum
 
-### 1 Privatstrassen werden von den privaten Grundeigentümern oder der Strassengenossenschaft erstellt. Sie stehen in der Regel im Eigentum des Erstellers.
+<sup>1</sup> Privatstrassen werden von den privaten Grundeigentümern oder der Strassengenossenschaft erstellt. Sie stehen in der Regel im Eigentum des Erstellers.
 
-### 2 Die Gemeinde übt die hoheitlichen Befugnisse aus. 24d
+<sup>2</sup> Die Gemeinde übt die hoheitlichen Befugnisse aus.[^art_58-1]
 
-§ 59 25         Baubeschluss
+[^art_58-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### 1 Die Grundeigentümer beschliessen über den Bau von Privatstrassen nach den bewilligten Projekten.
+#### § 59[^art_59-1] <a id="art-59"></a>
 
-### 2 Die Gemeinde kann, wenn das öffentliche Interesse es erfordert, Privatstrassen bauen, sofern die Grundeigentümer sich nicht einigen und ein Gesuch vorliegt. Die Gemeinde entscheidet nach dem Auflage- und Einspracheverfahren (§ 71a Abs. 2 und 3) über das Gesuch und über das Projekt. Sie kann vorweg auch nur über das Gesuch befinden.
+Baubeschluss
 
-### 3 Die Gemeinde kann Privatstrassen gegen den Willen privater Grundeigentümer selber bauen, wenn das öffentliche Interesse es erfordert. Sie entscheidet nach dem Auflage- und Einspracheverfahren (§ 71a Abs. 2 und 3) über den Bau und über das von ihr erstellte Projekt.
+<sup>1</sup> Die Grundeigentümer beschliessen über den Bau von Privatstrassen nach den bewilligten Projekten.
+
+<sup>2</sup> Die Gemeinde kann, wenn das öffentliche Interesse es erfordert, Privatstrassen bauen, sofern die Grundeigentümer sich nicht einigen und ein Gesuch vorliegt. Die Gemeinde entscheidet nach dem Auflage- und Einspracheverfahren (§ 71a Abs. 2 und 3) über das Gesuch und über das Projekt. Sie kann vorweg auch nur über das Gesuch befinden.
+
+<sup>3</sup> Die Gemeinde kann Privatstrassen gegen den Willen privater Grundeigentümer selber bauen, wenn das öffentliche Interesse es erfordert. Sie entscheidet nach dem Auflage- und Einspracheverfahren (§ 71a Abs. 2 und 3) über den Bau und über das von ihr erstellte Projekt.
+
+[^art_59-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 #### § 60 <a id="art-60"></a>
 
-Verpflichtung zur Gründung einer Strassengenossenschaft
+20
 
-### 1 Die Gemeinde kann die interessierten Grundeigentümer zur Gründung einer Strassengenossenschaft oder zum Beitritt zu einer bestehenden Genossenschaft verpflichten. 25a 
-
-### 2 Mit dem Eintritt der Rechtskraft des Verpflichtungsentscheids gilt die Beitrittserklärung als abgegeben.
-
-### 3 Der Regierungsrat regelt das Verfahren.
+<sup>3</sup> Der Regierungsrat regelt das Verfahren.
 
 #### § 61 <a id="art-61"></a>
 
 Kosten
 
-### 1 Die interessierten Grundeigentümer tragen die Kosten für den Bau von Privatstrassen. Sofern sie sich nicht einigen, verteilt die Gemeinde die Kosten nach dem Perimeterverfahren. 25b 
+<sup>1</sup> Die interessierten Grundeigentümer tragen die Kosten für den Bau von Privatstrassen. Sofern sie sich nicht einigen, verteilt die Gemeinde die Kosten nach dem Perimeterverfahren.[^art_61-1]
 
-### 2 Die Gemeinde kann Beiträge leisten, sofern ein öffentliches Interesse besteht.
+<sup>2</sup> Die Gemeinde kann Beiträge leisten, sofern ein öffentliches Interesse besteht.
 
-### 3 Die Gemeinde kann in den Fällen gemäss § 59 Absätze 2 und 3 von den Beteiligten vor Beginn der Arbeit für den gesamten Betrag der mutmasslichen Kosten Vorschüsse oder Sicherheiten verlangen. 25b 
+<sup>3</sup> Die Gemeinde kann in den Fällen gemäss § 59 Absätze 2 und 3 von den Beteiligten vor Beginn der Arbeit für den gesamten Betrag der mutmasslichen Kosten Vorschüsse oder Sicherheiten verlangen.[^art_61-2]
+
+[^art_61-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_61-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ## IV. Planung und Projektierung
 
@@ -707,197 +647,222 @@ Kosten
 
 Gemeinsame Bestimmungen
 
-### 1 Die Strassen- und Baulinienpläne dienen dazu, den Strassenraum zu gestalten oder Gelände für geplante Strassen freizuhalten.
+<sup>1</sup> Die Strassen- und Baulinienpläne dienen dazu, den Strassenraum zu gestalten oder Gelände für geplante Strassen freizuhalten.
 
-### 2 Der Regierungsrat kann die Strassenverwaltungsbehörde verpflichten, Strassen- oder Baulinienpläne auszuarbeiten, wenn das öffentliche Interesse es erfordert.
+<sup>2</sup> Der Regierungsrat kann die Strassenverwaltungsbehörde verpflichten, Strassen- oder Baulinienpläne auszuarbeiten, wenn das öffentliche Interesse es erfordert.
 
 #### § 63 <a id="art-63"></a>
 
 Strassenplan
 
-### 1 Die Strassenverwaltungsbehörde kann Strassenpläne ausarbeiten.
+<sup>1</sup> Die Strassenverwaltungsbehörde kann Strassenpläne ausarbeiten.
 
-### 2 Der Strassenplan enthält insbesondere die Linienführung der Strasse und ihre Hauptabmessungen. Innerhalb der Bauzonen sind Baulinien festzulegen.
+<sup>2</sup> Der Strassenplan enthält insbesondere die Linienführung der Strasse und ihre Hauptabmessungen. Innerhalb der Bauzonen sind Baulinien festzulegen.
 
-### 3 Im Strassenplan sind jene Flächen speziell zu bezeichnen, für die das Gemeinwesen das Enteignungsrecht mit der Genehmigung des Plans erhalten will. 26 
+<sup>3</sup> Im Strassenplan sind jene Flächen speziell zu bezeichnen, für die das Gemeinwesen das Enteignungsrecht mit der Genehmigung des Plans erhalten will.[^art_63-1]
+
+[^art_63-1]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
 #### § 64 <a id="art-64"></a>
 
-Baulinienplan
+21
 
-### 1 Die Strassenverwaltungsbehörde hat bei der Planung und Projektierung neuer Strassen innerhalb der Bauzonen Baulinien vorzusehen. Sie ist ferner befugt, ausserhalb der Bauzonen oder entlang von bestehenden Strassen Baulinien vorzusehen.
+<sup>2</sup> Der Baulinienplan kann für Bauten und Anlagen über und unter dem Erdboden, für einzelne Stockwerke sowie für bestehende und neue Bauten und Anlagen unterschiedliche Baulinien festlegen. Er kann weiter vorsehen, dass an die Baulinie zu bauen ist.
 
-### 2 Der Baulinienplan kann für Bauten und Anlagen über und unter dem Erdboden, für einzelne Stockwerke sowie für bestehende und neue Bauten und Anlagen unterschiedliche Baulinien festlegen. Er kann weiter vorsehen, dass an die Baulinie zu bauen ist.
+#### § 65<sup>56</sup> <a id="art-6556"></a>
 
-§ 65 27         Vorprüfung, Auflage, Einsprachen
+Vorprüfung, Auflage, Einsprachen
 
-### 1 Strassenpläne für Gemeinde-, Güter- und Privatstrassen sind vor der öffentlichen Auflage dem zuständigen Departement zur Vorprüfung einzureichen.
+<sup>1</sup> Strassenpläne für Gemeinde-, Güter- und Privatstrassen sind vor der öffentlichen Auflage dem zuständigen Departement zur Vorprüfung einzureichen.
 
-### 2 Die Strassen- oder Baulinienpläne sind während 30 Tagen öffentlich aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen. 27a 
+<sup>2</sup> Die Strassen- oder Baulinienpläne sind während 30 Tagen öffentlich aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.<sup>57</sup>
 
-### 3 Den betroffenen Grundeigentümern ist durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz bei Kantonsstrassen und durch die Gemeinde bei den übrigen Strassen die öffentliche Auflage der Strassen- und Baulinienpläne mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist bekannt zu geben. 27a 
+<sup>3</sup> Den betroffenen Grundeigentümern ist durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz bei Kantonsstrassen und durch die Gemeinde bei den übrigen Strassen die öffentliche Auflage der Strassen- und Baulinienpläne mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist bekannt zu geben.<sup>58</sup>
 
-### 4 Einsprachen sind während der Auflagefrist mit einem Antrag und dessen Begründung schriftlich bei der in der öffentlichen Bekanntmachung angegebenen Stelle einzureichen. 27a 
+<sup>4</sup> Einsprachen sind während der Auflagefrist mit einem Antrag und dessen Begründung schriftlich bei der in der öffentlichen Bekanntmachung angegebenen Stelle einzureichen.<sup>59</sup>
 
-### 5 Die Instruktionsinstanz prüft die Einsprachen bei Kantonsstrassen, die Gemeinde bei den übrigen Strassen. Sie versuchen, die Einsprachen gütlich zu erledigen. 27a 
+<sup>5</sup> Die Instruktionsinstanz prüft die Einsprachen bei Kantonsstrassen, die Gemeinde bei den übrigen Strassen. Sie versuchen, die Einsprachen gütlich zu erledigen.<sup>60</sup>
 
-§ 66 28         Entscheid, Genehmigung
+#### § 66<sup>61</sup> <a id="art-6661"></a>
 
-### 1 Der Regierungsrat entscheidet bei Kantonsstrassen nach Anhörung der Gemeinde über den Strassen- oder Baulinienplan und allfällige gegen den Plan gerichtete Einsprachen. Die Gemeinde entscheidet bei den übrigen Strassen. 28a 
+Entscheid, Genehmigung
 
-### 2 Die Gemeinde übermittelt dem Regierungsrat den Strassenplan in der beschlossenen Fassung und dem zugehörigen Entscheid zur Genehmigung. Der Regierungsrat entscheidet mit der Genehmigung gleichzeitig über allfällige gegen den Entscheid der Gemeinde über den Strassenplan zulässige Verwaltungsbeschwerden.
+<sup>1</sup> Der Regierungsrat entscheidet bei Kantonsstrassen nach Anhörung der Gemeinde über den Strassen- oder Baulinienplan und allfällige gegen den Plan gerichtete Einsprachen. Die Gemeinde entscheidet bei den übrigen Strassen.<sup>62</sup>
 
-28a
+<sup>2</sup> Die Gemeinde übermittelt dem Regierungsrat den Strassenplan in der beschlossenen Fassung und dem zugehörigen Entscheid zur Genehmigung. Der Regierungsrat entscheidet mit der Genehmigung gleichzeitig über allfällige gegen den Entscheid der Gemeinde über den Strassenplan zulässige Verwaltungsbeschwerden.<sup>63</sup>
 
-### 3 Der Entscheid des Regierungsrates nach Absatz 2 kann mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit der Regierungsrat über die Beschwerden befindet oder Anordnungen trifft, an deren Änderung oder Aufhebung ein schutzwürdiges Interesse besteht.
+<sup>3</sup> Der Entscheid des Regierungsrates nach Absatz 2 kann mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit der Regierungsrat über die Beschwerden befindet oder Anordnungen trifft, an deren Änderung oder Aufhebung ein schutzwürdiges Interesse besteht.
 
-### 4 Wird im Strassenplan durch entsprechende Bezeichnung das Enteignungsrecht beansprucht, erhalten bei Kantonsstrassen der Staat, bei den übrigen Strassen die Gemeinde oder die zuständige Genossenschaft dieses Recht mit dem Entscheid nach Absatz 1 oder mit der Genehmigung nach Absatz 2.
+<sup>56</sup> <sup>Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).</sup>
 
-§ 66a 29       Koordination, Veröffentlichung
+<sup>57</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-### 1 Verlangen es die Grundsätze der Verfahrenskoordination, erlässt der Regierungsrat mit seinen Entscheiden nach § 66 Absätze 1 und 2 zugleich alle weiteren in der gleichen Sache erforderlichen Bewilligungen und Verfügungen anderer kantonaler Behörden. Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss §
+<sup>58</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-### 196 Absatz 3 des Planungs- und Baugesetzes 30 .
+<sup>59</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-### 2 Verlangen es die Grundsätze der Verfahrenskoordination, erlässt
+<sup>60</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-## a. die Gemeinde mit ihrem Entscheid nach § 66 Absatz 1 die weiteren in der gleichen Sache erforderlichen kommunalen Bewilligungen und Verfügungen, 30a 
+<sup>61</sup> <sup>Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).</sup>
 
-## b. die zuständige kantonale Behörde in einem Entscheid die in der gleichen Sache erforderlichen Bewilligungen und Verfügungen aller kantonalen Behörden.
+<sup>62</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-## Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3 des Planungs- und Baugesetzes.
+<sup>63</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup> 22
 
-### 3 Die zuständige Dienststelle hat den Entscheid über Strassen- und Baulinienpläne bei Kantonsstrassen nach § 66 Absatz 1 im Luzerner Kantonsblatt zu veröffentlichen.
+<sup>4</sup> Wird im Strassenplan durch entsprechende Bezeichnung das Enteignungsrecht beansprucht, erhalten bei Kantonsstrassen der Staat, bei den übrigen Strassen die Gemeinde oder die zuständige Genossenschaft dieses Recht mit dem Entscheid nach Absatz 1 oder mit der Genehmigung nach Absatz 2.
 
-### 4 Die Gemeinde hat im Luzerner Kantonsblatt zu veröffentlichen 30a
+#### § 66a[^art_66a-1] <a id="art-66a"></a>
 
-## a. die Genehmigung der Strassenpläne nach § 66 Absatz 2,
+Koordination, Veröffentlichung
 
-## b. den Entscheid über Baulinienpläne bei den übrigen Strassen nach § 66 Absatz 1.
+<sup>1</sup> Verlangen es die Grundsätze der Verfahrenskoordination, erlässt der Regierungsrat mit seinen Entscheiden nach § 66 Absätze 1 und 2 zugleich alle weiteren in der gleichen Sache erforderlichen Bewilligungen und Verfügungen anderer kantonaler Behörden. Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3 des Planungs- und Baugesetzes[^art_66a-2].
+
+<sup>2</sup> Verlangen es die Grundsätze der Verfahrenskoordination, erlässt a. die Gemeinde mit ihrem Entscheid nach § 66 Absatz 1 die weiteren in der gleichen Sache erforderlichen kommunalen Bewilligungen und Verfügungen,[^art_66a-3] b. die zuständige kantonale Behörde in einem Entscheid die in der gleichen Sache erforderlichen Bewilligungen und Verfügungen aller kantonalen Behörden. Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3 des Planungs- und Baugesetzes.
+
+<sup>3</sup> Die zuständige Dienststelle hat den Entscheid über Strassen- und Baulinienpläne bei Kantonsstrassen nach § 66 Absatz 1 im Luzerner Kantonsblatt zu veröffentlichen.
+
+<sup>4</sup> Die Gemeinde hat im Luzerner Kantonsblatt zu veröffentlichen[^art_66a-4] a. die Genehmigung der Strassenpläne nach § 66 Absatz 2, b. den Entscheid über Baulinienpläne bei den übrigen Strassen nach § 66 Absatz 1.
+
+[^art_66a-1]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_66a-2]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_66a-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_66a-4]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ### 2. Strassenprojekt
 
-## a. Bewilligungspflicht 31
+a. Bewilligungspflicht[^2_strassenprojekt-1]
 
-### § 67 <a id="art-67"></a>
+[^2_strassenprojekt-1]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
-Bewilligungspflicht 32
+#### § 67 <a id="art-67"></a>
 
-### 1 Strassen dürfen nur aufgrund einer Projektbewilligung gebaut werden. Nicht bewilligungsbedürftig ist der Strassenunterhalt.
+23
 
-### 2 Bei privaten Güterstrassen und Privatstrassen kann anstelle des Projektbewilligungsverfahrens das Baubewilligungsverfahren nach dem Planungs- und Baugesetz durchgeführt werden, wenn alle Grundeigentümer, auf deren Land die Strasse gebaut werden soll, dem Projekt zustimmen.
+<sup>2</sup> Bei privaten Güterstrassen und Privatstrassen kann anstelle des Projektbewilligungsverfahrens das Baubewilligungsverfahren nach dem Planungs- und Baugesetz durchgeführt werden, wenn alle Grundeigentümer, auf deren Land die Strasse gebaut werden soll, dem Projekt zustimmen.
 
-### 3 Das Gesuch um Bewilligung des Projekts einer Güterstrasse oder einer Privatstrasse ist der Gemeinde einzureichen. 32a 
+<sup>3</sup> Das Gesuch um Bewilligung des Projekts einer Güterstrasse oder einer Privatstrasse ist der Gemeinde einzureichen.<sup>70</sup>
 
 #### § 68 <a id="art-68"></a>
 
 Inhalt des Strassenprojekts
 
-### 1 Das Strassenprojekt enthält die genaue Linienführung, die Länge und Breite sowie die wesentlichen Bestandteile der Strasse. Es kann weitere Angaben enthalten. Es bezeichnet die vorgesehene Strassenkategorie.
+<sup>1</sup> Das Strassenprojekt enthält die genaue Linienführung, die Länge und Breite sowie die wesentlichen Bestandteile der Strasse. Es kann weitere Angaben enthalten. Es bezeichnet die vorgesehene Strassenkategorie.
 
-### 2 Der Regierungsrat regelt das Nähere.
+<sup>2</sup> Der Regierungsrat regelt das Nähere.
 
-## b. Kantonsstrassen 33
+b. Kantonsstrassen<sup>71</sup>
 
-§ 69 34         Projektauflage, Aussteckung, Markierung
+#### § 69<sup>72</sup> <a id="art-6972"></a>
 
-### 1 Das Kantonsstrassenprojekt ist durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz öffentlich bekannt zu machen und zusammen mit den Beilagen öffentlich aufzulegen. Ist das Projektbewilligungsverfahren (Leitverfahren gemäss § 192a des Planungs- und Baugesetzes) mit weiteren Verfahren zu koordinieren, sorgt die Instruktionsinstanz für eine gemeinsame öffentliche Auflage aller massgebenden Unterlagen.
+Projektauflage, Aussteckung, Markierung
 
-### 2 Das Projekt ist während 20 Tagen öffentlich aufzulegen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
+<sup>1</sup> Das Kantonsstrassenprojekt ist durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz öffentlich bekannt zu machen und zusammen mit den Beilagen öffentlich aufzulegen. Ist das Projektbewilligungsverfahren (Leitverfahren gemäss § 192a des Planungs- und Baugesetzes) mit weiteren Verfahren zu koordinieren, sorgt die Instruktionsinstanz für eine gemeinsame öffentliche Auflage aller massgebenden Unterlagen.
 
-### 3 Den Anstössern ist das Projekt mit eingeschriebenem Brief und dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist bekannt zu geben. Gleichzeitig ist den interessierten kantonalen Stellen Gelegenheit zu geben, zum Projekt innert der gesetzten Frist Stellung zu nehmen.
+<sup>2</sup> Das Projekt ist während 20 Tagen öffentlich aufzulegen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
 
-### 4 Spätestens mit Beginn der öffentlichen Auflage und bis zur rechtskräftigen Erledigung des Bewilligungsverfahrens ist das Projekt auf erkennbare Weise auszustecken oder zu markieren. Die Instruktions- oder, während des Beschwerdeverfahrens, die Beschwerdeinstanz kann die vorzeitige Beseitigung der Aussteckung oder Markierung verfügen, wenn es der Stand des Verfahrens erlaubt.
+<sup>3</sup> Den Anstössern ist das Projekt mit eingeschriebenem Brief und dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist bekannt zu geben. Gleichzeitig ist den interessierten kantonalen Stellen Gelegenheit zu geben, zum Projekt innert der gesetzten Frist Stellung zu nehmen.
 
-§ 70 35         Einsprachen
+<sup>4</sup> Spätestens mit Beginn der öffentlichen Auflage und bis zur rechtskräftigen Erledigung des Bewilligungsverfahrens ist das Projekt auf erkennbare Weise auszustecken oder zu markieren. Die Instruktions- oder, während des Beschwerdeverfahrens, die Beschwerdeinstanz kann die vorzeitige Beseitigung der Aussteckung oder Markierung verfügen, wenn es der Stand des Verfahrens erlaubt.
 
-### 1 Einsprachen sind mit einem Antrag und dessen Begründung während der Auflagefrist schriftlich und im Doppel bei der in der öffentlichen Bekanntmachung und in der Bekanntgabe an die Anstösser angegebenen Stelle einzureichen.
+<sup>70</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-### 2 Nach Ablauf der Einsprachefrist leitet die Gemeinde die Einsprachen mit ihrer Vernehmlassung an die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz weiter. Diese leitet allfällige Einspracheverhandlungen.
+<sup>71</sup> <sup>Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).</sup>
 
-§ 71 36         Projektbewilligung
+<sup>72</sup> <sup>Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).</sup> 24
 
-### 1 Der Regierungsrat entscheidet über das Kantonsstrassenprojekt und die dagegen gerichteten öffentlichrechtlichen Einsprachen.
+#### Einsprachen
 
-### 2 Er erlässt
+##### § 70[^art_70-1] <a id="art-70"></a>
 
-## a. mit seinem Entscheid zugleich alle weiteren in der gleichen Sache erforderlichen Bewilligungen und Verfügungen kantonaler Behörden,
+<sup>1</sup> Einsprachen sind mit einem Antrag und dessen Begründung während der Auflagefrist schriftlich und im Doppel bei der in der öffentlichen Bekanntmachung und in der Bekanntgabe an die Anstösser angegebenen Stelle einzureichen.
 
-## b. die notwendigen, inhaltlich aufeinander abgestimmten Auflagen und Bedingungen.
+<sup>2</sup> Nach Ablauf der Einsprachefrist leitet die Gemeinde die Einsprachen mit ihrer Vernehmlassung an die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz weiter. Diese leitet allfällige Einspracheverhandlungen.
 
-### 3 Mit seinem Entscheid erteilt der Regierungsrat dem Staat das Enteignungsrecht.
+[^art_70-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## c. Übrige Strassen 37
+#### Projektbewilligung
 
-§ 71a 38       Bewilligungsverfahren
+##### § 71[^art_71-1] <a id="art-71"></a>
 
-### 1 Strassenprojekte, die der Regierungsrat zu genehmigen hat, sind vor der öffentlichen Auflage dem zuständigen Departement zur Vorprüfung einzureichen.
+<sup>1</sup> Der Regierungsrat entscheidet über das Kantonsstrassenprojekt und die dagegen gerichteten öffentlich-rechtlichen Einsprachen.
 
-### 2 Im Übrigen finden die Vorschriften in den §§ 191, 192 und 193–195 des Planungs- und Baugesetzes zum Baubewilligungsverfahren sinngemäss Anwendung. Als Leitbehörde gilt dabei die für die Projektbewilligung zuständige Stelle der Gemeinde, sofern keine Baubewilligung erforderlich ist und auch kein Projektbewilligungsverfahren nach dem Wasserbaugesetz oder nach diesem Gesetz für Kantonsstrassen durchzuführen ist. 38a 
+<sup>2</sup> Er erlässt a. mit seinem Entscheid zugleich alle weiteren in der gleichen Sache erforderlichen Bewilligungen und Verfügungen kantonaler Behörden, b. die notwendigen, inhaltlich aufeinander abgestimmten Auflagen und Bedingungen.
 
-### 3 Die Gemeinde leitet allfällige Einspracheverhandlungen. 38a
+<sup>3</sup> Mit seinem Entscheid erteilt der Regierungsrat dem Staat das Enteignungsrecht.
 
-§ 71b 39       Projektbewilligung
+c. Übrige Strassen[^art_71-2]
 
-### 1 Die Gemeinde entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das Strassenprojekt und die dagegen gerichteten öffentlich-rechtlichen Einsprachen, sobald die Stellungnahmen der interessierten kantonalen Stellen vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist. 39a 
+[^art_71-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_71-2]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
-### 2 Ist die Projektbewilligung mit weiteren Bewilligungen oder Verfügungen zu koordinieren, gelten die Bestimmungen der §§ 192a und 196 des Planungs- und Baugesetzes. Wenn keine Baubewilligung erforderlich ist, entscheidet als kantonale Behörde
+#### 25
 
-## a. der Regierungsrat, wenn in der gleichen Sache auch ein Entscheid des Regierungsrates erforderlich ist, sonst
+##### § 71a[^art_71a-1] <a id="art-71a"></a>
 
-## b. die vom Regierungsrat in der Verordnung bezeichnete Behörde.
+[^art_71a-1]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
-### 3 Der Regierungsrat oder die Behörde nach Absatz 2b erlässt in einem Entscheid alle erforderlichen, mit der Projektbewilligung zu koordinierenden Bewilligungen und Verfügungen kantonaler Behörden und sorgt für die inhaltliche Abstimmung der notwendigen Auflagen und Bedingungen.
+#### Projektbewilligung
 
-§ 71c 40       Enteignungsrecht
+##### § 71b[^art_71b-1] <a id="art-71b"></a>
 
-### 1 Wird im Strassenprojekt für die davon erfassten Flächen das Enteignungsrecht beansprucht, bedarf die Projektbewilligung der Genehmigung des Regierungsrates. Dieser entscheidet mit der Genehmigung gleichzeitig über allfällige in diesem Fall zulässige Verwaltungsbeschwerden gegen die Projektbewilligung.
+<sup>1</sup> Die Gemeinde entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das Strassenprojekt und die dagegen gerichteten öffentlich-rechtlichen Einsprachen, sobald die Stellungnahmen der interessierten kantonalen Stellen vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist.[^art_71b-2]
 
-### 2 Mit seinem Genehmigungsentscheid erteilt der Regierungsrat der Gemeinde oder der zuständigen Genossenschaft das Enteignungsrecht.
+<sup>2</sup> Ist die Projektbewilligung mit weiteren Bewilligungen oder Verfügungen zu koordinieren, gelten die Bestimmungen der §§ 192a und 196 des Planungs- und Baugesetzes. Wenn keine Baubewilligung erforderlich ist, entscheidet als kantonale Behörde a. der Regierungsrat, wenn in der gleichen Sache auch ein Entscheid des Regierungsrates erforderlich ist, sonst b. die vom Regierungsrat in der Verordnung bezeichnete Behörde.
 
-### 3 Entscheidet der Regierungsrat gemäss § 71b Absatz 2 als kantonale Behörde, erteilt er mit diesem Entscheid auch das Enteignungsrecht. In diesen Fällen ist die Verwaltungsbeschwerde ausgeschlossen.
+<sup>3</sup> Der Regierungsrat oder die Behörde nach Absatz 2b erlässt in einem Entscheid alle erforderlichen, mit der Projektbewilligung zu koordinierenden Bewilligungen und Verfügungen kantonaler Behörden und sorgt für die inhaltliche Abstimmung der notwendigen Auflagen und Bedingungen.
 
-## d. Vereinfachtes Projektbewilligungsverfahren 41
+[^art_71b-1]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_71b-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## § 72 42 <a id="art-72"></a>
+#### Enteignungsrecht
 
-## Für die vom Regierungsrat in der Verordnung bezeichneten Projekte, über die in einem vereinfachten Projektbewilligungsverfahren entschieden werden kann, gilt abweichend von den Bestimmungen in den §§ 69, 70, 71a und 71b, dass
+##### § 71c[^art_71c-1] <a id="art-71c"></a>
 
-## a. das Projekt nicht auszustecken oder zu markieren ist,
+<sup>1</sup> Wird im Strassenprojekt für die davon erfassten Flächen das Enteignungsrecht beansprucht, bedarf die Projektbewilligung der Genehmigung des Regierungsrates. Dieser entscheidet mit der Genehmigung gleichzeitig über allfällige in diesem Fall zulässige Verwaltungsbeschwerden gegen die Projektbewilligung.
 
-## b. das Projekt weder öffentlich bekannt zu machen noch öffentlich aufzulegen ist,
+<sup>2</sup> Mit seinem Genehmigungsentscheid erteilt der Regierungsrat der Gemeinde oder der zuständigen Genossenschaft das Enteignungsrecht.
 
-## c. das Projekt den Anstössern und weiteren betroffenen Grundeigentümern, die dem Vorhaben nicht durch Unterschrift zugestimmt haben, mit dem Hinweis bekannt zu geben ist, dass sie innert 10 Tagen Einsprache erheben können,
+<sup>3</sup> Entscheidet der Regierungsrat gemäss § 71b Absatz 2 als kantonale Behörde, erteilt er mit diesem Entscheid auch das Enteignungsrecht. In diesen Fällen ist die Verwaltungsbeschwerde ausgeschlossen.
 
-## d. bei Kantonsstrassen der Regierungsrat oder das zuständige Departement über das Projekt und die Einsprachen entscheidet,
+d. Vereinfachtes Projektbewilligungsverfahren[^art_71c-2]
 
-## Unterabsatz e 42a
+[^art_71c-1]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_71c-2]: Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+
+##### § 72[^art_72-1] <a id="art-72"></a>
+
+26
+
+a. das Projekt nicht auszustecken oder zu markieren ist, b. das Projekt weder öffentlich bekannt zu machen noch öffentlich aufzulegen ist, c. das Projekt den Anstössern und weiteren betroffenen Grundeigentümern, die dem Vorhaben nicht durch Unterschrift zugestimmt haben, mit dem Hinweis bekannt zu geben ist, dass sie innert 10 Tagen Einsprache erheben können, d. bei Kantonsstrassen der Regierungsrat oder das zuständige Departement über das Projekt und die Einsprachen entscheidet, e. …[^art_72-2]
+
+[^art_72-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_72-2]: Aufgehoben durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ### 3. Gemeinsame Bestimmungen
 
-§ 73 43         Änderung und Aufhebung
+#### § 73[^art_73-1] <a id="art-73"></a>
 
-## Haben sich die Verhältnisse erheblich geändert, werden die Strassen- und Baulinienpläne oder die Strassenprojekte überprüft und nötigenfalls angepasst oder aufgehoben. Die Strassenverwaltungsbehörde hat sie alle zehn Jahre zu überprüfen und nötigenfalls die Anpassung oder Aufhebung vorzubereiten. Die betroffenen Grundeigentümer und die Gemeinden können Antrag stellen. Das Verfahren richtet sich nach den §§ 65–66a und 69–72.
+Änderung und Aufhebung Haben sich die Verhältnisse erheblich geändert, werden die Strassen- und Baulinienpläne oder die Strassenprojekte überprüft und nötigenfalls angepasst oder aufgehoben. Die Strassenverwaltungsbehörde hat sie alle zehn Jahre zu überprüfen und nötigenfalls die Anpassung oder Aufhebung vorzubereiten. Die betroffenen Grundeigentümer und die Gemeinden können Antrag stellen. Das Verfahren richtet sich nach den §§ 65–66a und 69–72.
 
-§ 74 44         Planungszone
+[^art_73-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
-### 1 Zur Sicherstellung des Strassenbaus kann der Regierungsrat bei Kantonsstrassen, die Gemeinde bei den übrigen Strassen für genau bezeichnete Gebiete eine Planungszone bestimmen. Diese wird mit ihrer öffentlichen Auflage wirksam. 44a 
+#### 27
 
-### 2 Innerhalb des von der Planungszone erfassten Gebiets darf nichts unternommen werden, was den Planungszweck beeinträchtigen könnte.
+##### § 74[^art_74-1] <a id="art-74"></a>
 
-### 3 Die Vorschriften in den §§ 83 und 84 des Planungs- und Baugesetzes zur Geltungsdauer der Planungszone und zum Verfahren finden sinngemäss Anwendung.
+[^art_74-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
-### 4 Strassen- und Baulinienpläne sowie Strassenprojekte gelten ab dem Zeitpunkt ihrer öffentlichen Auflage als Planungszone.
+##### § 75[^art_75-1] <a id="art-75"></a>
 
-## § 75 45 <a id="art-75"></a>
+[^art_75-1]: Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
-### § 76 <a id="art-76"></a>
+##### § 76 <a id="art-76"></a>
 
 Pflicht zur Übernahme von Grundstücken
 
-### 1 Wird ein Grundstück durch Baulinien so zerschnitten, dass die Überbauung der verbleibenden Grundstücksfläche verunmöglicht oder unverhältnismässig erschwert wird, kann der Eigentümer verlangen, dass das gesamte Grundstück gegen Entschädigung übernommen wird. Übernahmepflichtig ist der Staat bei den Kantonsstrassen und die Gemeinde oder die zuständige Genossenschaft bei den übrigen Strassen.
+<sup>1</sup> Wird ein Grundstück durch Baulinien so zerschnitten, dass die Überbauung der verbleibenden Grundstücksfläche verunmöglicht oder unverhältnismässig erschwert wird, kann der Eigentümer verlangen, dass das gesamte Grundstück gegen Entschädigung übernommen wird. Übernahmepflichtig ist der Staat bei den Kantonsstrassen und die Gemeinde oder die zuständige Genossenschaft bei den übrigen Strassen.
 
-### 2 Vorbehalten bleibt die Entschädigung aus materieller Enteignung gemäss Enteignungsgesetz, sofern der Grundeigentümer die Übernahme nicht verlangt.
+<sup>2</sup> Vorbehalten bleibt die Entschädigung aus materieller Enteignung gemäss Enteignungsgesetz, sofern der Grundeigentümer die Übernahme nicht verlangt.
 
 ### 4. Besondere Regelungen
 
@@ -905,333 +870,293 @@ Pflicht zur Übernahme von Grundstücken
 
 Übertragung von Aufgaben beim Bau von Kantonsstrassen an die Gemeinden
 
-### 1 Der Regierungsrat kann Planung, Projektierung und Ausführung von Kantonsstrassen durch öffentlichrechtlichen Vertrag an die Gemeinden übertragen. Sie handeln in diesem Fall im Namen und auf Rechnung des Staates und werden für ihre Aufwendungen entschädigt.
+<sup>1</sup> Der Regierungsrat kann Planung, Projektierung und Ausführung von Kantonsstrassen durch öffentlich-rechtlichen Vertrag an die Gemeinden übertragen. Sie handeln in diesem Fall im Namen und auf Rechnung des Staates und werden für ihre Aufwendungen entschädigt.
 
-### 2 Der Regierungsrat kann im Einzelfall auf Gesuch hin einer Gemeinde oder Dritten bestimmte Aufgaben, insbesondere den Bau von Rad- und Gehwegen oder Trottoirs, auf deren Kosten übertragen. 45a 
+<sup>2</sup> Der Regierungsrat kann im Einzelfall auf Gesuch hin einer Gemeinde oder Dritten bestimmte Aufgaben, insbesondere den Bau von Rad- und Gehwegen oder Trottoirs, auf deren Kosten übertragen.[^art_77-1]
 
-### 3 Der Regierungsrat regelt das Nähere.
+<sup>3</sup> Der Regierungsrat regelt das Nähere.
+
+[^art_77-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 ## V. Strassenunterhalt
 
 ### § 78 <a id="art-78"></a>
 
-Grundsatz
+28
 
-### 1 Die Strassen sind im Rahmen der zeitlichen, technischen und wirtschaftlichen Möglichkeiten so zu unterhalten, dass eine sichere Benützung gewährleistet ist. Massgebend sind Funktion und Verkehrsbedeutung der Strasse.
-
-### 2 Die für den Strassenbau aufgestellten Grundsätze nach den §§ 2 und 38 gelten sinngemäss auch für den Strassenunterhalt.
+### Strassenunterhalt
 
 #### § 79 <a id="art-79"></a>
 
-Strassenunterhalt
+<sup>1</sup> Der Strassenunterhalt besteht aus dem betrieblichen und baulichen Unterhalt sowie der Erneuerung der Strasse.
 
-### 1 Der Strassenunterhalt besteht aus dem betrieblichen und baulichen Unterhalt sowie der Erneuerung der Strasse.
+<sup>2</sup> Der betriebliche Unterhalt umfasst die Massnahmen zur Gewährleistung der dauernden Betriebsbereitschaft der Strasse, wie Reinigungs-, Kontroll-, Pflegearbeiten, Winterdienst, Beleuchtung und kleinere Reparaturen zur Erhaltung der Funktionstüchtigkeit.
 
-### 2 Der betriebliche Unterhalt umfasst die Massnahmen zur Gewährleistung der dauernden Betriebsbereitschaft der Strasse, wie Reinigungs-, Kontroll-, Pflegearbeiten, Winterdienst, Beleuchtung und kleinere Reparaturen zur Erhaltung der Funktionstüchtigkeit.
+<sup>3</sup> Der bauliche Unterhalt besteht aus den periodisch wiederkehrenden, umfassenden Massnahmen zur Gewährleistung des ursprünglichen und des erforderlichen Strassenzustandes. Dazu gehören insbesondere grössere zusammenhängende Reparaturen sowie Massnahmen, um die Tragfähigkeit der Strasse zu erhöhen, die Entwässerungsleitungen instandzustellen und die Kunstbauten zu verstärken.
 
-### 3 Der bauliche Unterhalt besteht aus den periodisch wiederkehrenden, umfassenden Massnahmen zur Gewährleistung des ursprünglichen und des erforderlichen Strassenzustandes. Dazu gehören insbesondere grössere zusammenhängende Reparaturen sowie Massnahmen, um die Tragfähigkeit der Strasse zu erhöhen, die Entwässerungsleitungen instandzustellen und die Kunstbauten zu verstärken.
+<sup>4</sup> Die Erneuerung umfasst den Ersatz von Strassenabschnitten oder Strassenbestandteilen, sofern durch den baulichen Unterhalt der erforderliche Strassenzustand insgesamt oder in wesentlichen Teilen nicht erreicht werden kann. Umfang, Erscheinung und Bestimmung der Strasse oder einzelner Strassenbestandteile dürfen dabei nicht verändert werden.
 
-### 4 Die Erneuerung umfasst den Ersatz von Strassenabschnitten oder Strassenbestandteilen, sofern durch den baulichen Unterhalt der erforderliche Strassenzustand insgesamt oder in wesentlichen Teilen nicht erreicht werden kann. Umfang, Erscheinung und Bestimmung der Strasse oder einzelner Strassenbestandteile dürfen dabei nicht verändert werden.
+### Zuständigkeit
+
+### – der Winterdienst auf den Trottoirs, Rad- und Gehwegen, – die Reinigung der Fahrbahn, der Trottoirs, Rad- und Gehwege, – die Grünpflege,
 
 #### § 80 <a id="art-80"></a>
 
-Zuständigkeit
+<sup>1</sup> Zuständig für den Strassenunterhalt sind a. bei Kantonsstrassen der Staat. Der Gemeinde obliegen innerorts
 
-### 1 Zuständig für den Strassenunterhalt sind
+b. bei den Gemeindestrassen die Gemeinde, c. bei den Güterstrassen die Strassengenossenschaft, d. bei Privatstrassen die Grundeigentümer.
 
-## a. bei Kantonsstrassen der Staat. Der Gemeinde obliegen innerorts
+<sup>2</sup> Der Unterhalt der Kantonsstrassen kann durch öffentlich-rechtlichen Vertrag an die Gemeinde übertragen werden. Sie wird für ihre Aufwendungen vom Staat entschädigt, soweit sie nicht unterhaltspflichtig im Sinn des Absatzes 1a ist.
 
-## – der Winterdienst auf den Trottoirs, Rad- und Gehwegen,
+<sup>3</sup> Die Gemeinden können innerorts die Pflicht zur Reinigung und zur Schneeräumung des Trottoirs oder Gehwegs den Eigentümern der angrenzenden Grundstücke überbinden.
 
-## – die Reinigung der Fahrbahn, der Trottoirs, Rad- und Gehwege,
+<sup>4</sup> Vorbehalten bleiben besondere Rechtsverhältnisse.
 
-## – die Grünpflege,
-
-## b. bei den Gemeindestrassen die Gemeinde,
-
-## c. bei den Güterstrassen die Strassengenossenschaft,
-
-## d. bei Privatstrassen die Grundeigentümer.
-
-### 2 Der Unterhalt der Kantonsstrassen kann durch öffentlich-rechtlichen Vertrag an die Gemeinde übertragen werden. Sie wird für ihre Aufwendungen vom Staat entschädigt, soweit sie nicht unterhaltspflichtig im Sinn des Absatzes 1a ist.
-
-### 3 Die Gemeinden können innerorts die Pflicht zur Reinigung und zur Schneeräumung des Trottoirs oder Gehwegs den Eigentümern der angrenzenden Grundstücke überbinden.
-
-### 4 Vorbehalten bleiben besondere Rechtsverhältnisse.
+### 29
 
 #### § 81 <a id="art-81"></a>
 
-Winterdienst
-
-### 1 Der Winterdienst umfasst die Schneeräumung, die Glatteisbekämpfung, den Schutz der Strasse vor Schneeverwehungen und die besondere Markierung der Strassenränder.
-
-### 2 Öffentliche Strassen sind entsprechend ihrer Funktion und Verkehrsbedeutung auch im Winter offenzuhalten.
-
-### 3 Für die Verwendung von Auftaumitteln gelten die Vorschriften des Umweltschutzrechts.
+<sup>3</sup> Für die Verwendung von Auftaumitteln gelten die Vorschriften des Umweltschutzrechts.
 
 #### § 82 <a id="art-82"></a>
 
 Kosten
 
-### 1 Zu den Unterhaltskosten zählen alle Kosten für Massnahmen gemäss § 79.
+<sup>1</sup> Zu den Unterhaltskosten zählen alle Kosten für Massnahmen gemäss § 79.
 
-### 2 Die Kosten für den Strassenunterhalt trägt der Unterhaltspflichtige gemäss § 80. Bei den Gemeindestrassen und den Güterstrassen im Eigentum der Gemeinde kann die Gemeinde die Kosten im Perimeterverfahren ganz oder teilweise den interessierten Grundeigentümern überbinden.
+<sup>2</sup> Die Kosten für den Strassenunterhalt trägt der Unterhaltspflichtige gemäss § 80. Bei den Gemeindestrassen und den Güterstrassen im Eigentum der Gemeinde kann die Gemeinde die Kosten im Perimeterverfahren ganz oder teilweise den interessierten Grundeigentümern überbinden.
 
-### 3 Einigen sich die Unterhaltspflichtigen nicht über die Kostenverteilung, werden die Kosten von der Gemeinde im Perimeterverfahren verlegt. 45b 
+<sup>3</sup> Einigen sich die Unterhaltspflichtigen nicht über die Kostenverteilung, werden die Kosten von der Gemeinde im Perimeterverfahren verlegt.[^art_82-1]
 
-### 4 Die Gemeinde leistet Beiträge an die Kosten für den Unterhalt von Güterstrassen.
+<sup>4</sup> Die Gemeinde leistet Beiträge an die Kosten für den Unterhalt von Güterstrassen.
 
-### 5 Bei den Privatstrassen kann die Gemeinde die Kosten für den Unterhalt ganz oder teilweise übernehmen, sofern ein öffentliches Interesse besteht.
+<sup>5</sup> Bei den Privatstrassen kann die Gemeinde die Kosten für den Unterhalt ganz oder teilweise übernehmen, sofern ein öffentliches Interesse besteht.
 
-### 6 Bei Bauten und Anlagen mit grossem Verkehrsaufkommen sind die dadurch entstehenden Kosten des baulichen Unterhalts und der Erneuerung ganz oder teilweise den Verursachern zu überbinden.
+<sup>6</sup> Bei Bauten und Anlagen mit grossem Verkehrsaufkommen sind die dadurch entstehenden Kosten des baulichen Unterhalts und der Erneuerung ganz oder teilweise den Verursachern zu überbinden.
+
+[^art_82-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ## VI. Finanzierung
 
-§ 83 46         Kanton
+### § 83[^art_83-1] <a id="art-83"></a>
 
-### 1 Der Staat verwendet für den Bau der Kantonsstrassen und Wege, einschliesslich der strassenbedingten Schutzmassnahmen, folgende Mittel:
+30
 
-## a. die Beiträge des Bundes an die Kosten der Hauptstrassen, seine weiteren werkgebundenen Beiträge sowie die dem Kanton zufallenden, nicht werkgebundenen Beiträge nach dem Bundesgesetz über die Verwendung der zweckgebundenen Mineralölsteuer,
+d.  70 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes<sup>92</sup>, e.  die Leistungen von Gemeinden und Privaten gemäss diesem Gesetz, f.  weitere dafür bereitgestellte Beträge.
 
-## b. 70 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe,
+<sup>2</sup> Die Programmbeiträge des Bundes gemäss Absatz 1c sowie weitere Mittel nach Absatz 1 – soweit dafür ein Bedarf für die im Agglomerationsprogramm enthaltenen Kantonsstrassenbauvorhaben besteht – werden als ein auf die nächsten Jahre übertragbarer Investitionskredit in den Voranschlag eingestellt. Im Baubeschluss wird der Betrag festgelegt, der dem Kredit zur Finanzierung der im Agglomerationsprogramm enthaltenen Kantonsstrassenbauvorhaben entnommen wird.
 
-## c. die Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen,
+<sup>3</sup> Der Staat verwendet für den Unterhalt der Kantonsstrassen und Wege die in Absatz 1a, b, d und e genannten sowie weitere dafür bereitgestellte Mittel.
 
-## d. 70 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes 47 ,
+<sup>4</sup> 6 Prozent der dem Kanton zufallenden, nicht werkgebundenen Beiträge des Bundes gemäss Absatz 1a und der Mittel gemäss Absatz 1d sind für den Bau und den Unterhalt der Güterstrassen zu verwenden.
 
-## e. die Leistungen von Gemeinden und Privaten gemäss diesem Gesetz,
+[^art_83-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-## f. weitere dafür bereitgestellte Beträge.
+### 31
 
-### 2 Die Programmbeiträge des Bundes gemäss Absatz 1c sowie weitere Mittel nach Absatz 1 – soweit dafür ein Bedarf für die im Agglomerationsprogramm enthaltenen Kantonsstrassenbauvorhaben besteht – werden als ein auf die nächsten Jahre übertragbarer Investitionskredit in den Voranschlag eingestellt. Im Baubeschluss wird der Betrag festgelegt, der dem Kredit zur Finanzierung der im Agglomerationsprogramm enthaltenen Kantonsstrassenbauvorhaben entnommen wird.
+#### § 83a<sup>93</sup> <a id="art-83a"></a>
 
-### 3 Der Staat verwendet für den Unterhalt der Kantonsstrassen und Wege die in Absatz 1a, b, d und e genannten sowie weitere dafür bereitgestellte Mittel.
+Gemeinden
 
-### 4 6 Prozent der dem Kanton zufallenden, nicht werkgebundenen Beiträge des Bundes gemäss Absatz 1a und der Mittel gemäss Absatz 1d sind für den Bau und den Unterhalt der Güterstrassen zu verwenden.
+<sup>1</sup> Die Gemeinden verwenden für den Bau der Gemeindestrassen und Wege, einschliesslich der strassenbedingten Schutzmassnahmen, unter anderem folgende Mittel: a. die werkgebundenen Beiträge des Bundes nach dem Bundesgesetz über die Verwendung der zweckgebundenen Mineralölsteuer, b. 10 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe, c. die Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen; der Regierungsrat oder, ab 3 Millionen Franken, der Kantonsrat legt den jeweiligen Beitrag fest, der dem Investitionskredit gemäss § 83 Absatz 2 zur Finanzierung der im Agglomerationsprogramm enthaltenen Gemeindestrassenbauvorhaben entnommen wird, d. 10 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes, e. die Leistungen des Kantons, von Nachbargemeinden und Privaten gemäss diesem Gesetz.
 
-§ 83a 48       Gemeinden
+<sup>92</sup> <sup>SRL Nr. 776</sup>
 
-### 1 Die Gemeinden verwenden für den Bau der Gemeindestrassen und Wege, einschliesslich der strassenbedingten Schutzmassnahmen, unter anderem folgende Mittel:
+<sup>93</sup> <sup>Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).</sup>
 
-## a. die werkgebundenen Beiträge des Bundes nach dem Bundesgesetz über die Verwendung der zweckgebundenen Mineralölsteuer,
+<sup>2</sup> Die Aufteilung der Mittel gemäss den Unterabsätzen 1b und d auf die Gemeinden richtet sich nach deren Einwohnerzahl und deren Fläche. Der Regierungsrat regelt das Nähere.
 
-## b. 10 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe,
+<sup>3</sup> Die Gemeinden verwenden für den Unterhalt der Gemeindestrassen und Wege unter anderem die in Absatz 1b, d und e genannten Mittel.
 
-## c. die Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen; der Regierungsrat oder, ab 3 Millionen Franken, der Grosse Rat legt den jeweiligen Beitrag fest, der dem Investitionskredit gemäss § 83 Absatz 2 zur Finanzierung der im Agglomerationsprogramm enthaltenen Gemeindestrassenbauvorhaben entnommen wird,
+#### § 83b[^art_83b-1] <a id="art-83b"></a>
 
-## d. 10 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes,
-
-## e. die Leistungen des Kantons, von Nachbargemeinden und Privaten gemäss diesem Gesetz.
-
-### 2 Die Aufteilung der Mittel gemäss den Unterabsätzen 1b und d auf die Gemeinden richtet sich nach deren Einwohnerzahl und deren Fläche. Der Regierungsrat regelt das Nähere.
-
-### 3 Die Gemeinden verwenden für den Unterhalt der Gemeindestrassen und Wege unter anderem die in Absatz 1b, d und e genannten Mittel.
-
-## § 83b 49 <a id="art-83b"></a>
+[^art_83b-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
 ## VII. Strassenpolizeiliche Bestimmungen
 
 ### § 84 <a id="art-84"></a>
 
-Abstände von Neubauten
+32
 
-### 1 Für neue ober- und unterirdische Bauten und Anlagen sind die Strassenabstände verbindlich, die in einem Nutzungsplan festgelegt wurden. Von der Gemeinde festgelegte Baulinien entlang von Kantonsstrassen sind vom Regierungsrat zu genehmigen.
+### § 85 <a id="art-85"></a>
 
-### 2 Wo kein solcher Nutzungsplan besteht, haben neue oberirdische Bauten und Anlagen folgende Mindestabstände einzuhalten:
+Abstände von bestehenden Bauten An Bauten und Anlagen, die über die gesetzlichen Strassenabstände oder Baulinien hinausragen, dürfen unter Vorbehalt von § 88 keine baulichen Veränderungen  (An-, Um- und Aufbauten) vorgenommen werden. Für Isolationen gegen Wärmeverlust dürfen die Strassen- und Baulinienabstände unterschritten werden, sofern die für die Wärmeisolation vorgeschriebenen Mindestanforderungen erfüllt werden.
 
-## a. zu Kantonsstrassen 6 m,
+### 33
 
-## b. zu Gemeindestrassen 5 m,
-
-## c. zu Güterstrassen 4 m,
-
-## d. zu Privatstrassen 4 m,
-
-## e. zu Wegen 2 m.
-
-### 3 Vorbauten, wie Dachvorsprünge, Treppen, Balkone und andere Anlagen, wie Container- und Veloplätze, dürfen bis maximal 1 m über die Mindestabstände gemäss den Absätzen 1 und 2 hinausragen.
-
-### 4 Bei neuen unterirdischen Bauten und Anlagen beträgt der Mindestabstand zu Strassen 3 m und zu Wegen 2 m, sofern nicht ein Nutzungsplan gemäss Absatz 1 abweichende Abstände festlegt.
-
-### 5 Die Gemeinden können in einem Reglement die Abstände gemäss Absatz 2 bei Gemeindestrassen auf höchstens 3 m, bei Güterstrassen und Privatstrassen auf höchstens 2 m herabsetzen. Sie können zudem im Reglement die Absätze 3 und 4 durch eine andere Regelung ersetzen und weitere Bestimmungen über die Bewilligung von Bauten und Anlagen zwischen Baulinie und Strassengrenze aufstellen.
-
-### 6 Aus Gründen der Verkehrssicherheit oder zum Schutz der Strasse kann im Einzelfall bei Kantonsstrassen die zuständige Dienststelle, bei den übrigen Strassen die Gemeinde grössere Abstände verfügen. 50 
-
-#### § 85 <a id="art-85"></a>
-
-Abstände von bestehenden Bauten
-
-## An Bauten und Anlagen, die über die gesetzlichen Strassenabstände oder Baulinien hinausragen, dürfen unter Vorbehalt von § 88 keine baulichen Veränderungen (An-, Um- und Aufbauten) vorgenommen werden. Für Isolationen gegen Wärmeverlust dürfen die Strassen- und Baulinienabstände unterschritten werden, sofern die für die Wärmeisolation vorgeschriebenen Mindestanforderungen erfüllt werden.
-
-### § 86 <a id="art-86"></a>
+#### § 86 <a id="art-86"></a>
 
 Abstände von Pflanzen
 
-### 1 Der Abstand von Bäumen beträgt ausserhalb der Bauzonen 4 m zu öffentlichen und 3 m zu privaten Strassen, innerhalb der Bauzonen 2 m zu öffentlichen und 1 m zu Privatstrassen.
+<sup>1</sup> Der Abstand von Bäumen beträgt ausserhalb der Bauzonen 4 m zu öffentlichen und 3 m zu privaten Strassen, innerhalb der Bauzonen 2 m zu öffentlichen und 1 m zu Privatstrassen.
 
-### 2 Der Abstand der Bäume von Wäldern beträgt zu Kantonsstrassen 5 m und zu den übrigen Strassen 3 m, ausgenommen zu Waldstrassen. Für das Niederholz gelten die Abstände gemäss Absatz 4. 51 
+<sup>2</sup> Der Abstand der Bäume von Wäldern beträgt zu Kantonsstrassen 5 m und zu den übrigen Strassen 3 m, ausgenommen zu Waldstrassen. Für das Niederholz gelten die Abstände gemäss Absatz 4.<sup>96</sup>
 
-### 3 Neue Strassen haben zum Wald die in Absatz 2 genannten Abstände einzuhalten. Ausnahmen kann die gemäss § 136 Absatz 4 des Planungs- und Baugesetzes zuständige Behörde erteilen, wenn die dort verlangten Voraussetzungen erfüllt sind. 51 
+<sup>3</sup> Neue Strassen haben zum Wald die in Absatz 2 genannten Abstände einzuhalten. Ausnahmen kann die gemäss § 136 Absatz 4 des Planungs- und Baugesetzes zuständige Behörde erteilen, wenn die dort verlangten Voraussetzungen erfüllt sind.<sup>97</sup>
 
-### 4 Für Hecken, Sträucher und dergleichen gelten die Abstände gemäss § 87. 51
+<sup>4</sup> Für Hecken, Sträucher und dergleichen gelten die Abstände gemäss § 87.<sup>98</sup>
 
-### 5 Die Vorschriften über die Sichtzonen (§ 90) sind sinngemäss anzuwenden. 51
+<sup>5</sup> Die Vorschriften über die Sichtzonen (§ 90) sind sinngemäss anzuwenden.<sup>99</sup>
 
-### 6 Die Abstandsvorschriften gelten nicht für Bepflanzungen, die Bestandteile einer Strasse sind (§ 12). 51
+<sup>6</sup> Die Abstandsvorschriften gelten nicht für Bepflanzungen, die Bestandteile einer Strasse sind (§ 12).<sup>100</sup>
 
-### 7 Der Grundeigentümer ist zum rechtzeitigen Zurückschneiden der Pflanzen verpflichtet. Unterlässt er diese Arbeit, ist sie auf seine Kosten von der Strassenverwaltungsbehörde zu veranlassen. In Härtefällen kann die Strassenverwaltungsbehörde dem Grundeigentümer diese Kosten ganz oder teilweise erlassen. 51 
+<sup>7</sup> Der Grundeigentümer ist zum rechtzeitigen Zurückschneiden der Pflanzen verpflichtet. Unterlässt er diese Arbeit, ist sie auf seine Kosten von der Strassenverwaltungsbehörde zu veranlassen. In Härtefällen kann die Strassenverwaltungsbehörde dem Grundeigentümer diese Kosten ganz oder teilweise erlassen.<sup>101</sup>
+
+<sup>95</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+
+<sup>96</sup> <sup>Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Absatz 2</sup> neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–6 wurden zu den Absätzen 4–7.
+
+<sup>97</sup> <sup>Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Absatz 2</sup> neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–6 wurden zu den Absätzen 4–7.
+
+<sup>98</sup> <sup>Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Absatz 2</sup> neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–6 wurden zu den Absätzen 4–7.
+
+<sup>99</sup> <sup>Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Absatz 2</sup> neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–6 wurden zu den Absätzen 4–7.
+
+<sup>100</sup> <sup>Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Absatz 2</sup> neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–6 wurden zu den Absätzen 4–7.
+
+<sup>101</sup> <sup>Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Absatz 2</sup> neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–6 wurden zu den Absätzen 4–7.
+
+### Abstände von Einfriedungen und Mauern
 
 #### § 87 <a id="art-87"></a>
 
-Abstände von Einfriedungen und Mauern
+Einfriedungen und Mauern haben zur Fahrbahn oder zu einem Radweg einen Abstand von mindestens 0,6 m einzuhalten. Sind sie höher als 1,50 m, haben sie bei Kantons- und Gemeindestrassen ausserorts zusätzlich das halbe Mass der Mehrhöhe als Abstand einzuhalten.
 
-## Einfriedungen und Mauern haben zur Fahrbahn oder zu einem Radweg einen Abstand von mindestens 0,6 m einzuhalten. Sind sie höher als 1,50 m, haben sie bei Kantons- und Gemeindestrassen ausserorts zusätzlich das halbe Mass der Mehrhöhe als Abstand einzuhalten.
+### Ausnahmen
 
-### § 88 <a id="art-88"></a>
+#### § 88 <a id="art-88"></a>
 
-Ausnahmen
+<sup>1</sup> Bei Kantonsstrassen bewilligt die zuständige Dienststelle Ausnahmen von den gesetzlichen Strassenabständen. Das zuständige Departement kann die Bewilligungskompetenz an die Gemeinde delegieren.[^art_88-1]
 
-### 1 Bei Kantonsstrassen bewilligt die zuständige Dienststelle Ausnahmen von den gesetzlichen Strassenabständen. Das zuständige Departement kann die Bewilligungskompetenz an die Gemeinde delegieren. 52 
+<sup>2</sup> Bei den übrigen Strassen bewilligt die Gemeinde Ausnahmen von den gesetzlichen Strassenabständen.[^art_88-2]
 
-### 2 Bei den übrigen Strassen bewilligt die Gemeinde Ausnahmen von den gesetzlichen Strassenabständen. 52
+<sup>3</sup> Die Bewilligung ist zu erteilen, sofern die Baute, Anlage oder Pflanze weder die Sicherheit des Verkehrs noch einen künftigen Strassenausbau beeinträchtigt. Einzuhalten sind auch die Bestimmungen über die Sichtzonen (§ 90). Wo Baulinien festgelegt wurden, sind Bewilligungen nur zulässig, wenn dies in einem Nutzungsplan oder einem Reglement der Gemeinde ausdrücklich vorgesehen ist.[^art_88-3]
 
-### 3 Die Bewilligung ist zu erteilen, sofern die Baute, Anlage oder Pflanze weder die Sicherheit des Verkehrs noch einen künftigen Strassenausbau beeinträchtigt. Einzuhalten sind auch die Bestimmungen über die Sichtzonen (§ 90). Wo Baulinien festgelegt wurden, sind Bewilligungen nur zulässig, wenn dies in einem Nutzungsplan oder einem Reglement der Gemeinde ausdrücklich vorgesehen ist. 52a 
+<sup>4</sup> In der Bewilligung kann festgelegt werden, dass der Mehrwert, der durch die Baute oder Anlage geschaffen wird, bei einem späteren Landerwerb für öffentliche Zwecke nicht mitberechnet werden darf.[^art_88-4]
 
-### 4 In der Bewilligung kann festgelegt werden, dass der Mehrwert, der durch die Baute oder Anlage geschaffen wird, bei einem späteren Landerwerb für öffentliche Zwecke nicht mitberechnet werden darf. 52 
+[^art_88-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_88-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_88-3]: Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Absatz 1 neu gefasst und ein neuer Absatz 2 eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. 
+[^art_88-4]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+### Messweise
 
 #### § 89 <a id="art-89"></a>
 
-Messweise
+<sup>1</sup> Die Abstände werden ab der Grenze der Strassenparzelle gemessen.
 
-### 1 Die Abstände werden ab der Grenze der Strassenparzelle gemessen.
+<sup>2</sup> Ist die Strasse nicht vermarcht oder stimmt die im Grundbuchplan eingetragene Grenze nicht mit den tatsächlichen Verhältnissen überein, werden die Abstände ab dem Fahrbahnrand oder ab der Aussenkante des Trottoirs, des Rad- oder Gehwegs gemessen.
 
-### 2 Ist die Strasse nicht vermarcht oder stimmt die im Grundbuchplan eingetragene Grenze nicht mit den tatsächlichen Verhältnissen überein, werden die Abstände ab dem Fahrbahnrand oder ab der Aussenkante des Trottoirs, des Rad- oder Gehwegs gemessen.
-
-### 3 Bei Bäumen werden die Abstände bis zur Stockmitte gemessen. Bei Sträuchern, Hecken, Niederholz usw. ist bis zu ihrem äussersten Rand auf der Strassenseite zu messen.
+<sup>3</sup> Bei Bäumen werden die Abstände bis zur Stockmitte gemessen. Bei Sträuchern, Hecken, Niederholz usw. ist bis zu ihrem äussersten Rand auf der Strassenseite zu messen.
 
 #### § 90 <a id="art-90"></a>
 
-Sichtzonen
+34
 
-### 1 Bauten und Anlagen dürfen weder errichtet noch geändert werden, wenn dadurch die erforderlichen Sichtverhältnisse der Strassenbenützer beeinträchtigt werden.
+<sup>2</sup> Innerhalb der Sichtzone ist die freie Sicht zu gewährleisten.
 
-### 2 Innerhalb der Sichtzone ist die freie Sicht zu gewährleisten.
+<sup>3</sup> Wer um Bewilligungen nach diesem Gesetz nachsucht, hat die erforderliche Sichtzone nachzuweisen. Sofern die Sichtzone Nachbargrundstücke betrifft, hat der Gesuchsteller die schriftliche Erklärung der betroffenen Grundeigentümer zur Freihaltung der Sichtzone und die Zustimmung zur Anmerkung als öffentlich-rechtliche Eigentumsbeschränkung beizubringen. Die Sichtzone ist von der Bewilligungsbehörde auf Kosten des Gesuchstellers auf den betroffenen Grundstücken als öffentlich-rechtliche Eigentumsbeschränkung anmerken zu lassen.
 
-### 3 Wer um Bewilligungen nach diesem Gesetz nachsucht, hat die erforderliche Sichtzone nachzuweisen. Sofern die Sichtzone Nachbargrundstücke betrifft, hat der Gesuchsteller die schriftliche Erklärung der betroffenen Grundeigentümer zur Freihaltung der Sichtzone und die Zustimmung zur Anmerkung als öffentlich-rechtliche Eigentumsbeschränkung beizubringen. Die Sichtzone ist von der Bewilligungsbehörde auf Kosten des Gesuchstellers auf den betroffenen Grundstücken als öffentlich-rechtliche Eigentumsbeschränkung anmerken zu lassen.
+<sup>4</sup> Die zuständige Dienststelle kann bei Kantonsstrassen im Strassenprojekt, bei der Erteilung von Bewilligungen nach diesem Gesetz oder durch Verfügung im Einzelfall Sichtzonen auf das angrenzende Land legen. Die gleiche Kompetenz hat die Gemeinde bei den übrigen Strassen.[^art_90-1]
 
-### 4 Die zuständige Dienststelle kann bei Kantonsstrassen im Strassenprojekt, bei der Erteilung von Bewilligungen nach diesem Gesetz oder durch Verfügung im Einzelfall Sichtzonen auf das angrenzende Land legen. Die gleiche Kompetenz hat die Gemeinde bei den übrigen Strassen. 53 
+[^art_90-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 #### § 91 <a id="art-91"></a>
 
 Lichtraumprofil
 
-### 1 Das Lichtraumprofil begrenzt den freien Raum, der zur sicheren und vollen Ausnützung der Verkehrsfläche notwendig ist.
+<sup>1</sup> Das Lichtraumprofil begrenzt den freien Raum, der zur sicheren und vollen Ausnützung der Verkehrsfläche notwendig ist.
 
-### 2 Der Regierungsrat regelt das Nähere.
+<sup>2</sup> Der Regierungsrat regelt das Nähere.
 
 #### § 92 <a id="art-92"></a>
 
 Verbot von verkehrsgefährdenden Einrichtungen
 
-### 1 Einrichtungen, die den Verkehr gefährden, insbesondere Bauten, Anlagen, Einfriedungen, Mauern, Materiallagerungen, Anpflanzungen und Stacheldrahtzäune, sind untersagt.
+<sup>1</sup> Einrichtungen, die den Verkehr gefährden, insbesondere Bauten, Anlagen, Einfriedungen, Mauern, Materiallagerungen, Anpflanzungen und Stacheldrahtzäune, sind untersagt.
 
-### 2 Das Ableiten von Wasser auf die Strasse ist verboten.
+<sup>2</sup> Das Ableiten von Wasser auf die Strasse ist verboten.
 
 ## VIII. Abstellflächen für Fahrzeuge
 
 ### § 93 <a id="art-93"></a>
 
-Pflicht zur Erstellung von Abstellflächen
+35
 
-### 1 Soweit durch Bauten und Anlagen oder Teile davon Verkehr verursacht oder vermehrt wird, hat der Bauherr bei ihrer Errichtung, Erweiterung oder bei neubauähnlichen Umbauten in einzelnen Geschossen oder ganzen Gebäuden auf dem Baugrundstück Abstell- und Verkehrsflächen für Fahrzeuge der Bewohner, Beschäftigten, Besucher und Kunden zu erstellen, soweit die örtlichen Verhältnisse es zulassen und die Kosten zumutbar sind. Das gleiche gilt bei Zweckänderungen, die einen vermehrten Bedarf an Abstell- und Verkehrsflächen zur Folge haben. Vorbehalten bleibt § 94.
+<sup>2</sup> Bei Abstellflächen für mehr als 40 Fahrzeuge ist pro 40 Abstellplätze mindestens ein Abstellplatz für Behinderte in der Nähe der Baute zu reservieren und zu kennzeichnen. Erfordert es die Nutzungsart, namentlich bei Bauten mit Publikumsverkehr, können Abstellplätze für Behinderte auch bei kleineren Abstellflächen verlangt werden.
 
-### 2 Bei Abstellflächen für mehr als 40 Fahrzeuge ist pro 40 Abstellplätze mindestens ein Abstellplatz für Behinderte in der Nähe der Baute zu reservieren und zu kennzeichnen. Erfordert es die Nutzungsart, namentlich bei Bauten mit Publikumsverkehr, können Abstellplätze für Behinderte auch bei kleineren Abstellflächen verlangt werden.
+<sup>3</sup> Für Zweiradfahrzeuge sind an geeigneter Stelle Abstellflächen bereitzustellen. Sie sind zu überdachen und ebenerdig anzulegen, soweit die örtlichen Verhältnisse es zulassen und die Kosten zumutbar sind.
 
-### 3 Für Zweiradfahrzeuge sind an geeigneter Stelle Abstellflächen bereitzustellen. Sie sind zu überdachen und ebenerdig anzulegen, soweit die örtlichen Verhältnisse es zulassen und die Kosten zumutbar sind.
+<sup>4</sup> Das Ausmass der erforderlichen Abstell- und Verkehrsflächen wird aufgrund der Gemeindevorschriften in der Baubewilligung festgesetzt. Darin kann vorgeschrieben werden, dass die Abstellplätze für bestimmte Benützer (Bewohner, Beschäftigte, Besucher und Kunden usw.) zu reservieren sind.<sup>107</sup>
 
-### 4 Das Ausmass der erforderlichen Abstell- und Verkehrsflächen wird aufgrund der Gemeindevorschriften in der Baubewilligung festgesetzt. Darin kann vorgeschrieben werden, dass die Abstellplätze für bestimmte Benützer (Bewohner, Beschäftigte, Besucher und Kunden usw.) zu reservieren sind. 53a 
+<sup>5</sup> Bei grösseren Überbauungen und bei Bauten mit grossem Verkehrsaufkommen kann vorgeschrieben werden, dass die Abstellflächen zu einem wesentlichen Teil in unterirdischen Sammelgaragen anzulegen sind, soweit es die örtlichen Verhältnisse erlauben.
 
-### 5 Bei grösseren Überbauungen und bei Bauten mit grossem Verkehrsaufkommen kann vorgeschrieben werden, dass die Abstellflächen zu einem wesentlichen Teil in unterirdischen Sammelgaragen anzulegen sind, soweit es die örtlichen Verhältnisse erlauben.
+<sup>6</sup> Kann der Bauherr die erforderlichen Abstellflächen nicht auf dem Baugrundstück erstellen, darf er sie auf einem in angemessener Entfernung liegenden Grundstück bereitstellen, gegebenenfalls in einer Gemeinschaftsanlage. In diesem Fall hat er sich darüber auszuweisen, dass zugunsten des pflichtigen Grundstücks ein grundbuchlich sichergestelltes Recht zur dauernden und unbeschränkten Benützung der Abstellflächen besteht.
 
-### 6 Kann der Bauherr die erforderlichen Abstellflächen nicht auf dem Baugrundstück erstellen, darf er sie auf einem in angemessener Entfernung liegenden Grundstück bereitstellen, gegebenenfalls in einer Gemeinschaftsanlage. In diesem Fall hat er sich darüber auszuweisen, dass zugunsten des pflichtigen Grundstücks ein grundbuchlich sichergestelltes Recht zur dauernden und unbeschränkten Benützung der Abstellflächen besteht.
+<sup>7</sup> Bestehende Abstell- und Verkehrsflächen sind ihrer Zweckbestimmung zu erhalten, soweit und solange dafür ein Bedürfnis besteht. Die Beseitigung oder Zweckänderung bedarf der Bewilligung der Gemeinde.<sup>108</sup>
 
-### 7 Bestehende Abstell- und Verkehrsflächen sind ihrer Zweckbestimmung zu erhalten, soweit und solange dafür ein Bedürfnis besteht. Die Beseitigung oder Zweckänderung bedarf der Bewilligung der Gemeinde. 53a 
+### § 94 <a id="art-94"></a>
 
-#### § 94 <a id="art-94"></a>
+Verbot der Erstellung von Abstellflächen Die Gemeinde kann aufgrund der Gemeindevorschriften in der Baubewilligung das Ausmass der Abstell- und Verkehrsflächen herabsetzen, sie auf mehrere Grundstücke aufteilen oder deren Erstellung ganz untersagen, wenn<sup>109</sup> a. verkehrstechnische, feuerpolizeiliche, wohnhygienische oder andere raumplanerische Gesichtspunkte, insbesondere der Schutz der Wohnumgebung und des Ortsbilds, des Umwelt-, Natur- und Landschaftsschutzes, dies erfordern, oder b. bereits eine genügende Erschliessung durch den öffentlichen Verkehr besteht, oder c. die Leistungsfähigkeit des angrenzenden Strassennetzes es erfordert, oder d. für das Ortsbild wichtige Grün- und Freiflächen zweckentfremdet würden.
 
-Verbot der Erstellung von Abstellflächen
+<sup>107</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-## Die Gemeinde kann aufgrund der Gemeindevorschriften in der Baubewilligung das Ausmass der Abstell- und Verkehrsflächen herabsetzen, sie auf mehrere Grundstücke aufteilen oder deren Erstellung ganz untersagen, wenn 53b 
+<sup>108</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-## a. verkehrstechnische, feuerpolizeiliche, wohnhygienische oder andere raumplanerische Gesichtspunkte, insbesondere der Schutz der Wohnumgebung und des Ortsbilds, des Umwelt-, Natur- und Landschaftsschutzes, dies erfordern, oder
+<sup>109</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup> 36
 
-## b. bereits eine genügende Erschliessung durch den öffentlichen Verkehr besteht, oder
+### Ersatzabgabe
 
-## c. die Leistungsfähigkeit des angrenzenden Strassennetzes es erfordert, oder
+#### § 95 <a id="art-95"></a>
 
-## d. für das Ortsbild wichtige Grün- und Freiflächen zweckentfremdet würden.
+<sup>1</sup> Wenn die örtlichen Verhältnisse die Erstellung von Abstellflächen nicht oder nur in beschränktem Umfang zulassen, die Kosten unzumutbar sind oder die in § 94 genannten Gründe der Erstellung von Abstellflächen entgegenstehen, hat der Bauherr eine angemessene Ersatzabgabe zu entrichten, sofern die Gemeindevorschriften dies vorsehen.
 
-### § 95 <a id="art-95"></a>
+<sup>2</sup> Die Höhe der Ersatzabgaben ist in den Gemeindevorschriften zu regeln. Dabei sind die Vor- und Nachteile für die Grundeigentümer zu berücksichtigen. In diesen Bestimmungen kann für besondere Fälle (Erhaltung von Wohnraum, Bauten gemeinnütziger Institutionen, Herabsetzung oder Verbot von Abstellflächen nach § 94 usw.) die Reduktion oder der Erlass der Ersatzabgaben festgelegt werden.
 
-Ersatzabgabe
+<sup>3</sup> Über die Ersatzabgabe wird in der Baubewilligung aufgrund der Gemeindevorschriften entschieden.[^art_95-1]
 
-### 1 Wenn die örtlichen Verhältnisse die Erstellung von Abstellflächen nicht oder nur in beschränktem Umfang zulassen, die Kosten unzumutbar sind oder die in § 94 genannten Gründe der Erstellung von Abstellflächen entgegenstehen, hat der Bauherr eine angemessene Ersatzabgabe zu entrichten, sofern die Gemeindevorschriften dies vorsehen.
+<sup>4</sup> Die Ersatzabgaben für Abstellflächen sind für Erstellung, Ausbau, Erneuerung, Unterhalt, Betrieb und Subventionierung von öffentlichen Abstell- und Verkehrsflächen für Motorfahrzeuge und Fahrräder sowie für die Förderung des öffentlichen Verkehrs zu verwenden.
 
-### 2 Die Höhe der Ersatzabgaben ist in den Gemeindevorschriften zu regeln. Dabei sind die Vor- und Nachteile für die Grundeigentümer zu berücksichtigen. In diesen Bestimmungen kann für besondere Fälle (Erhaltung von Wohnraum, Bauten gemeinnütziger Institutionen, Herabsetzung oder Verbot von Abstellflächen nach §
+[^art_95-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### 94 usw.) die Reduktion oder der Erlass der Ersatzabgaben festgelegt werden.
+### Vorschriften der Gemeinden
 
-### 3 Über die Ersatzabgabe wird in der Baubewilligung aufgrund der Gemeindevorschriften entschieden. 53c
+#### § 96[^art_96-1] <a id="art-96"></a>
 
-### 4 Die Ersatzabgaben für Abstellflächen sind für Erstellung, Ausbau, Erneuerung, Unterhalt, Betrieb und Subventionierung von öffentlichen Abstell- und Verkehrsflächen für Motorfahrzeuge und Fahrräder sowie für die Förderung des öffentlichen Verkehrs zu verwenden.
+<sup>1</sup> Die Gemeindevorschriften gemäss den §§ 93–95 sind von der Gemeinde im Bau- und Zonenreglement oder in einem besonderen Reglement zu erlassen.
 
-§ 96 54         Vorschriften der Gemeinden
+<sup>2</sup> Die Gemeindevorschriften sind vor ihrem Erlass dem zuständigen Departement zur Vorprüfung einzureichen.
 
-### 1 Die Gemeindevorschriften gemäss den §§ 93–95 sind von der Gemeinde im Bau- und Zonenreglement oder in einem besonderen Reglement zu erlassen.
+<sup>3</sup> Nach ihrem Erlass durch die Stimmberechtigten oder das Gemeindeparlament sind sie dem Regierungsrat zur Genehmigung einzureichen. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.[^art_96-2]
 
-### 2 Die Gemeindevorschriften sind vor ihrem Erlass dem zuständigen Departement zur Vorprüfung einzureichen.
+[^art_96-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_96-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### 3 Nach ihrem Erlass durch die Stimmberechtigten oder das Gemeindeparlament sind sie dem Regierungsrat zur Genehmigung einzureichen. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen. 54a 
+### 37
 
 #### § 97 <a id="art-97"></a>
 
-Beiträge an die Kosten öffentlicher Abstellflächen
-
-### 1 Erfährt ein Grundstück durch die Erstellung oder den Ausbau einer öffentlichen Abstellfläche einen
-
-## Sondervorteil, kann dessen Eigentümer von der Strassenverwaltungsbehörde zur Leistung eines Beitrags an die Kosten verpflichtet werden.
-
-### 2 Die Gesamtbelastung der beitragspflichtigen Grundstücke darf 50 Prozent der Kosten der Abstell- und Verkehrsflächen nicht übersteigen. Die Belastung der einzelnen Grundstücke ist entsprechend ihrem Bedarf nach Abstellflächen und unter Berücksichtigung der Aufwendungen des Grundeigentümers für Abstellflächen festzulegen.
-
 ## IX. Rechtsschutz
 
-§ 98 55         Rechtsmittel
+### § 98[^art_98-1] <a id="art-98"></a>
 
-### 1 Gegen Entscheide der Gemeinde über Grundeigentümerbeiträge (§§ 51 Abs. 2 und 3, 57 Abs. 3 und 4 und 97) und über die Kostenverteilung bei Privatstrassen (§§ 61 und 82 Abs. 2, 3 und 6) ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes 56 und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. 56a 
+Rechtsmittel
 
-### 2 Im Übrigen können alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Gegen Entscheide der Gemeinde über Grundeigentümerbeiträge (§§ 51 Abs. 2 und 3, 57 Abs. 3 und 4 und 97) und über die Kostenverteilung bei Privatstrassen (§§ 61 und 82 Abs. 2, 3 und 6) ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes[^art_98-2] und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig.[^art_98-3]
 
-§ 99 57         Einsprache- und Beschwerdebefugnis
+<sup>2</sup> Im Übrigen können alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
 
-### 1 Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
+[^art_98-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
+[^art_98-2]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_98-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben,
+### § 99[^art_99-1] <a id="art-99"></a>
 
-## b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört,
+38
 
-## c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
+<sup>2</sup> Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben, a. wer sich am Einspracheverfahren als Partei beteiligt hat oder b. wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen Interessen betroffen ist.
 
-## d. andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes sowie des Verkehrs, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder Verkehrsfragen im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder des Verkehrs berührt werden,
-
-## e. die Beratungsstelle für behindertengerechtes Bauen im Rahmen der §§ 37 und 93 Absatz 2,
-
-## f. andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
-
-### 2 Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben,
-
-## a. wer sich am Einspracheverfahren als Partei beteiligt hat oder
-
-## b. wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen Interessen betroffen ist.
+[^art_99-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
 ## X. Vollzug und Strafen
 
@@ -1239,395 +1164,117 @@ Beiträge an die Kosten öffentlicher Abstellflächen
 
 Strafbestimmungen
 
-### 1 Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 22 Absatz 1, 23 Absatz 1, 29 Absatz 2, 30 Absätze 1 und 2 Satz 1, 32 Absatz 1, 67 Absatz 1, 74 Absatz 2, 84 Absätze 1, 2, 4 und 5, 85, 86, 87, 88 Absätze 1 und 2, 90 Absätze 1–3, 91 Absatz 1, 92, 93, 94 und 95 Absatz 1 werden mit Busse bis zu 20000 Franken bestraft. 58 
+<sup>1</sup> Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 22 Absatz 1, 23 Absatz 1, 29 Absatz 2, 30 Absätze 1 und 2 Satz 1, 32 Absatz 1, 67 Absatz 1, 74 Absatz 2, 84 Absätze 1, 2, 4 und 5, 85, 86, 87, 88 Absätze 1 und 2, 90 Absätze 1–3, 91 Absatz 1, 92, 93, 94 und 95 Absatz 1 werden mit Busse bis zu 20 000 Franken bestraft.[^art_100-1]
 
-### 2 In besonders schweren Fällen oder bei Rückfall kann die Busse bis auf 40000 Franken erhöht werden.
+<sup>2</sup> In besonders schweren Fällen oder bei Rückfall kann die Busse bis auf 40 000 Franken erhöht werden.
 
-### 3 Ist mit der Tat ein finanzieller Vorteil verbunden, ist dies als Strafschärfungsgrund zu berücksichtigen. Handelt der Täter aus Gewinnsucht, muss die Höhe der Busse mindestens dem erzielten Vorteil gleichkommen.
+<sup>3</sup> Ist mit der Tat ein finanzieller Vorteil verbunden, ist dies als Strafschärfungsgrund zu berücksichtigen. Handelt der Täter aus Gewinnsucht, muss die Höhe der Busse mindestens dem erzielten Vorteil gleichkommen.
 
-### 4 Anstiftung und Gehilfenschaft sind strafbar.
+<sup>4</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
-### 5 Ist die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch für Busse, einzuziehende Gewinne, Gebühren und Kosten.
+<sup>5</sup> Ist die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch für Busse, einzuziehende Gewinne, Gebühren und Kosten.
+
+[^art_100-1]: Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+
+### 39
 
 #### § 101 <a id="art-101"></a>
 
-Wiederherstellung des rechtmässigen Zustands
-
-### 1 Wer einer gestützt auf dieses Gesetz erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
-
-### 2 Die Strassenverwaltungsbehörde hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustands zu sorgen.
-
 #### § 102 <a id="art-102"></a>
 
-Bestehende Bauten, Anlagen und Pflanzen
+Bestehende Bauten, Anlagen und Pflanzen Müssen bei Inkrafttreten dieses Gesetzes aufgrund der neuen Vorschriften bestehende Bauten, Anlagen oder Pflanzen geändert oder entfernt werden, trägt der Strasseneigentümer die Kosten. Standen die Bauten, Anlagen und Pflanzen schon im Widerspruch zum früheren Recht, hat deren Eigentümer die Kosten zu übernehmen.
 
-## Müssen bei Inkrafttreten dieses Gesetzes aufgrund der neuen Vorschriften bestehende Bauten, Anlagen oder Pflanzen geändert oder entfernt werden, trägt der Strasseneigentümer die Kosten. Standen die Bauten, Anlagen und Pflanzen schon im Widerspruch zum früheren Recht, hat deren Eigentümer die Kosten zu übernehmen.
-
-### § 103 <a id="art-103"></a>
+#### § 103 <a id="art-103"></a>
 
 Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
 
-### 1 Zum Vollzug dieses Gesetzes und der gestützt darauf erlassenen Bestimmungen kann die zuständige Behörde ihre Massnahmen, Auflagen und Bedingungen auf Kosten des Grundeigentümers als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.
+<sup>1</sup> Zum Vollzug dieses Gesetzes und der gestützt darauf erlassenen Bestimmungen kann die zuständige Behörde ihre Massnahmen, Auflagen und Bedingungen auf Kosten des Grundeigentümers als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.
 
-### 2 Die zuständige Behörde hat die öffentlich-rechtlichen Eigentumsbeschränkungen aufzuheben und im Grundbuch löschen zu lassen, wenn die Voraussetzungen weggefallen sind.
+<sup>2</sup> Die zuständige Behörde hat die öffentlich-rechtlichen Eigentumsbeschränkungen aufzuheben und im Grundbuch löschen zu lassen, wenn die Voraussetzungen weggefallen sind.
 
 #### § 104 <a id="art-104"></a>
 
-Gesetzliche Grundpfandrechte
+Gesetzliche Grundpfandrechte Ein den übrigen Pfandbelastungen im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch besteht[^art_104-1] a. für Beiträge an die Baukosten gemäss den §§ 51 Absatz 2, 57 Absätze 3 und 4 und 61 Absatz 3 für die Dauer von zehn Jahren ab Rechtskraft der Festsetzung, b. für Beiträge an Erstellungskosten öffentlicher Abstellflächen gemäss § 97 für die Dauer von zehn Jahren ab Rechtskraft der Festsetzung, c. für die Kosten der Wiederherstellung des rechtmässigen Zustands gemäss § 101 für die Dauer von zwei Jahren ab Rechtskraft der Festsetzung[^art_104-2].
 
-## Ein den übrigen Pfandbelastungen im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch besteht 59 
-
-## a. für Beiträge an die Baukosten gemäss den §§ 51 Absatz 2, 57 Absätze 3 und 4 und 61 Absatz 3 für die Dauer von zehn Jahren ab Rechtskraft der Festsetzung,
-
-## b. für Beiträge an Erstellungskosten öffentlicher Abstellflächen gemäss § 97 für die Dauer von zehn Jahren ab Rechtskraft der Festsetzung,
-
-## c. für die Kosten der Wiederherstellung des rechtmässigen Zustands gemäss § 101 für die Dauer von zwei Jahren ab Rechtskraft der Festsetzung 59 .
+[^art_104-1]: Gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1), wurden der Einleitungssatz und Unterabsatz c neu gefasst. 
+[^art_104-2]: Gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1), wurden der Einleitungssatz und Unterabsatz c neu gefasst. 
 
 ## XI. Schlussbestimmungen
 
 ### § 105 <a id="art-105"></a>
 
-Kantonsstrassen
+40
 
-### 1 Der Regierungsrat legt auf den Zeitpunkt des Inkrafttretens dieses Gesetzes in einem Plan provisorisch die Kantonsstrassen fest.
-
-### 2 Er unterbreitet dem Grossen Rat innerhalb eines Jahres seit Inkrafttreten dieses Gesetzes den Entwurf der Einreihung zum Entscheid.
+### Gemeindestrassen
 
 #### § 106 <a id="art-106"></a>
 
-Gemeindestrassen
+<sup>1</sup> Bis zur Einreihung gelten diejenigen öffentlichen Strassen als Gemeindestrassen, die nicht gemäss den §§ 105 und 107 Kantons- oder Güterstrassen sind.
 
-### 1 Bis zur Einreihung gelten diejenigen öffentlichen Strassen als Gemeindestrassen, die nicht gemäss den §§
+<sup>2</sup> Die Gemeinden erstellen das Strassenverzeichnis gemäss § 15 innerhalb von zwei Jahren seit Inkrafttreten dieses Gesetzes.[^art_106-1]
 
-### 105 und 107 Kantons- oder Güterstrassen sind.
+[^art_106-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
 
-### 2 Die Gemeinden erstellen das Strassenverzeichnis gemäss § 15 innerhalb von zwei Jahren seit Inkrafttreten dieses Gesetzes. 60 
+### Güterstrassen
 
 #### § 107 <a id="art-107"></a>
 
-Güterstrassen
+<sup>1</sup> Der Regierungsrat legt auf den Zeitpunkt des Inkrafttretens dieses Gesetzes in einem Plan provisorisch die Güterstrassen fest.
 
-### 1 Der Regierungsrat legt auf den Zeitpunkt des Inkrafttretens dieses Gesetzes in einem Plan provisorisch die Güterstrassen fest.
+<sup>2</sup> Die Gemeinde reiht innerhalb von vier Jahren seit Inkrafttreten dieses Gesetzes die Güterstrassen ein. Die Einreihung bedarf der Genehmigung des Regierungsrates.[^art_107-1]
 
-### 2 Die Gemeinde reiht innerhalb von vier Jahren seit Inkrafttreten dieses Gesetzes die Güterstrassen ein. Die Einreihung bedarf der Genehmigung des Regierungsrates. 60a 
+[^art_107-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+### 41
+
+### verkehrsgerechte Zu- und Wegfahrten mit hinreichendem Stauraum, eine den §§ 93 und 94 des Strassengesetzes entsprechende Anzahl Abstellflächen für Fahrzeuge) sowie für die Wasser- und Energieversorgung und die Abwasser- und Abfallbeseitigung entweder bereits vorhanden sind oder gleichzeitig mit dem Einkaufszentrum nach den Weisungen der zuständigen Behörden erstellt werden,
 
 #### § 108 <a id="art-108"></a>
 
-Änderung von Erlassen
+c. Planungs- und Baugesetz (PBG) vom 7. März 1989[^art_108-1]:
 
-## Folgende Erlasse werden geändert:
+§ 171
 
-## a. Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom 6. März 1989 61 :
+- a. die für die Erschliessung erforderlichen Anlagen für den Verkehr (genügende
 
-## § 20 Aufgaben der Strassenverwaltungsbehörde <a id="art-20"></a>
+d. Weggesetz vom 23. Oktober 1990[^art_108-2]:
 
-## Bei der Errichtung oder Änderung von Strassenverkehrsanlagen sorgt die Strassenverwaltungsbehörde für die Einhaltung der Vorschriften gegen Lärm. Sie führt auch die Sanierung bestehender Verkehrsanlagen durch.
+§ 15 Absatz 5 Für die Finanzierung der Staatsbeiträge gilt § 83 des Strassengesetzes.
 
-## § 21 Absatz 1 <a id="art-21"></a>
+[^art_108-1]: SRL Nr. 735
+[^art_108-2]: SRL Nr. 758a
 
-## Die Kosten für Emissionsbegrenzungen bei neuen oder geänderten Strassenverkehrsanlagen sowie für Sanierungs- und Schallschutzmassnahmen bei bestehenden Strassenverkehrsanlagen trägt der Kanton. § 83 des Strassengesetzes ist anzuwenden.
+### Aufhebung von Erlassen
 
-## b. Enteignungsgesetz vom 29. Juni 1970 62 :
+#### § 109 <a id="art-109"></a>
 
-## § 88 Absatz 2a <a id="art-88"></a>
+Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben: a. das Strassengesetz vom 15. September 1964[^art_109-1], b. das Dekret über die Festlegung des Netzes der Kantonsstrassen I. und II. Klasse vom 20. September 1966[^art_109-2].
 
-## a. die §§ 13, 14 und 62 bis 76 des Strassengesetzes, ausgenommen die §§ 66 Absatz 3 und 71 Absatz 3,
+[^art_109-1]: G XVI 537 (SRL Nr. 755)
+[^art_109-2]: G XVII 96 (SRL Nr. 756)
 
-## c. Planungs- und Baugesetz (PBG) vom 7. März 1989 63 :
+### Aufhebung und Anpassung von kommunalem Recht
 
-## § 171 <a id="art-171"></a>
+#### § 110 <a id="art-110"></a>
 
-## a. die für die Erschliessung erforderlichen Anlagen für den Verkehr (genügende verkehrsgerechte Zu- und Wegfahrten mit hinreichendem Stauraum, eine den §§ 93 und 94 des Strassengesetzes entsprechende Anzahl Abstellflächen für Fahrzeuge) sowie für die Wasser- und Energieversorgung und die Abwasser- und Abfallbeseitigung entweder bereits vorhanden sind oder gleichzeitig mit dem Einkaufszentrum nach den Weisungen der zuständigen Behörden erstellt werden,
+<sup>1</sup> Kommunale Vorschriften werden aufgehoben, soweit sie diesem Gesetz widersprechen.
 
-## d. Weggesetz vom 23. Oktober 1990 64 :
-
-## § 15 Absatz 5 <a id="art-15"></a>
-
-## Für die Finanzierung der Staatsbeiträge gilt § 83 des Strassengesetzes.
-
-### § 109 <a id="art-109"></a>
-
-Aufhebung von Erlassen
-
-## Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-
-## a. das Strassengesetz vom 15. September 1964 65 ,
-
-## b. das Dekret über die Festlegung des Netzes der Kantonsstrassen I. und II. Klasse vom 20. September 1966
-
-66  .
-
-### § 110 <a id="art-110"></a>
-
-Aufhebung und Anpassung von kommunalem Recht
-
-### 1 Kommunale Vorschriften werden aufgehoben, soweit sie diesem Gesetz widersprechen.
-
-### 2 Sie sind innert fünf Jahren seit Inkrafttreten dieses Gesetzes den neuen Bestimmungen anzupassen. Der Regierungsrat kann die Frist in begründeten Fällen um höchstens drei Jahre verlängern.
+<sup>2</sup> Sie sind innert fünf Jahren seit Inkrafttreten dieses Gesetzes den neuen Bestimmungen anzupassen. Der Regierungsrat kann die Frist in begründeten Fällen um höchstens drei Jahre verlängern.
 
 #### § 111 <a id="art-111"></a>
 
-Hängige Verfahren
+42
 
-## Die bei Inkrafttreten dieses Gesetzes beim Gemeinderat, einem Departement oder dem Regierungsrat hängigen Verfahren sind nach dem neuen Recht zu entscheiden. Hängige Verwaltungsgerichtsbeschwerden sind nach altem Recht zu beurteilen, ausgenommen in den Fällen, in denen dem Verwaltungsgericht die unbeschränkte Überprüfungsbefugnis zusteht.
+#### § 112 <a id="art-112"></a>
 
-### § 112 <a id="art-112"></a>
+Beiträge Unter dem alten Recht von der zuständigen Behörde festgesetzte und zugesicherte Beiträge (§§ 34, 39–42, 46, 50, 54–56 des Strassengesetzes vom 15. September 1964) sind auch nach Inkrafttreten dieses Gesetzes auszurichten, sofern innert vier Jahren seit Rechtskraft des Beitragsentscheids mit dem Bau der Strasse begonnen wird. Der Regierungsrat kann diese Frist in begründeten Fällen erstrecken.
 
-Beiträge
+#### § 113 <a id="art-113"></a>
 
-## Unter dem alten Recht von der zuständigen Behörde festgesetzte und zugesicherte Beiträge (§§ 34, 39–42, 46, 50, 54–56 des Strassengesetzes vom 15. September 1964) sind auch nach Inkrafttreten dieses Gesetzes auszurichten, sofern innert vier Jahren seit Rechtskraft des Beitragsentscheids mit dem Bau der Strasse begonnen wird. Der Regierungsrat kann diese Frist in begründeten Fällen erstrecken.
+Inkrafttreten Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum<sup>128</sup>.
 
-### § 113 <a id="art-113"></a>
+Luzern, 21. März 1995
 
-Inkrafttreten
+Im Namen des Grossen Rates Der Präsident: Rolf Friedrich Der Staatsschreiber: Viktor Baumeler
 
-## Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum 67 .
-
-## Luzern, 21. März 1995
-
-## Im Namen des Grossen Rates
-
-## Der Präsident: Rolf Friedrich
-
-## Der Staatsschreiber: Viktor Baumeler
-
-\* K 1995 949 und G 1995 207; Abkürzung StrG
-
-1 GR 1994 561
-
-2 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-2a Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde die Sachüberschrift neu gefasst und Absatz 3 eingefügt.
-
-2b Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-3a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-4 SRL Nr. 730. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-6a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-7 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-8 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-9 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-9a Aufgehoben durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-10 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Unterabsatz d aufgehoben und Unterabsatz i neu gefasst.
-
-11 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-11a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-12 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-13 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-14 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-15 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-16 SRL Nr. 709a
-
-17 SRL Nr. 775
-
-18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-18a Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-18b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 19 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-19a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-19b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-20 Fassung gemäss Änderung des Planungs- und Baugesetzes vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
-
-21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-21a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-22 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-23a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-24a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-24b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-24c Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-24d Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-25 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-25a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-25b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-26 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-27a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-28a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-29 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-30 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-30a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-31 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-32 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-32a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-33 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107). 34 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-35 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-36 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-37 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-38 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-38a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-39 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-39a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-40 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-41 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-42 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-42a Aufgehoben durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-43 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-44 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-44a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-45 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-45a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-45b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-46 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-47 SRL Nr. 776
-
-48 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-49 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-50 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-51 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Absatz 2 neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–6 wurden zu den Absätzen 4–7.
-
-52 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-52a Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107), wurde Absatz 1 neu gefasst und ein neuer Absatz 2 eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
-
-53 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108). 53a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-53b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-53c Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-54 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-54a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-55 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-56 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-56a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-57 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-58 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
-
-59 Gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1), wurden der Einleitungssatz und Unterabsatz c neu gefasst.
-
-60 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 107).
-
-60a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-61 SRL Nr. 700a
-
-62 SRL Nr. 730
-
-63 SRL Nr. 735
-
-64 SRL Nr. 758a
-
-65 G XVI 537 (SRL Nr. 755)
-
-66 G XVII 96 (SRL Nr. 756)
-
-67 Die Referendumsfrist lief am 2. Juni 1995 unbenützt ab (K 1995 1691).
-
-## Ausgabe vom 1. Januar 1998
-
-## Skizzen des Bau- und Verkehrsdepartementes zur Erläuterung des Strassengesetzes (StrG) vom 21. März 1995 (SRL Nr. 755) und der Strassenverordnung (StrV) vom 19. Januar 1996 (SRL Nr. 756)
-
-## Beilage zu SRL Nrn. 755 und 756
-
-Die Erläuterungsskizzen sind nicht Bestandteil des Strassengesetzes und haben keine Rechtskraft Tabelle der Änderungen des Strassengesetzes vom 21. März 1995 (G 1995 207)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Kant. Waldgesetz | 1. 2. 99 | K 1999 253 | G 1999 257 | § 86 | geändert |
-| 2. | Änderung | 13. 9. 99 | K 1999 2296 | G 2000 105 | § 83a | eingefügt |
-| 3. | EGZGB | 20. 11. 00 | K 2000 2916 | G 2001 1 | § 104 | geändert |
-| 4. | Planungs- und | 8. 5. 01 | K 2001 1233 | G 2001 201 | §§ 18, 49 | geändert |
-
-Baugesetz, Änderung
-
-| 5. | Änderung | 19. 11. 01 | K 2001 2970 | G 2002 34 | § 83b | eingefügt |
-|---|---|---|---|---|---|---|
-| 6. | Änderung | 19. 1. 04 | K 2004 182 | G 2004 107 | §§ 18, 75 | aufgehoben |
-| §§ 10, 11, 14, 15, 17, 19, | geändert |
-
-20, 22, 23, 32, 33, 39, 46, 50, 52, 53, 55, 59, 63, 65–67, 69–71, 72–74, 84, 86, 88, 90, 96, 98–100, 106 §§ 2a, 66a; Titel vor den eingefügt §§ 67, 69 und nach § 71; §§ 71a–71c; Titel vor § 72
-
-| 7. | Änderung | 14. 6. 04 | K 2004 1643 | G 2004 366 | § 83 | geändert |
-|---|---|---|---|---|---|---|
-| 8. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 100 | geändert |
-
-ordnung, Änderung
-
-| 9. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 2a, 10, 14, 15, 17, 19, | geändert |
-|---|---|---|---|---|---|---|
-
-20, 22, 23, 32, 33, 45, 46, 50, 54–61, 65–67, 70, 71a, 71b, 72, 74, 82, 84, 88, 90, 93–96, 98, 107
-
-| 10. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | §§ 44, 83b | aufgehoben |
-|---|---|---|---|---|---|---|
-| §§ 5, 45, 46, 77, 83, 83a | geändert |
+<sup>128</sup> <sup>Die Referendumsfrist lief am 2. Juni 1995 unbenützt ab (K 1995 1691).</sup>
