@@ -3,91 +3,82 @@ canton: "LU"
 nr: "506a"
 title: "Reglement über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok"
 link: "https://srl.lu.ch/app/de/texts_of_law/506a"
-version_date: "2003-07-01"
+version_date: "2008-08-01"
 type: "Reglement"
 adopted: "2008-04-15"
 in_force_since: "2000-03-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
 # Reglement über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok
 
-## vom 22. Februar 2000*
+vom 15.04.2008 (Stand 01.08.2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 52 Absatz 3, 126 Absatz 1 und 152 Absatz 1 des Erziehungsgesetzes vom 28. Oktober
+gestützt auf die §§ 5 Absatz 1, 25 Unterabsatz a und 31 Absatz 2 des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^preamble-1],
 
-### 1953 1 ,
+auf Antrag des Bildungs- und Kulturdepartementes,
 
-## auf Antrag des Erziehungs- und Kulturdepartementes,
+beschliesst:
 
-## beschliesst:
+[^preamble-1]: SRL Nr. [501](https://srl.lu.ch/data/501/de)
 
-### § 1 Grundsätze <a id="art-1"></a>
+## § 1 Grundsätze <a id="art-1"></a>
 
-### 1 Für die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, gelten sinngemäss die §§ 1, 2, 4–17, 19–24 und 26 des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999 2 (Maturitätsreglement).
+<sup>1</sup> Für die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, gelten sinngemäss die §§ 1, 2, 4–17, 19–24 und 26 des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 15. April 2008[^art_1-1] (Maturitätsreglement).
 
-### 2 In Abweichung von den §§ 7 und 8 des Maturitätsreglementes 2 kann als moderne Zweitsprache entweder das Fach Französisch oder das Fach Englisch gewählt werden.
+<sup>2</sup> In Abweichung von den §§ 7 und 8 des Maturitätsreglementes[^art_1-2] kann als moderne Zweitsprache Französisch, Englisch, Thai oder Mandarin gewählt werden.
 
-### 3 Es besteht die Möglichkeit, im Rahmen der Maturitätsprüfungen die «Zweisprachige Maturität» zu erlangen. Die Maturitätskommission legt die Zweitsprache fest, bestimmt die Anzahl der Fächer und definiert diejenigen Fächer, in denen die Maturitätsprüfung in der zweiten Sprache abgelegt werden kann. 
+<sup>3</sup> Es besteht die Möglichkeit, im Rahmen der Maturitätsprüfungen die «Zweisprachige Maturität» zu erlangen. Die Maturitätskommission legt die Zweitsprache fest, bestimmt die Anzahl der Fächer und definiert diejenigen Fächer, in denen die Maturitätsprüfung in der zweiten Sprache abgelegt werden kann.
 
-#### § 2 Maturitätskommission <a id="art-2"></a>
+[^art_1-1]: SRL Nr. [506](https://srl.lu.ch/data/506/de) (G 2008 164)
+[^art_1-2]: SRL Nr. [506](https://srl.lu.ch/data/506/de) (G 2008 164)
 
-### 1 Der Regierungsrat wählt auf Vorschlag des Schulausschusses eine Maturitätskommission mit fünf Mitgliedern und bestimmt deren Präsidentin oder Präsidenten. Die Schulleiterin oder der Schulleiter wohnt den Sitzungen der Maturitätskommission mit beratender Stimme bei.
+## § 2 Maturitätskommission <a id="art-2"></a>
 
-### 2 Die Maturitätskommission wählt aus ihrer Mitte die Vizepräsidentin oder den Vizepräsidenten und die Sekretärin oder den Sekretär.
+<sup>1</sup> Der Regierungsrat wählt auf Vorschlag des Schulausschusses eine Maturitätskommission mit fünf Mitgliedern und bestimmt deren Präsidentin oder Präsidenten. Die Schulleiterin oder der Schulleiter wohnt den Sitzungen der Maturitätskommission mit beratender Stimme bei.
 
-### 3 Sie koordiniert und beaufsichtigt die Maturitätsprüfungen, erlässt Weisungen über die Organisation der Prüfungen, die Prüfungstermine, die Dauer der Prüfungen, die Prüfungsaufgaben, die Maturaarbeit, die Abschlussprüfung im Freifach, die Tätigkeit der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren und bezeichnet die für jedes Fach erforderlichen Expertinnen und Experten.
+<sup>2</sup> Die Maturitätskommission wählt aus ihrer Mitte die Vizepräsidentin oder den Vizepräsidenten und die Sekretärin oder den Sekretär.
 
-### 4 Sie hat das Recht, Anträge zuhanden des Bildungs- und Kulturdepartementes 2a des Kantons Luzern zu stellen. Die Kommissionsmitglieder können jederzeit Schulbesuche, insbesondere in den Maturitätsfächern, durchführen. 
+<sup>3</sup> Sie koordiniert und beaufsichtigt die Maturitätsprüfungen, erlässt Weisungen über die Organisation der Prüfungen, die Prüfungstermine, die Dauer der Prüfungen, die Prüfungsaufgaben, die Maturaarbeit, die Abschlussprüfung im Freifach, die Tätigkeit der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren und bezeichnet die für jedes Fach erforderlichen Expertinnen und Experten.
 
-#### § 3 Erfahrungsnoten <a id="art-3"></a>
+<sup>4</sup> Sie hat das Recht, Anträge zuhanden des Bildungs- und Kulturdepartementes des Kantons Luzern zu stellen. Die Kommissionsmitglieder können jederzeit Schulbesuche, insbesondere in den Maturitätsfächern, durchführen.
 
-## Die Erfahrungsnote entspricht in allen Maturitätsfächern der Zeugnisnote des letzten Schuljahres, in dem das Fach unterrichtet wurde. Für die Berechnung der Noten in den Naturwissenschaften (Biologie, Chemie, Physik) und in den Geistes- und Sozialwissenschaften (Geschichte, Geografie, Wirtschaft und Recht) haben alle drei Fächer das gleiche Gewicht.
+## § 3 Erfahrungsnoten <a id="art-3"></a>
 
-### § 4 Betrug <a id="art-4"></a>
+<sup>1</sup> Die Erfahrungsnote entspricht in allen Maturitätsfächern der Zeugnisnote des letzten Schuljahres, in dem das Fach unterrichtet wurde.
 
-### 1 Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, der Maturitätsprüfung oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Maturitätskommission als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt.
+## § 4 Unredlichkeiten <a id="art-4"></a>
 
-### 2 Die Maturitätskommission entscheidet, ob die Maturitätsprüfung gemäss § 24 des Maturitätsreglementes 3 wiederholt werden kann.
+<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, der Maturitätsprüfung oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Maturitätskommission als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt.
 
-### 3 Liegt der begründete Verdacht eines Prüfungsbetrugs vor, kann die Maturitätskommission der Maturandin oder dem Maturanden im betreffenden Fach neue Aufgaben stellen.
+<sup>2</sup> Die Maturitätskommission entscheidet, ob die Maturitätsprüfung gemäss § 24 des Maturitätsreglementes wiederholt werden kann.
 
-### 4 Über jeden Vorfall ist sofort ein Protokoll aufzunehmen.
+<sup>3</sup> Liegt der begründete Verdacht einer Unredlichkeit vor, kann die Maturitätskommission der Maturandin oder dem Maturanden im betreffenden Fach neue Aufgaben stellen.
 
-#### § 5 Aufhebung eines Erlasses <a id="art-5"></a>
+<sup>4</sup> Über jeden Vorfall ist sofort ein Protokoll aufzunehmen.
 
-## Das Reglement über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, vom 17. Juni 1993 4 wird aufgehoben.
+## § 5 Aufhebung eines Erlasses <a id="art-5"></a>
 
-### § 6 Übergangsbestimmung <a id="art-6"></a>
+<sup>1</sup> Das Reglement über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, vom 22. Februar 2000[^art_5-1] wird aufgehoben.
 
-### 1 Für Studierende, die im Schuljahr 1999/2000 eine sechste oder eine höhere Klasse besuchen, gelten die Bestimmungen des Reglements über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, vom 17. Juni 1993 5 .
+[^art_5-1]: G 2000 124 (SRL Nr. 506a)
 
-### 2 Studierende, die ihre Ausbildung gemäss alter Maturitätsanerkennungsverordnung absolvieren und die Maturität am Ende des Schuljahres 2000/2001 nicht bestehen, können die Maturitätsprüfungen im folgenden Jahr nochmals nach den Bestimmungen des Reglements über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, vom 17. Juni 1993 5 ablegen. 
+## § 6 Übergangsbestimmung <a id="art-6"></a>
 
-#### § 7 Inkrafttreten <a id="art-7"></a>
+<sup>1</sup> Für Studierende, die im Schuljahr 2008/09 eine fünfte oder eine höhere Klasse besuchen, gelten die Bestimmungen des Reglementes über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, vom 22. Februar 2000[^art_6-1].
 
-## Das Reglement tritt am 1. März 2000 in Kraft. Es ist zu veröffentlichen.
+[^art_6-1]: G 2000 124 (SRL Nr. 506a)
 
-## Luzern, 22. Februar 2000
+## § 7 Inkrafttreten <a id="art-7"></a>
 
-## Im Namen des Regierungsrates
+<sup>1</sup> Das Reglement tritt am 1. August 2008 in Kraft. Es ist zu veröffentlichen.
 
-## Der Schultheiss: Max Pfister
+G 2008 172
 
-## Der Staatsschreiber: Viktor Baumeler
+## Änderungstabelle - nach Beschlussdatum
 
-\* G 2000 124
-
-1 SRL Nr. 400
-
-2 SRL Nr. 506
-
-2a Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-
-3 SRL Nr. 506
-
-4 G 1993 297 (SRL Nr. 517)
-
-5 G 1993 297 (SRL Nr. 517)
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 15.04.2008 | 01.08.2008 | Erlass | Erstfassung | G 2008 172 |
