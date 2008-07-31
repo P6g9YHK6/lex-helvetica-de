@@ -4,24 +4,24 @@ nr: "36"
 title: "Verordnung über die Organisation, die Führung und die Kontrolle der kantonalen Verwaltung"
 short: "Organisationsverordnung, OV"
 link: "https://srl.lu.ch/app/de/texts_of_law/36"
-version_date: "2005-06-01"
+version_date: "2008-08-01"
 type: "Verordnung"
 adopted: "2017-07-04"
 in_force_since: "2005-06-01"
 source_format: "pdf"
 ---
 
-# Verordnung über die Organisation, die Führung und die Kontrolle der kantonalen Verwaltung sowie deren Beteiligung am Abschluss (Organisationsverordnung)
+# Nr. 36 Verordnung über die Organisation, die Führung und die Kontrolle der kantonalen Verwaltung sowie deren Beteiligung am Abschluss (Organisationsverordnung) 
 
-## vom 22. August 1995*
+## vom 22. August 1995* (Stand 1. August 2008)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 69 des Gesetzes über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995 1 ,
+gestützt auf § 69 des Gesetzes über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995[^vom_22_august_1995_stand_1_august_2008-1] , auf Antrag des Justizdepartementes,
 
-## auf Antrag des Justizdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_22_august_1995_stand_1_august_2008-1]: SRL Nr. 20
 
 ## I. Allgemeines
 
@@ -29,35 +29,31 @@ source_format: "pdf"
 
 Departementsleitung
 
-## 1 Die Departementsleitung erledigt die Geschäfte des Departementes.
+<sup>1</sup> Die Departementsleitung erledigt die Geschäfte des Departementes.
 
-## 2 Sie besteht aus dem Departementsvorsteher oder der Departementsvorsteherin und dem Departementssekretariat.
+<sup>2</sup> Sie besteht aus dem Departementsvorsteher oder der Departementsvorsteherin und dem Departementssekretariat.
 
 ### § 2 <a id="art-2"></a>
 
-Dienststellen
+2
 
-## Dienststellen im Sinn der Rechtsordnung sind
-
-## a. alle in der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen 2 aufgeführten Verwaltungsorgane,
-
-## b. die Staatskanzlei, soweit nichts anderes geregelt ist.
+b. die Staatskanzlei, soweit nichts anderes geregelt ist.
 
 ### § 3 <a id="art-3"></a>
 
 Anstalten und Körperschaften
 
-## 1 Selbständige Anstalten und Körperschaften des öffentlichen oder privaten Rechts, denen die Erfüllung öffentlicher Aufgaben übertragen ist, werden vom Regierungsrat zur Erledigung der administrativen Geschäfte einem Departement zugeordnet.
+<sup>1</sup> Selbständige Anstalten und Körperschaften des öffentlichen oder privaten Rechts, denen die Erfüllung öffentlicher Aufgaben übertragen ist, werden vom Regierungsrat zur Erledigung der administrativen Geschäfte einem Departement zugeordnet.
 
-## 2 Die Zuordnung ist zu veröffentlichen.
+<sup>2</sup> Die Zuordnung ist zu veröffentlichen.
 
 ### § 4 <a id="art-4"></a>
 
 Kompetenzkonflikte
 
-## 1 Der Regierungsrat bereinigt Kompetenzkonflikte zwischen den Departementen.
+<sup>1</sup> Der Regierungsrat bereinigt Kompetenzkonflikte zwischen den Departementen.
 
-## 2 Die Departemente bereinigen Kompetenzkonflikte zwischen ihren Dienststellen.
+<sup>2</sup> Die Departemente bereinigen Kompetenzkonflikte zwischen ihren Dienststellen.
 
 ## II. Departemente
 
@@ -65,37 +61,33 @@ Kompetenzkonflikte
 
 Departementszuteilung
 
-## 1 Der Regierungsrat entscheidet zu Beginn der Amtsdauer über die Zuteilung der Departemente an seine Mitglieder und ordnet die Stellvertretung.
+<sup>1</sup> Der Regierungsrat entscheidet zu Beginn der Amtsdauer über die Zuteilung der Departemente an seine Mitglieder und ordnet die Stellvertretung.
 
-## 2 Bei Ersatzwahlen in den Regierungsrat während der Amtsdauer entscheidet der Regierungsrat erneut über die Zuteilung der Departemente und die Stellvertretung.
+<sup>2</sup> Bei Ersatzwahlen in den Regierungsrat während der Amtsdauer entscheidet der Regierungsrat erneut über die Zuteilung der Departemente und die Stellvertretung.
 
 ### § 6 <a id="art-6"></a>
 
 Vertretung der Geschäfte
 
-## 1 Der Departementsvorsteher oder die Departementsvorsteherin vertritt die Geschäfte aus dem Aufgabenbereich seines oder ihres Departementes vor dem Regierungsrat und vor dem Grossen Rat.
+<sup>1</sup> Der Departementsvorsteher oder die Departementsvorsteherin vertritt die Geschäfte aus dem Aufgabenbereich seines oder ihres Departementes vor dem Regierungsrat und vor dem Kantonsrat[^art_6-1] .
 
-## 2 Im Verhinderungsfall übernimmt diese Aufgabe jenes Mitglied des Regierungsrates, das als Stellvertreter oder Stellvertreterin bezeichnet ist.
+<sup>2</sup> Im Verhinderungsfall übernimmt diese Aufgabe jenes Mitglied des Regierungsrates, das als Stellvertreter oder Stellvertreterin bezeichnet ist.
 
-### § 7 <a id="art-7"></a>
+[^art_6-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 6 und 15a die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
-Vertretung in Kommissionen
+### 3
 
-## Der Departementsvorsteher oder die Departementsvorsteherin kann sich als Präsident oder Präsidentin oder Mitglied einer Kommission durch Mitarbeiter und Mitarbeiterinnen des Departementes vertreten lassen.
+#### § 7 <a id="art-7"></a>
 
-## III. Konferenz der Departementssekretäre und -sekretärinnen
+## III. Konferenz der Departementssekretäre und -sekretärinnen 
 
 ### § 8 <a id="art-8"></a>
 
 Stellung und Aufgaben
 
-## 1 Die Konferenz der Departementssekretäre und Departementssekretärinnen ist eine Stabsstelle des Regierungsrates und wird vom Staatsschreiber oder von der Staatsschreiberin geleitet.
+<sup>1</sup> Die Konferenz der Departementssekretäre und Departementssekretärinnen ist eine Stabsstelle des Regierungsrates und wird vom Staatsschreiber oder von der Staatsschreiberin geleitet.
 
-## 2 Sie hat insbesondere folgende Aufgaben:
-
-## a. Sie behandelt Themen im Auftrag des Regierungsrates, insbesondere Organisations-, Planungs- und Personalfragen,
-
-## b. sie kann im Sinn der Früherkennung selbständig Themen aufgreifen und dem Regierungsrat Vorschläge zu ihrer Weiterbearbeitung unterbreiten.
+<sup>2</sup> Sie hat insbesondere folgende Aufgaben: a. Sie behandelt Themen im Auftrag des Regierungsrates, insbesondere Organisations-, Planungs- und Personalfragen, b. sie kann im Sinn der Früherkennung selbständig Themen aufgreifen und dem Regierungsrat Vorschläge zu ihrer Weiterbearbeitung unterbreiten.
 
 ## IV. Unterschriftsberechtigung
 
@@ -103,83 +95,73 @@ Stellung und Aufgaben
 
 Kollegialbehörde und Departementsleitung
 
-## 1 Unterschriftsberechtigt sind für den ganzen Aufgabenbereich
+<sup>1</sup> Unterschriftsberechtigt sind für den ganzen Aufgabenbereich a. einer Kollegialbehörde der oder die Vorsitzende zusammen mit dem Protokollführer oder der Protokollführerin, b. einer Departementsleitung der Departementsvorsteher oder die Departementsvorsteherin, deren Stellvertretungen sowie der Departementssekretär oder die Departementssekretärin.
 
-## a. einer Kollegialbehörde der oder die Vorsitzende zusammen mit dem Protokollführer oder der Protokollführerin,
+<sup>2</sup> Unterschriftsberechtigt für bestimmte Aufgabenbereiche einer Departementsleitung sind die Mitarbeiter und Mitarbeiterinnen, denen diese Befugnis vom Departementsvorsteher oder von der Departementsvorsteherin eingeräumt wird (§ 28 Abs. 3 Organisationsgesetz[^art_9-1] ).
 
-## b. einer Departementsleitung der Departementsvorsteher oder die Departementsvorsteherin, deren Stellvertretungen sowie der Departementssekretär oder die Departementssekretärin.
-
-## 2 Unterschriftsberechtigt für bestimmte Aufgabenbereiche einer Departementsleitung sind die Mitarbeiter und Mitarbeiterinnen, denen diese Befugnis vom Departementsvorsteher oder von der Departementsvorsteherin eingeräumt wird (§ 28 Abs. 3 Organisationsgesetz 3 ).
+[^art_9-1]: SRL Nr. 20
 
 ### § 10 <a id="art-10"></a>
 
-Dienststellen
+4
 
-## 1 Dienststellenleiter oder Dienststellenleiterinnen sind für den ganzen Aufgabenbereich ihrer Dienststelle unterschriftsberechtigt.
+<sup>3</sup> Stellenbeschreibungen, in denen die Unterschriftsberechtigung erteilt wird, bedürfen der Genehmigung des Departementsvorstehers oder der Departementsvorsteherin. Er oder sie kann diese Befugnis an den Departementssekretär oder die Departementssekretärin delegieren.
 
-## 2 Sie regeln die Unterschriftsberechtigung innerhalb der Dienststelle in den Stellenbeschreibungen. Für bestimmte Sachgebiete kann Kollektivunterschrift eingeräumt werden.
+<sup>4</sup> …[^art_10-1]
 
-## 3 Stellenbeschreibungen, in denen die Unterschriftsberechtigung erteilt wird, bedürfen der Genehmigung des Departementsvorstehers oder der Departementsvorsteherin. Er oder sie kann diese Befugnis an den Departementssekretär oder die Departementssekretärin delegieren.
+[^art_10-1]: Aufgehoben durch Änderung vom 24. Mai 2005, in Kraft seit dem 1. Juni 2005 (G 2005 124).
 
-## Absatz 4 4
+### 7
 
-## § 11 5 <a id="art-11"></a>
+#### § 11 [^art_11-1] <a id="art-11"></a>
 
-## V. Verwaltungscontrolling 6
+[^art_11-1]: Aufgehoben durch Änderung vom 24. Mai 2005, in Kraft seit dem 1. Juni 2005 (G 2005 124).
 
-§ 12 7          Zuständigkeit und Inhalt
+## V. Verwaltungscontrolling
 
-## 1 Die Erfüllung und Einhaltung der Leistungsaufträge wird regelmässig überprüft
+### § 12 <a id="art-12"></a>
 
-## a. von den Verwaltungseinheiten,
+Zuständigkeit und Inhalt
 
-## b. von den Departementen und der Staatskanzlei,
+<sup>8</sup>
 
-## c. vom Regierungsrat.
+<sup>1</sup> Die Erfüllung und Einhaltung der Leistungsaufträge wird regelmässig überprüft a. von den Verwaltungseinheiten, b. von den Departementen und der Staatskanzlei, c. vom Regierungsrat.
 
-## 2 Das Verwaltungscontrolling umfasst
+<sup>2</sup> Das Verwaltungscontrolling umfasst a. das Personalcontrolling, b. das Finanzcontrolling, c. das Leistungscontrolling.
 
-## a. das Personalcontrolling,
+### 5
 
-## b. das Finanzcontrolling,
+#### § 12a[^art_12a-1] <a id="art-12a"></a>
 
-## c. das Leistungscontrolling.
+<sup>3</sup> Das Finanzdepartement legt die konsolidierten Jahresberichte der Departemente und der Staatskanzlei dem Regierungsrat vor.
 
-§ 12a 8        Berichtswesen
+[^art_12a-1]: Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
 
-## a. Jahresberichte und konsolidierte Jahresberichte
+#### § 12b[^art_12b-1] <a id="art-12b"></a>
 
-## 1 Die Verwaltungseinheiten erstellen einen Jahresbericht zuhanden des zuständigen Departements beziehungsweise der Staatskanzlei. Er ist in standardisierter Form zu verfassen und enthält insbesondere Angaben über
+- b. Zwischenberichte
 
-## a. die Tätigkeit,
+<sup>1</sup> Die Verwaltungseinheiten reichen dem zuständigen Departement beziehungsweise der Staatskanzlei mindestens einmal jährlich einen Zwischenbericht ein. Die Departemente und die Staatskanzlei bestimmen den Termin. Sie können zusätzliche Zwischenberichte verlangen.
 
-## b. Abweichungen der Ist-Werte von den Soll-Werten und die getroffenen Massnahmen,
+<sup>2</sup> Die Berichterstattung beschränkt sich auf Angaben über Abweichungen der Ist-Werte von den Soll-Werten und die getroffenen Massnahmen sowie das voraussichtliche Jahresergebnis. Die Departemente und die Staatskanzlei können weitere Punkte festlegen, über die berichtet werden muss.
 
-## c. die für die Steuerung erforderlichen Daten, insbesondere Leistungs-, Qualitäts-, Kosten- und Personaldaten.
+<sup>3</sup> Die Departemente und die Staatskanzlei informieren den Regierungsrat unverzüglich über ausserordentliche Ereignisse und allenfalls angeordnete Massnahmen.
 
-## 2 Die Departemente und die Staatskanzlei fassen die Jahresberichte ihrer Verwaltungseinheiten zum konsolidierten Jahresbericht zusammen und stellen ihn dem Finanzdepartement zu.
+[^art_12b-1]: Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
 
-## 3 Das Finanzdepartement legt die konsolidierten Jahresberichte der Departemente und der Staatskanzlei dem Regierungsrat vor.
+#### § 13[^art_13-1] <a id="art-13"></a>
 
-§ 12b 9        b. Zwischenberichte
+Aufsichtskommissionen Die Aufsichtskommissionen der Dienststellen unterstützen das zuständige Departement oder die Staatskanzlei bei den Controllingaufgaben.
 
-## 1 Die Verwaltungseinheiten reichen dem zuständigen Departement beziehungsweise der Staatskanzlei mindestens einmal jährlich einen Zwischenbericht ein. Die Departemente und die Staatskanzlei bestimmen den Termin. Sie können zusätzliche Zwischenberichte verlangen.
+[^art_13-1]: Fassung gemäss Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
 
-## 2 Die Berichterstattung beschränkt sich auf Angaben über Abweichungen der Ist-Werte von den Soll-Werten und die getroffenen Massnahmen sowie das voraussichtliche Jahresergebnis. Die Departemente und die Staatskanzlei können weitere Punkte festlegen, über die berichtet werden muss.
+## VI. Beteiligung am Abschluss[^vi_beteiligung_am_abschluss12-1]
 
-## 3 Die Departemente und die Staatskanzlei informieren den Regierungsrat unverzüglich über ausserordentliche Ereignisse und allenfalls angeordnete Massnahmen. 
+[^vi_beteiligung_am_abschluss12-1]: Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
 
-§ 13 10         Aufsichtskommissionen
+### § 13a <a id="art-13a"></a>
 
-## Die Aufsichtskommissionen der Dienststellen unterstützen das zuständige Departement oder die Staatskanzlei bei den Controllingaufgaben.
-
-## VI. Beteiligung am Abschluss 11
-
-## § 13a 12 <a id="art-13a"></a>
-
-## 1 Die Dienststellen beantragen beim zuständigen Departement oder der Staatskanzlei eine Beteiligung am Abschluss.
-
-## 2 Die Departemente und die Staatskanzlei prüfen die Begehren und stellen dem Regierungsrat Antrag.
+6
 
 ## VII. Rechtsdienst des Regierungsrates
 
@@ -187,90 +169,32 @@ Dienststellen
 
 Rechtskonsulent, Rechtskonsulentin
 
-## 1 Der Rechtskonsulent oder die Rechtskonsulentin leitet den Rechtsdienst des Regierungsrates.
+<sup>1</sup> Der Rechtskonsulent oder die Rechtskonsulentin leitet den Rechtsdienst des Regierungsrates.
 
-## 2 Er oder sie
+<sup>2</sup> Er oder sie a. überprüft Entscheids- und Erlassentwürfe, welche die Departemente und die Staatskanzlei dem Regierungsrat zum Beschluss vorlegen, unter dem Gesichtspunkt des allgemeinen Staats- und Verwaltungsrechts, b. verfasst Rechtsgutachten für den Regierungsrat, c. wirkt mit bei der Vorbereitung von Erlassen im Zuständigkeitsbereich der Staatskanzlei, d. berät die Rechtsdienste der Departemente.
 
-## a. überprüft Entscheids- und Erlassentwürfe, welche die Departemente und die Staatskanzlei dem Regierungsrat zum Beschluss vorlegen, unter dem Gesichtspunkt des allgemeinen Staats- und Verwaltungsrechts,
+### 16
 
-## b. verfasst Rechtsgutachten für den Regierungsrat,
+#### § 15 <a id="art-15"></a>
 
-## c. wirkt mit bei der Vorbereitung von Erlassen im Zuständigkeitsbereich der Staatskanzlei,
+Instruktion der Beschwerdeentscheide des Regierungsrates Die Beschwerdeentscheide des Regierungsrates werden instruiert a. vom sachlich zuständigen Departement, wenn die Beschwerde sich gegen eine untere Instanz richtet, b. vom Justiz- und Sicherheitsdepartement[^art_15-1] , wenn die Beschwerde sich gegen ein anderes Departement richtet oder von einem andern Departement eingereicht wurde oder gemäss besonderer Anordnung des Regierungsrates, c. vom Bau-, Umwelt- und Wirtschaftsdepartement, wenn die Beschwerde sich gegen das Justiz- und Sicherheitsdepartement richtet oder wenn sie von diesem eingereicht wurde .
 
-## d. berät die Rechtsdienste der Departemente.
+<sup>15</sup>
 
-### § 15 <a id="art-15"></a>
+[^art_15-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
 
-Instruktion der Beschwerdeentscheide des Regierungsrates
+## VIII. Planung der Vernehmlassungsverfahren
 
-## Die Beschwerdeentscheide des Regierungsrates werden instruiert
+### 7
 
-## a. vom sachlich zuständigen Departement, wenn die Beschwerde sich gegen eine untere Instanz richtet,
-
-## b. vom Justiz- und Sicherheitsdepartement 13 , wenn die Beschwerde sich gegen ein anderes Departement richtet oder von einem andern Departement eingereicht wurde oder gemäss besonderer Anordnung des Regierungsrates,
-
-## c. vom Bau-, Umwelt- und Wirtschaftsdepartement, wenn die Beschwerde sich gegen das Justiz- und Sicherheitsdepartement richtet oder wenn sie von diesem eingereicht wurde 14 .
-
-## VIII. Planung der Vernehmlassungsverfahren 15
-
-## § 15a 16 <a id="art-15a"></a>
-
-## Die Staatskanzlei erstellt in Absprache mit den Departementen halbjährlich eine Liste der geplanten Vernehmlassungsverfahren und gibt sie den im Grossen Rat vertretenen politischen Parteien ab. Die Liste kann auch weiteren interessierten Kreisen abgegeben werden.
+#### § 15a <a id="art-15a"></a>
 
 ## IX. Schlussbestimmungen
 
 ### § 16 <a id="art-16"></a>
 
-Aufhebung eines Erlasses
+Aufhebung eines Erlasses Die Verordnung über die Organisation der kantonalen Verwaltung (Organisationsverwird aufgehoben. ordnung) vom 11. Juni 1971[^art_16-1]
 
-## Die Verordnung über die Organisation der kantonalen Verwaltung (Organisationsverordnung) vom 11. Juni 1971 17 wird aufgehoben.
+[^art_16-1]: V XVIII 122 (SRL Nr. 36)
 
 ### § 17 <a id="art-17"></a>
-
-Inkrafttreten
-
-## Die Verordnung tritt am 1. Oktober 1995 in Kraft. Sie ist zu veröffentlichen.
-
-## Luzern, 22. August 1995
-
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Fässler
-
-## Der Staatsschreiber: Baumeler
-
-\* G 1995 329. Fassung des Titels gemäss Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
-
-1 SRL Nr. 20
-
-2 SRL Nr. 37
-
-3 SRL Nr. 20
-
-4 Aufgehoben durch Änderung vom 24. Mai 2005, in Kraft seit dem 1. Juni 2005 (G 2005 124).
-
-5 Aufgehoben durch Änderung vom 24. Mai 2005, in Kraft seit dem 1. Juni 2005 (G 2005 124).
-
-6 Fassung gemäss Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
-
-7 Fassung gemäss Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
-
-8 Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
-
-9 Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
-
-10 Fassung gemäss Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
-
-11 Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
-
-12 Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
-
-13 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-
-14 Fassung gemäss Änderung vom 27. Mai 2003, in Kraft seit dem 1. Juli 2003 (G 2003 199).
-
-15 Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
-
-16 Eingefügt durch Änderung vom 4. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 419).
-
-17 V XVIII 122 (SRL Nr. 36) Tabelle der Änderungen der Verordnung über die Organisation, die Führung und die Kontrolle der kantonalen Verwaltung sowie deren Beteiligung am Abschluss (Organisationsverordnung) vom 22. August 1995 (G 1995 329)
