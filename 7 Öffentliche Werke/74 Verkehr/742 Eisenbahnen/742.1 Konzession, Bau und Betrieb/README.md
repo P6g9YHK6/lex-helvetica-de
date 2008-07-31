@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
@@ -19,4 +19,3 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [742.151.4](742.151.4%20Fahrplanverordnung%20%28FPV%29.md) | Fahrplanverordnung vom 25. November 1998 (FPV) | FPV | 1999-01-01 | 1999-01-01 ([AS 1999 698](https://fedlex.data.admin.ch/eli/oc/1999/103)) |
-| [742.194](742.194%20Bundesgesetz%20%C3%BCber%20die%20Sanierung%20der%20Compagnie%20des%20Chemins%20de%20fer%20fribourgeois%20%28GFM%29.md) | Bundesgesetz vom 23. Juni 2000 über die Sanierung der Compagnie des Chemins de fer fribourgeois (GFM) |  | 2001-01-01 | 2001-01-01 ([AS 2001 132](https://fedlex.data.admin.ch/eli/oc/2001/28)) |
