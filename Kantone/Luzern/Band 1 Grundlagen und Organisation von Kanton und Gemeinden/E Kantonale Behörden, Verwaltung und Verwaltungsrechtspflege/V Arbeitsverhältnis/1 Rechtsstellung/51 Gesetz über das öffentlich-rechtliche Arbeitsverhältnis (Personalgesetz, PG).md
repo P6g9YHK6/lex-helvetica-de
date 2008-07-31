@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -367,7 +367,7 @@ Die Angestellten haben Anspruch auf Besoldung. Sie besteht aus dem Lohn und aus 
 
 ## § 32 Lohn <a id="art-32"></a>
 
-<sup>1</sup> Der Grosse Rat legt in der Besoldungsordnung die Lohnklassen und deren Mindest- und Höchstansätze fest. Er ordnet den Lohnklassen die Funktionsgruppen zu.
+<sup>1</sup> Der Kantonsrat <sup>2a</sup> legt in der Besoldungsordnung die Lohnklassen und deren Mindest- und Höchstansätze fest. Er ordnet den Lohnklassen die Funktionsgruppen zu.
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere in der Besoldungsverordnung. Dabei berücksichtigt er insbesondere Art und Umfang der Aufgaben, die Arbeitsbedingungen und die von der Stelleninhaberin oder dem Stelleninhaber geforderte Selbständigkeit, Verantwortung, Vorbildung und Erfahrung sowie die Lage auf dem Arbeitsmarkt.
 
@@ -377,7 +377,7 @@ Die Angestellten haben Anspruch auf Besoldung. Sie besteht aus dem Lohn und aus 
 
 <sup>5</sup> Der Regierungsrat beschliesst zur Erhaltung der Kaufkraft jährlich über die Anpassung der Löhne. Er kann für die lineare und die individuelle Lohnentwicklung eine Quote festlegen.
 
-<sup>6</sup> Der Regierungsrat erstattet dem Grossen Rat im Rahmen des Voranschlags regelmässig Bericht und Antrag zur Anpassung der Besoldungsordnung an die Reallohnentwicklung, wenn sich aus der Lohn- und Gehaltserhebung der zuständigen Bundesstelle wesentliche Veränderungen ergeben.
+<sup>6</sup> Der Regierungsrat erstattet dem Kantonsrat <sup>2a</sup> im Rahmen des Voranschlags regelmässig Bericht und Antrag zur Anpassung der Besoldungsordnung an die Reallohnentwicklung, wenn sich aus der Lohn- und Gehaltserhebung der zuständigen Bundesstelle wesentliche Veränderungen ergeben.
 
 ## § 33 Einreihung <a id="art-33"></a>
 
@@ -627,7 +627,7 @@ Der Kanton stellt im Rahmen der verfügbaren Kredite eine beschränkte Anzahl Ar
 
 <sup>3</sup> Die Kasse wird durch Beiträge der Mitglieder und der Arbeitgeber finanziert.
 
-<sup>4</sup> Der Regierungsrat regelt das Nähere. Der Vorstand der Kasse hat ein Vorschlagsrecht. Die Bestimmungen über die finanziellen Leistungen der Arbeitgeber bedürfen der Genehmigung durch den Grossen Rat.
+<sup>4</sup> Der Regierungsrat regelt das Nähere. Der Vorstand der Kasse hat ein Vorschlagsrecht. Die Bestimmungen über die finanziellen Leistungen der Arbeitgeber bedürfen der Genehmigung durch den Kantonsrat.
 
 ## § 64 Versicherung gegen Unfall und Berufskrankheiten <a id="art-64"></a>
 
@@ -809,6 +809,8 @@ Der Staatsschreiber: Viktor Baumeler * K 2001 1707 und G 2002 305; Abkürzung PG
 
 2 Fassung gemäss dem Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
 
+2a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 32 und 63 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
 3 SRL Nr. 885
 
 3a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
@@ -851,9 +853,9 @@ Der Staatsschreiber: Viktor Baumeler * K 2001 1707 und G 2002 305; Abkürzung PG
 
 21 SRL Nr. 260
 
-22 SRL Nr. 278
+22 SRL Nr. 278 23 SRL Nr. 400
 
-23 SRL Nr. 400 24 SRL Nr. 740
+24 SRL Nr. 740
 
 25 SRL Nr. 880
 
