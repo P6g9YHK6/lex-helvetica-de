@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,4 @@
 | [851.727](851.727%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarifvertrag%20f%C3%BCr%20die%20station%C3%A4re%20Pflege%20und%20Behandlung%E2%80%A6.md) | Regierungsratsbeschluss über den Tarifvertrag für die stationäre Pflege und Behandlung in anerkannten Pflegeheimen |  | 2005-01-01 | 2008-01-01 |
 | [851.728](851.728%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarifvertrag%20f%C3%BCr%20die%20ambulante%20Grund%E2%80%A6%20%28Spitexvertrag%29.md) | Regierungsratsbeschluss über den Tarifvertrag für die ambulante Grund- und Behandlungspflege im Kurhaus am Sarnersee in Wilen (Spitexvertrag) |  | 2007-11-05 | 2007-11-05 |
 | [851.729](851.729%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20f%C3%BCr%20station%C3%A4re%20Obwaldner%20Patienten%20und%20Patientinnen%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif für stationäre Obwaldner Patienten und Patientinnen der Psychiatrie im Kantonsspital |  | 2008-01-01 | 2008-01-01 |
+| [851.730](851.730%20Regierungsratsbeschluss%20%C3%BCber%20den%20Taxpunktwert%20f%C3%BCr%20ambulante%20Paramedizin%20im%20Spital.md) | Regierungsratsbeschluss über den Taxpunktwert für ambulante Paramedizin im Spital |  | 2008-08-01 | 2008-08-01 |
