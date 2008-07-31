@@ -2,21 +2,20 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.111](414.111%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%20Maturit%C3%A4tsausweisen%20%28MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 2007-08-01 |
-| [414.21](414.21%20Verordnung%20%C3%BCber%20die%20Kantonsschule.md) | Verordnung über die Kantonsschule |  | 2005-08-01 | 2006-08-01 |
+| [414.21](414.21%20Verordnung%20%C3%BCber%20die%20Kantonsschule.md) | Verordnung über die Kantonsschule |  | 2005-08-01 | 2008-08-01 |
 | [414.211](414.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kantonsschule%20%28Organisationsstatut%29.md) | Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut) |  | 2006-08-01 | 2006-08-01 |
-| [414.212](414.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Lehrer%20an%20der%20Kantonsschule.md) | Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an der Kantonsschule |  | 2004-08-01 | 2004-08-01 |
 | [414.213](414.213%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Schulgeld%20der%20ausserkantonalen%20externen%20Sch%C3%BCler%E2%80%A6.md) | Ausführungsbestimmungen über das Schulgeld der ausserkantonalen externen Schüler an der Kantonsschule |  | 1994-08-01 | 1994-08-01 |
 | [414.214](414.214%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Intensivfortbildung%20der%20Lehrpersonen%20der%20Kantonsschule.md) | Ausführungsbestimmungen über die Intensivfortbildung der Lehrpersonen der Kantonsschule |  | 1995-04-01 | 1995-04-01 |
-| [414.215](414.215%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen.md) | Ausführungsbestimmungen über die Maturitätsprüfungen |  | 2003-03-01 | 2008-01-01 |
+| [414.215](414.215%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen.md) | Ausführungsbestimmungen über die Maturitätsprüfungen |  | 2003-03-01 | 2008-08-01 |
 | [414.61](414.61%20Vertrag%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kloster%20Muri-Gries%20und%20dem%20Kanton%20in%20bezug%20auf%E2%80%A6.md) | Vertrag über die Zusammenarbeit zwischen dem Kloster Muri-Gries und dem Kanton in bezug auf die Kantonsschule und das Internat |  | 1993-08-01 | 1993-08-01 |
 | [414.62](414.62%20Leistungsvereinbarung%20mit%20dem%20Kloster%20und%20der%20Stiftsschule%20Engelberg%20%C3%BCber%20die%20Aufnahme%E2%80%A6.md) | Leistungsvereinbarung mit dem Kloster und der Stiftsschule Engelberg über die Aufnahme und Ausbildung von Schülerinnen und Schülern aus dem Kanton Obwalden |  | 2003-08-01 | 2004-08-01 |
 | [414.621](414.621%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClern%20aus%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Schülern aus dem Kanton Obwalden in die Stiftsschule Engelberg |  | 1979-04-26 | 1979-04-26 |
-| [414.64](414.64%20Leistungsvereinbarung%20mit%20der%20Schweizerischen%20Sportmittelschule%20Engelberg%20AG.md) | Leistungsvereinbarung mit der Schweizerischen Sportmittelschule Engelberg AG |  | 1997-08-01 | 2007-08-20 |
+| [414.64](414.64%20Leistungsvereinbarung%20mit%20der%20Schweizerischen%20Sportmittelschule%20Engelberg%20AG.md) | Leistungsvereinbarung mit der Schweizerischen Sportmittelschule Engelberg AG |  | 1997-08-01 | 2008-08-01 |
 | [414.641](414.641%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schweizerische Sportmittelschule Engelberg |  | 1997-06-06 | 1997-06-06 |
