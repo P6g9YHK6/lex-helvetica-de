@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [170.1](170.1%20Haftungsgesetz.md) | Haftungsgesetz |  | 2001-07-01 | 2001-07-01 |
+| [170.1](170.1%20Haftungsgesetz.md) | Haftungsgesetz |  | 2001-07-01 | 2008-08-01 |
 | [170.4](170.4%20Gesetz%20%C3%BCber%20die%20Information%20und%20den%20Datenschutz%20%28IDG%29.md) | Gesetz über die Information und den Datenschutz | IDG | 2007-06-01 | 2007-06-01 |
 | [170.5](170.5%20Publikationsgesetz%20%28PublG%29.md) | Publikationsgesetz | PublG | 1999-01-01 | 1999-01-01 |
 | [170.51](170.51%20Publikationsverordnung%20%28PublV%29.md) | Publikationsverordnung | PublV | 2006-01-01 | 2006-01-01 |
