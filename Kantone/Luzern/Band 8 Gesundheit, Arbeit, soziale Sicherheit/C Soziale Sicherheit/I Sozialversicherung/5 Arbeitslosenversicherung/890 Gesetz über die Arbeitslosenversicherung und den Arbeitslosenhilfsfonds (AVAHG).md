@@ -4,24 +4,25 @@ nr: "890"
 title: "Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 short: "AVAHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/890"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2000-01-18"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
+## Nr. 890 Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds 
 
-## vom 18. Januar 2000*
+## vom 18. Januar 2000 * (1. August 2008)
 
-## Der Grosse Rat des Kantons Luzern,
+Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf Artikel 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982 1 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999[^vom_18_januar_2000_1_august_2008-1],[^vom_18_januar_2000_1_august_2008-2]
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999 2 ,
+beschliesst:
 
-## beschliesst:
+[^vom_18_januar_2000_1_august_2008-1]: GR 1999 1574
+[^vom_18_januar_2000_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Vollzug der Arbeitslosenversicherung
 
@@ -29,75 +30,81 @@ source_format: "pdf"
 
 ### § 1 <a id="art-1"></a>
 
-Regierungsrat
+Regierungsrat Der Regierungsrat legt die Arbeitsvermittlungsregionen in einer Verordnung gemäss den Richtlinien des Bundes fest. In jeder Arbeitsvermittlungsregion besteht ein regionales Arbeitsvermittlungszentrum.
 
-## Der Regierungsrat legt die Arbeitsvermittlungsregionen in einer Verordnung gemäss den Richtlinien des Bundes fest. In jeder Arbeitsvermittlungsregion besteht ein regionales Arbeitsvermittlungszentrum.
+### § 2[^art_2-1] <a id="art-2"></a>
 
-## § 2 3 <a id="art-2"></a>
+Kantonale Behörde 2
 
-Kantonale Behörde
+<sup>2</sup> Der Regierungsrat kann der zuständigen Dienststelle weitere Aufgaben zuweisen.
 
-## 1 Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle ist die Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung 4 (Bundesgesetz). Sie erfüllt die ihr durch das Bundesgesetz übertragenen Aufgaben.
+<sup>3</sup> Er kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
-## 2 Der Regierungsrat kann der zuständigen Dienststelle weitere Aufgaben zuweisen.
+[^art_2-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
 
-## 3 Er kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
+### Regionale Arbeitsvermittlungszentren
 
-## § 3 5 <a id="art-3"></a>
+#### § 3[^art_3-1] <a id="art-3"></a>
 
-Regionale Arbeitsvermittlungszentren
+<sup>1</sup> Die regionalen Arbeitsvermittlungszentren (RAV) sorgen für die Wiedereingliederung der Arbeitslosen und die Besetzung offener Stellen. Sie stehen zu diesem Zweck in engem Kontakt mit der Arbeitgeberschaft.
 
-## 1 Die regionalen Arbeitsvermittlungszentren (RAV) sorgen für die Wiedereingliederung der Arbeitslosen und die Besetzung offener Stellen. Sie stehen zu diesem Zweck in engem Kontakt mit der Arbeitgeberschaft.
+<sup>2</sup> Sie führen mit den Arbeitslosen im Sinn einer Standortbestimmung Beratungs- und Vermittlungsgespräche durch und leisten Bewerbungshilfe. Sie arbeiten dabei namentlich mit der zuständigen Arbeitslosenkasse, den für die Berufsbildung und die Weiterbildung zuständigen Stellen, der Invalidenversicherung, den Sozialämtern und anderen Sozialeinrichtungen sowie Vertrauensärzten zusammen.
 
-## 2 Sie führen mit den Arbeitslosen im Sinn einer Standortbestimmung Beratungs- und Vermittlungsgespräche durch und leisten Bewerbungshilfe. Sie arbeiten dabei namentlich mit der zuständigen Arbeitslosenkasse, den für die Berufsbildung und die Weiterbildung zuständigen Stellen, der Invalidenversicherung, den Sozialämtern und anderen Sozialeinrichtungen sowie Vertrauensärzten zusammen.
+<sup>3</sup> Als Informations- und Koordinationsstellen für die Beratung, Betreuung, Beschäftigung, Weiterbildung und Vermittlung weisen sie die Arbeitslosen nach der Standortbestimmung wenn nötig an die zuständigen Stellen und Einrichtungen oder an die privaten Stellenvermittlungen, mit denen Verträge über die Zusammenarbeit bestehen.
 
-## 3 Als Informations- und Koordinationsstellen für die Beratung, Betreuung, Beschäftigung, Weiterbildung und Vermittlung weisen sie die Arbeitslosen nach der Standortbestimmung wenn nötig an die zuständigen Stellen und Einrichtungen oder an die privaten Stellenvermittlungen, mit denen Verträge über die Zusammenarbeit bestehen.
+<sup>4</sup> Die regionalen Arbeitsvermittlungszentren sind der zuständigen Dienststelle angegliedert. Der Regierungsrat kann ihnen Aufgaben der zuständigen Dienststelle und der Gemeindearbeitsämter übertragen.
 
-## 4 Die regionalen Arbeitsvermittlungszentren sind der zuständigen Dienststelle angegliedert. Der Regierungsrat kann ihnen Aufgaben der zuständigen Dienststelle und der Gemeindearbeitsämter übertragen.
+[^art_3-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
 
-### § 4 <a id="art-4"></a>
+### Arbeitslosenkasse des Kantons Luzern
 
-Arbeitslosenkasse des Kantons Luzern
+#### § 4 <a id="art-4"></a>
 
-## 1 Die Arbeitslosenkasse des Kantons Luzern ist eine öffentliche Kasse im Sinn von Artikel 77 Absätze 1 und 2 des Bundesgesetzes.
+<sup>1</sup> Die Arbeitslosenkasse des Kantons Luzern ist eine öffentliche Kasse im Sinn von Artikel 77 Absätze 1 und 2 des Bundesgesetzes.
 
-## 2 Sie ist der zuständigen Dienststelle unterstellt. 6
+<sup>2</sup> Sie ist der zuständigen Dienststelle unterstellt.[^art_4-1]
 
-## 3 Der Regierungsrat erlässt das Kassenreglement gemäss Artikel 79 Absatz 1 des Bundesgesetzes.
+<sup>3</sup> Der Regierungsrat erlässt das Kassenreglement gemäss Artikel 79 Absatz 1 des Bundesgesetzes.
 
-### § 5 <a id="art-5"></a>
+[^art_4-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
 
-Arbeitsämter der Gemeinden
+### 3
 
-## 1 Zuständige Amtsstellen im Sinn von Artikel 20 Absätze 1, 2 und 4 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983 (AVIV) 7 sind die Arbeitsämter der Gemeinden.
+#### § 5 <a id="art-5"></a>
 
-## 2 Die Arbeitsämter der Gemeinden erbringen gegenüber den Versicherten administrative Hilfestellungen bei der Anmeldung zur Arbeitsvermittlung und bei der Datenerhebung für die Bezugsberechtigung. Sie leiten die erforderlichen Unterlagen nach den Anordnungen der zuständigen Dienststelle an die zuständige Arbeitslosenkasse oder das zuständige regionale Arbeitsvermittlungszentrum weiter. 8 
+nungen der zuständigen Dienststelle an die zuständige Arbeitslosenkasse oder das zuständige regionale Arbeitsvermittlungszentrum weiter.[^art_5-1]
 
-## 3 Die Arbeitsämter der Gemeinden informieren im Rahmen von Artikel 125 AVIV das zuständige regionale Arbeitsvermittlungszentrum und die zuständige Arbeitslosenkasse über alle Tatsachen, die für die Beurteilung der Anspruchsberechtigung erheblich sind.
+<sup>3</sup> Die Arbeitsämter der Gemeinden informieren im Rahmen von Artikel 125 AVIV das zuständige regionale Arbeitsvermittlungszentrum und die zuständige Arbeitslosenkasse über alle Tatsachen, die für die Beurteilung der Anspruchsberechtigung erheblich sind.
 
-## 4 Die Arbeitsämter der Gemeinden melden ihnen bekannte offene Stellen dem zuständigen regionalen Arbeitsvermittlungszentrum zur Aufnahme in das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik.
+<sup>4</sup> Die Arbeitsämter der Gemeinden melden ihnen bekannte offene Stellen dem zuständigen regionalen Arbeitsvermittlungszentrum zur Aufnahme in das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik.
 
-### § 6 <a id="art-6"></a>
+[^art_5-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
+
+#### § 6 <a id="art-6"></a>
 
 Tripartite Kommission
 
-## 1 Der Regierungsrat wählt die tripartite Kommission und ihren Präsidenten oder ihre Präsidentin.
+<sup>1</sup> Der Regierungsrat wählt die tripartite Kommission und ihren Präsidenten oder ihre Präsidentin.
 
-## 2 Die tripartite Kommission setzt sich zu gleichen Teilen aus Vertreterinnen und Vertretern der Arbeitgeber- und der Arbeitnehmerschaft sowie der kantonalen und der kommunalen Arbeitsmarktbehörden zusammen.
+<sup>2</sup> Die tripartite Kommission setzt sich zu gleichen Teilen aus Vertreterinnen und Vertretern der Arbeitgeber- und der Arbeitnehmerschaft sowie der kantonalen und der kommunalen Arbeitsmarktbehörden zusammen.
 
-## 3 Die kantonale Arbeitslosenkasse ist mit beratender Stimme durch ein Mitglied vertreten.
+<sup>3</sup> Die kantonale Arbeitslosenkasse ist mit beratender Stimme durch ein Mitglied vertreten.
 
-## 4 Die tripartite Kommission hat die ihr durch das Bundesrecht übertragenen Aufgaben und Befugnisse. Der Regierungsrat erlässt für die Kommission ein Geschäftsreglement. Er kann ihr darin weitere Aufgaben und Befugnisse übertragen.
+<sup>4</sup> Die tripartite Kommission hat die ihr durch das Bundesrecht übertragenen Aufgaben und Befugnisse. Der Regierungsrat erlässt für die Kommission ein Geschäftsreglement. Er kann ihr darin weitere Aufgaben und Befugnisse übertragen.
 
 ## 2. Entschädigungsanspruch für Feiertage
 
-## § 7 <a id="art-7"></a>
+### § 7 <a id="art-7"></a>
 
-## Zusätzlich zu den in Artikel 19 des Bundesgesetzes genannten Feiertagen besteht ein Entschädigungsanspruch an folgenden Feiertagen: Karfreitag, Fronleichnam, Mariä Himmelfahrt, Allerheiligen und Stefanstag.
+Zusätzlich zu den in Artikel 19 des Bundesgesetzes genannten Feiertagen besteht ein Entschädigungsanspruch an folgenden Feiertagen: Karfreitag, Fronleichnam, Mariä Himmelfahrt, Allerheiligen und Stefanstag.
 
-## Zwischentitel 9
+…[^art_7-1]
 
-## § 8 9 <a id="art-8"></a>
+[^art_7-1]: Der Zwischentitel «3. Finanzierung arbeitsmarktlicher Massnahmen» sowie § 8 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
+
+### § 8 <a id="art-8"></a>
+
+4
 
 ## II. Arbeitslosenhilfsfonds
 
@@ -105,147 +112,74 @@ Tripartite Kommission
 
 Zweck
 
-## 1 Der Kanton führt einen Arbeitslosenhilfsfonds.
+<sup>1</sup> Der Kanton führt einen Arbeitslosenhilfsfonds.
 
-## 2 Der Fonds dient der Finanzierung von Massnahmen des Kantons und der Gemeinden, die geeignet sind,
+<sup>2</sup> Der Fonds dient der Finanzierung von Massnahmen des Kantons und der Gemeinden, die geeignet sind, a. die Arbeitslosigkeit zu verhüten oder zu bekämpfen, b. die Arbeitsvermittlung wirksamer zu gestalten oder c. die Integration ausgesteuerter Arbeitnehmerinnen und Arbeitnehmer zu fördern.
 
-## a. die Arbeitslosigkeit zu verhüten oder zu bekämpfen,
+<sup>3</sup> Auf Beiträge besteht kein Anspruch.
 
-## b. die Arbeitsvermittlung wirksamer zu gestalten oder
+### § 10[^art_10-1] <a id="art-10"></a>
 
-## c. die Integration ausgesteuerter Arbeitnehmerinnen und Arbeitnehmer zu fördern.
+Ausrichtung von Beiträgen Über die Ausrichtung von Beiträgen aus dem Arbeitslosenhilfsfonds entscheidet der Regierungsrat.
 
-## 3 Auf Beiträge besteht kein Anspruch.
-
-## § 10 10 <a id="art-10"></a>
-
-Ausrichtung von Beiträgen
-
-## Über die Ausrichtung von Beiträgen aus dem Arbeitslosenhilfsfonds entscheidet der Regierungsrat.
+[^art_10-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
 
 ### § 11 <a id="art-11"></a>
 
-Äufnung des Fonds
+Äufnung des Fonds Der Arbeitslosenhilfsfonds wird geäufnet durch a. Beiträge der Arbeitgeberschaft, b. Verzinsung des Fonds, c. besondere Zuwendungen.
 
-## Der Arbeitslosenhilfsfonds wird geäufnet durch
+### 5
 
-## a. Beiträge der Arbeitgeberschaft,
+#### § 12 <a id="art-12"></a>
 
-## b. Verzinsung des Fonds,
-
-## c. besondere Zuwendungen.
-
-### § 12 <a id="art-12"></a>
-
-Beitragspflicht und Höhe der Beiträge
-
-## 1 Beitragspflichtig sind Arbeitgeberinnen und Arbeitgeber, die einen im Kanton Luzern steuerpflichtigen Geschäftsbetrieb führen, sowie die öffentlich-rechtlichen Körperschaften. Vorbehalten bleibt § 13.
-
-## 2 Der Regierungsrat beschliesst je nach Arbeitsmarktlage über die Erhebung und die Höhe der Beiträge. Der Beitrag beträgt pro Arbeitnehmerin oder Arbeitnehmer und Monat mindestens 50 Rappen und höchstens 1 Franken. Die Erhebung der Arbeitgeberbeiträge wird sistiert, wenn der Fonds die Höhe von 5 Millionen Franken erreicht.
-
-## 3 Der Grosse Rat kann die Grenze für die Sistierung der Beitragserhebung durch Dekret anders festlegen.
-
-## 4 Reichen die Mittel des Fonds für die Finanzierung der Massnahmen nach § 9 Absatz 2 nicht aus, kann der Grosse Rat die Arbeitgeberbeiträge durch Dekret erhöhen.
-
-### § 13 <a id="art-13"></a>
+#### § 13 <a id="art-13"></a>
 
 Ausnahmen von der Beitragspflicht
 
-## 1 Keine Arbeitgeberbeiträge sind zu leisten für
+<sup>1</sup> Keine Arbeitgeberbeiträge sind zu leisten für a. die Angehörigen der bei der Eidgenossenschaft beglaubigten diplomatischen und konsularischen Vertretungen sowie die Angehörigen der in der Schweiz niedergelassenen internationalen Organisationen und der bei ihnen bestehenden Vertretungen, soweit das Bundesrecht eine Steuerbefreiung vorsieht, b. die dem Bundesrecht über die berufliche Ausbildung unterstehenden Lehrlinge und Lehrtöchter, c. das im Privathaushalt angestellte Personal, d. Teilzeitbeschäftigte, Heimarbeiterinnen und Heimarbeiter, Praktikantinnen und Praktikanten sowie Gelegenheitsarbeiterinnen und Gelegenheitsarbeiter, die ein durchschnittliches Bruttoeinkommen von 1000 Franken pro Monat nicht erreichen, e. Arbeitnehmerinnen und Arbeitnehmer, die im Rahmen einer arbeitsmarktlichen Massnahme gemäss Bundesgesetz beschäftigt sind.
 
-## a. die Angehörigen der bei der Eidgenossenschaft beglaubigten diplomatischen und konsularischen Vertretungen sowie die Angehörigen der in der Schweiz niedergelassenen internationalen Organisationen und der bei ihnen bestehenden Vertretungen, soweit das Bundesrecht eine Steuerbefreiung vorsieht,
+<sup>2</sup> Arbeitgeberinnen und Arbeitgeber, die weniger als fünf Arbeitnehmerinnen oder Arbeitnehmer beschäftigen, sind von der Beitragspflicht befreit.
 
-## b. die dem Bundesrecht über die berufliche Ausbildung unterstehenden Lehrlinge und Lehrtöchter,
-
-## c. das im Privathaushalt angestellte Personal,
-
-## d. Teilzeitbeschäftigte, Heimarbeiterinnen und Heimarbeiter, Praktikantinnen und Praktikanten sowie Gelegenheitsarbeiterinnen und Gelegenheitsarbeiter, die ein durchschnittliches Bruttoeinkommen von 1000 Franken pro Monat nicht erreichen,
-
-## e. Arbeitnehmerinnen und Arbeitnehmer, die im Rahmen einer arbeitsmarktlichen Massnahme gemäss Bundesgesetz beschäftigt sind.
-
-## 2 Arbeitgeberinnen und Arbeitgeber, die weniger als fünf Arbeitnehmerinnen oder Arbeitnehmer beschäftigen, sind von der Beitragspflicht befreit.
-
-### § 14 <a id="art-14"></a>
+#### § 14 <a id="art-14"></a>
 
 Erhebung und Überweisung der Arbeitgeberbeiträge
 
-## 1 Die Arbeitgeberbeiträge werden durch die zuständige Dienststelle erhoben. 11
+<sup>1</sup> Die Arbeitgeberbeiträge werden durch die zuständige Dienststelle erhoben.[^art_14-1]
 
-## 2 Die Beiträge sind jeweils bis zu einem vom Regierungsrat festgelegten Termin zu überweisen.
+<sup>2</sup> Die Beiträge sind jeweils bis zu einem vom Regierungsrat festgelegten Termin zu überweisen.
 
-## 3 Die Verwaltungskosten für die Erhebung der Beiträge werden dem Fonds belastet.
+<sup>3</sup> Die Verwaltungskosten für die Erhebung der Beiträge werden dem Fonds belastet.
+
+[^art_14-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
 
 ## III. Verwaltungsrechtspflege
 
 ### § 15 <a id="art-15"></a>
 
-Örtliche Zuständigkeit der regionalen Arbeitsvermittlungszentren
-
-## Die Zuständigkeit der regionalen Arbeitsvermittlungszentren richtet sich nach dem Wohnort der oder des Stellensuchenden. Vorbehalten bleibt Artikel 18 Absatz 4 AVIV.
+Örtliche Zuständigkeit der regionalen Arbeitsvermittlungszentren Die Zuständigkeit der regionalen Arbeitsvermittlungszentren richtet sich nach dem Wohnort der oder des Stellensuchenden. Vorbehalten bleibt Artikel 18 Absatz 4 AVIV.
 
 ### § 16 <a id="art-16"></a>
 
-Rechtsschutz
-
-## 1 Gegen alle in Anwendung dieses Gesetzes erlassenen Verfügungen kann innert 30 Tagen Einsprache erhoben werden.
-
-## 2 Die Einspracheentscheide sind innert 30 Tagen beim Verwaltungsgericht mit Verwaltungsgerichtsbeschwerde anfechtbar.
+6
 
 ### § 17 <a id="art-17"></a>
 
-Aufhebung eines Erlasses
-
-## Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988 12 wird aufgehoben.
+Aufhebung eines Erlasses Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988<sup>15</sup>  wird aufgehoben.
 
 ### § 18 <a id="art-18"></a>
 
 Inkrafttreten
 
-## 1 Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes 13 am 1. April 2000 in Kraft.
+<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes<sup>16</sup>  am 1. April 2000 in Kraft.
 
-## 2 Es unterliegt dem fakultativen Referendum. 14
+<sup>2</sup> Es unterliegt dem fakultativen Referendum. <sup>17</sup>
 
-## Luzern, 18. Januar 2000
+Luzern, 18. Januar 2000
 
-## Im Namen des Grossen Rates
+Im Namen des Grossen Rates Der Präsident: Ruedy Scheidegger Der Staatsschreiber: Viktor Baumeler
 
-## Der Präsident: Ruedy Scheidegger
+<sup>15</sup> <sup>G 1988 69 (SRL Nr. 890)</sup>
 
-## Der Staatsschreiber: Viktor Baumeler
+<sup>16</sup> <sup>Vom Bund genehmigt am 9. März 2000.</sup>
 
-\* K 2000 153 und G 2000 144
-
-1 SR 837.0
-
-2 GR 1999 1574
-
-3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
-
-4 SR 837.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
-
-6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
-
-7 SR 837.02. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
-
-9 Der Zwischentitel «3. Finanzierung arbeitsmarktlicher Massnahmen» sowie § 8 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
-
-10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
-
-11 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
-
-12 G 1988 69 (SRL Nr. 890)
-
-13 Vom Bund genehmigt am 9. März 2000.
-
-14 Die Referendumsfrist lief am 22. März 2000 unbenützt ab (K 2000 787). Tabelle der Änderungen des Gesetzes über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000 (G 2000 144)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 19. 1. 04 | K 2004 215 | G 2004 143 | §§ 2–5, 10, 14 | geändert |
-| 2. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | Titel vor § 8, § 8 | aufgehoben |
+<sup>17</sup> <sup>Die Referendumsfrist lief am 22. März 2000 unbenützt ab (K 2000 787).</sup>
