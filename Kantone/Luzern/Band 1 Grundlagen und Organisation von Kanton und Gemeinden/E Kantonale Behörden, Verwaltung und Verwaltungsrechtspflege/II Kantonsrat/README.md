@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [30](30%20Gesetz%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%20des%20Grossen%20Rates%20%28Grossratsgesetz%29.md) | Gesetz über die Organisation und Geschäftsführung des Grossen Rates | Grossratsgesetz | 2006-01-01 | 2008-01-01 |
-| [31](31%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20den%20Grossen%20Rat%20%28GOKR%29.md) | Geschäftsordnung für den Grossen Rat | GOKR | 2006-01-01 | 2006-01-01 |
+| [31](31%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20den%20Kantonsrat%20%28GOKR%29.md) | Geschäftsordnung für den Kantonsrat | GOKR | 2006-01-01 | 2008-08-01 ([LU 2008-52](https://srl.lu.ch/api/de/change_documents/file_dictionaries/696/pdf_file)) |
