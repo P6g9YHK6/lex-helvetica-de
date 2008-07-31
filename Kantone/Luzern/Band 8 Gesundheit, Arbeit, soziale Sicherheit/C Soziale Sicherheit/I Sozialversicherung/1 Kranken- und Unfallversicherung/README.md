@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [865](865%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28EGKVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | EGKVG | 1998-08-01 | 2007-01-01 |
+| [865](865%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28EGKVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | EGKVG | 1998-08-01 | 2008-08-01 |
 | [866](866%20Gesetz%20%C3%BCber%20die%20Verbilligung%20von%20Pr%C3%A4mien%20der%20Krankenversicherung%20%28Pr%C3%A4mienverbilligungsgesetz%29.md) | Gesetz über die Verbilligung von Prämien der Krankenversicherung | Prämienverbilligungsgesetz | 2003-01-01 | 2008-08-01 ([LU 2008-69](https://srl.lu.ch/api/de/change_documents/file_dictionaries/713/pdf_file)) |
 | [869](869%20Verordnung%20%C3%BCber%20das%20Schiedsverfahren%20nach%20den%20Bestimmungen%20des%20eidgen%C3%B6ssischen%E2%80%A6.md) | Verordnung über das Schiedsverfahren nach den Bestimmungen des eidgenössischen Sozialversicherungsrechts |  | 2004-01-01 | 2004-01-01 ([LU 2003-102](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1348/pdf_file)) |
 | [872](872%20Kantonaler%20Rahmentarif%20der%20%C3%A4rztlichen%20Leistungen%20in%20der%20Krankenpflegeversicherung.md) | Kantonaler Rahmentarif der ärztlichen Leistungen in der Krankenpflegeversicherung |  | 1990-12-01 | 1990-12-01 |
