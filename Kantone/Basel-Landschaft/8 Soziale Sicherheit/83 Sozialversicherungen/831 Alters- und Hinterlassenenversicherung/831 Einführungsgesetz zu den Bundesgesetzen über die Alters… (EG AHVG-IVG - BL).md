@@ -4,14 +4,22 @@ nr: "831"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 short: "EG AHVG/IVG - BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/831"
-version_date: "2006-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1994-09-22"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-1
+| Erlasstitel | Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) |
+|---|---|
+| SGS-Nr. | 831 |
+| GS-Nr. | 31.882 |
+| Erlass-Datum | 22. September 1994 |
+| In Kraft seit | 1. Januar 1995 |
+| Inkrafttreten der letzten Änderung | 1. August 2008 |
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft 1
 
 # Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL)
 
@@ -46,13 +54,11 @@ b. der IV-Stelle Basel-Landschaft.
 
 <sup>1</sup> Die Sozialversicherungsanstalt koordiniert die Arbeiten der selbständigen Versicherungsorgane gemäss § 1 Absatz 2 und stellt diesen die dafür notwendigen Dienste gemäss § 1 Absatz 3 zur Verfügung.
 
-<sup>2</sup> Die Ausgleichskasse Basel-Landschaft und die IV- Stelle Basel-Landschaft erfüllen ihre Aufgaben selbständig im Rahmen der Bundesgesetze zur AHV beziehungsweise IV. Sie sind partei- und prozessfähig. Sie verkehren bei der Erfüllung ihrer Aufgaben direkt mit den Bundesbehörden. 2
+<sup>2</sup> Die Ausgleichskasse Basel-Landschaft und die IV- Stelle Basel-Landschaft erfüllen ihre Aufgaben selbständig im Rahmen der Bundesgesetze zur AHV beziehungsweise IV. Sie sind partei- und prozessfähig. Sie verkehren bei der Erfüllung ihrer Aufgaben direkt mit den Bundesbehörden. Die Ausgleichskasse erfüllt folgende ihr übertragene Aufgaben:
 
-Die Ausgleichskasse erfüllt folgende ihr übertragene Aufgaben:
+a. die Durchführung des Bundesgesetzes vom 19. März 1965 über die Ergän-
 
-a. die Durchführung des Bundesgesetzes vom 19. März 1965 über die Ergänzungsleistungen ELG ,
-
-<sup>1</sup>
+<sup>1</sup> zungsleistungen ELG ,
 
 b. die Durchführung des Bundesgesetzes vom 25. September 1952 über die
 
@@ -89,9 +95,7 @@ d. die Gemeindezweigstellen.
 
 ### § 4 Arbeitsverhältnis der Mitarbeiter und Mitarbeiterinnen <a id="art-4"></a>
 
-<sup>1</sup> Die Geschäftsleitung und das Personal sind Angestellte der Sozialversicherungsanstalt des Kantons Basel-Landschaft.
-
-<sup>2</sup> Die Arbeitsverhältnisse sind privatrechtlicher Natur. Die Vorschriften des basellandschaftlichen Beamtenrechts über die Arbeitszeit, die Ferien, die Sozialleistungen und die Leistungen bei Militärdienst, Krankheit, Unfall und Schwangerschaft sind sinngemäss anwendbar. Das weitere regelt die Verordnung.
+<sup>1</sup> Die Geschäftsleitung und das Personal sind Angestellte der Sozialversicherungsanstalt des Kantons Basel-Landschaft. Die Arbeitsverhältnisse sind privatrechtlicher Natur. Die Vorschriften des basellandschaftlichen Beamtenrechts über die Arbeitszeit, die Ferien, die Sozialleistungen und die Leistungen bei Militärdienst, Krankheit, Unfall und Schwangerschaft sind sinngemäss anwendbar. Das weitere regelt die Verordnung.
 
 ## II. Aufsicht
 
@@ -176,25 +180,23 @@ Die IV-Stelle kann im Einvernehmen mit den Bundesbehörden einzelne Aufgaben, na
 [^art_15-1]: GS 31.847, SGS 271
 [^art_15-2]: Fassung vom 22. Februar 2001 (GS 34.212), in Kraft seit 1. April 2002.
 
-### 4
+### § 16[^art_16-1] Rechtsschutz und Strafverfahren <a id="art-16"></a>
 
-#### § 16 Rechtsschutz und Strafverfahren <a id="art-16"></a>
+<sup>1</sup> Gegen Verfügungen der Ausgleichskasse Basel-Landschaft kann innerhalb von 30 Tagen bei dieser schriftlich oder bei persönlicher Vorsprache mündlich und begründet Einsprache erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
 
-<sup>1</sup> Gegen Verfügungen der Ausgleichskasse Basel-Landschaft und der IV-Stelle Basel-Landschaft kann innert 30 Tagen seit Eröffnung Beschwerde beim Kantonsgericht (Abteilung Sozialversicherungsrecht) erhoben werden.[^art_16-1]
+<sup>2</sup> Gegen Einspracheentscheide der Ausgleichskasse Basel-Landschaft und Verfügungen der Ausgleichskasse Basel-Landschaft, gegen welche eine Einsprache ausgeschlossen ist, kann innert 30 Tagen beim Kantonsgericht, Abteilung Sozialversicherungsrecht, schriftlich und begründet Beschwerde erhoben werden.
 
-<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz vom 16. Dezember 1993 über die Verfassungs- und Verwaltungsprozessordnung.
+<sup>3</sup> Gegen Verfügungen der IV-Stelle Basel-Landschaft kann innert 30 Tagen beim Kantonsgericht, Abteilung Sozialversicherungsrecht, schriftlich und begründet Beschwerde erhoben werden.
 
-<sup>3</sup> Die Verfolgung und Beurteilung von strafbaren Handlungen wie Vergehen, Übertretungen und Widerhandlungen in Geschäftsbetrieben ist Sache der ordentlichen Strafuntersuchungs- und Gerichtsbehörden.
+<sup>4</sup> Die Verfolgung und Beurteilung von strafbaren Handlungen wie Vergehen, Übertretungen und Widerhandlungen in Geschäftsbetrieben ist Sache der ordentlichen Strafuntersuchungs- und Gerichtsbehörden. 6
 
-[^art_16-1]: Fassung vom 22. Februar 2001 (GS 34.212), in Kraft seit 1. April 2002.
+[^art_16-1]: Fassung vom 24. Januar 2008 (GS 36.683), in Kraft seit 1. August 2008.
 
 ## V. Übergangsbestimmungen
 
 ### § 17 Arbeitsverhältnis und Besitzstand <a id="art-17"></a>
 
-<sup>1</sup> Das Arbeitsverhältnis der bisherigen Mitarbeiter und Mitarbeiterinnen der Ausgleichskasse Basel-Landschaft wird mit dem Inkrafttreten dieses Gesetzes in ein Arbeitsverhältnis mit der Sozialversicherungsanstalt des Kantons Basel- 6
-
-Landschaft nach den Bestimmungen dieses Gesetzes umgewandelt.
+<sup>1</sup> Das Arbeitsverhältnis der bisherigen Mitarbeiter und Mitarbeiterinnen der Ausgleichskasse Basel-Landschaft wird mit dem Inkrafttreten dieses Gesetzes in ein Arbeitsverhältnis mit der Sozialversicherungsanstalt des Kantons Basel- Landschaft nach den Bestimmungen dieses Gesetzes umgewandelt.
 
 <sup>2</sup> Mit Mitarbeitern und Mitarbeiterinnen der bisherigen Regionalstelle für berufliche Eingliederung, die ab Inkrafttreten dieses Gesetzes bei der IV-Stelle Basel- Landschaft weiterarbeiten, wird ein Arbeitsverhältnis nach den Bestimmungen dieses Gesetzes abgeschlossen.
 
