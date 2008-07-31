@@ -4,28 +4,49 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2008-05-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-Verwaltungsverfahrensgesetz Basel-Landschaft (VwVG BL)
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
-175
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 
-29.677
+# Erlasstitel Verwaltungsverfahrensgesetz (VwVG BL)
 
-- 13. Juni 1988
-- 1. Januar 1989
-- 1. Mai 2008
+SGS-Nr. 175
 
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft 1
+GS-Nr. 29.677
 
-# Verwaltungsverfahrensgesetz Basel-Landschaft (VwVG BL)[^preamble-1]
+Erlassdatum 13. Juni 1988 (LRV 1986-119)
 
-Vom 13. Juni 1988[^preamble-2]
+In Kraft seit 1. Januar 1989
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 24.01.2008 | 36.682 | 01.08.2008 | LRV 2007-129 |
+| 16.11.2006 | 36.203 | 01.08.2007 | LRV 2005-052 |
+| 02.11.2006 | 36.5 | 01.01.2007 | LRV 2006-163 |
+| 10.06.2004 | 35.295 | 01.01.2005 | LRV 2004-001 |
+| 19.06.2003 | 34.1224 | 01.01.2004 | LRV 2003-084 |
+| 06.06.2002 | 34.666 | 01.08.2003 | LRV 2001-105 |
+| 07.02.2002 | 34.511 | 01.01.2003 | LRV 1999-182 |
+| 22.02.2001 | 34.186 | 01.04.2002 | LRV 2000-090 |
+| 08.01.1998 | 33.331 | 01.01.1999 | LRV 1993-308 |
+| 27.11.1997 | 33.96 | 01.07.1998 | LRV 1997-089 |
+| 12.06.1995 | 32.266 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
+| 16.12.1993 | 31.868 | 01.01.1995 | Landratsprotokoll nicht elektronisch |
+
+1
+
+## Verwaltungsverfahrensgesetz Basel-Landschaft (VwVG BL)[^verwaltungsverfahrensgesetz_basel_landsc-1]
+
+Vom 13. Juni 1988[^verwaltungsverfahrensgesetz_basel_landsc-2]
 
 GS 29.677
 
@@ -33,16 +54,12 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 81 Absatz 1 Buchsta-
 
 <sup>3</sup> be c der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
-[^preamble-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
-[^preamble-2]: In der Volksabstimmung vom 25. September 1988 angenommen.
+[^verwaltungsverfahrensgesetz_basel_landsc-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
+[^verwaltungsverfahrensgesetz_basel_landsc-2]: In der Volksabstimmung vom 25. September 1988 angenommen.
 
 ## A. Geltungsbereich
 
-### Erlasstitel
-
-### SGS-Nr. GS-Nr. Erlass-Datum In Kraft seit Inkrafttreten der letzten Änderung
-
-#### § 1[^art_1-1] Grundsatz <a id="art-1"></a>
+### § 1[^art_1-1] Grundsatz <a id="art-1"></a>
 
 <sup>1</sup> Dieses Gesetz ordnet das Verfahren für den Erlass, die Änderung oder die Aufhebung von Verfügungen durch Verwaltungsbehörden (im Folgenden: Behörden).
 
@@ -52,7 +69,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 81 Absatz 1 Buchsta-
 
 [^art_1-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-#### § 2 Begriffe <a id="art-2"></a>
+### § 2 Begriffe <a id="art-2"></a>
 
 <sup>1</sup> Als Verfügung gelten Anordnungen der Behörden im Einzelfall, die sich auf öffentliches Recht stützen und zum Gegenstand haben:
 
@@ -62,9 +79,7 @@ b. Feststellung des Bestehens, Nichtbestehens oder Umfanges von Rechten oder Pfl
 
 c. Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder Feststellung von Rechten oder Pflichten oder Nichteintreten auf solche Begehren.
 
-<sup>2</sup> Als Verfügungen gelten auch Vollzugsverfügungen (§ 45), Zwischenverfügungen (§ 28), Einspracheentscheide (§ 41), Beschwerdeentscheide (§ 37), Entscheide im Rahmen einer Wiedererwägung oder Revision (§ 39) und die Erläuterung (§ 44).
-
-<sup>3</sup> Als Behörden im Sinne dieses Gesetzes gelten:
+<sup>2</sup> Als Verfügungen gelten auch Vollzugsverfügungen (§ 45), Zwischenverfügungen (§ 28), Einspracheentscheide (§ 41), Beschwerdeentscheide (§ 37), Entscheide im Rahmen einer Wiedererwägung oder Revision (§ 39) und die Erläuterung (§ 44). Als Behörden im Sinne dieses Gesetzes gelten:
 
 a. der Regierungsrat, die Direktionen, die Landeskanzlei und die Dienststellen sowie die ihnen unterstellten Ämter der kantonalen Verwaltung;
 
@@ -106,17 +121,13 @@ a. Personen, deren Rechte oder Pflichten die Verfügung berühren soll;
 
 b. andere Personen, Organisationen oder Behörden, wenn sie von einem ihnen zustehenden Rechtsmittel Gebrauch gemacht haben oder wenn sie von der verfügenden Behörde auf Begehren oder von Amtes wegen zum Verfahren beigeladen worden sind.
 
-<sup>2</sup> Personen, Organisationen oder Behörden, von denen die verfügende Behörde weiss, dass ihnen ein Rechtsmittel gegen die Verfügung zusteht, werden beigeladen.[^art_4-1] 3
+<sup>2</sup> Personen, Organisationen oder Behörden, von denen die verfügende Behörde weiss, dass ihnen ein Rechtsmittel gegen die Verfügung zusteht, werden beigeladen.[^art_4-1]
 
 [^art_4-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
 ### § 5 Fristen <a id="art-5"></a>
 
-<sup>1</sup> Für die Berechnung der Fristen gilt das Gesetz vom 22. Februar 2001 über die
-
-<sup>1</sup>
-
-Organisation der Gerichte und der Strafverfolgungsbehörden.[^art_5-1]
+<sup>1</sup> [^art_5-1] Für die Berechnung der Fristen gilt das Gesetz vom 22. Februar 2001 über die Organisation der Gerichte und der Strafverfolgungsbehörden.[^art_5-2]
 
 <sup>2</sup> Gesetzliche Fristen können nicht erstreckt werden; im Versäumnisfall tritt die Behörde auf die Eingabe nicht ein.
 
@@ -126,7 +137,8 @@ Organisation der Gerichte und der Strafverfolgungsbehörden.[^art_5-1]
 
 <sup>5</sup> Ist eine Partei unverschuldet verhindert gewesen, fristgemäss zu handeln, kann sie innert 10 Tagen seit Wegfall des Hindernisses die Wiederherstellung der Frist verlangen.
 
-[^art_5-1]: Fassung vom 22. Februar 2001 (GS 34.186), in Kraft seit 1. April 2002.
+[^art_5-1]: SGS 170
+[^art_5-2]: Fassung vom 22. Februar 2001 (GS 34.186), in Kraft seit 1. April 2002.
 
 ## II. Pflichten der Behörden vor Erlass einer Verfügung
 
@@ -165,6 +177,14 @@ a. in der Sache ein persönliches Interesse hat;
 
 [^art_8-1]: Fassung vom 2. November 2006 (GS 36.5), in Kraft seit 1. Januar 2007.
 
+#### § 8a[^art_8a-1] Trennung und Vereinigung von Verfahren <a id="art-8a"></a>
+
+<sup>1</sup> Betreffen getrennt eingereichte Eingaben den gleichen Gegenstand, so kann die verfahrensleitende Instanz die Verfahren vereinigen.
+
+<sup>2</sup> Die verfahrensleitende Instanz kann gemeinsam eingereichte Beschwerden und Klagen trennen, wenn sich aus der gemeinsamen Durchführung des Verfahrens Schwierigkeiten ergeben.
+
+[^art_8a-1]: Ergänzung vom 24. Januar 2008 (GS 36.682), in Kraft seit 1. August 2008.
+
 ### 2. Feststellung des Sachverhalts und der Rechtslage
 
 #### § 9 Feststellung des Sachverhalts <a id="art-9"></a>
@@ -191,16 +211,18 @@ e. Gutachten.
 
 <sup>1</sup> Die Behörden sind im Rahmen der Datenschutzvorschriften zur gegenseitigen Rechtshilfe (Herausgabe von Akten, Auskunfterteilung) verpflichtet.
 
-<sup>2</sup> In Verfahren betreffend Diskriminierungsstreitigkeiten dürfen der verfahrensleitenden Behörde Personendaten von nicht am Verfahren beteiligten Arbeitnehmerinnen und Arbeitnehmern bekanntgegeben werden, soweit dies zum Beweis der Diskriminierung oder Nichtdiskriminierung erforderlich ist.[^art_10-2]
+<sup>2</sup> In Verfahren betreffend Diskriminierungsstreitigkeiten dürfen der verfahrens- 5
+
+leitenden Behörde Personendaten von nicht am Verfahren beteiligten Arbeitnehmerinnen und Arbeitnehmern bekanntgegeben werden, soweit dies zum Beweis der Diskriminierung oder Nichtdiskriminierung erforderlich ist.[^art_10-2]
 
 [^art_10-1]: Fassung vom 27. November 1997 (GS 33.96), in Kraft seit 1. Juli 1998.
 [^art_10-2]: Fassung vom 27. November 1997 (GS 33.96), in Kraft seit 1. Juli 1998.
 
 #### § 11 Rechtsanwendung <a id="art-11"></a>
 
-<sup>1</sup> Bevor die Behörde verfügt, würdigt sie alle erheblichen Vorbringen der Parteien. 5
+<sup>1</sup> Bevor die Behörde verfügt, würdigt sie alle erheblichen Vorbringen der Parteien.
 
-Sie wendet das Recht von Amtes wegen an. Sie prüft insbesondere, ob die Verfahrensvoraussetzungen erfüllt sind.
+<sup>2</sup> Sie wendet das Recht von Amtes wegen an. Sie prüft insbesondere, ob die Verfahrensvoraussetzungen erfüllt sind.
 
 ## III. Rechte und Pflichten der Parteien
 
@@ -226,9 +248,9 @@ Die Parteien haben Anspruch auf rechtliches Gehör.
 
 ### § 15 Form und Begründung von Eingaben <a id="art-15"></a>
 
-<sup>1</sup> Eingaben der Parteien mit rechtlichen Begehren sind schriftlich einzureichen und müssen ein klar umschriebenes Begehren, die Angabe der Tatsachen und Beweismittel, eine Begründung sowie die Unterschrift der Parteien oder ihres Vertreters enthalten.
+<sup>1</sup> Eingaben der Parteien mit rechtlichen Begehren sind schriftlich einzureichen und müssen ein klar umschriebenes Begehren, die Angabe der Tatsachen und Beweismittel, eine Begründung sowie die Unterschrift der Parteien oder ihres Vertreters enthalten. 6
 
-<sup>2</sup> Die Behörde weist unklare oder unvollständige Eingaben zur Verbesserung zurück. Sie setzt eine kurze Nachfrist und verbindet diese mit der Androhung, nach unbenütztem Fristablauf aufgrund der Akten zu entscheiden oder, falls Begehren, Begründung, Unterschrift oder Vollmacht fehlen, auf die Eingabe nicht einzutreten.[^art_15-1] 6
+Die Behörde weist unklare oder unvollständige Eingaben zur Verbesserung zurück. Sie setzt eine kurze Nachfrist und verbindet diese mit der Androhung, nach unbenütztem Fristablauf aufgrund der Akten zu entscheiden oder, falls Begehren, Begründung, Unterschrift oder Vollmacht fehlen, auf die Eingabe nicht einzutreten.[^art_15-1]
 
 [^art_15-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
@@ -260,7 +282,7 @@ Im Falle eines Parteiwechsels hat der Rechtsnachfolger keinen Anspruch auf Wahrn
 
 <sup>2</sup> Verfügungen werden durch Publikation im kantonalen Amtsblatt eröffnet, wenn eine Partei nicht erreichbar ist oder wenn es sich um eine Verfügung handelt, die sich an eine grosse Zahl von Parteien richtet.
 
-<sup>3</sup> Bei beschwerdeberechtigten Dritten, die der Behörde nicht bekannt sind, wird die Entdeckung des durch die Verfügung geregelten Sachverhalts der Eröffnung der Verfügung gleichgestellt.
+<sup>3</sup> Bei beschwerdeberechtigten Dritten, die der Behörde nicht bekannt sind, wird die Entdeckung des durch die Verfügung geregelten Sachverhalts der Eröffnung der Verfügung gleichgestellt. 7
 
 [^art_19-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
@@ -268,9 +290,9 @@ Im Falle eines Parteiwechsels hat der Rechtsnachfolger keinen Anspruch auf Wahrn
 
 ### § 20[^art_20-1] Kosten der erstinstanzlichen Verfahren <a id="art-20"></a>
 
-<sup>1</sup> Das erstinstanzliche Verfahren ist unter Vorbehalt abweichender Vorschriften in anderen Erlassen kostenlos. 7
+<sup>1</sup> Das erstinstanzliche Verfahren ist unter Vorbehalt abweichender Vorschriften in anderen Erlassen kostenlos.
 
-Die Verfahrenskosten können einer Partei auferlegt werden:
+<sup>2</sup> Die Verfahrenskosten können einer Partei auferlegt werden:
 
 a. wenn sie ihre gesetzliche Mitwirkungspflicht verletzt hat;
 
@@ -302,13 +324,13 @@ b.[^art_20a-3] Beschwerden gegen Verfügungen der Anstellungsbehörden gemäss �
 
 c. Beschwerden wegen Verletzung des Stimmrechts;
 
-d. Beschwerden gegen Erlasse und Entscheide der Gemeindeversammlung und des Einwohnerrates;
+d. Beschwerden gegen Erlasse und Entscheide der Gemeindeversammlung und des Einwohnerrates; 8
 
 e. Einsprachen gegen kommunale und kantonale Nutzungspläne gemäss §§ 13 Absatz 5 und 31 Absatz 3 des Raumplanungs- und Baugesetzes vom
 
 - 8. Januar 1998[^art_20a-5] (RBG);
 
-f. Beschwerden gegen den Umlegungsperimeter gemäss § 59 Absatz 3 des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_20a-6] (RBG); 8
+f. Beschwerden gegen den Umlegungsperimeter gemäss § 59 Absatz 3 des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_20a-6] (RBG);
 
 g. Beschwerden gegen den Neuzuteilungsplan gemäss § 69 Absatz 4 des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_20a-7] (RBG);
 
@@ -349,13 +371,13 @@ a. die ganz oder teilweise obsiegende Beschwerde führende bzw. Einsprache erheb
 
 b. andere Parteien, die mit ihrem Anliegen ganz oder teilweise durchdringen.
 
-<sup>3</sup> Der Kanton hat in keinem Fall Anspruch auf eine Parteientschädigung. Gemeinden und andere Träger öffentlicher Aufgaben haben Anspruch auf eine Parteientschädigung, sofern der Beizug einer Anwältin bzw. eines Anwalts gerechtfertigt war.
+<sup>3</sup> Der Kanton hat in keinem Fall Anspruch auf eine Parteientschädigung. Gemeinden und andere Träger öffentlicher Aufgaben haben Anspruch auf eine 9
+
+Parteientschädigung, sofern der Beizug einer Anwältin bzw. eines Anwalts gerechtfertigt war.
 
 <sup>4</sup> Parteientschädigungen werden nur für den Beizug einer Anwältin oder eines Anwalts zugesprochen.
 
-<sup>5</sup> Der Anspruch auf Parteientschädigung entfällt, wenn die Partei die Fehlerhaftig- 9
-
-keit der angefochtenen Verfügung durch eine Verletzung ihrer gesetzlichen Mitwirkungspflicht mitverursacht hat oder der Beizug einer Anwältin oder eines Anwalts offensichtlich unbegründet war.
+<sup>5</sup> Der Anspruch auf Parteientschädigung entfällt, wenn die Partei die Fehlerhaftigkeit der angefochtenen Verfügung durch eine Verletzung ihrer gesetzlichen Mitwirkungspflicht mitverursacht hat oder der Beizug einer Anwältin oder eines Anwalts offensichtlich unbegründet war.
 
 <sup>6</sup> Die Parteientschädigung geht zu Lasten des Gemeinwesens, dem die Vorinstanz angehört. Sie kann ganz oder teilweise der unterliegenden Gegenpartei auferlegt werden, sofern diese das Verfahren durch eigene Begehren eingeleitet oder darin selbständige Begehren gestellt hat.
 
@@ -733,14 +755,16 @@ Für die bei Inkrafttreten dieser Gesetzesänderung vom 10. Juni 2004 hängigen 
 
 ### § 48 Änderung des Gemeindegesetzes <a id="art-48"></a>
 
-Das Gesetz vom 28. Mai 1970[^art_48-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_48-2] 18
+Das Gesetz vom 28. Mai 1970[^art_48-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_48-2]
 
 [^art_48-1]: GS 24.293, SGS 180
 [^art_48-2]: GS 29.690
 
 ### § 49 Änderung des Steuer- und Finanzgesetzes <a id="art-49"></a>
 
-Das Gesetz vom 7. Februar 1974[^art_49-1] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_49-2]
+Das Gesetz vom 7. Februar 1974[^art_49-1] über die Staats- und Gemeindesteuern und 18
+
+den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_49-2]
 
 [^art_49-1]: GS 25.427, SGS 331
 [^art_49-2]: GS 29.694
@@ -779,13 +803,13 @@ Das kantonale Einführungsgesetz vom 9. Oktober 1952[^art_54-1] zum Bundesgesetz
 
 ### § 55 Änderung des Jagdgesetzes <a id="art-55"></a>
 
-<sup>12</sup> Das Jagdgesetz vom 14. September 1967 wird wie folgt geändert: ...[^art_55-1]
+<sup>11</sup> Das Jagdgesetz vom 14. September 1967 wird wie folgt geändert: ...[^art_55-1]
 
 [^art_55-1]: GS 29.696
 
 ### § 56 Änderung des Fischereigesetzes <a id="art-56"></a>
 
-<sup>14</sup> Das Fischereigesetz vom 24. Juni 1981 wird wie folgt geändert: ...[^art_56-1] 19
+<sup>13</sup> Das Fischereigesetz vom 24. Juni 1981 wird wie folgt geändert: ...[^art_56-1] 19
 
 [^art_56-1]: GS 29.696
 
@@ -840,20 +864,16 @@ Das Gesetz vom 21. Mai 1953[^art_63-1] über die Beitragsleistung an einfache Wo
 
 ### § 64 Änderung des Gesetzes über Wohnbausanierungen <a id="art-64"></a>
 
-Das Gesetz vom 21. Mai 1953[^art_64-1] über die Beitragsleistungen an Umbauten und 20
+Das Gesetz vom 21. Mai 1953[^art_64-1] über die Beitragsleistungen an Umbauten und Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und 20
 
-Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und Sanierungsaktion) wird wie folgt geändert: ...[^art_64-2]
+Sanierungsaktion) wird wie folgt geändert: ...[^art_64-2]
 
 [^art_64-1]: GS 20.620, SGS 843
 [^art_64-2]: GS 29.700
 
 ### § 65 Änderung des Gesetzes über Mietzinsbeiträge <a id="art-65"></a>
 
-Das Gesetz vom 9. Dezember 1963 über die Ausrichtung von Mietzinsbeiträgen
-
-<sup>2</sup>
-
-an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen wird wie folgt geändert: ...[^art_65-1]
+<sup>2</sup> Das Gesetz vom 9. Dezember 1963 über die Ausrichtung von Mietzinsbeiträgen an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen wird wie folgt geändert: ...[^art_65-1]
 
 [^art_65-1]: GS 29.700
 
@@ -893,9 +913,7 @@ Das Gesetz vom 22. April 1971[^art_70-1] über die Abwasserbeseitigung wird wie 
 
 ### § 71 Änderung des Abfallgesetzes <a id="art-71"></a>
 
-Das Gesetz vom 5. Dezember 1974[^art_71-1] über die Verwertung und Beseitigung von 21
-
-Abfällen (Abfallgesetz) wird wie folgt geändert: ...[^art_71-2]
+Das Gesetz vom 5. Dezember 1974[^art_71-1] über die Verwertung und Beseitigung von Abfällen (Abfallgesetz) wird wie folgt geändert: ...[^art_71-2] 21
 
 [^art_71-1]: GS 25.771, SGS 784
 [^art_71-2]: GS 29.701
@@ -928,11 +946,9 @@ Der Regierungsrat beschliesst das Inkrafttreten[^art_75-1] dieses Gesetzes.
 
 <sup>3</sup> GS 29.276, SGS 100
 
-<sup>1</sup> SGS 170
+<sup>11</sup> GS 23.527, SGS 520
 
-<sup>12</sup> GS 23.527, SGS 520
-
-<sup>14</sup> GS 27.753, SGS 530
+<sup>13</sup> GS 27.753, SGS 530
 
 <sup>2</sup> GS 22.627, SGS 844
 
