@@ -4,28 +4,26 @@ nr: "837"
 title: "Gesetz über die Arbeitsvermittlung und die Arbeitslosenversicherung"
 short: "AVLG"
 link: "https://bl.clex.ch/app/de/texts_of_law/837"
-version_date: "2002-04-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1999-03-25"
 in_force_since: "2002-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1
+# Gesetz über die Arbeitsvermittlung und die Arbeitslosenversicherung
 
-# Gesetz über die Arbeitsvermittlung und die Arbeitslosenversicherung (AVLG)
+(AVLG)
 
-Vom 25. März 1999[^preamble-1]
+Vom 25.03.1999 (Stand 01.08.2008)
 
-GS 33.0790
+Der Landrat des Kantons Basel-Landschaft, gestützt auf Art. 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982[^preamble-1] (AVIG) sowie auf Art. 40 und 41 Absatz 2 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih vom 6. Oktober 1989[^preamble-2] (AVG), beschliesst:[^preamble-3]
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf Art. 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982[^preamble-2] (AVIG) sowie auf Art. 40 und 41 Absatz 2 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih vom 6. Oktober 1989[^preamble-3] (AVG), beschliesst:
+[^preamble-1]: SR 837.0
+[^preamble-2]: SR 823.11
+[^preamble-3]: In der Volksabstimmung vom 26. September 1999 angenommen.
 
-[^preamble-1]: In der Volksabstimmung vom 26. September 1999 angenommen.
-[^preamble-2]: SR 837.0
-[^preamble-3]: SR 823.11
-
-## A. Organisation
+## 1 Organisation
 
 ### § 1 Kantonales Amt für Industrie, Gewerbe und Arbeit <a id="art-1"></a>
 
@@ -45,41 +43,49 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf Art. 113 des Bundesgeset
 
 <sup>2</sup> Zuständige Dienststelle für die Einrichtung und den Betrieb der RAV ist das KIGA.
 
-<sup>3</sup> Das KIGA bestimmt Standorte, geographische Zuständigkeitsbereiche sowie Aufgaben und Kompetenzen der RAV. 2
+<sup>3</sup> Das KIGA bestimmt Standorte, geographische Zuständigkeitsbereiche sowie Aufgaben und Kompetenzen der RAV.
 
 ### § 4 Logistik-Stelle für arbeitsmarktliche Massnahmen <a id="art-4"></a>
 
-Das KIGA richtet zur Bereitstellung und Koordination von arbeitsmarktlichen Massnahmen eine spezielle Logistik-Stelle (LAM-Stelle) ein.
+<sup>1</sup> Das KIGA richtet zur Bereitstellung und Koordination von arbeitsmarktlichen Massnahmen eine spezielle Logistik-Stelle (LAM-Stelle) ein.
 
 ### § 5 Gemeinden <a id="art-5"></a>
 
-Die Gemeinden nehmen die persönlichen Anmeldungen der in der Gemeinde wohnenden Stellensuchenden zur Arbeitsvermittlung und zum Bezug von Leistungen der Arbeitslosenversicherung entgegen.
+<sup>1</sup> Die Gemeinden nehmen die persönlichen Anmeldungen der in der Gemeinde wohnenden Stellensuchenden zur Arbeitsvermittlung und zum Bezug von Leistungen der Arbeitslosenversicherung entgegen.
 
 ### § 6 Tripartite Kommissionen <a id="art-6"></a>
 
 <sup>1</sup> Der Regierungsrat wählt eine für alle RAV zuständige tripartite Kommission.
 
-<sup>2</sup> Der Kommission gehören mit Stimmrecht an: a. drei Vertreterinnen bzw. Vertreter von Arbeitgebendenorganisationen; b. drei Vertreterinnen bzw. Vertreter von Arbeitnehmendenorganisationen; c. eine Vertreterin bzw. ein Vertreter der politischen Gemeinden; d. zwei Vertreterinnen bzw. Vertreter des KIGA.
+<sup>2</sup> Der Kommission gehören mit Stimmrecht an:
 
-<sup>3</sup> Der Kommission gehören mit beratender Stimme an: a. eine zweite Vertreterin bzw. ein zweiter Vertreter der politischen Gemeinden; b. eine Vertreterin bzw. ein Vertreter der Öffentlichen Arbeitslosenkasse.
+- a. drei Vertreterinnen bzw. Vertreter von Arbeitgebendenorganisationen;
+- b. drei Vertreterinnen bzw. Vertreter von Arbeitnehmendenorganisationen;
+- c. eine Vertreterin bzw. ein Vertreter der politischen Gemeinden;
+- d. zwei Vertreterinnen bzw. Vertreter des KIGA.
+
+<sup>3</sup> Der Kommission gehören mit beratender Stimme an:
+
+- a. eine zweite Vertreterin bzw. ein zweiter Vertreter der politischen Gemeinden;
+- b. eine Vertreterin bzw. ein Vertreter der Öffentlichen Arbeitslosenkasse.
 
 <sup>4</sup> Der Regierungsrat regelt Aufgaben, Kompetenzen und Organisation der tripartiten Kommission.
 
 ### § 7 Interinstitutionelle Zusammenarbeit und Koordination <a id="art-7"></a>
 
-Das KIGA sorgt für eine wirksame Zusammenarbeit mit den öffentlichen und gemeinnützigen Einrichtungen der beruflichen, sozialen und psychologischen Beratung und der Berufsbildung wie auch mit den privaten Organisationen im Bereich der Arbeitsvermittlung und der Arbeitslosenversicherung.
+<sup>1</sup> Das KIGA sorgt für eine wirksame Zusammenarbeit mit den öffentlichen und gemeinnützigen Einrichtungen der beruflichen, sozialen und psychologischen Beratung und der Berufsbildung wie auch mit den privaten Organisationen im Bereich der Arbeitsvermittlung und der Arbeitslosenversicherung.
 
-## B. Arbeitsvermittlung und Wiedereingliederung in das Erwerbsleben
+## 2 Arbeitsvermittlung und Wiedereingliederung in das Erwerbsleben
 
-I. Öffentliche Arbeitsvermittlung und arbeitsmarktliche Massnahmen
+### 2.1 Öffentliche Arbeitsvermittlung und arbeitsmarktliche Massnahmen
 
-### § 8 Berufsberatung <a id="art-8"></a>
+#### § 8 Berufsberatung <a id="art-8"></a>
 
 <sup>1</sup> Die Berufsberatung für von Arbeitslosigkeit bedrohte und betroffene erwachsene Erwerbsfähige wird vom Amt für Berufsbildung und Berufsberatung wahrgenommen.
 
-<sup>2</sup> Das KIGA und das Amt für Berufsbildung und Berufsberatung arbeiten bei der beruflichen Beratung arbeitsloser Personen eng zusammen. 3
+<sup>2</sup> Das KIGA und das Amt für Berufsbildung und Berufsberatung arbeiten bei der beruflichen Beratung arbeitsloser Personen eng zusammen.
 
-### § 9 Betriebliche Arbeitsmarktzentren und RAV-Aussenstellen <a id="art-9"></a>
+#### § 9 Betriebliche Arbeitsmarktzentren und RAV-Aussenstellen <a id="art-9"></a>
 
 <sup>1</sup> Im Falle von Massenentlassungen und Betriebsschliessungen kann das KIGA betriebliche Arbeitsmarktzentren (BAZ) und Aussenstellen der RAV (Sub-RAV) mit vorübergehendem Charakter errichten.
 
@@ -87,7 +93,7 @@ I. Öffentliche Arbeitsvermittlung und arbeitsmarktliche Massnahmen
 
 <sup>3</sup> Die von Gesetzes wegen zu erfüllenden Aufgaben und Massnahmen werden kostenlos durchgeführt. Ausserordentliche Leistungen der BAZ und Sub-RAV werden mit der betreffenden Betriebsleitung vereinbart und dieser in Rechnung gestellt.
 
-### § 10 Arbeitsmarktliche Massnahmen im Rahmen der Arbeitslosenversicherung <a id="art-10"></a>
+#### § 10 Arbeitsmarktliche Massnahmen im Rahmen der Arbeitslosenversicherung <a id="art-10"></a>
 
 <sup>1</sup> Der Kanton fördert die Umschulung und Weiterbildung von arbeitslosen Personen.
 
@@ -99,7 +105,7 @@ I. Öffentliche Arbeitsvermittlung und arbeitsmarktliche Massnahmen
 
 <sup>5</sup> Bei arbeitsmarktlichen Massnahmen ist darauf zu achten, dass berufliche und familiäre Aufgaben vereinbar bleiben und zur ausgeglichenen Vertretung der beiden Geschlechter in den verschiedenen Funktionen beigetragen wird.
 
-### § 11 Kontakt-, Informations- und Schulungszentren <a id="art-11"></a>
+#### § 11 Kontakt-, Informations- und Schulungszentren <a id="art-11"></a>
 
 <sup>1</sup> Der Kanton betreibt in Zusammenarbeit mit privaten Institutionen ohne Gewinnstreben Kontakt-, Informations- und Schulungszentren für stellensuchende Personen.
 
@@ -107,50 +113,53 @@ I. Öffentliche Arbeitsvermittlung und arbeitsmarktliche Massnahmen
 
 <sup>3</sup> Das KIGA bestimmt Anzahl, Standorte sowie Aufgaben und Kompetenzen der Zentren.
 
-### § 12 Beschäftigung schwervermittelbarer arbeitsloser Personen in der kantonalen Verwaltung <a id="art-12"></a>
+#### § 12 Beschäftigung schwervermittelbarer arbeitsloser Personen in der kantonalen Verwaltung <a id="art-12"></a>
 
-Das Personalamt sorgt im Rahmen der betrieblichen Möglichkeiten und des für den externen Sozialstellenplan bewilligten Budgets für die Beschäftigung schwervermittelbarer arbeitsloser Personen in der kantonalen Verwaltung. Es arbeitet zu diesem Zweck mit dem KIGA und weiteren Sozialinstitutionen zusammen. 4
+<sup>1</sup> Das Personalamt sorgt im Rahmen der betrieblichen Möglichkeiten und des für den externen Sozialstellenplan bewilligten Budgets für die Beschäftigung schwervermittelbarer arbeitsloser Personen in der kantonalen Verwaltung. Es arbeitet zu diesem Zweck mit dem KIGA und weiteren Sozialinstitutionen zusammen.
 
-II. Private Arbeitsvermittlung und Personalverleih
+### 2.2 Private Arbeitsvermittlung und Personalverleih
 
-### § 13 Bewilligung <a id="art-13"></a>
+#### § 13 Bewilligung <a id="art-13"></a>
 
 <sup>1</sup> Gesuche um Erteilung einer Bewilligung für die private Arbeitsvermittlung und den Personalverleih sind auf amtlichem Formular beim KIGA einzureichen.
 
 <sup>2</sup> Zuständig für die Erteilung einer Betriebsbewilligung ist das KIGA.
 
-### § 14 Kaution <a id="art-14"></a>
+#### § 14 Kaution <a id="art-14"></a>
 
-Die Kaution für den Personalverleih ist beim KIGA zu hinterlegen.
+<sup>1</sup> Die Kaution für den Personalverleih ist beim KIGA zu hinterlegen.
 
-## C. Arbeitslosenversicherung
+## 3 Arbeitslosenversicherung
 
 ### § 15 Zusätzliche kantonale Feiertage <a id="art-15"></a>
 
-Als weitere Feiertage im Sinne der Arbeitslosenversicherungsgesetzgebung gelten die übrigen staatlich anerkannten Feiertage des Gesetzes vom 26. September 1968[^art_15-1] über die öffentlichen Ruhetage.
+<sup>1</sup> Als weitere Feiertage im Sinne der Arbeitslosenversicherungsgesetzgebung gelten die übrigen staatlich anerkannten Feiertage des Gesetzes vom 26. September 1968[^art_15-1] über die öffentlichen Ruhetage.
 
 [^art_15-1]: GS 24.111, SGS 547
 
-## D. Rechtspflege
+## 4 Rechtspflege
 
-### § 16[^art_16-1] Rechtsmittel <a id="art-16"></a>
+### § 16 Rechtsmittel <a id="art-16"></a>
 
-<sup>1</sup> Beschwerdeinstanz für Verfügungen des KIGA, der RAV und der Öffentlichen Arbeitslosenkasse im Rahmen der Arbeitslosenversicherung ist das Kantonsgericht (Abteilung Sozialversicherungsrecht).
+<sup>1</sup> Beschwerdeinstanz im Rahmen der Arbeitslosenversicherung für Einspracheentscheide des KIGA, der RAV und der Öffentlichen Arbeitslosenkasse oder für Verfügungen, gegen welche eine Einsprache ausgeschlossen ist, ist das Kantonsgericht, Abteilung Sozialversicherungsrecht.
 
 <sup>2</sup> Beschwerdeinstanz für Verfügungen des KIGA im Rahmen des Arbeitsvermittlungsgesetzes ist der Regierungsrat.
 
-[^art_16-1]: Fassung vom 22. Februar 2001 (GS 34.213), in Kraft seit 1. April 2002.
-
-## E. Schlussbestimmungen
+## 5 Schlussbestimmungen
 
 ### § 17 Aufhebung bisherigen Rechts <a id="art-17"></a>
 
-Es werden aufgehoben: das Gesetz vom 25. Juni 1986[^art_17-1] über die obligatorische Arbeitslosenversichea. rung und die Hilfe an Arbeitslose; 5
+<sup>1</sup> Es werden aufgehoben:
 
-b. die Regierungsratsverordnung vom 20. Dezember 1983[^art_17-2] über die Umschulung, Weiterbildung und Eingliederung Arbeitsloser; c. die Regierungsratsverordnung vom 22. November 1983[^art_17-3] über die Öffentliche Arbeitslosenkasse und die Gemeindearbeitsämter; d. die Verordnung vom 6. Februar 1996[^art_17-4] über die Regionalen Arbeitsvermittlungszentren; das Einführungsgesetz vom 4. September 1952[^art_17-5] über die Arbeitsvermittlung; e. die Verordnung vom 16. April 1991[^art_17-6] über die Arbeitsvermittlung und den f. Personalverleih.
+- a. das Gesetz vom 25. Juni 1986[^art_17-1] über die obligatorische Arbeitslosenversicherung und die Hilfe an Arbeitslose;
+- b. die Regierungsratsverordnung vom 20. Dezember 1983[^art_17-2] über die Umschulung, Weiterbildung und Eingliederung Arbeitsloser;
+- c. die Regierungsratsverordnung vom 22. November 1983[^art_17-3] über die Öffentliche Arbeitslosenkasse und die Gemeindearbeitsämter;
+- d. die Verordnung vom 6. Februar 1996[^art_17-4] über die Regionalen Arbeitsvermittlungszentren;
+- e. das Einführungsgesetz vom 4. September 1952[^art_17-5] über die Arbeitsvermittlung;
+- f. die Verordnung vom 16. April 1991[^art_17-6] über die Arbeitsvermittlung und den Personalverleih.
 
 [^art_17-1]: GS 29.326, SGS 837
-[^art_17-2]: GS 20.500, SGS 811
+[^art_17-2]: GS 28.466, SGS 837.12
 [^art_17-3]: GS 28.391, SGS 142.52
 [^art_17-4]: GS 32.407, SGS 837.13
 [^art_17-5]: GS 20.500, SGS 811
@@ -165,4 +174,16 @@ b. die Regierungsratsverordnung vom 20. Dezember 1983[^art_17-2] über die Umsch
 [^art_18-1]: Vom Regierungsrat am 12. Oktober 1999 auf den 1. Oktober 1999 in Kraft gesetzt.
 [^art_18-2]: Vom Bund genehmigt am 7. Dezember 1999
 
-<sup>1</sup> GS 28.466, SGS 837.12
+Fundstelle: GS 33.0790
+
+## Anhänge
+
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/229)
+
+## Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 25.03.1999 | 01.10.1999 | Erlass | Erstfassung | GS 33.0790 |
+| 22.02.2001 | 01.04.2002 | § 16 | totalrevidiert | GS 34.213 |
+| 24.01.2008 | 01.08.2008 | § 16 Abs. 1 | geändert | GS 36.683 |
