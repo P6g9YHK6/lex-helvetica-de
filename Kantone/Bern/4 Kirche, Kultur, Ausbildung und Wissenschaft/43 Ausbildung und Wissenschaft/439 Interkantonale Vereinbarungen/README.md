@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
+![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
 
 ## Bereiche
 
@@ -59,6 +59,7 @@
 | [439.35](439.35%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20den%20Sprachaustausch%E2%80%A6.md) | Regierungsratsbeschluss betreffend den Beitritt zur Vereinbarung über den Sprachaustausch von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Obersimmental-Saanen |  | 2004-08-01 | 2004-08-01 |
 | [439.36](439.36%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Vetsuisse-Fakult%C3%A4t%20der%20Universit%C3%A4ten%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Vereinbarung über die Vetsuisse-Fakultät der Universitäten Bern und Zürich |  | 2006-09-01 | 2006-09-01 |
 | [439.37](439.37%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6%20%28HS-T%29.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Theater der Westschweiz (HS-T) |  | 2006-09-01 | 2006-09-01 |
+| [439.38](439.38%20Gesetz%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Gesetz betreffend den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2008-08-01 | 2008-08-01 |
 | [439.50](439.50%20Regierungsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zwischen%20dem%20Kanton%E2%80%A6%20%28IJKK%29.md) | Regierungsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung zwischen dem Kanton Bern und dem Kanton Jura zur Einrichtung der interjurassischen kulturellen Kommission (IJKK) |  | 2005-12-14 | 2005-12-14 |
 | [439.51](439.51%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%E2%80%A6%20%28IKOLAB%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für land- und hauswirtschaftliche Berufsbildung (IKOLAB) |  | 2007-01-01 | 2007-01-01 |
 | [439.52](439.52%20Regierungsratsbeschluss%20betreffend%20den%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%E2%80%A6%20%28MIKT%29.md) | Regierungsratsbeschluss betreffend den Vertrag zwischen den Kantonen Bern und Jura über das interjurassische Zentrum für Medien und Informations- und Kommunikationstechnologien (MIKT) |  | 2007-03-01 | 2007-03-01 |

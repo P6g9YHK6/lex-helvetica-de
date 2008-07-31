@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [860.1](860.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2006-01-01 | 2007-01-01 |
 | [860.111](860.111%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2006-01-01 | 2008-07-01 |
-| [860.113](860.113%20Verordnung%20%C3%BCber%20die%20Angebote%20zur%20sozialen%20Integration%20%28ASIV%29.md) | Verordnung über die Angebote zur sozialen Integration | ASIV | 2005-08-01 | 2008-01-01 |
+| [860.113](860.113%20Verordnung%20%C3%BCber%20die%20Angebote%20zur%20sozialen%20Integration%20%28ASIV%29.md) | Verordnung über die Angebote zur sozialen Integration | ASIV | 2005-08-01 | 2008-08-01 |
