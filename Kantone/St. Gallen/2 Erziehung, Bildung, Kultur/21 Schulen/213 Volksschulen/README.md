@@ -8,11 +8,11 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [213.1](213.1%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2005-08-01 | 2008-01-01 |
-| [213.12](213.12%20Verordnung%20%C3%BCber%20den%20Volksschulunterricht%20%28VVU%29.md) | Verordnung über den Volksschulunterricht | VVU | 2005-08-01 | 2008-01-01 |
+| [213.1](213.1%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2005-08-01 | 2008-08-01 |
+| [213.12](213.12%20Verordnung%20%C3%BCber%20den%20Volksschulunterricht%20%28VVU%29.md) | Verordnung über den Volksschulunterricht | VVU | 2005-08-01 | 2008-08-01 |
 | [213.13](213.13%20Schulzahnpflegeverordnung%20%28SZpV%29.md) | Schulzahnpflegeverordnung | SZpV | 2005-08-01 | 2007-10-30 |
 | [213.131](213.131%20Regierungsbeschluss%20%C3%BCber%20den%20Schulzahnpflegetarif.md) | Regierungsbeschluss über den Schulzahnpflegetarif |  | 2004-08-09 | 2007-08-13 |
-| [213.14](213.14%20Verordnung%20zum%20Personalrecht%20der%20Volksschul-Lehrpersonen%20%28VPVL%29.md) | Verordnung zum Personalrecht der Volksschul-Lehrpersonen | VPVL | 2005-08-01 | 2008-01-01 |
+| [213.14](213.14%20Verordnung%20zum%20Personalrecht%20der%20Volksschul-Lehrpersonen%20%28VPVL%29.md) | Verordnung zum Personalrecht der Volksschul-Lehrpersonen | VPVL | 2005-08-01 | 2008-08-01 |
 | [213.31](213.31%20Gesetz%20%C3%BCber%20die%20Kr%C3%A4ftigung%20und%20Vereinigung%20von%20Schulverb%C3%A4nden.md) | Gesetz über die Kräftigung und Vereinigung von Schulverbänden |  | 1983-04-16 | 1983-04-16 |
 | [213.351.5](213.351.5%20Vereinbarung%20%C3%BCber%20den%20Schulbesuch%20der%20Kinder%20von%20Steinach%20auf%20der%20Oberstufe.md) | Vereinbarung über den Schulbesuch der Kinder von Steinach auf der Oberstufe |  | 1998-08-01 | 1998-08-01 |
 | [213.351.6](213.351.6%20Vereinbarung%20%C3%BCber%20den%20Schulbesuch%20der%20Kinder%20von%20Oberholz%20in%20Wald.md) | Vereinbarung über den Schulbesuch der Kinder von Oberholz in Wald |  | 1980-04-23 | 1980-04-23 |
