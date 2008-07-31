@@ -13,7 +13,7 @@
 | [180](180%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Reinen%20Korporationsgemeinde%20Ermensee%20und%20der%20Gemischten%E2%80%A6.md) | Gesetz über die Vereinigung der Reinen Korporationsgemeinde Ermensee und der Gemischten Korporationsgemeinde Ermensee |  | 1994-01-01 | 1994-01-01 |
 | [181](181%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Personalkorporationsgemeinde%20Adligenswil.md) | Gesetz über die Aufhebung der Personalkorporationsgemeinde Adligenswil |  | 2001-09-01 | 2001-09-01 |
 | [182](182%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Personalkorporationsgemeinde%20Meggen.md) | Gesetz über die Aufhebung der Personalkorporationsgemeinde Meggen |  | 2006-01-01 | 2006-01-01 |
-| [177a](177a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Korporationsgemeinden%20Wetzwil-Schlierbach.md) | Gesetz über die Vereinigung der Korporationsgemeinden Wetzwil/Schlierbach |  | 1971-02-10 | 1971-02-10 |
+| [177a](177a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Korporationsgemeinden%20Wetzwil-Schlierbach.md) | Gesetz über die Vereinigung der Korporationsgemeinden Wetzwil/Schlierbach |  | 1971-02-10 | 2008-08-01 |
 | [178a](178a%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Langnau.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau |  | 2005-04-01 | 2005-04-01 |
 | [178b](178b%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Ottenhusen.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Ottenhusen |  | 2005-04-01 | 2005-04-01 |
 | [178c](178c%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Hochdorf.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Hochdorf |  | 2008-03-01 | 2008-03-01 |
