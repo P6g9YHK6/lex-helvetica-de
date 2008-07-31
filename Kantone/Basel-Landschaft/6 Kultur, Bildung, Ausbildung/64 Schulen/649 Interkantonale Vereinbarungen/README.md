@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -25,7 +25,6 @@
 | [649.713](649.713%20Reglement%20%C3%BCber%20die%20Rekurskommission%20der%20EDK%20und%20der%20GDK.md) | Reglement über die Rekurskommission der EDK und der GDK |  | 2008-01-01 | 2008-01-01 |
 | [649.714](649.714%20Geb%C3%BChrenreglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren.md) | Gebührenreglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren |  | 2008-01-01 | 2008-01-01 |
 | [649.715](649.715%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20f%C3%BCr%20Maturit%C3%A4tsschulen.md) | Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen |  | 2008-01-01 | 2008-01-01 |
-| [649.716](649.716%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20in%20Schulischer%20Heilp%C3%A4dagogik.md) | Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik |  | 2008-01-01 | 2008-01-01 |
 | [649.717](649.717%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 2008-01-01 | 2008-01-01 |
 | [649.718](649.718%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2008-01-01 | 2008-01-01 |
 | [649.719](649.719%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Hochschuldiplome%20in%20Logop%C3%A4die%20und%20der%20Hochschuldiplome%E2%80%A6.md) | Reglement über die Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psychomotoriktherapie |  | 2008-01-01 | 2008-01-01 |
