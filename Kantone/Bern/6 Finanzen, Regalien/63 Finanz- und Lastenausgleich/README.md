@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [631.1](631.1%20Gesetz%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20%28FILAG%29.md) | Gesetz über den Finanz- und Lastenausgleich | FILAG | 2005-06-01 | 2008-01-01 |
+| [631.1](631.1%20Gesetz%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20%28FILAG%29.md) | Gesetz über den Finanz- und Lastenausgleich | FILAG | 2005-06-01 | 2008-08-01 |
 | [631.111](631.111%20Verordnung%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20%28FILAV%29.md) | Verordnung über den Finanz- und Lastenausgleich | FILAV | 2003-01-01 | 2003-01-01 |
 | [631.120](631.120%20Einf%C3%BChrungsverordnung%20zur%20Neugestaltung%20des%20Finanzausgleichs%E2%80%A6%20%28EV%20NFA%20Naturschutz%29.md) | Einführungsverordnung zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Bereich Naturschutz | EV NFA Naturschutz | 2008-01-01 | 2008-01-01 |
 | [631.121](631.121%20Einf%C3%BChrungsverordnung%20zur%20Neugestaltung%20des%20Finanzausgleichs%E2%80%A6%20%28EV%20NFA%20Strukturverbesserungen%29.md) | Einführungsverordnung zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Bereich Strukturverbesserungen | EV NFA Strukturverbesserungen | 2008-01-01 | 2008-01-01 |
