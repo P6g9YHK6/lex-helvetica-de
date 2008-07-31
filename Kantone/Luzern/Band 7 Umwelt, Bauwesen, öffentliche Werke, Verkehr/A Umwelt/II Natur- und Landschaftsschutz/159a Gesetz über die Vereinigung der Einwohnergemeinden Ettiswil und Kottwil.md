@@ -3,68 +3,47 @@ canton: "LU"
 nr: "159a"
 title: "Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil"
 link: "https://www.lexfind.ch/fe/de/tol/10744"
-version_date: "2006-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil
+# Nr. 159a Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil 
 
-## vom 2. Mai 2005*
+## vom 2. Mai 2005* (Stand 1. August 2008)
 
-## Der Grosse Rat des Kantons Luzern,
+Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf § 94<sup>bis</sup> Absatz 1 der Staatsverfassung 1 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 11. Januar 2005[^vom_2_mai_2005_stand_1_august_2008-1],[^vom_2_mai_2005_stand_1_august_2008-2]
 
-## nach Einsicht in die Botschaft des Regierungsrates vom 11. Januar 2005 2 ,
+beschliesst:
 
-## beschliesst:
+[^vom_2_mai_2005_stand_1_august_2008-1]: GR 2005 280
+[^vom_2_mai_2005_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ### § 1 <a id="art-1"></a>
 
 Vereinigung
 
-## 1 Die Einwohnergemeinden Ettiswil und Kottwil haben mit Vertrag vom 28. November 2004 vereinbart, sich per 1. Januar 2006 zu vereinigen. Die Einwohnergemeinde Kottwil schliesst sich als Ortsteil der Einwohnergemeinde Ettiswil an.
+<sup>1</sup> Die Einwohnergemeinden Ettiswil und Kottwil haben mit Vertrag vom 28. November 2004 vereinbart, sich per 1. Januar 2006 zu vereinigen. Die Einwohnergemeinde Kottwil schliesst sich als Ortsteil der Einwohnergemeinde Ettiswil an.
 
-## 2 Durch ihre Vereinigung mit der Einwohnergemeinde Ettiswil wird die Einwohnergemeinde Kottwil aufgelöst.
+<sup>2</sup> Durch ihre Vereinigung mit der Einwohnergemeinde Ettiswil wird die Einwohnergemeinde Kottwil aufgelöst.
 
 ### § 2 <a id="art-2"></a>
 
-Änderung von Erlassen
-
-## Folgende Erlasse werden gemäss Anhang 3 geändert:
-
-## a. Gemeindegesetz vom 4. Mai 2004 4 ,
-
-## b. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 5 .
+2
 
 ### § 3 <a id="art-3"></a>
 
 Inkrafttreten
 
-## 1 Das Gesetz tritt am 1. Januar 2006 in Kraft.
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2006 in Kraft.
 
-## 2 Es unterliegt dem fakultativen Referendum. 6
+<sup>2</sup> Es unterliegt dem fakultativen Referendum.<sup>6</sup>
 
-## Luzern, 2. Mai 2005
+Luzern, 2. Mai 2005
 
-## Im Namen des Grossen Rates
+Im Namen des Grossen Rates Die Präsidentin: Bernadette Schaller-Kurmann Der Staatsschreiber: Viktor Baumeler
 
-## Die Präsidentin: Bernadette Schaller-Kurmann
-
-## Der Staatsschreiber: Viktor Baumeler
-
-\* K 2005 1099 und G 2005 200
-
-1 SRL Nr. 1
-
-2 GR 2005 280
-
-3 Die Erlassänderungen, die der Grosse Rat am 2. Mai 2005 zusammen mit dem Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil beschlossen hat, bilden gemäss § 2 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 16. Juli 2005 in der Gesetzessammlung veröffentlicht wurde (G 2005 202). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-
-4 SRL Nr. 150
-
-5 SRL Nr. 260
-
-6 Die Referendumsfrist lief am 6. Juli 2005 unbenützt ab (K 2005 1721).
+<sup>6</sup> <sup>Die Referendumsfrist lief am 6. Juli 2005 unbenützt ab (K 2005 1721).</sup>

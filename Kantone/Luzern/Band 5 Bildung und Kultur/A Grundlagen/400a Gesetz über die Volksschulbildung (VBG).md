@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2008-01-20"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -264,9 +264,7 @@ Information und Mitwirkung
 
 ## 2 Sie wirken im Rahmen der Rechtsordnung bei der Gestaltung der Schule mit.
 
-## 3 Der Regierungsrat regelt die Mitwirkung der Lernenden, insbesondere beim Übertritt in eine andere
-
-## Schulstufe, in Reglementen.
+## 3 Der Regierungsrat regelt die Mitwirkung der Lernenden, insbesondere beim Übertritt in eine andere Schulstufe, in Reglementen.
 
 ## V. Erziehungsberechtigte
 
@@ -414,7 +412,7 @@ Trägerschaft
 
 ## 4 Die Gemeinden erbringen das kommunale Volksschulangebot als Trägerinnen selber oder durch den Zusammenschluss mehrerer Gemeinden; sie können es an öffentlich-rechtliche oder privatrechtliche Dritte als Leistungserbringer übertragen.
 
-## 5 Der Grosse Rat kann durch Dekret neue Sonderschulheime errichten und bestehende Sonderschulheime aufheben.
+## 5 Der Kantonsrat 7a kann durch Dekret neue Sonderschulheime errichten und bestehende Sonderschulheime aufheben.
 
 ### § 31 <a id="art-31"></a>
 
@@ -608,11 +606,9 @@ Organisation
 
 ## b. eine Schulleitung, die mit der Schulpflege nicht identisch ist.
 
-## 3 Die Schulpflege ist unter Vorbehalt der Zuständigkeit des Gemeinderates die oberste kommunale Führungs- und Aufsichtsbehörde für die Volksschule.
+## Absätze 3 und 4 8a
 
-## 4 Die Schulleitung ist für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule verantwortlich.
-
-## 5 Die Stimmberechtigten der Einwohnergemeinden können in der Gemeindeordnung oder in Reglementen von den nachfolgenden Grundsätzen über die Organe der Gemeinden abweichen; diese Reglemente unterliegen der Genehmigung durch den Regierungsrat.
+## 5 Die Stimmberechtigten der Einwohnergemeinden können in der Gemeindeordnung oder in Reglementen von den nachfolgenden Grundsätzen über die Organe der Gemeinden abweichen. 8b 
 
 ### § 45 <a id="art-45"></a>
 
@@ -632,7 +628,9 @@ Gemeinderat
 
 ## b. genehmigt den von der Schulpflege erstellten Leistungsauftrag,
 
-## c. erstellt seine mehrjährige Sach- und Finanzplanung, seine Kreditanträge sowie den Voranschlag und die Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots gestützt auf die Anträge der Schulpflege,
+## c. erstellt seine mehrjährige Sach- und Finanzplanung, seine Kreditanträge sowie den Voranschlag und die Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots gestützt auf die Anträge der
+
+## Schulpflege,
 
 ## d. sorgt für Erstellung, Betrieb, Ausrüstung und Unterhalt der Anlagen für das kommunale Volksschulangebot,
 
@@ -644,7 +642,9 @@ Gemeinderat
 
 Schulpflege
 
-## 1 Die Schulpflege
+## 1 Die Schulpflege ist unter Vorbehalt der Zuständigkeit des Gemeinderates die oberste kommunale Führungs- und Aufsichtsbehörde für die Volksschule. 8c 
+
+## 2 Die Schulpflege
 
 ## a. legt die Ausgestaltung und die Organisation des vom Gemeinderat festgelegten kommunalen Volksschulangebots der Gemeinde im Rahmen der kantonalen Vorgaben und des Voranschlags auf Antrag der Schulleitung fest,
 
@@ -666,15 +666,17 @@ Schulpflege
 
 ## k. nimmt weitere von der Gemeinde übertragene Aufgaben wahr,
 
-## l. sorgt für ihre Aus- und Weiterbildung.
+## l. sorgt für ihre Aus- und Weiterbildung. 8c
 
-## 2 Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in Reglementen oder Verordnungen geregelt.
+## 3 Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in Reglementen oder Verordnungen geregelt. 8c 
 
 ### § 48 <a id="art-48"></a>
 
 Schulleitung
 
-## 1 Die Schulleitung
+## 1 Die Schulleitung ist für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule verantwortlich. 8d 
+
+## 2 Die Schulleitung
 
 ## a. plant und gestaltet die Angebote der Schule und fördert deren Entwicklung,
 
@@ -688,9 +690,9 @@ Schulleitung
 
 ## f. nimmt weitere von der Schulpflege übertragene Aufgaben wahr,
 
-## g. bildet sich aus und weiter.
+## g. bildet sich aus und weiter. 8d
 
-## 2 Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen geregelt.
+## 3 Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen geregelt. 8d 
 
 ## X. Zusammenarbeit zwischen Kanton und Gemeinden
 
@@ -812,9 +814,7 @@ Kostentragung
 
 Kostenbeteiligung
 
-## 1 Der Unterricht an den öffentlichen Volksschulen sowie die Lehrmittel und das allgemeine Schulmaterial,
-
-## die zum Erreichen der Lernziele gemäss den Lehrplänen notwendig sind, sind unentgeltlich.
+## 1 Der Unterricht an den öffentlichen Volksschulen sowie die Lehrmittel und das allgemeine Schulmaterial, die zum Erreichen der Lernziele gemäss den Lehrplänen notwendig sind, sind unentgeltlich.
 
 ## 2 Die Benützung der schulischen Dienste ist grundsätzlich unentgeltlich.
 
@@ -916,9 +916,7 @@ Aufhebung des Erziehungsgesetzes
 
 ## 2 Die Gemeinden haben die Organisation ihrer Schulen bis spätestens am 1. August 2005 den neuen Bestimmungen anzupassen.
 
-## 3 Bei der erstmaligen Festlegung der Kantonsbeiträge an die Gemeinden nach neuem Finanzierungssystem gemäss § 62 dieses Gesetzes dürfen die Abweichungen gegenüber dem bisher geltenden System nicht mehr
-
-## als 10 Prozent betragen.
+## 3 Bei der erstmaligen Festlegung der Kantonsbeiträge an die Gemeinden nach neuem Finanzierungssystem gemäss § 62 dieses Gesetzes dürfen die Abweichungen gegenüber dem bisher geltenden System nicht mehr als 10 Prozent betragen.
 
 ## § 67a 18 <a id="art-67a"></a>
 
@@ -954,7 +952,17 @@ Inkrafttreten
 
 7 SR 210
 
+7a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
 8 Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen und gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt. Die Änderung trat am 1. Januar 2008 in Kraft (G 2007 383).
+
+8a Aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
+
+8b Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
+
+8c Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
+
+8d Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
 
 9 Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 171).
 
@@ -974,9 +982,7 @@ Inkrafttreten
 
 17 SRL Nr. 10
 
-18 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-
-19 Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In der Volksabstimmung vom 12. September 1999 wurde das Gesetz angenommen (K 1999 2314). Der Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G 1999 366; SRL Nr. 400y). Tabelle der Änderungen des Gesetzes über die Volksschulbildung vom 22. März 1999 (G 1999 429)
+18 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 19 Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In der Volksabstimmung vom 12. September 1999 wurde das Gesetz angenommen (K 1999 2314). Der Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G 1999 366; SRL Nr. 400y). Tabelle der Änderungen des Gesetzes über die Volksschulbildung vom 22. März 1999 (G 1999 429)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -984,15 +990,16 @@ Inkrafttreten
 | Seite | Seite |
 | 1. | Gesetz über den | 5. 3. 02 | K 2002 549 | G 2002 257 | §§ 60, 62 | geändert |
 | Finanzausgleich | § 67a | eingefügt |
-| 2. | Gesetz über die | 12. 9. 05 | K 2005 2243 | G 2006 97 | §§ 6, 10 | geändert |
+| 2. | Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | §§ 44, 47, 48 | geändert |
+| 3. | Gesetz über die | 12. 9. 05 | K 2005 2243 | G 2006 97 | §§ 6, 10 | geändert |
 
 Berufsbildung und die Weiterbildung
 
-| 3. | Gesundheitsgesetz 13. 9. 05 | K 2005 2263 | G 2005 445 | § 9 | geändert |
+| 4. | Gesundheitsgesetz 13. 9. 05 | K 2005 2263 | G 2005 445 | § 9 | geändert |
 |---|---|---|---|---|---|
-| 4. | Änderung | 19. 3. 07 | K 2007 802 | G 2007 171 | § 49a | eingefügt |
-| 5. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 67a | aufgehoben |
+| 5. | Änderung | 19. 3. 07 | K 2007 802 | G 2007 171 | § 49a | eingefügt |
+| 6. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 67a | aufgehoben |
 | §§ 61, 62 | geändert |
-| 6. | Beschluss über die 6. 11. 07 | K 2007 3057 | G 2008 3 | § 2 | geändert |
+| 7. | Beschluss über die 6. 11. 07 | K 2007 3057 | G 2008 3 | § 2 | geändert |
 
 Änderung des Gesetzes über die Gymnasialbildung sowie des Gesetzes über die Berufsbildung und die Weiterbildung

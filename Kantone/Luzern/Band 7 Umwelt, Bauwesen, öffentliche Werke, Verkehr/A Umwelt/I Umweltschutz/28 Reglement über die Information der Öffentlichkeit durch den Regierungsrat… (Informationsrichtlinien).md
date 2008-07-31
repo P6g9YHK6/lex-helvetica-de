@@ -4,7 +4,7 @@ nr: "28"
 title: "Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung"
 short: "Informationsrichtlinien"
 link: "https://www.lexfind.ch/fe/de/tol/10411"
-version_date: "2004-01-01"
+version_date: "2008-08-01"
 type: "Reglement"
 in_force_since: "2004-01-01"
 source_format: "pdf"
@@ -56,7 +56,7 @@ Staatskanzlei
 
 ## 1 Für die Information der Öffentlichkeit über die Tätigkeit des Regierungsrates ist der Staatsschreiber oder die Staatsschreiberin und in seinem oder ihrem Auftrag der Informationschef oder die Informationschefin der Staatskanzlei zuständig. Vorbehalten bleibt die Information der Öffentlichkeit durch einzelne Mitglieder des Regierungsrates über die Regierungstätigkeit im eigenen Departementsbereich.
 
-## 2 Medienmitteilungen von Kommissionen des Grossen Rates werden durch die Staatskanzlei veröffentlicht.
+## 2 Medienmitteilungen von Kommissionen des Kantonsrates 3 werden durch die Staatskanzlei veröffentlicht.
 
 ### § 5 <a id="art-5"></a>
 
@@ -76,7 +76,7 @@ Koordination zwischen Staatskanzlei und Departementen
 
 ## b. Über die Erteilung weiterer, mündlicher Informationen über die Verhandlungen des Regierungsrates, zusätzlich zu den Medienmitteilungen, verständigt sich die Staatskanzlei in wichtigen Fällen mit dem sachlich zuständigen Departement.
 
-## c. Damit nicht mehrere Medienkonferenzen auf den gleichen Zeitpunkt angesetzt werden und um zu vermeiden, dass Medienkonferenzen mit Sessionen des Grossen Rates oder andern Veranstaltungen, über welche Medien zu berichten haben, zusammentreffen, setzen sich die Departemente und Dienststellen mit dem Informationschef oder der Informationschefin der Staatskanzlei in Verbindung. Die Staatskanzlei führt zur Koordination der Medienkonferenzen eine Terminkontrolle.
+## c. Damit nicht mehrere Medienkonferenzen auf den gleichen Zeitpunkt angesetzt werden und um zu vermeiden, dass Medienkonferenzen mit Sessionen des Kantonsrates oder andern Veranstaltungen, über welche Medien zu berichten haben, zusammentreffen, setzen sich die Departemente und Dienststellen mit dem Informationschef oder der Informationschefin der Staatskanzlei in Verbindung. Die Staatskanzlei führt zur Koordination der Medienkonferenzen eine Terminkontrolle.
 
 ## III. Information
 
@@ -88,9 +88,9 @@ Geschäfte des Regierungsrates
 
 ### § 8 <a id="art-8"></a>
 
-Beratungsunterlagen des Grossen Rates
+Beratungsunterlagen des Kantonsrates
 
-## Die Beratungsunterlagen des Grossen Rates werden den Ratsmitgliedern und den Informationsempfängerinnen und -empfängern von der Staatskanzlei in der Regel gleichzeitig zugestellt.
+## Die Beratungsunterlagen des Kantonsrates werden den Ratsmitgliedern und den Informationsempfängerinnen und -empfängern von der Staatskanzlei in der Regel gleichzeitig zugestellt.
 
 ### § 9 <a id="art-9"></a>
 
@@ -164,13 +164,13 @@ Zustellungen
 
 ## 1 Akkreditierten werden alle Medienmitteilungen des Regierungsrates und der kantonalen Verwaltung sowie sämtliche Einladungen zu Medienkonferenzen und zu Veranstaltungen, zu denen die Medien eingeladen werden, zugestellt. Vorbehalten bleiben Einladungen zu Informationsgesprächen gemäss § 9 sowie Mitteilungen, die nur eine begrenzte Zielgruppe oder nur eine bestimmte Region betreffen.
 
-## 2 Die Beratungsunterlagen des Grossen Rates werden auf Gesuch zugestellt. Das Gesuch ist bei der Staatskanzlei einzureichen.
+## 2 Die Beratungsunterlagen des Kantonsrates werden auf Gesuch zugestellt. Das Gesuch ist bei der Staatskanzlei einzureichen.
 
 ### § 17 <a id="art-17"></a>
 
 Weitere Interessentinnen und Interessenten
 
-## 1 Auf Gesuch werden die Medienaussendungen und die Beratungsunterlagen des Grossen Rates nach Ermessen der Staatskanzlei auch Partei- und Verbandssekretariaten, Bibliotheken und Archiven sowie andern Institutionen und Personen zugestellt, die daran ein erhebliches Interesse haben.
+## 1 Auf Gesuch werden die Medienaussendungen und die Beratungsunterlagen des Kantonsrates nach Ermessen der Staatskanzlei auch Partei- und Verbandssekretariaten, Bibliotheken und Archiven sowie andern Institutionen und Personen zugestellt, die daran ein erhebliches Interesse haben.
 
 ## 2 Die Einladungen zu Medienkonferenzen und Informationsgesprächen sowie zu Veranstaltungen, über welche die Medien berichten sollen, werden den Interessentinnen und Interessenten gemäss Absatz 1 ausschliesslich zur Information zugestellt und gelten nicht als Einladungen zur Teilnahme.
 
@@ -188,7 +188,9 @@ Verzeichnis der Informationsempfängerinnen und -empfänger
 
 Aufhebung der bisherigen Richtlinien
 
-## Die Richtlinien für die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 23. April 1991 3 werden aufgehoben.
+## Die Richtlinien für die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung
+
+## (Informationsrichtlinien) vom 23. April 1991 4 werden aufgehoben.
 
 ### § 20 <a id="art-20"></a>
 
@@ -210,4 +212,6 @@ Inkrafttreten
 
 2 Fassung gemäss Änderung vom 16. Januar 2004, in Kraft seit dem 1. Januar 2004 (G 2004 19).
 
-3 K 1991 1098 Tabelle der Änderungen des Reglements über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November 1997 (G 1997 417)
+3 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 4, 6, 8, 16 und 17 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
+4 K 1991 1098 Tabelle der Änderungen des Reglements über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November 1997 (G 1997 417)

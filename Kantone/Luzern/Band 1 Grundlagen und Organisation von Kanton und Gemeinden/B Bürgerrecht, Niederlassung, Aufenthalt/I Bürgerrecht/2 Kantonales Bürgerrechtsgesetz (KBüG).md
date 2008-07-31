@@ -4,7 +4,7 @@ nr: "2"
 title: "Kantonales Bürgerrechtsgesetz"
 short: "KBüG"
 link: "https://srl.lu.ch/app/de/texts_of_law/2"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2017-05-15"
 in_force_since: "2005-01-01"
@@ -17,9 +17,7 @@ source_format: "pdf"
 
 ## Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf § 48 der Staatsverfassung 1 und auf die Artikel 6 Absatz 2 und 29 Absatz 2 des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts 2 ,
-
-## nach Einsicht in die Botschaften des Regierungsrates vom 15. Dezember 1992 und vom 3. Mai 1994 3 ,
+## nach Einsicht in die Botschaften des Regierungsrates vom 15. Dezember 1992 und vom 3. Mai 1994 1 , 2
 
 ## beschliesst:
 
@@ -33,11 +31,11 @@ Begriffsbestimmungen
 
 ## a. Kantonsbürgerrecht: Bürgerrecht des Kantons Luzern,
 
-## b. Gemeindebürgerrecht: Bürgerrecht in einer luzernischen Bürgergemeinde oder, wo diese aufgelöst ist, in einer luzernischen Einwohnergemeinde, 4 
+## b. Gemeindebürgerrecht: Bürgerrecht in einer luzernischen Einwohnergemeinde, 4
 
 ## c. Korporationsbürgerrecht: Bürgerrecht in einer luzernischen Personalkorporationsgemeinde,
 
-## d. Gemeinden sind die Bürgergemeinden oder, wo diese aufgelöst sind, die Einwohnergemeinden, 4
+## d. Gemeinden sind die Einwohnergemeinden, 4
 
 ## e. Bundesgesetz: Bundesgesetz über Erwerb und Verlust des Schweizer Bürgerrechts vom 29. September 1952 5 .
 
@@ -199,9 +197,7 @@ Einbürgerung in einem andern Kanton
 
 ## b. die luzernischen Gemeindebürgerrechte bis auf eines, wenn ihnen mit diesem zusammen mehr als zwei Gemeindebürgerrechte verbleiben.
 
-## 2 Personen, die nach Absatz 1b luzernische Gemeindebürgerrechte verlieren, können innert 30 Tagen
-
-## erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen. Die Erklärung ist gegenüber dieser Gemeinde abzugeben. 13 
+## 2 Personen, die nach Absatz 1b luzernische Gemeindebürgerrechte verlieren, können innert 30 Tagen erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen. Die Erklärung ist gegenüber dieser Gemeinde abzugeben. 13 
 
 ## 3 Bleibt die Erklärung im Sinn des Absatzes 2 aus, verbleibt jenes luzernische Gemeindebürgerrecht, das zuletzt erworben wurde.
 
@@ -307,7 +303,7 @@ Zuständigkeiten
 
 ## a. die Gemeindeversammlung für die Zusicherung des Gemeindebürgerrechts an ausländische Gesuchsteller und Gesuchstellerinnen gemäss § 13;
 
-## b. der Gemeinde- oder der Bürgerrat für die
+## b. der Gemeinderat für die
 
 ## – Erteilung des Gemeindebürgerrechts an schweizerische Gesuchsteller und Gesuchstellerinnen gemäss § 12,
 
@@ -329,11 +325,9 @@ Zuständigkeiten
 
 ## – Nichtigerklärung nach Artikel 41 Absatz 2 des Bundesgesetzes.
 
-## 2 Die Stimmberechtigten können das Recht auf Erteilung des Gemeindebürgerrechts gemäss den Unterabsätzen 1a und b ganz oder teilweise dem Gemeinde- oder dem Bürgerrat, der Gemeindeversammlung, dem Gemeindeparlament oder einer durch die Gemeinde geschaffenen Kommission übertragen.
+## 2 Die Stimmberechtigten können das Recht auf Erteilung des Gemeindebürgerrechts gemäss den Unterabsätzen 1a und b ganz oder teilweise dem Gemeinderat, der Gemeindeversammlung, dem Gemeindeparlament oder einer durch die Gemeinde geschaffenen Kommission übertragen. 17 
 
-## 3 Die Stimmberechtigten können das Recht auf Erteilung des Korporationsbürgerrechts gemäss Unterabsatz
-
-## 1c der Korporationsversammlung oder einer durch die Korporationsgemeinde geschaffenen Kommission übertragen.
+## 3 Die Stimmberechtigten können das Recht auf Erteilung des Korporationsbürgerrechts gemäss Unterabsatz 1c der Korporationsversammlung oder einer durch die Korporationsgemeinde geschaffenen Kommission übertragen.
 
 ### § 31 <a id="art-31"></a>
 
@@ -373,7 +367,7 @@ Akteneinsicht
 
 Verfahrensordnung
 
-## 1 Soweit das Justiz- und Sicherheitsdepartement, der Gemeinderat, der Bürgerrat, der Korporationsrat oder eine Kommission gemäss § 30 Absätze 2 und 3 gestützt auf dieses Gesetz entscheiden, ist das Verwaltungsrechtspflegegesetz sinngemäss anwendbar.
+## 1 Soweit das Justiz- und Sicherheitsdepartement, der Gemeinderat, der Korporationsrat oder eine Kommission gemäss § 30 Absätze 2 und 3 gestützt auf dieses Gesetz entscheiden, ist das Verwaltungsrechtspflegegesetz sinngemäss anwendbar. 19 
 
 ## 2 Gegen Entscheide aufgrund dieses Gesetzes ist die Verwaltungsgerichtsbeschwerde ausgeschlossen.
 
@@ -389,13 +383,13 @@ Verordnungsrecht
 
 Aufhebung von Erlassen
 
-## Alle diesem Gesetz widersprechenden Vorschriften, insbesondere das Bürgerrechtsgesetz vom 29. Dezember 1922 19 und die sich darauf beziehende Verordnung 20 , sowie das Gesetz über die Einführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 9. Oktober 1956 21 werden aufgehoben.
+## Alle diesem Gesetz widersprechenden Vorschriften, insbesondere das Bürgerrechtsgesetz vom 29. Dezember 1922 20 und die sich darauf beziehende Verordnung 21 , sowie das Gesetz über die Einführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 9. Oktober 1956 22 werden aufgehoben.
 
 ### § 38 <a id="art-38"></a>
 
 Änderung des Gemeindegesetzes
 
-## Das Gemeindegesetz vom 9. Oktober 1962 22 wird wie folgt geändert:
+## Das Gemeindegesetz vom 9. Oktober 1962 23 wird wie folgt geändert:
 
 ## § 40 Unterabsatz 1d <a id="art-40"></a>
 
@@ -417,7 +411,7 @@ Hängige Gesuche
 
 Inkrafttreten
 
-## Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum 23 .
+## Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum 24 .
 
 ## Luzern, 21. November 1994
 
@@ -429,13 +423,11 @@ Inkrafttreten
 
 \* K 1994 3261 und G 1995 21
 
-1 SRL Nr. 1
+1 GR 1993 98 und 1994 765
 
-2 SR 141.0
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
-3 GR 1993 98 und 1994 765
-
-4 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+4 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
 5 SR 141.0
 
@@ -461,19 +453,21 @@ Inkrafttreten
 
 16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-17 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
+17 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
 18 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
 
-19G X 487 (SRL Nr. 2)
+19 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
-20 V XV 647 (SRL Nr. 3)
+20 G X 487 (SRL Nr. 2)
 
-21 G XV 164 (SRL Nr. 4)
+21 V XV 647 (SRL Nr. 3)
 
-22 SRL Nr. 150
+22 G XV 164 (SRL Nr. 4)
 
-23 Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325). Tabelle der Änderungen des Bürgerrechtsgesetzes vom 21. November 1994 (G 1995 21)
+23 SRL Nr. 150
+
+24 Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325). Tabelle der Änderungen des Bürgerrechtsgesetzes vom 21. November 1994 (G 1995 21)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
@@ -485,3 +479,7 @@ Inkrafttreten
 | 3. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 11, 14, 16, 17, 19, | geändert |
 
 20, 27, 28
+
+| 4. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+|---|---|---|---|---|---|---|
+| 5. | Änderung | 28. 4. 08 | K 2008 1187 | G 2008 294 | §§ 1, 30, 35 | geändert |

@@ -4,7 +4,7 @@ nr: "725"
 title: "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Kantonales Jagdgesetz, KJSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/725"
-version_date: "2008-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2004-04-01"
@@ -17,9 +17,7 @@ source_format: "pdf"
 
 ## Der Grosse Rat des Kantons Luzern,
 
-## gestützt auf die Artikel 3, 4 Absatz 3, 5 Absätze 4 und 5, 6 Absatz 1, 7 Absätze 2, 4 und 5, 11 Absatz 4, 12, 13 Absatz 2, 14 Absätze 1 und 2, 18 Absatz 5, 20 Absatz 3, 25 Absatz 1, 28 Absatz 1 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 20. Juni 1986 1 ,
-
-## nach Einsicht in die Botschaft des Regierungsrates vom 30. September 1988 2 ,
+## nach Einsicht in die Botschaft des Regierungsrates vom 30. September 1988 1 , 2
 
 ## beschliesst:
 
@@ -145,7 +143,9 @@ Jagdpachtzins
 
 ## 2 Die zuständige Dienststelle kann bei Veränderung eines Jagdreviers den Jagdpachtzins während der Jagdpachtdauer ermässigen. 10 
 
-## 3 Bei behördlich angeordneter Verlängerung der Schonzeit oder Einschränkung der Liste der jagdbaren Arten und bei kantonal verfügter Reduktion oder Regulierung von Wildbeständen besteht kein Anspruch auf Ermässigung oder Erlass des Jagdpachtzinses.
+## 3 Bei behördlich angeordneter Verlängerung der Schonzeit oder Einschränkung der Liste der jagdbaren Arten
+
+## und bei kantonal verfügter Reduktion oder Regulierung von Wildbeständen besteht kein Anspruch auf Ermässigung oder Erlass des Jagdpachtzinses.
 
 ## 4 Der Jagdpachtzins fällt zu einem Drittel an den Kanton und zu zwei Dritteln an die Einwohnergemeinden, in denen das Jagdrevier liegt.
 
@@ -363,7 +363,7 @@ Organe
 
 Gemeinsame Vorschriften
 
-## 1 Jagdaufseher und Wildhüter müssen Schweizer Bürger sein und einen Jahresjagdpass haben. Sie sind vom Amtsstatthalter zu vereidigen.
+## 1 Jagdaufseher und Wildhüter müssen Schweizer Bürger sein und einen Jahresjagdpass haben. 25a
 
 ## 2 Die Organe der Jagdaufsicht überwachen in ihren Jagdrevieren die Befolgung der bundes- und kantonalrechtlichen Jagdvorschriften. Die Polizei- und Forstorgane des Kantons und der Gemeinden unterstützen sie in diesen Aufgaben.
 
@@ -387,9 +387,7 @@ Vorbehalt von Bundesrecht
 
 § 40 27         Abschuss geschützter Tiere
 
-## 1 Die zuständige Dienststelle kann mit Zustimmung des Bundes den Abschuss geschützter Tiere anordnen, soweit der Schutz der Lebensräume, die Erhaltung der Artenvielfalt oder die Gefahr erheblicher Schäden
-
-## wegen zu hoher Wildbestände eine solche Massnahme erfordert.
+## 1 Die zuständige Dienststelle kann mit Zustimmung des Bundes den Abschuss geschützter Tiere anordnen, soweit der Schutz der Lebensräume, die Erhaltung der Artenvielfalt oder die Gefahr erheblicher Schäden wegen zu hoher Wildbestände eine solche Massnahme erfordert.
 
 ## 2 Sie erlässt Weisungen über die Durchführung.
 
@@ -513,9 +511,7 @@ Schadenermittlung im Streitfall
 
 ## § 53 31 <a id="art-53"></a>
 
-## 1 Das zuständige Departement legt die Massnahmen fest, durch welche die Bevölkerung über die
-
-## Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren Schutz informiert wird.
+## 1 Das zuständige Departement legt die Massnahmen fest, durch welche die Bevölkerung über die Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren Schutz informiert wird.
 
 ## 2 Es erlässt die erforderlichen Weisungen für die Aus- und Weiterbildung der Wildschutzorgane und der Jäger und kann einschlägige Kurse durchführen oder fachkundige Organisationen damit betrauen.
 
@@ -565,7 +561,9 @@ Verwendung
 
 ## § 57 34 <a id="art-57"></a>
 
-## 1 Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 35 angefochten werden. Vorbehalten bleibt § 52.
+## 1 Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes
+
+## über die Verwaltungsrechtspflege vom 3. Juli 1972 35 angefochten werden. Vorbehalten bleibt § 52.
 
 ## 2 Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen gegen Entscheide und Beschlüsse nach den §§ 4 Absatz 2, 5 Absatz 1, 16, 22 Absatz 2, 31 und 45 Absatz 1 dieses Gesetzes.
 
@@ -613,9 +611,9 @@ Inkrafttreten
 
 \* K 1989 2304 und G 1990 365. Vom Bundesrat am 28. Juni 1990 genehmigt.
 
-1 SR 922.0
+1 GR 1988 985
 
-2 GR 1988 985
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
 3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
@@ -665,7 +663,9 @@ Inkrafttreten
 
 25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
-26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97). 27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+25a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 287). 26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
@@ -709,5 +709,7 @@ Inkrafttreten
 
 ordnung, Änderung
 
-| 4. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 11, 46 | geändert |
+| 3. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 11, 46 | geändert |
 |---|---|---|---|---|---|---|
+| 4. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
+| 5. | Änderung | 28. 4. 08 | K 2008 1176 | G 2008 287 | § 37 | geändert |

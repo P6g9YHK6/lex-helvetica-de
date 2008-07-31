@@ -4,7 +4,7 @@ nr: "885"
 title: "Gesetz über die Familienzulagen"
 short: "Kantonales Familienzulagengesetz, FZG"
 link: "https://srl.lu.ch/app/de/texts_of_law/885"
-version_date: "2007-01-01"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2008-09-08"
 in_force_since: "2001-01-01"
@@ -49,7 +49,9 @@ Ausnahmen von der Unterstellung
 
 ## a. die eidgenössischen Gerichte, Anstalten, Verwaltungen und Betriebe,
 
-## b. die landwirtschaftlichen Arbeitgeber, die dem Bundesgesetz über die Familienzulagen in der Landwirtschaft unterstehen.
+## b. die landwirtschaftlichen Arbeitgeber, die dem Bundesgesetz über die Familienzulagen in der
+
+## Landwirtschaft unterstehen.
 
 ## II. Familienzulagen für Arbeitnehmer
 
@@ -67,7 +69,7 @@ Ausnahmen von der Unterstellung
 
 ## d. eine monatliche Ausbildungszulage von 225 Franken vom 16. bis zum vollendeten 25. Altersjahr.
 
-## 2 Der Grosse Rat kann diese Ansätze durch Grossratsbeschluss periodisch der wirtschaftlichen Entwicklung und der Entwicklung der Familienzulagen in andern Kantonen anpassen.
+## 2 Der Kantonsrat 5a kann diese Ansätze durch Kantonsratsbeschluss 5b periodisch der wirtschaftlichen Entwicklung und der Entwicklung der Familienzulagen in andern Kantonen anpassen.
 
 ### § 5 <a id="art-5"></a>
 
@@ -77,7 +79,7 @@ Anspruch auf Geburtszulage 6
 
 ## 2 Nichterwerbstätige alleinstehende Mütter haben Anspruch auf die Geburtszulage, wenn sie bis neun Monate vor der Geburt bei einem diesem Gesetz unterstellten Arbeitgeber beschäftigt waren. 6 
 
-<sup>3</sup> Arbeitslose, deren letzter Arbeitgeber dem Gesetz unterstand, haben Anspruch auf die Geburtszulage, wenn sie im Zeitpunkt der Geburt des Kindes Leistungen aufgrund des Bundesgesetzes über die Arbeitslosenversicherung und Insolvenzentschädigung 7   beziehen. 8
+## 3 Arbeitslose, deren letzter Arbeitgeber dem Gesetz unterstand, haben Anspruch auf die Geburtszulage, wenn sie im Zeitpunkt der Geburt des Kindes Leistungen aufgrund des Bundesgesetzes über die Arbeitslosenversicherung und Insolvenzentschädigung 7 beziehen. 8
 
 ## 4 Die Geburtszulage wird von der Familienausgleichskasse ausbezahlt, die im Zeitpunkt der Geburt für die Entrichtung der Kinderzulage zuständig ist, bzw. von der Familienausgleichskasse des letzten Arbeitgebers; sind mehrere Kassen nach diesem Gesetz zuständig, so entrichten sie die auf sie entfallenden Teilzulagen. 8 
 
@@ -131,7 +133,7 @@ Anspruchsberechtigung
 
 ## 2 Teilzeitlich Beschäftigten werden Teilzulagen nach Massgabe der geleisteten Arbeitszeit ausgerichtet.
 
-## 3 Teilzeitlich Beschäftigten, unter deren Obhut das Kind steht und die dieses allein erziehen, wird die volle Zulage ausgerichtet, wenn sie aufgrund eines ununterbrochenen Arbeitsverhältnisses während mindestens eines Fünftels der branchenüblichen Arbeitszeit erwerbstätig sind.
+## 3 Teilzeitlich Beschäftigten, unter deren Obhut das Kind steht und die dieses allein er-ziehen, wird die volle Zulage ausgerichtet, wenn sie aufgrund eines ununterbrochenen Arbeitsverhältnisses während mindestens eines Fünftels der branchenüblichen Arbeitszeit erwerbstätig sind.
 
 § 10 14         Dauer der Bezugsberechtigung
 
@@ -269,15 +271,13 @@ Organisation
 
 ## 2 Die Geschäfte der Familienausgleichskasse des Kantons Luzern werden von der Ausgleichskasse Luzern als übertragene Aufgabe geführt; alle daraus entstehenden Aufwendungen sind der Ausgleichskasse Luzern zu vergüten.32 
 
-## 3 Rechnung und Jahresbericht der Familienausgleichskasse des Kantons Luzern werden vom Regierungsrat genehmigt und dem Grossen Rat zur Kenntnisnahme unterbreitet.
+## 3 Rechnung und Jahresbericht der Familienausgleichskasse des Kantons Luzern werden vom Regierungsrat genehmigt und dem Kantonsrat zur Kenntnisnahme unterbreitet.
 
 § 21a 33       Zuständigkeit
 
 ## 1 Die Familienausgleichskasse des Kantons Luzern erfasst alle Arbeitgeber, für die nicht eine andere Kasse zuständig ist, alle diesem Gesetz unterstehenden Gerichte und öffentlichen Gemeinwesen mit ihren Verwaltungen, Betrieben und Anstalten sowie die übrigen Körperschaften des öffentlichen Rechts.
 
-## 2 Der Regierungsrat kann Arbeitgeber, die von einer in Absatz 1 genannten Institution regelmässig Beiträge
-
-## erhalten, der Familienausgleichskasse des Kantons Luzern anschliessen.
+## 2 Der Regierungsrat kann Arbeitgeber, die von einer in Absatz 1 genannten Institution regelmässig Beiträge erhalten, der Familienausgleichskasse des Kantons Luzern anschliessen.
 
 ### § 22 <a id="art-22"></a>
 
@@ -285,7 +285,7 @@ Beitrag und Leistungen
 
 ## 1 Zur Deckung ihrer Aufwendungen erhebt die Familienausgleichskasse des Kantons Luzern einen Arbeitgeberbeitrag von 2 Prozent der für die AHV massgebenden Lohnsumme. Der Regierungsrat kann den Beitrag bis auf 2,4 Prozent erhöhen, wenn dies zur Deckung der Aufwendungen der Kasse erforderlich ist, oder ihn angemessen herabsetzen, wenn der Reservefonds der Kasse mittelfristig 40 Prozent eines Jahresaufwands nicht unterschreitet. 34 
 
-## 2 Die Familienausgleichskasse des Kantons Luzern erbringt die von diesem Gesetz vorgeschriebenen Mindestleistungen. Der Grosse Rat kann durch Grossratsbeschluss die Ausrichtung höherer Leistungen festlegen, soweit dies die finanzielle Lage der Kasse ohne Erhöhung des Arbeitgeberbeitrages zulässt.
+## 2 Die Familienausgleichskasse des Kantons Luzern erbringt die von diesem Gesetz vorgeschriebenen Mindestleistungen. Der Kantonsrat kann durch Kantonsratsbeschluss die Ausrichtung höherer Leistungen festlegen, soweit dies die finanzielle Lage der Kasse ohne Erhöhung des Arbeitgeberbeitrages zulässt.
 
 ## 3 Die Familienausgleichskasse des Kantons Luzern äufnet zum Ausgleich allfälliger Schwankungen einen Reservefonds, der in der Regel den anderthalbfachen Jahresaufwand nicht überschreiten soll.
 
@@ -303,7 +303,9 @@ Abrechnungsstellen
 
 Familienausgleichskasse für Selbständigerwerbende
 
-## 1 Zur Ausrichtung von Familienzulagen an Selbständigerwerbende nichtlandwirtschaftlicher Berufe besteht die «Luzerner Familienausgleichskasse für Selbständigerwerbende» als öffentlich-rechtliche Anstalt mit Rechtspersönlichkeit.
+## 1 Zur Ausrichtung von Familienzulagen an Selbständigerwerbende nichtlandwirtschaftlicher Berufe besteht die «Luzerner Familienausgleichskasse für Selbständigerwerbende» als öffentlich-rechtliche Anstalt mit
+
+## Rechtspersönlichkeit.
 
 ## 2 Für die Leitung der Kasse wählt der Regierungsrat einen Kassenvorstand von sieben Mitgliedern, in dem die beitragsleistenden Kassen und die Bezugsberechtigten angemessen vertreten sind. Die Geschäfte der Kasse werden von der Ausgleichskasse Luzern als übertragene Aufgabe geführt; alle daraus entstehenden Aufwendungen sind der Ausgleichskasse Luzern zu vergüten. 35 
 
@@ -339,9 +341,7 @@ Finanzierung
 
 ## a. Beiträge der Bezugsberechtigten, deren Höhe auf Antrag des Kassenvorstands vom Regierungsrat bestimmt wird und die den halben Betrag der Zulage für Kinder bis 12 Jahre nicht übersteigen dürfen; 38 
 
-## b. jährliche Beiträge der Familienausgleichskassen in der Höhe von 0,06 Prozent der von ihren
-
-## angeschlossenen Arbeitgebern im Kanton Luzern ausgerichteten Lohnsumme;38
+## b. jährliche Beiträge der Familienausgleichskassen in der Höhe von 0,06 Prozent der von ihren angeschlossenen Arbeitgebern im Kanton Luzern ausgerichteten Lohnsumme;38 
 
 ## c. Mittel des Reservefonds.
 
@@ -425,9 +425,7 @@ Verfahren
 
 Auskunfts- und Schweigepflicht
 
-## 1 Personen, die Anspruch auf Familienzulagen erheben, die beitragspflichtigen Arbeitgeber sowie die Amtsstellen haben den Kassenorganen und der Aufsichtskommission die zur Durchführung des Gesetzes
-
-## erforderlichen Auskünfte unentgeltlich und wahrheitsgetreu zu erteilen. 45
+## 1 Personen, die Anspruch auf Familienzulagen erheben, die beitragspflichtigen Arbeitgeber sowie die Amtsstellen haben den Kassenorganen und der Aufsichtskommission die zur Durchführung des Gesetzes erforderlichen Auskünfte unentgeltlich und wahrheitsgetreu zu erteilen. 45 
 
 ## 2 Die Personen, die mit dem Vollzug dieses Gesetzes betraut sind, haben über ihre Wahrnehmungen Verschwiegenheit zu bewahren.
 
@@ -489,6 +487,10 @@ Inkrafttreten, Aufhebung bisheriger Erlasse
 
 5 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
 
+5a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 4, 21 und 22 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
+5b Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 4 und 22 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
+
 6 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
 
 7 SR 837.0
@@ -521,13 +523,13 @@ Inkrafttreten, Aufhebung bisheriger Erlasse
 
 20 SR 836.1
 
-21 Eingefügt durch Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
-
-22 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+21 Eingefügt durch Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409). 22 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
 
 23 Fassung gemäss Änderung vom 20. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1987 5).
 
-24 Gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409), wurden die Absätze 1 und 2 neu gefasst und Absatz 3 eingefügt. 25 SR 831.10
+24 Gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409), wurden die Absätze 1 und 2 neu gefasst und Absatz 3 eingefügt.
+
+25 SR 831.10
 
 26 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 G 1994 409).
 

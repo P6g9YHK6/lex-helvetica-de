@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2008-02-15"
+version_date: "2008-08-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -37,13 +37,15 @@ A. Zuständigkeit im allgemeinen 2
 
 § 2 4            B. Zusammensetzung und Wahl
 
-### 1 Der Grosse Rat bestimmt die Zahl der vollamtlichen Mitglieder, die Zahl und den Beschäftigungsgrad der hauptamtlichen Mitglieder sowie die Zahl der Ersatzleute des Obergerichts durch Grossratsbeschluss. 5 
+### 1 Der Kantonsrat 4a bestimmt die Zahl der vollamtlichen Mitglieder, die Zahl und den Beschäftigungsgrad der hauptamtlichen Mitglieder sowie die Zahl der Ersatzleute des Obergerichts durch Kantonsratsbeschluss
 
-### 2 Die Wahl erfolgt nach § 74 der Staatsverfassung 6 auf eine Amtsdauer von vier Jahren. 7
+4b  . 5
 
-### 3 Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten Mitglieder und Ersatzleute des Obergerichts treten ihr Amt am 1. Juni nach der Wahl an. 8 
+### 2 Der Kantonsrat wählt die Mitglieder und die Ersatzleute des Obergerichts auf eine Amtsdauer von vier Jahren (§§ 30, 31 und 44 Abs. 1e der Kantonsverfassung 6 ). Aus den Mitgliedern wählt er einen Präsidenten und einen Vizepräsidenten auf eine Amtsdauer von zwei Jahren. 7 
 
-### 4 Das Obergericht kann sich vor der Wahl von Ersatzleuten zu seinen Bedürfnissen (fachspezifische Anforderungen, zeitliche Verfügbarkeit usw.) gegenüber dem Grossen Rat äussern. 9 
+### 3 Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Kantonsrates 4a statt. Die neugewählten Mitglieder und Ersatzleute des Obergerichts treten ihr Amt am 1. Juni nach der Wahl an. 8 
+
+### 4 Das Obergericht kann sich vor der Wahl von Ersatzleuten zu seinen Bedürfnissen (fachspezifische Anforderungen, zeitliche Verfügbarkeit usw.) gegenüber dem Kantonsrat 4a äussern. 9 
 
 ### 5 Das Gesamtgericht kann das Pensum der Mitglieder des Gerichts mit deren Zustimmung im Umfang von maximal 20 Stellenprozenten bis höchstens zum Ende der laufenden Amtsperiode ändern. Die Summe der Stellenprozente der Mitglieder des Gerichts darf dadurch nicht erhöht werden. 9a 
 
@@ -51,7 +53,7 @@ A. Zuständigkeit im allgemeinen 2
 
 ### 1 Die Mitglieder des Obergerichts dürfen keine andere Erwerbstätigkeit ausüben und weder der kantonalen noch einer kommunalen Legislative oder Exekutive angehören.
 
-### 2 Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission 11 des Grossen Rates durch Zustellung sämtlicher Entscheide.
+### 2 Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission 11 des Kantonsrates durch Zustellung sämtlicher Entscheide.
 
 ### 3 Durch die Nebenerwerbstätigkeit dürfen die Unabhängigkeit und die Vertrauenswürdigkeit des Richters nicht beeinträchtigt werden. Ausgeschlossen ist insbesondere die Tätigkeit als Anwalt, Sachwalter, Treuhänder, Notar oder ähnliches sowie als Mitarbeiter in der kantonalen Verwaltung.
 
@@ -105,11 +107,13 @@ A. Zuständigkeit
 
 B. Zusammensetzung und Wahl 19
 
-### 1 Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der Kriminalgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Grossratsbeschluss. Das Kriminalgericht legt den Beschäftigungsgrad der haupt- und der nebenamtlichen Mitglieder vor der erstmaligen Wahl fest. 20 
+### 1 Der Kantonsrat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der Kriminalgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Kantonsratsbeschluss. Das Kriminalgericht legt den Beschäftigungsgrad der haupt- und der nebenamtlichen Mitglieder vor der erstmaligen Wahl fest. 20 
 
-### 2 Die Wahl erfolgt gemäss § 80 der Staatsverfassung 21 . 19
+### 2 Der Kantonsrat wählt die Mitglieder und die Ersatzleute des Kriminalgerichts auf eine Amtsdauer von vier Jahren (§§ 30, 31 und 44 Abs. 1e der Kantonsverfassung). Aus den Mitgliedern wählt er einen Präsidenten.
 
-### 3 Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten Mitglieder und Ersatzleute des Kriminalgerichts treten ihr Amt am 1. Juni nach der Wahl an. 19 
+21
+
+### 3 Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Kantonsrates statt. Die neugewählten Mitglieder und Ersatzleute des Kriminalgerichts treten ihr Amt am 1. Juni nach der Wahl an. 19 
 
 ### 4 Den Mitgliedern ist die Ausübung des Anwaltsberufes vor diesem Gerichte untersagt. 19
 
@@ -131,7 +135,7 @@ B. Zusammensetzung und Wahl 19
 
 A. Gerichtsbezirke und Hauptorte
 
-### Der Kanton ist in sechs Gerichtsbezirke eingeteilt, als:
+### 1 Der Kanton ist in sechs Gerichtsbezirke eingeteilt, als:
 
 ### 1. Gerichtsbezirk Luzern-Stadt, bestehend aus der Stadtgemeinde Luzern.
 
@@ -157,6 +161,10 @@ A. Gerichtsbezirke und Hauptorte
 
 ### Hauptort Entlebuch.
 
+### 2 Bei Vereinigungen oder Aufteilungen von Gemeinden regelt der Kantonsrat durch Kantonsratsbeschluss,
+
+### welchem Gerichtsbezirk diese Gemeinden zuzuteilen sind. 25a
+
 § 17 26         B. Zusammensetzung I. Anzahl und Wahl der Richter
 
 ### 1 In jedem Gerichtsbezirk besteht ein Amtsgericht mit
@@ -167,13 +175,13 @@ A. Gerichtsbezirke und Hauptorte
 
 ### c. einem bis fünf Ersatzmitgliedern 27 .
 
-### 2 Die Neuwahl findet jeweils im ersten Jahr nach der Neuwahl des Grossen Rates statt. 28
+### 2 Der Kantonsrat wählt die Mitglieder und die Ersatzmitglieder der Amtsgerichte auf eine Amtsdauer von vier Jahren (§§ 30, 31 und 44 Abs. 1e der Kantonsverfassung). Aus den Mitgliedern wählt er den oder die Präsidenten. 28 
 
-### 3 Der Grosse Rat bestimmt für jedes Amtsgericht die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der Amtsgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Grossratsbeschluss. Er legt auch den Beginn der ordentlichen Amtsdauer fest. Das Amtsgericht legt den Beschäftigungsgrad der haupt- und der nebenamtlichen Mitglieder vor der erstmaligen Wahl fest. 28a 
+### 3 Die Neuwahl findet jeweils im ersten Jahr nach der Neuwahl des Kantonsrates statt. 28
 
-### 4 Die Stimmberechtigten des Gerichtsbezirks wählen die Mitglieder, Amtsgerichtspräsidenten und Ersatzmitglieder des Gerichts auf eine Amtsdauer von vier Jahren. 29
+### 4 Der Kantonsrat bestimmt für jedes Amtsgericht die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der Amtsgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Kantonsratsbeschluss. Er legt auch den Beginn der ordentlichen Amtsdauer fest. Das Amtsgericht legt den Beschäftigungsgrad der haupt- und der nebenamtlichen Mitglieder vor der erstmaligen Wahl fest. 28 
 
-### 5 Das Amtsgericht kann den Beschäftigungsgrad seiner Mitglieder mit deren Zustimmung bis höchstens zum Ende der laufenden Amtsperiode ändern. 28a 
+### 5 Das Amtsgericht kann den Beschäftigungsgrad seiner Mitglieder mit deren Zustimmung bis höchstens zum Ende der laufenden Amtsperiode ändern. 29 
 
 § 17bis 30      II. Zuständigkeit
 
@@ -185,7 +193,9 @@ A. Gerichtsbezirke und Hauptorte
 
 ### 1 Ein Amtsgericht besteht aus mindestens zwei Abteilungen; diese entscheiden unter der Leitung eines Präsidenten in Dreierbesetzung. Als Instruktionsrichter amtet der Präsident oder ein von ihm bezeichnetes Mitglied der Abteilung. Jeder Präsident ist zudem Einzelrichter.
 
-### 2 Jedes Amtsgericht konstituiert sich selbst. Es wählt einen Präsidenten als Geschäftsleiter und einen Vizepräsidenten. Im übrigen nimmt es alle ihm nach Gesetz zustehenden Wahlen vor und erlässt die administrativen Verfügungen, die in seiner Kompetenz liegen. 
+### 2 Jedes Amtsgericht konstituiert sich selbst. Es wählt einen Präsidenten als Geschäftsleiter und einen Vizepräsidenten. Im übrigen nimmt es alle ihm nach Gesetz zustehenden Wahlen vor und erlässt die
+
+### administrativen Verfügungen, die in seiner Kompetenz liegen.
 
 § 17quater 32     b. Vertretung
 
@@ -223,7 +233,9 @@ IV. Unvereinbarkeit
 
 V. Gerichtsschreiber 37a
 
-### 1 Für die Wählbarkeit der Gerichtsschreiber wird der Ausweis über die erforderlichen Kenntnisse und Fähigkeiten verlangt; dieser Ausweis wird vom Obergericht erteilt.
+### 1 Für die Wählbarkeit der Gerichtsschreiber wird der Ausweis über die erforderlichen Kenntnisse und
+
+### Fähigkeiten verlangt; dieser Ausweis wird vom Obergericht erteilt.
 
 ### 2 In der Regel haben die Bewerber um Gerichtsschreiberstellen sich einer Prüfung zu unterziehen; hierüber erlässt das Obergericht ein Reglement.
 
@@ -441,7 +453,9 @@ A. Friedensrichterkreise
 
 ### 9. Marbach.
 
-### 2 Der Grosse Rat kann auf Begehren der beteiligten Gemeinden durch Dekret Friedensrichterkreise, die aus mehreren Gemeinden bestehen, gemeindeweise aufteilen und mehrere Gemeinden zu einem gemeinsamen Friedensrichterkreis vereinigen. 44 
+### 2 Der Kantonsrat kann auf Begehren der beteiligten Gemeinden durch Kantonsratsbeschluss Friedensrichterkreise, die aus mehreren Gemeinden bestehen, gemeindeweise aufteilen und mehrere Gemeinden zu einem gemeinsamen Friedensrichterkreis vereinigen. 44a 
+
+### 3 Bei Vereinigungen oder Aufteilungen von Gemeinden regelt er nach Anhörung der betroffenen Gemeinden durch Kantonsratsbeschluss, welchem Gerichtsbezirk die Gemeinden zuzuteilen sind. 44a 
 
 #### § 31 <a id="art-31"></a>
 
@@ -465,6 +479,8 @@ B. Wahl
 
 ### 2 Der Konkursbeamte wird vom Obergericht auf die Dauer von vier Jahren gewählt. Der gleiche Konkursbeamte kann für mehrere Kreise gewählt werden. 49 
 
+### 3 Bei Vereinigungen oder Aufteilungen von Gemeinden regelt der Kantonsrat durch Kantonsratsbeschluss, welchem Konkurskreis die Gemeinden zuzuteilen sind. 49a 
+
 ### § 33bis 50 <a id="art-33bis"></a>
 
 ## Sechster Abschnitt: Betreibungsämter
@@ -477,7 +493,9 @@ Betreibungsämter
 
 ### 2 Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem Betreibungskreis vereinigen. 51 
 
-### Absätze 3–5 51
+### 3 Der Regierungsrat kann bei Vereinigungen oder Aufteilungen von Gemeinden eine abweichende Regelung bewilligen. 51a 
+
+### Absätze 4 und 5 51
 
 ## Siebenter Abschnitt: Schlichtungsbehörde für Miete und Pacht 52
 
@@ -505,9 +523,9 @@ Betreibungsämter
 
 Beeidigung
 
-### Die Gerichtsbehörden werden beeidigt:
+### 1 Die Gerichtsbehörden werden beeidigt:
 
-### a. der Obergerichtspräsident vom Grossen Rate;
+### a. der Obergerichtspräsident vom Kantonsrate;
 
 ### b. die Präsidenten der untern Gerichte und die amtlichen Verteidiger vom Obergerichte; 59
 
@@ -515,9 +533,11 @@ Beeidigung
 
 ### d. die Friedensrichter, Betreibungsbeamten und Konkursbeamten vom Gerichtspräsidenten ihres Kreises.
 
+### 2 Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. 59a
+
 ## Zehnter Abschnitt: Führung 60
 
-§ 37bis 61      Leistungsauftrag
+§ 37bis 61                Leistungsauftrag
 
 ### 1 Das Obergericht und die ihm unterstellten Gerichte und Dienststellen, mit Ausnahme der Friedensrichter und der Betreibungsämter, geben sich jährlich je einen Leistungsauftrag. Die Leistungsaufträge der unterstellten Gerichte und Dienststellen sind vom Obergericht zu genehmigen.
 
@@ -533,27 +553,27 @@ Beeidigung
 
 ### d. die allgemeinen Rahmenbedingungen.
 
-### 4 Die Leistungsaufträge haben gegenüber dem Grossen Rat informativen Charakter, ausgenommen die Globalbudgets, die der Grosse Rat beschliesst.
+### 4 Die Leistungsaufträge haben gegenüber dem Kantonsrat informativen Charakter, ausgenommen die Globalbudgets, die der Kantonsrat beschliesst.
 
-§ 37ter 62      Leistungsgruppen
+§ 37ter 62               Leistungsgruppen
 
 ### Das Obergericht bestimmt die Zahl und die Zusammensetzung der Leistungsgruppen im Gerichtswesen mit Ausnahme der Verwaltungsgerichtsbarkeit.
 
-§ 37quater 62a       Organisationsübergreifende Leistungsgruppen
+§ 37quater 62a          Organisationsübergreifende Leistungsgruppen
 
 ### Gerichte und Dienststellen, die Leistungen für eine gemeinsame Leistungsgruppe erbringen, regeln das Zusammenwirken selber. Das Obergericht kann entsprechende Reglemente oder Weisungen erlassen.
 
 § 37quinquies 62b       Globalbudget
 
-### Das Obergericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Grossen Rates ein oder mehrere Globalbudgets für sich und die ihm unterstellten Gerichte und Dienststellen.
+### Das Obergericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Kantonsrates ein oder mehrere Globalbudgets für sich und die ihm unterstellten Gerichte und Dienststellen.
 
-§ 37sexies 62c        Controlling
+§ 37sexies 62c           Controlling
 
 ### Das Obergericht, die ihm unterstellten Dienststellen sowie die Koordinationsorgane der Leistungsgruppen nehmen das Controlling eigenständig wahr.
 
 ### Übergangsbestimmungen
 
-§ 38 63         Vor der Einführung des Grundbuchs 64
+§ 38 63                  Vor der Einführung des Grundbuchs 64
 
 ### Bis zur Einführung des Grundbuches gelten für das Handänderungs- und Hypothekarwesen folgende Bestimmungen:
 
@@ -571,9 +591,7 @@ Beeidigung
 
 ### 1 Anzahl und Wahl der Mitglieder und Ersatzleute des Obergerichts und der Amtsgerichte richten sich für die Amtsdauer 1993–1997 unter Vorbehalt von Absatz 2 nach bisherigem Recht.
 
-### 2 Scheidet ein Oberrichter oder Amtsrichter während der Amtsdauer 1993–1997 aus dem Amt aus oder ist in
-
-### dieser Zeit die Zahl der Mitglieder des Obergerichts oder eines Amtsgerichts zu erhöhen, fasst der Grosse Rat einen Beschluss gemäss § 17 Absatz 2.
+### 2 Scheidet ein Oberrichter oder Amtsrichter während der Amtsdauer 1993–1997 aus dem Amt aus oder ist in dieser Zeit die Zahl der Mitglieder des Obergerichts oder eines Amtsgerichts zu erhöhen, fasst der Kantonsrat einen Beschluss gemäss § 17 Absatz 2.
 
 § 40 67a        Amtsdauer bei den Erneuerungswahlen in den Jahren 2008 und 2009
 
@@ -587,7 +605,9 @@ Beeidigung
 
 Inkrafttreten I. Zeitpunkt
 
-### Dieses Gesetz findet Anwendung auf die Wahlen der Gerichtsbehörden für die Amtsperiode 1913/1917 und tritt im übrigen in Kraft auf den 1. Juli 1913.
+### Dieses Gesetz findet Anwendung auf die Wahlen der Gerichtsbehörden für die Amtsperiode 1913/1917 und
+
+### tritt im übrigen in Kraft auf den 1. Juli 1913.
 
 ### § 2 69 <a id="art-2"></a>
 
@@ -635,11 +655,15 @@ C. Vollziehung
 
 4 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 
+4a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 2 <sup>bis</sup>, 13, 17, 37, 37<sup>bis</sup>, 37<sup>quinquies</sup> und 39 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
+4b Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 13 und 17 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
+
 5 Gemäss Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173), wurde Absatz 1 neu gefasst und Absatz 4 eingefügt.
 
-6 SRL Nr. 1
+6 SRL Nr. 1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-7 Fassung gemäss Änderung vom 11. März 1997, in Kraft seit dem 1. Januar 1998  (G 1997 109).
+7 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 
 8 Gemäss Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurde Absatz 3 eingefügt.
 
@@ -667,25 +691,25 @@ C. Vollziehung
 
 19 Gemäss Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurden die Marginalie sowie die Absätze 2 und 3 neu gefasst und der bisherige Absatz 3 wird zu Absatz 4.
 
-20 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 1 neu gefasst und Absatz 5 wurde eingefügt.
-
-21 SRL Nr. 1
+20 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 1 neu gefasst und Absatz 5 wurde eingefügt. 21 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 
 22 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
 
-23 Fassung gemäss G über die Abänderung der Gerichtsorganisation und der Strafprozessordnung vom 26. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 618). 24 SRL Nr. 280
+23 Fassung gemäss G über die Abänderung der Gerichtsorganisation und der Strafprozessordnung vom 26. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 618).
+
+24 SRL Nr. 280
 
 25 Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+
+25a Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 
 26 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 
 27 Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 248).
 
-28 Gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1998 (G 1994 136), wurde ein neuer Absatz 2 eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
+28 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde ein neuer Absatz 2 eingefügt und die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. Der bisherige Absatz 4 wurde aufgehoben.
 
-28a Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 3 neu gefasst und Absatz 5 wurde eingefügt.
-
-29 Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 248).
+29 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 3 neu gefasst und Absatz 5 wurde eingefügt.
 
 30 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 
@@ -719,11 +743,11 @@ C. Vollziehung
 
 43 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
-43a Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben.
+43a Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben. 43b Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
 
-43b Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
+43c Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst.
 
-43c Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst. 43d Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
+43d Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
 
 43e Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 200).
 
@@ -735,6 +759,8 @@ C. Vollziehung
 
 44 Ziffer V von Absatz 1 und Absatz 2 in der Fassung gemäss G vom 13. Mai 1958, in Kraft seit dem 1. Juli 1958 (G XV 414).
 
+44a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt.
+
 45 Fassung gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1998 (G 1994 136).
 
 46 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
@@ -745,9 +771,13 @@ C. Vollziehung
 
 49 Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
 
+49a Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
+
 50 Aufgehoben durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
 
 51 Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die Absätze 3–5 aufgehoben.
+
+51a Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 
 52 Der Zwischentitel sowie § 35 wurden durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40) aufgehoben. Sie wurden gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229), neugefasst wieder eingefügt.
 
@@ -755,9 +785,7 @@ C. Vollziehung
 
 54 SRL Nr. 263
 
-55 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-
-56 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+55 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40). 56 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
 57 Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977 (SRL Nr. 275).
 
@@ -765,9 +793,13 @@ C. Vollziehung
 
 59 Fassung gemäss G vom 26. Januar 1970, in Kraft seit dem 1. Mai 1970 (G XVII 571).
 
+59a Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
+
 60 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
-61 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205). 62 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+61 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+62 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
 62a Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
@@ -787,7 +819,7 @@ C. Vollziehung
 
 67a Eingefügt durch Änderung vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106).
 
-68 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+68 Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben.
 
 69 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 
@@ -1021,4 +1053,12 @@ gung der Einwohnergemeinden Hohenrain und Lieli
 
 | 44. | Änderung | 10. 9. 07 | K 2007 2468 | G 2007 342 | § 29 | aufgehoben |
 |---|---|---|---|---|---|---|
-| 45. | Änderung | 3. 12. 07 | K 2007 3413 | G 2008 106 | § 40 | eingefügt |
+| 45. | G über die Vereini- 3. 12. 07 | K 2007 3408 | G 2008 101 | § 30 | geändert |
+
+gung der Einwohnergemeinden Beromünster und Gunzwil
+
+| 46. | Änderung | 3. 12. 07 | K 2007 3413 | G 2008 106 | § 40 | eingefügt |
+|---|---|---|---|---|---|---|
+| 47. | Änderung | 28. 4. 08 | K 2008 1168 | G 2008 278 | §§ 2, 13, 16, 17, 30, 33, | geändert |
+
+34, 37

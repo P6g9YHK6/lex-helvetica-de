@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [541](541%20Reglement%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%20TF%29.md) | Reglement der Theologischen Fakultät der Universität Luzern | Fakultätsreglement TF | 2003-01-01 | 2003-01-01 ([LU 2002-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1514/pdf_file)) |
 | [542](542%20Reglement%20der%20Kultur-%20und%20Sozialwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6%20%28Fakult%C3%A4tsreglement%20KSF%29.md) | Reglement der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern | Fakultätsreglement KSF | 2002-11-01 | 2007-09-01 ([LU 2007-38](https://srl.lu.ch/api/de/change_documents/file_dictionaries/813/pdf_file)) |
 | [543](543%20Dekret%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20klinischen%20Unterrichts%20am%20Kantonsspital%20Luzern.md) | Dekret über die Durchführung des klinischen Unterrichts am Kantonsspital Luzern |  | 1973-06-25 | 1973-09-09 |
-| [545](545%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20und%20die%20Gesundheitserziehung%20an%20den%20Schulen%20%281993%29.md) | Verordnung über den schulärztlichen Dienst und die Gesundheitserziehung an den Schulen |  | 1993-08-01 | 2003-07-01 |
 | [539a](539a%20Personalverordnung%20der%20Universit%C3%A4t%20Luzern.md) | Personalverordnung der Universität Luzern |  | 2006-01-01 | 2006-01-01 |
 | [539c](539c%20Statut%20der%20Universit%C3%A4t%20Luzern%20%28Universit%C3%A4tsstatut%29.md) | Statut der Universität Luzern | Universitätsstatut | 2005-10-01 | 2007-07-01 ([LU 2007-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/807/pdf_file)) |
 | [539d](539d%20Berufungsreglement%20der%20Universit%C3%A4t%20Luzern.md) | Berufungsreglement der Universität Luzern |  | 2006-11-01 | 2006-11-01 ([LU 2006-50](https://srl.lu.ch/api/de/change_documents/file_dictionaries/935/pdf_file)) |
