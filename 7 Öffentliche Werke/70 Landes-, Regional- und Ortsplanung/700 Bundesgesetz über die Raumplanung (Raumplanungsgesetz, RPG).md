@@ -3,8 +3,8 @@ sr: "700"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080101/de"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080801/de"
+version_date: "2008-08-01"
 type: "Bundesgesetz"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Raumplanungsgesetz, RPG)[^raumplanungsgesetz_rpg_1-1]
 
-vom 22. Juni 1979 (Stand am 1. Januar 2008)
+vom 22. Juni 1979 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -499,16 +499,21 @@ Bundesrecht
 
 ## 6. Titel: Schlussbestimmungen
 
-### Art. 35 Fristen für Richt- und Nutzungspläne <a id="art-35"></a>
+### Art. 35 Fristen für Nutzungspläne[^art_35-1] <a id="art-35"></a>
 
 <sup>1</sup> Die Kantone sorgen dafür, dass
 
-- a. die Richtpläne spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes vorliegen;
+- a. ...[^art_35-2]
 - b. die Nutzungspläne rechtzeitig erstellt werden, spätestens jedoch acht Jahre nach Inkrafttreten dieses Gesetzes vorliegen.
 
-<sup>2</sup> Der Bundesrat kann die Frist für Richtpläne ausnahmsweise verlängern.
+<sup>2</sup> …[^art_35-3]
 
-<sup>3</sup> Kantonale Richt- und Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben nach kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.
+<sup>3</sup> Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben nach kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.[^art_35-4]
+
+[^art_35-1]: Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121). 
+[^art_35-2]: Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121). 
+[^art_35-3]: Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121). 
+[^art_35-4]: Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121). 
 
 ### Art. 36 Einführende Massnahmen der Kantone <a id="art-36"></a>
 
@@ -534,19 +539,9 @@ Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich 
 
 [^art_37a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
 
-### Art. 38 Änderung des Gewässerschutzgesetzes <a id="art-38"></a>
+### Art. 38[^art_38-1] <a id="art-38"></a>
 
-Das Gewässerschutzgesetz vom 8. Oktober 1971[^art_38-1] wird wie folgt geändert:
-
-[^art_38-1]: [AS 1972 950, 1980 1796, 1982 1961, 1984 1122 Art. 66 Ziff. 3, 1985 660 Ziff. I 51, 1991 362 Ziff. II 402 857 Anhang Ziff. 19, 1992 288 Anhang Ziff. 32. AS 1992 1860 Art. 74] 
-
-### Art. 19 <a id="art-19-2"></a>
-
-…
-
-### Art. 20 <a id="art-20-2"></a>
-
-…
+[^art_38-1]: Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121). 
 
 ### Art. 39 Referendum und Inkrafttreten <a id="art-39"></a>
 
@@ -554,6 +549,6 @@ Das Gewässerschutzgesetz vom 8. Oktober 1971[^art_38-1] wird wie folgt geänder
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198048
+Datum des Inkrafttretens: 1. Januar 198052
 
-<sup>48</sup> BRB vom 14. Nov. 1979 (AS 1979 1582) 
+<sup>52</sup> BRB vom 14. Nov. 1979 (AS 1979 1582) 
