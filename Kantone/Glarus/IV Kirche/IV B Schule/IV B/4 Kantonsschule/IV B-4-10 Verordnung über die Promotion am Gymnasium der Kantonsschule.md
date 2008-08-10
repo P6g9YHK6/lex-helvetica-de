@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/4/10"
 title: "Verordnung über die Promotion am Gymnasium der Kantonsschule"
 link: "https://www.lexfind.ch/fe/de/tol/7046"
-version_date: "2006-08-01"
+version_date: "2008-08-11"
 type: "Verordnung"
 in_force_since: "2002-08-01"
 source_format: "pdf"
@@ -21,7 +21,7 @@ Kanton Glarus
 
 ## Der Regierungsrat, gestützt auf die Schulordnung der Kantonsschule[^der_regierungsrat-1],
 
-[^der_regierungsrat-1]: GS IV B/4/2 1.7.2007–32
+[^der_regierungsrat-1]: GS IV B/4/2 3.7.2008–33
 
 ## erlässt folgendes Reglement:
 
@@ -33,55 +33,25 @@ Kanton Glarus
 
 ### 1 Die Lernenden der 1. bis 3. Klassen erhalten auf Ende des Semesters ein Zeugnis, welches über die Leistungen im abgelaufenen Semester Aufschluss gibt.
 
-### 2 Die Lernenden der 4. bis 6. Klassen erhalten auf Ende des ersten Semesters schriftliche Zwischenberichte (Noten) und auf Ende des Schuljahres ein Jahreszeugnis, welches über die Leistungen im abgelaufenen Schuljahr Aufschluss gibt, wobei die folgenden Fächer je eine Note erhalten, soweit sie gemäss Stundentafel besucht werden mussten:
-
-### 1. Deutsch
-
-### 2. Französisch
-
-### 3. Englisch oder Griechisch
-
-### 4. Mathematik
-
-### 5. Physik
-
-### 6. Biologie
-
-### 7. Chemie
-
-### 8. Geschichte
-
-### 9. Geografie
-
-### 10. Musik
-
-### 11. Bildnerisches Gestalten
-
-### 12. Wirtschaft/Recht
-
-### 13. Schwerpunktfach
-
-### 14. Ergänzungsfach
-
-### 15. Weiteres Wahlfach
-
-### 16. Turnen
-
-## IV B/4/10
+### 2 Die Lernenden der 4. bis 6. Klassen erhalten auf Ende des ersten Semesters schriftliche Zwischenberichte (Noten) und auf Ende des Schuljahres ein Jahreszeugnis, welches über die Leistungen im abgelaufenen Schuljahr Aufschluss gibt.
 
 ### 3 In besonderen Fällen, wie längere Abwesenheit infolge Krankheit oder Urlaub, kann von der Abgabe eines Zeugnisses oder Zwischenberichtes abgesehen werden. Hierüber entscheidet die Schulleitung.
 
-#### Art. 3 Notengebung <a id="art-3"></a>
+#### Art. 3* Notengebung <a id="art-3"></a>
 
 ### 1 Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeutung bewertet: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend,
 
 ### 2 = schwach, 1 = sehr schwach.
 
-### 2 In den Freifächern kann an Stelle der Note im Zeugnis «besucht» eingetragen werden.
+### 2 In den Fächern, die nicht für die Promotion zählen, kann an Stelle der Note im Zeugnis «besucht» eingetragen werden.
+
+## IV B/4/10
 
 ### 2. Promotionsentscheide
 
-#### Art. 4* Massgebende Fächer <a id="art-4"></a>
+#### Art. 4* <a id="art-4"></a>
+
+## Massgebende Fächer
 
 ### 1 Für die Promotionen sind die folgenden Fächer massgebend, soweit sie gemäss Stundentafel besucht werden mussten: Unterstufe 1. Deutsch
 
@@ -89,21 +59,23 @@ Kanton Glarus
 
 ### 3. Englisch
 
-### 4. Latein
+### 4. Mathematik
 
-### 5. Mathematik
+### 5. Physik
 
-### 6. Physik
+### 6. Biologie
 
-### 7. Biologie
+### 7. Geschichte
 
-### 8. Geschichte
+### 8. Geografie
 
-### 9. Geografie
+### 9. Musik
 
-### 10. Musik
+### 10. Bildnerisches Gestalten
 
-### 11. Bildnerisches Gestalten
+### 11. Kultur und Sprache der Antike
+
+### 12. Naturwissenschaftlicher Projektunterricht (eingeschlossen die Note der Informatik)
 
 ### 3. bis 5. Klasse 1. Deutsch
 
@@ -133,19 +105,13 @@ Kanton Glarus
 
 ### 14. Ergänzungsfach
 
+### 2 . . . . . .**
+
+#### Art. 5* Promotionsbedingungen Für die Promotion der 1. bis 5. Klasse sind alle massgebenden Fächer wirksam, die in der entsprechenden Periode unterrichtet wurden, wobei a. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser sein darf als die Summe aller Notenabweichungen von 4 nach oben; und b. nicht mehr als vier Noten unter 4 erteilt werden. <a id="art-5"></a>
+
 ## IV B/4/10
 
-### 2 Alle aufgeführten Fächer, eingeschlossen in jedem Fall das Schwerpunktfach, erhalten je eine Note und werden einfach gezählt.
-
-#### Art. 5* Promotionsbedingungen <a id="art-5"></a>
-
-### 1 Für die Promotion der 1. bis 5. Klasse sind alle massgebenden Fächer wirksam, die in der entsprechenden Periode unterrichtet wurden, wobei a. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser sein darf als die Summe aller Notenabweichungen von 4 nach oben; und b. die Summe aller Abweichungen von 4 nach unten höchstens 1,5 Punkte betragen darf. Falls in drei Fächern aber eine Summe von mindestens 15,5 Punkten erreicht wird, darf die Abweichung 2 Punkte betragen.
-
-### 2 Die Promotion in das zweite Semester der sechsten Klasse setzt voraus, dass die Maturaarbeit mit einer genügenden Note bewertet ist. Gegenstand und Bewertung der Maturaarbeit sowie das Verfahren richten sich nach dem Maturitätsreglement bzw. nach den entsprechenden Ausführungsbestimmungen[^2_die_promotion_in_das_zweite_semester_d-1].
-
-[^2_die_promotion_in_das_zweite_semester_d-1]: GS IV B/4/5, IV B/4/5/1 1.7.2007–32
-
-#### Art. 6* Promotionsrhythmus <a id="art-6"></a>
+### Art. 6* Promotionsrhythmus <a id="art-6"></a>
 
 ### 1 Die Promotionen fallen für die 1. bis 3. Klassen auf die Zeugnistermine (Semesterende); für die 4. und 5. Klassen auf das Ende des Schuljahres; für die 6. Klasse gibt es aufgrund der Zeugnisse keine Promotionsentscheide.
 
@@ -155,15 +121,13 @@ Kanton Glarus
 
 ### 4 Wenn die Promotionsbedingungen am Ende der 2. bis 5. Klassen nicht erfüllt sind, erfolgt direkte Nichtpromotion.
 
-### 5 Eine ungenügende Maturaarbeit zieht direkte Nichtpromotion nach sich.
+### 5 . . . . . .**
 
 #### Art. 7* Repetition <a id="art-7"></a>
 
 ### 1 Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
 
 ### 2 Auf der Unterstufe bzw. von der 3. bis 6. Klasse darf höchstens je einmal repetiert werden. Das 9. Schuljahr kann nicht dreimal absolviert werden.
-
-## IV B/4/10
 
 ### 3 Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
 
@@ -181,6 +145,8 @@ Kanton Glarus
 
 ### 1 Während der dritten Klasse kann ein Wechsel des Schwerpunktfachs auf ein schriftliches, begründetes Gesuch hin durch die Schulleitung bewilligt werden.
 
+## IV B/4/10
+
 ### 2 Nach der dritten Klasse ist ein Wechsel des Schwerpunktfachs unzulässig, es sei denn, er werde durch eine Repetition erzwungen.
 
 ### 3 Ergänzungs- und weiteres Wahlfach können nur infolge einer Repetition gewechselt werden.
@@ -197,9 +163,7 @@ Kanton Glarus
 
 #### Art. 11 Weitere Fälle In allen übrigen Fällen entscheidet die Schulleitung. <a id="art-11"></a>
 
-## IV B/4/10
-
-### Art. 12 Berichterstattung Dem Kantonsschulrat ist schriftlich über die Promotionsentscheide, über Wechsel des Schwerpunktfachs oder über mehrmonatige Abwesenheit Bericht zu erstatten. <a id="art-12"></a>
+#### Art. 12 Berichterstattung Dem Kantonsschulrat ist schriftlich über die Promotionsentscheide, über Wechsel des Schwerpunktfachs oder über mehrmonatige Abwesenheit Bericht zu erstatten. <a id="art-12"></a>
 
 ### 4. Schlussbestimmungen
 
@@ -209,4 +173,10 @@ Kanton Glarus
 
 ### 14. November 1989 für die Maturitätsabteilungen der Kantonsschule.
 
-#### Art. 15** . . . . . . <a id="art-15"></a>
+## IV B/4/10
+
+### Art. 15* Übergangsbestimmung zur Änderung vom 3. Juli 2008 <a id="art-15"></a>
+
+### 1 Die Änderung von Artikel 4 gilt nicht für Lernende, welche im Schuljahr 2008/2009 die Unterstufe oder im Schuljahr 2009/2010 die zweite Klasse besuchen.
+
+### 2 Die Änderung von Artikel 6 gilt nicht für Lernende, welche im Schuljahr 2008/2009 die Oberstufe oder im Schuljahr 2009/2010 die sechste Klasse besuchen.
