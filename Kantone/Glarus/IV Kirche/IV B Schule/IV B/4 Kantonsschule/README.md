@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IV B/4/10](IV%20B-4-10%20Verordnung%20%C3%BCber%20die%20Promotion%20am%20Gymnasium%20der%20Kantonsschule.md) | Verordnung über die Promotion am Gymnasium der Kantonsschule |  | 2002-08-01 | 2006-08-01 |
+| [IV B/4/10](IV%20B-4-10%20Verordnung%20%C3%BCber%20die%20Promotion%20am%20Gymnasium%20der%20Kantonsschule.md) | Verordnung über die Promotion am Gymnasium der Kantonsschule |  | 2002-08-01 | 2008-08-11 |
 | [IV B/4/11](IV%20B-4-11%20Reglement%20f%C3%BCr%20die%20Abschlusspr%C3%BCfung%20an%20der%20Fachmittelschule%20Glarus.md) | Reglement für die Abschlussprüfung an der Fachmittelschule Glarus |  | 2004-08-01 | 2004-08-01 |
 | [IV B/4/2](IV%20B-4-2%20Reglement%20%C3%BCber%20den%20Bildungsgang%20Gymnasium%20der%20Kantonsschule%20Glarus%20%28Reglement%20Gymnasium%2C%20RGym%29.md) | Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus | Reglement Gymnasium, RGym | 2006-04-01 | 2006-04-01 ([GL SBE 2019 26](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/363/pdf_file)) |
 | [IV B/4/2](IV%20B-4-2%20Schulordnung%20der%20Kantonsschule%20%282002%29.md) | Schulordnung der Kantonsschule |  | 2002-08-01 | 2006-04-01 |
