@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2008-01-01 |
+| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2008-08-11 |
 | [410.110](410.110%20Schulordnung.md) | Schulordnung |  | 2005-08-15 | 2006-09-17 |
 | [410.180](410.180%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1987-04-23 | 1987-04-23 |
 | [410.200](410.200%20Ordnung%20f%C3%BCr%20die%20Festlegung%20und%20Ver%C3%A4nderung%20der%20Anzahl%20Unterrichtslektionen%20f%C3%BCr%20die%20vom%20Kanton%E2%80%A6.md) | Ordnung für die Festlegung und Veränderung der Anzahl Unterrichtslektionen für die vom Kanton geführten Schulen |  | 2006-04-02 | 2006-04-02 |
