@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [412.105](412.105%20Finanzverordnung%20zum%20Volksschulgesetz.md) | Finanzverordnung zum Volksschulgesetz |  | 2008-01-01 | 2008-08-16 |
 | [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Sonderschulung%20%28VFiSo%29.md) | Verordnung über die Finanzierung der Sonderschulung | VFiSo | 2008-01-01 | 2008-01-01 |
 | [412.11](412.11%20Gesetz%20%C3%BCber%20die%20Volksschule%20und%20die%20Vorschulstufe%20%28Volksschulgesetz%29.md) | Gesetz über die Volksschule und die Vorschulstufe | Volksschulgesetz | 2000-10-01 | 2000-10-01 |
-| [412.111](412.111%20Verordnung%20%C3%BCber%20die%20Volksschule%20und%20die%20Vorschulstufe%20%28Volksschulverordnung%29.md) | Verordnung über die Volksschule und die Vorschulstufe | Volksschulverordnung | 2005-01-01 | 2005-01-01 |
 | [412.121.31](412.121.31%20Reglement%20%C3%BCber%20die%20Ausstellung%20der%20Schulzeugnisse%20%28Zeugnisreglement%29.md) | Reglement über die Ausstellung der Schulzeugnisse | Zeugnisreglement | 2005-08-15 | 2008-08-15 |
 | [412.13](412.13%20Reglement%20%C3%BCber%20die%20Sonderklassen%2C%20die%20Sonderschulung%20und%20St%C3%BCtz%E2%80%A6%20%28Sonderklassenreglement%29.md) | Reglement über die Sonderklassen, die Sonderschulung und Stütz- und Fördermassnahmen | Sonderklassenreglement | 1986-09-02 | 1986-09-02 |
 | [412.138.1](412.138.1%20Reglement%20%C3%BCber%20den%20Abschluss%20Sekundarstufe%20I%20f%C3%BCr%20Erwachsene.md) | Reglement über den Abschluss Sekundarstufe I für Erwachsene |  | 2004-01-01 | 2007-08-01 |
