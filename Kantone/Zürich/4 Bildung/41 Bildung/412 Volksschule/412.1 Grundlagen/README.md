@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [412.100.1](412.100.1%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Inkraftsetzung%20des%20Volksschulgesetzes.md) | Beschluss des Regierungsrates über die Inkraftsetzung des Volksschulgesetzes |  | 2006-06-20 | 2006-06-20 |
 | [412.100.2](412.100.2%20%C3%9Cbergangsordnung%20zum%20Volksschulgesetz.md) | Übergangsordnung zum Volksschulgesetz |  | 2006-08-21 | 2006-08-21 |
 | [412.101](412.101%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 2006-08-21 | 2006-08-21 |
+| [412.103](412.103%20Verordnung%20%C3%BCber%20die%20sonderp%C3%A4dagogischen%20Massnahmen%20%28VSM%29.md) | Verordnung über die sonderpädagogischen Massnahmen | VSM | 2008-08-18 | 2008-08-18 |
 | [412.104](412.104%20Verordnung%20%C3%BCber%20Schulversuche%20an%20der%20Volksschule.md) | Verordnung über Schulversuche an der Volksschule |  | 2007-09-01 | 2007-09-01 |
 | [412.105](412.105%20Finanzverordnung%20zum%20Volksschulgesetz.md) | Finanzverordnung zum Volksschulgesetz |  | 2008-01-01 | 2008-08-16 |
 | [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Sonderschulung%20%28VFiSo%29.md) | Verordnung über die Finanzierung der Sonderschulung | VFiSo | 2008-01-01 | 2008-01-01 |
