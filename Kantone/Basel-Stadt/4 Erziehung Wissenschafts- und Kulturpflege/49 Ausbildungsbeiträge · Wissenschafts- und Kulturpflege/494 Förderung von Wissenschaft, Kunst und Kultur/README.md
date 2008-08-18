@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,3 @@
 | [494.500](494.500%20Ordnung%20f%C3%BCr%20die%20Verleihung%20des%20Wissenschaftspreises%20der%20Stadt%20Basel.md) | Ordnung für die Verleihung des Wissenschaftspreises der Stadt Basel |  | 1998-09-20 | 2007-05-27 |
 | [494.800](494.800%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Kunstkredits.md) | Verordnung über die Verwendung des Kunstkredits |  | 1991-10-01 | 1991-10-01 |
 | [494.830](494.830%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantone%20Basel-Stadt%20und%20Basel-Landschaft%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit der Kantone Basel-Stadt und Basel-Landschaft in der projektorientierten Kunst- und Kulturförderung |  | 1992-01-01 | 2008-08-19 |
-| [494.840](494.840%20Vereinbarung%20%C3%BCber%20den%20gemeinsamen%20Fachausschuss%20zur%20F%C3%B6rderung%20von%20Tanz%20und%20Theater%20in%20der%20Region%E2%80%A6.md) | Vereinbarung über den gemeinsamen Fachausschuss zur Förderung von Tanz und Theater in der Region Basel |  | 1991-12-17 | 1991-12-17 |
-| [494.850](494.850%20Vereinbarung%20%C3%BCber%20den%20gemeinsamen%20Fachausschuss%20Literatur%20in%20der%20Region%20Basel.md) | Vereinbarung über den gemeinsamen Fachausschuss Literatur in der Region Basel |  | 1998-03-24 | 1998-03-24 |
