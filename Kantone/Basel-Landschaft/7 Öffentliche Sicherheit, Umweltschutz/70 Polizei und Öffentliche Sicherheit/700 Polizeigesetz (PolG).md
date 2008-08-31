@@ -4,14 +4,12 @@ nr: "700"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://bl.clex.ch/app/de/texts_of_law/700"
-version_date: "2007-08-01"
+version_date: "2008-09-01"
 type: "Gesetz"
 adopted: "1996-11-28"
 in_force_since: "2006-07-01"
 source_format: "pdf"
 ---
-
-1
 
 # Polizeigesetz (PolG)
 
@@ -91,7 +89,9 @@ c. ohne polizeiliche Hilfe die Verwirklichung des Rechts vereitelt oder wesentli
 
 Die Polizei arbeitet mit den Polizeiorganen der Gemeinden, anderer Kantone, des Bundes und im Rahmen des Bundesrechts mit den Behörden des Auslands zusammen.
 
-### § 5 Kantonsüberschreitender Polizeieinsatz <a id="art-5"></a>
+### 1 2
+
+#### § 5 Kantonsüberschreitender Polizeieinsatz <a id="art-5"></a>
 
 <sup>1</sup> Der Regierungsrat kann – unter Vorbehalt von Artikel 16 der Bundesverfassung – andere Kantone um den Einsatz von Polizeikräften im Kanton Basel-Landschaft ersuchen oder auf Gesuch hin den Einsatz von Angehörigen der Polizei in anderen Kantonen bewilligen.
 
@@ -99,13 +99,13 @@ Die Polizei arbeitet mit den Polizeiorganen der Gemeinden, anderer Kantone, des 
 
 <sup>3</sup> Für das polizeiliche Handeln gilt das Recht des Einsatzortes.
 
-<sup>4</sup> Haften aufgrund der am Einsatzort geltenden Bestimmungen Angehörige der Polizei für die von ihnen verursachten Schäden, so tritt der Kanton Basel-Landschaft an ihre Stelle. Ein allfälliger Rückgriff richtet sich nach den Bestimmungen der Kantonsverfassung und des Gesetzes für Verantwortlichkeit der Behörden und Beamten.
+<sup>4</sup> Haften aufgrund der am Einsatzort geltenden Bestimmungen Angehörige der Polizei für die von ihnen verursachten Schäden, so tritt der Kanton Basel-Landschaft an ihre Stelle. Ein allfälliger Rückgriff richtet sich nach den Bestimmungen der Kantonsverfassung und des Haftungsgesetzes vom 24. April 2008 .
 
 <sup>5</sup> Der ausserkantonale Einsatz basellandschaftlicher Polizeikräfte darf in der Regel erst angeordnet werden, wenn der ersuchende Kanton den Ersatz der Kosten zusichert. Der Kanton Basel-Landschaft ersetzt den Kantonen, die auf sein Ersuchen hin Polizeikräfte zur Verfügung stellen, die Kosten.
 
 <sup>6</sup> Vorbehalten bleiben staatsvertragliche Vereinbarungen zwischen den Kantonen.
 
-### § 6 Gemeindepolizei <a id="art-6"></a>
+#### § 6 Gemeindepolizei <a id="art-6"></a>
 
 <sup>1</sup> Die Aufgaben der Gemeindepolizei richten sich nach dem Gemeindegesetz.
 
@@ -113,7 +113,7 @@ Die Polizei arbeitet mit den Polizeiorganen der Gemeinden, anderer Kantone, des 
 
 <sup>3</sup> Der Regierungsrat und der Gemeinderat regeln die Einzelheiten in einer Vereinbarung.
 
-### § 7 Verhältnis der Gemeindepolizei zur Polizei Basel-Landschaft <a id="art-7"></a>
+#### § 7 Verhältnis der Gemeindepolizei zur Polizei Basel-Landschaft <a id="art-7"></a>
 
 <sup>1</sup> Die kommunalen und kantonalen Polizeiorgane unterstützen sich gegenseitig.
 
@@ -129,7 +129,9 @@ Soweit dieses Gesetz keine abweichenden Regelungen enthält, gilt das Beamtenges
 
 ### § 9 Zusammensetzung der Polizei <a id="art-9"></a>
 
-<sup>1</sup> Die Polizei besteht aus: 4
+4
+
+Die Polizei besteht aus:
 
 a. Polizeibeamten und Polizeibeamtinnen;
 
@@ -201,9 +203,11 @@ Fehlen besondere Bestimmungen, trifft die Polizei jene Massnahmen, die zur Besei
 
 <sup>1</sup> Polizeiliches Handeln richtet sich gegen diejenige Person, die unmittelbar die öffentliche Sicherheit oder Ordnung stört, gefährdet oder die für das Verhalten einer dritten Person verantwortlich ist, welches zu einer Störung oder Gefährdung führt.
 
-<sup>2</sup> Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier oder einer Sache aus, richtet sich das polizeiliche Handeln gegen diejenige Person, die als Eigentümer oder Eigentümerin oder aus einem anderen Grund die tatsächliche Verfügungsgewalt über das Tier oder die Sache ausübt. 6
+<sup>2</sup> Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier oder einer Sache aus, richtet sich das polizeiliche Handeln gegen diejenige Person, die als Eigentümer oder Eigentümerin oder aus einem anderen Grund die tatsächliche Verfügungsgewalt über das Tier oder die 6
 
-Das polizeiliche Handeln kann sich gegen andere als in Absatz 1 und 2 erwähnte Personen richten, wenn:
+Sache ausübt.
+
+<sup>3</sup> Das polizeiliche Handeln kann sich gegen andere als in Absatz 1 und 2 erwähnte Personen richten, wenn:
 
 a. eine erhebliche Störung oder eine unmittelbar drohende, erhebliche Gefahr abzuwehren ist, und
 
@@ -233,9 +237,9 @@ II. Polizeiliche Massnahmen
 
 ### § 21 Anhaltung und Identitätsfeststellung <a id="art-21"></a>
 
-<sup>1</sup> Im Zuge einer Fahndung, zur Abwendung einer Gefahr, zur Durchsetzung der Rechtsordnung oder – unter den Voraussetzungen von § 3 Absatz 2 – zum Schutz privater Rechte kann die Polizei eine Person anhalten, ihre Identität feststellen und abklären, ob nach ihr oder nach Fahrzeugen oder anderen Sa- 7
+<sup>1</sup> Im Zuge einer Fahndung, zur Abwendung einer Gefahr, zur Durchsetzung der Rechtsordnung oder – unter den Voraussetzungen von § 3 Absatz 2 – zum Schutz privater Rechte kann die Polizei eine Person anhalten, ihre Identität 7
 
-chen, die sich in ihrem Gewahrsam befinden, gefahndet wird oder ob sie die Rechtsordnung verletzt hat.
+feststellen und abklären, ob nach ihr oder nach Fahrzeugen oder anderen Sachen, die sich in ihrem Gewahrsam befinden, gefahndet wird oder ob sie die Rechtsordnung verletzt hat.
 
 <sup>2</sup> Die angehaltene Person muss auf Verlangen ihre Personalien angeben, mitgeführte Ausweise vorlegen, Sachen in ihrem Gewahrsam vorzeigen und zu diesem Zweck Fahrzeuge und Behältnisse öffnen.
 
@@ -277,9 +281,9 @@ Die Polizei führt unmündige und entmündigte Personen, die sich der Obhut entz
 
 ### § 25 Polizeiliche Vorladung <a id="art-25"></a>
 
-<sup>1</sup> Die Polizei kann eine Person schriftlich oder mündlich unter Angabe des 8
+8
 
-Zwecks vorladen, wenn dies für die Durchführung einer Befragung oder erkennungsdienstlicher Massnahmen erforderlich ist.
+Die Polizei kann eine Person schriftlich oder mündlich unter Angabe des Zwecks vorladen, wenn dies für die Durchführung einer Befragung oder erkennungsdienstlicher Massnahmen erforderlich ist.
 
 <sup>2</sup> Leistet eine Person einer Vorladung ohne hinreichenden Grund keine Folge und ist ihr Erscheinen auf der Polizeidienststelle unbedingt erforderlich, kann die Polizei sie vorführen. In der Vorladung muss auf die Möglichkeit der Vorführung hingewiesen werden.
 
@@ -315,11 +319,9 @@ c. ihr verbieten, mit bestimmten Personen in irgendeiner Form Kontakt aufzunehme
 
 <sup>1</sup> Die Polizei informiert die Parteien schriftlich über Beratungsangebote und über die Möglichkeit, gerichtliche Schutzmassnahmen zu verlangen.
 
-<sup>2</sup> Die Polizei übermittelt die Adresse der gefährdeten sowie der weggewiesenen Person umgehend von Amtes wegen an die zuständigen Beratungsstellen.
+<sup>2</sup> Die Polizei übermittelt die Adresse der gefährdeten sowie der weggewiesenen Person umgehend von Amtes wegen an die zuständigen Beratungsstellen. 9
 
-<sup>3</sup> Sind Unmündige oder mit vormundschaftlichen Massnahmen belastete Perso- 9
-
-nen betroffen oder kommen vormundschaftliche Massnahmen in Betracht, macht die Polizei unverzüglich Meldung an die zuständige vormundschaftliche Behörde.
+Sind Unmündige oder mit vormundschaftlichen Massnahmen belastete Personen betroffen oder kommen vormundschaftliche Massnahmen in Betracht, macht die Polizei unverzüglich Meldung an die zuständige vormundschaftliche Behörde.
 
 [^art_26b-1]: Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006.
 
@@ -718,5 +720,9 @@ Das Gesetz vom 30. Oktober 1941[^art_57-1] betreffend die Strafprozessordnung(St
 Der Regierungsrat bestimmt das Inkrafttreten[^art_58-1] dieses Gesetzes.
 
 [^art_58-1]: Vom Regierungsrat am 18. März 1997 auf den 1. Januar 1998 in Kraft gesetzt.
+
+<sup>1</sup> GS 36.732, SGS 105
+
+<sup>2</sup> Fassung vom 24. April 2008 (GS 36.738), in Kraft seit 1. September 2008.
 
 <sup>3</sup> GS 30.625, SGS 162
