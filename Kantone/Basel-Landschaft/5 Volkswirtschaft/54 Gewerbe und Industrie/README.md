@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -29,3 +29,4 @@
 | [546.112](546.112%20Taxi-Tarifordnung.md) | Taxi-Tarifordnung |  | 2001-09-01 | 2006-01-01 |
 | [547](547%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20und%20den%20Sonntagsverkauf%20%28Ruhetagsgesetz%2C%20RTG%29.md) | Gesetz über die öffentlichen Ruhetage und den Sonntagsverkauf | Ruhetagsgesetz, RTG | 2005-01-31 | 2007-01-01 |
 | [547.1](547.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage.md) | Verordnung zum Gesetz über die öffentlichen Ruhetage |  | 1979-01-01 | 1979-01-01 |
+| [547.21](547.21%20Verordnung%20%C3%BCber%20die%20bewilligungsfreie%20Besch%C3%A4ftigung%20von%20Arbeitnehmenden%20an%20Sonntagen%E2%80%A6.md) | Verordnung über die bewilligungsfreie Beschäftigung von Arbeitnehmenden an Sonntagen in Verkaufsgeschäften |  | 2008-09-01 | 2008-09-01 |
