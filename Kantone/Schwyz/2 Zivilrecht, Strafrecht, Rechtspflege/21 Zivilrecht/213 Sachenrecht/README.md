@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [213.511](213.511%20Pr%C3%BCfungsreglement%20f%C3%BCr%20Notare%20%28PReglN%29.md) | Prüfungsreglement für Notare | PReglN | 2003-02-05 | 2008-07-01 |
 | [213.512](213.512%20Geb%C3%BChrentarif%20f%C3%BCr%20Notare%20und%20Grundbuchverwalter%20sowie%20freiberufliche%20Urkundspersonen.md) | Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen |  | 2006-01-01 | 2006-01-01 |
 | [213.700](213.700%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Grundst%C3%BCckerwerb%20durch%20Personen%20im%20Ausland.md) | Einführungsgesetz zum Bundesgesetz über den Grundstückerwerb durch Personen im Ausland |  | 1988-01-01 | 1988-01-01 |
+| [213.811](213.811%20Verordnung%20%C3%BCber%20das%20Pfandleihgewerbe.md) | Verordnung über das Pfandleihgewerbe |  | 2008-09-01 | 2008-09-01 |
