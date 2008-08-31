@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [0.141.133.6](0.141.133.6%20Vertrag%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20die%20milit%C3%A4rischen%20Pflichten%20gewisser%E2%80%A6%20%281937%29.md) | Vertrag vom 11. November 1937 zwischen der Schweiz und den Vereinigten Staaten von Amerika über die militärischen Pflichten gewisser Personen, die Doppelbürger sind |  | 1938-12-07 | 1938-12-07 ([AS 54 854](https://fedlex.data.admin.ch/eli/oc/54/854_878_896)) |
 | [0.141.134.921](0.141.134.921%20Notenaustausch%20mit%20Frankreich%20zu%20einer%20%C3%BCbereinstimmenden%20Anwendung%20des%20Abkommens%20von%201995%E2%80%A6%20%281999%29.md) | Notenaustausch vom 28./29. Dezember 1999 zwischen der Schweiz und Frankreich zu einer übereinstimmenden Anwendung des Abkommens von 1995 betreffend den Militärdienst der Doppelbürger |  | 2002-01-29 | 2002-01-29 ([AS 2002 4076](https://fedlex.data.admin.ch/eli/oc/2002/654)) |
 | [0.141.145.4](0.141.145.4%20Notenaustausch%20mit%20Italien%20zur%20Erleichterung%20des%20Erwerbs%20des%20Doppelb%C3%BCrgerrechts%20%281998%29.md) | Notenaustausch vom 24. April /1. Mai 1998 zwischen der Schweiz und Italien zur Erleichterung des Erwerbs des Doppelbürgerrechts |  | 1998-05-01 | 1998-05-01 ([AS 2000 1804](https://fedlex.data.admin.ch/eli/oc/2000/276)) |
+| [0.141.145.42](0.141.145.42%20Abkommen%20mit%20der%20Republik%20Italien%20betreffend%20den%20Milit%C3%A4rdienst%20der%20Doppelb%C3%BCrger%20%28mit%20Formularen%29.md) | Abkommen vom 26. Februar 2007 zwischen der Schweizerischen Eidgenossenschaft und der Republik Italien betreffend den Militärdienst der Doppelbürger (mit Formularen) |  | 2008-09-01 | 2008-09-01 ([AS 2008 3943](https://fedlex.data.admin.ch/eli/oc/2008/532)) |
