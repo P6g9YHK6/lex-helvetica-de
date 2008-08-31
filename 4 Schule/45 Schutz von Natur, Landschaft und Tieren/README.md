@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,5 +24,4 @@
 | [453.1](453.1%20Verordnung%20des%20EDI%20%C3%BCber%20Kontrollen%20im%20Rahmen%E2%80%A6%20%28Artenschutz-Kontrollverordnung%29%20%282007%29.md) | Verordnung des EDI vom 16. Mai 2007 über Kontrollen im Rahmen des Artenschutz-Übereinkommens (Artenschutz-Kontrollverordnung) |  | 2007-07-01 | 2008-06-15 ([AS 2008 2433](https://fedlex.data.admin.ch/eli/oc/2008/350)) |
 | [454](454%20Bundesgesetz%20%C3%BCber%20den%20Schweizerischen%20Nationalpark%20im%20Kanton%20Graub%C3%BCnden%20%28Nationalparkgesetz%29.md) | Bundesgesetz vom 19. Dezember 1980 über den Schweizerischen Nationalpark im Kanton Graubünden (Nationalparkgesetz) |  | 1981-04-15 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [455](455%20Tierschutzgesetz%20%28TSchG%29.md) | Tierschutzgesetz vom 16. Dezember 2005 (TSchG) | TSchG | 2008-09-01 | 2008-09-01 ([AS 2008 2965](https://fedlex.data.admin.ch/eli/oc/2008/414)) |
-| [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29%20%281981%29.md) | Tierschutzverordnung vom 27. Mai 1981 (TSchV) | TSchV | 1981-07-01 | 2007-07-01 ([AS 2007 1847](https://fedlex.data.admin.ch/eli/oc/2007/269)) |
 | [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 23. April 2008 (TSchV) | TSchV | 2008-09-01 | 2008-09-01 ([AS 2008 2979](https://fedlex.data.admin.ch/eli/oc/2008/415)) |
