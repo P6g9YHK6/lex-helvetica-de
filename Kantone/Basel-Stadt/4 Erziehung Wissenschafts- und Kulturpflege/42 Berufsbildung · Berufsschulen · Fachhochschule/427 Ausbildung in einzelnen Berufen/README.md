@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [427.800](427.800%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20Lehrabschlusspr%C3%BCfung%20f%C3%BCr%20gelernte%20Matrosen%20und%20Matrosinnen%E2%80%A6.md) | Reglement über die Ausbildung und Lehrabschlussprüfung für gelernte Matrosen und Matrosinnen der Binnenschifffahrt |  | 2000-08-01 | 2000-08-01 |
 | [427.920](427.920%20Verordnung%20%C3%BCber%20den%20Bildungsgang%20Pflege%20HF%20am%20Bildungszentrum%20Gesundheit%20Basel-Stadt.md) | Verordnung über den Bildungsgang Pflege HF am Bildungszentrum Gesundheit Basel-Stadt |  | 2008-09-01 | 2008-09-01 |
 | [427.930](427.930%20Verordnung%20%C3%BCber%20den%20Bildungsgang%20zur%20diplomierten%20Fachfrau%20f%C3%BCr%20medizinisch%20technische%20Radiologie%E2%80%A6.md) | Verordnung über den Bildungsgang zur diplomierten Fachfrau für medizinisch technische Radiologie HF / zum diplomierten Fachmann für medizinisch technische Radiologie HF |  | 2008-09-01 | 2008-09-01 |
+| [427.940](427.940%20Verordnung%20%C3%BCber%20den%20Bildungsgang%20zur%20diplomierten%20Biomedizinischen%20Analytikerin%20HF-zum%20diplomierten%E2%80%A6.md) | Verordnung über den Bildungsgang zur diplomierten Biomedizinischen Analytikerin HF / zum diplomierten Biomedizinischen Analytiker HF |  | 2008-09-01 | 2008-09-01 |
