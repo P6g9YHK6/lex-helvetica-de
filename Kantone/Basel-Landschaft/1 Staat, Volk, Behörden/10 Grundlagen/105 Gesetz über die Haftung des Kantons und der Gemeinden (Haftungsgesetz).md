@@ -4,143 +4,270 @@ nr: "105"
 title: "Gesetz über die Haftung des Kantons und der Gemeinden"
 short: "Haftungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/105"
-version_date: "1995-01-01"
+version_date: "2008-09-01"
 type: "Gesetz"
 adopted: "2008-04-24"
 in_force_since: "1995-01-01"
 source_format: "pdf"
 ---
 
-1 2
+1
 
-# Gesetz § 4
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
-Besteht die Pflichtverletzung in einem strafbaren Akt, so wird die Verantwort-
+# Gesetz
 
-## für Verantwortlichkeit der Behörden und Beamten<sup>1</sup>
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 
-lichkeit auf dem Wege des Strafprozesses, wo dies nicht der Fall ist, auf dem Wege der Beschwerdeführung oder durch eine Zivilklage geltend gemacht. Vom 25. November 1851
+## über die Haftung des Kantons und der Gemeinden
 
-## B. Von der Verantwortlichkeit der Behörden und Beamten für strafbare Widerhandlungen gegen ihre Amtspflichten und das dabei zu beobachtende Verfahren
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommis-
 
-GS 5.194
+## (Haftungsgesetz)
 
-### § 5 <a id="art-5"></a>
+sionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 
-Für untere Behörden und Beamte gilt das gewöhnliche Strafverfahren nach stattgehabter Überweisung durch den Regierungsrat.
+Vom 24. April 2008[^haftungsgesetz-1]
 
-## A. Allgemeine Bestimmungen
+[^haftungsgesetz-1]: GS 32.1008, SGS 150
 
-### § 6 <a id="art-6"></a>
+## Erlasstitel Gesetz über die Haftung des Kantons und der Gemeinden (Haftungsgesetz)
 
-### § 1 <a id="art-1"></a>
+GS 36.0732 SGS-Nr. 105
 
-Das gleiche Verfahren findet statt, wenn nur einzelne Mitglieder des Regierungs-
+GS-Nr. 36.732
 
-<sup>1</sup> Für ihre Amtsverrichtungen sind sowohl Behörden als einzelne Beamte und rates oder Obergerichts angeklagt werden. Angestellte verantwortlich und zwar gegen den Staat wie gegen die Beteiligten.
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 13, § 60 und § 63 Erlassdatum 24. April 2008 (Landratsgeschäft 2007-082)
 
-<sup>2</sup> Dasselbe ist der Fall bei allen Personen, welche entweder provisorisch ein Amt
+<sup>2</sup> Absatz 1 der Kantonsverfassung , beschliesst: In Kraft seit 1. September 2008
 
-### § 7 <a id="art-7"></a>
+## A. Allgemeines
 
-bekleiden oder eine vorübergehende amtliche Funktion übernehmen. Werden dagegen Regierungsrat oder Obergericht als Behörde verklagt, so muss die Einleitung und Untersuchung der Klage nach den Bestimmungen der §§ 19
+### § 1 Begriffe <a id="art-1"></a>
 
-### § 2 <a id="art-2"></a>
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 
-und 20 geschehen, und es findet eine Überweisung an den Strafrichter durch den Die Verantwortlichkeit beruht auf der Verpflichtung zu treuer Erfüllung aller Landrat statt. Obliegenheiten des Amtes oder der Anstellung, wie dieselben durch die Verfassung, die Gesetze, Verordnungen, Reglemente und Instruktionen festgesetzt
+<sup>1</sup> Als Staat im Sinne dieses Gesetzes gelten der Kanton, die Gemeinden und die
 
-### § 8 <a id="art-8"></a>
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
 
-sind, und besteht teils in der Bestrafung, teils in der Haftung für allen aus der Wird der Regierungsrat, das Obergericht oder das Strafgericht in der Mehrheit Verletzung dieser Pflichten erwachsenden Schaden. seiner Mitglieder dem Strafrichter überwiesen, als womit auch gleichzeitig die Suspension verbunden ist, so sind die angeklagten Oberrichter auf die in § 31
+weiteren Körperschaften und Organe gemäss dem Gemeindegesetz sowie die juristischen Personen des kantonalen öffentlichen Rechts mit Ausnahme der Basellandschaftlichen Kantonalbank, der Basellandschaftlichen Pensionskasse und der Landeskirchen.
 
-### § 3 <a id="art-3"></a>
+<sup>2</sup> Als Mitarbeitende im Sinne dieses Gesetzes gelten, wer
 
-bestimmte Weise zu ersetzen, die Regierungsräte und Strafrichter aber nach den
+- a. in einem Arbeitsverhältnis zum Staat steht;
+- b. nebenamtliche Richterin oder nebenamtlicher Richter ist;
+- c. Inhaberin oder Inhaber eines anderen Nebenamtes ist;
+- d. Mitglied des Regierungsrates oder von exekutiven Organen und Behörden gemäss Gemeindegesetz ist;
+- e. Ombudsman ist.
 
-<sup>1</sup> Bei Behörden trifft die Verantwortlichkeit nur die einzelnen Mitglieder ohne so- bestehenden Gesetzesvorschriften. lidarische Haft, und wird durch die Teilnahme an dem betreffenden Geschäfte begründet.
+### § 2 Anzuwendendes Recht <a id="art-2"></a>
 
-## C. Von der Verantwortlichkeit der Behörden und Beamten für nicht
+<sup>1</sup> Soweit die Haftung des Staates und der Mitarbeitenden durch Bundesrecht oder andere kantonale Gesetze geregelt ist, findet dieses Gesetz keine Anwendung.
 
-<sup>2</sup> Bis zum Beweise des Gegenteils wird die Teilnahme des einzelnen Mitgliedes
+<sup>2</sup> Soweit dieses Gesetz keine eigene Regelung trifft, sind die Bestimmungen des
 
-## strafbare Widerhandlungen gegen ihre Amtspflichten
+<sup>3</sup> Schweizerischen Obligationenrechts anzuwenden.
 
-vermutet.
+<sup>3</sup> Soweit der Staat als Subjekt des Zivilrechts auftritt, ist dieses anzuwenden.
 
-<sup>3</sup> In den Sitzungsprotokollen jeder Behörde sollen jeweilen die anwesenden wie
+<sup>1</sup> <sup>Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.</sup>
 
-### § 9 <a id="art-9"></a>
+<sup>2</sup> <sup>GS 29.276, SGS 100</sup> SR 220
 
-die abwesenden Mitglieder verzeichnet werden. Die Verantwortlichkeit der Behörden oder Beamten bei nichtstrafbarer Verletzung
+81 - 1.9.2008
 
-<sup>4</sup> Jedes Mitglied ist berechtigt, zu Protokoll zu erklären, dass es einem eben ge- oder Ausserachtlassung ihrer Amtspflichten begründet das Recht entweder zur fassten Beschlusse nicht, wohl aber einem andern sachbezüglich gestellten Beschwerdeführung oder zur Anhebung einer Zivilklage; das erstere, wenn Antrage zugestimmt habe. Rechte verletzt werden, wodurch kein positiver Schaden verursacht wurde, oder wenn der Beschwerdeführer einem möglichen Schaden vorbeugen will; das letztere, wenn ein Schaden bereits entstanden ist.
+| B. | Haftung des Staates | Im Übrigen sind die Herabsetzungs- und Ausschliessungsgründe gemäss § 5 |
+|---|---|---|
 
-Siehe § 29 der Staatsverfassung vom 4. April 1892 (SGS 100).
+dieses Gesetzes und den Bestimmungen des Schweizerischen Obligationenrechts sinngemäss anwendbar.
 
-54 - 1.1.1995 3 4
+### § 3 Grundsätze <a id="art-3"></a>
 
-## D. Von der Beschwerdeführung insofern sie bei Annahme der Kaution die gewöhnliche Vorsicht, z. B. Einziehung
+<sup>1</sup> Der Staat haftet nach den Bestimmungen dieses Gesetzes für den Schaden,
 
-amtlicher Erkundigungen über Zahlungsfähigkeit des als Bürgen vorgeschlagenen Personals, nicht beobachtete.
+### 1
 
-## §§ 10–18<sup>1</sup>
+#### § 7 Verfahren <a id="art-7"></a>
 
-<sup>2</sup> Amtsbürgen steht keinerlei Regress an die Aufsichtsbehörde zu.
+den seine Mitarbeitenden in Ausübung ihrer amtlichen Tätigkeiten Dritten rechts-
 
-b. Gegen Regierungsrat und Obergericht
+<sup>1</sup> widrig verursachen. Forderungen geschädigter Personen werden aufgrund verwaltungsgerichtlicher Klage vom Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht,
 
-### § 28 <a id="art-28"></a>
+<sup>2</sup> Gegenüber den fehlbaren Mitarbeitenden steht der geschädigten Person kein beurteilt. vermögensrechtlicher Anspruch zu.
 
-Der Regierungsrat ist gegenüber den Staats- und Bezirksbeamten und der Ge-
+<sup>2</sup> Für Forderungen von Mitarbeitenden gegen den Staat aus dem Arbeitsverhält-
 
-## §§ 19–22<sup>2</sup>
+<sup>3</sup> Wird eine Verfügung oder ein Entscheid im Rechtsmittelverfahren geändert, nis ist das Verfahren gemäss Personalgesetz anwendbar. haftet der Staat nur, wenn Mitarbeitende einer Vorinstanz eine Amtspflicht vor-
 
-meinderat gegenüber den Gemeindebeamten im Interesse des Staates resp. der Gemeinden verpflichtet, gegen fehlbare Behörden und Beamte auf Schaden-
+<sup>3</sup> sätzlich verletzt haben. Forderungen gegen den Staat können für Einigungsverhandlungen bei der zuständigen Instanz angemeldet werden. Zuständig ist:
 
-## E. Von der Zivilklage auf Schadenersatz
+<sup>4</sup> Für Schaden aus unrichtiger Auskunft oder Empfehlung haftet der Staat nur bei Vorsatz oder grober Fahrlässigkeit der Mitarbeitenden. a. die sachlich zuständige Direktion für die Kantonsverwaltung;
 
-ersatz zu klagen, wenn die Bedingungen des § 24 vorhanden sind.
+- b. die jeweilige Spitaldirektion für die Belange ihres Spitalbetriebs;
 
-### § 23 <a id="art-23"></a>
+#### § 4 <a id="art-4"></a>
 
-### § 29 <a id="art-29"></a>
+| Genugtuung | c. | die Geschäftsleitung des Kantonsgerichts für die Gerichte und die Untersu- |
+|---|---|---|
 
-Die Zivilklage aus einer strafbaren Handlung wird nach den Bestimmungen der Eine Zivilklage des Staats oder der Gemeinden gegen Behörden, Beamte etc. einschlägigen Gesetze im Strafprozesse verhandelt und beurteilt, mit Ausnahme wegen verursachten Schadens aus Amtshandlungen respektive Unterlassungen der Fälle, wo die Strafverfolgung wegen des Todes des Angeschuldigten oder ist nicht mehr zulässig, wenn die Behörde, der Beamte etc. über die dem Schaaus andern Gründen nicht fortgesetzt werden kann. den zugrunde liegenden Handlungen Rechnung abgelegt oder Bericht erstattet hat, und der Bericht oder die Rechnung von der zuständigen Behörde genehmigt
+chungsrichterämter; Die Bestimmungen des Schweizerischen Obligationenrechts über die Leistung d. der Ombudsman für die Ombudsstelle; von Genugtuung sind anzuwenden, wobei ein Verschulden nicht vorausgesetzt wird. e. die jeweilige Gemeindeverwaltung für kommunale Angelegenheiten;
 
-### § 24 <a id="art-24"></a>
+- f. die jeweilige juristische Person des öffentlichen Rechts für ihre Angelegenhei-
 
-worden ist. Die Zivilklage gegen Behörden, Beamte oder Angestellte wegen Amtshandlungen oder Unterlassungen setzt die doppelte Bedingung einer Verletzung der Amts-
+#### § 5 Herabsetzungsgründe und Haftungsausschluss ten. <a id="art-5"></a>
 
-### § 30 <a id="art-30"></a>
+<sup>1</sup> Die Haftung des Staates entfällt insbesondere, wenn
 
-pflichten und eines wirklichen hieraus erwachsenden Schadens voraus. Nach Ablauf eines Jahres vom Tage des Bekanntwerdens eines erlittenen Schadens erlöscht das Recht zur Klage für jeden Beschädigten.
+#### § 8 Mehrere Gemeinwesen <a id="art-8"></a>
 
-### § 25 <a id="art-25"></a>
+a. der Schaden aufgrund höherer Gewalt, durch das Verhalten einer dritten oder der geschädigten Person eingetreten ist; [^art_8-1]  Für Schäden, die jemandem durch die Tätigkeit einer oder eines im Dienste mehrerer Gemeinwesen stehenden Mitarbeitenden entstanden sind, haftet das b. die geschädigte Person es unterlässt, Rechtsmittel zu ergreifen, die ihr zur Verfügung standen, um sich dem schädigenden Verhalten zu widersetzen. Gemeinwesen, das die Mitarbeitende oder den Mitarbeitenden gewählt oder angestellt hat.
 
-<sup>1</sup> Für den aus einer Amtshandlung oder Unterlassung entstandenen Schaden,
+<sup>2</sup> Erfolgt die Schädigung in Ausübung einer staatlichen Tätigkeit zum Schutze
 
-### § 31 <a id="art-31"></a>
+<sup>2</sup> Ist die oder der Mitarbeitende von mehreren Gemeinwesen gemeinsam gewählt oder im Interesse der geschädigten Person, kann die Haftung angemessen oder angestellt worden, so haften diese solidarisch. herabgesetzt oder ausgeschlossen werden.
 
-ohne dass dabei eine Pflichtverletzung begangen wurde, hat der Staat einzu-
+<sup>3</sup> Die beteiligten Gemeinwesen tragen den Schaden im internen Verhältnis nach
 
-<sup>1</sup> Will die Zivilklage aus Verantwortlichkeit gegen das Obergericht geltend gestehen, wenn nicht besondere Gesetze etwas anderes verfügen. macht werden, so ist dieselbe zuerst beim Landrat zu erheben, welche Behörde
+<sup>3</sup> Im Übrigen sind die Herabsetzungs- und Ausschliessungsgründe gemäss den Massgabe ihrer Interessen an der amtlichen Verrichtung. Bestimmungen des Schweizerischen Obligationenrechts anwendbar.
 
-<sup>2</sup> Der Staat ist jeweilen auf dem ordentlichen Rechtswege am Wohnsitze der auch von sich aus eine solche Klage zu stellen berechtigt ist. obersten vollziehenden Behörde zu belangen.
+[^art_8-1]: GS 32.1008, SGS 150
 
-<sup>2</sup> Wird die Klage nach eingeholter Verantwortung und Untersuchung durch die Petitionskommission begründet erfunden, so wählt der Landrat ausschliesslich zu
+#### § 9 Prüfungsbefugnis bei formeller Rechtskraft <a id="art-9"></a>
 
-### § 26 <a id="art-26"></a>
+#### § 6 Haftung für rechtmässiges Verhalten des Staates <a id="art-6"></a>
 
-deren Beurteilung ausser seiner Mitte ein Obergericht für diesen Fall frei aus Die Verfolgung der Zivilklage auf Schadenersatz wegen nicht strafbarer Verlet- sämtlichen Aktivbürgern, welches zu beeidigen ist und nach den Formen der Zizung von Amtspflichten geschieht gegen den oder die Schuldigen in den Formen vilprozessordnung verhandelt. und nach den Vorschriften der jeweilen geltenden Prozessordnung.
+Im Verfahren um Haftungsforderungen kann die Rechtmässigkeit formell rechts-
 
-### § 32 <a id="art-32"></a>
+<sup>1</sup> Der Staat haftet auch für den Schaden, den seine Mitarbeitenden rechtmässig kräftiger Verfügungen, Entscheide und Urteile nicht überprüft werden; ausgenomverursacht haben, wenn einzelne unverhältnismässig schwer betroffen sind und men bei Nichtigkeit. ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen (§ 13 Absatz 2 KV).
 
-### § 27 <a id="art-27"></a>
+#### § 10 Verjährung <a id="art-10"></a>
 
-Ist die Entschädigungsklage gegen ein Erstinstanzgericht als solches erhoben, so
+<sup>2</sup> Die Haftung des Staates für rechtmässiges Verhalten entfällt insbesondere,
 
-<sup>1</sup> Ist der zum Schadenersatz Verfällte zahlungsunfähig, so haften dessen Amtsbezeichnet zu deren Verhandlung und Erledigung das Obergericht die für ähnlibürgen bis auf den Betrag der geleisteten Kaution. Können auch die Bürgen nicht che Fälle zuständige Gerichtsstelle eines anderen Bezirkes. bezahlen, soweit sie sich verpflichteten, so haftet für das Fehlende am vollen Betrage der Kaution diejenige Behörde, welche die Kaution genehmigt hatte,
+<sup>1</sup> Die Verjährung der Haftung des Staates richtet sich unter Vorbehalt dieses oder wenn: eines anderen Gesetzes nach den Bestimmungen des Schweizerischen Obligaa. der Staat nicht hoheitlich gehandelt hat; tionenrechts. b. die geschädigte Person durch eigenes Handeln Anlass zur Schädigung gegeben hat. SGS 150
 
-Aufgehoben am 28. April 1958 (GS 21.320) mit Wirkung ab 1. Januar 1959. Aufgehoben am 16. Dezember 1993 (GS 31.862) mit Wirkung ab 1. Januar 1995.
+81 - 1.9.2008 4 5
 
-54 - 1.1.1995
+Mit der Forderungsanmeldung steht die Verjährung für die Dauer der Einigungs- Es können Zahlungsvereinbarungen abgeschlossen werden. verhandlung still, bis eine Partei die Fortsetzung der Verhandlung verweigert, jedoch längstens sechs Monate.
+
+#### § 18 Verjährung <a id="art-18"></a>
+
+<sup>1</sup> Die Verjährung der Haftung der Mitarbeitenden richtet sich unter Vorbehalt dieses oder eines anderen Gesetzes nach den Bestimmungen des Schweizeri-
+
+## C. Haftung und Schadloshaltung der Mitarbeitenden schen Obligationenrechts.
+
+<sup>2</sup> Die Verjährung der Rückgriffsforderung beginnt mit der Anerkennung oder der
+
+### § 11 <a id="art-11"></a>
+
+Direkter Schaden (Eigenschadenforderung) rechtskräftigen Feststellung der Schadenersatzpflicht des Staates.
+
+Mitarbeitende haften dem Staat für den Schaden, den sie ihm rechtswidrig sowie vorsätzlich oder grobfahrlässig verursacht haben.
+
+### § 19 Verfahren <a id="art-19"></a>
+
+<sup>1</sup> Zum Entscheid über Eigenschaden- und Rückgriffsforderungen sowie Schad-
+
+### § 12 <a id="art-12"></a>
+
+Rückgriff bei Schädigung Dritter (Rückgriffsforderung) loshaltung ist die Anstellungs- oder Wahlbehörde oder aber die juristische Person des öffentlichen Rechts, die die oder den Mitarbeitenden angestellt hat, Der Staat kann auf Mitarbeitende Rückgriff nehmen, soweit diese Dritten rechtszuständig. widrig und vorsätzlich oder grobfahrlässig einen Schaden verursacht haben und
+
+<sup>2</sup> soweit der Staat dafür Ersatz zu leisten hat. Abweichend von Absatz 1 ist zuständig:
+
+- a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrates oder gegen den Ombudsman;
+
+### § 13 Gemeinsame Schadensverursachung <a id="art-13"></a>
+
+- b. die Geschäftsleitung des Kantonsgerichts bei Forderungen gegen Mitglieder
+
+<sup>1</sup> Haben mehrere Mitarbeitende den Schaden gemeinsam und grobfahrlässig der Gerichte der unteren Instanzen verursacht, sind sie je anteilsmässig nach dem Grad ihres Verschuldens zu
+
+| belangen. | c. | der Gemeinderat bei Forderungen gegen Mitarbeitende der Gemeinden und |
+|---|---|---|
+
+Mitglieder von Behörden der Gemeinden;
+
+<sup>2</sup> Haben mehrere Mitarbeitende den Schaden gemeinsam und vorsätzlich verursacht, so haften sie solidarisch. d. der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderates.
+
+<sup>3</sup> Entscheide des Landrates und des Regierungsrates können mit Beschwerde an das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, weitergezo-
+
+### § 14 Haftungsausschluss bei Behördenbeschlüssen <a id="art-14"></a>
+
+gen werden. Haben Behördenmitglieder nicht für einen Beschluss gestimmt, haften sie nicht für den daraus resultierenden Schaden.
+
+### § 20 Prüfungsbefugnis bei Rückgriffsforderungen <a id="art-20"></a>
+
+Bei der Beurteilung von Rückgriffsforderungen ist die Entscheidinstanz an das
+
+### § 15 Schadloshaltung der persönlich haftenden Mitarbeitenden <a id="art-15"></a>
+
+Urteil über die Ansprüche der geschädigten Drittperson gegen den Staat nicht Haften Mitarbeitende aus amtlicher Tätigkeit persönlich, werden sie vom Staat gebunden. schadlos gehalten, sofern sie weder den Schaden vorsätzlich noch grobfahrlässig verursacht noch nachher durch eigenmächtiges Vorgehen die Stellung des Staates verschlechtert haben.
+
+### § 16 Haftung nach Ausscheiden aus dem Arbeitsverhältnis <a id="art-16"></a>
+
+| Eigenschaden- und Rückgriffsforderungen gegen Mitarbeitende können auch | D. | Schluss- und Übergangsbestimmungen |
+|---|---|---|
+
+nach Auflösung des Arbeitsverhältnisses, Amtes oder Nebenamtes geltend gemacht werden.
+
+### § 21 Übergangsbestimmung <a id="art-21"></a>
+
+Vor dem Inkrafttreten verursachte Schäden werden nach bisherigem Recht
+
+### § 17 <a id="art-17"></a>
+
+Verrechnung beurteilt.
+
+<sup>1</sup> Eigenschaden- und Rückgriffsforderungen gegen Mitarbeitende können mit Besoldungs- und anderen Ansprüchen verrechnet werden, soweit diese pfändbar sind. 81 - 1.9.2008 6
+
+### § 22 Änderung des Personalgesetzes <a id="art-22"></a>
+
+<sup>1</sup> Das Gesetz vom 25. September 1997 über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^art_22-1]
+
+[^art_22-1]: GS 36.737
+
+### § 23 Änderung des Gemeindegesetzes <a id="art-23"></a>
+
+Das Gesetz vom 28. Mai 1970 über die Organisation und die Verwaltung der
+
+<sup>3</sup>
+
+Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_23-1]
+
+[^art_23-1]: GS 36.737
+
+### § 24 Änderung der Verwaltungsprozessordnung <a id="art-24"></a>
+
+Das Gesetz vom 16. Dezember 1993 über die Verfassungs- und Verwaltungs-
+
+<sup>5</sup>
+
+prozessordnung (Verwaltungsprozessordnung) wird wie folgt geändert: ...[^art_24-1]
+
+[^art_24-1]: GS 36.738
+
+### § 25 Änderung des EG ZGB <a id="art-25"></a>
+
+Das Gesetz vom 16. November 2006  über die Einführung des Zivilgesetz-
+
+<sup>7</sup>
+
+buches (EG ZGB) wird wie folgt geändert: ...[^art_25-1]
+
+[^art_25-1]: GS 36.738 GS 32.778, SGS 700
+
+### 10
+
+#### § 26 Änderung des Polizeigesetzes <a id="art-26"></a>
+
+<sup>9</sup> Das Polizeigesetz (PolG) vom 28. November 1996 wird wie folgt geändert: ...
+
+#### § 27 Aufhebung bisherigen Rechts <a id="art-27"></a>
+
+<sup>11</sup> Das Gesetz vom 25. November 1851 für die Verantwortlichkeit der Behörden und Beamten wird aufgehoben.
+
+#### § 28 Inkrafttreten <a id="art-28"></a>
+
+<sup>12</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes .

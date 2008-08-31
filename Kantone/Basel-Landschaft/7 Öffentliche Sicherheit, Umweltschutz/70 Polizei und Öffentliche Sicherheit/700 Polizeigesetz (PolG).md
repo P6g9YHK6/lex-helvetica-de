@@ -4,7 +4,7 @@ nr: "700"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://bl.clex.ch/app/de/texts_of_law/700"
-version_date: "2007-08-01"
+version_date: "2008-09-01"
 type: "Gesetz"
 adopted: "1996-11-28"
 in_force_since: "2006-07-01"
@@ -103,96 +103,95 @@ ersuchen oder auf Gesuch hin den Einsatz von Angehörigen der Polizei in
 
 In der Volksabstimmung vom 2. März 1997 angenommen. <sup>Fassung vom 22. Februar 2001 (GS 34.211), in Kraft seit 1. April 2002.</sup>
 
-79 - 1.9.2007 4
+81 - 1.9.2008 4
 
-| Ordnung entscheidet in jedem Fall der Regierungsrat. | a. | Polizeibeamten und Polizeibeamtinnen; |
+Ordnung entscheidet in jedem Fall der Regierungsrat. Die Polizei besteht aus:
+
+| 3  Für das polizeiliche Handeln gilt das Recht des Einsatzortes. | a. | Polizeibeamten und Polizeibeamtinnen; |
 |---|---|---|
-| 3  Für das polizeiliche Handeln gilt das Recht des Einsatzortes. | b. | Polizeiaspiranten und Polizeiaspirantinnen; |
-| 4  Haften aufgrund der am Einsatzort geltenden Bestimmungen Angehörige der | c. | weiteren Mitarbeitern und Mitarbeiterinnen. |
+| 4  Haften aufgrund der am Einsatzort geltenden Bestimmungen Angehörige der | b. | Polizeiaspiranten und Polizeiaspirantinnen; |
 
-Polizei für die von ihnen verursachten Schäden, so tritt der Kanton Basel-Land-
+Polizei für die von ihnen verursachten Schäden, so tritt der Kanton Basel-Landc. weiteren Mitarbeitern und Mitarbeiterinnen. schaft an ihre Stelle. Ein allfälliger Rückgriff richtet sich nach den Bestimmungen
 
-<sup>2</sup> Die Polizeibeamten und Polizeibeamtinnen verfügen zur Erfüllung ihrer Aufschaft an ihre Stelle. Ein allfälliger Rückgriff richtet sich nach den Bestimmungen gaben über polizeiliche Befugnisse. der Kantonsverfassung und des Gesetzes für Verantwortlichkeit der Behörden
+<sup>2</sup> Die Polizeibeamten und Polizeibeamtinnen verfügen zur Erfüllung ihrer Auf-
 
-<sup>3</sup> Die weiteren Mitarbeiter und Mitarbeiterinnen sind in einem polizeilichen Teil- und Beamten. bereich tätig, ohne polizeiliche Befugnisse zu haben.
+<sup>1</sup> <sup>2</sup> der Kantonsverfassung und des Haftungsgesetzes vom 24. April 2008 . gaben über polizeiliche Befugnisse.
 
 <sup>5</sup> Der ausserkantonale Einsatz basellandschaftlicher Polizeikräfte darf in der
 
-<sup>4</sup> Polizeiaspirant oder Polizeiaspirantin ist, wer die Polizeischule absolviert. Regel erst angeordnet werden, wenn der ersuchende Kanton den Ersatz der Kosten zusichert. Der Kanton Basel-Landschaft ersetzt den Kantonen, die auf
+<sup>3</sup> Die weiteren Mitarbeiter und Mitarbeiterinnen sind in einem polizeilichen Teil- Regel erst angeordnet werden, wenn der ersuchende Kanton den Ersatz der bereich tätig, ohne polizeiliche Befugnisse zu haben. Kosten zusichert. Der Kanton Basel-Landschaft ersetzt den Kantonen, die auf
+
+<sup>4</sup> Polizeiaspirant oder Polizeiaspirantin ist, wer die Polizeischule absolviert. sein Ersuchen hin Polizeikräfte zur Verfügung stellen, die Kosten.
+
+<sup>6</sup> Vorbehalten bleiben staatsvertragliche Vereinbarungen zwischen den Kanto-
 
 ### § 10 Aufnahme in die Polizeischule <a id="art-10"></a>
 
-sein Ersuchen hin Polizeikräfte zur Verfügung stellen, die Kosten.
+nen.
 
-<sup>1</sup>
-
-<sup>6</sup> In die Polizeischule kann aufgenommen werden, wer mündig ist und das Vorbehalten bleiben staatsvertragliche Vereinbarungen zwischen den Kanto- Schweizer Bürgerrecht besitzt. Ausnahmsweise kann auf das Erfordernis des nen. Schweizer Bürgerrechts verzichtet werden.
-
-<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion entscheidet endgültig über die Auf-
+<sup>1</sup> In die Polizeischule kann aufgenommen werden, wer mündig ist und das Schweizer Bürgerrecht besitzt. Ausnahmsweise kann auf das Erfordernis des
 
 ### § 6 Gemeindepolizei <a id="art-6"></a>
 
-nahme von Bewerbern und Bewerberinnen in die Polizeischule.
+Schweizer Bürgerrechts verzichtet werden.
 
 <sup>1</sup> Die Aufgaben der Gemeindepolizei richten sich nach dem Gemeindegesetz.
 
-<sup>2</sup> Der Regierungsrat kann Gemeinden mit eigener Polizeiorganisation, deren
+<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion entscheidet endgültig über die Auf-
+
+<sup>2</sup> Der Regierungsrat kann Gemeinden mit eigener Polizeiorganisation, deren nahme von Bewerbern und Bewerberinnen in die Polizeischule. Angehörige über die entsprechende Ausbildung verfügen, mit Zustimmung des Gemeinderates weitere Aufgaben übertragen.
 
 ### § 11 Entlassung und Austritt aus der Polizeischule <a id="art-11"></a>
 
-Angehörige über die entsprechende Ausbildung verfügen, mit Zustimmung des
+<sup>3</sup> Der Regierungsrat und der Gemeinderat regeln die Einzelheiten in einer Verein-
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion kann Polizeiaspiranten und Polizeiaspi- Gemeinderates weitere Aufgaben übertragen. rantinnen bei Pflichtverletzungen oder bei ungenügenden Leistungen auf das
-
-<sup>3</sup> Der Regierungsrat und der Gemeinderat regeln die Einzelheiten in einer Verein- Ende des der Kündigung folgenden Monats entlassen. Bei groben Pflichtverletbarung. zungen ist die sofortige Entlassung möglich.
-
-<sup>2</sup> Polizeiaspiranten und Polizeiaspirantinnen können nach Rücksprache mit der
+<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion kann Polizeiaspiranten und Polizeiaspibarung. rantinnen bei Pflichtverletzungen oder bei ungenügenden Leistungen auf das Ende des der Kündigung folgenden Monats entlassen. Bei groben Pflichtverlet-
 
 ### § 7 Verhältnis der Gemeindepolizei zur Polizei Basel-Landschaft <a id="art-7"></a>
 
-Justiz-, Polizei- und Militärdirektion aus der Polizeischule austreten.
+zungen ist die sofortige Entlassung möglich.
 
 <sup>1</sup> Die kommunalen und kantonalen Polizeiorgane unterstützen sich gegenseitig.
 
-<sup>2</sup> Der Kanton stellt den Gemeinden Rechnung, wenn sie zur Erfüllung ihrer
+<sup>2</sup> Polizeiaspiranten und Polizeiaspirantinnen können nach Rücksprache mit der
+
+<sup>2</sup> Der Kanton stellt den Gemeinden Rechnung, wenn sie zur Erfüllung ihrer Justiz-, Polizei- und Militärdirektion aus der Polizeischule austreten. gemeindepolizeilichen Aufgaben die Mitarbeit der kantonalen Polizeiorgane in starkem Masse beanspruchen.
 
 <sup>1</sup>
 
 ### § 12 Voraussetzungen für die Aufnahme in den Polizeidienst <a id="art-12"></a>
 
-gemeindepolizeilichen Aufgaben die Mitarbeit der kantonalen Polizeiorgane in
-
-<sup>1</sup> Der Regierungsrat stellt die Mitglieder der Polizeileitung sowie die Abteilungsstarkem Masse beanspruchen. leiterinnen und Abteilungsleiter der Polizei an.<sup>2</sup>
-
 <sup>3</sup> Die Gemeinden können dem Kanton Rechnung stellen, wenn er zur Erfüllung
 
-<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion stellt die übrigen Angehörigen der Poliseiner polizeilichen Aufgaben die Mitarbeit der kommunalen Polizeiorgane in zei an.<sup>3</sup> starkem Masse beansprucht.
+<sup>1</sup> Der Regierungsrat stellt die Mitglieder der Polizeileitung sowie die Abteilungsseiner polizeilichen Aufgaben die Mitarbeit der kommunalen Polizeiorgane in leiterinnen und Abteilungsleiter der Polizei an.<sup>2</sup> starkem Masse beansprucht.
 
-<sup>3</sup> Polizeibeamter oder Polizeibeamtin kann werden, wer mündig ist, das Schweizer Bürgerrecht besitzt und eine polizeiliche Grundausbildung absolviert hat. Ausnahmsweise kann auf das Erfordernis des Schweizer Bürgerrechts verzichtet
+<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion stellt die übrigen Angehörigen der Polizei an.<sup>3</sup>
+
+<sup>3</sup> Polizeibeamter oder Polizeibeamtin kann werden, wer mündig ist, das Schwei-
 
 ## C. Dienstrechtliche Bestimmungen
 
-werden.
-
-<sup>4</sup> Personen mit besonderen Fachkenntnissen können auch ohne polizeiliche
+zer Bürgerrecht besitzt und eine polizeiliche Grundausbildung absolviert hat. Ausnahmsweise kann auf das Erfordernis des Schweizer Bürgerrechts verzichtet
 
 ### § 8 Beamtengesetz <a id="art-8"></a>
 
-Grundausbildung Polizeibeamter oder Polizeibeamtin werden. Soweit dieses Gesetz keine abweichenden Regelungen enthält, gilt das Beamtengesetz.
+werden. Soweit dieses Gesetz keine abweichenden Regelungen enthält, gilt das Beam-
 
-### § 13 Rückerstattung von Ausbildungskosten <a id="art-13"></a>
+<sup>4</sup> Personen mit besonderen Fachkenntnissen können auch ohne polizeiliche tengesetz. Grundausbildung Polizeibeamter oder Polizeibeamtin werden.
 
 ### § 9 Zusammensetzung der Polizei <a id="art-9"></a>
 
 <sup>1</sup> <sup>Fassung vom 25. September 1997 (GS 32.1008), in Kraft seit 1. April 1998.</sup>
 
-<sup>1</sup> Die Polizei besteht aus: Fassung vom 25. September 1997 (GS 32.1008), in Kraft seit 1. April 1998.
+GS 36.732, SGS 105 <sup>Fassung vom 25. September 1997 (GS 32.1008), in Kraft seit 1. April 1998.</sup>
 
-Fassung vom 25. September 1997 (GS 32.1008) / 2. Februar 1998 (GS 33.16; Berichtigung), in Kraft seit 1. April 1998.
+Fassung vom 24. April 2008 (GS 36.738), in Kraft seit 1. September 2008. <sup>Fassung vom 25. September 1997 (GS 32.1008) / 2. Februar 1998 (GS 33.16; Berichtigung), in Kraft seit 1. April 1998.</sup>
 
-79 - 1.9.2007 6
+81 - 1.9.2008 6
 
-Der Regierungsrat kann die Rückerstattung eines Teils der Ausbildungskosten Das polizeiliche Handeln kann sich gegen andere als in Absatz 1 und 2 erwähnfordern, wenn: te Personen richten, wenn:
+### § 13 Rückerstattung von Ausbildungskosten Sache ausübt. <a id="art-13"></a>
+
+Der Regierungsrat kann die Rückerstattung eines Teils der Ausbildungskosten <sup>3</sup>  Das polizeiliche Handeln kann sich gegen andere als in Absatz 1 und 2 erwähnfordern, wenn: te Personen richten, wenn:
 
 | a. | der Polizeiaspirant oder die Polizeiaspirantin aus der Polizeischule austritt | a. | eine erhebliche Störung oder eine unmittelbar drohende, erhebliche Gefahr |
 |---|---|---|---|
@@ -251,11 +250,11 @@ führt.
 |---|---|---|
 | unmittelbar von einem Tier oder einer Sache aus, richtet sich das polizeiliche | 1 |
 
-Im Zuge einer Fahndung, zur Abwendung einer Gefahr, zur Durchsetzung der Handeln gegen diejenige Person, die als Eigentümer oder Eigentümerin oder aus Rechtsordnung oder – unter den Voraussetzungen von § 3 Absatz 2 – zum einem anderen Grund die tatsächliche Verfügungsgewalt über das Tier oder die Schutz privater Rechte kann die Polizei eine Person anhalten, ihre Identität Sache ausübt. feststellen und abklären, ob nach ihr oder nach Fahrzeugen oder anderen Sa-
+Im Zuge einer Fahndung, zur Abwendung einer Gefahr, zur Durchsetzung der Handeln gegen diejenige Person, die als Eigentümer oder Eigentümerin oder aus Rechtsordnung oder – unter den Voraussetzungen von § 3 Absatz 2 – zum einem anderen Grund die tatsächliche Verfügungsgewalt über das Tier oder die Schutz privater Rechte kann die Polizei eine Person anhalten, ihre Identität
 
-79 - 1.9.2007 7 8
+81 - 1.9.2008 7 8
 
-chen, die sich in ihrem Gewahrsam befinden, gefahndet wird oder ob sie die Zwecks vorladen, wenn dies für die Durchführung einer Befragung oder erken- Rechtsordnung verletzt hat. nungsdienstlicher Massnahmen erforderlich ist.
+feststellen und abklären, ob nach ihr oder nach Fahrzeugen oder anderen Sa- Die Polizei kann eine Person schriftlich oder mündlich unter Angabe des chen, die sich in ihrem Gewahrsam befinden, gefahndet wird oder ob sie die Zwecks vorladen, wenn dies für die Durchführung einer Befragung oder erken- Rechtsordnung verletzt hat. nungsdienstlicher Massnahmen erforderlich ist.
 
 <sup>2</sup> <sup>2</sup> Die angehaltene Person muss auf Verlangen ihre Personalien angeben, mitge- Leistet eine Person einer Vorladung ohne hinreichenden Grund keine Folge und führte Ausweise vorlegen, Sachen in ihrem Gewahrsam vorzeigen und zu diesem ist ihr Erscheinen auf der Polizeidienststelle unbedingt erforderlich, kann die Zweck Fahrzeuge und Behältnisse öffnen. Polizei sie vorführen. In der Vorladung muss auf die Möglichkeit der Vorführung hingewiesen werden.
 
@@ -282,16 +281,15 @@ Die Polizei kann Personen über Sachverhalte befragen, deren Kenntnis zur <sup>1
 
 Erfüllung einer polizeilichen Aufgabe von Bedeutung ist.
 
-<sup>1</sup> Gefährdet eine Person jemanden innerhalb einer bestehenden oder aufgelösten familiären oder partnerschaftlichen Beziehung oder droht sie mit einer ernsthaften
+<sup>1</sup> Gefährdet eine Person jemanden innerhalb einer bestehenden oder aufgelösten familiären oder partnerschaftlichen Beziehung oder droht sie mit einer ernsthaften Gefährdung, kann die Polizei
 
-### § 23 <a id="art-23"></a>
-
-Erkennungsdienstliche Massnahmen Gefährdung, kann die Polizei
+### § 23 Erkennungsdienstliche Massnahmen <a id="art-23"></a>
 
 | 1  Erkennungsdienstliche Massnahmen sind insbesondere: | a. | sie aus der Wohnung oder dem Haus wegweisen; |
 |---|---|---|
 | a. | die Abnahme von Finger- und Handflächenabdrücken, | b. | ihr die Betretung eines eng umgrenzten Gebietes untersagen; |
-| b. | die Aufnahme von Photographien, | c. | ihr verbieten, mit bestimmten Personen in irgendeiner Form Kontakt auf- |
+| c. | ihr verbieten, mit bestimmten Personen in irgendeiner Form Kontakt auf- |
+| b. | die Aufnahme von Photographien, |
 
 zunehmen. c. die Feststellung äusserer körperlicher Merkmale,
 
@@ -313,88 +311,63 @@ zunehmen. c. die Feststellung äusserer körperlicher Merkmale,
 
 <sup>2</sup> Die Polizei übermittelt die Adresse der gefährdeten sowie der weggewiesenen zuständigen Behörde dem Obhutsinhaber oder der Obhutsinhaberin zu. Person umgehend von Amtes wegen an die zuständigen Beratungsstellen.
 
-<sup>3</sup> Sind Unmündige oder mit vormundschaftlichen Massnahmen belastete Perso-
-
 ### § 25 Polizeiliche Vorladung <a id="art-25"></a>
-
-<sup>1</sup> Die Polizei kann eine Person schriftlich oder mündlich unter Angabe des Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006.
 
 Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006.
 
-79 - 1.9.2007 9 10
+Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006.
 
-nen betroffen oder kommen vormundschaftliche Massnahmen in Betracht, macht Entfällt der Grund für den Gewahrsam, spätestens aber nach 24 Stunden, muss die Polizei unverzüglich Meldung an die zuständige vormundschaftliche Behörde. die Polizei die festgehaltene Person in jedem Fall aus dem Polizeigewahrsam entlassen, sofern die Fortdauer des Freiheitsentzuges nicht aufgrund eines anderen Gesetzes angeordnet worden ist.
+81 - 1.9.2008 9 10
 
-### § 26c <sup>1</sup> Verlängerung der Wegweisung und des Betretungsverbotes bei häuslicher Gewalt <a id="art-26c"></a>
+Sind Unmündige oder mit vormundschaftlichen Massnahmen belastete Perso- Entfällt der Grund für den Gewahrsam, spätestens aber nach 24 Stunden, muss nen betroffen oder kommen vormundschaftliche Massnahmen in Betracht, macht die Polizei die festgehaltene Person in jedem Fall aus dem Polizeigewahrsam die Polizei unverzüglich Meldung an die zuständige vormundschaftliche Behörde. entlassen, sofern die Fortdauer des Freiheitsentzuges nicht aufgrund eines anderen Gesetzes angeordnet worden ist.
 
-### § 28 Anordnung der Blutprobe <a id="art-28"></a>
+<sup>1</sup>
 
-<sup>1</sup> Hat die gefährdete Person innert zehn Tagen seit der Wegweisung beim zu-
+### § 26c Verlängerung der Wegweisung und des Betretungsverbotes bei häuslicher Gewalt § 28 Anordnung der Blutprobe <a id="art-26c"></a>
 
-<sup>1</sup> ständigen Gericht um Anordnung von Schutzmassnahmen ersucht, verlängern Die Polizei kann bei klaren Anzeichen von Angetrunkenheit die Blutprobe bei sich die Wegweisung und das Betretungsverbot automatisch bis zum Entscheid Fahrzeugführern und Fahrzeugführerinnen und an Verkehrsunfällen beteiligten des Gerichts, längstens um vierzehn Tage. Strassenbenützern und Strassenbenützerinnen anordnen.
+<sup>1</sup> <sup>1</sup> Hat die gefährdete Person innert zehn Tagen seit der Wegweisung beim zu- Die Polizei kann bei klaren Anzeichen von Angetrunkenheit die Blutprobe bei ständigen Gericht um Anordnung von Schutzmassnahmen ersucht, verlängern Fahrzeugführern und Fahrzeugführerinnen und an Verkehrsunfällen beteiligten sich die Wegweisung und das Betretungsverbot automatisch bis zum Entscheid Strassenbenützern und Strassenbenützerinnen anordnen. des Gerichts, längstens um vierzehn Tage. <sup>2</sup> Bei Verweigerung der Blutprobe und bei unklarem Sachverhalt sind die An-
 
-<sup>2</sup> <sup>2</sup> Das Gericht setzt die Parteien und die Polizei unverzüglich über den Eingang Bei Verweigerung der Blutprobe und bei unklarem Sachverhalt sind die Andes Gesuchs um Schutzmassnahmen, über die Verlängerung der Frist und über ordnungen des zuständigen Statthalteramtes einzuholen. den Entscheid des Gerichts in Kenntnis.
-
-<sup>3</sup> Mit dem rechtskräftigen Entscheid des Gerichts über die Anordnung von
+<sup>2</sup> Das Gericht setzt die Parteien und die Polizei unverzüglich über den Eingang ordnungen des zuständigen Statthalteramtes einzuholen. des Gesuchs um Schutzmassnahmen, über die Verlängerung der Frist und über den Entscheid des Gerichts in Kenntnis.
 
 ### § 29 Durchsuchung von Personen <a id="art-29"></a>
 
-Schutzmassnahmen fällt das Wegweisungsverfahren dahin.
+<sup>3</sup> Mit dem rechtskräftigen Entscheid des Gerichts über die Anordnung von
 
-<sup>1</sup> Die Polizei kann eine Person durchsuchen, wenn:
-
-- a. dies nach den Umständen zum Schutz der Polizeibeamten und Polizei-
+<sup>1</sup> Die Polizei kann eine Person durchsuchen, wenn: Schutzmassnahmen fällt das Wegweisungsverfahren dahin. a. dies nach den Umständen zum Schutz der Polizeibeamten und Polizeibeamtinnen oder dritter Personen erforderlich erscheint;
 
 ### § 27 Polizeigewahrsam <a id="art-27"></a>
 
-beamtinnen oder dritter Personen erforderlich erscheint;
+- b. dringender Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von
 
-<sup>1</sup> Die Polizei kann vorübergehend Personen in Gewahrsam nehmen: b. dringender Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von
+<sup>1</sup> Die Polizei kann vorübergehend Personen in Gewahrsam nehmen: Gesetzes wegen sicherzustellen sind; a. die wegen ihres Zustandes oder Verhaltens öffentliches Ärgernis erregen c. dies zur Identitätsfeststellung erforderlich ist; oder die öffentliche Sicherheit und Ordnung gefährden; d. sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden b. die sich dem Vollzug einer Freiheitsstrafe oder einer anderen freiheitsentzie- Zustand befindet und die Durchsuchung zu ihrem Schutz erforderlich ist. henden Massnahme entzogen haben;
 
-| a. | die wegen ihres Zustandes oder Verhaltens öffentliches Ärgernis erregen | Gesetzes wegen sicherzustellen sind; |
-|---|---|---|
+<sup>2</sup> Die Durchsuchung ist von einer Person gleichen Geschlechts oder von einem c. soweit dies zur Sicherstellung des Vollzugs einer durch die zuständige Arzt oder einer Ärztin vorzunehmen, es sei denn, diese Massnahme ertrage Instanz angeordneten Wegweisung, Ausweisung, Landesverweisung oder keinen Aufschub. Auslieferungshaft notwendig ist.
 
-oder die öffentliche Sicherheit und Ordnung gefährden; c. dies zur Identitätsfeststellung erforderlich ist; b. die sich dem Vollzug einer Freiheitsstrafe oder einer anderen freiheitsentzied. sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden henden Massnahme entzogen haben; Zustand befindet und die Durchsuchung zu ihrem Schutz erforderlich ist. c. soweit dies zur Sicherstellung des Vollzugs einer durch die zuständige
+<sup>3</sup> Die Entkleidung der betroffenen Person ist nur soweit zulässig, als dies für die
 
-<sup>2</sup> Die Durchsuchung ist von einer Person gleichen Geschlechts oder von einem Instanz angeordneten Wegweisung, Ausweisung, Landesverweisung oder Arzt oder einer Ärztin vorzunehmen, es sei denn, diese Massnahme ertrage Auslieferungshaft notwendig ist. keinen Aufschub.
+<sup>2</sup> d. die in Fällen der häuslichen Gewalt andere Personen ernsthaft gefährden Durchsuchung unbedingt erforderlich ist. Sie ist von einer Person gleichen oder diesen mit einer ernsthaften Gefährdung drohen. Es kann gleichzeitig Geschlechts oder von einem Arzt oder einer Ärztin vorzunehmen. Menschenwüreine Wegweisung und ein Betretungsverbot verfügt werden. de und Schamgefühl sind zu achten.
 
-<sup>2</sup> d. die in Fällen der häuslichen Gewalt andere Personen ernsthaft gefährden
+<sup>2</sup> Die festgehaltene Person hat Anspruch auf:
 
-<sup>3</sup> Die Entkleidung der betroffenen Person ist nur soweit zulässig, als dies für die oder diesen mit einer ernsthaften Gefährdung drohen. Es kann gleichzeitig Durchsuchung unbedingt erforderlich ist. Sie ist von einer Person gleichen eine Wegweisung und ein Betretungsverbot verfügt werden. Geschlechts oder von einem Arzt oder einer Ärztin vorzunehmen. Menschenwür-
-
-<sup>2</sup> Die festgehaltene Person hat Anspruch auf: de und Schamgefühl sind zu achten.
-
-a. unverzügliche und verständliche Unterrichtung über die Gründe ihrer Festnahme und über ihre Rechte;
+a. unverzügliche und verständliche Unterrichtung über die Gründe ihrer Fest-
 
 ### § 30 Durchsuchung von beweglichen Sachen <a id="art-30"></a>
 
-| b. | Benachrichtigung einer Person ihres Vertrauens in der Schweiz; | 1 |
+nahme und über ihre Rechte;
+
+<sup>1</sup> Die Polizei kann Fahrzeuge und andere bewegliche Sachen durchsuchen, b. Benachrichtigung einer Person ihres Vertrauens in der Schweiz; wenn: c. rechtliches Gehör vor dem Statthalteramt innert 24 Stunden seit ihrer Festa. sie sich im Gewahrsam einer Person befinden, die gemäss § 29 durchsucht nahme. werden darf;
+
+<sup>3</sup> Das Statthalteramt ist für die Durchführung des rechtlichen Gehörs nicht an b. der dringende Verdacht besteht, dass sich in ihnen eine Person befindet, die Weisungen der vorgesetzten Behörden gebunden. widerrechtlich festgehalten wird oder die in Gewahrsam genommen werden darf;
+
+<sup>4</sup> Das Statthalteramt ordnet die Freilassung der betroffenen Person an, wenn es
+
+| nach erfolgter Anhörung zum Schluss kommt, dass die Voraussetzungen des | c. | der dringende Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, |
 |---|---|---|
-
-Die Polizei kann Fahrzeuge und andere bewegliche Sachen durchsuchen,
-
-| c. | rechtliches Gehör vor dem Statthalteramt innert 24 Stunden seit ihrer Fest- | wenn: |
-|---|---|---|
-
-nahme. a. sie sich im Gewahrsam einer Person befinden, die gemäss § 29 durchsucht werden darf;
-
-<sup>3</sup> Das Statthalteramt ist für die Durchführung des rechtlichen Gehörs nicht an
-
-| Weisungen der vorgesetzten Behörden gebunden. | b. | der dringende Verdacht besteht, dass sich in ihnen eine Person befindet, die |
-|---|---|---|
-
-widerrechtlich festgehalten wird oder die in Gewahrsam genommen werden
-
-<sup>4</sup> Das Statthalteramt ordnet die Freilassung der betroffenen Person an, wenn es darf; nach erfolgter Anhörung zum Schluss kommt, dass die Voraussetzungen des
-
-| Polizeigewahrsams nicht erfüllt sind. | c. | der dringende Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, |
-|---|---|---|
-
-der sichergestellt werden darf.
+| Polizeigewahrsams nicht erfüllt sind. | der sichergestellt werden darf. |
 
 <sup>2</sup> Die Durchsuchung wird soweit möglich in Anwesenheit jener Person durch- Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006. geführt, welche die Sachherrschaft ausübt. Ist sie abwesend, so muss ein Ver- Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006.
 
-79 - 1.9.2007 11 12
+81 - 1.9.2008 11 12
 
 treter oder eine Vertreterin oder ein Zeuge oder eine Zeugin beigezogen werden. Erheben mehrere Personen Anspruch auf die herauszugebende Sache oder ist die Berechtigung sonst zweifelhaft, gewährt die Polizei den Ansprecherinnen und Ansprechern eine Frist zur Erwirkung eines richterlichen Entscheids auf Heraus-
 
@@ -450,7 +423,7 @@ Fassung vom 22. Februar 2001 (GS 34.211), in Kraft seit 1. April 2002.
 
 Ergänzung vom 16. November (GS 36.214), in Kraft seit 1. August 2007. <sup>Fassung vom 22. Februar 2001 (GS 34.211), in Kraft seit 1. April 2002.</sup>
 
-79 - 1.9.2007 13 14
+81 - 1.9.2008 13 14
 
 | b. | andere Massnahmen erfolglos geblieben sind oder weniger eingreifende | Umständen angemessenen Weise von der Schusswaffe Gebrauch zu machen, |
 |---|---|---|
@@ -512,7 +485,7 @@ beschädigen wird;
 
 Fassung vom 22. Februar 2001 (GS 34.211), in Kraft seit 1. April 2002.
 
-79 - 1.9.2007 15 16
+81 - 1.9.2008 15 16
 
 ### § 42a <a id="art-42a"></a>
 
@@ -591,7 +564,7 @@ GS 31.847, SGS 271
 
 GS 30.625, SGS 162 <sup>Aufgehoben am 11. Mai 2006 (GS 35.948), mit Wirkung ab 1. Oktober 2006.</sup>
 
-79 - 1.9.2007 17 18
+81 - 1.9.2008 17 18
 
 Gleichwertige auswärtige Bewilligungen werden auf Gesuch hin anerkannt. verzüglich schriftlich zu bestätigen.
 
@@ -667,7 +640,7 @@ sind darzulegen.
 
 In dringenden Fällen kann das Gesuch mündlich gestellt werden. Es ist un-
 
-79 - 1.9.2007 19
+81 - 1.9.2008 19
 
 Das Gesetz vom 28. Mai 1970 über die Organisation und die Verwaltung der Gemeinden) wird wie folgt geändert: ...<sup>2</sup>
 
@@ -693,4 +666,4 @@ GS 32.793
 
 Vom Regierungsrat am 18. März 1997 auf den 1. Januar 1998 in Kraft gesetzt.
 
-79 - 1.9.2007
+81 - 1.9.2008
