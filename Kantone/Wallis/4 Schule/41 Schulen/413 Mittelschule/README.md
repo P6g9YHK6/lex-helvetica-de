@@ -12,7 +12,7 @@
 | [413.100](413.100%20Allgemeines%20Reglement%20%C3%BCber%20die%20Mittelschulen.md) | Allgemeines Reglement über die Mittelschulen |  | 2003-01-01 | 2003-01-01 |
 | [413.101](413.101%20Verordnung%20%C3%BCber%20die%20Direktionen%20der%20allgemeinen%20Mittelschulen.md) | Verordnung über die Direktionen der allgemeinen Mittelschulen |  | 1974-09-01 | 1974-09-01 |
 | [413.106](413.106%20Reglement%20der%20Handelsmittelschulen%20%28RHMS%29.md) | Reglement der Handelsmittelschulen | RHMS | 1991-08-01 | 1991-08-01 |
-| [413.108](413.108%20Reglement%20%C3%BCber%20die%20Fachmittelschulen.md) | Reglement über die Fachmittelschulen |  | 2002-01-30 | 2008-08-01 |
+| [413.108](413.108%20Reglement%20%C3%BCber%20die%20Fachmittelschulen.md) | Reglement über die Fachmittelschulen |  | 2002-01-30 | 2008-09-01 |
 | [413.109](413.109%20Reglement%20der%20Schule%20f%C3%BCr%20Berufsvorbereitung%20des%20Kantons%20Wallis.md) | Reglement der Schule für Berufsvorbereitung des Kantons Wallis |  | 2006-08-21 | 2007-09-01 |
 | [413.110](413.110%20Reglement%20%C3%BCber%20die%20Schulzeit%20am%20Gymnasium%20und%20die%20Maturit%C3%A4tspr%C3%BCfungen.md) | Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen |  | 2001-08-01 | 2008-08-01 |
 | [413.114](413.114%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Einschreibegeb%C3%BChren%20f%C3%BCr%20die%20Diplom-%20und%20Maturit%C3%A4tspr%C3%BCfungen.md) | Beschluss über die Festsetzung der Einschreibegebühren für die Diplom- und Maturitätsprüfungen |  | 1991-07-12 | 1991-07-12 |
