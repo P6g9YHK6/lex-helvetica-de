@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [427.620](427.620%20Beschluss%20des%20Regierungsrates%20betreffend%20Beaufsichtigung%20der%20Lehrverh%C3%A4ltnisse%20im%20Molkeristengewerbe.md) | Beschluss des Regierungsrates betreffend Beaufsichtigung der Lehrverhältnisse im Molkeristengewerbe |  | 1998-01-01 | 1998-01-01 |
 | [427.800](427.800%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20Lehrabschlusspr%C3%BCfung%20f%C3%BCr%20gelernte%20Matrosen%20und%20Matrosinnen%E2%80%A6.md) | Reglement über die Ausbildung und Lehrabschlussprüfung für gelernte Matrosen und Matrosinnen der Binnenschifffahrt |  | 2000-08-01 | 2000-08-01 |
 | [427.920](427.920%20Verordnung%20%C3%BCber%20den%20Bildungsgang%20Pflege%20HF%20am%20Bildungszentrum%20Gesundheit%20Basel-Stadt.md) | Verordnung über den Bildungsgang Pflege HF am Bildungszentrum Gesundheit Basel-Stadt |  | 2008-09-01 | 2008-09-01 |
+| [427.930](427.930%20Verordnung%20%C3%BCber%20den%20Bildungsgang%20zur%20diplomierten%20Fachfrau%20f%C3%BCr%20medizinisch%20technische%20Radiologie%E2%80%A6.md) | Verordnung über den Bildungsgang zur diplomierten Fachfrau für medizinisch technische Radiologie HF / zum diplomierten Fachmann für medizinisch technische Radiologie HF |  | 2008-09-01 | 2008-09-01 |
