@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [106.12](106.12%20Verordnung%20%C3%BCber%20das%20Internet-Amtsblatt.md) | Verordnung über das Internet-Amtsblatt |  | 2007-08-01 | 2007-08-01 |
 | [106.51](106.51%20Regierungsratsverordnung%20%C3%BCber%20die%20Information.md) | Regierungsratsverordnung über die Information |  | 1978-03-01 | 1978-03-01 |
 | [107](107%20Kantonales%20Statistikgesetz.md) | Kantonales Statistikgesetz |  | 2008-09-01 | 2008-09-01 |
+| [107.11](107.11%20Kantonale%20Statistikverordnung.md) | Kantonale Statistikverordnung |  | 2008-09-01 | 2008-09-01 |
 | [108](108%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz%20%28EG%20GlG%29.md) | Einführungsgesetz zum Gleichstellungsgesetz | EG GlG | 2002-04-01 | 2002-04-01 |
 | [108.11](108.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz%20%28Gleichstellungsverordnung%29.md) | Verordnung zum Einführungsgesetz zum Gleichstellungsgesetz | Gleichstellungsverordnung | 1999-01-01 | 1999-01-01 |
 | [108.31](108.31%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20sexuellen%20Integrit%C3%A4t%20am%20Arbeitsplatz.md) | Verordnung über den Schutz der sexuellen Integrität am Arbeitsplatz |  | 2003-03-01 | 2003-03-01 |
