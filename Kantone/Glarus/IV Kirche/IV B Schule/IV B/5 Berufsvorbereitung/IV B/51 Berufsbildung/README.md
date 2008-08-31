@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [IV B/51/7](IV%20B-51-7%20Reglement%20%C3%BCber%20den%20Lehrlingsurlaub.md) | Reglement über den Lehrlingsurlaub |  | 1988-01-01 | 1988-01-01 |
 | [IV B/51/8](IV%20B-51-8%20Reglement%20%C3%BCber%20die%20Berufsmaturit%C3%A4t.md) | Reglement über die Berufsmaturität |  | 2000-08-01 | 2006-05-07 |
 | [IV B/51/9/1](IV%20B-51-9-1%20Schulordnung%20der%20Pflegeschule%20Glarus.md) | Schulordnung der Pflegeschule Glarus |  | 2008-06-16 | 2008-06-16 |
+| [IV B/51/9/2](IV%20B-51-9-2%20Promotionsordnung%20f%C3%BCr%20die%20Ausbildung%20zur%20dipl.%20Pflegefachfrau%20HF%20oder%20zum%20dipl.%20Pflegefachmann%20HF%E2%80%A6.md) | Promotionsordnung für die Ausbildung zur dipl. Pflegefachfrau HF oder zum dipl. Pflegefachmann HF an der Pflegeschule Glarus |  | 2008-09-01 | 2008-09-01 |
 | [IV B/51/9/3](IV%20B-51-9-3%20Promotionsordnung%20der%20Pflegeschule%20Glarus%20f%C3%BCr%20den%20Ausbildungsgang%20zur%20Fachangestellten%20Gesundheit%E2%80%A6.md) | Promotionsordnung der Pflegeschule Glarus für den Ausbildungsgang zur Fachangestellten Gesundheit FAGE |  | 2006-05-07 | 2006-05-07 |
