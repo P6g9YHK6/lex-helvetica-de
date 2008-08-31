@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [764.100](764.100%20Wassernutzungsgesetz%20%28WnG%29.md) | Wassernutzungsgesetz | WnG | 2008-09-01 | 2008-09-01 |
+| [764.110](764.110%20Wassernutzungsabgabendekret%20%28WnD%29.md) | Wassernutzungsabgabendekret | WnD | 2008-09-01 | 2008-09-01 |
