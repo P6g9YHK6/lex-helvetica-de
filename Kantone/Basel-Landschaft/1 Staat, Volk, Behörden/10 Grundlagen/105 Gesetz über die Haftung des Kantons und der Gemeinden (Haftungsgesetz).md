@@ -1,0 +1,266 @@
+---
+canton: "BL"
+nr: "105"
+title: "Gesetz über die Haftung des Kantons und der Gemeinden"
+short: "Haftungsgesetz"
+link: "https://bl.clex.ch/app/de/texts_of_law/105"
+version_date: "2008-09-01"
+type: "Gesetz"
+adopted: "2008-04-24"
+in_force_since: "1995-01-01"
+source_format: "pdf"
+---
+
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+# Erlasstitel Gesetz über die Haftung des Kantons und der Gemeinden (Haftungsgesetz)
+
+SGS-Nr. 105
+
+GS-Nr. 36.732
+
+Erlassdatum 24. April 2008 (Landratsgeschäft 2007-082)
+
+In Kraft seit 1. September 2008
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+
+1
+
+## Gesetz über die Haftung des Kantons und der Gemeinden (Haftungsgesetz)
+
+Vom 24. April 2008[^gesetz-1]
+
+GS 36.0732
+
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 13, § 60 und § 63
+
+<sup>2</sup> Absatz 1 der Kantonsverfassung , beschliesst:
+
+[^gesetz-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.
+
+## A. Allgemeines
+
+### § 1 Begriffe <a id="art-1"></a>
+
+<sup>1</sup> Als Staat im Sinne dieses Gesetzes gelten der Kanton, die Gemeinden und die weiteren Körperschaften und Organe gemäss dem Gemeindegesetz sowie die juristischen Personen des kantonalen öffentlichen Rechts mit Ausnahme der Basellandschaftlichen Kantonalbank, der Basellandschaftlichen Pensionskasse und der Landeskirchen.
+
+<sup>2</sup> Als Mitarbeitende im Sinne dieses Gesetzes gelten, wer
+
+a. in einem Arbeitsverhältnis zum Staat steht;
+
+b. nebenamtliche Richterin oder nebenamtlicher Richter ist;
+
+c. Inhaberin oder Inhaber eines anderen Nebenamtes ist;
+
+d. Mitglied des Regierungsrates oder von exekutiven Organen und Behörden gemäss Gemeindegesetz ist;
+
+e. Ombudsman ist.
+
+### § 2 Anzuwendendes Recht <a id="art-2"></a>
+
+<sup>1</sup> Soweit die Haftung des Staates und der Mitarbeitenden durch Bundesrecht oder andere kantonale Gesetze geregelt ist, findet dieses Gesetz keine Anwendung.
+
+<sup>2</sup> Soweit dieses Gesetz keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechts[^art_2-1] anzuwenden.
+
+<sup>3</sup> Soweit der Staat als Subjekt des Zivilrechts auftritt, ist dieses anzuwenden.
+
+[^art_2-1]: SR 220
+
+## B. Haftung des Staates
+
+### § 3 Grundsätze <a id="art-3"></a>
+
+<sup>1</sup> Der Staat haftet nach den Bestimmungen dieses Gesetzes für den Schaden, den seine Mitarbeitenden in Ausübung ihrer amtlichen Tätigkeiten Dritten rechtswidrig verursachen.
+
+<sup>2</sup> Gegenüber den fehlbaren Mitarbeitenden steht der geschädigten Person kein vermögensrechtlicher Anspruch zu.
+
+<sup>3</sup> Wird eine Verfügung oder ein Entscheid im Rechtsmittelverfahren geändert, haftet der Staat nur, wenn Mitarbeitende einer Vorinstanz eine Amtspflicht vorsätzlich verletzt haben.
+
+<sup>4</sup> Für Schaden aus unrichtiger Auskunft oder Empfehlung haftet der Staat nur bei Vorsatz oder grober Fahrlässigkeit der Mitarbeitenden.
+
+### § 4 Genugtuung <a id="art-4"></a>
+
+Die Bestimmungen des Schweizerischen Obligationenrechts über die Leistung von Genugtuung sind anzuwenden, wobei ein Verschulden nicht vorausgesetzt wird.
+
+### § 5 Herabsetzungsgründe und Haftungsausschluss <a id="art-5"></a>
+
+<sup>1</sup> Die Haftung des Staates entfällt insbesondere, wenn
+
+a. der Schaden aufgrund höherer Gewalt, durch das Verhalten einer dritten oder der geschädigten Person eingetreten ist;
+
+b. die geschädigte Person es unterlässt, Rechtsmittel zu ergreifen, die ihr zur Verfügung standen, um sich dem schädigenden Verhalten zu widersetzen.
+
+<sup>2</sup> Erfolgt die Schädigung in Ausübung einer staatlichen Tätigkeit zum Schutze oder im Interesse der geschädigten Person, kann die Haftung angemessen herabgesetzt oder ausgeschlossen werden.
+
+<sup>3</sup> Im Übrigen sind die Herabsetzungs- und Ausschliessungsgründe gemäss den Bestimmungen des Schweizerischen Obligationenrechts anwendbar.
+
+### § 6 Haftung für rechtmässiges Verhalten des Staates <a id="art-6"></a>
+
+<sup>1</sup> Der Staat haftet auch für den Schaden, den seine Mitarbeitenden rechtmässig verursacht haben, wenn einzelne unverhältnismässig schwer betroffen sind und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen (§ 13 Absatz 2 KV).
+
+<sup>2</sup> Die Haftung des Staates für rechtmässiges Verhalten entfällt insbesondere, wenn:
+
+a. der Staat nicht hoheitlich gehandelt hat;
+
+b. die geschädigte Person durch eigenes Handeln Anlass zur Schädigung gegeben hat. Im Übrigen sind die Herabsetzungs- und Ausschliessungsgründe gemäss § 5 dieses Gesetzes und den Bestimmungen des Schweizerischen Obligationenrechts sinngemäss anwendbar.
+
+### § 7 Verfahren <a id="art-7"></a>
+
+<sup>1</sup> Forderungen geschädigter Personen werden aufgrund verwaltungsgerichtlicher Klage vom Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, beurteilt.
+
+<sup>2</sup> Für Forderungen von Mitarbeitenden gegen den Staat aus dem Arbeitsverhältnis ist das Verfahren gemäss Personalgesetz[^art_7-1] anwendbar.
+
+<sup>3</sup> Forderungen gegen den Staat können für Einigungsverhandlungen bei der zuständigen Instanz angemeldet werden. Zuständig ist:
+
+a. die sachlich zuständige Direktion für die Kantonsverwaltung;
+
+b. die jeweilige Spitaldirektion für die Belange ihres Spitalbetriebs;
+
+c. die Geschäftsleitung des Kantonsgerichts für die Gerichte und die Untersuchungsrichterämter;
+
+d. der Ombudsman für die Ombudsstelle;
+
+e. die jeweilige Gemeindeverwaltung für kommunale Angelegenheiten;
+
+f. die jeweilige juristische Person des öffentlichen Rechts für ihre Angelegenheiten.
+
+[^art_7-1]: SGS 150
+
+### § 8 Mehrere Gemeinwesen <a id="art-8"></a>
+
+<sup>1</sup> Für Schäden, die jemandem durch die Tätigkeit einer oder eines im Dienste mehrerer Gemeinwesen stehenden Mitarbeitenden entstanden sind, haftet das Gemeinwesen, das die Mitarbeitende oder den Mitarbeitenden gewählt oder angestellt hat.
+
+<sup>2</sup> Ist die oder der Mitarbeitende von mehreren Gemeinwesen gemeinsam gewählt oder angestellt worden, so haften diese solidarisch.
+
+<sup>3</sup> Die beteiligten Gemeinwesen tragen den Schaden im internen Verhältnis nach Massgabe ihrer Interessen an der amtlichen Verrichtung.
+
+### § 9 Prüfungsbefugnis bei formeller Rechtskraft <a id="art-9"></a>
+
+Im Verfahren um Haftungsforderungen kann die Rechtmässigkeit formell rechtskräftiger Verfügungen, Entscheide und Urteile nicht überprüft werden; ausgenommen bei Nichtigkeit.
+
+### § 10 Verjährung <a id="art-10"></a>
+
+<sup>1</sup> Die Verjährung der Haftung des Staates richtet sich unter Vorbehalt dieses oder eines anderen Gesetzes nach den Bestimmungen des Schweizerischen Obligationenrechts. 4
+
+Mit der Forderungsanmeldung steht die Verjährung für die Dauer der Einigungsverhandlung still, bis eine Partei die Fortsetzung der Verhandlung verweigert, jedoch längstens sechs Monate.
+
+## C. Haftung und Schadloshaltung der Mitarbeitenden
+
+### § 11 Direkter Schaden (Eigenschadenforderung) <a id="art-11"></a>
+
+Mitarbeitende haften dem Staat für den Schaden, den sie ihm rechtswidrig sowie vorsätzlich oder grobfahrlässig verursacht haben.
+
+### § 12 Rückgriff bei Schädigung Dritter (Rückgriffsforderung) <a id="art-12"></a>
+
+Der Staat kann auf Mitarbeitende Rückgriff nehmen, soweit diese Dritten rechtswidrig und vorsätzlich oder grobfahrlässig einen Schaden verursacht haben und soweit der Staat dafür Ersatz zu leisten hat.
+
+### § 13 Gemeinsame Schadensverursachung <a id="art-13"></a>
+
+<sup>1</sup> Haben mehrere Mitarbeitende den Schaden gemeinsam und grobfahrlässig verursacht, sind sie je anteilsmässig nach dem Grad ihres Verschuldens zu belangen.
+
+<sup>2</sup> Haben mehrere Mitarbeitende den Schaden gemeinsam und vorsätzlich verursacht, so haften sie solidarisch.
+
+### § 14 Haftungsausschluss bei Behördenbeschlüssen <a id="art-14"></a>
+
+Haben Behördenmitglieder nicht für einen Beschluss gestimmt, haften sie nicht für den daraus resultierenden Schaden.
+
+### § 15 Schadloshaltung der persönlich haftenden Mitarbeitenden <a id="art-15"></a>
+
+Haften Mitarbeitende aus amtlicher Tätigkeit persönlich, werden sie vom Staat schadlos gehalten, sofern sie weder den Schaden vorsätzlich noch grobfahrlässig verursacht noch nachher durch eigenmächtiges Vorgehen die Stellung des Staates verschlechtert haben.
+
+### § 16 Haftung nach Ausscheiden aus dem Arbeitsverhältnis <a id="art-16"></a>
+
+Eigenschaden- und Rückgriffsforderungen gegen Mitarbeitende können auch nach Auflösung des Arbeitsverhältnisses, Amtes oder Nebenamtes geltend gemacht werden.
+
+### § 17 Verrechnung <a id="art-17"></a>
+
+<sup>1</sup> Eigenschaden- und Rückgriffsforderungen gegen Mitarbeitende können mit Besoldungs- und anderen Ansprüchen verrechnet werden, soweit diese pfändbar sind. 5
+
+Es können Zahlungsvereinbarungen abgeschlossen werden.
+
+### § 18 Verjährung <a id="art-18"></a>
+
+<sup>1</sup> Die Verjährung der Haftung der Mitarbeitenden richtet sich unter Vorbehalt dieses oder eines anderen Gesetzes nach den Bestimmungen des Schweizerischen Obligationenrechts.
+
+<sup>2</sup> Die Verjährung der Rückgriffsforderung beginnt mit der Anerkennung oder der rechtskräftigen Feststellung der Schadenersatzpflicht des Staates.
+
+### § 19 Verfahren <a id="art-19"></a>
+
+<sup>1</sup> Zum Entscheid über Eigenschaden- und Rückgriffsforderungen sowie Schadloshaltung ist die Anstellungs- oder Wahlbehörde oder aber die juristische Person des öffentlichen Rechts, die die oder den Mitarbeitenden angestellt hat, zuständig.
+
+<sup>2</sup> Abweichend von Absatz 1 ist zuständig:
+
+a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrates oder gegen den Ombudsman;
+
+b. die Geschäftsleitung des Kantonsgerichts bei Forderungen gegen Mitglieder der Gerichte der unteren Instanzen
+
+c. der Gemeinderat bei Forderungen gegen Mitarbeitende der Gemeinden und Mitglieder von Behörden der Gemeinden;
+
+d. der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderates.
+
+<sup>3</sup> Entscheide des Landrates und des Regierungsrates können mit Beschwerde an das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, weitergezogen werden.
+
+### § 20 Prüfungsbefugnis bei Rückgriffsforderungen <a id="art-20"></a>
+
+Bei der Beurteilung von Rückgriffsforderungen ist die Entscheidinstanz an das Urteil über die Ansprüche der geschädigten Drittperson gegen den Staat nicht gebunden.
+
+## D. Schluss- und Übergangsbestimmungen
+
+### § 21 Übergangsbestimmung <a id="art-21"></a>
+
+Vor dem Inkrafttreten verursachte Schäden werden nach bisherigem Recht beurteilt. 6
+
+### § 22 Änderung des Personalgesetzes <a id="art-22"></a>
+
+Das Gesetz vom 25. September 1997[^art_22-1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^art_22-2]
+
+[^art_22-1]: GS 32.1008, SGS 150
+[^art_22-2]: GS 36.737
+
+### § 23 Änderung des Gemeindegesetzes <a id="art-23"></a>
+
+Das Gesetz vom 28. Mai 1970[^art_23-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_23-2]
+
+[^art_23-1]: GS 24.293, SGS 180
+[^art_23-2]: GS 36.737
+
+### § 24 Änderung der Verwaltungsprozessordnung <a id="art-24"></a>
+
+Das Gesetz vom 16. Dezember 1993[^art_24-1] über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung) wird wie folgt geändert: ...[^art_24-2]
+
+[^art_24-1]: GS 31.847, SGS 271
+[^art_24-2]: GS 36.738
+
+### § 25 Änderung des EG ZGB <a id="art-25"></a>
+
+Das Gesetz vom 16. November 2006[^art_25-1]  über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^art_25-2]
+
+[^art_25-1]: GS 36.153, SGS 211
+[^art_25-2]: GS 36.738
+
+### § 26 Änderung des Polizeigesetzes <a id="art-26"></a>
+
+Das Polizeigesetz (PolG) vom 28. November 1996[^art_26-1] wird wie folgt geändert: ...[^art_26-2]
+
+[^art_26-1]: GS 32.778, SGS 700
+[^art_26-2]: GS 36.738
+
+### § 27 Aufhebung bisherigen Rechts <a id="art-27"></a>
+
+<sup>11</sup> Das Gesetz vom 25. November 1851 für die Verantwortlichkeit der Behörden und Beamten wird aufgehoben.
+
+### § 28 Inkrafttreten <a id="art-28"></a>
+
+<sup>12</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes .
+
+<sup>2</sup> GS 29.276, SGS 100
+
+<sup>11</sup> GS 5.194, SGS 105
+
+<sup>12</sup> Vom Regierungsrat am 19. August 2008 auf den 1. September 2008 in Kraft gesetzt.
