@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 68](https://img.shields.io/badge/Erlasse-68-A3261F)
+![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>29 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/210%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Schweizerischen%E2%80%A6/">210</a> Allgemeine Ausführungsbestimmungen zum Schweizerischen Zivilgesetzbuch (2)<br>📂 <a href="21%20Zivilrecht/211%20Personenrecht/">211</a> Personenrecht (5)<br>📂 <a href="21%20Zivilrecht/212%20Familienrecht/">212</a> Familienrecht (6)<br>📂 <a href="21%20Zivilrecht/214%20Sachenrecht/">214</a> Sachenrecht (16)</details> |
+| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/210%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Schweizerischen%E2%80%A6/">210</a> Allgemeine Ausführungsbestimmungen zum Schweizerischen Zivilgesetzbuch (2)<br>📂 <a href="21%20Zivilrecht/211%20Personenrecht/">211</a> Personenrecht (5)<br>📂 <a href="21%20Zivilrecht/212%20Familienrecht/">212</a> Familienrecht (6)<br>📂 <a href="21%20Zivilrecht/214%20Sachenrecht/">214</a> Sachenrecht (17)</details> |
 | [22](22%20Obligationenrecht/) | Obligationenrecht | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Obligationenrecht/220%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Obligationenrecht/">220</a> Allgemeine Ausführungsbestimmungen zum Obligationenrecht (3)<br>📂 <a href="22%20Obligationenrecht/222%20Die%20einzelnen%20Vertragsverh%C3%A4ltnisse/">222</a> Die einzelnen Vertragsverhältnisse (9)</details> |
 | [23](23%20Unlauterer%20Wettbewerb/) | Unlauterer Wettbewerb | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="23%20Unlauterer%20Wettbewerb/232.2%20Einfaches%20und%20rasches%20Verfahren%20im%20Bereich%20des%20unlauteren%20Wettbewerbs.md">232.2</a> Einfaches und rasches Verfahren im Bereich des unlauteren Wettbewerbs</details> |
 | [26](26%20Notariat/) | Notariat - Beglaubigungen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="26%20Notariat/261%20Notariat/">261</a> Notariat (5)<br>📂 <a href="26%20Notariat/262%20Beglaubigungen/">262</a> Beglaubigungen (2)</details> |
