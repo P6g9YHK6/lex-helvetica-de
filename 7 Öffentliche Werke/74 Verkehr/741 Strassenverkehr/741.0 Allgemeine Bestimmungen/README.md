@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.01](741.01%20Strassenverkehrsgesetz%20%28SVG%29.md) | Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG) | SVG | 1959-10-01 | 2008-04-01 ([AS 2008 765](https://fedlex.data.admin.ch/eli/oc/2008/189)) |
+| [741.01](741.01%20Strassenverkehrsgesetz%20%28SVG%29.md) | Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG) | SVG | 1959-10-01 | 2008-09-01 ([AS 2008 3939](https://fedlex.data.admin.ch/eli/oc/2008/530)) |
 | [741.013](741.013%20Verordnung%20%C3%BCber%20die%20Kontrolle%20des%20Strassenverkehrs%20%28Strassenverkehrskontrollverordnung%2C%20SKV%29.md) | Verordnung vom 28. März 2007 über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV) | SKV | 2008-01-01 | 2008-01-01 ([AS 2007 2081](https://fedlex.data.admin.ch/eli/oc/2007/296)) |
 | [741.03](741.03%20Ordnungsbussengesetz%20%28OBG%29.md) | Ordnungsbussengesetz vom 24. Juni 1970 (OBG) | OBG | 1973-01-01 | 2007-01-01 ([AS 2006 3545](https://fedlex.data.admin.ch/eli/oc/2006/551)) |
 | [741.031](741.031%20Ordnungsbussenverordnung%20%28OBV%29.md) | Ordnungsbussenverordnung (OBV) vom 4. März 1996 | OBV | 1996-09-01 | 2006-11-01 ([AS 2006 1669](https://fedlex.data.admin.ch/eli/oc/2006/260)) |
