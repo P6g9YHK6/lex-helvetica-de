@@ -11,4 +11,4 @@
 | [110.100](110.100%20B%C3%BCrgerrechtsgesetz%20%28KB%C3%BCG%29.md) | Bürgerrechtsgesetz | KBüG | 1996-01-01 | 1996-01-01 |
 | [110.111](110.111%20B%C3%BCrgerrechtsverordnung%20%28KB%C3%BCV%29.md) | Bürgerrechtsverordnung | KBüV | 1971-01-01 | 1971-01-01 |
 | [110.112](110.112%20Regierungsratsbeschluss%20betreffend%20den%20Eid%20oder%20das%20Handgel%C3%BCbde%20der%20Neub%C3%BCrger.md) | Regierungsratsbeschluss betreffend den Eid oder das Handgelübde der Neubürger |  | 1943-06-05 | 1943-06-05 |
-| [110.113](110.113%20Verordnung%20%C3%BCber%20vorl%C3%A4ufige%20Regelungen%20zur%20Erteilung%20des%20Gemeindeb%C3%BCrgerrechts.md) | Verordnung über vorläufige Regelungen zur Erteilung des Gemeindebürgerrechts |  | 2003-08-29 | 2003-08-29 |
+| [110.113](110.113%20Verordnung%20%C3%BCber%20vorl%C3%A4ufige%20Regelungen%20zur%20Erteilung%20des%20Gemeindeb%C3%BCrgerrechts.md) | Verordnung über vorläufige Regelungen zur Erteilung des Gemeindebürgerrechts |  | 2003-08-29 | 2008-09-05 |
