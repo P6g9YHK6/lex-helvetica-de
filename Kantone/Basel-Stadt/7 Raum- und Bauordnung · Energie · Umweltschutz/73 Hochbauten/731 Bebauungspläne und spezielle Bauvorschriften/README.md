@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
+![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
 
 ## Erlasse
 
@@ -62,5 +62,6 @@
 | [731.150.180](731.150.180%20Bebauungsplan%20180%20-%20Basel%20Sevogelstrasse%20104-Sevogelpark%20%28Areal%2C%20BP%20180%29.md) | Bebauungsplan 180: Basel Sevogelstrasse 104 / Sevogelpark (Areal) | BP 180 | 2007-08-12 | 2007-08-12 |
 | [731.150.183](731.150.183%20Bebauungsplan%20183%20-%20Basel%20Alterssiedlung%E2%80%A6%20%28BP%20183%29.md) | Bebauungsplan 183: Basel Alterssiedlung Rheinfelderstrasse / Wettsteinallee / Rheinfelderstrasse / Chrischonaweglein | BP 183 | 2008-06-29 | 2008-06-29 |
 | [731.150.185](731.150.185%20Bebauungsplan%20185%20-%20Basel%E2%80%A6%20%28Areal%20Wildensteinerstrasse%2C%20BP%20185%29.md) | Bebauungsplan 185: Basel Wildensteinerstrasse / Baldeggerstrasse / Bechburgerstrasse (Areal Wildensteinerstrasse) | BP 185 | 2008-07-20 | 2008-07-20 |
+| [731.150.186](731.150.186%20Bebauungsplan%20186%20-%20Basel%20Lautengartenstrasse-Malzgasse-Beim%20Goldenen%E2%80%A6%20%28Areal%20Lautengarten%2C%20BP%20186%29.md) | Bebauungsplan 186: Basel Lautengartenstrasse / Malzgasse / Beim Goldenen Löwen (Areal Lautengarten) | BP 186 | 2008-09-07 | 2008-09-07 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
