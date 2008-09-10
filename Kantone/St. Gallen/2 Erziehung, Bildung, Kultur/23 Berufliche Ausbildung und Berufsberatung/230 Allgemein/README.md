@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [230.328](230.328%20Richtlinien%20f%C3%BCr%20Weiterbildungsmaster%20%28MAS%29%20in%20der%20Lehrerinnen-%20und%20Lehrerbildung.md) | Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung |  | 2007-03-01 | 2007-03-01 |
 | [230.329](230.329%20Reglement%20%C3%BCber%20die%20Anerkennung%20ausl%C3%A4ndischer%20Ausbildungsabschl%C3%BCsse.md) | Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse |  | 2007-05-11 | 2007-05-11 |
 | [230.330](230.330%20Richtlinien%20f%C3%BCr%20den%20Vollzug%20des%20Reglements%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Richtlinien für den Vollzug des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-01-22 | 2004-01-22 |
+| [230.332](230.332%20Richtlinien%20f%C3%BCr%20den%20Vollzug%20des%20Reglements%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20im%20Bereich%E2%80%A6.md) | Richtlinien für den Vollzug des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) |  | 2008-09-11 | 2008-09-11 |
