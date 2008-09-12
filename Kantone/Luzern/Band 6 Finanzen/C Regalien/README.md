@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [296b](296b%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Buchrain%20und%20Inwil%20zu%20einem%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Buchrain und Inwil zu einem Betreibungskreis |  | 1999-01-24 | 1999-01-24 |
 | [296c](296c%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Escholzmatt%20und%20Marbach%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Escholzmatt und Marbach zu einem Betreibungskreis |  | 2000-01-09 | 2000-01-09 |
 | [296d](296d%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Altishofen%20und%20Ebersecken%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Altishofen und Ebersecken zu einem Betreibungskreis |  | 2000-08-20 | 2000-08-20 |
-| [297a](297a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Hochdorf%2C%20Hohenrain%2C%20Lieli%E2%80%A6%20%281998%29.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Hochdorf, Hohenrain, Lieli, über die Genehmigung der Vereinigung der Betreibungskreise Hochdorf, Hohenrain, Lieli, Retschwil/Herlisberg und Römerswil zu einem Betreibungskreis Retschwil/Herlisberg und Römerswil zu einem Betreibungskre |  | 1998-11-27 | 1998-11-27 |
 | [297b](297b%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Knutwil%20und%20Mauensee%20zu%20einem%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Knutwil und Mauensee zu einem Betreibungskreis |  | 1999-09-26 | 1999-09-26 |
 | [297d](297d%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Altb%C3%BCron%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Altbüron und Grossdietwil-Fischbach zu einem Betreibungskreis |  | 2005-10-02 | 2005-10-02 |
 | [298a](298a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Ettiswil%2C%20Alberswil%20und%20Kottwil%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Ettiswil, Alberswil und Kottwil zu einem Betreibungskreis |  | 1998-06-21 | 1998-06-21 |
