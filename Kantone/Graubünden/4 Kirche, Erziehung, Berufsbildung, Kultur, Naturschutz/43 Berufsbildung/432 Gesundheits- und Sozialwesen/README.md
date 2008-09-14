@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [432.000](432.000%20Gesetz%20%C3%BCber%20Ausbildungsst%C3%A4tten%20im%20Gesundheits-%20und%20Sozialwesen%20%28AGSG%29.md) | Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen | AGSG | 2005-09-01 | 2008-01-01 |
-| [432.010](432.010%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ausbildungsst%C3%A4tten%20im%20Gesundheits-%20und%20Sozialwesen%20%28VOzAGSG%29.md) | Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen | VOzAGSG | 2004-12-01 | 2007-01-01 |
+| [432.010](432.010%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ausbildungsst%C3%A4tten%20im%20Gesundheits-%20und%20Sozialwesen%20%28VOzAGSG%29.md) | Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen | VOzAGSG | 2004-12-01 | 2008-09-15 |
