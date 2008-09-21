@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [812.203](812.203%20Richtlinien%20der%20Sanit%C3%A4tsdirektion%20f%C3%BCr%20die%20Einrichtung%20und%20Ausstattung%20in%20einer%20%C3%A4rztlichen%E2%80%A6.md) | Richtlinien der Sanitätsdirektion für die Einrichtung und Ausstattung in einer ärztlichen Privatapotheke sowie die Abgabe von Medikamenten |  | 1983-11-01 | 1983-11-01 |
 | [812.601](812.601%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel%20%28Bet%C3%A4ubungsmittelverordnung%29.md) | Verordnung zum Bundesgesetz über die Betäubungsmittel vom 3. Oktober 1951 (Betäubungsmittelverordnung) |  | 1987-01-01 | 2007-01-01 |
 | [812.610](812.610%20Beschluss%20des%20Grossen%20Rates%20des%20Kantons%20Schaffhausen%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Stadt%E2%80%A6.md) | Beschluss des Grossen Rates des Kantons Schaffhausen über einen Staatsbeitrag an die Stadt Schaffhausen für das Projekt heroingestützte Behandlung in der Stadt Schaffhausen |  | 2002-05-01 | 2002-05-01 |
+| [812.620](812.620%20Beschluss%20%C3%BCber%20die%20Neuregelung%20der%20Zust%C3%A4ndigkeiten%20in%20der%20Betreuung%20Abh%C3%A4ngiger%E2%80%A6.md) | Beschluss über die Neuregelung der Zuständigkeiten in der Betreuung Abhängiger und in der Suchtberatung |  | 2008-09-22 | 2008-09-22 |
