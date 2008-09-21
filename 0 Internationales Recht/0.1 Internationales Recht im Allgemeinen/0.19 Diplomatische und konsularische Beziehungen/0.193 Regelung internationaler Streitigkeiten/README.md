@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [0.193.231](0.193.231%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20friedlichen%20Beilegung%20von%20Streitigkeiten%20%281957%29.md) | Europäisches Übereinkommen vom 29. April 1957 zur friedlichen Beilegung von Streitigkeiten |  | 1965-11-29 | 2006-06-01 ([AS 2006 3327](https://fedlex.data.admin.ch/eli/oc/2006/518)) |
 | [0.193.235](0.193.235%20%C3%9Cbereinkommen%20%C3%BCber%20Vergleichs-%20und%20Schiedsverfahren%20innerhalb%20der%20KSZE%20%28mit%20Finanzprotokoll%29.md) | Übereinkommen vom 15. Dezember 1992 über Vergleichs- und Schiedsverfahren innerhalb der KSZE (mit Finanzprotokoll) |  | 1994-12-05 | 2007-09-24 ([AS 2008 87](https://fedlex.data.admin.ch/eli/oc/2008/33)) |
 | [0.193.235.1](0.193.235.1%20Briefwechsel%20mit%20dem%20Vergleichs-%20und%20Schiedsgerichtshof%20innerhalb%20der%20OSZE%20betreffend%E2%80%A6%20%281997%29.md) | Briefwechsel vom 23. Oktober/12. November 1997 zwischen der Schweiz und dem Vergleichs- und Schiedsgerichtshof innerhalb der OSZE betreffend die Aufwendungen für die Räumlichkeiten sowie die Ersteinrichtungen des Gerichtshofs (mit Anhang) |  | 1997-11-12 | 1997-11-12 ([AS 2003 628](https://fedlex.data.admin.ch/eli/oc/2003/127)) |
+| [0.193.235.11](0.193.235.11%20Briefwechsel%20mit%20dem%20Vergleichs-%20und%20Schiedsgerichtshof%20innerhalb%20der%20OSZE%20betreffend%E2%80%A6%20%282008%29.md) | Briefwechsel vom 15. August/22. September 2008 zwischen der Schweiz und dem Vergleichs- und Schiedsgerichtshof innerhalb der OSZE betreffend die Bereitstellung neuer Räumlichkeiten für den Gerichtshof und die Rückgabe des Mobiliars an die Eidgenossenschaft (mit Anhang) |  | 2008-09-22 | 2008-09-22 ([AS 2009 2531](https://fedlex.data.admin.ch/eli/oc/2009/320)) |
 | [0.193.271](0.193.271%20Fakultatives%20Protokoll%20%C3%BCber%20die%20obligatorische%20Beilegung%20von%20Streitf%C3%A4llen%2C%20die%20die%20Konstitution%E2%80%A6%20%281992%29.md) | Fakultatives Protokoll vom 22. Dezember 1992 über die obligatorische Beilegung von Streitfällen, die die Konstitution der Internationalen Fernmeldeunion, die Konvention der Internationalen Fernmeldeunion und die Vollzugsordnungen betreffen |  | 1994-09-15 | 2007-07-10 ([AS 2007 4185](https://fedlex.data.admin.ch/eli/oc/2007/557)) |
 | [0.193.311](0.193.311%20Vertrag%20%C3%BCber%20den%20Verzicht%20auf%20den%20Krieg%20%281928%29.md) | Vertrag vom 27. August 1928 über den Verzicht auf den Krieg |  | 1929-12-02 | 1988-12-01 ([AS 1988 2014](https://fedlex.data.admin.ch/eli/oc/1988/2014_2014_2014)) |
 | [0.193.411.36](0.193.411.36%20Schiedsgerichts-%20und%20Vergleichsvertrag%20mit%20dem%20Deutschen%20Reich%20%28mit%20Schlussprotokoll%29.md) | Schiedsgerichts- und Vergleichsvertrag vom 3. Dezember 1921 zwischen der Schweizerischen Eidgenossenschaft und dem Deutschen Reich (mit Schlussprotokoll) |  | 1922-05-26 | 1922-05-26 ([AS 38 344](https://fedlex.data.admin.ch/eli/oc/38/344_350_347)) |
