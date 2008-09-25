@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -18,7 +18,6 @@
 | [611.20](611.20%20Dekret%20betreffend%20die%20strukturellen%20Massnahmen%202005-2009.md) | Dekret betreffend die strukturellen Massnahmen 2005-2009 |  | 2005-09-14 | 2005-09-14 |
 | [611.5](611.5%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%20%28Rahmenvereinbarung%2C%20IRV%29.md) | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich | Rahmenvereinbarung, IRV | 2007-06-01 | 2007-06-01 |
 | [612.1](612.1%20Gesetz%20%C3%BCber%20die%20Ausgaben-%20und%20Schuldenbremse.md) | Gesetz über die Ausgaben- und Schuldenbremse |  | 2005-01-01 | 2005-01-01 |
-| [613.10](613.10%20Dekret%20betreffend%20die%20Gew%C3%A4hrung%20von%20Finanzhilfen%20zur%20Sanierung%20von%20Gemeinden%20mit%20prek%C3%A4ren%20Finanzen.md) | Dekret betreffend die Gewährung von Finanzhilfen zur Sanierung von Gemeinden mit prekären Finanzen |  | 2003-09-26 | 2003-09-26 |
 | [613.100](613.100%20Verordnung%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28VIFA%29.md) | Verordnung über den interkommunalen Finanzausgleich | VIFA | 2005-07-01 | 2005-07-01 |
 | [614.100](614.100%20Reglement%20betreffend%20das%20kantonale%20Finanzinspektorat%20%28RKFI%29.md) | Reglement betreffend das kantonale Finanzinspektorat | RKFI | 1995-09-29 | 1995-09-29 |
 | [616.1](616.1%20Subventionsgesetz%20%28SubG%29.md) | Subventionsgesetz | SubG | 1996-05-01 | 2008-01-01 |
