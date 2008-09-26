@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [672.509](672.509%20Gegenrechtserkl%C3%A4rung%20zwischen%20den%20Regierungsr%C3%A4ten%20der%20Kantone%20Thurgau%20und%20Zug%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärung zwischen den Regierungsräten der Kantone Thurgau und Zug betreffend Befreiung von der Erbschaftssteuer [1] |  | 1933-02-20 | 1933-02-20 |
 | [672.514](672.514%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%20und%20dem%20Regierungsrat%20des%20Kantons%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Regierungsrat des Kantons Thurgau betreffend Befreiung von der Erbschafts- oder Schenkungssteuer auf Zuwendungen für gemeinnützige Zwecke [1] |  | 1931-12-21 | 1931-12-21 |
 | [672.515](672.515%20Gegenrechtsvereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Thurgau%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Thurgau und dem Regierungsrat des Kantons Appenzell A. Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige oder religiöse Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern |  | 1969-05-06 | 1969-05-06 |
-| [672.516](672.516%20Gegenrechtsvereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Thurgau%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Thurgau und dem Regierungsrat des Kantons Zürich über die Befreiung öffentlicher, religiöser, gemeinnütziger oder sozialer Institutionen von den direkten Staats- und Gemeindesteuern |  | 1990-12-04 | 1990-12-04 |
 | [672.518](672.518%20Gegenrechtsvereinbarung%20zwischen%20der%20Regierung%20des%20Kantons%20Graub%C3%BCnden%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen der Regierung des Kantons Graubünden und dem Regierungsrat des Kantons Thurgau über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer |  | 1958-05-19 | 1958-05-19 |
 | [672.522](672.522%20Convention%20de%20r%C3%A9ciprocit%C3%A9%20entre%20le%20Conseil%20d%26%23x27%3BEtat%20du%20canton%20de%20Thurgovie%20et%20le%20Conseil%E2%80%A6.md) | Convention de réciprocité entre le Conseil d&#x27;Etat du canton de Thurgovie et le Conseil d&#x27;Etat du canton de Vaud en matière d&#x27;exonération de l&#x27;impôt sur les successions et donations |  | 1968-06-14 | 1968-06-14 |
 | [672.523](672.523%20Gegenrechtserkl%C3%A4rung%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Wallis%20betreffend%E2%80%A6.md) | Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Wallis betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1977-01-01 | 1978-08-15 |
