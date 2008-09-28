@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [234.25](234.25%20Reglement%20%C3%BCber%20die%20Finanzkontrolle%20des%20Interkantonalen%20Technikums%20Rapperswil%20%28Ingenieurschule%29.md) | Reglement über die Finanzkontrolle des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1973-07-01 | 1973-07-01 |
 | [234.60](234.60%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Interkantonale%20Fachhochschule%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Vereinbarung über die Interkantonale Fachhochschule St.Gallen |  | 1999-05-01 | 1999-05-01 |
 | [234.61](234.61%20Vereinbarung%20%C3%BCber%20die%20Interkantonale%20Fachhochschule%20St.Gallen.md) | Vereinbarung über die Interkantonale Fachhochschule St.Gallen |  | 2000-01-01 | 2000-01-01 |
+| [234.911](234.911%20Kantonsratsbeschluss%20%C3%BCber%20das%20Fachhochschulzentrum%20Bahnhof%20Nord%20in%20St.Gallen.md) | Kantonsratsbeschluss über das Fachhochschulzentrum Bahnhof Nord in St.Gallen |  | 2008-09-29 | 2008-09-29 |
