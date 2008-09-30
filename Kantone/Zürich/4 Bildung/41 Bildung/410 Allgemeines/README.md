@@ -22,5 +22,5 @@
 | [410.444](410.444%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20Erwachsenenbildner%20und%20Erwachsenenbildnerin.md) | Reglement über die Anerkennung der Diplome für Erwachsenenbildner und Erwachsenenbildnerin |  | 1998-08-01 | 1998-08-01 |
 | [410.5](410.5%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%20Maturit%C3%A4tsausweisen%20%28MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 2007-08-01 |
 | [410.6](410.6%20Musikschulverordnung%20%28MuSG%29.md) | Musikschulverordnung | MuSG | 1998-08-01 | 1998-08-01 |
-| [410.7](410.7%20Verordnung%20%C3%BCber%20Datenbearbeitung%20im%20Bildungsbereich%20%28Bildungsdatenverordnung%29.md) | Verordnung über Datenbearbeitung im Bildungsbereich | Bildungsdatenverordnung | 1999-08-15 | 2007-08-20 |
+| [410.7](410.7%20Verordnung%20%C3%BCber%20Datenbearbeitung%20im%20Bildungsbereich%20%28Bildungsdatenverordnung%29.md) | Verordnung über Datenbearbeitung im Bildungsbereich | Bildungsdatenverordnung | 1999-08-15 | 2008-10-01 |
 | [410.8](410.8%20Verordnung%20%C3%BCber%20die%20Fachstelle%20Sport%20und%20die%20Sportkommission.md) | Verordnung über die Fachstelle Sport und die Sportkommission |  | 2006-05-01 | 2006-11-01 |
