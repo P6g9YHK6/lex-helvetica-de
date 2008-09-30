@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311.0](311.0%20Schweizerisches%20Strafgesetzbuch%20%28StGB%29.md) | Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 | StGB | 1942-01-01 | 2008-08-01 ([AS 2008 2961](https://fedlex.data.admin.ch/eli/oc/2008/413)) |
+| [311.0](311.0%20Schweizerisches%20Strafgesetzbuch%20%28StGB%29.md) | Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 | StGB | 1942-01-01 | 2008-10-01 ([AS 2008 4501](https://fedlex.data.admin.ch/eli/oc/2008/631)) |
 | [311.01](311.01%20Verordnung%20zum%20Strafgesetzbuch%2C%20zum%20Milit%C3%A4rstrafgesetz%20und%20zum%20Jugendstrafgesetz%20%28V-StGB-MStG-JStG%29.md) | Verordnung vom 19. September 2006 zum Strafgesetzbuch, zum Militärstrafgesetz und zum Jugendstrafgesetz (V-StGB-MStG-JStG) | V-StGB-MStG-JStG | 2007-01-01 | 2007-01-01 ([AS 2006 4495](https://fedlex.data.admin.ch/eli/oc/2006/693)) |
 | [311.1](311.1%20Bundesgesetz%20%C3%BCber%20das%20Jugendstrafrecht%20%28Jugendstrafgesetz%2C%20JStG%29.md) | Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG) | JStG | 2007-01-01 | 2007-01-01 ([AS 2006 3545](https://fedlex.data.admin.ch/eli/oc/2006/551)) |
