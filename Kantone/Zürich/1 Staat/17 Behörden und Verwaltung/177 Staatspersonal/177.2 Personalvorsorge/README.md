@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [177.201](177.201%20Gesetz%20%C3%BCber%20die%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Gesetz über die Versicherungskasse für das Staatspersonal |  | 2000-03-01 | 2000-03-01 |
+| [177.201](177.201%20Gesetz%20%C3%BCber%20die%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Gesetz über die Versicherungskasse für das Staatspersonal |  | 2000-03-01 | 2008-10-01 |
 | [177.201.1](177.201.1%20Gesetz%20%C3%BCber%20die%20Verselbstst%C3%A4ndigung%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Gesetz über die Verselbstständigung der Versicherungskasse für das Staatspersonal |  | 2007-05-01 | 2007-05-01 |
 | [177.201.2](177.201.2%20Stiftungsurkunde%20der%20Stiftung%20%C2%ABBVK%20Personalvorsorge%20des%20Kantons%20Z%C3%BCrich%C2%BB.md) | Stiftungsurkunde der Stiftung «BVK Personalvorsorge des Kantons Zürich» |  | 2007-05-30 | 2007-05-30 |
 | [177.21](177.21%20Statuten%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Statuten der Versicherungskasse für das Staatspersonal |  | 2007-06-01 | 2008-04-01 |
