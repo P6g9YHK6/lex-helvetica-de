@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [411.3](411.3%20Gesetz%20%C3%BCber%20die%20Sonderschulung%20%28GSS%29.md) | Gesetz über die Sonderschulung | GSS | 2001-06-01 | 2008-09-01 |
 | [411.300](411.300%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Sonderschulung%20%28VGSS%29.md) | Verordnung zum Gesetz über die Sonderschulung | VGSS | 2001-06-01 | 2001-06-01 |
 | [411.301](411.301%20Beschluss%20bez%C3%BCglich%20der%20Beitr%C3%A4ge%20an%20die%20t%C3%A4glichen%20Schulgelder%2C%20die%20die%20%C3%B6ffentliche%20Hand%E2%80%A6.md) | Beschluss bezüglich der Beiträge an die täglichen Schulgelder, die die öffentliche Hand den Institutionen ausrichtet |  | 1993-01-01 | 1993-01-01 |
+| [411.4](411.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule%20%28HarmoS-Konkordat%29.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS-Konkordat | 2008-10-01 | 2008-10-01 |
