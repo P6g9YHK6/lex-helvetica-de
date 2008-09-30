@@ -4,7 +4,7 @@ nr: "614"
 title: "Finanzkontrollgesetz"
 short: "FKG"
 link: "https://www.lexfind.ch/fe/de/tol/22023"
-version_date: "2008-04-01"
+version_date: "2008-10-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -107,8 +107,6 @@ e. zwei von den übrigen Mitgliedern gewählten Fachpersonen.
 
 ### Personal
 
-### Beizug von Sachverständigen
-
 #### § 6. <a id="art-6"></a>
 
 <sup>1</sup> Das Personalrecht des Kantons findet auf die Leiterin oder den Leiter sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die Bestimmungen dieses Gesetzes und vom Kantonsrat erlassene abweichende Regelungen auf Grund der besonderen Stellung der Finanzkontrolle.
@@ -116,6 +114,8 @@ e. zwei von den übrigen Mitgliedern gewählten Fachpersonen.
 <sup>2</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist für die Einstellungen und Beförderungen des Personals der Finanzkontrolle im Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Sie oder er hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.[^art_6-1]
 
 [^art_6-1]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+
+### Beizug von Sachverständigen
 
 #### § 7. <a id="art-7"></a>
 
@@ -155,15 +155,15 @@ Der Begleitende Ausschuss beauftragt eine externe Revisionsstelle mit der Prüfu
 
 ### Geschäftsverkehr
 
-### Inhalt der Finanzaufsicht
-
 #### § 12. <a id="art-12"></a>
 
 Die Finanzkontrolle verkehrt direkt mit denjenigen Stellen, die ihrer Finanzaufsicht unterstehen.
 
 ## II. Grundsätze
 
-### § 13. <a id="art-13"></a>
+### Inhalt der Finanzaufsicht
+
+#### § 13. <a id="art-13"></a>
 
 Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der Ordnungsmässigkeit, der Rechtmässigkeit, der Wirtschaftlichkeit, der Zweckmässigkeit und der Sparsamkeit der Haushaltführung sowie der Wirksamkeitskontrollen.
 
@@ -176,8 +176,6 @@ Die Prüfung durch die Finanzkontrolle erfolgt nach allgemein anerkannten Revisi
 ## III. Aufgaben
 
 ### Allgemeine Aufgaben
-
-### Besondere Aufträge und Beratung
 
 #### § 15.[^art_15-1] <a id="art-15"></a>
 
@@ -196,6 +194,8 @@ e. Prüfungen im Auftrage des Bundes,
 f. Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches Interesse besteht.
 
 [^art_15-1]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+
+### Besondere Aufträge und Beratung
 
 #### § 16. <a id="art-16"></a>
 
@@ -229,15 +229,13 @@ Die Finanzkontrolle orientiert die Finanzkommission und den Begleitenden Ausschu
 
 ### Beanstandungen
 
-### Unerledigte Beanstandungen
-
 #### § 19. <a id="art-19"></a>
 
 <sup>1</sup> Werden unwesentliche Mängel, insbesondere Fehler formeller Art, festgestellt, fordert die Finanzkontrolle die geprüfte Stelle auf, innert dreier Monate einen schriftlichen Bericht über die Behebung der Mängel zu erstatten.
 
 <sup>2</sup> Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der geprüften Stelle eine Frist von drei Monaten, um auf dem Dienstweg schriftlich dazu Stellung zu nehmen und Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
 
-### Anfechtung von Weisungen
+### Unerledigte Beanstandungen
 
 #### § 20. <a id="art-20"></a>
 
@@ -246,6 +244,8 @@ Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben, werden k
 a. entscheidet bei Beanstandungen, welche die Wirtschaftlichkeit, die Zweckmässigkeit, die Sparsamkeit oder die Wirksamkeit berühren, auf Antrag der Finanzkontrolle der Regierungsrat, das betroffene oberste kantonale Gericht oder das oberste Organ der betroffenen selbstständigen öffentlichrechtlichen Anstalt über die notwendigen Massnahmen,
 
 b. kann die Finanzkontrolle bei Beanstandungen, welche die Ordnungsmässigkeit oder die Rechtmässigkeit berühren, diese formell feststellen und eine Weisung erlassen.
+
+### Anfechtung von Weisungen
 
 #### § 21. <a id="art-21"></a>
 
@@ -265,21 +265,21 @@ b. kann die Finanzkontrolle bei Beanstandungen, welche die Ordnungsmässigkeit o
 
 ### Tätigkeitsbericht
 
-### Strafbare Handlungen
-
 #### § 22. <a id="art-22"></a>
 
 Die Finanzkontrolle erstattet jährlich einen Tätigkeitsbericht, in dem sie über den Umfang und die Schwerpunkte ihrer Revisionstätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert. Der Bericht wird veröffentlicht.
 
 ## V. Verfahren
 
-### Laufende Verfahren
+### Strafbare Handlungen
 
 #### § 23. <a id="art-23"></a>
 
 <sup>1</sup> Ergeben sich Hinweise auf eine strafbare Handlung, meldet die Finanzkontrolle dies der zuständigen Direktion, dem betroffenen obersten kantonalen Gericht oder der operativen Gesamtleitung der betroffenen selbstständigen öffentlichrechtlichen Anstalt. Die informierten Instanzen sorgen unverzüglich für die gebotenen Massnahmen.
 
 <sup>2</sup> Werden keine ausreichenden Massnahmen ergriffen, informiert die Finanzkontrolle den Regierungsrat über die von ihr entdeckten Hinweise.
+
+### Laufende Verfahren
 
 #### § 24. <a id="art-24"></a>
 
@@ -291,7 +291,9 @@ Bis zur endgültigen Erledigung einer Beanstandung und solange eine Untersuchung
 
 <sup>1</sup> Beschlüsse und Verfügungen des Kantonsrates, des Regierungsrates, der Rechtspflege, der Direktionen, der Staatskanzlei und der Amtsstellen sowie der selbstständigen öffentlichrechtlichen Anstalten, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle unaufgefordert verfügbar zu halten.
 
-<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Direktionen und Amtsstellen, der Gerichte sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
+<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Direktionen und Amtsstellen, der Gerichte sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besondere Personendaten[^art_25-1]. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
+
+[^art_25-1]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
 
 ### Mitwirkungspflicht
 
