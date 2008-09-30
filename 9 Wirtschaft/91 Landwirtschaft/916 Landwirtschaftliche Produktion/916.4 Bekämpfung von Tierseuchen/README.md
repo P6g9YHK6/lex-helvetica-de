@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,5 @@
 | [916.443.10](916.443.10%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29%20%282007%29.md) | Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 2007-05-01 | 2008-10-01 ([AS 2008 4157](https://fedlex.data.admin.ch/eli/oc/2008/592)) |
 | [916.443.106](916.443.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kontrolle%20der%20Ein-%20und%20Durchfuhr%20von%20Tieren%E2%80%A6%20%28EDAV-Kontrollverordnung%29%20%282007%29.md) | Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung) |  | 2007-07-01 | 2008-08-01 ([AS 2008 3849](https://fedlex.data.admin.ch/eli/oc/2008/523)) |
 | [916.443.12](916.443.12%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Durchfuhr%20von%20Tieren%20aus%20Drittstaaten%20im%20Luftverkehr%20%28EDTV%29.md) | Verordnung vom 18. April 2007 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr (EDTV) | EDTV | 2007-07-01 | 2008-06-01 ([AS 2008 2275](https://fedlex.data.admin.ch/eli/oc/2008/329)) |
-| [916.443.13](916.443.13%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Durchfuhr%20von%20Tierprodukten%20aus%20Drittstaaten%20im%20Luftverkehr%20%28EDTpV%29%20%282007%29.md) | Verordnung vom 18. April 2007 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (EDTpV) | EDTpV | 2007-07-01 | 2008-06-01 ([AS 2008 2275](https://fedlex.data.admin.ch/eli/oc/2008/329)) |
 | [916.443.14](916.443.14%20Verordnung%20%C3%BCber%20die%20Einfuhr%20von%20Heimtieren%20%28EHtV%29%20%282007%29.md) | Verordnung vom 18. April 2007 über die Einfuhr von Heimtieren (EHtV) | EHtV | 2007-07-01 | 2008-09-01 ([AS 2008 2985](https://fedlex.data.admin.ch/eli/oc/2008/416)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2007-07-01 ([AS 2007 2785](https://fedlex.data.admin.ch/eli/oc/2007/365)) |
