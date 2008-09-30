@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [454](454%20Bundesgesetz%20%C3%BCber%20den%20Schweizerischen%20Nationalpark%20im%20Kanton%20Graub%C3%BCnden%20%28Nationalparkgesetz%29.md) | Bundesgesetz vom 19. Dezember 1980 über den Schweizerischen Nationalpark im Kanton Graubünden (Nationalparkgesetz) |  | 1981-04-15 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [455](455%20Tierschutzgesetz%20%28TSchG%29.md) | Tierschutzgesetz vom 16. Dezember 2005 (TSchG) | TSchG | 2008-09-01 | 2008-09-01 ([AS 2008 2965](https://fedlex.data.admin.ch/eli/oc/2008/414)) |
 | [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 23. April 2008 (TSchV) | TSchV | 2008-09-01 | 2008-09-01 ([AS 2008 2979](https://fedlex.data.admin.ch/eli/oc/2008/415)) |
+| [455.109.1](455.109.1%20Verordnung%20des%20EDI%20%C3%BCber%20Ausbildungen%20in%20der%20Tierhaltung%E2%80%A6%20%28Tierschutz-Ausbildungsverordnung%2C%20TSchAV%29.md) | Verordnung des EDI vom 5. September 2008 über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (Tierschutz-Ausbildungsverordnung, TSchAV) | TSchAV | 2008-10-01 | 2008-10-01 ([AS 2008 4303](https://fedlex.data.admin.ch/eli/oc/2008/609)) |
