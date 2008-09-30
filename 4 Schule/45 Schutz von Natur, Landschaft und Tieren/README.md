@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [455](455%20Tierschutzgesetz%20%28TSchG%29.md) | Tierschutzgesetz vom 16. Dezember 2005 (TSchG) | TSchG | 2008-09-01 | 2008-09-01 ([AS 2008 2965](https://fedlex.data.admin.ch/eli/oc/2008/414)) |
 | [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 23. April 2008 (TSchV) | TSchV | 2008-09-01 | 2008-09-01 ([AS 2008 2979](https://fedlex.data.admin.ch/eli/oc/2008/415)) |
 | [455.109.1](455.109.1%20Verordnung%20des%20EDI%20%C3%BCber%20Ausbildungen%20in%20der%20Tierhaltung%E2%80%A6%20%28Tierschutz-Ausbildungsverordnung%2C%20TSchAV%29.md) | Verordnung des EDI vom 5. September 2008 über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (Tierschutz-Ausbildungsverordnung, TSchAV) | TSchAV | 2008-10-01 | 2008-10-01 ([AS 2008 4303](https://fedlex.data.admin.ch/eli/oc/2008/609)) |
+| [455.110.1](455.110.1%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Haltung%20von%20Nutztieren%20und%20Haustieren%20%28Nutz-%20und%20Haustierverordnung%29.md) | Verordnung des BLV vom 27. August 2008 über die Haltung von Nutztieren und Haustieren (Nutz- und Haustierverordnung) |  | 2008-10-01 | 2008-10-01 ([AS 2008 4325](https://fedlex.data.admin.ch/eli/oc/2008/610)) |
