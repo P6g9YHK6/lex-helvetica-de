@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [681](681%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gemeindebeh%C3%B6rden%20%28VOGG%29.md) | Verordnung über die Gebühren der Gemeindebehörden | VOGG | 2006-01-01 | 2006-01-01 |
-| [682](682%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Verwaltungsbeh%C3%B6rden.md) | Gebührenordnung für die Verwaltungsbehörden |  | 2001-09-01 | 2001-09-01 |
+| [681](681%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gemeindebeh%C3%B6rden%20%28VOGG%29.md) | Verordnung über die Gebühren der Gemeindebehörden | VOGG | 2006-01-01 | 2008-10-01 |
+| [682](682%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Verwaltungsbeh%C3%B6rden.md) | Gebührenordnung für die Verwaltungsbehörden |  | 2001-09-01 | 2008-10-01 |
