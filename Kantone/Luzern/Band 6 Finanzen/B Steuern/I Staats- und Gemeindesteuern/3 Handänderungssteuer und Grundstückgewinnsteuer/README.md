@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -10,8 +10,6 @@
 |---|---|---|---|---|
 | [121](121%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20nichtvollamtlichen%20Konkursbeamtinnen%20und%20-beamten.md) | Verordnung über die Besoldung der nichtvollamtlichen Konkursbeamtinnen und -beamten |  | 2003-02-01 | 2003-07-01 |
 | [225](225%20Grundbuch-Gesetz%20%28GBG%29.md) | Grundbuch-Gesetz | GBG | 2006-01-01 | 2008-08-01 |
-| [226](226%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%E2%80%A6%20%28Kantonale%20Grundbuchverordnung%29%20%282002%29.md) | Verordnung über die Einführung des eidgenössischen Grundbuches im Kanton Luzern | Kantonale Grundbuchverordnung | 2002-01-01 | 2008-08-01 |
-| [227](227%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%20im%20Kanton%20Luzern.md) | Verordnung über die Kosten der Einführung des eidgenössischen Grundbuches im Kanton Luzern |  | 1972-12-02 | 1972-12-02 |
 | [230](230%20Reglement%20f%C3%BCr%20das%20Grundbuchinspektorat%20des%20Kantons%20Luzern.md) | Reglement für das Grundbuchinspektorat des Kantons Luzern |  | 2006-01-01 | 2006-01-01 |
 | [231](231%20Reglement%20%C3%BCber%20die%20Anstellung%20des%20Hilfspersonals%20auf%20den%20Grundbuch%C3%A4mtern.md) | Reglement über die Anstellung des Hilfspersonals auf den Grundbuchämtern |  | 1990-01-01 | 1990-01-01 |
 | [457](457%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20H%C3%B6heren%20Fachschule%20f%C3%BCr%20Sozialp%C3%A4dagogik%20Luzern.md) | Reglement über die Diplomierung an der Höheren Fachschule für Sozialpädagogik Luzern |  | 2006-08-01 | 2008-01-20 |
