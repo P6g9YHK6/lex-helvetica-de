@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [611.021](611.021%20Verordnung%20%C3%BCber%20den%20Sozialfonds%20f%C3%BCr%20Verteidigung%20und%20Bev%C3%B6lkerungsschutz%20%281999%29.md) | Verordnung vom 5. Mai 1999 über den Sozialfonds für Verteidigung und Bevölkerungsschutz |  | 1999-06-01 | 1999-10-12 ([AS 1999 2514](https://fedlex.data.admin.ch/eli/oc/1999/396)) |
 | [611.032](611.032%20Reglement%20der%20Gleyre-Stiftung%20%28Verm%C3%A4chtnis%20Strohl-Fern%29.md) | Reglement der Gleyre-Stiftung (Vermächtnis Strohl-Fern) vom 25. Januar 1949 |  | 1949-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [611.051](611.051%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Verpflichtungskreditbegehren%20f%C3%BCr%20Grundst%C3%BCcke%20und%20Bauten.md) | Verordnung der Bundesversammlung vom 18. Juni 2004 über die Verpflichtungskreditbegehren für Grundstücke und Bauten |  | 2004-08-01 | 2004-08-01 ([AS 2004 3007](https://fedlex.data.admin.ch/eli/oc/2004/383)) |
+| [611.055](611.055%20Verordnung%20%C3%BCber%20die%20Rekapitalisierung%20der%20UBS%20AG.md) | Verordnung vom 15. Oktober 2008 über die Rekapitalisierung der UBS AG |  | 2008-10-15 | 2008-10-15 ([AS 2008 4741](https://fedlex.data.admin.ch/eli/oc/2008/667)) |
 | [611.1](611.1%20Bundesgesetz%20%C3%BCber%20die%20Sperrung%20und%20die%20Freigabe%20von%20Krediten%E2%80%A6%20%28Kreditsperrungsgesetz%2C%20KSFG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Sperrung und die Freigabe von Krediten im Voranschlag der Schweizerischen Eidgenossenschaft (Kreditsperrungsgesetz, KSFG) | KSFG | 2002-12-14 | 2002-12-14 ([AS 2002 4205](https://fedlex.data.admin.ch/eli/oc/2002/681)) |
