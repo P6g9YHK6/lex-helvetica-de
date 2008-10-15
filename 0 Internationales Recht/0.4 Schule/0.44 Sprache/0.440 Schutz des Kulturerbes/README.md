@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [0.440.5](0.440.5%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20arch%C3%A4ologischen%20Erbes%20%28revidierte%20Fassung%29.md) | Europäisches Übereinkommen vom 16. Januar 1992 zum Schutz des archäologischen Erbes (revidierte Fassung) |  | 1996-09-28 | 2006-01-05 ([AS 2006 789](https://fedlex.data.admin.ch/eli/oc/2006/116)) |
 | [0.440.6](0.440.6%20%C3%9Cbereinkommen%20zur%20Bewahrung%20des%20immateriellen%20Kulturerbes%20%282003%29.md) | Übereinkommen vom 17. Oktober 2003 zur Bewahrung des immateriellen Kulturerbes |  | 2008-10-16 | 2008-10-16 ([AS 2008 4801](https://fedlex.data.admin.ch/eli/oc/2008/674)) |
 | [0.440.7](0.440.7%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Agence%20de%20coop%C3%A9ration%20culturelle%20et%20technique%20%28mit%20Charta%29.md) | Übereinkommen vom 20. März 1970 über die Agence de coopération culturelle et technique (mit Charta) |  | 1996-06-04 | 2005-11-23 ([AS 2023 402](https://fedlex.data.admin.ch/eli/oc/2023/402)) |
+| [0.440.8](0.440.8%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Schutz%20und%20die%20F%C3%B6rderung%20der%20Vielfalt%20kultureller%20Ausdrucksformen%20%282005%29.md) | Übereinkommen vom 20. Oktober 2005 über den Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen (mit Anlage) |  | 2008-10-16 | 2008-10-16 ([AS 2008 4823](https://fedlex.data.admin.ch/eli/oc/2008/676)) |
 | [0.440.945.41](0.440.945.41%20Notenaustausch%20mit%20der%20Regierung%20der%20Italienischen%20Republik%20betreffend%20die%20Einsetzung%20einer%E2%80%A6%20%28mit%20Prot.%29.md) | Notenaustausch vom 17. April 1986 zwischen dem Schweizerischen Bundesrat und der Regierung der Italienischen Republik betreffend die Einsetzung einer Schweizerisch-italienischen beratenden Kommission für kulturelle Fragen (mit Prot.) |  | 1986-04-17 | 1986-04-17 ([AS 1986 962](https://fedlex.data.admin.ch/eli/oc/1986/962_962_962)) |
