@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [510.31](510.31%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-03-12 | 2004-03-12 |
 | [510.4](510.4%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2006-11-09 | 2006-11-09 ([OW OGS 2006, 074 - ABl 2006, 1761](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/912/pdf_file)) |
 | [510.41](510.41%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%E2%80%A6%20%28IKAPOL%29.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) | IKAPOL | 2006-11-30 | 2006-11-30 |
+| [510.511](510.511%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Ausführungsbestimmungen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2008-10-23 | 2008-10-23 |
 | [510.711](510.711%20Verwaltungsvereinbarung%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Polizeiaufgaben%20im%20Gebiet%20der%20Luftseilbahn%E2%80%A6%20%281994%29.md) | Verwaltungsvereinbarung über die Übernahme der Polizeiaufgaben im Gebiet der Luftseilbahn Sörenberg–Brienzer Rothorn AG |  | 1994-03-01 | 1994-03-01 |
 | [510.712](510.712%20Vereinbarung%20betreffend%20die%20%C3%9Cbernahme%20der%20Seepolizeikontrollen%20auf%20dem%20Alpnachersee%20--%20510.115.md) | Vereinbarung betreffend die Übernahme der Seepolizeikontrollen auf dem Alpnachersee --> 510.115 |  | 2002-01-01 | 2002-01-01 |
 | [510.811](510.811%20Ausf%C3%BChrungsbestimmungen%20zur%20eidgen%C3%B6ssischen%20Waffengesetzgebung%20--%20510.911.md) | Ausführungsbestimmungen zur eidgenössischen Waffengesetzgebung --> 510.911 |  | 1999-01-01 | 1999-01-01 |
