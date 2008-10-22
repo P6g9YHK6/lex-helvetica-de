@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [816.213](816.213%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Bewilligung%20von%20K%C3%A4lteanlagen%20gem%C3%A4ss%20Stoffverordnung%20--%20816.263.md) | Vereinbarung über den Vollzug der Bewilligung von Kälteanlagen gemäss Stoffverordnung --> 816.263 |  | 2004-07-01 | 2004-07-01 |
 | [816.214](816.214%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Inspektion%20bei%20der%20Milchproduktion%20und%20der%20Milchverarbeitung%20%E2%80%A6.md) | Vereinbarung über den Vollzug der Inspektion bei der Milchproduktion und der Milchverarbeitung --> 816.264 |  | 2007-01-01 | 2007-01-01 |
 | [816.22](816.22%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtrag%20zum%20Konkordat%20betreffend%20das%20Laboratorium%E2%80%A6%20%28Veterin%C3%A4rdienst%29.md) | Kantonsratsbeschluss über einen Nachtrag zum Konkordat betreffend das Laboratorium der Urkantone (Veterinärdienst) |  | 2003-11-27 | 2003-11-27 |
+| [816.23](816.23%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtrag%20zum%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone%E2%80%A6.md) | Kantonsratsbeschluss über einen Nachtrag zum Konkordat betreffend das Laboratorium der Urkantone (Vereinheitlichung der Veterinärgesetzgebung) |  | 2008-10-23 | 2008-10-23 |
 | [816.231](816.231%20GEB%C3%9CHREN%20%26%20TARIFE%202005%2C%20Kantonschemiker%20--%20816.271.md) | GEBÜHREN & TARIFE 2005, Kantonschemiker --> 816.271 |  | 2005-01-01 | 2005-01-01 |
 | [816.232](816.232%20GEB%C3%9CHREN%20f%C3%BCr%20die%20Kunden%20des%20Veterin%C3%A4ramtes%20der%20Urkantone%20--%20816.272.md) | GEBÜHREN für die Kunden des Veterinäramtes der Urkantone --> 816.272 |  | 2005-01-01 | 2007-11-01 |
 | [816.233](816.233%20ENTSCH%C3%84DIGUNGEN%20f%C3%BCr%20die%20nebenamtlichen%20Mitarbeiter%20des%20Veterin%C3%A4ramtes%20der%20Urkantone%20--%20816.273.md) | ENTSCHÄDIGUNGEN für die nebenamtlichen Mitarbeiter des Veterinäramtes der Urkantone --> 816.273 |  | 2005-01-01 | 2007-11-01 |
