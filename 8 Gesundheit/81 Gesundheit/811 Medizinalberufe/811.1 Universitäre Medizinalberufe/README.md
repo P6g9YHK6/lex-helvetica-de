@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [811.114](811.114%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20den%20Weiterbildungsausschuss%20f%C3%BCr%20medizinische%20Berufe.md) | Geschäftsreglement vom 26. März 2002 für den Weiterbildungsausschuss für medizinische Berufe |  | 2002-09-24 | 2004-01-01 ([AS 2003 4791](https://fedlex.data.admin.ch/eli/oc/2003/702)) |
 | [811.115.4](811.115.4%20Verordnung%20des%20EDI%20%C3%BCber%20die%20anerkannten%20Studieng%C3%A4nge%20f%C3%BCr%20Chiropraktik%20ausl%C3%A4ndischer%20universit%C3%A4rer%E2%80%A6%20%282007%29.md) | Verordnung des EDI vom 20. August 2007 über die anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen |  | 2007-09-01 | 2007-09-01 ([AS 2007 4085](https://fedlex.data.admin.ch/eli/oc/2007/542)) |
 | [811.117.2](811.117.2%20Gesch%C3%A4ftsreglement%20der%20Medizinalberufekommission%20%28MEBEKO%29.md) | Geschäftsreglement vom 19. April 2007 der Medizinalberufekommission (MEBEKO) |  | 2007-09-01 | 2007-09-01 ([AS 2007 4087](https://fedlex.data.admin.ch/eli/oc/2007/543)) |
+| [811.117.3](811.117.3%20Verordnung%20%C3%BCber%20das%20Register%20der%20universit%C3%A4ren%20Medizinalberufe%20%28Registerverordnung%20MedBG%29%20%282008%29.md) | Verordnung vom 15. Oktober 2008 über das Register der universitären Medizinalberufe (Registerverordnung MedBG) |  | 2008-11-01 | 2008-11-01 ([AS 2008 4743](https://fedlex.data.admin.ch/eli/oc/2008/668)) |
