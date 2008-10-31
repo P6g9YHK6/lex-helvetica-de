@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [114.1](114.1%20Informations-%20und%20Datenschutzgesetz%20%28InfoDG%29.md) | Informations- und Datenschutzgesetz | InfoDG | 2003-01-01 | 2007-01-01 ([SO GS 102, 119](https://bgs.so.ch/api/de/change_documents/file_dictionaries/490/pdf_file)) |
+| [114.1](114.1%20Informations-%20und%20Datenschutzgesetz%20%28InfoDG%29.md) | Informations- und Datenschutzgesetz | InfoDG | 2003-01-01 | 2008-11-01 ([SO GS 103, 44](https://bgs.so.ch/api/de/change_documents/file_dictionaries/564/pdf_file)) |
 | [114.2](114.2%20Informations-%20und%20Datenschutzverordnung%20%28InfoDV%29.md) | Informations- und Datenschutzverordnung | InfoDV | 2003-01-01 | 2004-07-01 ([SO GS 99, 209](https://bgs.so.ch/api/de/change_documents/file_dictionaries/265/pdf_file)) |
