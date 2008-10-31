@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [121](121%20B%C3%BCrgerrecht/) | Bürgerrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="121%20B%C3%BCrgerrecht/121.1%20Gesetz%20%C3%BCber%20das%20Kantons-%20und%20Gemeindeb%C3%BCrgerrecht%20%28Kantonales%20B%C3%BCrgerrechtsgesetz%2C%20KB%C3%BCG%29.md">121.1</a> Gesetz über das Kantons- und Gemeindebürgerrecht<br>📄 <a href="121%20B%C3%BCrgerrecht/121.111%20Verordnung%20%C3%BCber%20das%20Kantons-%20und%20Gemeindeb%C3%BCrgerrecht%20%28Kantonale%20B%C3%BCrgerrechtsverordnung%2C%20KB%C3%BCV%29.md">121.111</a> Verordnung über das Kantons- und Gemeindebürgerrecht</details> |
-| [122](122%20Niederlassung%20und%20Aufenthalt/) | Niederlassung und Aufenthalt | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="122%20Niederlassung%20und%20Aufenthalt/122.1%20Schweizer--innen/">122.1</a> Schweizer/-innen (2)<br>📂 <a href="122%20Niederlassung%20und%20Aufenthalt/122.2%20Ausl%C3%A4nder--innen/">122.2</a> Ausländer/-innen (3)</details> |
+| [122](122%20Niederlassung%20und%20Aufenthalt/) | Niederlassung und Aufenthalt | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="122%20Niederlassung%20und%20Aufenthalt/122.1%20Schweizer--innen/">122.1</a> Schweizer/-innen (2)<br>📂 <a href="122%20Niederlassung%20und%20Aufenthalt/122.2%20Ausl%C3%A4nder--innen/">122.2</a> Ausländer/-innen (3)<br>📂 <a href="122%20Niederlassung%20und%20Aufenthalt/122.3%20Schengen-Dublin/">122.3</a> Schengen / Dublin (1)</details> |
 | [123](123%20Ausweisschriften/) | Ausweisschriften | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="123%20Ausweisschriften/123.2%20Ausweise/">123.2</a> Ausweise (1)</details> |
