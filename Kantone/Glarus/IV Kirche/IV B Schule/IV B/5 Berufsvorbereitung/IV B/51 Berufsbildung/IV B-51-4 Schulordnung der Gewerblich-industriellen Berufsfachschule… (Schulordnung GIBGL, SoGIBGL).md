@@ -4,104 +4,196 @@ nr: "IV B/51/4"
 title: "Schulordnung der Gewerblich-industriellen Berufsfachschule in Ziegelbrücke"
 short: "Schulordnung GIBGL, SoGIBGL"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.51.4"
-version_date: "2006-05-07"
+version_date: "2008-11-01"
 type: "Anderes"
 adopted: "2021-02-17"
 in_force_since: "2002-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Schulordnung der Berufsfachschule Ziegelbrücke
 
-# IV B/51/4
+Vom 24.09.2008 (Stand 01.11.2008)
 
-2002
+(Erlassen von der Aufsichtskommission am 24. September 2008)
 
-## Schulordnung der Kantonalen Gewerblichen Berufsfachschule Ziegelbrücke
+(Genehmigt vom Departement Bildung und Kultur am 21. Oktober 2008)
 
-(Erlassen vom Landrat am 6. März 2002)
+## 1. Lernende
 
-## I. Allgemeine Bestimmungen
+### Art. 1 Unterricht <a id="art-1"></a>
 
-### Art. 1 Zweck 1 Der Kanton führt eine gewerblich-industrielle Berufsfachschule im Sinne des Bundesgesetzes vom 19. April 1978 über die Berufsbildung (BBG), der Verordnung des Bundesrates vom 7. November 1979 über die Berufsbildung (BBV), des kantonalen Einführungsgesetzes vom 3. Mai 1981 zum Bundesgesetz über die Berufsbildung (EG)[^art_1-1] und des kantonalen Bildungsgesetzes[^art_1-2] <a id="art-1"></a>
+<sup>1</sup> Der Besuch des Unterrichts ist kostenlos.
 
-[^art_1-1]: GS IV B/51/1
-[^art_1-2]: GS IV B/1/3 7.5.2006–30/31
+<sup>2</sup> Der Unterricht ist vollständig zu besuchen.
 
-## vom 6. Mai 2001. 2 Sie wird im folgenden «Schule» genannt. 3 Die Schule kann durch Beschluss des Regierungsrates um andere Fachbereiche erweitert werden, soweit dies das Einführungsgesetz zum Berufsbildungsgesetz vorsieht. 
+<sup>3</sup> Hospitierende, die über keinen Lehrvertrag verfügen, können zum Unterricht zugelassen werden. Sie bezahlen ein Schulgeld von 100 Franken pro Jahreslektion.
 
-### Art. 2 Unterricht 1 Die Schule vermittelt den Pflichtunterricht, einen allfälligen Wahlpflichtunterricht, Stützkurse und freiwillige Kurse zur Weiterbildung und Umschulung gemäss Artikel 27 BBG und Artikel 29 EG. 2 Sie führt bei Vorhandensein einer genügenden Anzahl Lernender eine Berufsmittelschule gemäss Artikel 29 BBG zur Erlangung der technischen Berufsmaturität. 3 Sie kann Klassen für Anlehrlinge führen und auch Kurse für Erwachsene anbieten. <a id="art-2"></a>
+### Art. 2 Absenzen <a id="art-2"></a>
 
-### Art. 3 Rechnungsführung Die Staatskasse führt die Rechnung der Schule. <a id="art-3"></a>
+<sup>1</sup> Entschuldigt werden Absenzen, die in der Absenzenkarte eingetragen sind. Diese Einträge müssen vom Lehrbetrieb sowie bei Minderjährigen von den Erziehungsberechtigten unterzeichnet werden.
 
-## IV B/51/4
+<sup>2</sup> Spätestens am zweiten Schultag nach der Absenz ist die Karte unaufgefordert den Lehrpersonen, bei denen Lektionen versäumt wurden, vorzuweisen.
 
-## II. Auszubildende
+<sup>3</sup> Entschuldigungsgründe sind ausserordentliche Ereignisse, Krankheit und Unfall, wenn der Schulbesuch dadurch nicht möglich ist, sowie die Erfüllung gesetzlicher Pflichten (Militärdienst, Feuerwehr usw.).
 
-### Art. 4 Schulbesuch 1 In den Pflichtunterricht sind alle Lehrlinge und Lehrtöchter aufzunehmen, die eine vertraglich geregelte Lehre absolvieren und von der zuständigen Behörde zugewiesen werden. 2 Hospitierende haben keinen Anspruch auf Aufnahme in den Pflichtunterricht. Über ihre Zulassung entscheidet die Schulleitung. 3 Die Lehrlinge und Lehrtöchter haben am ersten Schultag den Lehrvertrag mitzubringen. 4 Die Aufnahme in die Berufsmittelschule setzt grundsätzlich das Bestehen einer nach Massgabe der eidgenössischen Vorschriften und eines Reglements der Aufsichtskommission durchzuführenden Aufnahmeprüfung voraus. Der Aufnahmeentscheid obliegt dem Konvent der prüfenden Lehrpersonen. Prüfungsfrei kann in die Berufsmittelschule zugelassen werden, wer die Bedingungen für die Aufnahme in eine höhere Mittelschule erfüllt. <a id="art-4"></a>
+<sup>4</sup> Für nicht verschiebbare persönliche Angelegenheiten sowie für wichtige Anlässe, an denen die Lernenden teilnehmen wollen, ist mittels des offiziellen Urlaubsgesuches eine Bewilligung einzuholen.
 
-### Art. 5 Information der Auszubildenden Die Schule informiert die Auszubildenden zu Beginn der Lehre über ihre Rechte und Pflichten. <a id="art-5"></a>
+<sup>5</sup> Unentschuldigte Absenzen werden mit einer von der Schulleitung festgelegten Busse geahndet.
 
-### Art. 6 Stundenplan Der Stundenplan und die Klasseneinteilung sind so zu gestalten, dass den Auszubildenden der Besuch der einheimischen oder der vereinbarten auswärtigen Berufsmittelschule ermöglicht wird. <a id="art-6"></a>
+<sup>6</sup> Im Wiederholungsfall werden der Lehrbetrieb und bei Minderjährigen die Erziehungsberechtigten informiert. Bei weiteren unentschuldigten Absenzen wird das Vorgehen mit dem Lehrbetrieb, den Erziehungsberechtigten sowie der Fachstelle Berufsbildung besprochen. Dabei werden geeignete Massnahmen beschlossen.
 
-### Art. 7 Zeugnis 1 Am Schluss jedes Semesters wird ein Zeugnis ausgestellt. 2 Zeugnisnoten sind gemäss Artikel 4 des Verwaltungsrechtspflegegesetzes[^art_7-1] <a id="art-7"></a>
+### Art. 3 Verspätungen <a id="art-3"></a>
 
-[^art_7-1]: GS III G/1
+<sup>1</sup> Bei Verspätungen zieht die Lehrperson eine von der Schulleitung festgelegte Busse ein.
 
-## bei der Schulleitung anfechtbar, wenn sie für die Lehrabschlussprüfung oder die Abschlussprüfung der Berufsmittelschule zählen; die Beschwerdefrist beträgt zehn Tage. Die Schulleitung erlässt über die strittige Zeugnisnote eine anfechtbare Verfügung.
+<sup>2</sup> Kommen Lernende wiederholt zu spät, orientiert die Lehrperson die Schulleitung sowie den Lehrbetrieb und schickt die Verspäteten in den Lehrbetrieb zurück.
 
-### Art. 8 Promotion und Ausschluss in der Berufsmittelschule Promotion und Ausschluss in der Berufsmittelschule richten sich nach den eidgenössischen Vorschriften. Entscheidungsbehörde ist der Konvent der die Berufsmittelschulklasse unterrichtenden Lehrpersonen. <a id="art-8"></a>
+### Art. 4 Hausordnung <a id="art-4"></a>
 
-### Art. 9 Haftung, Materialgeld 1 Die Auszubildenden haften für Beschädigungen jeder Art nach den zivilrechtlichen Vorschriften. 2 Die Schulleitung legt das zu entrichtende Materialgeld fest. <a id="art-9"></a>
+<sup>1</sup> Die Hausordnung ist für alle Besucher und Besucherinnen der Berufsschule verbindlich. Bei Übertretungen können Bussen ausgesprochen werden.
 
-### Art. 10 Lehrmittel Die Auszubildenden haben die Lehrmittel, soweit sie nicht von der Schule unentgeltlich zur Verfügung gestellt werden, nach den Weisungen der Schulleitung anzuschaffen. <a id="art-10"></a>
+### Art. 5 Sanktionen <a id="art-5"></a>
 
-### Art. 11 Stipendien Die Gewährung von Stipendien richtet sich nach der Stipendienverordnung[^art_11-1]. <a id="art-11"></a>
+<sup>1</sup> Den Lernenden können von der Schulleitung mündliche oder schriftliche Verweise erteilt werden.
 
-[^art_11-1]: GS IV E/2 7.5.2006–30/31
+<sup>2</sup> Bussen sind Mittel zum Zweck, das heisst, die Lernenden werden durch das Erteilen einer Busse zu Pünktlichkeit und lückenlosem Erscheinen sowie zur Einhaltung der Hausordnung angehalten.
 
-### Art. 12 Mitspracherecht 1 Die Auszubildenden können sich mit Anregungen und Beanstandungen an die Lehrpersonen wenden. 2 Bei persönlichen Unstimmigkeiten mit Lehrpersonen oder mit der Verwaltung können die Auszubildenden eine Aussprache mit der betroffenen Person verlangen. 3 Sind sie von dieser Aussprache nicht befriedigt, so können sie sich an die Schulleitung oder in letzter Instanz an die Aufsichtskommission wenden. <a id="art-12"></a>
+<sup>3</sup> Die Bussen werden von den Lehrpersonen in die vom Schulsekretariat geführte Schulkasse oder in eine vom Klassenlehrer kontrollierte Klassenkasse einbezahlt.
 
-## III. Lehrerschaft
+<sup>4</sup> Verspätungen bis zu einer Viertelstunde werden mit 2 Franken, bis zu einer Lektion mit 5 Franken und für jede weitere Lektion ebenfalls mit 5 Franken geahndet. Verstösse gegen die Hausordnung werden ebenfalls mit 5 Franken bestraft.
 
-### Art. 13 Zusammensetzung des Lehrkörpers Der Lehrkörper besteht aus den Mitgliedern der Schulleitung, den Lehrpersonen im Hauptamt, den Lehrbeauftragten und den stellvertretenden Lehrpersonen. <a id="art-13"></a>
+<sup>5</sup> Im Wiederholungsfall wird gemäss Artikel 2 Absatz 6 dieser Schulordnung vorgegangen.
 
-## IV B/51/4
+### Art. 6 Einsprachen <a id="art-6"></a>
 
-### Art. 14 Lehrauftrag 1 Die Lehrpersonen erfüllen ihren Auftrag gemäss den Bestimmungen des Einführungsgesetzes zum Berufsbildungsgesetz und des Bildungsgesetzes. 2 Bezüglich der Lehr- und Stundenpläne, der Lehrmittel und weiterer Vorgaben sind die Vorschriften des Bundesrechts, des zugehörigen kantonalen Einführungsrechts und des Bildungsgesetzes massgebend; die Schulleitung erlässt die erforderlichen Weisungen. <a id="art-14"></a>
+<sup>1</sup> Zeugnisnoten sind bei der Schulleitung anfechtbar, wenn sie für die Promotion, die Lehrabschlussprüfung oder die Abschlussprüfung der Berufsmaturitätsschule zählen.
 
-### Art. 15 Lehrverpflichtung 1 Die Lehrverpflichtung der Lehrpersonen im Hauptamt beträgt 26 Lektionen pro Woche. Im Rahmen ihrer Anstellung können die Lehrpersonen zur Übernahme von schulischen Zusatzfunktionen verpflichtet werden. 2 Es können von der Aufsichtskommission auf Antrag der Schulleitung auch reduzierte Pensen geschaffen werden. 3 Die Lektionen dauern 45 Minuten. 4 Die Aufsichtskommission reduziert die Lehrverpflichtung der Mitglieder der Schulleitung entsprechend deren Aufgaben; ebenso kann sie das Pensum von Lehrpersonen im Hauptamt, die besondere Aufträge zu erfüllen haben, reduzieren. <a id="art-15"></a>
+<sup>2</sup> Die Einsprachen sind innert zehn Tagen nach Erhalt des Zeugnisses schriftlich und begründet an die Schulleitung zu richten.
 
-### Art. 16 Altersentlastung Lehrpersonen mit einem Vollpensum haben bei gleicher Besoldung nach erfülltem 60. Altersjahr Anspruch auf zwei Lektionen Entlastung je Woche. Die Entlastung für Lehrpersonen mit einem Teilpensum wird durch den Regierungsrat festgelegt. <a id="art-16"></a>
+<sup>3</sup> Die Schulleitung erlässt über die strittige Zeugnisnote eine anfechtbare Verfügung.
 
-### Art. 17 Zusatzstunden 1 Bis zum erfüllten 60. Altersjahr können alle Lehrpersonen im Hauptamt zu höchstens zwei weiteren Lektionen verpflichtet werden. 2 Zusatzstunden werden im folgenden Semester kompensiert oder nach den vom Regierungsrat festgesetzten Ansätzen entschädigt. 3 In besonderen Fällen entscheidet die Aufsichtskommission. <a id="art-17"></a>
+### Art. 7 Mitspracherecht <a id="art-7"></a>
 
-### Art. 18 Besetzung der Lehrstellen Die hauptamtlichen Lehrstellen, auch als reduzierte Pensen, sind zur Besetzung auszuschreiben. <a id="art-18"></a>
+<sup>1</sup> Die Lernenden können sich jederzeit mit Anliegen, Beanstandungen oder Vorschlägen an die Lehrpersonen oder an die Schulleitung wenden. Sind sie von der Aussprache nicht befriedigt, können sie an die Aufsichtskommission gelangen.
 
-### Art. 19 Wahl der Lehrpersonen im Hauptamt 1 Lehrpersonen im Hauptamt werden auf Antrag der Schulleitung von der Aufsichtskommission angestellt. 2 Die Anstellung ist öffentlich-rechtlich und grundsätzlich unbefristet. <a id="art-19"></a>
+### Art. 8 Lehrmittel <a id="art-8"></a>
 
-### Art. 20 Wahl der Lehrbeauftragten und stellvertretenden Lehrpersonen 1 Lehrbeauftragte und stellvertretende Lehrpersonen werden von der Schulleitung für eine Dauer von höchstens zwei Schuljahren angestellt. Das Ausmass der Lehrverpflichtung ist den Bedürfnissen der Schule anzupassen und vertraglich zu vereinbaren. 2 Die Schulleitung orientiert die Aufsichtskommission. <a id="art-20"></a>
+<sup>1</sup> Die Lernenden müssen die von den Lehrpersonen und Fachschaften vorgeschriebenen Lehrmittel anschaffen.
 
-### Art. 21 Besoldungen Die Besoldungen der Lehrpersonen im Hauptamt legt der Landrat fest, die Ansätze für die Lehrbeauftragten und stellvertretenden Lehrpersonen der Regierungsrat; ebenso setzt der Regierungsrat die zusätzlichen Entschädigungen für die Mitglieder der Schulleitung fest. <a id="art-21"></a>
+### Art. 9 Materialgeld <a id="art-9"></a>
 
-## IV. Leitung
+<sup>1</sup> Für Fotokopien, Ordner und sonstiges abgegebenes Schulmaterial ist ein jährliches Materialgeld von 30 Franken zu entrichten.
 
-### Art. 22 Schulleitung 1 Die Schulleitung besteht aus einem Rektor oder einer Rektorin sowie einem Prorektor oder einer Prorektorin. Die Wahl der Schulleitung erfolgt auf Antrag der Aufsichtskommission durch den Regierungsrat. 2 Der Schulleitung stehen ein Sekretariat sowie eine verantwortliche Person für den Hausdienst und die Technik zur Verfügung. <a id="art-22"></a>
+## 2. Lehrpersonen
 
-### Art. 23 Konvent Der Konvent der Lehrpersonen behandelt unter dem Vorsitz des Rektors oder der Rektorin Schulangelegenheiten, berät Anträge an die Aufsichtskommission und nimmt Stellung zu Fragen, die ihm zur Begutachtung überwiesen werden. <a id="art-23"></a>
+### Art. 10 Rechte und Pflichten <a id="art-10"></a>
 
-### Art. 24 Rechte und Pflichten Rechte und Pflichten werden in einem von der Aufsichtskommission erlassenen Pflichtenheft festgelegt. <a id="art-24"></a>
+<sup>1</sup> Die Rechte und Pflichten der Lehrpersonen sind in der Gesetzgebung festgehalten, insbesondere gelten das Gesetz über Schule und Bildung[^art_10-1], das Berufsbildungsgesetz, die Berufsbildungsverordnung, das Einführungsgesetz zum Berufsbildungsgesetz[^art_10-2], die landrätliche Verordnung[^art_10-3], die regierungsrätliche Verordnung[^art_10-4], die Lohnverordnung[^art_10-5] und die Reglemente der Pensionskasse des Kantons Glarus[^art_10-6]
 
-## IV B/51/4
+<sup>2</sup> Im Weiteren sind das Leitbild der Schule und die Weisungen der Schulleitung zu befolgen.
 
-## V. Aufsicht
+<sup>3</sup> Die Lehrpersonen, insbesondere die Klassenlehrpersonen sind für eine ganzheitliche Betreuung der Lernenden ihrer Klassen zuständig.
 
-### Art. 25 Aufsichtskommission 1 Die Aufsicht über die Schule übt die Aufsichtskommission aus. Diese setzt sich folgendermassen zusammen: – Vorsteher/in des Departements für Bildung und Kultur (Departement) (Präsidium), – sechs vom Regierungsrat gewählte Mitglieder, – Inhaber/in der Fachstelle für Berufsbildung (beratende Stimme), – Rektor/in und Prorektor/in (beratende Stimme), – Vertreter/in Lehrerschaft (beratende Stimme). 2 Für bestimmte Aufgaben kann die Aufsichtskommission Spezialkommissionen einsetzen, die sich in der Regel aus Mitgliedern der Aufsichtskommission zusammensetzen. 3 Das Protokoll der Sitzungen wird durch das Sekretariat der Schule geführt. <a id="art-25"></a>
+<sup>4</sup> Der Unterricht ist gemäss Stundenplan und den Lehrplänen der entsprechenden Fachschaft zu erteilen.
 
-### Art. 26 Obliegenheiten 1 Die Aufsichtskommission ist in Bezug auf die Leitung und den Betrieb der Schule für alle Entscheide zuständig, die nicht ausdrücklich anderen Behörden und Organen vorbehalten sind. 2 Ihr obliegen insbesondere: – Antrag für die Wahl der Schulleitung, – Wahl der Lehrpersonen im Hauptamt, – Übertragung besonderer Aufgaben an Lehrpersonen, – Festsetzung der Entschädigung für besondere Verwaltungsaufgaben, – Schulbesuche, – Erlass von Disziplinarmassnahmen ausserhalb des Unterrichtsbetriebes, – Entscheid über die Führung von Berufsmaturitätsklassen nach Massgabe von Artikel 2 Absatz 2, – Entscheid über die Durchführung von freiwilligen Kursen für Lehrlinge und Lehrtöchter und Veranstaltungen der beruflichen Weiterbildung sowie der Festsetzung der Kurskosten, – Erlass von Reglementen, einer Hausordnung, einer Absenzenordnung, einer Disziplinarordnung und von Pflichtenheften für die Schulleitung und für das weitere Personal, – Genehmigung der Stundenpläne, – Genehmigung des Budgets zuhanden des Departements. <a id="art-26"></a>
+<sup>5</sup> Die Unterrichtssprache ist Schriftdeutsch.
 
-## VI. Schlussbestimmungen
+<sup>6</sup> Die Lehrpersonen haben die Vorgaben der qualitätsfördernden Massnahmen zu befolgen und bei der Schulentwicklung mitzuwirken.
 
-### Art. 27 Rechtsschutz 1 Gegen Verfügungen der Konvente und der Schulleitung kann bei der Aufsichtskommission Beschwerde erhoben werden. Die Beschwerdefrist beträgt 30 Tage, in Prüfungs- und Promotionsangelegenheiten zehn Tage. 2 Im Übrigen richtet sich der Rechtsschutz nach dem Einführungsgesetz zum Berufsbildungsgesetz und nach dem Verwaltungsrechtspflegegesetz. <a id="art-27"></a>
+[^art_10-1]: GS [IV B/1/3](https://gesetze.gl.ch/data/IV-B.1.3/de)
+[^art_10-2]: GS [IV B/51/1](https://gesetze.gl.ch/data/IV-B.51.1/de)
+[^art_10-3]: GS [IV B/51/2](https://gesetze.gl.ch/data/IV-B.51.2/de)
+[^art_10-4]: GS [IV B/51/3](https://gesetze.gl.ch/data/IV-B.51.3/de)
+[^art_10-5]: GS [II C/1/1](https://gesetze.gl.ch/data/II-C.1.1/de)
+[^art_10-6]: GS [II D/2](https://gesetze.gl.ch/data/II-D.2/de)
 
-### Art. 28 Inkrafttreten 1 Diese Schulordnung tritt auf den 1. August 2002 in Kraft. 2 Die Schulordnung vom 16. November 1983 der Kantonalen Gewerblichen Berufsschule ist damit aufgehoben. <a id="art-28"></a>
+### Art. 11 Mitsprache <a id="art-11"></a>
+
+<sup>1</sup> Die Lehrpersonen können am Konvent Anträge zuhanden der Schulleitung oder der Aufsichtskommission stellen.
+
+<sup>2</sup> Sie können auch über die Lehrervertretung an die Aufsichtskommission gelangen.
+
+### Art. 12 Noten und Zeugnisse <a id="art-12"></a>
+
+<sup>1</sup> Die Lehrpersonen halten sich bei der Erteilung von Noten und bei der Erstellung der Zeugnisse an die Richtlinien der Schulleitung.
+
+<sup>2</sup> Für die Erteilung von Semesternoten braucht es mindestens drei Einzelbewertungen.
+
+### Art. 13 Exkursionen <a id="art-13"></a>
+
+<sup>1</sup> Pro Klasse kann in der Regel einmal jährlich eine Exkursion durchgeführt werden.
+
+<sup>2</sup> Die Exkursionen müssen einen fachlichen und/oder allgemein bildenden Bezug zum Unterricht haben.
+
+<sup>3</sup> Jede Exkursion ist vorgängig mit der Schulleitung und mit allen andern Lehrpersonen der teilnehmenden Klassen abzusprechen.
+
+<sup>4</sup> Die Lehrpersonen betreuen während der Exkursion die Teilnehmenden verantwortungsbewusst.
+
+<sup>5</sup> Exkursionen dürfen nicht mit privaten Fahrzeugen durchgeführt werden.
+
+<sup>6</sup> Bei eintägigen Exkursionen gilt ein absolutes Alkoholverbot.
+
+<sup>7</sup> Nach der Exkursion ist auf dem entsprechenden Formular die Abrechnung zu erstellen.
+
+<sup>8</sup> Die Schule bezahlt in der Regel 60 Prozent der Kosten, bei zweitägigen Exkursionen maximal 100 Franken je Person. Die Gesamtkosten für die Exkursionen richten sich nach dem Budget.
+
+### Art. 14 Anschaffungen <a id="art-14"></a>
+
+<sup>1</sup> Grössere Anschaffungen sind mit dem Verantwortlichen für das Lehrmittelbudget und mit der Schulleitung vorgängig abzusprechen.
+
+### Art. 15 Schulkonvent <a id="art-15"></a>
+
+<sup>1</sup> Mindestens einmal im Jahr findet ein Schulkonvent statt. Alle Lehrpersonen sind verpflichtet, daran teilzunehmen.
+
+<sup>2</sup> Sie können Anträge und Anregungen einbringen.
+
+<sup>3</sup> Der Konvent wählt eine Vertretung der Lehrerschaft, die mit beratender Stimme an den Sitzungen der Aufsichtskommission teilnimmt.
+
+## 3. Schulleitung
+
+### Art. 16 <a id="art-16"></a>
+
+<sup>1</sup> Die Schulleitung, bestehend aus einem Rektor und einem Pro-Rektor, ist für die operative und pädagogische Führung der Schule verantwortlich und vertritt die Schule nach aussen.
+
+<sup>2</sup> Insbesondere ist die Schulleitung für eine stete Schulentwicklung und Qualitätssicherung verantwortlich.
+
+<sup>3</sup> Die Schulleitung erlässt den Stundenplan. Dieser hat in erster Linie auf die Interessen der Klassen und der Lernenden sowie der Lehrbetriebe Rücksicht zu nehmen.
+
+<sup>4</sup> Sie überwacht die Einhaltung der Rahmenlehrpläne und der Schullehrpläne.
+
+<sup>5</sup> Die Schulleitung ist für die Personalführung sowie für die Anstellung und Entlassung von Lehrbeauftragten verantwortlich.
+
+<sup>6</sup> Sie beurteilt die Leistungen der Lehrpersonen nach Vorgabe der kantonalen Regelung.
+
+<sup>7</sup> Sie nimmt weitere Aufgaben gemäss Pflichtenheft wahr.
+
+## 4. Schulbetrieb
+
+### Art. 17 Stundenplan <a id="art-17"></a>
+
+<sup>1</sup> Der Stundenplan ist vollumfänglich und pünktlich einzuhalten. Alle Abweichungen sind zum Voraus mit der Schulleitung zu besprechen und auf dem entsprechenden Formular festzuhalten.
+
+### Art. 18 Weiterbildungstag <a id="art-18"></a>
+
+<sup>1</sup> Einmal pro Jahr findet ein interner Weiterbildungstag statt. Alle Lehrpersonen sind verpflichtet, daran teilzunehmen.
+
+### Art. 19 Aktionstage <a id="art-19"></a>
+
+<sup>1</sup> Es können Sporttage oder andere Aktionstage, z. B. zu Präventionsthemen durchgeführt werden.
+
+### Art. 20 Ferien- und Brückentage <a id="art-20"></a>
+
+<sup>1</sup> Die Schulzeiten der Berufsschule richten sich grundsätzlich nach dem Ferienplan der Volksschule des Kantons Glarus. Der Landsgemeindemontag ist ein Schultag.
+
+### Art. 21 Schulschluss vor Feiertagen <a id="art-21"></a>
+
+<sup>1</sup> Vor offiziellen Feiertagen endet der Schulbetrieb um 15.55 Uhr, nicht generell eine Lektion früher.
+
+## 5. Inkrafttreten
+
+### Art. 22 <a id="art-22"></a>
+
+<sup>1</sup> Diese Schulordnung tritt auf den 1. November 2008 in Kraft.
+
+SBE XI/1 40
