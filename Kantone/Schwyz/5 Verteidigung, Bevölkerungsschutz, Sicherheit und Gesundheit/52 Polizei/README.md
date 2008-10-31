@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [520.110](520.110%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2003-01-01 | 2007-09-01 |
+| [520.110](520.110%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2003-01-01 | 2008-11-01 |
 | [520.111](520.111%20Polizeiverordnung%20%28PolV%29.md) | Polizeiverordnung | PolV | 2004-09-01 | 2007-09-01 |
 | [520.210](520.210%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Schwyz%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md) | Kantonsratsbeschluss betreffend den Beitritt des Kantons Schwyz zum Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1979-02-08 | 1979-02-08 |
 | [520.210.1](520.210.1%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Zentralschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1980-02-27 | 1980-02-27 |
