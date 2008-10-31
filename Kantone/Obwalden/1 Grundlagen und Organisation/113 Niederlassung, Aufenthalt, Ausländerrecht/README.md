@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [113.11](113.11%20Verordnung%20%C3%BCber%20das%20Einwohnerregister%20%28Einwohnerregisterverordnung%2C%20ERV%29.md) | Verordnung über das Einwohnerregister | Einwohnerregisterverordnung, ERV | 1997-02-01 | 2007-08-01 |
+| [113.11](113.11%20Verordnung%20%C3%BCber%20das%20Einwohnerregister%20%28Einwohnerregisterverordnung%2C%20ERV%29.md) | Verordnung über das Einwohnerregister | Einwohnerregisterverordnung, ERV | 1997-02-01 | 2008-11-01 |
 | [113.122](113.122%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Ausstellen%20der%20Ausweise%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige.md) | Ausführungsbestimmungen über das Ausstellen der Ausweise für Schweizer Staatsangehörige |  | 2003-01-01 | 2003-01-01 |
 | [113.123](113.123%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Einwohnerkontrolle.md) | Ausführungsbestimmungen über die Gebühren für die Einwohnerkontrolle |  | 1995-01-01 | 2007-08-01 |
 | [113.124](113.124%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20eidgen%C3%B6ssischen%20Volksz%C3%A4hlung%202000.md) | Ausführungsbestimmungen über die Durchführung der eidgenössischen Volkszählung 2000 |  | 1999-06-08 | 1999-06-08 |
