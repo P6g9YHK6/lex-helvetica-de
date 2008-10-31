@@ -4,258 +4,218 @@ nr: "IV B/51/5"
 title: "Schulordnung der Kaufmännischen Berufsfachschule Glarus"
 short: "Schulordnung KBS Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.51.5"
-version_date: "2002-08-01"
+version_date: "2008-11-01"
 type: "Anderes"
 adopted: "2008-09-08"
 in_force_since: "2002-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# IV B/51/5
+# Schulordnung der Kaufmännischen Berufsfachschule Glarus
 
-## Schulordnung der Berufsschule des Kaufmännischen Vereins Glarus
+(Schulordnung KBS Glarus)
 
-(Erlassen von der Aufsichtskommission am 29. November 1984)
+Vom 08.09.2008 (Stand 01.11.2008)
 
-(Genehmigt vom Landrat des Kantons Glarus am 6. März 1985)
+(Erlassen von der Aufsichtskommission am 8. September 2008)
 
-## I. Allgemeines
+(Genehmigt durch den Regierungsrat am 14. Oktober 2008)
 
-## a. Gesetzliche Grundlagen
+## 1. Lernende
 
-### Art. 1 <a id="art-1"></a>
+### Art. 1 Unterricht <a id="art-1"></a>
 
-Für die Organisation und den Betrieb der Berufsschule des Kaufmännischen Vereins Glarus gelten die folgenden Erlasse:
+<sup>1</sup> Der Besuch des Unterrichts ist Teil des Lehrverhältnisses und daher vollständig zu besuchen.
 
-<sup>1.</sup> Bundesgesetz über die Berufsbildung (BBG) vom 19. April 1978 sowie die Verordnung dazu vom 7. November 1979 (BBV) und alle weiteren von den zuständigen Bundesbehörden erlassenen Vorschriften;
+<sup>2</sup> Lernende ohne Lehrverhältnis können zum Unterricht zugelassen werden. Sie entrichten einen Semesterbeitrag von 800 Franken.
 
-<sup>2.</sup> Einführungsgesetz zum Bundesgesetz über die Berufsbildung des Kantons Glarus (EG),[^art_1-1] erlassen von der Landsgemeinde am 3. Mai 1981, und alle auf diesem Gesetz beruhenden Verordnungen und Reglemente (nachstehend «Einführungsgesetz» genannt);
+### Art. 2 Absenzen <a id="art-2"></a>
 
-<sup>3.</sup> Gesetz über das Schulwesen des Kantons Glarus, erlassen von der Landsgemeinde am 1. Mai 1983;[^art_1-2] 4. Statuten des Kaufmännischen Vereins Glarus;
+<sup>1</sup> Alle Absenzen sind innerhalb von 20 Kalendertagen nach Ablauf der Abwesenheit zu entschuldigen. Der Eintrag im Absenzenheft muss vom Lehrbetrieb und gegebenenfalls von den gesetzlichen Vertretern unterschrieben sein.
 
-<sup>5.</sup> allfällige weitere einschlägige Bestimmungen.
+<sup>2</sup> Für voraussehbare Absenzen ist der Schulleitung mindestens acht Tage im Voraus ein vom Lehrbetrieb und gegebenenfalls vom gesetzlichen Vertreter unterschriebenes Gesuch oder ein Aufgebot einzureichen.
 
-[^art_1-1]: GS IV B/51/1
-[^art_1-2]: GS IV B/1/3 1.7.1996–21
+<sup>3</sup> Bei unentschuldigten Absenzen erfolgt eine Meldung an das Lehrgeschäft und es wird eine Busse erhoben.
 
-## b. Träger
+<sup>4</sup> Nicht als Entschuldigungsgründe gelten namentlich Arzt- und Therapiebesuche, Arbeit im Lehrgeschäft und Ferienverlängerungen.
 
-### Art. 2 <a id="art-2"></a>
+### Art. 3 Verspätungen <a id="art-3"></a>
 
-Träger der Schule ist im Sinne von Artikel 23 des Einführungsgesetzes und von Artikel 76 des Schulgesetzes des Kantons Glarus sowie aufgrund ihrer Statuten die Sektion Glarus des Schweizerischen Kaufmännischen Verbandes.
+<sup>1</sup> Bei Verspätungen zieht die Lehrperson umgehend eine Busse ein und nimmt einen Eintrag ins Klassenbuch vor.
 
-## c. Zweck
+<sup>2</sup> Bei mehr als drei Verspätungen pro Quartal erfolgt eine Meldung an das Lehrgeschäft.
 
-### Art. 3* <a id="art-3"></a>
+### Art. 4 Hausordnung <a id="art-4"></a>
 
-<sup>1</sup> Die Schule bezweckt die berufliche Ausbildung von Lehrlingen und Lehrtöchtern in Handels-, Verwaltungs- und Verkaufsberufen. Sie fördert die Weiterbildung von Lehrlingen, Angestellten und weiteren Interessenten in fakultativen Kursen wie auch in Vorbereitungskursen für die höheren Fachprüfungen.
+<sup>1</sup> Sauberkeit, Ruhe, Ordnung sowie respektvolles Verhalten sind Pflicht für alle.
 
-<sup>2</sup> Sie führt bei Vorhandensein einer genügenden Schülerzahl eine Berufsmittelschule gemäss Artikel 29 des BBG zur Erlangung der kaufmännischen Berufsmaturität.
+<sup>2</sup> Es gilt absolutes Rauch-, Drogen- und Alkoholverbot.
 
-## IV B/51/5
+<sup>3</sup> Mobiltelefone sind während des Unterrichts auszuschalten und ausser Sichtweite zu versorgen.
 
-## II. Organisation
+<sup>4</sup> Essen und Trinken ist in den Schulzimmern grundsätzlich verboten. Der Konsum von Getränken in verschliessbaren Behältnissen kann von der jeweiligen Lehrperson zugelassen werden.
 
-## a. Organe
+<sup>5</sup> Beschädigungen sind umgehend dem Hausdienst, einer Lehrperson oder der Schulleitung zu melden. Für Beschädigungen werden die Verursacher belangt.
 
-### Art. 4* <a id="art-4"></a>
+<sup>6</sup> Für Verlust und Beschädigung von privaten Gegenständen übernimmt die Schule keine Haftung.
 
-Die Organe der Schule sind:
+<sup>7</sup> Die Weisungen von Schulleitung, Lehrpersonen und Hausdienst sind zu befolgen.
 
-<sup>1.</sup> die Aufsichtskommission gemäss Artikel 23 Absatz 2 des Einführungsgesetzes;
+<sup>8</sup> Verstösse gegen die Hausordnung werden mit Sanktionen oder Bussen belegt.
 
-<sup>2.</sup> der Schulleiter (Rektor);
+### Art. 5 Sanktionen und Bussen <a id="art-5"></a>
 
-<sup>3.</sup> die Lehrerkonferenz;
+<sup>1</sup> Mit Sanktionen und Bussen werden die Lernenden zur Einhaltung der Schulordnung angehalten.
 
-<sup>4.</sup> die Konferenz der die Aufnahmeprüfung in die Berufsmittelschule durchführenden Lehrkräfte und die Konferenz der an der Berufsmittelschulklasse unterrichtenden Lehrkräfte;
+<sup>2</sup> Verstösse werden wie folgt geahndet:
 
-<sup>5.</sup> die Revisoren.
+- a. Mit einer Busse von 5 Franken werden belegt: Verspätungen bis 15 Minuten, Vergessen von Schulmaterial und Hausaufgaben.
+- b. Mit einer Busse von 10 Franken werden belegt: Verspätungen über 15 Minuten, Verstösse gegen die Hausordnung.
+- c. Mit einer Busse von 15 Franken werden belegt: unentschuldigte Absenzen pro Lektion bis maximal 75 Franken pro Absenz. Die Wegweisung aus dem Unterricht gilt als unentschuldigte Absenz.
+- d. Die Bussengelder werden auf ein separates Konto verbucht und für Schulanlässe verwendet.
+- e. Zahlungsverzüge ziehen Sanktionen nach sich.
+- f. Mit einer schriftlichen Androhung auf Verweis werden belegt: sich wiederholende kleinere und alle grösseren Verstösse gegen die Schulordnung, namentlich absichtliches Fernbleiben vom Unterricht und Stören des Unterrichts.
+- g. Weiterführende Sanktionen sind: schriftlicher Verweis an den Lernenden mit Kopie an das Lehrgeschäft, gegebenenfalls die gesetzliche Vertretung, die Fachstelle für Berufsbildung sowie Antrag auf Auflösung des Lehrverhältnisses an die zuständigen Behörden mit gleichzeitiger Orientierung aller Lehrvertragsparteien.
+- h. Verstösse gegen das Betäubungsmittelgesetz gelten als grobe Verstösse und werden zusätzlich den Strafbehörden gemeldet.
 
-## b. Aufsichtskommission
+### Art. 6 Rechtsmittel <a id="art-6"></a>
 
-### Art. 5 <a id="art-5"></a>
+<sup>1</sup> Einsprachen sind schriftlich und begründet innert zehn Tagen nach Eröffnung an die zuständige Instanz zu richten.
 
-<sup>1</sup> Die Schule untersteht einer aus elf Mitgliedern bestehenden Aufsichtskommission, welche gemäss Artikel 23 Absatz 2 des Einführungsgesetzes wie folgt zusammengesetzt ist: zwei Vertreter des Kantons Glarus, zwei Vertreter der Glarner Handelskammer, zwei Vertreter des Detailhandels, fünf Vertreter der Sektion Glarus des Schweizerischen Kaufmännischen Verbandes.
+### Art. 7 Mitsprache <a id="art-7"></a>
 
-<sup>2</sup> Die Hauptversammlung des Kaufmännischen Vereins Glarus wählt den Präsidenten und den Sekretär (Protokollführer); die Aufsichtskommission bestimmt den Vizepräsidenten, den Kassier sowie allfällige weitere Funktionäre.
+<sup>1</sup> Die Lernenden können sich jederzeit mit Anliegen an die Lehrpersonen oder die Schulleitung wenden.
 
-<sup>3</sup> Die Amtsdauer entspricht jener der kantonalen Behörden.
+### Art. 8 Lehrmittel <a id="art-8"></a>
 
-### Art. 6 <a id="art-6"></a>
+<sup>1</sup> Lehrmittel werden von der Schule bestimmt, beschafft und den Lernenden in Rechnung gestellt.
 
-<sup>1</sup> Die Aufsichtskommission versammelt sich auf Einladung des Präsidenten, wenn es die Geschäfte erfordern, oder auf Verlangen von mindestens vier Mitgliedern. Sie ist beschlussfähig, sofern die Mehrheit der Mitglieder anwesend ist.
+### Art. 9 Materialgeld <a id="art-9"></a>
 
-<sup>2</sup> Bei Abstimmungen entscheidet das einfache Mehr; bei Stimmengleichheit gibt der Präsident den Stichentscheid.
+<sup>1</sup> Für Fotokopien und sonstiges abgegebenes Schulmaterial wird den Lernenden ein Materialgeld von 30 Franken jährlich in Rechnung gestellt.
 
-<sup>3</sup> Ueber die Verhandlungen ist ein Protokoll zu führen.
+### Art. 10 Unterstützung <a id="art-10"></a>
 
-<sup>4</sup> Für die Aufsichtskommission zeichnen rechtsverbindlich der Präsident oder Vizepräsident je mit dem Sekretär oder Schulleiter.
+<sup>1</sup> Lernenden mit privaten und schulischen Problemen steht mit dem help-point KSD eine Anlaufstelle zur Verfügung.
 
-## IV B/51/5
+## 2. Lehrpersonen
 
-### Art. 7* <a id="art-7"></a>
+### Art. 11 Rechte und Pflichten <a id="art-11"></a>
 
-Die Aufsichtskommission hat im Rahmen der einschlägigen Bestimmungen folgende Aufgaben und Befugnisse: 1. sie beaufsichtigt den gesamten Schulbetrieb;
+<sup>1</sup> Die Rechte und Pflichten der Lehrpersonen sind in der übergeordneten Gesetzgebung festgehalten. Insbesondere gelten das eidgenössische Berufsbildungsgesetz und die Berufsbildungsverordnung, das kantonale Einführungsgesetz zum Berufsbildungsgesetz[^art_11-1], die landrätliche Verordnung über die Berufsbildung[^art_11-2], die regierungsrätliche Verordnung über die Berufsfachschulen[^art_11-3], die Lohnverordnung[^art_11-4] und die Reglemente der Pensionskasse des Kantons Glarus[^art_11-5].
 
-- 2. sie macht Schulbesuche;
-- 3. sie erlässt eine Haus- und Disziplinarordnung sowie ein Absenzenreglement;
-- 4. sie genehmigt Fächerzuteilung und Stundenplan, die der Schulleiter auf Semesterbeginn vorbereitet hat;
-- 5. sie setzt Unterrichtszeit und Schulferien fest;
-- 6. sie entscheidet bei Urlaubsgesuchen von Lehrkräften;
-- 7. sie entscheidet nach Massgabe von Artikel 3 Absatz 2 über die Führung von Berufsmittelschulklassen und erlässt gegebenenfalls ein Reglement über die Durchführung der Aufnahmeprüfungen;
-- 8. sie fasst Beschlüsse betreffend Durchführung von fakultativen und öffentlichen Kursen;
-- 9. sie stellt den Voranschlag auf und reicht Gesuche um Bundes-, Kantons- und Gemeindebeiträge ein;
+<sup>2</sup> Das Leitbild der Schule ist verbindlich, die Weisungen der Schulleitung sind zu befolgen.
 
-<sup>10.</sup> sie bestimmt die Lehrmittel auf Vorschlag des Schulleiters;
+<sup>3</sup> Der Unterricht ist gemäss Stundenplan und Lehrplan zu erteilen.
 
-<sup>11.</sup> sie setzt die Besoldung der Lehrkräfte und des übrigen Schulpersonals fest, das Honorar für den Schulleiter und den Schulkassier sowie die Vergütungen an die Mitglieder der Aufsichtskommission;
+<sup>4</sup> Die Unterrichtssprache ist die Standardsprache.
 
-<sup>12.</sup> sie wählt und entlässt den Schulleiter, die vollamtlichen Lehrkräfte und das weitere Schulpersonal;
+<sup>5</sup> Die Lernenden sind mit Sie anzusprechen.
 
-<sup>13.</sup> sie wählt die Hilfslehrer auf Vorschlag des Schulleiters;
+<sup>6</sup> Der Arbeitsauftrag umfasst das Erteilen der Unterrichtslektionen und die mit dem Schulbetrieb zusammenhängenden zusätzlichen Arbeiten.
 
-<sup>14.</sup> sie sorgt für Schulraum, Schulmobiliar und Einrichtungen;
+<sup>7</sup> Die Lehrpersonen werden durch die Schulleitung regelmässig über die für sie relevanten Vorgänge und Entscheidungen informiert.
 
-<sup>15.</sup> sie bildet Spezialkommissionen für besondere Aufgaben;
+<sup>8</sup> Die Lehrpersonen haben die Vorgaben der qualitätsfördernden Massnahmen zu befolgen und bei der Schulentwicklung mitzuwirken.
 
-<sup>16.</sup> sie ordnet das Mitspracherecht der Lehrlinge gemäss Artikel 33 Absatz 7 des BBG.
+[^art_11-1]: GS [IV B/51/1](https://gesetze.gl.ch/data/IV-B.51.1/de)
+[^art_11-2]: GS [IV B/51/2](https://gesetze.gl.ch/data/IV-B.51.2/de)
+[^art_11-3]: GS [IV B/51/3](https://gesetze.gl.ch/data/IV-B.51.3/de)
+[^art_11-4]: GS [II C/1/1](https://gesetze.gl.ch/data/II-C.1.1/de)
+[^art_11-5]: GS [II D](https://gesetze.gl.ch/data/II-D/de)
 
-### Art. 8 <a id="art-8"></a>
+### Art. 12 Mitsprache <a id="art-12"></a>
 
-Der Schulkassier verwaltet die finanziellen Mittel. Er zieht die Subventionen, Beiträge, Kursgelder sowie Einschreibegebühren ein und macht die erforderlichen Auszahlungen, soweit notwendig in Zusammenarbeit mit dem Schulleiter.
+<sup>1</sup> Die Lehrpersonen können über die Fachschaft, über die Konferenzen und über die Mitarbeitendenvertretung in der Aufsichtskommission Anträge an Schulleitung und Aufsichtskommission stellen.
 
-## c. Schulleiter
+### Art. 13 Noten und Zeugnisse <a id="art-13"></a>
 
-### Art. 9 <a id="art-9"></a>
+<sup>1</sup> Schriftliche Prüfungen werden in der Regel eine Woche im Voraus angesagt.
 
-<sup>1</sup> Dem Schulleiter wird die unmittelbare Leitung der Schule übertragen. Er ist für einen geordneten Schulbetrieb verantwortlich. Er nimmt an den Sitzungen der Aufsichtskommission mit beratender Stimme teil, sofern er nicht Mitglied der Kommission ist. Seine Amtsdauer entspricht jener der Aufsichtskommission.
+<sup>2</sup> Die Zeugnisnote basiert auf Prüfungen, deren Zahl sich aus der Anzahl erteilter Wochenlektionen + eins zusammensetzt. In den Sprachfächern muss zusätzlich mindestens eine mündliche Note gesetzt werden.
 
-## IV B/51/5
+<sup>3</sup> Im Ermessen der Fachlehrperson kann die Zeugnisnote innerhalb von 0,5 Punkten auf die nächste halbe Note auf- oder abgerundet werden.
 
-<sup>2</sup> Der Aufgabenkreis des Schulleiters umfasst insbesondere: 1. er entwirft einen Lehrplan gemäss den geltenden Normallehrplänen der zuständigen Behörden und legt ihn der Aufsichtskommission vor;
+<sup>4</sup> Zeugnisnoten werden mit den Lernenden besprochen.
 
-- 2. er nimmt die Anmeldungen zum Besuch der Schule entgegen und weist die Kursteilnehmer den einzelnen Klassen zu;
-- 3. er führt ein Schüler- und Lehrerverzeichnis und prüft die Absenzenlisten und Entschuldigungen;
-- 4. er verkehrt mit Prinzipalen, Eltern, Vormündern, Behörden und Amtsstellen und erteilt Audienzen;
-- 5. er stellt Semesterzeugnisse aus und verschickt Mahnungen wegen ungenügender Leistungen;
-- 6. er verfasst den Jahresbericht und die Schulstatistik;
-- 7. er bereitet vor Beginn eines Semesters die Fächerzuteilung und den Stundenplan vor;
-- 8. er schreibt Kurse in den Tageszeitungen aus;
-- 9. er nimmt Anzeigen der Lehrkräfte entgegen, wenn Unterrichtsstunden ausfallen oder verlegt werden, wenn Schüler unentschuldigt wegbleiben oder sich ungehörig betragen, wobei er schwere Disziplinarfälle an die Aufsichtskommission überweist; 10. er überträgt Unterrichtsstunden an geeignete Stellvertreter; 11. er beruft die Lehrerkonferenz ein, begutachtet die Wünsche und Anträge der Lehrerschaft und leitet sie an die Aufsichtskommission weiter.
+### Art. 14 Exkursionen <a id="art-14"></a>
 
-## d. Lehrerkonferenz
+<sup>1</sup> Sofern sinnvoll, kann der Unterricht durch Exkursionen vertieft werden. Die Schulleitung entscheidet über Durchführung und Kostenbeteiligung.
 
-### Art. 10 <a id="art-10"></a>
+<sup>2</sup> Auf allen Exkursionen gelten sinngemäss die Bestimmungen der Haus-, Absenzen- und Disziplinarordnung.
 
-<sup>1</sup> Die Lehrerkonferenz umfasst die vollamtlichen Lehrkräfte und steht unter der Führung des Schulleiters, der sie nach Bedarf einberuft. Sie tagt auch auf Verlangen der Aufsichtskommission oder der vollamtlichen Lehrkräfte. Hilfslehrer können beigezogen werden.
+<sup>3</sup> Exkursionen können auch ausserhalb der regulären Schultage stattfinden, die Lehrgeschäfte sind in diesem Falle rechtzeitig zu informieren.
 
-<sup>2</sup> Die Lehrerkonferenz befasst sich vor allem mit folgenden Geschäften:
+### Art. 15 Anschaffungen <a id="art-15"></a>
 
-<sup>1.</sup> sie bespricht Probleme der Schulorganisation und des Schulbetriebes;
+<sup>1</sup> Für fachspezifische Anschaffungen steht den Fachschaften ein Budget zur Verfügung.
 
-<sup>2.</sup> sie beschliesst über Anträge der Lehrerschaft an die Aufsichtskommission;
+### Art. 16 Konferenz der Lehrkräfte <a id="art-16"></a>
 
-<sup>3.</sup> sie behandelt Geschäfte, die ihr die Aufsichtskommission zur Begutachtung und Antragstellung überwiesen hat.
+<sup>1</sup> Die Konferenz der Lehrkräfte wird von der Schulleitung einberufen und geleitet.
 
-## e. Revisoren
+<sup>2</sup> Sie findet mindestens zweimal jährlich statt.
 
-### Art. 11 <a id="art-11"></a>
+<sup>3</sup> Sie kann Anträge zuhanden von Schulleitung und Aufsichtskommission stellen.
 
-Die vom Kaufmännischen Verein Glarus gewählten Rechnungsrevisoren prüfen auch die Schulrechnung. Sie unterbreiten der Aufsichtskommission einen schriftlichen Bericht.
+<sup>4</sup> Die Teilnahme ist für alle Lehrpersonen obligatorisch.
 
-## IV B/51/5
+## 3. Schulleitung
 
-## III. Lehrerschaft
+### Art. 17 Zusammensetzung <a id="art-17"></a>
 
-### Art. 12* <a id="art-12"></a>
+<sup>1</sup> Die Schulleitung besteht aus Rektorat und Prorektorat und kann bei Bedarf erweitert werden.
 
-<sup>1</sup> Den Unterricht erteilen ausgebildete Handels-, Sprach- und Bürotechniklehrer sowie geeignete Fachleute.
+### Art. 18 Aufgaben <a id="art-18"></a>
 
-<sup>2</sup> Zu den Aufgaben der Lehrkräfte gehören:
+<sup>1</sup> Die Schulleitung ist verantwortlich für die operative Leitung der Schule. Es bestehen Pflichtenhefte.
 
-<sup>1.</sup> die Lehrer unterrichten gemäss Lehrplan, Stoffprogramm und Stundenplan;
+<sup>2</sup> Die Schulleitung kann Aufgaben delegieren.
 
-<sup>2.</sup> sie führen Klassenlisten und Absenzenkontrollen;
+### Art. 19 Qualitätsmanagement <a id="art-19"></a>
 
-<sup>3.</sup> sie schreiben am Semesterende Klassenberichte;
+<sup>1</sup> Die Schulleitung ist verantwortlich für die Schulentwicklung und Qualitätssicherung.
 
-<sup>4.</sup> sie melden dem Schulleiter wiederholte unentschuldigte Absenzen;
+<sup>2</sup> Im Rahmen des Qualitätssystems werden die Lehrpersonen jährlich beurteilt. Die Beurteilung basiert auf Schulbesuchen, Schülerbefragungen, Selbstbeurteilungen und Personalgespräch. Die Schulleitung befindet über geeignete Massnahmen.
 
-<sup>5.</sup> sie berichten dem Schulleiter rechtzeitig, wenn sie eine Stunde nicht erteilen können, und holen ausgefallene Stunden nach Möglichkeit nach;
+### Art. 20 Information <a id="art-20"></a>
 
-<sup>6.</sup> sie nehmen an der Lehrerkonferenz teil;
+<sup>1</sup> Die Schulleitung stellt mit geeigneten Mitteln eine regelmässige und zielorientierte Information aller Anspruchsgruppen sicher.
 
-<sup>7.</sup> sie besuchen Weiterbildungskurse.
+## 4. Allgemeiner Schulbetrieb
 
-<sup>3</sup> Die Anstellungsbedingungen der Hauptlehrer werden in einem persönlichen Arbeitsvertrag geregelt.
+### Art. 21 Stundenplan <a id="art-21"></a>
 
-<sup>4</sup> Das Pflichtpensum beträgt 26 Lektionen in der Woche.
+<sup>1</sup> Die Schulleitung erlässt den Stundenplan.
 
-<sup>5</sup> Die Aufsichtskommission legt das Pflichtpensum des Schulleiters fest.
+<sup>2</sup> Der Stundenplan ist vollumfänglich und pünktlich einzuhalten.
 
-## IV. Schüler
+### Art. 22 Mitarbeitendenanlässe <a id="art-22"></a>
 
-### Art. 13 <a id="art-13"></a>
+<sup>1</sup> Es werden Anlässe organisiert, die der Weiterbildung oder der Teamentwicklung dienen.
 
-In die Schule sind aufzunehmen:
+### Art. 23 Schulanlässe <a id="art-23"></a>
 
-<sup>1.</sup> als Pflichtschüler: Lehrlinge und Lehrtöchter aus Handels-, Verwaltungs- und Verkaufsberufen, welche in einem vom kantonalen Amt für Berufsbildung anerkannten Lehrverhältnis stehen;
+<sup>1</sup> Es können gesamtschulische Anlässe organisiert werden.
 
-<sup>2.</sup> als freiwillige Kursteilnehmer: Lehrlinge und Lehrtöchter der Schule aller Klassen sowie weitere Interessenten für die öffentlich angebotenen Kurse.
+### Art. 24 Ferien- und Brückentage <a id="art-24"></a>
 
-### Art. 13 <sup>a</sup> <a id="art-13"></a>
+<sup>1</sup> Die Schulzeiten richten sich nach dem Ferienplan der Volksschule des Kantons Glarus.
 
-<sup>1</sup> Die Aufnahme in die Berufsmittelschule setzt grundsätzlich das Bestehen einer nach Massgabe der eidgenössischen Vorschriften durchzuführenden Aufnahmeprüfung voraus. Der Aufnahmeentscheid obliegt der Konferenz der prüfenden Lehrkräfte. Sie kann prüfungsfrei in die Berufsmittelschule zulassen, wer die Bedingungen für die Aufnahme in eine höhere Mittelschule erfüllt.
+### Art. 25 Schulschluss vor Feiertagen <a id="art-25"></a>
 
-<sup>2</sup> Promotion und Ausschluss in der Berufsmittelschule richten sich nach den eidgenössischen Vorschriften. Entscheidungsbehörde ist die Konferenz der die Berufsmittelschulklasse unterrichtenden Lehrkräfte.
+<sup>1</sup> Der Schulschluss vor Feiertagen ist generell um 16.10 Uhr.
 
-## IV B/51/5
+## 5. Schlussbestimmungen
 
-## V. Schulbetrieb
+### Art. 26 Aufhebung bisherigen Rechts <a id="art-26"></a>
 
-### Art. 14* <a id="art-14"></a>
+<sup>1</sup> Diese Schulordnung ersetzt die Schulordnung vom 29. November 1984 der Berufsschule des Kaufmännischen Vereins Glarus.
 
-<sup>1</sup> Schüler und Besucher von Weiterbildungskursen müssen sich der von der Aufsichtskommission erlassenen Haus- und Disziplinarordnung unterziehen.
+<sup>2</sup> Sie ersetzt sämtliche bestehenden Bestimmungen in den Bereichen der Organisation (sofern nicht in übergeordneten Erlassen geregelt) sowie der Absenzen- und Disziplinarordnung.
 
-<sup>2</sup> Ein besonderes, von der Aufsichtskommission erlassenes Reglement ordnet das Absenzenwesen.
+### Art. 27 Inkrafttreten <a id="art-27"></a>
 
-<sup>3</sup> Verstösse gegen Vorschriften der Haus- und Disziplinarordnung und des Absenzenreglementes kann die Schulleitung mit Geldbussen bestrafen. Ueber das Bussengeld ist eine gesonderte Rechnung zu führen.
+<sup>1</sup> Diese Schulordnung tritt am 1. November 2008 in Kraft.
 
-## VI. Finanzielles
-
-### Art. 15* <a id="art-15"></a>
-
-<sup>1</sup> Die Schule erhält Beiträge des Bundes, des Kantons, der Lehrortsgemeinden, der Lehrfirmen, des Kaufmännischen Vereins und weiterer Organisationen. Dazu kommen Kursgelder, Einschreibegebühren sowie weitere Einnahmen.
-
-<sup>2</sup> Das Rechnungsjahr entspricht dem Kalenderjahr. Die Schulrechnung unterliegt der Genehmigung durch die Hauptversammlung des Kaufmännischen Vereins.
-
-<sup>3</sup> Die Aufsichtskommission legt neben den Kursgeldern auch die Kursgeldermässigung fest, welche Mitglieder des Kaufmännischen Vereins Glarus und seiner Jugendabteilung (Juga) geniessen.
-
-<sup>4</sup> Von den Pflichtschülern, den Schülern der Berufsmittelschule und von den freiwilligen Kursteilnehmern kann semesterweise eine Einschreibegebühr erhoben werden, deren Höhe die Aufsichtskommission bestimmt.
-
-## VII. Rechtsschutz
-
-### Art. 15 <sup>a</sup> <a id="art-15"></a>
-
-<sup>1</sup> Gegen Verfügungen der Konferenzen oder der Schulleitung kann binnen 30 Tagen, in Prüfungs- und Promotionsangelegenheiten binnen zehn Tagen, bei der Aufsichtskommission Beschwerde geführt werden.
-
-<sup>2</sup> Im übrigen richtet sich der Rechtsschutz nach Artikel 8<sup>b</sup> des Einführungsgesetzes.
-
-## VIII. Schlussbestimmungen
-
-### Art. 16 <a id="art-16"></a>
-
-<sup>1</sup> Diese Schulordnung ersetzt das Reglement vom 17. Oktober 1971 der Berufsschule des Kaufmännischen Vereins Glarus.
-
-<sup>2</sup> Sie tritt mit der Genehmigung durch den Landrat des Kantons Glarus in Kraft.
-
-## IV B/51/5
-
-Aenderungen der Schulordnung:
-
-Aufsichtskom- (SBE 6. Bd. Heft 2 S. 126) mission Art. 3 Text bisher zu Abs. 1, Abs. 2 (n), 4 Ziff. 4 (n), Ziff. 4 bisher zu 24. Nov. 1994 Ziff. 5, 7 Ziff. 3, Ziff. 7 (n), Ziff. 7–15 bisher zu Ziff. 8–16, 12 Abs. 3, 13<sup>a</sup>(n), 14, 15 Abs. 2 und Abs. 4, Titel VII. (n), 15<sup>a</sup> (n), bisheriger Titel VII. zu VIII. in Kraft mit der Genehmigung durch den Landrat (genehm. LR 25. Oktober 1995)
-
-Aufsichtskom- (SBE 8. Bd. Heft 4 S. 187) mission Art. 12 Abs. 4 in Kraft ab 1. August 2002 (genehm. LR 6. März 2002) 18. Febr. 2002
-
-1.7.2002–27
+SBE XI/1 34
