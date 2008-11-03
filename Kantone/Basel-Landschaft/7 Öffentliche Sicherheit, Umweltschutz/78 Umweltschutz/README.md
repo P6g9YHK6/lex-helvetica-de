@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -29,7 +29,6 @@
 | [784.11](784.11%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20K%C3%BChlger%C3%A4ten.md) | Verordnung über die Entsorgung von Kühlgeräten |  | 1990-06-01 | 1990-06-01 |
 | [784.22](784.22%20Verordnung%20%C3%BCber%20Preise%20f%C3%BCr%20die%20Entsorgung%20von%20Abf%C3%A4llen%20und%20speziellen%20Abw%C3%A4ssern.md) | Verordnung über Preise für die Entsorgung von Abfällen und speziellen Abwässern |  | 2005-01-01 | 2007-01-01 |
 | [784.9](784.9%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Annahme%20von%20Abf%C3%A4llen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Annahme von Abfällen in der Kehrichtverwertungsanlage Basel und der Deponie Elbisgraben |  | 1998-05-19 | 1998-05-19 |
-| [786.13](786.13%20Verordnung%20%C3%BCber%20die%20obligatorische%20Rauchgaskontrolle%20bei%20Industriefeuerungen.md) | Verordnung über die obligatorische Rauchgaskontrolle bei Industriefeuerungen |  | 1992-01-01 | 1992-01-01 |
 | [786.131](786.131%20Vereinbarung%20%C3%BCber%20die%20Kontrolle%20der%20Industriefeuerungen.md) | Vereinbarung über die Kontrolle der Industriefeuerungen |  | 1988-02-24 | 1988-02-24 |
 | [786.14](786.14%20Verordnung%20%C3%BCber%20die%20Versch%C3%A4rfung%20von%20Emissionsbegrenzungen%20f%C3%BCr%20station%C3%A4re%20Anlagen%20%28VVESA%29.md) | Verordnung über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen | VVESA | 1997-01-01 | 2008-07-01 |
 | [786.2](786.2%20Verordnung%20%C3%BCber%20die%20obligatorische%20Abgasverlustkontrolle%20von%20Feuerungsanlagen.md) | Verordnung über die obligatorische Abgasverlustkontrolle von Feuerungsanlagen |  | 1986-01-01 | 1986-01-01 |
