@@ -12,7 +12,7 @@
 | [930.1](930.1%20Spitaldekret%20%282002%29.md) | Spitaldekret |  | 2002-04-01 | 2002-04-01 |
 | [930.11](930.11%20Verordnung%20%C3%BCber%20die%20Taxen%20und%20Tarife%20der%20kantonalen%20Krankenh%C3%A4user%20%28Spitaltax-%20und%20Tarifverordnung%29.md) | Verordnung über die Taxen und Tarife der kantonalen Krankenhäuser | Spitaltax- und Tarifverordnung | 2006-01-01 | 2008-01-01 |
 | [930.121](930.121%20Gemeinsame%20Spitalliste%20f%C3%BCr%20die%20Kantone%20Basel-Stadt%20und%20Basel-Landschaft.md) | Gemeinsame Spitalliste für die Kantone Basel-Stadt und Basel-Landschaft |  | 2006-01-01 | 2006-01-01 |
-| [930.122](930.122%20Spitalliste%20f%C3%BCr%20den%20Kanton%20Basel-Landschaft.md) | Spitalliste für den Kanton Basel-Landschaft |  | 2004-01-01 | 2008-05-01 |
+| [930.122](930.122%20Spitalliste%20f%C3%BCr%20den%20Kanton%20Basel-Landschaft.md) | Spitalliste für den Kanton Basel-Landschaft |  | 2004-01-01 | 2008-11-19 |
 | [930.131](930.131%20Vertrag%20f%C3%BCr%20halbprivatversicherte%20Patientinnen%20und%20Patienten.md) | Vertrag für halbprivatversicherte Patientinnen und Patienten |  | 1998-01-01 | 1998-01-01 |
 | [930.132](930.132%20Vertrag%20f%C3%BCr%20die%20ambulante%20Behandlung%20%28Spitaltaxvertrag%20ambulant%29.md) | Vertrag für die ambulante Behandlung | Spitaltaxvertrag ambulant | 2006-01-01 | 2006-01-01 |
 | [930.133](930.133%20Vertrag%20f%C3%BCr%20die%20station%C3%A4re%20Behandlung%20von%20grundversicherten%20Patienten%20%28Spitaltaxvertrag%20station%C3%A4r%29.md) | Vertrag für die stationäre Behandlung von grundversicherten Patienten | Spitaltaxvertrag stationär | 2006-01-01 | 2008-01-01 |
