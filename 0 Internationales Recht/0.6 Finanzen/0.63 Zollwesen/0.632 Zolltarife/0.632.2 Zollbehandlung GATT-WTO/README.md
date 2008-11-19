@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.632.20](0.632.20%20Abkommen%20zur%20Errichtung%20der%20Welthandelsorganisation%20%281994%29.md) | Abkommen vom 15. April 1994 zur Errichtung der Welthandelsorganisation (mit Anhängen) |  | 1995-07-01 | 2004-11-11 ([AS 2005 1223](https://fedlex.data.admin.ch/eli/oc/2005/175)) |
+| [0.632.20](0.632.20%20Abkommen%20zur%20Errichtung%20der%20Welthandelsorganisation%20%281994%29.md) | Abkommen vom 15. April 1994 zur Errichtung der Welthandelsorganisation (mit Anhängen) |  | 1995-07-01 | 2008-11-20 ([AS 2009 513](https://fedlex.data.admin.ch/eli/oc/2009/92)) |
 | [0.632.205](0.632.205%20F%C3%BCnftes%20Protokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20den%20Handel%20mit%20Dienstleistungen%20%281998%29.md) | Fünftes Protokoll vom 27. Februar 1998 zum Allgemeinen Abkommen über den Handel mit Dienstleistungen |  | 1999-03-01 | 1999-03-01 ([AS 1999 3457](https://fedlex.data.admin.ch/eli/oc/1999/484)) |
 | [0.632.208](0.632.208%20%C3%9Cbereinkommen%20zur%20Gr%C3%BCndung%20der%20Agentur%20f%C3%BCr%20Internationale%20Handelsinformation%20und%20-kooperation%E2%80%A6%20%282002%29.md) | Übereinkommen vom 9. Dezember 2002 zur Gründung der Agentur für Internationale Handelsinformation und -kooperation (AITIC) als zwischenstaatliche Organisation (mit Anhang) |  | 2004-04-30 | 2008-10-17 ([AS 2009 69](https://fedlex.data.admin.ch/eli/oc/2009/13)) |
 | [0.632.209](0.632.209%20%C3%9Cbereinkommen%20zur%20Errichtung%20des%20Beratungszentrums%20f%C3%BCr%20WTO-Recht%20%281999%29.md) | Übereinkommen vom 30. November 1999 zur Errichtung des Beratungszentrums für WTO-Recht (mit Anhängen) |  | 2004-12-05 | 2004-12-05 ([AS 2005 771](https://fedlex.data.admin.ch/eli/oc/2005/97)) |
