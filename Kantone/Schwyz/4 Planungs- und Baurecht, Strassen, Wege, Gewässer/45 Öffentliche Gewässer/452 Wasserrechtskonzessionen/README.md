@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -33,6 +33,8 @@
 | [452.610.1](452.610.1%20Ab%C3%A4nderung%20der%20Wasserrechtskonzession%20des%20Bezirkes%20Schwyz%20an%20die%20Firma%20K.%20H%C3%BCrlimann%20S%C3%B6hne%20AG%E2%80%A6.md) | Abänderung der Wasserrechtskonzession des Bezirkes Schwyz an die Firma K. Hürlimann Söhne AG, Brunnen, zur Ausnützung der Wasserkräfte der Muota |  | 1959-07-27 | 1959-07-27 |
 | [452.650](452.650%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirks%20Gersau%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirks Gersau an die Camenzind + Co. AG, Spinnerei, Gersau, zur Nutzung der Wasserkraft des Teuffibaches in Gersau |  | 2007-06-27 | 2007-06-27 |
 | [452.650.1](452.650.1%20Konzession%20zur%20Nutzung%20der%20Wasserkraft%20des%20Teuffibaches%20in%20Gersau.md) | Konzession zur Nutzung der Wasserkraft des Teuffibaches in Gersau |  | 2007-06-27 | 2007-06-27 |
+| [452.660](452.660%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirks%20Einsiedeln%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirks Einsiedeln an die Kleinwasserkraftwerk Schöngarn GmbH, Cham, und Kollektivgesellschaft Grotzenmühle, Einsiedeln, zur Nutzung der Wasserkraft der Alp in Einsiedeln |  | 2008-11-20 | 2008-11-20 |
+| [452.660.1](452.660.1%20Konzession%20zur%20Nutzung%20der%20Wasserkraft%20der%20Alp%20in%20Einsiedeln.md) | Konzession zur Nutzung der Wasserkraft der Alp in Einsiedeln |  | 2008-11-20 | 2008-11-20 |
 | [452.710](452.710%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%20H%C3%B6fe%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirkes Höfe zur Ausnützung der Wasserkräfte der Sihl bei Schindellegi |  | 1958-12-19 | 1958-12-19 |
 | [452.710.1](452.710.1%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20an%20der%20Sihl%20bei%20Schindellegi.md) | Konzession zur Ausnützung der Wasserkräfte an der Sihl bei Schindellegi |  | 1958-11-30 | 1958-11-30 |
 | [452.810](452.810%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%20March%20an%20die%20AG%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirkes March an die AG Kraftwerk Wäggital zur Ausnützung der Wasserkräfte der Wägitaleraa und des Trebsenbaches |  | 1961-07-18 | 1961-07-18 |
