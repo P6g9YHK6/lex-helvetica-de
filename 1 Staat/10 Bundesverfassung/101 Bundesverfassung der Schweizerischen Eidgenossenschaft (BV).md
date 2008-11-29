@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20080101/de"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20081130/de"
+version_date: "2008-11-30"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 1. Januar 2008)
+vom 18. April 1999 (Stand am 30. November 2008)
 
 ## Präambel
 
@@ -1292,6 +1292,12 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 [^art_123a-1]: Angenommen in der Volksabstimmung vom 8. Febr. 2004 (BB vom 20. Juni 2003, BRB vom 21. April 2004 – AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
 
+##### Art. 123*b*[^art_12-1] Unverjährbarkeit der Strafverfolgung und der Strafe bei sexuellen und bei pornografischen Straftaten an Kindern vor der Pubertät <a id="art-123b"></a>
+
+Die Verfolgung sexueller oder pornografischer Straftaten an Kindern vor der Pubertät und die Strafe für solche Taten sind unverjährbar.
+
+[^art_12-1]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008 (BB vom 13. Juni 2008, BRB vom 23. Jan. 2009 – AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605).
+
 ##### Art. 124 Opferhilfe <a id="art-124"></a>
 
 Bund und Kantone sorgen dafür, dass Personen, die durch eine Straftat in ihrer körperlichen, psychischen oder sexuellen Unversehrtheit beeinträchtigt worden sind, Hilfe erhalten und angemessen entschädigt werden, wenn sie durch die Straftat in wirtschaftliche Schwierigkeiten geraten.
@@ -1302,7 +1308,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 ### 3. Kapitel: Finanzordnung
 
-#### Art. 126[^art_12-1] Haushaltführung[^art_12-2]* <a id="art-126"></a>
+#### Art. 126[^art_12-2] Haushaltführung[^art_12-3]* <a id="art-126"></a>
 
 <sup>1</sup> Der Bund hält seine Ausgaben und Einnahmen auf Dauer im Gleichgewicht.
 
@@ -1314,8 +1320,8 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>5</sup> Das Gesetz regelt die Einzelheiten.
 
-[^art_12-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^art_12-2]: * Mit Übergangsbestimmung.
+[^art_12-2]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^art_12-3]: * Mit Übergangsbestimmung.
 
 #### Art. 127 Grundsätze der Besteuerung <a id="art-127"></a>
 
@@ -1993,13 +1999,12 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 |  |  |  |  | Fr. |
 |  |  | – | über 3,5 bis 12 t | 650 |
 |  |  | – | über 12 bis 18 t | 2000 |
-|  |  |  |  | Fr. |
 |  |  | – | über 18 bis 26 t | 3000 |
 |  |  | – | über 26 t | 4000 |
 |  | b. | für Anhänger von |  |  |
 |  |  | – | über 3,5 bis 8 t | 650 |
 |  |  | – | über 8 bis 10 t | 1500 |
-|  |  | – | von über 10 t | 2000 |
+|  |  | – | über 10 t | 2000 |
 |  | c. | für Gesellschaftswagen | 650 |  |
 
 <sup>3</sup> Die Abgabesätze können in der Form eines Bundesgesetzes angepasst werden, sofern die Strassenverkehrskosten dies rechtfertigen.
@@ -3382,6 +3387,7 @@ Kinder
 - – behinderte 62
 - – Einbürgerung staatenloser 38
 - – erzieherische Massnahmen 123
+- – Unverjährbarkeit pornografischer Straftaten an Kindern 123*b*
 - – genetische Eigenschaften 119
 - – Grundschulunterricht 62
 - – Schutz 11
@@ -3795,6 +3801,8 @@ Pflichten, politische 136
 
 Planungen der Staatstätigkeit 173
 
+Pornografische Straftaten an Kindern 123*b*
+
 Postwesen 92
 
 Postverkehr 13
@@ -4176,17 +4184,19 @@ Stimmrecht
 
 Störung der Ordnung in einem Kanton 52
 
-Strafgericht des Bundes 191a
+Strafanstalten 123
 
-Straf- und Massnahmenvollzug 123, 123a
+Straffälle. Gerichtsbarkeit des Bundes 191a
+
+Strafgericht des Bundes 191a
 
 Strafprozessrecht 123
 
 Strafrecht 123
 
-Strafanstalten 123
+Straftaten an Kindern 123*b*
 
-Straffälle. Gerichtsbarkeit des Bundes 191a
+Straf- und Massnahmenvollzug 123, 123a
 
 Strafverfahren 32
 
