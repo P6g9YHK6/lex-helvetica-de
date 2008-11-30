@@ -3,8 +3,8 @@ sr: "453"
 title: "Artenschutzverordnung vom 18. April 2007 (ASchV)"
 short: "ASchV"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20070701/de"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20081201/de"
+version_date: "2008-12-01"
 type: "Verordnung des Bundesrates"
 adopted: "2007-04-18"
 in_force_since: "2007-07-01"
@@ -15,19 +15,20 @@ source_format: "pdf-a"
 
 ## (ASchV)
 
-vom 18. April 2007 (Stand am 1. Juli 2007)
+vom 18. April 2007 (Stand am 1. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 9 Absatz 2 des Tierschutzgesetzes vom 9. März 1978[^aschv-1], auf Artikel 9 Absatz 2 des Jagdgesetzes vom 20. Juni 1986[^aschv-2], auf Artikel 6 Absatz 3 des Bundesgesetzes vom 21. Juni 1991[^aschv-3] über die Fischerei, auf Artikel 20 Absatz 3 des Bundesgesetzes vom 1. Juli 1966[^aschv-4] über den Natur- und Heimatschutz sowie in Ausführung des Übereinkommens vom 3. März 1973[^aschv-5] über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen (Übereinkommen),
+gestützt auf Artikel 14 Absatz 1 des Tierschutzgesetzes vom 16. Dezember 2005[^aschv-1],[^aschv-2] auf Artikel 9 Absatz 2 des Jagdgesetzes vom 20. Juni 1986[^aschv-3], auf Artikel 6 Absatz 3 des Bundesgesetzes vom 21. Juni 1991[^aschv-4] über die Fischerei, auf Artikel 20 Absatz 3 des Bundesgesetzes vom 1. Juli 1966[^aschv-5] über den Natur- und Heimatschutz sowie in Ausführung des Übereinkommens vom 3. März 1973[^aschv-6] über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen (Übereinkommen),
 
 verordnet:
 
 [^aschv-1]: SR 455 
-[^aschv-2]: SR 922.0 
-[^aschv-3]: SR 923.0 
-[^aschv-4]: SR 451 
-[^aschv-5]: SR 0.453 
+[^aschv-2]: Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008 (AS 2008 4619). 
+[^aschv-3]: SR 922.0 
+[^aschv-4]: SR 923.0 
+[^aschv-5]: SR 451 
+[^aschv-6]: SR 0.453 
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -68,8 +69,8 @@ Begriffe
 - b. CITES-Kontrolldienst: für die Kontrollen nach dem Übereinkommen zuständiges Kontrollorgan des BVET;
 - c. Fachkommission: die wissenschaftliche Behörde nach Artikel IX Absatz 1 Buchstabe b des Übereinkommens;
 - d. Schutzzentrum: vom BVET bestimmte Einrichtung, in der beschlagnahmte oder eingezogene lebende Tiere oder Pflanzen vorübergehend oder unbefristet untergebracht sind;
-- e. anmeldepflichtige Person: Person nach Artikel 26 des Zollgesetzes vom 18. März 2005[^art_3-2];
-- f. Einfuhr: das Verbringen von Exemplaren in das schweizerische Staatsgebiet, einschliesslich der Zollausschlussgebiete (Samnaun und Sampuoir) und der Zollanschlussgebiete (Fürstentum Liechtenstein, Büsingen und Campione); g. Durchfuhr: das Befördern von Exemplaren durch das Zollgebiet der Schweiz;
+- e. anmeldepflichtige Person: Person nach Artikel 26 des Zollgesetzes vom 18. März 2005[^art_3-2]; f. Einfuhr: das Verbringen von Exemplaren in das schweizerische Staatsgebiet, einschliesslich der Zollausschlussgebiete (Samnaun und Sampuoir) und der Zollanschlussgebiete (Fürstentum Liechtenstein, Büsingen und Campione);
+- g. Durchfuhr: das Befördern von Exemplaren durch das Zollgebiet der Schweiz;
 - h. Ausfuhr: das Überführen von Exemplaren ins Zollausland;
 - i. Zollstelle: vom BVET im Einvernehmen mit der Eidgenössischen Zollverwaltung festgelegte Zollstelle.
 
@@ -137,8 +138,8 @@ Bewilligungspflicht
 - a. die Ein-, Durch- und Ausfuhr von Exemplaren der in den Anhängen I–III des Übereinkommens genannten Tierarten;
 - b. die Ein-, Durch- und Ausfuhr von Exemplaren der in Anhang I des Übereinkommens genannten Pflanzenarten;
 - c. die Ausfuhr von Exemplaren der in den Anhängen II und III des Übereinkommens genannten Pflanzenarten;
-- d. die Ein-, Durch- und Ausfuhr von Exemplaren der Vogel- und Säugetierarten, die nach dem Jagdgesetz vom 20. Juni 1986 geschützt sind;
-- e. die Einfuhr von lebenden Tieren der nicht domestizierten Arten von Säugetieren, Vögeln, Reptilien und Amphibien nach Artikel 1 Absatz 1 Buchstabe f; und f. die Einfuhr von Fischen und Krebsen einschliesslich ihrer Eier, die nach Artikel 6 der Verordnung vom 24. November 1993[^art_8-1] zum Bundesgesetz über die Fischerei (VBGF) als landes- oder standortfremd gelten, soweit Artikel 8 VBGF keine Befreiung von der Bewilligungspflicht vorsieht.
+- d. die Ein-, Durch- und Ausfuhr von Exemplaren der Vogel- und Säugetierarten, die nach dem Jagdgesetz vom 20. Juni 1986 geschützt sind; e. die Einfuhr von lebenden Tieren der nicht domestizierten Arten von Säugetieren, Vögeln, Reptilien und Amphibien nach Artikel 1 Absatz 1 Buchstabe f; und
+- f. die Einfuhr von Fischen und Krebsen einschliesslich ihrer Eier, die nach Artikel 6 der Verordnung vom 24. November 1993[^art_8-1] zum Bundesgesetz über die Fischerei (VBGF) als landes- oder standortfremd gelten, soweit Artikel 8 VBGF keine Befreiung von der Bewilligungspflicht vorsieht.
 
 <sup>2</sup> Das EVD kann:
 
@@ -242,7 +243,9 @@ Besondere Voraussetzungen
 
 <sup>2</sup> Für die Ein-, Durch- und Ausfuhr von Exemplaren nach Artikel 8 Absatz 1 Buchstabe d ist eine Bescheinigung der zuständigen Jagd- und Naturschutzbehörde des Ursprungslandes erforderlich, die den legalen Erwerb nachweist.
 
-<sup>3</sup> Die Einfuhr lebender Tiere, deren Haltung nur mit einer Bewilligung nach Artikel 6 des Tierschutzgesetzes vom 9. März 1978 oder nach Artikel 10 des Jagdgesetzes vom 20. Juni 1986 zulässig ist, wird nur bewilligt, wenn eine solche Haltebewilligung vorliegt.
+<sup>3</sup> Die Einfuhr lebender Tiere, deren Haltung nur mit einer Bewilligung nach Artikel 7 Absatz 3 des Tierschutzgesetzes vom 16. Dezember 2005 oder nach Artikel 10 des Jagdgesetzes vom 20. Juni 1986 zulässig ist, wird nur bewilligt, wenn eine solche Haltebewilligung vorliegt.[^art_18-1]
+
+[^art_18-1]: Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008 (AS 2008 4619). 
 
 ### Art. 19 <a id="art-19"></a>
 
@@ -296,6 +299,14 @@ Anmeldung bei der Zollstelle
 
 ## 3. Abschnitt: Vollzugsorganisation
 
+### Art. 22a[^art_22a-1] <a id="art-22a"></a>
+
+EVD
+
+Das EVD entscheidet über Änderungen der Anhänge I und II des Übereinkommens sowie über die Einreichung, den Rückzug und die Änderung von Vorbehalten zu den Anhängen I und II des Übereinkommens.
+
+[^art_22a-1]: Eingefügt durch Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008 (AS 2008 4619). 
+
 ### Art. 23 <a id="art-23"></a>
 
 BVET
@@ -322,13 +333,16 @@ Kontrollorgane
 
 <sup>1</sup> Kontrollorgane sind:
 
-- a. der grenztierärztliche Dienst;
-- b. der CITES-Kontrolldienst;
+- a.[^art_24-1] das BVET;
+- b.[^art_24-2] …
 - c. der Pflanzenschutzdienst;
 - d. die Zollverwaltung;
 - e. die kantonalen Vollzugsorgane der Jagd-, Natur- und Heimatschutz-, Fischerei-, Tierschutz-, Tierseuchen- und Lebensmittelgesetzgebung, soweit sie vom BVET im Einzelfall mit Vollzugsaufgaben betraut sind.
 
 <sup>2</sup> Die Zollverwaltung kann für den Vollzug die anderen Kontrollorgane nach Absatz 1 beiziehen.
+
+[^art_24-1]: Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008 (AS 2008 4619). 
+[^art_24-2]: Aufgehoben durch Ziff. I der V vom 26. Sept. 2008, mit Wirkung seit 1. Dez. 2008 (AS 2008 4619). 
 
 ### Art. 25 <a id="art-25"></a>
 
@@ -369,7 +383,8 @@ Aufgaben der Zollstellen
 
 <sup>2</sup> Die Zollstelle sorgt dafür, dass die angemeldeten Sendungen:
 
-- a. den vom BVET bezeichneten Kontrollorganen zugeführt werden, soweit dies nach Artikel 29 Absatz 1 vorgeschrieben ist; und b. den Amtsplatz erst verlassen, wenn: 1. die Gebühren nach Artikel 40 bezahlt sind oder ihre Bezahlung sichergestellt ist, und
+- a. den vom BVET bezeichneten Kontrollorganen zugeführt werden, soweit dies nach Artikel 29 Absatz 1 vorgeschrieben ist; und
+- b. den Amtsplatz erst verlassen, wenn: 1. die Gebühren nach Artikel 40 bezahlt sind oder ihre Bezahlung sichergestellt ist, und
 - 2. eine bei der Zollstelle angeordnete Kontrolle erfolgt ist und die Sendungen freigegeben worden sind.
 
 ### Art. 29 <a id="art-29"></a>
@@ -448,7 +463,8 @@ Beschlagnahme
 <sup>1</sup> Die Kontrollorgane beschlagnahmen Sendungen, wenn:
 
 - a. eine Rücksendung an die Absenderin oder den Absender nicht möglich ist;
-- b. eine Rücksendung aus Gründen des Tierschutzes nicht vertretbar ist; c. ein begründeter Verdacht besteht, dass Exemplare illegal im Handel sind; oder
+- b. eine Rücksendung aus Gründen des Tierschutzes nicht vertretbar ist;
+- c. ein begründeter Verdacht besteht, dass Exemplare illegal im Handel sind; oder
 - d. bei der Durchfuhr oder Ausfuhr die durch das Übereinkommen vorgeschriebenen Bewilligungen oder Bescheinigungen fehlen.
 
 <sup>2</sup> Bei der Durchfuhr auf Landesflughäfen beschlagnahmen sie Sendungen, wenn Exemplare nach Anhang I des Übereinkommens oder lebende Tiere beanstandet werden.
@@ -470,13 +486,15 @@ Einziehung
 <sup>1</sup> Das BVET zieht Sendungen ein, wenn:
 
 - a. nach den Bestimmungen des Übereinkommens dafür keine Bewilligungen und Bescheinigungen ausgestellt werden dürfen; oder
-- b. fehlende Dokumente nicht innerhalb der von den Kontrollorganen gesetzten Frist vorgelegt werden.
+- b. fehlende Dokumente nicht innerhalb der von den Kontrollorganen gesetzten Frist vorgelegt werden;
+- c.[^art_36-1] es sich um herrenloses Gut handelt.
 
 <sup>2</sup> Eingezogene Exemplare werden nach Anhören des Ausfuhrstaates auf dessen Kosten an ihn zurückgesandt oder in ein Schutzzentrum oder an einen anderen Ort verbracht, der vom BVET als geeignet und mit den Zwecken des Übereinkommens vereinbar beurteilt wird.
 
-<sup>3</sup> Soweit eingezogene Exemplare entsorgt werden müssen, sind die Bestimmungen der Verordnung vom 23. Juni 2004[^art_36-1] über die Entsorgung von tierischen Nebenprodukten zu berücksichtigen.
+<sup>3</sup> Soweit eingezogene Exemplare entsorgt werden müssen, sind die Bestimmungen der Verordnung vom 23. Juni 2004[^art_36-2] über die Entsorgung von tierischen Nebenprodukten zu berücksichtigen.
 
-[^art_36-1]: SR 916.441.22  
+[^art_36-1]: Eingefügt durch Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008 (AS 2008 4619). 
+[^art_36-2]: SR 916.441.22  
 
 ### Art. 37 <a id="art-37"></a>
 
