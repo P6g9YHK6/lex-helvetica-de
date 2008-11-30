@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [510.101](510.101%20Kantonale%20Milit%C3%A4rverordnung.md) | Kantonale Militärverordnung |  | 2005-01-01 | 2005-01-01 |
 | [514.520](514.520%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schaffhausen%20zum%20Konkordat%20%C3%BCber%20den%20Handel%20mit%20Waffen%E2%80%A6.md) | Beschluss über den Beitritt des Kantons Schaffhausen zum Konkordat vom 13. Januar 1970 über den Handel mit Waffen und Munition |  | 1973-03-12 | 1973-03-12 |
-| [514.521](514.521%20Kantonale%20Waffenverordnung%20%28WafV%29.md) | Kantonale Waffenverordnung | WafV | 2001-01-01 | 2001-01-01 |
+| [514.521](514.521%20Kantonale%20Waffenverordnung%20%28WafV%29.md) | Kantonale Waffenverordnung | WafV | 2001-01-01 | 2008-12-01 |
