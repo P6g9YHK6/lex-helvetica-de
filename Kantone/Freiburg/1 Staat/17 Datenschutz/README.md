@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [17.1](17.1%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28DSchG%29.md) | Gesetz über den Datenschutz | DSchG | 1995-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [17.1](17.1%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28DSchG%29.md) | Gesetz über den Datenschutz | DSchG | 1995-07-01 | 2008-12-01 ([FR 2008_053](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/861/pdf_file)) |
 | [17.15](17.15%20Reglement%20%C3%BCber%20die%20Sicherheit%20der%20Personendaten%20%28DSR%29.md) | Reglement über die Sicherheit der Personendaten | DSR | 2000-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [17.53](17.53%20Reglement%20des%20Kantonsgerichts%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20in%20Gerichtssachen%20%28InfoRKG%29.md) | Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen | InfoRKG | 2001-07-01 | 2008-02-01 ([FR 2011_009](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/17/pdf_file)) |
