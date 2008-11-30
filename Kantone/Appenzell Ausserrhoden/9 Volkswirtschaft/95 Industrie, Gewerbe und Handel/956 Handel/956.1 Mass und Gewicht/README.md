@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [956.11](956.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Verordnung zum Bundesgesetz über das Messwesen |  | 1913-12-23 | 1913-12-23 |
+| [956.11](956.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Verordnung zum Bundesgesetz über das Messwesen |  | 1913-12-23 | 2008-12-01 |
