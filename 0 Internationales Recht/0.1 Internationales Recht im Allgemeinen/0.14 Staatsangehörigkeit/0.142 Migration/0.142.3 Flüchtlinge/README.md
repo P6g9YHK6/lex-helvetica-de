@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [0.142.392](0.142.392%20Vereinbarung%20%C3%BCber%20die%20Gestattung%20der%20Durchreise%20ausreisepflichtiger%20jugoslawischer%E2%80%A6%20%282000%29.md) | Vereinbarung vom 21. März 2000 über die Gestattung der Durchreise ausreisepflichtiger jugoslawischer Staatsangehöriger (mit Anhang und Anlagen) |  | 2000-04-20 | 2000-04-20 ([AS 2004 667](https://fedlex.data.admin.ch/eli/oc/2004/63)) |
 | [0.142.392.68](0.142.392.68%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%C3%BCber%20die%20Kriterien%20und%20Verfahren%E2%80%A6%20%28mit%20Schlussakte%2C%20DAA%29.md) | Abkommen vom 26. Oktober 2004 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (mit Schlussakte) | DAA | 2008-03-01 | 2008-03-01 ([AS 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [0.142.393](0.142.393%20Tripartites%20Abkommen%20zwischen%20dem%20Schweizerischen%20Bundesrat%2C%20der%20Regierung%20der%20Islamischen%E2%80%A6%20%28UNHCR%29.md) | Tripartites Abkommen vom 5. Oktober 2006 zwischen dem Schweizerischen Bundesrat, der Regierung der Islamischen Republik Afghanistan und dem UN-Flüchtlingshochkommissariat (UNHCR) (mit Anhang) |  | 2006-10-05 | 2006-10-05 ([AS 2008 379](https://fedlex.data.admin.ch/eli/oc/2008/101)) |
+| [0.142.393.141](0.142.393.141%20Protokoll%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%2C%20der%20Europ%C3%A4ischen%20Gemeinschaft%E2%80%A6%20%282008%29.md) | Protokoll vom 28. Februar 2008 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (mit Anhang) |  | 2008-12-01 | 2008-12-01 ([AS 2008 5621](https://fedlex.data.admin.ch/eli/oc/2008/777)) |
 | [0.142.397.12](0.142.397.12%20Notenaustausch%20mit%20der%20Demokratischen%20Sozialistischen%20Republik%20Sri%20Lanka%20betreffend%E2%80%A6%20%281994%29.md) | Notenaustausch vom 10./11. Januar 1994 zwischen der Schweizerischen Eidgenossenschaft und der Demokratischen Sozialistischen Republik Sri Lanka betreffend die koordinierte Rückführung von abgewiesenen Asylsuchenden nach Sri Lanka |  | 1994-01-11 | 2008-02-27 ([AS 2008 653](https://fedlex.data.admin.ch/eli/oc/2008/157)) |
