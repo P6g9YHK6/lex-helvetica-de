@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [410.8](410.8%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 ([OW OGS 2003, 039 - ABl 2003, 1237](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/623/pdf_file)) |
 | [410.81](410.81%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2003-10-23 | 2003-10-23 |
 | [410.811](410.811%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20f%C3%BCr%20Hochbegabte%20anerkannten%20Vertragsschulen.md) | Ausführungsbestimmungen über die für Hochbegabte anerkannten Vertragsschulen |  | 2005-08-01 | 2008-08-01 |
+| [410.91](410.91%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2008-12-04 | 2008-12-04 |
