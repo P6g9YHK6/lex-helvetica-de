@@ -2,15 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [360](360%20Bundesgesetz%20%C3%BCber%20die%20kriminalpolizeilichen%20Zentralstellen%20des%20Bundes%20und%20gemeinsame%20Zentren%E2%80%A6%20%28ZentG%29.md) | Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG) | ZentG | 1995-03-15 | 2007-01-01 ([AS 2006 5599](https://fedlex.data.admin.ch/eli/oc/2006/826)) |
+| [360](360%20Bundesgesetz%20%C3%BCber%20die%20kriminalpolizeilichen%20Zentralstellen%20des%20Bundes%20und%20gemeinsame%20Zentren%E2%80%A6%20%28ZentG%29.md) | Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG) | ZentG | 1995-03-15 | 2008-12-05 ([AS 2008 4989](https://fedlex.data.admin.ch/eli/oc/2008/698)) |
 | [360.1](360.1%20Verordnung%20%C3%BCber%20die%20Wahrnehmung%20kriminalpolizeilicher%20Aufgaben%20im%20Bundesamt%20f%C3%BCr%20Polizei.md) | Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei |  | 2002-01-01 | 2008-12-05 ([AS 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [360.2](360.2%20Verordnung%20%C3%BCber%20das%20Nationale%20Ermittlungssystem%20%28NES-Verordnung%29.md) | Verordnung vom 15. Oktober 2008 über das Nationale Ermittlungssystem (NES-Verordnung) |  | 2008-12-05 | 2008-12-05 ([AS 2008 4971](https://fedlex.data.admin.ch/eli/oc/2008/697)) |
+| [361](361%20Bundesgesetz%20%C3%BCber%20die%20polizeilichen%20Informationssysteme%20des%20Bundes%20%28BPI%29.md) | Bundesgesetz vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes (BPI) | BPI | 2008-12-05 | 2008-12-05 ([AS 2008 4989](https://fedlex.data.admin.ch/eli/oc/2008/698)) |
 | [361.1](361.1%20Verordnung%20%C3%BCber%20das%20DNA-Profil-Informationssystem%20%28EDNA-Verordnung%29.md) | Verordnung vom 31. Mai 2000 über das DNA-Profil-Informationssystem (EDNA-Verordnung) |  | 2000-07-01 | 2002-01-01 ([AS 2002 111](https://fedlex.data.admin.ch/eli/oc/2002/20)) |
 | [361.2](361.2%20Verordnung%20%C3%BCber%20das%20informatisierte%20Personennachweis-%2C%20Aktennachweis%E2%80%A6%20%28IPAS-Verordnung%29%20%282001%29.md) | Verordnung vom 21. November 2001 über das informatisierte Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung) |  | 2002-01-01 | 2006-04-01 ([AS 2006 945](https://fedlex.data.admin.ch/eli/oc/2006/170)) |
 | [361.3](361.3%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20biometrischer%20erkennungsdienstlicher%20Daten%20%282001%29.md) | Verordnung vom 21. November 2001 über die Bearbeitung biometrischer erkennungsdienstlicher Daten |  | 2002-01-01 | 2008-12-05 ([AS 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
