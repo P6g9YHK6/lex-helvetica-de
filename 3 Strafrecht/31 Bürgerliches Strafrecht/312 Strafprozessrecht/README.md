@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [312.0](312.0%20Bundesgesetz%20%C3%BCber%20die%20Bundesstrafrechtspflege%20%28BStP%29.md) | Bundesgesetz vom 15. Juni 1934 über die Bundesstrafrechtspflege | BStP | 1935-01-01 | 2008-01-01 ([AS 2007 6087](https://fedlex.data.admin.ch/eli/oc/2007/811)) |
+| [312.0](312.0%20Bundesgesetz%20%C3%BCber%20die%20Bundesstrafrechtspflege%20%28BStP%29.md) | Bundesgesetz vom 15. Juni 1934 über die Bundesstrafrechtspflege | BStP | 1935-01-01 | 2008-12-05 ([AS 2008 4989](https://fedlex.data.admin.ch/eli/oc/2008/698)) |
 | [312.015](312.015%20Verordnung%20%C3%BCber%20die%20Abgeltung%20ausserordentlicher%20Kosten%20kantonaler%20Organe%20bei%20ihrer%20T%C3%A4tigkeit%20als%E2%80%A6.md) | Verordnung vom 21. November 2007 über die Abgeltung ausserordentlicher Kosten kantonaler Organe bei ihrer Tätigkeit als gerichtliche Polizei des Bundes |  | 2008-01-01 | 2008-01-01 ([AS 2007 6089](https://fedlex.data.admin.ch/eli/oc/2007/812)) |
 | [312.3](312.3%20Verordnung%20%C3%BCber%20die%20Mitteilung%20kantonaler%20Strafentscheide.md) | Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide |  | 2005-01-01 | 2007-09-01 ([AS 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
 | [312.4](312.4%20Bundesgesetz%20%C3%BCber%20die%20Teilung%20eingezogener%20Verm%C3%B6genswerte%20%28TEVG%29.md) | Bundesgesetz vom 19. März 2004 über die Teilung eingezogener Vermögenswerte (TEVG) | TEVG | 2004-08-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
