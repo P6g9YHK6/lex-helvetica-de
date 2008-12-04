@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [360.1](360.1%20Verordnung%20%C3%BCber%20die%20Wahrnehmung%20kriminalpolizeilicher%20Aufgaben%20im%20Bundesamt%20f%C3%BCr%20Polizei.md) | Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei |  | 2002-01-01 | 2008-12-05 ([AS 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [360.2](360.2%20Verordnung%20%C3%BCber%20das%20Informationssystem%20der%20Bundeskriminalpolizei%20%28JANUS-Verordnung%29.md) | Verordnung über das Informationssystem der Bundeskriminalpolizei (JANUS-Verordnung) | JANUS-Verordnung | 2008-12-05 | 2008-12-05 ([AS 2008 4971](https://fedlex.data.admin.ch/eli/oc/2008/697)) |
 | [361](361%20Bundesgesetz%20%C3%BCber%20die%20polizeilichen%20Informationssysteme%20des%20Bundes%20%28BPI%29.md) | Bundesgesetz vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes (BPI) | BPI | 2008-12-05 | 2008-12-05 ([AS 2008 4989](https://fedlex.data.admin.ch/eli/oc/2008/698)) |
+| [361.0](361.0%20Verordnung%20%C3%BCber%20das%20automatisierte%20Polizeifahndungssystem%20%28RIPOL-Verordnung%29.md) | Verordnung vom 15. Oktober 2008 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung) |  | 2008-12-05 | 2008-12-05 ([AS 2008 5013](https://fedlex.data.admin.ch/eli/oc/2008/699)) |
 | [361.2](361.2%20Verordnung%20%C3%BCber%20das%20informatisierte%20Personennachweis-%2C%20Aktennachweis%E2%80%A6%20%28IPAS-Verordnung%29.md) | Verordnung vom 21. November 2001 über das informatisierte Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung) |  | 2002-01-01 | 2006-04-01 ([AS 2006 945](https://fedlex.data.admin.ch/eli/oc/2006/170)) |
 | [361.3](361.3%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20biometrischer%20erkennungsdienstlicher%20Daten.md) | Verordnung vom 21. November 2001 über die Bearbeitung biometrischer erkennungsdienstlicher Daten |  | 2002-01-01 | 2008-12-05 ([AS 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [362](362%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20und%20die%20Umsetzung%20der%20bilateralen%20Abkommen%20mit%20der%20EU%E2%80%A6.md) | Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin |  | 2008-03-01 | 2008-06-01 ([AS 2008 2179](https://fedlex.data.admin.ch/eli/oc/2008/318)) |
