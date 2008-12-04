@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.31](741.31%20Verkehrsversicherungsverordnung%20%28VVV%29.md) | Verkehrsversicherungsverordnung vom 20. November 1959 (VVV) | VVV | 1959-11-20 | 2007-07-01 ([AS 2007 2107](https://fedlex.data.admin.ch/eli/oc/2007/299)) |
+| [741.31](741.31%20Verkehrsversicherungsverordnung%20%28VVV%29.md) | Verkehrsversicherungsverordnung vom 20. November 1959 (VVV) | VVV | 1959-11-20 | 2008-12-05 ([AS 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
