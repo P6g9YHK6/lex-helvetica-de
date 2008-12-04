@@ -3,8 +3,8 @@ sr: "360"
 title: "Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG)"
 short: "ZentG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20081205/de"
+version_date: "2008-12-05"
 type: "Bundesgesetz"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (ZentG)[^zentg_1-1]
 
-vom 7. Oktober 1994 (Stand am 27. Dezember 2006)
+vom 7. Oktober 1994 (Stand am 5. Dezember 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -108,7 +108,7 @@ Aufgaben
 
 <sup>1</sup> Die Zentralstelle für die Bekämpfung des organisierten Verbrechens hat insbesondere die Aufgabe, kriminelle Organisationen im Sinne von Artikel 260<sup>ter</sup> des Strafgesetzbuches[^art_7-1] zu erkennen und die von solchen Organisationen begangenen Straftaten zu bekämpfen.
 
-<sup>2</sup> Sie hat zudem die Aufgabe, Wirtschaftsstraftaten, für welche der Bundesanwalt oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann (Art. 340<sup>bis</sup> des Strafgesetzbuches), zu erkennen und zu bekämpfen.[^art_7-2]
+<sup>2</sup> Sie hat zudem die Aufgabe, Wirtschaftsstraftaten, für welche der Bundesanwalt oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann (Art. 340<sup>bis 7</sup> des Strafgesetzbuches), zu erkennen und zu bekämpfen.[^art_7-2]
 
 <sup>3</sup> Sie kann im Rahmen von Rechtshilfeverfahren mit Beweiserhebungen betraut werden, die sie nach den Bestimmungen des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934[^art_7-3] durchführt.[^art_7-4]
 
@@ -153,28 +153,9 @@ Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das Bun
 
 ## 4. Abschnitt: Bearbeitung von Personendaten
 
-### Art. 11 <a id="art-11"></a>
+### Art. 11 und 12[^art_11-1] <a id="art-11"></a>
 
-Datenbearbeitungssysteme
-
-<sup>1</sup> Die kriminalpolizeilichen Zentralstellen des Bundes betreiben zur Erfüllung ihrer Aufgaben ein gemeinsames Informationssystem. Im System werden kriminologische Kategorien ausgeschieden. Bei der Ausgestaltung der Zugriffsrechte auf die einzelnen Kategorien ist dem Bedürfnis einer Zusammenarbeit zwischen den verschiedenen Zentralstellen nach diesem Gesetz Rechnung zu tragen.[^art_11-1]
-
-<sup>2</sup> In diesem System können besonders schützenswerte Daten und Persönlichkeitsprofile im Sinne des Bundesgesetzes vom 19. Juni 1992[^art_11-2] über den Datenschutz (DSG) bearbeitet werden, wenn und solange es zur Erfüllung der Aufgaben notwendig ist.
-
-<sup>3</sup> Die Daten, die vor Einleitung eines gerichtspolizeilichen Ermittlungsverfahrens beschafft werden, und die Daten der gerichtlichen Polizei des Bundes und der Kantone werden im Informationssystem getrennt bearbeitet. Dieses Informationssystem muss von anderen Informationssystemen der Polizei und der Verwaltung getrennt geführt werden.
-
-<sup>4</sup> Für Personendaten aus hängigen Strafverfahren richtet sich die Bearbeitung in der Zentralstelle nach dem Datenschutzrecht des Bundes.
-
-[^art_11-1]: Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 15. Juni 2000 (AS 2000 1367 1368; BBl 1997 IV 1293). 
-[^art_11-2]: SR 235.1 
-
-### Art. 12 <a id="art-12"></a>
-
-Beteiligung der Kantone
-
-<sup>1</sup> Dienststellen der Kantone, die im Rahmen ihrer Zuständigkeit mit der Zentralstelle zusammenarbeiten, können durch ein Abrufverfahren auf das Datenverarbeitungssystem direkt zugreifen, sofern die notwendigen Schutz- und Sicherheitsmassnahmen getroffen sind.
-
-<sup>2</sup> Der Bundesrat kann vorsehen, dass auch die Dienststellen der Kantone Daten eingeben.
+[^art_11-1]: Aufgehoben durch Anhang 1 Ziff. 8 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (SR 361). 
 
 ### Art. 13 <a id="art-13"></a>
 
@@ -188,21 +169,9 @@ Weitergabe von Personendaten
 - b. ein schweizerisches Ersuchen um Information begründet werden muss;
 - c. es im Interesse der betroffenen Person liegt und diese zugestimmt hat oder deren Zustimmung nach den Umständen angenommen werden kann.
 
-### Art. 14 <a id="art-14"></a>
+### Art. 14[^art_14-1] <a id="art-14"></a>
 
-Information der Betroffenen und Auskünfte
-
-<sup>1</sup> Die Beschaffung von Personendaten braucht für die betroffene Person nicht erkennbar zu sein, sofern der Zweck der Strafverfolgung es erfordert. Ist die Beschaffung der Daten für die betroffene Person nicht erkennbar, so muss diese nachträglich darüber informiert werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen Aufwand verbunden wäre.
-
-<sup>2</sup> Jede Person kann vom Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^art_14-1] verlangen, dass er prüfe, ob bei einer Zentralstelle rechtmässig Daten über sie bearbeitet werden. Der Datenschutz- und Öffentlichkeitsbeauftragte teilt der gesuchstellenden Person in einer stets gleichlautenden Antwort mit, dass in Bezug auf sie entweder keine Daten unrechtmässig bearbeitet würden oder dass er bei Vorhandensein allfälliger Fehler in der Datenbearbeitung eine Empfehlung zu deren Behebung an die Zentralstelle gerichtet habe.[^art_14-2]
-
-<sup>3</sup> Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person kann jedoch verlangen, dass der Präsident oder die Präsidentin der auf dem Gebiet des Datenschutzes zuständigen Abteilung des Bundesverwaltungsgerichts die Mitteilung des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten oder den Vollzug der von ihm abgegebenen Empfehlung überprüft. Der Präsident oder die Präsidentin teilt der Person in einer stets gleich lautenden Antwort mit, dass die Prüfung im begehrten Sinne durchgeführt wurde.[^art_14-3]
-
-<sup>4</sup> Registrierten Personen, die ein Auskunftsgesuch gestellt haben, wird beim Dahinfallen der Interessen der Strafverfolgung an der Geheimhaltung, spätestens bei Ablauf der Aufbewahrungsdauer, nach Massgabe des Datenschutzgesetzes Auskunft erteilt, sofern dies nicht mit unverhältnismässigem Aufwand verbunden ist.
-
-[^art_14-1]: «Der Datenschutzbeauftragte» bezeichnet die Amtsstelle nach Artikel 26 ff. des BG vom 19. Juni 1992 über den Datenschutz (SR 235.1), weshalb auf die sprachliche Gleichbehandlung der Geschlechter verzichtet wird. 
-[^art_14-2]: Fassung gemäss Anhang Ziff. 5 des Öffentlichkeitsgesetzes vom 17. Dez. 2004, in Kraft seit 1. Juli 2006 (SR 152.3). 
-[^art_14-3]: Fassung gemäss Ziff. I 7 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759). 
+[^art_14-1]: Aufgehoben durch Anhang 1 Ziff. 8 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (SR 361). 
 
 ## 5. Abschnitt: Schlussbestimmungen
 
@@ -212,7 +181,8 @@ Ausführungsbestimmungen
 
 Der Bundesrat regelt durch Verordnung:
 
-- a. die Einzelheiten der Datenverarbeitung durch die Zentralstellen und die Koordination der Systeme; b. das Zugriffsrecht und den Umfang des Zugriffs durch Stellen des Bundes und der kantonalen Behörden;
+- a. die Einzelheiten der Datenverarbeitung durch die Zentralstellen und die Koordination der Systeme;
+- b. das Zugriffsrecht und den Umfang des Zugriffs durch Stellen des Bundes und der kantonalen Behörden;
 - c. die Aufbewahrungsdauer der Daten, Kontrollen und Schutzbestimmungen.
 
 ### Art. 16 <a id="art-16"></a>
