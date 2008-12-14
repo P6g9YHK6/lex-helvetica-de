@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [734.6](734.6%20Verordnung%20%C3%BCber%20Ger%C3%A4te%20und%20Schutzsysteme%20zur%20Verwendung%20in%20explosionsgef%C3%A4hrdeten%20Bereichen%20%28VGSEB%29%20%281998%29.md) | Verordnung vom 2. März 1998 über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen (VGSEB) | VGSEB | 1998-04-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [734.7](734.7%20Bundesgesetz%20%C3%BCber%20die%20Stromversorgung%20%28Stromversorgungsgesetz%2C%20StromVG%29.md) | Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG) | StromVG | 2007-07-15 | 2008-05-01 ([AS 2008 775](https://fedlex.data.admin.ch/eli/oc/2008/191)) |
 | [734.71](734.71%20Stromversorgungsverordnung%20%28StromVV%29.md) | Stromversorgungsverordnung vom 14. März 2008 (StromVV) | StromVV | 2008-04-01 | 2008-05-01 |
+| [734.713.3](734.713.3%20Verordnung%20des%20UVEK%20%C3%BCber%20Ausnahmen%20beim%20Netzzugang%20und%20bei%20den%20anrechenbaren%20Netzkosten%E2%80%A6%20%28VAN%29.md) | Verordnung des UVEK vom 3. Dezember 2008 über Ausnahmen beim Netzzugang und bei den anrechenbaren Netzkosten im grenzüberschreitenden Übertragungsnetz (VAN) | VAN | 2008-12-15 | 2008-12-15 ([AS 2008 5803](https://fedlex.data.admin.ch/eli/oc/2008/798)) |
 | [734.74](734.74%20Gesch%C3%A4ftsreglement%20der%20Elektrizit%C3%A4tskommission.md) | Geschäftsreglement vom 12. September 2007 der Elektrizitätskommission |  | 2008-01-01 | 2008-01-01 ([AS 2007 7063](https://fedlex.data.admin.ch/eli/oc/2007/923)) |
