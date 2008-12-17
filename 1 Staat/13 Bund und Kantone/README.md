@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [131](131%20Gew%C3%A4hrleistung%20und%20Ver%C3%B6ffentlichung%20der%20kantonalen%E2%80%A6/) | Gewährleistung und Veröffentlichung der kantonalen Verfassungen | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="131%20Gew%C3%A4hrleistung%20und%20Ver%C3%B6ffentlichung%20der%20kantonalen%E2%80%A6/131.2%20Ver%C3%B6ffentlichung%20der%20Kantonsverfassungen/">131.2</a> Veröffentlichung der Kantonsverfassungen (21)</details> |
+| [131](131%20Gew%C3%A4hrleistung%20und%20Ver%C3%B6ffentlichung%20der%20kantonalen%E2%80%A6/) | Gewährleistung und Veröffentlichung der kantonalen Verfassungen | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="131%20Gew%C3%A4hrleistung%20und%20Ver%C3%B6ffentlichung%20der%20kantonalen%E2%80%A6/131.2%20Ver%C3%B6ffentlichung%20der%20Kantonsverfassungen/">131.2</a> Veröffentlichung der Kantonsverfassungen (22)</details> |
 | [138](138%20Kantone%20und%20Aussenpolitik%20des%20Bundes/) | Kantone und Aussenpolitik des Bundes | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="138%20Kantone%20und%20Aussenpolitik%20des%20Bundes/138.1%20Bundesgesetz%20%C3%BCber%20die%20Mitwirkung%20der%20Kantone%20an%20der%20Aussenpolitik%20des%20Bundes%20%28BGMK%29.md">138.1</a> Bundesgesetz vom 22. Dezember 1999 über die Mitwirkung der Kantone an der Aussenpolitik des Bundes (BGMK)</details> |
