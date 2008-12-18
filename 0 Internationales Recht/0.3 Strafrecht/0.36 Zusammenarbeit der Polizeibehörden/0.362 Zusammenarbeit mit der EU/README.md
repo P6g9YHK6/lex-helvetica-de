@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [0.362.380.011](0.362.380.011%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20des%20Beschlusses%202006-560-JI%E2%80%A6%20%282008%29.md) | Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Beschlusses 2006/560/JI des Rates vom 24. Juli 2006 zur Änderung des Beschlusses 2003/170/JI über die gemeinsame Inanspruchnahme von Verbindungsbeamten, die von den Strafverfolgungsbehörden der Mitgliedstaaten entsandt sind (Weiterentwicklung des Schengen-Besitzstands) |  | 2008-03-28 | 2008-03-28 ([AS 2008 5635](https://fedlex.data.admin.ch/eli/oc/2008/781)) |
 | [0.362.380.012](0.362.380.012%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282008%29.md) | Notenaustausch vom 21. August 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 856/2008 des Rates vom 24. Juli 2008 zur Änderung der Verordnung (EG) Nr. 1683/95 über eine einheitliche Visagestaltung in Bezug auf die Visanummerierung (Weiterentwicklung des Schengen-Besitzstands) |  | 2008-08-21 | 2008-08-21 ([AS 2008 5637](https://fedlex.data.admin.ch/eli/oc/2008/782)) |
 | [0.362.380.013](0.362.380.013%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282008%29.md) | Notenaustausch vom 24. Oktober 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 296/2008 des Europäischen Parlaments und des Rates vom 11. März 2008 zur Änderung des Schengener Grenzkodex (Weiterentwicklung des Schengen-Besitzstands) |  | 2008-10-24 | 2008-10-24 ([AS 2008 5639](https://fedlex.data.admin.ch/eli/oc/2008/783)) |
+| [0.362.380.014](0.362.380.014%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%E2%80%A6%20%282008%29.md) | Notenaustausch vom 19. Dezember 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Entscheidung 2008/859/EG des Rates vom 4. November 2008 zur Änderung von Anlage 3 Teil I der Gemeinsamen Konsularischen Instruktion betreffend Drittstaatsangehörige, die ein Visum für den Flughafentransit benötigen (Weiterentwicklung des Schengen-Besitzstands) |  | 2008-12-19 | 2008-12-19 ([AS 2009 289](https://fedlex.data.admin.ch/eli/oc/2009/49)) |
