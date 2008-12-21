@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [780.112](780.112%20Weisungen%20%C3%BCber%20die%20Entsorgung%20von%20Bauabf%C3%A4llen.md) | Weisungen über die Entsorgung von Bauabfällen |  | 2000-05-02 | 2000-05-02 |
 | [780.113](780.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Emissionsminderungen%20auf%20Baustellen%20%282006%29.md) | Ausführungsbestimmungen über die Emissionsminderungen auf Baustellen |  | 2006-03-01 | 2006-03-01 |
 | [780.114](780.114%20Ausf%C3%BChrungsbestimmungen%20zur%20Luftreinhalte-Verordnung%20%28AB%20LRV%29.md) | Ausführungsbestimmungen zur Luftreinhalte-Verordnung | AB LRV | 2007-10-01 | 2007-10-01 ([OW OGS 2007, 052 - ABl 2007, 1475](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/985/pdf_file)) |
+| [780.115](780.115%20Regierungsratsbeschluss%20%C3%BCber%20den%20Erlass%20des%20Katasters%20der%20belasteten%20Standorte.md) | Regierungsratsbeschluss über den Erlass des Katasters der belasteten Standorte |  | 2008-12-22 | 2008-12-22 ([OW OGS 2008, 124 - ABl 2008, 2203](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1152/pdf_file)) |
 | [780.31](780.31%20Chemiewehr-%20und%20Strahlenschutzverordnung.md) | Chemiewehr- und Strahlenschutzverordnung |  | 1997-01-01 | 2007-08-01 |
 | [780.32](780.32%20Vereinbarung%20%C3%BCber%20den%20Betrieb%20eines%20Chemiewehr-%20und%20Strahlenschutz-St%C3%BCtzpunktes%20der%20Kantone%20Obwalden%E2%80%A6%20%281997%29.md) | Vereinbarung über den Betrieb eines Chemiewehr- und Strahlenschutz-Stützpunktes der Kantone Obwalden und Nidwalden |  | 1997-01-01 | 1997-01-01 |
 | [780.32](780.32%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Hilfeleistung%20und%20Zusammenarbeit%E2%80%A6%20%28Strahlenwehr-Vereinbarung%202026%29.md) | Verwaltungsvereinbarung über die Hilfeleistung und Zusammenarbeit im A-Bereich; Strahlenwehr der Zentralschweiz | Strahlenwehr-Vereinbarung 2026 | 2007-01-01 | 2007-01-01 |
