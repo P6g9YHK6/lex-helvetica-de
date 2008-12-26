@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.420.118](0.420.118%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20S%C3%BCdafrika%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282007%29.md) | Abkommen vom 7. Dezember 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Südafrika über die wissenschaftliche und technologische Zusammenarbeit |  | 2007-12-07 | 2007-12-07 ([AS 2008 15](https://fedlex.data.admin.ch/eli/oc/2008/7)) |
 | [0.420.281.1](0.420.281.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Korea%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282008%29.md) | Abkommen vom 6. Mai 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Korea über die wissenschaftliche und technologische Zusammenarbeit |  | 2008-05-26 | 2008-05-26 ([AS 2008 3671](https://fedlex.data.admin.ch/eli/oc/2008/478)) |
+| [0.420.341.1](0.420.341.1%20Abkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Bundesrepublik%20%C3%84thiopien%20%C3%BCber%20Kapazit%C3%A4tsbildung%E2%80%A6%20%282008%29.md) | Abkommen vom 27. November 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Demokratischen Bundesrepublik Äthiopien über Kapazitätsbildung und Forschungspartnerschaften zwischen schweizerischen und äthiopischen Institutionen im Bereich von Wissenschaft und Technologie |  | 2008-12-27 | 2008-12-27 ([AS 2009 291](https://fedlex.data.admin.ch/eli/oc/2009/50)) |
 | [0.420.454.1](0.420.454.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Italien%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282003%29.md) | Abkommen vom 14. Mai 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Italien über die wissenschaftliche und technologische Zusammenarbeit (mit Anhang) |  | 2006-05-16 | 2006-05-16 ([AS 2009 1191](https://fedlex.data.admin.ch/eli/oc/2009/194)) |
 | [0.420.463.1](0.420.463.1%20Abkommen%20mit%20der%20Regierung%20von%20Japan%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282007%29.md) | Abkommen vom 10. Juli 2007 zwischen dem Schweizerischen Bundesrat und der Regierung von Japan über die wissenschaftliche und technologische Zusammenarbeit |  | 2007-07-10 | 2007-07-10 ([AS 2007 3851](https://fedlex.data.admin.ch/eli/oc/2007/503)) |
 | [0.420.513.1](0.420.513.1%20Abkommen%20mit%20den%20Europ%C3%A4ischen%20Gemeinschaften%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%281999%29.md) | Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und den Europäischen Gemeinschaften über die wissenschaftliche und technologische Zusammenarbeit (mit Anhängen und Schlussakte) |  | 2002-06-01 | 2002-06-01 ([AS 2002 1527](https://fedlex.data.admin.ch/eli/oc/2002/242)) |
