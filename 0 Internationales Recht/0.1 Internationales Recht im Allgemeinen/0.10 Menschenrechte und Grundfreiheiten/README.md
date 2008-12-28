@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -28,3 +28,4 @@
 | [0.107.1](0.107.1%20Fakultativprotokoll%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Rechte%20des%20Kindes%20betreffend%20die%20Beteiligung%E2%80%A6%20%282000%29.md) | Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten |  | 2002-07-26 | 2008-06-17 ([AS 2008 4045](https://fedlex.data.admin.ch/eli/oc/2008/553)) |
 | [0.107.2](0.107.2%20Fakultativprotokoll%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Rechte%20des%20Kindes%20betreffend%20den%20Verkauf%E2%80%A6%20%282000%29.md) | Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie |  | 2006-10-19 | 2008-10-20 ([AS 2009 57](https://fedlex.data.admin.ch/eli/oc/2009/7)) |
 | [0.108](0.108%20%C3%9Cbereinkommen%20zur%20Beseitigung%20jeder%20Form%20von%20Diskriminierung%20der%20Frau%20%281979%29.md) | Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau |  | 1997-04-26 | 2008-02-15 ([AS 2008 649](https://fedlex.data.admin.ch/eli/oc/2008/155)) |
+| [0.108.1](0.108.1%20Fakultativprotokoll%20zum%20%C3%9Cbereinkommen%20zur%20Beseitigung%20jeder%20Form%20von%20Diskriminierung%20der%20Frau%20%281999%29.md) | Fakultativprotokoll vom 6. Oktober 1999 zum Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau |  | 2008-12-29 | 2008-12-29 ([AS 2009 265](https://fedlex.data.admin.ch/eli/oc/2009/44)) |
