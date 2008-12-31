@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [214.431.1](214.431.1%20Verordnung%20%C3%BCber%20die%20Errichtung%20des%20Inventars.md) | Verordnung über die Errichtung des Inventars |  | 2005-01-01 | 2005-01-01 |
+| [214.431.1](214.431.1%20Verordnung%20%C3%BCber%20die%20Errichtung%20des%20Inventars.md) | Verordnung über die Errichtung des Inventars |  | 2005-01-01 | 2009-01-01 |

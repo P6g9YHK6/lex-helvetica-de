@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [430.261](430.261%20Gesetz%20%C3%BCber%20die%20Bernische%20Lehrerversicherungskasse%20%28BLVKG%29.md) | Gesetz über die Bernische Lehrerversicherungskasse | BLVKG | 2005-06-01 | 2005-06-01 |
-| [430.261.1](430.261.1%20Verordnung%20f%C3%BCr%20die%20Wahl%20der%20Delegierten%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK%20WV%29.md) | Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse | BLVK WV | 2005-06-01 | 2008-01-01 |
+| [430.261.1](430.261.1%20Verordnung%20f%C3%BCr%20die%20Wahl%20der%20Delegierten%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK%20WV%29.md) | Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse | BLVK WV | 2005-06-01 | 2009-01-01 |
 | [430.261.11](430.261.11%20Reglemente%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK%29.md) | Reglemente der Bernischen Lehrerversicherungskasse (BLVK) |  | 2006-01-01 | 2008-08-01 |
 | [430.261.12](430.261.12%20Anschlussreglement%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK%29.md) | Anschlussreglement der Bernischen Lehrerversicherungskasse (BLVK) |  | 2005-06-01 | 2005-06-01 |
 | [430.261.13](430.261.13%20Lebensbescheinigungsreglement%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK-LBR%29.md) | Lebensbescheinigungsreglement der Bernischen Lehrerversicherungskasse | BLVK-LBR | 2006-10-01 | 2006-10-01 |

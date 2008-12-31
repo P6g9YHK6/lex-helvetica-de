@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [824.761](824.761%20Kantonale%20L%C3%A4rmschutzverordnung%20%28KLSV%29.md) | Kantonale Lärmschutzverordnung | KLSV | 2006-01-01 | 2006-01-01 |
+| [824.761](824.761%20Kantonale%20L%C3%A4rmschutzverordnung%20%28KLSV%29.md) | Kantonale Lärmschutzverordnung | KLSV | 2006-01-01 | 2009-01-01 |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,3 @@
 | [822](822%20Abfallbeseitigung/) | Abfallbeseitigung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="822%20Abfallbeseitigung/822.1%20Gesetz%20%C3%BCber%20die%20Abf%C3%A4lle%20%28Abfallgesetz%2C%20AbfG%29.md">822.1</a> Gesetz über die Abfälle<br>📄 <a href="822%20Abfallbeseitigung/822.111%20Abfallverordnung%20%28AbfV%29.md">822.111</a> Abfallverordnung</details> |
 | [823](823%20Reinhaltung%20der%20Luft/) | Reinhaltung der Luft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="823%20Reinhaltung%20der%20Luft/823.1%20Gesetz%20zur%20Reinhaltung%20der%20Luft%20%28Lufthygienegesetz%2C%20LHG%29.md">823.1</a> Gesetz zur Reinhaltung der Luft<br>📄 <a href="823%20Reinhaltung%20der%20Luft/823.111%20Verordnung%20zur%20Reinhaltung%20der%20Luft%20%28Lufthygieneverordnung%2C%20LHV%29.md">823.111</a> Verordnung zur Reinhaltung der Luft<br>📄 <a href="823%20Reinhaltung%20der%20Luft/823.215.1%20Verordnung%20%C3%BCber%20die%20Kontrolle%20der%20Feuerungsanlagen%20mit%20Heiz%C3%B6l%20%C2%ABExtra%20leicht%C2%BB%20und%20Gas%20%28VKF%29.md">823.215.1</a> Verordnung über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und Gas</details> |
 | [824](824%20L%C3%A4rmbek%C3%A4mpfung/) | Lärmbekämpfung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="824%20L%C3%A4rmbek%C3%A4mpfung/824.761%20Kantonale%20L%C3%A4rmschutzverordnung%20%28KLSV%29.md">824.761</a> Kantonale Lärmschutzverordnung</details> |
-| [825](825%20Bodenschutz/) | Bodenschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="825%20Bodenschutz/825.111%20Bodenschutzverordnung%20%28BSV%29.md">825.111</a> Bodenschutzverordnung</details> |

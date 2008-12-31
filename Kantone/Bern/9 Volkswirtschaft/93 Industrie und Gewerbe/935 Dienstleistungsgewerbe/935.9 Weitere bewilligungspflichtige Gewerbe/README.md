@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [935.911.1](935.911.1%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20in%20den%20Bereichen%20Reisendengewerbe%20und%20Konsumkredit.md) | Einführungsverordnung zur Bundesgesetzgebung in den Bereichen Reisendengewerbe und Konsumkredit |  | 2004-01-01 | 2004-01-01 |
-| [935.976.1](935.976.1%20Taxiverordnung.md) | Taxiverordnung | TaxiV | 2004-01-01 | 2004-01-01 |
+| [935.976.1](935.976.1%20Taxiverordnung.md) | Taxiverordnung | TaxiV | 2004-01-01 | 2009-01-01 |
