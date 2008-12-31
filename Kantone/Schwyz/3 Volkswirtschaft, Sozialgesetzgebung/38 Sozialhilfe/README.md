@@ -15,4 +15,4 @@
 | [380.310](380.310%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%E2%80%A6%20%28IVSE%29.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) |  | 2007-01-01 | 2007-01-01 |
 | [380.311.1](380.311.1%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2006-01-01 | 2008-01-01 |
 | [380.312](380.312%20Verordnung%20%C3%BCber%20Behinderteneinrichtungen%20%28BehiVO%29.md) | Verordnung über Behinderteneinrichtungen | BehiVO | 2008-01-01 | 2008-01-01 |
-| [381.111](381.111%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten.md) | Vollzugsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten |  | 1999-01-01 | 1999-01-01 |
+| [381.111](381.111%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten.md) | Vollzugsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten |  | 1999-01-01 | 2009-01-01 |
