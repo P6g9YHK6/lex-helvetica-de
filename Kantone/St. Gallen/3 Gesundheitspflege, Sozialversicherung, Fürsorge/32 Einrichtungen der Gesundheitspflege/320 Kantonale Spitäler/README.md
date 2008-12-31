@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [320.10](320.10%20Kantonsratsbeschluss%20%C3%BCber%20das%20Globalkreditsystem%20im%20Spitalbereich.md) | Kantonsratsbeschluss über das Globalkreditsystem im Spitalbereich |  | 2004-01-08 | 2007-11-27 |
+| [320.10](320.10%20Kantonsratsbeschluss%20%C3%BCber%20das%20Globalkreditsystem%20im%20Spitalbereich.md) | Kantonsratsbeschluss über das Globalkreditsystem im Spitalbereich |  | 2004-01-08 | 2009-01-01 |
 | [320.11](320.11%20Regierungsbeschluss%20zum%20Grossratsbeschluss%20%C3%BCber%20das%20Globalkreditsystem%20im%20Spitalbereich.md) | Regierungsbeschluss zum Grossratsbeschluss über das Globalkreditsystem im Spitalbereich |  | 2001-01-01 | 2001-01-01 |
 | [320.2](320.2%20Gesetz%20%C3%BCber%20den%20Spitalverbund%20%28GSV%29.md) | Gesetz über den Spitalverbund | GSV | 2006-01-01 | 2006-01-01 |
 | [320.20](320.20%20Grossratsbeschluss%20%C3%BCber%20die%20Schaffung%20von%20Spitalverbunden.md) | Grossratsbeschluss über die Schaffung von Spitalverbunden |  | 2003-01-01 | 2004-01-08 |

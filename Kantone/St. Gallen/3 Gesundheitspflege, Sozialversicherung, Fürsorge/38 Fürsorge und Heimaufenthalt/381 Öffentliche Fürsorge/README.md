@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [381.1](381.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2006-01-01 | 2008-01-01 |
+| [381.1](381.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2006-01-01 | 2009-01-01 |
 | [381.12](381.12%20Asylverordnung.md) | Asylverordnung |  | 2005-06-01 | 2005-06-01 |
 | [381.18](381.18%20Verordnung%20%C3%BCber%20private%20Betagten-%20und%20Pflegeheime.md) | Verordnung über private Betagten- und Pflegeheime |  | 2004-04-01 | 2004-04-01 |
 | [381.181](381.181%20Beschluss%20%C3%BCber%20die%20Pflegeheimliste.md) | Beschluss über die Pflegeheimliste |  | 2005-09-01 | 2008-01-01 |

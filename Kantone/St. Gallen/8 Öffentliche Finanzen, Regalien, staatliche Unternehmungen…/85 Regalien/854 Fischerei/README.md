@@ -2,19 +2,18 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [854.1](854.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20sowie%20den%20Schutz%20der%20im%20Wasser%20lebenden%20Tiere%20und%20deren%E2%80%A6%20%28Fischereigesetz%29.md) | Gesetz über die Fischerei sowie den Schutz der im Wasser lebenden Tiere und deren Lebensgrundlagen (Fischereigesetz) | Fischereigesetz | 1927-06-13 | 1927-06-13 |
-| [854.11](854.11%20Fischereiverordnung%20%28FV%29.md) | Fischereiverordnung | FV | 2002-01-01 | 2008-01-01 |
+| [854.1](854.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20sowie%20den%20Schutz%20der%20im%20Wasser%20lebenden%20Tiere%20und%20deren%E2%80%A6%20%28Fischereigesetz%29.md) | Gesetz über die Fischerei sowie den Schutz der im Wasser lebenden Tiere und deren Lebensgrundlagen (Fischereigesetz) | Fischereigesetz | 1927-06-13 | 2009-01-01 |
+| [854.11](854.11%20Fischereiverordnung%20%28FV%29.md) | Fischereiverordnung | FV | 2002-01-01 | 2009-01-01 |
 | [854.111](854.111%20Regierungsratsbeschluss%20%C3%BCber%20die%20Dauer%20der%20Fischereipachten.md) | Regierungsratsbeschluss über die Dauer der Fischereipachten |  | 1993-07-01 | 1993-07-01 |
-| [854.2](854.2%20Taxtarif%20f%C3%BCr%20die%20Fischerei.md) | Taxtarif für die Fischerei |  | 2004-01-01 | 2008-01-01 |
+| [854.2](854.2%20Taxtarif%20f%C3%BCr%20die%20Fischerei.md) | Taxtarif für die Fischerei |  | 2004-01-01 | 2009-01-01 |
 | [854.311](854.311%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über die Fischerei in den Grenzgewässern |  | 1995-09-26 | 1995-09-26 |
 | [854.312](854.312%20Verordnung%20%C3%BCber%20die%20Fischerei%20im%20Bodensee-Obersee.md) | Verordnung über die Fischerei im Bodensee-Obersee |  | 2003-09-01 | 2008-01-01 |
-| [854.331](854.331%20Fischereiverordnung%20f%C3%BCr%20den%20st.gallischen%20Rhein.md) | Fischereiverordnung für den st.gallischen Rhein |  | 2000-01-01 | 2008-01-01 |
 | [854.332](854.332%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Graub%C3%BCnden%20und%20St.Gallen%20betreffend%20Aus%C3%BCbung%20der%20Fischerei%20auf%E2%80%A6.md) | Übereinkommen zwischen den Kantonen Graubünden und St.Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im Rhein |  | 1937-01-01 | 1937-01-01 |
 | [854.350](854.350%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Fischerei%20im%20Z%C3%BCrichsee%2C%20Linthkanal%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Übereinkunft über die Fischerei im Zürichsee, Linthkanal und Walensee |  | 1994-01-01 | 1994-01-01 |
 | [854.351](854.351%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%2C%20Schwyz%2C%20Glarus%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee |  | 1994-01-01 | 2007-07-13 |
