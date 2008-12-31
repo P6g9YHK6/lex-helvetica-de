@@ -11,7 +11,7 @@
 | [214.200](214.200%20Verordnung%20%C3%BCber%20die%20Behandlung%20von%20Fundsachen%20%28Fundsachenverordnung%29.md) | Verordnung über die Behandlung von Fundsachen | Fundsachenverordnung | 1985-04-25 | 2009-01-01 |
 | [214.300](214.300%20Geoinformationsgesetz%20%28KGeoIG%29.md) | Geoinformationsgesetz | KGeoIG | 2001-07-15 | 2009-01-01 |
 | [214.310](214.310%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28VOGB%29.md) | Verordnung über das Grundbuch | VOGB | 2004-04-15 | 2009-01-01 |
-| [214.320](214.320%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VOAV%29.md) | Verordnung über die amtliche Vermessung | VOAV | 2003-12-21 | 2003-12-21 |
+| [214.320](214.320%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VOAV%29.md) | Verordnung über die amtliche Vermessung | VOAV | 2003-12-21 | 2009-01-01 |
 | [214.450](214.450%20Verordnung%20betreffend%20Beteiligung%20der%20Grundeigent%C3%BCmer%20an%20den%20Kosten%20der%20Parzellarvermessung%E2%80%A6.md) | Verordnung betreffend Beteiligung der Grundeigentümer an den Kosten der Parzellarvermessung des Kantons Basel-Stadt |  | 1969-03-03 | 1969-03-03 |
 | [214.600](214.600%20Kantonale%20Verordnung%20betreffend%20die%20Bewilligungspflicht%20f%C3%BCr%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%E2%80%A6.md) | Kantonale Verordnung betreffend die Bewilligungspflicht für den Erwerb von Grundstücken durch Personen im Ausland [1] [2] |  | 2004-07-11 | 2004-07-11 |
 | [214.610](214.610%20Gesetz%20betreffend%20die%20Einf%C3%BChrung%20von%20weiteren%20Bewilligungsgr%C3%BCnden%20f%C3%BCr%20den%20Erwerb%20von%20Grundst%C3%BCcken%E2%80%A6.md) | Gesetz betreffend die Einführung von weiteren Bewilligungsgründen für den Erwerb von Grundstücken durch Personen im Ausland [1] |  | 1997-10-01 | 1997-10-01 |
