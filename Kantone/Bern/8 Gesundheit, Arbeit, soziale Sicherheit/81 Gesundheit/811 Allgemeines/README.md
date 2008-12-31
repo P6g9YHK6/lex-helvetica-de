@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -20,3 +20,4 @@
 | [811.05](811.05%20Verordnung%20%C3%BCber%20Forschungsuntersuchungen%20am%20Menschen%20%28Forschungsverordnung%2C%20FoV%29.md) | Verordnung über Forschungsuntersuchungen am Menschen | Forschungsverordnung, FoV | 2003-08-01 | 2003-08-01 |
 | [811.06](811.06%20Verordnung%20%C3%BCber%20Sterbehilfe%20und%20Todesfeststellung.md) | Verordnung über Sterbehilfe und Todesfeststellung |  | 1997-09-01 | 1997-09-01 |
 | [811.07](811.07%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Transplantation%E2%80%A6%20%28EV%20Transplantationsgesetz%29.md) | Einführungsverordnung zum Bundesgesetz über die Transplantation von Organen, Geweben und Zellen | EV Transplantationsgesetz | 2007-07-01 | 2007-07-01 |
+| [811.08](811.08%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20hoch%E2%80%A6%20%28IVHSM%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die hoch spezialisierte Medizin (IVHSM) |  | 2009-01-01 | 2009-01-01 |
