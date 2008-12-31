@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [786.100](786.100%20Abfallverordnung.md) | Abfallverordnung |  | 2000-12-05 | 2009-01-01 |
-| [786.150](786.150%20Verordnung%20%C3%BCber%20Abfallsammlungen%20in%20der%20Stadt%20Basel%20%28ASV%29.md) | Verordnung über Abfallsammlungen in der Stadt Basel | ASV | 2002-08-15 | 2002-08-15 |
+| [786.150](786.150%20Verordnung%20%C3%BCber%20Abfallsammlungen%20in%20der%20Stadt%20Basel%20%28ASV%29.md) | Verordnung über Abfallsammlungen in der Stadt Basel | ASV | 2002-08-15 | 2009-01-01 |
 | [786.160](786.160%20Verordnung%20%C3%BCber%20Abfallgeb%C3%BChren%20der%20Stadt%20Basel.md) | Verordnung über Abfallgebühren der Stadt Basel |  | 2004-08-22 | 2009-01-01 |
 | [786.300](786.300%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%E2%80%A6%20%28Abfallvereinbarung%20BS%20-%20BL%29.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Annahme von Abfällen in der Kehrichtverwertungsanlage Basel und der Deponie Elbisgraben | Abfallvereinbarung BS - BL | 1998-04-26 | 1998-05-19 |
 | [786.360](786.360%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%2C%20vertreten%20durch%20den%20Regierungsrat%2C%20einerseits%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt, vertreten durch den Regierungsrat, einerseits, und der Stadt Weil am Rhein, vertreten durch den Bürgermeister, anderseits, betreffend die Verwertung und Vernichtung von Abfallstoffen |  | 1970-07-14 | 1970-07-14 |
