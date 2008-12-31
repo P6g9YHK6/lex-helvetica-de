@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [821.11](821.11%20Verordnung%20zum%20Kantonalen%20Landwirtschaftsgesetz%20%28Kantonale%20Landwirtschaftsverordnung%2C%20kLwV%29.md) | Verordnung zum Kantonalen Landwirtschaftsgesetz | Kantonale Landwirtschaftsverordnung, kLwV | 2006-08-01 | 2008-06-01 |
 | [821.111](821.111%20Regierungsratsbeschluss%20zur%20Bek%C3%A4mpfung%20des%20Erregers%20des%20Birnengitterrostes.md) | Regierungsratsbeschluss zur Bekämpfung des Erregers des Birnengitterrostes |  | 2002-04-01 | 2002-04-01 |
 | [821.112](821.112%20Regierungsratsbeschluss%20zur%20Entfernung%20hochanf%C3%A4lliger%20Feuerbrand-Wirtspflanzen%20im%20Kanton%20Nidwalden.md) | Regierungsratsbeschluss zur Entfernung hochanfälliger Feuerbrand-Wirtspflanzen im Kanton Nidwalden |  | 2006-01-17 | 2006-01-17 |
+| [821.12](821.12%20Vollzugsverordnung%20%C3%BCber%20die%20kontrollierte%20Ursprungsbezeichnung%20f%C3%BCr%20Weine%20%28Weinverordnung%29.md) | Vollzugsverordnung über die kontrollierte Ursprungsbezeichnung für Weine | Weinverordnung | 2009-01-01 | 2009-01-01 |
