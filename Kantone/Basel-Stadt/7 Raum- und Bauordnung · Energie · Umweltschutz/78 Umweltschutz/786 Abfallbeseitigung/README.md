@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [786.100](786.100%20Abfallverordnung.md) | Abfallverordnung |  | 2000-12-05 | 2000-12-05 |
+| [786.100](786.100%20Abfallverordnung.md) | Abfallverordnung |  | 2000-12-05 | 2009-01-01 |
 | [786.150](786.150%20Verordnung%20%C3%BCber%20Abfallsammlungen%20in%20der%20Stadt%20Basel%20%28ASV%29.md) | Verordnung über Abfallsammlungen in der Stadt Basel | ASV | 2002-08-15 | 2002-08-15 |
 | [786.160](786.160%20Verordnung%20%C3%BCber%20Abfallgeb%C3%BChren.md) | Verordnung über Abfallgebühren |  | 2004-08-22 | 2009-01-01 |
 | [786.300](786.300%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%E2%80%A6%20%28Abfallvereinbarung%20BS%20-%20BL%29.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Abfallbewirtschaftung | Abfallvereinbarung BS - BL | 1998-04-26 | 1998-05-19 |
