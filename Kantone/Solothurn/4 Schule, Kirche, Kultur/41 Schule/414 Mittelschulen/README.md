@@ -17,7 +17,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.11](414.11%20Mittelschulgesetz.md) | Mittelschulgesetz |  | 2007-01-01 | 2007-01-01 ([SO GS 100, 180](https://bgs.so.ch/api/de/change_documents/file_dictionaries/337/pdf_file)) |
+| [414.11](414.11%20Mittelschulgesetz.md) | Mittelschulgesetz |  | 2007-01-01 | 2009-01-01 ([SO GS 103, 124](https://bgs.so.ch/api/de/change_documents/file_dictionaries/585/pdf_file)) |
 | [414.113](414.113%20Mittelschulverordnung.md) | Mittelschulverordnung |  | 2002-08-01 | 2007-01-01 |
 | [414.113.42](414.113.42%20Zahl%20der%20Parallelen%20an%20der%20Lehrerbildungsanstalt%20und%20F%C3%BChrung%20von%20Sonder-%20und%20Umschulungskursen.md) | Zahl der Parallelen an der Lehrerbildungsanstalt und Führung von Sonder- und Umschulungskursen |  | 1987-11-12 | 1989-08-01 |
 | [414.114](414.114%20Verordnung%20%C3%BCber%20die%20gymnasialen%20Maturit%C3%A4tsschulen%20%28Gymnasiumsverordnung%3B%20GymV%29.md) | Verordnung über die gymnasialen Maturitätsschulen | Gymnasiumsverordnung; GymV | 1998-08-01 | 2008-08-01 ([SO GS 103, 42](https://bgs.so.ch/api/de/change_documents/file_dictionaries/563/pdf_file)) |
