@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [560.111](560.111%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition.md) | Vollziehungsverordnung zur Bundesgesetzgebung über Waffen, Waffenzubehör und Munition |  | 2005-09-01 | 2005-09-01 |
+| [560.111](560.111%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition.md) | Vollziehungsverordnung zur Bundesgesetzgebung über Waffen, Waffenzubehör und Munition |  | 2005-09-01 | 2009-01-01 |
