@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [741](741%20Strassenverkehr/) | Strassenverkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="741%20Strassenverkehr/741.1%20Gesetz%20%C3%BCber%20die%20Strassenverkehrsabgaben%20%28SVAG%29.md">741.1</a> Gesetz über die Strassenverkehrsabgaben<br>📄 <a href="741%20Strassenverkehr/741.12%20Regierungsratsbeschluss%20betreffend%20Strassenverkehrsabgaben%20von%20Invaliden.md">741.12</a> Regierungsratsbeschluss betreffend Strassenverkehrsabgaben von Invaliden<br>📄 <a href="741%20Strassenverkehr/741.2%20Verordnung%20des%20Regierungsrates%20zum%20Strassenverkehrsgesetz%20und%20den%20Nebenerlassen.md">741.2</a> Verordnung des Regierungsrates zum Strassenverkehrsgesetz und den Nebenerlassen</details> |
+| [741](741%20Strassenverkehr/) | Strassenverkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="741%20Strassenverkehr/741.1%20Gesetz%20%C3%BCber%20die%20Strassenverkehrsabgaben%20%28SVAG%29.md">741.1</a> Gesetz über die Strassenverkehrsabgaben<br>📄 <a href="741%20Strassenverkehr/741.11%20Strassenverkehrsabgabenverordnung%20%28SVAV%29.md">741.11</a> Strassenverkehrsabgabenverordnung<br>📄 <a href="741%20Strassenverkehr/741.12%20Regierungsratsbeschluss%20betreffend%20Strassenverkehrsabgaben%20von%20Invaliden.md">741.12</a> Regierungsratsbeschluss betreffend Strassenverkehrsabgaben von Invaliden<br>📄 <a href="741%20Strassenverkehr/741.2%20Verordnung%20des%20Regierungsrates%20zum%20Strassenverkehrsgesetz%20und%20den%20Nebenerlassen.md">741.2</a> Verordnung des Regierungsrates zum Strassenverkehrsgesetz und den Nebenerlassen</details> |
 | [742](742%20Eisenbahnen/) | Eisenbahnen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="742%20Eisenbahnen/742.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs%20%28F%C3%B6VG%29.md">742.1</a> Gesetz über die Förderung des öffentlichen Verkehrs<br>📄 <a href="742%20Eisenbahnen/742.11%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs%20%28F%C3%B6VV%29.md">742.11</a> Verordnung des Regierungsrates zum Gesetz über die Förderung des öffentlichen Verkehrs</details> |
 | [743](743%20Seilbahnen/) | Seilbahnen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="743%20Seilbahnen/743.1%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md">743.1</a> Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte</details> |
 | [746](746%20Rohrleitungsanlagen/) | Rohrleitungsanlagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="746%20Rohrleitungsanlagen/746.1%20Verordnung%20zur%20eidgen%C3%B6ssischen%20Rohrleitungsgesetzgebung%20%28RLV%29.md">746.1</a> Verordnung zur eidgenössischen Rohrleitungsgesetzgebung</details> |
