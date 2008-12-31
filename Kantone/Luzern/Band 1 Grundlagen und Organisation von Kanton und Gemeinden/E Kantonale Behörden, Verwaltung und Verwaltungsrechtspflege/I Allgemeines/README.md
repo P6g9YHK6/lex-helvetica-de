@@ -21,4 +21,4 @@
 | [28c](28c%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20individuelle%20statistische%20Dienstleistungen%E2%80%A6%20%28Geb%C3%BChrenverordnung%20Lustat%29.md) | Verordnung über die Gebühren für individuelle statistische Dienstleistungen von Lustat Statistik Luzern | Gebührenverordnung Lustat | 2008-01-01 | 2008-01-01 ([LU 2007-90](https://srl.lu.ch/api/de/change_documents/file_dictionaries/863/pdf_file)) |
 | [28d](28d%20Verordnung%20%C3%BCber%20die%20Bev%C3%B6lkerungsstatistik.md) | Verordnung über die Bevölkerungsstatistik |  | 2007-04-01 | 2008-01-01 |
 | [28m](28m%20Verordnung%20%C3%BCber%20die%20Errichtung%2C%20Organisation%20und%20Finanzierung%20der%20zentralen%20Statistikstelle.md) | Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle |  | 2008-01-01 | 2008-08-01 |
-| [29a](29a%20Geoinformationsverordnung%20%28GIV%29.md) | Geoinformationsverordnung | GIV | 2004-04-01 | 2007-01-01 |
+| [29a](29a%20Geoinformationsverordnung%20%28GIV%29.md) | Geoinformationsverordnung | GIV | 2004-04-01 | 2009-01-01 |
