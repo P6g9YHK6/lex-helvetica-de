@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [805](805%20Verordnung%20%C3%BCber%20die%20Medizinalpersonen%20%28MbV%29.md) | Verordnung über die Medizinalpersonen | MbV | 1995-07-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [806](806%20Verordnung%20%C3%BCber%20die%20Berufe%20der%20Gesundheitspflege%20%28GbV%29.md) | Verordnung über die Berufe der Gesundheitspflege | GbV | 2005-01-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [806a](806a%20Psychotherapeutenverordnung.md) | Psychotherapeutenverordnung |  | 2009-01-01 | 2009-01-01 ([LU 2008-110](https://srl.lu.ch/api/de/change_documents/file_dictionaries/659/pdf_file)) |
+| [806b](806b%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Akupunktur%20und%20anderer%20Methoden%20der%20Komplement%C3%A4rmedizin%20%28NBTV%29.md) | Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin | NBTV | 2009-01-01 | 2009-01-01 ([LU 2008-118](https://srl.lu.ch/api/de/change_documents/file_dictionaries/667/pdf_file)) |
