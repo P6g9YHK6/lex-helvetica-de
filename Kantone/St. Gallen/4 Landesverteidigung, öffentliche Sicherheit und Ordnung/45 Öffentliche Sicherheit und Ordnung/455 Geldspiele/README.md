@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [455.3](455.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6%20%28GSK%29.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK) |  | 2006-01-24 | 2006-01-24 |
 | [455.30](455.30%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20zum%20Gesamtschweizerischen%20Geldspielkonkordat%20%28GSK%29.md) | Regierungsbeschlusses über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK) |  | 2005-05-24 | 2005-05-24 |
 | [455.31](455.31%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat (GSK) | GSK | 2006-07-01 | 2006-07-01 |
+| [455.315](455.315%20Verordnung%20%C3%BCber%20den%20Sportfonds.md) | Verordnung über den Sportfonds |  | 2009-01-01 | 2009-01-01 |
