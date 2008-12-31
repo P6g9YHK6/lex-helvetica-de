@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [455.101](455.101%20Vollzugsverordnung%20zum%20Tierschutzgesetz.md) | Vollzugsverordnung zum Tierschutzgesetz |  | 2004-04-01 | 2004-04-01 |
+| [455.101](455.101%20Vollzugsverordnung%20zum%20Tierschutzgesetz.md) | Vollzugsverordnung zum Tierschutzgesetz |  | 2004-04-01 | 2009-01-01 |
