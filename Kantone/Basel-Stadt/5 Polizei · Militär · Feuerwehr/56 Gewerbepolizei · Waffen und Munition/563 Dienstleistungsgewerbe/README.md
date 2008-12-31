@@ -11,7 +11,7 @@
 | [563.100](563.100%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20%28Gastgewerbegesetz%29.md) | Gesetz über das Gastgewerbe | Gastgewerbegesetz | 2005-06-01 | 2008-02-01 |
 | [563.110](563.110%20Verordnung%20zum%20Gastgewerbegesetz.md) | Verordnung zum Gastgewerbegesetz |  | 2005-07-17 | 2009-01-01 |
 | [563.130](563.130%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20gebrannten%20Wasser.md) | Verordnung zum Bundesgesetz über die gebrannten Wasser |  | 2005-07-17 | 2009-01-01 |
-| [563.150](563.150%20Reglement%20%C3%BCber%20den%20F%C3%A4higkeitsausweis%20und%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Wirtefachpr%C3%BCfung%20%28Pr%C3%BCfungsreglement%29.md) | Reglement über den Fähigkeitsausweis und über die Durchführung der Wirtefachprüfung (Prüfungsreglement) | Prüfungsreglement | 2005-06-01 | 2005-06-01 |
+| [563.150](563.150%20Reglement%20%C3%BCber%20den%20F%C3%A4higkeitsausweis%20und%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Wirtefachpr%C3%BCfung%20%28Pr%C3%BCfungsreglement%29.md) | Reglement über den Fähigkeitsausweis und über die Durchführung der Wirtefachprüfung (Prüfungsreglement) | Prüfungsreglement | 2005-06-01 | 2009-01-01 |
 | [563.170](563.170%20Geb%C3%BChrenverordnung%20zum%20Gastgewerbegesetz%20%28GebVGGG%29.md) | Gebührenverordnung zum Gastgewerbegesetz | GebVGGG | 2005-06-01 | 2006-07-02 |
 | [563.200](563.200%20Gesetz%20betreffend%20das%20Erbringen%20von%20Taxidienstleistungen%20%28Taxigesetz%29.md) | Gesetz betreffend das Erbringen von Taxidienstleistungen | Taxigesetz | 1997-01-01 | 1997-01-01 |
 | [563.210](563.210%20Verordnung%20zum%20Taxigesetz%20%28Taxiverordnung%29.md) | Verordnung zum Taxigesetz | Taxiverordnung | 1997-01-01 | 2006-12-14 |
