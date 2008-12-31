@@ -3,7 +3,7 @@ canton: "BL"
 nr: "930"
 title: "Spitalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/930"
-version_date: "2008-01-01"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "2011-11-17"
 in_force_since: "2006-01-01"
@@ -15,8 +15,8 @@ source_format: "pdf"
 | SGS-Nr. | 930 |
 | GS-Nr. | 26.187 |
 | Erlass-Datum | 24. Juni 1976 |
-| In Kraft seit | 1. Januar 1977 |
-| Inkrafttreten der letzten Änderung | 1. Januar 2008 |
+| In Kraft seit | 1. Januar 1977 1. Januar 2009 |
+| Inkrafttreten der letzten Änderung | Im Zusammenhang mit dem Gesundheitsgesetz bzw. LRV 2007-151 vom 21. Februar 2008 |
 
 Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft 1
 
@@ -44,19 +44,20 @@ Der Kanton ermöglicht die Behandlung und Pflege seiner Einwohnerinnen und Einwo
 
 a. Bau und Betrieb kantonaler Spitäler, Kliniken, Heime und Institute;
 
-...[^art_2-1] b.
+b. ...[^art_2-1]
 
-c.[^art_2-2] Abschluss von Verträgen mit anderen Kantonen, mit Spitälern, Kliniken, Heimen, Instituten und Anstalten der Gesundheitsvor- und -fürsorge, der Eingliederung und Rehabilitierung über Patientenaufnahme, medizinische Dienste und über Beitragsleistungen sowie von Verträgen über Schulen für Berufe im Gesundheitswesen;
+c.[^art_2-2] Abschluss von Verträgen mit anderen Kantonen, mit Spitälern, Kliniken, Heimen, Instituten und Anstalten der Gesundheitsvor- und -fürsorge, der Eingliederung und Rehabilitierung über Patientenaufnahme, medizinische Dienste und über Beitragsleistungen;
 
-d. Schaffung und Betrieb von Ausbildungsstätten für Berufe im Gesundheitswesen.
+d.[^art_2-3] Förderung des Nachwuchses für die Berufe im Gesundheitswesen.
 
 <sup>2</sup> Er kann Beiträge leisten an Grundlagenbeschaffung, Lehre und Forschung auf dem Gebiet der Gesundheitsvor- und -fürsorge.
 
-<sup>3</sup> Er beteiligt sich an der Regionalen Spitalplanung. Der Regierungsrat beschliesst die nach dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung in Art. 39 geforderte bedarfsgerechte Spitalplanung und die Spitalliste.[^art_2-3] 2
+<sup>3</sup> Er beteiligt sich an der Regionalen Spitalplanung. Der Regierungsrat beschliesst die nach dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung in Art. 39 geforderte bedarfsgerechte Spitalplanung und die Spitalliste.[^art_2-4] 2
 
 [^art_2-1]: Aufgehoben am 20. Oktober 2005 (GS 35.840), mit Wirkung ab 1. Januar 2006.
-[^art_2-2]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
-[^art_2-3]: Fassung vom 25. März 1996 (GS 32.477),rückwirkend  in Kraft seit 1. Januar 1996.
+[^art_2-2]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+[^art_2-3]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+[^art_2-4]: Fassung vom 25. März 1996 (GS 32.477),rückwirkend  in Kraft seit 1. Januar 1996.
 
 ## II.[^ii_1_kantonsspitäler_und_kantonale_psych-1] Kantonsspitäler und Kantonale Psychiatrische Dienste
 
@@ -108,9 +109,7 @@ In den Kantonsspitälern und den Kantonalen Psychiatrischen Diensten wird klinis
 
 ### § 5 Kostendeckung <a id="art-5"></a>
 
-<sup>1</sup> Die Betriebskosten werden gedeckt durch: 3
-
-a. Patienten und/oder deren Garanten;
+<sup>1</sup> Die Betriebskosten werden gedeckt durch: a. Patienten und/oder deren Garanten;
 
 b. den Kanton;
 
@@ -150,9 +149,9 @@ Die Führungsstruktur der einzelnen Kantonsspitäler und der Kantonalen Psychiat
 
 <sup>1</sup> Als Chefärztinnen oder Chefärzte und Leitende Ärztinnen oder Leitende Ärzte werden in der Regel Ärztinnen oder Ärzte mit eidgenössischem Diplom angestellt.[^art_10-2]
 
-<sup>2</sup> …[^art_10-3]
+<sup>2</sup> ...[^art_10-3] 4
 
-<sup>3</sup> Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte müssen in der Regel das eidgenössische Diplom besitzen.
+Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte müssen in der Regel das eidgenössische Diplom besitzen.
 
 [^art_10-1]: Fassung vom 25. September 1997 (GS 32.1029), in Kraft seit 1. April 1998.
 [^art_10-2]: Fassung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
@@ -192,13 +191,15 @@ c. zur Finanzierung von Personalanlässen der Kliniken, Abteilungen, Institute u
 
 <sup>4</sup> Bei Abteilungen, die von Leitenden Ärztinnen oder Leitenden Ärzten geführt werden, entscheiden die Leitenden Ärztinnen oder Leitenden Ärzte über die Verwendung der Mittel.
 
-<sup>5</sup> Die Kaderarztfonds können als Ganzes auf Stufe Kantonsspitäler oder Kantonale Psychiatrische Dienste oder einzeln auf Stufe Klinik, Abteilung, Institut oder Dienst geführt werden.
+<sup>5</sup> Die Kaderarztfonds können als Ganzes auf Stufe Kantonsspitäler oder Kantonale Psychiatrische Dienste oder einzeln auf Stufe Klinik, Abteilung, Institut oder Dienst geführt werden. 5
 
-<sup>6</sup> Der Regierungsrat regelt die Bewirtschaftung der Fonds. 5
+Der Regierungsrat regelt die Bewirtschaftung der Fonds.
 
 [^art_10b-1]: Ergänzung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
 
-## III. Patienten
+## III.[^iii_1_rechte_und_pflichten_der_patientin-1] Rechte und Pflichten der Patientinnen und Patienten
+
+[^iii_1_rechte_und_pflichten_der_patientin-1]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
 
 ### § 11 Aufnahme <a id="art-11"></a>
 
@@ -216,17 +217,47 @@ Notfälle dürfen nicht abgewiesen werden.
 
 [^art_12a-1]: Aufgehoben am 7. Februar 2002 (GS 34.512), mit Wirkung ab 1. Januar 2003
 
-### § 13 Rechte der Patienten <a id="art-13"></a>
+### § 12b[^art_12b-1] Information <a id="art-12b"></a>
 
-<sup>1</sup> Die Patienten haben das Recht auf eine ihrer Krankheit angemessene ärztliche und pflegerische Behandlung.
+Die kantonalen Krankenhäuser informieren die Patientinnen und Patienten bzw. ihre gesetzlichen Vertreter und die Angehörigen in geeigneter und verständlicher Weise über ihre Recht und Pflichten, den Spitalbetrieb und die Hausordnung.
 
-<sup>2</sup> Die Patienten haben das Recht auf den Schutz ihrer Persönlichkeit. Beim klinischen Unterricht ist angemessene Rücksicht auf die Privatsphäre der Patienten zu nehmen.
+[^art_12b-1]: Ergänzung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
 
-### § 14 Obduktion, Transplantation <a id="art-14"></a>
+### § 13[^art_13-1] Lehre und Forschung <a id="art-13"></a>
 
-Der Regierungsrat kann Vorschriften für Obduktionen und Transplantationen erlassen.
+<sup>1</sup> Für den Einbezug in Lehrveranstaltungen bedarf es der ausdrücklichen Zustimmung der Patientin oder des Patienten
+
+<sup>2</sup> Die Zustimmung zum ordentlichen klinischen Unterricht am Krankenbett wird vermutet.
+
+<sup>3</sup> Für Forschungsvorhaben an Menschen und an Verstorbenen ist die Zustimmung der Ethikkommission einzuholen.
+
+[^art_13-1]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+
+### § 14[^art_14-1] Obduktionen <a id="art-14"></a>
+
+<sup>1</sup> Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person vor ihrem Tod im Zustand der Urteilsfähigkeit oder nach ihrem Tod die nächsten Angehörigen ausdrücklich eingewilligt haben.
+
+<sup>2</sup> Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden zur Aufdeckung strafbarer Handlungen und durch die Direktion zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine Krankheit, die eine Gefahr für die Allgemeinheit darstellt.
+
+[^art_14-1]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+
+### § 14a[^art_14a-1] Besuch <a id="art-14a"></a>
+
+<sup>1</sup> Jede Patientin und jeder Patient hat das Recht, Besuch zu empfangen oder sich Besuche zu verbitten.
+
+<sup>2</sup> Die Besucher haben den Willen des Patienten zu beachten und auf den Spitalbetrieb Rücksicht zu nehmen.
+
+<sup>3</sup> Das Besuchsrecht kann aus medizinischen oder betrieblichen Gründen eingeschränkt werden.
+
+[^art_14a-1]: Ergänzung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+
+### § 14b[^art_14b-1] Ausführungsbestimmungen <a id="art-14b"></a>
+
+Der Regierungsrat erlässt Ausführungsbestimmungen über die Rechte und Pflichten der Patientinnen und Patienten.
 
 bis
+
+[^art_14b-1]: Ergänzung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
 
 ## III. Universitäts-Kinderspital beider Basel[^iii_universitäts_kinderspital_beider_bas-1]
 
@@ -238,9 +269,9 @@ bis
 
 <sup>2</sup> Das Universitäts-Kinderspital beider Basel ist eine von den Kantonen Basel- Stadt und Basel-Landschaft getragene öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und dem Recht auf Selbstverwaltung. Es hat Sitz in Liestal.
 
-<sup>3</sup> Durch Staatsvertrag können weitere Kantone an der Trägerschaft des Universitäts-Kinderspitals beteiligt werden. 6
+<sup>3</sup> Durch Staatsvertrag können weitere Kantone an der Trägerschaft des Universitäts-Kinderspitals beteiligt werden.
 
-Die Regierungen der Trägerkantone führen gemeinsam die Aufsicht über das Universitäts-Kinderspital.[^art_15a-2]
+<sup>4</sup> Die Regierungen der Trägerkantone führen gemeinsam die Aufsicht über das Universitäts-Kinderspital.[^art_15a-2]
 
 <sup>5</sup> Das verfassungsmässige Oberaufsichtsrecht der Parlamente der Trägerkantone bleibt gewährleistet.[^art_15a-3]
 
@@ -250,7 +281,9 @@ Die Regierungen der Trägerkantone führen gemeinsam die Aufsicht über das Univ
 
 ### § 15b[^art_15b-1] Leistungsauftrag, Beiträge des Kantons <a id="art-15b"></a>
 
-<sup>1</sup> Der Landrat bewilligt mit dem Voranschlag des Kantons globale, auf ein oder mehrere Jahre festgelegte Beiträge an die Betriebs- und Investitionskosten des Universitäts-Kinderspitals sowie an die Kosten von Lehre und Forschung.
+<sup>1</sup> Der Landrat bewilligt mit dem Voranschlag des Kantons globale, auf ein oder 7
+
+mehrere Jahre festgelegte Beiträge an die Betriebs- und Investitionskosten des Universitäts-Kinderspitals sowie an die Kosten von Lehre und Forschung.
 
 <sup>2</sup> Grundlagen sind Leistungsaufträge der Regierungen der Trägerkantone sowie Budget, Finanz- und Investitionsplan des Universitäts-Kinderspitals.
 
@@ -282,7 +315,7 @@ b. Die Modalitäten von Leistungsauftrag, Globalbeiträgen, Controlling und Beri
 
 c. die Rechnungsrevision;
 
-d. die Nutzung von staatlichen Liegenschaften durch das Universitäts-Kinderspital; 7
+d. die Nutzung von staatlichen Liegenschaften durch das Universitäts-Kinderspital;
 
 e. die Grundzüge der Spitalorganisation, einschliesslich der öffentlich-rechtlichen Arbeitsverhältnisse für das Personal;
 
@@ -292,7 +325,7 @@ f. das Rechtsschutzverfahren für Patientinnen und Patienten und ihre Angehörig
 
 ### § 15e[^art_15e-1] Steuerfreiheit <a id="art-15e"></a>
 
-Das Universitäts-Kinderspital ist von allen kantonalen und kommunalen Steuern befreit.
+Das Universitäts-Kinderspital ist von allen kantonalen und kommunalen Steuern befreit. 8
 
 [^art_15e-1]: Ergänzung vom 11. Juni 1998 (GS 33.268), in Kraft seit 1. Januar 1999.
 
@@ -314,7 +347,7 @@ Letztinstanzliche Verfügungen und Entscheide der Organe des Universitäts- Kind
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Be-
 
-<sup>4</sup> stimmungen, insbesondere das Gesetz vom 24. Januar 1957 über das Spitalwesen, aufgehoben.
+<sup>3</sup> stimmungen, insbesondere das Gesetz vom 24. Januar 1957 über das Spitalwesen, aufgehoben.
 
 ### § 18 Ergänzung und Änderung bisherigen Rechts <a id="art-18"></a>
 
@@ -327,13 +360,11 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Be-
 
 ### § 19 Verhältnis zu anderen Erlassen <a id="art-19"></a>
 
-Wird in anderen Erlassen auf Bestimmungen hingewiesen, welche durch dieses 8
-
-Gesetz aufgehoben werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
+Wird in anderen Erlassen auf Bestimmungen hingewiesen, welche durch dieses Gesetz aufgehoben werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
 ### § 19a[^art_19a-1] Übergangsbestimmung zur Änderung vom 12. Dezember 2007 <a id="art-19a"></a>
 
-Die bisherigen vertraglichen Regelungen mit den Chefärztinnen und Chefärzten sowie den Leitenden Ärztinnen und Leitenden Ärzten betreffend Aufgaben, Verantwortung und Kompetenzen sowie betreffend den Umfang der privatärztlichen Tätigkeit und deren Abgeltung treten mit dem Inkrafttreten dieser Änderung ausser Kraft.
+Die bisherigen vertraglichen Regelungen mit den Chefärztinnen und Chefärzten sowie den Leitenden Ärztinnen und Leitenden Ärzten betreffend Aufgaben, Verantwortung und Kompetenzen sowie betreffend den Umfang der privatärztlichen Tätigkeit und deren Abgeltung treten mit dem Inkrafttreten dieser Änderung ausser Kraft. 9
 
 [^art_19a-1]: Ergänzung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
 
@@ -343,4 +374,4 @@ Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_20-1]
 
 [^art_20-1]: Durch LRB vom 28. Oktober 1976 auf den 1. Januar 1977 in Kraft gesetzt.
 
-<sup>4</sup> GS 21.185
+<sup>3</sup> GS 21.185
