@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [910.124](910.124%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Mindestanforderungen%20an%20die%20Kontrolle%20der%20gesch%C3%BCtzten%E2%80%A6.md) | Verordnung des WBF vom 11. Juni 1999 über die Mindestanforderungen an die Kontrolle der geschützten Ursprungsbezeichnungen und geografischen Angaben (Verordnung über die Kontrolle der GUB und GGA) |  | 1999-07-01 | 2008-01-01 ([AS 2007 6115](https://fedlex.data.admin.ch/eli/oc/2007/816)) |
 | [910.13](910.13%20Verordnung%20%C3%BCber%20die%20Direktzahlungen%20an%20die%20Landwirtschaft%20%28Direktzahlungsverordnung%2C%20DZV%29%20%281998%29.md) | Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) | DZV | 1999-01-01 | 2008-10-01 ([AS 2008 3777](https://fedlex.data.admin.ch/eli/oc/2008/511)) |
 | [910.132.4](910.132.4%20Verordnung%20des%20WBF%20%C3%BCber%20Ethoprogramme%20%28Ethoprogrammverordnung%29.md) | Verordnung des WBF vom 25. Juni 2008 über Ethoprogramme (Ethoprogrammverordnung) |  | 2008-10-01 | 2008-10-01 ([AS 2008 3785](https://fedlex.data.admin.ch/eli/oc/2008/512)) |
-| [910.133](910.133%20Verordnung%20%C3%BCber%20S%C3%B6mmerungsbeitr%C3%A4ge%20%28S%C3%B6mmerungsbeitragsverordnung%2C%20S%C3%B6BV%29%20%282000%29.md) | Verordnung vom 29. März 2000 über Sömmerungsbeiträge (Sömmerungsbeitragsverordnung, SöBV) | SöBV | 2000-05-01 | 2005-08-01 ([AS 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
 | [910.133.2](910.133.2%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Bewirtschaftung%20von%20S%C3%B6mmerungsbetrieben.md) | Verordnung des BLW vom 29. März 2000 über die Bewirtschaftung von Sömmerungsbetrieben |  | 2000-05-01 | 2004-05-01 ([AS 2004 2087](https://fedlex.data.admin.ch/eli/oc/2004/240)) |
 | [910.14](910.14%20Verordnung%20%C3%BCber%20die%20regionale%20F%C3%B6rderung%20der%20Qualit%C3%A4t%20und%20der%20Vernetzung%E2%80%A6%20%28%C3%96ko-Qualit%C3%A4tsverordnung%2C%20%C3%96QV%29.md) | Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung, ÖQV) | ÖQV | 2001-05-01 | 2008-01-01 ([AS 2007 6157](https://fedlex.data.admin.ch/eli/oc/2007/819)) |
 | [910.15](910.15%20Verordnung%20%C3%BCber%20die%20Koordination%20der%20Inspektionen%20auf%E2%80%A6%20%28Inspektionskoordinationsverordnung%2C%20VKIL%29%20%282007%29.md) | Verordnung vom 14. November 2007 über die Koordination der Inspektionen auf Landwirtschaftsbetrieben (Inspektionskoordinationsverordnung, VKIL) | VKIL | 2008-01-01 | 2008-01-01 ([AS 2007 6167](https://fedlex.data.admin.ch/eli/oc/2007/820)) |
