@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [421.000](421.000%20Gesetz%20f%C3%BCr%20die%20Volksschulen%20des%20Kantons%20Graub%C3%BCnden%20%28Volksschulgesetz%2C%20VSG%29.md) | Gesetz für die Volksschulen des Kantons Graubünden | Volksschulgesetz, VSG | 2006-01-01 | 2008-09-01 |
+| [421.000](421.000%20Gesetz%20f%C3%BCr%20die%20Volksschulen%20des%20Kantons%20Graub%C3%BCnden%20%28Volksschulgesetz%2C%20VSG%29.md) | Gesetz für die Volksschulen des Kantons Graubünden | Volksschulgesetz, VSG | 2006-01-01 | 2009-01-01 |
 | [421.010](421.010%20Verordnung%20zum%20Volksschulgesetz%20%28Volksschulverordnung%2C%20VSV%29.md) | Verordnung zum Volksschulgesetz | Volksschulverordnung, VSV | 2002-08-01 | 2002-08-01 |
 | [421.015](421.015%20Verordnung%20f%C3%BCr%20die%20F%C3%BChrung%20und%20Organisation%20der%20Volksschul-Oberstufe.md) | Verordnung für die Führung und Organisation der Volksschul-Oberstufe |  | 1998-12-01 | 1998-12-01 |
 | [421.020](421.020%20Verordnung%20zur%20Organisation%20von%20Kleinklassen.md) | Verordnung zur Organisation von Kleinklassen |  | 2004-10-01 | 2004-10-01 |
@@ -24,7 +24,7 @@
 | [421.300](421.300%20Verordnung%20%C3%BCber%20die%20Subventionierung%20von%20Schul-%20und%20Schulsportanlagen%20%28Schulbauverordnung%29.md) | Verordnung über die Subventionierung von Schul- und Schulsportanlagen | Schulbauverordnung | 2004-04-01 | 2004-04-01 |
 | [421.310](421.310%20Verordnung%20%C3%BCber%20den%20Verzicht%20auf%20Beitr%C3%A4ge%20an%20Schul-%20und%20Schulsportanlagen%20im%20Volksschulbereich.md) | Verordnung über den Verzicht auf Beiträge an Schul- und Schulsportanlagen im Volksschulbereich |  | 2005-01-01 | 2008-01-01 |
 | [421.350](421.350%20Verordnung%20%C3%BCber%20die%20Fort-%20und%20Weiterbildung%20von%20Lehrpersonen%20der%20Volksschule%20und%20des%20Kindergartens.md) | Verordnung über die Fort- und Weiterbildung von Lehrpersonen der Volksschule und des Kindergartens |  | 2001-08-01 | 2001-08-01 |
-| [421.400](421.400%20Verordnung%20%C3%BCber%20die%20Schulaufsicht%20im%20Kanton%20Graub%C3%BCnden.md) | Verordnung über die Schulaufsicht im Kanton Graubünden |  | 2004-08-01 | 2004-08-01 |
+| [421.400](421.400%20Verordnung%20%C3%BCber%20die%20Schulaufsicht%20im%20Kanton%20Graub%C3%BCnden.md) | Verordnung über die Schulaufsicht im Kanton Graubünden |  | 2004-08-01 | 2009-01-01 |
 | [421.600](421.600%20Verordnung%20%C3%BCber%20die%20Versicherungsleistungen%20f%C3%BCr%20die%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%E2%80%A6.md) | Verordnung über die Versicherungsleistungen für die Schülerinnen und Schüler und für die Lehrpersonen |  | 2001-08-01 | 2001-08-01 |
 | [421.800](421.800%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst.md) | Verordnung über den schulärztlichen Dienst |  | 2005-08-01 | 2007-01-01 |
 | [421.850](421.850%20Verordnung%20%C3%BCber%20die%20Schulzahnpflege.md) | Verordnung über die Schulzahnpflege |  | 2002-05-21 | 2007-08-01 |
