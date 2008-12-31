@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -16,7 +16,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [823.312](823.312%20Verordnung%20%C3%BCber%20Bundesbeitr%C3%A4ge%20zur%20F%C3%B6rderung%20von%20Technologie%20und%20Innovation.md) | Verordnung vom 17. Dezember 1982 über Bundesbeiträge zur Förderung von Technologie und Innovation |  | 1983-02-01 | 2005-07-16 ([AS 2005 3031](https://fedlex.data.admin.ch/eli/oc/2005/479)) |
-| [823.32](823.32%20Bundesgesetz%20%C3%BCber%20die%20Bildung%20von%20Arbeitsbeschaffungsreserven%20der%20privaten%20Wirtschaft.md) | Bundesgesetz vom 3. Oktober 1951 über die Bildung von Arbeitsbeschaffungsreserven der privaten Wirtschaft |  | 1952-01-25 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [823.321](823.321%20Verordnung%20%C3%BCber%20die%20Arbeitsbeschaffungsreserven.md) | Verordnung vom 11. März 1952 über die Arbeitsbeschaffungsreserven |  | 1952-03-20 | 1999-12-01 ([AS 1999 3601](https://fedlex.data.admin.ch/eli/oc/1999/518)) |
 | [823.33](823.33%20Bundesgesetz%20%C3%BCber%20die%20Bildung%20steuerbeg%C3%BCnstigter%20Arbeitsbeschaffungsreserven%20%28ABRG%29.md) | Bundesgesetz vom 20. Dezember 1985 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRG) | ABRG | 1988-10-01 | 2008-07-01 ([AS 2008 2893](https://fedlex.data.admin.ch/eli/oc/2008/397)) |
 | [823.331](823.331%20Verordnung%20%C3%BCber%20die%20Bildung%20steuerbeg%C3%BCnstigter%20Arbeitsbeschaffungsreserven%20%28ABRV%29.md) | Verordnung vom 9. August 1988 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRV) | ABRV | 1988-10-01 | 2004-01-01 ([AS 2004 3435](https://fedlex.data.admin.ch/eli/oc/2004/453)) |
