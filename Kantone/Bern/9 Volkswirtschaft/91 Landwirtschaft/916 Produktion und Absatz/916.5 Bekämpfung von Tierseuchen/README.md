@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.51](916.51%20Kantonale%20Tierseuchenverordnung%20%28KTSV%29.md) | Kantonale Tierseuchenverordnung | KTSV | 2006-08-15 | 2006-08-15 |
+| [916.51](916.51%20Kantonale%20Tierseuchenverordnung%20%28KTSV%29.md) | Kantonale Tierseuchenverordnung | KTSV | 2006-08-15 | 2009-01-01 |
