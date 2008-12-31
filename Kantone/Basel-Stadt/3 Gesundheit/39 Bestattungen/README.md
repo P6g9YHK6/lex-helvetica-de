@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [390.100](390.100%20Bestattungsgesetz%20%28BestG%29.md) | Bestattungsgesetz | BestG | 1997-01-05 | 1997-01-05 |
-| [390.110](390.110%20Bestattungsverordnung%20%28BestV%29.md) | Bestattungsverordnung | BestV | 2000-11-28 | 2006-12-10 |
+| [390.110](390.110%20Bestattungsverordnung%20%28BestV%29.md) | Bestattungsverordnung | BestV | 2000-11-28 | 2009-01-01 |
 | [390.500](390.500%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20im%20Bestattungswesen.md) | Verordnung über Gebühren im Bestattungswesen |  | 2004-12-19 | 2006-12-14 |
 | [390.720](390.720%20Vertrag%20betreffend%20die%20Kremation%20von%20Leichen%20aus%20dem%20Kanton%20Basel-Landschaft%20und%20die%20Abdankung%E2%80%A6.md) | Vertrag betreffend die Kremation von Leichen aus dem Kanton Basel-Landschaft und die Abdankung im Krematorium der Stadt Basel zwischen dem Kanton Basel-Stadt, vertreten durch seinen Regierungsrat, handelnd aufgrund von § 17 des Gesetzes betreffend die Bestattungen, und dem Kanton Basel-Landschaft namens dessen Gemeinden, vertreten durch den Regierungsrat, handelnd aufgrund seines Aufsichtsrechtes gemäss § 1 des Gesetzes über das Begräbniswesen [1] |  | 1975-01-29 | 1975-01-29 |
 | [390.740](390.740%20Vertrag%20betreffend%20die%20Kremation%20von%20Leichen%20aus%20der%20Gemeinde%20Dornach%20im%20Krematorium%20der%20Stadt%20Basel%E2%80%A6.md) | Vertrag betreffend die Kremation von Leichen aus der Gemeinde Dornach im Krematorium der Stadt Basel zwischen dem Kanton Basel-Stadt, vertreten durch das Sanitätsdepartement [1] , und der Gemeinde Dornach (Kanton Solothurn), vertreten durch ihren Gemeinderat [2] |  | 1992-04-01 | 1992-04-01 |
