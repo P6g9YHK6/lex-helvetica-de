@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -12,12 +12,11 @@
 | [551.101](551.101%20Verordnung%20%C3%BCber%20die%20kriminalpolizeiliche%20Aufgabenteilung.md) | Verordnung über die kriminalpolizeiliche Aufgabenteilung |  | 2006-01-01 | 2006-01-01 |
 | [551.102](551.102%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20gemeindepolizeiliche%20Aufgaben%20%28VEGPA%29.md) | Verordnung über die Entschädigung für gemeindepolizeiliche Aufgaben | VEGPA | 2006-01-01 | 2006-01-01 |
 | [551.103](551.103%20Verordnung%20%C3%BCber%20das%20Polizei-Informationssystem%20POLIS%20%28POLIS-Verordnung%29.md) | Verordnung über das Polizei-Informationssystem POLIS | POLIS-Verordnung | 2006-05-01 | 2008-10-01 |
-| [551.11](551.11%20Kantonspolizeiverordnung%20%28KapoV%29.md) | Kantonspolizeiverordnung | KapoV | 2001-01-01 | 2001-01-01 |
+| [551.11](551.11%20Kantonspolizeiverordnung%20%28KapoV%29.md) | Kantonspolizeiverordnung | KapoV | 2001-01-01 | 2009-01-01 |
 | [551.111](551.111%20Dienstreglement%20f%C3%BCr%20das%20kantonale%20Polizeikorps.md) | Dienstreglement für das kantonale Polizeikorps |  | 2006-05-01 | 2006-05-01 |
 | [551.112](551.112%20Verordnung%20%C3%BCber%20die%20erkennungsdienstliche%20Behandlung%20von%20Personen.md) | Verordnung über die erkennungsdienstliche Behandlung von Personen |  | 2006-01-01 | 2006-01-01 |
-| [551.12](551.12%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Beförderungen bei der Kantonspolizei |  | 2006-05-01 | 2006-05-01 |
-| [551.121](551.121%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderungen%20bei%20der%20Flughafen-Sicherheitspolizei.md) | Reglement über die Beförderungen bei der Flughafen-Sicherheitspolizei |  | 2006-05-01 | 2006-05-01 |
-| [551.131](551.131%20Reglement%20%C3%BCber%20die%20Zulagen%20und%20Entsch%C3%A4digungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei |  | 2006-05-01 | 2006-05-01 |
+| [551.12](551.12%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Beförderungen bei der Kantonspolizei |  | 2006-05-01 | 2009-01-01 |
+| [551.131](551.131%20Reglement%20%C3%BCber%20die%20Zulagen%20und%20Entsch%C3%A4digungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei |  | 2006-05-01 | 2009-01-01 |
 | [551.137](551.137%20Verordnung%20%C3%BCber%20die%20Kostentragung%20bei%20Krankheit%20und%20Unfall%20von%20Angeh%C3%B6rigen%E2%80%A6%20%28Heilungskostenverordnung%29.md) | Verordnung über die Kostentragung bei Krankheit und Unfall von Angehörigen der Kantonspolizei | Heilungskostenverordnung | 2006-05-01 | 2007-01-01 |
 | [551.15](551.15%20Verordnung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantons-%20und%20der%20Gemeindepolizei%20zur%20Aufrechterhaltung%E2%80%A6.md) | Verordnung über die Zusammenarbeit der Kantons- und der Gemeindepolizei zur Aufrechterhaltung von Ruhe und Ordnung |  | 2006-05-01 | 2006-05-01 |
 | [551.151](551.151%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%20und%20dem%20Stadtrat%20von%20Winterthur%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zürich und dem Stadtrat von Winterthur über die Ausübung der Kriminalpolizei und der politischen Polizei auf dem Gebiet der Stadt Winterthur |  | 1943-12-30 | 1943-12-30 |
