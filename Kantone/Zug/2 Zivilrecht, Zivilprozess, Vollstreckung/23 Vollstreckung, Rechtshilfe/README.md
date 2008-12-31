@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [231.1](231.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG SchKG | 1997-01-01 | 1997-01-01 |
+| [231.1](231.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG SchKG | 1997-01-01 | 2009-01-01 |
 | [231.11](231.11%20Verordnung%20der%20Justizkommission%20des%20Obergerichts%20%C3%BCber%20die%20Pr%C3%BCfung%20der%20Betreibungsbeamten.md) | Verordnung der Justizkommission des Obergerichts über die Prüfung der Betreibungsbeamten |  | 1998-06-26 | 1998-06-26 |
 | [231.12](231.12%20Verordnung%20%C3%BCber%20die%20zust%C3%A4ndige%20kantonale%20Beh%C3%B6rde%20gem%C3%A4ss%20Art.%20230a%20Abs.%203%20SchKG.md) | Verordnung über die zuständige kantonale Behörde gemäss Art. 230a Abs. 3 SchKG |  | 2005-06-18 | 2005-06-18 ([ZG 28/105](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/110/pdf_file)) |
 | [231.3](231.3%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche |  | 1973-12-28 | 1973-12-28 |

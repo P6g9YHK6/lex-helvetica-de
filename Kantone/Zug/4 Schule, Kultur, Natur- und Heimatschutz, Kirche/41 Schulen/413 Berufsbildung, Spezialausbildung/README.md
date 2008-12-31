@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.11](413.11%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Berufsbildung%E2%80%A6%20%28EG%20Berufsbildung%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen | EG Berufsbildung | 2002-01-01 | 2006-08-01 |
+| [413.11](413.11%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Berufsbildung%E2%80%A6%20%28EG%20Berufsbildung%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen | EG Berufsbildung | 2002-01-01 | 2009-01-01 |
 | [413.111](413.111%20Ausf%C3%BChrungsbestimmungen%201%20zum%20Einf%C3%BChrungsgesetz%20Berufsbildung.md) | Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung |  | 2003-01-01 | 2008-06-01 |
 | [413.112](413.112%20Ausf%C3%BChrungsbestimmungen%202%20zum%20Einf%C3%BChrungsgesetz%20Berufsbildung%20%28Regelung%20des%20Qualifikationsverfahrens%29.md) | Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens) |  | 2005-08-01 | 2008-06-01 |
 | [413.113](413.113%20Ausf%C3%BChrungsbestimmungen%203%20zum%20Einf%C3%BChrungsgesetz%20Berufsbildung%20%28Pr%C3%BCfungs-%20und%20Promotionsreglement%E2%80%A6.md) | Ausführungsbestimmungen 3 zum Einführungsgesetz Berufsbildung (Prüfungs- und Promotionsreglement für die Berufsmaturität am Gewerblich-industriellen Bildungszentrum und am Kaufmännischen Bildungszentrum) |  | 2005-08-01 | 2007-08-01 ([ZG 29/74](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/316/pdf_file)) |
