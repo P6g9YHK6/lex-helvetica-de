@@ -21,6 +21,6 @@
 | [211.600](211.600%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28kVaV%29.md) | Verordnung über die amtliche Vermessung | kVaV | 2006-07-01 | 2006-07-01 |
 | [211.605](211.605%20Verordnung%20%C3%BCber%20Geoinformation.md) | Verordnung über Geoinformation |  | 2006-07-01 | 2006-07-01 |
 | [211.610](211.610%20Verordnung%20betreffend%20die%20Grundbucheinf%C3%BChrung%20im%20Kanton%20Wallis.md) | Verordnung betreffend die Grundbucheinführung im Kanton Wallis |  | 1966-11-01 | 1966-11-01 |
-| [211.611](211.611%20Kantonale%20Grundbuchverordnung%20%28kGBV%29.md) | Kantonale Grundbuchverordnung | kGBV | 2006-01-01 | 2006-01-01 |
+| [211.611](211.611%20Kantonale%20Grundbuchverordnung%20%28kGBV%29.md) | Kantonale Grundbuchverordnung | kGBV | 2006-01-01 | 2009-01-01 |
 | [211.612](211.612%20Beschluss%20betreffend%20das%20einzuschlagende%20Verfahren%20in%20Bezug%20auf%20Bereinigung%20der%20dinglichen%20Rechte%E2%80%A6%20%281929%29.md) | Beschluss betreffend das einzuschlagende Verfahren in Bezug auf Bereinigung der dinglichen Rechte anlässlich der Einführung des Grundbuches |  | 1929-12-27 | 1929-12-27 |
 | [211.613](211.613%20Beschluss%20betreffend%20das%20Stockwerkeigentum.md) | Beschluss betreffend das Stockwerkeigentum |  | 1966-11-01 | 1966-11-01 |
