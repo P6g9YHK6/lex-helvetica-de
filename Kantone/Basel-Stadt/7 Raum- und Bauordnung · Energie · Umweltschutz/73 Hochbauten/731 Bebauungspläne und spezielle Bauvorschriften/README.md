@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Erlasse
 
@@ -47,6 +47,7 @@
 | [731.150.144](731.150.144%20Bebauungsplan%20144%20-%20Basel%20Coop%20Schweiz%E2%80%A6%20%28BP%20144%29.md) | Bebauungsplan 144: Basel Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse / Tellstrasse | BP 144 | 1995-01-29 | 1995-01-29 |
 | [731.150.148](731.150.148%20Bebauungsplan%20148%20-%20Basel%20Stadion%20St.%20Jakob%20%28Areal%29-Birsstrasse-St.%E2%80%A6%20%28BP%20148%29.md) | Bebauungsplan 148: Basel Stadion St. Jakob (Areal) / Birsstrasse / St. Jakobs-Strasse / Gellertstrasse | BP 148 | 2009-01-01 | 2009-01-01 |
 | [731.150.150](731.150.150%20Bebauungsplan%20150%20-%20Basel%20Wettsteinallee-R%C3%BChrbergerstrasse%20%28BP%20150%29.md) | Bebauungsplan 150: Basel Wettsteinallee / Rührbergerstrasse | BP 150 | 1996-06-03 | 1996-06-03 |
+| [731.150.151](731.150.151%20Bebauungsplan%20151%20-%20Basel%20Schwarzpark%20%28Areal%29-Gellertstrasse-Autobahn-Osttangente-St.%E2%80%A6%20%28BP%20151%29.md) | Bebauungsplan 151: Basel Schwarzpark (Areal) / Gellertstrasse / Autobahn-Osttangente / St. Alban-Teich-Promenade / Redingstrasse | BP 151 | 2009-01-01 | 2009-01-01 |
 | [731.150.156](731.150.156%20Bebauungsplan%20156%20-%20Basel%20Steinentorstrasse-Klosterberg-altes%20Ganthaus%20%28BP%20156%29.md) | Bebauungsplan 156: Basel Steinentorstrasse / Klosterberg / altes Ganthaus | BP 156 | 1999-01-21 | 1999-01-21 |
 | [731.150.160](731.150.160%20Bebauungsplan%20160%20-%20Basel%20Areal%20Bahnhof%20S%C3%BCd-Gundeldingen%E2%80%A6%20%28BP%20160%29.md) | Bebauungsplan 160: Basel Areal Bahnhof Süd / Gundeldingen zwischen Margarethenstrasse / Güterstrasse / Solothurnerstrasse / Bahnareal | BP 160 | 2001-03-04 | 2001-03-04 |
 | [731.150.162](731.150.162%20Bebauungsplan%20-%20162%20-%20Areal%20des%20Diakonats%20Bethesda%20an%20der%20Ecke%20Gellertstrasse-Hardrain%20%28BP%20162%29.md) | Bebauungsplan: 162: Areal des Diakonats Bethesda an der Ecke Gellertstrasse / Hardrain | BP 162 | 2002-01-20 | 2002-01-20 |
