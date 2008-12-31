@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.250.1](413.250.1%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20Gymnasien%20mit%20Anschluss%20an%20die%206.%20Klasse%20der%20Primarschule.md) | Reglement für die Aufnahme in die Gymnasien mit Anschluss an die 6. Klasse der Primarschule |  | 2005-08-22 | 2005-08-22 |
+| [413.250.1](413.250.1%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20Gymnasien%20mit%20Anschluss%20an%20die%206.%20Klasse%20der%20Primarschule.md) | Reglement für die Aufnahme in die Gymnasien mit Anschluss an die 6. Klasse der Primarschule |  | 2005-08-22 | 2009-01-01 |
 | [413.250.2](413.250.2%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20die%20Maturit%C3%A4tsschulen%20im%20Anschluss%20an%20die%20Sekundarstufe%20und%20nach%E2%80%A6%20%28VAM%29.md) | Verordnung über die Aufnahme in die Maturitätsschulen im Anschluss an die Sekundarstufe und nach Abschluss der beruflichen Grundbildung | VAM | 2006-08-21 | 2008-05-01 |
+| [413.250.31](413.250.31%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20einen%20zweisprachigen%20Maturit%C3%A4tsgang%20an%20den%20Gymnasien%20des%20Kantons%E2%80%A6.md) | Reglement für die Aufnahme in einen zweisprachigen Maturitätsgang an den Gymnasien des Kantons Zürich |  | 2009-01-01 | 2009-01-01 |
 | [413.250.32](413.250.32%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20K%2BS%20Klassen%20am%20Mathematisch-Naturwissenschaftlichen%20Gymnasium%E2%80%A6.md) | Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich mit Anschluss an die 2. Klasse der Sekundarstufe |  | 2006-08-21 | 2008-05-01 |
 | [413.250.4](413.250.4%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20Fachmittelschulen.md) | Reglement für die Aufnahme in die Fachmittelschulen |  | 2000-01-01 | 2008-05-01 |
 | [413.250.5](413.250.5%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20kantonalen%20Handelsmittelschulen.md) | Reglement für die Aufnahme in die kantonalen Handelsmittelschulen |  | 2006-08-21 | 2008-05-01 |

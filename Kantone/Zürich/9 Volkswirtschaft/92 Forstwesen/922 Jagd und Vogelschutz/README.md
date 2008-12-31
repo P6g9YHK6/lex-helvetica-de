@@ -12,4 +12,4 @@
 | [922.11](922.11%20Kantonale%20Jagdverordnung%20%28JV%29.md) | Kantonale Jagdverordnung | JV | 2005-08-01 | 2006-05-15 |
 | [922.12](922.12%20Verf%C3%BCgung%20%C3%BCber%20die%20Jagd.md) | Verfügung über die Jagd |  | 2005-06-01 | 2005-06-01 |
 | [922.3](922.3%20Verordnung%20%C3%BCber%20die%20J%C3%A4gerpr%C3%BCfung.md) | Verordnung über die Jägerprüfung |  | 2003-10-01 | 2006-05-15 |
-| [922.5](922.5%20Wildschadenverordnung.md) | Wildschadenverordnung |  | 2000-01-01 | 2006-05-15 |
+| [922.5](922.5%20Wildschadenverordnung.md) | Wildschadenverordnung |  | 2000-01-01 | 2009-01-01 |
