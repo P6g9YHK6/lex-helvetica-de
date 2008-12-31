@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Erlasse
 
@@ -59,6 +59,7 @@
 | [731.150.171](731.150.171%20Bebauungsplan%20171%20-%20Basel%20Liegenschaft%20Picassoplatz%208-Ecke%20Dufourstrasse-Brunng%C3%A4sslein%20%28BP%20171%29.md) | Bebauungsplan 171: Basel Liegenschaft Picassoplatz 8 / Ecke Dufourstrasse / Brunngässlein | BP 171 | 2005-04-14 | 2005-04-14 |
 | [731.150.173](731.150.173%20Bebauungsplan%20173%20-%20Basel%20Areal%20Markthalle%20Steinentorberg-Viaduktstrasse-Innere%E2%80%A6%20%28BP%20173%29.md) | Bebauungsplan 173: Basel Areal Markthalle Steinentorberg / Viaduktstrasse / Innere Margarethenstrasse | BP 173 | 2009-01-01 | 2009-01-01 |
 | [731.150.174](731.150.174%20Bebauungsplan%20174%20-%20Basel%20Flughafenstrasse-Neudorfstrasse-Im%E2%80%A6%20%28Areal%20Flughafenstrasse%2C%20BP%20174%29.md) | Bebauungsplan 174: Basel Flughafenstrasse / Neudorfstrasse / Im Wasenboden (Areal Flughafenstrasse) | BP 174 | 2005-12-25 | 2005-12-25 |
+| [731.150.175](731.150.175%20Bebauungsplan%20175%20-%20Basel%20Industrieareal%E2%80%A6%20%28BP%20175%29.md) | Bebauungsplan 175: Basel Industrieareal «Stückfärberei» / Hochbergerstrasse / Badenstrasse / Neuhausstrasse | BP 175 | 2009-01-01 | 2009-01-01 |
 | [731.150.176](731.150.176%20Bebauungsplan%20176%20-%20Basel%20Lerchenstrasse-Unterer%20Batterieweg%20%28Areal%20Lerchenstrasse%2C%20BP%20176%29.md) | Bebauungsplan 176: Basel Lerchenstrasse / Unterer Batterieweg (Areal Lerchenstrasse) | BP 176 | 2006-06-04 | 2006-06-04 |
 | [731.150.177](731.150.177%20Bebauungsplan%20177%20-%20Basel%20Aeschenvorstadt-Henric%20Petri-Strasse-Elisabethenstrasse-Sternengasse%20%28BP%20177%29.md) | Bebauungsplan 177: Basel Aeschenvorstadt / Henric Petri-Strasse / Elisabethenstrasse / Sternengasse | BP 177 | 2006-12-10 | 2006-12-10 |
 | [731.150.178](731.150.178%20Bebauungsplan%20178%20-%20Basel%20Zwingerstrasse%2025%20%28BP%20178%29.md) | Bebauungsplan 178: Basel Zwingerstrasse 25 | BP 178 | 2007-03-04 | 2007-03-04 |
