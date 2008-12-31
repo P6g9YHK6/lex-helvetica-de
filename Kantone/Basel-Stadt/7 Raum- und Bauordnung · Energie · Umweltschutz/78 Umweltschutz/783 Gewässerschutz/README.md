@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [783.200](783.200%20Kantonale%20Gew%C3%A4sserschutzverordnung.md) | Kantonale Gewässerschutzverordnung |  | 2002-12-22 | 2009-01-01 |
 | [783.400](783.400%20Gesetz%20%C3%BCber%20Grundwasserschutzzonen.md) | Gesetz über Grundwasserschutzzonen |  | 2001-01-01 | 2001-01-01 |
-| [783.410](783.410%20Verordnung%20%C3%BCber%20Grundwasserschutzzonen%20und%20Gew%C3%A4sserschutzbereiche%20%28Grundwasserverordnung%29.md) | Verordnung über Grundwasserschutzzonen und Gewässerschutzbereiche | Grundwasserverordnung | 2000-12-05 | 2000-12-05 |
+| [783.410](783.410%20Verordnung%20%C3%BCber%20Grundwasserschutzzonen%20und%20Gew%C3%A4sserschutzbereiche%20%28Grundwasserverordnung%29.md) | Verordnung über Grundwasserschutzzonen und Gewässerschutzbereiche | Grundwasserverordnung | 2000-12-05 | 2009-01-01 ([BS 2018-061](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/542/pdf_file)) |
