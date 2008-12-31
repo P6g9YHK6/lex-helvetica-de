@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [416.111](416.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsbildung%20und%20die%20Weiterbildung.md) | Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung |  | 2005-01-01 | 2008-08-01 |
+| [416.111](416.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsbildung%20und%20die%20Weiterbildung.md) | Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung |  | 2005-01-01 | 2009-01-01 |
 | [416.21](416.21%20Vereinbarung%20%C3%BCber%20die%20F%C3%BChrung%20des%20freiwilligen%2010.%20Schuljahres%20als%20schulisches%20Br%C3%BCckenangebot%20am%E2%80%A6.md) | Vereinbarung über die Führung des freiwilligen 10. Schuljahres als schulisches Brückenangebot am Berufs- und Weiterbildungszentrum |  | 2005-08-01 | 2005-08-01 |
 | [416.211](416.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Ausführungsbestimmungen über die Brückenangebote |  | 2005-01-01 | 2006-08-01 ([OW OGS 2006, 063 - ABl 2006, 1239](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/901/pdf_file)) |
 | [416.212](416.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsmaturit%C3%A4tsschule.md) | Ausführungsbestimmungen über die Berufsmaturitätsschule |  | 2004-10-01 | 2009-01-01 ([OW OGS 2008, 062 - ABl 2008, 1324](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1090/pdf_file)) |
@@ -19,8 +19,6 @@
 | [416.721](416.721%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%E2%80%A6.md) | Kantonsratsbeschluss betreffend den Beitritt zur Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 |
 | [416.74](416.74%20Vereinbarung%20der%20Innerschweizer%20Kantone%20%C3%BCber%20Ausbildungen%20f%C3%BCr%20Berufe%20des%20Gesundheitswesens.md) | Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens |  | 2006-01-01 | 2006-01-01 |
 | [416.741](416.741%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20der%20Innerschweizer%20Kantone%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung der Innerschweizer Kantone über Spitalschulen |  | 1998-09-21 | 1998-09-21 |
-| [416.75](416.75%20Konkordat%20%C3%BCber%20den%20Betrieb%20einer%20Schule%20f%C3%BCr%20praktische%20Krankenpflege%20am%20Spital%20und%20Pflegezentrum%E2%80%A6.md) | Konkordat über den Betrieb einer Schule für praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1988-09-15 | 1988-09-15 |
-| [416.751](416.751%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20den%20Betrieb%20einer%20Schule%20f%C3%BCr%20praktische%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über den Betrieb einer Schule für praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1988-09-15 | 2007-08-01 |
 | [416.76](416.76%20Vereinbarung%20mit%20dem%20Schweizerischen%20Roten%20Kreuz%2C%20Sektion%20Unterwalden%2C%20%C3%BCber%20Defizitbeitr%C3%A4ge%20an%20Kurse%E2%80%A6.md) | Vereinbarung mit dem Schweizerischen Roten Kreuz, Sektion Unterwalden, über Defizitbeiträge an Kurse für die Grundpflege |  | 1994-04-21 | 1994-04-21 ([OW OGS 1995, 015 - LB XXIII, 047](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1412/pdf_file)) |
 | [416.761](416.761%20Kantonsratsbeschluss%20%C3%BCber%20eine%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Grundpflegekurse%E2%80%A6.md) | Kantonsratsbeschluss über eine Vereinbarung über Beiträge an die Grundpflegekurse des Schweizerischen Roten Kreuzes |  | 1994-04-21 | 1994-04-21 |
 | [416.77](416.77%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20aus%20dem%20Kanton%20Obwalden%20in%20die%20Schule%E2%80%A6.md) | Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Zürich |  | 2004-03-01 | 2004-03-01 ([OW OGS 2004, 028 - ABl 2004, 339](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/678/pdf_file)) |
