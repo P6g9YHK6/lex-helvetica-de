@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [824.2](824.2%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde%20%28VV%20LMG%29.md) | Vollziehungsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände | VV LMG | 1999-01-01 | 2007-01-01 |
+| [824.2](824.2%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde%20%28VV%20LMG%29.md) | Vollziehungsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände | VV LMG | 1999-01-01 | 2009-01-01 ([ZG 29/205](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/447/pdf_file)) |
 | [824.26](824.26%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Lebensmittelkontrolle%20%28GebLMK%29.md) | Gebührentarif für die Lebensmittelkontrolle | GebLMK | 2006-01-01 | 2006-01-01 ([ZG 28/154](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/159/pdf_file)) |
