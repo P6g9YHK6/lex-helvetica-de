@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.001](811.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20medizinischen%20Berufe.md) | Standeskommissionsbeschluss über die medizinischen Berufe |  | 2004-08-16 | 2004-08-16 |
+| [811.001](811.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20medizinischen%20Berufe.md) | Standeskommissionsbeschluss über die medizinischen Berufe |  | 2004-08-16 | 2009-01-01 |
 | [811.002](811.002%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20anderen%20Berufe%E2%80%A6%20%28StKB%20andere%20Gesundheitsberufe%29.md) | Standeskommissionsbeschluss über die Ausübung der anderen Berufe des Gesundheitswesens | StKB andere Gesundheitsberufe | 2004-08-16 | 2008-05-13 |
 | [811.003](811.003%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%20zu%20Lasten%E2%80%A6.md) | Standeskommissionsbeschluss über die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung |  | 2005-08-16 | 2005-08-16 |
