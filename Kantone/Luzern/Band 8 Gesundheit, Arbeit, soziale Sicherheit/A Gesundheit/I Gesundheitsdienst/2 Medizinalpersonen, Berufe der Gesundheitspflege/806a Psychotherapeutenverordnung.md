@@ -1,0 +1,145 @@
+---
+canton: "LU"
+nr: "806a"
+title: "Psychotherapeutenverordnung"
+link: "https://srl.lu.ch/app/de/texts_of_law/806a"
+version_date: "2009-01-01"
+type: "Verordnung"
+adopted: "2013-04-16"
+in_force_since: "2009-01-01"
+source_format: "pdf"
+---
+
+# Nr. 806a Psychotherapeutenverordnung 
+
+## vom 9. Dezember 2008* (Stand 1. Januar 2009)
+
+Der Regierungsrat des Kantons Luzern,
+
+gestützt auf § 36 des Gesundheitsgesetzes vom 13. September 2005[^vom_9_dezember_2008_stand_1_januar_2009-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+
+beschliesst:
+
+[^vom_9_dezember_2008_stand_1_januar_2009-1]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+## I. Bewilligungspflicht und -inhalt
+
+### § 1 <a id="art-1"></a>
+
+Geltungsbereich
+
+<sup>1</sup> Diese Verordnung regelt die selbständige psychotherapeutische Berufstätigkeit von Personen, die nicht Ärztinnen und Ärzte sind.
+
+<sup>2</sup> Als selbständig gilt die in eigener fachlicher Verantwortung ausgeübte psychotherapeutische Berufstätigkeit.
+
+### § 2 <a id="art-2"></a>
+
+2
+
+### § 3 <a id="art-3"></a>
+
+Bewilligungsinhalt
+
+<sup>1</sup> Die Bewilligung berechtigt ausschliesslich zur Behandlung von Leidenszuständen, die sich nach anerkannter wissenschaftlicher Lehre mit psychologischen Methoden behandeln lassen.
+
+<sup>2</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin ist verpflichtet, einen Arzt oder eine Ärztin beizuziehen, wenn der Zustand des Patienten oder der Patientin ärztliche Abklärung oder Behandlung erfordert.
+
+### § 4 <a id="art-4"></a>
+
+Verbotene Tätigkeiten Verboten sind: a. jede selbständige psychotherapeutische Berufstätigkeit ohne Bewilligung, b. jede als Ausbildung deklarierte, in eigener fachlicher Verantwortung ausgeübte psychotherapeutische Tätigkeit, c. alle anderen als die in § 3 genannten psychotherapeutischen Tätigkeiten; darunter fallen namentlich Tätigkeiten, die einem Arzt oder einer Ärztin vorbehalten bleiben, wie die Verschreibung, Anwendung oder Abgabe von Arzneimitteln sowie die Einweisung von Patientinnen und Patienten in eine psychiatrische Klinik.
+
+### § 5 <a id="art-5"></a>
+
+Sonderbewilligung während der Ausbildung
+
+<sup>1</sup> Wer die fachlich kontrollierte psychotherapeutische Tätigkeit im Rahmen der speziellen Ausbildung zum Psychotherapeuten oder zur Psychotherapeutin gemäss § 6 Unterabsatz c bereits während des Studiums aufnehmen will, bedarf einer Sonderbewilligung des Kantonsarztes oder der Kantonsärztin.
+
+<sup>2</sup> Die Sonderbewilligung wird für längstens fünf Jahre erteilt. Nach Ablauf dieser Frist bedarf es einer Bewilligung gemäss § 2.
+
+## II. Bewilligungsvoraussetzungen
+
+### 3
+
+#### § 6 <a id="art-6"></a>
+
+psychologischen Fachbereich erbringen; der Kantonsarzt oder die Kantonsärztin entscheidet nach Anhören der Fachkommission, b. eine zusätzliche praktische Weiterbildung nach Studienabschluss von mindestens einem Jahr in direktem und fachlich kontrolliertem Kontakt mit seelisch leidenden Personen; diese praktische Tätigkeit soll den Gesamtbereich psychopathologischer Zustände des Erwachsenen- oder des Kindes- und Jugendalters umfassen; die für diese Ausbildung erforderliche Bewilligung wird dem Praxisinhaber oder der Praxisinhaberin erteilt, und c. eine spezielle Ausbildung zum Psychotherapeuten oder zur Psychotherapeutin; diese muss auf einer wissenschaftlich anerkannten Psychotherapiemethode basieren, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt; die Ausbildung muss die vertiefte Anwendung der gewählten Methode auf die eigene Person sowie auf andere Personen unter fachlicher Kontrolle umfassen; die Fachkommission beurteilt diese Spezialausbildung in qualitativer und quantitativer Hinsicht und berücksichtigt dabei die formulierten Ausbildungsanforderungen der entsprechenden Fachrichtungen.
+
+## III. Bewilligungsverfahren
+
+### § 7 <a id="art-7"></a>
+
+Bewilligungsgesuch
+
+<sup>1</sup> Dem Bewilligungsgesuch an die Kantonsärztlichen Dienste sind die Ausweise über die geforderten Ausbildungen und ein Auszug aus dem Schweizerischen Zentralstrafregister beizulegen.
+
+<sup>2</sup> Hat der Gesuchsteller oder die Gesuchstellerin an ausländischen Institutionen studiert, sind die Lehrpläne und Beschreibungen dieser Institutionen beizubringen. Den Unterlagen, die nicht in einer schweizerischen Amtssprache abgefasst sind, ist eine beglaubigte Übersetzung beizufügen.
+
+<sup>3</sup> Besitzt der Gesuchsteller oder die Gesuchstellerin die Bewilligung eines anderen Kantons, so ist diese beizulegen.
+
+### § 8 <a id="art-8"></a>
+
+4
+
+## IV. Vorschriften über die Berufsausübung
+
+### § 9 <a id="art-9"></a>
+
+Meldepflicht Der Psychotherapeut oder die Psychotherapeutin hat die Eröffnung, die Verlegung oder die Aufgabe der Praxis den Kantonsärztlichen Diensten rechtzeitig zu melden.
+
+### § 10 <a id="art-10"></a>
+
+Berufsgeheimnis
+
+<sup>1</sup> Psychotherapeutinnen und -therapeuten und ihre Hilfspersonen dürfen keine Geheimnisse preisgeben, die ihnen wegen ihres Berufes anvertraut worden sind oder die sie bei dessen Ausübung wahrgenommen haben.
+
+<sup>2</sup> Die Schweigepflicht gilt auch nach Beendigung der Berufsausübung.
+
+<sup>3</sup> Die Preisgabe des Geheimnisses ist nur zulässig: a. mit Einwilligung der oder des Berechtigten, b. mit schriftlicher Bewilligung des Kantonsarztes oder der Kantonsärztin, c. aufgrund eidgenössischer oder kantonaler Bestimmungen über die Zeugnispflicht und über die Aufsichtpflicht gegenüber einer Behörde.
+
+### § 11 <a id="art-11"></a>
+
+Aufzeichnungen
+
+<sup>1</sup> Der Psychotherapeut oder die Psychotherapeutin hat über seine oder ihre Berufstätigkeit Aufzeichnungen zu machen. Diese müssen das Datum, den Namen des Patienten oder der Patientin, die Art des Leidens und die ausgeführte Behandlung sowie gegebenenfalls Angaben des überweisenden Arztes oder der überweisenden Ärztin enthalten.
+
+<sup>2</sup> Die Aufzeichnungen sind mindestens 10 Jahre aufzubewahren.
+
+## V. Bekanntmachungen
+
+### § 12 <a id="art-12"></a>
+
+Befugnis zu Bekanntmachungen Nichtärztinnen und Nichtärzte dürfen eine psychotherapeutische Tätigkeit nur bekannt machen, wenn sie eine Bewilligung nach dieser Verordnung oder, falls sie in einem anderen Kanton tätig sind, eine dieser Verordnung entsprechende Ausbildung haben.
+
+### 5
+
+#### § 13 <a id="art-13"></a>
+
+## VI. Vollzugsvorschriften
+
+### § 14 <a id="art-14"></a>
+
+Fachkommission
+
+<sup>1</sup> Der Regierungsrat ernennt eine mehrheitlich aus Ärztinnen und Ärzten und nichtärztlichen Psychotherapeutinnen und -therapeuten zusammengesetzte Fachkommission. Es sind gleich viele Ärztinnen und Ärzte und nichtärztliche Psychotherapeutinnen und -therapeuten zu wählen.
+
+<sup>2</sup> Die Ärztinnen und Ärzte in dieser Kommission müssen Spezialärztinnen oder Spezialärzte für Psychiatrie und Psychotherapie sein. Die Psychotherapeutinnen und -therapeuten müssen die Anforderungen gemäss § 6 erfüllen.
+
+<sup>3</sup> Die Kommission erfüllt die ihr in dieser Verordnung und die ihr vom Kantonsarzt oder der Kantonsärztin übertragenen Aufgaben.
+
+### § 15 <a id="art-15"></a>
+
+Strafbestimmungen
+
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die §§ 3, 4, 5 und 9–13 dieser Verordnung übertritt oder bei deren Übertretung Hilfe leistet, wird soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+
+<sup>2</sup> Die Verletzung von § 10 ist nur auf Antrag des oder der Geschädigten strafbar. Für den Strafantrag gelten sinngemäss die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_15-1].
+
+[^art_15-1]: SR 311.0
+
+### § 16 <a id="art-16"></a>
+
+Aufhebung eines Erlasses Die Psychotherapeutenverordnung vom 17. Dezember 1985[^art_16-1] wird aufgehoben.
+
+[^art_16-1]: G 1985 215 (SRL Nr. 809)
+
+### § 17 <a id="art-17"></a>
