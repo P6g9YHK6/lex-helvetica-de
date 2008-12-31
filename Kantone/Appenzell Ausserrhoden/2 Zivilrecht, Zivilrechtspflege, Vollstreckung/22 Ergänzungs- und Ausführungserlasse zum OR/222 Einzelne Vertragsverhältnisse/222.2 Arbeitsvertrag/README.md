@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [222.215](222.215%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Gesamtarbeitsvertr%C3%A4gen.md) | Verordnung zum Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen |  | 1957-03-25 | 1995-01-01 |
-| [222.216](222.216%20Verordnung%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20Betriebs-%20und%20Hausangestellte%20in%20der%20Landwirtschaft.md) | Verordnung über den Normalarbeitsvertrag für Betriebs- und Hausangestellte in der Landwirtschaft |  | 1987-01-01 | 1987-01-01 |
+| [222.216](222.216%20Verordnung%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20Betriebs-%20und%20Hausangestellte%20in%20der%20Landwirtschaft.md) | Verordnung über den Normalarbeitsvertrag für Betriebs- und Hausangestellte in der Landwirtschaft |  | 1987-01-01 | 2009-01-01 |
 | [222.217](222.217%20Normalarbeitsvertrag%20f%C3%BCr%20hauswirtschaftliche%20Arbeitnehmer.md) | Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer |  | 1987-01-01 | 1987-01-01 |
