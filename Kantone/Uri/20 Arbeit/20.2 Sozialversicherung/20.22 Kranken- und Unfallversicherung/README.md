@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [20.2201](20.2201%20GESETZ%20%C3%BCber%20die%20Aufhebung%20des%20Einf%C3%BChrungsgesetzes%20zum%20Bundesgesetz%20%C3%BCber%20die%20Kranken%E2%80%A6%20%28EG-KUVG%29.md) | GESETZ über die Aufhebung des Einführungsgesetzes zum Bundesgesetz über die Kranken- und Unfallversicherung (EG/KUVG) |  | 1996-01-01 | 1996-01-01 |
 | [20.2202](20.2202%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung.md) | Verordnung zum Bundesgesetz über die Krankenversicherung |  | 1996-01-01 | 1996-01-01 |
-| [20.2203](20.2203%20REGLEMENT%20%C3%BCber%20die%20Zulassung%20von%20Transport-%20und%20Rettungsunternehmen%20nach%E2%80%A6.md) | REGLEMENT über die Zulassung von Transport- und Rettungsunternehmen nach dem Krankenversicherungsrecht |  | 2001-12-01 | 2001-12-01 |
 | [20.2204](20.2204%20Reglement%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%20zulasten%E2%80%A6%20%28Zulassungsreglement%29.md) | Reglement über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung | Zulassungsreglement | 2002-12-01 | 2002-12-01 |
 | [20.2205](20.2205%20Pflegeheimliste%20f%C3%BCr%20den%20Kanton%20Uri.md) | Pflegeheimliste für den Kanton Uri |  | 2003-10-01 | 2008-01-01 |
 | [20.2213](20.2213%20Reglement%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%E2%80%A6%20%28Pr%C3%A4mienverbilligungsreglement%2C%20PVR%29.md) | Reglement über die Prämienverbilligung für die Krankenpflege-Grundversicherung | Prämienverbilligungsreglement, PVR | 2004-01-01 | 2007-01-01 |
