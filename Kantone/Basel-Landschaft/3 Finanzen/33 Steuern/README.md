@@ -2,26 +2,27 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [331](331%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2006-01-01 | 2008-07-01 |
-| [331.1](331.1%20Dekret%20zum%20Steuergesetz.md) | Dekret zum Steuergesetz |  | 2002-04-01 | 2007-08-01 |
-| [331.11](331.11%20Verordnung%20zum%20Steuergesetz.md) | Verordnung zum Steuergesetz |  | 2006-01-01 | 2008-01-01 |
+| [331.1](331.1%20Dekret%20zum%20Steuergesetz.md) | Dekret zum Steuergesetz |  | 2002-04-01 | 2009-01-01 |
+| [331.11](331.11%20Verordnung%20zum%20Steuergesetz.md) | Verordnung zum Steuergesetz |  | 2006-01-01 | 2009-01-01 |
 | [331.12](331.12%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bewertung%20der%20Aktien%20f%C3%BCr%20die%20Verm%C3%B6gensbesteuerung.md) | Regierungsratsbeschluss über die Bewertung der Aktien für die Vermögensbesteuerung |  | 1975-01-01 | 1975-01-01 |
 | [331.13](331.13%20Regierungsratsverordnung%20%C3%BCber%20das%20Verfahren%20f%C3%BCr%20die%20Katasterneusch%C3%A4tzung%201983.md) | Regierungsratsverordnung über das Verfahren für die Katasterneuschätzung 1983 |  | 1982-02-01 | 1982-02-01 |
 | [331.15](331.15%20Regierungsratsbeschluss%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Regierungsratsbeschluss über die pauschale Steueranrechnung |  | 2005-01-01 | 2005-01-01 |
-| [331.16](331.16%20Verordnung%20zur%20Quellensteuer.md) | Verordnung zur Quellensteuer |  | 2003-01-01 | 2007-01-01 |
+| [331.16](331.16%20Verordnung%20zur%20Quellensteuer.md) | Verordnung zur Quellensteuer |  | 2003-01-01 | 2009-01-01 |
 | [331.19](331.19%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-12-18 | 1986-12-18 |
 | [331.2](331.2%20Verordnung%20%C3%BCber%20die%20Ber%C3%BCcksichtigung%20der%20Geldwertver%C3%A4nderung%20bei%20der%20Einkommenssteuer%20%281985%29.md) | Verordnung über die Berücksichtigung der Geldwertveränderung bei der Einkommenssteuer |  | 1985-01-01 | 1985-01-01 |
+| [331.3](331.3%20Dekret%20%C3%BCber%20den%20Steuerfuss%202009%20%282009%29.md) | Dekret über den Steuerfuss 2009 |  | 2009-01-01 | 2009-01-01 |
 | [332](332%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20zweistufigen%20Instanzenzugs%E2%80%A6%20%28Staats-%20und%20direkte%20Bundessteuer%29.md) | Gesetz über die Einführung eines zweistufigen Instanzenzugs in Steuersachen (Staats- und direkte Bundessteuer) |  | 2006-03-01 | 2006-03-01 |
 | [334](334%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer%20%5B1%5D.md) | Gesetz über die Erbschafts- und die Schenkungssteuer [1] |  | 2003-08-01 | 2007-01-01 |
 | [334.11](334.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Verordnung zum Gesetz über die Erbschafts- und die Schenkungssteuer |  | 1994-04-12 | 1994-04-12 |
 | [336.11](336.11%20Verordnung%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung über die Wehrpflichtersatzabgabe |  | 2005-10-01 | 2005-10-01 |
-| [336.21](336.21%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer |  | 2006-03-01 | 2006-03-01 |
+| [336.21](336.21%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer |  | 2006-03-01 | 2009-01-01 |
 | [336.3](336.3%20Dekret%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Dekret zum Bundesgesetz über die Verrechnungssteuer |  | 2002-04-01 | 2002-04-01 |
 | [338.1](338.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen [1] |  | 1949-10-06 | 1949-10-06 |
 | [338.11](338.11%20Gegenrechtsvereinbarungen%20%C3%BCber%20die%20Steuerbefreiung%20f%C3%BCr%20Zuwendungen%20an%20gemeinn%C3%BCtzige%20und%20wohlt%C3%A4tige%E2%80%A6.md) | Gegenrechtsvereinbarungen über die Steuerbefreiung für Zuwendungen an gemeinnützige und wohltätige Einrichtungen |  | 1979-08-28 | 2008-05-26 |

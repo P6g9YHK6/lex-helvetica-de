@@ -2,16 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [110](110%20B%C3%BCrgerrechtsgesetz%20Basel-Landschaft%20%28B%C3%BCG%20BL%29.md) | Bürgerrechtsgesetz Basel-Landschaft | BüG BL | 2001-01-01 | 2008-07-01 |
-| [111](111%20Anmeldungs-%20und%20Registergesetz%20%28ARG%29.md) | Anmeldungs- und Registergesetz | ARG | 1972-07-01 | 2007-01-01 |
-| [111.11](111.11%20Anmeldungs-%20und%20Registerverordnung%20%28ARV%29.md) | Anmeldungs- und Registerverordnung | ARV | 1973-11-01 | 2007-01-01 |
-| [111.12](111.12%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20f%C3%BCr%20Niederlassung%20und%20Aufenthalt%20%282001%29.md) | Verordnung über Gebühren für Niederlassung und Aufenthalt |  | 2001-10-01 | 2001-10-01 |
+| [111](111%20Anmeldungs-%20und%20Registergesetz%20%28ARG%29.md) | Anmeldungs- und Registergesetz | ARG | 1972-07-01 | 2009-01-01 |
+| [111.11](111.11%20Anmeldungs-%20und%20Registerverordnung%20%28ARV%29.md) | Anmeldungs- und Registerverordnung | ARV | 1973-11-01 | 2009-01-01 |
 | [112](112%20Kantonales%20Gesetz%20%C3%BCber%20die%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht.md) | Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht |  | 2006-01-01 | 2006-01-01 |
 | [112.10](112.10%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder.md) | Verordnung zum Bundesgesetz über die Ausländerinnen und Ausländer |  | 2003-06-01 | 2003-06-01 |
 | [112.11](112.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Ausl%C3%A4nderrecht.md) | Verordnung über die Gebühren im Ausländerrecht |  | 2003-09-01 | 2003-09-01 |

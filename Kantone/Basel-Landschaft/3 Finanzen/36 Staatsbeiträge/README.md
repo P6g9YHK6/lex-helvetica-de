@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [361.12](361.12%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20das%20Ausbildungszentrum%20f%C3%BCr%20das%20Strafvollzugspersonal.md) | Vereinbarung über Beiträge an das Ausbildungszentrum für das Strafvollzugspersonal |  | 1980-12-18 | 1980-12-18 |
 | [362](362%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28EG%20KVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | EG KVG | 2004-01-01 | 2008-01-01 |
-| [362.1](362.1%20Dekret%20%C3%BCber%20die%20Einkommensobergrenzen%20und%20den%20Prozentanteil%20in%20der%20Pr%C3%A4mienverbilligung.md) | Dekret über die Einkommensobergrenzen und den Prozentanteil in der Prämienverbilligung |  | 2003-01-01 | 2007-01-01 |
+| [362.1](362.1%20Dekret%20%C3%BCber%20die%20Einkommensobergrenzen%20und%20den%20Prozentanteil%20in%20der%20Pr%C3%A4mienverbilligung.md) | Dekret über die Einkommensobergrenzen und den Prozentanteil in der Prämienverbilligung |  | 2003-01-01 | 2009-01-01 |
 | [362.12](362.12%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%E2%80%A6%20%28Pr%C3%A4mienverbilligungsverordnung%2C%20PVV%29.md) | Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung | Prämienverbilligungsverordnung, PVV | 2004-01-01 | 2008-09-01 |
 | [365](365%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 2007-01-01 |
 | [365.11](365.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Verordnung zum Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 2007-01-01 |
@@ -27,6 +27,6 @@
 | [366.15](366.15%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%20%C3%BCber%20die%20Abgeltung%E2%80%A6%20%28Kulturvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Abgeltung kultureller Zentrumsleistungen | Kulturvertrag | 1997-01-01 | 1997-01-01 |
 | [367](367%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Gesetz über Beiträge an Schiessanlagen |  | 2003-08-01 | 2003-08-01 |
 | [367.11](367.11%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Verordnung über Beiträge an Schiessanlagen |  | 1983-01-01 | 1983-01-01 |
-| [369.11](369.11%20Verordnung%20%C3%BCber%20den%20Swisslos%20Sportfonds.md) | Verordnung über den Swisslos Sportfonds |  | 2004-04-01 | 2004-04-01 |
+| [369.11](369.11%20Verordnung%20%C3%BCber%20den%20Swisslos%20Sportfonds.md) | Verordnung über den Swisslos Sportfonds |  | 2004-04-01 | 2009-01-01 |
 | [369.12](369.12%20Verordnung%20%C3%BCber%20den%20Baselbieter%20Sportpreis%20und%20die%20Anerkennungs%E2%80%A6%20%28Sportpreisverordnung%29.md) | Verordnung über den Baselbieter Sportpreis und die Anerkennungs- und Förderpreise für den Leistungs-, Breiten-, Gesundheits- und Vereinssport | Sportpreisverordnung | 2004-04-01 | 2004-04-01 |
 | [369.13](369.13%20Verordnung%20%C3%BCber%20den%20Preis%20f%C3%BCr%20anwendungsorientierte%20Forschung.md) | Verordnung über den Preis für anwendungsorientierte Forschung |  | 2004-09-01 | 2004-09-01 |
