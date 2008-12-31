@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [787.100](787.100%20Bodenschutzverordnung%20Basel-Stadt%20%28BoSV%29.md) | Bodenschutzverordnung Basel-Stadt | BoSV | 2005-07-10 | 2005-07-10 |
+| [787.100](787.100%20Bodenschutzverordnung%20Basel-Stadt%20%28BoSV%29.md) | Bodenschutzverordnung Basel-Stadt | BoSV | 2005-07-10 | 2009-01-01 |
