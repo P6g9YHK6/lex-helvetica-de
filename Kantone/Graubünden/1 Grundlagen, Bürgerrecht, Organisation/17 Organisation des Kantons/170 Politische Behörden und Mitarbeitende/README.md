@@ -17,7 +17,7 @@
 | [170.360](170.360%20Geb%C3%BChrenverordnung%20f%C3%BCr%20die%20Standeskanzlei.md) | Gebührenverordnung für die Standeskanzlei |  | 1998-07-01 | 1998-07-01 |
 | [170.380](170.380%20Gesetz%20%C3%BCber%20die%20Geh%C3%A4lter%20und%20die%20berufliche%20Vorsorge%20der%20Mitglieder%20der%20Regierung%20%28GGVR%29.md) | Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der Regierung | GGVR | 1994-09-29 | 2007-01-01 ([GR 2007-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1429/pdf_file)) |
 | [170.400](170.400%20Gesetz%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Mitarbeitenden%20des%20Kantons%20Graub%C3%BCnden%20%28Personalgesetz%2C%20PG%29.md) | Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden | Personalgesetz, PG | 2006-01-01 | 2007-05-01 |
-| [170.410](170.410%20Personalverordnung%20%28PV%29.md) | Personalverordnung | PV | 2006-01-01 | 2008-01-01 |
+| [170.410](170.410%20Personalverordnung%20%28PV%29.md) | Personalverordnung | PV | 2006-01-01 | 2009-01-01 |
 | [170.415](170.415%20Arbeitszeitverordnung%20%28AzV%29.md) | Arbeitszeitverordnung | AzV | 2004-12-01 | 2007-01-01 |
 | [170.420](170.420%20Verordnung%20f%C3%BCr%20die%20nebenamtlichen%20Mitarbeitenden%20des%20Kantons%20Graub%C3%BCnden.md) | Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden |  | 1992-01-01 | 2008-07-01 ([GR 2008-024](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1789/pdf_file)) |
 | [170.450](170.450%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20Graub%C3%BCnden%20%28PKG%29.md) | Gesetz über die Pensionskasse Graubünden | PKG | 2006-01-01 | 2008-01-01 |

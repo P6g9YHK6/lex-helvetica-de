@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [545.100](545.100%20Einf%C3%BChrungsgesetz%20zur%20Arbeitsvermittlung%20und%20Arbeitslosenversicherung%20%28EGzAVG-AVIG%29.md) | Einführungsgesetz zur Arbeitsvermittlung und Arbeitslosenversicherung | EGzAVG/AVIG | 1996-01-01 | 1996-01-01 |
+| [545.100](545.100%20Einf%C3%BChrungsgesetz%20zur%20Arbeitsvermittlung%20und%20Arbeitslosenversicherung%20%28EGzAVG-AVIG%29.md) | Einführungsgesetz zur Arbeitsvermittlung und Arbeitslosenversicherung | EGzAVG/AVIG | 1996-01-01 | 2009-01-01 |
 | [545.200](545.200%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20Schwarzarbeit.md) | Verordnung zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit |  | 2008-01-01 | 2008-01-01 ([GR 2007-087](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1681/pdf_file)) |
 | [545.260](545.260%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20obligatorische%20Arbeitslosenversicherung%E2%80%A6.md) | Vollziehungsverordnung zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung |  | 2000-09-24 | 2000-09-24 |
 | [545.265](545.265%20Gesch%C3%A4ftsreglement%20der%20tripartiten%20Kommission.md) | Geschäftsreglement der tripartiten Kommission |  | 1998-12-01 | 1998-12-01 |
