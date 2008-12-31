@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,5 @@
 | [622.111](622.111%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Berufsbildung%2C%20Berufsberatung%20und%20Weiterbildung.md) | Vollzugsverordnung zum Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung |  | 1984-01-01 | 2008-08-01 |
 | [622.112](622.112%20Reglement%20%C3%BCber%20die%20Br%C3%BCckenangebote%20an%20den%20Berufsfachschulen.md) | Reglement über die Brückenangebote an den Berufsfachschulen |  | 2008-08-01 | 2008-08-01 |
 | [622.211](622.211%20Reglement%20%C3%BCber%20die%20Berufsmaturit%C3%A4t.md) | Reglement über die Berufsmaturität |  | 2006-04-01 | 2008-07-01 |
-| [622.310](622.310%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20zwischen%20den%20Kantonen%20Luzern%2C%20Schwyz%20und%20Zug%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat zwischen den Kantonen Luzern, Schwyz und Zug über den Betrieb einer Schule für Praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1982-12-01 | 1982-12-01 |
-| [622.310.1](622.310.1%20Konkordat%20zwischen%20den%20Kantonen%20Luzern%2C%20Schwyz%20und%20Zug%20%C3%BCber%20den%20Betrieb%20einer%20Schule%20f%C3%BCr%20Praktische%E2%80%A6.md) | Konkordat zwischen den Kantonen Luzern, Schwyz und Zug über den Betrieb einer Schule für Praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1983-05-26 | 1983-05-26 |
 | [622.420](622.420%20Kantonsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%E2%80%A6.md) | Kantonsratsbeschluss betreffend die Genehmigung der Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM) und über einen Verpflichtungskredit für den Aus- und Erweiterungsbau der Schule |  | 1991-06-25 | 1991-06-25 |
 | [622.420.1](622.420.1%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28IFM%29.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM) |  | 1993-01-01 | 1993-01-01 |

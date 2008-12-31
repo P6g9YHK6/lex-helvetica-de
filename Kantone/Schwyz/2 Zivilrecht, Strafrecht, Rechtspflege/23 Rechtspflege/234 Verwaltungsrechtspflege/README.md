@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [234.110](234.110%20Verwaltungsrechtspflegegesetz%20%28VRP%29.md) | Verwaltungsrechtspflegegesetz | VRP | 2002-09-01 | 2002-09-01 |
+| [234.110](234.110%20Verwaltungsrechtspflegegesetz%20%28VRP%29.md) | Verwaltungsrechtspflegegesetz | VRP | 2002-09-01 | 2009-01-01 |
