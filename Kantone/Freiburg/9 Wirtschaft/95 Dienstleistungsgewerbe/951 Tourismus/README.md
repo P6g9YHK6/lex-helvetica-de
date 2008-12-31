@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [951.1](951.1%20Gesetz%20%C3%BCber%20den%20Tourismus%20%28TG%29.md) | Gesetz über den Tourismus | TG | 2006-01-01 | 2006-01-01 ([FR 2005_106](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2261/pdf_file)) |
+| [951.1](951.1%20Gesetz%20%C3%BCber%20den%20Tourismus%20%28TG%29.md) | Gesetz über den Tourismus | TG | 2006-01-01 | 2009-01-01 ([FR 2008_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1265/pdf_file)) |
 | [951.11](951.11%20Reglement%20%C3%BCber%20den%20Tourismus%20%28TR%29.md) | Reglement über den Tourismus | TR | 2006-01-01 | 2007-01-01 ([FR 2006_140](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2079/pdf_file)) |
 | [951.16](951.16%20Verordnung%20%C3%BCber%20die%20%C3%B6rtlichen%20Aufenthaltstaxen%20%28%C3%96ATV%29.md) | Verordnung über die örtlichen Aufenthaltstaxen | ÖATV | 2005-01-01 | 2007-01-01 ([FR 2006_102](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1695/pdf_file)) |
 | [951.21](951.21%20Verordnung%20%C3%BCber%20die%20provisorische%20Liste%20der%20regionalen%20touristischen%20Entwicklungsschwerpunkte.md) | Verordnung über die provisorische Liste der regionalen touristischen Entwicklungsschwerpunkte |  | 2006-10-01 | 2006-10-01 |
