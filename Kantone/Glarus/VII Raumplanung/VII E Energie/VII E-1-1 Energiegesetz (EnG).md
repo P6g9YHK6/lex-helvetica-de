@@ -4,7 +4,7 @@ nr: "VII E/1/1"
 title: "Energiegesetz"
 short: "EnG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.1"
-version_date: "2005-01-01"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2001-01-01"
@@ -269,6 +269,8 @@ Kanton Glarus
 
 #### 5 Die Frist zur Beschwerdeerhebung gegen Verfügungen der Gemeinden, des zuständigen Departements oder der zuständigen kantonalen Verwaltungsbehörde beträgt 14 Tage.
 
+#### 6 Gegen Entscheide über Förderungsmassnahmen ist die Beschwerde an das Verwaltungsgericht nicht zulässig; vorbehalten bleiben Entscheide betreffend die Rückforderung gewährter Zuwendungen.
+
 ## 3. Abschnitt: Weitere Bestimmungen
 
 ### Art. 32 Auskunftspflicht <a id="art-32"></a>
@@ -309,7 +311,7 @@ Kanton Glarus
 
 ### Datum des Inkrafttretens: 1. Januar 2001[^datum_des_inkrafttretens_1_januar_20011-1]
 
-[^datum_des_inkrafttretens_1_januar_20011-1]: B des RR vom 21. November 2000 7.5.2006–30/31
+[^datum_des_inkrafttretens_1_januar_20011-1]: B des RR vom 21. November 2000 1.7.2008–33
 
 ** Aufgehoben LG 7. Mai 2006 per sofort
 
@@ -322,3 +324,7 @@ Art. 3 Abs. 1, 3 und 5, 7 Abs. 2, 3 (+) und 4 (+), 8 Sachüberschrift und
 Abs.1, 9 Abs. 2,14,16 Abs. 3,17 Abs.1,18 Abs.1,19 Abs.1, 22 Abs.1,
 
 24 Abs. 3, 25, 26, 27, 28a (n), 31 in Kraft ab sofort (RVO)
+
+Art. 31 Abs. 6 (n) in Kraft ab 1. Januar 2009 (Rechtsweggarantie);
+
+Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7
