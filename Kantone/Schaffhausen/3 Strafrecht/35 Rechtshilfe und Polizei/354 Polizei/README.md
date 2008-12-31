@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [354.100](354.100%20Polizeigesetz.md) | Polizeigesetz |  | 2006-01-01 | 2008-01-01 |
+| [354.100](354.100%20Polizeigesetz.md) | Polizeigesetz |  | 2006-01-01 | 2009-01-01 |
 | [354.110](354.110%20Beschluss%20%C3%BCber%20den%20Personalbestand%20der%20Schaffhauser%20Polizei.md) | Beschluss über den Personalbestand der Schaffhauser Polizei |  | 2004-12-13 | 2004-12-13 |
 | [354.111](354.111%20Polizeiverordnung%20%28PolV%29.md) | Polizeiverordnung | PolV | 2004-10-01 | 2007-06-01 |
 | [354.112](354.112%20Verordnung%20%C3%BCber%20die%20polizeiliche%20Datenbearbeitung%20%28PolDatV%29.md) | Verordnung über die polizeiliche Datenbearbeitung | PolDatV | 2004-04-01 | 2004-04-01 |
