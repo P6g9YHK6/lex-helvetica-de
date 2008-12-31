@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [RiE 164.100](RiE%20164.100%20Ordnung%20%C3%BCber%20das%20Gehalt%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20der%20Gemeinde%20Riehen%20%28Lohnordnung%29.md) | Ordnung über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen | Lohnordnung | 2009-01-01 | 2009-01-01 |
 | [RiE 164.420](RiE%20164.420%20Spesenreglement%20der%20Gemeindeverwaltung%20Riehen.md) | Spesenreglement der Gemeindeverwaltung Riehen |  | 2007-12-16 | 2007-12-16 |
