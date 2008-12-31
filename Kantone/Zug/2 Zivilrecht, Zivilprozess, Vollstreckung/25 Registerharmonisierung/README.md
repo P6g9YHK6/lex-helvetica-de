@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [251.1](251.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Harmonisierung%20der%20Einwohnerregister%20und%20anderer%E2%80%A6%20%28EG%20RHG%29.md) | Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister | EG RHG | 2009-01-01 | 2009-01-01 ([ZG 30/2](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/472/pdf_file)) |
+| [251.12](251.12%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Harmonisierung%E2%80%A6%20%28Verordnung%20zum%20EG%20RHG%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister | Verordnung zum EG RHG | 2009-01-01 | 2009-01-01 ([ZG 30/16](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/486/pdf_file)) |
