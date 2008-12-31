@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [212.100](212.100%20Kantonale%20Zivilstandsverordnung.md) | Kantonale Zivilstandsverordnung |  | 2005-05-19 | 2006-12-10 |
+| [212.100](212.100%20Kantonale%20Zivilstandsverordnung.md) | Kantonale Zivilstandsverordnung |  | 2005-05-19 | 2009-01-01 |
 | [212.150](212.150%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20das%20Internationale%20Privatrecht.md) | Gesetz betreffend Einführung des Bundesgesetzes über das Internationale Privatrecht |  | 1988-01-01 | 1988-01-01 |
 | [212.200](212.200%20Verordnung%20%C3%BCber%20das%20Inkasso%20und%20die%20Bevorschussung%E2%80%A6%20%28Alimentenbevorschussungsverordnung%2C%20ABVV%29.md) | Verordnung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen | Alimentenbevorschussungsverordnung, ABVV | 2002-09-01 | 2002-09-01 |
 | [212.250](212.250%20Verordnung%20%C3%BCber%20die%20Aufnahme%2C%20Betreuung%20und%20F%C3%B6rderung%E2%80%A6%20%28Kinder-%20und%20Jugendheimverordnung%2C%20KJHVO%29.md) | Verordnung über die Aufnahme, Betreuung und Förderung von Kindern und Jugendlichen in Heimen | Kinder- und Jugendheimverordnung, KJHVO | 2004-01-01 | 2008-01-01 |
