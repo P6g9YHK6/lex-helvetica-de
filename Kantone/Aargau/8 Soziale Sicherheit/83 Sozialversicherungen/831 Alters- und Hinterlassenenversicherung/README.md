@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.100](831.100%20Gesetz%20%C3%BCber%20die%20SVA%20Aargau%20%28SVAG%29.md) | Gesetz über die SVA Aargau | SVAG | 2006-01-01 | 2008-01-01 |
+| [831.100](831.100%20Gesetz%20%C3%BCber%20die%20SVA%20Aargau%20%28SVAG%29.md) | Gesetz über die SVA Aargau | SVAG | 2006-01-01 | 2009-01-01 ([AG 2015/6-10](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/902/pdf_file)) |
 | [831.300](831.300%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters%E2%80%A6%20%28Erg%C3%A4nzungsleistungsgesetz%20Aargau%2C%20ELG-AG%29.md) | Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau | Ergänzungsleistungsgesetz Aargau, ELG-AG | 2008-01-01 | 2008-01-01 ([AG 2012/7-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/421/pdf_file)) |
 | [831.913](831.913%20Gesch%C3%A4ftsreglement%20der%20SVA%20Aargau%20Sozialversicherung.md) | Geschäftsreglement der SVA Aargau Sozialversicherung |  | 2003-01-01 | 2003-01-01 |
 | [831.971](831.971%20Anstellungsreglement%20f%C3%BCr%20die%20Angestellten%20der%20SVA%20Aargau.md) | Anstellungsreglement für die Angestellten der SVA Aargau |  | 1998-10-30 | 1998-10-30 |
