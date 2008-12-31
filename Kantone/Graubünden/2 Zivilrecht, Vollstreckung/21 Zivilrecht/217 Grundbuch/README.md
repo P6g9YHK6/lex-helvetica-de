@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [217.100](217.100%20Verordnung%20%C3%BCber%20das%20Grundbuch%20im%20Kanton%20Graub%C3%BCnden%20%28KGBV%29.md) | Verordnung über das Grundbuch im Kanton Graubünden | KGBV | 2000-03-29 | 2007-04-01 |
+| [217.100](217.100%20Verordnung%20%C3%BCber%20das%20Grundbuch%20im%20Kanton%20Graub%C3%BCnden%20%28KGBV%29.md) | Verordnung über das Grundbuch im Kanton Graubünden | KGBV | 2000-03-29 | 2009-01-01 |
 | [217.200](217.200%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Grundbuch%C3%A4mter.md) | Verordnung über die Gebühren der Grundbuchämter |  | 2001-01-01 | 2007-01-01 ([GR 2006-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
 | [217.250](217.250%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20im%20Kanton%20Graub%C3%BCnden.md) | Verordnung über die amtliche Vermessung im Kanton Graubünden |  | 1994-09-01 | 2008-01-01 |
 | [217.260](217.260%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Bezug%20von%20Ausz%C3%BCgen%20und%20Auswertungen%20der%20Amtlichen%20Vermessung.md) | Verordnung über die Gebühren für den Bezug von Auszügen und Auswertungen der Amtlichen Vermessung |  | 2006-05-01 | 2008-01-01 |
