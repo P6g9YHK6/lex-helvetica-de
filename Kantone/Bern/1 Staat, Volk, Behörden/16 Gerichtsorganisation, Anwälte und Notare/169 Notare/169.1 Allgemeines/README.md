@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [169.11](169.11%20Notariatsgesetz%20%28NG%29.md) | Notariatsgesetz | NG | 2006-07-01 | 2006-07-01 |
+| [169.11](169.11%20Notariatsgesetz%20%28NG%29.md) | Notariatsgesetz | NG | 2006-07-01 | 2009-01-01 |
 | [169.112](169.112%20Notariatsverordnung%20%28NV%29.md) | Notariatsverordnung | NV | 2006-07-01 | 2006-07-01 |
