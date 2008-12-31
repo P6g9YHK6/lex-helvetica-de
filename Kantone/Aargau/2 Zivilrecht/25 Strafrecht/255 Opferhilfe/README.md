@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [255.111](255.111%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten.md) | Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten |  | 2005-09-01 | 2005-09-01 |
+| [255.112](255.112%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28VOH%29.md) | Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten | VOH | 2009-01-01 | 2009-01-01 |

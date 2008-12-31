@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [565.113](565.113%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20explosionsgef%C3%A4hrliche%20Stoffe.md) | Vollziehungsverordnung zur Bundesgesetzgebung über explosionsgefährliche Stoffe |  | 2003-11-01 | 2003-11-01 |
+| [565.113](565.113%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20explosionsgef%C3%A4hrliche%20Stoffe.md) | Vollziehungsverordnung zur Bundesgesetzgebung über explosionsgefährliche Stoffe |  | 2003-11-01 | 2009-01-01 |
