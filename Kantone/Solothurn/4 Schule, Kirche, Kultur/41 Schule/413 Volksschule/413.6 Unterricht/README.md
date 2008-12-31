@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.612](413.612%20Verordnung%20%C3%BCber%20die%20Unterrichtsberechtigung%20%28VUB%29.md) | Verordnung über die Unterrichtsberechtigung | VUB | 2007-08-01 | 2007-08-01 |
+| [413.612](413.612%20Verordnung%20%C3%BCber%20die%20Unterrichtsberechtigung%20%28VUB%29.md) | Verordnung über die Unterrichtsberechtigung | VUB | 2007-08-01 | 2009-01-01 |
 | [413.614](413.614%20Verordnung%20%C3%BCber%20die%20Gemeindebeitr%C3%A4ge%20an%20die%20Kosten%20der%20gymnasialen%20Ausbildung%20w%C3%A4hrend%E2%80%A6.md) | Verordnung über die Gemeindebeiträge an die Kosten der gymnasialen Ausbildung während der obligatorischen Schulzeit |  | 2007-01-01 | 2007-01-01 ([SO GS 101, 84](https://bgs.so.ch/api/de/change_documents/file_dictionaries/407/pdf_file)) |
 | [413.621](413.621%20Reglement%20%C3%BCber%20die%20Lektionspl%C3%A4ne%20f%C3%BCr%20die%20Volksschule.md) | Reglement über die Lektionspläne für die Volksschule |  | 2006-08-01 | 2006-08-01 |
 | [413.631](413.631%20Reglement%20%C3%BCber%20die%20Richtzahlen%20f%C3%BCr%20die%20Klassenbest%C3%A4nde%20der%20einzelnen%20Schularten%E2%80%A6.md) | Reglement über die Richtzahlen für die Klassenbestände der einzelnen Schularten und Unterrichtszweige |  | 2006-08-01 | 2006-08-01 |
