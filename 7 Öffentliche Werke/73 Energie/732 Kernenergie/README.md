@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [732.2](732.2%20Bundesgesetz%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Nuklearsicherheitsinspektorat%20%28ENSIG%29.md) | Bundesgesetz vom 22. Juni 2007 über das Eidgenössische Nuklearsicherheitsinspektorat (ENSIG) | ENSIG | 2008-01-01 | 2009-01-01 ([AS 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
 | [732.21](732.21%20Verordnung%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Nuklearsicherheitsinspektorat%20%28ENSIV%29.md) | Verordnung vom 12. November 2008 über das Eidgenössische Nuklearsicherheitsinspektorat (ENSIV) | ENSIV | 2009-01-01 | 2009-01-01 ([AS 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [732.221](732.221%20Personalreglement%20des%20Eidgen%C3%B6ssischen%20Nuklearsicherheitsinspektorats%20%28ENSI-Personalreglement%29.md) | Personalreglement vom 17. Oktober 2008 des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI-Personalreglement) |  | 2009-01-01 | 2009-01-01 ([AS 2008 5785](https://fedlex.data.admin.ch/eli/oc/2008/795)) |
+| [732.222](732.222%20Geb%C3%BChrenverordnung%20des%20Eidgen%C3%B6ssischen%20Nuklearsicherheitsinspektorats%20%28Geb%C3%BChrenverordnung%20ENSI%29.md) | Gebührenverordnung vom 9. September 2008 des Eidgenössischen Nuklearsicherheitsinspektorats (Gebührenverordnung ENSI) |  | 2009-01-01 | 2009-01-01 ([AS 2008 5797](https://fedlex.data.admin.ch/eli/oc/2008/796)) |
 | [732.33](732.33%20Verordnung%20%C3%BCber%20den%20Notfallschutz%20in%20der%20Umgebung%20von%20Kernanlagen%20%28Notfallschutzverordnung%29%20%281983%29.md) | Verordnung vom 28. November 1983 über den Notfallschutz in der Umgebung von Kernanlagen (Notfallschutzverordnung) |  | 1984-01-01 | 2009-01-01 ([AS 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [732.44](732.44%20Kernenergiehaftpflichtgesetz%20%28KHG%29%20%281983%29.md) | Kernenergiehaftpflichtgesetz vom 18. März 1983 (KHG) | KHG | 1984-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [732.441](732.441%20Kernenergiehaftpflichtverordnung%20%28KHV%29%20%281983%29.md) | Kernenergiehaftpflichtverordnung vom 5. Dezember 1983 (KHV) | KHV | 1984-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
