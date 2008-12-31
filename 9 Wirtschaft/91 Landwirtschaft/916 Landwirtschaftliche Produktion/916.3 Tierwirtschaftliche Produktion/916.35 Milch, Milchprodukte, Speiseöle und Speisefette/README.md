@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,4 @@
 | [916.350.4](916.350.4%20Verordnung%20%C3%BCber%20den%20Ausstieg%20aus%20der%20Milchkontingentierung%20%28VAMK%29.md) | Verordnung vom 10. November 2004 über den Ausstieg aus der Milchkontingentierung (VAMK) | VAMK | 2005-01-01 | 2008-05-01 ([AS 2008 373](https://fedlex.data.admin.ch/eli/oc/2008/98)) |
 | [916.351.0](916.351.0%20Milchqualit%C3%A4tsverordnung%20%28MQV%29%20%282005%29.md) | Milchqualitätsverordnung vom 23. November 2005 (MQV) | MQV | 2007-01-01 | 2008-03-01 ([AS 2008 565](https://fedlex.data.admin.ch/eli/oc/2008/125)) |
 | [916.351.021.1](916.351.021.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Hygiene%20bei%20der%20Milchproduktion%20%28VHyMP%29.md) | Verordnung des EDI vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP) | VHyMP | 2006-01-01 | 2008-03-01 ([AS 2008 567](https://fedlex.data.admin.ch/eli/oc/2008/126)) |
-| [916.355.1](916.355.1%20Verordnung%20%C3%BCber%20die%20Einfuhr%20von%20Milch%20und%20Milchprodukten%2C%20Speise%C3%B6l%20und%20Speisefetten%20sowie%E2%80%A6.md) | Verordnung vom 7. Dezember 1998 über die Einfuhr von Milch und Milchprodukten, Speiseöl und Speisefetten sowie von Kaseinen und Kaseinaten (Milch- und Speiseöleinfuhrverordnung, VEMSK) | VEMSK | 1999-01-01 | 2007-06-01 ([AS 2007 2379](https://fedlex.data.admin.ch/eli/oc/2007/330)) |
 | [916.357.1](916.357.1%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Buttereinfuhr.md) | Verordnung des BLW vom 30. März 1999 über die Buttereinfuhr |  | 1999-05-01 | 2000-11-01 ([AS 2000 2580](https://fedlex.data.admin.ch/eli/oc/2000/407)) |
