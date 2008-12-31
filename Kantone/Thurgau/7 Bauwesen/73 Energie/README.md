@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [731.1](731.1%20Gesetz%20%C3%BCber%20die%20Energienutzung%20%28ENG%29.md) | Gesetz über die Energienutzung | ENG | 2005-04-01 | 2005-04-01 |
+| [731.1](731.1%20Gesetz%20%C3%BCber%20die%20Energienutzung%20%28ENG%29.md) | Gesetz über die Energienutzung | ENG | 2005-04-01 | 2009-01-01 |
 | [731.11](731.11%20Energienutzungsverordnung%20%28ENV%29.md) | Energienutzungsverordnung | ENV | 2005-04-01 | 2008-01-01 |
 | [734.0](734.0%20Regierungsbeschluss%20betreffend%20die%20Bezeichnung%20der%20Lokalbeh%C3%B6rden%20gem%C3%A4ss%20Artikel%2044%E2%80%A6.md) | Regierungsbeschluss betreffend die Bezeichnung der Lokalbehörden gemäss Artikel 44 des Bundesgesetzes über die elektrischen Schwach- und Starkstromanlagen |  | 1902-11-21 | 1902-11-21 |
