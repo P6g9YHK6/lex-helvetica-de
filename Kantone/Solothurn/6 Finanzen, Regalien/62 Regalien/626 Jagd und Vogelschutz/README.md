@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [626.11](626.11%20Jagdgesetz.md) | Jagdgesetz | JaG | 1989-01-01 | 2005-01-01 ([SO GS 99, 79](https://bgs.so.ch/api/de/change_documents/file_dictionaries/217/pdf_file)) |
+| [626.11](626.11%20Jagdgesetz.md) | Jagdgesetz | JaG | 1989-01-01 | 2009-01-01 |
 | [626.12](626.12%20Jagdverordnung%20%28JaV%29.md) | Jagdverordnung | JaV | 1997-09-01 | 2006-08-01 |
 | [626.133](626.133%20Verordnung%20%C3%BCber%20die%20Pflichten%20der%20Jagdaufseher.md) | Verordnung über die Pflichten der Jagdaufseher |  | 1990-10-25 | 1990-10-25 |
 | [626.15](626.15%20Jagdpr%C3%BCfungsverordnung%20%28JaPV%29.md) | Jagdprüfungsverordnung | JaPV | 1989-04-24 | 2007-01-01 |
