@@ -4,40 +4,33 @@ nr: "774"
 title: "Kantonale Energieverordnung"
 short: "KEnV"
 link: "https://srl.lu.ch/app/de/texts_of_law/774"
-version_date: "2008-01-01"
+version_date: "2009-01-01"
 type: "Verordnung"
 adopted: "2018-09-25"
 in_force_since: "2004-07-01"
 source_format: "pdf"
 ---
 
-# Energieverordnung
+## Nr. 774 Energieverordnung 
 
-## vom 11. Dezember 1990*
+## vom 11. Dezember 1990* (Stand 1. Januar 2009)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 5 Absatz 1, 6, 7, 11 Absatz 2, 12 Absatz 4, 16 Absatz 1 und 23 des Energiegesetzes vom 7. März 1989 1 , 2 
+gestützt auf die §§ 5 Absatz 1, 6, 7, 11 Absatz 2, 12 Absatz 4, 16 Absatz 1 und 23 des Energiegesetzes vom 7. März 1989[^vom_11_dezember_1990_stand_1_januar_2009-1],[^vom_11_dezember_1990_stand_1_januar_2009-2] auf Antrag des Volkswirtschaftsdepartementes,
 
-## auf Antrag des Volkswirtschaftsdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_11_dezember_1990_stand_1_januar_2009-1]: SRL Nr. 773
+[^vom_11_dezember_1990_stand_1_januar_2009-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239). 
 
-## I. Zuständigkeit 3
+## I. Zuständigkeit[^i_zuständigkeit3-1]
 
-## § 1 4 <a id="art-1"></a>
+[^i_zuständigkeit3-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 
-## 1 Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Energiegesetz vom 7. März 1989 5 .
+### § 1 <a id="art-1"></a>
 
-## 2 Die Dienststelle Umwelt und Energie
-
-## a. bearbeitet energiewirtschaftliche und energietechnische Fragen innerhalb der kantonalen Verwaltung,
-
-## b. koordiniert die Tätigkeiten des Kantons im Bereich der Energie,
-
-## c. ist die Kontaktstelle zu den für die Energie zuständigen Bundesstellen, zu den Gemeinden, den Fachschulen, den privaten Fachorganisationen und zu den Unternehmungen der Energiewirtschaft,
-
-## d. bewilligt Ausnahmen im Sinn von § 20 des Energiegesetzes.
+2
 
 ## II. Energiesparmassnahmen
 
@@ -47,199 +40,58 @@ source_format: "pdf"
 
 Grundsätze
 
-## 1 Energieverluste von beheizten, gekühlten oder klimatisierten Gebäuden und Räumen sind, soweit technisch möglich, durch eine gute Wärmedämmung und geringe Luftdurchlässigkeit der Gebäudehülle zu vermeiden.
+<sup>1</sup> Energieverluste von beheizten, gekühlten oder klimatisierten Gebäuden und Räumen sind, soweit technisch möglich, durch eine gute Wärmedämmung und geringe Luftdurchlässigkeit der Gebäudehülle zu vermeiden.
 
-## 2 Bei Heizungs-, Lüftungs-, Klima- und Warmwasserbereitungsanlagen und bei gewerblichen und industriellen Kühlanlagen sind die Erzeugungs-, Speicher- und Verteil-verluste, soweit technisch möglich, geringzuhalten. Zudem ist der Verbrauch von elektrischer Energie durch die Wahl sparsamer Apparate und
+<sup>2</sup> Bei Heizungs-, Lüftungs-, Klima- und Warmwasserbereitungsanlagen und bei gewerblichen und industriellen Kühlanlagen sind die Erzeugungs-, Speicher- und Verteilverluste, soweit technisch möglich, geringzuhalten. Zudem ist der Verbrauch von elektrischer Energie durch die Wahl sparsamer Apparate und Verfahren und durch Anwendung geeigneter Steuer- und Regelkonzepte, soweit technisch möglich, tiefzuhalten.
 
-## Verfahren und durch Anwendung geeigneter Steuer- und Regelkonzepte, soweit technisch möglich, tiefzuhalten.
+<sup>3</sup> Haustechnische Anlagen sind fachgerecht zu warten und zu betreiben.
 
-## 3 Haustechnische Anlagen sind fachgerecht zu warten und zu betreiben.
+### § 3[^art_3-1] <a id="art-3"></a>
 
-### § 3 <a id="art-3"></a>
+Stand der Technik Die gemäss dieser Verordnung notwendigen energetischen und raumlufthygienischen Massnahmen sind nach dem Stand der Technik zu planen und auszuführen. Soweit das Energiegesetz und diese Verordnung nichts anderes bestimmen, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen und Empfehlungen der Fachorganisationen sowie der Konferenz der kantonalen Energiedirektoren und der Energiefachstellenkonferenz. Diese werden regelmässig vom Bau-, Umwelt- und Wirtschaftsdepartement bezeichnet und öffentlich publiziert.
 
-Anerkannte Regeln der Technik
+[^art_3-1]: Fassung gemäss Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
-## 1 Die zur Einhaltung der Vorschriften des § 2 notwendigen Massnahmen sind nach den anerkannten Regeln der Technik auszuführen.
+### geregelt.
 
-## 2 Soweit sich aus dieser Verordnung nichts anderes ergibt, gelten als anerkannte Regeln der Technik die Anforderungen, Grenzwerte und Rechenmethoden folgender Normen und Empfehlungen des Schweizerischen Ingenieur- und Architekten-Vereins (SIA):
+#### § 4[^art_4-1] <a id="art-4"></a>
 
-## a. Anforderungen an lüftungstechnische Anlagen (SIA V 382/1),
+Mustervorschriften der Kantone im Energiebereich
 
-## b. Bedarfsermittlung für lüftungstechnische Anlagen (SIA V 382/3),
+<sup>1</sup> Für den Wärmeschutz von Gebäuden, die Anforderungen an haustechnische Anlagen und den Höchstanteil an nichterneuerbaren Energien bei Neubauten gelten die im Anhang dieser Verordnung aufgeführten Mustervorschriften der Kantone im Energiebereich (MuKEn) vom 4. April 2008.
 
-## c. Warmwasserzentralheizungen (SIA 384/1),
+<sup>2</sup> Die Anforderungen und der Nachweis des winterlichen Wärmeschutzes sind in der Planungs- und Bauverordnung vom 27. November 2001[^art_4-2]
 
-## d. Wärmeleistungsbedarf von Gebäuden (SIA 384/2),
+[^art_4-1]: Fassung gemäss Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
+[^art_4-2]: SRL Nr. 736
 
-## e. Wärmeschutz im Hochbau (SIA 180).
+### 3
 
-### § 4 <a id="art-4"></a>
+#### § 5 <a id="art-5"></a>
 
-Grobanalysen
+<sup>2</sup> Der Planer hat die haustechnischen Anlagen abzunehmen, die Einhaltung der energierechtlichen Vorschriften zu überprüfen und in einem Abnahmeprotokoll zu bestätigen. Er hat das Abnahmeprotokoll der Baubewilligungsbehörde auf Verlangen einzureichen.
 
-## 1 Die Gemeinde ordnet die Erstellung der Grobanalysen gemäss § 10 Absatz 1 des Energiegesetzes an. 5a
+## 2. Öl- und Gasbrenner[^2_öl_und_gasbrenner10-1]
 
-## 2 Die ermittelte Energiekennzahl und die ermittelte installierte spezifische Heizleistung sind auf einem amtlichen Formular festzuhalten.
+[^2_öl_und_gasbrenner10-1]: Fassung gemäss Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
-## 3 Gesuche um Beiträge gemäss § 10 Absatz 3 des Energiegesetzes sind der Dienststelle Umwelt und Energie einzureichen. 6 
+## §§ 6–10 [^6_10_11-1]
 
-### § 5 <a id="art-5"></a>
+[^6_10_11-1]: Aufgehoben durch Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
-Inbetriebsetzung und Abnahme haustechnischer Anlagen
+### § 11 <a id="art-11"></a>
 
-## 1 Der Ersteller hat die haustechnischen Anlagen fachgerecht in Betrieb zu setzen und einzuregulieren.
+Messgeräte
 
-## 2 Der Planer hat die haustechnischen Anlagen abzunehmen, die Einhaltung der energierechtlichen Vorschriften zu überprüfen und in einem Abnahmeprotokoll zu bestätigen. Er hat das Abnahmeprotokoll der Baubewilligungsbehörde auf Verlangen einzureichen.
+<sup>12</sup>
 
-## 2. Heizungs-, Kühl- und Warmwasserbereitungsanlagen
+<sup>1</sup> Öl- und Gasbrenner sind mit Betriebsstundenzählern auszurüsten. Die Betriebsstundenzähler müssen jede Leistungsstufe getrennt erfassen. Bei modulierenden Öl- und Gasbrennern sind Öl- oder Gaszähler einzubauen.
 
-### § 6 <a id="art-6"></a>
+<sup>2</sup> Bestehende Anlagen sind innert sieben Jahren auf den Stand gemäss Absatz 1 nachzurüsten.
 
-Dimensionierung der Wärmeerzeuger
+## §§ 12–17[^12_1713-1]
 
-## 1 Für Neubauten ist der Wärmeerzeuger nach dem Wärmeleistungsbedarf des Gebäudes entsprechend den anerkannten Regeln der Technik zu bestimmen.
-
-## 2 Beim Ersatz von Wärmeerzeugern ist die erforderliche Wärmeerzeugerleistung anhand der bisherigen Betriebsdaten neu zu bestimmen. Allfällige wärmetechnische Verbesserungen sind zu berücksichtigen.
-
-## 3 Als Leistungsreserven sind höchstens 30 Prozent auf den errechneten Heizenergiebedarf zulässig. Für höhere Reserven sind separate Wärmeerzeuger vorzusehen.
-
-### § 7 <a id="art-7"></a>
-
-Anforderungen an Wärmeerzeuger
-
-## 1 Neue Wärmeerzeuger sind zugelassen, wenn sie den Richtlinien des Eidgenössischen Departements des Innern über die Typenprüfung von Heizkesseln und Zerstäuberbrennern bezüglich der lufthygienischen Anforderungen entsprechen.
-
-## 2 Neue Wärmeerzeuger, die keiner Typenprüfung des Bundes unterstellt sind, dürfen die im Anhang 2 dieser Verordnung angegebenen Bereitschaftsverluste nicht überschreiten.
-
-## 3 Neue Gaswärmeerzeuger mit atmosphärischen Brennern für Heizung und Warmwasser müssen mindestens den energietechnischen Anforderungen nach Anhang 3 dieser Verordnung genügen.
-
-### § 8 <a id="art-8"></a>
-
-Abgasverluste, Wirkungsgrad
-
-## 1 Für neue und bestehende Anlagen, die mit Gasgebläsebrennern oder mit Brennern für Heizöl «Extra- Leicht» betrieben werden, gelten die Grenzwerte der Abgasverluste der Luftreinhalte-Verordnung 7 , ohne Begrenzung der Feuerungswärmeleistung nach oben. Sie gelten unabhängig von der Absicherungstemperatur und vom Wärmeträger. 8 
-
-## 2 Für Wärmeerzeugungen mit atmosphärischen Gasbrennern gelten die Bestimmungen der Luftreinhalte- Verordnung.
-
-## 3 Bei Anlagen zur industriellen und gewerblichen Nutzung (Prozess- und Dampferzeugungsanlagen sowie Anlagen für thermische Nachverbrennungen usw.), die mit Gasgebläsebrennern oder mit Brennern für Heizöl «Extra-Leicht» betrieben werden, gelten die Grenzwerte der Abgasverluste gemäss Absatz 1. Auf die Einhaltung dieser Grenzwerte kann nur verzichtet werden, wenn der Nachweis erbracht wird, dass es technisch nicht möglich oder der Aufwand unverhältnismässig ist. Auf Gesuch hin legt die Dienststelle Umwelt und Energie den Grenzwert fest. 9 
-
-## 4 Für die Abgasverluste der Anlagen mit Gasgebläse- und/oder Öldruckzerstäuberbrennern gelten die Messtoleranzen der Messempfehlungen des Bundesamtes für Umwelt, Wald und Landschaft (BUWAL). Für alle übrigen Anlagen gelten ± 0,5 Prozentpunkte. 8 
-
-## 5 Die massgeblichen Grenzwerte gelten nicht für
-
-## a. Durchfluss-Wassererwärmer mit atmosphärischen Gasbrennern,
-
-## b. direkt befeuerte Speicherwassererwärmer bis 30 Liter Speicherwasserinhalt,
-
-## c. Feststoff-Wärmeerzeuger sowie Doppelbrand-Wärmeerzeuger im Feststoffbetrieb,
-
-## d. Feuerungen, welche im Kalenderjahr weniger als 100 Betriebsstunden betrieben werden,
-
-## e. Feuerungen mit einer Feuerungswärmeleistung bis 12 kW, die ausschliesslich zur Beheizung von 1–2 nebenliegenden Einzelräumen, Medium Luft, dienen,
-
-## f. Durchlauferhitzer zur Trinkwassererwärmung mit einer Feuerungswärmeleistung bis 35 kW. 8
-
-## 6 Für Ölverdampfungsbrenner gelten die Vorschriften der Luftreinhalte-Verordnung. 8
-
-## 7 Direkt befeuerte Speicherwassererwärmer dürfen folgende Abgasverluste nicht überschreiten:
-
-## Anlagen bis 400 Liter Speicherinhalt:
-
-## – nach dem 31. Dezember 1992 installiert 12%
-
-## – vor dem 1. Januar 1993 installiert 14%
-
-## Anlagen über 400 Liter Speicherinhalt:
-
-## – nach dem 31. Dezember 1992 installiert 6%
-
-## – vor dem 1. Januar 1993 installiert 12% 8
-
-### § 9 <a id="art-9"></a>
-
-Leistungsaufteilung
-
-## Öl- und gasbefeuerte Wärmeerzeuger mit einer Feuerungswärmeleistung über 70 kW sind mit mehrstufigen oder modulierenden Brennern auszurüsten.
-
-### § 10 <a id="art-10"></a>
-
-Feststoff-Wärmeerzeuger
-
-## 1 Feststoff-Wärmeerzeuger ohne automatische Brennstoffzufuhr dürfen nur mit einem Wärmespeicher betrieben werden. Dieser muss mindestens die Energie einer Kesselfüllung aufnehmen können. Dies gilt auch beim Ersatz von Heizkesseln, sofern es die Platzverhältnisse zulassen.
-
-## 2 Die Installation neuer Wechselbrand-Wärmeerzeuger ist untersagt.
-
-## 3 Umstellbrand-Wärmeerzeuger sind zugelassen, wenn sie den Richtlinien des Eidgenössischen Departements des Innern über die Typenprüfung von Heizkesseln und Zerstäuberbrennern bezüglich der lufthygienischen Anforderungen entsprechen.
-
-## 4 Doppelbrand-Wärmeerzeuger haben vollständig getrennte Feuerungsräume und Rauchgasabgänge für Heizöl/Gas und feste Brennstoffe aufzuweisen.
-
-§ 11 10         Messgeräte
-
-## 1 Öl- und Gasbrenner sind mit Betriebsstundenzählern auszurüsten. Die Betriebsstundenzähler müssen jede Leistungsstufe getrennt erfassen. Bei modulierenden Öl- und Gasbrennern sind Öl- oder Gaszähler einzubauen.
-
-## 2 Bestehende Anlagen sind innert sieben Jahren auf den Stand gemäss Absatz 1 nachzurüsten.
-
-### § 12 <a id="art-12"></a>
-
-Vorlauftemperatur
-
-## Warmwasserzentralheizungen in Neubauten sind so auszulegen, dass bei der tiefsten Aussentemperatur, von der nach den anerkannten Regeln der Technik auszugehen ist, die Vorlauftemperatur auf die Raumheizflächen höchstens 60°C beträgt.
-
-### § 13 <a id="art-13"></a>
-
-Steuerung und Regelung
-
-## 1 Die Vorlauftemperaturen sind witterungs- und zeitabhängig oder nach dem Bedarf der einzelnen Räume zu steuern und zu regeln.
-
-## 2 Ist der Wärmebedarf in den einzelnen Räumen infolge Fremdwärmeanfall, unregel-mässiger Benützungszeiten oder aus andern Gründen wesentlich verschieden, ist diesem Umstand durch geeignete Massnahmen Rechnung zu tragen.
-
-## 3 Die gewünschte Raumtemperatur muss in jedem Raum einzeln eingestellt und selbsttätig reguliert werden können (z.B. mittels Raumthermostaten oder Thermostatventilen). 11 
-
-### § 14 <a id="art-14"></a>
-
-Wassererwärmer
-
-## 1 Bei Neuinstallation oder Ersatz von Wärmeerzeugern mit an- oder aufgebautem Wassererwärmer muss die Warmwassertemperatur unabhängig von der Kesseltemperatur geregelt und auf höchstens 60°C begrenzt werden.
-
-## 2 Höhere Betriebstemperaturen sind zulässig bei Wassererwärmern in industriellen und gewerblichen Betrieben, wenn es aus betrieblichen Gründen erforderlich ist. 12 
-
-### § 15 <a id="art-15"></a>
-
-Warmwasserverteilung
-
-## Umwälzpumpen in Zirkulationssystemen müssen zeitabhängig gesteuert werden.
-
-### § 16 <a id="art-16"></a>
-
-Wärmedämmung haustechnischer Anlagen
-
-## 1 In Neubauten sind Heizleitungen in unbeheizten Räumen, erdverlegte Heizleitungen, Warmwasserverteil- und Zirkulationsleitungen und ihre Armaturen gegen Wärmeverluste zu dämmen. Massgebend sind die
-
-## Minimalanforderungen gemäss Anhang 4 dieser Verordnung.
-
-## 2 In bestehenden Bauten sind frei zugängliche Leitungen und Armaturen beim Ersatz des Wärmeerzeugers den Anforderungen gemäss Absatz 1 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
-
-## 3 Bei Neuinstallation oder Ersatz von Wärmespeichern oder Wassererwärmern gelten die Mindestanforderungen an die Wärmedämmung gemäss Anhang 5 dieser Verordnung.
-
-### § 17 <a id="art-17"></a>
-
-Kühlräume
-
-## 1 Bei Kühl- und Tiefkühlräumen mit einem Nutzvolumen von mehr als 5 m 3, die auf weniger als + 8°C gekühlt werden, ist der Wärmeschutz so vorzusehen, dass der mittlere Wärmefluss durch die den Kühlraum begrenzenden Bauteile 5 W/m2 nicht übersteigt. Für die Berechnung des Wärmeflusses wird von der Auslegungstemperatur des Kühlraums einerseits und den folgenden Temperaturen andererseits ausgegangen:
-
-## a. Beheizte Räume und Hallen: Auslegungstemperatur für Beheizung
-
-## b. Aussenklima: 20°C
-
-## c. Erdreich sowie unbeheizte
-
-## Räume und Hallen: 10°C
-
-## Bei Kühl- und Tiefkühlräumen mit weniger als 30 m3 Nutzvolumen entbindet die Einhaltung eines mittleren k-Wertes von k < 0,15 W/m2 K von diesen Wärmefluss-Anforderungen.
-
-## 2 Die bei der Kälteerzeugung anfallende Abwärme ist auszunützen, sofern eine Verwendungsmöglichkeit vorhanden ist.
-
-## 3 Bestehende Kühlräume und Kälteerzeugungsanlagen sind gemäss den Vorschriften der Absätze 1 und 2 anzupassen, wenn sie wesentlich geändert oder erneuert werden. Änderungen und Erneuerungen sind vor ihrer Ausführung der Gemeinde zu melden. Ein Verstoss gegen die Meldepflicht ist strafbar gemäss § 25 des Energiegesetzes. 12a 
+[^12_1713-1]: Aufgehoben durch Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
 ## 3. Raumklima
 
@@ -247,432 +99,251 @@ Kühlräume
 
 Klima- und Lüftungsanlagen
 
-## 1 Klima- und Lüftungsanlagen bedürfen einer Bewilligung. Der Bedarfsnachweis ist im Sinn von § 12 Absatz 2 des Energiegesetzes zu erbringen, wenn beim Bauvorhaben
+<sup>1</sup> Klima- und Lüftungsanlagen bedürfen einer Bewilligung. Der Bedarfsnachweis ist im Sinn von § 12 Absatz 2 des Energiegesetzes zu erbringen, wenn beim Bauvorhaben a. die gesamte installierte Lufterhitzerleistung 20 kW übersteigt, b. die gesamte installierte Kälteleistung 10 kW übersteigt, c. die gesamte installierte elektrische Heizleistung für die Befeuchtung 10 kW übersteigt. Der Gesuchsteller hat für den Bedarfsnachweis ein amtliches Formular zu verwenden.[^art_18-1]
 
-## a. die gesamte installierte Lufterhitzerleistung 20 kW übersteigt,
+2–9 … [^art_18-2]
 
-## b. die gesamte installierte Kälteleistung 10 kW übersteigt,
-
-## c. die gesamte installierte elektrische Heizleistung für die Befeuchtung 10 kW übersteigt.
-
-## Der Gesuchsteller hat für den Bedarfsnachweis ein amtliches Formular zu verwenden. 13
-
-## 2 Es sind optimierte Wärmerückgewinnungsanlagen mit einem minimalen Wirkungsgrad von 50 Prozent einzubauen.
-
-## 3 Die Raumlufttemperaturen in klimatisierten Räumen mit mechanischer Kühlung sind gemäss Anhang 1 dieser Verordnung auszulegen.
-
-## 4 Die Betriebszeit der Anlage ist durch eine geeignete Steuerung auf das unbedingt Erforderliche zu beschränken.
-
-## 5 Für Räume mit unterschiedlichen Verwendungszwecken oder Betriebszeiten ist eine Gruppenunterteilung vorzunehmen oder jeder Raum benützungsabhängig zu steuern.
-
-## 6 Die anfallende Abwärme beim Einsatz von Kälte ist auszunützen, sofern eine Verwendungsmöglichkeit vorhanden ist.
-
-## 7 Die Möglichkeiten der freien Kühlung sind zu nutzen.
-
-## 8 Die einzelnen Teilanlagen sind mit Betriebsstundenzählern für jede Stufe auszurüsten.
-
-## 9 Lüftungsanlagen mit einem Gesamtluftvolumen unter 1500 m3/h bedürfen keiner Bewilligung. Sie sind vor ihrer Ausführung mit einem amtlichen Formular der Gemeinde zu melden. 13 
+[^art_18-1]: Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
+[^art_18-2]: Aufgehoben durch Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
 ### § 19 <a id="art-19"></a>
 
-Entlüftungsanlagen
-
-## 1 Entlüftungsanlagen sind so auszulegen, dass der Abluftstrom für jeden angeschlossenen Raum benützungsabhängig gesteuert werden kann.
-
-## 2 Bei der Dimensionierung zentraler Ventilatoren muss die Gleichzeitigkeit der Benützung berücksichtigt werden. Zur Anpassung des Betriebs zentraler Ventilatoren an den jeweiligen Bedarf ist die Wahl mehrstufiger oder stufenloser Antriebe vorzusehen.
-
-## 3 Zentrale Dachventilatoren mit Absaugung über ungesteuerte Tellerventile sind bei Neu- und Umbauten nicht zulässig.
-
-## 4 Bei Dauerabluftströmen über 2000 m3/h ist eine kontrollierte Zuführung der Ersatzluft mit Wärmerückgewinnung vorzusehen.
+4
 
 ## 4. Verbrauchsabhängige Wärmekostenverteilung
 
-§ 20 14         Grundsätze
+### § 20[^art_20-1] <a id="art-20"></a>
 
-## 1 In zentral beheizten Neubauten mit mehr als sechs Wärmebezügern sind die Kosten des Energieverbrauchs für Heizung und Warmwasser unter Berücksichtigung des tatsächlichen Verbrauchs auf die einzelnen Bezüger zu verteilen.
+Grundsätze
 
-## 2 Ist die räumliche Aufteilung von Neubauten noch unklar, ist pro Stockwerk oder pro mögliche Nutzzone mindestens eine Wärmemessung einzurichten.
+<sup>1</sup> In zentral beheizten Neubauten mit mehr als sechs Wärmebezügern sind die Kosten des Energieverbrauchs für Heizung und Warmwasser unter Berücksichtigung des tatsächlichen Verbrauchs auf die einzelnen Bezüger zu verteilen.
+
+<sup>2</sup> Ist die räumliche Aufteilung von Neubauten noch unklar, ist pro Stockwerk oder pro mögliche Nutzzone mindestens eine Wärmemessung einzurichten.
+
+[^art_20-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 
 ### § 21 <a id="art-21"></a>
 
 Ausrüstung
 
-## 1 Die abrechnungspflichtigen Bauten sind mit Erfassungsgeräten zur Ermittlung des Wärmeverbrauchs der einzelnen Bezüger auszurüsten. Zudem sind Einrichtungen anzubringen, die es erlauben, in jedem beheizten Raum die Temperatur einzeln einzustellen und selbsttätig zu regulieren (z.B. mittels Raumthermostaten oder Thermostatventilen). 15 
+<sup>1</sup> Die abrechnungspflichtigen Bauten sind mit Erfassungsgeräten zur Ermittlung des Wärmeverbrauchs der einzelnen Bezüger auszurüsten. Zudem sind Einrichtungen anzubringen, die es erlauben, in jedem beheizten Raum die Temperatur einzeln einzustellen und selbsttätig zu regulieren (z.B. mittels Raumthermostaten oder Thermostatventilen).[^art_21-1]
 
-## 2 Für die verbrauchsabhängige Wärmekostenverteilung können Systeme nach folgenden Messprinzipien eingesetzt werden:
+<sup>2</sup> Für die verbrauchsabhängige Wärmekostenverteilung können Systeme nach folgenden Messprinzipien eingesetzt werden: a. Wärmezähler, b. elektronische Heizkostenverteiler, c. Heizkostenverteiler nach dem Verdunsterprinzip; sie dürfen nur verwendet werden, wenn die durchschnittliche Oberflächentemperatur der Heizkörper während der Heizperiode über 40 °C liegt, wobei der Einfluss von Thermostatventilen und der Nachtabsenkung zu berücksichtigen ist, d. integrale Wärmeregelungs-, Verteil- und Messsysteme.
 
-## a. Wärmezähler,
+<sup>3</sup> Bei Flächenheizungen ist für den Bauteil zwischen der Wärmeabgabe und der angrenzenden Nutzeinheit ein U-Wert von maximal 0,7 W/m<sup>2</sup>K einzuhalten.[^art_21-2]
 
-## b. elektronische Heizkostenverteiler,
+[^art_21-1]: Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
+[^art_21-2]: Fassung gemäss Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
-## c. Heizkostenverteiler nach dem Verdunsterprinzip; sie dürfen nur verwendet werden, wenn die durchschnittliche Oberflächentemperatur der Heizkörper während der Heizperiode über 40°C liegt, wobei der Einfluss von Thermostatventilen und der Nachtabsenkung zu berücksichtigen ist,
+### 5
 
-## d. integrale Wärmeregelungs-, Verteil- und Messsysteme.
+#### § 22 <a id="art-22"></a>
 
-## 3 Bei Flächenheizungen (Boden- und Deckenheizungen) in Neubauten darf der k-Wert in den Zwischendecken höchstens 0,80 W/m2 K, in Decken über unbeheizten Räumen höchstens 0,30 W/m 2 K und in Böden und Decken gegen Aussenluft höchstens 0,30 W/m2 K betragen. 15 
-
-§ 22 16         Ausnahmen
-
-## Die Dienststelle Umwelt und Energie bewilligt auf Gesuch hin Ausnahmen von der Ausrüstungspflicht, wenn der Grenzwert des Heizwärmebedarfs H<sup>g</sup> für Neubauten um mindestens 40 Prozent unterschritten ist oder wenn die spezifische Wärmeerzeugerleistung höchstens 20 W/m2 Energiebezugsfläche beträgt.
-
-### § 23 <a id="art-23"></a>
-
-Erfassungsgeräte
-
-## 1 Werden Wärme- und Warmwasserzähler verwendet, müssen sie entweder mit dem eidgenössischen Zulassungszeichen oder mit dem Gütezeichen einer vom Bund ermächtigten Prüfstelle versehen sein.
-
-## 2 Heizkostenverteiler müssen mit dem Gütezeichen einer vom Bund ermächtigten Prüfstelle versehen sein.
-
-## 3 Erfassungsgeräte sind nach den anerkannten Regeln der Technik und den Richtlinien der Fachverbände einzubauen und in Betrieb zu nehmen.
-
-## 4 Die Erfassungsgeräte müssen nach den Vorschriften des Herstellers ordnungsgemäss gewartet werden.
-
-### § 24 <a id="art-24"></a>
+#### § 23[^art_23-1] <a id="art-23"></a>
 
 Abrechnungspflicht
 
-## 1 Wo Erfassungsgeräte installiert sind, müssen sie für die Abrechnung benützt werden. Dabei sind die im Abrechnungsmodell des Bundesamtes für Energiewirtschaft formulierten Grundsätze einzuhalten.
+<sup>1</sup> In Bauten, für die eine Ausrüstungspflicht besteht, sind die Kosten für den Wärmeverbrauch (Heizenergie und evtl. Warmwasser) zum überwiegenden Teil anhand des gemessenen Verbrauchs der einzelnen Wärmebezüger abzurechnen.
 
-## 2 Die Wärmekostenabrechnung muss für den einzelnen Verbraucher verständlich dargestellt sein.
+<sup>2</sup> Für die entsprechenden Abrechnungen dürfen nur Geräte verwendet werden, deren Konformität durch das Bundesamt für Metrologie anerkannt ist.
 
-§ 25 17         Richtlinien
+<sup>3</sup> Für die Verteilung der Kosten sind die im Abrechnungsmodell des Bundesamtes für Energie formulierten Grundsätze einzuhalten.
 
-## Die Dienststelle Umwelt und Energie erlässt Richtlinien über die verbrauchsabhängige Heizkostenabrechnung.
+[^art_23-1]: Fassung gemäss Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
-§ 26 18         Vollzug
+## §§ 24–25[^24_2522-1]
 
-## Die Ausrüstung der Neubauten wird im Baubewilligungsverfahren angeordnet.
+[^24_2522-1]: Aufgehoben durch Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
-## § 27 19 <a id="art-27"></a>
+### § 26 <a id="art-26"></a>
+
+Vollzug
+
+<sup>23</sup>
+
+Die Ausrüstung der Neubauten wird im Baubewilligungsverfahren angeordnet.
+
+### § 27[^art_27-1] <a id="art-27"></a>
+
+[^art_27-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 
 ## 5. Ausnahmeverfahren
 
-## § 28 20 <a id="art-28"></a>
+### § 28[^art_28-1] <a id="art-28"></a>
 
-## Gesuche um die Bewilligung von Ausnahmen gemäss § 20 des Energiegesetzes sind mit einer ausführlichen Begründung bei der Dienststelle Umwelt und Energie einzureichen.
+Gesuche um die Bewilligung von Ausnahmen gemäss § 20 des Energiegesetzes sind mit einer ausführlichen Begründung bei der Dienststelle Umwelt und Energie einzureichen.
+
+[^art_28-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 
 ## III. Förderungsmassnahmen
 
-§ 29 21         Gebührenreduktion
+### § 29[^art_29-1] <a id="art-29"></a>
 
-## Für in Betrieb stehende und neue Kleinwasserkraftwerke mit einer Leistung bis höchstens 300 kW kann auf Gesuch hin auf die Erhebung von Wasserzinsen und Verwaltungsgebühren verzichtet werden, wenn die erzeugte Energie dem Eigenverbrauch dient und nicht anderweitig veräussert wird.
+6
+
+[^art_29-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 
 ### § 30 <a id="art-30"></a>
 
-Beiträge an Energieforschung und Energienutzung
+Beiträge an Energieforschung und Energienutzung Beiträge an die Erstellung und den Betrieb von Versuchs- und Demonstrationsanlagen gemäss § 24 des Energiegesetzes können ausgerichtet werden, wenn das Vorhaben a. von öffentlichem Interesse ist und b. ohne finanzielle Unterstützung des Kantons nicht realisiert werden kann.
 
-## Beiträge an die Erstellung und den Betrieb von Versuchs- und Demonstrationsanlagen gemäss § 24 des Energiegesetzes können ausgerichtet werden, wenn das Vorhaben
+### § 31[^art_31-1] <a id="art-31"></a>
 
-## a. von öffentlichem Interesse ist und
+Verfahren Beitragsgesuche sind vor der Ausführung eines Vorhabens mit den Projektunterlagen der Dienststelle Umwelt und Energie einzureichen.
 
-## b. ohne finanzielle Unterstützung des Kantons nicht realisiert werden kann.
-
-§ 31 22         Verfahren
-
-## Beitragsgesuche sind vor der Ausführung eines Vorhabens mit den Projektunterlagen der Dienststelle Umwelt und Energie einzureichen.
+[^art_31-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 
 ### § 32 <a id="art-32"></a>
 
-Pflichten des Empfängers
-
-## Die Empfänger der Beiträge sind zur Zusammenarbeit mit dem Kanton verpflichtet. Insbesondere haben sie Einblick in den Stand und die Ergebnisse der Untersuchungen zu gewähren.
+Pflichten des Empfängers Die Empfänger der Beiträge sind zur Zusammenarbeit mit dem Kanton verpflichtet. Insbesondere haben sie Einblick in den Stand und die Ergebnisse der Untersuchungen zu gewähren.
 
 ## IV. Schlussbestimmungen
 
-### 340 400 7990 8780
+### 7 Anhang[^7_anhang-1]
 
-### 600 700
-
-### 800 900
+[^7_anhang-1]: Fassung gemäss Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
 #### § 33 <a id="art-33"></a>
 
-Inkrafttreten
+## Mustervorschriften der Kantone im Energiebereich gemäss § 4 (MuKEn; Auszug) 
 
-## Diese Verordnung tritt am 1. Januar 1991 in Kraft. Sie ist zu veröffentlichen.
+B. Wärmeschutz von Gebäuden
 
-## Luzern, 11. Dezember 1990
+### Art. 1.7 <a id="art-1"></a>
 
-## Im Namen des Regierungsrates
+Anforderungen und Nachweis sommerlicher Wärmeschutz
 
-## Der Schultheiss: Muff
+<sup>1</sup> Der sommerliche Wärmeschutz ist nachzuweisen.
 
-## Der Staatsschreiber: Baumeler
+<sup>2</sup> Bei gekühlten Räumen oder bei Räumen, bei welchen eine Kühlung notwendig oder erwünscht ist, sind die Anforderungen an den g-Wert, die Steuerung und die Windfestigkeit des Sonnenschutzes nach dem Stand der Technik einzuhalten.
 
-\* G 1990 620
+<sup>3</sup> Bei den anderen Räumen sind die Anforderungen an den g-Wert des Sonnenschutzes nach dem Stand der Technik einzuhalten.
 
-1 SRL Nr. 773
+### Art. 1.8 <a id="art-1"></a>
 
-2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+Befreiung/Erleichterungen
 
-3 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+<sup>3</sup> Von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle gemäss Art. 1.7 sind befreit: a.  Bauten, deren Baubewilligung auf maximal 3 Jahre befristet ist (provisorische Bauten), b.  Umnutzungen, wenn damit keine Räume neu unter Art. 1.7 fallen, c.  Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird.
 
-4 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+### Art. 1.9 <a id="art-1"></a>
 
-5 SRL Nr. 773. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+8
 
-5a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+<sup>2</sup> Für Kühl- und Tiefkühlräume mit weniger als 30 m<sup>3</sup> Nutzvolumen sind die Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert von U = 0,15 W/m<sup>2</sup>K einhalten.
 
-6 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+### Art. 1.10 Gewächshäuser und beheizte Traglufthallen <a id="art-1"></a>
 
-7 SR 814.318.142.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+<sup>1</sup> Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrechterhalten werden müssen, gelten die Anforderungen gemäss Empfehlung der Energiefachstellenkonferenz «Beheizte Gewächshäuser».
 
-8 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489), wurden die Absätze 1, 3 und 4 neu gefasst sowie die Absätze 5–7 eingefügt.
+<sup>2</sup> Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung der Energiefachstellenkonferenz «Beheizte Traglufthallen».
 
-9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+C. Anforderungen an haustechnische Anlagen
 
-10 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
+### Art. 1.11 Wärmeerzeugung <a id="art-1"></a>
 
-11 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
+<sup>1</sup> Mit fossilen Brennstoffen betriebene Heizkessel bei Neubauten mit einer Absicherungstemperatur von weniger als 110°C müssen die Kondensationswärme ausnützen können.
 
-12 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489), wurde Absatz 2 aufgehoben. Der bisherige Absatz 3 wurde zu Absatz 2.
+<sup>2</sup> Die gleiche Anforderung gilt beim Ersatz einer Wärmeerzeugungsanlage, soweit es technisch möglich und der Aufwand verhältnismässig ist.
 
-12a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+### Art. 1.14 Wassererwärmer und Wärmespeicher <a id="art-1"></a>
 
-13 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
+<sup>1</sup> Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach Bundesrecht keine energetischen Anforderungen bestehen, dürfen bezüglich allseitiger Wärmedämmung die Dämmstärken gemäss Tabelle 1 nicht unterschreiten.
 
-14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+<sup>2</sup> Wassererwärmer sind für eine Betriebstemperatur von max. 60 °C auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein muss.
 
-15 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
+<sup>3</sup> Der Neueinbau einer direkt-elektrischen Erwärmung des Brauchwarmwassers ist in Wohnbauten nur erlaubt, wenn a.  das Brauchwarmwasser während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird oder b.  das Brauchwarmwasser primär mittels erneuerbarer Energie oder nicht anders nutzbarer Abwärme erwärmt wird. 9
 
-16 Fassung gemäss Änderung vom 6. Juli 2004, in Kraft seit dem 1. Juli 2004 (G 2004 363).
+Tabelle 1: Minimale Dämmstärken bei Wassererwärmern sowie Warmwasser- und Wärmespeichern
 
-17 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+### Art. 1.15 Wärmeverteilung und -abgabe <a id="art-1"></a>
 
-18 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+<sup>1</sup> Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme dürfen bei der massgebenden Auslegetemperatur höchstens 50°C, bei Fussbodenheizungen höchstens 35°C betragen. Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und Ähnliches, sofern diese nachgewiesenermassen eine höhere Vorlauftemperatur benötigen.
 
-19 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+<sup>2</sup> Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen inklusive Armaturen und Pumpen sind durchgehend mindestens mit den Dämmstärken gemäss Tabelle 2 gegen Wärmeverluste zu dämmen: a.  Verteilleitungen der Heizung in unbeheizten Räumen und im Freien, b.  Warmwasserleitungen in unbeheizten Räumen und im Freien, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen, c.  Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen, d.  Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
 
-20 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+<sup>3</sup> In begründeten Fällen wie z.B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30°C und bei Armaturen, Pumpen, usw. können die Dämmstärken reduziert werden. Die angegebenen Dämmstärken gelten für Betriebstemperaturen bis 90°C, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
 
-21 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
+<sup>4</sup> Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Tabelle 3 nicht überschritten werden.
 
-22 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239). Anhang 1
+<sup>5</sup> Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderungen gemäss Absatz 3 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
 
-## Massgebende Raumlufttemperaturen für zu kühlende Räume
+<sup>6</sup> In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln. Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30°C beheizt werden. 10
 
-Raumlufttemperaturen in klimatisierten Räumen im Komfortbereich
+Tabelle 2: Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen
 
-| Aussenlufttemperatur | (°C) | 20 | 22 | 24 | 26 | 28 | 30 | 32 |
-|---|---|---|---|---|---|---|---|---|
+Tabelle 3: Maximale UR-Werte für erdverlegte Leitungen
 
-Raumlufttemperatur bei Betrieb mit mechanischer
+### Art. 1.16 Abwärmenutzung <a id="art-1"></a>
 
-| Kühlung | (°C) | 24 | 24 | 24 | 25 | 26 | 27 | 28 |
-|---|---|---|---|---|---|---|---|---|
+Im Gebäude anfallende Abwärme, insbesondere jene aus Kälteerzeugung sowie aus gewerblichen und industriellen Prozessen, ist zu nutzen, soweit dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 
-Anhang 2
+### Art. 1.17 Lüftungstechnische Anlagen <a id="art-1"></a>
 
-## Bereitschaftsverluste für Heizkessel
+<sup>1</sup> Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten, welche einen Temperatur-Änderungsgrad nach dem Stand der Technik aufweist.
 
-Kesselnennleistung in kW: Q<sup>N</sup> Maximaler Bereitschaftsverlust in kW: Q<sup>B</sup> Randbedingungen: Betriebstemperatur 70°C, Raumtermperatur 20°C
+<sup>2</sup> Einfache Abluftanlagen von beheizten Räumen sind entweder mit einer kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr als 1000 m<sup>3</sup>/h beträgt und die Betriebsdauer mehr als 500 h/a beträgt. Dabei gelten mehrere getrennte einfache Abluftanlagen im gleichen Gebäude als eine Anlage. 11
 
-| QN | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 | 120 | 140 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | 0,35 | 0,41 | 0,47 | 0,54 | 0,60 | 0,64 | 0,68 | 0,71 | 0,75 | 0,80 | 0,84 |
-| QN | 160 180 | 200 | 220 | 240 | 260 | 280 | 300 | 350 | 400 | 450 |
-| QB | 0,89 | 0,93 | 0,98 | 1,02 | 1,07 | 1,11 | 1,16 | 1,20 | 1,31 | 1,43 | 1,54 |
-| QN | 500 550 | 600 | 650 | 700 | 750 | 800 | 850 | 900 | 950 | 1000 |
-| QB | 1,65 | 1,76 | 1,88 | 1,99 | 2,10 | 2,21 | 2,33 | 2,44 | 2,55 | 2,66 | 2,78 |
+<sup>3</sup> Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht überschreiten: 1000 m<sup>3</sup>/h bis 3 m/s
 
-Zwischengrössen können linear interpoliert werden. Anhang 3
-
-## Energietechnische Anforderungen an Gaswärmeerzeuger mit atmosphärischen Brennern 
-
-1\. Wärmeerzeuger
-
-| Benennung | Wärmeerzeuger | max. Bereitschafts | Feuerungstechnischer |
-|---|---|---|---|
-| Wirkungsgrad bei: | verluste bei: | Wirkungsgrad |
-| tWT= 70°C und | tWT= 70°C und | tWT= 70° C und |
-| QN max.1 | QN min.1 | QN max. |
-
-Gaswärmeerzeuger
-
-| > 85% | < 3% | > 87,5% |
+| bis | 2000 m3/h | 4 m/s |
 |---|---|---|
 
-Q<sup>N</sup> bis 12 kW
+4000 m<sup>3</sup>/h bis 5 m/s 10000 m<sup>3</sup>/h bis 6 m/s über 10000 m<sup>3</sup>/h 7 m/s Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein erhöhter Energieverbrauch auftritt, ebenso bei weniger als 1000 Jahresbetriebsstunden und wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.
 
-| > 83,5 + 1,5 log | < 4–log QN% | > 85,5 + 2 log |
-|---|---|---|
+<sup>4</sup> Bei lufttechnischen Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind Einrichtungen zu installieren, die einen individuellen Betrieb ermöglichen.
 
-12 bis 1200 kW Q<sup>N</sup>% Q<sup>N</sup>%
+### Art. 1.18 Wärmedämmung von lüftungstechnischen Anlagen <a id="art-1"></a>
 
-| > 88% | < 1%1 | > 91,5% |
-|---|---|---|
+Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen je nach Temperaturdifferenz im Auslegungsfall und λ-Wert des Dämmmaterials gemäss Tabelle 4 gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden. In begründeten Fällen wie z.B. bei Kreuzungen, Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen im Bereich der thermischen Hülle sowie bei Platzproblemen bei Erneuerungen und Sanierungen können die Dämmstärken reduziert werden.
 
-über1200 kW Umlaufwärmeerzeuger Bedingungen gleich wie Gaswärmeerzeuger
+Tabelle 4: Minimale Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanlagen
 
-| Heizöfen, Heizstrah | – | – | – |
-|---|---|---|---|
+### Art. 1.19 Kühlen, Be- und Entfeuchten <a id="art-1"></a>
 
-ler, Lufterhitzer
+<sup>1</sup> Die Installation neuer Anlagen sowie der Ersatz bestehender Anlagen für Kühlung, Be- und Entfeuchtung sind immer zulässig, wenn der elektrische Leistungsbedarf für die Medienförderung und die Medienaufbereitung inklusive allfälliger Kühlung, Befeuchtung, Entfeuchtung und Wasseraufbereitung 7 W/m<sup>2</sup> in Neubauten respektive 12 W/m<sup>2</sup> in bestehenden Bauten nicht überschreitet.
 
-| QN | = | Nennleistung des Gerätes in kW |
-|---|---|---|
-| = | Temperatur des Wärmeträgers |
+<sup>2</sup> Bei Anlagen für die Komfortlüftung, welche nicht unter Absatz 1 fallen, sind die Kaltwassertemperaturen und die Leistungszahlen für die Kälteerzeugung nach dem Stand der Technik auszulegen und zu betreiben. 12
 
-t<sup>WT</sup>
+<sup>3</sup> Bei Anlagen, welche nicht unter Absatz 1 fallen, müssen die Auslegung und der Betrieb einer allfälligen Befeuchtung nach dem Stand der Technik erfolgen.
 
-<sup>1</sup> <sup></sup>Diese Werte werden durch die Typenprüfung des SVGW ermittelt
+D. Höchstanteil bei Neubauten
 
-2\. Wasserwärmer
+### Art. 1.20 Höchstanteil an nichterneuerbaren Energien <a id="art-1"></a>
 
-| Benennung | Wasserwärmer | max. Bereitschafts | Feuerungstechnischer |
-|---|---|---|---|
-| Wirkungsgrad in % 1 verluste in % 1 | Wirkungsgrad in % |
-| > 85 | > 88 |
-| Direkt befeuerte | siehe Tabelle 3 |
+<sup>1</sup> Neubauten und Erweiterungen von bestehenden Bauten (Aufstockungen, Anbauten usw.) müssen so gebaut und ausgerüstet werden, dass höchstens 80% des zulässigen Wärmebedarfs für Heizung und Warmwasser mit nichterneuerbaren Energien gedeckt werden.
 
-Speicher-Wassererwärmer t<sup>WT</sup>= 60°C max. Speicherinhalt = 400 l, ausgenommen sind Kondensations-Speicher-Wassererwärmer
+<sup>2</sup> Von der Anforderung gemäss Absatz 1 befreit sind Erweiterungen von bestehenden Bauten, wenn die neu geschaffene Energiebezugsfläche weniger als 50 m<sup>2</sup> beträgt, oder maximal 20% der Energiebezugsfläche des bestehenden Gebäudeteiles und nicht mehr als 1000 m<sup>2</sup> beträgt.
 
-| Durchfluss-Wasser- | – | Leistung der | – |
-|---|---|---|---|
-| erwärmer (SIA 385) | Zündflamme |
-| QN ? 30 kW | siehe 2 |
-| > 83,5 + 1,5 log | < 4–log QN | > 85,5 + 2 log |
+### Art. 1.21 Berechnungsregel <a id="art-1"></a>
 
-Q<sup>N</sup> > 30 kW
+<sup>1</sup> Der zulässige Wärmebedarf für Neubauten ergibt sich aus dem Grenzwert für den Heizwärmebedarf gemäss § 52b der Planungs- und Bauverordnung und dem Wärmebedarf für Warmwasser entsprechend der Standardnutzung gemäss SIA-Norm 380/1 (Ausgabe 2007).
 
-| tWE = 60°C | QN | QN |
-|---|---|---|
+<sup>2</sup> Elektrizität wird mit dem Faktor 2 gewichtet.
 
-Q<sup>N</sup> = Nennleistung des Gerätes in kW t<sup>WE</sup>= Speicher-Wassertemperatur
+<sup>3</sup> Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung des Heizwärmebedarfs der effektive Energiebedarf für Lüftung inklusive Energiebedarf für Luftförderung eingesetzt werden. Der hygienisch notwendige Aussenluftvolumenstrom ist dabei zu gewährleisten.
 
-<sup>1</sup> Diese Werte werden durch die Typenprüfung des SVGW ermittelt
+### Art. 1.22 Nachweis mittels Standardlösung <a id="art-1"></a>
 
-<sup>2</sup> Leistung der Zündflamme für Durchfluss-Wassererwärmer max. 100 Watt;
+Die Anforderung gemäss Art. 1.20 gilt als erbracht, wenn eine der folgenden Standardlösungen fachgerecht ausgeführt wird:
 
-ausgenommen sind Geräte, die mit Flüssiggas betrieben werden
+<sup>1.</sup> Verbesserte Wärmedämmung: U-Wert opake Bauteile gegen aussen ≤ 0,12 W/m<sup>2</sup>K und U-Wert Fenster ≤ 1,0 – W/m<sup>2</sup>K.
 
-3\. Maximal zulässige Bereitschaftsverluste für direkt befeuerte Gas-Speicher- Wasserermärmer mit atmosphärischen Brennern
+<sup>2.</sup> Verbesserte Wärmedämmung, Komfortlüftung: U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m<sup>2</sup>K und U-Wert Fenster ≤ 1,0 – W/m<sup>2</sup>K, – Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung. 13
 
-Randbedingungen: Speicher-Wassertemperatur 60°C, Raumlufttemperatur 20°C, ohne Wasserentnahme
+3\. Verbesserte Wärmedämmung, Solaranlage: U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m<sup>2</sup>K und U-Wert Fenster ≤ 1,0 – W/m<sup>2</sup>K, – Sonnenkollektoren für Wassererwärmung mindestens 2% der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
 
-| Speicherinhalt in Litern (max 400l) | 30 | 80 | 130 | 190 | 280 |
-|---|---|---|---|---|---|
-| Max. Energieverluste in Wh pro 24 Std. | 2110 | 3380 | 4490 | 5690 | 7180 |
+<sup>4.</sup> Holzfeuerung, Solaranlage: – Holzfeuerung für Heizung, – Sonnenkollektoren für Wassererwärmung mindestens 2% der EBF. Als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
 
-Speicherinhalt in Litern,
+<sup>5.</sup> Automatische Holzfeuerung: – Automatische Holzfeuerung für Heizung und Wassererwärmung ganzjährig (z.B. Pelletheizung).
 
-gültig für Kondensations–
+<sup>6.</sup> Wärmepumpe mit Erdsonde oder Wasser: – Elektrisch angetriebene Sole-Wasser-Wärmepumpe mit Erdwärmesonde oder Wasser-Wasser-Wärmepumpe mit Grund- oder Oberflächenwasser als Wärmequelle, für Heizung und Wassererwärmung ganzjährig.
 
-| Speicher-Wassererwärmer | 30 | 80 | 130 | 190 280 | 340 400 500 |
-|---|---|---|---|---|---|
+<sup>7.</sup> Wärmepumpe mit Aussenluft: – Elektrisch angetriebene Aussenluft-Wasser-Wärmepumpe für Heizung und Wassererwärmung ganzjährig. Die Luft-Wasser-Wärmepumpe ist so auszulegen, dass der Wärmeleistungsbedarf für das ganze Gebäude und für die Wassererwärmung ohne zusätzliche elektrische Nachwärmung erbracht werden kann. Maximale Vorlauftemperatur von 35°C für die Heizung.
 
-Maximale Energieverluste
+<sup>8.</sup> Komfortlüftung und Solaranlage: – Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung, – Sonnenkollektoren für Heizung und Wassererwärmung mindestens 5% der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
 
-in Wh pro 24 Stunden 2110 3380 4490 5690 7180 7990 8780 9720 10 400 10 900
+<sup>9.</sup> Solaranlage: – Sonnenkollektoren für Heizung und Wassererwärmung mindestens 7% der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
 
-Zwischengrössen sind linear zu interpolieren. Die Bereitschaftsverluste für indirekt befeuerte Speicher-Wassererwärmer richten sich nach Anhang 5 Tabelle 1. Anhang 4
+<sup>10.</sup> Abwärme: – Nutzung von Abwärme, z.B. Fernwärme aus KVA, warme Fernwärme aus ARA oder Abwärme aus Industrie; für Heizung und Wassererwärmung ganzjährig.
 
-## Minimale Wärmedämmung von Heiz- und Warmwasserverteilleitungen 
-
-Die Wärmedämmung ist möglichst durchgehend anzubringen. Armaturen sind ebenfalls wärmegedämmt auszuführen. Davon ausgenommen sind Armaturen bei Leitungen mit höchstens 30 mm vorgeschriebener Dämmstärke sowie Armaturen, welche durch eine Wärmedämmung nicht mehr einwandfrei funktionieren können. In Wand-, Deckendurchbrüchen und Kreuzungen können die Wärmedämmstärken halbiert werden, falls dies technisch erforderlich ist. Die Wärmeleitfähigkeit (λ) ist durch ein Prüfungszeugnis einer staatlich anerkannten Prüfstelle nachzuweisen.
-
-1\. PIR-Hartschaumschalen, Umhüllung aus Hart-PVC Rechenwert Wärmeleitzahl gültig bei folgenden Mitteltemperaturen: λ 50°C = 0,0353 W/mK, λ 70°C = 0,0372 W/mK, λ 90°C = 0,0392 W/mK
-
-NW 10 15 20 25 32 40 50 65 80 100 125 150 175 200
-
-<sup>3</sup> /<sup>8</sup>“ ½“ ¾“ 1“ <sup>5</sup>/<sup>4</sup>“ 1½“ 2“ 2½“ 3“ 4“ 5“ 6“ 7“ Zoll 8“
-
-| Temp.- | Betriebs- | Minimale Dämmstärke in mm |
-|---|---|---|
-| Differ. | Stunden |
-| K | h/a |
-| < 40 | < 6000 | 30 30 40 40 40 40 50 50 50 60 80 80 | 80 80 |
-| > 6000 | 40 40 40 50 50 50 60 60 60 60 80 80 | 80 80 |
-
-< 6000
-
-| 40–80 | 40 40 40 50 50 50 60 60 60 80 80 80 | 80 80 |
-|---|---|---|
-| > 6000 | 50 50 50 60 60 60 60 80 80 80 80 100 100 100 |
-| > 80 | < 6000 | 40 50 50 60 60 60 60 80 80 80 80 100 100 100 |
-| > 6000 | 60 60 60 60 80 80 80 100 100 100 100 120 120 120 |
-
-2\.  Anorganische Schalen mit Umhüllung aus Hart-PVC Rechenwerte Wärmeleitzahl gültig bei folgenden Mitteltemperaturen: λ 50°C = 0,0418 W/mK, λ 70°C = 0,0448 W/mK, λ 90°C = 0,0481 W/mK
-
-NW 10 15 20 25 32 40 50 65 80 100 125 150 175 200
-
-<sup>3</sup> /<sup>8</sup>“ ½“ ¾“ 1“ <sup>5</sup>/<sup>4</sup>“ 1½“ 2“ 2½“ 3“
-
-| Zoll | 4“ 5“ 6“ 7“ | 8“ |
-|---|---|---|
-| Temp.- | Betriebs- | Minimale Dämmstärke in mm |
-| Differ. | Stunden |
-| K | h/a |
-| < 40 | < 6000 | 30 30 40 40 40 40 50 60 60 80 80 100 100 100 |
-| > 6000 | 40 40 40 50 50 50 60 60 60 80 80  80 100 100 |
-
-< 6000 40–80 40 40 50 50 50 60 60 60 60 80 80  80 100 100 > 6000 50 50 60 60 60 60 60 80 80 80 80 100 100 100
-
-| > 80 | < 6000 | 50 50 60 60 60 60 60 80 80 80 80 100 100 100 |
-|---|---|---|
-| > 6000 | 60 60 60 60 80 80 80 100 100 100 100 120 120 120 |
-
-Werden Wärmedämmstoffe mit einer Wärmeleitfähigkeit (λ) von über 0,045 W/mK (bei 50°C Mitteltemperatur) eingesetzt, ist die minimale Dämmstärke auf gleiche Wärmedämmeigenschaften umzurechnen oder sind mindestens folgende Zuschläge auf die Dämmstärke vorzunehmen:
-
-Zuschlag in Prozenten λ = 0,046–0,055 + 25% λ = 0,056–0,066 + 50%
-
-3\. PUR-Hartschaumschalen, werkgedämmt Im Werk mit Poyurethan-Hartschaum wärmegedämmte, erdverlegte Heizleitungen haben bei einer Wärmeleitfähigkeit des Dämmaterials von λ 50° C = 0,027 W/mK mindestens folgende Aussendurchmesser aufzuweisen: Anhang 5
-
-## Minimale Wärmedämmung von Wärmespeichern und Wasserwärmern 
-
-1\. Wärmespeicher und Wassererwärmer mit Platzmontage der Wärmedämmung
-
-Minimale, allseitige Dicke der Dämmschicht bei einer Wärmeleitfähigkeit von λ 50°C = 0,04 W/mK
-
-Bis und mit 400 l Speicherinhalt Bis und mit 2000 l Speicherinhalt Über 2000 l Speicherin-
-
-halt
-
-| 100 mm | 120mm | 160mm |
-|---|---|---|
-
-2\. Wärmespeicher und Wassererwärmer mit Werkwärmedämmung
-
-Randbedingungen: Betriebstemperatur 60°C, Raumlufttemperatur 20°C, ohne Wasserentnahme Zusammenstellung der maximal zulässigen Stillstandsverluste
-
-Speicherinhalt
-
-| in Litern | 30 | 50 | 100 200 | 300 400 | 500 600 700 |
-|---|---|---|---|---|---|
-| Wh pro 24 Stunden | 780 912 1250 1870 2500 3000 3250 3500 3760 4020 4200 |
-
-Speicherinhalt
-
-in Litern 1000 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000
-
-Wh pro 24 Stunden 4370 4500 4610 4680 4730 4760 4790 4820 4850 4880 4900
-
-Zwischengrössen sind linear zu interpolieren. Bei abweichenden Werten der Wärmeleitkoeffizienten ist die minimale Dämmstoffdicke auf gleiche Wärmedämmeigenschaften umzurechnen. Die für die Umrechnung einzusetzenden, temperaturabhängigen Wärmeleitkoeffizienten sind durch ein Prüfzeugnis einer staatlich anerkannten Prüfstelle nachzuweisen Tabelle der Änderungen der Energieverordnung vom 11. Dezember 1990 (G 1990 620)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 13. 12. 94 | — | G 1994 489 | §§ 8, 11, 13, 14, 18, 20, | geändert |
-
-21, 22, 27
-
-| 2. | Verordnung über | 6. 7. 99 | — | G 1999 232 | § 29 | geändert |
-|---|---|---|---|---|---|---|
-
-die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes
-
-| 3. | Wassernutzungs- | 10. 6. 03 | — | G 2003 231 | § 29 | geändert |
-|---|---|---|---|---|---|---|
-
-und Wasserversorgungsverordnung
-
-| 4. | Änderung | 23. 3. 04 | — | G 2004 239 | § 27 | aufgehoben |
-|---|---|---|---|---|---|---|
-| Ingress, Titel vor § 1, | geändert |
-
-§§ 1, 4, 8, 20, 22, 25, 26, 28, 29, 31
-
-| 5. | Änderung | 6. 7. 04 | — | G 2004 363 | § 22 | geändert |
-|---|---|---|---|---|---|---|
-| 6. | Änderung | 11. 12. 07 | — | G 2007 445 | §§ 4, 17 | geändert |
+<sup>11.</sup> Wärmekraftkopplung: – Wärmekraftkopplungsanlage mit einem elektrischen Wirkungsgrad von mindestens 30% für mindestens 70% des Wärmebedarfs für Heizung und Warmwasser.
