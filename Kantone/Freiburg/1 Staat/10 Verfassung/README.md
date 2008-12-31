@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [10.1](10.1%20Verfassung%20des%20Kantons%20Freiburg%20%28KV%29.md) | Verfassung des Kantons Freiburg | KV | 2005-01-01 | 2005-01-01 ([FR 2004_035](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2391/pdf_file)) |
+| [10.1](10.1%20Verfassung%20des%20Kantons%20Freiburg%20%28KV%29.md) | Verfassung des Kantons Freiburg | KV | 2005-01-01 | 2009-01-01 ([FR 2008_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/901/pdf_file)) |
