@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [862.1](862.1%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4ude-%20und%20Grundst%C3%BCckversicherung%20%28Assekuranzgesetz%29.md) | Gesetz über die Gebäude- und Grundstückversicherung | Assekuranzgesetz | 1996-01-01 | 1996-01-01 |
+| [862.1](862.1%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4ude-%20und%20Grundst%C3%BCckversicherung%20%28Assekuranzgesetz%29.md) | Gesetz über die Gebäude- und Grundstückversicherung | Assekuranzgesetz | 1996-01-01 | 2009-01-01 |
 | [862.11](862.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%A4ude-%20und%20Grundst%C3%BCckversicherung%20%28Assekuranzverordnung%29.md) | Verordnung über die Gebäude- und Grundstückversicherung | Assekuranzverordnung | 1996-01-01 | 2008-01-01 |
