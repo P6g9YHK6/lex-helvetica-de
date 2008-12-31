@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [365.100](365.100%20Gesetz%20betreffend%20das%20Halten%20von%20Hunden%20%28Hundegesetz%29.md) | Gesetz betreffend das Halten von Hunden | Hundegesetz | 2000-12-31 | 2007-02-01 |
-| [365.110](365.110%20Verordnung%20betreffend%20das%20Halten%20von%20Hunden%20%28Hundeverordnung%29.md) | Verordnung betreffend das Halten von Hunden | Hundeverordnung | 2001-03-25 | 2007-07-01 |
+| [365.110](365.110%20Verordnung%20betreffend%20das%20Halten%20von%20Hunden%20%28Hundeverordnung%29.md) | Verordnung betreffend das Halten von Hunden | Hundeverordnung | 2001-03-25 | 2009-01-01 |
 | [365.150](365.150%20Reglement%20betreffend%20das%20Halten%20von%20Hunden.md) | Reglement betreffend das Halten von Hunden |  | 1985-04-14 | 2007-07-10 |
 | [365.500](365.500%20Verordnung%20%C3%BCber%20den%20Tierschutz%20%5B1%5D%20%28Tierschutzverordnung%29.md) | Verordnung über den Tierschutz [1] | Tierschutzverordnung | 2000-12-05 | 2007-08-12 |
 | [365.520](365.520%20Vereinbarung%20%C3%BCber%20eine%20gemeinsame%20Tierversuchskommission%20der%20Kantone%20Basel-Stadt%2C%20Basel-Landschaft%E2%80%A6.md) | Vereinbarung über eine gemeinsame Tierversuchskommission der Kantone Basel-Stadt, Basel-Landschaft und Aargau [1] |  | 1998-01-01 | 1998-01-01 |
