@@ -4,48 +4,44 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2007-12-01"
+version_date: "2009-01-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung über den Finanzausgleich
+# Nr. 611 Verordnung über den Finanzausgleich 
 
-## vom 3. Dezember 2002*
+## vom 3. Dezember 2002* (Stand 1. Januar 2009)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz 1, 12 Absatz 3, 13,
+gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz 1, 12 Absatz 3, 13, 21 Absatz 4, 22 Absatz 3, 23 Absatz 3 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002[^vom_3_dezember_2002_stand_1_januar_2009-1] , auf Antrag des Finanzdepartementes,
 
-### 21 Absatz 4, 22 Absatz 3, 23 Absatz 3 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März
+beschliesst:
 
-### 2002 1 ,
-
-## auf Antrag des Finanzdepartementes,
-
-## beschliesst:
+[^vom_3_dezember_2002_stand_1_januar_2009-1]: SRL Nr. 610 (G 2002 257)
 
 ## I. Grundlagen
 
-§ 1 2            Zuständigkeit
+### § 1[^art_1-1] <a id="art-1"></a>
 
-### 1 Das Finanzdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März
+2
 
-### 2002 3 (Gesetz). Bei Gemeindefusionen ist das Justiz- und Sicherheitsdepartement zuständig.
+[^art_1-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
 
-### 2 Die Dienststelle Statistik berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau, den Lastenausgleich und die Übergangsregelung, zuhanden des Finanzdepartementes und des Justiz- und Sicherheitsdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an.
-
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
 Wirkungsbericht
 
-### 1 Im Jahr 2005 wird dem Grossen Rat in der zweiten Hälfte des Jahres Bericht erstattet. Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung miteinzubeziehen. 3a 
+<sup>1</sup> Im Jahr 2005 wird dem Grossen Rat in der zweiten Hälfte des Jahres Bericht erstattet. Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung miteinzubeziehen.[^art_2-1]
 
-### 2 Der Wirkungsbericht zeigt, wie sich die einzelnen Instrumente des Finanzausgleichs ausgewirkt haben, und beschreibt die Entwicklung der Gemeinde- und der Kantonsfinanzen in der zu untersuchenden Zweijahres- beziehungsweise Vierjahresperiode.
+<sup>2</sup> Der Wirkungsbericht zeigt, wie sich die einzelnen Instrumente des Finanzausgleichs ausgewirkt haben, und beschreibt die Entwicklung der Gemeinde- und der Kantonsfinanzen in der zu untersuchenden Zweijahres- beziehungsweise Vierjahresperiode.
 
-### 3 Er gibt Auskunft über die Zielerreichung nach § 1 des Gesetzes und enthält Ausführungen über die Entwicklung der kommunalen und regionalen Disparitäten im Kanton.
+<sup>3</sup> Er gibt Auskunft über die Zielerreichung nach § 1 des Gesetzes und enthält Ausführungen über die Entwicklung der kommunalen und regionalen Disparitäten im Kanton.
+
+[^art_2-1]: Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Dezember 2007 (G 2007 380). 
 
 ## II. Ressourcenausgleich
 
@@ -53,49 +49,35 @@ Wirkungsbericht
 
 Ressourcenpotenzial
 
-### 1 Bei der Berechnung des Ressourcenpotenzials für die Erbschafts- und Schenkungssteuer wird der den Gemeinden zustehende Betrag aus der Nachkommenserbschaftssteuer nicht mitberücksichtigt.
+<sup>1</sup> Bei der Berechnung des Ressourcenpotenzials für die Erbschafts- und Schenkungssteuer wird der den Gemeinden zustehende Betrag aus der Nachkommenserbschaftssteuer nicht mitberücksichtigt.
 
-### 2 Die Regierungsstatthalterin oder der Regierungsstatthalter überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
+<sup>2</sup> Die Regierungsstatthalterin oder der Regierungsstatthalter überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
 
-### 3 Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.
+<sup>3</sup> Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.[^art_3-1]
 
-4
+[^art_3-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
+
+### 3
 
 #### § 4 <a id="art-4"></a>
 
-Mindestausstattung
+<sup>3</sup> Als massgebende Jahre im Sinn von § 5 Absatz 3 des Gesetzes gelten die Werte des fünften bis dritten Jahres vor dem Bezugsjahr. Es wird der mittlere Steuerfuss über diese drei Jahre nach der Definition nach § 4 Absatz 3 des Gesetzes errechnet und mit dem mittleren Steuerfuss der Gemeinden über die gleiche Periode verglichen.
 
-### 1 Für die Festlegung der Mindestausstattung der Gemeinden wird die mittlere Wohnbevölkerung in der Dreijahresperiode nach Absatz 3 berücksichtigt.
-
-### 2 Die Zuschläge für Gemeinden mit zentralörtlichen Funktionen im Sinn von § 5 Absatz 2 des Gesetzes betragen für
-
-## a. Sub- und Kleinzentren 6 Prozentpunkte,
-
-## b. Regionalzentren 12,5 Prozentpunkte,
-
-## c. das Hauptzentrum 25 Prozentpunkte.
-
-### 3 Als massgebende Jahre im Sinn von § 5 Absatz 3 des Gesetzes gelten die Werte des fünften bis dritten Jahres vor dem Bezugsjahr. Es wird der mittlere Steuerfuss über diese drei Jahre nach der Definition nach § 4 Absatz 3 des Gesetzes errechnet und mit dem mittleren Steuerfuss der Gemeinden über die gleiche Periode verglichen.
-
-### 4 Für jeden Steuerhundertstel, um den der massgebliche Steuerfuss die vorgegebene Limite nach § 5 Absatz
-
-### 3 des Gesetzes unterschreitet, wird der Ressourcenausgleich des Auszahlungsjahres um fünf Prozent gekürzt.
+<sup>4</sup> Für jeden Steuerhundertstel, um den der massgebliche Steuerfuss die vorgegebene Limite nach § 5 Absatz 3 des Gesetzes unterschreitet, wird der Ressourcenausgleich des Auszahlungsjahres um fünf Prozent gekürzt.
 
 ## III. Lastenausgleich
 
 ### 1. Topografischer Lastenausgleich
 
-#### § 5 <a id="art-5"></a>
+#### § 5[^art_5-1] <a id="art-5"></a>
 
-Berechnung und Verteilung
+4
 
-### 1 Für die Berechnung des topografischen Lastenausgleichs werden der Höhenmedian nach der Berechnung des Bundesamtes für Statistik, die landwirtschaftliche Nutzfläche und die bestockte Fläche gemäss der Arealstatistik der Schweiz, der Anteil der Personen im Landwirtschaftsgebiet gemäss eidgenössischer Volkszählung und die Bevölkerungszahl nach kantonaler Bevölkerungsstatistik (mittlere Wohnbevölkerung) berücksichtigt.
+<sup>4</sup> Die Länge der Güter- und Gemeindestrassen wird nach Strassenklassen wie folgt gewichtet: a. die Güterstrassen Landwirtschaft 1. Klasse mit 1, b. die Güterstrassen Waldwirtschaft 1. Klasse mit 0,1, c. die Güterstrassen Landwirtschaft 2. Klasse mit 1, d. die Güterstrassen Waldwirtschaft 2. Klasse mit 0,1, e. die Gemeindestrassen 1. Klasse mit 1, f. die übrigen Güter- und Gemeindestrassen mit 0. Die Summe der gemäss Absatz 4a–f nach Strassenklassen gewichteten Längen der Güter- und Gemeindestrassen wird mit dem Verhältnis zwischen gewichteter und ungewichteter landwirtschaftlicher Nutzfläche gemäss Absatz 3 gewichtet. Die Beiträge werden an Gemeinden ausgerichtet, deren zweifach gewichtete Länge der Güter- und Gemeindestrassen pro Einwohner das kantonale Mittel um mehr als 15 Prozent übersteigt.<sup>9</sup>
 
-### 2 Bei der Berechnung des Indexes nach § 9 Absatz 3 des Gesetzes werden einerseits der Höhenmedian und anderseits die landwirtschaftliche Nutzfläche und die bestockte Fläche je zu 50 Prozent gewichtet.
+<sup>5</sup> Für Fliessgewässer werden Beiträge an Gemeinden ausgerichtet, deren Fliessgewässerlänge pro Einwohner das kantonale Mittel um mehr als 80 Prozent übersteigt. <sup>10</sup>
 
-### 3 Anspruchsberechtigt sind Gemeinden, deren Index 120 Punkte übersteigt.
-
-### 4 Die Mittel des topografischen Lastenausgleichs werden an die anspruchsberechtigten Gemeinden zur Hälfte nach der indexgewichteten landwirtschaftlichen Nutzfläche und der bestockten Fläche sowie zur Hälfte nach der indexgewichteten Bevölkerungszahl verteilt.
+[^art_5-1]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
 
 ### 2. Soziodemografischer Lastenausgleich
 
@@ -103,55 +85,59 @@ Berechnung und Verteilung
 
 Bildungslasten
 
-### 1 Für die Berechnung des Bildungslastenausgleichs werden die Zahl der Schülerinnen und Schüler in der Wohngemeinde in der Regel gemäss eidgenössischer Zählung am Stichtag des zweiten Jahres vor dem Bezugsjahr, die Bevölkerungszahlen nach kantonaler Bevölkerungsstatistik (ständige Wohnbevölkerung) sowie der Ressourcenindex des dritten bis fünften Jahres vor dem Bezugsjahr berücksichtigt. 5 
+<sup>1</sup> Für die Berechnung des Bildungslastenausgleichs werden die Zahl der Schülerinnen und Schüler in der Wohngemeinde in der Regel gemäss eidgenössischer Zählung am Stichtag des zweiten Jahres vor dem Bezugsjahr, die Bevölkerungszahlen nach kantonaler Bevölkerungsstatistik (ständige Wohnbevölkerung) sowie der Ressourcenindex des dritten bis fünften Jahres vor dem Bezugsjahr berücksichtigt.<sup>11</sup>
 
-### 2 Der Anteil der Schülerinnen und Schüler in der obligatorischen Schulpflicht an der Wohnbevölkerung wird als Index der Schüler-Intensität berechnet. Der kantonale Mittelwert wird dabei als Basiswert verwendet und gleich 100 gesetzt. 5 
+<sup>2</sup> Der Anteil der Schülerinnen und Schüler in der obligatorischen Schulpflicht an der Wohnbevölkerung wird als Index der Schüler-Intensität berechnet. Der kantonale Mittelwert wird dabei als Basiswert verwendet und gleich 100 gesetzt. <sup>12</sup>
 
-### 3 Der Anteil der einzelnen Gemeinden am Bildungslastenausgleich bemisst sich nach der mit dem Index der Schüler-Intensität gewichteten Bevölkerungszahl.
+<sup>3</sup> Der Anteil der einzelnen Gemeinden am Bildungslastenausgleich bemisst sich nach der mit dem Index der Schüler-Intensität gewichteten Bevölkerungszahl.
 
-### 4 Anspruchsberechtigt sind Gemeinden, deren Index der Schüler-Intensität 100 Prozent übersteigt und deren Ressourcenindex höchstens 100 Prozent beträgt.
+<sup>4</sup> Anspruchsberechtigt sind Gemeinden, deren Index der Schüler-Intensität 100 Prozent übersteigt und deren Ressourcenindex höchstens 100 Prozent beträgt.
 
-### 5 Den anspruchsberechtigten Gemeinden mit einem Ressourcenindex zwischen 90 und 100 Prozent werden die Beiträge im Bildungslastenausgleich linear um 0 bis 100 Prozent gekürzt.
+<sup>8</sup> <sup>Fassung gemäss Änderung vom 3. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 223).</sup>
+
+<sup>9</sup> <sup>Fassung gemäss Änderung vom 3. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 223).</sup>
+
+<sup>10</sup> <sup>Fassung gemäss Änderung vom 3. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 223).</sup>
+
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).</sup>
+
+<sup>12</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).</sup> 5
+
+<sup>5</sup> Den anspruchsberechtigten Gemeinden mit einem Ressourcenindex zwischen 90 und 100 Prozent werden die Beiträge im Bildungslastenausgleich linear um 0 bis 100 Prozent gekürzt.
 
 #### § 7 <a id="art-7"></a>
 
 Lasten aus der Bevölkerungszusammensetzung
 
-### 1 Der für höhere Lasten aus der Bevölkerungszusammensetzung zur Verfügung gestellte Betrag wird zur Hälfte an jene Gemeinden entrichtet, deren Anteil der ausländischen Wohnbevölkerung 115 Prozent des kantonalen Mittels übersteigt, und zur Hälfte an jene Gemeinden, deren Anteil der Wohnbevölkerung, die das 80. Altersjahr überschritten hat, 115 Prozent des kantonalen Mittels übersteigt. Es wird je ein entsprechender Index berechnet, wobei der kantonale Mittelwert als Basiswert dient und gleich 100 gesetzt wird.
+<sup>1</sup> Der für höhere Lasten aus der Bevölkerungszusammensetzung zur Verfügung gestellte Betrag wird zur Hälfte an jene Gemeinden entrichtet, deren Anteil der ausländischen Wohnbevölkerung 115 Prozent des kantonalen Mittels übersteigt, und zur Hälfte an jene Gemeinden, deren Anteil der Wohnbevölkerung, die das 80. Altersjahr überschritten hat, 115 Prozent des kantonalen Mittels übersteigt. Es wird je ein entsprechender Index berechnet, wobei der kantonale Mittelwert als Basiswert dient und gleich 100 gesetzt wird.
 
-### 2 Für die Feststellung der Personenanteile ist die kantonale Bevölkerungsstatistik massgebend (mittlere Wohnbevölkerung).
+<sup>2</sup> Für die Feststellung der Personenanteile ist die kantonale Bevölkerungsstatistik massgebend (mittlere Wohnbevölkerung).
 
-### 3 Der Anteil der einzelnen Gemeinden bemisst sich nach der mit dem jeweiligen Index gewichteten Wohnbevölkerung (mittlere Wohnbevölkerung gemäss kantonaler Bevölkerungsstatistik).
+<sup>3</sup> Der Anteil der einzelnen Gemeinden bemisst sich nach der mit dem jeweiligen Index gewichteten Wohnbevölkerung (mittlere Wohnbevölkerung gemäss kantonaler Bevölkerungsstatistik).
 
 #### § 8 <a id="art-8"></a>
 
 Lasten aus der Infrastruktur
 
-### 1 Der für höhere Lasten aus der Infrastruktur zur Verfügung gestellte Betrag wird zur Hälfte an die Gemeinden mit einem hohen Anteil an Wegpendlerinnen und Wegpendlern an der Wohnbevölkerung entrichtet und zu je einem Viertel an die Gemeinden mit hoher Arbeitsplatzdichte sowie an die Gemeinden mit einem hohen Anteil an Zupendlerinnen und Zupendlern an der Wohnbevölkerung.
+<sup>1</sup> Der für höhere Lasten aus der Infrastruktur zur Verfügung gestellte Betrag wird an Gemeinden ausgerichtet, die eine hohe Arbeitsplatzdichte haben und mit einem hohen Anteil an Zupendlerinnen und Zupendlern an der Wohnbevölkerung belastet sind. Je die Hälfte des für den Infrastrukturlastenausgleich zur Verfügung stehenden Betrages wird für den Ausgleichsbeitrag Arbeitsplatzdichte und für den Ausgleichsbeitrag Zupendlerinnen und Zupendler verwendet.<sup>13</sup>
 
-### 2 Für die Berechnung der Anteile sind folgende Grundlagen massgebend:
+<sup>2</sup> Für die Berechnung der Anteile sind folgende Grundlagen massgebend: a. die Zupendlerinnen und Zupendler nach eidgenössischer Volkszählung, b. die Beschäftigten nach eidgenössischer Betriebszählung, c. die mittlere Wohnbevölkerung gemäss kantonaler Bevölkerungsstatistik (Berechnung der Arbeitsplatzdichte), d. die Wohnbevölkerung gemäss eidgenössischer Volkszählung (Berechnung der Anteile der Zupendlerinnen und der Zupendler).<sup>14</sup>
 
-## a. die Zupendlerinnen und Zupendler nach eidgenössischer Volkszählung,
+<sup>3</sup> Es wird für die beiden Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als Basis verwendet und gleich 100 gesetzt. <sup>15</sup>
 
-## b. die Wegpendlerinnen und Wegpendler nach eidgenössischer Volkszählung,
+<sup>4</sup> Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 105 Punkten übersteigen. Die Verteilung erfolgt anhand der mit den jeweiligen Indizes gewichteten Wohnbevölkerung.
 
-## c. die Beschäftigten nach eidgenössischer Betriebszählung,
+<sup>13</sup> <sup>Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).</sup>
 
-## d. die mittlere Wohnbevölkerung gemäss kantonaler Bevölkerungsstatistik (Berechnung der Arbeitsplatzdichte),
+<sup>14</sup> <sup>Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).</sup>
 
-## e. die Wohnbevölkerung gemäss eidgenössischer Volkszählung (Berechnung der Anteile der Zupendlerinnen und Zupendler bzw. der Wegpendlerinnen und Wegpendler).
-
-### 3 Es wird für die drei Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als Basiswert verwendet und gleich 100 gesetzt.
-
-### 4 Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 105 Punkten übersteigen. Die Verteilung erfolgt anhand der mit den jeweiligen Indizes gewichteten Wohnbevölkerung.
+<sup>15</sup> <sup>Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).</sup> 6
 
 ### 3. Finanzierung des Lastenausgleichs
 
 #### § 9 <a id="art-9"></a>
 
-Teuerungsbedingte Anpassung
-
-## Für die teuerungsbedingte Anpassung der Mittel für den topografischen und den soziodemografischen Lastenausgleich nach § 11 des Gesetzes gilt jeweils der Stand des Landesindexes der Konsumentenpreise vom November des zweiten Jahres vor dem Bezugsjahr verglichen mit jenem vom November des dritten Jahres vor dem Bezugsjahr.
+Teuerungsbedingte Anpassung Für die teuerungsbedingte Anpassung der Mittel für den topografischen und den soziodemografischen Lastenausgleich nach § 11 des Gesetzes gilt jeweils der Stand des Landesindexes der Konsumentenpreise vom November des zweiten Jahres vor dem Bezugsjahr verglichen mit jenem vom November des dritten Jahres vor dem Bezugsjahr.
 
 ## IV. Sonderbeiträge
 
@@ -159,65 +145,35 @@ Teuerungsbedingte Anpassung
 
 #### § 10 <a id="art-10"></a>
 
-Verzinsung
-
-## Der Fonds nach § 12 des Gesetzes wird nicht verzinst.
+Verzinsung Der Fonds nach § 12 des Gesetzes wird nicht verzinst.
 
 ### 2. Voraussetzungen
 
 #### § 11 <a id="art-11"></a>
 
-Grundsatz
+Grundsatz Sonderbeiträge sind so einzusetzen, dass die gesuchstellenden Gemeinden dadurch auf Dauer wirksam und nachhaltig gestärkt werden. Sie können in der Regel nur als einmalige Beiträge ausgerichtet werden.
 
-## Sonderbeiträge sind so einzusetzen, dass die gesuchstellenden Gemeinden dadurch auf Dauer wirksam und nachhaltig gestärkt werden. Sie können in der Regel nur als einmalige Beiträge ausgerichtet werden.
+#### 7
 
-§ 12 6          Gesuche
+##### § 12[^art_12-1] <a id="art-12"></a>
 
-### 1 Die Gesuche der Gemeinden sind beim zuständigen Departement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten.
+[^art_12-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
 
-### 2 Das Departement prüft unter Mitwirkung der Regierungsstatthalterin oder des Regierungsstatthalters des entsprechenden Amtes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
+##### § 13[^art_13-1] <a id="art-13"></a>
 
-§ 13 7          Prüfung der Wirkung
+Prüfung der Wirkung Nach spätestens vier Jahren überprüft das Finanzdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
 
-## Nach spätestens vier Jahren überprüft das Finanzdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
+[^art_13-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
 
 ## V. Mitwirkung der Gemeinden
 
 ### § 14 <a id="art-14"></a>
 
-Bereiche der Mitwirkung
-
-## Die Gemeinden wirken insbesondere in folgenden Bereichen mit:
-
-## a. Erlass von Weisungen nach § 3 Absatz 3 dieser Verordnung,
-
-## b. Ausarbeitung des Wirkungsberichtes nach § 1 Absatz 2 des Gesetzes,
-
-## c. Festlegung der Mindestausstattung nach § 5 Absatz 4 des Gesetzes,
-
-## d. Verteilung der Mittel für den topografischen Lastenausgleich nach § 9 Absatz 3 des Gesetzes,
-
-## e. Verteilung der Mittel für den soziodemografischen Lastenausgleich nach § 10 Absatz 4 des Gesetzes,
-
-## f. Festlegung der Gesamtsumme der für den Lastenausgleich einzusetzenden Mittel nach § 11 Absatz 1 des Gesetzes,
-
-## g. Aufteilung der Mittel auf den topografischen Lastenausgleich sowie den soziodemografischen Lastenausgleich und dessen drei Teilbereiche nach § 11 Absatz 2 des Gesetzes,
-
-## h. Verteilung der Beiträge für den Abbau von Schulden in den Gemeinden nach § 21 Absatz 4 des Gesetzes,
-
-## i. Änderung dieser Verordnung durch den Regierungsrat.
+Bereiche der Mitwirkung Die Gemeinden wirken insbesondere in folgenden Bereichen mit: a. Erlass von Weisungen nach § 3 Absatz 3 dieser Verordnung, b. Ausarbeitung des Wirkungsberichtes nach § 1 Absatz 2 des Gesetzes, c. Festlegung der Mindestausstattung nach § 5 Absatz 4 des Gesetzes, d. Verteilung der Mittel für den topografischen Lastenausgleich nach § 9 Absatz 3 des Gesetzes, e. Verteilung der Mittel für den soziodemografischen Lastenausgleich nach § 10 Absatz 4 des Gesetzes, f. Festlegung der Gesamtsumme der für den Lastenausgleich einzusetzenden Mittel nach § 11 Absatz 1 des Gesetzes, g. Aufteilung der Mittel auf den topografischen Lastenausgleich sowie den soziodemografischen Lastenausgleich und dessen drei Teilbereiche nach § 11 Absatz 2 des Gesetzes, h. Verteilung der Beiträge für den Abbau von Schulden in den Gemeinden nach § 21 Absatz 4 des Gesetzes, i. Änderung dieser Verordnung durch den Regierungsrat.
 
 ### § 15 <a id="art-15"></a>
 
-Interessenvertretung
-
-### 1 Der Verband Luzerner Gemeinden wählt eine Finanzausgleichsdelegation.
-
-### 2 Die Finanzausgleichsdelegation vertritt die Interessen der Gemeinden.
-
-### 3 Der Verband Luzerner Gemeinden sorgt dafür, dass alle wichtigen Gemeindegruppen, insbesondere auch jene, die an den Disparitätenabbau bezahlt, angemessen berücksichtigt werden.
-
-### 4 Der Regierungsrat kann einzelne Gemeinden oder Gemeindegruppen separat anhören.
+8
 
 ## VI. Übergangs- und Schlussbestimmungen
 
@@ -227,39 +183,23 @@ Interessenvertretung
 
 Berechnung
 
-### 1 Grundlage für die Berechnung der Verschuldung in den Gemeinden sind die Bestandesrechnungen der Einwohner- und der Bürgergemeinden per 31. Dezember 2001.
+<sup>1</sup> Grundlage für die Berechnung der Verschuldung in den Gemeinden sind die Bestandesrechnungen der Einwohner- und der Bürgergemeinden per 31. Dezember 2001.
 
-### 2 Die Verschuldung entspricht der Differenz zwischen dem Fremdkapital (Kontogruppe 20) und dem Finanzvermögen (Kontogruppe 10) korrigiert um
+<sup>2</sup> Die Verschuldung entspricht der Differenz zwischen dem Fremdkapital (Kontogruppe 20) und dem Finanzvermögen (Kontogruppe 10) korrigiert um a. allfällige durch das kantonale Schatzungsamt bestätigte Wertdifferenzen der Liegenschaften im Finanzvermögen, b. die vom Amt für Gemeinden oder von der Regierungsstatthalterin oder dem Regierungsstatthalter zur Kenntnis genommenen und von den Stimmberechtigten in der Regel bis Ende 2002 beschlossenen, noch nicht getätigten Investitionen, sofern die Arbeiten in der Regel bis im Jahr 2003 zur Ausführung gelangen und in der Regel bis im Jahr 2004 abgeschlossen sind, c. die Vorschüsse und Verpflichtungen für Spezialfinanzierungen, d. die Bewertungsdifferenzen beim übrigen Verwaltungsvermögen nach Absatz 4.
 
-## a. allfällige durch das kantonale Schatzungsamt bestätigte Wertdifferenzen der Liegenschaften im Finanzvermögen,
+<sup>3</sup> Falls einzelne unter Absatz 2b aufgeführte Investitionen bis im Jahr 2008 nicht erstellt sind, wird die Zahlung für die Entschuldung im Jahr 2008 entsprechend korrigiert. Eine Restanz von den für den Schuldenabbau bewilligten 70 Millionen Franken wird auf die übrigen Gemeinden, die Beiträge zum Abbau von Schulden erhalten, aufgeteilt. Der Regierungsrat kann die Frist in begründeten Fällen verlängern.[^art_16-1]
 
-## b. die vom Amt für Gemeinden oder von der Regierungsstatthalterin oder dem Regierungsstatthalter zur Kenntnis genommenen und von den Stimmberechtigten in der Regel bis Ende 2002 beschlossenen, noch nicht getätigten Investitionen, sofern die Arbeiten in der Regel bis im Jahr 2003 zur Ausführung gelangen und in der Regel bis im Jahr 2004 abgeschlossen sind,
+<sup>4</sup> Verwaltungsvermögen, das ganz oder teilweise durch verursachergerechte Gebühren oder Taxen finanziert wird, ist dem Finanzvermögen wie folgt zuzurechnen: a. Anlagen für die Abfallbeseitigung 100 Prozent, b. Anlagen für die Abwasserentsorgung 50 Prozent, c. Anlagen für die Wasserversorgung 50 Prozent, d. Heimbauten 60 Prozent.
 
-## c. die Vorschüsse und Verpflichtungen für Spezialfinanzierungen,
-
-## d. die Bewertungsdifferenzen beim übrigen Verwaltungsvermögen nach Absatz 4.
-
-### 3 Falls einzelne unter Absatz 2b aufgeführte Investitionen bis im Jahr 2008 nicht erstellt sind, wird die Zahlung für die Entschuldung im Jahr 2008 entsprechend korrigiert. Eine Restanz von den für den Schuldenabbau bewilligten 70 Millionen Franken wird auf die übrigen Gemeinden, die Beiträge zum Abbau von Schulden erhalten, aufgeteilt. Der Regierungsrat kann die Frist in begründeten Fällen verlängern. 8 
-
-### 4 Verwaltungsvermögen, das ganz oder teilweise durch verursachergerechte Gebühren oder Taxen finanziert wird, ist dem Finanzvermögen wie folgt zuzurechnen:
-
-## a. Anlagen für die Abfallbeseitigung 100 Prozent,
-
-## b. Anlagen für die Abwasserentsorgung 50 Prozent,
-
-## c. Anlagen für die Wasserversorgung 50 Prozent,
-
-## d. Heimbauten 60 Prozent.
+[^art_16-1]: Fassung gemäss Änderung vom 15. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 377).
 
 ### 2. Ausgleich des Mittelverlustes
 
 #### § 17 <a id="art-17"></a>
 
-Wert des Mittelverlustes
+9
 
-## Der Wert für die Begrenzung des Mittelverlustes (zumutbarer Mittelverlust) bemisst sich für die einzelnen Gemeinden wie folgt:
-
-## zwei Prozent des Ressourcenpotenzials der Gemeinde mit Mittelverlust multipliziert mit ihrem durch 100 geteilten Ressourcenindex.
+zwei Prozent des Ressourcenpotenzials der Gemeinde mit Mittelverlust multipliziert mit ihrem durch 100 geteilten Ressourcenindex.
 
 ### 3. Besitzstandwahrung bei Gemeindefusionen
 
@@ -267,696 +207,398 @@ Wert des Mittelverlustes
 
 Berechnung
 
-### 1 Die fusionierte Gemeinde erhält einen prozentualen Zuschlag bei der Mindestausstattung, welcher den Verlust, bezogen auf den Anspruch vor der Fusion, ausgleicht. Dieser Zuschlag wird nach § 23 des Gesetzes berechnet und jährlich bei der Neuberechnung des Ressourcenausgleichs berücksichtigt, solange die neue Gemeinde besitzstandsberechtigt ist.
+<sup>1</sup> Die fusionierte Gemeinde erhält einen prozentualen Zuschlag bei der Mindestausstattung, welcher den Verlust, bezogen auf den Anspruch vor der Fusion, ausgleicht. Dieser Zuschlag wird nach § 23 des Gesetzes berechnet und jährlich bei der Neuberechnung des Ressourcenausgleichs berücksichtigt, solange die neue Gemeinde besitzstandsberechtigt ist.<sup>19</sup>
 
-### 2 Die einzelnen Teile des Lastenausgleichs werden vor und nach der Fusion einzeln gerechnet, und die Differenz wird als Besitzstand festgehalten. Während der Zeit der Besitzstandwahrung werden die einzelnen Beträge entsprechend der Entwicklung der einzelnen Gefässe angepasst.
+<sup>2</sup> Den Gemeinden, die bis zum 1. Januar 2009 fusioniert haben, wird der Besitzstand garantiert, wie er sich aus der Berechnung gemäss § 23 des Gesetzes in der Fassung vom 5. März 2002 <sup>20</sup> ergibt. Ergibt sich aus dem Methodenwechsel gemäss den §§ 3, 4 und 5 des Gesetzes in der Fassung vom 10. September 2007<sup>21</sup> ein Gewinn, wird er vom bestehenden Besitzstand abgezogen. Andernfalls wird der bestehende Besitzstand um den aus dem Methodenwechsel resultierenden Verlust erhöht.<sup>22</sup>
 
-### 3 Falls sich durch die Fusion in der Summe ein negativer Finanzausgleichssaldo für die fusionierte Gemeinde ergibt, wird dieser ausbezahlt.
+<sup>3</sup> Die einzelnen Teile des Lastenausgleichs werden vor und nach der Fusion einzeln gerechnet, und die Differenz wird als Besitzstand festgehalten. Während der Zeit der Besitzstandwahrung werden die einzelnen Beträge der Entwicklung der einzelnen Gefässe angepasst. <sup>23</sup>
 
-### 4 Die Beiträge zum Ausgleich des Mittelverlustes vom und an den Ausgleichsfonds nach § 22 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält oder bezahlt die Summe der Ausgleichszahlungen der einzelnen Gemeinden vor der Fusion.
+<sup>4</sup> Den Gemeinden, die bis zum 1. Januar 2009 fusioniert haben, wird der Besitzstand garantiert, wie er sich aus der Berechnung gemäss § 23 des Gesetzes in der Fassung vom 5. März 2002 <sup>24</sup> ergibt. Ergibt sich aus dem Methodenwechsel gemäss den §§ 9 und 10 des Gesetzes in der Fassung vom 10. September 2007<sup>25</sup> ein Gewinn, wird er vom bestehenden Besitzstand abgezogen. Andernfalls wird der bestehende Besitzstand um den aus dem Methodenwechsel resultierenden Verlust erhöht.<sup>26</sup>
 
-### 5 Die Beiträge an den Abbau von Schulden in den Gemeinden nach § 21 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält die Summe der Entschuldungsbeiträge der einzelnen Gemeinden vor der Fusion.
+<sup>19</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
+
+<sup>20</sup> <sup>G 2002 257 (SRL Nr. 610)</sup>
+
+<sup>21</sup> <sup>G 2007 313 (SRL Nr. 610)</sup>
+
+<sup>22</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
+
+<sup>23</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
+
+<sup>24</sup> <sup>G 2002 257 (SRL Nr. 610)</sup>
+
+<sup>25</sup> <sup>G 2007 313 (SRL Nr. 610)</sup>
+
+<sup>26</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7. 10
+
+<sup>5</sup> Falls sich durch die Fusion in der Summe ein negativer Finanzausgleichssaldo für die fusionierte Gemeinde ergibt, wird dieser ausbezahlt.<sup>27</sup>
+
+<sup>6</sup> Die Beiträge zum Ausgleich des Mittelverlustes vom und an den Ausgleichsfonds nach § 22 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält oder bezahlt die Summe der Ausgleichszahlungen der einzelnen Gemeinden vor der Fusion. <sup>28</sup>
+
+<sup>7</sup> Die Beiträge an den Abbau von Schulden in den Gemeinden nach § 21 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält die Summe der Entschuldungsbeiträge der einzelnen Gemeinden vor der Fusion. <sup>29</sup>
 
 ## VII. Inkrafttreten
 
-### indexgewichtete Ausgangs- = fläche der Gemeinde i indexgewichtete Wohnbevöl- = kerung der Gemeinde i ausgleichsberechtigte gewichtete Ausgangsfläche der = Gemeinde i (wenn AFBi  0 →AFBi = 0) ausgleichsberechtigte gewichtete Wohnbevölkerung der = Gemeinde i (wenn MWBBi  0 →MWBBi = 0)
+### 11
 
-### topografischer Lastenaus- = gleich für die Gemeinde i
+### Anhang 1[^anhang_1_mindestausstattung_4_abs_1-1] Mindestausstattung (§ 4 Abs. 1)
 
-### ausgleichsberechtigte und mit dem Index der Schüler- Intensität gewichtete Wohn- = bevölkerung der Gemeinde i, wenn 90  RIi  100 und SINTIi  100 ausgleichsberechtigte und mit dem Index der Schüler- Intensität gewichtete Wohn- = bevölkerung der Gemeinde i, wenn RIi  100 oder SINTIi  100
+[^anhang_1_mindestausstattung_4_abs_1-1]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
 
-### Bildungslastenausgleich = für die Gemeinde i
+### mittlere Wohnbevölkerung der Gemeinde i gemäss kantonaler Bevölkerungsstatistik = im Durchschnitt der Werte des fünften bis dritten Jahres vor dem Bezugsjahr BJ Mindestausstattung der = Gemeinde i in Prozenten, wenn 0  MWBi  500 Mindestausstattung der = Gemeinde i in Prozenten, wenn 500  MWBi  750 Mindestausstattung der Gemeinde i in Prozenten, = wenn 750  MWBi  2500 Mindestausstattung der = Gemeinde i in Prozenten, wenn 2500  MWBi  5000 Mindestausstattung der Gemeinde i in Prozenten, wenn 5000  MWBi  10 000 Mindestausstattung der = Gemeinde i in Prozenten, wenn 10 000  MWBi  15000 Mindestausstattung der
 
-### mit dem Index des Anteils der Ausländer/innen gewich- 1 = tete mittlere Wohnbevölkerung der Gemeinde i ausgleichsberechtigte und mit dem Index des Hochbetagtenanteils gewichtete = mittlere Wohnbevölkerung der Gemeinde i (wenn BBHi  0 →BBHi = 0) ausgleichsberechtigte und mit dem Index des Ausländeranteils gewichtete mittlere = Wohnbevölkerung der Gemeinde i (wenn BBAi  0 →BBAi = 0)
+### Anhang 2 [^anhang_2-1]
 
-### Soziallastenausgleich = für die Gemeinde i
+[^anhang_2-1]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
 
-### Zupendler/innen in Pro- = zenten der Wohnbevölkerung im Kantonsmittel
+### 13
 
-### Index Zupendler/innen der = Gemeinde i (Kantonsmittel = 100) Wegpendler/innen in Pro- = zenten der Wohnbevölkerung der Gemeinde i
+### Verhältnis zwischen gewichteter und ungewichteter landwirtschaftlich genutzter = Fläche der Gemeinden insgesamt (kantonales Flächengewicht)2 für den topografischen Lastenausgleich mass- = gebende gewichtete landwirtschaftlich genutzte Fläche der Gemeinde i
 
-### Wegpendler/innen in Pro- = zenten der Wohnbevölkerung im Kantonsmittel
+### Summe der zweifach gewichteten Längen der Güterstrassen 1. und
 
-### Index Wegpendler/innen der = Gemeinde i (Kantonsmittel = 100) mit dem Index der Arbeitsplatzdichte gewichtete 1 = 100 mittlere Wohnbevölkerung der Gemeinde i mit dem Index der Zupendler/innen gewichtete 1 = 100 mittlere Wohnbevölkerung der Gemeinde i mit dem Index der Wegpendler/innen gewichtete 1 = 100 mittlere Wohnbevölkerung der Gemeinde i ausgleichsberechtigte arbeitsplatzgewichtete mitt-
+### 2. Klasse und der Gemeindestrassen 1. Klasse in der Gemeinde i [^2_klasse_und_der_gemeindestrassen_1_klas-1] gewichtete Länge der Güter- = und Gemeindestrassen pro Einwohner in der Gemeinde i
 
-### ausgleichsberechtigte zupendlergewichtete mittlere = Wohnbevölkerung der Gemeinde i (wenn BBZi  0 →BBZi = 0) ausgleichsberechtigte wegpendlergewichtete mittlere = Wohnbevölkerung der Gemeinde i (wenn BBWi 0 →BBWi = 0)
+[^2_klasse_und_der_gemeindestrassen_1_klas-1]: Fassung gemäss Änderung vom 3. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 223).
 
-### Infrastruktur-Lastenausgleich = für die Gemeinde i
+#### gewichtete Länge der Güter- und Gemeindestrassen pro = Einwohner für die Gemeinden insgesamt
 
-#### § 19 <a id="art-19"></a>
+#### für den topografischen Lastenausgleich massgebende
 
-Inkrafttreten
+#### gewichtete Länge der Fliess- = gewässer pro Einwohner in der Gemeinde i
 
-## Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
+#### gewichtete Länge der Fliess- = gewässer pro Einwohner für die Gemeinden insgesamt
 
-## Luzern, 3. Dezember 2002
+#### für den topografischen Lastenausgleich massgebende = gewichtete Länge der Fliessgewässer der Gemeinde i
 
-## Im Namen des Regierungsrates
+#### gesprochener Kredit in Franken für jenen Teil des topografischen Lastenausgleichs, der im Bezugsjahr nach der = gewichteten landwirtschaftlich genutzten Fläche zu verteilen ist (= 50% des Gesamtkredites TLA) topografischer Lastenausgleich nach der gewichteten = landwirtschaftlich genutzten Fläche der Gemeinde i
 
-## Der Schultheiss: Ulrich Fässler
+#### gesprochener Kredit in Franken für jenen Teil des topografischen Lastenausgleichs, = der im Bezugsjahr nach der gewichteten Länge der Güter- und Gemeindestrassen zu verteilen ist (= 40% des Gesamtkredites TLA) topografischer Lastenausgleich nach der gewichteten = Länge der Güter- und Gemeindestrassen der
 
-## Der Staatsschreiber: Viktor Baumeler
+#### 15
 
-\* G 2002 558
+#### gesprochener Kredit in Franken für jenen Teil des topografischen Lastenausgleichs, der im Bezugsjahr nach der = gewichteten Länge der Fliessgewässer zu verteilen ist (= 10% des Gesamtkredites TLA)
 
-1 SRL Nr. 610 (G 2002 257)
+#### topografischer Lastenausgleich nach der gewichteten = Länge der Fliessgewässer der Gemeinde i
 
-2 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+#### topografischer Lastenaus-
 
-3 SRL Nr. 610. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+#### Anhang 3 [^anhang_3-1]
 
-3a Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Dezember 2007 (G 2007 380).
+[^anhang_3-1]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
 
-4 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+#### Schülerintensität der = Gemeinde i
 
-5 Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
+#### Schülerintensität im = Kantonsmittel
 
-6 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+#### Index der Schülerintensität = der Gemeinde i
 
-7 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+#### mit dem Index der Schülerintensität gewichtete ständige = Wohnbevölkerung der Gemeinde i ausgleichsberechtigte mit dem Index der Schülerintensität gewichtete Wohnbevöl-
 
-8 Fassung gemäss Änderung vom 15. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 377). Anhang 1
+#### 17
 
-Mindestausstattung (§ 4 Abs. 1)
+#### ausgleichsberechtigte mit dem Index der Schülerintensität gewichtete Wohnbevölkerung der Gemeinde i, wenn 90  RIi < 100 und SINTIi  100 ausgleichsberechtigte mit dem Index der Schülerintensität gewichtete Wohnbevöl- = kerung der Gemeinde i, wenn RIi  100 oder SINTIi  100
 
-mittlere Wohnbevölkerung der Gemeinde i gemäss kan-
+#### Bildungslastenausgleich = für die Gemeinde i
 
-### 3 MWB<sup>i</sup>
+#### Anhang 4 [^anhang_4-1]
 
-BJ–j
+[^anhang_4-1]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
 
-<sup>5</sup> tonaler Bevölkerungsstatistik
+#### Anteil der Hochbetagten (80+) an der mittleren Wohn- = bevölkerung in Prozent in der Gemeinde i im dritten Jahr vor dem Bezugsjahr BJ Anteil der Ausländer/innen an der mittleren Wohn- = bevölkerung in Prozent in der Gemeinde i im dritten Jahr vor dem Bezugsjahr BJ Anteil der Hochbetagten an der mittleren Wohn- = bevölkerung in Prozent im dritten Jahr vor dem Bezugsjahr BJ im Kantonsmittel Anteil der Ausländer/innen an der mittleren Wohn- = bevölkerung in Prozent im dritten Jahr vor dem Bezugsjahr BJ im Kantonsmittel Index Anteil der Hoch- = betagten der Gemeinde i (Kantonsmittel = 100) Index Anteil Ausländer/innen = der Gemeinde i
 
-## MWB<sup>i</sup> [^mwbi_1-1]
+#### 19
 
-\= = im Durchschnitt der Werte j=<sup>3</sup> des fünften bis dritten Jahres vor dem Bezugsjahr BJ
+#### mit dem Index des Anteils der Hochbetagten gewichtete = mittlere Wohnbevölkerung der Gemeinde i mit dem Index des Anteils der Ausländer/innen gewich- 1 = 100 tete mittlere Wohnbevölkerung der Gemeinde i ausgleichsberechtigte und mit dem Index des Hochbetagtenanteils gewichtete = mittlere Wohnbevölkerung der Gemeinde i (wenn BBHi  0 →BBHi = 0) ausgleichsberechtigte und mit dem Index des Ausländeranteils gewichtete mittlere = Wohnbevölkerung der Gemeinde i (wenn BBAi  0 →BBAi = 0)
 
-Mindestausstattung der
+#### Soziallastenausgleich = n für die Gemeinde i
 
-[^mwbi_1-1]: Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
+#### Anhang 5 [^anhang_5-1]
 
-## MA<sup>i</sup> = 95 – (4  (MWB<sup>i</sup> – 500) / 500)
+[^anhang_5-1]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
 
-\= Gemeinde i in Prozenten, wenn 500  MWB<sup>i</sup>  1000
+#### Arbeitsplatzdichte der = Gemeinde i
 
-Mindestausstattung der
+#### Arbeitsplatzdichte im = Kantonsmittel
 
-## = 91 – (4  (MWB<sup>i</sup> – 1000) / 1000)
+#### Index der Arbeitsplatzdichte = der Gemeinde i (Kantonsmittel = 100) Zupendler/innen in Prozen- = ten der Wohnbevölkerung
 
-\= Gemeinde i in Prozenten, wenn 1000  MWB<sup>i</sup>  2000
+#### 21
 
-Mindestausstattung der
+#### Zupendler/innen in Pro- = zenten der Wohnbevölkerung im Kantonsmittel
 
-## = 87 – (7  (MWB<sup>i</sup> – 2000) / 2500)
+#### Index Zupendler/innen der = Gemeinde i (Kantonsmittel = 100) mit dem Index der Arbeitsplatzdichte gewichtete = mittlere Wohnbevölkerung der Gemeinde i mit dem Index der Zupendler/innen gewichtete = mittlere Wohnbevölkerung der Gemeinde i ausgleichsberechtigte arbeitsplatzgewichtete mitt- = lere Wohnbevölkerung der Gemeinde i (wenn BBDi  0 →BBDi = 0) ausgleichsberechtigte zupendlergewichtete mittlere = Wohnbevölkerung der Gemeinde i (wenn BBZi  0 →BBZi = 0)
 
-\= Gemeinde i in Prozenten, wenn 2000  MWB<sup>i</sup>  4500
+#### Infrastruktur-Lastenausgleich für die Gemeinde i
 
-Mindestausstattung der
+##### § 19 <a id="art-19"></a>
 
-## = 80 – (10  (MWB<sup>i</sup> – 4500) / 2500) =
+Inkrafttreten Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
 
-Anhang 2
+Luzern, 3. Dezember 2002
+
+Im Namen des Regierungsrates Der Schultheiss: Ulrich Fässler Der Staatsschreiber: Viktor Baumeler
+
+<sup>27</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
+
+<sup>28</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
+
+<sup>29</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
+
+<sup>3</sup> <sup></sup>MWB<sup>i</sup> BJ–j
+
+<sup>5</sup> MWB<sup>i</sup> [^art_19-1] =
+
+j=[^art_19-2]
+
+MA<sup>i</sup> <sup>=</sup> 92
+
+\= 92 – (2  (MWB<sup>i</sup> – 500) / 250)
+
+\= 90 – (2,5  (MWB<sup>i</sup> – 750) / 1750)
+
+\= 87,5 – (2,75  (MWB<sup>i</sup> – 2500) / 2500)
+
+\= 84,75 – (3,25  (MWB<sup>i</sup> – 5000) / 5000) =
+
+\= 81,5 – (0,5  (MWB<sup>i</sup> – 10 000) / 5000)
+
+\= 81 12
 
 Topografischer Lastenausgleich (§ 5)
 
-mittlere Wohnbevölkerung der Gemeinde i im dritten Jahr vor dem Bezugs- BJ–<sup>3</sup>
+n = <sup>Anzahl Gemeinden</sup>
 
-## MWB<sup>i</sup>
+mittlere Wohnbevölkerung der Gemeinde<sup>i</sup><sup>im dritten Jahr vor dem Bezugs-</sup> BJ–[^art_19-3] MWB<sup>i</sup> = jahr<sup>BJ</sup><sup>(gemäss kantonaler Bevölkerungsstatistik)</sup>
 
-\= jahr BJ (gemäss kantonaler Bevölkerungsstatistik)
+landwirtschaftlich genutzte Fläche in der erweiterten Übergangszone EUZ<sup>i</sup> = der Gemeinde<sup>i</sup><sup>(gemäss landwirtschaftlichem Produktionskataster)</sup>
 
-Ausgangsfläche der Gemeinde i (landwirtschaftliche Nutzfläche und
+landwirtschaftlich genutzte Fläche in der Übergangszone der Gemeinde<sup>i</sup> UZ<sup>i</sup> = (gemäss landwirtschaftlichem Produktionskataster)
 
-## AF<sup>i</sup>
+landwirtschaftlich genutzte Fläche in der Hügelzone der Gemeinde<sup>i</sup> HZ<sup>i</sup> = (gemäss landwirtschaftlichem Produktionskataster)
 
-\= bestockte Fläche gemäss der Arealstatistik der Schweiz)
+landwirtschaftlich genutzte Fläche in der Bergzone 1 der Gemeinde<sup>i</sup> BZ1<sup>i</sup> = (gemäss landwirtschaftlichem Produktionskataster)
 
-Höhenmedian der Gemeinde i (gemäss Berechnungen der Sektion Geostat
+landwirtschaftlich genutzte Fläche in der Bergzone 2 der Gemeinde<sup>i</sup> BZ2<sup>i</sup> = (gemäss landwirtschaftlichem Produktionskataster)
 
-## HM<sup>i</sup>
+landwirtschaftlich genutzte Fläche in der Bergzone 3 der Gemeinde<sup>i</sup> BZ3<sup>i</sup> = (gemäss landwirtschaftlichem Produktionskataster)
 
-\= des Bundesamtes für Statistik)
+landwirtschaftlich genutzte Fläche in der Bergzone 4 der Gemeinde<sup>i</sup> BZ4<sup>i</sup> = (gemäss landwirtschaftlichem Produktionskataster)
 
-Höhenmedian des Kantons Luzern (gemäss Berechnungen der Sektion
+EUZ<sup>i</sup> + UZ<sup>i</sup> + HZ<sup>i</sup> + BZ1<sup>i</sup> + BZ2<sup>i</sup> + BZ3<sup>i</sup> + BZ4<sup>i</sup> LF<sup>i</sup> = Total landwirtschaftlich genutzte Fläche gemäss landwirtschaftlichem Produktionskataster ungewichtet (ohne Sömmerungsgebiet)
 
-## HM<sup>k</sup>
+(EUZ<sup>i</sup> + UZ<sup>i</sup>) <sup></sup> 0 + HZ<sup>i</sup> <sup></sup> 1 + BZ1<sup>i</sup> <sup></sup>1,5 + BZ2<sup>i</sup> <sup></sup> 1,6 + BZ3<sup>i</sup> <sup></sup> 1,8 + BZ4<sup>i</sup> <sup></sup> 1,9 GLF<sup>i</sup> = Total landwirtschaftlich genutzte Fläche gemäss landwirtschaftlichem Produktionskataster gewichtet (ohne Sömmerungsgebiet)
 
-\= Geostat des Bundesamtes für Statistik)
+Verhältnis zwischen gewichteter und ungewichteter GLF<sup>i</sup> FG<sup>i</sup> = <sup>=</sup> <sup>landwirtschaftlich genutzter</sup> LF<sup>i</sup> n GLF<sup>i</sup> i=[^art_19-4] FG = n LF<sup>i</sup> i=[^art_19-5]
 
-Wohnbevölkerung der Gemeinde i gemäss neuesten verfügbaren Daten der VZ
+GLF<sup>i</sup> MGLF<sup>i</sup> <sup>wenn</sup>FG<sup>i</sup><sup></sup> 1,15<sup></sup> FG =
 
-## WB<sup>i</sup>
+sonst0
 
-\= eidgenössischen Volkszählung (VZ)
+L1<sup>i</sup> = <sup>Länge der Güterstrassen Landwirtschaft 1. Klasse in der Gemeinde</sup><sup>i</sup>
 
-Wohnbevölkerung im Landwirtschaftsgebiet der Gemeinde i gemäss neues- VZ
+W1<sup>i</sup> Länge der Güterstrassen Waldwirtschaft 1. Klasse in der Gemeinde<sup>i</sup> =
 
-## LWB<sup>i</sup>
+L2<sup>i</sup> = <sup>Länge der Güterstrassen Landwirtschaft 2. Klasse in der Gemeinde</sup><sup>i</sup>
 
-\= ten verfügbaren Daten der eidgenössischen Volkszählung (VZ)
+W2<sup>i</sup> = <sup>Länge der Güterstrassen Waldwirtschaft 2. Klasse in der Gemeinde</sup><sup>i</sup>
 
-Anteil der Wohnbevölkerung im Landwirtschaftsgebiet VZ
+G1<sup>i</sup> = <sup>Länge der Gemeindestrassen 1. Klasse in der Gemeinde</sup><sup>i</sup>
 
-## LWB<sup>i</sup> ALWB<sup>i</sup> 100
+GS<sup>i</sup><sup>=</sup> [1<sup></sup>(L1<sup>i</sup>+L2<sup>i</sup>+G1<sup>i</sup>)+0,1<sup></sup>(W1<sup>i</sup>+W2<sup>i</sup>)]<sup></sup> FG<sup>i</sup> <sup>=</sup>
 
-\= = der Gemeinde i in Prozenten, VZ
+GS<sup>i</sup> GSD<sup>i</sup> = BJ–[^art_19-6] MWB<sup>i</sup>
 
-## WB<sup>i</sup>
+n GS<sup>i</sup> i=[^art_19-7] GSD = n MWB<sup>i</sup> BJ–[^art_19-8]
 
-gemäss eidgenössischer Volkszählung (VZ)
+i=[^art_19-9]
 
-<sup>107</sup> Anteil der Wohnbevölkerung
+GS<sup>i</sup> wennGSD<sup>i</sup><sup></sup> 1,15<sup></sup> GSD MGS<sup>i</sup> 14
 
-## LWB<sup>i</sup>
+GW<sup>i</sup> = <sup>Länge der Fliessgewässer in der Gemeinde</sup><sup>i</sup>
 
-im Landwirtschaftsgebiet in i=[^lwbi-1]
+GW<sup>i</sup> GWD<sup>i</sup> = BJ–<sup>3</sup> MWB<sup>i</sup>
 
-[^lwbi-1]: Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
+n GW<sup>i</sup> i=[^art_19-10] GWD = n MWB<sup>i</sup> BJ–<sup>3</sup>
 
-## ALWB 100
+i=[^art_19-11]
 
-\= = Prozenten im Kantonsmittel,
+GW<sup>i</sup> MGW<sup>i</sup> <sup>wenn</sup>GWD<sup>i</sup><sup></sup> 1,80<sup></sup>GWD =
 
-<sup>107</sup>
+sonst0
 
-## WB<sup>i</sup> gemäss eidgenössischer
+gesprochener Gesamtkredit in Franken für den topografischen Lastenaus- TLA = gleich im Bezugsjahr (für die Gemeinden insgesamt)
 
-Volkszählung (VZ) i=[^wbi_gemäss_eidgenössischer-1]
+\= 0,5<sup></sup>TLA TLAF
 
-Index Höhenmedian der
+MGLF<sup>i</sup> = TLAF<sup></sup> TLAF<sup>i</sup> n MGLF<sup>i</sup> i=[^art_19-12]
 
-[^wbi_gemäss_eidgenössischer-1]: Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
+\= 0,4<sup></sup>TLA TLAS
 
-## HM<sup>i</sup> HMI<sup>i</sup> HM <sup>k</sup> 100
+MGS<sup>i</sup> TLAS<sup>i</sup> <sup>=</sup> TLAS<sup></sup> n MGS<sup>i</sup> = 0,1<sup></sup>TLA TLAG
 
-\= = Gemeinde i (Kantonswert = 100)
+MGW<sup>i</sup> TLAG<sup>i</sup> <sup>=</sup> TLAG<sup></sup> n MGW<sup>i</sup> i=[^art_19-13]
 
-Index Anteil Wohnbevölke-
-
-## ALWB<sup>i</sup>
-
-rung im Landwirtschafts-
-
-## ALWBI<sup>i</sup> 100
-
-\= = gebiet der Gemeinde i
-
-## ALBW
-
-(Kantonswert = 100)
-
-topografischer Index der Gemeinde i: Ungewogenes
-
-## HMI<sup>i</sup> + ALWBI<sup>i</sup> TI<sup>i</sup>
-
-\= = arithmetisches Mittel der
-
-## 2
-
-<sup>1</sup>
-
-## AFG<sup>i</sup> = AF<sup>i</sup>  TI<sup>i</sup> 
-
-<sup>100</sup>
-
-BJ–<sup>3</sup>  TI<sup>i</sup> 
-
-<sup>1</sup>
-
-## MWBG<sup>i</sup> = MWB<sup>i</sup>
-
-<sup>100</sup>
-
-## AFB<sup>i</sup> = AFG<sup>i</sup> – (AF<sup>i</sup>  1,20)
-
-## MWBB<sup>i</sup> = MWBG<sup>i</sup> – (MWB<sup>i</sup>  1,20)
-
-gesprochener Gesamtkredit in Franken für den topografischen Lastenaus-
-
-## TLA
-
-\= gleich im Bezugsjahr (für die Gemeinden insgesamt)
-
-## AFB<sup>i</sup> MWBB<sup>i</sup>
-
-<sup>1</sup>
-
-## TLA<sup>i</sup> <sup>2</sup> TLA( )
-
-\+ =
-
-<sup>107</sup> <sup>107</sup>
-
-## AFB<sup>i</sup> MWBB<sup>i</sup>
-
-Anhang 3 [^afbi_mwbbi-1]
+TLA<sup>i</sup> <sup>=</sup> TLAF<sup>i</sup>+TLAS<sup>i</sup>+TLAG<sup>i</sup> 16
 
 Bildungslastenausgleich (§ 6)
 
-ständige Wohnbevölkerung der Gemeinde i am Jahresende des dritten Jahres BJ–<sup>3</sup>
+n = <sup>Anzahl Gemeinden</sup>
 
-[^afbi_mwbbi-1]: Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
+ständige Wohnbevölkerung der Gemeinde<sup>i</sup><sup>am Jahresende des dritten Jahres</sup> BJ–<sup>3</sup> SWB<sup>i</sup> = vor dem Bezugsjahr<sup>BJ</sup><sup>(gemäss kantonaler Bevölkerungsstatistik)</sup>
 
-## SWB<sup>i</sup>
+Anzahl Schüler/innen in der obligatorischen Schulpflicht mit Wohnort in der
 
-\= vor dem Bezugsjahr BJ (gemäss kantonaler Bevölkerungsstatistik)
+BJ–<sup>2</sup> <sup>Gemeinde</sup><sup>i</sup><sup>und Besuch einer öffentlichen Schule im Kanton Luzern am</sup> SCH<sup>i</sup> = Stichtag der eidgenössischen Schülerinnen- und Schülerzählung zwei Jahre vor dem Bezugsjahr<sup>BJ</sup>
 
-Anzahl Schüler/innen in der obligatorischen Schulpflicht mit Wohnort in der BJ–<sup>2</sup>
+Anzahl Schüler/innen in der obligatorischen Schulpflicht mit Wohnort in der Gemeinde<sup>i</sup><sup>und Besuch einer öffentlichen Schule ausserhalb des Kantons</sup> BJ–<sup>3</sup><sup>=</sup> SCHAK<sup>i</sup> Luzern im Schuljahr mit Beginn drei Jahre vor dem Bezugsjahr<sup>BJ</sup><sup>gemäss</sup> Abrechnung der Regionalen Schulabkommen Nordwestschweiz und Zentralschweiz
 
-## SCH<sup>i</sup>
+Ressourcenindex der Gemeinde<sup>i</sup><sup>im Durchschnitt des fünften bis dritten</sup> RI<sup>i</sup> = Jahres vor dem Bezugsjahr
 
-\= Gemeinde i am Stichtag der schweizerischen Schülerinnen- und Schülerzählung zwei Jahre vor dem Bezugsjahr BJ
+BJ–<sup>2</sup> + SCHAK<sup>i</sup> BJ–<sup>3</sup> SCH<sup>i</sup> SINT<sup>i</sup> <sup></sup>100 = BJ–<sup>3</sup> SWB<sup>i</sup>
 
-Anzahl Schüler/innen in der obligatorischen Schulpflicht mit Wohnort in der Gemeinde i und Besuch einer Schule ausserhalb des Kantons Luzern im BJ–<sup>3</sup>=
+n BJ–<sup>2</sup> + SCHAK<sup>i</sup> (SCH<sup>i</sup> <sup>BJ–</sup><sup>3</sup>) i=i <sup></sup>100 SINT = n SWB<sup>i</sup> <sup>BJ–</sup><sup>3</sup> i=i
 
-## SCHAK<sup>i</sup>
+SINT<sup>i</sup> SINTI<sup>i</sup> <sup></sup>100 = SINT
 
-Schuljahr mit Beginn drei Jahre vor dem Bezugsjahr BJ gemäss Abrechnung der Regionalen Schulabkommen Nordwestschweiz und Zentralschweiz
+BJ–<sup>3</sup> <sup></sup> SINTI<sup>i</sup> <sup></sup>
 
-Ressourcenindex der Gemeinde i im Durchschnitt des fünften bis dritten
-
-## RI<sup>i</sup>
-
-\= Jahres vor dem Bezugsjahr
-
-## BJ–<sup>2</sup> + SCHAK<sup>i</sup>
-
-BJ–<sup>3</sup>
-
-## SCH<sup>i</sup>
-
-Schüler-Intensität der
-
-## SINT<sup>i</sup>
-
-| = | 100 | = |
-|---|---|---|
-| BJ–3 | Gemeinde i |
-
-## SWB<sup>i</sup>
-
-<sup>107</sup>
-
-## BJ–<sup>2</sup> + SCHAK<sup>i</sup> (SCH<sup>i</sup> <sup>BJ–</sup><sup>3</sup>)
-
-Schüler-Intensität im
-
-## SINT <sup>i=i</sup>
-
-| = | 100 | = |
-|---|---|---|
-| 107 | Kantonsmittel |
-
-## SWB<sup>i</sup> <sup>BJ–</sup><sup>3</sup>
-
-i=i
-
-## SINT<sup>i</sup> Index der Schüler-Intensität SINTI<sup>i</sup>
-
-| = | 100 | = |
-|---|---|---|
-
-der Gemeinde i
-
-## SINT
-
-mit dem Index der Schüler-
-
-BJ–<sup>3</sup>  SINTI<sup>i</sup>  Intensität gewichtete ständige
-
-<sup>1</sup>
-
-## BG<sup>i</sup> = SWB<sup>i</sup>
-
-\=
-
-<sup>100</sup> Wohnbevölkerung der Gemeinde i
-
-ausgleichsberechtigte und mit dem Index der Schüler- Intensität gewichtete Wohn- BJ–<sup>3</sup>
-
-## BB<sup>i</sup> = BG<sup>i</sup> – SWB<sup>i</sup>
-
-## BJ–<sup>3</sup>)(1–(RI<sup>i</sup>–90) /10)
-
-\= (BG<sup>i</sup> –SWB<sup>i</sup>
-
-\= 0
-
-gesprochener Gesamtkredit in Franken für den Bildungslastenausgleich im
-
-## BLA
-
-\= Bezugsjahr (für die Gemeinden insgesamt)
-
-## BB<sup>i</sup> BLA<sup>i</sup> = BLA 
-
-<sup>107</sup>
-
-## BB<sup>i</sup>
-
-Anhang 4
-
-Lasten aus der Bevölkerungszusammensetzung (Soziallastenausgleich; § 7)
-
-mittlere Wohnbevölkerung der Gemeinde i im dritten Jahr vor dem Bezugs- BJ–<sup>3</sup>
-
-## MWB<sup>i</sup>
-
-\= jahr BJ (gemäss kantonaler Bevölkerungsstatistik)
-
-Anzahl Personen im Alter von 80 und mehr Jahren Ende des dritten Jahres BJ–<sup>3</sup>
-
-## P80<sup>i</sup>
-
-\= vor dem Bezugsjahr BJ (gemäss kantonaler Bevölkerungsstatistik)
-
-mittlere ausländische Wohnbevölkerung im dritten Jahr vor dem Bezugsjahr BJ–<sup>3</sup>
-
-## AUSL<sup>i</sup>
-
-\= BJ (gemäss kantonaler Bevölkerungsstatistik)
-
-Anteil der Hochbetagten (80+) an der mittleren Wohn- BJ–<sup>3</sup>
-
-## P80<sup>i</sup> AP80<sup>i</sup> <sup>BJ–</sup><sup>3</sup> 100
-
-\= = bevölkerung in Prozent in
-
-## MWB<sup>i</sup>
-
-der Gemeinde i im dritten Jahr vor dem Bezugsjahr BJ
-
-Anteil der Ausländer/innen an der mittleren Wohn- BJ–<sup>3</sup>
-
-## AUSL<sup>i</sup> AAUSL<sup>i</sup> <sup>BJ–</sup><sup>3</sup> 100
-
-\= = bevölkerung in Prozent in
-
-## MWB<sup>i</sup>
-
-der Gemeinde i im dritten Jahr vor dem Bezugsjahr BJ
-
-Anteil der Hochbetagten
-
-## P80<sup>i</sup> an der mittleren Wohn-
-
-BJ–<sup>3</sup>
-
-## AP80 100
-
-\= = bevölkerung in Prozent im
-
-## MWB<sup>i</sup>
-
-BJ–<sup>3</sup> dritten Jahr vor dem Bezugsjahr BJ im Kantonsmittel
-
-Anteil der Ausländer/innen
-
-## AUSL<sup>i</sup> <sup>BJ–</sup><sup>3</sup> an der mittleren Wohn- AAUSL 100
-
-\= = bevölkerung in Prozent im
-
-## MWB<sup>i</sup>
-
-BJ–<sup>3</sup> dritten Jahr vor dem Bezugsjahr BJ im Kantonsmittel
-
-Index Anteil der Hoch-
-
-## AP80<sup>i</sup> AP80I<sup>i</sup> 100
-
-\= = betagten der Gemeinde i
-
-## AP80
-
-(Kantonsmittel = 100)
-
-Index Anteil Ausländer/innen
-
-## AAUSL<sup>i</sup> AAUSL<sup>i</sup> 100
-
-\= = der Gemeinde i
-
-## AAUSL
-
-(Kantonsmittel = 100)
-
-mit dem Index des Anteils
-
-BJ–<sup>3</sup>  AP80I<sup>i</sup>  der Hochbetagten gewichtete
-
-<sup>1</sup>
-
-## BGH<sup>i</sup> = MWB<sup>i</sup>
-
-## BJ–<sup>3</sup>  AAUSLI<sup>i</sup>  BGA<sup>i</sup> = MWB<sup>i</sup>
+<sup>1</sup> BG<sup>i</sup> <sup>=</sup> SWB<sup>i</sup>
 
 <sup>100</sup>
 
-## BJ–<sup>3</sup>  1,15) BBH<sup>i</sup> = BGH<sup>i</sup> – (MWB<sup>i</sup>
+BJ–<sup>3</sup> BB<sup>i</sup> <sup>=</sup> BG<sup>i</sup> – SWB<sup>i</sup> BJ–<sup>3</sup>)<sup></sup>(1– (RI<sup>i</sup>–90) /10) <sup>=</sup> = (BG<sup>i</sup> –SWB<sup>i</sup>
 
-## BJ–<sup>3</sup>  1,15) BBA<sup>i</sup> = BGA<sup>i</sup> – (MWB<sup>i</sup>
+\= 0
 
-gesprochener Gesamtkredit in Franken für den Soziallastenausgleich im
+gesprochener Gesamtkredit in Franken für den Bildungslastenausgleich im BLA = Bezugsjahr (für die Gemeinden insgesamt)
 
-## SLA
+BB<sup>i</sup> BLA<sup>i</sup> <sup>=</sup> BLA <sup></sup> n BB<sup>i</sup> 18
 
-\= Bezugsjahr (für die Gemeinden insgesamt)
+Lasten aus der Bevölkerungszusammensetzung (Soziallastenausgleich; § 7)
 
-## BBH<sup>i</sup> BBA<sup>i</sup>
+n = <sup>Anzahl Gemeinden</sup>
+
+mittlere Wohnbevölkerung der Gemeinde<sup>i</sup><sup>im dritten Jahr vor dem Bezugs-</sup> BJ–<sup>3</sup> MWB<sup>i</sup> = jahr<sup>BJ</sup><sup>(gemäss kantonaler Bevölkerungsstatistik)</sup>
+
+Anzahl Personen im Alter von 80 und mehr Jahren Ende des dritten Jahres BJ–<sup>3</sup> P80<sup>i</sup> = vor dem Bezugsjahr<sup>BJ</sup><sup>(gemäss kantonaler Bevölkerungsstatistik)</sup>
+
+mittlere ausländische Wohnbevölkerung im dritten Jahr vor dem Bezugsjahr BJ–<sup>3</sup> AUSL<sup>i</sup> = BJ<sup>(gemäss kantonaler Bevölkerungsstatistik)</sup>
+
+BJ–<sup>3</sup> P80<sup>i</sup> BJ–<sup>3</sup> <sup></sup>100 AP80<sup>i</sup> = MWB<sup>i</sup>
+
+BJ–<sup>3</sup> AUSL<sup>i</sup> BJ–<sup>3</sup> <sup></sup>100 AAUSL<sup>i</sup> = MWB<sup>i</sup>
+
+n P80<sup>i</sup> <sup>BJ–</sup><sup>3</sup> i AP80 <sup></sup>100 = n MWB<sup>i</sup> BJ–<sup>3</sup>
+
+i
+
+n AUSL<sup>i</sup> <sup>BJ–</sup><sup>3</sup> 100 i AAUSL = n MWB<sup>i</sup> BJ–<sup>3</sup>
+
+i
+
+AP80<sup>i</sup> 100 AP80I<sup>i</sup> = AP80
+
+AAUSL<sup>i</sup> 100 AAUSLI<sup>i</sup> = AAUSL BJ–<sup>3</sup> <sup></sup> AP80I<sup>i</sup> <sup></sup>
+
+<sup>1</sup> BGH<sup>i</sup> <sup>=</sup> MWB<sup>i</sup>
+
+<sup>100</sup>
+
+BJ–<sup>3</sup> <sup></sup> AAUSLI<sup>i</sup> <sup></sup> BGA<sup>i</sup> <sup>=</sup> MWB<sup>i</sup>
+
+BJ–<sup>3</sup> <sup></sup> 1,15) BBH<sup>i</sup> <sup>=</sup> BGH<sup>i</sup> – (MWB<sup>i</sup>
+
+BJ–<sup>3</sup> <sup></sup> 1,15) BBA<sup>i</sup> <sup>=</sup> BGA<sup>i</sup> – (MWB<sup>i</sup>
+
+gesprochener Gesamtkredit in Franken für den Soziallastenausgleich im SLA = Bezugsjahr (für die Gemeinden insgesamt)
+
+BBH<sup>i</sup> BBA<sup>i</sup>
 
 <sup>1</sup>
 
-## SLA<sup>i</sup> <sup>2</sup>  SLA( )
+| SLAi | 2  SLA( | ) |
+|---|---|---|
+| = | + |
 
-\+ =
-
-<sup>107</sup> <sup>107</sup>
-
-## BBH<sup>i</sup> BBA<sup>i</sup>
-
-Anhang 5
+n BBH<sup>i</sup> BBA<sup>i</sup> 20
 
 Lasten aus der Infrastruktur (Infrastruktur-Lastenausgleich; § 8)
 
-mittlere Wohnbevölkerung der Gemeinde i im dritten Jahr vor dem Bezugs- BJ–<sup>3</sup>
+n = <sup>Anzahl Gemeinden</sup>
 
-## MWB<sup>i</sup>
+mittlere Wohnbevölkerung der Gemeinde<sup>i</sup><sup>im dritten Jahr vor dem Bezugs-</sup> BJ–<sup>3</sup> MWB<sup>i</sup> = jahr<sup>BJ</sup><sup>gemäss kantonaler Bevölkerungsstatistik</sup>
 
-\= jahr BJ gemäss kantonaler Bevölkerungsstatistik
+mittlere Wohnbevölkerung der Gemeinde<sup>i</sup><sup>im Jahr der eidgenössischen</sup> JBZ MWB<sup>i</sup> = Betriebszählung gemäss kantonaler Bevölkerungsstatistik
 
-mittlere Wohnbevölkerung der Gemeinde i im Jahr der eidgenössischen JBZ
+Wohnbevölkerung der Gemeinde<sup>i</sup><sup>gemäss neuesten verfügbaren Daten der</sup> VZ WB<sup>i</sup> = eidgenössischen Volkszählung
 
-## MWB<sup>i</sup>
+Erwerbstätige am Arbeitsort der Gemeinde<sup>i</sup><sup>gemäss neuesten verfügbaren</sup> VZ ERWA<sup>i</sup> = Daten der eidgenössischen Volkszählung
 
-\= Betriebszählung gemäss kantonaler Bevölkerungsstatistik
+Erwerbstätige am Wohnort der Gemeinde<sup>i</sup><sup>gemäss neuesten verfügbaren</sup> VZ ERWW<sup>i</sup> = Daten der eidgenössischen Volkszählung
 
-Wohnbevölkerung der Gemeinde i gemäss neuesten verfügbaren Daten der VZ
+Beschäftigte (Arbeitsplätze) der Gemeinde<sup>i</sup><sup>gemäss neuesten verfügbaren</sup> BZ BES<sup>i</sup> = Daten der eidgenössischen Betriebszählung
 
-## WB<sup>i</sup>
+Zupendler/innen der Gemeinde<sup>i</sup><sup>gemäss neuesten verfügbaren Daten der</sup> VZ ZUP<sup>i</sup> = eidgenössischen Betriebszählung
 
-\= eidgenössischen Volkszählung
+BZ BES<sup>i</sup> APD<sup>i</sup> <sup>JBZ</sup> <sup></sup>100 = MWB<sup>i</sup>
 
-Erwerbstätige am Arbeitsort der Gemeinde i gemäss neuesten verfügbaren VZ
+n BES<sup>i</sup> BZ
 
-## ERWA<sup>i</sup>
+100 i=[^art_19-14] APD = n MWB<sup>i</sup> JBZ
 
-\= Daten der eidgenössischen Volkszählung
+i=[^art_19-15]
 
-Erwerbstätige am Wohnort der Gemeinde i gemäss neuesten verfügbaren VZ
+APD<sup>i</sup> 100 APDI<sup>i</sup> = APD
 
-## ERWW<sup>i</sup>
+VZ ZUP<sup>i</sup> ZUPP<sup>i</sup> <sup></sup>100 = VZ WB<sup>i</sup> n ZUP<sup>i</sup> VZ
 
-\= Daten der eidgenössischen Volkszählung
-
-Beschäftigte (Arbeitsplätze) der Gemeinde i gemäss neuesten verfügbaren BZ
-
-## BES<sup>i</sup>
-
-\= Daten der eidgenössischen Betriebszählung
-
-Zupendler/innen der Gemeinde i gemäss neuesten verfügbaren Daten der VZ
-
-## ZUP<sup>i</sup>
-
-\= eidgenössischen Betriebszählung
-
-Wegpendler/innen der Gemeinde i gemäss neuesten verfügbaren Daten der VZ
-
-## WEGP<sup>i</sup>
-
-\= eidgenössischen Betriebszählung
-
-BZ
-
-## BES<sup>i</sup>
-
-Arbeitsplatzdichte der
-
-## APD<sup>i</sup> <sup>JBZ</sup> 100
-
-\= = Gemeinde i
-
-## MWB<sup>i</sup>
-
-<sup>107</sup>
-
-## BES<sup>i</sup>
-
-BZ
-
-Arbeitsplatzdichte im i=<sup>1</sup>
-
-## APD 100
-
-\= =
-
-<sup>107</sup> Kantonsmittel
-
-## MWB<sup>i</sup>
-
-JBZ
+100 i=<sup>1</sup> ZUPP = n WB<sup>i</sup> VZ
 
 i=<sup>1</sup>
 
-Index der Arbeitsplatzdichte
+ZUPP<sup>i</sup>  100 ZUPI<sup>i</sup> = ZUPP
 
-## APD<sup>i</sup> APDI<sup>i</sup> 100
+BJ–<sup>3</sup> <sup></sup> APDI<sup>i</sup> <sup></sup>
 
-\= = der Gemeinde i
+<sup>1</sup> BGD<sup>i</sup> <sup>=</sup> MWB<sup>i</sup>
 
-## APD
+<sup>100</sup>
 
-(Kantonsmittel = 100)
+BJ–<sup>3</sup> <sup></sup> ZUPI<sup>i</sup> <sup></sup>
 
-Zupendler/innen in Prozen- VZ
+<sup>1</sup> BGZ<sup>i</sup> <sup>=</sup> MWB<sup>i</sup>
 
-## ZUP<sup>i</sup> ZUPP<sup>i</sup> 100
+<sup>100</sup>
 
-\= = ten der Wohnbevölkerung VZ
+BJ–3 <sup></sup> 1,05) BBD<sup>i</sup> <sup>=</sup> BGD<sup>i</sup> – (MWB<sup>i</sup>
 
-## WB<sup>i</sup>
+BJ–3 <sup></sup> 1,05) BBZ<sup>i</sup> <sup>=</sup> BGZ<sup>i</sup> – (MWB<sup>i</sup>
 
-<sup>107</sup>
+gesprochener Gesamtkredit in Franken für den Infrastruktur-Lastenausgleich ILA = im Bezugsjahr (für die Gemeinden insgesamt)
 
-## ZUP<sup>i</sup>
-
-VZ
-
-i=<sup>1</sup>
-
-## ZUPP 100
-
-\=
-
-<sup>107</sup>
-
-## WB<sup>i</sup>
-
-VZ
-
-i=<sup>1</sup>
-
-## ZUPP<sup>i</sup> ZUPI<sup>i</sup> 100
-
-\=
-
-## ZUPP
-
-VZ
-
-## WEGP<sup>i</sup> WEGPP<sup>i</sup> 100
-
-\= VZ
-
-## WB<sup>i</sup>
-
-<sup>107</sup>
-
-## WEGP<sup>i</sup>
-
-VZ
-
-i=<sup>1</sup>
-
-## WEGPP 100
-
-\=
-
-<sup>107</sup>
-
-## WB<sup>i</sup>
-
-VZ
-
-i=<sup>1</sup>
-
-## WEGPP<sup>i</sup> WEGPI<sup>i</sup> 100
-
-\=
-
-## WEGPP
-
-BJ–<sup>3</sup>  APDI<sup>i</sup> 
-
-## BGD<sup>i</sup> = MWB<sup>i</sup>
-
-BJ–<sup>3</sup>  ZUPI<sup>i</sup> 
-
-## BGZ<sup>i</sup> = MWB<sup>i</sup>
-
-BJ–<sup>3</sup>  WEGPI<sup>i</sup> 
-
-## BGW<sup>i</sup> = MWB<sup>i</sup>
-
-## BJ–3  1,05) BBD<sup>i</sup> = BGD<sup>i</sup> – (MWB<sup>i</sup>
-
-## BJ–3  1,05) BBZ<sup>i</sup> = BGZ<sup>i</sup> – (MWB<sup>i</sup>
-
-## BJ–<sup>3</sup>  1,05) BBW<sup>i</sup> = BGW<sup>i</sup> – (MWB<sup>i</sup>
-
-gesprochener Gesamtkredit in Franken für den Infrastruktur-Lastenausgleich
-
-## ILA
-
-\= im Bezugsjahr (für die Gemeinden insgesamt)
-
-## BBD<sup>i</sup> BBZ<sup>i</sup>
+BBD<sup>i</sup> BBZ<sup>i</sup>
 
 <sup>1</sup>
 
-### 4 ILA ( ) +
+| ILAi | 2 ILA( | ) + |
+|---|---|---|
+| = | + |
+| n | n |
+| BBDi | BBZi |
 
-\+
-
-<sup>107</sup> <sup>107</sup>
-
-## BBD<sup>i</sup> BBZ<sup>i</sup>
-
-i=<sup>1</sup> <sup>i=</sup><sup>1</sup>
-
-## ILA<sup>i</sup>
-
-\=
-
-## BBW<sup>i</sup> + <sup>1</sup>
-
-### 2  ILA 
-
-<sup>107</sup>
-
-## BBW<sup>i</sup>
-
-Tabelle der Änderungen der Verordnung über den Finanzausgleich vom 3. Dezember 2002 (G 2002 558)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 10. 6. 03 | — | G 2003 215 | § 6, Anhang 3 | geändert |
-| 2. | Änderung | 15. 11. 05 | — | G 2005 377 | § 16 | geändert |
-| 3. | Verordnung über | 16. 3.07 | — | G 2007 33 | §§ 1, 3, 12, 13 | geändert |
-
-die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, Änderung
-
-| 4. | Änderung | 20. 11. 07 | — | G 2007 380 | § 2 | geändert |
-|---|---|---|---|---|---|---|
+[^art_19-1]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
+[^art_19-2]: Fassung gemäss Änderung vom 3. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 223).
+[^art_19-3]: Fassung gemäss Änderung vom 3. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 223).
+[^art_19-4]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
+[^art_19-5]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
+[^art_19-6]: Fassung gemäss Änderung vom 3. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 223).
+[^art_19-7]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
+[^art_19-8]: Fassung gemäss Änderung vom 3. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 223).
+[^art_19-9]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
+[^art_19-10]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
+[^art_19-11]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
+[^art_19-12]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
+[^art_19-13]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
+[^art_19-14]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
+[^art_19-15]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
