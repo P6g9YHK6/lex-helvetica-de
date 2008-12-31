@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [I C/23/2](I%20C-23-2%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder%20und%20zum%20Asylgesetz.md) | Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz |  | 2005-01-01 | 2006-05-07 |
+| [I C/23/2](I%20C-23-2%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder%20und%20zum%20Asylgesetz.md) | Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz |  | 2005-01-01 | 2009-01-01 |
 | [I C/23/3](I%20C-23-3%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%E2%80%A6%20%28VO%20EG%20AuG-AsylG%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz | VO EG AuG/AsylG | 2006-05-07 | 2008-07-01 |
