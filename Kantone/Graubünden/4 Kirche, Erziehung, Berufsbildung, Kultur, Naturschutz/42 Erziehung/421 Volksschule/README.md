@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [421.000](421.000%20Gesetz%20f%C3%BCr%20die%20Volksschulen%20des%20Kantons%20Graub%C3%BCnden%20%28Volksschulgesetz%2C%20VSG%29.md) | Gesetz für die Volksschulen des Kantons Graubünden | Volksschulgesetz, VSG | 2006-01-01 | 2009-01-01 |
-| [421.010](421.010%20Verordnung%20zum%20Volksschulgesetz%20%28Volksschulverordnung%2C%20VSV%29.md) | Verordnung zum Volksschulgesetz | Volksschulverordnung, VSV | 2002-08-01 | 2002-08-01 |
+| [421.010](421.010%20Verordnung%20zum%20Volksschulgesetz%20%28Volksschulverordnung%2C%20VSV%29.md) | Verordnung zum Volksschulgesetz | Volksschulverordnung, VSV | 2002-08-01 | 2009-01-01 ([GR 2010-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2131/pdf_file)) |
 | [421.015](421.015%20Verordnung%20f%C3%BCr%20die%20F%C3%BChrung%20und%20Organisation%20der%20Volksschul-Oberstufe.md) | Verordnung für die Führung und Organisation der Volksschul-Oberstufe |  | 1998-12-01 | 1998-12-01 |
 | [421.020](421.020%20Verordnung%20zur%20Organisation%20von%20Kleinklassen.md) | Verordnung zur Organisation von Kleinklassen |  | 2004-10-01 | 2004-10-01 |
 | [421.050](421.050%20Verordnung%20%C3%BCber%20den%20Schulpsychologischen%20Dienst%20im%20Kanton%20Graub%C3%BCnden.md) | Verordnung über den Schulpsychologischen Dienst im Kanton Graubünden |  | 2004-03-01 | 2004-03-01 |
