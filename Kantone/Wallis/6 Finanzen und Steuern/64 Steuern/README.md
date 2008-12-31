@@ -27,4 +27,4 @@
 | [643.100](643.100%20Ausf%C3%BChrungsreglement%20zum%20Stempelgesetz.md) | Ausführungsreglement zum Stempelgesetz |  | 1987-01-01 | 1987-01-01 |
 | [645.100](645.100%20Reglement%20betreffend%20die%20Katastertaxen.md) | Reglement betreffend die Katastertaxen |  | 2006-01-01 | 2006-01-01 |
 | [645.102](645.102%20Reglement%20betreffend%20die%20Steuerregisterhalter%20in%20den%20Gemeinden.md) | Reglement betreffend die Steuerregisterhalter in den Gemeinden |  | 1996-05-01 | 1996-05-01 |
-| [645.104](645.104%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Tarife%20betreffend%20die%20Geb%C3%BChren%20der%20Steuerregisterhalter.md) | Beschluss über die Festsetzung der Tarife betreffend die Gebühren der Steuerregisterhalter |  | 2002-01-01 | 2002-01-01 |
+| [645.104](645.104%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Tarife%20betreffend%20die%20Geb%C3%BChren%20der%20Steuerregisterhalter.md) | Beschluss über die Festsetzung der Tarife betreffend die Gebühren der Steuerregisterhalter |  | 2002-01-01 | 2009-01-01 |
