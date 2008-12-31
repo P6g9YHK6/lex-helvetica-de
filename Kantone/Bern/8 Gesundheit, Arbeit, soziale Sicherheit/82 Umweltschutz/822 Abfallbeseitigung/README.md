@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [822.1](822.1%20Gesetz%20%C3%BCber%20die%20Abf%C3%A4lle%20%28Abfallgesetz%2C%20AbfG%29.md) | Gesetz über die Abfälle | Abfallgesetz, AbfG | 2004-06-01 | 2008-07-01 |
-| [822.111](822.111%20Abfallverordnung%20%28AbfV%29.md) | Abfallverordnung | AbfV | 2004-06-01 | 2008-07-01 |
+| [822.111](822.111%20Abfallverordnung%20%28AbfV%29.md) | Abfallverordnung | AbfV | 2004-06-01 | 2009-01-01 |
