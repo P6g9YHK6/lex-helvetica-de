@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [641.111](641.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Erhebung%20der%20direkten%20Bundessteuer.md) | Ausführungsbestimmungen über die Erhebung der direkten Bundessteuer |  | 2005-03-01 | 2005-03-01 |
+| [641.111](641.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Erhebung%20der%20direkten%20Bundessteuer.md) | Ausführungsbestimmungen über die Erhebung der direkten Bundessteuer |  | 2005-03-01 | 2009-01-01 ([OW OGS 2008, 099 - ABl 2008, 1996](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1127/pdf_file)) |
 | [641.211](641.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20R%C3%BCckerstattung%20der%20eidgen%C3%B6ssischen%20Verrechnungssteuer.md) | Ausführungsbestimmungen über die Rückerstattung der eidgenössischen Verrechnungssteuer |  | 2001-01-01 | 2001-01-01 |
 | [641.311](641.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Anrechnung%20ausl%C3%A4ndischer%20Quellensteuern.md) | Ausführungsbestimmungen über die Anrechnung ausländischer Quellensteuern |  | 2004-01-01 | 2004-01-01 ([OW OGS 2003, 055 - ABl 2003, 1488](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/639/pdf_file)) |
 | [641.4](641.4%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2008-01-01 |
