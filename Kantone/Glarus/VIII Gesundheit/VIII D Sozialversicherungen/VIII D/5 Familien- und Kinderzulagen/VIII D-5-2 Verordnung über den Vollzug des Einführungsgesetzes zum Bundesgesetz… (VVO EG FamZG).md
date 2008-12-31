@@ -4,95 +4,91 @@ nr: "VIII D/5/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen"
 short: "VVO EG FamZG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.5.2"
-version_date: "2006-05-07"
+version_date: "2009-01-01"
 type: "Verordnung"
 adopted: "2008-11-11"
 in_force_since: "2004-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über Familienzulagen
 
-# VIII D/5/2
+Vom 11.11.2008 (Stand 01.01.2009)
 
-2004
+(Vom Regierungsrat erlassen am 11. November 2008)
 
-## Vollziehungsverordnung zum Gesetz über Kinderzulagen für Arbeitnehmer
+## Art. 1 Unterstellte Arbeitgeber <a id="art-1"></a>
 
-(Vom 12. Januar 1976)
+<sup>1</sup> Zweigniederlassungen und Betriebsstätten eines Arbeitgebers, dessen Hauptbetrieb in einem andern Kanton liegt, können auf Begehren des Arbeitgebers der kantonalen Kasse des Hauptbetriebes angeschlossen werden. Über das Begehren entscheidet die kantonale Familienausgleichskasse.
 
-## Der Regierungsrat, gestützt auf Artikel 22 des Gesetzes über Kinderzulagen für Arbeitnehmer,[^der_regierungsrat-1]
+## Art. 2 Geltendmachung des Anspruchs <a id="art-2"></a>
 
-[^der_regierungsrat-1]: GS VIII D/5/1 7.5.2006–30/31
+<sup>1</sup> Der Arbeitnehmer hat den Anspruch auf Familienzulagen durch Einreichen eines ausgefüllten Anmeldeformulars beim Arbeitgeber geltend zu machen.
 
-## beschliesst:
+<sup>2</sup> Selbstständigerwerbende, Arbeitnehmer eines nicht beitragspflichtigen Arbeitgebers und Nichterwerbstätige haben den Anspruch auf Familienzulagen durch Einreichen eines ausgefüllten Anmeldeformulars bei der Familienausgleichskasse geltend zu machen.
 
-## I. Geltungsbereich
+<sup>3</sup> Macht der Anspruchsberechtigte seinen Anspruch nicht selbst geltend, so kann die Anmeldung durch den andern Elternteil, den gesetzlichen Vertreter sowie die Person oder Amtsstelle, die für das Kind sorgt, erfolgen.
 
-### Art. 1* 1 Die Unterstellung eines Arbeitgebers bezieht sich auf alle in seinem Dienste stehenden Arbeitnehmer. 2 Zweigniederlassungen und Betriebsstätten eines Arbeitgebers, dessen Hauptbetrieb in einem andern Kanton liegt, können auf Begehren des Arbeitgebers der kantonalen Kasse des Hauptbetriebes angeschlossen werden. <a id="art-1"></a>
+## Art. 3 Auszahlung der Familienzulagen <a id="art-3"></a>
 
-## II. Kinderzulagen
+<sup>1</sup> Die Familienzulagen sind in der Regel durch den Arbeitgeber auszuzahlen. Werden die Familienzulagen gleichzeitig mit dem Lohn bezahlt, so sind sie ziffernmässig auszuscheiden und als solche zu bezeichnen.
 
-### Art. 2* <a id="art-2"></a>
+<sup>2</sup> Der Arbeitgeber hat über die ausbezahlten Familienzulagen periodisch mit der Familienausgleichskasse abzurechnen.
 
-Anspruch bei Krankheit und Schwangerschaft; Berechnung der Kinderzulagen
+<sup>3</sup> Kommt der Arbeitgeber seinen Pflichten nicht nach, so haben die Familienausgleichskassen die Familienzulagen dem Arbeitnehmer direkt auszuzahlen.
 
-## 1 Bei Krankheit und Schwangerschaft sind die Kinderzulagen solange zu gewähren, als ein Dienstverhältnis bzw. eine Lohnfortzahlungspflicht gemäss
+## Art. 4 Auszahlung der Familienzulagen an Nichterwerbstätige <a id="art-4"></a>
 
-### Artikel 324 ff. OR besteht, mindestens aber noch für den laufenden und die zwei folgenden Kalendermonate. 2 Für Arbeitnehmer, die während mindestens 160 Arbeitsstunden im Monat tätig sind, werden die Kinderzulagen nach dem Monatsansatz berechnet. 3 Für Arbeitnehmer, die während weniger als 160 Stunden im Monat tätig sind, werden die Kinderzulagen nach dem Tagesansatz berechnet. 4 Der Monatsansatz gilt für 20 Arbeitstage, wobei der Samstag nicht als Arbeitstag mitgezählt wird. Der Tagesansatz gilt für acht Arbeitsstunden. <a id="art-324"></a>
+<sup>1</sup> Anerkannte Familienausgleichskassen, deren AHV-Ausgleichskasse vom Bundesamt für Sozialversicherungen die Zustimmung erhielt Nichterwerbs tätige zu erfassen, richten die Familienzulagen an die erfassten Nicht erwerbstätigen aus.
 
-### Art. 3* Kinder in Ausbildung Kinder in Ausbildung sind zulageberechtigt, wenn sie in einer Berufslehre stehen, eine Berufsfachschule, Mittelschule oder höhere Lehranstalt besuchen oder im Hinblick auf den zukünftigen Beruf ein Volontariat oder ein Praktikum absolvieren. <a id="art-3"></a>
+## Art. 5 Anerkennung von Familienausgleichskassen <a id="art-5"></a>
 
-## VIII D/5/2
+<sup>1</sup> Familienausgleichskassen im Sinne des Bundesgesetzes über die Familienzulagen können jeweils mit Wirkung auf den 1. Januar anerkannt werden. Das Gesuch um Anerkennung ist bis zum 31. August des vorangehenden Jahres dem Departement Volkswirtschaft und Inneres (Departement) einzureichen.
 
-### Art. 4 Geltendmachung des Anspruchs 1 Der Arbeitnehmer hat den Anspruch auf Kinderzulagen in der Regel durch Einreichen eines ausgefüllten Anmeldeformulars beim Arbeitgeber oder bei der Kasse, welcher der Arbeitgeber angehört, geltend zu machen. 2 Macht der Arbeitnehmer seinen Anspruch nicht selbst geltend, so kann die Anmeldung durch den andern Elternteil, den gesetzlichen Vertreter sowie die Person oder Amtsstelle, die für das Kind sorgt, erfolgen. <a id="art-4"></a>
+<sup>2</sup> Aus dem Anerkennungsgesuch müssen Organisation und Sitz der Kasse ersichtlich sein. Dem Gesuch sind die Statuten und Reglemente sowie die Liste der im Kanton Glarus tätigen Mitglieder im Doppel beizulegen.
 
-### Art. 5 Auskunfts- und Meldepflicht des Arbeitnehmers Wer Kinderzulagen beansprucht, hat dem Arbeitgeber oder den zuständigen Kassenorganen über alle für die Gewährung der Kinderzulagen massgebenden Verhältnisse wahrheitsgetreu Auskunft zu geben, ihnen jede Veränderung anzuzeigen und den Anspruch auf Verlangen durch entsprechende Ausweise zu belegen. <a id="art-5"></a>
+<sup>3</sup> Die Anerkennung wird vom Departement ausgesprochen.
 
-### Art. 6 Auszahlung der Kinderzulagen 1 Die Kinderzulagen sind in der Regel durch den Arbeitgeber auszuzahlen. Werden die Kinderzulagen gleichzeitig mit dem Lohn bezahlt, so sind sie ziffernmässig auszuscheiden und als solche zu bezeichnen. 2 Der Arbeitgeber hat über die ausbezahlten Kinderzulagen periodisch mit der Kasse abzurechnen. 3 Kommt der Arbeitgeber seinen Pflichten nicht nach, so haben die Kassen die Kinderzulagen dem Arbeitnehmer direkt auszuzahlen. <a id="art-6"></a>
+## Art. 6 Zusammenschluss <a id="art-6"></a>
 
-## III. Organisation
+<sup>1</sup> Die Bewilligung um Zusammenschluss von Familienausgleichskassen wird vom Departement erteilt, wenn die zusammengeschlossene Familienausgleichskasse die Voraussetzungen für die Anerkennung gemäss Einführungsgesetz erfüllt.
 
-## 1. Anerkannte Kassen
+## Art. 7 Jahresrechnung und Berichterstattung <a id="art-7"></a>
 
-### Art. 7* Anerkennung 1 Kassen im Sinne des Artikels 13 des Gesetzes können jeweils mit Wirkung auf den 1. Januar anerkannt werden. Das Gesuch um Anerkennung ist bis zum 30. September des vorangehenden Jahres dem Departement für Volkswirtschaft und Inneres (Departement) einzureichen, welches darüber entscheidet. 2 Aus dem Anerkennungsgesuch müssen Organisation und Sitz der Kasse sowie die Höhe der Kinderzulagen und der Beiträge ersichtlich sein. Dem <a id="art-7"></a>
+<sup>1</sup> Die anerkannten Familienausgleichskassen haben ihre nach den verschiedenen Bezügerkreisen getrennt zu führenden Rechnungen jeweils auf den 31. Dezember abzuschliessen. Jahresrechnung, Geschäfts- und Revisionsbericht, sowie statistische Angaben sind dem Departement binnen sechs Monaten nach Rechnungsabschluss zur Überprüfung einzureichen.
 
-## VIII D/5/2
+## Art. 8 Abrechnung über die Nichterwerbstätigenzulagen <a id="art-8"></a>
 
-## Gesuch sind die Statuten und Reglemente sowie die Liste der im Kanton Glarus niedergelassenen Mitglieder im Doppel beizulegen. 3 . . . . . .**
+<sup>1</sup> Die anerkannten Familienausgleichskassen rechnen bis 31. Januar des nachfolgenden Jahres die Familienzulagen für Nichterwerbstätige mit der Staatskasse des Kantons Glarus ab.
 
-### Art. 8* Jahresrechnung und Berichterstattung Die anerkannten Kassen haben ihre Rechnung jeweils auf den 31. Januar abzuschliessen. Jahresrechnung, Geschäfts- und Revisionsbericht sind dem Departement binnen sechs Monaten nach Rechnungsabschluss zur Überprüfung einzureichen. <a id="art-8"></a>
+## Art. 9 Meldepflicht <a id="art-9"></a>
 
-### Art. 9* Meldepflicht 1 Die anerkannten Kassen haben Änderungen ihrer Statuten und Reglemente unverzüglich dem Departement anzuzeigen. 2 Änderungen im Mitgliederregister sind jeweils der kantonalen Kasse bis zum 30. September im Doppel zu melden. <a id="art-9"></a>
+<sup>1</sup> Die anerkannten Familienausgleichskassen haben Änderungen ihrer Statuten und Reglemente unverzüglich dem Departement anzuzeigen.
 
-### Art. 10* Auflösung 1 Die anerkannten Kassen können sich nur auf Jahresende auflösen. 2 Die Kasse hat im Falle ihrer Auflösung der kantonalen Kasse auf den vorangehenden 30. September eine Liste ihrer Mitglieder zuzustellen und zuhanden des Departements eine Schlussabrechnung mit Revisions- und Kassenbericht spätestens binnen sechs Monaten nach Rechnungsabschluss einzureichen. <a id="art-10"></a>
+<sup>2</sup> Änderungen im Mitgliederregister sind jeweils der kantonalen Familienausgleichskasse unverzüglich im Doppel zu melden.
 
-## 2. Kantonale Kasse
+## Art. 10 Auflösung <a id="art-10"></a>
 
-### Art. 11 Beitrittspflicht 1 Der kantonalen Kasse haben alle Arbeitgeber beizutreten, die nicht einer anerkannten Kasse angehören. 2 Der kantonalen Kasse obliegt die Kontrolle über die Unterstellung der Arbeitgeber. <a id="art-11"></a>
+<sup>1</sup> Die Kasse hat im Falle ihrer Auflösung der kantonalen Familienausgleichskasse eine Liste ihrer Mitglieder zuzustellen und zuhanden des Departements eine Schlussabrechnung mit Revisions- und Kassenbericht spätestens binnen sechs Monaten nach Rechnungsabschluss einzureichen.
 
-### Art. 12* Beitragspflicht 1 Die der kantonalen Kasse angeschlossenen Arbeitgeber haben ihr einen Beitrag von 1,9 Prozent der AHV-beitragspflichtigen Lohnsumme zu entrichten. <a id="art-12"></a>
+## Art. 11 Beitrittspflicht <a id="art-11"></a>
 
-## VIII D/5/2
+<sup>1</sup> Der kantonalen Familienausgleichskasse obliegt die Kontrolle über die Unterstellung der Arbeitgeber.
 
-## 2 Erweist sich der Beitrag gemäss Absatz 1 als zu hoch oder als zu tief, so hat der Regierungsrat den Beitrag nach den Grundsätzen des Umlageverfahrens herabzusetzen oder zu erhöhen.
+## Art. 12 Verwaltungskosten <a id="art-12"></a>
 
-### Art. 13 Verwaltungskosten 1 Die Verwaltungskosten der kantonalen Kasse sind durch die Arbeitgeberbeiträge zu decken. 2 Die kantonale Kasse leistet der Ausgleichskasse des Kantons Glarus eine Vergütung nach Massgabe der Beanspruchung für die Besorgung ihrer Geschäfte. Die Kostenvergütung wird vom Regierungsrat festgesetzt. <a id="art-13"></a>
+<sup>1</sup> Die kantonale Familienausgleichskasse leistet der Ausgleichskasse des Kantons Glarus eine Vergütung nach Massgabe der Beanspruchung für die Besorgung ihrer Geschäfte.
 
-## 3. Gemeinsame Bestimmungen
+## Art. 13 Steuerfreiheit <a id="art-13"></a>
 
-### Art. 14 Kassenwechsel 1 Ein Kassenwechsel kann jeweils nur auf Jahresende nach Voranzeige bis zum 30. September erfolgen. 2 Die AHV-rechtlichen Bestimmungen über den Kassenwechsel sind sinngemäss anwendbar. <a id="art-14"></a>
+<sup>1</sup> Die Familienausgleichskassen sind von sämtlichen Steuern des Kantons und der Gemeinden befreit.
 
-### Art. 15 Kassenrevision und Arbeitgeberkontrolle 1 Die Kassen sind periodisch zu revidieren. 2 Die den Kassen angeschlossenen Arbeitgeber sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren. 3 Die AHV-rechtlichen Bestimmungen über die Kassenrevision und die Arbeitgeberkontrollen sind sinngemäss anwendbar. <a id="art-15"></a>
+## Art. 14 Aufhebung bisherigen Rechts <a id="art-14"></a>
 
-### Art. 16 Steuerfreiheit Die Kassen sind von sämtlichen Steuern des Kantons und der Gemeinden befreit. <a id="art-16"></a>
+<sup>1</sup> Die Vollziehungsverordnung vom 12. Januar 1976 zum Gesetz über Kinderzulagen für Arbeitnehmer wird aufgehoben.
 
-### Art. 17 Auskunftspflicht kantonaler und kommunaler Behörden Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Gemeinden haben den Kassen die für die Durchführung des Gesetzes notwendigen Auskünfte kostenlos zu erteilen. <a id="art-17"></a>
+## Art. 15 Inkrafttreten <a id="art-15"></a>
 
-## VIII D/5/2
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-## IV. Schluss- und Übergangsbestimmungen
-
-### Art. 18 Inkrafttreten Das Gesetz über Kinderzulagen für Arbeitnehmer vom 12. Mai 1974 und diese Vollziehungsverordnung treten, gestützt auf den Beschluss des Landrates vom 17. Dezember 1975 über die Inkraftsetzung des Gesetzes über Kinderzulagen für Arbeitnehmer, auf den 1. Januar 1977 in Kraft. <a id="art-18"></a>
-
-### Art. 19 und 20** . . . . . . <a id="art-19"></a>
+SBE XI/1 46
