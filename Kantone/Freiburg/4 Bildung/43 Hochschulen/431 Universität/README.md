@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -16,7 +16,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [431.21](431.21%20Beschluss%20%C3%BCber%20die%20Bedingungen%20zur%20Erlangung%20des%20Primarlehrerdiploms%20und%20den%20offenen%20Hochschulzugang.md) | Beschluss über die Bedingungen zur Erlangung des Primarlehrerdiploms und den offenen Hochschulzugang |  | 1996-07-01 | 1996-07-01 |
 | [431.41](431.41%20Verordnung%20%C3%BCber%20Zulassungsbeschr%C3%A4nkungen%202015-16%20f%C3%BCr%20die%20Lehrerinnen-%20und%20Lehrerbildung%E2%80%A6.md) | Verordnung über Zulassungsbeschränkungen 2015/16 für die Lehrerinnen- und Lehrerbildung für die französischsprachige Abteilung der Sekundarstufe II --> 431.1.12 |  | 2007-10-15 | 2008-11-18 |
 | [431.62](431.62%20Verordnung%20%C3%BCber%20die%20Aufnahmekapazit%C3%A4t%20und%20den%20Eignungstest%20f%C3%BCr%20die%20Studieng%C3%A4nge%20der%20Human%E2%80%A6.md) | Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2015/16 --> 431.1.13 |  | 2006-03-13 | 2008-04-01 |
 | [431.63](431.63%20Verordnung%20%C3%BCber%20die%20Zulassung%20ausl%C3%A4ndischer%20Kandidatinnen%20und%20Kandidaten%20zum%20Medizinstudium%E2%80%A6.md) | Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2015/16 --> 431.1.14 |  | 2008-04-01 | 2008-11-11 |

@@ -19,7 +19,7 @@
 | [922.14](922.14%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20%28JaAusR%29%20%282004%29.md) | Reglement über die Ausübung der Jagd | JaAusR | 2004-07-01 | 2007-08-01 |
 | [922.14](922.14%20Verordnung%20%C3%BCber%20die%20Jagd%20auf%20das%20Wildschwein.md) | Verordnung über die Jagd auf das Wildschwein |  | 2000-08-01 | 2007-08-01 ([FR 2007_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1011/pdf_file)) |
 | [922.142](922.142%20Verordnung%20%C3%BCber%20die%20besonderen%20Rechte%20der%20Schweisshundef%C3%BChrer.md) | Verordnung über die besonderen Rechte der Schweisshundeführer |  | 2004-07-01 | 2004-07-01 |
-| [922.15](922.15%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20in%20den%20Jahren%202012%20bis%202015%20%282006%29.md) | Verordnung über die Ausübung der Jagd in den Jahren 2012 bis 2015 |  | 2006-01-01 | 2007-08-01 |
+| [922.15](922.15%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20in%20den%20Jahren%202012%20bis%202015%20%282006%29.md) | Verordnung über die Ausübung der Jagd in den Jahren 2012 bis 2015 |  | 2006-01-01 | 2009-01-01 |
 | [922.17](922.17%20Verordnung%20%C3%BCber%20die%20Wildschutzgebiete.md) | Verordnung über die Wildschutzgebiete |  | 2004-07-01 | 2006-07-01 |
 | [922.171](922.171%20Verordnung%20%C3%BCber%20die%20Regulierung%20des%20Steinwildbestands%20im%20Jahr%202011.md) | Verordnung über die Regulierung des Steinwildbestands im Jahr 2011 |  | 2005-07-01 | 2008-07-01 |
 | [922.181](922.181%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Fahrzeugen%20durch%20die%20J%C3%A4ger.md) | Verordnung über die Benützung von Fahrzeugen durch die Jäger |  | 2003-01-01 | 2006-07-01 |
