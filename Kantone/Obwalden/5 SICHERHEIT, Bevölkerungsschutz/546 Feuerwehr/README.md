@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [546.1](546.1%20Gesetz%20%C3%BCber%20den%20Schutz%20gegen%20Feuer%20und%20andere%20Naturgewalten%20%28Feuerwehrgesetz%29.md) | Gesetz über den Schutz gegen Feuer und andere Naturgewalten | Feuerwehrgesetz | 2004-01-01 | 2007-01-01 |
+| [546.1](546.1%20Gesetz%20%C3%BCber%20den%20vorbeugenden%20Brandschutz%20und%20die%20Feuerwehr%20%28Feuerwehrgesetz%2C%20FeWG%29.md) | Gesetz über den vorbeugenden Brandschutz und die Feuerwehr | Feuerwehrgesetz, FeWG | 2004-01-01 | 2009-01-01 ([OW OGS 2008, 080 - ABl 2008, 1726](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1108/pdf_file)) |
 | [546.11](546.11%20Verordnung%20%C3%BCber%20die%20Feuerwehr.md) | Verordnung über die Feuerwehr |  | 2004-01-01 | 2004-01-01 |
 | [546.111](546.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Feuerwehrorgane%20des%20Kantons%20und%20die%20Feuerwehrkasse%20%28AB%20FeWG%29.md) | Ausführungsbestimmungen über die Feuerwehrorgane des Kantons und die Feuerwehrkasse | AB FeWG | 2005-01-01 | 2005-01-01 |
 | [546.112](546.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20St%C3%BCtzpunktaufgaben%20der%20Feuerwehr%20der%20Gemeinde%20Sarnen.md) | Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Sarnen |  | 2004-01-01 | 2004-01-01 |
