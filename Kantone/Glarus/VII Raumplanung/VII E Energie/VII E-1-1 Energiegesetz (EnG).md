@@ -4,7 +4,7 @@ nr: "VII E/1/1"
 title: "Energiegesetz"
 short: "EnG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.1"
-version_date: "2005-01-01"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2001-01-01"
@@ -137,7 +137,7 @@ Kanton Glarus
 
 ### VII E/1/1
 
-### 5 Die Frist zur Beschwerdeerhebung gegen Verfügungen der Gemeinden, des zuständigen Departements oder der zuständigen kantonalen Verwaltungsbehörde beträgt 14 Tage.
+### 5 Die Frist zur Beschwerdeerhebung gegen Verfügungen der Gemeinden, des zuständigen Departements oder der zuständigen kantonalen Verwaltungsbehörde beträgt 14 Tage. 6 Gegen Entscheide über Förderungsmassnahmen ist die Beschwerde an das Verwaltungsgericht nicht zulässig; vorbehalten bleiben Entscheide betreffend die Rückforderung gewährter Zuwendungen.
 
 ## 3. Abschnitt: Weitere Bestimmungen
 
@@ -161,4 +161,4 @@ Kanton Glarus
 
 ### Datum des Inkrafttretens: 1. Januar 2001[^datum_des_inkrafttretens_1_januar_20011-1]
 
-[^datum_des_inkrafttretens_1_januar_20011-1]: B des RR vom 21. November 2000 7.5.2006–30/31
+[^datum_des_inkrafttretens_1_januar_20011-1]: B des RR vom 21. November 2000 1.7.2008–33
