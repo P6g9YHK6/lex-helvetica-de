@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -19,3 +19,4 @@
 | [823.321](823.321%20Verordnung%20%C3%BCber%20die%20Arbeitsbeschaffungsreserven.md) | Verordnung vom 11. März 1952 über die Arbeitsbeschaffungsreserven |  | 1952-03-20 | 1999-12-01 ([AS 1999 3601](https://fedlex.data.admin.ch/eli/oc/1999/518)) |
 | [823.33](823.33%20Bundesgesetz%20%C3%BCber%20die%20Bildung%20steuerbeg%C3%BCnstigter%20Arbeitsbeschaffungsreserven%20%28ABRG%29.md) | Bundesgesetz vom 20. Dezember 1985 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRG) | ABRG | 1988-10-01 | 2008-07-01 ([AS 2008 2893](https://fedlex.data.admin.ch/eli/oc/2008/397)) |
 | [823.331](823.331%20Verordnung%20%C3%BCber%20die%20Bildung%20steuerbeg%C3%BCnstigter%20Arbeitsbeschaffungsreserven%20%28ABRV%29.md) | Verordnung vom 9. August 1988 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRV) | ABRV | 1988-10-01 | 2009-01-01 ([AS 2008 6479](https://fedlex.data.admin.ch/eli/oc/2008/880)) |
+| [823.331.2](823.331.2%20Verordnung%20des%20WBF%20%C3%BCber%20die%20letztmalige%20allgemeine%20Freigabe%20der%20Arbeitsbeschaffungsreserven.md) | Verordnung des WBF vom 12. Dezember 2008 über die letztmalige allgemeine Freigabe der Arbeitsbeschaffungsreserven |  | 2009-01-01 | 2009-01-01 ([AS 2008 6481](https://fedlex.data.admin.ch/eli/oc/2008/881)) |
