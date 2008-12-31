@@ -16,4 +16,4 @@
 | [546.300](546.300%20Gesetz%20%C3%BCber%20den%20Lastenausgleich%20f%C3%BCr%20bestimmte%20Sozialleistungen.md) | Gesetz über den Lastenausgleich für bestimmte Sozialleistungen |  | 1994-10-01 | 1994-10-01 |
 | [546.320](546.320%20Ausf%C3%BChrungsbestimmungen%20zum%20Gesetz%20%C3%BCber%20den%20Lastenausgleich%20f%C3%BCr%20bestimmte%20Sozialleistungen.md) | Ausführungsbestimmungen zum Gesetz über den Lastenausgleich für bestimmte Sozialleistungen |  | 1998-10-27 | 2009-01-01 |
 | [546.380](546.380%20Verordnung%20f%C3%BCr%20den%20Winkelriedfonds%20b%C3%BCndnerischer%20Wehrm%C3%A4nner.md) | Verordnung für den Winkelriedfonds bündnerischer Wehrmänner |  | 1971-01-01 | 1971-01-01 |
-| [546.500](546.500%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Vollziehungsverordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen |  | 1985-01-01 | 1985-01-01 |
+| [546.500](546.500%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Vollziehungsverordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen |  | 1985-01-01 | 2009-01-01 |
