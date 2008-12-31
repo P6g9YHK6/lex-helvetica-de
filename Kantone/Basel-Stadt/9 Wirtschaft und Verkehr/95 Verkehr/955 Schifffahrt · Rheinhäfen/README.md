@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [955.100](955.100%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28Kleinschifffahrtsverordnung%29.md) | Vollziehungsverordnung zum Bundesgesetz über die Binnenschifffahrt | Kleinschifffahrtsverordnung | 1998-07-12 | 1998-07-12 |
+| [955.100](955.100%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28Kleinschifffahrtsverordnung%29.md) | Vollziehungsverordnung zum Bundesgesetz über die Binnenschifffahrt | Kleinschifffahrtsverordnung | 1998-07-12 | 2009-01-01 |
 | [955.200](955.200%20Gesetz%20%C3%BCber%20die%20Rheinschiffahrtsgerichte.md) | Gesetz über die Rheinschiffahrtsgerichte |  | 1984-02-26 | 1984-02-26 |
 | [955.400](955.400%20Staatsvertrag%20%C3%BCber%20die%20Zusammenlegung%20der%20Rheinschifffahrtsdirektion%20Basel%E2%80%A6%20%28Rheinhafen-Vertrag%29.md) | Staatsvertrag über die Zusammenlegung der Rheinschifffahrtsdirektion Basel und der Rheinhäfen des Kantons Basel-Landschaft zu einer Anstalt öffentlichen Rechts mit eigener Rechtspersönlichkeit unter dem Namen «Schweizer Rheinhäfen» («Ports Rhénans Suisses», «Swiss Rhine Ports») [1] [2] | Rheinhafen-Vertrag | 1936-03-12 | 2008-01-01 |
 | [955.420](955.420%20Verordnung%20%C3%BCber%20die%20von%20der%20Rheinschiffahrtsdirektion%20Basel%20zu%20erhebenden%20Geb%C3%BChren.md) | Verordnung über die von der Rheinschiffahrtsdirektion Basel zu erhebenden Gebühren |  | 1995-01-01 | 1995-01-01 |
