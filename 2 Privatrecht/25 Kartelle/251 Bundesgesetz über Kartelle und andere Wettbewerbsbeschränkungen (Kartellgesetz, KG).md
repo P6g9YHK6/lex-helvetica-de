@@ -3,8 +3,8 @@ sr: "251"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20090101/de"
+version_date: "2009-01-01"
 type: "Bundesgesetz"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Kartellgesetz, KG)
 
-vom 6. Oktober 1995 (Stand am 13. Juni 2006)
+vom 6. Oktober 1995 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -139,7 +139,7 @@ Wettbewerbsabreden und Verhaltensweisen marktbeherrschender Unternehmen, die von
 
 <sup>2</sup> …[^art_9-1]
 
-<sup>3</sup> Bei Versicherungsgesellschaften treten an die Stelle des Umsatzes die jährlichen Bruttoprämieneinnahmen, bei Banken und übrigen Finanzintermediären die Bruttoerträge, sofern sie den Rechnungslegungsvorschriften gemäss dem Bankengesetz vom 8. November 1934[^art_9-2] unterstellt sind.[^art_9-3]
+<sup>3</sup> Bei Versicherungsgesellschaften treten an die Stelle des Umsatzes die jährlichen Bruttoprämieneinnahmen, bei Banken und übrigen Finanzintermediären die Bruttoerträge, sofern sie den Rechnungslegungsvorschriften gemäss dem Bankengesetz vom 8. November 1934[^art_9-2] (BankG) unterstellt sind.[^art_9-3]
 
 <sup>4</sup> Die Meldepflicht besteht ungeachtet der Absätze 1–3, wenn am Zusammenschluss ein Unternehmen beteiligt ist, für welches in einem Verfahren nach diesem Gesetz rechtskräftig festgestellt worden ist, dass es in der Schweiz auf einem bestimmten Markt eine beherrschende Stellung hat, und der Zusammenschluss diesen Markt oder einen solchen betrifft, der ihm vor- oder nachgelagert oder benachbart ist.
 
@@ -161,11 +161,12 @@ Wettbewerbsabreden und Verhaltensweisen marktbeherrschender Unternehmen, die von
 - a. eine marktbeherrschende Stellung, durch die wirksamer Wettbewerb beseitigt werden kann, begründet oder verstärkt; und
 - b. keine Verbesserung der Wettbewerbsverhältnisse in einem anderen Markt bewirkt, welche die Nachteile der marktbeherrschenden Stellung überwiegt.
 
-<sup>3</sup> Bei Zusammenschlüssen von Banken im Sinne des Bundesgesetzes über die Banken und Sparkassen vom 8. November 1934[^art_10-1], die der Eidgenössischen Bankenkommission aus Gründen des Gläubigerschutzes als notwendig erscheinen, können die Interessen der Gläubiger vorrangig Berücksichtigung finden. In diesen Fällen tritt die Bankenkommission an die Stelle der Wettbewerbskommission; sie lädt die Wettbewerbskommission zur Stellungnahme ein.
+<sup>3</sup> Bei Zusammenschlüssen von Banken im Sinne des BankG[^art_10-1], die der Eidgenössischen Finanzmarktaufsicht (FINMA) aus Gründen des Gläubigerschutzes als notwendig erscheinen, können die Interessen der Gläubiger vorrangig berücksichtigt werden. In diesen Fällen tritt die FINMA an die Stelle der Wettbewerbskommission; sie lädt die Wettbewerbskommission zur Stellungnahme ein.[^art_10-2]
 
 <sup>4</sup> Bei der Beurteilung der Auswirkungen eines Zusammenschlusses auf die Wirksamkeit des Wettbewerbs berücksichtigt die Wettbewerbskommission auch die Marktentwicklung sowie die Stellung der Unternehmen im internationalen Wettbewerb.
 
 [^art_10-1]: SR 952.0 
+[^art_10-2]: Fassung gemäss Anhang Ziff. 8 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (SR 956.1). 
 
 #### Art. 11 Ausnahmsweise Zulassung aus überwiegenden öffentlichen Interessen <a id="art-11"></a>
 
@@ -258,7 +259,7 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 #### Art. 22 Ausstand von Kommissionsmitgliedern <a id="art-22"></a>
 
-<sup>1</sup> Ein Mitglied der Wettbewerbskommission tritt in den Ausstand, wenn ein Ausstandsgrund nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^art_22-1] über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz) vorliegt.
+<sup>1</sup> Ein Mitglied der Wettbewerbskommission tritt in den Ausstand, wenn ein Ausstandsgrund nach Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_22-1] vorliegt.
 
 <sup>2</sup> Ein persönliches Interesse oder ein anderer Grund der Befangenheit ist in der Regel nicht gegeben, wenn ein Mitglied der Wettbewerbskommission einen übergeordneten Verband vertritt.
 
@@ -404,13 +405,13 @@ Wurde ein meldepflichtiger Unternehmenszusammenschluss ohne Meldung vollzogen, s
 
 #### Art. 39 Grundsatz <a id="art-39"></a>
 
-Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes[^art_39-1] anwendbar, soweit dieses Gesetz nicht davon abweicht.
+Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes[^art_39-1] vom 20. Dezember 1968 anwendbar, soweit dieses Gesetz nicht davon abweicht.
 
 [^art_39-1]: SR 172.021 
 
 #### Art. 40 Auskunftspflicht <a id="art-40"></a>
 
-Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach Artikel 16 des Verwaltungsverfahrensgesetzes[^art_40-1].
+Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach Artikel 16 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_40-1].
 
 [^art_40-1]: SR 172.021 
 
@@ -449,7 +450,7 @@ Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 - b. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind, sofern sich auch Mitglieder des Verbands oder eines Unterverbands an der Untersuchung beteiligen können;
 - c. Organisationen von nationaler oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen.
 
-<sup>2</sup> Das Sekretariat kann verlangen, dass Gruppen von mehr als fünf am Verfahren Beteiligten mit gleichen Interessen eine gemeinsame Vertretung bestellen, falls die Untersuchung sonst übermässig erschwert würde. Es kann in jedem Fall die Beteiligung auf eine Anhörung beschränken; vorbehalten bleiben die Parteirechte nach dem Verwaltungsverfahrensgesetz[^art_43-1].
+<sup>2</sup> Das Sekretariat kann verlangen, dass Gruppen von mehr als fünf am Verfahren Beteiligten mit gleichen Interessen eine gemeinsame Vertretung bestellen, falls die Untersuchung sonst übermässig erschwert würde. Es kann in jedem Fall die Beteiligung auf eine Anhörung beschränken; vorbehalten bleiben die Parteirechte nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^art_43-1].
 
 <sup>3</sup> Die Absätze 1 und 2 gelten sinngemäss auch im Verfahren der ausnahmsweisen Zulassung einer unzulässigen Wettbewerbsbeschränkung durch den Bundesrat (Art. 8).
 
@@ -495,9 +496,9 @@ Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 
 <sup>2</sup> Die Wettbewerbskommission erstattet dem Bundesrat jährlich einen Tätigkeitsbericht.
 
-### 6. Abschnitt: Verwaltungssanktionen[^6_abschnitt_verwaltungssanktionen37-1]
+### 6. Abschnitt: Verwaltungssanktionen[^6_abschnitt_verwaltungssanktionen38-1]
 
-[^6_abschnitt_verwaltungssanktionen37-1]: Ursprünglich vor Art. 50. 
+[^6_abschnitt_verwaltungssanktionen38-1]: Ursprünglich vor Art. 50. 
 
 #### Art. 49a[^art_49a-1] <a id="art-49a"></a>
 
@@ -542,9 +543,9 @@ Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von Urk
 [^art_53-1]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
 [^art_53-2]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
 
-### 7. Abschnitt:[^7_abschnitt_42_gebühren-1] Gebühren
+### 7. Abschnitt:[^7_abschnitt_43_gebühren-1] Gebühren
 
-[^7_abschnitt_42_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^7_abschnitt_43_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
 
 #### Art. 53a <a id="art-53a"></a>
 
@@ -598,9 +599,9 @@ Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftsp
 
 <sup>2</sup> Kommt eine einvernehmliche Regelung nicht rechtzeitig zustande und drohen der Schweiz von der Vertragspartei Schutzmassnahmen, so kann das Departement im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung erforderlich sind.
 
-## 6a. Kapitel:[^6a_kapitel_44_evaluation-1] Evaluation
+## 6a. Kapitel:[^6a_kapitel_45_evaluation-1] Evaluation
 
-[^6a_kapitel_44_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^6a_kapitel_45_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -658,9 +659,9 @@ Einfügen:
 
 …
 
-#### 2. Verwaltungsverfahrensgesetz[^2_verwaltungsverfahrensgesetz51-1]
+#### 2. Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^2_verwaltungsverfahrensgesetz_vom_20_dez-1]
 
-[^2_verwaltungsverfahrensgesetz51-1]: SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
+[^2_verwaltungsverfahrensgesetz_vom_20_dez-1]: SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 ##### Art. 14 Abs. 1 Bst. d und Abs. 2 <a id="art-14-2"></a>
 
@@ -668,7 +669,7 @@ Einfügen:
 
 #### 3. Preisüberwachungsgesetz vom 20. Dezember 1985[^3_preisüberwachungsgesetz_vom_20_dezembe-1]
 
-In den Art. 5 Abs. 2, 3 und 4 und 16 Abs. 1 sowie im Gliederungstitel zum 7. Abschnitt wird der Begriff «Kartellkommission» durch den Begriff ... ersetzt.
+In den Art. 5 Abs. 2, 3 und 4 und 16 Abs. 1 sowie im Gliederungstitel zum 7. Abschnitt wird der Begriff «Kartellkommission» durch den Begriff … ersetzt.
 
 [^3_preisüberwachungsgesetz_vom_20_dezembe-1]: SR 942.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
@@ -682,9 +683,7 @@ In den Art. 5 Abs. 2, 3 und 4 und 16 Abs. 1 sowie im Gliederungstitel zum 7. Abs
 
 ##### Art. 14 Abs. 1 erster Satz <a id="art-14-3"></a>
 
-…
-
-##### Art. 15 Abs. 1 <a id="art-15-2"></a>
+… Art. 15 Abs. 1
 
 …
 
@@ -702,8 +701,8 @@ In den Art. 5 Abs. 2, 3 und 4 und 16 Abs. 1 sowie im Gliederungstitel zum 7. Abs
 
 Datum des Inkrafttretens:
 
-alle übrigen Bestimmungen am 1. Juli 199649
+alle übrigen Bestimmungen am 1. Juli 199650
 
-<sup>48</sup> BRB vom 24. Jan. 1996 (AS 1996 562) 
+<sup>49</sup> BRB vom 24. Jan. 1996 (AS 1996 562) 
 
-<sup>49</sup> V vom 17. Juni 1996 (AS 1996 1805) 
+<sup>50</sup> V vom 17. Juni 1996 (AS 1996 1805) 
