@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [935.700](935.700%20Reglement%20%C3%BCber%20den%20Sport-Fonds%20%28RSF%29.md) | Reglement über den Sport-Fonds | RSF | 1998-06-10 | 2009-01-01 |
 | [935.701](935.701%20Reglement%20betreffend%20die%20Verwendung%20des%20von%20der%20Loterie%20de%20la%20Suisse%20romande%20zur%20Verf%C3%BCgung%E2%80%A6%20%28RFnvS%29.md) | Reglement betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren | RFnvS | 2006-04-28 | 2006-04-28 |
 | [935.702](935.702%20Reglement%20%C3%BCber%20die%20Verteilung%20des%20von%20der%20Loterie%20romande%20zugunsten%20der%20Stiftungen%20und%20anderer%E2%80%A6.md) | Reglement über die Verteilung des von der Loterie romande zugunsten der Stiftungen und anderer Institutionen für Betagte zur Verfügung gestellten Betrages |  | 1992-06-10 | 1992-06-10 |
+| [935.703](935.703%20Reglement%20das%20die%20Unterst%C3%BCtzungsmodalit%C3%A4ten%20von%20Subventionen%20des%20Sportfonds%20zugunsten%20Sportzentren%E2%80%A6.md) | Reglement das die Unterstützungsmodalitäten von Subventionen des Sportfonds zugunsten Sportzentren mit nationalem Charakter regelt |  | 2009-01-01 | 2009-01-01 |
