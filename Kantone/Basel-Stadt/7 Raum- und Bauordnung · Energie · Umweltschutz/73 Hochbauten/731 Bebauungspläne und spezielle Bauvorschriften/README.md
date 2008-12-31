@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
+![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
 
 ## Erlasse
 
@@ -45,6 +45,7 @@
 | [731.150.142](731.150.142%20Bebauungsplan%20142%20-%20Basel%20Grenzacherstrasse-Burgweg-Alemannengasse%E2%80%A6%20%28ehemalige%20Brauerei%20Warteck%2C%20BP%20142%29.md) | Bebauungsplan 142: Basel Grenzacherstrasse / Burgweg / Alemannengasse und Fischerweg (ehemalige Brauerei Warteck) | BP 142 | 1993-07-25 | 1993-07-25 |
 | [731.150.143](731.150.143%20Bebauungsplan%20143%20-%20Basel%20Dreirosen-Schulhaus%E2%80%A6%20%28BP%20143%29.md) | Bebauungsplan 143: Basel Dreirosen-Schulhaus (Anlage) / Breisacherstrasse / Klybeckstrasse / Dreirosen-Anlage | BP 143 | 1994-08-14 | 1994-08-14 |
 | [731.150.144](731.150.144%20Bebauungsplan%20144%20-%20Basel%20Coop%20Schweiz%E2%80%A6%20%28BP%20144%29.md) | Bebauungsplan 144: Basel Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse / Tellstrasse | BP 144 | 1995-01-29 | 1995-01-29 |
+| [731.150.148](731.150.148%20Bebauungsplan%20148%20-%20Basel%20Stadion%20St.%20Jakob%20%28Areal%29-Birsstrasse-St.%E2%80%A6%20%28BP%20148%29.md) | Bebauungsplan 148: Basel Stadion St. Jakob (Areal) / Birsstrasse / St. Jakobs-Strasse / Gellertstrasse | BP 148 | 2009-01-01 | 2009-01-01 |
 | [731.150.150](731.150.150%20Bebauungsplan%20150%20-%20Basel%20Wettsteinallee-R%C3%BChrbergerstrasse%20%28BP%20150%29.md) | Bebauungsplan 150: Basel Wettsteinallee / Rührbergerstrasse | BP 150 | 1996-06-03 | 1996-06-03 |
 | [731.150.156](731.150.156%20Bebauungsplan%20156%20-%20Basel%20Steinentorstrasse-Klosterberg-altes%20Ganthaus%20%28BP%20156%29.md) | Bebauungsplan 156: Basel Steinentorstrasse / Klosterberg / altes Ganthaus | BP 156 | 1999-01-21 | 1999-01-21 |
 | [731.150.160](731.150.160%20Bebauungsplan%20160%20-%20Basel%20Areal%20Bahnhof%20S%C3%BCd-Gundeldingen%E2%80%A6%20%28BP%20160%29.md) | Bebauungsplan 160: Basel Areal Bahnhof Süd / Gundeldingen zwischen Margarethenstrasse / Güterstrasse / Solothurnerstrasse / Bahnareal [1] | BP 160 | 2001-03-04 | 2001-03-04 |
