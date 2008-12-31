@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII A/214/4"
 title: "Personalreglement für die Oberärzte am Kantonsspital Glarus"
 link: "https://www.lexfind.ch/fe/de/tol/7425"
-version_date: "2006-01-01"
+version_date: "2009-01-01"
 type: "Anderes"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -25,21 +25,43 @@ Kanton Glarus
 
 ### Art. 1 Grundsätze Das Personalreglement gilt für Oberärzte am Kantonsspital und regelt deren Anstellungsbedingungen. Die in diesem Reglement genannten Funktionen beziehen sich stets auf beide Geschlechter. <a id="art-1"></a>
 
-### Art. 2 Definition <a id="art-2"></a>
+### Art. 2* Definition <a id="art-2"></a>
 
-### 1 Als Oberarzt gilt der Oberarzt FMH und der Oberarzt ohne FMH.
+### 1 Als Oberarzt gelten der Oberarzt mit Facharzttitel und der Oberarzt ohne Facharzttitel.
 
-### 2 Für die Anstellung als Oberarzt ist die bestandene Facharztprüfung oder ein entsprechender Ausweis eines EU-Staates für das jeweilige Fachgebiet Voraussetzung. Ist diese Voraussetzung nicht erfüllt, so erfolgt die Einteilung als Oberarzt ohne FMH.
+### 2 Für die Anstellung als Oberarzt ist die bestandene Facharztprüfung oder ein entsprechender Ausweis eines EU-Staates für das jeweilige Fachgebiet Voraussetzung. Ist diese Voraussetzung nicht erfüllt, so erfolgt die Einteilung als Oberarzt ohne Facharzttitel.
 
-#### Art. 3 Subsidiäres Recht Dem Personalreglement für Oberärzte liegen folgende Rechtserlasse zu Grunde: a. Das öffentliche Recht entsprechend der Anstellung in einem öffentlichrechtlichen Arbeitsverhältnis zum Kanton; b. Personalreglement des Kantonsspitals (GS VIII A/214/3); c. Verordnung über die Besoldungen der Angestellten des Kantons (GS II C/2/1); d. Weiterbildungsordnung der FMH für das jeweilige Fachgebiet in der geltenden Version; e. Verordnung über die Organisation des Kantonsspitals (GS VIII A/211/1). <a id="art-3"></a>
+#### Art. 3* Subsidiäres Recht Dem Personalreglement für Oberärzte liegen folgende Rechtserlasse zu Grunde: a. Gesetz über das Personalwesen (Personalgesetz); [^art_3-1] <a id="art-3"></a>
+
+[^art_3-1]: GS II A/6/1
+
+## b. Personalverordnung; [^b_personalverordnung_2-1]
+
+[^b_personalverordnung_2-1]: GS II A/6/2
+
+## c. Personalreglement des Kantonsspitals; [^c_personalreglement_des_kantonsspitals_3-1]
+
+[^c_personalreglement_des_kantonsspitals_3-1]: GS VIII A/214/3
+
+## d. Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals (Lohnverordnung); [^d_verordnung_über_die_entlöhnung_der_beh-1]
+
+[^d_verordnung_über_die_entlöhnung_der_beh-1]: GS II C/1/1
+
+## e. Weiterbildungsordnung der FMH für das jeweilige Fachgebiet in der geltenden Version; Verordnung über die Organisation des Kantonsspitals; [^e_weiterbildungsordnung_der_fmh_für_das_-1]
+
+[^e_weiterbildungsordnung_der_fmh_für_das_-1]: GS VIII A/211/1
+
+## f. g. Reglement über die Inkonvenienzen des Kantonsspitals (Inkonvenienzenreglement) [^f-1].
+
+[^f-1]: GS VIII A/214/5 1.7. 2009–34
+
+## VIII A/214/4
 
 ## II. Arbeitszeit
 
 ### Art. 4 Sollarbeitszeit <a id="art-4"></a>
 
 ### 1 Die Sollarbeitszeit für die Oberärzte beträgt 60 Stunden pro Woche. Bei Weiterbildungen, Ferien, Kompensationstagen (Art. 9) und unverschuldeten Absenzen wird mit zwölf Stunden pro Tag gerechnet.
-
-## VIII A/214/4
 
 ### 2 Die individuellen Arbeitszeiten richten sich nach den Bedürfnissen des Kantonsspitals mit der Sicherstellung eines durchgehenden 24-Stunden- Betriebes. Der Arbeitseinsatz erfolgt aufgrund des Dienstplanes der jeweiligen Klinik.
 
@@ -49,104 +71,110 @@ Kanton Glarus
 
 ### 2 Aus betrieblichen Gründen kann der Oberarzt zur Leistung von Mehrstunden verpflichtet werden.
 
-#### Art. 6 Dienste <a id="art-6"></a>
+#### Art. 6* Dienste <a id="art-6"></a>
 
 ### 1 Die fachärztliche Dienstbarkeit wird entweder im Kantonsspital oder als Pikettdienst von zu Hause aus geleistet. 
 
-### 2 Der Dienst im Kantonsspital gilt als Arbeitszeit. Solange der Pikettdienst von zu Hause aus geleistet wird, kann er der Arbeitszeit nicht angerechnet werden. Kommt es zu einem Einsatz im Kantonsspital, so gelten die Regelungen analog dem Diensteinsatz im Kantonsspital.
+### 2 Die Verfügbarkeit im Pikettdienst wird durch die einzelnen Bereichsleiter festgelegt. . . . . . .**
 
-### 3 Die Verfügbarkeit im Pikettdienst wird durch die einzelnen Klinikleiter festgelegt.
+#### Art. 7* Arbeitszeitdokumentation <a id="art-7"></a>
 
-#### Art. 7 Arbeitszeit-Dokumentation Die geleistete Arbeitszeit muss vom Oberarzt dokumentiert werden. Die Dokumentation der Arbeitszeit wird durch das Visum des Klinikleiters validiert. <a id="art-7"></a>
+### 1 Die geleistete Arbeitszeit muss vom Oberarzt dokumentiert werden.
+
+### 2 Die effektiv geleistete Arbeitszeit im Pikettdienst wird 1:1 zur Arbeitszeit gerechnet.
+
+### 3 Die Dokumentation der Arbeitszeit wird durch das Visum des Bereichsleiters validiert.
 
 #### Art. 8 Essenspausen Für Oberärzte im Dienst (vgl. Art. 6) gelten Essenspausen am Spital als Arbeitszeit.  <a id="art-8"></a>
 
-#### Art. 9 Kompensation <a id="art-9"></a>
+## VIII A/214/4
+
+### Art. 9 Kompensation <a id="art-9"></a>
 
 ### 1 Mehrstunden werden durch Freitage kompensiert. Eine Auszahlung ist ausgeschlossen.
 
 ### 2 Als Kompensation für Mehrstunden wird den Oberärzten eine à conto Zeitkompensation von fünf Arbeitstagen (= 60 Stunden) gewährt. Diese Kompensationszeit wird mit den ausgewiesenen Mehrstunden saldiert.
 
-## VIII A/214/4
-
 ## III. Rechte und Pflichten
 
-### Art. 10 Weiterbildungsanspruch <a id="art-10"></a>
+### Art. 10* Weiterbildungsanspruch <a id="art-10"></a>
 
-### 1 Der Oberarzt FMH und der Oberarzt ohne FMH haben Anspruch auf zehn Tage Fort-/Weiterbildung mit Anrechnung als Arbeitszeit.
+### 1 Der Oberarzt mit Facharzttitel und der Oberarzt ohne Facharzttitel haben Anspruch auf zehn Tage Fort-/Weiterbildung mit Anrechnung als Arbeitszeit.
 
-### 2 Die Klinikleiter können weitere Fortbildungen bewilligen. In diesem Fall gelten Fortbildungszeiten nicht als Arbeitszeit.
+### 2 Die Bereichsleiter können weitere Fortbildungen bewilligen. In diesem Fall gelten Fortbildungszeiten nicht als Arbeitszeit.
 
-### 3 Für alle Fortbildungen besteht kein Anspruch auf die Vergütung der Kongress- oder Kurskosten durch das Kantonsspital. Es steht dem Klinikleiter jedoch frei, aus dem Klinikpool einen Beitrag an die Kongress- oder Kurskosten zu leisten.
+### 3 Für alle Fortbildungen besteht kein Anspruch auf die Vergütung der Kongress- oder Kurskosten durch das Kantonsspital. Es steht dem Bereichsleiter jedoch frei, aus dem Klinikpool einen Beitrag an die Kongress- oder Kurskosten zu leisten.
 
-#### Art. 11 Pflichten <a id="art-11"></a>
+#### Art. 11* Pflichten <a id="art-11"></a>
 
 ### 1 Der Oberarzt hat die ihm zugewiesene Arbeit gewissenhaft, speditiv und unter Beachtung der Wirtschaftlichkeit auszuführen.
 
-### 2 Die Klinikleiter können Leistungsstandards vorgeben, die auf die zeitliche und wirtschaftliche Effizienz der Arbeitsverrichtung ausgerichtet sind.
+### 2 Die Bereichsleiter können Leistungsstandards vorgeben, die auf die zeitliche und wirtschaftliche Effizienz der Arbeitsverrichtung ausgerichtet sind.
 
-#### Art. 12 Ambulante Privatsprechstundentätigkeit <a id="art-12"></a>
+#### Art. 12* Ambulante Privatsprechstundentätigkeit <a id="art-12"></a>
 
-### 1 Es ist dem Oberarzt nicht gestattet, eine ambulante Privatsprechstundentätigkeit am Kantonsspital auszuüben. Für ärztliche Leistungen dürfen keine Rechnungen in eigenem Namen gestellt werden. Über begründete Ausnahmen entscheidet die Spitalleitung.
+### 1 Es ist dem Oberarzt nicht gestattet, eine ambulante Privatsprechstundentätigkeit am Kantonsspital auszuüben. Für ärztliche Leistungen dürfen keine Rechnungen in eigenem Namen gestellt werden. Über begründete Ausnahmen entscheidet die Geschäftsleitung.
 
-### 2 Der Oberarzt kann eine Spezialsprechstunde auf Anweisung des Klinikleiters betreuen. Die Einnahmen aus der Behandlung von ambulanten Patienten fliessen in den jeweiligen Klinikpool. Es ist nicht erlaubt, ad personam Auszahlungen vorzunehmen.
+### 2 Der Oberarzt kann eine Spezialsprechstunde auf Anweisung des Bereichsleiters betreuen. Die Einnahmen aus der Behandlung von ambulanten Patienten fliessen in den jeweiligen Klinikpool. Es ist nicht erlaubt, ad personam Auszahlungen vorzunehmen.
 
-#### Art. 13 Nebenerwerb <a id="art-13"></a>
+## VIII A/214/4
+
+### Art. 13* Nebenerwerb <a id="art-13"></a>
 
 ### 1 Bei Vollzeitanstellung ist dem Oberarzt ein Nebenerwerb untersagt.
 
-### 2 Bei Teilzeitanstellung muss er den Klinikleiter über allfällige Nebenerwerbe informieren. 
+### 2 Bei Teilzeitanstellung muss er den Bereichsleiter über allfällige Nebenerwerbe informieren.
 
 #### Art. 14 Datenschutz Der Oberarzt ist verpflichtet, die Bestimmungen des Datenschutzgesetzes einzuhalten. <a id="art-14"></a>
 
-## VIII A/214/4
-
-### Art. 15 Schweigepflicht Der Oberarzt untersteht dem Amts- und Berufsgeheimnis. <a id="art-15"></a>
+#### Art. 15 Schweigepflicht Der Oberarzt untersteht dem Amts- und Berufsgeheimnis. <a id="art-15"></a>
 
 ## IV. Ferienregelung
 
-### Art. 16 Ferien <a id="art-16"></a>
+### Art. 16* Ferien <a id="art-16"></a>
 
 ### 1 Der Ferienanspruch richtet sich nach dem Personalreglement des Kantonsspitals.
 
-### 2 Der Klinikleiter oder die Spitalleitung kann den Ferienbezug für maximal zehn Tage anordnen, falls es für die Aufrechterhaltung des Betriebes notwendig ist.
+### 2 Der Bereichsleiter oder die Geschäftsleitung kann den Ferienbezug für maximal zehn Tage anordnen, falls es für die Aufrechterhaltung des Betriebes notwendig ist.
 
 ## V. Besoldung
 
-### Art. 17 Grundlohn Die Entlöhnung richtet sich nach der Verordnung über die Besoldungen der Angestellten des Kantons. <a id="art-17"></a>
+### Art. 17* Grundlohn Die Entlöhnung richtet sich nach der Lohnverordnung. <a id="art-17"></a>
 
 ### Art. 18 Pooleinnahmen Es besteht ein reglementierter Anspruch auf Pooleinnahmen. Der Umfang wird im Poolreglement der einzelnen Kliniken festgelegt. <a id="art-18"></a>
 
-### Art. 19 Entschädigung für Pikettdienst Die Entschädigung für Pikettdienste beträgt 200 Franken pro Tag. Es bestehen keine weiteren materiellen Ansprüche für geleistete Pikettdienste. <a id="art-19"></a>
-
-### Art. 20 Gesamteinkommen <a id="art-20"></a>
-
-### 1 Das Gesamteinkommen (Bruttoeinkommen) unter Berücksichtigung des Grundlohnes (Art. 17), der Entschädigung für die Pikettdienste (Art. 19) und der Pooleinnahmen darf für den Oberarzt mit FMH und 100-prozentiger Anstellung 200 000 Franken, für den Oberarzt ohne FMH mit 100-prozentiger Anstellung 160 000 Franken nicht überschreiten.
-
-### 2 Die Maximaleinkommen gemäss Absatz 1 nehmen die vom Landrat bestimmten Lohnanpassungen auf (Index 2006 = 108,06%).
+### Art. 19* Entschädigung für Pikettdienst Die Entschädigung für den Pikettdienst richtet sich nach Kapitel 1 des Inkonvenienzenreglements.  <a id="art-19"></a>
 
 ## VIII A/214/4
 
+### Art. 20* Gesamteinkommen <a id="art-20"></a>
+
+### 1 Das Gesamteinkommen (Bruttoeinkommen) unter Berücksichtigung des Grundlohnes (Art. 17), der Entschädigung für die Pikettdienste (Art. 19) und der Pooleinnahmen darf für den Oberarzt mit Facharzttitel und 100-prozentiger Anstellung 200 000 Franken, für den Oberarzt ohne Facharzttitel mit 100-prozentiger Anstellung 160 000 Franken nicht überschreiten.
+
+### 2 Die Maximaleinkommen gemäss Absatz 1 nehmen die vom Landrat bestimmten Lohnanpassungen auf (Index 2006 = 108,06%).
+
 ### 3 Bei Teilzeitanstellung wird das maximale Bruttogesamteinkommen entsprechend dem Anstellungsgrad angepasst.
 
-### 4 Bruttolöhne über 200000 beziehungsweise 160000 Franken sind von der Spitalleitung aufgrund eines Antrages des Klinikleiters zu bewilligen. Für diese Ausnahmebewilligung bedarf es einer besonderen für das Kantonsspital relevanten Leistung.
+### 4 Bruttolöhne über 200 000 beziehungsweise 160 000 Franken sind von der Geschäftsleitung aufgrund eines Antrages des Bereichsleiters zu bewilligen. Für diese Ausnahmebewilligung bedarf es einer besonderen für das Kantonsspital relevanten Leistung.
 
 ### 5 Der Grundlohn deckt eine Arbeitszeit von 50 Stunden ab. Die Honorare gelten die zusätzliche Arbeitszeit bis 60 Stunden ab.
 
 ### 6 Auf die definierten Maximaleinkommen besteht kein Anspruch.
 
-#### Art. 21 Lohnfortzahlung Die Lohnfortzahlung im Krankheitsfall, bei Unfall oder Mutterschaft richtet sich nach dem Personalreglement des Kantonsspitals. Die Lohnfortzahlung beinhaltet den Grundlohn (Art. 17) und den reglementierten Poolanteil (Art. 18), nicht jedoch die Entschädigung für Pikettdienstleistungen (Art. 19). <a id="art-21"></a>
+#### Art. 21* Lohnfortzahlung Die Lohnfortzahlung im Krankheitsfall, bei Unfall oder Mutterschaft richtet sich nach dem Personalreglement des Kantonsspitals. Die Lohnfortzahlung beinhaltet den Grundlohn (Art. 17) und den reglementierten Poolanteil (Art. 18), nicht jedoch die Entschädigung für Pikettdienst (Art. 19). <a id="art-21"></a>
 
 ## VI. Beendigung des Arbeitsverhältnisses
 
 ### Art. 22 Kündigungsfrist Die Kündigungsfrist für die Oberärzte beträgt nach der Probezeit vier Monate. Während der Probezeit gilt das Personalreglement des Kantonsspitals.  <a id="art-22"></a>
 
-### Art. 23 Dienstaustritt <a id="art-23"></a>
+### Art. 23* Dienstaustritt <a id="art-23"></a>
 
 ### 1 Vor Dienstaustritt sind sämtliche Guthaben aus Mehrzeit und Ferien zu beziehen. Eventuelle Ansprüche, die sich aus dem Dienstverhältnis mit dem Kantonsspital ergeben, sind spätestens 30 Tage nach Dienstaustritt geltend zu machen.
 
-### 2 Mit der Schlussabrechnung der Verwaltung nach Dienstaustritt erlöschen sämtliche Kompensationsforderungen an das Kantonsspital.
+### 2 Mit der Schlussabrechnung durch den Bereich Personalmanagement nach Dienstaustritt erlöschen sämtliche Kompensationsforderungen an das Kantonsspital.
+
+## VIII A/214/4
 
 ## VII. Inkrafttreten
 
-### Art. 24 Dieses Reglement tritt auf den 1. Januar 2006 in Kraft <a id="art-24"></a>
+### Art. 24 Dieses Reglement tritt auf den 1. Januar 2006 in Kraft.  <a id="art-24"></a>
