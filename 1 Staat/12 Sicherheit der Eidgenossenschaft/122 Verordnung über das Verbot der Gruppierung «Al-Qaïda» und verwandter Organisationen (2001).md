@@ -2,8 +2,8 @@
 sr: "122"
 title: "Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20090101/de"
+version_date: "2009-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Verordnung über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen[^preamble-1] 
 
-vom 7. November 2001 (Stand am 1. Januar 2007)
+vom 7. November 2001 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 
@@ -51,11 +51,13 @@ Die allgemeinen Bestimmungen des Strafgesetzbuches[^art_3-1], insbesondere Artik
 
 [^art_3-1]: SR 311.0 
 
-## Art. 4 <a id="art-4"></a>
+## Art. 4[^art_4-1] <a id="art-4"></a>
 
 Mitteilung der Entscheide
 
-Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft und dem Bundesamt für Polizei mit.
+Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft, dem Dienst für Analyse und Prävention und dem Bundesamt für Polizei mit.
+
+[^art_4-1]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305). 
 
 ## Art. 5 <a id="art-5"></a>
 
@@ -67,5 +69,8 @@ Inkrafttreten und Geltungsdauer
 
 <sup>3</sup> Die Geltungsdauer wird bis zum 31. Dezember 2008 verlängert.[^art_5-2]
 
+<sup>4</sup> Die Geltungsdauer wird bis zum 31. Dezember 2011 verlängert.[^art_5-3]
+
 [^art_5-1]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4485). 
 [^art_5-2]: Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5425). 
+[^art_5-3]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6271). 
