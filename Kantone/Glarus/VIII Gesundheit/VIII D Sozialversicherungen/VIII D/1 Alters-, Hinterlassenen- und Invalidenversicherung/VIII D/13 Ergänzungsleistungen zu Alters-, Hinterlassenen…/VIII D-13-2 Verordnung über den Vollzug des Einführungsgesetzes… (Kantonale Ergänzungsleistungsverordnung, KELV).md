@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Kantonale Ergänzungsleistungsverordnung, KELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2008-07-01"
+version_date: "2009-01-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -25,7 +25,7 @@ Kanton Glarus
 
 ## Der Regierungsrat, gestützt auf die Artikel 2, 4, 6 und 7 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^der_regierungsrat-1],
 
-[^der_regierungsrat-1]: GS VIII D/13/1 1.7. 2008–33
+[^der_regierungsrat-1]: GS VIII D/13/1 1.7. 2010–35
 
 ## verordnet:
 
@@ -33,7 +33,7 @@ Kanton Glarus
 
 ### Art. 1* Begrenzung der Kosten in der stationären Altersbetreuung Bei Aufenthalt in einem Alters- oder Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung. Über die Begründetheit allfälliger Taxerhöhungen entscheidet das Departement. <a id="art-1"></a>
 
-### Art. 2 Persönliche Auslagen für Heimbewohner Bei Aufenthalt in einem Alters-, Pflege- oder Invalidenheim werden als Beiträge pro Jahr für persönliche Auslagen anerkannt: a. bei BESA-Stufen 0 bis 2: 5448 Franken b. bei BESA-Stufen 3 bis 4: 3636 Franken <a id="art-2"></a>
+### Art. 2* Persönliche Auslagen für Heimbewohner Bei Aufenthalt in einem Alters-, Pflege- oder Invalidenheim werden als Beiträge pro Jahr für persönliche Auslagen anerkannt: a. bei BESA-Stufen oder RAI-Pflegestufen 0 bis 2 5448 Franken b. ab BESA-Stufe oder RAI-Pflegestufe 3 3636 Franken <a id="art-2"></a>
 
 ## II. Krankheits- und Behinderungskosten
 
@@ -109,25 +109,59 @@ Kanton Glarus
 
 ## VIII D/13/2
 
-Änderung der Vollziehungsverordnung:
+Änderungen der Vollziehungsverordnung:
 
 RR 27. Mai 2008 (SBE 10. Bd. Heft 7 S. 524)
 
-### Art. 1, Tabelle zu Anhang 1 in Kraft ab 1. Juli 2008 <a id="art-1"></a>
+### Betreuung + Pflege[^betreuung_pflege-1]
 
-## Anhang 1: maximal anrechenbare Heimtaxen (Art. 1)*
+[^betreuung_pflege-1]: Für die «Betreuung» gilt ein Stufenausgleich auf der Basis von 18 Fr. Für die Pflege ist auf den jeweiligen Mittelwert anhand einer Basis von 2.75 Fr./BESA-Punkt abzustellen. Die Summe bildet das Maximum dessen, was die EL – abgesehen von den einheitlichen Ansätzen für die Pension (85.50 Fr.) – pro BESA-Stufe abdeckt.
 
-| Pflege- und | BESA-Punkte | Pension | Betreuung + Pflege[^anhang_1_maximal_anrechenbare_heimtaxen_-1] |
-|---|---|---|---|
-| Betreuungsstufe | Fr. | Fr. |
+### Fr.
 
-[^anhang_1_maximal_anrechenbare_heimtaxen_-1]: Für die «Betreuung» gilt ein Stufenausgleich auf der Basis von 18 Fr. Für die Pflege ist auf den jeweiligen Mittelwert anhand einer Basis von 2.75 Fr./BESA-Punkt abzustellen. Die Summe bildet das Maximum dessen, was die EL – abgesehen von den einheitlichen Ansätzen für die Pension (85.50 Fr.) – pro BESA-Stufe abdeckt.
+### Total Pauschale Pflege und Betreuung
 
-## 0 0 85.50 0 1a 1 bis 3 85.50 28.50 1b 4 bis 6 85.50 37.75 1c 7 bis 11 85.50 48.75 2a 12 bis 16 85.50 62.50 2b 17 bis 21 85.50 76.25 2c 22 bis 26 85.50 89.00 3a 27 bis 32 85.50 103.15 3b 33 bis 38 85.50 118.65 3c 39 bis 44 85.50 132.15 4a 45 bis 57 85.50 150.25 4b 58 bis 74 85.50 184.50 4c über 75 85.50 206.25
+### Fr. – 42.50 59.00 84.00 98.50 143.00 160.50 178.00 190.00 218.50 *
 
-## 1 Bei der Berechnung der Ergänzungsleistungen wird grundsätzlich diejenige plausibilisierte Pensionstaxe übernommen, die im jeweiligen Heim im Jahr 2005 Gültigkeit hatte, jedoch höchstens bis zu den in der Tabelle genannten Maximalbeträgen. 2 Die Tarife werden indexiert anhand des Landesindexes der Konsumentenpreise (Stand November 2006 100,6 Punkte, Basis Dezember 2005). Eine Anpassung erfolgt bei einer Veränderung um mehr als 5 Punkte des Standes per Ende November jeweils auf den 1. Januar des Folgejahres. 3 Im Grundsatz sind begründete Anpassungen der Tarife gemäss Absatz 2 möglich.
+#### Art. 1, (Tabelle zu Anhang 1) in Kraft ab 1. Juli 2008 <a id="art-1"></a>
+
+RR 16. Dez. 2008 (SBE 11. Bd. Heft 1 S. 63) Tabelle zu Anhang 1 und Abs. 2 dazu in Kraft ab 1. Januar 2009 (genehm. EDI, 13. 1. 2009)
+
+## Anhang 1: maximal anrechenbare Heimtaxen (Art. 1)<sup>*</sup>
+
+| Pflege- und | BESA- | Pension |
+|---|---|---|
+| Betreuungsstufe | Punkte | Fr. |
+
+## 0 0 85.50 0.00 1a 1 bis 3 85.50 29.00 1b 4 bis 6 85.50 38.25 1c 7 bis 11 85.50 49.25 2a 12 bis 16 85.50 64.00 2b 17 bis 21 85.50 77.75 2c 22 bis 26 85.50 90.50 3a 27 bis 32 85.50 105.15 3b 33 bis 38 85.50 120.65 3c 39 bis 44 85.50 134.15 4a 45 bis 57 85.50 153.25 4b 58 bis 74 85.50 187.50 4c über 75 85.50 209.25
+
+## 1 Bei der Berechnung der Ergänzungsleistungen wird grundsätzlich diejenige plausibilisierte Pensionstaxe übernommen, die im jeweiligen Heim im Jahr 2005 Gültigkeit hatte, jedoch höchstens bis zu den in der Tabelle genannten Maximalbeträgen. 2 Die Tarife werden indexiert anhand des Landesindex der Konsumentenpreise (Stand Oktober 2006 100,7 Punkte, Basis Dezember 2005). Eine Anpassung erfolgt bei einer Veränderung um mehr als 5 Punkte des Standes per Ende November jeweils auf den 1. Januar des Folgejahres. 3 Im Grundsatz sind begründete Anpassungen der Tarife gemäss Absatz 2 möglich.
 
 ## VIII D/13/2
+
+## Bei der Berechnung der Ergänzungsleistungen für Bewohnerinnen und Bewohner in Alters- und Pflegeheimen, welche die Pflegebedürftigkeit nach dem Resident Assessment Instrument (RAI) erheben, sind maximal die folgenden Pflege- und Betreuungskosten (Spalte 5) anzurechnen: 
+
+| Pflege- RAI-Aufwandgruppe | Pflegepauschale für | Pauschalen für |
+|---|---|---|
+| stufe | Pflegemassnahmen | weitere Betreuungs- |
+| KLV (Rückerstattung | leistungen |
+
+durch KK, inkl. Mittel- und Gegenständeliste Produkte); <sup>Fr</sup><sup>.</sup> <sup>Fr</sup><sup>.</sup>
+
+| 0 | PA0 | – | – |
+|---|---|---|---|
+| 1 | PA1 | 20.50 | 22.00 |
+| 2 | BA1, PA2 | 24.50 | 34.50 |
+| 3 | IA1, BA2, PB1, PB2 | 34.50 | 49.50 |
+| 4 | BB1, CA1, IB1, PC1, BB2 | 48.00 | 50.50 |
+| 5 | PC2, IA2, IB2, CA2 | 62.00 | 81.00 |
+| 6 | PD1, PD2, CB1, RLA, RMA | 70.00 | 90.50 |
+| 7 | CB2, SSA, CC1, SSB, RMB | 79.00 | 99.00 |
+| 8 | PE1, CC2, PE2, SE1, RLB | 88.00 | 102.00 |
+| 9 | SSC | 101.00 | 117.50 |
+| 10–12 | RMC, SE2, SE3 | * | * |
+
+## * Sonderaufwand nach separaten Tarifen
 
 ## Anhang 2: Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (Art. 20 Abs. 1)
 
@@ -139,43 +173,41 @@ RR 27. Mai 2008 (SBE 10. Bd. Heft 7 S. 524)
 
 ## 7 Starbrillen oder Kontaktlinsen nach Staroperationen Für provisorische Starbrillen direkt nach der Operation wird nur eine Leihgebühr von höchstens 60 Franken vergütet.
 
+## VIII D/13/2
+
 ## 11 Hilfsmittel für blinde und hochgradig sehschwache Personen 11.01[^11_hilfsmittel_für_blinde_und_hochgradig-1] Blindenlangstöcke
 
-[^11_hilfsmittel_für_blinde_und_hochgradig-1]: leihweise 1.7. 2008–33
+[^11_hilfsmittel_für_blinde_und_hochgradig-1]: leihweise
 
 ## 11.02[^11_021_blindenführhunde-1] Blindenführhunde
 
-[^11_021_blindenführhunde-1]: leihweise 1.7. 2008–33
+[^11_021_blindenführhunde-1]: leihweise
 
 ## sofern die Eignung des Versicherten als Führhundehalter erwiesen ist und er sich dank dieser Hilfe ausserhalb des Hauses selbstständig fortbewegen kann. Die Versicherung übernimmt die Mietkosten. 11.03[^sofern_die_eignung_des_versicherten_als_-1] Punktschriftschreibmaschinen
 
-[^sofern_die_eignung_des_versicherten_als_-1]: leihweise 1.7. 2008–33
+[^sofern_die_eignung_des_versicherten_als_-1]: leihweise
 
 ## 11.04[^11_041_tonbandgeräte-1] Tonbandgeräte
 
-[^11_041_tonbandgeräte-1]: leihweise 1.7. 2008–33
+[^11_041_tonbandgeräte-1]: leihweise
 
 ## für Blinde und hochgradig Sehschwache zum Abspielen von auf Tonband gesprochener Literatur.
 
 ## 16 Hilfsmittel für den Kontakt mit der Umwelt 16.01[^16_hilfsmittel_für_den_kontakt_mit_der_u-1] Elektrische Schreibmaschinen
 
-[^16_hilfsmittel_für_den_kontakt_mit_der_u-1]: leihweise 1.7. 2008–33
+[^16_hilfsmittel_für_den_kontakt_mit_der_u-1]: leihweise
 
 ## sofern ein Versicherter wegen Lähmung oder anderer Gebrechen der oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche Schreibmaschine bedienen kann. 16.02[^sofern_ein_versicherter_wegen_lähmung_od-1] Automatische Schreibgeräte
 
-[^sofern_ein_versicherter_wegen_lähmung_od-1]: leihweise 1.7. 2008–33
+[^sofern_ein_versicherter_wegen_lähmung_od-1]: leihweise
 
 ## sofern ein Versicherter wegen Lähmung sprech- und schreibunfähig ist und nur mit Hilfe eines solchen Gerätes mit der Umwelt in Kontakt treten kann. 16.03[^sofern_ein_versicherter_wegen_lähmung_sp-1] Tonbandgeräte
 
-[^sofern_ein_versicherter_wegen_lähmung_sp-1]: leihweise 1.7. 2008–33
+[^sofern_ein_versicherter_wegen_lähmung_sp-1]: leihweise
 
-## sofern ein gelähmter Versicherter, der nicht in der Lage ist, selbstständig Bücher zu lesen, zum Abspielen von auf Tonband gesprochener Literatur auf einen solchen Behelf angewiesen ist.
+## sofern ein gelähmter Versicherter, der nicht in der Lage ist, selbstständig Bücher zu lesen, zum Abspielen von auf Tonband gesprochener Literatur auf einen solchen Behelf angewiesen ist. 16.04[^sofern_ein_gelähmter_versicherter_der_ni-1] Seitenwendegeräte
 
-## VIII D/13/2
-
-## 16.04[^16_041_seitenwendegeräte-1] Seitenwendegeräte
-
-[^16_041_seitenwendegeräte-1]: leihweise
+[^sofern_ein_gelähmter_versicherter_der_ni-1]: leihweise
 
 ## sofern ein Versicherter, der die Voraussetzungen für ein Tonbandgerät erfüllt, dieses Gerät anstelle eines Tonbandes benötigt. 16.05[^sofern_ein_versicherter_der_die_vorausse-1] Steuergeräte zur selbstständigen Bedienung des Telefons
 
@@ -199,14 +231,18 @@ RR 27. Mai 2008 (SBE 10. Bd. Heft 7 S. 524)
 
 [^sofern_ein_versicherter_ohne_diesen_behe-1]: leihweise
 
-## sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege notwendig ist. 24[^sofern_ärztlich_bescheinigt_ist_dass_ein-1] Elektrobetten
+## sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege notwendig ist.
 
-[^sofern_ärztlich_bescheinigt_ist_dass_ein-1]: leihweise
+## VIII D/13/2
 
-## sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege eine absolute Notwendigkeit darstellt. 25 Nachtstühle 26[^sofern_ärztlich_bescheinigt_ist_dass_ein-2] Coxarthrosestühle
+## 24[^241_elektrobetten-1] Elektrobetten
 
-[^sofern_ärztlich_bescheinigt_ist_dass_ein-2]: leihweise
+[^241_elektrobetten-1]: leihweise 1.7. 2010–35
+
+## sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege eine absolute Notwendigkeit darstellt. 25 Nachtstühle 26[^sofern_ärztlich_bescheinigt_ist_dass_ein-1] Coxarthrosestühle
+
+[^sofern_ärztlich_bescheinigt_ist_dass_ein-1]: leihweise 1.7. 2010–35
 
 ## 27[^271_aufzugständer_bettgalgen-1] Aufzugständer (Bettgalgen)
 
-[^271_aufzugständer_bettgalgen-1]: leihweise
+[^271_aufzugständer_bettgalgen-1]: leihweise 1.7. 2010–35

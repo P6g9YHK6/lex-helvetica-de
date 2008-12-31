@@ -4,7 +4,7 @@ nr: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 short: "Brandschutzgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.1"
-version_date: "2006-05-07"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-01-01"
@@ -175,28 +175,76 @@ Kanton Glarus
 
 ## V C/1/1
 
-### Art. 45* Mittelverwendung durch die Fachstelle 1 Die Fachstelle verwendet ihre Mittel für: a. Personal- und Verwaltungskosten; b. Anschaffung von kantonalen Feuerwehrmitteln; c. die zentrale Aus- und Weiterbildung von Feuerwehrdienstleistenden; d. den Solidaritätsausgleich; e. besondere Aufwendungen, die der Schadenverhütung und -bekämpfung dienen. 2 Betriebs- und Unterhaltskosten von kantonalen Feuerwehrmitteln können den Feuerwehren nach Verursacherprinzip in Rechnung gestellt werden. Verbleibende Betriebsdefizite werden durch die Fachstelle ausgeglichen. Die Fachstelle erlässt ein Reglement. 3 Die Fachstelle richtet Beiträge aus an: a. die Anschaffung von Feuerwehrausrüstungen, -geräten und -fahrzeugen; b. den Bau von Feuerwehrmagazinen; c. den Ausbau und die Verbesserung von Löschwasserversorgungen; d. die freiwillige Verbesserung des Brandschutzes in Gebäuden; e. Institutionen und Personen, die auf dem Gebiet der Schadenverhütung und -bekämpfung tätig sind. 4 Die für die Aufsicht über die Fachstelle zuständige Behörde regelt die Anspruchsberechtigung. <a id="art-45"></a>
+### Art. 45* <a id="art-45"></a>
 
-### Art. 46* Mittelverwendung durch die Feuerwehr 1 Die Gemeinden betreiben mit ihren Mitteln die Feuerwehren. Sie führen dazu eine Spezialfinanzierung. 2 Finanzierungsüberschüsse sind für die Verzinsung und Rückzahlung von getätigten Investitionen zu verwenden oder der Reserve Verpflichtung Spezialfinanzierung Feuerwehr zuzuführen. 3 Finanzierungsdefizite werden gemäss folgender Reihenfolge ausgeglichen: a. durch die Reserve Verpflichtung Spezialfinanzierung Feuerwehr; b. durch den Solidaritätsausgleich; c. durch die Laufende Rechnung der Gemeinden. 4 Die Reserve Verpflichtung Spezialfinanzierung Feuerwehr darf nur für Finanzierungsdefizite und Investitionen verwendet werden. 5 Die Gemeinden erstellen Budget und Rechnung für die Feuerwehr nach Massgabe der Vorschriften des Gemeindehaushaltgesetzes[^art_46-1] sowie nach <a id="art-46"></a>
+Mittelverwendung durch die Fachstelle
 
-[^art_46-1]: GS VI A/1/3 7.5. 2006–30/31
+<sup>1</sup> Die Fachstelle verwendet ihre Mittel für: a. Personal- und Verwaltungskosten; b. Anschaffung von kantonalen Feuerwehrmitteln; c. die zentrale Aus- und Weiterbildung von Feuerwehrdienstleistenden; d. den Solidaritätsausgleich; e. besondere Aufwendungen, die der Schadenverhütung und -bekämpfung dienen.
 
-## den Vorgaben des Feuerwehrinspektorates.
+<sup>2</sup> Betriebs- und Unterhaltskosten von kantonalen Feuerwehrmitteln können den Feuerwehren nach Verursacherprinzip in Rechnung gestellt werden. Verbleibende Betriebsdefizite werden durch die Fachstelle ausgeglichen. Die Fachstelle erlässt ein Reglement.
+
+<sup>3</sup> Die Fachstelle richtet Beiträge aus an: a. die Anschaffung von Feuerwehrausrüstungen, -geräten und -fahrzeugen; b. den Bau von Feuerwehrmagazinen; c. den Ausbau und die Verbesserung von Löschwasserversorgungen; d. die freiwillige Verbesserung des Brandschutzes in Gebäuden; e. Institutionen und Personen, die auf dem Gebiet der Schadenverhütung und -bekämpfung tätig sind.
+
+<sup>4</sup> Die für die Aufsicht über die Fachstelle zuständige Behörde regelt die Anspruchsberechtigung.
+
+### Art. 46* <a id="art-46"></a>
+
+Mittelverwendung durch die Feuerwehr
+
+<sup>1</sup> Die Gemeinden betreiben mit ihren Mitteln die Feuerwehren. Sie führen dazu eine Spezialfinanzierung.
+
+<sup>2</sup> Finanzierungsüberschüsse sind für die Verzinsung und Rückzahlung von getätigten Investitionen zu verwenden oder der Reserve Verpflichtung Spezialfinanzierung Feuerwehr zuzuführen.
+
+<sup>3</sup> Finanzierungsdefizite werden gemäss folgender Reihenfolge ausgeglichen: a. durch die Reserve Verpflichtung Spezialfinanzierung Feuerwehr; b. durch den Solidaritätsausgleich; c. durch die Laufende Rechnung der Gemeinden.
+
+<sup>4</sup> Die Reserve Verpflichtung Spezialfinanzierung Feuerwehr darf nur für Finanzierungsdefizite und Investitionen verwendet werden.
+
+<sup>5</sup> Die Gemeinden erstellen Budget und Rechnung für die Feuerwehr nach Massgabe der Vorschriften des Gemeindehaushaltgesetzes[^art_46-1] sowie nach den Vorgaben des Feuerwehrinspektorates.
+
+[^art_46-1]: GS VI A/1/3 1.7. 2008–33
 
 ## V C/1/1
 
 ## V. Rechtsschutz, Strafbestimmungen
 
-### Art. 47* Rechtsschutz 1 Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach dem Verwaltungsrechtspflegegesetz. 2 Ist die Führung der Fachstelle oder der Einzug der Brandschutzabgabe der Kantonalen Sachversicherung übertragen, so ist deren Verwaltungskommission die Beschwerdeinstanz gegen die Verfügungen der Fachstelle, des Feuerwehrinspektorates und der Geschäftsleitung der Kantonalen Sachversicherung im übertragenen Bereich. Die Beschwerdeentscheide der Verwaltungskommission unterliegen unter Vorbehalt von Absatz 3 der Beschwerde an das Verwaltungsgericht. 3 Die Beschwerdeentscheide betreffend Beiträge gemäss Artikel 45 Absatz 3 sind nicht an das Verwaltungsgericht weiterziehbar. <a id="art-47"></a>
+### Art. 47* <a id="art-47"></a>
 
-### Art. 48* Strafbestimmungen 1 Widerhandlungen gegen die Vorschriften dieses Gesetzes und der dazugehörenden Ausführungsbestimmungen sowie gegen Einzelverfügungen werden durch den zuständigen Richter mit Busse oder Haft bestraft, soweit nicht andere Strafbestimmungen anwendbar sind. 2 Disziplinarische Massnahmen der zuständigen Behörde bleiben vorbehalten. <a id="art-48"></a>
+Rechtsschutz
+
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz.
+
+<sup>2</sup> Ist die Führung der Fachstelle oder der Einzug der Brandschutzabgabe der Kantonalen Sachversicherung übertragen, so ist deren Verwaltungskommission die Beschwerdeinstanz gegen die Verfügungen der Fachstelle, des Feuerwehrinspektorates und der Geschäftsleitung der Kantonalen Sachversicherung im übertragenen Bereich. Die Beschwerdeentscheide der Verwaltungskommission unterliegen der Beschwerde an das Verwaltungsgericht.
+
+### Art. 48* <a id="art-48"></a>
+
+Strafbestimmungen
+
+<sup>1</sup> Widerhandlungen gegen die Vorschriften dieses Gesetzes und der dazugehörenden Ausführungsbestimmungen sowie gegen Einzelverfügungen werden durch den zuständigen Richter mit Busse oder Haft bestraft, soweit nicht andere Strafbestimmungen anwendbar sind.
+
+<sup>2</sup> Disziplinarische Massnahmen der zuständigen Behörde bleiben vorbehalten.
 
 ## Vl. Übergangs- und Schlussbestimmungen
 
-### Art. 49 Übergangsbestimmung 1 Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder einem neuen Zweck zugeführt, müssen sie, soweit zumutbar, den neuen Vorschriften angepasst werden. 2 Bauten, Anlagen und Einrichtungen, die vor dem Inkrafttreten dieses Gesetzes erstellt wurden, sind den neuen Bestimmungen innert nützlicher Frist anzupassen, wenn die Schadengefahr besonders gross ist. 3 Von der Feuerwehrpflicht befreit sind diejenigen Personen, die aufgrund des bisherigen Rechtes aus der Feuerwehrpflicht entlassen wurden. <a id="art-49"></a>
+### Art. 49 <a id="art-49"></a>
 
-### Art. 50* Aufhebung bisherigen Rechts Das Gesetz vom 6. Mai 1979 über den Brandschutz und die Feuerwehr wird aufgehoben. <a id="art-50"></a>
+Übergangsbestimmung
+
+<sup>1</sup> Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder einem neuen Zweck zugeführt, müssen sie, soweit zumutbar, den neuen Vorschriften angepasst werden.
+
+<sup>2</sup> Bauten, Anlagen und Einrichtungen, die vor dem Inkrafttreten dieses Gesetzes erstellt wurden, sind den neuen Bestimmungen innert nützlicher Frist anzupassen, wenn die Schadengefahr besonders gross ist.
+
+<sup>3</sup> Von der Feuerwehrpflicht befreit sind diejenigen Personen, die aufgrund des bisherigen Rechtes aus der Feuerwehrpflicht entlassen wurden.
+
+### Art. 50* <a id="art-50"></a>
+
+Aufhebung bisherigen Rechts
+
+Das Gesetz vom 6. Mai 1979 über den Brandschutz und die Feuerwehr wird aufgehoben.
 
 ## V C/1/1
 
-### Art. 51* Inkrafttreten Dieses Gesetz tritt auf den 1. Januar 1996 in Kraft. <a id="art-51"></a>
+### Art. 51* <a id="art-51"></a>
+
+Inkrafttreten
+
+Dieses Gesetz tritt auf den 1. Januar 1996 in Kraft.

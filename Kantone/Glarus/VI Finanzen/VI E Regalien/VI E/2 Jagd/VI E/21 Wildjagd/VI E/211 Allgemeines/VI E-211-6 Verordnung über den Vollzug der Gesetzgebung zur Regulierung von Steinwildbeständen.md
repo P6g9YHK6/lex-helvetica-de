@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/211/6"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Regulierung von Steinwildbeständen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.211.6"
-version_date: "2006-05-07"
+version_date: "2009-01-01"
 type: "Verordnung"
 adopted: "1992-03-09"
 in_force_since: "2006-05-07"
@@ -78,18 +78,28 @@ Kanton Glarus
 
 ## VI E/211/6
 
-### Art. 19* Auslosung 1 Die Zuteilung der Abschüsse wird durch das Los entschieden. Die Wahl der zu bejagenden Steinwildkolonie kann bis zur Ziehung des letzten Loses der entsprechenden Kolonie vom Jäger bestimmt werden. 2 Die Zuteilung der Abschüsse erfolgt nach folgenden Kriterien: – Jäger mit 10 bis 19 Jagdpatenten: Geiss, Bock im 2. und 3. Lebensjahr; – Jäger mit 20 bis 29 Jagdpatenten: Geiss, Bock im 4. bis 6. Lebensjahr; – Jäger mit 30 oder mehr Jagdpatenten: Geiss, Bock im 7. Lebensjahr und älter. Zur Erfüllung des vorgegebenen Abschussplanes kann von dieser Zuteilung abgewichen werden. 3 Pro Steinwildkolonie gelangt je ein Reservelos zur Auslosung. Reservejäger, welche die von der Jagd- und Fischereiverwaltung organisierten Einführungskurse und die Begehungen mit dem Wildhüter vollständig absolviert haben, gelten im Folgejahr als gesetzt. Sie haben sich aber wiederum offiziell anzumelden und müssen an der Auslosung erneut teilnehmen. 4 Jäger mit mindestens 30 gelösten Jagdpatenten sind nach einer negativen Losziehung in der Mittel- oder Altersklasse (7. Lebensjahr oder älter) im Folgejahr gesetzt. Falls das Kontingent im Folgejahr nicht ausreicht, wird dieses Anrecht mittels Losentscheid um ein weiteres Jahr verschoben. 5 Der ordentliche Rechtsweg ist ausgeschlossen. <a id="art-19"></a>
+### Art. 19* Auslosung 1 Die Zuteilung der Abschüsse wird durch das Los entschieden. Die Wahl der zu bejagenden Steinwildkolonie kann bis zur Ziehung des letzten Loses der entsprechenden Kolonie vom Jäger bestimmt werden. 2 Die Zuteilung der Abschüsse erfolgt nach folgenden Kriterien: – Jäger mit 10 bis 19 Jagdpatenten: Geiss, Bock im 2. und 3. Lebensjahr; – Jäger mit 20 bis 29 Jagdpatenten: Geiss, Bock im 4. bis 6. Lebensjahr; – Jäger mit 30 oder mehr Jagdpatenten: Geiss, Bock im 7. Lebensjahr und älter. Zur Erfüllung des vorgegebenen Abschussplanes kann von dieser Zuteilung abgewichen werden. 3 Pro Steinwildkolonie gelangt je ein Reservelos zur Auslosung. Reservejäger, welche die von der Jagd- und Fischereiverwaltung organisierten Einführungskurse und die Begehungen mit dem Wildhüter vollständig absolviert haben, gelten im Folgejahr als gesetzt. Sie haben sich aber wiederum offiziell anzumelden und müssen an der Auslosung erneut teilnehmen. 4 Jäger mit mindestens 30 gelösten Jagdpatenten sind nach einer negativen Losziehung in der Mittel- oder Altersklasse (7. Lebensjahr oder älter) im Folgejahr gesetzt. Falls das Kontingent im Folgejahr nicht ausreicht, wird dieses Anrecht mittels Losentscheid um ein weiteres Jahr verschoben. 5 . . . . . . ** <a id="art-19"></a>
 
 ### Art. 20* Korrekturabschüsse Zusätzliche nach Artikel 13 dieses Reglementes zu vergebende Abschüsse werden an Jäger, die mindestens 20 oder mehr Jagdpatente gelöst haben, zur Verlosung freigeben, sofern sie in der ersten Losziehung leer ausgegangen sind. <a id="art-20"></a>
 
 ### Art. 21* Austausch von Losen 1 Den Berechtigten steht frei, unmittelbar nach der Auslosung und vor Beginn der Schulung einen Abtausch der Lose innerhalb der gleichen Klasse gemäss Artikel 10 Absatz 2 vorzunehmen. 2 Die Jagd- und Fischereiverwaltung ist in solchen Fällen gleichzeitig in Kenntnis zu setzen. <a id="art-21"></a>
 
-### Art. 22* Abschussberechtigung Mit dem Lösen des glarnerischen Jagdpatentes des entsprechenden Jahres wird der Jäger abschussberechtigt. <a id="art-22"></a>
-
 ## VI E/211/6
+
+### Art. 22* Abschussberechtigung Mit dem Lösen des glarnerischen Jagdpatentes des entsprechenden Jahres wird der Jäger abschussberechtigt. <a id="art-22"></a>
 
 ### Art. 23* Schulung 1 Grundsätzlich wird eine Schulung von der Jagd- und Fischereiverwaltung angeboten. 2 Erstmals berechtigte Steinwildjäger sind verpflichtet, an den von der Jagd- und Fischereiverwaltung organisierten Einführungskursen sowie an einer geführten Begehung mit einem Wildhüter teilzunehmen. 3 Das Fernbleiben hat auf jeden Fall den Entzug der Abschussberechtigung zur Folge. 4 Es wird kein Kursgeld erhoben. <a id="art-23"></a>
 
 ### Art. 24* Ergänzende Bestimmungen Die geltenden Gesetze, Verordnungen und die kantonalen Jagdvorschriften sind integrierter Bestandteil dieser Verordnung. <a id="art-24"></a>
 
 ### Art. 25* Inkrafttreten Diese Verordnung tritt am 1. April 1992 in Kraft. <a id="art-25"></a>
+
+## VI E/211/6
+
+RR 21. März 2006 (SBE 9. Bd. Heft 7 S. 367) Titel, Art.1, 4 Abs. 2, 6, 10 Abs. 3, 14, 15,17 Abs. 4, 18 Abs. 2, 19 Abs. 3, 21 Abs. 2, 24, 25 in Kraft ab Landsgemeinde 2006
+
+RR 16. Dez. 2008 (SBE 11. Bd. Heft 1 S. 67)
+
+### Art. 19 Abs. 5 (+) in Kraft ab 1. Januar 2009 <a id="art-19"></a>
+
+1.7. 2009–34

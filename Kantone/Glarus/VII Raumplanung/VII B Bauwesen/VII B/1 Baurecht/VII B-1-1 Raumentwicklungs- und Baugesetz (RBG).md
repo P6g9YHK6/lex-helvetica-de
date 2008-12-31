@@ -4,7 +4,7 @@ nr: "VII B/1/1"
 title: "Raumentwicklungs- und Baugesetz"
 short: "RBG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.1"
-version_date: "2006-05-07"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2004-07-01"
@@ -193,11 +193,11 @@ Kanton Glarus
 
 ## 3 Der Gemeinderat entscheidet über die eingegangenen Einsprachen. 4 Gegen die Einspracheentscheide des Gemeinderates kann binnen 30 Tagen beim Regierungsrat und gegen dessen Entscheide nach Massgabe des Verwaltungsrechtspflegegesetzes beim Verwaltungsgericht Beschwerde erhoben werden.
 
-### Art. 55* Rechtsschutz in den übrigen Planungsverfahren 1 Gegen die übrigen planerischen Entscheide des Gemeinderates kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden. 2 Die erstinstanzlichen planerischen Entscheide des Regierungsrates sowie dessen Beschwerdeentscheide unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht. Die Beschwerdeentscheide des Regierungsrates über Planungszonen gemäss <a id="art-55"></a>
+### Art. 55* Rechtsschutz in den übrigen Planungsverfahren 1 Gegen die übrigen planerischen Entscheide des Gemeinderates kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden. 2 Die erstinstanzlichen planerischen Entscheide des Regierungsrates sowie dessen Beschwerdeentscheide unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht. 3 Vorbehalten bleibt der Rechtsschutz gegen Beschlüsse der Stimmberechtigten nach den Artikeln 72 und 144 des Gemeindegesetzes.[^art_55-1] <a id="art-55"></a>
 
-### Artikel 17 sind endgültig. 3 Vorbehalten bleibt der Rechtsschutz gegen Beschlüsse der Stimmberechtigten nach den Artikeln 72 und 144 des Gemeindegesetzes.[^art_17-1] <a id="art-17"></a>
+[^art_55-1]: GS II E/2 1.7.2008–33
 
-[^art_17-1]: GS II E/2 7.5.2006–30/31
+## 4 Gegen Erlass und Genehmigung des kantonalen Richtplanes ist kein Rechtsmittel zulässig.
 
 ### Art. 56 Rechtsschutz in den übrigen baurechtlichen Verfahren 1 Gegen alle Verfügungen der baupolizeilichen Organe der Gemeinden und des Kantons kann binnen 14 Tagen beim Regierungsrat Beschwerde erhoben werden. 2 Die erstinstanzlichen Entscheide des Regierungsrates sowie dessen Beschwerdeentscheide unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht. <a id="art-56"></a>
 

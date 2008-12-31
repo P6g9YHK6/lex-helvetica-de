@@ -4,7 +4,7 @@ nr: "VIII D/21/2"
 title: "Verordnung über den Vollzug der Prämienverbilligung"
 short: "Prämienverbilligungsvollzugsverordnung; VV PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.2"
-version_date: "2008-01-01"
+version_date: "2009-01-01"
 type: "Verordnung"
 adopted: "2013-12-23"
 in_force_since: "2002-09-17"
@@ -63,11 +63,11 @@ Kanton Glarus
 
 ### Art. 14* Abtretung Der Anspruch auf Abtretung der Prämienverbilligung an Dritte muss vor der Auszahlung bzw. Verrechnung an die versicherte Person mit Zessionsvertrag geltend gemacht werden. Vorbehalten bleiben die Artikel 17 und 27. <a id="art-14"></a>
 
-### Art. 15* Auszahlung in Sonderfällen Anspruchsberechtigten, welche der Quellensteuerpflicht im Sinne von <a id="art-15"></a>
+### Art. 15* Auszahlung an Anspruchsberechtigte mit Quellensteuerpflicht Anspruchsberechtigten, welche der Quellensteuerpflicht im Sinne von <a id="art-15"></a>
 
 ### Artikel 88 des Steuergesetzes unterliegen, kann die Prämienverbilligung ausbezahlt werden. <a id="art-88"></a>
 
-### Art. 16** . . . . . . <a id="art-16"></a>
+### Art. 16* Auszahlung in Sonderfällen Ein Gesuch im Sinne von Artikel 31 Absatz 1 EG KVG auf volle Auszahlung der Prämienverbilligung an den Anspruchsberechtigten ist bis spätestens Ende Februar im Bezugsjahr an die Steuerverwaltung zu richten. <a id="art-16"></a>
 
 ## VIII D/21/2
 
@@ -79,7 +79,7 @@ Kanton Glarus
 
 ## 4 Das Sozialamt stellt sicher, dass die Krankenversicherer ihrem Antrag die relevanten Prämienrechnungen und Rechnungen für Kostenbeiträge beilegen. 5 Die Kosten für die Deckung von Verlustscheinen können den Mitteln der Prämienverbilligung verrechnet werden, sofern die Weiterleitung an die Steuerverwaltung innerhalb eines Jahres seit der Ausstellung des neuesten Verlustscheines erfolgt. 6 Beträge aus Zusatzversicherungen werden nicht vergütet. 7 Die Verlustscheine werden durch die Steuerverwaltung bewirtschaftet. Die Steuerverwaltung kann ausstehende Beträge aus Verlustscheinen mit Prämienverbilligungsguthaben verrechnen.
 
-### Art. 19* Rückforderung 1 Die Steuerverwaltung fordert unrechtmässig ausgerichtete Prämienverbilligungen bei den versicherten Personen, bei den Krankenversicherern, beim Sozialamt oder bei anderen Bezügern zurück. 2 Die Rückforderung von Prämienverbilligungen bei veränderten persönlichen, familiären oder wirtschaftlichen Verhältnissen gemäss den Artikeln 28 und 30 ist für die Zeit ab dem Folgemonat, in dem das verändernde Ereignis eingetreten ist, möglich. 3 Bezüger von Ergänzungsleistungen haben ab dem Monat, in welchem sie die Prämienverbilligung zusammen mit den Ergänzungsleistungen erhalten, die für den gleichen Zeitraum bereits ausbezahlte Prämienverbilligung zurückzuerstatten. 4 Personen, deren Krankenkassen-Prämie während des Militärdienstes sistiert wird, haben die für den gleichen Zeitraum bereits ausbezahlte Prämienverbilligung zurückzuerstatten. 5 Der Rückforderungsanspruch verjährt nach einem Jahr, seit dem die Kantonale Ausgleichskasse von der zu Unrecht ausgerichteten Prämienverbilligung Kenntnis hat, spätestens nach Ablauf von fünf Jahren seit Ausrichtung der Prämienverbilligung. 6 Auf Rückforderungen von weniger als 200 Franken wird verzichtet. <a id="art-19"></a>
+### Art. 19* Rückforderung 1 Die Steuerverwaltung fordert unrechtmässig ausgerichtete Prämienverbilligungen bei den versicherten Personen, bei den Krankenversicherern, beim Sozialamt oder bei anderen Bezügern zurück. 2 Die Rückforderung von Prämienverbilligungen bei veränderten persönlichen, familiären oder wirtschaftlichen Verhältnissen gemäss den Artikeln 28 und 30 ist für die Zeit ab dem Folgemonat, in dem das verändernde Ereignis eingetreten ist, möglich. 3 Bezüger von Ergänzungsleistungen haben ab dem Monat, in welchem sie die Prämienverbilligung zusammen mit den Ergänzungsleistungen erhalten, die für den gleichen Zeitraum bereits ausbezahlte Prämienverbilligung zurückzuerstatten. 4 Personen, deren Krankenkassen-Prämie während des Militärdienstes sistiert wird, haben die für den gleichen Zeitraum bereits ausbezahlte Prämienverbilligung zurückzuerstatten. 5 Der Rückforderungsanspruch verjährt nach einem Jahr, seit dem die Steuerverwaltung von der zu Unrecht ausgerichteten Prämienverbilligung Kenntnis hat, spätestens nach Ablauf von fünf Jahren seit Ausrichtung der Prämienverbilligung. 6 Auf Rückforderungen von weniger als 200 Franken wird verzichtet. <a id="art-19"></a>
 
 ### Art. 20* Information 1 Die Steuerverwaltung informiert die Bevölkerung im Januar des Anspruchsjahres im Amtsblatt, in den Medien und via Internet und mit einer Informationsbroschüre, die an alle Haushaltungen versandt wird. 2 Die Information der in einem Mitgliedstaat der Europäischen Union (EU) wohnenden Personen erfolgt durch die Fachstelle Migration. <a id="art-20"></a>
 
@@ -95,7 +95,7 @@ Kanton Glarus
 
 ## III. Anspruchsberechtigung
 
-### Art. 24* Anspruchsberechtigte Personen 1 Versicherungspflichtige Personen im Sinne der Artikel 1–6 der eidgenössischen Verordnung über die Krankenversicherung haben Anspruch auf Prämienverbilligung, sofern der Bund dem Kanton für diese Personen nicht die Prämie für die obligatorische Krankenpflegeversicherung vergütet. 2 Für Personen, die am 1. Januar des Auszahlungsjahres ihren Wohnsitz im Kanton haben, besteht Anspruch auf Prämienverbilligung für die ganze Dauer des Kalenderjahres (Art. 10 Abs. 1 Verordnung über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung). <a id="art-24"></a>
+### Art. 24* Anspruchsberechtigte Personen 1 Versicherungspflichtige Personen im Sinne der Artikel 1–6 der eidgenössischen Verordnung über die Krankenversicherung haben Anspruch auf Prämienverbilligung, sofern der Bund dem Kanton für diese Personen nicht die Prämie für die obligatorische Krankenpflegeversicherung vergütet. 2 Für Personen, die am 1. Januar des Auszahlungsjahres ihren Wohnsitz im Kanton haben, besteht Anspruch auf Prämienverbilligung für die ganze Dauer des Kalenderjahres (Art. 8 Abs. 1 Verordnung über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung). <a id="art-24"></a>
 
 ## VIII D/21/2
 
@@ -107,15 +107,15 @@ Kanton Glarus
 
 ## VIII D/21/2
 
-### Art. 26 Sistierung während der Dauer des Militärdienstes Sistiert der Krankenversicherer die Versicherungspflicht während der Dauer des Militärdienstes und meldet er dies der Kantonalen Ausgleichskasse, so besteht für diese Zeit kein Prämienverbilligungsanspruch. <a id="art-26"></a>
+### Art. 26* Sistierung während der Dauer des Militärdienstes Sistiert der Krankenversicherer die Versicherungspflicht während der Dauer des Militärdienstes und meldet er dies der Steuerverwaltung, so besteht für diese Zeit kein Prämienverbilligungsanspruch. <a id="art-26"></a>
 
-### Art. 27* Asylsuchende 1 Das Sozialamt stellt Gesuche von erwerbstätigen, nicht unterstützten Asylsuchenden bis spätestens 31. Dezember des dem Anspruchsjahr vorangehenden Jahres der Steuerverwaltung zu. 2 Die Auszahlung der Prämienverbilligung erfolgt an das Kantonale Sozialamt. <a id="art-27"></a>
+### Art. 27* Asylsuchende 1 Das Sozialamt stellt Gesuche von erwerbstätigen, nicht unterstützten Asylsuchenden bis spätestens 31. Dezember des dem Anspruchsjahr vorangehenden Jahres der Steuerverwaltung zu. 2 Die Auszahlung der Prämienverbilligung erfolgt an das im Kanton zuständige Durchgangszentrum des Schweizerischen Roten Kreuzes. <a id="art-27"></a>
 
 ## IV. Massgebende Daten
 
 ### Art. 28* Wirtschaftliche Verhältnisse 1 Die wirtschaftlichen Verhältnisse bemessen sich aufgrund des anrechenbaren Einkommens gemäss Artikel 29. 2 Im ordentlichen Verfahren ist für die Bemessung der wirtschaftlichen Verhältnisse die dem Anspruchsjahr um zwei Jahre zurückliegende definitive Steuerveranlagung massgebend. 3 Im ausserordentlichen Verfahren ist die zum Zeitpunkt der Anmeldung aktuellste definitive Steuerveranlagung massgebend. Es werden auch Steuerveranlagungen von anderen Kantonen anerkannt. 4 Verringert sich das anrechenbare Einkommen um mehr als 30 Prozent gegenüber der im ordentlichen Verfahren relevanten Steuerveranlagung, so kann auf dem ausserordentlichen Verfahrensweg Antrag gestellt werden. <a id="art-28"></a>
 
-### Art. 29* Anrechenbares Einkommen 1 Das anrechenbare Einkommen berechnet sich aus dem Bruttoeinkommen (Total der Einkünfte zuzüglich Liegenschaftsunterhalt) gemäss relevanter Steuerveranlagung, zuzüglich einen vom Landrat festgelegten Anteil des steuerbaren Vermögens, abzüglich Eigenmietwert des selbstbewohnten Wohneigentums, Freibeträge für die im gleichen Haushalt lebenden, im Bezugsjahr minderjährigen Kinder (für Kinder, die im Bezugsjahr das 18. Altersjahr vollenden, kann der Freibetrag nicht mehr in Abzug gebracht <a id="art-29"></a>
+### Art. 29* Anrechenbares Einkommen 1 Das anrechenbare Einkommen berechnet sich aus dem Bruttoeinkommen (Total der Einkünfte zuzüglich Liegenschaftsunterhalt) gemäss relevanter Steuerveranlagung, zuzüglich einen vom Landrat festgelegten Anteil des steuerbaren Vermögens, abzüglich Eigenmietwert des selbstbewohnten Wohneigentums, Freibeträge für die im gleichen Haushalt lebenden, im Bezugsjahr minderjährigen Kinder (für Kinder, die im Bezugsjahr das 18. Altersjahr vollenden, kann der Freibetrag noch in Abzug gebracht <a id="art-29"></a>
 
 ## VIII D/21/2
 

@@ -4,7 +4,7 @@ nr: "V D/1"
 title: "Gesetz über die Kantonale Sachversicherung Glarus --> V D/1/1"
 short: "Sachversicherungsgesetz, SachVG"
 link: "https://www.lexfind.ch/fe/de/tol/7252"
-version_date: "2006-05-07"
+version_date: "2009-01-01"
 type: "Gesetz"
 in_force_since: "2002-07-01"
 source_format: "pdf"
@@ -204,34 +204,86 @@ source_format: "pdf"
 
 ## V D/1
 
-### Art. 53 Gegenstand 1 Die Entschädigungen werden ausgerichtet für Schäden, welche durch Sturmwind, Hochwasser, Überschwemmung, Lawine, Schneedruck, Schneerutsch, Steinschlag, Erdrutsch, Rüfe und Blitzschlag (ohne Feuer) verursacht werden. 2 Berücksichtigt werden Schäden an: a. Kulturland; b. landwirtschaftlichen Kulturen und deren Erträgen, solange sie mit dem Boden verbunden sind. <a id="art-53"></a>
+### Art. 53 <a id="art-53"></a>
 
-### Art. 54 Schadenermittlung, Wiederherstellung Die Schadenermittlung erfolgt durch den Kulturschadenfonds nach den Richtlinien des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden. Die Wiederherstellungsarbeiten sind, soweit zumutbar, vom Geschädigten selber mit eigenen Mitteln auszuführen. <a id="art-54"></a>
+Gegenstand
 
-### Art. 55 Ausschlüsse 1 Nicht berücksichtigt werden Schäden: a. an Kulturland, welches im Eigentum oder in der Unterhaltspflicht des Bundes oder des Kantons steht. Berücksichtigt werden dagegen Schäden an landwirtschaftlichen Kulturen, sofern das Land an Dritte verpachtet ist; b. auf Alpen und an Waldungen; c. an Wuhrungen von Runsen, Bächen, Flüssen und Seen; d. die auf fehlerhafte Wuhrpflicht oder Wuhrunterhaltspflicht sowie auf fehlerhafte Kanalisation oder nicht sachgemässe Veränderungen von Wasserläufen, auf Bruch oder Undichtheit von Wasserleitungen, auf künstliche Stauungen oder auf sonstige fehlerhafte Werkanlagen zurückzuführen sind; e. die einen in der Verordnung festgelegten Mindestbetrag nicht übersteigen. 2 Nicht vergütet werden ausserdem Aufwendungen für schadenverhütende Massnahmen. <a id="art-55"></a>
+<sup>1</sup> Die Entschädigungen werden ausgerichtet für Schäden, welche durch Sturmwind, Hochwasser, Überschwemmung, Lawine, Schneedruck, Schneerutsch, Steinschlag, Erdrutsch, Rüfe und Blitzschlag (ohne Feuer) verursacht werden.
 
-### Art. 56 Ansatz der Entschädigung 1 Der Kulturschadenfonds richtet in Ergänzung der Leistungen des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden Entschädigungen von höchstens 80 Prozent des Schadens aus. Zusammen mit <a id="art-56"></a>
+<sup>2</sup> Berücksichtigt werden Schäden an: a. Kulturland; b. landwirtschaftlichen Kulturen und deren Erträgen, solange sie mit dem Boden verbunden sind.
+
+### Art. 54 <a id="art-54"></a>
+
+Schadenermittlung, Wiederherstellung
+
+Die Schadenermittlung erfolgt durch den Kulturschadenfonds nach den Richtlinien des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden. Die Wiederherstellungsarbeiten sind, soweit zumutbar, vom Geschädigten selber mit eigenen Mitteln auszuführen.
+
+### Art. 55 <a id="art-55"></a>
+
+Ausschlüsse
+
+<sup>1</sup> Nicht berücksichtigt werden Schäden: a. an Kulturland, welches im Eigentum oder in der Unterhaltspflicht des Bundes oder des Kantons steht. Berücksichtigt werden dagegen Schäden an landwirtschaftlichen Kulturen, sofern das Land an Dritte verpachtet ist; b. auf Alpen und an Waldungen; c. an Wuhrungen von Runsen, Bächen, Flüssen und Seen; d. die auf fehlerhafte Wuhrpflicht oder Wuhrunterhaltspflicht sowie auf fehlerhafte Kanalisation oder nicht sachgemässe Veränderungen von Wasserläufen, auf Bruch oder Undichtheit von Wasserleitungen, auf künstliche Stauungen oder auf sonstige fehlerhafte Werkanlagen zurückzuführen sind; e. die einen in der Verordnung festgelegten Mindestbetrag nicht übersteigen.
+
+<sup>2</sup> Nicht vergütet werden ausserdem Aufwendungen für schadenverhütende Massnahmen.
+
+### Art. 56 <a id="art-56"></a>
+
+Ansatz der Entschädigung
+
+<sup>1</sup> Der Kulturschadenfonds richtet in Ergänzung der Leistungen des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden Entschädigungen von höchstens 80 Prozent des Schadens aus. Zusammen mit
 
 ## V D/1
 
-## anderen Leistungen, einschliesslich der Leistungen des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden, darf die Gesamtentschädigung 90 Prozent des Schadens nicht übersteigen. 2 Die gesetzlichen oder vertraglichen Leistungen Dritter gehen denjenigen des Fonds vor.
+anderen Leistungen, einschliesslich der Leistungen des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden, darf die Gesamtentschädigung 90 Prozent des Schadens nicht übersteigen.
 
-### Art. 57 Finanzierung, Haftung 1 Dem Kulturschadenfonds fliessen zu: a. ein jährlicher Beitrag der Gebäudeversicherung von 1–3 Rappen je 1000 Franken Gebäudeversicherungssumme; der Regierungsrat bestimmt aufgrund der vorhandenen Fondsreserven den jeweiligen Beitragsansatz; b. ein jährlicher Beitrag des Kantons von 30 Prozent des von der Gebäudeversicherung gemäss Buchstabe a geleisteten Beitrages; c. die Zinsen des Fondsvermögens und der Schadenreserven; d. die Überschüsse der Betriebsrechnung sowie allfällige andere Zuwendungen. 2 Sind zufolge von Katastrophenfällen die Fondsreserven stark reduziert worden, so kann der Regierungsrat den Beitrag gemäss Absatz 1 Buchstabe b auf bestimmte Zeit angemessen erhöhen. 3 Für die Verbindlichkeit des Kulturschadenfonds haftet nur sein Vermögen. <a id="art-57"></a>
+<sup>2</sup> Die gesetzlichen oder vertraglichen Leistungen Dritter gehen denjenigen des Fonds vor.
+
+### Art. 57 <a id="art-57"></a>
+
+Finanzierung, Haftung
+
+<sup>1</sup> Dem Kulturschadenfonds fliessen zu: a. ein jährlicher Beitrag der Gebäudeversicherung von 1–3 Rappen je 1000 Franken Gebäudeversicherungssumme; der Regierungsrat bestimmt aufgrund der vorhandenen Fondsreserven den jeweiligen Beitragsansatz; b. ein jährlicher Beitrag des Kantons von 30 Prozent des von der Gebäudeversicherung gemäss Buchstabe a geleisteten Beitrages; c. die Zinsen des Fondsvermögens und der Schadenreserven; d. die Überschüsse der Betriebsrechnung sowie allfällige andere Zuwendungen.
+
+<sup>2</sup> Sind zufolge von Katastrophenfällen die Fondsreserven stark reduziert worden, so kann der Regierungsrat den Beitrag gemäss Absatz 1 Buchstabe b auf bestimmte Zeit angemessen erhöhen.
+
+<sup>3</sup> Für die Verbindlichkeit des Kulturschadenfonds haftet nur sein Vermögen.
 
 ## V. Rechtsschutz
 
-### Art. 58 Verwaltungsrechtspflege 1 Gegen Verfügungen der Geschäftsleitung kann binnen 30 Tagen bei der Verwaltungskommission Beschwerde erhoben werden. 2 Das Verfahren vor der Verwaltungskommission ist kostenlos. 3 Entscheide der Verwaltungskommission unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht. 4 Über die Höhe der Entschädigungen des Kulturschadenfonds entscheidet die Verwaltungskommission endgültig. <a id="art-58"></a>
+### Art. 58* <a id="art-58"></a>
 
-### Art. 59 Zivilrechtspflege Ansprüche aus privaten Versicherungsverträgen mit der Sachversicherung und Ersatzansprüche sind beim Zivilrichter geltend zu machen. <a id="art-59"></a>
+Verwaltungsrechtspflege
+
+<sup>1</sup> Gegen Verfügungen der Geschäftsleitung kann binnen 30 Tagen bei der Verwaltungskommission Beschwerde erhoben werden.
+
+<sup>2</sup> Das Verfahren vor der Verwaltungskommission ist kostenlos.
+
+<sup>3</sup> Entscheide der Verwaltungskommission unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht.
+
+<sup>4</sup> . . . . . .**
+
+### Art. 59 <a id="art-59"></a>
+
+Zivilrechtspflege
+
+Ansprüche aus privaten Versicherungsverträgen mit der Sachversicherung und Ersatzansprüche sind beim Zivilrichter geltend zu machen.
 
 ## V D/1
 
 ## VI. Schlussbestimmungen
 
-### Art. 60 Aufhebung und Änderung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden Erlasse aufgehoben, insbesondere das Gesetz vom 21. Mai 1978 über die Kantonale Sachversicherung sowie das Gesetz vom 2. Mai 1915 und vom 5. Mai 1918 betreffend die Feuerversicherung durch Privatgesellschaften. <a id="art-60"></a>
+### Art. 60 <a id="art-60"></a>
 
-### Art. 61 Inkrafttreten Der Regierungsrat setzt das Inkrafttreten fest. <a id="art-61"></a>
+Aufhebung und Änderung bisherigen Rechts
 
-## Datum des Inkrafttretens: 1. Januar 1995[^datum_des_inkrafttretens_1_januar_19951-1]
+Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden Erlasse aufgehoben, insbesondere das Gesetz vom 21. Mai 1978 über die Kantonale Sachversicherung sowie das Gesetz vom 2. Mai 1915 und vom 5. Mai 1918 betreffend die Feuerversicherung durch Privatgesellschaften.
 
-[^datum_des_inkrafttretens_1_januar_19951-1]: B RR 18. April 1994 7.5.2006–30/31
+### Art. 61 <a id="art-61"></a>
+
+Inkrafttreten
+
+Der Regierungsrat setzt das Inkrafttreten fest.
+
+Datum des Inkrafttretens: 1. Januar 1995[^art_61-1]
+
+[^art_61-1]: B RR 18. April 1994 1.7.2008–33
