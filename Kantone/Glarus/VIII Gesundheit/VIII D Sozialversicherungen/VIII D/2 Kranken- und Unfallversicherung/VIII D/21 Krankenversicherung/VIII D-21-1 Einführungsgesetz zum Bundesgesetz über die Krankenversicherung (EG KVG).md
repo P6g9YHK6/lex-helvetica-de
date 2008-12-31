@@ -4,7 +4,7 @@ nr: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.1"
-version_date: "2008-01-01"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "2015-05-03"
 in_force_since: "2003-01-01"
@@ -247,19 +247,21 @@ Kanton Glarus
 
 ### 2 Gegen Einspracheentscheide der zuständigen kantonalen Verwaltungsbehörde kann binnen 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
 
-#### Art. 37 Verwaltungsgericht als Versicherungsgericht <a id="art-37"></a>
+#### Art. 37* Verwaltungsgericht als Versicherungsgericht <a id="art-37"></a>
 
-### 1 Das Verwaltungsgericht beurteilt als kantonales Versicherungsgericht Streitigkeiten zwischen Krankenversicherern und Versicherten, Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung sowie alle übrigen Streitigkeiten aus der Anwendung des Bundesgesetzes über die Krankenversicherung, soweit dieses hiefür keine andere Behörde vorsieht.
+### 1 Das Verwaltungsgericht beurteilt als kantonales Versicherungsgericht Streitigkeiten zwischen Krankenversicherern und Versicherten sowie alle übrigen Streitigkeiten aus der Anwendung des Bundesgesetzes über die Krankenversicherung, soweit dieses hiefür keine andere Behörde vorsieht.
 
 ### 2 Das Verfahren richtet sich in erster Linie nach den besonderen Verfahrensbestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (Art. 56ff. ATSG). Subsidiär sind die Bestimmungen des Verwaltungsrechtspflegegesetzes anwendbar.
 
-#### Art. 38 Kantonales Schiedsgericht <a id="art-38"></a>
+#### Art. 37<sup>a</sup> Zivilrichter Streitigkeiten aus Zusatzversicherung zur Krankenversicherung beurteilen die nach der Zivilprozessordnung des Kantons Glarus vom 6. Mai 2001 zuständigen Instanzen unter Ausschluss des Vermittlungsverfahrens und im Übrigen nach Massgabe von Artikel 85 des Bundesgesetzes betreffend die Aufsicht über die privaten Versicherungseinrichtungen (Versicherungsaufsichtsgesetz) vom 23. Juni 1978. <a id="art-37a"></a>
+
+## VIII D/21/1
+
+### Art. 38 Kantonales Schiedsgericht <a id="art-38"></a>
 
 ### 1 Das Schiedsgericht beurteilt Streitigkeiten zwischen Versicherern und Leistungserbringern sowie über die Ablehnung von Vertrauensärzten (Art. 89 KVG).
 
 ### 2 Das Schiedsgericht besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzenden und je zwei Vertretern der Versicherer und der betroffenen Leistungserbringer als Schiedsrichter, die im Kanton nicht stimmberechtigt sein müssen.
-
-## VIII D/21/1
 
 ### 3 Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder[^3_der_verwaltungsgerichtspräsident_ernen-1].
 
@@ -281,6 +283,24 @@ Kanton Glarus
 
 ## Datum des Inkrafttretens: 1. Januar 2007 (Art. 27, 31 und 40 per 1. Januar 2008)[^datum_des_inkrafttretens_1_januar_2007_a-1]
 
-[^datum_des_inkrafttretens_1_januar_2007_a-1]: B RR vom 19. Dezember 2006 und 27. November 2007 1.7. 2007–32
+[^datum_des_inkrafttretens_1_januar_2007_a-1]: B RR vom 19. Dezember 2006 und 27. November 2007 1.7. 2008–33
+
+## VIII D/21/1
 
 ## Änderungen des Einführungsgesetzes
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 320)
+
+### Art. 5 Abs. 2 und 3, 9 Abs. 3, 30 Abs. 2 in Kraft ab 1. Januar 2008; <a id="art-5"></a>
+
+Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 322 (Kantonalisierung Sozial- und Vormundschaftswesen)
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 325)
+
+### Art. 15 Abs. 3 (+), Art. 31 in Kraft ab 1. Januar 2008 (NFA) <a id="art-15"></a>
+
+LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 519)
+
+### Art. 37 Abs. 2, 37<sup>a</sup> (n) in Kraft ab 1. Januar 2009 (Rechtsweggarantie; <a id="art-37"></a>
+
+B über das Inkrafttreten: RR 16. Dezember 2008); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III

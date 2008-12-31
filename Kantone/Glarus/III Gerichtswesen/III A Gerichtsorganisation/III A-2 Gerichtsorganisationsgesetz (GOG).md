@@ -4,7 +4,7 @@ nr: "III A/2"
 title: "Gerichtsorganisationsgesetz"
 short: "GOG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-A.2"
-version_date: "2007-05-06"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "2021-09-05"
 in_force_since: "2003-05-04"
@@ -197,7 +197,7 @@ Kanton Glarus
 
 ### 1 Der Präsident der beiden Zivilkammern ist als Einzelrichter zuständig für: a. Strafverfügungen bei Übertretungen, unter Vorbehalt der Zuständigkeiten der Gemeindevorsteherschaften nach dem Gemeindegesetz[^1_der_präsident_der_beiden_zivilkammern_-1] sowie von Bundesinstanzen;
 
-[^1_der_präsident_der_beiden_zivilkammern_-1]: GS II E/2 ** Aufgehoben LG 6. Mai 2001 per 1. Januar 2002 7.5.2006–30/31
+[^1_der_präsident_der_beiden_zivilkammern_-1]: GS II E/2 ** Aufgehoben LG 6. Mai 2001 per 1. Januar 2002 1.7.2008–33
 
 ## b. Zivilsachen, die ihm nach Gesetz übertragen sind; c. . . . . . .**
 
@@ -227,33 +227,33 @@ Kanton Glarus
 
 ### Bestand und Konstituierung des Verwaltungsgerichtes
 
-#### Art. 17 <a id="art-17"></a>
+#### Art. 17* <a id="art-17"></a>
 
 ### 1 Das Verwaltungsgericht besteht aus dem Präsidenten und acht Richtern.
 
-### 2 Es umfasst zwei Kammern, denen der Präsident, je ein Vizepräsident und je drei Richter angehören.
+### 2 Es bildet zwei Kammern, denen der Präsident, je ein Vizepräsident und je drei Richter zugeteilt werden.
 
-### 3 Der Präsident und die Verwaltungsrichter bestimmen die Besetzung der beiden Kammern und wählen für jede einen Vizepräsidenten.
+### 3 . . . . . .**
 
-#### Zuständigkeit des Verwaltungsgerichtes als Gesamtgericht
+#### Gesamtgericht
 
-##### Art. 18 Das Verwaltungsgericht tagt als Gesamtgericht, um: a. Angelegenheiten zu erledigen, welche die Organisation oder die Verwaltung des Gerichtes betreffen; b. Fragen einer einheitlichen öffentlich-rechtlichen Rechtsprechung zu beraten; c. dem Gesamtgericht durch Gesetz zugewiesene Fragen zu entscheiden. <a id="art-18"></a>
+##### Art. 18* Das Verwaltungsgericht tagt als Gesamtgericht, um: a. Angelegenheiten zu erledigen, welche die Organisation oder die Verwaltung des Gerichtes betreffen; b. Fragen einer einheitlichen öffentlich-rechtlichen Rechtsprechung zu beraten; c. dem Gesamtgericht durch Gesetz zugewiesene Fragen zu entscheiden. <a id="art-18"></a>
 
-#### Zuständigkeit der Kammern des Verwaltungsgerichtes
+#### Kammern des Verwaltungsgerichts; Verwaltungsgerichtspräsident
 
-##### Art. 19 <a id="art-19"></a>
+##### Art. 19* <a id="art-19"></a>
 
-### 1 Die beiden Kammern des Verwaltungsgerichtes beurteilen öffentlich-rechtliche Streitigkeiten als einzige oder letzte Instanz nach Massgabe des Gesetzes über die Verwaltungsrechtspflege[^1_die_beiden_kammern_des_verwaltungsgeri-1] und anderer öffentlich-rechtlicher Vorschriften.
-
-[^1_die_beiden_kammern_des_verwaltungsgeri-1]: GS III G/1
+### 1 Die beiden Kammern des Verwaltungsgerichts beurteilen als einzige oder letzte Instanz die Streitigkeiten, welche nicht dem Gesamtgericht oder dem Einzelrichter vorbehalten sind in der Besetzung mit drei Richtern.
 
 ### 2 Der Verwaltungsgerichtspräsident verteilt die Geschäfte auf die beiden Kammern.
 
 ## III A/2
 
-### Verwaltungsunabhängige Rekurskommissionen
+### 3 Der Verwaltungsgerichtspräsident entscheidet als Einzelrichter in den von der Gesetzgebung ausdrücklich vorgesehenen Fällen.
 
-#### Art. 20 <a id="art-20"></a>
+#### Verwaltungsunabhängige Rekurskommissionen
+
+##### Art. 20 <a id="art-20"></a>
 
 ### 1 Die verwaltungsunabhängigen Rekurskommissionen werden nach Gesetz bestellt.
 
@@ -291,19 +291,19 @@ Kanton Glarus
 
 ### 2 . . . . . .**
 
-#### Verwaltungsgericht
-
-##### Art. 25 Die beiden Kammern des Verwaltungsgerichtes ergänzen sich gegenseitig. <a id="art-25"></a>
-
 ## III A/2
+
+### Verwaltungsgericht
+
+#### Art. 25 Die beiden Kammern des Verwaltungsgerichtes ergänzen sich gegenseitig. <a id="art-25"></a>
 
 ### Gerichtspräsidenten
 
-#### Art. 26 <a id="art-26"></a>
+#### Art. 26* <a id="art-26"></a>
 
 ### 1 Der Obergerichtspräsident wird durch den Vizepräsidenten des Obergerichtes vertreten.
 
-### 2 Der Verwaltungsgerichtspräsident wird durch den Vizepräsidenten der betreffenden Kammer vertreten, als Vorsteher des Gesamtgerichtes durch den amtsälteren Vizepräsidenten.
+### 2 Der Verwaltungsgerichtspräsident wird durch den Vizepräsidenten oder das amtsälteste Mitglied der betreffenden Kammer, als Vorsteher des Gesamtgerichts oder als Einzelrichter durch einen der Vizepräsidenten vertreten.
 
 ### 3 Die Kantonsgerichtspräsidenten vertreten sich als Kammervorsteher wie auch als Einzelrichter gegenseitig. Als Kammervorsteher können sie sich auch durch den Vizepräsidenten der betreffenden Kammer vertreten lassen, als Einzelrichter durch die Vizepräsidenten jener Kammern, denen sie vorstehen.
 
@@ -327,9 +327,11 @@ Kanton Glarus
 
 ### 1 Die Gerichte müssen stets vollständig und in derselben Sache gleich besetzt sein.
 
-### 2 Scheidet ein Richter aus dem Amt aus oder ist seine weitere Mitwirkung im Hinblick auf die Behandlung eines Falles innert Frist unmöglich, so gelten die Bestimmungen über die Gerichtsergänzung und die Stellvertretung. Der beigezogene Richter ist über den bisherigen Gang des Verfahrens in allen Teilen zu orientieren.
+### 2 Scheidet ein Richter aus dem Amt aus oder ist seine weitere Mitwirkung im Hinblick auf die Behandlung eines Falles innert Frist unmöglich, so gelten die Bestimmungen über die 
 
 ## III A/2
+
+## Gerichtsergänzung und die Stellvertretung. Der beigezogene Richter ist über den bisherigen Gang des Verfahrens in allen Teilen zu orientieren.
 
 ### Geschäftsleitung
 
@@ -367,13 +369,13 @@ Kanton Glarus
 
 ### 4 Wird ein Entscheid an das Obergericht weitergezogen, so kann dort nicht der gleiche Gerichtsschreiber wie in der Vorinstanz amten.
 
-#### Amtssprache
+## III A/2
 
-##### Art. 36 <a id="art-36"></a>
+### Amtssprache
+
+#### Art. 36 <a id="art-36"></a>
 
 ### 1 Die Gerichtssprache ist Deutsch. Fremdsprachige Eingaben können zur Übersetzung zurückgewiesen werden.
-
-## III A/2
 
 ### 2 Die Anwälte müssen sich stets der deutschen Sprache bedienen.
 
@@ -407,9 +409,11 @@ Kanton Glarus
 
 ### 2 Nicht öffentlich sind Prozesse in Familienrechtssachen, Verhandlungen und Prozesse in Jugendstrafsachen sowie Verhandlungen vor Verwaltungsgericht in Vormundschafts- und Fürsorgesachen sowie in steuer- und dienstrechtlichen Angelegenheiten.
 
-### 3 Das Gericht kann die Öffentlichkeit zudem aus wichtigen Gründen ausschliessen, namentlich wenn dies zum Schutze der öffentlichen Ordnung und der Sittlichkeit oder der Persönlichkeitsrechte der Beteiligten erforderlich ist.
+### 3 Das Gericht kann die Öffentlichkeit zudem aus wichtigen Gründen ausschliessen, namentlich wenn dies zum Schutze 
 
 ## III A/2
+
+## der öffentlichen Ordnung und der Sittlichkeit oder der Persönlichkeitsrechte der Beteiligten erforderlich ist.
 
 ### Verfahrensdisziplin
 
@@ -449,13 +453,13 @@ Kanton Glarus
 
 ### 2 Die Richter sind verpflichtet, bei allen Abstimmungen ihre Stimme abzugeben. Die Mehrheit der Stimmen entscheidet.
 
-#### Gerichtsferien
+## III A/2
 
-##### Art. 45* <a id="art-45"></a>
+### Gerichtsferien
+
+#### Art. 45* <a id="art-45"></a>
 
 ### 1 Die Gerichtsferien dauern vom 15. Juli bis und mit 15. August und vom 18. Dezember bis und mit 2. Januar.
-
-## III A/2
 
 ### 2 Die Wirkungen der Gerichtsferien richten sich nach den einzelnen Verfahrensordnungen.
 
@@ -493,9 +497,9 @@ Kanton Glarus
 
 ### 2 Die Beschwerde ist schriftlich einzureichen und hat Antrag sowie Begründung zu enthalten. Erweist sie sich nicht sofort als unbegründet, so wird sie der unterstellten Behörde oder dem Amt zur Vernehmlassung unterbreitet. Der Sachverhalt ist von Amtes wegen abzuklären.
 
-### 3 Die Anhebung einer Aufsichtsbeschwerde ersetzt die Ergreifung sonstiger Rechtsmittel nicht.
-
 ## III A/2
+
+### 3 Die Anhebung einer Aufsichtsbeschwerde ersetzt die Ergreifung sonstiger Rechtsmittel nicht.
 
 ## I. Verwaltungskommission der Gerichte
 
@@ -529,11 +533,9 @@ Kanton Glarus
 
 ### 3 Die Vorbereitung von Gesetzesvorschlägen und von Vernehmlassungen erfolgt in der Regel durch die im betreffenden Sachgebiet tätigen Gerichte und Kammern oder deren Präsidenten. Erforderlichenfalls stellt die Verwaltungskommission der Gerichte den zuständigen Behörden von sich aus Anträge; will dies ein Gericht selbstständig tun, so hat es ihr vorgängig vom Inhalt der Anträge Kenntnis zu geben.
 
-### 4 Weicht das vom Regierungsrat dem Landrat unterbreitete Budget oder die Rechnung vom Vorentwurf der Verwaltungskommission der Gerichte ab, so kann diese dem Landrat von
-
 ## III A/2
 
-## sich aus eine schriftliche Stellungnahme zukommen lassen und an der Beratung im Landrat teilnehmen.
+### 4 Der Landrat und seine Kommissionen können eine Vertretung der Verwaltungskommission der Gerichte zur Beratung von Voranschlag und Rechnung oder anderer Geschäfte beiziehen. Weicht das vom Regierungsrat dem Landrat unterbreitete Budget oder die Rechnung vom Vorentwurf der Verwaltungskommission der Gerichte ab, so kann diese dem Landrat von sich aus eine schriftliche Stellungnahme zukommen lassen und an der Beratung im Landrat teilnehmen.
 
 ### 5 Die Verwaltungskommission der Gerichte erfüllt die ihr sonst durch Gesetz übertragenen Aufgaben und kann weitere die Gerichtsverwaltung betreffende Fragen behandeln.
 
@@ -567,9 +569,11 @@ Kanton Glarus
 
 ### 1 Das Verhöramt besteht aus zwei Verhörrichtern, einem Verhörschreiber und dem erforderlichen Kanzlei- und Gefängnispersonal. Einer der beiden Verhörrichter wird von der Verwaltungskommission der Gerichte als Vorsteher des Verhöramtes bezeichnet.
 
-### 2 Die Verwaltungskommission der Gerichte kann in besonderen Fällen oder für beschränkte Zeit ausserordentliche Verhörrichter bezeichnen, und sie kann dem Verhörschreiber für verhörrichterlich delegierte Fälle untersuchungsrichterliche Kompetenzen, ausgenommen den Erlass von Strafmandaten, übertragen.
+### 2 Die Verwaltungskommission der Gerichte kann in besonderen Fällen oder für beschränkte Zeit ausserordentliche Verhörrichter bezeichnen, und sie kann dem Verhörschreiber für 
 
 ## III A/2
+
+## verhörrichterlich delegierte Fälle untersuchungsrichterliche Kompetenzen, ausgenommen den Erlass von Strafmandaten, übertragen.
 
 ### Aufgabe
 
@@ -599,17 +603,17 @@ Kanton Glarus
 
 ### 1 Der Staatsanwalt vertritt in den vom Gesetz vorgesehenen Fällen die Anklage vor Gericht und erfüllt die weiteren Aufgaben, welche ihm durch die Strafprozessordnung[^1_der_staatsanwalt_vertritt_in_den_vom_g-1] übertragen sind.
 
-[^1_der_staatsanwalt_vertritt_in_den_vom_g-1]: GS III F/1 1.7.2007–32
+[^1_der_staatsanwalt_vertritt_in_den_vom_g-1]: GS III F/1 1.7.2008–33
 
 ### 2 Er steht unter der Aufsicht der Strafkammer des Kantonsgerichtes, welche in Ausstands- und Verhinderungsfällen auch die Stellvertretung bezeichnet. In besonderen Fällen können für die Stellvertretung nicht stimmberechtigte Personen beigezogen werden.
 
-#### Öffentliche Verteidiger
+## III A/2
 
-##### Art. 60* <a id="art-60"></a>
+### Öffentliche Verteidiger
+
+#### Art. 60* <a id="art-60"></a>
 
 ### 1 Die öffentlichen Verteidiger haben die Vertretung des Angeschuldigten bzw. des Angeklagten in den vom Gesetz vorgesehenen Fällen zu übernehmen.
-
-## III A/2
 
 ### 2 Sie werden vom Kanton nach Massgabe der üblichen Ansätze für die berufsmässige Parteivertretung entschädigt.
 
@@ -675,7 +679,7 @@ Kanton Glarus
 
 ### 2 Der Zeuge hat Anspruch auf eine angemessene Entschädigung, einschliesslich einer Vergütung für allfälligen Verdienstausfall. Das Nähere wird in einem Reglement[^2_der_zeuge_hat_anspruch_auf_eine_angeme-1] der Verwaltungs-
 
-[^2_der_zeuge_hat_anspruch_auf_eine_angeme-1]: Zeugentarif, GS III A/6 7.5. 2006–30/31
+[^2_der_zeuge_hat_anspruch_auf_eine_angeme-1]: Zeugentarif, GS III A/6 1.7.2008–33
 
 ## kommission der Gerichte geordnet.
 
@@ -735,9 +739,7 @@ Kanton Glarus
 
 ### 2 Die Bestimmungen des Gerichtsorganisationsgesetzes vom
 
-### 2. Mai 1965 über die Gebühren bleiben bis zur Neuordnung insoweit in Kraft, als sie nicht in Widerspruch zu diesem Gesetz stehen.[^2_mai_1965_über_die_gebühren_bleiben_bis-1]
-
-[^2_mai_1965_über_die_gebühren_bleiben_bis-1]: Gebühren geregelt in: V vom 12. Februar 1992 über die amtlichen Kosten im Zivil- und Strafprozess; GS III A/5, in Kraft getreten auf den 1. März 1992 1.7.2007–32
+### 2. Mai 1965 über die Gebühren bleiben bis zur Neuordnung insoweit in Kraft, als sie nicht in Widerspruch zu diesem Gesetz stehen.
 
 ### 3 Im Übrigen wird das Gerichtsorganisationsgesetz vom 2. Mai
 
@@ -763,14 +765,6 @@ Kanton Glarus
 
 ## III A/2
 
-LG 6. Mai 2001 (SBE 8. Bd. Heft 1 S. 83)
-
-### Art. 14 Abs. 1 Bst. b und c (+), 16 Abs. 1 Bst. b, (2) <a id="art-14"></a>
-
-und 3 (n), 31, 40 Abs. 1 Bst. d (n), 45 Abs.1 in Kraft ab
-
-- 1. Januar 2002 (ZPO, GS III C/1, Art. 360 Bst. a)
-
 LG 5. Mai 2002 (SBE 8. Bd. Heft 4 S. 234)
 
 ### Art. 65, 66–72 (+) in Kraft ab 1. Juli 2002 (Anwalts- <a id="art-65"></a>
@@ -793,7 +787,7 @@ LG 2. Mai 2004 (SBE 9. Bd. Heft 2 S. 123)
 
 ### Art. 3 Abs. 2 und 4 (+), 3<sup>a</sup> (n), 3<sup>b</sup> (n), 3<sup>c</sup> (n), 9 Abs. 3, 52 <a id="art-3"></a>
 
-Abs. 2, 3, 4 (n) und 5 (n), Titel M., Art. 59 Abs. 2, 60 in Kraft ab LG 2006 (Regierungs- und Verwaltungsorganisationsgesetz, GS II A/3/2, Art. 33 Bst. b)
+Abs. 2, 3, (4 [n]) und 5 (n), Titel M., Art. 59 Abs. 2, 60 in Kraft ab LG 2006 (Regierungs- und Verwaltungsorganisationsgesetz, GS II A/3/2, Art. 33 Bst. b)
 
 LG 7. Mai 2006 (SBE 10. Bd. Heft 1 S. 23)
 
@@ -806,3 +800,21 @@ LG 6. Mai 2007 (SBE 10. Bd. Heft 4 S. 260)
 ### Art. 62 in Kraft ab sofort (Ersatz dringlicher B LR <a id="art-62"></a>
 
 vom 24. Januar 2007)
+
+LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 514)
+
+### Art. 17 Abs. 2 und 3 (+), 18 Marginalie, 19 Marginalie, <a id="art-17"></a>
+
+Abs. 1 und 3 (n), 26 Abs. 2 in Kraft ab 1. Januar 2009
+
+| (Rechtsweggarantie); | Übergangsbestimmung | für |
+|---|---|---|
+
+laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
+
+| LG 3. Mai 2009 | (SBE | ) |
+|---|---|---|
+
+### Art. 52 Abs. 4 in Kraft ab 1. Januar 2011 (Finanz- <a id="art-52"></a>
+
+haushaltgesetz, GS VI A/1/2, 3. 5. 2009, Art. 86

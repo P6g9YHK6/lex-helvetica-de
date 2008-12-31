@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/31/3"
 title: "Verordnung über den Vollzug der Fischereigesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.3"
-version_date: "2006-05-07"
+version_date: "2009-01-01"
 type: "Verordnung"
 adopted: "2014-11-25"
 in_force_since: "2006-05-07"
@@ -26,57 +26,51 @@ Kanton Glarus
 
 ## I. Allgemeine Bestimmungen
 
-### Art. 1* Geltungsbereich Diese Verordnung regelt, gestützt auf das kantonale Fischereigesetz und die kantonale Verordnung über die Fischerei[^art_1-1], die zur Ausübung der Fischerei <a id="art-1"></a>
+### Art. 1* Geltungsbereich <a id="art-1"></a>
 
-[^art_1-1]: GS VI E/31/1; VI E/31/2 7.5.2006–30/31
+### 1 Diese Verordnung regelt, gestützt auf das kantonale Fischereigesetz und die kantonale Verordnung über die Fischerei[^1_diese_verordnung_regelt_gestützt_auf_d-1], die zur Ausübung der Fische-
 
-## auf dem Gebiet des Kantons Glarus notwendigen Einzelheiten.
+[^1_diese_verordnung_regelt_gestützt_auf_d-1]: GS VI E/31/1; VI E/31/2 1.7.2008–33
 
-### Art. 1<sup>a</sup> Departement für Bau und Umwelt Das Departement für Bau und Umwelt ist das zuständige Departement im Sinne des kantonalen Fischereigesetzes und der kantonalen Verordnung über die Fischerei. Es ist die zuständige kantonale Behörde im Sinne der Bundesgesetzgebung, soweit in der kantonalen Fischereigesetzgebung nichts anderes vorgesehen ist. <a id="art-1a"></a>
+## rei auf dem Gebiet des Kantons Glarus notwendigen Einzelheiten.
 
-### Art. 1<sup>b</sup> Jagd- und Fischereiverwaltung Die Jagd- und Fischereiverwaltung ist die zuständige kantonale Fischereibehörde im Sinne des kantonalen Fischereigesetzes und der kantonalen Verordnung über die Fischerei. <a id="art-1b"></a>
+### 2 Die Ausübung der Fischerei in den Konkordatsgewässern Walensee und Linthkanal ist in den Ausführungsbestimmungen über die Fischerei im Walensee und den Ausführungsbestimmungen über die Fischerei im Linthkanal geregelt.
 
-### Art. 2 Fangausübung <a id="art-2"></a>
+#### Art. 1<sup>a</sup> Departement für Bau und Umwelt Das Departement für Bau und Umwelt ist das zuständige Departement im Sinne des kantonalen Fischereigesetzes und der kantonalen Verordnung über die Fischerei. Es ist die zuständige kantonale Behörde im Sinne der Bundesgesetzgebung, soweit in der kantonalen Fischereigesetzgebung nichts anderes vorgesehen ist. <a id="art-1a"></a>
 
-### 1 Fische sind tiergerecht zu fangen und zu behandeln; insbesondere ist darauf zu achten, dass die Fische nur mit nassen Händen angefasst werden.
+#### Art. 1<sup>b</sup> Jagd- und Fischereiverwaltung Die Jagd- und Fischereiverwaltung ist die zuständige kantonale Fischereibehörde im Sinne des kantonalen Fischereigesetzes und der kantonalen Verordnung über die Fischerei. <a id="art-1b"></a>
 
-### 2 Fische dürfen nicht absichtlich an einer andern Körperstelle als am Maul gefangen werden. Fanggeräte wie der Klotz oder Rupfer oder andere in der Wirkung gleichkommende Gerätschaften dürfen nicht mitgeführt oder verwendet werden.
-
-### 3 Fische, die das Fangmindestmass nicht erreichen oder während der Schonzeit gefangen werden, sind sofort und mit aller Sorgfalt zurückzuversetzen.
+#### Art. 2* Fangausübung Bei der Fangausübung sind alle relevanten Bestimmungen des Tierschutzgesetzes des Bundes und dessen Verordnung zu befolgen. Insbesondere a. sind Fische tiergerecht zu fangen und zu behandeln; insbesondere ist darauf zu achten, dass die Fische nur mit nassen Händen angefasst werden; <a id="art-2"></a>
 
 ## VI E/31/3
 
-### 4 Die Lebensräume, Laichplätze, Jungtierbestände sowie die Vegetation sind vor Schädigung zu schützen.
-
-### 5 Verunreinigungen des Wassers und der Uferbereiche sind verboten.
-
-### 6 Die Fischereiberechtigten haben sich in unmittelbarer Nähe der Fanggerätschaften aufzuhalten. Das Bedienen der im Einsatz stehenden Fanggerätschaften anderer Fischereiberechtigter ist verboten; vorbehalten bleibt die Hilfe beim Anlanden von Fischen und in besonderen Situationen.
+## b. dürfen Fische nicht absichtlich an einer anderen Körperstelle als am Maul gefangen werden; Fanggeräte, wie der Klotz oder Rupfer oder andere in der Wirkung gleichkommende Gerätschaften dürfen nicht mitgeführt oder verwendet werden; c. sind als überlebensfähig beurteilte Fische, die das Fangmindestmass nicht erreichen oder während der Schonzeit gefangen werden, sofort und mit aller Sorgfalt zurückzuversetzen; d. sind die Lebensräume, Laichplätze, Jungtierbestände sowie die Vegetation vor Schädigung zu schützen; e. sind Verunreinigungen des Wassers und der Uferbereiche verboten; f. haben sich die Fischereiberechtigten in unmittelbarer Nähe der Fanggerätschaften aufzuhalten. Das Bedienen der im Einsatz stehenden Fanggerätschaften anderer Fischereiberechtigter ist verboten; vorbehalten bleibt die Hilfe beim Anlanden von Fischen und in besonderen Situationen.
 
 ## II. Fanggerätschaften
 
 ### Art. 3 Angelruten Jahres-, Jugend- und Ferienpatente berechtigen zur Flug-, Grund-, Zapfen- und Spinnfischerei mit höchstens einer von Hand geführten Angelrute mit einem einzigen Köder sowie zur Hegenenfischerei im Klöntalersee. <a id="art-3"></a>
 
-### Art. 4 Angeln/Fanghaken <a id="art-4"></a>
+### Art. 4* Angeln/Fanghaken <a id="art-4"></a>
 
 ### 1 Zur Ausübung der Fischerei dürfen verwendet werden: a. Angeln ohne Widerhaken; b. Fangsysteme bis zu drei einfachen Angeln oder bis zu drei Dreiangeln ohne Widerhaken.
 
-### 2 Für das Fischen mit der Fliege oder mit der Nymphe ist die Verwendung von Angeln mit Widerhaken gestattet.
+### 2 . . . . . .**
 
-#### Art. 5 Hegenenfischerei <a id="art-5"></a>
+#### Art. 5* Hegenenfischerei <a id="art-5"></a>
 
-### 1 Die Hegenenfischerei ist nur im Klöntalersee mit höchstens fünf Seitenschnüren mit je einer einfachen Angel mit Widerhaken gestattet.
+### 1 Die Hegenenfischerei ist nur im Klöntalersee mit höchstens fünf Seitenschnüren mit je einer einfachen Angel ohne Widerhaken gestattet.
 
 ### 2 Die Angeln der Hegenen dürfen nur mit künstlichen oder natürlichen Insekten oder deren Larven, Maden oder mit Schlüchli bestückt werden.
 
 ### 3 Während der Ausübung der Hegenenfischerei darf keine zusätzliche Freiangel oder patentpflichtige Angelrute verwendet werden.
 
-#### Art. 6 Hilfsgerät Als Hilfsgerät darf ein Feumer verwendet werden. Ebenfalls erlaubt ist die Verwendung eines Echolotes. <a id="art-6"></a>
+## VI E/31/3
 
-#### Art. 7 Schwimmeinrichtungen/Beschwerungen <a id="art-7"></a>
+### Art. 6 Hilfsgerät Als Hilfsgerät darf ein Feumer verwendet werden. Ebenfalls erlaubt ist die Verwendung eines Echolotes. <a id="art-6"></a>
+
+### Art. 7 Schwimmeinrichtungen/Beschwerungen <a id="art-7"></a>
 
 ### 1 Zur Ausübung der Fischerei sind nur Schwimmeinrichtungen und/oder Beschwerungen erlaubt, die nicht am Ende der Schnur montiert sind.
-
-## VI E/31/3
 
 ### 2 Für die Hegenenfischerei ist eine Beschwerung am Ende der Schnur gestattet.
 
@@ -98,33 +92,29 @@ Kanton Glarus
 
 ### 3 Die Hälterung lebender Köderfische ist so zu handhaben, dass Schäden und Leiden sowie zu hohe Fischdichten und ungünstige Wasserwerte, insbesondere bei der Temperatur und beim Sauerstoffgehalt, vermieden werden.
 
+## VI E/31/3
+
 ### 4 Der Transport von toten und lebenden Köderfischen zum Wasser hin oder vom Wasser weg ist verboten.
 
 #### Art. 10* Erlaubte Köder <a id="art-10"></a>
 
 ### 1 In allen Gewässern dürfen zum Fischfang als Köder tote Köderfische, lebende oder tote, natürliche oder künstliche Würmer, Maden, Insekten und deren Larven, Lebensmittel sowie Spinner, Löffel, Wobbler oder ähnliche Köderimitationen verwendet werden.
 
-## VI E/31/3
+### 2 Die Verwendung lebender Köderfische ist grundsätzlich und für jede Fangmethode verboten.
 
-### 2 Die Verwendung lebender Köderfische ist grundsätzlich verboten. Dies gilt ebenso für die Schleppangelfischerei oder andere bewegte Fangmethoden und -gerätschaften.
+### 3 Es dürfen nur tote Köderfische verwendet werden, deren Art im befischten Gewässer natürlicherweise vorkommt, aus diesem Gewässer stammt und keinen Schonbestimmungen unterliegt.
 
-### 3 Die Verwendung lebender Köderfische ist in folgenden Gewässern sowie gemäss nachstehenden Bedingungen erlaubt: a. Tankgräben, Näfels, während der ganzen Fischereisaison; b. Turbenlöcher, Bilten, während der ganzen Fischereisaison; c. Jenny-Weiher, Niederurnen, während der ganzen Fischereisaison; d. Obersee, Näfels, während der ganzen Fischereisaison; e. Klöntalersee, Klöntal, während der Monate Juli bis und mit Oktober in verkrauteten Gewässerteilen.
-
-### 4 Lebende Köderfische dürfen nur am Maul befestigt werden. Nach deren Verwendung sind verletzte oder nur beschränkt lebensfähige Köderfische sofort zu töten.
-
-### 5 Es dürfen nur Köderfische verwendet werden, deren Art im befischten Gewässer natürlicherweise vorkommt, aus diesem Gewässer stammt und keinen Schonbestimmungen unterliegt.
-
-### 6 Jegliches Anfüttern von Fischen in öffentlichen Gewässern ist untersagt.
+### 4 Jegliches Anfüttern von Fischen in öffentlichen Gewässern ist untersagt.
 
 ## IV. Schutzbestimmungen
 
 ### Art. 11 Schongebiete In nachstehenden Schongebieten ist die Ausübung der Angelfischerei während des ganzen Jahres verboten: a. im Mettlenseeli in Netstal, inkl. beider Ausläufe bis zur nördlichen Grenze des Mettlengutes und Fohrenbach (Gebiet der kantonalen Fischbrutanstalt); b. im Quellbach in Oberurnen, vom Ursprung bis zur Verbotstafel; c. im Seegraben im Gäsi, vom Ursprung bis zur Einmündung in den Walensee; d. im Rosenbordgraben in Niederurnen, vom Ursprung bis zur Einmündung in die Rauti; e. im Allmeindbach in Leuggelbach, vom sog. Ruebstein bis zur Einmündung in den Vorbach. <a id="art-11"></a>
 
-### Art. 12 Zeitlich beschränktes Verbot In der Linth, von der Wuhrtanne der ehemaligen Firma Jenny & Co., Spinnerei und Weberei, Mollis, an, auf einer Strecke von 200 m abwärts, ist die Fischerei zusätzlich zur normalen Schonzeit im Monat September verboten. <a id="art-12"></a>
-
-## VI E/31/3
+### Art. 12** . . . . . . <a id="art-12"></a>
 
 ### Art. 13 Zeitliches Verbot Die Ausübung der Fischerei ist verboten: a. während der Sommerzeit: von 23.00–04.00 Uhr; b. während der übrigen Zeit: von 20.00–06.00 Uhr. <a id="art-13"></a>
+
+## VI E/31/3
 
 ### Art. 14 Fangzeiten Es gelten unter Beachtung örtlicher oder zeitlicher Einschränkungen folgende Fangzeiten: a. Vom 1. Mai bis 30. September: alle Bergseen inklusive allen Zuflüssen, Meerenbach, Mürtschenbach, Sulzbach, Brändenbach (Schwändital), Klön (mit allen Zuflüssen), Niedernbach, Stauweiher des EW Schwanden, Auernbach, Übelbach, Mühlebach (Engi), Krauchbach, Fätschbach (ohne Staubecken Urnerboden), Brummbach und Sandbach mit Zuflüssen; b. Klöntalersee, Talalpsee und Oberblegisee während des ganzen Jahres; c. In allen in den Absätzen 1 und 2 nicht aufgeführten Gewässern vom <a id="art-14"></a>
 
@@ -136,17 +126,17 @@ Kanton Glarus
 
 ### 2 Im Oberblegisee ist die Schonzeit für Hechte bis auf weiteres aufgehoben.
 
-#### Art. 16 Schonmasse <a id="art-16"></a>
+#### Art. 16* Schonmasse <a id="art-16"></a>
 
-### 1 Für die einzelnen Fischarten gelten folgende Schonmasse: a. Forellen aus den Bächen inkl. Tankgräben 25 cm b. Forellen aus dem Klöntalersee 35 cm c. Forellen aus allen andern Seen 30 cm d. Kanadische Seeforelle (Salvelinus namaycush) aus Bergseen 30 cm e. Felchen 25 cm f. Äsche 32 cm g. Hecht 45 cm h. Barsch (Relig, Egli) 15 cm
+### 1 Für die einzelnen Fischarten gelten folgende Schonmasse: a. Forellen aus den Fliessgewässern und den Tankgräben 25 cm b. Forellen aus dem Klöntalersee 35 cm c. Forellen aus allen andern Seen 30 cm d. Kanadische Seeforelle (Salvelinus namaycush) aus Bergseen 30 cm e. Felchen 25 cm f. Äsche 32 cm g. Hecht 45 cm h. Barsch (Relig, Egli) 15 cm
 
-### 2 Im Oberblegisee ist das Schonmass für Hechte aufgehoben.
+### 2 Im Oberblegisee und Obersee ist das Schonmass für Hechte aufgehoben.
 
 ### 3 Der Fang von Krebsen ist verboten.
 
-## VI E/31/3
+#### Art. 17 Messgeräte Jeder Fischer hat ein zuverlässiges Messgerät zur Ermittlung der Fischmasse mit sich zu führen. <a id="art-17"></a>
 
-### Art. 17 Messgeräte Jeder Fischer hat ein zuverlässiges Messgerät zur Ermittlung der Fischmasse mit sich zu führen. <a id="art-17"></a>
+## VI E/31/3
 
 ### Art. 18* Fangzahlbeschränkungen <a id="art-18"></a>
 
@@ -172,15 +162,17 @@ Kanton Glarus
 
 ### 6 Mit Ausnahme der Ferienpatente ist mit dem Lösen der Fischereipatente gleichzeitig eine Kaution von 50 Franken für die Fischfangstatistik zu hinterlegen. Nach termingerechter Rückgabe der Fischfangstatistik wird die Kaution von der Patentausgabestelle zurückerstattet; andernfalls verfällt sie dem Staate.
 
-## VI E/31/3
-
 ## Vl. Walensee und Linthkanal
 
 ### Art. 20 <a id="art-20"></a>
 
-### 1 Für den Walensee und den Linthkanal gelten ausschliesslich die Vorschriften der Übereinkunft vom 10. September 1993 zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee, der Ausführungsbestimmungen vom 5.November 1994 über die Ausübung der Fischerei im Walensee und der Ausführungsbestimmungen vom 5. November 1994 über die Ausübung der Fischerei im Linthkanal.[^1_für_den_walensee_und_den_linthkanal_ge-1]
+### 1 Für den Walensee und den Linthkanal gelten ausschliesslich die Vorschriften der Übereinkunft vom 10. September 1993 zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee, der Ausführungsbestimmungen vom 5.November 1994
 
-[^1_für_den_walensee_und_den_linthkanal_ge-1]: GS VI E/331/1; VI E/331/4; VI E/331/3
+## VI E/31/3
+
+## über die Ausübung der Fischerei im Walensee und der Ausführungsbestimmungen vom 5. November 1994 über die Ausübung der Fischerei im Linthkanal.[^über_die_ausübung_der_fischerei_im_walen-1]
+
+[^über_die_ausübung_der_fischerei_im_walen-1]: GS VI E/331/1; VI E/331/4; VI E/331/3
 
 ### 2 Die Fischereigrenze des Rautibaches beim Einlauf in den Linthkanal wird gebildet durch die Verbindung der Uferlinie des Linthkanals ober- und unterhalb der Mündung des Rautibaches quer über die Mündungsstelle desselben hinweg. Im Gewässerabschnitt der Rauti gelten die fischereigesetzlichen Bestimmungen des Kantons Glarus.
 
@@ -192,4 +184,4 @@ Kanton Glarus
 
 ## Datum des Inkrafttretens: 1. April 1998[^datum_des_inkrafttretens_1_april_19982-1]
 
-[^datum_des_inkrafttretens_1_april_19982-1]: B des RR vom 24. Februar 1998 7.5.2006–30/31
+[^datum_des_inkrafttretens_1_april_19982-1]: B des RR vom 24. Februar 1998 1.7. 2009–34

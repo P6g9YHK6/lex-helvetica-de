@@ -4,7 +4,7 @@ nr: "IX D/1/1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht"
 short: "EG LwG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.1.1"
-version_date: "2008-01-01"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "2014-05-04"
 in_force_since: "2005-01-01"
@@ -153,7 +153,7 @@ Kanton Glarus
 
 #### Art. 19 Ausführungsbestimmungen Der Regierungsrat erlässt Bestimmungen[^art_19-1] namentlich über die nachhaltige <a id="art-19"></a>
 
-[^art_19-1]: GS IX D/7/1 7.5.2006–30/31
+[^art_19-1]: GS IX D/7/1 1.7. 2008–33
 
 ## Bewirtschaftung und die Bestossung der Alpen, die Alpauf- und Alpabfahrt, die Alpordnung, das Verfahren zur Durchsetzung des Vorrechtes zur Sömmerung und über die Alpinspektionen.
 
@@ -249,70 +249,96 @@ Kanton Glarus
 
 ## V. Landwirtschaftliche Grundausbildung, Weiterbildung und Beratung
 
-### Art. 32 Grundausbildung und Weiterbildung Die landwirtschaftliche Grundausbildung und Weiterbildung werden im Einführungsgesetz zum Bundesgesetz über die Berufsbildung[^art_32-1] geregelt. <a id="art-32"></a>
+### Art. 32 <a id="art-32"></a>
+
+Grundausbildung und Weiterbildung
+
+Die landwirtschaftliche Grundausbildung und Weiterbildung werden im Einführungsgesetz zum Bundesgesetz über die Berufsbildung[^art_32-1] geregelt.
 
 [^art_32-1]: GS IV B/51/1
 
-### Art. 33* Beratung <a id="art-33"></a>
+### Art. 33* <a id="art-33"></a>
 
-### 1 Das zuständige Departement sorgt für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung: a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft; b. zur Umsetzung der Bundesmassnahmen in der Landwirtschaft.
+Beratung
 
-### 2 Die Beratung erfolgt durch eigene Beratungsangebote und durch Leistungsvereinbarungen mit Dritten.
+<sup>1</sup> Das zuständige Departement sorgt für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung: a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft; b. zur Umsetzung der Bundesmassnahmen in der Landwirtschaft.
+
+<sup>2</sup> Die Beratung erfolgt durch eigene Beratungsangebote und durch Leistungsvereinbarungen mit Dritten.
 
 ## VI. Normalarbeitsvertrag nach Artikel 359 OR
 
-### Art. 34 Der Regierungsrat regelt das landwirtschaftliche Arbeitsverhältnis durch einen Normalarbeitsvertrag[^art_34-1] gemäss Artikel 359 OR. <a id="art-34"></a>
+### Art. 34 <a id="art-34"></a>
 
-[^art_34-1]: GS IV B/51/1
+Der Regierungsrat regelt das landwirtschaftliche Arbeitsverhältnis durch einen Normalarbeitsvertrag[^art_34-1] gemäss Artikel 359 OR.
+
+[^art_34-1]: GS IX D/7/1 1.7. 2008–33
 
 ## VII. Verwaltungsmassnahmen, Gebühren, Rechtsschutz und Strafbestimmungen
 
-### Art. 35 Kürzung, Verweigerung und Rückerstattung von Beiträgen Die Artikel 170 und 171 LwG betreffend die Kürzung, Verweigerung und Rückerstattung von Beiträgen gelten für kantonale Leistungen entsprechend. <a id="art-35"></a>
+### Art. 35 <a id="art-35"></a>
 
-### Art. 36 Gebühren <a id="art-36"></a>
+Kürzung, Verweigerung und Rückerstattung von Beiträgen
 
-### 1 Der Kanton kann für umfangreichere Beratungstätigkeiten nach Artikel 33 Absatz 2 sowie für besondere technische Abklärungen und Beratungen im Zusammenhang mit Strukturverbesserungen nach den Artikeln 24ff. Gebühren verlangen.
+Die Artikel 170 und 171 LwG betreffend die Kürzung, Verweigerung und Rückerstattung von Beiträgen gelten für kantonale Leistungen entsprechend.
+
+### Art. 36 <a id="art-36"></a>
+
+Gebühren
+
+<sup>1</sup> Der Kanton kann für umfangreichere Beratungstätigkeiten nach Artikel 33 Absatz 2 sowie für besondere technische Abklärungen und Beratungen im Zusammenhang mit Strukturverbesserungen nach den Artikeln 24ff. Gebühren verlangen.
 
 ## IX D/1/1
 
-### 2 Die Gebühr wird nach Aufwand zu höchstens branchenüblichen Ansätzen festgelegt.
+<sup>2</sup> Die Gebühr wird nach Aufwand zu höchstens branchenüblichen Ansätzen festgelegt.
 
-#### Art. 37* Rechtsschutz <a id="art-37"></a>
+### Art. 37* <a id="art-37"></a>
 
-### 1 Der Rechtsschutz richtet sich unter Vorbehalt der folgenden Abweichungen nach dem Verwaltungsrechtspflegegesetz[^1_der_rechtsschutz_richtet_sich_unter_vo-1].
+Rechtsschutz
 
-[^1_der_rechtsschutz_richtet_sich_unter_vo-1]: GS III G/1
+<sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Abweichung nach dem Verwaltungsrechtspflegegesetz[^art_37-1].
 
-### 2 Die Entscheide der Kommission für Strukturverbesserungen und Betriebshilfe unterliegen der Beschwerde an den Regierungsrat.
+<sup>2</sup> Die Entscheide der Kommission für Strukturverbesserungen und Betriebshilfe unterliegen der Beschwerde an den Regierungsrat.
 
-### 3 Endgültig sind: a. Verfügungen betreffend die Verlegung des Alpabfahrtstermins gemäss
+[^art_37-1]: GS III G/1
 
-#### Artikel 14 Absatz 1 und b. Entscheide von Experten über die Rangierung von Tieren, die an vom Kanton oder in seinem Auftrag durchgeführten Viehschauen ergehen. <a id="art-14"></a>
+### Art. 38* <a id="art-38"></a>
 
-#### Art. 38* Strafbestimmungen <a id="art-38"></a>
+Strafbestimmungen
 
-### 1 Mit Haft oder Busse wird bestraft, wer vorsätzlich a. in einem Verfahren betreffend die Gewährung von kantonalen Leistungen unwahre oder täuschende Angaben macht; b. unbewilligt alpfremden Dünger auf Alpen einsetzt (Art. 12 Abs. 2 und 3); c. Raufutter und Dünger von Alpen wegführt (Art. 12 Abs. 4); d. eine unbewilligte Überstossung einer Alp vornimmt (Art. 13 Abs. 1 und 2); e. mit seinem Vieh verspätet von der Alp abfährt (Art. 14 Abs. 1).
+<sup>1</sup> Mit Haft oder Busse wird bestraft, wer vorsätzlich a. in einem Verfahren betreffend die Gewährung von kantonalen Leistungen unwahre oder täuschende Angaben macht; b. unbewilligt alpfremden Dünger auf Alpen einsetzt (Art. 12 Abs. 2 und 3); c. Raufutter und Dünger von Alpen wegführt (Art. 12 Abs. 4); d. eine unbewilligte Überstossung einer Alp vornimmt (Art. 13 Abs. 1 und 2); e. mit seinem Vieh verspätet von der Alp abfährt (Art. 14 Abs. 1).
 
-### 2 Versuch und Gehilfenschaft sind strafbar.
+<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
-### 3 Vorbehalten bleiben die Strafbestimmungen des Bundes.
+<sup>3</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
 ## VIII. Schlussbestimmungen
 
-### Art. 39 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere: a. der Beschluss der Landsgemeinde vom 1. Mai 1955 betreffend den Vollzug des Bundesgesetzes vom 3. Oktober 1951 über die Förderung der Landwirtschaft und Erhaltung des Bauernstandes (Landwirtschaftsgesetz); b. das Vollziehungsgesetz vom 5. Mai 1963 zum Bundesgesetz vom 23. März <a id="art-39"></a>
+### Art. 39 <a id="art-39"></a>
 
-### 1962 über Investitionskredite und Betriebshilfe in der Landwirtschaft; c. das Gesetz vom 6. Mai 1990 über die Bewirtschaftung der Alpen;
+Aufhebung bisherigen Rechts
+
+Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere: a. der Beschluss der Landsgemeinde vom 1. Mai 1955 betreffend den Vollzug des  Bundesgesetzes vom 3. Oktober 1951 über die Förderung der Landwirtschaft und Erhaltung des Bauernstandes (Landwirtschaftsgesetz); b. das Vollziehungsgesetz vom 5. Mai 1963 zum Bundesgesetz vom 23. März 1962 über Investitionskredite und Betriebshilfe in der Landwirtschaft; c. das Gesetz vom 6. Mai 1990 über die Bewirtschaftung der Alpen; d. das Gesetz von 1865 über den Wildheuet; e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom Wildheuet; f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung; g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
 
 ## IX D/1/1
 
-## d. das Gesetz von 1865 über den Wildheuet; e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom Wildheuet; f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung; g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
+### Art. 40 <a id="art-40"></a>
 
-### Art. 40 Übergangsbestimmung Solange die landwirtschaftliche Grundausbildung und Weiterbildung im Einführungsgesetz zum Bundesgesetz über die Berufsbildung noch nicht geregelt sind, gelten die Bestimmungen der Verordnung über die landwirtschaftliche Ausbildung und Beratung weiter. <a id="art-40"></a>
+Übergangsbestimmung
 
-### Art. 40 <sup>a</sup> Übergangsbestimmung zur Aufhebung von Artikel 7 vom 2. Mai 2004 Die gestützt auf Artikel 7 dieses Gesetzes oder eine Vorläuferbestimmung gebildeten Viehversicherungsgesellschaften müssen per 1. Januar 2005 aufgelöst werden. Das verbleibende Vermögen ist auf die Mitglieder nach Massgabe der Durchschnittszahl der von ihnen in den Jahren 2001–2003 versicherten Tiere zu verteilen. <a id="art-40"></a>
+Solange die landwirtschaftliche Grundausbildung und Weiterbildung im Einführungsgesetz zum Bundesgesetz über die Berufsbildung noch nicht geregelt sind, gelten die Bestimmungen der Verordnung über die landwirtschaftliche Ausbildung und Beratung weiter.
 
-### Art. 41 Inkrafttreten Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. <a id="art-41"></a>
+### Art. 40 <sup>a</sup> <a id="art-40"></a>
 
-## Datum des Inkrafttretens: 1. Oktober 2000[^datum_des_inkrafttretens_1_oktober_20001-1]
+Übergangsbestimmung zur Aufhebung von Artikel 7 vom 2. Mai 2004
 
-[^datum_des_inkrafttretens_1_oktober_20001-1]: B des RR vom 12. September 2000 1.7.2007–32
+Die gestützt auf Artikel 7 dieses Gesetzes oder eine Vorläuferbestimmung gebildeten Viehversicherungsgesellschaften müssen per 1. Januar 2005 aufgelöst werden. Das verbleibende Vermögen ist auf die Mitglieder nach Massgabe der Durchschnittszahl der von ihnen in den Jahren 2001–2003 versicherten Tiere zu verteilen.
+
+### Art. 41 <a id="art-41"></a>
+
+Inkrafttreten
+
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
+
+Datum des Inkrafttretens: 1. Oktober 2000[^art_41-1]
+
+[^art_41-1]: B des RR vom 12. September 2000 1.7. 2008–33
