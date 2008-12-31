@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [571.300](571.300%20Verordnung%20%C3%BCber%20die%20Disziplinarstrafgewalt%20in%20der%20Milit%C3%A4rverwaltung.md) | Verordnung über die Disziplinarstrafgewalt in der Militärverwaltung |  | 1980-01-08 | 1980-01-08 |
+| [571.300](571.300%20Verordnung%20%C3%BCber%20die%20Disziplinarstrafgewalt%20in%20der%20Milit%C3%A4rverwaltung.md) | Verordnung über die Disziplinarstrafgewalt in der Militärverwaltung |  | 1980-01-08 | 2009-01-01 |
