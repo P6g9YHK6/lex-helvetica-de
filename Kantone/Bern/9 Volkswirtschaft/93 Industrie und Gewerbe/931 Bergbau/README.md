@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [931.1](931.1%20Gesetz%20%C3%BCber%20das%20Bergregal%20und%20die%20Sondernutzung%20des%20%C3%B6ffentlichen%20Untergrunds%20%28BRSG%29.md) | Gesetz über das Bergregal und die Sondernutzung des öffentlichen Untergrunds | BRSG | 2004-03-01 | 2007-01-01 |
+| [931.1](931.1%20Gesetz%20%C3%BCber%20das%20Bergregal%20und%20die%20Sondernutzung%20des%20%C3%B6ffentlichen%20Untergrunds%20%28BRSG%29.md) | Gesetz über das Bergregal und die Sondernutzung des öffentlichen Untergrunds | BRSG | 2004-03-01 | 2009-01-01 |
 | [931.11](931.11%20Verordnung%20%C3%BCber%20die%20kantonale%20Bergwerkkommission.md) | Verordnung über die kantonale Bergwerkkommission |  | 1993-01-01 | 1993-01-01 |
