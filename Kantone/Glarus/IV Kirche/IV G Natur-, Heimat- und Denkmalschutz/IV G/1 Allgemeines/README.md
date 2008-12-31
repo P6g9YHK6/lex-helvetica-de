@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [IV G/1/1](IV%20G-1-1%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz.md) | Gesetz über den Natur- und Heimatschutz |  | 2006-05-07 | 2008-01-01 |
 | [IV G/1/2](IV%20G-1-2%20Kantonale%20Natur-%20und%20Heimatschutzverordnung.md) | Kantonale Natur- und Heimatschutzverordnung |  | 2006-05-07 | 2008-01-01 |
 | [IV G/1/3](IV%20G-1-3%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Natur-%20und%20Heimatschutzgesetzgebung.md) | Verordnung über den Vollzug der Natur- und Heimatschutzgesetzgebung |  | 2006-05-07 | 2006-05-07 |
+| [IV G/1/4](IV%20G-1-4%20Verordnung%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Natur-%20und%20Landschaftsschutz.md) | Verordnung über den Fonds für Natur- und Landschaftsschutz |  | 2009-01-01 | 2009-01-01 |
