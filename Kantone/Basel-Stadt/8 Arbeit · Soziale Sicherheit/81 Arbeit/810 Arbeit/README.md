@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [810.140](810.140%20Verordnung%20%C3%BCber%20die%20vom%20Amt%20f%C3%BCr%20Wirtschaft%20und%20Arbeit%20zu%20erhebenden%20Geb%C3%BChren%20%28Geb%C3%BChrenverordnung%20AWA%29.md) | Verordnung über die vom Amt für Wirtschaft und Arbeit zu erhebenden Gebühren | Gebührenverordnung AWA | 2003-11-01 | 2004-01-01 |
-| [810.150](810.150%20Verordnung%20%C3%BCber%20die%20von%20der%20Abteilung%20Berufsberatung%2C%20Berufs%E2%80%A6%20%28Geb%C3%BChrenverordnung%20ABBE%29.md) | Verordnung über die von der Abteilung Berufsberatung, Berufs- und Erwachsenenbildung zu erhebenden Gebühren | Gebührenverordnung ABBE | 2005-01-01 | 2005-01-01 |
+| [810.150](810.150%20Verordnung%20%C3%BCber%20die%20von%20der%20Abteilung%20Berufsberatung%2C%20Berufs%E2%80%A6%20%28Geb%C3%BChrenverordnung%20ABBE%29.md) | Verordnung über die von der Abteilung Berufsberatung, Berufs- und Erwachsenenbildung zu erhebenden Gebühren | Gebührenverordnung ABBE | 2005-01-01 | 2009-01-01 |

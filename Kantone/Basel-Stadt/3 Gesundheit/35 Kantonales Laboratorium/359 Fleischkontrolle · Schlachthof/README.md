@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [359.420](359.420%20Beschluss%20des%20Regierungsrates%20betreffend%20Genehmigung%20des%20Vertrages%20%C3%BCber%20die%20Durchf%C3%BChrung%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Genehmigung des Vertrages über die Durchführung von Schlachtungen im Schlachthof Basel |  | 1987-11-06 | 1987-11-06 |
-| [359.901](359.901%20Beschluss%20des%20Regierungsrates%20betreffend%20Festsetzung%20der%20Pauschalgeb%C3%BChr%202010%20f%C3%BCr%20die%20Benutzung%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Festsetzung der Pauschalgebühr 2010 für die Benutzung des Schlachthofs |  | 2005-01-01 | 2008-01-01 |
+| [359.901](359.901%20Beschluss%20des%20Regierungsrates%20betreffend%20Festsetzung%20der%20Pauschalgeb%C3%BChr%202010%20f%C3%BCr%20die%20Benutzung%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Festsetzung der Pauschalgebühr 2010 für die Benutzung des Schlachthofs |  | 2005-01-01 | 2009-01-01 |
