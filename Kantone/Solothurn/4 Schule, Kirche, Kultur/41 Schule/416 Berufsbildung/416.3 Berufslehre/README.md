@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.327](416.327%20F%C3%BChrung%20eines%20Lehrateliers%20f%C3%BCr%20Damenschneiderinnen%20im%20Neubau%20des%20Berufsbildungszentrums%20Olten.md) | Führung eines Lehrateliers für Damenschneiderinnen im Neubau des Berufsbildungszentrums Olten |  | 1980-04-01 | 1980-04-01 |
-| [416.353.12](416.353.12%20Verordnung%20%C3%BCber%20Organisation%20und%20Betrieb%20der%20Berufsschulen%20%28Berufsschulverordnung%29.md) | Verordnung über Organisation und Betrieb der Berufsschulen | Berufsschulverordnung | 2004-02-01 | 2007-09-01 |
 | [416.353.290.1](416.353.290.1%20Einf%C3%BChrungskurse%20von%20Berufsverb%C3%A4nden%20im%20Rahmen%20der%20Berufslehre%20f%C3%BCr%20die%20Aneignung%20grundlegender%E2%80%A6.md) | Einführungskurse von Berufsverbänden im Rahmen der Berufslehre für die Aneignung grundlegender Fertigkeiten |  | 1982-02-16 | 1982-02-16 |
 | [416.353.290.2](416.353.290.2%20Einf%C3%BChrungskurse%20f%C3%BCr%20Lehrlinge.md) | Einführungskurse für Lehrlinge |  | 1989-08-01 | 1989-08-01 |
 | [416.353.34](416.353.34%20Dienstauftrag%20f%C3%BCr%20Lehrkr%C3%A4fte%20an%20den%20Berufsschulen.md) | Dienstauftrag für Lehrkräfte an den Berufsschulen |  | 1995-02-01 | 1995-02-01 |

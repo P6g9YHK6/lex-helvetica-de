@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -21,8 +21,5 @@
 | [121.213](121.213%20Pflichtenheft%20f%C3%BCr%20die%20Finanzkommission%20%28FIKO%29%20des%20Kantonsrates%20von%20Solothurn.md) | Pflichtenheft für die Finanzkommission (FIKO) des Kantonsrates von Solothurn |  | 1992-01-01 | 2001-12-18 |
 | [121.214](121.214%20Pflichtenheft%20f%C3%BCr%20die%20Justizkommission%20%28JUKO%29%20des%20Kantonsrates%20von%20Solothurn.md) | Pflichtenheft für die Justizkommission (JUKO) des Kantonsrates von Solothurn |  | 1992-01-01 | 2001-12-18 |
 | [121.219](121.219%20Pflichtenheft%20des%20Ratssekret%C3%A4rs.md) | Pflichtenheft des Ratssekretärs |  | 1990-10-11 | 1990-10-11 |
-| [121.24](121.24%20Gesetz%20%C3%BCber%20die%20K%C3%BCrzung%20von%20Staatsbeitr%C3%A4gen%20und%20die%20Erschwerung%20von%20Ausgabenbeschl%C3%BCssen.md) | Gesetz über die Kürzung von Staatsbeiträgen und die Erschwerung von Ausgabenbeschlüssen |  | 2004-12-07 | 2007-01-01 |
-| [121.241](121.241%20Vollzug%20des%20Gesetzes%20%C3%BCber%20die%20K%C3%BCrzung%20von%20Staatsbeitr%C3%A4gen%20und%20die%20Erschwerung%E2%80%A6%20%28Sparverordnung%20I%29.md) | Vollzug des Gesetzes über die Kürzung von Staatsbeiträgen und die Erschwerung von Ausgabenbeschlüssen; Vollzugsverordnung I | Sparverordnung I | 2005-01-01 | 2005-01-01 |
-| [121.242](121.242%20Vollzug%20des%20Gesetzes%20%C3%BCber%20die%20K%C3%BCrzung%20von%20Staatsbeitr%C3%A4gen%20und%20die%20Erschwerung%E2%80%A6%20%28Sparverordnung%20II%29.md) | Vollzug des Gesetzes über die Kürzung von Staatsbeiträgen und die Erschwerung von Ausgabenbeschlüssen; Vollzugsverordnung II | Sparverordnung II | 2003-01-01 | 2003-01-01 |
 | [121.251](121.251%20Verordnung%20%C3%BCber%20die%20Fraktionsbeitr%C3%A4ge.md) | Verordnung über die Fraktionsbeiträge |  | 1990-10-11 | 2005-05-03 |
 | [121.27](121.27%20Vereinbarung%20%C3%BCber%20die%20Interparlamentarische%20Konferenz%20der%20Nordwestschweiz%20%28IPK%29.md) | Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz | IPK | 1978-12-07 | 1978-12-07 |
