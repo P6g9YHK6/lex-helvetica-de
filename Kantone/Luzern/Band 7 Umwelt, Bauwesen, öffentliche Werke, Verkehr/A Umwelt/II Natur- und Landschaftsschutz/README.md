@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Erlasse
 
@@ -32,6 +32,7 @@
 | [158a](158a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Langnau%2C%20Reiden%20und%20Richenthal.md) | Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und Richenthal |  | 2006-01-01 | 2008-08-01 |
 | [158b](158b%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Hohenrain%20und%20Lieli.md) | Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli |  | 2007-01-01 | 2008-08-01 |
 | [159a](159a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Ettiswil%20und%20Kottwil.md) | Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil |  | 2006-01-01 | 2008-08-01 |
+| [159b](159b%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Berom%C3%BCnster%20und%20Gunzwil.md) | Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Gunzwil |  | 2009-01-01 | 2009-01-01 |
 | [5a](5a%20Verordnung%20zur%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder.md) | Verordnung zur Einführung des Bundesgesetzes über die Ausländerinnen und Ausländer |  | 2007-01-01 | 2008-01-01 |
 | [709a](709a%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLG%29.md) | Gesetz über den Natur- und Landschaftsschutz | NLG | 2004-04-01 | 2008-01-01 ([LU 2007-22](https://srl.lu.ch/api/de/change_documents/file_dictionaries/797/pdf_file)) |
 | [710b](710b%20Reglement%20%C3%BCber%20die%20Ben%C3%BCtzung%20des%20Schlachtfeldes%20von%20Sempach%20--%20597a.md) | Reglement über die Benützung des Schlachtfeldes von Sempach --> 597a |  | 1974-02-15 | 1974-02-15 |
@@ -52,4 +53,4 @@
 | [714c](714c%20Verordnung%20zum%20Schutze%20der%20Chestenenweid%20in%20der%20Gemeinde%20Weggis.md) | Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis |  | 2004-04-01 | 2008-01-01 ([LU 2007-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
 | [715c](715c%20Verordnung%20zum%20Schutz%20der%20Pilze.md) | Verordnung zum Schutz der Pilze |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [716a](716a%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Rigigebiet.md) | Verordnung über den Pflanzenschutz im Rigigebiet |  | 2004-04-01 | 2008-01-01 ([LU 2007-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
-| [777a](777a%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zum%20Erlass%20von%20Verkehrsanordnungen.md) | Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen |  | 2006-10-01 | 2008-01-01 |
+| [777a](777a%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zum%20Erlass%20von%20Verkehrsanordnungen.md) | Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen |  | 2006-10-01 | 2009-01-01 |
