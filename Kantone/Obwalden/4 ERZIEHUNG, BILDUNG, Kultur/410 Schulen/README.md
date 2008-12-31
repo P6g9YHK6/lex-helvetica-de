@@ -8,9 +8,9 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.1](410.1%20Bildungsgesetz%20%28BiG%29.md) | Bildungsgesetz | BiG | 2005-08-01 | 2007-08-01 |
-| [410.11](410.11%20Bildungsverordnung%20%28BiV%29.md) | Bildungsverordnung | BiV | 2006-08-01 | 2006-08-01 |
-| [410.12](410.12%20Verordnung%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20der%20Lehrpersonen%20%28Lehrpersonenverordnung%2C%20LPV%29.md) | Verordnung über das Anstellungsverhältnis der Lehrpersonen | Lehrpersonenverordnung, LPV | 2008-08-01 | 2008-08-01 |
+| [410.1](410.1%20Bildungsgesetz%20%28BiG%29.md) | Bildungsgesetz | BiG | 2005-08-01 | 2009-01-01 |
+| [410.11](410.11%20Bildungsverordnung%20%28BiV%29.md) | Bildungsverordnung | BiV | 2006-08-01 | 2009-01-01 |
+| [410.12](410.12%20Verordnung%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20der%20Lehrpersonen%20%28Lehrpersonenverordnung%2C%20LPV%29.md) | Verordnung über das Anstellungsverhältnis der Lehrpersonen | Lehrpersonenverordnung, LPV | 2008-08-01 | 2009-01-01 |
 | [410.2](410.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 ([OW OGS 1971, 099 - LB XII, 280](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3209/pdf_file)) |
 | [410.21](410.21%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über die Schulkoordination |  | 1971-01-22 | 1971-01-22 |
 | [410.3](410.3%20Regionales%20Schulabkommen%20Zentralschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Zentralschweiz | RSZ | 2003-08-01 | 2003-08-01 |

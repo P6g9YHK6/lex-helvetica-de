@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,12 +16,11 @@
 | [651.114](651.114%20Weisungen%20%C3%BCber%20den%20Treffsicherheitsnachweis.md) | Weisungen über den Treffsicherheitsnachweis |  | 2005-04-01 | 2005-04-01 |
 | [651.115](651.115%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Hegejagd%20auf%20Steinwild.md) | Ausführungsbestimmungen über die Gebühren der Hegejagd auf Steinwild |  | 1991-05-21 | 1991-05-21 |
 | [651.2](651.2%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 1998-01-01 | 2007-01-01 |
-| [651.21](651.21%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2005-07-01 | 2007-08-01 |
-| [651.211](651.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei.md) | Ausführungsbestimmungen über die Fischerei |  | 2003-01-01 | 2007-01-01 |
+| [651.21](651.21%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2005-07-01 | 2009-01-01 |
+| [651.211](651.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei.md) | Ausführungsbestimmungen über die Fischerei |  | 2003-01-01 | 2009-01-01 |
 | [651.212](651.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei%20im%20Eugenisee%20in%20Engelberg.md) | Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg |  | 2006-05-01 | 2006-05-01 |
 | [651.213](651.213%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischfangstatistik.md) | Ausführungsbestimmungen über die Fischfangstatistik |  | 1993-01-01 | 1993-01-01 |
 | [651.214](651.214%20Schonvorschriften%20%C3%BCber%20die%20Fischerei.md) | Schonvorschriften über die Fischerei |  | 2004-12-01 | 2007-06-01 |
 | [651.3](651.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-02-19 | 1979-12-12 ([OW OGS 1980, 007 - LB XVII, 029](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2237/pdf_file)) |
 | [651.31](651.31%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-01-26 | 1979-01-26 |
-| [651.311](651.311%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2003-08-01 | 2007-01-01 |
-| [651.312](651.312%20Anhang%20%C3%BCber%20die%20Ger%C3%A4tschaften%20f%C3%BCr%20die%20Berufsfischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Anhang über die Gerätschaften für die Berufsfischerei im Vierwaldstättersee |  | 1998-01-01 | 1998-01-01 |
+| [651.311](651.311%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2003-08-01 | 2009-01-01 |
