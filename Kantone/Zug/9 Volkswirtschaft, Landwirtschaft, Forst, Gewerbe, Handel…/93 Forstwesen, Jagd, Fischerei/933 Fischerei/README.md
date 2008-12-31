@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [933.11](933.11%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
-| [933.111](933.111%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee |  | 2004-01-01 | 2008-01-01 |
+| [933.111](933.111%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee |  | 2004-01-01 | 2009-01-01 ([ZG 29/218](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/460/pdf_file)) |
 | [933.14](933.14%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Zug%20%C3%BCber%20die%20Fischerei%20im%20z%C3%BCrcherisch-zugerischen%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich und Zug über die Fischerei im zürcherisch-zugerischen Grenzabschnitt der Sihl |  | 1947-08-07 | 1947-08-07 |
 | [933.141](933.141%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20in%20der%20z%C3%BCrcherisch-zugerischen%20Grenzstrecke%E2%80%A6.md) | Ausführungsbestimmungen über die Ausübung der Fischerei in der zürcherisch-zugerischen Grenzstrecke der Sihl |  | 1971-02-25 | 1971-02-25 |
 | [933.15](933.15%20%C3%9Cbereinkommen%20betreffend%20die%20Fischerei%20im%20luzernisch-zugerischen%20Grenzabschnitt%20des%20Aabaches.md) | Übereinkommen betreffend die Fischerei im luzernisch-zugerischen Grenzabschnitt des Aabaches |  | 1959-01-01 | 1959-01-01 |
