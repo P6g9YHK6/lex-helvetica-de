@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,5 +21,4 @@
 | [808a](808a%20Reglement%20%C3%BCber%20Ausbildung%2C%20Pr%C3%BCfungen%20und%20Promotion%20an%20den%20Schulen%20in%20Luzern%20f%C3%BCr%20Gesundheits%E2%80%A6.md) | Reglement über Ausbildung, Prüfungen und Promotion an den Schulen in Luzern für Gesundheits- und Krankenpflege Diplomniveau II E und II K am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2006-10-01 | 2006-10-01 |
 | [808b](808b%20Reglement%20%C3%BCber%20Ausbildung%2C%20Pr%C3%BCfungen%20und%20Promotion%20an%20der%20Schule%20in%20Sursee%20f%C3%BCr%20Gesundheits%E2%80%A6.md) | Reglement über Ausbildung, Prüfungen und Promotion an der Schule in Sursee für Gesundheits- und Krankenpflege Diplomniveau II am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2006-10-01 | 2006-10-01 |
 | [809b](809b%20Reglement%20%C3%BCber%20Ausbildung%20und%20Diplomierung%20an%20der%20Schule%20f%C3%BCr%20Physiotherapie%20am%20Ausbildungszentrum%E2%80%A6.md) | Reglement über Ausbildung und Diplomierung an der Schule für Physiotherapie am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2006-04-15 | 2006-04-15 |
-| [815a](815a%20Konkordat%20zwischen%20den%20Kantonen%20Luzern%2C%20Schwyz%20und%20Zug%20%C3%BCber%20den%20Betrieb%20einer%20Schule%20f%C3%BCr%20praktische%E2%80%A6.md) | Konkordat zwischen den Kantonen Luzern, Schwyz und Zug über den Betrieb einer Schule für praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1983-05-26 | 1983-05-26 |
 | [853a](853a%20Beschluss%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%20des%20Gesamtarbeitsvertrages%20f%C3%BCr%20die%20Tankstellenshops%E2%80%A6.md) | Beschluss über die Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages für die Tankstellenshops des Kantons Luzern |  | 2007-06-01 | 2007-06-01 |
