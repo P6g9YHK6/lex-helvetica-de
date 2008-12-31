@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [725.1](725.1%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2006-05-01 | 2008-01-01 |
+| [725.1](725.1%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2006-05-01 | 2009-01-01 |
 | [725.100](725.100%20Beschluss%20%C3%BCber%20die%20Deklassierung%20und%20Klassierung%20von%20Strassen.md) | Beschluss über die Deklassierung und Klassierung von Strassen |  | 1999-07-02 | 1999-07-02 |
 | [725.101](725.101%20Beschluss%20betreffend%20die%20Kriterien%20zur%20Festlegung%20der%20Priorit%C3%A4ten%20f%C3%BCr%20den%20Bau%2C%20die%20Korrektion%E2%80%A6.md) | Beschluss betreffend die Kriterien zur Festlegung der Prioritäten für den Bau, die Korrektion und Wiederinstandstellung der Strassen und öffentlichen Verkehrswege |  | 1994-04-01 | 1994-04-01 |
 | [725.104](725.104%20Reglement%20welches%20die%20j%C3%A4hrlichen%20Geb%C3%BChren%20betreffend%20die%20Ben%C3%BCtzung%20des%20%C3%B6ffentlichen%20Eigentums%20l%C3%A4ngs%E2%80%A6.md) | Reglement welches die jährlichen Gebühren betreffend die Benützung des öffentlichen Eigentums längs des Genfersees auf dem Gebiet der Gemeinden Saint-Gingolph und Port-Valais festlegt |  | 1996-01-01 | 1996-01-01 |
