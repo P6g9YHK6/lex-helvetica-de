@@ -26,7 +26,7 @@
 | [545.11](545.11%20Verordnung%20zum%20Gesetz%20betreffend%20%C3%B6ffentliche%20Filmvorf%C3%BChrungen%20und%20Abgabe%20von%20elektronischen%E2%80%A6.md) | Verordnung zum Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien |  | 1980-09-01 | 1980-09-01 |
 | [546.1](546.1%20Verordnung%20%C3%BCber%20den%20Betrieb%20von%20Taxis%20im%20Kanton%20Basel-Landschaft.md) | Verordnung über den Betrieb von Taxis im Kanton Basel-Landschaft |  | 1978-01-01 | 1978-01-01 |
 | [546.111](546.111%20Reglement%20%C3%BCber%20die%20Kennzeichnung%20der%20Taxis.md) | Reglement über die Kennzeichnung der Taxis |  | 1976-04-01 | 1976-04-01 |
-| [546.112](546.112%20Taxi-Tarifordnung.md) | Taxi-Tarifordnung |  | 2001-09-01 | 2006-01-01 |
+| [546.112](546.112%20Taxi-Tarifordnung.md) | Taxi-Tarifordnung |  | 2001-09-01 | 2009-01-01 |
 | [547](547%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20und%20den%20Sonntagsverkauf%20%28Ruhetagsgesetz%2C%20RTG%29.md) | Gesetz über die öffentlichen Ruhetage und den Sonntagsverkauf | Ruhetagsgesetz, RTG | 2005-01-31 | 2007-01-01 |
 | [547.1](547.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage.md) | Verordnung zum Gesetz über die öffentlichen Ruhetage |  | 1979-01-01 | 1979-01-01 |
 | [547.21](547.21%20Verordnung%20%C3%BCber%20die%20bewilligungsfreie%20Besch%C3%A4ftigung%20von%20Arbeitnehmenden%20an%20Sonntagen%E2%80%A6.md) | Verordnung über die bewilligungsfreie Beschäftigung von Arbeitnehmenden an Sonntagen in Verkaufsgeschäften |  | 2008-09-01 | 2008-09-01 |
