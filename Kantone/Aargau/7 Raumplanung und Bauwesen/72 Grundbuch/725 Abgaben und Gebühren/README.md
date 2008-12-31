@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [725.100](725.100%20Gesetz%20%C3%BCber%20die%20Grundbuchabgaben.md) | Gesetz über die Grundbuchabgaben |  | 1999-08-01 | 1999-08-01 |
-| [725.110](725.110%20Dekret%20%C3%BCber%20die%20Grundbuchgeb%C3%BChren.md) | Dekret über die Grundbuchgebühren |  | 2004-05-01 | 2004-05-01 |
+| [725.100](725.100%20Gesetz%20%C3%BCber%20die%20Grundbuchabgaben.md) | Gesetz über die Grundbuchabgaben |  | 1999-08-01 | 2009-01-01 |
+| [725.110](725.110%20Dekret%20%C3%BCber%20die%20Grundbuchgeb%C3%BChren.md) | Dekret über die Grundbuchgebühren |  | 2004-05-01 | 2009-01-01 |
 | [725.131](725.131%20Verordnung%20%C3%BCber%20die%20Kanzleigeb%C3%BChren%20im%20Grundbuchbereich.md) | Verordnung über die Kanzleigebühren im Grundbuchbereich |  | 2004-01-01 | 2004-01-01 |
