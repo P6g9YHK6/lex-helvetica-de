@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [824.761](824.761%20L%C3%A4rmschutz-Verordnung%20%28KLSV%29.md) | Lärmschutz-Verordnung | KLSV | 2006-01-01 | 2006-01-01 |
+| [824.761](824.761%20L%C3%A4rmschutz-Verordnung%20%28KLSV%29.md) | Lärmschutz-Verordnung | KLSV | 2006-01-01 | 2009-01-01 |
