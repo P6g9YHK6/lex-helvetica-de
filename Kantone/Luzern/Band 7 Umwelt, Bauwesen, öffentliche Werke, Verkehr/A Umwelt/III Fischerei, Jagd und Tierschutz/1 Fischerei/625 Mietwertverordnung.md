@@ -3,7 +3,7 @@ canton: "LU"
 nr: "625"
 title: "Mietwertverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/9789"
-version_date: "2008-01-01"
+version_date: "2009-01-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ Fundstelle G 2000 335
 
 ## Anhang 1 (46KB) Anhang 2 (39KB)
 
-Tabelle der Änderungen der Mietwertverordnung vom 31. Oktober 2000 (G 2000 335)
+Hinweise Erlass ändert per 1. Januar 2010 Tabelle der Änderungen der Mietwertverordnung vom 31. Oktober 2000 (G 2000 335)
 
 | Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|

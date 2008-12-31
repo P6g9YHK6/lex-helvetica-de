@@ -3,13 +3,13 @@ canton: "LU"
 nr: "777a"
 title: "Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen"
 link: "https://www.lexfind.ch/fe/de/tol/11227"
-version_date: "2008-01-01"
+version_date: "2009-01-01"
 type: "Anderes"
 in_force_since: "2006-10-01"
 source_format: "pdf"
 ---
 
-Beschluss über die Zuständigkeit zum Erlass von Verkehrsordnungen
+Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen
 
 vom 5. September 2006<sup>*</sup>
 
@@ -25,15 +25,9 @@ beschliesst:
 
 I.
 
-1\.   Den nachfolgend aufgeführten Gemeinden wird, ausser auf National- und Kantonsstrassen sowie in deren Verknüpfungsbereich mit anderen Strassen, die Kompetenz zum Erlass aller Verkehrsanordnungen übertragen: <sup>4</sup>
+1\.   Den nachfolgend aufgeführten Gemeinden wird, ausser auf National- und Kantonsstrassen sowie in deren Verknüpfungsbereich mit anderen Strassen, die Kompetenz zum Erlass aller Verkehrsanordnungen übertragen: <sup>4</sup> Adligenswil, Buttisholz, Eich, Emmen, Kriens, Luzern, Sempach, Vitznau und Willisau.
 
-Adligenswil, Buttisholz, Eich, Emmen, Kriens, Luzern, Sempach, Vitznau und Willisau.
-
-2\.   Den nachfolgend aufgeführten Gemeinden wird, ausser auf National- und Kantonsstrassen sowie in deren Verknüpfungsbereich mit anderen Strassen, die Kompetenz zum Erlass von Verkehrsanordnungen über Hinweissignale, touristische Signalisation, Markierungen und Leiteinrichtungen (Verkehrsanordnungen gemäss Wegleitung des Baudepartementes vom Mai 2000) erteilt: <sup>5</sup>
-
-Aesch, Alberswil, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Dagmersellen, Dierikon, Doppleschwand, Ebersecken, Ebikon, Eschenbach, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Gisikon, Grosswangen, Gunzwil, Hasle, Hämikon, Hergiswil, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Littau, Meggen, Meierskappel, Menznau, Mosen, Müswangen, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Pfeffikon, Rain, Reiden, Retschwil, Rickenbach, Roggliswil, Römerswil, Romoos, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sulz, Sursee, Triengen, Ufhusen, Wauwil, Weggis, Werthenstein, Wikon, Winikon, Wolhusen.
-
-Für den Erlass der übrigen Verkehrsanordnungen ist die Dienststelle Verkehr und Infrastruktur zuständig. <sup>6</sup>
+2\.   Den nachfolgend aufgeführten Gemeinden wird, ausser auf National- und Kantonsstrassen sowie in deren Verknüpfungsbereich mit anderen Strassen, die Kompetenz zum Erlass von Verkehrsanordnungen über Hinweissignale, touristische Signalisation, Markierungen und Leiteinrichtungen (Verkehrsanordnungen gemäss Wegleitung des Baudepartementes vom Mai 2000) erteilt: <sup>5</sup> Aesch, Alberswil, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Dagmersellen, Dierikon, Doppleschwand, Ebersecken, Ebikon, Eschenbach, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Gisikon, Grosswangen, Hasle, Hergiswil, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Littau, Meggen, Meierskappel, Menznau, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Pfeffikon, Rain, Reiden, Rickenbach, Roggliswil, Römerswil, Romoos, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sursee, Triengen, Ufhusen, Wauwil, Weggis, Werthenstein, Wikon, Wolhusen. Für den Erlass der übrigen Verkehrsanordnungen ist die Dienststelle Verkehr und Infrastruktur zuständig. <sup>6</sup>
 
 3\.   In den übrigen Gemeinden ist die Dienststelle Verkehr und Infrastruktur für den Erlass aller Verkehrsanordnungen zuständig.
 
@@ -41,9 +35,9 @@ Für den Erlass der übrigen Verkehrsanordnungen ist die Dienststelle Verkehr un
 
 II.
 
-Der Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen vom 12. Dezember 2000 <sup>7</sup>   wird aufgehoben. III.
+Der Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen vom 12. Dezember 2000 <sup>7</sup>   wird aufgehoben.
 
-Der Beschluss tritt am 1. Oktober 2006 in Kraft. Er ist zu veröffentlichen.
+III. Der Beschluss tritt am 1. Oktober 2006 in Kraft. Er ist zu veröffentlichen.
 
 Luzern, 5. September 2006
 
@@ -63,7 +57,7 @@ Der Staatsschreiber: Viktor Baumeler * G 2006 240
 
 5 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-6 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+6 Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
 
 7 G 2000 410 (SRL Nr. 777a) Tabelle der Änderungen des Beschlusses über die Zuständigkeit zum Erlass von Verkehrsanordnungen vom 5. September 2006 (G 2006 240)
 
@@ -73,3 +67,4 @@ Der Staatsschreiber: Viktor Baumeler * G 2006 240
 | Seite | Seite |
 | 1. | Änderung | 12. 12. 06 | — | G 2006 404 | Teil I, Ziffer 2 | geändert |
 | 2. | Änderung | 11. 12. 07 | — | G 2007 445 | Teil I, Ziffern 1 und 2 | geändert |
+| 3. | Änderung | 9. 12. 08 | — | G 2008 476 | Teil I, Ziffer 2 | geändert |
