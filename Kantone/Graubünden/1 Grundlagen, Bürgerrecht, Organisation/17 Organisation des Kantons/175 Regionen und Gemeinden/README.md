@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [175.050](175.050%20Gemeindegesetz%20des%20Kantons%20Graub%C3%BCnden%20%28GG%29.md) | Gemeindegesetz des Kantons Graubünden | GG | 2006-07-01 | 2007-01-01 |
+| [175.050](175.050%20Gemeindegesetz%20des%20Kantons%20Graub%C3%BCnden%20%28GG%29.md) | Gemeindegesetz des Kantons Graubünden | GG | 2006-07-01 | 2009-01-01 |
 | [175.500](175.500%20Offizielle%20Bezeichnung%20der%20b%C3%BCndnerischen%20Kreis-%20und%20Gemeindewappen.md) | Offizielle Bezeichnung der bündnerischen Kreis- und Gemeindewappen |  | 1952-11-07 | 1952-11-07 |
