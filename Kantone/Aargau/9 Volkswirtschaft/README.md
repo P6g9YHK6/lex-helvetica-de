@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
+![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [95](95%20Wirtschaftsaufsicht/) | Wirtschaftsaufsicht | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Wirtschaftsaufsicht/950%20Allgemeines/">950</a> Allgemeines – Interkantonale Vereinbarungen – Sonn- und Festtage (2)<br>📂 <a href="95%20Wirtschaftsaufsicht/951%20Gewerbe-%20und%20Handelspolizei/">951</a> Gewerbe- und Handelspolizei – Preiskontrolle (2)<br>📂 <a href="95%20Wirtschaftsaufsicht/953%20Kreditwesen/">953</a> Kreditwesen (1)<br>📂 <a href="95%20Wirtschaftsaufsicht/957%20Mass%20und%20Gewicht/">957</a> Mass und Gewicht (1)<br>📂 <a href="95%20Wirtschaftsaufsicht/958%20Spiel/">958</a> Spiel (3)<br>📂 <a href="95%20Wirtschaftsaufsicht/959%20Lotterien%20und%20Wetten/">959</a> Lotterien und Wetten (4)</details> |
 | [96](96%20Industrie/) | Industrie – Handel – Dienstleistungen | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Industrie/961%20Allgemeines/">961</a> Allgemeines (6)<br>📂 <a href="96%20Industrie/963%20Arbeitsverh%C3%A4ltnisse/">963</a> Arbeitsverhältnisse (3)</details> |
 | [97](97%20Gastgewerbe/) | Gastgewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="97%20Gastgewerbe/970%20Allgemeines/">970</a> Allgemeines (2)</details> |
-| [99](99%20Verkehr/) | Verkehr | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="99%20Verkehr/991%20Strassenverkehr/">991</a> Strassenverkehr (8)<br>📂 <a href="99%20Verkehr/995%20%C3%96ffentlicher%20Verkehr/">995</a> Öffentlicher Verkehr (8)<br>📂 <a href="99%20Verkehr/997%20Schifffahrt/">997</a> Schifffahrt (4)</details> |
+| [99](99%20Verkehr/) | Verkehr | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="99%20Verkehr/991%20Strassenverkehr/">991</a> Strassenverkehr (8)<br>📂 <a href="99%20Verkehr/995%20%C3%96ffentlicher%20Verkehr/">995</a> Öffentlicher Verkehr (9)<br>📂 <a href="99%20Verkehr/997%20Schifffahrt/">997</a> Schifffahrt (4)</details> |
