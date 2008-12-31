@@ -3,7 +3,7 @@ canton: "LU"
 nr: "542c"
 title: "Promotionsordnung der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne"
 link: "https://srl.lu.ch/app/de/texts_of_law/542c"
-version_date: "2005-04-01"
+version_date: "2009-01-01"
 type: "Anderes"
 adopted: "2010-01-27"
 in_force_since: "2005-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 542c Promotionsordnung der Fakultät II für Geisteswissenschaften der Universität Luzern 
 
-## vom 25. Juni 2003* (Stand 1. April 2005)
+## vom 25. Juni 2003* (Stand 1. Januar 2009)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_25_juni_2003_stand_1_april_2005-1], auf Antrag des Senats,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_25_juni_2003_stand_1_januar_2009-1], auf Antrag des Senats,
 
 beschliesst:
 
-[^vom_25_juni_2003_stand_1_april_2005-1]: SRL Nr. 539
+[^vom_25_juni_2003_stand_1_januar_2009-1]: SRL Nr. 539
 
 ## I. Allgemeine Bestimmungen
 
@@ -174,10 +174,11 @@ Rechtsmittel
 
 <sup>1</sup> Gegen Entscheide des Prüfungsausschusses, der Dekanin oder des Dekans und weiterer Universitätsorgane kann nach den Bestimmungen des Universitätsgesetzes[^art_16-1] und des Gesetzes über die Verwaltungsrechtspflege[^art_16-2] beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
 
-<sup>2</sup> Beschwerden sind schriftlich einzureichen. Sie müssen einen bestimmten Antrag und dessen Begründung enthalten. Die Beschwerdefrist beträgt 20 Tage.
+<sup>2</sup> Beschwerden sind schriftlich einzureichen. Sie müssen einen bestimmten Antrag und dessen Begründung enthalten. Die Beschwerdefrist beträgt 30 Tage.[^art_16-3]
 
 [^art_16-1]: SRL Nr. 539
 [^art_16-2]: SRL Nr. 40
+[^art_16-3]: Fassung gemäss Änderung vom 29. April 2009, in Kraft seit dem 1. Januar 2009 (G 2009 154).
 
 ### § 17 <a id="art-17"></a>
 
