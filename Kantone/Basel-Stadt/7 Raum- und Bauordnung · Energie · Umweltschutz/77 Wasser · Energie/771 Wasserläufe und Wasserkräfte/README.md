@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [771.300](771.300%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte.md) | Gesetz betreffend Einführung des Bundesgesetzes über Nutzbarmachung der Wasserkräfte |  | 2001-01-01 | 2001-01-01 |
+| [771.300](771.300%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte.md) | Gesetz betreffend Einführung des Bundesgesetzes über Nutzbarmachung der Wasserkräfte |  | 2001-01-01 | 2009-01-01 |
 | [771.310](771.310%20Verordnung%20zum%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte%E2%80%A6.md) | Verordnung zum Gesetz betreffend Einführung des Bundesgesetzes über Nutzbarmachung der Wasserkräfte [1] |  | 2001-01-01 | 2001-01-01 |
 | [771.500](771.500%20Gesetz%20%C3%BCber%20die%20Nutzung%20von%20%C3%B6ffentlichem%20Fluss-%20und%20Grundwasser%20%28Wassernutzungsgesetz%29.md) | Gesetz über die Nutzung von öffentlichem Fluss- und Grundwasser | Wassernutzungsgesetz | 1984-01-29 | 1984-01-29 |
 | [771.510](771.510%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Nutzung%20von%20%C3%B6ffentlichem%20Fluss%E2%80%A6%20%28Wassernutzungsverordnung%29.md) | Verordnung zum Gesetz über die Nutzung von öffentlichem Fluss- und Grundwasser | Wassernutzungsverordnung | 2003-06-29 | 2003-06-29 |
