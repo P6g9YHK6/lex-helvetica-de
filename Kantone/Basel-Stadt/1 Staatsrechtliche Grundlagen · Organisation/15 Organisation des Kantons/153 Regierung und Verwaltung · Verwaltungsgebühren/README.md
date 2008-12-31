@@ -22,7 +22,7 @@
 | [153.330](153.330%20Weisung%20des%20Regierungsrates%20betreffend%20die%20Aufnahme%20von%20Telephongespr%C3%A4chen%20in%20der%20Verwaltung.md) | Weisung des Regierungsrates betreffend die Aufnahme von Telephongesprächen in der Verwaltung |  | 1991-10-03 | 1991-10-03 |
 | [153.400](153.400%20Verordnung%20betreffend%20die%20Abteilung%20Gleichstellung%20von%20Frauen%20und%20M%C3%A4nnern%E2%80%A6.md) | Verordnung betreffend die Abteilung Gleichstellung von Frauen und Männern und die Gleichstellungskommission Basel-Stadt |  | 2005-07-01 | 2009-01-01 |
 | [153.500](153.500%20Verordnung%20%C3%BCber%20die%20Mitwirkung%20der%20Quartierbev%C3%B6lkerung.md) | Verordnung über die Mitwirkung der Quartierbevölkerung |  | 2007-06-01 | 2007-06-01 |
-| [153.600](153.600%20Gesetz%20%C3%BCber%20das%20Archivwesen%20%28Archivgesetz%29.md) | Gesetz über das Archivwesen | Archivgesetz | 2005-02-27 | 2005-02-27 |
+| [153.600](153.600%20Gesetz%20%C3%BCber%20das%20Archivwesen%20%28Archivgesetz%29.md) | Gesetz über das Archivwesen | Archivgesetz | 2005-02-27 | 2009-01-01 |
 | [153.610](153.610%20Verordnung%20%C3%BCber%20die%20Registraturen%20und%20das%20Archivieren%20%28Registratur-%20und%20Archivierungsverordnung%29.md) | Verordnung über die Registraturen und das Archivieren | Registratur- und Archivierungsverordnung | 1998-11-01 | 2006-12-10 |
 | [153.800](153.800%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 1993-06-27 |
 | [153.810](153.810%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Verordnung zum Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 2006-04-30 |
