@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [371.1](371.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Familienzulagen%20%28KZG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen | KZG | 2003-01-01 | 2008-01-01 |
-| [371.11](371.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Familienzulagen%20%28KZV%29.md) | Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen | KZV | 2001-01-01 | 2001-01-01 |
+| [371.1](371.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Familienzulagen%20%28KZG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen | KZG | 2003-01-01 | 2009-01-01 |
+| [371.11](371.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Familienzulagen%20%28KZV%29.md) | Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen | KZV | 2001-01-01 | 2009-01-01 |
 | [371.15](371.15%20Reglement%20der%20kantonalen%20Familienausgleichskasse.md) | Reglement der kantonalen Familienausgleichskasse |  | 1976-01-01 | 1976-01-01 |
 | [371.151](371.151%20Regierungsratsbeschluss%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Arbeitgeber%20an%20die%20kantonale%20Familienausgleichskasse.md) | Regierungsratsbeschluss über die Beiträge der Arbeitgeber an die kantonale Familienausgleichskasse |  | 1992-01-01 | 1992-01-01 |
 | [371.17](371.17%20Regierungsbeschluss%20%C3%BCber%20die%20Abgabe%20f%C3%BCr%20den%20Lastenausgleich%20unter%20den%20Familienausgleichskassen%E2%80%A6.md) | Regierungsbeschluss über die Abgabe für den Lastenausgleich unter den Familienausgleichskassen für das Jahr 1995 |  | 1995-01-01 | 1995-01-01 |

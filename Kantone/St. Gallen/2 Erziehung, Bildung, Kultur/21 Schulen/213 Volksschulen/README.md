@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -24,8 +24,7 @@
 | [213.352.7](213.352.7%20Vereinbarung%20%C3%BCber%20die%20Volksschulverh%C3%A4ltnisse%20des%20Weilers%20Kapf%20%28Gemeinde%20Oberegg%20AI%29.md) | Vereinbarung über die Volksschulverhältnisse des Weilers Kapf (Gemeinde Oberegg AI) |  | 2003-12-17 | 2003-12-17 |
 | [213.352.8](213.352.8%20Vereinbarung%20%C3%BCber%20den%20Schulbesuch%20der%20Kinder%20aus%20dem%20Raum%20Kubel%20%28Gemeinde%20Stein%20A.Rh.%29%20in%20der%20Stadt%E2%80%A6.md) | Vereinbarung über den Schulbesuch der Kinder aus dem Raum Kubel (Gemeinde Stein A.Rh.) in der Stadt St.Gallen |  | 1990-08-01 | 1990-08-20 |
 | [213.51](213.51%20Gesetz%20%C3%BCber%20den%20Lohn%20der%20Volksschul-Lehrpersonen%20%28LLG%29.md) | Gesetz über den Lohn der Volksschul-Lehrpersonen | LLG | 2005-07-01 | 2008-01-01 |
-| [213.513](213.513%20Regierungsbeschluss%20%C3%BCber%20die%20Lohnans%C3%A4tze%20f%C3%BCr%20die%20Volksschul-Lehrpersonen%20im%20Jahr%202026.md) | Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2026 |  | 2006-01-01 | 2008-01-01 |
-| [213.513.1](213.513.1%20Regierungsbeschluss%20%C3%BCber%20die%20Anpassung%20der%20Besoldung%20der%20Volksschul-Lehrkr%C3%A4fte%20auf%20das%20Jahr%202004.md) | Regierungsbeschluss über die Anpassung der Besoldung der Volksschul-Lehrkräfte auf das Jahr 2004 |  | 2004-01-01 | 2004-01-01 |
+| [213.513](213.513%20Regierungsbeschluss%20%C3%BCber%20die%20Lohnans%C3%A4tze%20f%C3%BCr%20die%20Volksschul-Lehrpersonen%20im%20Jahr%202026.md) | Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2026 |  | 2006-01-01 | 2009-01-01 |
 | [213.550](213.550%20Verordnung%20%C3%BCber%20die%20kantonale%20Lehrerversicherungskasse%20%28VLVK%29.md) | Verordnung über die kantonale Lehrerversicherungskasse | VLVK | 2006-02-01 | 2008-01-01 |
 | [213.551](213.551%20Verordnung%20%C3%BCber%20die%20Teuerungszulagen%20an%20die%20Rentenbez%C3%BCger%20der%20kantonalen%20Lehrerversicherungskasse.md) | Verordnung über die Teuerungszulagen an die Rentenbezüger der kantonalen Lehrerversicherungskasse |  | 1994-12-20 | 1994-12-20 |
 | [213.95](213.95%20Gesetz%20%C3%BCber%20Kantonsbeitr%C3%A4ge%20an%20private%20Sonderschulen%20%28SoG%29.md) | Gesetz über Kantonsbeiträge an private Sonderschulen | SoG | 2004-06-01 | 2008-01-01 |
