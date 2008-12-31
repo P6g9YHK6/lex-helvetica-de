@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [188.21](188.21%20Verfassung%20der%20Katholischen%20Landeskirche%20des%20Kantons%20Thurgau%20%28LKV%29.md) | Verfassung der Katholischen Landeskirche des Kantons Thurgau | LKV | 1993-12-01 | 1993-12-01 |
-| [188.211](188.211%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20die%20Besoldungen%2C%20Taggelder%E2%80%A6%20%28Besoldungsverordnung%29.md) | Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen | Besoldungsverordnung | 2002-01-01 | 2002-01-01 |
+| [188.211](188.211%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20die%20Besoldungen%2C%20Taggelder%E2%80%A6%20%28Besoldungsverordnung%29.md) | Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen | Besoldungsverordnung | 2002-01-01 | 2009-01-01 |
 | [188.212](188.212%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20Kloster%20Fischingen.md) | Verordnung der Katholischen Synode betreffend Kloster Fischingen |  | 1979-06-25 | 1979-06-25 |
 | [188.213](188.213%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20Schlichtungsstelle%E2%80%A6%20%28Personalombudsstelle%29.md) | Verordnung der Katholischen Synode betreffend Schlichtungsstelle für Personalfragen (Personalombudsstelle) |  | 2004-10-01 | 2004-10-01 |
 | [188.215](188.215%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Gemeindeseelsorge%20und%20die%20caritative%20Diakonie.md) | Verordnung der Katholischen Synode über die Gemeindeseelsorge und die caritative Diakonie |  | 1996-06-24 | 1996-08-17 |
