@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [430.030](430.030%20Verordnung%20%C3%BCber%20die%20Anerkennung%20von%20Vorlehrinstitutionen.md) | Verordnung über die Anerkennung von Vorlehrinstitutionen |  | 2001-07-03 | 2001-07-03 |
 | [430.100](430.100%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20und%20weiterf%C3%BChrende%20Bildungsangebote%20%28BwBGV%29.md) | Verordnung über die Berufsbildung und weiterführende Bildungsangebote | BwBGV | 2005-01-01 | 2008-01-01 |
 | [430.180](430.180%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Amt%20f%C3%BCr%20Berufsbildung%20%28GebVAFB%29.md) | Gebührenverordnung für das Amt für Berufsbildung | GebVAFB | 2008-01-01 | 2008-01-01 ([GR 2008-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1753/pdf_file)) |
+| [430.200](430.200%20Verordnung%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Verordnung über die Brückenangebote |  | 2009-01-01 | 2009-01-01 ([GR 2008-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1843/pdf_file)) |
 | [430.250](430.250%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20der%20Hotel-%20und%20Gastrofachfrau%20und%20des%20Hotel%E2%80%A6.md) | Verordnung über die berufliche Grundbildung der Hotel- und Gastrofachfrau und des Hotel- und Gastrofachmannes |  | 2008-08-01 | 2008-08-01 |
 | [430.300](430.300%20Verordnung%20%C3%BCber%20die%20Defizitfinanzierung%20der%20Institutionen%20der%20Berufsbildung%E2%80%A6%20%28Defizitverordnung%29.md) | Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote | Defizitverordnung | 2008-01-01 | 2008-01-01 |
 | [430.350](430.350%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Leistungserbringende%20ohne%20Defizitfinanzierung%E2%80%A6%20%28Beitragsverordnung%29.md) | Verordnung über Beiträge an Leistungserbringende ohne Defizitfinanzierung in der Berufsbildung und weiterführenden Bildungsangeboten | Beitragsverordnung | 2008-01-01 | 2008-01-01 ([GR 2008-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1759/pdf_file)) |
