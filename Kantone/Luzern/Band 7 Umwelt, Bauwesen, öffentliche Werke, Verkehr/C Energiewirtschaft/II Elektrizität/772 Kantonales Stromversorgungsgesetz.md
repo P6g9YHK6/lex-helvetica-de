@@ -3,43 +3,86 @@ canton: "LU"
 nr: "772"
 title: "Kantonales Stromversorgungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/772"
-version_date: "1902-12-05"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "2011-12-12"
 in_force_since: "1902-12-05"
 source_format: "pdf"
 ---
 
-# Beschluss betreffend Vollziehung von Art. 44 des Bundesgesetzes vom 24. Juni 1902 über die elektr. Schwach- und Starkstromanlagen
+## Nr. 772 Verordnung zum Stromversorgungsgesetz 
 
-\*
-
-## vom 5. Dezember 1902
+## vom 9. Dezember 2008* (Stand 1. Januar 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-in Vollziehung von Artikel 44 des Bundesgesetzes vom 24. Juni 1902  über die elektrischen Schwach- und 1
-
-## Starkstromanlagen, lautend:
-
-«Baumäste, durch welche eine bestehende Schwach- oder Starkstromleitung gefährdet oder gestört wird, sind vom Eigentümer auf Verlangen der betreffenden Anlage gegen Entschädigung zu beseitigen.
-
-Wenn der Eigentümer die Berechtigung des Verlangens bestreitet oder wenn die beiden Parteien sich über die Höhe der Entschädigung nicht einigen können, so entscheidet endgültig eine durch die Kantonsregierung zu bezeichnende Lokalbehörde innert längstens 8 Tagen; diese wird nötigenfalls auch für Ausführung ihres Urteils besorgt sein. Die Kosten sind durch die Unternehmung zu tragen;»
-
-auf den Antrag des Baudepartementes,
+gestützt auf Artikel 30 Absatz 1 des Bundesgesetzes über die Stromversorgung vom 23. März 2007[^vom_9_dezember_2008_stand_1_januar_2009-1] sowie § 56 Absatz 2 der Verfassung des Kantons Luzern vom 17. Juni 2007[^vom_9_dezember_2008_stand_1_januar_2009-2] , auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-1\.   Als Lokalbehörde für die Entscheidung von Streitigkeiten über die Beseitigung von Baumästen und die Höhe der hiefür zu leistenden Entschädigung wird der Friedensrichter bezeichnet.
+[^vom_9_dezember_2008_stand_1_januar_2009-1]: SR 734.7
+[^vom_9_dezember_2008_stand_1_januar_2009-2]: SRL Nr. 1
 
-2\.   Diese Schlussnahme ist ins Staatsarchiv niederzulegen, durch das Kantonsblatt öffentlich bekannt zu machen, sämtlichen Friedensrichtern zuzustellen und dem Baudepartemente sowie dem eidg. Post- und Eisenbahndepartemente mitzuteilen.
+### § 1 <a id="art-1"></a>
 
-Luzern, 5. Dezember 1902
+Zweck Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Stromversorgung (Stromversorgungsgesetz) vom 23. März 2007[^art_1-1] .
 
-Namens des Regierungsrates
+[^art_1-1]: SR 734.7. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-Der Schultheiss: Vogel
+### § 2 <a id="art-2"></a>
 
-Der Staatsschreiber: Segesser * V VIII 148
+Zuständigkeit Die Dienststelle Umwelt und Energie nimmt die im Stromversorgungsgesetz dem Kanton übertragenen Aufgaben und Befugnisse wahr, soweit nachfolgend nicht eine andere Behörde als zuständig bezeichnet ist.
 
-1 SR 734.0
+### § 3 <a id="art-3"></a>
+
+2
+
+<sup>3</sup> Netzbetreiber und Netzeigentümer haben Änderungen in Bezug auf Betrieb oder Eigentum umgehend der Dienststelle Umwelt und Energie zu melden.
+
+<sup>4</sup> Die Dienststelle Umwelt und Energie führt ein öffentlich einsehbares Verzeichnis der Netzgebiete.
+
+### Leistungsaufträge
+
+### nahmen zur Bewältigung von ausserordentlichen Lagen.
+
+#### § 4 <a id="art-4"></a>
+
+Der Regierungsrat kann den Netzbetreibern Leistungsaufträge erteilen, namentlich um a. die Grundversorgung sicherzustellen, b. die Versorgungssicherheit im Netzbereich sicherzustellen, insbesondere mit Mass-
+
+### Anschlusspflicht ausserhalb des Netzgebietes
+
+### ist und schaftlich tragbar ist.
+
+#### § 5 <a id="art-5"></a>
+
+<sup>1</sup> Netzbetreiber können verpflichtet werden, auch Endverbraucher ausserhalb ihres Netzgebietes an das Elektrizitätsnetz anzuschliessen, wenn a. die Versorgung auf andere Weise nicht möglich oder wirtschaftlich nicht zumutbar
+
+b. der Anschluss für den Netzbetreiber technisch und betrieblich möglich und wirt-
+
+<sup>2</sup> Der Netzbetreiber, in dessen Netzgebiet sich der Endverbraucher befindet, wird im Umfang der Verpflichtung des Netzbetreibers gemäss Absatz 1 von seiner Anschlusspflicht befreit.
+
+### Anschluss ausserhalb der Bauzone
+
+### schaftlich tragbar ist.
+
+### tätsnetz,
+
+#### § 6 <a id="art-6"></a>
+
+<sup>1</sup> Endverbraucher ausserhalb der Bauzone, die nicht nach dem Bundesrecht Anspruch auf Anschluss an das Elektrizitätsnetz haben, sind vom Netzbetreiber an das Netz anzuschliessen, wenn a. dem Endverbraucher eine Selbstversorgung nicht zumutbar ist und b. der Anschluss für den Netzbetreiber technisch und betrieblich möglich und wirt-
+
+<sup>2</sup> Soweit keine abweichenden Regelungen bestehen, tragen Endverbraucher und Elektrizitätserzeuger ausserhalb der Bauzone die Kosten für a. Erstellung, Unterhalt und Ersatz der Anschlussleitung ab dem bestehenden Elektrizi-
+
+b. eine allfällig erforderliche Netzverstärkung.
+
+#### § 7 <a id="art-7"></a>
+
+3
+
+#### § 8 <a id="art-8"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 9. Dezember 2008
+
+Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Markus Hodel
