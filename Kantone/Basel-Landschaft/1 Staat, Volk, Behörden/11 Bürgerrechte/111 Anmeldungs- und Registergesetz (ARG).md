@@ -4,193 +4,253 @@ nr: "111"
 title: "Anmeldungs- und Registergesetz"
 short: "ARG"
 link: "https://bl.clex.ch/app/de/texts_of_law/111"
-version_date: "2007-01-01"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "2008-06-19"
 in_force_since: "1972-07-01"
 source_format: "pdf"
 ---
 
-# Gesetz a. der Ehegatte oder die Ehegattin, sofern er oder sie nicht zum Getrennt-
+1
 
-leben berechtigt ist;
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
-## über Niederlassung und Aufenthalt
+# Anmeldungs- und Registergesetz (ARG)
 
-bis <sup>2</sup>
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden Vom 19. Juni 2008<sup>1</sup> sind. > Mehr
 
-- a. der eingetragene Partner oder die eingetragene Partnerin, sofern er oder sie zusammenleben;
-- b. die im Haushalt lebenden ledigen (minderjährigen und volljährigen) Kinder
+## Erlasstitel Anmeldungs- und Registergesetz (ARG)
 
-Vom 20. März 1972 eines oder beider Elternteile sowie die Adoptivkinder.
+SGS-Nr. 111 GS 36.0752 GS-Nr. 36.0752
 
-<sup>2</sup> Beim Tod des Ehegatten oder der Ehegattin geht die Bewilligung auf die im gleichen Haushalt lebende Ehegattin bzw. den im gleichen Haushalt lebenden Ehegatten über . Führen ledige Kinder nach dem Tod ihrer Eltern den gemein-
+Erlassdatum 19. Juni 2008 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der In Kraft seit 1. Januar 2009 Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
-<sup>3</sup> GS 24.744 samen Haushalt fort, so geht die den Eltern ausgestellte Bewilligung auf sie über.
+## A. Allgemeine Bestimmungen
 
-2 bis <sup>4</sup> Beim Tod des eingetragenen Partners oder der eingetragenen Partnerin geht die Bewilligung auf den im gleichen Haushalt lebenden Partner bzw. auf die Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz: im gleichen Haushalt lebende Partnerin über.
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 
-| 1. | Niederlassung | 3  Angehörige von Niedergelassenen, die aus dem gemeinsamen Haushalt aus- |
-|---|---|---|
+### 2
 
-scheiden, haben innert Monatsfrist eigene Ausweisschriften zu hinterlegen. Es
+### 3
 
-### § 1 <a id="art-1"></a>
+#### § 1 Regelungsbereich <a id="art-1"></a>
 
-Begriff wird ihnen eine Niederlassungs- oder Aufenthaltsbewilligung ausgestellt.
-
-<sup>1</sup> Schweizerbürger, die mit der Absicht dauernden Verbleibens in eine Gemeinde zuziehen, gelten unter Vorbehalt nachstehender Abweichungen als Niedergelas-
-
-### § 5 Verweigerung und Entzug <a id="art-5"></a>
-
-sene. Sie haben um eine Niederlassungsbewilligung nachzusuchen. Einem Schweizerbürger kann die Niederlassungsbewilligung weder verweigert
-
-<sup>2</sup> Gemeindebürger, die sich in ihrer Heimatgemeinde niederlassen wollen, haben noch entzogen werden. sich unter Rückgabe des Heimatscheines innert 14 Tagen bei der Gemeindeverwaltung (Gemeindekanzlei) anzumelden.
-
-### § 6 Recht der Niedergelassenen <a id="art-6"></a>
-
-Der niedergelassene Schweizerbürger geniesst an seinem Wohnort alle Rechte
-
-### § 2 Gesuch <a id="art-2"></a>
-
-der Kantonsbürger und mit diesen auch alle Rechte der Gemeindebürger. Der Das Gesuch um Erteilung der Niederlassungsbewilligung ist innert 14 Tagen Mitanteil an Bürger- und Korporationsgütern sowie das Stimmrecht in rein bürgernach der Ankunft in der Gemeinde unter Abgabe der Ausweisschriften (Heilichen Angelegenheiten sind jedoch ausgenommen (Artikel 43 der Bundesmatschein, Interims-Heimatschein und Heimatausweis) der Gemeindeverwaltung verfassung). (Gemeindekanzlei) einzureichen. Bei der Anmeldung ist ausserdem das Familienbüchlein vorzuweisen oder es sind die Personalien anderweitig hinreichend nachzuweisen.
-
-### 2. Aufenthalt
-
-#### § 3 Bewilligung, Beschränkte Dauer <a id="art-3"></a>
-
-#### § 7 Aufenthalt <a id="art-7"></a>
-
-<sup>1</sup> Die Bewilligung zur Niederlassung wird unter Vorbehalt von § 77 des Gemein-
-
-<sup>1</sup> Um eine Aufenthaltsbewilligung haben folgende Schweizerbürger nachzusudegesetzes vom Gemeinderat erteilt. Ihre Dauer ist unbefristet. chen:
-
-<sup>2</sup> Ist die Gültigkeitsdauer der Ausweisschriften beschränkt, so gilt die gleiche a. Personen mit vorwiegend kurzfristigen Arbeitsverhältnissen Beschränkung für die Niederlassung. Dies ist in der Bewilligung ausdrücklich zu
-
-| vermerken. | b. | Schüler, Studenten und Lehrlinge |
-|---|---|---|
-| c. | Wochenaufenthalter |
-
-#### § 4 Angehörige <a id="art-4"></a>
-
-| 1 | 1 | Fassung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007. |
-|---|---|---|
-
-In die Niederlassungsbewilligung sind eingeschlossen:
-
-<sup>2</sup> <sup>Ergänzung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007.</sup>
-
-Fassung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007.
-
-Ergänzung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007.
-
-79 - 1.9.2007 3 4
-
-| d. | Anstalts- und Heiminsassen unter Vorbehalt der Ausnahmen in Absatz 2 | Der Niedergelassene oder Aufenthalter erhält über die erteilte Bewilligung eine |
-|---|---|---|
-
-Bescheinigung, in der die hinterlegten Ausweisschriften aufgeführt sind e. minderjährige Kost- und Pflegekinder, sofern das Pflegeverhältnis bloss vorübergehender Natur ist
-
-| f. | Bevormundete am tatsächlichen Wohnort. | § 12 | Verbot besonderer Lasten |
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
 
-Ein Schweizerbürger darf im Zusammenhang mit seiner Niederlassung oder
+Dieses Gesetz regelt
 
-<sup>2</sup> Von der Pflicht zur Einholung einer Aufenthaltsbewilligung sind befreit: seinem Aufenthalt mit keiner Bürgschaft und mit keinen anderen besonderen a. Insassen von Spitälern, Erholungs- und Kinderheimen Lasten belegt werden. Die Wohnsitzgemeinde darf ihn überdies nicht höher b. Zwangsaufenthalter in Anstalten besteuern als den Gemeindebürger (Artikel 45 der Bundesverfassung) c. Personen mit bloss kurzfristigem Verweilen (Ferien, Besuche und dergleichen).
+- a. den Vollzug des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) sowie der darauf beruhenden Bundeserlasse;
+- b. die An-, Um- und Abmeldungspflicht natürlicher Personen bei Niederlassung oder Aufenthalt in der Einwohnergemeinde;
+- c. die Führung eines kantonalen Personenregisters.
 
-#### § 13 Erlöschen der Bewilligung <a id="art-13"></a>
+#### § 2 Einwohnerregister <a id="art-2"></a>
 
-<sup>3</sup> Dauert der Aufenthalt der unter Absatz 2 lit. c. genannten Personen länger als Die Niederlassungs- oder Aufenthaltsbewilligung erlischt mit der Abmeldung oder drei Monate, so ist um eine Aufenthaltsbewilligung nachzusuchen. mit dem Wegzug aus der Gemeinde ohne Abmeldung, ferner wenn die Ausweisschriften abgelaufen sind.
+<sup>1</sup> Die Einwohnergemeinden führen Register über die Personen, die sich bei ihnen niedergelassen haben oder sich aufhalten (kurz: Einwohnerregister).
 
-#### § 8 Gesuch <a id="art-8"></a>
+<sup>2</sup> Das Einwohnerregister enthält die Daten zu den Merkmalen gemäss dem
 
-Das Gesuch um Bewilligung des Aufenthaltes ist zusammen mit dem Heimat-
+<sup>4</sup> Registerharmonisierungsgesetz .
 
-#### § 14 Abmeldung <a id="art-14"></a>
+<sup>3</sup> Zusätzlich enthält es von jeder niedergelassenen Person die Daten zu folgenden Merkmalen:
 
-schein, dem Interims-Heimatschein oder dem Heimatausweis innert 14 Tagen
+- a. Eltern und Kinder mit jeweils amtlichem Namen, Vornamen und Geburtsdatum;
+- b. familienrechtliche Beziehungen zu den Personen im selben Haushalt.
 
-<sup>1</sup> Vor dem Wegzug haben sich Niedergelassene und Aufenthalter aus der Genach der Ankunft in der Gemeinde der Gemeindeverwaltung (Gemeindekanzlei) meindeverwaltung (Gemeindekanzlei) unter Rückgabe der Bewilligung abzumeleinzureichen. den.
+<sup>1</sup> <sup>Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. August 2008.</sup>
 
-<sup>2</sup> Adressänderungen innerhalb der Gemeinde sind der Gemeindeverwaltung
+<sup>2</sup> <sup>GS 29.276, SGS 100</sup>
 
-#### § 9 Bewilligung <a id="art-9"></a>
+<sup>3</sup> <sup>SR 431.02</sup> SR 431.02
 
-(Gemeindekanzlei) innert 14 Tagen anzuzeigen.
+82 - 1.1.2009 3
 
-<sup>1</sup> Die Aufenthaltsbewilligung wird unter Vorbehalt von § 77 des Gemeindegesetzes vom Gemeindepräsidenten erteilt.
+| Auf Wunsch der verzeichneten Person enthält es zudem die Daten zu folgen- | § 6 | Unterlassung der Meldung |
+|---|---|---|
+| den Merkmalen: | 1 |
 
-#### § 15 Meldepflicht <a id="art-15"></a>
+Unterlässt eine Person die fristgerechte An-, Um- oder Abmeldung, nimmt die a. Anrede und Titel; Gemeindeverwaltung diese von Amtes wegen sowie durch Verfügung vor.
 
-<sup>2</sup> Sie ist befristet und kann weder verweigert noch entzogen werden. Wer Personen, die zum Einholen einer Niederlassungs- oder Aufenthaltsbewilligung verpflichtet sind, bei sich aufnimmt, muss dies innert 14 Tagen der Gemeindeverwaltung (Gemeindekanzlei) mitteilen. Der Wegzug der genannten Personen ist ebenfalls innerhalb des gleichen Zeitraumes anzuzeigen.
+<sup>2</sup> b. Name und Adresse derjenigen Person, die im Ereignisfall benachrichtigt Die Gemeindeverwaltung auferlegt der Person die Kosten des Verwaltungsaufwerden soll. wandes, sofern diese nicht nachweist, dass sie aus achtenswerten Gründen an der fristgerechten An-, Um- oder Abmeldung verhindert gewesen ist.
 
-### 3. Allgemeine Bestimmungen
+<sup>3</sup> Die Verfügung der Gemeindeverwaltung kann durch Beschwerde innert 10
 
-#### § 10 Heimatschein, Interims-Heimatschein, Heimatausweis <a id="art-10"></a>
+#### § 3 Bekanntgabe von Einwohnerregisterdaten an Private <a id="art-3"></a>
 
-#### § 16 Kontrolle <a id="art-16"></a>
+Tagen beim Gemeinderat angefochten werden.
 
-<sup>1</sup> Der Heimatschein ist eine von der Heimatbehörde nach den bundesrechtlichen In den Gemeinden sind Einwohnerregister, unterteilt in Niedergelassene und Vorschriften ausgestellte Urkunde, die bezeugt, dass der Inhaber und, wenn er Aufenthalter, zu führen. verheiratet ist, seine Frau und Kinder als Gemeindeangehörige anerkannt werden und dass sie stets in die Heimatgemeinde zurückkehren können.
+<sup>1</sup> Die Gemeindeverwaltung gibt Privaten auf Gesuch hin folgende Daten einer einzelnen Person, die im Einwohnerregister verzeichnet ist, bekannt:
 
-#### § 17 Gebühren <a id="art-17"></a>
+#### § 7 Mitteilungs- und Auskunftspflicht <a id="art-7"></a>
 
-<sup>2</sup> Der Interims-Heimatschein ist ein von der zuständigen Behörde ausgestelltes
+a. amtlicher Name,
 
-<sup>1</sup> Für die Erteilung der Niederlassungs- und der Aufenthaltsbewilligung ist eine Ersatzpapier für den fehlenden Heimatschein. Gebühr zu entrichten. Ihre Höhe wird durch Beschluss des Regierungsrates
+<sup>1</sup> Personen, die in eigenem oder fremdem Namen meldepflichtigen Personen b. Vorname, Räumlichkeiten vermieten oder die meldepflichtige Personen bei sich oder in c. Geschlecht, Kollektivhaushalten aufnehmen, teilen dies der Gemeindeverwaltung innert 14 d. Geburtsdatum, Tagen seit dem Mietantritt bzw. seit der Aufnahme mit. Ebenso teilen sie die e. Wohnadresse und Zustelladresse. Beendigung der Miete oder der Aufnahme innert 14 Tagen mit.
 
-<sup>3</sup> Der Heimatausweis ist eine befristete Bescheinigung für den Inhaber, dass der festgelegt. Heimatschein am Niederlassungsort hinterlegt ist. Er ist überdies bei getrennt
+<sup>2</sup> <sup>2</sup> Sie gibt weitere Daten der verzeichneten Person bekannt, sofern die gesuchs- Personen gemäss Absatz 1 sowie Arbeitgebende, die meldepflichtige Personen tellende Person an deren Identifizierung oder für Nachforschungen ein berechtig- beschäftigen, geben der Gemeindeverwaltung auf Anfrage hin unentgeltlich tes Interesse glaubhaft macht. Auskunft über meldepflichtige Personen, wenn diese ihren Meldepflichten nicht nachkommen.
 
-<sup>2</sup> Versorgte Kinder sind von der Gebührenpflicht befreit. lebenden Ehegatten Ersatzpapier der Ehefrau für den fehlenden Heimatschein.
+<sup>3</sup> Sie gibt nach Merkmalen geordnete Daten gemäss Absatz 1 über mehrere
+
+<sup>3</sup> verzeichnete Personen bekannt, sofern die gesuchstellende Person die Daten für Inner- und ausserkantonale Personen des privaten und öffentlichen Rechts, die für ihre Tä-tigkeit Verzeichnisse über Gebäude und Wohnungen führen, geben schützenswerte ideelle Zwecke verwendet. der Gemeindeverwaltung auf Anfrage hin unentgeltlich Auskunft zur Bestimmung
+
+<sup>4</sup> Sie macht die im Einwohnerregister verzeichneten Personen namentlich bei und Nachführung des Wohnungsidentifikators einer meldepflichtigen Person. deren An- oder Ummeldung auf die Möglichkeit der Datensperrung gemäss der kantonalen Gesetzgebung über den Datenschutz aufmerksam.
+
+#### § 8 Adressnachtragsmeldungen <a id="art-8"></a>
+
+Bei der An-, Um- und Abmeldung bietet die Gemeindeverwaltung den Personen Adressnachtragsmeldungen an kantonale Verwaltungsstellen an und leitet diese
+
+## B. Meldungen
+
+unentgeltlich weiter.
+
+### § 4 Anmeldungs-, Ummeldungs- und Abmeldungspflicht <a id="art-4"></a>
+
+<sup>1</sup> Personen, die für Niederlassung oder Aufenthalt in die Einwohnergemeinde
+
+| zuziehen, melden sich bei der Gemeindeverwaltung an. | C. | Kantonales Personenregister |
+|---|---|---|
+
+<sup>2</sup> Angemeldete Personen, die innerhalb der Einwohnergemeinde umziehen oder
+
+| die aus der Einwohnergemeinde wegziehen, melden sich bei der Gemeindever- | § 9 | Register, Zweck |
+|---|---|---|
+| waltung um bzw. ab. | 1 |
+
+Der Kanton führt ein kantonales Personenregister.
+
+<sup>2</sup> Im kantonalen Personenregister sind alle natürlichen Personen erfasst, die im Kanton Niederlassung, Aufenthalt oder Grundeigentum haben, sowie alle juristi-
+
+### § 5 Frist, Daten, Gebührenfreiheit <a id="art-5"></a>
+
+schen Personen, die im Kanton Grundeigentum haben.
+
+<sup>1</sup> Meldepflichtige Personen nehmen die An-, Um- oder Abmeldung innert 14
+
+<sup>3</sup> Tagen seit dem begründenden Ereignis vor. Es hat zum Zweck,
+
+<sup>2</sup> Sie geben allfällig fehlende Daten bekannt, die für das Einwohnerregister a. den Einwohnerinnen und Einwohnern sowie den Grundeigentümerinnen und Grundeigentümern Personen- und Adressangaben an staatliche Stellen zu benötigt werden, und belegen sie nötigenfalls. vereinfachen,
+
+<sup>3</sup> An-, Um- und Abmeldung sind gebührenfrei.
+
+82 - 1.1.2009 5
+
+| b. den eidgenössischen, kantonalen und kommunalen Stellen die zur Erfüllung | § 12 | Datenmeldungen des Personenregisters |
+|---|---|---|
+| ihrer gesetzlichen Aufgaben erforderlichen Personendaten aktualisiert bereit | 1 |
+
+Das kantonale Personenregister meldet den einwohnerregisterführenden zu stellen, Stellen innerhalb und ausserhalb des Kantons die Einwohnerregisterdaten zu-
+
+| c. | im Ereignisfall aktuelle Personendaten abfragen zu können. | und wegziehender Personen. |
+|---|---|---|
+
+<sup>2</sup> Es meldet den Bundesstellen die bundesrechtlich verlangten Daten.
+
+### § 10 Inhalt <a id="art-10"></a>
+
+### § 13 Kantonaler Personenidentifikator <a id="art-13"></a>
+
+<sup>1</sup> Das kantonale Personenregister enthält von den natürlichen Personen, die im
+
+<sup>1</sup> Kanton Niederlassung oder Aufenthalt haben, die aktuellen Daten des Einwoh- Der Kanton ordnet jeder Person, die im kantonalen Personenregister verzeichnerregisters. net ist, einen kantonalen Personenidentifikator zu. Dieser ist so auszugestalten,
+
+<sup>2</sup> dass an ihm keine Daten der Person ablesbar sind. Es enthält von den natürlichen Personen, die im Kanton Grundeigentum und
+
+<sup>2</sup> keine Niederlassung oder Aufenthalt haben, die aktuellen Daten zu folgenden Der kantonale Personenidentifikator ist der betreffenden Person auf Verlangen Merkmalen: bekannt zu geben.
+
+a. Versichertennummer gemäss Artikel 50c des Bundesgesetzes vom
 
 <sup>1</sup>
 
-#### § 18 Strafbestimmung <a id="art-18"></a>
+- 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (kurz:
 
-#### 1 3
+### § 14 Abfrage <a id="art-14"></a>
 
-##### § 11 Hinterlegung der Ausweisschriften, Bescheinigung <a id="art-11"></a>
+Versichertennummer),sofern vorhanden;
 
-Wer innert der vorgeschriebenen Frist nicht um die Bewilligung zur Niederlassung
+<sup>1</sup> Kantonale und kommunale Stellen dürfen diejenigen Daten im kantonalen b. amtlicher Name und die anderen in den Zivilstandsregistern beurkundeten Personenregister abfragen oder sich systematisch melden lassen, die sie zur Namen einer Person; Erfüllung ihrer gesetzlichen Aufgaben benötigen. c. alle Vornamen in der richtigen Reihenfolge;
 
-<sup>1</sup> Die Ausweisschriften bleiben während der Dauer der Niederlassung oder des Aufenthaltes bei der Gemeindeverwaltung (Gemeindekanzlei) hinterlegt. Fassung vom 19. Juni 2003 (GS 34.1223), in Kraft seit 1. Januar 2003.
+<sup>2</sup> Als kantonale und kommunale Stellen gelten: d. Wohnadresse und Zustelladresse einschliesslich Postleitzahl, Ort und gegea. die Direktionen und ihre Dienststellen, benenfalls Land; b. die Landeskanzlei, e. Geburtsdatum; c. die Gerichte, f. Geschlecht; d. die Basellandschaftliche Gebäudeversicherung, g. Anrede und Titel. e. die Sozialversicherungsanstalt Basel-Landschaft,
 
-79 - 1.9.2007 5 6
+<sup>3</sup> Es enthält von den juristischen Personen mit Grundeigentum im Kanton die f. die Basellandschaftliche Pensionskasse, aktuellen Daten zu folgenden Merkmalen: g. die Geschäftsstelle des Tarifverbundes Nordwestschweiz, a. Name; h. die Verwaltungen der Einwohnergemeinden, b. Sitzadresse und Zustelladresse einschliesslich Postleitzahl, Ort und gegebei. die Verwaltungen der Bürgergemeinden, nenfalls Land; j. die Verwaltungen der Kirchgemeinden der Landeskirchen. c. Handelsregisternummer, sofern vorhanden.
 
-| oder zum Aufenthalt nachsucht, sich nicht abmeldet oder die Anzeige gemäss § | § 24 | Inkrafttreten |
+<sup>3</sup> Der Regierungsrat legt in der Verordnung die Abfrageberechtigungen im Einzelnen fest.
+
+### § 11 Datenmeldungen ans Personenregister <a id="art-11"></a>
+
+<sup>1</sup> Die Einwohnergemeinden melden die Daten des Einwohnerregisters und deren
+
+### § 15 Systematische Verwendung der Identifikatoren <a id="art-15"></a>
+
+Änderungen an das kantonale Personenregister. Abfrageberechtigte Stellen dürfen zur Erfüllung ihrer gesetzlichen Aufgaben den
+
+<sup>2</sup> Der Regierungsrat regelt die Datenmeldungen der kantonalen Stellen an das kantonalen Personenidentifikator sowie die Versichertennummer systematisch kantonale Personenregister. verwenden, wenn zu dieser die Bedingungen des Bundesrechts erfüllt sind.
+
+<sup>3</sup> Die Datenmeldungen erfolgen innert eines Arbeitstages seit Kenntnis der Daten sowie in der vom Regierungsrat festgelegten elektronischen Form.
+
+### § 16 Datenschutz <a id="art-16"></a>
+
+<sup>1</sup> Alle Tätigkeiten unterstehen der kantonalen Gesetzgebung über den Datenschutz.
+
+SR 831.10
+
+82 - 1.1.2009 6 7
+
+| Die zuständige Direktion erstellt für den Betrieb des kantonalen Personen- | § 22 | Aufhebung bisherigen Rechts |
 |---|---|---|
+| registers ein Datenschutz- und -sicherheitskonzept, das anerkannten Standards | 1 |
 
-1 Absatz 2, § 14 Absatz 2, § 15 oder § 21 dieses Gesetzes unterlässt, wird vom Dieses Gesetz tritt nach Annahme durch das Volk und der Genehmigung durch Gemeinderat gemäss den §§ 81-83 des Gemeindegesetzes mit einer Busse bis <sup>2</sup> den Bundesrat auf Beschluss des Landrates in Kraft . zu 5'000 Fr. bestraft.
+Das Gesetz vom 20. März 1972 über Niederlassung und Aufenthalt wird aufgeentspricht. hoben.
 
-##### § 19 Verweisung <a id="art-19"></a>
+### § 17 Kosten <a id="art-17"></a>
 
-Wer nicht fristgemäss um eine Niederlassungs- oder eine Aufenthaltsbewilligung nachsucht oder sich nach Ablauf letzterer weiter in der Gemeinde aufhält, kann vom Gemeinderat aus der Gemeinde verwiesen werden.
+### § 23 Übergangsregelungen <a id="art-23"></a>
 
-### 4. Ausländer
+<sup>1</sup> Die Einwohnergemeinden sowie der Kanton tragen die Kosten für die Erhebung
 
-#### § 20 Vorbehalt des Bundesrechts <a id="art-20"></a>
+<sup>1</sup> Die Einwohnergemeinden erstellen die Einwohnerregister spätestens bis zum und Erfassung ihrer meldepflichtigen Daten je selbst. 15. Januar 2010.
 
-Niederlassung und Aufenthalt der Ausländer richten sich nach dem Bundesgesetz über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931 und den gestützt darauf ergangenen eidgenössischen und kantonalen Erlassen.
+<sup>2</sup> Der Kanton trägt die Kosten für den Betrieb des kantonalen Personenregisters
 
-### 5. Geschäftsdomizil
+<sup>2</sup> Die erstmaligen Datenmeldungen an das kantonale Personenregister erfolgen und der Datenübermittlung an dieses. spätestens bis zum 15. April 2010.
 
-#### § 21 Anmeldepflicht <a id="art-21"></a>
+<sup>3</sup> Die Abfrage von Daten des kantonalen Personenregisters ist unentgeltlich.
 
-Wer ein Gewerbe betreibt, ohne dass er in der betreffenden Gemeinde Wohnsitz hat, muss dies innert 14 Tagen der Gemeindeverwaltung (Gemeindekanzlei) anmelden.
+### § 24 Inkrafttreten, Kenntnisgabe <a id="art-24"></a>
 
-### 6. Vollzugs-, Übergangs- und Schlussbestimmungen
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2009 in Kraft.
 
-#### § 22 Vollzug <a id="art-22"></a>
+## D. Schlussbestimmungen <sup>2</sup>
 
-Der Regierungsrat erlässt über die Einführung und Anwendung dieses Gesetzes die erforderlichen Weisungen.
+Es ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
 
-#### § 23 Aufhebung bisherigen Rechts <a id="art-23"></a>
+### § 18 Strafbestimmung <a id="art-18"></a>
 
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die §§ 92–112 des Gesetzes betreffend die Organisation und Verwaltung der Gemeinden vom 14. März 1881 und § 76 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941.
+<sup>1</sup> Wer die fristgerechte An-, Um- oder Abmeldung unterlässt, wer die Mitteilung gemäss § 7 Absatz 1 unterlässt, wer die Auskunft gemäss § 7 Absätze 2 oder 3 trotz schriftlicher Mahnung verweigert oder wer bei den Meldungen, Mitteilungen oder Auskünften vorsätzlich falsche Angaben macht, wird mit Busse bis 5'000 Fr. bestraft. Versuch und Gehilfenschaft sind strafbar.
 
-<sup>1</sup> <sup>In der Volksabstimmung vom 4. Juni 1972 angenommen.</sup>
+<sup>2</sup> <sup>1</sup> Zuständigkeit und Verfahren richten sich nach dem Gemeindegesetz .
 
-Vom Bundesrat am 16. November 1972 genehmigt.
+### § 19 Änderung des Gesetzes über die politischen Rechte <a id="art-19"></a>
 
-Durch LRB vom 26. Juni 1972 auf den 1. Juli 1972 in Kraft gesetzt.
+<sup>2</sup> Das Gesetz vom 7. September 1981 über die politischen Rechte wird wie folgt geändert: ...<sup>3</sup>
 
-79 - 1.9.2007
+### § 20 Änderung des Datenschutzgesetzes <a id="art-20"></a>
+
+<sup>4</sup> Das Gesetz vom 7. März 1991 über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...<sup>5</sup>
+
+### § 21 Änderung des Begräbnisgesetzes <a id="art-21"></a>
+
+<sup>6</sup> Das Gesetz vom 19. Oktober 1931 über das Begräbniswesen wird wie folgt geändert: ...<sup>7</sup>
+
+<sup>1</sup> <sup>GS 24.293, SGS 180</sup>
+
+<sup>2</sup> <sup>GS 27.820, SGS 120</sup>
+
+<sup>3</sup> <sup>GS 36.757</sup>
+
+<sup>4</sup> <sup>GS 30.625, SGS 162</sup>
+
+<sup>5</sup> <sup>GS 36.757</sup>
+
+<sup>6</sup> <sup>GS 17.532, SGS 904</sup> GS 36.758 <sup>GS 24.744, SGS 111</sup>
+
+82 - 1.1.2009

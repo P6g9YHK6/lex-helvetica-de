@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [780](780%20Umweltschutzgesetz%20Basel-Landschaft%20%28USG%20BL%29.md) | Umweltschutzgesetz Basel-Landschaft | USG BL | 2004-01-01 | 2007-05-01 |
+| [780](780%20Umweltschutzgesetz%20Basel-Landschaft%20%28USG%20BL%29.md) | Umweltschutzgesetz Basel-Landschaft | USG BL | 2004-01-01 | 2009-01-01 |
 | [780.11](780.11%20Verordnung%20%C3%BCber%20den%20Umweltschutz%20%28USV%29.md) | Verordnung über den Umweltschutz | USV | 2004-03-01 | 2007-05-01 |
 | [781.11](781.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Vollzugsaufgaben%20im%20Bereich%20L%C3%A4rmschutz.md) | Verordnung über die Gebühren für Vollzugsaufgaben im Bereich Lärmschutz |  | 1998-04-01 | 1998-04-01 |
 | [781.12](781.12%20Verordnung%20%C3%BCber%20die%20Massnahmen%20zur%20Reduktion%20der%20Feinstaubbelastung%20in%20der%20Luft%20bei%E2%80%A6%20%28SMOG-Verordnung%29.md) | Verordnung über die Massnahmen zur Reduktion der Feinstaubbelastung in der Luft bei austauscharmen Wetterlagen | SMOG-Verordnung | 2007-03-01 | 2007-03-01 |
@@ -27,7 +27,7 @@
 | [783.55](783.55%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20der%20Einwohnergemeinde%20Hochwald%E2%80%A6%20%28ARA%20Birs%201%20und%20ARA%20Birs%202%29.md) | Vertrag über die Ableitung der Abwässer der Einwohnergemeinde Hochwald und deren Reinigung in den basellandschaftlichen Abwasserreinigungsanlagen Birs 1 und Birs 2 | ARA Birs 1 und ARA Birs 2 | 2004-01-01 | 2004-01-01 |
 | [783.56](783.56%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20der%20Einwohnergemeinde%20Nuglar-St.%20Pantaleon%E2%80%A6%20%28ARA%20Ergolz%202%29.md) | Vertrag über die Ableitung der Abwässer der Einwohnergemeinde Nuglar-St. Pantaleon (Ortsteile St. Pantaleon, Neu-Nuglar und Orismühle) und deren Reinigung in der basellandschaftlichen Abwasserreinigungsanlage Ergolz 2 (ARA Ergolz 2) |  | 2006-01-01 | 2006-01-01 |
 | [784.11](784.11%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20K%C3%BChlger%C3%A4ten.md) | Verordnung über die Entsorgung von Kühlgeräten |  | 1990-06-01 | 1990-06-01 |
-| [784.22](784.22%20Verordnung%20%C3%BCber%20Preise%20f%C3%BCr%20die%20Entsorgung%20von%20Abf%C3%A4llen%20und%20speziellen%20Abw%C3%A4ssern.md) | Verordnung über Preise für die Entsorgung von Abfällen und speziellen Abwässern |  | 2005-01-01 | 2007-01-01 |
+| [784.22](784.22%20Verordnung%20%C3%BCber%20Preise%20f%C3%BCr%20die%20Entsorgung%20von%20Abf%C3%A4llen%20und%20speziellen%20Abw%C3%A4ssern.md) | Verordnung über Preise für die Entsorgung von Abfällen und speziellen Abwässern |  | 2005-01-01 | 2009-01-01 |
 | [784.9](784.9%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Annahme%20von%20Abf%C3%A4llen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Annahme von Abfällen in der Kehrichtverwertungsanlage Basel und der Deponie Elbisgraben |  | 1998-05-19 | 1998-05-19 |
 | [786.131](786.131%20Vereinbarung%20%C3%BCber%20die%20Kontrolle%20der%20Industriefeuerungen.md) | Vereinbarung über die Kontrolle der Industriefeuerungen |  | 1988-02-24 | 1988-02-24 |
 | [786.14](786.14%20Verordnung%20%C3%BCber%20die%20Versch%C3%A4rfung%20von%20Emissionsbegrenzungen%20f%C3%BCr%20station%C3%A4re%20Anlagen%20%28VVESA%29.md) | Verordnung über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen | VVESA | 1997-01-01 | 2008-07-01 |
