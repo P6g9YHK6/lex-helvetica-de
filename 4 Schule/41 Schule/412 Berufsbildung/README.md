@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
 
 ## Erlasse
 
@@ -80,6 +80,7 @@
 | [412.101.220.79](412.101.220.79%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 12. Dezember 2007 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Spengler-Sanitärinstallateure und des Lehrplans für den beruflichen Unterricht |  | 2008-01-01 | 2008-01-01 ([AS 2008 197](https://fedlex.data.admin.ch/eli/oc/2008/61)) |
 | [412.101.220.80](412.101.220.80%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Berufsfeld%20%C2%ABVerkehrswegbau%C2%BB%20EFZ%20%282007%29.md) | Verordnung des SBFI vom 18. Dezember 2007 über die berufliche Grundbildung Berufsfeld «Verkehrswegbau» EFZ |  | 2008-03-01 | 2008-03-01 ([AS 2008 351](https://fedlex.data.admin.ch/eli/oc/2008/93)) |
 | [412.101.220.81](412.101.220.81%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Berufsfeld%20%C2%ABVerkehrswegbau%C2%BB%20EBA%20%282007%29.md) | Verordnung des SBFI vom 18. Dezember 2007 über die berufliche Grundbildung Berufsfeld «Verkehrswegbau» EBA |  | 2008-03-01 | 2008-03-01 ([AS 2008 353](https://fedlex.data.admin.ch/eli/oc/2008/94)) |
+| [412.101.220.82](412.101.220.82%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 23. April 2008 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Luftverkehrsangestellten und des Lehrplans für den beruflichen Unterricht |  | 2009-01-01 | 2009-01-01 ([AS 2008 3719](https://fedlex.data.admin.ch/eli/oc/2008/494)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29%20%282005%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29%20%281998%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
