@@ -12,4 +12,4 @@
 | [650.400](650.400%20Gesetz%20betreffend%20die%20Erhebung%20einer%20Gasttaxe.md) | Gesetz betreffend die Erhebung einer Gasttaxe |  | 1999-01-01 | 2009-01-01 |
 | [650.410](650.410%20Verordnung%20zum%20Gesetz%20betreffend%20die%20Erhebung%20einer%20Gasttaxe%20%28Gasttaxenverordnung%29.md) | Verordnung zum Gesetz betreffend die Erhebung einer Gasttaxe | Gasttaxenverordnung | 2004-08-08 | 2009-01-01 |
 | [650.500](650.500%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge.md) | Gesetz über die Besteuerung der Motorfahrzeuge |  | 1999-01-01 | 2009-01-01 |
-| [650.510](650.510%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge.md) | Verordnung zum Gesetz über die Besteuerung der Motorfahrzeuge |  | 2002-01-01 | 2007-01-01 |
+| [650.510](650.510%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge.md) | Verordnung zum Gesetz über die Besteuerung der Motorfahrzeuge |  | 2002-01-01 | 2009-01-01 |
