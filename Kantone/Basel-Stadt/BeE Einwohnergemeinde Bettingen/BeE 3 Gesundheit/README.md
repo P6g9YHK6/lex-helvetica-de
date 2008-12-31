@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [BeE 328.500](BeE%20328.500%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20der%20Einwohnergemeinde%20Bettingen%20sowie%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen |  | 2009-01-01 | 2009-01-01 |
 | [BeE 328.600](BeE%20328.600%20Ordnung%20betreffend%20die%20Zahnpflege%20bei%20Kindern%20%28Zahnpflegeordnung%29.md) | Ordnung betreffend die Zahnpflege bei Kindern | Zahnpflegeordnung | 2002-05-24 | 2002-05-24 |
 | [BeE 328.610](BeE%20328.610%20Reglement%20betreffend%20die%20Zahnpflege%20bei%20Kindern%20%28Zahnpflegereglement%29.md) | Reglement betreffend die Zahnpflege bei Kindern (Zahnpflegereglement) | Zahnpflegereglement | 1995-01-01 | 1995-01-01 |
 | [BeE 329.400](BeE%20329.400%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20der%20Einwohnergemeinde%20Riehen%20sowie%20der%20Einwohnergemeinde%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Riehen sowie der Einwohnergemeinde Bettingen betreffend Planung des Angebots an Pflegeheimplätzen und Pflegeberatung [1] |  | 2002-07-01 | 2002-07-01 |
