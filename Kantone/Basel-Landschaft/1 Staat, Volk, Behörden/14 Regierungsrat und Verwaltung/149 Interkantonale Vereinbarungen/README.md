@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [149.11](149.11%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-01-01 | 2009-01-01 |
 | [149.21](149.21%20Vereinbarung%20%C3%BCber%20die%20Konferenz%20der%20Kantonsregierungen.md) | Vereinbarung über die Konferenz der Kantonsregierungen |  | 1993-10-08 | 1993-10-08 |
 | [149.41](149.41%20Vereinbarung%20%C3%BCber%20die%20Nordwestschweizer%20Regierungskonferenz.md) | Vereinbarung über die Nordwestschweizer Regierungskonferenz |  | 2004-07-01 | 2007-07-01 |
 | [149.5](149.5%20Vereinbarung%20%C3%BCber%20die%20Organisation%20und%20die%20F%C3%BChrung%20der%20Regionalplanung%20beider%20Basel.md) | Vereinbarung über die Organisation und die Führung der Regionalplanung beider Basel |  | 2004-07-01 | 2004-07-01 |
