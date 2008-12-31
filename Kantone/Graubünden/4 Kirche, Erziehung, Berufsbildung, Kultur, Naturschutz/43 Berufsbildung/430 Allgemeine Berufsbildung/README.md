@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [430.000](430.000%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20und%20weiterf%C3%BChrende%20Bildungsangebote%20%28BwBG%29.md) | Gesetz über die Berufsbildung und weiterführende Bildungsangebote | BwBG | 2004-08-15 | 2008-09-01 |
-| [430.100](430.100%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20und%20weiterf%C3%BChrende%20Bildungsangebote%20%28BwBGV%29.md) | Verordnung über die Berufsbildung und weiterführende Bildungsangebote | BwBGV | 2005-01-01 | 2008-01-01 |
+| [430.100](430.100%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20und%20weiterf%C3%BChrende%20Bildungsangebote%20%28BwBGV%29.md) | Verordnung über die Berufsbildung und weiterführende Bildungsangebote | BwBGV | 2005-01-01 | 2009-01-01 |
 | [430.180](430.180%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Amt%20f%C3%BCr%20Berufsbildung%20%28GebVAFB%29.md) | Gebührenverordnung für das Amt für Berufsbildung | GebVAFB | 2008-01-01 | 2008-01-01 ([GR 2008-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1753/pdf_file)) |
 | [430.200](430.200%20Verordnung%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Verordnung über die Brückenangebote |  | 2009-01-01 | 2009-01-01 ([GR 2008-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1843/pdf_file)) |
 | [430.250](430.250%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20der%20Hotel-%20und%20Gastrofachfrau%20und%20des%20Hotel%E2%80%A6.md) | Verordnung über die berufliche Grundbildung der Hotel- und Gastrofachfrau und des Hotel- und Gastrofachmannes |  | 2008-08-01 | 2008-08-01 |
