@@ -3,45 +3,74 @@ canton: "GL"
 nr: "IV F/1"
 title: "Gesetz über die Förderung des kulturellen Lebens"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-F.1"
-version_date: "2006-05-07"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "1972-05-07"
 in_force_since: "1973-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# IV F/1
+# Gesetz über die Förderung des kulturellen Lebens
 
-## Gesetz über die Förderung des kulturellen Lebens
+Vom 07.05.1972 (Stand 01.01.2009)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1972)
 
-### Art. 1 Der Kanton fördert das kulturelle Leben, insbesondere Kunst und Wissenschaft. <a id="art-1"></a>
+## Art. 1 <a id="art-1"></a>
 
-### Art. 2* Zur Erfüllung dieser Aufgabe dienen folgende Mittel: a. der jährlich im Voranschlag vom Landrat festgesetzte Kredit; b. die dem Kanton zustehenden Erträge von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten nach Massgabe des betreffenden Verteilschlüssels; c. freiwillige Beiträge, Schenkungen und Vermächtnisse. <a id="art-2"></a>
+<sup>1</sup> Der Kanton fördert das kulturelle Leben, insbesondere Kunst und Wissenschaft.
 
-### Art. 3 Mittel, die in einem Jahr nicht verwendet werden, sind in einen eigenen Fonds zu legen. <a id="art-3"></a>
+## Art. 2 <a id="art-2"></a>
 
-### Art. 4 Die Mittel werden insbesondere wie folgt verwendet: a. Schaffung eines Glarner Kulturpreises zur Auszeichnung von Personen oder Institutionen, die sich um das kulturelle Leben des Kantons verdient gemacht haben; b. Verleihung von Förderungspreisen; c. Anschaffung und Erhaltung von wertvollem Kulturgut; d. Beiträge an wissenschaftliche Arbeiten; e. Beiträge an glarnerisches Kunstschaffen; f. Beiträge an künstlerischen Schmuck öffentlicher Gebäude; g. Beiträge an kulturelle Institutionen; h. Beiträge an bedeutende kulturelle Veranstaltungen; i. Beiträge an Bestrebungen zur Pflege von Mundart und Brauchtum. <a id="art-4"></a>
+<sup>1</sup> Zur Erfüllung dieser Aufgabe dienen folgende Mittel:
 
-### Art. 5 Wenn Bund, Kanton oder Gemeinden gesetzlich verpflichtet sind, eine kulturelle Aufgabe zu erfüllen, werden aufgrund dieses Gesetzes in der Regel keine Beiträge entrichtet. <a id="art-5"></a>
+- a. der jährlich im Budget vom Landrat festgesetzte Kredit;
+- b. die dem Kanton zustehenden Erträge von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten nach Massgabe des betreffenden Verteilschlüssels;
+- c. freiwillige Beiträge, Schenkungen und Vermächtnisse.
 
-### Art. 6* 1 Über die Zuwendung dieser Mittel entscheidet unter Vorbehalt von Absatz 4 der Regierungsrat aufgrund von Anträgen einer aus Kreisen des kulturellen Lebens zusammengesetzten mindestens fünfgliedrigen Kommission; diese <a id="art-6"></a>
+## Art. 3 <a id="art-3"></a>
 
-## IV F/1
+<sup>1</sup> Mittel, die in einem Jahr nicht verwendet werden, sind in einen eigenen Fonds zu legen.
 
-Förderung des kulturellen Lebens – G
+## Art. 4 <a id="art-4"></a>
 
-## wird auf Vorschlag des zuständigen Departements vom Regierungsrat gewählt. 2 Die Kommission prüft die eingegangenen Gesuche und kann auch weitere Unterlagen einfordern. Ebenso kann sie von sich aus Anträge im Sinne von
+<sup>1</sup> Die Mittel werden insbesondere wie folgt verwendet:
 
-### Artikel 4 stellen. 3 Die Kommission soll sich auch um eine freiwillige Koordination in den kulturellen Bestrebungen und Veranstaltungen bemühen. 4 Der Regierungsrat kann seine Entscheidkompetenzen ganz oder teilweise an die Kommission delegieren. Gegen entsprechende Kommissionsentscheide kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden. <a id="art-4"></a>
+- a. Schaffung eines Glarner Kulturpreises zur Auszeichnung von Personen oder Institutionen, die sich um das kulturelle Leben des Kantons verdient gemacht haben;
+- b. Verleihung von Förderungspreisen;
+- c. Anschaffung und Erhaltung von wertvollem Kulturgut;
+- d. Beiträge an wissenschaftliche Arbeiten;
+- e. Beiträge an glarnerisches Kunstschaffen;
+- f. Beiträge an künstlerischen Schmuck öffentlicher Gebäude;
+- g. Beiträge an kulturelle Institutionen;
+- h. Beiträge an bedeutende kulturelle Veranstaltungen;
+- i. Beiträge an Bestrebungen zur Pflege von Mundart und Brauchtum.
 
-### Art. 7 1 Dieses Gesetz tritt am 1. Januar 1973 in Kraft. 2 Der Regierungsrat wird mit dem Vollzug beauftragt. 3 Damit werden der Beschluss der Landsgemeinde vom 7. Mai 1944 betreffend die Verwendung der Treffnisse der Interkantonalen Lotteriegenossenschaft[^art_7-1] sowie der Beschluss der Landsgemeinde vom 3. Mai 1964 betreffend <a id="art-7"></a>
+## Art. 5 <a id="art-5"></a>
+
+<sup>1</sup> Wenn Bund, Kanton oder Gemeinden gesetzlich verpflichtet sind, eine kulturelle Aufgabe zu erfüllen, werden aufgrund dieses Gesetzes in der Regel keine Beiträge entrichtet.
+
+## Art. 6 <a id="art-6"></a>
+
+<sup>1</sup> Über die Zuwendung dieser Mittel entscheidet unter Vorbehalt von Absatz 4 der Regierungsrat aufgrund von Anträgen einer aus Kreisen des kulturellen Lebens zusammengesetzten mindestens fünfgliedrigen Kommission; diese wird auf Vorschlag des zuständigen Departements vom Regierungsrat gewählt.
+
+<sup>2</sup> Die Kommission prüft die eingegangenen Gesuche und kann auch weitere Unterlagen einfordern. Ebenso kann sie von sich aus Anträge im Sinne von Artikel 4 stellen.
+
+<sup>3</sup> Die Kommission soll sich auch um eine freiwillige Koordination in den kulturellen Bestrebungen und Veranstaltungen bemühen.
+
+<sup>4</sup> Der Regierungsrat kann seine Entscheidkompetenzen ganz oder teilweise an die Kommission delegieren. Gegen entsprechende Kommissionsentscheide kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+
+<sup>5</sup> Die Entscheide des Regierungsrates gemäss den Absätzen 1 und 4 sind endgültig; vorbehalten bleiben Entscheide betreffend die Rückforderung gewährter Zuwendungen.
+
+## Art. 7 <a id="art-7"></a>
+
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1973 in Kraft.
+
+<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+<sup>3</sup> Damit werden der Beschluss der Landsgemeinde vom 7. Mai 1944 betreffend die Verwendung der Treffnisse der Interkantonalen Lotteriegenossenschaft[^art_7-1] sowie der Beschluss der Landsgemeinde vom 3. Mai 1964 betreffend Aufhebung des Landsgemeindebeschlusses vom 7. Mai 1944 betreffend die Verwendung der Treffnisse der Interkantonalen Lotteriegenossenschaft[^art_7-2] aufgehoben.
 
 [^art_7-1]: N 8 412
+[^art_7-2]: N 28 1789
 
-## Aufhebung des Landsgemeindebeschlusses vom 7. Mai 1944 betreffend die Verwendung der Treffnisse der Interkantonalen Lotteriegenossenschaft[^aufhebung_des_landsgemeindebeschlusses_v-1]
-
-[^aufhebung_des_landsgemeindebeschlusses_v-1]: N 28 1789
-
-## aufgehoben.
+N 36 2674
