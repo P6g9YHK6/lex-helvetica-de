@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [0.424.14](0.424.14%20Briefwechsel%20mit%20der%20Europ%C3%A4ischen%20Atomgemeinschaft%20%C3%BCber%20den%20Einbezug%20der%20Schweiz%E2%80%A6%20%281986%29.md) | Briefwechsel vom 6. November 1986 zwischen der Schweiz und der Europäischen Atomgemeinschaft über den Einbezug der Schweiz in das Zusammenarbeitsabkommen zwischen Euratom und den Vereinigten Staaten von Amerika |  | 1986-11-06 | 1986-11-06 ([AS 1987 885](https://fedlex.data.admin.ch/eli/oc/1987/885_885_885)) |
 | [0.424.17](0.424.17%20Kooperationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Atomgemeinschaft%20%C3%BCber%20Strahlenschutz%20%281994%29.md) | Kooperationsabkommen vom 31. Mai 1994 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Atomgemeinschaft über Strahlenschutz (mit Anhang) |  | 1994-07-29 | 1994-07-29 ([AS 1995 4827](https://fedlex.data.admin.ch/eli/oc/1995/4827_4827_4836)) |
 | [0.424.21](0.424.21%20Rahmen%C3%BCbereinkommen%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20in%20der%20Forschung%20und%20Entwicklung%E2%80%A6%20%282005%29.md) | Rahmenübereinkommen vom 28. Februar 2005 über die internationale Zusammenarbeit in der Forschung und Entwicklung von Kernenergiesystemen der vierten Generation (mit Anhang) |  | 2005-08-24 | 2005-08-24 ([AS 2006 475](https://fedlex.data.admin.ch/eli/oc/2006/71)) |
+| [0.424.22](0.424.22%20Abkommen%20mit%20dem%20Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20%C3%BCber%20die%20wissenschaftliche%E2%80%A6%20%282008%29.md) | Abkommen vom 13. November 2008 zwischen dem Schweizerischen Bundesrat und dem Institut Max von Laue-Paul Langevin (ILL) über die wissenschaftliche Mitgliedschaft der Schweiz (mit Anhang) |  | 2009-01-01 | 2009-01-01 ([AS 2009 197](https://fedlex.data.admin.ch/eli/oc/2009/32)) |
