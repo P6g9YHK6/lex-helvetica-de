@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [916.142](916.142%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20den%20Wein%20%28VRW%29.md) | Verordnung über den Rebbau und den Wein | VRW | 2004-05-01 | 2007-07-01 |
 | [916.148](916.148%20Verordnung%20%C3%BCber%20die%20Echtheit%20der%20Walliser%20Rebpflanzen.md) | Verordnung über die Echtheit der Walliser Rebpflanzen |  | 1999-09-01 | 1999-09-01 |
 | [916.340](916.340%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Bundesgesetzgebung%20%C3%BCber%20das%20Schlachten%20und%20die%20Fleischkontrolle.md) | Verordnung über den Vollzug der Bundesgesetzgebung über das Schlachten und die Fleischkontrolle |  | 2005-06-01 | 2005-06-01 |
+| [916.4](916.4%20Ausf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Tierseuchengesetz.md) | Ausführungsgesetz zum eidgenössischen Tierseuchengesetz |  | 2009-01-01 | 2009-01-01 |
 | [916.403](916.403%20Beschluss%20%C3%BCber%20die%20Interventionsmannschaft%20in%20F%C3%A4llen%20hochansteckender%20Seuchen.md) | Beschluss über die Interventionsmannschaft in Fällen hochansteckender Seuchen |  | 2001-05-18 | 2009-01-01 |
 | [916.406](916.406%20Gesetz%20zur%20Aufhebung%20des%20Gesetzes%20betreffend%20die%20Aus%C3%BCbung%20des%20interkantonalen%20Viehhandels.md) | Gesetz zur Aufhebung des Gesetzes betreffend die Ausübung des interkantonalen Viehhandels |  | 1925-01-01 | 1925-01-01 |
 | [916.407](916.407%20Ausf%C3%BChrungsgesetz%20%C3%BCber%20die%20unsch%C3%A4dliche%20Beseitigung%20von%20Tierk%C3%B6rpern.md) | Ausführungsgesetz über die unschädliche Beseitigung von Tierkörpern |  | 1996-05-01 | 1996-05-01 |
