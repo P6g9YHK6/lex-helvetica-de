@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -20,5 +20,6 @@
 | [161.811](161.811%20Kantonsratsbeschluss%20betreffend%20Festsetzung%20der%20Zahl%20der%20Voll%C3%A4mter%20und%20Teil%C3%A4mter%20%28inklusive%E2%80%A6.md) | Kantonsratsbeschluss betreffend Festsetzung der Zahl der Vollämter und Teilämter (inklusive Beschäftigungsgrade) im Obergericht für die Amtsperiode 2025–2030 |  | 2006-04-07 | 2006-04-07 |
 | [161.812](161.812%20Kantonsratsbeschluss%20betreffend%20Festsetzung%20der%20Zahl%20der%20Mitglieder%20und%20Ersatzmitglieder%20sowie%E2%80%A6.md) | Kantonsratsbeschluss betreffend Festsetzung der Zahl der Mitglieder und Ersatzmitglieder sowie der Zahl der Vollämter und Teilämter (inklusive Beschäftigungsgrade) im Kantonsgericht und im Strafgericht für die Amtsperiode 2025–2030 |  | 2006-03-30 | 2008-01-01 |
 | [161.813](161.813%20Kantonsratsbeschluss%20betreffend%20zweites%20Hauptamt%20im%20Verwaltungsgericht%20ab%20der%20Amtsperiode%201997%E2%80%932000.md) | Kantonsratsbeschluss betreffend zweites Hauptamt im Verwaltungsgericht ab der Amtsperiode 1997–2000 |  | 1996-01-25 | 1996-01-25 ([ZG 25/54](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1418/pdf_file)) |
+| [161.814](161.814%20Kantonsratsbeschluss%20betreffend%20drittes%20Hauptamt%20im%20Verwaltungsgericht%20ab%202009.md) | Kantonsratsbeschluss betreffend drittes Hauptamt im Verwaltungsgericht ab 2009 |  | 2009-01-01 | 2009-01-01 ([ZG 30/7](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/477/pdf_file)) |
 | [161.815](161.815%20Kantonsratsbeschluss%20betreffend%20Bewilligung%20von%20Personalstellen%20f%C3%BCr%20die%20Zivil-%20und%20Strafrechtspflege%E2%80%A6.md) | Kantonsratsbeschluss betreffend Bewilligung von Personalstellen für die Zivil- und Strafrechtspflege für die Jahre 2007 – 2012 |  | 2006-04-08 | 2006-04-08 |
 | [161.816](161.816%20Kantonsratsbeschluss%20betreffend%20die%20Bewilligung%20von%20Personalstellen%20beim%20Verwaltungsgericht%E2%80%A6.md) | Kantonsratsbeschluss betreffend die Bewilligung von Personalstellen beim Verwaltungsgericht für die Jahre 2007–2012 |  | 2006-04-08 | 2006-04-08 ([ZG 28/172](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/177/pdf_file)) |
