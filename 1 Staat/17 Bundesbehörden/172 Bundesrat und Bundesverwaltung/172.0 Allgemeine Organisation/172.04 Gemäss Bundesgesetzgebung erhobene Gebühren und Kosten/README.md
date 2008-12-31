@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.041.0](172.041.0%20Verordnung%20%C3%BCber%20Kosten%20und%20Entsch%C3%A4digungen%20im%20Verwaltungsverfahren.md) | Verordnung vom 10. September 1969 über Kosten und Entschädigungen im Verwaltungsverfahren |  | 1969-10-01 | 2007-05-01 ([AS 2007 1075](https://fedlex.data.admin.ch/eli/oc/2007/184)) |
+| [172.041.0](172.041.0%20Verordnung%20%C3%BCber%20Kosten%20und%20Entsch%C3%A4digungen%20im%20Verwaltungsverfahren.md) | Verordnung vom 10. September 1969 über Kosten und Entschädigungen im Verwaltungsverfahren |  | 1969-10-01 | 2009-01-01 ([AS 2008 5153](https://fedlex.data.admin.ch/eli/oc/2008/719)) |
 | [172.041.1](172.041.1%20Allgemeine%20Geb%C3%BChrenverordnung%20%28AllgGebV%29.md) | Allgemeine Gebührenverordnung vom 8. September 2004 (AllgGebV) | AllgGebV | 2005-01-01 | 2006-08-01 ([AS 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
 | [172.041.11](172.041.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Vertrieb%20von%20Publikationen%E2%80%A6%20%28Geb%C3%BChrenverordnung%20Publikationen%29%20%282005%29.md) | Verordnung vom 23. November 2005 über die Gebühren für den Vertrieb von Publikationen des Bundes (Gebührenverordnung Publikationen) |  | 2006-01-01 | 2006-01-01 ([AS 2005 5433](https://fedlex.data.admin.ch/eli/oc/2005/741)) |
 | [172.041.14](172.041.14%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20f%C3%BCr%20Dienstleistungen%20des%20Bundesamtes%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BJ%2C%20GebV-BJ%29.md) | Verordnung vom 5. Juli 2006 über Gebühren für Dienstleistungen des Bundesamtes für Justiz (Gebührenverordnung BJ, GebV-BJ) | GebV-BJ | 2007-01-01 | 2007-01-01 ([AS 2006 3371](https://fedlex.data.admin.ch/eli/oc/2006/533)) |
