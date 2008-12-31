@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [221.100](221.100%20Zivilrechtspflegegesetz%20%28Zivilprozessordnung%2C%20ZPO%29.md) | Zivilrechtspflegegesetz | Zivilprozessordnung, ZPO | 2006-01-01 | 2008-01-01 |
+| [221.100](221.100%20Zivilrechtspflegegesetz%20%28Zivilprozessordnung%2C%20ZPO%29.md) | Zivilrechtspflegegesetz | Zivilprozessordnung, ZPO | 2006-01-01 | 2009-01-01 |
 | [221.115](221.115%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20Aufhebung%20der%20Sicherungsbeschlagnahme%20von%20Luftfahrzeugen.md) | Verordnung über das Verfahren zur Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen |  | 1988-01-01 | 1988-01-01 |
 | [221.121](221.121%20Reglement%20%C3%BCber%20die%20Abwesenheit%20der%20Anw%C3%A4lte.md) | Reglement über die Abwesenheit der Anwälte |  | 1988-01-01 | 1988-01-01 |
 | [221.130](221.130%20Dekret%20%C3%BCber%20das%20Schlichtungsverfahren%20in%20Streitigkeiten%20aus%20Kauf-%20und%20andern%20Vertr%C3%A4gen%E2%80%A6.md) | Dekret über das Schlichtungsverfahren in Streitigkeiten aus Kauf- und andern Verträgen zwischen Letztverbrauchern und Anbietern |  | 1988-01-01 | 1988-01-01 |
