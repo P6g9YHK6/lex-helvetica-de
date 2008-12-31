@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [311](311%20%C3%9Cbertretungsstrafrecht/) | Übertretungsstrafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="311%20%C3%9Cbertretungsstrafrecht/311.000%20%C3%9Cbertretungsstrafgesetz%20%28UeStG%29.md">311.000</a> Übertretungsstrafgesetz</details> |
-| [312](312%20Strafprozessrecht/) | Strafprozessrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="312%20Strafprozessrecht/312.000%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Strafprozessordnung%20%28EG%20StPO%29.md">312.000</a> Einführungsgesetz zur Schweizerischen Strafprozessordnung</details> |
+| [312](312%20Strafprozessrecht/) | Strafprozessrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="312%20Strafprozessrecht/312.000%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Strafprozessordnung%20%28EG%20StPO%29.md">312.000</a> Einführungsgesetz zur Schweizerischen Strafprozessordnung<br>📄 <a href="312%20Strafprozessrecht/312.410%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Opferhilfe%20%28VOH%29.md">312.410</a> Verordnung zum Bundesgesetz über die Opferhilfe</details> |
 | [314](314%20Jugendstrafprozessrecht/) | Jugendstrafprozessrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="314%20Jugendstrafprozessrecht/314.000%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Jugendstrafprozessordnung%20%28EG%20JStPO%29.md">314.000</a> Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung</details> |
 | [322](322%20Milit%C3%A4rstrafrecht/) | Militärstrafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="322%20Milit%C3%A4rstrafrecht/322.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20im%20milit%C3%A4rischen%20Disziplinarstrafrecht.md">322.001</a> Standeskommissionsbeschluss über die Zuständigkeit im militärischen Disziplinarstrafrecht</details> |
 | [330](330%20Strafregister/) | Strafregister | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="330%20Strafregister/330.001%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Strafregister%20und%20die%20Strafkontrolle.md">330.001</a> Standeskommissionsbeschluss über das Strafregister und die Strafkontrolle</details> |
