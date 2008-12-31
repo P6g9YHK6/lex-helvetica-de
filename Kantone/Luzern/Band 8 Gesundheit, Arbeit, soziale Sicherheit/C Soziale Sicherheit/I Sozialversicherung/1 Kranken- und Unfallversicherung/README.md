@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [865a](865a%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%E2%80%A6%20%28Kantonale%20Zulassungsverordnung%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | Kantonale Zulassungsverordnung | 2005-07-04 | 2005-07-04 ([LU 2005-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1041/pdf_file)) |
 | [865b](865b%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Verordnung zum Bundesgesetz über die Unfallversicherung |  | 2004-04-01 | 2004-04-01 ([LU 2004-43](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1145/pdf_file)) |
 | [865c](865c%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%E2%80%A6%20%28Kantonale%20Zulassungsverordnung%2C%20VZL%29.md) | Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung | Kantonale Zulassungsverordnung, VZL | 2007-01-01 | 2007-01-01 ([LU 2006-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/974/pdf_file)) |
+| [865d](865d%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-01-01 | 2009-01-01 ([LU 2009-4](https://srl.lu.ch/api/de/change_documents/file_dictionaries/491/pdf_file)) |
 | [866a](866a%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verbilligung%20von%20Pr%C3%A4mien%E2%80%A6%20%28Pr%C3%A4mienverbilligungsverordnung%29.md) | Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung | Prämienverbilligungsverordnung | 2002-06-01 | 2009-01-01 ([LU 2008-113](https://srl.lu.ch/api/de/change_documents/file_dictionaries/662/pdf_file)) |
