@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [497.110](497.110%20Dekret%20%C3%BCber%20den%20Schutz%20von%20Kulturdenkm%C3%A4lern%20%28Denkmalschutzdekret%29.md) | Dekret über den Schutz von Kulturdenkmälern | Denkmalschutzdekret | 1985-04-15 | 2007-01-01 |
+| [497.110](497.110%20Dekret%20%C3%BCber%20den%20Schutz%20von%20Kulturdenkm%C3%A4lern%20%28Denkmalschutzdekret%29.md) | Dekret über den Schutz von Kulturdenkmälern | Denkmalschutzdekret | 1985-04-15 | 2009-01-01 |
