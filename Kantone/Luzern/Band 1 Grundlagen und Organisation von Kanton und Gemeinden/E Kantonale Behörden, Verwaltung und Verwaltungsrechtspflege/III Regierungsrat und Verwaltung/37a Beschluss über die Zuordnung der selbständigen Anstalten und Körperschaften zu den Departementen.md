@@ -3,96 +3,67 @@ canton: "LU"
 nr: "37a"
 title: "Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37a"
-version_date: "2008-01-01"
+version_date: "2009-01-01"
 type: "Verordnung"
 adopted: "2012-12-04"
 in_force_since: "2003-07-01"
 source_format: "pdf"
 ---
 
-Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen
+# Nr. 37a Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen 
 
-vom 6. Mai 2003<sup>*</sup>
+## vom 6. Mai 2003* (Stand 1. Januar 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 3 der Organisationsverordnung vom 22. August 1995 <sup>1</sup>  ,
-
-auf Antrag der Staatskanzlei,
+gestützt auf § 3 der Organisationsverordnung vom 22. August 1995[^vom_6_mai_2003_stand_1_januar_2009-1] , auf Antrag der Staatskanzlei,
 
 beschliesst:
 
-# § 1 <sup>Zuordnung</sup> <a id="art-1"></a>
+[^vom_6_mai_2003_stand_1_januar_2009-1]: SRL Nr. 36
 
-Die selbständigen Anstalten und Körperschaften des öffentlichen und des privaten Rechts werden gemäss § 3 Absatz 1 der Organisationsverordnung <sup>2</sup>   den Departementen zur Erledigung der administrativen Geschäfte und zur Wahrnehmung der überdies in der Rechtsordnung vorgesehenen Aufgaben wie folgt zugeordnet:
+### § 1 <a id="art-1"></a>
 
-a.    Bau-, Umwelt- und Wirtschaftsdepartement
+Zuordnung Die selbständigen Anstalten und Körperschaften des öffentlichen und des privaten Rechts werden gemäss § 3 Absatz 1 der Organisationsverordnung[^art_1-1]  den Departementen zur Erledigung der administrativen Geschäfte und zur Wahrnehmung der überdies in der Rechtsordnung vorgesehenen Aufgaben wie folgt zugeordnet:
 
-1\.   Landwirtschaftliche Kreditkasse des Kantons Luzern
+a. Bau-, Umwelt- und Wirtschaftsdepartement 1. Landwirtschaftliche Kreditkasse des Kantons Luzern
 
-2\.   Luzerner Bäuerliche Bürgschaftsstiftung
+- 2. Luzerner Bäuerliche Bürgschaftsstiftung
 
-b.   Bildungs- und Kulturdepartement
+b. Bildungs- und Kulturdepartement Universität Luzern
 
-Universität Luzern
+c. Finanzdepartement 1. Luzerner Kantonalbank
 
-c.    Finanzdepartement
+- 2. Luzerner Pensionskasse
+- 3. Lustat Statistik Luzern[^art_1-2] 2
 
-1\.   Luzerner Kantonalbank
+d. Gesundheits- und Sozialdepartement 1. Luzerner Kantonsspital
 
-2\.   Luzerner Pensionskasse
+- 2. Luzerner Psychiatrie
+- 3. Ausgleichskasse Luzern
+- 4. Familienausgleichskasse des Kantons Luzern
+- 5. ...[^art_1-3]
+- 6. IV-Stelle Luzern[^art_1-4]
 
-3\.   Lustat Statistik Luzern <sup>3</sup>
+e. Justiz- und Sicherheitsdepartement 1. Gebäudeversicherung des Kantons Luzern
 
-d.   Gesundheits- und Sozialdepartement
+- 2. Stiftung Jugenddorf St. Georg, Bad Knutwil
 
-1\.   Luzerner Kantonsspital
+[^art_1-1]: SRL Nr. 36
+[^art_1-2]: Eingefügt durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208). 
+[^art_1-3]: Aufgehoben durch Änderung vom 2. Juni 2009, in Kraft seit dem 1. Januar 2009 (G 2009 177).
+[^art_1-4]: Fassung gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 182).
 
-2\.   Luzerner Psychiatrie
+### § 2 <a id="art-2"></a>
 
-3\.   Ausgleichskasse Luzern
+Aufhebung eines Erlasses Der Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen vom 14. August 2000[^art_2-1]  wird aufgehoben.
 
-4\.   Familienausgleichskasse des Kantons Luzern 5.   Luzerner Familienausgleichskasse für Selbständigerwerbende
+[^art_2-1]: G 2000 288 (SRL Nr. 37a)
 
-6\.   IV-Stelle Luzern <sup>4</sup>
+### § 3 <a id="art-3"></a>
 
-e.    Justiz- und Sicherheitsdepartement
-
-1\.   Gebäudeversicherung des Kantons Luzern
-
-2\.   Stiftung Jugenddorf St. Georg, Bad Knutwil
-
-## § 2 <sup>Aufhebung eines Erlasses</sup> <a id="art-2"></a>
-
-Der Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen vom 14. August 2000 <sup>5</sup>   wird aufgehoben.
-
-## § 3 <sup>Inkrafttreten</sup> <a id="art-3"></a>
-
-Der Beschluss tritt am 1. Juli 2003 in Kraft. Er ist zu veröffentlichen.
+Inkrafttreten Der Beschluss tritt am 1. Juli 2003 in Kraft. Er ist zu veröffentlichen.
 
 Luzern, 6. Mai 2003
 
-Im Namen des Regierungsrates
-
-Schultheiss: Margrit Fischer-Willimann
-
-Staatsschreiber: Viktor Baumeler * G 2003 135
-
-1 SRL Nr. 36
-
-2 SRL Nr. 36
-
-3 Eingefügt durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208).
-
-4 Fassung gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 182).
-
-5 G 2000 288 (SRL Nr. 37a) Tabelle der Änderungen des Beschlusses über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen vom 6. Mai 2003 (G 2003 135)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 5. 6. 07 | — | G 2007 182 | § 1 | geändert |
-| 2. | Verordnung über | 15. 6. 07 | — | G 2007 208 | § 1 | geändert |
-
-die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle
+Im Namen des Regierungsrates Schultheiss: Margrit Fischer-Willimann Staatsschreiber: Viktor Baumeler
