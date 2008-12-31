@@ -4,522 +4,420 @@ nr: "5"
 title: "Gesetz über die Niederlassung und den Aufenthalt"
 short: "NG"
 link: "https://srl.lu.ch/app/de/texts_of_law/5"
-version_date: "2008-08-01"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "1948-12-01"
 in_force_since: "2005-04-01"
 source_format: "pdf"
 ---
 
-# Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht
+# Nr. 5 Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht 
 
-## vom 1. Dezember 1948*
+## vom 1. Dezember 1948* (Stand 1. Januar 2009)
 
-## Der Grosse Rat des Kantons Luzern beschliesst: 1
+Der Grosse Rat des Kantons Luzern beschliesst: [^vom_1_dezember_1948_stand_1_januar_2009-1]
 
-## I. Niederlassung und Aufenthalt 2
+[^vom_1_dezember_1948_stand_1_januar_2009-1]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+
+## I. Niederlassung und Aufenthalt
+
+<sup>2</sup>
 
 ### § 1 <a id="art-1"></a>
 
-Umfang des Niederlassungsrechtes 3
+Umfang des Niederlassungsrechtes [^art_1-1]
 
-## 1 Die freie Niederlassung in den Gemeinden des Kantons Luzern ist nach Massgabe der Bundesverfassung, der Kantonsverfassung 4 , der Niederlassungsverträge und dieses Gesetzes gewährleistet.
+<sup>1</sup> Die freie Niederlassung in den Gemeinden des Kantons Luzern ist nach Massgabe der Bundesverfassung, der Kantonsverfassung [^art_1-2] , der Niederlassungsverträge und dieses Gesetzes gewährleistet.
 
-## 2 Jeder Schweizer Bürger sowie jeder Ausländer, auf den der Niederlassungsvertrag seines Heimatstaates Anwendung findet, hat das Recht, sich in jeder Gemeinde des Kantons aufzuhalten oder niederzulassen.
+<sup>2</sup> Jeder Schweizer Bürger sowie jeder Ausländer, auf den der Niederlassungsvertrag seines Heimatstaates Anwendung findet, hat das Recht, sich in jeder Gemeinde des Kantons aufzuhalten oder niederzulassen.
+
+[^art_1-1]: Durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305) wurden die Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen. 
+[^art_1-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt. 
 
 ### § 2 <a id="art-2"></a>
 
-Verweigerung und Entzug der Niederlassung
+2
 
-## 1 Für die Verweigerung und den Entzug der Niederlassung gelten die Vorschriften des Artikels 45 der Bundesverfassung 6 . Verträge mit andern Kantonen bleiben vorbehalten.
+<sup>2</sup> Für die Ausländer gelten die besonderen Vorschriften des Bundesrechtes.
 
-## 2 Für die Ausländer gelten die besonderen Vorschriften des Bundesrechtes.
+### Niederlassung
 
-### § 3 <a id="art-3"></a>
+### a. Allgemeine Vorschriften
 
-Niederlassung
+#### eine andere gleichbedeutende Ausweisschrift einlegen; Heimatschein einlegen. Ein vor Inkrafttreten dieses Gesetzes ausgestelltes Heimatzeugnis gilt als vollwertige Ausweisschrift. besonderen Ausweise abgeben; auch die volljährigen Kinder Ausweisschriften abgeben.
 
-## a. Allgemeine Vorschriften
+##### § 3 <a id="art-3"></a>
 
-## Wer in einer Gemeinde des Kantons Wohnsitz nimmt oder dort länger als zwei Monate verweilen will, hat zur Begründung der Niederlassung binnen zehn Tagen folgende Vorschriften zu erfüllen:
+Wer in einer Gemeinde des Kantons Wohnsitz nimmt oder dort länger als zwei Monate verweilen will, hat zur Begründung der Niederlassung binnen zehn Tagen folgende Vorschriften zu erfüllen: a. Schweizer Bürger, die nicht Kantonsbürger sind, müssen ihren Heimatschein oder
 
-## a. Schweizer Bürger, die nicht Kantonsbürger sind, müssen ihren Heimatschein oder eine andere gleichbedeutende Ausweisschrift einlegen;
+b. Kantonsbürger, die sich nicht in ihrer Heimatgemeinde niederlassen, müssen den
 
-## b. Kantonsbürger, die sich nicht in ihrer Heimatgemeinde niederlassen, müssen den Heimatschein einlegen. Ein vor Inkrafttreten dieses Gesetzes ausgestelltes Heimatzeugnis gilt als vollwertige Ausweisschrift.
+c. Ausländer müssen die Reisepässe oder die in Niederlassungsverträgen vorgesehenen
 
-## c. Ausländer müssen die Reisepässe oder die in Niederlassungsverträgen vorgesehenen besonderen Ausweise abgeben;
+d. von den neu zuziehenden zusammenlebenden Familien müssen neben dem Vater
 
-## d. von den neu zuziehenden zusammenlebenden Familien müssen neben dem Vater auch die volljährigen Kinder Ausweisschriften abgeben.
+### b. Besondere Vorschriften
 
-### § 4 <a id="art-4"></a>
+#### 8
 
-b. Besondere Vorschriften
+##### § 4 <a id="art-4"></a>
 
-## 1 Verheiratete Schweizer Bürger, die zur Einlage von Ausweisschriften verpflichtet sind, sollen zudem den Familienausweis vorlegen. Verheiratete Ausländer sind gehalten, die entsprechenden Ausweise für die Ehefrau und allfällige Kinder abzugeben. In eingetragener Partnerschaft lebende Personen weisen sich zusätzlich mit dem Partnerschaftsausweis oder mit einer entsprechenden Bescheinigung aus. 7 
+<sup>1</sup> Verheiratete Schweizer Bürger, die zur Einlage von Ausweisschriften verpflichtet sind, sollen zudem den Familienausweis vorlegen. Verheiratete Ausländer sind gehalten, die entsprechenden Ausweise für die Ehefrau und allfällige Kinder abzugeben. In eingetragener Partnerschaft lebende Personen weisen sich zusätzlich mit dem Partnerschaftsausweis oder mit einer entsprechenden Bescheinigung aus.[^art_4-1]
 
-## 2 Kantonsbürger, die in ihrer Heimatgemeinde wohnen und verbleiben, müssen keine Ausweisschriften abgeben.
+<sup>2</sup> Kantonsbürger, die in ihrer Heimatgemeinde wohnen und verbleiben, müssen keine Ausweisschriften abgeben.
 
-## 3 Dagegen müssen die in ihre Heimatgemeinde zurückkehrenden Bürger die Ausweisschriften bei der Gemeinde hinterlegen. 8 
+<sup>3</sup> Dagegen müssen die in ihre Heimatgemeinde zurückkehrenden Bürger die Ausweisschriften bei der Gemeinde hinterlegen.[^art_4-2]
 
-## 4 Bürger, die sich während der Dauer ihrer Niederlassung in der Heimatgemeinde Ausweisschriften ausstellen liessen, haben diese bei der Gemeinde zu hinterlegen, sobald sie diese nicht mehr benötigen. 8 
+<sup>4</sup> Bürger, die sich während der Dauer ihrer Niederlassung in der Heimatgemeinde Ausweisschriften ausstellen liessen, haben diese bei der Gemeinde zu hinterlegen, sobald sie diese nicht mehr benötigen.
 
-§ 5 9            Aufenthalt
+[^art_4-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+[^art_4-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## Wer in einer Gemeinde vorübergehend verweilen will, ohne Niedergelassener gemäss § 3 zu sein, gilt als Aufenthalter. Als solcher bedarf er einer Aufenthaltsbewilligung der Gemeinde, falls er nicht Bürger dieser Gemeinde ist. Aufenthalter müssen sich innert zehn Tagen bei der Gemeinde anmelden und den Ausweis hinterlegen, dass sie ihre Niederlassung gesetzlich geregelt haben.
+#### 3
 
-§ 6 10           Zuständigkeit
+##### § 5 <a id="art-5"></a>
 
-## 1 Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes regelt, ist die für Niederlassung und Aufenthalt zuständige Stelle der Gemeinde der Gemeinderat.
+zehn Tagen bei der Gemeinde anmelden und den Ausweis hinterlegen, dass sie ihre Niederlassung gesetzlich geregelt haben.
 
-## 2 Für die Gewährung der Aufenthalts- oder Niederlassungsbewilligung an Ausländer ist das kantonale Amt für Migration zuständig.
+#### Zuständigkeit
 
-### § 7 <a id="art-7"></a>
+##### § 6[^art_6-1] <a id="art-6"></a>
 
-Aufenthalter in Gast- und Ferienhäusern, Pensionen und bei Privaten
+<sup>1</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes regelt, ist die für Niederlassung und Aufenthalt zuständige Stelle der Gemeinde der Gemeinderat.
 
-## 1 Wer sich in Gast- und Ferienhäusern, Pensionen oder zu Besuchszwecken bei Privaten aufhält, ist für die Dauer von zwei Monaten von der Abgabe der Ausweispapiere und der Anmeldepflicht gemäss § 5 entbunden.
+<sup>2</sup> Für die Gewährung der Aufenthalts- oder Niederlassungsbewilligung an Ausländer ist das kantonale Amt für Migration zuständig.
 
-## 2 Aufenthalter in Gasthäusern und Pensionen sind verpflichtet, für die Erstellung der Hotelkontrolle und der Hotelbulletins die nötigen Angaben zu machen.
+[^art_6-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## 3 Ausländer, die sich bei Privaten oder in Ferienhäusern aufhalten, sind verpflichtet, sich innert zehn Tagen unter Vorweisung gültiger Ausweispapiere bei der Gemeinde zu melden. 11 
+#### Aufenthalter in Gast- und Ferienhäusern, Pensionen und bei Privaten
 
-### § 8 <a id="art-8"></a>
+##### § 7 <a id="art-7"></a>
 
-Erwerbstätige Aufenthalter
+<sup>1</sup> Wer sich in Gast- und Ferienhäusern, Pensionen oder zu Besuchszwecken bei Privaten aufhält, ist für die Dauer von zwei Monaten von der Abgabe der Ausweispapiere und der Anmeldepflicht gemäss § 5 entbunden.
 
-## 1 Arbeitnehmer, die in einer Gemeinde arbeiten und sich aufhalten, das Wochenende und die sonstige gesetzliche Ruhezeit jedoch regelmässig an ihrem Wohnsitz im gemeinsamen Haushalt ihrer Eltern oder ihrer Familien verbringen, können anstelle des Heimatscheines den Ausweis hinterlegen, dass sie in einer andern Gemeinde niedergelassen sind. Dieser Ausweis ist innert Monatsfrist bei der Gemeinde des Arbeitsortes einzulegen. 12 
+<sup>2</sup> Aufenthalter in Gasthäusern und Pensionen sind verpflichtet, für die Erstellung der Hotelkontrolle und der Hotelbulletins die nötigen Angaben zu machen.
 
-## 2 Wer in einer Gemeinde, in welcher er nicht Bürger ist und auch nicht wohnt, einen selbständigen Beruf oder ein Gewerbe (mit Ausnahme des Reisendengewerbes) betreibt, hat innert Monatsfrist bei der Gemeinde den Nachweis zu erbringen, dass er in einer andern Gemeinde niedergelassen ist. 12 
+<sup>3</sup> Ausländer, die sich bei Privaten oder in Ferienhäusern aufhalten, sind verpflichtet, sich innert zehn Tagen unter Vorweisung gültiger Ausweispapiere bei der Gemeinde zu melden.[^art_7-1]
 
-## 3 Arbeitnehmer, die sich nur während der Arbeitszeit in einer Gemeinde aufhalten und regelmässig an ihren Wohnsitz zurückkehren, gelten nicht als Aufenthalter im Sinne dieses Gesetzes und sind an ihrem Arbeitsort von Anmeldung und Schrifteneinlage befreit.
+[^art_7-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### § 9 <a id="art-9"></a>
+##### § 8 <a id="art-8"></a>
 
-Studenten, Zöglinge und Anstaltsinsassen
+4
 
-## Der Regierungsrat erlässt auf dem Verordnungswege Vorschriften über die Regelung der Niederlassung und des Aufenthaltes für Studenten, Zöglinge und Anstaltsinsassen.
+#### Studenten, Zöglinge und Anstaltsinsassen
 
-### § 10 <a id="art-10"></a>
+##### § 9 <a id="art-9"></a>
 
-Empfangsschein
+Der Regierungsrat erlässt auf dem Verordnungswege Vorschriften über die Regelung der Niederlassung und des Aufenthaltes für Studenten, Zöglinge und Anstaltsinsassen.
 
-## 1 Die Gemeinde stellt für die Einlage der Ausweisschriften den Schriftenempfangsschein aus. Dieser gilt, sofern ihn die Gemeinde nicht binnen Monatsfrist widerruft, als Ausweis über die erfolgte gesetzliche Regelung der Niederlassung und soll folgende Angaben enthalten: Tag der Ausstellung, Name und Vorname, Geburtsdatum, Familienstand, Heimatort, genaue Wohnortsangabe, Bezeichnung und eventuelle Gültigkeitsdauer der Ausweispapiere und Höhe der erhobenen Gebühr. 13 
+#### Empfangsschein
 
-## 2 Die Ausländer erhalten vom Amt für Migration 14 anstelle des Empfangsscheines den vorgeschriebenen Ausländerausweis.
+#### 15 anstelle des Empfangsscheines den
 
-### § 11 <a id="art-11"></a>
+##### § 10 <a id="art-10"></a>
 
-Meldepflicht an den Sektionschef
+<sup>1</sup> Die Gemeinde stellt für die Einlage der Ausweisschriften den Schriftenempfangsschein aus. Dieser gilt, sofern ihn die Gemeinde nicht binnen Monatsfrist widerruft, als Ausweis über die erfolgte gesetzliche Regelung der Niederlassung und soll folgende Angaben enthalten: Tag der Ausstellung, Name und Vorname, Geburtsdatum, Familienstand, Heimatort, genaue Wohnortsangabe, Bezeichnung und eventuelle Gültigkeitsdauer der Ausweispapiere und Höhe der erhobenen Gebühr.[^art_10-1]
 
-## Bei dienst- und ersatzpflichtigen Schweizer Bürgern muss entsprechend den Vorschriften über das militärische Kontrollwesen von jeder Einlage oder Abhebung der Ausweisschriften dem zuständigen Sektionschef sofort Anzeige gemacht werden.
+<sup>2</sup> Die Ausländer erhalten vom Amt für Migration vorgeschriebenen Ausländerausweis.
 
-### § 12 <a id="art-12"></a>
+[^art_10-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-Aufbewahrung der Schriften; Auskunfts- und Einsichtsrecht 15
+#### Meldepflicht an den Sektionschef
 
-## 1 Die Gemeinden verwahren die Schriften und führen über deren Ein- und Ausgang und über die ausgestellten Schriftenempfangsscheine genaue chronologische und alphabetische Kontrolle nach einheitlichen, vom Regierungsrat festgelegten Formularen. 16 
+##### § 11 <a id="art-11"></a>
 
-## 2 Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten vom 2. Juli 1990 17 . 15 
+Bei dienst- und ersatzpflichtigen Schweizer Bürgern muss entsprechend den Vorschriften über das militärische Kontrollwesen von jeder Einlage oder Abhebung der Ausweisschriften dem zuständigen Sektionschef sofort Anzeige gemacht werden.
 
-## Absatz 3 18
+#### 5
 
-§ 13 19         Einwohnerkontrolle
+##### § 12 <a id="art-12"></a>
 
-## Die Gemeinden haben zudem eine Einwohnerkontrolle in Karteiform zu führen. Sie soll neben den Personalien auch die Staats- und Konfessionszugehörigkeit, den Tag der Anmeldung, den früheren Wohnort, das Datum des Wegzuges und die Angabe des neuen Wohnortes enthalten.
+#### Einwohnerkontrolle
 
-### § 14 <a id="art-14"></a>
+##### § 13[^art_13-1] <a id="art-13"></a>
 
-Rückgabe der Ausweisschriften
+Die Gemeinden haben zudem eine Einwohnerkontrolle in Karteiform zu führen. Sie soll neben den Personalien auch die Staats- und Konfessionszugehörigkeit, den Tag der Anmeldung, den früheren Wohnort, das Datum des Wegzuges und die Angabe des neuen Wohnortes enthalten.
 
-## 1 Beim Wegzug aus der Gemeinde sind die Ausweisschriften dem Eigentümer gegen Rückgabe des Empfangsscheines sofort kostenlos auszuhändigen.
+[^art_13-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## 2 Für die Ausländer gelten die fremdenpolizeilichen Vorschriften.
+#### Rückgabe der Ausweisschriften und Pass- oder Schriftensperre[^rückgabe_der_ausweisschriften_und_pass_o-1]
 
-## Sperre
+[^rückgabe_der_ausweisschriften_und_pass_o-1]: Die aus einem Randtitel hervorgegangene Sachüberschrift «Sperre» vor Absatz 3 wurde 2009 aus publikationstechnischen Gründen mit der Sachüberschrift des Paragrafen zusammengeführt. 
 
-## 3 Das Justiz- und Sicherheitsdepartement 20 und die zuständigen Strafbehörden können gegenüber strafrechtlich Angeschuldigten oder Verdächtigen die Pass- oder Schriftensperre verfügen.
+#### und die zuständigen Strafbehörden können
 
-### § 15 <a id="art-15"></a>
+##### § 14 <a id="art-14"></a>
 
-Gebühren
+<sup>1</sup> Beim Wegzug aus der Gemeinde sind die Ausweisschriften dem Eigentümer gegen Rückgabe des Empfangsscheines sofort kostenlos auszuhändigen.
 
-## 1 Die Gebühren für die Entgegennahme und Kontrolle der Ausweispapiere, die Ausstellung der Schriftenempfangsscheine usw. bemessen sich nach dem Gebührentarif bzw. nach der fremdenpolizeilichen Gebührenordnung.
+<sup>2</sup> Für die Ausländer gelten die fremdenpolizeilichen Vorschriften.
 
-## 2 Polizisten, die mit dem Einsammeln der Ausweisschriften beauftragt werden, haben Anrecht auf eine angemessene Entschädigung durch die Gemeinde.
+<sup>3</sup> Das Justiz- und Sicherheitsdepartement[^art_14-1] gegenüber strafrechtlich Angeschuldigten oder Verdächtigen die Pass- oder Schriftensperre verfügen.
 
-§ 15a 21         Kaution
+[^art_14-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 14, 20 und 30 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
 
-## 1 Eine Kaution haben Ausländer zu leisten, die
+#### Gebühren
 
-## a. ohne anerkanntes und gültiges heimatliches Ausweispapier eine Aufenthalts- oder eine Niederlassungsbewilligung erhalten,
+##### § 15 <a id="art-15"></a>
 
-## b. vorläufig aufgenommen werden und ihren Unterhalt aus eigenen Mitteln bestreiten können.
+<sup>1</sup> Die Gebühren für die Entgegennahme und Kontrolle der Ausweispapiere, die Ausstellung der Schriftenempfangsscheine usw. bemessen sich nach dem Gebührentarif bzw. nach der fremdenpolizeilichen Gebührenordnung.
 
-## 2 Die Kaution beträgt für Einzelpersonen 3000 Franken und für Familien 5000 Franken. Sie ist dem Amt für Migration zu leisten. Ratenzahlungen sind möglich.
+<sup>2</sup> Polizisten, die mit dem Einsammeln der Ausweisschriften beauftragt werden, haben Anrecht auf eine angemessene Entschädigung durch die Gemeinde.
 
-## 3 Die Kaution dient der Sicherstellung öffentlich-rechtlicher Ansprüche und der Bedingungen, die in der Aufenthaltsbewilligung enthalten sind.
+##### § 15a[^art_15a-1] <a id="art-15a"></a>
 
-## 4 Das Amt für Migration kann in Härtefällen auf die Kaution verzichten.
+6
 
-§ 16 22         Kontrollpflicht der Gemeinden
+[^art_15a-1]: Eingefügt durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305).
 
-## Die Gemeinden haben die Ausweisschriften jener Personen, die sie nicht innert vorgeschriebener Frist hinterlegen, einzufordern. Sie sind verantwortlich, dass die Bestimmungen über die Schriftenabgabe eingehalten werden.
+#### Kontrollpflicht der Gemeinden
 
-### § 17 <a id="art-17"></a>
+##### § 16[^art_16-1] <a id="art-16"></a>
 
-Sonderregelung für grössere Gemeinden
+Die Gemeinden haben die Ausweisschriften jener Personen, die sie nicht innert vorgeschriebener Frist hinterlegen, einzufordern. Sie sind verantwortlich, dass die Bestimmungen über die Schriftenabgabe eingehalten werden.
 
-## Der Regierungsrat ist ermächtigt, für Gemeinden mit grösserer Bevölkerungsdichte besondere Verordnungen über das Schriftenkontrollwesen zu erlassen oder zu genehmigen, in denen die Anzeige des Wohnungswechsels innerhalb der Gemeinde vorgeschrieben und in denen die Logis- und Arbeitgeber sowie die Vermieter von Gewerbelokalen zur Anmeldung der Logis- und Arbeitnehmer und der Lokalmieter verpflichtet werden.
+[^art_16-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### § 18 <a id="art-18"></a>
+#### Sonderregelung für grössere Gemeinden
 
-Sanktionen
+##### § 17 <a id="art-17"></a>
 
-## 1 Wer der schriftlichen Mahnung zur Ordnung des Wohnsitzes nach Vorschrift dieses Gesetzes innert acht Tagen nicht Folge leistet, wird mit einer Geldbusse von 5 bis 50 Franken bestraft und mit sämtlichen Kosten belastet. Überdies können Säumige nach erfolgloser Verwarnung und Bestrafung aus der Gemeinde weggewiesen werden.
+Der Regierungsrat ist ermächtigt, für Gemeinden mit grösserer Bevölkerungsdichte besondere Verordnungen über das Schriftenkontrollwesen zu erlassen oder zu genehmigen, in denen die Anzeige des Wohnungswechsels innerhalb der Gemeinde vorgeschrieben und in denen die Logis- und Arbeitgeber sowie die Vermieter von Gewerbelokalen zur Anmeldung der Logis- und Arbeitnehmer und der Lokalmieter verpflichtet werden.
 
-## 2 Die Gemeinde hat die Geldbussen und die Wegweisung durch schriftliches Erkenntnis auszusprechen. Die Busse fällt in die Polizeikasse der Gemeinde. 23 
+#### Sanktionen
 
-§ 19 24            Rechtsmittel
+##### § 18 <a id="art-18"></a>
 
-## 1 Auf dem Gebiet der Fremdenpolizei ist die Verwaltungsgerichtsbeschwerde gegen erstinstanzliche Entscheide folgenden Inhalts zulässig:
+<sup>1</sup> Wer der schriftlichen Mahnung zur Ordnung des Wohnsitzes nach Vorschrift dieses Gesetzes innert acht Tagen nicht Folge leistet, wird mit einer Geldbusse von 5 bis 50 Franken bestraft und mit sämtlichen Kosten belastet. Überdies können Säumige nach erfolgloser Verwarnung und Bestrafung aus der Gemeinde weggewiesen werden.
 
-## a. Verweigerung von Bewilligungen, auf die das Bundesrecht einen Anspruch einräumt,
+<sup>2</sup> Die Gemeinde hat die Geldbussen und die Wegweisung durch schriftliches Erkenntnis auszusprechen. Die Busse fällt in die Polizeikasse der Gemeinde.[^art_18-1]
 
-## b. Widerruf von Bewilligungen.
+[^art_18-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## 2 In den übrigen Fällen ist die Verwaltungsbeschwerde an das zuständige Departement zulässig. Die Verwaltungsgerichtsbeschwerde gegen Beschwerdeentscheide ist ausgeschlossen.
+#### Rechtsmittel
 
-§ 20 25            Aufsicht
+##### § 19 [^art_19-1] <a id="art-19"></a>
 
-## 1 Die Aufsicht auf dem Gebiet der Fremdenpolizei und des Niederlassungswesens obliegt dem Justiz- und Sicherheitsdepartement 26 .
+Gegen die in Anwendung dieses Gesetzes erlassenen Entscheide kann beim Justiz- und Sicherheitsdepartement Verwaltungsbeschwerde geführt werden. Gegen den Beschwerdeentscheid ist die Verwaltungsgerichtsbeschwerde zulässig.
 
-## 2 Das Justiz- und Sicherheitsdepartement ist insbesondere berechtigt, die Kontrollen und Ausweisschriften zur Einsicht sowie Kontrollauszüge zu verlangen und durch seine Organe die vorschriftsgemässe Führung der Kontrolle prüfen zu lassen. Die Regierungsstatthalter haben bei der ordentlichen Untersuchung der Gemeinden die Führung dieser Kontrollen zu prüfen und über Mängel dem Justiz- und Sicherheitsdepartement einen schriftlichen Bericht einzureichen. 27 
+[^art_19-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
-## § 20a 28 <a id="art-20a"></a>
+#### 7
 
-## § 20b 29 <a id="art-20b"></a>
+##### § 20[^art_20-1] <a id="art-20"></a>
 
-## II. Zwangsmassnahmen im Ausländerrecht 30
+Kontrollen zu prüfen und über Mängel dem Justiz- und Sicherheitsdepartement einen schriftlichen Bericht einzureichen.[^art_20-2]
 
-## 1. Allgemeines 31
+[^art_20-1]: Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273). 
+[^art_20-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-§ 21 32            Zuständigkeiten
+##### § 20a [^art_20a-1] <a id="art-20a"></a>
 
-## 1 Kantonale richterliche Behörde im Sinne der Artikel 13a ff. des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931 (ANAG) ist ein Einzelrichter des Verwaltungsgerichtes.
+[^art_20a-1]: Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## 2 Zuständige kantonale Behörde im Sinne der Artikel 13a ff. ANAG ist das Amt für Migration.
+#### 33
 
-## 3 Die Kantonspolizei führt im Auftrag des Amtes für Migration oder der richterlichen Behörde Abklärungen sowie die Durchsuchung von Wohnungen und anderen Räumen im Sinne des ANAG durch und vollzieht die angeordneten Verhaftungen und Ausschaffungen.
+##### § 20b [^art_20b-1] <a id="art-20b"></a>
 
-§ 22 33            Meldungen
+[^art_20b-1]: Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## Das Amt für Migration meldet den zuständigen Bundesbehörden unverzüglich die angeordnete Vorbereitungs- und Ausschaffungshaft, die Haftüberprüfung, -verlängerung und -entlassung sowie Gebietsverbote.
+## II. Zwangsmassnahmen im Ausländerrecht
 
-## 2. Vorbereitungs- und Ausschaffungshaft 34
+## 1. Allgemeines [^1_allgemeines_34-1]
 
-§ 23 35            Verfahren vor dem Amt für Migration
+[^1_allgemeines_34-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## 1 Liegt ein Haftgrund nach Bundesgesetz vor, kann das Amt für Migration die Kantonspolizei beauftragen, die betreffende Person vorläufig festzunehmen und sie ihm zur Befragung zuzuführen.
+### § 21 [^art_21-1] <a id="art-21"></a>
 
-## 2 Das Amt für Migration hat die inhaftierte Person, sofern erforderlich unter Beizug eines Übersetzers,
+Zuständigkeiten
 
-## a. über den Haftgrund zu orientieren,
+<sup>1</sup> Kantonale richterliche Behörde im Sinne der Artikel 13a ff. des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931 (ANAG) ist ein Einzelrichter des Verwaltungsgerichtes.
 
-## b. zum Haftgrund anzuhören,
+<sup>2</sup> Zuständige kantonale Behörde im Sinne der Artikel 13a ff. ANAG ist das Amt für Migration.
 
-## c. über die ihr zustehenden Rechte aufzuklären, insbesondere über die Befugnis, einen Rechtsbeistand beizuziehen, und über die Bedingungen der unentgeltlichen Verbeiständung,
+<sup>3</sup> Die Kantonspolizei führt im Auftrag des Amtes für Migration oder der richterlichen Behörde Abklärungen sowie die Durchsuchung von Wohnungen und anderen Räumen im Sinne des ANAG durch und vollzieht die angeordneten Verhaftungen und Ausschaffungen.
 
-## d. über die richterliche Haftüberprüfung zu informieren,
+[^art_21-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## e. zu fragen, welche Person oder Organisation in der Schweiz über die Inhaftierung benachrichtigt werden soll,
+### § 22[^art_22-1] <a id="art-22"></a>
 
-## f. über die persönlichen und familiären Verhältnisse zu befragen,
+8
 
-## g. über die Art, die Dauer und den Ort des Haftvollzugs zu orientieren.
+[^art_22-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## 3 Das Amt für Migration führt über die Orientierung und Befragung Protokoll und erlässt die Haftverfügung. Das Protokoll wird der inhaftierten Person, sofern erforderlich, durch den Übersetzer übersetzt.
+## 2. Vorbereitungs- und Ausschaffungshaft[^2_vorbereitungs_und_ausschaffungshaft37-1]
 
-## 4 Das Amt für Migration benachrichtigt die vom Inhaftierten bezeichnete Person oder Organisation.
+[^2_vorbereitungs_und_ausschaffungshaft37-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## 5 Es informiert die inhaftierte Person über Rechte und Pflichten im Verfahren und im Haftvollzug in einer dieser Person verständlichen Sprache.
+### § 23 [^art_23-1] <a id="art-23"></a>
 
-§ 24 36            Aktenüberweisung
+Verfahren vor dem Amt für Migration
 
-## Das Amt für Migration überweist seine Verfügung samt Akten unverzüglich dem Verwaltungsgericht.
+<sup>1</sup> Liegt ein Haftgrund nach Bundesgesetz vor, kann das Amt für Migration die Kantonspolizei beauftragen, die betreffende Person vorläufig festzunehmen und sie ihm zur Befragung zuzuführen.
 
-§ 25 37            Vorbereitung der mündlichen Verhandlung
+<sup>2</sup> Das Amt für Migration hat die inhaftierte Person, sofern erforderlich unter Beizug eines Übersetzers, a. über den Haftgrund zu orientieren, b. zum Haftgrund anzuhören, c. über die ihr zustehenden Rechte aufzuklären, insbesondere über die Befugnis, einen Rechtsbeistand beizuziehen, und über die Bedingungen der unentgeltlichen Verbeiständung, d. über die richterliche Haftüberprüfung zu informieren, e. zu fragen, welche Person oder Organisation in der Schweiz über die Inhaftierung benachrichtigt werden soll, f. über die persönlichen und familiären Verhältnisse zu befragen, g. über die Art, die Dauer und den Ort des Haftvollzugs zu orientieren.
 
-## 1 Der Richter bestimmt unverzüglich den Termin für die mündliche Verhandlung, erlässt die Vorladung und bietet, soweit erforderlich, einen Übersetzer auf.
+<sup>3</sup> Das Amt für Migration führt über die Orientierung und Befragung Protokoll und erlässt die Haftverfügung. Das Protokoll wird der inhaftierten Person, sofern erforderlich, durch den Übersetzer übersetzt.
 
-## 2 Das Amt für Migration und die inhaftierte Person werden zur mündlichen Verhandlung vorgeladen.
+<sup>4</sup> Das Amt für Migration benachrichtigt die vom Inhaftierten bezeichnete Person oder Organisation.
 
-## 3 In der Vorladung wird auf die mögliche Akteneinsicht hingewiesen.
+<sup>5</sup> Es informiert die inhaftierte Person über Rechte und Pflichten im Verfahren und im Haftvollzug in einer dieser Person verständlichen Sprache.
 
-§ 26 38            Mündliche Verhandlung
+[^art_23-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## Die inhaftierte Person und ein Vertreter des Amtes für Migration haben an der Verhandlung zu erscheinen. Für die Zuführung der inhaftierten Person ist die Kantonspolizei besorgt. 
+### § 24[^art_24-1] <a id="art-24"></a>
 
-§ 27 39            Entscheidungsgrundlagen
+Aktenüberweisung Das Amt für Migration überweist seine Verfügung samt Akten unverzüglich dem Verwaltungsgericht.
 
-## 1 Der Richter entscheidet aufgrund der Akten und der Vorbringen.
+[^art_24-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## 2 Er kann ergänzende Beweismassnahmen anordnen.
+### 9
 
-§ 28 40            Entscheidung und Eröffnung
+#### § 25[^art_25-1] <a id="art-25"></a>
 
-## 1 Der Richter entscheidet innert 96 Stunden seit der Festnahme. Er entscheidet in der Regel unmittelbar nach der mündlichen Verhandlung.
+<sup>3</sup> In der Vorladung wird auf die mögliche Akteneinsicht hingewiesen.
 
-## 2 Der Entscheid lautet auf Bestätigung, Beschränkung oder Aufhebung der Haft.
+[^art_25-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## 3 Der Entscheid wird in der Regel mündlich eröffnet und nachträglich schriftlich und begründet zugestellt.
+### Mündliche Verhandlung
 
-## 4 Im Entscheid wird auf das Recht, ein Haftentlassungsgesuch zu stellen, aufmerksam gemacht.
+#### § 26[^art_26-1] <a id="art-26"></a>
 
-§ 29 41            Haftverlängerung oder -umwandlung
+Die inhaftierte Person und ein Vertreter des Amtes für Migration haben an der Verhandlung zu erscheinen. Für die Zuführung der inhaftierten Person ist die Kantonspolizei besorgt.
 
-## 1 Beabsichtigt das Amt für Migration, die Haft zu verlängern oder eine Vorbereitungs- in eine
+[^art_26-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## Ausschaffungshaft umzuwandeln, hört es die inhaftierte Person an und erstellt ein Protokoll analog § 23. Der Antrag auf Zustimmung des Richters oder die Haftverfügung ist samt Anhörungsprotokoll spätestens 96 Stunden vor Ablauf der bereits bewilligten Haft beim Verwaltungsgericht einzureichen.
+### Entscheidungsgrundlagen
 
-## 2 Die Vorschriften der §§ 25–28 sind sinngemäss anwendbar.
+#### § 27[^art_27-1] <a id="art-27"></a>
 
-§ 30 42            Haftvollzug
+<sup>1</sup> Der Richter entscheidet aufgrund der Akten und der Vorbringen.
 
-## 1 Entsprechend dem Zweck der Haft und solange der Betrieb des Ausschaffungsgefängnisses es ermöglicht, ist der inhaftierten Person die grösstmögliche Freiheit zu gewähren. Die inhaftierte Person kann insbesondere mit dem Rechtsbeistand unbeschränkt mündlich und schriftlich verkehren, im Rahmen der Hausordnung Besuche empfangen und mit Angehörigen und Bezugspersonen korrespondieren. Sie kann sich täglich eine Stunde im Freien aufhalten und ist nicht zur Arbeit verpflichtet. Den Bedürfnissen von Eltern mit Kindern ist besonders Rechnung zu tragen.
+<sup>2</sup> Er kann ergänzende Beweismassnahmen anordnen.
 
-## 2 Der Regierungsrat regelt in einer Verordnung den Haftvollzug. Das Justiz- und Sicherheitsdepartement erlässt die Hausordnung.
+[^art_27-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## 3 Gegen Handlungen, Anordnungen und Unterlassungen im Rahmen des Haftvollzugs kann innert 20 Tagen seit Zustellung oder Kenntnisnahme Beschwerde beim Justiz- und Sicherheitsdepartement erhoben werden.
+### Entscheidung und Eröffnung
 
-§ 31 43            Verfahren bei Haftentlassungsgesuch
+#### § 28[^art_28-1] <a id="art-28"></a>
 
-## 1 Wenn das Amt für Migration auf ein Haftentlassungsgesuch hin die inhaftierte Person nicht entlässt, überweist es das Haftentlassungsgesuch mit seiner Stellungnahme unverzüglich dem Verwaltungsgericht.
+<sup>1</sup> Der Richter entscheidet innert 96 Stunden seit der Festnahme. Er entscheidet in der Regel unmittelbar nach der mündlichen Verhandlung.
 
-## 2 Das Amt für Migration kann an der mündlichen Verhandlung vor dem Richter teilnehmen und Anträge stellen.
+<sup>2</sup> Der Entscheid lautet auf Bestätigung, Beschränkung oder Aufhebung der Haft.
 
-## 3 Im übrigen finden die §§ 25–28 sinngemäss Anwendung.
+<sup>3</sup> Der Entscheid wird in der Regel mündlich eröffnet und nachträglich schriftlich und begründet zugestellt.
 
-## 4 Wird das Haftentlassungsgesuch abgewiesen, ist die inhaftierte Person auf die Möglichkeit eines zweiten Haftentlassungsgesuchs aufmerksam zu machen.
+<sup>4</sup> Im Entscheid wird auf das Recht, ein Haftentlassungsgesuch zu stellen, aufmerksam gemacht.
 
-## 3. Gebietsverbot 44
+[^art_28-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-§ 32 45         Verfahren
+### Haftverlängerung oder -umwandlung
 
-## 1 Das Amt für Migration verbietet das Verlassen eines zugewiesenen Gebietes oder das Betreten eines verbotenen Gebietes. Die betroffene Person ist vorgängig anzuhören. Die Bestimmungen des § 23 sind sinngemäss anzuwenden.
+#### § 29[^art_29-1] <a id="art-29"></a>
 
-## 2 Eine Beschwerde gegen diese Verfügung ist innert 20 Tagen seit Zustellung beim Amt für Migration einzureichen.
+<sup>1</sup> Beabsichtigt das Amt für Migration, die Haft zu verlängern oder eine Vorbereitungs- in eine Ausschaffungshaft umzuwandeln, hört es die inhaftierte Person an und erstellt ein Protokoll analog § 23. Der Antrag auf Zustimmung des Richters oder die Haftverfügung ist samt Anhörungsprotokoll spätestens 96 Stunden vor Ablauf der bereits bewilligten Haft beim Verwaltungsgericht einzureichen.
 
-## 3 Dieses leitet die Beschwerde mit seiner Stellungnahme unverzüglich an das Verwaltungsgericht weiter.
+<sup>2</sup> Die Vorschriften der §§ 25–28 sind sinngemäss anwendbar.
 
-## 4 Der Richter entscheidet aufgrund der Akten. Eine mündliche Verhandlung kann angeordnet werden.
+[^art_29-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## 5 Der Entscheid wird schriftlich zugestellt.
+#### § 30[^art_30-1] <a id="art-30"></a>
 
-§ 33 46            Personenregister
+10
 
-## Das Amt für Migration führt ein Register über Personen, die ein ihnen zugewiesenes Gebiet nicht verlassen oder ein bestimmtes Gebiet nicht betreten dürfen.
+und mit Angehörigen und Bezugspersonen korrespondieren. Sie kann sich täglich eine Stunde im Freien aufhalten und ist nicht zur Arbeit verpflichtet. Den Bedürfnissen von Eltern mit Kindern ist besonders Rechnung zu tragen.
 
-## 4. Durchsuchung 47
+<sup>2</sup> Der Regierungsrat regelt in einer Verordnung den Haftvollzug. Das Justiz- und Sicherheitsdepartement erlässt die Hausordnung.
 
-§ 34 48            Durchsuchung von Personen und Sachen
+<sup>3</sup> Gegen Handlungen, Anordnungen und Unterlassungen im Rahmen des Haftvollzugs kann innert 20 Tagen seit Zustellung oder Kenntnisnahme Beschwerde beim Justiz- und Sicherheitsdepartement erhoben werden.
 
-## Das Amt für Migration ordnet die Durchsuchung von Personen und Sachen an und führt sie in der Regel selber durch.
+[^art_30-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-§ 35 49            Durchsuchung von Wohnungen und andern Räumen
+#### § 31[^art_31-1] <a id="art-31"></a>
 
-## 1 Der Richter ordnet von sich aus oder auf begründetes Begehren des Amtes für Migration die Durchsuchung von Wohnungen und andern Räumen an, wenn der dringende Verdacht besteht, dass sich eine weg- oder auszuweisende Person darin verborgen hält.
+Verfahren bei Haftentlassungsgesuch
 
-## 2 Die Kantonspolizei nimmt die Durchsuchung vor.
+<sup>1</sup> Wenn das Amt für Migration auf ein Haftentlassungsgesuch hin die inhaftierte Person nicht entlässt, überweist es das Haftentlassungsgesuch mit seiner Stellungnahme unverzüglich dem Verwaltungsgericht.
 
-## 3 Die Vorschriften der §§ 120–122 des Gesetzes über die Strafprozessordnung vom 3. Juni 1957 50 sind sinngemäss anwendbar.
+<sup>2</sup> Das Amt für Migration kann an der mündlichen Verhandlung vor dem Richter teilnehmen und Anträge stellen.
 
-## 5. Ergänzende Verfahrens- und Strafbestimmungen 51
+<sup>3</sup> Im übrigen finden die §§ 25–28 sinngemäss Anwendung.
 
-§ 36 52            Ergänzende Verfahrensregeln
+<sup>4</sup> Wird das Haftentlassungsgesuch abgewiesen, ist die inhaftierte Person auf die Möglichkeit eines zweiten Haftentlassungsgesuchs aufmerksam zu machen.
 
-## Auf das Verfahren bezüglich der Zwangsmassnahmen im Ausländerrecht ist, sofern nichts Abweichendes geregelt ist, das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 53 sinngemäss anwendbar.
+[^art_31-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-§ 37 54            Strafbestimmung
+## 3. Gebietsverbot[^3_gebietsverbot47-1]
 
-## Widerhandlungen nach Artikel 23a ANAG werden durch den Strafrichter beurteilt.
+[^3_gebietsverbot47-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## III. Vollzug 55
+### 11
 
-## § 38 56 <a id="art-38"></a>
+#### § 32 <a id="art-32"></a>
 
-## 1 Mit diesem Gesetz wird das Gesetz über das Niederlassungswesen vom 30. Mai 1894 57 aufgehoben. Es ist vom Regierungsrat zu veröffentlichen und zu vollziehen.
+#### § 33[^art_33-1] <a id="art-33"></a>
 
-## 2 Der Zeitpunkt seines Inkrafttretens wird vom Regierungsrate, nach Genehmigung durch den Bundesrat 58 , festgesetzt.
+Personenregister Das Amt für Migration führt ein Register über Personen, die ein ihnen zugewiesenes Gebiet nicht verlassen oder ein bestimmtes Gebiet nicht betreten dürfen.
 
-## Luzern, 1. Dezember 1948
+[^art_33-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## Im Namen des Grossen Rates
+## 4. Durchsuchung[^4_durchsuchung50-1]
 
-## Der Präsident: A. Stalder
+[^4_durchsuchung50-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## Die Sekretäre: J. Niffeler, A. Ackermann
+### § 34 [^art_34-1] <a id="art-34"></a>
 
-\* G XIV 115. Fassung des Titels gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+Durchsuchung von Personen und Sachen Das Amt für Migration ordnet die Durchsuchung von Personen und Sachen an und führt sie in der Regel selber durch.
 
-1 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+[^art_34-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-2 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+### 54
 
-3 Durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305) wurden die Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+#### § 35[^art_35-1] <a id="art-35"></a>
 
-4 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt.
+Durchsuchung von Wohnungen und andern Räumen
 
-6 SR 101
+<sup>1</sup> Der Richter ordnet von sich aus oder auf begründetes Begehren des Amtes für Migration die Durchsuchung von Wohnungen und andern Räumen an, wenn der dringende Verdacht besteht, dass sich eine weg- oder auszuweisende Person darin verborgen hält.
 
-7 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+<sup>2</sup> Die Kantonspolizei nimmt die Durchsuchung vor.
 
-8 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+<sup>3</sup> Die Vorschriften der §§ 120–122 des Gesetzes über die Strafprozessordnung vom 3. Juni 1957[^art_35-2]  sind sinngemäss anwendbar.
 
-9 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_35-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+[^art_35-2]: SRL Nr. 305
 
-10 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+## 5. Ergänzende Verfahrens- und Strafbestimmungen
 
-11 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+### § 36 [^art_36-1] <a id="art-36"></a>
 
-12 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+Ergänzende Verfahrensregeln Auf das Verfahren bezüglich der Zwangsmassnahmen im Ausländerrecht ist, sofern nichts Abweichendes geregelt ist, das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 [^art_36-2]  sinngemäss anwendbar.
 
-13 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_36-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+[^art_36-2]: SRL Nr. 40
 
-14 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 10, 15a, 21–26, 29 und 31–35 die Bezeichnung «Fremdenpolizei» durch «Amt für Migration» ersetzt.
+### § 37 <a id="art-37"></a>
 
-15 Fassung gemäss Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G 1990 513).
+12
 
-16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+## III. Vollzug<sup>58</sup>
 
-17 SRL Nr. 38
+### § 38 <sup>59</sup> <a id="art-38"></a>
 
-18 Aufgehoben durch Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G 1990 513).
+<sup>1</sup> Mit diesem Gesetz wird das Gesetz über das Niederlassungswesen vom 30. Mai 1894 <sup>60</sup> aufgehoben. Es ist vom Regierungsrat zu veröffentlichen und zu vollziehen.
 
-19 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+<sup>2</sup> Der Zeitpunkt seines Inkrafttretens wird vom Regierungsrate, nach Genehmigung durch den Bundesrat , festgesetzt.
 
-20 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 14, 20 und 30 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+<sup>61</sup>
 
-21 Eingefügt durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305).
+Luzern, 1. Dezember 1948
 
-22 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+Im Namen des Grossen Rates Der Präsident: A. Stalder Die Sekretäre: J. Niffeler, A. Ackermann
 
-23 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+<sup>58</sup> <sup>Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).</sup>
 
-24 Fassung gemäss VRG, Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+<sup>59</sup> <sup>Gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5), wurde der</sup> frühere § 21 durch Änderung der Paragraphierung zu § 38. Die Sachüberschrift wurde gestrichen.
 
-25 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
+<sup>60</sup> <sup>G VII 293</sup>
 
-26 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden die Bezeichnungen «Wirtschaftsdepartement» und «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-
-27 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-28 Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-29 Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-30 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-31 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-32 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-33 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-34 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-35 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-36 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-37 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-38 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-39 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-40 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-41 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-42 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-43 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-44 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-45 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-46 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-47 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-48 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-49 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-50 SRL Nr. 305
-
-51 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-52 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-53 SRL Nr. 40
-
-54 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5). 55 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
-56 Gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5), wurde der frühere § 21 durch Änderung der Paragraphierung zu § 38. Die Sachüberschrift wurde gestrichen.
-
-57 G VII 293
-
-58 Das Gesetz über das Niederlassungswesen wurde am 4. Dezember 1948 im Kantonsblatt veröffentlicht (K 1948 1066). Es wurde am 15. Februar 1949 vom Bundesrat genehmigt und vom Regierungsrat auf den 1. April 1949 in Kraft erklärt. Die Referendumsfrist lief am 13. Januar 1949 unbenützt ab (K 1949 95). Tabelle der Änderungen des Gesetzes über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948 (G XIV 115)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Band/Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Departements- | 30. 3. 71 | K 1971 593 | G XVIII 64 | §§ 14, 19, 20 | geändert |
-
-gesetz
-
-| 2. | VRG | 3. 7. 72 | K 1972 1115 | G XVIII 193, | § 19 | geändert |
-|---|---|---|---|---|---|---|
-
-Anhang
-
-| 3. | EGUSG | 6. 3. 89 | K 1989 494 | G 1989 197 | §§ 14, 20 | geändert |
-|---|---|---|---|---|---|---|
-| 4. | Änderung | 22. 5. 89 | K 1989 946 | G 1989 305 | Ingress | geändert |
-
-Die Randtitel (Marginalien) wurden zu Sachüberschriften. Der Ausdruck «Amtsgehilfe» wird durch «Regierungsstatthalter» ersetzt §§ 15a, 20a, 20b eingefügt
-
-| 5. | Datenschutz- | 2. 7. 90 | K 1990 1338 | G 1990 513 | § 12 | geändert |
-|---|---|---|---|---|---|---|
-
-gesetz
-
-| 6. | VRG | 13. 3. 95 | K 1995 769 | G 1995 169 | § 19 | geändert |
-|---|---|---|---|---|---|---|
-| 7. | Änderung | 22. 10. 96 | K 1996 2890 | G 1997 5 | §§ 20a, 20b | aufgehoben |
-| Titel, Ingress | geändert |
-| Titel vor § 1, Titel | eingefügt |
-
-und Untertitel vor § 21, §§ 21, 22, Untertitel vor § 23, §§ 23–31, Untertitel vor § 32, §§ 32, 33, Untertitel vor § 34, §§ 34, 35, Untertitel vor § 36, §§ 36, 37, Titel vor § 38 § 21 wurde § 38 Änderung der Paragraphierung
-
-| 8. | Organisations- | 5. 6. 00 | K 2000 1492 | G 2000 273 | § 20 | geändert |
-|---|---|---|---|---|---|---|
-
-gesetz
-
-| 9. | Gewerbepolizei- | 3. 11. 04 | K 2004 2797 | G 2005 33 | § 8 | geändert |
-|---|---|---|---|---|---|---|
-
-gesetz, Änderung
-
-| 10. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 4 | geändert |
-|---|---|---|---|---|---|---|
-| 11. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 4–8, 10, 12, 13, 16, | geändert |
-
-18, 20
-
-| 12. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
-|---|---|---|---|---|---|---|
+<sup>61</sup> <sup>Das Gesetz über das Niederlassungswesen wurde am 4. Dezember 1948 im Kantonsblatt veröffent-</sup> licht (K 1948 1066). Es wurde am 15. Februar 1949 vom Bundesrat genehmigt und vom Regierungsrat auf den 1. April 1949 in Kraft erklärt. Die Referendumsfrist lief am 13. Januar 1949 unbenützt ab (K 1949 95).
