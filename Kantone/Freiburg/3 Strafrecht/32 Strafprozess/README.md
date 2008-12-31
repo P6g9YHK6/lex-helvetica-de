@@ -14,7 +14,7 @@
 | [32.16](32.16%20Tarif%20der%20Parteientsch%C3%A4digungen%20in%20Strafsachen.md) | Tarif der Parteientschädigungen in Strafsachen |  | 1998-12-01 | 1998-12-01 |
 | [32.18](32.18%20DNA-Profile%20im%20Strafverfahren.md) | DNA-Profile im Strafverfahren |  | 2006-05-11 | 2006-05-11 |
 | [32.2](32.2%20Gesetz%20zur%20Anpassung%20der%20kantonalen%20Gesetzgebung%20an%20die%20Strafprozessordnung%20%5B%C3%9Cbergangsrecht%5D.md) | Gesetz zur Anpassung der kantonalen Gesetzgebung an die Strafprozessordnung [Übergangsrecht] |  | 1998-12-01 | 1998-12-01 |
-| [32.4](32.4%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten |  | 2005-01-01 | 2008-01-01 |
+| [32.4](32.4%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten |  | 2005-01-01 | 2009-01-01 |
 | [32.5](32.5%20Ablauf%20von%20Fristen.md) | Ablauf von Fristen |  | 2006-05-11 | 2006-05-11 |
 | [32.71](32.71%20Verordnung%20%C3%BCber%20die%20verdeckte%20Ermittlung.md) | Verordnung über die verdeckte Ermittlung |  | 2005-01-01 | 2005-01-01 |
 | [32.8](32.8%20Verfahren%20bei%20der%20Jugendstrafrechtspflege.md) | Verfahren bei der Jugendstrafrechtspflege |  | 2006-05-11 | 2006-05-11 |

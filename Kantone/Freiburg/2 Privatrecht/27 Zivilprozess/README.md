@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [270.1](270.1%20Zivilprozessordnung.md) | Zivilprozessordnung |  | 2003-07-01 | 2007-01-01 |
+| [270.1](270.1%20Zivilprozessordnung.md) | Zivilprozessordnung |  | 2003-07-01 | 2009-01-01 |
 | [270.3](270.3%20Gesetz%20betreffend%20den%20Ablauf%20von%20Fristen.md) | Gesetz betreffend den Ablauf von Fristen |  | 1996-07-01 | 1996-07-01 |
 | [270.51](270.51%20Einfaches%20und%20rasches%20Verfahren%20im%20Bereich%20des%20Konsumentenschutzes%20und%20des%20unlauteren%20Wettbewerbs.md) | Einfaches und rasches Verfahren im Bereich des Konsumentenschutzes und des unlauteren Wettbewerbs |  | 2006-05-11 | 2006-05-11 |
 | [270.52](270.52%20Verfahren%20bei%20der%20Gewerbegerichtsbarkeit.md) | Verfahren bei der Gewerbegerichtsbarkeit |  | 2006-05-11 | 2006-05-11 |
