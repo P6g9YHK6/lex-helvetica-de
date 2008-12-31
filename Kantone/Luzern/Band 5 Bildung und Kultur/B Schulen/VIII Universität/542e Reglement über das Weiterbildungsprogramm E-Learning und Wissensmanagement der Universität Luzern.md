@@ -3,152 +3,136 @@ canton: "LU"
 nr: "542e"
 title: "Reglement über das Weiterbildungsprogramm E-Learning und Wissensmanagement der Universität Luzern"
 link: "https://www.lexfind.ch/fe/de/tol/9866"
-version_date: "2004-01-01"
+version_date: "2009-01-01"
 type: "Reglement"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-# Reglement über das Weiterbildungsprogramm E-Learning und Wissensmanagement der Universität Luzern
+# Nr. 542e Reglement über das Weiterbildungsprogramm E-Learning und Wissensmanagement der Universität Luzern
 
-## vom 9. April 2003*
+## vom 9. April 2003 (Stand 1. Januar 2009)
 
-## Der Universitätsrat der Universität Luzern,
+Der Universitätsrat der Universität Luzern,
 
-## gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1 ,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_9_april_2003_stand_1_januar_2009-1], auf Antrag des Senats,
 
-## auf Antrag des Senats,
+beschliesst:
 
-## beschliesst:
+[^vom_9_april_2003_stand_1_januar_2009-1]: SRL Nr. 539 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2003 119 
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### §
 
-Grundsatz
+1 Grundsatz
 
-## 1 Das Weiterbildungsprogramm E-Learning und Wissensmanagement will den Kompetenzaufbau in E- Learning und in der Benutzung der neuen Informations- und Kommunikationstechnologien für Forschung, Lehre, Entwicklung und Innovation in Wissenschaft und Gesellschaft fördern. Zudem soll das Weiterbildungsprogramm die Teilnehmenden befähigen und motivieren, eigenständig Bildungsangebote und Wissens- und Informationssysteme unter Einbezug der neuen Informations- und Kommunikationstechnologien zu planen, umzusetzen und zu betreuen.
+<sup>1</sup> Das Weiterbildungsprogramm E-Learning und Wissensmanagement will den Kompetenzaufbau in E-Learning und in der Benutzung der neuen Informations- und Kommunikationstechnologien für Forschung, Lehre, Entwicklung und Innovation in Wissenschaft und Gesellschaft fördern. Zudem soll das Weiterbildungsprogramm die Teilnehmenden befähigen und motivieren, eigenständig Bildungsangebote und Wissens- und Informationssysteme unter Einbezug der neuen Informations- und Kommunikationstechnologien zu planen, umzusetzen und zu betreuen.
 
-## 2 Die erfolgreichen Absolventinnen und Absolventen des Weiterbildungsprogramms E-Learning und Wissensmanagement erhalten den Grad eines Master of Advanced Studies.
+<sup>2</sup> Die erfolgreichen Absolventinnen und Absolventen des Weiterbildungsprogramms E- Learning und Wissensmanagement erhalten den Grad eines Master of Advanced Studies.
 
 ### § 2 <a id="art-2"></a>
 
-Organisation und Durchführung
+2
 
-## Das Weiterbildungsprogramm E-Learning und Wissensmanagement wird durch das Institut für Kommunikation und Kultur der Fakultät II für Geisteswissenschaften der Universität Luzern organisiert und durchgeführt.
+### Studiendauer
 
-### § 3 <a id="art-3"></a>
+#### § 3 <a id="art-3"></a>
 
-Studiendauer
+<sup>1</sup> Das Weiterbildungsprogramm E-Learning und Wissensmanagement dauert 24 Monate. Es umfasst drei Module im Umfang von insgesamt 90 ECTS-Punkten (je 8 Monate und 30 ECTS-Punkte pro Modul).
 
-## 1 Das Weiterbildungsprogramm E-Learning und Wissensmanagement dauert 24 Monate. Es umfasst drei Module im Umfang von insgesamt 90 ECTS-Punkten (je 8 Monate und 30 ECTS-Punkte pro Modul).
+<sup>2</sup> Über die erfolgreiche Absolvierung eines Moduls stellt die Studienprogrammleitung ein Diplom aus.
 
-## 2 Über die erfolgreiche Absolvierung eines Moduls stellt die Studienprogrammleitung ein Diplom aus.
+<sup>3</sup> Die Ausbildung folgt einem vom Universitätsrat genehmigten Ausbildungskonzept.
 
-## 3 Die Ausbildung folgt einem vom Universitätsrat genehmigten Ausbildungskonzept.
+### Aufnahme
 
-### § 4 <a id="art-4"></a>
+#### § 4 <a id="art-4"></a>
 
-Aufnahme
+<sup>1</sup> Voraussetzung für die Aufnahme in das Weiterbildungsprogramm E-Learning und Wissensmanagement ist ein universitärer Masterabschluss oder eine vergleichbare Ausbildung.
 
-## 1 Voraussetzung für die Aufnahme in das Weiterbildungsprogramm E-Learning und Wissensmanagement ist ein universitärer Masterabschluss oder eine vergleichbare Ausbildung.
+<sup>2</sup> Die Studienprogrammleitung entscheidet anhand der eingereichten Anmeldeunterlagen und eines allfälligen persönlichen Gesprächs mit der Bewerberin oder dem Bewerber abschliessend über die Aufnahme.
 
-## 2 Die Studienprogrammleitung entscheidet anhand der eingereichten Anmeldeunterlagen und eines allfälligen persönlichen Gesprächs mit der Bewerberin oder dem Bewerber abschliessend über die Aufnahme.
+## 2 Abschluss
 
-## II. Abschluss
+### Voraussetzungen
 
-### § 5 <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
-Voraussetzungen
+<sup>1</sup> Voraussetzungen für die Erlangung des Master of Advanced Studies sind a. der regelmässige Besuch der Studienangebote vor Ort und online gemäss § 6, b. mindestens mit «genügend» bewertete Projektarbeiten gemäss § 7.
 
-## Voraussetzungen für die Erlangung des Master of Advanced Studies sind
+### Studienbesuch
 
-## a. der regelmässige Besuch der Studienangebote vor Ort und online gemäss § 6,
+#### § 6 <a id="art-6"></a>
 
-## b. mindestens mit «genügend» bewertete Projektarbeiten gemäss § 7.
+<sup>1</sup> Der regelmässige Besuch der Studienangebote vor Ort und online ist erfüllt, wenn mindestens 85 Prozent der Veranstaltungen besucht werden.
 
-### § 6 <a id="art-6"></a>
+<sup>2</sup> Die Studienprogrammleitung ist im Voraus über Abwesenheiten zu informieren.
 
-Studienbesuch
+### 3
 
-## 1 Der regelmässige Besuch der Studienangebote vor Ort und online ist erfüllt, wenn mindestens 85 Prozent der Veranstaltungen besucht werden.
+#### § 7 <a id="art-7"></a>
 
-## 2 Die Studienprogrammleitung ist im Voraus über Abwesenheiten zu informieren.
+#### §
 
-### § 7 <a id="art-7"></a>
+8 Wiederholung
 
-Projektarbeiten
+<sup>1</sup> Mit «nicht bestanden» bewertete Projektarbeiten können einmal überarbeitet werden.
 
-## 1 Die Teilnehmerinnen und Teilnehmer haben über ihre Lernfortschritte Leistungsausweise in Form von Projektarbeiten zu erbringen.
+<sup>2</sup> Die aus der Wiederholung entstehenden Kosten gehen zulasten der Teilnehmerin oder des Teilnehmers.
 
-## 2 Die Projektarbeiten werden mit «sehr gut», «gut», «genügend» oder «nicht bestanden» bewertet. Die Bewertung «nicht bestanden» ist schriftlich zu begründen.
+#### §
 
-## 3 Die Studienprogrammleitung entscheidet auf Antrag eines ihrer Mitglieder über die Bewertung.
+9 Abschluss
 
-### § 8 <a id="art-8"></a>
+<sup>1</sup> Die Studienprogrammleitung entscheidet über die Erteilung des Grades Master of Advanced Studies.
 
-Wiederholung
+<sup>2</sup> Die Urkunde über die Erteilung des Master of Advanced Studies wird von der Fakultät II für Geisteswissenschaften der Universität Luzern ausgestellt und zusätzlich von der Studienprogrammleitung unterzeichnet.
 
-## 1 Mit «nicht bestanden» bewertete Projektarbeiten können einmal überarbeitet werden.
+<sup>3</sup> Sie enthält die Bezeichnung «Master of Advanced Studies E-Learning und Wissensmanagement Universität Luzern/Master of Advanced Studies E-Learning and Knowledge Management University of Lucerne» sowie Angaben zu den Ausbildungsinhalten, den Ausbildungselementen und der Ausbildungsdauer.
 
-## 2 Die aus der Wiederholung entstehenden Kosten gehen zulasten der Teilnehmerin oder des Teilnehmers.
+<sup>4</sup> Mit dem Abschluss erhält die Absolventin oder der Absolvent ein Zusatzdokument ausgestellt. Dieses enthält detaillierte Angaben zu den Inhalten des Weiterbildungsprogramms, zur Zuteilung der ECTS-Punkte und zu den in den Prüfungen und Arbeiten erzielten Einzelergebnissen.
 
-### § 9 <a id="art-9"></a>
+## 3 Schlussbestimmungen
 
-Abschluss
+### §
 
-## 1 Die Studienprogrammleitung entscheidet über die Erteilung des Grades Master of Advanced Studies.
+10 Kosten
 
-## 2 Die Urkunde über die Erteilung des Master of Advanced Studies wird von der Fakultät II für Geisteswissenschaften der Universität Luzern ausgestellt und zusätzlich von der Studienprogrammleitung unterzeichnet.
+<sup>1</sup> Das Schulgeld sowie die Abschluss- und allfällige Prüfungsgebühren richten sich nach der Verordnung über die Schulgelder und Gebühren an den kantonalen Schulen und Berufsschulen[^x-1].
 
-## 3 Sie enthält die Bezeichnung «Master of Advanced Studies E-Learning und Wissensmanagement Universität Luzern/Master of Advanced Studies E-Learning and Knowledge Management University of Lucerne» sowie Angaben zu den Ausbildungsinhalten, den Ausbildungselementen und der Ausbildungsdauer.
-
-## 4 Mit dem Abschluss erhält die Absolventin oder der Absolvent ein Zusatzdokument ausgestellt. Dieses enthält detaillierte Angaben zu den Inhalten des Weiterbildungsprogramms, zur Zuteilung der ECTS-Punkte und zu den in den Prüfungen und Arbeiten erzielten Einzelergebnissen.
-
-## III. Schlussbestimmungen
-
-### § 10 <a id="art-10"></a>
-
-Kosten
-
-## Das Schulgeld sowie die Abschluss- und allfällige Prüfungsgebühren richten sich nach der Verordnung über die Schulgelder und Gebühren an den kantonalen Schulen und Berufsschulen 2 .
+[^x-1]: SRL Nr. 544
 
 ### § 11 <a id="art-11"></a>
 
-Beschwerden
+4
 
-## 1 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Universitätsgesetzes 3 (§ 34) und des Gesetzes über die Verwaltungsrechtspflege 4 schriftlich und begründet Beschwerde geführt werden.
+### §
 
-## 2 Die Beschwerdefrist beträgt 20 Tage.
+12 Aufhebung bisherigen Rechts
 
-### § 12 <a id="art-12"></a>
+<sup>1</sup> Das Reglement über den Nachdiplomkurs «Online Education and Training» an der Hochschule für Wirtschaft Luzern und der Universität Luzern vom 27. Juni 2001<sup>5</sup> wird aufgehoben.
 
-Aufhebung bisherigen Rechts
+### §
 
-## Das Reglement über den Nachdiplomkurs «Online Education and Training» an der Hochschule für Wirtschaft Luzern und der Universität Luzern vom 27. Juni 2001 5 wird aufgehoben.
+13 Inkrafttreten
 
-### § 13 <a id="art-13"></a>
+<sup>1</sup> Das Reglement tritt mit Ausnahme von § 12 am 1. Mai 2003 in Kraft. § 12 tritt am 1. Januar 2004 in Kraft. Das Reglement ist zu veröffentlichen.
 
-Inkrafttreten
+<sup>5</sup> <sup>G 2001 325 (SRL Nr.</sup><sup>542e</sup><sup>)</sup> 5
 
-## Das Reglement tritt mit Ausnahme von § 12 am 1. Mai 2003 in Kraft. § 12 tritt am 1. Januar 2004 in Kraft. Das Reglement ist zu veröffentlichen.
+Änderungstabelle - nach Paragraf
 
-## Luzern, 9. April 2003
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 09.04.2003 | 01.05.2003 | Erstfassung | G 2003 119 |
+| § 11 Abs. 2 | 29.04.2009 | 01.01.2009 | geändert | G 2009 154 |
 
-## Im Namen des Universitätsrates
+6
 
-## Der Präsident: Dr. Ulrich Fässler
+Änderungstabelle - nach Beschlussdatum
 
-## Der Rektor: Prof. Dr. Markus Ries
-
-\* G 2003 119
-
-1 SRL Nr. 539
-
-2 SRL Nr. 544
-
-3 SRL Nr. 539
-
-4 SRL Nr. 40
-
-5 G 2001 325 (SRL Nr. 542e)
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 09.04.2003 | 01.05.2003 | Erlass | Erstfassung | G 2003 119 |
+| 29.04.2009 | 01.01.2009 | § 11 Abs. 2 | geändert | G 2009 154 |

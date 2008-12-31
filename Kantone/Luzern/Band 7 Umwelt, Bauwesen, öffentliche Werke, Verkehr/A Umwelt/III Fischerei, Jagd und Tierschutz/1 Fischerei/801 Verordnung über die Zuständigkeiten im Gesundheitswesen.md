@@ -3,168 +3,184 @@ canton: "LU"
 nr: "801"
 title: "Verordnung über die Zuständigkeiten im Gesundheitswesen"
 link: "https://www.lexfind.ch/fe/de/tol/11185"
-version_date: "1995-07-01"
+version_date: "2009-01-01"
 type: "Verordnung"
 in_force_since: "1982-01-01"
 source_format: "pdf"
 ---
 
-Verordnung über den Geschäftskreis des Sanitätsratesund des Kantonsarztes
+# Verordnung über die Zuständigkeiten im Gesundheitswesen
 
-vom 10. November 1923<sup>*</sup>
+## vom 9. Dezember 2008*
 
-Der Regierungsrat des Kantons Luzern,
+## Der Regierungsrat des Kantons Luzern,
 
-in Ausführung des § 4 lit. a und b des Gesetzes über das Gesundheitswesen vom 25.Juni 1923 <sup>1</sup>  ,
+## gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1 und 2, 21, 22 Absatz 1, 31 Absätze 1 und 2, 33, 34, 39 Absatz 1, 57 Absatz 1 und 58 Absatz 2 des Gesundheitsgesetzes vom 13. September 2005 1 ,
 
-beschliesst:
+## beschliesst:
 
-A. Der Sanitätsrat
+## I. Geltungsbereich
 
-§ 1
+## § 1 <a id="art-1"></a>
 
-<sup>1</sup> Die Mitglieder und Stellvertreter des Sanitätsrates müssen diplomierte Ärzte sein.
+## 1 Die Verordnung bezeichnet die für Entscheide im Gesundheitswesen zuständigen
 
-<sup>2</sup> Der Regierungsrat wählt auf Vorschlag des Gesundheits- und Sozialdepartementes <sup>2</sup>   den Präsidenten und den Vizepräsidenten. Der Kantonsarzt ist von Amtes wegen Sekretär des Sanitätsrates <sup>3</sup>  .
+## Behörden.
 
-§ 2
+## 2 Vorbehalten bleiben die Bestimmungen über die Zuständigkeiten in der Vollzugsverordnung zur Durchführung des straflosen Schwangerschaftsabbruchs vom 25. Oktober 2002 2 und in der Psychotherapeutenverordnung vom 9. Dezember 2008 3 .
 
-<sup>1</sup> Der Sanitätsrat erstellt die medizinischen Obergutachten. Der Präsident ist befugt, wenn die Wichtigkeit der Sache es als angezeigt erscheinen lässt, die Stellvertreter mitwirken zu lassen.
+## II. Universitäre Medizinalpersonen
 
-<sup>2</sup> Bei Beurteilung streitiger Geisteszustände kann der Direktor der kantonalen Irrenanstalt <sup>4</sup>   mit beratender Stimme beigezogen werden. Wenn es zur Abklärung des Sachverhaltes nötig erscheint, sind die zu beurteilenden Personen zur Beobachtung in die Irrenanstalt <sup>4</sup>   zu versetzen.
+### § 2 <a id="art-2"></a>
 
-<sup>3</sup> Die Behörden, welche Obergutachten verlangen, haben die betreffenden Untersuchungsakten sowie bestimmte Fragen, welche beantwortet werden sollen, vorzulegen.
+Berufsausübungs-, Stellvertreter- und Assistentenbewilligungen; Bewilligungen zur Führung einer Zweigpraxis
 
-§ 3
+## 1 Für Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertreter- und der Assistentenbewilligung sowie der Bewilligung zur Führung einer Zweigpraxis sind zuständig 
 
-Der Sanitätsrat kann vom Gesundheits- und Sozialdepartement bei der Vorbereitung von gesetzlichen Erlassen, Verordnungen, Reglementen und andern wichtigen Verfügungen betreffend das Gesundheitswesen beigezogen werden.
+## a. der Kantonsarzt oder die Kantonsärztin bei Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren,
 
-§ 4
+## b. der Kantonstierarzt oder die Kantonstierärztin bei Tierärztinnen und -ärzten,
 
-Er hat bei der Festsetzung des Tarifes betreffend die ärztliche Behandlung armer Kranker und der Hebammengebühren bei armen Gebärenden und Wöchnerinnen mitzuwirken und den kantonalen Tarif der ärztlichen Leistungen und der Arzneien für die vom Bunde anerkannten Krankenkassen zu begutachten.
+## c. der Kantonsapotheker oder die Kantonsapothekerin bei Apothekerinnen und Apothekern,
 
-§ 5 Er entscheidet über das Mass streitiger Forderungen von Ärzten und Hebammen und stellt seine Anträge betreffend die vom Kantonsarzte beanstandeten armenärztlichen Rechnungen.
+## d. der Kantonszahnarzt oder die Kantonszahnärztin bei Zahnärztinnen und -ärzten.
 
-§ 6
+## 2 Die zuständigen Behörden gemäss Absatz 1 sind zudem zuständig für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Verlöschens von Bewilligungen sowie der verfügten Berufsverbote gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005.
 
-Er begutachtet Fälle von Entzug der Bewilligung zur Ausübung des Berufes von Ärzten, Apothekern und Hebammen.
+### § 3 <a id="art-3"></a>
 
-§ 7
+Bewilligung zur Führung einer Privatapotheke
 
-<sup>1</sup> Der Sanitätsrat hat überdies alle andern Fragen und Geschäfte auf dem Gebiete des Gesundheitswesens zu begutachten, die ihm vom Gesundheits- und Sozialdepartement zugewiesen werden.
+## 1 Der Kantonsapotheker oder die Kantonsapothekerin erteilt die Bewilligung zur Führung einer Privatapotheke in Arzt- und Zahnarztpraxen sowie in Heimen und anderen Institutionen. 
 
-<sup>2</sup> Der Chef des Gesundheits- und Sozialdepartementes kann an den Sitzungen des Sanitätsrates teilnehmen.
+## 2 Der Kantonstierarzt oder die Kantonstierärztin erteilt die Bewilligung zur Führung einer Privatapotheke in tierärztlichen Praxen. 
 
-<sup>3</sup> Der Präsident ist befugt, den Kantonsarzt zu den Verhandlungen des Kollegiums mit beratender Stimme beizuziehen.
+### § 4 <a id="art-4"></a>
 
-§ 8
+Befreiung vom Berufsgeheimnis
 
-Alle Aufträge und Anfragen an den Sanitätsrat, mit Ausnahme jener der medizinischen Obergutachten, sind an das Gesundheits- und Sozialdepartement zu richten.
+## Für die Befreiung vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches 4 sind zuständig 
 
-B. Der Kantonsarzt
+## a. der Kantonsarzt oder die Kantonsärztin bei Ärztinnen und Ärzten und ihren Hilfspersonen,
 
-§ 9
+## b. der Kantonsapotheker oder die Kantonsapothekerin bei Apothekerinnen und Apothekern und ihren Hilfspersonen,
 
-<sup>1</sup> Der Kantonsarzt steht unmittelbar unter dem Chef des Gesundheits- und Sozialdepartementes und hat alle ihm von demselben zugewiesenen Geschäfte vorzubereiten und zu besorgen.
+## c. der Kantonszahnarzt oder die Kantonszahnärztin bei Zahnärztinnen und Zahnärzten und ihren Hilfspersonen. 
 
-<sup>2</sup> Er ist verpflichtet, die Lehren und Fortschritte der Hygiene sich zu eigen zu machen, diesen im Gebiete des Kantons nach Möglichkeit Nachachtung zu verschaffen und die Tätigkeit von Behörden, Vereinen und Privaten zur Hebung der Volksgesundheit zu unterstützen.
+## III. Andere Berufe im Gesundheitswesen
 
-§ 10 <sup>5</sup>
+### § 5 <a id="art-5"></a>
 
-Der Kantonsarzt überwacht das gesamte Gesundheitswesen, mit Ausnahme der Lebensmittelpolizei und des Veterinärwesens.
+Bewilligungen und Publikation
 
-§ 11 <sup>6</sup>
+## 1 Für Entscheide im Zusammenhang mit der Berufsausübungs- und der Stellvertreterbewilligung sind zuständig
 
-Er erstellt die Entwürfe von gesetzlichen Erlassen, Verordnungen, Verfügungen, Kreisschreiben, Beschwerde- und Rekursentscheiden und sonstigen Korrespondenzen betreffend das Gesundheitswesen.
+## a. der Kantonsarzt oder die Kantonsärztin bei
 
-§ 12
+## Augenoptikerinnen und -optikern,
 
-<sup>1</sup> Er prüft die Fähigkeitsausweise der Ärzte, Zahnärzte, Apotheker, Hebammen, des medizinischen Hilfspersonals und der Drogisten und führt die bezüglichen Verzeichnisse, über deren Anlage das Gesundheits- und Sozialdepartement besondere Vorschriften erlässt.
+## Ergotherapeutinnen und -therapeuten,
 
-<sup>2</sup> Er überwacht mit den Amtsärzten die Berufsausübung der obgenannten Personen.
+## Ernährungsberaterinnen und -beratern,
 
-§ 13
+## Hebammen und Entbindungshelfern,
 
-Er überwacht und sorgt für den Vollzug der eidgenössischen und kantonalen gesetzlichen Vorschriften betreffend die öffentliche Gesundheitspflege und die Gesundheitspolizei.
+## Leiterinnen und Leitern von Laboratorien,
 
-§ 14
+## Logopädinnen und Logopäden,
 
-Er besorgt mit den Amtsärzten die Verhütung und Bekämpfung der übertragbaren Krankheiten, überwacht mit ihnen die Erfüllung der Anzeigepflicht der Ärzte und arbeitet alljährlich den Entwurf für die Anordnung der öffentlichen Schutzpockenimpfung aus.
+## medizinischen Masseurinnen und Masseuren,
 
-§ 15
+## Osteopathinnen und Osteopathen für Menschen,
 
-Er leitet die Massnahmen gegen das Kurpfuschertum, überwacht die Ankündigung und den Verkauf von Geheimmitteln, medizinischen Spezialitäten und Apparaten und stellt Anträge betreffend die Erteilung oder Verweigerung daheriger Bewilligungen.
+## Pflegefachfrauen und -fachmännern,
 
-§ 16
+## Physiotherapeutinnen und -therapeuten,
 
-<sup>1</sup> Er arbeitet alljährlich den Entwurf zum Beschluss des Regierungsrates betreffend die Ausübung der armenärztlichen Praxis im kommenden Jahre aus.
+## Podologinnen und Podologen,
 
-<sup>2</sup> Er besorgt die Kontrolle der Armenarztrechnungen und leitet die zu beanstandenden Rechnungen an den Sanitätsrat.
+## b. der Kantonsapotheker oder die Kantonsapothekerin bei
 
-§ 17
+## Drogistinnen und Drogisten,
 
-Er ordnet die alljährlichen Hebammenwiederholungsprüfungen an, führt an Hand der daherigen Berichterstattungen der Amtsärzte die Hebammenkontrolle, stellt nach Einvernahme des betreffenden Amtsarztes seine Anträge für die Einberufung zu Wiederholungskursen an Hebammenschulen und bereitet die Zuteilung der Hebammenwartgelder vor.
+## c. der Kantonszahnarzt oder die Kantonszahnärztin bei
 
-§ 18
+## Dentalhygienikerinnen und -hygienikern,
 
-Er begutachtet mit dem betreffenden Amtsarzte die Neuanlage und die Erweiterung öffentlicher Friedhöfe und führt mit ihm die Aufsicht über das Friedhof- und das Bestattungswesen.
+## Zahntechnikerinnen und -technikern.
 
-§ 19
+## 2 Die zuständigen Behörden gemäss Absatz 1 sind zudem zuständig für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Verlöschens von Bewilligungen sowie der verfügten Berufsverbote gemäss § 21 des Gesundheitsgesetzes.
 
-Er kann mit dem Untersuche der gesundheitlichen Einrichtungen und des Gesundheitsdienstes in Schulhäusern, Armenanstalten <sup>7</sup>   und Kinderasylen <sup>7</sup>   beauftragt werden.
+## IV. Betriebe im Gesundheitswesen
 
-§ 20 <sup>8</sup>
+### § 6 <a id="art-6"></a>
 
-§ 21
+Betriebsbewilligung
 
-Er erstellt die Statistik der übertragbaren Krankheiten und die Geburtsstatistik nach den Hebammentabellen.
+## Für Entscheide im Zusammenhang mit der Betriebsbewilligung sind zuständig
 
-§ 22
+## a. der Kantonsarzt oder die Kantonsärztin bei
 
-Er erstellt alljährlich einen Bericht über die Betätigung des Sanitätsrates sowie über seine eigenen amtlichen Verrichtungen, in welchen die eidgenössische Sterbestatistik, soweit sie den Kanton betrifft, aufzunehmen ist.
+## Laboratorien gemäss dem Bundesgesetz über die Krankenversicherung vom 18. März 1994 5 ,
 
-§ 23
+## Organisationen der Ergotherapie,
 
-Dem Kantonsarzte können durch das Gesundheits- und Sozialdepartement auch weitere Aufgaben auf dem Gebiete des Gesundheitswesens zugewiesen werden. Wenn seine Anstellung im Nebenamte erfolgt, so ist er berechtigt, die ärztliche Praxis auszuüben, soweit seine Amtspflichten dadurch nicht Schaden nehmen.
+## b. der Kantonsapotheker oder die Kantonsapothekerin bei
 
-§ 24
+## Abgabestellen für Mittel und Gegenstände,
 
-Diese Verordnung ist durch das Kantonsblatt bekannt zu machen, in die Sammlung der Verordnungen aufzunehmen und urschriftlich ins Staatsarchiv niederzulegen.
+## Betrieben, wie Spitäler, die Blut und Blutprodukte nur lagern,
 
-Luzern, 10. November 1923
+## öffentlichen Apotheken und Spitalapotheken,
 
-Namens des Regierungsrates
+## Drogerien,
 
-Der Schultheiss: Zust
+## c. die Dienststelle Spitäler bei
 
-Der Staatsschreiber: Segesser * V X 24
+## Spitälern,
 
-1 G X 532. Aufgehoben durch das Gesundheitsgesetz vom 29. Juni 1981 (SRL Nr. 800).
+## Transport- und Rettungsunternehmen.
 
-2 Departementsbezeichnung in den §§ 1, 3, 7–9, 12 und 23 gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
+### § 7 <a id="art-7"></a>
 
-3 Nach § 5 Abs. 1 des Gesundheitsgesetzes vom 29. Juni 1981 (SRL Nr. 800) wird dem Sanitätsrat ein rechtskundiger Sekretär beigegeben.
+Kantonale Herstellungsbewilligung und Versandhandel
 
-4 Nach § 62 Abs. 1 des Gesundheitsgesetzes vom 29. Juni 1981 (SRL Nr. 800) ist die Bezeichnung «kantonale Irrenanstalt» überholt; neue Bezeichnung: «kantonale Psychiatrische Klinik St. Urban». Neben der Psychiatrischen Klinik St. Urban wird auch am Kantonsspital Luzern eine psychiatrische Klinik geführt.
+## Der Kantonsapotheker oder die Kantonsapothekerin erteilt die Bewilligung für
 
-5 Fassung gemäss VV zum BG betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 26. Juli 1968 (SRL Nr. 843).
+## a. die Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis oder nach eigener Formel gemäss Artikel 9 Absatz 2a, b und c des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 2000 6 , 
 
-6 Diese Bestimmung ist durch die Praxis weitgehend überholt.
+## b. den Versandhandel mit Arzneimitteln.
 
-7 Gemäss Armengesetz vom 1. Oktober 1935 (SRL Nr. 892) sind diese Bezeichnungen überholt.
+### § 8 <a id="art-8"></a>
 
-8 Aufgehoben durch VV zum BG betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 26. Juli 1968 (SRL Nr. 843). Tabelle der Änderungen der Verordnung über den Geschäftskreis des Sanitätsrates und des Kantonsarztes vom 10. November 1923 (V X 24)
+Zoofachgeschäfte
 
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Band | Änderung |
-| Seite | Seite |
-| 1. | V über die Ab- | 11. 12. 61 | K 1961 1276 | V XVI 318 | §§ 1, 3, 7, 8, 9, 12, 23 | geändert |
+## Der Kantonstierarzt oder die Kantonstierärztin ist zuständig für Entscheide im Zusammenhang mit der Detailhandelsbewilligung für die Abgabe von Arzneimitteln an Zoofachgeschäfte. 
 
-änderung von Erlassen des Regierungsrates auf dem Gebiete des Sanitäts- und Veterinärwesens
+## V. Schlussbestimmungen
 
-| 2. | VV zum BG | 26. 7. 68 | K 1968 1013 | V XVII 549 | § 20 | aufgehoben |
-|---|---|---|---|---|---|---|
-| betreffend den | § 10 | geändert |
+## § 9 <a id="art-9"></a>
 
-Verkehr mit Lebensmitteln und Gebrauchsgegenständen
+## Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
+
+## Luzern, 9. Dezember 2008
+
+## Im Namen des Regierungsrates
+
+## Der Präsident: Markus Dürr
+
+## Der Staatsschreiber: Markus Hodel
+
+\* G 2008 451
+
+1 SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 SRL Nr. 801a
+
+3 G 2008 458 (SRL Nr. 806a)
+
+4                  SR 311.0
+
+5 SR 832.10
+
+6 SR 812.21

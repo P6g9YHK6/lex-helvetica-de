@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Erlasse
 
@@ -18,7 +18,7 @@
 | [272](272%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1979-01-09 | 1979-01-09 |
 | [273](273%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Konkordat über die Vollstreckung von Zivilurteilen |  | 1979-01-09 | 1979-01-09 |
 | [274](274%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1902-09-20 | 1902-09-20 |
-| [28](28%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20den%20Regierungsrat%E2%80%A6%20%28Informationsrichtlinien%29.md) | Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 2004-01-01 | 2008-08-01 |
+| [28](28%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20den%20Regierungsrat%E2%80%A6%20%28Informationsrichtlinien%29.md) | Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 2004-01-01 | 2009-01-01 |
 | [360](360%20Beschluss%20%C3%BCber%20die%20Neuumschreibung%20der%20Rekrutierungskreise%20des%20Kantons%20Luzern.md) | Beschluss über die Neuumschreibung der Rekrutierungskreise des Kantons Luzern |  | 1952-07-01 | 1952-07-01 |
 | [416](416%20Verordnung%20%C3%BCber%20die%20kantonale%20Sportf%C3%B6rderung.md) | Verordnung über die kantonale Sportförderung |  | 2006-01-01 | 2006-01-01 |
 | [602](602%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden.md) | Verordnung über den Finanzhaushalt der Gemeinden |  | 2005-01-01 | 2008-01-01 |
@@ -29,7 +29,7 @@
 | [703](703%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%E2%80%A6%20%28Kantonale%20Gew%C3%A4sserschutzverordnung%2C%20KGSchV%29.md) | Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | Kantonale Gewässerschutzverordnung, KGSchV | 2006-01-01 | 2008-01-01 ([LU 2007-11](https://srl.lu.ch/api/de/change_documents/file_dictionaries/786/pdf_file)) |
 | [704](704%20Vereinbarung%20%C3%BCber%20gemeinsame%20Gew%C3%A4sserschutzvorkehren%20f%C3%BCr%20den%20Vierwaldst%C3%A4ttersee.md) | Vereinbarung über gemeinsame Gewässerschutzvorkehren für den Vierwaldstättersee |  | 1987-02-10 | 1987-02-10 |
 | [705](705%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Bereich%20des%20Umweltschutzes%20und%20des%20Gew%C3%A4sserschutzes.md) | Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes |  | 2004-01-01 | 2008-01-01 ([LU 2007-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
-| [733](733%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28%C3%B6BG%29.md) | Gesetz über die öffentlichen Beschaffungen | öBG | 2005-08-01 | 2005-08-01 |
+| [733](733%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28%C3%B6BG%29.md) | Gesetz über die öffentlichen Beschaffungen | öBG | 2005-08-01 | 2009-01-01 |
 | [765](765%20Beschluss%20betreffend%20das%20%C3%96ffnen%20und%20Schliessen%20des%20Reusswehres%20in%20Luzern.md) | Beschluss betreffend das Öffnen und Schliessen des Reusswehres in Luzern |  | 1868-10-14 | 1868-10-14 |
 | [767](767%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Sondernutzung%20der%20%C3%B6ffentlichen%20Gew%C3%A4sser.md) | Gebührentarif für die Sondernutzung der öffentlichen Gewässer |  | 2003-07-01 | 2003-07-01 |
 | [260a](260a%20Gesetz%20%C3%BCber%20die%20Zivilprozessordnung%20%28ZPO%29.md) | Gesetz über die Zivilprozessordnung | ZPO | 2004-01-01 | 2008-08-01 |
@@ -47,7 +47,6 @@
 | [268f](268f%20Grossratsbeschluss%20%C3%BCber%20den%20Beginn%20der%20Amtsdauer%20an%20den%20Amtsgerichten.md) | Grossratsbeschluss über den Beginn der Amtsdauer an den Amtsgerichten |  | 1997-07-01 | 1997-07-01 |
 | [270a](270a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Pfaffnau%20und%20Roggliswil%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Pfaffnau und Roggliswil zu einem Friedensrichterkreis |  | 2000-07-01 | 2000-07-01 |
 | [271a](271a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Rickenbach%20und%20Pfeffikon%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Rickenbach und Pfeffikon zu einem Friedensrichterkreis |  | 2004-07-01 | 2004-07-01 |
-| [271c](271c%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Berom%C3%BCnster-Schwarzenbach%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Beromünster-Schwarzenbach und Gunzwil zu einem Friedensrichterkreis |  | 2004-07-01 | 2004-07-01 |
 | [271d](271d%20Kantonsratsbeschluss%20%C3%BCber%20die%20Aufteilung%20der%20Friedensrichterkreise%20Aesch%20und%20R%C3%B6merswil%E2%80%A6.md) | Kantonsratsbeschluss über die Aufteilung der Friedensrichterkreise Aesch und Römerswil und über die Vereinigung der Gemeinden Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum Friedensrichterkreis Hitzkirch |  | 2004-07-01 | 2008-07-01 |
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
 | [701a](701a%20Smog-Verordnung.md) | Smog-Verordnung |  | 2007-01-01 | 2007-01-01 ([LU 2006-76](https://srl.lu.ch/api/de/change_documents/file_dictionaries/961/pdf_file)) |
