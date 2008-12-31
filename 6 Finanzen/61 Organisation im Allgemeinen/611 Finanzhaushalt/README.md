@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611.0](611.0%20Bundesgesetz%20%C3%BCber%20den%20eidgen%C3%B6ssischen%20Finanzhaushalt%20%28Finanzhaushaltgesetz%2C%20FHG%29.md) | Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG) | FHG | 2006-05-01 | 2008-01-01 ([AS 2008 321](https://fedlex.data.admin.ch/eli/oc/2008/81)) |
+| [611.0](611.0%20Bundesgesetz%20%C3%BCber%20den%20eidgen%C3%B6ssischen%20Finanzhaushalt%20%28Finanzhaushaltgesetz%2C%20FHG%29.md) | Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG) | FHG | 2006-05-01 | 2009-01-01 ([AS 2008 6453](https://fedlex.data.admin.ch/eli/oc/2008/875)) |
 | [611.01](611.01%20Finanzhaushaltverordnung%20%28FHV%29.md) | Finanzhaushaltverordnung vom 5. April 2006 (FHV) | FHV | 2006-05-01 | 2006-05-01 ([AS 2006 1295](https://fedlex.data.admin.ch/eli/oc/2006/228)) |
 | [611.010](611.010%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Verbesserung%20des%20Bundeshaushaltes.md) | Bundesgesetz vom 4. Oktober 1974 über Massnahmen zur Verbesserung des Bundeshaushaltes |  | 1975-01-01 | 2009-01-01 ([AS 2008 2117](https://fedlex.data.admin.ch/eli/oc/2008/305)) |
 | [611.021](611.021%20Verordnung%20%C3%BCber%20den%20Sozialfonds%20f%C3%BCr%20Verteidigung%20und%20Bev%C3%B6lkerungsschutz%20%281999%29.md) | Verordnung vom 5. Mai 1999 über den Sozialfonds für Verteidigung und Bevölkerungsschutz |  | 1999-06-01 | 1999-10-12 ([AS 1999 2514](https://fedlex.data.admin.ch/eli/oc/1999/396)) |
