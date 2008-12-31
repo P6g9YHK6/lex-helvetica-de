@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [292.100](292.100%20Notariatsgesetz%20des%20Kantons%20Basel-Stadt%20%28Notariatsgesetz%2C%20NotG%29.md) | Notariatsgesetz des Kantons Basel-Stadt | Notariatsgesetz, NotG | 1978-04-04 | 2009-01-01 |
-| [292.110](292.110%20Verordnung%20zum%20Notariatsgesetz%20des%20Kantons%20Basel-Stadt%20%28Notariatsverordnung%2C%20NotV%29.md) | Verordnung zum Notariatsgesetz des Kantons Basel-Stadt | Notariatsverordnung, NotV | 2008-01-01 | 2008-01-01 |
+| [292.110](292.110%20Verordnung%20zum%20Notariatsgesetz%20des%20Kantons%20Basel-Stadt%20%28Notariatsverordnung%2C%20NotV%29.md) | Verordnung zum Notariatsgesetz des Kantons Basel-Stadt | Notariatsverordnung, NotV | 2008-01-01 | 2009-01-01 |
 | [292.400](292.400%20Verordnung%20%C3%BCber%20den%20Notariatstarif.md) | Verordnung über den Notariatstarif |  | 2004-07-01 | 2006-12-10 |
