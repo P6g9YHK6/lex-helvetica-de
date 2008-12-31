@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [152.025](152.025%20Verordnung%20%C3%BCber%20das%20Vernehmlassungs-%20und%20das%20Mitberichtsverfahren%20%28VMV%29.md) | Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren | VMV | 2006-08-01 | 2009-01-01 |
 | [152.031.2](152.031.2%20Gesetz%20%C3%BCber%20die%20Aktiengesellschaft%20Bedag%20Informatik%20%28Bedag-Gesetz%2C%20BIG%29.md) | Gesetz über die Aktiengesellschaft Bedag Informatik | Bedag-Gesetz, BIG | 2003-01-01 | 2003-01-01 |
 | [152.04](152.04%20Kantonales%20Datenschutzgesetz%20%28KDSG%29.md) | Kantonales Datenschutzgesetz | KDSG | 2003-01-01 | 2008-12-01 |
+| [152.040.1](152.040.1%20Kantonale%20Datenschutzverordnung%20%28KDSV%29.md) | Kantonale Datenschutzverordnung | KDSV | 2009-01-01 | 2009-01-01 |
 | [152.041.1](152.041.1%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Personaldaten%20%28Personaldatenbekanntgabeverordnung%2C%20PDBV%29.md) | Verordnung über die Bekanntgabe von Personaldaten | Personaldatenbekanntgabeverordnung, PDBV | 2006-02-01 | 2006-02-01 |
 | [152.05](152.05%20Gesetz%20%C3%BCber%20die%20zentralen%20Personendatensammlungen%20%28Personendatensammlungsgesetz%2C%20PDSG%29.md) | Gesetz über die zentralen Personendatensammlungen | Personendatensammlungsgesetz, PDSG | 2007-07-01 | 2007-07-01 |
 | [152.051](152.051%20Verordnung%20%C3%BCber%20die%20Gemeinderegistersysteme-Plattform%20%28GERES%20V%29.md) | Verordnung über die Gemeinderegistersysteme-Plattform | GERES V | 2008-06-01 | 2008-06-01 |
