@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.410](916.410%20Tierseuchenverordnung.md) | Tierseuchenverordnung |  | 2006-01-01 | 2006-01-01 |
+| [916.410](916.410%20Tierseuchenverordnung.md) | Tierseuchenverordnung |  | 2006-01-01 | 2009-01-01 |
 | [916.411](916.411%20Standeskommissionsbeschluss%20%C3%BCber%20Entsch%C3%A4digungen%20zur%20Tierseuchenverordnung.md) | Standeskommissionsbeschluss über Entschädigungen zur Tierseuchenverordnung |  | 2005-08-30 | 2007-05-01 |
