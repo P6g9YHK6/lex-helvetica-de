@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [772](772%20Kantonales%20Stromversorgungsgesetz.md) | Kantonales Stromversorgungsgesetz |  | 1902-12-05 | 1902-12-05 |
+| [772](772%20Kantonales%20Stromversorgungsgesetz.md) | Kantonales Stromversorgungsgesetz |  | 1902-12-05 | 2009-01-01 ([LU 2008-105](https://srl.lu.ch/api/de/change_documents/file_dictionaries/654/pdf_file)) |
