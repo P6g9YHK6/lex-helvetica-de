@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [955.400](955.400%20Staatsvertrag%20%C3%BCber%20die%20Zusammenlegung%20der%20Rheinschifffahrtsdirektion%20Basel%E2%80%A6%20%28Rheinhafen-Vertrag%29.md) | Staatsvertrag über die Zusammenlegung der Rheinschifffahrtsdirektion Basel und der Rheinhäfen des Kantons Basel-Landschaft zu einer Anstalt öffentlichen Rechts mit eigener Rechtspersönlichkeit unter dem Namen «Schweizer Rheinhäfen» («Ports Rhénans Suisses», «Swiss Rhine Ports») | Rheinhafen-Vertrag | 1936-03-12 | 2008-01-01 |
 | [955.420](955.420%20Verordnung%20%C3%BCber%20die%20von%20der%20Rheinschiffahrtsdirektion%20Basel%20zu%20erhebenden%20Geb%C3%BChren.md) | Verordnung über die von der Rheinschiffahrtsdirektion Basel zu erhebenden Gebühren |  | 1995-01-01 | 1995-01-01 |
 | [955.460](955.460%20Hafenordnung%20f%C3%BCr%20die%20Rheinh%C3%A4fen%20beider%20Basel.md) | Hafenordnung für die Rheinhäfen beider Basel |  | 2001-01-01 | 2009-01-01 |
+| [955.470](955.470%20Geb%C3%BChrentarif%20der%20Schweizerischen%20Rheinh%C3%A4fen.md) | Gebührentarif der Schweizerischen Rheinhäfen |  | 2009-01-01 | 2009-01-01 |
 | [955.700](955.700%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%2C%20Basel-Landschaft%20und%20Aargau%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau in Rheinschiffahrts- und Hafenangelegenheiten |  | 1997-01-01 | 1997-01-01 |
 | [955.900](955.900%20Beschluss%20des%20Regierungsrates%20betreffend%20Zust%C3%A4ndigkeit%20zur%20Verzeigung%20von%20an%20Bord%20schweizerischer%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Zuständigkeit zur Verzeigung von an Bord schweizerischer Seeschiffe begangenen Übertretungen |  | 1965-05-21 | 1965-05-21 |
