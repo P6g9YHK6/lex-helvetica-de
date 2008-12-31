@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [155.100](155.100%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20ordentlichen%20richterlichen%20Beh%C3%B6rden%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der ordentlichen richterlichen Behörden | Gerichtsorganisationsgesetz, GOG | 2006-03-01 | 2007-01-01 |
+| [155.100](155.100%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20ordentlichen%20richterlichen%20Beh%C3%B6rden%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der ordentlichen richterlichen Behörden | Gerichtsorganisationsgesetz, GOG | 2006-03-01 | 2009-01-01 |
 | [155.110](155.110%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Obergerichts%2C%20des%20Handelsgerichts%E2%80%A6%20%28Gerichtsorganisationsdekret%2C%20GOD%29.md) | Dekret über die Organisation des Obergerichts, des Handelsgerichts, des Versicherungsgerichts und des Verwaltungsgerichts | Gerichtsorganisationsdekret, GOD | 2001-04-01 | 2008-08-25 |
 | [155.320](155.320%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Bezirksgerichts%20Baden.md) | Dekret über die Organisation des Bezirksgerichts Baden |  | 1998-03-01 | 2008-05-01 |
 | [155.350](155.350%20Dekret%20%C3%BCber%20die%20Organisation%20der%20Bezirksgerichte%20Aarau%2C%20Bremgarten%2C%20Brugg%2C%20Lenzburg%2C%20Rheinfelden%E2%80%A6.md) | Dekret über die Organisation der Bezirksgerichte Aarau, Bremgarten, Brugg, Lenzburg, Rheinfelden und Zofingen |  | 2003-10-31 | 2008-12-29 |
