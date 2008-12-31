@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
+![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [790.31](790.31%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Biodiversit%C3%A4t%20und%20Landschaftsqualit%C3%A4t%20im%20Landwirtschaftsgebiet.md) | Verordnung über die Förderung der Biodiversität und Landschaftsqualität im Landwirtschaftsgebiet |  | 2002-01-01 | 2002-01-01 |
 | [790.401](790.401%20Regierungsratsverordnung%20%C3%BCber%20die%20Aufnahme%20des%20Feuchtbiotopes%20Hefleten%2C%20Zunzgen%2C%20in%20das%20Inventar%E2%80%A6.md) | Regierungsratsverordnung über die Aufnahme des Feuchtbiotopes Hefleten, Zunzgen, in das Inventar der geschützten Naturdenkmäler |  | 1977-09-20 | 1977-09-20 |
 | [790.402](790.402%20Regierungsratsverordnung%20%C3%BCber%20die%20Aufnahme%20des%20Feuchtbiotopes%20Eimatt%2C%20R%C3%BCmlingen%2C%20in%20das%20Inventar%E2%80%A6.md) | Regierungsratsverordnung über die Aufnahme des Feuchtbiotopes Eimatt, Rümlingen, in das Inventar der geschützten Naturdenkmäler |  | 1977-09-26 | 1977-09-26 |
+| [790.403](790.403%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABReinacherheide%C2%BB%2C%20Reinach%20und%20Arlesheim.md) | Verordnung über das Naturschutzgebiet «Reinacherheide», Reinach und Arlesheim |  | 2009-01-01 | 2009-01-01 |
 | [790.404](790.404%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAndil%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Andil», Liesberg |  | 2007-01-01 | 2007-01-01 |
 | [790.405](790.405%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABChilpen%C2%BB%2C%20Diegten.md) | Verordnung über das Naturschutzgebiet «Chilpen», Diegten |  | 2007-05-01 | 2007-05-01 |
 | [790.406](790.406%20Regierungsratsverordnung%20%C3%BCber%20den%20Naturschutzweiher%20Brunnmatt%20in%20Bubendorf.md) | Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf |  | 1979-09-18 | 1979-09-18 |
