@@ -4,7 +4,7 @@ nr: "VIII D/21/2"
 title: "Verordnung über die Prämienverbilligung"
 short: "Prämienverbilligungsvollzugsverordnung; VV PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.2"
-version_date: "2008-01-01"
+version_date: "2009-01-01"
 type: "Verordnung"
 adopted: "2013-12-23"
 in_force_since: "2002-09-17"
@@ -111,11 +111,11 @@ Kanton Glarus
 
 #### Art. 14* Abtretung Der Anspruch auf Abtretung der Prämienverbilligung an Dritte muss vor der Auszahlung bzw. Verrechnung an die versicherte Person mit Zessionsvertrag geltend gemacht werden. Vorbehalten bleiben die Artikel 17 und 27. <a id="art-14"></a>
 
-#### Art. 15* Auszahlung in Sonderfällen Anspruchsberechtigten, welche der Quellensteuerpflicht im Sinne von <a id="art-15"></a>
+#### Art. 15* Auszahlung an Anspruchsberechtigte mit Quellensteuerpflicht Anspruchsberechtigten, welche der Quellensteuerpflicht im Sinne von <a id="art-15"></a>
 
 #### Artikel 88 des Steuergesetzes unterliegen, kann die Prämienverbilligung ausbezahlt werden. <a id="art-88"></a>
 
-#### Art. 16** . . . . . . <a id="art-16"></a>
+#### Art. 16* Auszahlung in Sonderfällen Ein Gesuch im Sinne von Artikel 31 Absatz 1 EG KVG auf volle Auszahlung der Prämienverbilligung an den Anspruchsberechtigten ist bis spätestens Ende Februar im Bezugsjahr an die Steuerverwaltung zu richten. <a id="art-16"></a>
 
 ## VIII D/21/2
 
@@ -161,7 +161,7 @@ Kanton Glarus
 
 ### 4 Personen, deren Krankenkassen-Prämie während des Militärdienstes sistiert wird, haben die für den gleichen Zeitraum bereits ausbezahlte Prämienverbilligung zurückzuerstatten.
 
-### 5 Der Rückforderungsanspruch verjährt nach einem Jahr, seit dem die Kantonale Ausgleichskasse von der zu Unrecht ausgerichteten Prämienverbilligung Kenntnis hat, spätestens nach Ablauf von fünf Jahren seit Ausrichtung der Prämienverbilligung.
+### 5 Der Rückforderungsanspruch verjährt nach einem Jahr, seit dem die Steuerverwaltung von der zu Unrecht ausgerichteten Prämienverbilligung Kenntnis hat, spätestens nach Ablauf von fünf Jahren seit Ausrichtung der Prämienverbilligung.
 
 ### 6 Auf Rückforderungen von weniger als 200 Franken wird verzichtet.
 
@@ -195,7 +195,7 @@ Kanton Glarus
 
 ### 1 Versicherungspflichtige Personen im Sinne der Artikel 1–6 der eidgenössischen Verordnung über die Krankenversicherung haben Anspruch auf Prämienverbilligung, sofern der Bund dem Kanton für diese Personen nicht die Prämie für die obligatorische Krankenpflegeversicherung vergütet.
 
-### 2 Für Personen, die am 1. Januar des Auszahlungsjahres ihren Wohnsitz im Kanton haben, besteht Anspruch auf Prämienverbilligung für die ganze Dauer des Kalenderjahres (Art. 10 Abs. 1 Verordnung über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung).
+### 2 Für Personen, die am 1. Januar des Auszahlungsjahres ihren Wohnsitz im Kanton haben, besteht Anspruch auf Prämienverbilligung für die ganze Dauer des Kalenderjahres (Art. 8 Abs. 1 Verordnung über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung).
 
 ## VIII D/21/2
 
@@ -225,13 +225,13 @@ Kanton Glarus
 
 ## VIII D/21/2
 
-### Art. 26 Sistierung während der Dauer des Militärdienstes Sistiert der Krankenversicherer die Versicherungspflicht während der Dauer des Militärdienstes und meldet er dies der Kantonalen Ausgleichskasse, so besteht für diese Zeit kein Prämienverbilligungsanspruch. <a id="art-26"></a>
+### Art. 26* Sistierung während der Dauer des Militärdienstes Sistiert der Krankenversicherer die Versicherungspflicht während der Dauer des Militärdienstes und meldet er dies der Steuerverwaltung, so besteht für diese Zeit kein Prämienverbilligungsanspruch. <a id="art-26"></a>
 
 ### Art. 27* Asylsuchende <a id="art-27"></a>
 
 ### 1 Das Sozialamt stellt Gesuche von erwerbstätigen, nicht unterstützten Asylsuchenden bis spätestens 31. Dezember des dem Anspruchsjahr vorangehenden Jahres der Steuerverwaltung zu.
 
-### 2 Die Auszahlung der Prämienverbilligung erfolgt an das Kantonale Sozialamt.
+### 2 Die Auszahlung der Prämienverbilligung erfolgt an das im Kanton zuständige Durchgangszentrum des Schweizerischen Roten Kreuzes.
 
 ## IV. Massgebende Daten
 
@@ -249,7 +249,7 @@ Kanton Glarus
 
 ### 1 Das anrechenbare Einkommen berechnet sich aus dem Bruttoeinkommen (Total der Einkünfte zuzüglich Liegenschaftsunterhalt) gemäss relevanter Steuerveranlagung, zuzüglich einen vom Landrat festgelegten Anteil des steuerbaren Vermögens, abzüglich Eigenmietwert des selbstbewohnten Wohneigentums, Freibeträge für die im gleichen Haushalt lebenden, im Bezugsjahr minderjährigen Kinder (für Kinder, die im Bezugsjahr das 
 
-### 18. Altersjahr vollenden, kann der Freibetrag nicht mehr in Abzug gebracht
+### 18. Altersjahr vollenden, kann der Freibetrag noch in Abzug gebracht
 
 ## VIII D/21/2
 
@@ -293,8 +293,6 @@ Kanton Glarus
 
 ** Art. 3 Abs. 2 Bst. g, Art. 4 und 5 aufgehoben RR 27. November 2007 per 1. Januar 2008
 
-** Art. 16 aufgehoben RR 27. November 2007 per 1. Januar 2008
-
 ** Aufgehoben RR 9. August 2005 per 1. Januar 2006
 
 **Art. 31 Abs. 1 aufgehoben RR 27. November 2007 per 1. Januar 2008
@@ -311,9 +309,7 @@ auf den 1. Juli 2005 in Kraft getreten; Ingress, Art. (2 Abs. 2 Bst. d),
 
 [+]), (12 Abs. 2), (13), (16 Abs. 2, 5 [+] 6 wird zu 5), (17), (18 Sachüber-
 
-schrift, Abs. 1 und 2), 19 Abs. (1) und 3–(6), (20 Abs. 2), 22 (+),
-
-(23 Abs. 2), 24, 25, (25a [n]), (27), (28), 29, (31 Abs. 3), 32 (+) in Kraft
+schrift, Abs. 1 und 2), 19 Abs. (1) und 3, 4, (5 und 6), (20 Abs. 2),
 
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 
@@ -325,9 +321,13 @@ Art. (25a Abs. 1), 25b (n), 29 Abs. 1, (31 Abs. 3) in Kraft ab 1. Januar
 
 Titel, Art. 2, 3, 4 (+), 5 (+), 6, 7, 8, 9, 10 Abs. 1, 3 und 4, 11, 12 Abs. 2,
 
-13, 14, 15, 16 (+), 17, 18, 19 Abs. 1 und 6, 20 Abs. 1 und 2, 21, 23, 25a
+13, 14, (15), (16 [+]), 17, 18, 19 Abs. 1 und 6, 20 Abs. 1 und 2, 21, 23,
 
-Abs. 1 und 4, 27 Abs. 1, 28 Abs. 2 und 4, 31 Abs. 1 (+), 2 und 3, 33 (+)
+25a Abs. 1 und 4, 27 Abs. 1, 28 Abs. 2 und 4, 31 Abs. 1 (+), 2 und 3, 33
+
+Art. 15 Sachüberschrift, 16, 19 Abs. 5, 24 Abs. 2, 26, 27 Abs. 2,
+
+29 Abs. 1 in Kraft ab 1. Januar 2009
 
 ** Art. 32 aufgehoben RR 9. August 2005 per 1. Januar 2006; Art. 33 aufgehoben
 
