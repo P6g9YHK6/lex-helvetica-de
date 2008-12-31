@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [830.41](830.41%20Verordnung%20%C3%BCber%20Baubeitr%C3%A4ge%20an%20Betagtenheime.md) | Verordnung über Baubeiträge an Betagtenheime |  | 1992-01-01 | 2008-07-01 |
 | [830.42](830.42%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Betagtenbetreuung.md) | Verordnung über die Förderung der Betagtenbetreuung |  | 2008-07-01 | 2008-07-01 |
 | [830.511](830.511%20Regierungsratsbeschluss%20%C3%BCber%20den%20Erlass%20der%20Spitalliste.md) | Regierungsratsbeschluss über den Erlass der Spitalliste |  | 2005-01-01 | 2005-01-01 |
+| [830.52](830.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin |  | 2009-01-01 | 2009-01-01 ([OW OGS 2008, 054 - ABl 2008, 1145](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1082/pdf_file)) |
 | [830.521](830.521%20Regierungsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20hoch%E2%80%A6.md) | Regierungsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die hoch spezialisierte Medizin |  | 2008-07-01 | 2008-07-01 |
 | [830.611](830.611%20Taxordnung%20des%20Kantonsspitals%20--%20830.113.md) | Taxordnung des Kantonsspitals --> 830.113 |  | 2005-07-01 | 2005-07-01 |
 | [830.612](830.612%20Tarif%20des%20Kantonsspitals%20f%C3%BCr%20den%20Rettungsdienst%20--%20830.114.md) | Tarif des Kantonsspitals für den Rettungsdienst --> 830.114 |  | 2005-09-01 | 2005-09-01 |
