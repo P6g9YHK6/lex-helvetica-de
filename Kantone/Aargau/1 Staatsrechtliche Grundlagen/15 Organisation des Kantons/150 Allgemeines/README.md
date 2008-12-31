@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [150.100](150.100%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20der%20%C3%B6ffentlichen%20Beamten%E2%80%A6%20%28Verantwortlichkeitsgesetz%29.md) | Gesetz über die Verantwortlichkeit der öffentlichen Beamten und Angestellten und über die Haftung des Staates und der Gemeinden für ihre Beamten | Verantwortlichkeitsgesetz | 1940-12-01 | 1940-12-01 |
-| [150.300](150.300%20Unvereinbarkeitsgesetz%20%28UG%29.md) | Unvereinbarkeitsgesetz | UG | 2005-08-01 | 2008-01-01 |
+| [150.300](150.300%20Unvereinbarkeitsgesetz%20%28UG%29.md) | Unvereinbarkeitsgesetz | UG | 2005-08-01 | 2009-01-01 |
 | [150.500](150.500%20Gesetz%20%C3%BCber%20die%20Gesetzessammlungen%20und%20das%20Amtsblatt%20%28Publikationsgesetz%2C%20PuG%29.md) | Gesetz über die Gesetzessammlungen und das Amtsblatt | Publikationsgesetz, PuG | 1996-01-01 | 1996-01-01 |
 | [150.511](150.511%20Verordnung%20%C3%BCber%20die%20Gesetzessammlungen%20und%20das%20Amtsblatt%20%28Publikationsverordnung%2C%20PuV%29.md) | Verordnung über die Gesetzessammlungen und das Amtsblatt | Publikationsverordnung, PuV | 1996-01-01 | 1996-01-01 |
 | [150.700](150.700%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%20und%20das%20Archivwesen%20%28IDAG%29.md) | Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen | IDAG | 2008-07-01 | 2008-07-01 |
