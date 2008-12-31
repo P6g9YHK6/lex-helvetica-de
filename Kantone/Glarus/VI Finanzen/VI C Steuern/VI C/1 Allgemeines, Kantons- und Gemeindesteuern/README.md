@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VI C/1/1](VI%20C-1-1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-01-01 | 2008-01-01 |
+| [VI C/1/1](VI%20C-1-1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-01-01 | 2009-01-01 |
 | [VI C/1/10](VI%20C-1-10%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20pauschalen%20Steueranrechnung.md) | Verordnung über die Durchführung der pauschalen Steueranrechnung |  | 1976-01-01 | 1976-01-01 |
 | [VI C/1/2](VI%20C-1-2%20Verordnung%20zum%20Steuergesetz%20%28Steuerverordnung%3B%20StV%29.md) | Verordnung zum Steuergesetz | Steuerverordnung; StV | 2001-01-01 | 2006-05-07 |
 | [VI C/1/3](VI%20C-1-3%20Verordnung%20%C3%BCber%20die%20Pauschalierung%20von%20Berufsauslagen%20bei%E2%80%A6%20%28Berufskostenverordnung%2C%20BKV%29.md) | Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit | Berufskostenverordnung, BKV | 2001-01-01 | 2001-01-01 |
