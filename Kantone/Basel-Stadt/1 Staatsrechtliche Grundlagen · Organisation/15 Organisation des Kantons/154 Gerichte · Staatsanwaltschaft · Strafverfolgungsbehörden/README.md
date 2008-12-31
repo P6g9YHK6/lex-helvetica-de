@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [154.100](154.100%20Gesetz%20betreffend%20die%20Organisation%20der%20Gerichte%E2%80%A6%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft | Gerichtsorganisationsgesetz, GOG | 2004-01-04 | 2008-02-03 |
+| [154.100](154.100%20Gesetz%20betreffend%20die%20Organisation%20der%20Gerichte%E2%80%A6%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft | Gerichtsorganisationsgesetz, GOG | 2004-01-04 | 2009-01-01 |
 | [154.130](154.130%20Verordnung%20betreffend%20das%20Arbeitsgericht.md) | Verordnung betreffend das Arbeitsgericht |  | 2003-07-01 | 2003-07-01 |
 | [154.200](154.200%20Gesetz%20%C3%BCber%20das%20Sozialversicherungsgericht%20des%20Kantons%E2%80%A6%20%28Sozialversicherungsgerichtsgesetz%2C%20SVGG%29.md) | Gesetz über das Sozialversicherungsgericht des Kantons Basel-Stadt und über das Schiedsgericht in Sozialversicherungssachen | Sozialversicherungsgerichtsgesetz, SVGG | 2002-04-01 | 2002-04-01 |
 | [154.210](154.210%20Verordnung%20%C3%BCber%20die%20schrittweise%20Aufnahme%20der%20Rechtsprechungst%C3%A4tigkeit%E2%80%A6.md) | Verordnung über die schrittweise Aufnahme der Rechtsprechungstätigkeit des Sozialversicherungsgerichtes des Kantons Basel-Stadt |  | 2001-11-04 | 2001-11-04 |
