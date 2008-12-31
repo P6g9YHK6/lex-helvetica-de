@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [853.1](853.1%20Gesetz%20%C3%BCber%20die%20Erhaltung%20von%20Wohnraum.md) | Gesetz über die Erhaltung von Wohnraum |  | 1999-01-01 | 2007-01-01 |
+| [853.1](853.1%20Gesetz%20%C3%BCber%20die%20Erhaltung%20von%20Wohnraum.md) | Gesetz über die Erhaltung von Wohnraum |  | 1999-01-01 | 2009-01-01 |
 | [853.11](853.11%20Verordnung%20%C3%BCber%20die%20Erhaltung%20von%20Wohnraum.md) | Verordnung über die Erhaltung von Wohnraum |  | 1976-01-01 | 1976-01-01 |
