@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [115.1](115.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRG%29.md) | Gesetz über die Ausübung der politischen Rechte | PRG | 2001-08-01 | 2008-01-01 ([FR 2007_060](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/957/pdf_file)) |
+| [115.1](115.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRG%29.md) | Gesetz über die Ausübung der politischen Rechte | PRG | 2001-08-01 | 2009-01-01 ([FR 2008_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1265/pdf_file)) |
 | [115.11](115.11%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRR%29.md) | Reglement über die Ausübung der politischen Rechte | PRR | 2001-08-01 | 2006-01-01 ([FR 2005_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2279/pdf_file)) |
 | [115.3](115.3%20Gesetz%20%C3%BCber%20die%20Wahlkreise%20der%20Grossratswahl%20f%C3%BCr%20die%20Legislaturperiode%202012-2016.md) | Gesetz über die Wahlkreise der Grossratswahl für die Legislaturperiode 2012-2016 |  | 2006-07-01 | 2006-07-01 |
 | [115.4](115.4%20Dekret%20%C3%BCber%20die%20Anwendung%20neuer%20Techniken%20zur%20Resultatermittlung%20bei%20Volksabstimmungen.md) | Dekret über die Anwendung neuer Techniken zur Resultatermittlung bei Volksabstimmungen |  | 2004-11-01 | 2007-01-01 |
