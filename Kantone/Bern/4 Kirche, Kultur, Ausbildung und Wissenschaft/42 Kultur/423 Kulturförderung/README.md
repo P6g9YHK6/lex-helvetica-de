@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [423.11](423.11%20Kantonales%20Kulturf%C3%B6rderungsgesetz%20%28KKFG%29.md) | Kantonales Kulturförderungsgesetz | KKFG | 2002-01-01 | 2008-01-01 |
 | [423.411](423.411%20Dekret%20%C3%BCber%20die%20kulturellen%20Kommissionen%20%28DKK%29.md) | Dekret über die kulturellen Kommissionen | DKK | 1999-03-01 | 1999-03-01 |
-| [423.411.1](423.411.1%20Kantonale%20Kulturf%C3%B6rderungsverordnung%20%28KKFV%29.md) | Kantonale Kulturförderungsverordnung | KKFV | 2006-01-01 | 2008-05-01 |
+| [423.411.1](423.411.1%20Kantonale%20Kulturf%C3%B6rderungsverordnung%20%28KKFV%29.md) | Kantonale Kulturförderungsverordnung | KKFV | 2006-01-01 | 2009-01-01 |
 | [423.412](423.412%20Verordnung%20%C3%BCber%20die%20Teilkonferenz%20Kulturf%C3%B6rderung%20Bern-Mittelland%20%28TKKV%20Bern-Mittelland%29.md) | Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland | TKKV Bern-Mittelland | 2004-01-01 | 2008-01-01 |
 | [423.413](423.413%20Dekret%20%C3%BCber%20Musikschulen%20und%20Konservatorien%20%28Musikschuldekret%2C%20MSD%29%20%281999%29.md) | Dekret über Musikschulen und Konservatorien | Musikschuldekret, MSD | 1999-01-01 | 1999-01-01 |
 | [423.414](423.414%20Verordnung%20%C3%BCber%20die%20regionale%20Kulturkonferenz%20Biel%20%28VRKK%20Biel%29.md) | Verordnung über die regionale Kulturkonferenz Biel | VRKK Biel | 1998-08-01 | 1998-08-01 |

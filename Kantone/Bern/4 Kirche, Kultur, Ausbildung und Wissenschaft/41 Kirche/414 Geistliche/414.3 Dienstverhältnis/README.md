@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.312](414.312%20Verordnung%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%E2%80%A6%20%28Lernvikariatsanstellungsverordnung%2C%20LVAV%29.md) | Verordnung über das Arbeitsverhältnis der evangelisch-reformierten und christkatholischen Lernvikarinnen und Lernvikare | Lernvikariatsanstellungsverordnung, LVAV | 1997-01-01 | 1997-01-01 |
+| [414.312](414.312%20Verordnung%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%E2%80%A6%20%28Lernvikariatsanstellungsverordnung%2C%20LVAV%29.md) | Verordnung über das Arbeitsverhältnis der evangelisch-reformierten und christkatholischen Lernvikarinnen und Lernvikare | Lernvikariatsanstellungsverordnung, LVAV | 1997-01-01 | 2009-01-01 |

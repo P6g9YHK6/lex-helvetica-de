@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [153.15](153.15%20Verordnung%20%C3%BCber%20die%20Kantonsvertreterinnen%20und%20Kantonsvertreter.md) | Verordnung über die Kantonsvertreterinnen und Kantonsvertreter |  | 1995-01-01 | 1995-01-01 |
+| [153.15](153.15%20Verordnung%20%C3%BCber%20die%20Kantonsvertreterinnen%20und%20Kantonsvertreter.md) | Verordnung über die Kantonsvertreterinnen und Kantonsvertreter |  | 1995-01-01 | 2009-01-01 |

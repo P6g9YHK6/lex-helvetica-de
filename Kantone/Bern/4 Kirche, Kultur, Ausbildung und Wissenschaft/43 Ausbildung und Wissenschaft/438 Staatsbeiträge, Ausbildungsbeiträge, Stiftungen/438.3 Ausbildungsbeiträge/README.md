@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [438.31](438.31%20Gesetz%20%C3%BCber%20die%20Ausbildungsbeitr%C3%A4ge%20%28ABG%29.md) | Gesetz über die Ausbildungsbeiträge | ABG | 2006-08-01 | 2006-08-01 |
+| [438.31](438.31%20Gesetz%20%C3%BCber%20die%20Ausbildungsbeitr%C3%A4ge%20%28ABG%29.md) | Gesetz über die Ausbildungsbeiträge | ABG | 2006-08-01 | 2009-01-01 |
 | [438.312](438.312%20Verordnung%20%C3%BCber%20die%20Ausbildungsbeitr%C3%A4ge%20%28ABV%29.md) | Verordnung über die Ausbildungsbeiträge | ABV | 2006-08-01 | 2008-08-01 |

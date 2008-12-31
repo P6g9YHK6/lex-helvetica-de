@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [761](761%20Strassenverkehr/) | Strassenverkehr | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="761%20Strassenverkehr/761.1%20Allgemeine%20Bestimmungen/">761.1</a> Allgemeine Bestimmungen (4)<br>📂 <a href="761%20Strassenverkehr/761.6%20Steuern%20und%20Abgaben/">761.6</a> Steuern und Abgaben (3)</details> |
+| [761](761%20Strassenverkehr/) | Strassenverkehr | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="761%20Strassenverkehr/761.1%20Allgemeine%20Bestimmungen/">761.1</a> Allgemeine Bestimmungen (3)<br>📂 <a href="761%20Strassenverkehr/761.6%20Steuern%20und%20Abgaben/">761.6</a> Steuern und Abgaben (3)</details> |
 | [762](762%20%C3%96ffentlicher%20Verkehr/) | Öffentlicher Verkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="762%20%C3%96ffentlicher%20Verkehr/762.4%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr.md">762.4</a> Gesetz über den öffentlichen Verkehr<br>📄 <a href="762%20%C3%96ffentlicher%20Verkehr/762.412%20Verordnung%20%C3%BCber%20das%20Angebot%20im%20%C3%B6ffentlichen%20Verkehr%20%28Angebotsverordnung%3B%20AGV%29.md">762.412</a> Verordnung über das Angebot im öffentlichen Verkehr<br>📄 <a href="762%20%C3%96ffentlicher%20Verkehr/762.413%20Verordnung%20%C3%BCber%20die%20regionalen%20Verkehrskonferenzen%20%28RVKV%29.md">762.413</a> Verordnung über die regionalen Verkehrskonferenzen<br>📄 <a href="762%20%C3%96ffentlicher%20Verkehr/762.415%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Gemeinden%20an%20die%20Kosten%20des%20%C3%B6ffentlichen%20Verkehrs%20%28KBV%29.md">762.415</a> Verordnung über die Beiträge der Gemeinden an die Kosten des öffentlichen Verkehrs</details> |
 | [763](763%20Seilbahnen%20und%20Skilifte/) | Seilbahnen und Skilifte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="763%20Seilbahnen%20und%20Skilifte/763.1%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Konkordat%20%C3%BCber%20die%20nicht%E2%80%A6.md">763.1</a> Regierungsratsbeschluss betreffend den Beitritt des Kantons Bern zum Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte<br>📄 <a href="763%20Seilbahnen%20und%20Skilifte/763.1-1%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte%20%5B1%5D.md">763.1-1</a> Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte [1]</details> |
 | [764](764%20Personentransporte/) | Personentransporte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="764%20Personentransporte/764.2%20Personentransportverordnung%20%28PTV%29.md">764.2</a> Personentransportverordnung</details> |
