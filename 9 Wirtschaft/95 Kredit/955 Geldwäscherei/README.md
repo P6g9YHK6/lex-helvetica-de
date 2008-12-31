@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,5 @@
 | [955.032](955.032%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%20%C3%BCber%20die%20Verhinderung%20von%20Geldw%C3%A4scherei%E2%80%A6.md) | Verordnung der Eidgenössischen Finanzmarktaufsicht vom 24. Oktober 2006 über die Verhinderung von Geldwäscherei und Terrorismusfinanzierung im Privatversicherungsbereich (Geldwäschereiverordnung-FINMA 2, GwV-FINMA 2) | GwV-FINMA | 2007-01-01 | 2007-01-01 ([AS 2006 4413](https://fedlex.data.admin.ch/eli/oc/2006/670)) |
 | [955.033.0](955.033.0%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%20%C3%BCber%20die%20Verhinderung%20von%20Geldw%C3%A4scherei%E2%80%A6%20%282008%29.md) | Verordnung der Eidgenössischen Finanzmarktaufsicht vom 6. November 2008 über die Verhinderung von Geldwäscherei und Terrorismusfinanzierung im übrigen Finanzsektor (Geldwäschereiverordnung-FINMA 3, GwV-FINMA 3) | GwV-FINMA | 2009-01-01 | 2009-01-01 ([AS 2008 5313](https://fedlex.data.admin.ch/eli/oc/2008/747)) |
 | [955.033.1](955.033.1%20Verordnung%20der%20Kontrollstelle%20f%C3%BCr%20die%20Bek%C3%A4mpfung%20der%20Geldw%C3%A4scherei%20%C3%BCber%20die%20Datenbearbeitung%E2%80%A6.md) | Verordnung vom 1. Juli 2005 der Kontrollstelle für die Bekämpfung der Geldwäscherei über die Datenbearbeitung (Datenbearbeitungsverordnung Kst GwG, DV Kst GwG) | DV Kst GwG | 2005-11-01 | 2005-11-01 ([AS 2005 4735](https://fedlex.data.admin.ch/eli/oc/2005/628)) |
-| [955.033.2](955.033.2%20Verordnung%20%C3%BCber%20die%20Aufsichtsabgabe%20und%20die%20Geb%C3%BChren%20der%20Kontrollstelle%20f%C3%BCr%20die%20Bek%C3%A4mpfung%E2%80%A6.md) | Verordnung vom 26. Oktober 2005 über die Aufsichtsabgabe und die Gebühren der Kontrollstelle für die Bekämpfung der Geldwäscherei |  | 2006-01-01 | 2006-01-01 ([AS 2005 5047](https://fedlex.data.admin.ch/eli/oc/2005/704)) |
 | [955.20](955.20%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%20%C3%BCber%20die%20berufsm%C3%A4ssige%20Aus%C3%BCbung%E2%80%A6%20%28VBAF-FINMA%29.md) | Verordnung der Eidgenössischen Finanzmarktaufsicht vom 20. August 2002 über die berufsmässige Ausübung der Finanzintermediation im Sinne des Geldwäschereigesetzes (VBAF-FINMA) | VBAF-FINMA | 2002-09-15 | 2006-05-01 ([AS 2006 1359](https://fedlex.data.admin.ch/eli/oc/2006/232)) |
 | [955.23](955.23%20Verordnung%20%C3%BCber%20die%20Meldestelle%20f%C3%BCr%20Geldw%C3%A4scherei%20%28MGwV%29.md) | Verordnung vom 25. August 2004 über die Meldestelle für Geldwäscherei (MGwV) | MGwV | 2004-10-01 | 2008-12-05 ([AS 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
