@@ -4,175 +4,139 @@ nr: "542f"
 title: "Reglement über den Master of Advanced Studies in Philosophy + Management an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 short: "WBR UniLU MAS Philosophy + Management"
 link: "https://srl.lu.ch/app/de/texts_of_law/542f"
-version_date: "2008-02-01"
+version_date: "2009-01-01"
 type: "Reglement"
 adopted: "2008-01-23"
 in_force_since: "2005-04-01"
 source_format: "pdf"
 ---
 
-# Reglement über den Master of Advanced Studies in Philosophy+Management an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern
+## Nr. 542f Reglement über den Master of Advanced Studies in Philosophy+Management an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern 
 
-## vom 23. Januar 2008*
+## vom 23. Januar 2008 * (Stand 1. Januar 2009)
 
-## Der Universitätsrat der Universität Luzern,
+Der Universitätsrat der Universität Luzern,
 
-## gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1 ,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_23_januar_2008_stand_1_januar_2009-1] auf Antrag des Senats,
 
-## auf Antrag des Senats,
+beschliesst:
 
-## beschliesst:
+[^vom_23_januar_2008_stand_1_januar_2009-1]: SRL Nr. 539
 
 ## I. Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### ,
 
-Gegenstand
+#### § 1 <a id="art-1"></a>
 
-### 1 Der Master of Advanced Studies in Philosophy+Management (MAS Philosophy+Management) befähigt Führungskräfte, ihre unternehmerischen Aufgaben im gesellschaftlichen, kulturellen und politischen Kontext zu beurteilen, und zielt darauf ab, die Handlungskompetenz aus philosophischer Reflexion heraus zu stärken.
+2
 
-### 2 Der erfolgreiche Abschluss des Studiengangs berechtigt zum Titel «Master of Advanced Studies (Universität Luzern) in Philosophy+Management». Für Studierende, die Teile des Studiengangs besuchen, wird ein «Diploma of Advanced Studies (Universität Luzern) in Philosophy+Management» bzw. ein «Certificate (Universität Luzern) in Philosophy+Management» ausgestellt.
-
-### 3 Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmenreglement für die Weiterbildung an der Universität Luzern.
+### Organisation
 
 #### § 2 <a id="art-2"></a>
 
-Organisation
+<sup>1</sup> Der MAS Philosophy+Management wird im Auftrag der Fakultät II für Kultur- und Sozialwissenschaften und unter der Verantwortung einer unbefristeten Professur der Fakultät (wissenschaftliche Gesamtleitung) und einer Co-Leitung durchgeführt. Diese werden von der Fakultät eingesetzt und bilden gemeinsam die Studienleitung.
 
-### 1 Der MAS Philosophy+Management wird im Auftrag der Fakultät II für Kultur- und Sozialwissenschaften und unter der Verantwortung einer unbefristeten Professur der Fakultät (wissenschaftliche Gesamtleitung) und einer Co-Leitung durchgeführt. Diese werden von der Fakultät eingesetzt und bilden gemeinsam die Studienleitung.
+<sup>2</sup> Zur Durchführung kann die Studienleitung Partnerschaften mit anderen Institutionen aus der akademischen Lehre und Forschung eingehen.
 
-### 2 Zur Durchführung kann die Studienleitung Partnerschaften mit anderen Institutionen aus der akademischen Lehre und Forschung eingehen.
+### Umfang und Struktur des Studiengangs
 
 #### § 3 <a id="art-3"></a>
 
-Umfang und Struktur des Studiengangs
+<sup>1</sup> Der Studiengang wird berufsbegleitend durchgeführt.
 
-### 1 Der Studiengang wird berufsbegleitend durchgeführt.
+<sup>2</sup> Der Studiengang ist modular aufgebaut. Jedes Modul ist in Vorbereitungs- und Präsenzstunden aufgeteilt und enthält zwei thematische Einheiten (Seminare).
 
-### 2 Der Studiengang ist modular aufgebaut. Jedes Modul ist in Vorbereitungs- und Präsenzstunden aufgeteilt und enthält zwei thematische Einheiten (Seminare).
+<sup>3</sup> Zusätzlich zu den Modulen müssen schriftliche Arbeiten (Qualifikationsarbeiten) erstellt werden.
 
-### 3 Zusätzlich zu den Modulen müssen schriftliche Arbeiten (Qualifikationsarbeiten) erstellt werden.
+<sup>4</sup> Der Masterstudiengang wird mit einer Masterarbeit sowie einer mündlichen Prüfung abgeschlossen.
 
-### 4 Der Masterstudiengang wird mit einer Masterarbeit sowie einer mündlichen Prüfung abgeschlossen.
+<sup>5</sup> Der Studiengang ist in zwei Phasen eingeteilt. In der ersten Phase («Diplomphase») können Studienleistungen im Umfang von total 30 ECTS-Kreditpunkten (Besuch von vier Modulen, zwei Qualifikationsarbeiten) erbracht werden. Die zweite Phase («Masterphase») ist verstärkt theoriegeleitet und forschungsorientiert. Hier können insgesamt 37 ECTS-Punkte (Besuch von vier Modulen, Masterarbeit, Masterprüfung) erworben werden.
 
-### 5 Der Studiengang ist in zwei Phasen eingeteilt. In der ersten Phase («Diplomphase») können Studienleistungen im Umfang von total 30 ECTS-Kreditpunkten (Besuch von vier Modulen, zwei Qualifikationsarbeiten) erbracht werden. Die zweite Phase («Masterphase») ist verstärkt theoriegeleitet und forschungsorientiert. Hier können insgesamt 37 ECTS-Punkte (Besuch von vier Modulen, Masterarbeit, Masterprüfung) erworben werden.
+### Qualitätssicherung und Reporting
 
 #### § 4 <a id="art-4"></a>
 
-Qualitätssicherung und Reporting
+<sup>1</sup> Der MAS Philosophy+Management wird durch systematische Rückmeldeverfahren und Auswertungen kontrolliert und permanent evaluiert.
 
-### 1 Der MAS Philosophy+Management wird durch systematische Rückmeldeverfahren und Auswertungen kontrolliert und permanent evaluiert.
+<sup>2</sup> Die Studienleitung berücksichtigt die Erkenntnisse aus den Qualitätskontrollen bei der fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Lehrpersonen.
 
-### 2 Die Studienleitung berücksichtigt die Erkenntnisse aus den Qualitätskontrollen bei der fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Lehrpersonen.
+<sup>3</sup> Die Studienleitung erstattet der Fakultätsversammlung jährlich Bericht.
 
-### 3 Die Studienleitung erstattet der Fakultätsversammlung jährlich Bericht.
+### 3
 
 #### § 5 <a id="art-5"></a>
 
-Aufnahme
+<sup>2</sup> Die Studienleitung entscheidet über die Zulassung, vorbehaltlich der Genehmigung durch die Zulassungsstelle der Universität.
 
-### 1 In den MAS Philosophy+Management kann aufgenommen werden, wer über ein abgeschlossenes Universitäts- oder Fachhochschulstudium oder über eine vergleichbare Ausbildung verfügt. Höchstens 20 Prozent der Teilnehmerinnen und Teilnehmer können mit Bachelorabschluss und Berufserfahrung «sur dossier» zugelassen werden.
+<sup>3</sup> Für Studierende, die Teile des Studiengangs belegen, gelten die Zulassungsbedingungen, die im Rahmenreglement für die Weiterbildung an der Universität Luzern aufgeführt sind.
 
-### 2 Die Studienleitung entscheidet über die Zulassung, vorbehaltlich der Genehmigung durch die Zulassungsstelle der Universität.
-
-### 3 Für Studierende, die Teile des Studiengangs belegen, gelten die Zulassungsbedingungen, die im Rahmenreglement für die Weiterbildung an der Universität Luzern aufgeführt sind.
-
-### 4 Die Studienleitung entscheidet über die Durchführung des Studiengangs.
+<sup>4</sup> Die Studienleitung entscheidet über die Durchführung des Studiengangs.
 
 #### § 6 <a id="art-6"></a>
 
 ECTS-Credit-Points (CP), schriftliche Arbeiten, Abschlussprüfung
 
-### 1 Für den erfolgreichen Besuch eines Moduls werden 5 CP vergeben.
+<sup>1</sup> Für den erfolgreichen Besuch eines Moduls werden 5 CP vergeben.
 
-### 2 Die Module sind erfolgreich absolviert, wenn 80% des erforderlichen Präsenzunterrichts besucht wurde. Absenzen, die über 20% der Präsenzzeiten hinausgehen, müssen kompensiert werden.
+<sup>2</sup> Die Module sind erfolgreich absolviert, wenn 80% des erforderlichen Präsenzunterrichts besucht wurde. Absenzen, die über 20% der Präsenzzeiten hinausgehen, müssen kompensiert werden.
 
-### 3 Spätestens nach Absolvierung von drei Modulen (im Fall des MAS) oder von vier Modulen (im Fall des DAS) müssen zwei Qualifikationsarbeiten vorgelegt werden, die erste mit Vorteil nach der ersten Hälfte des Studienjahres, die zweite am Ende des Studienjahres. Jede Qualifikationsarbeit wird mit 5 ECTS-Punkten bewertet.
+<sup>3</sup> Spätestens nach Absolvierung von drei Modulen (im Fall des MAS) oder von vier Modulen (im Fall des DAS) müssen zwei Qualifikationsarbeiten vorgelegt werden, die erste mit Vorteil nach der ersten Hälfte des Studienjahres, die zweite am Ende des Studienjahres. Jede Qualifikationsarbeit wird mit 5 ECTS-Punkten bewertet.
 
-### 4 Die MAS-Studierenden verfassen eine Masterarbeit. Die Masterarbeit ist zu benoten und entspricht einer Leistung von 15 CP.
+<sup>4</sup> Die MAS-Studierenden verfassen eine Masterarbeit. Die Masterarbeit ist zu benoten und entspricht einer Leistung von 15 CP.
 
-### 5 Die MAS-Studierenden werden am Ende des Studiengangs mündlich geprüft. Die Prüfung ist zu benoten und entspricht einer Leistung von 2 CP.
+<sup>5</sup> Die MAS-Studierenden werden am Ende des Studiengangs mündlich geprüft. Die Prüfung ist zu benoten und entspricht einer Leistung von 2 CP.
 
 ## II. Abschlüsse und Zertifikate
 
 ### § 7 <a id="art-7"></a>
 
-Certificate of Advanced Studies (CAS)
-
-## Für den Erwerb eines «Certificate of Advanced Studies (Universität Luzern) in Philosophy+Management» muss der Besuch von zwei Modulen aus der Diplomphase im Umfang von mindestens 10 ECTS- Kreditpunkten nachgewiesen werden.
+Certificate of Advanced Studies (CAS) Für den Erwerb eines «Certificate of Advanced Studies (Universität Luzern) in Philosophy+Management» muss der Besuch von zwei Modulen aus der Diplomphase im Umfang von mindestens 10 ECTS-Kreditpunkten nachgewiesen werden.
 
 ### § 8 <a id="art-8"></a>
 
-Diploma of Advanced Studies (DAS)
-
-## Für den Erwerb eines «Diploma of Advanced Studies (Universität Luzern) in Philosophy+Management» muss der Besuch des gesamten Angebots der Diplomphase im Umfang von 30 ECTS-Kreditpunkten nachgewiesen werden.
+Diploma of Advanced Studies (DAS) Für den Erwerb eines «Diploma of Advanced Studies (Universität Luzern) in Philosophy+Management» muss der Besuch des gesamten Angebots der Diplomphase im Umfang von 30 ECTS-Kreditpunkten nachgewiesen werden.
 
 ### § 9 <a id="art-9"></a>
 
-Master of Advanced Studies (MAS)
+4
 
-### 1 Die Studienleitung stellt den Studierenden ein Master-Diplom über die erfolgreiche Absolvierung des Studiengangs aus, wenn alle Voraussetzungen wie folgt erfüllt sind:
+a. Vorbereitung und Besuch von Modulen im Umfang von insgesamt 40 ECTS- Kreditpunkten, von denen mindestens 20 in der Masterstufe erworben worden sind, b. zwei bestandene Qualifikationsarbeiten (10 ECTS), c. bestandene Masterarbeit (15 ECTS-Punkte), d. bestandene mündliche Abschlussprüfung (2 ECTS-Punkte), e. Entrichtung aller Gebühren im Zusammenhang mit dem Studiengang.
 
-## a. Vorbereitung und Besuch von Modulen im Umfang von insgesamt 40 ECTS-Kreditpunkten, von denen mindestens 20 in der Masterstufe erworben worden sind,
-
-## b. zwei bestandene Qualifikationsarbeiten (10 ECTS),
-
-## c. bestandene Masterarbeit (15 ECTS-Punkte),
-
-## d. bestandene mündliche Abschlussprüfung (2 ECTS-Punkte),
-
-## e. Entrichtung aller Gebühren im Zusammenhang mit dem Studiengang.
-
-### 2 Ein Diplomzusatz gibt Aufschluss über Inhalt und Umfang des Studiengangs und über die Themen der schriftlichen Arbeiten.
+<sup>2</sup> Ein Diplomzusatz gibt Aufschluss über Inhalt und Umfang des Studiengangs und über die Themen der schriftlichen Arbeiten.
 
 ## III. Schlussbestimmungen
 
 ### § 10 <a id="art-10"></a>
 
-Überschüsse
+Überschüsse Die Universitätsleitung entscheidet über die Verwendung von Überschüssen.
 
-## Die Universitätsleitung entscheidet über die Verwendung von Überschüssen.
+### § 11[^art_11-1] <a id="art-11"></a>
 
-### § 11 <a id="art-11"></a>
+Rechtspflege Gegen Verfügungen im Zusammenhang mit diesem Reglement kann innert 30 Tagen beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Beschwerde geführt werden.
 
-Rechtspflege
+[^art_11-1]: Fassung gemäss Änderung vom 29. April 2009, in Kraft seit dem 1. Januar 2009 (G 2009 154).
 
-## Gegen Verfügungen im Zusammenhang mit diesem Reglement kann innert 20 Tagen beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Beschwerde geführt werden.
+### wird
 
-### § 12 <a id="art-12"></a>
+#### § 12 <a id="art-12"></a>
 
-Aufhebung bisherigen Rechts
+Aufhebung bisherigen Rechts Das Reglement über die Nachdiplomkurse Philosophie + Management Kursstufe I, Kursstufe II und Kursstufe III (NDK P+M I, NDK P+M II und NDK P+M III) an der Fakultät II für Geisteswissenschaften der Universität Luzern vom 20. April 2005[^art_12-1] aufgehoben.
 
-## Das Reglement über die Nachdiplomkurse Philosophie + Management Kursstufe I, Kursstufe II und Kursstufe III (NDK P+M I, NDK P+M II und NDK P+M III) an der Fakultät II für Geisteswissenschaften der Universität Luzern vom 20. April 2005 2 wird aufgehoben.
+[^art_12-1]: G 2005 104 (SRL Nr. 542f)
 
-### § 13 <a id="art-13"></a>
+#### § 13 <a id="art-13"></a>
 
-Übergangsbestimmung
+Übergangsbestimmung Vor Inkrafttreten dieses Reglements begonnene Studien werden unter den bisherigen Bestimmungen weitergeführt und beendet.
 
-## Vor Inkrafttreten dieses Reglements begonnene Studien werden unter den bisherigen Bestimmungen weitergeführt und beendet.
+#### § 14 <a id="art-14"></a>
 
-### § 14 <a id="art-14"></a>
+5
 
-Titelumwandlung
+#### § 15 <a id="art-15"></a>
 
-## Die unter bisherigem Recht erbrachten Leistungen und Abschlüsse können auf Antrag in die bolognakonforme Titelgebung überführt werden. Der Antrag ist an die Studienleitung zu richten. Sie prüft den Antrag und legt ihn dem Prüfungsausschuss der Fakultät zum Entscheid vor.
+Inkrafttreten Dieses Reglement tritt am 1. Februar 2008  in Kraft. Es ist zu veröffentlichen.
 
-### § 15 <a id="art-15"></a>
+Luzern, 23. Januar 2008
 
-Inkrafttreten
-
-## Dieses Reglement tritt am 1. Februar 2008 in Kraft. Es ist zu veröffentlichen.
-
-## Luzern, 23. Januar 2008
-
-## Im Namen des Universitätsrates
-
-## Der Präsident: Dr. Anton Schwingruber
-
-## Der Rektor: Prof. Dr. Rudolf Stichweh
-
-\* G 2008 95
-
-1 SRL Nr. 539
-
-2 G 2005 104 (SRL Nr. 542f)
+Im Namen des Universitätsrates Der Präsident: Dr. Anton Schwingruber Der Rektor: Prof. Dr. Rudolf Stichweh
