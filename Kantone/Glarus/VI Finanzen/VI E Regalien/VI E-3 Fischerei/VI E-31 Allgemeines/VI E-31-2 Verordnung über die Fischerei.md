@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/31/2"
 title: "Verordnung über die Fischerei"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.2"
-version_date: "2003-07-01"
+version_date: "2009-01-01"
 type: "Dekret"
 adopted: "1997-11-12"
 in_force_since: "2003-07-01"
@@ -24,7 +24,7 @@ Kanton Glarus
 
 ## Der Landrat, gestützt auf das kantonale Fischereigesetz vom 4. Mai 1997[^der_landrat-1],
 
-[^der_landrat-1]: GS VI E/31/1 1.7. 2003–28
+[^der_landrat-1]: GS VI E/31/1 1.7. 2009–34
 
 ## beschliesst:
 
@@ -40,7 +40,7 @@ Kanton Glarus
 
 ### 2. Jugendpatent: Taxe 80 Franken; es berechtigt zur Ausübung der Fischerei in sämtlichen für die Fischerei offenen Gewässern vom Ufer aus, im Klöntalersee in Begleitung einer zur Fischerei berechtigten erwachsenen Person auch vom Boot aus.
 
-### 3. Ferienpatente: a. Tageskarte 30 Franken; b. Wochenkarte 115 Franken; c. Monatskarte 200 Franken; sie berechtigen zur Ausübung der Fischerei in sämtlichen für die Fischerei offenen Gewässern vom Ufer aus, im Klöntalersee auch vom Boot aus. Die Laufzeit der Ferienpatente beginnt an einem beliebigen, auf dem Patent vermerkten Datum, ohne Rücksicht auf den Tag der Ausstellung.
+### 3. Ferienpatente: a. Tageskarte 30 Franken; b. Wochenkarte 120 Franken; c. Monatskarte 200 Franken; sie berechtigen zur Ausübung der Fischerei in sämtlichen für die Fischerei offenen Gewässern vom Ufer aus, im Klöntalersee auch vom Boot aus. Die Laufzeit der Ferienpatente beginnt an einem beliebigen, auf dem Patent vermerkten Datum, ohne Rücksicht auf den Tag der Ausstellung. Personen, welche im Bezugsjahr höchstens das 15. Lebensjahr vollenden, bezahlen die Hälfte der Taxen. 
 
 ## VI E/31/2
 
@@ -64,23 +64,27 @@ Kanton Glarus
 
 ### 2 Die Patente gelten nur für diejenige Person, auf welche sie ausgestellt sind; vorbehalten bleibt das Zusatzpatent für die Motorkraft gemäss Artikel 2 Ziffer 4.
 
-#### Art. 6 Patentvoraussetzungen Patente für die Ausübung der Fischerei im Kanton Glarus können Personen beziehen, gegen die keine Ausschlussgründe vorliegen und die folgende Voraussetzungen erfüllen: a. für Jahrespatent und Ferienpatent: Personen, welche im Bezugsjahr mindestens das 16. Altersjahr vollenden; b. für Jugendpatent: Personen, welche im Bezugsjahr mindestens das 12. bis höchstens das <a id="art-6"></a>
+#### Art. 6* Patentvoraussetzungen <a id="art-6"></a>
 
-### 15. Altersjahr vollenden; c. Bewerber des ersten Jugendpatentes haben sich über den Besuch eines Fischereikurses oder einer bestandenen Fischerprüfung auszuweisen.
+### 1 Patente für die Ausübung der Fischerei im Kanton Glarus können Personen beziehen, gegen die keine Ausschlussgründe vorliegen und die folgende Voraussetzungen erfüllen: a. für Jahrespatent und Ferienpatent: Personen, welche im Bezugsjahr mindestens das 16. Altersjahr vollenden; b. für Jugendpatent: Personen, welche im Bezugsjahr mindestens das 12. bis höchstens das
+
+### 15. Altersjahr vollenden; c. Ferienpatent: Personen, welche im Bezugsjahr mindestens das 16. Altersjahr vollenden. Personen, welche im Bezugsjahr mindestens das 12. bis höchstens das
+
+### 15. Altersjahr vollenden, können ein Ferienpatent beziehen, wenn sie in Begleitung einer Person angeln, welche ebenfalls ein gültiges Patent
 
 ## VI E/31/2
 
-### Art. 7* Verweigerungsgründe <a id="art-7"></a>
+## besitzt sowie im Bezugsjahr mindestens das 16. Altersjahr vollendet hat oder im Besitze des Sachkundenachweises ist.
+
+### 2 Bewerber für eine Monatskarte oder eines Jugend- oder Jahrespatents müssen nachweisen, dass sie einen Fischereikurs besucht und sich die nötigen Kenntnisse über Fische und Krebse und den tierschutzgerechten Umgang mit diesen Tieren erworben haben (Sachkundenachweis). Im Ausland wohnhafte Personen müssen eine vergleichbare Ausbildung nachweisen.
+
+#### Art. 7* Verweigerungsgründe <a id="art-7"></a>
 
 ### 1 Kein Fischereipatent erhalten Personen, welche gemäss Artikel 12 durch den Richter oder durch administrativen Entscheid von der Fischereiausübung ausgeschlossen sind.
 
 ### 2 Tritt ein Verweigerungsgrund erst nach der Patenterteilung ein oder wird er erst nachträglich bekannt oder ist ein Verfahren hängig, das zum Entzug oder zu einer Verweigerung führen könnte, ist das Patent vor der richterlichen Erledigung der Strafsache zu verweigern oder sofort zu entziehen.
 
-#### Art. 8* Ausbildung <a id="art-8"></a>
-
-### 1 Die Aufsicht über die Ausbildung der Bewerber für das erste Jugendpatent obliegt dem zuständigen Departement. Es erlässt ein entsprechendes Reglement.
-
-### 2 Für die Ausbildung der Bewerber für das erste Jugendpatent ist der Kantonale Fischereiverband Glarus zuständig.
+#### Art. 8* Ausbildung Die Aufsicht über die Ausbildung der Bewerber für den Sachkundenachweis obliegt dem zuständigen Departement. Es bestimmt die ausbildenden Organe. <a id="art-8"></a>
 
 #### Art. 9* Bezug der Patente <a id="art-9"></a>
 
@@ -96,11 +100,11 @@ Kanton Glarus
 
 ### 2 Jedem Fischer werden Gesetze und Vorschriften beim erstmaligen Patentbezug abgegeben.
 
-#### Art. 11* Fangstatistik Die Patentinhaber sind zur Führung der Fangstatistik gemäss den Vorschriften des Regierungsrates[^art_11-1] verpflichtet. <a id="art-11"></a>
-
-[^art_11-1]: GS VI E/31/3 7.5.2006–30/31
-
 ## VI E/31/2
+
+### Art. 11* Fangstatistik Die Patentinhaber sind zur Führung der Fangstatistik gemäss den Vorschriften des Regierungsrates[^art_11-1] verpflichtet. <a id="art-11"></a>
+
+[^art_11-1]: GS VI E/31/3
 
 ### Art. 12* Patententzug <a id="art-12"></a>
 
@@ -122,6 +126,14 @@ Kanton Glarus
 
 ### 1977 über die Fischerei aufgehoben.
 
+## VI E/31/2
+
+### Art. 14<sup>a</sup> Übergangsbestimmung <a id="art-14a"></a>
+
+### 1 Personen, die in den Jahren 2004–2008 ein Jahrespatent bezogen haben, sind vom Sachkundenachweis nach Artikel 6 Absatz 2 dieser Verordnung befreit.
+
+### 2 Alle anderen Personen müssen ab dem 1. Januar 2009 für den Erwerb einer Monatskarte oder des Jugend- oder Jahrespatents einen Sachkundenachweis erbringen.
+
 #### Art. 15 Inkrafttreten Der Regierungsrat bestimmt nach Genehmigung des Bundes das Inkrafttreten dieser Verordnung. Datum des Inkrafttretens: 1. April 1998[^art_15-1] <a id="art-15"></a>
 
-[^art_15-1]: B des RR vom 24. Februar 1998
+[^art_15-1]: B des RR vom 24. Februar 1998 1.7. 2009–34
