@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -18,5 +18,6 @@
 | [800.16](800.16%20Verordnung%20zur%20%C3%9Cbertragung%20der%20Infrastrukturen%20der%20Spit%C3%A4ler.md) | Verordnung zur Übertragung der Infrastrukturen der Spitäler |  | 2004-01-01 | 2007-02-01 |
 | [800.18](800.18%20Verordnung%20%C3%BCber%20die%20Zurverf%C3%BCgungstellung%20der%20Spitalinfrastrukturen%20und%20der%20medizinisch-technischen%E2%80%A6.md) | Verordnung über die Zurverfügungstellung der Spitalinfrastrukturen und der medizinisch-technischen Institute an das GNW |  | 2007-02-01 | 2007-02-01 |
 | [800.200](800.200%20Verordnung%20%C3%BCber%20biomedizinische%20Forschung%20am%20Menschen%20%281995%29.md) | Verordnung über biomedizinische Forschung am Menschen |  | 1995-07-05 | 1995-07-05 |
+| [800.9](800.9%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%5B1%5D%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin [1] | IVHSM | 2009-01-01 | 2009-01-01 |
 | [801.10](801.10%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Gesundheit%20und%20die%20Verh%C3%BCtung%20von%20Krankheiten%20und%20Unf%C3%A4llen.md) | Verordnung über die Förderung der Gesundheit und die Verhütung von Krankheiten und Unfällen |  | 1996-12-01 | 1996-12-01 |
 | [801.20](801.20%20Verordnung%20%C3%BCber%20die%20Strukturen%20der%20psychischen%20Gesundheit%20im%20Kanton%20Wallis.md) | Verordnung über die Strukturen der psychischen Gesundheit im Kanton Wallis |  | 1996-12-01 | 1996-12-01 |
