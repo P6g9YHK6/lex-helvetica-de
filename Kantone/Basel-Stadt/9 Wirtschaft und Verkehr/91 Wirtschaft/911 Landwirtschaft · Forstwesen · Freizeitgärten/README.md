@@ -14,4 +14,4 @@
 | [911.600](911.600%20Waldgesetz%20Basel-Stadt%20%28WaG%20BS%29.md) | Waldgesetz Basel-Stadt | WaG BS | 2002-01-01 | 2008-01-01 |
 | [911.610](911.610%20Verordnung%20zum%20Waldgesetz%20Basel-Stadt%20%28WaV%20BS%29.md) | Verordnung zum Waldgesetz Basel-Stadt | WaV BS | 2002-01-01 | 2009-01-01 |
 | [911.700](911.700%20Vereinbarung%20%C3%BCber%20das%20Forstamt%20beider%20Basel%20%28AfWW%20beider%20Basel%29.md) | Vereinbarung über das Forstamt beider Basel | AfWW beider Basel | 1994-10-31 | 1994-10-31 |
-| [911.900](911.900%20Grossratsbeschluss%20betreffend%20Verpachtung%20von%20Familieng%C3%A4rten.md) | Grossratsbeschluss betreffend Verpachtung von Familiengärten |  | 1995-01-11 | 1995-01-11 |
+| [911.900](911.900%20Grossratsbeschluss%20betreffend%20Verpachtung%20von%20Familieng%C3%A4rten.md) | Grossratsbeschluss betreffend Verpachtung von Familiengärten |  | 1995-01-11 | 2009-01-01 |
