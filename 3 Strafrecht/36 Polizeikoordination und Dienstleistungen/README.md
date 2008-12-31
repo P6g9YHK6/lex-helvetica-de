@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [363.1](363.1%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20DNA-Profilen%20im%20Strafverfahren%E2%80%A6%20%28DNA-Profil-Verordnung%29.md) | Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung) |  | 2005-01-01 | 2008-12-05 ([AS 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [363.11](363.11%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Leistungs-%20und%20Qualit%C3%A4tsanforderungen%E2%80%A6%20%28DNA-Analyselabor-Verordnung%20EJPD%29%20%282005%29.md) | Verordnung des EJPD vom 29. Juni 2005 über die Leistungs- und Qualitätsanforderungen für forensische DNA-Analyselabors (DNA-Analyselabor-Verordnung EJPD) |  | 2005-08-01 | 2005-08-01 ([AS 2005 3341](https://fedlex.data.admin.ch/eli/oc/2005/486)) |
 | [364](364%20Bundesgesetz%20%C3%BCber%20die%20Anwendung%20polizeilichen%20Zwangs%20und%20polizeilicher%E2%80%A6%20%28Zwangsanwendungsgesetz%2C%20ZAG%29.md) | Bundesgesetz vom 20. März 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG) | ZAG | 2009-01-01 | 2009-01-01 ([AS 2008 5463](https://fedlex.data.admin.ch/eli/oc/2008/759)) |
+| [364.3](364.3%20Verordnung%20%C3%BCber%20die%20Anwendung%20polizeilichen%20Zwangs%20und%20polizeilicher%E2%80%A6%20%28Zwangsanwendungsverordnung%2C%20ZAV%29.md) | Verordnung vom 12. November 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsverordnung, ZAV) | ZAV | 2009-01-01 | 2009-01-01 ([AS 2008 5475](https://fedlex.data.admin.ch/eli/oc/2008/760)) |
