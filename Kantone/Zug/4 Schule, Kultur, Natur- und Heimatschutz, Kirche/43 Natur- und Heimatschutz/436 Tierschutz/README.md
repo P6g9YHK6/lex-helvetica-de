@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [436.1](436.1%20Vollziehungsverordnung%20zum%20Tierschutzgesetz.md) | Vollziehungsverordnung zum Tierschutzgesetz |  | 2004-12-04 | 2006-07-15 |
+| [436.1](436.1%20Vollziehungsverordnung%20zum%20Tierschutzgesetz.md) | Vollziehungsverordnung zum Tierschutzgesetz |  | 2004-12-04 | 2009-01-01 |
