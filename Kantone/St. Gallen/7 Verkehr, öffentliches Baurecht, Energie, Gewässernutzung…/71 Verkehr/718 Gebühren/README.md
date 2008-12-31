@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [718.1](718.1%20Verkehrsgeb%C3%BChrentarif%20%28VGT%29.md) | Verkehrsgebührentarif | VGT | 2006-01-01 | 2007-01-01 |
+| [718.1](718.1%20Verkehrsgeb%C3%BChrentarif%20%28VGT%29.md) | Verkehrsgebührentarif | VGT | 2006-01-01 | 2009-01-01 |
