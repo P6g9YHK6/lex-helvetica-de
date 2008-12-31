@@ -18,7 +18,7 @@
 | [772.310](772.310%20Verordnung%20betreffend%20Organisation%20der%20Energie-%20und%20Trinkwasserversorgung.md) | Verordnung betreffend Organisation der Energie- und Trinkwasserversorgung |  | 1996-03-21 | 2009-01-01 |
 | [772.400](772.400%20Verordnung%20betreffend%20die%20Abgabe%20von%20Elektrizit%C3%A4t.md) | Verordnung betreffend die Abgabe von Elektrizität |  | 2001-11-01 | 2009-01-01 |
 | [772.420](772.420%20Verordnung%20betreffend%20Netznutzungsentgelte.md) | Verordnung betreffend Netznutzungsentgelte |  | 2007-01-01 | 2009-01-01 |
-| [772.430](772.430%20Verordnung%20betreffend%20Tarife%20der%20elektrischen%20Energie.md) | Verordnung betreffend Tarife der elektrischen Energie |  | 2004-02-22 | 2007-01-01 |
+| [772.430](772.430%20Verordnung%20betreffend%20Tarife%20der%20elektrischen%20Energie.md) | Verordnung betreffend Tarife der elektrischen Energie |  | 2004-02-22 | 2009-01-01 |
 | [772.500](772.500%20Verordnung%20betreffend%20die%20Abgabe%20von%20Gas.md) | Verordnung betreffend die Abgabe von Gas |  | 1994-10-27 | 1994-10-27 |
 | [772.530](772.530%20Verordnung%20betreffend%20Gastarife.md) | Verordnung betreffend Gastarife |  | 2005-10-01 | 2009-01-01 |
 | [772.580](772.580%20Verordnung%20betreffend%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Rohrleitungsanlagen.md) | Verordnung betreffend Ausführung des Bundesgesetzes über Rohrleitungsanlagen |  | 2005-01-23 | 2005-01-23 |
