@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [954.11](954.11%20Verordnung%20%C3%BCber%20die%20B%C3%B6rsen%20und%20den%20Effektenhandel%20%28B%C3%B6rsenverordnung%2C%20BEHV%29%20%281996%29.md) | Verordnung vom 2. Dezember 1996 über die Börsen und den Effektenhandel (Börsenverordnung, BEHV) | BEHV | 1997-02-01 | 2007-01-01 ([AS 2006 4307](https://fedlex.data.admin.ch/eli/oc/2006/662)) |
 | [954.193](954.193%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Bankenkommission%20%C3%BCber%20die%20B%C3%B6rsen%E2%80%A6%20%28B%C3%B6rsenverordnung-EBK%2C%20BEHV-EBK%29%20%281997%29.md) | Verordnung der Eidgenössischen Bankenkommission vom 25. Juni 1997 über die Börsen und den Effektenhandel (Börsenverordnung-EBK, BEHV-EBK) | BEHV-EBK | 1998-01-01 | 2007-12-01 ([AS 2007 5759](https://fedlex.data.admin.ch/eli/oc/2007/783)) |
 | [954.195.1](954.195.1%20Verordnung%20der%20%C3%9Cbernahmekommission%20%C3%BCber%20%C3%B6ffentliche%20Kaufangebote%20%28%C3%9Cbernahmeverordnung%2C%20UEV%29.md) | Verordnung der Übernahmekommission vom 21. August 2008 über öffentliche Kaufangebote (Übernahmeverordnung, UEV) | UEV | 2009-01-01 | 2009-01-01 ([AS 2008 5277](https://fedlex.data.admin.ch/eli/oc/2008/745)) |
+| [954.195.2](954.195.2%20Reglement%20der%20%C3%9Cbernahmekommission%20%28R-UEK%29.md) | Reglement der Übernahmekommission vom 21. August 2008 (R-UEK) | R-UEK | 2009-01-01 | 2009-01-01 ([AS 2008 5305](https://fedlex.data.admin.ch/eli/oc/2008/746)) |
