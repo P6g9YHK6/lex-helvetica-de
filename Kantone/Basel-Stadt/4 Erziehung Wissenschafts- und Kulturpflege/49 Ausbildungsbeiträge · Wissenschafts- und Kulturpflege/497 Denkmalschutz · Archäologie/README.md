@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [497.100](497.100%20Gesetz%20%C3%BCber%20den%20Denkmalschutz.md) | Gesetz über den Denkmalschutz |  | 2005-03-06 | 2005-03-06 |
+| [497.100](497.100%20Gesetz%20%C3%BCber%20den%20Denkmalschutz.md) | Gesetz über den Denkmalschutz |  | 2005-03-06 | 2009-01-01 |
 | [497.110](497.110%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Denkmalschutz%20%28Denkmalpflegeverordnung%2C%20DPV%29.md) | Verordnung zum Gesetz über den Denkmalschutz | Denkmalpflegeverordnung, DPV | 1997-07-24 | 2007-04-22 |
 | [497.150](497.150%20Richtlinien%20der%20Kommission%20f%C3%BCr%20Denkmalsubventionen.md) | Richtlinien der Kommission für Denkmalsubventionen |  | 1996-03-21 | 2006-01-01 |
 | [497.300](497.300%20Denkmalverzeichnis.md) | Denkmalverzeichnis |  | 2005-07-17 | 2009-01-01 |
