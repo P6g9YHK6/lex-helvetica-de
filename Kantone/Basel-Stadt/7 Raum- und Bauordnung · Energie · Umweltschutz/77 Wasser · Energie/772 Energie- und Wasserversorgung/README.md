@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [772.100](772.100%20Energiegesetz%20%28EnG%29.md) | Energiegesetz | EnG | 2004-02-22 | 2004-02-22 |
-| [772.110](772.110%20Verordnung%20zum%20Energiegesetz%20%28Energieverordnung%2C%20EnV%29.md) | Verordnung zum Energiegesetz | Energieverordnung, EnV | 2001-01-01 | 2006-03-30 |
+| [772.110](772.110%20Verordnung%20zum%20Energiegesetz%20%28Energieverordnung%2C%20EnV%29.md) | Verordnung zum Energiegesetz | Energieverordnung, EnV | 2001-01-01 | 2009-01-01 |
 | [772.115](772.115%20Beschluss%20des%20Regierungsrates%20betreffend%20dezentrale%20Stromerzeugung%20im%20Kanton%20Basel-Stadt.md) | Beschluss des Regierungsrates betreffend dezentrale Stromerzeugung im Kanton Basel-Stadt |  | 1995-01-01 | 1995-01-01 |
 | [772.120](772.120%20Verordnung%20%C3%BCber%20Solarstrom.md) | Verordnung über Solarstrom |  | 2000-01-01 | 2009-01-01 |
 | [772.140](772.140%20Verordnung%20zur%20Lenkungsabgabe%20und%20zum%20Strompreis-Bonus.md) | Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus |  | 2004-02-22 | 2007-01-01 |
