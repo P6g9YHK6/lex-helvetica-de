@@ -4,7 +4,7 @@ nr: "VII B/1/1"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.1"
-version_date: "2006-05-07"
+version_date: "2009-01-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2004-07-01"
@@ -385,13 +385,13 @@ Kanton Glarus
 
 ### 1 Gegen die übrigen planerischen Entscheide des Gemeinderates kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
 
-### 2 Die erstinstanzlichen planerischen Entscheide des Regierungsrates sowie dessen Beschwerdeentscheide unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht. Die Beschwerdeentscheide des Regierungsrates über Planungszonen gemäss
-
-#### Artikel 17 sind endgültig. <a id="art-17-2"></a>
+### 2 Die erstinstanzlichen planerischen Entscheide des Regierungsrates sowie dessen Beschwerdeentscheide unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht.
 
 ### 3 Vorbehalten bleibt der Rechtsschutz gegen Beschlüsse der Stimmberechtigten nach den Artikeln 72 und 144 des Gemeindegesetzes.[^3_vorbehalten_bleibt_der_rechtsschutz_ge-1]
 
-[^3_vorbehalten_bleibt_der_rechtsschutz_ge-1]: GS II E/2 7.5.2006–30/31
+[^3_vorbehalten_bleibt_der_rechtsschutz_ge-1]: GS II E/2 1.7.2008–33
+
+### 4 Gegen Erlass und Genehmigung des kantonalen Richtplanes ist kein Rechtsmittel zulässig.
 
 #### Art. 56 Rechtsschutz in den übrigen baurechtlichen Verfahren <a id="art-56"></a>
 
@@ -432,3 +432,9 @@ Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 6 Abs. 1 und 3, 16 Abs. 3, 34, 35 Abs. 1, 36 Abs. 1, 37 Abs. 3, 38, 45
 
 Abs. 1 und 2, 48 Abs. 2, 53 Abs. 3 und 4, 57 Abs. 1 und 2 in Kraft ab LG 2006
+
+Art. 55 Abs. 2 und 4 (n) in Kraft ab 1. Januar 2009 (Rechtsweg-
+
+garantie); Übergangsbestimmung für laufende Verfahren s. SBE
+
+10\. Bd. Heft 7 S. 521 Ziff. III
