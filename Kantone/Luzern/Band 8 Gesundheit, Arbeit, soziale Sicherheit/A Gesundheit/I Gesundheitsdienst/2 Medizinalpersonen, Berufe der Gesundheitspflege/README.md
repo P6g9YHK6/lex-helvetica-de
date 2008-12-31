@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [805](805%20Medizinalberufeverordnung%20%28MbV%29.md) | Medizinalberufeverordnung | MbV | 1995-07-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [806](806%20Gesundheitsberufeverordnung%20%28GbV%29.md) | Gesundheitsberufeverordnung | GbV | 2005-01-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [806a](806a%20Psychotherapeutenverordnung.md) | Psychotherapeutenverordnung |  | 2009-01-01 | 2009-01-01 ([LU 2008-110](https://srl.lu.ch/api/de/change_documents/file_dictionaries/659/pdf_file)) |
+| [806b](806b%20Verordnung%20%C3%BCber%20nicht%20bewilligungspflichtige%20T%C3%A4tigkeiten%20im%20Gesundheitswesen%20%28NBTV%29.md) | Verordnung über nicht bewilligungspflichtige Tätigkeiten im Gesundheitswesen | NBTV | 2009-01-01 | 2009-01-01 ([LU 2008-118](https://srl.lu.ch/api/de/change_documents/file_dictionaries/667/pdf_file)) |
