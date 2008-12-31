@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [571.300](571.300%20Beschluss%20des%20Regierungsrates%20betreffend%20kantonale%20Zust%C3%A4ndigkeitsvorschriften%20zur%20Verordnung%E2%80%A6.md) | Beschluss des Regierungsrates betreffend kantonale Zuständigkeitsvorschriften zur Verordnung des Bundesrates über das militärische Kontrollwesen |  | 1980-01-08 | 1980-01-08 |
+| [571.300](571.300%20Verordnung%20betreffend%20Vollzug%20der%20Bundesverordnung%20%C3%BCber%20das%20milit%C3%A4rische%20Kontrollwesen.md) | Verordnung betreffend Vollzug der Bundesverordnung über das militärische Kontrollwesen |  | 1980-01-08 | 2009-01-01 |
