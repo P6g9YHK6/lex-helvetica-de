@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 160](https://img.shields.io/badge/Erlasse-160-A3261F)
+![Erlasse: 161](https://img.shields.io/badge/Erlasse-161-A3261F)
 
 ## Erlasse
 
@@ -37,6 +37,7 @@
 | [0.748.127.192.14](0.748.127.192.14%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20den%20Luftlinienverkehr%20%282005%29.md) | Abkommen vom 11. Mai 2005 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über den Luftlinienverkehr (mit Anhang) |  | 2008-01-06 | 2008-01-06 ([AS 2008 1873](https://fedlex.data.admin.ch/eli/oc/2008/273)) |
 | [0.748.127.192.18](0.748.127.192.18%20Abkommen%20mit%20der%20Republik%20Burundi%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281974%29.md) | Abkommen vom 10. Januar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Burundi über den regelmässigen Luftverkehr |  | 1975-05-29 | 1975-05-29 ([AS 1975 1311](https://fedlex.data.admin.ch/eli/oc/1975/1311_1311_1311)) |
 | [0.748.127.192.23](0.748.127.192.23%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreiches%20Kambodscha%20%C3%BCber%20den%20Luftlinienverkehr%20%282007%29.md) | Abkommen vom 6. Februar 2007 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreiches Kambodscha über den Luftlinienverkehr (mit Anhang) |  | 2007-02-06 | 2007-02-06 ([AS 2008 4201](https://fedlex.data.admin.ch/eli/oc/2008/600)) |
+| [0.748.127.192.27](0.748.127.192.27%20Abkommen%20mit%20der%20Republik%20Kamerun%20%C3%BCber%20den%20Luftverkehr%20%282009%29.md) | Abkommen vom 13. Januar 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kamerun über den Luftverkehr (mit Anhang) |  | 2009-01-13 | 2009-01-13 ([AS 2009 1811](https://fedlex.data.admin.ch/eli/oc/2009/270)) |
 | [0.748.127.192.32](0.748.127.192.32%20Luftverkehrsabkommen%20mit%20Kanada%20%281975%29.md) | Luftverkehrsabkommen vom 20. Februar 1975 zwischen der Schweizerischen Eidgenossenschaft und Kanada |  | 1976-03-12 | 2006-05-17 ([AS 1976 757](https://fedlex.data.admin.ch/eli/oc/1976/757_757_757)) |
 | [0.748.127.192.34](0.748.127.192.34%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kapverden%20%C3%BCber%20den%20Luftlinienverkehr%20%281998%29.md) | Abkommen vom 14. Dezember 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kapverden über den Luftlinienverkehr (mit Anhang) |  | 1998-12-14 | 1998-12-14 ([AS 2006 485](https://fedlex.data.admin.ch/eli/oc/2006/72)) |
 | [0.748.127.192.36](0.748.127.192.36%20Abkommen%20mit%20der%20Zentralafrikanischen%20Republik%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281973%29.md) | Abkommen vom 9. März 1973 zwischen der Schweizerischen Eidgenossenschaft und der Zentralafrikanischen Republik über den regelmässigen Luftverkehr |  | 1976-07-20 | 1976-07-20 ([AS 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
