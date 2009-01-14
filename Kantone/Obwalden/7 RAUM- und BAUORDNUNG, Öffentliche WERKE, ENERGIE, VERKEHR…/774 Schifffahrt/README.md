@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [774.11](774.11%20Verordnung%20%C3%BCber%20die%20Schifffahrt%20%28VSF%29.md) | Verordnung über die Schifffahrt | VSF | 2006-01-01 | 2006-01-01 |
+| [774.11](774.11%20Verordnung%20%C3%BCber%20die%20Schifffahrt%20%28VSF%29.md) | Verordnung über die Schifffahrt | VSF | 2006-01-01 | 2009-01-15 ([OW OGS 2008, 111 - ABl 2008, 2135](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1139/pdf_file)) |
 | [774.111](774.111%20Ausf%C3%BChrungsbestimmungen%20zum%20Richtplan%20%C3%BCber%20Anlagen%20f%C3%BCr%20die%20Schiffahrt.md) | Ausführungsbestimmungen zum Richtplan über Anlagen für die Schiffahrt |  | 1983-07-01 | 2007-08-01 ([OW OGS 2007, 026 - ABl 2007, 810](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/959/pdf_file)) |
 | [774.114](774.114%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Fahren%20mit%20Drachensegelbrettern%20auf%20den%20kantonalen%20schiffbaren%E2%80%A6.md) | Ausführungsbestimmungen über das Fahren mit Drachensegelbrettern auf den kantonalen schiffbaren öffentlichen Gewässern |  | 2005-09-01 | 2005-09-01 |
 | [774.2](774.2%20Gesetz%20%C3%BCber%20die%20Schiffssteuer.md) | Gesetz über die Schiffssteuer |  | 2001-07-01 | 2007-08-01 ([OW OGS 2007, 013 - ABl 2007, 420](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/946/pdf_file)) |
