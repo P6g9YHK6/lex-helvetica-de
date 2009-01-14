@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [710.1](710.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2004-01-01 | 2007-08-01 |
+| [710.1](710.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2004-01-01 | 2009-01-15 |
 | [710.11](710.11%20Verordnung%20zum%20Baugesetz%20%28BauV%29.md) | Verordnung zum Baugesetz | BauV | 1994-09-01 | 1994-09-01 |
 | [710.111](710.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Verfahrenskoordination%20im%20Baurecht%20%28AB%20VK%29.md) | Ausführungsbestimmungen über die Verfahrenskoordination im Baurecht | AB VK | 1995-01-01 | 2009-01-01 ([OW OGS 2008, 103 - ABl 2008, 2004](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1131/pdf_file)) |
 | [710.211](710.211%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28%C3%9Cbergangsrechtliche%20Schutzmassnahmen%29.md) | Ausführungsbestimmungen zum Bundesgesetz über die Raumplanung (Übergangsrechtliche Schutzmassnahmen) |  | 1994-09-01 | 2007-01-01 |
