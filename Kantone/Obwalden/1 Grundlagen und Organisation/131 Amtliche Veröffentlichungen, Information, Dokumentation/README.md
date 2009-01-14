@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [131.21](131.21%20Verordnung%20%C3%BCber%20das%20Staatsarchiv.md) | Verordnung über das Staatsarchiv |  | 2005-07-01 | 2005-07-01 ([OW OGS 2005, 029 - ABl 2005, 553](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/775/pdf_file)) |
 | [131.3](131.3%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6%20%28KOST%29%20%282004%29.md) | Verwaltungsvereinbarung über die Zusammenarbeit der Schweizerischen Eidgenossenschaft mit den Kantonen und dem Fürstentum Liechtenstein bezüglich Errichtung und Betrieb einer Koordinationsstelle für die dauerhafte Archivierung elektronischer Unterlagen (KOST) |  | 2004-01-20 | 2004-01-20 |
 | [131.314](131.314%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%E2%80%A6%20%28Informationsrichtlinien%29.md) | Ausführungsbestimmungen über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 1992-02-01 | 1992-02-01 ([OW OGS 1993, 002 - LB XXII, 005](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1502/pdf_file)) |
+| [131.4](131.4%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20der%20amtlichen%20Register%20%28kantonales%20Registerharmonisierungsgesetz%2C%20kRHG%29.md) | Gesetz über die Harmonisierung der amtlichen Register | kantonales Registerharmonisierungsgesetz, kRHG | 2009-01-15 | 2009-01-15 ([OW OGS 2008, 109 - ABl 2008, 2083](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1137/pdf_file)) |
