@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [771.1](771.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28kantonales%20Strassenverkehrsgesetz%2C%20EG%20SVG%29.md) | Einführungsgesetz zum Bundesgesetz über den Strassenverkehr | kantonales Strassenverkehrsgesetz, EG SVG | 2009-01-15 | 2009-01-15 ([OW OGS 2008, 107 - ABl 2008, 2074](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
 | [771.1](771.1%20Gesetz%20%C3%BCber%20die%20Entrichtung%20und%20Verwendung%20von%20Verkehrsabgaben%20%28Verkehrsabgabegesetz%29%20%282003%29.md) | Gesetz über die Entrichtung und Verwendung von Verkehrsabgaben | Verkehrsabgabegesetz | 2003-01-01 | 2007-01-01 |
 | [771.11](771.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verkehrsabgaben%20f%C3%BCr%20Zulassung%20und%20Beseitigung%E2%80%A6%20%28Strassenverkehrsordnung%29.md) | Verordnung zum Gesetz über die Verkehrsabgaben für Zulassung und Beseitigung von Strassenfahrzeugen und betreffend den Vollzug der Bundesgesetzgebung über den Strassenverkehr | Strassenverkehrsordnung | 2005-01-01 | 2005-01-01 |
 | [771.112](771.112%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verwendung%20von%20Raupenfahrzeugen.md) | Regierungsratsbeschluss über die Verwendung von Raupenfahrzeugen |  | 1973-10-31 | 1973-10-31 |
