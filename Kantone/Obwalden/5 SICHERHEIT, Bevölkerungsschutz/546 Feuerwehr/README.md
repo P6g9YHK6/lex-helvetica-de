@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,3 @@
 | [546.113](546.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20St%C3%BCtzpunktaufgaben%20der%20Feuerwehr%20der%20Gemeinde%20Engelberg.md) | Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Engelberg |  | 2004-01-01 | 2009-01-01 |
 | [546.114](546.114%20Kaminfegertarif%20--%20546.211.md) | Kaminfegertarif --> 546.211 |  | 2009-01-01 | 2009-01-01 |
 | [546.211](546.211%20Kaminfegertarif.md) | Kaminfegertarif |  | 2009-01-01 | 2009-01-01 ([OW OGS 2008, 103 - ABl 2008, 2004](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1131/pdf_file)) |
-| [546.412](546.412%20Kaminfegertarif%20--%20546.211.md) | Kaminfegertarif --> 546.211 |  | 1990-08-01 | 1990-08-01 |
