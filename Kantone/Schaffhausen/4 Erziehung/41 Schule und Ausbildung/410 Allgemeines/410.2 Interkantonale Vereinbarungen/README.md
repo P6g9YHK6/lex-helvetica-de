@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [410.233](410.233%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schaffhausen%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Beschluss über den Beitritt des Kantons Schaffhausen zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 2003 |  | 2003-12-16 | 2003-12-16 |
 | [410.234](410.234%20Vertrag%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%20und%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich%E2%80%A6.md) | Vertrag zwischen dem Regierungsrat des Kantons Schaffhausen und der Pädagogischen Hochschule Zürich über die Zusammenarbeit der Pädagogischen Hochschule Schaffhausen mit der Pädagogischen Hochschule Zürich |  | 2003-01-01 | 2003-01-01 |
 | [410.235](410.235%20Genehmigung%20der%20Revision%20der%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Genehmigung der Revision der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 |  | 2006-08-29 | 2006-08-29 |
+| [410.250](410.250%20Beschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Sonderp%C3%A4dagogik-Konkordat%29.md) | Beschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober 2007 ("Sonderpädagogik-Konkordat") |  | 2009-01-29 | 2009-01-29 |
 | [410.260](410.260%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
