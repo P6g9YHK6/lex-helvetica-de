@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [0.362.380.014](0.362.380.014%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%E2%80%A6%20%282008%29.md) | Notenaustausch vom 19. Dezember 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Entscheidung 2008/859/EG des Rates vom 4. November 2008 zur Änderung von Anlage 3 Teil I der Gemeinsamen Konsularischen Instruktion betreffend Drittstaatsangehörige, die ein Visum für den Flughafentransit benötigen (Weiterentwicklung des Schengen-Besitzstands) |  | 2008-12-19 | 2008-12-19 ([AS 2009 289](https://fedlex.data.admin.ch/eli/oc/2009/49)) |
 | [0.362.380.015](0.362.380.015%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%E2%80%A6%20%282009%29.md) | Notenaustausch vom 14. Januar 2009 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Entscheidung 2008/905/EG des Rates vom 27. November 2008 zur Änderung von Anlage 13 der Gemeinsamen Konsularischen Instruktion mit Hinweisen zum Ausfüllen der Visummarke (Weiterentwicklung des Schengen-Besitzstands) |  | 2009-01-14 | 2009-01-14 ([AS 2009 511](https://fedlex.data.admin.ch/eli/oc/2009/91)) |
 | [0.362.380.018](0.362.380.018%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282008%29.md) | Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 2007/2004 des Rates vom 26. Oktober 2004 zur Errichtung von FRONTEX (Weiterentwicklung des Schengen-Besitzstands) |  | 2009-01-30 | 2009-01-30 ([AS 2009 4583](https://fedlex.data.admin.ch/eli/oc/2009/543)) |
+| [0.362.380.019](0.362.380.019%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282008%29.md) | Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 863/2007 zur Schaffung von RABIT (Weiterentwicklung des Schengen-Besitzstands) |  | 2009-01-30 | 2009-01-30 ([AS 2009 4583](https://fedlex.data.admin.ch/eli/oc/2009/543)) |
