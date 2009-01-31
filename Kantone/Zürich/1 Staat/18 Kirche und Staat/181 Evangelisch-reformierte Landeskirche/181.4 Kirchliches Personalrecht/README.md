@@ -20,5 +20,5 @@
 | [181.422](181.422%20Reglement%20%C3%BCber%20die%20Hilfsprediger%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Reglement über die Hilfsprediger der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 1961-02-01 | 1961-02-01 |
 | [181.43](181.43%20Verordnung%20%C3%BCber%20die%20Aufsicht%20und%20die%20Visitation%20in%20den%20Kirchgemeinden.md) | Verordnung über die Aufsicht und die Visitation in den Kirchgemeinden |  | 1993-08-01 | 2007-10-01 |
 | [181.44](181.44%20Verordnung%20%C3%BCber%20das%20Kirchgemeindearchiv%2C%20das%20Pfarrarchiv%E2%80%A6%20%28Archiv-%20und%20Registerverordnung%2C%20ARVO%29.md) | Verordnung über das Kirchgemeindearchiv, das Pfarrarchiv und die kirchlichen Register | Archiv- und Registerverordnung, ARVO | 1973-10-01 | 1973-10-01 |
-| [181.45](181.45%20Verordnung%20%C3%BCber%20die%20Besoldungen%20der%20Pfarrer.md) | Verordnung über die Besoldungen der Pfarrer |  | 1993-01-01 | 1993-01-01 |
+| [181.45](181.45%20Verordnung%20%C3%BCber%20die%20Besoldungen%20der%20Pfarrer.md) | Verordnung über die Besoldungen der Pfarrer |  | 1993-01-01 | 2009-02-01 |
 | [181.46](181.46%20Verordnung%20%C3%BCber%20die%20Aufteilung%20von%20Pfarrstellen.md) | Verordnung über die Aufteilung von Pfarrstellen |  | 1993-10-01 | 1993-10-01 |
