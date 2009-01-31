@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [432.11](432.11%20Kindergartengesetz.md) | Kindergartengesetz |  | 2005-05-01 | 2008-08-01 |
-| [432.111](432.111%20Kindergartenverordnung%20%28KGV%29.md) | Kindergartenverordnung | KGV | 2003-01-01 | 2007-08-01 |
+| [432.111](432.111%20Kindergartenverordnung%20%28KGV%29.md) | Kindergartenverordnung | KGV | 2003-01-01 | 2009-02-01 |
