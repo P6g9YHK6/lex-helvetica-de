@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [400](400%20Raumplanungs-%20und%20Baugesetz%20%28RBG%29.md) | Raumplanungs- und Baugesetz | RBG | 2006-09-01 | 2008-05-01 |
+| [400](400%20Raumplanungs-%20und%20Baugesetz%20%28RBG%29.md) | Raumplanungs- und Baugesetz | RBG | 2006-09-01 | 2009-02-01 |
 | [400.11](400.11%20Verordnung%20zum%20Raumplanungs-%20und%20Baugesetz%20%28RBV%29.md) | Verordnung zum Raumplanungs- und Baugesetz | RBV | 1999-01-01 | 2008-08-01 |
 | [400.21](400.21%20Verordnung%20%C3%BCber%20den%20Regionalplan%20Landschaft.md) | Verordnung über den Regionalplan Landschaft |  | 1981-01-01 | 1981-01-01 |
 | [402](402%20Regierungsratsbeschluss%20betreffend%20Bauten%20und%20Anlagen%20mit%20besonders%20starker%20Verkehrserzeugung.md) | Regierungsratsbeschluss betreffend Bauten und Anlagen mit besonders starker Verkehrserzeugung |  | 1974-03-12 | 1974-03-12 |
