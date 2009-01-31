@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [641.11](641.11%20Verordnung%20f%C3%BCr%20den%20Kindergarten%20und%20die%20Primarschule.md) | Verordnung für den Kindergarten und die Primarschule |  | 2006-08-01 | 2006-08-01 |
+| [641.11](641.11%20Verordnung%20f%C3%BCr%20den%20Kindergarten%20und%20die%20Primarschule.md) | Verordnung für den Kindergarten und die Primarschule |  | 2006-08-01 | 2009-02-01 |
