@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Erlasse
 
@@ -79,6 +79,7 @@
 | [790.473](790.473%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRugen%C2%BB%2C%20Buus.md) | Verordnung über das Naturschutzgebiet «Rugen», Buus |  | 2009-02-01 | 2009-02-01 |
 | [790.474](790.474%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSch%C3%B6nenberg%C2%BB%2C%20Buus%20und%20Maisprach.md) | Verordnung über das Naturschutzgebiet «Schönenberg», Buus und Maisprach |  | 2009-02-01 | 2009-02-01 |
 | [790.475](790.475%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllmetgraben%C2%BB%2C%20Buus.md) | Verordnung über das Naturschutzgebiet «Allmetgraben», Buus |  | 2009-02-01 | 2009-02-01 |
+| [790.476](790.476%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTannenboden-Allmet%C2%BB%2C%20Lampenberg.md) | Verordnung über das Naturschutzgebiet «Tannenboden-Allmet», Lampenberg |  | 2009-02-01 | 2009-02-01 |
 | [790.481](790.481%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABEital-Summerholden%C2%BB%2C%20Tecknau%20und%20Wenslingen.md) | Verordnung über das Naturschutzgebiet «Eital-Summerholden», Tecknau und Wenslingen |  | 1997-03-01 | 1997-03-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
