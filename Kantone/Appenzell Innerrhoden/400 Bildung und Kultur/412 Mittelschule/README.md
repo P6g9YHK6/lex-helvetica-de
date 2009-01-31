@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.002](412.002%20Weisung%20des%20Erziehungsdepartements%20%C3%BCber%20die%20Kostentragung%20f%C3%BCr%20Leistungen%20am%20Gymnasium%20Appenzell%20%E2%80%A6.md) | Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell --> 412.016 |  | 2003-09-09 | 2007-08-01 |
+| [412.002](412.002%20Weisung%20des%20Erziehungsdepartements%20%C3%BCber%20die%20Kostentragung%20f%C3%BCr%20Leistungen%20am%20Gymnasium%20Appenzell%20%E2%80%A6.md) | Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell --> 412.016 |  | 2003-09-09 | 2009-02-01 |
 | [412.010](412.010%20Gymnasialverordnung%20%28GymV%29.md) | Gymnasialverordnung | GymV | 2004-06-21 | 2006-10-23 |
 | [412.011](412.011%20Standeskommissionsbeschluss%20zur%20Gymnasialverordnung.md) | Standeskommissionsbeschluss zur Gymnasialverordnung |  | 2006-08-14 | 2006-08-14 |
 | [412.012](412.012%20Landesschulkommissionsbeschluss%20zur%20Gymnasialverordnung.md) | Landesschulkommissionsbeschluss zur Gymnasialverordnung |  | 2007-08-01 | 2009-01-01 |
