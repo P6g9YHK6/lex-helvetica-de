@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 99](https://img.shields.io/badge/Erlasse-99-A3261F)
+![Erlasse: 100](https://img.shields.io/badge/Erlasse-100-A3261F)
 
 ## Erlasse
 
@@ -96,6 +96,7 @@
 | [412.101.220.95](412.101.220.95%20Verordnung%20des%20SBFIvom%2014.%20November%202008%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFIvom 14. November 2008 über die berufliche Grundbildung Agrarpraktikerin/Agrarpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2009-01-01 | 2009-01-01 ([AS 2008 5961](https://fedlex.data.admin.ch/eli/oc/2008/823)) |
 | [412.101.220.96](412.101.220.96%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Gesundheit-Fachmann%20Gesundheit%E2%80%A6%20%28EFZ%29%20%282008%29.md) | Verordnung des SBFI vom 13. November 2008 über die berufliche Grundbildung Fachfrau Gesundheit/Fachmann Gesundheit mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2009-01-01 ([AS 2008 5963](https://fedlex.data.admin.ch/eli/oc/2008/824)) |
 | [412.101.220.97](412.101.220.97%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EBA%29%20%282008%29.md) | Verordnung des SBFI vom 24. November 2008 über die berufliche Grundbildung Kunststoffverarbeiterin/Kunststoffverarbeiter mit eidgenössischem Berufsattest (EBA) |  | 2009-01-01 | 2009-01-01 ([AS 2008 6435](https://fedlex.data.admin.ch/eli/oc/2008/871)) |
+| [412.101.220.98](412.101.220.98%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Holzbildhauerin-Holzbildhauer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 5. Dezember 2008 über die berufliche Grundbildung Holzbildhauerin/Holzbildhauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-02-01 | 2009-02-01 ([AS 2009 237](https://fedlex.data.admin.ch/eli/oc/2009/40)) |
 | [412.101.221.00](412.101.221.00%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Korb-%20und%20Flechtwerkgestalterin-Korb%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 5. Dezember 2008 über die berufliche Grundbildung Korb- und Flechtwerkgestalterin/Korb- und Flechtwerkgestalter mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2009-01-01 ([AS 2009 369](https://fedlex.data.admin.ch/eli/oc/2009/65)) |
 | [412.101.221.01](412.101.221.01%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20K%C3%BCferin-K%C3%BCfer%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 5. Dezember 2008 über die berufliche Grundbildung Küferin/Küfer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2009-01-01 ([AS 2009 371](https://fedlex.data.admin.ch/eli/oc/2009/66)) |
 | [412.101.221.03](412.101.221.03%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Drucktechnologin-Drucktechnologe%E2%80%A6%20%28EFZ%29%20%282008%29.md) | Verordnung des SBFI vom 28. November 2008 über die berufliche Grundbildung Drucktechnologin/Drucktechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2009-01-01 ([AS 2009 375](https://fedlex.data.admin.ch/eli/oc/2009/68)) |
