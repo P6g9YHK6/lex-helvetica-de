@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2009-01-01"
+version_date: "2009-02-08"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 150 Gemeindegesetz 
 
-## vom 4. Mai 2004* (Stand 1. Januar 2009)
+## vom 4. Mai 2004* (Stand 8. Februar 2009)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003[^vom_4_mai_2004_stand_1_januar_2009-1],[^vom_4_mai_2004_stand_1_januar_2009-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003[^vom_4_mai_2004_stand_8_februar_2009-1],[^vom_4_mai_2004_stand_8_februar_2009-2]
 
 beschliesst:
 
-[^vom_4_mai_2004_stand_1_januar_2009-1]: GR 2004 403
-[^vom_4_mai_2004_stand_1_januar_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_4_mai_2004_stand_8_februar_2009-1]: GR 2004 403
+[^vom_4_mai_2004_stand_8_februar_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -44,13 +44,15 @@ Geltungsbereich
 
 ### § 3 <a id="art-3"></a>
 
-Rechtsstellung der Gemeinden 2
+2
 
 <sup>2</sup> Sie haben im Rahmen des übergeordneten Rechts auf ihrem Gemeindegebiet hoheitliche Rechtsetzungs- und Entscheidungsbefugnisse.
 
 <sup>3</sup> Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang wird durch die kantonale und die eidgenössische Gesetzgebung bestimmt.
 
-<sup>4</sup> Im Kanton Luzern bestehen die im Anhang aufgeführten Einwohnergemeinden.
+<sup>4</sup> Der Regierungsrat führt die im Kanton Luzern bestehenden Einwohnergemeinden in einer Verordnung auf.[^art_3-1]
+
+[^art_3-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 16).
 
 ### § 4 <a id="art-4"></a>
 
@@ -75,8 +77,6 @@ Organisationskompetenz
 ### 3
 
 #### § 6 <a id="art-6"></a>
-
-Kommunales Organisationsrecht
 
 #### § 7 <a id="art-7"></a>
 
@@ -106,11 +106,11 @@ b. Gemeinde ohne Gemeindeparlament
 
 ### § 9 <a id="art-9"></a>
 
-Politische Planung 4
+4
 
 <sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988[^art_9-1]  durchzuführen.
 
-[^art_9-1]: Eine formulierte Initiative kann vom Gemeinderat redaktionell bereinigt werden. Inhaltliche Änderungen darf er nicht vornehmen. 
+[^art_9-1]: Gemeinden, welche die Grundsätze der WOV für die ganze Verwaltung oder Teile davon anwenden, beachten für jene Teile, die sie nach WOV führen, den Grundsatz der Wirksamkeit. Sie können vom Bruttoprinzip und vom Grundsatz der Spezifikation abweichen. 
 
 ### 5
 
@@ -127,7 +127,7 @@ Wahlen und Sachgeschäfte Die Stimmberechtigten haben bei Wahlen und Sachgeschä
 - 3. Genehmigung der Rechnung sowie der Abrechnungen über Sonder- und Zusatzkredite,
 - 4. Genehmigung folgender Geschäfte, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt: – Erwerb, Veräusserung und Belastung von Grundstücken, – Leistung von Eventualverpflichtungen, – Abschluss von Konzessionsverträgen, – Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften; der im Voranschlag für das laufende Rechnungsjahr eingesetzte Steuerertrag dient als Grundlage bei der Bestimmung der Zuständigkeitsgrenze. d. Veränderungen im Gemeindebestand und im Gemeindegebiet: Beschluss über Veränderungen im Gemeindebestand oder im Gemeindegebiet und Mitwirkung bei der Ausgestaltung der Nebenfolgen.
 
-<sup>4</sup> <sup>SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
+<sup>5</sup> <sup>SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
 
 ### Kontrolle und Steuerung
 
@@ -147,13 +147,11 @@ c. Gemeinde mit Gemeindeparlament
 
 <sup>2</sup> Sie wählen das Gemeindeparlament im Verhältniswahlverfahren nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre, im gleichen Jahr wie den Gemeinderat. Das neu gewählte Gemeindeparlament tritt sein Amt am 1. September nach der Wahl an.
 
-### Nicht übertragbare Befugnisse und fakultatives Referendum
-
 #### § 13 <a id="art-13"></a>
 
 6
 
-– Erwerb, Veräusserung und Belastung von Grundstücken, – Leistung von Eventualverpflichtungen, – Abschluss von Konzessionsverträgen, – Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften.
+d. Genehmigung folgender Finanzgeschäfte, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt: – Erwerb, Veräusserung und Belastung von Grundstücken, – Leistung von Eventualverpflichtungen, – Abschluss von Konzessionsverträgen, – Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften.
 
 ## 3. Gemeinderat
 
@@ -167,23 +165,15 @@ Allgemeine Aufgaben
 
 <sup>3</sup> Er erfüllt alle Aufgaben, die ihm entweder durch die Rechtsordnung zugewiesen werden oder keinem andern Organ der Gemeinde übertragen sind.
 
-### § 15 <a id="art-15"></a>
-
-Organisation
-
-<sup>1</sup> Der Gemeinderat ist eine Kollegialbehörde mit mindestens drei Mitgliedern.
-
-<sup>2</sup> Die Gemeinde bestimmt in der Gemeindeordnung die Mitgliederzahl. Diese hält fest, ob für ein bestimmtes Amt im Gemeinderat eine zusätzliche Wahl notwendig ist. Im Übrigen weist der Gemeinderat seinen Mitgliedern die Ämter selbst zu.
-
-<sup>3</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Organisation des Gemeinderates und legt insbesondere fest: a. die Aufgaben der einzelnen Ämter des Gemeinderates, b. die Geschäfte oder Geschäftsbereiche, für die der Gemeinderat einzelnen Mitgliedern, Ausschüssen des Gemeinderates oder Verwaltungseinheiten der Gemeindeverwaltung selbständige Entscheidungsbefugnisse übertragen kann, c. die Amtsträgerinnen und Amtsträger, die berechtigt sind, in dringenden Fällen die erforderlichen Anordnungen zu erlassen; diese haben dem Gemeinderat umgehend Bericht zu erstatten.
-
-<sup>4</sup> Die Sitzungen des Gemeinderates sind nicht öffentlich.
-
 ### 7
+
+#### § 15 <a id="art-15"></a>
+
+### Wahl
 
 #### § 16 <a id="art-16"></a>
 
-Wahl
+<sup>1</sup> Die Stimmberechtigten wählen den Gemeinderat nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre. Der neu gewählte Gemeinderat tritt sein Amt am 1. September nach der Wahl an. Vorbehalten bleibt § 63.
 
 <sup>2</sup> Die Gemeinde kann in der Gemeindeordnung eine Amtszeitbeschränkung und das Verhältniswahlverfahren vorsehen.
 
@@ -208,8 +198,6 @@ Der Gemeinderat trägt die Gesamtverantwortung für die Gemeindeverwaltung. Er l
 #### § 19 <a id="art-19"></a>
 
 Der Gemeinderat erstellt jährlich einen Finanz- und Aufgabenplan gemäss § 73 und unterbreitet diesen den Stimmberechtigten zur Kenntnisnahme.
-
-### Jahresprogramm und -bericht
 
 #### § 20 <a id="art-20"></a>
 
@@ -247,8 +235,6 @@ a. Rechnungsprüfungsorgan
 
 #### § 23 <a id="art-23"></a>
 
-Grundsätze
-
 ### Aufgaben
 
 #### § 24 <a id="art-24"></a>
@@ -266,8 +252,6 @@ Grundsätze
 <sup>2</sup> Die Gemeindeorgane sind verpflichtet, dem Rechnungsprüfungsorgan zur Erfüllung seiner Aufgaben Auskunft zu geben.
 
 b. Controlling-Kommission
-
-### Aufgaben
 
 #### § 26 <a id="art-26"></a>
 
@@ -303,8 +287,6 @@ b. Gemeindeschreiber oder -schreiberin
 
 #### § 30 <a id="art-30"></a>
 
-Aufgaben
-
 <sup>4</sup> Der Gemeinderat kann dem Gemeindeschreiber oder der Gemeindeschreiberin durch Verordnung abweichende Funktionen übertragen, wenn die rechtsstaatlich und verwaltungstechnisch korrekten Verwaltungsabläufe gewährleistet bleiben.
 
 #### § 31 <a id="art-31"></a>
@@ -335,13 +317,19 @@ Sicherung und Benutzung des Archivguts Für die Sicherung und Benutzung des Arch
 
 ## 7. Gemeinsame Bestimmungen
 
+### § 33a[^art_33a-1] <a id="art-33a"></a>
+
+12
+
+[^art_33a-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 16).
+
+### Unvereinbarkeiten
+
 ### wegen Verwandtschaft und Schwä-
 
 #### § 34 <a id="art-34"></a>
 
-Unvereinbarkeiten 12
-
-c. in der Schulpflege mit einem Amt im Gemeinderat unter Vorbehalt von § 22 Absatz 2, d. im Gemeindeparlament mit einem Amt im Gemeinderat.
+<sup>1</sup> Unvereinbar in einer Person ist ein Amt a. im Rechnungsprüfungsorgan oder in der Controlling-Kommission mit einem Amt im Gemeinderat oder einer Anstellung bei der Gemeinde, b. als Gemeindeschreiber oder -schreiberin mit einem Amt im Gemeinderat, c. in der Schulpflege mit einem Amt im Gemeinderat unter Vorbehalt von § 22 Absatz 2, d. im Gemeindeparlament mit einem Amt im Gemeinderat.
 
 <sup>2</sup> Die Unvereinbarkeiten gemäss Staatsverfassung[^art_34-1] gerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling- Kommission gegenüber dem Gemeinderat.
 
@@ -357,6 +345,10 @@ c. in der Schulpflege mit einem Amt im Gemeinderat unter Vorbehalt von § 22 Abs
 
 <sup>2</sup> Die Gemeinde ist befugt, in einem rechtsetzenden Erlass die Vereidigung ihres Parlamentes und ihrer Schulpflege durch den Regierungsstatthalter oder die Regierungsstatthalterin vorzusehen.
 
+<sup>3</sup> Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt.[^art_35-1]
+
+[^art_35-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 16).
+
 ### Zeichnungsbefugnis
 
 #### § 36 <a id="art-36"></a>
@@ -365,11 +357,13 @@ c. in der Schulpflege mit einem Amt im Gemeinderat unter Vorbehalt von § 22 Abs
 
 <sup>2</sup> Beschlüsse des Gemeinderates sind mindestens von einem Mitglied des Gemeinderates sowie vom Gemeindeschreiber oder von der Gemeindeschreiberin beziehungsweise dessen oder deren Stellvertretung zu unterzeichnen.
 
-### Ausstand
-
 ### 13
 
 #### § 37 <a id="art-37"></a>
+
+b. das Rechnungsprüfungsorgan, die Controlling-Kommission und weitere Kommissionen, c. alle Personen, die bei einem Sachgeschäft in irgendeiner Form mitwirken und auf den Ausgang des Verfahrens Einfluss nehmen können.
+
+<sup>2</sup> Bei Geschäften, welche die ganze Gemeinde oder Teile davon, andere öffentlichrechtliche Organisationen oder eine allgemein umschriebene Mehrheit von Personen betreffen, namentlich bei rechtsetzenden Erlassen, besteht keine Ausstandspflicht.
 
 <sup>3</sup> Ist ein Gemeindeorgan wegen Ausstands oder aus andern Gründen beschlussunfähig, regelt der Regierungsstatthalter oder die Regierungsstatthalterin das weitere Vorgehen. Er oder sie kann anstelle des Organs handeln.
 
@@ -389,7 +383,13 @@ Gegenstand, Form, Unterschriftenzahl
 
 ### § 39 <a id="art-39"></a>
 
-Erwahrung und Behandlung 14
+14
+
+b. Erweist sich die Initiative als gültig, ordnet der Gemeinderat die Abstimmung im Sinn der Absätze 3 bis 5 und nach den Vorschriften des Stimmrechtsgesetzes an.
+
+<sup>3</sup> Stimmt der Gemeinderat einer nicht-formulierten Initiative zu, kann er anstelle der Initiative einen Beschluss zur Abstimmung bringen, der dem Initiativbegehren entspricht.
+
+<sup>4</sup> Eine formulierte Initiative kann vom Gemeinderat redaktionell bereinigt werden. Inhaltliche Änderungen darf er nicht vornehmen.
 
 <sup>5</sup> Der Gemeinderat kann mit der Initiative einen Gegenentwurf zur Abstimmung bringen, der für den gleichen Gegenstand eine abweichende Regelung enthält.
 
@@ -414,8 +414,6 @@ Ist es dem Gemeinderat nicht möglich, eine Gemeindeinitiative fristgemäss zu b
 <sup>1</sup> Für die Einreichung und Erwahrung der Gemeindeinitiativen und die Abstimmungen der Stimmberechtigten gelten die Vorschriften des Stimmrechtsgesetzes.
 
 <sup>2</sup> Über Gemeindeinitiativen wird im gleichen Verfahren (Urnen- oder Versammlungsverfahren) abgestimmt wie über entsprechende Vorlagen des Gemeinderates.
-
-### Vorgehen in Gemeinden mit Gemeindeparlament
 
 ### 15
 
@@ -481,7 +479,7 @@ Gemeindeverband mit mehreren Aufgaben
 
 ### § 50 <a id="art-50"></a>
 
-Organe 17
+17
 
 ### § 51 <a id="art-51"></a>
 
@@ -493,7 +491,7 @@ Statuten
 
 <sup>3</sup> Sofern die Stimmberechtigten Organ sind, ist in den Statuten das Initiativ- und Referendumsrecht gegen Beschlüsse der Delegiertenversammlung vorzusehen und zu regeln.
 
-<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches<sup>12</sup>  über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
+<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches<sup>15</sup>  über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
 
 ### § 52 <a id="art-52"></a>
 
@@ -505,7 +503,7 @@ Gründung und nachträglicher Beitritt
 
 <sup>3</sup> Der nachträgliche Beitritt einer Gemeinde zu einem Gemeindeverband erfolgt durch den Aufnahmebeschluss der Delegiertenversammlung. Die Absätze 1 und 2 finden auf das Beitrittsverfahren sinngemäss Anwendung.
 
-<sup>12</sup> <sup>SR 210</sup> 18
+<sup>15</sup> <sup>SR 210</sup> 18
 
 ### Verpflichtung zum Beitritt oder zur Aufnahme
 
@@ -532,8 +530,6 @@ Gründung und nachträglicher Beitritt
 <sup>2</sup> Die Verbandsgemeinden haften unter sich anteilsmässig nach ihrer Stimmkraft im Gemeindeverband, sofern die Statuten nichts anderes bestimmen.
 
 b. Zweckverband
-
-### Begriff
 
 ### 19
 
@@ -563,13 +559,25 @@ Einleitung des Verfahrens Die Stimmberechtigten oder die Gemeinderäte der betei
 
 ### § 60 <a id="art-60"></a>
 
-Vertrag, rechtsetzender Erlass 20
+20
 
 ### Mitwirkung des Kantons
 
+### 17
+
+### 18
+
 #### § 61 <a id="art-61"></a>
 
-Die in der Verfassung vorgesehenen Mitwirkungsrechte des Kantons bleiben vorbehalten.
+<sup>1</sup> Die in der Verfassung vorgesehenen Mitwirkungsrechte des Kantons bleiben vorbehalten.
+
+<sup>2</sup> Von den Stimmberechtigten der beteiligten Gemeinden beschlossene Vereinigungen und Teilungen von Gemeinden können nicht vor der Genehmigung durch den Kantonsrat in Kraft treten.[^art_61-1]
+
+<sup>3</sup> Der Kantonsrat erteilt die Genehmigung durch Kantonsratsbeschluss. Er verweigert die Genehmigung, wenn die Vereinigung oder die Teilung unzweckmässig ist.
+
+<sup>4</sup> Eine Gemeinde kann dem Kantonsrat einen Antrag auf Vereinigung oder Teilung nach § 74 Absatz 3 der Kantonsverfassung zur Beschlussfassung vorlegen. Der Kantonsrat entscheidet durch Dekret. Können sich die betroffenen Gemeinden bei der weiteren Regelung der Ausgestaltung und der Nebenfolgen der Vereinigung oder Teilung nicht einigen, beschliesst der Kantonsrat diese auf Antrag des Regierungsrates durch Kantonsratsbeschluss.
+
+[^art_61-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 16).
 
 ### Rechtsnachfolge
 
@@ -579,15 +587,9 @@ Die in der Verfassung vorgesehenen Mitwirkungsrechte des Kantons bleiben vorbeha
 
 <sup>2</sup> Bei der Teilung einer Gemeinde regeln die beteiligten Gemeinden die Zuteilung der Rechte und Pflichten sowie des Vermögens mit Aktiven und Passiven der aufzulösenden Gemeinde im Vertrag oder im rechtsetzenden Erlass.
 
-### Amtsdauer der Gemeindeorgane
+### 21
 
 #### § 63 <a id="art-63"></a>
-
-<sup>1</sup> Die Amtsdauer der Gemeindeorgane endet mit der Vereinigung oder der Teilung der Gemeinden.
-
-<sup>2</sup> Die Stimmberechtigten können frühestens mit der Zustimmung zur Vereinigung oder Teilung der Gemeinden die Amtsdauer der von ihnen gewählten Organe bis zum Zeitpunkt der Vereinigung oder Teilung verlängern. Über eine Verlängerung der Amtsdauer des Gemeinderates, des Friedensrichters oder der Friedensrichterin und eines allfälligen Gemeindeparlaments ist bis spätestens 30. Juni des Vorwahljahres zu beschliessen.
-
-<sup>3</sup> Soweit der Gemeinderat für die Wahl von Organen zuständig ist, kann er deren Amtsdauer bis zum Zeitpunkt der Vereinigung oder Teilung verlängern.
 
 ### Wahl der neuen Gemeindeorgane
 
@@ -597,19 +599,37 @@ Die in der Verfassung vorgesehenen Mitwirkungsrechte des Kantons bleiben vorbeha
 
 <sup>2</sup> Für die Bildung der Wahlkreise sind die Verhältnisse nach der Vereinigung oder Teilung massgebend.
 
-### Gemeindebürgerrecht
+### Sitzgarantie
 
-### 21
+#### § 64a[^art_64a-1] <a id="art-64a"></a>
+
+<sup>1</sup> Die Gemeinden können vorsehen, dass beteiligten Gemeinden bei der Wahl der neuen Gemeindeorgane für die erste Amtsdauer nach der Vereinigung oder Teilung ein oder mehrere Sitze garantiert werden.
+
+<sup>2</sup> Der Kantonsrat genehmigt die Regelung des Wahlverfahrens durch Kantonsratsbeschluss.
+
+[^art_64a-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 16).
+
+### Gemeindebürgerrecht
 
 #### § 65 <a id="art-65"></a>
 
-#### § 66 <a id="art-66"></a>
+<sup>1</sup> Bei der Vereinigung wird das Gemeindebürgerrecht der aufgelösten Gemeinden von Gesetzes wegen durch das Bürgerrecht der vereinigten Gemeinde ersetzt.
 
-Verzicht auf Abgaben
+<sup>2</sup> Bei der Teilung einer Gemeinde bestimmen die beteiligten Gemeinden im Vertrag oder im rechtsetzenden Erlass, welches Bürgerrecht an die Stelle des Bürgerrechts der aufgelösten Gemeinden tritt.
+
+### Verzicht auf Abgaben
+
+#### § 66 <a id="art-66"></a>
 
 <sup>1</sup> Für zwingend notwendige und unaufschiebbare Amtshandlungen und Vorkehrungen, die durch die Veränderung im Gemeindebestand veranlasst werden, werden weder Gebühren noch sonstige Abgaben erhoben, noch Auslagen geltend gemacht.
 
 <sup>2</sup> Die Erhebung von Abgaben des eidgenössischen Rechts bleibt vorbehalten.
+
+#### § 66a[^art_66a-1] <a id="art-66a"></a>
+
+22
+
+[^art_66a-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 16).
 
 ## 2. Veränderungen im Gemeindegebiet
 
@@ -631,17 +651,11 @@ Verfahren
 
 ## 1. Allgemeines
 
-### § 69 <a id="art-69"></a>
+### 23
 
-22
+#### § 69 <a id="art-69"></a>
 
-<sup>3</sup> Rechnungsjahr ist das Kalenderjahr. Über Ausnahmen entscheidet der Regierungsrat.
-
-<sup>4</sup> Den Erfordernissen einer konjunktur- und wachstumsgerechten Finanzpolitik ist nach Möglichkeit Rechnung zu tragen.
-
-<sup>5</sup> Gemeinden, welche die Grundsätze der WOV für die ganze Verwaltung oder Teile davon anwenden, beachten für jene Teile, die sie nach WOV führen, den Grundsatz der Wirksamkeit. Sie können vom Bruttoprinzip und vom Grundsatz der Spezifikation abweichen.
-
-### § 70 <a id="art-70"></a>
+#### § 70 <a id="art-70"></a>
 
 Verbände, Anstalten und Körperschaften
 
@@ -665,13 +679,9 @@ Bestandteile der Finanzbuchhaltung
 
 <sup>4</sup> Der Regierungsrat erlässt über die Gestaltung der Finanzbuchhaltung Weisungen. Er entscheidet über Ausnahmen vom Grundsatz gemäss Absatz 3.
 
-### 23
+### § 72 <a id="art-72"></a>
 
-#### § 72 <a id="art-72"></a>
-
-Finanz- und Verwaltungsvermögen
-
-<sup>2</sup> Verwaltungsvermögen sind jene Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die nicht veräussert werden können, ohne diese zu beeinträchtigen.
+24
 
 b. Finanz- und Aufgabenplan
 
@@ -701,15 +711,9 @@ c. Voranschlag
 
 In Gemeinden, die ihren Voranschlag nach dem Modell KORE erstellen, sind für jede Leistungsgruppe oder Leistung die direkten Kosten, die indirekten Kosten sowie die zurechenbaren Erlöse auszuweisen.
 
-### Zusätzliche Erfordernisse für den Voranschlag nach WOV
+### 25
 
 #### § 76 <a id="art-76"></a>
-
-24
-
-b. den Grundauftrag (politischen Leistungsauftrag) und die übergeordneten Ziele, c. Informationen zu allfälligen gewerblichen Leistungen.
-
-<sup>2</sup> Das Globalbudget ist Teil des Leistungsauftrags der betreffenden Verwaltungseinheiten.
 
 <sup>3</sup> In besondern Fällen können auch bewilligte Investitionen im Sinn eines Globalbudgets behandelt werden.
 
@@ -739,15 +743,9 @@ b. den Grundauftrag (politischen Leistungsauftrag) und die übergeordneten Ziele
 
 d. Kredite
 
-### Begriff des Kredits und Grundsätze
-
-### 25
-
 #### § 80 <a id="art-80"></a>
 
-<sup>3</sup> Kredite sind für den Zweck zu verwenden, für den sie bewilligt wurden. Nicht beanspruchte Kredite verfallen.
-
-<sup>4</sup> Kredite werden als Voranschlags-, Nachtrags-, Sonder- oder Zusatzkredite gesprochen.
+26
 
 ### Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgabe
 
@@ -767,13 +765,9 @@ d. Kredite
 
 <sup>3</sup> In den dafür vorgesehenen Fällen kann der Voranschlagskredit auch als Globalbudget bewilligt werden. Das Globalbudget ist der ausgewiesene Saldo zwischen Aufwand und Ertrag je Leistungsgruppe oder Leistung und muss verbindlich eingehalten werden.
 
-### Nachtragskredite
+### 27
 
 #### § 83 <a id="art-83"></a>
-
-26
-
-<sup>4</sup> Die Gemeinde kann die in Absatz 3 vorgesehenen Prozentsätze in einem rechtsetzenden Erlass ändern.
 
 ### Sonderkredite
 
@@ -791,31 +785,31 @@ d. Kredite
 
 <sup>1</sup> Reicht ein Sonderkredit nicht aus, ist den Stimmberechtigten unter Vorbehalt von Absatz 2 rechtzeitig ein Zusatzkredit zu beantragen.
 
-<sup>2</sup> Zusatzkredite brauchen nicht verlangt zu werden a. für teuerungsbedingten Mehraufwand und teuerungsbedingte Mehrausgaben, b. für gebundenen Aufwand und gebundene Ausgaben, c. für freibestimmbaren, nicht voraussehbaren Aufwand und freibestimmbare, nicht voraussehbare Ausgaben, die den Sonderkredit je bis zu zehn Prozent der bewilligten Kreditsumme, höchstens jedoch 250000 Franken, überschreiten.
+<sup>2</sup> Zusatzkredite brauchen nicht verlangt zu werden a. für teuerungsbedingten Mehraufwand und teuerungsbedingte Mehrausgaben, b. für gebundenen Aufwand und gebundene Ausgaben, c. für freibestimmbaren, nicht voraussehbaren Aufwand und freibestimmbare, nicht voraussehbare Ausgaben, die den Sonderkredit je bis zu zehn Prozent der bewilligten Kreditsumme, höchstens jedoch 250 000 Franken, überschreiten.
 
 <sup>3</sup> Die Gemeinde kann den in Absatz 2c vorgesehenen Ansatz in einem rechtsetzenden Erlass ändern.
 
 e. Rechnungsablage
 
-### Allgemeines
-
 #### § 86 <a id="art-86"></a>
 
-27
+28
 
-b. die Bestände von Fonds, Stiftungen und Legaten, die durch den Gemeinderat verwaltet werden, c. die Leasing-, Bürgschafts- und andern Eventualverpflichtungen, d. die zugesicherten Gemeindebeiträge, e. die Entwicklung der Finanzkennzahlen.
+d. die zugesicherten Gemeindebeiträge, e. die Entwicklung der Finanzkennzahlen.
 
 <sup>3</sup> Die Aktiven und die Passiven, insbesondere die Grundstücke, die Wertschriften, das Fremdkapital und die Rückstellungen, sind in Form besonderer Übersichten zu belegen, soweit sich deren Zusammensetzung nicht bereits aus der Bestandesrechnung ergibt.
 
 <sup>4</sup> Gemeinden, die den Voranschlag und die Rechnung nach dem HRM führen, haben bei der Rechnungsablage zusätzlich die Angaben aus der Kostenrechnung anzufügen.
 
+### Rechnungsablage in Gemeinden mit WOV
+
 #### § 87 <a id="art-87"></a>
 
-Rechnungsablage in Gemeinden mit WOV In Gemeinden, welche ihre ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV führen, enthält die Rechnung für die betreffenden Verwaltungseinheiten zusätzlich folgende Angaben: a. die Globalrechnung je Leistungsgruppe beziehungsweise Leistung, die Gemeindebeiträge und die Investitionen, b. Informationen über die Erfüllung des Grundauftrags der betreffenden Verwaltungseinheiten und die erreichten übergeordneten Ziele, c. Informationen zu allfälligen gewerblichen Leistungen.
+In Gemeinden, welche ihre ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV führen, enthält die Rechnung für die betreffenden Verwaltungseinheiten zusätzlich folgende Angaben: a. die Globalrechnung je Leistungsgruppe beziehungsweise Leistung, die Gemeindebeiträge und die Investitionen, b. Informationen über die Erfüllung des Grundauftrags der betreffenden Verwaltungseinheiten und die erreichten übergeordneten Ziele, c. Informationen zu allfälligen gewerblichen Leistungen.
+
+### Bewertung und Abschreibung der Aktiven
 
 #### § 88 <a id="art-88"></a>
-
-Bewertung und Abschreibung der Aktiven
 
 <sup>1</sup> Das Finanzvermögen ist höchstens zum Beschaffungs- oder Herstellungswert zu bilanzieren, zum Verkehrswert dann, wenn dieser tiefer ist. Buchmässige Aufwertungen von Finanzvermögen sind unzulässig. Über Ausnahmen entscheidet der Regierungsrat.
 
@@ -825,39 +819,41 @@ Bewertung und Abschreibung der Aktiven
 
 <sup>4</sup> Jeder zu aktivierende Aufwandüberschuss ist linear in zehn Jahren zulasten der Laufenden Rechnung abzuschreiben. Der Bilanzfehlbetrag darf insgesamt einen Drittel des ordentlichen Ertrags der Gemeindesteuern nicht übersteigen.
 
-<sup>5</sup> Übersteigt der aktivierte Bilanzfehlbetrag einen Drittel des ordentlichen Ertrags der Gemeindesteuern, ist die Differenz im nächstfolgenden Voranschlag vollumfänglich als zusätzliche Abschreibung zu berücksichtigen. 28
+<sup>5</sup> Übersteigt der aktivierte Bilanzfehlbetrag einen Drittel des ordentlichen Ertrags der Gemeindesteuern, ist die Differenz im nächstfolgenden Voranschlag vollumfänglich als zusätzliche Abschreibung zu berücksichtigen.
 
-### Rechnungsüberschüsse
+### 29
 
 #### § 89 <a id="art-89"></a>
-
-<sup>1</sup> Aufwandüberschüsse sind dem Eigenkapital zu belasten. Ist kein solches vorhanden, sind sie als Bilanzfehlbetrag zu aktivieren.
 
 <sup>2</sup> Ertragsüberschüsse sind zur Abtragung des Bilanzfehlbetrags zu verwenden. Ist kein solcher vorhanden, ist Verwaltungsvermögen zusätzlich abzuschreiben, frei verfügbares Eigenkapital zu bilden oder es sind Vorfinanzierungen zu tätigen.
 
 <sup>3</sup> Der Gemeinderat stellt einen Antrag für die Verwendung des Ertragsüberschusses.
 
-### Vermögensanlage und Vermögensverwaltung
-
 #### § 90 <a id="art-90"></a>
 
-Die Vermögensanlage und die Vermögensverwaltung obliegen unter Vorbehalt der Befugnisse der Stimmberechtigten dem Gemeinderat. Die Vermögensanlage umfasst sämtliche Veränderungen in der Zusammensetzung des Finanzvermögens.
+Vermögensanlage und Vermögensverwaltung Die Vermögensanlage und die Vermögensverwaltung obliegen unter Vorbehalt der Befugnisse der Stimmberechtigten dem Gemeinderat. Die Vermögensanlage umfasst sämtliche Veränderungen in der Zusammensetzung des Finanzvermögens.
 
 f. Finanzkennzahlen und Gemeindefinanzstatistik
 
-### Finanzkennzahlen
-
 #### § 91 <a id="art-91"></a>
+
+Finanzkennzahlen
 
 <sup>1</sup> Der Regierungsrat legt in Zusammenarbeit mit dem Verband Luzerner Gemeinden die für die Gemeinden massgeblichen Finanzkennzahlen fest.
 
 <sup>2</sup> Er legt in Zusammenarbeit mit dem Verband Luzerner Gemeinden für alle Finanzkennzahlen Bandbreiten fest, innerhalb deren eine gesunde Entwicklung des Finanzhaushalts sicherzustellen ist.
 
-### Gemeindefinanzstatistik
-
-### 29
+### berechnet die Finanzkennzahlen und veröffentlicht sie in
 
 #### § 92 <a id="art-92"></a>
+
+Gemeindefinanzstatistik
+
+<sup>1</sup> Die Lustat Statistik Luzern[^art_92-1] der Gemeindefinanzstatistik.
+
+<sup>2</sup> Die Gemeinden sind verpflichtet, der Lustat Statistik Luzern die dafür notwendigen Daten zu übermitteln.
+
+[^art_92-1]: Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt. 
 
 ## 3. Verfahren
 
@@ -865,11 +861,11 @@ a. Verfahren beim Voranschlag
 
 ### § 93 <a id="art-93"></a>
 
-Beschluss des Voranschlags und Festsetzung des Steuerfusses Über den Voranschlag und den Steuerfuss für das kommende Jahr ist jährlich bis spätestens Ende Dezember zu beschliessen.
+30
 
-### § 94 <a id="art-94"></a>
+### Ablehnung des Voranschlags oder des beantragten Steuerfusses
 
-Ablehnung des Voranschlags oder des beantragten Steuerfusses
+#### § 94 <a id="art-94"></a>
 
 <sup>1</sup> Wird der Voranschlag oder der beantragte Steuerfuss abgelehnt, legt der Gemeinderat bis spätestens Ende März des Voranschlagsjahres einen überarbeiteten Voranschlag oder einen neuen Antrag für den Steuerfuss vor.
 
@@ -879,13 +875,15 @@ Ablehnung des Voranschlags oder des beantragten Steuerfusses
 
 b. Verfahren bei der Rechnungsablage
 
-### § 95 <a id="art-95"></a>
+### Genehmigung der Rechnung
 
-Genehmigung der Rechnung Der Gemeinderat legt die Rechnung jährlich spätestens im Juni zur Genehmigung vor.
+#### § 95 <a id="art-95"></a>
 
-### § 96 <a id="art-96"></a>
+Der Gemeinderat legt die Rechnung jährlich spätestens im Juni zur Genehmigung vor.
 
-Nichtgenehmigung der Rechnung
+### Nichtgenehmigung der Rechnung
+
+#### § 96 <a id="art-96"></a>
 
 <sup>1</sup> Wird die Rechnung nicht genehmigt, legt der Gemeinderat eine bereinigte und vom Rechnungsprüfungsorgan erneut geprüfte Rechnung vor.
 
@@ -893,19 +891,19 @@ Nichtgenehmigung der Rechnung
 
 c. Rechnungsablage über Sonder- und Zusatzkredite
 
-### § 97 <a id="art-97"></a>
+### Abrechnungspflicht und Genehmigung
 
-Abrechnungspflicht und Genehmigung 30
+#### § 97 <a id="art-97"></a>
+
+<sup>1</sup> Die Abrechnungen über Sonder- und Zusatzkredite sind den Stimmberechtigten in der Regel spätestens zwei Jahre nach Vollendung des Werks zu unterbreiten.
 
 <sup>2</sup> Wird der Kredit bei der Bewilligung in seiner Höhe definitiv und abschliessend festgelegt, ist keine Abrechnung vorzulegen.
 
 <sup>3</sup> Auf eine separate Rechnungsablage kann verzichtet werden, wenn die Abwicklung des Kredits in einem Rechnungsjahr erfolgt und sich die Kreditbeanspruchung aus der Rechnung der Gemeinde ergibt.
 
-### § 98 <a id="art-98"></a>
+### 31
 
-Nichtgenehmigung der Abrechnung
-
-<sup>1</sup> Wird die Abrechnung nicht genehmigt, legt der Gemeinderat eine bereinigte und vom Rechnungsprüfungsorgan geprüfte Abrechnung vor.
+#### § 98 <a id="art-98"></a>
 
 <sup>2</sup> Wird die Genehmigung wiederum verweigert, unterbreitet der Gemeinderat die Abrechnung dem Regierungsrat zur Genehmigung.
 
@@ -923,19 +921,17 @@ Zweck
 
 <sup>3</sup> Die kantonale Aufsicht ist ein Instrument zur Durchsetzung der Mindestanforderungen in der Gemeinde. Erfüllt eine Gemeinde die Mindestanforderungen nicht rechtzeitig selber, sorgt der Kanton mit aufsichtsrechtlichen Massnahmen für die Behebung der Mängel.
 
-### 31
-
-#### § 100 <a id="art-100"></a>
+### § 100 <a id="art-100"></a>
 
 Geltungsbereich
 
-### Dokumentationspflicht
+<sup>1</sup> Der kantonalen Aufsicht unterstehen: a. die Gemeinden, ausgenommen Kirchgemeinden, die einer Landeskirche unterstellt sind, b. die Gemeindeverbände.
 
-#### § 101 <a id="art-101"></a>
+<sup>2</sup> Die Vorschriften über die Gemeindeorgane gelten sinngemäss für die Verbandsorgane.
 
-Die Gemeinde reicht dem Regierungsstatthalter oder der Regierungsstatthalterin folgende Unterlagen ein:[^art_101-1] a. organisationsrechtliche Unterlagen: Gemeindeordnung und Beschreibung des Controlling-Systems der Gemeindeverwaltung, b. Planungsunterlagen: Voranschlag, Jahresprogramm, Finanz- und Aufgabenplan, c. Kontrollunterlagen: Rechnung samt Verhandlungsprotokoll und Jahresbericht, Berichte des Rechnungsprüfungsorgans mit den Revisionsunterlagen sowie Berichte der allfälligen Controlling-Kommission.
+### § 101 <a id="art-101"></a>
 
-[^art_101-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+32
 
 ### Prüfungsumfang
 
@@ -949,19 +945,21 @@ Die Gemeinde reicht dem Regierungsstatthalter oder der Regierungsstatthalterin f
 
 #### § 103 <a id="art-103"></a>
 
-32
+<sup>1</sup> Eine aufsichtsrechtliche Massnahme kann verfügt werden, wenn eine Gemeinde die Mindestanforderungen nicht erfüllt.
+
+<sup>2</sup> Aufsichtsrechtliche Massnahmen sind a. Weisungen an ein Gemeindeorgan, ausgenommen an die Stimmberechtigten, b. die ersatzweise Anordnung eines Beschlusses oder einer Handlung eines Gemeindeorgans, c. die Amtsenthebung, d. der Entzug der Selbstverwaltung und die Einsetzung einer kantonalen Verwaltung, deren Aufgaben vom Regierungsrat umschrieben werden.
+
+### Aufsichtsorgane, Zuständigkeiten
 
 #### § 104 <a id="art-104"></a>
-
-Aufsichtsorgane, Zuständigkeiten
 
 <sup>1</sup> Kantonale Aufsichtsorgane sind der Regierungsstatthalter oder die Regierungsstatthalterin und der Regierungsrat.
 
 <sup>2</sup> Der Regierungsrat kann alle aufsichtsrechtlichen Massnahmen gemäss § 103 Absatz 2 verfügen. Der Regierungsstatthalter oder die Regierungsstatthalterin ist für den Erlass von Weisungen zuständig.
 
-#### § 105 <a id="art-105"></a>
+### 33
 
-Fachaufsicht Die in den Spezialgesetzen vorgesehene Fachaufsicht bleibt vorbehalten.
+#### § 105 <a id="art-105"></a>
 
 ## 2. Verfahren
 
@@ -979,7 +977,9 @@ Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin
 
 ### § 107 <a id="art-107"></a>
 
-Verfahren vor dem Regierungsrat 33
+Verfahren vor dem Regierungsrat
+
+<sup>1</sup> Der Regierungsrat kann das Verfahren einstellen, an den Regierungsstatthalter oder die Regierungsstatthalterin zur Erledigung zurückweisen, weitere Sachverhaltsabklärungen anordnen oder eine aufsichtsrechtliche Massnahme verfügen.
 
 <sup>2</sup> Der Regierungsrat kann das Justiz- und Sicherheitsdepartement mit der Klärung des Sachverhalts beauftragen und falls notwendig eine Administrativuntersuchung anordnen.
 
@@ -987,9 +987,7 @@ Verfahren vor dem Regierungsrat 33
 
 ### § 108 <a id="art-108"></a>
 
-Amtsenthebung
-
-<sup>1</sup> Hat eine von den Stimmberechtigten auf Amtsdauer gewählte Person schwere oder wiederholte strafbare Handlungen oder Amtspflichtverletzungen begangen, sodass ihr Verbleiben im Amt mit den öffentlichen Interessen unvereinbar ist, kann sie der Regierungsrat vorläufig im Amt einstellen oder ihres Amtes entheben.
+34
 
 <sup>2</sup> Bei der Amtsenthebung einer Person, die im Mehrheitswahlverfahren gewählt wurde, setzt der Gemeinderat eine ausserordentliche Neuwahl für den Rest der Amtsdauer an. Für Personen, die im Verhältniswahlverfahren gewählt wurden, bestimmt er die Ersatzperson nach den Regeln für die Nationalratswahlen.
 
@@ -1007,27 +1005,19 @@ Gemeindebeschwerde
 
 <sup>5</sup> Mit der Gemeindebeschwerde können gerügt werden: a. die unrichtige oder unvollständige Feststellung eines Sachverhalts, b. die unrichtige Rechtsanwendung, einschliesslich der Überschreitung und des Missbrauchs des Ermessens.
 
-<sup>6</sup> Im Übrigen ist das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 sinngemäss anwendbar. Die Verwaltungsgerichtsbeschwerde ist unzulässig. 34
+<sup>6</sup> Im Übrigen ist das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 sinngemäss anwendbar. Die Verwaltungsgerichtsbeschwerde ist unzulässig.
 
 ## VIII. Schlussbestimmungen
 
-### . Die Bestimmungen über die Veränderungen
+### 35
 
 #### § 110 <a id="art-110"></a>
 
-Erlass einer Gemeindeordnung
+bildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
 
-<sup>1</sup> Jede Einwohnergemeinde und die christkatholische Kirchgemeinde erlassen spätestens auf den 1. Januar 2008 eine Gemeindeordnung im Sinn dieses Gesetzes.
-
-<sup>2</sup> Kommt eine Gemeinde dieser Verpflichtung nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen und Regelungen. Der Gemeinderat ist vor entsprechenden Anordnungen anzuhören. Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist unzulässig.
-
-<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962[^art_110-1] im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
-
-[^art_110-1]: G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+### Landeskirchen
 
 #### § 111 <a id="art-111"></a>
-
-Landeskirchen
 
 <sup>1</sup> Die Landeskirchen haben ihre gesetzlichen Grundlagen spätestens auf den 31. Dezember 2007 an dieses Gesetz anzupassen. Der Regierungsrat kann in begründeten Fällen die Frist erstrecken.
 
@@ -1037,11 +1027,13 @@ Landeskirchen
 
 [^art_112-1]: Aufgehoben durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
-### 35
+### Statuten der Gemeinde- und der Zweckverbände
 
 #### § 113 <a id="art-113"></a>
 
-Statuten der Gemeinde- und der Zweckverbände
+<sup>1</sup> Die Gemeinde- und die Zweckverbände haben ihre Statuten spätestens auf den 1. Januar 2008 anzupassen.
+
+<sup>2</sup> Solange und soweit die Statuten noch nicht angepasst und in Kraft getreten sind, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962. Die Bestimmungen über den Finanzhaushalt treten sofort in Kraft.
 
 ### Einführung der Anlagebuchhaltung und des Kostenausweises
 
@@ -1057,76 +1049,58 @@ Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Verein
 
 [^art_115-1]: G 2003 265 (SRL Nr. 156)
 
-### Änderung von Erlassen
-
 #### § 116 <a id="art-116"></a>
 
 36
+
+b. Stimmrechtsgesetz vom 25. Oktober 1988<sup>29</sup> , c. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>30</sup> , d. Gemeindegesetz vom 9. Oktober 1962 ,
+
+<sup>31</sup>
+
+e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>32</sup> , f. Beurkundungsgesetz vom 18. September 1973 ,
+
+<sup>33</sup>
+
+g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>34</sup> , h. Gesetz über die Volksschulbildung vom 22. März 1999 ,
+
+<sup>35</sup>
+
+i. Gesetz über die Schulzahnpflege vom 15. Mai 1946 <sup>36</sup> , j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 <sup>37</sup> , k. Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996 <sup>38</sup> , l. Sozialhilfegesetz vom 24. Oktober 1989 <sup>39</sup> .
 
 #### § 117 <a id="art-117"></a>
 
 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>32</sup>
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>40</sup>
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>33</sup>
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>41</sup>
 
 Luzern, 4. Mai 2004
 
 Im Namen des Grossen Rates Der Präsident: Hans Lustenberger Der Staatsschreiber: Viktor Baumeler
 
-<sup>32</sup> <sup>Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft</sup> (K 2004 2202).
+<sup>29</sup> <sup>SRL Nr. 10</sup>
 
-<sup>33</sup> <sup>Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).</sup> 37
+<sup>30</sup> <sup>SRL Nr. 40</sup>
 
-Anhang<sup>34</sup>
+<sup>31</sup> <sup>G XVI 273 (SRL Nr. 150)</sup>
 
-## Die Einwohnergemeinden des Kantons Luzern (§ 3)
+<sup>32</sup> <sup>SRL Nr. 187</sup>
 
-Amt Luzern
+<sup>33</sup> <sup>SRL Nr. 255</sup>
 
-| Adligenswil | Greppen | Luzern | Schwarzenberg |
-|---|---|---|---|
-| Buchrain | Honau | Malters | Udligenswil |
-| Dierikon | Horw | Meggen | Vitznau |
-| Ebikon | Kriens | Meierskappel | Weggis |
-| Gisikon | Littau | Root |
+<sup>34</sup> <sup>SRL Nr. 260</sup>
 
-Amt Hochdorf
+<sup>35</sup> <sup>SRL Nr. 400a</sup>
 
-| Aesch | Gelfingen | Mosen | Schongau |
-|---|---|---|---|
-| Altwis | Hämikon | Müswangen | Sulz |
-| Ballwil | Hitzkirch | Rain |
-| Emmen | Hochdorf | Retschwil |
-| Ermensee | Hohenrain | Römerswil |
-| Eschenbach | Inwil | Rothenburg |
+<sup>36</sup> <sup>SRL Nr. 546</sup>
 
-Amt Sursee
+<sup>37</sup> <sup>SRL Nr. 770</sup>
 
-| Beromünster | Hildisrieden | Oberkirch | Sempach |
-|---|---|---|---|
-| Büron | Knutwil | Pfeffikon | Sursee |
-| Buttisholz | Mauensee | Rickenbach | Triengen |
-| Eich | Neudorf | Ruswil | Winikon |
-| Geuensee | Neuenkirch | Schenkon | Wolhusen |
-| Grosswangen | Nottwil | Schlierbach |
+<sup>38</sup> <sup>SRL Nr. 775</sup>
 
-Amt Willisau
+<sup>39</sup> <sup>SRL Nr. 892</sup>
 
-| Alberswil | Ettiswil | Menznau | Schötz |
-|---|---|---|---|
-| Altbüron | Fischbach | Nebikon | Ufhusen |
-| Altishofen | Gettnau | Ohmstal | Wauwil |
-| Dagmersellen | Grossdietwil | Pfaffnau | Wikon |
-| Ebersecken | Hergiswil | Reiden | Willisau |
-| Egolzwil | Luthern | Roggliswil | Zell |
+<sup>40</sup> <sup>Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft</sup> (K 2004 2202).
 
-Amt Entlebuch
-
-| Doppleschwand | Flühli | Romoos |
-|---|---|---|
-| Entlebuch | Hasle | Schüpfheim |
-| Escholzmatt | Marbach | Werthenstein |
-
-<sup>34</sup> <sup>Fassung gemäss Änderung vom 3. Dezember 2007, in Kraft seit dem 1. Januar 2009 (G 2008 101).</sup>
+<sup>41</sup> <sup>Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).</sup>
