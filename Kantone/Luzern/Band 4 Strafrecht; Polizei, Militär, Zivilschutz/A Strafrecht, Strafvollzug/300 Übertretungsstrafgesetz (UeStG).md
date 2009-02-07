@@ -4,46 +4,39 @@ nr: "300"
 title: "Übertretungsstrafgesetz"
 short: "UeStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/300"
-version_date: "2008-01-01"
+version_date: "2009-02-08"
 type: "Gesetz"
 adopted: "1976-09-14"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 300 Übertretungsstrafgesetz 
+## Nr. 300 Übertretungsstrafgesetz 
 
-## (Stand 1. Januar 2008) vom 14. September 1976*
+## vom 14. September 1976 * (Stand 8. Februar 2009)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Art. 335 Ziff. 1 Abs. 1 und 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^stand_1_januar_2008-1] , nach Einsicht in die Botschaft des Regierungsrates vom 2. Februar 1976
+nach Einsicht in die Botschaft des Regierungsrates vom 2. Februar 1976[^vom_14_september_1976_stand_8_februar_20-1],[^vom_14_september_1976_stand_8_februar_20-2] beschliesst:
 
-beschliesst:
-
-[^stand_1_januar_2008-1]: SR 311.0
+[^vom_14_september_1976_stand_8_februar_20-1]: GR 1976 172
+[^vom_14_september_1976_stand_8_februar_20-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeine Bestimmungen
 
-### , 2
-
-#### § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
 Verhältnis zum StGB Die allgemeinen Bestimmungen des StGB finden auf die nach dem kantonalen Strafrecht strafbaren Tatbestände unter Vorbehalt der nachstehenden Vorschriften Anwendung.
 
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
 Vorsatz und Fahrlässigkeit Die nach dem kantonalen Recht unter Strafe gestellten Übertretungen sind auch strafbar, wenn sie fahrlässig begangen werden, sofern nicht nach dem Sinn der Vorschrift nur die vorsätzliche Begehung strafbar sein soll.
 
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
 2
 
-<sup>3</sup> Enthalten behördliche Erlasse nur eine allgemeine Strafandrohung, ist die Strafe Busse.[^art_3-1]
-
-[^art_3-1]: Fassung gemäss Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
-
-#### § 4 <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
 Gemeindestrafrecht
 
@@ -55,30 +48,33 @@ Gemeindestrafrecht
 
 [^art_4-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-#### § 5 [^art_5-1] <a id="art-5"></a>
+### .
 
-[^art_5-1]: Aufgehoben durch Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+#### § 5 <a id="art-5"></a>
+
+Ordnungsbussen
+
+<sup>6</sup>
+
+<sup>1</sup> Der Regierungsrat bestimmt, bei welchen geringfügigen Übertretungen die Polizeiorgane Ordnungsbussen erheben dürfen, wenn der Fehlbare damit einverstanden ist.
+
+<sup>2</sup> Er bestimmt, wie hoch die Bussen für die einzelnen Übertretungen sind und welches Verfahren anzuwenden ist. Die Höchstgrenze der Ordnungsbussen entspricht derjenigen des Ordnungsbussengesetzes vom 24. Juni 1970[^art_5-1]
+
+<sup>3</sup> Die Ordnungsbussen nach dem Ordnungsbussengesetz bleiben vorbehalten.
+
+[^art_5-1]: SR 741.03
 
 ## II. Die einzelnen Übertretungen
 
 ## 1. Übertretungen gegen Leib und Leben
 
-### fällt.
+### 3
 
 #### § 6 <a id="art-6"></a>
 
-Vernachlässigung von Aufsicht und Pflege
+#### § 7[^art_7-1] <a id="art-7"></a>
 
-<sup>1</sup> Wer eine ihm anvertraute, hilfsbedürftige Person vernachlässigt, wird mit Busse[^art_6-1] bestraft, wenn die Tat nicht unter die Art. 134 und 219 StGB[^art_6-2]
-
-<sup>2</sup> Der Richter verständigt die Vormundschaftsbehörde.
-
-[^art_6-1]: Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde in den §§ 6–13, 15, 17, 18, 20–26, 29 und 31–35 der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
-[^art_6-2]: SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-### 3
-
-#### § 7 <a id="art-7"></a>
+[^art_7-1]: Aufgehoben durch Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 19).
 
 ## 2. Übertretungen gegen das Vermögen
 
@@ -86,9 +82,11 @@ Vernachlässigung von Aufsicht und Pflege
 
 Verunreinigungen fremden Eigentums
 
-<sup>1</sup> Wer unbefugt auf öffentlichem oder privatem Eigentum Zeichen, Inschriften oder Plakate anbringt, wer öffentliches oder privates Eigentum verunreinigt oder verunstaltet, wird mit Busse bestraft.
+<sup>1</sup> Wer unbefugt auf öffentlichem oder privatem Eigentum Zeichen, Inschriften oder Plakate anbringt oder anbringen lässt, wer öffentliches oder privates Eigentum verunreinigt oder verunstaltet, namentlich durch das Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen, wird mit Busse bestraft.[^art_8-1]
 
 <sup>2</sup> Die Verletzung privaten Eigentums wird nur auf Antrag verfolgt.
+
+[^art_8-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 19).
 
 ## 3. Übertretungen gegen die Sicherheit
 
@@ -108,11 +106,17 @@ Vermummung
 
 ### § 10 <a id="art-10"></a>
 
-Stempel Wer behördliche oder Firmenstempel ohne Berechtigung bestellt oder bestellen lässt, wird mit Busse bestraft.
+4
 
 ### § 11 <a id="art-11"></a>
 
-4
+Verbrecherwerkzeug
+
+<sup>1</sup> Wer Waffen, Werkzeuge oder Geräte, von denen er weiss oder annehmen muss, dass sie zur Begehung eines Verbrechens bestimmt sind, herstellt, herstellen lässt, in Gewahrsam hat, verwahren lässt oder einem andern überlässt, wird mit Busse bestraft.
+
+<sup>2</sup> …[^art_11-1]
+
+[^art_11-1]: Aufgehoben durch Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
 ### § 12 <a id="art-12"></a>
 
@@ -140,17 +144,17 @@ Aufforderung zu Vergehen und Ungehorsam Wer öffentlich zu Vergehen oder Ungehor
 
 ### § 16[^art_16-1] <a id="art-16"></a>
 
-Falscher Alarm Wer vorsätzlich durch falsche Meldung Medizinalpersonen oder Geistliche alarmiert, wird mit Busse bestraft.
-
-[^art_16-1]: Fassung gemäss Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
-
-### § 17 <a id="art-17"></a>
-
-Missbrauch von Läutwerken und Alarmvorrichtungen Wer Läutwerke oder Alarmvorrichtungen zur Beunruhigung oder Belästigung missbraucht, wird auf Antrag mit Busse bestraft.
+[^art_16-1]: Aufgehoben durch Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 19).
 
 ### 5
 
+#### § 17 <a id="art-17"></a>
+
+### Ruhestörung und unanständiges Benehmen
+
 #### § 18 <a id="art-18"></a>
+
+Wer durch Lärm oder groben Unfug die Nachtruhe stört, wer sich öffentlich in einer Sitte und Anstand grob verletzenden Weise aufführt, wird mit Busse bestraft.
 
 ### Trunkenheit
 
@@ -189,6 +193,8 @@ Wer der Aufforderung eines Polizeibeamten, ihm Nothilfe zu leisten, nicht nachko
 #### § 24 <a id="art-24"></a>
 
 6
+
+<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
 #### § 25 <a id="art-25"></a>
 
@@ -281,18 +287,20 @@ Genehmigung und Bereinigung von Gemeindestrafrecht[^art_36-1]
 
 #### § 38 <a id="art-38"></a>
 
-Änderung der Strafprozessordnung Das Gesetz über die Strafprozessordnung vom 3. Juni 1957<sup>21</sup>  wird wie folgt ergänzt:
+Änderung der Strafprozessordnung Das Gesetz über die Strafprozessordnung vom 3. Juni 1957<sup>24</sup>  wird wie folgt ergänzt:
 
-§ 230 Abs. 3 (neu): 3(Für die Kosten dieser Massnahme gilt § 299.
+§ 230 Abs. 3 (neu):
+
+<sup>3</sup> Für die Kosten dieser Massnahme gilt § 299.
 
 #### § 39 <a id="art-39"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Referendum<sup>22</sup> .
+Inkrafttreten Das Gesetz tritt am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Referendum<sup>25</sup> .
 
 Luzern, 14. September 1976
 
 Im Namen des Grossen Rates Der Präsident: Hans Hägi Die Sekretäre: Heinz Brönnimann, Kurt Stalder
 
-<sup>21</sup> <sup>SRL Nr. 305</sup>
+<sup>24</sup> <sup>SRL Nr. 305</sup>
 
-<sup>22</sup> <sup>Das Übertretungsstrafgesetz wurde am 18. September 1976 im Kantonsblatt veröffentlicht</sup> (K 1976 1065). Die Referendumsfrist lief am 17. November 1976 unbenützt ab (K 1976 1326).
+<sup>25</sup> <sup>Das Übertretungsstrafgesetz wurde am 18. September 1976 im Kantonsblatt veröffentlicht</sup> (K 1976 1065). Die Referendumsfrist lief am 17. November 1976 unbenützt ab (K 1976 1326).
