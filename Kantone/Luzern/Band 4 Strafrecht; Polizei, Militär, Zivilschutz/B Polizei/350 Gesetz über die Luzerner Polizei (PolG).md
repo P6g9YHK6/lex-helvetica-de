@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2008-08-01"
+version_date: "2009-02-08"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -13,22 +13,22 @@ source_format: "pdf"
 
 # Nr. 350 Gesetz über die Kantonspolizei 
 
-## vom 27. Januar 1998* (Stand 1. August 2008)
+## vom 27. Januar 1998* (Stand 8. Februar 2009)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_1_august_2008-1],[^vom_27_januar_1998_stand_1_august_2008-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_8_februar_2009-1],[^vom_27_januar_1998_stand_8_februar_2009-2]
 
 beschliesst:
 
-[^vom_27_januar_1998_stand_1_august_2008-1]: GR 1997 876
-[^vom_27_januar_1998_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_27_januar_1998_stand_8_februar_2009-1]: GR 1997 876
+[^vom_27_januar_1998_stand_8_februar_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines
 
 ### § 1 <a id="art-1"></a>
 
-Aufgaben 2
+2
 
 <sup>3</sup> Der Regierungsrat kann der Kantonspolizei durch Verordnung weitere Aufgaben zuweisen.
 
@@ -60,8 +60,6 @@ Die Kantonspolizei informiert die Öffentlichkeit unter Vorbehalt der Bestimmung
 
 <sup>2</sup> Sie kann Daten im Rahmen der Zusammenarbeit mit Polizeiorganen anderer Gemeinwesen und mit staatlichen Institutionen erheben, bearbeiten und weitergeben. Daten dürfen nur weitergegeben werden, wenn dies zur Erfüllung der gesetzlichen Aufgaben der Informationsempfängerinnen und -empfänger erforderlich ist.
 
-### Abrufverfahren
-
 ### 3
 
 #### § 4a[^art_4a-1] <a id="art-4a"></a>
@@ -87,7 +85,7 @@ Grundsatz
 
 ### § 6 <a id="art-6"></a>
 
-Störerprinzip 4
+4
 
 ### Polizeilicher Notstand
 
@@ -121,8 +119,6 @@ Die Kantonspolizei trifft zur Erfüllung ihres Auftrags die Massnahmen nach Mass
 
 <sup>3</sup> Leistet eine Person einer Vorladung ohne hinreichenden Grund nicht Folge und wurde sie schriftlich auf die Möglichkeit der Vorführung hingewiesen, kann die Kantonspolizei sie vorführen.
 
-### Ausschreibung
-
 ### 5
 
 #### § 11 <a id="art-11"></a>
@@ -149,27 +145,27 @@ Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht b
 
 [^art_13-1]: Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-### Durchsuchung von Personen
-
 #### § 14 <a id="art-14"></a>
 
 6
 
-c. der begründete Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen sichergestellt werden müssen, d. dies zur Identitätsfeststellung notwendig ist, e. sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zustand befindet und die Durchsuchung zu ihrem Schutz erforderlich ist.
+b. Gründe für ein polizeiliches Festhalten nach diesem oder einem andern Gesetz gegeben sind, c. der begründete Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen sichergestellt werden müssen, d. dies zur Identitätsfeststellung notwendig ist, e. sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zustand befindet und die Durchsuchung zu ihrem Schutz erforderlich ist.
 
 <sup>2</sup> Mit Ausnahme der Durchsuchung nach Waffen dürfen weibliche Personen nur von Frauen, männliche Personen nur von Männern durchsucht werden.
 
-### Durchsuchung von Sachen
-
 #### § 15 <a id="art-15"></a>
+
+Durchsuchung von Sachen
 
 <sup>1</sup> Die Kantonspolizei kann Fahrzeuge und andere Sachen durchsuchen, wenn a. sie von einer Person mitgeführt werden, die gemäss § 14 durchsucht werden darf, b. der Verdacht besteht, dass sich in ihnen eine Person befindet, die widerrechtlich festgehalten wird oder die in Gewahrsam zu nehmen ist, oder c. der Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sicherzustellen ist.
 
 <sup>2</sup> Die Massnahme wird wenn möglich in Gegenwart der Person vorgenommen, welche die Sachherrschaft ausübt. Ist diese Person abwesend, soll eine Vertreterin oder ein Vertreter oder eine Zeugin oder ein Zeuge beigezogen werden.
 
-### Polizeigewahrsam
+### 7
 
 #### § 16 <a id="art-16"></a>
+
+Polizeigewahrsam
 
 <sup>1</sup> Die Kantonspolizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn a. sie sich oder andere ernsthaft und unmittelbar gefährden, b. dies zur Verhinderung der unmittelbar bevorstehenden Begehung einer Straftat oder zur Verhinderung der Fortsetzung einer erheblichen Straftat erforderlich ist, c. dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordneten Wegweisung, Ausweisung, Landesverweisung oder Auslieferung erforderlich ist.
 
@@ -179,9 +175,9 @@ c. der begründete Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von G
 
 ### Zuführung Unmündiger und Entmündigter
 
-### 7
-
 #### § 17 <a id="art-17"></a>
+
+Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der elterlichen oder der behördlichen Aufsicht entzogen haben oder von einem ihnen zugewiesenen Pflegeplatz entwichen sind, den Erziehungsberechtigten oder der zuständigen Behörde zuzuführen.
 
 ### Fesselung
 
@@ -191,47 +187,48 @@ c. der begründete Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von G
 
 <sup>2</sup> Bei Transporten ist die Fesselung immer erlaubt.
 
-### Wegweisung und Fernhaltung
+#### § 19[^art_19-1] <a id="art-19"></a>
 
-#### § 19 <a id="art-19"></a>
+8
 
-Die Kantonspolizei kann Personen vorübergehend von einem Ort wegweisen oder fernhalten, wenn diese a. ernsthaft und unmittelbar gefährdet sind, b. den Einsatz von Polizeikräften, Feuerwehren oder Rettungsdiensten behindern.
-
-### Ausübung unmittelbaren Zwangs
+[^art_19-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 19).
 
 #### § 20 <a id="art-20"></a>
+
+Ausübung unmittelbaren Zwangs
 
 <sup>1</sup> Die Kantonspolizei kann zur Erfüllung ihrer Aufgaben unmittelbaren Zwang gegen Sachen und Personen anwenden und geeignete Hilfsmittel einsetzen.
 
 <sup>2</sup> Der Ausübung unmittelbaren Zwangs hat eine deutliche Androhung des Zwangs vorauszugehen. Diese kann ausnahmsweise unterbleiben, wenn die Abwehr der Gefahr oder der Zweck der Massnahme dadurch vereitelt würde.
 
-### Gebrauch der Schusswaffe
-
 #### § 21 <a id="art-21"></a>
 
-8
+Gebrauch der Schusswaffe
+
+<sup>1</sup> Die Kantonspolizei setzt die Schusswaffe ein, wenn mit keiner anderen verfügbaren Zwangsmassnahme das polizeiliche Ziel erreicht werden kann.
+
+<sup>2</sup> Der Gebrauch der Schusswaffe richtet sich nach den Grundsätzen der §§ 5 und 6 und ist gerechtfertigt a. bei einem unmittelbaren gefährlichen Angriff oder einer entsprechenden Drohung gegen Dritte oder Angehörige der Kantonspolizei, b. zur Anhaltung von Personen, die ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder dessen dringend verdächtigt werden und die der Festnahme oder dem Freiheitsentzug zu entfliehen versuchen, c. wenn Informationen oder Feststellungen zur Gewissheit oder zum dringenden Verdacht Anlass geben, dass Personen für andere eine Gefahr für Leib und Leben darstellen und der Festnahme oder dem Freiheitsentzug zu entfliehen versuchen, d. zur Befreiung von Geiseln, e. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die für die Allgemeinheit wegen ihres Schadenpotentials eine besondere Gefahr darstellen.
 
 <sup>3</sup> Dem Einsatz der Schusswaffe hat eine deutliche Warnung voranzugehen, wenn dies die Umstände zulassen.
 
 ## III. Gemeindepolizeiliche Aufgaben
 
-### § 22 <a id="art-22"></a>
+### 9
 
-Gemeinden mit eigener Gemeindepolizei
+#### § 22 <a id="art-22"></a>
 
-<sup>1</sup> Die Gemeinden können mit Bewilligung des Regierungsrates eigene Polizeiorgane schaffen.
-
-<sup>2</sup> Deren Aufgaben, Handlungsvorschriften und Zuständigkeiten sowie die Abgeltung für die Erfüllung kantonaler Aufgaben sind in einem öffentlich-rechtlichen Vertrag festzulegen.
-
-### § 23 <a id="art-23"></a>
+#### § 23 <a id="art-23"></a>
 
 Gemeinden ohne eigene Gemeindepolizei
 
 <sup>1</sup> Die Gemeinden können die Kantonspolizei für gemeindepolizeiliche Belange wie die Regelung des örtlichen und des ruhenden Verkehrs, die Verkehrs- und Sicherheitspolizei bei Veranstaltungen in der Gemeinde sowie die Ausführung von Aufträgen der Verwaltungsorgane der Gemeinde in Anspruch nehmen.
 
-2–3...[^art_23-1]
+<sup>2</sup> …[^art_23-1]
+
+<sup>3</sup> ... [^art_23-2]
 
 [^art_23-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
+[^art_23-2]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
 ## IV. Organisation und dienstrechtliche Vorschriften
 
@@ -243,21 +240,23 @@ Organisation
 
 <sup>2</sup> Der Regierungsrat regelt die Organisation der Kantonspolizei in der Verordnung.
 
-### 9
-
-#### § 25 <a id="art-25"></a>
+### § 25 <a id="art-25"></a>
 
 Aus- und Weiterbildung
 
-#### § 26 <a id="art-26"></a>
+<sup>1</sup> Die Kantonspolizei ist für die Aus- und Weiterbildung der Angehörigen des Polizeikorps verantwortlich.
+
+<sup>2</sup> Die Grundausbildung erfolgt an der Interkantonalen Polizeischule Hitzkirch.[^art_25-1]
+
+[^art_25-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 19).
+
+### § 26 <a id="art-26"></a>
 
 Wohnsitz Die Kommandantin oder der Kommandant kann Angehörige der Kantonspolizei aus dienstlichen Gründen zur Wohnsitznahme an ihrem Dienstort verpflichten.
 
-#### § 27 <a id="art-27"></a>
+### § 27 <a id="art-27"></a>
 
-Rechtsschutz
-
-<sup>1</sup> Die Kommandantin oder der Kommandant kann Angehörigen der Kantonspolizei einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in Ausübung ihres Dienstes begangen haben, ein Strafverfahren eröffnet wird.
+10
 
 <sup>2</sup> Bei Straf- und Zivilklagen von Angehörigen der Kantonspolizei gegen Dritte ist für die Zuerkennung des Rechtsschutzes die Zustimmung des zuständigen Departementes erforderlich.
 
@@ -277,19 +276,15 @@ Rechtsschutz
 
 ### § 29 <a id="art-29"></a>
 
-Bewilligungspflicht 10
+Bewilligungspflicht Wer gewerbsmässig Bewachungsaufträge ausführt, bedarf einer Bewilligung des zuständigen Departementes.
 
-### § 30 <a id="art-30"></a>
+### 11
 
-Bewilligungsvoraussetzungen
-
-<sup>1</sup> Die Bewilligung kann erteilt werden, wenn die gesuchstellende Person nachweist, dass sie a. handlungsfähig ist, b. das Schweizer Bürgerrecht oder eine Niederlassungsbewilligung besitzt und Wohnsitz in der Schweiz hat, c. in den letzten fünf Jahren vor der Gesuchseinreichung nicht wegen Delikten gegen Leib und Leben, die Sittlichkeit oder das Vermögen verurteilt worden ist und d. gut beleumundet ist.
-
-<sup>2</sup> Juristische Personen bezeichnen für die Bewilligungserteilung eine Vertreterin oder einen Vertreter. Diese müssen jederzeit nachweisen können, dass das mit gewerbsmässigen Bewachungsaufträgen betraute Personal die Bewilligungsvoraussetzungen erfüllt.
+#### § 30 <a id="art-30"></a>
 
 <sup>3</sup> Die Bewilligung kann unter Auflagen erteilt werden und ist zu entziehen, wenn die Voraussetzungen nicht länger erfüllt sind oder gegen die Auflagen verstossen wird.
 
-### § 31 <a id="art-31"></a>
+#### § 31 <a id="art-31"></a>
 
 Rechte und Pflichten
 
@@ -303,13 +298,9 @@ Rechte und Pflichten
 
 ## VII. Gebühren
 
-### 11
+### § 32 <a id="art-32"></a>
 
-#### § 32 <a id="art-32"></a>
-
-b. ausserordentliche Aufwendungen, die bei einem Polizeieinsatz entstehen, namentlich wenn sie vorsätzlich oder grobfahrlässig verursacht werden oder wenn sie in überwiegend privatem Interesse liegen, der Verursacherin oder dem Verursacher in Rechnung stellen.
-
-<sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+12
 
 ## VIII. Schlussbestimmungen
 
@@ -326,5 +317,3 @@ Aufhebung eines Erlasses Das Gesetz über die Kantonspolizei vom 1. Dezember 196
 [^art_34-1]: G XVII 553 (SRL Nr. 350)
 
 #### § 35 <a id="art-35"></a>
-
-Inkrafttreten
