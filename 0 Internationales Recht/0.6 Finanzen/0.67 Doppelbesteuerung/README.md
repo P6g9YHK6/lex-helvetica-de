@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
+![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.672.911.82](0.672.911.82%20Abkommen%20mit%20der%20Republik%20S%C3%BCdafrika%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiet%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 8. Mai 2007 zwischen der Schweizerischen Eidgenossenschaft und der Republik Südafrika zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen (mit Prot.) |  | 2009-01-27 | 2009-01-27 ([AS 2009 991](https://fedlex.data.admin.ch/eli/oc/2009/152)) |
 | [0.672.912.31](0.672.912.31%20Abkommen%20mit%20der%20Republik%20Albanien%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiet%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 12. November 1999 zwischen der Schweizerischen Eidgenossenschaft und der Republik Albanien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.) |  | 2000-12-21 | 2000-12-21 ([AS 2001 2518](https://fedlex.data.admin.ch/eli/oc/2001/375)) |
+| [0.672.912.71](0.672.912.71%20Abkommen%20mit%20der%20Demokratischen%20Volksrepublik%20Algerien%20zur%20Vermeidung%20der%20Doppelbesteuerung%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 3. Juni 2006 zwischen der Schweizerischen Eidgenossenschaft und der Demokratischen Volksrepublik Algerien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.) |  | 2009-02-09 | 2009-02-09 ([AS 2009 1713](https://fedlex.data.admin.ch/eli/oc/2009/254)) |
 | [0.672.913.61](0.672.913.61%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%281978%29.md) | Abkommen vom 30. November 1978 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Nachlass- und Erbschaftssteuern |  | 1980-09-28 | 1980-09-28 ([AS 1980 1416](https://fedlex.data.admin.ch/eli/oc/1980/1416_1416_1416)) |
 | [0.672.913.62](0.672.913.62%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%281971%29.md) | Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (mit Briefwechsel, Notenwechsel, Verhandlungsprotokollen und Verständigungsvereinbarung) |  | 1972-12-29 | 2003-03-24 ([AS 2003 2530](https://fedlex.data.admin.ch/eli/oc/2003/387)) |
 | [0.672.914.95](0.672.914.95%20Abkommen%20mit%20die%20Regierung%20des%20K%C3%B6nigreichs%20von%20Saudi-Arabien%20zur%20Vermeidung%E2%80%A6%20%281999%29.md) | Abkommen vom 20. Februar 1999 zwischen dem Schweizerischen Bundesrat und die Regierung des Königreichs von Saudi-Arabien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der internationalen Luftfahrt |  | 2000-09-27 | 2000-09-27 ([AS 2001 2193](https://fedlex.data.admin.ch/eli/oc/2001/317)) |
