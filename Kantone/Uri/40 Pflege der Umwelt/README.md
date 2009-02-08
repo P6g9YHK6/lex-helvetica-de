@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [40.1](40.1%20Boden/) | Boden | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="40.1%20Boden/40.11%20Bau-%20und%20Raumplanungsrecht/">40.11</a> Bau- und Raumplanungsrecht (1)<br>📂 <a href="40.1%20Boden/40.12%20Wasserbau/">40.12</a> Wasserbau (6)<br>📂 <a href="40.1%20Boden/40.14%20Elementarschadenhilfe%2C%20Geb%C3%A4udeversicherung/">40.14</a> Elementarschadenhilfe, Gebäudeversicherung (3)</details> |
+| [40.1](40.1%20Boden/) | Boden | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="40.1%20Boden/40.11%20Bau-%20und%20Raumplanungsrecht/">40.11</a> Bau- und Raumplanungsrecht (1)<br>📂 <a href="40.1%20Boden/40.12%20Wasserbau/">40.12</a> Wasserbau (7)<br>📂 <a href="40.1%20Boden/40.14%20Elementarschadenhilfe%2C%20Geb%C3%A4udeversicherung/">40.14</a> Elementarschadenhilfe, Gebäudeversicherung (3)</details> |
 | [40.2](40.2%20Wald%2C%20Weide/) | Wald, Weide | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="40.2%20Wald%2C%20Weide/40.2111%20Kantonale%20Waldverordnung%20%28KWV%29.md">40.2111</a> Kantonale Waldverordnung<br>📄 <a href="40.2%20Wald%2C%20Weide/40.2211%20Verordnung%20%C3%BCber%20das%20Beerensammeln.md">40.2211</a> Verordnung über das Beerensammeln</details> |
 | [40.3](40.3%20Jagd%2C%20Wild-%20und%20Vogelschutz%2C%20Fischerei/) | Jagd, Wild- und Vogelschutz, Fischerei | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="40.3%20Jagd%2C%20Wild-%20und%20Vogelschutz%2C%20Fischerei/40.31%20Jagd%2C%20Wild-%20und%20Vogelschutz/">40.31</a> Jagd, Wild- und Vogelschutz (6)<br>📂 <a href="40.3%20Jagd%2C%20Wild-%20und%20Vogelschutz%2C%20Fischerei/40.32%20Fischerei/">40.32</a> Fischerei (6)</details> |
 | [40.4](40.4%20Wasser/) | Wasser | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="40.4%20Wasser/40.41%20Gew%C3%A4ssernutzung/">40.41</a> Gewässernutzung (3)<br>📂 <a href="40.4%20Wasser/40.43%20Gew%C3%A4sserschutz%2C%20Schadenwehr/">40.43</a> Gewässerschutz, Schadenwehr (3)</details> |
