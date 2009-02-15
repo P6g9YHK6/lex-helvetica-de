@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [0.235.1](0.235.1%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20Menschen%20bei%20der%20automatischen%20Verarbeitung%20personenbezogener%20Daten%20%281981%29.md) | Übereinkommen vom 28. Januar 1981 zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten |  | 1998-02-01 | 2006-05-08 ([AS 2006 2115](https://fedlex.data.admin.ch/eli/oc/2006/340)) |
 | [0.235.11](0.235.11%20Zusatzprotokoll%20zum%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20Menschen%20bei%20der%20automatischen%20Verarbeitung%E2%80%A6%20%282001%29.md) | Zusatzprotokoll vom 8. November 2001 zum Übereinkommen zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten bezüglich Aufsichtsbehörden und grenzüberschreitende Datenübermittlung |  | 2008-04-01 | 2008-04-01 ([AS 2008 731](https://fedlex.data.admin.ch/eli/oc/2008/183)) |
+| [0.235.233.6](0.235.233.6%20Briefwechsel%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20die%20Schaffung%20eines%E2%80%A6%20%282008%29.md) | Briefwechsel vom 1. und 9. Dezember 2008 zwischen der Schweiz und den Vereinigten Staaten von Amerika über die Schaffung eines Datenschutzrahmenwerkes zur Übermittlung von personenbezogenen Daten in die Vereinigten Staaten von Amerika |  | 2009-02-16 | 2009-02-16 ([AS 2009 1793](https://fedlex.data.admin.ch/eli/oc/2009/265)) |
