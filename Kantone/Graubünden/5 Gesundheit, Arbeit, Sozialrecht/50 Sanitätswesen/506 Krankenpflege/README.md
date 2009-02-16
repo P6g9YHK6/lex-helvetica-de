@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [506.160](506.160%20Ausf%C3%BChrungsbestimmungen%20zur%20Organisation%20des%20Rettungswesens.md) | Ausführungsbestimmungen zur Organisation des Rettungswesens |  | 2005-01-01 | 2007-01-01 |
 | [506.700](506.700%20Verordnung%20%C3%BCber%20die%20Anstellungsbedingungen%20f%C3%BCr%20die%20Chef%C3%A4rzte%20und%20Leitenden%20%C3%84rzte%E2%80%A6.md) | Verordnung über die Anstellungsbedingungen für die Chefärzte und Leitenden Ärzte der beitragsberechtigten Spitäler im Kanton Graubünden |  | 2004-01-01 | 2007-01-01 |
 | [506.750](506.750%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20von%20Pools%20an%20den%20%C3%B6ffentlichen%20Spit%C3%A4lern.md) | Verordnung über die Führung von Pools an den öffentlichen Spitälern |  | 2004-01-01 | 2007-01-01 |
+| [506.800](506.800%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%E2%80%A6%20%28IVHSM%29.md) | Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-02-17 | 2009-02-17 ([GR 2009-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1906/pdf_file)) |
