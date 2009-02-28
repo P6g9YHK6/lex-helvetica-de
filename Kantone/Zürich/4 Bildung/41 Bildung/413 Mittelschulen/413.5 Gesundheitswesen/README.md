@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [413.571](413.571%20Promotionsordnung%20f%C3%BCr%20die%20Schule%20f%C3%BCr%20Ern%C3%A4hrungsberatung%20am%20Universit%C3%A4tsspital%20Z%C3%BCrich.md) | Promotionsordnung für die Schule für Ernährungsberatung am Universitätsspital Zürich |  | 2004-09-01 | 2006-09-01 |
 | [413.572.2](413.572.2%20Promotionsordnung%20f%C3%BCr%20die%20Diplomausbildung%20zur%20Pflegefachfrau%20HF%20oder%20zum%20Pflegefachmann%20HF%E2%80%A6.md) | Promotionsordnung für die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF an der Krankenpflegeschule am Kantonsspital Winterthur |  | 2004-10-18 | 2004-10-18 |
 | [413.574.1](413.574.1%20Reglement%20%C3%BCber%20die%20Eignungsabkl%C3%A4rung%20f%C3%BCr%20die%20Ausbildung%20zur%20Pflegeassistentin%E2%80%A6.md) | Reglement über die Eignungsabklärung für die Ausbildung zur Pflegeassistentin und zum Pflegeassistenten |  | 2004-08-18 | 2004-08-18 |
+| [413.574.7](413.574.7%20Abschlussreglement%20f%C3%BCr%20die%20Ausbildung%20zur%20Pflegeassistentin%20oder%20zum%20Pflegeassistenten%202009-2010%E2%80%A6.md) | Abschlussreglement für die Ausbildung zur Pflegeassistentin oder zum Pflegeassistenten 2009/2010, 2010/2011 und 2011/2012 am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich |  | 2009-03-01 | 2009-03-01 |
