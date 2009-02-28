@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2008-08-01"
+version_date: "2009-03-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 52 Verordnung zum Personalgesetz (Personalverordnung) 
 
-## vom 24. September 2002* (Stand 1. August 2008)
+## vom 24. September 2002* (Stand 1. März 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_august_200-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_august_200-2],[^vom_24_september_2002_stand_1_august_200-3] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_märz_2009-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_märz_2009-2],[^vom_24_september_2002_stand_1_märz_2009-3] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_august_200-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_august_200-2]: SRL Nr. 38
-[^vom_24_september_2002_stand_1_august_200-3]: Fassung des Ingresses gemäss Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318). 
+[^vom_24_september_2002_stand_1_märz_2009-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_märz_2009-2]: SRL Nr. 38
+[^vom_24_september_2002_stand_1_märz_2009-3]: Fassung des Ingresses gemäss Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -640,9 +640,10 @@ i. Beizug von Dritten, j. Archivierung.
 
 <sup>3</sup> Die zuständige Behörde kann auf die schriftliche Ausfertigung des personalrechtlichen Entscheids verzichten, wenn sie der oder dem Angestellten von Amtes wegen oder auf Gesuch eine Leistung zuspricht oder wenn der Entscheid zugunsten der oder des Angestellten lautet.
 
-<sup>4</sup> Ist die oder der Angestellte mit dem Entscheid nicht einverstanden, kann sie oder er innert 20 Tagen seit Kenntnis von der zuständigen Behörde eine schriftliche Ausfertigung im Sinn von § 110 des Gesetzes über die Verwaltungsrechtspflege verlangen und den Entscheid gemäss Rechtsmittelbelehrung anfechten. 25
+<sup>4</sup> Ist die oder der Angestellte mit dem Entscheid nicht einverstanden, kann sie oder er innert zehn Tagen seit Kenntnis von der zuständigen Behörde eine schriftliche Ausfertigung im Sinn von § 110 des Gesetzes über die Verwaltungsrechtspflege verlangen und den Entscheid gemäss Rechtsmittelbelehrung anfechten.[^art_67-2] 25
 
 [^art_67-1]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_67-2]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
 
 ## XIV. Schlichtungsstelle
 
@@ -868,7 +869,7 @@ Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhal
 
 [^b_kantonale_schulen_der_sekundarstufe_i_-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
-## C. Brückenangebote[^c_brückenangebote_51-1]
+## C. Brückenangebote[^c_brückenangebote_52-1]
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -882,7 +883,7 @@ Entlastung für
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest. 34
 
-[^c_brückenangebote_51-1]: Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
+[^c_brückenangebote_52-1]: Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
 ## D. Kantonale Schulen der Sekundarstufe II[^d_kantonale_schulen_der_sekundarstufe_ii-1]
 
@@ -924,7 +925,7 @@ Anhang 2
 
 ## Entlastungen an kantonalen Schulen (§ 80)
 
-## A. Kantonsschulen[^a_kantonsschulen_53-1]
+## A. Kantonsschulen[^a_kantonsschulen_54-1]
 
 Schulleitungen an Kantonsschulen:
 
@@ -967,7 +968,7 @@ Abteilungsleiterinnen und -leiter, Fachvorstände:
 
 Die Entlastung wird im Einzelfall von der Schulleitung festgelegt. 37
 
-[^a_kantonsschulen_53-1]: Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 
+[^a_kantonsschulen_54-1]: Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 
 
 ## B. Berufsschulen
 
