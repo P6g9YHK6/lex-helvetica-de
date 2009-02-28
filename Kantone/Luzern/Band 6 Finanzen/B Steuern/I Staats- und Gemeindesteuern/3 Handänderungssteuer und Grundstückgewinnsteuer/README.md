@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [62](62%20Verordnung%20%C3%BCber%20die%20Pr%C3%BCfung%20der%20Amtsgerichtsschreiber.md) | Verordnung über die Prüfung der Amtsgerichtsschreiber |  | 2005-03-01 | 2005-03-01 |
-| [63](63%20Reglement%20%C3%BCber%20die%20Erteilung%20des%20F%C3%A4higkeitszeugnisses%20f%C3%BCr%20Amtsschreiberinnen%20und%20-schreiber%20sowie%E2%80%A6.md) | Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte |  | 2002-04-01 | 2003-07-01 |
+| [63](63%20Reglement%20%C3%BCber%20die%20Erteilung%20des%20F%C3%A4higkeitszeugnisses%20f%C3%BCr%20Amtsschreiberinnen%20und%20-schreiber%20sowie%E2%80%A6.md) | Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte |  | 2002-04-01 | 2009-03-01 |
 | [121](121%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20nichtvollamtlichen%20Konkursbeamtinnen%20und%20-beamten.md) | Verordnung über die Besoldung der nichtvollamtlichen Konkursbeamtinnen und -beamten |  | 2003-02-01 | 2003-07-01 |
 | [225](225%20Grundbuch-Gesetz%20%28GBG%29.md) | Grundbuch-Gesetz | GBG | 2006-01-01 | 2008-08-01 |
 | [230](230%20Reglement%20f%C3%BCr%20das%20Grundbuchinspektorat%20des%20Kantons%20Luzern.md) | Reglement für das Grundbuchinspektorat des Kantons Luzern |  | 2006-01-01 | 2006-01-01 |
