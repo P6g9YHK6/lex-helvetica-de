@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [215.1](215.1%20Anwaltsgesetz.md) | Anwaltsgesetz |  | 2005-01-01 | 2007-01-01 |
+| [215.1](215.1%20Anwaltsgesetz.md) | Anwaltsgesetz |  | 2005-01-01 | 2009-03-01 |
 | [215.11](215.11%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20den%20Anwaltsberuf.md) | Verordnung des Obergerichts über die Fähigkeitsprüfung für den Anwaltsberuf |  | 1996-04-01 | 2007-01-01 |
 | [215.111](215.111%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Mitglieder%20der%20Anwaltspr%C3%BCfungskommission.md) | Verordnung des Obergerichts über die Entschädigung der Mitglieder der Anwaltsprüfungskommission |  | 2007-01-01 | 2007-01-01 |
 | [215.12](215.12%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Geb%C3%BChren%2C%20Kosten%20und%20Entsch%C3%A4digungen%20gem%C3%A4ss%20Anwaltsgesetz.md) | Verordnung des Obergerichts über die Gebühren, Kosten und Entschädigungen gemäss Anwaltsgesetz |  | 2007-01-01 | 2007-01-01 |
