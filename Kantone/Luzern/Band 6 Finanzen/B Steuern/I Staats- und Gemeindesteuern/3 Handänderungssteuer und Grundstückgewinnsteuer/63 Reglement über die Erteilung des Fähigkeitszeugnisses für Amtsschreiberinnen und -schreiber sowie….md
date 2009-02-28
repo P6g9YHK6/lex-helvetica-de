@@ -3,194 +3,175 @@ canton: "LU"
 nr: "63"
 title: "Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte"
 link: "https://www.lexfind.ch/fe/de/tol/9775"
-version_date: "2003-07-01"
+version_date: "2009-03-01"
 type: "Verordnung"
 in_force_since: "2002-04-01"
 source_format: "pdf"
 ---
 
-# Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte
+SRL-Nummer 63
+
+Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen Titel -schreiber sowie für Untersuchungsbeamtinnen und -beamte
+
+Abkürzung
+
+Datum 14. Mai 1996
+
+Inkrafttreten 1. Juni 1996
+
+Fundstelle G 1996 98
+
+## Tabelle (19KB)
+
+Änderungen
+
+| Rechtstext | HTML | PDF (102KB) |
+|---|---|---|
+
+Tabelle der Änderungen des Reglements über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte vom 14. Mai 1996 (G 1996 98)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 1. 3. 02 | — | G 2002 62 | §§ 3, 8, 9, 12, 14 | geändert |
+| 2. | Änderung | 13. 2. 09 | — | G 2009 55 | §§ 6, 14 | geändert |
+
+## SRL Nr. 63
+
+## Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte 
 
 ## vom 14. Mai 1996*
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 56 Absatz 5 und 61 Absatz 2 des Organisationsgesetzes vom 13. März 1995 1 ,
+gestützt auf die §§ 56 Absatz 5 und 61 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_14_mai_1996-1], auf Antrag des Justizdepartementes,
 
-## auf Antrag des Justizdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_14_mai_1996-1]: SRL Nr. 20
 
 ### § 1 <a id="art-1"></a>
 
 Gegenstand
 
-## Das Reglement regelt das Nähere über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und - schreiber sowie für Untersuchungsbeamtinnen und -beamte.
+Das Reglement regelt das Nähere über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte.
 
 ### § 2 <a id="art-2"></a>
 
-Prüfungskommission
+2
 
-## 1 Die Prüfungskommission entscheidet mit Stimmenmehrheit.
+### Prüfungstermine
 
-## 2 Bei Stimmengleichheit fällt die Präsidentin oder der Präsident den Stichentscheid.
+#### § 3[^art_3-1] <a id="art-3"></a>
 
-## 3 Das Sekretariat besorgt die Staatsanwaltschaft.
+Die Prüfungskommission setzt auf Ersuchen der Bewerberinnen und Bewerber die Prüfungstermine fest.
 
-## 4 Allfällig erforderliche Ersatzmitglieder bezeichnet die Staatsanwaltschaft von Fall zu Fall.
+[^art_3-1]: Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
 
-§ 3 2            Prüfungstermine
+### Zulassungsvoraussetzungen
 
-## Die Prüfungskommission setzt auf Ersuchen der Bewerberinnen und Bewerber die Prüfungstermine fest.
+### oder Untersuchungsrichteramt mitbringt,
 
-### § 4 <a id="art-4"></a>
+#### § 4 <a id="art-4"></a>
 
-Zulassungsvoraussetzungen
+Zur Prüfung wird zugelassen, wer zum Zeitpunkt der Anmeldung a. mündig ist, b. das Schweizer Bürgerrecht besitzt, c. eine mindestens sechsmonatige Erfahrung in einem luzernischen Amtsstatthalter-
 
-## Zur Prüfung wird zugelassen, wer zum Zeitpunkt der Anmeldung
+d. eine Berufslehre oder eine gleichwertige Ausbildung abgeschlossen hat und e. die Prüfungsgebühr gemäss § 13 bezahlt hat.
 
-## a. mündig ist,
+### Erlass
 
-## b. das Schweizer Bürgerrecht besitzt,
+#### § 5 <a id="art-5"></a>
 
-## c. eine mindestens sechsmonatige Erfahrung in einem luzernischen Amtsstatthalter- oder Untersuchungsrichteramt mitbringt,
+Bewerberinnen und Bewerbern mit abgeschlossenem juristischem Studium kann die Prüfung auf Gesuch hin teilweise oder in Ausnahmefällen ganz erlassen werden.
 
-## d. eine Berufslehre oder eine gleichwertige Ausbildung abgeschlossen hat und
+### Entscheid
 
-## e. die Prüfungsgebühr gemäss § 13 bezahlt hat.
+#### § 6[^art_6-1] <a id="art-6"></a>
 
-### § 5 <a id="art-5"></a>
+Die Kommissionspräsidentin oder der Kommissionspräsident entscheidet über die Zulassung zur Prüfung (§ 4) und über den Erlass (§ 5). Der Entscheid kann binnen 30 Tagen an die Kommission weitergezogen werden.
 
-Erlass
+[^art_6-1]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
 
-## Bewerberinnen und Bewerbern mit abgeschlossenem juristischem Studium kann die Prüfung auf Gesuch hin teilweise oder in Ausnahmefällen ganz erlassen werden.
+### Schriftliche und mündliche Prüfung
 
-### § 6 <a id="art-6"></a>
+#### § 7 <a id="art-7"></a>
 
-Entscheid
+<sup>1</sup> Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil.
 
-## Die Kommissionspräsidentin oder der Kommissionspräsident entscheidet über die Zulassung zur Prüfung (§ 4) und über den Erlass (§ 5). Der Entscheid kann binnen 20 Tagen an die Kommission weitergezogen werden.
+<sup>2</sup> Wer an der schriftlichen Prüfung eine Note unter 4 erhält, wird zur mündlichen Prüfung nicht zugelassen.
 
-### § 7 <a id="art-7"></a>
+### 3
 
-Schriftliche und mündliche Prüfung
+#### § 8[^art_8-1] <a id="art-8"></a>
 
-## 1 Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil.
+<sup>3</sup> Die Prüfungen gemäss Absatz 1a und b dauern je vier Stunden, jene gemäss Absatz 1c zwei Stunden.
 
-## 2 Wer an der schriftlichen Prüfung eine Note unter 4 erhält, wird zur mündlichen Prüfung nicht zugelassen.
+<sup>4</sup> Die Prüfungskommission bestimmt, welche Gesetzes- und Verordnungstexte als Hilfsmittel benützt werden dürfen; andere Hilfsmittel sind untersagt.
 
-§ 8 3            Schriftliche Prüfung
+[^art_8-1]: Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
 
-## 1 Schriftlich werden geprüft:
+### Mündliche Prüfung
 
-## a. das Strafgesetzbuch in Verbindung mit dem Strafprozessrecht,
+#### § 9 <a id="art-9"></a>
 
-## b. das Nebenstrafrecht, in der Regel das Strassenverkehrsrecht, in Verbindung mit dem Strafprozessrecht,
+<sup>1</sup> Mündlich werden geprüft: a. die Grundsätze der EMRK, b. das Verfassungs- und das Organisationsrecht, c. das Strafgesetzbuch, d. das kantonale Übertretungsstrafrecht, e. das Nebenstrafrecht des Bundes,[^art_9-1] f. das Nebenstrafrecht des Kantons, g. das Strafprozessrecht[^art_9-2].
 
-## c. die selbständige Durchführung einer Einvernahme mit Protokollierung.
+<sup>2</sup> Die Prüfung dauert zwei Stunden.
 
-## 2 Die Prüfungskommission legt den Prüfungsstoff gemäss Absatz 1b spätestens zwei Monate vor der schriftlichen Prüfung fest.
+<sup>3</sup> Der Prüfungsstoff wird von der Prüfungskommission in einem Reglement näher umschrieben.
 
-## 3 Die Prüfungen gemäss Absatz 1a und b dauern je vier Stunden, jene gemäss Absatz 1c zwei Stunden.
+[^art_9-1]: Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
+[^art_9-2]: Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
 
-## 4 Die Prüfungskommission bestimmt, welche Gesetzes- und Verordnungstexte als Hilfsmittel benützt werden dürfen; andere Hilfsmittel sind untersagt.
+### Bewertung
 
-### § 9 <a id="art-9"></a>
+#### § 10 <a id="art-10"></a>
 
-Mündliche Prüfung
+<sup>1</sup> Die Leistungen sind mit den folgenden ganzen und den dazwischenliegenden halben Noten zu bewerten: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schwach und 1 = sehr schwach.
 
-## 1 Mündlich werden geprüft:
+<sup>2</sup> Die Prüfung ist bestanden, wenn keine Note unter 4 liegt.
 
-## a. die Grundsätze der EMRK,
+### Wiederholung der Prüfung
 
-## b. das Verfassungs- und das Organisationsrecht,
+#### § 11 <a id="art-11"></a>
 
-## c. das Strafgesetzbuch,
+<sup>1</sup> Hat die Bewerberin oder der Bewerber die schriftliche oder die mündliche Prüfung nicht bestanden, so entscheidet die Prüfungskommission, wann und unter welchen Bedingungen die Prüfung wiederholt werden kann.
 
-## d. das kantonale Übertretungsstrafrecht,
+<sup>2</sup> Die Prüfung kann höchstens zweimal wiederholt werden.
 
-## e. das Nebenstrafrecht des Bundes, 4
+#### § 12[^art_12-1] <a id="art-12"></a>
 
-## f. das Nebenstrafrecht des Kantons,
+4
 
-## g. das Strafprozessrecht 4 .
+[^art_12-1]: Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
 
-## 2 Die Prüfung dauert zwei Stunden.
+### Prüfungsgebühren
 
-## 3 Der Prüfungsstoff wird von der Prüfungskommission in einem Reglement näher umschrieben.
+#### § 13 <a id="art-13"></a>
 
-### § 10 <a id="art-10"></a>
+<sup>1</sup> Die Prüfungsgebühr beträgt 500 Franken.
 
-Bewertung
+<sup>2</sup> Wird die Bewerberin oder der Bewerber gemäss § 7 Absatz 2 nicht zur mündlichen Prüfung zugelassen, so erhält sie oder er die Hälfte der Prüfungsgebühr zurückerstattet.
 
-## 1 Die Leistungen sind mit den folgenden ganzen und den dazwischenliegenden halben Noten zu bewerten:
+### Rechtsschutz
 
-## 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schwach und 1 = sehr schwach.
+#### § 14[^art_14-1] <a id="art-14"></a>
 
-## 2 Die Prüfung ist bestanden, wenn keine Note unter 4 liegt.
+<sup>1</sup> Gegen alle in Anwendung dieses Reglementes erlassenen Entscheide kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_14-2] beim Justiz- und Sicherheitsdepartement schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
-### § 11 <a id="art-11"></a>
+<sup>2</sup> …[^art_14-3]
 
-Wiederholung der Prüfung
+[^art_14-1]: Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
+[^art_14-2]: SRL Nr. 40
+[^art_14-3]: Aufgehoben durch Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
 
-## 1 Hat die Bewerberin oder der Bewerber die schriftliche oder die mündliche Prüfung nicht bestanden, so entscheidet die Prüfungskommission, wann und unter welchen Bedingungen die Prüfung wiederholt werden kann.
+### Aufhebung bisherigen Rechts
 
-## 2 Die Prüfung kann höchstens zweimal wiederholt werden.
+#### § 15 <a id="art-15"></a>
 
-§ 12 5          Erteilung des Fähigkeitszeugnisses
+Das Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiber vom 24. März 1975[^art_15-1] wird aufgehoben.
 
-## Das Fähigkeitszeugnis wird auf Antrag der Prüfungskommission vom Justiz- und Sicherheitsdepartement 5a erteilt.
+[^art_15-1]: G 1975 52 (SRL Nr. 63)
 
-### § 13 <a id="art-13"></a>
-
-Prüfungsgebühren
-
-## 1 Die Prüfungsgebühr beträgt 500 Franken.
-
-## 2 Wird die Bewerberin oder der Bewerber gemäss § 7 Absatz 2 nicht zur mündlichen Prüfung zugelassen, so erhält sie oder er die Hälfte der Prüfungsgebühr zurückerstattet.
-
-§ 14 6          Rechtsschutz
-
-## 1 Gegen alle in Anwendung dieses Reglementes erlassenen Entscheide kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 7 beim Justiz- und Sicherheitsdepartement schriftlich und begründet Verwaltungsbeschwerde geführt werden.
-
-## 2 Die Beschwerdefrist beträgt 20 Tage.
-
-### § 15 <a id="art-15"></a>
-
-Aufhebung bisherigen Rechts
-
-## Das Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiber vom 24. März 1975 8 wird aufgehoben.
-
-### § 16 <a id="art-16"></a>
-
-Inkrafttreten
-
-## Das Reglement tritt am 1. Juni 1996 in Kraft. Es ist zu veröffentlichen.
-
-## Luzern, 14. Mai 1996
-
-## Im Namen des Regierungsrates
-
-## Der Schultheiss: Fellmann
-
-## Der Staatsschreiber: Baumeler
-
-\* G 1996 98
-
-1 SRL Nr. 20
-
-2 Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
-
-3 Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
-
-4 Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
-
-5 Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
-
-5a Departementsbezeichnung in den §§ 12 und 14 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-
-6 Fassung gemäss Änderung vom 1. März 2002, in Kraft seit dem 1. April 2002 (G 2002 62).
-
-7 SRL Nr. 40
-
-8 G 1975 52 (SRL Nr. 63) Tabelle der Änderungen des Reglements über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte vom 14. Mai 1996 (G 1996 98)
+#### § 16 <a id="art-16"></a>
