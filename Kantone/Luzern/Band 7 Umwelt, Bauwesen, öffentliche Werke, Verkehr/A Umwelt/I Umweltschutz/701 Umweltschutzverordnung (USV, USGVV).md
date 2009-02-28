@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV, USGVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2008-12-01"
+version_date: "2009-03-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 701 Umweltschutzverordnung 
 
-## vom 15. Dezember 1998* (Stand 1. Dezember 2008)
+## vom 15. Dezember 1998* (Stand 1. März 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_dezember_20-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_märz_2009-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_15_dezember_1998_stand_1_dezember_20-1]: SRL Nr. 700
+[^vom_15_dezember_1998_stand_1_märz_2009-1]: SRL Nr. 700
 
 ## I. Allgemeine Zuständigkeitsordnung
 
@@ -151,6 +151,14 @@ Lenkungsabgaben Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen n
 
 [^art_17-1]: SR 814.018
 
+#### § 17a[^art_17a-1] Verbrennen von Wald-, Feld- und Gartenabfällen <a id="art-17a"></a>
+
+<sup>1</sup> Das Verbrennen von Wald-, Feld- und Gartenabfällen ausserhalb von Anlagen ist in Lagen bis 1200 m ü. M. vom 1. November bis 31. März nicht gestattet.
+
+<sup>2</sup> In höheren Lagen sowie in der restlichen Zeit gelten die Bestimmungen des Bundesrechts.
+
+[^art_17a-1]: Eingefügt durch Änderung vom 3. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 42).
+
 ## IV. Lärmschutz
 
 ### § 18 Publikumsveranstaltungen mit Schall und Laser <a id="art-18"></a>
@@ -186,7 +194,7 @@ Lenkungsabgaben Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen n
 Getränkeverpackungen Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz [^art_21-2] vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000[^art_21-3] .
 
 [^art_21-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-[^art_21-2]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Depatemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt. 
+[^art_21-2]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Depatemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 
 [^art_21-3]: SR 814.621
 
 #### § 22 <a id="art-22"></a>
@@ -230,7 +238,7 @@ Lagerung und Verschrottung ausgedienter Strassenfahrzeuge und Baumaschinen
 
 <sup>1</sup> Ausgediente Strassenfahrzeuge, Baumaschinen und dergleichen sowie Bestandteile davon dürfen im Freien nur auf bewilligten Sammelplätzen gelagert werden.
 
-<sup>2</sup> Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990[^art_26-1]  sinngemäss anzuwenden.
+<sup>2</sup> Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle sinngemäss anzuwenden. (TVA) vom 10. Dezember 1990[^art_26-1]
 
 [^art_26-1]: SR 814.015
 
@@ -252,9 +260,9 @@ Gestaltung der Sammelplätze für ausgediente Strassenfahrzeuge und Baumaschinen
 
 <sup>2</sup> Die Gemeinden richten Sammelstellen ein oder organisieren Sonderabfuhren für metallhaltige Abfallsperrgüter.
 
-<sup>3</sup> Für die Gestaltung und den Betrieb der Lagerplätze und Aufbereitungsanlagen des Altmetallhandels gilt sinngemäss § 27.
+<sup>3</sup> Für die Gestaltung und den Betrieb der Lagerplätze und Aufbereitungsanlagen des Altmetallhandels gilt sinngemäss § 27. 9
 
-<sup>4</sup> Lagerplätze für metallhaltige Abfallsperrgüter und Aufbereitungsanlagen des Altmetallhandels sind Abfallanlagen gleichgestellt. 9
+<sup>4</sup> Lagerplätze für metallhaltige Abfallsperrgüter und Aufbereitungsanlagen des Altmetallhandels sind Abfallanlagen gleichgestellt.
 
 ### 4. Sanierung von Deponien und anderen durch Abfälle belasteten Standorten 
 
@@ -284,13 +292,13 @@ Untersuchungen, Sanierungsbedarf Die Dienststelle Umwelt und Energie ordnet die 
 
 <sup>4</sup> Die anrechenbaren Sanierungskosten werden nach Bundesrecht bestimmt.
 
-<sup>5</sup> Deponien und Standorte müssen zur Ablagerung von Siedlungsabfällen geschaffen und betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG geleistet werden können. Diese betragen maximal 20 Prozent der anrechenbaren Sanierungskosten.
+<sup>5</sup> Deponien und Standorte müssen zur Ablagerung von Siedlungsabfällen geschaffen und betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG geleistet werden können. Diese betragen maximal 20 Prozent der anrechenbaren Sanierungskosten. 10
 
 ## VI. Bodenschutz
 
 ### § 33 Bodenbelastungen, Nutzungseinschränkungen und Bodensanierungen <a id="art-33"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Massnahmen gemäss Artikel 33 des Umweltschutzgesetzes, soweit keine anderen Zuständigkeiten festgelegt sind. 10
+<sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Massnahmen gemäss Artikel 33 des Umweltschutzgesetzes, soweit keine anderen Zuständigkeiten festgelegt sind.
 
 <sup>2</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_33-1]  entscheidet über weiter gehende Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
 
@@ -312,7 +320,7 @@ Untersuchungen, Sanierungsbedarf Die Dienststelle Umwelt und Energie ordnet die 
 
 <sup>2</sup> Sie oder er erteilt die Fachbewilligung Landwirtschaft für das Verwenden von Pflanzenbehandlungsmitteln.
 
-<sup>3</sup> Sie oder er erteilt die Bewilligung zur Anwendung von Mitteln zum Schutz von Pflanzen vor Nagetieren (Rodentizide).
+<sup>3</sup> Sie oder er erteilt die Bewilligung zur Anwendung von Mitteln zum Schutz von Pflanzen vor Nagetieren (Rodentizide). 11
 
 [^art_35-1]: SR 814.013. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
@@ -320,7 +328,7 @@ Untersuchungen, Sanierungsbedarf Die Dienststelle Umwelt und Energie ordnet die 
 
 <sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement nimmt die Aufgaben im Zusammenhang mit der Verwendung umweltgefährdender Stoffe (Pflanzenbehandlungsmittel) an National- und Kantonsstrassen wahr.
 
-<sup>2</sup> Die Strassenverwaltungsbehörde nimmt die Aufgaben im Zusammenhang mit der Verwendung von Auftaumitteln im öffentlichen Winterdienst wahr und erstellt für öffentliche Strassen, Wege und Plätze Routenverzeichnisse, in denen festgehalten wird, wo Auftaumittel verwendet werden dürfen und wie sie auszubringen sind. 11
+<sup>2</sup> Die Strassenverwaltungsbehörde nimmt die Aufgaben im Zusammenhang mit der Verwendung von Auftaumitteln im öffentlichen Winterdienst wahr und erstellt für öffentliche Strassen, Wege und Plätze Routenverzeichnisse, in denen festgehalten wird, wo Auftaumittel verwendet werden dürfen und wie sie auszubringen sind.
 
 <sup>3</sup> Die Dienststelle Umwelt und Energie überwacht und vollzieht die Bestimmungen betreffend Lagerung und Verwendung von Dünger und gleichgestellten Erzeugnissen gemäss Anhang 4.5 der Stoffverordnung, soweit keine anderen Zuständigkeiten festgelegt sind.
 
@@ -338,7 +346,7 @@ Untersuchungen, Sanierungsbedarf Die Dienststelle Umwelt und Energie ordnet die 
 
 <sup>1</sup> Die Arbeitsgruppe Störfallverhütung koordiniert die Aufgaben des Katastrophenschutzes (Art. 10 USG), insbesondere die Vorsorge, unter den kantonalen Dienststellen und führt den Kataster für umweltgefährdende Stoffe (Risikokataster).
 
-<sup>2</sup> In der Arbeitsgruppe sind die Gebäudeversicherung, die Kantonsapothekerin oder der Kantonsapotheker, die Dienststelle Wirtschaft und Arbeit[^art_38-1]  sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und Energie.
+<sup>2</sup> In der Arbeitsgruppe sind die Gebäudeversicherung, die Kantonsapothekerin oder der Kantonsapotheker, die Dienststelle Wirtschaft und Arbeit[^art_38-1]  sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und Energie. 12
 
 [^art_38-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt. 
 
@@ -348,7 +356,7 @@ Meldestelle Die Einsatzzentrale der Kantonspolizei ist die Meldestelle gemäss B
 
 #### § 40 <a id="art-40"></a>
 
-Aufgebot und Koordination der Dienste für den Katastrophenschutz Die Einsatzzentrale bietet die Dienste gemäss den Alarmplänen auf, die Einsatzleitzentrale ergreift die nötigen Sofortmassnahmen und koordiniert den Einsatz. 12
+Aufgebot und Koordination der Dienste für den Katastrophenschutz Die Einsatzzentrale bietet die Dienste gemäss den Alarmplänen auf, die Einsatzleitzentrale ergreift die nötigen Sofortmassnahmen und koordiniert den Einsatz.
 
 #### § 41 <a id="art-41"></a>
 
@@ -371,7 +379,7 @@ Gefahrengutbeauftragtenverordnung Die Kantonsapothekerin oder der Kantonsapothek
 
 <sup>3</sup> Das kantonale Feuerwehrinspektorat teilt den Feuerwehren die Einsatzgebiete zu.
 
-<sup>4</sup> Das Justiz- und Sicherheitsdepartement[^art_42-1] kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen.[^art_42-2]
+<sup>4</sup> Das Justiz- und Sicherheitsdepartement[^art_42-1] kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen.[^art_42-2] 13
 
 [^art_42-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 42–44 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
 [^art_42-2]: Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
@@ -382,7 +390,7 @@ Gefahrengutbeauftragtenverordnung Die Kantonsapothekerin oder der Kantonsapothek
 
 <sup>2</sup> Ihre Aufgaben werden in einem Pflichtenheft festgelegt, das vom Justiz- und Sicherheitsdepartement genehmigt werden muss.[^art_43-1]
 
-<sup>3</sup> Der Regierungsrat legt die Entschädigung im Einzelfall fest. 13
+<sup>3</sup> Der Regierungsrat legt die Entschädigung im Einzelfall fest.
 
 [^art_43-1]: Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
 
@@ -412,7 +420,7 @@ Gefahrengutbeauftragtenverordnung Die Kantonsapothekerin oder der Kantonsapothek
 
 ### § 47 Zuständige Behörde; massgebliches Verfahren <a id="art-47"></a>
 
-<sup>1</sup> Die Prüfung der Umweltverträglichkeit nach Artikel 10a des Umweltschutzgesetzes wird von der Behörde durchgeführt, die im Rahmen des massgeblichen Verfahrens über das Projekt entscheidet.[^art_47-1]
+<sup>1</sup> Die Prüfung der Umweltverträglichkeit nach Artikel 10a des Umweltschutzgesetzes wird von der Behörde durchgeführt, die im Rahmen des massgeblichen Verfahrens über das Projekt entscheidet.[^art_47-1] 14
 
 <sup>2</sup> Das für die Prüfung massgebliche Verfahren wird im Anhang dieser Verordnung festgelegt, soweit es nicht durch Bundesrecht geordnet ist.
 
@@ -420,7 +428,7 @@ Gefahrengutbeauftragtenverordnung Die Kantonsapothekerin oder der Kantonsapothek
 
 ### § 48 Verfahrensvorschriften <a id="art-48"></a>
 
-<sup>1</sup> Projekte, die der Umweltverträglichkeitsprüfung unterliegen, müssen gemäss den Bestimmungen des massgeblichen Verfahrens öffentlich aufgelegt werden. 14
+<sup>1</sup> Projekte, die der Umweltverträglichkeitsprüfung unterliegen, müssen gemäss den Bestimmungen des massgeblichen Verfahrens öffentlich aufgelegt werden.
 
 <sup>2</sup> Die Umweltschutzfachstelle nimmt zu Voruntersuchung und Pflichtenheft innert einem Monat Stellung.[^art_48-1]
 
@@ -439,7 +447,7 @@ Gefahrengutbeauftragtenverordnung Die Kantonsapothekerin oder der Kantonsapothek
 
 <sup>3</sup> Bei der Ermittlung der Behandlungsdauer der einzelnen Fälle sind die für die Behebung von gerügten Mängeln des Gesuchs benötigten Arbeitstage und solche während Sistierungen nicht mitzurechnen.
 
-<sup>4</sup> Werden die in Absatz 1 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen.
+<sup>4</sup> Werden die in Absatz 1 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen. 15
 
 [^art_49-1]: Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385). 
 [^art_49-2]: SRL Nr. 736
@@ -448,9 +456,9 @@ Gefahrengutbeauftragtenverordnung Die Kantonsapothekerin oder der Kantonsapothek
 
 ### § 50 Übergangsbestimmung <a id="art-50"></a>
 
-<sup>1</sup> Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September 1989[^art_50-1]  werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung von Ausrüstungen für die Ölwehr weiterverwendet.
+<sup>1</sup> Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung 1989[^art_50-1] von Ausrüstungen für die Ölwehr weiterverwendet.
 
-<sup>2</sup> Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbleibenden Stützpunkte aufgeteilt. 15
+<sup>2</sup> Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbleibenden Stützpunkte aufgeteilt.
 
 [^art_50-1]: K 1989 1865 und G 1990 1 (SRL Nr. 701)
 
@@ -679,3 +687,7 @@ Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Vi
 ## werden soll
 
 \*   Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011)
+
+(G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucher-
+
+schutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
