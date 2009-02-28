@@ -3,7 +3,7 @@ canton: "LU"
 nr: "727"
 title: "Verordnung über die Abschätzung von Wildschaden"
 link: "https://srl.lu.ch/app/de/texts_of_law/727"
-version_date: "1976-04-01"
+version_date: "2009-03-01"
 type: "Verordnung"
 adopted: "1976-03-22"
 in_force_since: "1976-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 727 Verordnung über die Abschätzung von Wildschaden 
 
-## vom 22. März 1976* (Stand 1. April 1976)
+## vom 22. März 1976* (Stand 1. März 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 63 des Gesetzes über Jagd und Vogelschutz vom 21. März 1960[^vom_22_märz_1976_stand_1_april_1976-1], auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf § 63 des Gesetzes über Jagd und Vogelschutz vom 21. März 1960[^vom_22_märz_1976_stand_1_märz_2009-1], auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_22_märz_1976_stand_1_april_1976-1]: SRL Nr. 725
+[^vom_22_märz_1976_stand_1_märz_2009-1]: SRL Nr. 725
 
 ## I. Verfahren
 
@@ -100,9 +100,11 @@ Mitteilung des Entscheides
 
 <sup>3</sup> Wird der Entscheid mündlich eröffnet und erklären beide Parteien unterschriftlich die Annahme, so kann von einer schriftlichen Mitteilung abgesehen werden.
 
-#### § 11 <a id="art-11"></a>
+#### § 11[^art_11-1] <a id="art-11"></a>
 
-Verwaltungsgerichtsbeschwerde Bei einem Streitwert von mehr als Fr. 1000.– kann gegen den Entscheid der Schätzungskommission innert 20 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde erhoben werden.
+Verwaltungsgerichtsbeschwerde Gegen den Entscheid der Schätzungskommission kann innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde erhoben werden.
+
+[^art_11-1]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
 
 ## II. Grundsätze für die Schadenabschätzung
 
