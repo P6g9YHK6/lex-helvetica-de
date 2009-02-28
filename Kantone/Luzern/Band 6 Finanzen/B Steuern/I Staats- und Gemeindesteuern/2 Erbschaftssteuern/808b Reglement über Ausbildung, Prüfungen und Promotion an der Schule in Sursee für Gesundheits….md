@@ -3,194 +3,132 @@ canton: "LU"
 nr: "808b"
 title: "Reglement über Ausbildung, Prüfungen und Promotion an der Schule in Sursee für Gesundheits- und Krankenpflege Diplomniveau II am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern"
 link: "https://www.lexfind.ch/fe/de/tol/11169"
-version_date: "2006-10-01"
+version_date: "2009-03-01"
 type: "Reglement"
 in_force_since: "2006-10-01"
 source_format: "pdf"
 ---
 
-# Reglement über Ausbildung, Prüfungen und Promotion an der Schule in Sursee für Gesundheits- und Krankenpflege Diplomniveau II am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern
+# Nr. 808b Reglement über Ausbildung, Prüfungen und Promotion an der Schule in Sursee für Gesundheits- und Krankenpflege Diplomniveau II am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern 
 
-## vom 28. Januar 2005*
+## vom 28. Januar 2005 * (Stand 1. März 2009)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 2 und 55 des Gesundheitsgesetzes vom 29. Juni 1981 1 ,
+gestützt auf die §§ 2 und 55 des Gesundheitsgesetzes vom 29. Juni 1981[^vom_28_januar_2005_stand_1_märz_2009-1] , auf Antrag des Bildungs- und Kulturdepartementes,
 
-## auf Antrag des Bildungs- und Kulturdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_28_januar_2005_stand_1_märz_2009-1]: SRL Nr. 800
 
 ## I. Ausbildung, Prüfungen und Promotion
 
 ### § 1 Ausbildung <a id="art-1"></a>
 
-### 1 Die Ausbildung richtet sich nach den Bestimmungen des Schweizerischen Roten Kreuzes (SRK) für die Diplomausbildung Niveau II in Gesundheits- und Krankenpflege.
+<sup>1</sup> Die Ausbildung richtet sich nach den Bestimmungen des Schweizerischen Roten Kreuzes (SRK) für die Diplomausbildung Niveau II in Gesundheits- und Krankenpflege.
 
-### 2 Die Ausbildung dauert vier Jahre und ist in fünf Ausbildungsphasen eingeteilt. Jede Ausbildungsphase ist in einen Blockkurs, einen Praktikumseinsatz von einem halben Jahr und Ferien unterteilt.
+<sup>2</sup> Die Ausbildung dauert vier Jahre und ist in fünf Ausbildungsphasen eingeteilt. Jede Ausbildungsphase ist in einen Blockkurs, einen Praktikumseinsatz von einem halben Jahr und Ferien unterteilt.
 
-#### § 2 Prüfungen während der Ausbildung <a id="art-2"></a>
+### § 2 Prüfungen während der Ausbildung <a id="art-2"></a>
 
-### 1 Die theoretischen Kenntnisse und die praktischen Fähigkeiten der Lernenden werden während der Ausbildung mittels formativen und summativen Beurteilungsformen laufend überprüft.
+<sup>1</sup> Die theoretischen Kenntnisse und die praktischen Fähigkeiten der Lernenden werden während der Ausbildung mittels formativen und summativen Beurteilungsformen laufend überprüft. 2
 
-### 2 Die formative Beurteilung dient der Lernsteuerung und Lernbegleitung. In jeder Phase, im Blockkurs wie im Praktikum, werden formative Beurteilungen durchgeführt.
+<sup>2</sup> Die formative Beurteilung dient der Lernsteuerung und Lernbegleitung. In jeder Phase, im Blockkurs wie im Praktikum, werden formative Beurteilungen durchgeführt.
 
-### 3 Die summative Beurteilung gibt Auskunft über die erreichten Ziele und Kompetenzen in der theoretischen und der praktischen Ausbildung.
+<sup>3</sup> Die summative Beurteilung gibt Auskunft über die erreichten Ziele und Kompetenzen in der theoretischen und der praktischen Ausbildung.
 
-### 4 Die Selbsteinschätzung der Lernenden dient der Überprüfung des eigenen Lernverhaltens und des Lernstandes. Sie hat formativen Charakter.
+<sup>4</sup> Die Selbsteinschätzung der Lernenden dient der Überprüfung des eigenen Lernverhaltens und des Lernstandes. Sie hat formativen Charakter.
 
-### 5 Während der Ausbildung werden die Kenntnisse, die beruflichen Fähigkeiten und das Verständnis von Zusammenhängen summativ anhand von
+<sup>5</sup> Während der Ausbildung werden die Kenntnisse, die beruflichen Fähigkeiten und das Verständnis von Zusammenhängen summativ anhand von a. schriftlichen und mündlichen Prüfungen, b. schriftlichen Arbeiten und c. Praktikumsqualifikationen überprüft.
 
-## a. schriftlichen und mündlichen Prüfungen,
+### § 3 <a id="art-3"></a>
 
-## b. schriftlichen Arbeiten und
+Beurteilungssystem Das Beurteilungssystem umfasst die folgenden drei Qualitätsstufen: Qualitätsstufe I: Lernziele nicht erreicht, Qualitätsstufe II: Lernziele erreicht, Qualitätsstufe III: Lernziele übertroffen.
 
-## c. Praktikumsqualifikationen
+### § 4 <a id="art-4"></a>
 
-## überprüft.
-
-### § 3 Beurteilungssystem <a id="art-3"></a>
-
-## Das Beurteilungssystem umfasst die folgenden drei Qualitätsstufen:
-
-## Qualitätsstufe I: Lernziele nicht erreicht,
-
-## Qualitätsstufe II: Lernziele erreicht,
-
-## Qualitätsstufe III: Lernziele übertroffen.
-
-### § 4 Definitive Promotion <a id="art-4"></a>
-
-## Definitiv in die nächsthöhere Ausbildungsphase promoviert wird, wer
-
-## a. die formativen Lernerfolgskontrollen absolviert hat,
-
-## b. in den summativen Lernerfolgskontrollen in der Theorie und in jedem Teil der Zulassungsprüfung des fünften Blockkurses wenigstens bei 75 Prozent der Kriterien mindestens Qualitätsstufe II erreicht hat,
-
-## c. in der Praktikumsqualifikation wenigstens bei 75 Prozent der Ziele pro Funktion mindestens Qualitätsstufe II erreicht hat,
-
-## d. in der schriftlichen Arbeit der ersten, zweiten, dritten und vierten Ausbildungsphase wenigstens bei 75 Prozent der Kriterien mindestens Qualitätsstufe II erreicht hat.
+Definitive Promotion Definitiv in die nächsthöhere Ausbildungsphase promoviert wird, wer a. die formativen Lernerfolgskontrollen absolviert hat, b. in den summativen Lernerfolgskontrollen in der Theorie und in jedem Teil der Zulassungsprüfung des fünften Blockkurses wenigstens bei 75 Prozent der Kriterien mindestens Qualitätsstufe II erreicht hat, c. in der Praktikumsqualifikation wenigstens bei 75 Prozent der Ziele pro Funktion mindestens Qualitätsstufe II erreicht hat, d. in der schriftlichen Arbeit der ersten, zweiten, dritten und vierten Ausbildungsphase wenigstens bei 75 Prozent der Kriterien mindestens Qualitätsstufe II erreicht hat.
 
 ### § 5 Provisorische Promotion <a id="art-5"></a>
 
-### 1 Am Ende eines Blockkurses wird für die Fortsetzung der Ausbildung provisorisch promoviert, wer in zwei der vier summativen Lernerfolgskontrollen nur Qualitätsstufe I erreicht hat. Diese sind innert einer von der Schulleitung festgelegten Frist zu wiederholen. In den wiederholten Lernerfolgskontrollen muss mindestens zu je 75 Prozent Qualitätsstufe II erreicht werden.
+<sup>1</sup> Am Ende eines Blockkurses wird für die Fortsetzung der Ausbildung provisorisch promoviert, wer in zwei der vier summativen Lernerfolgskontrollen nur Qualitätsstufe I erreicht hat. Diese sind innert einer von der Schulleitung festgelegten Frist zu wiederholen. In den wiederholten Lernerfolgskontrollen muss mindestens zu je 75 Prozent Qualitätsstufe II erreicht werden.
 
-### 2 Wer in einem Teil der Zulassungsprüfung des fünften Blockkurses nur Qualitätsstufe I erreicht hat, wird für die Fortsetzung der Ausbildung provisorisch promoviert.
+<sup>2</sup> Wer in einem Teil der Zulassungsprüfung des fünften Blockkurses nur Qualitätsstufe I erreicht hat, wird für die Fortsetzung der Ausbildung provisorisch promoviert. 3
 
-### 3 Provisorisch in die nächsthöhere Ausbildungsphase promoviert wird, wer in der summativen schriftlichen Arbeit (Semesterarbeit, Fallstudie, schriftliche Arbeit im Bereich der Forschung) nur Qualitätsstufe I erreicht hat. Diese ist innert einer von der Schulleitung festgelegten Frist zu wiederholen.
+<sup>3</sup> Provisorisch in die nächsthöhere Ausbildungsphase promoviert wird, wer in der summativen schriftlichen Arbeit (Semesterarbeit, Fallstudie, schriftliche Arbeit im Bereich der Forschung) nur Qualitätsstufe I erreicht hat. Diese ist innert einer von der Schulleitung festgelegten Frist zu wiederholen.
 
-### 4 Für Lernende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 7a vorbehalten. 2 
+<sup>4</sup> Für Lernende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 7a vorbehalten.[^art_5-1]
 
-#### § 6 Wiederholung eines Phasenteils <a id="art-6"></a>
+[^art_5-1]: Eingefügt durch Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 252).
 
-### 1 Während der gesamten Ausbildungsdauer kann einmal ein Phasenteil von sechs Monaten wiederholt werden. Vorbehalten bleibt die Wiederholung der Abschlussbeurteilung gemäss § 11.
+### § 6 Wiederholung eines Phasenteils <a id="art-6"></a>
 
-### 2 Die Wiederholung eines Phasenteils von sechs Monaten ist notwendig, wenn
+<sup>1</sup> Während der gesamten Ausbildungsdauer kann einmal ein Phasenteil von sechs Monaten wiederholt werden. Vorbehalten bleibt die Wiederholung der Abschlussbeurteilung gemäss § 11.
 
-## a. die Bedingungen für die Beendigung der provisorischen Promotion nach § 5 nicht erfüllt werden,
+<sup>2</sup> Die Wiederholung eines Phasenteils von sechs Monaten ist notwendig, wenn a. die Bedingungen für die Beendigung der provisorischen Promotion nach § 5 nicht erfüllt werden, b. in mehr als zwei summativen Lernerfolgskontrollen in der Theorie nur Qualitätsstufe I erreicht wurde; für den ersten Blockkurs kommt § 7 Absatz 1a zur Anwendung, c. in der Schlussqualifikation (Praxis) bei weniger als 75 Prozent der Ziele innerhalb jeder einzelnen Funktion Qualitätsstufe II erreicht wurde, d. mehr als ein Teil der Zulassungsprüfung des fünften Blockkurses mit Qualitätsstufe I bewertet wurde.
 
-## b. in mehr als zwei summativen Lernerfolgskontrollen in der Theorie nur Qualitätsstufe I erreicht wurde; für den ersten Blockkurs kommt § 7 Absatz 1a zur Anwendung,
+<sup>3</sup> Wurde während der Ausbildung bereits einmal ein Phasenteil wiederholt, kann die Ausbildung nur im Ausbildungsprogramm Diplomniveau I abgeschlossen werden.
 
-## c. in der Schlussqualifikation (Praxis) bei weniger als 75 Prozent der Ziele innerhalb jeder einzelnen Funktion Qualitätsstufe II erreicht wurde,
+<sup>4</sup> Für Lernende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 7a vorbehalten.[^art_6-1]
 
-## d. mehr als ein Teil der Zulassungsprüfung des fünften Blockkurses mit Qualitätsstufe I bewertet wurde.
+[^art_6-1]: Eingefügt durch Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 252).
 
-### 3 Wurde während der Ausbildung bereits einmal ein Phasenteil wiederholt, kann die Ausbildung nur im Ausbildungsprogramm Diplomniveau I abgeschlossen werden.
+### § 7 Entlassung <a id="art-7"></a>
 
-### 4 Für Lernende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 7a vorbehalten. 3 
+<sup>1</sup> Aus dem Ausbildungsprogramm entlassen wird, wer a. im ersten Blockkurs bei mehr als zwei der summativen Lernerfolgskontrollen nur Qualitätsstufe I erreicht hat, b. nach der Wiederholung eines Phasenteils nicht die definitive Promotion erreicht.
 
-#### § 7 Entlassung <a id="art-7"></a>
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Verordnung für das Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern vom 5. Dezember 2000[^art_7-1] .
 
-### 1 Aus dem Ausbildungsprogramm entlassen wird, wer
+<sup>3</sup> Für Lernende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 7a vorbehalten. 4
 
-## a. im ersten Blockkurs bei mehr als zwei der summativen Lernerfolgskontrollen nur Qualitätsstufe I erreicht hat,
+[^art_7-1]: SRL Nr. 807
 
-## b. nach der Wiederholung eines Phasenteils nicht die definitive Promotion erreicht.
+### § 7a[^art_7a-1] Sonderbestimmung für Lernende im letzten Ausbildungsprogramm <a id="art-7a"></a>
 
-### 2 Vorbehalten bleiben die Bestimmungen der Verordnung für das Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern vom 5. Dezember 2000 4 .
+<sup>1</sup> Wer provisorisch promoviert wurde und die Bedingungen für die Beendigung der pro-visorischen Promotion nicht erfüllt oder wer ein Praktikum nicht bestanden hat, kann die Ausbildung nur im Ausbildungsprogramm Diplomniveau I abschliessen. Die nicht bestandenen Lernerfolgskontrollen, schriftlichen Arbeiten und Praktika sind nach den Vorgaben der Schulleitung zu wiederholen.
 
-### 3 Für Lernende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 7a vorbehalten. 5 
+<sup>2</sup> Wer sich im Ausbildungsgang Diplomniveau I befindet und trotz Wiederholung die Bedingungen für eine definitive Promotion nicht erfüllt, wird aus dem Ausbildungsgang entlassen.
 
-§ 7a 6          Sonderbestimmung für Lernende im letzten Ausbildungsprogramm
+<sup>3</sup> Wer am Ende des ersten Blockkurses für die Fortsetzung der Ausbildung provisorisch promoviert wurde und die Bedingungen für die Beendigung der provisorischen Promotion nicht erfüllt, wird aus dem Ausbildungsgang entlassen.
 
-### 1 Wer provisorisch promoviert wurde und die Bedingungen für die Beendigung der provisorischen Promotion nicht erfüllt oder wer ein Praktikum nicht bestanden hat, kann die Ausbildung nur im Ausbildungsprogramm Diplomniveau I abschliessen. Die nicht bestandenen Lernerfolgskontrollen, schriftlichen Arbeiten und Praktika sind nach den Vorgaben der Schulleitung zu wiederholen.
+<sup>4</sup> Wer die Voraussetzungen für die Zulassung zur Abschlussbeurteilung auf Diplomniveau II trotz wiederholten Lernerfolgskontrollen oder Praktika erneut nicht erfüllt, ist nur zur Abschlussbeurteilung auf Diplomniveau I zugelassen.
 
-### 2 Wer sich im Ausbildungsgang Diplomniveau I befindet und trotz Wiederholung die Bedingungen für eine definitive Promotion nicht erfüllt, wird aus dem Ausbildungsgang entlassen.
-
-### 3 Wer am Ende des ersten Blockkurses für die Fortsetzung der Ausbildung provisorisch promoviert wurde
-
-## und die Bedingungen für die Beendigung der provisorischen Promotion nicht erfüllt, wird aus dem Ausbildungsgang entlassen.
-
-### 4 Wer die Voraussetzungen für die Zulassung zur Abschlussbeurteilung auf Diplomniveau II trotz wiederholten Lernerfolgskontrollen oder Praktika erneut nicht erfüllt, ist nur zur Abschlussbeurteilung auf Diplomniveau I zugelassen.
+[^art_7a-1]: Eingefügt durch Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 252).
 
 ## II. Abschlussbeurteilung
 
-### § 8 Zulassungsbedingungen <a id="art-8"></a>
+### § 8 <a id="art-8"></a>
 
-## Voraussetzungen für die Zulassung zur Abschlussbeurteilung sind, dass
+Zulassungsbedingungen Voraussetzungen für die Zulassung zur Abschlussbeurteilung sind, dass a. bei den schriftlichen und mündlichen Prüfungen in Gesundheitsförderung, im Pflegefachwissen und in Pathologie/Pathophysiologie mindestens bei je 75 Prozent der Kriterien Qualitätsstufe II erreicht wurde, b. der oder die Lernende in der gesamten Ausbildungszeit nicht mehr als 80 Arbeits- oder Schultage gefehlt hat.
 
-## a. bei den schriftlichen und mündlichen Prüfungen in Gesundheitsförderung, im Pflegefachwissen und in Pathologie/Pathophysiologie mindestens bei je 75 Prozent der Kriterien Qualitätsstufe II erreicht wurde,
+### § 9 <a id="art-9"></a>
 
-## b. der oder die Lernende in der gesamten Ausbildungszeit nicht mehr als 80 Arbeits- oder Schultage gefehlt hat.
+Inhalt Die Abschlussbeurteilung besteht aus folgenden Teilen: a. schriftliche Prüfung (Bearbeitung einer Fallstudie), b. praktische Prüfung (Beobachtung der Lernenden in einer Pflegesituation), c. mündliche Prüfung (Fachgespräch), d. Praktikumsbericht (Praktikumsqualifikation der letzten Ausbildungsphase). 5
 
-### § 9 Inhalt <a id="art-9"></a>
+### § 10 <a id="art-10"></a>
 
-## Die Abschlussbeurteilung besteht aus folgenden Teilen:
-
-## a. schriftliche Prüfung (Bearbeitung einer Fallstudie),
-
-## b. praktische Prüfung (Beobachtung der Lernenden in einer Pflegesituation),
-
-## c. mündliche Prüfung (Fachgespräch),
-
-## d. Praktikumsbericht (Praktikumsqualifikation der letzten Ausbildungsphase).
-
-### § 10 Diplom <a id="art-10"></a>
-
-## Das Diplom in Gesundheits- und Krankenpflege wird erteilt, wenn in allen vier Prüfungsteilen mindestens Qualitätsstufe II und bei wenigstens 75 Prozent sämtlicher Kriterien Qualitätsstufe II erreicht wurde.
+Diplom Das Diplom in Gesundheits- und Krankenpflege wird erteilt, wenn in allen vier Prüfungsteilen mindestens Qualitätsstufe II und bei wenigstens 75 Prozent sämtlicher Kriterien Qualitätsstufe II erreicht wurde.
 
 ### § 11 Wiederholung <a id="art-11"></a>
 
-### 1 Lernende, welche die Abschlussbeurteilung nicht bestehen, haben folgende Wiederholungsmöglichkeiten:
+<sup>1</sup> Lernende, welche die Abschlussbeurteilung nicht bestehen, haben folgende Wiederholungsmöglichkeiten: a. einmalige Wiederholung eines einzigen, nicht bestandenen Prüfungsteils gemäss § 9 Unterabsätze a–c ohne Verlängerung der Ausbildungszeit, b. einmalige Wiederholung mehrerer Prüfungsteile gemäss § 9 Unterabsätze a–c nach einer zusätzlichen Ausbildungszeit von drei Monaten, c. Wiederholung eines Phasenteils von sechs Monaten bei Nichtbestehen des Abschlusspraktikums.
 
-## a. einmalige Wiederholung eines einzigen, nicht bestandenen Prüfungsteils gemäss § 9 Unterabsätze a–c ohne Verlängerung der Ausbildungszeit,
-
-## b. einmalige Wiederholung mehrerer Prüfungsteile gemäss § 9 Unterabsätze a–c nach einer zusätzlichen Ausbildungszeit von drei Monaten,
-
-## c. Wiederholung eines Phasenteils von sechs Monaten bei Nichtbestehen des Abschlusspraktikums.
-
-### 2 Ist das Resultat erneut ungenügend, ist die Abschlussbeurteilung definitiv nicht bestanden.
+<sup>2</sup> Ist das Resultat erneut ungenügend, ist die Abschlussbeurteilung definitiv nicht bestanden.
 
 ## III. Schlussbestimmungen
 
-### § 12 Rechtsmittel <a id="art-12"></a>
+### § 12[^art_12-1] <a id="art-12"></a>
 
-## Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 7 schriftlich und begründet Beschwerde geführt werden. Die Beschwerdefrist beträgt 20 Tage.
+Rechtsmittel Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Berufsbildung und die Weiterbildung [^art_12-2] sowie des Gesetzes über die Verwaltungsrechtspflege[^art_12-3]  schriftlich und begründet Beschwerde geführt werden.
 
-### § 13 Inkrafttreten <a id="art-13"></a>
+[^art_12-1]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
+[^art_12-2]: SRL Nr. 430
+[^art_12-3]: SRL Nr. 40
 
-## Das Reglement tritt am 1. Februar 2005 in Kraft. Es ist zu veröffentlichen.
+### § 13 <a id="art-13"></a>
 
-## Luzern, 28. Januar 2005
+Inkrafttreten Das Reglement tritt am 1. Februar 2005 in Kraft. Es ist zu veröffentlichen.
 
-## Im Namen des Regierungsrates
+Luzern, 28. Januar 2005
 
-## Der Schultheiss: Max Pfister
-
-## Der Staatsschreiber: Viktor Baumeler
-
-\* G 2005 23
-
-1 SRL Nr. 800
-
-2 Eingefügt durch Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 252).
-
-3 Eingefügt durch Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 252).
-
-4 SRL Nr. 807
-
-5 Eingefügt durch Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 252).
-
-6 Eingefügt durch Änderung vom 26. September 2006, in Kraft seit dem 1. Oktober 2006 (G 2006 252).
-
-7 SRL Nr. 40 Tabelle der Änderungen des Reglements über Ausbildung, Prüfungen und Promotion an der Schule in Sursee für Gesundheits- und Krankenpflege Diplomniveau II am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern vom 28. Januar 2005 (G 2005 23)
+Im Namen des Regierungsrates Der Schultheiss: Max Pfister Der Staatsschreiber: Viktor Baumeler

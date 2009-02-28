@@ -3,202 +3,173 @@ canton: "LU"
 nr: "809b"
 title: "Reglement über Ausbildung und Diplomierung an der Schule für Physiotherapie am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern"
 link: "https://www.lexfind.ch/fe/de/tol/11163"
-version_date: "2006-04-15"
+version_date: "2009-03-01"
 type: "Reglement"
 in_force_since: "2006-04-15"
 source_format: "pdf"
 ---
 
-# Reglement über Ausbildung und Diplomierung an der Schule für Physiotherapie am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern
+# Nr. 809b Reglement über Ausbildung und Diplomierung an der Schule für Physiotherapie am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern 
 
-## vom 11 . März 2003*
+## vom 11. März 2003 * (Stand 1. März 2009)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 2 Absatz 2 und 55 des Gesundheitsgesetzes vom 29. Juni 1981 1 ,
+gestützt auf die §§ 2 Absatz 2 und 55 des Gesundheitsgesetzes vom 29. Juni 1981[^vom_11_märz_2003_stand_1_märz_2009-1] , auf Antrag des Bildungsdepartementes,
 
-## auf Antrag des Bildungsdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_11_märz_2003_stand_1_märz_2009-1]: SRL Nr. 800
 
 ## I. Ausbildung, Prüfungen und Promotion
 
 ### § 1 Ausbildung <a id="art-1"></a>
 
-### 1 Die Ausbildung zur diplomierten Physiotherapeutin oder zum diplomierten Physiotherapeuten dauert vier Jahre. Sie wird je zur Hälfte an der Schule und in Praktika absolviert.
+<sup>1</sup> Die Ausbildung zur diplomierten Physiotherapeutin oder zum diplomierten Physiotherapeuten dauert vier Jahre. Sie wird je zur Hälfte an der Schule und in Praktika absolviert.
 
-### 2 Die Ausbildung ist in folgende Phasen aufgeteilt:
+<sup>2</sup> Die Ausbildung ist in folgende Phasen aufgeteilt: Phase 1: elf Monate Ausbildung an der Schule, Phase 2a: sieben Monate Ausbildung an der Schule, Phase 2b: zwölf Monate Ausbildung in der Praxis (dreimal vier Monate), Phase 3a: sechs Monate Ausbildung an der Schule, Phase 3b: zwölf Monate Ausbildung in der Praxis (dreimal vier Monate).
 
-## Phase 1: elf Monate Ausbildung an der Schule,
+<sup>3</sup> Die Ausbildung folgt einem vom Regierungsrat genehmigten Ausbildungskonzept. Darin sind insbesondere Inhalt, Form und Beurteilungskriterien der Qualifikationsschritte umschrieben. 2
 
-## Phase 2a: sieben Monate Ausbildung an der Schule,
+<sup>4</sup> Für das Ausbildungsprogramm sind die Richtziele gemäss den Bestimmungen und Richtlinien des Schweizerischen Roten Kreuzes für die Ausbildung von Physiotherapeutinnen und -therapeuten massgebend.
 
-## Phase 2b: zwölf Monate Ausbildung in der Praxis (dreimal vier Monate),
+### § 2 Qualifikationsschritte <a id="art-2"></a>
 
-## Phase 3a: sechs Monate Ausbildung an der Schule,
+<sup>1</sup> Die erworbenen Kenntnisse und Fähigkeiten der Lernenden werden während der Ausbildung laufend überprüft und bewertet.
 
-## Phase 3b: zwölf Monate Ausbildung in der Praxis (dreimal vier Monate).
+<sup>2</sup> Qualifikationsschritte werden mündlich, schriftlich oder praktisch durchgeführt, entweder als Einzel-, als Paar- oder als Teamarbeiten.
 
-### 3 Die Ausbildung folgt einem vom Regierungsrat genehmigten Ausbildungskonzept. Darin sind insbesondere Inhalt, Form und Beurteilungskriterien der Qualifikationsschritte umschrieben.
+<sup>3</sup> Alle mündlichen und praktischen Qualifikationsschritte werden von ein oder zwei Examinatorinnen oder Examinatoren durchgeführt und beurteilt.
 
-### 4 Für das Ausbildungsprogramm sind die Richtziele gemäss den Bestimmungen und Richtlinien des Schweizerischen Roten Kreuzes für die Ausbildung von Physiotherapeutinnen und -therapeuten massgebend.
+### § 3 <a id="art-3"></a>
 
-#### § 2 Qualifikationsschritte <a id="art-2"></a>
+Bewertung Die Kenntnisse und Fähigkeiten der Lernenden werden mit folgenden Beurteilungen bewertet:
 
-### 1 Die erworbenen Kenntnisse und Fähigkeiten der Lernenden werden während der Ausbildung laufend überprüft und bewertet.
-
-### 2 Qualifikationsschritte werden mündlich, schriftlich oder praktisch durchgeführt, entweder als Einzel-, als Paar- oder als Teamarbeiten.
-
-### 3 Alle mündlichen und praktischen Qualifikationsschritte werden von ein oder zwei Examinatorinnen oder Examinatoren durchgeführt und beurteilt.
-
-#### § 3 Bewertung <a id="art-3"></a>
-
-## Die Kenntnisse und Fähigkeiten der Lernenden werden mit folgenden Beurteilungen bewertet:
-
-## übertroffen = mehr als 90 Prozent der möglichen Bewertungspunkte,
-
-## erreicht = zwischen 70 und 90 Prozent der möglichen Bewertungspunkte,
-
-## nicht erreicht = weniger als 70 Prozent der möglichen Bewertungspunkte.
+| übertroffen | = | mehr als 90 Prozent der möglichen Bewertungspunkte, |
+|---|---|---|
+| erreicht | = | zwischen 70 und 90 Prozent der möglichen Bewertungspunkte, |
+| nicht erreicht | = | weniger als 70 Prozent der möglichen Bewertungspunkte. |
 
 ### § 4 Wiederholung von Qualifikationsschritten <a id="art-4"></a>
 
-### 1 Qualifikationsschritte mit der Beurteilung «nicht erreicht» können einmal wiederholt werden. Praktikumsqualifikationen und in der Regel auch Testsituationen können nicht wiederholt werden.
+<sup>1</sup> Qualifikationsschritte mit der Beurteilung «nicht erreicht» können einmal wiederholt werden. Praktikumsqualifikationen und in der Regel auch Testsituationen können nicht wiederholt werden.
 
-### 2 Die Wiederholung ist spätestens nach vier Wochen zu absolvieren.
+<sup>2</sup> Die Wiederholung ist spätestens nach vier Wochen zu absolvieren.
 
-### 3 Für Studierende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 6a vorbehalten. 2 
+<sup>3</sup> Für Studierende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 6a vorbehalten.[^art_4-1]
 
-#### § 5 Promotion <a id="art-5"></a>
+[^art_4-1]: Eingefügt durch Änderung vom 4. April 2006, in Kraft seit dem 15. April 2006 (G 2006 58).
 
-### 1 Die Schulleitung entscheidet über die Promotion der Studierenden.
+### § 5 Promotion <a id="art-5"></a>
 
-### 2 In die nächste Ausbildungsphase kann übertreten, wer bei allen gemäss Ausbildungskonzept geforderten Qualifikationsschritten mindestens die Beurteilung «erreicht» erzielt hat.
+<sup>1</sup> Die Schulleitung entscheidet über die Promotion der Studierenden.
 
-### 3 Für Studierende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 6a vorbehalten. 3 
+<sup>2</sup> In die nächste Ausbildungsphase kann übertreten, wer bei allen gemäss Ausbildungskonzept geforderten Qualifikationsschritten mindestens die Beurteilung «erreicht» erzielt hat.
 
-#### § 6 Wiederholung von Ausbildungsphasen <a id="art-6"></a>
+<sup>3</sup> Für Studierende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 6a vorbehalten.[^art_5-1] 3
 
-### 1 Wer die Voraussetzungen für den Übertritt in die Ausbildungsphase 2a trotz der Wiederholung von Qualifikationsschritten nicht erfüllt, wird aus der Schule entlassen.
+[^art_5-1]: Eingefügt durch Änderung vom 4. April 2006, in Kraft seit dem 15. April 2006 (G 2006 58).
 
-### 2 Wer die Voraussetzungen für den Übertritt in die Ausbildungsphasen 2b, 3a oder 3b oder für die Zulassung zur Diplomprüfung trotz der Wiederholung von Qualifikationsschritten nicht erfüllt, kann die zuletzt absolvierten zwölf Monate der Ausbildung wiederholen.
+### § 6 Wiederholung von Ausbildungsphasen <a id="art-6"></a>
 
-### 3 Die Wiederholung von Ausbildungsphasen ist nur einmal möglich. Vorbehalten bleibt § 13.
+<sup>1</sup> Wer die Voraussetzungen für den Übertritt in die Ausbildungsphase 2a trotz der Wiederholung von Qualifikationsschritten nicht erfüllt, wird aus der Schule entlassen.
 
-### 4 Für Studierende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 6a vorbehalten. 4 
+<sup>2</sup> Wer die Voraussetzungen für den Übertritt in die Ausbildungsphasen 2b, 3a oder 3b oder für die Zulassung zur Diplomprüfung trotz der Wiederholung von Qualifikationsschritten nicht erfüllt, kann die zuletzt absolvierten zwölf Monate der Ausbildung wiederholen.
 
-§ 6a 5           Sonderbestimmung für Studierende im letzten Ausbildungsprogramm
+<sup>3</sup> Die Wiederholung von Ausbildungsphasen ist nur einmal möglich. Vorbehalten bleibt § 13.
 
-### 1 Qualifikationsschritte mit der Beurteilung «nicht erreicht» können einmal während der gleichen Ausbildungsphase wiederholt werden.
+<sup>4</sup> Für Studierende, die sich im letzten von der Schule angebotenen Ausbildungsprogramm befinden, bleibt § 6a vorbehalten.[^art_6-1]
 
-### 2 In die nächste Ausbildungsphase kann definitiv übertreten, wer bei allen gemäss Ausbildungskonzept geforderten Qualifikationsschritten mindestens die Beurteilung «erreicht» erzielt hat.
+[^art_6-1]: Eingefügt durch Änderung vom 4. April 2006, in Kraft seit dem 15. April 2006 (G 2006 58).
 
-### 3 Wer die Voraussetzungen für den Übertritt in die Ausbildungsphase 2b, 3a oder 3b trotz der Wiederholung von Qualifikationsschritten nicht erfüllt, kann provisorisch in die nächste Ausbildungsphase übertreten, hat aber die nicht erfüllten Qualifikationsschritte noch einmal zu wiederholen. Wer auch dann einen Qualifikationsschritt nicht besteht, wird aus der Schule entlassen.
+### § 6a Sonderbestimmung für Studierende im letzten Ausbildungsprogramm <a id="art-6a"></a>
 
-### 4 Wer die Voraussetzungen für die Zulassung zur Diplomprüfung trotz Wiederholung von Qualifikationsschritten nicht erfüllt, kann die Ausbildungsphase 3b einmal wiederholen. Vorbehalten bleiben die §§ 12 und 13.
+<sup>5</sup>
+
+<sup>1</sup> Qualifikationsschritte mit der Beurteilung «nicht erreicht» können einmal während der gleichen Ausbildungsphase wiederholt werden.
+
+<sup>2</sup> In die nächste Ausbildungsphase kann definitiv übertreten, wer bei allen gemäss Ausbildungskonzept geforderten Qualifikationsschritten mindestens die Beurteilung «erreicht» erzielt hat.
+
+<sup>3</sup> Wer die Voraussetzungen für den Übertritt in die Ausbildungsphase 2b, 3a oder 3b trotz der Wiederholung von Qualifikationsschritten nicht erfüllt, kann provisorisch in die nächste Ausbildungsphase übertreten, hat aber die nicht erfüllten Qualifikationsschritte noch einmal zu wiederholen. Wer auch dann einen Qualifikationsschritt nicht besteht, wird aus der Schule entlassen.
+
+<sup>4</sup> Wer die Voraussetzungen für die Zulassung zur Diplomprüfung trotz Wiederholung von Qualifikationsschritten nicht erfüllt, kann die Ausbildungsphase 3b einmal wiederholen. Vorbehalten bleiben die §§ 12 und 13.
 
 ## II. Diplomprüfung
 
 ### § 7 Prüfungsbestimmungen und -termine <a id="art-7"></a>
 
-### 1 Die Diplomprüfung wird nach den Bestimmungen und Richtlinien des Schweizerischen Roten Kreuzes für die Ausbildung von Physiotherapeutinnen und -therapeuten durchgeführt.
+<sup>1</sup> Die Diplomprüfung wird nach den Bestimmungen und Richtlinien des Schweizerischen Roten Kreuzes für die Ausbildung von Physiotherapeutinnen und -therapeuten durchgeführt.
 
-### 2 Die Prüfungstermine werden von der Schulleitung festgelegt.
+<sup>2</sup> Die Prüfungstermine werden von der Schulleitung festgelegt. 4
 
-#### § 8 Zulassungsbedingungen <a id="art-8"></a>
+### § 8 <a id="art-8"></a>
 
-## Zur Diplomprüfung wird zugelassen, wer
-
-## a. die Ausbildungsphase 3b absolviert und bei den gemäss Ausbildungskonzept geforderten Qualifikationsschritten mindestens die Beurteilung «erreicht» erzielt hat,
-
-## b. in der gesamten Ausbildungszeit nicht mehr als 80 Praktikums- oder Schultage gefehlt hat oder diejenigen Absenzen in Form von Praktikumsverlängerungen nachgeholt hat, welche 80 Tage übersteigen.
+Zulassungsbedingungen Zur Diplomprüfung wird zugelassen, wer a. die Ausbildungsphase 3b absolviert und bei den gemäss Ausbildungskonzept geforderten Qualifikationsschritten mindestens die Beurteilung «erreicht» erzielt hat, b. in der gesamten Ausbildungszeit nicht mehr als 80 Praktikums- oder Schultage gefehlt hat oder diejenigen Absenzen in Form von Praktikumsverlängerungen nachgeholt hat, welche 80 Tage übersteigen.
 
 ### § 9 Inhalt <a id="art-9"></a>
 
-### 1 Die Diplomprüfung besteht aus folgenden Teilprüfungen:
+<sup>1</sup> Die Diplomprüfung besteht aus folgenden Teilprüfungen: a. Befundaufnahme, Befundauswertung und vollständige Behandlung an einer Patientin oder einem Patienten aus der Chirurgie, der Rheumatologie oder der Orthopädie, b. Befundaufnahme, Befundauswertung und vollständige Behandlung an einer Patientin oder einem Patienten aus der inneren Medizin oder der Neurologie, c. Befundaufnahme, Befundauswertung und vollständige Behandlung an einer Patientin oder einem Patienten aus der physikalischen Therapie.
 
-## a. Befundaufnahme, Befundauswertung und vollständige Behandlung an einer Patientin oder einem
+<sup>2</sup> Auf jede Teilprüfung folgt eine mündliche Befragung, in der die Behandlungen zu begründen und Fragen zum entsprechenden Stoffgebiet der Grundlagenfächer und der klinischen Fächer zu beantworten sind.
 
-## Patienten aus der Chirurgie, der Rheumatologie oder der Orthopädie,
+### § 10 Durchführung und Bewertung <a id="art-10"></a>
 
-## b. Befundaufnahme, Befundauswertung und vollständige Behandlung an einer Patientin oder einem Patienten aus der inneren Medizin oder der Neurologie,
+<sup>1</sup> Die Prüfungen werden von zwei Examinatorinnen oder Examinatoren abgenommen, die von der Schulleitung bestimmt werden. Sie müssen über ein Diplom in Physiotherapie verfügen.
 
-## c. Befundaufnahme, Befundauswertung und vollständige Behandlung an einer Patientin oder einem Patienten aus der physikalischen Therapie.
+<sup>2</sup> Die Examinatorinnen und Examinatoren bewerten die Leistungen gemeinsam mit den Beurteilungen gemäss § 3. Bei Uneinigkeit entscheidet die für die mündliche Befragung verantwortliche Person.
 
-### 2 Auf jede Teilprüfung folgt eine mündliche Befragung, in der die Behandlungen zu begründen und Fragen zum entsprechenden Stoffgebiet der Grundlagenfächer und der klinischen Fächer zu beantworten sind.
+<sup>3</sup> Die Prüfung ist nicht öffentlich. An der Prüfung können Expertinnen und Experten des Schweizerischen Roten Kreuzes und mit Bewilligung der Schulleitung auch Dritte teilnehmen.
 
-#### § 10 Durchführung und Bewertung <a id="art-10"></a>
+### § 11 <a id="art-11"></a>
 
-### 1 Die Prüfungen werden von zwei Examinatorinnen oder Examinatoren abgenommen, die von der Schulleitung bestimmt werden. Sie müssen über ein Diplom in Physiotherapie verfügen.
-
-### 2 Die Examinatorinnen und Examinatoren bewerten die Leistungen gemeinsam mit den Beurteilungen gemäss § 3. Bei Uneinigkeit entscheidet die für die mündliche Befragung verantwortliche Person.
-
-### 3 Die Prüfung ist nicht öffentlich. An der Prüfung können Expertinnen und Experten des Schweizerischen Roten Kreuzes und mit Bewilligung der Schulleitung auch Dritte teilnehmen.
-
-#### § 11 Diplom <a id="art-11"></a>
-
-## Das Diplom in Physiotherapie wird erteilt, wenn alle drei Teilprüfungen mindestens mit der Beurteilung «erreicht» bewertet wurden.
+Diplom Das Diplom in Physiotherapie wird erteilt, wenn alle drei Teilprüfungen mindestens mit der Beurteilung «erreicht» bewertet wurden.
 
 ### § 12 Wiederholung einer Teilprüfung <a id="art-12"></a>
 
-### 1 Wird eine Teilprüfung mit «nicht erreicht» bewertet, kann sie frühestens nach vier Monaten wiederholt werden. Der Termin der Nachprüfung wird von der Schulleitung festgelegt. In der Zwischenzeit ist ein Praktikum gemäss den Anordnungen der Schulleitung zu absolvieren.
+<sup>1</sup> Wird eine Teilprüfung mit «nicht erreicht» bewertet, kann sie frühestens nach vier Monaten wiederholt werden. Der Termin der Nachprüfung wird von der Schulleitung fest- 5
 
-### 2 Wird die Wiederholungsprüfung erneut mit «nicht erreicht» bewertet, ist die Diplomprüfung definitiv nicht bestanden.
+gelegt. In der Zwischenzeit ist ein Praktikum gemäss den Anordnungen der Schulleitung zu absolvieren.
 
-#### § 13 Wiederholung der Diplomprüfung <a id="art-13"></a>
+<sup>2</sup> Wird die Wiederholungsprüfung erneut mit «nicht erreicht» bewertet, ist die Diplomprüfung definitiv nicht bestanden.
 
-### 1 Wird mehr als eine Teilprüfung mit «nicht erreicht» bewertet, müssen die Ausbildungsphase 3b sowie die ganze Diplomprüfung wiederholt werden. Die Qualifikationsschritte der Ausbildungsphase 3b müssen mindestens mit «erreicht» bewertet werden und können nicht wiederholt werden.
+### § 13 Wiederholung der Diplomprüfung <a id="art-13"></a>
 
-### 2 Werden die Bedingungen gemäss Absatz 1 nicht erfüllt und nicht alle drei Teilprüfungen bestanden, ist die Diplomprüfung definitiv nicht bestanden.
+<sup>1</sup> Wird mehr als eine Teilprüfung mit «nicht erreicht» bewertet, müssen die Ausbildungsphase 3b sowie die ganze Diplomprüfung wiederholt werden. Die Qualifikationsschritte der Ausbildungsphase 3b müssen mindestens mit «erreicht» bewertet werden und können nicht wiederholt werden.
 
-#### § 14 Diplomurkunde <a id="art-14"></a>
+<sup>2</sup> Werden die Bedingungen gemäss Absatz 1 nicht erfüllt und nicht alle drei Teilprüfungen bestanden, ist die Diplomprüfung definitiv nicht bestanden.
 
-## Die Diplomurkunde wird vom Bildungs- und Kulturdepartement 6 ausgestellt und von der Schulleitung
+### § 14 <a id="art-14"></a>
 
-## sowie vom Schweizerischen Roten Kreuz mitunterzeichnet. Das Diplom kann gegen eine Gebühr beim Schweizerischen Roten Kreuz registriert werden.
+Diplomurkunde Die Diplomurkunde wird vom Bildungs- und Kulturdepartement[^art_14-1]  ausgestellt und von der Schulleitung sowie vom Schweizerischen Roten Kreuz mitunterzeichnet. Das Diplom kann gegen eine Gebühr beim Schweizerischen Roten Kreuz registriert werden.
+
+[^art_14-1]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
 
 ## III. Schlussbestimmungen
 
-### § 15 Rechtsmittel <a id="art-15"></a>
+### § 15[^art_15-1] <a id="art-15"></a>
 
-## Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 7 schriftlich und begründet Beschwerde geführt werden. Die Beschwerdefrist beträgt 20 Tage.
+Rechtsmittel Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Berufsbildung und die Weiterbildung [^art_15-2] sowie des Gesetzes über die Verwaltungsrechtspflege[^art_15-3]  schriftlich und begründet Beschwerde geführt werden.
 
-### § 16 Aufhebung eines Erlasses <a id="art-16"></a>
+[^art_15-1]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
+[^art_15-2]: SRL Nr. 430
+[^art_15-3]: SRL Nr. 40
 
-## Das Reglement über Aufnahme, Prüfungen, Promotion und Diplomierung an der Schule für Physiotherapie am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern (Prüfungs- und Promotionsreglement) vom 24. März 2000 8 wird aufgehoben.
+### § 16 <a id="art-16"></a>
 
-### § 17 Übergangsbestimmungen <a id="art-17"></a>
+Aufhebung eines Erlasses Das Reglement über Aufnahme, Prüfungen, Promotion und Diplomierung an der Schule für Physiotherapie am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern (Prüfungs- und Promotionsreglement) vom 24. März 2000[^art_16-1]  wird aufgehoben. 6
 
-## Für Studierende, welche die Ausbildung an der Schule für Physiotherapie im Frühjahr 1999 oder 2000 begonnen haben, gelten die Bestimmungen des Prüfungs- und Promotionsreglements vom 24. März 2000 9 .
+[^art_16-1]: G 2000 176 (SRL Nr. 809b)
 
-### § 18 Inkrafttreten <a id="art-18"></a>
+### § 17 <a id="art-17"></a>
 
-## Das Reglement tritt am 1. April 2003 in Kraft. Es ist zu veröffentlichen.
+Übergangsbestimmungen Für Studierende, welche die Ausbildung an der Schule für Physiotherapie im Frühjahr 1999 oder 2000 begonnen haben, gelten die Bestimmungen des Prüfungs- und Promotionsreglements vom 24. März 2000[^art_17-1] .
 
-## Luzern, 11. März 2003
+[^art_17-1]: G 2000 176 (SRL Nr. 809b)
 
-## Im Namen des Regierungsrates
+### § 18 <a id="art-18"></a>
 
-## Schultheiss: Margrit Fischer-Willimann
+Inkrafttreten Das Reglement tritt am 1. April 2003 in Kraft. Es ist zu veröffentlichen.
 
-## Staatsschreiber: Viktor Baumeler
+Luzern, 11. März 2003
 
-\* G 2003 39
-
-1 SRL Nr. 800
-
-2 Eingefügt durch Änderung vom 4. April 2006, in Kraft seit dem 15. April 2006 (G 2006 58).
-
-3 Eingefügt durch Änderung vom 4. April 2006, in Kraft seit dem 15. April 2006 (G 2006 58).
-
-4 Eingefügt durch Änderung vom 4. April 2006, in Kraft seit dem 15. April 2006 (G 2006 58).
-
-5 Eingefügt durch Änderung vom 4. April 2006, in Kraft seit dem 15. April 2006 (G 2006 58).
-
-6 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-
-7 SRL Nr. 40
-
-8 G 2000 176 (SRL Nr. 809b)
-
-9 G 2000 176 (SRL Nr. 809b) Tabelle der Änderungen des Reglements über Ausbildung und Diplomierung an der Schule für Physiotherapie am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern vom 11. März 2003 (G 2003 39)
+Im Namen des Regierungsrates Schultheiss: Margrit Fischer-Willimann Staatsschreiber: Viktor Baumeler
