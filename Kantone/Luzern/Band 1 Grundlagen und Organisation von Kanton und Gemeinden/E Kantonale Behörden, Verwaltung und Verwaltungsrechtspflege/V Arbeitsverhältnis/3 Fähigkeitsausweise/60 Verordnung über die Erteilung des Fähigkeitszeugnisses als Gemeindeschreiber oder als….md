@@ -3,7 +3,7 @@ canton: "LU"
 nr: "60"
 title: "Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin"
 link: "https://srl.lu.ch/app/de/texts_of_law/60"
-version_date: "2007-07-01"
+version_date: "2009-03-01"
 type: "Verordnung"
 adopted: "2007-06-05"
 in_force_since: "2005-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 60 Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin 
 
-## vom 5. Juni 2007* (Stand 1. Juli 2007)
+## vom 5. Juni 2007* (Stand 1. März 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 31 Absatz 3 des Gemeindegesetzes vom 4. Mai 2004[^vom_5_juni_2007_stand_1_juli_2007-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf § 31 Absatz 3 des Gemeindegesetzes vom 4. Mai 2004[^vom_5_juni_2007_stand_1_märz_2009-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_5_juni_2007_stand_1_juli_2007-1]: SRL Nr. 150
+[^vom_5_juni_2007_stand_1_märz_2009-1]: SRL Nr. 150
 
 ### § 1 Grundsatz <a id="art-1"></a>
 
@@ -46,9 +46,10 @@ d. wirtschaftliche und politische Grundlagen des staatlichen Handelns, e. Public
 
 <sup>1</sup> Die Prüfung richtet sich nach dem Prüfungsreglement der Trägerschaft der anerkannten Ausbildung und hat folgende Mindestanforderungen zu erfüllen: a. In jedem Fachbereich gemäss § 2 ist ein genügender Leistungsnachweis zu erbringen. b. Leistungsnachweise werden durch ausreichende Unterrichtspräsenz, durch mündliche oder schriftliche Prüfungen, durch Fachberichte und Fachreferate sowie durch eine Abschlussarbeit (Diplomarbeit) erbracht. c. Wird die Abschlussarbeit in Gruppen verfasst, muss die Leistung der einzelnen Mitglieder erkennbar und bewertbar sein.
 
-<sup>2</sup> Gegen Entscheide im Zusammenhang mit der Prüfung kann, soweit es um die Erlangung des Fähigkeitszeugnisses als Gemeindeschreiber oder Gemeindeschreiberin geht, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_3-1]  schriftlich und begründet beim Justiz- und Sicherheitsdepartement Verwaltungsbeschwerde geführt werden. Die Beschwerdefrist beträgt 20 Tage.
+<sup>2</sup> Gegen Entscheide im Zusammenhang mit der Prüfung kann, soweit es um die Erlangung des Fähigkeitszeugnisses als Gemeindeschreiber oder Gemeindeschreiberin geht, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_3-1] schriftlich und begründet beim Justiz- und Sicherheitsdepartement Verwaltungsbeschwerde geführt werden.[^art_3-2]
 
 [^art_3-1]: SRL Nr. 40
+[^art_3-2]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
 
 ### § 4 Wahl und Zusammensetzung der Prüfungskommission <a id="art-4"></a>
 
