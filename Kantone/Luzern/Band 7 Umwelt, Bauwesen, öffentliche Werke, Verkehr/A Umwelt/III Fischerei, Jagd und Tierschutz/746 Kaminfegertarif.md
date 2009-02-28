@@ -3,39 +3,39 @@ canton: "LU"
 nr: "746"
 title: "Kaminfegertarif"
 link: "https://www.lexfind.ch/fe/de/tol/11331"
-version_date: "2007-01-01"
+version_date: "2009-03-01"
 type: "Anderes"
 in_force_since: "1996-03-01"
 source_format: "pdf"
 ---
 
-Kaminfegertarif
+# Nr. 746 Kaminfegertarif 
 
-vom 6. Februar 1 <sup>996</sup><sup>*</sup>
+## vom 6. Februar 1996* (Stand 1. März 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 75 des Gesetzes über den Feuerschutz vom 5. November 195 7 <sup>1</sup>   ,
-
-auf Antrag des Finanzdepartementes,
+gestützt auf § 75 des Gesetzes über den Feuerschutz vom 5. November 1957[^vom_6_februar_1996_stand_1_märz_2009-1] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-I. Allgemeine Bestimmungen
+[^vom_6_februar_1996_stand_1_märz_2009-1]: SRL Nr. 740
 
-# § 1 Geltungsbereich <a id="art-1"></a>
+## I. Allgemeine Bestimmungen
 
-Dieser Tarif ordnet die Entschädigung für die dem Kaminfegermeister übertragenen Reinigungsarbeiten und feuerpolizeilichen Kontrollen an den Feuerungs- und Rauchabzugsanlagen.
+### § 1 <a id="art-1"></a>
 
-## § 2 Reinigungsmethode <a id="art-2"></a>
+Geltungsbereich Dieser Tarif ordnet die Entschädigung für die dem Kaminfegermeister übertragenen Reinigungsarbeiten und feuerpolizeilichen Kontrollen an den Feuerungs- und Rauchabzugsanlagen.
+
+### § 2 Reinigungsmethode <a id="art-2"></a>
 
 <sup>1</sup> Der Kaminfeger hat die Reinigungsmethode anzuwenden, die eine fachgemässe Reinigung gewährleistet.
 
-<sup>2</sup> In besonderen Fällen kann die Gebäudeversicherung die Reinigungsmethode vorschreiben.
+<sup>2</sup> In besonderen Fällen kann die Gebäudeversicherung die Reinigungsmethode vorschreiben. 2
 
-II. Entschädigung
+## II. Entschädigung
 
-## § 3 Grundsätze der Bemessung <a id="art-3"></a>
+### § 3 Grundsätze der Bemessung <a id="art-3"></a>
 
 <sup>1</sup> Die Entschädigung für Kaminfegerarbeiten bemisst sich entweder nach Vorgabezeit und Grundtaxe oder nach Aufwand und Grundtaxe. Hinzu kommen allfällige Sonderkosten.
 
@@ -45,7 +45,7 @@ II. Entschädigung
 
 <sup>4</sup> Sind Anlagen oder Einrichtungen durch den Kaminfeger nur zu kontrollieren, bemisst sich die Entschädigung nach Aufwand und Grundtaxe.
 
-## § 4 Tarif nach Vorgabezeit <a id="art-4"></a>
+### § 4 Tarif nach Vorgabezeit <a id="art-4"></a>
 
 <sup>1</sup> Die Entschädigung für Kaminfegerarbeiten an den im Tarifanhang 2 aufgeführten Anlagen und Einrichtungen bemisst sich nach Vorgabezeiten.
 
@@ -55,121 +55,99 @@ II. Entschädigung
 
 <sup>4</sup> Wird die Vorgabezeit aus Gründen, die in der Anlage oder Einrichtung liegen, um mehr als 20 Prozent, mindestens aber um 10 Minuten, über- oder unterschritten, so ist nach Aufwand und Grundtaxe abzurechnen.
 
-## § 5 Tarif nach Aufwand <a id="art-5"></a>
+### § 5 <a id="art-5"></a>
 
-Mit dem Tarif nach Aufwand werden die objektbezogenen Reinigungskosten nach Zeitaufwand pro Person für die Arbeiten an der Anlage oder Einrichtung, einschliesslich Beratung, Inkasso und feuerpolizeiliche Kontrolle, abgegolten.
+Tarif nach Aufwand Mit dem Tarif nach Aufwand werden die objektbezogenen Reinigungskosten nach Zeitaufwand pro Person für die Arbeiten an der Anlage oder Einrichtung, einschliesslich Beratung, Inkasso und feuerpolizeiliche Kontrolle, abgegolten.
 
-## § 6 Grundtaxe <a id="art-6"></a>
+### § 6 <a id="art-6"></a>
 
-Mit der Grundtaxe gemäss Tarifanhang 2 wird ein Teil jener Kosten abgegolten, welche der einzelnen Anlage oder Einrichtung nicht direkt zugerechnet werden können, insbesondere Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen, Bereitstellen und Versorgen der Geräte, Fahrzeuge, Werkzeuge und Maschinen, Abrechnung, Arbeitspausen und persönliche Reinigung des Kaminfegers.
+Grundtaxe Mit der Grundtaxe gemäss Tarifanhang 2 wird ein Teil jener Kosten abgegolten, welche der einzelnen Anlage oder Einrichtung nicht direkt zugerechnet werden können, insbesondere Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen, Bereitstellen und Versorgen der Geräte, Fahrzeuge, Werkzeuge und Maschinen, Abrechnung, Arbeitspausen und persönliche Reinigung des Kaminfegers. 3
 
-## § 7 Zusatzarbeiten <a id="art-7"></a>
+### § 7 <a id="art-7"></a>
 
-Zusatzarbeiten, insbesondere die alkalische Reinigung von Anlagen oder Einrichtungen, dürfen nur mit dem Einverständnis des Eigentümers, des Mieters oder deren Vertreter ausgeführt werden.
+Zusatzarbeiten Zusatzarbeiten, insbesondere die alkalische Reinigung von Anlagen oder Einrichtungen, dürfen nur mit dem Einverständnis des Eigentümers, des Mieters oder deren Vertreter ausgeführt werden.
 
-## § 8 Besondere Fälle <a id="art-8"></a>
+### § 8 Besondere Fälle <a id="art-8"></a>
 
 <sup>1</sup> Für Arbeiten ausserhalb des ordentlichen Reinigungs- und Kontrollturnus oder des zugeteilten Gebiets kann die Gebäudeversicherung die Grundtaxe angemessen erhöhen.
 
 <sup>2</sup> Bei Reinigungs- und Kontrollarbeiten in Siedlungen, die nicht mit Motorfahrzeugen erreicht werden können, kann die entsprechende Fusswegzeit nach Aufwand berechnet werden. Die aufgewendete Zeit ist auf die einzelnen Anlagen und Einrichtungen zu verteilen. Dasselbe gilt für allfällige Fahrbewilligungsgebühren und Transportkosten.
 
-## § 9 Vereitelte Reinigung oder Kontrolle <a id="art-9"></a>
+### § 9 <a id="art-9"></a>
 
-Kann die ordentlich angekündigte Reinigung oder Kontrolle wegen Verschuldens des Eigentümers oder des Mieters oder deren Vertreter nicht erfolgen, kann die Grundtaxe verrechnet werden.
+Vereitelte Reinigung oder Kontrolle Kann die ordentlich angekündigte Reinigung oder Kontrolle wegen Verschuldens des Eigentümers oder des Mieters oder deren Vertreter nicht erfolgen, kann die Grundtaxe verrechnet werden.
 
-## § 10 Überzeit <a id="art-10"></a>
+### § 10 <a id="art-10"></a>
 
-Für vom Kunden angeforderte Kaminfegerarbeiten ausserhalb der ordentlichen Arbeitszeit sind die gemäss diesem Tarif berechnete Entschädigung sowie folgende Zuschläge zu entrichten:
+Überzeit Für vom Kunden angeforderte Kaminfegerarbeiten ausserhalb der ordentlichen Arbeitszeit sind die gemäss diesem Tarif berechnete Entschädigung sowie folgende Zuschläge zu entrichten: Überzeit (18.00–20.00, 6.00–7.00 Uhr) 25 % Samstags- und Nachtarbeit (20.00–6.00 Uhr) 50 % Sonntagsarbeit 100 %
 
-Überzeit (18.00–20.00, 6.00–7.00 Uhr)                             25%
-
-Samstags- und Nachtarbeit (20.00 –6.00 Uhr)                     50%
-
-Sonntagsarbeit                                                                    100%
-
-## § 11 Sonderkosten <a id="art-11"></a>
+### § 11 Sonderkosten <a id="art-11"></a>
 
 <sup>1</sup> Gesamtarbeitsvertraglich vereinbarte und von der Gebäudeversicherung anerkannte Sonderentschädigungen für spezielle Arbeiten, insbesondere für das Einsteigen in Anlagen oder Einrichtungen, dürfen zusätzlich verrechnet werden.
 
-<sup>2</sup> Das für die Reinigung benötigte Verbrauchsmaterial ist im Stundenansatz eingeschlossen. Davon ausgenommen sind die auf die einzelne Anlage oder Einrichtung bezogenen Kosten, insbesondere für Gas, Schlämmaterial und Konservierungsmittel.
+<sup>2</sup> Das für die Reinigung benötigte Verbrauchsmaterial ist im Stundenansatz eingeschlossen. Davon ausgenommen sind die auf die einzelne Anlage oder Einrichtung bezogenen Kosten, insbesondere für Gas, Schlämmmaterial und Konservierungsmittel.
 
-<sup>3</sup> Der Einsatz von Spezialgeräten für die Reinigung und Kontrolle von Grossfeuerungsanlagen, wie Kehrichtverbrennungsanlagen, industrielle Grossfeuerungen und ähnliche Anlagen oder Einrichtungen, kann zusätzlich verrechnet werden.
+<sup>3</sup> Der Einsatz von Spezialgeräten für die Reinigung und Kontrolle von Grossfeuerungsanlagen, wie Kehrichtverbrennungsanlagen, industrielle Grossfeuerungen und ähnliche Anlagen oder Einrichtungen, kann zusätzlich verrechnet werden. 4
 
-## § 12 Rechnungsstellung <a id="art-12"></a>
+### § 12 Rechnungsstellung <a id="art-12"></a>
 
 <sup>1</sup> Der Kaminfeger ist verpflichtet, dem Kunden den detaillierten Arbeitsrapport auf dem von der Gebäudeversicherung genehmigten Formular auszuhändigen. Das Formular enthält den Zeitaufwand, den Rechnungsbetrag und die Grundsätze des Tarifs.
 
 <sup>2</sup> Reklamationen sind beim zuständigen Kaminfegermeister anzubringen.
 
-III. Schlussbestimmungen
+## III. Schlussbestimmungen
 
-## § 13 Rechtsmittel <a id="art-13"></a>
+### § 13[^art_13-1] <a id="art-13"></a>
 
-Beschwerden gegenüber Kaminfegermeistern bezüglich Anwendung dieses Tarifs sind innert 20 Tagen seit erfolgter Rechnungsstellung bei der Gebäudeversicherung des Kantons Luzern unter Beilage der Rechnung einzureichen.
+Rechtsmittel Beschwerden gegenüber Kaminfegermeistern bezüglich Anwendung dieses Tarifs sind innert 30 Tagen seit erfolgter Rechnungsstellung bei der Gebäudeversicherung des Kantons Luzern unter Beilage der Rechnung einzureichen.
 
-## § 14 Weisungen <a id="art-14"></a>
+[^art_13-1]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
 
-Die Gebäudeversicherung kann für die Anwendung dieses Tarifs Weisungen erteilen.
+### § 14 <a id="art-14"></a>
 
-## § 15 Aufhebung eines Erlasses <a id="art-15"></a>
+Weisungen Die Gebäudeversicherung kann für die Anwendung dieses Tarifs Weisungen erteilen.
 
-Der Kaminfegertarif vom 23. Februar 1988 <sup>2</sup>    wird aufgehoben.
+### § 15 <a id="art-15"></a>
 
-## Lehrlinge
+Aufhebung eines Erlasses Der Kaminfegertarif vom 23. Februar 1988[^art_15-1]  wird aufgehoben.
 
-## in Fr.
+[^art_15-1]: G 1988 50 (SRL Nr. 746)
 
-## Anhang 2
+### Lehrlinge in Fr.
 
-## Vorgabezeit
+### Lehrlinge in Fr.
 
-### § 16 Inkrafttreten <a id="art-16"></a>
+#### § 16 <a id="art-16"></a>
 
-Der Tarif tritt am 1. März 1996 in Kraft. Er ist zu veröffentlichen. Luzern, 6. Februar 1996
+Inkrafttreten Der Tarif tritt am 1. März 1996 in Kraft. Er ist zu veröffentlichen.
 
-Im Namen des Regierungsrates
+Luzern, 6. Februar 1996
 
-Der Schultheiss: Fellmann
+Im Namen des Regierungsrates Der Schultheiss: Fellmann Der Staatsschreiber: Baumeler 5
 
-Der Staatsschreiber: Baumeler * G 1996 36
+Anhang 1[^art_16-1]
 
-1 SRL Nr. 740
+[^art_16-1]: Fassung gemäss Änderung vom 14. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 331).
 
-2 G 1988 50 (SRL Nr. 746) Anhang 1 <sup>1</sup>
-
-Stundenansatz und Umrechnungstabelle
+## Stundenansatz und Umrechnungstabelle
 
 Der Stundenansatz exkl. MWSt. beträgt
 
-für Meister und Gesellen Fr. 72.– für Lehrlinge Fr. 27.–
+| für Meister und Gesellen für Lehrlinge | Fr. 72.– Fr. 27.– |
+|---|---|
 
-Umrechnungstabelle
+## Umrechnungstabelle
 
-| Arbeiten nach Vorgabezeit |  | Arbeiten nach Aufwand |  |  |
+Arbeiten nach Vorgabezeit Arbeiten nach Aufwand Grundtaxe
+
+| Vorgabezeit | Meister, Gesellen | Zeitaufwand | Meister, Gesellen |
+|---|---|---|---|
+
+Lehrlinge
+
+| in Min. | in Fr. | in Min. | in Fr. | |
 |---|---|---|---|---|
-| Grundtaxe |  |  |  |  |
-| Vorgabezeit | Meister, Gesellen | Zeitaufwand | Meister, Gesellen |  |
-|  | Lehrlinge |  |  |  |
-| in Min. | in Fr. | in Min. | in Fr. |  |
-| 1 | 1.20 | 1 | 1.20 | 0.45 |
-| 2 | 2.40 | 2 | 2.40 | 0.90 |
-| 3 | 3.60 | 3 | 3.60 | 1.35 |
-| 4 | 4.80 | 4 | 4.80 | 1.80 |
-| 5 | 6.00 | 5 | 6.00 | 2.25 |
-| 6 | 7.20 | 6 | 7.20 | 2.70 |
-| 7 | 8.40 | 7 | 8.40 | 3.15 |
-| 8 | 9.60 | 8 | 9.60 | 3.60 |
-| 9 | 10.80 | 9 | 10.80 | 4.05 |
-| 10 | 12.00 | 10 | 12.00 | 4.50 |
-| 15 | 18.00 | 15 | 18.00 | 6.75 |
-| 20 | 24.00 | 20 | 24.00 | 9.00 |
-| 30 | 36.00 | 30 | 36.00 | 13.50 |
-| 40 | 48.00 | 40 | 48.00 | 18.00 |
-| 50 | 60.00 | 50 | 60.00 | 22.50 |
-| 60 | 72.00 | 60 | 72.00 | 27.00 |
-| 70 | 84.00 | 70 | 84.00 | 31.50 |
-| 80 | 96.00 | 80 | 96.00 | 36.00 |
-| 90 | 108.00 | 90 | 108.00 | 40.50 |
+| 1 2 3 4 5 6 7 8 9 10 15 20 30 40 50 60 70 80 90 | 1.20 2.40 3.60 4.80 6.00 7.20 8.40 9.60 10.80 12.00 18.00 24.00 36.00 48.00 60.00 72.00 84.00 96.00 108.00 | 1 2 3 4 5 6 7 8 9 10 15 20 30 40 50 60 70 80 90 | 1.20 2.40 3.60 4.80 6.00 7.20 8.40 9.60 10.80 12.00 18.00 24.00 36.00 48.00 60.00 72.00 84.00 96.00 108.00 | 0.45 0.90 1.35 1.80 2.25 2.70 3.15 3.60 4.05 4.50 6.75 9.00 13.50 18.00 22.50 27.00 31.50 36.00 40.50 |
 | 100 | 120.00 | 100 | 120.00 | 45.00 |
 | 110 | 132.00 | 110 | 132.00 | 49.50 |
 | 120 | 144.00 | 120 | 144.00 | 54.00 |
@@ -178,33 +156,42 @@ Umrechnungstabelle
 | 150 | 180.00 | 150 | 180.00 | 67.50 |
 | 160 | 192.00 | 160 | 192.00 | 72.00 |
 | 170 | 204.00 | 170 | 204.00 | 76.50 |
-| 180 | 216.00 228.00 240.00 | 180 | 216.00 228.00 240.00 | 81.00 85.50 90.00 |
-|  | 252.00 |  | 252.00 | 94.50 |
 
-99.00 103.50 108.00
+6
 
-<sup>1</sup> Fassung gemäss Änderung vom 14. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 331).
+|  |  |  |  | 81.00 |
+|---|---|---|---|---|
+| Arbeiten nach Vorgabezeit |  | Arbeiten nach | Aufwand |  |
+| Grundtaxe |  |  |  |  |
+| Vorgabezeit in Min. 190 200 210 220 230 240 | Meister, Gesellen Lehrlinge in Fr. 228.00 240.00 252.00 264.00 276.00 288.00 | Zeitaufwand in Min. 190 200 210 220 230 240 | Meister, Gesellen in Fr. 228.00 240.00 252.00 264.00 276.00 288.00 | 85.50 90.00 94.50 99.00 103.50 108.00 |
 
-| 1. | Grundtaxe <sup>1</sup> | 15 Min. |
+7
+
+Anhang 2
+
+## Vorgabezeit
+
+| 1. | Grundtaxe[^vorgabezeit-1] | 15 Min. |
 |---|---|---|
 
 Die Grundtaxe darf nur einmal pro selbständigen Haushalt verrechnet werden. Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen Arbeitsgang gereinigt werden, beträgt die Vorgabezeit 5 Minuten pro Wohnung, mindestens aber die volle Grundtaxe pro Haus. Bei gewerblich genutzten Häusern ist diese Regelung sinngemäss anzuwenden.
 
-<sup>2.</sup> Zentralheizungen 2.1 Reinigung von Zentralheizungen inkl. Kamin und Verbindungswege bis zu 3 m Länge
+2\. Zentralheizungen
 
-| Leistung in kW bis  –       30 30,1–       40 40,1–       50 50,1–       60 60,1–       70 70,1–       80 80,1–       90 90,1–     100 100,1–     150 150,1–     200 200,1–     250 250,1–     300 300,1–     350 350,1–     400 400,1–     450 450,1–     500 500,1–     600 600,1–     700 700,1–     800 800,1–     900 900,1–   1000 | kcal/h (1 kW = 860 kcal/h) bis      –       25 800 25 801–       34 400 34 401–       43 000 43 001–       51 600 51 601–       60 200 60 201–       68 800 68 801–       77 400 77 401–       86 000 86 001–       129 000 129 001–       172 000 172 001–       215 000 215 001–       258 000 258 001–       301 000 301 001–       344 000 344 001–       387 000 387 001–       430 000 430 001–       516 000 516 001–       602 000 602 001–       688 000 688 001–       774 000 774 001–       860 000 | Vorgabezeit in Minuten 50 60 65 70 75 80 85 90 110 125 140 155 170 180 190 200 210 220 230 240 250 |
-|---|---|---|
+2.1 Reinigung von Zentralheizungen inkl. Kamin und Verbindungswege bis zu 3 m
+
+| Länge Leistung in kW bis  – 30,1– 40,1– 50,1– 60,1– 70,1– 80,1– 90,1– 100,1– 150,1– 200,1– 250,1– 300,1– 350,1– 400,1– 450,1– 500,1– 600,1– 700,1– 800,1– | 30 40 50 60 70 80 90 100 150 200 250 300 350 400 450 500 600 700 800 900 | kcal/h (1 kW = bis      – 25 801– 34 401– 43 001– 51 601– 60 201– 68 801– 77 401– 86 001– 129 001– 172 001– 215 001– 258 001– 301 001– 344 001– 387 001– 430 001– 516 001– 602 001– 688 001– | 860 kcal/h) 25 800 34 400 43 000 51 600 60 200 68 800 77 400 86 000 129 000 172 000 215 000 258 000 301 000 344 000 387 000 430 000 516 000 602 000 688 000 774 000 | Vorgabezeit in Minuten 50 60 65 70 75 80 85 90 110 125 140 155 170 180 190 200 210 220 230 240 |
+|---|---|---|---|---|
+| 900,1– 1000 | 774 001– | 860 000 | 250 |
 | Anlagen mit einer Leistung von über 1000 kW | nach Aufwand |
-| 2.2 | Zuschlag für Verbrennungshilfen und Einbauten |
-| bis 5 Bestandteile | in der Vorgabezeit |
 
-inbegriffen ab 6 Bestandteilen <sup>1</sup>/<sup>10</sup> der Vorgabezeit
+8
 
-| 2.3 | Reinigung von Filteranlagen | nach Aufwand |
-|---|---|---|
-| 3. | Kochherd-, Kachel- und Backofenzentralheizungen, inkl. |
+| 2.2 Zuschlag für Verbrennungshilfen und Einbauten bis 5 Bestandteile ab 6 Bestandteilen 2.3 Reinigung von Filteranlagen | in der Vorgabezeit inbegriffen 1/<sup>10</sup> der Vorgabezeit nach Aufwand |
+|---|---|
+| 3. | Kochherd-, Kachel- und Backofenzentralheizungen, inkl. drei |
 
-drei Züge
+Züge
 
 | bis 20 kW     (17 200 kcal/h) ab 20,1 kW   (17 201 kcal/h) | 40 Min. 50 Min. |
 |---|---|
@@ -219,33 +206,47 @@ Anlagen
 |---|---|
 | Zuschlag für jeden weiteren Zug | 4 Min. |
 | Zuschlag je Aufsatz | 6 Min. |
-| 5. Lochherde Grundansatz inkl. 3 Kochlöcher Zuschlag für jedes weitere Kochloch (als ein Kochloch gelten auch Bratöfen, aushebbare und eingebaute Schiffe und Kochplatten) Zuschlag für Warmwasser- und Boilereinbauten | 10 Min. 4 Min. 4 Min. |
-| 6. Plattenherde bis 30 dm<sup>2</sup> Herdoberfläche Zuschlag für weitere 10 dm<sup>2</sup> je Zuschlag für Warmwasser- und Boilereinbauten Zuschlag für Bratöfen | 16 Min. 4 Min. 4 Min. 4 Min. |
-| 7. Ölöfen bis 10 kW     (8600 kcal/h), 1 Brenner ab 10,1 kW   (8601 kcal/h), 1 Brenner Zuschlag für Ein- und Ausbau elektr. Zündung Verbrennungsluftventilator | 20 Min. 25 Min. 5 Min. 10 Min. |
-| 8. | Cheminées, Rauchkammern, Rauchküchen und ähnliche |
+| 5.  Lochherde |  |
+| Grundansatz inkl. 3 Kochlöcher | 10 Min. |
+| Zuschlag für jedes weitere Kochloch (als ein Kochloch gelten auch Bratöfen, aushebbare und eingebaute Schiffe und Kochplatten) | 4 Min. |
+| Zuschlag für Warmwasser- und Boilereinbauten | 4 Min. |
+| 6.  Plattenherde |  |
+| bis 30 dm<sup>2</sup> Herdoberfläche | 16 Min. |
+| Zuschlag für weitere 10 dm<sup>2</sup> je | 4 Min. |
+| Zuschlag für Warmwasser- und Boilereinbauten | 4 Min. |
+| Zuschlag für Bratöfen | 4 Min. |
 
-Anlagen nach Aufwand 9. Kamine und Verbindungswege Bei Zentralheizungen (Ziff. 2) sind Kontrolle und Reinigung der Kamine und bis 3 m lange Verbindungswege in der entsprechenden Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 9.4 verrechnet. Bei allen speziellen Zentralheizungen (Ziff. 3) und Einzelfeuerstellen (Ziff. 4–8) werden Kontrolle und Reinigung des Kamins und von über 3 m langen Verbindungswegen separat berechnet.
+9
 
-| 9.1 | Kamine bis 9 m Länge 9–15 m Länge ab 15 m Länge | 12 Min. 16 Min. 20 Min. |
+| 7. | Ölöfen |  |
 |---|---|---|
+|  | bis 10 kW     (8600 kcal/h), 1 Brenner ab 10,1 kW   (8601 kcal/h), 1 Brenner Zuschlag für Ein- und Ausbau elektr. Zündung Verbrennungsluftventilator | 20 Min. 25 Min. 5 Min. 10 Min. |
+| 8. | Cheminées, Rauchkammern, Rauchküchen und ähnliche Anlagen |
+
+nach Aufwand
+
+9\. Kamine und Verbindungswege
+
+Bei Zentralheizungen (Ziff. 2) sind Kontrolle und Reinigung der Kamine und bis 3 m lange Verbindungswege in der entsprechenden Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 9.4 verrechnet. Bei allen speziellen Zentralheizungen (Ziff. 3) und Einzelfeuerstellen (Ziff. 4–8) werden Kontrolle und Reinigung des Kamins und von über 3 m langen Verbindungswegen separat
+
+|  | berechnet. |  |
+|---|---|---|
+| 9.1 | Kamine bis 9 m Länge 9–15 m Länge ab 15 m Länge | 12 Min. 16 Min. 20 Min. |
 | 9.2 | Steigbare Kamine Kamine, die zur Reinigung innen bestiegen werden müssen | nach Aufwand |
 | 9.3 | Ausbrennen nach Aufwand |  |
 | 9.4 | Verbindungswege 3–5 m Länge 5–8 m Länge ab 8 m Länge (für die Berechnung gelten zwei Winkel als 1 m Länge) | 6 Min. 10 Min. nach Aufwand |
-| 10. | Gasfeuerungen |
-| Feuerungs- und | nach Aufwand |
 
-Rauchabzugsanlagen
+10\. Gasfeuerungen
 
-11\. Gewerbliche Feuerungsanlagen Nicht der Raumheizung dienend, nach Aufwand in gewerblichen, industriellen und ähnlichen Betrieben
+Feuerungs- und Rauchabzugsanlagen nach Aufwand 10
 
-12\. Reinigung mit alkalischen Hilfsmitteln Die Mehrkosten dürfen maximal 50 Prozent der Kosten der mechanischen Reinigung ohne Grundtaxe betragen. In den Kosten sind der zeitliche Mehraufwand und das Material eingeschlossen.
+11\. Gewerbliche Feuerungsanlagen
 
-<sup>1</sup> Fassung gemäss Änderung vom 4. April 2000, in Kraft seit dem 1. Mai 2000 (G 2000 185). Tabelle der Änderungen des Kaminfegertarifs vom 6. Februar 1996 (G 1996 36)
+| Nicht der Raumheizung dienend, in gewerblichen, industriellen und ähnlichen Betrieben | nach Aufwand |
+|---|---|
 
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Änderung | 19. 11. 96 | — | G 1996 298 | Anhang 1 | geändert |
-| 2.  Änderung | 4. 4. 00 | — | G 2000 185 | Anhänge 1, 2 | geändert |
-| 3.  Änderung | 28. 1. 03 | — | G 2003 10 | Anhang 1 | geändert |
-| 4.  Änderung | 14. 11. 06 | — | G 2006 331 | Anhang 1 | geändert |
+12\. Reinigung mit alkalischen Hilfsmitteln
+
+Die Mehrkosten dürfen maximal 50 Prozent der Kosten der mechanischen Reinigung ohne Grundtaxe betragen. In den Kosten sind der zeitliche Mehraufwand und das Material eingeschlossen.
+
+[^vorgabezeit-1]: Fassung gemäss Änderung vom 4. April 2000, in Kraft seit dem 1. Mai 2000 (G 2000 185).
