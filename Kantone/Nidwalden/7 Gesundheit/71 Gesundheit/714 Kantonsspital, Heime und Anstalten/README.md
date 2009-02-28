@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [714.1](714.1%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20%28Spitalgesetz%2C%20SpitG%29.md) | Gesetz über das Kantonsspital | Spitalgesetz, SpitG | 2004-07-01 | 2004-07-01 |
-| [714.11](714.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20%28Spitalverordnung%29.md) | Vollziehungsverordnung zum Gesetz über das Kantonsspital | Spitalverordnung | 2001-01-01 | 2001-01-01 |
 | [714.111](714.111%20Landratsbeschluss%20%C3%BCber%20das%20Dotationskapital%20der%20Spital%20Nidwalden%20Immobilien-Gesellschaft%E2%80%A6.md) | Landratsbeschluss über das Dotationskapital der Spital Nidwalden Immobilien-Gesellschaft und des Kantonsspitals Nidwalden |  | 2001-01-01 | 2001-01-01 |
 | [714.121](714.121%20Spitalratsbeschluss%20%C3%BCber%20die%20Taxen%20des%20Kantonsspitals.md) | Spitalratsbeschluss über die Taxen des Kantonsspitals |  | 1995-01-01 | 2008-05-13 |
 | [714.125](714.125%20Spitalratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20Ambulanzfahrten.md) | Spitalratsbeschluss über die Tarife des Kantonsspitals für Ambulanzfahrten |  | 2005-07-01 | 2005-07-01 |
