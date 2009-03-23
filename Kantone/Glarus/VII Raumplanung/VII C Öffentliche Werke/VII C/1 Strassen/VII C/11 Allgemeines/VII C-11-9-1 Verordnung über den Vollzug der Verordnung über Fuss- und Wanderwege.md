@@ -3,35 +3,48 @@ canton: "GL"
 nr: "VII C/11/9/1"
 title: "Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.9.1"
-version_date: "2006-05-07"
+version_date: "2009-03-24"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# VII C/11/9/1
+# Vollzugsverordnung zur Verordnung über Fuss- und Wanderwege
 
-## Vollzugsverordnung zur Verordnung über Fuss- und Wanderwege
+Vom 21.03.2006 (Stand 24.03.2009)
 
-(Vom 21. März 2006)
+Der Regierungsrat,
 
-## Der Regierungsrat, gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^der_regierungsrat-1] und die Verord-
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1] und die Verordnung vom 15. Februar 2006 über Fuss- und Wanderwege (Fuss- und Wanderwegverordnung)[^preamble-2],
 
-[^der_regierungsrat-1]: GS I A/1/1
+verordnet:
 
-## nung vom 15. Februar 2006 über Fuss- und Wanderwege (Fuss- und Wanderwegverordnung)[^nung_vom_15_februar_2006_über_fuss_und_w-1],
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-2]: GS [VII C/11/9](https://gesetze.gl.ch/data/VII-C.11.9/de)
 
-[^nung_vom_15_februar_2006_über_fuss_und_w-1]: GS VII C/11/9 7.5.2006–30/31
+## Art. 1 Departement Bau und Umwelt <a id="art-1"></a>
 
-## verordnet:
+<sup>1</sup> Das Departement Bau und Umwelt ist das zuständige Departement im Sinne der Fuss- und Wanderwegverordnung.
 
-### Art. 1 Departement für Bau und Umwelt Das Departement für Bau und Umwelt ist das zuständige Departement im Sinne der Fuss- und Wanderwegverordnung. <a id="art-1"></a>
+## Art. 2 Fachstelle <a id="art-2"></a>
 
-### Art. 2 Fachstelle Die Aufgabe der Fachstelle wird vom Departementssekretariat wahrgenommen. <a id="art-2"></a>
+<sup>1</sup> Die Aufgabe der Fachstelle wird von der Hauptabteilung Tiefbau wahrgenommen.
 
-### Art. 3 Übertragung von Aufgaben Folgende Aufgaben können von der Fachstelle im Rahmen der vorhandenen Budgetmittel durch Leistungsaufträge geeigneten Fachorganisationen übertragen werden: a. Fachberatung bei der Wanderwegnetzplanung; b. Fachberatung im Zusammenhang mit Beitragsgesuchen; c. Unterstützung des Departements für Bau und Umwelt bei der kantonalen Aufsicht über die in den Netzplänen enthaltenen Wanderwege. <a id="art-3"></a>
+## Art. 3 Übertragung von Aufgaben <a id="art-3"></a>
 
-### Art. 4 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 25. April 1989 über die Fuss- und Wanderwege aufgehoben. <a id="art-4"></a>
+<sup>1</sup> Folgende Aufgaben können von der Fachstelle im Rahmen der vorhandenen Budgetmittel durch Leistungsaufträge geeigneten Fachorganisationen übertragen werden:
 
-### Art. 5 Inkrafttreten Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft. <a id="art-5"></a>
+- a. Fachberatung bei der Wanderwegnetzplanung;
+- b. Fachberatung im Zusammenhang mit Beitragsgesuchen;
+- c. Unterstützung des Departements Bau und Umwelt bei der kantonalen Aufsicht über die in den Netzplänen enthaltenen Wanderwege.
+
+## Art. 4 Aufhebung bisherigen Rechts <a id="art-4"></a>
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 25. April 1989 über die Fuss- und Wanderwege aufgehoben.
+
+## Art. 5 Inkrafttreten <a id="art-5"></a>
+
+<sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
+
+SBE IX/7 375
