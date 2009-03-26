@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [701.101](701.101%20Reglement%20betreffend%20die%20F%C3%B6rderungsmassnahmen%20in%20Sachen%20Raumplanung.md) | Reglement betreffend die Förderungsmassnahmen in Sachen Raumplanung |  | 1990-06-20 | 1990-06-20 |
 | [701.102](701.102%20Beschluss%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Raumentwicklungskonzepts.md) | Beschluss über die Genehmigung des kantonalen Raumentwicklungskonzepts |  | 1992-10-02 | 1992-10-02 |
 | [701.106](701.106%20Beschluss%20%C3%BCber%20die%20Erhaltung%20der%20Bausubstanz%20ausserhalb%20der%20Bauzonen.md) | Beschluss über die Erhaltung der Bausubstanz ausserhalb der Bauzonen |  | 1993-12-31 | 1993-12-31 |
-| [701.110](701.110%20Reglement%20betreffend%20das%20Verfahren%20%C3%BCber%20die%20Ausscheidung%20von%20Gefahrenzonen.md) | Reglement betreffend das Verfahren über die Ausscheidung von Gefahrenzonen |  | 2006-03-08 | 2006-03-08 |
 | [701.2](701.2%20Gesetz%20%C3%BCber%20die%20Landumlegung%20und%20die%20Grenzregulierung.md) | Gesetz über die Landumlegung und die Grenzregulierung |  | 1991-06-19 | 2007-07-01 |
 | [701.201](701.201%20Reglement%20zur%20Festlegung%20des%20Tarifs%20der%20kantonalen%20Leistungen%20in%20Sachen%20Baulandumlegungen.md) | Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Baulandumlegungen |  | 2009-01-01 | 2009-01-01 |
 | [701.6](701.6%20Gesetz%20%C3%BCber%20die%20Erhebung%20von%20Grundeigent%C3%BCmerbeitr%C3%A4gen%E2%80%A6%20%28Grundeigent%C3%BCmerbeitragsgesetz%29.md) | Gesetz über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke | Grundeigentümerbeitragsgesetz | 1989-01-01 | 1989-01-01 |
