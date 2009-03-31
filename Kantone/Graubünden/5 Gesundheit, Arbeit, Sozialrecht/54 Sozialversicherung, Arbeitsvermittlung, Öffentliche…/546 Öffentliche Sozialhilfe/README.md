@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [546.320](546.320%20Ausf%C3%BChrungsbestimmungen%20zum%20Gesetz%20%C3%BCber%20den%20Lastenausgleich%20f%C3%BCr%20bestimmte%20Sozialleistungen.md) | Ausführungsbestimmungen zum Gesetz über den Lastenausgleich für bestimmte Sozialleistungen |  | 1998-10-27 | 2009-01-01 |
 | [546.380](546.380%20Verordnung%20f%C3%BCr%20den%20Winkelriedfonds%20b%C3%BCndnerischer%20Wehrm%C3%A4nner.md) | Verordnung für den Winkelriedfonds bündnerischer Wehrmänner |  | 1971-01-01 | 1971-01-01 |
 | [546.500](546.500%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Vollziehungsverordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen |  | 1985-01-01 | 2009-01-01 |
+| [546.700](546.700%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung für soziale Einrichtungen | IVSE | 2009-04-01 | 2009-04-01 ([GR 2009-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1942/pdf_file)) |
 | [546.710](546.710%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2009-04-01 | 2009-04-01 |
