@@ -2,9 +2,9 @@
 canton: "LU"
 nr: "885"
 title: "Gesetz über die Familienzulagen"
-short: "Kantonales Familienzulagengesetz, FZG"
+short: "Kantonales Familienzulagengesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/885"
-version_date: "2009-01-01"
+version_date: "2009-04-01"
 type: "Gesetz"
 adopted: "2008-09-08"
 in_force_since: "2001-01-01"
@@ -13,30 +13,30 @@ source_format: "pdf"
 
 # Nr. 885 Gesetz über die Familienzulagen (Kantonales Familienzulagengesetz) 
 
-## vom 8. September 2008* (Stand 1. Januar 2009)
+## vom 8. September 2008 * (Stand 1. April 2009)
 
 Der Kantonsrat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 22. April 2008[^vom_8_september_2008_stand_1_januar_2009-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 22. April 2008[^vom_8_september_2008_stand_1_april_2009-1] ,
 
 beschliesst:
 
-[^vom_8_september_2008_stand_1_januar_2009-1]: KR 2008 994
+[^vom_8_september_2008_stand_1_april_2009-1]: KR 2008 994
 
 ## I. Gegenstand und Unterstellung
 
 ### § 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Das Gesetz regelt a. die Familienzulagen an Arbeitnehmerinnen und Arbeitnehmer nichtlandwirtschaftlicher Berufe und an Nichterwerbstätige, die Durchführung der Familienzulagenordnung im Kanton sowie die Finanzierung der Familienzulagen und der Verwaltungskosten, soweit nicht das Bundesgesetz über die Familienzulagen (Familienzulagengesetz) vom 24. März 2006[^art_1-1] gilt, b. die Unterstellung der Selbständigerwerbenden unter dieses Gesetz.
+<sup>1</sup> Das Gesetz regelt a. die Familienzulagen an Arbeitnehmerinnen und Arbeitnehmer nichtlandwirtschaftlicher Berufe und an Nichterwerbstätige, die Durchführung der Familienzulagenordnung im Kanton sowie die Finanzierung der Familienzulagen und der Verwaltungskosten, soweit nicht das Bundesgesetz über die Familienzulagen (Familienzulagengesetz) vom 24. März 2006[^art_1-1]  gilt, b. die Unterstellung der Selbständigerwerbenden unter dieses Gesetz.
 
-<sup>2</sup> Die Familienzulagen an landwirtschaftliche Arbeitnehmerinnen und Arbeitnehmer sowie an selbständigerwerbende Landwirtinnen und Landwirte richtet sich nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^art_1-2]. 2
+<sup>2</sup> Die Familienzulagen an landwirtschaftliche Arbeitnehmerinnen und Arbeitnehmer so- wie an selbständigerwerbende Landwirtinnen und Landwirte richtet sich nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^art_1-2] . 2
 
 [^art_1-1]: SR 836.2. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: SR 836.1
 
 ### § 2 Arbeitgeber, Arbeitnehmerinnen und Arbeitnehmer, Nichterwerbstätige <a id="art-2"></a>
 
-<sup>1</sup> Diesem Gesetz unterstehen a. die Arbeitgeber, die nach Artikel 12 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^art_2-1] beitragspflichtig sind, wenn sich der rechtliche Sitz des Unternehmens im Kanton befindet oder, wenn ein solcher fehlt, wenn der Arbeitgeber im Kanton Wohnsitz hat, b. die Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber nach Artikel 6 AHVG, c. die Nichterwerbstätigen nach Artikel 19 Absatz 1 des Familienzulagengesetzes, die im Kanton Wohnsitz haben.
+<sup>1</sup> Diesem Gesetz unterstehen a. die Arbeitgeber, die nach Artikel 12 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^art_2-1]  beitragspflichtig sind, wenn sich der rechtliche Sitz des Unternehmens im Kanton befindet oder, wenn ein solcher fehlt, wenn der Arbeitgeber im Kanton Wohnsitz hat, b. die Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber nach Artikel 6 AHVG, c. die Nichterwerbstätigen nach Artikel 19 Absatz 1 des Familienzulagengesetzes, die im Kanton Wohnsitz haben.
 
 <sup>2</sup> Als Arbeitnehmer oder Arbeitnehmerin im Sinn von Absatz 1b gelten Personen, die im Kanton für die AHV erfasst sind.
 
@@ -176,9 +176,13 @@ Verwendung der Beiträge Die Beiträge der Arbeitgeber und der Selbständigerwer
 
 <sup>2</sup> Der durchschnittliche Risikosatz aller Familienausgleichskassen ergibt sich aus dem prozentualen Verhältnis zwischen den Familienzulagen, die pro Jahr von allen Familienausgleichskassen im gesetzlichen Umfang ausbezahlt wurden, zuzüglich des Defizits aus der Jahresrechnung der Familienzulagen an die Selbständigerwerbenden, und den AHVpflichtigen jährlichen Lohnsummen aller Familienausgleichskassen.
 
-<sup>3</sup> Der Risikosatz der einzelnen Familienausgleichskasse ergibt sich aus dem Verhältnis zwischen den von ihr im gesetzlichen Umfang ausbezahlten Familienzulagen und der AHV-pflichtigen jährlichen Lohnsumme. 8
+<sup>3</sup> Der Risikosatz der einzelnen Familienausgleichskasse ergibt sich aus dem Verhältnis zwischen den von ihr im gesetzlichen Umfang ausbezahlten Familienzulagen und der AHV-pflichtigen jährlichen Lohnsumme.
 
-<sup>4</sup> Die Familienausgleichskassen haben der Geschäftsstelle der kantonalen Aufsichtskommission bis spätestens am 31. März des folgenden Jahres die AHV-pflichtigen Lohnsummen und die ausbezahlten Familienzulagen zu melden. Erfolgt die Meldung nicht termingerecht, werden für die Berechnung des Lastenausgleichs die AHVpflichtige Lohnsumme des Vorjahres mit einem Zuschlag von 50 Prozent und die ausbezahlten Familienzulagen des Vorjahres verwendet.
+<sup>4</sup> Die Familienausgleichskassen haben der Geschäftsstelle der kantonalen Aufsichtskommission bis spätestens am 31. März des folgenden Jahres die AHV-pflichtigen Lohnsummen und die ausbezahlten Familienzulagen zu melden. Erfolgt die Meldung 8
+
+nicht termingerecht, werden für die Berechnung des Lastenausgleichs die AHVpflichtige Lohnsumme des Vorjahres mit einem Zuschlag von 50 Prozent und die ausbezahlten Familienzulagen des Vorjahres verwendet.[^art_20-1]
+
+[^art_20-1]: Aufgehoben gemäss Urteil 8C_366/2008 des Bundesgerichts vom 1. April 2009, soweit damit bei nicht termingerechter Meldung für die Berechnung des Lastenausgleichs ein Zuschlag von 50 Prozent zur AHV-pflichtigen Lohnsumme des Vorjahres vorgesehen ist. 
 
 #### § 21 Ausgleichszahlungen <a id="art-21"></a>
 
@@ -216,17 +220,19 @@ Ergänzendes Recht Soweit das Familienzulagengesetz und dieses Gesetz nichts and
 
 ### § 26 <a id="art-26"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Gesetz über die Familienzulagen vom 10. März 1981[^art_26-1], b. Grossratsbeschluss über die Anpassung der Familienzulagen vom 6. November 2007[^art_26-2].
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Gesetz über die Familienzulagen vom 10. März 1981[^art_26-1] , b. Grossratsbeschluss über die Anpassung der Familienzulagen vom 6. November 2007[^art_26-2] .
 
 [^art_26-1]: G 1981 60 (SRL Nr. 885)
 [^art_26-2]: G 2007 321 (SRL Nr. 885c)
 
 ### § 27 <a id="art-27"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 2009 in Kraft. Es unterliegt dem fakultativen Referendum[^art_27-1].
+Inkrafttreten Das Gesetz tritt am 1. Januar 2009 in Kraft. Es unterliegt dem fakultativen Referendum[^art_27-1] .
 
 Luzern, 8. September 2008
 
 Im Namen des Kantonsrates Der Präsident: Sepp Furrer Der Staatsschreiber: Markus Hodel
 
 [^art_27-1]: Die Referendumsfrist lief am 12. November 2008 unbenützt ab (K 2008 2961).
+
+\* K 2008 2400 und G 2008 386; Abkürzung FZG
