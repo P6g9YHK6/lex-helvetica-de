@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [120.100](120.100%20Gemeindegesetz.md) | Gemeindegesetz |  | 2005-01-01 | 2007-07-01 |
+| [120.100](120.100%20Gemeindegesetz.md) | Gemeindegesetz |  | 2005-01-01 | 2009-04-01 |
