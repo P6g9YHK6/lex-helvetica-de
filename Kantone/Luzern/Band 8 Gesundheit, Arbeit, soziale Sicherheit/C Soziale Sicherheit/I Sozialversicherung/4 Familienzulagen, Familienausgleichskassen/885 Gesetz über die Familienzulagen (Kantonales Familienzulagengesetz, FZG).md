@@ -4,42 +4,46 @@ nr: "885"
 title: "Gesetz über die Familienzulagen"
 short: "Kantonales Familienzulagengesetz, FZG"
 link: "https://srl.lu.ch/app/de/texts_of_law/885"
-version_date: "2009-01-01"
+version_date: "2009-04-01"
 type: "Gesetz"
 adopted: "2008-09-08"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 885 Gesetz über die Familienzulagen (Kantonales Familienzulagengesetz) 
+## Nr. 885 Gesetz über die Familienzulagen (Kantonales Familienzulagengesetz) 
 
-## vom 8. September 2008* (Stand 1. Januar 2009)
+## vom 8. September 2008 * (Stand 1. April 2009)
 
 Der Kantonsrat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 22. April 2008[^vom_8_september_2008_stand_1_januar_2009-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 22. April 2008[^vom_8_september_2008_stand_1_april_2009-1]
 
 beschliesst:
 
-[^vom_8_september_2008_stand_1_januar_2009-1]: KR 2008 994
+[^vom_8_september_2008_stand_1_april_2009-1]: KR 2008 994
 
 ## I. Gegenstand und Unterstellung
 
-### § 1 <a id="art-1"></a>
+### ,
+
+#### § 1 <a id="art-1"></a>
 
 2
 
-### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
 Arbeitgeber, Arbeitnehmerinnen und Arbeitnehmer, Nichterwerbstätige
 
-<sup>1</sup> Diesem Gesetz unterstehen a. die Arbeitgeber, die nach Artikel 12 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946<sup>4</sup> beitragspflichtig sind, wenn sich der rechtliche Sitz des Unternehmens im Kanton befindet oder, wenn ein solcher fehlt, wenn der Arbeitgeber im Kanton Wohnsitz hat, b. die Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber nach Artikel 6 AHVG, c. die Nichterwerbstätigen nach Artikel 19 Absatz 1 des Familienzulagengesetzes, die im Kanton Wohnsitz haben.
+<sup>1</sup> Diesem Gesetz unterstehen a. die Arbeitgeber, die nach Artikel 12 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^art_2-1]  beitragspflichtig sind, wenn sich der rechtliche Sitz des Unternehmens im Kanton befindet oder, wenn ein solcher fehlt, wenn der Arbeitgeber im Kanton Wohnsitz hat, b. die Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber nach Artikel 6 AHVG, c. die Nichterwerbstätigen nach Artikel 19 Absatz 1 des Familienzulagengesetzes, die im Kanton Wohnsitz haben.
 
 <sup>2</sup> Als Arbeitnehmer oder Arbeitnehmerin im Sinn von Absatz 1b gelten Personen, die im Kanton für die AHV erfasst sind.
 
 <sup>3</sup> Zweigniederlassungen unterstehen diesem Gesetz, wenn sie sich im Kanton befinden. Die Familienausgleichskasse des Kantons Luzern kann mit ausserkantonalen Familienausgleichskassen für die Unterstellung von Zweigniederlassungen abweichende Regelungen vereinbaren.
 
 <sup>4</sup> Der Regierungsrat regelt unter Vorbehalt des Familienzulagengesetzes das Nähere über den Bezug von Familienzulagen durch Nichterwerbstätige, wie die massgebenden Steuerwerte und die Berücksichtigung der tatsächlichen wirtschaftlichen Verhältnisse, durch Verordnung.
+
+[^art_2-1]: Die Familienausgleichskassen haben der Geschäftsstelle der kantonalen Aufsichtskommission bis spätestens am 31. März des folgenden Jahres die AHV-pflichtigen Lohnsummen und die ausbezahlten Familienzulagen zu melden. Erfolgt die Meldung 
 
 ### 3
 
@@ -187,7 +191,9 @@ Grundsätze
 
 8
 
-<sup>4</sup> Die Familienausgleichskassen haben der Geschäftsstelle der kantonalen Aufsichtskommission bis spätestens am 31. März des folgenden Jahres die AHV-pflichtigen Lohnsummen und die ausbezahlten Familienzulagen zu melden. Erfolgt die Meldung nicht termingerecht, werden für die Berechnung des Lastenausgleichs die AHVpflichtige Lohnsumme des Vorjahres mit einem Zuschlag von 50 Prozent und die ausbezahlten Familienzulagen des Vorjahres verwendet.
+nicht termingerecht, werden für die Berechnung des Lastenausgleichs die AHVpflichtige Lohnsumme des Vorjahres mit einem Zuschlag von 50 Prozent und die ausbezahlten Familienzulagen des Vorjahres verwendet.[^art_20-1]
+
+[^art_20-1]: Aufgehoben gemäss Urteil 8C_366/2008 des Bundesgerichts vom 1. April 2009, soweit damit bei nicht termingerechter Meldung für die Berechnung des Lastenausgleichs ein Zuschlag von 50 Prozent zur AHV-pflichtigen Lohnsumme des Vorjahres vorgesehen ist. 
 
 #### § 21 <a id="art-21"></a>
 
@@ -229,13 +235,14 @@ Berichterstattung Die übrigen Familienausgleichskassen stellen der Familienausg
 
 <sup>4</sup> Die Familienausgleichskasse für Selbständigerwerbende wird aufgelöst. Ihre Reserven sind zur Finanzierung der Familienzulagen für Selbständigerwerbende zu verwenden.
 
-### Aufhebung von Erlassen
+### Aufhebung von Erlassen ,
+
+### 7 .
 
 #### § 26 <a id="art-26"></a>
 
-Folgende Erlasse werden aufgehoben: a. Gesetz über die Familienzulagen vom 10. März 1981[^art_26-1], b. Grossratsbeschluss über die Anpassung der Familienzulagen vom 6. November 2007[^art_26-2].
+Folgende Erlasse werden aufgehoben: a. Gesetz über die Familienzulagen vom 10. März 1981[^art_26-1] b. Grossratsbeschluss über die Anpassung der Familienzulagen vom 6. November 2007
 
 [^art_26-1]: G 1981 60 (SRL Nr. 885)
-[^art_26-2]: G 2007 321 (SRL Nr. 885c)
 
 #### § 27 <a id="art-27"></a>
