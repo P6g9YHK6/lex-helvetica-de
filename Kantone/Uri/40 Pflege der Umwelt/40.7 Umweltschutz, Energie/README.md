@@ -13,5 +13,5 @@
 | [40.7017](40.7017%20Reglement%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28UVPR%29.md) | Reglement über die Umweltverträglichkeitsprüfung | UVPR | 2007-08-01 | 2007-08-01 |
 | [40.7115](40.7115%20Reglement%20%C3%BCber%20zeitlich%20begrenzte%20Sofortmassnahmen%20bei%20gesundheitsgef%C3%A4hrdenden%E2%80%A6%20%28Smog-Reglement%29.md) | Reglement über zeitlich begrenzte Sofortmassnahmen bei gesundheitsgefährdenden Luftbelastungen | Smog-Reglement | 2007-09-01 | 2007-09-01 |
 | [40.7211](40.7211%20Energiegesetz%20%28EnG%29.md) | Energiegesetz | EnG | 2000-01-01 | 2000-01-01 |
-| [40.7215](40.7215%20Energiereglement%20%28EnR%29.md) | Energiereglement | EnR | 2004-07-01 | 2004-07-01 |
+| [40.7215](40.7215%20Energiereglement%20%28EnR%29.md) | Energiereglement | EnR | 2004-07-01 | 2009-04-01 |
 | [40.7511](40.7511%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2004-01-01 | 2004-01-01 |
