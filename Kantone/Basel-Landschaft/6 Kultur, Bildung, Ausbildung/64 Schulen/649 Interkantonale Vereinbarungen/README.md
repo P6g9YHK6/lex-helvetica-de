@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -28,4 +28,5 @@
 | [649.717](649.717%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 2008-01-01 | 2008-01-01 |
 | [649.718](649.718%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2008-01-01 | 2008-01-01 |
 | [649.719](649.719%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Hochschuldiplome%20in%20Logop%C3%A4die%20und%20der%20Hochschuldiplome%E2%80%A6.md) | Reglement über die Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psychomotoriktherapie |  | 2008-01-01 | 2008-01-01 |
+| [649.720](649.720%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20der%20Interkantonalen%20Hochschule%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und der Interkantonalen Hochschule für Heilpädagogik Zürich HfH |  | 2009-04-01 | 2009-04-01 |
 | [649.911](649.911%20Vereinbarung%20zwischen%20der%20Erziehungs-%20und%20Kulturdirektion%20des%20Kantons%20Basel-Landschaft%E2%80%A6.md) | Vereinbarung zwischen der Erziehungs- und Kulturdirektion des Kantons Basel-Landschaft und dem Erziehungsdepartement des Kantons Jura über den Besuch des fremdsprachigen zehnten Schuljahres durch Schülerinnen und Schüler aus den Vereinbarungskantonen |  | 2001-08-01 | 2001-08-01 |
