@@ -14,7 +14,7 @@
 | [143.24](143.24%20Dienstordnung%20des%20Landwirtschaftlichen%20Zentrums%20Ebenrain.md) | Dienstordnung des Landwirtschaftlichen Zentrums Ebenrain |  | 2000-07-01 | 2008-07-01 |
 | [143.31](143.31%20Dienstordnung%20der%20Kantonsspit%C3%A4ler%20und%20der%20Kantonalen%20Psychiatrischen%20Dienste.md) | Dienstordnung der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste |  | 2002-04-01 | 2007-01-01 |
 | [143.49](143.49%20Verordnung%20%C3%BCber%20das%20Forum%20Gesundheitsf%C3%B6rderung%20Basel-Landschaft.md) | Verordnung über das Forum Gesundheitsförderung Basel-Landschaft |  | 1990-09-01 | 1990-09-01 |
-| [143.51](143.51%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Volkswirtschafts-%20und%20Gesundheitsdirektion%20im%20Gesundheitsbereich.md) | Verordnung über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich |  | 1998-01-01 | 1998-01-01 |
+| [143.51](143.51%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Volkswirtschafts-%20und%20Gesundheitsdirektion%20im%20Gesundheitsbereich.md) | Verordnung über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich |  | 1998-01-01 | 2009-04-01 |
 | [143.57](143.57%20Dienstordnung%20der%20Berufsschule%20f%C3%BCr%20Pflege.md) | Dienstordnung der Berufsschule für Pflege |  | 1996-05-01 | 1996-05-01 |
 | [143.61](143.61%20Dienstordnung%20des%20Kantonalen%20Laboratoriums%20%281989%29.md) | Dienstordnung des Kantonalen Laboratoriums |  | 1989-07-01 | 1989-07-01 |
 | [143.71](143.71%20Dienstordnung%20des%20Vermessungs-%20und%20Meliorationsamtes.md) | Dienstordnung des Vermessungs- und Meliorationsamtes |  | 2002-05-01 | 2008-07-01 |
