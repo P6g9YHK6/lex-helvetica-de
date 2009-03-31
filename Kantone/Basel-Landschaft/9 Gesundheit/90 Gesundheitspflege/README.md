@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [901.11](901.11%20Verordnung%20%C3%BCber%20den%20amts%C3%A4rztlichen%20Tarif%20%28Amts%C3%A4rztetarif%29.md) | Verordnung über den amtsärztlichen Tarif | Amtsärztetarif | 1995-04-01 | 1995-04-01 |
 | [901.115](901.115%20Reglement%20%C3%BCber%20die%20Kontrolle%20der%20hygienischen%20Flusswasserqualit%C3%A4t%20bei%20gut%20frequentierten%20Badepl%C3%A4tzen.md) | Reglement über die Kontrolle der hygienischen Flusswasserqualität bei gut frequentierten Badeplätzen |  | 1990-06-15 | 1990-06-15 |
 | [901.12](901.12%20Regierungsratsbeschluss%20betreffend%20Ruhegehalt%20der%20Hebammen.md) | Regierungsratsbeschluss betreffend Ruhegehalt der Hebammen |  | 1959-04-07 | 1959-04-07 |
-| [901.21](901.21%20Verordnung%20%C3%BCber%20die%20Bewilligungserteilung%20f%C3%BCr%20Medizinalpersonen%20und%20f%C3%BCr%20weitere%20Heilberufe.md) | Verordnung über die Bewilligungserteilung für Medizinalpersonen und für weitere Heilberufe |  | 2000-12-01 | 2000-12-01 |
 | [901.31](901.31%20Vereinbarung%20%C3%BCber%20die%20Einsetzung%20einer%20gemeinsamen%E2%80%A6%20%28Vereinbarung%20Ethikkommission%20beider%20Basel%29.md) | Vereinbarung über die Einsetzung einer gemeinsamen Ethikkommission der Kantone Basel-Stadt und Basel-Landschaft | Vereinbarung Ethikkommission beider Basel | 2004-10-01 | 2004-10-01 |
 | [901.41](901.41%20Verordnung%20%C3%BCber%20die%20Alkohol-%20und%20Drogentherapien%20%28ADV%29.md) | Verordnung über die Alkohol- und Drogentherapien | ADV | 2003-07-01 | 2007-01-01 |
 | [902](902%20Kinder-%20und%20Jugendzahnpflegegesetz.md) | Kinder- und Jugendzahnpflegegesetz |  | 1997-08-11 | 1997-08-11 |
