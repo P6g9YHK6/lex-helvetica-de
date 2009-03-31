@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [824.0](824.0%20Bundesgesetz%20%C3%BCber%20den%20zivilen%20Ersatzdienst%20%28Zivildienstgesetz%2C%20ZDG%29.md) | Bundesgesetz vom 6. Oktober 1995 über den zivilen Ersatzdienst (Zivildienstgesetz, ZDG) | ZDG | 1996-10-01 | 2009-01-01 ([AS 2008 5941](https://fedlex.data.admin.ch/eli/oc/2008/818)) |
+| [824.0](824.0%20Bundesgesetz%20%C3%BCber%20den%20zivilen%20Ersatzdienst%20%28Zivildienstgesetz%2C%20ZDG%29.md) | Bundesgesetz vom 6. Oktober 1995 über den zivilen Ersatzdienst (Zivildienstgesetz, ZDG) | ZDG | 1996-10-01 | 2009-04-01 ([AS 2009 1093](https://fedlex.data.admin.ch/eli/oc/2009/172)) |
 | [824.01](824.01%20Verordnung%20%C3%BCber%20den%20zivilen%20Ersatzdienst%20%28Zivildienstverordnung%2C%20ZDV%29.md) | Verordnung vom 11. September 1996 über den zivilen Ersatzdienst (Zivildienstverordnung, ZDV) | ZDV | 1996-10-01 | 2009-01-01 ([AS 2008 4877](https://fedlex.data.admin.ch/eli/oc/2008/683)) |
 | [824.013](824.013%20Verordnung%20%C3%BCber%20die%20Kommissionen%20des%20Zivildienstes%20%28VKZD%29.md) | Verordnung vom 5. Dezember 2003 über die Kommissionen des Zivildienstes (VKZD) | VKZD | 2004-01-01 | 2007-08-01 ([AS 2007 3465](https://fedlex.data.admin.ch/eli/oc/2007/425)) |
 | [824.014](824.014%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Mitglieder%20der%20Kommissionen%20des%20Zivildienstes.md) | Verordnung des EVD vom 22. Dezember 2003 über die Entschädigungen der Mitglieder der Kommissionen des Zivildienstes |  | 2004-01-01 | 2008-05-01 ([AS 2008 1795](https://fedlex.data.admin.ch/eli/oc/2008/264)) |
