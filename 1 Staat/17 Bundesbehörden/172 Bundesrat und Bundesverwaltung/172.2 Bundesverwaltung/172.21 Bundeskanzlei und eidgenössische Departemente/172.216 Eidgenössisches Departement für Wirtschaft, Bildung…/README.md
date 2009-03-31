@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.216.1](172.216.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Volkswirtschaftsdepartement%20%28OV%E2%80%93EVD%29.md) | Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement (OV–EVD) | OV–EVD | 1999-07-01 | 2007-02-01 ([AS 2007 73](https://fedlex.data.admin.ch/eli/oc/2007/18)) |
+| [172.216.1](172.216.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Volkswirtschaftsdepartement%20%28OV%E2%80%93EVD%29.md) | Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement (OV–EVD) | OV–EVD | 1999-07-01 | 2009-04-01 ([AS 2009 1071](https://fedlex.data.admin.ch/eli/oc/2009/165)) |
