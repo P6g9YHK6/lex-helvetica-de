@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2008-04-01"
+version_date: "2009-04-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -37,9 +37,10 @@ b. die Ausgaben und ihre Bewilligung,
 
 c. die Rechnungslegung.
 
-<sup>2</sup> Es gilt für den Regierungsrat, die kantonale Verwaltung und, soweit dies andere Gesetze vorsehen, andere Behörden sowie für Organisationen des kantonalen öffentlichen Rechts.
+<sup>2</sup> Es gilt für den Regierungsrat, die kantonale Verwaltung und, soweit dies andere Gesetze vorsehen, andere Behörden und Organisationen des kantonalen öffentlichen Rechts.[^art_1-2]
 
 [^art_1-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+[^art_1-2]: Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
 
 ### Allgemeine Grundsätze
 
@@ -830,11 +831,11 @@ d. Bereitstellung der Unterlagen und Abrechnungen für die Rechnungslegung.
 
 [^art_59-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
-### Für die Finanzen zuständige Direktion
+### Einzelne Direktionen
 
 #### § 60.[^art_60-1] <a id="art-60"></a>
 
-Die für die Finanzen zuständige Direktion ist insbesondere verantwortlich für:
+<sup>1</sup> Die für die Finanzen zuständige Direktion ist insbesondere verantwortlich für:
 
 a. die Organisation des Rechnungswesens,
 
@@ -844,7 +845,10 @@ c. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögen
 
 d. die Erstellung der Staatsfinanzstatistik.
 
+<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^art_60-2]
+
 [^art_60-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+[^art_60-2]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
 
 ## F. Schlussbestimmungen
 
@@ -915,10 +919,16 @@ f.[^anhang-16] Das Finanzkontrollgesetz vom 30. Oktober 2000[^anhang-17]: . .�
 [^anhang-17]: LS 614.
 [^anhang-18]: Text siehe OS 62, 354.
 
-## Übergangsbestimmungen
+## Übergangsbestimmungen zum Inkraftsetzungsbeschluss
 
-zum Inkraftsetzungsbeschluss vom 12. März 2008 (OS 63, 134)
+vom 12. März 2008 (OS 63, 134)
 
 Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008, für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung 2008 durch den Kantonsrat weiter.
 
 Die mit dem CRG, der Rechnungslegungsverordnung vom 29.August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung entfernt.
+
+## Übergangsbestimmung zur Änderung vom 24. November 2008
+
+(OS 64, 111)
+
+Bis zur Verselbstständigung der Versicherungskasse für das Staatspersonal (BVK) ist die für die Finanzen zuständige Direktion verantwortlich für die Verwaltung der BVK-Grundstücke des Finanzvermögens.

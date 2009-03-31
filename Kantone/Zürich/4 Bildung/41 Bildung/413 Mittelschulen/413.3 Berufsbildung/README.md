@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,8 @@
 | [413.305](413.305%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Lehrer%20an%20Berufsschulen%20%28Berufsschullehrerverordnung%29.md) | Verordnung über das Dienstverhältnis der Lehrer an Berufsschulen | Berufsschullehrerverordnung | 1997-09-01 | 1997-09-01 |
 | [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Berufsbildungsgesetz%20%28EG%20BBG%29.md) | Einführungsgesetz zum Berufsbildungsgesetz | EG BBG | 2005-05-01 | 2005-05-01 |
 | [413.311](413.311%20Verordnung%20zum%20EG%20BBG%20%28VEG%20BBG%29.md) | Verordnung zum EG BBG | VEG BBG | 1988-01-01 | 1988-01-01 |
+| [413.311.9](413.311.9%20Verordnung%20%C3%BCber%20die%20Berufsvorbereitungsjahre%202009-2010%20bis%202013-2014.md) | Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014 |  | 2009-04-01 | 2009-04-01 |
+| [413.311.91](413.311.91%20Verordnung%20%C3%BCber%20die%20Zulassung%20zu%20den%20Berufsvorbereitungsjahren%202013-2014%20und%20die%20Anforderungen%E2%80%A6.md) | Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2013/2014 und die Anforderungen an die Lehrpersonen |  | 2009-04-01 | 2009-04-01 |
 | [413.312](413.312%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Leistungen%20der%20Berufsbildung%20%28VFin%20BBG%29.md) | Verordnung über die Finanzierung von Leistungen der Berufsbildung | VFin BBG | 2004-08-16 | 2004-08-16 |
 | [413.319](413.319%20Verordnung%20%C3%BCber%20die%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung%20%28V%20BSLB%29.md) | Verordnung über die Berufs-, Studien- und Laufbahnberatung | V BSLB | 2005-05-01 | 2005-05-01 |
 | [413.322](413.322%20Disziplinarreglement%20Berufsbildung.md) | Disziplinarreglement Berufsbildung |  | 2004-10-04 | 2004-10-04 |

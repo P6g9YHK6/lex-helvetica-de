@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [415.432](415.432%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkungen%20zu%20den%20medizinischen%20Studieng%C3%A4ngen%20der%20Universit%C3%A4t%E2%80%A6%20%28VZMS%29.md) | Verordnung über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität Zürich | VZMS | 2000-01-01 | 2000-01-01 |
 | [415.433.1](415.433.1%20Verordnung%20%C3%BCber%20die%20Promotion%E2%80%A6%20%28Promotionsverordnung%20Dr.%20med.-Dr.%20med.%20dent.-Dr.%20med.%20chiro.%29.md) | Verordnung über die Promotion zur Doktorin oder zum Doktor der Medizin, der Zahnmedizin und der Chiropraktischen Medizin an der Medizinischen Fakultät der Universität Zürich | Promotionsverordnung Dr. med. / Dr. med. dent. / Dr. med. chiro. | 2001-10-01 | 2001-10-01 |
 | [415.433.2](415.433.2%20Promotionsordnung%20zur%20Doktorin%20oder%20zum%20Doktor%20der%20Zahnmedizin%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6.md) | Promotionsordnung zur Doktorin oder zum Doktor der Zahnmedizin an der Medizinischen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
+| [415.433.3](415.433.3%20Verordnung%20%C3%BCber%20die%20Promotion%20zum%20Doctor%20scientiarum%E2%80%A6%20%28PromVO%20Dr.%20sc.%20med.-Dr.%20sc.%20med.%20dent.%29.md) | Verordnung über die Promotion zum Doctor scientiarum medicarum oder zum Doctor scientiarum medicarum dentium an der Medizinischen Fakultät der Universität Zürich (PromVO Dr. sc. med. / Dr. sc. med. dent.) |  | 2009-04-01 | 2009-04-01 |
 | [415.433.5](415.433.5%20Rahmenverordnung%20%C3%BCber%20die%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6%20%28RVO%20MeF%29.md) | Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Medizinischen Fakultät der Universität Zürich | RVO MeF | 2007-09-01 | 2007-09-01 |
 | [415.434.1](415.434.1%20Reglement%20%C3%BCber%20die%20%C3%A4rztlichen%20Pr%C3%BCfungen%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die ärztlichen Prüfungen an der Medizinischen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
 | [415.434.11](415.434.11%20Reglement%20der%20%C3%A4rztlichen%20Pr%C3%BCfungen%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs%E2%80%A6.md) | Reglement der ärztlichen Prüfungen über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells der ersten vier Studienjahre an der Medizinischen Fakultät der Universität Zürich |  | 2005-06-01 | 2006-09-01 |
