@@ -22,7 +22,7 @@
 | [211.58](211.58%20Kantonale%20Verordnung%20%C3%BCber%20Geoinformation%20%28KGeoIV%29.md) | Kantonale Verordnung über Geoinformation | KGeoIV | 2005-09-01 | 2008-07-01 |
 | [211.61](211.61%20Grundbuchverordnung%20Basel-Landschaft%20%28GBV%20BL%29.md) | Grundbuchverordnung Basel-Landschaft | GBV BL | 2005-10-01 | 2007-10-01 |
 | [211.62](211.62%20Verordnung%20%C3%BCber%20die%20Ver%C3%B6ffentlichung%20von%20Eigentums%C3%BCbertragungen.md) | Verordnung über die Veröffentlichung von Eigentumsübertragungen |  | 1994-01-01 | 2007-08-01 |
-| [211.71](211.71%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Zivilrecht%20%28GebV%29.md) | Verordnung über die Gebühren zum Zivilrecht | GebV | 2006-01-01 | 2007-01-01 |
+| [211.71](211.71%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Zivilrecht%20%28GebV%29.md) | Verordnung über die Gebühren zum Zivilrecht | GebV | 2006-01-01 | 2009-04-01 |
 | [211.81](211.81%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20Wegweisungen.md) | Verordnung über die Zuständigkeit für Wegweisungen |  | 2007-07-01 | 2007-07-01 |
 | [211.91](211.91%20Verordnung%20%C3%BCber%20das%20Fundwesen%20und%20das%20Verwertungswesen%20%28Vo%20FuV%29.md) | Verordnung über das Fundwesen und das Verwertungswesen | Vo FuV | 2007-08-01 | 2008-04-01 |
 | [211.1A](211.1A%20Dekret%20%C3%BCber%20das%20Zivilstandswesen%20--%20211.1.md) | Dekret über das Zivilstandswesen --> 211.1 |  | 2003-04-01 | 2007-08-01 |
