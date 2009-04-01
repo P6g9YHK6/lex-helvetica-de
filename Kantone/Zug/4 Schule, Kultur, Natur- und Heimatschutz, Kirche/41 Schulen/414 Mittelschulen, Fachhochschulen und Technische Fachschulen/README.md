@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -38,12 +38,14 @@
 | [414.361](414.361%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
 | [414.362](414.362%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-08-11 | 2001-08-11 |
 | [414.363](414.363%20Verordnung%20%C3%BCber%20Forschung%2C%20Entwicklung%E2%80%A6%20%28PHZ-Verordnung%20Forschung%2C%20Entwicklung%2C%20Dienstleistungen%29.md) | Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Forschung, Entwicklung, Dienstleistungen | 2005-09-02 | 2005-09-02 |
-| [414.364](414.364%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Studierenden%E2%80%A6%20%28PHZ-Studierendenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz | PHZ-Studierendenverordnung | 2004-09-03 | 2004-09-03 |
+| [414.364](414.364%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Studierenden%E2%80%A6%20%28PHZ-Studierendenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz | PHZ-Studierendenverordnung | 2004-09-03 | 2009-04-02 |
 | [414.365](414.365%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
 | [414.366](414.366%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2008-01-01 |
 | [414.367](414.367%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Pr%C3%BCfungsreglement%29.md) | Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Prüfungsreglement | 2003-10-01 | 2009-01-01 |
 | [414.368](414.368%20Verordnung%20%C3%BCber%20Weiterbildung%20und%20Zusatzbildungen%E2%80%A6%20%28PHZ-Verordnung%20Weiterbildung-Zusatzausbildungen%29.md) | Verordnung über Weiterbildung und Zusatzbildungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Weiterbildung-Zusatzausbildungen | 2006-01-01 | 2007-08-01 |
 | [414.374](414.374%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
+| [414.375](414.375%20Aufnahmereglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Aufnahmereglement%29.md) | Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Aufnahmereglement | 2009-04-02 | 2009-04-02 |
+| [414.376](414.376%20Reglement%20f%C3%BCr%20das%20Nachdiplomstudium%20f%C3%BCr%20Dozierende%E2%80%A6%20%28Reglement%20NDS%20f%C3%BCr%20Dozierende%20an%20PH%29.md) | Reglement für das Nachdiplomstudium für Dozierende an Pädagogischen Hochschulen | Reglement NDS für Dozierende an PH | 2009-04-02 | 2009-04-02 |
 | [414.31-A1](414.31-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Zentralschweizer%E2%80%A6%20%28FHZ-Konkordat%29.md) | Kantonsratsbeschluss betreffend Beitritt zur Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011 | FHZ-Konkordat | 2000-02-05 | 2000-02-05 ([ZG 26/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
 | [414.362-A1](414.362-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik, Zürich |  | 2001-08-11 | 2001-08-11 ([ZG 27/38](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1030/pdf_file)) |
 | [414.374-A1](414.374-A1%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28Anhang%2C%20PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz (Anhang) | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
