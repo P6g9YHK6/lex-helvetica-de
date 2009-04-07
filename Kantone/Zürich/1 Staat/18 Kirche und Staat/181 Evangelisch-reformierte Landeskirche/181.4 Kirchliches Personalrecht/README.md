@@ -2,18 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [181.41](181.41%20Konkordat%20betreffend%20die%20gemeinsame%20Ausbildung%20der%20evangelisch-reformierten%20Pfarrerinnen%20und%20Pfarrer%E2%80%A6.md) | Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst |  | 2004-01-01 | 2004-01-01 |
-| [181.411](181.411%20Ausbildungsordnung%20f%C3%BCr%20Pfarrerinnen%20und%20Pfarrer%20%282005%29.md) | Ausbildungsordnung für Pfarrerinnen und Pfarrer |  | 2005-01-01 | 2005-01-01 |
-| [181.412](181.412%20Verordnung%20f%C3%BCr%20die%20Weiterbildung%20in%20den%20ersten%20Amtsjahren%20WEA%20%282006%29.md) | Verordnung für die Weiterbildung in den ersten Amtsjahren WEA |  | 2006-01-01 | 2006-01-01 |
-| [181.414](181.414%20Finanzordnung.md) | Finanzordnung |  | 2005-01-01 | 2005-01-01 |
-| [181.415](181.415%20Pr%C3%BCfungsordnung%20%282005%29.md) | Prüfungsordnung |  | 2005-07-01 | 2005-07-01 |
-| [181.416](181.416%20Rekursverordnung%20%282005%29.md) | Rekursverordnung |  | 2005-01-01 | 2005-01-01 |
 | [181.417](181.417%20Satzungen%20f%C3%BCr%20Kolloquien.md) | Satzungen für Kolloquien |  | 1982-08-18 | 1982-08-18 |
 | [181.42](181.42%20Verordnung%20%C3%BCber%20die%20Neuwahlen%20von%20Pfarrern.md) | Verordnung über die Neuwahlen von Pfarrern |  | 1976-12-01 | 1976-12-01 |
 | [181.421](181.421%20Verordnung%20%C3%BCber%20die%20Erg%C3%A4nzungspfarrstellen.md) | Verordnung über die Ergänzungspfarrstellen |  | 1987-06-01 | 1987-06-01 |
