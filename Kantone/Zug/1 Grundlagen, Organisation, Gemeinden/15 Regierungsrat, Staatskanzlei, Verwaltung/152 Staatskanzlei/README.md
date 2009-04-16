@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [152.3](152.3%20Gesetz%20%C3%BCber%20die%20Ver%C3%B6ffentlichung%20der%20Erlasse%20und%20das%20Amtsblatt%E2%80%A6%20%28Publikationsgesetz%2C%20PublG-ZG%29.md) | Gesetz über die Veröffentlichung der Erlasse und das Amtsblatt des Kantons Zug | Publikationsgesetz, PublG-ZG | 2000-12-09 | 2000-12-09 ([ZG 26/199](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1076/pdf_file)) |
-| [152.33](152.33%20Leitlinien%20zur%20Kommunikation.md) | Leitlinien zur Kommunikation |  | 2005-01-01 | 2008-04-26 |
+| [152.33](152.33%20Leitlinien%20zur%20Kommunikation.md) | Leitlinien zur Kommunikation |  | 2005-01-01 | 2009-04-17 ([ZG 29/145](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/387/pdf_file)) |
 | [152.4](152.4%20Archivgesetz.md) | Archivgesetz |  | 2004-04-09 | 2007-01-01 |
