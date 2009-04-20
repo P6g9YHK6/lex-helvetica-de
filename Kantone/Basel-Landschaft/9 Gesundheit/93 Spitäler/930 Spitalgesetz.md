@@ -3,12 +3,16 @@ canton: "BL"
 nr: "930"
 title: "Spitalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/930"
-version_date: "2009-01-01"
+version_date: "2009-04-21"
 type: "Gesetz"
 adopted: "2011-11-17"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
+
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 
 Erlasstitel Spitalgesetz
 
@@ -16,15 +20,31 @@ SGS-Nr. 930
 
 GS-Nr. 26.187
 
-Erlass-Datum 24. Juni 1976
+Erlassdatum 24. Juni 1976
 
 In Kraft seit 1. Januar 1977
 
-- 1. Januar 2009
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 
-Inkrafttreten der Im Zusammenhang mit dem Gesundheitsgesetz bzw. letzten Änderung LRV 2007-151 vom 21. Februar 2008
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 21.04.2009 | 36.1101 | 21.04.2009 | § 19a aufgehoben durch Entscheid |
 
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft 1
+des Bundesgerichts
+
+| 21.02.2008 | 36.831 | 01.01.2009 | LRV 2007-151 |
+|---|---|---|---|
+| 12.12.2007 | 36.530 | 01.01.2008 |
+| 20.10.2005 | 35.840 | 01.01.2006 | LRV 2004-164 |
+| 11.12.2002 | 34.1057 | 01.07.2003 | LRV 2002-136 |
+| 07.02.2002 | 34.512 | 01.01.2003 | LRV 1999-182 |
+| 22.11.2001 | 34.445 | 01.04.2002 | LRV 2000-193 |
+| 22.02.2001 | 34.214 | 01.04.2002 | LRV 2000-090 |
+| 11.06.1998 | 33.268 | 01.01.1999 | LRV 1998-035 |
+| 25.09.1997 | 32.1029 | 01.04.1998 | LRV 1996-177 |
+| 25.03.1996 | 32.477 | 01.01.1996 | Traktandum 5; LRV 1995-192 |
+
+1
 
 # Spitalgesetz[^spitalgesetz1-1]
 
@@ -46,15 +66,7 @@ Der Kanton ermöglicht die Behandlung und Pflege seiner Einwohnerinnen und Einwo
 
 ### § 2 Massnahmen <a id="art-2"></a>
 
-<sup>1</sup> Der Kanton erfüllt seine Aufgabe durch:
-
-a. Bau und Betrieb kantonaler Spitäler, Kliniken, Heime und Institute;
-
-b. ...[^art_2-1]
-
-c.[^art_2-2] Abschluss von Verträgen mit anderen Kantonen, mit Spitälern, Kliniken, Heimen, Instituten und Anstalten der Gesundheitsvor- und -fürsorge, der Eingliederung und Rehabilitierung über Patientenaufnahme, medizinische Dienste und über Beitragsleistungen;
-
-d.[^art_2-3] Förderung des Nachwuchses für die Berufe im Gesundheitswesen.
+<sup>1</sup> Der Kanton erfüllt seine Aufgabe durch: a. Bau und Betrieb kantonaler Spitäler, Kliniken, Heime und Institute; ...[^art_2-1] b. c.[^art_2-2] Abschluss von Verträgen mit anderen Kantonen, mit Spitälern, Kliniken, Heimen, Instituten und Anstalten der Gesundheitsvor- und -fürsorge, der Eingliederung und Rehabilitierung über Patientenaufnahme, medizinische Dienste und über Beitragsleistungen; d.[^art_2-3] Förderung des Nachwuchses für die Berufe im Gesundheitswesen.
 
 <sup>2</sup> Er kann Beiträge leisten an Grundlagenbeschaffung, Lehre und Forschung auf dem Gebiet der Gesundheitsvor- und -fürsorge.
 
@@ -71,15 +83,7 @@ d.[^art_2-3] Förderung des Nachwuchses für die Berufe im Gesundheitswesen.
 
 ### § 3[^art_3-1] Bestand <a id="art-3"></a>
 
-Der Kanton führt:
-
-a. das Kantonsspital Liestal,
-
-b. das Kantonsspital Bruderholz,
-
-c. das Kantonsspital Laufen
-
-d. die Kantonalen Psychiatrischen Dienste mit der Kantonalen Psychiatrischen Klinik Liestal und dem Kantonalen Altersheim Liestal.
+Der Kanton führt: a. das Kantonsspital Liestal, b. das Kantonsspital Bruderholz, c. das Kantonsspital Laufen d. die Kantonalen Psychiatrischen Dienste mit der Kantonalen Psychiatrischen Klinik Liestal und dem Kantonalen Altersheim Liestal.
 
 [^art_3-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
 
@@ -91,19 +95,13 @@ Die Kantonsspitäler und die Kantonalen Psychiatrischen Dienste sind der Volkswi
 
 ### § 3b[^art_3b-1] Gliederung <a id="art-3b"></a>
 
-Der Landrat bestimmt:
-
-a. die Kliniken, Abteilungen und zentralen Dienste und Institute, die an den Kantonsspitälern geführt werden, sowie die zentralen Dienste für den Kanton und deren organisatorische Zuordnung,
-
-b. die zentralen Aufgabenträger der Kantonalen Psychiatrischen Dienste.
+Der Landrat bestimmt: a. die Kliniken, Abteilungen und zentralen Dienste und Institute, die an den Kantonsspitälern geführt werden, sowie die zentralen Dienste für den Kanton und deren organisatorische Zuordnung, b. die zentralen Aufgabenträger der Kantonalen Psychiatrischen Dienste.
 
 [^art_3b-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
 
 ### § 3c[^art_3c-1] Aufgaben <a id="art-3c"></a>
 
-1 Die Aufgaben der Kantonsspitäler ergeben sich aus der Gliederung in Kliniken und Abteilungen sowie aus den vom Regierungsrat in den Leistungsaufträgen zugewiesenen Fachgebieten.
-
-2 Die Aufgaben der Kantonalen Psychiatrischen Dienste und der zentralen Dienste für den Kanton werden vom Landrat generell umschrieben.
+1 Die Aufgaben der Kantonsspitäler ergeben sich aus der Gliederung in Kliniken und Abteilungen sowie aus den vom Regierungsrat in den Leistungsaufträgen zugewiesenen Fachgebieten. 2 Die Aufgaben der Kantonalen Psychiatrischen Dienste und der zentralen Dienste für den Kanton werden vom Landrat generell umschrieben.
 
 [^art_3c-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
 
@@ -115,11 +113,9 @@ In den Kantonsspitälern und den Kantonalen Psychiatrischen Diensten wird klinis
 
 ### § 5 Kostendeckung <a id="art-5"></a>
 
-<sup>1</sup> Die Betriebskosten werden gedeckt durch: a. Patienten und/oder deren Garanten;
+<sup>1</sup> Die Betriebskosten werden gedeckt durch: a. Patienten und/oder deren Garanten; 3
 
-b. den Kanton;
-
-c. zweckgebundene Schenkungen, Vermächtnisse und Fonds.
+b. den Kanton; c. zweckgebundene Schenkungen, Vermächtnisse und Fonds.
 
 <sup>2</sup> Der Regierungsrat kann Langzeitgeriatriebetten in Pflegeabteilungen zusammenfassen, für die bezüglich der Kostendeckung die Bestimmungen für subventionierte Alters- und Pflegeheime gelten.[^art_5-1]
 
@@ -155,9 +151,9 @@ Die Führungsstruktur der einzelnen Kantonsspitäler und der Kantonalen Psychiat
 
 <sup>1</sup> Als Chefärztinnen oder Chefärzte und Leitende Ärztinnen oder Leitende Ärzte werden in der Regel Ärztinnen oder Ärzte mit eidgenössischem Diplom angestellt.[^art_10-2]
 
-<sup>2</sup> ...[^art_10-3] 4
+<sup>2</sup> …[^art_10-3]
 
-Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte müssen in der Regel das eidgenössische Diplom besitzen.
+<sup>3</sup> Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte müssen in der Regel das eidgenössische Diplom besitzen. 4
 
 [^art_10-1]: Fassung vom 25. September 1997 (GS 32.1029), in Kraft seit 1. April 1998.
 [^art_10-2]: Fassung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
@@ -171,13 +167,7 @@ Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte müs
 
 <sup>3</sup> Die vergütungsberechtigte Nebentätigkeit wird im Namen der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste erbracht und von diesen abgerechnet.
 
-<sup>4</sup> Die Einnahmen aus der privatärztlichen Leistungerbringung werden wie folgt verwendet:
-
-a. zur Mitfinanzierung der Betriebskosten der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste;
-
-b. zur Finanzierung der vergütungsberechtigten Nebentätigkeit der Chefärztinnen und Chefärzte sowie der Leitenden Ärztinnen und Leitenden Ärzte;
-
-c. zur Speisung der Kaderarztfonds der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste.
+<sup>4</sup> Die Einnahmen aus der privatärztlichen Leistungerbringung werden wie folgt verwendet: a. zur Mitfinanzierung der Betriebskosten der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste; b. zur Finanzierung der vergütungsberechtigten Nebentätigkeit der Chefärztinnen und Chefärzte sowie der Leitenden Ärztinnen und Leitenden Ärzte; c. zur Speisung der Kaderarztfonds der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste.
 
 [^art_10a-1]: Ergänzung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
 
@@ -185,21 +175,15 @@ c. zur Speisung der Kaderarztfonds der Kantonsspitäler und der Kantonalen Psych
 
 <sup>1</sup> Die Kantonsspitäler und die Kantonalen Psychiatrischen Dienste führen Kaderarztfonds.
 
-<sup>2</sup> Die Kaderarztfonds sind zweckbestimmt und dienen
-
-a. zur Finanzierung der fachlichen Fort- und Weiterbildung der Chefärztinnen und Chefärzte und der Leitenden Ärztinnen und Leitenden Ärzte sowie der fachlichen Fort- und Weiterbildung der übrigen ärztlichen Mitarbeiterinnen und Mitarbeiter;
-
-b. zur Finanzierung von besonderen Leistungen von Ärztinnen und Ärzten sowie Psychologinnen und Psychologen;
-
-c. zur Finanzierung von Personalanlässen der Kliniken, Abteilungen, Institute und Dienste.
+<sup>2</sup> Die Kaderarztfonds sind zweckbestimmt und dienen a. zur Finanzierung der fachlichen Fort- und Weiterbildung der Chefärztinnen und Chefärzte und der Leitenden Ärztinnen und Leitenden Ärzte sowie der fachlichen Fort- und Weiterbildung der übrigen ärztlichen Mitarbeiterinnen und Mitarbeiter; b. zur Finanzierung von besonderen Leistungen von Ärztinnen und Ärzten sowie Psychologinnen und Psychologen; c. zur Finanzierung von Personalanlässen der Kliniken, Abteilungen, Institute und Dienste.
 
 <sup>3</sup> Die Chefärztinnen und Chefärzte entscheiden über die Verwendung der Mittel.
 
 <sup>4</sup> Bei Abteilungen, die von Leitenden Ärztinnen oder Leitenden Ärzten geführt werden, entscheiden die Leitenden Ärztinnen oder Leitenden Ärzte über die Verwendung der Mittel.
 
-<sup>5</sup> Die Kaderarztfonds können als Ganzes auf Stufe Kantonsspitäler oder Kantonale Psychiatrische Dienste oder einzeln auf Stufe Klinik, Abteilung, Institut oder Dienst geführt werden. 5
+<sup>5</sup> Die Kaderarztfonds können als Ganzes auf Stufe Kantonsspitäler oder Kantonale Psychiatrische Dienste oder einzeln auf Stufe Klinik, Abteilung, Institut oder Dienst geführt werden.
 
-Der Regierungsrat regelt die Bewirtschaftung der Fonds.
+<sup>6</sup> Der Regierungsrat regelt die Bewirtschaftung der Fonds. 5
 
 [^art_10b-1]: Ergänzung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
 
@@ -243,7 +227,7 @@ Die kantonalen Krankenhäuser informieren die Patientinnen und Patienten bzw. ih
 
 <sup>1</sup> Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person vor ihrem Tod im Zustand der Urteilsfähigkeit oder nach ihrem Tod die nächsten Angehörigen ausdrücklich eingewilligt haben.
 
-<sup>2</sup> Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden zur Aufdeckung strafbarer Handlungen und durch die Direktion zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine Krankheit, die eine Gefahr für die Allgemeinheit darstellt.
+<sup>2</sup> Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden zur Aufdeckung strafbarer Handlungen und durch die Direktion zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine Krankheit, die eine Gefahr für die Allgemeinheit darstellt. 6
 
 [^art_14-1]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
 
@@ -261,13 +245,11 @@ Die kantonalen Krankenhäuser informieren die Patientinnen und Patienten bzw. ih
 
 Der Regierungsrat erlässt Ausführungsbestimmungen über die Rechte und Pflichten der Patientinnen und Patienten.
 
-bis
-
 [^art_14b-1]: Ergänzung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
 
-## III. Universitäts-Kinderspital beider Basel[^iii_universitäts_kinderspital_beider_bas-1]
+## III.<sup>bis</sup> Universitäts-Kinderspital beider Basel[^iii_bis_universitäts_kinderspital_beider-1]
 
-[^iii_universitäts_kinderspital_beider_bas-1]: Ergänzung vom 11. Juni 1998 (GS 33.268), in Kraft seit 1. Januar 1999.
+[^iii_bis_universitäts_kinderspital_beider-1]: Ergänzung vom 11. Juni 1998 (GS 33.268), in Kraft seit 1. Januar 1999.
 
 ### § 15a[^art_15a-1] Trägerschaft <a id="art-15a"></a>
 
@@ -287,13 +269,11 @@ bis
 
 ### § 15b[^art_15b-1] Leistungsauftrag, Beiträge des Kantons <a id="art-15b"></a>
 
-<sup>1</sup> Der Landrat bewilligt mit dem Voranschlag des Kantons globale, auf ein oder 7
-
-mehrere Jahre festgelegte Beiträge an die Betriebs- und Investitionskosten des Universitäts-Kinderspitals sowie an die Kosten von Lehre und Forschung.
+<sup>1</sup> Der Landrat bewilligt mit dem Voranschlag des Kantons globale, auf ein oder mehrere Jahre festgelegte Beiträge an die Betriebs- und Investitionskosten des Universitäts-Kinderspitals sowie an die Kosten von Lehre und Forschung.
 
 <sup>2</sup> Grundlagen sind Leistungsaufträge der Regierungen der Trägerkantone sowie Budget, Finanz- und Investitionsplan des Universitäts-Kinderspitals.
 
-<sup>3</sup> An grössere Investitionsvorhaben kann der Kanton zusätzliche Beiträge entrichten.
+<sup>3</sup> An grössere Investitionsvorhaben kann der Kanton zusätzliche Beiträge entrichten. 7
 
 [^art_15b-1]: Ergänzung vom 11. Juni 1998 (GS 33.268), in Kraft seit 1. Januar 1999.
 
@@ -313,47 +293,35 @@ mehrere Jahre festgelegte Beiträge an die Betriebs- und Investitionskosten des 
 
 ### § 15d[^art_15d-1] Staatsvertrag <a id="art-15d"></a>
 
-Das Nähere bestimmt ein Staatsvertrag (Kinderspitalvertrag). Dieser regelt insbesondere:
-
-a. Die Finanzierungs- und Tarifgrundsätze;
-
-b. Die Modalitäten von Leistungsauftrag, Globalbeiträgen, Controlling und Berichtswesen;
-
-c. die Rechnungsrevision;
-
-d. die Nutzung von staatlichen Liegenschaften durch das Universitäts-Kinderspital;
-
-e. die Grundzüge der Spitalorganisation, einschliesslich der öffentlich-rechtlichen Arbeitsverhältnisse für das Personal;
-
-f. das Rechtsschutzverfahren für Patientinnen und Patienten und ihre Angehörigen sowie für das Personal.
+Das Nähere bestimmt ein Staatsvertrag (Kinderspitalvertrag). Dieser regelt insbesondere: a. Die Finanzierungs- und Tarifgrundsätze; b. Die Modalitäten von Leistungsauftrag, Globalbeiträgen, Controlling und Berichtswesen; c. die Rechnungsrevision; d. die Nutzung von staatlichen Liegenschaften durch das Universitäts-Kinderspital; e. die Grundzüge der Spitalorganisation, einschliesslich der öffentlich-rechtlichen Arbeitsverhältnisse für das Personal; f. das Rechtsschutzverfahren für Patientinnen und Patienten und ihre Angehörigen sowie für das Personal.
 
 [^art_15d-1]: Ergänzung vom 11. Juni 1998 (GS 33.268), in Kraft seit 1. Januar 1999.
 
 ### § 15e[^art_15e-1] Steuerfreiheit <a id="art-15e"></a>
 
-Das Universitäts-Kinderspital ist von allen kantonalen und kommunalen Steuern befreit. 8
+Das Universitäts-Kinderspital ist von allen kantonalen und kommunalen Steuern befreit.
 
 [^art_15e-1]: Ergänzung vom 11. Juni 1998 (GS 33.268), in Kraft seit 1. Januar 1999.
 
 ### § 15f[^art_15f-1] Rechtspflege <a id="art-15f"></a>
 
-Letztinstanzliche Verfügungen und Entscheide der Organe des Universitäts- Kinderspitals können nach den allgemeinen Bestimmungen über die Verwaltungsrechtspflege beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) angefochten werden.
+Letztinstanzliche Verfügungen und Entscheide der Organe des Universitäts- Kinderspitals können nach den allgemeinen Bestimmungen über die Verwaltungsrechtspflege beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) angefochten werden. 8
 
 [^art_15f-1]: Fassung vom 22. Februar 2001 (GS 34.214), in Kraft seit 1. April 2002.
 
 ## IV. Beitragsleistungen
 
-## §§ 16 und 16a[^16_und_16a2-1]
+## §§ 16 und 16a[^16_und_16a1-1]
 
-[^16_und_16a2-1]: Aufgehoben am 20. Oktober 2005 (GS 35.840), mit Wirkung ab 1. Januar 2006.
+[^16_und_16a1-1]: Aufgehoben am 20. Oktober 2005 (GS 35.840), mit Wirkung ab 1. Januar 2006.
 
 ## V. Schlussbestimmungen
 
 ### § 17 Aufhebung bisherigen Rechts <a id="art-17"></a>
 
-Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Be-
+Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen, insbesondere das Gesetz vom 24. Januar 1957[^art_17-1] über das Spitalwesen, aufgehoben.
 
-<sup>3</sup> stimmungen, insbesondere das Gesetz vom 24. Januar 1957 über das Spitalwesen, aufgehoben.
+[^art_17-1]: GS 21.185
 
 ### § 18 Ergänzung und Änderung bisherigen Rechts <a id="art-18"></a>
 
@@ -368,16 +336,12 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Be-
 
 Wird in anderen Erlassen auf Bestimmungen hingewiesen, welche durch dieses Gesetz aufgehoben werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
-### § 19a[^art_19a-1] Übergangsbestimmung zur Änderung vom 12. Dezember 2007 <a id="art-19a"></a>
+### § 19a[^art_19a-1] <a id="art-19a"></a>
 
-Die bisherigen vertraglichen Regelungen mit den Chefärztinnen und Chefärzten sowie den Leitenden Ärztinnen und Leitenden Ärzten betreffend Aufgaben, Verantwortung und Kompetenzen sowie betreffend den Umfang der privatärztlichen Tätigkeit und deren Abgeltung treten mit dem Inkrafttreten dieser Änderung ausser Kraft. 9
-
-[^art_19a-1]: Ergänzung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
+[^art_19a-1]: Mit Urteil Nr. 1C_168/2008 des Bundesgerichts vom 21. April 2009 aufgehoben.
 
 ### § 20 Inkrafttreten <a id="art-20"></a>
 
 Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_20-1]
 
 [^art_20-1]: Durch LRB vom 28. Oktober 1976 auf den 1. Januar 1977 in Kraft gesetzt.
-
-<sup>3</sup> GS 21.185
