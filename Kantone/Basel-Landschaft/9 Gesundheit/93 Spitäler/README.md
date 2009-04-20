@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [930](930%20Spitalgesetz.md) | Spitalgesetz |  | 2006-01-01 | 2009-01-01 |
+| [930](930%20Spitalgesetz.md) | Spitalgesetz |  | 2006-01-01 | 2009-04-21 |
 | [930.1](930.1%20Spitaldekret%20%282002%29.md) | Spitaldekret |  | 2002-04-01 | 2002-04-01 |
 | [930.11](930.11%20Verordnung%20%C3%BCber%20die%20Taxen%20und%20Tarife%20der%20kantonalen%20Krankenh%C3%A4user%20%28Spitaltax-%20und%20Tarifverordnung%29.md) | Verordnung über die Taxen und Tarife der kantonalen Krankenhäuser | Spitaltax- und Tarifverordnung | 2006-01-01 | 2009-01-01 |
 | [930.121](930.121%20Gemeinsame%20Spitalliste%20f%C3%BCr%20die%20Kantone%20Basel-Stadt%20und%20Basel-Landschaft.md) | Gemeinsame Spitalliste für die Kantone Basel-Stadt und Basel-Landschaft |  | 2006-01-01 | 2006-01-01 |
