@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311.000](311.000%20%C3%9Cbertretungsstrafgesetz%20%28UeStG%29.md) | Übertretungsstrafgesetz | UeStG | 2006-04-30 | 2006-04-30 |
+| [311.000](311.000%20%C3%9Cbertretungsstrafgesetz%20%28UeStG%29.md) | Übertretungsstrafgesetz | UeStG | 2006-04-30 | 2009-04-26 |
