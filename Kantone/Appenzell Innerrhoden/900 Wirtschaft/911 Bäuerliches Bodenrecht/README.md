@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [911.000](911.000%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Bodenrecht.md) | Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht |  | 2005-04-24 | 2007-01-01 |
+| [911.000](911.000%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Bodenrecht.md) | Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht |  | 2005-04-24 | 2009-04-26 |
