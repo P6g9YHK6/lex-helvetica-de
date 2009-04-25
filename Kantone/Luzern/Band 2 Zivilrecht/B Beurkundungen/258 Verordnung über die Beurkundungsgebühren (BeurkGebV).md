@@ -4,7 +4,7 @@ nr: "258"
 title: "Verordnung über die Beurkundungsgebühren"
 short: "BeurkGebV"
 link: "https://srl.lu.ch/app/de/texts_of_law/258"
-version_date: "2007-01-01"
+version_date: "2009-04-26"
 type: "Verordnung"
 adopted: "1973-11-24"
 in_force_since: "2005-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 258 Verordnung über die Beurkundungsgebühren 
 
-## vom 24. November 1973* (Stand 1. Januar 2007)
+## vom 24. November 1973 * (Stand 26. April 2009)
 
 Das Obergericht des Kantons Luzern,
 
-in Vollziehung der §§ 52 Absatz 2 und 63 Absatz 1 des Gesetzes über die öffentlichen Beurkundungen vom 18. September 1973[^vom_24_november_1973_stand_1_januar_2007-1] ,
+in Vollziehung der §§ 52 Absatz 2 und 63 Absatz 1 des Gesetzes über die öffentlichen Beurkundungen vom 18. September 1973[^vom_24_november_1973_stand_26_april_2009-1] ,
 
 beschliesst:
 
-[^vom_24_november_1973_stand_1_januar_2007-1]: SRL Nr. 255
+[^vom_24_november_1973_stand_26_april_2009-1]: SRL Nr. 255
 
 ## A. Allgemeine Bestimmungen
 
@@ -115,7 +115,7 @@ Unterschrift, Handzeichen
 
 <sup>1</sup> Bei der Beglaubigung einer Unterschrift beträgt die Gebühr Fr. 30.– bis Fr. 50.–.[^art_11-1]
 
-<sup>2</sup> Bei gleichzeitiger Beglaubigung mehrerer Unterschriften auf demselben Schriftstück beträgt die Gebühr Fr. 50.– für die erste und Fr. 10.– für jede weitere Unterschrift.
+<sup>2</sup> Bei gleichzeitiger Beglaubigung mehrerer Unterschriften auf demselben Schriftstück beträgt die Gebühr für die zweite und jede weitere Unterschrift Fr. 10.–.
 
 <sup>3</sup> Dasselbe gilt bei der Beglaubigung von Handzeichen.
 
@@ -251,7 +251,7 @@ Bei der Vereinbarung über den Ausschluss der Aufhebung von Miteigentum (Art. 65
 
 <sup>4</sup> Bei einem Tauschvertrag ist die Gebühr von jedem Tauschgegenstand gesondert zu berechnen.
 
-[^art_21-1]: ( SRL Nr. 256
+[^art_21-1]: SRL Nr. 256
 [^art_21-2]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
 #### Eigentumsbeschränkung
@@ -385,7 +385,7 @@ Bei der Schenkung auf den Todesfall (Art. 245 Abs. 2 OR) berechnet sich die Geb�
 
 <sup>1</sup> Bei der Errichtung einer Bürgschaft (Art. 493 Abs. 1 OR), bei der Erhöhung der Haftungssumme sowie bei der Umwandlung einer einfachen in eine Solidarbürgschaft (Art. 493 Abs. 5 OR) beträgt die Gebühr 2‰ des Haftungsbetrages, mindestens Fr. 300.–, höchstens Fr. 1000.–.
 
-<sup>2</sup> Sind vom gleichen Notar für dieselbe Schuld getrennt abgegebene Bürgschaftserklärungen einzeln zu beurkunden, so wird von der zweiten Beurkundung an für jede weitere zur Gebühr nach Absatz 1 ein Zuschlag von 25(, mindestens Fr. 50.– erhoben. Der Gesamtbetrag der Zuschläge darf 100( der Grundgebühr nicht übersteigen.
+<sup>2</sup> Sind vom gleichen Notar für dieselbe Schuld getrennt abgegebene Bürgschaftserklärungen einzeln zu beurkunden, so wird von der zweiten Beurkundung an für jede weitere zur Gebühr nach Absatz 1 ein Zuschlag von 25%, mindestens Fr. 50.– erhoben. Der Gesamtbetrag der Zuschläge darf 100% der Grundgebühr nicht übersteigen.
 
 <sup>3</sup> Die Gebühr für eine Beurkundung nach Artikel 493 Absatz 6 OR beträgt Fr. 300.–.
 
@@ -483,19 +483,19 @@ Wechsel und Check
 
 <sup>56</sup> <sup>Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).</sup>
 
-##### 58 ) beträgt die
+##### 58 ) beträgt die Ge-
 
 ##### 59
 
 ###### § 45[^art_45-1] <a id="art-45"></a>
 
-Anleihensgläubigerbeschlüsse Bei Versammlungsbeschlüssen der Gläubiger von Anleihensobligationen (Art. 6 Verordnung über die Gläubigergemeinschaft bei Anleihensobligationen Gebühr Fr. 500.– bis Fr. 3000.–.
+Anleihensgläubigerbeschlüsse Bei Versammlungsbeschlüssen der Gläubiger von Anleihensobligationen (Art. 6 Verordnung über die Gläubigergemeinschaft bei Anleihensobligationen bühr Fr. 500.– bis Fr. 3000.–.
 
 [^art_45-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
 ### 3. Nach Fusionsgesetz
 
-#### , auf welche die Absätze 1 und 2 nicht
+#### , auf welche die Absätze 1 und 2 nicht an-
 
 ##### § 45a <a id="art-45a"></a>
 
@@ -507,7 +507,7 @@ Anleihensgläubigerbeschlüsse Bei Versammlungsbeschlüssen der Gläubiger von A
 
 <sup>2</sup> Die Gebühr für den Kapitalherabsetzungsbeschluss berechnet sich nach den Ansätzen von § 39.
 
-<sup>3</sup> Bei Beschlüssen nach dem Fusionsgesetz[^art_45a-1] anwendbar sind, berechnet sich die Gebühr nach den Ansätzen von § 41.
+<sup>3</sup> Bei Beschlüssen nach dem Fusionsgesetz[^art_45a-1] wendbar sind, berechnet sich die Gebühr nach den Ansätzen von § 41.
 
 <sup>4</sup> Bei der Beurkundung mehrerer beurkundungsbedürftiger Rechtsgeschäfte in der gleichen öffentlichen Urkunde berechnet sich die Gebühr nach den Ansätzen von Absatz 1, 2 oder 3, wobei die höchste Gebühr massgebend ist.
 
