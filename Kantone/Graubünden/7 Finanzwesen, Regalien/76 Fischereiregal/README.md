@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [760.180](760.180%20Verordnung%20%C3%BCber%20die%20Fischereipatentgeb%C3%BChren%20%28PGbV%29.md) | Verordnung über die Fischereipatentgebühren | PGbV | 2002-01-01 | 2002-01-01 ([GR 2001-061](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/322/pdf_file)) |
 | [760.200](760.200%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Graub%C3%BCnden%20und%20St.%20Gallen%20betreffend%20Aus%C3%BCbung%20der%20Fischerei%20auf%E2%80%A6.md) | Übereinkommen zwischen den Kantonen Graubünden und St. Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im Rhein |  | 1937-01-14 | 1937-01-14 |
 | [760.210](760.210%20Vereinbarung%20zwischen%20den%20Kantonen%20Graub%C3%BCnden%20und%20St.%20Gallen%20betreffend%20die%20Aus%C3%BCbung%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Graubünden und St. Gallen betreffend die Ausübung des Laichfischfanges auf der Grenzstrecke im Rhein |  | 1943-08-20 | 1943-08-20 |
+| [760.300](760.300%20Reglement%20f%C3%BCr%20die%20Fischereikommission%20%28ReFK%29.md) | Reglement für die Fischereikommission | ReFK | 2009-05-01 | 2009-05-01 ([GR 2008-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1930/pdf_file)) |
