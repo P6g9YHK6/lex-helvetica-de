@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [122.211](122.211%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Einwohner-%20und%20Objektregister%20sowie%E2%80%A6%20%28Register-%20und%20Meldeverordnung%2C%20RMV%29.md) | Verordnung zum Gesetz über die Einwohner- und Objektregister sowie das Meldewesen | Register- und Meldeverordnung, RMV | 2009-05-01 | 2009-05-01 |
 | [122.315](122.315%20Vollziehungsverordnung%20zum%20Ausl%C3%A4nder-%20und%20Integrationsrecht%20%28VAIR%29.md) | Vollziehungsverordnung zum Ausländer- und Integrationsrecht | VAIR | 2008-01-01 | 2009-05-01 |
 | [122.515](122.515%20Verordnung%20%C3%BCber%20die%20Integration%20der%20ausl%C3%A4ndischen%20Bev%C3%B6lkerung%20%28IntegrationsV%29.md) | Verordnung über die Integration der ausländischen Bevölkerung | IntegrationsV | 2009-03-01 | 2009-03-01 |
+| [122.600](122.600%20Einf%C3%BChrungsgesetz%20zum%20Ausl%C3%A4nderrecht%20%28EGAR%29.md) | Einführungsgesetz zum Ausländerrecht | EGAR | 2009-05-01 | 2009-05-01 |
