@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [128.213](128.213%20Juristische%20Pr%C3%BCfungsverordnung%20%28JPV%29.md) | Juristische Prüfungsverordnung | JPV | 2001-01-01 | 2008-07-01 ([SO GS 103, 30](https://bgs.so.ch/api/de/change_documents/file_dictionaries/558/pdf_file)) |
+| [128.213](128.213%20Juristische%20Pr%C3%BCfungsverordnung%20%28JPV%29.md) | Juristische Prüfungsverordnung | JPV | 2001-01-01 | 2009-05-01 ([SO GS 104, 26](https://bgs.so.ch/api/de/change_documents/file_dictionaries/613/pdf_file)) |
 | [128.221](128.221%20Verordnung%20%C3%BCber%20die%20Ausbildung%20von%20Fachpersonen%20der%20Amtschreiberei.md) | Verordnung über die Ausbildung von Fachpersonen der Amtschreiberei |  | 1996-01-01 | 2006-01-01 ([SO GS 100, 188](https://bgs.so.ch/api/de/change_documents/file_dictionaries/339/pdf_file)) |
 | [128.232](128.232%20Verordnung%20%C3%BCber%20die%20Ausbildung%20von%20Steuerrevisoren%20und%20Steuerrevisorinnen.md) | Verordnung über die Ausbildung von Steuerrevisoren und Steuerrevisorinnen |  | 2002-10-01 | 2002-10-01 |
