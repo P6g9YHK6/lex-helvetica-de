@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [423.11](423.11%20Kantonales%20Kulturf%C3%B6rderungsgesetz%20%28KKFG%29.md) | Kantonales Kulturförderungsgesetz | KKFG | 2002-01-01 | 2008-01-01 |
+| [423.11](423.11%20Kantonales%20Kulturf%C3%B6rderungsgesetz%20%28KKFG%29.md) | Kantonales Kulturförderungsgesetz | KKFG | 2002-01-01 | 2009-05-01 |
 | [423.411](423.411%20Dekret%20%C3%BCber%20die%20kulturellen%20Kommissionen%20%28DKK%29.md) | Dekret über die kulturellen Kommissionen | DKK | 1999-03-01 | 1999-03-01 |
 | [423.411.1](423.411.1%20Kantonale%20Kulturf%C3%B6rderungsverordnung%20%28KKFV%29.md) | Kantonale Kulturförderungsverordnung | KKFV | 2006-01-01 | 2009-01-01 |
 | [423.412](423.412%20Verordnung%20%C3%BCber%20die%20Teilkonferenz%20Kulturf%C3%B6rderung%20Bern-Mittelland%20%28TKKV%20Bern-Mittelland%29.md) | Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland | TKKV Bern-Mittelland | 2004-01-01 | 2008-01-01 |
