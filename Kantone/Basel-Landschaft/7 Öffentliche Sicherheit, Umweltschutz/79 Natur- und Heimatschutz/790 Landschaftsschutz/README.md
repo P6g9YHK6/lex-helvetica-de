@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [790](790%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz.md) | Gesetz über den Natur- und Landschaftsschutz |  | 2002-04-01 | 2007-01-01 |
-| [790.11](790.11%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20einheimischen%20Pflanzen-%20und%20Tierarten%20%28Artenschutzverordnung%29.md) | Verordnung über den Schutz der einheimischen Pflanzen- und Tierarten | Artenschutzverordnung | 1994-03-01 | 1994-03-01 |
+| [790.11](790.11%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20einheimischen%20Pflanzen-%20und%20Tierarten%20%28Artenschutzverordnung%29.md) | Verordnung über den Schutz der einheimischen Pflanzen- und Tierarten | Artenschutzverordnung | 1994-03-01 | 2009-05-01 |
 | [790.111](790.111%20Verordnung%20%C3%BCber%20die%20kantonalen%20Naturschutzgebiete.md) | Verordnung über die kantonalen Naturschutzgebiete |  | 2005-07-05 | 2009-04-01 |
 | [790.31](790.31%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Biodiversit%C3%A4t%20und%20Landschaftsqualit%C3%A4t%20im%20Landwirtschaftsgebiet.md) | Verordnung über die Förderung der Biodiversität und Landschaftsqualität im Landwirtschaftsgebiet |  | 2002-01-01 | 2002-01-01 |
 | [790.401](790.401%20Regierungsratsverordnung%20%C3%BCber%20die%20Aufnahme%20des%20Feuchtbiotopes%20Hefleten%2C%20Zunzgen%2C%20in%20das%20Inventar%E2%80%A6.md) | Regierungsratsverordnung über die Aufnahme des Feuchtbiotopes Hefleten, Zunzgen, in das Inventar der geschützten Naturdenkmäler |  | 1977-09-20 | 1977-09-20 |
