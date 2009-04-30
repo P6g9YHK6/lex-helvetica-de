@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [216.25](216.25%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20des%20Kantons%20St.Gallen.md) | Reglement über die Diplomprüfungen an der Pädagogischen Hochschule des Kantons St.Gallen |  | 2008-09-01 | 2008-09-01 |
 | [216.31](216.31%20Reglement%20f%C3%BCr%20den%20Master%20of%20Advanced%20Studies%20in%20Berufsp%C3%A4dagogik.md) | Reglement für den Master of Advanced Studies in Berufspädagogik |  | 2008-05-01 | 2008-05-01 |
 | [216.32](216.32%20Reglement%20f%C3%BCr%20den%20Weiterbildungslehrgang%20%C2%ABDiploma%20of%20Advanced%20Studies%20in%20Musikalischer%20Grundschule%C2%BB.md) | Reglement für den Weiterbildungslehrgang «Diploma of Advanced Studies in Musikalischer Grundschule» |  | 2008-09-01 | 2008-09-01 |
+| [216.33](216.33%20Reglement%20f%C3%BCr%20den%20Master%20of%20Advanced%20Studies%20in%20Allgemeinbildung%20f%C3%BCr%20Unterricht%20an%20Berufsfachschulen.md) | Reglement für den Master of Advanced Studies in Allgemeinbildung für Unterricht an Berufsfachschulen |  | 2009-05-01 | 2009-05-01 |
 | [216.531](216.531%20Grossratsbeschluss%20%C3%BCber%20Erwerb%2C%20Umbau%20und%20Erneuerung%20der%20Liegenschaft%20Stella%20Maris%20in%20Rorschach.md) | Grossratsbeschluss über Erwerb, Umbau und Erneuerung der Liegenschaft Stella Maris in Rorschach |  | 2000-05-22 | 2000-05-22 |
