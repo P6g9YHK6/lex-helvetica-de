@@ -11,7 +11,7 @@
 | [181.41](181.41%20Konkordat%20betreffend%20die%20gemeinsame%20Ausbildung%20der%20evangelisch-reformierten%20Pfarrerinnen%20und%20Pfarrer%E2%80%A6.md) | Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst |  | 2004-01-01 | 2004-01-01 |
 | [181.417](181.417%20Satzungen%20f%C3%BCr%20Kolloquien.md) | Satzungen für Kolloquien |  | 1982-08-18 | 1982-08-18 |
 | [181.42](181.42%20Verordnung%20%C3%BCber%20die%20Neuwahlen%20von%20Pfarrern.md) | Verordnung über die Neuwahlen von Pfarrern |  | 1976-12-01 | 1976-12-01 |
-| [181.421](181.421%20Verordnung%20%C3%BCber%20die%20Erg%C3%A4nzungspfarrstellen.md) | Verordnung über die Ergänzungspfarrstellen |  | 1987-06-01 | 1987-06-01 |
+| [181.421](181.421%20Verordnung%20%C3%BCber%20die%20Erg%C3%A4nzungspfarrstellen.md) | Verordnung über die Ergänzungspfarrstellen |  | 1987-06-01 | 2009-05-01 |
 | [181.422](181.422%20Reglement%20%C3%BCber%20die%20Hilfsprediger%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Reglement über die Hilfsprediger der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 1961-02-01 | 1961-02-01 |
 | [181.43](181.43%20Verordnung%20%C3%BCber%20die%20Aufsicht%20und%20die%20Visitation%20in%20den%20Kirchgemeinden.md) | Verordnung über die Aufsicht und die Visitation in den Kirchgemeinden |  | 1993-08-01 | 2007-10-01 |
 | [181.44](181.44%20Verordnung%20%C3%BCber%20das%20Kirchgemeindearchiv%2C%20das%20Pfarrarchiv%E2%80%A6%20%28Archiv-%20und%20Registerverordnung%2C%20ARVO%29.md) | Verordnung über das Kirchgemeindearchiv, das Pfarrarchiv und die kirchlichen Register | Archiv- und Registerverordnung, ARVO | 1973-10-01 | 1973-10-01 |
