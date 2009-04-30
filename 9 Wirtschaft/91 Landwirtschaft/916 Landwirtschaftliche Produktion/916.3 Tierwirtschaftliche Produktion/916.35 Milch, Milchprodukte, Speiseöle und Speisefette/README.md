@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.350.1](916.350.1%20Verordnung%20%C3%BCber%20die%20Kontingentierung%20der%20Milchproduktion%20%28Milchkontingentierungsverordnung%2C%20MKV%29.md) | Verordnung vom 7. Dezember 1998 über die Kontingentierung der Milchproduktion (Milchkontingentierungsverordnung, MKV) | MKV | 1999-05-01 | 2008-05-01 ([AS 2008 371](https://fedlex.data.admin.ch/eli/oc/2008/97)) |
 | [916.350.2](916.350.2%20Verordnung%20%C3%BCber%20die%20Zulagen%20und%20die%20Datenerfassung%20im%20Milchbereich%20%28Milchpreisst%C3%BCtzungsverordnung%2C%20MSV%29.md) | Verordnung vom 25. Juni 2008 über die Zulagen und die Datenerfassung im Milchbereich (Milchpreisstützungsverordnung, MSV) | MSV | 2009-01-01 | 2009-01-01 ([AS 2008 3839](https://fedlex.data.admin.ch/eli/oc/2008/521)) |
 | [916.350.3](916.350.3%20Verordnung%20f%C3%BCr%20den%20%C3%9Cbergang%20zur%20neuen%20Milchmarktordnung%20%28%C3%9Cbergangsverordnung%20Milch%29.md) | Verordnung vom 7. Dezember 1998 für den Übergang zur neuen Milchmarktordnung (Übergangsverordnung Milch) |  | 1999-05-01 | 2004-01-01 ([AS 2003 4941](https://fedlex.data.admin.ch/eli/oc/2003/732)) |
 | [916.350.4](916.350.4%20Verordnung%20%C3%BCber%20den%20Ausstieg%20aus%20der%20Milchkontingentierung%20%28VAMK%29.md) | Verordnung vom 10. November 2004 über den Ausstieg aus der Milchkontingentierung (VAMK) | VAMK | 2005-01-01 | 2008-05-01 ([AS 2008 373](https://fedlex.data.admin.ch/eli/oc/2008/98)) |
