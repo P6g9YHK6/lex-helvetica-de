@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [551.13](551.13%20Verordnung%20%C3%BCber%20das%20Vorr%C3%BCcken%20und%20die%20Bef%C3%B6rderung%20der%20Beamtinnen%20und%20Beamten%20der%20Kantonspolizei.md) | Verordnung über das Vorrücken und die Beförderung der Beamtinnen und Beamten der Kantonspolizei |  | 2003-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [551.15](551.15%20Offiziere%20der%20Kantonspolizei%2C%20denen%20die%20Aufgaben%20von%20Offizieren%20der%20Gerichtspolizei%20%C3%BCbertragen%E2%80%A6%20%282006%29.md) | Offiziere der Kantonspolizei, denen die Aufgaben von Offizieren der Gerichtspolizei übertragen werden |  | 2006-05-11 | 2006-05-11 |
 | [551.17](551.17%20Verordnung%20%C3%BCber%20die%20DNA-Profile.md) | Verordnung über die DNA-Profile |  | 2005-01-01 | 2005-01-01 ([FR 2005_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2311/pdf_file)) |
+| [551.181](551.181%20Richtlinien%20SJD%20%C3%BCber%20die%20Dauer%20der%20Aufbewahrung%20und%20die%20Beseitigung%20der%20Polizeidaten.md) | Richtlinien SJD über die Dauer der Aufbewahrung und die Beseitigung der Polizeidaten |  | 2009-05-01 | 2009-05-01 ([FR 2009_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/239/pdf_file)) |
 | [551.21](551.21%20Dekret%20%C3%BCber%20den%20Bestand%20der%20Kantonspolizei.md) | Dekret über den Bestand der Kantonspolizei |  | 1996-07-01 | 2009-01-01 ([FR 2008_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/891/pdf_file)) |
 | [551.23](551.23%20Verordnung%20%C3%BCber%20die%20Hilfspolizistinnen%20und%20Hilfspolizisten%20der%20Kantonspolizei.md) | Verordnung über die Hilfspolizistinnen und Hilfspolizisten der Kantonspolizei |  | 1996-07-01 | 2007-01-01 ([FR 2007_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/773/pdf_file)) |
 | [551.24](551.24%20Reglement%20%C3%BCber%20die%20Bekleidung%2C%20die%20Ausr%C3%BCstung%20und%20die%20Bewaffnung%20der%20Beamten%20der%20Kantonspolizei.md) | Reglement über die Bekleidung, die Ausrüstung und die Bewaffnung der Beamten der Kantonspolizei |  | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 585 / d 596](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9949/pdf_file)) |
