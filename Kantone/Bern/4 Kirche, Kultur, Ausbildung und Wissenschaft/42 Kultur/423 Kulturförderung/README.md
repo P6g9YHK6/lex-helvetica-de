@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [423.11](423.11%20Kulturf%C3%B6rderungsgesetz%20%28KFG%29.md) | Kulturförderungsgesetz | KFG | 2002-01-01 | 2008-01-01 |
+| [423.11](423.11%20Kulturf%C3%B6rderungsgesetz%20%28KFG%29.md) | Kulturförderungsgesetz | KFG | 2002-01-01 | 2009-05-01 |
 | [423.411](423.411%20Dekret%20%C3%BCber%20die%20kulturellen%20Kommissionen%20%28DKK%29.md) | Dekret über die kulturellen Kommissionen | DKK | 1999-03-01 | 1999-03-01 |
 | [423.411.1](423.411.1%20Verordnung%20%C3%BCber%20die%20kulturellen%20Kommissionen%20%28VKK%29.md) | Verordnung über die kulturellen Kommissionen | VKK | 2006-01-01 | 2009-01-01 |
 | [423.412](423.412%20Verordnung%20%C3%BCber%20die%20regionale%20Kulturkonferenz%20Bern%20%28RKKV%20Bern%29.md) | Verordnung über die regionale Kulturkonferenz Bern | RKKV Bern | 2004-01-01 | 2008-01-01 |
