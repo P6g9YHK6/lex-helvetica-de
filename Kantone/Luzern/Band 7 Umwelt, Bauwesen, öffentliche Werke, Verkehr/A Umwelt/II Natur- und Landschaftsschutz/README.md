@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [8](8%20Beschluss%20%C3%BCber%20das%20Niederlassungswesen%20%28Verzicht%20auf%20neue%20Kantonsverweisungen%20und%20Aufhebung%E2%80%A6%20%281972%29.md) | Beschluss über das Niederlassungswesen (Verzicht auf neue Kantonsverweisungen und Aufhebung der bestehenden) |  | 1972-01-03 | - |
 | [156](156%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Gemeinden%20Littau%20und%20Luzern.md) | Kantonsratsbeschluss über die Genehmigung der Vereinigung der Gemeinden Littau und Luzern |  | 2008-06-22 | 2008-06-22 |
 | [157](157%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Berom%C3%BCnster%20und%20Schwarzenbach.md) | Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach |  | 2004-01-01 | 2008-08-01 |
 | [158](158%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Kulmerau%2C%20Triengen%20und%20Wilihof.md) | Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof |  | 2004-07-10 | 2008-08-01 |
