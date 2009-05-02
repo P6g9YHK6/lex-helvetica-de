@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/112/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.112.1"
-version_date: "2008-01-01"
+version_date: "2009-05-03"
 type: "Gesetz"
 adopted: "2011-05-01"
 in_force_since: "2002-07-01"
@@ -102,7 +102,7 @@ Kanton Glarus
 
 ## VIII D/112/1
 
-### Deckung der Verwaltungskosten
+### Deckung der Verwaltungs - kosten
 
 ### a. Ausgleichskasse
 
@@ -110,48 +110,66 @@ Kanton Glarus
 
 #### Art. 10 <a id="art-10"></a>
 
-### 1 Zur Deckung der Verwaltungskosten erhebt die Ausgleichskasse von den ihr angeschlossenen Arbeitgebern, Selbstständigerwerbenden und Nichterwerbstätigen besondere Beiträge nach Massgabe der Bundesvorschriften. Soweit die Verwaltungskostenbeiträge nach Abzug der den Gemeinden zustehenden Entschädigungen für die Deckung der Verwaltungskosten der Ausgleichskasse nicht ausreichen, hat der Kanton für den Ausfall aufzukommen.
+<sup>1</sup> Zur Deckung der Verwaltungskosten erhebt die Ausgleichskasse von den ihr angeschlossenen Arbeitgebern, Selbst ständig - erwerbenden und Nichterwerbstätigen besondere Beiträge nach Massgabe der Bundesvorschriften. Soweit die Verwaltungs - kostenbeiträge nach Abzug der den Gemeinden zu stehenden Entschädigungen für die Deckung der Verwaltungskosten der Ausgleichskasse nicht ausreichen, hat der Kanton für den Aus - fall aufzukommen.
 
-### 2 Die Ausgleichskasse vergütet den Gemeinden Verwaltungskostenbeiträge. Art und Höhe der Vergütung werden durch den Regierungsrat festgelegt.
+<sup>2</sup> Die Ausgleichskasse vergütet den Gemeinden Verwaltungs - kostenbeiträge. Art und Höhe der Vergütung werden durch den Regierungsrat festgelegt.
 
 ## II. Rechtsschutz
 
-### Verwaltungsgerichtsbeschwerde
+### Kantonales Versicherungsgericht
 
 #### Art. 11* <a id="art-11"></a>
 
-### 1 Gegen Verfügungen der Ausgleichskassen kann der Betroffene binnen 30 Tagen beim Verwaltungsgericht Beschwerde führen.
+Kantonales Versicherungsgericht im Sinne von Artikel 57 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts ist das Verwaltungsgericht.
 
-### 2 Das Recht zur Beschwerdeführung steht auch den Blutsverwandten in auf- und absteigender Linie und den Geschwistern des Rentenansprechers zu.
+### Anwendbares Recht
 
-#### Strafverfahren
+#### Art. 11<sup>a</sup> <a id="art-11a"></a>
 
-##### Art. 12 <a id="art-12"></a>
+Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Verwaltungsrechtspflege[^art_11-1].
 
-### 1 Widerhandlungen gegen das Bundesgesetz und die Ausführungserlasse werden durch die ordentlichen Strafverfolgungs-, Strafgerichts- und Strafvollzugsbehörden geahndet.
+[^art_11-1]: GS III G/1 1.7. 2009–34
 
-### 2 Alle Urteile, Strafentscheide und Einstellungsbeschlüsse sind in vollständiger schriftlicher Ausfertigung der Bundesanwaltschaft zuhanden des Bundesrates kostenlos einzusenden.
+### Rechtsmittel
 
-#### Rückgriffsrecht
+#### Art. 11<sup>b</sup> <a id="art-11b"></a>
 
-##### Art. 13 Wird der Kanton vom Bund für die Deckung von Schäden belangt, so steht ihm das Rückgriffsrecht gegenüber den Fehlbaren zu. <a id="art-13"></a>
+<sup>1</sup> Gegen Verfügungen der Ausgleichskassen kann der Betroffene binnen 30 Tagen bei der verfügenden Stelle Einsprache erheben.
+
+<sup>2</sup> Gegen die Einspracheentscheide kann der Betroffene binnen 30 Tagen beim Verwaltungsgericht als kantonalem Versicherungsgericht Beschwerde erheben.
+
+### Strafverfahren
+
+#### Art. 12 <a id="art-12"></a>
+
+<sup>1</sup> Widerhandlungen gegen das Bundesgesetz und die Ausfüh - rungserlasse werden durch die ordentlichen Strafverfolgungs-, Strafgerichts- und Strafvollzugsbehörden geahndet.
+
+<sup>2</sup> Alle Urteile, Strafentscheide und Einstellungsbeschlüsse sind in vollständiger schriftlicher Ausfertigung der Bundesanwaltschaft zuhanden des Bundesrates kostenlos einzusenden.
+
+## VIII D/112/1
+
+### Rückgriffsrecht
+
+#### Art. 13 <a id="art-13"></a>
+
+Wird der Kanton vom Bund für die Deckung von Schäden belangt, so steht ihm das Rückgriffsrecht gegenüber den Fehlbaren zu.
 
 ## III. Finanzierung
 
 ### Art. 14** . . . . . . <a id="art-14"></a>
 
-## VIII D/112/1
-
 ## IV. Schlussbestimmungen
 
 ### Vollziehungsverordnung
 
-#### Art. 15 Der Landrat erlässt eine Vollziehungsverordnung. <a id="art-15"></a>
+#### Art. 15 <a id="art-15"></a>
+
+Der Landrat erlässt eine Vollziehungsverordnung.
 
 ### Inkraftsetzung
 
 #### Art. 16 <a id="art-16"></a>
 
-### 1 Dieses Gesetz tritt unter dem Vorbehalt der Genehmigung durch den Bundesrat rückwirkend auf den 1. Januar 1948 in Kraft.
+<sup>1</sup> Dieses Gesetz tritt unter dem Vorbehalt der Genehmigung durch den Bundesrat rückwirkend auf den 1. Januar 1948 in Kraft.
 
-### 2 Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
