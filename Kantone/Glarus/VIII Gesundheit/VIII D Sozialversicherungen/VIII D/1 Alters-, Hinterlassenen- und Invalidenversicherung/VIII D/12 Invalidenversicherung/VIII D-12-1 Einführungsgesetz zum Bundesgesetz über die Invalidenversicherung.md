@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/12/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.12.1"
-version_date: "2008-01-01"
+version_date: "2009-05-03"
 type: "Gesetz"
 adopted: "2011-05-01"
 in_force_since: "2002-07-01"
@@ -58,40 +58,71 @@ source_format: "pdf"
 
 ## 3. Verschiedene Bestimmungen
 
-### Art. 9 Schweigepflicht, Akteneinsicht und Datenschutz 1 Personen, welche Aufgaben der IV-Stelle wahrnehmen, unterstehen nach <a id="art-9"></a>
+### Art. 9 <a id="art-9"></a>
 
-### Artikel 66 Absatz 1 IVG der Schweigepflicht gemäss Artikel 50 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung. Die Schweigepflicht bleibt auch nach Beendigung der Tätigkeit für die IV-Stelle bestehen. 2 Die Gewährung von Akteneinsicht und der Datenschutz richten sich nach den Vorschriften des Bundesrechts. Dies gilt auch für die übertragenen Aufgaben. <a id="art-66"></a>
+Schweigepflicht, Akteneinsicht und Datenschutz
 
-### Art. 10 Haftung und Rückgriff 1 Die Haftung für Schäden, die aus der bundesrechtlichen Tätigkeit der IV- Stelle entstanden sind, richtet sich nach Bundesrecht. 2 Im Übrigen gilt für die Haftung des Kantons gegenüber einem geschädigten Dritten und für die Haftung der Mitarbeiter gegenüber dem Kanton das Staatshaftungsgesetz vom 5. Mai 1991[^art_10-1]. <a id="art-10"></a>
+<sup>1</sup> Personen, welche Aufgaben der IV-Stelle wahrnehmen, unterstehen nach Artikel 66 Absatz 1 IVG der Schweigepflicht gemäss Artikel 50 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung. Die Schweigepflicht bleibt auch nach Beendigung der Tätigkeit für die IV-Stelle bestehen.
 
-[^art_10-1]: GS II F/2 1.7.2007–32
+<sup>2</sup> Die Gewährung von Akteneinsicht und der Datenschutz richten sich nach den Vorschriften des Bundesrechts. Dies gilt auch für die übertragenen Aufgaben.
 
-### Art. 11 Rechtsmittel 1 Gegen Verfügungen der IV-Stelle kann beim Verwaltungsgericht des Kantons Glarus innert 30 Tagen Beschwerde eingereicht werden. 2 Das Recht zur Beschwerdeführung steht auch den Blutsverwandten in auf- und absteigender Linie und den Geschwistern des Rentenansprechers zu. 3 Soweit das Bundesrecht nichts anderes vorsieht, richtet sich das Verfahren nach den Bestimmungen des kantonalen Rechts. <a id="art-11"></a>
+### Art. 10 <a id="art-10"></a>
+
+Haftung und Rückgriff
+
+<sup>1</sup> Die Haftung für Schäden, die aus der bundesrechtlichen Tätigkeit der IV- Stelle entstanden sind, richtet sich nach Bundesrecht.
+
+<sup>2</sup> Im Übrigen gilt für die Haftung des Kantons gegenüber einem geschädigten Dritten und für die Haftung der Mitarbeiter gegenüber dem Kanton das Staatshaftungsgesetz vom 5. Mai 1991[^art_10-1].
+
+[^art_10-1]: GS II F/2
+
+### Art. 11* <a id="art-11"></a>
+
+Rechtsmittel
+
+<sup>1</sup> Gegen Verfügungen der IV-Stelle kann beim Verwaltungsgericht als kantonalem Versicherungsgericht innert 30 Tagen Beschwerde eingereicht werden.
+
+<sup>2</sup> Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Verwaltungsrechtspflege[^art_11-1].
+
+[^art_11-1]: GS III G/1 1.7. 2009–34
 
 ## II. Paritätisches Schiedsgericht
 
-### Art. 12* 1 Das Schiedsgericht gemäss den Artikeln 26 Absatz 4 und 27<sup>bis</sup> IVG besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzendem und je zwei Vertretern der beteiligten Parteien als Schiedsrichter, die im Kanton nicht stimmberechtigt sein müssen. Es führt vorgängig auch das Vermittlungsverfahren gemäss Artikel 27<sup>bis</sup> Absatz 5 IVG durch. 2 Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem <a id="art-12"></a>
+### Art. 12* <a id="art-12"></a>
+
+<sup>1</sup> Das Schiedsgericht gemäss den Artikeln 26 Absatz 4 und 27<sup>bis</sup> IVG besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzendem und je zwei Vertretern der beteiligten Parteien als Schiedsrichter, die im Kanton nicht stimmberechtigt sein müssen. Es führt vorgängig auch das Vermittlungsverfahren gemäss Artikel 27<sup>bis</sup> Absatz 5 IVG durch.
+
+<sup>2</sup> Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mit - glieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem
 
 ## VIII D/12/1
 
-## Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder[^beschluss_über_die_taggelder_und_reiseen-1].
+Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder[^viii_d_12_1-1].
 
-[^beschluss_über_die_taggelder_und_reiseen-1]: GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
+<sup>3</sup> Für das Verfahren vor dem Schiedsgericht gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes[^viii_d_12_1-2].
 
-## 3 Für das Verfahren vor dem Schiedsgericht gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes[^3_für_das_verfahren_vor_dem_schiedsgeric-1].
-
-[^3_für_das_verfahren_vor_dem_schiedsgeric-1]: GS III G/1
+[^viii_d_12_1-1]: GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
+[^viii_d_12_1-2]: GS III G/1
 
 ## III. Beitrag des Kantons und der Gemeinden
 
-### Art. 13** . . . . . . <a id="art-13"></a>
+### Art. 13** <a id="art-13"></a>
+
+. . . . . .
 
 ## IV. Schlussbestimmungen
 
-### Art. 14 Aufhebung bisherigen Rechts Das Einführungsgesetz vom 7. Mai 1961 zum Bundesgesetz über die Invalidenversicherung wird aufgehoben. <a id="art-14"></a>
+### Art. 14 <a id="art-14"></a>
 
-### Art. 15 Inkrafttreten Der Regierungsrat bestimmt das Inkrafttreten dieses Einführungsgesetzes. <a id="art-15"></a>
+Aufhebung bisherigen Rechts
 
-## Datum des Inkrafttretens: 1. Januar 1995[^datum_des_inkrafttretens_1_januar_19953-1]
+Das Einführungsgesetz vom 7. Mai 1961 zum Bundesgesetz über die Invalidenversicherung wird aufgehoben.
 
-[^datum_des_inkrafttretens_1_januar_19953-1]: B des RR 15. November 1993 ** Aufgehoben LG 6. Mai 2007
+### Art. 15 <a id="art-15"></a>
+
+Inkrafttreten
+
+Der Regierungsrat bestimmt das Inkrafttreten dieses Einführungsgesetzes.
+
+Datum des Inkrafttretens: 1. Januar 1995[^art_15-1]
+
+[^art_15-1]: B des RR 15. November 1993 ** Aufgehoben LG 6. Mai 2007
