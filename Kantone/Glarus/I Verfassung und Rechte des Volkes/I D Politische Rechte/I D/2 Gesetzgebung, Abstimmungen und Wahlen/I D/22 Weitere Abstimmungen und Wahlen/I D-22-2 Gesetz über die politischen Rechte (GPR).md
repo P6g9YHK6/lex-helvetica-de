@@ -4,7 +4,7 @@ nr: "I D/22/2"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-D.22.2"
-version_date: "2004-05-02"
+version_date: "2009-05-03"
 type: "Gesetz"
 adopted: "2017-05-07"
 in_force_since: "2002-07-01"
@@ -51,7 +51,7 @@ Kanton Glarus
 
 #### 2 Voraussetzungen und Inhalt des Stimmrechts aufBundesebene richten sich nach Artikel 74 der Bundesverfassung[^2_voraussetzungen_und_inhalt_des_stimmre-1] und der dazugehörenden Bundes-
 
-[^2_voraussetzungen_und_inhalt_des_stimmre-1]: Nach BV vom 18. 12. 1998 Art. 39 7.5.2006–30/31
+[^2_voraussetzungen_und_inhalt_des_stimmre-1]: Nach BV vom 18. 12. 1998 Art. 39 3.5.2009–33
 
 #### gesetzgebung.
 
@@ -75,6 +75,12 @@ Kanton Glarus
 
 ##### 5 Die Stimmrechtsbescheinigungen im Sinne von Artikel 62 des Bundesgesetzes über die politischen Rechte werden von der Gemeindekanzlei der Ortsgemeinde ausgestellt.
 
+###### Art. 4 <sup>a</sup> Stimmregister für Auslandschweizer <a id="art-4"></a>
+
+##### 1 Der Regierungsrat legt fest, ob das Stimmregister für Auslandschweizer zentral bei der Kantonsverwaltung oder der Verwaltung des Hauptortes geführt wird oder dezentral bei den Gemeinden.
+
+##### 2 Die Stimmrechtsbescheinigung für Auslandschweizer stellt jene Stelle aus, welche das Stimmregister führt.
+
 ### Dritter Abschnitt: Behörden
 
 #### Art. 5 Zuständigkeiten <a id="art-5"></a>
@@ -87,17 +93,17 @@ Kanton Glarus
 
 #### 4 Der Regierungsrat übt die Aufsicht über die eidgenössischen und kantonalen Wahlen und Abstimmungen aus.
 
-##### Art. 6 Wahlbehörden <a id="art-6"></a>
-
-#### 1 Für die Wahlen und Abstimmungen ist in der Ortsgemeinde der Gemeinderat, in den übrigen Gemeinden die Vorsteherschaft verantwortliche Wahlbehörde.
-
 #### I D/22/2
 
-##### 2 Umfasst der Wahlkreis nur eine Gemeinde, so bildet der Gemeinderat die Wahlkreisbehörde.
+##### Art. 6* Wahlbehörden <a id="art-6"></a>
 
-##### 3 Besteht der Wahlkreis aus mehreren Ortsgemeinden, so bilden je der Präsident und der Vizepräsident der Gemeinderäte der betreffenden Gemeinden die Wahlkreisbehörde. Den Vorsitz in einer solchen Wahlkreisbehörde führt der Gemeindepräsident der Gemeinde mit der grössten Wohnbevölkerung. Besteht der Wahlkreis nur aus zwei Gemeinden, so gehört der Wahlkreisbehörde noch je das zweitgewählte Mitglied des Gemeinderates an.
+##### 1 Für die Wahlen und Abstimmungen ist in der Ortsgemeinde der Gemeinderat, in den übrigen Gemeinden die Vorsteherschaft verantwortliche Wahlbehörde.
 
-##### 4 Als Protokollführer der Wahlbehörde amtet in der Ortsgemeinde der Gemeindeschreiber, in den übrigen Gemeinden der Aktuar der Vorsteherschaft und in den Wahlkreisen aus mehreren Ortsgemeinden der Gemeindeschreiber der Gemeinde mit der grössten Wohnbevölkerung; der Protokollführer hat beratende Stimme.
+##### 2 Der Gemeinderat bildet die Wahlkreisbehörde.
+
+##### 3 . . . . . .**
+
+##### 4 Als Protokollführer der Wahlbehörde und der Wahlkreisbehörde amtet der Gemeindeschreiber. Er übt das Amt auch aus, wenn er in seiner Gemeinde/ seinem Wahlkreis nicht stimmberechtigt ist.
 
 ##### 5 Kantonale Wahlbehörde ist der Regierungsrat.
 
@@ -121,13 +127,11 @@ Kanton Glarus
 
 ###### Art. 9* Verwandtenausschluss, Ausstand <a id="art-9"></a>
 
-##### 1 Eltern und Kinder, Geschwister, Ehegatten, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder
+<sup>1</sup> Eltern und Kinder, Geschwister, Ehegatten, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Wahlbehörde oder dem gleichen Wahlbüro angehören.[^art_9-1]
+
+[^art_9-1]: Gilt auch für Personen in eingetragener Partnerschaft 1.7.2008–33
 
 #### I D/22/2
-
-#### können nicht der gleichen Wahlbehörde oder dem gleichen Wahlbüro angehören.[^können_nicht_der_gleichen_wahlbehörde_od-1]
-
-[^können_nicht_der_gleichen_wahlbehörde_od-1]: Gilt auch für Personen in eingetragener Partnerschaft
 
 ##### 2 Der Präsident, die Mitglieder und der Protokollführer einer Wahlbehörde oder eines Wahlbüros haben in den Ausstand zu treten, wenn sie am Ergebnis einer Wahl oder Abstimmung ein unmittelbares persönliches Interesse haben.
 
@@ -275,61 +279,33 @@ Kanton Glarus
 
 #### I D/22/2
 
-## Zweites Kapitel: Wahl des Landrates
+## Zweites Kapitel: Wahl des Landrates und von Gemeindeparlamenten*
 
-### Art. 23* Grundsatz <a id="art-23"></a>
+### Art. 23* Grundsatz Die Mitglieder des Landrates werden in Wahlkreisen an der Urne nach dem Verhältniswahlverfahren gewählt, ebenfalls die Mitglieder von allfälligen Gemeindeparlamenten innerhalb ihres Wahlkreises. <a id="art-23"></a>
 
-### 1 Die Mitglieder des Landrates werden in Wahlkreisen an der Urne nach dem Verhältniswahlverfahren gewählt.
+### Art. 24* Wahlkreise Es bestehen folgende Wahlkreise: <a id="art-24"></a>
 
-### 2 Ist in einem Wahlkreis nur ein Vertreter zu wählen, findet die Wahl nach dem Mehrheitswahlverfahren gemäss Artikel 19 statt.
+### 1. Glarus Nord (Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen, Näfels, Mollis)
 
-### 3 . . . . . .**
+### 2. Glarus Mitte (Netstal, Riedern, Glarus, Ennenda)
 
-#### Art. 24 Wahlkreise Es bestehen folgende Wahlkreise: <a id="art-24"></a>
+### 3. Glarus Süd (Mitlödi, Sool, Schwändi, Schwanden, Haslen, Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Engi, Matt, Elm).
 
-### 1. Bilten
+#### Art. 25* Verteilung der Mandate auf die Wahlkreise <a id="art-25"></a>
 
-### 2. Mühlehorn, Obstalden, Filzbach
+### 1 Für die Verteilung der Landratsmandate ist der amtlich veröffentlichte aktuellste Stand der mittleren Wohnbevölkerung des Kantons massgebend.
 
-### 3. Niederurnen
+### 2 Die 60 Sitze des Landrates werden nach folgendem Verfahren auf die Wahlkreise verteilt: a. Erste Verteilung: Die Wohnbevölkerung des Kantons wird durch 60 geteilt; das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die erste Verteilung massgebend. Jeder Wahlkreis erhält so viele Sitze, als die Verteilungszahl in seiner Bevölkerungszahl enthalten ist. b. Restverteilung: Die restlichen Sitze werden auf die Wahlkreise mit den grössten Restzahlen verteilt. Erreichen zwei oder mehrere Wahlkreise die gleiche Restzahl, so wird der letzte Sitz dem Wahlkreis zugeteilt, der die grössere Bevölkerungszahl aufweist.
 
-### 4. Oberurnen
+### 3 Der Regierungsrat stellt vor jeder Gesamterneuerungswahl fest, wie viele Sitze den einzelnen Wahlkreisen zukommen. Er veröffentlicht das Ergebnis im Amtsblatt.
 
-### 5. Näfels
+### 4 Für die Verteilung der Mandate von Gemeindeparlamenten mit Wahlkreisen gelten diese Bestimmungen sinngemäss.
 
-### 6. Mollis
+#### Art. 26* Zeitpunkt der Wahl <a id="art-26"></a>
 
-### 7. Netstal
-
-### 8. Glarus, Riedern
-
-### 9. Ennenda
-
-### 10. Mitlödi, Sool, Schwändi
-
-### 11. Schwanden
-
-### 12. Nidfurn, Leuggelbach, Luchsingen, Haslen, Hätzingen, Diesbach, Betschwanden
-
-### 13. Rüti, Braunwald, Linthal
-
-### 14. Engi, Matt, Elm
-
-#### Art. 25 Verteilung der Mandate auf die Wahlkreise <a id="art-25"></a>
-
-### 1 Für die Verteilung der Landratsmandate ist das amtlich veröffentlichte Ergebnis der letzten eidgenössischen Zählung der Wohnbevölkerung des Kantons massgebend.
-
-### 2 Die 80 Sitze des Landrates werden nach folgendem Verfahren auf die Wahlkreise verteilt: a. Erste Verteilung: Die Wohnbevölkerung des Kantons wird durch 80 geteilt; das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die erste Verteilung massgebend. Jeder Wahlkreis, dessen Bevölkerung diese Zahl nicht erreicht, erhält einen Sitz, scheidet aber für die weitere Verteilung aus.
+### 1 Die ordentliche Gesamterneuerung des Landrates findet in der Regel zusammen mit der eidgenössischen Volksabstimmung des zweiten Jahresquartals statt.
 
 ### I D/22/2
-
-### b. Zweite Verteilung: Die Wohnbevölkerung der verbleibenden Wahlkreise wird durch die Zahl der noch nicht zugeteilten Sitze geteilt; das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die zweite Verteilung massgebend. Jeder Wahlkreis erhält nun so viele Sitze, als die neue Verteilungszahl in seiner Bevölkerungszahl enthalten ist. c. Restverteilung: Die restlichen Sitze werden auf die Wahlkreise mit den grössten Restzahlen verteilt. Erreichen zwei oder mehrere Wahlkreise die gleiche Restzahl, so wird der letzte Sitz dem Wahlkreis zugeteilt, der, nachdem seine Bevölkerungszahl durch die für die erste Verteilung massgebende Zahl geteilt wurde, den grössten Rest aufweist.
-
-#### 3 Der Regierungsrat stellt nach jeder Volkszählung fest, wieviele Sitze den einzelnen Wahlkreisen zukommen. Er veröffentlicht das Ergebnis im Amtsblatt.
-
-##### Art. 26* Zeitpunkt der Wahl <a id="art-26"></a>
-
-#### 1 Die ordentliche Gesamterneuerung des Landrates findet in der Regel zusammen mit der eidgenössischen Volksabstimmung des zweiten Jahresquartals statt.
 
 #### 2 In besonderen Fällen kann der Regierungsrat einen anderen Wahltag bestimmen.
 
@@ -345,9 +321,7 @@ Kanton Glarus
 
 #### 2 Enthält ein Wahlvorschlag mehr Namen, als Vertreter zu wählen sind, so streicht die Wahlbehörde die letzten Namen.
 
-### I D/22/2
-
-#### Art. 29 Unterzeichner und Vertreter des Wahlvorschlages <a id="art-29"></a>
+##### Art. 29 Unterzeichner und Vertreter des Wahlvorschlages <a id="art-29"></a>
 
 #### 1 Jeder Wahlvorschlag muss von wenigstens zehn im Wahlkreis wohnhaften Stimmberechtigten eigenhändig unterzeichnet sein. Er soll am Kopfe eine Bezeichnung tragen, die ihn von anderen Vorschlägen aus dem Wahlkreis unterscheidet.
 
@@ -359,17 +333,17 @@ Kanton Glarus
 
 ##### Art. 30 Erklärung der Vorgeschlagenen Den Wahlvorschlägen muss die schriftliche Erklärung der Vorgeschlagenen beiliegen, dass sie mit ihrer Kandidatur einverstanden sind. Fehlt diese Erklärung, so setzt die Wahlbehörde dem Vorgeschlagenen eine Frist von drei Tagen zur Annahme oder Ablehnung. Lehnt ein Kandidat ab oder erklärt er seine Zustimmung nicht fristgerecht, so wird sein Name gestrichen. <a id="art-30"></a>
 
-##### Art. 31 Mehrfach Vorgeschlagene Steht ein Vorgeschlagener auf mehr als einem Wahlvorschlag desselben Wahlkreises, so fordert ihn die Wahlbehörde auf, binnen drei Tagen zu erklären, auf welchem Vorschlag sein Name stehen soll. Erfolgt keine Erklärung, so wird der Name auf allen Vorschlägen gestrichen. <a id="art-31"></a>
+### I D/22/2
 
-##### Art. 32 Behebung von Mängeln, Ersatzvorschläge <a id="art-32"></a>
+#### Art. 31 Mehrfach Vorgeschlagene Steht ein Vorgeschlagener auf mehr als einem Wahlvorschlag desselben Wahlkreises, so fordert ihn die Wahlbehörde auf, binnen drei Tagen zu erklären, auf welchem Vorschlag sein Name stehen soll. Erfolgt keine Erklärung, so wird der Name auf allen Vorschlägen gestrichen. <a id="art-31"></a>
+
+#### Art. 32 Behebung von Mängeln, Ersatzvorschläge <a id="art-32"></a>
 
 #### 1 Die Wahlbehörde prüft die eingereichten Wahlvorschläge auf die gesetzlichen Erfordernisse und die Gültigkeit der Unterschriften.
 
 #### 2 Sie streicht die Namen nicht wahlfähiger Kandidaten und setzt dem Vertreter der Unterzeichner eine Frist von drei Tagen, binnen der er fehlende Unterschriften ergänzen, Ersatzvorschläge für amtlich gestrichene Kandidaten einreichen und die Bezeichnung Vorgeschlagener oder des Wahlvorschlages verbessern kann.
 
 #### 3 Auch für die Ersatzvorschläge gelten die Anforderungen von Artikel 30 und 31.
-
-### I D/22/2
 
 #### 4 Sofern der Vertreter des Wahlvorschlages nichts anderes verlangt, werden die Ersatzvorschläge am Ende angereiht.
 
@@ -387,7 +361,11 @@ Kanton Glarus
 
 ##### Art. 35* Bekanntmachung, Druck und Zustellung der Listen <a id="art-35"></a>
 
-#### 1 Die Gemeinden des Wahlkreises veröffentlichen die Listen mit den Bezeichnungen und Ordnungsnummern, jedoch ohne die Namen der Unterzeichner. Allfällige Listenverbindungen sind von den Gemeinden in gleicher Weise bekanntzumachen.
+#### 1 Die Gemeinden des Wahlkreises veröffentlichen die Listen mit den Bezeichnungen und Ordnungsnummern, jedoch ohne die Namen der Unter-
+
+### I D/22/2
+
+### zeichner. Allfällige Listenverbindungen sind von den Gemeinden in gleicher Weise bekanntzumachen.
 
 #### 2 Die Wahlbehörden lassen die Listen auf Papier von gleicher Grösse und gleicher Farbe drucken. Zusätze hinter den Kandidatennamen wie «bisher» oder «neu» sind wegzulassen. Listenverbindungen sind auf den gedruckten Listen zu vermerken.
 
@@ -395,11 +373,7 @@ Kanton Glarus
 
 ##### Art. 36 Ausübung des Wahlrechts <a id="art-36"></a>
 
-#### 1 Jeder Wähler kann sein Wahlrecht mit einer der gedruckten Listen oder durch handschriftliches Ausfüllen des leeren Wahlzettels mit Namen von
-
-### I D/22/2
-
-### Kandidaten, die auf einer der Listen des Wahlkreises stehen, ausüben. Es steht ihm frei, an der gedruckten Liste Änderungen, Streichungen und Ergänzungen handschriftlich vorzunehmen. Er kann den gleichen Namen zweimal schreiben.
+#### 1 Jeder Wähler kann sein Wahlrecht mit einer der gedruckten Listen oder durch handschriftliches Ausfüllen des leeren Wahlzettels mit Namen von Kandidaten, die auf einer der Listen des Wahlkreises stehen, ausüben. Es steht ihm frei, an der gedruckten Liste Änderungen, Streichungen und Ergänzungen handschriftlich vorzunehmen. Er kann den gleichen Namen zweimal schreiben.
 
 #### 2 Eine Streichung oder Änderung der Listenbezeichnung auf einer gedruckten Liste ist unbeachtlich. Eine Listenbezeichnung auf dem leeren Wahlzettel, die von den Bezeichnungen auf den gedruckten Listen inhaltlich abweicht, ist ebenfalls unbeachtlich.
 
@@ -415,6 +389,8 @@ Kanton Glarus
 
 #### 5 Stimmen für Kandidaten, welche seit der Bereinigung der Wahlvorschläge (Art. 32 und 33) verstorben sind, werden als Kandidatenstimmen gezählt.
 
+### I D/22/2
+
 #### 6 Wahlzettel, die keinen gültigen Kandidatennamen enthalten, oder Wahlzettel, die nicht Artikel 17 entsprechen, sind ungültig.
 
 ##### Art. 38 Zusammenstellung der Ergebnisse Nach Abschluss des Wahlvorganges stellt das Wahlbüro fest: a. die Zahl der Stimmen, welche die einzelnen Kandidaten jeder Liste erhalten haben (Kandidatenstimmen); b. die Zahl der Zusatzstimmen; c. die Summe der Kandidaten- und Zusatzstimmen, die den einzelnen Listen zugefallen sind (Parteistimmen). <a id="art-38"></a>
@@ -422,8 +398,6 @@ Kanton Glarus
 ##### Art. 39* Erste Verteilung <a id="art-39"></a>
 
 #### 1 Für die Verteilung der Sitze unter die Parteien wird die Zahl der gültigen Stimmen (Parteistimmen) aller Listen durch die um eins vergrösserte Zahl der zu vergebenden Mandate geteilt. Die nächsthöhere ganze Zahl ist die Verteilungszahl.
-
-### I D/22/2
 
 #### 2 Jeder Liste werden so viele Sitze zugeteilt, als die Verteilungszahl in ihrer Stimmenzahl enthalten ist.
 
@@ -433,9 +407,11 @@ Kanton Glarus
 
 #### 2 Dieses Vorgehen wird solange wiederholt, bis alle Sitze verteilt sind.
 
-##### Art. 40 Ermittlung der Gewählten Von jeder Liste sind entsprechend der vorgenommenen Verteilung die Kandidaten gewählt, die am meisten Stimmen erhalten haben; bei Stimmengleichheit entscheidet die Reihenfolge auf der Liste. <a id="art-40"></a>
+### I D/22/2
 
-##### Art. 41* Verteilung an verbundene Listen <a id="art-41"></a>
+#### Art. 40 Ermittlung der Gewählten Von jeder Liste sind entsprechend der vorgenommenen Verteilung die Kandidaten gewählt, die am meisten Stimmen erhalten haben; bei Stimmengleichheit entscheidet die Reihenfolge auf der Liste. <a id="art-40"></a>
+
+#### Art. 41* Verteilung an verbundene Listen <a id="art-41"></a>
 
 #### 1 Jede Gruppe miteinander verbundener Listen wird bei der Verteilung der Sitze zunächst wie eine einzige Liste behandelt.
 
@@ -445,21 +421,19 @@ Kanton Glarus
 
 #### 1 Wenn eine Liste weniger Namen enthält, als ihr Sitze zugeteilt wurden, sind alle ihre Kandidaten gewählt.
 
-### I D/22/2
-
 #### 2 Die überzähligen Mandate werden in einer Nachwahl besetzt. Sind mehrere Sitze zu besetzen, so finden die Vorschriften über das Verhältniswahlverfahren (Art. 23 ff.) Anwendung, andernfalls diejenigen über das Mehrheitswahlverfahren (Art. 19).
 
-##### Art. 43 Wahl ohne Listen, Mehrheitswahl <a id="art-43"></a>
-
-#### 1 Werden innert der gesetzlichen Frist keine Wahlvorschläge eingereicht, so können die Wähler für beliebig wählbare Personen stimmen.
-
-#### 2 In solchen Fällen sowie in Wahlkreisen, die nur einen Sitz zu vergeben haben oder in denen eine Ergänzungswahl notwendig wurde (Art. 45 Abs. 2), findet die Wahl nach dem Mehrheitswahlverfahren (Art. 19) statt.
+##### Art. 43* Wahl ohne Listen Werden innert der gesetzlichen Frist keine Wahlvorschläge eingereicht, so können die Wähler für beliebig wählbare Personen stimmen. In solchen Fällen findet die Wahl nach dem Mehrheitswahlverfahren (Art. 19) statt. <a id="art-43"></a>
 
 ##### Art. 44 Mehrfach Gewählte Ist ein Kandidat in mehr als einem Wahlkreis gewählt worden, so fordert ihn der Regierungsrat auf, binnen zwei Tagen zu erklären, in welchem Wahlkreis er die Wahl annehmen will. Geht keine Erklärung ein, so bestimmt der Regierungsrat den Wahlkreis durch das Los. <a id="art-44"></a>
 
 ##### Art. 45 Nachrücken, Ergänzungswahlen <a id="art-45"></a>
 
-#### 1 Die Wiederbesetzung von Sitzen bei mehrfacher Wahl oder bei Freiwerden eines Sitzes während der Amtsdauer erfolgt, indem die zuständige Wahlbehörde von der Liste, auf der das ausscheidende Mitglied gewählt wurde, denjenigender nichtgewähltenKandidaten als gewählt erklärt, der am meisten Stimmen erhalten hat. Bei gleicher Stimmenzahl entscheidet die Reihenfolge auf der Liste. Kann oder will der so gewählte Kandidat das Amt nicht antreten, so wird der Nachfolgende als gewählt erklärt.
+#### 1 Die Wiederbesetzung von Sitzen bei mehrfacher Wahl oder bei Freiwerden eines Sitzes während der Amtsdauer erfolgt, indem die zuständige Wahlbehörde von der Liste, auf der das ausscheidende Mitglied gewählt wurde,
+
+### I D/22/2
+
+### denjenigender nichtgewähltenKandidaten als gewählt erklärt, der am meisten Stimmen erhalten hat. Bei gleicher Stimmenzahl entscheidet die Reihenfolge auf der Liste. Kann oder will der so gewählte Kandidat das Amt nicht antreten, so wird der Nachfolgende als gewählt erklärt.
 
 #### 2 Ist auf der betreffenden Liste oder bei verbundenen Listen auf der betreffenden Einzelliste keine Ersatzperson vorhanden, so findet eine Ergänzungswahl nach dem Mehrheitswahlverfahren (Art. 19) statt.
 
@@ -467,23 +441,23 @@ Kanton Glarus
 
 ### Art. 46* Grundsatz Die fünf Mitglieder des Regierungsrates werden nach dem Mehrheitswahlverfahren gewählt. <a id="art-46"></a>
 
+### Art. 47* Gesamterneuerungswahlen <a id="art-47"></a>
+
+### 1 Die Gesamterneuerungswahlen der Regierungsräte finden jeweils vor der Landsgemeinde statt, an welcher die Amtsdauer abläuft. Der erste Wahlgang ist zusammen mit der eidgenössischen Volksabstimmung des ersten Jahresquartals abzuhalten. Der Regierungsrat bestimmt den Wahltag spätestens am 15. Dezember des Vorjahres und macht ihn im nächsten Amtsblatt bekannt.
+
+### 2 Ein allfälliger zweiter Wahlgang findet 14 Tage später statt. Sollte dieses Datum auf einen Tag fallen, an dem keine Wahlen abgehalten werden dürfen (Art. 12 Abs. 2), wird der zweite Wahlgang um eine Woche verschoben.
+
+#### Art. 48 Ersatzwahlen <a id="art-48"></a>
+
+### 1 Wird während der Amtsdauer durch Tod oder Rücktritt eines Regierungsrates ein Amt frei, so ist binnen drei Monaten für den Rest der laufenden Amtsdauer eine Ersatzwahl durchzuführen. Erfolgt der Rücktritt auf eine ordentliche Landsgemeinde hin, so ist die Ersatzwahl wenn möglich vorher durchzuführen. Der Regierungsrat setzt den Wahltag fest.
+
+### 2 Wenn binnen sechs Monaten seit dem Rücktritt oder Tod eines Regierungsrates die Gesamterneuerungswahlen durchgeführt werden, findet keine Ersatzwahl statt.
+
+#### Art. 49 Amtsantritt und Vereidigung <a id="art-49"></a>
+
+### 1 Die bei den Gesamterneuerungswahlen Gewählten treten ihr Amt an der folgenden ordentlichen Landsgemeinde an. An dieser werden sie vereidigt.
+
 ### I D/22/2
-
-#### Art. 47* Gesamterneuerungswahlen <a id="art-47"></a>
-
-#### 1 Die Gesamterneuerungswahlen der Regierungsräte finden jeweils vor der Landsgemeinde statt, an welcher die Amtsdauer abläuft. Der erste Wahlgang ist zusammen mit der eidgenössischen Volksabstimmung des ersten Jahresquartals abzuhalten. Der Regierungsrat bestimmt den Wahltag spätestens am 15. Dezember des Vorjahres und macht ihn im nächsten Amtsblatt bekannt.
-
-#### 2 Ein allfälliger zweiter Wahlgang findet 14 Tage später statt. Sollte dieses Datum auf einen Tag fallen, an dem keine Wahlen abgehalten werden dürfen (Art. 12 Abs. 2), wird der zweite Wahlgang um eine Woche verschoben.
-
-##### Art. 48 Ersatzwahlen <a id="art-48"></a>
-
-#### 1 Wird während der Amtsdauer durch Tod oder Rücktritt eines Regierungsrates ein Amt frei, so ist binnen drei Monaten für den Rest der laufenden Amtsdauer eine Ersatzwahl durchzuführen. Erfolgt der Rücktritt auf eine ordentliche Landsgemeinde hin, so ist die Ersatzwahl wenn möglich vorher durchzuführen. Der Regierungsrat setzt den Wahltag fest.
-
-#### 2 Wenn binnen sechs Monaten seit dem Rücktritt oder Tod eines Regierungsrates die Gesamterneuerungswahlen durchgeführt werden, findet keine Ersatzwahl statt.
-
-##### Art. 49 Amtsantritt und Vereidigung <a id="art-49"></a>
-
-#### 1 Die bei den Gesamterneuerungswahlen Gewählten treten ihr Amt an der folgenden ordentlichen Landsgemeinde an. An dieser werden sie vereidigt.
 
 #### 2 Der Amtsantritt eines in einer Ersatzwahl Gewählten wird vom Regierungsrat im Einvernehmen mit dem Gewählten festgelegt. Vor dem Amtsantritt muss der Gewählte dem Regierungsrat schriftlich erklären, dass er die Verfassung und die Gesetze halten sowie die Pflichten seines Amtes gewissenhaft erfüllen werde. Seine Vereidigung erfolgt an der folgenden Landsgemeinde.
 
@@ -493,9 +467,7 @@ Kanton Glarus
 
 #### 2 Der Rücktritt während der Amtsdauer soll wenn möglich auf eine ordentliche Landsgemeinde erfolgen. Die entsprechende Erklärung ist bis Ende des vorangehenden Jahres dem Regierungsrat abzugeben.
 
-### I D/22/2
-
-#### Art. 51* Wahl des Landammanns und des Landesstatthalters Landammann und Landesstatthalter werden an der Landsgemeinde nach Ablauf der zweijährigen Amtsperiode gewählt. Tritt der Landammann oder der Landesstatthalter während der zweijährigen Amtsdauer zurück, erfolgt die Ersatzwahl an der nächsten Landsgemeinde. <a id="art-51"></a>
+##### Art. 51* Wahl des Landammanns und des Landesstatthalters Landammann und Landesstatthalter werden an der Landsgemeinde nach Ablauf der zweijährigen Amtsperiode gewählt. Tritt der Landammann oder der Landesstatthalter während der zweijährigen Amtsdauer zurück, erfolgt die Ersatzwahl an der nächsten Landsgemeinde. <a id="art-51"></a>
 
 ## Viertes Kapitel: Wahl des Nationalrates und der Ständeräte
 
@@ -509,13 +481,13 @@ Kanton Glarus
 
 #### Art. 53* Gesamterneuerungswahlen Die Gesamterneuerungswahlen für die beiden Mitglieder des Ständerates finden gleichzeitig mit der ordentlichen Gesamterneuerung des Nationalrates statt. <a id="art-53"></a>
 
+### I D/22/2
+
 #### Art. 54* Ersatzwahlen <a id="art-54"></a>
 
-### 1 Bei Tod oder Rücktritt eines Nationalrates oder eines Ständerates während der Amtsdauer ist binnen drei Monaten für den Rest der laufenden Amtsdauer eine Ersatzwahl durchzuführen. Der Regierungsrat setzt den Wahltag fest.
+#### 1 Bei Tod oder Rücktritt eines Nationalrates oder eines Ständerates während der Amtsdauer ist binnen drei Monaten für den Rest der laufenden Amtsdauer eine Ersatzwahl durchzuführen. Der Regierungsrat setzt den Wahltag fest.
 
-### 2 Werden binnen sechs Monaten seit dem Tod oder dem Zeitpunkt des Rücktrittes des Amtsinhabers die Gesamterneuerungswahlen gemäss Artikel 53 durchgeführt, findet keine Ersatzwahl mehr statt.
-
-### I D/22/2
+#### 2 Werden binnen sechs Monaten seit dem Tod oder dem Zeitpunkt des Rücktrittes des Amtsinhabers die Gesamterneuerungswahlen gemäss Artikel 53 durchgeführt, findet keine Ersatzwahl mehr statt.
 
 ## Fünftes Kapitel: Wahl der Gemeindebehörden
 
@@ -529,15 +501,17 @@ Kanton Glarus
 
 ### 2 Die Einsprache ist unverzüglich zu behandeln, damit der Stimmberechtigte bei ihrer Gutheissung an der Wahl oder Abstimmung noch teilnehmen kann. Bei Gutheissung ist er im Stimmregister einzutragen und mit einem Stimmrechtsausweis zu versehen.
 
-#### Art. 57 Stimmrechts-, Wahl- und Abstimmungsbeschwerden <a id="art-57"></a>
+#### Art. 57* Stimmrechts-, Wahl- und Abstimmungsbeschwerden <a id="art-57"></a>
 
 ### 1 Für Beschwerden wegen des Bestandes oder der Ausübung des Stimmrechts oder für Beschwerden wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen gelten die Artikel 114–116 des Verwaltungsrechtspflegegesetzes[^1_für_beschwerden_wegen_des_bestandes_od-1] über den Schutz der politi-
 
-[^1_für_beschwerden_wegen_des_bestandes_od-1]: GS III G/1 7.5.2006–30/31
+[^1_für_beschwerden_wegen_des_bestandes_od-1]: GS III G/1
 
 ### schen Rechte der Bürger.
 
-#### 2 Stimmrechts-, Wahl- und Abstimmungsbeschwerden sind nach Artikel 134 Absatz 2 des Verwaltungsrechtspflegegesetzes grundsätzlich kostenlos.
+#### 2 Stimmrechts-, Wahl- und Abstimmungsbeschwerden sind nach Artikel 135<sup>a</sup> Absatz 1 Buchstabe a des Verwaltungsrechtspflegegesetzes grundsätzlich kostenlos.
+
+### I D/22/2
 
 ## Siebentes Kapitel: Schlussbestimmungen
 
@@ -547,22 +521,45 @@ Kanton Glarus
 
 ### 2 Er trifft insbesondere, wenn möglich vor Schluss eines Wahl- oder Abstimmungsverfahrens, alle erforderlichen Massnahmen, wenn er von Unregelmässigkeiten bei Wahlen oder Abstimmungen Kenntnis erhält. Er kann bei Verdacht, dass ein Ergebnis unrichtig ist, eine Nachzählung anordnen.
 
-### I D/22/2
-
 #### Art. 59 Aufhebung und Änderung bisherigen Rechts <a id="art-59"></a>
 
-#### 1 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben: a. das Gesetz vom 2. Mai 1920 über die Wahl des Landrates; b. Artikel 11 des Gesetzes vom 6. Mai 1956 über das Gemeindewesen[^1_mit_dem_inkrafttreten_dieses_gesetzes_-1].
+### 1 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben: a. das Gesetz vom 2. Mai 1920 über die Wahl des Landrates; b. Artikel 11 des Gesetzes vom 6. Mai 1956 über das Gemeindewesen[^1_mit_dem_inkrafttreten_dieses_gesetzes_-1].
 
-[^1_mit_dem_inkrafttreten_dieses_gesetzes_-1]: Gemeindegesetz vom 3. Mai 1992 ersetzt per 1. Juli 1994 das Gesetz vom 6. Mai 1956
+[^1_mit_dem_inkrafttreten_dieses_gesetzes_-1]: Gemeindegesetz vom 3. Mai 1992 ersetzt per 1. Juli 1994 das Gesetz vom 6. Mai 1956 1.7.2008–33
 
-#### 2 Der Einleitungssatz von Artikel 26 Absatz 1 des Gesetzes vom 6. Mai 1956 über das Gemeindewesen[^2_der_einleitungssatz_von_artikel_26_abs-1] wird wie folgt geändert:
+### 2 Der Einleitungssatz von Artikel 26 Absatz 1 des Gesetzes vom 6. Mai 1956 über das Gemeindewesen[^2_der_einleitungssatz_von_artikel_26_abs-1] wird wie folgt geändert:
 
-[^2_der_einleitungssatz_von_artikel_26_abs-1]: Gemeindegesetz vom 3. Mai 1992 ersetzt per 1. Juli 1994 das Gesetz vom 6. Mai 1956
+[^2_der_einleitungssatz_von_artikel_26_abs-1]: Gemeindegesetz vom 3. Mai 1992 ersetzt per 1. Juli 1994 das Gesetz vom 6. Mai 1956 1.7.2008–33
 
-#### 1 Bis zu der von Artikel 145 Absatz 2 der Kantonsverfassung vorgeschriebenen Neuordnung bestehen für bestimmte Verwaltungsaufgaben noch folgende Wahlgemeinden: ……
+### 1 Bis zu der von Artikel 145 Absatz 2 der Kantonsverfassung vorgeschriebenen Neuordnung bestehen für bestimmte Verwaltungsaufgaben noch folgende Wahlgemeinden: ……
 
-##### Art. 60 Inkrafttreten <a id="art-60"></a>
+#### Art. 60 Inkrafttreten <a id="art-60"></a>
 
-#### 1 Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
+### 1 Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-#### 2 Artikel 53 gilt erstmals für die Gesamterneuerungswahlen von 1995.
+### 2 Artikel 53 gilt erstmals für die Gesamterneuerungswahlen von 1995.
+
+### I D/22/2
+
+LG 2. Mai 2004 (SBE 9. Bd. Heft 2 S. 129)
+
+#### Art. 8 Abs. 1, 18 Abs. 5, 22 Abs. 2, (23 Abs. 3 [+]), 26, 27 Abs. 1, 35 <a id="art-8"></a>
+
+Abs. 3, 46, 47 Abs. 1, 51 in Kraft ab 1. Juli 2006 (Regierungs- und Verwaltungsorganisationsgesetz, GS II A/3/2, Art. 33 Bst. e)
+
+LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 513)
+
+#### Art. 57 Abs. 2 in Kraft ab 1. Januar 2009 (Rechtsweggarantie); <a id="art-57"></a>
+
+Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
+
+LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 522)
+
+#### Art. 6 Abs. 2, 3 (+) und 4, Titel Zweites Kapitel, Art. 23, 24, 25, 43 in <a id="art-6"></a>
+
+Kraft ab 1. Januar 2010; die Reduktion der Zahl der Mitglieder des LR erfolgt auf Beginn der Amtsdauer 2010/2014. (Art. 6 genehm. Bundeskanzlei 12. Aug. 2008)
+
+| LG 3. Mai 2009 | (SBE | ) |
+|---|---|---|
+
+#### Art. 4<sup>a</sup> (n) in Kraft ab sofort (EG RHG) <a id="art-4a"></a>
