@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III B/1/4"
 title: "Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.4"
-version_date: "2006-12-19"
+version_date: "2009-05-12"
 type: "Gesetz"
 adopted: "1986-05-04"
 in_force_since: "1987-10-01"
@@ -86,7 +86,7 @@ source_format: "pdf"
 
 ### 3 Das Verwaltungsgericht überprüft auch die Angemessenheit.
 
-#### Art. 10* Beschwerde an das Bundesgericht Beschwerdeentscheide des Verwaltungsgerichtes können gemäss Artikel 21 des Bundesgesetzes mit Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden. <a id="art-10"></a>
+#### Art. 10** . . . . . . <a id="art-10"></a>
 
 ## IV. Gebühren
 
@@ -106,6 +106,6 @@ source_format: "pdf"
 
 ## III B/1/4
 
-## Anhang
+## Anhang*
 
-## Orte, die nach Artikel 9 Absatz 3 des Bundesgesetzes zur Förderung des Fremdenverkehrs des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen: Elm Braunwald Schwändi Matt Luchsingen Filzbach Engi Schwanden
+## Orte, die nach Artikel 9 Absatz 3 des Bundesgesetzes zur Förderung des Fremdenverkehrs des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen: Elm Braunwald Schwändi Matt Luchsingen Filzbach Engi Schwanden Mühlehorn
