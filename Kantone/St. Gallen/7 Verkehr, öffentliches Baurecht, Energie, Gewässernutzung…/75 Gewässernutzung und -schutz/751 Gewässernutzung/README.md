@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [751.1](751.1%20Gesetz%20%C3%BCber%20die%20Gew%C3%A4ssernutzung%20%28GNG%29.md) | Gesetz über die Gewässernutzung | GNG | 1999-04-01 | 2007-01-01 |
+| [751.1](751.1%20Gesetz%20%C3%BCber%20die%20Gew%C3%A4ssernutzung%20%28GNG%29.md) | Gesetz über die Gewässernutzung | GNG | 1999-04-01 | 2009-05-17 |
 | [751.11](751.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Gew%C3%A4ssernutzung.md) | Vollzugsverordnung zum Gesetz über die Gewässernutzung |  | 1996-08-01 | 2007-10-30 |
 | [751.12](751.12%20Verordnung%20%C3%BCber%20Nutzungsentsch%C3%A4digungen%20und%20Geb%C3%BChren%20f%C3%BCr%20Bewilligungen%20nach%20dem%20Gesetz%E2%80%A6.md) | Verordnung über Nutzungsentschädigungen und Gebühren für Bewilligungen nach dem Gesetz über die Gewässernutzung |  | 2002-01-01 | 2002-01-01 |
 | [751.13](751.13%20Verordnung%20%C3%BCber%20den%20Materialbezug%20aus%20%C3%B6ffentlichen%20Gew%C3%A4ssern.md) | Verordnung über den Materialbezug aus öffentlichen Gewässern |  | 1996-01-15 | 1996-01-15 |
