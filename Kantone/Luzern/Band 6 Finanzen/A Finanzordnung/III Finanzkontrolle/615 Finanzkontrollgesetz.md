@@ -3,7 +3,7 @@ canton: "LU"
 nr: "615"
 title: "Finanzkontrollgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/615"
-version_date: "2008-08-01"
+version_date: "2009-05-18"
 type: "Gesetz"
 adopted: "2004-03-08"
 in_force_since: "2004-06-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 615 Finanzkontrollgesetz 
 
-## vom 8. März 2004* (Stand 1. August 2008)
+## vom 8. März 2004* (Stand 18. Mai 2009)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 10. Juni 2003[^vom_8_märz_2004_stand_1_august_2008-1]
+nach Einsicht in die Botschaft des Regierungsrates vom 10. Juni 2003[^vom_8_märz_2004_stand_18_mai_2009-1]
 
 beschliesst:
 
-[^vom_8_märz_2004_stand_1_august_2008-1]: GR 2004 93
+[^vom_8_märz_2004_stand_18_mai_2009-1]: GR 2004 93
 
 ## I. Stellung und Organisation der Finanzkontrolle
 
@@ -64,11 +64,13 @@ d. Organisationen und Personen, die Staatsbeiträge erhalten.
 
 <sup>1</sup> Die Finanzkontrolle wird von einer besonders befähigten Fachperson geleitet.
 
-<sup>2</sup> Der Regierungsrat wählt die Leiterin oder den Leiter der Finanzkontrolle auf eine Amtsdauer von vier Jahren. Wiederwahl ist möglich. Die Wahl bedarf der Genehmigung durch den Kantonsrat.
+<sup>2</sup> Der Kantonsrat wählt auf Antrag des Regierungsrates die Leiterin oder den Leiter der Finanzkontrolle auf eine Amtsdauer von vier Jahren. Die Wiederwahl ist möglich.[^art_3-1]
 
 <sup>3</sup> Der Regierungsrat legt bei der erstmaligen Wahl einer Leiterin oder eines Leiters jeweils den Besoldungsrahmen und die Besoldungsentwicklung fest.
 
 <sup>4</sup> Er kann das Arbeitsverhältnis aus wichtigen Gründen vor Ablauf der Amtsdauer auflösen. Die Auflösung aus wichtigen Gründen bedarf der Genehmigung durch die Geschäftsleitung des Kantonsrates.
+
+[^art_3-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 18. Mai 2009 (G 2009 129).
 
 ### Personal
 
