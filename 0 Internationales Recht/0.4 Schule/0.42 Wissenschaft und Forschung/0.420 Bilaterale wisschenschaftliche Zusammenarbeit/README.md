@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [0.420.519.19](0.420.519.19%20Kooperationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%C3%BCber%20ein%20Forschungs%E2%80%A6%20%28BCR%29.md) | Kooperationsabkommen vom 8. Mai 1991 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft über ein Forschungs- und Entwicklungsprogramm der Europäischen Wirtschaftsgemeinschaft auf dem Gebiet der angewandten Metrologie und der chemischen Analysen (BCR) (mit Anhängen) |  | 1991-05-08 | 1991-05-08 ([AS 1993 2582](https://fedlex.data.admin.ch/eli/oc/1993/2582_2582_2582)) |
 | [0.420.526.121](0.420.526.121%20Kooperationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%C3%BCber%20Forschung%20und%20Entwicklung%E2%80%A6%20%281988%29.md) | Kooperationsabkommen vom 30. November 1988 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft über Forschung und Entwicklung auf dem Gebiet Holz, einschliesslich Kork, als erneuerbarer Rohstoff (mit Anhängen) |  | 1988-11-30 | 1988-11-30 ([AS 1989 2290](https://fedlex.data.admin.ch/eli/oc/1989/2290_2290_2290)) |
 | [0.420.527.121](0.420.527.121%20Kooperationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%C3%BCber%20Forschung%E2%80%A6%20%28EURAM%29.md) | Kooperationsabkommen vom 30. November 1988 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft über Forschung und Entwicklung auf dem Gebiet der modernen Werkstoffe (EURAM) (mit Anhängen) |  | 1988-11-30 | 1988-11-30 ([AS 1989 2296](https://fedlex.data.admin.ch/eli/oc/1989/2296_2296_2296)) |
+| [0.420.691.1](0.420.691.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Slowenien%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282008%29.md) | Abkommen vom 2. März 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Slowenien über die wissenschaftliche und technologische Zusammenarbeit |  | 2009-05-22 | 2009-05-22 ([AS 2009 3195](https://fedlex.data.admin.ch/eli/oc/2009/411)) |
