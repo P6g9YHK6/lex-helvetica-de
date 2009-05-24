@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -19,5 +19,6 @@
 | [946.231.148.9](946.231.148.9%20Verordnung%20%C3%BCber%20Massnahmen%20betreffend%20Libanon.md) | Verordnung vom 1. November 2006 über Massnahmen betreffend Libanon |  | 2006-11-02 | 2006-11-02 ([AS 2006 4299](https://fedlex.data.admin.ch/eli/oc/2006/659)) |
 | [946.231.157.5](946.231.157.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar%20%282006%29.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Myanmar |  | 2006-06-29 | 2008-09-27 ([AS 2008 4549](https://fedlex.data.admin.ch/eli/oc/2008/637)) |
 | [946.231.16](946.231.16%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia |  | 2005-01-20 | 2009-04-28 ([AS 2009 1627](https://fedlex.data.admin.ch/eli/oc/2009/238)) |
+| [946.231.169.4](946.231.169.4%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Somalia.md) | Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia |  | 2009-05-25 | 2009-05-25 ([AS 2009 2405](https://fedlex.data.admin.ch/eli/oc/2009/295)) |
 | [946.231.17](946.231.17%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Usbekistan.md) | Verordnung vom 18. Januar 2006 über Massnahmen gegenüber Usbekistan |  | 2006-01-31 | 2007-11-13 ([AS 2007 5191](https://fedlex.data.admin.ch/eli/oc/2007/728)) |
 | [946.231.18](946.231.18%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20dem%20Sudan.md) | Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan |  | 2005-05-26 | 2007-10-23 ([AS 2007 4769](https://fedlex.data.admin.ch/eli/oc/2007/679)) |
