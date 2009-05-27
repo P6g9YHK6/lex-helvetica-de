@@ -15,7 +15,7 @@
 | [131.215](131.215%20Verfassung%20des%20eidgen%C3%B6ssischen%20Standes%20Schwyz%20%281898%29.md) | Verfassung des eidgenössischen Standes Schwyz, vom 23. Oktober 1898 |  | 1898-10-23 | 2007-06-18 ([fga/1899/4_483_923_483](https://fedlex.data.admin.ch/eli/fga/1899/4_483_923_483)) |
 | [131.216.1](131.216.1%20Verfassung%20des%20Kantons%20Obwalden.md) | Verfassung des Kantons Obwalden, vom 19. Mai 1968 |  | 1969-04-27 | 2008-12-18 ([fga/1968/2_53_49_93](https://fedlex.data.admin.ch/eli/fga/1968/2_53_49_93)) |
 | [131.216.2](131.216.2%20Verfassung%20des%20Kantons%20Nidwalden.md) | Verfassung des Kantons Nidwalden, vom 10. Oktober 1965 |  | 1965-10-10 | 2001-12-11 ([fga/1965/3_619_631_611](https://fedlex.data.admin.ch/eli/fga/1965/3_619_631_611)) |
-| [131.217](131.217%20Verfassung%20des%20Kantons%20Glarus.md) | Verfassung des Kantons Glarus, vom 1. Mai 1988 |  | 1988-05-01 | 2008-06-12 |
+| [131.217](131.217%20Verfassung%20des%20Kantons%20Glarus.md) | Verfassung des Kantons Glarus, vom 1. Mai 1988 |  | 1988-05-01 | 2009-05-28 |
 | [131.218](131.218%20Verfassung%20des%20Kantons%20Zug.md) | Verfassung des Kantons Zug, vom 31. Januar 1894 |  | 1894-07-28 | 2008-03-06 |
 | [131.221](131.221%20Verfassung%20des%20Kantons%20Solothurn.md) | Verfassung des Kantons Solothurn, vom 8. Juni 1986 |  | 1988-01-01 | 2006-06-12 |
 | [131.222.1](131.222.1%20Verfassung%20des%20Kantons%20Basel-Stadt.md) | Verfassung des Kantons Basel-Stadt, vom 23. März 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
