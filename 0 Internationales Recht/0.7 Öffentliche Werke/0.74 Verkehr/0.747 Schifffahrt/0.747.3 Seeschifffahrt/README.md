@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.747.305.12](0.747.305.12%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Hohe%20See%20%281958%29.md) | Internationales Übereinkommen vom 29. April 1958 über die Hohe See (mit Anlagen) |  | 1966-06-17 | 2004-06-24 ([AS 2005 1293](https://fedlex.data.admin.ch/eli/oc/2005/191)) |
 | [0.747.305.13](0.747.305.13%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Festlandsockel%20%281958%29.md) | Internationales Übereinkommen vom 29. April 1958 über den Festlandsockel |  | 1966-06-17 | 2007-08-29 ([AS 2007 4453](https://fedlex.data.admin.ch/eli/oc/2007/621)) |
 | [0.747.305.14](0.747.305.14%20Fakultatives%20Unterzeichnungsprotokoll%20%C3%BCber%20die%20obligatorische%20Beilegung%20von%20Streitigkeiten%20%281958%29.md) | Fakultatives Unterzeichnungsprotokoll vom 29. April 1958 über die obligatorische Beilegung von Streitigkeiten |  | 1966-06-17 | 2006-06-16 ([AS 2006 3341](https://fedlex.data.admin.ch/eli/oc/2006/525)) |
+| [0.747.305.15](0.747.305.15%20Seerechts%C3%BCbereinkommen%20der%20Vereinten%20Nationen%20%281982%29.md) | Seerechtsübereinkommen der Vereinten Nationen vom 10. Dezember 1982 (mit Anlagen) |  | 2009-05-31 | 2009-05-31 ([AS 2009 3209](https://fedlex.data.admin.ch/eli/oc/2009/416)) |
 | [0.747.305.21](0.747.305.21%20%C3%9Cbereinkommen%20%C3%BCber%20die%20internationale%20Rechtsordnung%20%28Regime%29%20der%20Seeh%C3%A4fen%20%28Meerh%C3%A4fen%29%E2%80%A6%20%281923%29.md) | Übereinkommen vom 9. Dezember 1923 über die internationale Rechtsordnung (Regime) der Seehäfen (Meerhäfen) (mit Anlage und Unterzeichnungsprotokoll) |  | 1927-01-21 | 2004-06-25 ([AS 2005 1295](https://fedlex.data.admin.ch/eli/oc/2005/192)) |
 | [0.747.305.31](0.747.305.31%20%C3%9Cbereinkommen%20zur%20Erleichterung%20des%20internationalen%20Seeverkehrs%20%281965%29.md) | Übereinkommen vom 9. April 1965 zur Erleichterung des internationalen Seeverkehrs (mit Anlage) |  | 1968-06-22 | 2008-05-28 ([AS 2008 3975](https://fedlex.data.admin.ch/eli/oc/2008/539)) |
 | [0.747.305.411](0.747.305.411%20Internationales%20Freibord-%C3%9Cbereinkommen%20%281966%29.md) | Internationales Freibord-Übereinkommen vom 5. April 1966 (mit Anlagen) |  | 1968-07-23 | 2008-01-17 ([AS 2008 669](https://fedlex.data.admin.ch/eli/oc/2008/165)) |
