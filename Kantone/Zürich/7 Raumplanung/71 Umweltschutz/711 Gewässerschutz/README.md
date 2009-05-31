@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [711.1](711.1%20Einf%C3%BChrungsgesetz%20zum%20Gew%C3%A4sserschutzgesetz%20%28EG%20GSchG%29.md) | Einführungsgesetz zum Gewässerschutzgesetz | EG GSchG | 2005-01-01 | 2007-01-01 |
+| [711.1](711.1%20Einf%C3%BChrungsgesetz%20zum%20Gew%C3%A4sserschutzgesetz%20%28EG%20GSchG%29.md) | Einführungsgesetz zum Gewässerschutzgesetz | EG GSchG | 2005-01-01 | 2009-06-01 |
 | [711.11](711.11%20Verordnung%20%C3%BCber%20den%20Gew%C3%A4sserschutz%20%28KGSchV%29.md) | Verordnung über den Gewässerschutz | KGSchV | 2006-03-01 | 2008-04-01 |
 | [711.13](711.13%20Beschluss%20des%20Regierungsrates%20zur%20Anordnung%20von%20Massnahmen%20zur%20Behebung%20von%20Missst%C3%A4nden%20bei%E2%80%A6.md) | Beschluss des Regierungsrates zur Anordnung von Massnahmen zur Behebung von Missständen bei Siloanlagen |  | 1976-03-31 | 1976-03-31 |
 | [711.14](711.14%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zur%20Bewilligung%20von%20Versickerungen.md) | Beschluss des Regierungsrates über die Zuständigkeit zur Bewilligung von Versickerungen |  | 1990-12-19 | 1990-12-19 |
