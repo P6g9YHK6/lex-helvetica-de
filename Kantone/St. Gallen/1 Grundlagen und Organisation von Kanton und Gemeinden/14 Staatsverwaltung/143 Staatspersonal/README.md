@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [143.1](143.1%20Grossratsbeschluss%20%C3%BCber%20die%20Besoldung%20der%20Magistratspersonen%20--%20143.21%20%281989%29.md) | Grossratsbeschluss über die Besoldung der Magistratspersonen --> 143.21 |  | 1989-01-01 | 1989-01-01 |
-| [143.2](143.2%20Besoldungsverordnung%20%28BesV%29.md) | Besoldungsverordnung | BesV | 2005-07-01 | 2007-01-01 |
+| [143.2](143.2%20Besoldungsverordnung%20%28BesV%29.md) | Besoldungsverordnung | BesV | 2005-07-01 | 2009-06-01 |
 | [143.20](143.20%20Verordnung%20%C3%BCber%20den%20Staatsdienst.md) | Verordnung über den Staatsdienst |  | 2005-07-01 | 2008-01-01 |
 | [143.21](143.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Besoldungsverordnung%20f%C3%BCr%20Magistratspersonen.md) | Kantonsratsbeschluss über die Genehmigung der Besoldungsverordnung für Magistratspersonen |  | 1989-01-01 | 1989-01-01 |
 | [143.22](143.22%20Arbeitszeitverordnung.md) | Arbeitszeitverordnung |  | 1997-07-01 | 1997-07-01 |
