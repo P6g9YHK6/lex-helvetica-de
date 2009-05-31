@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [550.1](550.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 2005-01-01 | 2007-07-01 |
-| [550.100](550.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolV%29.md) | Verordnung zum Gesetz über die Kantonspolizei | PolV | 2006-01-01 | 2007-07-01 |
+| [550.100](550.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolV%29.md) | Verordnung zum Gesetz über die Kantonspolizei | PolV | 2006-01-01 | 2009-06-01 |
 | [550.102](550.102%20Reglement%20%C3%BCber%20die%20Schaffung%20eines%20Fonds%20f%C3%BCr%20die%20Finanzierung%20vertraulicher%20Ermittlungsaufgaben%E2%80%A6%20%281998%29.md) | Reglement über die Schaffung eines Fonds für die Finanzierung vertraulicher Ermittlungsaufgaben der Polizei --> 550.103 |  | 1998-09-18 | 1998-09-18 |
 | [550.103](550.103%20Reglement%20%C3%BCber%20die%20Schaffung%20eines%20Fonds%20f%C3%BCr%20die%20Finanzierung%20vertraulicher%20Ermittlungsaufgaben%E2%80%A6.md) | Reglement über die Schaffung eines Fonds für die Finanzierung vertraulicher Ermittlungsaufgaben der Polizei |  | 1998-09-18 | 1998-09-18 |
 | [550.110](550.110%20Verordnung%20%C3%BCber%20Besoldung%2C%20Auslagen%20und%20Spesen%20der%20Mitglieder%20des%20Korps%20der%20Kantonspolizei%20%28BesPolV%29.md) | Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei | BesPolV | 2005-07-01 | 2008-05-01 |
