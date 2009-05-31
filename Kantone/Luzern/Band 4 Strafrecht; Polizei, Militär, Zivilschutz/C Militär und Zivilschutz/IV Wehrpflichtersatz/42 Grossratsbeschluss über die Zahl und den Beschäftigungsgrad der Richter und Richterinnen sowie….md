@@ -3,65 +3,51 @@ canton: "LU"
 nr: "42"
 title: "Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts"
 link: "https://www.lexfind.ch/fe/de/tol/10114"
-version_date: "1997-01-01"
+version_date: "2009-06-01"
 type: "Anderes"
 in_force_since: "1997-01-01"
 source_format: "pdf"
 ---
 
-# Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts
+# Nr. 42 Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts 
 
-\*
-
-## vom 25. Juni 1996
+## vom 25. Juni 1996* (Stand 1. Juni 2009)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 2 des Gesetzes über die Organisation des Verwaltungsgerichts vom 3. Juli 197 2 , 1
-
-nach Einsicht in die Botschaft des Regierungsrates vom 12. Dezember 199 5 , 2
+gestützt auf § 2 Absatz 2 des Gesetzes über die Organisation des Verwaltungsgerichts vom 3. Juli 1972[^vom_25_juni_1996_stand_1_juni_2009-1] , nach Einsicht in die Botschaft des Regierungsrates vom 12. Dezember 1995 ,
 
 beschliesst:
 
+[^vom_25_juni_1996_stand_1_juni_2009-1]: SRL Nr. 41
+
 ## I.
 
-1\.   Die Zahl und der Beschäftigungsgrad der Richter und Richterinnen sowie die Zahl der Ersatzrichter und  richterinnen des Verwaltungsgerichts werden wie folgt festgesetzt:
+1\. Die Zahl und der Beschäftigungsgrad der Richter und Richterinnen sowie die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts werden wie folgt festgesetzt:
 
-- a.    8 vollamtliche Verwaltungsrichter und -richterinnen,
-- b.   5 hauptamtliche Verwaltungsrichter und -richterinnen mit einem Beschäftigungsgrad von je 50 Prozent,
-- c.    20–25 nebenamtliche Fachrichter und -richterinnen,
-- d.   6 Ersatzrichter und -richterinnen.
+- a. 8 vollamtliche Verwaltungsrichter und -richterinnen,
+- b. 5 hauptamtliche Verwaltungsrichter und -richterinnen mit einem Beschäftigungsgrad von je 50 Prozent,
+- c. 20–25 nebenamtliche Fachrichter und -richterinnen,
+- d. 10 Ersatzrichter und -richterinnen[^i-1] . 2. Die gewählten Richter und Richterinnen bleiben bis zum Ablauf der Amtsdauer am 31. Mai 1997 im Amt. 2
 
-2\.   Die gewählten Richter und Richterinnen bleiben bis zum Ablauf der Amtsdauer am 31. Mai 1997 im Amt.
+[^i-1]: Fassung gemäss Änderung vom 1. Dezember 2008, in Kraft seit dem 1. Juni 2009 (G 2009 3).
 
 ## II.
 
-Der Grossratsbeschluss über die Zahl der Richter und Ersatzrichter des Verwaltungsgerichts vom 30. Juni 198 6  wird aufgehoben. 3
+Der Grossratsbeschluss über die Zahl der Richter und Ersatzrichter des Verwaltungsgerichts vom 30. Juni 1986[^ii-1]  wird aufgehoben.
+
+[^ii-1]: G 1986 100 (SRL Nr. 42)
 
 ## III.
 
-Der Grossratsbeschluss tritt wie folgt in Kraft:
-
-Die Festsetzung der Zahl der vollamtlichen Verwaltungsrichter und -richterinnen auf 7 sowie der hauptamtlichen Verwaltungsrichter und - richterinnen auf 2 am 1. Januar 1997;
-
-die Erhöhung der Zahl der vollamtlichen Verwaltungsrichter und -richterinnen von 7 auf 8 sowie der hauptamtlichen Verwaltungsrichter und - richterinnen von 2 auf 5 am 1. Juni 1997;
-
-die Festsetzung der Zahl der nebenamtlichen Fachrichter und  richterinnen auf 2 0–25 sowie der Ersatzrichter und -richterinnen auf 6 am 1. Juni 1997.
+Der Grossratsbeschluss tritt wie folgt in Kraft: Die Festsetzung der Zahl der vollamtlichen Verwaltungsrichter und -richterinnen auf 7 sowie der hauptamtlichen Verwaltungsrichter und -richterinnen auf 2 am 1. Januar 1997; die Erhöhung der Zahl der vollamtlichen Verwaltungsrichter und -richterinnen von 7 auf 8 sowie der hauptamtlichen Verwaltungsrichter und -richterinnen von 2 auf 5 am 1. Juni 1997; die Festsetzung der Zahl der nebenamtlichen Fachrichter und -richterinnen auf 20–25 sowie der Ersatzrichter und -richterinnen auf 6 am 1. Juni 1997.
 
 ## IV.
 
-Der Grossratsbeschluss ist zu veröffentlichen. Luzern, 25. Juni 1996
+Der Grossratsbeschluss ist zu veröffentlichen.
 
-Im Namen des Grossen Rates
+Luzern, 25. Juni 1996
 
-Der Präsident: Oswin Bättig
+Im Namen des Grossen Rates Der Präsident: Oswin Bättig Der Staatsschreiber: Viktor Baumeler
 
-Der Staatsschreiber: Viktor Baumeler
-
-## * K 1996 1788 und G 1996 181
-
-1 SRL Nr. 41
-
-2 GR 1996 102
-
-3 G 1986 100 (SRL Nr. 42)
+### 2
