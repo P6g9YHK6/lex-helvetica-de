@@ -3,78 +3,80 @@ canton: "LU"
 nr: "834"
 title: "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 link: "https://srl.lu.ch/app/de/texts_of_law/834"
-version_date: "2008-01-01"
+version_date: "2009-06-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 834 Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften 
+# Nr. 834 Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung 
 
-## vom 18. Juni 1973* (Stand 1. Januar 2008)
+## vom 28. April 2009* (Stand 1. Juni 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-in Vollziehung des Bundesgesetzes vom 21. März 1969 über den Verkehr mit Giften (Giftgesetz)[^vom_18_juni_1973_stand_1_januar_2008-1] und der bundesrätlichen Vollziehungsverordnung vom 23. Dezember 1971[^vom_18_juni_1973_stand_1_januar_2008-2], auf Antrag des Sanitätsdepartementes,
+gestützt auf Artikel 32 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz) vom 15. Dezember 2000[^vom_28_april_2009_stand_1_juni_2009-1] und § 1 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_28_april_2009_stand_1_juni_2009-2], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_18_juni_1973_stand_1_januar_2008-1]: SR 814.80
-[^vom_18_juni_1973_stand_1_januar_2008-2]: SR 814.801
+[^vom_28_april_2009_stand_1_juni_2009-1]: SR 813.1
+[^vom_28_april_2009_stand_1_juni_2009-2]: SRL Nr. 20
 
-## I. Zuständigkeit und Verfahren
+## I. Zuständigkeiten
 
 ### § 1 <a id="art-1"></a>
 
-2
+Grundsatz
+
+<sup>1</sup> Der Kantonsapotheker oder die Kantonsapothekerin ist zuständig für den Vollzug der Chemikaliengesetzgebung des Bundes (Chemikaliengesetzgebung), soweit nicht diese Verordnung oder ein anderer Erlass eine andere Behörde als zuständig bezeichnet.
+
+<sup>2</sup> Der Kantonsapotheker oder die Kantonsapothekerin führt eine kantonale Fachstelle für Chemikalien. Diese ist namentlich Ansprechstelle für die Bundesbehörden, nimmt Mitteilungen der Chemikalien-Ansprechpersonen der Betriebe und Bildungsstätten entgegen und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung.
 
 ### § 2 <a id="art-2"></a>
 
-Dienststelle Wirtschaft und Arbeit[^art_2-1] Die von der Bundesgesetzgebung über den Verkehr mit Giften vorgeschriebenen Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, werden von der Dienststelle Wirtschaft und Arbeit in Zusammenarbeit mit dem Kantonsapotheker vollzogen.
+2
 
-[^art_2-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «kantonales Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt. 
+<sup>2</sup> Die Dienststelle Wirtschaft und Arbeit und der Kantonsapotheker oder die Kantonsapothekerin koordinieren ihre Arbeit.
 
 ### § 3 <a id="art-3"></a>
 
-Allgemeine Bewilligungen, Giftbücher, Giftscheine
+Informationsaustausch Die für den Vollzug der Chemikaliengesetzgebung zuständigen kantonalen Behörden stellen sich die zur Erfüllung ihrer Aufgaben erforderlichen Daten gegenseitig zur Verfügung. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten. Soweit es sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 87 Absatz 4 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung) vom 18. Mai 2005[^art_3-1] sinngemäss.
 
-<sup>1</sup> Der Kantonsapotheker erteilt die allgemeinen Bewilligungen zum Verkehr mit Giften (Bewilligungen A–D) und die Sonderbewilligungen zur Schädlingsbekämpfung mit hochgiftigen Gasen oder Nebeln. Er stellt die Giftbücher und die Giftscheine aus.
-
-<sup>2</sup> Giftscheine für Gifte der Klasse 2 im Sinne der Bundesgesetzgebung können auch von der Gemeinde ausgestellt werden.[^art_3-1]
-
-<sup>3</sup> Der Kantonsapotheker kann sich vorbehalten, Giftscheine für bestimmte Gifte der Klasse 2 ausschliesslich selbst auszustellen.
-
-[^art_3-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_3-1]: SR 813.11
 
 ## II. Schutzmassnahmen
 
+### § 4 <a id="art-4"></a>
+
+Unschädlichmachung
+
+<sup>1</sup> Die Unschädlichmachung von gefährlichen Stoffen und Zubereitungen ist grundsätzlich Sache des Besitzers oder der Besitzerin.
+
+<sup>2</sup> Im Kleinverkauf bezogene gefährliche Stoffe und Zubereitungen können dem Abgeber oder der Abgeberin zurückgegeben werden.
+
+<sup>3</sup> Der Kantonsapotheker oder die Kantonsapothekerin bezeichnet Annahmestellen für gefährliche Stoffe und Zubereitungen aus Haushaltungen, zu deren Unschädlichmachung der Besitzer oder die Besitzerin nicht imstande ist. Er oder sie sorgt in Zusammenarbeit mit der Dienststelle Umwelt und Energie für die Unschädlichmachung der gefährlichen Stoffe und Zubereitungen.
+
 ### 3
 
-#### § 4 <a id="art-4"></a>
+#### § 5 <a id="art-5"></a>
 
 ## III. Gebühren
 
-### § 5 <a id="art-5"></a>
+### § 6 <a id="art-6"></a>
 
-Gebühren
+<sup>1</sup> Der Kantonsapotheker oder die Kantonsapothekerin kann für Tätigkeiten aus dem Vollzug der Chemikaliengesetzgebung Gebühren erheben.
 
-<sup>1</sup> Der Kantonsapotheker und die Gemeinden erheben im Rahmen des eidgenössischen Gebührenreglementes zum Giftgesetz für ihre Tätigkeit Gebühren.
+<sup>2</sup> Die Höhe der Gebühren richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_6-1].
 
-<sup>2</sup> Für die Unschädlichmachung von Giften kann der Kantonsapotheker kostendeckende Gebühren erheben.
+[^art_6-1]: SRL Nr. 681
 
 ## IV. Schlussbestimmungen
 
-### § 6 <a id="art-6"></a>
-
-Aufhebung bisherigen Rechts Die dem Bundesgesetz über den Verkehr mit Giften widersprechenden kantonalen Vorschriften sind aufgehoben (Art. 39 Abs. 3 des Bundesgesetzes[^art_6-1]). Es sind dies insbesondere:
-
-- die Verordnung über den Verkehr mit giftigen Pflanzenschutzmitteln vom 29. Oktober 1942[^art_6-2],
-- die §§ 41–75 der Verordnung über die Apotheken, den Verkehr mit Arzneimitteln, Geheimmitteln, medizinischen Spezialitäten und Apparaten sowie mit Giften vom
-- 24. Dezember 1951[^art_6-3].
-
-[^art_6-1]: SR 814.80
-[^art_6-2]: V XIII 114
-[^art_6-3]: V XIV 639
-
 ### § 7 <a id="art-7"></a>
+
+Aufhebung eines Erlasses Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften vom 18. Juni 1973[^art_7-1] wird aufgehoben.
+
+[^art_7-1]: V XVIII 675 (SRL Nr. 834)
+
+### § 8 <a id="art-8"></a>
