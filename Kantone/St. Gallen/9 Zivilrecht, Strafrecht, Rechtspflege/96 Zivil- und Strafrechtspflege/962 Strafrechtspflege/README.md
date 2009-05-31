@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [962.1](962.1%20Strafprozessgesetz%20%28EG-StPO%29.md) | Strafprozessgesetz | EG-StPO | 2003-07-01 | 2007-01-01 |
+| [962.1](962.1%20Strafprozessgesetz%20%28EG-StPO%29.md) | Strafprozessgesetz | EG-StPO | 2003-07-01 | 2009-06-01 |
 | [962.11](962.11%20Strafprozessverordnung%20%28StPV%29.md) | Strafprozessverordnung | StPV | 2005-09-01 | 2009-03-01 |
 | [962.13](962.13%20Haftrichterordnung.md) | Haftrichterordnung |  | 2003-07-01 | 2003-07-01 |
 | [962.14](962.14%20Verordnung%20%C3%BCber%20die%20Gef%C3%A4ngnisse%20und%20Vollzugsanstalten.md) | Verordnung über die Gefängnisse und Vollzugsanstalten |  | 2006-01-01 | 2008-01-01 |
