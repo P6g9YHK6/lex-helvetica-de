@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -17,7 +17,6 @@
 | [722](722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md) | Konkordat betreffend den Fischfang im Hallwyler-See |  | 1904-05-29 | 1904-05-29 |
 | [723](723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [724](724%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
-| [801](801%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20im%20Gesundheitswesen.md) | Verordnung über die Zuständigkeiten im Gesundheitswesen |  | 1982-01-01 | 2009-01-01 |
 | [809](809%20Reglement%20%C3%BCber%20die%20Ausbildung%20zur%20diplomierten%20Biomedizinischen%20Analytikerin%20HF%E2%80%A6.md) | Reglement über die Ausbildung zur diplomierten Biomedizinischen Analytikerin HF oder zum diplomierten Biomedizinischen Analytiker HF an der Höheren Fachschule Gesundheit Zentralschweiz |  | 2008-09-15 | 2008-09-15 |
 | [895](895%20Verordnung%20%C3%BCber%20die%20Anerkennung%20und%20finanzielle%20F%C3%B6rderung%20sozialp%C3%A4dagogischer%20Pflegefamilien%20%28HFGV%29.md) | Verordnung über die Anerkennung und finanzielle Förderung sozialpädagogischer Pflegefamilien | HFGV | 2001-01-01 | 2001-01-01 |
 | [628a](628a%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20allgemeinen%20Anpassung%20der%20Katasterwerte.md) | Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte |  | 1976-10-15 | 2009-03-01 |
