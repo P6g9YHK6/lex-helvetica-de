@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [941.1](941.1%20Gerichtsgesetz%20%28GerG%29.md) | Gerichtsgesetz | GerG | 2006-01-24 | 2009-06-01 |
 | [941.10](941.10%20Kantonsratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20Richter.md) | Kantonsratsbeschluss über die Zahl der Richter |  | 2005-06-01 | 2008-06-01 |
-| [941.112](941.112%20Verordnung%20%C3%BCber%20die%20Schlichtungsstellen%20f%C3%BCr%20Miet-%20und%20Pachtverh%C3%A4ltnisse.md) | Verordnung über die Schlichtungsstellen für Miet- und Pachtverhältnisse |  | 2003-07-01 | 2008-01-01 |
+| [941.112](941.112%20Verordnung%20%C3%BCber%20die%20Schlichtungsbeh%C3%B6rden.md) | Verordnung über die Schlichtungsbehörden |  | 2003-07-01 | 2009-06-01 |
 | [941.113](941.113%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Verwaltungsrekurskommission.md) | Verordnung über die Organisation der Verwaltungsrekurskommission |  | 2004-10-01 | 2008-01-01 |
 | [941.114](941.114%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Versicherungsgerichtes.md) | Verordnung über die Organisation des Versicherungsgerichtes |  | 2005-06-01 | 2005-06-01 |
 | [941.12](941.12%20Gerichtskostentarif%20%28GKV%29.md) | Gerichtskostentarif | GKV | 2003-07-01 | 2009-06-01 |
