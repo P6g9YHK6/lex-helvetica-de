@@ -4,7 +4,7 @@ nr: "101"
 title: "Verfassung des Kantons Thurgau"
 short: "KV"
 link: "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/101"
-version_date: "2004-06-01"
+version_date: "2009-06-01"
 type: "Verfassung"
 adopted: "1987-03-16"
 in_force_since: "2004-06-01"
@@ -53,7 +53,7 @@ Rückwirkende Erlasse dürfen den Einzelnen nicht zusätzlich belasten.
 
 1\) Vom Volk angenommen am 4. Dezember 1988; gewährleistet durch BB vom 4. Dezember 1989, in Kraft gesetzt auf den 1. Januar 1990.
 
-2/2006 1
+2/2009 1
 
 ## B. Grundrechte
 
@@ -95,7 +95,7 @@ Die Freiheitsrechte sind gewährleistet, insbesondere:
 
 ### Drittwirkung
 
-### 2/2006
+### 2/2009
 
 #### § 9 <a id="art-9"></a>
 
@@ -151,7 +151,7 @@ Im Verhältnis zu Privaten sowie bei der Verwendung personenbezogener Daten sind
 
 Der Staat haftet nach dem Gesetz für den Schaden, der durch seine Organe verursacht wird.
 
-2/2006 3
+2/2009 3
 
 ## III. Volk und Staatsgewalt
 
@@ -177,7 +177,7 @@ Ausländer können nach dem Gesetz in Gemeindeangelegenheiten beratend mitwirken
 
 ### Volkswahlen
 
-### 2/2006
+### 2/2009
 
 #### § 20 <a id="art-20"></a>
 
@@ -244,7 +244,7 @@ Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate
 
 <sup>3</sup> Entscheidet sich das Volk für die Abberufung, finden innert drei Monaten Neuwahlen statt.
 
-2/2006 5
+2/2009 5
 
 ### Volksinitiative
 
@@ -274,7 +274,7 @@ Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate
 
 ### Vorschlagsrecht an den Bund
 
-### 2/2006
+### 2/2009
 
 #### § 28 <a id="art-28"></a>
 
@@ -296,13 +296,23 @@ Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die Bundesversammlun
 
 <sup>4</sup> Weitere Unvereinbarkeiten regelt das Gesetz.
 
-### Verwandtschaft
+### Verwandtenausschluss
 
-#### § 30 <a id="art-30"></a>
+#### § 30<sup>2)</sup> <a id="art-302"></a>
 
-<sup>1</sup> Dem Grossen Rat dürfen Verwandte in gerader Linie und Ehegatten nicht gleichzeitig angehören.
+<sup>1</sup> Der gleichen Behörde dürfen nicht gleichzeitig angehören:
 
-<sup>2</sup> Den übrigen Behörden dürfen ausserdem Verwandte und Verschwägerte bis zum zweiten Grad der Seitenlinie nicht gleichzeitig angehören.
+<sup>1.</sup> Ehegatten;
+
+<sup>2.</sup> Eltern und Kinder sowie ihre Ehegatten;
+
+<sup>3.</sup> Geschwister und ihre Ehegatten.
+
+<sup>2</sup> Personen in eingetragener Partnerschaft sowie Personen in faktischer Lebensgemeinschaft sind den Ehegatten gleichgestellt.
+
+<sup>3</sup> Der Verwandtenausschluss gilt nicht für den Grossen Rat und die Gemeindeparlamente.
+
+<sup>4</sup> Weitere Ausnahmen vom Verwandtenausschluss regelt das Gesetz.
 
 ### Ausstand
 
@@ -310,15 +320,15 @@ Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die Bundesversammlun
 
 Mitglieder einer Behörde haben den Ausstand zu wahren, wenn sie in einer Angelegenheit ein unmittelbares oder ein erhebliches mittelbares Interesse haben.
 
+1\) Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am 27. September 2000, in Kraft gesetzt auf den 1. November 2000. 2) Fassung gemäss G vom 13. August 2008, in Kraft gesetzt auf den 1. Juni 2009.
+
+2/2009 7
+
 ### Amtsdauer
 
-#### § 32<sup>2)</sup> <a id="art-322"></a>
+#### § 32<sup>1)</sup> <a id="art-321"></a>
 
 Die Amtsdauer der Personen und Behördenmitglieder, die vom Volk oder vom Grossen Rat gewählt werden oder für die das Gesetz die Wahl auf Amtsdauer vorsieht, beträgt vier Jahre.
-
-1\) Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am 27. September 2000, in Kraft gesetzt auf den 1. November 2000. 2) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
-
-2/2006 7
 
 ### Hauptort, Tagungsort, Sitz
 
@@ -352,6 +362,8 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 ### Rechtssetzung
 
+### 2/2009
+
 #### § 36 <a id="art-36"></a>
 
 <sup>1</sup> Der Grosse Rat erlässt in Form des Gesetzes alle grundlegenden und wichtigen Rechtssätze, namentlich über Rechte und Pflichten des Einzelnen, über die Organisation des Kantons, dessen Anstalten und Körperschaften sowie über das Verfahren vor den Behörden. Gesetze sind zweimal zu beraten.
@@ -360,17 +372,17 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 <sup>3</sup> Er kann Verordnungen erlassen, soweit ihn die Verfassung dazu ermächtigt.
 
-### Aufsicht
+- 1) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
 
-### 2/2006
+8
+
+### Aufsicht
 
 #### § 37 <a id="art-37"></a>
 
 <sup>1</sup> Der Grosse Rat übt die oberste Aufsicht im Kanton aus.
 
 <sup>2</sup> Er genehmigt jährlich die Rechenschaftsberichte des Regierungsrates und der kantonalen Gerichte sowie die Geschäftsberichte der selbständigen kantonalen Anstalten.
-
-8
 
 ### Wahlen
 
@@ -408,6 +420,10 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 <sup>7</sup> Das Gesetz kann ihm weitere Befugnisse übertragen.
 
+1\) Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am 27. September 2000, in Kraft gesetzt auf den 1. November 2000.
+
+2/2009 9
+
 ## C. Regierungsrat
 
 ### Mitglieder, Kollegialprinzip
@@ -415,10 +431,6 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 #### § 41 <a id="art-41"></a>
 
 <sup>1</sup> Der Regierungsrat besteht aus fünf Mitgliedern.
-
-1\) Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am 27. September 2000, in Kraft gesetzt auf den 1. November 2000.
-
-2/2006 9
 
 <sup>2</sup> Er handelt als Kollegialbehörde. Seine Beschlüsse bedürfen der Mitwirkung von mindestens drei Mitgliedern.
 
@@ -456,17 +468,17 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 ### Finanzbefugnisse
 
-### 2/2006
+### 2/2009
 
 #### § 45 <a id="art-45"></a>
 
 <sup>1</sup> Der Regierungsrat unterbreitet den Voranschlag und führt die Staatsrechnung. Er verwaltet die Staatsfinanzen.
 
+10
+
 <sup>2</sup> Er beschliesst über die Aufnahme von Krediten oder Darlehen und über Erwerb oder Veräusserung von dinglichen Rechten an Grundstücken bis zu 500 000 Franken.
 
 <sup>3</sup> Er beschliesst über neue einmalige Ausgaben bis zu 100 000 Franken und über neue jährlich wiederkehrende Ausgaben bis zu 20 000 Franken.
-
-10
 
 ### Vertretung, Leitung, Aufsicht
 
@@ -504,6 +516,10 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der Lehrkräfte, soweit die Verfassung nichts anderes vorsieht.
 
+1\) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
+
+2/2009 11
+
 ### Kommissionen
 
 #### § 50 <a id="art-50"></a>
@@ -512,9 +528,7 @@ Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der Lehrk
 
 <sup>2</sup> Diese Kommissionen haben keine Entscheidungsbefugnisse.
 
-1\) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
-
-2/2006 11 1)<sup>3</sup> Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt werden.
+- 1)<sup>3</sup> Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt werden.
 
 ## D. Richterliche Behörden
 
@@ -540,7 +554,7 @@ Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der Lehrk
 
 ### Strafrechtspflege
 
-### 2/2006
+### 2/2009
 
 #### § 53 <a id="art-53"></a>
 
@@ -549,18 +563,21 @@ Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der Lehrk
 - 2. die Bezirksgerichte und die Bezirksgerichtlichen Kommissionen;
 - 3. die Jugendanwaltschaft;
 - 4. die Bezirksämter.
-
-<sup>2</sup> Die Strafverfolgung üben aus:
-
-- 1. die Anklagekammer;
-- 2. die Staatsanwaltschaft;
-- 3. die Jugendanwaltschaft;
-- 4. die Untersuchungsrichter.
 - 1) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
 - 2) Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am 27. September 2000, in Kraft gesetzt auf den 1. November 2000.
 - 3) Fassung gemäss G vom 5. November 1991; gewährleistet durch BB am 22. Dezember 1992, in Kraft gesetzt auf den 1. September 1994.
 
 12
+
+<sup>2</sup> Die Strafverfolgung üben aus:
+
+<sup>1.</sup> die Anklagekammer;
+
+<sup>2.</sup> die Staatsanwaltschaft;
+
+<sup>3.</sup> die Jugendanwaltschaft;
+
+<sup>4.</sup> die Untersuchungsrichter.
 
 ### Verwaltungsrechtspflege
 
@@ -598,11 +615,11 @@ Das Verwaltungsgericht übt letztinstanzlich die Verwaltungsrechtspflege aus, so
 
 <sup>2</sup> Die politischen Gemeinden erfüllen die örtlichen Aufgaben, soweit nicht das Gesetz die Zuständigkeit anderen Gemeinwesen überträgt. Sie sind Träger des Bürgerrechtes.
 
+2/2009 13
+
 <sup>3</sup> Die Schulgemeinden erfüllen die Aufgaben des Schul- und Bildungswesens. Das Gesetz regelt Stellung, Organisation und Einzugsgebiet.
 
 <sup>4</sup> Die Bürgergemeinden verwalten das Bürgergut.
-
-2/2006 13
 
 ### Bestand, Gebiet
 
@@ -634,7 +651,7 @@ Der Kanton fördert die Zusammenarbeit der Gemeinden.
 
 ### Zweckverbände
 
-### 2/2006
+### 2/2009
 
 #### § 61 <a id="art-61"></a>
 
@@ -690,7 +707,7 @@ Kanton und Gemeinden fördern die soziale Sicherheit. Sie können Vorsorge-, Fü
 
 Kanton und Gemeinden können innerhalb und ausserhalb des Kantons humanitäre Hilfe leisten.
 
-2/2006 15
+2/2009 15
 
 ### Arbeit, sozialer Friede
 
@@ -732,7 +749,7 @@ Kanton und Gemeinden führen oder fördern Einrichtungen zur Pflege von Kranken,
 
 ### Schulen
 
-### 2/2006
+### 2/2009
 
 #### § 71 <a id="art-71"></a>
 
@@ -799,7 +816,7 @@ Kanton und Gemeinden fördern die Erwachsenenbildung.
 
 1\) Fassung gemäss G vom 10. Februar 1999, gewährleistet durch BB am 28. Juni 2000, in Kraft gesetzt auf den 1. Oktober 2001.
 
-2/2006 17
+2/2009 17
 
 ### Öffentliche Sachen, Wasserbau, Strassen
 
@@ -843,7 +860,7 @@ Kanton und Gemeinden regeln Gebrauch und Nutzung der öffentlichen Sachen, Unter
 
 ### Kantonalbank, Gebäudeversicherung
 
-### 2/2006
+### 2/2009
 
 #### § 83 <a id="art-83"></a>
 
@@ -911,7 +928,7 @@ Kanton und Gemeinden können für Leistungen, die sie unmittelbar dem Einzelnen 
 
 <sup>2</sup> Für Voranschlag und Rechnung gilt der Grundsatz der Öffentlichkeit.
 
-2/2006 19
+2/2009 19
 
 ### Finanzausgleich
 
@@ -949,7 +966,7 @@ Die evangelisch-reformierte und die römisch-katholische Religionsgemeinschaft s
 
 ### Teilrevision, Totalrevision
 
-### 2/2006
+### 2/2009
 
 #### § 94 <a id="art-94"></a>
 
@@ -999,11 +1016,11 @@ Die bei Inkrafttreten dieser Verfassung vom Grossen Rat verabschiedeten Vorlagen
 
 1\) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
 
-2/2006 21
+2/2009 21
 
 ### Inkrafttreten
 
-### 2/2006
+### 2/2009
 
 #### § 100 <a id="art-100"></a>
 
