@@ -18,9 +18,9 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [850](850%20Gesetz%20%C3%BCber%20die%20Sozial-%2C%20die%20Jugend-%20und%20die%20Behindertenhilfe%20%28Sozialhilfegesetz%2C%20SHG%29.md) | Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe | Sozialhilfegesetz, SHG | 2006-01-01 | 2008-09-01 |
-| [850.11](850.11%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2002-01-01 | 2008-01-01 |
+| [850.11](850.11%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2002-01-01 | 2009-06-01 |
 | [850.12](850.12%20Verordnung%20%C3%BCber%20die%20Bevorschussung%20und%20das%20Inkasso%20von%20Unterhaltsbeitr%C3%A4gen%20%28BIV%29.md) | Verordnung über die Bevorschussung und das Inkasso von Unterhaltsbeiträgen | BIV | 2006-01-01 | 2007-01-01 |
 | [850.14](850.14%20Verordnung%20%C3%BCber%20die%20Bewilligung%20und%20Beaufsichtigung%20von%20Heimen%20%28Heimverordnung%29.md) | Verordnung über die Bewilligung und Beaufsichtigung von Heimen | Heimverordnung | 2003-07-01 | 2008-01-01 |
 | [850.15](850.15%20Verordnung%20%C3%BCber%20die%20Kinder-%20und%20Jugendhilfe.md) | Verordnung über die Kinder- und Jugendhilfe |  | 2006-01-01 | 2007-01-01 |
 | [850.16](850.16%20Verordnung%20%C3%BCber%20die%20Behindertenhilfe.md) | Verordnung über die Behindertenhilfe |  | 2006-05-01 | 2008-01-01 |
-| [850.19](850.19%20Kantonale%20Asylverordnung%20%28kAV%29.md) | Kantonale Asylverordnung | kAV | 2006-04-01 | 2008-01-01 |
+| [850.19](850.19%20Kantonale%20Asylverordnung%20%28kAV%29.md) | Kantonale Asylverordnung | kAV | 2006-04-01 | 2009-06-01 |
