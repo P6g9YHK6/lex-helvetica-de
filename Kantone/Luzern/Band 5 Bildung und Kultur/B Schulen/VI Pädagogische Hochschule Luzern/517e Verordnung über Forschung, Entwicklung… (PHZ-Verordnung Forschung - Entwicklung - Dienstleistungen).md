@@ -4,97 +4,58 @@ nr: "517e"
 title: "Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz"
 short: "PHZ-Verordnung Forschung - Entwicklung - Dienstleistungen"
 link: "https://www.lexfind.ch/fe/de/tol/9986"
-version_date: "2005-10-02"
+version_date: "2009-06-07"
 type: "Interkantonale Vereinbarung"
 in_force_since: "2005-10-02"
 source_format: "pdf"
 ---
 
-# Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz (PHZ- Verordnung Forschung – Entwicklung – Dienstleistungen)
+## Nr. 517e Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz (PHZ-Verordnung Forschung – Entwicklung – Dienstleistungen) 
 
-## vom 2. September 2005*
+## vom 2. September 2005 * (Stand 7. Juni 2009)
 
-## Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz
+Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz
 
-## gestützt auf Art. 15 des Konkordats über die Pädagogische Hochschule Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 2000 1 und Art. 3 Abs. 2 des Statuts der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom 13. September 2002 2 ,
+gestützt auf Art. 15 des Konkordats über die Pädagogische Hochschule Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 2000[^vom_2_september_2005_stand_7_juni_2009-1] und Art. 3 Abs. 2 des Statuts der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom 13. September 2002[^vom_2_september_2005_stand_7_juni_2009-2]
 
-## beschliesst:
+beschliesst:
+
+[^vom_2_september_2005_stand_7_juni_2009-1]: SRL Nr. 515
+[^vom_2_september_2005_stand_7_juni_2009-2]: SRL Nr. 516
 
 ## I. Allgemeine Bestimmungen
 
-### Art. 1 <a id="art-1"></a>
+### ,
 
-Grundsatz
+#### Art. 1 <a id="art-1"></a>
 
-### 1 Der Kompetenzbereich Forschung/Entwicklung/Dienstleistungen (F+E+DL) der Pädagogischen Hochschule Zentralschweiz (PHZ) umfasst die Schaffung von Wissen und seine Nutzbarmachung für die PHZ und weitere nationale und internationale Institutionen. Er trägt damit zur Weiterentwicklung und Optimierung des Bildungswesens der Zentralschweiz bei.
+2
 
-### 2 Der Bereich Forschung und Entwicklung (F+E) innerhalb des Kompetenzbereichs F+E+DL umfasst die berufsfeldbezogene Forschung und Entwicklung. Die daraus gewonnenen Erkenntnisse werden in der Lehre der PHZ berücksichtigt.
-
-### 3 Der Bereich Dienstleistungen (DL) innerhalb des Kompetenzbereichs F+E+DL umfasst die Nutzbarmachung von geschaffenem und vermitteltem Wissen gegen aussen und gegen innen.
+<sup>3</sup> Der Bereich Dienstleistungen (DL) innerhalb des Kompetenzbereichs F+E+DL umfasst die Nutzbarmachung von geschaffenem und vermitteltem Wissen gegen aussen und gegen innen.
 
 ## A. Forschung und Entwicklung
 
-## Art. 2 Ziele <a id="art-2"></a>
+### Art. 2 <a id="art-2"></a>
 
-## Der Kompetenzbereich F+E der PHZ
-
-## a. beinhaltet die Erarbeitung und Verbreitung neuer Erkenntnisse, Produkte und Verfahren durch berufsfeldbezogene Forschung und Entwicklung und leistet dadurch einen entscheidenden Beitrag zur Erhöhung der Wirksamkeit des Bildungswesens in der Zentralschweiz und darüber hinaus,
-
-## b. gibt Studierenden und Dozierenden an der PHZ einen vertieften Einblick in die Kenntnisse und Methoden der pädagogischen Forschung und
-
-## c. orientiert sich an internationalen Qualitätsanforderungen und trägt damit wesentlich zur Profilierung der PHZ und des Hochschulstandorts Zentralschweiz bei,
-
-## d. trägt zur Steigerung der Wettbewerbsfähigkeit der PHZ als Ganzes sowie der drei Teilschulen bei.
+Ziele Der Kompetenzbereich F+E der PHZ a. beinhaltet die Erarbeitung und Verbreitung neuer Erkenntnisse, Produkte und Verfahren durch berufsfeldbezogene Forschung und Entwicklung und leistet dadurch einen entscheidenden Beitrag zur Erhöhung der Wirksamkeit des Bildungswesens in der Zentralschweiz und darüber hinaus, b. gibt Studierenden und Dozierenden an der PHZ einen vertieften Einblick in die Kenntnisse und Methoden der pädagogischen Forschung und c. orientiert sich an internationalen Qualitätsanforderungen und trägt damit wesentlich zur Profilierung der PHZ und des Hochschulstandorts Zentralschweiz bei, d. trägt zur Steigerung der Wettbewerbsfähigkeit der PHZ als Ganzes sowie der drei Teilschulen bei.
 
 ### Art. 3 <a id="art-3"></a>
 
-Thematische Ausrichtung
-
-## Die Aktivitäten der PHZ im Kompetenzbereich F+E sind auf die folgenden Themenfelder ausgerichtet:
-
-## a. Fachdidaktik,
-
-## b. Medienpädagogik und neue Medien,
-
-## c. fächerübergreifende Themen und Lernkompetenzen,
-
-## d. System Schule,
-
-## e. Professionalität von Lehrpersonen (Berufsauftrag, Expertenwissen und Situationskompetenz),
-
-## f. internationale Zusammenarbeit in Bildungsfragen und
-
-## g. Heilpädagogik; Pädagogik der Vielfalt.
+Thematische Ausrichtung Die Aktivitäten der PHZ im Kompetenzbereich F+E sind auf die folgenden Themenfelder ausgerichtet: a. Fachdidaktik, b. Medienpädagogik und neue Medien, c. fächerübergreifende Themen und Lernkompetenzen, d. System Schule, e. Professionalität von Lehrpersonen (Berufsauftrag, Expertenwissen und Situationskompetenz), f. internationale Zusammenarbeit in Bildungsfragen und g. Heilpädagogik; Pädagogik der Vielfalt.
 
 ## B. Dienstleistungen
 
-## Art. 4 Ziele <a id="art-4"></a>
+### 3
 
-### 1 Der Kompetenzbereich DL erfüllt eine Vermittlerfunktion, indem er
+#### Art. 4 <a id="art-4"></a>
 
-## a. die Nutzbarmachung des geschaffenen und des vermittelten Wissens gegen aussen gewährleistet und es somit auch externen Instanzen ermöglicht, Erkenntnisse und Kompetenzen der PHZ zu nutzen,
+b. die Nutzbarmachung von Erfahrungen im Schulfeld für interne Innovationen gewährleistet.
 
-## b. die Nutzbarmachung von Erfahrungen im Schulfeld für interne Innovationen gewährleistet.
-
-### 2 Die Erfüllung der Ziele des Kompetenzbereichs DL wird insbesondere mit den Mitteln der Beratung, der Information/Dokumentation und der Organisation von Veranstaltungen angestrebt.
+<sup>2</sup> Die Erfüllung der Ziele des Kompetenzbereichs DL wird insbesondere mit den Mitteln der Beratung, der Information/Dokumentation und der Organisation von Veranstaltungen angestrebt.
 
 #### Art. 5 <a id="art-5"></a>
 
-Thematische Ausrichtung
-
-## Mögliche Themenfelder für die Aktivitäten der PHZ im Bereich Dienstleistungen sind
-
-## a. Unterricht und Didaktik,
-
-## b. Theaterpädagogik,
-
-## c. Bibliothekspädagogik und Leseförderung,
-
-## d. Medienpädagogik und neue Medien,
-
-## e. Gesundheitserziehung und
-
-## f. pädagogisch/didaktisch/organisatorische Beratung.
+Thematische Ausrichtung Mögliche Themenfelder für die Aktivitäten der PHZ im Bereich Dienstleistungen sind a. Unterricht und Didaktik, b. Theaterpädagogik, c. Bibliothekspädagogik und Leseförderung, d. Medienpädagogik und neue Medien, e. Gesundheitserziehung und f. pädagogisch/didaktisch/organisatorische Beratung.
 
 ## II. Organisation
 
@@ -102,187 +63,93 @@ Thematische Ausrichtung
 
 Grundsatz
 
-### 1 Jede Teilschule der PHZ führt einen Kompetenzbereich für F+E+DL.
+<sup>1</sup> Jede Teilschule der PHZ führt einen Kompetenzbereich für F+E+DL.
 
-### 2 Der Kompetenzbereich F+E+DL wird regional koordiniert und abgestimmt.
+<sup>2</sup> Der Kompetenzbereich F+E+DL wird regional koordiniert und abgestimmt.
 
-### 3 Die PHZ und ihre Teilschulen können für die Leistungserbringung in den Kompetenzbereichen F+E+DL
-
-## a. Institute für Forschung und Entwicklung führen,
-
-## b. sich an Instituten beteiligen und
-
-## c. Organisationseinheiten für Dienstleistungen führen.
+<sup>3</sup> Die PHZ und ihre Teilschulen können für die Leistungserbringung in den Kompetenzbereichen F+E+DL a. Institute für Forschung und Entwicklung führen, b. sich an Instituten beteiligen und c. Organisationseinheiten für Dienstleistungen führen.
 
 ### Art. 7 <a id="art-7"></a>
 
-Organisationseinheiten
-
-## Organisationseinheiten wie Pädagogische Medienzentren, Bibliotheken, Beratungsstellen oder andere können den Teilschulen der PHZ angegliedert werden.
+Organisationseinheiten Organisationseinheiten wie Pädagogische Medienzentren, Bibliotheken, Beratungsstellen oder andere können den Teilschulen der PHZ angegliedert werden.
 
 ### Art. 8 <a id="art-8"></a>
 
-Institute
-
-## Institute sind organisatorische Einheiten gemäss Art. 16ff. dieser Verordnung.
+Institute Institute sind organisatorische Einheiten gemäss Art. 16ff. dieser Verordnung.
 
 ### Art. 9 <a id="art-9"></a>
 
-Steuerung
+4
 
-### 1 Die Kompetenzbereiche F+E+DL an den Teilschulen arbeiten auf der Grundlage eines Leistungsauftrags des Konkordatsrates für regionale Vorhaben und allfälliger kantonaler Aufträge in Teilautonomie.
+<sup>2</sup> Die einzelnen Kantone können den Teilschulen Aufträge und Projekte für F+E+DL erteilen.
 
-### 2 Die einzelnen Kantone können den Teilschulen Aufträge und Projekte für F+E+DL erteilen.
+<sup>3</sup> Die mit F+E+DL betrauten Stellen erarbeiten einen jährlichen Tätigkeitsbericht zuhanden des Rektorats der Teilschule und der Direktion der PHZ. Die Tätigkeiten werden regelmässig einer Qualitätsevaluation unterzogen.
 
-### 3 Die mit F+E+DL betrauten Stellen erarbeiten einen jährlichen Tätigkeitsbericht zuhanden des Rektorats der Teilschule und der Direktion der PHZ. Die Tätigkeiten werden regelmässig einer Qualitätsevaluation unterzogen. 
-
-#### Art. 10 <a id="art-10"></a>
+### Art. 10 <a id="art-10"></a>
 
 Koordination
 
-### 1 Verantwortlich für die Koordination in den Kompetenzbereichen F+E+DL sind
+<sup>1</sup> Verantwortlich für die Koordination in den Kompetenzbereichen F+E+DL sind a. die Direktionskonferenz PHZ für die Koordination mit regionalen und kantonalen Stellen, b. die Koordinationskonferenz F+E+DL für die standortübergreifende Koordination in den Kompetenzbereichen F+E+DL.
 
-## a. die Direktionskonferenz PHZ für die Koordination mit regionalen und kantonalen Stellen,
-
-## b. die Koordinationskonferenz F+E+DL für die standortübergreifende Koordination in den Kompetenzbereichen F+E+DL.
-
-### 2 Die Koordination mit regionalen und kantonalen Stellen gemäss Abs. 1a erfolgt unter Berücksichtigung der festgelegten Arbeitsteilung zwischen dem Regionalsekretariat der Bildungsdirektoren-Konferenz Zentralschweiz und der Direktion PHZ.
+<sup>2</sup> Die Koordination mit regionalen und kantonalen Stellen gemäss Abs. 1a erfolgt unter Berücksichtigung der festgelegten Arbeitsteilung zwischen dem Regionalsekretariat der Bildungsdirektoren-Konferenz Zentralschweiz und der Direktion PHZ.
 
 ## III. Organe
 
 ### Art. 11 <a id="art-11"></a>
 
-Konkordatsrat
-
-## Der Konkordatsrat
-
-## a. bestimmt Umfang und Inhalt des regionalen Angebots F+E+DL der PHZ,
-
-## b. erlässt den Leistungsauftrag für F+E+DL an den Teilschulen und
-
-## c. genehmigt auf Antrag der Direktionskonferenz die Errichtung eines Instituts.
+Konkordatsrat Der Konkordatsrat a. bestimmt Umfang und Inhalt des regionalen Angebots F+E+DL der PHZ, b. erlässt den Leistungsauftrag für F+E+DL an den Teilschulen und c. genehmigt auf Antrag der Direktionskonferenz die Errichtung eines Instituts.
 
 ### Art. 12 <a id="art-12"></a>
 
-Rektorat der Teilschule
+Rektorat der Teilschule Das Rektorat einer Teilschule a. entscheidet über die Erbringung zusätzlicher Angebote für Kantone oder Dritte, b. legt den konkreten Leistungsauftrag für die ihm zugehörigen Institute und weitere Organisationseinheiten fest und c. genehmigt den Tätigkeitsbericht der Institute und weiterer Organisationseinheiten.
 
-## Das Rektorat einer Teilschule
+### 5
 
-## a. entscheidet über die Erbringung zusätzlicher Angebote für Kantone oder Dritte,
+#### Art. 13 <a id="art-13"></a>
 
-## b. legt den konkreten Leistungsauftrag für die ihm zugehörigen Institute und weitere Organisationseinheiten fest und
+#### Art. 14 <a id="art-14"></a>
 
-## c. genehmigt den Tätigkeitsbericht der Institute und weiterer Organisationseinheiten.
+Direktionskonferenz Der Direktionskonferenz obliegt die strategische Führung der Kompetenzbereiche F+E+DL der PHZ. Insbesondere a. obliegt ihr die Erarbeitung der Strategie und der Konzepte F+E+DL für die PHZ, b. entscheidet sie über den Umsetzungs- und Aktivitätenplan F+E+DL für regionale Vorhaben, c. ist sie verantwortlich für die Zuteilung der Ressourcen im Kompetenzbereich F+E+DL, d. legt sie den Aufgabenbereich der Koordinationskonferenz F+E+DL fest, e. genehmigt sie die F+E+DL-Tätigkeitsberichte der Teilschulen.
 
-### Art. 13 <a id="art-13"></a>
-
-Direktion PHZ
-
-## Die Direktorin oder der Direktor der PHZ entscheidet
-
-## a. über das Einsetzen der externen Evaluation und
-
-## b. den Evaluationsrhythmus.
-
-### Art. 14 <a id="art-14"></a>
-
-Direktionskonferenz
-
-## Der Direktionskonferenz obliegt die strategische Führung der Kompetenzbereiche F+E+DL der PHZ. Insbesondere
-
-## a. obliegt ihr die Erarbeitung der Strategie und der Konzepte F+E+DL für die PHZ,
-
-## b. entscheidet sie über den Umsetzungs- und Aktivitätenplan F+E+DL für regionale Vorhaben,
-
-## c. ist sie verantwortlich für die Zuteilung der Ressourcen im Kompetenzbereich F+E+DL,
-
-## d. legt sie den Aufgabenbereich der Koordinationskonferenz F+E+DL fest,
-
-## e. genehmigt sie die F+E+DL-Tätigkeitsberichte der Teilschulen.
-
-### Art. 15 <a id="art-15"></a>
+#### Art. 15 <a id="art-15"></a>
 
 Koordinationskonferenz
 
-### 1 Die Koordinationskonferenz F+E+DL setzt sich zusammen aus der oder dem F+E-Verantwortlichen jeder Teilschule, der oder dem DL-Verantwortlichen jeder Teilschule sowie einer Mitarbeiterin oder einem Mitarbeiter der Direktion der PHZ.
+<sup>1</sup> Die Koordinationskonferenz F+E+DL setzt sich zusammen aus der oder dem F+E- Verantwortlichen jeder Teilschule, der oder dem DL-Verantwortlichen jeder Teilschule sowie einer Mitarbeiterin oder einem Mitarbeiter der Direktion der PHZ.
 
-### 2 Die Koordinationskonferenz
+<sup>2</sup> Die Koordinationskonferenz a. steht den PHZ-Organen und weiteren Anspruchsgruppen beratend zur Seite, b. stimmt die Koordination, Kommunikation und Kooperation zwischen allen an F+E+DL-Projekten Beteiligten ab und vertritt deren Interessen gegenüber den PHZ- Organen.
 
-## a. steht den PHZ-Organen und weiteren Anspruchsgruppen beratend zur Seite,
-
-## b. stimmt die Koordination, Kommunikation und Kooperation zwischen allen an F+E+DL-Projekten Beteiligten ab und vertritt deren Interessen gegenüber den PHZ-Organen.
-
-### 3 Die oder der Vorsitzende
-
-## a. nimmt bei F+E+DL-Geschäften an den Sitzungen der Direktionskonferenz mit Antragsrecht teil,
-
-## b. pflegt mit den kantonalen Bildungsstellen und dem Regionalsekretariat BKZ einen kontinuierlichen Informationsaustausch.
+<sup>3</sup> Die oder der Vorsitzende a. nimmt bei F+E+DL-Geschäften an den Sitzungen der Direktionskonferenz mit Antragsrecht teil, b. pflegt mit den kantonalen Bildungsstellen und dem Regionalsekretariat BKZ einen kontinuierlichen Informationsaustausch.
 
 ## IV. Institute für Forschung und Entwicklung
 
 ### Art. 16 <a id="art-16"></a>
 
-Grundsatz
-
-## Die PHZ und ihre Teilschulen können für die Bearbeitung von Themen im Kompetenzbereich F+E in eigener Trägerschaft Institute für Forschung und Entwicklung errichten und führen.
+Grundsatz Die PHZ und ihre Teilschulen können für die Bearbeitung von Themen im Kompetenzbereich F+E in eigener Trägerschaft Institute für Forschung und Entwicklung errichten und führen.
 
 ### Art. 17 <a id="art-17"></a>
 
-Aufgaben
+6
 
-### 1 Die Aufgaben eines Instituts bestehen insbesondere aus
+c. der Sicherstellung des Transfers von produziertem Wissen innerhalb der PHZ, zu Institutionen des Bildungswesens der Region und der Kantone sowie zu  externen Anspruchsgruppen durch Veröffentlichungen, Kolloquien, Tagungen, Workshops, Referate und anderen geeignete Methoden, d. der Zusammenarbeit mit der Aus- und Weiterbildung der PHZ, um Angebote für Studierende und Dozierende der Teilschulen sowie für amtierende Lehrpersonen zu entwickeln, e. dem Angebot von Beratung in Kompetenzbereichen, die mit den thematischen Schwerpunkten zusammenhängen und f. der Förderung der wissenschaftlichen Qualifikation ihrer Mitarbeiterinnen und  Mitarbeiter.
 
-## a. der Erforschung und der Entwicklung der gewählten thematischen Schwerpunkte und dem Anbieten entsprechender Dienstleistungen, 
+<sup>2</sup> Zur Erfüllung der Aufgaben können die Institute Verträge mit Dritten abschliessen.
 
-## b. der Ausführung von Aufträgen der Bildungsregion Zentralschweiz oder einzelner ihrer Kantone,
-
-## c. der Sicherstellung des Transfers von produziertem Wissen innerhalb der PHZ, zu Institutionen des Bildungswesens der Region und der Kantone sowie zu externen Anspruchsgruppen durch Veröffentlichungen, Kolloquien, Tagungen, Workshops, Referate und anderen geeignete Methoden,
-
-## d. der Zusammenarbeit mit der Aus- und Weiterbildung der PHZ, um Angebote für Studierende und Dozierende der Teilschulen sowie für amtierende Lehrpersonen zu entwickeln,
-
-## e. dem Angebot von Beratung in Kompetenzbereichen, die mit den thematischen Schwerpunkten zusammenhängen und
-
-## f. der Förderung der wissenschaftlichen Qualifikation ihrer Mitarbeiterinnen und Mitarbeiter.
-
-### 2 Zur Erfüllung der Aufgaben können die Institute Verträge mit Dritten abschliessen.
-
-#### Art. 18 <a id="art-18"></a>
+### Art. 18 <a id="art-18"></a>
 
 Institutsorgane
 
-### 1 Organe eines Instituts sind die Institutskonferenz und die Institutsleitung.
+<sup>1</sup> Organe eines Instituts sind die Institutskonferenz und die Institutsleitung.
 
-### 2 Die Institutskonferenz setzt sich aus allen Mitarbeiterinnen und Mitarbeitern sowie der Institutsleitung zusammen. Sie
+<sup>2</sup> Die Institutskonferenz setzt sich aus allen Mitarbeiterinnen und Mitarbeitern sowie der Institutsleitung zusammen. Sie a. berät die Geschäftsstrategie und die laufenden Geschäfte des Instituts und nimmt dazu zuhanden der Institutsleitung Stellung und b. stellt bezüglich der operativen Geschäfte des Instituts Anträge an die Institutsleitung.
 
-## a. berät die Geschäftsstrategie und die laufenden Geschäfte des Instituts und nimmt dazu zuhanden der Institutsleitung Stellung und
+<sup>3</sup> Die Institutsleitung wird in Anwendung des für die Teilschule geltenden Personalrechts bestimmt und ist der Rektorin oder dem Rektor der Teilschule unterstellt. Sie führt das Institut operativ und erarbeitet die strategische Ausrichtung im Sinne einer Mehrjahresplanung. Insbesondere a. entscheidet sie über die Durchführung von Projekten am Institut, b. erarbeitet sie zuhanden des Rektorats und der Direktionskonferenz der PHZ die Institutsstrategie, überprüft sie periodisch und beantragt allfällige Änderungen, c. stimmt sie die Aktivitäten des Instituts mit den übrigen Instituten der PHZ ab, d. kooperiert sie mit analogen Einrichtungen innerhalb und ausserhalb der Zentralschweiz, e. erarbeitet sie im Rahmen der Vorgaben das Budget sowie die Jahresrechnung und den Jahresbericht und legt diese dem Rektorat zur Genehmigung vor, f. entscheidet sie über die Ausgaben im Rahmen des jährlichen Budgets, g. entscheidet sie über Veröffentlichungen des Instituts, h. stellt sie die interne und externe Kommunikation sicher, i. führt sie die Mitarbeiterinnen und Mitarbeiter und fördert deren Weiterbildung.
 
-## b. stellt bezüglich der operativen Geschäfte des Instituts Anträge an die Institutsleitung.
+### 7
 
-### 3 Die Institutsleitung wird in Anwendung des für die Teilschule geltenden Personalrechts bestimmt und ist der Rektorin oder dem Rektor der Teilschule unterstellt. Sie führt das Institut operativ und erarbeitet die strategische Ausrichtung im Sinne einer Mehrjahresplanung. Insbesondere
+#### Art. 19 <a id="art-19"></a>
 
-## a. entscheidet sie über die Durchführung von Projekten am Institut,
-
-## b. erarbeitet sie zuhanden des Rektorats und der Direktionskonferenz der PHZ die Institutsstrategie, überprüft sie periodisch und beantragt allfällige Änderungen,
-
-## c. stimmt sie die Aktivitäten des Instituts mit den übrigen Instituten der PHZ ab,
-
-## d. kooperiert sie mit analogen Einrichtungen innerhalb und ausserhalb der Zentralschweiz,
-
-## e. erarbeitet sie im Rahmen der Vorgaben das Budget sowie die Jahresrechnung und den Jahresbericht und legt diese dem Rektorat zur Genehmigung vor,
-
-## f. entscheidet sie über die Ausgaben im Rahmen des jährlichen Budgets,
-
-## g. entscheidet sie über Veröffentlichungen des Instituts,
-
-## h. stellt sie die interne und externe Kommunikation sicher,
-
-## i. führt sie die Mitarbeiterinnen und Mitarbeiter und fördert deren Weiterbildung.
-
-### Art. 19 <a id="art-19"></a>
-
-Jahresbericht und Jahresrechnung
-
-## Die Institute legen die Jahresberichte und Jahresrechnungen dem Rektorat ihrer Teilschule zur Genehmigung vor.
+Jahresbericht und Jahresrechnung Die Institute legen die Jahresberichte und Jahresrechnungen dem Rektorat ihrer Teilschule zur Genehmigung vor.
 
 ## V. Finanzierung
 
@@ -290,29 +157,15 @@ Jahresbericht und Jahresrechnung
 
 Institute
 
-### 1 Die Finanzierung erfolgt aufgrund der Konkordatsbestimmungen über die Verteilung der Mittel für F+E an der PHZ.
+<sup>1</sup> Die Finanzierung erfolgt aufgrund der Konkordatsbestimmungen über die Verteilung der Mittel für F+E an der PHZ.
 
-### 2 Die Institute streben langfristig gesehen die Eigenwirtschaftlichkeit an und finanzieren sich durch
+<sup>2</sup> Die Institute streben langfristig gesehen die Eigenwirtschaftlichkeit an und finanzieren sich durch a. Mittel aus der Grundfinanzierung F+E (Kostenabgeltungspauschale), b. Mittel der PHZ und der Teilschule (interne Verrechnung), c. Mittel aus dem Projektfonds der Direktion, d. Unterstützungsbeiträge des Schweizerischen Nationalfonds und von weiteren Förderinstitutionen für bewilligte Projekte im Rahmen von Ausschreibungen, e. Aufträge der Bildungskonferenz Zentralschweiz (BKZ) und einzelner Kantone so- wie f. Drittmittel.
 
-## a. Mittel aus der Grundfinanzierung F+E (Kostenabgeltungspauschale),
+<sup>3</sup> Das Finanz- und das Rechnungswesen sowie das Controlling richten sich nach den Vorgaben der PHZ.
 
-## b. Mittel der PHZ und der Teilschule (interne Verrechnung),
+### Art. 21 <a id="art-21"></a>
 
-## c. Mittel aus dem Projektfonds der Direktion,
-
-## d. Unterstützungsbeiträge des Schweizerischen Nationalfonds und von weiteren Förderinstitutionen für bewilligte Projekte im Rahmen von Ausschreibungen,
-
-## e. Aufträge der Bildungskonferenz Zentralschweiz (BKZ) und einzelner Kantone sowie
-
-## f. Drittmittel.
-
-### 3 Das Finanz- und das Rechnungswesen sowie das Controlling richten sich nach den Vorgaben der PHZ.
-
-#### Art. 21 <a id="art-21"></a>
-
-Dienstleistungen
-
-## Dienstleistungen werden nach Massgabe der Nutzung finanziert.
+Dienstleistungen Dienstleistungen werden nach Massgabe der Nutzung finanziert.
 
 ## VI. Personal
 
@@ -320,54 +173,32 @@ Dienstleistungen
 
 Grundsätze
 
-### 1 Dozierende der PHZ haben die Möglichkeit, in den Kompetenzbereichen F+E+DL der PHZ tätig zu sein.
+<sup>1</sup> Dozierende der PHZ haben die Möglichkeit, in den Kompetenzbereichen F+E+DL der PHZ tätig zu sein.
 
-### 2 Die Qualifikationsprofile für das Personal der Institute richtet sich nach den im Konzept Forschung und Entwicklung geregelten Grundsätzen.
+<sup>2</sup> Die Qualifikationsprofile für das Personal der Institute richtet sich nach den im Konzept Forschung und Entwicklung geregelten Grundsätzen.
 
-#### Art. 23 <a id="art-23"></a>
+### Art. 23 <a id="art-23"></a>
 
-Private Leistungen
+8
 
-### 1 Private Leistungen von Mitarbeitenden der PHZ im pädagogischen Kompetenzbereich sind im Sinne des Wissenstransfers und der Nutzbarmachung von Know-how möglich unter der Voraussetzung, dass die oder der Mitarbeitende bei der PHZ oder einer Teilschule über kein Anstellungspensum von mehr als 50 Prozent verfügt. Die private Leistung darf in keinem Fall in Konkurrenz zu entsprechenden Angeboten der PHZ oder einer Teilschule stehen.
-
-### 2 Mitarbeitende der PHZ mit einem Pensum grösser als 50 Prozent müssen Anfragen für private Leistungen im pädagogischen Kompetenzbereich der oder dem Dienstleistungsverantwortlichen der Teilschule melden. Die entsprechenden Dienstleistungen werden in der Folge als Angebot der PHZ erbracht. 
+<sup>2</sup> Mitarbeitende der PHZ mit einem Pensum grösser als 50 Prozent müssen Anfragen für private Leistungen im pädagogischen Kompetenzbereich der oder dem Dienstleistungsverantwortlichen der Teilschule melden. Die entsprechenden Dienstleistungen werden in der Folge als Angebot der PHZ erbracht.
 
 ## VII. Schlussbestimmungen
 
-### Art. 24 <a id="art-24"></a>
+### 4
+
+#### Art. 24 <a id="art-24"></a>
 
 Rechtsmittel
 
-### 1 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtpflege des Kantons Luzern vom 3. Juli 1972 3 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtpflege des Kantons Luzern vom 3. Juli 1972[^art_24-1]  beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
-### 2 Die Beschwerdefrist beträgt zwanzig Tage.
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
+
+[^art_24-1]: SRL Nr. 40
 
 #### Art. 25 <a id="art-25"></a>
 
-Inkrafttreten
+Inkrafttreten Die Verordnung tritt sofort in Kraft. Sie ist zu veröffentlichen.
 
-## Die Verordnung tritt sofort in Kraft. Sie ist zu veröffentlichen.
-
-### Art. 26 <a id="art-26"></a>
-
-Aufheben des Reglements
-
-## Das Reglement über die Institute im Bereich Forschung und Entwicklung an der Pädagogischen Hochschule Zentralschweiz (PHZ-Institutsreglement) vom 2. April 2004 4 wird aufgehoben.
-
-## Luzern, 2. September 2005
-
-## Im Namen des Konkordatsrates
-
-## Der Präsident: Josef Arnold
-
-## Der Sekretär: Christoph Mylaeus-Renggli
-
-\* G 2005 283
-
-1 SRL Nr. 515
-
-2 SRL Nr. 516
-
-3 SRL Nr. 40
-
-4 Das Reglement wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.
+#### Art. 26 <a id="art-26"></a>
