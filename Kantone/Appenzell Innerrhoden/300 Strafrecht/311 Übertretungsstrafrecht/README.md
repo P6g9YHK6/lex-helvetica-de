@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [311.000](311.000%20%C3%9Cbertretungsstrafgesetz%20%28UeStG%29.md) | Übertretungsstrafgesetz | UeStG | 2006-04-30 | 2009-04-26 |
+| [311.010](311.010%20Verordnung%20%C3%BCber%20die%20Ordnungsbussen%20%28VOB%29.md) | Verordnung über die Ordnungsbussen | VOB | 2009-06-15 | 2009-06-15 |
