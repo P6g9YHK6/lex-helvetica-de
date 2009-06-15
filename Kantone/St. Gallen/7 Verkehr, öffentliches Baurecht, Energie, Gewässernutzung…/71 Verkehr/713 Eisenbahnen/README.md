@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [713.96](713.96%20Kantonsratsbeschluss%20%C3%BCber%20die%20Umwidmung%20der%207.%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%E2%80%A6.md) | Kantonsratsbeschluss über die Umwidmung der 7. Vereinbarung vom 29. Mai 1998 über die Beteiligung an der Finanzierung technischer Verbesserungen der ehemaligen Bodensee-Toggenburg-Bahn |  | 2007-01-01 | 2007-01-01 |
 | [713.97](713.97%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG |  | 2007-07-31 | 2007-07-31 |
 | [713.98](713.98%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2008 |  | 2008-06-10 | 2008-06-10 |
+| [713.99](713.99%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2009 |  | 2009-06-16 | 2009-06-16 |
