@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [412](412%20Volksschule/) | Volksschule | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="412%20Volksschule/412.1%20Interkantonale%20Vereinbarungen%20Volksschule/">412.1</a> Interkantonale Vereinbarungen Volksschule (2)<br>📂 <a href="412%20Volksschule/412.2%20Anstellung%2C%20Besoldung%20und%20Pensionskasse%20der%20Lehrer/">412.2</a> Anstellung, Besoldung und Pensionskasse der Lehrer (1)<br>📂 <a href="412%20Volksschule/412.3%20Musikschulen/">412.3</a> Musikschulen (1)</details> |
 | [413](413%20Mittel-%20und%20Hochschulen/) | Mittel- und Hochschulen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Mittel-%20und%20Hochschulen/413.2%20Lehrerbildungsanstalten/">413.2</a> Lehrerbildungsanstalten (2)<br>📄 <a href="413%20Mittel-%20und%20Hochschulen/413.11%20Verordnung%20%C3%BCber%20die%20Mittel-%20und%20Hochschulen%20%28MHV%29.md">413.11</a> Verordnung über die Mittel- und Hochschulen<br>📄 <a href="413%20Mittel-%20und%20Hochschulen/413.16%20Vereinbarung%20%C3%BCber%20die%20Interstaatliche%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene%20St.Gallen-Sargans.md">413.16</a> Vereinbarung über die Interstaatliche Maturitätsschule für Erwachsene St.Gallen/Sargans</details> |
 | [414](414%20Berufsbildung%20und%20Berufsberatung/) | Berufsbildung und Berufsberatung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="414%20Berufsbildung%20und%20Berufsberatung/414.1%20Allgemeine%20Bestimmungen/">414.1</a> Allgemeine Bestimmungen (3)<br>📂 <a href="414%20Berufsbildung%20und%20Berufsberatung/414.2%20Berufslehre%2C%20Berufsschule/">414.2</a> Berufslehre, Berufsschule (2)</details> |
-| [415](415%20Staatsbeitr%C3%A4ge%20und%20Stipendien/) | Staatsbeiträge und Stipendien | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="415%20Staatsbeitr%C3%A4ge%20und%20Stipendien/415.1%20Staatsbeitr%C3%A4ge/">415.1</a> Staatsbeiträge (3)<br>📂 <a href="415%20Staatsbeitr%C3%A4ge%20und%20Stipendien/415.2%20Stipendien/">415.2</a> Stipendien (2)</details> |
+| [415](415%20Staatsbeitr%C3%A4ge%20und%20Stipendien/) | Staatsbeiträge und Stipendien | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="415%20Staatsbeitr%C3%A4ge%20und%20Stipendien/415.1%20Staatsbeitr%C3%A4ge/">415.1</a> Staatsbeiträge (3)<br>📂 <a href="415%20Staatsbeitr%C3%A4ge%20und%20Stipendien/415.2%20Stipendien/">415.2</a> Stipendien (3)</details> |
