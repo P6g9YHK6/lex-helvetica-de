@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.440.1](0.440.1%20Europ%C3%A4isches%20Kulturabkommen%20%281954%29.md) | Europäisches Kulturabkommen vom 19. Dezember 1954 |  | 1962-07-13 | 2003-08-27 ([AS 2003 3429](https://fedlex.data.admin.ch/eli/oc/2003/485)) |
+| [0.440.1](0.440.1%20Europ%C3%A4isches%20Kulturabkommen%20%281954%29.md) | Europäisches Kulturabkommen vom 19. Dezember 1954 |  | 1962-07-13 | 2009-06-22 ([AS 2009 3953](https://fedlex.data.admin.ch/eli/oc/2009/503)) |
 | [0.440.3](0.440.3%20Satzung%20der%20Internationalen%20Studienzentrale%20f%C3%BCr%20die%20Erhaltung%20und%20Restaurierung%20von%20Kulturgut%E2%80%A6%20%281956%29.md) | Satzung der Internationalen Studienzentrale für die Erhaltung und Restaurierung von Kulturgut vom Dezember 1956 |  | 1959-03-27 | 2008-07-08 ([AS 2008 4063](https://fedlex.data.admin.ch/eli/oc/2008/562)) |
 | [0.440.4](0.440.4%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20baugeschichtlichen%20Erbes%20in%20Europa%20%281985%29.md) | Übereinkommen vom 3. Oktober 1985 zum Schutz des baugeschichtlichen Erbes in Europa |  | 1996-07-01 | 2007-03-20 ([AS 2007 1395](https://fedlex.data.admin.ch/eli/oc/2007/241)) |
 | [0.440.5](0.440.5%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20arch%C3%A4ologischen%20Erbes%20%28revidierte%20Fassung%29.md) | Europäisches Übereinkommen vom 16. Januar 1992 zum Schutz des archäologischen Erbes (revidierte Fassung) |  | 1996-09-28 | 2006-01-05 ([AS 2006 789](https://fedlex.data.admin.ch/eli/oc/2006/116)) |
