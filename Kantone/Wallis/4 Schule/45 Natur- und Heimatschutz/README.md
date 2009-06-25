@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
 
 ## Erlasse
 
@@ -53,6 +53,7 @@
 | [451.346](451.346%20Entscheid%20betreffend%20den%20Schutz%20der%20Flachmoore%20von%20nationaler%20Bedeutung%20Champoussin%20und%20Bochasse%E2%80%A6.md) | Entscheid betreffend den Schutz der Flachmoore von nationaler Bedeutung "Champoussin" und "Bochasse" und des Flachmoors von kantonaler Bedeutung "Les Champeys", Gemeinden Val-d'Illiez und Troistorrents |  | 2005-12-02 | 2005-12-02 |
 | [451.347](451.347%20Entscheid%20betreffend%20den%20Schutz%20des%20Flachmoors%20Les%20Esserts%20in%20Verbier%2C%20Gemeinde%20Bagnes.md) | Entscheid betreffend den Schutz des Flachmoors "Les Esserts" in Verbier, Gemeinde Bagnes |  | 2006-03-24 | 2006-03-24 |
 | [451.348](451.348%20Entscheid%20betreffend%20den%20Schutz%20der%20Auengebiete%20von%20nationaler%20Bedeutung%20Lotrey%2C%20Pramousse-Satarma%E2%80%A6.md) | Entscheid betreffend den Schutz der Auengebiete von nationaler Bedeutung "Lotrey", "Pramousse-Satarma", "La Borgne en amont d'Arolla", "Salay" und "Ferpècle", Gemeinde Evolène |  | 2007-08-03 | 2007-08-03 |
+| [451.349](451.349%20Entscheid%20betreffend%20den%20Schutz%20der%20Flachmoore%20von%20kantonaler%20Bedeutung%20Culet%2C%20Madz%C3%A9%2C%20Gemeinde%E2%80%A6.md) | Entscheid betreffend den Schutz der Flachmoore von kantonaler Bedeutung Culet, Madzé, Gemeinde Troistorrents; Délifrête, Sur Crête, Lac Vert, Gemeinde Val-d'Illiez; Planachaux, Le Pisa-Ripaille, Gemeinde Champéry |  | 2009-06-26 | 2009-06-26 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
 | [455.1](455.1%20Ausf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Tierschutzgesetz%20%28AGTSchG%29.md) | Ausführungsgesetz zum eidgenössischen Tierschutzgesetz | AGTSchG | 2004-01-01 | 2004-01-01 |
