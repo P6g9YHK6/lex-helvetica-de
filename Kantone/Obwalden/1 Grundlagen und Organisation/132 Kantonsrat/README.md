@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [132.1](132.1%20Gesetz%20%C3%BCber%20den%20Kantonsrat%20%28Kantonsratsgesetz%2C%20KRG%29.md) | Gesetz über den Kantonsrat | Kantonsratsgesetz, KRG | 2006-06-30 | 2008-11-01 |
+| [132.1](132.1%20Gesetz%20%C3%BCber%20den%20Kantonsrat%20%28Kantonsratsgesetz%2C%20KRG%29.md) | Gesetz über den Kantonsrat | Kantonsratsgesetz, KRG | 2006-06-30 | 2009-07-01 |
 | [132.11](132.11%20Gesch%C3%A4ftsordnung%20des%20Kantonsrats%20%28GO%20KR%29.md) | Geschäftsordnung des Kantonsrats | GO KR | 1999-05-01 | 2006-06-30 |
