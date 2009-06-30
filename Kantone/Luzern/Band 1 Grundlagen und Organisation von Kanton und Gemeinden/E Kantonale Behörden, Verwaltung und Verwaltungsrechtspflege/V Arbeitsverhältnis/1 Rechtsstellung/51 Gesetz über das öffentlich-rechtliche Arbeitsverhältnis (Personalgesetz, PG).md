@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2009-01-01"
+version_date: "2009-07-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -13,19 +13,21 @@ source_format: "pdf"
 
 # Nr. 51 Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) 
 
-## vom 26. Juni 2001* (Stand 1. Januar 2009)
+## vom 26. Juni 2001* (Stand 1. Juli 2009)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000[^vom_26_juni_2001_stand_1_januar_2009-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000[^vom_26_juni_2001_stand_1_juli_2009-1] ,
 
 beschliesst:
 
-[^vom_26_juni_2001_stand_1_januar_2009-1]: GR 2001 429
+[^vom_26_juni_2001_stand_1_juli_2009-1]: GR 2001 429
 
 ## I. Allgemeine Bestimmungen
 
-### § 1 Geltungsbereich <a id="art-1"></a>
+### 3
+
+#### § 1 Geltungsbereich <a id="art-1"></a>
 
 <sup>1</sup> Dieses Gesetz ordnet das Arbeitsverhältnis der Angestellten a. des Kantons und seiner öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften, b. der öffentlichen Schulen des Kantons und der Gemeinden.
 
@@ -35,13 +37,13 @@ beschliesst:
 
 <sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen und die Fachpersonen der schulischen Dienste, sie gilt jedoch für die an den Zusatzangeboten der Volksschulen tätigen Angestellten. Die §§ 65, 68, 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden.
 
-<sup>5</sup> Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss anzuwenden.
+<sup>5</sup> Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss anzuwenden. § 22 gilt nicht für die Mitglieder der obersten Verwaltungsbehörden der übrigen Gemeinwesen und der ihnen gleichgestellten Behörden und Kommissionen.[^art_1-1]
 
-<sup>6</sup> Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Spitalrechts und des Bildungsrechts, bleiben vorbehalten.[^art_1-1]
+<sup>6</sup> Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Spitalrechts und des Bildungsrechts, bleiben vorbehalten.
 
-[^art_1-1]: Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
+[^art_1-1]: Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. Juli 2009 (G 2009 167).
 
-### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
 Begriffe a. Angestellte sind Mitarbeiterinnen und Mitarbeiter, die in einem öffentlichrechtlichen Arbeitsverhältnis eines Gemeinwesens stehen, eingeschlossen die Lehrpersonen und die Fachpersonen der schulischen Dienste sowie die von einem gesetzgebenden Organ auf Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter. b. Wahl ist die Begründung eines öffentlich-rechtlichen Arbeitsverhältnisses. c. Gemeinwesen sind der Kanton, die Gemeinden, die Gemeindeverbände und die Landeskirchen sowie deren öffentlich-rechtliche rechtsfähige Anstalten und Körperschaften. d. Gesetzgebende Organe sind die Stimmberechtigten eines Gemeinwesens und deren parlamentarische Vertretung. e. Personalrechtliche Entscheide sind Entscheide, die mit dem Arbeitsverhältnis zusammenhängen und die Rechtsstellung der Angestellten berühren. f. Stellen sind Aufgaben-, Kompetenz- und Verantwortungsbereiche. Sie werden durch die Stellenbeschreibungen festgelegt. g. Personalorganisationen sind Personalverbände und Gewerkschaften, welche die auf das Arbeitsverhältnis bezogenen Interessen ihrer Mitglieder vertreten. h. Der öffentliche Dienst ist
 
@@ -197,9 +199,11 @@ Auflösung oder Umgestaltung des Arbeitsverhältnisses infolge dauernder Arbeits
 
 <sup>2</sup> Die zuständige Behörde kann das Arbeitsverhältnis aus Altersgründen vorzeitig beenden, frühestens jedoch auf den Zeitpunkt, in welchem der oder die Angestellte das Rentenalter der Vorsorgeeinrichtung gemäss § 63 erreicht hat. Es ist eine Frist von sechs Monaten einzuhalten. Sie berücksichtigt beim Entscheid wichtige betriebliche Gründe, die Situation des Arbeitsmarktes und berechtigte Interessen der oder des Angestellten.
 
-<sup>3</sup> Die oberste Verwaltungsbehörde des Gemeinwesens kann im Einzelfall Angestellte bis zur Erfüllung des 68. Altersjahres weiter beschäftigen.
+<sup>3</sup> Die zuständige Behörde kann im Einzelfall Angestellte bis zur Erfüllung des 68. Altersjahres beschäftigen.[^art_22-1]
 
 <sup>4</sup> Der Regierungsrat kann unter besonderen Umständen für bestimmte Gruppen von Angestellten die Beendigung des Arbeitsverhältnisses aus Altersgründen vor der Erfüllung des 65. Altersjahres regeln.
+
+[^art_22-1]: Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. Juli 2009 (G 2009 167).
 
 #### § 23 Beendigung der Anstellung auf Amtsdauer <a id="art-23"></a>
 
@@ -446,9 +450,9 @@ Vertrauensärztliche Untersuchung Die Angestellten können verpflichtet werden, 
 
 Personalförderung Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwicklung und die Weiterbildung der Angestellten.
 
-### 2. Dienststelle Personal[^2_dienststelle_personal6-1]
+### 2. Dienststelle Personal[^2_dienststelle_personal8-1]
 
-[^2_dienststelle_personal6-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
+[^2_dienststelle_personal8-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
 
 #### § 59 Aufgaben <a id="art-59"></a>
 
@@ -460,7 +464,7 @@ Personalförderung Die oberste Verwaltungsbehörde des Gemeinwesens fördert die
 
 <sup>4</sup> Sie unterstützt die Dienststellen durch Beratung und weitere Dienstleistungen.
 
-<sup>5</sup> Der Regierungsrat regelt das Nähere.
+<sup>5</sup> Der Regierungsrat regelt das Nähere. 18
 
 [^art_59-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
 
@@ -468,9 +472,7 @@ Personalförderung Die oberste Verwaltungsbehörde des Gemeinwesens fördert die
 
 #### § 60 Rechtsnatur und Inhalt <a id="art-60"></a>
 
-<sup>1</sup> Die Ziele des Beurteilungs- und Fördergesprächs sind: a. die Fähigkeiten der Angestellten zu erkennen und zu entwickeln, 18
-
-b. die Leistungen der Angestellten festzustellen und zu fördern, c. die Angestellten ihren Fähigkeiten gemäss einzusetzen, d. die guten Leistungen anzuerkennen.
+<sup>1</sup> Die Ziele des Beurteilungs- und Fördergesprächs sind: a. die Fähigkeiten der Angestellten zu erkennen und zu entwickeln, b. die Leistungen der Angestellten festzustellen und zu fördern, c. die Angestellten ihren Fähigkeiten gemäss einzusetzen, d. die guten Leistungen anzuerkennen.
 
 <sup>2</sup> Die vorgesetzte Person beurteilt in der Regel jährlich die Leistungen und das Verhalten jeder Angestellten und jedes Angestellten und bespricht das Ergebnis mit den Betreffenden.
 
@@ -614,48 +616,40 @@ Klage Im Klageverfahren beurteilt das Verwaltungsgericht Vermögensansprüche au
 
 ### § 76 <a id="art-76"></a>
 
-Aufhebung bisherigen Rechts Aufgehoben werden: a. Gesetz über das öffentlich-rechtliche Dienstverhältnis (Personalgesetz) vom 13. September 1988[^art_76-1] , b. die §§ 67 Absatz 1, 67a–70, 72–77, 80–82, 84–94, 96–98, 126 Absatz 1 Ziffer 4 und 146 Absatz 1d des Erziehungsgesetzes vom 28. Oktober 1953 .
-
-<sup>15</sup>
+Aufhebung bisherigen Rechts Aufgehoben werden: a. Gesetz über das öffentlich-rechtliche Dienstverhältnis (Personalgesetz) vom 13. September 1988[^art_76-1] , b. die §§ 67 Absatz 1, 67a–70, 72–77, 80–82, 84–94, 96–98, 126 Absatz 1 Ziffer 4 und 146 Absatz 1d des Erziehungsgesetzes vom 28. Oktober 1953 [^art_76-2] .
 
 [^art_76-1]: K 1988 1257 und G 1988 163 (SRL Nr. 51)
+[^art_76-2]: SRL Nr. 400
 
-### 22
+### 24
 
 #### § 77 <a id="art-77"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_77-1]  geändert: a. Stimmrechtsgesetz vom 25. Oktober 1988 [^art_77-2] , b. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995 ,
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_77-1]  geändert: a. Stimmrechtsgesetz vom 25. Oktober 1988 [^art_77-2] , b. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995 [^art_77-3] , c. Haftungsgesetz vom 13. September 1988 [^art_77-4] , d. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 ,
 
-<sup>18</sup>
+<sup>22</sup>
 
-c. Haftungsgesetz vom 13. September 1988 [^art_77-3] , d. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 [^art_77-4] , e. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 [^art_77-5] , f. Besoldungsordnung für das Staatspersonal vom 29. November 1988 , g. Gemeindegesetz vom 9. Oktober 1962 ,
+e. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 [^art_77-5] , f. Besoldungsordnung für das Staatspersonal vom 29. November 1988 , g. Gemeindegesetz vom 9. Oktober 1962 [^art_77-6] , h. Grundbuch-Gesetz vom 14. Juli 1930 [^art_77-7] , i. Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973 [^art_77-8] , k. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 [^art_77-9] , l. Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 1998 [^art_77-10] , m. Erziehungsgesetz vom 28. Oktober 1953 , 24
 
-<sup>23</sup>
+n. Gesetz über den Feuerschutz vom 5. November 1957[^art_77-11] , o. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 1992 [^art_77-12] , p. Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992 ,
 
-h. Grundbuch-Gesetz vom 14. Juli 1930 [^art_77-6] , i. Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973 [^art_77-7] , k. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 [^art_77-8] , l. Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 1998 ,
+<sup>33</sup>
 
-<sup>27</sup>
-
-m. Erziehungsgesetz vom 28. Oktober 1953 , 24
-
-n. Gesetz über den Feuerschutz vom 5. November 1957[^art_77-9] , o. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 1992 ,
-
-<sup>30</sup>
-
-p. Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992 [^art_77-10] , q. Sozialhilfegesetz vom 24. Oktober 1989 .
-
-<sup>32</sup>
+q. Sozialhilfegesetz vom 24. Oktober 1989 [^art_77-13] .
 
 [^art_77-1]: Die Erlassänderungen, die der Grosse Rat am 26. Juni 2001 zusammen mit dem Personalgesetz beschlossen hat, bilden gemäss § 77 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 329). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet. 
 [^art_77-2]: SRL Nr. 10
-[^art_77-3]: SRL Nr. 23
-[^art_77-4]: SRL Nr. 40
+[^art_77-3]: SRL Nr. 20
+[^art_77-4]: SRL Nr. 23
 [^art_77-5]: SRL Nr. 50
-[^art_77-6]: SRL Nr. 225
-[^art_77-7]: SRL Nr. 255
-[^art_77-8]: SRL Nr. 260
-[^art_77-9]: SRL Nr. 740
-[^art_77-10]: SRL Nr. 882
+[^art_77-6]: SRL Nr. 150
+[^art_77-7]: SRL Nr. 225
+[^art_77-8]: SRL Nr. 255
+[^art_77-9]: SRL Nr. 260
+[^art_77-10]: SRL Nr. 278
+[^art_77-11]: SRL Nr. 740
+[^art_77-12]: SRL Nr. 880
+[^art_77-13]: SRL Nr. 892
 
 #### § 78 Beamte und Beamtinnen <a id="art-78"></a>
 
