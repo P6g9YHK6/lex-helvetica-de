@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [150.100](150.100%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20im%20Kanton%20Graub%C3%BCnden%20%28GPR%29.md) | Gesetz über die politischen Rechte im Kanton Graubünden | GPR | 2006-01-01 | 2007-04-01 |
-| [150.200](150.200%20Verordnung%20%C3%BCber%20die%20politischen%20Rechte%20im%20Kanton%20Graub%C3%BCnden%20%28VPR%29.md) | Verordnung über die politischen Rechte im Kanton Graubünden | VPR | 2006-01-01 | 2006-01-01 |
+| [150.200](150.200%20Verordnung%20%C3%BCber%20die%20politischen%20Rechte%20im%20Kanton%20Graub%C3%BCnden%20%28VPR%29.md) | Verordnung über die politischen Rechte im Kanton Graubünden | VPR | 2006-01-01 | 2009-07-01 ([GR 2009-024](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1963/pdf_file)) |
 | [150.300](150.300%20Verordnung%20%C3%BCber%20die%20Nationalratswahlen.md) | Verordnung über die Nationalratswahlen |  | 1994-11-15 | 2007-04-01 |
