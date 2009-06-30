@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20080701/de"
-version_date: "2008-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20090701/de"
+version_date: "2009-07-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Juli 2008)
+vom 18. Dezember 1987 (Stand am 1. Juli 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -240,7 +240,7 @@ Die Staatsangehörigkeit einer natürlichen Person bestimmt sich nach dem Recht 
 <sup>3</sup> Ist dieses Gesetz auf Staatenlose oder Flüchtlinge anzuwenden, so gilt der Wohnsitz an Stelle der Staatsangehörigkeit.
 
 [^art_24-1]: SR 0.142.40 
-[^art_24-2]: [AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1, 
+[^art_24-2]: [AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1,  
 
 ### 5. Abschnitt: Anerkennung und Vollstreckung ausländischer Entscheidungen 
 
@@ -852,15 +852,19 @@ Die nach Artikel 79 und 80 zuständigen schweizerischen Gerichte entscheiden ebe
 
 ## 5. Kapitel: Vormundschaft und andere Schutzmassnahmen 
 
-### Art. 85 <a id="art-85"></a>
+### Art. 85[^art_85-1] <a id="art-85"></a>
 
-<sup>1</sup> Für den Schutz von Minderjährigen gilt in Bezug auf die Zuständigkeit der schweizerischen Gerichte oder Behörden, das anwendbare Recht und die Anerkennung ausländischer Entscheidungen oder Massnahmen das Haager Übereinkommen vom 5. Oktober 1961[^art_85-1] über die Zuständigkeit der Behörden und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen.
+<sup>1</sup> Für den Schutz von Kindern gilt in Bezug auf die Zuständigkeit der schweizerischen Gerichte oder Behörden, auf das anwendbare Recht sowie auf die Anerkennung und Vollstreckung ausländischer Entscheidungen oder Massnahmen das Haager Übereinkommen vom 19. Oktober 1996[^art_85-2] über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern.
 
-<sup>2</sup> Das Übereinkommen gilt sinngemäss für Volljährige oder für Personen, die nur nach schweizerischem Recht minderjährig sind, sowie für Personen, die ihren gewöhnlichen Aufenthalt nicht in einem der Vertragsstaaten haben.
+<sup>2</sup> Für den Schutz von Erwachsenen gilt in Bezug auf die Zuständigkeit der schweizerischen Gerichte oder Behörden, auf das anwendbare Recht sowie auf die Anerkennung und Vollstreckung ausländischer Entscheidungen oder Massnahmen das Haager Übereinkommen vom 13. Januar 2000[^art_85-3] über den internationalen Schutz von Erwachsenen.
 
-<sup>3</sup> Die schweizerischen Gerichte oder Behörden sind ausserdem zuständig, wenn es für den Schutz einer Person oder deren Vermögen unerlässlich ist.
+<sup>3</sup> Die schweizerischen Gerichte oder Behörden sind ausserdem zuständig, wenn es für den Schutz einer Person oder von deren Vermögen unerlässlich ist.
 
-[^art_85-1]: SR 0.211.231.01 
+<sup>4</sup> Massnahmen, die in einem Staat ergangen sind, der nicht Vertragsstaat der in den Absätzen 1 und 2 erwähnten Übereinkommen ist, werden anerkannt, wenn sie im Staat des gewöhnlichen Aufenthalts des Kindes oder des Erwachsenen ergangen sind oder dort anerkannt werden.
+
+[^art_85-1]: Fassung gemäss Art. 15 des BG vom 21. Dez. 2007 über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen, in Kraft seit 1. Juli 2009 (SR 211.222.32). 
+[^art_85-2]: SR 0.211.231.011 
+[^art_85-3]: SR 0.211.232.1 
 
 ## 6. Kapitel: Erbrecht
 
@@ -1218,7 +1222,8 @@ Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt, noch eine Niederl
 
 <sup>1</sup> Verträge über Leistungen des üblichen Verbrauchs, die für den persönlichen oder familiären Gebrauch des Konsumenten bestimmt sind und nicht im Zusammenhang mit der beruflichen oder gewerblichen Tätigkeit des Konsumenten stehen, unterstehen dem Recht des Staates, in dem der Konsument seinen gewöhnlichen Aufenthalt hat:
 
-- a. wenn der Anbieter die Bestellung in diesem Staat entgegengenommen hat; b. wenn in diesem Staat dem Vertragsabschluss ein Angebot oder eine Werbung vorausgegangen ist und der Konsument in diesem Staat die zum Vertragsabschluss erforderlichen Rechtshandlungen vorgenommen hat, oder
+- a. wenn der Anbieter die Bestellung in diesem Staat entgegengenommen hat;
+- b. wenn in diesem Staat dem Vertragsabschluss ein Angebot oder eine Werbung vorausgegangen ist und der Konsument in diesem Staat die zum Vertragsabschluss erforderlichen Rechtshandlungen vorgenommen hat, oder
 - c. wenn der Anbieter den Konsumenten veranlasst hat, sich ins Ausland zu begeben und seine Bestellung dort abzugeben.
 
 <sup>2</sup> Eine Rechtswahl ist ausgeschlossen.
@@ -1354,7 +1359,7 @@ Die Parteien können nach Eintritt des schädigenden Ereignisses stets vereinbar
 
 ##### 2. Im Besonderen
 
-###### a. Strassen-
+###### a. Strassenverkehrsunfälle
 
 ###### Art. 134 <a id="art-134"></a>
 
@@ -1509,14 +1514,15 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 <sup>2</sup> Eine ausländische Entscheidung wird ferner anerkannt:
 
 - a. wenn sie eine vertragliche Leistung betrifft, im Staat der Erfüllung dieser Leistung ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte;
-- b. wenn sie Ansprüche aus Verträgen mit Konsumenten betrifft und am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten ergangen ist, und die Voraussetzungen von Artikel 120 Absatz 1 erfüllt sind; c. wenn sie Ansprüche aus einem Arbeitsvertrag betrifft, am Arbeits- oder Betriebsort ergangen ist und der Arbeitnehmer seinen Wohnsitz nicht in der Schweiz hatte;
+- b. wenn sie Ansprüche aus Verträgen mit Konsumenten betrifft und am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten ergangen ist, und die Voraussetzungen von Artikel 120 Absatz 1 erfüllt sind;
+- c. wenn sie Ansprüche aus einem Arbeitsvertrag betrifft, am Arbeits- oder Betriebsort ergangen ist und der Arbeitnehmer seinen Wohnsitz nicht in der Schweiz hatte;
 - d. wenn sie Ansprüche aus dem Betrieb einer Niederlassung betrifft und am Sitz dieser Niederlassung ergangen ist;
 - e. wenn sie Ansprüche aus ungerechtfertigter Bereicherung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte, oder
 - f. wenn sie Ansprüche aus unerlaubter Handlung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
-## 9a. Kapitel:[^9a_kapitel_28_trusts-1] Trusts
+## 9a. Kapitel:[^9a_kapitel_30_trusts-1] Trusts
 
-[^9a_kapitel_28_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551). 
+[^9a_kapitel_30_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551). 
 
 ### I. Begriff
 
@@ -1571,7 +1577,8 @@ Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des Haager Übe
 
 <sup>1</sup> Ausländische Entscheidungen in trustrechtlichen Angelegenheiten werden in der Schweiz anerkannt, wenn:
 
-- a. sie von einem nach Artikel 149b Absatz 1 gültig bezeichneten Gericht getroffen worden sind; b. sie im Staat ergangen sind, in dem die beklagte Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder ihre Niederlassung hatte;
+- a. sie von einem nach Artikel 149b Absatz 1 gültig bezeichneten Gericht getroffen worden sind;
+- b. sie im Staat ergangen sind, in dem die beklagte Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder ihre Niederlassung hatte;
 - c. sie im Staat ergangen sind, in dem der Trust seinen Sitz hatte;
 - d. sie im Staat ergangen sind, dessen Recht der Trust untersteht, oder
 - e. sie im Staat anerkannt werden, in dem der Trust seinen Sitz hat, und die beklagte Partei ihren Wohnsitz nicht in der Schweiz hatte.
@@ -1719,7 +1726,7 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 <sup>3</sup> Die Bestimmungen über vorsorgliche Schutzmassnahmen im Falle internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes vom 8. Oktober 1982[^art_163-3] sind vorbehalten.
 
 [^art_163-1]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
-[^art_163-2]: SR 221.301  
+[^art_163-2]: SR 221.301 
 [^art_163-3]: SR 531 
 
 #### 3. Fusion
@@ -1750,7 +1757,7 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 <sup>4</sup> Im Übrigen untersteht die Fusion dem Recht der übernehmenden ausländischen Gesellschaft.
 
 [^art_163b-1]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
-[^art_163b-2]: SR 221.301  
+[^art_163b-2]: SR 221.301 
 
 ##### c. Fusionsvertrag
 
@@ -2029,7 +2036,7 @@ Das Schiedsverfahren ist hängig, sobald eine Partei mit einem Rechtsbegehren de
 
 <sup>2</sup> Ist für die Durchführung des Beweisverfahrens staatliche Rechtshilfe erforderlich, so kann das Schiedsgericht oder eine Partei mit Zustimmung des Schiedsgerichtes den staatlichen Richter am Sitz des Schiedsgerichtes um Mitwirkung ersuchen; dieser wendet sein eigenes Recht an.
 
-#### 4. Weitere Mitwirkung
+#### 4. Weitere Mitwirkung des staatlichen Richters
 
 ##### Art. 185 <a id="art-185"></a>
 
@@ -2083,13 +2090,8 @@ Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilent
 
 <sup>2</sup> Der Entscheid kann nur angefochten werden:
 
-- a. wenn der Einzelschiedsrichter vorschriftswidrig ernannt oder
-
-| das | Schiedsgericht | vorschriftswidrig | zusammengesetzt |
-|---|---|---|---|
-
-wurde; b. wenn sich das Schiedsgericht zu Unrecht für zuständig oder unzuständig erklärt hat;
-
+- a. wenn der Einzelschiedsrichter vorschriftswidrig ernannt oder das Schiedsgericht vorschriftswidrig zusammengesetzt wurde;
+- b. wenn sich das Schiedsgericht zu Unrecht für zuständig oder unzuständig erklärt hat;
 - c. wenn das Schiedsgericht über Streitpunkte entschieden hat, die ihm nicht unterbreitet wurden oder wenn es Rechtsbegehren unbeurteilt gelassen hat;
 - d. wenn der Grundsatz der Gleichbehandlung der Parteien oder der Grundsatz des rechtlichen Gehörs verletzt wurde;
 - e. wenn der Entscheid mit dem Ordre public unvereinbar ist.
@@ -2193,7 +2195,7 @@ Es werden aufgehoben:
 - d. Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^i_aufhebung_des_geltenden_bundesrechts-3];
 - e. Artikel 30 des Bundesgesetzes vom 26. September 1890[^i_aufhebung_des_geltenden_bundesrechts-4] betreffend den Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 - f. Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 1900[^i_aufhebung_des_geltenden_bundesrechts-5] betreffend die gewerblichen Muster und Modelle;
-- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>70</sup> über den Schutz von Pflanzenzüchtungen.
+- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>72</sup> über den Schutz von Pflanzenzüchtungen.
 
 [^i_aufhebung_des_geltenden_bundesrechts-1]: [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1] 
 [^i_aufhebung_des_geltenden_bundesrechts-2]: SR 220 
@@ -2245,15 +2247,15 @@ Art. 85 Bst. c
 
 [^1_bundesrechtspflegegesetz_vom_16_dezemb-1]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1] 
 
-##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195472_betref-1] betreffend die Erfindungspatente
+##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195474_betref-1] betreffend die Erfindungspatente
 
 Art. 75 Abs. 1 Bst. b
 
 …
 
-[^2_bundesgesetz_vom_25_juni_195472_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^2_bundesgesetz_vom_25_juni_195474_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
-##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>73</sup>
+##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>75</sup>
 
 Art. 2 Abs. 2
 
