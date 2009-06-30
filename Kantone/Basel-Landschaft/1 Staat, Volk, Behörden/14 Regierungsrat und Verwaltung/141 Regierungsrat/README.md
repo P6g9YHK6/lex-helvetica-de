@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [141.11](141.11%20Gesch%C3%A4ftsordnung%20des%20Regierungsrates.md) | Geschäftsordnung des Regierungsrates |  | 1993-01-01 | 1993-01-01 |
+| [141.20](141.20%20Verordnung%20f%C3%BCr%20die%20Bewertungskommission.md) | Verordnung für die Bewertungskommission |  | 2009-07-01 | 2009-07-01 |

@@ -17,7 +17,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [150](150%20Gesetz%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Kantons%20%28Personalgesetz%29.md) | Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons | Personalgesetz | 2005-07-01 | 2008-07-01 |
-| [150.1](150.1%20Dekret%20zum%20Personalgesetz%20%28Personaldekret%29.md) | Dekret zum Personalgesetz | Personaldekret | 2005-08-01 | 2008-01-01 |
+| [150.1](150.1%20Dekret%20zum%20Personalgesetz%20%28Personaldekret%29.md) | Dekret zum Personalgesetz | Personaldekret | 2005-08-01 | 2009-07-01 |
 | [150.11](150.11%20Verordnung%20zum%20Personalgesetz%20%28Personalverordnung%29.md) | Verordnung zum Personalgesetz | Personalverordnung | 2005-07-01 | 2009-04-01 |
 | [153.11](153.11%20Verordnung%20zur%20Arbeitszeit.md) | Verordnung zur Arbeitszeit |  | 2004-01-01 | 2009-01-01 |
 | [153.12](153.12%20Verordnung%20%C3%BCber%20die%20Lohnanspr%C3%BCche%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20bei%20Arbeitsunf%C3%A4higkeit%E2%80%A6.md) | Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls |  | 2002-12-01 | 2002-12-01 |
