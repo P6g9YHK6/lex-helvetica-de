@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
+![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
 
 ## Erlasse
 
@@ -82,6 +82,7 @@
 | [790.476](790.476%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTannenboden-Allmet%C2%BB%2C%20Lampenberg.md) | Verordnung über das Naturschutzgebiet «Tannenboden-Allmet», Lampenberg |  | 2009-02-01 | 2009-02-01 |
 | [790.477](790.477%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABDittinger%20Weide%20und%20Dittinger%20Wald%C2%BB%2C%20Dittingen.md) | Verordnung über das Naturschutzgebiet «Dittinger Weide und Dittinger Wald», Dittingen |  | 2009-03-01 | 2009-03-01 |
 | [790.478](790.478%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBogental-Geitenberg%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Bogental-Geitenberg», Lauwil |  | 2009-04-01 | 2009-04-01 |
+| [790.479](790.479%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABNeuligen%C2%BB%2C%20Anwil.md) | Verordnung über das Naturschutzgebiet «Neuligen», Anwil |  | 2009-07-01 | 2009-07-01 |
 | [790.481](790.481%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABEital-Summerholden%C2%BB%2C%20Tecknau%20und%20Wenslingen.md) | Verordnung über das Naturschutzgebiet «Eital-Summerholden», Tecknau und Wenslingen |  | 1997-03-01 | 1997-03-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
