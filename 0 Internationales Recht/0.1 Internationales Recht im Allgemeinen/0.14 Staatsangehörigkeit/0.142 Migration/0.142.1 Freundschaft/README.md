@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 171](https://img.shields.io/badge/Erlasse-171-A3261F)
+![Erlasse: 172](https://img.shields.io/badge/Erlasse-172-A3261F)
 
 ## Bereiche
 
@@ -51,6 +51,7 @@
 | [0.142.111.723](0.142.111.723%20Briefwechsel%20mit%20Belgien%20%C3%BCber%20die%20Niederlassungsbewilligung%20f%C3%BCr%20Angeh%C3%B6rige%20der%20beiden%20Staaten%E2%80%A6%20%281935%29.md) | Briefwechsel vom 30. März 1935 zwischen der Schweiz und Belgien über die Niederlassungsbewilligung für Angehörige der beiden Staaten, die seit fünf Jahren ununterbrochen im anderen Staat wohnen |  | 1935-03-30 | 1935-03-30 ([AS 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
 | [0.142.111.727](0.142.111.727%20Vereinbarung%20%C3%BCber%20die%20Zulassung%20von%20Stagiaires%20mit%20Belgien%20%281935%29.md) | Vereinbarung vom 30. März 1935 über die Zulassung von Stagiaires zwischen der Schweiz und Belgien |  | 1935-03-30 | 1935-03-30 ([AS 1985 1640](https://fedlex.data.admin.ch/eli/oc/1985/1640_1640_1640)) |
 | [0.142.111.729](0.142.111.729%20Abkommen%20mit%20den%20Benelux%20Staaten%20%28das%20K%C3%B6nigreich%20Belgien%2C%20das%20Grossherzogtum%E2%80%A6%20%28mit%20Prot.%20und%20Anh%C3%A4ngen%29.md) | Abkommen vom 12. Dezember 2003 zwischen der Schweizerischen Eidgenossenschaft und den Benelux Staaten (das Königreich Belgien, das Grossherzogtum Luxemburg und das Königreich der Niederlande) über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Prot. und Anhängen) |  | 2007-03-01 | 2007-03-01 ([AS 2007 1877](https://fedlex.data.admin.ch/eli/oc/2007/270)) |
+| [0.142.111.912](0.142.111.912%20Abkommen%20mit%20Bosnien%20und%20Herzegowina%20%C3%BCber%20die%20Erleichterung%20der%20Visaerteilung%20%282008%29.md) | Abkommen vom 3. November 2008 zwischen der Schweiz und Bosnien und Herzegowina über die Erleichterung der Visaerteilung |  | 2009-07-01 | 2009-07-01 ([AS 2009 3595](https://fedlex.data.admin.ch/eli/oc/2009/451)) |
 | [0.142.112.142](0.142.112.142%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%282003%29.md) | Abkommen vom 30. Oktober 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über die gegenseitige Aufhebung der Visumpflicht (mit Anhang) |  | 2003-11-29 | 2003-11-29 ([AS 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.142.1](0.142.112.142.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281994%29.md) | Abkommen vom 18. Juli 1994 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Bulgarien über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1994-09-01 | 2003-11-29 ([AS 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.147](0.142.112.147%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281995%29.md) | Abkommen vom 5. April 1995 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Bulgarien über den Austausch von Stagiaires |  | 1995-07-10 | 2002-01-07 ([AS 2003 2500](https://fedlex.data.admin.ch/eli/oc/2003/376)) |
