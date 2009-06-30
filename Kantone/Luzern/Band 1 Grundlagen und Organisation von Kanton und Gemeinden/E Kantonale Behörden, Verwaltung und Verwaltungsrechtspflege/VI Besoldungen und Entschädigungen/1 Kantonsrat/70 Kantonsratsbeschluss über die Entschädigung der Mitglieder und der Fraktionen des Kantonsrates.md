@@ -3,61 +3,62 @@ canton: "LU"
 nr: "70"
 title: "Kantonsratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates"
 link: "https://srl.lu.ch/app/de/texts_of_law/70"
-version_date: "2008-08-01"
+version_date: "2009-07-01"
 type: "Anderes"
 adopted: "2025-09-08"
 in_force_since: "2004-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 70 Grossratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates 
+# Kantonsratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates
 
-## vom 19. Januar 2004* (Stand 1. August 2008)
+vom 25.05.2009 (Stand 01.07.2009)
 
-Der Grosse Rat des Kantons Luzern,
+Der Kantonsrat des Kantons Luzern,
 
-gestützt auf § 87 des Grossratsgesetzes vom 28. Juni 1976[^vom_19_januar_2004_stand_1_august_2008-1] nach Einsicht in die Botschaft des Regierungsrates vom 4. November 2003
+gestützt auf § 87 des Kantonsratsgesetzes vom 28. Juni 1976[^preamble-1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 9. April 2009[^preamble-2],
 
 beschliesst:
 
-[^vom_19_januar_2004_stand_1_august_2008-1]: SRL Nr. 30
+[^preamble-1]: SRL Nr. [30](https://srl.lu.ch/data/30/de)
+[^preamble-2]: KR 2009 882
 
-### , 2 ,
+## § 1 Grundentschädigung und Sitzungsgelder für die Teilnahme an Rats- und sonstigen Sitzungen <a id="art-1"></a>
 
-#### § 1 <a id="art-1"></a>
+<sup>1</sup> Die Mitglieder des Kantonsrates erhalten eine jährliche Grundentschädigung von 6000 Franken. Sie wird jährlich an die lineare Entwicklung der Löhne des Staatspersonals angepasst.
 
-Grundentschädigung und Sitzungsgelder für die Teilnahme n Rats- und sonstigen Sitzungen
+<sup>2</sup> Für die Teilnahme an den Ratssitzungen sowie an den Sitzungen der Geschäftsleitung, des Büros, der Kommissionen und der Fraktionen wird den Ratsmitgliedern ein Sitzungsgeld von 150 Franken pro Halbtag ausgerichtet. Die Teilnahme an einer zusätzlichen Abendsitzung wird mit 75 Franken entschädigt.
 
-<sup>1</sup> Die Mitglieder des Kantonsrates[^art_1-1]  erhalten eine jährliche Grundentschädigung von 4000 Franken. Sie wird jährlich an die lineare Entwicklung der Löhne des Staatspersonals angepasst.
+## § 2 Zulagen für Rats-, Fraktions- und Kommissionspräsidentinnen und -präsidenten <a id="art-2"></a>
 
-<sup>2</sup> Für die Teilnahme an den Ratssitzungen sowie an den Sitzungen der Geschäftsleitung, des Büros, der Kommissionen und der Fraktionen wird den Ratsmitgliedern ein Sitzungsgeld von 100 Franken pro Halbtag ausgerichtet. Die Teilnahme an einer zusätzlichen Abendsitzung wird mit 50 Franken entschädigt.
+<sup>1</sup> Die Präsidentin oder der Präsident des Kantonsrates erhält eine Grundentschädigung von 12 000 Franken.
 
-[^art_1-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 2 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+<sup>2</sup> Die Präsidentinnen und Präsidenten der Fraktionen erhalten eine Grundentschädigung von 9000 Franken.
 
-#### § 2 <a id="art-2"></a>
+<sup>3</sup> Die Präsidentinnen und Präsidenten der ständigen Kommissionen mit Ausnahme der Redaktionskommission erhalten eine Grundentschädigung von 8000 Franken, der Präsident oder die Präsidentin der Redaktionskommission eine solche von 7000 Franken.
 
-2
+<sup>4</sup> Die Präsidentinnen und Präsidenten von Spezialkommissionen erhalten das doppelte Sitzungsgeld pro Sitzungshalbtag.
 
-### Reisespesenvergütung
-
-#### § 3 <a id="art-3"></a>
+## § 3 Reisespesenvergütung <a id="art-3"></a>
 
 <sup>1</sup> Die Ratsmitglieder erhalten pro Sitzungstag eine Reisespesenvergütung von 65 Rappen pro Kilometer für die Fahrt vom Wohnort nach Luzern und zurück, unabhängig davon, wo die Sitzung stattfindet. Massgebend für die Kilometerberechnung ist der amtliche Distanzanzeiger.
 
 <sup>2</sup> Die Reisespesenvergütung beträgt mindestens 25 Franken pro Sitzungstag.
 
-### Fraktionsentschädigung
+## § 4 Fraktionsentschädigung <a id="art-4"></a>
 
-#### § 4 <a id="art-4"></a>
+<sup>1</sup> Jede Fraktion erhält jährlich einen Grundbeitrag von 15 000 Franken sowie einen Zusatzbeitrag von 1000 Franken pro Mitglied. Ratsmitglieder, die keiner Fraktion angehören, erhalten einen jährlichen Beitrag von 1000 Franken.
 
-Jede Fraktion erhält jährlich einen Grundbeitrag von 12 000 Franken sowie einen Zusatzbeitrag von 1000 Franken pro Mitglied. Ratsmitglieder, die keiner Fraktion angehören, erhalten einen jährlichen Beitrag von 1000 Franken.
+## § 5 Aufhebung eines Erlasses <a id="art-5"></a>
 
-### Aufhebung eines Erlasses wird aufgehoben.
+<sup>1</sup> Der Grossratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom 19. Januar 2004[^art_5-1] wird aufgehoben.
 
-#### § 5 <a id="art-5"></a>
+[^art_5-1]: G 2004 24 (SRL Nr. 70)
 
-Der Grossratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom 14. Juni 1999[^art_5-1]
+## § 6 Inkrafttreten <a id="art-6"></a>
 
-[^art_5-1]: G 1999 252 (SRL Nr. 70)
+<sup>1</sup> Der Kantonsratsbeschluss tritt am 1. Juli 2009 in Kraft. Er ist zu veröffentlichen.
 
-#### § 6 <a id="art-6"></a>
+K 2009 1475 | G 2009 175
