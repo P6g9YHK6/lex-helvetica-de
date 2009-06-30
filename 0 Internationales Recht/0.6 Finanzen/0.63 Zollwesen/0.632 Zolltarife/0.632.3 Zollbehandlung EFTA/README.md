@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.632.311.181](0.632.311.181%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20den%20SACU-Staaten%20%282006%29.md) | Freihandelsabkommen vom 7. August 2006 zwischen den EFTA-Staaten und den SACU-Staaten (mit Anhängen) |  | 2008-05-01 | 2008-05-01 ([AS 2008 2309](https://fedlex.data.admin.ch/eli/oc/2008/336)) |
 | [0.632.311.181.1](0.632.311.181.1%20Landwirtschaftsabkommen%20mit%20den%20SACU-Staaten%20%282006%29.md) | Landwirtschaftsabkommen vom 7. August 2006 zwischen der Schweiz und den SACU-Staaten (mit Anhängen) |  | 2008-05-01 | 2008-05-01 ([AS 2008 2333](https://fedlex.data.admin.ch/eli/oc/2008/338)) |
 | [0.632.312.32](0.632.312.32%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Kanada%20%28mit%20Verst%C3%A4ndigungsprotokoll%20und%20Anh%C3%A4ngen%29.md) | Freihandelsabkommen vom 26. Januar 2008 zwischen den EFTA-Staaten und Kanada (mit Verständigungsprotokoll und Anhängen) |  | 2009-07-01 | 2009-07-01 ([AS 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
+| [0.632.312.321](0.632.312.321%20Landwirtschaftsabkommen%20mit%20Kanada%20%282008%29.md) | Landwirtschaftsabkommen vom 26. Januar 2008 zwischen der Schweiz und Kanada (mit Anhängen) |  | 2009-07-01 | 2009-07-01 ([AS 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
 | [0.632.312.451](0.632.312.451%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Republik%20Chile%20%282003%29.md) | Freihandelsabkommen vom 26. Juni 2003 zwischen den EFTA-Staaten und der Republik Chile (mit Anhängen) |  | 2004-12-01 | 2004-12-01 ([AS 2005 789](https://fedlex.data.admin.ch/eli/oc/2005/99)) |
 | [0.632.312.451.1](0.632.312.451.1%20Zusatzabkommen%20vom%20%C3%BCber%20den%20Handel%20mit%20landwirtschaftlichen%20Erzeugnissen%20mit%20der%20Republik%20Chile%20%282003%29.md) | Zusatzabkommen vom vom 26. Juni 2003 über den Handel mit landwirtschaftlichen Erzeugnissen zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile (mit Anhängen) |  | 2004-12-01 | 2004-12-01 ([AS 2005 787](https://fedlex.data.admin.ch/eli/oc/2005/98)) |
 | [0.632.312.811](0.632.312.811%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Republik%20Korea%20digungsprotokoll%29%20%282005%29.md) | Freihandelsabkommen vom 15. Dezember 2005 zwischen den EFTA-Staaten und der Republik Korea (mit Anhängen und Verständigungsprotokoll) |  | 2006-09-01 | 2006-09-01 ([AS 2006 3731](https://fedlex.data.admin.ch/eli/oc/2006/571)) |
