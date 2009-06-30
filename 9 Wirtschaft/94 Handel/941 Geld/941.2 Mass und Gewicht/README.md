@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [941.212](941.212%20Verordnung%20des%20EJPD%20%C3%BCber%20Messanlagen%20und%20Messmittel%20f%C3%BCr%20Fl%C3%BCssigkeiten%20ausser%20Wasser%20%28VFlaW%29.md) | Verordnung des EJPD vom 19. März 2006 über Messanlagen und Messmittel für Flüssigkeiten ausser Wasser (VFlaW) | VFlaW | 2006-10-30 | 2006-10-30 ([AS 2006 1533](https://fedlex.data.admin.ch/eli/oc/2006/247)) |
 | [941.213](941.213%20Verordnung%20des%20EJPD%20%C3%BCber%20nichtselbstt%C3%A4tige%20Waagen%20%28NSWV%29.md) | Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (NSWV) |  | 2004-05-01 | 2006-10-30 ([AS 2006 4189](https://fedlex.data.admin.ch/eli/oc/2006/625)) |
 | [941.214](941.214%20Verordnung%20des%20EJPD%20%C3%BCber%20selbstt%C3%A4tige%20Waagen%20%28SWV%29.md) | Verordnung des EJPD vom 19. März 2006 über selbsttätige Waagen (SWV) |  | 2006-10-30 | 2006-10-30 ([AS 2006 1545](https://fedlex.data.admin.ch/eli/oc/2006/248)) |
+| [941.215](941.215%20Verordnung%20des%20EJPD%20%C3%BCber%20Radonmessmittel.md) | Verordnung des EJPD vom 29. November 2008 über Radonmessmittel |  | 2009-07-01 | 2009-07-01 ([AS 2009 179](https://fedlex.data.admin.ch/eli/oc/2009/28)) |
 | [941.221.2](941.221.2%20Verordnung%20des%20EJPD%20%C3%BCber%20Gewichtst%C3%BCcke.md) | Verordnung des EJPD vom 15. August 1986 über Gewichtstücke |  | 1987-01-01 | 2006-10-30 ([AS 2006 4193](https://fedlex.data.admin.ch/eli/oc/2006/626)) |
 | [941.231](941.231%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20f%C3%BCr%20thermische%20Energie%20%282006%29.md) | Verordnung des EJPD vom 19. März 2006 über Messmittel für thermische Energie |  | 2006-10-30 | 2006-10-30 ([AS 2006 1569](https://fedlex.data.admin.ch/eli/oc/2006/249)) |
 | [941.241](941.241%20Verordnung%20des%20EJPD%20%C3%BCber%20Gasmengenmessmittel.md) | Verordnung des EJPD vom 19. März 2006 über Gasmengenmessmittel |  | 2006-10-30 | 2006-10-30 ([AS 2006 1591](https://fedlex.data.admin.ch/eli/oc/2006/250)) |
