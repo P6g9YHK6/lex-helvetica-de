@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2009-01-01"
+version_date: "2009-07-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 621 Steuerverordnung 
 
-## vom 12. Dezember 2000* (Stand 1. Januar 2009)
+## vom 12. Dezember 2000* (Stand 1. Juli 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_1_januar_2009-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_1_januar_2009-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_1_januar_2009-3],[^vom_12_dezember_2000_stand_1_januar_2009-4] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_1_juli_2009-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_1_juli_2009-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_1_juli_2009-3],[^vom_12_dezember_2000_stand_1_juli_2009-4] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2000_stand_1_januar_2009-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_dezember_2000_stand_1_januar_2009-2]: SRL Nr. 645
-[^vom_12_dezember_2000_stand_1_januar_2009-3]: SRL Nr. 647
-[^vom_12_dezember_2000_stand_1_januar_2009-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
+[^vom_12_dezember_2000_stand_1_juli_2009-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_dezember_2000_stand_1_juli_2009-2]: SRL Nr. 645
+[^vom_12_dezember_2000_stand_1_juli_2009-3]: SRL Nr. 647
+[^vom_12_dezember_2000_stand_1_juli_2009-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
 
 ## A. Staatssteuern
 
@@ -356,11 +356,14 @@ Teilweise einbringliche Beträge Nur teilweise eingebrachte Steuerbeträge sind 
 
 ### § 41 Erlassbehörde <a id="art-41"></a>
 
-<sup>1</sup> Die Zuständigkeit der Erlassbehörde richtet sich nach dem Betrag des anbegehrten Erlasses. Über Gesuche um Erlass von Steuern entscheidet a. bis 5000 Franken die Einwohnergemeinde, b. bei mehr als 5000 Franken die Dienststelle Steuern des Kantons , c. bei mehr als 20000 Franken das Finanzdepartement.
+<sup>1</sup> Die Zuständigkeit der Erlassbehörde richtet sich nach dem Betrag des anbegehrten Erlasses, welcher sich aus Staats- und Gemeindesteuern, Bussen, Mahngebühren und Verfahrenskosten ohne Zinsen summiert. Über Erlassgesuche entscheidet a. bis 5000 Franken die Einwohnergemeinde, b. bei mehr als 5000 Franken die Dienststelle Steuern des Kantons, c. bei mehr als 25000 Franken das Finanzdepartement.[^art_41-1]
 
-<sup>2</sup> Wird ein Gesuch um Erlass von Staats- und Gemeindesteuern für mehrere Steuerperioden gestellt, richtet sich die Zuständigkeit nach den auf die einzelnen Steuerperioden entfallenden Beträgen ohne Zinsen. Sind nach Absatz 1 verschiedene Erlassbehörden zuständig, entscheidet die nach dem höchsten Betrag einer Steuerperiode zuständige Behörde über das Gesuch.
+<sup>2</sup> Wird ein Erlassgesuch für mehrere Steuerperioden gestellt, richtet sich die Zuständigkeit nach den auf die einzelnen Steuerperioden entfallenden Beträgen ohne Zinsen. Sind nach Absatz 1 verschiedene Erlassbehörden zuständig, entscheidet die nach dem höchsten Betrag einer Steuerperiode zuständige Behörde über das Gesuch.[^art_41-2]
 
 <sup>3</sup> Die Dienststelle Steuern des Kantons entscheidet abweichend von Absatz 1a über Erlassgesuche von juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft sowie über Gesuche um Erlass der Quellensteuer mit Ausnahme der Quellensteuer nach § 110 StG.
+
+[^art_41-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. Juli 2009 (G 2009 201).
+[^art_41-2]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. Juli 2009 (G 2009 201).
 
 ### § 42 Erlassentscheid <a id="art-42"></a>
 
@@ -481,9 +484,9 @@ g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953[
 [^art_53-9]: SRL Nr. 875
 [^art_53-10]: SRL Nr. 892a
 
-## ...[^44-1]
+## ...[^46-1]
 
-[^44-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
+[^46-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
 
 ### § 54[^art_54-1] <a id="art-54"></a>
 
