@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2009-01-01"
+version_date: "2009-07-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 621 Steuerverordnung 
 
-## vom 12. Dezember 2000* (Stand 1. Januar 2009)
+## vom 12. Dezember 2000* (Stand 1. Juli 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_1_januar_2009-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_1_januar_2009-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_1_januar_2009-3],[^vom_12_dezember_2000_stand_1_januar_2009-4] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_1_juli_2009-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_1_juli_2009-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_1_juli_2009-3],[^vom_12_dezember_2000_stand_1_juli_2009-4] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2000_stand_1_januar_2009-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_dezember_2000_stand_1_januar_2009-2]: SRL Nr. 645
-[^vom_12_dezember_2000_stand_1_januar_2009-3]: SRL Nr. 647
-[^vom_12_dezember_2000_stand_1_januar_2009-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
+[^vom_12_dezember_2000_stand_1_juli_2009-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_dezember_2000_stand_1_juli_2009-2]: SRL Nr. 645
+[^vom_12_dezember_2000_stand_1_juli_2009-3]: SRL Nr. 647
+[^vom_12_dezember_2000_stand_1_juli_2009-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
 
 ## A. Staatssteuern
 
@@ -136,7 +136,7 @@ Pauschale für Liegenschaftsunterhaltskosten
 
 #### Behinderungsbedingte Kosten
 
-#### 13 entstehen, soweit sie nicht durch Dritte
+#### entstehen, soweit sie nicht durch Dritte 13
 
 ##### § 12a[^art_12a-1] <a id="art-12a"></a>
 
@@ -400,13 +400,17 @@ Nur teilweise eingebrachte Steuerbeträge sind auf den Staat und die anspruchsbe
 
 ### Erlassbehörde
 
+### 28
+
 #### § 41 <a id="art-41"></a>
 
-<sup>1</sup> Die Zuständigkeit der Erlassbehörde richtet sich nach dem Betrag des anbegehrten Erlasses. Über Gesuche um Erlass von Steuern entscheidet a. bis 5000 Franken die Einwohnergemeinde, b. bei mehr als 5000 Franken die Dienststelle Steuern des Kantons , c. bei mehr als 20000 Franken das Finanzdepartement.
+<sup>1</sup> Die Zuständigkeit der Erlassbehörde richtet sich nach dem Betrag des anbegehrten Erlasses, welcher sich aus Staats- und Gemeindesteuern, Bussen, Mahngebühren und Verfahrenskosten ohne Zinsen summiert. Über Erlassgesuche entscheidet a. bis 5000 Franken die Einwohnergemeinde, b. bei mehr als 5000 Franken die Dienststelle Steuern des Kantons, c. bei mehr als 25000 Franken das Finanzdepartement.[^art_41-1]
 
-<sup>2</sup> Wird ein Gesuch um Erlass von Staats- und Gemeindesteuern für mehrere Steuerperioden gestellt, richtet sich die Zuständigkeit nach den auf die einzelnen Steuerperioden entfallenden Beträgen ohne Zinsen. Sind nach Absatz 1 verschiedene Erlassbehörden zuständig, entscheidet die nach dem höchsten Betrag einer Steuerperiode zuständige Behörde über das Gesuch.
+<sup>2</sup> Wird ein Erlassgesuch für mehrere Steuerperioden gestellt, richtet sich die Zuständigkeit nach den auf die einzelnen Steuerperioden entfallenden Beträgen ohne Zinsen. Sind nach Absatz 1 verschiedene Erlassbehörden zuständig, entscheidet die nach dem höchsten Betrag einer Steuerperiode zuständige Behörde über das Gesuch.
 
 <sup>3</sup> Die Dienststelle Steuern des Kantons entscheidet abweichend von Absatz 1a über Erlassgesuche von juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft sowie über Gesuche um Erlass der Quellensteuer mit Ausnahme der Quellensteuer nach § 110 StG.
+
+[^art_41-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. Juli 2009 (G 2009 201).
 
 #### § 42 <a id="art-42"></a>
 
@@ -504,59 +508,65 @@ Zuständigkeit
 
 17
 
-d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975<sup>30</sup> , e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961 ,
+d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975<sup>32</sup> , e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961 <sup>33</sup> , f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
 
-<sup>31</sup>
+- 9. September 1986 <sup>34</sup> ,
 
-f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
+g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953 .
 
-- 9. September 1986 ,
-
-<sup>32</sup>
-
-g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953 <sup>33</sup> .
+<sup>35</sup>
 
 ### § 53 <a id="art-53"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang<sup>34</sup>  geändert: a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965 <sup>35</sup> , b. Verordnung zum Stipendiengesetz vom 4. September 1992 ,
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang<sup>36</sup>  geändert: a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965 ,
 
-<sup>36</sup>
+<sup>37</sup>
 
-c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967 <sup>37</sup> , d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908 <sup>38</sup> , e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994 <sup>39</sup> , f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995 <sup>40</sup> , g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 <sup>41</sup> , h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996 <sup>42</sup> , i. Sozialhilfeverordnung vom 13. Juli 1990 .
+b. Verordnung zum Stipendiengesetz vom 4. September 1992 <sup>38</sup> , c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967 <sup>39</sup> , d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908 ,
+
+<sup>40</sup>
+
+e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994 ,
+
+<sup>41</sup>
+
+f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995 <sup>42</sup> , g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 ,
 
 <sup>43</sup>
 
-<sup>30</sup> <sup>G 1975 58 (SRL Nr. 621)</sup>
+h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996 <sup>44</sup> , i. Sozialhilfeverordnung vom 13. Juli 1990 <sup>45</sup> .
 
-<sup>31</sup> <sup>V XVI 140 (SRL Nr. 623)</sup>
+<sup>32</sup> <sup>G 1975 58 (SRL Nr. 621)</sup>
 
-<sup>32</sup> <sup>G 1986 154 (SRL Nr. 647a)</sup>
+<sup>33</sup> <sup>V XVI 140 (SRL Nr. 623)</sup>
 
-<sup>33</sup> <sup>V XIV 900 (SRL Nr. 661)</sup>
+<sup>34</sup> <sup>G 1986 154 (SRL Nr. 647a)</sup>
 
-<sup>34</sup> <sup>Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuer-</sup> verordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
+<sup>35</sup> <sup>V XIV 900 (SRL Nr. 661)</sup>
 
-<sup>35</sup> <sup>SRL Nr. 210</sup>
+<sup>36</sup> <sup>Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerver-</sup> ordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
 
-<sup>36</sup> <sup>SRL Nr. 575a</sup>
+<sup>37</sup> <sup>SRL Nr. 210</sup>
 
-<sup>37</sup> <sup>SRL Nr. 627</sup>
+<sup>38</sup> <sup>SRL Nr. 575a</sup>
 
-<sup>38</sup> <sup>SRL Nr. 631</sup>
+<sup>39</sup> <sup>SRL Nr. 627</sup>
 
-<sup>39</sup> <sup>SRL Nr. 665</sup>
+<sup>40</sup> <sup>SRL Nr. 631</sup>
 
-<sup>40</sup> <sup>SRL Nr. 688</sup>
+<sup>41</sup> <sup>SRL Nr. 665</sup>
 
-<sup>41</sup> <sup>SRL Nr. 866a</sup>
+<sup>42</sup> <sup>SRL Nr. 688</sup>
 
-<sup>42</sup> <sup>SRL Nr. 875</sup>
+<sup>43</sup> <sup>SRL Nr. 866a</sup>
 
-<sup>43</sup> <sup>SRL Nr. 892a</sup> 18
+<sup>44</sup> <sup>SRL Nr. 875</sup>
 
-## ...[^44-1]
+<sup>45</sup> <sup>SRL Nr. 892a</sup> 18
 
-[^44-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
+## ...[^46-1]
+
+[^46-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
 
 ### § 54 [^art_54-1] <a id="art-54"></a>
 
