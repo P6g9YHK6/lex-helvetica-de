@@ -4,20 +4,16 @@ nr: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 short: "Landratsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/131"
-version_date: "2002-07-01"
+version_date: "2009-07-01"
 type: "Gesetz"
 adopted: "1994-11-21"
 in_force_since: "2002-07-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+Erlasstitel: Landratsgesetz
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Erlasstitel Landratsgesetz
-
-SGS-Nr. 131
+SGS-Nr.
 
 GS-Nr. 32.131
 
@@ -25,10 +21,15 @@ Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
 
 In Kraft seit 1. Juli 1995
 
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 10.12.2008 | 36.1117 | 01.07.2009 | LRV 2008-052 |
 | 07.02.2002 | 34.514 | 01.07.2002 | LRV 2001/295 |
 | 20.09.2001 | 34.328 | 01.01.2002 | LRV 2001/182 |
 | 22.02.2001 | 34.181 | 01.04.2002 | LRV 2000/090 |
@@ -286,11 +287,11 @@ c.[^art_20-2] unter Mitteilung an das Präsidium des Kantonsgerichts weitere Mit
 
 ### § 21 Auskünfte und Aktenherausgabe <a id="art-21"></a>
 
-<sup>1</sup> Die Mitglieder des Regierungsrats haben den Kommissionen alle Auskünfte zu erteilen und die Akten herauszugeben, die sie für die Erfüllung ihrer Aufgaben benötigen. 7
+<sup>1</sup> Die Mitglieder des Regierungsrats haben den Kommissionen alle Auskünfte zu erteilen und die Akten herauszugeben, die sie für die Erfüllung ihrer Aufgaben benötigen.
 
-Für Angelegenheiten im Bereich der Justizverwaltung obliegt diese Verpflichtung den Präsidentinnen und Präsidenten des Kantonsgerichts.[^art_21-1]
+<sup>2</sup> Für Angelegenheiten im Bereich der Justizverwaltung obliegt diese Verpflichtung den Präsidentinnen und Präsidenten des Kantonsgerichts.[^art_21-1] 7
 
-<sup>3</sup> Bestehen Meinungsverschiedenheiten über die Pflicht zur Auskunftserteilung oder zur Herausgabe von Akten, so entscheidet das Büro nach Anhören des Regierungsrats beziehungsweise des zuständigen Gerichts. Die Anrufung des Büros steht auch den einzelnen Kommissionsmitgliedern zu.
+Bestehen Meinungsverschiedenheiten über die Pflicht zur Auskunftserteilung oder zur Herausgabe von Akten, so entscheidet das Büro nach Anhören des Regierungsrats beziehungsweise des zuständigen Gerichts. Die Anrufung des Büros steht auch den einzelnen Kommissionsmitgliedern zu.
 
 [^art_21-1]: Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 
@@ -378,9 +379,11 @@ e. sie berät die Ratsmitglieder, insbesondere den Ratspräsidenten oder die Rat
 
 <sup>2</sup> Der Rechtsdienst stellt dem Regierungsrat Kopien seiner Berichte zu.
 
-### § 32 Finanzkontrolle <a id="art-32"></a>
+### § 32[^art_32-1] Finanzkontrolle <a id="art-32"></a>
 
-Die Finanzkontrolle steht dem Landrat und seinen Kommissionen gemäss den Bestimmungen des Finanzhaushaltsgesetzes zur Verfügung.
+Die Finanzkontrolle steht dem Landrat und seinen Kommissionen gemäss den Bestimmungen des Finanzkontrollgesetzes zur Verfügung.
+
+[^art_32-1]: Fassung vom 10. Dezember 2008 (GS 36.1124), in Kraft seit 1. Juli 2009.
 
 ### § 33 Aufträge an auswärtige Sachverständige <a id="art-33"></a>
 
@@ -519,13 +522,15 @@ c. an den Regierungsrat zurückweisen.
 
 <sup>1</sup> Der Regierungsrat, die Gerichte, der Ombudsman und die selbständigen Verwaltungsbetriebe berichten dem Landrat jährlich im Amtsbericht über ihre Tätigkeit.
 
-<sup>2</sup> Der Landrat genehmigt die Amtsberichte (§ 67 Absatz 1 Buchstabe a KV). 13
+<sup>2</sup> Der Landrat genehmigt die Amtsberichte (§ 67 Absatz 1 Buchstabe a KV).
 
 ## IV. Petitionen
 
 ### § 47 Begriff <a id="art-47"></a>
 
-Als Petition wird die Eingabe von Behörden oder Privatpersonen an den Landrat behandelt, die bestimmte Begehren, Bitten, Anregungen oder Beanstandungen enthält und keine besondere Rechtsform aufweist.
+Als Petition wird die Eingabe von Behörden oder Privatpersonen an den Landrat 13
+
+behandelt, die bestimmte Begehren, Bitten, Anregungen oder Beanstandungen enthält und keine besondere Rechtsform aufweist.
 
 ### § 48 Weiterleitung oder Beantwortung von Petitionen durch die zuständige Kommission oder das Büro <a id="art-48"></a>
 
