@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [160](160%20Gesetz%20%C3%BCber%20den%20Ombudsman%20%28Ombudsgesetz%29.md) | Gesetz über den Ombudsman | Ombudsgesetz | 2002-04-01 | 2002-04-01 |
+| [160](160%20Gesetz%20%C3%BCber%20den%20Ombudsman%20%28Ombudsgesetz%29.md) | Gesetz über den Ombudsman | Ombudsgesetz | 2002-04-01 | 2009-07-01 |
 | [162](162%20Gesetz%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20%28Datenschutzgesetz%29.md) | Gesetz über den Schutz von Personendaten | Datenschutzgesetz | 1998-04-01 | 2009-01-01 |
 | [162.11](162.11%20Verordnung%20zum%20Datenschutzgesetz.md) | Verordnung zum Datenschutzgesetz | Informations- und Datenschutzverordnung, IDV | 1995-10-01 | 2009-01-01 |
 | [162.51](162.51%20Verordnung%20%C3%BCber%20die%20Informationssicherheit%20%28VIS%29.md) | Verordnung über die Informationssicherheit | VIS | 2008-06-30 | 2008-06-30 |
