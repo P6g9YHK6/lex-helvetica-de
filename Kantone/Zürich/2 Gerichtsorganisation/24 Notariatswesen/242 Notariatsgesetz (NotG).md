@@ -4,7 +4,7 @@ nr: "242"
 title: "Notariatsgesetz"
 short: "NotG"
 link: "https://www.lexfind.ch/fe/de/tol/22438"
-version_date: "2008-01-01"
+version_date: "2009-07-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -52,21 +52,21 @@ d. weitere Aufgaben, die das Gesetz oder eine vom Gesetz ermächtigte Behörde d
 
 ### Stellvertretung
 
-### Örtliche Zuständigkeit
-
 #### § 3. <a id="art-3"></a>
 
 <sup>1</sup> Das Obergericht bezeichnet für jedes Notariat ein benachbartes Notariat als stellvertretendes Amt.
 
 <sup>2</sup> Das Obergericht kann die Stellvertretung anders ordnen, insbesondere bei längerdauernder Verhinderung oder bei Tod eines Notars sowie bei vorübergehender Überlastung eines Notariats.
 
-### Besondere Zuständigkeit
+### Örtliche Zuständigkeit
 
 #### § 4. <a id="art-4"></a>
 
 <sup>1</sup> Die örtliche Zuständigkeit der Notariate richtet sich nach den für die Erfüllung der betreffenden Aufgabe massgebenden Bestimmungen.
 
 <sup>2</sup> Der Kantonsrat regelt die Zuständigkeit, wenn sie nicht nach Abs. 1 bestimmt ist.
+
+### Besondere Zuständigkeit
 
 #### § 5. <a id="art-5"></a>
 
@@ -140,8 +140,6 @@ Der Notar wird von den Stimmberechtigten des Notariatskreises aus den Bewerbern 
 
 ### Notar- Stellvertreter
 
-### Beamte und Angestellte mit erweiterten Befugnissen
-
 #### § 12. <a id="art-12"></a>
 
 <sup>1</sup> Das Obergericht bewilligt den Notariaten die erforderlichen Notar-Stellvertreter.
@@ -151,6 +149,8 @@ Der Notar wird von den Stimmberechtigten des Notariatskreises aus den Bewerbern 
 <sup>3</sup> Der Notar-Stellvertreter ist befugt, alle einem Notar obliegenden Amtshandlungen vorzunehmen. Seine Verfügungen sind solchen des Notars gleichgestellt.
 
 [^art_12-1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+
+### Beamte und Angestellte mit erweiterten Befugnissen
 
 ### a. Im Beurkundungswesen
 
@@ -212,8 +212,6 @@ Die Anstellung der Notar-Stellvertreter und der übrigen Mitarbeiter erfolgt auf
 
 [^art_19-1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 
-### Unerlaubte Tätigkeiten
-
 #### § 20. <a id="art-20"></a>
 
 <sup>1</sup> Der Notar darf keine Amtshandlung vornehmen, wenn von der Sache betroffen sind:
@@ -233,6 +231,8 @@ f. eine juristische Person, sofern er einem ihrer Organe angehört oder an ihr f
 <sup>3</sup> In allen Fällen, in denen der Notar im Ausstand ist, dürfen auch seine Mitarbeiter nicht tätig sein.
 
 [^art_20-1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+
+### Unerlaubte Tätigkeiten
 
 #### § 21. <a id="art-21"></a>
 
@@ -266,36 +266,47 @@ Ordnungsstrafen gemäss Art. 14 Abs. 2 SchKG[^art_22-2] und Art. 957 Abs. 2 ZGB
 
 ### Handänderungen und Pfandrechte
 
-#### § 25. <a id="art-25"></a>
+#### § 25.[^art_25-1] <a id="art-25"></a>
 
-<sup>1</sup> Bei Eigentumsänderungen und Errichtung oder Erhöhung von Grundpfandrechten werden für die Beurkundung eine Gebühr von 1‰ und für den Grundbucheintrag eine Gebühr von 2[^art_25-1]/[^art_25-2]‰ des Verkehrswerts oder der Pfandsumme erhoben.
+<sup>1</sup> Die Gebühr für die öffentliche Beurkundung beträgt
 
-<sup>2</sup> Der Kantonsrat setzt Mindestansätze fest.
+a. bei Eigentumsänderungen 1‰ des Verkehrswertes,
 
-<sup>3</sup> Für Errichtung und Erhöhung von Grundpfandrechten bei gleichzeitiger Löschung oder Teillöschung solcher Rechte zu Lasten des gleichen Pfandes setzt der Kantonsrat ermässigte Gebühren fest.
+b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1‰ der Pfandsumme.
 
-<sup>4</sup> Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
+<sup>2</sup> Die Gebühr für den Grundbucheintrag beträgt
 
-[^art_25-1]: OS 49, 423.
-[^art_25-2]: LS 175.2.
+a. bei Eigentumsänderungen 1½‰ des Verkehrswertes,
 
-### Gesellschaftsrecht
+b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1½‰ der Pfandsumme.
+
+<sup>3</sup> Der Kantonsrat setzt Mindestansätze fest.
+
+<sup>4</sup> Für die Errichtung und Erhöhung von Grundpfandrechten wird, soweit gleichzeitig solche Rechte zulasten desselben Pfandes gelöscht werden, nur eine Kanzleigebühr erhoben. Im übersteigenden Betrag wird die Promillegebühr gemäss Abs. 1 und 2 erhoben.
+
+<sup>5</sup> Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
+
+[^art_25-1]: Fassung gemäss G vom 9. März 2009 (OS 64, 278; ABl 2008, 1188). In Kraft seit 1. Juli 2009.
+
+### Gründung und Kapitalerhöhung im Gesellschaftsrecht
 
 #### § 26. <a id="art-26"></a>
 
-<sup>1</sup> Für die öffentliche Beurkundung der Gründung einer Handelsgesellschaft oder der Erhöhung ihres Kapitals sowie der Abtretung von Anteilsrechten an einer solchen Gesellschaft wird eine Gebühr von 1‰ des Kapitals, des Erhöhungs- oder des abgetretenen Anteilsbetrages erhoben. Ist bei Abtretungen die Gegenleistung höher, wird die Gebühr darauf berechnet.
+<sup>1</sup> Die Gebühr für die öffentliche Beurkundung der Gründung einer Handelsgesellschaft oder der Erhöhung ihres Kapitals durch Beschluss der General- oder Gesellschafterversammlung beträgt 1‰ des Gründungs- oder Erhöhungsbetrages.[^art_26-1]
 
 <sup>2</sup> Der Kantonsrat setzt Mindest- und Höchstansätze fest.
 
-### Übrige Amtshandlungen
+[^art_26-1]: Fassung gemäss G vom 9. März 2009 (OS 64, 278; ABl 2008, 1188). In Kraft seit 1. Juli 2009.
 
-### Verfahren, Gebührenfreiheit und Erlass Gebührenschuldner
+### Übrige Amtshandlungen
 
 #### § 27. <a id="art-27"></a>
 
 Für die übrigen Amtshandlungen setzt der Kantonsrat die Gebühren durch Verordnung[^art_27-1] fest. Sie sollen dem Zeitaufwand und der Bedeutung des Geschäftes angepasst sein. Für Beurkundungen und Grundbucheinträge können sie, vorbehältlich höherer Mindestansätze, bis zu 1‰ des betroffenen Kapitals oder des Werts des betreffenden Rechts betragen.
 
 [^art_27-1]: LS 243.
+
+### Verfahren, Gebührenfreiheit und Erlass Gebührenschuldner
 
 #### § 28. <a id="art-28"></a>
 
@@ -358,8 +369,6 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 #### Notariatsinspektorat
 
-#### Erlasse des Kantonsrates
-
 ##### § 35. <a id="art-35"></a>
 
 <sup>1</sup> Dem Obergericht ist das Notariatsinspektorat angegliedert.
@@ -374,7 +383,9 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 ## VI. Schlussbestimmungen
 
-### § 36. <a id="art-36"></a>
+### Erlasse des Kantonsrates
+
+#### § 36. <a id="art-36"></a>
 
 <sup>1</sup> Der Kantonsrat erlässt eine Verordnung über die Notariats- und Grundbuchgebühren[^art_36-1].
 
@@ -384,8 +395,6 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 [^art_36-2]: LS 242.5.
 
 ### Verordnungen des Obergerichtes
-
-### Aufhebung bisherigen Rechts
 
 #### § 37. <a id="art-37"></a>
 
@@ -401,7 +410,7 @@ d. die Notariatsverwaltung.
 
 [^art_37-1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 
-### Änderung bisherigen Rechts
+### Aufhebung bisherigen Rechts
 
 #### § 38. <a id="art-38"></a>
 
@@ -410,6 +419,8 @@ Die nachstehenden Gesetze werden aufgehoben:
 a. das Gesetz betreffend die Einteilung des Kantons in Notariatskreise, die Amtsstellung der Notare und die Notariatsgebühren vom 14. Dezember 1873;
 
 b. das Gesetz betreffend die Organisation der Notariatskanzleien vom 28. Juli 1907.
+
+### Änderung bisherigen Rechts
 
 #### § 39. <a id="art-39"></a>
 

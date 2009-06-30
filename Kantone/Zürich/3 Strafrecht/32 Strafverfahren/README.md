@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [321](321%20Strafprozessordnung%20%28StPO%29.md) | Strafprozessordnung | StPO | 2005-01-01 | 2008-01-01 |
+| [321](321%20Strafprozessordnung%20%28StPO%29.md) | Strafprozessordnung | StPO | 2005-01-01 | 2009-07-01 |
 | [321.1](321.1%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20der%20Gemeinden%20im%20%C3%9Cbertretungsstrafrecht.md) | Verordnung über die Zuständigkeit der Gemeinden im Übertretungsstrafrecht |  | 2005-01-01 | 2005-01-01 |
 | [321.2](321.2%20Kantonale%20Ordnungsbussenverordnung%20%28KOBV%29.md) | Kantonale Ordnungsbussenverordnung | KOBV | 2003-08-01 | 2008-01-01 |
 | [321.213](321.213%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20zust%C3%A4ndige%20Rechtsmittelinstanz%20bei%20Anwendung%E2%80%A6.md) | Beschluss des Kantonsrates über die zuständige Rechtsmittelinstanz bei Anwendung des Jugendstrafgesetzes |  | 2008-03-31 | 2008-03-31 |

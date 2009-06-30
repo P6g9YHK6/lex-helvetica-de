@@ -11,7 +11,7 @@
 | [414.10](414.10%20Fachhochschulgesetz%20%28FaHG%29.md) | Fachhochschulgesetz | FaHG | 2007-06-01 | 2008-01-01 |
 | [414.109.1](414.109.1%20%C3%9Cbergangsordnung%20f%C3%BCr%20die%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%20Wissenschaften.md) | Übergangsordnung für die Zürcher Hochschule für Angewandte Wissenschaften |  | 2007-06-01 | 2007-06-01 |
 | [414.109.2](414.109.2%20%C3%9Cbergangsordnung%20f%C3%BCr%20die%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Übergangsordnung für die Zürcher Hochschule der Künste |  | 2007-06-01 | 2007-06-01 |
-| [414.112](414.112%20Personalverordnung%20der%20Z%C3%BCrcher%20Fachhochschulen%20%28PVF%29.md) | Personalverordnung der Zürcher Fachhochschulen | PVF | 2001-12-01 | 2008-08-01 |
+| [414.112](414.112%20Personalverordnung%20der%20Z%C3%BCrcher%20Fachhochschulen%20%28PVF%29.md) | Personalverordnung der Zürcher Fachhochschulen | PVF | 2001-12-01 | 2009-07-01 |
 | [414.112.2](414.112.2%20Reglement%20%C3%BCber%20den%20Titel%20der%20Professorin%20oder%20des%20Professors%20an%20der%20Z%C3%BCrcher%20Fachhochschule.md) | Reglement über den Titel der Professorin oder des Professors an der Zürcher Fachhochschule |  | 2001-12-01 | 2001-12-01 |
 | [414.113](414.113%20Organisationsreglement%20des%20Fachhochschulrats%20der%20Z%C3%BCrcher%20Fachhochschule.md) | Organisationsreglement des Fachhochschulrats der Zürcher Fachhochschule |  | 1999-02-09 | 1999-02-09 |
 | [414.114](414.114%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Rekurserledigung%20im%20Fachhochschulbereich.md) | Beschluss des Regierungsrates über die Rekurserledigung im Fachhochschulbereich |  | 2004-01-01 | 2004-01-01 |
