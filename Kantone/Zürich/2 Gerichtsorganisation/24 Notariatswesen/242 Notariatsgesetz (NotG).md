@@ -4,7 +4,7 @@ nr: "242"
 title: "Notariatsgesetz"
 short: "NotG"
 link: "https://www.lexfind.ch/fe/de/tol/22438"
-version_date: "2008-01-01"
+version_date: "2009-07-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -270,26 +270,37 @@ Ordnungsstrafen gemäss Art. 14 Abs. 2 SchKG[^art_22-2] und Art. 957 Abs. 2 ZGB
 
 ### Handänderungen und Pfandrechte
 
-#### § 25. <a id="art-25"></a>
+#### § 25.[^art_25-1] <a id="art-25"></a>
 
-<sup>1</sup> Bei Eigentumsänderungen und Errichtung oder Erhöhung von Grundpfandrechten werden für die Beurkundung eine Gebühr von 1‰ und für den Grundbucheintrag eine Gebühr von 2[^art_25-1]/[^art_25-2]‰ des Verkehrswerts oder der Pfandsumme erhoben.
+<sup>1</sup> Die Gebühr für die öffentliche Beurkundung beträgt
 
-<sup>2</sup> Der Kantonsrat setzt Mindestansätze fest.
+a. bei Eigentumsänderungen 1‰ des Verkehrswertes,
 
-<sup>3</sup> Für Errichtung und Erhöhung von Grundpfandrechten bei gleichzeitiger Löschung oder Teillöschung solcher Rechte zu Lasten des gleichen Pfandes setzt der Kantonsrat ermässigte Gebühren fest.
+b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1‰ der Pfandsumme.
 
-<sup>4</sup> Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
+<sup>2</sup> Die Gebühr für den Grundbucheintrag beträgt
 
-[^art_25-1]: OS 49, 423.
-[^art_25-2]: LS 175.2.
+a. bei Eigentumsänderungen 1½‰ des Verkehrswertes,
 
-### Gesellschaftsrecht
+b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1½‰ der Pfandsumme.
+
+<sup>3</sup> Der Kantonsrat setzt Mindestansätze fest.
+
+<sup>4</sup> Für die Errichtung und Erhöhung von Grundpfandrechten wird, soweit gleichzeitig solche Rechte zulasten desselben Pfandes gelöscht werden, nur eine Kanzleigebühr erhoben. Im übersteigenden Betrag wird die Promillegebühr gemäss Abs. 1 und 2 erhoben.
+
+<sup>5</sup> Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
+
+[^art_25-1]: Fassung gemäss G vom 9. März 2009 (OS 64, 278; ABl 2008, 1188). In Kraft seit 1. Juli 2009.
+
+### Gründung und Kapitalerhöhung im Gesellschaftsrecht
 
 #### § 26. <a id="art-26"></a>
 
-<sup>1</sup> Für die öffentliche Beurkundung der Gründung einer Handelsgesellschaft oder der Erhöhung ihres Kapitals sowie der Abtretung von Anteilsrechten an einer solchen Gesellschaft wird eine Gebühr von 1‰ des Kapitals, des Erhöhungs- oder des abgetretenen Anteilsbetrages erhoben. Ist bei Abtretungen die Gegenleistung höher, wird die Gebühr darauf berechnet.
+<sup>1</sup> Die Gebühr für die öffentliche Beurkundung der Gründung einer Handelsgesellschaft oder der Erhöhung ihres Kapitals durch Beschluss der General- oder Gesellschafterversammlung beträgt 1‰ des Gründungs- oder Erhöhungsbetrages.[^art_26-1]
 
 <sup>2</sup> Der Kantonsrat setzt Mindest- und Höchstansätze fest.
+
+[^art_26-1]: Fassung gemäss G vom 9. März 2009 (OS 64, 278; ABl 2008, 1188). In Kraft seit 1. Juli 2009.
 
 ### Übrige Amtshandlungen
 
