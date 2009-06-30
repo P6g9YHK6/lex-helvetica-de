@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [490](490%20Energiegesetz%20%28EnG%20BL%29.md) | Energiegesetz | EnG BL | 2004-03-01 | 2007-01-01 |
 | [490.10](490.10%20Energief%C3%B6rderverordnung%20%28EnFV%20BL%29.md) | Energieförderverordnung | EnFV BL | 2002-01-01 | 2002-01-01 |
-| [490.11](490.11%20Energieverordnung%20%28EnV%20BL%29.md) | Energieverordnung | EnV BL | 2005-07-01 | 2005-07-01 |
+| [490.11](490.11%20Energieverordnung%20%28EnV%20BL%29.md) | Energieverordnung | EnV BL | 2005-07-01 | 2009-07-01 |
 | [490.12](490.12%20Verordnung%20%C3%BCber%20die%20kostendeckende%20Verg%C3%BCtung%20von%20Elektrizit%C3%A4t%20aus%20erneuerbaren%20Energien.md) | Verordnung über die kostendeckende Vergütung von Elektrizität aus erneuerbaren Energien |  | 2005-07-01 | 2005-07-01 |
 | [490.13](490.13%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Bewilligungen%20nach%20dem%20Energiegesetz.md) | Verordnung über die Gebühren für Bewilligungen nach dem Energiegesetz |  | 1997-01-01 | 1997-01-01 |
 | [490.20](490.20%20Verordnung%20%C3%BCber%20Rohrleitungsanlagen%20mit%20einem%20Betriebsdruck%20bis%205%20bar.md) | Verordnung über Rohrleitungsanlagen mit einem Betriebsdruck bis 5 bar |  | 2005-01-01 | 2005-01-01 |
