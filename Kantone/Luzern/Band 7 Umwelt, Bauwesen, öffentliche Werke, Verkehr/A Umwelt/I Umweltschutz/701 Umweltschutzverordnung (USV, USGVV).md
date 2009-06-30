@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV, USGVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2009-03-01"
+version_date: "2009-07-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 701 Umweltschutzverordnung 
 
-## vom 15. Dezember 1998* (Stand 1. März 2009)
+## vom 15. Dezember 1998* (Stand 1. Juli 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_märz_2009-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_juli_2009-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_15_dezember_1998_stand_1_märz_2009-1]: SRL Nr. 700
+[^vom_15_dezember_1998_stand_1_juli_2009-1]: SRL Nr. 700
 
 ## I. Allgemeine Zuständigkeitsordnung
 
@@ -584,8 +584,8 @@ Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Vi
 | 70.4 | Anlagen zur Aufbereitung und Verhüttung von Schrott und Altmetallen | Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
 | 70.5 | Anlagen mit mehr als 5000 m<sup>2</sup> Betriebsfläche oder einer Produktionskapazität von mehr als 1000 t pro Jahr zur Synthese von chemischen Produkten |  |
 | 70.5a | Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen |  |
-| 70.6 | Anlagen mit mehr als 5000 m<sup>2</sup> Betriebsfläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten |  |
-| 70.6a | Anlagen mit einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten mit Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen |  |
+| 70.6[^industrielle_betriebe-1] | Anlagen mit mehr als 5000 m<sup>2</sup> Betriebsfläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a |  |
+| 70.6a[^industrielle_betriebe-2] |  |  |
 | 70.7 | Chemikalienlager mit einer Lagerkapazität von mehr als 1000 t |  |
 | 70.8 | Sprengstoff- und Munitionsfabriken |  |
 | 70.9 | Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als 5000 t im Jahr |  |
@@ -596,6 +596,9 @@ Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Vi
 | 70.14 | Spanplattenwerke |  |
 
 \*   Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011) ** Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
+
+[^industrielle_betriebe-1]: Fassung gemäss Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
+[^industrielle_betriebe-2]: Aufgehoben durch Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
 
 ## Andere Anlagen
 
