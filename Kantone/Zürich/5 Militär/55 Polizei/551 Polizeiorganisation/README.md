@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [551.1](551.1%20Polizeiorganisationsgesetz%20%28POG%29.md) | Polizeiorganisationsgesetz | POG | 2006-01-01 | 2006-01-01 |
+| [551.1](551.1%20Polizeiorganisationsgesetz%20%28POG%29.md) | Polizeiorganisationsgesetz | POG | 2006-01-01 | 2009-07-01 |
 | [551.101](551.101%20Verordnung%20%C3%BCber%20die%20kriminalpolizeiliche%20Aufgabenteilung.md) | Verordnung über die kriminalpolizeiliche Aufgabenteilung |  | 2006-01-01 | 2006-01-01 |
 | [551.102](551.102%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20gemeindepolizeiliche%20Aufgaben%20%28VEGPA%29.md) | Verordnung über die Entschädigung für gemeindepolizeiliche Aufgaben | VEGPA | 2006-01-01 | 2006-01-01 |
 | [551.103](551.103%20Verordnung%20%C3%BCber%20das%20Polizei-Informationssystem%20POLIS%20%28POLIS-Verordnung%29.md) | Verordnung über das Polizei-Informationssystem POLIS | POLIS-Verordnung | 2006-05-01 | 2008-10-01 |
