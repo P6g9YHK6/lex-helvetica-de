@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2009-03-01"
+version_date: "2009-07-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 701 Umweltschutzverordnung 
 
-## vom 15. Dezember 1998* (Stand 1. März 2009)
+## vom 15. Dezember 1998* (Stand 1. Juli 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_märz_2009-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_juli_2009-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_15_dezember_1998_stand_1_märz_2009-1]: SRL Nr. 700
+[^vom_15_dezember_1998_stand_1_juli_2009-1]: SRL Nr. 700
 
 ## I. Allgemeine Zuständigkeitsordnung
 
@@ -509,11 +509,13 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ### 21 Erzeugung von Energie
 
-#### 21.2 **Anlagen zur thermischen Energieer- Plangenehmigungsverfahren (Art. 7 zeugung mit einer Feuerungswärme- BG über die Arbeit in Industrie, Geleistung oder einer pyrolytischen Leis- werbe und Handel [Arbeitsgesetz] vom 13. März 1964[^21_2_anlagen_zur_thermischen_energieer_p-1]
+#### 21.2 **Anlagen zur thermischen Energieer- Plangenehmigungsverfahren (Art. 7 zeugung mit einer Feuerungswärme- BG über die Arbeit in Industrie, Geleistung oder einer pyrolytischen Leis- werbe und Handel [Arbeitsgesetz] vom 
 
-[^21_2_anlagen_zur_thermischen_energieer_p-1]: SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+### 13. März 1964[^13_märz_19645-1]
 
-## tung von ); falls kein Plan- - mehr als 100 MWth bei fossilen genehmigungsverfahren durchgeführt Energieträgern werden muss: Baubewilligungsverfah- - mehr als 20 MWth bei erneuerbaren ren (§ 196 PBG) Energieträgern - mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) 21.2a Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t Substrat (Frischsubstrat) pro Jahr 
+[^13_märz_19645-1]: SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+## tung von ); falls kein Plange- - mehr als 100 MWth bei fossilen nehmigungsverfahren durchgeführt Energieträgern werden muss: Baubewilligungsverfah- - mehr als 20 MWth bei erneuerbaren ren (§ 196 PBG) Energieträgern - mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) 21.2a Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t Substrat (Frischsubstrat) pro Jahr 
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
@@ -613,7 +615,15 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ### 70.3 Buntmetallwerke
 
-### 70.4 Anlagen zur Aufbereitung und Verhüt- Plangenehmigungsverfahren (Art. 7 tung von Schrott und Altmetallen Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs- 70.5 fläche oder einer Produktionskapazität von mehr als 1000 t pro Jahr zur Synthese von chemischen Produkten 70.5a Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs- 70.6 fläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten 70.6a Anlagen mit einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten mit Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen 
+### 70.4 Anlagen zur Aufbereitung und Verhüt- Plangenehmigungsverfahren (Art. 7 tung von Schrott und Altmetallen Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs- 70.5 fläche oder einer Produktionskapazität von mehr als 1000 t pro Jahr zur Synthese von chemischen Produkten 70.5a Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen 
+
+### 70.6[^70_611_anlagen_mit_mehr_als_5000_m2_betr-1] Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs-
+
+[^70_611_anlagen_mit_mehr_als_5000_m2_betr-1]: Fassung gemäss Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
+
+## fläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a 70.6a[^fläche_oder_einer_produktionskapazität-1]
+
+[^fläche_oder_einer_produktionskapazität-1]: Aufgehoben durch Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
 
 ### 70.7 Chemikalienlager mit einer Lagerkapazität von mehr als 1000 t 
 
@@ -637,11 +647,11 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ### 80.1 Gesamtmeliorationen: Verfahren der Genehmigung des Vora. Gesamtmeliorationen von mehr als projekts (§ 75 Kantonale Landwirt-
 
-### 400 ha schaftsverordnung vom 3. November 1998[^400_ha_schaftsverordnung_vom_3_november-1]
+### 400 ha schaftsverordnung vom 3. November b. Gesamtmeliorationen mit Bewäs- 1998[^400_ha_schaftsverordnung_vom_3_november-1] ) 
 
 [^400_ha_schaftsverordnung_vom_3_november-1]: SRL Nr. 903
 
-## b. Gesamtmeliorationen mit Bewäs- ) serungen oder Entwässerungen von Kulturland von mehr als 20 ha oder Terrainveränderungen von mehr als 5 ha c. Landwirtschaftliche Gesamterschliessungsprojekte von mehr 400 ha 
+## serungen oder Entwässerungen von Kulturland von mehr als 20 ha oder Terrainveränderungen von mehr als 5 ha c. Landwirtschaftliche Gesamterschliessungsprojekte von mehr 400 ha 
 
 ### 80.2 Forstliche Erschliessungsprojekte von mehr als 400 ha 
 
