@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [783.0](783.0%20Postgesetz%20%28PG%29%20%281997%29.md) | Postgesetz vom 30. April 1997 (PG) | PG | 1998-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [783.01](783.01%20Postverordnung%20%28VPG%29%20%282003%29.md) | Postverordnung vom 26. November 2003 (VPG) | VPG | 2004-01-01 | 2008-01-01 ([AS 2007 5649](https://fedlex.data.admin.ch/eli/oc/2007/777)) |
+| [783.01](783.01%20Postverordnung%20%28VPG%29%20%282003%29.md) | Postverordnung vom 26. November 2003 (VPG) | VPG | 2004-01-01 | 2009-07-01 ([AS 2009 1665](https://fedlex.data.admin.ch/eli/oc/2009/244)) |
 | [783.1](783.1%20Bundesgesetz%20%C3%BCber%20die%20Organisation%20der%20Postunternehmung%20des%20Bundes%20%28Postorganisationsgesetz%2C%20POG%29%20%281997%29.md) | Bundesgesetz vom 30. April 1997 über die Organisation der Postunternehmung des Bundes (Postorganisationsgesetz, POG) | POG | 1998-01-01 | 2007-11-01 ([AS 2007 4703](https://fedlex.data.admin.ch/eli/oc/2007/672)) |
