@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2009-03-01"
+version_date: "2009-07-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 701 Umweltschutzverordnung 
 
-## vom 15. Dezember 1998* (Stand 1. März 2009)
+## vom 15. Dezember 1998* (Stand 1. Juli 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_märz_2009-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_juli_2009-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_15_dezember_1998_stand_1_märz_2009-1]: SRL Nr. 700
+[^vom_15_dezember_1998_stand_1_juli_2009-1]: SRL Nr. 700
 
 ## I. Allgemeine Zuständigkeitsordnung
 
@@ -505,7 +505,7 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 [^21_2_anlagen_zur_thermischen_energieer_p-1]: SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## tung von ); falls kein Plan- - mehr als 100 MWth bei fossilen genehmigungsverfahren durchgeführt Energieträgern werden muss: Baubewilligungsverfah- - mehr als 20 MWth bei erneuerbaren ren (§ 196 PBG) Energieträgern - mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) 21.2a Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t Substrat (Frischsubstrat) pro Jahr 
+## tung von ); falls kein Plange- - mehr als 100 MWth bei fossilen nehmigungsverfahren durchgeführt Energieträgern werden muss: Baubewilligungsverfah- - mehr als 20 MWth bei erneuerbaren ren (§ 196 PBG) Energieträgern - mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) 21.2a Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t Substrat (Frischsubstrat) pro Jahr 
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
@@ -553,19 +553,27 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
-## 70.1 ** Aluminiumhütten Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 70.2 Stahlwerke 70.3 Buntmetallwerke 70.4 Anlagen zur Aufbereitung und Verhüt- Plangenehmigungsverfahren (Art. 7 tung von Schrott und Altmetallen Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs- 70.5 fläche oder einer Produktionskapazität von mehr als 1000 t pro Jahr zur Synthese von chemischen Produkten 70.5a Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs- 70.6 fläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten 70.6a Anlagen mit einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten mit Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen 70.7 Chemikalienlager mit einer Lagerkapazität von mehr als 1000 t 70.8 Sprengstoff- und Munitionsfabriken 70.9 Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als 5000 t im Jahr 70.10 Zementfabriken 70.10a Belagswerke mit einer Produktionskapazität von mehr als 20000 t pro Jahr 70.11 Glashütten mit einer Produktionskapazität von mehr als 30000 t im Jahr 70.12 Zellstoff-(Zellulose-)Fabriken mit einer Produktionskapazität von mehr als 50000 t im Jahr 70.14 Spanplattenwerke 
+## 70.1 ** Aluminiumhütten Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 70.2 Stahlwerke 70.3 Buntmetallwerke 70.4 Anlagen zur Aufbereitung und Verhüt- Plangenehmigungsverfahren (Art. 7 tung von Schrott und Altmetallen Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs- 70.5 fläche oder einer Produktionskapazität von mehr als 1000 t pro Jahr zur Synthese von chemischen Produkten 70.5a Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen 70.6[^70_1_aluminiumhütten_plangenehmigungsver-1] Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs-
+
+[^70_1_aluminiumhütten_plangenehmigungsver-1]: Fassung gemäss Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
+
+## fläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a 70.6a[^fläche_oder_einer_produktionskapazität-1]
+
+[^fläche_oder_einer_produktionskapazität-1]: Aufgehoben durch Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
+
+## 70.7 Chemikalienlager mit einer Lagerkapazität von mehr als 1000 t 70.8 Sprengstoff- und Munitionsfabriken 70.9 Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als 5000 t im Jahr 70.10 Zementfabriken 70.10a Belagswerke mit einer Produktionskapazität von mehr als 20000 t pro Jahr 70.11 Glashütten mit einer Produktionskapazität von mehr als 30000 t im Jahr 70.12 Zellstoff-(Zellulose-)Fabriken mit einer Produktionskapazität von mehr als 50000 t im Jahr 70.14 Spanplattenwerke 
 
 ## Andere Anlagen
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
-## 80.1 Gesamtmeliorationen: Verfahren der Genehmigung des Vora. Gesamtmeliorationen von mehr als projekts (§ 75 Kantonale Landwirt- 400 ha schaftsverordnung vom 3. November 1998[^80_1_gesamtmeliorationen_verfahren_der_g-1]
+## 80.1 Gesamtmeliorationen: Verfahren der Genehmigung des Vora. Gesamtmeliorationen von mehr als projekts (§ 75 Kantonale Landwirt- 400 ha schaftsverordnung vom 3. November b. Gesamtmeliorationen mit Bewäs- 1998[^80_1_gesamtmeliorationen_verfahren_der_g-1] ) 
 
 [^80_1_gesamtmeliorationen_verfahren_der_g-1]: SRL Nr. 903
 
-## b. Gesamtmeliorationen mit Bewäs- ) serungen oder Entwässerungen von Kulturland von mehr als 20 ha oder Terrainveränderungen von mehr als 5 ha c. Landwirtschaftliche Gesamterschliessungsprojekte von mehr 400 ha 80.2 Forstliche Erschliessungsprojekte von mehr als 400 ha 80.3 Kies- und Sandgruben, Steinbrüche Baubewilligungsverfahren (§ 196 und andere nicht der Energiegewin- PBG) nung dienende Materialentnahmen aus dem Boden mit einem abbaubaren Gesamtvolumen von mehr als 300000 m<sup>3</sup> 80.4 Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die Gesamtkapazität des Betriebs 125 Grossvieheinheiten (GVE) übersteigt. Ausgenommen sind Alpställe. Raufutter verzehrende Tiere zählen nur mit dem halben GVE- Faktor gemäss der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^b_gesamtmeliorationen_mit_bewäs-1]
+## serungen oder Entwässerungen von Kulturland von mehr als 20 ha oder Terrainveränderungen von mehr als 5 ha c. Landwirtschaftliche Gesamterschliessungsprojekte von mehr 400 ha 80.2 Forstliche Erschliessungsprojekte von mehr als 400 ha 80.3 Kies- und Sandgruben, Steinbrüche Baubewilligungsverfahren (§ 196 und andere nicht der Energiegewin- PBG) nung dienende Materialentnahmen aus dem Boden mit einem abbaubaren Gesamtvolumen von mehr als 300000 m<sup>3</sup> 80.4 Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die Gesamtkapazität des Betriebs 125 Grossvieheinheiten (GVE) übersteigt. Ausgenommen sind Alpställe. Raufutter verzehrende Tiere zählen nur mit dem halben GVE- Faktor gemäss der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^serungen_oder_entwässerungen-1]
 
-[^b_gesamtmeliorationen_mit_bewäs-1]: SR 910.91
+[^serungen_oder_entwässerungen-1]: SR 910.91
 
 ## 80.5 Einkaufszentren und Fachmärkte mit Bebauungsplanverfahren (§ 170 PBG) einer Verkaufsfläche von mehr als 7500 m<sup>2</sup> 80.6 Güterumschlagsplätze und Verteilzent- Baubewilligungsverfahren (§ 196 ren mit einer Lagerfläche von mehr als PBG) 20000 m<sup>2</sup> oder einem Lagervolumen von mehr als 120000 m<sup>3</sup> 80.7 Ortsfeste Funkanlagen (nur Sendereinrichtungen) mit 500 kW oder mehr Senderleistung 80.8 Betriebe, in denen mit gentechnisch Plangenehmigungsverfahren (Art. 7 veränderten oder pathogenen Orga- Arbeitsgesetz); falls kein Plangenehnismen eine Tätigkeit der Klasse 3 oder migungsverfahren durchgeführt wer- 4 nach der Einschliessungsverordnung den muss: Baubewilligungsverfahren vom 25. August 1999[^80_5_einkaufszentren_und_fachmärkte_mit_-1] durchgeführt (§ 196 PBG) 
 
