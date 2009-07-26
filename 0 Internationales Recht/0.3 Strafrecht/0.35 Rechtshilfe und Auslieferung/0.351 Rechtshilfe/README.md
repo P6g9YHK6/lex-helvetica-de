@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
@@ -22,6 +22,7 @@
 | [0.351.913.61](0.351.913.61%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Erg%C3%A4nzung%E2%80%A6%20%28mit%20Bemerkungen%20und%20Verzeichnis%29.md) | Vertrag vom 13. November 1969 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung (mit Bemerkungen und Verzeichnis) |  | 1977-01-01 | 2002-03-01 ([AS 2003 1022](https://fedlex.data.admin.ch/eli/oc/2003/182)) |
 | [0.351.915.8](0.351.915.8%20Rechtshilfevertrag%20in%20Strafsachen%20mit%20Australien%20%281991%29.md) | Rechtshilfevertrag vom 25. November 1991 in Strafsachen zwischen der Schweiz und Australien |  | 1994-07-31 | 1994-07-31 ([AS 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
 | [0.351.916.32](0.351.916.32%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%E2%80%A6%20%28mit%20Verzeichnis%29.md) | Vertrag vom 13. Juni 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung (mit Verzeichnis) |  | 1974-12-14 | 2001-09-01 ([AS 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
+| [0.351.919.81](0.351.919.81%20Vertrag%20mit%20der%20F%C3%B6derativen%20Republik%20Brasilien%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%282004%29.md) | Vertrag vom 12. Mai 2004 zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Republik Brasilien über Rechtshilfe in Strafsachen |  | 2009-07-27 | 2009-07-27 ([AS 2009 3643](https://fedlex.data.admin.ch/eli/oc/2009/457)) |
 | [0.351.923.2](0.351.923.2%20Rechtshilfevertrag%20in%20Strafsachen%20mit%20Kanada%20%281993%29.md) | Rechtshilfevertrag in Strafsachen vom 7. Oktober 1993 zwischen der Schweiz und Kanada |  | 1995-11-17 | 1995-11-17 ([AS 1996 317](https://fedlex.data.admin.ch/eli/oc/1996/317_317_317)) |
 | [0.351.926.81](0.351.926.81%20Abkommen%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6%20%28mit%20Schlussakte%29.md) | Abkommen vom 26. Oktober 2004 über die Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits zur Bekämpfung von Betrug und sonstigen rechtswidrigen Handlungen, die ihre finanziellen Interessen beeinträchtigen (mit Schlussakte) |  | 2009-04-08 | 2009-04-08 ([AS 2009 1299](https://fedlex.data.admin.ch/eli/oc/2009/211)) |
 | [0.351.932.1](0.351.932.1%20Vertrag%20mit%20der%20Arabischen%20Republik%20%C3%84gypten%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%282000%29.md) | Vertrag vom 7. Oktober 2000 zwischen der Schweizerischen Eidgenossenschaft und der Arabischen Republik Ägypten über Rechtshilfe in Strafsachen |  | 2002-09-23 | 2002-09-23 ([AS 2003 903](https://fedlex.data.admin.ch/eli/oc/2003/163)) |
