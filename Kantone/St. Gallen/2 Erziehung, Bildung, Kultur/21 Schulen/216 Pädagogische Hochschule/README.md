@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [216.32](216.32%20Reglement%20f%C3%BCr%20den%20Weiterbildungslehrgang%20%C2%ABDiploma%20of%20Advanced%20Studies%20in%20Musikalischer%20Grundschule%C2%BB.md) | Reglement für den Weiterbildungslehrgang «Diploma of Advanced Studies in Musikalischer Grundschule» |  | 2008-09-01 | 2008-09-01 |
 | [216.33](216.33%20Reglement%20f%C3%BCr%20den%20Master%20of%20Advanced%20Studies%20in%20Allgemeinbildung%20f%C3%BCr%20Unterricht%20an%20Berufsfachschulen.md) | Reglement für den Master of Advanced Studies in Allgemeinbildung für Unterricht an Berufsfachschulen |  | 2009-05-01 | 2009-05-01 |
 | [216.531](216.531%20Grossratsbeschluss%20%C3%BCber%20Erwerb%2C%20Umbau%20und%20Erneuerung%20der%20Liegenschaft%20Stella%20Maris%20in%20Rorschach.md) | Grossratsbeschluss über Erwerb, Umbau und Erneuerung der Liegenschaft Stella Maris in Rorschach |  | 2000-05-22 | 2000-05-22 |
+| [216.532](216.532%20Kantonsratsbeschluss%20%C3%BCber%20Umbau%20und%20Erweiterung%20der%20Mensa%20der%20P%C3%A4dagogischen%20Hochschule%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über Umbau und Erweiterung der Mensa der Pädagogischen Hochschule des Kantons St.Gallen in Gossau |  | 2009-07-28 | 2009-07-28 |
