@@ -3,146 +3,173 @@ canton: "LU"
 nr: "711g"
 title: "Verordnung zum Schutz des Tuetensees und seiner Umgebung"
 link: "https://srl.lu.ch/app/de/texts_of_law/711g"
-version_date: "2003-07-01"
+version_date: "2009-08-01"
 type: "Verordnung"
 adopted: "2009-07-07"
 in_force_since: "1970-12-01"
 source_format: "pdf"
 ---
 
-# Nr. 711g Verordnung zum Schutze des Tutensees und seiner Umgebung in der Gemeinde Menznau 
+# Nr. 711g Verordnung zum Schutz des Tuetensees und seiner Umgebung 
 
-## vom 23. November 1970* (Stand 1. Juli 2003)
+## vom 7. Juli 2009* (Stand 1. August 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 99 EG zum ZGB[^vom_23_november_1970_stand_1_juli_2003-1] und auf § 5 Abs. 1 lit. a und auf § 9 der Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965[^vom_23_november_1970_stand_1_juli_2003-2],
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_7_juli_2009_stand_1_august_2009-1], auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_23_november_1970_stand_1_juli_2003-1]: SRL Nr. 200
-[^vom_23_november_1970_stand_1_juli_2003-2]: SRL Nr. 710
+[^vom_7_juli_2009_stand_1_august_2009-1]: SRL Nr. 709a
 
-## I. Geschütztes Gebiet
+## I. Allgemeine Bestimmungen
 
 ### § 1 <a id="art-1"></a>
 
-Zweck Der Tutensee und seine Umgebung werden zur Sicherung der Landschaft vor Verunstaltung sowie zur Erhaltung der Pflanzen- und Tierwelt unter Schutz gestellt.
+Schutzziele
+
+<sup>1</sup> Die Verordnung hat zum Zweck a. den Tuetensee, die Torfstichweiher und Tümpel, die angrenzenden Riede und ihre Umgebung zu erhalten und b. die Renaturierung beeinträchtigter Teile des Schutzgebietes zu fördern.
+
+<sup>2</sup> Dadurch sollen insbesondere die standortheimische Pflanzen- und Tierwelt und ihre ökologischen Grundlagen erhalten und gefördert sowie die geomorphologischen Eigenarten des Gebietes bewahrt werden.
+
+<sup>3</sup> Daneben sollen speziell die Lebensräume der Amphibien geschützt und aufgewertet werden.
 
 ### § 2 <a id="art-2"></a>
 
 2
 
+<sup>2</sup> Die Zonen sind in einem Plan 1:2000 vom 7. Juli 2009 eingezeichnet. Der Plan ist Bestandteil dieser Verordnung.
+
+<sup>3</sup> Der Plan liegt auf der Gemeindekanzlei Menznau sowie bei der Dienststelle Umwelt und Energie zur Einsicht auf.
+
 ### § 3 <a id="art-3"></a>
 
-Anzeigepflicht Bauvorhaben ausserhalb des Schutzgebietes, die im Sichtbereich des Tutensees liegen, hat der Gemeinderat im Baubewilligungsverfahren der Amtsstelle für Natur- und Heimatschutz zur Stellungnahme zu unterbreiten.
+Bauten und Anlagen Bauten und Anlagen im Sinn dieser Verordnung sind namentlich a. alle Hoch- und Tiefbauten, b. Kleinbauten, provisorische Bauten und Einrichtungen, insbesondere Einrichtungen für den Gartenbau, Materialkisten, Bodenplatten, Ufersicherungen, Freileitungen, Masten, Reklamen, Sport- und Freizeiteinrichtungen, Feuer- und Cheminéeanlagen, Mauern, feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune), Flösse, Fischereianlagen, Stege, Zelte, Wohnwagen, c. Terrainveränderungen jeder Art, namentlich Ablagerungen, Aufschüttungen (einschliesslich landwirtschaftlicher Bodenverbesserungen), Abgrabungen, Entwässerungen, das Eindecken von Gewässern und Ähnliches.
 
-## II. Zonenvorschriften
+## II. Schutz- und Nutzungsbestimmungen
 
 ### § 4 <a id="art-4"></a>
 
-Wasser- und Naturschutzzone
+Wasserzone
 
-- a. Pflanzen- und Tierschutz
+<sup>1</sup> Die Wasserzone umfasst die Wasserfläche des Tuetensees.
 
-<sup>1</sup> In der Wasser- und Naturschutzzone sind das Pflücken, Ausgraben und Ausreissen von Pflanzen jeder Art, die Störung der Tiere und Vernichtung der Vogelbrut, insbesondere durch Feuermachen, untersagt.
+<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 30. Januar 1979[^art_4-1].
 
-<sup>2</sup> Die Ufervegetation (wie Schilf- und Binsenbestände usw.) darf weder gerodet noch überschüttet noch auf andere Weise zum Absterben gebracht werden.
+<sup>3</sup> In der Wasserzone sind sämtliche Erholungs- und Sportaktivitäten verboten.
+
+<sup>4</sup> Erlaubt ist Seeanstösserinnen und -anstössern das Schwimmen vom Delta des Burgacherbachs aus.
+
+<sup>5</sup> Vorbehalten bleibt § 9.
+
+[^art_4-1]: SRL Nr. 760
 
 ### § 5 <a id="art-5"></a>
 
-- b. Schutz der Rieder
+3
 
-<sup>1</sup> Jede Veränderung oder Schmälerung der Wasser-, Schilf- und Riedflächen durch Abgrabungen, Aufschüttungen, Entwässerung sowie die Düngung sind untersagt.
+<sup>3</sup> Insbesondere ist es verboten, a. Bauten und Anlagen zu errichten, b. Dünger oder Pflanzenschutzmittel auszubringen, vorbehältlich einer Mistgabe alle zwei Jahre auf die wenig intensiv genutzte Wiese, c. Ackerbau zu betreiben, d. Vieh weiden zu lassen, e. Gartenbau zu betreiben, f. Laub, Asche, Garten- und sonstige Abfälle abzulagern, g. Feuer zu entfachen.
 
-<sup>2</sup> Das Justiz- und Sicherheitsdepartement[^art_5-1] kann Verbesserungen von bereits bestehendem Kulturland in der Naturschutzzone bewilligen, sofern der Wasserhaushalt der angrenzenden Rieder nicht verändert wird.
-
-[^art_5-1]: Departementsbezeichnung in den §§ 5–7, 12, 14 und 15 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
+<sup>4</sup> Die Naturschutzzone darf nur auf den Feldwegen und Pfaden betreten werden, die im Plan eingezeichnet sind. Für die Mahd und andere Pflegemassnahmen sowie für die Aufsicht darf die Naturschutzzone überall betreten werden.
 
 ### § 6 <a id="art-6"></a>
 
-- c. Verbot von baulichen Anlagen
+Pufferzone
 
-<sup>1</sup> In der Wasser- und Naturschutzzone dürfen keine Hoch- und Tiefbauten, keine Masten, Freileitungen, feste Einfriedungen und Reklamevorrichtungen errichtet werden.
+<sup>1</sup> In der Pufferzone sind Veränderungen des Wasser- oder des Stoffhaushalts, die sich auf die Naturschutzzone nachteilig auswirken, verboten.
 
-<sup>2</sup> Das Justiz- und Sicherheitsdepartement kann eine Bootshütte zu Fischereizwecken bewilligen, sofern sie sich gut ins Ufer- und Landschaftsbild einfügt.
+<sup>2</sup> Insbesondere ist es verboten, a. Bauten und Anlagen zu errichten, b. Dünger oder Pflanzenschutzmittel auszubringen, c. Ackerbau zu betreiben, d. Vieh weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Umwelt und Energie, e. Gartenbau zu betreiben, f. Laub, Asche, Garten- und sonstige Abfälle abzulagern, g. Feuer zu entfachen.
 
-### 3
+### § 7 <a id="art-7"></a>
 
-#### § 7 <a id="art-7"></a>
+Pflege und Bewirtschaftung
 
-<sup>3</sup> Alle baulichen Anlagen in der Landschaftsschutzzone bedürfen einer Bewilligung des Justiz- und Sicherheitsdepartementes.
+<sup>1</sup> Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen der Wasser-, der Naturschutz- und der Pufferzone. Die Dienststelle Umwelt und Energie kann mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
 
-## III. Gemeinsame Bestimmungen
+<sup>2</sup> Die Riedflächen sind einmal pro Jahr zu mähen. Die extensiv und die wenig intensiv genutzten Wiesen dürfen zwei- oder dreimal pro Jahr gemäht werden. Riedflächen dürfen frühestens am 15. September, extensiv und wenig intensiv genutzte Wiesen frühestens am 15. Juni gemäht werden; das Schnittgut ist bis spätestens 15. Februar wegzuführen. Besteht eine Bewirtschaftungsvereinbarung mit der Dienststelle Umwelt und Energie, gelten die darin festgelegten Schnittintervalle und -zeitpunkte.
 
-### § 8 <a id="art-8"></a>
+<sup>3</sup> Der Unterhalt bestehender Gräben ist in Absprache mit der Dienststelle Umwelt und Energie zulässig.
 
-Untersagte Massnahmen Im Schutzgebiet sind verboten:
+<sup>4</sup> Wird die Pflege der Naturschutz- oder der Pufferzone vernachlässigt, kann der Kanton Ersatzmassnahmen treffen. 4
 
-<sup>1.</sup> das Ablagern von Materialien jeder Art wie Schutt, Kehricht, Motorfahrzeuge und dergleichen;
+### Pflanzen- und Tierschutz
 
-<sup>2.</sup> das Aufstellen von Zelten, Wohnwagen und dergleichen.
+#### § 8 <a id="art-8"></a>
 
-### § 9 <a id="art-9"></a>
+<sup>1</sup> In der Wasser-, in der Naturschutz- und in der Pufferzone dürfen – unter Vorbehalt der Mahd von Riedflächen und extensiv oder wenig intensiv genutzten Wiesen sowie sporadischer Pflegemassnahmen – Pflanzen weder geschnitten, gepflückt, ausgegraben, ausgerissen noch auf andere Weise zum Absterben gebracht werden.
 
-Nutzung; Bäume und Gebüschgruppen
+<sup>2</sup> In diesen Zonen ist es verboten, Tiere zu töten, zu verletzen, zu fangen oder zu stören sowie ihre Eier, Larven, Puppen, Nester oder Brutstätten zu beschädigen, zu zerstören oder wegzunehmen. Vorbehalten bleibt § 9.
 
-<sup>1</sup> Die landwirtschaftliche Nutzung, die Torfausbeutung sowie die Ausübung der Jagd und der Fischerei bleiben gewährleistet.
+### Jagd und Fischerei
 
-<sup>2</sup> Das Schlagen und Entfernen von Bäumen und Gebüschgruppen – ausgenommen Obstbäume – bedürfen der Bewilligung der Amtsstelle für Natur- und Heimatschutz. Die Bewilligung wird erteilt, wenn das Landschaftsbild nicht wesentlich beeinträchtigt wird.
+#### § 9 <a id="art-9"></a>
 
-### § 10 <a id="art-10"></a>
+<sup>1</sup> In der Wasser-, in der Naturschutz- und in der Pufferzone gelten für die Jagd folgende Regelungen, die auch in die Jagdpachtverträge aufzunehmen sind: a. Die Einzeljagd ist vom 1. September bis Ende Februar erlaubt. b. Die Gesellschaftsjagd auf Enten ist an insgesamt zwei Tagen in den Monaten September bis Dezember erlaubt.
 
-Bedingungen und Auflagen Die auf Grund dieser Verordnung erteilten Bewilligungen können mit Bedingungen oder Auflagen im Interesse des Schutzzweckes verknüpft werden.
+<sup>2</sup> Aus seuchenpolizeilichen Gründen kann von den Bestimmungen in Absatz 1 abgewichen werden. Der Abschuss kranker oder verletzter Tiere ist jederzeit möglich.
 
-### § 11 <a id="art-11"></a>
+<sup>3</sup> Die Fischereiberechtigten dürfen den Tuetensee mit einem Ruderboot vom 15. August bis 31. Januar befahren. Das Fischen ab den Fangplätzen ist ab 1. September bis 31. Januar erlaubt. Die Einzelheiten werden in den Fischerei-Pachtverträgen geregelt.
 
-Ausnahmen Wenn ausserordentliche Verhältnisse vorliegen und die Anwendung dieser Verordnung nicht zumutbar ist, kann der Regierungsrat nach Anhören des Gemeinderates und der Natur- und Heimatschutzkommission Ausnahmen bewilligen, soweit der Schutzzweck nicht wesentlich beeinträchtigt wird.
+<sup>4</sup> Der Zugang zu den fischbaren Torfstichweihern ist nur auf den im Plan eingezeichneten Pfaden gestattet.
 
-## IV. Aufsicht und Verfahren
+<sup>5</sup> Fischeinsätze sind mit Rücksicht auf die Amphibien nur mit einer Bewilligung der kantonalen Dienststelle Landwirtschaft und Wald gestattet.
 
-### § 12 <a id="art-12"></a>
+### Kleingehölze
 
-4
+#### § 10 <a id="art-10"></a>
 
-<sup>3</sup> Über allfällige Meinungsverschiedenheiten zwischen Grundeigentümern und Nutzungsberechtigten und dem Luzerner Naturschutzbund entscheidet das Justiz- und Sicherheitsdepartement.
+<sup>1</sup> In der Naturschutz- und in der Pufferzone sind Pflegemassnahmen für Gehölze in Absprache mit der Dienststelle Umwelt und Energie durchzuführen.
 
-### Verfahren
+<sup>2</sup> Im Übrigen gilt die Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^art_10-1].
 
-#### § 13 <a id="art-13"></a>
-
-<sup>1</sup> Alle Gesuche um Bewilligungen, welche auf Grund dieser Verordnung erforderlich sind, sind dem Gemeinderat zur Begutachtung und Weiterleitung an die Amtsstelle für Natur- und Heimatschutz einzureichen.
-
-<sup>2</sup> Gesuchen für Anlagen, die keiner Baubewilligung bedürfen, sind ein Situationsplan und ein kurzer Beschrieb beizulegen.
-
-### Baubewilligung
-
-#### § 14 <a id="art-14"></a>
-
-<sup>1</sup> Mit dem Bau von bewilligungspflichtigen Anlagen darf erst begonnen werden, wenn die Bewilligung nach dieser Verordnung sowie die allenfalls nach dem Baugesetz erforderliche Baubewilligung vorliegen.
-
-<sup>2</sup> Der Gemeinderat darf die Baubewilligung erst erteilen, wenn die nach der Verordnung erforderliche Bewilligung des Justiz- und Sicherheitsdepartementes vorliegt.
-
-### Rechtsmittel
-
-#### § 15 <a id="art-15"></a>
-
-<sup>1</sup> Verfügungen der Amtsstelle für Natur- und Heimatschutz können innert 20 Tagen an das Justiz- und Sicherheitsdepartement weitergezogen werden.
-
-<sup>2</sup> Gegen Entscheide des Justiz- und Sicherheitsdepartementes kann innert 20 Tagen beim Regierungsrat Rekurs[^art_15-1] erhoben werden.
-
-[^art_15-1]: Gemäss VRG vom 3. Juli 1972 (SRL Nr. 40) ist der Ausdruck «Rekurs» überholt; neue Bezeichnung: «Verwaltungsbeschwerde». 
+[^art_10-1]: SRL Nr. 717. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### 5
 
-#### § 16 <a id="art-16"></a>
+#### § 11 <a id="art-11"></a>
 
-## V. Folgen der Widerhandlung und Schlussbestimmung 
+<sup>2</sup> Die übrigen Funktionen der Landwirtschaftszone nach Artikel 16 des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979[^art_11-1] bleiben gewährleistet.
 
-### § 17 <a id="art-17"></a>
+<sup>3</sup> Zulässig sind zonenkonforme Bauten und Anlagen im Sinn von Artikel 16a Absätze 1 und 2 RPG. Bauten und Anlagen haben sich gut in die bauliche und landschaftliche Umgebung einzugliedern. Sie sind verboten, wenn sie durch ihre Grösse, Proportion, Gestaltung, Form oder Farbe die Kleinsee- und Weiherlandschaft wesentlich beeinträchtigen oder wenn sie erhebliche ökologische Störungen verursachen.
 
-Strafbestimmungen Für die Folgen der Widerhandlungen gelten die §§ 24 und 25 der Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965[^art_17-1].
+[^art_11-1]: SR 700
 
-[^art_17-1]: SRL Nr. 710
+## III. Ausnahmebewilligungen
 
-### § 18 <a id="art-18"></a>
+### § 12 <a id="art-12"></a>
+
+Voraussetzungen
+
+<sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
+
+<sup>2</sup> Vorbehalten bleiben Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999[^art_12-1], strengere Vorschriften des Bundes über Amphibienlaichgebiete von nationaler Bedeutung[^art_12-2], die Artikel 24 ff. RPG sowie die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_12-3].
+
+[^art_12-1]: SR 101
+[^art_12-2]: vgl. die eidgenössische Amphibienlaichgebiete-Verordnung vom 15. Juni 2001 (SR 451.34)
+[^art_12-3]: SRL Nr. 735
+
+### § 13 <a id="art-13"></a>
+
+6
+
+## IV. Widerhandlungen
+
+### § 14 <a id="art-14"></a>
+
+Strafbestimmungen
+
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^art_14-1] mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40000 Franken.
+
+<sup>2</sup> Wer gegen die Vorschriften der §§ 4 Absatz 3, 5 Absätze 2–4, 6, 7 Absätze 2 und 3, 8, 9, 10 Absatz 1 und 11 Absatz 1 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20000 Franken, in leichten Fällen bis 5000 Franken bestraft.
+
+[^art_14-1]: SRL Nr. 709a
+
+## V. Schlussbestimmungen
+
+### § 15 <a id="art-15"></a>
+
+Aufhebung eines Erlasses Die Verordnung zum Schutze des Tutensees und seiner Umgebung in der Gemeinde Menznau vom 23. November 1970[^art_15-1] wird aufgehoben.
+
+[^art_15-1]: V XVII 953 (SRL Nr. 711g)
+
+### § 16 <a id="art-16"></a>
