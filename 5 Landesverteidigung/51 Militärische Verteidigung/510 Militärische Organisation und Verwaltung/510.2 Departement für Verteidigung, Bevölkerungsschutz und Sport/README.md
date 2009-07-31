@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [510.211.2](510.211.2%20Verordnung%20%C3%BCber%20die%20Informatik%20im%20Eidgen%C3%B6ssischen%20Departement%E2%80%A6%20%28Informatikverordnung%20VBS%29.md) | Verordnung vom 15. September 1997 über die Informatik im Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (Informatikverordnung VBS) |  | 1997-10-15 | 1997-10-15 ([AS 1997 2260](https://fedlex.data.admin.ch/eli/oc/1997/2260_2260_2260)) |
 | [510.211.3](510.211.3%20Verordnung%20des%20VBS%20%C3%BCber%20den%20Flugdienst%20der%20Gruppe%20R%C3%BCstung%20%282003%29.md) | Verordnung des VBS vom 15. Mai 2003 über den Flugdienst der Gruppe Rüstung |  | 2003-06-01 | 2003-06-01 ([AS 2003 1297](https://fedlex.data.admin.ch/eli/oc/2003/223)) |
+| [510.215](510.215%20Verordnung%20%C3%BCber%20internationale%20milit%C3%A4rische%20Kontakte%20%28VIMK%29.md) | Verordnung vom 24. Juni 2009 über internationale militärische Kontakte (VIMK) | VIMK | 2009-08-01 | 2009-08-01 ([AS 2009 3461](https://fedlex.data.admin.ch/eli/oc/2009/425)) |
 | [510.291](510.291%20Verordnung%20%C3%BCber%20die%20Nachrichtendienste%20im%20Eidgen%C3%B6ssischen%E2%80%A6%20%28Nachrichtendienstverordnung%20VBS%2C%20VND%29%20%282003%29.md) | Verordnung vom 26. September 2003 über die Nachrichtendienste im Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (Nachrichtendienstverordnung VBS, VND) | VND | 2004-01-01 | 2007-10-01 ([AS 2007 4307](https://fedlex.data.admin.ch/eli/oc/2007/573)) |
 | [510.292](510.292%20Verordnung%20%C3%BCber%20die%20elektronische%20Kriegf%C3%BChrung%20%28VEKF%29%20%282003%29.md) | Verordnung vom 15. Oktober 2003 über die elektronische Kriegführung (VEKF) | VEKF | 2003-11-01 | 2009-01-01 ([AS 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
