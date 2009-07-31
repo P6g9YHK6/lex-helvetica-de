@@ -4,7 +4,7 @@ nr: "5"
 title: "Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht"
 short: "NG"
 link: "https://srl.lu.ch/app/de/texts_of_law/5"
-version_date: "2009-01-01"
+version_date: "2009-08-01"
 type: "Gesetz"
 adopted: "1948-12-01"
 in_force_since: "2005-04-01"
@@ -13,11 +13,11 @@ source_format: "pdf"
 
 # Nr. 5 Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht 
 
-## vom 1. Dezember 1948* (Stand 1. Januar 2009)
+## vom 1. Dezember 1948* (Stand 1. August 2009)
 
-Der Grosse Rat des Kantons Luzern beschliesst:[^vom_1_dezember_1948_stand_1_januar_2009-1]
+Der Grosse Rat des Kantons Luzern beschliesst:[^vom_1_dezember_1948_stand_1_august_2009-1]
 
-[^vom_1_dezember_1948_stand_1_januar_2009-1]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_1_dezember_1948_stand_1_august_2009-1]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Niederlassung und Aufenthalt[^i_niederlassung_und_aufenthalt2-1]
 
@@ -40,11 +40,21 @@ Der Grosse Rat des Kantons Luzern beschliesst:[^vom_1_dezember_1948_stand_1_janu
 
 [^art_2-1]: SR 101
 
+### § 2a[^art_2a-1] Melde- und Auskunftspflicht <a id="art-2a"></a>
+
+<sup>1</sup> Wer in einer Gemeinde Wohnsitz nimmt oder als Aufenthalter verweilt, hat sich zu Beginn und bei Beendigung bei der Gemeinde zu melden. Die Meldepflicht besteht auch bei einem Umzug innerhalb der Gemeinde oder innerhalb eines Gebäudes.
+
+<sup>2</sup> Es ist wahrheitsgetreu Auskunft zu geben über die im Einwohnerregister zu erfassenden Daten. Diese sind, soweit erforderlich, zu belegen.
+
+[^art_2a-1]: Eingefügt durch Registergesetz vom 25. Mai 2009, in Kraft seit dem 1. August 2009 (G 2009 253).
+
 ### § 3 Niederlassung <a id="art-3"></a>
 
 - a. Allgemeine Vorschriften
 
-Wer in einer Gemeinde des Kantons Wohnsitz nimmt oder dort länger als zwei Monate verweilen will, hat zur Begründung der Niederlassung binnen zehn Tagen folgende Vorschriften zu erfüllen: a. Schweizer Bürger, die nicht Kantonsbürger sind, müssen ihren Heimatschein oder eine andere gleichbedeutende Ausweisschrift einlegen; b. Kantonsbürger, die sich nicht in ihrer Heimatgemeinde niederlassen, müssen den Heimatschein einlegen. Ein vor Inkrafttreten dieses Gesetzes ausgestelltes Heimatzeugnis gilt als vollwertige Ausweisschrift. c. Ausländer müssen die Reisepässe oder die in Niederlassungsverträgen vorgesehenen besonderen Ausweise abgeben; d. von den neu zuziehenden zusammenlebenden Familien müssen neben dem Vater auch die volljährigen Kinder Ausweisschriften abgeben.
+Wer in einer Gemeinde des Kantons Wohnsitz nimmt oder dort länger als drei Monate verweilen will, hat zur Begründung der Niederlassung binnen 14 Tagen folgende Vorschriften zu erfüllen:[^art_3-1] a. Schweizer Bürger, die nicht Kantonsbürger sind, müssen ihren Heimatschein oder eine andere gleichbedeutende Ausweisschrift einlegen; b. Kantonsbürger, die sich nicht in ihrer Heimatgemeinde niederlassen, müssen den Heimatschein einlegen. Ein vor Inkrafttreten dieses Gesetzes ausgestelltes Heimatzeugnis gilt als vollwertige Ausweisschrift. c. Ausländer müssen die Reisepässe oder die in Niederlassungsverträgen vorgesehenen besonderen Ausweise abgeben; d. von den neu zuziehenden zusammenlebenden Familien müssen neben dem Vater auch die volljährigen Kinder Ausweisschriften abgeben.
+
+[^art_3-1]: Fassung gemäss Registergesetz vom 25. Mai 2009, in Kraft seit dem 1. August 2009 (G 2009 253).
 
 ### § 4 <a id="art-4"></a>
 
@@ -54,7 +64,7 @@ Wer in einer Gemeinde des Kantons Wohnsitz nimmt oder dort länger als zwei Mona
 
 <sup>2</sup> Kantonsbürger, die in ihrer Heimatgemeinde wohnen und verbleiben, müssen keine Ausweisschriften abgeben.
 
-<sup>3</sup> Dagegen müssen die in ihre Heimatgemeinde zurückkehrenden Bürger die Ausweisschriften bei der Gemeinde hinterlegen.[^art_4-2]
+<sup>3</sup> Dagegen müssen die in ihre Heimatgemeinde zurückkehrenden Bürger die Ausweisschriften bei der Gemeinde hinterlegen.[^art_4-2] 3
 
 <sup>4</sup> Bürger, die sich während der Dauer ihrer Niederlassung in der Heimatgemeinde Ausweisschriften ausstellen liessen, haben diese bei der Gemeinde zu hinterlegen, sobald sie diese nicht mehr benötigen.[^art_4-3]
 
@@ -64,11 +74,9 @@ Wer in einer Gemeinde des Kantons Wohnsitz nimmt oder dort länger als zwei Mona
 
 ### § 5[^art_5-1] <a id="art-5"></a>
 
-Aufenthalt Wer in einer Gemeinde vorübergehend verweilen will, ohne Niedergelassener gemäss § 3 zu sein, gilt als Aufenthalter. Als solcher bedarf er einer Aufenthaltsbewilligung der Gemeinde, falls er nicht Bürger dieser Gemeinde ist. Aufenthalter müssen sich innert 3
+Aufenthalt Wer in einer Gemeinde vorübergehend verweilen will, ohne Niedergelassener gemäss § 3 zu sein, gilt als Aufenthalter. Als solcher bedarf er einer Aufenthaltsbewilligung der Gemeinde, falls er nicht Bürger dieser Gemeinde ist. Aufenthalter müssen sich innert 14 Tagen bei der Gemeinde anmelden und den Ausweis hinterlegen, dass sie ihre Niederlassung gesetzlich geregelt haben.
 
-zehn Tagen bei der Gemeinde anmelden und den Ausweis hinterlegen, dass sie ihre Niederlassung gesetzlich geregelt haben.
-
-[^art_5-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_5-1]: Fassung gemäss Registergesetz vom 25. Mai 2009, in Kraft seit dem 1. August 2009 (G 2009 253).
 
 ### § 6[^art_6-1] Zuständigkeit <a id="art-6"></a>
 
@@ -90,11 +98,11 @@ zehn Tagen bei der Gemeinde anmelden und den Ausweis hinterlegen, dass sie ihre 
 
 ### § 8 Erwerbstätige Aufenthalter <a id="art-8"></a>
 
-<sup>1</sup> Arbeitnehmer, die in einer Gemeinde arbeiten und sich aufhalten, das Wochenende und die sonstige gesetzliche Ruhezeit jedoch regelmässig an ihrem Wohnsitz im gemeinsamen Haushalt ihrer Eltern oder ihrer Familien verbringen, können anstelle des Heimatscheines den Ausweis hinterlegen, dass sie in einer andern Gemeinde niedergelassen sind. Dieser Ausweis ist innert Monatsfrist bei der Gemeinde des Arbeitsortes einzulegen.[^art_8-1]
+<sup>1</sup> Arbeitnehmer, die in einer Gemeinde arbeiten und sich aufhalten, das Wochenende und die sonstige gesetzliche Ruhezeit jedoch regelmässig an ihrem Wohnsitz im gemeinsamen Haushalt ihrer Eltern oder ihrer Familien verbringen, können anstelle des Heimatscheines den Ausweis hinterlegen, dass sie in einer andern Gemeinde niedergelassen sind. Dieser Ausweis ist innert Monatsfrist bei der Gemeinde des Arbeitsortes einzulegen.[^art_8-1] 4
 
 <sup>2</sup> Wer in einer Gemeinde, in welcher er nicht Bürger ist und auch nicht wohnt, einen selbständigen Beruf oder ein Gewerbe (mit Ausnahme des Reisendengewerbes) betreibt, hat innert Monatsfrist bei der Gemeinde den Nachweis zu erbringen, dass er in einer andern Gemeinde niedergelassen ist.[^art_8-2]
 
-<sup>3</sup> Arbeitnehmer, die sich nur während der Arbeitszeit in einer Gemeinde aufhalten und regelmässig an ihren Wohnsitz zurückkehren, gelten nicht als Aufenthalter im Sinne dieses Gesetzes und sind an ihrem Arbeitsort von Anmeldung und Schrifteneinlage befreit. 4
+<sup>3</sup> Arbeitnehmer, die sich nur während der Arbeitszeit in einer Gemeinde aufhalten und regelmässig an ihren Wohnsitz zurückkehren, gelten nicht als Aufenthalter im Sinne dieses Gesetzes und sind an ihrem Arbeitsort von Anmeldung und Schrifteneinlage befreit.
 
 [^art_8-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 [^art_8-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
@@ -118,20 +126,31 @@ Meldepflicht an den Sektionschef Bei dienst- und ersatzpflichtigen Schweizer Bü
 
 ### § 12 Aufbewahrung der Schriften; Auskunfts- und Einsichtsrecht[^art_12-1] <a id="art-12"></a>
 
-<sup>1</sup> Die Gemeinden verwahren die Schriften und führen über deren Ein- und Ausgang und über die ausgestellten Schriftenempfangsscheine genaue chronologische und alphabetische Kontrolle nach einheitlichen, vom Regierungsrat festgelegten Formularen.[^art_12-2]
+<sup>1</sup> Die Gemeinden verwahren die Schriften und führen über deren Ein- und Ausgang und über die ausgestellten Schriftenempfangsscheine genaue chronologische und alphabetische Kontrolle nach einheitlichen, vom Regierungsrat festgelegten Formularen.[^art_12-2] 5
 
-<sup>2</sup> Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten vom 2. Juli 1990 [^art_12-3].[^art_12-4] 5
+<sup>2</sup> Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten vom 2. Juli 1990[^art_12-3].[^art_12-4]
+
+<sup>3</sup> … [^art_12-5]
 
 [^art_12-1]: Fassung gemäss Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G 1990 513). 
 [^art_12-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 [^art_12-3]: SRL Nr. 38
 [^art_12-4]: Fassung gemäss Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G 1990 513). 
+[^art_12-5]: Aufgehoben durch Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G 1990 513). 
 
-### § 13[^art_13-1] <a id="art-13"></a>
+### § 13[^art_13-1] Einwohnerregister <a id="art-13"></a>
 
-Einwohnerkontrolle Die Gemeinden haben zudem eine Einwohnerkontrolle in Karteiform zu führen. Sie soll neben den Personalien auch die Staats- und Konfessionszugehörigkeit, den Tag der Anmeldung, den früheren Wohnort, das Datum des Wegzuges und die Angabe des neuen Wohnortes enthalten.
+<sup>1</sup> Die Gemeinden führen gemäss den Vorgaben des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz) vom 23. Juni 2006 ein Einwohnerregister in elektronischer Form.
 
-[^art_13-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+<sup>2</sup> Im Einwohnerregister sind folgende Merkmale zu führen: a. Merkmale gemäss Artikel 6 des Registerharmonisierungsgesetzes, b. Name und Vorname der Eltern bei der Geburt des Kindes, c. Name und Vorname des Ehegatten oder des eingetragenen Partners, d. lediger Name, Allianzname, Name in ausländischem Pass, Aliasname und Rufname, e. Datum Zivilstandsereignis, f. Feuerwehrpflicht, g. Sorgerecht und zivilrechtliche Handlungsfähigkeit, h. Sperrvermerke.
+
+<sup>3</sup> Der Regierungsrat kann nach Rücksprache mit dem kantonalen Beauftragten für den Datenschutz durch Verordnung die Führung weiterer Merkmale vorsehen, sofern dies zur Erfüllung kantonaler oder kommunaler Aufgaben notwendig ist. Er beachtet dabei den Persönlichkeitsschutz.
+
+<sup>4</sup> Er bestimmt, wie die Merkmale zu führen sind, die nicht im amtlichen Katalog gemäss Artikel 4 Absatz 4 des Registerharmonisierungsgesetzes aufgeführt sind.
+
+<sup>5</sup> Die Gemeinden tauschen beim Wegzug und Zuzug von Personen die Daten der Einwohnerregister laufend untereinander aus.
+
+[^art_13-1]: Fassung gemäss Registergesetz vom 25. Mai 2009, in Kraft seit dem 1. August 2009 (G 2009 253).
 
 ### § 14 <a id="art-14"></a>
 
@@ -139,7 +158,7 @@ Rückgabe der Ausweisschriften und Pass- oder Schriftensperre[^art_14-1]
 
 <sup>1</sup> Beim Wegzug aus der Gemeinde sind die Ausweisschriften dem Eigentümer gegen Rückgabe des Empfangsscheines sofort kostenlos auszuhändigen.
 
-<sup>2</sup> Für die Ausländer gelten die fremdenpolizeilichen Vorschriften.
+<sup>2</sup> Für die Ausländer gelten die fremdenpolizeilichen Vorschriften. 6
 
 <sup>3</sup> Das Justiz- und Sicherheitsdepartement[^art_14-2]  und die zuständigen Strafbehörden können gegenüber strafrechtlich Angeschuldigten oder Verdächtigen die Pass- oder Schriftensperre verfügen.
 
@@ -160,7 +179,7 @@ Rückgabe der Ausweisschriften und Pass- oder Schriftensperre[^art_14-1]
 
 <sup>3</sup> Die Kaution dient der Sicherstellung öffentlich-rechtlicher Ansprüche und der Bedingungen, die in der Aufenthaltsbewilligung enthalten sind.
 
-<sup>4</sup> Das Amt für Migration kann in Härtefällen auf die Kaution verzichten. 6
+<sup>4</sup> Das Amt für Migration kann in Härtefällen auf die Kaution verzichten.
 
 [^art_15a-1]: Eingefügt durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305).
 
@@ -170,17 +189,23 @@ Kontrollpflicht der Gemeinden Die Gemeinden haben die Ausweisschriften jener Per
 
 [^art_16-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### § 17 <a id="art-17"></a>
+### § 17[^art_17-1] Ergänzende und subsidiäre Auskunftspflicht <a id="art-17"></a>
 
-Sonderregelung für grössere Gemeinden Der Regierungsrat ist ermächtigt, für Gemeinden mit grösserer Bevölkerungsdichte besondere Verordnungen über das Schriftenkontrollwesen zu erlassen oder zu genehmigen, in denen die Anzeige des Wohnungswechsels innerhalb der Gemeinde vorgeschrieben und in denen die Logis- und Arbeitgeber sowie die Vermieter von Gewerbelokalen zur Anmeldung der Logis- und Arbeitnehmer und der Lokalmieter verpflichtet werden.
+<sup>1</sup> Die Vermieter beziehungsweise die Liegenschaftsverwaltungen sind verpflichtet, der Gemeinde Namen und Vornamen sowie Mietbeginn und -ende der ein-, um- und wegziehenden Mieter unentgeltlich zu melden. Sie geben auch den eidgenössischen Gebäudeidentifikator (EGID) und den eidgenössischen Wohnungsidentifikator (EWID) 7
 
-### § 18 Sanktionen <a id="art-18"></a>
+bekannt. Diese Verpflichtung gilt ebenso für Logisgeber über die in ihrem Haushalt wohnenden Personen.
 
-<sup>1</sup> Wer der schriftlichen Mahnung zur Ordnung des Wohnsitzes nach Vorschrift dieses Gesetzes innert acht Tagen nicht Folge leistet, wird mit einer Geldbusse von 5 bis 50 Franken bestraft und mit sämtlichen Kosten belastet. Überdies können Säumige nach erfolgloser Verwarnung und Bestrafung aus der Gemeinde weggewiesen werden.
+<sup>2</sup> Leiter von Kollektivhaushalten haben der Gemeinde die Bewohner unentgeltlich zu melden. Der Regierungsrat regelt das Nähere.
 
-<sup>2</sup> Die Gemeinde hat die Geldbussen und die Wegweisung durch schriftliches Erkenntnis auszusprechen. Die Busse fällt in die Polizeikasse der Gemeinde.[^art_18-1]
+<sup>3</sup> Wird die Meldepflicht gemäss § 2a nicht erfüllt, haben der Gemeinde auf Anfrage hin unentgeltlich Auskunft zu erteilen: a. Arbeitgeber über die Wohn- und Zustelladressen der bei ihnen beschäftigten meldepflichtigen Personen, b. Elektrizitätsversorgungsunternehmen und andere Anbieter leitungsgebundener Dienste über Daten, die zur Bestimmung und Nachführung der Wohnungsidentifikation notwendig sind.
 
-[^art_18-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_17-1]: Fassung gemäss Registergesetz vom 25. Mai 2009, in Kraft seit dem 1. August 2009 (G 2009 253).
+
+### § 18[^art_18-1] <a id="art-18"></a>
+
+Sanktionen Wer den in diesem Gesetz festgelegten Melde- und Auskunftspflichten trotz Mahnung nicht nachkommt, kann von der Gemeinde mit Busse bis 1000 Franken bestraft werden. Die Busse fällt in die Gemeindekasse.
+
+[^art_18-1]: Fassung gemäss Registergesetz vom 25. Mai 2009, in Kraft seit dem 1. August 2009 (G 2009 253).
 
 ### § 19[^art_19-1] <a id="art-19"></a>
 
@@ -192,9 +217,7 @@ Rechtsmittel Gegen die in Anwendung dieses Gesetzes erlassenen Entscheide kann b
 
 <sup>1</sup> Die Aufsicht auf dem Gebiet der Fremdenpolizei und des Niederlassungswesens obliegt dem Justiz- und Sicherheitsdepartement[^art_20-2] .
 
-<sup>2</sup> Das Justiz- und Sicherheitsdepartement ist insbesondere berechtigt, die Kontrollen und Ausweisschriften zur Einsicht sowie Kontrollauszüge zu verlangen und durch seine Organe die vorschriftsgemässe Führung der Kontrolle prüfen zu lassen. Die Regierungsstatthalter haben bei der ordentlichen Untersuchung der Gemeinden die Führung dieser 7
-
-Kontrollen zu prüfen und über Mängel dem Justiz- und Sicherheitsdepartement einen schriftlichen Bericht einzureichen.[^art_20-3]
+<sup>2</sup> Das Justiz- und Sicherheitsdepartement ist insbesondere berechtigt, die Kontrollen und Ausweisschriften zur Einsicht sowie Kontrollauszüge zu verlangen und durch seine Organe die vorschriftsgemässe Führung der Kontrolle prüfen zu lassen. Die Regierungsstatthalter haben bei der ordentlichen Untersuchung der Gemeinden die Führung dieser Kontrollen zu prüfen und über Mängel dem Justiz- und Sicherheitsdepartement einen schriftlichen Bericht einzureichen.[^art_20-3] 8
 
 [^art_20-1]: Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273). 
 [^art_20-2]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden die Bezeichnungen «Wirtschaftsdepartement» und «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
@@ -208,13 +231,13 @@ Kontrollen zu prüfen und über Mängel dem Justiz- und Sicherheitsdepartement e
 
 [^art_20b-1]: Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## II. Zwangsmassnahmen im Ausländerrecht[^ii_zwangsmassnahmen_im_ausländerrecht33-1]
+## II. Zwangsmassnahmen im Ausländerrecht[^ii_zwangsmassnahmen_im_ausländerrecht36-1]
 
-[^ii_zwangsmassnahmen_im_ausländerrecht33-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+[^ii_zwangsmassnahmen_im_ausländerrecht36-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-### 1. Allgemeines[^1_allgemeines34-1]
+### 1. Allgemeines[^1_allgemeines37-1]
 
-[^1_allgemeines34-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+[^1_allgemeines37-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
 #### § 21[^art_21-1] Zuständigkeiten <a id="art-21"></a>
 
@@ -228,13 +251,13 @@ Kontrollen zu prüfen und über Mängel dem Justiz- und Sicherheitsdepartement e
 
 #### § 22[^art_22-1] <a id="art-22"></a>
 
-Meldungen Das Amt für Migration meldet den zuständigen Bundesbehörden unverzüglich die angeordnete Vorbereitungs- und Ausschaffungshaft, die Haftüberprüfung, -verlängerung und -entlassung sowie Gebietsverbote. 8
+Meldungen Das Amt für Migration meldet den zuständigen Bundesbehörden unverzüglich die angeordnete Vorbereitungs- und Ausschaffungshaft, die Haftüberprüfung, -verlängerung und -entlassung sowie Gebietsverbote. 9
 
 [^art_22-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-### 2. Vorbereitungs- und Ausschaffungshaft[^2_vorbereitungs_und_ausschaffungshaft37-1]
+### 2. Vorbereitungs- und Ausschaffungshaft[^2_vorbereitungs_und_ausschaffungshaft40-1]
 
-[^2_vorbereitungs_und_ausschaffungshaft37-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+[^2_vorbereitungs_und_ausschaffungshaft40-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
 #### § 23[^art_23-1] Verfahren vor dem Amt für Migration <a id="art-23"></a>
 
@@ -260,7 +283,7 @@ Aktenüberweisung Das Amt für Migration überweist seine Verfügung samt Akten 
 
 <sup>1</sup> Der Richter bestimmt unverzüglich den Termin für die mündliche Verhandlung, erlässt die Vorladung und bietet, soweit erforderlich, einen Übersetzer auf.
 
-<sup>2</sup> Das Amt für Migration und die inhaftierte Person werden zur mündlichen Verhandlung vorgeladen. 9
+<sup>2</sup> Das Amt für Migration und die inhaftierte Person werden zur mündlichen Verhandlung vorgeladen. 10
 
 <sup>3</sup> In der Vorladung wird auf die mögliche Akteneinsicht hingewiesen.
 
@@ -302,7 +325,7 @@ Mündliche Verhandlung Die inhaftierte Person und ein Vertreter des Amtes für M
 
 #### § 30[^art_30-1] Haftvollzug <a id="art-30"></a>
 
-<sup>1</sup> Entsprechend dem Zweck der Haft und solange der Betrieb des Ausschaffungsgefängnisses es ermöglicht, ist der inhaftierten Person die grösstmögliche Freiheit zu gewähren. Die inhaftierte Person kann insbesondere mit dem Rechtsbeistand unbeschränkt mündlich und schriftlich verkehren, im Rahmen der Hausordnung Besuche empfangen 10
+<sup>1</sup> Entsprechend dem Zweck der Haft und solange der Betrieb des Ausschaffungsgefängnisses es ermöglicht, ist der inhaftierten Person die grösstmögliche Freiheit zu gewähren. Die inhaftierte Person kann insbesondere mit dem Rechtsbeistand unbeschränkt mündlich und schriftlich verkehren, im Rahmen der Hausordnung Besuche empfangen 11
 
 und mit Angehörigen und Bezugspersonen korrespondieren. Sie kann sich täglich eine Stunde im Freien aufhalten und ist nicht zur Arbeit verpflichtet. Den Bedürfnissen von Eltern mit Kindern ist besonders Rechnung zu tragen.
 
@@ -324,9 +347,9 @@ und mit Angehörigen und Bezugspersonen korrespondieren. Sie kann sich täglich 
 
 [^art_31-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-### 3. Gebietsverbot[^3_gebietsverbot47-1]
+### 3. Gebietsverbot[^3_gebietsverbot50-1]
 
-[^3_gebietsverbot47-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+[^3_gebietsverbot50-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
 #### § 32[^art_32-1] Verfahren <a id="art-32"></a>
 
@@ -338,7 +361,7 @@ und mit Angehörigen und Bezugspersonen korrespondieren. Sie kann sich täglich 
 
 <sup>4</sup> Der Richter entscheidet aufgrund der Akten. Eine mündliche Verhandlung kann angeordnet werden.
 
-<sup>5</sup> Der Entscheid wird schriftlich zugestellt. 11
+<sup>5</sup> Der Entscheid wird schriftlich zugestellt. 12
 
 [^art_32-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
@@ -348,9 +371,9 @@ Personenregister Das Amt für Migration führt ein Register über Personen, die 
 
 [^art_33-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-### 4. Durchsuchung[^4_durchsuchung50-1]
+### 4. Durchsuchung[^4_durchsuchung53-1]
 
-[^4_durchsuchung50-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+[^4_durchsuchung53-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
 #### § 34[^art_34-1] <a id="art-34"></a>
 
@@ -382,13 +405,13 @@ Ergänzende Verfahrensregeln Auf das Verfahren bezüglich der Zwangsmassnahmen i
 
 #### § 37[^art_37-1] <a id="art-37"></a>
 
-Strafbestimmung Widerhandlungen nach Artikel 23a ANAG werden durch den Strafrichter beurteilt. 12
+Strafbestimmung Widerhandlungen nach Artikel 23a ANAG werden durch den Strafrichter beurteilt. 13
 
 [^art_37-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
-## III. Vollzug[^iii_vollzug58-1]
+## III. Vollzug[^iii_vollzug61-1]
 
-[^iii_vollzug58-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+[^iii_vollzug61-1]: Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 
 ### § 38[^art_38-1] <a id="art-38"></a>
 
@@ -405,5 +428,3 @@ Im Namen des Grossen Rates Der Präsident: A. Stalder Die Sekretäre: J. Niffele
 [^art_38-3]: Das Gesetz über das Niederlassungswesen wurde am 4. Dezember 1948 im Kantonsblatt veröffentlicht (K 1948 1066). Es wurde am 15. Februar 1949 vom Bundesrat genehmigt und vom Regierungsrat auf den 1. April 1949 in Kraft erklärt. Die Referendumsfrist lief am 13. Januar 1949 unbenützt ab (K 1949 95). 
 
 \* G XIV 115. Fassung des Titels gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar
-
-<sup>20</sup> Aufgehoben durch Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G 1990 513). 
