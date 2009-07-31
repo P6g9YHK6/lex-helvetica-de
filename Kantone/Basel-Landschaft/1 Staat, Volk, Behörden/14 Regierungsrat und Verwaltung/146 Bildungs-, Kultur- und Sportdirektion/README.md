@@ -12,7 +12,7 @@
 | [146.12](146.12%20Dienstordnung%20des%20Generalsekretariates%20der%20Bildungs-%2C%20Kultur%20und%20Sportdirektion%20BL.md) | Dienstordnung des Generalsekretariates der Bildungs-, Kultur und Sportdirektion BL |  | 2003-08-01 | 2007-08-01 |
 | [146.13](146.13%20Dienstordnung%20des%20Sportamtes.md) | Dienstordnung des Sportamtes |  | 2004-04-01 | 2004-04-01 |
 | [146.14](146.14%20Dienstordnung%20der%20Dienststelle%20Gymnasien.md) | Dienstordnung der Dienststelle Gymnasien |  | 2003-08-01 | 2003-08-01 |
-| [146.41](146.41%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Volksschulen.md) | Dienstordnung des Amtes für Volksschulen |  | 2003-08-01 | 2003-08-01 |
+| [146.41](146.41%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Volksschulen.md) | Dienstordnung des Amtes für Volksschulen |  | 2003-08-01 | 2009-08-01 |
 | [146.54](146.54%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Berufsbildung%20und%20Berufsberatung.md) | Dienstordnung des Amtes für Berufsbildung und Berufsberatung |  | 2003-08-01 | 2003-08-01 |
 | [146.551](146.551%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Hauptabteilung%20Berufsbildung%20der%20Dienststelle%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BMH%29.md) | Verordnung über die Gebühren der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen | Gebührenverordnung BMH | 2003-01-01 | 2003-01-01 |
 | [146.56](146.56%20Dienstordnung%20der%20Schul-%20und%20B%C3%BCromaterialverwaltung%20und%20des%20Verlags%20des%20Kantons%20Basel-Landschaft.md) | Dienstordnung der Schul- und Büromaterialverwaltung und des Verlags des Kantons Basel-Landschaft |  | 2003-08-01 | 2003-08-01 |

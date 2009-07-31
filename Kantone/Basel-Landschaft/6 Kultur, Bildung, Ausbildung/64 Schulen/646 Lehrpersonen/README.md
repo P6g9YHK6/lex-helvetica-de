@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [646.40](646.40%20Verordnung%20%C3%BCber%20den%20Berufsauftrag%20und%20die%20Arbeitszeit%20von%20Lehrpersonen%20%28Vo%20AZ%20LP%29.md) | Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen | Vo AZ LP | 2005-08-01 | 2005-08-01 |
+| [646.40](646.40%20Verordnung%20%C3%BCber%20den%20Berufsauftrag%20und%20die%20Arbeitszeit%20von%20Lehrpersonen%20%28Vo%20AZ%20LP%29.md) | Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen | Vo AZ LP | 2005-08-01 | 2009-08-01 |
 | [646.41](646.41%20Verordnung%20%C3%BCber%20die%20Amtliche%20Kantonalkonferenz%20der%20Lehrerinnen%20und%20Lehrer%20des%20Kantons%E2%80%A6%20%28Vo%20AKK%29.md) | Verordnung über die Amtliche Kantonalkonferenz der Lehrerinnen und Lehrer des Kantons Basel-Landschaft | Vo AKK | 2005-08-01 | 2005-08-01 |
