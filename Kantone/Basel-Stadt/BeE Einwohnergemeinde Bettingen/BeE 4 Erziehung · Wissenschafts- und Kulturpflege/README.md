@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [BeE 411.500](BeE%20411.500%20Vertrag%20betreffend%20die%20Zusammenarbeit%20der%20Gemeinden%20Bettingen%20und%20Riehen%20f%C3%BCr%20den%20Betrieb%E2%80%A6%20%28Schulvertrag%29.md) | Vertrag betreffend die Zusammenarbeit der Gemeinden Bettingen und Riehen für den Betrieb und die Finanzierung ihrer Schulen [1] | Schulvertrag | 2009-08-01 | 2009-08-01 |
 | [BeE 412.100](BeE%20412.100%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20den%20Gemeinden%20Bettingen%20und%20Riehen%E2%80%A6%20%28Schulvereinbarung%29.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen betreffend die kommunale Primarstufe [1] | Schulvereinbarung | 2009-06-28 | 2009-06-28 |
 | [BeE 412.300](BeE%20412.300%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Gemeinden%20Riehen%20und%20Bettingen%20im%20Kindergartenwesen.md) | Vereinbarung über die Zusammenarbeit der Gemeinden Riehen und Bettingen im Kindergartenwesen |  | 2005-01-01 | 2005-01-01 |
 | [BeE 491.100](BeE%20491.100%20Ordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Ausbildungsbeitr%C3%A4gen%20aus%20dem%20Stipendienfonds%20der%20Gemeinde%20Bettingen.md) | Ordnung über die Ausrichtung von Ausbildungsbeiträgen aus dem Stipendienfonds der Gemeinde Bettingen |  | 1989-12-19 | 1989-12-19 |
