@@ -19,4 +19,4 @@
 | [411.301](411.301%20Beschluss%20bez%C3%BCglich%20der%20Beitr%C3%A4ge%20an%20die%20t%C3%A4glichen%20Schulgelder%2C%20die%20die%20%C3%B6ffentliche%20Hand%E2%80%A6.md) | Beschluss bezüglich der Beiträge an die täglichen Schulgelder, die die öffentliche Hand den Institutionen ausrichtet |  | 1993-01-01 | 1993-01-01 |
 | [411.35](411.35%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2009-04-01 | 2009-04-01 |
 | [411.4](411.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule%20%28HarmoS-Konkordat%29.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS-Konkordat | 2008-10-01 | 2008-10-01 |
-| [411.5](411.5%20Westschweizer%20Schulvereinbarung.md) | Westschweizer Schulvereinbarung |  | 2008-10-01 | 2008-10-01 |
+| [411.5](411.5%20Westschweizer%20Schulvereinbarung.md) | Westschweizer Schulvereinbarung |  | 2008-10-01 | 2009-08-01 |
