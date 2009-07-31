@@ -12,7 +12,7 @@
 | [170.100](170.100%20Gesetz%20%C3%BCber%20den%20Grossen%20Rat%20%28Grossratsgesetz%3B%20GRG%29.md) | Gesetz über den Grossen Rat | Grossratsgesetz; GRG | 2006-06-01 | 2008-01-01 |
 | [170.140](170.140%20Gesch%C3%A4ftsordnung%20des%20Grossen%20Rates%20%28GGO%29.md) | Geschäftsordnung des Grossen Rates | GGO | 2006-06-01 | 2008-11-01 |
 | [170.300](170.300%20Regierungs-%20und%20Verwaltungsorganisationsgesetz%20%28RVOG%29.md) | Regierungs- und Verwaltungsorganisationsgesetz | RVOG | 2007-01-01 | 2008-01-01 |
-| [170.310](170.310%20Regierungs-%20und%20Verwaltungsorganisationsverordnung%20%28RVOV%29.md) | Regierungs- und Verwaltungsorganisationsverordnung | RVOV | 2007-01-01 | 2009-04-01 |
+| [170.310](170.310%20Regierungs-%20und%20Verwaltungsorganisationsverordnung%20%28RVOV%29.md) | Regierungs- und Verwaltungsorganisationsverordnung | RVOV | 2007-01-01 | 2009-08-01 |
 | [170.340](170.340%20Verordnung%20betreffend%20die%20%C3%9Cbertragung%20von%20Befugnissen%20der%20Regierung%20auf%20die%20Departemente%E2%80%A6.md) | Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen |  | 1998-10-27 | 2009-01-01 |
 | [170.360](170.360%20Geb%C3%BChrenverordnung%20f%C3%BCr%20die%20Standeskanzlei.md) | Gebührenverordnung für die Standeskanzlei |  | 1998-07-01 | 1998-07-01 |
 | [170.380](170.380%20Gesetz%20%C3%BCber%20die%20Geh%C3%A4lter%20und%20die%20berufliche%20Vorsorge%20der%20Mitglieder%20der%20Regierung%20%28GGVR%29.md) | Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der Regierung | GGVR | 1994-09-29 | 2007-01-01 ([GR 2007-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1429/pdf_file)) |
