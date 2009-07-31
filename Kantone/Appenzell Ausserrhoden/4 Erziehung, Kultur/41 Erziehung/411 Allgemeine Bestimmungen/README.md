@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.0](411.0%20Gesetz%20%C3%BCber%20Schule%20und%20Bildung%20%28Schulgesetz%29.md) | Gesetz über Schule und Bildung | Schulgesetz | 2001-08-01 | 2008-01-01 |
-| [411.1](411.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Schule%20und%20Bildung%20%28Schulverordnung%29.md) | Verordnung zum Gesetz über Schule und Bildung | Schulverordnung | 2001-08-01 | 2008-01-01 |
+| [411.0](411.0%20Gesetz%20%C3%BCber%20Schule%20und%20Bildung%20%28Schulgesetz%29.md) | Gesetz über Schule und Bildung | Schulgesetz | 2001-08-01 | 2009-08-01 |
+| [411.1](411.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Schule%20und%20Bildung%20%28Schulverordnung%29.md) | Verordnung zum Gesetz über Schule und Bildung | Schulverordnung | 2001-08-01 | 2009-08-01 |
 | [411.10](411.10%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 |
 | [411.11](411.11%20Verordnung%20zu%20den%20Disziplinarmassnahmen%20%28Disziplinarverordnung%29.md) | Verordnung zu den Disziplinarmassnahmen | Disziplinarverordnung | 2003-08-01 | 2003-08-01 |
 | [411.12](411.12%20Verordnung%20zu%20den%20F%C3%B6rderangeboten%20in%20den%20Gemeinden.md) | Verordnung zu den Förderangeboten in den Gemeinden |  | 2003-08-01 | 2003-08-01 |
