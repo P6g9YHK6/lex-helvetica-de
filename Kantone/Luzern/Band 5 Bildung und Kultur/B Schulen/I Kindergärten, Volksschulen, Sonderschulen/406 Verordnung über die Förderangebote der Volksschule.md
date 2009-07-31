@@ -3,7 +3,7 @@ canton: "LU"
 nr: "406"
 title: "Verordnung über die Förderangebote der Volksschule"
 link: "https://srl.lu.ch/app/de/texts_of_law/406"
-version_date: "2008-01-01"
+version_date: "2009-08-01"
 type: "Verordnung"
 adopted: "2011-04-12"
 in_force_since: "2005-08-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 406 Verordnung über die Förderangebote der Volksschule 
 
-## vom 21. Dezember 1999* (Stand 1. Januar 2008)
+## vom 21. Dezember 1999 * (Stand 1. August 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 8 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_21_dezember_1999_stand_1_januar_2008-1] ,
+gestützt auf § 8 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_21_dezember_1999_stand_1_august_2009-1] ,
 
 beschliesst:
 
-[^vom_21_dezember_1999_stand_1_januar_2008-1]: SRL Nr. 400a
+[^vom_21_dezember_1999_stand_1_august_2009-1]: SRL Nr. 400a
 
 ## I. Allgemeines
 
@@ -82,7 +82,7 @@ beschliesst:
 
 <sup>1</sup> Lehrplan und Wochenstundentafel entsprechen den Bestimmungen für die 1.Primarklasse.
 
-<sup>2</sup> Die Lernenden erhalten das Zeugnis «Ganzheitlich Beurteilen und Fördern» mit dem Vermerk «Kleinklasse A».[^art_8-1]
+<sup>2</sup> Die Lernenden erhalten das Zeugnis «Ganzheitlich Beurteilen und Fördern» mit dem Vermerk «Kleinklasse A». [^art_8-1]
 
 [^art_8-1]: Fassung gemäss Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 178).
 
@@ -226,10 +226,18 @@ nenden mit Teilleistungsschwächen (Legasthenie- und Dyskalkulieunterricht) eing
 
 <sup>1</sup> Bei Lernenden, die gemäss § 21 auf individuelle Lernziele hin gefördert werden, ersetzt in jenen Fächern, in welchen eine entsprechende Vereinbarung getroffen worden ist, ein Lernbericht die Noten. Das Zeugnis enthält den Eintrag «Integrative Förderung: Individuelle Lernziele». Bei den entsprechenden Fächern wird «besucht» eingetragen.[^art_24-1]
 
-<sup>2</sup> Bei Lernenden, die ohne individuelle Lernzielanpassung gemäss § 22 heilpädagogisch gefördert werden, werden die Leistungen gemäss der Verordnung über die Beurteilung der Lernenden und über die Übertrittsverfahren[^art_24-2]  beurteilt. 9
+<sup>2</sup> Bei Lernenden, die ohne individuelle Lernzielanpassung gemäss § 22 heilpädagogisch gefördert werden, werden die Leistungen gemäss der Verordnung über die Beurteilung der Lernenden und über die Übertrittsverfahren[^art_24-2]  beurteilt.
 
 [^art_24-1]: Fassung gemäss Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 178).
 [^art_24-2]: SRL Nr. 412
+
+#### § 24a[^art_24a-1] Voraussetzungen bei den Regelklassen <a id="art-24a"></a>
+
+<sup>1</sup> Regelklassen, in denen Lernende integrativ gefördert werden, dürfen nicht mehr als 22 Lernende umfassen. 9
+
+<sup>2</sup> Kann der maximale Klassenbestand nicht eingehalten werden, wird die Lektionenzahl pro Kind mit individuellen Lernzielen um eine erhöht.
+
+[^art_24a-1]: Eingefügt durch Änderung der Volksschulbildungsverordnung vom 1. Juli 2008, in Kraft seit dem 1. August 2009 (G 2008 320). 
 
 ## III. Förderung von Lernenden mit Teilleistungsschwächen oder schulischen Defiziten 
 
@@ -279,9 +287,11 @@ Zusammenarbeit Die unter § 26 erwähnten Personen arbeiten insbesondere mit den
 
 #### § 30 Angebote <a id="art-30"></a>
 
-<sup>1</sup> Fremdsprachigen Lernenden mit keinen oder nur geringen Deutschkenntnissen dienen folgende Stützangebote: a. Intensiv-Deutschkurs, b. Einschulungskurs, c. Aufnahmeklasse, d. begleitende Aufnahme. 11
+<sup>1</sup> Fremdsprachigen Lernenden mit keinen oder nur geringen Deutschkenntnissen dienen folgende Stützangebote: a. Intensiv-Deutschkurs, b. Einschulungskurs, c. Aufnahmeklasse, d. begleitende Aufnahme.
 
-<sup>2</sup> Fremdsprachigen Lernenden mit fortgeschrittenen Deutschkenntnissen dienen folgende Stützangebote: a. Deutsch als Zweitsprache,[^art_30-1] b. Deutsch-Stützkurs.
+<sup>2</sup> Fremdsprachigen Lernenden mit fortgeschrittenen Deutschkenntnissen dienen folgende Stützangebote: 11
+
+a. Deutsch als Zweitsprache,[^art_30-1] b. Deutsch-Stützkurs.
 
 <sup>3</sup> Zur Förderung von Klassen mit einem hohen Anteil fremdsprachiger Lernender können Klassenhilfen eingesetzt werden.
 
@@ -307,9 +317,9 @@ Zusammenarbeit Die unter § 26 erwähnten Personen arbeiten insbesondere mit den
 
 <sup>2</sup> Lernende, die in den Einschulungskurs aufgenommen werden, besuchen nach einer Abklärungsphase neben dem Einschulungskurs auch einen Teil des Unterrichts in einer Stammklasse. Im Verlauf des Kurses wird der Besuch des Unterrichts in der Stammklasse zulasten des Unterrichts im Einschulungskurs ausgedehnt.
 
-<sup>3</sup> Der Einschulungskurs umfasst Unterricht in deutscher Sprache und in andern Fächern. 12
+<sup>3</sup> Der Einschulungskurs umfasst Unterricht in deutscher Sprache und in andern Fächern.
 
-<sup>4</sup> Der Einschulungskurs wird in Kleingruppen geführt. Diese zählen in der Regel nicht mehr als sechs Lernende. Nötigenfalls kann Einzelunterricht erteilt werden.
+<sup>4</sup> Der Einschulungskurs wird in Kleingruppen geführt. Diese zählen in der Regel nicht mehr als sechs Lernende. Nötigenfalls kann Einzelunterricht erteilt werden. 12
 
 <sup>5</sup> In der ersten Phase des Kurses werden pro Woche mindestens 9 und höchstens 18 Lektionen erteilt. In der übrigen Zeit können die Lernenden den Unterricht in der Stammklasse besuchen.
 
@@ -341,11 +351,11 @@ Zusammenarbeit Die unter § 26 erwähnten Personen arbeiten insbesondere mit den
 
 #### § 36 Deutsch-Stützkurs <a id="art-36"></a>
 
-<sup>1</sup> Der Deutsch-Stützkurs ist ein Angebot für fremdsprachige Lernende auf allen Stufen der Volksschule. 13
+<sup>1</sup> Der Deutsch-Stützkurs ist ein Angebot für fremdsprachige Lernende auf allen Stufen der Volksschule.
 
 <sup>2</sup> Die Kurse werden in Kleingruppen geführt. Diese zählen in der Regel nicht mehr als sechs Lernende. Nötigenfalls ist Einzelunterricht zu erteilen.
 
-<sup>3</sup> Es werden pro Woche zwei bis vier Lektionen während der Unterrichtszeit erteilt.[^art_36-1]
+<sup>3</sup> Es werden pro Woche zwei bis vier Lektionen während der Unterrichtszeit erteilt.[^art_36-1] 13
 
 <sup>4</sup> Wird der Deutsch-Stützkurs in den Klassenunterricht integriert, wird er von der Klassenlehrperson und der Förderlehrperson zusammen erteilt.[^art_36-2]
 
@@ -372,11 +382,13 @@ Kindergarten Es wird empfohlen, fremdsprachige Kinder des zweitletzten vorschulp
 
 #### § 40 <a id="art-40"></a>
 
-Information der Erziehungsberechtigten Die Schulleitung sorgt dafür, dass auch fremdsprachige Erziehungsberechtigte gründlich und regelmässig über die Schule und über ihr Kind informiert werden. 14
+Information der Erziehungsberechtigten Die Schulleitung sorgt dafür, dass auch fremdsprachige Erziehungsberechtigte gründlich und regelmässig über die Schule und über ihr Kind informiert werden.
 
 #### § 41 Gespräche mit Erziehungsberechtigten <a id="art-41"></a>
 
-<sup>1</sup> Die Lehrpersonen sind verpflichtet, auch mit den Erziehungsberechtigten der fremdsprachigen Lernenden die notwendigen Gespräche zu führen. Damit diese Gespräche wirkungsvoll und möglichst ohne Missverständnisse geführt werden können, sind, falls erforderlich, Personen beizuziehen, die der Sprache der Erziehungsberechtigten wie der deutschen Sprache mächtig sind.
+<sup>1</sup> Die Lehrpersonen sind verpflichtet, auch mit den Erziehungsberechtigten der fremdsprachigen Lernenden die notwendigen Gespräche zu führen. Damit diese Gespräche wirkungsvoll und möglichst ohne Missverständnisse geführt werden können, sind, falls 14
+
+erforderlich, Personen beizuziehen, die der Sprache der Erziehungsberechtigten wie der deutschen Sprache mächtig sind.
 
 <sup>2</sup> Die Schulleitungen sind dafür besorgt, dass Personen mit den notwendigen Sprachkenntnissen zur Verfügung stehen. Die Fachstelle für die Beratung und Integration von Ausländerinnen und Ausländern im Kanton Luzern (Fabia) vermittelt im Auftrag der Dienststelle Volksschulbildung geeignete Personen.
 
@@ -396,13 +408,13 @@ Aufgabenhilfe Zur weitern Unterstützung und Förderung aller Lernenden können 
 
 <sup>1</sup> Die Schule sorgt dafür, dass Lernende mit besonderen Fähigkeiten oder besonders hoher Leistungsbereitschaft frühzeitig erkannt und entsprechend gefördert werden.
 
-<sup>2</sup> Angebote zur Begabungsförderung zielen auf eine optimale Förderung der Begabungen und auf die Vermeidung von Fehlentwicklungen. 15
+<sup>2</sup> Angebote zur Begabungsförderung zielen auf eine optimale Förderung der Begabungen und auf die Vermeidung von Fehlentwicklungen.
 
 ### § 45 Angebote zur Begabtenförderung <a id="art-45"></a>
 
 <sup>1</sup> Im Rahmen der Begabtenförderung sind folgende vier Angebotsformen möglich: a. die Förderung im Rahmen des Unterrichts in den Regelklassen, b. Förderung durch Anreicherung der Unterrichtsangebote, c.  Förderung nach dem Konzept Integrative Förderung, d. Förderung durch Beschleunigung.
 
-<sup>2</sup> Die Förderung im Rahmen des Unterrichts in Regelklassen erfolgt insbesondere durch Differenzierung im Unterricht.
+<sup>2</sup> Die Förderung im Rahmen des Unterrichts in Regelklassen erfolgt insbesondere durch Differenzierung im Unterricht. 15
 
 <sup>3</sup> Zur Förderung durch Anreicherung der Unterrichtsangebote gehört unter anderem der Besuch von speziell organisierten Fächer- oder Projektangeboten, die den Interessen und Fähigkeiten der Kinder Rechnung tragen. Über eine Dispens vom regulären Unterricht entscheidet die Schulleitung.
 
@@ -420,14 +432,14 @@ Richtlinien Die Dienststelle Volksschulbildung kann zur näheren Bestimmung der 
 
 <sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung[^art_47-1] und des Gesetzes über die Verwaltungsrechtspflege[^art_47-2]  schriftlich und begründet Beschwerde geführt werden.
 
-<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage. 16
+<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
 [^art_47-1]: SRL Nr. 400a
 [^art_47-2]: SRL Nr. 40
 
 ### § 48 <a id="art-48"></a>
 
-Aufhebung von Erlassen und Bestimmungen Folgende Erlasse und Bestimmungen werden aufgehoben: a. Verordnung über die Schulung fremdsprachiger Kinder vom 17. Dezember 1992[^art_48-1] , b. Verordnung über die Kleinklassen und den Heilpädagogischen Zusatzunterricht vom 8. April 1998[^art_48-2] , c. die §§ 25–32 der Verordnung über die Schuldienste vom 22. Dezember 1992[^art_48-3] .
+Aufhebung von Erlassen und Bestimmungen Folgende Erlasse und Bestimmungen werden aufgehoben: a. Verordnung über die Schulung fremdsprachiger Kinder vom 17. Dezember 1992[^art_48-1] , b. Verordnung über die Kleinklassen und den Heilpädagogischen Zusatzunterricht vom 8. April 1998[^art_48-2] , c. die §§ 25–32 der Verordnung über die Schuldienste vom 22. Dezember 1992[^art_48-3] . 16
 
 [^art_48-1]: G 1993 31 (SRL Nr. 413)
 [^art_48-2]: G 1998 107 (SRL Nr. 414)
