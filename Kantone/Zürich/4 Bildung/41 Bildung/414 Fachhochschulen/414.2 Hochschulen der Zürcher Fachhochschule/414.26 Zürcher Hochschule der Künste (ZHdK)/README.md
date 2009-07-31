@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,7 @@
 | [414.262](414.262%20Allgemeine%20Studienordnung%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Allgemeine Studienordnung der Zürcher Hochschule der Künste |  | 2008-02-01 | 2008-02-01 |
 | [414.263.111](414.263.111%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Bachelor%20of%20Arts%20in%20Film%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für den Bachelor of Arts in Film der Zürcher Hochschule der Künste |  | 2009-02-01 | 2009-02-01 |
 | [414.263.115](414.263.115%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Master%20of%20Arts%20in%20Film%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für den Master of Arts in Film der Zürcher Hochschule der Künste |  | 2009-02-01 | 2009-02-01 |
+| [414.263.121](414.263.121%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Bachelor%20of%20Arts%20in%20Theater%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für den Bachelor of Arts in Theater der Zürcher Hochschule der Künste |  | 2009-08-01 | 2009-08-01 |
+| [414.263.125](414.263.125%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Master%20of%20Arts%20in%20Theater%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für den Master of Arts in Theater der Zürcher Hochschule der Künste |  | 2009-08-01 | 2009-08-01 |
+| [414.263.211](414.263.211%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Studiengang%20Bachelor%20of%20Arts%20in%20Design%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Besondere Studienordnung für den Studiengang Bachelor of Arts in Design der Zürcher Hochschule der Künste |  | 2009-08-01 | 2009-08-01 |
+| [414.263.515](414.263.515%20Besondere%20Studienordnung%20f%C3%BCr%20die%20Masterstudieng%C3%A4nge%20Musik%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für die Masterstudiengänge Musik der Zürcher Hochschule der Künste |  | 2009-08-01 | 2009-08-01 |
