@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [141](141%20Kantonsrat/) | Kantonsrat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="141%20Kantonsrat/141.2%20Gesch%C3%A4ftsordnung%20des%20Kantonsrates%20%28GO%20KR%29.md">141.2</a> Geschäftsordnung des Kantonsrates</details> |
-| [142](142%20Regierungsrat%20und%20Verwaltung/) | Regierungsrat und Verwaltung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="142%20Regierungsrat%20und%20Verwaltung/142.1%20Regierungsrat/">142.1</a> Regierungsrat (3)<br>📂 <a href="142%20Regierungsrat%20und%20Verwaltung/142.2%20Angestellte/">142.2</a> Angestellte (6)</details> |
+| [142](142%20Regierungsrat%20und%20Verwaltung/) | Regierungsrat und Verwaltung | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="142%20Regierungsrat%20und%20Verwaltung/142.1%20Regierungsrat/">142.1</a> Regierungsrat (3)<br>📂 <a href="142%20Regierungsrat%20und%20Verwaltung/142.2%20Angestellte/">142.2</a> Angestellte (7)</details> |
 | [143](143%20Verwaltungsrechtspflege/) | Verwaltungsrechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="143%20Verwaltungsrechtspflege/143.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRPG%29.md">143.1</a> Gesetz über die Verwaltungsrechtspflege</details> |
 | [145](145%20Beh%C3%B6rden%20der%20Rechtspflege%2C%20Rechtsanw%C3%A4lte/) | Behörden der Rechtspflege, Rechtsanwälte | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="145%20Beh%C3%B6rden%20der%20Rechtspflege%2C%20Rechtsanw%C3%A4lte/145.1%20Allgemeine%20Bestimmungen/">145.1</a> Allgemeine Bestimmungen (1)<br>📂 <a href="145%20Beh%C3%B6rden%20der%20Rechtspflege%2C%20Rechtsanw%C3%A4lte/145.3%20Organisation%20und%20Zust%C3%A4ndigkeit%20der%20Rechtspflegebeh%C3%B6rden/">145.3</a> Organisation und Zuständigkeit der Rechtspflegebehörden (1)<br>📂 <a href="145%20Beh%C3%B6rden%20der%20Rechtspflege%2C%20Rechtsanw%C3%A4lte/145.5%20Rechtsanw%C3%A4lte/">145.5</a> Rechtsanwälte (3)</details> |
 | [146](146%20Datenschutz/) | Datenschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="146%20Datenschutz/146.1%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28Datenschutzgesetz%29.md">146.1</a> Gesetz über den Datenschutz</details> |
