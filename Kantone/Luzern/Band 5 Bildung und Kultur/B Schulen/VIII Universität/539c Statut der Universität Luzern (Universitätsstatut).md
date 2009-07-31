@@ -4,7 +4,7 @@ nr: "539c"
 title: "Statut der Universität Luzern"
 short: "Universitätsstatut"
 link: "https://srl.lu.ch/app/de/texts_of_law/539c"
-version_date: "2007-07-01"
+version_date: "2009-08-01"
 type: "Anderes"
 adopted: "2023-12-13"
 in_force_since: "2005-10-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 539c Statut der Universität Luzern 
 
-## vom 12. Dezember 2001* (Stand 1. Juli 2007)
+## vom 12. Dezember 2001 * (Stand 1. August 2009)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1d des Universitätsgesetzes vom 17. Januar 2000[^vom_12_dezember_2001_stand_1_juli_2007-1],
+gestützt auf § 16 Absatz 1d des Universitätsgesetzes vom 17. Januar 2000[^vom_12_dezember_2001_stand_1_august_2009-1] ,
 
 beschliesst:
 
-[^vom_12_dezember_2001_stand_1_juli_2007-1]: SRL Nr. 539
+[^vom_12_dezember_2001_stand_1_august_2009-1]: SRL Nr. 539
 
 ## I. Aufgaben der Universität
 
@@ -105,7 +105,7 @@ Ethische Verantwortung Die Wahrnehmung der ethischen Verantwortung in Forschung,
 
 #### § 11 <a id="art-11"></a>
 
-Universitätsrat Der Universitätsrat nimmt als strategisches Führungsorgan der Universität Luzern die im Universitätsgesetz[^art_11-1] und in diesem Statut festgelegten Aufgaben wahr. Insbesondere erlässt er eine Habilitationsordnung.
+Universitätsrat Der Universitätsrat nimmt als strategisches Führungsorgan der Universität Luzern die im Universitätsgesetz[^art_11-1]  und in diesem Statut festgelegten Aufgaben wahr. Insbesondere erlässt er eine Habilitationsordnung.
 
 [^art_11-1]: SRL Nr. 539
 
@@ -123,7 +123,7 @@ Universitätsrat Der Universitätsrat nimmt als strategisches Führungsorgan der
 
 <sup>1</sup> Der Senat steht der Rektorin oder dem Rektor als Führungs- und Koordinationsorgan zur Seite.
 
-<sup>2</sup> Der Senat a. beruft Professorinnen und Professoren, b. stellt Anträge an den Universitätsrat, c. beantragt dem Universitätsrat den Erlass und die Änderung des Universitätsstatuts, d. beantragt dem Universitätsrat die Neuerrichtung von Studiengängen, e. entscheidet über die Schaffung und Aufhebung von Stellen im Forschungs- und Lehrbereich, f. koordiniert die Planung und den Aufbau der Fakultäten unter Wahrung der Interessen der Universität, g. genehmigt zu Handen des Universitätsrates die Errichtung oder Veränderung von Organisationseinheiten und Professuren, h. berät die Rektorin oder den Rektor bei der Erstellung des Budgetentwurfs, i. erarbeitet gemeinsam mit der Rektorin oder dem Rektor die Budgetvorgaben für die Fakultäten und für andere Organisationseinheiten der Universität, k. errichtet Kommissionen zur Erarbeitung und Wahrnehmung gesamtuniversitärer Aufgaben, l. wählt Angehörige der Universität in wissenschafts- und hochschulpolitische Gremien sowie Kommissionen und Delegationen auf Universitätsebene, m. prüft das Ausbildungs-, Prüfungs-, Promotions- und Habilitationsrecht sowie die Lehrpläne und Studienordnungen der einzelnen Fakultäten und stellt entsprechend Antrag an den Universitätsrat, n. genehmigt die Fakultätsreglemente, o. verleiht den Titel eines Ehrensenators oder einer Ehrensenatorin der Universität; er regelt das Nähere in einem Reglement[^art_13-1].
+<sup>2</sup> Der Senat a. beruft Professorinnen und Professoren, b. stellt Anträge an den Universitätsrat, c. beantragt dem Universitätsrat den Erlass und die Änderung des Universitätsstatuts, d. beantragt dem Universitätsrat die Neuerrichtung von Studiengängen, e. entscheidet über die Schaffung und Aufhebung von Stellen im Forschungs- und Lehrbereich, f. koordiniert die Planung und den Aufbau der Fakultäten unter Wahrung der Interessen der Universität, g. genehmigt zu Handen des Universitätsrates die Errichtung oder Veränderung von Organisationseinheiten und Professuren, h. berät die Rektorin oder den Rektor bei der Erstellung des Budgetentwurfs, i. erarbeitet gemeinsam mit der Rektorin oder dem Rektor die Budgetvorgaben für die Fakultäten und für andere Organisationseinheiten der Universität, k. errichtet Kommissionen zur Erarbeitung und Wahrnehmung gesamtuniversitärer Aufgaben, l. wählt Angehörige der Universität in wissenschafts- und hochschulpolitische Gremien sowie Kommissionen und Delegationen auf Universitätsebene, m. prüft das Ausbildungs-, Prüfungs-, Promotions- und Habilitationsrecht sowie die Lehrpläne und Studienordnungen der einzelnen Fakultäten und stellt entsprechend Antrag an den Universitätsrat, n. genehmigt die Fakultätsreglemente, o. verleiht den Titel eines Ehrensenators oder einer Ehrensenatorin der Universität; er regelt das Nähere in einem Reglement[^art_13-1] .
 
 <sup>3</sup> Der Senat versammelt sich auf Anordnung der Rektorin oder des Rektors oder auf Verlangen von mindestens drei stimmberechtigten Mitgliedern. Die Rektorin oder der Rektor leitet die Senatssitzung.
 
@@ -169,7 +169,7 @@ Dekanatsverwaltung Die Fakultäten organisieren die Dekanatsverwaltung.
 
 <sup>1</sup> Die Fakultätsversammlung steht der Dekanin oder dem Dekan als Entscheidungs-, Konsultations- und Koordinationsorgan zur Seite. Sie setzt sich zusammen aus Mitgliedern folgender Gruppierungen: a. den hauptamtlichen Professorinnen und Professoren, 8
 
-b. den nebenamtlichen Professorinnen und Professoren, den Gastprofessorinnen und -professoren, den Privatdozentinnen und -dozenten und den Lehr- und Forschungsbeauftragten, c. den wissenschaftlichen Mitarbeiterinnen und Mitarbeitern, d. den Studierenden, e. dem administrativen und technischen Personal. Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultätsreglement festgelegt.
+b. den nebenamtlichen Professorinnen und Professoren, den Gastprofessorinnen und - professoren, den Privatdozentinnen und -dozenten und den Lehr- und Forschungsbeauftragten, c. den wissenschaftlichen Mitarbeiterinnen und Mitarbeitern, d. den Studierenden, e. dem administrativen und technischen Personal. Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultätsreglement festgelegt.
 
 <sup>2</sup> Die Fakultätsversammlung hat insbesondere die Aufgaben a. das Fakultätsreglement zu erlassen, b. Antrag auf Schaffung oder Änderung von Studiengängen und den Erlass oder die Änderung der entsprechenden Reglemente zu stellen, c. die Dekanin oder den Dekan bei der Erstellung des Budgetentwurfs zu beraten, d. Promotions- und Habilitationsverfahren durchzuführen, e. Berufungsverfahren durchzuführen und entsprechend Antrag zu stellen, f. Lehr- und Forschungsaufträge zu erteilen, g. Kommissionen zu wählen.
 
@@ -237,13 +237,13 @@ c. Institute
 
 <sup>4</sup> Der Senat wählt die Mitglieder der Forschungskommission SNF auf Vorschlag der Fakultäten für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes sowie der Präsidentin oder des Präsidenten der Forschungskommission SNF darf die Dauer von 12 Jahren nicht überschreiten.
 
-<sup>5</sup> Die Wahl der Präsidentin oder des Präsidenten muss vom Nationalen Forschungsrat des Schweizerischen Nationalfonds bestätigt werden.
+<sup>5</sup> Die Wahl der Präsidentin oder des Präsidenten muss vom Nationalen Forschungsrat des Schweizerischen Nationalfonds bestätigt werden. 11
 
 [^art_23a-1]: Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 319).
 
 #### § 24 Lehrkommission <a id="art-24"></a>
 
-<sup>1</sup> Die Lehrkommission befasst sich mit Fragen der Entwicklung der Lehre und der Hochschuldidaktik. Sie beurteilt und fördert neue Lehrformen und die Entwicklung neuer Technologien für die Lehre. 11
+<sup>1</sup> Die Lehrkommission befasst sich mit Fragen der Entwicklung der Lehre und der Hochschuldidaktik. Sie beurteilt und fördert neue Lehrformen und die Entwicklung neuer Technologien für die Lehre.
 
 <sup>2</sup> Die Lehrkommission besteht aus sechs Mitgliedern, wobei die Fakultäten mit je einer Professorin oder einem Professor und das übrige wissenschaftliche Personal, die Studierenden und das Prorektorat Lehre mit je einer Person vertreten sind.[^art_24-1]
 
@@ -303,19 +303,25 @@ Privatdozentinnen und -dozenten Privatdozentinnen und -dozenten haben sich in ei
 
 ### 2. Studierende
 
-#### § 31 Immatrikulation <a id="art-31"></a>
+#### § 31[^art_31-1] Immatrikulation <a id="art-31"></a>
 
-<sup>1</sup> Studierende werden durch die Rektorin oder den Rektor immatrikuliert, wenn sie über a. einen eidgenössischen oder eidgenössisch anerkannten gymnasialen Maturitätsausweis, b. ein staatliches oder staatlich anerkanntes Lehrdiplom, c. einen Fachhochschulabschluss, d. einen gleichwertigen Abschluss eines anderen Landes oder e. in einem von der Rektorin oder dem Rektor festgelegten Aufnahmeverfahren nachweisen, dass sie über andere gleichwertige Qualifikationen verfügen.
+<sup>1</sup> Studierende werden durch die Rektorin oder den Rektor immatrikuliert, wenn sie über a. einen eidgenössischen oder eidgenössisch anerkannten gymnasialen Maturitätsausweis, b. ein staatliches oder staatlich anerkanntes Lehrdiplom, c. einen Fachhochschulabschluss oder d. einen gemäss den Zulassungsrichtlinien der Universität Luzern als gleichwertig anerkannten schweizerischen oder ausländischen Ausweis verfügen; e. in einem von der Rektorin oder dem Rektor festgelegten Aufnahmeverfahren nachweisen, dass sie über andere gleichwertige Qualifikationen verfügen.
 
-<sup>2</sup> Die Immatrikulation hat spätestens einen Monat nach Semesterbeginn zu erfolgen.
+<sup>2</sup> Die Zulassungsrichtlinien der Universität Luzern werden von der Rektorin oder dem Rektor erstellt. 14
 
-<sup>3</sup> Die Rektorin oder der Rektor entscheidet über Ausnahmen. 14
+<sup>3</sup> Die Immatrikulation hat spätestens einen Monat nach Semesterbeginn zu erfolgen.
 
-#### § 32 Exmatrikulation <a id="art-32"></a>
+<sup>4</sup> Die Rektorin oder der Rektor entscheidet in besonderen Härtefällen.
 
-<sup>1</sup> Studierende, welche die Universität Luzern verlassen, haben sich durch die Rektorin oder den Rektor exmatrikulieren zu lassen.
+[^art_31-1]: Fassung gemäss Änderung vom 28. Januar 2009, in Kraft seit dem 1. August 2009 (G 2009 37).
 
-<sup>2</sup> Studierende können von der Universität Luzern exmatrikuliert werden, wenn sie die Bedingungen für ein Weiterstudium nicht erfüllen oder in schwerwiegender Weise gegen die Ordnung der Universität Luzern verstossen haben.
+#### § 32[^art_32-1] Exmatrikulation <a id="art-32"></a>
+
+<sup>1</sup> Studierende, welche die Universität Luzern definitiv verlassen, haben sich exmatrikulieren zu lassen.
+
+<sup>2</sup> Studierende können von der Universität Luzern exmatrikuliert werden, wenn sie die Bedingungen für ein Weiterstudium nicht erfüllen, ihren Zahlungspflichten trotz Mahnung nicht nachgekommen sind oder in schwerwiegender Weise gegen die Ordnung der Universität Luzern verstossen haben.
+
+[^art_32-1]: Fassung gemäss Änderung vom 28. Januar 2009, in Kraft seit dem 1. August 2009 (G 2009 37).
 
 #### § 33 Mobilitätsstudierende <a id="art-33"></a>
 
@@ -327,25 +333,51 @@ Privatdozentinnen und -dozenten Privatdozentinnen und -dozenten haben sich in ei
 
 <sup>4</sup> Der Status als Mobilitätsstudierende oder -studierender ist in der Regel auf zwei Semester beschränkt. Er kann auf begründetes Gesuch hin auf höchstens vier Semester ausgedehnt werden.
 
-#### § 34 Gaststudierende <a id="art-34"></a>
+#### § 33a[^art_33a-1] Internationale Gaststudierende <a id="art-33a"></a>
 
-<sup>1</sup> Gaststudierende sind Personen, die an anderen Universitäten ihr Hauptfachstudium absolvieren.
+<sup>1</sup> Internationale Gaststudierende sind Personen, die an einer anerkannten ausländischen Universität studieren oder studierten, die Zulassungsbedingungen erfüllen und nicht im Rahmen eines international anerkannten Austauschprogramms oder einer Partnerschaftsvereinbarung der Universität Luzern mit einer ausländischen Universität für ein oder zwei Semester an der Universität Luzern eingeschrieben sind.
 
-<sup>2</sup> Sie unterliegen an der Universität Luzern den gleichen Regelungen wie Mobilitätsstudierende, soweit ihre Herkunftsuniversität Studierenden der Universität Luzern Gegenrecht bietet.
+<sup>2</sup> Sie haben die gleichen Rechte und Pflichten wie immatrikulierte Studierende. Studiengebühren werden gemäss geltender Gebührenverordnung erhoben.
 
-<sup>3</sup> Gaststudierende werden im Nebenfach zu den Abschlussprüfungen zugelassen und erhalten ein entsprechendes Zertifikat.
+<sup>3</sup> Internationale Gaststudierende haben Anspruch auf Leistungskontrollen, insbesondere Credit-Prüfungen, nicht jedoch auf die Ausstellung von Abschlusszeugnissen. 15
 
-#### § 35 Gasthörerinnen und -hörer <a id="art-35"></a>
+[^art_33a-1]: Eingefügt durch Änderung vom 28. Januar 2009, in Kraft seit dem 1. August 2009 (G 2009 37).
 
-<sup>1</sup> Gasthörerinnen und -hörer sind Personen, die nicht immatrikuliert werden und a. nur einzelne Lehrveranstaltungen besuchen oder b. ein Studium ohne die Absicht durchlaufen, einen Abschluss zu erwerben.
+#### § 34[^art_34-1] Gastnebenfachstudierende <a id="art-34"></a>
 
-<sup>2</sup> Sie können zu Evaluationen in den belegten Fächern, insbesondere zu Credit- Prüfungen zugelassen werden, jedoch keine Abschlusszeugnisse erwerben. 15
+<sup>1</sup> Gastnebenfachstudierende sind Personen, die an einer anderen schweizerischen Universität ihr Hauptfachstudium und an der Universität Luzern ihr Nebenfachstudium absolvieren.
+
+<sup>2</sup> Sie bleiben an ihrer Herkunftsuniversität immatrikuliert und bezahlen dort ihre Studiengebühren.
+
+<sup>3</sup> Gastnebenfachstudierende werden im Nebenfach zu den Abschlussprüfungen zugelassen und erhalten ein entsprechendes Zertifikat.
+
+[^art_34-1]: Fassung gemäss Änderung vom 28. Januar 2009, in Kraft seit dem 1. August 2009 (G 2009 37).
+
+#### § 34a[^art_34a-1] Gaststudierende für ergänzende Lehrveranstaltungen <a id="art-34a"></a>
+
+<sup>1</sup> Studierende für ergänzende Lehrveranstaltungen sind Personen, die an einer anderen schweizerischen Universität immatrikuliert sind und, ergänzend zum Studium an ihrer Herkunftsuniversität, eine begrenzte Anzahl Lehrveranstaltungen an der Universität Luzern besuchen.
+
+<sup>2</sup> Studierende für ergänzende Lehrveranstaltungen haben in den besuchten Fächern Anspruch auf Leistungskontrollen, insbesondere Credit-Prüfungen, nicht jedoch auf die Ausstellung von Abschlusszeugnissen.
+
+[^art_34a-1]: Eingefügt durch Änderung vom 28. Januar 2009, in Kraft seit dem 1. August 2009 (G 2009 37).
+
+#### § 35[^art_35-1] Hörerinnen und Hörer <a id="art-35"></a>
+
+<sup>1</sup> Hörerinnen und Hörer sind Personen, die nicht immatrikuliert werden und nur einzelne Lehrveranstaltungen besuchen.
+
+<sup>2</sup> Sie können eine Bestätigung über besuchte Lehrveranstaltungen verlangen.
+
+<sup>3</sup> Hörerinnen und Hörer haben in den besuchten Fächern keinen Anspruch auf Leistungskontrollen.
+
+<sup>4</sup> Hörerinnen und Hörer können keine Credit-Points erwerben.
+
+[^art_35-1]: Fassung gemäss Änderung vom 28. Januar 2009, in Kraft seit dem 1. August 2009 (G 2009 37).
 
 #### § 36 Massnahmen bei Pflichtverletzungen <a id="art-36"></a>
 
 <sup>1</sup> Studierende, die Bestimmungen oder Weisungen der Universität Luzern zuwiderhandeln, können verwarnt werden.
 
-<sup>2</sup> Im Wiederholungsfall oder bei schweren Zuwiderhandlungen gegen Bestimmungen oder Weisungen der Universität sowie im Fall einer schweren strafrechtlichen Verfehlung, die sich mit dem Status einer oder eines Studierenden nicht vereinbaren lässt, können vorübergehende oder dauernde Einschränkungen der Benutzungsrechte gemäss § 42 oder die Exmatrikulation für ein oder mehrere Semester oder die dauernde Exmatrikulation verfügt werden.
+<sup>2</sup> Im Wiederholungsfall oder bei schweren Zuwiderhandlungen gegen Bestimmungen oder Weisungen der Universität sowie im Fall einer schweren strafrechtlichen Verfehlung, die sich mit dem Status einer oder eines Studierenden nicht vereinbaren lässt, können vorübergehende oder dauernde Einschränkungen der Benutzungsrechte gemäss § 42 oder die Exmatrikulation für ein oder mehrere Semester oder die dauernde Exmatrikulation verfügt werden. 16
 
 <sup>3</sup> Zuständig für die Anordnung von Massnahmen ist die Rektorin oder der Rektor. Die Fakultäten können entsprechend Antrag stellen.
 
@@ -367,13 +399,13 @@ Personalführung und -entwicklung Die Universität fördert die partnerschaftlic
 
 <sup>2</sup> Sie streben eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und in allen Gremien an. Beim Erlass und beim Vollzug von Regelungen, insbesondere bezüglich Habilitation und Berufung, ist der Chancengleichheit der Geschlechter Rechnung zu tragen.
 
-<sup>3</sup> Die Rektorin oder der Rektor ernennt eine Gleichstellungsbeauftragte oder einen Gleichstellungsbeauftragten. Sie oder er berät und unterstützt die Angehörigen und die Organe der Universität Luzern sowie der Fakultäten, Seminare und Institute in Gleichstellungsfragen. 16
+<sup>3</sup> Die Rektorin oder der Rektor ernennt eine Gleichstellungsbeauftragte oder einen Gleichstellungsbeauftragten. Sie oder er berät und unterstützt die Angehörigen und die Organe der Universität Luzern sowie der Fakultäten, Seminare und Institute in Gleichstellungsfragen.
 
 <sup>4</sup> Der Senat legt Grundsätze für die Gleichstellung der Geschlechter fest.
 
 #### § 40 <a id="art-40"></a>
 
-Mitwirkung Die Delegierten der Universitätsangehörigen wirken im Senat, in den Fakultätsversammlungen und in den Kommissionen der Universität Luzern, der Fakultäten, Seminare und Institute nach Massgabe der entsprechenden Bestimmungen mit.
+Mitwirkung Die Delegierten der Universitätsangehörigen wirken im Senat, in den Fakultätsversammlungen und in den Kommissionen der Universität Luzern, der Fakultäten, Seminare und Institute nach Massgabe der entsprechenden Bestimmungen mit. 17
 
 #### § 41 <a id="art-41"></a>
 
@@ -397,7 +429,7 @@ Soziale und kulturelle Einrichtungen Die Universität Luzern kann für ihre Ange
 
 #### § 44 Forschungsfonds <a id="art-44"></a>
 
-<sup>1</sup> Die Universität Luzern führt einen Forschungsfonds, aus dem ausgewählte Forschungsprojekte von Angehörigen der Universität finanziert oder teilfinanziert werden können. 17
+<sup>1</sup> Die Universität Luzern führt einen Forschungsfonds, aus dem ausgewählte Forschungsprojekte von Angehörigen der Universität finanziert oder teilfinanziert werden können.
 
 <sup>2</sup> Die Mittel aus dem Forschungsfonds werden auf der Grundlage der Qualität der bisher erzielten sowie der zu erwartenden Ergebnisse verteilt. Bei der Verteilung der Mittel ist auch der Förderung des Forschungsnachwuchses Rechnung zu tragen.
 
@@ -405,7 +437,7 @@ Soziale und kulturelle Einrichtungen Die Universität Luzern kann für ihre Ange
 
 <sup>1</sup> Das wissenschaftliche Universitätspersonal hat die Erkenntnisse und Ergebnisse seiner Forschung in angemessener Form zu publizieren.
 
-<sup>2</sup> In Veröffentlichungen müssen alle Personen, die wissenschaftlich mitgearbeitet haben oder deren Arbeiten mitverwendet werden, genannt werden.
+<sup>2</sup> In Veröffentlichungen müssen alle Personen, die wissenschaftlich mitgearbeitet haben oder deren Arbeiten mitverwendet werden, genannt werden. 18
 
 <sup>3</sup> Die Angehörigen der Universität Luzern sind verpflichtet, der Zentral- und Hochschulbibliothek Luzern von jedem selbständigen wissenschaftlichen Werk, das sie während ihrer Tätigkeit an der Universität veröffentlichen, unmittelbar nach dessen Publikation unentgeltlich drei Exemplare abzugeben. Für Promotionsarbeiten sind die Bestimmungen der jeweiligen Promotionsordnungen zu berücksichtigen.
 
@@ -429,7 +461,7 @@ Allgemeines Die Studiengänge werden in den Studien- und Prüfungsordnungen der 
 
 <sup>1</sup> Die Studiengänge sind so auszugestalten, dass die Studierenden ihr Studium grundsätzlich in der Normalstudiendauer abschliessen können.
 
-<sup>2</sup> Der Universitätsrat erlässt besondere Regelungen für Teilzeitstudierende. 18
+<sup>2</sup> Der Universitätsrat erlässt besondere Regelungen für Teilzeitstudierende.
 
 #### § 49 <a id="art-49"></a>
 
@@ -437,7 +469,7 @@ Berufsbegleitende Weiterbildung Die Universität Luzern kann für Inhaberinnen u
 
 #### § 50 Didaktische und pädagogische Weiterbildung <a id="art-50"></a>
 
-<sup>1</sup> Die Fakultäten sorgen für ein genügendes Angebot an hochschuldidaktischen und pädagogischen Weiterbildungsmöglichkeiten für die in der Lehre tätigen Angehörigen des wissenschaftlichen Universitätspersonals.
+<sup>1</sup> Die Fakultäten sorgen für ein genügendes Angebot an hochschuldidaktischen und pädagogischen Weiterbildungsmöglichkeiten für die in der Lehre tätigen Angehörigen des wissenschaftlichen Universitätspersonals. 19
 
 <sup>2</sup> Das in der Lehre tätige wissenschaftliche Universitätspersonal ist verpflichtet, sich hochschuldidaktisch weiterzubilden.
 
@@ -457,7 +489,7 @@ b. Lehrveranstaltungen
 
 <sup>2</sup> Sie sorgen in ihrem Bereich für die Qualität der Lehre und für eine angemessene Stundenverteilung in den einzelnen Fächern.
 
-<sup>3</sup> Sie bezeichnen die Lehrveranstaltungen und Leistungen, die an der Universität Luzern zu erbringen sind, und benennen Studienmöglichkeiten in Kooperation mit Fachhochschulen und anderen Bildungsinstitutionen, die für das Universitätsstudium anrechenbar sind. 19
+<sup>3</sup> Sie bezeichnen die Lehrveranstaltungen und Leistungen, die an der Universität Luzern zu erbringen sind, und benennen Studienmöglichkeiten in Kooperation mit Fachhochschulen und anderen Bildungsinstitutionen, die für das Universitätsstudium anrechenbar sind.
 
 #### § 53 <a id="art-53"></a>
 
@@ -467,7 +499,7 @@ Vorlesungsverzeichnis Alle Lehrveranstaltungen eines Semesters sind im Vorlesung
 
 <sup>1</sup> Die Semesterdaten werden von der Rektorin oder vom Rektor in Koordination mit den anderen schweizerischen Universitäten festgesetzt.
 
-<sup>2</sup> Besondere Veranstaltungen können auch in der lehrveranstaltungsfreien Zeit durchgeführt werden.
+<sup>2</sup> Besondere Veranstaltungen können auch in der lehrveranstaltungsfreien Zeit durchgeführt werden. 20
 
 ## V. Drittmittel und Eigenfinanzierung
 
@@ -491,17 +523,15 @@ Vorlesungsverzeichnis Alle Lehrveranstaltungen eines Semesters sind im Vorlesung
 
 ### § 57 <a id="art-57"></a>
 
-<sup>1</sup> Hat das Universitätspersonal bei der Schaffung von urheberrechtlich geschützten Werken, die in seinem Eigentum verbleiben, die Infrastruktur oder Arbeitskräfte der Universität Luzern beansprucht und werden aus der Nutzung des urheberrechtlich geschützten 20
+<sup>1</sup> Hat das Universitätspersonal bei der Schaffung von urheberrechtlich geschützten Werken, die in seinem Eigentum verbleiben, die Infrastruktur oder Arbeitskräfte der Universität Luzern beansprucht und werden aus der Nutzung des urheberrechtlich geschützten Werks Nettoeinnahmen von mehr als 30000 Franken pro Werk erzielt, ist das Universitätspersonal zur Bezahlung einer Entschädigung in der Höhe von 10 Prozent der erzielten Nettoeinnahmen verpflichtet.
 
-Werks Nettoeinnahmen von mehr als 30000 Franken pro Werk erzielt, ist das Universitätspersonal zur Bezahlung einer Entschädigung in der Höhe von 10 Prozent der erzielten Nettoeinnahmen verpflichtet.
-
-<sup>2</sup> Die an der Schaffung eines urheberrechtlich geschützten Werks beteiligten Mitarbeiterinnen und Mitarbeiter sind angemessen an den entsprechenden Nettoeinnahmen zu beteiligen.
+<sup>2</sup> Die an der Schaffung eines urheberrechtlich geschützten Werks beteiligten Mitarbeiterinnen und Mitarbeiter sind angemessen an den entsprechenden Nettoeinnahmen zu beteiligen. 21
 
 ## VII. Schlussbestimmungen
 
 ### § 58 Vorbehalt abweichender Bestimmungen <a id="art-58"></a>
 
-<sup>1</sup> Die Fakultäten können in ihren Fakultätsreglementen in einzelnen Bereichen aus triftigen Gründen, insbesondere zur Durchführung von Innovationen im Interesse von Organisation, Lehre und Forschung, von Bestimmungen dieses Statuts abweichen. Sie dürfen den Bestimmungen des Universitätsgesetzes[^art_58-1] nicht widersprechen.
+<sup>1</sup> Die Fakultäten können in ihren Fakultätsreglementen in einzelnen Bereichen aus triftigen Gründen, insbesondere zur Durchführung von Innovationen im Interesse von Organisation, Lehre und Forschung, von Bestimmungen dieses Statuts abweichen. Sie dürfen den Bestimmungen des Universitätsgesetzes[^art_58-1]  nicht widersprechen.
 
 <sup>2</sup> Abweichungen bedürfen der Zustimmung des Senats und des Universitätsrats.
 
@@ -511,7 +541,7 @@ Werks Nettoeinnahmen von mehr als 30000 Franken pro Werk erzielt, ist das Univer
 
 ### § 59 <a id="art-59"></a>
 
-Aufhebung eines Erlasses Die Statuten der Hochschule Luzern vom 27. September 1996[^art_59-1] werden aufgehoben.
+Aufhebung eines Erlasses Die Statuten der Hochschule Luzern vom 27. September 1996[^art_59-1]  werden aufgehoben.
 
 [^art_59-1]: G 1996 210 (SRL Nr. 540)
 
