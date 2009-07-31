@@ -4,41 +4,89 @@ nr: "595"
 title: "Gesetz über den Schutz der Kulturdenkmäler"
 short: "DSchG"
 link: "https://srl.lu.ch/app/de/texts_of_law/595"
-version_date: "2008-08-01"
+version_date: "2009-08-01"
 type: "Gesetz"
 adopted: "1960-03-08"
 in_force_since: "2003-07-01"
 source_format: "pdf"
 ---
 
-# Nr. 595 Gesetz über den Schutz der Kulturdenkmäler 
+## Nr. 595 Gesetz über den Schutz der Kulturdenkmäler 
 
-## vom 8. März 1960* (Stand 1. August 2008)
+## vom 8. März 1960 * (Stand 1. August 2009)
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Vorschlag des Regierungsrates[^vom_8_märz_1960_stand_1_august_2008-1] und den Bericht einer Kommission,[^vom_8_märz_1960_stand_1_august_2008-2]
+auf den Vorschlag des Regierungsrates[^vom_8_märz_1960_stand_1_august_2009-1] und den Bericht einer Kommission,[^vom_8_märz_1960_stand_1_august_2009-2]
 
 beschliesst:
 
-[^vom_8_märz_1960_stand_1_august_2008-1]: GR 1958 376
-[^vom_8_märz_1960_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_8_märz_1960_stand_1_august_2009-1]: GR 1958 376
+[^vom_8_märz_1960_stand_1_august_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ### § 1 <a id="art-1"></a>
 
 2
 
-g. Bodenaltertümer: aa. ortsfeste Bodenaltertümer, wie Siedlungsstellen, Grabhügel, Flachgräber, Heiligtümer, Wehranlagen, Burgställe, Verkehrswege, Schalensteine;
+f. Plastiken, Keramik, Malereien, Zeichnungen, Erzeugnisse des Kunstgewerbes; g. Gefässe, Geräte, Münzen, Münzstempel, Medaillen, Waffen, Werkzeuge, Schmuck, Trachten, Uniformen und Textilien aller Art; h. Bodenaltertümer: 1. ortsfeste Bodenaltertümer, wie Siedlungsstellen, Gräber, Grabmonumente, Heiligtümer, Wehranlagen, Burgstellen, Verkehrswege, Schalensteine;
 
-- bb. Bodenfunde, wie Waffen, Werkzeuge, Gefässe, Tonscherben, Schmucksachen, Münzen, menschliche Skelette, Überreste von Pflanzen und Tieren, soweit sie mit der menschlichen Kultur in Beziehung stehen.
+- 2. Bodenfunde wie Waffen, Werkzeuge, Gefässe, Tonscherben, Schmucksachen, Münzen, Schiffswracks und Überreste anderer Transportmittel, menschliche Skelette, Überreste von Pflanzen und Tieren, soweit sie mit der menschlichen Kultur in Beziehung stehen[^art_1-1] .
+
+[^art_1-1]: Der Regierungsrat regelt das Nähere in einer Verordnung.
+
+### § 1a <a id="art-1a"></a>
+
+B. Bauinventar
+
+<sup>6</sup>
+
+I. Grundsätze
+
+<sup>1</sup> Die zuständige Dienststelle erfasst die nach § 1 erhaltenswerten unbeweglichen Werke für jede Gemeinde in einem Bauinventar. Die Eigentümer der betroffenen Werke sind in das Verfahren einzubeziehen.
+
+<sup>2</sup> Erhaltenswerte Einzelobjekte und Baugruppen von erheblichem wissenschaftlichem, künstlerischem, historischem oder heimatkundlichem Wert werden als schützenswerte Objekte ins Inventar aufgenommen.
+
+<sup>3</sup> Das Bauinventar enthält eine Beschreibung der Objekte und nennt die massgeblichen Kriterien für ihre Bewertung. Es ist öffentlich und periodisch nachzuführen.
+
+<sup>4</sup> Die zuständige Dienststelle setzt das Bauinventar für jede Gemeinde separat in Kraft.
+
+<sup>5</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+
+### § 1b<sup>7</sup> <a id="art-1b"></a>
+
+II. Untersuchung und Erfassung
+
+<sup>1</sup> Eigentümer und andere Berechtigte haben der zuständigen Dienststelle zu gestatten, ein Objekt auf seine Eintragungswürdigkeit hin zu untersuchen und zu erfassen.
+
+<sup>2</sup> Entsteht dabei ein Sachschaden, ist er zu ersetzen. Kommt über die Entschädigung keine Einigung zustande, wird sie im Schätzungsverfahren nach dem Enteignungsgesetz vom 29. Juni 1970<sup>8</sup> festgesetzt. Im Übrigen und für widerrechtlich zugefügte Schäden gelten die Bestimmungen des Haftungsgesetzes vom 13. September 1988<sup>9</sup> .
+
+<sup>5</sup> <sup>Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).</sup>
+
+<sup>6</sup> <sup>Eingefügt durch Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).</sup>
+
+<sup>7</sup> <sup>Eingefügt durch Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).</sup>
+
+<sup>8</sup> <sup>SRL Nr. 730. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
+
+<sup>9</sup> <sup>SRL Nr. 23. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup> 3
+
+### § 1c<sup>10</sup> <a id="art-1c"></a>
+
+III. Wirkung des Bauinventars
+
+<sup>1</sup> Sind im Bauinventar als schützenswert eingetragene Objekte von einer Planung oder Baubewilligung betroffen, ist die zuständige Dienststelle in das Verfahren einzubeziehen.
+
+<sup>2</sup> Eigentümer von im Bauinventar eingetragenen Objekten können bei der zuständigen Dienststelle beantragen, dass ein Feststellungsentscheid über die Eintragung erlassen wird, sofern sie ein schutzwürdiges Interesse nachweisen. Der Feststellungsentscheid ist in der Regel innert 6 Monaten seit dem Antrag zu erlassen.
+
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989<sup>11</sup> .
 
 ### § 2 <a id="art-2"></a>
 
-B. Schutzbestimmungen I. Im allgemeinen
+C. Schutzbestimmungen I. Im allgemeinen
 
 - 1. Denkmalverzeichnis
 
-<sup>1</sup> Kulturdenkmäler von erheblichem wissenschaftlichem, künstlerischem, historischem oder heimatkundlichem Wert, die besonders schutzwürdig sind, werden in das kantonale Denkmalverzeichnis eingetragen. Über die Eintragung entscheidet das Bildungs- und Kulturdepartement auf den Antrag der Denkmalkommission und nach Anhörung der Gemeinden, auf deren Gebiet sich das Denkmal befindet. Den Gemeinden steht das Recht zu, von sich aus beim Bildungs- und Kulturdepartement die Aufnahme von Kulturdenkmälern ins Denkmalverzeichnis zu beantragen.<sup>3</sup>
+<sup>1</sup> Kulturdenkmäler von erheblichem wissenschaftlichem, künstlerischem, historischem oder heimatkundlichem Wert, die besonders schutzwürdig sind, werden in das kantonale Denkmalverzeichnis eingetragen. Über die Eintragung entscheidet die zuständige Dienststelle<sup>12</sup> auf den Antrag der Denkmalkommission und nach Anhörung der Gemeinden, auf deren Gebiet sich das Denkmal befindet. Den Gemeinden steht das Recht zu, von sich aus bei der zuständigen Dienststelle die Aufnahme von Kulturdenkmälern ins Denkmalverzeichnis zu beantragen.<sup>13</sup>
 
 <sup>2</sup> Der Eigentümer ist vor der Beschlussfassung über die Eintragung anzuhören. Er erhält Gelegenheit zur schriftlichen Vernehmlassung. Es wird ihm ein begründeter Entscheid zugestellt.
 
@@ -46,25 +94,31 @@ B. Schutzbestimmungen I. Im allgemeinen
 
 <sup>4</sup> Eintragung und Streichung werden im Kantonsblatt veröffentlicht.
 
-<sup>5</sup> Die Organe der Denkmalpflege sind befugt, die einzutragenden oder die eingetragenen Denkmäler nach vorheriger Benachrichtigung des Eigentümers und des Besitzers zu besichtigen.
+<sup>5</sup> Die zuständige Dienststelle<sup>14</sup>  ist befugt, die einzutragenden oder die eingetragenen Denkmäler nach vorheriger Benachrichtigung des Eigentümers und des Besitzers zu besichtigen.
 
-### 3
+<sup>10</sup> <sup>Eingefügt durch Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).</sup>
 
-#### § 3 <a id="art-3"></a>
+<sup>11</sup> <sup>SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
 
-- 2. Vorsorgliche Verfügungen
+<sup>12</sup> <sup>Gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209), wurde in den</sup> §§ 2, 3, 5, 11–13, 16, 17 und 19 die Bezeichnung «Bildungs- und Kulturdepartement» durch die Bezeichnung «zuständige Dienststelle» ersetzt.
 
-<sup>1</sup> Das Bildungs- und Kulturdepartement<sup>4</sup> kann schon vor der Eintragung ins Denkmalverzeichnis die zum Schutze eines gefährdeten Denkmals notwendigen vorsorglichen Verfügungen treffen.
+<sup>13</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-<sup>2</sup> Die Gemeinden können derartige vorsorgliche Massnahmen beim Bildungs- und Kulturdepartement beantragen oder sie in ausserordentlich dringenden Fällen unter Meldung an das Bildungs- und Kulturdepartement selber treffen.<sup>5</sup>
+<sup>14</sup> <sup>Gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209), wurden in den</sup> §§ 2, 13, 14, 15 und 17 die Bezeichnungen «Organe der Denkmalpflege», «Denkmalpfleger» und «Kantonsarchäologe» durch die Bezeichnung «zuständige Dienststelle» ersetzt. 4
 
-<sup>3</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+### 2. Vorsorgliche Verfügungen
 
-<sup>4</sup> <sup>Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003</sup> (G 2003 89), wurde in den §§ 3–5, 10–13 und 16–21 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+#### 16
 
-<sup>5</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+##### § 3 <a id="art-3"></a>
 
-<sup>3</sup> Sind vorsorgliche Verfügungen getroffen worden, so hat das Bildungs- und Kulturdepartement innert 30 Tagen zu entscheiden, ob die betreffenden Objekte ins Denkmalverzeichnis einzutragen oder ob die provisorischen Massnahmen wieder aufzuheben seien.
+<sup>1</sup> Die zuständige Dienststelle kann schon vor der Eintragung ins Denkmalverzeichnis die zum Schutze eines gefährdeten Denkmals notwendigen vorsorglichen Verfügungen treffen.
+
+<sup>2</sup> Die Gemeinden können derartige vorsorgliche Massnahmen bei der zuständigen Dienststelle beantragen oder sie in ausserordentlich dringenden Fällen unter Meldung an die zuständige Dienststelle selber treffen.[^art_3-1]
+
+<sup>3</sup> Sind vorsorgliche Verfügungen getroffen worden, so hat die zuständige Dienststelle innerhalb von 3 Monaten zu entscheiden, ob die betreffenden Objekte ins Denkmalverzeichnis einzutragen oder ob die provisorischen Massnahmen wieder aufzuheben sind.
+
+[^art_3-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ### II. Immobilien
 
@@ -74,41 +128,38 @@ B. Schutzbestimmungen I. Im allgemeinen
 
 <sup>1</sup> Werden Grundstücke oder Bestandteile oder Zubehör von solchen ins Denkmalverzeichnis aufgenommen, so ist im Grundbuch eine öffentlich-rechtliche Eigentumsbeschränkung im Sinne von § 5 anzumerken.
 
-<sup>2</sup> Das Grundbuchamt oder die Hypothekarkanzlei hat dem Bildungs- und Kulturdepartement Handänderungen solcher Grundstücke mitzuteilen.
+<sup>2</sup> Das Grundbuchamt hat der zuständigen Dienststelle Handänderungen solcher Grundstücke mitzuteilen.[^art_4-1]
 
 <sup>3</sup> Die im Denkmalverzeichnis eingetragenen Immobilien können im Einverständnis mit dem Eigentümer durch eine Tafel oder Inschrift gekennzeichnet werden.
 
-#### 2. Eigentumsbeschränkungen
+[^art_4-1]: Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).
 
-##### § 5 <a id="art-5"></a>
+##### 5
 
-<sup>1</sup> Im Denkmalverzeichnis eingetragene Immobilien dürfen ohne Bewilligung des Bildungs- und Kulturdepartementes weder renoviert, verändert, beseitigt, zerstört noch sonstwie in ihrer Wirkung beeinträchtigt werden. Sie sind so zu erhalten, dass ihr Bestand dauernd gesichert ist.
+###### § 5 <a id="art-5"></a>
 
-<sup>2</sup> Die Organe des Denkmalschutzes sind berechtigt, die vom Bildungs- und Kulturdepartement bewilligten Arbeiten zu kontrollieren.
+gemacht werden. Durch öffentlich-rechtliche Eigentumsbeschränkung kann dies nur ausnahmsweise bei unbewohnten Bauten geschehen, wenn ein ausserordentliches öffentliches Interesse besteht.
 
-<sup>3</sup> Unter Denkmalschutz gestellte Bauten und Anlagen des Staates und der Gemeinden können, wenn ihre besondere Bedeutung es rechtfertigt, der Allgemeinheit zugänglich gemacht werden. Hierzu bedarf es eines Beschlusses des Regierungsrates oder, bei den einer Gemeinde gehörenden Objekten, der Gemeinde.[^art_5-1]
+#### 3. Entschädigung des Grundeigentümers und Beiträge
 
-<sup>4</sup> Im Denkmalverzeichnis eingetragene Bauten und Anlagen, die im privaten Eigentum stehen, können durch Dienstbarkeitsverträge mit dem Eigentümer öffentlich zugänglich gemacht werden. Durch öffentlich-rechtliche Eigentumsbeschränkung kann dies nur ausnahmsweise bei unbewohnten Bauten geschehen, wenn ein ausserordentliches öffentliches Interesse besteht.
+##### 22
 
-[^art_5-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+###### § 6 <a id="art-6"></a>
 
-##### § 6 <a id="art-6"></a>
-
-4
+<sup>1</sup> Eigentumsbeschränkungen gemäss § 5, die einer Enteignung gleichkommen, sind vom Staat voll zu entschädigen.[^art_6-1]
 
 <sup>2</sup> An die Kosten der Erhaltung und der Renovation von Immobilien, die im kantonalen Denkmalverzeichnis eingetragen sind, leistet der Staat Beiträge, soweit über die ordentlichen Unterhaltskosten hinaus Mehraufwendungen entstehen.
 
-<sup>3</sup> Die Beiträge nach Absatz 2 werden vom Regierungsrat nach Anhören des Eigentümers und der Denkmalkommission festgesetzt.[^art_6-1]
+<sup>3</sup> Die Beiträge nach Absatz 2 werden vom Regierungsrat nach Anhören des Eigentümers und der Denkmalkommission festgesetzt.[^art_6-2]
 
-<sup>4</sup> Wenn der Eigentümer eine Entschädigung nach Absatz 1 fordert, unterbreitet ihm der Regierungsrat einen Vorschlag. Wenn keine Einigung zustande kommt, wird die Entschädigung unter Berücksichtigung der Beiträge nach Absatz 2 im Schätzungsverfahren nach dem Enteignungsgesetz[^art_6-2] festgesetzt.[^art_6-3]
+<sup>4</sup> Wenn der Eigentümer eine Entschädigung nach Absatz 1 fordert, unterbreitet ihm der Regierungsrat einen Vorschlag. Wenn keine Einigung zustande kommt, wird die Entschädigung unter Berücksichtigung der Beiträge nach Absatz 2 im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt.
 
-[^art_6-1]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-[^art_6-2]: SRL Nr. 730
-[^art_6-3]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+[^art_6-1]: Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).
+[^art_6-2]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
-##### § 7[^art_7-1] <a id="art-7"></a>
+##### 23
 
-[^art_7-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
+###### § 7 <a id="art-7"></a>
 
 #### 5. Berücksichtigung bei der Katasterschatzung
 
@@ -116,169 +167,191 @@ B. Schutzbestimmungen I. Im allgemeinen
 
 Hat eine öffentlich-rechtliche Eigentumsbeschränkung gemäss § 5 eine Wertverminderung des Grundstückes zur Folge, so ist diese bei der Festsetzung der Katasterschatzung zu berücksichtigen.
 
-### III. Mobilien
-
-#### 1. Besondere Voraussetzungen für den Schutz
-
 ##### § 9 <a id="art-9"></a>
 
-<sup>1</sup> Bewegliche Kulturdenkmäler werden, sofern im übrigen die Voraussetzungen von § 2 erfüllt sind, nur dann ins kantonale Denkmalverzeichnis eingetragen, wenn ihre Herkunft aus dem Kanton Luzern feststeht oder mit grosser Wahrscheinlichkeit anzunehmen ist, oder wenn sie ein einheimischer Künstler geschaffen hat.
-
-<sup>2</sup> Der Denkmalschutz bezieht sich auch auf Mobilien, die trotz fremder Herkunft mit der einheimischen Vergangenheit so eng verbunden sind, dass ihr Verlust eine wesentliche Einbusse für die Allgemeinheit bedeuten würde.
+6
 
 <sup>3</sup> Private Sammlungen von Kulturdenkmälern werden nicht als solche ins Denkmalverzeichnis aufgenommen, sondern nur einzelne Gegenstände, für welche die Voraussetzungen der Absätze 1 und 2 erfüllt sind.
 
 ##### § 10 <a id="art-10"></a>
 
-5
+- 2. Schutz gefährdeter Mobilien
 
-Denkmalpflegers zu schützen. Tut er das nicht oder ist er hiezu nach den gegebenen Verhältnissen nicht in der Lage, so hat das Bildungs- und Kulturdepartement das Recht, die Aufbewahrung des Gegenstandes an einem geeigneten, wenn möglich allgemein zugänglichen Orte anzuordnen und zu seiner Erhaltung die erforderlichen Vorkehren zu treffen.
+<sup>1</sup> Sind eingetragene Mobilien der Gefahr der Beeinträchtigung, des Zerfalls, der Zerstörung oder des Verlustes ausgesetzt, so ist der Eigentümer durch die zuständige Dienststelle aufzufordern, sie innert angemessener Frist nach ihren Weisungen zu schützen. Tut er das nicht oder ist er hiezu nach den gegebenen Verhältnissen nicht in der Lage, so hat die zuständige Dienststelle das Recht, die Aufbewahrung des Gegenstandes an einem geeigneten, wenn möglich allgemein zugänglichen Orte anzuordnen und zu seiner Erhaltung die erforderlichen Vorkehren zu treffen.<sup>24</sup>
 
-<sup>2</sup> An die Kosten der Erhaltung solcher Objekte leistet der Staat Beiträge, wie sie in § 6 vorgesehen sind.<sup>11</sup>
+<sup>2</sup> An die Kosten der Erhaltung solcher Objekte leistet der Staat Beiträge, wie sie in § 6 vorgesehen sind. <sup>25</sup>
 
 <sup>3</sup> An die Stelle der in Absatz 1 genannten Massnahmen tritt auf Verlangen des Eigentümers der Erwerb der gefährdeten Gegenstände gemäss § 11.
 
-##### § 11 <a id="art-11"></a>
+##### 7
+
+###### § 11 <a id="art-11"></a>
 
 - 3. Erwerbsrecht des Staates oder der Gemeinden bei Veräusserungen
 
-<sup>1</sup> Wird ein durch Eintrag im kantonalen Denkmalverzeichnis geschützter beweglicher Gegenstand veräussert (Verkauf, freiwillige Versteigerung, Tausch, Schenkung), so ist der Staat befugt, ihn zum Verkehrswert zu erwerben. Ausgenommen ist die Veräusserung an den Ehegatten oder an den eingetragenen Partner, an einen Verwandten, an Verschwägerte oder an Geschwister des eingetragenen Partners des Veräusserers, sofern diese im Kanton Luzern Wohnsitz haben. Der Veräusserer hat das Bildungs- und Kulturdepartement zu benachrichtigen. Kommt mit dem Veräusserer keine Einigung zustande, so wird die vom Staat zu leistende Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt.<sup>12</sup>
+<sup>1</sup> Wird ein durch Eintrag im kantonalen Denkmalverzeichnis geschützter beweglicher Gegenstand veräussert (Verkauf, freiwillige Versteigerung, Tausch, Schenkung), so ist der Staat befugt, ihn zum Verkehrswert zu erwerben. Ausgenommen ist die Veräusserung an den Ehegatten oder an den eingetragenen Partner, an einen Verwandten, an Verschwägerte oder an Geschwister des eingetragenen Partners des Veräusserers, sofern diese im Kanton Luzern Wohnsitz haben. Der Veräusserer hat die zuständige Dienststelle zu benachrichtigen. Kommt mit dem Veräusserer keine Einigung zustande, so wird die vom Staat zu leistende Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt.<sup>26</sup>
 
-<sup>2</sup> Der Staat kann das in Absatz 1 umschriebene Erwerbsrecht einer Einwohner-, Korporations- oder Kirchgemeinde abtreten. Er soll einer Gemeinde das Vorrecht dann einräumen, wenn diese am Gegenstand ein besonderes Interesse hat und Gewähr für zweckentsprechende Aufbewahrung und Erhaltung bietet. Das Bildungs- und Kulturdepartement beschliesst hierüber auf den Antrag der Denkmalkommission.<sup>13</sup>
+<sup>2</sup> Der Staat kann das in Absatz 1 umschriebene Erwerbsrecht einer Einwohner-, Korporations- oder Kirchgemeinde abtreten. Er soll einer Gemeinde das Vorrecht dann einräumen, wenn diese am Gegenstand ein besonderes Interesse hat und Gewähr für zweckentsprechende Aufbewahrung und Erhaltung bietet. Die zuständige Dienststelle beschliesst hierüber auf den Antrag der Denkmalkommission. <sup>27</sup>
+
+<sup>24</sup> <sup>Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).</sup>
+
+<sup>25</sup> <sup>Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008</sup> (G 2007 342).
+
+<sup>26</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007</sup> (G 2006 316).
+
+<sup>27</sup> <sup>Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).</sup>
 
 <sup>3</sup> Machen die berechtigten Gemeinwesen, nachdem sie von der beabsichtigten Veräusserung Kenntnis erhielten, das Erwerbsrecht innerhalb eines Monates nicht geltend, so fällt es dahin.
 
-<sup>4</sup> Veräusserungen, die dem Bildungs- und Kulturdepartement nicht angezeigt werden, sind ungültig.
+<sup>4</sup> Veräusserungen, die der zuständigen Dienststelle nicht angezeigt werden, sind ungültig.
+
+#### 4. Ausfuhr geschützter Mobilien aus dem Kanton
 
 ##### § 12 <a id="art-12"></a>
 
-- 4. Ausfuhr geschützter Mobilien aus dem Kanton Die Ausfuhr eines eingetragenen beweglichen Denkmals aus dem Kantonsgebiet ist in jedem Falle dem Bildungs- und Kulturdepartement anzuzeigen.
-
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008</sup> (G 2007 342).
-
-<sup>12</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007</sup> (G 2006 316).
-
-<sup>13</sup> <sup>Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).</sup> 6
+Die Ausfuhr eines eingetragenen beweglichen Denkmals aus dem Kantonsgebiet ist in jedem Falle der zuständigen Dienststelle anzuzeigen.
 
 ### IV. Bodenaltertümer
 
-#### 1. Eigentum der Bodenfunde, Meldepflicht
+#### 1. Eigentum der Bodenfunde, Meldepflicht .
 
-##### § 13 <a id="art-13"></a>
+##### 29
 
-<sup>1</sup> Für Bodenfunde (Schätze und wissenschaftliche Gegenstände) gelten die Vorschriften der Artikel 723 und 724 ZGB[^art_13-1].
+###### § 13 <a id="art-13"></a>
 
-<sup>2</sup> Der Finder oder Entdecker hat den Fund unverzüglich der Gemeinde anzuzeigen, die den Kantonsarchäologen benachrichtigt.[^art_13-2]
+<sup>1</sup> Für Bodenfunde (Schätze und wissenschaftliche Gegenstände) gelten die Vorschriften der Artikel 723 und 724 ZGB[^art_13-1]
 
-<sup>3</sup> Behörden und Beamte des Staates und der Gemeinden, besonders die Polizei, haben alle Wahrnehmungen über Bodenfunde dem Bildungs- und Kulturdepartement mitzuteilen.
+<sup>2</sup> Der Finder oder Entdecker hat den Fund unverzüglich der Gemeinde anzuzeigen, die die zuständige Dienststelle benachrichtigt.
+
+<sup>3</sup> Behörden und Beamte des Staates und der Gemeinden, besonders die Polizei, haben alle Wahrnehmungen über Bodenfunde der zuständigen Dienststelle mitzuteilen.
 
 [^art_13-1]: SR 210
-[^art_13-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-#### 2. Verhalten bei Bau- und Grabarbeiten
+###### § 13a[^art_13a-1] <a id="art-13a"></a>
 
-##### § 14 <a id="art-14"></a>
+8
 
-<sup>1</sup> Stösst man bei Bau- und Grabarbeiten auf Bodenaltertümer, so haben Entdecker, Bauherr, Bauleiter und Unternehmer sofort die Gemeinde und diese den Kantonsarchäologen zu benachrichtigen.[^art_14-1]
+[^art_13a-1]: Eingefügt durch Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).
 
-<sup>2</sup> Die Arbeiten an der eigentlichen Fundstelle sind sofort einzustellen, und der Fund ist bis zum Eintreffen des Kantonsarchäologen unverändert in seiner ursprünglichen Lage zu belassen. Diese Verpflichtung erlischt nach Ablauf von 48 Stunden seit der Anzeige, sofern der Kantonsarchäologe den Gegenstand und die Fundstelle nicht schon vorher freigegeben hat.
+#### 3. Verhalten bei Bau- und Grabarbeiten
 
-<sup>3</sup> Der Kantonsarchäologe trifft die zur Bergung und Verwahrung des Fundes sachgemässen Anordnungen.
+##### 32
+
+##### 33
+
+###### § 14 <a id="art-14"></a>
+
+<sup>1</sup> Stösst man bei Bau- und Grabarbeiten auf Bodenaltertümer, so haben Entdecker, Bauherr, Bauleiter und Unternehmer sofort die Gemeinde und diese die zuständige Dienststelle zu benachrichtigen.[^art_14-1]
+
+<sup>2</sup> Eine Fachperson der zuständigen Dienststelle begibt sich umgehend vor Ort und trifft die zur Bergung und Verwahrung des Fundes sachgemässen Anordnungen.
+
+<sup>3</sup> Bis die zuständige Dienststelle die Fundstelle freigibt, sind sämtliche von der Dienststelle nicht autorisierten Arbeiten untersagt. Diese Verpflichtung erlischt innert 5 Tagen seit der Benachrichtigung.
 
 [^art_14-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-#### 3. Grabungsschutzgebiete
+#### 4. Grabungsschutzgebiete
 
 ##### § 15 <a id="art-15"></a>
 
 <sup>1</sup> Gebiete, in denen Bodenaltertümer vorhanden sind, können zu Grabungsschutzgebieten erklärt werden.
 
-<sup>2</sup> Grabungsschutzgebiete dürfen nicht verändert, insbesondere weder aufgefüllt noch überbaut werden, bevor sie vom Kantonsarchäologen freigegeben werden.
+<sup>2</sup> Grabungsschutzgebiete dürfen nicht verändert, insbesondere weder aufgefüllt noch überbaut werden, bevor sie von der zuständigen Dienststelle freigegeben werden.
 
 <sup>3</sup> Dabei findet § 6 sinngemässe Anwendung.
 
 <sup>4</sup> Hat der Staat binnen einer Schutzzeit von einem Jahr nicht das Enteignungsverfahren eingeleitet, so fällt die Eigentumsbeschränkung dahin, sofern nicht auf dem Verhandlungswege eine längere Frist vereinbart wurde.
 
-##### § 16 <a id="art-16"></a>
+##### 9
 
-7
+###### § 16 <a id="art-16"></a>
 
-<sup>2</sup> Eigentümer von Grundstücken, in denen sich Bodenaltertümer befinden, sind verpflichtet, Ausgrabungen unter Leitung des Kantonsarchäologen oder des kantonalen Denkmalpflegers gegen Ersatz des dadurch verursachten Schadens zu gestatten. Dabei finden die Artikel  723 und 724 ZGB<sup>17</sup> sowie § 100 des Einführungsgesetzes zum ZGB<sup>18</sup> Anwendung<sup>19</sup>.
+#### 6. Aufbewahrung der Funde
 
 ##### § 17 <a id="art-17"></a>
 
-- 5. Aufbewahrung der Funde
-
-<sup>1</sup> Bodenfunde sind in staatlichen Sammlungen oder in regionalen und lokalen Museen aufzubewahren. Die Zuweisung von Neufunden erfolgt durch den Kantonsarchäologen oder den Denkmalpfleger.
+<sup>1</sup> Bodenfunde sind in staatlichen Sammlungen oder in regionalen und lokalen Museen aufzubewahren. Die Zuweisung von Neufunden erfolgt durch die zuständige Dienststelle.
 
 <sup>2</sup> Wenn es im Interesse der Forschung liegt und Gewähr für sachgemässe Aufbewahrung und Erhaltung geboten ist, können Bodenfunde ausnahmsweise auch als Leihgaben in privaten Sammlungen belassen werden.
 
-<sup>3</sup> Über alle Bodenfunde in öffentlichem und privatem Besitz steht dem Bildungs- und Kulturdepartement ein Aufsichtsrecht zu.
+<sup>3</sup> Über alle Bodenfunde in öffentlichem und privatem Besitz steht der zuständigen Dienststelle ein Aufsichtsrecht zu.
 
-<sup>4</sup> Der Kantonsarchäologe und der Denkmalpfleger haben durch Beratungen und Anordnungen dafür zu sorgen, dass die Bodenfunde inventarisiert, soweit nötig instandgestellt und konserviert, sachgemäss gepflegt und aufbewahrt werden.
+<sup>4</sup> Die zuständige Dienststelle hat durch Beratungen und Anordnungen dafür zu sorgen, dass die Bodenfunde inventarisiert, soweit nötig instandgestellt und konserviert, sachgemäss gepflegt und aufbewahrt werden.
 
-##### § 18 <a id="art-18"></a>
+### D. Organisation
 
-C. Organisation I. Zuständigkeit Für den Vollzug dieses Gesetzes sind zuständig: a. der Regierungsrat; b. das Bildungs- und Kulturdepartement; c. die Gemeinderäte, sofern die Gemeinden in ihren rechtsetzenden Erlassen nichts anderes geregelt haben;<sup>20</sup> d. die Denkmalkommission; e. der Kantonsarchäologe; f. der kantonale Denkmalpfleger.
+#### I. Zuständigkeit
 
-<sup>17</sup> <sup>SR 210</sup>
+##### ;
 
-<sup>18</sup> <sup>SRL Nr. 200</sup>
+##### 37 . 39
 
-<sup>19</sup> <sup>Dieser Hinweis bezieht sich auf § 100 des EGZGB vom 21. März 1911, der am 20. November 2000</sup> mit der Totalrevision des EGZGB auf den 1. Januar 2002 ersatzlos aufgehoben worden ist (vgl. GR 2000 1179).
+###### § 18 <a id="art-18"></a>
 
-<sup>20</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup> 8
+Für den Vollzug dieses Gesetzes sind zuständig: a. der Regierungsrat; b. das Bildungs- und Kulturdepartement[^art_18-1] c. die Gemeinderäte, sofern die Gemeinden in ihren rechtsetzenden Erlassen nichts anderes geregelt haben; d. die Denkmalkommission; e. die zuständige Dienststelle[^art_18-2] f. ...
 
-#### 1. Gemeinden
+[^art_18-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt. 
+[^art_18-2]: Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).
 
-##### § 19[^art_19-1] <a id="art-19"></a>
+###### § 19 <a id="art-19"></a>
 
-Die Gemeinden haben neben den Aufgaben und Befugnissen gemäss den §§ 2, 3, 5 und 13 die Pflicht, beim Vollzug dieses Gesetzes mitzuwirken, indem sie Verhältnisse und Vorgänge, die Massnahmen zum Schutz von Kulturdenkmälern als notwendig erscheinen lassen, sowie Widerhandlungen gegen dieses Gesetz unverzüglich dem Bildungs- und Kulturdepartement zur Kenntnis bringen.
+10
 
-[^art_19-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+##### 2. Denkmalkommission
 
-#### 2. Denkmalkommission
+###### § 20[^art_20-1] <a id="art-20"></a>
 
-##### § 20 <a id="art-20"></a>
+<sup>1</sup> Der Regierungsrat wählt eine Denkmalkommission von fünf bis sieben Mitgliedern. Sie setzt sich aus Vertretern der Politik, der Grundeigentümer und aus Fachpersonen zusammen. Die Denkmalkommission berät die zuständige Dienststelle, das Bildungs- und Kulturdepartement und den Regierungsrat in allen wichtigen Fragen der Denkmalpflege und Archäologie und ist insbesondere im Zusammenhang mit Unterschutzstellungen und deren Folgegeschäften sowie mit grösseren wissenschaftlichen Ausgrabungen anzuhören.
 
-<sup>1</sup> Der Regierungsrat wählt zur Begutachtung aller wichtigen Fragen aus den vorgenannten Sachgebieten eine Denkmalkommission von 5 bis 7 Mitgliedern. Sie ist insbesondere in folgenden Fragen anzuhören: a. Unterstellung von Gegenständen unter staatlichen Schutz, Eintragung und Streichung im Denkmalverzeichnis und Festsetzung einer allfälligen Entschädigung; b. Unterhalt, Veräusserung, Veränderung, Wiederherstellung und Aufbewahrung von geschützten Gegenständen; c. Geltendmachung des staatlichen Eigentumsanspruches an Funden von wissenschaftlichem Wert; d. Durchführung von grössern wissenschaftlichen Ausgrabungen; e. Erwerb bedeutender schutzwürdiger Objekte, die sich ausserhalb des Kantons befinden.
+<sup>2</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
-<sup>2</sup> Die Denkmalkommission überwacht ferner die Tätigkeit des Kantonsarchäologen und des kantonalen Denkmalpflegers, nimmt deren Jahresbericht entgegen und leitet sie an das Bildungs- und Kulturdepartement zuhanden des Regierungsrates weiter.
+[^art_20-1]: Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).
 
-#### 3. Kantonsarchäologe und kantonaler Denkmalpfleger
+##### 3. Zuständige Dienststelle
 
-##### § 21 <a id="art-21"></a>
+###### § 21[^art_21-1] <a id="art-21"></a>
 
-<sup>1</sup> Die Leitung der Geschäfte, die sich aus diesem Gesetz ergeben, obliegt dem Kantonsarchäologen und dem kantonalen Denkmalpfleger, die dem Bildungs- und Kulturdepartement unterstehen.
+Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle a. ist zuständig für alle Vollzugsmassnahmen, die durch Gesetz und Verordnung nicht anderen Organen übertragen sind, b. berät Eigentümer und Fachpersonen im Rahmen der Erhaltung von Kulturdenkmälern unentgeltlich.
 
-<sup>2</sup> Durch ein Reglement des Regierungsrates werden ihre Aufgaben und die gegenseitige Abgrenzung der Sachgebiete festgelegt.
+[^art_21-1]: Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).
 
-##### 9
+#### II. Finanzierung
 
-###### § 22 <a id="art-22"></a>
+##### 1. Sachausgaben
 
-<sup>2</sup> An die Restauration von Kulturdenkmälern kann der Staat Beiträge leisten, deren Höhe sich nach der künstlerischen, wissenschaftlichen und typologischen Bedeutung des Objektes sowie nach der Art der Arbeiten richtet.
+###### § 22[^art_22-1] <a id="art-22"></a>
 
-<sup>3</sup> …[^art_22-1]
+<sup>1</sup> Nach Massgabe der vom Kantonsrat bewilligten Mittel unterstützt der Staat die Erhaltung und Pflege von Kulturdenkmälern und die Durchführung wissenschaftlicher Untersuchungen, Dokumentationen und Ausgrabungen.
 
-[^art_22-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
+<sup>2</sup> Die Höhe der eingesetzten Mittel richtet sich nach der künstlerischen, wissenschaftlichen und typologischen Bedeutung der betroffenen Kulturdenkmäler sowie nach Art und Umfang der Arbeiten und Untersuchungen.
 
-#### 2. Beratung
+[^art_22-1]: Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).
 
-##### § 23[^art_23-1] <a id="art-23"></a>
+###### § 23[^art_23-1] <a id="art-23"></a>
 
-Die Beratung der Bauherren, Architekten, Restauratoren, Unternehmer und Handwerker durch den Kantonsarchäologen und den kantonalen Denkmalpfleger ist unentgeltlich.
+[^art_23-1]: Aufgehoben durch Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).
 
-[^art_23-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
-
-##### § 24[^art_24-1] <a id="art-24"></a>
+###### § 24 [^art_24-1] <a id="art-24"></a>
 
 [^art_24-1]: Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
-### IV. Verzicht auf Massnahmen
+###### § 25 <a id="art-25"></a>
 
-#### § 25 <a id="art-25"></a>
+11
 
-Der Regierungsrat kann nach Anhörung der Denkmalkommission von der Durchführung einer in diesem Gesetze vorgesehenen Massnahme absehen, wenn diese im Hinblick auf die Bedeutung des Objektes unverhältnismässig hohe Aufwendungen erfordern würde.
+###### § 25a<sup>46</sup> <a id="art-25a"></a>
 
-#### § 26 <a id="art-26"></a>
+V. Rechtsmittel Gegen Entscheide nach diesem Gesetz kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>47</sup>  Beschwerde geführt werden.
+
+###### § 26 <a id="art-26"></a>
+
+VI. Schlussbestimmung Dieses Gesetz tritt am 1. Mai 1960 in Kraft und ist zu veröffentlichen<sup>48</sup> .
+
+Luzern, 8. März 1960
+
+Im Namen des Grossen Rates Der Präsident: Dr. Hans Studer Die Sekretäre: P. Brünisholz, F. Birrer
+
+<sup>46</sup> <sup>Eingefügt durch Änderung vom 6. April 2009, in Kraft seit dem 1. August 2009 (G 2009 209).</sup>
+
+<sup>47</sup> <sup>SRL Nr. 40</sup>
+
+<sup>48</sup> <sup>Dieses Gesetz wurde am 12. März 1960 im Kantonsblatt veröffentlicht (K 1960 236). Die</sup> Referendumsfrist lief am 21. April 1960 unbenützt ab (K 1960 430).
