@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [211.31](211.31%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 |
 | [211.4](211.4%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule |  | 2009-03-01 | 2009-03-01 |
 | [211.40](211.40%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20St.Gallen%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule |  | 2007-11-27 | 2007-11-27 |
+| [211.41](211.41%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule |  | 2009-08-01 | 2009-08-01 |
 | [211.5](211.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Stipendien%20und%20Studiendarlehen%20%28Stipendiengesetz%2C%20StipG%29.md) | Gesetz über die staatlichen Stipendien und Studiendarlehen (Stipendiengesetz) | StipG | 2002-01-10 | 2002-01-10 |
 | [211.51](211.51%20Stipendienverordnung%20%28StipV%29.md) | Stipendienverordnung | StipV | 2003-08-01 | 2008-01-01 |
 | [211.6](211.6%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-11-01 | 2001-11-01 |
