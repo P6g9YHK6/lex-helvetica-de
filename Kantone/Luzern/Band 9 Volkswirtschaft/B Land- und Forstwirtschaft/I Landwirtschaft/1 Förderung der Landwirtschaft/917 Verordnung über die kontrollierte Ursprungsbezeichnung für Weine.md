@@ -3,7 +3,7 @@ canton: "LU"
 nr: "917"
 title: "Verordnung über die kontrollierte Ursprungsbezeichnung für Weine"
 link: "https://srl.lu.ch/app/de/texts_of_law/917"
-version_date: "2005-01-01"
+version_date: "2009-08-01"
 type: "Verordnung"
 adopted: "2009-07-07"
 in_force_since: "2005-01-01"
@@ -12,76 +12,180 @@ source_format: "pdf"
 
 # Nr. 917 Verordnung über die kontrollierte Ursprungsbezeichnung für Weine 
 
-## vom 19. Oktober 2004* (Stand 1. Januar 2005)
+## vom 7. Juli 2009* (Stand 1. August 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 178 Absatz 2 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^vom_19_oktober_2004_stand_1_januar_2005-1], Artikel 11 Absatz 1 der Verordnung über den Rebbau und die Einfuhr von Wein vom 7. Dezember 1998[^vom_19_oktober_2004_stand_1_januar_2005-2] und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998[^vom_19_oktober_2004_stand_1_januar_2005-3], auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+gestützt auf Artikel 178 Absatz 2 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^vom_7_juli_2009_stand_1_august_2009-1], die Artikel 19 und 21 der Verordnung über den Rebbau und die Einfuhr von Wein vom 14. November 2007[^vom_7_juli_2009_stand_1_august_2009-2] und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998[^vom_7_juli_2009_stand_1_august_2009-3], auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_19_oktober_2004_stand_1_januar_2005-1]: SR 910.1
-[^vom_19_oktober_2004_stand_1_januar_2005-2]: SR 916.140
-[^vom_19_oktober_2004_stand_1_januar_2005-3]: SRL Nr. 903
+[^vom_7_juli_2009_stand_1_august_2009-1]: SR 910.1
+[^vom_7_juli_2009_stand_1_august_2009-2]: SR 916.140
+[^vom_7_juli_2009_stand_1_august_2009-3]: SRL Nr. 903
 
 ### § 1 <a id="art-1"></a>
 
-Kontrollierte Ursprungsbezeichnung Die Bezeichnung «Kontrollierte Ursprungsbezeichnung» oder «Appellation d’Origine Contrôlée» (AOC) darf nur für Weine aus Trauben der Kategorie 1 verwendet werden. Zudem müssen die in den §§ 2–8 enthaltenen Voraussetzungen erfüllt sein.
+Kontrollierte Ursprungsbezeichnung Die Bezeichnungen «Kontrollierte Ursprungsbezeichnung» (KUB) oder «Appellation d’Origine Contrôlée» (AOC) dürfen nur verwendet werden, wenn die Voraussetzungen gemäss den §§ 2–9 erfüllt sind.
 
 ### § 2 <a id="art-2"></a>
 
+Abgrenzung des Produktionsgebietes
+
+<sup>1</sup> Im Kanton Luzern bestehen die Weinregionen Seetal, Surental/Sempachersee, Vierwaldstättersee und Wiggertal.
+
+<sup>2</sup> Rebflächen, aus denen Weine mit kontrollierter Ursprungsbezeichnung (KUB-/AOC- Weine) gewonnen werden sollen, müssen sich in einer Weinregion befinden.
+
+### § 3 <a id="art-3"></a>
+
 2
+
+<sup>2</sup> Als zusätzliche Weinbezeichnungen dürfen der Kanton, die Weinregion, die Gemeinde oder der Gemeindeteil und die Reblage verwendet werden.
+
+<sup>3</sup> Für Mischungen von Weinen aus verschiedenen Weinregionen darf nur der Kanton, für Mischungen von Weinen aus verschiedenen Gemeinden oder Gemeindeteilen dürfen nur der Kanton und die Weinregion und für Mischungen von Weinen aus verschiedenen Reblagen nur der Kanton, die Weinregion und die Gemeinde oder der Gemeindeteil als zusätzliche Weinbezeichnungen verwendet werden.
 
 ### Rebsorten
 
-#### § 3 <a id="art-3"></a>
+#### § 4 <a id="art-4"></a>
 
-<sup>1</sup> AOC-Weine können aus den im Rebsortenverzeichnis des Bundes[^art_3-1] aufgeführten Rebsorten sowie deren Mischungen hergestellt werden.
+<sup>1</sup> KUB-/AOC-Weine dürfen nur aus den Rebsorten, die im Anhang 1 aufgeführt sind, sowie deren Mischungen hergestellt werden.
 
-<sup>2</sup> Rebsorten sowie deren Mischungen müssen auf der Flasche angegeben werden.
-
-[^art_3-1]: SR 916.143.5
+<sup>2</sup> Die verarbeiteten Rebsorten sind auf der Flasche anzugeben.
 
 ### Anbaumethoden
 
-#### § 4 <a id="art-4"></a>
+#### § 5 <a id="art-5"></a>
 
-Die Trauben, die für die Herstellung von AOC-Weinen verwendet werden, müssen aus Rebflächen stammen, die nach anerkannter rebbaulicher Praxis oder nach den von den eidgenössischen Forschungsanstalten empfohlenen Methoden bewirtschaftet werden.
+Die Trauben, die für die Herstellung von KUB-/AOC-Weinen verwendet werden, müssen aus Rebflächen stammen, die nach einer der im Anhang 2 aufgeführten Anbaumethoden bewirtschaftet werden.
 
 ### Mindestzuckergehalt
 
-#### § 5 <a id="art-5"></a>
+#### § 6 <a id="art-6"></a>
 
-Für AOC-Weine gilt der von der Dienststelle Landwirtschaft und Wald jährlich für die Kategorie 1 festgelegte Mindestzuckergehalt.
+Für KUB-/AOC-Weine gilt der vom Regierungsrat jährlich für die einzelnen zugelassenen Rebsorten festgelegte natürliche Mindestzuckergehalt.
 
 ### Maximale Flächenerträge
 
-#### § 6 <a id="art-6"></a>
-
-Für AOC-Weine gelten die von der Dienststelle Landwirtschaft und Wald jährlich festgelegten maximalen Flächenerträge.
-
-### Methoden der Weinbereitung
-
 #### § 7 <a id="art-7"></a>
 
-Für die Bereitung der AOC-Weine gelten die Richtlinien der guten önologischen Herstellungspraxis gemäss den eidgenössischen Forschungsanstalten.
+Für KUB-/AOC-Weine gilt der vom Regierungsrat jährlich für die einzelnen zugelassenen Rebsorten festgelegte Höchstertrag pro Flächeneinheit.
 
 ### 3
 
 #### § 8 <a id="art-8"></a>
 
-### Kosten
+### Analyse und sensorische Prüfung
 
 #### § 9 <a id="art-9"></a>
 
-Die Kosten für die analytische und die sensorische Prüfung sowie die administrativen Aufwendungen gehen zulasten der Produzentinnen und Produzenten.
+<sup>1</sup> Die Produzentinnen und Produzenten sind verpflichtet, ihre KUB-/AOC-Weine der Dienststelle Landwirtschaft und Wald stichprobenweise für eine Analyse und eine sensorische Prüfung zur Verfügung zu stellen.
 
-### Rechtsschutz
+<sup>2</sup> Die analytische Prüfung umfasst mindestens die Kriterien Alkoholgehalt und gesamte schweflige Säure.
+
+<sup>3</sup> Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch, Geschmack und Gesamteindruck.
+
+<sup>4</sup> Für die Durchführung der analytischen und der sensorischen Prüfung zieht die Dienststelle Landwirtschaft und Wald Fachleute bei.
+
+### Kosten
 
 #### § 10 <a id="art-10"></a>
 
-Die Entscheide der Dienststelle Landwirtschaft und Wald können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_10-1] angefochten werden.
+Die Kosten für die analytische und die sensorische Prüfung sowie die administrativen Aufwendungen gehen zulasten der Produzentinnen und Produzenten.
 
-[^art_10-1]: SRL Nr. 40
+### Weinspezifische Begriffe
 
 #### § 11 <a id="art-11"></a>
+
+Es gelten die folgenden Begriffsbestimmungen: a. Auslese/Sélection/Selezione: KUB-/AOC-Wein, der aus Trauben überdurchschnittlicher Qualität stammt oder einem speziellen Kelterungsverfahren unterzogen wur-
+
+- de.
+
+b. Schloss/Château/Castello: repräsentatives Gebäude im Anbaugebiet, das traditionsgemäss als Schloss bezeichnet wird, mit Reben und Verarbeitungsräumen. c. Réserve: KUB-/AOC-Wein, der im Barrique gelagert wird und frühestens am 1. November des Jahres nach der Ernte in Verkehr gebracht wird.
+
+### Rechtsschutz
+
+#### § 12 <a id="art-12"></a>
+
+Die Entscheide der Dienststelle Landwirtschaft und Wald können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_12-1] angefochten werden.
+
+[^art_12-1]: SRL Nr. 40
+
+#### § 13 <a id="art-13"></a>
+
+4
+
+### 5
+
+### Anhang 1
+
+### 7
+
+### Anhang 3
+
+### 9
+
+#### § 14 <a id="art-14"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. August 2009 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 7. Juli 2009
+
+Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel
+
+## Verzeichnis der zugelassenen Rebsorten (§ 4 Absatz 1) 
+
+Für die Produktion von Weinen mit kontrollierter Ursprungsbezeichnung (KUB/AOC) sind folgende Rebsorten zugelassen:
+
+### 1. Weisswein-Sorten
+
+1\. Chardonnay 8. Pinot blanc / Weissburgunder 2. Gewürztraminer 9. Riesling 3. Grüner Veltliner 10. Sauvignon blanc 4. Johanniter 11. Scheurebe 5. Müller-Thurgau / Riesling-Silvaner 12. Seyval blanc 6. Muscat Oliver 13. Viognier 7. Pinot gris / Grauburgunder 14. Solaris
+
+### 2. Rotwein-Sorten
+
+6
+
+Anhang 2
+
+## Verzeichnis der zugelassenen Anbaumethoden (§ 5) 
+
+Für die Produktion von Weinen mit kontrollierter Ursprungsbezeichnung (KUB/AOC) sind folgende Anbaumethoden zugelassen:
+
+1\. Stickelbau 2. Drahtbau im Direktzug 3. Drahtbau in Querterrassenlagen
+
+## Verzeichnis der zugelassenen Methoden der Weinbereitung (§ 8) 
+
+Für die Produktion von Weinen mit kontrollierter Ursprungsbezeichnung (KUB/AOC) sind folgende Methoden der Weinbereitung zugelassen:
+
+## I. Zugelassene önologische Verfahren und Behandlungen 
+
+8
+
+12\. Klärung durch einen oder mehrere der folgenden önologischen Stoffe: a. Speisegelatine,
+
+- b. Hausenblase,
+- c. Kasein und Kaliumkaseinate,
+- d. Eier- oder Milcheiweiss, auch pflanzliches Eiweiss,
+- e. Bentonit,
+- f. Siliziumdioxid in Form von Gel oder kolloidaler Lösung,
+- g. Kaolinerde,
+- h. pektolytische Enzyme,
+- i. enzymatische Zubereitung von Betaglucanase bis zu einem Höchstwert von 3 g Zubereitung je hl,
+
+13\. Zusatz von Tannin, 14. Behandlung mit önologischer Holzkohle (Aktivkohle) bis zu einem Höchstwert von 100 g Trockenstoff pro hl, 15. Behandlung von: a. Weissweinen und Roséweinen mit Kaliumhexacyanoferrat,
+
+- b. von Rotweinen mit Kaliumhexacyanoferrat oder mit Kalziumphytat, sofern der so behandelte Wein noch Resteisen enthält,
+
+16\. Verwendung von Gummiarabicum, 17. zur Bereitung von Schaumwein, der durch Flaschengärung gewonnen wurde und bei dem die Enthefung durch Degorgieren erfolgte, Verwendung von:
+
+- a. Kalziumalginat,
+- b. Kaliumalginat,
+
+18\. zur Beseitigung eines geschmacklichen oder geruchlichen Mangels des Weins: Verwendung von Kupfersulfat bis zu einem Höchstwert von 1 g/hl, sofern der Kupfergehalt des so behandelten Weins 1 mg/l nicht übersteigt, 19. zur Förderung der Weinsteinausfällung: Zusatz von Kaliumbitartrat, 20. zur Verringerung des Harnstoffgehalts im Wein: Anwendung von Urease für Weine, deren Harnstoffgehalt 1 mg/l überschreitet, 21. Entschwefelung durch physikalische Verfahren, 22. auf Traubenmost: Verwendung von Ionenaustauschharzen, 23. auf Traubenmost: Anreicherung durch teilweise Konzentrierung, einschliesslich durch Umkehrosmose oder Vakuumverdampfung, 24. auf Traubenmost: Anreicherung mittels Kryoextraktion, 25. auf Traubenmost: Anreicherung durch Zugabe von Trockenzucker, konzentriertem Traubenmost und rektifiziertem konzentriertem Traubenmost, 26. zur Weinsteinstabilisierung des Weins: Behandlung durch Elektrodialyse, 27. Anwendung von Eichenspänen.
+
+## II. Grenzen und Bedingungen bestimmter önologischer Verfahren 
+
+### 1. Anreicherungsprozesse
+
+a. Durch die Zugabe von konzentriertem Traubenmost oder rektifiziertem konzentriertem Traubenmost darf das ursprüngliche Volumen um höchstens 8 Prozent erhöht werden. b. Durch die Anreicherung darf der Alkoholgehalt von Schweizer Landwein und Schweizer Tafelwein bei Weisswein nicht über 12 Volumenprozent und bei Rosé- und Rotwein nicht über 12,5 Volumenprozent steigen. Dabei darf der Alkoholgehalt jedoch höchstens um 2,5 Volumenprozent erhöht werden. c. Die Anreicherung gilt nicht als Verschnitt. d. Jeder der Anreicherungsprozesse schliesst die Anwendung der anderen aus.
+
+### 2. Anwendung von Eichenspänen
