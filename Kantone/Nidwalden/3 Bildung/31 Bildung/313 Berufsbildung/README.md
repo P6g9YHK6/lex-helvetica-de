@@ -15,7 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [313.1](313.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Berufsbildung%20%28Kantonales%20Berufsbildungsgesetz%2C%20kBBG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | Kantonales Berufsbildungsgesetz, kBBG | 2002-08-01 | 2008-01-01 |
+| [313.1](313.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Berufsbildung%20%28Kantonales%20Berufsbildungsgesetz%2C%20kBBG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | Kantonales Berufsbildungsgesetz, kBBG | 2002-08-01 | 2009-08-01 |
 | [313.11](313.11%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%E2%80%A6%20%28Kantonale%20Berufsbildungsverordnung%2C%20kBBV%29.md) | Vollzugsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | Kantonale Berufsbildungsverordnung, kBBV | 2002-08-01 | 2008-08-01 |
 | [313.111](313.111%20Reglement%20%C3%BCber%20die%20kaufm%C3%A4nnische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsreglement%29.md) | Reglement über die kaufmännische Berufsmaturität | Berufsmaturitätsreglement | 2003-12-01 | 2008-01-01 |
 | [313.113](313.113%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20schulisch%20organisierte%E2%80%A6%20%28Aufnahmeverordnung%20SOG-FMS%2C%20AVSOG%29.md) | Verordnung über die Aufnahme in schulisch organisierte Grundbildungen sowie in Fachmittelschulen | Aufnahmeverordnung SOG/FMS, AVSOG | 2008-01-01 | 2008-01-01 |

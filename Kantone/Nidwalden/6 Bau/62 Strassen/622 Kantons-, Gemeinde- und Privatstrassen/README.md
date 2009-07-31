@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [622.1](622.1%20Gesetz%20%C3%BCber%20den%20Bau%20und%20Unterhalt%20von%20Strassen%20und%20Velowegen%20%28Strassengesetz%2C%20StrG%29.md) | Gesetz über den Bau und Unterhalt von Strassen und Velowegen | Strassengesetz, StrG | 2005-04-15 | 2008-01-01 |
+| [622.1](622.1%20Gesetz%20%C3%BCber%20den%20Bau%20und%20Unterhalt%20von%20Strassen%20und%20Velowegen%20%28Strassengesetz%2C%20StrG%29.md) | Gesetz über den Bau und Unterhalt von Strassen und Velowegen | Strassengesetz, StrG | 2005-04-15 | 2009-08-01 |
 | [622.11](622.11%20Verordnung%20zum%20Strassengesetz%20%28Strassenverordnung%2C%20StrV%29.md) | Verordnung zum Strassengesetz | Strassenverordnung, StrV | 2005-04-15 | 2005-04-15 |
 | [622.12](622.12%20Verzeichnis%20der%20National-%20und%20Kantonsstrassen.md) | Verzeichnis der National- und Kantonsstrassen |  | 1969-12-22 | 1969-12-22 |
 | [622.13](622.13%20Landratsbeschluss%20%C3%BCber%20die%20Ausbaunorm%20von%20Kantonsstrassen%20die%20beidseitig%20von%20einem%20Radstreifen%E2%80%A6.md) | Landratsbeschluss über die Ausbaunorm von Kantonsstrassen die beidseitig von einem Radstreifen begleitet sind |  | 1983-07-01 | 1983-07-01 |
