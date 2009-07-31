@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 68](https://img.shields.io/badge/Erlasse-68-A3261F)
+![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [439.4](439.4%20Landwirtschaftliche%20Hochschulen/) | Landwirtschaftliche Hochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="439.4%20Landwirtschaftliche%20Hochschulen/439.41%20Gesetz%20%C3%BCber%20die%20Konkordate%20zu%20den%20landwirtschaftlichen%20Hochschulen%20%28KLwHG%29.md">439.41</a> Gesetz über die Konkordate zu den landwirtschaftlichen Hochschulen</details> |
-| [439.6](439.6%20Volksschule/) | Volksschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="439.6%20Volksschule/439.60%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%E2%80%A6.md">439.60</a> Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Volksschule</details> |
+| [439.6](439.6%20Volksschule/) | Volksschule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="439.6%20Volksschule/439.60%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%E2%80%A6.md">439.60</a> Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Volksschule<br>📄 <a href="439.6%20Volksschule/439.60-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Volksschule.md">439.60-1</a> Interkantonale Vereinbarung über die Harmonisierung der Volksschule</details> |
 | [439.7](439.7%20Kulturelle%20Kommissionen/) | Kulturelle Kommissionen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="439.7%20Kulturelle%20Kommissionen/439.71%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27accord%20entre%20les%20cantons%20de%20Berne%2C%20du%20Jura%E2%80%A6%20%28Accord%20CiLi%20BEJUNE%29.md">439.71</a> Arrêté du Conseil-exécutif concernant l&#x27;accord entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature<br>📄 <a href="439.7%20Kulturelle%20Kommissionen/439.72%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28IBK%29.md">439.72</a> Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zwischen den Kantonen Bern und Jura über die Einrichtung der interkantonalen Bühnenkunstkommission (IBK)<br>📄 <a href="439.7%20Kulturelle%20Kommissionen/439.71-1%20Accord%20entre%20les%20cantons%20de%20Berne%2C%20du%20Jura%20et%20de%20Neuch%C3%A2tel%20instituant%E2%80%A6%20%28Accord%20CiLi%20BEJUNE%29.md">439.71-1</a> Accord entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature<br>📄 <a href="439.7%20Kulturelle%20Kommissionen/439.72-1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20%C3%BCber%20die%20Einrichtung%20der%20interkantonalen%E2%80%A6%20%28IBK%29.md">439.72-1</a> Vereinbarung zwischen den Kantonen Bern und Jura über die Einrichtung der interkantonalen Bühnenkunstkommission</details> |
 
 ## Erlasse
