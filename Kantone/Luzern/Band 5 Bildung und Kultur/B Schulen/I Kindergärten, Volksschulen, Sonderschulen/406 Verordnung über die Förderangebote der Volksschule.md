@@ -3,24 +3,24 @@ canton: "LU"
 nr: "406"
 title: "Verordnung über die Förderangebote der Volksschule"
 link: "https://srl.lu.ch/app/de/texts_of_law/406"
-version_date: "2008-01-01"
+version_date: "2009-08-01"
 type: "Verordnung"
 adopted: "2011-04-12"
 in_force_since: "2005-08-01"
 source_format: "pdf"
 ---
 
-# Nr. 406 Verordnung über die Förderangebote der Volksschule 
+## Nr. 406 Verordnung über die Förderangebote der Volksschule 
 
-## vom 21. Dezember 1999* (Stand 1. Januar 2008)
+## vom 21. Dezember 1999 * (Stand 1. August 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 8 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_21_dezember_1999_stand_1_januar_2008-1]
+gestützt auf § 8 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_21_dezember_1999_stand_1_august_2009-1]
 
 beschliesst:
 
-[^vom_21_dezember_1999_stand_1_januar_2008-1]: SRL Nr. 400a
+[^vom_21_dezember_1999_stand_1_august_2009-1]: SRL Nr. 400a
 
 ## I. Allgemeines
 
@@ -96,7 +96,7 @@ Lehrplan und Zeugnis
 
 <sup>1</sup> Lehrplan und Wochenstundentafel entsprechen den Bestimmungen für die 1.Primarklasse.
 
-<sup>2</sup> Die Lernenden erhalten das Zeugnis «Ganzheitlich Beurteilen und Fördern» mit dem Vermerk «Kleinklasse A».[^art_8-1]
+<sup>2</sup> Die Lernenden erhalten das Zeugnis «Ganzheitlich Beurteilen und Fördern» mit dem Vermerk «Kleinklasse A». [^art_8-1]
 
 [^art_8-1]: Fassung gemäss Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 178).
 
@@ -258,9 +258,23 @@ Förderung mit individueller Lernzielanpassung
 
 <sup>2</sup> Bei Uneinigkeit über die Dauer der Integrativen Förderung ohne individuelle Lernzielanpassung entscheidet auf Antrag der Schulischen Heilpädagogin oder des Schulischen Heilpädagogen die Schulleitung.
 
-#### 9
+#### Zeugnis
+
+#### 13 beurteilt.
 
 ##### § 24 <a id="art-24"></a>
+
+<sup>1</sup> Bei Lernenden, die gemäss § 21 auf individuelle Lernziele hin gefördert werden, ersetzt in jenen Fächern, in welchen eine entsprechende Vereinbarung getroffen worden ist, ein Lernbericht die Noten. Das Zeugnis enthält den Eintrag «Integrative Förderung: Individuelle Lernziele». Bei den entsprechenden Fächern wird «besucht» eingetragen.[^art_24-1]
+
+<sup>2</sup> Bei Lernenden, die ohne individuelle Lernzielanpassung gemäss § 22 heilpädagogisch gefördert werden, werden die Leistungen gemäss der Verordnung über die Beurteilung der Lernenden und über die Übertrittsverfahren
+
+[^art_24-1]: Fassung gemäss Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 178).
+
+#### 9
+
+##### § 24a <a id="art-24a"></a>
+
+<sup>2</sup> Kann der maximale Klassenbestand nicht eingehalten werden, wird die Lektionenzahl pro Kind mit individuellen Lernzielen um eine erhöht.
 
 ## III. Förderung von Lernenden mit Teilleistungsschwächen oder schulischen Defiziten 
 
@@ -320,7 +334,7 @@ Schulpflicht fremdsprachiger Lernender
 
 11
 
-<sup>2</sup> Fremdsprachigen Lernenden mit fortgeschrittenen Deutschkenntnissen dienen folgende Stützangebote: a. Deutsch als Zweitsprache,<sup>15</sup> b. Deutsch-Stützkurs.
+a. Deutsch als Zweitsprache,<sup>16</sup> b. Deutsch-Stützkurs.
 
 <sup>3</sup> Zur Förderung von Klassen mit einem hohen Anteil fremdsprachiger Lernender können Klassenhilfen eingesetzt werden.
 
@@ -350,9 +364,9 @@ Einschulungskurs
 
 <sup>3</sup> Der Einschulungskurs umfasst Unterricht in deutscher Sprache und in andern Fächern.
 
-<sup>15</sup> <sup>Fassung gemäss Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 178).</sup> 12
-
 <sup>4</sup> Der Einschulungskurs wird in Kleingruppen geführt. Diese zählen in der Regel nicht mehr als sechs Lernende. Nötigenfalls kann Einzelunterricht erteilt werden.
+
+<sup>16</sup> <sup>Fassung gemäss Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 178).</sup> 12
 
 <sup>5</sup> In der ersten Phase des Kurses werden pro Woche mindestens 9 und höchstens 18 Lektionen erteilt. In der übrigen Zeit können die Lernenden den Unterricht in der Stammklasse besuchen.
 
@@ -390,15 +404,9 @@ Einschulungskurs
 
 #### 13
 
-#### 18
-
 ##### § 36 <a id="art-36"></a>
 
-<sup>2</sup> Die Kurse werden in Kleingruppen geführt. Diese zählen in der Regel nicht mehr als sechs Lernende. Nötigenfalls ist Einzelunterricht zu erteilen.
-
-<sup>3</sup> Es werden pro Woche zwei bis vier Lektionen während der Unterrichtszeit erteilt.[^art_36-1]
-
-<sup>4</sup> Wird der Deutsch-Stützkurs in den Klassenunterricht integriert, wird er von der Klassenlehrperson und der Förderlehrperson zusammen erteilt.
+<sup>4</sup> Wird der Deutsch-Stützkurs in den Klassenunterricht integriert, wird er von der Klassenlehrperson und der Förderlehrperson zusammen erteilt.[^art_36-1]
 
 [^art_36-1]: Gemäss Änderung vom 17. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 178), wurde Absatz 3 neu gefasst und ein neuer Absatz 4 eingefügt. 
 
@@ -426,13 +434,13 @@ Schuleinweisung
 
 #### § 40 <a id="art-40"></a>
 
-14
+Information der Erziehungsberechtigten Die Schulleitung sorgt dafür, dass auch fremdsprachige Erziehungsberechtigte gründlich und regelmässig über die Schule und über ihr Kind informiert werden.
 
 #### § 41 <a id="art-41"></a>
 
-Gespräche mit Erziehungsberechtigten
+14
 
-<sup>1</sup> Die Lehrpersonen sind verpflichtet, auch mit den Erziehungsberechtigten der fremdsprachigen Lernenden die notwendigen Gespräche zu führen. Damit diese Gespräche wirkungsvoll und möglichst ohne Missverständnisse geführt werden können, sind, falls erforderlich, Personen beizuziehen, die der Sprache der Erziehungsberechtigten wie der deutschen Sprache mächtig sind.
+erforderlich, Personen beizuziehen, die der Sprache der Erziehungsberechtigten wie der deutschen Sprache mächtig sind.
 
 <sup>2</sup> Die Schulleitungen sind dafür besorgt, dass Personen mit den notwendigen Sprachkenntnissen zur Verfügung stehen. Die Fachstelle für die Beratung und Integration von Ausländerinnen und Ausländern im Kanton Luzern (Fabia) vermittelt im Auftrag der Dienststelle Volksschulbildung geeignete Personen.
 
@@ -450,17 +458,17 @@ Kurse in heimatlicher Sprache und Kultur
 
 ## V. Förderung von Lernenden mit besonderen Begabungen 
 
+### § 44 <a id="art-44"></a>
+
+Zweck
+
+<sup>1</sup> Die Schule sorgt dafür, dass Lernende mit besonderen Fähigkeiten oder besonders hoher Leistungsbereitschaft frühzeitig erkannt und entsprechend gefördert werden.
+
+<sup>2</sup> Angebote zur Begabungsförderung zielen auf eine optimale Förderung der Begabungen und auf die Vermeidung von Fehlentwicklungen.
+
 ### 15
 
-#### § 44 <a id="art-44"></a>
-
 #### § 45 <a id="art-45"></a>
-
-Angebote zur Begabtenförderung
-
-<sup>1</sup> Im Rahmen der Begabtenförderung sind folgende vier Angebotsformen möglich: a. die Förderung im Rahmen des Unterrichts in den Regelklassen, b. Förderung durch Anreicherung der Unterrichtsangebote, c.  Förderung nach dem Konzept Integrative Förderung, d. Förderung durch Beschleunigung.
-
-<sup>2</sup> Die Förderung im Rahmen des Unterrichts in Regelklassen erfolgt insbesondere durch Differenzierung im Unterricht.
 
 <sup>3</sup> Zur Förderung durch Anreicherung der Unterrichtsangebote gehört unter anderem der Besuch von speziell organisierten Fächer- oder Projektangeboten, die den Interessen und Fähigkeiten der Kinder Rechnung tragen. Über eine Dispens vom regulären Unterricht entscheidet die Schulleitung.
 
@@ -476,15 +484,18 @@ Richtlinien Die Dienststelle Volksschulbildung kann zur näheren Bestimmung der 
 
 ### § 47 <a id="art-47"></a>
 
-16
+Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung[^art_47-1] und des Gesetzes über die Verwaltungsrechtspflege[^art_47-2]  schriftlich und begründet Beschwerde geführt werden.
+
+<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
+
+[^art_47-1]: SRL Nr. 400a
+[^art_47-2]: SRL Nr. 40
 
 ### § 48 <a id="art-48"></a>
 
-Aufhebung von Erlassen und Bestimmungen Folgende Erlasse und Bestimmungen werden aufgehoben: a. Verordnung über die Schulung fremdsprachiger Kinder vom 17. Dezember 1992<sup>21</sup> , b. Verordnung über die Kleinklassen und den Heilpädagogischen Zusatzunterricht vom 8. April 1998 ,
-
-<sup>22</sup>
-
-c. die §§ 25–32 der Verordnung über die Schuldienste vom 22. Dezember 1992 <sup>23</sup> .
+16
 
 ### § 49 <a id="art-49"></a>
 
@@ -497,9 +508,3 @@ Inkrafttreten
 Luzern, 21. Dezember 1999
 
 Im Namen des Regierungsrates Der Schultheiss: Kurt Meyer Der Staatsschreiber: Viktor Baumeler
-
-<sup>21</sup> <sup>G 1993 31 (SRL Nr. 413)</sup>
-
-<sup>22</sup> <sup>G 1998 107 (SRL Nr. 414)</sup>
-
-<sup>23</sup> <sup>G 1993 71 (SRL Nr. 549)</sup>
