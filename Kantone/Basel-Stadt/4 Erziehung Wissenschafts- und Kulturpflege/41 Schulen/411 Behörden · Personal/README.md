@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [411.100](411.100%20Verordnung%20%C3%BCber%20die%20Schulsynode%20des%20Kantons%20Basel-Stadt.md) | Verordnung über die Schulsynode des Kantons Basel-Stadt |  | 1989-02-05 | 1989-02-05 |
 | [411.200](411.200%20Ordnung%20f%C3%BCr%20die%20T%C3%A4tigkeit%20der%20Schulinspektionen.md) | Ordnung für die Tätigkeit der Schulinspektionen |  | 2001-07-01 | 2001-07-01 |
-| [411.310](411.310%20Ordnung%20f%C3%BCr%20die%20Schulhausleitungen%20der%20Primar-%2C%20Orientierungs-%20und%20Weiterbildungsschule%20sowie%E2%80%A6.md) | Ordnung für die Schulhausleitungen der Primar-, Orientierungs- und Weiterbildungsschule sowie die Schule für Brückenangebote |  | 2003-08-11 | 2003-08-11 |
+| [411.310](411.310%20Ordnung%20f%C3%BCr%20die%20Quartierleitungen%20des%20Kindergartens%20und%20die%20Schulhausleitungen%20der%20Primarschule%E2%80%A6.md) | Ordnung für die Quartierleitungen des Kindergartens und die Schulhausleitungen der Primarschule in der Stadt Basel |  | 2003-08-11 | 2009-08-10 |
 | [411.400](411.400%20Ordnung%20f%C3%BCr%20die%20Lehrer.md) | Ordnung für die Lehrer |  | 2005-01-01 | 2009-01-01 |
 | [411.450](411.450%20Ordnung%20%C3%BCber%20Auftrag%20und%20Arbeitszeit%20der%20Lehrpersonen.md) | Ordnung über Auftrag und Arbeitszeit der Lehrpersonen |  | 2000-07-01 | 2007-08-13 |
 | [411.500](411.500%20Verordnung%20betreffend%20die%20Pflichtlektionenzahl%20und%20die%20Lektionenzuteilung%20der%20Lehrpersonen.md) | Verordnung betreffend die Pflichtlektionenzahl und die Lektionenzuteilung der Lehrpersonen |  | 2004-08-01 | 2004-08-01 |
