@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [421.100](421.100%20Gesetz%20betreffend%20die%20Allgemeine%20Gewerbeschule%20Basel%20%28AGS%20Basel%29%20und%20die%20Schule%E2%80%A6%20%28SfG%20Basel%29.md) | Gesetz betreffend die Allgemeine Gewerbeschule Basel (AGS Basel) und die Schule für Gestaltung Basel (SfG Basel) |  | 1987-10-04 | 1987-10-04 |
+| [421.100](421.100%20Gesetz%20betreffend%20die%20Allgemeine%20Gewerbeschule%20Basel%20%28AGS%20Basel%29%20und%20die%20Schule%E2%80%A6%20%28SfG%20Basel%29.md) | Gesetz betreffend die Allgemeine Gewerbeschule Basel (AGS Basel) und die Schule für Gestaltung Basel (SfG Basel) |  | 1987-10-04 | 2009-08-10 |
 | [421.110](421.110%20Schulordnung%20f%C3%BCr%20die%20Allgemeine%20Gewerbeschule%20Basel%20%5B1%5D.md) | Schulordnung für die Allgemeine Gewerbeschule Basel [1] |  | 2004-08-09 | 2004-08-09 |
 | [421.300](421.300%20Gesch%C3%A4ftsordnung%20der%20Kommission%20der%20Allgemeinen%20Gewerbeschule.md) | Geschäftsordnung der Kommission der Allgemeinen Gewerbeschule |  | 2000-07-01 | 2000-07-01 |
 | [421.500](421.500%20Grossratsbeschluss%20betreffend%20Errichtung%20einer%20Berufsmittelschule.md) | Grossratsbeschluss betreffend Errichtung einer Berufsmittelschule |  | 1971-02-11 | 1971-02-11 |
