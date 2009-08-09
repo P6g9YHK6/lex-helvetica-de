@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [423.100](423.100%20Gesetz%20betreffend%20die%20Berufsfachschule%20Basel%20%28BFS%20Basel%29.md) | Gesetz betreffend die Berufsfachschule Basel (BFS Basel) |  | 1977-01-20 | 1977-01-20 |
+| [423.100](423.100%20Gesetz%20betreffend%20die%20Berufsfachschule%20Basel%20%28BFS%20Basel%29.md) | Gesetz betreffend die Berufsfachschule Basel (BFS Basel) |  | 1977-01-20 | 2009-08-10 |
