@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [411.100](411.100%20Verordnung%20%C3%BCber%20die%20Staatliche%20Schulsynode%20des%20Kantons%20Basel-Stadt.md) | Verordnung über die Staatliche Schulsynode des Kantons Basel-Stadt |  | 1989-02-05 | 1989-02-05 |
+| [411.150](411.150%20Verordnung%20betreffend%20die%20T%C3%A4tigkeit%20der%20Schulr%C3%A4te%20der%20Volksschulen.md) | Verordnung betreffend die Tätigkeit der Schulräte der Volksschulen |  | 2009-08-10 | 2009-08-10 |
 | [411.200](411.200%20Verordnung%20%C3%BCber%20die%20Schulkommissionen%20der%20weiterf%C3%BChrenden%20Schulen.md) | Verordnung über die Schulkommissionen der weiterführenden Schulen |  | 2001-07-01 | 2001-07-01 |
 | [411.310](411.310%20Ordnung%20f%C3%BCr%20die%20Quartierleitungen%20des%20Kindergartens%20und%20die%20Schulhausleitungen%20der%20Primarschule%E2%80%A6.md) | Ordnung für die Quartierleitungen des Kindergartens und die Schulhausleitungen der Primarschule in der Stadt Basel |  | 2003-08-11 | 2009-08-10 |
 | [411.400](411.400%20Ordnung%20f%C3%BCr%20die%20Lehrpersonen%20%5B1%5D.md) | Ordnung für die Lehrpersonen [1] |  | 2005-01-01 | 2009-01-01 |
