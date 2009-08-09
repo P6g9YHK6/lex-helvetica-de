@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [411.300](411.300%20Verordnung%20%C3%BCber%20die%20Volksschulleitung.md) | Verordnung über die Volksschulleitung |  | 2009-08-10 | 2009-08-10 |
 | [411.310](411.310%20Ordnung%20f%C3%BCr%20die%20Quartierleitungen%20des%20Kindergartens%20und%20die%20Schulhausleitungen%20der%20Primarschule%E2%80%A6.md) | Ordnung für die Quartierleitungen des Kindergartens und die Schulhausleitungen der Primarschule in der Stadt Basel |  | 2003-08-11 | 2009-08-10 |
 | [411.350](411.350%20Verordnung%20f%C3%BCr%20die%20Schulleitungen%20der%20Volksschulen.md) | Verordnung für die Schulleitungen der Volksschulen |  | 2009-08-10 | 2009-08-10 |
+| [411.380](411.380%20Ordnung%20f%C3%BCr%20die%20Schulkonferenzen%20%5B1%5D.md) | Ordnung für die Schulkonferenzen [1] |  | 2009-08-10 | 2009-08-10 |
 | [411.400](411.400%20Ordnung%20f%C3%BCr%20die%20Lehrpersonen%20%5B1%5D.md) | Ordnung für die Lehrpersonen [1] |  | 2005-01-01 | 2009-01-01 |
 | [411.450](411.450%20Ordnung%20%C3%BCber%20Auftrag%20und%20Arbeitszeit%20der%20Lehrpersonen%20%5B1%5D.md) | Ordnung über Auftrag und Arbeitszeit der Lehrpersonen [1] |  | 2000-07-01 | 2007-08-13 |
 | [411.500](411.500%20Verordnung%20betreffend%20die%20Pflichtlektionenzahl%20und%20die%20Lektionenzuteilung%20der%20Lehrpersonen%E2%80%A6.md) | Verordnung betreffend die Pflichtlektionenzahl und die Lektionenzuteilung der Lehrpersonen an den vom Kanton geführten Schulen |  | 2004-08-01 | 2004-08-01 |
