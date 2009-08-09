@@ -12,4 +12,4 @@
 | [414.300](414.300%20Ordnung%20f%C3%BCr%20das%20Verfahren%20bei%20der%20Beschaffung%20von%20Lehrmitteln.md) | Ordnung für das Verfahren bei der Beschaffung von Lehrmitteln |  | 1967-09-11 | 2009-08-10 |
 | [414.700](414.700%20Ordnung%20betreffend%20die%20Benutzung%20der%20P%C3%A4dagogischen%20Dokumentationsstelle%E2%80%A6%20%28Benutzungsordnung%20PDS%29.md) | Ordnung betreffend die Benutzung der Pädagogischen Dokumentationsstelle des Kantons Basel-Stadt | Benutzungsordnung PDS | 2007-07-01 | 2008-08-01 |
 | [414.710](414.710%20Verordnung%20betreffend%20die%20Geb%C3%BChren%20der%20P%C3%A4dagogischen%20Dokumentationsstelle%E2%80%A6%20%28Geb%C3%BChrenverordnung%20PDS%29.md) | Verordnung betreffend die Gebühren der Pädagogischen Dokumentationsstelle des Kantons Basel-Stadt | Gebührenverordnung PDS | 2007-07-01 | 2008-08-01 |
-| [414.800](414.800%20Ordnung%20f%C3%BCr%20die%20Schulbibliotheken.md) | Ordnung für die Schulbibliotheken |  | 2000-07-01 | 2000-07-01 |
+| [414.800](414.800%20Ordnung%20f%C3%BCr%20die%20Schulbibliotheken.md) | Ordnung für die Schulbibliotheken |  | 2000-07-01 | 2009-08-10 |
