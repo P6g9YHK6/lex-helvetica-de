@@ -11,7 +11,7 @@
 | [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2009-08-10 |
 | [410.110](410.110%20Schulordnung.md) | Schulordnung |  | 2005-08-15 | 2009-08-10 |
 | [410.180](410.180%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20%5B1%5D%20%5B2%5D.md) | Konkordat über die Schulkoordination [1] [2] |  | 1987-04-23 | 1987-04-23 |
-| [410.200](410.200%20Ordnung%20f%C3%BCr%20die%20Festlegung%20und%20Ver%C3%A4nderung%20der%20Anzahl%20Unterrichtslektionen%20f%C3%BCr%20die%20vom%20Kanton%E2%80%A6.md) | Ordnung für die Festlegung und Veränderung der Anzahl Unterrichtslektionen für die vom Kanton geführten Schulen |  | 2006-04-02 | 2006-04-02 |
+| [410.200](410.200%20Ordnung%20f%C3%BCr%20die%20Festlegung%20und%20Ver%C3%A4nderung%20der%20Anzahl%20Unterrichtslektionen%20f%C3%BCr%20die%20vom%20Kanton%E2%80%A6.md) | Ordnung für die Festlegung und Veränderung der Anzahl Unterrichtslektionen für die vom Kanton geführten Schulen |  | 2006-04-02 | 2009-08-10 |
 | [410.300](410.300%20Ordnung%20%C3%BCber%20die%20%C3%9Cberschreitung%20der%20gesetzlichen%20Klassengr%C3%B6ssen%20%5B1%5D.md) | Ordnung über die Überschreitung der gesetzlichen Klassengrössen [1] |  | 1978-10-25 | 1978-10-25 |
 | [410.400](410.400%20Verordnung%20%C3%BCber%20Anmeldefristen%20bei%20Sch%C3%BCleraufnahmen.md) | Verordnung über Anmeldefristen bei Schüleraufnahmen |  | 2000-07-01 | 2000-07-01 |
 | [410.500](410.500%20Ordnung%20f%C3%BCr%20den%20Religionsunterricht%20%5B1%5D.md) | Ordnung für den Religionsunterricht [1] |  | 2003-08-11 | 2003-08-11 |
