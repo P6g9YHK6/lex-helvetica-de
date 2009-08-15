@@ -2,15 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.30](413.30%20Gesetz%20%C3%BCber%20die%20Tr%C3%A4gerschaft%20der%20Berufsschulen.md) | Gesetz über die Trägerschaft der Berufsschulen |  | 1999-07-01 | 2007-05-01 |
+| [413.30](413.30%20Gesetz%20%C3%BCber%20die%20Tr%C3%A4gerschaft%20der%20Berufsschulen.md) | Gesetz über die Trägerschaft der Berufsschulen |  | 1999-07-01 | 2009-08-16 |
 | [413.301](413.301%20Verordnung%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20die%20Berufsbildung.md) | Verordnung über Staatsbeiträge an die Berufsbildung |  | 1999-10-01 | 1999-10-01 |
-| [413.305](413.305%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Lehrer%20an%20Berufsschulen%20%28Berufsschullehrerverordnung%29.md) | Verordnung über das Dienstverhältnis der Lehrer an Berufsschulen | Berufsschullehrerverordnung | 1997-09-01 | 1997-09-01 |
 | [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Berufsbildungsgesetz%20%28EG%20BBG%29.md) | Einführungsgesetz zum Berufsbildungsgesetz | EG BBG | 2005-05-01 | 2005-05-01 |
 | [413.311](413.311%20Verordnung%20zum%20EG%20BBG%20%28VEG%20BBG%29.md) | Verordnung zum EG BBG | VEG BBG | 1988-01-01 | 1988-01-01 |
 | [413.311.9](413.311.9%20Verordnung%20%C3%BCber%20die%20Berufsvorbereitungsjahre%202009-2010%20bis%202013-2014.md) | Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014 |  | 2009-04-01 | 2009-04-01 |
