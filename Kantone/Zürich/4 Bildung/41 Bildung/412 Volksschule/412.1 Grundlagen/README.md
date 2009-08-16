@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -12,10 +12,12 @@
 | [412.100.1](412.100.1%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Inkraftsetzung%20des%20Volksschulgesetzes.md) | Beschluss des Regierungsrates über die Inkraftsetzung des Volksschulgesetzes |  | 2006-06-20 | 2006-06-20 |
 | [412.100.2](412.100.2%20%C3%9Cbergangsordnung%20zum%20Volksschulgesetz.md) | Übergangsordnung zum Volksschulgesetz |  | 2006-08-21 | 2006-08-21 |
 | [412.101](412.101%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 2006-08-21 | 2009-01-01 |
+| [412.101.6](412.101.6%20Reglement%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20den%20Privatunterricht.md) | Reglement über die Aufsicht über den Privatunterricht |  | 2009-08-17 | 2009-08-17 |
 | [412.103](412.103%20Verordnung%20%C3%BCber%20die%20sonderp%C3%A4dagogischen%20Massnahmen%20%28VSM%29.md) | Verordnung über die sonderpädagogischen Massnahmen | VSM | 2008-08-18 | 2008-08-18 |
 | [412.104](412.104%20Verordnung%20%C3%BCber%20Schulversuche%20an%20der%20Volksschule.md) | Verordnung über Schulversuche an der Volksschule |  | 2007-09-01 | 2007-09-01 |
 | [412.105](412.105%20Finanzverordnung%20zum%20Volksschulgesetz.md) | Finanzverordnung zum Volksschulgesetz |  | 2008-01-01 | 2008-08-16 |
 | [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Sonderschulung%20%28VFiSo%29.md) | Verordnung über die Finanzierung der Sonderschulung | VFiSo | 2008-01-01 | 2008-01-01 |
+| [412.106.1](412.106.1%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Sonderschulung.md) | Verordnung über die Aufsicht über die Sonderschulung |  | 2009-08-17 | 2009-08-17 |
 | [412.11](412.11%20Gesetz%20%C3%BCber%20die%20Volksschule%20und%20die%20Vorschulstufe%20%28Volksschulgesetz%29.md) | Gesetz über die Volksschule und die Vorschulstufe | Volksschulgesetz | 2000-10-01 | 2000-10-01 |
 | [412.121.31](412.121.31%20Reglement%20%C3%BCber%20die%20Ausstellung%20der%20Schulzeugnisse%20%28Zeugnisreglement%29.md) | Reglement über die Ausstellung der Schulzeugnisse | Zeugnisreglement | 2005-08-15 | 2009-06-01 |
 | [412.13](412.13%20Reglement%20%C3%BCber%20die%20Sonderklassen%2C%20die%20Sonderschulung%20und%20St%C3%BCtz%E2%80%A6%20%28Sonderklassenreglement%29.md) | Reglement über die Sonderklassen, die Sonderschulung und Stütz- und Fördermassnahmen | Sonderklassenreglement | 1986-09-02 | 1986-09-02 |
