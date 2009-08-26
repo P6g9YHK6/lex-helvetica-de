@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [131.1](131.1%20Gesetz%20%C3%BCber%20die%20Wahlen%20und%20Abstimmungen%20%28Wahl-%20und%20Abstimmungsgesetz%2C%20WAG%29.md) | Gesetz über die Wahlen und Abstimmungen | Wahl- und Abstimmungsgesetz, WAG | 2005-01-01 | 2006-12-16 |
+| [131.1](131.1%20Gesetz%20%C3%BCber%20die%20Wahlen%20und%20Abstimmungen%20%28Wahl-%20und%20Abstimmungsgesetz%2C%20WAG%29.md) | Gesetz über die Wahlen und Abstimmungen | Wahl- und Abstimmungsgesetz, WAG | 2005-01-01 | 2009-08-27 |
 | [131.11](131.11%20Kantonsratsbeschluss%20betreffend%20Anzahl%20Kantonsratsmandate%20f%C3%BCr%20die%20einzelnen%20Gemeinden%20%28Wahlen%202026%29.md) | Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen 2026) |  | 2005-12-03 | 2005-12-03 |
 | [131.2](131.2%20Verordnung%20zum%20Wahl-%20und%20Abstimmungsgesetz%20%28Wahl-%20und%20Abstimmungsverordnung%2C%20WAV%29.md) | Verordnung zum Wahl- und Abstimmungsgesetz | Wahl- und Abstimmungsverordnung, WAV | 2008-07-01 | 2008-07-01 |
 | [131.7](131.7%20Richtlinien%20f%C3%BCr%20die%20Ausgestaltung%20der%20amtlichen%20Abstimmungserl%C3%A4uterungen.md) | Richtlinien für die Ausgestaltung der amtlichen Abstimmungserläuterungen |  | 2000-09-02 | 2008-03-08 ([ZG 29/135](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/377/pdf_file)) |
