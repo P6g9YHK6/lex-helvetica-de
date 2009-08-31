@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 174](https://img.shields.io/badge/Erlasse-174-A3261F)
+![Erlasse: 175](https://img.shields.io/badge/Erlasse-175-A3261F)
 
 ## Bereiche
 
@@ -111,6 +111,7 @@
 | [0.142.114.548](0.142.114.548%20Abkommen%20mit%20Italien%20%C3%BCber%20die%20Auswanderung%20italienischer%20Arbeitskr%C3%A4fte%20nach%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 10. August 1964 zwischen der Schweiz und Italien über die Auswanderung italienischer Arbeitskräfte nach der Schweiz (mit Schlussprotokoll) |  | 1965-04-22 | 1965-04-22 ([AS 1965 397](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
 | [0.142.114.549](0.142.114.549%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%E2%80%A6%20%281998%29.md) | Abkommen vom 10. September 1998 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Anhang und Anlagen) |  | 2000-05-01 | 2000-05-01 ([AS 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.142.114.631](0.142.114.631%20Niederlassungs-%20und%20Handelsvertrag%20mit%20Japan%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungs- und Handelsvertrag vom 21. Juni 1911 zwischen der Schweiz und Japan (mit Unterzeichnungsprotokoll) |  | 1911-12-21 | 1911-12-21 ([AS 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
+| [0.142.114.637](0.142.114.637%20Vereinbarung%20mit%20der%20Regierung%20von%20Japan%20%C3%BCber%20den%20Austausch%20von%20jungen%20Berufst%C3%A4tigen%20%282009%29.md) | Vereinbarung vom 1. September 2009 zwischen dem Schweizerischen Bundesrat und der Regierung von Japan über den Austausch von jungen Berufstätigen |  | 2009-09-01 | 2009-09-01 ([AS 2021 123](https://fedlex.data.admin.ch/eli/oc/2021/123)) |
 | [0.142.114.749](0.142.114.749%20Abkommen%20mit%20der%20Regierung%20der%20Kirgisischen%20Republik%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%282002%29.md) | Abkommen vom 23. Oktober 2002 zwischen dem Schweizerischen Bundesrat und der Regierung der Kirgisischen Republik über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Anhang) |  | 2003-08-15 | 2003-08-15 ([AS 2004 1117](https://fedlex.data.admin.ch/eli/oc/2004/127)) |
 | [0.142.114.872](0.142.114.872%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Lettland%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281997%29.md) | Vereinbarung vom 23. Dezember 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Lettland über die gegenseitige Aufhebung der Visumspflicht |  | 1998-01-22 | 2002-07-01 ([AS 2003 2679](https://fedlex.data.admin.ch/eli/oc/2003/413)) |
 | [0.142.114.879](0.142.114.879%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Lettland%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 23. Dezember 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Lettland über die Rückübernahme von Personen mit unbefugtem Aufenthalt (Rückübernahmeabkommen) (mit Prot.) |  | 1998-01-22 | 1998-01-22 ([AS 2001 406](https://fedlex.data.admin.ch/eli/oc/2001/79)) |
