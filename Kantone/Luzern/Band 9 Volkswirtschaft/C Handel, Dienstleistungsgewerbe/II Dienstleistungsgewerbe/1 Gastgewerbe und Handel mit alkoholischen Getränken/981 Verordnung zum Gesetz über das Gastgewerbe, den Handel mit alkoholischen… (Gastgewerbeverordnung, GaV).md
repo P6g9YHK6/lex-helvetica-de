@@ -4,7 +4,7 @@ nr: "981"
 title: "Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbeverordnung, GaV"
 link: "https://srl.lu.ch/app/de/texts_of_law/981"
-version_date: "2008-01-01"
+version_date: "2009-09-01"
 type: "Verordnung"
 adopted: "1998-01-30"
 in_force_since: "2004-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 981 Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) 
 
-## vom 30. Januar 1998* (Stand 1. Januar 2008)
+## vom 30. Januar 1998* (Stand 1. September 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 des Gastgewerbegesetzes vom 15. September 1997[^vom_30_januar_1998_stand_1_januar_2008-1], auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf § 36 des Gastgewerbegesetzes vom 15. September 1997[^vom_30_januar_1998_stand_1_september_200-1], auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_30_januar_1998_stand_1_januar_2008-1]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_30_januar_1998_stand_1_september_200-1]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Zuständigkeit
 
@@ -265,26 +265,28 @@ Vernehmlassungen
 [^art_27-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 [^art_27-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-## VII. Übergangs- und Schlussbestimmungen
+## VII. Testkäufe[^vii_testkäufe14-1]
+
+[^vii_testkäufe14-1]: Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
+
+### 9
+
+#### § 27a[^art_27a-1] <a id="art-27a"></a>
+
+[^art_27a-1]: Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
+
+## VIII. Übergangs- und Schlussbestimmungen
 
 ### § 28 <a id="art-28"></a>
 
-9
+Amtsdauer der bisherigen Wirteprüfungskommission Die nach bisherigem Recht gewählte Wirteprüfungskommission bleibt für die Abnahme allfälliger Nachprüfungen, die nach bisherigem Recht zu absolvieren sind, bis Ende 1998 im Amt.
 
 ### § 29 <a id="art-29"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Wirtschaftsgesetz vom 30. Dezember 1974<sup>14</sup>, b. Reglement über die Wirteprüfungen vom 28. Dezember 1981<sup>15</sup>, c. Verordnung zum Gesetz über das Tanzen und die Fasnacht vom 26. Mai 1987<sup>16</sup>.
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Wirtschaftsgesetz vom 30. Dezember 1974[^art_29-1], b. Reglement über die Wirteprüfungen vom 28. Dezember 1981[^art_29-2], c. Verordnung zum Gesetz über das Tanzen und die Fasnacht vom 26. Mai 1987[^art_29-3].
+
+[^art_29-1]: VXIII 973 (SRL Nr. 981)
+[^art_29-2]: G 1982 12 (SRL Nr. 982)
+[^art_29-3]: G 1987 151 (SRL Nr. 995)
 
 ### § 30 <a id="art-30"></a>
-
-Inkrafttreten Die Verordnung tritt am 15. Februar 1998 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 30. Januar 1998
-
-Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Viktor Baumeler
-
-<sup>14</sup> <sup>VXIII 973 (SRL Nr. 981)</sup>
-
-<sup>15</sup> <sup>G 1982 12 (SRL Nr. 982)</sup>
-
-<sup>16</sup> <sup>G 1987 151 (SRL Nr. 995)</sup>
