@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [428.43](428.43%20Hochschule%20f%C3%BCr%20Technik%20und%20Architektur.md) | Hochschule für Technik und Architektur |  | 2006-05-12 | 2006-05-12 |
 | [428.44](428.44%20Hochschule%20f%C3%BCr%20Wirtschaft.md) | Hochschule für Wirtschaft |  | 2006-05-11 | 2006-05-11 |
 | [428.5](428.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Theater%20der%20Westschweiz%20%28HETSR%29.md) | Interkantonale Vereinbarung über die Hochschule für Theater der Westschweiz | HETSR | 2003-06-26 | 2003-06-26 |
-| [428.62](428.62%20Verordnung%20%C3%BCber%20die%20Verleihung%20eines%20Bachelor%20of%20Arts%20in%20Music%20durch%20die%20Musikhochschule%E2%80%A6.md) | Verordnung über die Verleihung eines Bachelor of Arts in Music durch die Musikhochschule des Konservatoriums |  | 2006-09-01 | 2006-09-01 |
 | [428.8](428.8%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Errichtung%20der%20Fachhochschule%20Westschweiz%20f%C3%BCr%20Gesundheit%E2%80%A6%20%28FH-GS%29.md) | Interkantonale Vereinbarung über die Errichtung der Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit (FH-GS) |  | 2002-11-29 | 2002-11-29 |
 | [428.82](428.82%20Verordnung%20%C3%BCber%20die%20Einschreibe-%20und%20Studiengeb%C3%BChren%20f%C3%BCr%20die%20Grundausbildung%20an%20der%20Hochschule%E2%80%A6.md) | Verordnung über die Einschreibe- und Studiengebühren für die Grundausbildung an der Hochschule für Gesundheit Freiburg --> 432.12.56 |  | 2005-10-01 | 2005-10-01 |
 | [428.83](428.83%20Verordnung%20%C3%BCber%20die%20Bachelor-Ausbildung%20in%20Pflege%20an%20der%20Hochschule%20f%C3%BCr%20Gesundheit%20Freiburg%20%E2%80%A6.md) | Verordnung über die Bachelor-Ausbildung in Pflege an der Hochschule für Gesundheit Freiburg --> 432.12.57 |  | 2006-09-01 | 2007-01-01 |
