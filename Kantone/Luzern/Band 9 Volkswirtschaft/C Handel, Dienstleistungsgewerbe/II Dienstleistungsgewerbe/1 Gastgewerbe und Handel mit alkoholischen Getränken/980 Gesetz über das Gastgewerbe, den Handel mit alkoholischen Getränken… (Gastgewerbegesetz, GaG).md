@@ -4,7 +4,7 @@ nr: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbegesetz, GaG"
 link: "https://srl.lu.ch/app/de/texts_of_law/980"
-version_date: "2008-08-01"
+version_date: "2009-09-01"
 type: "Gesetz"
 adopted: "1997-09-15"
 in_force_since: "2004-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 980 Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbegesetz) 
 
-## vom 15. September 1997* (Stand 1. August 2008)
+## vom 15. September 1997* (Stand 1. September 2009)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 3. September 1996[^vom_15_september_1997_stand_1_august_200-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 3. September 1996[^vom_15_september_1997_stand_1_september_-1],
 
 beschliesst:
 
-[^vom_15_september_1997_stand_1_august_200-1]: GR 1996 1280
+[^vom_15_september_1997_stand_1_september_-1]: GR 1996 1280
 
 ## I. Allgemeine Bestimmungen
 
@@ -135,13 +135,13 @@ Betriebsanschrift für gastgewerbliche Betriebe
 
 ### § 14 <a id="art-14"></a>
 
-Erlöschen Eine Bewilligung erlischt von Gesetzes wegen a. beim Verzicht oder Tod des Bewilligungsinhabers oder der Bewilligungsinhaberin, b. wenn die Betriebsräume nicht mehr gastgewerblich oder für den Getränkehandel benutzt werden.
+6
 
 ### § 15 <a id="art-15"></a>
 
-6
+Entzug
 
-b. wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, der Fremdenpolizeigesetzgebung oder der Arbeitsgesetzgebung bestraft worden ist, c. wenn der Betrieb wiederholt übermässigen Lärm oder eine andere Belästigung der Umgebung verursacht und der Bewilligungsinhaber oder die Bewilligungsinhaberin die Massnahmen, die für die Behebung dieser Immissionen angeordnet werden, nicht trifft, d. wenn die Bewilligungsabgaben trotz Mahnungen nicht fristgerecht entrichtet werden.
+<sup>1</sup> Eine Bewilligung kann ganz oder teilweise entzogen werden, a. wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind, b. wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, der Fremdenpolizeigesetzgebung oder der Arbeitsgesetzgebung bestraft worden ist, c. wenn der Betrieb wiederholt übermässigen Lärm oder eine andere Belästigung der Umgebung verursacht und der Bewilligungsinhaber oder die Bewilligungsinhaberin die Massnahmen, die für die Behebung dieser Immissionen angeordnet werden, nicht trifft, d. wenn die Bewilligungsabgaben trotz Mahnungen nicht fristgerecht entrichtet werden.
 
 <sup>2</sup> In dringenden Fällen können vorsorgliche Massnahmen angeordnet werden.
 
@@ -165,6 +165,12 @@ Aufsichtsorgane, Kontrolle
 
 ##### § 17 <a id="art-17"></a>
 
+<sup>3</sup> Die zuständige Behörde kann Testkäufe vornehmen oder vornehmen lassen. Sie arbeitet dazu mit Fachstellen des Jugendschutzes zusammen. Die Kosten trägt der Kanton.[^art_17-1]
+
+<sup>4</sup> Jugendlichen unter 18 Jahren ist der Zutritt zu Tanzdarbietungsbetrieben mit Stripteasevorführungen zu verweigern.
+
+[^art_17-1]: Eingefügt durch Änderung vom 25. Mai 2009, in Kraft seit dem 1. September 2009 (G 2009 268). Der bisherige Absatz 3 wurde zu Absatz 4. 
+
 #### Getränkeabgabeverbot
 
 ##### § 18 <a id="art-18"></a>
@@ -187,27 +193,17 @@ In gastgewerblichen Betrieben mit Alkoholausschank sind mindestens drei alkoholf
 
 <sup>2</sup> Der Meldeschein ist den Polizeiorganen zur Verfügung zu stellen.
 
-#### Betriebsführung
-
 ##### § 21 <a id="art-21"></a>
 
-<sup>1</sup> Bewilligungsinhaber und -inhaberinnen sind verpflichtet zur Aufrechterhaltung von Ruhe, Ordnung und Anstand im Betrieb und in dessen unmittelbarer Umgebung, soweit die Immissionen durch Gäste des Betriebs verursacht werden.
-
-<sup>2</sup> Veranstaltungen, durch welche die Nachbarschaft des Betriebs in erheblichem Mass gestört oder belästigt wird, sind untersagt.
-
-<sup>3</sup> Personen, die der Aufforderung des Bewilligungsinhabers oder der Bewilligungsinhaberin und des Personals zur Einhaltung von Ruhe, Ordnung und Anstand nicht Folge leisten, können weggewiesen werden.
-
-<sup>4</sup> In begründeten Fällen kann die Hilfe der Polizei in Anspruch genommen werden.
-
-#### Tanzverbot
+8
 
 ##### § 22 <a id="art-22"></a>
 
-Allgemein zugängliche Tanzveranstaltungen und Tanzdarbietungen sind untersagt an folgenden Tagen: Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischer Bettag, Weihnachten und Aschermittwoch.
+Tanzverbot Allgemein zugängliche Tanzveranstaltungen und Tanzdarbietungen sind untersagt an folgenden Tagen: Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischer Bettag, Weihnachten und Aschermittwoch.
 
 ##### § 23 <a id="art-23"></a>
 
-8
+Luzerner Kantonsblatt Den Inhabern und Inhaberinnen einer Bewilligung gemäss § 6 Absatz 1a–c wird das Luzerner Kantonsblatt gratis abgegeben. Dieses ist im Betrieb zur Einsicht aufzulegen, sofern der Betrieb allgemein zugänglich ist.
 
 ### 2. Öffnungs- und Schliessungszeiten
 
@@ -219,31 +215,25 @@ Allgemein zugängliche Tanzveranstaltungen und Tanzdarbietungen sind untersagt a
 
 <sup>2</sup> Die Bewilligungsinstanz kann in Einzelfällen frühere Öffnungszeiten bewilligen.
 
-<sup>3</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin kann in Einzelfällen bis zur Sperrstunde bei der Polizei um eine Verlängerung der Öffnungszeit bis spätestens 4.00 Uhr nachsuchen. Die Polizei hat die Gemeinde über solche Verlängerungen periodisch zu informieren. Die Gemeinde kann die Polizei in begründeten Fällen mittels Entscheid beauftragen, Verlängerungsbewilligungen zu verweigern.[^art_24-1]
+<sup>3</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin kann in Einzelfällen bis zur Sperrstunde bei der Polizei um eine Verlängerung der Öffnungszeit bis spätestens 5.00 Uhr nachsuchen. Die Polizei hat die Gemeinde über solche Verlängerungen periodisch zu informieren. Die Gemeinde kann die Polizei in begründeten Fällen mittels Entscheid beauftragen, Verlängerungsbewilligungen zu verweigern.[^art_24-1]
 
-[^art_24-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-#### § 25 <a id="art-25"></a>
-
-Besondere Schliessungszeiten
-
-<sup>1</sup> Die Bewilligungsinstanz kann für gastgewerbliche Betriebe dauernde Ausnahmen von der Schliessungszeit (inkl. Freinächte) und für Einzelanlässe Ausnahmen von der Schliessungszeit (inkl. Freinächte) bewilligen, wenn die öffentliche Ordnung und die Nachtruhe nicht beeinträchtigt werden. In begründeten Fällen kann die Gemeinde die Aufhebung der Bewilligung verlangen.[^art_25-1]
-
-<sup>2</sup> Gastgewerbliche Betriebe, die von einem Verkaufsgeschäft oder einem ähnlichen Betrieb räumlich nicht getrennt sind, sind gleichzeitig mit dem Ladengeschäft zu schliessen.
-
-<sup>3</sup> Am Karfreitag, am Ostersonntag, am Pfingstsonntag, am Eidgenössischen Bettag, an Weihnachten sowie am Aschermittwoch werden keine Verlängerungen für öffentlich zugängliche Anlässe erteilt.
-
-<sup>4</sup> Die Schliessungszeit ist bis 4.00 Uhr aufgeschoben a. am Güdisdienstag, b. am ortsüblichen Kilbitag.
-
-<sup>5</sup> Die Schliessungszeiten gelten nicht für die beherbergten Gäste.
-
-[^art_25-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_24-1]: Fassung gemäss Änderung vom 25. Mai 2009, in Kraft seit dem 1. September 2009 (G 2009 268).
 
 #### 9
 
+##### § 25 <a id="art-25"></a>
+
+<sup>4</sup> Die Schliessungszeit ist bis 5.00 Uhr aufgeschoben a. am Güdisdienstag, b. am ortsüblichen Kilbitag.[^art_25-1]
+
+<sup>5</sup> Die Schliessungszeiten gelten nicht für die beherbergten Gäste.
+
+[^art_25-1]: Fassung gemäss Änderung vom 25. Mai 2009, in Kraft seit dem 1. September 2009 (G 2009 268).
+
 ##### § 26 <a id="art-26"></a>
 
-e. an Sonntagen der Erneuerungswahlen des Kantonsrates[^art_26-1], der Gemeinderäte sowie des National- und des Ständerates.
+Freinächte
+
+<sup>1</sup> In den gastgewerblichen Betrieben gemäss § 6 Absatz 1b und c ist die Schliessungszeit aufgehoben a. am Schmutzigen Donnerstag, b. am Güdismontag, c. am 1. August, d. an Silvester, e. an Sonntagen der Erneuerungswahlen des Kantonsrates[^art_26-1], der Gemeinderäte sowie des National- und des Ständerates.
 
 <sup>2</sup> Die Gemeinde kann zwischen dem Schmutzigen Donnerstag und dem Güdismontag für die gastgewerblichen Betriebe gemäss Absatz 1 weitere Freinächte bewilligen.[^art_26-2]
 
@@ -252,37 +242,11 @@ e. an Sonntagen der Erneuerungswahlen des Kantonsrates[^art_26-1], der Gemeinder
 
 ## VI. Abgaben
 
-### Fr. 300.– bis
+### § 27 <a id="art-27"></a>
 
-### Fr. 6 000.–
+10
 
-### Fr. 200.– bis
-
-### Fr. 4 000.–
-
-### Fr. 1 000.– bis
-
-### Fr. 20 000.–
-
-### Fr. 100.– bis
-
-### Fr. 1 000.–
-
-### Fr. 100.– bis
-
-### Fr. 4 000.–
-
-#### § 27 <a id="art-27"></a>
-
-Bewilligungsabgaben; im allgemeinen
-
-<sup>1</sup> Die jährliche Bewilligungsabgabe beträgt a. für Beherbergungsbetriebe b. für Restaurationsbetriebe c. für regelmässige Tanz- und Tanzdarbietungsbetriebe d. für Verpflegungsstände im Freien oder in Gebäuden e. für den Getränkehandel
-
-<sup>2</sup> Für Einzelanlässe gemäss § 6 Absatz 1e beträgt die Abgabe pro Tag und Betriebseinheit 30–1500 Franken.
-
-<sup>3</sup> Innerhalb des massgeblichen Rahmens bemessen sich die Abgaben nach der Betriebsart, der Grösse und der Lage des Betriebs, den Öffnungszeiten und der Art des Anlasses.
-
-#### § 28 <a id="art-28"></a>
+### § 28 <a id="art-28"></a>
 
 Bewilligungsabgabe für Verlängerungen
 
@@ -290,11 +254,11 @@ Bewilligungsabgabe für Verlängerungen
 
 <sup>2</sup> Bei regelmässigen Tanz- und Tanzdarbietungsbetrieben gemäss § 6 Absatz 1c ist die Abgabe für die Verlängerung der Öffnungszeit in der Abgabe gemäss § 27 inbegriffen.
 
-#### § 29 <a id="art-29"></a>
+### § 29 <a id="art-29"></a>
 
-10
+Abgabe für Realwirtschaften Wer eine Realwirtschaft führt, bezahlt für den anerkannten Realrechtsumfang 70 Prozent der Bewilligungsabgabe gemäss § 27 Absatz 1a und b.
 
-#### § 30 <a id="art-30"></a>
+### § 30 <a id="art-30"></a>
 
 Zahlungsfrist, Bezug
 
@@ -306,22 +270,30 @@ Zahlungsfrist, Bezug
 
 ## VII. Zuständigkeit
 
-### § 31 <a id="art-31"></a>
+### 11
 
-<sup>1</sup> Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Kantonspolizei[^art_31-1] zuständig.
-
-<sup>2</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die für das Gastgewerbewesen zuständige Stelle der Gemeinderat.[^art_31-2]
-
-[^art_31-1]: Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331). 
-[^art_31-2]: Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+#### § 31 <a id="art-31"></a>
 
 ## VIII. Strafbestimmungen
 
-### 11
+### § 32 <a id="art-32"></a>
 
-#### § 32 <a id="art-32"></a>
+Strafe[^art_32-1]
 
-#### § 33 <a id="art-33"></a>
+<sup>1</sup> Mit Busse bis 5000 Franken werden bestraft a. vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 5, 8, 12 Absatz 2, 13, 16 Absatz 3, 17 Absätze 1, 2 und 4, 18, 19, 20, 21 Absätze 1 und 2, 22, 23, 24 Absatz 1 und 25 Absatz 2,[^art_32-2] b. vorsätzliches oder fahrlässiges Nichtbeachten von Auflagen und Bedingungen in Bewilligungen.
+
+<sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Busse bis 10 000 Franken erkannt werden.[^art_32-3]
+
+<sup>3</sup> In leichten Fällen kann die Kantonspolizei eine Verwarnung aussprechen, anstatt die Strafverfolgung zu beantragen.[^art_32-4]
+
+<sup>4</sup> Anstiftung und Gehilfenschaft sind strafbar.
+
+[^art_32-1]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurden die Sachüberschrift und der Absatz 2 neu gefasst. 
+[^art_32-2]: Fassung gemäss Änderung vom 25. Mai 2009, in Kraft seit dem 1. September 2009 (G 2009 268).
+[^art_32-3]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurden die Sachüberschrift und der Absatz 2 neu gefasst. 
+[^art_32-4]: Eingefügt durch Änderung vom 25. Mai 2009, in Kraft seit dem 1. September 2009 (G 2009 268). Der bisherige Absatz 3 wurde zu Absatz 4. 
+
+### § 33 <a id="art-33"></a>
 
 Stellvertretung Auf die stellvertretende Person gemäss § 8 Absatz 2 sind die Strafbestimmungen des Gesetzes ebenfalls anwendbar.
 
@@ -329,9 +301,7 @@ Stellvertretung Auf die stellvertretende Person gemäss § 8 Absatz 2 sind die S
 
 ### § 34 <a id="art-34"></a>
 
-Realwirtschaften
-
-<sup>1</sup> Die bestehenden Realwirtschaften, in denen der Eigentümer oder die Eigentümerin aufgrund eines ehehaften Rechts eine Wirtschaft mit allen Zweigen des Gastgewerbes, nämlich einen Beherbergungsbetrieb (Realtaverne), oder einen Restaurationsbetrieb (Realpinte) betreiben oder betreiben lassen darf, bleiben im Recht auf Weiterbestehen im bisherigen Umfang gewährleistet. Der Regierungsrat wird ermächtigt, die Ablösung der Realwirtschaftsrechte im Einzelfall auf dem Weg der freiwilligen Vereinbarung mit den Rechtsinhabern und -inhaberinnen herbeizuführen.
+12
 
 <sup>2</sup> Die Übertragung eines Realwirtschaftsrechts auf ein anderes als das in der Bewilligung aufgeführte Gebäude ist nicht gestattet. Ausnahmsweise kann die Übertragung bewilligt werden, wenn das neue Gebäude auf das gleiche Grundstück zu stehen kommt wie das bisherige und wenn der Rechtsinhaber oder die Rechtsinhaberin nicht wechselt.
 
@@ -339,17 +309,25 @@ Realwirtschaften
 
 <sup>4</sup> Im übrigen gelten die Vorschriften dieses Gesetzes sinngemäss auch für die Realwirtschaften.
 
-### § 35 <a id="art-35"></a>
+### Umwandlung der bestehenden Patente
 
-Umwandlung der bestehenden Patente Die bestehenden Patente und die bestehenden Bewilligungen sind, soweit erforderlich, innert dreier Jahre nach Inkrafttreten dieses Gesetzes den Bewilligungsarten dieses Gesetzes anzupassen.
+#### § 35 <a id="art-35"></a>
 
-### § 36 <a id="art-36"></a>
+Die bestehenden Patente und die bestehenden Bewilligungen sind, soweit erforderlich, innert dreier Jahre nach Inkrafttreten dieses Gesetzes den Bewilligungsarten dieses Gesetzes anzupassen.
 
-Vollzug Der Regierungsrat regelt den Vollzug dieses Gesetzes.
+### Vollzug
 
-### § 37 <a id="art-37"></a>
+#### § 36 <a id="art-36"></a>
 
-12
+Der Regierungsrat regelt den Vollzug dieses Gesetzes.
+
+### Rechtsschutz
+
+#### § 37 <a id="art-37"></a>
+
+Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_37-1] finden Anwendung.
+
+[^art_37-1]: SRL Nr. 40
 
 ### Änderung des Tourismusgesetzes
 
@@ -361,13 +339,18 @@ Das Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Ja
 
 [^art_38-1]: SRL Nr. 650
 
-### Aufhebung von Erlassen
-
 #### § 39 <a id="art-39"></a>
 
-Folgende Erlasse werden aufgehoben: a. Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken (Wirtschaftsgesetz) vom 14. Mai 1974[^art_39-1], b. Gesetz über das Tanzen und die Fasnacht vom 14. April 1986[^art_39-2].
-
-[^art_39-1]: G XVIII 432 (SRL Nr. 980)
-[^art_39-2]: G 1986 254 und 261 (SRL Nr. 994)
+13
 
 #### § 40 <a id="art-40"></a>
+
+Inkrafttreten Das Gesetz tritt am 1. Januar 1998 in Kraft. Es unterliegt dem fakultativen Referendum.<sup>20</sup>
+
+Luzern, 15. September 1997
+
+Im Namen des Grossen Rates Der Präsident: Josef Wermelinger Der Staatsschreiber: Viktor Baumeler
+
+<sup>19</sup> <sup>G 1986 254 und 261 (SRL Nr. 994)</sup>
+
+<sup>20</sup> <sup>Die Referendumsfrist lief am 19. November 1997 unbenützt ab (K 1997 3085).</sup>
