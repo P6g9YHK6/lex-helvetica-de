@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 110](https://img.shields.io/badge/Erlasse-110-A3261F)
+![Erlasse: 111](https://img.shields.io/badge/Erlasse-111-A3261F)
 
 ## Erlasse
 
@@ -74,6 +74,7 @@
 | [0.946.294.542](0.946.294.542%20Handelsabkommen%20mit%20Italien%20%28mit%20Zeichnungsprotokoll%29.md) | Handelsabkommen vom 21. Oktober 1950 zwischen der Schweiz und Italien (mit Zeichnungsprotokoll) |  | 1950-11-01 | 1950-11-01 ([AS 1950 1169](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.542.1](0.946.294.542.1%20Briefwechsel%20mit%20Italien%20betreffend%20die%20Erh%C3%B6hung%20des%20vertraglichen%20Kontingents%20f%C3%BCr%20Veltliner%E2%80%A6%20%281969%29.md) | Briefwechsel vom 18. Juli 1969 zwischen der Schweiz und Italien betreffend die Erhöhung des vertraglichen Kontingents für Veltliner Weine |  | 1968-11-01 | 1968-11-01 ([AS 1970 475](https://fedlex.data.admin.ch/eli/oc/1970/475_475_475)) |
 | [0.946.294.545](0.946.294.545%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Regelung%20des%20Versicherungs%E2%80%A6%20%281947%29.md) | Abkommen vom 9. Juli 1947 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Regelung des Versicherungs- und Rückversicherungsverkehrs zwischen den beiden Staaten |  | 1947-07-09 | 1947-07-09 ([AS 63 816](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
+| [0.946.294.632](0.946.294.632%20Abkommen%20%C3%BCber%20Freihandel%20und%20wirtschaftliche%20Partnerschaft%20mit%20Japan%20ngsabkommen%29%20%282009%29.md) | Abkommen vom 19. Februar 2009 über Freihandel und wirtschaftliche Partnerschaft zwischen der Schweizerischen Eidgenossenschaft und Japan (mit Anhängen und Umsetzungsabkommen) |  | 2009-09-01 | 2009-09-01 ([AS 2009 4351](https://fedlex.data.admin.ch/eli/oc/2009/533)) |
 | [0.946.294.671](0.946.294.671%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%20und%20die%20wirtschaftliche%20Zusammenarbeit%20mit%20dem%20Haschemitischen%E2%80%A6%20%281976%29.md) | Abkommen vom 11. November 1976 über den Handelsverkehr und die wirtschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und dem Haschemitischen Königreich Jordanien |  | 1977-04-28 | 1977-04-28 ([AS 1977 804](https://fedlex.data.admin.ch/eli/oc/1977/804_804_804)) |
 | [0.946.294.701](0.946.294.701%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20der%20Republik%E2%80%A6%20%281994%29.md) | Abkommen über Handel und wirtschaftliche Zusammenarbeit vom 12. Mai 1994 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kasachstan |  | 1997-07-01 | 1997-07-01 ([AS 1995 3973](https://fedlex.data.admin.ch/eli/oc/1995/3973_3973_3973)) |
 | [0.946.294.741](0.946.294.741%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Kirgisischen%20Republik%20%281997%29.md) | Abkommen über Handel und wirtschaftliche Zusammenarbeit vom 10. Mai 1997 zwischen der Schweizerischen Eidgenossenschaft und der Kirgisischen Republik |  | 1998-05-01 | 1998-05-01 ([AS 2001 2544](https://fedlex.data.admin.ch/eli/oc/2001/377)) |
