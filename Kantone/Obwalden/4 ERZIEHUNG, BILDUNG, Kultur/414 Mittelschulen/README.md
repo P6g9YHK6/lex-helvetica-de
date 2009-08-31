@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.111](414.111%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%20Maturit%C3%A4tsausweisen%20%28MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 2007-08-01 |
-| [414.211](414.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kantonsschule%20%28Organisationsstatut%29.md) | Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut) |  | 2006-08-01 | 2009-01-01 |
+| [414.211](414.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kantonsschule%20%28Organisationsstatut%29.md) | Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut) |  | 2006-08-01 | 2009-09-01 |
 | [414.214](414.214%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Intensivfortbildung%20der%20Lehrpersonen%20der%20Kantonsschule.md) | Ausführungsbestimmungen über die Intensivfortbildung der Lehrpersonen der Kantonsschule |  | 1995-04-01 | 1995-04-01 |
 | [414.215](414.215%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen.md) | Ausführungsbestimmungen über die Maturitätsprüfungen |  | 2003-03-01 | 2008-08-01 |
 | [414.61](414.61%20Vertrag%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kloster%20Muri-Gries%20und%20dem%20Kanton%20in%20bezug%20auf%E2%80%A6.md) | Vertrag über die Zusammenarbeit zwischen dem Kloster Muri-Gries und dem Kanton in bezug auf die Kantonsschule und das Internat |  | 1993-08-01 | 1993-08-01 |
