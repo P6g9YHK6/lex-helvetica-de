@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [178a](178a%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Langnau.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau |  | 2005-04-01 | 2008-08-01 |
 | [178b](178b%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Ottenhusen.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Ottenhusen |  | 2005-04-01 | 2008-08-01 |
 | [178c](178c%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Hochdorf.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Hochdorf |  | 2008-03-01 | 2008-08-01 |
+| [180a](180a%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Richensee.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Richensee |  | 2009-09-01 | 2009-09-01 ([LU 2009-61](https://srl.lu.ch/api/de/change_documents/file_dictionaries/548/pdf_file)) |
