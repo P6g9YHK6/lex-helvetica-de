@@ -2,14 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [233.110](233.110%20Verordnung%20%C3%BCber%20den%20Strafprozess%20im%20Kanton%20Schwyz%20%28Strafprozessordnung%29.md) | Verordnung über den Strafprozess im Kanton Schwyz | Strafprozessordnung | 2005-01-01 | 2007-01-01 |
+| [233.110](233.110%20Verordnung%20%C3%BCber%20den%20Strafprozess%20im%20Kanton%20Schwyz%20%28Strafprozessordnung%29.md) | Verordnung über den Strafprozess im Kanton Schwyz | Strafprozessordnung | 2005-01-01 | 2009-09-01 |
 | [233.111](233.111%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20Befugnisse%20der%20gerichtlichen%20Polizei.md) | Reglement über die Organisation und die Befugnisse der gerichtlichen Polizei |  | 1975-01-03 | 1975-01-03 |
+| [233.210](233.210%20Kantonales%20Ordnungsbussengesetz%20%28KOBG%29.md) | Kantonales Ordnungsbussengesetz | KOBG | 2009-09-01 | 2009-09-01 |
+| [233.211](233.211%20Vollzugsverordnung%20zum%20Kantonalen%20Ordnungsbussengesetz%20%28KOBV%29.md) | Vollzugsverordnung zum Kantonalen Ordnungsbussengesetz | KOBV | 2009-09-01 | 2009-09-01 |
 | [233.220](233.220%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen und die Anpassung der Gerichtsordnung |  | 1994-06-07 | 1994-06-07 |
 | [233.220.1](233.220.1%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-06-07 | 1994-06-07 |
 | [233.411](233.411%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Ordnungsbussen.md) | Vollzugsverordnung zur Bundesgesetzgebung über die Ordnungsbussen |  | 1973-01-01 | 2008-05-01 |
