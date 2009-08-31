@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [704.1](704.1%20Gesetz%20%C3%BCber%20See-%20und%20Flussufer%20%28See-%20und%20Flussufergesetz%2C%20SFG%29.md) | Gesetz über See- und Flussufer | See- und Flussufergesetz, SFG | 2002-01-01 | 2009-01-01 |
-| [704.111](704.111%20See-%20und%20Flussuferverordnung%20%28SFV%29.md) | See- und Flussuferverordnung | SFV | 2002-01-01 | 2009-01-01 |
+| [704.111](704.111%20See-%20und%20Flussuferverordnung%20%28SFV%29.md) | See- und Flussuferverordnung | SFV | 2002-01-01 | 2009-09-01 |
