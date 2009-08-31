@@ -4,7 +4,7 @@ nr: "981"
 title: "Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbeverordnung, GaV"
 link: "https://srl.lu.ch/app/de/texts_of_law/981"
-version_date: "2008-01-01"
+version_date: "2009-09-01"
 type: "Verordnung"
 adopted: "1998-01-30"
 in_force_since: "2004-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 981 Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) 
 
-## vom 30. Januar 1998* (Stand 1. Januar 2008)
+## vom 30. Januar 1998* (Stand 1. September 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 des Gastgewerbegesetzes vom 15. September 1997[^vom_30_januar_1998_stand_1_januar_2008-1], auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf § 36 des Gastgewerbegesetzes vom 15. September 1997[^vom_30_januar_1998_stand_1_september_200-1], auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_30_januar_1998_stand_1_januar_2008-1]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_30_januar_1998_stand_1_september_200-1]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Zuständigkeit
 
@@ -76,13 +76,16 @@ Prüfungsstoff Die Prüfungskommission legt den Prüfungsstoff für die einzelne
 
 <sup>5</sup> Kandidaten und Kandidatinnen, die sich während der Prüfung unkorrekt verhalten, können durch den Präsidenten oder die Präsidentin der Kommission von der weiteren Prüfung ausgeschlossen werden.
 
-### § 7 Bewertung der Prüfungsleistungen <a id="art-7"></a>
+### Note
+
+#### § 7 Bewertung der Prüfungsleistungen <a id="art-7"></a>
 
 <sup>1</sup> Die Leistungen in jedem Prüfungsfach (schriftlich und mündlich) werden nach folgender Notenskala bewertet:
 
-| Eigenschaft der Leistung | Beurteilung | Note |
-|---|---|---|
+Eigenschaft der Leistung <sup>Beurteilung</sup>
+
 | Qualitativ und quantitativ vorzüglich | ausgezeichnet | 6 |
+|---|---|---|
 | Annähernd richtig und vollständig | sehr gut | 5,5 |
 | Zweckentsprechend mit kleinen Fehlern | gut | 5 |
 | Genügend, aber Fehler und Lücken aufweisend | ziemlich gut | 4,5 |
@@ -99,11 +102,11 @@ Prüfungsstoff Die Prüfungskommission legt den Prüfungsstoff für die einzelne
 
 <sup>5</sup> Die Prüfungen können insgesamt nur zweimal wiederholt werden.
 
-### § 8 <a id="art-8"></a>
+#### § 8 <a id="art-8"></a>
 
 Bekanntgabe der Prüfungsergebnisse Den Kandidatinnen und Kandidaten wird das Bestehen oder Nichtbestehen der Prüfung durch Entscheid der Prüfungskommission mitgeteilt. 4
 
-### § 9 Anerkennung anderer Ausweise und Zeugnisse <a id="art-9"></a>
+#### § 9 Anerkennung anderer Ausweise und Zeugnisse <a id="art-9"></a>
 
 <sup>1</sup> Der Nachweis ausreichender Kenntnisse gilt als erbracht durch a. Ausweise oder Zeugnisse anderer Kantone, wenn diese aufgrund einer Prüfung ausgestellt wurden und alle Bereiche des öffentlichen Rechts gemäss § 10 Absatz 1 des Gesetzes geprüft wurden, b. vom Justiz- und Sicherheitsdepartement[^art_9-1] anerkannte Ausweise oder Zeugnisse gastgewerblicher Fachschulen.
 
@@ -246,11 +249,23 @@ Gesuchsbeilagen Dem Gesuch für die Führung eines gastgewerblichen Betriebs ode
 [^art_27-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 [^art_27-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-## VII. Übergangs- und Schlussbestimmungen
+## VII. Testkäufe[^vii_testkäufe14-1]
+
+[^vii_testkäufe14-1]: Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
+
+### § 27a[^art_27a-1] Vorbereitung und Durchführung von Testkäufen <a id="art-27a"></a>
+
+<sup>1</sup> Die Kantonspolizei arbeitet bei der Konzepterarbeitung für Testkäufe sowie bei der Vorbereitung und Durchführung von Testkäufen mit Fachstellen des Jugendschutzes zusammen.
+
+<sup>2</sup> Nach der Durchführung von Testkäufen werden die betroffenen Betriebe über das Ergebnis informiert. 9
+
+[^art_27a-1]: Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
+
+## VIII. Übergangs- und Schlussbestimmungen
 
 ### § 28 <a id="art-28"></a>
 
-Amtsdauer der bisherigen Wirteprüfungskommission Die nach bisherigem Recht gewählte Wirteprüfungskommission bleibt für die Abnahme allfälliger Nachprüfungen, die nach bisherigem Recht zu absolvieren sind, bis Ende 1998 im Amt. 9
+Amtsdauer der bisherigen Wirteprüfungskommission Die nach bisherigem Recht gewählte Wirteprüfungskommission bleibt für die Abnahme allfälliger Nachprüfungen, die nach bisherigem Recht zu absolvieren sind, bis Ende 1998 im Amt.
 
 ### § 29 <a id="art-29"></a>
 
