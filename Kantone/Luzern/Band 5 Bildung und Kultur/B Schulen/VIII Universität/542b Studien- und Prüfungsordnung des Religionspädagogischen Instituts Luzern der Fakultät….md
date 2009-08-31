@@ -3,380 +3,258 @@ canton: "LU"
 nr: "542b"
 title: "Studien- und Prüfungsordnung des Religionspädagogischen Instituts Luzern der Fakultät I für Römisch-katholische Theologie der Universität Luzern"
 link: "https://www.lexfind.ch/fe/de/tol/9872"
-version_date: "2003-10-01"
+version_date: "2009-09-01"
 type: "Anderes"
 in_force_since: "2003-10-01"
 source_format: "pdf"
 ---
 
-# Studien- und Prüfungsordnung des Religionspädagogischen Instituts Luzern der Fakultät I für Römisch-katholische Theologie der Universität Luzern
+# Nr. 542b Studien- und Prüfungsordnung des Religionspädagogischen Instituts Luzern der Fakultät I für Römisch-katholische Theologie der Universität Luzern 
 
-## vom 3. Dezember 2003*
+## vom 29. April 2009 * (Stand 1. September 2009)
 
-## Der Universitätsrat der Universität Luzern,
+Der Universitätsrat der Universität Luzern,
 
-## gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1 ,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_29_april_2009_stand_1_september_2009-1] , auf Antrag des Senats,
 
-## auf Antrag des Senats,
+beschliesst:
 
-## beschliesst:
+[^vom_29_april_2009_stand_1_september_2009-1]: SRL Nr. 539
 
 ## I. Allgemeine Bestimmungen
 
-### § 1 Ausbildungsziel <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
-## Das Religionspädagogische Institut Luzern (RPI; im Folgenden) bildet Religionspädagoginnen und Religionspädagogen für den Religionsunterricht, die Gemeindekatechese und die kirchliche Jugendarbeit aus. Es vermittelt die hierzu notwendigen theologischen Fachkenntnisse, die humanwissenschaftlichen Grundlagen und die didaktisch-methodischen Fähigkeiten.
+Ausbildungsziel Das Religionspädagogische Institut Luzern (im folgenden Text RPI genannt) bildet Religionspädagoginnen und Religionspädagogen für den schulischen Religionsunterricht, die Gemeindekatechese und die kirchliche Jugendarbeit aus. Es vermittelt die dazu notwendigen theologischen und pädagogischen Fachkenntnisse, die sozialwissenschaftlichen Grundlagen und die didaktisch-methodischen Fähigkeiten.
 
-### § 2 Studienangebote <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
-### 1 Das Diplomstudium vermittelt umfassende Kompetenzen für mehrere religionspädagogische Praxisfelder.
+Studienangebote Das Studienangebot des RPI umfasst: a. das Diplomstudium in Religionspädagogik, b. das Zertifikatsstudium für den schulischen Religionsunterricht, c. das Zertifikatsstudium für Gemeindekatechese, d. das Zertifikatsstudium für Kirchliche Jugendarbeit, e. Angebote zur religionspädagogischen Weiterbildung. 2
 
-### 2 In den zertifizierten Ausbildungsgängen können Kompetenzen in einem der drei religionspädagogischen Praxisfelder (Kompetenzbereiche) gesondert erworben werden.
+### § 3 Studienorganisation <a id="art-3"></a>
 
-### 3 Die Ausbildung folgt einem vom Universitätsrat genehmigten Ausbildungskonzept.
+<sup>1</sup> Das Diplomstudium und die Zertifikatsstudien in Religionspädagogik bestehen aus a. dem Vorkurs, b. dem Grundstudium, c. dem Aufbaustudium, d. den obligatorischen Intensivwochen und Intensivtagen.
+
+<sup>2</sup> Das Aufbaustudium ist modular und kompetenzorientiert organisiert. Ziele und Struktur der modularisierten Ausbildung sind im Ausbildungskonzept festgehalten.
+
+<sup>3</sup> Für das Aufbaustudium ist eine parallele religionspädagogische Anstellung (Praxisstelle) erforderlich. Die Tätigkeit muss alle Kompetenzbereiche der angestrebten beruflichen Qualifikation beinhalten. Die Praxisstelle wird durch die Institutsleitung zugewiesen.
+
+<sup>4</sup> Im Aufbaustudium gewährt das RPI Praxisbegleitung und Ausbildungssupervision.
+
+### § 4 Studiendauer <a id="art-4"></a>
+
+<sup>1</sup> Für das Diplomstudium in Religionspädagogik beträgt die Normalstudiendauer vier Jahre.
+
+<sup>2</sup> Für die Zertifikatsstudien beträgt die Normalstudiendauer vier Jahre.
+
+<sup>3</sup> Abweichungen von der Normalstudiendauer sind möglich.
+
+### § 5 <a id="art-5"></a>
+
+Verliehene Abschlüsse Das RPI verleiht die Abschlüsse a. Diplom-Religionspädagogin bzw. Diplom-Religionspädagoge, b. Zertifikat Schulischer Religionsunterricht, c. Zertifikat Gemeindekatechese, d. Zertifikat Kirchliche Jugendarbeit.
+
+### § 6 Mobilitäts- und Gaststudien <a id="art-6"></a>
+
+<sup>1</sup> Mobilitäts- und Gaststudierenden steht das Lehrangebot des RPI offen. Ausgeschlossen davon sind praktische Studien, Praxisreflexion und Supervision.
+
+<sup>2</sup> Im Übrigen gelten die Bestimmungen der Fakultät I für Römisch-katholische Theologie der Universität Luzern (Studien- und Prüfungsordnung vom 4. Dezember 2002[^art_6-1] , §§ 20 und 32). 3
+
+[^art_6-1]: SRL Nr. 541a
 
 ## II. Organe
 
-### § 3 Dozentinnen- und Dozentenkonferenz <a id="art-3"></a>
+### § 7 Institutsleitung <a id="art-7"></a>
 
-### 1 Die Dozentinnen- und Dozentenkonferenz besteht aus den Dozentinnen und Dozenten und den Lehrbeauftragten des Instituts.
+<sup>1</sup> Die Leitung des RPI wird in der Regel durch die Professorin bzw. den Professor für Religionspädagogik der Fakultät I für Römisch-katholische Theologie der Universität Luzern wahrgenommen.
 
-### 2 Sie benotet die Diplomarbeit auf Antrag der Mentorinnen und Mentoren.
+<sup>2</sup> Die Leiterin bzw. der Leiter des RPI a. ist für den Studienbetrieb verantwortlich, b. entscheidet auf Antrag der Studienleitung über die Aufnahmen ans RPI.
 
-### 3 Sie setzt aufgrund der Einzelnoten die Diplomnote fest.
+### § 8 Studienleitung <a id="art-8"></a>
 
-#### § 4 Institutsvorstand <a id="art-4"></a>
+<sup>1</sup> Die Studienleiterin bzw. der Studienleiter a. ist für die Organisation des Studienbetriebs verantwortlich, b. unterbreitet der Leiterin bzw. dem Leiter des RPI die Anträge für die Aufnahmen zum Studium, c. entscheidet im Regelungsbereich der vorliegenden Studienordnung und des Ausbildungskonzepts über Anträge der Studierenden.
 
-### 1 Der Institutsvorstand besteht aus den hauptamtlichen Dozentinnen und Dozenten des Instituts.
+<sup>2</sup> Sie oder er vertritt die Institutsleiterin oder den Institutsleiter des RPI.
 
-### 2 Er entscheidet über die Aufnahme in die Ausbildung am Institut.
+### § 9 <a id="art-9"></a>
 
-#### § 5 Studienleitung <a id="art-5"></a>
+Institutskonferenz Die Institutskonferenz a. beschliesst die Studien- und Prüfungsordnung sowie das Ausbildungskonzept zuhanden der Fakultätsversammlung der Theologischen Fakultät, b. bewilligt die Dispositionen der Diplomarbeiten und ernennt die Gutachterinnen und Gutachter, c. behandelt Geschäfte auf Antrag ihrer Mitglieder.
 
-### 1 Die Studienleitung trägt die Verantwortung für die Organisation des Studienbetriebs.
+### § 10 Dozierendenkonferenz <a id="art-10"></a>
 
-### 2 Sie überprüft den Nachweis der Studienleistungen.
+<sup>1</sup> Die Dozierendenkonferenz besteht aus der Institutsleitung, der Studienleitung, den Dozentinnen und Dozenten und den Lehrbeauftragten des Instituts.
 
-### 3 Sie genehmigt die Disposition der Diplomarbeiten.
+<sup>2</sup> Die Dozierendenkonferenz a. nimmt die von den Dozierenden vorgelegten Semesternoten zur Kenntnis. b. entscheidet über die Aufnahme ins Aufbaustudium, c. entscheidet bei Problemfällen gemäss § 22 über Weiterführung oder Abbruch des Studiums, d. entscheidet auf Antrag über Annahme und Ablehnung der Diplomarbeit, e. legt die Noten der Diplomarbeiten auf Antrag der Gutachterinnen und Gutachter fest, f. legt aufgrund der Einzelnoten die Diplomnote fest. 4
 
-#### § 6 Dozentinnen und Dozenten <a id="art-6"></a>
+<sup>3</sup> Das rechtliche Gehör wird bei den in Absatz 2b und 2c beschriebenen Fällen den betroffenen Studierenden gewährleistet.
 
-## Die Dozentinnen und Dozenten beurteilen die Studienleistungen, die innerhalb ihrer Lehrangebote erbracht werden.
+### § 11 <a id="art-11"></a>
 
-### § 7 Beisitzerinnen und Beisitzer <a id="art-7"></a>
+Dozierende und Lehrbeauftragte Die Dozierenden und Lehrbeauftragten beurteilen die Studienleistungen, die im Rahmen ihres Lehrangebotes erbracht werden.
 
-## Benotete mündliche Prüfungen finden im Beisein einer Beisitzerin oder eines Beisitzers statt.
+### § 12 <a id="art-12"></a>
 
-## III. Aufnahme
+Praxisbetreuerinnen und Praxisbetreuer Praxisbetreuerinnen und Praxisbetreuer beurteilen die Praxisleistung der Studierenden.
 
-### § 8 Voraussetzungen für die Aufnahme <a id="art-8"></a>
+### § 13 <a id="art-13"></a>
 
-### 1 Voraussetzungen für die Aufnahme in das Institut sind:
+Beisitzerinnen und Beisitzer Benotete mündliche Prüfungen finden im Beisein einer Beisitzerin oder eines Beisitzers statt.
 
-## a. Mindestalter von 19 Jahren,
+## III. Zulassungs- und Studienvoraussetzungen
 
-## b. Sekundarschulausbildung und Lehrabschlussprüfung mit mindestens einem Jahr Berufspraxis oder eine abgeschlossene höhere Bildung,
+### § 14 Voraussetzungen für die Zulassung <a id="art-14"></a>
 
-## c. Bestehen des Aufnahmeverfahrens, in welchem die Sozial- und die Selbstkompetenz sowie der sprachliche Ausdruck geprüft und die Motivation abgeklärt werden,
+<sup>1</sup> Voraussetzungen für die Zulassung zum Studium sind: a. ein Mindestalter von 19 Jahren, b. Sekundarschulausbildung und Lehrabschlussprüfung mit mindestens einem Jahr Berufspraxis oder eine abgeschlossene höhere Bildung, c. das Bestehen des Aufnahmeverfahrens, in welchem die Sozial- und die Selbstkompetenz und die Studienmotivation abgeklärt werden, d. angemessene Kenntnisse der deutschen Sprache in Wort und Schrift.
 
-## d. genügende Kenntnisse der deutschen Sprache in Wort und Schrift.
+<sup>2</sup> Voraussetzungen für die Zulassung zum Aufbaustudium sind: a. ein abgeschlossenes Grundstudium am RPI Luzern oder b. äquivalente Leistungen an anderen Institutionen, c. genügende Selbst- und Sozialkompetenz sowie die berufliche Eignung.
 
-### 2 Voraussetzung für die Aufnahme in den Grundkurs des Instituts ist die Teilnahme am Vorkurs.
+## IV. Leistungsnachweise und Prüfungen
 
-### 3 Voraussetzungen für die Aufnahme in das Aufbaustudium des Instituts sind
+### § 15 Prüfungen <a id="art-15"></a>
 
-## a. ein abgeschlossenes Grundstudium am Religionspädagogischen Institut Luzern oder
+<sup>1</sup> Das Ausbildungskonzept legt fest, welche Leistungen des Grund- und des Aufbaustudiums geprüft und benotet werden. 5
 
-## b. äquivalente Leistungen an anderen Institutionen,
+<sup>2</sup> Der Verlauf von benoteten mündlichen Prüfungen wird von einer Beisitzerin oder einem Beisitzer in einem Protokoll festgehalten. Vor der Notengebung durch den Examinator oder die Examinatorin ist der Beisitzer oder die Beisitzerin anzuhören.
 
-## c. eine genügende Selbst- und Sozialkompetenz.
+<sup>3</sup> Nach Massgabe der Theologischen Fakultät können die Prüfungsleistungen in Credit- Points bestätigt werden.
 
-### § 9 Aufnahmeentscheid <a id="art-9"></a>
+### § 16 Bewertungen <a id="art-16"></a>
 
-### 1 Über die Aufnahme in das Institut sowie in das Grund- und das Aufbaustudium entscheidet der Institutsvorstand.
+<sup>1</sup> Benotete Leistungen werden in Noten von 6 bis 1 in ganzen, halben oder Viertel-Noten bewertet: 6  =  sehr gut 3  =  ungenügend 5  =  gut 2  =  schwach 4  =  genügend 1  =  sehr schwach
 
-### 2 Der Institutsvorstand entscheidet auf Antrag der Studienleitung, welche andernorts erworbenen Kenntnisse und Fähigkeiten für den Grundkurs und welche Kompetenznachweise für das Aufbaustudium vom Institut anerkannt werden.
+<sup>2</sup> Unbenotete Leistungen werden mit den Prädikaten «erfüllt» oder «nicht erfüllt» bewertet.
 
-## IV. Diplomausbildung
+<sup>3</sup> Leistungen in der Praxis werden in den einzelnen Bereichen gemäss der Beherrschung der Kompetenzen mit den folgenden Prädikaten beurteilt:
 
-### § 10 Dauer und Struktur der Ausbildung <a id="art-10"></a>
+- Anforderung auf hohem Niveau erfüllt,
+- Anforderung auf mittlerem Niveau erfüllt,
+- Grundanforderung erfüllt,
+- Grundanforderung nicht erfüllt.
 
-## Die Ausbildung besteht aus vier Teilen:
+<sup>4</sup> Für die Anerkennung einer Praxisleistung ist mindestens das Prädikat «Grundanforderung erfüllt» erforderlich.
 
-## a. Vorkurs,
+### § 17 <a id="art-17"></a>
 
-## b. Grundkurs; er dauert in der Regel ein Jahr (Vollzeitstudium) oder zwei Jahre (berufsbegleitendes Studium); der Institutsvorstand kann den Grundkurs auf Gesuch hin verlängern,
+Verzicht auf Prüfungsantritt und Prüfungsabbruch Tritt die Kandidatin oder der Kandidat die Prüfung nicht an oder bricht er oder sie die Prüfung ohne nachgewiesenen triftigen Grund ab, gilt die Prüfung als nicht bestanden.
 
-## c. Aufbaustudium; es dauert in der Regel zwei Jahre; der Institutsvorstand kann das Aufbaustudium auf Gesuch hin verlängern,
+### § 18 Unkorrektheiten bei Prüfungen und schriftlichen Arbeiten <a id="art-18"></a>
 
-## d. Diplomandinnen- und Diplomandenseminar; es ist begleitend zur Erarbeitung der Diplomarbeit zu besuchen.
+<sup>1</sup> Es ist unzulässig, während einer Prüfung a. andere als die zugelassenen Hilfsmittel zu verwenden, b. mit anderen Personen Informationen auszutauschen, c. die Ruhe im Raum zu stören.
 
-### § 11 Elemente und Form der Ausbildung <a id="art-11"></a>
+<sup>2</sup> Unkorrektheiten haben das Nichtbestehen der betreffenden Prüfung zur Folge.
 
-## Die Ausbildung erfolgt durch Fachunterricht (Grundkurs) und in Modulen (Aufbaustudium), in Seminaren, Intensivwochen und mittels Praxisbegleitung.
+<sup>3</sup> Wird eine schriftliche Arbeit nicht in allen Teilen selbständig von der oder dem Studierenden verfasst, wird sie endgültig abgelehnt. Wird die Täuschung erst nach der Beendigung des Studiums entdeckt, wird das Diplom des Instituts entzogen. 6
 
-### § 12 Fachunterricht <a id="art-12"></a>
-
-## Der Fachunterricht vermittelt die notwendigen Grundkenntnisse in Theologie, Philosophie, Human- und Sozialwissenschaften sowie in Religionspädagogik und Didaktik.
-
-### § 13 Module <a id="art-13"></a>
-
-## Die Module dienen dem Erwerb von Kompetenzen in den verschiedenen religionspädagogischen Tätigkeitsfeldern. Dabei wird dem Bezug zur Berufspraxis ein hoher Stellenwert eingeräumt.
-
-### § 14 Seminare <a id="art-14"></a>
-
-### 1 Seminare fördern unter Anleitung der Fachdozentinnen und -dozenten das selbständige wissenschaftliche Arbeiten im systematisch-theologischen oder im bibeltheologischen Fachbereich.
-
-### 2 Das Diplomandinnen- und Diplomandenseminar dient der Reflexion über das Praxisprojekt, vermittelt Impulse zu der die Praxis fundierenden Theorie und unterstützt die Diplomandinnen und Diplomanden bei der Erstellung der Diplomarbeit.
-
-#### § 15 Intensivwochen <a id="art-15"></a>
-
-## Intensivwochen dienen der intensiven interdisziplinären Bearbeitung eines theologischen oder religionspädagogisch-didaktischen Themas sowie der Förderung der Selbst- und der Sozialkompetenz.
-
-### § 16 Religionspädagogische Praxis <a id="art-16"></a>
-
-### 1 Begleitend zum Aufbaustudium arbeiten die Studierenden in der Regel im Umfang von 20 bis 50 Prozent in einer Kirchgemeinde. Die Tätigkeit muss alle Berufsfelder gemäss der angestrebten Qualifikation umfassen.
-
-### 2 Die Studierenden werden dabei begleitet und beurteilt. Sie werden zusätzlich unterstützt durch die regionale Praxisberatung und Ausbildungssupervision.
-
-## V. Beurteilungen
-
-### § 17 Leistungsbeurteilung <a id="art-17"></a>
-
-### 1 Benotete Leistungen werden in folgenden ganzen Noten oder in den dazwischenliegenden halben Noten ausgedrückt:
-
-### 6 = sehr gut 3 = ungenügend
-
-### 5 = gut 2 = schwach
-
-### 4 = genügend 1 = sehr schwach
-
-### 2 Unbenotete Leistungen werden mit den Prädikaten «erfüllt» oder «nicht erfüllt» bewertet.
-
-### 3 Das Ausbildungskonzept legt fest, welche Leistungen des Grund- und des Aufbaustudiums mündlich oder schriftlich geprüft und benotet werden.
-
-### 4 Die Praxis wird in den einzelnen Bereichen mit den folgenden Prädikaten beurteilt:
-
-## – hohe Anforderung erfüllt
-
-## – mittlere Anforderung erfüllt
-
-## – Grundanforderung erfüllt
-
-## – Grundanforderung nicht erfüllt
-
-### § 18 Voraussetzung für die Leistungsbeurteilung <a id="art-18"></a>
-
-### 1 Die Leistungsbeurteilung im Grundkurs findet in Form von schriftlichen und mündlichen Prüfungen oder mittels anderer Formen der Lernkontrolle statt.
-
-### 2 Die Leistungsbeurteilung im Aufbaustudium setzt sich zusammen aus benoteten schriftlichen Arbeiten sowie aus Lernberichten und anderen Formen der Selbst- und Fremdbeurteilung.
-
-#### § 19 Leistungsausweise <a id="art-19"></a>
-
-### 1 Alle Studierenden erhalten für jede erfolgreich erbrachte Studienleistung einen Leistungsausweis.
-
-### 2 Leistungsausweise enthalten den Namen der besuchten Lehrveranstaltung oder die Bezeichnung der erbrachten Studienleistung sowie das Ergebnis der Leistungsbeurteilung, die Note der schriftlichen Arbeit oder die Beurteilung der religionspädagogischen Praxis. Leistungsausweise werden von den zuständigen Dozentinnen und Dozenten unterzeichnet.
-
-### 3 Das Ausbildungskonzept regelt die Anerkennung von Leistungsausweisen anderer Institutionen durch das Institut.
-
-#### § 20 Prüfungen <a id="art-20"></a>
-
-### 1 Der Verlauf von benoteten mündlichen Prüfungen wird von einer Beisitzerin oder einem Beisitzer in einem Protokoll festgehalten. Vor der Notengebung durch den Examinator oder die Examinatorin ist der Beisitzer oder die Beisitzerin anzuhören.
-
-### 2 Protokolle von mündlichen und schriftlichen Prüfungen werden am Institut nach der Diplomierung ein Jahr lang aufbewahrt.
-
-### 3 Das Ausbildungskonzept regelt die Anerkennung von Prüfungsnoten anderer Institutionen durch das Institut.
-
-### 4 Auf Wunsch können die Prüfungsleistungen in Credit-Points bestätigt werden.
-
-#### § 21 Unkorrektheiten bei Prüfungen und schriftlichen Arbeiten <a id="art-21"></a>
-
-### 1 Es ist unzulässig, während einer Prüfung
-
-## a. andere als die zugelassenen Hilfsmittel zu verwenden,
-
-## b. mit anderen Personen Informationen auszutauschen,
-
-## c. die Ruhe im Raum zu stören.
-
-### 2 Unkorrektheiten haben das Nichtbestehen der betreffenden Prüfung zur Folge.
-
-### 3 Wird eine schriftliche Arbeit nicht in allen Teilen selbständig von der oder dem Studierenden verfasst, wird sie endgültig abgelehnt. Wird die Täuschung erst nach der Beendigung des Studiums entdeckt, wird das Diplom des Instituts entzogen.
-
-#### § 22 <a id="art-22"></a>
+### § 19 <a id="art-19"></a>
 
 Bestehen, Nichtbestehen, Wiederholen von Prüfungen und schriftlichen Arbeiten
 
-### 1 Benotete Prüfungen und schriftliche Arbeiten, welche die Note 4 nicht erreichen, müssen wiederholt werden.
+<sup>1</sup> Zum Bestehen einer benoteten Prüfung oder einer schriftlichen Arbeit muss mindestens die Note 4 erreicht werden.
 
-### 2 Bei Nichtbestehen kann jede einzelne Prüfung oder schriftliche Arbeit einmal wiederholt werden. Wird bei der Wiederholung die Note 4 erneut nicht erreicht, ist die Prüfung oder die schriftliche Arbeit endgültig nicht bestanden.
+<sup>2</sup> Bei Nichtbestehen kann eine Prüfung oder schriftliche Arbeit einmal wiederholt werden. Bei erneutem Nichtbestehen ist die Prüfung oder die schriftliche Arbeit endgültig nicht bestanden.
 
-### 3 Bei endgültigem Nichtbestehen einer Prüfung oder einer schriftlichen Arbeit ist das entsprechende Fach oder Modul erneut zu belegen. Die Prüfung oder die schriftliche Arbeit kann bei erneutem Misserfolg nicht mehr wiederholt werden.
+<sup>3</sup> Bei endgültigem Nichtbestehen einer Prüfung oder einer schriftlichen Arbeit kann das entsprechende Fach oder Modul einmal wiederholt werden. Die Prüfung oder die schriftliche Arbeit kann bei erneutem Misserfolg nicht mehr wiederholt werden.
 
-#### § 23 Beurteilung des Lern-, Arbeits- und Sozialverhaltens <a id="art-23"></a>
+### § 20 Beurteilung des Lern-, Arbeits- und Sozialverhaltens <a id="art-20"></a>
 
-### 1 Die Dozentinnen- und Dozentenkonferenz beurteilt das Lern-, das Arbeits- und das Sozialverhalten der Studierenden. Hat sie Bedenken bezüglich der Eignung für den künftigen Beruf, ist dies den betreffenden Studierenden von einem Mitglied des Institutsvorstandes zu eröffnen.
+<sup>1</sup> Verschlechtert sich während des Semesters das Lern-, das Arbeits- oder das Sozialverhalten erheblich, sind die Dozierenden verpflichtet, den betreffenden Studierenden entsprechende Rückmeldungen zu geben.
 
-### 2 Verschlechtert sich während des Semesters das Lern-, das Arbeits- oder das Sozial-verhalten erheblich, sind die entsprechenden Fachdozentinnen und -dozenten oder ein Mitglied des Institutsvorstandes verpflichtet, den betreffenden Studierenden entsprechende Rückmeldungen zu geben.
+<sup>2</sup> Die Dozierendenkonferenz beurteilt das Lern-, das Arbeits- und das Sozialverhalten der Studierenden. Hat sie Bedenken bezüglich der Eignung für den künftigen Beruf, ist dies den betreffenden Studierenden rechtzeitig mitzuteilen.
 
-## VI. Entlassung
+### § 21 <a id="art-21"></a>
 
-### § 24 Beurteilung des Lern-, Arbeits- und Sozialverhaltens <a id="art-24"></a>
+Leistungsausweise Am Ende jedes Semesters werden die Studierenden schriftlich über ihre Leistungen informiert.
 
-### 1 Aus dem Institut entlassen wird,
+## V. Ausschluss vom weiteren Studium
 
-## a. wer den Grundkurs nicht bestanden hat oder
+### § 22 <a id="art-22"></a>
 
-## b. wer im Lern-, im Arbeits- oder im Sozialverhalten als ungenügend und kaum entwicklungsfähig beurteilt wird oder
+Gründe für den Ausschluss vom weiteren Studium Von der Weiterführung des Studiums wird ausgeschlossen: a. wer das Grundstudium nicht bestanden hat, b. wer im Lern-, im Arbeits- oder im Sozialverhalten als ungenügend und nicht genügend entwicklungsfähig beurteilt wird, c. wessen berufspraktische Eignung aufgrund der Praxisberichte als ungenügend eingestuft wird. 7
 
-## c. wessen berufspraktische Eignung aufgrund der Praxisberichte als ungenügend eingestuft werden muss; im Zweifelsfall können Fachlehrpersonen weitere Expertinnen oder Experten aus den betroffenen Praxisfeldern zur Beurteilung beiziehen.
+## VI. Diplomierung
 
-### 2 Die Dozentinnen- und Dozentenkonferenz entscheidet über die Entlassung.
+### § 23 Diplomarbeit <a id="art-23"></a>
 
-## VII. Diplomierung
+<sup>1</sup> Die Diplomarbeit dient als Nachweis für die Kompetenz, eine  praktische Aufgabe aus dem Bereich der Religionspädagogik selbständig planen, theoretisch begründen, durchführen und kritisch reflektieren zu können.
 
-### § 25 Diplomarbeit <a id="art-25"></a>
+<sup>2</sup> Thema und Aufbau der Diplomarbeit werden mit den zuständigen Gutachterinnen und Gutachtern festgelegt und von der Institutskonferenz genehmigt.
 
-### 1 Die Diplomarbeit zeigt, ob die Studierenden eine praktische Aufgabe aus dem Bereich der Religionspädagogik selbständig planen, durchführen und kritisch reflektieren können.
+<sup>3</sup> Die Arbeit wird in der Regel während des Aufbaustudiums verfasst. Sie ist bis spätestens fünf Jahre nach Abschluss des Grundstudiums einzureichen. Während der Abfassung der Diplomarbeit ist das Diplomandinnen- und Diplomandenseminar zu besuchen.
 
-### 2 Thema und Aufbau der Diplomarbeit werden mit den zuständigen Mentorinnen oder Mentoren festgelegt und von der Studienleitung genehmigt.
+<sup>4</sup> Die Diplomarbeit wird von zwei Gutachterinnen und Gutachtern zur Annahme oder Ablehnung empfohlen. Die Annahme kann mit Auflagen verbunden werden.
 
-### 3 Die Arbeit wird in der Regel während des Aufbaustudiums verfasst. Sie ist bis spätestens fünf Jahre nach Abschluss des Grundkurses einzureichen. Während der Abfassung der Diplomarbeit ist das Diplomandinnen- und Diplomandenseminar zu besuchen.
+<sup>5</sup> Bei einer Empfehlung zur Annahme wird die Diplomandin oder der Diplomand von den Gutachterinnen und Gutachtern zur Diplomarbeit befragt. Über das Gespräch wird Protokoll geführt.
 
-### 4 Die Diplomarbeit wird von zwei Mentorinnen oder Mentoren mittels eines Gutachtens zur Annahme oder Ablehnung empfohlen.
+<sup>6</sup> Die Note errechnet sich aus der dreifach gewichteten Note der Diplomarbeit und der einfach gewichteten Note des Diplomgesprächs.
 
-### 5 Bei Annahme wird die Diplomandin oder der Diplomand im Beisein eines oder einer protokollführenden Beisitzenden von den Mentorinnen und Mentoren zur Diplomarbeit befragt.
+### § 24 <a id="art-24"></a>
 
-### 6 Die Institutskonferenz benotet die Diplomarbeit auf Antrag der Mentorinnen und Mentoren. Die Note errechnet sich aus der dreifach gewichteten Note der Diplomarbeit und der einfach gewichteten Note des Diplomgesprächs.
+Diplomnote Die Diplomnote ergibt sich aus dem Durchschnitt a. der drei Noten des Grundstudiums in den Fächern Dogmatik, Ethik und Altes oder Neues Testament, b. der Note der Seminararbeit im Fach Altes oder Neues Testament des Grundstudiums, c. der Durchschnittsnote der anderen Benotungen des Grundstudiums, d. der Noten der drei schriftlichen Arbeiten des Aufbaustudiums und e. der doppelt gezählten Note der Diplomarbeit.
 
-#### § 26 Diplomnote <a id="art-26"></a>
+### § 25 Diplomierung <a id="art-25"></a>
 
-### 1 Die Diplomnote ergibt sich aus dem Durchschnitt
+<sup>1</sup> Voraussetzung für die Diplomierung ist, dass im Aufbaustudium mindestens zu zwei Kompetenzbereichen sämtliche Module und schriftlichen Arbeiten abgeschlossen sind.
 
-## a. der drei Noten des Grundkurses in den Fächern Dogmatik, Ethik und Altes oder Neues Testament,
+<sup>2</sup> Die Dozierendenkonferenz entscheidet über die Diplomierung aufgrund a. der benoteten Fächer und Arbeiten des Grundstudiums und des Aufbaustudiums, b. der Praxisbeurteilungen aus den gewählten Kompetenzbereichen (Schulischer Religionsunterricht, Gemeindekatechese, Kirchliche Jugendarbeit), c. der Diplomarbeit. 8
 
-## b. der Note der Seminararbeit im Fach Altes oder Neues Testament des Grundkurses,
+### § 26 Diplomzeugnis <a id="art-26"></a>
 
-## c. der Durchschnittsnote der anderen Benotungen des Grundkurses,
+<sup>1</sup> Das Diplomzeugnis bestätigt die Diplomierung. Es wird von der Dekanin oder dem Dekan der Fakultät I sowie von der Leiterin oder dem Leiter des Instituts mitunterzeichnet.
 
-## d. der Noten der drei schriftlichen Arbeiten des Aufbaustudiums und
+<sup>2</sup> Das Diplomzeugnis enthält a. die Bezeichnung des Studienganges, b. den Ausweis über die erworbenen Kompetenzen in den gewählten Kompetenzbereichen, c. die Diplomnote nach § 24, d. die Praxisbeurteilung nach § 16.
 
-## e. der doppelt gezählten Note der Diplomarbeit.
+<sup>3</sup> Die erbrachten Leistungen werden im Supplement aufgeführt.
 
-### 2 Ergibt sich bei der Berechnung der Diplomnote ein Bruch, der über oder unter einem Viertelswert ( <sup>1</sup>⁄<sup>4</sup>, <sup>3</sup>⁄<sup>4</sup>) liegt, wird in Richtung der nächsten ganzen oder halben Note gerundet. Ergibt sich ein exakter Viertelswert, wird bei der Ermittlung der Diplomnote in Richtung der Note der Diplomarbeit gerundet.
+<sup>4</sup> Mit der Aushändigung der Diplomurkunde erhalten die Diplomierten das Recht, den Titel «Diplomierte Religionspädagogin RPI» oder «Diplomierter Religionspädagoge RPI» zu führen.
 
-#### § 27 Diplomierung <a id="art-27"></a>
+## VII. Zertifizierte Ausbildungsgänge
 
-### 1 Voraussetzung für die Diplomierung ist, dass im Aufbaustudium mindestens zu zwei Kompetenzbereichen sämtliche Module absolviert und die entsprechenden schriftlichen Arbeiten verfasst wurden.
+### § 27 Voraussetzungen zum Erwerb von Zertifikaten <a id="art-27"></a>
 
-### 2 Die Dozentinnen- und Dozentenkonferenz entscheidet über die Diplomierung aufgrund
+<sup>1</sup> Für den Erwerb eines Zertifikats gelten die Aufnahmebedingungen gemäss § 14 der vorliegenden Studien- und Prüfungsordnung.
 
-## a. der benoteten Fächer und Arbeiten des Grundkurses und des Aufbaustudiums,
+<sup>2</sup> Wer ein Zertifikat erwerben will, belegt die Fächer des Grundstudiums und die Module des Aufbaustudiums, die für den betreffenden Kompetenzbereich gemäss dem Ausbildungskonzept erforderlich sind.
 
-## b. der Praxisberichte aus den gewählten Kompetenzbereichen Religionsunterricht, Gemeindekatechese und Kirchliche Jugendarbeit,
+<sup>3</sup> Entsprechend dem angestrebten Kompetenzbereich ist eine das Studium begleitende Praxis zu absolvieren.
 
-## c. der Diplomarbeit.
+### § 28 Zertifikat und Zeugnis <a id="art-28"></a>
 
-### § 28 Diplomzeugnis <a id="art-28"></a>
+<sup>1</sup> Zertifikate werden erteilt, wenn die Grundanforderungen erfüllt sind. Sie enthalten keine Noten.
 
-### 1 Das Diplomzeugnis bestätigt die Diplomierung. Es wird von der Dekanin oder dem Dekan der Fakultät I sowie von der Leiterin oder dem Leiter des Instituts mitunterzeichnet.
+<sup>2</sup> Die erbrachten Leistungen werden im Supplement aufgeführt.
 
-### 2 Das Diplomzeugnis enthält
+<sup>3</sup> Zertifikate werden vom Institut ausgestellt und von dessen Leiterin oder Leiter unterzeichnet.
 
-## a. die Bezeichnung des Studienganges,
+### § 29 <a id="art-29"></a>
 
-## b. die erworbenen Kompetenzen in den Kompetenzbereichen Religionsunterricht, Gemeindekatechese und Kirchliche Jugendarbeit,
+Anerkennung der Zertifikate für das Diplomstudium In einem Zertifikat festgehaltene Leistungen können bis zu zehn Jahre nach dem Erwerb für das Diplomstudium anerkannt werden. 9
 
-## c. die Diplomnote nach § 26,
+VIII. Schlussbestimmungen
 
-## d. die Praxisbeurteilung nach § 17.
+### § 30 <a id="art-30"></a>
 
-### 3 Mit der Aushändigung der Diplomurkunde erhalten die Diplomierten das Recht, den Titel «Diplomierte Religionspädagogin RPI» oder «Diplomierter Religionspädagoge RPI» zu führen.
+Gebühren Das Schulgeld und die Abschlussgebühren richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern (Schulgeldverordnung[^art_30-1] ).
 
-### 4 Das Institut legt in Absprache mit der Fakultät I die Credit-Points fest, welche für das «RPI-Diplom» gewährt werden.
+[^art_30-1]: SRL Nr. 544
 
-## VIII. Zertifizierte Ausbildungsgänge
+### § 31 Rechtsmittel <a id="art-31"></a>
 
-### § 29 Voraussetzungen zum Erwerb von Zertifikaten <a id="art-29"></a>
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Studien- und Prüfungsordnung kann nach den Bestimmungen des Universitätsgesetzes[^art_31-1] und des Gesetzes über die Verwaltungsrechtspflege[^art_31-2]  beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
 
-### 1 Wer ein Zertifikat erwerben will, hat den Aufnahmebedingungen gemäss den §§ 8 und 9 dieser Studien- und Prüfungsordnung zu genügen.
+<sup>2</sup> Beschwerden sind schriftlich einzureichen. Sie müssen einen bestimmten Antrag und dessen Begründung enthalten. Die Beschwerdefrist beträgt 30 Tage.
 
-### 2 Wer ein Zertifikat erwerben will, belegt die Fächer des Grundkurses und die Module des Aufbaustudiums, die für die betreffende Teilkompetenz erforderlich sind.
+[^art_31-1]: SRL Nr. 539
+[^art_31-2]: SRL Nr. 40
 
-### 3 Entsprechend der angestrebten Teilkompetenz ist eine das Studium begleitende Praxis zu absolvieren.
+### § 32 <a id="art-32"></a>
 
-### 4 Die zu belegenden Lehrveranstaltungen sowie die erforderlichen Leistungsbeurteilungen werden im Ausbildungskonzept festgehalten.
+Aufhebung eines Erlasses Die Studien- und Prüfungsordnung des Religionspädagogischen Instituts Luzern der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom 3. Dezember 2003[^art_32-1]  wird aufgehoben.
 
-#### § 30 Zertifikat und Zeugnis <a id="art-30"></a>
+[^art_32-1]: G 2004 1 (SRL Nr. 542b)
 
-### 1 Zertifikate werden erteilt, wenn die Grundanforderungen erfüllt sind. Sie enthalten keine Noten.
+### § 33 <a id="art-33"></a>
 
-### 2 Die erbrachten Leistungen werden in einem Zeugnis festgehalten.
+Inkrafttreten Die Studien- und Prüfungsordnung tritt am 1. September 2009 in Kraft. Sie ist zu veröffentlichen.
 
-### 3 Zertifikate werden vom Institut ausgestellt und von dessen Leiterin oder Leiter unterzeichnet.
+Luzern, 29. April 2009
 
-#### § 31 Anerkennung der Zertifikate für das Diplomstudium <a id="art-31"></a>
-
-## In einem Zertifikat festgehaltene Leistungen können während zehn Jahren nach dessen Erwerb für das Diplomstudium anerkannt werden.
-
-## IX. Gasthörerinnen und Gasthörer
-
-## § 32 <a id="art-32"></a>
-
-### 1 Veranstaltungen des Grundkurses stehen allen Interessierten offen.
-
-### 2 Andere Lehrangebote des Instituts können nach Absprache mit der Studienleitung besucht werden.
-
-### 3 Besuchte Lehrveranstaltungen werden auf Verlangen bescheinigt.
-
-### 4 Zur Erlangung des Gasthörerstatus ist die Anmeldung auf der Universitätskanzlei innerhalb der Immatrikulationsfrist erforderlich.
-
-## X. Schlussbestimmungen
-
-### § 33 Gebühren <a id="art-33"></a>
-
-## Das Schulgeld und die Abschlussgebühren richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsschulen und den Hochschulen des Kantons Luzern (Schulgeldverordnung 2 ).
-
-### § 34 Rechtsmittel <a id="art-34"></a>
-
-### 1 Gegen Entscheide im Zusammenhang mit dieser Studien- und Prüfungsordnung kann nach den Bestimmungen des Universitätsgesetzes 3 und des Gesetzes über die Verwaltungsrechtspflege 4 beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
-
-### 2 Beschwerden sind schriftlich einzureichen. Sie müssen einen bestimmten Antrag und dessen Begründung enthalten. Die Beschwerdefrist beträgt 20 Tage.
-
-#### § 35 Aufhebung eines Erlasses <a id="art-35"></a>
-
-## Die Studien- und Prüfungsordnung des Katechetischen Instituts Luzern (KIL) vom 9. November 1995 5 wird aufgehoben.
-
-### § 36 Übergangsbestimmung <a id="art-36"></a>
-
-### 1 Für Studierende, die ihre Ausbildung am Katechetischen Institut Luzern vor dem 1. Januar 2003 begonnen haben, gilt die Studien- und Prüfungsordnung des Katechetischen Instituts Luzern (KIL) vom 9. November
-
-### 1995 6 .
-
-### 2 Für Studierende, die ihre Ausbildung im Jahr 2003 vor dem 1. Oktober begonnen haben, findet diese Studien- und Prüfungsordnung sinngemäss Anwendung.
-
-#### § 37 Inkrafttreten <a id="art-37"></a>
-
-## Die Studien- und Prüfungsordnung tritt rückwirkend auf den 1. Oktober 2003 in Kraft. Sie ist zu veröffentlichen.
-
-## Luzern, 3. Dezember 2003
-
-## Im Namen des Universitätsrates
-
-## Der Präsident: Dr. Anton Schwingruber
-
-## Der Rektor: Prof. Dr. Markus Ries
-
-\* G 2004 1
-
-1 SRL Nr. 539
-
-2 SRL Nr. 544
-
-3 SRL Nr. 539
-
-4 SRL Nr. 40
-
-5 G 1995 406 (SRL Nr. 542b)
-
-6 G 1995 406 (SRL Nr. 542b)
+Im Namen des Universitätsrates Der Präsident: Dr. Anton Schwingruber Der Rektor: Prof. Dr. Rudolf Stichweh
