@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [415.115](415.115%20Evaluationsreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Evaluationsreglement der Universität Zürich |  | 2000-06-01 | 2000-06-01 |
 | [415.116](415.116%20Reglement%20zum%20Schutz%20vor%20sexueller%20Bel%C3%A4stigung%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement zum Schutz vor sexueller Belästigung an der Universität Zürich |  | 2007-05-01 | 2007-05-01 |
 | [415.119](415.119%20Verordnung%20%C3%BCber%20die%20Senioren-Universit%C3%A4t.md) | Verordnung über die Senioren-Universität |  | 1991-12-04 | 1991-12-04 |
+| [415.121](415.121%20Reglement%20%C3%BCber%20die%20Beurteilung%20von%20Lehrveranstaltungen%20durch%20die%20Studierenden%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über die Beurteilung von Lehrveranstaltungen durch die Studierenden an der Universität Zürich |  | 2009-09-14 | 2009-09-14 |
 | [415.16](415.16%20Verordnung%20%C3%BCber%20die%20Forschung%20und%20Lehre%20der%20Universit%C3%A4t%20im%20Gesundheitsbereich%20%28V%C3%BCFL%29.md) | Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich | VüFL | 2004-01-01 | 2004-01-01 |
 | [415.165](415.165%20Reglement%20%C3%BCber%20die%20Verwendung%20des%20Forschungskredits%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die Verwendung des Forschungskredits der Universität Zürich |  | 2001-06-11 | 2001-06-11 |
 | [415.166](415.166%20Richtlinien%20%C3%BCber%20die%20Verwendung%20des%20Nachwuchsf%C3%B6rderungskredits%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Richtlinien über die Verwendung des Nachwuchsförderungskredits der Universität Zürich |  | 2003-02-24 | 2003-02-24 |
