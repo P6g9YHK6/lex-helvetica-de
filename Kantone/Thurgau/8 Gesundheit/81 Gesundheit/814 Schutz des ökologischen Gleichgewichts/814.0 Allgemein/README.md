@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.011](814.011%20Verordnung%20zur%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung.md) | Verordnung zur Umweltverträglichkeitsprüfung |  | 2000-01-01 | 2000-01-01 |
+| [814.011](814.011%20Verordnung%20zur%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung.md) | Verordnung zur Umweltverträglichkeitsprüfung |  | 2000-01-01 | 2009-09-19 |
 | [814.03](814.03%20Verordnung%20zur%20Umweltschutzgesetzgebung%20%28USGV%29.md) | Verordnung zur Umweltschutzgesetzgebung | USGV | 1998-05-26 | 1998-05-26 |
 | [814.04](814.04%20Gesetz%20%C3%BCber%20die%20Abfallbewirtschaftung%20%28Abfallgesetz%29.md) | Gesetz über die Abfallbewirtschaftung | Abfallgesetz | 2002-04-01 | 2008-01-01 |
 | [814.041](814.041%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Abfallbewirtschaftung%20%28Abfallverordnung%29.md) | Verordnung zum Gesetz über die Abfallbewirtschaftung | Abfallverordnung | 1995-07-15 | 2008-01-01 |
