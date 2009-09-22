@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -33,3 +33,4 @@
 | [0.362.380.017](0.362.380.017%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%E2%80%A6%20%282009%29.md) | Notenaustausch vom 17. März 2009 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Entscheidung 2009/171/EG des Rates vom 10. Februar 2009 zur Änderung von Anlage 2 Liste A der Gemeinsamen Konsularischen Instruktion an die diplomatischen Missionen und die konsularischen Vertretungen, die von Berufskonsularbeamten geleitet werden, betreffend die Visavorschriften für Inhaber von indonesischen Diplomaten- und Dienstpässen (Weiterentwicklung des Schengen-Besitzstands) |  | 2009-03-17 | 2009-03-17 ([AS 2009 1797](https://fedlex.data.admin.ch/eli/oc/2009/266)) |
 | [0.362.380.018](0.362.380.018%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282008%29.md) | Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 2007/2004 des Rates vom 26. Oktober 2004 zur Errichtung von FRONTEX (Weiterentwicklung des Schengen-Besitzstands) |  | 2009-01-30 | 2009-01-30 ([AS 2009 4583](https://fedlex.data.admin.ch/eli/oc/2009/543)) |
 | [0.362.380.019](0.362.380.019%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282008%29.md) | Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 863/2007 zur Schaffung von RABIT (Weiterentwicklung des Schengen-Besitzstands) |  | 2009-01-30 | 2009-01-30 ([AS 2009 4583](https://fedlex.data.admin.ch/eli/oc/2009/543)) |
+| [0.362.380.020](0.362.380.020%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282009%29.md) | Notenaustausch vom 23. September 2009 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex) (Weiterentwicklung des Schengen-Besitzstands) |  | 2009-09-23 | 2009-09-23 ([AS 2009 5281](https://fedlex.data.admin.ch/eli/oc/2009/624)) |
