@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.732.011](0.732.011%20Statut%20der%20Internationalen%20Atomenergie-Agentur%20%281956%29.md) | Statut der Internationalen Atomenergie-Agentur vom 26. Oktober 1956 (mit Anhang) |  | 1957-07-29 | 2005-02-10 ([AS 2005 1579](https://fedlex.data.admin.ch/eli/oc/2005/239)) |
 | [0.732.011.933.6](0.732.011.933.6%20Abkommen%20zwischen%20der%20Internationalen%20Atomenergie-Organisation%2C%20der%20Regierung%E2%80%A6%20%281972%29.md) | Abkommen vom 28. Februar 1972 zwischen der Internationalen Atomenergie-Organisation, der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Vereinigten Staaten von Amerika über die Anwendung von Kontrollmassnahmen |  | 1972-02-28 | 1972-02-28 ([AS 1973 306](https://fedlex.data.admin.ch/eli/oc/1973/306_303_307)) |
+| [0.732.012](0.732.012%20Satzung%20der%20Agentur%20der%20Organisation%20f%C3%BCr%20wirtschaftliche%20Zusammenarbeit%20und%20Entwicklung%E2%80%A6%20%28Beschluss%29.md) | Satzung vom 20. Dezember 1957 der Agentur der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung für Nuklearenergie (Beschluss) |  | 1958-02-01 | 2009-09-23 ([AS 2009 5383](https://fedlex.data.admin.ch/eli/oc/2009/646)) |
 | [0.732.020](0.732.020%20%C3%9Cbereinkommen%20%C3%BCber%20nukleare%20Sicherheit%20%281994%29.md) | Übereinkommen vom 17. Juni 1994 über nukleare Sicherheit |  | 1996-12-11 | 2007-03-15 ([AS 2007 2053](https://fedlex.data.admin.ch/eli/oc/2007/287)) |
 | [0.732.021](0.732.021%20%C3%9Cbereinkommen%20zur%20Einrichtung%20einer%20Sicherheitskontrolle%20auf%20dem%20Gebiete%20der%20Kernenergie%20%281957%29.md) | Übereinkommen vom 20. Dezember 1957 zur Einrichtung einer Sicherheitskontrolle auf dem Gebiete der Kernenergie (mit Anlage) |  | 1959-07-22 | 1973-01-01 ([AS 1959 879](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
 | [0.732.021.1](0.732.021.1%20Protokoll%20%C3%BCber%20das%20durch%20das%20%C3%9Cbereinkommen%20zur%20Einrichtung%20einer%20Sicherheitskontrolle%20auf%E2%80%A6%20%281957%29.md) | Protokoll vom 20. Dezember 1957 über das durch das Übereinkommen zur Einrichtung einer Sicherheitskontrolle auf dem Gebiet der Kernenergie errichtete Gericht |  | 1959-07-22 | 1973-01-01 ([AS 1959 879](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
