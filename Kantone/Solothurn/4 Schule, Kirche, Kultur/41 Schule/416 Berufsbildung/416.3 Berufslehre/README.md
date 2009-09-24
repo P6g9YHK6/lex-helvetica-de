@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -10,8 +10,6 @@
 |---|---|---|---|---|
 | [416.327](416.327%20F%C3%BChrung%20eines%20Lehrateliers%20f%C3%BCr%20Damenschneiderinnen%20im%20Neubau%20des%20Berufsbildungszentrums%20Olten.md) | Führung eines Lehrateliers für Damenschneiderinnen im Neubau des Berufsbildungszentrums Olten |  | 1980-04-01 | 1980-04-01 |
 | [416.353.13](416.353.13%20Absenzen-%20und%20Disziplinarordnung%20der%20kantonalen%20Berufsfachschulen.md) | Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen |  | 2009-08-01 | 2009-08-01 ([SO GS 104, 103](https://bgs.so.ch/api/de/change_documents/file_dictionaries/637/pdf_file)) |
-| [416.353.290.1](416.353.290.1%20Einf%C3%BChrungskurse%20von%20Berufsverb%C3%A4nden%20im%20Rahmen%20der%20Berufslehre%20f%C3%BCr%20die%20Aneignung%20grundlegender%E2%80%A6.md) | Einführungskurse von Berufsverbänden im Rahmen der Berufslehre für die Aneignung grundlegender Fertigkeiten |  | 1982-02-16 | 1982-02-16 |
-| [416.353.290.2](416.353.290.2%20Einf%C3%BChrungskurse%20f%C3%BCr%20Lehrlinge.md) | Einführungskurse für Lehrlinge |  | 1989-08-01 | 1989-08-01 |
 | [416.353.34](416.353.34%20Dienstauftrag%20f%C3%BCr%20Lehrkr%C3%A4fte%20an%20den%20Berufsschulen.md) | Dienstauftrag für Lehrkräfte an den Berufsschulen |  | 1995-02-01 | 1995-02-01 |
 | [416.353.451](416.353.451%20Vereinbarung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20gewerblich-industriellen%20Lehrabschlusspr%C3%BCfungen.md) | Vereinbarung über die Durchführung der gewerblich-industriellen Lehrabschlussprüfungen |  | 1990-01-01 | 1990-01-01 |
 | [416.353.452](416.353.452%20Reglement%20%C3%BCber%20die%20gewerblich-industriellen%20Lehrabschlusspr%C3%BCfungen.md) | Reglement über die gewerblich-industriellen Lehrabschlussprüfungen |  | 1999-01-01 | 1999-01-01 |
