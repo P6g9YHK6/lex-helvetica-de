@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [111.1](111.1%20Verfassung%20des%20Kantons%20Zug%20%28Kantonsverfassung%2C%20KV%29.md) | Verfassung des Kantons Zug | Kantonsverfassung, KV | 2001-06-10 | 2007-06-17 |
+| [111.1](111.1%20Verfassung%20des%20Kantons%20Zug%20%28Kantonsverfassung%2C%20KV%29.md) | Verfassung des Kantons Zug | Kantonsverfassung, KV | 2001-06-10 | 2009-09-27 |
