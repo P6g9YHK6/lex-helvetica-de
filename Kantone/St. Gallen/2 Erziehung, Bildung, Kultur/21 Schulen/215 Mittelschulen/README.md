@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [215.395.1](215.395.1%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Kantonsschule%20Wil.md) | Grossratsbeschluss über den Neubau der Kantonsschule Wil |  | 2000-09-25 | 2000-09-25 |
 | [215.395.10](215.395.10%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtragskredit%20nach%20Ziff.%203%20des%20Grossratsbeschlusses%E2%80%A6.md) | Kantonsratsbeschluss über einen Nachtragskredit nach Ziff. 3 des Grossratsbeschlusses über den Neubau der Kantonsschule Wil |  | 2003-04-03 | 2003-04-03 |
 | [215.395.2](215.395.2%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20der%20Kantonsschule%20am%20Burggraben%20St.Gallen.md) | Grossratsbeschluss über bauliche Massnahmen an der Kantonsschule am Burggraben St.Gallen |  | 2000-09-25 | 2000-09-25 |
+| [215.395.3](215.395.3%20Kantonsratsbeschluss%20%C3%BCber%20Sanierung%20und%20Erweiterung%20der%20Kantonsschule%20in%20Heerbrugg.md) | Kantonsratsbeschluss über Sanierung und Erweiterung der Kantonsschule in Heerbrugg |  | 2009-09-28 | 2009-09-28 |
 | [215.41](215.41%20Aufnahmereglement%20der%20Wirtschaftsmittelschule%20und%20der%20Fachmittelschule.md) | Aufnahmereglement der Wirtschaftsmittelschule und der Fachmittelschule |  | 2005-02-01 | 2005-02-01 |
 | [215.511](215.511%20Grossratsbeschluss%20%C3%BCber%20Erwerb%20und%20Umbau%20des%20Schulhauses%20Hadwig%20in%20St.Gallen%20f%C3%BCr%20die%20P%C3%A4dagogische%E2%80%A6.md) | Grossratsbeschluss über Erwerb und Umbau des Schulhauses Hadwig in St.Gallen für die Pädagogische Hochschule |  | 1990-04-01 | 1990-04-01 |
 | [215.539.4](215.539.4%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20den%20Schulliegenschaften%20Mariaberg%20in%20Rorschach.md) | Grossratsbeschluss über bauliche Massnahmen an den Schulliegenschaften Mariaberg in Rorschach |  | 2002-01-10 | 2002-01-10 |
