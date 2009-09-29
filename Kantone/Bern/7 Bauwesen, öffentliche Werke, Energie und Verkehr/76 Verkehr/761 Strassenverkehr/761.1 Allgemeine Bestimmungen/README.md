@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,3 @@
 |---|---|---|---|---|
 | [761.11](761.11%20Kantonales%20Strassenverkehrsgesetz%20%28KSVG%29.md) | Kantonales Strassenverkehrsgesetz | KSVG | 2005-01-01 | 2009-01-01 |
 | [761.111](761.111%20Strassenverkehrsverordnung%20%28StrVV%29.md) | Strassenverkehrsverordnung | StrVV | 2006-08-01 | 2008-09-01 |
-| [761.151.1](761.151.1%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%E2%80%A6.md) | Regierungsratsbeschluss betreffend den Beitritt zur interkantonalen Vereinbarung über die Fahrlehrer-Prüfungskommission |  | 1995-01-01 | 1995-01-01 |
