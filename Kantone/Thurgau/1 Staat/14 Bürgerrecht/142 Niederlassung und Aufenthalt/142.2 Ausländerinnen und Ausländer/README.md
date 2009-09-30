@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [142.211](142.211%20Verordnung%20des%20Regierungsrates%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20von%20Ausl%C3%A4ndern.md) | Verordnung des Regierungsrates zum Bundesgesetz über Aufenthalt und Niederlassung von Ausländern vom 26. März 1931 |  | 2009-08-01 | 2009-08-01 |
+| [142.211](142.211%20Verordnung%20des%20Regierungsrates%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder%E2%80%A6.md) | Verordnung des Regierungsrates zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Freizügigkeitsabkommen |  | 2009-08-01 | 2009-10-01 |
