@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [141.2](141.2%20Gesch%C3%A4ftsordnung%20des%20Kantonsrates%20%28GO%20KR%29.md) | Geschäftsordnung des Kantonsrates | GO KR | 2003-06-01 | 2008-06-01 |
+| [141.2](141.2%20Gesch%C3%A4ftsordnung%20des%20Kantonsrates%20%28GO%20KR%29.md) | Geschäftsordnung des Kantonsrates | GO KR | 2003-06-01 | 2009-10-01 |
