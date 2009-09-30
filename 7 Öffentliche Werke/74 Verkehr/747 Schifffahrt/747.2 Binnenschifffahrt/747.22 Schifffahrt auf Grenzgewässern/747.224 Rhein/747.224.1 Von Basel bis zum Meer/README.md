@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 |  | 1995-01-01 | 2009-04-01 ([AS 2008 4081](https://fedlex.data.admin.ch/eli/oc/2008/569)) |
+| [747.224.111](747.224.111%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 |  | 1995-01-01 | 2009-10-01 ([AS 2009 3559](https://fedlex.data.admin.ch/eli/oc/2009/445)) |
 | [747.224.111.1](747.224.111.1%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20Rheinschifffahrtspolizeiverordnung.md) | Verordnung vom 10. Juni 1994 über die Inkraftsetzung der Rheinschifffahrtspolizeiverordnung |  | 1995-01-01 | 2008-01-01 ([AS 2007 7069](https://fedlex.data.admin.ch/eli/oc/2007/924)) |
 | [747.224.111.2](747.224.111.2%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung |  | 1995-10-01 | 2007-01-01 ([AS 2006 3043](https://fedlex.data.admin.ch/eli/oc/2006/472)) |
 | [747.224.112](747.224.112%20Vorschriften%20%C3%BCber%20die%20Farbe%20und%20Lichtst%C3%A4rke%20der%20Bordlichter%20sowie%20die%20Zulassung%20von%20Signalleuchten%E2%80%A6.md) | Vorschriften vom 31. Mai 1990 über die Farbe und Lichtstärke der Bordlichter sowie die Zulassung von Signalleuchten in der Rheinschifffahrt |  | 1991-01-01 | 2004-10-01 ([AS 2004 3427](https://fedlex.data.admin.ch/eli/oc/2004/449)) |
