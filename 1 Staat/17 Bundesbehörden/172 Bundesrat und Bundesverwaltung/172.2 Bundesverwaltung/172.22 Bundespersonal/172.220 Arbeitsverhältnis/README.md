@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [172.220.111.7](172.220.111.7%20Verordnung%20%C3%BCber%20das%20Personal%20der%20Reinigungsdienste.md) | Verordnung über das Personal der Reinigungsdienste |  | 2002-01-01 | 2009-02-01 ([AS 2008 5643](https://fedlex.data.admin.ch/eli/oc/2008/785)) |
 | [172.220.111.71](172.220.111.71%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Personalbeurteilung%20und%20den%20Lohn%E2%80%A6%20%28Reinigungspersonalverordnung%20%E2%80%93%20EFD%29.md) | Verordnung des EFD über die Personalbeurteilung und den Lohn des Personals der Reinigungsdienste (Reinigungspersonalverordnung – EFD) |  | 2002-07-01 | 2009-02-01 ([AS 2009 351](https://fedlex.data.admin.ch/eli/oc/2009/61)) |
 | [172.220.111.9](172.220.111.9%20Verordnung%20%C3%BCber%20das%20Personal%20f%C3%BCr%20die%20Friedensf%C3%B6rderung%2C%20die%20St%C3%A4rkung%20der%20Menschenrechte%E2%80%A6%20%28PVFMH%29.md) | Verordnung vom 2. Dezember 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH) | PVFMH | 2006-01-01 | 2009-02-01 ([AS 2008 5643](https://fedlex.data.admin.ch/eli/oc/2008/785)) |
+| [172.220.111.91](172.220.111.91%20Verordnung%20des%20VBS%20%C3%BCber%20das%20Personal%20f%C3%BCr%20die%20Friedensf%C3%B6rderung%2C%20die%20St%C3%A4rkung%E2%80%A6%20%28PVFMH-VBS%29.md) | Verordnung des VBS vom 25. August 2009 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH-VBS) | PVFMH-VBS | 2009-10-01 | 2009-10-01 ([AS 2009 4773](https://fedlex.data.admin.ch/eli/oc/2009/565)) |
 | [172.220.113](172.220.113%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20das%20Personal%20im%20Bereich%E2%80%A6%20%28Personalverordnung%20ETH-Bereich%2C%20PVO-ETH%29.md) | Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH) | PVO-ETH | 2002-01-01 | 2009-01-01 ([AS 2009 809](https://fedlex.data.admin.ch/eli/oc/2009/134)) |
 | [172.220.113.11](172.220.113.11%20Verordnung%20%C3%BCber%20das%20wissenschaftliche%20Personal%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich.md) | Verordnung vom 12. Dezember 2005 über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich |  | 2006-01-01 | 2008-08-01 ([AS 2008 4297](https://fedlex.data.admin.ch/eli/oc/2008/607)) |
 | [172.220.113.40](172.220.113.40%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20die%20Professorinnen%20und%20Professoren%E2%80%A6%20%28Professorenverordnung%20ETH%29.md) | Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH) |  | 2004-01-01 | 2009-01-01 ([AS 2009 809](https://fedlex.data.admin.ch/eli/oc/2009/134)) |
