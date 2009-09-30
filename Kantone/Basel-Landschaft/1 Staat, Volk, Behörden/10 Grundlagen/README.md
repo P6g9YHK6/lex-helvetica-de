@@ -24,5 +24,5 @@
 | [107.11](107.11%20Kantonale%20Statistikverordnung.md) | Kantonale Statistikverordnung |  | 2008-09-01 | 2008-09-01 |
 | [108](108%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz%20%28EG%20GlG%29.md) | Einführungsgesetz zum Gleichstellungsgesetz | EG GlG | 2002-04-01 | 2002-04-01 |
 | [108.11](108.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz%20%28Gleichstellungsverordnung%29.md) | Verordnung zum Einführungsgesetz zum Gleichstellungsgesetz | Gleichstellungsverordnung | 1999-01-01 | 1999-01-01 |
-| [108.31](108.31%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20sexuellen%20Integrit%C3%A4t%20am%20Arbeitsplatz.md) | Verordnung über den Schutz der sexuellen Integrität am Arbeitsplatz |  | 2003-03-01 | 2003-03-01 |
+| [108.31](108.31%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20sexuellen%20Integrit%C3%A4t%20am%20Arbeitsplatz.md) | Verordnung über den Schutz der sexuellen Integrität am Arbeitsplatz |  | 2003-03-01 | 2009-10-01 |
 | [109.11](109.11%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6%20%281977%29.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Zusammenarbeit der Behörden --> 149.01 |  | 1977-10-18 | 1977-10-18 |
