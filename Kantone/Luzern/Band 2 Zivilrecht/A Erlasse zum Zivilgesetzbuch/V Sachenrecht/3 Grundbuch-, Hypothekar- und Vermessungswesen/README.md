@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [228](228%20Verordnung%20%C3%BCber%20die%20Grundbuchgeb%C3%BChren%20%28Grundbuchgeb%C3%BChrentarif%2C%20GBGT%29.md) | Verordnung über die Grundbuchgebühren | Grundbuchgebührentarif, GBGT | 2006-01-01 | 2007-01-01 ([LU 2006-73](https://srl.lu.ch/api/de/change_documents/file_dictionaries/958/pdf_file)) |
-| [226a](226a%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Grundbuchs%20mittels%20Informatik%20%28IT-Grundbuch-Verordnung%29.md) | Verordnung über die Führung des Grundbuchs mittels Informatik | IT-Grundbuch-Verordnung | 2005-07-01 | 2007-01-01 ([LU 2006-52](https://srl.lu.ch/api/de/change_documents/file_dictionaries/937/pdf_file)) |
+| [226a](226a%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Grundbuchs%20mittels%20Informatik%20%28IT-Grundbuch-Verordnung%29.md) | Verordnung über die Führung des Grundbuchs mittels Informatik | IT-Grundbuch-Verordnung | 2005-07-01 | 2009-10-11 ([LU 2009-68](https://srl.lu.ch/api/de/change_documents/file_dictionaries/555/pdf_file)) |
