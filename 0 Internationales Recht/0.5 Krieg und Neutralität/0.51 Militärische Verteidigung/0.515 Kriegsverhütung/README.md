@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [0.515.092](0.515.092%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verbot%20des%20Einsatzes%2C%20der%20Lagerung%2C%20der%20Herstellung%20und%20der%20Weitergabe%E2%80%A6%20%281997%29.md) | Übereinkommen vom 18. September 1997 über das Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von Anti-Personenminen und über deren Vernichtung |  | 1999-03-01 | 2007-04-23 ([AS 2007 3755](https://fedlex.data.admin.ch/eli/oc/2007/481)) |
 | [0.515.10](0.515.10%20Abkommen%20%C3%BCber%20den%20Beginn%20der%20Feindseligkeiten%20%281907%29.md) | Abkommen vom 18. Oktober 1907 über den Beginn der Feindseligkeiten |  | 1910-07-11 | 1979-06-01 ([AS 1979 957](https://fedlex.data.admin.ch/eli/oc/1979/957_957_957)) |
 | [0.515.102](0.515.102%20Erkl%C3%A4rung%20betreffend%20die%20Verwendung%20von%20Geschossen%2C%20die%20erstickende%20oder%20giftige%20Gase%20verbreiten%20%281899%29.md) | Erklärung vom 29. Juli 1899 betreffend die Verwendung von Geschossen, die erstickende oder giftige Gase verbreiten |  | 1900-12-29 | 2009-10-12 ([AS 2009 5379](https://fedlex.data.admin.ch/eli/oc/2009/644)) |
+| [0.515.103](0.515.103%20Erkl%C3%A4rung%20betreffend%20den%20Gebrauch%20von%20Kugeln%2C%20die%20sich%20leicht%20im%20menschlichen%20K%C3%B6rper%20ausbreiten%E2%80%A6%20%281899%29.md) | Erklärung vom 29. Juli 1899 betreffend den Gebrauch von Kugeln, die sich leicht im menschlichen Körper ausbreiten oder abplatten |  | 1900-12-29 | 2009-10-12 ([AS 2010 25](https://fedlex.data.admin.ch/eli/oc/2010/9)) |
 | [0.515.104](0.515.104%20Erkl%C3%A4rung%20betreffend%20das%20Verbot%20des%20Werfens%20von%20Geschossen%20und%20Sprengstoffen%20aus%20Luftschiffen%20%281907%29.md) | Erklärung vom 18. Oktober 1907 betreffend das Verbot des Werfens von Geschossen und Sprengstoffen aus Luftschiffen |  | 1910-05-12 | 1985-11-01 ([AS 1985 1604](https://fedlex.data.admin.ch/eli/oc/1985/1604_1604_1604)) |
 | [0.515.105](0.515.105%20Protokoll%20%C3%BCber%20das%20Verbot%20der%20Verwendung%20von%20erstickenden%2C%20giftigen%20oder%20%C3%A4hnlichen%20Gasen%20sowie%E2%80%A6%20%281925%29.md) | Protokoll vom 17. Juni 1925 über das Verbot der Verwendung von erstickenden, giftigen oder ähnlichen Gasen sowie von bakteriologischen Mitteln im Kriege |  | 1932-07-12 | 2009-10-09 ([AS 2010 27](https://fedlex.data.admin.ch/eli/oc/2010/10)) |
 | [0.515.111](0.515.111%20Internationale%20%C3%9Cbereinkunft%20betreffend%20die%20Gesetze%20und%20Gebr%C3%A4uche%20des%20Landkriegs%20%28mit%20Reglement%29.md) | Internationale Übereinkunft vom 29. Juli 1899 betreffend die Gesetze und Gebräuche des Landkriegs (mit Reglement) |  | 1907-06-28 | 1979-06-01 ([AS 1972 1572](https://fedlex.data.admin.ch/eli/oc/1972/1572_1604_1776)) |
