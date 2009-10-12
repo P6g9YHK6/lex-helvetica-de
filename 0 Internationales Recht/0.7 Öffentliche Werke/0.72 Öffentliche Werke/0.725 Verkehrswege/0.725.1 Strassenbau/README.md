@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [0.725.141](0.725.141%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20den%20Autobahnzusammenschluss%E2%80%A6%20%28mit%20Beilage%29.md) | Abkommen vom 27. September 1984 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über den Autobahnzusammenschluss zwischen Bardonnex (Genf) und Saint-Julien-en-Genevois (Hochsavoyen)  (mit Beilage) |  | 1986-04-01 | 1986-04-01 ([AS 1986 451](https://fedlex.data.admin.ch/eli/oc/1986/451_451_451)) |
 | [0.725.142](0.725.142%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20den%20Autobahnzusammenschluss%E2%80%A6%20%282004%29.md) | Abkommen vom 13. Juli 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über den Autobahnzusammenschluss der Nationalstrasse N2 und der Autobahn A35 zwischen Basel und Saint-Louis |  | 2006-12-06 | 2006-12-06 ([AS 2007 135](https://fedlex.data.admin.ch/eli/oc/2007/31)) |
 | [0.725.151](0.725.151%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20den%20Bau%20und%20Betrieb%20eines%20Strassentunnels%20unter%E2%80%A6%20%281958%29.md) | Abkommen vom 23. Mai 1958 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über den Bau und Betrieb eines Strassentunnels unter dem Grossen St. Bernhard |  | 1959-06-13 | 1959-06-13 ([AS 1959 1331](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
+| [0.725.151.1](0.725.151.1%20Briefwechsel%20mit%20Italien%20betreffend%20die%20Anwendung%20der%20europ%C3%A4ischen%20Richtlinie%E2%80%A6%20%282009%29.md) | Briefwechsel vom 7. August und 7. September 2009 zwischen der Schweiz und Italien betreffend die Anwendung der europäischen Richtlinie über die Mindestanforderungen an die Sicherheit von Tunneln im transeuropäischen Strassennetz auf den Tunnel unter dem Grossen St. Bernhard |  | 2009-10-13 | 2009-10-13 ([AS 2010 2143](https://fedlex.data.admin.ch/eli/oc/2010/285)) |
