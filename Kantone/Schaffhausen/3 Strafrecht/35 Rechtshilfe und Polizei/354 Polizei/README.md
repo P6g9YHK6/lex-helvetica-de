@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [354.311](354.311%20Beschluss%20des%20Regierungsrates%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Beschluss des Regierungsrates zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 2000-01-01 | 2000-01-01 |
 | [354.312](354.312%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2006-11-09 | 2006-11-09 |
 | [354.410](354.410%20Beschluss%20betreffend%20die%20Genehmigung%20des%20Beitritts%20des%20Kantons%20Schaffhausen%20zum%20revidierten%E2%80%A6.md) | Beschluss betreffend die Genehmigung des Beitritts des Kantons Schaffhausen zum revidierten Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007; Änderung vom 2. Februar 2012 |  | 2009-09-11 | 2009-09-11 |
+| [354.411](354.411%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 |  | 2009-10-13 | 2009-10-13 |
