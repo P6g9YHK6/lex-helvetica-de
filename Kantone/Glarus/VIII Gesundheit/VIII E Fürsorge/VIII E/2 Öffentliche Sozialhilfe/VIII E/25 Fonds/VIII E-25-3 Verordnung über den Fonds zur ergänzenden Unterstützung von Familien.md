@@ -3,35 +3,47 @@ canton: "GL"
 nr: "VIII E/25/3"
 title: "Verordnung über den Fonds zur ergänzenden Unterstützung von Familien"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.25.3"
-version_date: "2006-05-07"
+version_date: "2009-10-13"
 type: "Verordnung"
 adopted: "2009-10-13"
 in_force_since: "1991-11-05"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# VIII E/25/3
+# Reglement über den Fonds zur ergänzenden Unterstützung von Familien
 
-## Reglement über den Fonds zur Unterstützung armer Kinder
+Vom 13.10.2009 (Stand 13.10.2009)
 
-(Erlassen vom Regierungsrat am 5. November 1991)
+(Erlassen vom Regierungsrat am 13. Oktober 2009)
 
-### Art. 1 Grundlage Unter der Bezeichnung «Fonds zur Unterstützung armer Kinder» besteht beim Departement für Volkswirtschaft und Inneres (Departement) ein Fonds, der auf ein Vermächtnis von Joachim Dürst, Niederurnen, zurückgeht. <a id="art-1"></a>
+## Art. 1 Grundlage <a id="art-1"></a>
 
-### Art. 2 Zweck Der Fonds dient der Unterstützung bedürftiger Kinder und Jugendlicher. <a id="art-2"></a>
+<sup>1</sup> Unter der Bezeichnung «Fonds zur ergänzenden Unterstützung von Familien» besteht ein Fonds, der auf ein Vermächtnis von Joachim Dürst, Niederurnen, zurückgeht.
 
-### Art. 3 Verfügbare Mittel <a id="art-3"></a>
+<sup>2</sup> In den Fonds fliessen Gelder aus Erbschaften, sofern Erblasser keine erbberechtigte Personen hinterlassen (Art. 103 EG ZGB).
 
-### 1 Es kann der gesamte jährliche Zinsertrag verwendet werden.
+## Art. 2 Zweck <a id="art-2"></a>
 
-### 2 Das Kapital darf nicht angegriffen werden.
+<sup>1</sup> Aus diesem Fonds können Beiträge für soziale Zwecke zur einmaligen Entlastung von Familienbudgets (z. B. Ferienlager für Kinder, Urlaubs-, Erholungs- und Entlastungsaufenthalte) und für Aktivitäten für oder mit Personengruppen (Selbsthilfegruppen) gewährt werden.
 
-### 3 Allfällige Zuwendungen sind je nach Bedürfnis zum Kapital oder zu den verfügbaren Mitteln zu schlagen.
+<sup>2</sup> Beiträge werden nur Kantonseinwohnern gewährt.
 
-#### Art. 4 Verfügung und Verwaltung <a id="art-4"></a>
+<sup>3</sup> Dieser Fonds dient nicht der Entlastung der öffentlichen Sozialhilfe für Einzelpersonen oder einzelne Unterstützungssysteme und als Entlastung der laufenden Staatsrechnung.
 
-### 1 Das Departement verfügt über die Verwendung der Fondsmittel.
+## Art. 3 Zuständigkeit und Umfang <a id="art-3"></a>
 
-### 2 Die Verwaltung obliegt der Staatskasse.
+<sup>1</sup> Das Kantonale Sozialamt entscheidet über Beitragsgesuche.
 
-#### Art. 5 Inkrafttreten Dieses Reglement tritt sofort in Kraft. <a id="art-5"></a>
+<sup>2</sup> Es steht das ganze Kapital zur Verfügung.
+
+<sup>3</sup> Die Verwaltung der Fondsgelder obliegt der Staatskasse.
+
+## Art. 4 Kontrolle <a id="art-4"></a>
+
+<sup>1</sup> Die Berichterstattung und Rechnungslegung erfolgt im Rahmen des Amtsberichts.
+
+## Art. 5 Inkrafttreten <a id="art-5"></a>
+
+<sup>1</sup> Dieses Reglement tritt sofort in Kraft. Es ersetzt das Reglement vom 5. November 1991 über den Fonds zur Unterstützung armer Kinder.
+
+SBE XI/4 272
