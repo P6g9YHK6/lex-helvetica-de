@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
+![Erlasse: 95](https://img.shields.io/badge/Erlasse-95-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [45](45%20Erwachsenenbildung/) | Erwachsenenbildung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="45%20Erwachsenenbildung/453%20Bildungsg%C3%A4nge/">453</a> Bildungsgänge (5)</details> |
 | [46](46%20Turnen%20und%20Sport/) | Turnen und Sport | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="46%20Turnen%20und%20Sport/461%20Jugend%20und%20Sport/">461</a> Jugend und Sport – Schulsport (2)</details> |
 | [47](47%20Ausbildungsbeitr%C3%A4ge/) | Ausbildungsbeiträge | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="47%20Ausbildungsbeitr%C3%A4ge/471%20Allgemeines/">471</a> Allgemeines (3)<br>📂 <a href="47%20Ausbildungsbeitr%C3%A4ge/473%20Ausserkantonale%20Ausbildungen/">473</a> Ausserkantonale Ausbildungen (2)<br>📂 <a href="47%20Ausbildungsbeitr%C3%A4ge/475%20Private%20Beitr%C3%A4ge/">475</a> Private Beiträge – Stiftungen (1)</details> |
-| [49](49%20Wissenschaft/) | Wissenschaft – Bibliotheken – Kultur | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="49%20Wissenschaft/490%20Vereinbarungen/">490</a> Vereinbarungen (1)<br>📂 <a href="49%20Wissenschaft/493%20Bibliothek/">493</a> Bibliothek – Kunsthaus (2)<br>📂 <a href="49%20Wissenschaft/495%20Kultur/">495</a> Kultur – Reglemente (5)<br>📂 <a href="49%20Wissenschaft/497%20Kulturdenkm%C3%A4ler/">497</a> Kulturdenkmäler (1)</details> |
+| [49](49%20Wissenschaft/) | Wissenschaft – Bibliotheken – Kultur | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="49%20Wissenschaft/490%20Vereinbarungen/">490</a> Vereinbarungen (1)<br>📂 <a href="49%20Wissenschaft/493%20Bibliothek/">493</a> Bibliothek – Kunsthaus (2)<br>📂 <a href="49%20Wissenschaft/495%20Kultur/">495</a> Kultur – Reglemente (10)<br>📂 <a href="49%20Wissenschaft/497%20Kulturdenkm%C3%A4ler/">497</a> Kulturdenkmäler (1)</details> |
