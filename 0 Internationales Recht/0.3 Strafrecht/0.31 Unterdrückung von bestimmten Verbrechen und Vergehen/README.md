@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -25,5 +25,6 @@
 | [0.311.542](0.311.542%20Zusatzprotokoll%20zur%20Verh%C3%BCtung%2C%20Bek%C3%A4mpfung%20und%20Bestrafung%20des%20Menschenhandels%2C%20insbesondere%E2%80%A6%20%282000%29.md) | Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität |  | 2006-11-26 | 2009-07-21 ([AS 2009 3869](https://fedlex.data.admin.ch/eli/oc/2009/482)) |
 | [0.311.55](0.311.55%20Strafrechts%C3%BCbereinkommen%20%C3%BCber%20Korruption%20%281999%29.md) | Strafrechtsübereinkommen vom 27. Januar 1999 über Korruption |  | 2006-07-01 | 2008-01-31 ([AS 2008 657](https://fedlex.data.admin.ch/eli/oc/2008/159)) |
 | [0.311.551](0.311.551%20Zusatzprotokoll%20zu%20dem%20Strafrechts%C3%BCbereinkommen%20%C3%BCber%20Korruption%20%282003%29.md) | Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption |  | 2006-07-01 | 2008-06-23 ([AS 2008 4061](https://fedlex.data.admin.ch/eli/oc/2008/561)) |
+| [0.311.56](0.311.56%20%C3%9Cbereinkommen%20der%20Vereinten%20Nationen%20gegen%20Korruption%20%282003%29.md) | Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption |  | 2009-10-24 | 2009-10-24 ([AS 2009 5467](https://fedlex.data.admin.ch/eli/oc/2009/666)) |
 | [0.312.1](0.312.1%20R%C3%B6mer%20Statut%20des%20Internationalen%20Strafgerichtshofs%20%281998%29.md) | Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998 |  | 2002-07-01 | 2008-08-20 ([AS 2008 4197](https://fedlex.data.admin.ch/eli/oc/2008/598)) |
 | [0.312.5](0.312.5%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Opfer%20von%20Gewalttaten%20%281983%29.md) | Europäisches Übereinkommen vom 24. November 1983 über die Entschädigung für Opfer von Gewalttaten |  | 1993-01-01 | 2007-03-07 ([AS 2007 1371](https://fedlex.data.admin.ch/eli/oc/2007/229)) |
