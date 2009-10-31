@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.421](415.421%20Organisationsreglement%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20WWF%29.md) | Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich | OrgR WWF | 2000-01-26 | 2007-09-01 |
+| [415.421](415.421%20Organisationsreglement%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20WWF%29.md) | Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich | OrgR WWF | 2000-01-26 | 2009-11-01 |
 | [415.423.11](415.423.11%20Rahmenordnung%20f%C3%BCr%20den%20Bachelor%20of%20Arts%20%28BA%29%20in%20Wirtschaftswissenschaften%E2%80%A6%20%28RVO%20WWF%29.md) | Rahmenordnung für den Bachelor of Arts (BA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich | RVO WWF | 2004-09-01 | 2006-10-01 |
 | [415.423.12](415.423.12%20Rahmenordnung%20f%C3%BCr%20den%20Master%20of%20Arts%20%28MA%29%20in%20Wirtschaftswissenschaften%E2%80%A6.md) | Rahmenordnung für den Master of Arts (MA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2006-09-01 | 2006-09-01 |
 | [415.423.13](415.423.13%20Promotionsverordnung%20%C3%BCber%20das%20Doktorat%20in%20Wirtschaftswissenschaften%E2%80%A6.md) | Promotionsverordnung über das Doktorat in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2009-02-01 | 2009-02-01 |
