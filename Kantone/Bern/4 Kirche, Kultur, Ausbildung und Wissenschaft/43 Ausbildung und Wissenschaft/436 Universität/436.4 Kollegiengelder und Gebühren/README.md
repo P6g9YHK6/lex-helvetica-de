@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,3 @@
 | [436.453](436.453%20Direktionsverordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Analysen%20und%20Laboruntersuchungen%20des%20Instituts%E2%80%A6%20%28GebDV%20IKPVF%29.md) | Direktionsverordnung über die Gebühren für Analysen und Laboruntersuchungen des Instituts für Klinische Pharmakologie und viszerale Forschung der Universität Bern | GebDV IKPVF | 2009-05-01 | 2009-05-01 |
 | [436.454](436.454%20Direktionsverordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Analysen%20und%20Laboruntersuchungen%20des%20Instituts%E2%80%A6%20%28GebDV%20IFIK%29.md) | Direktionsverordnung über die Gebühren für Analysen und Laboruntersuchungen des Instituts für Infektionskrankheiten der Universität Bern | GebDV IFIK | 2009-05-01 | 2009-05-01 |
 | [436.47](436.47%20Direktionsverordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Instituts%20f%C3%BCr%20Rechtsmedizin%E2%80%A6%20%28GebDV%20IRM%29.md) | Direktionsverordnung über die Gebühren des Instituts für Rechtsmedizin und des Forensisch-Psychiatrischen Dienstes der Medizinischen Fakultät der Universität Bern | GebDV IRM | 2006-12-01 | 2006-12-01 |
-| [436.48](436.48%20Verordnung%20%C3%BCber%20die%20Tarife%20des%20Pathophysiologischen%20Instituts%20der%20Universit%C3%A4t%20Bern.md) | Verordnung über die Tarife des Pathophysiologischen Instituts der Universität Bern |  | 1992-01-01 | 1992-01-01 |
