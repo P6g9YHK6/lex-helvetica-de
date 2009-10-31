@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [173.320.3](173.320.3%20Reglement%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren%20des%20Bundesverwaltungsgerichts%20%28GebR-BVGer%29.md) | Reglement vom 21. Februar 2008 über die Verwaltungsgebühren des Bundesverwaltungsgerichts (GebR-BVGer) | GebR-BVGer | 2008-06-01 | 2008-06-01 ([AS 2008 2217](https://fedlex.data.admin.ch/eli/oc/2008/322)) |
 | [173.320.4](173.320.4%20Informationsreglement%20f%C3%BCr%20das%20Bundesverwaltungsgericht.md) | Informationsreglement vom 21. Februar 2008 für das Bundesverwaltungsgericht |  | 2008-06-01 | 2008-06-01 ([AS 2008 2221](https://fedlex.data.admin.ch/eli/oc/2008/323)) |
 | [173.321](173.321%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Richterstellen%20am%20Bundesverwaltungsgericht%20%282005%29.md) | Verordnung der Bundesversammlung vom 17. Juni 2005 über die Richterstellen am Bundesverwaltungsgericht |  | 2007-01-01 | 2009-07-01 ([AS 2009 2797](https://fedlex.data.admin.ch/eli/oc/2009/364)) |
+| [173.322](173.322%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20eine%20vor%C3%BCbergehende%20Erh%C3%B6hung%20der%20Anzahl%20Richterstellen%20am%E2%80%A6.md) | Verordnung der Bundesversammlung vom 25. September 2009 über eine vorübergehende Erhöhung der Anzahl Richterstellen am Bundesverwaltungsgericht |  | 2009-11-01 | 2009-11-01 ([AS 2009 5023](https://fedlex.data.admin.ch/eli/oc/2009/579)) |
