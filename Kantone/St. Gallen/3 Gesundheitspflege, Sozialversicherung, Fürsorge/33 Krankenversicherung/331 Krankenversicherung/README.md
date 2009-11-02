@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Erlasse
 
@@ -77,4 +77,5 @@
 | [331.562](331.562%20Regierungsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Tarifvertrags%20zwischen%20dem%20Ostschweizerischen%E2%80%A6.md) | Regierungsbeschluss über die Genehmigung des Tarifvertrags zwischen dem Ostschweizerischen Ophthalmochirurgieverein und santésuisse - Die Schweizer Krankenversicherer betreffend Vergütung der Fallpreispauschale für ambulante Kataraktoperationen |  | 2008-03-01 | 2008-03-01 |
 | [331.563](331.563%20Regierungsbeschluss%20%C3%BCber%20die%20Tarifvertr%C3%A4ge%20betreffend%20Behandlung%20und%20Pflege%20in%20Alters%E2%80%A6.md) | Regierungsbeschluss über die Tarifverträge betreffend Behandlung und Pflege in Alters- und Pflegeheimen |  | 2008-01-01 | 2009-01-01 |
 | [331.564](331.564%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20betreffend%20Impfungen%20von%20Schulkindern.md) | Regierungsbeschluss über den Vertrag betreffend Impfungen von Schulkindern |  | 2009-01-01 | 2009-01-01 |
+| [331.565](331.565%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20mit%20der%20Assura%20betreffend%20Impfungen%20von%20Schulkindern.md) | Regierungsbeschluss über den Vertrag mit der Assura betreffend Impfungen von Schulkindern |  | 2009-11-03 | 2009-11-03 |
 | [331.566](331.566%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20zwischen%20der%20Klinik%20Marienfried%2C%20Niederuzwil%2C%20und%20sant%C3%A9suisse%20%E2%80%A6.md) | Regierungsbeschluss über den Vertrag zwischen der Klinik Marienfried, Niederuzwil, und santésuisse - Die Schweizer Krankenversicherer betreffend stationäre Behandlungen auf der allgemeinen Abteilung |  | 2009-01-01 | 2009-01-01 |
