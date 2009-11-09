@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 163](https://img.shields.io/badge/Erlasse-163-A3261F)
+![Erlasse: 164](https://img.shields.io/badge/Erlasse-164-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [0.748.127.191.27](0.748.127.191.27%20Abkommen%20mit%20Algerien%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281963%29.md) | Abkommen vom 18. Juni 1963 zwischen der Schweiz und Algerien über den regelmässigen Luftverkehr |  | 1967-06-13 | 1967-06-13 ([AS 1967 1061](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
 | [0.748.127.191.36](0.748.127.191.36%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20den%20Luftverkehr%20%28mit%20Notenaustausch%29.md) | Abkommen vom 2. Mai 1956 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über den Luftverkehr (mit Notenaustausch) |  | 1957-06-02 | 1991-07-18 ([AS 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.191.54](0.748.127.191.54%20Abkommen%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20mit%20der%20Republik%20Argentinien%20%281956%29.md) | Abkommen vom 25. Januar 1956 über den regelmässigen Luftverkehr zwischen der Schweiz und der Republik Argentinien |  | 1963-02-07 | 1987-12-03 ([AS 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
+| [0.748.127.191.56](0.748.127.191.56%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Armenien%20%C3%BCber%20den%20Luftlinienverkehr%20%282009%29.md) | Abkommen vom 10. November 2009 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Armenien über den Luftlinienverkehr (mit Anhang) |  | 2009-11-10 | 2009-11-10 ([AS 2010 3795](https://fedlex.data.admin.ch/eli/oc/2010/535)) |
 | [0.748.127.191.63](0.748.127.191.63%20Vereinbarung%20mit%20%C3%96sterreich%20%C3%BCber%20den%20Luftverkehr%20%281949%29.md) | Vereinbarung vom 19. Dezember 1949 zwischen der Schweiz und Österreich über den Luftverkehr |  | 1949-12-19 | 1949-12-19 ([AS 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.66](0.748.127.191.66%20Abkommen%20mit%20dem%20Staat%20Bahrain%20%C3%BCber%20den%20Luftlinienverkehr%20%281986%29.md) | Abkommen vom 4. Februar 1986 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Bahrain über den Luftlinienverkehr (mit Anhang) |  | 1993-12-25 | 2001-12-08 ([AS 2003 3317](https://fedlex.data.admin.ch/eli/oc/2003/462)) |
 | [0.748.127.191.69](0.748.127.191.69%20Abkommen%20mit%20der%20Republik%20Belarus%20%C3%BCber%20den%20Luftlinienverkehr%20%281994%29.md) | Abkommen vom 15. März 1994 zwischen der Schweizerischen Eidgenossenschaft und der Republik Belarus über den Luftlinienverkehr (mit Anhang) |  | 1997-04-01 | 1997-04-01 ([AS 2001 1761](https://fedlex.data.admin.ch/eli/oc/2001/276)) |
