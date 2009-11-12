@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [173.000](173.000%20Gerichtsorganisationsgesetz%20%28GOG%29.md) | Gerichtsorganisationsgesetz | GOG | 2005-04-24 | 2008-04-27 |
-| [173.001](173.001%20Reglement%20%C3%BCber%20die%20Gerichtsberichterstattung.md) | Reglement über die Gerichtsberichterstattung |  | 2006-12-05 | 2006-12-05 |
+| [173.001](173.001%20Reglement%20%C3%BCber%20die%20Gerichtsberichterstattung.md) | Reglement über die Gerichtsberichterstattung |  | 2006-12-05 | 2009-11-13 |
 | [173.400](173.400%20Verwaltungsgerichtsgesetz%20%28VerwGG%29.md) | Verwaltungsgerichtsgesetz | VerwGG | 2003-04-27 | 2008-04-27 |
 | [173.510](173.510%20Verordnung%20%C3%BCber%20die%20Anstellung%20des%20Bezirksgerichtspr%C3%A4sidenten%20%28VAB%29.md) | Verordnung über die Anstellung des Bezirksgerichtspräsidenten | VAB | 2005-04-25 | 2006-09-12 |
 | [173.700](173.700%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1981-04-26 | 1981-04-26 |
