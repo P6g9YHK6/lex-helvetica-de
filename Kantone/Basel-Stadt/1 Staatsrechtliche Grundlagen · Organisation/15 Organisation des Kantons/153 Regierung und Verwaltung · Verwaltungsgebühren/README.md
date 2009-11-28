@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [153.100](153.100%20Gesetz%20betreffend%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung%E2%80%A6%20%28Organisationsgesetz%2C%20OG%29.md) | Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt | Organisationsgesetz, OG | 2005-07-01 | 2009-05-17 |
+| [153.100](153.100%20Gesetz%20betreffend%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung%E2%80%A6%20%28Organisationsgesetz%2C%20OG%29.md) | Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt | Organisationsgesetz, OG | 2005-07-01 | 2009-11-29 |
 | [153.110](153.110%20Verordnung%20betreffend%20die%20Zust%C3%A4ndigkeiten.md) | Verordnung betreffend die Zuständigkeiten |  | 2009-01-01 | 2009-01-01 |
 | [153.115](153.115%20Verordnung%20betreffend%20die%20Entsch%C3%A4digung%20von%20Kommissionsmitgliedern%20%28VEKo%29.md) | Verordnung betreffend die Entschädigung von Kommissionsmitgliedern | VEKo | 2004-07-11 | 2004-07-11 |
 | [153.150](153.150%20Verordnung%20betreffend%20Organisation%20und%20Kompetenzen%20der%20Departemente%20und%20%C3%BCbrigen%20Verwaltungseinheiten.md) | Verordnung betreffend Organisation und Kompetenzen der Departemente und übrigen Verwaltungseinheiten |  | 1977-07-01 | 1977-07-01 |
