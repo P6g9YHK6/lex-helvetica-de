@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [656.010](656.010%20Grossratsbeschluss%20zur%20Festsetzung%20der%20Steuerparameter%20f%C3%BCr%20das%20Jahr%202027.md) | Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2027 |  | 2005-11-21 | 2008-12-31 |
+| [656.010](656.010%20Grossratsbeschluss%20zur%20Festsetzung%20der%20Steuerparameter%20f%C3%BCr%20das%20Jahr%202027.md) | Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2027 |  | 2005-11-21 | 2009-11-30 |
