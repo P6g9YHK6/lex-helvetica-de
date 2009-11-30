@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -12,8 +12,6 @@
 | [900.11](900.11%20Reglement%20%C3%BCber%20die%20Wirtschaftsf%C3%B6rderung%20%28WFR%29.md) | Reglement über die Wirtschaftsförderung | WFR | 2003-01-01 | 2003-01-01 |
 | [900.12](900.12%20Reglement%20%C3%BCber%20den%20Wirtschaftsf%C3%B6rderungs-Fonds.md) | Reglement über den Wirtschaftsförderungs-Fonds |  | 2008-07-01 | 2008-07-01 ([FR 2008_061](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/877/pdf_file)) |
 | [900.3](900.3%20Dekret%20%C3%BCber%20die%20F%C3%B6rderung%20von%20regionalen%20Gr%C3%BCnderzentren.md) | Dekret über die Förderung von regionalen Gründerzentren |  | 2003-01-01 | 2003-01-01 |
-| [900.4](900.4%20Dekret%20betreffend%20die%20Baulandreserven.md) | Dekret betreffend die Baulandreserven |  | 1997-01-01 | 1997-01-01 |
-| [900.41](900.41%20Ausf%C3%BChrungsverordnung%20zum%20Dekret%20betreffend%20Baulandreserven%20und%20den%20Bau%20von%20Wohnungen%20sozialen%E2%80%A6.md) | Ausführungsverordnung zum Dekret vom 12. Mai 1964 betreffend Baulandreserven und den Bau von Wohnungen sozialen Charakters |  | 2003-01-01 | 2003-01-01 |
 | [900.6](900.6%20Dekret%20%C3%BCber%20den%20kantonalen%20Plan%20zur%20St%C3%BCtzung%20der%20Wirtschaft%20und%20zur%20Krisenbew%C3%A4ltigung%20im%20Kanton%E2%80%A6.md) | Dekret über den kantonalen Plan zur Stützung der Wirtschaft und zur Krisenbewältigung im Kanton Freiburg |  | 2009-08-01 | 2009-08-01 |
 | [900.61](900.61%20Ausf%C3%BChrungsverordnung%20zum%20kantonalen%20Plan%20zur%20St%C3%BCtzung%20der%20Wirtschaft%20und%20zur%20Krisenbew%C3%A4ltigung%E2%80%A6.md) | Ausführungsverordnung zum kantonalen Plan zur Stützung der Wirtschaft und zur Krisenbewältigung im Kanton Freiburg betreffend die Revitalisierung der Alpwirtschaft |  | 2009-08-01 | 2009-08-01 |
 | [900.62](900.62%20Ausf%C3%BChrungsreglement%20zum%20kantonalen%20Plan%20zur%20St%C3%BCtzung%20der%20Wirtschaft%20und%20zur%20Krisenbew%C3%A4ltigung%E2%80%A6.md) | Ausführungsreglement zum kantonalen Plan zur Stützung der Wirtschaft und zur Krisenbewältigung im Kanton Freiburg (Erwerbsausfallversicherung für Stellensuchende) |  | 2009-08-01 | 2009-08-01 |
