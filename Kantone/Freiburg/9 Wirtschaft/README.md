@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 137](https://img.shields.io/badge/Erlasse-137-A3261F)
+![Erlasse: 134](https://img.shields.io/badge/Erlasse-134-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [90](90%20Wirtschaftliche%20Entwicklung/) | Wirtschaftliche Entwicklung | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="90%20Wirtschaftliche%20Entwicklung/900%20Allgemeine%20Bestimmungen/">900</a> Allgemeine Bestimmungen (11)<br>📂 <a href="90%20Wirtschaftliche%20Entwicklung/901%20Investitionshilfe%20f%C3%BCr%20Berggebiete/">901</a> Investitionshilfe für Berggebiete (1)</details> |
+| [90](90%20Wirtschaftliche%20Entwicklung/) | Wirtschaftliche Entwicklung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="90%20Wirtschaftliche%20Entwicklung/900%20Allgemeine%20Bestimmungen/">900</a> Allgemeine Bestimmungen (9)</details> |
 | [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>40 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/910%20Allgemeine%20Bestimmungen/">910</a> Allgemeine Bestimmungen (4)<br>📂 <a href="91%20Landwirtschaft/911%20Bildung%20und%20Forschung/">911</a> Bildung und Forschung (5)<br>📂 <a href="91%20Landwirtschaft/912%20Pflanzenbau/">912</a> Pflanzenbau (6)<br>📂 <a href="91%20Landwirtschaft/913%20Tierwirtschaftliche%20Produktion/">913</a> Tierwirtschaftliche Produktion (2)<br>📂 <a href="91%20Landwirtschaft/914%20Tierseuchen%2C%20Viehversicherung%20und%20Viehhandel/">914</a> Tierseuchen, Viehversicherung und Viehhandel (19)<br>📂 <a href="91%20Landwirtschaft/916%20B%C3%A4uerliches%20Bodenrecht/">916</a> Bäuerliches Bodenrecht (1)<br>📂 <a href="91%20Landwirtschaft/917%20Bodenverbesserungen%20%28Meliorationen%29/">917</a> Bodenverbesserungen (Meliorationen) (3)</details> |
 | [92](92%20Forstwesen/) | Forstwesen - Jagd - Fischerei | <details><summary>43 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (8)<br>📂 <a href="92%20Forstwesen/922%20Jagd/">922</a> Jagd (21)<br>📂 <a href="92%20Forstwesen/923%20Fischerei/">923</a> Fischerei (14)</details> |
 | [93](93%20Industrie%20und%20Handwerksgewerbe/) | Industrie und Handwerksgewerbe | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Handwerksgewerbe/930%20Allgemeine%20Bestimmungen/">930</a> Allgemeine Bestimmungen (1)<br>📂 <a href="93%20Industrie%20und%20Handwerksgewerbe/931%20Ausbeutung%20von%20Bodensch%C3%A4tzen/">931</a> Ausbeutung von Bodenschätzen (2)<br>📂 <a href="93%20Industrie%20und%20Handwerksgewerbe/932%20Energieproduktion/">932</a> Energieproduktion (1)</details> |
