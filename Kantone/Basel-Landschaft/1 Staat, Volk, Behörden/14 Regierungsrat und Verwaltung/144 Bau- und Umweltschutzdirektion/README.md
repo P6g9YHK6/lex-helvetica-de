@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [144.1](144.1%20Dekret%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20bei%20Gesch%C3%A4ften%20des%20Liegenschaftsverkehrs%20des%20Kantons%20Basel-Landschaft.md) | Dekret über die Zuständigkeit bei Geschäften des Liegenschaftsverkehrs des Kantons Basel-Landschaft |  | 1995-03-01 | 1995-03-01 |
-| [144.12](144.12%20Dienstordnung%20der%20Bau-%20und%20Umweltschutzdirektion.md) | Dienstordnung der Bau- und Umweltschutzdirektion |  | 2005-01-01 | 2008-02-01 |
+| [144.12](144.12%20Dienstordnung%20der%20Bau-%20und%20Umweltschutzdirektion.md) | Dienstordnung der Bau- und Umweltschutzdirektion |  | 2005-01-01 | 2009-12-01 |
 | [144.211](144.211%20Pflichtenheft%20f%C3%BCr%20die%20Aufgaben%20des%20Amts%20f%C3%BCr%20Orts-%20und%20Regionalplanung%20im%20Rahmen%20der%20Schulplanung.md) | Pflichtenheft für die Aufgaben des Amts für Orts- und Regionalplanung im Rahmen der Schulplanung |  | 2004-08-01 | 2004-08-01 |
 | [144.221](144.221%20Weisung%20%C3%BCber%20die%20Energiesparmassnahmen%20in%20der%20kantonalen%20Verwaltung.md) | Weisung über die Energiesparmassnahmen in der kantonalen Verwaltung |  | 1978-01-01 | 1978-01-01 |
 | [144.271](144.271%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Vollzug%20der%20St%C3%B6rfallverordnung%E2%80%A6.md) | Verordnung über die Gebühren zum Vollzug der Störfallverordnung, der Gefahrgutbeauftragtenverordnung, der Einschliessungsverordnung und der Freisetzungsverordnung |  | 1997-01-01 | 2009-10-01 |
