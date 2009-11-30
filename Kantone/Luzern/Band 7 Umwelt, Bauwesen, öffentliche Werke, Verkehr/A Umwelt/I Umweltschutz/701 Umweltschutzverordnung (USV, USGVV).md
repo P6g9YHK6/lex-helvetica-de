@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV, USGVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2009-07-01"
+version_date: "2009-12-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 701 Umweltschutzverordnung 
 
-## vom 15. Dezember 1998* (Stand 1. Juli 2009)
+## vom 15. Dezember 1998* (Stand 1. Dezember 2009)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_juli_2009-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_dezember_20-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_15_dezember_1998_stand_1_juli_2009-1]: SRL Nr. 700
+[^vom_15_dezember_1998_stand_1_dezember_20-1]: SRL Nr. 700
 
 ## I. Allgemeine Zuständigkeitsordnung
 
@@ -169,13 +169,20 @@ Lenkungsabgaben Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen n
 
 [^art_18-1]: SR 814.49
 
-### § 19[^art_19-1] Mehrjahrespläne <a id="art-19"></a>
+### § 19[^art_19-1] Mehrjahrespläne für den Lärmschutz an Strassen[^art_19-2] <a id="art-19"></a>
 
 <sup>1</sup> Die Dienststelle Verkehr und Infrastruktur erarbeitet die Mehrjahrespläne zuhanden des Regierungsrates.
 
 <sup>2</sup> Über die Aufnahme von sanierungsbedürftigen Gemeindestrassen oder Abschnitten davon in die Mehrjahrespläne entscheidet der Regierungsrat.
 
 [^art_19-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 411).
+[^art_19-2]: Fassung gemäss Änderung vom 17. November 2009, in Kraft seit dem 1. Dezember 2009 (G 2009 380). 
+
+### § 19a[^art_19a-1] <a id="art-19a"></a>
+
+Lärmsanierung der Eisenbahnen Die Dienststelle Verkehr und Infrastruktur vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden im Rahmen der Lärmsanierung der Eisenbahnen.
+
+[^art_19a-1]: Eingefügt durch Änderung vom 17. November 2009, in Kraft seit dem 1. Dezember 2009 (G 2009 380). 
 
 ## V. Abfallbewirtschaftung
 
@@ -194,7 +201,7 @@ Lenkungsabgaben Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen n
 Getränkeverpackungen Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz [^art_21-2] vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000[^art_21-3] .
 
 [^art_21-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-[^art_21-2]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Depatemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 
+[^art_21-2]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt. 
 [^art_21-3]: SR 814.621
 
 #### § 22 <a id="art-22"></a>
@@ -203,19 +210,18 @@ Elektrische und elektronische Geräte Die Dienststelle Umwelt und Energie vollzi
 
 [^art_22-1]: SR 814.016
 
-#### § 23 Projektbewilligungsverfahren für Deponien und Abfallanlagen <a id="art-23"></a>
+#### § 23 [^art_23-1] <a id="art-23"></a>
 
-<sup>17</sup>
+Projektbewilligungsverfahren für Deponien und Abfallanlagen
 
-<sup>1</sup> Die Vorschriften in den §§ 188 und 191–195 des Planungs- und Baugesetzes vom 7. März 1989 zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren
-
-<sup>18</sup>
-
-für Deponien und Abfallanlagen sinngemäss Anwendung.
+<sup>1</sup> Die Vorschriften in den §§ 188 und 191–195 des Planungs- und Baugesetzes vom 7. März 1989 [^art_23-2]  zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren für Deponien und Abfallanlagen sinngemäss Anwendung.
 
 <sup>2</sup> Das Projektbewilligungsgesuch ist auch im Kantonsblatt öffentlich bekannt zu machen.
 
 <sup>3</sup> Nach Ablauf der Einsprachefrist gibt die Gemeinde zum Projekt und zu allfälligen Einsprachen ihre Stellungnahme ab, soweit der Regierungsrat für die Bewilligung zuständig ist.
+
+[^art_23-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+[^art_23-2]: SRL Nr. 735
 
 #### § 24 <a id="art-24"></a>
 
@@ -241,7 +247,7 @@ Lagerung und Verschrottung ausgedienter Strassenfahrzeuge und Baumaschinen
 
 <sup>1</sup> Ausgediente Strassenfahrzeuge, Baumaschinen und dergleichen sowie Bestandteile davon dürfen im Freien nur auf bewilligten Sammelplätzen gelagert werden.
 
-<sup>2</sup> Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle sinngemäss anzuwenden. (TVA) vom 10. Dezember 1990[^art_26-1]
+<sup>2</sup> Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990[^art_26-1]  sinngemäss anzuwenden.
 
 [^art_26-1]: SR 814.015
 
@@ -259,11 +265,11 @@ Gestaltung der Sammelplätze für ausgediente Strassenfahrzeuge und Baumaschinen
 
 #### § 28 Metallhaltige Abfallsperrgüter <a id="art-28"></a>
 
-<sup>1</sup> Metallhaltige Abfallsperrgüter dürfen im Freien nur auf bewilligten Lagerplätzen, in Aufbereitungsanlagen des Altmetallhandels oder in den Sammelstellen der Gemeinden gelagert werden.
+<sup>1</sup> Metallhaltige Abfallsperrgüter dürfen im Freien nur auf bewilligten Lagerplätzen, in Aufbereitungsanlagen des Altmetallhandels oder in den Sammelstellen der Gemeinden gelagert werden. 9
 
 <sup>2</sup> Die Gemeinden richten Sammelstellen ein oder organisieren Sonderabfuhren für metallhaltige Abfallsperrgüter.
 
-<sup>3</sup> Für die Gestaltung und den Betrieb der Lagerplätze und Aufbereitungsanlagen des Altmetallhandels gilt sinngemäss § 27. 9
+<sup>3</sup> Für die Gestaltung und den Betrieb der Lagerplätze und Aufbereitungsanlagen des Altmetallhandels gilt sinngemäss § 27.
 
 <sup>4</sup> Lagerplätze für metallhaltige Abfallsperrgüter und Aufbereitungsanlagen des Altmetallhandels sind Abfallanlagen gleichgestellt.
 
