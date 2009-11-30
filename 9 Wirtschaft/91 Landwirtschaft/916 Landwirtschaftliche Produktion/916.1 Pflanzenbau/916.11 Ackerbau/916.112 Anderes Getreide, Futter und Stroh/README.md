@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.112.231](916.112.231%20Verordnung%20des%20EVD%20%C3%BCber%20Zollbeg%C3%BCnstigungen%2C%20Ausbeuteziffern%20und%20Standardrezepturen.md) | Verordnung des EVD über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen |  | 1999-01-01 | 2009-07-01 ([AS 2008 3827](https://fedlex.data.admin.ch/eli/oc/2008/516)) |
+| [916.112.231](916.112.231%20Verordnung%20des%20EVD%20%C3%BCber%20Zollbeg%C3%BCnstigungen%2C%20Ausbeuteziffern%20und%20Standardrezepturen.md) | Verordnung des EVD über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen |  | 1999-01-01 | 2009-12-01 ([AS 2009 5881](https://fedlex.data.admin.ch/eli/oc/2009/717)) |
