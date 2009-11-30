@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,5 +21,4 @@
 | [451.319](451.319%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%20von%20regionaler%20Bedeutung%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler Bedeutung der Einwohnergemeide Lungern |  | 2005-10-14 | 2005-10-14 ([OW OGS 2005, 068 - ABl 2005, 1309](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/814/pdf_file)) |
 | [451.320](451.320%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%20von%20regionaler%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung der Einwohnergemeinde Engelberg |  | 2005-10-14 | 2005-10-14 ([OW OGS 2005, 069 - ABl 2005, 1310](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/815/pdf_file)) |
 | [451.411](451.411%20Regierungsratsbeschluss%20betreffend%20Beteiligung%20an%20der%20Innerschweizerischen%20Kulturstiftung.md) | Regierungsratsbeschluss betreffend Beteiligung an der Innerschweizerischen Kulturstiftung |  | 1951-01-20 | 1951-01-20 ([OW OGS 1958, 004 - LB IX, 016](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2671/pdf_file)) |
-| [451.51](451.51%20Verordnung%20%C3%BCber%20die%20Kantonsbibliothek%20und%20die%20Schulbibliotheken%20%28Bibliothekenverordnung%29.md) | Verordnung über die Kantonsbibliothek und die Schulbibliotheken | Bibliothekenverordnung | 2002-01-01 | 2007-08-01 |
 | [451.511](451.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kantonsbibliothek.md) | Ausführungsbestimmungen über die Kantonsbibliothek |  | 2004-05-01 | 2009-12-01 ([OW OGS 2009, 049 - ABl 2009, 1899](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1202/pdf_file)) |
