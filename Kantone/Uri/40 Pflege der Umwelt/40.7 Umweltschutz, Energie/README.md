@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [40.7011](40.7011%20Kantonales%20Umweltgesetz%20%28KUG%29.md) | Kantonales Umweltgesetz | KUG | 2007-06-01 | 2007-06-01 |
+| [40.7011](40.7011%20Kantonales%20Umweltgesetz%20%28KUG%29.md) | Kantonales Umweltgesetz | KUG | 2007-06-01 | 2009-12-01 |
 | [40.7015](40.7015%20Kantonale%20Umweltverordnung%20%28KUV%29.md) | Kantonale Umweltverordnung | KUV | 2007-06-01 | 2009-01-01 |
 | [40.7017](40.7017%20Reglement%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28UVPR%29.md) | Reglement über die Umweltverträglichkeitsprüfung | UVPR | 2007-08-01 | 2007-08-01 |
 | [40.7115](40.7115%20Reglement%20%C3%BCber%20zeitlich%20begrenzte%20Sofortmassnahmen%20bei%20gesundheitsgef%C3%A4hrdenden%E2%80%A6%20%28Smog-Reglement%29.md) | Reglement über zeitlich begrenzte Sofortmassnahmen bei gesundheitsgefährdenden Luftbelastungen | Smog-Reglement | 2007-09-01 | 2007-09-01 |
