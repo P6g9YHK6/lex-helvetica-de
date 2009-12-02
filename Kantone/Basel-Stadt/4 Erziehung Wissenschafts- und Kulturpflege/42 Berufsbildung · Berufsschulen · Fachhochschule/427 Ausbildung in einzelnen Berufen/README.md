@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [427.100](427.100%20Verordnung%20%C3%BCber%20das%20Bildungszentrum%20Gesundheit%20Basel-Stadt%20%28BZG%29.md) | Verordnung über das Bildungszentrum Gesundheit Basel-Stadt | BZG | 1996-01-01 | 1996-01-01 |
+| [427.100](427.100%20Verordnung%20%C3%BCber%20das%20Bildungszentrum%20Gesundheit%20Basel-Stadt%20%28BZG%29.md) | Verordnung über das Bildungszentrum Gesundheit Basel-Stadt | BZG | 1996-01-01 | 2009-12-03 |
 | [427.120](427.120%20Vereinbarung%20zwischen%20den%20Kantonen%20und%20dem%20Schweizerischen%20Roten%20Kreuz%20betreffend%20die%20berufliche%E2%80%A6.md) | Vereinbarung zwischen den Kantonen und dem Schweizerischen Roten Kreuz betreffend die berufliche Ausbildung des Pflegepersonals, des medizinisch-technischen und des medizinisch-therapeutischen Personals |  | 1976-05-20 | 1976-05-20 |
 | [427.150](427.150%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%E2%80%A6%20%28Vertrag%20Gesundheitsberufe%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Abgeltung der Kosten der nicht akademischen Berufsausbildungen im Gesundheitswesen auf Sekundarstufe II und auf Tertiärstufe | Vertrag Gesundheitsberufe | 2005-01-01 | 2005-01-01 |
 | [427.400](427.400%20Vereinbarung%20%C3%BCber%20den%20beruflichen%20Unterricht%20im%20Ausbildungsgang%20Kleinkinderziehung%20auf%E2%80%A6.md) | Vereinbarung über den beruflichen Unterricht im Ausbildungsgang Kleinkinderziehung auf der Sekundarstufe II an der Berufs- und Frauenfachschule Basel |  | 1998-08-01 | 1998-08-01 |
