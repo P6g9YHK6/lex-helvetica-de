@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [153.1](153.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Staatsverwaltung%20%28Organisationsgesetz%2C%20OG%29.md) | Gesetz über die Organisation der Staatsverwaltung | Organisationsgesetz, OG | 2005-01-01 | 2009-05-09 |
+| [153.1](153.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Staatsverwaltung%20%28Organisationsgesetz%2C%20OG%29.md) | Gesetz über die Organisation der Staatsverwaltung | Organisationsgesetz, OG | 2005-01-01 | 2009-12-05 |
 | [153.2](153.2%20Verordnung%20betreffend%20die%20Organisation%20und%20die%20Zust%C3%A4ndigkeiten%E2%80%A6%20%28Organisationsverordnung%2C%20OV%29.md) | Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug | Organisationsverordnung, OV | 2006-01-01 | 2009-08-01 |
 | [153.21](153.21%20Regierungsratsbeschluss%20betreffend%20Direktionswechsel%20von%20Kommissionen%2C%20anderen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes |  | 1999-03-16 | 2007-01-01 |
 | [153.3](153.3%20Delegationsverordnung%20%28DelV%29.md) | Delegationsverordnung | DelV | 2006-01-01 | 2009-07-01 |
