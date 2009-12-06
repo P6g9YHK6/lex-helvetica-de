@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [947.100](947.100%20Gesetz%20%C3%BCber%20das%20Berg-%20und%20Schneesportwesen.md) | Gesetz über das Berg- und Schneesportwesen |  | 2000-12-11 | 2008-01-01 |
-| [947.200](947.200%20Ausf%C3%BChrungsbestimmungen%20zum%20Gesetz%20%C3%BCber%20das%20Berg-%20und%20Schneesportwesen.md) | Ausführungsbestimmungen zum Gesetz über das Berg- und Schneesportwesen |  | 2004-09-09 | 2008-12-05 |
+| [947.200](947.200%20Ausf%C3%BChrungsbestimmungen%20zum%20Gesetz%20%C3%BCber%20das%20Berg-%20und%20Schneesportwesen.md) | Ausführungsbestimmungen zum Gesetz über das Berg- und Schneesportwesen |  | 2004-09-09 | 2009-12-07 ([GR 2009-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2029/pdf_file)) |
