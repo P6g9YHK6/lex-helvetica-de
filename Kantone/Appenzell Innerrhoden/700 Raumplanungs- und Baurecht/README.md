@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Bereiche
 
@@ -30,4 +30,5 @@
 | [700.011](700.011%20Standeskommissionsbeschluss%20%C3%BCber%20Aussenreklamen%20und%20Anschlagstellen.md) | Standeskommissionsbeschluss über Aussenreklamen und Anschlagstellen |  | 2004-08-31 | 2006-10-10 |
 | [700.012](700.012%20Standeskommissionsbeschluss%20%C3%BCber%20Schatzung%20von%20Pistensch%C3%A4den.md) | Standeskommissionsbeschluss über Schatzung von Pistenschäden |  | 2004-08-16 | 2004-08-16 |
 | [700.013](700.013%20Standeskommissionsbeschluss%20%C3%BCber%20die%20vorl%C3%A4ufige%20Anwendung%20der%20%C3%84nderung%20des%20Bundesgesetzes%E2%80%A6.md) | Standeskommissionsbeschluss über die vorläufige Anwendung der Änderung vom 23. März 2007 des Bundesgesetzes über die Raumplanung |  | 2007-09-01 | 2007-09-01 |
+| [700.014](700.014%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Anzahl%20Abstellpl%C3%A4tze%E2%80%A6%20%28StKB%20Abstellpl%C3%A4tze%29.md) | Standeskommissionsbeschluss über die Festlegung der Anzahl Abstellplätze für Motorfahrzeuge bei Bauten mit besonderem Publikumsandrang | StKB Abstellplätze | 2009-12-15 | 2009-12-15 |
 | [700.020](700.020%20Grossratsbeschluss%20%C3%BCber%20die%20Anerkennung%20von%20privatrechtlichen%20Institutionen.md) | Grossratsbeschluss über die Anerkennung von privatrechtlichen Institutionen |  | 2004-10-25 | 2004-10-25 |
