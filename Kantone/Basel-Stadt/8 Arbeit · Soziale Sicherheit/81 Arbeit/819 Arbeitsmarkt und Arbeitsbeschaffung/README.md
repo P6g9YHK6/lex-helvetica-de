@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [819.400](819.400%20Gesetz%20betreffend%20die%20Gew%C3%A4hrung%20von%20Steuerverg%C3%BCtungen%20auf%E2%80%A6%20%28Arbeitsbeschaffungsreservengesetz%29.md) | Gesetz betreffend die Gewährung von Steuervergütungen auf Arbeitsbeschaffungsreserven | Arbeitsbeschaffungsreservengesetz | 2001-01-01 | 2009-01-01 |
-| [819.410](819.410%20Gesetz%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 1989-01-01 | 1989-01-01 |
+| [819.410](819.410%20Gesetz%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 1989-01-01 | 2009-12-29 |
 | [819.500](819.500%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Arbeitsvermittlung.md) | Gesetz betreffend Einführung des Bundesgesetzes über die Arbeitsvermittlung |  | 1983-03-27 | 1983-03-27 |
 | [819.510](819.510%20Verordnung%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20den%20Personalverleih.md) | Verordnung über die Arbeitsvermittlung und den Personalverleih |  | 2000-07-01 | 2000-07-01 |
 | [819.600](819.600%20Verordnung%20%C3%BCber%20die%20Meldepflicht%20der%20Arbeitgeber%20bei%20bevorstehenden%20Entlassungen.md) | Verordnung über die Meldepflicht der Arbeitgeber bei bevorstehenden Entlassungen |  | 1979-04-01 | 1979-04-01 |
