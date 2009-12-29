@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,5 +27,4 @@
 | [350.395](350.395%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%E2%80%A6.md) | Beitritt des Kantons Graubünden zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004 |  | 2007-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.400](350.400%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004 |  | 1989-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.450](350.450%20Verordnung%20%C3%BCber%20die%20Unterbringung%20und%20Betreuung%20der%20Untersuchungsgefangenen.md) | Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen |  | 1995-05-01 | 2007-04-01 |
-| [350.460](350.460%20Verordnung%20%C3%BCber%20den%20Justizvollzug%20im%20Kanton%20Graub%C3%BCnden%20--%20350.510%20%28Justizvollzugsverordnung%29.md) | Verordnung über den Justizvollzug im Kanton Graubünden --> 350.510 | Justizvollzugsverordnung | 1995-06-01 | 2007-01-01 |
 | [350.490](350.490%20Verordnung%20%C3%BCber%20das%20Verwaltungsstrafverfahren%20%28VStV%29.md) | Verordnung über das Verwaltungsstrafverfahren | VStV | 2000-04-01 | 2000-04-01 |
