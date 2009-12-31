@@ -4,7 +4,7 @@ nr: "845"
 title: "Kantonale Tierseuchenverordnung"
 short: "Kantonale Tierseuchenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/845"
-version_date: "2008-02-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2004-04-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 845 Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale Tierseuchenverordnung) 
 
-## vom 14. Dezember 1999* (Stand 1. Februar 2008)
+## vom 14. Dezember 1999* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966[^vom_14_dezember_1999_stand_1_februar_200-1], § 32 des Viehhandelskonkordats vom 13. September 1943[^vom_14_dezember_1999_stand_1_februar_200-2] und auf die §§ 4–6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_14_dezember_1999_stand_1_februar_200-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966[^vom_14_dezember_1999_stand_1_januar_2010-1], § 32 des Viehhandelskonkordats vom 13. September 1943[^vom_14_dezember_1999_stand_1_januar_2010-2] und auf die §§ 4–6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_14_dezember_1999_stand_1_januar_2010-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_14_dezember_1999_stand_1_februar_200-1]: SR 916.40
-[^vom_14_dezember_1999_stand_1_februar_200-2]: SRL Nr. 933. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^vom_14_dezember_1999_stand_1_februar_200-3]: SRL Nr. 847
+[^vom_14_dezember_1999_stand_1_januar_2010-1]: SR 916.40
+[^vom_14_dezember_1999_stand_1_januar_2010-2]: SRL Nr. 933. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^vom_14_dezember_1999_stand_1_januar_2010-3]: SRL Nr. 847
 
 ## I. Organisation
 
@@ -197,7 +197,7 @@ Wasenplätze Wasenplätze zum Vergraben von Tierkörpern müssen den Anforderung
 | a. | Beitrag des Kantons | Fr. 2.– | je Einwohnerin und Einwohner |
 |---|---|---|---|
 | b. | Beitrag der Einwohnergemeinde | Fr. 2.– | je Einwohnerin und Einwohner |
-| c. | Beitrag für Tiere der Rindergattung, | Fr. 4.– | je Tier, Bestand am Stichtag |
+| c. | Beitrag für Tiere der Rindergattung, | Fr. 7.– | je Tier, Bestand am Stichtag[^art_22-2] |
 
 inkl. Büffel, Bisons usw.
 
@@ -215,7 +215,7 @@ den letzten 12 Monaten vor dem Stichtag
 
 | e. | Beitrag für Ziegen ab 12 Monaten | Fr. 2.– | je Tier, Bestand am Stichtag |
 |---|---|---|---|
-| f. | Beitrag für Schafe ab 12 Monaten | Fr. 1.– | je Tier, Bestand am Stichtag |
+| f. | Beitrag für Schafe ab 12 Monaten | Fr. 4.– | je Tier, Bestand am Stichtag[^art_22-3] |
 | g. | Beitrag für Hirsche in Gehegen | Fr. 1.– | je Tier, Bestand am Stichtag |
 | h. | Beitrag für Tiere der Pferdegattung | Fr. 5.– | je Tier, Bestand am Stichtag |
 
@@ -228,18 +228,20 @@ den letzten 12 Monaten vor dem Stichtag
 
 den letzten 12 Monaten vor dem Stichtag
 
-| j. | Beitrag für Lamas und Alpakas | Fr. 2.– | je Tier, Bestand am Stichtag[^art_22-2] |
+| j. | Beitrag für Lamas und Alpakas | Fr. 2.– | je Tier, Bestand am Stichtag[^art_22-4] |
 |---|---|---|---|
 
 <sup>2</sup> Die Beiträge sind am 30. Juni des laufenden Jahres zur Zahlung fällig.
 
 <sup>3</sup> Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen Viehzählung festgesetzt. Beiträge unter Fr. 5.– werden nicht eingezogen.
 
-<sup>4</sup> Wird die Angabe der Tierzahlen anlässlich der ordentlichen Erhebung der Tierzahlen verweigert, werden die Kosten für den dadurch verursachten Zusatzaufwand zur Erhebung der Tierzahlen der Tierhalterin oder dem Tierhalter überbunden.[^art_22-3]
+<sup>4</sup> Wird die Angabe der Tierzahlen anlässlich der ordentlichen Erhebung der Tierzahlen verweigert, werden die Kosten für den dadurch verursachten Zusatzaufwand zur Erhebung der Tierzahlen der Tierhalterin oder dem Tierhalter überbunden.[^art_22-5]
 
 [^art_22-1]: SRL Nr. 847
-[^art_22-2]: Fassung gemäss Änderung vom 29. Juni 2004, in Kraft seit dem 1. Januar 2006 (G 2004 361).
-[^art_22-3]: Gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 534), wurde Absatz 1 neu gefasst und Absatz 4 eingefügt. 
+[^art_22-2]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
+[^art_22-3]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
+[^art_22-4]: Fassung gemäss Änderung vom 29. Juni 2004, in Kraft seit dem 1. Januar 2006 (G 2004 361).
+[^art_22-5]: Gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 534), wurde Absatz 1 neu gefasst und Absatz 4 eingefügt. 
 
 ### § 23 <a id="art-23"></a>
 
@@ -257,12 +259,13 @@ Inkasso Der Veterinärdienst sorgt für den Einzug der Beiträge.
 
 <sup>1</sup> Die Entschädigungen für Tierverluste infolge hoch ansteckender Seuchen werden gemäss der Tierseuchenverordnung vom Bund geleistet. 10
 
-<sup>2</sup> Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes[^art_25-1] gelten folgende Entschädigungen: a. 90% des Schatzungswertes bei Milzbrand, Tollwut, Brucellose, Rickettsiose, Tuberkulose, enzootischer Leukose der Rinder, IBR-IPV, BSE und Traberkrankheit, infektiöser Agalaktie der Schafe und Ziegen, Capriner Arthritis-Enzephalitis (CAE), Aujeszkyscher Krankheit, bösartiger Faulbrut und Sauerbrut der Bienen, b. 80% des Schatzungswertes bei Enzootischer Pneumonie (EP) und Actinobacillose (APP), c. 60% des Schatzungswertes bei Beschälseuche, Encephalomyelitis, infektiöser Anämie oder Rotz und bei den übrigen Seuchen nach Artikel 4 und 5 der Tierseuchenverordnung, soweit dies vorgesehen ist, d. Fr. 300.– zusätzlich zum Schlachterlös bei Boviner Virus-Diarrhoe (BVD). In Härtefällen kann der Kantonstierarzt eine höhere Entschädigung festlegen.[^art_25-2]
+<sup>2</sup> Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes[^art_25-1] gelten folgende Entschädigungen: a. 90% des Schatzungswertes bei Milzbrand, Tollwut, Brucellose, Rickettsiose, Tuberkulose, enzootischer Leukose der Rinder, IBR-IPV, BSE und Traberkrankheit, infektiöser Agalaktie der Schafe und Ziegen, Capriner Arthritis-Enzephalitis (CAE), Aujeszkyscher Krankheit, bösartiger Faulbrut und Sauerbrut der Bienen, b. 80% des Schatzungswertes bei Enzootischer Pneumonie (EP), Actinobacillose (APP) und Blauzungenkrankheit (BT),[^art_25-2] c. 60% des Schatzungswertes bei Beschälseuche, Encephalomyelitis, infektiöser Anämie oder Rotz und bei den übrigen Seuchen nach Artikel 4 und 5 der Tierseuchenverordnung, soweit dies vorgesehen ist, d. Fr. 300.– zusätzlich zum Schlachterlös bei Boviner Virus-Diarrhoe (BVD). In Härtefällen kann der Kantonstierarzt eine höhere Entschädigung festlegen.[^art_25-3]
 
 <sup>3</sup> Entschädigungen werden nicht geleistet oder bei leichtem Verschulden herabgesetzt, wenn eine Geschädigte oder ein Geschädigter die Seuche mitverschuldet, diese nicht oder zu spät gemeldet oder sonstwie die seuchenpolizeilichen Vorschriften und Anordnungen nicht in allen Teilen befolgt hat.
 
 [^art_25-1]: SR 916.40
-[^art_25-2]: Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 1. Februar 2008 (G 2008 22).
+[^art_25-2]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
+[^art_25-3]: Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 1. Februar 2008 (G 2008 22).
 
 ### § 26 <a id="art-26"></a>
 
