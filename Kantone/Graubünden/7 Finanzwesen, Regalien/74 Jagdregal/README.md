@@ -19,5 +19,5 @@
 | [740.300](740.300%20Kantonale%20Hegeverordnung%20%28KHV%29.md) | Kantonale Hegeverordnung | KHV | 1998-10-27 | 2007-06-01 |
 | [740.330](740.330%20Kantonale%20Steinwildverordnung%20%28KStV%29.md) | Kantonale Steinwildverordnung | KStV | 2005-01-01 | 2010-01-01 ([GR 2009-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2095/pdf_file)) |
 | [740.350](740.350%20Kantonale%20Jagdhundeverordnung%20%28JHV%29.md) | Kantonale Jagdhundeverordnung | JHV | 2004-02-15 | 2007-06-01 ([GR 2010-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2122/pdf_file)) |
-| [740.400](740.400%20Dienstverordnung%20f%C3%BCr%20die%20kantonalen%20Jagd-%20und%20Fischereiaufsichtsorgane%20%28DVO%29.md) | Dienstverordnung für die kantonalen Jagd- und Fischereiaufsichtsorgane | DVO | 2002-01-01 | 2007-12-01 |
+| [740.400](740.400%20Dienstverordnung%20f%C3%BCr%20die%20kantonalen%20Jagd-%20und%20Fischereiaufsichtsorgane%20%28DVO%29.md) | Dienstverordnung für die kantonalen Jagd- und Fischereiaufsichtsorgane | DVO | 2002-01-01 | 2010-01-01 ([GR 2009-069](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2098/pdf_file)) |
 | [740.500](740.500%20Reglement%20f%C3%BCr%20die%20Jagdkommission%20%28ReJK%29.md) | Reglement für die Jagdkommission | ReJK | 2005-08-01 | 2005-08-01 |
