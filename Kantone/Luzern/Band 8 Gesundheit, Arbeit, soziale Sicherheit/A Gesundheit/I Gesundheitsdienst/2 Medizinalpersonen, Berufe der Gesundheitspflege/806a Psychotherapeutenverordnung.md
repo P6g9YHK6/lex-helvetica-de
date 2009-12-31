@@ -3,7 +3,7 @@ canton: "LU"
 nr: "806a"
 title: "Psychotherapeutenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/806a"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2013-04-16"
 in_force_since: "2009-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 806a Psychotherapeutenverordnung 
 
-## vom 9. Dezember 2008* (Stand 1. Januar 2009)
+## vom 9. Dezember 2008* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 des Gesundheitsgesetzes vom 13. September 2005[^vom_9_dezember_2008_stand_1_januar_2009-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf § 36 des Gesundheitsgesetzes vom 13. September 2005[^vom_9_dezember_2008_stand_1_januar_2010-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_9_dezember_2008_stand_1_januar_2009-1]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_9_dezember_2008_stand_1_januar_2010-1]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Bewilligungspflicht und -inhalt
 
@@ -54,15 +54,19 @@ Sonderbewilligung während der Ausbildung
 
 <sup>1</sup> Wer die fachlich kontrollierte psychotherapeutische Tätigkeit im Rahmen der speziellen Ausbildung zum Psychotherapeuten oder zur Psychotherapeutin gemäss § 6 Unterabsatz c bereits während des Studiums aufnehmen will, bedarf einer Sonderbewilligung des Kantonsarztes oder der Kantonsärztin.
 
-<sup>2</sup> Die Sonderbewilligung wird für längstens fünf Jahre erteilt. Nach Ablauf dieser Frist bedarf es einer Bewilligung gemäss § 2.
+<sup>2</sup> Die Sonderbewilligung kann auch erteilt werden, wenn die Gesuchstellerin oder der Gesuchsteller die nach § 6 Unterabsatz b erforderliche praktische Weiterbildung nach Studienabschluss noch nicht absolviert hat.[^art_5-1]
+
+<sup>3</sup> Die Sonderbewilligung wird für längstens fünf Jahre erteilt. Nach Ablauf dieser Frist bedarf es einer Bewilligung gemäss § 2.
+
+[^art_5-1]: Eingefügt durch Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 417). Der bisherige Absatz 2 wurde zu Absatz 3. 
 
 ## II. Bewilligungsvoraussetzungen
 
-### 3
+### § 6 <a id="art-6"></a>
 
-#### § 6 <a id="art-6"></a>
+3
 
-psychologischen Fachbereich erbringen; der Kantonsarzt oder die Kantonsärztin entscheidet nach Anhören der Fachkommission, b. eine zusätzliche praktische Weiterbildung nach Studienabschluss von mindestens einem Jahr in direktem und fachlich kontrolliertem Kontakt mit seelisch leidenden Personen; diese praktische Tätigkeit soll den Gesamtbereich psychopathologischer Zustände des Erwachsenen- oder des Kindes- und Jugendalters umfassen; die für diese Ausbildung erforderliche Bewilligung wird dem Praxisinhaber oder der Praxisinhaberin erteilt, und c. eine spezielle Ausbildung zum Psychotherapeuten oder zur Psychotherapeutin; diese muss auf einer wissenschaftlich anerkannten Psychotherapiemethode basieren, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt; die Ausbildung muss die vertiefte Anwendung der gewählten Methode auf die eigene Person sowie auf andere Personen unter fachlicher Kontrolle umfassen; die Fachkommission beurteilt diese Spezialausbildung in qualitativer und quantitativer Hinsicht und berücksichtigt dabei die formulierten Ausbildungsanforderungen der entsprechenden Fachrichtungen.
+a. ein abgeschlossenes Studium an einer schweizerischen oder einer vergleichbaren ausländischen Universität in Psychologie, Heilpädagogik oder Sonderpädagogik als Hauptfach, unter Einschluss der Psychopathologie oder in einer entsprechenden Fächerverbindung; eine Grundausbildung, die von diesen Anforderungen abweicht, kann im Einzelfall anerkannt werden; der Kantonsarzt oder die Kantonsärztin befindet darüber aufgrund der eingereichten Unterlagen; diese müssen den Nachweis einer der Hochschulausbildung vergleichbaren wissenschaftlichen Ausbildung im psychologischen Fachbereich erbringen; der Kantonsarzt oder die Kantonsärztin entscheidet nach Anhören der Fachkommission, b. eine zusätzliche praktische Weiterbildung nach Studienabschluss von mindestens einem Jahr in direktem und fachlich kontrolliertem Kontakt mit seelisch leidenden Personen; diese praktische Tätigkeit soll den Gesamtbereich psychopathologischer Zustände des Erwachsenen- oder des Kindes- und Jugendalters umfassen; die für diese Ausbildung erforderliche Bewilligung wird dem Praxisinhaber oder der Praxisinhaberin erteilt, und c. eine spezielle Ausbildung zum Psychotherapeuten oder zur Psychotherapeutin; diese muss auf einer wissenschaftlich anerkannten Psychotherapiemethode basieren, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt; die Ausbildung muss die vertiefte Anwendung der gewählten Methode auf die eigene Person sowie auf andere Personen unter fachlicher Kontrolle umfassen; die Fachkommission beurteilt diese Spezialausbildung in qualitativer und quantitativer Hinsicht und berücksichtigt dabei die formulierten Ausbildungsanforderungen der entsprechenden Fachrichtungen.
 
 ## III. Bewilligungsverfahren
 
@@ -74,11 +78,11 @@ Bewilligungsgesuch
 
 <sup>2</sup> Hat der Gesuchsteller oder die Gesuchstellerin an ausländischen Institutionen studiert, sind die Lehrpläne und Beschreibungen dieser Institutionen beizubringen. Den Unterlagen, die nicht in einer schweizerischen Amtssprache abgefasst sind, ist eine beglaubigte Übersetzung beizufügen.
 
-<sup>3</sup> Besitzt der Gesuchsteller oder die Gesuchstellerin die Bewilligung eines anderen Kantons, so ist diese beizulegen.
+<sup>3</sup> Besitzt der Gesuchsteller oder die Gesuchstellerin die Bewilligung eines anderen Kantons, so ist diese beizulegen. 4
 
 ### § 8 <a id="art-8"></a>
 
-4
+Entscheid Der Kantonsarzt oder die Kantonsärztin entscheidet über das Gesuch nach Anhören der Fachkommission.
 
 ## IV. Vorschriften über die Berufsausübung
 
@@ -106,13 +110,13 @@ Aufzeichnungen
 
 ## V. Bekanntmachungen
 
-### § 12 <a id="art-12"></a>
-
-Befugnis zu Bekanntmachungen Nichtärztinnen und Nichtärzte dürfen eine psychotherapeutische Tätigkeit nur bekannt machen, wenn sie eine Bewilligung nach dieser Verordnung oder, falls sie in einem anderen Kanton tätig sind, eine dieser Verordnung entsprechende Ausbildung haben.
-
 ### 5
 
+#### § 12 <a id="art-12"></a>
+
 #### § 13 <a id="art-13"></a>
+
+Inhalt der Bekanntmachungen Die Bekanntmachungen müssen den Namen des Psychotherapeuten oder der Psychotherapeutin enthalten. Sie dürfen nicht aufdringlich sein und zu keinen Täuschungen Anlass geben.
 
 ## VI. Vollzugsvorschriften
 
@@ -138,8 +142,12 @@ Strafbestimmungen
 
 ### § 16 <a id="art-16"></a>
 
-Aufhebung eines Erlasses Die Psychotherapeutenverordnung vom 17. Dezember 1985[^art_16-1] wird aufgehoben.
-
-[^art_16-1]: G 1985 215 (SRL Nr. 809)
+6
 
 ### § 17 <a id="art-17"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 9. Dezember 2008
+
+Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Markus Hodel
