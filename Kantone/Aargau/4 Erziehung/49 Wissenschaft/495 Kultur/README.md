@@ -12,7 +12,7 @@
 | [495.200](495.200%20Kulturgesetz%20%28KG%29.md) | Kulturgesetz | KG | 2010-01-01 | 2010-01-01 |
 | [495.211](495.211%20Verordnung%20zum%20Kulturgesetz%20%28VKG%29.md) | Verordnung zum Kulturgesetz | VKG | 2010-01-01 | 2010-01-01 ([AG 2013/1-17](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/478/pdf_file)) |
 | [495.221](495.221%20Gesch%C3%A4ftsreglement%20des%20Aargauer%20Kuratoriums.md) | Geschäftsreglement des Aargauer Kuratoriums |  | 2010-01-01 | 2010-01-01 |
-| [495.223](495.223%20Aargauer%20Kunsthaus%20Benutzungs-%20und%20Geb%C3%BChrenreglement.md) | Aargauer Kunsthaus Benutzungs- und Gebührenreglement |  | 2009-10-23 | 2009-10-23 |
+| [495.223](495.223%20Aargauer%20Kunsthaus%20Benutzungs-%20und%20Geb%C3%BChrenreglement.md) | Aargauer Kunsthaus Benutzungs- und Gebührenreglement |  | 2009-10-23 | 2010-01-01 ([AG 2025/08-17](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1914/pdf_file)) |
 | [495.225](495.225%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Aargauer%20Kantonsbibliothek.md) | Benutzungs- und Gebührenreglement Aargauer Kantonsbibliothek |  | 2009-10-23 | 2010-01-01 |
 | [495.227](495.227%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Hallwyl.md) | Benutzungs- und Gebührenreglement Schloss Hallwyl |  | 2009-10-23 | 2010-01-01 |
 | [495.229](495.229%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Lenzburg.md) | Benutzungs- und Gebührenreglement Schloss Lenzburg |  | 2009-10-23 | 2010-01-01 |
