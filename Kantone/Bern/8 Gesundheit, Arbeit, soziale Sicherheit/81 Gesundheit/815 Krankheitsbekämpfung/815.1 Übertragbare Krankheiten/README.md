@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [815.122](815.122%20Einf%C3%BChrungsverordnung%20zur%20eidgen%C3%B6ssischen%20Epidemiengesetzgebung%20%28EV%20EpG%29.md) | Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung | EV EpG | 1998-01-01 | 2009-01-01 |
+| [815.122](815.122%20Einf%C3%BChrungsverordnung%20zur%20eidgen%C3%B6ssischen%20Epidemiengesetzgebung%20%28EV%20EpG%29.md) | Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung | EV EpG | 1998-01-01 | 2010-01-01 |
 | [815.171](815.171%20Verordnung%20%C3%BCber%20die%20Schwimmb%C3%A4der.md) | Verordnung über die Schwimmbäder |  | 1995-05-01 | 2007-08-01 |
