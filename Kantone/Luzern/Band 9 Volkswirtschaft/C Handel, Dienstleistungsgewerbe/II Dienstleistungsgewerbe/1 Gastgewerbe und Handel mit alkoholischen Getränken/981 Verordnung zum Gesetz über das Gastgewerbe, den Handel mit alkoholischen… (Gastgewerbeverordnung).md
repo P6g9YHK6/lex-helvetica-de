@@ -2,9 +2,9 @@
 canton: "LU"
 nr: "981"
 title: "Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
-short: "Gastgewerbeverordnung, GaV"
+short: "Gastgewerbeverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/981"
-version_date: "2009-09-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1998-01-30"
 in_force_since: "2004-07-01"
@@ -13,40 +13,42 @@ source_format: "pdf"
 
 # Nr. 981 Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) 
 
-## vom 30. Januar 1998* (Stand 1. September 2009)
+## vom 30. Januar 1998* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 des Gastgewerbegesetzes vom 15. September 1997[^vom_30_januar_1998_stand_1_september_200-1], auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf § 36 des Gastgewerbegesetzes vom 15. September 1997[^vom_30_januar_1998_stand_1_januar_2010-1] , auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_30_januar_1998_stand_1_september_200-1]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_30_januar_1998_stand_1_januar_2010-1]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Zuständigkeit
 
 ### § 1 <a id="art-1"></a>
 
-Kantonspolizei[^art_1-1] Die Kantonspolizei ist Bewilligungsinstanz im Sinn des Gesetzes und vollzieht das Gesetz, soweit nicht Aufgaben einer andern Instanz zugewiesen sind. 2
+Luzerner Polizei[^art_1-1] Die Luzerner Polizei ist Bewilligungsinstanz im Sinn des Gesetzes und vollzieht das Gesetz, soweit nicht Aufgaben einer andern Instanz zugewiesen sind.
 
-[^art_1-1]: Gemäss Änderung vom 11. Juni 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 1, 3, 19 und 25 die Bezeichnung «Amt für das Gastgewerbe» durch «Kantonspolizei» ersetzt. 
+[^art_1-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 1, 3, 19, 25 und 27a die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
 ## II. Nachweis gastgewerblicher Kenntnisse und staatliche Prüfung 
 
 ### § 2 Prüfungskommission <a id="art-2"></a>
 
-<sup>1</sup> Für die Durchführung der staatlichen Prüfung gemäss § 11 Absatz 1a des Gesetzes wählt der Regierungsrat auf die Dauer von vier Jahren eine Prüfungskommission mit höchstens 18 Mitgliedern. Die Mitglieder der Kommission amten als Prüfungsexpertinnen und -experten.
+<sup>1</sup> Für die Durchführung der staatlichen Prüfung gemäss § 11 Absatz 1a des Gesetzes wählt der Regierungsrat auf die Dauer von vier Jahren eine Prüfungskommission mit 2
 
-<sup>2</sup> Das Justiz- und Sicherheitsdepartement[^art_2-1] kann bei Bedarf für einzelne Prüfungstage Ersatzexpertinnen und -experten ernennen.
+höchstens 18 Mitgliedern. Die Mitglieder der Kommission amten als Prüfungsexpertinnen und -experten.
 
-<sup>3</sup> Für die Mitglieder der Prüfungskommission gelten sinngemäss die Ausstandsgründe des § 14 des Gesetzes über die Verwaltungsrechtspflege[^art_2-2].
+<sup>2</sup> Das Justiz- und Sicherheitsdepartement[^art_2-1]  kann bei Bedarf für einzelne Prüfungstage Ersatzexpertinnen und -experten ernennen.
+
+<sup>3</sup> Für die Mitglieder der Prüfungskommission gelten sinngemäss die Ausstandsgründe des § 14 des Gesetzes über die Verwaltungsrechtspflege[^art_2-2] .
 
 [^art_2-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden die Bezeichnungen «Volkswirtschaftsdepartement» bzw. «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
 [^art_2-2]: SRL Nr. 40
 
 ### § 3 Anmeldung zur staatlichen Prüfung <a id="art-3"></a>
 
-<sup>1</sup> Die Anmeldung zur staatlichen Prüfung ist mindestens sechs Wochen vor Prüfungsbeginn bei der Kantonspolizei einzureichen.
+<sup>1</sup> Die Anmeldung zur staatlichen Prüfung ist mindestens sechs Wochen vor Prüfungsbeginn bei der Luzerner Polizei einzureichen.
 
 <sup>2</sup> Mit der Anmeldung sind einzureichen: a. ein kurzer Lebenslauf mit Angaben über Alter, Zivilstand, bisherige Ausbildung und Tätigkeit, b. eine Bestätigung über die Handlungsfähigkeit.
 
@@ -62,7 +64,7 @@ Kantonspolizei[^art_1-1] Die Kantonspolizei ist Bewilligungsinstanz im Sinn des 
 
 ### § 5 <a id="art-5"></a>
 
-Prüfungsstoff Die Prüfungskommission legt den Prüfungsstoff für die einzelnen Bereiche des öffentlichen Rechtes gemäss § 10 Absatz 1 des Gesetzes fest. 3
+Prüfungsstoff Die Prüfungskommission legt den Prüfungsstoff für die einzelnen Bereiche des öffentlichen Rechtes gemäss § 10 Absatz 1 des Gesetzes fest.
 
 ### § 6 Ablauf der Prüfung <a id="art-6"></a>
 
@@ -70,7 +72,7 @@ Prüfungsstoff Die Prüfungskommission legt den Prüfungsstoff für die einzelne
 
 <sup>2</sup> Die Prüfungskommission entscheidet, ob in den einzelnen Fächern schriftlich oder mündlich geprüft wird.
 
-<sup>3</sup> Die Prüfungen sind nicht öffentlich und werden in deutscher Sprache abgenommen.
+<sup>3</sup> Die Prüfungen sind nicht öffentlich und werden in deutscher Sprache abgenommen. 3
 
 <sup>4</sup> Bei den mündlichen Prüfungen werden die Kandidaten und Kandidatinnen von einem Mitglied der Prüfungskommission einzeln geprüft.
 
@@ -104,11 +106,13 @@ Eigenschaft der Leistung <sup>Beurteilung</sup>
 
 #### § 8 <a id="art-8"></a>
 
-Bekanntgabe der Prüfungsergebnisse Den Kandidatinnen und Kandidaten wird das Bestehen oder Nichtbestehen der Prüfung durch Entscheid der Prüfungskommission mitgeteilt. 4
+Bekanntgabe der Prüfungsergebnisse Den Kandidatinnen und Kandidaten wird das Bestehen oder Nichtbestehen der Prüfung durch Entscheid der Prüfungskommission mitgeteilt.
 
 #### § 9 Anerkennung anderer Ausweise und Zeugnisse <a id="art-9"></a>
 
-<sup>1</sup> Der Nachweis ausreichender Kenntnisse gilt als erbracht durch a. Ausweise oder Zeugnisse anderer Kantone, wenn diese aufgrund einer Prüfung ausgestellt wurden und alle Bereiche des öffentlichen Rechts gemäss § 10 Absatz 1 des Gesetzes geprüft wurden, b. vom Justiz- und Sicherheitsdepartement[^art_9-1] anerkannte Ausweise oder Zeugnisse gastgewerblicher Fachschulen.
+<sup>1</sup> Der Nachweis ausreichender Kenntnisse gilt als erbracht durch a. Ausweise oder Zeugnisse anderer Kantone, wenn diese aufgrund einer Prüfung ausgestellt wurden und alle Bereiche des öffentlichen Rechts gemäss § 10 Absatz 1 des Gesetzes geprüft wurden, 4
+
+b. vom Justiz- und Sicherheitsdepartement[^art_9-1]  anerkannte Ausweise oder Zeugnisse gastgewerblicher Fachschulen.
 
 <sup>2</sup> In nicht geprüften Bereichen des öffentlichen Rechts gemäss § 10 Absatz 1 des Gesetzes ist für die Anerkennung der Ausweise oder Zeugnisse eine Ergänzungsprüfung zu bestehen.
 
@@ -134,13 +138,13 @@ Bekanntgabe der Prüfungsergebnisse Den Kandidatinnen und Kandidaten wird das Be
 
 ### § 12 <a id="art-12"></a>
 
-Raumgestaltung Wirtschaftsräume sind so zu gestalten, dass sie vom Bewilligungsinhaber oder von der Bewilligungsinhaberin oder vom Personal leicht überblickt und beaufsichtigt werden können. 5
+Raumgestaltung Wirtschaftsräume sind so zu gestalten, dass sie vom Bewilligungsinhaber oder von der Bewilligungsinhaberin oder vom Personal leicht überblickt und beaufsichtigt werden können.
 
 ### § 13 Natürliche Belichtung und natürliche Belüftung <a id="art-13"></a>
 
 <sup>1</sup> Wirtschaftsräume und Küchen müssen in der Regel eine genügende natürliche Belichtung und Belüftung aufweisen.
 
-<sup>2</sup> Ausnahmen sind insbesondere für Räume im Untergeschoss zulässig.
+<sup>2</sup> Ausnahmen sind insbesondere für Räume im Untergeschoss zulässig. 5
 
 ### § 14 Künstliche Belüftung <a id="art-14"></a>
 
@@ -168,11 +172,11 @@ Raumgestaltung Wirtschaftsräume sind so zu gestalten, dass sie vom Bewilligungs
 
 ### § 17 <a id="art-17"></a>
 
-Vorbehalt für bestehende Betriebe Für bewilligungspflichtige Umbauten und Erweiterungen bestehender Betriebe sind die räumlich-technischen Vorschriften anwendbar, soweit deren Befolgung technisch möglich, finanziell zumutbar und zweckmässig ist. 6
+Vorbehalt für bestehende Betriebe Für bewilligungspflichtige Umbauten und Erweiterungen bestehender Betriebe sind die räumlich-technischen Vorschriften anwendbar, soweit deren Befolgung technisch möglich, finanziell zumutbar und zweckmässig ist.
 
 ### § 18 <a id="art-18"></a>
 
-Rechtsverweis Für die räumlich-technischen Voraussetzungen gelten im übrigen die Bestimmungen des kantonalen Planungs- und Baugesetzes[^art_18-1].
+Rechtsverweis Für die räumlich-technischen Voraussetzungen gelten im übrigen die Bestimmungen des kantonalen Planungs- und Baugesetzes[^art_18-1] . 6
 
 [^art_18-1]: SRL Nr. 735
 
@@ -182,7 +186,7 @@ Rechtsverweis Für die räumlich-technischen Voraussetzungen gelten im übrigen 
 
 <sup>1</sup> Werden einzelne Betriebsteile als selbständige Betriebe gemäss § 6 Absatz 1a–d des Gesetzes untervermietet, muss deren Betriebsleiter oder Betriebsleiterin über die persönlichen und fachlichen Voraussetzungen gemäss den §§ 9 und 10 des Gesetzes verfügen.
 
-<sup>2</sup> Werden Nebenräume (Kücheneinrichtungen, Lagerräume, Personalräume usw.) von mehreren Betrieben gemeinsam benützt, sind der Kantonspolizei entsprechende schriftliche Vereinbarungen vorzulegen.
+<sup>2</sup> Werden Nebenräume (Kücheneinrichtungen, Lagerräume, Personalräume usw.) von mehreren Betrieben gemeinsam benützt, sind der Luzerner Polizei entsprechende schriftliche Vereinbarungen vorzulegen.
 
 ### § 20[^art_20-1] <a id="art-20"></a>
 
@@ -198,7 +202,7 @@ Regelmässige Tanz- und Tanzdarbietungsbetriebe Als regelmässige Tanz- und Tanz
 
 ### § 22 <a id="art-22"></a>
 
-Verpflegungsstände Als Verpflegungsstände im Sinn von § 6 Absatz 1d des Gesetzes gelten Betriebe mit einem beschränkten Sortiment und einer nutzbaren Wirtschaftsfläche von höchstens 25 m<sup>2</sup>. 7
+Verpflegungsstände Als Verpflegungsstände im Sinn von § 6 Absatz 1d des Gesetzes gelten Betriebe mit einem beschränkten Sortiment und einer nutzbaren Wirtschaftsfläche von höchstens 25 m<sup>2</sup>.
 
 ## V. Bestimmungen über die Fasnacht
 
@@ -208,7 +212,7 @@ Verpflegungsstände Als Verpflegungsstände im Sinn von § 6 Absatz 1d des Geset
 
 <sup>2</sup> Zunftmeisterabholungen und ähnliche Anlässe mit Maskentragen dürfen von Zünften oder anderen Fasnachtsorganisationen in der Zeit vom 2. Januar bis Güdisdienstag durchgeführt werden.
 
-<sup>3</sup> Fasnachtsumzüge dürfen in der Zeit vom 2. Januar bis Güdisdienstag durchgeführt werden.
+<sup>3</sup> Fasnachtsumzüge dürfen in der Zeit vom 2. Januar bis Güdisdienstag durchgeführt werden. 7
 
 <sup>4</sup> Maskenbälle dürfen vom 2. Januar bis Güdisdienstag und an der Alten Fasnacht durchgeführt werden.
 
@@ -224,19 +228,21 @@ Verpflegungsstände Als Verpflegungsstände im Sinn von § 6 Absatz 1d des Geset
 
 ### § 25 Gesuchseingaben <a id="art-25"></a>
 
-<sup>1</sup> Baugesuche für neue gastgewerbliche Betriebe oder für Umbauten und Erweiterungen sind der zuständigen Gemeinde zur Weiterleitung an die Kantonspolizei einzureichen.[^art_25-1]
+<sup>1</sup> Baugesuche für neue gastgewerbliche Betriebe oder für Umbauten und Erweiterungen sind der zuständigen Gemeinde zur Weiterleitung an die Luzerner Polizei einzureichen.[^art_25-1]
 
-<sup>2</sup> Gesuche um Erteilung einer Bewilligung gemäss § 6 Absätze 1a–d und 2 sowie § 25 Absatz 1 des Gesetzes sind vor Betriebsaufnahme der Kantonspolizei einzureichen.
+<sup>2</sup> Gesuche um Erteilung einer Bewilligung gemäss § 6 Absätze 1a–d und 2 sowie § 25 Absatz 1 des Gesetzes sind vor Betriebsaufnahme der Luzerner Polizei einzureichen.
 
-<sup>3</sup> Gesuche um Erteilung einer Bewilligung für Einzelanlässe gemäss § 6 Absatz 1e des Gesetzes und um Erteilung einer Bewilligung für frühere Öffnungszeiten gemäss § 24 Absatz 2 des Gesetzes sind mindestens drei Wochen vor dem Anlass der Kantonspolizei einzureichen. 8
+<sup>3</sup> Gesuche um Erteilung einer Bewilligung für Einzelanlässe gemäss § 6 Absatz 1e des Gesetzes und um Erteilung einer Bewilligung für frühere Öffnungszeiten gemäss § 24 Absatz 2 des Gesetzes sind mindestens drei Wochen vor dem Anlass der Luzerner Polizei einzureichen.
 
-<sup>4</sup> Alle weiteren Gesuche, einschliesslich Gesuche um Bewilligung besonderer Schliessungszeiten in gastgewerblichen Betrieben, die bereits über eine entsprechende Bewilligung im Sinn von § 25 Absatz 1 des Gesetzes verfügen, sind der Kantonspolizei einzureichen.
+<sup>4</sup> Alle weiteren Gesuche, einschliesslich Gesuche um Bewilligung besonderer Schliessungszeiten in gastgewerblichen Betrieben, die bereits über eine entsprechende Bewilligung im Sinn von § 25 Absatz 1 des Gesetzes verfügen, sind der Luzerner Polizei einzureichen.
 
 [^art_25-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ### § 26 <a id="art-26"></a>
 
-Gesuchsbeilagen Dem Gesuch für die Führung eines gastgewerblichen Betriebs oder eines Getränkehandelbetriebs sind beizulegen: a. Handlungsfähigkeitszeugnis, b. Strafregisterauszug, c. soweit notwendig der Nachweis der gastgewerblichen Kenntnisse gemäss § 11 Absatz 1 des Gesetzes, d. bei Gerantenverhältnissen die schriftliche Bestätigung, dass der Betrieb vom Gesuchsteller oder der Gesuchstellerin persönlich geführt wird.
+Gesuchsbeilagen Dem Gesuch für die Führung eines gastgewerblichen Betriebs oder eines Getränkehandelbetriebs sind beizulegen: a. Handlungsfähigkeitszeugnis, b. Strafregisterauszug, 8
+
+c. soweit notwendig der Nachweis der gastgewerblichen Kenntnisse gemäss § 11 Absatz 1 des Gesetzes, d. bei Gerantenverhältnissen die schriftliche Bestätigung, dass der Betrieb vom Gesuchsteller oder der Gesuchstellerin persönlich geführt wird.
 
 ### § 27 Vernehmlassungen <a id="art-27"></a>
 
@@ -255,9 +261,9 @@ Gesuchsbeilagen Dem Gesuch für die Führung eines gastgewerblichen Betriebs ode
 
 ### § 27a[^art_27a-1] Vorbereitung und Durchführung von Testkäufen <a id="art-27a"></a>
 
-<sup>1</sup> Die Kantonspolizei arbeitet bei der Konzepterarbeitung für Testkäufe sowie bei der Vorbereitung und Durchführung von Testkäufen mit Fachstellen des Jugendschutzes zusammen.
+<sup>1</sup> Die Luzerner Polizei arbeitet bei der Konzepterarbeitung für Testkäufe sowie bei der Vorbereitung und Durchführung von Testkäufen mit Fachstellen des Jugendschutzes zusammen.
 
-<sup>2</sup> Nach der Durchführung von Testkäufen werden die betroffenen Betriebe über das Ergebnis informiert. 9
+<sup>2</sup> Nach der Durchführung von Testkäufen werden die betroffenen Betriebe über das Ergebnis informiert.
 
 [^art_27a-1]: Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
 
@@ -265,11 +271,11 @@ Gesuchsbeilagen Dem Gesuch für die Führung eines gastgewerblichen Betriebs ode
 
 ### § 28 <a id="art-28"></a>
 
-Amtsdauer der bisherigen Wirteprüfungskommission Die nach bisherigem Recht gewählte Wirteprüfungskommission bleibt für die Abnahme allfälliger Nachprüfungen, die nach bisherigem Recht zu absolvieren sind, bis Ende 1998 im Amt.
+Amtsdauer der bisherigen Wirteprüfungskommission Die nach bisherigem Recht gewählte Wirteprüfungskommission bleibt für die Abnahme allfälliger Nachprüfungen, die nach bisherigem Recht zu absolvieren sind, bis Ende 1998 im Amt. 9
 
 ### § 29 <a id="art-29"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Wirtschaftsgesetz vom 30. Dezember 1974[^art_29-1], b. Reglement über die Wirteprüfungen vom 28. Dezember 1981[^art_29-2], c. Verordnung zum Gesetz über das Tanzen und die Fasnacht vom 26. Mai 1987[^art_29-3].
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Wirtschaftsgesetz vom 30. Dezember 1974[^art_29-1] , b. Reglement über die Wirteprüfungen vom 28. Dezember 1981[^art_29-2] , c. Verordnung zum Gesetz über das Tanzen und die Fasnacht vom 26. Mai 1987[^art_29-3] .
 
 [^art_29-1]: VXIII 973 (SRL Nr. 981)
 [^art_29-2]: G 1982 12 (SRL Nr. 982)
@@ -282,3 +288,5 @@ Inkrafttreten Die Verordnung tritt am 15. Februar 1998 in Kraft. Sie ist zu ver�
 Luzern, 30. Januar 1998
 
 Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Viktor Baumeler
+
+\* K 1998 348 und G 1998 45; Abkürzung GaV
