@@ -3,7 +3,7 @@ canton: "LU"
 nr: "833"
 title: "Vollzugsverordnung zum Bundesgesetz über die Betäubungsmittel"
 link: "https://srl.lu.ch/app/de/texts_of_law/833"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2013-12-03"
 in_force_since: "2003-04-30"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 833 Vollzugsverordnung zum Bundesgesetz über die Betäubungsmittel 
 
-## vom 27. Dezember 1976* (Stand 1. Januar 2008)
+## vom 27. Dezember 1976* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-in Vollziehung des Bundesgesetzes über die Betäubungsmittel vom 3. Oktober 1951[^vom_27_dezember_1976_stand_1_januar_2008-1] (BetMG) und der eidgenössischen Vollziehungsverordnung vom 4. März 1952[^vom_27_dezember_1976_stand_1_januar_2008-2] (eidg. VV), gestützt auf § 2 des Gesetzes über das Gesundheitswesen vom 25. Juni 1923[^vom_27_dezember_1976_stand_1_januar_2008-3], auf Antrag des Sanitätsdepartementes,
+in Vollziehung des Bundesgesetzes über die Betäubungsmittel vom 3. Oktober 1951[^vom_27_dezember_1976_stand_1_januar_2010-1] (BetMG) und der eidgenössischen Vollziehungsverordnung vom 4. März 1952[^vom_27_dezember_1976_stand_1_januar_2010-2] (eidg. VV), gestützt auf § 2 des Gesetzes über das Gesundheitswesen vom 25. Juni 1923[^vom_27_dezember_1976_stand_1_januar_2010-3], auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
 
-[^vom_27_dezember_1976_stand_1_januar_2008-1]: SR 812.121
-[^vom_27_dezember_1976_stand_1_januar_2008-2]: SR 812.121.1
-[^vom_27_dezember_1976_stand_1_januar_2008-3]: G X 532
+[^vom_27_dezember_1976_stand_1_januar_2010-1]: SR 812.121
+[^vom_27_dezember_1976_stand_1_januar_2010-2]: SR 812.121.1
+[^vom_27_dezember_1976_stand_1_januar_2010-3]: G X 532
 
 ## I. Zuständigkeit
 
@@ -102,15 +102,16 @@ Lieferscheine Die Apotheker erstellen für sämtliche Lieferungen von Betäubung
 
 [^art_7-1]: Aufgehoben durch Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
 
-### § 8 Gebühren <a id="art-8"></a>
+### § 8[^art_8-1] <a id="art-8"></a>
 
-<sup>1</sup> Es werden folgende Gebühren erhoben: a. für die erstmalige Erteilung einer Bewilligung (Art. 4 und 14 BetMG sowie Art. 7 und 43 eidg. VV) Fr. 150.– bis Fr. 700.–; b. für die Erneuerung einer Bewilligung (Art. 14 eidg. VV) Fr. 50.– bis Fr. 150.–.
+Gebühren Die Höhe der Gebühren für kantonale Bewilligungen, besondere Verfügungen und Kontrollen richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_8-2]. 5
 
-<sup>2</sup> Vorbehalten bleiben Gebühren für besondere Verfügungen und Kontrollen, die im Rahmen der Verordnung über die Gebühren der Staatsverwaltung festgelegt werden (Art. 34 Abs. 3 BetMG). 5
+[^art_8-1]: Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 467).
+[^art_8-2]: SRL Nr. 681
 
-## IV. Strafen[^iv_strafen16-1]
+## IV. Strafen[^iv_strafen18-1]
 
-[^iv_strafen16-1]: Fassung gemäss Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
+[^iv_strafen18-1]: Fassung gemäss Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
 
 ### § 9 Strafbestimmungen <a id="art-9"></a>
 
