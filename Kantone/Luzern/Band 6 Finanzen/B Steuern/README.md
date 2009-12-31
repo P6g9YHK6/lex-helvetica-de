@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Bereiche
 
@@ -17,4 +17,3 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [357](357%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Zentralschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1980-06-09 | 1980-06-09 |
-| [358](358%20Vertrag%20%C3%BCber%20die%20Stadtpolizei%20Luzern.md) | Vertrag über die Stadtpolizei Luzern |  | 2000-04-15 | 2003-07-01 |
