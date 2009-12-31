@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [812.111](812.111%20Verordnung%20%C3%BCber%20den%20Betrieb%20des%20Spitalverbundes%20AR%20%28Betriebsverordnung%29.md) | Verordnung über den Betrieb des Spitalverbundes AR | Betriebsverordnung | 2000-06-08 | 2008-01-01 |
-| [812.111.2](812.111.2%20Verordnung%20%C3%BCber%20die%20privat%C3%A4rztliche%20T%C3%A4tigkeit%20der%20angestellten%20honorarberechtigten%20%C3%84rztinnen%E2%80%A6.md) | Verordnung über die privatärztliche Tätigkeit der angestellten honorarberechtigten Ärztinnen und Ärzte am Spitalverbund Appenzell Ausserrhoden |  | 1998-01-01 | 2008-01-01 |
+| [812.111.2](812.111.2%20Verordnung%20%C3%BCber%20die%20privat%C3%A4rztliche%20T%C3%A4tigkeit%20der%20angestellten%20honorarberechtigten%20%C3%84rztinnen%E2%80%A6.md) | Verordnung über die privatärztliche Tätigkeit der angestellten honorarberechtigten Ärztinnen und Ärzte am Spitalverbund Appenzell Ausserrhoden |  | 1998-01-01 | 2010-01-01 |
 | [812.113](812.113%20Verordnung%20%C3%BCber%20die%20spitalexterne%20Kranken-%20und%20Gesundheitspflege%20%28Spitex-Verordnung%29.md) | Verordnung über die spitalexterne Kranken- und Gesundheitspflege | Spitex-Verordnung | 1994-01-01 | 2008-01-01 |
 | [812.114](812.114%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Pflegeheime%20und%20Pflegeabteilungen.md) | Verordnung über Beiträge an Pflegeheime und Pflegeabteilungen |  | 1997-12-02 | 1997-12-02 |
 | [812.12](812.12%20Gesetz%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%20Appenzell%20A.Rh.%20am%20Ostschweizerischen%20S%C3%A4uglings%E2%80%A6.md) | Gesetz über die Beteiligung des Kantons Appenzell A.Rh. am Ostschweizerischen Säuglings- und Kinderspital in St. Gallen |  | 1962-04-29 | 1962-04-29 |
