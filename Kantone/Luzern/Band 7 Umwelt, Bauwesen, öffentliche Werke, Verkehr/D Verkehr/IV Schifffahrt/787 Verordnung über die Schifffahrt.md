@@ -3,7 +3,7 @@ canton: "LU"
 nr: "787"
 title: "Verordnung über die Schifffahrt"
 link: "https://srl.lu.ch/app/de/texts_of_law/787"
-version_date: "2007-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2011-02-18"
 in_force_since: "2004-04-01"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 787 Verordnung über die Schiffahrt 
 
-## vom 11. Januar 1982* (Stand 1. Januar 2007)
+## vom 11. Januar 1982* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschiffahrt vom 3. Oktober 1975[^vom_11_januar_1982_stand_1_januar_2007-1], auf die Verordnung des Bundesrates über die Schiffahrt auf schweizerischen Gewässern vom 8. November 1978[^vom_11_januar_1982_stand_1_januar_2007-2], auf § 2 des Gesetzes über die Wasserrechte vom 2. März 1875[^vom_11_januar_1982_stand_1_januar_2007-3], auf Antrag des Polizeidepartementes,
+gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschiffahrt vom 3. Oktober 1975[^vom_11_januar_1982_stand_1_januar_2010-1], auf die Verordnung des Bundesrates über die Schiffahrt auf schweizerischen Gewässern vom 8. November 1978[^vom_11_januar_1982_stand_1_januar_2010-2], auf § 2 des Gesetzes über die Wasserrechte vom 2. März 1875[^vom_11_januar_1982_stand_1_januar_2010-3], auf Antrag des Polizeidepartementes,
 
 beschliesst:
 
-[^vom_11_januar_1982_stand_1_januar_2007-1]: SR 747.201
-[^vom_11_januar_1982_stand_1_januar_2007-2]: SR 747.201.1
-[^vom_11_januar_1982_stand_1_januar_2007-3]: G VI 123 und Z III 347
+[^vom_11_januar_1982_stand_1_januar_2010-1]: SR 747.201
+[^vom_11_januar_1982_stand_1_januar_2010-2]: SR 747.201.1
+[^vom_11_januar_1982_stand_1_januar_2010-3]: G VI 123 und Z III 347
 
 ## I. Gemeinsame Bestimmungen
 
@@ -63,8 +63,6 @@ Grundsatz Für jedes auf dem öffentlichen Gewässer eingesetzte immatrikulation
 
 #### § 5 <a id="art-5"></a>
 
-Standplätze
-
 ### Erteilung der Bewilligung
 
 #### § 6 <a id="art-6"></a>
@@ -86,8 +84,6 @@ Standplätze
 #### § 7 <a id="art-7"></a>
 
 Die Bewilligung kann bei missbräuchlicher Benützung und mangelhaftem Unterhalt des Standplatzes, bei Nichtbeachten der Auflagen und Bedingungen oder wenn für den vermieteten Standplatz ein unangemessen hoher Mietzins verlangt wird, jederzeit widerrufen werden.
-
-### Kennzeichnung der Schiffe
 
 #### § 8 <a id="art-8"></a>
 
@@ -129,8 +125,6 @@ Wassern und Anlandnehmen
 
 #### § 13 <a id="art-13"></a>
 
-Badezone
-
 <sup>2</sup> Das Setzen der Bojen erfolgt auf Anordnung des Strassenverkehrsamtes. Die Kosten gehen zu Lasten des Seebadeigentümers.
 
 #### § 14 <a id="art-14"></a>
@@ -155,7 +149,9 @@ Auslösung der Signale
 
 <sup>1</sup> Die Vorsichtsmeldungen und die Sturmwarnung sowie deren Beendigung werden durch die vom Justiz- und Sicherheitsdepartement bezeichnete Einsatzzentrale veranlasst.
 
-<sup>2</sup> Die Weitergabe der Meldungen an die Standorte der Blinkscheinwerfer und an die Seerettungsdienste obliegt der Stadt- und der Kantonspolizei.
+<sup>2</sup> Die Weitergabe der Meldungen an die Standorte der Blinkscheinwerfer und an die Seerettungsdienste obliegt der Luzerner Polizei.[^art_16-1]
+
+[^art_16-1]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 
 ### § 17 <a id="art-17"></a>
 
@@ -163,7 +159,9 @@ Verhalten Bei Vorsichtsmeldung oder Sturmwarnung haben die Schiffsführer die er
 
 ### § 18 <a id="art-18"></a>
 
-Aufgaben des Rettungsdienstes 6
+6
+
+– benachrichtigt die Polizei und unterstützt diese bei Suchaktionen nach ertrunkenen oder vermissten Personen.
 
 ### § 19 <a id="art-19"></a>
 
@@ -191,7 +189,9 @@ Verwahrungsgründe Auf Kosten und Gefahr des Halters nimmt das Strassenverkehrsa
 
 #### § 23 <a id="art-23"></a>
 
-Verfahren
+<sup>3</sup> Der nach Deckung der Verfahrenskosten verbleibende Erlös wird für den Berechtigten bei der Staatskasse hinterlegt. Nach Ablauf von fünf Jahren fällt der Erlös an den Kanton.
+
+<sup>4</sup> Droht unmittelbar Gefahr für den Schiffsverkehr, kann das Strassenverkehrsamt ohne vorgängige Mitteilung an den Halter die notwendigen Massnahmen treffen.
 
 ## 7. Entzug der Ausweise
 
@@ -215,9 +215,7 @@ Führerausweis Der Führerausweis wird in Anwendung der Artikel 18 ff. des Bunde
 
 ### § 26 <a id="art-26"></a>
 
-Gebühren Die Gebühren für Amtshandlungen im Zusammenhang mit dem Vollzug der Schifffahrtsgesetzgebung richten sich nach der Verordnung über die Gebühren der Staatsverwaltung[^art_26-1] und deren Ausführungsbestimmungen.
-
-[^art_26-1]: SRL Nr. 681
+8
 
 ## II. Besondere Bestimmungen
 
@@ -225,7 +223,9 @@ Gebühren Die Gebühren für Amtshandlungen im Zusammenhang mit dem Vollzug der 
 
 ### § 27 <a id="art-27"></a>
 
-8
+Zulassung
+
+<sup>1</sup> Kabinenschiffe mit über 5,5 m Länge oder Schiffe mit Wohn- und Schlafeinrichtungen dürfen nicht eingesetzt werden.
 
 <sup>2</sup> Die Zahl der Schiffe mit Verbrennungsmotoren ist auf 400 begrenzt. Schiffe mit Verbrennungsmotoren, die auf oder am Sempachersee keinen Standplatz haben, dürfen nicht eingesetzt werden.
 
@@ -233,41 +233,33 @@ Gebühren Die Gebühren für Amtshandlungen im Zusammenhang mit dem Vollzug der 
 
 [^art_27-1]: Eingefügt durch Änderung vom 26. September 2003, in Kraft seit dem 1. November 2003 (G 2003 310). 
 
-### Schiffe ohne Standplatz
+### § 28 <a id="art-28"></a>
 
-#### § 28 <a id="art-28"></a>
+Schiffe ohne Standplatz
 
 <sup>1</sup> Motorlose, immatrikulationspflichtige Schiffe ohne Standplatz auf oder am Sempachersee dürfen nur mit einer zusätzlichen Bewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind.
 
 <sup>2</sup> Bei nautischen Veranstaltungen wird die Zulassung für motorlose Schiffe ohne Standplatz in der Veranstaltungsbewilligung geregelt.
 
-### Halterwechsel
+### § 29[^art_29-1] <a id="art-29"></a>
 
-#### § 29[^art_29-1] <a id="art-29"></a>
-
-Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren ist bei einem Halterwechsel nicht übertragbar. Davon ausgenommen ist der Halterwechsel auf Ehegatten oder eingetragene Partner und innerhalb der Verwandtschaft in gerader Linie sowie beim Bootsgewerbe.
+Halterwechsel Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren ist bei einem Halterwechsel nicht übertragbar. Davon ausgenommen ist der Halterwechsel auf Ehegatten oder eingetragene Partner und innerhalb der Verwandtschaft in gerader Linie sowie beim Bootsgewerbe.
 
 [^art_29-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
-### Uferzone
+### 9
 
 #### § 30 <a id="art-30"></a>
 
-<sup>1</sup> Die Vorschriften über die äussere Uferzone gelten über den Uferabstand von 300 m hinaus ebenfalls für den Trichter von Sursee, begrenzt durch die Koordinaten 652100/224500 und 652200/224700.
-
-<sup>2</sup> Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone gestattet.
-
-### Höchstgeschwindigkeit
-
 #### § 31 <a id="art-31"></a>
 
-Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 40 km/h.
-
-### Wasserskifahren
-
-### 9
+Höchstgeschwindigkeit Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 40 km/h.
 
 #### § 32 <a id="art-32"></a>
+
+Wasserskifahren
+
+<sup>1</sup> Die Zahl der Zugschiffe zum Wasserskifahren ist auf 50 begrenzt. Sie bedürfen einer Spezialbewilligung.
 
 <sup>2</sup> Das Wasserskifahren ist nur innerhalb folgender Grenzen gestattet: – Begrenzungslinie seeabwärts: zwischen den Fixpunkten Kirche Nottwil (Koordinaten 653100/220400) und Kirche Eich (Koordinaten 655400/222700); – Begrenzungslinie ca. 1,2 km seeaufwärts: zwischen den Fixpunkten Seite Sempach, Ferienhaus Felber (Koordinaten 656200/221650) und Seite Nottwil, Einmündung des Meienbaches (Ufervorsprung, Koordinaten 654700/219900); – Begrenzungslinie gegen Eich und Nottwil: 300 m Uferabstand.
 
@@ -289,11 +281,11 @@ Uferzone
 
 ### § 34 <a id="art-34"></a>
 
-Sperrzone für Segelbretter Die Verwendung von Segelbrettern ist in der Luzerner Seebucht westlich der Linie von der SGV-Station Seeburg (Koordinaten 668850/210900) bis zur SGV-Station Wagner- Museum (Koordinaten 667750/210500) untersagt.
+10
 
 ### § 34a[^art_34a-1] <a id="art-34a"></a>
 
-Drachensegeln 10
+Drachensegeln Das Drachensegeln ist auf dem luzernischen Gebiet freigegeben, ausgenommen a. in der Luzerner Seebucht nördlich der Linie von der SGV-Station Seeburg (Koordinaten 668850/210900) bis zur SGV-Station Wagner-Museum (Koordinaten 667750/210500); b. in der Horwer Seebucht nördlich der Linie Widenbach (Koordinaten 666180/206240) bis Rüti (Koordinaten 667240/206160).
 
 [^art_34a-1]: Eingefügt durch Änderung vom 19. April 2002, in Kraft seit dem 1. Mai 2002 (G 2002 106).
 
@@ -321,39 +313,39 @@ Schleppangelfischerei Zur Ausübung der Schleppangelfischerei sind Längsfahrten
 
 Schiffe ohne Standplatz Es findet sinngemäss § 35 Anwendung.
 
-### § 39 <a id="art-39"></a>
+### 11
 
-Interkantonale Vereinbarung Im übrigen gelten die Bestimmungen der Interkantonalen Vereinbarung.
+#### § 39 <a id="art-39"></a>
 
 ## 4. Hallwilersee
 
-### 11
+### § 40 <a id="art-40"></a>
 
-#### § 40 <a id="art-40"></a>
+Zulassungsverbot
+
+<sup>1</sup> Nicht zum Verkehr zugelassen werden: a. Schiffe von mehr als 7,5 m Länge oder mehr als 2,5 m Breite oder mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie; b. Amphibienfahrzeuge, Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche Schwimmkörper; c. bewegliche Flosse mit Aufbauten.
 
 <sup>2</sup> Die Höchstmasse gemäss Absatz 1a gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste und für Forschungszwecke und schwimmende Geräte für Arbeiten auf dem Wasser.
 
 <sup>3</sup> Das Strassenverkehrsamt kann beim Vorliegen triftiger Gründe für die Berufsfischer Ausnahmen von diesen Höchstmassen bewilligen.
 
-### Zahlenmässige Beschränkung
+### § 41 <a id="art-41"></a>
 
-#### § 41 <a id="art-41"></a>
+Zahlenmässige Beschränkung
 
 <sup>1</sup> Die Zahl der Schiffe mit Verbrennungsmotoren und der Segelschiffe wird wie folgt begrenzt: a. Schiffe mit Standplatz auf oder am See: 120 Schiffe mit Verbrennungsmotoren, 180 Segelschiffe; b. Schiffe ohne Standplatz auf oder am See: 20 in der Schweiz immatrikulierte Segelschiffe ohne Motor.
 
 <sup>2</sup> Die zahlenmässige Beschränkung gilt nicht für: a. motorlose Segelschiffe ohne Standplatz auf oder am See, die an einer Regatta teilnehmen; b. Schiffe der Bootsbauer und der gewerbsmässigen Händler, die einen Kollektivausweis besitzen; c. Schiffe der Berufsfischer sowie Schiffe für Forschungszwecke und für öffentliche Dienste; d. Ruderboote.
 
-### Saisonbewilligungen
+### § 42 <a id="art-42"></a>
 
-#### § 42 <a id="art-42"></a>
-
-Motorlose Segelschiffe ohne Standplatz auf oder am See dürfen nur mit einer zusätzlichen Saisonbewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind. Die Bewilligung für die erste Saisonhälfte ist gültig bis zum 31. Juli und diejenige für die zweite Saisonhälfte ab 1. August. Bei der Bewilligungserteilung für die zweite Saisonhälfte werden zuerst diejenigen Gesuchsteller berücksichtigt, die für die erste Saisonhälfte keine Bewilligung erhalten haben.
+12
 
 ### Warteliste
 
 #### § 43 <a id="art-43"></a>
 
-12
+Das Strassenverkehrsamt des Kantons Aargau führt nach Ausschöpfung der Kontingente eine Warteliste. Für die Erteilung der Bewilligung ist die Reihenfolge der Anmeldungen massgebend. Eine Bewilligungszusicherung verfällt, wenn der an die Reihe kommende Gesuchsteller nicht innert sechs Monaten ein Schiff immatrikuliert.
 
 ### Zuteilung der Kennzeichen
 
@@ -384,19 +376,13 @@ Es werden folgende Kennzeichen zugeteilt: – LU 8000–8199 Schiffe mit Maschin
 
 <sup>3</sup> Das Fahren mit Wasserski ist untersagt.
 
-### Einsetzen und Verwenden von Segelbrettern
+### 13
 
 #### § 47 <a id="art-47"></a>
 
-<sup>1</sup> Segelbretter dürfen nicht in öffentlichen Badeanlagen eingesetzt werden.
-
-<sup>2</sup> Die Verwendung von Segelbrettern im Umkreis von 150 m um die Landungsanlagen der Schiffahrtsgesellschaft ist verboten, wenn deren Schiffe anlegen oder auslaufen.
-
-### Schleppangelfischerei
-
-### 13
-
 #### § 48 <a id="art-48"></a>
+
+Schleppangelfischerei Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone gestattet.
 
 #### § 49 <a id="art-49"></a>
 
@@ -416,7 +402,9 @@ Verwendung von Modellschiffen und Modellflugzeugen Der rennmässige Betrieb mit 
 
 ### § 51 <a id="art-51"></a>
 
-Aufhebung bisherigen Rechts 14
+14
+
+f. Verordnung über die Schiffahrt auf dem luzernischen Teil des Zugersees vom 29. März 1976<sup>24</sup>; g. Verordnung über einschränkende Massnahmen für die Schiffahrt auf dem Hallwilersee vom 23. März 1981<sup>25</sup>.
 
 ### § 52 <a id="art-52"></a>
 
@@ -425,3 +413,7 @@ Inkrafttreten Diese Verordnung tritt rückwirkend auf den 1. Januar 1982 in Kraf
 Luzern, 11. Januar 1982
 
 Im Namen des Regierungsrates Der Schultheiss: Gut Der Staatsschreiber: Schwegler
+
+<sup>24</sup> <sup>G 1976 54</sup>
+
+<sup>25</sup> <sup>G 1981 31</sup>
