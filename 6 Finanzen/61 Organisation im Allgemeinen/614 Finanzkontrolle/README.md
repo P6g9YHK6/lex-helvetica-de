@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [614.0](614.0%20Bundesgesetz%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Finanzkontrolle%20%28Finanzkontrollgesetz%2C%20FKG%29.md) | Bundesgesetz vom 28. Juni 1967 über die Eidgenössische Finanzkontrolle (Finanzkontrollgesetz, FKG) | FKG | 1968-01-01 | 2009-01-01 ([AS 2008 5207](https://fedlex.data.admin.ch/eli/oc/2008/736)) |
+| [614.0](614.0%20Bundesgesetz%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Finanzkontrolle%20%28Finanzkontrollgesetz%2C%20FKG%29.md) | Bundesgesetz vom 28. Juni 1967 über die Eidgenössische Finanzkontrolle (Finanzkontrollgesetz, FKG) | FKG | 1968-01-01 | 2010-01-01 ([AS 2009 5203](https://fedlex.data.admin.ch/eli/oc/2009/615)) |
