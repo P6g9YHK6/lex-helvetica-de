@@ -26,4 +26,4 @@
 | [772.600](772.600%20Verordnung%20betreffend%20die%20Abgabe%20von%20Fernw%C3%A4rme.md) | Verordnung betreffend die Abgabe von Fernwärme |  | 1996-01-01 | 2010-01-01 |
 | [772.630](772.630%20Verordnung%20betreffend%20Fernw%C3%A4rmetarife.md) | Verordnung betreffend Fernwärmetarife |  | 2005-10-01 | 2010-01-01 |
 | [772.800](772.800%20Verordnung%20betreffend%20die%20Abgabe%20von%20Trinkwasser.md) | Verordnung betreffend die Abgabe von Trinkwasser |  | 1996-03-21 | 2010-01-01 |
-| [772.830](772.830%20Verordnung%20betreffend%20Wassertarife.md) | Verordnung betreffend Wassertarife |  | 1995-01-01 | 2009-07-01 |
+| [772.830](772.830%20Verordnung%20betreffend%20Wassertarife.md) | Verordnung betreffend Wassertarife |  | 1995-01-01 | 2010-01-01 |
