@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [223.1](223.1%20Verordnung%20%C3%BCber%20das%20Handelsregister.md) | Verordnung über das Handelsregister |  | 1998-06-30 | 1998-06-30 |
+| [223.1](223.1%20Verordnung%20%C3%BCber%20das%20Handelsregister.md) | Verordnung über das Handelsregister |  | 1998-06-30 | 2010-01-01 |
