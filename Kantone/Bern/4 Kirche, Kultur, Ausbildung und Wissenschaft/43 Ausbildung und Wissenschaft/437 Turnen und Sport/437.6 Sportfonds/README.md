@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [437.63](437.63%20Sportfondsverordnung%20%28SpfV%29.md) | Sportfondsverordnung | SpfV | 2006-01-01 | 2006-01-01 |
+| [437.63](437.63%20Sportfondsverordnung%20%28SpfV%29.md) | Sportfondsverordnung | SpfV | 2006-01-01 | 2010-01-01 |
