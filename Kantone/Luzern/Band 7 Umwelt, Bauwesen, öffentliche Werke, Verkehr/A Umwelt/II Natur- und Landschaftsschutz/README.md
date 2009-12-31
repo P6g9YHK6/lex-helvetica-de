@@ -49,6 +49,6 @@
 | [714a](714a%20Verordnung%20zum%20Schutze%20des%20Hangmoors%20im%20Gitzitobel%2C%20Gemeinde%20Schongau.md) | Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau |  | 2004-04-01 | 2010-01-01 |
 | [714b](714b%20Verordnung%20zum%20Schutze%20des%20Wauwilermooses.md) | Verordnung zum Schutze des Wauwilermooses |  | 2004-04-01 | 2010-01-01 |
 | [714c](714c%20Verordnung%20zum%20Schutze%20der%20Chestenenweid%20in%20der%20Gemeinde%20Weggis.md) | Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis |  | 2004-04-01 | 2010-01-01 |
-| [715c](715c%20Verordnung%20zum%20Schutz%20der%20Pilze.md) | Verordnung zum Schutz der Pilze |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
+| [715c](715c%20Verordnung%20zum%20Schutz%20der%20Pilze.md) | Verordnung zum Schutz der Pilze |  | 2004-04-01 | 2010-01-01 |
 | [716a](716a%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Rigigebiet.md) | Verordnung über den Pflanzenschutz im Rigigebiet |  | 2004-04-01 | 2008-01-01 ([LU 2007-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
 | [777a](777a%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zum%20Erlass%20von%20Verkehrsanordnungen.md) | Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen |  | 2006-10-01 | 2010-01-01 |
