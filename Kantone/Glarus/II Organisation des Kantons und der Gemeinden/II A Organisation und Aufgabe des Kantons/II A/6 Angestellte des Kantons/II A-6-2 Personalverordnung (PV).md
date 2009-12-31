@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2007-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -81,7 +81,7 @@ Kanton Glarus
 
 ### Art. 15 Mehrstunden 1 Die über die wöchentliche Normalarbeitszeit hinaus geleistete Arbeitszeit wird als Mehrstundenarbeit bezeichnet. 2 Mitarbeiterinnen und Mitarbeiter können angewiesen werden, Mehrstunden zu leisten. 3 Geleistete Mehrstunden sind mit Freizeit von gleicher Dauer zu kompensieren. Ist eine Kompensation mit Freizeit nicht möglich, kann beim Regierungsrat oder der Verwaltungskommission der Gerichte für angeordnete oder nachträglich bewilligte Mehrstunden jeweils auf Jahresende eine Entschädigung beantragt werden. 4 Eine allfällige Entschädigung entspricht dem Stundenansatz der Einreihung gemäss Besoldungsverordnung[^art_15-1] (ohne Zuschlag); es kann auch eine <a id="art-15"></a>
 
-[^art_15-1]: GS II C/2/1, ab 1. Januar 2008 Lohnverordnung, GS II C/1/1 1.7. 2008–33
+[^art_15-1]: GS II C/2/1, ab 1. Januar 2008 Lohnverordnung, GS II C/1/1 7.1. 2010–35
 
 ## Pauschalvergütung beschlossen werden. 5 Soweit die Vorschriften des Arbeitszeitreglements zu beachten sind, werden geleistete Mehrstunden dem Gleitzeitsaldo angerechnet.
 
@@ -89,7 +89,7 @@ Kanton Glarus
 
 ## IV. Zusätzliche Entschädigungen, Spesen
 
-### Art. 16 Grundsatz 1 Bei dienstlichen Verrichtungen haben Mitarbeiterinnen und Mitarbeiter Anspruch auf Entschädigung der effektiven Reise-, Verpflegungs- und Übernachtungsspesen sowie auf Ersatz weiterer geschäftlich begründeter Auslagen. 2 Die Auslagen müssen grundsätzlich nachgewiesen werden; eine Vergütung kann nur geltend gemacht werden, wenn Kosten angefallen sind. 3 Aus Gründen der Praktikabilität und des administrativen Aufwandes können Verpflegungskosten pauschal vergütet werden. <a id="art-16"></a>
+### Art. 16* Grundsatz 1 Bei dienstlichen Verrichtungen haben Mitarbeiterinnen und Mitarbeiter Anspruch auf Entschädigung der effektiven Reise-, Verpflegungs- und Übernachtungsspesen sowie auf Ersatz weiterer geschäftlich begründeter Auslagen. 2 Die Auslagen müssen grundsätzlich nachgewiesen werden; eine Vergütung kann nur geltend gemacht werden, wenn Kosten angefallen sind. 3 Auslagen mit überwiegend nicht dienstlichem Charakter, wie Kosten für Geschenke (z. B. Geburtstag), Pausenverpflegung (z. B. Kaffee) und dergleichen, können nicht geltend gemacht werden. 4 Aus Gründen der Praktikabilität und des administrativen Aufwandes können Verpflegungskosten pauschal vergütet werden. <a id="art-16"></a>
 
 ### Art. 17 Verpflegungspauschale Für jede auswärts eingenommene Hauptmahlzeit (Mittag- und/oder Nachtessen) kann eine Verpflegungspauschale von 25 Franken geltend gemacht werden. <a id="art-17"></a>
 
@@ -97,9 +97,9 @@ Kanton Glarus
 
 ### Art. 19 Übernachtung Für Übernachtungen inklusive Morgenessen werden die effektiven Auslagen vergütet, soweit sich diese in angemessenem Rahmen halten. <a id="art-19"></a>
 
-### Art. 20 Auslandreise Bei Reisen ins Ausland können die tatsächlichen Auslagen verrechnet werden, sofern nicht ein besonderer Tagesansatz festgelegt wird. <a id="art-20"></a>
-
 ## II A/6/2
+
+### Art. 20 Auslandreise Bei Reisen ins Ausland können die tatsächlichen Auslagen verrechnet werden, sofern nicht ein besonderer Tagesansatz festgelegt wird. <a id="art-20"></a>
 
 ### Art. 21 Spesenrechnung Die Spesenrechnungen sind vierteljährlich auf einem besonderen Formular dem Personaldienst einzureichen. <a id="art-21"></a>
 
@@ -107,9 +107,11 @@ Kanton Glarus
 
 ### Art. 22 Arbeitsverhinderung 1 Krankheit, Unfall oder sonstige Arbeitsverhinderung ist der vorgesetzten Stelle zu melden. Bei Abwesenheit von mehr als drei Tagen infolge Krankheit, Unfalls oder Schwangerschaft ist der vorgesetzten Stelle unaufgefordert ein Arztzeugnis zuzustellen. 2 Das Arztzeugnis soll sich zur Ursache (Krankheit oder Unfall), zum Grad und zur voraussichtlichen Dauer der Arbeitsunfähigkeit äussern. 3 Die vorgesetzte Stelle ist fortlaufend über die voraussichtliche Wiederaufnahme der Arbeit zu orientieren und über die definitive Arbeitsaufnahme in Kenntnis zu setzen. Sie sorgt dafür, dass die Meldekarte für den Erwerbsersatz oder der Unfallschein an den Personaldienst weitergeleitet wird. 4 Allfällige Leistungen für Lohnersatz aus Kranken- oder anderen Sozialversicherungen oder von haftpflichtigen Dritten sowie Einkünfte aus einem Ersatzerwerb werden angerechnet bzw. fallen für die Dauer der Lohnfortzahlung dem Arbeitgeber zu. <a id="art-22"></a>
 
-### Art. 23 Lohnfortzahlung bei Krankheit oder Unfall 1 Bei fortdauernder Arbeitsunfähigkeit nach Ablauf eines Jahres kann 80 Prozent des Lohnes für längstens weitere zwölf Monate zur Auszahlung gelangen. Der Arbeitgeber tritt im Rahmen der Lohnfortzahlung in die Ansprüche der Mitarbeiterin oder des Mitarbeiters gegenüber haftpflichtigen Dritten und der Sozialversicherungen ein und ist berechtigt, diese insbesondere bei den Sozialversicherungsträgern selbstständig und direkt geltend zu machen. 2 Bei Mitarbeiterinnen oder Mitarbeitern, die infolge Krankheit oder Unfalls ihre Stelle nicht antreten können, wird der volle Lohn bis auf die Dauer eines Monats ausgerichtet. 3 Bei wechselndem Beschäftigungsgrad ist für die Berechnung der in den letzten sechs Monaten bezogene Lohn massgebend. <a id="art-23"></a>
+### Art. 23 Lohnfortzahlung bei Krankheit oder Unfall 1 Bei fortdauernder Arbeitsunfähigkeit nach Ablauf eines Jahres kann 80 Prozent des Lohnes für längstens weitere zwölf Monate zur Auszahlung gelangen. Der Arbeitgeber tritt im Rahmen der Lohnfortzahlung in die Ansprüche der Mitarbeiterin oder des Mitarbeiters gegenüber haftpflichtigen Dritten und der Sozialversicherungen ein und ist berechtigt, diese insbesondere bei den Sozialversicherungsträgern selbstständig und direkt geltend zu machen. 2 Bei Mitarbeiterinnen oder Mitarbeitern, die infolge Krankheit oder Unfalls ihre Stelle nicht antreten können, wird der volle Lohn bis auf die Dauer eines Monats ausgerichtet. <a id="art-23"></a>
 
 ## II A/6/2
+
+## 3 Bei wechselndem Beschäftigungsgrad ist für die Berechnung der in den letzten sechs Monaten bezogene Lohn massgebend.
 
 ### Art. 24 Lohnfortzahlung bei Mutterschaft 1 Bei Mutterschaft wird, sofern das Arbeitsverhältnis bei der Niederkunft noch besteht und solange es andauert, ab der Niederkunft folgender bezahlter Urlaub gewährt: a. vom ersten bis zum Ende des zwölften Dienstmonats zehn Wochen; b. ab dem zweiten Dienstjahr 14 Wochen. 2 Für die restliche Anspruchsdauer einer Entschädigung gemäss Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung. <a id="art-24"></a>
 
