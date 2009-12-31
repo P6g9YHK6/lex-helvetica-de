@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [641.201.31](641.201.31%20Verordnung%20des%20EFD%20%C3%BCber%20die%20steuerbefreite%20Einfuhr%20von%20Gegenst%C3%A4nden%20in%20kleinen%20Mengen%E2%80%A6.md) | Verordnung des EFD vom 4. April 2007 über die steuerbefreite Einfuhr von Gegenständen in kleinen Mengen, von unbedeutendem Wert oder mit geringfügigem Steuerbetrag |  | 2007-05-01 | 2007-05-01 ([AS 2007 1797](https://fedlex.data.admin.ch/eli/oc/2007/260)) |
-| [641.201.41](641.201.41%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Steuerbefreiung%20von%20Inlandlieferungen%20von%20Privatgegenst%C3%A4nden%20zwecks%E2%80%A6.md) | Verordnung des EFD vom 4. April 2007 über die Steuerbefreiung von Inlandlieferungen von Privatgegenständen zwecks Ausfuhr im Reiseverkehr |  | 2007-05-01 | 2007-05-01 ([AS 2007 1799](https://fedlex.data.admin.ch/eli/oc/2007/261)) |
 | [641.201.49](641.201.49%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Verzugs-%20und%20Verg%C3%BCtungszinss%C3%A4tze.md) | Verordnung des EFD vom 4. April 2007 über die Verzugs- und Vergütungszinssätze |  | 2007-05-01 | 2007-05-01 ([AS 2007 1801](https://fedlex.data.admin.ch/eli/oc/2007/262)) |
 | [641.201.511](641.201.511%20Verordnung%20des%20EFD%20%C3%BCber%20elektronische%20Daten%20und%20Informationen%20%28ElDI-V%29.md) | Verordnung des EFD vom 11. Dezember 2009 über elektronische Daten und Informationen (ElDI-V) | ElDI-V | 2010-01-01 | 2010-01-01 ([AS 2009 6803](https://fedlex.data.admin.ch/eli/oc/2009/829)) |
 | [641.201.511.1](641.201.511.1%20Verordnung%20der%20ESTV%20%C3%BCber%20Zertifizierungsdienste%20im%20Bereich%20der%20ElDI-V.md) | Verordnung der ESTV vom 14. Dezember 2009 über Zertifizierungsdienste im Bereich der ElDI-V |  | 2010-01-01 | 2010-01-01 ([AS 2009 6811](https://fedlex.data.admin.ch/eli/oc/2009/830)) |
