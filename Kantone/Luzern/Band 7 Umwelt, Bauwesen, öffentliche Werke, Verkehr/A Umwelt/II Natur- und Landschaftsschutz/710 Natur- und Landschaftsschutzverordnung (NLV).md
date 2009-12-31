@@ -4,7 +4,7 @@ nr: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 short: "NLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/710"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1991-06-04"
 in_force_since: "2004-04-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 710 Natur- und Landschaftsschutzverordnung 
 
-## vom 4. Juni 1991* (Stand 1. Januar 2008)
+## vom 4. Juni 1991* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 55 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_4_juni_1991_stand_1_januar_2008-1], auf Antrag des Justizdepartementes,
+gestützt auf § 55 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_4_juni_1991_stand_1_januar_2010-1] , auf Antrag des Justizdepartementes,
 
 beschliesst:
 
-[^vom_4_juni_1991_stand_1_januar_2008-1]: SRL Nr. 709a
+[^vom_4_juni_1991_stand_1_januar_2010-1]: SRL Nr. 709a
 
 ## I. Zuständigkeit[^i_zuständigkeit2-1]
 
@@ -29,16 +29,17 @@ beschliesst:
 
 ### § 1[^art_1-1] <a id="art-1"></a>
 
-<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement a. ist das zuständige Departement nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990[^art_1-2], b. handelt als Instruktionsinstanz, wenn der Regierungsrat über kantonale Schutzverordnungen entscheidet.
+<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement a. ist das zuständige Departement nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990[^art_1-2] , b. handelt als Instruktionsinstanz, wenn der Regierungsrat über kantonale Schutzverordnungen entscheidet.
 
-<sup>2</sup> Die Dienststelle Umwelt und Energie nimmt die im Gesetz über den Natur- und Landschaftsschutz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr. 2
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald nimmt die im Gesetz über den Natur- und Landschaftsschutz der zuständigen Dienstelle übertragenen Aufgaben und Befugnisse wahr.[^art_1-3] 2
 
 [^art_1-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_1-2]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-3]: Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
 
-## II. Ersatzabgaben[^ii_ersatzabgaben5-1]
+## II. Ersatzabgaben[^ii_ersatzabgaben6-1]
 
-[^ii_ersatzabgaben5-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^ii_ersatzabgaben6-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
 ### § 1a[^art_1a-1] <a id="art-1a"></a>
 
@@ -56,21 +57,21 @@ Festlegung Die Höhe der Ersatzabgabe im Sinn von § 30 des Gesetzes über den N
 
 ## III. Beiträge
 
-### 1. Pflegebeiträge und Abgeltungen[^1_pflegebeiträge_und_abgeltungen7-1]
+### 1. Pflegebeiträge und Abgeltungen[^1_pflegebeiträge_und_abgeltungen8-1]
 
-[^1_pflegebeiträge_und_abgeltungen7-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
+[^1_pflegebeiträge_und_abgeltungen8-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
 
 #### § 3 Ausrichtung der Beiträge <a id="art-3"></a>
 
 <sup>1</sup> Pflegebeiträge und Abgeltungen werden aufgrund von Verträgen oder, wenn die gesetzlichen Voraussetzungen erfüllt sind, auf Gesuch hin ausgerichtet.[^art_3-1]
 
-<sup>2</sup> Gesuche sind mit den erforderlichen Unterlagen an die Gemeinde oder die Dienststelle Umwelt und Energie zu richten.[^art_3-2]
+<sup>2</sup> Gesuche sind mit den erforderlichen Unterlagen an die Gemeinde oder die Dienststelle Landwirtschaft und Wald zu richten.[^art_3-2]
 
-<sup>3</sup> Kommt mit dem Gesuchsteller keine vertragliche Regelung zustande, erlässt bei Objekten von nationaler oder regionaler Bedeutung die Dienststelle Umwelt und Energie, bei Objekten von lokaler Bedeutung die Gemeinde eine Verfügung.[^art_3-3] 3
+<sup>3</sup> Kommt mit dem Gesuchsteller keine vertragliche Regelung zustande, erlässt bei Objekten von nationaler oder regionaler Bedeutung die Dienststelle Landwirtschaft und Wald, bei Objekten von lokaler Bedeutung die Gemeinde eine Verfügung.[^art_3-3] 3
 
 [^art_3-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
-[^art_3-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-[^art_3-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_3-2]: Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
+[^art_3-3]: Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
 
 #### § 4[^art_4-1] <a id="art-4"></a>
 
@@ -86,12 +87,12 @@ Auflagen und Bedingungen Pflegebeiträge und Abgeltungen können mit Auflagen un
 
 #### § 7[^art_7-1] Meldung und Auszahlung <a id="art-7"></a>
 
-<sup>1</sup> Die beitragsberechtigten Vertragspartner haben der Dienststelle Umwelt und Energie die Erfüllung der vertraglichen Bestimmungen zu melden.[^art_7-2]
+<sup>1</sup> Die beitragsberechtigten Vertragspartner haben der Dienststelle Landwirtschaft und Wald die Erfüllung der vertraglichen Bestimmungen zu melden.[^art_7-2]
 
 <sup>2</sup> Wiederkehrende Pflegebeiträge und Abgeltungen werden am Jahresende ausbezahlt.
 
 [^art_7-1]: Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
-[^art_7-2]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^art_7-2]: Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
 
 #### § 8 <a id="art-8"></a>
 
@@ -122,21 +123,18 @@ Arbeitsgang <sup>maschinelle Bewirtschaftung</sup>
 
 <sup>2</sup> Es können folgende Zuschläge pro Are ausgerichtet werden:
 
-| a. für Kleinparzellen | von   5 bis 15 Aren | Fr. 4.– |
-|---|---|---|
+| a. | für Kleinparzellen | von   5 bis 15 Aren | Fr. 4.– |
+|---|---|---|---|
 | von 16 bis 30 Aren | Fr. 2.– |
 | von 31 bis 50 Aren | Fr. 1.– |
-
-b. für besonders schwierige Verhältnisse:
-
-| a. bucklige Oberfläche | teilweise | Fr. 1.– |
-|---|---|---|
+| b. | für besonders schwierige Verhältnisse: |
+| a. | bucklige Oberfläche | teilweise | Fr. 1.– |
 | extrem | Fr. 2.– |
-| b. Verbuschung, Gräben, andere Hindernisse | teilweise | Fr. 1.– |
+| b. | Verbuschung, Gräben, andere Hindernisse | teilweise | Fr. 1.– |
 | extrem | Fr. 2.– |
-| c. Nässe | teilweise | Fr. 1.– |
+| c. | Nässe | teilweise | Fr. 1.– |
 | extrem | Fr. 2.– |
-| d. Zufahrt | erschwert | Fr. 1.– |
+| d. | Zufahrt | erschwert | Fr. 1.– |
 | nicht möglich | Fr. 2.– |
 
 <sup>3</sup> …[^art_11-2]
@@ -221,22 +219,22 @@ Grundsatz Die Zusicherung von Beiträgen nach § 34 des Gesetzes über den Natur
 
 #### § 17[^art_17-1] <a id="art-17"></a>
 
-Gesuch Beitragsgesuche sind mit den erforderlichen Unterlagen der Dienststelle Umwelt und Energie einzureichen.
+Gesuch Beitragsgesuche sind mit den erforderlichen Unterlagen der Dienststelle Landwirtschaft und Wald einzureichen.
 
 …[^art_17-2]
 
-[^art_17-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^art_17-1]: Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
 [^art_17-2]: Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurden der Zwischentitel «IV. Kostentragung» sowie die §§ 18–21 aufgehoben. 
 
-## §§ 18–21[^18_2127-1]
+## §§ 18–21[^18_2128-1]
 
-[^18_2127-1]: Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurden der Zwischentitel «IV. Kostentragung» sowie die §§ 18–21 aufgehoben. 
+[^18_2128-1]: Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurden der Zwischentitel «IV. Kostentragung» sowie die §§ 18–21 aufgehoben. 
 
 ## V. Schlussbestimmungen
 
 ### § 22 <a id="art-22"></a>
 
-Aufhebung eines Erlasses Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965[^art_22-1] wird aufgehoben. 7
+Aufhebung eines Erlasses Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965[^art_22-1]  wird aufgehoben. 7
 
 [^art_22-1]: V XVI 1032 (SRL Nr. 710)
 
@@ -248,6 +246,6 @@ Luzern, 4. Juni 1991
 
 Im Namen des Regierungsrates Statthalter: Brigitte Mürner Staatsschreiber: Viktor Baumeler
 
-\* K 1991 1409 und G 1991 137. Fassung des Titels gemäss Änderung vom 30. November 2007, in
+\* K 1991 1409 und G 1991 137; Abkürzung NLV. Fassung des Titels gemäss Änderung vom 30. No-
 
-<sup>20</sup> Der Zwischentitel «3. Abgeltung von Mindererträgen» wurde gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), aufgehoben. 
+<sup>21</sup> Der Zwischentitel «3. Abgeltung von Mindererträgen» wurde gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), aufgehoben. 
