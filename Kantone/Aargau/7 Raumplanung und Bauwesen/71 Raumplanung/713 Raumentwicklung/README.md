@@ -15,4 +15,4 @@
 | [713.125](713.125%20Verordnung%20%C3%BCber%20die%20von%20der%20Abteilung%20f%C3%BCr%20Baubewilligungen%20des%20Departements%20Bau%2C%20Verkehr%E2%80%A6%20%28GebV%20AfB%29.md) | Verordnung über die von der Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt zu erhebenden Gebühren | GebV AfB | 2005-09-01 | 2005-09-01 |
 | [713.130](713.130%20Grossratsbeschluss%20%C3%BCber%20den%20kantonalen%20Richtplan.md) | Grossratsbeschluss über den kantonalen Richtplan |  | 1997-02-17 | 2009-08-24 |
 | [713.150](713.150%20Grossratsbeschluss%20%C3%BCber%20den%20kantonalen%20Nutzungsplan%20Durchgangsplatz%20Augsterstich%20%28Gemeinde%20Kaiseraugst%29.md) | Grossratsbeschluss über den kantonalen Nutzungsplan Durchgangsplatz Augsterstich | Gemeinde Kaiseraugst | 2003-12-11 | 2003-12-11 |
-| [713.510](713.510%20Dekret%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Raumplanung.md) | Dekret über die Beiträge an die Raumplanung |  | 2000-01-01 | 2000-01-01 |
+| [713.510](713.510%20Dekret%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Raumplanung.md) | Dekret über die Beiträge an die Raumplanung |  | 2000-01-01 | 2010-01-01 |
