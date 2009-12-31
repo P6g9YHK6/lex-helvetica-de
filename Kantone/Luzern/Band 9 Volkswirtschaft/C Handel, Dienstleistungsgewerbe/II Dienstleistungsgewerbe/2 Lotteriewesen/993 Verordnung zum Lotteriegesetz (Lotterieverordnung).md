@@ -4,7 +4,7 @@ nr: "993"
 title: "Verordnung zum Lotteriegesetz"
 short: "Lotterieverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/993"
-version_date: "2007-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2020-05-19"
 in_force_since: "2004-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 993 Verordnung zum Lotteriegesetz (Lotterieverordnung) 
 
-## vom 2. September 1986* (Stand 1. Januar 2007)
+## vom 2. September 1986* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 20 des Gesetzes über die Lotterien, die gewerbsmässigen Wetten und den gewerbsmässigen Handel mit Prämienlosen (Lotteriegesetz)[^vom_2_september_1986_stand_1_januar_2007-1], auf Antrag des Polizeidepartementes,
+gestützt auf § 20 des Gesetzes über die Lotterien, die gewerbsmässigen Wetten und den gewerbsmässigen Handel mit Prämienlosen (Lotteriegesetz)[^vom_2_september_1986_stand_1_januar_2010-1] , auf Antrag des Polizeidepartementes,
 
 beschliesst:
 
-[^vom_2_september_1986_stand_1_januar_2007-1]: G 1986 107
+[^vom_2_september_1986_stand_1_januar_2010-1]: G 1986 107
 
 ## I. Zuständige Behörden
 
@@ -35,9 +35,11 @@ beschliesst:
 
 ### § 1a[^art_1a-1] Departemente <a id="art-1a"></a>
 
-<sup>1</sup> Die Departemente behandeln die Beitragsgesuche aus ihrem Zuständigkeitsbereich endgültig. 2
+<sup>1</sup> Die Departemente behandeln die Beitragsgesuche aus ihrem Zuständigkeitsbereich endgültig.
 
-<sup>2</sup> Sie sind verantwortlich für die Berichterstattung über die Verteilung der Lotteriegelder in ihrem Bereich gemäss Artikel 28 der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7. Januar 2005[^art_1a-2].
+<sup>2</sup> Sie sind verantwortlich für die Berichterstattung über die Verteilung der Lotteriegelder in ihrem Bereich gemäss Artikel 28 der Interkantonalen Vereinbarung über die Aufsicht 2
+
+sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7. Januar 2005[^art_1a-2] .
 
 <sup>3</sup> Die Berichte über die Auszahlungen des Departementes sind in den Departementskanzleien aufzulegen. Zusätzlich können sie in geeigneter Form veröffentlicht werden.
 
@@ -58,22 +60,22 @@ Justiz- und Sicherheitsdepartement[^art_2-1] Das Justiz- und Sicherheitsdepartem
 
 [^art_2a-1]: Eingefügt durch Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 363).
 
-### § 3 Kantonspolizei[^art_3-1] <a id="art-3"></a>
+### § 3 Luzerner Polizei[^art_3-1] <a id="art-3"></a>
 
-<sup>1</sup> Die Kantonspolizei erteilt die Bewilligungen für die Lottos und gewerbsmässigen Wetten nach kantonalem Recht.
+<sup>1</sup> Die Luzerner Polizei erteilt die Bewilligungen für die Lottos und gewerbsmässigen Wetten nach kantonalem Recht.
 
 <sup>2</sup> Sie überwacht die vom Regierungsrat, vom Justiz- und Sicherheitsdepartement und von ihr bewilligten Veranstaltungen und ist insbesondere befugt, jederzeit Kontrollen durchzuführen.
 
 <sup>3</sup> Sie stellt Spielregeln auf und legt Inhalt und Gestaltung der amtlichen Formulare fest.[^art_3-2] 3
 
-[^art_3-1]: Gemäss Änderung vom 11. Juni 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 3, 4, 9, 10, 15, 16 und 19 die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt. 
+[^art_3-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 3, 4, 9, 10, 15, 16 und 19 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 [^art_3-2]: Fassung gemäss Änderung vom 24. August 1999, in Kraft seit dem 1. September 1999 (G 1999 254).
 
 ## II. Lotterien nach kantonalem Recht
 
 ### § 4 <a id="art-4"></a>
 
-Bewilligungsgesuch Das Gesuch um die Bewilligung eines Lottos ist auf einem amtlichen Formular 20 Tage vor der Durchführung der Kantonspolizei einzureichen. Diese kann zur Prüfung der Bewilligungsvoraussetzungen zusätzliche Unterlagen einverlangen.
+Bewilligungsgesuch Das Gesuch um die Bewilligung eines Lottos ist auf einem amtlichen Formular 20 Tage vor der Durchführung der Luzerner Polizei einzureichen. Diese kann zur Prüfung der Bewilligungsvoraussetzungen zusätzliche Unterlagen einverlangen.
 
 ### § 5 Bewilligung <a id="art-5"></a>
 
@@ -107,7 +109,7 @@ Bewilligungsgesuch Das Gesuch um die Bewilligung eines Lottos ist auf einem amtl
 
 <sup>2</sup> Auf den Gewinnen muss der Preis angegeben sein, der ihrem Handelswert entspricht. Gewinnen, die sich aus verschiedenen Gegenständen zusammensetzen, ist ein Verzeichnis der einzelnen Preise beizulegen.
 
-<sup>3</sup> Die Kantonspolizei kann eine amtliche Schätzung der Gewinne auf Kosten des Veranstalters vornehmen lassen.
+<sup>3</sup> Die Luzerner Polizei kann eine amtliche Schätzung der Gewinne auf Kosten des Veranstalters vornehmen lassen.
 
 <sup>4</sup> Für Gewinne, die Fleischwaren enthalten, gelten die gesundheitspolizeilichen Vorschriften.
 
@@ -115,7 +117,7 @@ Bewilligungsgesuch Das Gesuch um die Bewilligung eines Lottos ist auf einem amtl
 
 ### § 10 <a id="art-10"></a>
 
-Pflichten des Veranstalters Der Veranstalter hat a. im Bewilligungsgesuch die Personen zu bezeichnen, die für die korrekte Durchführung des Lottos verantwortlich sind; b. die durch die Kantonspolizei aufgestellten Spielregeln an der Veranstaltung aufzulegen;[^art_10-1] c. die verkauften Karten, die Zusammensetzung und den Wert der Gewinne sowie den Stand der Gesamtrechnung während der Veranstaltung auf amtlichem Formular laufend zu verbuchen; d. die vollständige Abrechnung innert 10 Tagen seit Schluss der Veranstaltung der Kantonspolizei einzureichen.
+Pflichten des Veranstalters Der Veranstalter hat a. im Bewilligungsgesuch die Personen zu bezeichnen, die für die korrekte Durchführung des Lottos verantwortlich sind; b. die durch die Luzerner Polizei aufgestellten Spielregeln an der Veranstaltung aufzulegen;[^art_10-1] c. die verkauften Karten, die Zusammensetzung und den Wert der Gewinne sowie den Stand der Gesamtrechnung während der Veranstaltung auf amtlichem Formular laufend zu verbuchen; d. die vollständige Abrechnung innert 10 Tagen seit Schluss der Veranstaltung der Luzerner Polizei einzureichen.
 
 [^art_10-1]: Fassung gemäss Änderung vom 24. August 1999, in Kraft seit dem 1. September 1999 (G 1999 254).
 
@@ -151,13 +153,13 @@ Ziehungsplan und Lose Der Ziehungsplan und die Lose dürfen nur in einer vom Jus
 
 ### § 15 <a id="art-15"></a>
 
-Ziehung Die Ziehung ist unter Aufsicht der Kantonspolizei vorzunehmen. Diese hat das Ergebnis in einem Protokoll festzuhalten. 6
+Ziehung Die Ziehung ist unter Aufsicht der Luzerner Polizei vorzunehmen. Diese hat das Ergebnis in einem Protokoll festzuhalten. 6
 
 ## IV. Gewerbsmässige Wetten
 
 ### § 16 Bewilligungsgesuch <a id="art-16"></a>
 
-<sup>1</sup> Das Gesuch für die Bewilligung einer gewerbsmässigen Wette nach kantonalem Recht ist 20 Tage vor der Durchführung der Kantonspolizei einzureichen.
+<sup>1</sup> Das Gesuch für die Bewilligung einer gewerbsmässigen Wette nach kantonalem Recht ist 20 Tage vor der Durchführung der Luzerner Polizei einzureichen.
 
 <sup>2</sup> Das Gesuch hat Angaben zu enthalten über Zweck, Zeit und Ort der Veranstaltung, den Veranstalter, die verantwortlichen Personen und den Wettplan.
 
@@ -173,13 +175,13 @@ Kaufpreis der Wettscheine Der Kaufpreis der einzelnen Wettscheine darf höchsten
 
 ### § 19 <a id="art-19"></a>
 
-Abrechnungspflicht Der Veranstalter hat der Kantonspolizei innert 10 Tagen seit der Veranstaltung über den Umsatz sowie den Ertrag und dessen Verwendung Bericht zu erstatten.
+Abrechnungspflicht Der Veranstalter hat der Luzerner Polizei innert 10 Tagen seit der Veranstaltung über den Umsatz sowie den Ertrag und dessen Verwendung Bericht zu erstatten.
 
 ## V. Strafen und Massnahmen
 
 ### § 20 Strafen und Massnahmen <a id="art-20"></a>
 
-<sup>1</sup> Mit Busse[^art_20-1] wird bestraft, a. wer beim Lotto 1. die Bewilligung an Dritte überträgt;
+<sup>1</sup> Mit Busse[^art_20-1]  wird bestraft, a. wer beim Lotto 1. die Bewilligung an Dritte überträgt;
 
 - 2. die Höchstpreise für Karten nicht einhält oder die Plansumme überschreitet;
 - 3. Gewinne in Form von Geld oder Wertpapieren abgibt und die Gewinne nicht vorschriftsgemäss mit den Preisen bezeichnet;
@@ -206,7 +208,7 @@ Juristische Personen und Personengesellschaften Werden Widerhandlungen im Gesch�
 
 ### § 22 <a id="art-22"></a>
 
-Aufhebung bisherigen Rechts Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 18. Januar 1926[^art_22-1]; b. Beschluss des Regierungsrates über die Bewilligung von Lotto-Spielveranstaltungen im Kanton Luzern vom 27. Juli 1959[^art_22-2]; c. Verordnung über das Preisjassen und Preiskegeln vom 16. März 1961[^art_22-3].
+Aufhebung bisherigen Rechts Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 18. Januar 1926[^art_22-1] ; b. Beschluss des Regierungsrates über die Bewilligung von Lotto-Spielveranstaltungen im Kanton Luzern vom 27. Juli 1959[^art_22-2] ; c. Verordnung über das Preisjassen und Preiskegeln vom 16. März 1961[^art_22-3] .
 
 [^art_22-1]: V X 238
 [^art_22-2]: V XV 876
