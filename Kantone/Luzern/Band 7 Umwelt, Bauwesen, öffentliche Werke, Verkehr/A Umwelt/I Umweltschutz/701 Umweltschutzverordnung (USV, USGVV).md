@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV, USGVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2009-12-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 701 Umweltschutzverordnung 
 
-## vom 15. Dezember 1998* (Stand 1. Dezember 2009)
+## vom 15. Dezember 1998* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_dezember_20-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_januar_2010-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_15_dezember_1998_stand_1_dezember_20-1]: SRL Nr. 700
+[^vom_15_dezember_1998_stand_1_januar_2010-1]: SRL Nr. 700
 
 ## I. Allgemeine Zuständigkeitsordnung
 
@@ -165,9 +165,10 @@ Lenkungsabgaben Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen n
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 1996[^art_18-1] .
 
-<sup>2</sup> Es kann für Lärmmessungen und andere Kontrollen die Kantonspolizei beiziehen.
+<sup>2</sup> Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei[^art_18-2]  beiziehen.
 
 [^art_18-1]: SR 814.49
+[^art_18-2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 18, 39 und 45 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
 ### § 19[^art_19-1] Mehrjahrespläne für den Lärmschutz an Strassen[^art_19-2] <a id="art-19"></a>
 
@@ -208,7 +209,7 @@ Getränkeverpackungen Die Dienststelle Lebensmittelkontrolle und Verbraucherschu
 
 Elektrische und elektronische Geräte Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte vom 14. Januar 1998[^art_22-1] .
 
-[^art_22-1]: SR 814.016
+[^art_22-1]: SR 814.620
 
 #### § 23[^art_23-1] Projektbewilligungsverfahren für Deponien und Abfallanlagen <a id="art-23"></a>
 
@@ -247,7 +248,7 @@ Lagerung und Verschrottung ausgedienter Strassenfahrzeuge und Baumaschinen
 
 <sup>2</sup> Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990[^art_26-1]  sinngemäss anzuwenden.
 
-[^art_26-1]: SR 814.015
+[^art_26-1]: SR 814.600
 
 #### § 27 <a id="art-27"></a>
 
@@ -359,7 +360,7 @@ Untersuchungen, Sanierungsbedarf Die Dienststelle Umwelt und Energie ordnet die 
 
 #### § 39 <a id="art-39"></a>
 
-Meldestelle Die Einsatzzentrale der Kantonspolizei ist die Meldestelle gemäss Bundesrecht.
+Meldestelle Die Einsatzzentrale der Luzerner Polizei ist die Meldestelle gemäss Bundesrecht.
 
 #### § 40 <a id="art-40"></a>
 
@@ -413,7 +414,7 @@ Gefahrengutbeauftragtenverordnung Die Kantonsapothekerin oder der Kantonsapothek
 
 <sup>1</sup> Die Orts- und die Betriebsfeuerwehren sind zuständig für die Sofortmassnahmen und für Bagatellfälle.
 
-<sup>2</sup> Das Aufgebot des Stützpunkts erfolgt durch die Einsatzleitzentrale der Kantonspolizei auf Begehren der Orts- oder der Betriebsfeuerwehr oder der Polizei.
+<sup>2</sup> Das Aufgebot des Stützpunkts erfolgt durch die Einsatzleitzentrale der Luzerner Polizei auf Begehren der Orts- oder der Betriebsfeuerwehr oder der Polizei.
 
 #### § 46 Rechnungsführung <a id="art-46"></a>
 
