@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [717.3](717.3%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2009-01-01 |
 | [717.311](717.311%20Geb%C3%BChren%20f%C3%BCr%20hoheitliche%20T%C3%A4tigkeiten%20des%20Laboratoriums%20der%20Urkantone.md) | Gebühren für hoheitliche Tätigkeiten des Laboratoriums der Urkantone |  | 2007-11-01 | 2008-10-24 |
 | [717.312](717.312%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20nebenamtlichen%20Mitarbeiter%20des%20Veterin%C3%A4ramtes%20der%20Urkantone.md) | Entschädigungen für die nebenamtlichen Mitarbeiter des Veterinäramtes der Urkantone |  | 2007-11-01 | 2007-11-01 |
+| [717.32](717.32%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Ausführungsbestimmungen zum Konkordat betreffend das Laboratorium der Urkantone |  | 2010-01-01 | 2010-01-01 |
