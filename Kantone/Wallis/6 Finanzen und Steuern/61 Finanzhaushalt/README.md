@@ -14,7 +14,7 @@
 | [611.102](611.102%20Verordnung%20betreffend%20die%20F%C3%BChrung%20des%20Finanzhaushaltes%20der%20Gemeinden%20%28VFFHGem%29.md) | Verordnung betreffend die Führung des Finanzhaushaltes der Gemeinden | VFFHGem | 2004-07-01 | 2007-07-06 |
 | [611.103](611.103%20Reglement%20betreffend%20die%20Vertretung%20des%20Staates%20vor%20den%20Gerichten.md) | Reglement betreffend die Vertretung des Staates vor den Gerichten |  | 1989-06-09 | 1989-06-09 |
 | [611.104](611.104%20Verordnung%20zum%20Inkasso-%20und%20Eintreibungsverfahren.md) | Verordnung zum Inkasso- und Eintreibungsverfahren |  | 2006-10-01 | 2006-10-01 |
-| [611.105](611.105%20Verordnung%20%C3%BCber%20das%20Finanz-%2C%20Personal-%20und%20Leistungscontrolling.md) | Verordnung über das Finanz-, Personal- und Leistungscontrolling |  | 2005-08-01 | 2005-08-01 |
+| [611.105](611.105%20Verordnung%20%C3%BCber%20das%20Finanz-%2C%20Personal-%20und%20Leistungscontrolling.md) | Verordnung über das Finanz-, Personal- und Leistungscontrolling |  | 2005-08-01 | 2010-01-01 |
 | [611.5](611.5%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%20%28Rahmenvereinbarung%2C%20IRV%29.md) | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich | Rahmenvereinbarung, IRV | 2007-06-01 | 2007-06-01 |
 | [612.1](612.1%20Gesetz%20%C3%BCber%20die%20Ausgaben-%20und%20Schuldenbremse.md) | Gesetz über die Ausgaben- und Schuldenbremse |  | 2005-01-01 | 2005-01-01 |
 | [613.100](613.100%20Verordnung%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28VIFA%29.md) | Verordnung über den interkommunalen Finanzausgleich | VIFA | 2005-07-01 | 2005-07-01 |
