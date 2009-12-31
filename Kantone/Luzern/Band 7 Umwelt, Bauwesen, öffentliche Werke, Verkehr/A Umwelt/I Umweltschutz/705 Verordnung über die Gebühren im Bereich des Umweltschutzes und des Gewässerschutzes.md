@@ -3,30 +3,30 @@ canton: "LU"
 nr: "705"
 title: "Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes"
 link: "https://srl.lu.ch/app/de/texts_of_law/705"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1999-07-06"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 705 Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes 
+## Nr. 705 Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes 
 
-## vom 6. Juli 1999* (Stand 1. Januar 2008)
+## vom 6. Juli 1999* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 48 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^vom_6_juli_1999_stand_1_januar_2008-1], Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_6_juli_1999_stand_1_januar_2008-2], § 44 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)[^vom_6_juli_1999_stand_1_januar_2008-3], § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (EGGSchG)[^vom_6_juli_1999_stand_1_januar_2008-4], § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_6_juli_1999_stand_1_januar_2008-5], § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_6_juli_1999_stand_1_januar_2008-6],[^vom_6_juli_1999_stand_1_januar_2008-7] auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf Artikel 48 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^vom_6_juli_1999_stand_1_januar_2010-1], Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_6_juli_1999_stand_1_januar_2010-2], § 44 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)[^vom_6_juli_1999_stand_1_januar_2010-3], § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (EGGSchG)[^vom_6_juli_1999_stand_1_januar_2010-4], § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_6_juli_1999_stand_1_januar_2010-5], § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_6_juli_1999_stand_1_januar_2010-6],[^vom_6_juli_1999_stand_1_januar_2010-7] auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_6_juli_1999_stand_1_januar_2008-1]: SR 814.01
-[^vom_6_juli_1999_stand_1_januar_2008-2]: SR 814.20
-[^vom_6_juli_1999_stand_1_januar_2008-3]: SRL Nr. 700
-[^vom_6_juli_1999_stand_1_januar_2008-4]: SRL Nr. 702
-[^vom_6_juli_1999_stand_1_januar_2008-5]: SRL Nr. 680
-[^vom_6_juli_1999_stand_1_januar_2008-6]: SRL Nr. 40
-[^vom_6_juli_1999_stand_1_januar_2008-7]: Fassung des Ingresses gemäss Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 231). 
+[^vom_6_juli_1999_stand_1_januar_2010-1]: SR 814.01
+[^vom_6_juli_1999_stand_1_januar_2010-2]: SR 814.20
+[^vom_6_juli_1999_stand_1_januar_2010-3]: SRL Nr. 700
+[^vom_6_juli_1999_stand_1_januar_2010-4]: SRL Nr. 702
+[^vom_6_juli_1999_stand_1_januar_2010-5]: SRL Nr. 680
+[^vom_6_juli_1999_stand_1_januar_2010-6]: SRL Nr. 40
+[^vom_6_juli_1999_stand_1_januar_2010-7]: Fassung des Ingresses gemäss Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 231). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -36,9 +36,11 @@ beschliesst:
 
 ### Gebührenpflicht
 
+### ), wer in seinem eigenen
+
 #### § 2 <a id="art-2"></a>
 
-<sup>1</sup> Verpflichtet zur Bezahlung der Gebühren ist unter Vorbehalt besonderer Regelungen (z.B. Beratungen und Empfehlungen im Sinn von Artikel 6 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 [USG][^art_2-1] und von Artikel 50 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991 [GSchG][^art_2-2]), wer in seinem eigenen Interesse oder durch sein Verhalten eine Amtshandlung oder die Inanspruchnahme öffentlicher Einrichtungen im Bereich des Umweltschutzes und des Gewässerschutzes veranlasst hat.
+<sup>1</sup> Verpflichtet zur Bezahlung der Gebühren ist unter Vorbehalt besonderer Regelungen (z.B. Beratungen und Empfehlungen im Sinn von Artikel 6 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 [USG][^art_2-1] und von Artikel 50 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991 [GSchG][^art_2-2] Interesse oder durch sein Verhalten eine Amtshandlung oder die Inanspruchnahme öffentlicher Einrichtungen im Bereich des Umweltschutzes und des Gewässerschutzes veranlasst hat.
 
 <sup>2</sup> Wer im eigenen Interesse eine Überprüfung im Bereich des Umweltschutzes oder des Gewässerschutzes verlangt, hat die Gebühr zu bezahlen. Ergibt die Überprüfung eine Rechtsverletzung, hat derjenige die Gebühr zu bezahlen, der das Recht verletzt hat.
 
@@ -69,16 +71,19 @@ Angebrochene Stunden werden in Rechnung gestellt. Für einen Aufwand von weniger
 
 ### Übrige Kosten
 
+### in Rechnung gestellt. [^in_rechnung_gestellt_und_4_eggschg_durch-1] und § 4 EGGSchG[^in_rechnung_gestellt_und_4_eggschg_durch-2] durch die Behörden zum Vollzug beige-
+
+[^in_rechnung_gestellt_und_4_eggschg_durch-1]: SRL Nr. 700
+[^in_rechnung_gestellt_und_4_eggschg_durch-2]: SRL Nr. 702
+
 #### § 6 <a id="art-6"></a>
 
-<sup>1</sup> Zu den Gebühren werden die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_6-1] sowie die Auslagen gemäss dem Gebührengesetz vom 14. September 1993[^art_6-2] in Rechnung gestellt.
+<sup>1</sup> Zu den Gebühren werden die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_6-1] sowie die Auslagen gemäss dem Gebührengesetz vom 14. September 1993[^art_6-2]
 
-<sup>2</sup> Ausserdem werden zu den Gebühren die Kosten für die Aufwendungen von Privaten, die gemäss § 4 EGUSG[^art_6-3] und § 4 EGGSchG[^art_6-4] durch die Behörden zum Vollzug beigezogen werden, als Auslagen in Rechnung gestellt.
+<sup>2</sup> Ausserdem werden zu den Gebühren die Kosten für die Aufwendungen von Privaten, die gemäss § 4 EGUSG zogen werden, als Auslagen in Rechnung gestellt.
 
 [^art_6-1]: SRL Nr. 681. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 [^art_6-2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_6-3]: SRL Nr. 700
-[^art_6-4]: SRL Nr. 702
 
 ### Rechnungsstellung
 
@@ -92,11 +97,9 @@ Angebrochene Stunden werden in Rechnung gestellt. Für einen Aufwand von weniger
 
 [^art_7-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-#### § 8[^art_8-1] <a id="art-8"></a>
+#### § 8 <a id="art-8"></a>
 
 4
-
-[^art_8-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
 ## II. Gebühren für Auskünfte und für die Abgabe von Grundlagen 
 
@@ -143,9 +146,9 @@ Gebühr für jede weitere Feuerungsanlage von 70 Prozent dieser Gebühr.
 
 <sup>5</sup> Die Festlegung der Entschädigung der Kontrolleurinnen und Kontrolleure ist Sache der Gemeinden.
 
-<sup>6</sup> Für die Anordnung von Massnahmen gemäss § 10 Absatz 2 EGUSG<sup>19</sup> wird von der zuständigen Behörde eine Gebühr nach Zeitaufwand erhoben.
+<sup>6</sup> Für die Anordnung von Massnahmen gemäss § 10 Absatz 2 EGUSG<sup>19</sup>  wird von der zuständigen Behörde eine Gebühr nach Zeitaufwand erhoben.
 
-### § 11<sup>20</sup> <a id="art-1120"></a>
+### § 11 <sup>20</sup> <a id="art-11"></a>
 
 Gebühr nach Aufwand und Vignette
 
@@ -165,57 +168,51 @@ Bewilligung von Erleichterungen Die Gebühr für die Bewilligung von Erleichteru
 
 [^art_12-1]: Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 437).
 
-### § 13 <a id="art-13"></a>
+### .
 
-Kontrolle von Einrichtungen und Veranstaltungen Die Gebühr der zuständigen Behörde für die Begrenzung und Überprüfung von Schalleinwirkungen und für die Überprüfung von Lasereinrichtungen wird nach Aufwand erhoben. Dies gilt bei deren Beizug auch für den Aufwand der Kantonspolizei. Die Rechnung wird durch die zuständige Behörde gestellt.
+#### § 13 <a id="art-13"></a>
 
-…[^art_13-1]
+Kontrolle von Einrichtungen und Veranstaltungen Die Gebühr der zuständigen Behörde für die Begrenzung und Überprüfung von Schalleinwirkungen und für die Überprüfung von Lasereinrichtungen wird nach Aufwand erhoben. Dies gilt bei deren Beizug auch für den Aufwand der Luzerner Polizei[^art_13-1] Die Rechnung wird durch die zuständige Behörde gestellt.
 
-[^art_13-1]: Der Zwischentitel «V. Gebühren im Zusammenhang mit der Wasser- und Energienutzung» und die §§ 14–16 wurden durch die Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 231), aufgehoben. 
+[^art_13-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
-## §§ 14–16[^14_1623-1]
+## …
 
-[^14_1623-1]: Der Zwischentitel «V. Gebühren im Zusammenhang mit der Wasser- und Energienutzung» und die §§ 14–16 wurden durch die Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 231), aufgehoben. 
+<sup>23</sup>
+
+## §§ 14–16 [^14_16_24-1]
+
+[^14_16_24-1]: Der Zwischentitel «V. Gebühren im Zusammenhang mit der Wasser- und Energienutzung» und die §§ 14–16 wurden durch die Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 231), aufgehoben. 
 
 ## VI. Gebühren im Zusammenhang mit Anlagen für wassergefährdende Flüssigkeiten 
 
 ### 7 50001–100000 l
 
-### Fr. 620.– 100001–250000 l
+### Fr. 650.– 100001–250000 l
 
-### Fr. 800.– Treibstoff-, Chemikalien- und erdverlegte Tanks: 450– 2000 l (Kleintanks)
+### Fr. 850.– 450– 2000 l (Kleintanks)
 
-### Fr. 210.– jeder zusätzliche Kleintank
+### Fr. 220.– jeder zusätzliche Kleintank
 
 ### Fr. 60.– 2001– 10000 l
 
-### Fr. 300.– 10001– 25000 l
+### Fr. 320.– 10001– 25000 l
 
-### Fr. 500.– 25001– 50000 l
+### Fr. 520.– 25001– 50000 l
 
-### Fr. 620.– 50001–100000 l
+### Fr. 650.– 50001–100000 l
 
-### Fr. 800.– 100001–250000 l
+### Fr. 830.– 100001–250000 l
 
-### Fr. 1040.– Gebindelager: 1– 10000 l
+### Fr. 1100.– nach Aufwand[^fr_1100_nach_aufwand-1]
 
-### Fr. 210.– 10001– 25000 l
-
-### Fr. 500.– 25001– 50000 l
-
-### Fr. 620.– 50001–100000 l
-
-### Fr. 800.– 100001–250000 l
-
-### Fr. 1040.– mehr als 250000 l
-
-### Fr. 1300.–
+[^fr_1100_nach_aufwand-1]: Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 414).
 
 #### § 17 <a id="art-17"></a>
 
-b.
+b. Treibstoff-, Chemikalien- und erdverlegte Tanks:
 
-c.
+c. Gebindelager:
 
 <sup>2</sup> Die Gebühren werden je Tank und bei Mehrkammertanks je Kammer erhoben.
 
@@ -223,21 +220,25 @@ c.
 
 ### Grosstankanlagen
 
-#### § 18 <a id="art-18"></a>
+#### § 18[^art_18-1] <a id="art-18"></a>
 
-Die Gebühr für die Bearbeitung eines Gesuchs um Bewilligung einer Grosstankanlage mit einem Nutzvolumen von mehr als 250000 Liter beträgt je nach Grösse der Anlage bis 20000 Franken.
+Für die Bearbeitung eines Gesuchs um Bewilligung einer Grosstankanlage mit einem Nutzvolumen von mehr als 250000 Liter wird eine Gebühr nach Aufwand erhoben.
+
+[^art_18-1]: Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 414).
 
 ### Mahngebühren
 
 ### gebührenfrei
 
-### Fr. 150.–
+### Fr. 160.–
 
-### Fr. 250.–
+### Fr. 270.–
 
-#### § 19 <a id="art-19"></a>
+#### § 19[^art_19-1] <a id="art-19"></a>
 
 Für Mahnungen und Verfügungen zu ausstehenden Tankrevisionen, Gerätefunktionskontrollen, Anpassungen von Tankanlagen sowie Gesuchseingaben werden die folgenden Gebühren erhoben: Erinnerung Mahnung Anordnung mit Verfügung
+
+[^art_19-1]: Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 414).
 
 #### § 20 <a id="art-20"></a>
 
@@ -245,19 +246,17 @@ Für Mahnungen und Verfügungen zu ausstehenden Tankrevisionen, Gerätefunktions
 
 #### § 20a[^art_20a-1] <a id="art-20a"></a>
 
-Bearbeitung von Revisions- und Kontrollrapporten Für die Bearbeitung von Revisions- und Kontrollrapporten stellt das durchführende Unternehmen je nach Aufwand eine Gebühr von 3–30 Franken in Rechnung. Die vereinnahmten Gebühren sind periodisch dem Kanton beziehungsweise der mit der Verarbeitung beauftragten Organisation zu überweisen.
+Verarbeitung von Kontrollrapporten Für die Verarbeitung von Kontrollrapporten über Tankanlagen und apparative Leckschutzeinrichtungen stellt das durchführende Unternehmen je nach Aufwand eine Gebühr von 3 bis 30 Franken in Rechnung. Die vereinnahmten Gebühren sind periodisch dem Kanton beziehungsweise der mit der Verarbeitung beauftragten Organisation zu überweisen.
 
-[^art_20a-1]: Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 437).
+[^art_20a-1]: Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 414).
 
-## VII. Gebühren für die Überwachung von Kleinkläranlagen 
+## ...[^29-1]
 
-### § 21 <a id="art-21"></a>
+[^29-1]: Der Zwischentitel «VII. Gebühren für die Überwachung von Kleinkläranlagen» wurde durch Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 414), aufgehoben. 
 
-<sup>1</sup> Für die periodische Kontrolle der Reinigungswirkung von Kleinkläranlagen durch die Dienststelle Umwelt und Energie[^art_21-1] werden pro Kontrolle eine Grundgebühr von 60 Franken und zusätzlich pro Einwohnergleichwert der Anlage 10 Franken erhoben. Die Gesamtgebühr darf 600 Franken nicht übersteigen.
+### § 21 [^art_21-1] <a id="art-21"></a>
 
-<sup>2</sup> Wird die Wirkungskontrolle von Dritten durchgeführt, wird eine Gebühr nach Aufwand erhoben.
-
-[^art_21-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 21 und 30 die Bezeichnung «Amt für Umweltschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
+[^art_21-1]: Aufgehoben durch Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 414). 
 
 ## VIII. Gebühren für die Genehmigung des generellen Entwässerungsplans 
 
@@ -297,11 +296,11 @@ Deponien, Auffüllungen Die Gebühr für die Erteilung einer Bewilligung zum Bet
 
 ### 2. Öl-, Chemie- und Strahlenwehr
 
-#### Fr. 80.–
+#### Fr. 100.–
 
-#### Fr. 50.–[^fr_50-1]
+#### Fr. 70.–[^fr_70-1]
 
-[^fr_50-1]: Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 437).
+[^fr_70-1]: Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 414).
 
 #### Fr. 300.–
 
@@ -341,7 +340,7 @@ Deponien, Auffüllungen Die Gebühr für die Erteilung einer Bewilligung zum Bet
 
 b. Fahrzeugen und Ausrüstungsgegenständen (ohne Bedienungspersonal): – Gefahrengutsfahrzeug, pro Stunde Fr. 300.– – Tanklöschfahrzeug, pro Stunde Fr. 180.– – Transportfahrzeug bis 3,5 t Gewicht, pro Stunde Fr.   60.– – Transportfahrzeug mit mehr als 3,5 t Gewicht, pro Stunde Fr. 120.– – Personenwagen, pro Kilometer Fr.   –.70 – Chemiepumpen, pro Stunde Fr. 120.– – Pumpenanhänger mit Pumpe, pro Stunde Fr. 150.– – Wärmebildkamera, pauschal Fr.   50.–
 
-<sup>2</sup> Werden Fahrzeuge und Geräte eingesetzt, die in Absatz 1 nicht aufgeführt sind, setzt die Dienststelle Umwelt und Energie angemessene Gebühren fest.<sup>31</sup>
+<sup>2</sup> Werden Fahrzeuge und Geräte eingesetzt, die in Absatz 1 nicht aufgeführt sind, setzt die Dienststelle Umwelt und Energie angemessene Gebühren fest.<sup>36</sup>
 
 <sup>3</sup> Die Ortsfeuerwehren stellen nach dem effektiven Aufwand eines Chemie- und Strahlenwehreinsatzes gemäss ihrem eigenen Reglement Rechnung.
 
@@ -353,7 +352,7 @@ Instandstellung Die Gebühr für die Instandstellung der Ausrüstung, der Gerät
 
 Auslagen Als Auslagen werden erhoben a. die Vergütung sowie Spesenersatz für die Fachberaterinnen und -berater für die Öl-, Chemie- und Strahlenwehr nach dem SIA-Zeittarif (Honorar Kat. B Mittelwert); für jede angebrochene Einsatzstunde zusätzlich zu § 4 dieser Verordnung 20 Franken Ausbildungskosten, b. die finanziellen Aufwendungen für Verbrauchsmaterial, wie Bindemittel, Chemikalien, Absperrmaterial, Universalfilter, Neutralisationsmittel, Havariefässer usw.; dazu kommt ein Zuschlag von 20 Prozent zur Abgeltung der Unkosten für die Beschaffung, Lagerung und ständige Kontrolle des Verbrauchsmaterials, c. die finanziellen Aufwendungen für Materialersatz infolge Beschädigung (chemische oder mechanische Einwirkungen während des Einsatzes auf Vollschutzanzüge, Leichtschutzanzüge, Atemschutzanzüge, Pumpen und Schläuche usw.), d. die Vergütung für den Einsatz von Personal, Fahrzeugen, Material und Geräten Dritter; die Entschädigung für Personenwagen Dritter beträgt Fr. –.70/km, e. die finanziellen Aufwendungen für eine angemessene Verpflegung der eingesetzten Öl-, Chemie- und Strahlenwehrleute gemäss Anordnung des Einsatzleiters oder der Einsatzleiterin.
 
-<sup>31</sup> <sup>Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).</sup> 12
+<sup>36</sup> <sup>Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).</sup> 12
 
 ##### § 30 <a id="art-30"></a>
 
@@ -379,7 +378,7 @@ Kostenerlass In besondern Fällen kann die Dienststelle Umwelt und Energie auf G
 
 ### § 33 <a id="art-33"></a>
 
-Aufhebung bisherigen Rechts Die Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes vom 16. Juni 1998[^art_33-1] wird aufgehoben.
+Aufhebung bisherigen Rechts Die Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes vom 16. Juni 1998[^art_33-1]  wird aufgehoben.
 
 [^art_33-1]: G 1998 157 (SRL Nr. 705)
 
