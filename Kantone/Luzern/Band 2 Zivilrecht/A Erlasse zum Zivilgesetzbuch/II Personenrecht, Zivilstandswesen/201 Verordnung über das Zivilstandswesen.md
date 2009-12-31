@@ -3,7 +3,7 @@ canton: "LU"
 nr: "201"
 title: "Verordnung über das Zivilstandswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/201"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2005-07-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 201 Verordnung über das Zivilstandswesen 
 
-## vom 25. September 2001* (Stand 1. Januar 2009)
+## vom 25. September 2001* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_200-1] , auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_201-1] , auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_25_september_2001_stand_1_januar_200-1]: SRL Nr. 200
+[^vom_25_september_2001_stand_1_januar_201-1]: SRL Nr. 200
 
 ## I. Organisation
 
@@ -67,8 +67,8 @@ Anzeige von Todesfällen Gemeinden, in denen kein Zivilstandsamt besteht, bezeic
 <sup>2</sup> Der Gemeinderat am Auffindungsort ist über das Auffinden eines Findelkindes zu benachrichtigen (Art. 38 Abs. 1 ZStV[^art_4-3] ).
 
 [^art_4-1]: Fassung gemäss Änderung vom 10. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 186).
-[^art_4-2]: SR 211.112.1 (Zivilstandsverordnung vom 28. April 2004)
-[^art_4-3]: SR 211.112.1 (Zivilstandsverordnung vom 28. April 2004)
+[^art_4-2]: SR 211.112.2 (Zivilstandsverordnung vom 28. April 2004)
+[^art_4-3]: SR 211.112.2 (Zivilstandsverordnung vom 28. April 2004)
 
 ### § 4a[^art_4a-1] Gerichtsurteile und Verwaltungsverfügungen <a id="art-4a"></a>
 
@@ -110,7 +110,7 @@ Luzern, 25. September 2001
 
 Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler 4
 
-Anhang[^art_11-2]
+Anhang [^art_11-2]
 
 [^art_11-1]: Vom Bund genehmigt am 4. Dezember 2001.
 [^art_11-2]: Eingefügt durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 383).
@@ -119,10 +119,10 @@ Anhang[^art_11-2]
 
 Im Kanton Luzern bestehen die folgenden Zivilstandskreise und Zivilstandsämter:
 
-| Zivilstandskreis | Standort | Vertragsgemeinden |
+| Zivilstandskreis | Standort des | Vertragsgemeinden |
 |---|---|---|
 
-des Zivilstandsamtes
+Zivilstandsamtes
 
 | Amt Willisau | Willisau-Stadt | Alle Gemeinden des Amtes Willisau, somit: |
 |---|---|---|
@@ -136,32 +136,33 @@ Gisikon, Honau, Meierskappel, Root, Udligenswil
 
 | Emmen | Emmen | Emmen, Rothenburg, Rain |
 |---|---|---|
-| Hochdorf | Hochdorf | Aesch, Altwis, Ballwil, Ermensee, Eschen- |
+| Hochdorf | Hochdorf | Aesch, Altwis, Ballwil, Ermensee, Eschenbach, |
 
-bach, Hitzkirch, Hochdorf, Hohenrain, Inwil, Römerswil, Schongau[^luzerner_zivilstandskreise_1a-2]
+Hitzkirch, Hochdorf, Hohenrain, Inwil, Römerswil, Schongau[^luzerner_zivilstandskreise_1a-2]
 
 | Horw | Horw | – |
 |---|---|---|
 | Kriens | Kriens | – |
-| Luzern | Luzern | Littau, Luzern, Malters, Meggen, Schwar- |
+| Luzern | Luzern | Greppen, Luzern, Malters, Meggen, |
 
-zenberg
+Schwarzenberg,Vitznau und Weggis[^luzerner_zivilstandskreise_1a-3]
 
-| Luzerner | Küssnacht a.R. | Greppen, Weggis, Vitznau |
-|---|---|---|
-| Seegemeinden[^luzerner_zivilstandskreise_1a-3] | (SZ) |
 | Oberer | Sempach | Eich, Hildisrieden, Neuenkirch, Sempach |
-
-Sempachersee 5
-
-Beromünster, Büron, Buttisholz, Geuensee, Grosswangen, Knutwil, Mauensee, Neudorf, Nottwil, Oberkirch, Pfeffikon, Rickenbach, Schenkon, Schlierbach, Sursee, Triengen[^luzerner_zivilstandskreise_1a-4]
-
-| Wolhusen | Wolhusen | Doppleschwand, Entlebuch, Escholzmatt, |
 |---|---|---|
 
-Flühli, Hasle, Marbach, Romoos, Ruswil, Schüpfheim, Werthenstein, Wolhusen
+Sempachersee
+
+| Sursee | Sursee | Beromünster, Büron, Buttisholz, Geuensee, |
+|---|---|---|
+
+Grosswangen, Knutwil, Mauensee, Neudorf, Nottwil, Oberkirch, Pfeffikon, Rickenbach, Schenkon, Schlierbach, Sursee, Triengen[^luzerner_zivilstandskreise_1a-4]
+
+| Wolhusen | Wolhusen | Doppleschwand, Entlebuch, Escholzmatt, Flühli, |
+|---|---|---|
+
+Hasle, Marbach, Romoos, Ruswil, Schüpfheim, Werthenstein, Wolhusen
 
 [^luzerner_zivilstandskreise_1a-1]: Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
 [^luzerner_zivilstandskreise_1a-2]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
-[^luzerner_zivilstandskreise_1a-3]: Damit das Zivilstandsamt für den Zivilstandskreis Luzerner Seegemeinden in Küssnacht am Rigi (SZ) geführt werden kann, wurde am 25. November 2003 zwischen dem Regierungsrat des Kantons Schwyz und dem Regierungsrat des Kantons Luzern eine Verwaltungsvereinbarung per 1. Januar 2004 abgeschlossen. Nach dieser Vereinbarung richten sich die Fachaufsicht, der Rechtsschutz und die Haftung nach dem Recht des Kantons Luzern. 
+[^luzerner_zivilstandskreise_1a-3]: Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460). Der Zivilstandskreis Luzerner Seegemeinden wurde aufgehoben. 
 [^luzerner_zivilstandskreise_1a-4]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
