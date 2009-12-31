@@ -3,24 +3,24 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 890a Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds 
+## Nr. 890a Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds 
 
-## vom 5. November 2002* (Stand 1. Januar 2009)
+## vom 5. November 2002 * (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1, 2 und 3 Absatz 4 des Gesetzes über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^vom_5_november_2002_stand_1_januar_2009-1], auf Antrag des Wirtschaftsdepartementes,
+gestützt auf die §§ 1, 2 und 3 Absatz 4 des Gesetzes über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^vom_5_november_2002_stand_1_januar_2010-1] , auf Antrag des Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_5_november_2002_stand_1_januar_2009-1]: SRL Nr. 890
+[^vom_5_november_2002_stand_1_januar_2010-1]: SRL Nr. 890
 
 ## I. Vollzug der Arbeitslosenversicherung
 
@@ -28,19 +28,23 @@ beschliesst:
 
 2
 
-c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR<sup>7</sup>, d. die Koordination der Tätigkeiten der tripartiten Kommission<sup>8</sup>.
+c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR<sup>7</sup> , d. die Koordination der Tätigkeiten der tripartiten Kommission <sup>8</sup> .
 
-<sup>3</sup> Die Dienststelle Wirtschaft und Arbeit<sup>9</sup> informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
+<sup>3</sup> Die Dienststelle Wirtschaft und Arbeit <sup>9</sup>  informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
 
 ### § 2 <a id="art-2"></a>
 
 Arbeitsvermittlungsregionen Der Kanton ist in fünf Arbeitsvermittlungsregionen eingeteilt:
 
-| a. | Arbeitsvermittlungsregion I: | bestehend aus der Gemeinde Luzern10 |
+| a. | Arbeitsvermittlungsregion I: | bestehend aus der Gemeinde Luzern |
 |---|---|---|
-| b. | Arbeitsvermittlungsregion II a: | bestehend aus den Gemeinden Aesch, Altwis, |
 
-Ballwil, Emmen, Ermensee, Eschenbach, Hitzkirch, Hochdorf, Hohenrain, Inwil, Littau, Rain, Römerswil, Rothenburg, Schongau<sup>11</sup>
+(exkl. Ortsteil Littau)<sup>10</sup>
+
+| b. | Arbeitsvermittlungsregion II a: | bestehend aus den Gemeinden Aesch, Altwis, |
+|---|---|---|
+
+Ballwil, Emmen, Ermensee, Eschenbach, Hitzkirch, Hochdorf, Hohenrain, Inwil, Ortsteil Littau der Gemeinde Luzern, Rain, Römerswil, Rothenburg, Schongau<sup>11</sup>
 
 | c. | Arbeitsvermittlungsregion II b: | bestehend aus den Gemeinden Adligenswil, |
 |---|---|---|
@@ -55,7 +59,7 @@ Beromünster, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuens
 | e. | Arbeitsvermittlungsregion IV: | bestehend aus den Gemeinden Alberswil, |
 |---|---|---|
 
-Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Marbach, Menznau,
+Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Her-
 
 <sup>7</sup> <sup>SR 220</sup>
 
@@ -63,15 +67,15 @@ Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli
 
 <sup>9</sup> <sup>Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und</sup> der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1 und 3 die Bezeichnung «Kantonales Arbeitsamt» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
 
-<sup>10</sup> <sup>Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. April 2007 (G 2007 40).</sup>
+<sup>10</sup> <sup>Fassung gemäss Änderung vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 319).</sup>
 
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup>
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 319).</sup>
 
 <sup>12</sup> <sup>Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. April 2007 (G 2007 40).</sup>
 
 <sup>13</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup> 3
 
-Ohmstal, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau, Zell<sup>14</sup>
+giswil, Luthern, Malters, Marbach, Menznau, Ohmstal, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau, Zell<sup>14</sup>
 
 ### § 3 <a id="art-3"></a>
 
@@ -114,16 +118,18 @@ Tripartite Kommission Der Regierungsrat wählt die tripartite Kommission und ihr
 
 [^18-1]: Der Zwischentitel «II. Arbeitslosenhilfsfonds» und § 6 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250), aufgehoben. 
 
-### § 6[^art_6-1] <a id="art-6"></a>
+### § 6 [^art_6-1] <a id="art-6"></a>
 
 [^art_6-1]: Der Zwischentitel «II. Arbeitslosenhilfsfonds» und § 6 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250), aufgehoben. 
 
 ## III. Schlussbestimmungen
 
-### § 7 <a id="art-7"></a>
+### wird aufge-
 
-Aufhebung eines Erlasses Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996[^art_7-1] wird aufgehoben.
+#### § 7 <a id="art-7"></a>
+
+Aufhebung eines Erlasses Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996[^art_7-1] hoben.
 
 [^art_7-1]: G 1996 157 (SRL Nr. 890a)
 
-### § 8 <a id="art-8"></a>
+#### § 8 <a id="art-8"></a>
