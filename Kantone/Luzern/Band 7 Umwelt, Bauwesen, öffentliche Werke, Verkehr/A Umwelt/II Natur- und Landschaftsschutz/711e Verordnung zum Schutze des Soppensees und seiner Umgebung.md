@@ -3,31 +3,31 @@ canton: "LU"
 nr: "711e"
 title: "Verordnung zum Schutze des Soppensees und seiner Umgebung"
 link: "https://srl.lu.ch/app/de/texts_of_law/711e"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1968-07-12"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Nr. 711e Verordnung zum Schutze des Soppensees und seiner Umgebung 
+## Nr. 711e Verordnung zum Schutze des Soppensees und seiner Umgebung 
 
-## vom 12. Juli 1968* (Stand 1. Januar 2008)
+## vom 12. Juli 1968* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_12_juli_1968_stand_1_januar_2008-1], auf Antrag des Justizdepartementes,[^vom_12_juli_1968_stand_1_januar_2008-2]
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_12_juli_1968_stand_1_januar_2010-1] , auf Antrag des Justizdepartementes, [^vom_12_juli_1968_stand_1_januar_2010-2]
 
 beschliesst:
 
-[^vom_12_juli_1968_stand_1_januar_2008-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_juli_1968_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464). 
+[^vom_12_juli_1968_stand_1_januar_2010-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_juli_1968_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464). 
 
 ## I. Allgemeine Bestimmungen[^i_allgemeine_bestimmungen3-1]
 
 [^i_allgemeine_bestimmungen3-1]: Fassung gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
 
-### § 1[^art_1-1] <a id="art-1"></a>
+### § 1 [^art_1-1] <a id="art-1"></a>
 
 Zweck Die Verordnung bezweckt den Schutz des Soppensees und seiner Umgebung. Diese See- und Uferlandschaft ist als Lebensraum für Tiere und Pflanzen zu erhalten.
 
@@ -39,17 +39,19 @@ Zweck Die Verordnung bezweckt den Schutz des Soppensees und seiner Umgebung. Die
 
 <sup>2</sup> Die Zonen sind in einem Plan 1: 5000 vom 19. Dezember 2000 eingezeichnet. Der Plan ist Bestandteil dieser Verordnung.[^art_2-1]
 
-<sup>3</sup> Der Plan liegt in den Gemeinden Buttisholz, Menznau und Ruswil und in der Dienststelle Umwelt und Energie zur Einsicht auf.[^art_2-2]
+<sup>3</sup> Der Plan liegt in den Gemeinden Buttisholz, Menznau und Ruswil und in der Dienststelle Landwirtschaft und Wald [^art_2-2] zur Einsicht auf.[^art_2-3]
 
 [^art_2-1]: Gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464), wurden die Sachüberschrift und die Absätze 2 und 3 neu gefasst sowie Absatz 1c aufgehoben. 
-[^art_2-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_2-2]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2 und 16 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
+[^art_2-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-### § 3[^art_3-1] <a id="art-3"></a>
+### § 3 [^art_3-1] <a id="art-3"></a>
 
-…[^art_3-2]
+[^art_3-1]: Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464). 
 
-[^art_3-1]: Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
-[^art_3-2]: Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464). 
+## …
+
+<sup>11</sup>
 
 ### § 4 <a id="art-4"></a>
 
@@ -59,22 +61,25 @@ Bauliche Anlagen; Begriff
 
 <sup>2</sup> Die Vorschriften dieser Verordnung gelten für die Errichtung neuer und die Abänderung bestehender Anlagen.
 
-## II. Schutzbestimmungen[^ii_schutzbestimmungen11-1]
+## II. Schutzbestimmungen[^ii_schutzbestimmungen12-1]
 
-[^ii_schutzbestimmungen11-1]: Eingefügt durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+[^ii_schutzbestimmungen12-1]: Eingefügt durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
 
 ### 3
 
+### 14 15
+
 #### § 5 <a id="art-5"></a>
 
-<sup>2</sup> Der Soppensee darf nicht mit Motorbooten befahren werden.[^art_5-1]
+jede Beschädigung, namentlich durch Schlagen von Schneisen oder Einstellen von Booten, ist untersagt.[^art_5-1]
 
-<sup>3</sup> Das Einleiten von Abwässern in den Soppensee ist verboten.[^art_5-2]
+<sup>2</sup> Der Soppensee darf nicht mit Motorbooten befahren werden.
+
+<sup>3</sup> Das Einleiten von Abwässern in den Soppensee ist verboten.
 
 [^art_5-1]: Gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben. Die bisherigen Absätze 3 und 4 wurden zu den Absätzen 2 und 3. 
-[^art_5-2]: Gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben. Die bisherigen Absätze 3 und 4 wurden zu den Absätzen 2 und 3. 
 
-#### § 6[^art_6-1] <a id="art-6"></a>
+#### § 6 [^art_6-1] <a id="art-6"></a>
 
 [^art_6-1]: Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
 
@@ -90,7 +95,7 @@ Bauliche Anlagen; Begriff
 
 [^art_7-1]: Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
 
-#### § 8[^art_8-1] <a id="art-8"></a>
+#### § 8 [^art_8-1] <a id="art-8"></a>
 
 [^art_8-1]: Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
 
@@ -104,13 +109,17 @@ Die auf Grund dieser Verordnung erteilten Bewilligungen können von Bedingungen 
 
 4
 
+<sup>2</sup> Die Gemeinden fördern mit Unterstützung des Staates die Anlage neuer Uferwege, Park- und Rastplätze. Sie sorgen für eine regelmässige Abfallbeseitigung.
+
 ### Gehölze
+
+### .
 
 #### § 11[^art_11-1] <a id="art-11"></a>
 
 <sup>1</sup> Hecken, Feldgehölze, Uferbestockungen und markante Einzelbäume sind in ihrem Bestand geschützt.
 
-<sup>2</sup> Sie dürfen nur mit Bewilligung des Amtes für Natur- und Landschaftsschutz beseitigt werden. Vorbehalten bleiben Pflegemassnahmen gemäss der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^art_11-2].
+<sup>2</sup> Sie dürfen nur mit Bewilligung des Amtes für Natur- und Landschaftsschutz beseitigt werden. Vorbehalten bleiben Pflegemassnahmen gemäss der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^art_11-2]
 
 <sup>3</sup> Die Bewilligung wird erteilt, wenn a. die privaten Interessen des Gesuchstellers oder der Gesuchstellerin das öffentliche Interesse an der Erhaltung der Gehölze überwiegen oder b. überwiegende andere öffentliche Interessen dafür sprechen.
 
@@ -141,36 +150,42 @@ Auf dem geschützten Gebiet ist es untersagt, Ablagerungen irgendwelcher Art anz
 
 ### 5
 
+### .
+
 #### § 15[^art_15-1] <a id="art-15"></a>
 
-<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung[^art_15-2] und die Bestimmungen des Planungs- und Baugesetzes[^art_15-3].
+b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-…[^art_15-4]
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung[^art_15-2] und die Bestimmungen des Planungs- und Baugesetzes[^art_15-3]
 
 [^art_15-1]: Fassung gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
 [^art_15-2]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_15-3]: SRL Nr. 735
-[^art_15-4]: Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464). 
 
-#### § 16[^art_16-1] <a id="art-16"></a>
+## …
+
+<sup>24</sup>
+
+### 26 ist für
+
+### entscheidet die Dienststelle Landwirtschaft
+
+#### § 16 [^art_16-1] <a id="art-16"></a>
 
 Zuständigkeit
 
-<sup>1</sup> Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation[^art_16-2] ist für die Ausnahmebewilligungen nach den Artikeln 24 ff. des Bundesgesetzes über die Raumplanung zuständig.
+<sup>1</sup> Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation die Ausnahmebewilligungen nach den Artikeln 24 ff. des Bundesgesetzes über die Raumplanung zuständig.
 
-<sup>2</sup> Die Dienststelle Umwelt und Energie[^art_16-3] ist für die anderen Ausnahmebewilligungen zuständig.
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald ist für die anderen Ausnahmebewilligungen zuständig.
 
-<sup>3</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz[^art_16-4] entscheidet die Dienststelle Umwelt und Energie[^art_16-5].
+<sup>3</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz[^art_16-2] und Wald.
 
 [^art_16-1]: Fassung gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
-[^art_16-2]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt. 
-[^art_16-3]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
-[^art_16-4]: SR 451
-[^art_16-5]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
+[^art_16-2]: SR 451
 
-## §§ 17-18[^17_1829-1]
+## §§ 17-18 [^17_18_28-1]
 
-[^17_1829-1]: Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464). 
+[^17_18_28-1]: Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464). 
 
 ## III. Widerhandlungen
 
@@ -189,15 +204,17 @@ oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse
 
 ### § 20 <a id="art-20"></a>
 
-Erteilte Bewilligungen Die auf Grund der Verordnung zum Schutze des Soppensees und seiner Ufer vom 18. August 1961[^art_20-1] sowie vom Regierungsrat, von einem Departement oder vom Gemeinderat erteilten Bewilligungen bleiben bestehen.
+Erteilte Bewilligungen Die auf Grund der Verordnung zum Schutze des Soppensees und seiner Ufer vom 18. August 1961[^art_20-1]  sowie vom Regierungsrat, von einem Departement oder vom Gemeinderat erteilten Bewilligungen bleiben bestehen.
 
 [^art_20-1]: V XVI 268
 
-### § 21 <a id="art-21"></a>
+### aufgehoben.
 
-Aufhebung bisherigen Rechts Durch diese Verordnung werden die Verordnung zum Schutze des Soppensees und seiner Ufer vom 18. August 1961[^art_21-1] und die vorsorgliche Verfügung zum erweiterten Schutze des Soppensees und seiner Umgebung vom 26. Mai 1966[^art_21-2] aufgehoben.
+#### § 21 <a id="art-21"></a>
+
+Aufhebung bisherigen Rechts Durch diese Verordnung werden die Verordnung zum Schutze des Soppensees und seiner Ufer vom 18. August 1961[^art_21-1] und die vorsorgliche Verfügung zum erweiterten Schutze des Soppensees und seiner Umgebung vom 26. Mai 1966[^art_21-2]
 
 [^art_21-1]: V XVI 268
 [^art_21-2]: K 1966 740
 
-### § 22 <a id="art-22"></a>
+#### § 22 <a id="art-22"></a>
