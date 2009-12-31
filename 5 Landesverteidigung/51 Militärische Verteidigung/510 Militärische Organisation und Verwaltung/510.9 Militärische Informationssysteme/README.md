@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [510.91](510.91%20Bundesgesetz%20%C3%BCber%20die%20milit%C3%A4rischen%20Informationssysteme%20%28MIG%29.md) | Bundesgesetz über die militärischen Informationssysteme (MIG) | MIG | 2010-01-01 | 2010-01-01 ([AS 2009 6615](https://fedlex.data.admin.ch/eli/oc/2009/822)) |
+| [510.911](510.911%20Verordnung%20%C3%BCber%20die%20milit%C3%A4rischen%20Informationssysteme%20%28MIV%29.md) | Verordnung über die militärischen Informationssysteme (MIV) | MIV | 2010-01-01 | 2010-01-01 ([AS 2009 6667](https://fedlex.data.admin.ch/eli/oc/2009/824)) |
