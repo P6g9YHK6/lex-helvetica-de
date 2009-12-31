@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [71](71%20Gesundheit/) | Gesundheit | <details><summary>31 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Gesundheit/711%20Allgemeine%20Bestimmungen/">711</a> Allgemeine Bestimmungen (3)<br>📂 <a href="71%20Gesundheit/714%20Kantonsspital%2C%20Heime%20und%20Anstalten/">714</a> Kantonsspital, Heime und Anstalten (21)<br>📂 <a href="71%20Gesundheit/715%20Krankheitsbek%C3%A4mpfung/">715</a> Krankheitsbekämpfung (1)<br>📂 <a href="71%20Gesundheit/716%20Bet%C3%A4ubungsmittel/">716</a> Betäubungsmittel (1)<br>📂 <a href="71%20Gesundheit/717%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/">717</a> Lebensmittel und Gebrauchsgegenstände (5)</details> |
+| [71](71%20Gesundheit/) | Gesundheit | <details><summary>32 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Gesundheit/711%20Allgemeine%20Bestimmungen/">711</a> Allgemeine Bestimmungen (3)<br>📂 <a href="71%20Gesundheit/714%20Kantonsspital%2C%20Heime%20und%20Anstalten/">714</a> Kantonsspital, Heime und Anstalten (21)<br>📂 <a href="71%20Gesundheit/715%20Krankheitsbek%C3%A4mpfung/">715</a> Krankheitsbekämpfung (1)<br>📂 <a href="71%20Gesundheit/716%20Bet%C3%A4ubungsmittel/">716</a> Betäubungsmittel (1)<br>📂 <a href="71%20Gesundheit/717%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/">717</a> Lebensmittel und Gebrauchsgegenstände (6)</details> |
 | [72](72%20Umweltschutz/) | Umweltschutz | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Umweltschutz/721%20Allgemeine%20Bestimmungen/">721</a> Allgemeine Bestimmungen (7)<br>📂 <a href="72%20Umweltschutz/722%20Gew%C3%A4sserschutz/">722</a> Gewässerschutz (3)</details> |
 | [73](73%20Arbeit/) | Arbeit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Arbeit/731%20Arbeitnehmerschutz/">731</a> Arbeitnehmerschutz (2)<br>📂 <a href="73%20Arbeit/732%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">732</a> Arbeitsmarkt und Arbeitsbeschaffung (2)</details> |
 | [74](74%20Sozialversicherung/) | Sozialversicherung | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Sozialversicherung/741%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">741</a> Alters-, Hinterlassenen- und Invalidenversicherung (9)<br>📂 <a href="74%20Sozialversicherung/742%20Krankenversicherung%20und%20Unfallversicherung/">742</a> Krankenversicherung und Unfallversicherung (7)<br>📂 <a href="74%20Sozialversicherung/744%20Arbeitslosenversicherung/">744</a> Arbeitslosenversicherung (3)<br>📂 <a href="74%20Sozialversicherung/745%20Arbeitsvermittlung/">745</a> Arbeitsvermittlung (1)</details> |
