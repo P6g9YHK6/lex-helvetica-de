@@ -10,6 +10,6 @@
 |---|---|---|---|---|
 | [551.1](551.1%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2005-06-03 | 2009-07-01 |
 | [551.111](551.111%20Polizeiverordnung%20%28PolV%29.md) | Polizeiverordnung | PolV | 2008-01-01 | 2008-01-01 |
-| [551.210](551.210%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28EV%20BWIS%29.md) | Einführungsverordnung zum Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit | EV BWIS | 2007-01-01 | 2007-04-01 |
+| [551.212](551.212%20Einf%C3%BChrungsverordnung%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
 | [551.331](551.331%20Verordnung%20%C3%BCber%20den%20polizeilichen%20Erkennungsdienst.md) | Verordnung über den polizeilichen Erkennungsdienst |  | 1998-01-01 | 1998-01-01 |
 | [551.332](551.332%20Verordnung%20%C3%BCber%20den%20Einsatz%20von%20Video%C3%BCberwachungsger%C3%A4ten%20bei%E2%80%A6%20%28Videoverordnung%2C%20VidV%29.md) | Verordnung über den Einsatz von Videoüberwachungsgeräten bei Massenveranstaltungen und an öffentlichen Orten | Videoverordnung, VidV | 1998-01-01 | 2009-10-01 |
