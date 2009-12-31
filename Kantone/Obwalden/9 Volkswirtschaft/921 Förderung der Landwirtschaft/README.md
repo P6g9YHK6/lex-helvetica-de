@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [921.115](921.115%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Gew%C3%A4sserschutz%20in%20der%20Landwirtschaft.md) | Ausführungsbestimmungen über den Gewässerschutz in der Landwirtschaft |  | 2002-03-26 | 2006-05-01 ([OW OGS 2006, 041 - ABl 2006, 734](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/879/pdf_file)) |
 | [921.116](921.116%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Pflanzenschutzmassnahmen%20in%20der%20Landwirtschaft.md) | Ausführungsbestimmungen über Pflanzenschutzmassnahmen in der Landwirtschaft |  | 2007-06-15 | 2007-06-15 ([OW OGS 2007, 041 - ABl 2007, 1129](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/974/pdf_file)) |
 | [921.117](921.117%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20kontrollierte%20Ursprungsbezeichnung%20f%C3%BCr%20Weine.md) | Ausführungsbestimmungen über die kontrollierte Ursprungsbezeichnung für Weine |  | 2008-03-01 | 2008-03-01 |
+| [921.118](921.118%20Ausf%C3%BChrungsbestimmungen%20zur%20Verminderung%20der%20Ammoniakverluste%20aus%20der%20Landwirtschaft.md) | Ausführungsbestimmungen zur Verminderung der Ammoniakverluste aus der Landwirtschaft |  | 2010-01-01 | 2010-01-01 |
 | [921.41](921.41%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Familienzulagen%20f%C3%BCr%20landwirtschaftliche%E2%80%A6.md) | Vollziehungsverordnung zum Bundesgesetz über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern |  | 2002-01-01 | 2007-08-01 ([OW OGS 2007, 013 - ABl 2007, 420](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/946/pdf_file)) |
