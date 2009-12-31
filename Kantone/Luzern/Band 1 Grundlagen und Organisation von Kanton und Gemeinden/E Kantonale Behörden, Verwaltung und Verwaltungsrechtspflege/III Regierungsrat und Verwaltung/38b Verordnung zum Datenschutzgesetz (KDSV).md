@@ -4,7 +4,7 @@ nr: "38b"
 title: "Verordnung zum Datenschutzgesetz"
 short: "KDSV"
 link: "https://srl.lu.ch/app/de/texts_of_law/38b"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1991-02-26"
 in_force_since: "2005-10-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 38b Verordnung zum Datenschutzgesetz 
 
-## vom 26. Februar 1991* (Stand 1. Januar 2008)
+## vom 26. Februar 1991* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 3 Absatz 1c, 7 Absatz 2, 10 Absatz 3, 12a Absatz 3 und 20 des Datenschutzgesetzes vom 2. Juli 1990[^vom_26_februar_1991_stand_1_januar_2008-1],[^vom_26_februar_1991_stand_1_januar_2008-2]
+gestützt auf die §§ 3 Absatz 1c, 7 Absatz 2, 10 Absatz 3, 12a Absatz 3 und 20 des Datenschutzgesetzes vom 2. Juli 1990[^vom_26_februar_1991_stand_1_januar_2010-1],[^vom_26_februar_1991_stand_1_januar_2010-2]
 
 beschliesst:
 
-[^vom_26_februar_1991_stand_1_januar_2008-1]: SRL Nr. 38
-[^vom_26_februar_1991_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 4. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 291). 
+[^vom_26_februar_1991_stand_1_januar_2010-1]: SRL Nr. 38
+[^vom_26_februar_1991_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 4. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 291). 
 
 ### § 1 <a id="art-1"></a>
 
@@ -36,9 +36,9 @@ Personengesellschaften Personengesellschaften des Handelsrechts sind die Kollekt
 
 ### § 3[^art_3-1] <a id="art-3"></a>
 
-Unterstellte Gemeinwesen Neben dem Kanton und den Einwohner-, Kirch- und Korporationsgemeinden sind die Gebäudeversicherung des Kantons Luzern, die Universität Luzern und die Lustat Statistik Luzern als Anstalten dem Datenschutzgesetz unterstellt. 2
+Unterstellte Gemeinwesen Neben dem Kanton und den Einwohner-, Kirch- und Korporationsgemeinden sind die Gebäudeversicherung des Kantons Luzern, die Universität Luzern, die Lustat Statistik Luzern und der Verkehrsverbund Luzern als Anstalten dem Datenschutzgesetz unterstellt. 2
 
-[^art_3-1]: Fassung gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208). 
+[^art_3-1]: Fassung gemäss Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 309). 
 
 ### § 4[^art_4-1] <a id="art-4"></a>
 
@@ -56,7 +56,10 @@ Verhältnismässigkeit des Bearbeitens Das Bearbeiten von Personendaten ist verh
 
 <sup>3</sup> Beim Einsatz von Mitteln der Informatik richtet sich die Datensicherung nach den Vorschriften der Informatik-Verordnung[^art_6-1] .
 
-[^art_6-1]: SRL Nr. 39
+<sup>4</sup> Jede Bearbeitung von Daten von verknüpften Datenbanken ist zu protokollieren. Die Zugriffsprotokolle sind mindestens ein Jahr aufzubewahren. Sie dürfen nur vom Beauftragten für den Datenschutz oder bei Verdacht auf Verstoss gegen Normen der Rechtsordnung von der untersuchenden Stelle eingesehen werden.[^art_6-2]
+
+[^art_6-1]: SRL Nr. 26a
+[^art_6-2]: Eingefügt durch Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 443).
 
 ### § 7 Bekanntgeben von Personendaten der Polizei <a id="art-7"></a>
 
@@ -77,7 +80,7 @@ Verhältnismässigkeit des Bearbeitens Das Bearbeiten von Personendaten ist verh
 
 [^art_8-1]: Die Rechtsgrundlage für die Veröffentlichung des Verzeichnisses der Fahrzeughalter findet sich in Artikel 104 Absatz 5 des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958 (SR 741.01). 
 [^art_8-2]: Fassung gemäss Änderung vom 25. August 1992, in Kraft seit dem 1. September 1992 (G 1992 269).
-[^art_8-3]: SRL Nr. 203
+[^art_8-3]: SRL Nr. 201
 
 ### § 8a[^art_8a-1] Grenzüberschreitende Bekanntgabe <a id="art-8a"></a>
 
@@ -99,9 +102,11 @@ Kurzfristig geführte Datensammlung Kurzfristig geführt wird eine Datensammlung
 
 ### § 11 Auskunft über Personendaten der Polizei <a id="art-11"></a>
 
-<sup>1</sup> Das Gesuch der betroffenen Person um Auskunft über Personendaten der Polizei ist schriftlich beim Kommando der Kantonspolizei zu stellen.
+<sup>1</sup> Das Gesuch der betroffenen Person um Auskunft über Personendaten der Polizei ist schriftlich beim Kommando der Luzerner Polizei[^art_11-1]  zu stellen.
 
 <sup>2</sup> Soweit die Auskunft im Sinn von § 19 Absatz 2 des Gesetzes verweigert wird, kann der Entscheid dahin lauten, dass keine Personendaten bearbeitet werden, über die Auskunft zu erteilen ist.
+
+[^art_11-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
 ### § 12 Aufsichtsstelle des Gemeinwesens <a id="art-12"></a>
 
