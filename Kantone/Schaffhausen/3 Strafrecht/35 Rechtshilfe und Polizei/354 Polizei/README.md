@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | [354.100](354.100%20Polizeigesetz.md) | Polizeigesetz |  | 2006-01-01 | 2009-01-01 |
 | [354.110](354.110%20Beschluss%20%C3%BCber%20den%20Personalbestand%20der%20Schaffhauser%20Polizei.md) | Beschluss über den Personalbestand der Schaffhauser Polizei |  | 2004-12-13 | 2004-12-13 |
-| [354.111](354.111%20Polizeiverordnung%20%28PolV%29.md) | Polizeiverordnung | PolV | 2004-10-01 | 2007-06-01 |
-| [354.112](354.112%20Verordnung%20%C3%BCber%20die%20polizeiliche%20Datenbearbeitung%20%28PolDatV%29.md) | Verordnung über die polizeiliche Datenbearbeitung | PolDatV | 2004-04-01 | 2004-04-01 |
+| [354.111](354.111%20Polizeiverordnung%20%28PolV%29.md) | Polizeiverordnung | PolV | 2004-10-01 | 2010-01-01 |
+| [354.112](354.112%20Verordnung%20%C3%BCber%20die%20polizeiliche%20Datenbearbeitung%20%28PolDatV%29.md) | Verordnung über die polizeiliche Datenbearbeitung | PolDatV | 2004-04-01 | 2010-01-01 |
 | [354.113](354.113%20Verwaltungsvereinbarung%20zwischen%20dem%20Kanton%20Schaffhausen%20und%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6.md) | Verwaltungsvereinbarung zwischen dem Kanton Schaffhausen und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement bzw. die Oberzolldirektion über die Zusammenarbeit zwischen der Schaffhauser Polizei und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung |  | 2003-10-13 | 2008-06-01 |
 | [354.114](354.114%20Vereinbarung%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20einer%20Ostschweizer%20Polizeischule%20in%20Amriswil.md) | Vereinbarung über die Errichtung und den Betrieb einer Ostschweizer Polizeischule in Amriswil |  | 2006-01-01 | 2006-01-01 |
 | [354.211](354.211%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Stadtrat Schaffhausen über die Zusammenarbeit zwischen der Schaffhauser Polizei und der Verwaltungspolizei Schaffhausen (Zusammenarbeitsvereinbarung) |  | 2001-01-01 | 2001-01-01 |
@@ -22,3 +22,4 @@
 | [354.312](354.312%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2006-11-09 | 2006-11-09 |
 | [354.410](354.410%20Beschluss%20betreffend%20die%20Genehmigung%20des%20Beitritts%20des%20Kantons%20Schaffhausen%20zum%20revidierten%E2%80%A6.md) | Beschluss betreffend die Genehmigung des Beitritts des Kantons Schaffhausen zum revidierten Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007; Änderung vom 2. Februar 2012 |  | 2009-09-11 | 2009-09-11 |
 | [354.411](354.411%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 |  | 2009-10-13 | 2009-10-13 |
+| [354.420](354.420%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
