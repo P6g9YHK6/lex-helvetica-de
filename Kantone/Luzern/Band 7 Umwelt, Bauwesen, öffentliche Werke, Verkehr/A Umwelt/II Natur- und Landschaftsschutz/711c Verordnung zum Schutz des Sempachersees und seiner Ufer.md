@@ -3,7 +3,7 @@ canton: "LU"
 nr: "711c"
 title: "Verordnung zum Schutz des Sempachersees und seiner Ufer"
 link: "https://srl.lu.ch/app/de/texts_of_law/711c"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2003-02-14"
 in_force_since: "2004-04-01"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Nr. 711c Verordnung zum Schutz des Sempachersees und seiner Ufer 
 
-## vom 14. Februar 2003* (Stand 1. Januar 2008)
+## vom 14. Februar 2003* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -36,11 +36,11 @@ f. Landschaftsschutzzone und g. Erholungszone.
 
 <sup>1</sup> Die Zonen sind in den Schutzplänen Nord und Süd 1:5000 vom 14. Februar 2003 eingezeichnet. Die Schutzpläne sind Bestandteil dieser Verordnung.
 
-<sup>2</sup> Die Pläne liegen in den Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon, Sempach und Sursee und in der Dienststelle Umwelt und Energie zur Einsicht auf.<sup>2</sup>
+<sup>2</sup> Die Pläne liegen in den Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon, Sempach und Sursee und in der Dienststelle Landwirtschaft und Wald<sup>2</sup> zur Einsicht auf.<sup>3</sup>
 
 ### § 4 <a id="art-4"></a>
 
-Markierung Die Ruhezonen für Wasservögel und die Reservatzone werden durch die Dienststelle Umwelt und Energie<sup>3</sup> markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei nicht behindert wird.
+Markierung Die Ruhezonen für Wasservögel und die Reservatzone werden durch die Dienststelle Landwirtschaft und Wald markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei nicht behindert wird.
 
 ## II. Schutz- und Nutzungsbestimmungen
 
@@ -175,10 +175,10 @@ bringen x[^art_14-1] [^art_14-2] e. Gebiete zu betreten oder zu befahren
 
 dergleichen abzulagern
 
-| h. | landwirtschaftliche Nutzflächen mit | x | x | x |
+| h. | landwirtschaftliche Nutzflächen mit He- | x | x | x |
 |---|---|---|---|---|
 
-Hecken oder Lebhägen zum Zweck der Erholungsnutzung zu unterteilen
+cken oder Lebhägen zum Zweck der Erholungsnutzung zu unterteilen
 
 | i. | abseits von Wegen zu reiten | x | | |
 |---|---|---|---|---|
@@ -194,15 +194,15 @@ stationieren 7
 
 [^art_14-1]: Erlaubt sind Ausnahmen für Pflegearbeiten und für die Aufsicht sowie das Betreten entlang des Zällmoosweges bei gefrorenem Boden oder Schnee. 
 [^art_14-2]: Seeanstösserinnen und Seeanstössern ist der Zugang zu den eigenen Bauten und Anlagen jederzeit gestattet. 
-[^art_14-3]: Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Umwelt und Energie.
+[^art_14-3]: Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Landwirtschaft und Wald.
 
 ##### § 15 Pflege und Bewirtschaftung der Reservat- und der Naturschutzzone <a id="art-15"></a>
 
-<sup>1</sup> Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen der Reservat- und der Naturschutzzone. Die Dienststelle Umwelt und Energie kann mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
+<sup>1</sup> Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen der Reservat- und der Naturschutzzone. Die Dienststelle Landwirtschaft und Wald kann mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
 
-<sup>2</sup> Die Streueflächen sind einmal pro Jahr zu mähen. Die extensiv genutzten Wiesen dürfen zwei- bis dreimal pro Jahr gemäht werden. Streueflächen dürfen frühestens am 15. September, extensiv genutzte Wiesen frühestens am 15. Juni gemäht werden; das Schnittgut ist bis 15. Februar wegzuführen. Besteht eine Bewirtschaftungsvereinbarung mit der Dienststelle Umwelt und Energie, gelten die darin festgelegten Schnittintervalle und -zeitpunkte.
+<sup>2</sup> Die Streueflächen sind einmal pro Jahr zu mähen. Die extensiv genutzten Wiesen dürfen zwei- bis dreimal pro Jahr gemäht werden. Streueflächen dürfen frühestens am 15. September, extensiv genutzte Wiesen frühestens am 15. Juni gemäht werden; das Schnittgut ist bis 15. Februar wegzuführen. Besteht eine Bewirtschaftungsvereinbarung mit der Dienststelle Landwirtschaft und Wald, gelten die darin festgelegten Schnittintervalle und -zeitpunkte.
 
-<sup>3</sup> Der Unterhalt bestehender Gräben ist in Absprache mit der Dienststelle Umwelt und Energie zulässig.
+<sup>3</sup> Der Unterhalt bestehender Gräben ist in Absprache mit der Dienststelle Landwirtschaft und Wald zulässig.
 
 <sup>4</sup> Wird die Pflege der Reservat- oder der Naturschutzzone vernachlässigt, kann der Kanton Ersatzmassnahmen treffen.
 
@@ -222,13 +222,13 @@ stationieren 7
 
 <sup>1</sup> Der Schutz, die Nutzung und die Pflege der Gehölze richten sich nach den Bestimmungen der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989<sup>8</sup>.
 
-<sup>2</sup> Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt die Dienststelle Umwelt und Energie. Im Wald ist die Revierförsterin oder der Revierförster zuständig<sup>9</sup>.
+<sup>2</sup> Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt die Dienststelle Landwirtschaft und Wald. Im Wald ist die Revierförsterin oder der Revierförster zuständig<sup>9</sup>.
 
 <sup>3</sup> Für Ufergehölze oder andere Pflanzungen sind einheimische, standortgerechte Baum- und Straucharten zu verwenden. 8
 
 #### § 18 Revitalisierung <a id="art-18"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie fördert die Wiederherstellung der natürlichen Ried- und Ufervegetation oder anderer naturnaher und standortgerechter Lebensräume für Tiere und Pflanzen.
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald fördert die Wiederherstellung der natürlichen Ried- und Ufervegetation oder anderer naturnaher und standortgerechter Lebensräume für Tiere und Pflanzen.
 
 <sup>2</sup> Massnahmen, die über die Nutzungsbeschränkungen der §§ 9, 10 und 14 sowie über die ordentliche Pflege und Bewirtschaftung gemäss § 15 hinausgehen, sind über Vereinbarungen mit den Grundeigentümerinnen und -eigentümern oder mit den Bewirtschafterinnen und Bewirtschaftern zu verwirklichen.
 
@@ -242,9 +242,9 @@ stationieren 7
 
 #### § 20 Zuständigkeit <a id="art-20"></a>
 
-<sup>1</sup> Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation<sup>11</sup> gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001<sup>12</sup>, b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+<sup>1</sup> Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation<sup>11</sup> gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001<sup>12</sup>, b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966<sup>13</sup> entscheidet die Dienststelle Umwelt und Energie. 9
+<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966<sup>13</sup> entscheidet die Dienststelle Landwirtschaft und Wald. 9
 
 ## III. Widerhandlungen
 
@@ -270,9 +270,9 @@ Im Namen des Regierungsrates Schultheiss: Margrit Fischer-Willimann Staatsschrei
 
 <sup>1</sup> SRL Nr. 709a
 
-<sup>2</sup> Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+<sup>2</sup> Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 3, 4, 14, 15, 17, 18 und 20 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
 
-<sup>3</sup> Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 4, 14, 15, 17, 18 und 20 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
+<sup>3</sup> Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 <sup>4</sup> SRL Nr. 760
 
@@ -288,9 +288,9 @@ x: in der entsprechenden Zone verboten
 
 mungen zur Bestandesgarantie (Art. 24c Raumplanungsgesetz, SR 700; Art. 41–43 Raumplanungs-
 
-verordnung, SR 700.1). Wenn Bauten und Anlagen den Sempachersee in Anspruch nehmen, ist zu-
+verordnung, SR 700.1). Wenn Bauten und Anlagen den Sempachersee in Anspruch nehmen, ist
 
-dem das kantonale Wasserbaugesetz (SRL Nr. 760) zu beachten.
+zudem das kantonale Wasserbaugesetz (SRL Nr. 760) zu beachten.
 
 <sup>1</sup> Zulässig sind Einrichtungen für den Privatgebrauch ausserhalb des Uferbereichs (§ 11 Absatz 4).
 
