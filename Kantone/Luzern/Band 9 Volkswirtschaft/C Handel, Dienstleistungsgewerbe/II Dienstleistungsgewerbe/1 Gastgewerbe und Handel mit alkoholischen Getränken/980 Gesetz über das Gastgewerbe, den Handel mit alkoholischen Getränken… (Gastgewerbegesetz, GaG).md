@@ -4,7 +4,7 @@ nr: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbegesetz, GaG"
 link: "https://srl.lu.ch/app/de/texts_of_law/980"
-version_date: "2009-09-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1997-09-15"
 in_force_since: "2004-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 980 Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbegesetz) 
 
-## vom 15. September 1997* (Stand 1. September 2009)
+## vom 15. September 1997* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 3. September 1996[^vom_15_september_1997_stand_1_september_-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 3. September 1996[^vom_15_september_1997_stand_1_januar_201-1],
 
 beschliesst:
 
-[^vom_15_september_1997_stand_1_september_-1]: GR 1996 1280
+[^vom_15_september_1997_stand_1_januar_201-1]: GR 1996 1280
 
 ## I. Allgemeine Bestimmungen
 
@@ -99,11 +99,15 @@ Persönliche Voraussetzungen
 
 <sup>1</sup> Wer um eine Bewilligung nachsucht, muss handlungsfähig sein und Gewähr für die einwandfreie Führung des Betriebs oder des Anlasses bieten.
 
-<sup>2</sup> Die Bewilligung kann verweigert werden, wenn der Gesuchsteller oder die Gesuchstellerin in den letzten fünf Jahren wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, der Fremdenpolizeigesetzgebung oder der Arbeitsgesetzgebung bestraft worden ist.
+<sup>2</sup> Die Bewilligung kann verweigert werden, wenn der Gesuchsteller oder die Gesuchstellerin in den letzten fünf Jahren wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, des Ausländerrechts oder der Arbeitsgesetzgebung bestraft worden ist.[^art_9-1]
+
+[^art_9-1]: Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 349). 
 
 ### 5
 
 #### § 10 <a id="art-10"></a>
+
+haben, diesen Betrieb weiterführen wollen und fähig erscheinen, ihn einwandfrei zu führen.
 
 #### § 11 <a id="art-11"></a>
 
@@ -141,9 +145,11 @@ Betriebsanschrift für gastgewerbliche Betriebe
 
 Entzug
 
-<sup>1</sup> Eine Bewilligung kann ganz oder teilweise entzogen werden, a. wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind, b. wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, der Fremdenpolizeigesetzgebung oder der Arbeitsgesetzgebung bestraft worden ist, c. wenn der Betrieb wiederholt übermässigen Lärm oder eine andere Belästigung der Umgebung verursacht und der Bewilligungsinhaber oder die Bewilligungsinhaberin die Massnahmen, die für die Behebung dieser Immissionen angeordnet werden, nicht trifft, d. wenn die Bewilligungsabgaben trotz Mahnungen nicht fristgerecht entrichtet werden.
+<sup>1</sup> Eine Bewilligung kann ganz oder teilweise entzogen werden, a. wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind, b. wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, des Ausländerrechts oder der Arbeitsgesetzgebung bestraft worden ist,[^art_15-1] c. wenn der Betrieb wiederholt übermässigen Lärm oder eine andere Belästigung der Umgebung verursacht und der Bewilligungsinhaber oder die Bewilligungsinhaberin die Massnahmen, die für die Behebung dieser Immissionen angeordnet werden, nicht trifft, d. wenn die Bewilligungsabgaben trotz Mahnungen nicht fristgerecht entrichtet werden.
 
 <sup>2</sup> In dringenden Fällen können vorsorgliche Massnahmen angeordnet werden.
+
+[^art_15-1]: Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 349). 
 
 ## V. Wirtschaftspolizeiliche Bestimmungen
 
@@ -164,6 +170,8 @@ Aufsichtsorgane, Kontrolle
 ### 7
 
 #### § 17 <a id="art-17"></a>
+
+<sup>2</sup> An Jugendliche unter 18 Jahren sind die Abgabe und der Ausschank von gebrannten Wassern oder verdünnten alkoholhaltigen Getränken auf der Basis von gebrannten Wassern verboten.
 
 <sup>3</sup> Die zuständige Behörde kann Testkäufe vornehmen oder vornehmen lassen. Sie arbeitet dazu mit Fachstellen des Jugendschutzes zusammen. Die Kosten trägt der Kanton.[^art_17-1]
 
@@ -284,7 +292,7 @@ Strafe[^art_32-1]
 
 <sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Busse bis 10 000 Franken erkannt werden.[^art_32-3]
 
-<sup>3</sup> In leichten Fällen kann die Kantonspolizei eine Verwarnung aussprechen, anstatt die Strafverfolgung zu beantragen.[^art_32-4]
+<sup>3</sup> In leichten Fällen kann die Luzerner Polizei eine Verwarnung aussprechen, anstatt die Strafverfolgung zu beantragen.[^art_32-4]
 
 <sup>4</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -345,12 +353,12 @@ Das Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Ja
 
 #### § 40 <a id="art-40"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 1998 in Kraft. Es unterliegt dem fakultativen Referendum.<sup>20</sup>
+Inkrafttreten Das Gesetz tritt am 1. Januar 1998 in Kraft. Es unterliegt dem fakultativen Referendum.<sup>22</sup>
 
 Luzern, 15. September 1997
 
 Im Namen des Grossen Rates Der Präsident: Josef Wermelinger Der Staatsschreiber: Viktor Baumeler
 
-<sup>19</sup> <sup>G 1986 254 und 261 (SRL Nr. 994)</sup>
+<sup>21</sup> <sup>G 1986 254 und 261 (SRL Nr. 994)</sup>
 
-<sup>20</sup> <sup>Die Referendumsfrist lief am 19. November 1997 unbenützt ab (K 1997 3085).</sup>
+<sup>22</sup> <sup>Die Referendumsfrist lief am 19. November 1997 unbenützt ab (K 1997 3085).</sup>
