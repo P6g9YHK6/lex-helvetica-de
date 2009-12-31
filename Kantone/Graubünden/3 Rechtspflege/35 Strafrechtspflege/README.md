@@ -16,7 +16,7 @@
 | [350.100](350.100%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Strafprozessordnung%20%28EGzStPO%29.md) | Einführungsgesetz zur Schweizerischen Strafprozessordnung | EGzStPO | 2008-05-01 | 2008-05-01 |
 | [350.100](350.100%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20auf%20der%20Stelle%20%281998%29.md) | Verordnung über die Erhebung von Ordnungsbussen auf der Stelle |  | 1998-10-27 | 2008-05-01 |
 | [350.140](350.140%20Verordnung%20%C3%BCber%20die%20Leumundszeugnisse.md) | Verordnung über die Leumundszeugnisse |  | 1992-09-01 | 2007-04-01 |
-| [350.150](350.150%20Verordnung%20zur%20DNA-Profil-Gesetzgebung%20des%20Bundes.md) | Verordnung zur DNA-Profil-Gesetzgebung des Bundes |  | 2008-01-01 | 2008-01-01 |
+| [350.150](350.150%20Verordnung%20zur%20DNA-Profil-Gesetzgebung%20des%20Bundes.md) | Verordnung zur DNA-Profil-Gesetzgebung des Bundes |  | 2008-01-01 | 2010-01-01 |
 | [350.200](350.200%20Verordnung%20%C3%BCber%20die%20Kosten%20im%20Strafverfahren.md) | Verordnung über die Kosten im Strafverfahren |  | 2001-01-01 | 2001-01-01 |
 | [350.230](350.230%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20und%20Entsch%C3%A4digung%20der%20im%20Strafverfahren%20mitwirkenden%20Personen%20sowie%E2%80%A6.md) | Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen |  | 2002-08-13 | 2009-04-01 |
 | [350.250](350.250%20Verordnung%20%C3%BCber%20die%20schriftliche%20Mitteilung%20von%20Strafentscheiden.md) | Verordnung über die schriftliche Mitteilung von Strafentscheiden |  | 2004-02-15 | 2010-01-01 |
