@@ -4,7 +4,7 @@ nr: "25"
 title: "Gesetz über die Harmonisierung amtlicher Register"
 short: "Registergesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/25"
-version_date: "2009-08-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "2009-05-25"
 in_force_since: "2009-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 25 Gesetz über die Harmonisierung amtlicher Register (Registergesetz) 
 
-## vom 25. Mai 2009* (Stand 1. August 2009)
+## vom 25. Mai 2009* (Stand 1. Januar 2010)
 
 Der Kantonsrat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Januar 2009[^vom_25_mai_2009_stand_1_august_2009-1]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Januar 2009[^vom_25_mai_2009_stand_1_januar_2010-1]
 
 beschliesst:
 
-[^vom_25_mai_2009_stand_1_august_2009-1]: Erscheint in den Verhandlungen des Kantonsrates 2009.
+[^vom_25_mai_2009_stand_1_januar_2010-1]: Erscheint in den Verhandlungen des Kantonsrates 2009.
 
 ## I. Allgemeine Bestimmungen
 
@@ -47,7 +47,7 @@ Zweck
 
 ## II. Begriffe
 
-### ist der
+### ist der Haupt-
 
 #### § 3 <a id="art-3"></a>
 
@@ -55,7 +55,7 @@ Hauptwohnsitz
 
 <sup>1</sup> Hauptwohnsitz im Sinn dieses Gesetzes hat eine Person in der Gemeinde, in der sie beabsichtigt, dauernd zu verbleiben, um dort den Mittelpunkt ihres Lebens zu begründen.
 
-<sup>2</sup> Für Ausländerinnen und Ausländer mit Anmeldepflicht nach Artikel 12 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005[^art_3-1] Hauptwohnsitz in jener Gemeinde, für welche die Aufenthalts- oder Niederlassungsbewilligung erteilt wurde.
+<sup>2</sup> Für Ausländerinnen und Ausländer mit Anmeldepflicht nach Artikel 12 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005[^art_3-1] wohnsitz in jener Gemeinde, für welche die Aufenthalts- oder Niederlassungsbewilligung erteilt wurde.
 
 <sup>3</sup> Eine Person kann nur einen Hauptwohnsitz haben.
 
@@ -93,11 +93,12 @@ Allgemeines
 
 Einwohnerregister der Gemeinden
 
-<sup>1</sup> Die Gemeinden führen ein Einwohnerregister gemäss § 13 des Gesetzes über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948[^art_8-1] .
+<sup>1</sup> Die Gemeinden führen ein Einwohnerregister gemäss § 13 des Gesetzes über die Niederlassung und den Aufenthalt vom 1. Dezember 1948[^art_8-1].[^art_8-2]
 
 <sup>2</sup> Im Einwohnerregister werden alle Personen mit Haupt- oder Nebenwohnsitz in der Gemeinde registriert.
 
 [^art_8-1]: SRL Nr. 5. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_8-2]: Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 349). 
 
 ### § 9 <a id="art-9"></a>
 
@@ -105,7 +106,9 @@ Kantonale Einwohnerplattform
 
 <sup>1</sup> Der Kanton betreibt zur Erfüllung der gesetzlich vorgeschriebenen Aufgaben des Kantons und der Gemeinden sowie zu statistischen Zwecken eine kantonale Einwohnerplattform als Replikat der Einwohnerregister der Gemeinden.
 
-<sup>2</sup> Die kantonale Einwohnerplattform enthält die Merkmale der Einwohnerregister der Gemeinden gemäss § 13 Absatz 2 des Gesetzes über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948 sowie diejenigen Merkmale, deren Führung der Regierungsrat gestützt auf § 13 Absatz 3 des gleichen Gesetzes in der Verordnung zusätzlich vorschreibt.
+<sup>2</sup> Die kantonale Einwohnerplattform enthält die Merkmale der Einwohnerregister der Gemeinden gemäss § 13 Absatz 2 des Gesetzes über die Niederlassung und den Aufenthalt sowie diejenigen Merkmale, deren Führung der Regierungsrat gestützt auf § 13 Absatz 3 des gleichen Gesetzes in der Verordnung zusätzlich vorschreibt.[^art_9-1]
+
+[^art_9-1]: Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 349). 
 
 ### § 10 <a id="art-10"></a>
 
@@ -177,9 +180,11 @@ Systematische Verwendung
 
 <sup>1</sup> Die vom Bundesrecht ermächtigten Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut sind, dürfen die AHV-Versichertennummer für die Erfüllung ihrer gesetzlichen Aufgaben systematisch verwenden.
 
-<sup>2</sup> Folgende Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut und nicht unter Absatz 1 genannt sind, dürfen die AHV-Versichertennummer für die Erfüllung ihrer gesetzlichen Aufgaben systematisch verwenden: a. Kantonspolizei, b. Strassenverkehrsamt, c. Grundbuchämter, d. Gebäudeversicherung des Kantons Luzern, e. Kantonsärztliche Dienste, f. Kollektivhaushalte, die gemäss Bundesrecht an die Einwohnerregister Daten liefern müssen.
+<sup>2</sup> Folgende Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut und nicht unter Absatz 1 genannt sind, dürfen die AHV-Versichertennummer für die Erfüllung ihrer gesetzlichen Aufgaben systematisch verwenden: a. Luzerner Polizei[^art_17-1] , b. Strassenverkehrsamt, c. Grundbuchämter, d. Gebäudeversicherung des Kantons Luzern, e. Kantonsärztliche Dienste, f. Kollektivhaushalte, die gemäss Bundesrecht an die Einwohnerregister Daten liefern müssen.
 
 <sup>3</sup> Andere Stellen und Institutionen dürfen die AHV-Versichertennummer zur Erfüllung ihrer gesetzlichen Aufgaben nur dann systematisch verwenden, wenn ein Gesetz dies vorsieht.
+
+[^art_17-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2099 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
 ## VII. Datenschutz
 
@@ -198,6 +203,8 @@ Sperrvermerke Sperrvermerke im Einwohnerregister der Gemeinde gemäss § 11 Absa
 ### eingehalten sind.
 
 #### § 20 <a id="art-20"></a>
+
+nalen Register gemäss den §§ 9–11, die für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich sind.
 
 <sup>2</sup> Die zentrale Statistikstelle des Kantons kann zu statistischen Zwecken auf alle Daten der kantonalen Register zugreifen, wenn die Voraussetzungen gemäss den §§ 22–24 des Statistikgesetzes vom 13. Februar 2006[^art_20-1]
 
@@ -225,6 +232,8 @@ Erstzuweisung des EWID
 
 8
 
+dere Hälfte der Kosten. Der Regierungsrat regelt das Nähere. Er berücksichtigt dabei die Grösse und bereits erfolgte Vorarbeiten der einzelnen Gemeinden.
+
 ### Aufbau der kantonalen Register
 
 #### § 23 <a id="art-23"></a>
@@ -235,9 +244,7 @@ Erstzuweisung des EWID
 
 <sup>3</sup> Das kantonale Betriebs- und Unternehmensregister wird mittels Datenübernahme aus dem eidgenössischen Betriebs- und Unternehmensregister aufgebaut.
 
-### Änderung von Erlassen geändert:
-
-### 8 , 9 , . 10
+### Änderung von Erlassen geändert: , 11 12 , 13 .
 
 #### § 24 <a id="art-24"></a>
 
