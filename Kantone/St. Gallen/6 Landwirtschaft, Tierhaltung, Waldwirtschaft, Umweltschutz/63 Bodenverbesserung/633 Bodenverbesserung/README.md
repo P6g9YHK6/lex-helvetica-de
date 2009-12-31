@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [633.32](633.32%20Regierungsratsbeschluss%20betreffend%20Bau-%20und%20Baumschlagsverbot%20im%20Meliorationsgebiet%20Rheintal.md) | Regierungsratsbeschluss betreffend Bau- und Baumschlagsverbot im Meliorationsgebiet Rheintal |  | 1943-03-09 | 1943-03-09 |
 | [633.33](633.33%20Regierungsratsbeschluss%20betreffend%20die%20Torfausbeutung%20im%20Meliorationsgebiet%20der%20Rheinebene.md) | Regierungsratsbeschluss betreffend die Torfausbeutung im Meliorationsgebiet der Rheinebene |  | 1955-12-24 | 2006-12-12 |
 | [633.4](633.4%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20betreffend%20die%20Melioration%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.Gallen |  | 1996-02-21 | 1996-02-21 |
+| [633.40](633.40%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20zum%20Nachtrag%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zum Nachtrag zur Interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.Gallen |  | 2010-01-01 | 2010-01-01 |
 | [633.41](633.41%20Interkantonale%20Vereinbarung%20betreffend%20die%20Melioration%20der%20Linthebene%20in%20den%20Kantonen%20Schwyz%E2%80%A6.md) | Interkantonale Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.Gallen |  | 1997-01-01 | 1997-01-01 |
 | [633.81](633.81%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Strassenkorporation%20%C2%ABSuruggen-Flecken-Kellersegg%C2%BB.md) | Interkantonale Vereinbarung über die Strassenkorporation «Suruggen-Flecken-Kellersegg» |  | 1988-09-20 | 1988-09-20 |
 | [633.920](633.920%20Grossratsbeschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Melioration%20Niederhelfenschwil.md) | Grossratsbeschluss über einen Staatsbeitrag an die Melioration Niederhelfenschwil |  | 1969-01-01 | 1969-01-01 |
