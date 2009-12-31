@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [362](362%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20und%20die%20Umsetzung%20der%20bilateralen%20Abkommen%20mit%20der%20EU%E2%80%A6.md) | Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin |  | 2008-03-01 | 2008-12-12 ([AS 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [362.0](362.0%20Verordnung%20%C3%BCber%20den%20nationalen%20Teil%20des%20Schengener%20Informationssystems%20%28N-SIS%29%E2%80%A6%20%28N-SIS-Verordnung%29%20%282008%29.md) | Verordnung vom 7. Mai 2008 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) |  | 2008-06-01 | 2009-01-01 ([AS 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [362.1](362.1%20Vereinbarung%20zwischen%20Bund%20und%20Kantonen%20betreffend%20Umsetzung%2C%20Anwendung%20und%20Entwicklung%E2%80%A6.md) | Vereinbarung vom 20. März 2009 zwischen Bund und Kantonen betreffend Umsetzung, Anwendung und Entwicklung des Schengen/Dublin-Besitzstands |  | 2009-04-01 | 2009-04-01 ([AS 2009 1139](https://fedlex.data.admin.ch/eli/oc/2009/185)) |
+| [362.2](362.2%20Bundesgesetz%20%C3%BCber%20den%20Informationsaustausch%20zwischen%20den%20Strafverfolgungsbeh%C3%B6rden%20des%20Bundes%E2%80%A6%20%282009%29.md) | Bundesgesetz vom 12. Juni 2009 über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und denjenigen der anderen Schengen-Staaten (Schengen-Informationsaustausch-Gesetz, SIaG) | SIaG | 2010-01-01 | 2010-01-01 ([AS 2009 6583](https://fedlex.data.admin.ch/eli/oc/2009/815)) |
 | [363](363%20Bundesgesetz%20%C3%BCber%20die%20Verwendung%20von%20DNA-Profilen%20im%20Strafverfahren%E2%80%A6%20%28DNA-Profil-Gesetz%29.md) | Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) |  | 2005-01-01 | 2005-01-01 ([AS 2004 5269](https://fedlex.data.admin.ch/eli/oc/2004/811)) |
 | [363.1](363.1%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20DNA-Profilen%20im%20Strafverfahren%E2%80%A6%20%28DNA-Profil-Verordnung%29.md) | Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung) |  | 2005-01-01 | 2008-12-05 ([AS 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [363.11](363.11%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Leistungs-%20und%20Qualit%C3%A4tsanforderungen%E2%80%A6%20%28DNA-Analyselabor-Verordnung%20EJPD%29%20%282005%29.md) | Verordnung des EJPD vom 29. Juni 2005 über die Leistungs- und Qualitätsanforderungen für forensische DNA-Analyselabors (DNA-Analyselabor-Verordnung EJPD) |  | 2005-08-01 | 2005-08-01 ([AS 2005 3341](https://fedlex.data.admin.ch/eli/oc/2005/486)) |
