@@ -3,8 +3,8 @@ sr: "273"
 title: "Bundesgesetz vom 4. Dezember 1947 über den Bundeszivilprozess"
 short: "BZP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20100101/de"
+version_date: "2010-01-01"
 type: "Bundesgesetz"
 adopted: "1947-12-04"
 in_force_since: "1948-07-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Bundesgesetz über den Bundeszivilprozess 
 
-vom 4. Dezember 1947 (Stand am 18. April 2006)
+vom 4. Dezember 1947 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -21,7 +21,7 @@ gestützt auf die Artikel 106–114 der Bundesverfassung[^preamble-1],[^preamble
 
 beschliesst:
 
-[^preamble-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).  
+[^preamble-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101). 
 [^preamble-2]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719 2724; BBl 1999 9518 9606). 
 [^preamble-3]: BBl 1947 I 989 
 
@@ -34,7 +34,7 @@ Anwendungs- [^art_1-2] Dieses Gesetz regelt das Verfahren in den vom Bundesgeric
 <sup>2</sup> Es wird ergänzt durch die Vorschriften des ersten, zweiten und sechsten Kapitels des BGG, soweit die folgenden Bestimmungen nicht Abweichendes enthalten.
 
 [^art_1-1]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
-[^art_1-2]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).  
+[^art_1-2]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101). 
 [^art_1-3]: SR 173.110 
 
 ### Art. 2 <a id="art-2"></a>
@@ -43,7 +43,7 @@ Zuständigkeit [^art_2-1] Die Klage beim Bundesgericht setzt voraus, dass nach e
 
 <sup>2</sup> Die Vereinbarung eines Gerichtsstandes in der Schweiz bindet das Bundesgericht nicht; es kann die Klage von Amtes wegen zurückweisen. Hat jedoch eine Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder eine Niederlassung in der Schweiz oder ist nach dem Bundesgesetz vom 18. Dezember 1987[^art_2-2] über das Internationale Privatrecht auf den Streitgegenstand schweizerisches Recht anzuwenden, so ist das Bundesgericht zur Annahme der Klage verpflichtet.[^art_2-3]
 
-[^art_2-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).  
+[^art_2-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101). 
 [^art_2-2]: SR 291 
 [^art_2-3]: Fassung gemäss Ziff. II 3 des Anhangs zum IPRG vom 18. Dez. 1987, in Kraft seit 1. Jan. 1989 (SR 291). 
 
@@ -61,9 +61,11 @@ Zuständigkeit [^art_2-1] Die Klage beim Bundesgericht setzt voraus, dass nach e
 
 #### Art. 4 <a id="art-4"></a>
 
-<sup>1</sup> Der Richter und die Parteien haben sich einer der Nationalsprachen des Bundes zu bedienen.
+<sup>1</sup> Der Richter und die Parteien haben sich einer Amtssprache des Bundes zu bedienen.[^art_4-1]
 
 <sup>2</sup> Nötigenfalls ordnet der Richter Übersetzung an.
+
+[^art_4-1]: Fassung gemäss Anhang Ziff. II 2 des Sprachengesetzes vom 5. Okt. 2007, in Kraft seit 1. Jan. 2010 (SR 441.1). 
 
 ### Instruktionsrichter
 
@@ -238,7 +240,7 @@ Die Partei kann insoweit selbständig Prozess führen als sie handlungsfähig is
 
 <sup>2</sup> Die Zuständigkeit des Gerichts wird durch nachherige Änderung der sie begründenden Tatsachen nicht berührt. Die Veräusserung der im Streite liegenden Sache oder die Abtretung des streitigen Anspruchs während der Rechtshängigkeit bleibt ohne Einfluss auf die Legitimation zur Sache.
 
-<sup>3</sup> Im übrigen bewirkt die Rechtshängigkeit nicht die Festlegung des Sachverhalts auf den Zeitpunkt der Klageeinreichung.
+<sup>3</sup> Im Übrigen bewirkt die Rechtshängigkeit nicht die Festlegung des Sachverhalts auf den Zeitpunkt der Klageeinreichung.
 
 ### Unzulässigkeitsgrund
 
@@ -257,7 +259,7 @@ Die Klageschrift hat zu enthalten:
 - c. die Angaben, die für die Zuständigkeit des Bundesgerichts erheblich sind;
 - d. die klar gefasste Darstellung der Tatsachen, die das Rechtsbegehren begründen (Art. 19);
 - e. die genaue Angabe der Beweismittel für jede Tatsache, unter Beifügung der Verzeichnisnummern der Beilagen (Buchst. f);
-- f. das numerierte Verzeichnis der Beilagen;
+- f. das nummerierte Verzeichnis der Beilagen;
 - g. das Datum und die Unterschrift des Verfassers.
 
 ### Klagenhäufung
@@ -273,7 +275,7 @@ Die Klageschrift hat zu enthalten:
 <sup>2</sup> Mehrere Personen können in der gleichen Klage als Kläger auftreten oder als Beklagte belangt werden:
 
 - a. wenn sie mit Rücksicht auf den Streitgegenstand in Rechtsgemeinschaft stehen oder aus dem gleichen tatsächlichen und rechtlichen Grunde berechtigt oder verpflichtet sind. Der Richter kann einen Dritten, der in der Rechtsgemeinschaft steht, zum Streite beiladen. Der Beigeladene wird Partei.
-- b. wenn gleichartige, auf einem im wesentlichen gleichartigen tatsächlichen und rechtlichen Grunde beruhende Ansprüche den Streitgegenstand bilden und die Zuständigkeit des Bundesgerichts für jeden einzelnen Anspruch begründet ist.
+- b. wenn gleichartige, auf einem im Wesentlichen gleichartigen tatsächlichen und rechtlichen Grunde beruhende Ansprüche den Streitgegenstand bilden und die Zuständigkeit des Bundesgerichts für jeden einzelnen Anspruch begründet ist.
 
 <sup>3</sup> Der Richter kann jederzeit verbundene Klagen trennen, wenn er es für zweckmässig hält.
 
@@ -323,7 +325,7 @@ Die Klageantwort hat zu enthalten:
 - c. die Widerklage, wenn der Beklagte eine solche erheben will (Art. 31);
 - d. die Antwort auf das Klageanbringen und die tatsächliche Begründung der Anträge in klar gefasster Darstellung (Art. 19). Die Begründung der Widerklage kann mit der Antwort verbunden oder gesondert angeschlossen werden;
 - e. die genaue Angabe der Beweis- und Gegenbeweismittel für jede Tatsache unter Beifügung der Verzeichnisnummern der Beilagen (Buchst. f), sowie die Einwendungen gegen die vom Kläger angerufenen Beweismittel;
-- f. das numerierte Verzeichnis der Beilagen;
+- f. das nummerierte Verzeichnis der Beilagen;
 - g. das Datum und die Unterschrift des Verfassers.
 
 #### Beschränkung der Antwort
@@ -356,7 +358,7 @@ Die Klageantwort hat zu enthalten:
 
 ##### Art. 33 <a id="art-33"></a>
 
-<sup>1</sup> Die Partei hat die Urkunden, auf die sie sich zum Beweise beruft, und bei Berufung auf öffentliche Register beglaubigte Auszüge daraus geheftet und numeriert der Rechtsschrift beizulegen. Vorbehalten bleibt Erlass der Vorlage gemäss Artikel 53. In umfangreichen Beilagen sind die angerufenen Stellen kenntlich zu machen.
+<sup>1</sup> Die Partei hat die Urkunden, auf die sie sich zum Beweise beruft, und bei Berufung auf öffentliche Register beglaubigte Auszüge daraus geheftet und nummeriert der Rechtsschrift beizulegen. Vorbehalten bleibt Erlass der Vorlage gemäss Artikel 53. In umfangreichen Beilagen sind die angerufenen Stellen kenntlich zu machen.
 
 <sup>2</sup> Befinden sich die Urkunden nicht in Händen der Partei, so sind die Inhaber mit Namen und Adresse zu bezeichnen. In gleicher Weise sind die angerufenen Zeugen zu bezeichnen.
 
@@ -450,7 +452,7 @@ a<sup>bis</sup>.[^art_42-2] von Personen, gegen die nach Artikel 27<sup>bis</sup
 
 [^art_42-1]: Fassung gemäss Anhang Ziff. 15 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231). 
 [^art_42-2]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr. 2001 (AS 2001 118 120; BBl 1999 7966). 
-[^art_42-3]: SR 311.0 
+[^art_42-3]: SR 311.0. Heute: nach Art. 28a. 
 
 #### Zeugenvorladung
 
@@ -466,9 +468,11 @@ In der Zeugenvorladung ist der Gegenstand der Einvernahme summarisch zu bezeichn
 
 <sup>2</sup> Der ohne genügende Entschuldigung ausbleibende Zeuge ist zu den durch sein Ausbleiben entstehenden Kosten zu verurteilen. Er kann zwangsweise vorgeführt werden.
 
-<sup>3</sup> Bleibt der Zeuge wiederholt ohne genügende Entschuldigung aus oder verweigert er trotz Hinweises auf die Straffolgen unbefugt seine Aussage, so ist er mit Haft bis zu zehn Tagen oder mit Busse bis zu 300 Franken zu bestrafen.
+<sup>3</sup> Bleibt der Zeuge wiederholt ohne genügende Entschuldigung aus oder verweigert er trotz Hinweises auf die Straffolgen unbefugt seine Aussage, so ist er mit Haft bis zu zehn Tagen oder mit Busse bis zu 300 Franken zu bestrafen.[^art_44-1]
 
 <sup>4</sup> Über das Recht zur Verweigerung des Zeugnisses und die Ungehorsamsstrafe befindet der Instruktionsrichter, in der Hauptverhandlung das Gericht.
+
+[^art_44-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
 
 #### Einvernahme
 
@@ -518,7 +522,7 @@ Der Richter kann von Amtsstellen und ausnahmsweise auch von Privatpersonen schri
 
 ##### Art. 51 <a id="art-51"></a>
 
-<sup>1</sup> Dritte sind verpflichtet, die in ihren Händen befindlichen Urkunden dem Richter vorzulegen. Sie sind dieser Verpflichtung enthoben, wenn die Urkunden sich auf Tatsachen beziehen, über die sie als Zeugen gemäss Artikel 42 die Aussage verweigern könnten. Ist die Verweigerung nur in bezug auf einzelne Teile einer Urkunde begründet, die durch Versiegelung oder auf andere Weise der Einsicht entzogen werden können, so besteht die Verpflichtung zur Vorlegung unter dieser Sicherung.
+<sup>1</sup> Dritte sind verpflichtet, die in ihren Händen befindlichen Urkunden dem Richter vorzulegen. Sie sind dieser Verpflichtung enthoben, wenn die Urkunden sich auf Tatsachen beziehen, über die sie als Zeugen gemäss Artikel 42 die Aussage verweigern könnten. Ist die Verweigerung nur in Bezug auf einzelne Teile einer Urkunde begründet, die durch Versiegelung oder auf andere Weise der Einsicht entzogen werden können, so besteht die Verpflichtung zur Vorlegung unter dieser Sicherung.
 
 <sup>2</sup> Bestreitet der Dritte den Besitz der Urkunde, so kann er über ihren Verbleib als Zeuge einvernommen werden.
 
@@ -763,11 +767,12 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>1</sup> In Urteilen, die Private zur Vornahme einer Handlung verpflichten, sind für den Fall der Nichtvornahme innert zu bestimmender Frist und in Urteilen, die sie zum Unterlassen einer Handlung verpflichten, für jede Widerhandlung die Ungehorsamsstrafen des Artikel 292 des Strafgesetzbuches[^art_76-1] von Amtes wegen anzudrohen.
 
-<sup>2</sup> Die Strafverfolgung findet auf Antrag der berechtigten Partei gemäss den Artikeln 28–31 des Strafgesetzbuches statt. Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
+<sup>2</sup> Die Strafverfolgung findet auf Antrag der berechtigten Partei gemäss den Artikeln 28–31[^art_76-2] des Strafgesetzbuches statt. Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
 
 <sup>3</sup> Der berechtigten Partei bleibt vorbehalten, statt der zwangsweisen Durchführung oder Fortführung der Vollstreckung oder nach erfolgloser Vollstreckung Schadenersatz wegen Nichterfüllung zu verlangen.
 
 [^art_76-1]: SR 311.0 
+[^art_76-2]: Heute: gemäss den Art. 30-33. 
 
 ### Realvollstreckung
 
@@ -858,7 +863,7 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 Die besondern Vorschriften anderer Bundesgesetze über vorsorgliche Verfügungen bleiben vorbehalten.
 
-## Zwölfter Titel: Schluss- und Übergangsbstimmungen
+## Zwölfter Titel: Schluss- und Übergangsbestimmungen
 
 ### Revision
 
