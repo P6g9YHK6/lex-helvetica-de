@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [641.20](641.20%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28Mehrwertsteuergesetz%2C%20MWSTG%29.md) | Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG) | MWSTG | 2010-01-01 | 2010-01-01 ([AS 2009 5203](https://fedlex.data.admin.ch/eli/oc/2009/615)) |
 | [641.201](641.201%20Mehrwertsteuerverordnung%20%28MWSTV%29.md) | Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV) | MWSTV | 2010-01-01 | 2010-01-01 ([AS 2009 6743](https://fedlex.data.admin.ch/eli/oc/2009/828)) |
 | [641.201.511](641.201.511%20Verordnung%20des%20EFD%20%C3%BCber%20elektronische%20Daten%20und%20Informationen%20%28ElDI-V%29.md) | Verordnung des EFD vom 11. Dezember 2009 über elektronische Daten und Informationen (ElDI-V) | ElDI-V | 2010-01-01 | 2010-01-01 ([AS 2009 6803](https://fedlex.data.admin.ch/eli/oc/2009/829)) |
 | [641.201.511.1](641.201.511.1%20Verordnung%20der%20ESTV%20%C3%BCber%20Zertifizierungsdienste%20im%20Bereich%20der%20ElDI-V.md) | Verordnung der ESTV vom 14. Dezember 2009 über Zertifizierungsdienste im Bereich der ElDI-V |  | 2010-01-01 | 2010-01-01 ([AS 2009 6811](https://fedlex.data.admin.ch/eli/oc/2009/830)) |
