@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [710.1](710.1%20Raumplanungs-%20und%20Baugesetz%20%28RPBG%29.md) | Raumplanungs- und Baugesetz | RPBG | 2004-02-01 | 2008-01-01 |
 | [710.11](710.11%20Ausf%C3%BChrungsreglement%20zum%20Raumplanungs-%20und%20Baugesetz%20%28RPBR%29.md) | Ausführungsreglement zum Raumplanungs- und Baugesetz | RPBR | 2005-04-01 | 2010-01-01 ([FR 2009_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/681/pdf_file)) |
+| [710.12](710.12%20Beschluss%20%C3%BCber%20die%20einsprache-%20und%20beschwerdeberechtigten%20kantonalen%20Vereinigungen%2C%20die%20nicht%20einer%E2%80%A6.md) | Beschluss über die einsprache- und beschwerdeberechtigten kantonalen Vereinigungen, die nicht einer Vereinigung nationaler Bedeutung angehören |  | 2010-01-01 | 2010-01-01 ([FR 2010_029](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/135/pdf_file)) |
 | [710.2](710.2%20Dekret%20%C3%BCber%20die%20Grunds%C3%A4tze%20und%20Ziele%20der%20Raumplanung.md) | Dekret über die Grundsätze und Ziele der Raumplanung |  | 2000-01-01 | 2000-01-01 |
 | [710.31](710.31%20Verordnung%20%C3%BCber%20die%20Annahme%20des%20kantonalen%20Richtplans.md) | Verordnung über die Annahme des kantonalen Richtplans |  | 2002-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [710.32](710.32%20Verordnungen%20%C3%BCber%20die%20%C3%84nderungen%20des%20kantonalen%20Richtplans.md) | Verordnungen über die Änderungen des kantonalen Richtplans |  | 2006-07-01 | 2006-07-01 |
