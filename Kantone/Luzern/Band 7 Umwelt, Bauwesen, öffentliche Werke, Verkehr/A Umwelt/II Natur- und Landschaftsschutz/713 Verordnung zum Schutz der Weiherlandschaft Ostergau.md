@@ -3,7 +3,7 @@ canton: "LU"
 nr: "713"
 title: "Verordnung zum Schutz der Weiherlandschaft Ostergau"
 link: "https://srl.lu.ch/app/de/texts_of_law/713"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2011-02-15"
 in_force_since: "2004-04-01"
@@ -12,36 +12,35 @@ source_format: "pdf"
 
 # Nr. 713 Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau und Grosswangen 
 
-## vom 29. Januar 1971* (Stand 1. Januar 2008)
+## vom 29. Januar 1971* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_29_januar_1971_stand_1_januar_2008-1],[^vom_29_januar_1971_stand_1_januar_2008-2]
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_29_januar_1971_stand_1_januar_2010-1],[^vom_29_januar_1971_stand_1_januar_2010-2]
 
 beschliesst:
 
-[^vom_29_januar_1971_stand_1_januar_2008-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_29_januar_1971_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
+[^vom_29_januar_1971_stand_1_januar_2010-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_29_januar_1971_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
 
 ## I. Geschütztes Gebiet
 
 ### § 1 <a id="art-1"></a>
 
-Zweck[^art_1-1] Die Torfstichweiher im Ostergau und ihre Umgebung werden zur Sicherung der Landschaft vor Verunstaltung sowie zur Erhaltung der Pflanzen- und Tierwelt unter Schutz gestellt.
-
-[^art_1-1]: Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+Zweck Die Torfstichweiher im Ostergau und ihre Umgebung werden zur Sicherung der Landschaft vor Verunstaltung sowie zur Erhaltung der Pflanzen- und Tierwelt unter Schutz gestellt.
 
 ### § 2 <a id="art-2"></a>
 
 2
 
-<sup>3</sup> Der Plan liegt in den Gemeinden Willisau und Grosswangen und in der Dienststelle Umwelt und Energie zur Einsicht auf.[^art_2-1]
+<sup>3</sup> Der Plan liegt in den Gemeinden Willisau und Grosswangen und in der Dienststelle Landwirtschaft und Wald[^art_2-1] zur Einsicht auf.[^art_2-2]
 
-[^art_2-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_2-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 3, 9 und 13 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
+[^art_2-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ### § 3[^art_3-1] <a id="art-3"></a>
 
-Anzeigepflicht Bauvorhaben ausserhalb des Schutzgebietes, die im Sichtbereich der Torfstichweiher liegen, hat die Gemeinde im Baubewilligungsverfahren der Dienststelle Umwelt und Energie zur Stellungnahme zu unterbreiten.
+Anzeigepflicht Bauvorhaben ausserhalb des Schutzgebietes, die im Sichtbereich der Torfstichweiher liegen, hat die Gemeinde im Baubewilligungsverfahren der Dienststelle Landwirtschaft und Wald zur Stellungnahme zu unterbreiten.
 
 [^art_3-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
@@ -67,13 +66,15 @@ Naturschutzzone
 
 [^art_5-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-### § 6 <a id="art-6"></a>
-
-- c. Verbot von baulichen Anlagen In der Naturschutzzone dürfen keine Hoch- und Tiefbauten, keine Masten, Freileitungen, festen Einfriedungen und Reklamevorrichtungen errichtet werden.
-
 ### 3
 
+#### § 6 <a id="art-6"></a>
+
 #### § 7 <a id="art-7"></a>
+
+Landschaftsschutzzone
+
+<sup>1</sup> In der Landschaftsschutzzone dürfen nur bauliche Anlagen für die ordentliche landwirtschaftliche Nutzung erstellt werden. Sie sind so anzulegen, dass sie das Landschaftsbild nicht verunstalten.
 
 <sup>2</sup> Hochbauten haben gegenüber der Grenze der Naturschutzzone und gegenüber Bachufern einen Abstand von mindestens 20 m einzuhalten.
 
@@ -97,9 +98,7 @@ Nutzung; Bäume und Gebüschgruppen
 
 <sup>1</sup> Die landwirtschaftliche Nutzung, die Torfausbeutung sowie die Ausübung der Jagd und der Fischerei bleiben gewährleistet.
 
-<sup>2</sup> Das Schlagen und Entfernen von Bäumen und Gebüschgruppen – ausgenommen Obstbäume – bedürfen der Bewilligung der Dienststelle Umwelt und Energie[^art_9-1]. Die Bewilligung wird erteilt, wenn das Landschaftsbild nicht wesentlich beeinträchtigt wird.
-
-[^art_9-1]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
+<sup>2</sup> Das Schlagen und Entfernen von Bäumen und Gebüschgruppen – ausgenommen Obstbäume – bedürfen der Bewilligung der Dienststelle Landwirtschaft und Wald. Die Bewilligung wird erteilt, wenn das Landschaftsbild nicht wesentlich beeinträchtigt wird.
 
 ### § 10 <a id="art-10"></a>
 
@@ -109,7 +108,11 @@ Bedingungen und Auflagen Die auf Grund dieser Verordnung erteilten Bewilligungen
 
 4
 
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_11-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_11-3].
+
 [^art_11-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^art_11-2]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_11-3]: SRL Nr. 735
 
 ## IV. Aufsicht und Verfahren
 
@@ -123,25 +126,29 @@ Aufsicht Die Aufsicht und insbesondere allfällig notwendige Massnahmen zur Erha
 
 Zuständigkeit
 
-<sup>1</sup> Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_13-2], b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+<sup>1</sup> Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_13-2], b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_13-3] entscheidet die Dienststelle Umwelt und Energie.
+<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_13-3] entscheidet die Dienststelle Landwirtschaft und Wald.
 
 [^art_13-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_13-2]: SRL Nr. 736
 [^art_13-3]: SR 451
 
-## §§ 14–16[^14_1616-1]
+## §§ 14–16[^14_1615-1]
 
-[^14_1616-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^14_1615-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-## V. Straf- und Schlussbestimmungen[^v_straf_und_schlussbestimmungen17-1]
+## V. Straf- und Schlussbestimmungen[^v_straf_und_schlussbestimmungen16-1]
 
-[^v_straf_und_schlussbestimmungen17-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^v_straf_und_schlussbestimmungen16-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
 ### § 17[^art_17-1] <a id="art-17"></a>
 
 5
+
+schutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.<sup>18</sup>
+
+<sup>2</sup> Wer gegen die Vorschriften in den §§ 4, 5 Absatz 1, 6, 7, 8 und 9 Absatz 2 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
 [^art_17-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
@@ -152,3 +159,5 @@ Inkrafttreten Diese Verordnung tritt am 15. Februar 1971 in Kraft. Sie ist zu ve
 Luzern, 29. Januar 1971
 
 Im Namen des Regierungsrates Der Schultheiss: Muheim Der Staatsschreiber: Krieger
+
+<sup>18</sup> <sup>Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).</sup>
