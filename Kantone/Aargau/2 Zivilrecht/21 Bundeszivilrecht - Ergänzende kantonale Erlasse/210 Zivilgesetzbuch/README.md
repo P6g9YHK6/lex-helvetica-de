@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [210.100](210.100%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20Partnerschaftsgesetz%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz | EG ZGB | 2003-09-01 | 2009-05-01 |
+| [210.100](210.100%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20Partnerschaftsgesetz%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz | EG ZGB | 2003-09-01 | 2010-01-01 |
 | [210.113](210.113%20Verordnung%20%C3%BCber%20die%20Stiftungsaufsicht.md) | Verordnung über die Stiftungsaufsicht |  | 2003-01-01 | 2003-01-01 |
 | [210.121](210.121%20Verordnung%20%C3%BCber%20die%20Adoption%20%28Adoptionsverordnung%2C%20AdV%29.md) | Verordnung über die Adoption | Adoptionsverordnung, AdV | 2005-09-01 | 2005-09-01 |
 | [210.122](210.122%20Verordnung%20%C3%BCber%20das%20Vormundschaftswesen.md) | Verordnung über das Vormundschaftswesen |  | 1994-07-01 | 2009-09-01 |
@@ -16,7 +16,7 @@
 | [210.155](210.155%20Verordnung%20%C3%BCber%20die%20Pfandleihe%20%28PfandleiheVO%29.md) | Verordnung über die Pfandleihe | PfandleiheVO | 2009-01-01 | 2009-01-01 |
 | [210.170](210.170%20Dekret%20%C3%BCber%20die%20Zivilstandskreise.md) | Dekret über die Zivilstandskreise |  | 2004-01-01 | 2004-01-01 ([AG 2013/7-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/535/pdf_file)) |
 | [210.175](210.175%20Vereinbarung%20zwischen%20den%20Regierungsr%C3%A4ten%20der%20Kantone%20Aargau%20und%20Z%C3%BCrich%20betreffend%20Zivilstandsdienst%E2%80%A6.md) | Vereinbarung zwischen den Regierungsräten der Kantone Aargau und Zürich betreffend Zivilstandsdienst der Gemeinde Bergdietikon |  | 2004-09-01 | 2004-09-01 |
-| [210.183](210.183%20Kantonale%20Zivilstandsverordnung%20%28KZstV%29.md) | Kantonale Zivilstandsverordnung | KZstV | 2005-09-01 | 2007-01-01 |
+| [210.183](210.183%20Kantonale%20Zivilstandsverordnung%20%28KZstV%29.md) | Kantonale Zivilstandsverordnung | KZstV | 2005-09-01 | 2010-01-01 |
 | [210.200](210.200%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Obligationenrecht%20%28EG%20OR%29.md) | Einführungsgesetz zum Schweizerischen Obligationenrecht | EG OR | 2006-01-01 | 2006-01-01 |
 | [210.221](210.221%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20%C3%84nderung%20des%20Obligationenrechts%20%28Miete%20und%20Pacht%29.md) | Vollziehungsverordnung zum Bundesgesetz über die Änderung des Obligationenrechts (Miete und Pacht) |  | 2005-09-01 | 2009-01-01 |
 | [210.225](210.225%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20berufsm%C3%A4ssige%20Vermittlung%20von%20Personen%20aus%E2%80%A6.md) | Vollziehungsverordnung zur Bundesgesetzgebung über die berufsmässige Vermittlung von Personen aus dem Ausland oder ins Ausland zu Ehe oder fester Partnerschaft |  | 2004-01-01 | 2004-01-01 |
