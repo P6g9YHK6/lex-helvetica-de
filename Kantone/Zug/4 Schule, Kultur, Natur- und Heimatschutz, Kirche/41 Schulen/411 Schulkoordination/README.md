@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [411.216](411.216%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2000-01-01 | 2008-01-01 |
 | [411.217](411.217%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20f%C3%BCr%20Maturit%C3%A4tsschulen.md) | Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen |  | 2008-04-01 | 2008-04-01 |
 | [411.218](411.218%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20im%20Bereich%20der%20Sonderp%C3%A4dagogik%20%28Vertiefungsrichtung%E2%80%A6.md) | Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) |  | 1999-01-01 | 2008-08-01 ([ZG 29/176](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/418/pdf_file)) |
-| [411.221](411.221%20Reglement%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome.md) | Reglement über die Anerkennung kantonaler Fachhochschuldiplome |  | 1999-08-01 | 1999-08-01 |
 | [411.3](411.3%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement MAR | 1995-08-01 | 2007-08-01 ([ZG 30/69](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/539/pdf_file)) |
 | [411.5](411.5%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1999-01-01 | 1999-01-01 |
 | [411.7](411.7%20Verordnung%20%C3%BCber%20das%20Schulgeld%20f%C3%BCr%20ausw%C3%A4rtige%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%20an%20der%20Kantonsschule%E2%80%A6.md) | Verordnung über das Schulgeld für auswärtige Schülerinnen und Schüler an der Kantonsschule, an der Diplommittelschule und an der Berufsvorbereitungsschule |  | 2003-10-25 | 2003-10-25 ([ZG 27/207](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
