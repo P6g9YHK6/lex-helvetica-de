@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [747.201](747.201%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28BSG%29.md) | Bundesgesetz vom 3. Oktober 1975 über die Binnenschifffahrt (BSG) | BSG | 1976-04-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [747.201](747.201%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28BSG%29.md) | Bundesgesetz vom 3. Oktober 1975 über die Binnenschifffahrt (BSG) | BSG | 1976-04-01 | 2010-01-01 ([AS 2009 5597](https://fedlex.data.admin.ch/eli/oc/2009/679)) |
 | [747.201.1](747.201.1%20Verordnung%20%C3%BCber%20die%20Schifffahrt%20auf%20schweizerischen%20Gew%C3%A4ssern%20%28Binnenschifffahrtsverordnung%2C%20BSV%29.md) | Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) | BSV | 1979-04-01 | 2009-01-01 ([AS 2008 3221](https://fedlex.data.admin.ch/eli/oc/2008/434)) |
 | [747.201.2](747.201.2%20Verordnung%20%C3%BCber%20die%20zivile%20Schifffahrt%20der%20Bundesverwaltung%20%28VZSchB%29.md) | Verordnung vom 1. März 2006 über die zivile Schifffahrt der Bundesverwaltung (VZSchB) | VZSchB | 2006-04-01 | 2006-04-01 ([AS 2006 877](https://fedlex.data.admin.ch/eli/oc/2006/152)) |
 | [747.201.3](747.201.3%20Verordnung%20%C3%BCber%20die%20Abgasemissionen%20von%20Schiffsmotoren%20auf%20schweizerischen%20Gew%C3%A4ssern%20%28SAV%29%20%281993%29.md) | Verordnung vom 13. Dezember 1993 über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern (SAV) | SAV | 1994-01-01 | 2007-06-01 ([AS 2007 2313](https://fedlex.data.admin.ch/eli/oc/2007/323)) |
