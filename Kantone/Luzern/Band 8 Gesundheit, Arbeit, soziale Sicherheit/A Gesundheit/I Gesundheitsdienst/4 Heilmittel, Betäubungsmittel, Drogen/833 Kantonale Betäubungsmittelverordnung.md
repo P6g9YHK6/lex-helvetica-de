@@ -3,7 +3,7 @@ canton: "LU"
 nr: "833"
 title: "Kantonale Betäubungsmittelverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/833"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2013-12-03"
 in_force_since: "2003-04-30"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 833 Vollzugsverordnung zum Bundesgesetz über die Betäubungsmittel 
 
-## vom 27. Dezember 1976* (Stand 1. Januar 2008)
+## vom 27. Dezember 1976* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-in Vollziehung des Bundesgesetzes über die Betäubungsmittel vom 3. Oktober 1951[^vom_27_dezember_1976_stand_1_januar_2008-1] (BetMG) und der eidgenössischen Vollziehungsverordnung vom 4. März 1952[^vom_27_dezember_1976_stand_1_januar_2008-2] (eidg. VV), gestützt auf § 2 des Gesetzes über das Gesundheitswesen vom 25. Juni 1923[^vom_27_dezember_1976_stand_1_januar_2008-3], auf Antrag des Sanitätsdepartementes,
+in Vollziehung des Bundesgesetzes über die Betäubungsmittel vom 3. Oktober 1951[^vom_27_dezember_1976_stand_1_januar_2010-1] (BetMG) und der eidgenössischen Vollziehungsverordnung vom 4. März 1952[^vom_27_dezember_1976_stand_1_januar_2010-2] (eidg. VV), gestützt auf § 2 des Gesetzes über das Gesundheitswesen vom 25. Juni 1923[^vom_27_dezember_1976_stand_1_januar_2010-3], auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
 
-[^vom_27_dezember_1976_stand_1_januar_2008-1]: SR 812.121
-[^vom_27_dezember_1976_stand_1_januar_2008-2]: SR 812.121.1
-[^vom_27_dezember_1976_stand_1_januar_2008-3]: G X 532
+[^vom_27_dezember_1976_stand_1_januar_2010-1]: SR 812.121
+[^vom_27_dezember_1976_stand_1_januar_2010-2]: SR 812.121.1
+[^vom_27_dezember_1976_stand_1_januar_2010-3]: G X 532
 
 ## I. Zuständigkeit
 
@@ -110,11 +110,13 @@ Hanfanbau
 
 ### 5
 
-#### § 8 <a id="art-8"></a>
+#### § 8[^art_8-1] <a id="art-8"></a>
 
-## IV. Strafen[^iv_strafen16-1]
+[^art_8-1]: Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 467).
 
-[^iv_strafen16-1]: Fassung gemäss Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
+## IV. Strafen[^iv_strafen18-1]
+
+[^iv_strafen18-1]: Fassung gemäss Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
 
 ### § 9 <a id="art-9"></a>
 
