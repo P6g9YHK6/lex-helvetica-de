@@ -4,7 +4,7 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2008-07-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
@@ -13,195 +13,201 @@ source_format: "pdf"
 
 1
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-# Finanzausgleichsgesetz (FAG)
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden Vom 5. Juni 2003 sind. > Mehr
-
 ## Erlasstitel Finanzausgleichsgesetz (FAG)
 
-SGS-Nr. 185 GS 34.1130 GS-Nr. 34.1130
+SGS-Nr.
 
-Erlassdatum 5. Juni 2003 (LRV 2002-223) Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Kantons- In Kraft seit 1. August 2003
+## Finanzausgleichsgesetz (FAG)
 
-<sup>1</sup> verfassung vom 17. Mai 1984 , beschliesst:
+GS-Nr. 36.1176
 
-## A. Allgemeine Bestimmungen
+Erlassdatum 25. Juni 2009
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Vom 25. Juni 2009<sup>1</sup> In Kraft seit 1. Januar 2010
 
-### § 1 Regelungsbereich <a id="art-1"></a>
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), GS 36.1176 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Kantons-
+
+<sup>2</sup> verfassung vom 17. Mai 1984 , beschliesst: Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
 
-Dieses Gesetz regelt den Finanzausgleich für die Gemeinden sowie die Beiträge
+## A. Allgemeine Bestimmung
 
-| 21.06.2007 | 36.273 | 01.01.2008 | LRV 2007-021 |
-|---|---|---|---|
+### § 1 Zweck <a id="art-1"></a>
 
-der Gemeinden an den Kanton für gemeinsame Aufgaben.
+<sup>1</sup> Dieses Gesetz hat zum Zweck, ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Einwohnergemeinden zu gewährleisten.
 
-| 19.04.2007 | 36.554 | 01.07.2008 | LRV 2005-300 |
-|---|---|---|---|
+<sup>2</sup> Es ist laufend auf seine Wirksamkeit hin zu prüfen.
 
-### § 2 Steuerkraft und Finanzausstattung <a id="art-2"></a>
+### § 2 Regelungsbereich <a id="art-2"></a>
 
-<sup>1</sup> Die Steuerkraft einer Einwohnergemeinde ist die Summe der Steuern der natürlichen und juristischen Personen bei gewichtetem Steuerfuss und -satz, die mit einem Hochbetagten- und Sozialindex modifiziert ist.
+Dieses Gesetz regelt
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+- a. den Finanzausgleich unter den Einwohnergemeinden,
+- b. die Äufnung des Ausgleichsfonds durch die Einwohnergemeinden sowie die Beiträge daraus an die Einwohnergemeinden,
+- c. die Abgeltung von Sonderlasten der Einwohnergemeinden durch den Kanton.
 
-<sup>3</sup> Die Finanzausstattung einer Einwohnergemeinde ist die Summe von Steuerkraft und ungebundenem Beitrag.
+### § 3 Konsultativkommission <a id="art-3"></a>
 
-## B. Finanzausgleich
+<sup>1</sup> Der Regierungsrat setzt eine Konsultativkommission "Aufgabenteilung und Finanzausgleich" ein.
 
-### § 3 Elemente <a id="art-3"></a>
+<sup>2</sup> Die Kommission ist aus Vertreterinnen und Vertretern der Verwaltung und der Gemeinden zusammengesetzt und berät zuhanden des Regierungsrats Fragen der Aufgabenteilung zwischen dem Kanton und den Gemeinden sowie des Finanzausgleichs unter den Gemeinden.
 
-Der Finanzausgleich besteht aus den Elementen:
+<sup>1</sup> <sup>Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.</sup> GS 29.276, SGS 100
 
-- a. ungebundene Beiträge an die Einwohnergemeinden,
-- b. ausserordentliche Beiträge an die Einwohner-, Bürger- und Burgergemeinden,
-- c. zweckgebundene Beiträge an die Einwohnergemeinden.
+84 - 1.1.2010 2
 
-GS 29.276, SGS 100
+| B. | Finanzausgleich | Einwohnergemeinden gemäss Absatz 1, deren effektiver Einkommenssteuer- |
+|---|---|---|
 
-81 - 1.9.2008 3
+fuss unter dem Durchschnittssteuerfuss liegt, erhalten keinen Zusatzbeitrag.
 
-### § 4 <a id="art-4"></a>
+### § 4 Definitionen <a id="art-4"></a>
 
-Ungebundene Beiträge Der Beitragssatz basiert auf der Steuerkraft und ist mit einem Kinderindex modifiziert. Er beträgt höchstens 75% der anrechenbaren Kosten.
+### § 8 Einzelbeitrag <a id="art-8"></a>
 
-<sup>1</sup> Der Kanton leistet den Einwohnergemeinden ungebundene Beiträge für die Erfüllung ihrer Aufgaben. <sup>3</sup>  Der Regierungsrat regelt die Beitragssatzberechnung bei gemeinsam geführten Schulen sowie die weiteren Einzelheiten.
+<sup>1</sup> Der fiktive Einkommenssteuerfuss ist die Summe der Einkommenssteuer-
 
-<sup>2</sup> Die Einwohnergemeinden können über die Beiträge im Rahmen ihrer Aufgaben frei verfügen.
+<sup>1</sup> erträge der Einwoh-nergemeinden geteilt durch die Summe ihrer auf 100% Eine Einwohnergemeinde erhält einen Einzelbeitrag, wenn sie sonst alle oder hochgerechneten Einkommenssteuerer-träge. einzelne ihrer Aufgaben nur bei einer unzumutbaren Belastung erfüllen könnte.
 
-<sup>3</sup> Der Regierungsrat kann einer Einwohnergemeinde den Beitrag angemessen kürzen oder verweigern, wenn sie ihre Aufgaben offensichtlich auch mit einem
+<sup>2</sup> Der fiktive Vermögenssteuerfuss sowie die fiktiven Ertrags- und Kapitalsteuer- <sup>2</sup>  Voraussetzungen für die Beitragsausrichtung sind eine angemessene Aussätze sind analog zum fiktiven Einkommenssteuerfuss definiert. schöpfung der Eigenfinanzierungsmöglichkeiten sowie ein gemäss der Gemeindefinanzverordnung geführtes Rechnungswesen.
 
-## C. Beiträge der Einwohnergemeinden
+<sup>3</sup> Die Steuerkraft einer Einwohnergemeinde ist die Summe ihrer mit den fiktiven Steuerfüssen und -sätzen umgerechneten Steuererträge geteilt durch ihre Einwohnerzahl.
 
-geringeren bzw. ohne Beitrag erfüllen kann.
+### § 9 Ausgleichsfonds <a id="art-9"></a>
 
-### § 8 Grundsätze <a id="art-8"></a>
+<sup>4</sup> Das Ausgleichsniveau ist 93,5% des Dreijahresdurchschnitts der Steuerkräfte
 
-### § 5 Ausserordentliche Beiträge <a id="art-5"></a>
+<sup>1</sup> Alle Einwohnergemeinden entrichten jährlich einen Beitrag nach Massgabe aller Einwohnergemeinden. ihrer Einwohnerzahl in einen kantonalen Fonds (kurz: Ausgleichsfonds).
 
-<sup>1</sup> Die Einwohnergemeinden leisten gemäss den Bestimmungen einzelner Geset-
+<sup>2</sup> Der Regierungsrat legt den Beitrag jährlich nach Massgabe des zu erwartenden
 
-<sup>1</sup> Der Regierungsrat kann in Ausnahmefällen Einwohner-, Bürger- und Burger- ze Beiträge an den Kanton für gemeinsame Aufgaben. gemeinden ausserordentliche Beiträge als Restfinanzierung an einzelne ihrer
+### § 5 Horizontaler Ausgleich <a id="art-5"></a>
 
-<sup>2</sup> Die Beiträge basieren auf der Finanzausstattung. Aufgaben leisten, wenn die Aufgaben sonst nicht erfüllt werden können oder
+Bedarfs fest. Der Beitrag darf 30 Fr. pro Einwohnerin oder Einwohner nicht
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten. wenn unzumutbare Belastungen entstehen.
+<sup>1</sup> Die Einwohnergemeinden, deren Steuerkraft über dem Ausgleichsniveau liegt, übersteigen. leisten Beiträge an diejenigen Einwohnergemeinden, deren Steuerkraft darunter <sup>3</sup> Aus dem Ausgleichsfonds werden die Zusatz- und die Einzelbeiträge ausgeliegt. richtet.
 
-<sup>2</sup> Voraussetzungen für die Ausrichtung von ausserordentlichen Beiträgen sind:
+<sup>2</sup> Die Höhe des Beitrags an eine Einwohnergemeinde entspricht der Differenz ihrer Steuerkraft zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl.
 
-<sup>1</sup>
+<sup>3</sup> Die Höhe des Beitrags gemäss Absatz 2 wird vermindert, wenn der effektive
 
-### § 8a Zusätzlicher Beitrag im Jahr 2008 <a id="art-8a"></a>
+## C. Sonderlasten
 
-a. eine angemessene Ausschöpfung der Eigenfinanzierungsmöglichkeiten,
+Einkommenssteuerfuss unter dem Durchschnitt derjenigen der leistenden Einwohnergemeinden (kurz: Durchschnittssteuerfuss) liegt. Die Verminderung
 
-<sup>1</sup> Im Jahr 2008 leisten die Einwohnergemeinden an den Kanton einen Beitrag von b. ein gemäss der Gemeindefinanzverordnung geführtes Rechnungswesen. 1 Mio Fr. an dessen Kosten für Lohnnachzahlungen an die Lehrpersonen Textiles
+### § 10 Grundsatz <a id="art-10"></a>
 
-<sup>3</sup> Für die ausserordentlichen Beiträge besteht ein Fonds (Ausgleichsfonds). Werken und Hauswirtschaft.
+entspricht der Differenz zwischen dem effektiven Steuerertrag und demjenigen,
 
-<sup>2</sup> Der Beitrag basiert auf der Finanzausstattung.
+<sup>1</sup> der mit dem Durchschnittssteuerfuss erzielt würde. Der Kanton gilt den Einwohnergemeinden einzelne ihrer Lasten ab, sofern diese überdurchschnittlich hoch sind (kurz: Sonderlasten).
 
-### § 6 Verteilung der ungebundenen und ausserordentlichen Beiträge <a id="art-6"></a>
+<sup>2</sup> Für folgende Bereiche werden Sonderlasten abgegolten:
 
-<sup>1</sup> Die ungebundenen Beiträge und die Einlage in den Ausgleichsfonds betragen zusammen jährlich 7% der Staatssteuererträge auf dem Einkommen und Ver-
+### § 6 Beitragsleistung <a id="art-6"></a>
 
-## D. Gesetzesevaluation
+<sup>1</sup> Die beitragsleistenden Einwohnergemeinden tragen die Summe der ausge- a. Bildung, richteten Beiträge anteilsmässig nach Massgabe ihrer Steuerkraft multipliziert mit b. Sozialhilfe, ihrer Einwohnerzahl. c. Nicht-Siedlungsfläche,
 
-mögen der natürlichen Personen sowie auf dem Ertrag und Kapital der juristischen Personen.
+<sup>2</sup> Der Pro-Kopf-Anteil einer beitragsleistenden Einwohnergemeinde darf nicht d. kumulierte Sonderlasten. mehr als 80% der Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau betragen. Übersteigende Teile tragen die übrigen beitragsleistenden
 
-### § 9 Auswirkungen auf die Finanzen <a id="art-9"></a>
+### § 11 Bildung <a id="art-11"></a>
 
-1 bis  Die Berechnung des Staatssteuerertrags auf dem Einkommen der natürlichen
+Einwohnergemeinden anteilsmässig nach Massgabe ihrer Steuerkraft multipliziert mit ihrer Einwohnerzahl. <sup>1</sup>  Einwohnergemeinden, die gemessen an ihrer Einwohnerzahl eine grössere, gewichtete Anzahl Kindergarten- und Primarschülerinnen und -schüler aufweisen als der entsprechende kantonale Durchschnitt, erhalten einen Beitrag als Son-
 
-<sup>1</sup> Der Regierungsrat untersucht zusammen mit den Gemeinden alle drei Jahre die Personen richtet sich nach einem kantonalen Einkommenssteuerfuss von 100%.<sup>1</sup> Auswirkungen neuer Verfassungs-, Gesetzes- und Verordnungsbestimmungen
+### § 7 Zusatzbeiträge <a id="art-7"></a>
 
-<sup>2</sup> Der Regierungsrat bestimmt die Aufteilung. Für die Einlage in den Ausgleichsvon Bund und Kanton auf die Finanzen von Kanton und Gemeinden. fonds darf er höchstens 0,5% der Staatssteuererträge gemäss Absatz 1 verwen-
+derlastabgeltung für die Bildung.
 
-<sup>2</sup> Bei Bedarf leitet der Regierungsrat die geeigneten Massnahmen ein. den.
+<sup>1</sup> Die 36 Einwohnergemeinden mit der tiefsten Steuerkraft erhalten Zusatzbeiträ-
 
-<sup>3</sup> Die Summe der ungebundenen Beiträge wird auf der Basis der Steuerkraft so auf die Einwohnergemeinden verteilt, dass alle Einwohnergemeinden, die ungebundene Beiträge erhalten, die gleiche minimale Finanzausstattung pro Kopf erreichen (Ausgleichsniveau).
+<sup>2</sup> Die gewichtete Anzahl ist die Summe ge für einen zusätzlichen Ausgleich. a. der einfachen Anzahl der deutschsprachigen Schülerinnen und Schüler im
 
-## E. Schlussbestimmungen
+<sup>2</sup> Die Höhe des Zusatzbeitrags richtet sich nach der Steuerkraft multipliziert mit Kindergarten und in Regelklassen, der Einwohnerzahl. Der Regierungsrat regelt die Einzelheiten; er kann Steuerkraftkategorien bilden.
 
-### § 7 Zweckgebundene Beiträge § 10 Aufhebung des Aufgabenverteilungsgesetzes <a id="art-7"></a>
+84 - 1.1.2010 4 5
 
-<sup>1</sup> <sup>2</sup> Der Kanton leistet den Einwohnergemeinden, die ungebundene Beiträge erhal- Das Gesetz vom 23. Juni 1982 über die Aufgaben- und Lastenverteilung und ten, zweckgebundene Beiträge an die Personalkosten der Lehrerinnen und Leh- über die Zusammenarbeit zwischen dem Kanton und den Gemeinden (Gesetz rer der Kindergärten und der Primarschulen, an die Personalkosten der Schullei- über die Aufgabenverteilung) wird aufgehoben. tungen sowie an die von ihm anerkannten Kosten für das Schulsekretariat.
+| b. der eineinhalbfachen Anzahl der fremdsprachigen Schülerinnen und Schüler | D. | Schlussbestimmungen |
+|---|---|---|
 
-Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Januar 2008. Ergänzung vom 19. April 2007 (GS 36.552), in Kraft seit 1. Juli 2008. <sup>28.151, SGS 107</sup>
+im Kindergarten und in Regelklassen, und
 
-81 - 1.9.2008 4 5
+c. der zweifachen Anzahl der Schülerinnen und Schüler mit besonderer Indikati-
 
-### 1 2
+### § 16 Änderung des Gesetzes über den öffentlichen Verkehr <a id="art-16"></a>
 
-#### § 11 Änderung des Steuer- und Finanzgesetzes § 18 Änderung des Bildungsgesetzes <a id="art-11"></a>
+on in Regelklassen sowie der Schülerinnen und Schüler in Einführungs- oder
 
-<sup>1</sup> Das Gesetz vom 7. Februar 1974 über die Staats- und Gemeindesteuern und Das Bildungsgesetz vom 6. Juni 2002 wird wie folgt geändert: ... den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...<sup>2</sup>
+<sup>1</sup> Das Gesetz vom 18. April 1985 zur Förderung des öffentlichen Verkehrs wird Kleinklassen. wie folgt geändert: ...<sup>2</sup>
 
-#### § 19 <a id="art-19"></a>
+<sup>3</sup> Der Beitrag richtet sich nach der gewichteten Anzahl Schülerinnen oder Schüler über dem kantonalen Durchschnitt.
 
-#### § 12 Änderung des Erbschaftssteuergesetzes <a id="art-12"></a>
+### 3
 
-Dieses Gesetz tritt am 1. August 2003 in Kraft.
-
-<sup>3</sup> Das Gesetz vom 7. Januar 1980 über die Erbschafts- und die Schenkungssteuer wird wie folgt geändert: ...<sup>4</sup>
-
-#### § 13 Änderung des Gemeindegesetzes <a id="art-13"></a>
-
-<sup>5</sup> Das Gesetz vom 28. Mai 1970 über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...<sup>6</sup>
-
-#### § 14 Änderung des Schiessanlagenbeitragsgesetzes <a id="art-14"></a>
-
-<sup>7</sup> Das Gesetz vom 23. Juni 1982 über Beiträge an Schiessanlagen wird wie folgt geändert: ...<sup>8</sup>
-
-#### § 15 Änderung des Einführungsgesetzes zur AHV und zur IV <a id="art-15"></a>
-
-<sup>9</sup> Das Einführungsgesetz vom 22. September 1994 zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG-BL) wird wie folgt geändert: ...<sup>10</sup>
-
-#### § 16 Änderung des Ergänzungsleistungsgesetzes <a id="art-16"></a>
+#### § 17 Änderung des Ergänzungsleistungsgesetzes <a id="art-17"></a>
 
 Das Ergänzungsleistungsgesetz vom 15. Februar 1973 zur AHV und zur IV wird
 
-<sup>11</sup>
+#### § 12 Sozialhilfe <a id="art-12"></a>
 
-wie folgt geändert: ...<sup>12</sup>
+wie folgt geändert: ...<sup>4</sup>
 
-#### § 17 Änderung des Sozialhilfegesetzes <a id="art-17"></a>
+<sup>1</sup> Einwohnergemeinden, deren Sozialindex höher ist als der kantonale, mit den Einwohnerzahlen gewichtete Durchschnitt der Sozialindices, erhalten einen
 
-<sup>13</sup> Das Gesetz vom 21. Juni 2001 über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHF) wird wie folgt geändert: ...<sup>14</sup>
+#### § 18 Änderung des Sozialhilfegesetzes <a id="art-18"></a>
 
-<sup>1</sup> <sup>GS 25.427, SGS 331</sup>
+Beitrag als Sonderlastabgeltung für die Sozialhilfe. Das Gesetz vom 21. Juni 2001 über die Sozial-, die Jugend- und die Behinder-
 
-<sup>2</sup> <sup>GS 34.1132</sup>
+<sup>5</sup>
 
-<sup>3</sup> <sup>GS 27.476, SGS 334</sup>
+<sup>2</sup> Der Beitrag richtet sich nach der Anzahl Indexpunkte über dem kantonalen tenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...<sup>6</sup> Durchschnitt.
 
-<sup>4</sup> <sup>GS 34.1132</sup>
+<sup>3</sup> Der Regierungsrat regelt die Definition des Sozialindex'.
 
-<sup>5</sup> <sup>GS 24.293, SGS 180</sup>
+### 7
 
-<sup>6</sup> <sup>GS 34.1133</sup>
+#### § 19 Aufhebung bisherigen Rechts <a id="art-19"></a>
 
-<sup>7</sup> <sup>28.175, SGS 367</sup>
+Das Finanzausgleichsgesetz vom 5. Juni 2003 wird aufgehoben.
 
-<sup>8</sup> <sup>GS 34.1133</sup>
+#### § 13 Nicht-Siedlungsfläche <a id="art-13"></a>
 
-<sup>9</sup> <sup>GS 31.882, SGS 831</sup>
+<sup>1</sup> Einwohnergemeinden, deren Anteil Nicht-Siedlungsfläche an der Gesamtfläche
 
-<sup>10</sup> <sup>GS 34.1133</sup>
+#### § 20 Inkrafttreten <a id="art-20"></a>
 
-<sup>11</sup> <sup>GS 25.130, SGS 833</sup>
+grösser ist als der entsprechende kantonale Durchschnitt, erhalten einen Beitrag Dieses Gesetz tritt am 1. Januar 2010 in Kraft. als Sonderlastabgeltung für die Nicht-Siedlungsfläche.
 
-<sup>12</sup> <sup>GS 34.1134</sup>
+<sup>2</sup> Der Beitrag richtet sich nach der Fläche über dem kantonalen Durchschnitt.
 
-<sup>13</sup> <sup>GS 34.143, SGS 850</sup> <sup>GS 34.637, SGS 640</sup>
+#### § 14 Berechnung <a id="art-14"></a>
 
-<sup>14</sup> <sup>GS 34.1134</sup> <sup>GS 34.1134</sup>
+www.bl.ch/lex
 
-81 - 1.9.2008
+<sup>1</sup> Der Regierungsrat regelt die Berechnungsgrundlagen und Berechnungsweisen der Beiträge gemäss den §§ 11-13.
+
+<sup>2</sup> Er orientiert sich dabei an empirischen Grenz- oder Durchschnittskosten.
+
+#### § 15 Kumulierte Sonderlasten <a id="art-15"></a>
+
+<sup>1</sup> Einwohnergemeinden, deren Summe der Sonderlasten gemäss den §§ 11-13 90% oder mehr des entsprechenden kantonalen Durchschnitts beträgt, erhalten einen Beitrag als Abgeltung für die kumulierten Sonderlasten.
+
+<sup>2</sup> Der Beitrag richtet sich nach der Anzahl Prozentpunkte über 90% des kantonalen Durchschnitts und bemisst sich anteilsmässig an der Summe gemäss Absatz 3.
+
+<sup>3</sup> Die Summe der auszurichtenden Beiträge beträgt 20% der Summe der gemäss den §§ 11-14 berechneten Abgeltungen. Die für diese Abgeltungen auszurichtenden Beiträge werden anteilsmässig vermindert.
+
+<sup>1</sup> <sup>GS 29.89, SGS 480</sup>
+
+<sup>2</sup> <sup>GS 36.1180</sup>
+
+<sup>3</sup> <sup>GS 25.130, SGS 833</sup>
+
+<sup>4</sup> <sup>GS 36.1180</sup>
+
+<sup>5</sup> <sup>GS 34.143, SGS 850</sup>
+
+<sup>6</sup> <sup>GS 36.1180</sup> GS 34.1130, SGS 185
+
+84 - 1.1.2010
