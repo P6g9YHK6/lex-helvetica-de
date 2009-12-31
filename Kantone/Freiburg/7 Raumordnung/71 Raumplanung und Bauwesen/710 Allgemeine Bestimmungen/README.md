@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [710.1](710.1%20Raumplanungs-%20und%20Baugesetz%20%28RPBG%29.md) | Raumplanungs- und Baugesetz | RPBG | 2004-02-01 | 2008-01-01 |
-| [710.11](710.11%20Ausf%C3%BChrungsreglement%20zum%20Raumplanungs-%20und%20Baugesetz%20%28RPBR%29.md) | Ausführungsreglement zum Raumplanungs- und Baugesetz | RPBR | 2005-04-01 | 2008-01-01 |
+| [710.11](710.11%20Ausf%C3%BChrungsreglement%20zum%20Raumplanungs-%20und%20Baugesetz%20%28RPBR%29.md) | Ausführungsreglement zum Raumplanungs- und Baugesetz | RPBR | 2005-04-01 | 2010-01-01 ([FR 2009_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/681/pdf_file)) |
 | [710.2](710.2%20Dekret%20%C3%BCber%20die%20Grunds%C3%A4tze%20und%20Ziele%20der%20Raumplanung.md) | Dekret über die Grundsätze und Ziele der Raumplanung |  | 2000-01-01 | 2000-01-01 |
 | [710.31](710.31%20Verordnung%20%C3%BCber%20die%20Annahme%20des%20kantonalen%20Richtplans.md) | Verordnung über die Annahme des kantonalen Richtplans |  | 2002-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [710.32](710.32%20Verordnungen%20%C3%BCber%20die%20%C3%84nderungen%20des%20kantonalen%20Richtplans.md) | Verordnungen über die Änderungen des kantonalen Richtplans |  | 2006-07-01 | 2006-07-01 |
