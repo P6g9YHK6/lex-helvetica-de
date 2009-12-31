@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [810.21](810.21%20Reglement%20%C3%BCber%20die%20Abfallbewirtschaftung%20%28ABR%29.md) | Reglement über die Abfallbewirtschaftung | ABR | 1998-02-01 | 2010-01-01 ([FR 2009_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/681/pdf_file)) |
 | [810.22](810.22%20Beschluss%20zur%20Genehmigung%20der%20kantonalen%20Abfallplanung.md) | Beschluss zur Genehmigung der kantonalen Abfallplanung |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [810.23](810.23%20Beschluss%20%C3%BCber%20die%20%C3%84nderung%20der%20kantonalen%20Abfallplanung.md) | Beschluss über die Änderung der kantonalen Abfallplanung |  | 2001-11-13 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [810.24](810.24%20Verordnung%20zur%20%C3%84nderung%20der%20kantonalen%20Abfallplanung.md) | Verordnung zur Änderung der kantonalen Abfallplanung |  | 2010-01-01 | 2010-01-01 ([FR 2009_143](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/701/pdf_file)) |
 | [810.42](810.42%20Beschluss%20betreffend%20die%20Interventionskosten%20bei%20Katastrophen%20und%20Verunreinigungen%20durch%E2%80%A6.md) | Beschluss betreffend die Interventionskosten bei Katastrophen und Verunreinigungen durch Kohlenwasserstoffe oder andere verunreinigende Flüssigkeiten |  | 2003-01-01 | 2003-01-01 |
 | [810.43](810.43%20Beschluss%20betreffend%20die%20Verteilung%20der%20Betriebskosten%20der%20Alarmzentrale%20und%20der%20%C3%96lwehrst%C3%BCtzpunkte%E2%80%A6.md) | Beschluss betreffend die Verteilung der Betriebskosten der Alarmzentrale und der Ölwehrstützpunkte für Katastrophenfälle und Gewässerverschmutzung |  | 2003-01-01 | 2003-01-01 |
 | [810.44](810.44%20Beschluss%20%C3%BCber%20die%20Bezeichnung%20der%20St%C3%BCtzpunkte%20f%C3%BCr%20den%20Fall%20atomarer%20oder%20chemischer%20Katastrophen%E2%80%A6.md) | Beschluss über die Bezeichnung der Stützpunkte für den Fall atomarer oder chemischer Katastrophen und die Verteilung der Kosten |  | 1996-07-01 | 1996-07-01 |
