@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. Januar 2009)
+## vom 24. September 2002* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 33, 34, 35 Absatz 1, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_januar_200-1] und § 3 der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 [^vom_24_september_2002_stand_1_januar_200-2] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 25 Absatz 4, 27, 32, 33, 34, 35 Absatz 1, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_januar_201-1] und § 3 der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 [^vom_24_september_2002_stand_1_januar_201-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_januar_200-1]: G 2002 305 (SRL Nr. 51). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_januar_200-2]: G 2002 339 (SRL Nr. 73). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_januar_201-1]: G 2002 305 (SRL Nr. 51). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_januar_201-2]: G 2002 339 (SRL Nr. 73). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Allgemeine Bestimmungen
 
@@ -2380,7 +2380,7 @@ Absolvieren einer einjährigen theore- Erstinterventionen in einfacheren tischen
 | Zentralschweizer Polizeischule (ZSPS) | lungen |
 | gemäss Lehrplan | – | Informationsbeschaffung, Rappor- |
 
-tierung,Verzeigung (Ermittlung und Erhebung) – Mithilfe bei Erstinterventionen in schwierigen Situationen – Betreuung und Beratung der Bevölkerung in polizeilichen Belangen (Patrouillendienst, Schalterdienst)
+tierung, Verzeigung (Ermittlung und Erhebung) – Mithilfe bei Erstinterventionen in schwierigen Situationen – Betreuung und Beratung der Bevölkerung in polizeilichen Belangen (Patrouillendienst, Schalterdienst)
 
 Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
 
@@ -2389,13 +2389,15 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | Vorbildung oder gleichwertige | Polizeiausbildung |
 | Ausbildung | – | erweiterte Praxiskenntnisse |
 | (Aufnahmebedingungen gemäss Richt- | – | gewisse Kenntnisse der Prozesse |
-| linien der Kantonspolizei Luzern) | und Abläufe innerhalb der |
+| linien der Luzerner Polizei[^2_umschreibung_der_funktionen-26]) | und Abläufe innerhalb der |
 
 Dienststelle – erhebliche Körpergewandtheit und Handfertigkeit
 
 Besonderes: Besonderes:
 
-– erhebliche psychische Beanspruchung – gewisse physische Beanspruchung – teilweise sehr erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 87
+– erhebliche psychische Beanspruchung – gewisse physische Beanspruchung – teilweise sehr erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit
+
+<sup>1</sup> <sup>Gemäss</sup> <sup>Änderung</sup> <sup>vom</sup> <sup>10.</sup> <sup>November</sup> <sup>2009,</sup> <sup>in</sup> <sup>Kraft</sup> <sup>seit</sup> <sup>dem</sup> <sup>1.</sup> <sup>Januar</sup> <sup>2010</sup> <sup>(G</sup> <sup>2009</sup> <sup>369),</sup> <sup>wurde</sup> der <sup>Begriff</sup> <sup>«Kantonspolizei»</sup> <sup>durch</sup> <sup>«Luzerner</sup> <sup>Polizei»</sup> <sup>ersetzt.</sup> 87
 
 Lohnklasse 7 Lohnklasse 8
 
@@ -2623,6 +2625,7 @@ Besonderes: Besonderes:
 [^2_umschreibung_der_funktionen-23]: SRL Nr. 73
 [^2_umschreibung_der_funktionen-24]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
 [^2_umschreibung_der_funktionen-25]: SRL Nr. 73
+[^2_umschreibung_der_funktionen-26]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
 
 ## Einreihung der Funktionsgruppe I in die Lohnklassen 
 
