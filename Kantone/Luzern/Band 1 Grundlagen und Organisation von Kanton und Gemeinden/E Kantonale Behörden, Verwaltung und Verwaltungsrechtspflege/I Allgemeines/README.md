@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [26](26%20Informatikgesetz.md) | Informatikgesetz |  | 2005-07-01 | 2007-01-01 ([LU 2006-59](https://srl.lu.ch/api/de/change_documents/file_dictionaries/944/pdf_file)) |
 | [27](27%20Gesetz%20%C3%BCber%20die%20amtlichen%20Ver%C3%B6ffentlichungen%20%28Publikationsgesetz%29.md) | Gesetz über die amtlichen Veröffentlichungen | Publikationsgesetz | 2003-07-01 | 2008-08-01 ([LU 2008-50](https://srl.lu.ch/api/de/change_documents/file_dictionaries/694/pdf_file)) |
 | [29](29%20Gesetz%20%C3%BCber%20die%20Geoinformation%20und%20die%20amtliche%20Vermessung%20%28Geoinformationsgesetz%2C%20GIG%29.md) | Gesetz über die Geoinformation und die amtliche Vermessung | Geoinformationsgesetz, GIG | 2006-07-01 | 2008-01-01 ([LU 2007-22](https://srl.lu.ch/api/de/change_documents/file_dictionaries/797/pdf_file)) |
+| [25a](25a%20Verordnung%20zum%20Registergesetz%20%28Registerverordnung%29.md) | Verordnung zum Registergesetz | Registerverordnung | 2010-01-01 | 2010-01-01 ([LU 2009-96](https://srl.lu.ch/api/de/change_documents/file_dictionaries/583/pdf_file)) |
 | [26a](26a%20Informatikverordnung.md) | Informatikverordnung |  | 2008-08-01 | 2010-01-01 ([LU 2009-73](https://srl.lu.ch/api/de/change_documents/file_dictionaries/560/pdf_file)) |
 | [28a](28a%20Statistikgesetz.md) | Statistikgesetz |  | 2006-07-01 | 2009-08-01 ([LU 2009-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/547/pdf_file)) |
 | [28b](28b%20Statistikverordnung.md) | Statistikverordnung |  | 2008-01-01 | 2010-01-01 ([LU 2009-73](https://srl.lu.ch/api/de/change_documents/file_dictionaries/560/pdf_file)) |
