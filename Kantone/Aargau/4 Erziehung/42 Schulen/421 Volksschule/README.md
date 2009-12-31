@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [421.311](421.311%20Verordnung%20%C3%BCber%20die%20Volksschule.md) | Verordnung über die Volksschule |  | 2006-01-01 | 2008-08-01 |
+| [421.311](421.311%20Verordnung%20%C3%BCber%20die%20Volksschule.md) | Verordnung über die Volksschule |  | 2006-01-01 | 2010-01-01 |
 | [421.330](421.330%20Dekret%20%C3%BCber%20die%20Errichtung%20von%20%C3%9Cbergangsklassen.md) | Dekret über die Errichtung von Übergangsklassen |  | 1974-05-01 | 1974-05-01 |
 | [421.331](421.331%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Kindern%E2%80%A6%20%28V%20F%C3%B6rderung%20bei%20besonderen%20schulischen%20Bed%C3%BCrfnissen%29.md) | Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen | V Förderung bei besonderen schulischen Bedürfnissen | 2002-08-01 | 2007-01-01 |
 | [421.336](421.336%20Verordnung%20%C3%BCber%20die%20Sch%C3%BClerzahlen%20der%20Abteilungen%20und%20die%20Zuteilung%20der%20Lektionen%20an%20der%20Volksschule%E2%80%A6.md) | Verordnung über die Schülerzahlen der Abteilungen und die Zuteilung der Lektionen an der Volksschule und an Kindergärten |  | 2005-03-01 | 2008-08-01 |
