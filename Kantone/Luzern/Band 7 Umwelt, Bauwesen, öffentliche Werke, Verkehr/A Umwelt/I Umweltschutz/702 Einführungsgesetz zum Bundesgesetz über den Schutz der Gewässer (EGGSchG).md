@@ -4,7 +4,7 @@ nr: "702"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "EGGSchG"
 link: "https://srl.lu.ch/app/de/texts_of_law/702"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1997-01-27"
 in_force_since: "2003-07-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 702 Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer 
 
-## vom 27. Januar 1997* (Stand 1. Januar 2008)
+## vom 27. Januar 1997* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_27_januar_1997_stand_1_januar_2008-1] , nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996[^vom_27_januar_1997_stand_1_januar_2008-2] ,
+gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_27_januar_1997_stand_1_januar_2010-1] , nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996[^vom_27_januar_1997_stand_1_januar_2010-2] ,
 
 beschliesst:
 
-[^vom_27_januar_1997_stand_1_januar_2008-1]: SR 814.20
-[^vom_27_januar_1997_stand_1_januar_2008-2]: GR 1996 404
+[^vom_27_januar_1997_stand_1_januar_2010-1]: SR 814.20
+[^vom_27_januar_1997_stand_1_januar_2010-2]: GR 1996 404
 
 ## I. Gegenstand
 
@@ -250,11 +250,13 @@ Berücksichtigung der Belastungsgrenzen von Gewässern Bei der Wasserversorgung 
 
 ### § 29 Alarmierung, Schadenbekämpfung <a id="art-29"></a>
 
-<sup>1</sup> Wer eine Gewässerverunreinigung verursacht oder einen Zustand schafft, der zu einer Gewässerverunreinigung führen könnte, hat unverzüglich der Kantonspolizei Meldung zu erstatten.
+<sup>1</sup> Wer eine Gewässerverunreinigung verursacht oder einen Zustand schafft, der zu einer Gewässerverunreinigung führen könnte, hat unverzüglich der Luzerner Polizei[^art_29-1]  Meldung zu erstatten. 10
 
-<sup>2</sup> Der Verursacher trifft die zur Vermeidung, Eindämmung und Behebung des Schadens erforderlichen Sofortmassnahmen. 10
+<sup>2</sup> Der Verursacher trifft die zur Vermeidung, Eindämmung und Behebung des Schadens erforderlichen Sofortmassnahmen.
 
 <sup>3</sup> Wenn nötig trifft die zuständige Behörde die erforderlichen Massnahmen. Die entstehenden Kosten hat der Verursacher zu tragen. Die Gewässerschutzverordnung regelt die Kostentragung, wenn der Verursacher unbekannt ist.
+
+[^art_29-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
 ### § 30 <a id="art-30"></a>
 
