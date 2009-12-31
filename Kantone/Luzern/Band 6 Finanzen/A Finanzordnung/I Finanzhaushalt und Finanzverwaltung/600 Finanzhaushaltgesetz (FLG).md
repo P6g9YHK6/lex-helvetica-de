@@ -1,10 +1,10 @@
 ---
 canton: "LU"
 nr: "600"
-title: "Gesetz über die Steuerung der Finanzen und Leistungen"
+title: "Finanzhaushaltgesetz"
 short: "FLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/600"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 600 Finanzhaushaltgesetz 
 
-## vom 13. September 1977* (Stand 1. Januar 2009)
+## vom 13. September 1977* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Dezember 1976[^vom_13_september_1977_stand_1_januar_200-1],[^vom_13_september_1977_stand_1_januar_200-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 27. Dezember 1976[^vom_13_september_1977_stand_1_januar_201-1],[^vom_13_september_1977_stand_1_januar_201-2]
 
 beschliesst:
 
-[^vom_13_september_1977_stand_1_januar_200-1]: GR 1977 34
-[^vom_13_september_1977_stand_1_januar_200-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_13_september_1977_stand_1_januar_201-1]: GR 1977 34
+[^vom_13_september_1977_stand_1_januar_201-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -32,15 +32,17 @@ beschliesst:
 
 <sup>2</sup> Für den Finanzhaushalt der vermögensfähigen Verwaltungseinheiten des Kantons gilt das Gesetz sinngemäss unter Vorbehalt abweichender Vorschriften.
 
-<sup>3</sup> Das Luzerner Kantonsspital, die Luzerner Psychiatrie, die Ausgleichskasse Luzern, die Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem Gesetz nicht unterstellt.[^art_1-1]
+<sup>3</sup> Das Luzerner Kantonsspital, die Luzerner Psychiatrie, die Ausgleichskasse Luzern, die Familienausgleichskasse des Kantons Luzern, die Gebäudeversicherung, die Arbeitslosenkasse des Kantons Luzern und der Verkehrsverbund Luzern sind dem Gesetz nicht unterstellt.[^art_1-1]
 
-[^art_1-1]: Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
+[^art_1-1]: Fassung gemäss Gesetz über den öffentlichen Verkehr vom 22. Juni 2009, in Kraft seit dem 1. Januar 2010 (G 2009 295). 
 
 ### § 2 Grundsätze <a id="art-2"></a>
 
-<sup>1</sup> Der Kantonsrat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den Grundsätzen der Gesetzmässigkeit, Dringlichkeit, Sparsamkeit, Wirtschaftlichkeit, Wirksamkeit und Vorteilsabgeltung (Verursacherprinzip), nach anerkannten Buchführungsprinzipien und nach dem Grundsatz des Haushaltausgleichs im Sinn von § 76 Absatz 2 der Kantonsverfassung.[^art_2-1] 2
+<sup>1</sup> Der Kantonsrat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den Grundsätzen der Gesetzmässigkeit, Dringlichkeit, Sparsamkeit, Wirtschaftlichkeit, Wirksamkeit und Vorteilsabgeltung (Verursacherprinzip), nach anerkann- 2
 
-<sup>2</sup> Unter Beachtung von Artikel 100 der Bundesverfassung[^art_2-2] ist bei der Einnahmen- und Ausgabenpolitik die Konjunkturlage zu berücksichtigen.[^art_2-3]
+ten Buchführungsprinzipien und nach dem Grundsatz des Haushaltausgleichs im Sinn von § 76 Absatz 2 der Kantonsverfassung.[^art_2-1]
+
+<sup>2</sup> Unter Beachtung von Artikel 100 der Bundesverfassung [^art_2-2] ist bei der Einnahmen- und Ausgabenpolitik die Konjunkturlage zu berücksichtigen.[^art_2-3]
 
 <sup>3</sup> Die Verschuldung ist zu begrenzen, damit deren Verzinsung und Abschreibung eine tragbare Belastung des Staatshaushaltes nicht übersteigen. In das Legislaturprogramm und den Integrierten Finanz- und Aufgabenplan sind jeweils entsprechende Richtlinien aufzunehmen.[^art_2-4]
 
@@ -67,9 +69,9 @@ beschliesst:
 
 ### § 4 Verwaltungs- und Finanzvermögen <a id="art-4"></a>
 
-<sup>1</sup> Zum Verwaltungsvermögen gehören jene Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die, ohne diese zu beeinträchtigen, nicht veräussert werden können.
+<sup>1</sup> Zum Verwaltungsvermögen gehören jene Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die, ohne diese zu beeinträchtigen, nicht veräussert werden können. 3
 
-<sup>2</sup> Zum Finanzvermögen gehören jene Vermögenswerte, die nicht unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die, ohne diese zu beeinträchtigen, veräussert werden können. 3
+<sup>2</sup> Zum Finanzvermögen gehören jene Vermögenswerte, die nicht unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die, ohne diese zu beeinträchtigen, veräussert werden können.
 
 ### § 5[^art_5-1] Laufende Rechnung und Investitionsrechnung <a id="art-5"></a>
 
@@ -135,7 +137,7 @@ Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgaben
 
 <sup>1</sup> Das Globalbudget ist der ausgewiesene Saldo zwischen Aufwand und Ertrag je Leistungsgruppe und muss verbindlich eingehalten werden.
 
-<sup>2</sup> Die Globalbudgets sind Teil des Leistungsauftrags der Dienststellen, der Gerichte sowie der gerichts- und dienststellenübergreifenden Leistungsgruppen.[^art_8a-2]
+<sup>2</sup> Die Globalbudgets sind Teil des Leistungsauftrags der Dienststellen, der Gerichte so- wie der gerichts- und dienststellenübergreifenden Leistungsgruppen.[^art_8a-2]
 
 <sup>3</sup> In besonderen Fällen können auch bewilligte Investitionen im Sinn eines Globalbudgets behandelt werden.
 
@@ -157,9 +159,11 @@ Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgaben
 
 #### § 9a[^art_9a-1] Selbstfinanzierungsgrad <a id="art-9a"></a>
 
-<sup>1</sup> Im Sinn von § 9 Absätze 2 und 3 hat der Voranschlag für das Rechnungsjahr 1996 einen Selbstfinanzierungsgrad von mindestens 60 Prozent auszuweisen. Der Selbstfinanzierungsgrad ist in den folgenden Jahren um mindestens 5 Prozentpunkte pro Rechnungsjahr zu erhöhen und muss in jedem Voranschlag ab dem Jahr 2000 mindestens 80 Prozent betragen. 6
+<sup>1</sup> Im Sinn von § 9 Absätze 2 und 3 hat der Voranschlag für das Rechnungsjahr 1996 einen Selbstfinanzierungsgrad von mindestens 60 Prozent auszuweisen. Der Selbstfinanzierungsgrad ist in den folgenden Jahren um mindestens 5 Prozentpunkte pro Rechnungsjahr zu erhöhen und muss in jedem Voranschlag ab dem Jahr 2000 mindestens 80 Prozent betragen.
 
-<sup>2</sup> Weist die Staatsrechnung einen tieferen Selbstfinanzierungsgrad aus, als für den entsprechenden Voranschlag vorgeschrieben war, ist der Selbstfinanzierungsgrad im Voranschlag für das übernächste Rechnungsjahr um die fehlenden Prozentpunkte zu erhöhen.
+<sup>2</sup> Weist die Staatsrechnung einen tieferen Selbstfinanzierungsgrad aus, als für den entsprechenden Voranschlag vorgeschrieben war, ist der Selbstfinanzierungsgrad im Vor- 6
+
+anschlag für das übernächste Rechnungsjahr um die fehlenden Prozentpunkte zu erhöhen.
 
 <sup>3</sup> Der Selbstfinanzierungsgrad entspricht der Selbstfinanzierung in Prozenten der Nettoinvestitionen ohne Darlehen des Verwaltungsvermögens. Die Selbstfinanzierung setzt sich zusammen aus: a. dem Saldo der Laufenden Rechnung, b. dem Saldo der Einlagen in und Entnahmen aus Spezialfinanzierungen sowie c. den Abschreibungen auf dem Verwaltungsvermögen und auf dem Bilanzfehlbetrag.
 
@@ -180,13 +184,13 @@ Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgaben
 
 #### § 11[^art_11-1] <a id="art-11"></a>
 
-Voranschlagskredite Voranschlagskredite sind die beschlossenen Globalbudgets je Leistungsgruppe, die Staatsbeiträge und die Investitionen der Dienststellen, der Gerichte sowie der gerichts- und dienststellenübergreifenden Leistungsgruppen gemäss Voranschlag. Sie sind verbindlich. Sie verfallen, wenn sie nicht bis zum Jahresende beansprucht werden. Für Verpflichtungen, die zulasten eines Voranschlagskredits eingegangen worden sind, können Rückstellungen und für Vorfinanzierungen von geplanten Investitionen Kreditübertragungen gemacht werden. 7
+Voranschlagskredite Voranschlagskredite sind die beschlossenen Globalbudgets je Leistungsgruppe, die Staatsbeiträge und die Investitionen der Dienststellen, der Gerichte sowie der gerichts- und dienststellenübergreifenden Leistungsgruppen gemäss Voranschlag. Sie sind verbindlich. Sie verfallen, wenn sie nicht bis zum Jahresende beansprucht werden. Für Verpflichtungen, die zulasten eines Voranschlagskredits eingegangen worden sind, können Rückstellungen und für Vorfinanzierungen von geplanten Investitionen Kreditübertragungen gemacht werden.
 
 [^art_11-1]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
 #### § 11a[^art_11a-1] Sonstige Voranschlagsposten <a id="art-11a"></a>
 
-<sup>1</sup> Voraussehbarer Aufwand und voraussehbare Ausgaben sind in den Voranschlag aufzunehmen, auch wenn die Rechtsgrundlage fehlt.
+<sup>1</sup> Voraussehbarer Aufwand und voraussehbare Ausgaben sind in den Voranschlag aufzunehmen, auch wenn die Rechtsgrundlage fehlt. 7
 
 <sup>2</sup> Sie bleiben gesperrt bis zum Erlass der erforderlichen Rechtsgrundlage.[^art_11a-2]
 
