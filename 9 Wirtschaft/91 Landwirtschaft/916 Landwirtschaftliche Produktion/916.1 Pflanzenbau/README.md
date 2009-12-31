@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [916.11](916.11%20Ackerbau/) | Ackerbau | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="916.11%20Ackerbau/916.112%20Anderes%20Getreide%2C%20Futter%20und%20Stroh/">916.112</a> Anderes Getreide, Futter und Stroh (2)<br>📂 <a href="916.11%20Ackerbau/916.116%20Tabak/">916.116</a> Tabak (1)<br>📄 <a href="916.11%20Ackerbau/916.113.11%20Verordnung%20%C3%BCber%20die%20Verwertung%20sowie%20die%20Ein-%20und%20Ausfuhr%20von%20Kartoffeln%20%28Kartoffelverordnung%29.md">916.113.11</a> Verordnung vom 7. Dezember 1998 über die Verwertung sowie die Ein- und Ausfuhr von Kartoffeln (Kartoffelverordnung)</details> |
+| [916.11](916.11%20Ackerbau/) | Ackerbau | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="916.11%20Ackerbau/916.112%20Anderes%20Getreide%2C%20Futter%20und%20Stroh/">916.112</a> Anderes Getreide, Futter und Stroh (2)<br>📂 <a href="916.11%20Ackerbau/916.116%20Tabak/">916.116</a> Tabak (1)</details> |
 | [916.12](916.12%20Gartenbau/) | Gartenbau | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="916.12%20Gartenbau/916.121%20Gem%C3%BCse%20und%20Schnittblumen/">916.121</a> Gemüse und Schnittblumen (2)</details> |
 | [916.13](916.13%20Obstbau/) | Obstbau | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="916.13%20Obstbau/916.130%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Bew%C3%A4ltigung%20der%20vom%20Orkan%20%C2%ABLothar%C2%BB%20verursachten%20Sch%C3%A4den%E2%80%A6.md">916.130</a> Bundesgesetz vom 6. Oktober 2000 über Massnahmen zur Bewältigung der vom Orkan «Lothar» verursachten Schäden an Obstbäumen in der Landwirtschaft<br>📄 <a href="916.13%20Obstbau/916.131.11%20Verordnung%20%C3%BCber%20Massnahmen%20zu%20Gunsten%20des%20Obst-%20und%20Gem%C3%BCsemarktes%20%28Obst-%20und%20Gem%C3%BCseverordnung%29%20%281998%29.md">916.131.11</a> Verordnung vom 7. Dezember 1998 über Massnahmen zu Gunsten des Obst- und Gemüsemarktes (Obst- und Gemüseverordnung)</details> |
 | [916.14](916.14%20Rebbau/) | Rebbau | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="916.14%20Rebbau/916.140%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20die%20Einfuhr%20von%20Wein%20%28Weinverordnung%29.md">916.140</a> Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung)<br>📄 <a href="916.14%20Rebbau/916.145.211%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Kontrolle%20von%20Traubenmosten%2C%20Traubens%C3%A4ften%20und%20Weinen%20f%C3%BCr%20die%20Ausfuhr%20%281998%29.md">916.145.211</a> Verordnung des BLW vom 7. Dezember 1998 über die Kontrolle von Traubenmosten, Traubensäften und Weinen für die Ausfuhr</details> |
