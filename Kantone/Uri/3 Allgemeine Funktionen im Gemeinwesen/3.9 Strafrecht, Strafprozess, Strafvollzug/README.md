@@ -11,7 +11,7 @@
 | [3.9211](3.9211%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Strafgesetzbuches.md) | Gesetz über die Einführung des Schweizerischen Strafgesetzbuches |  | 1995-06-01 | 2009-01-01 |
 | [3.9213](3.9213%20Reglement%20%C3%BCber%20den%20straflosen%20Schwangerschaftsabbruch.md) | Reglement über den straflosen Schwangerschaftsabbruch |  | 2002-11-01 | 2002-11-01 |
 | [3.9222](3.9222%20STRAFPROZESSORDNUNG.md) | STRAFPROZESSORDNUNG |  | 2004-07-01 | 2009-01-01 |
-| [3.9223](3.9223%20Reglement%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20%28Ordnungsbussenreglement%2C%20OBR%29.md) | Reglement über die Erhebung von Ordnungsbussen | Ordnungsbussenreglement, OBR | 2009-07-01 | 2009-07-01 |
+| [3.9223](3.9223%20Reglement%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20%28Ordnungsbussenreglement%2C%20OBR%29.md) | Reglement über die Erhebung von Ordnungsbussen | Ordnungsbussenreglement, OBR | 2009-07-01 | 2010-01-01 |
 | [3.9225](3.9225%20KONKORDAT%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | KONKORDAT über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-10-25 | 1994-10-25 |
 | [3.9321](3.9321%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20%28VSMV%29.md) | Verordnung über den Straf- und Massnahmenvollzug | VSMV | 2001-05-01 | 2007-05-01 |
 | [3.9322](3.9322%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md) | Konkordat über die Kosten des Strafvollzugs |  | 1944-10-12 | 1944-10-12 |
