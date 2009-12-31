@@ -3,7 +3,7 @@ canton: "LU"
 nr: "201"
 title: "Verordnung über das Zivilstandswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/201"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2005-07-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 201 Verordnung über das Zivilstandswesen 
 
-## vom 25. September 2001* (Stand 1. Januar 2009)
+## vom 25. September 2001* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_200-1] , auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_201-1] , auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_25_september_2001_stand_1_januar_200-1]: SRL Nr. 200
+[^vom_25_september_2001_stand_1_januar_201-1]: SRL Nr. 200
 
 ## I. Organisation
 
@@ -53,13 +53,13 @@ Räumlichkeiten Die Standortgemeinde des Zivilstandsamtes stellt diesem zweckdie
 [^art_2-1]: SR 210
 [^art_2-2]: Eingefügt durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 383).
 
-### Aufsicht ist die kantonale Aufsichtsbehörde im
+### Aufsicht ist die kantonale Aufsichtsbehörde im Zi-
 
 ### 8
 
 #### § 3 <a id="art-3"></a>
 
-<sup>1</sup> Das Justiz- und Sicherheitsdepartement[^art_3-1] Zivilstandswesen.
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement[^art_3-1] vilstandswesen.
 
 2–4 …
 
@@ -113,16 +113,16 @@ Aufhebung eines Erlasses Die Verordnung über das Zivilstandswesen vom 29. Oktob
 
 4
 
-Anhang<sup>16</sup>
+Anhang <sup>16</sup>
 
 ## Luzerner Zivilstandskreise (§ 1a)
 
 Im Kanton Luzern bestehen die folgenden Zivilstandskreise und Zivilstandsämter:
 
-| Zivilstandskreis | Standort | Vertragsgemeinden |
+| Zivilstandskreis | Standort des | Vertragsgemeinden |
 |---|---|---|
 
-des Zivilstandsamtes
+Zivilstandsamtes
 
 | Amt Willisau | Willisau-Stadt | Alle Gemeinden des Amtes Willisau, somit: |
 |---|---|---|
@@ -136,23 +136,31 @@ Gisikon, Honau, Meierskappel, Root, Udligenswil
 
 | Emmen | Emmen | Emmen, Rothenburg, Rain |
 |---|---|---|
-| Hochdorf | Hochdorf | Aesch, Altwis, Ballwil, Ermensee, Eschen- |
+| Hochdorf | Hochdorf | Aesch, Altwis, Ballwil, Ermensee, Eschenbach, |
 
-bach, Hitzkirch, Hochdorf, Hohenrain, Inwil, Römerswil, Schongau<sup>18</sup>
+Hitzkirch, Hochdorf, Hohenrain, Inwil, Römerswil, Schongau<sup>18</sup>
 
 | Horw | Horw | – |
 |---|---|---|
 | Kriens | Kriens | – |
-| Luzern | Luzern | Littau, Luzern, Malters, Meggen, Schwar- |
+| Luzern | Luzern | Greppen, Luzern, Malters, Meggen, |
 
-zenberg
+Schwarzenberg,Vitznau und Weggis<sup>19</sup>
 
-| Luzerner | Küssnacht a.R. | Greppen, Weggis, Vitznau |
-|---|---|---|
-| Seegemeinden19 | (SZ) |
 | Oberer | Sempach | Eich, Hildisrieden, Neuenkirch, Sempach |
+|---|---|---|
 
 Sempachersee
+
+| Sursee | Sursee | Beromünster, Büron, Buttisholz, Geuensee, |
+|---|---|---|
+
+Grosswangen, Knutwil, Mauensee, Neudorf, Nottwil, Oberkirch, Pfeffikon, Rickenbach, Schenkon, Schlierbach, Sursee, Triengen<sup>20</sup>
+
+| Wolhusen | Wolhusen | Doppleschwand, Entlebuch, Escholzmatt, Flühli, |
+|---|---|---|
+
+Hasle, Marbach, Romoos, Ruswil, Schüpfheim, Werthenstein, Wolhusen
 
 <sup>16</sup> <sup>Eingefügt durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 383).</sup>
 
@@ -160,13 +168,6 @@ Sempachersee
 
 <sup>18</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup>
 
-<sup>19</sup> <sup>Damit das Zivilstandsamt für den Zivilstandskreis Luzerner Seegemeinden in Küssnacht am Rigi (SZ)</sup> geführt werden kann, wurde am 25. November 2003 zwischen dem Regierungsrat des Kantons Schwyz und dem Regierungsrat des Kantons Luzern eine Verwaltungsvereinbarung per 1. Januar 2004 abgeschlossen. Nach dieser Vereinbarung richten sich die Fachaufsicht, der Rechtsschutz und die Haftung nach dem Recht des Kantons Luzern. 5
-
-Beromünster, Büron, Buttisholz, Geuensee, Grosswangen, Knutwil, Mauensee, Neudorf, Nottwil, Oberkirch, Pfeffikon, Rickenbach, Schenkon, Schlierbach, Sursee, Triengen<sup>20</sup>
-
-| Wolhusen | Wolhusen | Doppleschwand, Entlebuch, Escholzmatt, |
-|---|---|---|
-
-Flühli, Hasle, Marbach, Romoos, Ruswil, Schüpfheim, Werthenstein, Wolhusen
+<sup>19</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).</sup> Der Zivilstandskreis Luzerner Seegemeinden wurde aufgehoben.
 
 <sup>20</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup>
