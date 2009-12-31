@@ -3,7 +3,7 @@ canton: "LU"
 nr: "714b"
 title: "Verordnung zum Schutze des Wauwilermooses"
 link: "https://srl.lu.ch/app/de/texts_of_law/714b"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1970-07-10"
 in_force_since: "2004-04-01"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 714b Verordnung zum Schutze des Wauwilermooses 
 
-## vom 10. Juli 1970* (Stand 1. Januar 2008)
+## vom 10. Juli 1970* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_10_juli_1970_stand_1_januar_2008-1],[^vom_10_juli_1970_stand_1_januar_2008-2]
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_10_juli_1970_stand_1_januar_2010-1],[^vom_10_juli_1970_stand_1_januar_2010-2]
 
 beschliesst:
 
-[^vom_10_juli_1970_stand_1_januar_2008-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_10_juli_1970_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
+[^vom_10_juli_1970_stand_1_januar_2010-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_10_juli_1970_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
 
 ## I. Geschütztes Gebiet
 
@@ -35,10 +35,11 @@ Zweck Das Gebiet der Staatsdomäne Wauwilermoos, ausgenommen das die Gebäulichk
 
 <sup>2</sup> Das Schutzgebiet ist auf einem Plan 1:5000 eingezeichnet, welcher Bestandteil dieser Verordnung ist. 2
 
-<sup>3</sup> Der Plan liegt in den Gemeinden Egolzwil, Ettiswil, Schötz und Wauwil, auf der Verwaltung der Strafanstalt Wauwilermoos und in der Dienststelle Umwelt und Energie zur Einsicht auf.[^art_2-2]
+<sup>3</sup> Der Plan liegt in den Gemeinden Egolzwil, Ettiswil, Schötz und Wauwil, auf der Verwaltung der Strafanstalt Wauwilermoos und in der Dienststelle Landwirtschaft und Wald[^art_2-2] zur Einsicht auf.[^art_2-3]
 
 [^art_2-1]: Fassung gemäss Änderung vom 12. April 1976, in Kraft seit dem 1. Mai 1976 (G 1976 65).
-[^art_2-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_2-2]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 6 und 12 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
+[^art_2-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ### § 3 Betreuung des Naturschutzreservates <a id="art-3"></a>
 
@@ -70,7 +71,7 @@ Im Naturschutzreservat ist es untersagt, Pflanzen zu pflücken, auszugraben und 
 
 <sup>1</sup> Das Naturschutzreservat darf vom 1. März bis 31. Oktober nur auf dem markierten Fussweg zwischen den Teichen und der Ron betreten werden.
 
-<sup>2</sup> Die Dienststelle Umwelt und Energie bezeichnet die Personen, die berechtigt sind, jederzeit das gesamte Areal des Naturschutzreservates zu betreten.[^art_6-1] 3
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald bezeichnet die Personen, die berechtigt sind, jederzeit das gesamte Areal des Naturschutzreservates zu betreten.[^art_6-1] 3
 
 [^art_6-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
@@ -108,9 +109,9 @@ Nutzung Die ordentliche landwirtschaftliche Nutzung und die Ausübung der Jagd u
 
 ### § 11[^art_11-1] Ausnahmebewilligungen <a id="art-11"></a>
 
-<sup>1</sup> Ausnahmen von den Schutzvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden. 4
+<sup>1</sup> Ausnahmen von den Schutzvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_11-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_11-3].
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_11-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_11-3] . 4
 
 [^art_11-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_11-2]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -120,18 +121,18 @@ Nutzung Die ordentliche landwirtschaftliche Nutzung und die Ausübung der Jagd u
 
 ### § 12[^art_12-1] <a id="art-12"></a>
 
-Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_12-2], b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_12-2] , b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
 [^art_12-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_12-2]: SRL Nr. 736
 
-## §§ 13–14[^13_1413-1]
+## §§ 13–14[^13_1414-1]
 
-[^13_1413-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^13_1414-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-## V. Straf- und Schlussbestimmungen[^v_straf_und_schlussbestimmungen14-1]
+## V. Straf- und Schlussbestimmungen[^v_straf_und_schlussbestimmungen15-1]
 
-[^v_straf_und_schlussbestimmungen14-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^v_straf_und_schlussbestimmungen15-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
 ### § 15[^art_15-1] Strafbestimmungen <a id="art-15"></a>
 
