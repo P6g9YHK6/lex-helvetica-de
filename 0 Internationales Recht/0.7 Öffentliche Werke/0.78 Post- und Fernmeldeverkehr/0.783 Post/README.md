@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.783.51](0.783.51%20Satzung%20des%20Weltpostvereins%20%281964%29.md) | Satzung des Weltpostvereins vom 10. Juli 1964 |  | 1966-01-01 | 2001-04-25 ([AS 2005 4419](https://fedlex.data.admin.ch/eli/oc/2005/567)) |
+| [0.783.51](0.783.51%20Satzung%20des%20Weltpostvereins%20%281964%29.md) | Satzung des Weltpostvereins vom 10. Juli 1964 |  | 1966-01-01 | 2010-01-01 ([AS 2010 2191](https://fedlex.data.admin.ch/eli/oc/2010/305)) |
 | [0.783.511](0.783.511%20Allgemeine%20Verfahrensordnung%20des%20Weltpostvereins%20%282004%29.md) | Allgemeine Verfahrensordnung des Weltpostvereins vom 5. Oktober 2004 |  | 2006-01-01 | 2006-01-01 ([AS 2005 4419](https://fedlex.data.admin.ch/eli/oc/2005/567)) |
 | [0.783.53](0.783.53%20%C3%9Cbereinkommen%20zwischen%20den%20Vereinten%20Nationen%20und%20dem%20Weltpostverein%20%281947%29.md) | Übereinkommen vom 4. Juli 1947 zwischen den Vereinten Nationen und dem Weltpostverein |  | 1948-07-01 | 1948-07-01 ([AS 1948 630](https://fedlex.data.admin.ch/eli/oc/1948/630_613_573)) |
 | [0.783.531](0.783.531%20Zusatzvereinbarung%20zum%20%C3%9Cbereinkommen%20zwischen%20der%20Organisation%20der%20Vereinten%20Nationen%E2%80%A6%20%281949%29.md) | Zusatzvereinbarung vom 13./27. Juli 1949 zum Übereinkommen zwischen der Organisation der Vereinten Nationen und dem Weltpostverein |  | 1949-10-22 | 1949-10-22 ([AS 1953 275](https://fedlex.data.admin.ch/eli/oc/1953/275_276_284)) |
