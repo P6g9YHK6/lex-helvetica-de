@@ -4,7 +4,7 @@ nr: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 short: "GGStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/647"
-version_date: "2008-08-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1961-10-31"
 in_force_since: "2005-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 647 Gesetz über die Grundstückgewinnsteuer 
 
-## vom 31. Oktober 1961* (Stand 1. August 2008)
+## vom 31. Oktober 1961* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Antrag des Regierungsrates[^vom_31_oktober_1961_stand_1_august_2008-1]  und den Bericht einer Kommission,
+auf den Antrag des Regierungsrates[^vom_31_oktober_1961_stand_1_januar_2010-1]  und den Bericht einer Kommission,
 
 beschliesst:
 
-[^vom_31_oktober_1961_stand_1_august_2008-1]: GR 1959 108
+[^vom_31_oktober_1961_stand_1_januar_2010-1]: GR 1959 108
 
 ### 1. Steuerpflicht
 
@@ -95,21 +95,22 @@ Steuerbegründende Veräusserung[^art_3-1] Als Veräusserung gelten:[^art_3-2] 1
 
 <sup>1</sup> Von der Grundstückgewinnsteuer sind befreit:
 
-<sup>1.</sup> Der Bund und seine Anstalten nach Massgabe des Bundesrechts;[^art_5-2] 2. Gewinne aus Veräusserung durch den Staat Luzern, eine luzernische Einwohner- oder Kirchgemeinde, sofern das Grundstück innerhalb der betreffenden Gemeinde liegt;[^art_5-3] 3. ...[^art_5-4]
+<sup>1.</sup> Der Bund und seine Anstalten nach Massgabe des Bundesrechts;[^art_5-2] 2. Gewinne aus Veräusserung durch den Staat Luzern, eine luzernische Einwohner- oder Kirchgemeinde, sofern das Grundstück innerhalb der betreffenden Gemeinde liegt;[^art_5-3] 3. die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007 [^art_5-4] für die Liegenschaften, die Eigentum der institutionellen Begünstigten sind und die von deren Dienststellen benützt werden[^art_5-5] .
 
-<sup>2</sup> … [^art_5-5]
+<sup>2</sup> … [^art_5-6]
 
 [^art_5-1]: Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
 [^art_5-2]: Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde Absatz 1 Ziffer 1 neu gefasst sowie Absatz 1 Ziffer 3 und Absatz 2 aufgehoben. 
 [^art_5-3]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
-[^art_5-4]: Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde Absatz 1 Ziffer 1 neu gefasst sowie Absatz 1 Ziffer 3 und Absatz 2 aufgehoben. 
-[^art_5-5]: Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde Absatz 1 Ziffer 1 neu gefasst sowie Absatz 1 Ziffer 3 und Absatz 2 aufgehoben. 
+[^art_5-4]: SR 192.12
+[^art_5-5]: Eingefügt durch Änderung des Steuergesetzes vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321). 
+[^art_5-6]: Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde Absatz 1 Ziffer 1 neu gefasst sowie Absatz 1 Ziffer 3 und Absatz 2 aufgehoben. 
 
 #### § 6 Steuerschuldner <a id="art-6"></a>
 
-<sup>1</sup> Die Grundstückgewinnsteuer wird vom Veräusserer geschuldet. Stand das Grundstück in gemeinschaftlichem Eigentum, so haften die Veräusserer bei Gesamteigentum solidarisch, bei Miteigentum nach Massgabe ihrer Beteiligung.
+<sup>1</sup> Die Grundstückgewinnsteuer wird vom Veräusserer geschuldet. Stand das Grundstück in gemeinschaftlichem Eigentum, so haften die Veräusserer bei Gesamteigentum solidarisch, bei Miteigentum nach Massgabe ihrer Beteiligung. 5
 
-<sup>2</sup> Die vertragliche Vergütung der Grundstückgewinnsteuer durch den Erwerber befreit den Veräusserer nicht von der Steuerpflicht. 5
+<sup>2</sup> Die vertragliche Vergütung der Grundstückgewinnsteuer durch den Erwerber befreit den Veräusserer nicht von der Steuerpflicht.
 
 ### 2. Grundlagen der Steuerbemessung
 
@@ -142,14 +143,11 @@ Anlagewert Der Anlagewert ergibt sich aus dem Erwerbspreis und den gesetzlichen 
 
 #### § 10[^art_10-1] <a id="art-10"></a>
 
-- b. Besondere Fälle
+- b. Besondere Fälle 6
 
-<sup>1</sup> … [^art_10-2]
-
-<sup>2</sup> Bei Veräusserung von Grundstücken, die vorher vom Geschäfts- ins Privatvermögen überführt worden sind, gilt der für die Einkommensbesteuerung massgebliche Überführungswert als Erwerbspreis, sofern die Überführung Gegenstand einer Einkommenssteuerveranlagung war. 6
+<sup>2</sup> Bei Veräusserung von Grundstücken, die vorher vom Geschäfts- ins Privatvermögen überführt worden sind, gilt der für die Einkommensbesteuerung massgebliche Überführungswert als Erwerbspreis, sofern die Überführung Gegenstand einer Einkommenssteuerveranlagung war.
 
 [^art_10-1]: Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
-[^art_10-2]: Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 
 
 #### § 11 <a id="art-11"></a>
 
@@ -176,28 +174,27 @@ Vom Erwerbspreis wird abgezogen das Entgelt für Errichtung einer Dienstbarkeit 
 
 <sup>1.</sup> die Kosten des Erwerbs, wie Beurkundungskosten, grundbuchamtliche Kosten, Kosten für die Errichtung von Grundpfandrechten, Handänderungssteuern;[^art_13-1] 2. Auslagen für die Durchführung des Erwerbsgeschäfts, insbesondere übliche Mäklerprovisionen;[^art_13-2] 3. Aufwendungen für dauernde Wertvermehrung;
 
-<sup>4.</sup> Aufwendungen für Behebung der beim Erwerb vorhandenen grossen Verwahrlosung des Grundstücks;
+<sup>4.</sup> ...[^art_13-3] 5. Kosten der baulichen Erschliessung des Grundstücks; 7
 
-<sup>5.</sup> Kosten der baulichen Erschliessung des Grundstücks;
-
-<sup>6.</sup> die Entschädigung für die Errichtung einer Dienstbarkeit oder Grundlast zugunsten des Grundstücks oder für die Ablösung einer Dienstbarkeit oder Grundlast auf dem Grundstück;
+6\. die Entschädigung für die Errichtung einer Dienstbarkeit oder Grundlast zugunsten des Grundstücks oder für die Ablösung einer Dienstbarkeit oder Grundlast auf dem Grundstück;
 
 <sup>7.</sup> Beiträge an die Erstellung oder Korrektion von Strassen und Trottoiren, an Gewässerverbauungen, an die Erstellung von Wasserleitungen und Kanalisationen usw.
 
-<sup>8.</sup> ...[^art_13-3] 7
+<sup>8.</sup> ...[^art_13-4]
 
-<sup>2</sup> Aufwendungen, die bei der Einkommenssteuer als Abzüge berücksichtigt worden sind, und der Wert eigener Arbeit, der nicht als Einkommen versteuert worden ist, können nicht geltend gemacht werden. Die eigene Arbeit des Eigentümers wird, sofern sie zum Erwerbspreis hinzuzurechnen ist, zu dem Betrag eingesetzt, der für die Ausführung durch einen Dritten hätte ausgelegt werden müssen.[^art_13-4]
+<sup>2</sup> Aufwendungen, die bei der Einkommenssteuer als Abzüge berücksichtigt worden sind, und der Wert eigener Arbeit, der nicht als Einkommen versteuert worden ist, können nicht geltend gemacht werden. Die eigene Arbeit des Eigentümers wird, sofern sie zum Erwerbspreis hinzuzurechnen ist, zu dem Betrag eingesetzt, der für die Ausführung durch einen Dritten hätte ausgelegt werden müssen.[^art_13-5]
 
-<sup>3</sup> Versicherungsleistungen sowie Beiträge von Bund, Kanton und Gemeinde, für die der Veräusserer nicht ersatz- oder rückerstattungspflichtig ist, werden vom Anlagewert abgerechnet.[^art_13-5]
+<sup>3</sup> Versicherungsleistungen sowie Beiträge von Bund, Kanton und Gemeinde, für die der Veräusserer nicht ersatz- oder rückerstattungspflichtig ist, werden vom Anlagewert abgerechnet.[^art_13-6]
 
-§§ 14 und 15[^art_13-6]
+§§ 14 und 15[^art_13-7]
 
 [^art_13-1]: Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden die Ziffern 1 und 2 von Absatz 1 sowie Absatz 2 neu gefasst; gleichzeitig wurde Absatz 3 eingefügt. 
 [^art_13-2]: Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden die Ziffern 1 und 2 von Absatz 1 sowie Absatz 2 neu gefasst; gleichzeitig wurde Absatz 3 eingefügt. 
-[^art_13-3]: Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 
-[^art_13-4]: Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden die Ziffern 1 und 2 von Absatz 1 sowie Absatz 2 neu gefasst; gleichzeitig wurde Absatz 3 eingefügt. 
+[^art_13-3]: Aufgehoben durch Änderung des Steuergesetzes vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321). 
+[^art_13-4]: Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 
 [^art_13-5]: Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden die Ziffern 1 und 2 von Absatz 1 sowie Absatz 2 neu gefasst; gleichzeitig wurde Absatz 3 eingefügt. 
-[^art_13-6]: Aufgehoben durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639). 
+[^art_13-6]: Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden die Ziffern 1 und 2 von Absatz 1 sowie Absatz 2 neu gefasst; gleichzeitig wurde Absatz 3 eingefügt. 
+[^art_13-7]: Aufgehoben durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639). 
 
 #### § 16 Anlagewert bei Teilveräusserung <a id="art-16"></a>
 
@@ -209,7 +206,7 @@ Vom Erwerbspreis wird abgezogen das Entgelt für Errichtung einer Dienstbarkeit 
 
 <sup>1</sup> Der Veräusserungswert ist gleich dem Veräusserungspreis, vermindert um die gesetzlichen Abzüge.
 
-<sup>2</sup> Bei Überführung von Grundstücken oder von Anteilen an solchen aus dem Privatvermögen in das Geschäftsvermögen gilt als Veräusserungswert der Wert, zu dem das Vermögensobjekt in der Unternehmung aktiviert wird.[^art_17-1]
+<sup>2</sup> Bei Überführung von Grundstücken oder von Anteilen an solchen aus dem Privatvermögen in das Geschäftsvermögen gilt als Veräusserungswert der Wert, zu dem das Vermögensobjekt in der Unternehmung aktiviert wird.[^art_17-1] 8
 
 <sup>3</sup> Bei der ganz oder teilweise unentgeltlichen Zuwendung eines Grundstücks an eine Person, die der Gewinnsteuer unterliegt, gilt als Veräusserungswert der Wert, zu dem das Grundstück bei dieser Person aktiviert wird.[^art_17-2]
 
@@ -218,7 +215,7 @@ Vom Erwerbspreis wird abgezogen das Entgelt für Errichtung einer Dienstbarkeit 
 
 #### § 18 Veräusserungspreis <a id="art-18"></a>
 
-<sup>1</sup> Als Veräusserungspreis gelten alle Leistungen des Erwerbers.[^art_18-1] 8
+<sup>1</sup> Als Veräusserungspreis gelten alle Leistungen des Erwerbers.[^art_18-1]
 
 <sup>2</sup> Beim Tausch gilt der Verkehrswert des eingetauschten Grundstücks im Zeitpunkt des Tausches als Veräusserungspreis, zuzüglich eine empfangene und abzüglich eine geleistete Aufzahlung. Als Verkehrswert gilt der Preis, der bei einer Veräusserung im gewöhnlichen Geschäftsverkehr mutmasslich erzielt werden könnte.[^art_18-2]
 
@@ -240,7 +237,7 @@ Vom Erwerbspreis wird abgezogen das Entgelt für Errichtung einer Dienstbarkeit 
 
 <sup>1.</sup> der Wert des Mehrbestands von Kulturen, insbesondere von Wald, gegenüber dem Wert des Bestands im Zeitpunkt des massgebenden Erwerbs;[^art_19-1] 2. die Kosten der Handänderung, wie Beurkundungskosten, grundbuchamtliche Kosten, Kosten für die Errichtung von Grundpfandrechten, Handänderungsgebühren usw.;
 
-<sup>3.</sup> Auslagen für die Durchführung des Veräusserungsgeschäfts, insbesondere übliche Mäklerprovisionen[^art_19-2] .
+<sup>3.</sup> Auslagen für die Durchführung des Veräusserungsgeschäfts, insbesondere übliche Mäklerprovisionen[^art_19-2] . 9
 
 <sup>2</sup> Wegen wirtschaftlicher Nachteile, die dem Veräusserer nach der Veräusserung entstehen, z.B. Minderwert der Restliegenschaft, darf unter Vorbehalt von § 18 Absatz 4 kein Abzug gemacht werden.
 
@@ -249,7 +246,7 @@ Vom Erwerbspreis wird abgezogen das Entgelt für Errichtung einer Dienstbarkeit 
 
 #### § 20 <a id="art-20"></a>
 
-Übernahme der Grundstückgewinnsteuer durch den Erwerber Hat sich der Erwerber zur Vergütung der Grundstückgewinnsteuer verpflichtet, so wird bei der Steuerberechnung der Veräusserungspreis so erhöht, dass sich nach Abzug der hieraus errechneten Grundstückgewinnsteuer der vertragliche Veräusserungspreis ergibt. 9
+Übernahme der Grundstückgewinnsteuer durch den Erwerber Hat sich der Erwerber zur Vergütung der Grundstückgewinnsteuer verpflichtet, so wird bei der Steuerberechnung der Veräusserungspreis so erhöht, dass sich nach Abzug der hieraus errechneten Grundstückgewinnsteuer der vertragliche Veräusserungspreis ergibt.
 
 #### § 21 Verlustausgleich <a id="art-21"></a>
 
@@ -284,11 +281,11 @@ Der Steuerfuss beträgt 4,2 Einheiten.
 
 - c. Zuschläge und Ermässigungen
 
-<sup>1</sup> War das Grundstück während weniger als sechs Jahren im Besitz des Veräusserers, so wird der Steuerbetrag mit jedem vollen Jahr, um das die Besitzesdauer kürzer ist, um 10 Prozent erhöht. Die Steuer darf jedoch 40 Prozent des Grundstückgewinns nicht übersteigen.
+<sup>1</sup> War das Grundstück während weniger als sechs Jahren im Besitz des Veräusserers, so wird der Steuerbetrag mit jedem vollen Jahr, um das die Besitzesdauer kürzer ist, um 10 Prozent erhöht. Die Steuer darf jedoch 40 Prozent des Grundstückgewinns nicht übersteigen. 10
 
 <sup>2</sup> War das Grundstück während mehr als acht Jahren im Besitz des Veräusserers, so wird der Steuerbetrag für jedes weitere volle Jahr um 1 Prozent ermässigt, höchstens aber um 25 Prozent.
 
-<sup>3</sup> Bei der Berechnung der Besitzdauer ist auf den massgebenden Erwerb beziehungsweise die massgebende Veräusserung abzustellen. Als massgebender Erwerb gilt die letzte steuerbegründende Veräusserung. Stichtag ist der Eintrag in das Grundbuch (Tagebuch) oder der Tag des Vertragsabschlusses, sofern kein Grundbucheintrag erfolgt.[^art_24-2] 10
+<sup>3</sup> Bei der Berechnung der Besitzdauer ist auf den massgebenden Erwerb beziehungsweise die massgebende Veräusserung abzustellen. Als massgebender Erwerb gilt die letzte steuerbegründende Veräusserung. Stichtag ist der Eintrag in das Grundbuch (Tagebuch) oder der Tag des Vertragsabschlusses, sofern kein Grundbucheintrag erfolgt.[^art_24-2]
 
 <sup>4</sup> Für die Veräusserung nach erfolgter Überführung des Grundstücks vom Geschäfts- ins Privatvermögen gilt: Ein Zuschlag nach Absatz 1 entfällt, sofern das  Grundstück mindestens fünf Jahre im Geschäftsvermögen war; für die Ermässigung nach Absatz 2 ist der Zeitpunkt der Überführung ins Privatvermögen massgebend.[^art_24-3]
 
@@ -296,9 +293,9 @@ Der Steuerfuss beträgt 4,2 Einheiten.
 [^art_24-2]: Gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 67), wurde Absatz 3 neu gefasst sowie Absatz 4 eingefügt. 
 [^art_24-3]: Gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 67), wurde Absatz 3 neu gefasst sowie Absatz 4 eingefügt. 
 
-### 4. Steuerfestsetzung[^4_steuerfestsetzung53-1]
+### 4. Steuerfestsetzung[^4_steuerfestsetzung55-1]
 
-[^4_steuerfestsetzung53-1]: Gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der bisherige Zwischentitel vor § 26 neu zu Zwischentitel vor § 25. 
+[^4_steuerfestsetzung55-1]: Gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der bisherige Zwischentitel vor § 26 neu zu Zwischentitel vor § 25. 
 
 #### § 25[^art_25-1] Veranlagungsbehörde und Delegation <a id="art-25"></a>
 
@@ -312,12 +309,15 @@ Der Steuerfuss beträgt 4,2 Einheiten.
 
 #### § 26 Selbsteinschätzung <a id="art-26"></a>
 
-<sup>1</sup> Die Gemeinde fordert, sobald sie von der Veräusserung Kenntnis erhalten hat, den Veräusserer auf, binnen 30 Tagen die zur Berechnung der Grundstückgewinnsteuer notwendigen Angaben zu machen und die entsprechenden Beweismittel aufzulegen. Die Frist kann erstreckt werden.[^art_26-1]
+<sup>1</sup> Die Gemeinde fordert, sobald sie von der Veräusserung Kenntnis erhalten hat, den Veräusserer auf, binnen 30 Tagen die zur Berechnung der Grundstückgewinnsteuer notwendigen Angaben zu machen und die entsprechenden Beweismittel aufzulegen. Die Frist kann erstreckt werden.[^art_26-1] 11
 
-<sup>2</sup> In den Fällen, in denen kein Grundbucheintrag erfolgt, hat der Veräusserer innert 30 Tagen seit der Veräusserung der Gemeinde den Abgabetatbestand zu melden und die entsprechenden Beweismittel vorzulegen. Die Frist für die Vorlage von Beweismitteln kann erstreckt werden.[^art_26-2] 11
+<sup>2</sup> In den Fällen, in denen kein Grundbucheintrag erfolgt, hat der Veräusserer innert 30 Tagen seit der Veräusserung der Gemeinde den Abgabetatbestand zu melden und die entsprechenden Beweismittel vorzulegen. Die Frist für die Vorlage von Beweismitteln kann erstreckt werden.[^art_26-2]
+
+3–5... [^art_26-3]
 
 [^art_26-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 [^art_26-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_26-3]: Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 
 
 #### § 27[^art_27-1] Veranlagung <a id="art-27"></a>
 
@@ -345,12 +345,12 @@ Der Steuerfuss beträgt 4,2 Einheiten.
 
 <sup>1</sup> Gegen die Veranlagung kann bei der Veranlagungsbehörde innert 30 Tagen nach Zustellung schriftlich Einsprache erhoben werden. Die Bestimmungen von § 154 des Steuergesetzes gelten sinngemäss.
 
-<sup>2</sup> Einspracheberechtigt sind der Veräusserer, die Dienststelle Steuern des Kantons[^art_28-2] , der Regierungsstatthalter sowie der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer übernommen hat.
+<sup>2</sup> Einspracheberechtigt sind der Veräusserer, die Dienststelle Steuern des Kantons[^art_28-2] , der Regierungsstatthalter sowie der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer übernommen hat. 12
 
-<sup>3</sup> Wird das gesetzliche Pfandrecht beansprucht, ist auch der Grundeigentümer einspracheberechtigt. 12
+<sup>3</sup> Wird das gesetzliche Pfandrecht beansprucht, ist auch der Grundeigentümer einspracheberechtigt.
 
 [^art_28-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
-[^art_28-2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 28–30 und 48 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 
+[^art_28-2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 
 
 #### § 29[^art_29-1] Beteiligung mehrerer Gemeinden <a id="art-29"></a>
 
@@ -380,9 +380,9 @@ Der Steuerfuss beträgt 4,2 Einheiten.
 
 <sup>1</sup> Die Steuerforderung wird mit der Rechtskraft der Veranlagung fällig.
 
-<sup>2</sup> Nach Ablauf der Einsprachefrist ist der Steuerbetrag nach einem vom Regierungsrat festzusetzenden Zinssatz zu verzinsen. Einsprache und Verwaltungsgerichtsbeschwerde hemmen den Zinsenlauf nicht.
+<sup>2</sup> Nach Ablauf der Einsprachefrist ist der Steuerbetrag nach einem vom Regierungsrat festzusetzenden Zinssatz zu verzinsen. Einsprache und Verwaltungsgerichtsbeschwerde hemmen den Zinsenlauf nicht. 13
 
-<sup>3</sup> Ist sechs Monate nach der steuerbegründenden Veräusserung keine Veranlagung ergangen, wird eine Akontozahlung nach dem mutmasslich geschuldeten Steuerbetrag in Rechnung gestellt. Die Bestimmungen des Steuergesetzes über die Akontozahlung und die Verzinsung gelten sinngemäss. 13
+<sup>3</sup> Ist sechs Monate nach der steuerbegründenden Veräusserung keine Veranlagung ergangen, wird eine Akontozahlung nach dem mutmasslich geschuldeten Steuerbetrag in Rechnung gestellt. Die Bestimmungen des Steuergesetzes über die Akontozahlung und die Verzinsung gelten sinngemäss.
 
 [^art_31-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
@@ -416,13 +416,13 @@ Der Steuerfuss beträgt 4,2 Einheiten.
 
 <sup>2</sup> Für Beginn, Stillstand und Unterbrechung der Verjährung gelten die Bestimmungen des Steuergesetzes.
 
-<sup>3</sup> Das Recht, die Steuer zu veranlagen, ist fünfzehn Jahre nach der Veräusserung auf jeden Fall verjährt.
+<sup>3</sup> Das Recht, die Steuer zu veranlagen, ist fünfzehn Jahre nach der Veräusserung auf jeden Fall verjährt. 14
 
 [^art_33-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 #### § 34[^art_34-1] Bezugsverjährung <a id="art-34"></a>
 
-<sup>1</sup> Die Steuerforderung verjährt fünf Jahre nach ihrer rechtskräftigen Veranlagung. 14
+<sup>1</sup> Die Steuerforderung verjährt fünf Jahre nach ihrer rechtskräftigen Veranlagung.
 
 <sup>2</sup> Für Beginn, Stillstand und Unterbrechung der Verjährung gelten die Bestimmungen des Steuergesetzes.
 
@@ -449,7 +449,7 @@ Der Steuerpflichtige kann bei der Veranlagungsbehörde die Revision einer rechts
 
 <sup>2.</sup> wenn der Steuerpflichtige vertraglich künftige Leistungen, die nicht gemäss § 18 Absatz 4 berücksichtigt werden konnten, vorgenommen hat;[^art_35-2] 3. wenn ein Verlust bei Teilverkauf nicht gemäss § 21 ausgeglichen werden kann. In diesem Fall erstreckt sich die Revision auf die vorausgehenden gewinnbringenden Veräusserungen;
 
-<sup>4.</sup> wenn eine Ersatzbeschaffung nach § 4 Absatz 1 Ziffer 4, 6 oder 7 vorgenommen wurde[^art_35-3] .
+<sup>4.</sup> wenn eine Ersatzbeschaffung nach § 4 Absatz 1 Ziffer 4, 6 oder 7 vorgenommen wurde[^art_35-3] . 15
 
 [^art_35-1]: Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz neu gefasst sowie Ziffer 4 eingefügt. 
 [^art_35-2]: Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95). 
@@ -459,9 +459,7 @@ Der Steuerpflichtige kann bei der Veranlagungsbehörde die Revision einer rechts
 
 - c. von Amtes wegen
 
-Die Veranlagungsbehörde widerruft eine rechtskräftige Steuerfestsetzung und erlässt einen neuen Veranlagungsentscheid,[^art_36-1] 15
-
-1\. wenn sich die Grundlagen der Steuerberechnung durch nachträgliche Abänderung der vertraglichen Verpflichtungen verändern;
+Die Veranlagungsbehörde widerruft eine rechtskräftige Steuerfestsetzung und erlässt einen neuen Veranlagungsentscheid,[^art_36-1] 1. wenn sich die Grundlagen der Steuerberechnung durch nachträgliche Abänderung der vertraglichen Verpflichtungen verändern;
 
 <sup>2.</sup> wenn vertragliche künftige Leistungen, die gemäss § 18 Absatz 4 berücksichtigt worden waren, nicht vorgenommen worden sind;[^art_36-2] 3. wenn der Grundstückgewinn nachträglich der Einkommens- oder der Gewinnsteuer unterworfen wird. Die Veranlagungsbehörde für die Einkommens- oder die Gewinnsteuer hat innert fünf Jahren nach Rechtskraft der Grundstückgewinnsteuerveranlagung bei der Veranlagungsbehörde für die Grundstückgewinnsteuer deren Revision zu beantragen. Diese eröffnet den Antrag der steuerpflichtigen Person und setzt das Revisionsverfahren bis zur Rechtskraft der Einkommens- und Gewinnsteuerveranlagung aus[^art_36-3] .
 
@@ -492,7 +490,7 @@ Die Veranlagungsbehörde widerruft eine rechtskräftige Steuerfestsetzung und er
 
 [^art_38-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
-#### § 38 <sup>bis</sup>[^art_38-2] <a id="art-38bis"></a>
+#### § 38<sup>bis</sup>[^art_38-2] <a id="art-38bis"></a>
 
 [^art_38-2]: Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 
 
@@ -512,9 +510,9 @@ Die Veranlagungsbehörde widerruft eine rechtskräftige Steuerfestsetzung und er
 
 [^art_38a-1]: Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
-### 7. Strafbestimmungen[^7_strafbestimmungen85-1]
+### 7. Strafbestimmungen[^7_strafbestimmungen87-1]
 
-[^7_strafbestimmungen85-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+[^7_strafbestimmungen87-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 #### § 39[^art_39-1] Steuerstrafrecht <a id="art-39"></a>
 
@@ -550,9 +548,9 @@ Fälligkeit und Verzinsung Für Fälligkeit und Verzinsung der Busse gilt § 31.
 
 [^art_43-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
-## §§ 44–46[^44_4691-1]
+## §§ 44–46[^44_4693-1]
 
-[^44_4691-1]: Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 
+[^44_4693-1]: Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 
 
 ### 8. Rechtsmittel
 
@@ -572,9 +570,9 @@ Beschwerde an das Bundesgericht Unter den Voraussetzungen von Artikel 73 Absatz 
 [^art_48-1]: Der am 22. November 1999 aufgehobene § 48 (G 2000 1), wurde durch Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wieder eingefügt. 
 [^art_48-2]: SR 642.14
 
-### 9. Aufteilung des Steuerertrags[^9_aufteilung_des_steuerertrags97-1]
+### 9. Aufteilung des Steuerertrags[^9_aufteilung_des_steuerertrags99-1]
 
-[^9_aufteilung_des_steuerertrags97-1]: Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+[^9_aufteilung_des_steuerertrags99-1]: Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
 
 #### § 49[^art_49-1] Aufteilung <a id="art-49"></a>
 
@@ -584,16 +582,16 @@ Beschwerde an das Bundesgericht Unter den Voraussetzungen von Artikel 73 Absatz 
 
 <sup>3</sup> Erwirbt eine Einwohnergemeinde Grundstücke für öffentliche Zwecke, fällt dieser auch der Staatsanteil an der Grundstückgewinnsteuer zu.
 
-[^art_49-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+[^art_49-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 
 [^art_49-2]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
 #### § 50[^art_50-1] Verantwortung der Gemeinden <a id="art-50"></a>
 
 <sup>1</sup> Die Einwohnergemeinden sind dem Kanton für die rechtzeitige Veranlagung, den richtigen Bezug und die rechtzeitige Ablieferung der Steuern verantwortlich. Sie haften unmittelbar für schuldhafte Handlungen und Unterlassungen der damit beauftragten Gemeindeorgane.[^art_50-2]
 
-<sup>2</sup> Die eingegangenen Steuerbeträge sind von den Gemeinden auf Jahresende der Staatskasse zu überweisen. Übersteigen die eingegangenen Steuerbeträge insgesamt 50000 Franken, sind sie innert Monatsfrist zu überweisen. Das Finanzdepartement kann ergänzende Bestimmungen erlassen. Es ist insbesondere befugt, diesen Betrag periodisch der Geldwertveränderung anzupassen.[^art_50-3]
+<sup>2</sup> Die eingegangenen Steuerbeträge sind von den Gemeinden auf Jahresende der Staatskasse zu überweisen. Übersteigen die eingegangenen Steuerbeträge insgesamt 50000 Franken, sind sie innert Monatsfrist zu überweisen. Das Finanzdepartement kann ergänzende Bestimmungen erlassen. Es ist insbesondere befugt, diesen Betrag periodisch der Geldwertveränderung anzupassen.[^art_50-3] 19
 
-<sup>3</sup> Bei verspäteter Ablieferung wird ein Verzugszins erhoben. 19
+<sup>3</sup> Bei verspäteter Ablieferung wird ein Verzugszins erhoben.
 
 [^art_50-1]: Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 50 durch Änderung der Paragraphierung zu § 53; gleichzeitig wurde ein neuer § 50 eingefügt. 
 [^art_50-2]: Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
@@ -605,9 +603,9 @@ Verzeichnis der Grundstückgewinnsteuerveranlagungen Die Gemeinden haben ein Ver
 
 [^art_51-1]: Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
 
-### 10. Übergangs- und Schlussbestimmungen[^10_übergangs_und_schlussbestimmungen104-1]
+### 10. Übergangs- und Schlussbestimmungen[^10_übergangs_und_schlussbestimmungen106-1]
 
-[^10_übergangs_und_schlussbestimmungen104-1]: Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+[^10_übergangs_und_schlussbestimmungen106-1]: Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
 
 #### § 52[^art_52-1] <a id="art-52"></a>
 
@@ -619,7 +617,7 @@ Anwendbares Recht Die vor Inkrafttreten dieses Gesetzes erfolgten Handänderunge
 
 <sup>1</sup> Die vor Inkrafttreten dieser Änderung erfolgten Veräusserungen werden ohne Rücksicht auf den Zeitpunkt der Veranlagung nach dem bisherigen Recht besteuert. Stichtag ist der Tag der Anmeldung beim Grundbuch oder der Tag des jeweiligen Vertragsabschlusses, sofern kein Grundbucheintrag erfolgt. Für das Verfahren gelten die neuen Bestimmungen.
 
-<sup>2</sup> Bei Veräusserung von Grundstücken, die als Realersatz gemäss § 4 Absatz 1 Ziffer4 in der vom 1. Januar 1975 bis 31. Dezember 2000 gültigen Fassung erworben wurden, ist der wieder angelegte Gewinn vom Anlagewert abzurechnen.
+<sup>2</sup> Bei Veräusserung von Grundstücken, die als Realersatz gemäss § 4 Absatz 1 Ziffer 4 in der vom 1. Januar 1975 bis 31. Dezember 2000 gültigen Fassung erworben wurden, ist der wieder angelegte Gewinn vom Anlagewert abzurechnen.
 
 <sup>3</sup> Nachsteuern werden für Veräusserungen, welche vor dem 1. Januar 2001 erfolgen, nach altem Recht festgesetzt. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach altem Recht noch nicht eingetreten ist.
 
@@ -646,4 +644,8 @@ Im Namen des Grossen Rates Der Präsident: Hans Lehner Die Sekretäre: P. Brüni
 [^art_53-3]: Dieses Gesetz wurde am 11. November 1961 im Kantonsblatt veröffentlicht (K 1961 1112). Die Referendumsfrist lief am 21. Dezember 1961 unbenützt ab (K 1961 1346). 
 [^art_53-4]: G 1986 105. Diese Änderung trat am 1. Oktober 1986 in Kraft.
 
-<sup>94</sup> Aufgehoben durch Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9). 
+(G 2007 33), wurde in den §§ 28–30 und 48 die Bezeichnung «kantonale Steuerverwaltung» durch
+
+«Dienststelle Steuern des Kantons» ersetzt.
+
+<sup>96</sup> Aufgehoben durch Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9). 
