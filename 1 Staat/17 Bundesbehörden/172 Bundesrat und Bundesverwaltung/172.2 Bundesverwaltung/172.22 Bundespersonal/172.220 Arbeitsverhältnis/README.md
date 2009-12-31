@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -34,6 +34,7 @@
 | [172.220.113.41](172.220.113.41%20Verordnung%20%C3%BCber%20die%20parit%C3%A4tische%20%C3%9Cberpr%C3%BCfungskommission%20f%C3%BCr%20Funktionsbewertungen%20im%20ETH-Bereich.md) | Verordnung vom 11. April 2002 über die paritätische Überprüfungskommission für Funktionsbewertungen im ETH-Bereich |  | 2002-05-01 | 2002-05-01 ([AS 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
 | [172.220.113.43](172.220.113.43%20Verordnung%20%C3%BCber%20den%20Ersatz%20von%20Auslagen%20im%20ETH-Bereich.md) | Verordnung über den Ersatz von Auslagen im ETH-Bereich |  | 2002-05-01 | 2007-08-01 ([AS 2007 3481](https://fedlex.data.admin.ch/eli/oc/2007/432)) |
 | [172.220.114](172.220.114%20Personalverordnung%20des%20Bundesgerichts%20%28PVBger%29.md) | Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger) | PVBger | 2002-01-01 | 2009-09-01 ([AS 2009 3961](https://fedlex.data.admin.ch/eli/oc/2009/507)) |
+| [172.220.115](172.220.115%20Reglement%20der%20Kassenkommission%20PUBLICA%20f%C3%BCr%20das%20Personal%20der%20Pensionskasse%E2%80%A6%20%28PUBLICA-Personalreglement%29.md) | Reglement der Kassenkommission PUBLICA vom 6. November 2009 für das Personal der Pensionskasse des Bundes PUBLICA (PUBLICA-Personalreglement) |  | 2010-01-01 | 2010-01-01 ([AS 2009 7055](https://fedlex.data.admin.ch/eli/oc/2009/850)) |
 | [172.220.116](172.220.116%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20Post%E2%80%A6.md) | Verordnung vom 21. November 2001 über die Inkraftsetzung des Bundespersonalgesetzes für die Post und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die Post) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
 | [172.220.117](172.220.117%20Verordnung%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20des%20Personals%20des%20Bundesstrafgerichts%E2%80%A6%20%28PVGer%29.md) | Verordnung vom 26. September 2003 über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts (PVGer) | PVGer | 2003-11-01 | 2008-02-15 ([AS 2008 49](https://fedlex.data.admin.ch/eli/oc/2008/22)) |
 | [172.220.12](172.220.12%20Verordnung%20%C3%BCber%20die%20Entl%C3%B6hnung%20und%20weitere%20Vertragsbedingungen%20der%20obersten%20Kader%E2%80%A6%20%28Kaderlohnverordnung%29.md) | Verordnung vom 19. Dezember 2003 über die Entlöhnung und weitere Vertragsbedingungen der obersten Kader und Leitungsorgane von Unternehmen und Anstalten des Bundes (Kaderlohnverordnung) |  | 2004-02-01 | 2009-01-01 ([AS 2008 5363](https://fedlex.data.admin.ch/eli/oc/2008/750)) |
