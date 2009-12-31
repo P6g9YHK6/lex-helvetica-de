@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [V A](V%20A/) | Erlasse ohne SR-Nummer | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20A/1%20Grundlagen/">V A/1</a> Grundlagen (10)</details> |
+| [V A](V%20A/) | Erlasse ohne SR-Nummer | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20A/1%20Grundlagen/">V A/1</a> Grundlagen (11)</details> |
