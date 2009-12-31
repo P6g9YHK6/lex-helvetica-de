@@ -3,29 +3,30 @@ canton: "LU"
 nr: "716"
 title: "Verordnung über den Pflanzenschutz im Pilatusgebiet"
 link: "https://srl.lu.ch/app/de/texts_of_law/716"
-version_date: "2007-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1953-08-24"
 in_force_since: "2004-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 716 Verordnung über den Pflanzenschutz im Pilatusgebiet 
+# Verordnung über den Pflanzenschutz im Pilatusgebiet
 
-## vom 24. August 1953* (Stand 1. Januar 2007)
+vom 24.08.1953 (Stand 01.01.2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_24_august_1953_stand_1_januar_2007-1],[^vom_24_august_1953_stand_1_januar_2007-2] auf den Antrag des Militär- und Polizeidepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^preamble-1],
+
+auf den Antrag des Militär- und Polizeidepartementes,
 
 beschliesst:
 
-[^vom_24_august_1953_stand_1_januar_2007-1]: SRL Nr. 709a
-[^vom_24_august_1953_stand_1_januar_2007-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
+[^preamble-1]: SRL Nr. [709a](https://srl.lu.ch/data/709a/de)
 
-### § 1 <a id="art-1"></a>
+## § 1 <a id="art-1"></a>
 
-Am Pilatus wird folgende in den Gemeinden Schwarzenberg und Entlebuch liegende Zone zum Pflanzenschutzgebiet (Landeskarte 1:25 000) erklärt:[^art_1-1]
+<sup>1</sup> Am Pilatus wird folgende in den Gemeinden Schwarzenberg und Entlebuch liegende Zone zum Pflanzenschutzgebiet (Landeskarte 1:25000) erklärt:
 
 Grenze im Süden:
 
@@ -37,49 +38,51 @@ Vom Punkt 2075.2 auf Widderfeld längs der Kantonsgrenze bis zum Einfluss des Sp
 
 Grenze im Norden:
 
-Den Rümlig entlang bis Trochenmatt (Punkt 1376), über die Trochenmattegg den Weg entlang (Punkt 1461) bis Ober Ärtig (unterhalb der Abzweigung des Weges gegen Mittaggüpfi). 2
+Den Rümlig entlang bis Trochenmatt (Punkt 1376), über die Trochenmattegg den Weg entlang (Punkt 1461) bis Ober Ärtig (unterhalb der Abzweigung des Weges gegen Mittaggüpfi).
 
 Grenze im Westen:
 
-Von Ober Ärtig westlich den Waldrändern entlang bis Risetenegg, dem Weg folgend zum Bach, aufsteigend zum Waldrand, diesem westlich entlang bis Punkt 1419, von dort rund um den Risetenstock den Waldrändern folgend bis zum Weg Mittlist Hütten-Alpeli und diesem entlang bis zur Kantonsgrenze.[^art_1-2]
+Von Ober Ärtig westlich den Waldrändern entlang bis Risetenegg, dem Weg folgend zum Bach, aufsteigend zum Waldrand, diesem westlich entlang bis Punkt 1419, von dort rund um den Risetenstock den Waldrändern folgend bis zum Weg Mittlist Hütten-Alpeli und diesem entlang bis zur Kantonsgrenze.
 
-[^art_1-1]: Fassung gemäss Änderung vom 4. Juni 1984, in Kraft seit dem 15. Juni 1984 (G 1984 64).
-[^art_1-2]: Fassung gemäss Änderung vom 4. Juni 1984, in Kraft seit dem 15. Juni 1984 (G 1984 64).
-
-### § 2 <a id="art-2"></a>
+## § 2 <a id="art-2"></a>
 
 <sup>1</sup> In diesem Pflanzenschutzgebiet sind das Pflücken von Blumen, das Ausgraben und das Aus- oder Abreissen von Pflanzen jeder Art verboten.
 
 <sup>2</sup> Die ordentliche land-, alp- und forstwirtschaftliche Nutzung des Bodens bleibt vorbehalten.
 
-### § 3[^art_3-1] <a id="art-3"></a>
+## § 3 <a id="art-3"></a>
 
-Die Dienststelle Umwelt und Energie kann auf Gesuch hin für besondere Zwecke (wissenschaftliche Forschung usw.) Ausnahmen bewilligen.
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald[^art_3-1] kann auf Gesuch hin für besondere Zwecke (wissenschaftliche Forschung usw.) Ausnahmen bewilligen.
 
-[^art_3-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^art_3-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
 
-### § 4 <a id="art-4"></a>
+## § 4 <a id="art-4"></a>
 
-Die Betreuung des Pflanzenschutzgebietes übernimmt die Vereinigung «Pro Pilatus» und kennzeichnet das Gebiet durch Bronzetafeln.
+<sup>1</sup> Die Betreuung des Pflanzenschutzgebietes übernimmt die Vereinigung «Pro Pilatus» und kennzeichnet das Gebiet durch Bronzetafeln.
 
-### § 5[^art_5-1] <a id="art-5"></a>
+## § 5 <a id="art-5"></a>
 
-Neben den Polizei- und Forstorganen sind auch die mit besonderem Ausweis versehenen Pflanzenschutzwächter zur Aufsicht und Kontrolle berechtigt.
+<sup>1</sup> Neben den Polizei- und Forstorganen sind auch die mit besonderem Ausweis versehenen Pflanzenschutzwächter zur Aufsicht und Kontrolle berechtigt.
 
-[^art_5-1]: Fassung gemäss Änderung vom 4. Juni 1984, in Kraft seit dem 15. Juni 1984 (G 1984 64).
+## § 6 <a id="art-6"></a>
 
-### § 6[^art_6-1] <a id="art-6"></a>
+<sup>1</sup> Widerhandlungen gegen § 2 Absatz 1 werden mit Busse bis 2000 Franken bestraft.
 
-Widerhandlungen gegen § 2 Absatz 1 werden mit Busse bis 2000 Franken bestraft. 3
+## § 7 <a id="art-7"></a>
 
-[^art_6-1]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-
-### § 7 <a id="art-7"></a>
-
-Diese Verordnung ersetzt diejenige über den Pflanzenschutz im Pilatusgebiet vom 15. Januar 1951[^art_7-1] und tritt auf den 1. September 1953 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 24. August 1953
-
-Im Namen des Regierungsrates Der Schultheiss: Leu Der Staatsschreiber-Stellvertreter: Albisser
+<sup>1</sup> Diese Verordnung ersetzt diejenige über den Pflanzenschutz im Pilatusgebiet vom 15. Januar 1951[^art_7-1] und tritt auf den 1. September 1953 in Kraft. Sie ist zu veröffentlichen.
 
 [^art_7-1]: V XIV 560
+
+V XIV 888
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 24.08.1953 | 01.09.1953 | Erlass | Erstfassung | V XIV 888 |
+| 04.06.1984 | 15.06.1984 | § 1 Abs. 1 | geändert | G 1984 64 |
+| 04.06.1984 | 15.06.1984 | § 5 | geändert | G 1984 64 |
+| 23.03.2004 | 01.04.2004 | Ingress | geändert | G 2004 176 |
+| 23.03.2004 | 01.04.2004 | § 3 | geändert | G 2004 176 |
+| 12.12.2006 | 01.01.2007 | § 6 | geändert | G 2006 451 |
