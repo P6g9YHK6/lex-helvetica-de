@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO, BVOS"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. Januar 2009)
+## vom 24. September 2002* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 33, 34, 35 Absatz 1, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_januar_200-1] und § 3 der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 [^vom_24_september_2002_stand_1_januar_200-2] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 25 Absatz 4, 27, 32, 33, 34, 35 Absatz 1, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_januar_201-1] und § 3 der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 [^vom_24_september_2002_stand_1_januar_201-2] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_januar_200-1]: G 2002 305 (SRL Nr. 51). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_januar_200-2]: G 2002 339 (SRL Nr. 73). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_januar_201-1]: G 2002 305 (SRL Nr. 51). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_januar_201-2]: G 2002 339 (SRL Nr. 73). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Allgemeine Bestimmungen
 
@@ -292,7 +292,7 @@ Mietwert der Dienstwohnung Die Dienststelle Personal legt nach Rücksprache mit 
 
 Dienstaltersgeschenk Stellt die zuständige Behörde fest, dass der Bezug des Dienstaltersgeschenks nicht in Form von Urlaub möglich ist, ist [^art_33-1]⁄<sup>48</sup> der Jahresbesoldung pro fünf Tage Dauer eines Dienstaltersgeschenks auszurichten.
 
-[^art_33-1]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^art_33-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
 ### § 34 <a id="art-34"></a>
 
@@ -1921,7 +1921,7 @@ Lohnklasse 5 Lohnklasse 6
 
 Aufgaben: Aufgaben:
 
-Absolvieren einer einjährigen theore- Erstinterventionen in einfacheren tischen und praktischen Polizeiaus- Situationen mit Vor- und Nachbildung in den Bereichen Sicherheits-, bereitung: Verkehrs- und Kriminalpolizei an der – Bearbeitung von strafbaren Hand- Zentralschweizer Polizeischule (ZSPS) lungen gemäss Lehrplan – Informationsbeschaffung, Rapportierung,Verzeigung (Ermittlung und Erhebung)
+Absolvieren einer einjährigen theore- Erstinterventionen in einfacheren tischen und praktischen Polizeiaus- Situationen mit Vor- und Nachbildung in den Bereichen Sicherheits-, bereitung: Verkehrs- und Kriminalpolizei an der – Bearbeitung von strafbaren Hand- Zentralschweizer Polizeischule (ZSPS) lungen gemäss Lehrplan – Informationsbeschaffung, Rapportierung, Verzeigung (Ermittlung und Erhebung)
 
 - Mithilfe bei Erstinterventionen in schwierigen Situationen
 - Betreuung und Beratung der Bevölkerung in polizeilichen Belangen (Patrouillendienst, Schalterdienst)
@@ -1930,7 +1930,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 - abgeschlossene Berufslehre als – Berufslehre und abgeschlossene Vorbildung oder gleichwertige Polizeiausbildung Ausbildung – erweiterte Praxiskenntnisse
 
-(Aufnahmebedingungen gemäss Richt- – gewisse Kenntnisse der Prozesse linien der Kantonspolizei Luzern) und Abläufe innerhalb der Dienststelle
+(Aufnahmebedingungen gemäss Richt- – gewisse Kenntnisse der Prozesse linien der Luzerner Polizei[^2_umschreibung_der_funktionen-40] und Abläufe innerhalb der Dienststelle
 
 - erhebliche Körpergewandtheit und Handfertigkeit
 
@@ -2113,48 +2113,49 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 Besonderes: Besonderes:
 
-- teilweise unregelmässige Arbeitszeit wie LK 12 Anhang 2[^2_umschreibung_der_funktionen-40]
+- teilweise unregelmässige Arbeitszeit wie LK 12 Anhang 2[^2_umschreibung_der_funktionen-41]
 
-[^2_umschreibung_der_funktionen-1]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-2]: SRL Nr. 73
 [^2_umschreibung_der_funktionen-3]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
 [^2_umschreibung_der_funktionen-4]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-5]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-5]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-6]: SRL Nr. 73
 [^2_umschreibung_der_funktionen-7]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
 [^2_umschreibung_der_funktionen-8]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
 [^2_umschreibung_der_funktionen-9]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-10]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-10]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-11]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-12]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-12]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-13]: SRL Nr. 73
 [^2_umschreibung_der_funktionen-14]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
 [^2_umschreibung_der_funktionen-15]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-16]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-16]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-17]: SRL Nr. 73
 [^2_umschreibung_der_funktionen-18]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
 [^2_umschreibung_der_funktionen-19]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-20]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-20]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-21]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-22]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-22]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-23]: SRL Nr. 73
 [^2_umschreibung_der_funktionen-24]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
 [^2_umschreibung_der_funktionen-25]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
 [^2_umschreibung_der_funktionen-26]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-27]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-27]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-28]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-29]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-29]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-30]: SRL Nr. 73
 [^2_umschreibung_der_funktionen-31]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-32]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-32]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-33]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-34]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-34]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-35]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-36]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-36]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-37]: SRL Nr. 73
 [^2_umschreibung_der_funktionen-38]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
 [^2_umschreibung_der_funktionen-39]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-40]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^2_umschreibung_der_funktionen-40]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-41]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
 
 ## Einreihung der Funktionsgruppe I in die Lohnklassen 
 
