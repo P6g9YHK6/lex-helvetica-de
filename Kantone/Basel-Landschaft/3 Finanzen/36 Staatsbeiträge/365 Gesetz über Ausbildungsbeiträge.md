@@ -3,14 +3,12 @@ canton: "BL"
 nr: "365"
 title: "Gesetz über Ausbildungsbeiträge"
 link: "https://bl.clex.ch/app/de/texts_of_law/365"
-version_date: "2007-01-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1994-12-05"
 in_force_since: "1995-07-01"
 source_format: "pdf"
 ---
-
-1
 
 \> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
@@ -39,10 +37,15 @@ Erlassdatum 5. Dezember 1994 (Landratsprotokoll nicht elektronisch) Der Landrat 
 
 (kurz: Ausbildung).
 
-| 02.11.2006 | 36.8 | 01.01.2007 | LRV 2006-163 | 2  Die Beiträge, die dem Empfänger oder der Empfängerin die Ausbildung, deren |
+| 17.11.2009 | 36.1252 | 01.01.2010 | Mit Verordnung 365.11 geändert! | 2  Die Beiträge, die dem Empfänger oder der Empfängerin die Ausbildung, deren |
 |---|---|---|---|---|
 
-Fortsetzung oder Abschluss ermöglichen sollen, werden in Form von Stipendien und Ausbildungsdarlehen (kurz: Darlehen) gewährt.
+Fortsetzung oder Abschluss ermöglichen sollen, werden in Form von Stipendien
+
+| 02.11.2006 | 36.8 | 01.01.2007 | LRV 2006-163 |
+|---|---|---|---|
+
+und Ausbildungsdarlehen (kurz: Darlehen) gewährt.
 
 #### § 2 Stipendien <a id="art-2"></a>
 
@@ -65,7 +68,7 @@ Stipendien sind einmalige oder wiederkehrende Beiträge (weitere Angaben siehe �
 
 In der Volksabstimmung vom 12. März 1995 angenommen. GS 29.276, SGS 100
 
-78 - 1.1.2007 3
+84 - 1.1.2010 3
 
 | Bezugsberechtigt sind Flüchtlinge mit schweizerischem Asylrecht, die im | c. | die Weiterbildung in anerkannten Ausbildungsstätten und -gängen, um eine |
 |---|---|---|
@@ -119,48 +122,48 @@ Massgebende finanzielle Verhältnisse betrag desjenigen Teils in Betracht, der d
 
 #### § 8 Ausbildungen, die zum Bezug von Ausbildungsbeiträgen <a id="art-8"></a>
 
-Grundbetrag um 4000 Fr. vermindert.
+Grundbetrag um 4'400 Fr. vermindert.<sup>2</sup>
 
 ## berechtigen
 
 <sup>5</sup> Für jedes in Ausbildung stehende Kind der Familie wird der Grundbetrag um
 
-<sup>1</sup> Ausbildungen, die zum Bezug von Ausbildungsbeiträgen berechtigen, sind: zusätzlich 5000 Fr. vermindert. a. als Vorbildung Schulen und Lehrgänge nach der obligatorischen Schulzeit,
+<sup>1</sup> Ausbildungen, die zum Bezug von Ausbildungsbeiträgen berechtigen, sind: zusätzlich 5'500 Fr. vermindert.<sup>3</sup> a. als Vorbildung Schulen und Lehrgänge nach der obligatorischen Schulzeit,
 
 <sup>6</sup> Sind beide Elternteile berufstätig, so wird der Grundbetrag angemessen verdie auf eine nachfolgende Hauptausbildung vorbereiten; mindert. b. die Erstausbildung, die Vorbildung miteingeschlossen, in Schulen und Lehr-
 
 <sup>7</sup> Der Regierungsrat regelt das Nähere in der Verordnung. gängen nach der obligatorischen Schulzeit zur Erreichung eines vom Bund oder vom Kanton anerkannten Berufsziels;
 
-Fassung vom 2. November 2006 (GS 36.8), in Kraft seit 1. Januar 2007.
+<sup>1</sup> <sup>Fassung vom 2. November 2006 (GS 36.8), in Kraft seit 1. Januar 2007.</sup> Fassung vom 17. November 2009 (GS 36.1252), in Kraft seit 1. Januar 2010. Fassung vom 17. November 2009 (GS 36.1252), in Kraft seit 1. Januar 2010.
 
-78 - 1.1.2007 5
+84 - 1.1.2010 5
 
 ### § 10 Höhe der Stipendien § 12 Indexierung <a id="art-10"></a>
 
-<sup>1</sup> <sup>1</sup> Der Mindestbetrag für ein Stipendium beträgt 1000 Fr. für ein Ausbildungsjahr. Wenn sich der Indexstand um mehr als zehn Punkte verändert, kann der Regierungsrat sämtliche in diesem Gesetz aufgeführten Beträge bis höchstens zum
+<sup>1</sup> <sup>1</sup> Der Mindestbetrag für ein Stipendium beträgt 1'100 Fr. für ein Ausbildungsjahr. Wenn sich der Indexstand um mehr als zehn Punkte verändert, kann der Regierungsrat sämtliche in diesem Gesetz aufgeführten Beträge bis höchstens zum
 
 <sup>2</sup> Die Höchstbeträge für Stipendien für ein Ausbildungsjahr im ersten Bildungs- Ausgleich der aufgelaufenen Teuerung anpassen. gang betragen:
 
-<sup>2</sup> Massgebend ist der Landesindex der Konsumentenpreise. a. für Ausbildungen an Universitäten, Fachhochschulen, Lehramtsbildungsanstalten, Ausbildungsstätten für Sozialarbeiter, Sozialarbeiterinnen, Erzieher, Erzieherinnen und Geistliche,
+<sup>2</sup> Massgebend ist der Landesindex der Konsumentenpreise. a. für Ausbildungen an Universitäten, Fachhochschulen, Lehramtsbildungsanstalten, Ausbildungsstätten für Sozialarbeiter, Sozialarbeiterinnen, Erzieher, Erzieherinnen und Geistliche, höheren technischen und landwirtschaftli-
 
 ### § 13 Anerkannte Ausbildungsstätten <a id="art-13"></a>
 
-höheren technischen und landwirtschaftlichen Lehranstalten
+chen Lehranstalten sowie höheren Handels- und Verwaltungsschulen
 
-<sup>1</sup> Die Ausbildungsstätten müssen vom Bund oder dem Kanton, in dem sich die sowie höheren Handels- und Verwaltungsschulen 7600 Fr. Ausbildungsstätte befindet, als beitragsberechtigt anerkannt sein. b. für Ausbildungen an Maturitätsschulen, Vollzeitberufsschulen,
+<sup>1</sup> Die Ausbildungsstätten müssen vom Bund oder dem Kanton, in dem sich die 8'400 Fr. Ausbildungsstätte befindet, als beitragsberechtigt anerkannt sein. b. für Ausbildungen an Maturitätsschulen, Vollzeitberufsschulen, Schulen für
 
-<sup>2</sup> Die zuständige Direktion erteilt die Anerkennung für Ausbildungsstätten im Schulen für Allgemeinbildung, an Fachschulen und paramedizi- Kanton Basel-Landschaft und für Ausbildungsstätten im Ausland. nischen Berufsschulen, Berufslehren und Anlehren 4000 Fr.
+<sup>2</sup> Die zuständige Direktion erteilt die Anerkennung für Ausbildungsstätten im Allgemeinbildung, Fachschulen und paramedizinischen Berufsschulen, Kanton Basel-Landschaft und für Ausbildungsstätten im Ausland. Berufslehren und Anlehren 4'400 Fr.
 
 <sup>3</sup> Der Höchstbetrag für Stipendien für ein Ausbildungsjahr beträgt bei Bewerbern
 
 ### § 14 Härtefälle <a id="art-14"></a>
 
-und Bewerberinnen in Weiterbildung, Zweitausbildung oder Umschulung aus In Härtefällen können auch dann Ausbildungsbeiträge gewährt werden, wenn wirtschaftlichen, gesundheitlichen oder anderen achtenswerten Gründen nach nach den Bestimmungen dieses Gesetzes die Ausrichtung eines Beitrags nicht erster, anerkannter Berufsausbildung und mindestens zweijähriger finanzieller möglich ist. Unabhängigkeit durch eigene Erwerbstätigkeit oder bei gleichwertiger Familientätigkeit 13 000 Fr.
+und Bewerberinnen in Weiterbildung, Zweitausbildung oder Umschulung aus In Härtefällen können auch dann Ausbildungsbeiträge gewährt werden, wenn wirtschaftlichen, gesundheitlichen oder anderen achtenswerten Gründen nach nach den Bestimmungen dieses Gesetzes die Ausrichtung eines Beitrags nicht erster, anerkannter Berufsausbildung und mindestens zweijähriger finanzieller möglich ist. Unabhängigkeit durch eigene Erwerbstätigkeit oder bei gleichwertiger Familientätigkeit 14'400 Fr.
 
 | 4 | § 15 | Dauer der Beitragsleistung |
 |---|---|---|
 
-Der Höchstbetrag für Stipendien für ein Ausbildungsjahr beträgt bei verheirateten Bewerbern und Bewerberinnen für das Ehepaar und bei in eingetragener <sup>1</sup>  Ausbildungsbeiträge werden so lange ausgerichtet, bis eine Ausbildung norma- Partnerschaft sich befindenden Bewerbern und Bewerberinnen für das Partner- lerweise abgeschlossen wird. paar 18'000 Fr.<sup>1</sup>
+Der Höchstbetrag für Stipendien für ein Ausbildungsjahr beträgt bei verheirateten Bewerbern und Bewerberinnen für das Ehepaar und bei in eingetragener <sup>1</sup>  Ausbildungsbeiträge werden so lange ausgerichtet, bis eine Ausbildung norma- Partnerschaft sich befindenden Bewerbern und Bewerberinnen für das Partner- lerweise abgeschlossen wird. paar 20'000 Fr.
 
 <sup>2</sup> In begründeten Fällen können sie für eine längere Dauer gewährt werden.
 
@@ -170,15 +173,15 @@ Der Höchstbetrag für Stipendien für ein Ausbildungsjahr beträgt bei verheira
 
 können im Rahmen der dadurch verursachten Mehrkosten zusätzliche Beiträge
 
-<sup>1</sup> Bei der Bewerbung sind der zuständigen Direktion alle für die Bemessung und bis höchstens 5400 Fr. für jedes Ausbildungsjahr ausgerichtet werden. Zusprechung der Ausbildungsbeiträge erheblichen Umstände wahrheitsgetreu
+<sup>1</sup> Bei der Bewerbung sind der zuständigen Direktion alle für die Bemessung und bis höchstens 6'000 Fr. für jedes Ausbildungsjahr ausgerichtet werden. Zusprechung der Ausbildungsbeiträge erheblichen Umstände wahrheitsgetreu
 
-<sup>6</sup> Hohe Schulgelder von über 1200 Fr. im Ausbildungsjahr werden bis höchstens bekanntzugeben. 5000 Fr. für ein Jahr in Anrechnung gebracht.
+<sup>6</sup> Hohe Schulgelder von über 1'300 Fr. im Ausbildungsjahr werden bis höchstens bekanntzugeben. 5'500 Fr. für ein Jahr in Anrechnung gebracht.
 
 <sup>2</sup> Die zuständige Direktion legt die Einreichungstermine für Gesuche fest.
 
 <sup>7</sup> Für jedes unterstützungsberechtigte Kind des Bewerbers oder der Bewerberin
 
-<sup>3</sup> Wer Beiträge bezieht, hat der zuständigen Direktion jede Änderung der im werden weitere 3000 Fr. ausgerichtet. Gesuch genannten Tatsachen innert zweier Monate schriftlich mitzuteilen.
+<sup>3</sup> Wer Beiträge bezieht, hat der zuständigen Direktion jede Änderung der im werden weitere 3'300 Fr. ausgerichtet. Gesuch genannten Tatsachen innert zweier Monate schriftlich mitzuteilen.
 
 ### § 11 Höhe der Darlehen <a id="art-11"></a>
 
@@ -190,15 +193,15 @@ können im Rahmen der dadurch verursachten Mehrkosten zusätzliche Beiträge
 
 <sup>2</sup> Der Höchstbetrag für ein Darlehen beträgt für jedes Ausbildungsjahr: ohne wichtigen Grund nicht zu Ende führt, ist verpflichtet, die Stipendien zurüca. für Ausbildungen an Universitäten, Fachhochschulen, Lehramtskzuzahlen. bildungsanstalten, Ausbildungsstätten für Sozialarbeiter, Sozial-
 
-<sup>2</sup> Bei ungenügenden Leistungen einer Person, die Stipendien bezieht, können arbeiterinnen, Erzieher, Erzieherinnen und Geistliche, höheren weitere Beitragsleistungen verweigert und bereits gewährte Beiträge zurückgetechnischen und landwirtschaftlichen Lehranstalten sowie höfordert werden. heren Handels- und Verwaltungsschulen 7000 Fr.
+<sup>2</sup> Bei ungenügenden Leistungen einer Person, die Stipendien bezieht, können arbeiterinnen, Erzieher, Erzieherinnen und Geistliche, höheren weitere Beitragsleistungen verweigert und bereits gewährte Beiträge zurückgetechnischen und landwirtschaftlichen Lehranstalten sowie höfordert werden. heren Handels- und Verwaltungsschulen 7'000 Fr.
 
 <sup>3</sup> Zu Unrecht bezogene Stipendien sind zurückzuerstatten. b. für Ausbildungen an Vollzeitberufsschulen, Fachschulen und
 
-<sup>4</sup> Von Stipendiaten und Stipendiatinnen wird die Rückzahlung der Stipendien paramedizinischen Berufsschulen 7000 Fr. erwartet, wenn sie sich später in guten wirtschaftlichen Verhältnissen befinden.
+<sup>4</sup> Von Stipendiaten und Stipendiatinnen wird die Rückzahlung der Stipendien paramedizinischen Berufsschulen 7'000 Fr. erwartet, wenn sie sich später in guten wirtschaftlichen Verhältnissen befinden.
 
-Fassung vom 2. November 2006 (GS 36.8), in Kraft seit 1. Januar 2007.
+Fassung vom 17. November 2009 (GS 36.1252), in Kraft seit 1. Januar 2010.
 
-78 - 1.1.2007 6 7
+84 - 1.1.2010 6 7
 
 ### § 18 <a id="art-18"></a>
 
@@ -271,4 +274,6 @@ g. Vernehmlassung an den Regierungsrat in Beschwerdesachen.
 
 <sup>1</sup> <sup>GS 23.62</sup> GS 25.793, SGS 365.1 In Kraft seit 1. Juli 1995.
 
-78 - 1.1.2007
+84 - 1.1.2010 8
+
+www.bl.ch/lex
