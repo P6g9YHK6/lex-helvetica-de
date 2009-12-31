@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [641.201](641.201%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28MWSTGV%29.md) | Verordnung vom 29. März 2000 zum Bundesgesetz über die Mehrwertsteuer (MWSTGV) | MWSTGV | 2001-01-01 | 2008-01-01 ([AS 2007 6657](https://fedlex.data.admin.ch/eli/oc/2007/861)) |
 | [641.201.511](641.201.511%20Verordnung%20des%20EFD%20%C3%BCber%20elektronische%20Daten%20und%20Informationen%20%28ElDI-V%29.md) | Verordnung des EFD vom 11. Dezember 2009 über elektronische Daten und Informationen (ElDI-V) | ElDI-V | 2010-01-01 | 2010-01-01 ([AS 2009 6803](https://fedlex.data.admin.ch/eli/oc/2009/829)) |
 | [641.201.511.1](641.201.511.1%20Verordnung%20der%20ESTV%20%C3%BCber%20Zertifizierungsdienste%20im%20Bereich%20der%20ElDI-V.md) | Verordnung der ESTV vom 14. Dezember 2009 über Zertifizierungsdienste im Bereich der ElDI-V |  | 2010-01-01 | 2010-01-01 ([AS 2009 6811](https://fedlex.data.admin.ch/eli/oc/2009/830)) |
 | [641.202.62](641.202.62%20Verordnung%20der%20ESTV%20%C3%BCber%20die%20H%C3%B6he%20der%20Saldosteuers%C3%A4tze%20nach%20Branchen%20und%20T%C3%A4tigkeiten.md) | Verordnung der ESTV vom 8. Dezember 2009 über die Höhe der Saldosteuersätze nach Branchen und Tätigkeiten |  | 2010-01-01 | 2010-01-01 ([AS 2009 6815](https://fedlex.data.admin.ch/eli/oc/2009/832)) |
