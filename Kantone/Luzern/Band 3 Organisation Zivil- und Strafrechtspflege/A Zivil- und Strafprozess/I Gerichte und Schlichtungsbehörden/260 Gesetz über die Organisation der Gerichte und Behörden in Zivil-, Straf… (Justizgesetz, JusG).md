@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 260 Gesetz über die Gerichtsorganisation 
 
-## vom 28. Januar 1913* (Stand 1. Januar 2009)
+## vom 28. Januar 1913* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Vorschlag des Regierungsrates[^vom_28_januar_1913_stand_1_januar_2009-1]  und das Gutachten einer Kommission,
+auf den Vorschlag des Regierungsrates[^vom_28_januar_1913_stand_1_januar_2010-1]  und das Gutachten einer Kommission,
 
 beschliesst:
 
-[^vom_28_januar_1913_stand_1_januar_2009-1]: GR 1911 142 und GR 1912 6
+[^vom_28_januar_1913_stand_1_januar_2010-1]: GR 1911 142 und GR 1912 6
 
 ## A. Gerichtsorganisation
 
@@ -51,7 +51,7 @@ B. Zusammensetzung und Wahl
 
 ### 3
 
-### des Kantonsrates durch
+### des Kantonsrates durch Zu-
 
 ### .
 
@@ -87,7 +87,7 @@ C. Unvereinbarkeit
 
 <sup>14</sup> <sup>Eingefügt durch Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173).</sup>
 
-<sup>2</sup> Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission[^art_2-4] Zustellung sämtlicher Entscheide.
+<sup>2</sup> Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission[^art_2-4] stellung sämtlicher Entscheide.
 
 <sup>3</sup> Durch die Nebenerwerbstätigkeit dürfen die Unabhängigkeit und die Vertrauenswürdigkeit des Richters nicht beeinträchtigt werden. Ausgeschlossen ist insbesondere die Tätigkeit als Anwalt, Sachwalter, Treuhänder, Notar oder ähnliches sowie als Mitarbeiter in der kantonalen Verwaltung.
 
@@ -331,79 +331,80 @@ IV. Unvereinbarkeit
 
 10
 
-11\. Horw, 12. Kriens, 13. Littau, 14. Malters, 15. Schwarzenberg.
+11\. Horw, 12. Kriens, 13. Littau,<sup>57</sup> 14. Malters, 15. Schwarzenberg.
 
 III. Der Gerichtsbezirk Hochdorf umfasst folgende Friedensrichterkreise:
 
-<sup>1.</sup> Ballwil, 2. Hochdorf, 3. Hohenrain, 4. Römerswil, bestehend aus den Gemeinden Römerswil und Retschwil,<sup>57</sup>,<sup>58</sup> 5. Aesch, bestehend aus den Gemeinden Aesch und Mosen, <sup>59</sup> 6. Ermensee, <sup>60</sup> 7. Gelfingen, bestehend aus den Gemeinden Gelfingen und Sulz, <sup>61</sup>,<sup>62</sup> 8. Hämikon, bestehend aus den Gemeinden Hämikon und Müswangen, <sup>63</sup> 9. Hitzkirch, bestehend aus den Gemeinden Hitzkirch und Altwis, <sup>64</sup> 10. ... <sup>65</sup> 11. Schongau, 12. Emmen, 13. Eschenbach, 14. Inwil, 15. Rain, 16. Rothenburg.
+<sup>1.</sup> Ballwil, 2. Hochdorf, 3. Hohenrain, 4. Römerswil, bestehend aus den Gemeinden Römerswil und Retschwil,<sup>58</sup>,<sup>59</sup> 5. Aesch, bestehend aus den Gemeinden Aesch und Mosen, <sup>60</sup> 6. Ermensee, <sup>61</sup> 7. Gelfingen, bestehend aus den Gemeinden Gelfingen und Sulz, <sup>62</sup>,<sup>63</sup> 8. Hämikon, bestehend aus den Gemeinden Hämikon und Müswangen, <sup>64</sup> 9. Hitzkirch, bestehend aus den Gemeinden Hitzkirch und Altwis, <sup>65</sup> 10. ... <sup>66</sup> 11. Schongau, 12. Emmen, 13. Eschenbach, 14. Inwil, 15. Rain, 16. Rothenburg.
 
 IV. Der Gerichtsbezirk Sursee umfasst folgende Friedensrichterkreise:
 
-<sup>1.</sup> Geuensee, 2. Knutwil, 3. Mauensee, 4. Oberkirch, 5. Schenkon, 6. Sursee, 7. Büron,
+<sup>1.</sup> Geuensee, 2. Knutwil, 3. Mauensee, 4. Oberkirch, 5. Schenkon, 6. Sursee,
 
-<sup>57</sup> <sup>Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom</sup> 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben.
+<sup>57</sup> <sup>Gehört seit 1. Januar 2010 zum Friedensrichterkreis Luzern-Stadt (G 2009 460).</sup>
 
-<sup>58</sup> <sup>Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Römerswil (G 2008 121 und 302).</sup>
+<sup>58</sup> <sup>Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom</sup> 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben.
 
-<sup>59</sup> <sup>Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Aesch (G 2008 121 und 302).</sup>
+<sup>59</sup> <sup>Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Römerswil (G 2008 121 und 302).</sup>
 
-<sup>60</sup> <sup>Gehört seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121).</sup>
+<sup>60</sup> <sup>Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Aesch (G 2008 121 und 302).</sup>
 
-<sup>61</sup> <sup>Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom</sup> 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
+<sup>61</sup> <sup>Gehört seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121).</sup>
 
-<sup>62</sup> <sup>Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).</sup>
+<sup>62</sup> <sup>Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom</sup> 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
 
 <sup>63</sup> <sup>Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).</sup>
 
-<sup>64</sup> <sup>Umfasst seit 1. Juli 2008 die Gemeinden bzw. Ortsteile Altwis, Ermensee, Gelfingen, Hämikon, Hitz-</sup> kirch, Mosen, Müswangen, Retschwil und Sulz (G 2008 121 und 302).
+<sup>64</sup> <sup>Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).</sup>
 
-<sup>65</sup> <sup>Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom</sup> 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben. 11
+<sup>65</sup> <sup>Umfasst seit 1. Juli 2008 die Gemeinden bzw. Ortsteile Altwis, Ermensee, Gelfingen, Hämikon, Hitz-</sup> kirch, Mosen, Müswangen, Retschwil und Sulz (G 2008 121 und 302).
 
-8\. ...<sup>66</sup> 9. Schlierbach, 10. Triengen,<sup>67</sup>,<sup>68</sup> 11. Winikon, <sup>69</sup> 12. ... <sup>70</sup> 13. Beromünster, 14. Neudorf, 15. Pfeffikon, 16. Rickenbach, 17. ...<sup>71</sup> 18. Eich, 19. Hildisrieden, 20. Neuenkirch, 21. Nottwil, 22. Sempach, 23. Buttisholz, 24. Grosswangen, 25. Ruswil, 26. Wolhusen.
+<sup>66</sup> <sup>Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom</sup> 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben. 11
+
+7\. Büron, 8. ...<sup>67</sup> 9. Schlierbach, 10. Triengen,<sup>68</sup>,<sup>69</sup> 11. Winikon, <sup>70</sup> 12. ... <sup>71</sup> 13. Beromünster, 14. Neudorf, 15. Pfeffikon, 16. Rickenbach, 17. ...<sup>72</sup> 18. Eich, 19. Hildisrieden, 20. Neuenkirch, 21. Nottwil, 22. Sempach, 23. Buttisholz, 24. Grosswangen, 25. Ruswil, 26. Wolhusen.
 
 V. Der Gerichtsbezirk Willisau umfasst folgende Friedensrichterkreise:
 
-<sup>1.</sup> Ettiswil,<sup>72</sup> 2. Gettnau, bestehend aus den Gemeinden Alberswil, Gettnau und Ohmstal, 3. Hergiswil, 4. Menznau, 5. Willisau,<sup>73</sup> 6. ... <sup>74</sup>
-
-<sup>66</sup> <sup>Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof</sup> vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst.
+<sup>1.</sup> Ettiswil,<sup>73</sup> 2. Gettnau, bestehend aus den Gemeinden Alberswil, Gettnau und Ohmstal, 3. Hergiswil, 4. Menznau, 5. Willisau,<sup>74</sup> 6. ... <sup>75</sup>
 
 <sup>67</sup> <sup>Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof</sup> vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst.
 
-<sup>68</sup> <sup>Umfasst seit 1. Januar 2009 auch das Gebiet der ehemaligen Gemeinde Winikon (G 2008 303).</sup>
+<sup>68</sup> <sup>Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof</sup> vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst.
 
-<sup>69</sup> <sup>Gehört seit 1. Januar 2009 zum Friedensrichterkreis Triengen (G 2008 303).</sup>
+<sup>69</sup> <sup>Umfasst seit 1. Januar 2009 auch das Gebiet der ehemaligen Gemeinde Winikon (G 2008 303).</sup>
 
-<sup>70</sup> <sup>Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Gunzwil</sup> vom 3. Dezember 2007, in Kraft seit dem 1. Januar 2009 (G 2008 101).
+<sup>70</sup> <sup>Gehört seit 1. Januar 2009 zum Friedensrichterkreis Triengen (G 2008 303).</sup>
 
-<sup>71</sup> <sup>Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwar-</sup> zenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
+<sup>71</sup> <sup>Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Gunzwil</sup> vom 3. Dezember 2007, in Kraft seit dem 1. Januar 2009 (G 2008 101).
 
-<sup>72</sup> <sup>Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom</sup> 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 200).
+<sup>72</sup> <sup>Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwar-</sup> zenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
 
-<sup>73</sup> <sup>Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt</sup> vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und Ziffer 6 aufgehoben.
+<sup>73</sup> <sup>Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom</sup> 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 200).
 
 <sup>74</sup> <sup>Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt</sup> vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und Ziffer 6 aufgehoben. 12
 
-7\. Altishofen, 8. Dagmersellen, 9. Ebersecken, 10. Egolzwil, bestehend aus den Gemeinden Egolzwil und Wauwil, 11. Nebikon, 12. Schötz, 13. ...<sup>75</sup> 14. ... <sup>76</sup> 15. Pfaffnau, 16. Reiden, 17. ...<sup>77</sup> 18. Roggliswil, 19. Wikon, 20. Altbüron, 21. Fischbach, 22. Grossdietwil, 23. Luthern, 24. Ufhusen, 25. Zell.<sup>78</sup>
+7\. Altishofen, 8. Dagmersellen, 9. Ebersecken, 10. Egolzwil, bestehend aus den Gemeinden Egolzwil und Wauwil, 11. Nebikon, 12. Schötz, 13. ...<sup>76</sup> 14. ... <sup>77</sup> 15. Pfaffnau, 16. Reiden, 17. ...<sup>78</sup> 18. Roggliswil, 19. Wikon, 20. Altbüron, 21. Fischbach, 22. Grossdietwil, 23. Luthern, 24. Ufhusen, 25. Zell.<sup>79</sup>
 
 VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
 
 <sup>1.</sup> Doppleschwand, 2. Entlebuch, 3. Hasle, 4. Romoos, 5. Werthenstein, 6. Flühli, 7. Schüpfheim, 8. Escholzmatt, 9. Marbach.
 
-<sup>2</sup> Der Kantonsrat kann auf Begehren der beteiligten Gemeinden durch Kantonsratsbeschluss Friedensrichterkreise, die aus mehreren Gemeinden bestehen, gemeindeweise aufteilen und mehrere Gemeinden zu einem gemeinsamen Friedensrichterkreis vereinigen.<sup>79</sup>
+<sup>2</sup> Der Kantonsrat kann auf Begehren der beteiligten Gemeinden durch Kantonsratsbeschluss Friedensrichterkreise, die aus mehreren Gemeinden bestehen, gemeindeweise
 
-<sup>75</sup> <sup>Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen</sup> und Uffikon vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 197).
+<sup>75</sup> <sup>Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt</sup> vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und Ziffer 6 aufgehoben.
 
-<sup>76</sup> <sup>Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und</sup> Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84).
+<sup>76</sup> <sup>Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen</sup> und Uffikon vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 197).
 
 <sup>77</sup> <sup>Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und</sup> Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84).
 
-<sup>78</sup> <sup>Ziffer V von Absatz 1 und Absatz 2 in der Fassung gemäss G vom 13. Mai 1958, in Kraft seit dem</sup> 1. Juli 1958 (G XV 414).
+<sup>78</sup> <sup>Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und</sup> Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84).
 
-<sup>79</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz</sup> 2 neu gefasst und Absatz 3 eingefügt.
+<sup>79</sup> <sup>Ziffer V von Absatz 1 und Absatz 2 in der Fassung gemäss G vom 13. Mai 1958, in Kraft seit dem</sup> 1. Juli 1958 (G XV 414). aufteilen und mehrere Gemeinden zu einem gemeinsamen Friedensrichterkreis vereinigen.[^art_30-1]
 
-<sup>3</sup> Bei Vereinigungen oder Aufteilungen von Gemeinden regelt er nach Anhörung der betroffenen Gemeinden durch Kantonsratsbeschluss, welchem Gerichtsbezirk die Gemeinden zuzuteilen sind.[^art_30-1]
+<sup>3</sup> Bei Vereinigungen oder Aufteilungen von Gemeinden regelt er nach Anhörung der betroffenen Gemeinden durch Kantonsratsbeschluss, welchem Gerichtsbezirk die Gemeinden zuzuteilen sind. [^art_30-2]
 
 [^art_30-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt. 
+[^art_30-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt. 
 
 #### § 31 <a id="art-31"></a>
 
@@ -415,16 +416,17 @@ B. Wahl
 
 [^art_31-1]: Fassung gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1998 (G 1994 136).
 
-#### § 32 [^art_32-1] <a id="art-32"></a>
+#### § 32 <a id="art-32"></a>
 
 C. Zuständigkeit
 
+<sup>83</sup>
+
 <sup>1</sup> Der Friedensrichter bemüht sich um die Vermittlung von Zivil- und Injurienstreitigkeiten, soweit ihn die Zivil- und die Strafprozessordnung als zuständig erklären.
 
-<sup>2</sup> …[^art_32-2]
+<sup>2</sup> …[^art_32-1]
 
-[^art_32-1]: Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229). 
-[^art_32-2]: Aufgehoben durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1). 
+[^art_32-1]: Aufgehoben durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1). 
 
 ## Fünfter Abschnitt: Konkursämter
 
@@ -459,15 +461,15 @@ C. Zuständigkeit
 
 ### ...
 
-<sup>96</sup>
+<sup>97</sup>
 
 #### § 35<sup>bis</sup> <a id="art-35bis"></a>
 
-<sup>97</sup>
+<sup>98</sup>
 
 ## Achter Abschnitt: Arbeitsgericht
 
-<sup>98</sup>
+<sup>99</sup>
 
 ### § 36 <a id="art-36"></a>
 
@@ -475,9 +477,9 @@ C. Zuständigkeit
 
 ## Neunter Abschnitt: Beeidigung
 
-### 101
+### 102
 
-### 103
+### 104
 
 #### § 37 <a id="art-37"></a>
 
@@ -496,7 +498,7 @@ Beeidigung
 
 Leistungsauftrag
 
-<sup>104</sup>
+<sup>105</sup>
 
 <sup>1</sup> Das Obergericht und die ihm unterstellten Gerichte und Dienststellen, mit Ausnahme der Friedensrichter und der Betreibungsämter, geben sich jährlich je einen Leistungsauftrag. Die Leistungsaufträge der unterstellten Gerichte und Dienststellen sind vom Obergericht zu genehmigen.
 
@@ -512,45 +514,45 @@ Leistungsauftrag
 
 [^art_37-3]: Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
-### § 37<sup>quater</sup><sup>106</sup> <a id="art-37quater"></a>
+### § 37<sup>quater</sup><sup>107</sup> <a id="art-37quater"></a>
 
 Organisationsübergreifende Leistungsgruppen Gerichte und Dienststellen, die Leistungen für eine gemeinsame Leistungsgruppe erbringen, regeln das Zusammenwirken selber. Das Obergericht kann entsprechende Reglemente oder Weisungen erlassen.
 
-### § 37<sup>quinquies</sup><sup>107</sup> Globalbudget <a id="art-37quinquies"></a>
+### § 37<sup>quinquies</sup><sup>108</sup> Globalbudget <a id="art-37quinquies"></a>
 
 Das Obergericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Kantonsrates ein oder mehrere Globalbudgets für sich und die ihm unterstellten Gerichte und Dienststellen.
 
-### § 37<sup>sexies</sup><sup>108</sup> <a id="art-37sexies"></a>
+### § 37<sup>sexies</sup><sup>109</sup> <a id="art-37sexies"></a>
 
 Controlling Das Obergericht, die ihm unterstellten Dienststellen sowie die Koordinationsorgane der Leistungsgruppen nehmen das Controlling eigenständig wahr.
 
 ### Übergangsbestimmungen
 
-#### § 38<sup>109</sup> <a id="art-38109"></a>
+#### § 38<sup>110</sup> <a id="art-38110"></a>
 
-Vor der Einführung des Grundbuchs<sup>110</sup> Bis zur Einführung des Grundbuches gelten für das Handänderungs- und Hypothekarwesen folgende Bestimmungen:
+Vor der Einführung des Grundbuchs<sup>111</sup> Bis zur Einführung des Grundbuches gelten für das Handänderungs- und Hypothekarwesen folgende Bestimmungen:
 
 <sup>1.</sup> Die in § 150 des Organisationsgesetzes vom 8. März 1899 umschriebenen Bezirksgerichtskreise bleiben bis zur Einführung des Grundbuches als Hypothekarkreise bestehen.
 
 <sup>2.</sup> Für jeden Hypothekarkreis wird ein Hypothekarschreiber gewählt. Er ist für mehrere Kreise wählbar.
 
-<sup>3.</sup> Dem Hypothekarschreiber obliegt die Führung der Hypothekarkanzlei im Sinn von § 107 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch<sup>111</sup>.<sup>112</sup> 4. Der Hypothekarschreiber wird vom Obergericht für die Dauer von vier Jahren gewählt. Die Amtsdauer endigt, sobald das Grundbuch im Hypothekarkreis eingeführt ist.
+<sup>3.</sup> Dem Hypothekarschreiber obliegt die Führung der Hypothekarkanzlei im Sinn von § 107 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch<sup>112</sup>.<sup>113</sup> 4. Der Hypothekarschreiber wird vom Obergericht für die Dauer von vier Jahren gewählt. Die Amtsdauer endigt, sobald das Grundbuch im Hypothekarkreis eingeführt ist.
 
 <sup>5.</sup> Für die Wahlfähigkeit gelten die gleichen Vorschriften wie für die Gerichtsschreiber.
-
-<sup>106</sup> <sup>Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).</sup>
 
 <sup>107</sup> <sup>Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).</sup>
 
 <sup>108</sup> <sup>Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).</sup>
 
-<sup>109</sup> <sup>Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).</sup>
+<sup>109</sup> <sup>Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).</sup>
 
-<sup>110</sup> <sup>Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem</sup> 1. Januar 1995 (G 1994 229).
+<sup>110</sup> <sup>Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).</sup>
 
-<sup>111</sup> <sup>SRL Nr. 200</sup>
+<sup>111</sup> <sup>Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem</sup> 1. Januar 1995 (G 1994 229).
 
-<sup>112</sup> <sup>Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in</sup> Kraft seit dem 1. Januar 2002 (G 2001 1). 18
+<sup>112</sup> <sup>SRL Nr. 200</sup>
+
+<sup>113</sup> <sup>Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in</sup> Kraft seit dem 1. Januar 2002 (G 2001 1). 18
 
 #### § 39[^art_39-1] <a id="art-39"></a>
 
@@ -568,13 +570,13 @@ Amtsdauer bei den Erneuerungswahlen in den Jahren 2008 und 2009 Die Mitglieder, 
 
 [^art_40-1]: Eingefügt durch Änderung vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106). 
 
-### ...[^115-1]
+### ...[^116-1]
 
-[^115-1]: Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben. 
+[^116-1]: Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben. 
 
-### §§ 1–379 [^1_379_116-1]
+### §§ 1–379 [^1_379_117-1]
 
-[^1_379_116-1]: Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben. 
+[^1_379_117-1]: Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben. 
 
 ### C. Schlusstitel
 
@@ -588,11 +590,11 @@ Amtsdauer bei den Erneuerungswahlen in den Jahren 2008 und 2009 Die Mitglieder, 
 
 #### B. Aufhebung
 
-##### 119
-
 ##### 120
 
-##### 121 122 123
+##### 121
+
+##### 122 123 124
 
 ###### § 3 <a id="art-3"></a>
 
