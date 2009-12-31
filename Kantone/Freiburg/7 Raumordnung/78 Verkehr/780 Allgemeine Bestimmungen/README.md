@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [780.1](780.1%20Mobilit%C3%A4tsgesetz%20%28MobG%29.md) | Mobilitätsgesetz | MobG | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [780.1](780.1%20Mobilit%C3%A4tsgesetz%20%28MobG%29.md) | Mobilitätsgesetz | MobG | 1996-07-01 | 2010-01-01 ([FR 2008_154](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1337/pdf_file)) |
 | [780.11](780.11%20Mobilit%C3%A4tsreglement%20%28MobR%29.md) | Mobilitätsreglement | MobR | 1997-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [780.22](780.22%20Reglement%20%C3%BCber%20die%20kantonalen%20Bewilligungen%20f%C3%BCr%20die%20Personenbef%C3%B6rderung.md) | Reglement über die kantonalen Bewilligungen für die Personenbeförderung |  | 2003-01-01 | 2003-01-01 |
 | [780.31](780.31%20Verordnung%20%C3%BCber%20den%20kantonalen%20Verkehrsplan.md) | Verordnung über den kantonalen Verkehrsplan |  | 2006-04-01 | 2006-04-01 ([FR 2006_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1495/pdf_file)) |
