@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [140.411](140.411%20Verordnung%20zum%20%C3%96ffentlichkeits-%20und%20Datenschutzgesetz%20%28%C3%96DSV%29.md) | Verordnung zum Öffentlichkeits- und Datenschutzgesetz | ÖDSV | 2008-11-01 | 2008-11-01 |
 | [140.510](140.510%20Gesetz%20%C3%BCber%20die%20Besoldung%20der%20Beh%C3%B6rden%20und%20das%20Dienstverh%C3%A4ltnis%20des%20Staatspersonals.md) | Gesetz über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals |  | 1998-09-16 | 2007-01-01 |
 | [140.520](140.520%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Richter%2C%20Erziehungsr%C3%A4te%20und%20ausserparlamentarischen%E2%80%A6.md) | Gesetz über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder |  | 1998-01-01 | 2007-01-01 |
+| [140.600](140.600%20Gesetz%20%C3%BCber%20das%20E-Government.md) | Gesetz über das E-Government |  | 2010-01-01 | 2010-01-01 |
 | [140.611](140.611%20Archivverordnung%20%28ArchV%29.md) | Archivverordnung | ArchV | 1994-07-01 | 1994-07-01 |
