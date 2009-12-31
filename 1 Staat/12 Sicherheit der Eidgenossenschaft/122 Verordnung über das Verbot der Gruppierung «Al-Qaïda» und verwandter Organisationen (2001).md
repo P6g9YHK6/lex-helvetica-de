@@ -2,8 +2,8 @@
 sr: "122"
 title: "Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20090101/de"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20100101/de"
+version_date: "2010-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Verordnung über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen[^preamble-1] 
 
-vom 7. November 2001 (Stand am 1. Januar 2009)
+vom 7. November 2001 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 
@@ -55,9 +55,9 @@ Die allgemeinen Bestimmungen des Strafgesetzbuches[^art_3-1], insbesondere Artik
 
 Mitteilung der Entscheide
 
-Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft, dem Dienst für Analyse und Prävention und dem Bundesamt für Polizei mit.
+Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft, dem Nachrichtendienst des Bundes und dem Bundesamt für Polizei mit.
 
-[^art_4-1]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305). 
+[^art_4-1]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1). 
 
 ## Art. 5 <a id="art-5"></a>
 
