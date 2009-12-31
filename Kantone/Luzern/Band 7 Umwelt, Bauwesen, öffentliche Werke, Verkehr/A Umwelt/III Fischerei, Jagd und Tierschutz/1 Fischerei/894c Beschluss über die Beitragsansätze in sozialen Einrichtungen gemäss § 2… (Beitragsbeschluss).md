@@ -4,7 +4,7 @@ nr: "894c"
 title: "Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen"
 short: "Beitragsbeschluss"
 link: "https://www.lexfind.ch/fe/de/tol/32112"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Anderes"
 in_force_since: "1996-11-01"
 source_format: "pdf"
@@ -22,11 +22,11 @@ Inkrafttreten 1. Januar 2008
 
 Fundstelle G 2007 558
 
-## Tabelle (18KB)
+## Tabelle (36KB)
 
 Änderungen
 
-| Rechtstext | HTML | PDF (96KB) |
+| Rechtstext | HTML | PDF (103KB) |
 |---|---|---|
 
 Tabelle der Änderungen des Beschlusses über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen (Beitragsbeschluss) vom 11. Dezember 2007 (G 2007 558)
@@ -36,6 +36,8 @@ Tabelle der Änderungen des Beschlusses über die Beitragsansätze in sozialen E
 | Änderung | Jahrgang | Jahrgang | Änderung |
 | Seite | Seite |
 | 1. | Änderung | 25. 11. 08 | — | G 2008 423 | §§ 5, 6 | geändert |
+| 2. | Änderung | 2. 3. 10 | — | G 2010 41 | § 3 | geändert |
+| §§3a–3c | eingefügt |
 
 ## SRL Nr. 894c
 
@@ -69,20 +71,47 @@ Geltungsbereich
 
 ## II. Kinder, Jugendliche sowie erwachsene Personen ohne Behinderungen 
 
-### § 3 <a id="art-3"></a>
+### § 3[^art_3-1] <a id="art-3"></a>
 
 Kostgeld
 
-<sup>1</sup> Das Kostgeld für Kinder, Jugendliche sowie erwachsene Personen ohne Behinderungen in anerkannten stationären und heimähnlichen Einrichtungen für Kinder und Jugendliche sowie in stationären Therapie- und Rehabilitationsangeboten im Suchtbereich beträgt 30 Franken pro Person und Kalendertag.
+<sup>1</sup> Das Kostgeld wird monatlich pauschal in Rechnung gestellt.
 
-<sup>2</sup> Das Kostgeld für Kinder und Jugendliche in anerkannten Sonderschulinternaten richtet sich bis 31. Juli 2008 nach § 4 des Beschlusses über die Beiträge im Sonderschulwesen vom 16. Dezember 1986[^art_3-1] und ab 1. August 2008 nach der Schulgeldverordnung vom 11. Dezember 2007[^art_3-2].
+<sup>2</sup> Soweit ein Anspruch auf Hilflosenentschädigung und Kostgeldbeitrag der Invalidenversicherung besteht, erhöht sich das geschuldete Kostgeld um diesen Betrag.
 
-[^art_3-1]: SRL Nr. 415
-[^art_3-2]: G 2007 517 (SRL Nr. 544)
+[^art_3-1]: Fassung gemäss Änderung vom 2. März 2010, in Kraft seit dem 1. Januar 2010 (G 2010 41).
+
+### § 3a[^art_3a-1] <a id="art-3a"></a>
+
+Stationäre und heimähnliche Einrichtungen für Kinder und Jugendliche
+
+<sup>1</sup> Das Kostgeld in anerkannten stationären und heimähnlichen Einrichtungen für Kinder und Jugendliche beträgt 900 Franken pro Person und Monat.
+
+<sup>2</sup> Das Kostgeld wird in den Monaten, in welchen der Ein- oder der Austritt liegt, tageweise erhoben und beträgt 30 Franken pro Kalendertag.
+
+[^art_3a-1]: Eingefügt durch Änderung vom 2. März 2010, in Kraft seit dem 1. Januar 2010 (G 2010 41).
 
 ### 3
 
+#### § 3b[^art_3b-1] <a id="art-3b"></a>
+
+[^art_3b-1]: Eingefügt durch Änderung vom 2. März 2010, in Kraft seit dem 1. Januar 2010 (G 2010 41).
+
+#### § 3c[^art_3c-1] <a id="art-3c"></a>
+
+Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich
+
+<sup>1</sup> Das Kostgeld in stationären Therapie- und Rehabilitationsangeboten im Suchtbereich beträgt 900 Franken pro Person und Monat.
+
+<sup>2</sup> Das Kostgeld wird in den Monaten, in welchen der Ein- oder der Austritt liegt, tageweise erhoben und beträgt 30 Franken pro Kalendertag.
+
+[^art_3c-1]: Eingefügt durch Änderung vom 2. März 2010, in Kraft seit dem 1. Januar 2010 (G 2010 41).
+
 #### § 4 <a id="art-4"></a>
+
+Selbstbehalt der Gemeinde
+
+Der Selbstbehalt der Wohnsitzgemeinde von Kindern und Jugendlichen sowie von erwachsenen Personen ohne Behinderungen in anerkannten stationären und heimähnlichen Einrichtungen für Kinder und Jugendliche, in stationären Therapie- und Rehabilitationsangeboten im Suchtbereich und in Sonderschulinternaten beträgt 20 Franken pro Person und Kalendertag.
 
 ## III. Erwachsene Personen mit Behinderungen
 
@@ -104,17 +133,15 @@ Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in an
 
 #### § 6 <a id="art-6"></a>
 
-Ermässigung
-
-<sup>1</sup> Kann die Kostenbeteiligung von erwachsenen Personen mit Behinderungen mit Eigenmitteln der betreuungsbedürftigen Person und den Leistungen der Sozialversicherung nicht gedeckt werden, kann die Höhe der Kostenbeteiligung ermässigt werden. Die Kostenbeteiligung darf 37 Franken pro Person und Tag nicht unterschreiten.[^art_6-1]
-
-<sup>2</sup> Daueraufenthalterinnen und -aufenthaltern gewährt die anerkannte soziale Einrichtung bei Abwesenheit eine angemessene Ermässigung der Kostenbeteiligung.
-
-[^art_6-1]: Fassung gemäss Änderung vom 25. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 423).
+4
 
 #### § 7 <a id="art-7"></a>
 
-4
+Kostenbeteiligungsordnung
+
+<sup>1</sup> Jede anerkannte soziale Einrichtung erlässt eine Kostenbeteiligungsordnung, die insbesondere die Höhe der Kostenbeteiligung und die Taxen bei Spital- und Ferienaufenthalten sowie bei besonderen Verhältnissen, wie reduzierter Betreuung, festlegt. Im Weiteren sind darin die Grundsätze für die Ermässigung der Kostenbeteiligung gemäss § 6 zu regeln.
+
+<sup>2</sup> Die Kostenbeteiligungsordnung bedarf der Anerkennung durch die Kommission für soziale Einrichtungen.
 
 ## IV. Schlussbestimmungen
 
