@@ -18,6 +18,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [711.1](711.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 1997-07-01 | 2009-01-01 |
+| [711.1](711.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 1997-07-01 | 2010-01-01 ([SO GS 104, 183](https://bgs.so.ch/api/de/change_documents/file_dictionaries/679/pdf_file)) |
 | [711.15](711.15%20Verordnung%20%C3%BCber%20Verfahrenskoordination%20und%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28VVK%29.md) | Verordnung über Verfahrenskoordination und Umweltverträglichkeitsprüfung | VVK | 1994-01-01 | 2002-07-01 |
 | [711.16](711.16%20Richtlinien%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung.md) | Richtlinien über die Durchführung der Umweltverträglichkeitsprüfung |  | 2002-07-01 | 2002-07-01 |
