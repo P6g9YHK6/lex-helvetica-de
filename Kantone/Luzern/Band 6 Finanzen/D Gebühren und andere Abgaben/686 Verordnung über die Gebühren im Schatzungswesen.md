@@ -3,7 +3,7 @@ canton: "LU"
 nr: "686"
 title: "Verordnung über die Gebühren im Schatzungswesen"
 link: "https://www.lexfind.ch/fe/de/tol/11585"
-version_date: "2008-06-03"
+version_date: "2010-01-01"
 type: "Verordnung"
 in_force_since: "2004-04-01"
 source_format: "pdf"
@@ -21,11 +21,9 @@ Inkrafttreten 1. Juli 1983
 
 Fundstelle G 1983 120
 
-## Tabelle (20KB)
+Änderungen Tabelle (85KB)
 
-Änderungen
-
-| Rechtstext | HTML | PDF (124KB) |
+| Rechtstext | HTML | PDF (226KB) |
 |---|---|---|
 
 Tabelle der Änderungen der Verordnung über die Gebühren im Schatzungswesen vom 24. Juni 1983 (G 1983 120)
@@ -36,7 +34,7 @@ Tabelle der Änderungen der Verordnung über die Gebühren im Schatzungswesen vo
 | Seite | Seite |
 | 1. | Änderung | 15. 12. 89 | — | G 1989 399 | Ingress, §§ 3, 4, 6, 8 | geändert |
 
-### § 3a <a id="art-3a"></a>
+## § 3a <a id="art-3a"></a>
 
 eingefügt
 
@@ -51,8 +49,9 @@ wirtschaftsverordnung, Änderung
 
 | 7. | Änderung | 11. 12. 07 | — | G 2007 445 | § 9 | geändert |
 |---|---|---|---|---|---|---|
+| 8. | Änderung | 27. 11. 09 | — | G 2009 448 | §§ 1–3, 4, 8 | geändert |
 
-## SRL Nr. 686
+# SRL Nr. 686
 
 ## Verordnung über die Gebühren im Schatzungswesen 
 
@@ -77,82 +76,117 @@ beschliesst:
 
 2
 
-max. Fr.  2 700.–<sup>5</sup>
+max. Fr. 2 850.–<sup>6</sup>
 
 <sup>2</sup> Die Gebühren gemäss Absatz 1 können im Einzelfall bei überdurchschnittlichem Arbeitsaufwand bis höchstens um 25% erhöht werden.
 
-#### § 2<sup>6</sup> <a id="art-26"></a>
+<sup>3</sup> Wird der Katasterwert gestützt auf § 7 Absatz 2 des Schatzungsgesetzes vom 27. Juni 1961<sup>7</sup> festgelegt, beträgt die Gebühr bei einem Katasterwert
+
+| bis | Fr.    250 000.– | Fr.    300.– |
+|---|---|---|
+| bis | Fr.    500 000.– | Fr.    650.– |
+| bis | Fr.    750 000.– | Fr.    800.– |
+| bis | Fr. 1 000 000.– | Fr.    950.– |
+| bis | Fr. 1 500 000.– | Fr. 1 200.– |
+| bis | Fr. 2 000 000.– | Fr. 1 400.– |
+| bis | Fr. 3 000 000.– | Fr. 1 700.– |
+| bis | Fr. 4 000 000.– | Fr. 2 050.– |
+| bis | Fr. 5 000 000.– | Fr. 2 550.– |
+| bis | Fr. 8 400 000.– | Fr. 3 150.– |
+
+0,4 ‰ des Katasterwertes<sup>8</sup> über Fr. 8 400 000.–
+
+#### § 2<sup>9</sup> <a id="art-29"></a>
 
 Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht
 
-<sup>1</sup> Für die Ermittlung der Schatzungswerte nach dem Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991<sup>7</sup> beträgt die Gebühr Fr. 210.– bis maximal 1,875 Promille des zu ermittelnden Schatzungswertes.<sup>8</sup>
+<sup>1</sup> Für die Ermittlung der Schatzungswerte nach dem Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991<sup>10</sup> beträgt die Gebühr Fr. 220.– bis maximal 1,875 Promille des zu ermittelnden Schatzungswertes.<sup>11</sup>
 
-<sup>2</sup> Für das Erheben und das Bereitstellen von Daten für die Dienststelle Landwirtschaft und Wald (§ 109 Abs. 2 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998<sup>9</sup>), für andere Dienststellen oder für Gerichte bezieht die Abteilung Immobilienbewertung der Dienststelle Steuern<sup>10</sup> eine Gebühr. Diese wird nach den Vorschriften von § 8 Absatz 1 a–c und e berechnet.<sup>11</sup>
+<sup>2</sup> Für das Erheben und das Bereitstellen von Daten für die Dienststelle Landwirtschaft und Wald (§ 109 Abs. 2 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998<sup>12</sup>), für andere Dienststellen oder für Gerichte bezieht die Abteilung Immobilienbewertung der Dienststelle Steuern<sup>13</sup> eine Gebühr. Diese wird nach den Vorschriften von § 8 Absatz 1 a–c und e berechnet.<sup>14</sup>
 
-#### 3
+<sup>6</sup> <sup>Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 448).</sup>
 
-##### § 3 <a id="art-3"></a>
+<sup>7</sup> <sup>SRL Nr. 626</sup>
 
-Schatzungen nach dem Schweizerischen Zivilgesetzbuch<sup>12</sup>
+<sup>8</sup> <sup>Eingefügt durch Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 448).</sup>
 
-<sup>1</sup> Für Schatzungen nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907<sup>13</sup> beträgt die Spruchgebühr bei einem in diesem Verfahren ermittelten Anrechnungswert je Grundstück oder landwirtschaftliches Gewerbe
+<sup>9</sup> <sup>Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519).</sup>
 
-| bis | Fr. | 250 000.– | Fr. | 400.– |
-|---|---|---|---|---|
-| bis | Fr. | 500 000.– | Fr. | 800.– |
-| bis | Fr. | 750 000.– | Fr. | 1000.– |
-| bis | Fr. 1 000 000.– | Fr. | 1200.– |
-| bis | Fr. 1 500 000.– | Fr. | 1500.– |
-| bis | Fr. 2 000 000.– | Fr. | 1800.– |
-| bis | Fr. 3 000 000.– | Fr. | 2200.– |
-| bis | Fr. 4 000 000.– | Fr. | 2600.– |
-| bis | Fr. 5 000 000.– | Fr. | 3200.– |
-| bis | Fr. 8 000 000.– | Fr. | 4000.– |
+<sup>10</sup> <sup>SR 211.412.11</sup>
 
-0,5‰<sup>14</sup> über Fr. 8 000 000.–
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 448).</sup>
 
-<sup>5</sup> <sup>Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 427).</sup>
+<sup>12</sup> <sup>SRL Nr. 903</sup>
 
-<sup>6</sup> <sup>Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519).</sup>
+<sup>13</sup> <sup>Gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde in den §§ 2, 7 und 8</sup> die Bezeichnung «Schatzungsamt» durch die Bezeichnung «Abteilung Immobilienbewertung der Dienststelle Steuern» ersetzt. Die Änderung trat am 3. Juni 2008 in Kraft.
 
-<sup>7</sup> <sup>SR 211.412.11</sup>
+<sup>14</sup> <sup>Fassung gemäss Änderung der kantonalen Landwirtschaftsverordnung vom 23. März 2004, in Kraft</sup> seit dem 1. April 2004 (G 2004 254). 3
 
-<sup>8</sup> <sup>Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 427).</sup>
+#### § 3 <a id="art-3"></a>
 
-<sup>9</sup> <sup>SRL Nr. 903</sup>
+Schatzungen nach dem Schweizerischen Zivilgesetzbuch<sup>15</sup>
 
-<sup>10</sup> <sup>Gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde in den §§ 2, 7 und 8</sup> die Bezeichnung «Schatzungsamt»durch die Bezeichnung «Abteilung Immobilienbewertung der Dienststelle Steuern» ersetzt. Die Änderung trat am 3. Juni 2008 in Kraft.
+<sup>1</sup> Für Schatzungen nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907<sup>16</sup> beträgt die Spruchgebühr bei einem in diesem Verfahren ermittelten Anrechnungswert je Grundstück oder landwirtschaftliches Gewerbe
 
-<sup>11</sup> <sup>Fassung gemäss Änderung der kantonalen Landwirtschaftsverordnung vom 23. März 2004, in Kraft</sup> seit dem 1. April 2004 (G 2004 254).
+| bis | Fr.    250 000.– | Fr.    400.– |
+|---|---|---|
+| bis | Fr.    500 000.– | Fr.    850.– |
+| bis | Fr.    750 000.– | Fr. 1 050.– |
+| bis | Fr. 1 000 000.– | Fr. 1 250.– |
+| bis | Fr. 1 500 000.– | Fr. 1 600.– |
+| bis | Fr. 2 000 000.– | Fr. 1 900.– |
+| bis | Fr. 3 000 000.– | Fr. 2 350.– |
+| bis | Fr. 4 000 000.– | Fr. 2 750.– |
+| bis | Fr. 5 000 000.– | Fr. 3 400.– |
+| bis | Fr. 8 400 000.– | Fr. 4 250.– |
 
-<sup>12</sup> <sup>Gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519), wurden</sup> die Sachüberschrift und der Absatz 1 neu gefasst und der Absatz 4 eingefügt.
+0,5‰<sup>17</sup> über Fr. 8 400 000.–
 
-<sup>13</sup> <sup>SR 210</sup>
-
-<sup>14</sup> <sup>Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 427).</sup>
-
-<sup>2</sup> Die Gebühren gemäss Absatz 1 können im Einzelfall bei überdurchschnittlichem Arbeitsaufwand bis höchstens um 25%, jedoch nicht über 1,875‰ des ermittelten Anrechnungswertes erhöht werden.[^art_3-1]
+<sup>2</sup> Die Gebühren gemäss Absatz 1 können im Einzelfall bei überdurchschnittlichem Arbeitsaufwand bis höchstens um 25%, jedoch nicht über 1,875‰ des ermittelten Anrechnungswertes erhöht werden.<sup>18</sup>
 
 <sup>3</sup> Sind mehrere Gebäude auf einem Grundstück, kann sich die Spruchgebühr für jedes zusätzliche Gebäude bis höchstens um 25% erhöhen.
 
-<sup>4</sup> Für Schatzungen als Grundlage für die Pfandhaftverteilung nach § 45 des Schatzungsgesetzes[^art_3-2] beträgt die Spruchgebühr 0,5‰ des Katasterwertes, mindestens aber Fr. 300.– .[^art_3-3]
+<sup>4</sup> Für Schatzungen als Grundlage für die Pfandhaftverteilung nach § 45 des Schatzungsgesetzes<sup>19</sup> beträgt die Spruchgebühr 0,5‰ des Katasterwertes, mindestens aber Fr. 350.-.<sup>20</sup>
 
-[^art_3-1]: Fassung gemäss Änderung vom 14. Dezember 1993, in Kraft seit dem 1. Januar 1994 (G 1994 5).
-[^art_3-2]: SRL Nr. 626
-[^art_3-3]: Gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519), wurden die Sachüberschrift und der Absatz 1 neu gefasst und der Absatz 4 eingefügt. 
+#### § 3a<sup>21</sup> <a id="art-3a"></a>
 
-##### § 3a[^art_3a-1] <a id="art-3a"></a>
+Verkehrswertschatzungen
 
-Verkehrswertschatzungen Die Gebühr für Verkehrswertschatzungen im Sinn von § 1 Ziffer 4 SchG[^art_3a-2] bemisst sich nach § 3.
+Die Gebühr für Verkehrswertschatzungen im Sinn von § 1 Ziffer 4 SchG<sup>22</sup> bemisst sich nach § 3.
 
-[^art_3a-1]: Eingefügt durch Änderung vom 12. Dezember 1989, in Kraft seit dem 1. Januar 1990 (G 1989 399).
-[^art_3a-2]: SRL Nr. 626
+<sup>15</sup> <sup>Gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519), wurden</sup> die Sachüberschrift und der Absatz 1 neu gefasst und der Absatz 4 eingefügt.
+
+<sup>16</sup> <sup>SR 210</sup>
+
+<sup>17</sup> <sup>Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 448).</sup>
+
+<sup>18</sup> <sup>Fassung gemäss Änderung vom 14. Dezember 1993, in Kraft seit dem 1. Januar 1994 (G 1994 5).</sup>
+
+<sup>19</sup> <sup>SRL Nr. 626</sup>
+
+<sup>20</sup> <sup>Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 448).</sup>
+
+<sup>21</sup> <sup>Eingefügt durch Änderung vom 12. Dezember 1989, in Kraft seit dem 1. Januar 1990 (G 1989 399).</sup>
+
+<sup>22</sup> <sup>SRL Nr. 626</sup> 4
 
 ### 2. Einspracheverfahren
 
 #### § 4 <a id="art-4"></a>
 
-4
+Abweisung der Einsprache
+
+<sup>1</sup> Bei Abweisungen von Einsprachen betragen die Spruchgebühren a. für Katasterschatzungen Fr. 60.– bis Fr. 560.–,[^art_4-1] b. für Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht[^art_4-2] die Hälfte der für die Ermittlung des Schatzungswertes zu entrichtenden Gebühr (§2),[^art_4-3] c. für Schatzungen nach dem Schweizerischen Zivilgesetzbuch[^art_4-4] die Hälfte der für die Ermittlung des Anrechnungswertes zu entrichtenden Gebühr (§ 3),[^art_4-5] d. für Verkehrswertschatzungen die Hälfte der für die Ermittlung des Verkehrswertes zu entrichtenden Gebühr (§ 3a)[^art_4-6].
+
+<sup>2</sup> Die Spruchgebühren gemäss Absatz 1b–d können im Einzelfall je nach Arbeitsaufwand höchstens um 25 Prozent erhöht oder herabgesetzt werden.[^art_4-7]
+
+[^art_4-1]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 448).
+[^art_4-2]: SR 211.412.11
+[^art_4-3]: Fassung der Unterabsätze b und c gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519). 
+[^art_4-4]: SR 210
+[^art_4-5]: Fassung der Unterabsätze b und c gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519). 
+[^art_4-6]: Eingefügt durch Änderung vom 12. Dezember 1989, in Kraft seit dem1. Januar 1990 (G 1989 399).
+[^art_4-7]: Fassung gemäss Änderung vom 12. Dezember 1989, in Kraft seit dem 1. Januar 1990 (G 1989 399).
 
 #### § 5 <a id="art-5"></a>
 
@@ -170,30 +204,32 @@ Bei nachträglicher Anerkennung der Schatzung wird die Spruchgebühr gemäss § 
 
 ## II. Auslagen
 
-### § 7 <a id="art-7"></a>
+### 5
 
-Bundesrechtliche Schatzungen
+#### § 7 <a id="art-7"></a>
 
-<sup>1</sup> Der Kostenpflichtige hat bei bundesrechtlichen Schatzungen neben der Spruchgebühr die Auslagen zu tragen.
-
-<sup>2</sup> Als Auslagen gelten namentlich die Reiseentschädigungen und Verpflegungsvergütungen an die Funktionäre der Abteilung Immobilienbewertung der Dienststelle Steuern und die Schätzer, die Gebühren anderer Amtsstellen sowie die Auslagen für Telefongespräche und Porti.
+und die Schätzer, die Gebühren anderer Amtsstellen sowie die Auslagen für Telefongespräche und Porti.
 
 ## III. Gebühren für Auskünfte
 
-### 5
+### § 8 <a id="art-8"></a>
 
-#### § 8 <a id="art-8"></a>
+Auskünfte durch die Abteilung Immobilienbewertung der Dienststelle Steuern
+
+<sup>1</sup> Die Abteilung Immobilienbewertung der Dienststelle Steuern bezieht für: a. das Erstellen einer Fotokopie Fr. 2.30.–, für jede weitere Fotokopie Fr. –.35, b. schriftliche Auskünfte, Ausfertigungen und dergleichen Fr. 55.– pro Stunde, c. schriftliche Auskünfte, Amtsberichte, Expertisen und dergleichen, die besondere Fachkenntnisse voraussetzen, Fr. 90.– bis Fr. 130.– pro Stunde.[^art_8-1]
 
 <sup>2</sup> Mündliche Auskünfte, die kein Nachschlagen in den Akten erfordern, sowie Akteneinsicht an den Eigentümer werden in der Regel gebührenfrei gewährt.
 
-#### §9[^art_9-1] <a id="art-9"></a>
+[^art_8-1]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 448).
+
+### §9[^art_9-1] <a id="art-9"></a>
 
 Auskünfte der Gemeinden
 
-Die Gebühren für Auskünfte der Gemeinden richten sich nach der Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 2006[^art_9-2].
+Die Gebühren für Auskünfte der Gemeinden richten sich nach der Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010[^art_9-2].
 
 [^art_9-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-[^art_9-2]: SRL Nr. 687
+[^art_9-2]: SRL Nr. 687 (G 2010 296)
 
 ## IV. Schlussbestimmungen
 
@@ -211,18 +247,22 @@ Rechtsverweisung
 
 ### § 11 <a id="art-11"></a>
 
-Aufhebung bestehenden Rechts
-
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Gebühren des Schatzungsamtes vom 16. Mai 1966[^art_11-1] aufgehoben.
-
-[^art_11-1]: V XVII 95
+6
 
 ### § 12 <a id="art-12"></a>
 
-6
+Inkrafttreten
 
-Übergangsbestimmung der Änderung vom 5. Dezember 1995 (G 1995 519)<sup>39</sup> In hängigen Verfahren, die vor dem 1. Januar 1996 angehoben wurden, richten sich die Gebühren nach bisherigem Recht.<sup>40</sup>
+Diese Verordnung tritt am 1. Juli 1983 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 24. Juni 1983
+
+Im Namen des Regierungsrates Der Schultheiss: Bühler Der Staatsschreiber: Schwegler
+
+Übergangsbestimmung der Änderung vom 5. Dezember 1995 (G 1995 519)<sup>38</sup> In hängigen Verfahren, die vor dem 1. Januar 1996 angehoben wurden, richten sich die Gebühren nach bisherigem Recht.<sup>39</sup>
+
+<sup>37</sup> <sup>V XVII 95</sup>
+
+<sup>38</sup> <sup>Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519).</sup>
 
 <sup>39</sup> <sup>Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519).</sup>
-
-<sup>40</sup> <sup>Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 519).</sup>

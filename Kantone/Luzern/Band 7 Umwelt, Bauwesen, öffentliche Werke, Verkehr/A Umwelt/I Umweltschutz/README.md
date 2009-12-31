@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Erlasse
 
@@ -51,4 +51,3 @@
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
 | [701a](701a%20Smog-Verordnung.md) | Smog-Verordnung |  | 2007-01-01 | 2007-01-01 ([LU 2006-76](https://srl.lu.ch/api/de/change_documents/file_dictionaries/961/pdf_file)) |
 | [703a](703a%20Verordnung%20%C3%BCber%20die%20Verminderung%20der%20Phosphorbelastung%20der%20Mittellandseen%20durch%20die%20Landwirtschaft.md) | Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft |  | 2004-04-01 | 2004-04-01 |
-| [775b](775b%20Verordnung%20%C3%BCber%20die%20Personenbef%C3%B6rderung%20%282004%29.md) | Verordnung über die Personenbeförderung |  | 2004-04-01 | 2004-04-01 |

@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [426](426%20Beschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Angebote%20der%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung.md) | Beschluss über die Gebühren für die Angebote der Berufs-, Studien- und Laufbahnberatung |  | 2005-04-01 | 2007-01-01 |
-| [625](625%20Mietwertverordnung.md) | Mietwertverordnung |  | 2005-01-01 | 2009-01-01 |
+| [625](625%20Mietwertverordnung.md) | Mietwertverordnung |  | 2005-01-01 | 2010-01-01 |
 | [626](626%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%20Verm%C3%B6gens%20%28Schatzungsgesetz%2C%20SchG%29.md) | Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsgesetz, SchG | 2001-01-01 | 2008-06-03 |
 | [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%E2%80%A6%20%28Schatzungsverordnung%2C%20SchV%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung, SchV | 2001-01-01 | 2008-06-03 |
 | [720](720%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 2004-04-01 | 2008-08-01 ([LU 2008-63](https://srl.lu.ch/api/de/change_documents/file_dictionaries/707/pdf_file)) |
@@ -26,4 +26,4 @@
 | [808c](808c%20Reglement%20%C3%BCber%20die%20Ausbildung%20zur%20diplomierten%20Pflegefachfrau%20HF%20oder%20zum%20diplomierten%E2%80%A6.md) | Reglement über die Ausbildung zur diplomierten Pflegefachfrau HF oder zum diplomierten Pflegefachmann HF an der Höheren Fachschule Gesundheit Zentralschweiz |  | 2005-10-01 | 2008-09-15 |
 | [865a](865a%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%E2%80%A6%20%28Kantonale%20Zulassungsverordnung%29%20%282005%29.md) | Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung im Kanton Luzern | Kantonale Zulassungsverordnung | 2005-07-04 | 2005-07-04 |
 | [865c](865c%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20--%20865a%20%282007%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung --> 865a |  | 2007-01-01 | 2007-01-01 |
-| [894c](894c%20Beschluss%20%C3%BCber%20die%20Beitragsans%C3%A4tze%20in%20sozialen%20Einrichtungen%20gem%C3%A4ss%20%C2%A7%202%E2%80%A6%20%28Beitragsbeschluss%29.md) | Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen | Beitragsbeschluss | 1996-11-01 | 2009-01-01 |
+| [894c](894c%20Beschluss%20%C3%BCber%20die%20Beitragsans%C3%A4tze%20in%20sozialen%20Einrichtungen%20gem%C3%A4ss%20%C2%A7%202%E2%80%A6%20%28Beitragsbeschluss%29.md) | Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen | Beitragsbeschluss | 1996-11-01 | 2010-01-01 |

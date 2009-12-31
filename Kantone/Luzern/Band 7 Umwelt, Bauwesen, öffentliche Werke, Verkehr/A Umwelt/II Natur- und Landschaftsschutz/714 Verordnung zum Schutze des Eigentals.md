@@ -3,73 +3,24 @@ canton: "LU"
 nr: "714"
 title: "Verordnung zum Schutze des Eigentals"
 link: "https://www.lexfind.ch/fe/de/tol/11483"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-SRL-Nummer 714
+## Nr. 714 Verordnung zum Schutze des Eigentals 
 
-Titel Verordnung zum Schutze des Eigentals
-
-Abkürzung
-
-Datum 12. Oktober 1967
-
-Inkrafttreten 1. November 1967
-
-Fundstelle V XVII 413
-
-## Tabelle (21KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (123KB) |
-|---|---|---|
-
-Tabelle der Änderungen der Verordnung zum Schutze des Eigentals vom 12. Oktober 1967 (V XVII 413)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 17. 11. 75 | — | G 1975 234 | § 12 | geändert |
-
-Die Randtitel (Marginalien) werden zu Sachüberschriften
-
-| 2. | Änderung | 18. 4. 77 | — | G 1977 41 | § 8 | geändert |
-|---|---|---|---|---|---|---|
-| 3. | Änderung | 19. 10. 79 | — | G 1979 125 | §§ 8, 10 | aufgehoben |
-| §§ 2, 3, 5–7, 9, 11–15, | geändert |
-
-17–19, 21, 22
-
-| 4. | Änderung | 9. 4. 84 | — | G 1984 25 | § 11 | geändert |
-|---|---|---|---|---|---|---|
-| 5. | Änderung | 23. 3. 04 | — | G 2004 176 | §§ 20–24 | aufgehoben |
-| Ingress, §§ 2, 5–7, 9, 11, | geändert |
-
-12, 14, 15, 18, 19, Titel vor § 24, § 25
-
-| 6. | Änderung | 12. 12. 06 | — | G 2006 451 | § 25 | geändert |
-|---|---|---|---|---|---|---|
-| 7. | Änderung | 11. 12. 07 | — | G 2007 445 | §§ 3, 7 | geändert |
-
-## SRL Nr. 714
-
-## Verordnung zum Schutze des Eigentals 
-
-## vom 12. Oktober 1967*
+## vom 12. Oktober 1967* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_12_oktober_1967-1],[^vom_12_oktober_1967-2]
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_12_oktober_1967_stand_1_januar_2010-1],[^vom_12_oktober_1967_stand_1_januar_2010-2]
 
 beschliesst:
 
-[^vom_12_oktober_1967-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_oktober_1967-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
+[^vom_12_oktober_1967_stand_1_januar_2010-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_oktober_1967_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
 
 ## I. Geschütztes Gebiet
 
@@ -102,30 +53,29 @@ Plan
 
 <sup>1</sup> Die Grenzen des Schutzgebietes und der Zonen sind in einem Plan im Massstab 1:10 000 eingezeichnet. Dieser Plan ist Bestandteil der Verordnung.
 
-<sup>2</sup> Der Plan liegt in den Gemeinden Schwarzenberg und Kriens und in der Dienststelle Umwelt und Energie zur Einsicht auf.[^art_3-2]
+<sup>2</sup> Der Plan liegt in den Gemeinden Schwarzenberg und Kriens und in der Dienststelle Landwirtschaft und Wald[^art_3-2] zur Einsicht auf.[^art_3-3]
 
 [^art_3-1]: Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
-[^art_3-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_3-2]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 3, 5, 7, 17 und 19 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
+[^art_3-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ## II. Zonenvorschriften
 
-### § 4 <a id="art-4"></a>
-
-Bauliche Anlagen, Begriff
-
-<sup>1</sup> Bauliche Anlagen im Sinne dieser Verordnung sind insbesondere: a. alle Hochbauten mit Einschluss der provisorischen und Kleinbauten; b. Freileitungen, Masten, Reklametafeln, feste Einfriedungen (exkl. Weidezäune), Mauern, Strassen, Parkplätze, Campingplätze und ähnliche Einrichtungen; c. Terrainveränderungen durch Abgrabungen, Aufschüttungen, Sprengungen, Verlegen und Eindolen von Bachläufen.
-
-<sup>2</sup> Die Vorschriften dieser Verordnung gelten für die Errichtung neuer und die Abänderung bestehender Anlagen.
-
 ### 3
+
+#### § 4 <a id="art-4"></a>
+
+### Naturschutzzone
 
 #### § 5[^art_5-1] <a id="art-5"></a>
 
+<sup>1</sup> In der Naturschutzzone dürfen keine baulichen Anlagen errichtet und keine Massnahmen wie Drainagen, Düngungen usw. getroffen werden, welche den Wasserhaushalt verändern und die Vegetation in ihrem heutigen Stande beeinträchtigen könnten.
+
 <sup>2</sup> Das Ausgraben und das Aus- und Abreissen von Pflanzen jeder Art sowie das Feuermachen, Beeren-, Pilz- und Holzlesen sind verboten.
 
-<sup>3</sup> Die Dienststelle Umwelt und Energie kann zur Erhaltung der Naturschutzzone Pflegemassnahmen, wie die Durchforstung des Gehölzbestandes oder die Streuemahd, anordnen.[^art_5-2]
+<sup>3</sup> Die Dienststelle Landwirtschaft und Wald kann zur Erhaltung der Naturschutzzone Pflegemassnahmen, wie die Durchforstung des Gehölzbestandes oder die Streuemahd, anordnen.[^art_5-2]
 
-<sup>4</sup> …[^art_5-3]
+<sup>4</sup> … [^art_5-3]
 
 [^art_5-1]: Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
 [^art_5-2]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde Absatz 3 neu gefasst und Absatz 4 aufgehoben. 
@@ -133,7 +83,7 @@ Bauliche Anlagen, Begriff
 
 ### Sperrzone
 
-#### § 6[^art_6-1] <a id="art-6"></a>
+#### § 6 [^art_6-1] <a id="art-6"></a>
 
 <sup>1</sup> In der Sperrzone dürfen unter Vorbehalt der Absätze 2 und 3 keine baulichen Anlagen errichtet werden.
 
@@ -149,7 +99,7 @@ Bauliche Anlagen, Begriff
 
 <sup>1</sup> In der Bauzone gelten für alle von der Gemeinde zu bewilligenden baulichen Anlagen die Vorschriften des Bau- und Zonenreglementes der Gemeinde Schwarzenberg; die Anlagen dürfen die Landschaft und das Ortsbild nicht verunstalten oder erheblich beeinträchtigen.
 
-<sup>2</sup> Die Gemeinde hat vor Erteilung der Baubewilligung die Dienststelle Umwelt und Energie anzuhören.
+<sup>2</sup> Die Gemeinde hat vor Erteilung der Baubewilligung die Dienststelle Landwirtschaft und Wald anzuhören.
 
 [^art_7-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
@@ -175,23 +125,21 @@ Landschaftsschutzzone
 
 [^art_10-1]: Aufgehoben durch Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
 
-#### § 11[^art_11-1] <a id="art-11"></a>
+#### § 11 <a id="art-11"></a>
 
 - b. Ausnahmen
+
+<sup>16</sup>
 
 <sup>1</sup> Bauliche Anlagen, die der Allgemeinheit, der Touristik oder der Erholung dienen, können bewilligt werden, wenn sie einem ausgewiesenen Bedürfnis entsprechen, sich gut in das Landschafts- und Ortsbild einfügen und weder Naturdenkmäler noch wertvolle Vegetationsgebiete beeinträchtigen.
 
 <sup>2</sup> Änderungen bestehender baulicher Anlagen, die nicht der Allgemeinheit, der Touristik oder der Erholung dienen, können bewilligt werden, wenn ausserordentliche Verhältnisse vorliegen, die Anwendung der Zonenvorschriften nicht zumutbar ist und sich die Anlagen gut in das Landschafts- und Ortsbild einfügen.
 
-[^art_11-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
 ## III. Gemeinsame Bestimmungen
 
 ### § 12[^art_12-1] <a id="art-12"></a>
 
-Abstand zur Naturschutzzone und zu Gewässern
-
-Hochbauten haben zur Grenze der Naturschutzzone einen Abstand von mindestens 20 m und zu Gewässern einen Abstand von mindestens 10 m einzuhalten.
+Abstand zur Naturschutzzone und zu Gewässern Hochbauten haben zur Grenze der Naturschutzzone einen Abstand von mindestens 20 m und zu Gewässern einen Abstand von mindestens 10 m einzuhalten.
 
 [^art_12-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
@@ -211,18 +159,21 @@ Das Aufstellen von Wohnwagen, Zelten und dergleichen ist nur auf bewilligten Cam
 
 ### Pflanzenschutz
 
+### . [^und_der_verordunter_schutz-1] und der Verordunter Schutz.
+
+[^und_der_verordunter_schutz-1]: SR 451.1
+
 #### § 15[^art_15-1] <a id="art-15"></a>
 
 <sup>1</sup> In den Naturschutzgebieten Forrenmoos und ehemaliger Pilatussee besteht ein totaler Pflanzenschutz im Sinn von § 5 Absatz 2.
 
-<sup>2</sup> Für das Pflanzenschutzgebiet am Pilatus gilt die Verordnung über den Pflanzenschutz im Pilatusgebiet vom 24. August 1953[^art_15-2].
+<sup>2</sup> Für das Pflanzenschutzgebiet am Pilatus gilt die Verordnung über den Pflanzenschutz im Pilatusgebiet vom 24. August 1953[^art_15-2]
 
-<sup>3</sup> Im übrigen Schutzgebiet stehen alle Pflanzenarten gemäss Artikel 20 Absatz 1 der Verordnung über den Natur- und Heimatschutz vom 16. Januar 1991[^art_15-3] und der Verordnung betreffend den Pflanzenschutz vom 2. Mai 1923[^art_15-4] unter Schutz.
+<sup>3</sup> Im übrigen Schutzgebiet stehen alle Pflanzenarten gemäss Artikel 20 Absatz 1 der Verordnung über den Natur- und Heimatschutz vom 16. Januar 1991 nung betreffend den Pflanzenschutz vom 2. Mai 1923[^art_15-3]
 
 [^art_15-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_15-2]: SRL Nr. 716
-[^art_15-3]: SR 451.1
-[^art_15-4]: SRL Nr. 715
+[^art_15-3]: SRL Nr. 715
 
 ### Verkehrsverhältnisse
 
@@ -244,59 +195,57 @@ Ausnahmebewilligungen
 
 <sup>1</sup> Ausnahmen von den Schutzvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_18-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_18-3].
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_18-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_18-3] .
 
 [^art_18-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_18-2]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_18-3]: SRL Nr. 735
 
-### § 19[^art_19-1] <a id="art-19"></a>
+### ,
+
+### 31
+
+#### § 19 <a id="art-19"></a>
 
 Zuständigkeit
 
-Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_19-2], b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+<sup>28</sup>
 
-[^art_19-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-[^art_19-2]: SRL Nr. 736
+Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_19-1] b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
+
+[^art_19-1]: SRL Nr. 736
 
 ## §§ 20–23[^20_2330-1]
 
 [^20_2330-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-## V. Strafbestimmungen[^v_strafbestimmungen31-1]
+## V. Strafbestimmungen
 
-[^v_strafbestimmungen31-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-### § 24[^art_24-1] <a id="art-24"></a>
+### § 24 [^art_24-1] <a id="art-24"></a>
 
 [^art_24-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
 ### 7
 
-#### § 25[^art_25-1] <a id="art-25"></a>
+#### § 25 <a id="art-25"></a>
 
-bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.[^art_25-2]
+bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.[^art_25-1]
 
-<sup>2</sup> Wer gegen die Vorschriften in den §§ 5 Absätze 1 und 2, 6 Absatz 1, 7 Absatz 1, 9 Absatz 1, 12, 14, 15 und 17 Absatz 2 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
+<sup>2</sup> Wer gegen die Vorschriften in den §§ 5 Absätze 1 und 2, 6 Absatz 1, 7 Absatz 1, 9 Absatz 1, 12, 14, 15 und 17 Absatz 2 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
-[^art_25-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-[^art_25-2]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+[^art_25-1]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
 
 ## VI. Übergangs- und Schlussbestimmungen
 
 ### § 26 <a id="art-26"></a>
 
-Erteilte Bewilligungen
-
-Die auf Grund des Beschlusses über den Schutz des Eigentals vom 17. August 1964[^art_26-1] bisher erteilten Bewilligungen bleiben bestehen.
+Erteilte Bewilligungen Die auf Grund des Beschlusses über den Schutz des Eigentals vom 17. August 1964[^art_26-1] bisher erteilten Bewilligungen bleiben bestehen.
 
 [^art_26-1]: V XVI 877
 
 ### § 27 <a id="art-27"></a>
 
-Aufhebung bestehenden Rechts
-
-Durch diese Verordnung wird der Beschluss über den Schutz des Eigentals vom 17. August 1964[^art_27-1] aufgehoben.
+Aufhebung bestehenden Rechts Durch diese Verordnung wird der Beschluss über den Schutz des Eigentals vom 17. August 1964[^art_27-1]  aufgehoben.
 
 [^art_27-1]: V XVI 877
 
