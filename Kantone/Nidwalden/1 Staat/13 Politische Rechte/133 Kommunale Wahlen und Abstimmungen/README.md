@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [133.2](133.2%20Weisungen%20%C3%BCber%20die%20Urnenabstimmungen%20in%20den%20Gemeinden.md) | Weisungen über die Urnenabstimmungen in den Gemeinden |  | 2002-09-01 | 2002-09-01 |
+| [133.12](133.12%20Vollzugsverordnung%20%C3%BCber%20Urnenabstimmungen%20in%20kommunalen%E2%80%A6%20%28Urnenabstimmungsverordnung%2C%20UAV%29.md) | Vollzugsverordnung über Urnenabstimmungen in kommunalen Angelegenheiten | Urnenabstimmungsverordnung, UAV | 2010-01-01 | 2010-01-01 |
 | [133.211](133.211%20Regierungsratsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Quorumszahlen%20f%C3%BCr%20das%20Jahr%202027.md) | Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2027 |  | 2006-05-16 | 2009-12-01 |

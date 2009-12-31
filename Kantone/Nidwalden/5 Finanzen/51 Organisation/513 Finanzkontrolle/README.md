@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [513.1](513.1%20Gesetz%20%C3%BCber%20die%20Finanzkontrolle%20%28Kantonales%20Finanzkontrollgesetz%2C%20kFKG%29.md) | Gesetz über die Finanzkontrolle | Kantonales Finanzkontrollgesetz, kFKG | 2004-07-01 | 2004-07-01 |
+| [513.1](513.1%20Gesetz%20%C3%BCber%20die%20Finanzkontrolle%20%28Kantonales%20Finanzkontrollgesetz%2C%20kFKG%29.md) | Gesetz über die Finanzkontrolle | Kantonales Finanzkontrollgesetz, kFKG | 2004-07-01 | 2010-01-01 |
