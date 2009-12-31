@@ -3,24 +3,24 @@ canton: "LU"
 nr: "712d"
 title: "Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach"
 link: "https://srl.lu.ch/app/de/texts_of_law/712d"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1996-06-21"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 712d Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach 
+## Nr. 712d Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach 
 
-## vom 21. Juni 1996* (Stand 1. Januar 2008)
+## vom 21. Juni 1996* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_21_juni_1996_stand_1_januar_2008-1], auf Antrag des Justizdepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_21_juni_1996_stand_1_januar_2010-1] , auf Antrag des Justizdepartementes,
 
 beschliesst:
 
-[^vom_21_juni_1996_stand_1_januar_2008-1]: SRL Nr. 709a
+[^vom_21_juni_1996_stand_1_januar_2010-1]: SRL Nr. 709a
 
 ## I. Allgemeine Bestimmungen
 
@@ -56,7 +56,7 @@ Nutzungsbeschränkung in der Naturschutzzone
 
 3
 
-c. Ackerbau zu betreiben, d. Gartenbau zu betreiben, e. Pflanzenbehandlungsmittel auszubringen, f. Laub, Garten- und sonstige Abfälle zu deponieren, g. Tiere weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Umwelt und Energie<sup>3</sup>, h. Feuer zu entfachen, i. Hunde laufen zu lassen.
+<sup>2</sup> Insbesondere ist es untersagt, a. Bauten und Anlagen zu errichten oder ihren Zweck vollständig zu ändern, b. Dünger aller Art auszubringen, c. Ackerbau zu betreiben, d. Gartenbau zu betreiben, e. Pflanzenbehandlungsmittel auszubringen, f. Laub, Garten- und sonstige Abfälle zu deponieren, g. Tiere weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Landwirtschaft und Wald, h. Feuer zu entfachen, i. Hunde laufen zu lassen.
 
 <sup>3</sup> Die Pufferzone darf, ausser zur Bewirtschaftung, nur auf dem im Plan bezeichneten Weg betreten werden.
 
@@ -66,11 +66,11 @@ Pflege und Bewirtschaftung
 
 <sup>1</sup> Die Pflege und Mahd der geschützten Gebiete bleibt grundsätzlich den Bewirtschaftern überlassen.
 
-<sup>2</sup> Die Streue ist einmal pro Jahr im Zeitraum von Mitte September bis Mitte Februar zu mähen und wegzuführen. Im Rahmen von Bewirtschaftungsvereinbarungen mit der Dienststelle Umwelt und Energie kann von dieser Bestimmung abgewichen werden.
+<sup>2</sup> Die Streue ist einmal pro Jahr im Zeitraum von Mitte September bis Mitte Februar zu mähen und wegzuführen. Im Rahmen von Bewirtschaftungsvereinbarungen mit der Dienststelle Landwirtschaft und Wald kann von dieser Bestimmung abgewichen werden.
 
-<sup>3</sup> Die Flächen der Pufferzone sind mindestens einmal pro Jahr zu mähen, und das Schnittgut ist wegzuführen. Als frühester Schnittzeitpunkt gilt der 1. Juli. Im Rahmen von Bewirtschaftungsvereinbarungen mit der Dienststelle Umwelt und Energie kann dieser vorverlegt werden.
+<sup>3</sup> Die Flächen der Pufferzone sind mindestens einmal pro Jahr zu mähen, und das Schnittgut ist wegzuführen. Als frühester Schnittzeitpunkt gilt der 1. Juli. Im Rahmen von Bewirtschaftungsvereinbarungen mit der Dienststelle Landwirtschaft und Wald kann dieser vorverlegt werden.
 
-<sup>4</sup> Wird die Pflege und Bewirtschaftung der Naturschutz- oder der Pufferzone vernachlässigt, sorgt der Kanton dafür. Die Grundeigentümer und Bewirtschafter haben nach § 28 Absatz 3 des Gesetzes über den Natur- und Landschaftsschutz<sup>4</sup> die erforderlichen Pflegemassnahmen zu dulden.
+<sup>4</sup> Wird die Pflege und Bewirtschaftung der Naturschutz- oder der Pufferzone vernachlässigt, sorgt der Kanton dafür. Die Grundeigentümer und Bewirtschafter haben nach § 28 Absatz 3 des Gesetzes über den Natur- und Landschaftsschutz<sup>4</sup>  die erforderlichen Pflegemassnahmen zu dulden.
 
 ### § 7 <a id="art-7"></a>
 
@@ -80,27 +80,29 @@ Pflanzen- und Tierschutz
 
 <sup>2</sup> In diesen Zonen ist es untersagt, Tiere zu töten, zu verletzen, zu fangen und zu stören oder ihre Eier, Larven, Puppen, Nester und Brutstätten zu beschädigen, zu zerstören oder wegzunehmen. Vorbehalten bleibt § 8.
 
-<sup>3</sup> <sup>Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den</sup> §§ 5, 6, 8 und 11 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
-
 <sup>4</sup> <sup>SRL Nr. 709a</sup> 4
 
 ### Jagd und Fischerei
+
+### .
 
 #### § 8 <a id="art-8"></a>
 
 <sup>1</sup> In der Naturschutz- und in der Pufferzone ist die Einzeljagd vom 1. September bis Ende Februar erlaubt. Die Entenjagd ist insgesamt an zwei Tagen in den Monaten Oktober bis Dezember erlaubt. Diese Vorschriften sind in die Jagdpachtverträge aufzunehmen.
 
-<sup>2</sup> Aus seuchenpolizeilichen Gründen kann von den Bestimmungen in Absatz 1 abgewichen werden. Der Abschuss kranker oder verletzter Tiere ist jederzeit möglich. Für die Verhütung von Wildschäden gilt Artikel 12 Absätze 1 und 2 des Bundesgesetzes über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel vom 20. Juni 1986[^art_8-1].
+<sup>2</sup> Aus seuchenpolizeilichen Gründen kann von den Bestimmungen in Absatz 1 abgewichen werden. Der Abschuss kranker oder verletzter Tiere ist jederzeit möglich. Für die Verhütung von Wildschäden gilt Artikel 12 Absätze 1 und 2 des Bundesgesetzes über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel vom 20. Juni 1986[^art_8-1]
 
-<sup>3</sup> Der Zugang zu den fischbaren Weihern wird mittels Vereinbarungen mit der Dienststelle Umwelt und Energie örtlich und zeitlich festgelegt. Fischeinsätze sind zum Schutz der Amphibien nicht erlaubt.
+<sup>3</sup> Der Zugang zu den fischbaren Weihern wird mittels Vereinbarungen mit der Dienststelle Landwirtschaft und Wald örtlich und zeitlich festgelegt. Fischeinsätze sind zum Schutz der Amphibien nicht erlaubt.
 
-[^art_8-1]: SR 922
+[^art_8-1]: SR 922.0
 
 ### Kleingehölze
 
+### .
+
 #### § 9 <a id="art-9"></a>
 
-In der Naturschutzzone sind Pflegemassnahmen für Kleingehölze nach Massgabe des Amtes für Natur- und Landschaftsschutz durchzuführen. Im übrigen gilt die Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^art_9-1].
+In der Naturschutzzone sind Pflegemassnahmen für Kleingehölze nach Massgabe des Amtes für Natur- und Landschaftsschutz durchzuführen. Im übrigen gilt die Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^art_9-1]
 
 [^art_9-1]: SRL Nr. 717
 
@@ -121,26 +123,31 @@ In der Naturschutzzone sind Pflegemassnahmen für Kleingehölze nach Massgabe de
 
 #### § 11 <a id="art-11"></a>
 
-b. für Baubewilligungen die Gemeinde,[^art_11-1] c. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+b. für Baubewilligungen die Gemeinde,[^art_11-1] c. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-<sup>2</sup> Die Dienststelle Umwelt und Energie ist bei sämtlichen Bewilligungsverfahren für Bauten und Anlagen anzuhören.
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald ist bei sämtlichen Bewilligungsverfahren für Bauten und Anlagen anzuhören.
 
 [^art_11-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ## III. Widerhandlungen
 
-### § 12 <a id="art-12"></a>
+### 18 mit Busse bis zu
+
+#### § 12 <a id="art-12"></a>
 
 Strafbestimmungen
 
 <sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz[^art_12-1] mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40000 Franken.[^art_12-2]
 
-<sup>2</sup> Wer die Vorschriften der §§ 4, 5, 6 Absätze 2 und 3, 7, 8 sowie 9 verletzt, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz[^art_12-3] mit Busse bis zu 20000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
+<sup>2</sup> Wer die Vorschriften der §§ 4, 5, 6 Absätze 2 und 3, 7, 8 sowie 9 verletzt, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz 20000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
 [^art_12-1]: SRL Nr. 709a
 [^art_12-2]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-[^art_12-3]: SRL Nr. 709a
 
 ## IV. Schlussbestimmungen
 
 ### § 13 <a id="art-13"></a>
+
+6
+
+Der Staatsschreiber: Baumeler
