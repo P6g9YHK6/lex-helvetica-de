@@ -3,7 +3,7 @@ canton: "LU"
 nr: "28b"
 title: "Statistikverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/28b"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2008-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 28b Statistikverordnung 
 
-## vom 11. Dezember 2007* (Stand 1. Januar 2008)
+## vom 11. Dezember 2007* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 12 Absatz 2, 13 Absätze 1 und 2 sowie 20 Absatz 2 des Statistikgesetzes vom 13. Februar 2006[^vom_11_dezember_2007_stand_1_januar_2008-1] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 2 Absatz 2, 12 Absatz 2, 13 Absätze 1 und 2 sowie 20 Absatz 2 des Statistikgesetzes vom 13. Februar 2006[^vom_11_dezember_2007_stand_1_januar_2010-1] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_januar_2008-1]: SRL Nr. 28a
+[^vom_11_dezember_2007_stand_1_januar_2010-1]: SRL Nr. 28a
 
 ### § 1 <a id="art-1"></a>
 
@@ -30,9 +30,10 @@ Zweck Diese Verordnung regelt a. die Anwendbarkeit des Statistikgesetzes auf Dri
 
 Anwendbarkeit des Statistikgesetzes auf Dritte Das Statistikgesetz vom 13. Februar 2006[^art_2-1]  ist auch anwendbar auf a. die Gebäudeversicherung des Kantons Luzern, b. die Luzerner Pensionskasse, c. das Luzerner Kantonsspital und die Luzerner Psychiatrie im Rahmen der ihnen vom Kanton übertragenen Aufgaben, 2
 
-d. die Wirtschaftsförderung Luzern im Rahmen der ihr vom Kanton übertragenen Aufgaben, e. die Ausgleichskasse Luzern im Rahmen der ihr vom Kanton übertragenen Aufgaben.
+d. die Wirtschaftsförderung Luzern im Rahmen der ihr vom Kanton übertragenen Aufgaben, e. die Ausgleichskasse Luzern im Rahmen der ihr vom Kanton übertragenen Aufgaben, f. den Verkehrsverbund Luzern[^art_2-2] .
 
 [^art_2-1]: SRL Nr. 28a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_2-2]: Eingefügt durch Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 309). 
 
 ### § 3 <a id="art-3"></a>
 
@@ -52,11 +53,11 @@ Zentrale Statistikstelle Die öffentlich-rechtliche Anstalt «Lustat Statistik L
 
 <sup>4</sup> Die im Mehrjahresprogramm aufgeführten statistischen Tätigkeiten des Kantons werden vor Ablauf der Legislaturperiode in geeigneter Form veröffentlicht und zu Beginn der neuen Legislaturperiode dem Kantonsrat zur Kenntnis gebracht.
 
-<sup>5</sup> Der vom Regierungsrat mit dem Mehrjahresprogramm beschlossene Finanzbedarf wird in den Integrierten Finanz- und Aufgabenplan des Kantons aufgenommen.
+<sup>5</sup> Der vom Regierungsrat mit dem Mehrjahresprogramm beschlossene Finanzbedarf wird in den Integrierten Finanz- und Aufgabenplan des Kantons aufgenommen. 3
 
 ### § 6 Jährliche Aktualisierung des Mehrjahresprogramms <a id="art-6"></a>
 
-<sup>1</sup> Die zentrale Statistikstelle ist jährlich über den Stand der Realisierung der geplanten statistischen Tätigkeiten zu informieren. 3
+<sup>1</sup> Die zentrale Statistikstelle ist jährlich über den Stand der Realisierung der geplanten statistischen Tätigkeiten zu informieren.
 
 <sup>2</sup> Wird eine neue statistische Tätigkeit, eine grundlegende Änderung oder die Aufhebung einer bestehenden statistischen Tätigkeit geplant, so ist die zentrale Statistikstelle umgehend zu orientieren.
 
@@ -86,9 +87,9 @@ Zentrale Statistikstelle Die öffentlich-rechtliche Anstalt «Lustat Statistik L
 
 ### § 10 Vollzug von Erhebungen des Bundes <a id="art-10"></a>
 
-<sup>1</sup> Die zentrale Statistikstelle ist in der Regel für die Durchführung und Koordination von Erhebungen des Bundes zuständig, an denen der Kanton für das Kantonsgebiet mitzuwirken hat. Dies gilt auch für kantonale Ergänzungen von Erhebungen des Bundes.
+<sup>1</sup> Die zentrale Statistikstelle ist in der Regel für die Durchführung und Koordination von Erhebungen des Bundes zuständig, an denen der Kanton für das Kantonsgebiet mitzuwirken hat. Dies gilt auch für kantonale Ergänzungen von Erhebungen des Bundes. 4
 
-<sup>2</sup> Ist nicht die zentrale Statistikstelle für die Durchführung oder Koordination einer Bundeserhebung zuständig, informiert die zuständige kantonale Stelle die zentrale Statistikstelle. 4
+<sup>2</sup> Ist nicht die zentrale Statistikstelle für die Durchführung oder Koordination einer Bundeserhebung zuständig, informiert die zuständige kantonale Stelle die zentrale Statistikstelle.
 
 ### § 11 Speicherung und Bearbeitung von Individualdaten der Bundesstatistik <a id="art-11"></a>
 
@@ -112,9 +113,9 @@ Zentrale Statistikstelle Die öffentlich-rechtliche Anstalt «Lustat Statistik L
 
 <sup>1</sup> Die dem Statistikgesetz unterstellten kantonalen Verwaltungsorgane sind verpflichtet, unter Beachtung der allgemeinen Grundsätze gemäss § 5 des Statistikgesetzes statistische Ergebnisse und Analysen von öffentlichem Interesse in Zusammenarbeit mit der zentralen Statistikstelle zu veröffentlichen und die Informationskanäle sowie die Infrastruktur der zentralen Statistikstelle zu nutzen.
 
-<sup>2</sup> Die dem Statistikgesetz unterstellten kantonalen Verwaltungsorgane sind verpflichtet, die zentrale Statistikstelle über geplante Veröffentlichungen statistischer Ergebnisse und Analysen zu informieren.
+<sup>2</sup> Die dem Statistikgesetz unterstellten kantonalen Verwaltungsorgane sind verpflichtet, die zentrale Statistikstelle über geplante Veröffentlichungen statistischer Ergebnisse und Analysen zu informieren. 5
 
-<sup>3</sup> Die zentrale Statistikstelle erstellt und aktualisiert laufend ein Verzeichnis der geplanten statistischen Veröffentlichungen und macht es in geeigneter Weise allgemein zugänglich. 5
+<sup>3</sup> Die zentrale Statistikstelle erstellt und aktualisiert laufend ein Verzeichnis der geplanten statistischen Veröffentlichungen und macht es in geeigneter Weise allgemein zugänglich.
 
 ### § 14 <a id="art-14"></a>
 
