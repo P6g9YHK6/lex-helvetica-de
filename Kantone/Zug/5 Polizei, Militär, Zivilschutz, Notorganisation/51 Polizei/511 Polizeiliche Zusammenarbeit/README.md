@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [511.1](511.1%20Konkordat%20%C3%BCber%20die%20Grundlagen%20der%20Polizei-Zusammenarbeit%E2%80%A6%20%28Polizeikonkordat%20Zentralschweiz%29.md) | Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz | Polizeikonkordat Zentralschweiz | 1980-02-27 | 1980-02-27 |
 | [511.11](511.11%20Regierungsratsbeschluss%20betreffend%20die%20zust%C3%A4ndige%20Beh%C3%B6rde%20gem%C3%A4ss%20Konkordat%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md) | Regierungsratsbeschluss betreffend die zuständige Behörde gemäss Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1982-05-25 | 1982-05-25 |
 | [511.13](511.13%20Vor%C3%BCbergehende%20Weitergeltung%20des%20Konkordats%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%E2%80%A6.md) | Vorübergehende Weitergeltung des Konkordats vom 25. August 1978 über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1980-02-27 | 1980-02-27 |
+| [511.3](511.3%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 ([ZG 29/215](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/457/pdf_file)) |
 | [511.5](511.5%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat vom 25. Juni 2003 über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-11-06 | 2004-12-08 ([ZG 28/58](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/63/pdf_file)) |
 | [511.61](511.61%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2006-06-27 | 2006-11-09 ([ZG 28/228](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/233/pdf_file)) |
 | [511.74](511.74%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Zug%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Polizeidienste%20auf%E2%80%A6%20%28A4-A4a%29.md) | Vereinbarung zwischen den Kantonen Zürich und Zug über die Ausübung der Polizeidienste auf der Nationalstrasse A4, Zürich-Luzern, zwischen dem Anschluss Affoltern am Albis und der Verzweigung Blegi (A4/A4a) |  | 2009-11-13 | 2009-11-13 ([ZG 30/63](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/533/pdf_file)) |
