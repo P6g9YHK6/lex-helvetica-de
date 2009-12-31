@@ -3,7 +3,7 @@ canton: "LU"
 nr: "787"
 title: "Verordnung über die Schiffahrt"
 link: "https://srl.lu.ch/app/de/texts_of_law/787"
-version_date: "2007-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2011-02-18"
 in_force_since: "2004-04-01"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 787 Verordnung über die Schiffahrt 
 
-## vom 11. Januar 1982* (Stand 1. Januar 2007)
+## vom 11. Januar 1982* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschiffahrt vom 3. Oktober 1975[^vom_11_januar_1982_stand_1_januar_2007-1], auf die Verordnung des Bundesrates über die Schiffahrt auf schweizerischen Gewässern vom 8. November 1978[^vom_11_januar_1982_stand_1_januar_2007-2], auf § 2 des Gesetzes über die Wasserrechte vom 2. März 1875[^vom_11_januar_1982_stand_1_januar_2007-3], auf Antrag des Polizeidepartementes,
+gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschiffahrt vom 3. Oktober 1975[^vom_11_januar_1982_stand_1_januar_2010-1], auf die Verordnung des Bundesrates über die Schiffahrt auf schweizerischen Gewässern vom 8. November 1978[^vom_11_januar_1982_stand_1_januar_2010-2], auf § 2 des Gesetzes über die Wasserrechte vom 2. März 1875[^vom_11_januar_1982_stand_1_januar_2010-3], auf Antrag des Polizeidepartementes,
 
 beschliesst:
 
-[^vom_11_januar_1982_stand_1_januar_2007-1]: SR 747.201
-[^vom_11_januar_1982_stand_1_januar_2007-2]: SR 747.201.1
-[^vom_11_januar_1982_stand_1_januar_2007-3]: G VI 123 und Z III 347
+[^vom_11_januar_1982_stand_1_januar_2010-1]: SR 747.201
+[^vom_11_januar_1982_stand_1_januar_2010-2]: SR 747.201.1
+[^vom_11_januar_1982_stand_1_januar_2010-3]: G VI 123 und Z III 347
 
 ## I. Gemeinsame Bestimmungen
 
@@ -141,7 +141,9 @@ Segelbretter Die Verwendung von Segelbrettern, bestehend aus einem wellenbrettä
 
 <sup>1</sup> Die Vorsichtsmeldungen und die Sturmwarnung sowie deren Beendigung werden durch die vom Justiz- und Sicherheitsdepartement bezeichnete Einsatzzentrale veranlasst.
 
-<sup>2</sup> Die Weitergabe der Meldungen an die Standorte der Blinkscheinwerfer und an die Seerettungsdienste obliegt der Stadt- und der Kantonspolizei.
+<sup>2</sup> Die Weitergabe der Meldungen an die Standorte der Blinkscheinwerfer und an die Seerettungsdienste obliegt der Luzerner Polizei.[^art_16-1]
+
+[^art_16-1]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 
 #### § 17 <a id="art-17"></a>
 
@@ -151,9 +153,10 @@ Verhalten Bei Vorsichtsmeldung oder Sturmwarnung haben die Schiffsführer die er
 
 - überwacht bei Sturmwarnung das ihm zugewiesene Gewässer;
 - leistet gegenüber Personen, die in Seenot geraten sind, sowie bei Unfällen jeder Art Hilfe;
-- benachrichtigt die Polizei und unterstützt diese bei Suchaktionen nach ertrunkenen oder vermissten Personen.
 
 6
+
+- benachrichtigt die Polizei und unterstützt diese bei Suchaktionen nach ertrunkenen oder vermissten Personen.
 
 #### § 19 <a id="art-19"></a>
 
@@ -179,11 +182,11 @@ Verwahrungsgründe Auf Kosten und Gefahr des Halters nimmt das Strassenverkehrsa
 
 <sup>1</sup> Der Halter wird von der Verwahrung benachrichtigt und aufgefordert, sein Schiff abzuholen. Ist der Halter unbekannt oder nicht erreichbar, ergeht die Aufforderung im Kantonsblatt.
 
-<sup>2</sup> Leistet der Halter binnen 60 Tagen seit der Aufforderung unentschuldbar keine Folge, wird das Schiff auf dessen Kosten so gut als möglich verwertet.
+<sup>2</sup> Leistet der Halter binnen 60 Tagen seit der Aufforderung unentschuldbar keine Folge, wird das Schiff auf dessen Kosten so gut als möglich verwertet. 7
 
 <sup>3</sup> Der nach Deckung der Verfahrenskosten verbleibende Erlös wird für den Berechtigten bei der Staatskasse hinterlegt. Nach Ablauf von fünf Jahren fällt der Erlös an den Kanton.
 
-<sup>4</sup> Droht unmittelbar Gefahr für den Schiffsverkehr, kann das Strassenverkehrsamt ohne vorgängige Mitteilung an den Halter die notwendigen Massnahmen treffen. 7
+<sup>4</sup> Droht unmittelbar Gefahr für den Schiffsverkehr, kann das Strassenverkehrsamt ohne vorgängige Mitteilung an den Halter die notwendigen Massnahmen treffen.
 
 ### 7. Entzug der Ausweise
 
@@ -205,7 +208,7 @@ Führerausweis Der Führerausweis wird in Anwendung der Artikel 18 ff. des Bunde
 
 #### § 26 <a id="art-26"></a>
 
-Gebühren Die Gebühren für Amtshandlungen im Zusammenhang mit dem Vollzug der Schifffahrtsgesetzgebung richten sich nach der Verordnung über die Gebühren der Staatsverwaltung[^art_26-1] und deren Ausführungsbestimmungen.
+Gebühren Die Gebühren für Amtshandlungen im Zusammenhang mit dem Vollzug der Schifffahrtsgesetzgebung richten sich nach der Verordnung über die Gebühren der Staatsverwaltung[^art_26-1] und deren Ausführungsbestimmungen. 8
 
 [^art_26-1]: SRL Nr. 681
 
@@ -215,7 +218,7 @@ Gebühren Die Gebühren für Amtshandlungen im Zusammenhang mit dem Vollzug der 
 
 #### § 27 Zulassung <a id="art-27"></a>
 
-<sup>1</sup> Kabinenschiffe mit über 5,5 m Länge oder Schiffe mit Wohn- und Schlafeinrichtungen dürfen nicht eingesetzt werden. 8
+<sup>1</sup> Kabinenschiffe mit über 5,5 m Länge oder Schiffe mit Wohn- und Schlafeinrichtungen dürfen nicht eingesetzt werden.
 
 <sup>2</sup> Die Zahl der Schiffe mit Verbrennungsmotoren ist auf 400 begrenzt. Schiffe mit Verbrennungsmotoren, die auf oder am Sempachersee keinen Standplatz haben, dürfen nicht eingesetzt werden.
 
@@ -239,7 +242,7 @@ Halterwechsel Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren ist
 
 <sup>1</sup> Die Vorschriften über die äussere Uferzone gelten über den Uferabstand von 300 m hinaus ebenfalls für den Trichter von Sursee, begrenzt durch die Koordinaten 652100/224500 und 652200/224700.
 
-<sup>2</sup> Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone gestattet.
+<sup>2</sup> Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone gestattet. 9
 
 #### § 31 <a id="art-31"></a>
 
@@ -247,7 +250,7 @@ Höchstgeschwindigkeit Ausserhalb der Uferzone beträgt die zulässige Höchstge
 
 #### § 32 Wasserskifahren <a id="art-32"></a>
 
-<sup>1</sup> Die Zahl der Zugschiffe zum Wasserskifahren ist auf 50 begrenzt. Sie bedürfen einer Spezialbewilligung. 9
+<sup>1</sup> Die Zahl der Zugschiffe zum Wasserskifahren ist auf 50 begrenzt. Sie bedürfen einer Spezialbewilligung.
 
 <sup>2</sup> Das Wasserskifahren ist nur innerhalb folgender Grenzen gestattet:
 
@@ -271,11 +274,11 @@ Drachensegeln Das Drachensegeln ist auf dem Sempachersee freigegeben, ausgenomme
 
 #### § 34 <a id="art-34"></a>
 
-Sperrzone für Segelbretter Die Verwendung von Segelbrettern ist in der Luzerner Seebucht westlich der Linie von der SGV-Station Seeburg (Koordinaten 668850/210900) bis zur SGV-Station Wagner- Museum (Koordinaten 667750/210500) untersagt.
+Sperrzone für Segelbretter Die Verwendung von Segelbrettern ist in der Luzerner Seebucht westlich der Linie von der SGV-Station Seeburg (Koordinaten 668850/210900) bis zur SGV-Station Wagner- Museum (Koordinaten 667750/210500) untersagt. 10
 
 #### § 34a[^art_34a-1] <a id="art-34a"></a>
 
-Drachensegeln Das Drachensegeln ist auf dem luzernischen Gebiet freigegeben, ausgenommen a. in der Luzerner Seebucht nördlich der Linie von der SGV-Station Seeburg (Koordinaten 668850/210900) bis zur SGV-Station Wagner-Museum (Koordinaten 667750/210500); b. in der Horwer Seebucht nördlich der Linie Widenbach (Koordinaten 666180/206240) bis Rüti (Koordinaten 667240/206160). 10
+Drachensegeln Das Drachensegeln ist auf dem luzernischen Gebiet freigegeben, ausgenommen a. in der Luzerner Seebucht nördlich der Linie von der SGV-Station Seeburg (Koordinaten 668850/210900) bis zur SGV-Station Wagner-Museum (Koordinaten 667750/210500); b. in der Horwer Seebucht nördlich der Linie Widenbach (Koordinaten 666180/206240) bis Rüti (Koordinaten 667240/206160).
 
 [^art_34a-1]: Eingefügt durch Änderung vom 19. April 2002, in Kraft seit dem 1. Mai 2002 (G 2002 106).
 
@@ -303,13 +306,13 @@ Schiffe ohne Standplatz Es findet sinngemäss § 35 Anwendung.
 
 #### § 39 <a id="art-39"></a>
 
-Interkantonale Vereinbarung Im übrigen gelten die Bestimmungen der Interkantonalen Vereinbarung.
+Interkantonale Vereinbarung Im übrigen gelten die Bestimmungen der Interkantonalen Vereinbarung. 11
 
 ### 4. Hallwilersee
 
 #### § 40 Zulassungsverbot <a id="art-40"></a>
 
-<sup>1</sup> Nicht zum Verkehr zugelassen werden: a. Schiffe von mehr als 7,5 m Länge oder mehr als 2,5 m Breite oder mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie; b. Amphibienfahrzeuge, Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche Schwimmkörper; c. bewegliche Flosse mit Aufbauten. 11
+<sup>1</sup> Nicht zum Verkehr zugelassen werden: a. Schiffe von mehr als 7,5 m Länge oder mehr als 2,5 m Breite oder mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie; b. Amphibienfahrzeuge, Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche Schwimmkörper; c. bewegliche Flosse mit Aufbauten.
 
 <sup>2</sup> Die Höchstmasse gemäss Absatz 1a gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste und für Forschungszwecke und schwimmende Geräte für Arbeiten auf dem Wasser.
 
@@ -323,11 +326,11 @@ Interkantonale Vereinbarung Im übrigen gelten die Bestimmungen der Interkantona
 
 #### § 42 <a id="art-42"></a>
 
-Saisonbewilligungen Motorlose Segelschiffe ohne Standplatz auf oder am See dürfen nur mit einer zusätzlichen Saisonbewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind. Die Bewilligung für die erste Saisonhälfte ist gültig bis zum 31. Juli und diejenige für die zweite Saisonhälfte ab 1. August. Bei der Bewilligungserteilung für die zweite Saisonhälfte werden zuerst diejenigen Gesuchsteller berücksichtigt, die für die erste Saisonhälfte keine Bewilligung erhalten haben.
+Saisonbewilligungen Motorlose Segelschiffe ohne Standplatz auf oder am See dürfen nur mit einer zusätzlichen Saisonbewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind. Die Bewilligung für die erste Saisonhälfte ist gültig bis zum 31. Juli und diejenige für die zweite Saisonhälfte ab 1. August. Bei der Bewilligungserteilung für die zweite Saisonhälfte werden zuerst diejenigen Gesuchsteller berücksichtigt, die für die erste Saisonhälfte keine Bewilligung erhalten haben. 12
 
 #### § 43 <a id="art-43"></a>
 
-Warteliste Das Strassenverkehrsamt des Kantons Aargau führt nach Ausschöpfung der Kontingente eine Warteliste. Für die Erteilung der Bewilligung ist die Reihenfolge der Anmeldungen massgebend. Eine Bewilligungszusicherung verfällt, wenn der an die Reihe kommende Gesuchsteller nicht innert sechs Monaten ein Schiff immatrikuliert. 12
+Warteliste Das Strassenverkehrsamt des Kantons Aargau führt nach Ausschöpfung der Kontingente eine Warteliste. Für die Erteilung der Bewilligung ist die Reihenfolge der Anmeldungen massgebend. Eine Bewilligungszusicherung verfällt, wenn der an die Reihe kommende Gesuchsteller nicht innert sechs Monaten ein Schiff immatrikuliert.
 
 #### § 44 <a id="art-44"></a>
 
@@ -361,11 +364,11 @@ Zuteilung der Kennzeichen Es werden folgende Kennzeichen zugeteilt:
 
 <sup>1</sup> Segelbretter dürfen nicht in öffentlichen Badeanlagen eingesetzt werden.
 
-<sup>2</sup> Die Verwendung von Segelbrettern im Umkreis von 150 m um die Landungsanlagen der Schiffahrtsgesellschaft ist verboten, wenn deren Schiffe anlegen oder auslaufen.
+<sup>2</sup> Die Verwendung von Segelbrettern im Umkreis von 150 m um die Landungsanlagen der Schiffahrtsgesellschaft ist verboten, wenn deren Schiffe anlegen oder auslaufen. 13
 
 #### § 48 <a id="art-48"></a>
 
-Schleppangelfischerei Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone gestattet. 13
+Schleppangelfischerei Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone gestattet.
 
 #### § 49 <a id="art-49"></a>
 
@@ -383,7 +386,9 @@ Verwendung von Modellschiffen und Modellflugzeugen Der rennmässige Betrieb mit 
 
 ### § 51 <a id="art-51"></a>
 
-Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere: a. Beschluss über die Beschränkung der Fahrgeschwindigkeit und das Wasserskifahren auf dem Zugersee vom 16. Juli 1962[^art_51-1]; b. Verordnung über die Schiffsführerausweise für Motor- und Segelboote auf öffentlichen Gewässern vom 20. Juli 1970[^art_51-2]; c. Verordnung über die Schiffahrt auf dem Sempachersee vom 26. März 1973[^art_51-3]; d. Verordnung über einschränkende Massnahmen für die Schiffahrt auf dem Vierwaldstättersee vom 16. April 1973[^art_51-4]; e. Verordnung über die Verwendung von Bade- und Wassersportgeräten auf Gewässern des Kantons Luzern vom 14. Juli 1975[^art_51-5]; f. Verordnung über die Schiffahrt auf dem luzernischen Teil des Zugersees vom 29. März 1976[^art_51-6]; g. Verordnung über einschränkende Massnahmen für die Schiffahrt auf dem Hallwilersee vom 23. März 1981[^art_51-7]. 14
+Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere: a. Beschluss über die Beschränkung der Fahrgeschwindigkeit und das Wasserskifahren auf dem Zugersee vom 16. Juli 1962[^art_51-1]; b. Verordnung über die Schiffsführerausweise für Motor- und Segelboote auf öffentlichen Gewässern vom 20. Juli 1970[^art_51-2]; c. Verordnung über die Schiffahrt auf dem Sempachersee vom 26. März 1973[^art_51-3]; d. Verordnung über einschränkende Massnahmen für die Schiffahrt auf dem Vierwaldstättersee vom 16. April 1973[^art_51-4]; e. Verordnung über die Verwendung von Bade- und Wassersportgeräten auf Gewässern des Kantons Luzern vom 14. Juli 1975[^art_51-5]; 14
+
+f. Verordnung über die Schiffahrt auf dem luzernischen Teil des Zugersees vom 29. März 1976[^art_51-6]; g. Verordnung über einschränkende Massnahmen für die Schiffahrt auf dem Hallwilersee vom 23. März 1981[^art_51-7].
 
 [^art_51-1]: V XVI 508
 [^art_51-2]: V XVII 879
