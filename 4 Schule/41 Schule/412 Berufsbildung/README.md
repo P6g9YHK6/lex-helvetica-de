@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
+![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
 
 ## Erlasse
 
@@ -108,6 +108,7 @@
 | [412.101.221.03](412.101.221.03%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Drucktechnologin-Drucktechnologe%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Drucktechnologin/Drucktechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2009-01-01 ([AS 2009 375](https://fedlex.data.admin.ch/eli/oc/2009/68)) |
 | [412.101.221.04](412.101.221.04%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Anlagenf%C3%BChrerin-Anlagenf%C3%BChrer%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Anlagenführerin/Anlagenführer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-02-01 | 2009-02-01 ([AS 2009 563](https://fedlex.data.admin.ch/eli/oc/2009/98)) |
 | [412.101.221.05](412.101.221.05%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Vergolderin-Einrahmerin-Vergolder-Einrahmer%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Vergolderin-Einrahmerin/Vergolder-Einrahmer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2010-01-01 ([AS 2009 3443](https://fedlex.data.admin.ch/eli/oc/2009/421)) |
+| [412.101.221.06](412.101.221.06%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20K%C3%B6chin-Koch%20mit%20eidgen%C3%B6ssischem%20F%C3%A4higkeitszeugnis%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Köchin/Koch mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2010-01-01 ([AS 2009 3445](https://fedlex.data.admin.ch/eli/oc/2009/422)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20BBT%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%20Grundbildung.md) | Verordnung des BBT über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20EVD%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6.md) | Verordnung des EVD über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen |  | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2009-08-01 ([AS 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
