@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [511.511](511.511%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 1980-06-10 | 2006-11-09 |
 | [511.512](511.512%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29%3B%20Ratifikation%20durch%20die%20Kantone.md) | Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL); Ratifikation durch die Kantone |  | 1981-05-28 | 2006-11-09 ([SO GS 101, 115](https://bgs.so.ch/api/de/change_documents/file_dictionaries/415/pdf_file)) |
 | [511.513](511.513%20Verwaltungsvereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6.md) | Verwaltungsvereinbarung zwischen dem Kanton Solothurn und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement, über die Zusammenarbeit zwischen der Polizei Kanton Solothurn und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung |  | 2001-12-14 | 2001-12-14 |
+| [511.514](511.514%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
 | [511.516](511.516%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-09-01 | 2004-09-01 |
 | [511.541](511.541%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-11-18 | 1996-11-18 |
 | [511.541.1](511.541.1%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Beitritt zum Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-11-18 | 1996-11-18 |
