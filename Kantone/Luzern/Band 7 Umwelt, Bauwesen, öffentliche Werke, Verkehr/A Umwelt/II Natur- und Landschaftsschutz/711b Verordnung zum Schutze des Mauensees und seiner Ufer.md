@@ -3,7 +3,7 @@ canton: "LU"
 nr: "711b"
 title: "Verordnung zum Schutze des Mauensees und seiner Ufer"
 link: "https://srl.lu.ch/app/de/texts_of_law/711b"
-version_date: "2007-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1962-05-28"
 in_force_since: "2004-04-01"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 711b Verordnung zum Schutze des Mauensees und seiner Ufer 
 
-## vom 28. Mai 1962* (Stand 1. Januar 2007)
+## vom 28. Mai 1962* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_28_mai_1962_stand_1_januar_2007-1],[^vom_28_mai_1962_stand_1_januar_2007-2]
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_28_mai_1962_stand_1_januar_2010-1],[^vom_28_mai_1962_stand_1_januar_2010-2]
 
 beschliesst:
 
-[^vom_28_mai_1962_stand_1_januar_2007-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_28_mai_1962_stand_1_januar_2007-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
+[^vom_28_mai_1962_stand_1_januar_2010-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_28_mai_1962_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
 
 ## I. Geschütztes Gebiet
 
@@ -89,9 +89,9 @@ Uferwege Bestehende Uferwege müssen erhalten und stets offen bleiben.
 
 <sup>1</sup> Jede Schädigung des Schilfgürtels durch Einschnitte, Einstellen von Booten usw. ist untersagt.
 
-<sup>2</sup> Bäume, ausgenommen Obstbäume, und Gebüschgruppen dürfen im geschützten Gebiet nur mit Bewilligung der Dienststelle Umwelt und Energie[^art_8-1] entfernt werden. Die Bewilligung wird erteilt, wenn das Landschaftsbild nicht beeinträchtigt wird.[^art_8-2]
+<sup>2</sup> Bäume, ausgenommen Obstbäume, und Gebüschgruppen dürfen im geschützten Gebiet nur mit Bewilligung der Dienststelle Landwirtschaft und Wald[^art_8-1] entfernt werden. Die Bewilligung wird erteilt, wenn das Landschaftsbild nicht beeinträchtigt wird.[^art_8-2]
 
-[^art_8-1]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
+[^art_8-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 8, 13 und 21 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
 [^art_8-2]: Fassung gemäss Änderung vom 24. Januar 1966, in Kraft seit dem 1. Februar 1966 (V XVII 9).
 
 ### § 9 <a id="art-9"></a>
@@ -110,7 +110,7 @@ Land- und forstwirtschaftliche Nutzung Die ordentliche land- und forstwirtschaft
 
 <sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_12-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_12-3].
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_12-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_12-3] .
 
 [^art_12-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_12-2]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -120,9 +120,9 @@ Land- und forstwirtschaftliche Nutzung Die ordentliche land- und forstwirtschaft
 
 ### § 13[^art_13-1] Zuständigkeit <a id="art-13"></a>
 
-<sup>1</sup> Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_13-2], b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+<sup>1</sup> Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_13-2] , b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_13-3] entscheidet die Dienststelle Umwelt und Energie.
+<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_13-3]  entscheidet die Dienststelle Landwirtschaft und Wald.
 
 [^art_13-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_13-2]: SRL Nr. 736
@@ -155,10 +155,9 @@ Land- und forstwirtschaftliche Nutzung Die ordentliche land- und forstwirtschaft
 
 ### § 21[^art_21-1] <a id="art-21"></a>
 
-Bestehende Anlagen Die Dienststelle Umwelt und Energie[^art_21-2] führt ein Verzeichnis der bewilligungspflichtigen Anlagen und nimmt den Bestand der geschützten Bäume und Gebüschgruppen und des Schilfgürtels mit den bestehenden Schneisen auf.
+Bestehende Anlagen Die Dienststelle Landwirtschaft und Wald führt ein Verzeichnis der bewilligungspflichtigen Anlagen und nimmt den Bestand der geschützten Bäume und Gebüschgruppen und des Schilfgürtels mit den bestehenden Schneisen auf.
 
 [^art_21-1]: Fassung gemäss Änderung vom 24. Januar 1966, in Kraft seit dem 1. Februar 1966 (V XVII 9).
-[^art_21-2]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
 
 ### § 22 <a id="art-22"></a>
 
