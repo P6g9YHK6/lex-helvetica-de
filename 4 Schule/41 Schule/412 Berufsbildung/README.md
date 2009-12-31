@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
+![Erlasse: 110](https://img.shields.io/badge/Erlasse-110-A3261F)
 
 ## Erlasse
 
@@ -109,6 +109,7 @@
 | [412.101.221.04](412.101.221.04%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Anlagenf%C3%BChrerin-Anlagenf%C3%BChrer%E2%80%A6%20%28EFZ%29%20%282008%29.md) | Verordnung des SBFI vom 12. Dezember 2008 über die berufliche Grundbildung Anlagenführerin/Anlagenführer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-02-01 | 2009-02-01 ([AS 2009 563](https://fedlex.data.admin.ch/eli/oc/2009/98)) |
 | [412.101.221.05](412.101.221.05%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Vergolderin-Einrahmerin-Vergolder-Einrahmer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 21. April 2009 über die berufliche Grundbildung Vergolderin-Einrahmerin/Vergolder-Einrahmer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2010-01-01 ([AS 2009 3443](https://fedlex.data.admin.ch/eli/oc/2009/421)) |
 | [412.101.221.06](412.101.221.06%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20K%C3%B6chin-Koch%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29%20%282009%29.md) | Verordnung des SBFI vom 5. Mai 2009 über die berufliche Grundbildung Köchin/Koch mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2010-01-01 ([AS 2009 3445](https://fedlex.data.admin.ch/eli/oc/2009/422)) |
+| [412.101.221.07](412.101.221.07%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Medizinische%20Praxisassistentin-Medizinischer%E2%80%A6%20%28EFZ%29%20%282009%29.md) | Verordnung des SBFI vom 8. Juli 2009 über die berufliche Grundbildung Medizinische Praxisassistentin/Medizinischer Praxisassistent mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2010-01-01 ([AS 2009 4545](https://fedlex.data.admin.ch/eli/oc/2009/535)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29%20%282005%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29%20%282009%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2009-08-01 ([AS 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
