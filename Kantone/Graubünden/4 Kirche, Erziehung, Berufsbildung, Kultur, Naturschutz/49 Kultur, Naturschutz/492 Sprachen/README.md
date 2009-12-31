@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [492.100](492.100%20Sprachengesetz%20des%20Kantons%20Graub%C3%BCnden%20%28SpG%29.md) | Sprachengesetz des Kantons Graubünden | SpG | 2008-01-01 | 2008-01-01 |
-| [492.110](492.110%20Sprachenverordnung%20des%20Kantons%20Graub%C3%BCnden%20%28SpV%29.md) | Sprachenverordnung des Kantons Graubünden | SpV | 2008-01-01 | 2008-01-01 |
+| [492.110](492.110%20Sprachenverordnung%20des%20Kantons%20Graub%C3%BCnden%20%28SpV%29.md) | Sprachenverordnung des Kantons Graubünden | SpV | 2008-01-01 | 2010-01-01 ([GR 2009-062](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2077/pdf_file)) |
