@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [892a](892a%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2005-07-01 | 2009-01-01 ([LU 2008-83](https://srl.lu.ch/api/de/change_documents/file_dictionaries/687/pdf_file)) |
 | [892b](892b%20Kantonale%20Asylverordnung%20%28KAsylV%29.md) | Kantonale Asylverordnung | KAsylV | 2001-01-01 | 2008-01-01 ([LU 2007-84](https://srl.lu.ch/api/de/change_documents/file_dictionaries/866/pdf_file)) |
 | [893c](893c%20Einf%C3%BChrungsgesetz%20zum%20Opferhilfegesetz%20des%20Bundes%20%28EGOHG%29.md) | Einführungsgesetz zum Opferhilfegesetz des Bundes | EGOHG | 1993-07-01 | 2008-01-01 |
+| [893d](893d%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Opferhilfegesetz%20des%20Bundes.md) | Verordnung zum Einführungsgesetz zum Opferhilfegesetz des Bundes |  | 2010-01-01 | 2010-01-01 ([LU 2009-101](https://srl.lu.ch/api/de/change_documents/file_dictionaries/588/pdf_file)) |
 | [894a](894a%20Interkantonale%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%20an%20Betriebsdefizite%E2%80%A6%20%28Heimvereinbarung%29.md) | Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen | Heimvereinbarung | 1986-09-23 | 1986-09-23 |
 | [894b](894b%20Verordnung%20zum%20Gesetz%20%C3%BCber%20soziale%20Einrichtungen%20%28SEV%29.md) | Verordnung zum Gesetz über soziale Einrichtungen | SEV | 1995-07-01 | 2008-01-01 ([LU 2007-100](https://srl.lu.ch/api/de/change_documents/file_dictionaries/875/pdf_file)) |
