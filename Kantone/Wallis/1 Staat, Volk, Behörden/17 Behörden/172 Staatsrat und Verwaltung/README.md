@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -10,14 +10,14 @@
 |---|---|---|---|---|
 | [172.010](172.010%20Verordnung%20%C3%BCber%20die%20Befugnisse%20des%20Pr%C3%A4sidiums%20und%20der%20Departemente.md) | Verordnung über die Befugnisse des Präsidiums und der Departemente |  | 2006-04-01 | 2009-05-01 |
 | [172.011](172.011%20Reglement%20des%20Staatsrates.md) | Reglement des Staatsrates |  | 1997-05-01 | 1997-05-01 |
-| [172.050](172.050%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Kantonsverwaltung.md) | Reglement über die Organisation der Kantonsverwaltung |  | 2004-01-01 | 2004-01-01 |
+| [172.050](172.050%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Kantonsverwaltung.md) | Reglement über die Organisation der Kantonsverwaltung |  | 2004-01-01 | 2010-01-01 |
 | [172.12](172.12%20Gesetz%20betreffend%20die%20Bez%C3%BCge%20der%20Magistraten%20der%20vollziehenden%20Beh%C3%B6rde.md) | Gesetz betreffend die Bezüge der Magistraten der vollziehenden Behörde |  | 1996-01-01 | 2009-01-01 |
-| [172.13](172.13%20Gesetz%20%C3%BCber%20die%20berufliche%20Vorsorge%20der%20Magistraten.md) | Gesetz über die berufliche Vorsorge der Magistraten |  | 2000-01-01 | 2007-01-01 |
+| [172.13](172.13%20Gesetz%20%C3%BCber%20die%20berufliche%20Vorsorge%20der%20Magistraten.md) | Gesetz über die berufliche Vorsorge der Magistraten |  | 2000-01-01 | 2010-01-01 |
 | [172.130](172.130%20Verordnung%20%C3%BCber%20die%20berufliche%20Vorsorge%20der%20Magistraten.md) | Verordnung über die berufliche Vorsorge der Magistraten |  | 2000-01-01 | 2008-01-01 |
 | [172.132](172.132%20Reglement%20%C3%BCber%20die%20Ruhegehaltsordnung%20der%20Magistraten.md) | Reglement über die Ruhegehaltsordnung der Magistraten |  | 2000-01-01 | 2008-01-01 |
 | [172.15](172.15%20Gesetz%20betreffend%20die%20Organisation%20und%20die%20Befugnisse%20der%20Bezirksr%C3%A4te.md) | Gesetz betreffend die Organisation und die Befugnisse der Bezirksräte |  | 1855-11-20 | 1855-12-23 |
 | [172.16](172.16%20Gesetz%20%C3%BCber%20die%20Amtsbefugnisse%20der%20Regierungsstatthalter.md) | Gesetz über die Amtsbefugnisse der Regierungsstatthalter |  | 1850-05-24 | 1850-05-24 |
-| [172.2](172.2%20Gesetz%20%C3%BCber%20das%20Personal%20des%20Staates%20Wallis%20%28kGPers%29.md) | Gesetz über das Personal des Staates Wallis | kGPers | 2005-05-01 | 2009-01-01 |
+| [172.2](172.2%20Gesetz%20%C3%BCber%20das%20Personal%20des%20Staates%20Wallis%20%28kGPers%29.md) | Gesetz über das Personal des Staates Wallis | kGPers | 2005-05-01 | 2010-01-01 |
 | [172.210](172.210%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Beamten.md) | Ausführungsreglement zum Gesetz über das Dienstverhältnis der Beamten |  | 2005-08-01 | 2007-01-01 |
 | [172.211](172.211%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20in%20der%20kantonalen%20Verwaltung%20%28RAZ%29.md) | Reglement über die Arbeitszeit in der kantonalen Verwaltung | RAZ | 2002-01-01 | 2007-01-01 |
 | [172.212](172.212%20Reglement%20%C3%BCber%20die%20Organisation%20und%20Umsetzung%20der%20Sicherheit%20und%20des%20Gesundheitsschutzes%E2%80%A6%20%28RSG-Pers%29.md) | Reglement über die Organisation und Umsetzung der Sicherheit und des Gesundheitsschutzes des Personals des Staates Wallis am Arbeitsplatz | RSG-Pers | 2008-03-01 | 2008-03-01 |
@@ -30,6 +30,8 @@
 | [172.431](172.431%20Spesenreglement.md) | Spesenreglement |  | 2005-08-01 | 2005-08-01 |
 | [172.432](172.432%20Reglement%20welches%20die%20verschiedenen%20Spesen-%20und%20Reiseentsch%C3%A4digungen%20f%C3%BCr%20die%20Arbeiter%E2%80%A6.md) | Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt |  | 2005-01-01 | 2008-07-01 |
 | [172.433](172.433%20Beschluss%20%C3%BCber%20die%20Kommissionsentsch%C3%A4digungen.md) | Beschluss über die Kommissionsentschädigungen |  | 1999-07-01 | 2008-01-01 |
-| [172.5](172.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Vorsorgeeinrichtungen.md) | Gesetz über die staatlichen Vorsorgeeinrichtungen |  | 2007-01-01 | 2007-01-01 |
+| [172.5](172.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Vorsorgeeinrichtungen.md) | Gesetz über die staatlichen Vorsorgeeinrichtungen |  | 2007-01-01 | 2010-01-01 |
+| [172.500](172.500%20Grundreglement%20PKWAL.md) | Grundreglement PKWAL |  | 2010-01-01 | 2010-01-01 |
+| [172.510](172.510%20Reglement%20%C3%BCber%20die%20Delegiertenversammlung%20der%20PKWAL.md) | Reglement über die Delegiertenversammlung der PKWAL |  | 2010-01-01 | 2010-01-01 |
 | [172.6](172.6%20Gesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20und%20die%20Verwaltungsrechtspflege%20%28VVRG%29.md) | Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege | VVRG | 2001-01-01 | 2008-10-01 |
 | [172.61](172.61%20Gesetz%20zur%20Aufhebung%20einer%20verwaltungsinternen%20Beschwerdeinstanz.md) | Gesetz zur Aufhebung einer verwaltungsinternen Beschwerdeinstanz |  | 1996-03-15 | 1996-03-15 |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [800.300](800.300%20Verordnung%20%C3%BCber%20die%20Versorgungsqualit%C3%A4t%20und%20Patientensicherheit%20%28VVQPS%29.md) | Verordnung über die Versorgungsqualität und Patientensicherheit | VVQPS | 2009-07-01 | 2009-07-01 |
 | [800.9](800.9%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%5B1%5D%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin [1] | IVHSM | 2009-01-01 | 2009-01-01 |
 | [801.100](801.100%20Verordnung%20%C3%BCber%20die%20Gesundheitsf%C3%B6rderung%20und%20die%20Verh%C3%BCtung%20von%20nicht%C3%BCbertragbaren%20Krankheiten%E2%80%A6%20%28VVGF%29.md) | Verordnung über die Gesundheitsförderung und die Verhütung von nichtübertragbaren Krankheiten und Unfällen | VVGF | 2009-07-01 | 2009-07-01 |
+| [801.110](801.110%20Beschluss%20zur%20Festlegung%20des%20Spezialgeb%C3%BChrentarifs%20f%C3%BCr%20die%20Gesundheitsf%C3%B6rderung%20und%20die%20Verh%C3%BCtung%E2%80%A6.md) | Beschluss zur Festlegung des Spezialgebührentarifs für die Gesundheitsförderung und die Verhütung von Krankheiten |  | 2010-01-01 | 2010-01-01 |
 | [801.20](801.20%20Verordnung%20%C3%BCber%20die%20Strukturen%20der%20psychischen%20Gesundheit%20im%20Kanton%20Wallis.md) | Verordnung über die Strukturen der psychischen Gesundheit im Kanton Wallis |  | 1996-12-01 | 1996-12-01 |
