@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,3 @@
 | [832.112.5](832.112.5%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20f%C3%BCr%20Rentner%E2%80%A6%20%28VPVKEG%29.md) | Verordnung über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder Norwegen wohnen (VPVKEG) | VPVKEG | 2002-06-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Minimalpr%C3%A4mien%202009%20f%C3%BCr%20den%20Anspruch%20auf%E2%80%A6%20%282009-371%29.md) | Verordnung des EDI vom 27. Mai 2009 über die Preisniveauindizes und die Minimalprämien 2009 für den Anspruch auf Prämienverbilligung in der Europäischen Gemeinschaft, in Island und in Norwegen |  | 2009-06-01 | - |
 | [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Minimalpr%C3%A4mien%202010%20f%C3%BCr%20den%20Anspruch%20auf%E2%80%A6.md) | Verordnung des EDI vom 20. November 2009 über die Preisniveauindizes und die Minimalprämien 2010 für den Anspruch auf Prämienverbilligung in der Europäischen Gemeinschaft, in Island und in Norwegen |  | 2010-01-01 | 2010-01-01 ([AS 2009 6557](https://fedlex.data.admin.ch/eli/oc/2009/806)) |
-| [832.14](832.14%20Bundesgesetz%20%C3%BCber%20die%20Anpassung%20der%20kantonalen%20Beitr%C3%A4ge%20f%C3%BCr%20die%20innerkantonalen%20station%C3%A4ren%E2%80%A6.md) | Bundesgesetz vom 21. Juni 2002 über die Anpassung der kantonalen Beiträge für die innerkantonalen stationären Behandlungen nach dem Bundesgesetz über die Krankenversicherung |  | 2002-01-01 | 2008-01-01 ([AS 2008 9](https://fedlex.data.admin.ch/eli/oc/2008/5)) |
