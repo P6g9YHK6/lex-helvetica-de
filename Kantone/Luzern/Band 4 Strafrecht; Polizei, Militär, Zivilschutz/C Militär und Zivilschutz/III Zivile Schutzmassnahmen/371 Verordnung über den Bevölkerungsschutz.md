@@ -3,24 +3,24 @@ canton: "LU"
 nr: "371"
 title: "Verordnung über den Bevölkerungsschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/371"
-version_date: "2008-05-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2008-04-08"
 in_force_since: "2008-05-01"
 source_format: "pdf"
 ---
 
-# Nr. 371 Verordnung über den Bevölkerungsschutz 
+## Nr. 371 Verordnung über den Bevölkerungsschutz 
 
-## vom 8. April 2008* (Stand 1. Mai 2008)
+## vom 8. April 2008 * (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 3, 5 Absätze 1 und 3, 6, 8 Absatz 1, 10 und 13 des Gesetzes über den Bevölkerungsschutz vom 19. Juni 2007[^vom_8_april_2008_stand_1_mai_2008-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 3, 5 Absätze 1 und 3, 6, 8 Absatz 1, 10 und 13 des Gesetzes über den Bevölkerungsschutz vom 19. Juni 2007[^vom_8_april_2008_stand_1_januar_2010-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_8_april_2008_stand_1_mai_2008-1]: SRL Nr. 370. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_8_april_2008_stand_1_januar_2010-1]: SRL Nr. 370. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Zuständigkeiten
 
@@ -31,6 +31,8 @@ Justiz- und Sicherheitsdepartement Das Justiz- und Sicherheitsdepartement vollzi
 ### § 2 <a id="art-2"></a>
 
 2
+
+<sup>2</sup> In allen Fällen unterstützen die Gemeinden den Kanton.
 
 <sup>3</sup> Die fachliche Führungsinstanz gemäss Absatz 1 und der kantonale Führungsstab vereinbaren, zu welchem Zeitpunkt die Zuständigkeit auf den kantonalen Führungsstab übergeht. Kommt keine Einigung zustande, entscheidet der Regierungsrat.
 
@@ -60,13 +62,15 @@ Kantonaler Führungsstab und Stabschef oder Stabschefin
 
 <sup>3</sup> Sie werden von einem Sekretariat unterstützt.
 
-### § 5 <a id="art-5"></a>
-
-Kernstab Im Kernstab sind mindestens folgende Fachbereiche vertreten: a. Polizei, b. Feuerwehr, c. koordinierter Sanitätsdienst, d. Zivilschutz, e. Naturgefahren, f. Information, g. Vertretung des Justiz- und Sicherheitsdepartementes, h. kantonaler Territorialverbindungsstab.
-
 ### 3
 
+#### § 5 <a id="art-5"></a>
+
 #### § 6 <a id="art-6"></a>
+
+Weitere Fachpersonen
+
+<sup>1</sup> Es können bei Bedarf weitere Fachpersonen aus kantonalen oder kommunalen Verwaltungen oder aus der Privatwirtschaft hinzugezogen werden.
 
 <sup>2</sup> Das Justiz- und Sicherheitsdepartement bestimmt die Fachbereiche und die dafür verantwortlichen Fachpersonen im Einvernehmen mit den zuständigen Departementen.
 
@@ -78,7 +82,7 @@ Kernstab Im Kernstab sind mindestens folgende Fachbereiche vertreten: a. Polizei
 
 <sup>6</sup> Als Fachpersonen werden auch die Katastropheneinsatzleiterinnen und -leiter der Gebäudeversicherung, der Polizei und des Zivilschutzes eingesetzt. Diese werden von der Gebäudeversicherung des Kantons Luzern in Absprache mit dem Stabschef oder der Stabschefin ausgebildet.
 
-### . Bei
+### . Bei Ge-
 
 #### § 7 <a id="art-7"></a>
 
@@ -88,7 +92,7 @@ Einsatz und Verantwortung
 
 <sup>2</sup> Der kantonale Führungsstab kann auch durch den Regierungsrat oder das Justiz- und Sicherheitsdepartement aufgeboten werden.
 
-<sup>3</sup> Der kantonale Führungsstab schlägt dem Regierungsrat die notwendigen Massnahmen vor. Dieser entscheidet gemäss dem Organisationsgesetz vom 13. März 1995[^art_7-1] Gefahr im Verzug können der Stabschef oder die Stabschefin oder deren Stellvertretung Massnahmen anordnen, wobei sie über eine Finanzkompetenz von maximal 200000 Franken verfügen. Danach ist unverzüglich der Regierungsrat zu informieren.
+<sup>3</sup> Der kantonale Führungsstab schlägt dem Regierungsrat die notwendigen Massnahmen vor. Dieser entscheidet gemäss dem Organisationsgesetz vom 13. März 1995[^art_7-1] fahr im Verzug können der Stabschef oder die Stabschefin oder deren Stellvertretung Massnahmen anordnen, wobei sie über eine Finanzkompetenz von maximal 200000 Franken verfügen. Danach ist unverzüglich der Regierungsrat zu informieren.
 
 <sup>4</sup> Für Drittpersonen, die zur Unterstützung aufgeboten werden oder die sich zur Verfügung stellen, schliesst der Kanton eine Personenversicherung ab.
 
@@ -99,6 +103,10 @@ Einsatz und Verantwortung
 ### § 8 <a id="art-8"></a>
 
 4
+
+<sup>2</sup> Der Chef oder die Chefin Bevölkerungsschutz hat die Aufgabe, die Partnerorganisationen des Bevölkerungsschutzes und die Vorbereitungen auf Katastrophen und Notlagen zu koordinieren.
+
+<sup>3</sup> Er oder sie wird vom kantonalen Führungsstab unterstützt und arbeitet im Ereignisfall eng mit diesem zusammen.
 
 <sup>4</sup> Der Stabschef oder die Stabschefin des kantonalen Führungsstabes ist für die Ausbildung der Chefinnen und Chefs Bevölkerungsschutz der Gemeinden verantwortlich.
 
