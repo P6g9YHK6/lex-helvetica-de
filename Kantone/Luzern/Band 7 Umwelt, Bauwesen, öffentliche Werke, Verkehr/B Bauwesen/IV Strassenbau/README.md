@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [755](755%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2005-01-01 | 2008-08-01 |
+| [755](755%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2005-01-01 | 2010-01-01 ([LU 2009-72](https://srl.lu.ch/api/de/change_documents/file_dictionaries/559/pdf_file)) |
 | [756](756%20Strassenverordnung%20%28StrV%29.md) | Strassenverordnung | StrV | 2004-04-01 | 2008-01-01 ([LU 2007-80](https://srl.lu.ch/api/de/change_documents/file_dictionaries/854/pdf_file)) |
 | [757](757%20Kantonsratsbeschluss%20%C3%BCber%20die%20Einreihung%20der%20Kantonsstrassen.md) | Kantonsratsbeschluss über die Einreihung der Kantonsstrassen |  | 1999-01-01 | 1999-01-01 ([LU 1998-83](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1932/pdf_file)) |
 | [758a](758a%20Weggesetz.md) | Weggesetz | WegG | 2004-04-01 | 2008-08-01 |
