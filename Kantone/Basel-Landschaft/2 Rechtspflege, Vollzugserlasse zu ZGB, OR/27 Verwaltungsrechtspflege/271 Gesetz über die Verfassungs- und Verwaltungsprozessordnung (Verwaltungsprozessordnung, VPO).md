@@ -4,7 +4,7 @@ nr: "271"
 title: "Gesetz über die Verfassungs- und Verwaltungsprozessordnung"
 short: "Verwaltungsprozessordnung, VPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/271"
-version_date: "2008-09-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1993-12-16"
 in_force_since: "2006-03-01"
@@ -29,6 +29,7 @@ In Kraft seit 1. Januar 1995
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 07.05.2009 | 36.1212 | 01.01.2010 | LRV 2008-227 (G Familienzulagen) |
 | 24.04.2008 | 36.738 | 01.09.2008 | LRV 2007-082 |
 | 24.01.2008 | 36.678 | 01.08.2008 |
 | 17.11.2005 | 35.895 | 01.03.2006 | LRV 2005-199 |
@@ -113,7 +114,7 @@ Rechtsschriften, die innert der vorgeschriebenen Frist bei einer anderen kantona
 
 <sup>2</sup> Bei Beschwerden wegen Verletzung der Volksrechte gemäss § 39 Absatz 2 dieses Gesetzes sowie bei Beschwerden oder Klagen in Sozialversicherungs- und Steuersachen ist innert der gesetzlich vorgeschriebenen Frist auch eine Begründung mit Angabe der Tatsachen und Beweismittel einzureichen. In den übrigen Verfahrenszweigen setzt die präsidierende Person die Frist zur Einreichung der Begründung fest.[^art_5-1]
 
-<sup>3</sup> Die präsidierende Person weist unklare, unvollständige, ehrverletzende oder anstössige Rechtsschriften zur Verbesserung zurück. Sie setzt eine kurze Nachfrist und verbindet sie mit der Androhung, nach unbenütztem Fristablauf aufgrund der Akten zu entscheiden oder, falls Begehren, Unterschrift oder Begründung fehlen, auf die Eingabe nicht einzutreten. Ehrverletzende oder anstössige Eingaben gelten als zurückgezogen, wenn innerhalb der Nachfrist keine Verbesserung erfolgt.
+<sup>3</sup> Die präsidierende Person weist unklare, unvollständige, ehrverletzende oder anstössige Rechtsschriften zur Verbesserung zurück. Sie setzt eine kurze Nachfrist und verbindet sie mit der Androhung, nach unbenütztem Fristablauf aufgrund der Akten zu entscheiden oder, falls Begehren, Unterschrift oder Begründung fehlen, auf die Eingabe nicht einzutreten. Ehrverletzende oder anstössige Eingaben gelten als zurückgezogen, wenn innerhalb der Nachfrist keine Verbesserung erfolgt. 3
 
 [^art_5-1]: Fassung vom 17. November 2005 (GS 35.895), in Kraft seit 1. März 2006.
 
@@ -162,7 +163,9 @@ g. die Verweigerung der unentgeltlichen Rechtspflege.
 
 #### § 8 Aufschiebende Wirkung und vorsorgliche Massnahmen <a id="art-8"></a>
 
-<sup>1</sup> Der Lauf der Rechtsmittelfrist und die Einreichung des Rechtsmittels haben aufschiebende Wirkung. 1 bis  Die Beschwerde gegen regierungsrätliche Entscheide betreffend kantonale und kommunale Nutzungspläne hat keine aufschiebende Wirkung, es sei denn, sie werde von der präsidierenden Person auf Antrag der beschwerdeführenden Partei angeordnet.[^art_8-1]
+<sup>1</sup> Der Lauf der Rechtsmittelfrist und die Einreichung des Rechtsmittels haben aufschiebende Wirkung. 4
+
+1 bis  Die Beschwerde gegen regierungsrätliche Entscheide betreffend kantonale und kommunale Nutzungspläne hat keine aufschiebende Wirkung, es sei denn, sie werde von der präsidierenden Person auf Antrag der beschwerdeführenden Partei angeordnet.[^art_8-1]
 
 <sup>2</sup> Die präsidierende Person kann die aufschiebende Wirkung aus wichtigen Gründen ganz oder teilweise entziehen. Sie kann auch vorsorgliche Massnahmen anordnen. Als wichtige Gründe gelten insbesondere:
 
@@ -534,9 +537,11 @@ Die Einreichung der Beschwerde hat keine aufschiebende Wirkung, wenn sie den Gel
 
 <sup>2</sup> Zur Beschwerde ist die vollziehende Behörde der Gemeinde berechtigt.
 
-<sup>3</sup> Die Beschwerde ist innert 10 Tagen seit Eröffnung der Verfügung schriftlich beim Verfassungsgericht einzureichen. 13
+<sup>3</sup> Die Beschwerde ist innert 10 Tagen seit Eröffnung der Verfügung schriftlich beim Verfassungsgericht einzureichen.
 
-In Verbindung mit der Verletzung der Gemeindeautonomie können überdies die mit der verwaltungsgerichtlichen Beschwerde zulässigen Rügen (§ 45) vorgebracht werden.
+<sup>4</sup> In Verbindung mit der Verletzung der Gemeindeautonomie können überdies die 13
+
+mit der verwaltungsgerichtlichen Beschwerde zulässigen Rügen (§ 45) vorgebracht werden.
 
 ## V. Kompetenzstreitigkeiten
 
@@ -728,15 +733,14 @@ d. Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung gem�
 
 <sup>2</sup> Das Kantonsgericht ist ferner für die Beurteilung folgender kantonalrechtlicher Sozialversicherungsstreitigkeiten zuständig:
 
-a. Beschwerden gegen Einspracheentscheide oder gegen Verfügungen, gegen welche eine Einsprache ausgeschlossen ist, gemäss § 40 des Familien-
+<sup>6</sup> a. Beschwerden gegen Verfügungen von Familienausgleichskassen gemäss § 40 des Einführungsgesetzes vom 7. Mai 2009[^art_54-3] zum Bundesgesetz über die Familienzulagen;
 
-<sup>6</sup> zulagengesetzes vom 9. Juni 2005 .
-
-b. Beschwerden gegen Einspracheentscheide der Ausgleichskasse des Kantons Basel-Landschaft gemäss § 15 des Einführungsgesetzes vom 25. März 1996[^art_54-3] zum Bundesgesetz über die Krankenversicherung (EG KVG).
+b. Beschwerden gegen Einspracheentscheide der Ausgleichskasse des Kantons Basel-Landschaft gemäss § 15 des Einführungsgesetzes vom 25. März 1996[^art_54-4] zum Bundesgesetz über die Krankenversicherung (EG KVG).
 
 [^art_54-1]: Fassung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 [^art_54-2]: SR 830.1
-[^art_54-3]: GS 32.474, SGS 362
+[^art_54-3]: GS 36.1200, SGS 838
+[^art_54-4]: GS 32.474, SGS 362
 
 #### § 55 Präsidialentscheid <a id="art-55"></a>
 
@@ -744,7 +748,9 @@ b. Beschwerden gegen Einspracheentscheide der Ausgleichskasse des Kantons Basel-
 
 <sup>2</sup> Der Landrat kann durch Dekret die Streitwertgrenze der Teuerung anpassen.
 
-<sup>3</sup> Stellen sich Rechtsfragen von grundsätzlicher Bedeutung, kann die präsidierende Person den Fall der Dreierkammer zur Beurteilung übertragen.[^art_55-2] 18
+<sup>3</sup> Stellen sich Rechtsfragen von grundsätzlicher Bedeutung, kann die präsidieren- 18
+
+de Person den Fall der Dreierkammer zur Beurteilung übertragen.[^art_55-2]
 
 [^art_55-1]: Fassung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 [^art_55-2]: Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
@@ -772,7 +778,7 @@ Zur Beschwerde ist berechtigt, wer durch die angefochtene Verfügung oder den Ei
 
 [^art_57a-1]: Ergänzung vom 24. Januar 2008 (GS 36.678), in Kraft seit 1. August 2008.
 
-### 6
+### 7
 
 #### § 57b[^art_57b-1] Fristen <a id="art-57b"></a>
 
@@ -827,9 +833,11 @@ Die Klage ist mit der Bezeichnung der Parteien, der Angabe der Begehren und des 
 
 <sup>1</sup> Die unterliegende Partei hat in der Regel die entstandenen ordentlichen und ausserordentlichen Kosten zu tragen.
 
-<sup>2</sup> Zu den ordentlichen Kosten gehören auch die Vergütungen an die Mitglieder des Schiedsgerichts. Diese erhalten das gleiche Sitzungsgeld wie die Mitglieder des Bezirksgerichts. In ausserordentlichen Fällen kann das Schiedsgericht höhere Vergütungen festlegen. 20
+<sup>2</sup> Zu den ordentlichen Kosten gehören auch die Vergütungen an die Mitglieder des Schiedsgerichts. Diese erhalten das gleiche Sitzungsgeld wie die Mitglieder des Bezirksgerichts. In ausserordentlichen Fällen kann das Schiedsgericht höhere Vergütungen festlegen.
 
-Die vorsitzende Person und der Gerichtsschreiber oder die Gerichtsschreiberin üben ihre Tätigkeit im Rahmen ihrer Funktion in der Abteilung Sozialversicherungsrecht des Kantonsgerichts aus.[^art_63-1]
+<sup>3</sup> Die vorsitzende Person und der Gerichtsschreiber oder die Gerichtsschreiberin 20
+
+üben ihre Tätigkeit im Rahmen ihrer Funktion in der Abteilung Sozialversicherungsrecht des Kantonsgerichts aus.[^art_63-1]
 
 [^art_63-1]: Fassung vom 22. Februar 2001 (GS 34.203), in Kraft seit 1. April 2002.
 
@@ -958,7 +966,9 @@ Für die bei Inkrafttreten dieses Gesetzes vor dem Verfassungs-, Verwaltungs-, u
 
 <sup>2</sup> Die Bestimmungen über das Verfahren in Sozialversicherungssachen bedürfen
 
-<sup>6</sup> der Genehmigung des Bundesrates .
+<sup>6</sup> der Genehmigung des Bundesrates . 23
+
+www.bl.ch/lex
 
 [^art_79-1]: In Kraft seit 1. Januar 1995
 
@@ -976,7 +986,7 @@ Für die bei Inkrafttreten dieses Gesetzes vor dem Verfassungs-, Verwaltungs-, u
 
 <sup>5</sup> SR 960.01
 
-<sup>6</sup> GS 35.689, SGS 838
+<sup>6</sup> Fassung vom 7. Mai 2009 (GS 36.1212), in Kraft seit 1. Januar 2010.
 
 <sup>11</sup> GS 28.145, SGS 853
 
