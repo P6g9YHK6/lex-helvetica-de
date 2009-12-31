@@ -4,24 +4,24 @@ nr: "650"
 title: "Gesetz über Abgaben und Beiträge im Tourismus"
 short: "Tourismusgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/650"
-version_date: "2008-08-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1996-01-30"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 650 Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) 
+## Nr. 650 Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) 
 
-## vom 30. Januar 1996* (Stand 1. August 2008)
+## vom 30. Januar 1996* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994[^vom_30_januar_1996_stand_1_august_2008-1]
+nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994[^vom_30_januar_1996_stand_1_januar_2010-1]
 
 beschliesst:
 
-[^vom_30_januar_1996_stand_1_august_2008-1]: GR 1994 822
+[^vom_30_januar_1996_stand_1_januar_2010-1]: GR 1994 822
 
 ## I. Allgemeine Bestimmungen
 
@@ -77,61 +77,40 @@ Träger des Tourismusmarketings Das Tourismusmarketing ist Sache der touristisch
 
 ### 3
 
-### ausgeschöpft haben,
+#### § 6[^art_6-1] <a id="art-6"></a>
 
-### sind.
-
-#### § 6 <a id="art-6"></a>
-
-d. vielfältige Dienstleistungen für den luzernischen Tourismus erbringen, e. keine Gewinne ausschütten und andere Finanzierungsmöglichkeiten angemessen
-
-f. vom Bau-, Umwelt- und Wirtschaftsdepartement als beitragsberechtigt anerkannt
+[^art_6-1]: Fassung gemäss Änderung vom 22. Juni 2009, in Kraft seit dem 1. Januar 2010 (G 2009 273).
 
 ### Abgabepflicht
 
-### und andern Beherbergungsbetrieben Gäste aufnimmt, vermietet,
-
 #### § 7 <a id="art-7"></a>
 
-Eine Beherbergungsabgabe hat zu entrichten, wer a. gegen Entgelt in Hotels, Motels, Gasthäusern, Fremdenpensionen, Jugendherbergen
-
-b. Fremdenzimmer, Ferienwohnungen, Ferienhäuser, Camping- oder Caravaningplätze
-
-c. gewinnorientierte Schulen auf Internatsbasis betreibt.
+Eine Beherbergungsabgabe hat zu entrichten, wer a. gegen Entgelt in Hotels, Motels, Gasthäusern, Fremdenpensionen, Jugendherbergen und andern Beherbergungsbetrieben Gäste aufnimmt, b. Fremdenzimmer, Ferienwohnungen, Ferienhäuser, Camping- oder Caravaningplätze vermietet, c. gewinnorientierte Schulen auf Internatsbasis betreibt.
 
 ### Ausnahmen von der Abgabepflicht
 
-### ohne Gewinnabsicht Spitäler, Heilstätten, Schulinternate, Alters-, Ferien- und Erholungsheime betreiben,[^ohne_gewinnabsicht_spitäler_heilstätten_-1] eigene Zwecke verwenden, Die Zimmer werden den betreffenden Beherbergungsbetrieben zugerechnet.
-
-[^ohne_gewinnabsicht_spitäler_heilstätten_-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
-
-### aus dienstlichen Gründen am Abgabeort aufhalten,
-
 #### § 8 <a id="art-8"></a>
 
-<sup>1</sup> Von der Abgabepflicht ausgenommen sind a. Anstalten des Bundes, des Kantons und der Gemeinden, b. juristische Personen, die im Sinn von § 70 des Steuergesetzes[^art_8-1] steuerbefreit sind und
+<sup>1</sup> Von der Abgabepflicht ausgenommen sind a. Anstalten des Bundes, des Kantons und der Gemeinden, b. juristische Personen, die im Sinn von § 70 des Steuergesetzes[^art_8-1] steuerbefreit sind und ohne Gewinnabsicht Spitäler, Heilstätten, Schulinternate, Alters-, Ferien- und Erholungsheime betreiben,[^art_8-2] c. Sport-, Touristen- und Jugendvereinigungen, soweit sie ihre Unterkunftshäuser für eigene Zwecke verwenden, d. Privatpersonen, die Zimmer an abgabepflichtige Beherbergungsbetriebe vermieten. Die Zimmer werden den betreffenden Beherbergungsbetrieben zugerechnet.
 
-c. Sport-, Touristen- und Jugendvereinigungen, soweit sie ihre Unterkunftshäuser für
-
-d. Privatpersonen, die Zimmer an abgabepflichtige Beherbergungsbetriebe vermieten.
-
-<sup>2</sup> Keine Abgaben sind zu entrichten für die Beherbergung von a. Kindern unter 12 Jahren, b. Jugendlichen unter 16 Jahren in Jugendherbergen, c. Militärpersonen sowie Angehörigen der Feuerwehr und des Zivilschutzes, die sich
-
-d. Personen mit steuerrechtlichem Wohnsitz am Abgabeort.
+<sup>2</sup> Keine Abgaben sind zu entrichten für die Beherbergung von a. Kindern unter 12 Jahren, b. Jugendlichen unter 16 Jahren in Jugendherbergen, c. Militärpersonen sowie Angehörigen der Feuerwehr und des Zivilschutzes, die sich aus dienstlichen Gründen am Abgabeort aufhalten, d. Personen mit steuerrechtlichem Wohnsitz am Abgabeort.
 
 [^art_8-1]: SRL Nr. 620
+[^art_8-2]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+### Höhe der Abgabe
 
 #### § 9 <a id="art-9"></a>
 
-4
+<sup>1</sup> Die Beherbergungsabgabe beträgt 50 Rappen je Person und Logiernacht.[^art_9-1]
+
+<sup>2</sup> Der Regierungsrat kann die Abgabe auf maximal 80 Rappen erhöhen. Eine Erhöhung ist mindestens zwei Jahre vorher festzulegen. Er berücksichtigt dabei die finanziellen Bedürfnisse der touristischen Organisationen.
+
+[^art_9-1]: Fassung gemäss Änderung vom 22. Juni 2009, in Kraft seit dem 1. Januar 2010 (G 2009 273).
 
 #### § 10[^art_10-1] <a id="art-10"></a>
 
-Veranlagung und Bezug
-
-<sup>1</sup> Die Gemeinde oder die von ihr beauftragte Stelle bezieht die Abgabe.
-
-<sup>2</sup> In streitigen Fällen erlässt die Gemeinde einen Veranlagungsentscheid.
+4
 
 [^art_10-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
@@ -167,8 +146,6 @@ Grundsatz und Zweck
 
 #### § 15 <a id="art-15"></a>
 
-<sup>2</sup> Sie kann erhoben werden für jede Übernachtung von Gästen a. in Hotels, Motels, Gasthäusern, Fremdenpensionen, Jugendherbergen und anderen Beherbergungsbetrieben, b. in Fremdenzimmern, Ferienwohnungen, Ferienhäusern, auf Camping- oder Caravaningplätzen, c. in gewinnorientierten Schulen auf Internatsbasis.
-
 <sup>3</sup> Wer auf seinem Grundeigentum (Art. 655 ZGB) übernachtet, kann ebenfalls taxpflichtig erklärt werden, wenn sie oder er den gesetzlichen Wohnsitz nicht in der Gemeinde hat.
 
 <sup>4</sup> Die Kurtaxen sind der Gemeinde oder der von ihr beauftragten Stelle abzuliefern.[^art_15-1]
@@ -183,35 +160,32 @@ Ausgenommen von der Abgabepflicht sind Personen gemäss § 8 Absatz 2.
 
 ### Höhe der Kurtaxe, Bemessung
 
-### 11
+### 13
 
 #### § 17 <a id="art-17"></a>
 
 <sup>1</sup> Die Kurtaxe wird pro Logiernacht erhoben.
 
-<sup>2</sup> Die Gemeinde hat nach Anhören der örtlichen touristischen Organisationen in einem rechtsetzenden Erlass die Taxe im Rahmen von 40 Rappen bis 4 Franken festzulegen, wobei insbesondere die am Ort angebotenen Einrichtungen, Veranstaltungen und Dienstleistungen für die Gäste als Bemessungsgrundlage dienen.[^art_17-1]
+<sup>2</sup> Als Bemessungsgrundlage für die Kurtaxe dienen insbesondere die am Ort angebotenen Einrichtungen, Veranstaltungen und Dienstleistungen für die Gäste.[^art_17-1]
 
 <sup>3</sup> Eigentümerinnen und Eigentümer von Ferienhäusern, Ferienwohnungen, Zelten und Wohnwagen können ihre Taxen in Form einer Jahrespauschale entrichten, ebenso Dauermieterinnen und -mieter, die solche Wohnungen für mindestens drei Monate im Kalenderjahr mieten. Gäste in Beherbergungsbetrieben gemäss § 15 Absatz 2a bezahlen ihre Kurtaxe auch bei Daueraufenthalt pro Logiernacht.
 
-<sup>4</sup> Die Gemeinde hat in einem rechtsetzenden Erlass die Jahrespauschale im Rahmen von 50 bis 250 Franken festzulegen, wobei die am Ort angebotenen Einrichtungen, Veranstaltungen und Dienstleistungen für die Gäste und die Anzahl Betten im bewohnten Raum als Bemessungsgrundlage dienen.[^art_17-2]
+<sup>4</sup> Als Bemessungsgrundlage für die Jahrespauschale dienen insbesondere die am Ort angebotenen Einrichtungen, Veranstaltungen und Dienstleistungen für die Gäste und die Anzahl Betten im bewohnten Raum.[^art_17-2]
 
 <sup>5</sup> In Streitfällen entscheidet die Gemeinde.
 
-[^art_17-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-[^art_17-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-### 14
+[^art_17-1]: Fassung gemäss Änderung vom 22. Juni 2009, in Kraft seit dem 1. Januar 2010 (G 2009 273).
+[^art_17-2]: Fassung gemäss Änderung vom 22. Juni 2009, in Kraft seit dem 1. Januar 2010 (G 2009 273).
 
 #### § 18 <a id="art-18"></a>
 
 6
 
-<sup>2</sup> Die Gemeinde erlässt nach Anhören der örtlichen touristischen Organisationen ein Reglement. Darin sind namentlich festzulegen[^art_18-1] a. die mit dem Inkasso und der Verwaltung der Kurtaxen beauftragte Stelle, b. der Kreis der Kurtaxenpflichtigen, c. die Berechnungsmethode für die Kurtaxe, d. die Höhe der Kurtaxe, e. die Zeitabschnitte des Jahres, in denen Kurtaxen zu entrichten sind, f. die Ablieferungstermine für die Kurtaxen, g. weitere Taxbefreiungen und Taxermässigungen, h. die Verwendung der Kurtaxen, i. die Aufsicht und die Rechnungsablage.
+f. die Ablieferungstermine für die Kurtaxen, g. weitere Taxbefreiungen und Taxermässigungen, h. die Verwendung der Kurtaxen, i. die Aufsicht und die Rechnungsablage.
 
-<sup>3</sup> Die Gemeinde beaufsichtigt die Beauftragten hinsichtlich Inkasso, Verwaltung und Verwendung der Kurtaxen. Diese sind verpflichtet, zuhanden der Gemeinde jährlich Rechnung über die Kurtaxen abzulegen.[^art_18-2]
+<sup>3</sup> Die Gemeinde beaufsichtigt die Beauftragten hinsichtlich Inkasso, Verwaltung und Verwendung der Kurtaxen. Diese sind verpflichtet, zuhanden der Gemeinde jährlich Rechnung über die Kurtaxen abzulegen.[^art_18-1]
 
 [^art_18-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-[^art_18-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ## 3. Tourismusabgabe
 
@@ -227,14 +201,9 @@ Grundsatz und Zweck
 
 #### § 20 <a id="art-20"></a>
 
-<sup>3</sup> Der tourismusbedingte Umsatz ist durch die Abgabepflichtigen zu ermitteln. Auf Verlangen der Gemeinde haben sie mündlich oder schriftlich wahrheitsgetreu Auskunft zu erteilen.[^art_20-1]
-
-<sup>4</sup> Nicht abgabepflichtig sind Personen gemäss § 19 Absatz 1, deren tourismusbedingter Umsatz weniger als 10 Prozent des Gesamtumsatzes des in der Gemeinde ansässigen Betriebs beziehungsweise Betriebsteils beträgt.
-
-<sup>5</sup> In Streitfällen über die Abgabepflicht und die Höhe der Abgabe entscheidet die Gemeinde.[^art_20-2]
+<sup>5</sup> In Streitfällen über die Abgabepflicht und die Höhe der Abgabe entscheidet die Gemeinde.[^art_20-1]
 
 [^art_20-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-[^art_20-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 #### § 21 <a id="art-21"></a>
 
@@ -252,17 +221,23 @@ Organisation, Aufsicht
 
 ### § 22 <a id="art-22"></a>
 
+Widerhandlungen
+
+<sup>1</sup> Abgabepflichtige, welche die ihnen obliegenden Melde- und Mitwirkungspflichten verletzen oder durch Verschweigen von Tatsachen oder durch unrichtige Angaben schuldhaft bewirken, dass keine oder zu niedrige Beherbergungsabgaben, Kurtaxen oder Tourismusabgaben abgeliefert werden, sind mit Busse bis zu 10000 Franken zu bestrafen. Anstiftung und Gehilfenschaft sind strafbar.
+
+<sup>2</sup> Die vorenthaltenen Beherbergungsabgaben, Kurtaxen und Tourismusabgaben sind nachzuzahlen. Der zu leistende Verzugszins entspricht dem jeweils gültigen Zinsfuss für Nachsteuern gemäss kantonalem Steuerrecht.
+
+<sup>3</sup> Nachzahlungen verfügt die Gemeinde.[^art_22-1]
+
+<sup>4</sup> Der Nachzahlungsanspruch verjährt acht Jahre nach Ablauf des Kalenderjahres, für das die Beherbergungsabgaben, Kurtaxen oder Tourismusabgaben geschuldet werden.
+
+[^art_22-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+### § 23 <a id="art-23"></a>
+
 8
 
-### gleichge-
-
-#### § 23 <a id="art-23"></a>
-
-Vollstreckbarkeit Rechtskräftige Entscheide über die Erhebung der Beherbergungsabgaben, der Kurtaxen und der Tourismusabgaben sind vollstreckbaren Urteilen im Sinn von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^art_23-1] stellt.
-
-[^art_23-1]: SR 281.1
-
-#### § 24 <a id="art-24"></a>
+### § 24 <a id="art-24"></a>
 
 Rechtspflege
 
@@ -281,38 +256,44 @@ Grundsatz
 
 <sup>1</sup> Der Kanton leistet im Rahmen der vom Kantonsrat jährlich bewilligten Kredite Beiträge an das Tourismusmarketing der touristischen Organisationen.
 
-<sup>2</sup> Beitragsberechtigt sind touristische Organisationen, welche die Voraussetzungen gemäss § 6 erfüllen.
+<sup>2</sup> Beitragsberechtigt sind touristische Organisationen, die mit dem Kanton eine Leistungsvereinbarung gemäss § 6 Absatz 1 abgeschlossen haben.[^art_25-1]
 
-### § 26 <a id="art-26"></a>
+[^art_25-1]: Fassung gemäss Änderung vom 22. Juni 2009, in Kraft seit dem 1. Januar 2010 (G 2009 273).
 
-Höhe des Staatsbeitrags Die Höhe des jährlichen Staatsbeitrags entspricht in der Regel 50 Prozent des Ertrags der jährlichen Bewilligungsabgaben gemäss § 27 Absatz 1 des Gastgewerbegesetzes vom 15. September 1997[^art_26-1].[^art_26-2]
+### ,
 
-[^art_26-1]: SRL Nr. 980
-[^art_26-2]: Fassung gemäss Gastgewerbegesetz vom 15. September 1997, in Kraft seit dem 1. Januar 1998 (G 1997 401). 
+#### § 26 [^art_26-1] <a id="art-26"></a>
 
-### 9
+Finanzierung Für die Staatsbeiträge werden folgende Mittel verwendet: a. in der Regel 80 Prozent des Ertrags der jährlichen Bewilligungsabgaben gemäss § 27 Absatz 1 des Gastgewerbegesetzes vom 15. September 1997[^art_26-2] b. weitere nach Bedarf dafür bereitgestellte Beträge.
 
-#### § 27 <a id="art-27"></a>
+[^art_26-1]: Fassung gemäss Änderung vom 22. Juni 2009, in Kraft seit dem 1. Januar 2010 (G 2009 273).
+[^art_26-2]: SRL Nr. 980
+
+#### § 27[^art_27-1] <a id="art-27"></a>
+
+[^art_27-1]: Aufgehoben durch Änderung vom 22. Juni 2009, in Kraft seit dem 1. Januar 2010 (G 2009 273).
 
 ## IV. Übergangs- und Schlussbestimmungen
 
-### § 28 <a id="art-28"></a>
+### 9
 
-Vollzug Der Regierungsrat erlässt die zum Vollzug notwendigen Bestimmungen.
+#### § 28 <a id="art-28"></a>
 
-### § 29 <a id="art-29"></a>
+#### § 29[^art_29-1] <a id="art-29"></a>
 
-Höhe der kantonalen Beherbergungsabgabe Die kantonale Beherbergungsabgabe gemäss § 9 Absatz 1 gilt für die ersten drei Jahre nach Inkrafttreten des Gesetzes.
+[^art_29-1]: Aufgehoben durch Änderung vom 22. Juni 2009, in Kraft seit dem 1. Januar 2010 (G 2009 273).
 
-### § 30 <a id="art-30"></a>
+### Anpassung bestehender Reglemente
 
-Anpassung bestehender Reglemente Bestehende Kurtaxenreglemente sind, soweit erforderlich, innert zweier Jahre nach Inkrafttreten dieses Gesetzes anzupassen.
+#### § 30 <a id="art-30"></a>
 
-### 26 .
+Bestehende Kurtaxenreglemente sind, soweit erforderlich, innert zweier Jahre nach Inkrafttreten dieses Gesetzes anzupassen.
+
+### Aufhebung bisherigen Rechts , 32 .
 
 #### § 31 <a id="art-31"></a>
 
-Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben a. das Gesetz über die Kurtaxen vom 14. Mai 1968[^art_31-1] , b. das Gesetz über die Beherbergungsabgaben vom 9. Mai 1972
+Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben a. das Gesetz über die Kurtaxen vom 14. Mai 1968[^art_31-1] b. das Gesetz über die Beherbergungsabgaben vom 9. Mai 1972
 
 [^art_31-1]: G XVII 341 (SRL Nr. 650)
 
