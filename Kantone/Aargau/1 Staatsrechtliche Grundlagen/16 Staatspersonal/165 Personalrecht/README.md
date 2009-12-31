@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,3 @@
 | [165.171](165.171%20Verordnung%20%C3%BCber%20Spesen%2C%20Sitzungsgelder%20und%20%C3%BCbrige%20Entsch%C3%A4digungen%20%28Spesenverordnung%2C%20SpesenV%29.md) | Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen | Spesenverordnung, SpesenV | 2002-03-01 | 2002-03-01 |
 | [165.173](165.173%20Verordnung%20%C3%BCber%20Pr%C3%BCfungsentsch%C3%A4digungen.md) | Verordnung über Prüfungsentschädigungen |  | 2004-01-01 | 2008-01-01 |
 | [165.175](165.175%20Verordnung%20%C3%BCber%20die%20L%C3%B6hne%20besonderer%20Personalkategorien.md) | Verordnung über die Löhne besonderer Personalkategorien |  | 2005-09-01 | 2009-09-01 |
-| [165.310](165.310%20Dekret%20%C3%BCber%20die%20Versetzung%20von%20Mitarbeitenden%20in%20den%20vorzeitigen%20Ruhestand%20zur%20Umsetzung%E2%80%A6.md) | Dekret über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen |  | 2005-01-01 | 2005-01-01 |
