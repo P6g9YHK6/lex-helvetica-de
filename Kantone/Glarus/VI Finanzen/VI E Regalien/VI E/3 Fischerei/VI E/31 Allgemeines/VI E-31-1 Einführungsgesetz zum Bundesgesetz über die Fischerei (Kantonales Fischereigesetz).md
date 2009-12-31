@@ -4,7 +4,7 @@ nr: "VI E/31/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Fischerei"
 short: "Kantonales Fischereigesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.1"
-version_date: "2006-05-07"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1997-05-04"
 in_force_since: "1998-04-01"
@@ -153,17 +153,7 @@ Kanton Glarus
 
 ### 3 Fischgewässer mit Lebensraumdefiziten sind nach Möglichkeit zu verbessern und wieder herzustellen (Revitalisierungspflicht).
 
-#### Art. 22* Verfahrenskoordination <a id="art-22"></a>
-
-### 1 Fischereirechtliche Bewilligungen nach Artikel 21 dieses Gesetzes sollen soweit möglich mit anderen notwendigen Bewilligungen koordiniert werden.
-
-### 2 Bedarf es im Zusammenhang mit einem Bauvorhaben einer fischereirechtlichen Bewilligung, so übermittelt die kantonale Fischereibehörde ihren Entscheid samt allfälligen Auflagen im Rahmen des Vorprüfungsverfahrens gemäss Artikel 37 Absatz 3 des Raumplanungs- und Baugesetzes[^2_bedarf_es_im_zusammenhang_mit_einem_ba-1] der
-
-[^2_bedarf_es_im_zusammenhang_mit_einem_ba-1]: GS VII B/1/1
-
-## Baubewilligungsbehörde. Diese eröffnet mit ihrem Baubewilligungsentscheid auch den fischereirechtlichen Entscheid.
-
-### 3 Der Regierungsrat ist befugt, weitere für die Koordination der Verfahren notwendige Bestimmungen zu erlassen.
+#### Art. 22* Verfahrenskoordination Die Verfahrenskoordination beim Erlass raumwirksamer Verfügungen richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung. <a id="art-22"></a>
 
 ## IV. Vollzug
 
@@ -177,27 +167,25 @@ Kanton Glarus
 
 #### Art. 25 Haftpflichtrechtliche Bestimmungen <a id="art-25"></a>
 
-### 1 Wer den Fisch-, Krebs- oder Fischnährtierbestand schädigt oder das Fischertragsvermögen eines Gewässers schmälert, hat Schadenersatz zu leisten. Zu ersetzen sind insbesondere: a. die Kosten des notwendigen neuen Besatzes;
-
-## VI E/31/1
-
-## b. der Ausfall des Fischertrages; c. die aus der Feststellung und Bearbeitung des Schadens erwachsenden Kosten.
+### 1 Wer den Fisch-, Krebs- oder Fischnährtierbestand schädigt oder das Fischertragsvermögen eines Gewässers schmälert, hat Schadenersatz zu leisten. Zu ersetzen sind insbesondere: a. die Kosten des notwendigen neuen Besatzes; b. der Ausfall des Fischertrages; c. die aus der Feststellung und Bearbeitung des Schadens erwachsenden Kosten.
 
 ### 2 Im Übrigen sind die haftpflichtrechtlichen Bestimmungen der Bundesgesetzgebung anwendbar.
 
-#### Art. 26 Strafbestimmungen <a id="art-26"></a>
+## VI E/31/1
+
+### Art. 26 Strafbestimmungen <a id="art-26"></a>
 
 ### 1 Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Verordnung, Vorschriften, Beschlüsse und Verfügungen werden, soweit nicht die Strafbestimmungen des Bundes zur Anwendung kommen, mit Haft oder Busse bestraft.
 
 ### 2 Jede Verurteilung wegen Verletzung fischereirechtlicher Vorschriften ist der Fischereiverwaltung zu melden.
 
-#### Art. 27* Rechtsschutz <a id="art-27"></a>
+#### Art. 27* Rechtsschutz Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_27-1] und bei Verfügungen, die in koordinierten Verfahren zu erlassen <a id="art-27"></a>
 
-### 1 Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Ausnahme nach dem Verwaltungsrechtspflegegesetz[^1_der_rechtsschutz_richtet_sich_unter_vo-1].
+[^art_27-1]: GS III G/1
 
-[^1_der_rechtsschutz_richtet_sich_unter_vo-1]: GS III G/1
+## sind, nach dem Raumentwicklungs- und Baugesetz[^sind_nach_dem_raumentwicklungs_und_bauge-1].
 
-### 2 Bei Entscheiden der kantonalen Fischereibehörde gemäss Artikel 22 Absatz 2 beträgt die Beschwerdefrist 14 Tage.
+[^sind_nach_dem_raumentwicklungs_und_bauge-1]: GS VII B/1/1
 
 ## V. Schlussbestimmungen
 
@@ -205,6 +193,6 @@ Kanton Glarus
 
 ### Art. 29 Inkrafttreten Der Regierungsrat bestimmt nach der Genehmigung des Bundes das Inkrafttreten dieses Gesetzes. <a id="art-29"></a>
 
-## Datum des Inkrafttretens: 1. April 1998[^datum_des_inkrafttretens_1_april_19982-1]
+## Datum des Inkrafttretens: 1. April 1998[^datum_des_inkrafttretens_1_april_19983-1]
 
-[^datum_des_inkrafttretens_1_april_19982-1]: B des RR vom 24. Februar 1998 7.5.2006–30/31
+[^datum_des_inkrafttretens_1_april_19983-1]: B des RR vom 24. Februar 1998 1.7. 2010–35

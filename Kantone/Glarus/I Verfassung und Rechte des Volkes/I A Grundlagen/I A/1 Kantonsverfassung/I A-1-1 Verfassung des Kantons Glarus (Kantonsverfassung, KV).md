@@ -4,7 +4,7 @@ nr: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 short: "Kantonsverfassung, KV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-A.1.1"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verfassung"
 adopted: "1988-05-01"
 in_force_since: "2003-07-01"
@@ -207,15 +207,11 @@ Kanton Glarus
 
 #### 3 Der Kanton und die Gemeinden können Massnahmen zur Arbeitsbeschaffung treffen.
 
-##### Art. 29* [^art_29-1] <a id="art-29"></a>
+##### Art. 29* Sozialhilfe und Vormundschaftswesen <a id="art-29"></a>
 
-[^art_29-1]: S. Anhang 1
+#### 1 Die öffentliche Sozialhilfe und das Vormundschaftswesen sind Sache des Kantons. Die Gemeinden unterstützen den Kanton in der Wahrnehmung dieser Aufgaben, soweit dies für eine wirksame und kostengünstige Erfüllung dieser Aufgaben erforderlich ist.
 
-#### Sozialhilfe und Vormundschaftswesen
-
-##### 1 Die öffentliche Sozialhilfe und das Vormundschaftswesen obliegen den Gemeinden, soweit das Gesetz nichts anderes bestimmt.
-
-##### 2 Das Gesetz regelt die Aufsicht des Kantons über Sozialhilfeeinrichtungen, im Besonderen über stationäre Einrichtungen.
+#### 2 Das Gesetz regelt die Aufsicht des Kantons über Sozialhilfeeinrichtungen, im Besonderen über stationäre Einrichtungen.
 
 #### I A/1/1
 
@@ -235,19 +231,15 @@ Kanton Glarus
 
 #### 4 Er gewährt den im Kanton tätigen, vom Bund anerkannten Krankenversicherungen Beiträge.
 
-##### Art. 33* [^art_33-1] <a id="art-33"></a>
+##### Art. 33* Spitäler und Heime <a id="art-33"></a>
 
-[^art_33-1]: S. Anhang 1 1.7.2007–32
+#### 1 Der Kanton gewährleistet den Betrieb eines Spitals mit Standort im Kanton Glarus (Kantonsspital). Das Gesetz regelt die vom Kantonsspital zu erbringenden Leistungen und die Rechtsform.
 
-#### Spitäler und Heime
+#### 2 Die Gemeinden sorgen für die stationäre Altersbetreuung.
 
-##### 1 Der Kanton führt ein Kantonsspital.
+#### 3 Sie können Alters- und Pflegeheime führen oder deren Führung an Dritte übertragen.
 
-##### 2 Die Gemeinden sorgen für die stationäre Altersbetreuung.
-
-##### 3 Sie können Alters- und Pflegeheime führen oder deren Führung an Dritte übertragen.
-
-##### 4 Das Gesetz regelt die Aufsicht.
+#### 4 Das Gesetz regelt die Aufsicht.
 
 ### Fünfter Abschnitt: Schutz der Familie
 
@@ -273,7 +265,11 @@ Kanton Glarus
 
 ##### 2 Die Privatschulen können aus öffentlichen Mitteln unterstützt werden.
 
-###### Art. 37 Öffentliche Aufgaben im Schulwesen <a id="art-37"></a>
+###### Art. 37[^art_37-1] <a id="art-37"></a>
+
+[^art_37-1]: S. Anhang 1
+
+#### Öffentliche Aufgaben im Schulwesen
 
 ##### 1 Das gesamte Schul- und Bildungswesen steht unter der Aufsicht des Kantons.
 
@@ -285,9 +281,17 @@ Kanton Glarus
 
 ##### 5 Er erleichtert die Ausbildung durch Stipendien und soziale Massnahmen.
 
-###### Art. 38 Kindergärten und Kinderhorte Der Kanton regelt die Führung der Kindergärten und Kinderhorte. <a id="art-38"></a>
+###### Art. 38[^art_38-1] <a id="art-38"></a>
 
-###### Art. 39 Sonderschulen und Erziehungsheime <a id="art-39"></a>
+[^art_38-1]: S. Anhang 1
+
+#### Kindergärten und Kinderhorte Der Kanton regelt die Führung der Kindergärten und Kinderhorte.
+
+##### Art. 39[^art_39-1] <a id="art-39"></a>
+
+[^art_39-1]: S. Anhang 1
+
+#### Sonderschulen und Erziehungsheime
 
 ##### 1 Geistig und körperlich behinderte Kinder erhalten unentgeltlich eine angemessene Erziehung und Ausbildung.
 
@@ -441,11 +445,11 @@ Kanton Glarus
 
 ##### 6 Ein Memorialsantrag kann jederzeit dem Regierungsrat eingereicht werden. Er kann bis zum Beschluss über die Erheblichkeit zurückgezogen werden.
 
-###### Art. 59 Behandlung der Memorialsanträge <a id="art-59"></a>
+###### Art. 59* Behandlung der Memorialsanträge <a id="art-59"></a>
 
 ##### 1 Der Regierungsrat übermittelt die eingereichten Memorialsanträge mit seiner Stellungnahme zu ihrer rechtlichen Zulässigkeit innert drei Monaten dem Landrat.
 
-##### 2 Der Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und beschliesst über deren Erheblichkeit; die zulässigen Anträge sind erheblich, wenn sie wenigstens zehn Stimmen auf sich vereinigen.
+##### 2 Der Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und beschliesst über deren Erheblichkeit; die zulässigen Anträge sind erheblich, wenn sie wenigstens zehn Stimmen auf sich vereinigen. Gegen die Entscheide des Landrates über die rechtliche Zulässigkeit besteht kein kantonales Rechtsmittel.
 
 ##### 3 Der Landrat legt die Memorialsanträge nach dem Beschluss über die Erheblichkeit spätestens der übernächsten Landsgemeinde vor.
 
@@ -619,27 +623,31 @@ Kanton Glarus
 
 ### Erster Abschnitt: Landrat
 
-#### Art. 82 Stellung und Aufgabe des Landrates <a id="art-82"></a>
+#### Art. 82* [^art_82-1] <a id="art-82"></a>
 
-#### 1 Der Landrat ist das Parlament des Kantons. Er zählt 80 Mitglieder.
+[^art_82-1]: Reduktion von 80 auf 60 Mitglieder erfolgt auf Amtsdauer 2010/14. 1.7. 2008–33
 
-#### 2 Er ist die oberste Aufsichtsbehörde des Kantons über Regierung, Verwaltung und Gerichte.
+#### Stellung und Aufgabe des Landrates
 
-#### 3 Er bereitet die Verfassungs- und Gesetzgebung und die übrigen Beschlüsse der Landsgemeinde vor.
+##### 1 Der Landrat ist das Parlament des Kantons. Er zählt 60 Mitglieder.
 
-#### 4 Er erlässt Verordnungen, Verwaltungs- und Finanzbeschlüsse und entscheidet über grundlegende oder allgemeinverbindliche Planungen.
+##### 2 Er ist die oberste Aufsichtsbehörde des Kantons über Regierung, Verwaltung und Gerichte.
 
-##### Art. 83* Landratsbüro Der Landrat wählt alljährlich aus seiner Mitte den Präsidenten, den Vizepräsidenten und die weiteren Mitglieder des Landratsbüros. <a id="art-83"></a>
+##### 3 Er bereitet die Verfassungs- und Gesetzgebung und die übrigen Beschlüsse der Landsgemeinde vor.
 
-##### Art. 84 Kommissionen und Fraktionen <a id="art-84"></a>
+##### 4 Er erlässt Verordnungen, Verwaltungs- und Finanzbeschlüsse und entscheidet über grundlegende oder allgemeinverbindliche Planungen.
 
-#### 1 Der Landrat kann zur Vorbereitung der Verhandlungen, zur Ausübung der Oberaufsicht oder für besondere Untersuchungen Kommissionen bilden.
+###### Art. 83* Landratsbüro Der Landrat wählt alljährlich aus seiner Mitte den Präsidenten, den Vizepräsidenten und die weiteren Mitglieder des Landratsbüros. <a id="art-83"></a>
 
-#### 2 Die Mitglieder des Landrates können sich zu Fraktionen zusammenschliessen.
+###### Art. 84 Kommissionen und Fraktionen <a id="art-84"></a>
 
-##### Art. 85 Sitzungen <a id="art-85"></a>
+##### 1 Der Landrat kann zur Vorbereitung der Verhandlungen, zur Ausübung der Oberaufsicht oder für besondere Untersuchungen Kommissionen bilden.
 
-#### 1 Der Landrat versammelt sich, sooft die Geschäfte es erfordern.
+##### 2 Die Mitglieder des Landrates können sich zu Fraktionen zusammenschliessen.
+
+###### Art. 85 Sitzungen <a id="art-85"></a>
+
+##### 1 Der Landrat versammelt sich, sooft die Geschäfte es erfordern.
 
 #### I A/1/1
 
@@ -683,7 +691,7 @@ Kanton Glarus
 
 #### I A/1/1
 
-#### c. die Oberaufsicht über den Regierungsrat, die kantonale Verwaltung und die Gerichte, insbesondere durch Prüfung und Genehmigung des Amtsberichts; d. Beschlüsse über grundlegende oder allgemeinverbindliche Pläne sowie über Richtlinien für die Planung kantonaler Bauten, Werke und Anstalten; e. die Erteilung von Konzessionen, soweit das Gesetz nichts anderes vorsieht; f. die Festlegung der Besoldungen und Taggelder sowie der Leistungen der Sozialversicherungen für die Behördenmitglieder und Angestellten des Kantons sowie für die Lehrpersonen des Kantons und der Gemeinden; g. der Entscheid von Kompetenzstreitigkeiten zwischen dem Regierungsrat und den Gerichten; h. das Recht der Begnadigung in den durch Gesetz vorgesehenen Fällen; i. die Anordnung kantonaler Truppenaufgebote, wenn die öffentliche Ordnung im Kanton gestört ist oder Gefahr von aussen droht; k. die Abnahme der Rechnungen und Geschäftsberichte der Glarner Kantonalbank und der Kantonalen Sachversicherung.
+#### c. die Oberaufsicht über den Regierungsrat, die kantonale Verwaltung und die Gerichte, insbesondere durch Prüfung und Genehmigung des Amtsberichts; d. Beschlüsse über grundlegende oder allgemeinverbindliche Pläne sowie über Richtlinien für die Planung kantonaler Bauten, Werke und Anstalten; e. die Erteilung von Konzessionen, soweit das Gesetz nichts anderes vorsieht; f. die Festlegung der Besoldungen und Taggelder sowie der Leistungen der Sozialversicherungen für die Behördenmitglieder und Angestellten des Kantons sowie für die Lehrpersonen des Kantons und der Gemeinden; g. der Entscheid von Kompetenzstreitigkeiten zwischen dem Regierungsrat und den Gerichten; h. das Recht der Begnadigung in den durch Gesetz vorgesehenen Fällen; i. die Anordnung kantonaler Truppenaufgebote, wenn die öffentliche Ordnung im Kanton gestört ist oder Gefahr von aussen droht; k. die Abnahme der Rechnungen und Geschäftsberichte der Kantonalen Sachversicherung.
 
 ##### Art. 92 Mitwirkung im Bund Der Landrat kann für den Kanton im Bund mitwirken, indem er insbesondere: a. eine Standesinitiative einreicht; b. zusammen mit andern Kantonen ein Standesreferendum ergreift; c. zusammen mit andern Kantonen die Einberufung der Bundesversammlung verlangt. <a id="art-92"></a>
 
@@ -807,9 +815,9 @@ Kanton Glarus
 
 ###### Art. 112* Obergericht Das Obergericht urteilt in Zivil- und Strafsachen als letzte, in Zivilsachen auch als einzige kantonale Instanz. Es besteht aus dem Präsidenten und sechs Mitgliedern. <a id="art-112"></a>
 
-###### Art. 113 Verwaltungsgericht <a id="art-113"></a>
+###### Art. 113* Verwaltungsgericht <a id="art-113"></a>
 
-##### 1 Das Verwaltungsgericht beurteilt verwaltungs- und andere öffentlich-rechtliche Streitigkeiten als erste oder als Beschwerdeinstanz. Es besteht aus dem Präsidenten und acht Richtern; der Präsident und je vier Richter bilden eine Kammer.
+##### 1 Das Verwaltungsgericht beurteilt verwaltungs- und andere öffentlich-rechtliche Streitigkeiten als erste oder als Beschwerdeinstanz. Es besteht aus dem Präsidenten sowie acht Richtern und bildet aus diesen zwei Kammern.
 
 ##### 2 Für besondere Verwaltungsstreitigkeiten können durch Gesetz verwaltungsunabhängige Rekurskommissionen eingesetzt werden.
 
@@ -859,7 +867,11 @@ Kanton Glarus
 
 #### I A/1/1
 
-##### Art. 118 Bestandes- und Grenzänderungen <a id="art-118"></a>
+##### Art. 118[^art_118-1] <a id="art-118"></a>
+
+[^art_118-1]: S. Anhang 1 1.7. 2008–33
+
+#### Bestandes- und Grenzänderungen
 
 ##### 1 Änderungen im Bestand der Gemeinden oder deren Grenzen müssen von den betroffenen Gemeinden beschlossen und vom Landrat genehmigt werden.
 
@@ -885,11 +897,13 @@ Kanton Glarus
 
 ###### Art. 121* Rechtsschutz <a id="art-121"></a>
 
-##### 1 Gegen letztinstanzliche Verfügungen, Beschlüsse und Erlasse von Organen der Gemeinden und Zweckverbände kann jeder, der ein eigenes schutzwürdiges Interesse hat, innert der gesetzlichen Frist beim Regierungsrat oder bei einem Departement Beschwerde erheben. Beide Parteien können den Beschwerdeentscheid nach Massgabe des Gesetzes an das Verwaltungsgericht weiterziehen.
-
-##### 2 In Wahl- und Abstimmungssachen ist jeder Stimmberechtigte unter Vorbehalt gesetzlicher Ausnahmen beschwerdeberechtigt.
+##### 1 Gegen letztinstanzliche Verfügungen, Beschlüsse und Erlasse von Organen der Gemeinden und Zweckverbände kann jeder, der ein eigenes schutzwürdiges Interesse hat, innert der gesetzlichen Frist beim Regie-
 
 #### I A/1/1
+
+#### rungsrat oder bei einem Departement Beschwerde erheben. Beide Parteien können den Beschwerdeentscheid nach Massgabe des Gesetzes an das Verwaltungsgericht weiterziehen.
+
+##### 2 In Wahl- und Abstimmungssachen ist jeder Stimmberechtigte unter Vorbehalt gesetzlicher Ausnahmen beschwerdeberechtigt.
 
 ### Zweiter Abschnitt: Gemeindearten
 
@@ -931,9 +945,11 @@ Kanton Glarus
 
 ##### 3 Der Tagwen richtet keinen Bürgernutzen aus, soweit damit nicht die Leistung eines Gemeindewerkes abgegolten wird.
 
-###### Art. 125[^art_125-1] <a id="art-125"></a>
+#### I A/1/1
 
-[^art_125-1]: S. Anhang 1
+##### Art. 125[^art_125-1] <a id="art-125"></a>
+
+[^art_125-1]: S. Anhang 1.7.2008–33
 
 #### Schulgemeinde
 
@@ -941,17 +957,11 @@ Kanton Glarus
 
 ##### 2 Sie besorgt alle Schulangelegenheiten der Gemeinde.
 
-#### I A/1/1
+###### Art. 126 ** . . . . . . <a id="art-126"></a>
 
-##### Art. 126 ** [^art_126-1] <a id="art-126"></a>
+###### Art. 126<sup>a</sup>* [^art_126-1] <a id="art-126a"></a>
 
-[^art_126-1]: S. Anhang 1 1.7.2007–32
-
-#### . . . . . .
-
-##### Art. 126<sup>a</sup>* [^art_126-2] <a id="art-126a"></a>
-
-[^art_126-2]: S. Anhang 1 1.7.2007–32
+[^art_126-1]: S. Anhang 1.7.2008–33
 
 #### Gegenseitige Unterstützungspflicht Das Gesetz regelt die gegenseitige Unterstützungspflicht von Tagwen, Orts- und Schulgemeinde.
 
@@ -967,7 +977,7 @@ Kanton Glarus
 
 #### Art. 128* [^art_128-1] <a id="art-128"></a>
 
-[^art_128-1]: S. Anhang 1 1.7.2007–32
+[^art_128-1]: S. Anhang 1.7.2008–33
 
 #### Gemeindeorgane
 
@@ -975,17 +985,21 @@ Kanton Glarus
 
 ##### 2 In der Ortsgemeinde bildet der Gemeinderat die Vorsteherschaft, in der Schulgemeinde der Schulrat und in der Kirchgemeinde der Kirchenrat.
 
-##### 3 Die Ortsgemeinde bestellt eine Vormundschaftsbehörde (Waisenamt), bestehend aus dem Präsidenten und mindestens vier Mitgliedern. Durch die Gemeindeordnung können die Aufgaben der Vormundschaftsbehörde dem Gemeinderat übertragen werden. Mehrere Gemeinden können eine gemeinsame Vormundschaftsbehörde einsetzen.
-
 #### I A/1/1
 
-##### Art. 129 Antragsrecht <a id="art-129"></a>
+##### 3 Die Gemeinden können ein Gemeindeparlament einführen. Es umfasst mindestens 20 Mitglieder und konstituiert sich im Rahmen von Gesetz und Gemeindeordnung selbst.
+
+###### Art. 129[^art_129-1] <a id="art-129"></a>
+
+[^art_129-1]: S. Anhang 1
+
+#### Antragsrecht
 
 ##### 1 Jeder Stimmberechtigte hat das Recht, der Vorsteherschaft jederzeit Anträge zuhanden der Gemeindeversammlung über Gegenstände einzureichen, die in deren Zuständigkeit fallen.
 
 ##### 2 Das Gesetz regelt die Zulässigkeit, die Form und das Verfahren der Behandlung der Anträge.
 
-###### Art. 130[^art_130-1] <a id="art-130"></a>
+###### Art. 130*[^art_130-1] <a id="art-130"></a>
 
 [^art_130-1]: S. Anhang 1
 
@@ -997,21 +1011,39 @@ Kanton Glarus
 
 ##### 3 Für bestimmte Angelegenheiten können Gesetz oder Gemeindeordnung die Urnenwahl oder Urnenabstimmung vorsehen. Die Gemeindeversammlung kann ausnahmsweise auch in andern Fällen die Urnenwahl oder die Urnenabstimmung beschliessen.
 
-##### 4 Der Gemeindepräsident und die Mitglieder des Gemeinderates der Ortsgemeinde werden an der Urne nach dem Mehrheitswahlverfahren gewählt.
+##### 4 Die Mitglieder des Gemeindeparlaments werden an der Urne nach dem Verhältniswahlverfahren gewählt; das Gesetz regelt die Wahlkreise.
 
-###### Art. 131* Befugnisse der Stimmberechtigten Die Stimmberechtigten sind insbesondere zuständig für: a. die Wahl des Präsidenten und der Mitglieder der Vorsteherschaft; b. die Wahl der Rechnungsrevisoren oder der Rechnungsprüfungskommission; c. die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten, soweit diese nicht der Vorsteherschaft übertragen ist; d. den Erlass der Gemeindeordnung; e. den Erlass der übrigen Gemeindevorschriften, soweit dieser nicht in bestimmten Angelegenheiten der Vorsteherschaft übertragen ist; f. die Festsetzung des Voranschlags; g. die Genehmigung der Gemeinderechnungen und der zugehörigen Berichte der Revisoren oder der Rechnungsprüfungskommission; <a id="art-131"></a>
+###### Art. 131*[^art_131-1] <a id="art-131"></a>
+
+[^art_131-1]: S. Anhang 1
+
+#### Befugnisse der Stimmberechtigten
+
+##### 1 Die Stimmberechtigten sind insbesondere zuständig für: a. die Wahl des Präsidenten und der Mitglieder der Vorsteherschaft; b. die Wahl der Rechnungsrevisoren oder der Rechnungsprüfungskommission; c. die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten, soweit diese nicht der Vorsteherschaft übertragen ist; d. den Erlass der Gemeindeordnung; e. den Erlass der übrigen Gemeindevorschriften, soweit dieser nicht in bestimmten Angelegenheiten der Vorsteherschaft übertragen ist; f. die Festsetzung des Voranschlags; g. die Genehmigung der Gemeinderechnungen und der zugehörigen Berichte der Revisoren oder der Rechnungsprüfungskommission;
 
 #### I A/1/1
 
 #### h. Ausgabenbeschlüsse und Beschlüsse über Erwerb, Veräusserung und Belastung von Grundstücken, soweit nach der Gemeindeordnung nicht die Vorsteherschaft zuständig ist; i. die Festsetzung des Gemeindesteuerfusses im Rahmen der kantonalen Steuergesetzgebung; k. Beschlüsse über die Vereinigung oder Auflösung der Gemeinde und über Grenzänderungen; l. Beschlüsse über die Mitgliedschaft in Zweckverbänden, über die Genehmigung und Änderung des Gründungsvertrags und des Organisationsstatuts sowie über den Abschluss weiterer Verträge; m. weitere ihnen von der Vorsteherschaft vorgelegte Beschlüsse.
 
-##### Art. 132* Stillschweigende Beschlussfassung Ein Beschluss der Gemeinde kann in dringlichen Fällen ausnahmsweise stillschweigend gefasst werden, wenn der einstimmig gefasste Beschluss der Vorsteherschaft öffentlich bekanntgegeben wird und wenn danach nicht innert 14 Tagen mindestens zehn Stimmberechtigte in Gemeinden mit weniger als 1000 Stimmberechtigten oder 20 Stimmberechtigte in grösseren Gemeinden verlangen, dass der Beschluss als Antrag der nächsten Gemeindeversammlung zur Abstimmung vorgelegt wird. <a id="art-132"></a>
+##### 2 In den Gemeinden mit Gemeindeparlament sind die Stimmberechtigten obligatorisch zuständig für: a. die Wahl der Mitglieder des Gemeindeparlaments; b. die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft; c. den Erlass der Gemeindeordnung; d. Beschlüsse nach Absatz 1 Buchstabe h im Rahmen der Gemeindeordnung sowie die Beschlüsse nach Absatz 1 Buchstaben i, k und l.
 
-##### Art. 133* Fakultatives Referendum <a id="art-133"></a>
+###### Art. 132*[^art_132-1] <a id="art-132"></a>
+
+[^art_132-1]: S. Anhang 1 1.7.2008–33
+
+#### Stillschweigende Beschlussfassung Ein Beschluss der Gemeinde kann in dringlichen Fällen ausnahmsweise stillschweigend gefasst werden, wenn der einstimmig gefasste Beschluss der Vorsteherschaft öffentlich bekanntgegeben wird und wenn danach nicht innert 14 Tagen mindestens zehn Stimmberechtigte in Gemeinden mit weniger als 1000 Stimmberechtigten oder 20 Stimmberechtigte in grösseren Gemeinden verlangen, dass der Beschluss als Antrag der nächsten Gemeindeversammlung zur Abstimmung vorgelegt wird.
+
+##### Art. 133*[^art_133-1] <a id="art-133"></a>
+
+[^art_133-1]: S. Anhang 1 1.7.2008–33
+
+#### Fakultatives Referendum
 
 ##### 1 Die Gemeinden können in der Gemeindeordnung vorsehen, dass die Vorsteherschaft zuständig ist für: a. bestimmte Gemeindeerlasse nach Artikel 131 Buchstabe e; b. Beschlüsse nach Artikel 131 Buchstabe h bis zu einem bestimmten Betrag; c. den Abschluss bestimmter Verträge nach Artikel 131 Buchstabe l.
 
 ##### 2 Diese Erlasse und Beschlüsse unterstehen dem fakultativen Referendum. Es ist zustande gekommen, wenn innert 14 Tagen nach deren Veröffentlichung mindestens ein Zehntel der Stimmberechtigten, jedoch mindestens zehn Stimmberechtigte, verlangen, dass der Erlass oder Beschluss der nächsten Gemeindeversammlung als Antrag zur Abstimmung vorgelegt wird.
+
+#### I A/1/1
 
 ### Vierter Abschnitt: Korporationen
 
@@ -1019,11 +1051,9 @@ Kanton Glarus
 
 #### 1 Die Errichtung neuer Korporationen und Änderungen im Bestand derselben bedürfen der Genehmigung des Regierungsrates oder eines Departements.
 
-#### I A/1/1
+#### 2 Die Korporationen können ihr Vermögen selbstständig verwalten und nutzen, soweit das Gesetz nichts anderes vorsieht.
 
-##### 2 Die Korporationen können ihr Vermögen selbstständig verwalten und nutzen, soweit das Gesetz nichts anderes vorsieht.
-
-##### 3 Sie stehen unter der Aufsicht des Regierungsrates.
+#### 3 Sie stehen unter der Aufsicht des Regierungsrates.
 
 ## Siebentes Kapitel: Kirche und Staat
 
@@ -1051,9 +1081,9 @@ Kanton Glarus
 
 ### 1 Die öffentlich-rechtlich anerkannten Kirchen und ihre Kirchgemeinden sind berechtigt, nach Gesetz Steuern zu erheben.
 
-### 2 Der Kanton und die Gemeinden können die überkonfessionellen öffentlichen Arbeiten der Kirchen mit Beiträgen unterstützen.
-
 ### I A/1/1
+
+#### 2 Der Kanton und die Gemeinden können die überkonfessionellen öffentlichen Arbeiten der Kirchen mit Beiträgen unterstützen.
 
 ## Achtes Kapitel: Revision der Kantonsverfassung
 
@@ -1191,7 +1221,7 @@ Kanton Glarus
 
 #### 3 Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-##### Art. 154 Änderung der Amtsdauer nach Artikel 78 Kantonsverfassung Das Gesetz kann Abweichungen von Artikel 78 (Amtsdauer und Wiederwahl) vorsehen, welche der Umsetzung und Einführung der am 7. Mai 2006 von der Landsgemeinde beschlossenen Gemeindestrukturreform dienen.  <a id="art-154"></a>
+##### Art. 154* Zuständigkeiten der neuen Vorsteherschaften Das Gesetz kann bestimmen, dass die vor Ende der Amtsdauer 2006/2010 gewählten Vorsteherschaften der drei am 1. Januar 2011 neu entstehenden Gemeinden bereits am 1. Juli 2010 in alle Rechte und Pflichten, Aufgaben und Zuständigkeiten der am 30. Juni 2010 ausscheidenden Gemeinde-, Tagwen- und Schulvorsteherschaften eintreten. <a id="art-154"></a>
 
 ##### Art. 155 Ausgleich der Vermögensverhältnisse, Finanzierungsbeschluss <a id="art-155"></a>
 
@@ -1213,7 +1243,13 @@ LG 7. Mai 2006 (SBE 10. Bd. Heft 1 S. 1)
 
 (B RR 12. Dezember 2006; gewährleistet: Ständerat 4. Juni 2007, Nationalrat 18. Juni 2007)
 
+LG 7. Mai 2006 (SBE 10. Bd. Heft 2 S. 111) (bereinigt Art. 20 Abs. 2, 3 (+), 4, 29 Abs. 1[^art_76-1], (33 Abs. 2 und 3), 52 Abs. 4, LR 28. Juni 2006) (117 Abs. 3 [+], 122, 123 (+), 124 (+), 125 (+), (126 [+])[^art_76-2], (126<sup>a</sup> [+]), (128 Abs. 2 und 3 [+][^art_76-3]), (130 Abs. 4), 145 Abs. 3 (+), neuer Titel, 147 (n), 148 (n), 149 (n), 150 (n), 151 (n), 152 (n), 153 (n), (154 [n]), 155 (n) in Kraft ab 1. Januar 2011; die Art. 153 und 155 in Kraft ab sofort (s. Anhang 1)
+
 LG 6. Mai 2007 (SBE 10. Bd. Heft 4 S. 236)
+
+[^art_76-1]: Orts- und Schulgemeinde vereinigt
+[^art_76-2]: Orts- und Schulgemeinde vereinigt
+[^art_76-3]: Orts- und Schulgemeinde vereinigt
 
 #### Art. 56 Abs.1, 57 Abs.1 Bst. a und Abs. 2 Bst. a, 58 Abs. 1, 74 Abs.1 <a id="art-56"></a>
 
@@ -1233,13 +1269,51 @@ LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 329)
 
 #### Art. 33 Abs. 2, 3 und 4 (n) in Kraft ab 1. Januar 2008 <a id="art-33"></a>
 
-1.7.2007–32
+LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 494)
+
+#### Art. 128 Abs. 3, 130 Abs. 4, 131 Abs. 2 (n), 154 in Kraft ab sofort. – <a id="art-128"></a>
+
+#### Art.118, 128 Abs.1, 129 Abs.1, 130 Abs. 1, 2, 5 (n) und 6 (n), 131 Abs.1 <a id="art-118"></a>
+
+Bst. a, b und g, 132, 133 in Kraft ab 1. Januar 2011; der RR kann einzelne Bestimmungen früher in Kraft setzen, soweit dies für die Umsetzung der Gemeindestrukturreform per 1. Januar 2011 erforderlich ist (s. Anhang 1).
+
+LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 511)
+
+#### Art. 59 Abs. 2, 113 Abs. 1 in Kraft ab 1. Januar 2009 <a id="art-59"></a>
+
+LG 4. Mai 2008 (SBE 10. Bd. Heft 5 S. 522)
+
+#### Art. 82 Abs. 1 in Kraft ab 1. Januar 2010; die Reduktion der Zahl der <a id="art-82"></a>
+
+Mitglieder des LR erfolgt auf Beginn der Amtsdauer 2010/2014. Änderungen LG 2008 gewährleistet: Ständerat 25. Mai 2009, Nationalrat 28. Mai 2009.
+
+LG 3. Mai 2009 (SBE 11. Bd. Heft 2 S. 144)
+
+#### Art. 37 Abs. 3 Bst. c, 38, 39 Abs. 2; Inkrafttreten: Art. 38 ab 1. Au- <a id="art-37"></a>
+
+gust 2011, die beiden anderen setzt der RR auf den Zeitpunkt der Neuregelung des innerkantonalen Finanzausgleichs in Kraft (s. Anhang 1)
+
+LG 3. Mai 2009 (SBE 11. Bd. Heft 3 S. 184)
+
+#### Art. 33 Abs. 1 in Kraft ab sofort <a id="art-33"></a>
+
+LG 3. Mai 2009 (SBE 11. Bd. Heft 3 S. 201)
+
+#### Art. 91 Bst. k in Kraft ab 1. Januar 2010 <a id="art-91"></a>
+
+LG 3. Mai 2009 (SBE 11. Bd. Heft 3 S. 211)
+
+#### Art. 52 Abs. 1 in Kraft ab 1. Januar 2011 (s. Anhang 1) <a id="art-52"></a>
+
+1\) Art. 29 Abs. 1, 126 und 128 Abs. 3 in Kraft ab 1. Januar 2008 (B LG 6. Mai 2007)
+
+1.7. 2009–34
 
 ### I A/1/1
 
 ### Anhang 1
 
-### Die Landsgemeinde beschloss am 7. Mai 2006 im Zusammenhang mit der Gemeindestrukturreform folgende vom Landrat am 28. Juni 2006 genehmigte Änderung der Kantonsverfassung. Die zu ändernden Artikel werden als Anhang geführt, weil sie erst am 1. Januar 2011 in Kraft treten werden, der Regierungsrat jedoch über die Kompetenz verfügt, einzelne Bestimmungen oder Gruppen von Bestimmungen auf einen früheren Zeitpunkt in Kraft zu setzen (Art. 147 Abs. 2 neu). Die neuen Artikel 147–155, Schluss- und Übergangsbestimmungen zu dieser Änderung, konnten hingegen bereits eingefügt werden, dies insbesondere weil Artikel 155 sofort – also am 7. Mai 2006 – in Kraft trat.
+### Die Landsgemeinde beschloss am 7. Mai 2006 im Zusammenhang mit der Gemeindestrukturreform folgende vom Landrat am 28. Juni 2006 genehmigte Änderung der Kantonsverfassung. Die zu ändernden Artikel werden als Anhang geführt, weil sie erst am 1. Januar 2011 in Kraft treten werden, der Regierungsrat jedoch über die Kompetenz verfügt, einzelne Bestimmungen oder Gruppen von Bestimmungen auf einen früheren Zeitpunkt in Kraft zu setzen (Art. 147 Abs. 2 neu). Die neuen Artikel 147–155, Schluss- und Übergangsbestimmungen zu dieser Änderung, konnten hingegen bereits eingefügt werden, dies insbesondere weil die Artikel 153 und 155 sofort – also am 7. Mai 2006 – in Kraft traten. Die von den Landsgemeinden 2008 und 2009 per 1. Januar 2011 beschlossenen Änderungen sind nicht speziell gekennzeichnet (s. Änderungen der Verfassung 2008 und 2009, S. 41).
 
 #### Art. 20 Abs. 2–4 <a id="art-20"></a>
 
@@ -1247,17 +1321,33 @@ LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 329)
 
 #### 4 Das Gesetz regelt Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts. 
 
-##### Art. 29 Abs. 1 <a id="art-29"></a>
+##### Art. 37 Abs. 3 Bst. c <a id="art-37"></a>
 
-#### 1 Die öffentliche Sozialhilfe und das Vormundschaftswesen sind Sache des Kantons. Die Gemeinden unterstützen den Kanton in der Wahrnehmung dieser Aufgaben, soweit dies für eine wirksame und kostengünstige Erfüllung dieser Aufgaben erforderlich ist.
+#### 3 (Der Kanton nimmt im Schulwesen insbesondere folgende Aufgaben wahr:) c. er fördert den ausserschulischen Musikunterricht.
 
-##### Art. 33 Abs. 2 und 3** . . . . . . <a id="art-33"></a>
+##### Art. 38 Kinderhorte Der Kanton regelt die Führung der Kinderhorte. <a id="art-38"></a>
 
-##### Art. 52 Abs. 4 <a id="art-52"></a>
+##### Art. 39 Abs. 2 <a id="art-39"></a>
+
+#### 2 Der Kanton untersützt oder führt Sonderschulen und Erziehungsheime.
+
+##### Art. 52 Abs. 1 <a id="art-52"></a>
+
+#### 1 Der Kanton, die Gemeinden und die andern öffentlich-rechtlichen Körperschaften müssen ihren Haushalt nach den Grundsätzen der Gesetzmässigkeit, des Haushaltgleichgewichts, der Sparsamkeit, der Dringlichkeit, der Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung, der Wirkungsorientierung, der Zielorientierung und des Verbots der Zweckbindung von Hauptsteuern, unter Vobehalt der kantonalen Bausteuer, führen.
+
+### I A/1/1
+
+#### Art. 52 Abs. 4 <a id="art-52"></a>
 
 #### 4 Der Kanton und die Gemeinden erstellen Finanzplanungen.
 
 ##### Art. 117 Abs. 3 Aufgehoben. <a id="art-117"></a>
+
+##### Art. 118 Bestandes- und Grenzänderungen <a id="art-118"></a>
+
+#### 1 Änderungen im Bestand der Gemeinden bedürfen der Zustimmung der betroffenen Stimmberechtigten und der Genehmigung durch die Landsgemeinde.
+
+#### 2 Bei Kirchgemeinden sowie bei Grenzänderungen genügt die Genehmigung durch den Landrat.
 
 ### Zweiter Abschnitt: Arten von Gemeinden
 
@@ -1265,35 +1355,57 @@ LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 329)
 
 #### 1 Die Gemeinde nimmt alle öffentlichen Aufgaben wahr, für die weder Bund noch Kanton noch die Kirchgemeinden zuständig sind (Einheitsgemeinden). 
 
-#### I A/1/1
+#### 2 Jede Gemeinde umfasst die in ihrem Gebiet wohnhaften Personen.
 
-##### 2 Jede Gemeinde umfasst die in ihrem Gebiet wohnhaften Personen.
+#### 3 Die Gemeinde besorgt insbesondere auch alle Schulangelegenheiten, soweit das Gesetz nichts anderes bestimmt. 
 
-##### 3 Die Gemeinde besorgt insbesondere auch alle Schulangelegenheiten, soweit das Gesetz nichts anderes bestimmt. 
+##### Art. 123 Tagwen Aufgehoben. <a id="art-123"></a>
 
-###### Art. 123 Tagwen Aufgehoben. <a id="art-123"></a>
+##### Art. 124 Aufgaben des Tagwens Aufgehoben. <a id="art-124"></a>
 
-###### Art. 124 Aufgaben des Tagwens Aufgehoben. <a id="art-124"></a>
-
-###### Art. 125 Schulgemeinde Aufgehoben. <a id="art-125"></a>
-
-###### Art. 126[^art_126-3] <a id="art-126"></a>
-
-[^art_126-3]: Bereits per 1. Januar 2008 in Kraft getreten (Kantonalisierung Sozial- und Vormundschaftswesen) 1.7.2007–32
-
-#### Fürsorgegemeinde Aufgehoben.
+##### Art. 125 Schulgemeinde Aufgehoben. <a id="art-125"></a>
 
 ##### Art. 126<sup>a</sup> Gegenseitige Unterstützungspflicht Aufgehoben. <a id="art-126a"></a>
 
-##### Art. 128 Abs. 2 <a id="art-128"></a>
+#### I A/1/1
 
-##### 2 In der Gemeinde bildet der Gemeinderat die Vorsteherschaft, in der Kirchgemeinde der Kirchenrat. Abs. 3 aufgehoben.[^2_in_der_gemeinde_bildet_der_gemeinderat-1]
+##### Art. 128 <a id="art-128"></a>
 
-[^2_in_der_gemeinde_bildet_der_gemeinderat-1]: Bereits per 1. Januar 2008 in Kraft getreten (Kantonalisierung Sozial- und Vormundschaftswesen) 1.7.2007–32
+##### 1 Notwendige Gemeindeorgane sind. a. die Stimmberechtigten; b. die Vorsteherschaft; c. die Geschäftsprüfungskommission der Gemeinde respektive ein Rechnungsprüfungsorgan einer Kirchgemeinde.
 
-###### Art. 130 Abs. 4 <a id="art-130"></a>
+##### 2 In der Gemeinde bildet der Gemeinderat die Vorsteherschaft, in der Kirchgemeinde der Kirchenrat.
 
-##### 4 Der Gemeindepräsident und die Mitglieder des Gemeinderates werden an der Urne nach dem Mehrheitswahlverfahren gewählt.
+###### Art. 129 Abs. 1 <a id="art-129"></a>
+
+##### 1 Jeder Stimmberechtigte hat das Recht, der Vorsteherschaft jederzeit Anträge zuhanden der Stimmberechtigten einzureichen über Gegenstände, die in deren Zuständigkeit fallen.
+
+###### Art. 130 Abs. 1, 2, 5 und 6 <a id="art-130"></a>
+
+##### 1 Die Stimmberechtigten üben das Stimmrecht grundsätzlich an der Gemeindeversammlung aus; diese tritt nach Bedarf, jährlich aber mindestens einmal, zusammen.
+
+##### 2 Eine ausserordentliche Gemeindeversammlung findet statt, wenn die Vorsteherschaft es beschliesst, wenn es von der im Gesetz bezeichneten Anzahl Stimmberechtigten unter Angabe der zu behandelnden Geschäfte verlangt wird oder wenn der Regierungsrat eine solche anordnet.
+
+##### 5 Der Gemeindepräsident sowie die Mitglieder des Gemeinderates werden an der Urne nach dem Mehrheitswahlverfahren gewählt.
+
+##### 6 Das Gesetz legt die Zuständigkeiten und die Wahlverfahren für die übrigen Wahlen fest.
+
+###### Art. 131 Abs. 1 Bst. a, b, g <a id="art-131"></a>
+
+##### 1 (Die Stimmberechtigten sind insbesondere zuständig für:) a. die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft; b. die Wahl des Präsidenten sowie der Mitglieder der Geschäftsprüfungskommission oder die Wahl des Rechnungsprüfungsorgans; g. die Genehmigung der Gemeinderechnungen und der zugehörigen Berichte der Geschäftsprüfungskommission respektive des Rechnungsprüfungsorgans.
+
+###### Art. 132 Dringliche Beschlussfassung Ein in die Zuständigkeit der Stimmberechtigten fallender Beschluss der Gemeinde kann in dringlichen Fällen ausnahmsweise stillschweigend gefasst werden, wenn der einstimmig gefasste Beschluss der Vorsteherschaft oder der mit absoluter Mehrheit gefasste Beschluss des Gemeinde- <a id="art-132"></a>
+
+#### I A/1/1
+
+#### parlaments öffentlich kundgemacht wird und wenn danach nicht die vom Gesetz bezeichnete Anzahl Stimmberechtigte innert Frist verlangt, dass der Beschluss als Antrag an die nächste Gemeindeversammlung oder die nächste Urnenabstimmung gelangt.
+
+##### Art. 133 Fakultatives Referendum <a id="art-133"></a>
+
+##### 1 Gemeinden mit Gemeindeversammlung können in der Gemeindeordnung vorsehen, dass die Vorsteherschaft zuständig ist für: a. bestimmte Gemeindeerlasse nach Artikel 131 Absatz 1 Buchstabe e; b. Beschlüsse nach Artikel 131 Absatz 1 Buchstabe h bis zu einem bestimmten Betrag; c. den Abschluss bestimmter Verträge nach Artikel 131 Absatz 1 Buchstabe l.
+
+##### 2 Diese Erlasse und Beschlüsse unterstehen dem fakultativen Referendum; das Gesetz regelt Fristen und Quoren. 
+
+##### 3 Gemeinden mit Gemeindeparlament bezeichnen in der Gemeindeordnung die Erlasse und Beschlüsse des Gemeindeparlaments, die dem fakultativen Referendum unterliegen oder die vom Gemeindeparlament den Stimmberechtigten zur Abstimmung vorgelegt werden.
 
 ###### Art. 145 Abs. 3 Aufgehoben. <a id="art-145"></a>
 

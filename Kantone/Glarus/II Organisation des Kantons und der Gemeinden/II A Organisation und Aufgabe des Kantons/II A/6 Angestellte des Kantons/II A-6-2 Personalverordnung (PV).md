@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2007-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -175,7 +175,7 @@ Kanton Glarus
 
 ### 4 Eine allfällige Entschädigung entspricht dem Stundenansatz der Einreihung gemäss Besoldungsverordnung[^4_eine_allfällige_entschädigung_entspric-1] (ohne Zuschlag); es kann auch eine
 
-[^4_eine_allfällige_entschädigung_entspric-1]: GS II C/2/1, ab 1. Januar 2008 Lohnverordnung, GS II C/1/1 1.7. 2008–33
+[^4_eine_allfällige_entschädigung_entspric-1]: GS II C/2/1, ab 1. Januar 2008 Lohnverordnung, GS II C/1/1 7.1. 2010–35
 
 ## Pauschalvergütung beschlossen werden.
 
@@ -185,13 +185,15 @@ Kanton Glarus
 
 ## IV. Zusätzliche Entschädigungen, Spesen
 
-### Art. 16 Grundsatz <a id="art-16"></a>
+### Art. 16* Grundsatz <a id="art-16"></a>
 
 ### 1 Bei dienstlichen Verrichtungen haben Mitarbeiterinnen und Mitarbeiter Anspruch auf Entschädigung der effektiven Reise-, Verpflegungs- und Übernachtungsspesen sowie auf Ersatz weiterer geschäftlich begründeter Auslagen.
 
 ### 2 Die Auslagen müssen grundsätzlich nachgewiesen werden; eine Vergütung kann nur geltend gemacht werden, wenn Kosten angefallen sind.
 
-### 3 Aus Gründen der Praktikabilität und des administrativen Aufwandes können Verpflegungskosten pauschal vergütet werden.
+### 3 Auslagen mit überwiegend nicht dienstlichem Charakter, wie Kosten für Geschenke (z. B. Geburtstag), Pausenverpflegung (z. B. Kaffee) und dergleichen, können nicht geltend gemacht werden.
+
+### 4 Aus Gründen der Praktikabilität und des administrativen Aufwandes können Verpflegungskosten pauschal vergütet werden.
 
 #### Art. 17 Verpflegungspauschale Für jede auswärts eingenommene Hauptmahlzeit (Mittag- und/oder Nachtessen) kann eine Verpflegungspauschale von 25 Franken geltend gemacht werden. <a id="art-17"></a>
 
@@ -209,9 +211,9 @@ Kanton Glarus
 
 #### Art. 19 Übernachtung Für Übernachtungen inklusive Morgenessen werden die effektiven Auslagen vergütet, soweit sich diese in angemessenem Rahmen halten. <a id="art-19"></a>
 
-#### Art. 20 Auslandreise Bei Reisen ins Ausland können die tatsächlichen Auslagen verrechnet werden, sofern nicht ein besonderer Tagesansatz festgelegt wird. <a id="art-20"></a>
-
 ## II A/6/2
+
+### Art. 20 Auslandreise Bei Reisen ins Ausland können die tatsächlichen Auslagen verrechnet werden, sofern nicht ein besonderer Tagesansatz festgelegt wird. <a id="art-20"></a>
 
 ### Art. 21 Spesenrechnung Die Spesenrechnungen sind vierteljährlich auf einem besonderen Formular dem Personaldienst einzureichen. <a id="art-21"></a>
 
@@ -233,11 +235,11 @@ Kanton Glarus
 
 ### 2 Bei Mitarbeiterinnen oder Mitarbeitern, die infolge Krankheit oder Unfalls ihre Stelle nicht antreten können, wird der volle Lohn bis auf die Dauer eines Monats ausgerichtet.
 
-### 3 Bei wechselndem Beschäftigungsgrad ist für die Berechnung der in den letzten sechs Monaten bezogene Lohn massgebend.
-
 ## II A/6/2
 
-### Art. 24 Lohnfortzahlung bei Mutterschaft  <a id="art-24"></a>
+### 3 Bei wechselndem Beschäftigungsgrad ist für die Berechnung der in den letzten sechs Monaten bezogene Lohn massgebend.
+
+#### Art. 24 Lohnfortzahlung bei Mutterschaft  <a id="art-24"></a>
 
 ### 1 Bei Mutterschaft wird, sofern das Arbeitsverhältnis bei der Niederkunft noch besteht und solange es andauert, ab der Niederkunft folgender bezahlter Urlaub gewährt: a. vom ersten bis zum Ende des zwölften Dienstmonats zehn Wochen; b. ab dem zweiten Dienstjahr 14 Wochen.
 
