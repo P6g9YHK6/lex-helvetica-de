@@ -3,7 +3,7 @@ canton: "LU"
 nr: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/950"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2001-12-11"
 in_force_since: "2004-07-01"
@@ -12,18 +12,18 @@ source_format: "pdf"
 
 # Nr. 950 Verordnung zum Bundesgesetz über das Messwesen 
 
-## vom 11. Dezember 2001* (Stand 1. Januar 2009)
+## vom 11. Dezember 2001* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^vom_11_dezember_2001_stand_1_januar_2009-1], auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006[^vom_11_dezember_2001_stand_1_januar_2009-2] und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005 [^vom_11_dezember_2001_stand_1_januar_2009-3],[^vom_11_dezember_2001_stand_1_januar_2009-4] auf Antrag des Sicherheitsdepartementes,
+gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^vom_11_dezember_2001_stand_1_januar_2010-1], auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006[^vom_11_dezember_2001_stand_1_januar_2010-2] und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005 [^vom_11_dezember_2001_stand_1_januar_2010-3],[^vom_11_dezember_2001_stand_1_januar_2010-4] auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2001_stand_1_januar_2009-1]: SR 941.20
-[^vom_11_dezember_2001_stand_1_januar_2009-2]: SR 941.292
-[^vom_11_dezember_2001_stand_1_januar_2009-3]: SR 941.298.1
-[^vom_11_dezember_2001_stand_1_januar_2009-4]: Fassung des Ingresses gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472). 
+[^vom_11_dezember_2001_stand_1_januar_2010-1]: SR 941.20
+[^vom_11_dezember_2001_stand_1_januar_2010-2]: SR 941.292
+[^vom_11_dezember_2001_stand_1_januar_2010-3]: SR 941.298.1
+[^vom_11_dezember_2001_stand_1_januar_2010-4]: Fassung des Ingresses gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472). 
 
 ## I. Organisation
 
@@ -47,9 +47,7 @@ Eichkreise
 
 ### § 3 <a id="art-3"></a>
 
-Aufsicht Die Kantonspolizei[^art_3-1] übt die Aufsicht und die Kontrolle über das Messwesen aus.
-
-[^art_3-1]: Gemäss Änderung vom 11. Juni 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt. 
+Aufsicht Die Luzerner Polizei übt die Aufsicht und die Kontrolle über das Messwesen aus.
 
 ## II. Öffentliche Wiegegeräte
 
@@ -144,9 +142,9 @@ a. Transport der Messmittel zur Eichung von Wiegegeräten
 | – für die Gefässbenützung 1500 l, je Zähler | Fr. | 150.– |
 | – für den Prüfmitteltransport je Zähler | Fr. | 100.– |
 
-- Für den Prüfmitteltransport bei Sammeleichun-
+- Für den Prüfmitteltransport bei Sammeleichungen,
 
-| gen, je Zähler | Fr. | 50.– |
+| je Zähler | Fr. | 50.– |
 |---|---|---|
 | f. | Eichung von Abgasprüfgeräten |
 | – Mitführen der Messmittel | Fr. | 35.– |
@@ -207,12 +205,18 @@ Amt Sursee: ohne die Gemeinden Buttisholz, Grosswangen, Mauensee, Neuenkirch, No
 
 Eichung der Durchlaufzähler für Lebensmittel im ganzen Kanton
 
-Eichkreis LU+3:
+Eichkreis LU+3:<sup>12</sup>
 
-Amt Entlebuch: alle Gemeinden Amt Luzern: Gemeinden Horw, Kriens, Littau, Malters und Schwarzenberg Amt Hochdorf: Gemeinde Emmen
+Amt Entlebuch: alle Gemeinden Amt Luzern: Gemeinden Horw, Kriens, Malters und Schwarzenberg sowie Ortsteil Littau der Gemeinde Luzern Amt Hochdorf: Gemeinde Emmen
 
-Eichkreis LU+4:
+Eichkreis LU+4:<sup>13</sup>
 
-Amt Hochdorf: ohne die Gemeinde Emmen Amt Luzern: ohne die Gemeinden Horw, Kriens, Littau, Malters und Schwarzenberg Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
+Amt Hochdorf: ohne die Gemeinde Emmen Amt Luzern: ohne die Gemeinden Horw, Kriens, Malters und Schwarzenberg und ohne den Ortsteil Littau der Gemeinde Luzern
+
+Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
 
 <sup>11</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).</sup>
+
+<sup>12</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).</sup>
+
+<sup>13</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).</sup>
