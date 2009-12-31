@@ -3,7 +3,7 @@ canton: "LU"
 nr: "371"
 title: "Verordnung über den Bevölkerungsschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/371"
-version_date: "2008-05-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2008-04-08"
 in_force_since: "2008-05-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 371 Verordnung über den Bevölkerungsschutz 
 
-## vom 8. April 2008* (Stand 1. Mai 2008)
+## vom 8. April 2008 * (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 3, 5 Absätze 1 und 3, 6, 8 Absatz 1, 10 und 13 des Gesetzes über den Bevölkerungsschutz vom 19. Juni 2007[^vom_8_april_2008_stand_1_mai_2008-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 3, 5 Absätze 1 und 3, 6, 8 Absatz 1, 10 und 13 des Gesetzes über den Bevölkerungsschutz vom 19. Juni 2007[^vom_8_april_2008_stand_1_januar_2010-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_8_april_2008_stand_1_mai_2008-1]: SRL Nr. 370. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_8_april_2008_stand_1_januar_2010-1]: SRL Nr. 370. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Zuständigkeiten
 
@@ -30,11 +30,13 @@ Justiz- und Sicherheitsdepartement Das Justiz- und Sicherheitsdepartement vollzi
 
 ### § 2 Führung durch den Kanton <a id="art-2"></a>
 
-<sup>1</sup> Bei den folgenden Ereignissen liegt die Führungsverantwortung beim Kanton. Für die fachliche Führung ist zuständig bei a. Epidemien und Seuchen das Gesundheits- und Sozialdepartement, b. Flüchtlingsströmen das Gesundheits- und Sozialdepartement, c. Verkehrsereignissen die Kantonspolizei, d. Terror und Extremismus die Kantonspolizei, e. Unfällen mit Flugobjekten die Kantonspolizei, f. Trockenheit und Wassermangel die Dienststelle Umwelt und Energie.
+<sup>1</sup> Bei den folgenden Ereignissen liegt die Führungsverantwortung beim Kanton. Für die fachliche Führung ist zuständig bei a. Epidemien und Seuchen das Gesundheits- und Sozialdepartement, b. Flüchtlingsströmen das Gesundheits- und Sozialdepartement, c. Verkehrsereignissen die Luzerner Polizei[^art_2-1] , d. Terror und Extremismus die Luzerner Polizei, e. Unfällen mit Flugobjekten die Luzerner Polizei, f. Trockenheit und Wassermangel die Dienststelle Umwelt und Energie. 2
 
-<sup>2</sup> In allen Fällen unterstützen die Gemeinden den Kanton. 2
+<sup>2</sup> In allen Fällen unterstützen die Gemeinden den Kanton.
 
 <sup>3</sup> Die fachliche Führungsinstanz gemäss Absatz 1 und der kantonale Führungsstab vereinbaren, zu welchem Zeitpunkt die Zuständigkeit auf den kantonalen Führungsstab übergeht. Kommt keine Einigung zustande, entscheidet der Regierungsrat.
+
+[^art_2-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
 ### § 3 Leistungsaufträge <a id="art-3"></a>
 
@@ -58,11 +60,11 @@ Justiz- und Sicherheitsdepartement Das Justiz- und Sicherheitsdepartement vollzi
 
 ### § 5 <a id="art-5"></a>
 
-Kernstab Im Kernstab sind mindestens folgende Fachbereiche vertreten: a. Polizei, b. Feuerwehr, c. koordinierter Sanitätsdienst, d. Zivilschutz, e. Naturgefahren, f. Information, g. Vertretung des Justiz- und Sicherheitsdepartementes, h. kantonaler Territorialverbindungsstab.
+Kernstab Im Kernstab sind mindestens folgende Fachbereiche vertreten: a. Polizei, b. Feuerwehr, c. koordinierter Sanitätsdienst, d. Zivilschutz, e. Naturgefahren, f. Information, g. Vertretung des Justiz- und Sicherheitsdepartementes, h. kantonaler Territorialverbindungsstab. 3
 
 ### § 6 Weitere Fachpersonen <a id="art-6"></a>
 
-<sup>1</sup> Es können bei Bedarf weitere Fachpersonen aus kantonalen oder kommunalen Verwaltungen oder aus der Privatwirtschaft hinzugezogen werden. 3
+<sup>1</sup> Es können bei Bedarf weitere Fachpersonen aus kantonalen oder kommunalen Verwaltungen oder aus der Privatwirtschaft hinzugezogen werden.
 
 <sup>2</sup> Das Justiz- und Sicherheitsdepartement bestimmt die Fachbereiche und die dafür verantwortlichen Fachpersonen im Einvernehmen mit den zuständigen Departementen.
 
@@ -90,11 +92,11 @@ Kernstab Im Kernstab sind mindestens folgende Fachbereiche vertreten: a. Polizei
 
 ### § 8 Chef oder Chefin Bevölkerungsschutz <a id="art-8"></a>
 
-<sup>1</sup> Jede Gemeinde bestimmt einen Chef oder eine Chefin Bevölkerungsschutz.
+<sup>1</sup> Jede Gemeinde bestimmt einen Chef oder eine Chefin Bevölkerungsschutz. 4
 
 <sup>2</sup> Der Chef oder die Chefin Bevölkerungsschutz hat die Aufgabe, die Partnerorganisationen des Bevölkerungsschutzes und die Vorbereitungen auf Katastrophen und Notlagen zu koordinieren.
 
-<sup>3</sup> Er oder sie wird vom kantonalen Führungsstab unterstützt und arbeitet im Ereignisfall eng mit diesem zusammen. 4
+<sup>3</sup> Er oder sie wird vom kantonalen Führungsstab unterstützt und arbeitet im Ereignisfall eng mit diesem zusammen.
 
 <sup>4</sup> Der Stabschef oder die Stabschefin des kantonalen Führungsstabes ist für die Ausbildung der Chefinnen und Chefs Bevölkerungsschutz der Gemeinden verantwortlich.
 
