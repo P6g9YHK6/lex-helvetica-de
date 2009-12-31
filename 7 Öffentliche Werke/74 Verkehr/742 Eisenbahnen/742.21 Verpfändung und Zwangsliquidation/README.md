@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [742.211](742.211%20Bundesgesetz%20%C3%BCber%20Verpf%C3%A4ndung%20und%20Zwangsliquidation%20von%20Eisenbahn%E2%80%A6%20%28VZEG%29.md) | Bundesgesetz vom 25. September 1917 über Verpfändung und Zwangsliquidation von Eisenbahn- und Schifffahrtsunternehmungen | VZEG | 1918-01-15 | 2003-02-01 ([AS 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
+| [742.211](742.211%20Bundesgesetz%20%C3%BCber%20Verpf%C3%A4ndung%20und%20Zwangsliquidation%20von%20Eisenbahn%E2%80%A6%20%28VZEG%29.md) | Bundesgesetz vom 25. September 1917 über Verpfändung und Zwangsliquidation von Eisenbahn- und Schifffahrtsunternehmungen | VZEG | 1918-01-15 | 2010-01-01 ([AS 2009 5597](https://fedlex.data.admin.ch/eli/oc/2009/679)) |
 | [742.211.1](742.211.1%20Verordnung%20%C3%BCber%20das%20Pfandbuch%20betreffend%20Eisenbahn-%20und%20Schifffahrtsunternehmen.md) | Verordnung vom 11. Januar 1918 über das Pfandbuch betreffend Eisenbahn- und Schifffahrtsunternehmen |  | 1918-01-15 | 2000-01-01 ([AS 2000 243](https://fedlex.data.admin.ch/eli/oc/2000/44)) |
