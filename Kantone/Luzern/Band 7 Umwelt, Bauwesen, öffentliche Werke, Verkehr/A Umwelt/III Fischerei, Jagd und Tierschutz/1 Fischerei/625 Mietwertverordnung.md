@@ -3,65 +3,29 @@ canton: "LU"
 nr: "625"
 title: "Mietwertverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/9789"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-SRL-Nummer 625
+# Nr. 625 Mietwertverordnung 
 
-Titel Mietwertverordnung
-
-Abkürzung
-
-Datum 31. Oktober 2000
-
-Inkrafttreten 1. Januar 2001
-
-Fundstelle G 2000 335
-
-# Tabelle (18KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (90KB) |
-|---|---|---|
-
-## Anhang 1 (46KB) Anhang 2 (39KB)
-
-Hinweise Erlass ändert per 1. Januar 2010 Tabelle der Änderungen der Mietwertverordnung vom 31. Oktober 2000 (G 2000 335)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 27. 11. 01 | — | G 2001 378 | Anhänge 1 und 2 | geändert |
-| 2. | Änderung | 14. 12. 04 | — | G 2004 623 | § 1, Anhänge 1 und 2 | geändert |
-| 3. | Änderung | 13. 12. 05 | — | G 2005 489 | Anhänge 1 und 2 | geändert |
-| 4. | Änderung | 12. 12. 06 | — | G 2006 391 | Anhänge 1 und 2 | geändert |
-| 5. | Änderung | 11. 12. 07 | — | G 2007 530 | Anhänge 1 und 2 | geändert |
-| 6. | Änderung | 9. 12. 08 | — | G 2008 433 | Anhänge 1 und 2 | geändert |
-
-## SRL Nr. 625
-
-## Mietwertverordnung
-
-## vom 31. Oktober 2000*
+## vom 31. Oktober 2000* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 28 Absätze 1b sowie 2–4 des Steuergesetzes vom 22. November 1999[^vom_31_oktober_2000-1], auf Antrag des Finanzdepartementes,
+gestützt auf § 28 Absätze 1b sowie 2–4 des Steuergesetzes vom 22. November 1999[^vom_31_oktober_2000_stand_1_januar_2010-1] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_31_oktober_2000-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_31_oktober_2000_stand_1_januar_2010-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Berechnung des Mietwertes
 
 ### § 1 Ordentliche Bemessung <a id="art-1"></a>
 
-<sup>1</sup> Der steuerbare Mietwert von selbstgenutzten nichtlandwirtschaftlichen Liegenschaften bemisst sich nach den gemäss Anhang 1 dieser Verordnung festgelegten Prozenten des Mietwertes, der dem letzten rechtskräftigen und von Grund auf neu ermittelten Katasterwert gemäss Schatzungsgesetz vom 27. Juni 1961[^art_1-1] zugrunde liegt.
+<sup>1</sup> Der steuerbare Mietwert von selbstgenutzten nichtlandwirtschaftlichen Liegenschaften bemisst sich nach den gemäss Anhang 1 dieser Verordnung festgelegten Prozenten des Mietwertes, der dem letzten rechtskräftigen und von Grund auf neu ermittelten Katasterwert gemäss Schatzungsgesetz vom 27. Juni 1961[^art_1-1]  zugrunde liegt.
 
 <sup>2</sup> Der steuerbare Mietwert von selbstgenutzten Betriebswohnungen selbstbewirtschafteter landwirtschaftlicher Gewerbe bemisst sich nach den gemäss Anhang 2 dieser Verordnung festgelegten Bestimmungen.[^art_1-2]
 
@@ -90,289 +54,293 @@ a. Steuerpflichtige glaubhaft machen, dass der nach § 1 berechnete Mietwert 70 
 
 ## II. Schlussbestimmungen
 
-### § 4 Aufhebung eines Erlasses <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
-Die Verordnung über den steuerbaren Mietwert von selbstgenutzten Liegenschaften ab Steuerperiode 1995/96 (Eigenmietwertverordnung) vom 25. November 1994[^art_4-1] wird aufgehoben. 3
+Aufhebung eines Erlasses Die Verordnung über den steuerbaren Mietwert von selbstgenutzten Liegenschaften ab Steuerperiode 1995/96 (Eigenmietwertverordnung) vom 25. November 1994[^art_4-1]  wird aufgehoben. 3
 
 [^art_4-1]: G 1994 445 (SRL Nr. 625)
 
-### 1998 oder später aktueller Mietwert in % des amtlich geschätzten Wertes
+### Gruppe
 
-### 1998 oder später aktueller Mietwert in % des amtlich geschätzten Wertes
+### 118,5 115,5 113,5 115,7 116,0 110,4 108,4 106,6 104,7 100,0
 
-### aktueller Mietwert in % des amtlich geschätzten Wertes
+### 109,9 116,7 110,7 110,9 107,0 108,8 105,2 106,9 102,4 104,9 100,0 100,0
 
-### 1998 oder später aktueller Mietwert in % des amtlich geschätzten Wertes
+### zwischen 1985 und 1999 2000 oder später aktueller Mietwert in % aktueller Mietwert in % des amtlich geschätzten des amtlich geschätzten Wertes Wertes 146,3 126,1 116,4 114,2 113,1 110,3 118,6 107,0 115,5 107,2 113,5 109,0 115,7 108,7 116,0 109,6 110,4 106,2 108,4 104,6 106,6 102,2 104,7 100,0 100,0
 
-### aktueller Mietwert in % des amtlich geschätzten Wertes
+### 119,9 112,9 110,4 108,1 105,8 100,0
+
+### 122,3 119,2 117,3 119,3 119,5 112,7 110,2 108,0 105,7 100,0
+
+### 123,6 120,3 118,6 120,4 120,6 113,4 110,8 108,4 106,0 100,0
+
+### 111,9 121,3 112,6 113,9 108,2 111,2 106,0 108,7 102,8 106,2 100,0 100,0
+
+### zwischen 1985 und 1999 2000 oder später aktueller Mietwert in % aktueller Mietwert in % des amtlich geschätzten des amtlich geschätzten Wertes Wertes 150,4 129,7 119,6 117,4 116,3 113,4 120,6 110,1 117,4 110,2 115,6 111,8 117,6 111,5 117,8 112,2 111,6 107,9 109,3 105,9 107,3 102,8 105,2 100,0 100,0
 
 ### Gemeinden Gruppe 4
 
-#### § 5 Inkrafttreten <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
-Die Verordnung tritt am 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
+Inkrafttreten Die Verordnung tritt am 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 31. Oktober 2000
 
-Im Namen des Regierungsrates Der Schultheiss: Max Pfister Der Staatsschreiber: Viktor Baumeler Anhang 1 [^art_5-1]
+Im Namen des Regierungsrates Der Schultheiss: Max Pfister Der Staatsschreiber: Viktor Baumeler 4
+
+Anhang 1[^art_5-1]
 
 Zuordnung der Gemeinden zu den Gemeindegruppen 1 bis 9
 
-| Gruppe | Gruppe | Gruppe | | | |
-|---|---|---|---|---|---|
-| Adligenswil | [^art_5-2] | Gunzwil | [^art_5-3] | Rain | [^art_5-4] |
-| Aesch | [^art_5-5] | Hämikon | [^art_5-6] | Reiden | [^art_5-7] |
-| Alberswil | [^art_5-8] | Retschwil | [^art_5-9] |
-| Altbüron | [^art_5-10] | Hasle | [^art_5-11] | Rickenbach | [^art_5-12] |
-| Altishofen | [^art_5-13] | Hergiswil | 7 | Roggliswil | [^art_5-14] |
-| Hildisrieden | [^art_5-15] |
-| Altwis | [^art_5-16] | Hitzkirch | [^art_5-17] | Römerswil | [^art_5-18] |
-| Ballwil | [^art_5-19] | Hochdorf | [^art_5-20] | Romoos | 7 |
-| Beromünster | [^art_5-21] | Root | [^art_5-22] |
-| Buchrain | [^art_5-23] | Hohenrain | [^art_5-24] | Rothenburg | [^art_5-25] |
-| Büron | [^art_5-26] | Honau | [^art_5-27] | Ruswil | [^art_5-28] |
-| Horw | [^art_5-29] |
-| Buttisholz | [^art_5-30] | Inwil | [^art_5-31] | Schenkon | [^art_5-32] |
-| Dagmersellen 5 | Knutwil | [^art_5-33] | Schlierbach | [^art_5-34] |
-| Dierikon | [^art_5-35] | Schongau | 7 |
-| Doppleschwand 6 | Kriens | [^art_5-36] | Schötz | [^art_5-37] |
-| Ebersecken | 7 | Littau | [^art_5-38] | Schüpfheim | [^art_5-39] |
-| Luthern | 7 |
-| Ebikon | [^art_5-40] | Luzern | [^art_5-41] | Schwarzenberg 6 |
-| Egolzwil | [^art_5-42] | Malters | [^art_5-43] | Sempach | [^art_5-44] |
-| Eich | [^art_5-45] | Sulz | [^art_5-46] |
-| Emmen | [^art_5-47] | Marbach | 7 | Sursee | [^art_5-48] |
-| Entlebuch | [^art_5-49] | Mauensee | [^art_5-50] | Triengen | [^art_5-51] |
-| Meggen | 9 |
-| Ermensee | [^art_5-52] | Meierskappel | [^art_5-53] | Udligenswil | [^art_5-54] |
-| Eschenbach | [^art_5-55] | Menznau | [^art_5-56] | Ufhusen | 7 |
-| Escholzmatt | [^art_5-57] | Vitznau | 8 |
-| Ettiswil | [^art_5-58] | Mosen | [^art_5-59] | Wauwil | [^art_5-60] |
-| Fischbach | [^art_5-61] | Müswangen | [^art_5-62] | Weggis | 8 |
-| Nebikon | [^art_5-63] |
-| Flühli | [^art_5-64] | Neudorf | [^art_5-65] | Werthenstein | [^art_5-66] |
-| Gelfingen | [^art_5-67] | Neuenkirch | [^art_5-68] | Wikon | [^art_5-69] |
-| Gettnau | [^art_5-70] | Willisau | [^art_5-71] |
-| Geuensee | [^art_5-72] | Nottwil | [^art_5-73] | Winikon | [^art_5-74] |
-| Gisikon | [^art_5-75] | Oberkirch | [^art_5-76] | Wolhusen | [^art_5-77] |
-| Ohmstal | [^art_5-78] |
-| Greppen | [^art_5-79] | Pfaffnau | [^art_5-80] | Zell | [^art_5-81] |
-| Grossdietwil | [^art_5-82] | Pfeffikon | [^art_5-83] |
-| Grosswangen | [^art_5-84] |
+Gruppe <sup>Gruppe</sup>
 
-<sup>1</sup> <sup>Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 530).</sup> Mietwertansätze Einfamilienhäuser und Eigentumswohnungen ab 2008 (§ 1 Absatz 1)
+| Adligenswil | 3 | Grossdietwil | 6 | Reiden | 5 |
+|---|---|---|---|---|---|
+| Aesch | 6 | Grosswangen | 6 | Rickenbach | 5 |
+| Alberswil | 4 | Hasle | 6 | Roggliswil | 6 |
+| Altbüron | 6 | Hergiswil | 7 | Römerswil | 6 |
+| Altishofen | 5 | Hildisrieden | 6 | Romoos | 7 |
+| Altwis | 6 | Hitzkirch | 5 | Root | 2 |
+| Ballwil | 4 | Hochdorf | 5 | Rothenburg | 2 |
+| Beromünster | 6 | Hohenrain | 6 | Ruswil | 6 |
+| Buchrain | 2 | Honau | 3 | Schenkon | 4 |
+| Büron | 4 | Horw | 2 | Schlierbach | 6 |
+| Buttisholz | 6 | Inwil | 4 | Schongau | 7 |
+| Dagmersellen | 5 | Knutwil | 4 | Schötz | 5 |
+| Dierikon | 2 | Kriens | 2 | Schüpfheim | 5 |
+| Doppleschwand | 6 | Luthern | 7 | Schwarzenberg | 6 |
+| Ebersecken | 7 | Luzern | 1 | Sempach | 4 |
+| Ebikon | 2 | Malters | 6 | Sursee | 1 |
+| Egolzwil | 4 | Marbach | 7 | Triengen | 5 |
+| Eich | 4 | Mauensee | 4 | Udligenswil | 3 |
+| Emmen | 2 | Meggen | 9 | Ufhusen | 7 |
+| Entlebuch | 6 | Meierskappel | 4 | Vitznau | 8 |
+| Ermensee | 4 | Menznau | 6 | Wauwil | 6 |
+| Eschenbach | 5 | Nebikon | 5 | Weggis | 8 |
+| Escholzmatt | 6 | Neudorf | 6 | Werthenstein | 6 |
+| Ettiswil | 6 | Neuenkirch | 5 | Wikon | 5 |
+| Fischbach | 4 | Nottwil | 6 | Willisau | 5 |
+| Flühli | 6 | Oberkirch | 4 | Wolhusen | 5 |
+| Gettnau | 4 | Ohmstal | 6 | Zell | 6 |
+| Geuensee | 4 | Pfaffnau | 5 |
+| Gisikon | 3 | Pfeffikon | 4 |
+| Greppen | 4 | Rain | 6 |
+
+5
+
+Mietwertansätze Einfamilienhäuser und Eigentumswohnungen ab 2010 (§ 1 Absatz 1)
 
 Gemeinden Gruppe 1: Luzern, Sursee
 
-| Gebäude erstellt: | 1982 oder früher | zwischen 1983 und 1997 | |
-|---|---|---|---|
-| von Grund auf | aktueller Mietwert in % | aktueller Mietwert in % |
-| neu geschätzt: | des amtlich geschätzten | des amtlich geschätzten |
-| Wertes | Wertes |
-| 1989/1990 | 153,6 | 142,6 |
-| 1991/1992 | 129,4 | 120,2 |
-| 1993/1994 | 119,7 | 111,2 |
-| 1995/1996 | 117,4 | 109,3 |
-| 1997/1998 | 116,3 | 108,3 | 113,7 |
-| 1999/2000 | 113,2 | 105,8 | 111,2 |
-| 2001 | 109,7 | 102,9 | 108,4 |
-| 2002 | 108,6 | 103,0 | 106,5 |
-| 2003 | 107,5 | 104,7 | 108,6 |
-| 2004 | 105,2 | 104,4 | 108,8 |
-| 2005 | 104,6 | 105,2 | 103,6 |
-| 2006 | 102,3 | 101,6 | 101,7 |
-| ab 2007 | 100,0 | 100,0 | 100,0 |
-
-Von den Mietwerten sind 70 Prozent steuerbar.
-
-Gemeinden Gruppe 2: Buchrain, Dierikon, Ebikon, Emmen, Horw, Kriens, Littau, Root, Rothenburg
-
-| Gebäude erstellt: | 1982 oder früher | zwischen 1983 und 1997 | |
-|---|---|---|---|
-| von Grund auf | aktueller Mietwert in % | aktueller Mietwert in % |
-| neu geschätzt: | des amtlich geschätzten | des amtlich geschätzten |
-| Wertes | Wertes |
-| 1989/1990 | 154,0 | 142,7 |
-| 1991/1992 | 129,8 | 120,3 |
-| 1993/1994 | 120,3 | 111,5 |
-| 1995/1996 | 117,9 | 109,6 |
-| 1997/1998 | 116,9 | 108,6 | 114,1 |
-| 1999/2000 | 113,6 | 106,0 | 111,6 |
-| 2001 | 110,0 | 103,0 | 108,8 |
-| 2002 | 108,9 | 103,1 | 106,8 |
-| 2003 | 107,7 | 104,8 | 108,9 |
-| 2004 | 105,3 | 104,5 | 109,2 |
-| 2005 | 104,7 | 105,3 | 103,8 |
-| 2006 | 102,4 | 101,7 | 101,8 |
-| ab 2007 | 100,0 | 100,0 | 100,0 |
-
-Von den Mietwerten sind 70 Prozent steuerbar. Gemeinden Gruppe 3: Adligenswil, Gisikon, Honau, Udligenswil
-
-| von Grund auf | aktueller Mietwert in % | aktueller Mietwert in % | aktueller Mietwert in % |
-|---|---|---|---|
-| neu geschätzt: | des amtlich geschätzten | des amtlich geschätzten | des amtlich geschätzten |
-| Wertes | Wertes | Wertes |
-| 1989/1990 | 152,5 | 139,8 |
-| 1991/1992 | 131,5 | 120,5 |
-| 1993/1994 | 121,3 | 111,2 |
-| 1995/1996 | 118,9 | 109,1 |
-| 1997/1998 | 117,9 | 108,1 | 113,9 |
-| 1999/2000 | 114,6 | 105,4 | 111,3 |
-| 2001 | 111,1 | 102,3 | 108,4 |
-| 2002 | 109,9 | 102,4 | 106,5 |
-| 2003 | 108,6 | 104,2 | 108,6 |
-| 2004 | 105,9 | 103,9 | 108,8 |
-| 2005 | 105,2 | 104,7 | 103,6 |
-| 2006 | 102,6 | 101,5 | 101,7 |
-| ab 2007 | 100,0 | 100,0 | 100,0 |
-
-Von den Mietwerten sind 70 Prozent steuerbar.
-
-Gemeinden Gruppe 4: Alberswil, Ballwil, Büron, Egolzwil, Eich, Ermensee, Fischbach, Gelfingen, Gettnau, Geuensee, Greppen, Inwil, Knutwil, Mauensee, Meierskappel, Mosen, Oberkirch, Pfeffikon, Schenkon, Sempach
-
-| Gebäude erstellt: | 1982 oder früher | zwischen 1983 und 1997 | 1998 oder später |
+| Gebäude erstellt: | 1984 oder früher | zwischen 1985 und 1999 | 2000 oder später |
 |---|---|---|---|
 | von Grund auf | aktueller Mietwert in % | aktueller Mietwert in % | aktueller Mietwert in % |
 | neu geschätzt: | des amtlich geschätzten | des amtlich geschätzten | des amtlich geschätzten |
 | Wertes | Wertes | Wertes |
-| 1989/1990 | 151,8 | 141,2 |
-| 1991/1992 | 130,9 | 121,7 |
-| 1993/1994 | 120,7 | 112,3 |
-| 1995/1996 | 118,3 | 110,2 |
-| 1997/1998 | 117,3 | 109,2 | 115,5 |
-| 1999/2000 | 114,1 | 106,5 | 112,9 |
-| 2001 | 110,6 | 103,3 | 109,9 |
-| 2002 | 109,4 | 103,4 | 108,2 |
-| 2003 | 108,2 | 105,0 | 110,0 |
-| 2004 | 105,7 | 104,8 | 110,3 |
-| 2005 | 105,0 | 105,5 | 104,2 |
-| 2006 | 102,5 | 101,7 | 102,0 |
-| ab 2007 | 100,0 | 100,0 | 100,0 |
+| 1989/1990 | 160,5 | 149,8 |
+| 1991/1992 | 135,2 | 126,3 |
+| 1993/1994 | 125,1 | 116,8 |
+| 1995/1996 | 122,7 | 114,8 |
+| 1997/1998 | 121,6 | 113,8 |
+| 1999/2000 | 118,3 | 111,2 |
+| 2001 | 114,7 | 108,1 |
+| 2002 | 113,5 | 108,2 |
+| 2003 | 112,4 | 110,0 |
+| 2004 | 110,0 | 109,7 |
+| 2005 | 109,3 | 110,5 |
+| 2006 | 106,9 | 106,7 |
+| 2007 | 104,5 | 105,1 |
+| 2008 | 101,6 | 102,4 |
+| ab 2009 | 100,0 | 100,0 |
 
-Von den Mietwerten sind 70 Prozent steuerbar. Gemeinden Gruppe 5: Altishofen, Beromünster, Dagmersellen, Eschenbach, Hitzkirch, Hochdorf, Nebikon, Neuenkirch, Pfaffnau, Reiden, Rickenbach, Schötz, Schüpfheim, Triengen, Wikon, Willisau, Wolhusen
+Von den Mietwerten sind 70 Prozent steuerbar.
 
-| Gebäude erstellt: | 1982 oder früher | zwischen 1983 und 1997 | 1998 oder später |
+Gemeinden Gruppe 2: Buchrain, Dierikon, Ebikon, Emmen, Horw, Kriens, Root, Rothenburg 6
+
+110,2
+
+<sup>2005</sup> <sup>109,6</sup>
+
+<sup>2006</sup> <sup>107,2</sup>
+
+<sup>2007</sup> <sup>104,7</sup>
+
+<sup>2008</sup> <sup>101,6</sup> ab 2009 <sup>100,0</sup>
+
+Von den Mietwerten sind 70 Prozent steuerbar.
+
+Gemeinden Gruppe 3: Adligenswil, Gisikon, Honau, Udligenswil
+
+Gebäude erstellt: <sup>1984 oder früher</sup>
+
+von Grund auf <sup>aktueller Mietwert in %</sup> neu geschätzt: <sup>des amtlich geschätzten</sup> Wertes 1989/1990 <sup>160,4</sup> 1991/1992 <sup>138,3</sup> 1993/1994 <sup>127,6</sup> 1995/1996 <sup>125,0</sup> 1997/1998 <sup>124,0</sup> 1999/2000 <sup>120,5</sup>
+
+<sup>2001</sup> <sup>116,8</sup>
+
+<sup>2002</sup> <sup>115,6</sup>
+
+<sup>2003</sup> <sup>114,2</sup>
+
+<sup>2004</sup> <sup>111,4</sup>
+
+<sup>2005</sup> <sup>110,6</sup>
+
+<sup>2006</sup> <sup>107,9</sup>
+
+<sup>2007</sup> <sup>105,2</sup>
+
+<sup>2008</sup> <sup>101,8</sup> ab 2009 <sup>100,0</sup>
+
+Von den Mietwerten sind 70 Prozent steuerbar. 7
+
+Gemeinden Gruppe 4: Alberswil, Ballwil, Büron, Egolzwil, Eich, Ermensee, Fischbach, Gettnau, Geuensee, Greppen, Inwil, Knutwil, Mauensee, Meierskappel, Oberkirch, Pfeffikon, Schenkon, Sempach
+
+| Gebäude erstellt: | 1984 oder früher | zwischen 1985 und 1999 | 2000 oder später |
 |---|---|---|---|
 | von Grund auf | aktueller Mietwert in % | aktueller Mietwert in % | aktueller Mietwert in % |
 | neu geschätzt: | des amtlich geschätzten | des amtlich geschätzten | des amtlich geschätzten |
 | Wertes | Wertes | Wertes |
-| 1989/1990 | 153,4 | 140,9 |
-| 1991/1992 | 132,3 | 121,5 |
-| 1993/1994 | 122,0 | 112,0 |
-| 1995/1996 | 119,3 | 110,1 |
-| 1997/1998 | 118,0 | 109,2 | 116,2 |
-| 1999/2000 | 114,4 | 106,4 | 113,5 |
-| 2001 | 110,3 | 103,3 | 110,6 |
-| 2002 | 109,1 | 103,4 | 109,0 |
-| 2003 | 107,9 | 105,0 | 110,7 |
-| 2004 | 105,5 | 104,8 | 110,9 |
-| 2005 | 104,8 | 105,5 | 104,4 |
-| 2006 | 102,5 | 101,7 | 102,1 |
-| ab 2007 | 100,0 | 100,0 | 100,0 |
+| 1989/1990 | 159,3 | 148,8 |
+| 1991/1992 | 137,4 | 128,2 |
+| 1993/1994 | 126,7 | 118,3 |
+| 1995/1996 | 124,1 | 116,1 |
+| 1997/1998 | 123,1 | 115,1 |
+| 1999/2000 | 119,7 | 112,2 | 120,6 |
+| 2001 | 116,1 | 108,9 | 118,3 |
+| 2002 | 114,8 | 109,0 | 116,5 |
+| 2003 | 113,5 | 110,6 | 118,4 |
+| 2004 | 110,9 | 110,4 | 118,8 |
+| 2005 | 110,2 | 111,2 | 112,2 |
+| 2006 | 107,6 | 107,2 | 109,8 |
+| 2007 | 104,9 | 105,4 | 107,7 |
+| 2008 | 101,7 | 102,5 | 105,5 |
+| ab 2009 | 100,0 | 100,0 | 100,0 |
 
 Von den Mietwerten sind 70 Prozent steuerbar.
 
-Gemeinden Gruppe 6: Aesch, Altbüron, Altwis, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Ettiswil, Flühli, Grossdietwil, Grosswangen, Gunzwil, Hämikon, Hasle, Hildisrieden, Hohenrain, Malters, Menznau, Müswangen, Neudorf, Nottwil, Ohmstal, Rain, Retschwil, Roggliswil, Römerswil, Ruswil, Schlierbach, Schwarzenberg, Sulz, Wauwil, Werthenstein, Winikon, Zell
+Gemeinden Gruppe 5: Altishofen, Dagmersellen, Eschenbach, Hitzkirch, Hochdorf, Nebikon, Neuenkirch, Pfaffnau, Reiden, Rickenbach, Schötz, Schüpfheim, Triengen, Wikon, Willisau, Wolhusen 8
 
-| Gebäude erstellt: | 1982 oder früher | zwischen 1983 und 1997 | 1998 oder später |
+110,6 <sup>110,4</sup>
+
+| 2005 | 109,8 | 111,2 |
+|---|---|---|
+| 2006 | 107,4 | 107,2 |
+| 2007 | 104,8 | 105,4 |
+| 2008 | 101,7 | 102,5 |
+| ab 2009 | 100,0 | 100,0 |
+
+Von den Mietwerten sind 70 Prozent steuerbar.
+
+Gemeinden Gruppe 6: Aesch, Altbüron, Altwis, Beromünster, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Ettiswil, Flühli, Grossdietwil, Grosswangen, Hasle, Hildisrieden, Hohenrain, Malters, Menznau, Neudorf, Nottwil, Ohmstal, Rain, Roggliswil, Römerswil, Ruswil, Schlierbach, Schwarzenberg, Wauwil, Werthenstein, Zell
+
+| Gebäude erstellt: | 1984 oder früher | zwischen 1985 und 1999 | 2000 oder später |
 |---|---|---|---|
 | von Grund auf | aktueller Mietwert in % | aktueller Mietwert in % | aktueller Mietwert in % |
 | neu geschätzt: | des amtlich geschätzten | des amtlich geschätzten | des amtlich geschätzten |
 | Wertes | Wertes | Wertes |
-| 1989/1990 | 153,7 | 141,1 |
-| 1991/1992 | 132,6 | 121,7 |
-| 1993/1994 | 122,3 | 112,2 |
-| 1995/1996 | 119,5 | 110,3 |
-| 1997/1998 | 118,2 | 109,3 | 116,0 |
-| 1999/2000 | 114,6 | 106,5 | 113,3 |
-| 2001 | 110,5 | 103,5 | 110,4 |
-| 2002 | 109,3 | 103,6 | 108,7 |
-| 2003 | 108,1 | 105,2 | 110,5 |
-| 2004 | 105,6 | 104,9 | 110,7 |
-| 2005 | 104,9 | 105,6 | 104,4 |
-| 2006 | 102,5 | 101,8 | 102,1 |
-| ab 2007 | 100,0 | 100,0 | 100,0 |
+| 1989/1990 | 161,2 | 148,8 |
+| 1991/1992 | 139,1 | 128,4 |
+| 1993/1994 | 128,3 | 118,4 |
+| 1995/1996 | 125,3 | 116,3 |
+| 1997/1998 | 124,0 | 115,3 |
+| 1999/2000 | 120,2 | 112,3 |
+| 2001 | 115,9 | 109,2 |
+| 2002 | 114,6 | 109,3 |
+| 2003 | 113,4 | 111,0 |
+| 2004 | 110,8 | 110,7 |
+| 2005 | 110,0 | 111,4 |
+| 2006 | 107,5 | 107,4 |
+| 2007 | 104,9 | 105,5 |
+| 2008 | 101,7 | 102,6 |
+| ab 2009 | 100,0 | 100,0 |
 
-Von den Mietwerten sind 70 Prozent steuerbar. Gemeinden Gruppe 7: Ebersecken, Hergiswil, Luthern, Marbach, Romoos, Schongau, Ufhusen
+Von den Mietwerten sind 70 Prozent steuerbar. 9
 
-| von Grund auf | aktueller Mietwert in % | aktueller Mietwert in % | |
+Gemeinden Gruppe 7: Ebersecken, Hergiswil, Luthern, Marbach, Romoos, Schongau, Ufhusen
+
+| Gebäude erstellt: | 1984 oder früher | zwischen 1985 und 1999 | 2000 oder später |
 |---|---|---|---|
-| neu geschätzt: | des amtlich geschätzten | des amtlich geschätzten |
-| Wertes | Wertes |
-| 1989/1990 | 153,8 | 142,4 |
-| 1991/1992 | 132,5 | 122,7 |
-| 1993/1994 | 122,2 | 113,1 |
-| 1995/1996 | 119,2 | 111,0 |
-| 1997/1998 | 117,8 | 110,1 | 116,7 |
-| 1999/2000 | 113,7 | 107,2 | 114,0 |
-| 2001 | 109,3 | 104,0 | 111,0 |
-| 2002 | 108,2 | 104,1 | 109,4 |
-| 2003 | 107,2 | 105,6 | 111,1 |
-| 2004 | 105,0 | 105,3 | 111,3 |
-| 2005 | 104,4 | 106,0 | 104,6 |
-| 2006 | 102,2 | 101,9 | 102,2 |
-| ab 2007 | 100,0 | 100,0 | 100,0 |
+| von Grund auf | aktueller Mietwert in % | aktueller Mietwert in % | aktueller Mietwert in % |
+| neu geschätzt: | des amtlich geschätzten | des amtlich geschätzten | des amtlich geschätzten |
+| Wertes | Wertes | Wertes |
+| 1989/1990 | 160,4 | 150,7 |
+| 1991/1992 | 138,2 | 129,9 |
+| 1993/1994 | 127,5 | 119,7 |
+| 1995/1996 | 124,4 | 117,5 |
+| 1997/1998 | 122,9 | 116,5 |
+| 1999/2000 | 118,6 | 113,5 |
+| 2001 | 114,0 | 110,1 |
+| 2002 | 112,9 | 110,2 |
+| 2003 | 111,8 | 111,8 |
+| 2004 | 109,5 | 111,5 |
+| 2005 | 108,9 | 112,2 |
+| 2006 | 106,6 | 107,9 |
+| 2007 | 104,3 | 105,9 |
+| 2008 | 101,5 | 102,8 |
+| ab 2009 | 100,0 | 100,0 |
 
 Von den Mietwerten sind 70 Prozent steuerbar.
 
-Gemeinden Gruppe 8: Vitznau, Weggis
+Gemeinden Gruppe 8: Vitznau, Weggis 10
 
-| Gebäude erstellt: | 1982 oder früher | zwischen 1983 und 1997 | |
-|---|---|---|---|
-| von Grund auf | aktueller Mietwert in % | aktueller Mietwert in % |
-| neu geschätzt: | des amtlich geschätzten | des amtlich geschätzten |
-| Wertes | Wertes |
-| 1989/1990 | 151,7 | 143,4 |
-| 1991/1992 | 130,9 | 123,7 |
-| 1993/1994 | 120,3 | 113,7 |
-| 1995/1996 | 118,1 | 111,5 |
-| 1997/1998 | 116,9 | 110,5 | 117,2 |
-| 1999/2000 | 113,8 | 107,6 | 114,5 |
-| 2001 | 110,4 | 104,3 | 111,4 |
-| 2002 | 109,2 | 104,4 | 109,9 |
-| 2003 | 108,0 | 105,9 | 111,5 |
-| 2004 | 105,6 | 105,5 | 111,6 |
-| 2005 | 104,9 | 106,2 | 104,8 |
-| 2006 | 102,5 | 102,0 | 102,3 |
-| ab 2007 | 100,0 | 100,0 | 100,0 |
+110,7
 
-Von den Mietwerten sind 70 Prozent steuerbar. Gemeinden Gruppe 9: Meggen
+<sup>2005</sup> <sup>110,0</sup>
 
-| von Grund auf | aktueller Mietwert in % | aktueller Mietwert in % | |
-|---|---|---|---|
-| neu geschätzt: | des amtlich geschätzten | des amtlich geschätzten |
-| Wertes | Wertes |
-| 1989/1990 | 151,2 | 142,1 |
-| 1991/1992 | 130,4 | 122,5 |
-| 1993/1994 | 120,3 | 113,0 |
-| 1995/1996 | 117,9 | 110,9 |
-| 1997/1998 | 116,9 | 109,9 | 115,0 |
-| 1999/2000 | 113,7 | 107,1 | 112,4 |
-| 2001 | 110,2 | 104,0 | 109,4 |
-| 2002 | 109,1 | 104,1 | 107,7 |
-| 2003 | 107,9 | 105,6 | 109,6 |
-| 2004 | 105,5 | 105,3 | 109,8 |
-| 2005 | 104,8 | 106,0 | 104,0 |
-| 2006 | 102,4 | 101,9 | 101,9 |
-| ab 2007 | 100,0 | 100,0 | 100,0 |
+<sup>2006</sup> <sup>107,5</sup>
 
-Von den Mietwerten sind 70 Prozent steuerbar. Anhang 2 [^art_5-85]
+<sup>2007</sup> <sup>104,8</sup>
 
-Mietwertansätze selbstgenutzter landwirtschaftlicher Betriebswohnungen ab 2008 (§ 1 Absatz 2)
+<sup>2008</sup> <sup>101,7</sup> ab 2009 <sup>100,0</sup>
+
+Von den Mietwerten sind 70 Prozent steuerbar.
+
+Gemeinden Gruppe 9: Meggen
+
+Gebäude erstellt: <sup>1984 oder früher</sup>
+
+von Grund auf <sup>aktueller Mietwert in %</sup> neu geschätzt: <sup>des amtlich geschätzten</sup> Wertes 1989/1990 <sup>158,4</sup> 1991/1992 <sup>136,6</sup> 1993/1994 <sup>126,0</sup> 1995/1996 <sup>123,5</sup> 1997/1998 <sup>122,5</sup> 1999/2000 <sup>119,1</sup>
+
+<sup>2001</sup> <sup>115,4</sup>
+
+<sup>2002</sup> <sup>114,3</sup>
+
+<sup>2003</sup> <sup>113,0</sup>
+
+<sup>2004</sup> <sup>110,5</sup>
+
+<sup>2005</sup> <sup>109,8</sup>
+
+<sup>2006</sup> <sup>107,3</sup>
+
+<sup>2007</sup> <sup>104,8</sup>
+
+<sup>2008</sup> <sup>101,6</sup> ab 2009 <sup>100,0</sup>
+
+Von den Mietwerten sind 70 Prozent steuerbar. 11
+
+Anhang 2[^art_5-2]
+
+Mietwertansätze selbstgenutzter landwirtschaftlicher Betriebswohnungen ab 2010 (§ 1 Absatz 2)
 
 Mietwertansatz (100%) pro Punkt und Raumeinheit (gemäss Schatzungsprotokoll)
 
-Normalbedarf <sup>übriger Wohnraum</sup> Wohnraum Für Betriebe mit <sup>Für Betriebe unter</sup> mindestens 0,8 SAK <sup>0,5 SAK</sup>
-
-und <sup>und</sup>
-
-für Betriebe mit <sup>für Betriebe mit</sup> 0,79 bis 0,5 SAK <sup>0,79 bis 0,5 SAK</sup> und Anteil <sup>und Anteil</sup> Erwerbseinkommen <sup>Erwerbseinkommen</sup> aus Landwirtschaft <sup>aus Landwirtschaft</sup> > 50% <sup>< 50%</sup>
-
-| Beurteilung Bau- | Gemeinden | Gemeinden | Gemeinden |
+| Wohnraum | landwirtschaftlicher | nichtlandwirtschaftlicher | |
 |---|---|---|---|
-| zustand / Erneue- | Gruppe 1 | Gruppe 2 | Gruppe 3 |
+| Mietwert | Mietwert |
+| Für Betriebe mit | Für Betriebe unter |
+| mindestens 0,8 SAK | 0,5 SAK |
+| und | und |
+| für Betriebe mit | für Betriebe mit |
+| 0,79 bis 0,5 SAK | 0,79 bis 0,5 SAK |
+| und Anteil | und Anteil |
+| Erwerbseinkommen | Erwerbseinkommen |
+| aus Landwirtschaft | aus Landwirtschaft |
+| > 50% | < 50% |
+| Beurteilung Bau- | Gemeinden | Gemeinden | Gemeinden |
+| zustand/Erneuerung | Gruppe 1 | Gruppe 2 | Gruppe 3 |
 
-rung (gemäss Schatzungsprotokoll)
+(gemäss Schatzungsprotokoll)
 
 | schlecht | Fr.   9.15 | Fr. 11.00 | Fr. 13.00 | Fr. 15.00 | Fr. 17.00 |
 |---|---|---|---|---|---|
@@ -382,96 +350,35 @@ rung (gemäss Schatzungsprotokoll)
 
 Von den Mietwerten sind 70 Prozent steuerbar. Wohnrechtsberechtigte versteuern den landwirtschaftlichen Normalbedarf zu 100 Prozent.
 
-SAK = Standardarbeitskraft nach Artikel 3 der landwirtschaftlichen Begriffsverordnung (SR 910.91)
+SAK = Standardarbeitskraft nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung (SR 910.91)
 
-Gemeinden Gruppe 1 Doppleschwand, Ebersecken, Entlebuch, Escholzmatt, Gunzwil, Hämikon, Hasle, Luthern, Ohmstal, Romoos, Schlierbach, Ufhusen Gemeinden Gruppe 2 Aesch, Alberswil, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Egolzwil, Emmen, Ermensee, Ettiswil, Fischbach, Flühli, Gelfingen, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hergiswil, Hitzkirch, Hohenrain, Honau, Inwil, Knutwil, Littau, Marbach, Mauensee, Meierskappel, Menznau, Müswangen, Nebikon, Neudorf, Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil, Römerswil, Ruswil, Schenkon, Schötz, Schüpfheim, Sulz, Sursee, Triengen, Wauwil, Werthenstein, Wikon, Willisau, Winikon, Wolhusen, Zell
+Gemeinden Gruppe 1 Doppleschwand, Ebersecken, Entlebuch, Escholzmatt, Beromünster (Gemeindeteil Gunzwil), Hitzkirch (Gemeindeteil Hämikon), Hasle, Luthern, Ohmstal, Romoos, Schlierbach, Ufhusen
 
-Gemeinden Gruppe 3 Adligenswil, Ebikon, Eich, Eschenbach, Gisikon, Hildisrieden, Hochdorf, Horw, Kriens, Luzern, Malters, Mosen, Neuenkirch, Nottwil, Oberkirch, Rain, Retschwil, Root, Rothenburg, Schongau, Schwarzenberg, Sempach, Vitznau
+Gemeinden Gruppe 2 Aesch, Alberswil, Altbüron, Altishofen, Altwis, Ballwil, Beromünster (ohne Gemeindeteil Gunzwil), Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Egolzwil, Emmen, Ermensee, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hergiswil, Hitzkirch (ohne Gemeindeteile Hämikon, Mosen und Retschwil), Hohenrain, 12
+
+Honau, Inwil, Knutwil, Luzern (Gemeindeteil Littau), Marbach, Mauensee, Meierskappel, Menznau, Nebikon, Neudorf, Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil, Römerswil, Ruswil, Schenkon, Schötz, Schüpfheim, Sursee, Triengen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell
+
+Gemeinden Gruppe 3 Adligenswil, Ebikon, Eich, Eschenbach, Gisikon, Hildisrieden, Hitzkirch (Gemeindeteile Mosen und Retschwil), Hochdorf, Horw, Kriens, Luzern (ohne Gemeindeteil Littau), Malters, Neuenkirch, Nottwil, Oberkirch, Rain, Root, Rothenburg, Schongau, Schwarzenberg, Sempach, Vitznau
 
 Gemeinden Gruppe 4 Greppen, Meggen, Udligenswil, Weggis
 
-[^art_5-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 530).
-[^art_5-2]: 
-[^art_5-3]: 
-[^art_5-4]: 
-[^art_5-5]: 
-[^art_5-6]: 
-[^art_5-7]: 
-[^art_5-8]: 
-[^art_5-9]: 
-[^art_5-10]: 
-[^art_5-11]: 
-[^art_5-12]: 
-[^art_5-13]: 
-[^art_5-14]: 
-[^art_5-15]: 
-[^art_5-16]: 
-[^art_5-17]: 
-[^art_5-18]: 
-[^art_5-19]: 
-[^art_5-20]: 
-[^art_5-21]: 
-[^art_5-22]: 
-[^art_5-23]: 
-[^art_5-24]: 
-[^art_5-25]: 
-[^art_5-26]: 
-[^art_5-27]: 
-[^art_5-28]: 
-[^art_5-29]: 
-[^art_5-30]: 
-[^art_5-31]: 
-[^art_5-32]: 
-[^art_5-33]: 
-[^art_5-34]: 
-[^art_5-35]: 
-[^art_5-36]: 
-[^art_5-37]: 
-[^art_5-38]: 
-[^art_5-39]: 
-[^art_5-40]: 
-[^art_5-41]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 530).
-[^art_5-42]: 
-[^art_5-43]: 
-[^art_5-44]: 
-[^art_5-45]: 
-[^art_5-46]: 
-[^art_5-47]: 
-[^art_5-48]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 530).
-[^art_5-49]: 
-[^art_5-50]: 
-[^art_5-51]: 
-[^art_5-52]: 
-[^art_5-53]: 
-[^art_5-54]: 
-[^art_5-55]: 
-[^art_5-56]: 
-[^art_5-57]: 
-[^art_5-58]: 
-[^art_5-59]: 
-[^art_5-60]: 
-[^art_5-61]: 
-[^art_5-62]: 
-[^art_5-63]: 
-[^art_5-64]: 
-[^art_5-65]: 
-[^art_5-66]: 
-[^art_5-67]: 
-[^art_5-68]: 
-[^art_5-69]: 
-[^art_5-70]: 
-[^art_5-71]: 
-[^art_5-72]: 
-[^art_5-73]: 
-[^art_5-74]: 
-[^art_5-75]: 
-[^art_5-76]: 
-[^art_5-77]: 
-[^art_5-78]: 
-[^art_5-79]: 
-[^art_5-80]: 
-[^art_5-81]: 
-[^art_5-82]: 
-[^art_5-83]: 
-[^art_5-84]: 
-[^art_5-85]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 530).
+[^art_5-1]: Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 404).
+[^art_5-2]: Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 404).
+
+<sup>2001</sup> 115,1 108,3 116,3 
+
+<sup>2002</sup> 114,0 108,4 114,1 
+
+<sup>2003</sup> 112,7 110,2 116,4 
+
+<sup>2001</sup> 115,6 108,9 119,6 
+
+<sup>2002</sup> 114,3 109,0 117,8 
+
+<sup>2003</sup> 113,1 110,6 119,7 
+
+<sup>2001</sup> 115,7 110,6 121,1 
+
+<sup>2002</sup> 114,5 110,7 119,5 
+
+<sup>2003</sup> 113,2 112,3 121,2 
