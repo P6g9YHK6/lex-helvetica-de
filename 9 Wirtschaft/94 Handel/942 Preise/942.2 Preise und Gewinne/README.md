@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [942.20](942.20%20Preis%C3%BCberwachungsgesetz%20%28P%C3%BCG%29.md) | Preisüberwachungsgesetz vom 20. Dezember 1985 (PüG) | PüG | 1986-07-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [942.211](942.211%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Preisen%20%28Preisbekanntgabeverordnung%2C%20PBV%29.md) | Verordnung vom 11. Dezember 1978 über die Bekanntgabe von Preisen (Preisbekanntgabeverordnung, PBV) | PBV | 1979-01-01 | 2007-04-01 ([AS 2007 945](https://fedlex.data.admin.ch/eli/oc/2007/166)) |
+| [942.211](942.211%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Preisen%20%28Preisbekanntgabeverordnung%2C%20PBV%29.md) | Verordnung vom 11. Dezember 1978 über die Bekanntgabe von Preisen (Preisbekanntgabeverordnung, PBV) | PBV | 1979-01-01 | 2010-01-01 ([AS 2009 5821](https://fedlex.data.admin.ch/eli/oc/2009/703)) |
