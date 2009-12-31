@@ -4,7 +4,7 @@ nr: "845"
 title: "Kantonale Tierseuchenverordnung"
 short: "Kantonale Tierseuchenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/845"
-version_date: "2008-02-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2004-04-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 845 Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale Tierseuchenverordnung) 
 
-## vom 14. Dezember 1999* (Stand 1. Februar 2008)
+## vom 14. Dezember 1999* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966[^vom_14_dezember_1999_stand_1_februar_200-1], § 32 des Viehhandelskonkordats vom 13. September 1943[^vom_14_dezember_1999_stand_1_februar_200-2] und auf die §§ 4–6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_14_dezember_1999_stand_1_februar_200-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966[^vom_14_dezember_1999_stand_1_januar_2010-1], § 32 des Viehhandelskonkordats vom 13. September 1943[^vom_14_dezember_1999_stand_1_januar_2010-2] und auf die §§ 4–6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_14_dezember_1999_stand_1_januar_2010-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_14_dezember_1999_stand_1_februar_200-1]: SR 916.40
-[^vom_14_dezember_1999_stand_1_februar_200-2]: SRL Nr. 933. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^vom_14_dezember_1999_stand_1_februar_200-3]: SRL Nr. 847
+[^vom_14_dezember_1999_stand_1_januar_2010-1]: SR 916.40
+[^vom_14_dezember_1999_stand_1_januar_2010-2]: SRL Nr. 933. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^vom_14_dezember_1999_stand_1_januar_2010-3]: SRL Nr. 847
 
 ## I. Organisation
 
@@ -241,7 +241,7 @@ Beiträge der Bienenhalterinnen und -halter
 
 10
 
-<sup>2</sup> Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes<sup>17</sup> gelten folgende Entschädigungen: a. 90% des Schatzungswertes bei Milzbrand, Tollwut, Brucellose, Rickettsiose, Tuberkulose, enzootischer Leukose der Rinder, IBR-IPV, BSE und Traberkrankheit, infektiöser Agalaktie der Schafe und Ziegen, Capriner Arthritis-Enzephalitis (CAE), Aujeszkyscher Krankheit, bösartiger Faulbrut und Sauerbrut der Bienen, b. 80% des Schatzungswertes bei Enzootischer Pneumonie (EP) und Actinobacillose (APP), c. 60% des Schatzungswertes bei Beschälseuche, Encephalomyelitis, infektiöser Anämie oder Rotz und bei den übrigen Seuchen nach Artikel 4 und 5 der Tierseuchenverordnung, soweit dies vorgesehen ist, d. Fr. 300.– zusätzlich zum Schlachterlös bei Boviner Virus-Diarrhoe (BVD). In Härtefällen kann der Kantonstierarzt eine höhere Entschädigung festlegen.<sup>18</sup>
+<sup>2</sup> Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes<sup>19</sup> gelten folgende Entschädigungen: a. 90% des Schatzungswertes bei Milzbrand, Tollwut, Brucellose, Rickettsiose, Tuberkulose, enzootischer Leukose der Rinder, IBR-IPV, BSE und Traberkrankheit, infektiöser Agalaktie der Schafe und Ziegen, Capriner Arthritis-Enzephalitis (CAE), Aujeszkyscher Krankheit, bösartiger Faulbrut und Sauerbrut der Bienen, b. 80% des Schatzungswertes bei Enzootischer Pneumonie (EP), Actinobacillose (APP) und Blauzungenkrankheit (BT),<sup>20</sup> c. 60% des Schatzungswertes bei Beschälseuche, Encephalomyelitis, infektiöser Anämie oder Rotz und bei den übrigen Seuchen nach Artikel 4 und 5 der Tierseuchenverordnung, soweit dies vorgesehen ist, d. Fr. 300.– zusätzlich zum Schlachterlös bei Boviner Virus-Diarrhoe (BVD). In Härtefällen kann der Kantonstierarzt eine höhere Entschädigung festlegen.<sup>21</sup>
 
 <sup>3</sup> Entschädigungen werden nicht geleistet oder bei leichtem Verschulden herabgesetzt, wenn eine Geschädigte oder ein Geschädigter die Seuche mitverschuldet, diese nicht oder zu spät gemeldet oder sonstwie die seuchenpolizeilichen Vorschriften und Anordnungen nicht in allen Teilen befolgt hat.
 
@@ -259,9 +259,11 @@ Schatzung
 
 <sup>2</sup> Bienenvölker und zu vernichtendes Wabenmaterial sind durch eine Bieneninspektorin oder einen Bieneninspektor zu schätzen.
 
-<sup>17</sup> <sup>SR 916.40</sup>
+<sup>19</sup> <sup>SR 916.40</sup>
 
-<sup>18</sup> <sup>Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 1. Februar 2008 (G 2008 22).</sup>
+<sup>20</sup> <sup>Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).</sup>
+
+<sup>21</sup> <sup>Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 1. Februar 2008 (G 2008 22).</sup>
 
 #### § 28 <a id="art-28"></a>
 
