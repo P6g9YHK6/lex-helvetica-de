@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [512.1](512.1%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsgesetz%29.md) | Gesetz über den direkten Finanzausgleich | Finanzausgleichsgesetz | 2003-01-01 | 2009-01-01 |
+| [512.1](512.1%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsgesetz%29.md) | Gesetz über den direkten Finanzausgleich | Finanzausgleichsgesetz | 2003-01-01 | 2010-01-01 |
