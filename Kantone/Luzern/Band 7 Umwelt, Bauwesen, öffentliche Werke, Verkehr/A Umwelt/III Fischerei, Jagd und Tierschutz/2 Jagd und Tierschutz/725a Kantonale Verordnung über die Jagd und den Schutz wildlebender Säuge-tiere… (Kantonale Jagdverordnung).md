@@ -1,10 +1,10 @@
 ---
 canton: "LU"
 nr: "725a"
-title: "Kantonale Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
-short: "Kantonale Jagdverordnung, JV"
+title: "Kantonale Verordnung über die Jagd und den Schutz wildlebender Säuge-tiere und Vögel"
+short: "Kantonale Jagdverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/725a"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2018-01-23"
 in_force_since: "2004-04-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 725a Kantonale Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonale Jagdverordnung) 
 
-## vom 28. Juni 1990* (Stand 1. Januar 2008)
+## vom 28. Juni 1990* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 1, 8 Absatz 1, 18 Absatz 6, 20 Absatz 2, 21 Absätze 4 und 6, 23 Absatz 1, 24, 31 Absätze 1 und 2, 32 Absätze 1 und 2, 39 Absatz 2, 41, 47 Absatz 3, 48 Absatz 2, 49 Absatz 2d und 50 Absatz 1c des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^vom_28_juni_1990_stand_1_januar_2008-1],[^vom_28_juni_1990_stand_1_januar_2008-2] auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf die §§ 2 Absatz 1, 8 Absatz 1, 18 Absatz 6, 20 Absatz 2, 21 Absätze 4 und 6, 23 Absatz 1, 24, 31 Absätze 1 und 2, 32 Absätze 1 und 2, 39 Absatz 2, 41, 47 Absatz 3, 48 Absatz 2, 49 Absatz 2d und 50 Absatz 1c des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^vom_28_juni_1990_stand_1_januar_2010-1],[^vom_28_juni_1990_stand_1_januar_2010-2] auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_28_juni_1990_stand_1_januar_2008-1]: SRL Nr. 725
-[^vom_28_juni_1990_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208). 
+[^vom_28_juni_1990_stand_1_januar_2010-1]: SRL Nr. 725
+[^vom_28_juni_1990_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208). 
 
 ### 1. Allgemeine Bestimmungen[^1_allgemeine_bestimmungen3-1]
 
@@ -30,7 +30,7 @@ beschliesst:
 
 #### § 1[^art_1-1] Zuständige Behörden <a id="art-1"></a>
 
-<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Kantonalen Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz) vom 5. Dezember 1989[^art_1-2].
+<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Kantonalen Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz) vom 5. Dezember 1989[^art_1-2] .
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald nimmt die im Kantonalen Jagdgesetz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr. 2
 
@@ -229,7 +229,7 @@ Zeitliche Jagdbeschränkungen Es gelten folgende Jagdzeiten: a. Rehbock: Vom 1. 
 
 <sup>1</sup> Wildschweine dürfen nur mit der Kugel oder mit Flintenlaufgeschossen erlegt werden.
 
-<sup>2</sup> Die Erlegung von Wildschweinen während der Schonzeit (Art. 3<sup>bis</sup> Abs. 2 der eidgenössischen Jagdverordnung vom 29. Februar 1988[^art_20a-2] ist nur mit einer Bewilligung der Dienststelle Landwirtschaft und Wald erlaubt. Diese kann die Bewilligung mit Auflagen und Bedingungen verknüpfen.
+<sup>2</sup> Die Erlegung von Wildschweinen während der Schonzeit (Art. 3<sup>bis</sup> Abs. 2 der eidgenössischen Jagdverordnung vom 29. Februar 1988[^art_20a-2] ) ist nur mit einer Bewilligung der Dienststelle Landwirtschaft und Wald erlaubt. Diese kann die Bewilligung mit Auflagen und Bedingungen verknüpfen.
 
 <sup>3</sup> Die Erlegung von Wildschweinen ist innert 24 Stunden nach dem Abschuss der Dienststelle Landwirtschaft und Wald schriftlich zu melden.
 
@@ -306,7 +306,7 @@ Kontrollgänge im Jagdrevier Jagdpächter und Jagdaufseher dürfen auf ihren Kon
 
 #### § 27[^art_27-1] <a id="art-27"></a>
 
-Haltung geschützter Tiere Die Dienststelle Landwirtschaft und Wald bewilligt das Halten geschützter Tiere (Art. 10 des eidgenössischen Jagdgesetzes vom 20. Juni 1986[^art_27-2].
+Haltung geschützter Tiere Die Dienststelle Landwirtschaft und Wald bewilligt das Halten geschützter Tiere (Art. 10 des eidgenössischen Jagdgesetzes vom 20. Juni 1986[^art_27-2] ).
 
 [^art_27-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
 [^art_27-2]: SR 922.0
@@ -475,11 +475,12 @@ Bagatellschaden Für Schäden unter Fr. 100.– pro Jahr, die von jagdbaren Tier
 
 <sup>1</sup> Gesuche um Entschädigung von Wildschaden nach den §§ 50 und 51 des Kantonalen Jagdgesetzes sind sofort nach Wahrnehmung des Schadens unter Angabe von Schadenort und Schadenhöhe bei der Dienststelle Landwirtschaft und Wald einzureichen.
 
-<sup>2</sup> Ist die Entschädigung aus Mitteln des Natur- und Heimatschutzes zu bezahlen, leitet die Dienststelle Landwirtschaft und Wald das Gesuch mit einer Stellungnahme der Dienststelle Umwelt und Energie weiter.
+<sup>2</sup> …[^art_39-2]
 
 <sup>3</sup> Tiere im Sinn von § 50 Absatz 1c des Kantonalen Jagdgesetzes sind Taggreifvögel. 15
 
 [^art_39-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+[^art_39-2]: Aufgehoben durch Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470). 
 
 #### § 40 Entschädigungspflicht der Jagdgesellschaft <a id="art-40"></a>
 
@@ -505,7 +506,7 @@ Bagatellschaden Für Schäden unter Fr. 100.– pro Jahr, die von jagdbaren Tier
 
 #### § 42[^art_42-1] <a id="art-42"></a>
 
-Übertretungen Übertretungen der §§ 17, 18, 19, 20, 20a, 21, 22, 26 Absatz 2 und § 37 werden mit Busse[^art_42-2] bestraft.
+Übertretungen Übertretungen der §§ 17, 18, 19, 20, 20a, 21, 22, 26 Absatz 2 und § 37 werden mit Busse[^art_42-2]  bestraft.
 
 [^art_42-1]: Fassung gemäss Änderung vom 30. Juni 2000, in Kraft seit dem 1. August 2000 (G 2000 254).
 [^art_42-2]: Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
@@ -514,7 +515,7 @@ Bagatellschaden Für Schäden unter Fr. 100.– pro Jahr, die von jagdbaren Tier
 
 #### § 43 <a id="art-43"></a>
 
-Aufhebung eines Erlasses Die Verordnung über Jagd und Vogelschutz vom 23. März 1961[^art_43-1] wird aufgehoben. 16
+Aufhebung eines Erlasses Die Verordnung über Jagd und Vogelschutz vom 23. März 1961[^art_43-1]  wird aufgehoben. 16
 
 [^art_43-1]: V XVI 171 (SRL Nr. 725a)
 
@@ -530,16 +531,17 @@ Luzern, 28. Juni 1990
 
 Im Namen des Regierungsrates Der Schultheiss: Muff Der Staatsschreiber: Baumeler 17
 
-Anhang [^art_44-1]
+Anhang[^art_44-1]
 
 Kantonale Jagdbanngebiete
 
-Jagdbanngebiete gemäss § 28 Absatz 1 sind: a. Jagdbanngebiet am oberen Ende des Sempachersees (Gemeinde Sempach), b. Jagdbannbezirk der Stadt Luzern (Gemeinde Luzern), c. Jagdbannbezirk Flusspartie der Reuss von der Einmündung der Emme aufwärts bis zur Reussinsel, soweit die Reuss in diesem Abschnitt in der Gemeinde Littau liegt.
+Jagdbanngebiete gemäss § 28 Absatz 1 sind: a. Jagdbanngebiet am oberen Ende des Sempachersees (Gemeinde Sempach), b. Jagdbannbezirk der Stadt Luzern (Gemeinde Luzern), c. Jagdbannbezirk Flusspartie der Reuss von der Einmündung der Emme aufwärts bis zur Reussinsel, soweit die Reuss in diesem Abschnitt im Ortsteil Littau der Gemeinde Luzern liegt[^art_44-2] .
 
 Die geografische Umschreibung der Jagdbanngebiete ergibt sich aus den entsprechenden Regierungsratsbeschlüssen.
 
 [^art_44-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+[^art_44-2]: Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
 
-\* G 1990 432. Vom Bundesrat am 28. Juni 1990 genehmigt.
+\* G 1990 432; Abkürzung JV. Vom Bundesrat am 28. Juni 1990 genehmigt.
 
 <sup>40</sup> Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
