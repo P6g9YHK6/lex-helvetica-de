@@ -3,25 +3,25 @@ canton: "LU"
 nr: "711d"
 title: "Verordnung zum Schutz des Rotsees und seiner Ufer"
 link: "https://srl.lu.ch/app/de/texts_of_law/711d"
-version_date: "2007-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2013-04-30"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Nr. 711d Verordnung zum Schutze des Rotsees und seiner Ufer 
+## Nr. 711d Verordnung zum Schutze des Rotsees und seiner Ufer 
 
-## vom 9. November 1964* (Stand 1. Januar 2007)
+## vom 9. November 1964* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_9_november_1964_stand_1_januar_2007-1],[^vom_9_november_1964_stand_1_januar_2007-2] auf Antrag des Baudepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_9_november_1964_stand_1_januar_2010-1],[^vom_9_november_1964_stand_1_januar_2010-2] auf Antrag des Baudepartementes,
 
 beschliesst:
 
-[^vom_9_november_1964_stand_1_januar_2007-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_9_november_1964_stand_1_januar_2007-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
+[^vom_9_november_1964_stand_1_januar_2010-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_9_november_1964_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
 
 ## I. Geschütztes Gebiet
 
@@ -67,32 +67,41 @@ Unterhalt Die baulichen Anlagen müssen gut unterhalten werden. Ungenügend unte
 
 ### Pflanzen- und Vogelschutz
 
+### [^entfernt_werden_die-1] entfernt werden. Die
+
+[^entfernt_werden_die-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 7, 10 und 19 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
+
 #### § 7 <a id="art-7"></a>
 
 <sup>1</sup> Jede Schädigung der Riedflora, des Schilfes und der Seerosen durch Begehen, Einschnitte, Einstellen von Booten usw. sowie die Benützung nicht bewilligter Schilflücken sind untersagt.
 
 <sup>2</sup> …[^art_7-1]
 
-<sup>3</sup> Bäume, ausgenommen Obstbäume, und Gebüschgruppen dürfen im geschützten Gebiet nur mit Bewilligung der Dienststelle Umwelt und Energie[^art_7-2] entfernt werden. Die Bewilligung wird erteilt, wenn das Landschaftsbild nicht beeinträchtigt wird.[^art_7-3]
+<sup>3</sup> Bäume, ausgenommen Obstbäume, und Gebüschgruppen dürfen im geschützten Gebiet nur mit Bewilligung der Dienststelle Landwirtschaft und Wald Bewilligung wird erteilt, wenn das Landschaftsbild nicht beeinträchtigt wird.[^art_7-2]
 
 <sup>4</sup> Im Pflanzen- und Vogelschutzgebiet ist es verboten, Pflanzen zu pflücken, auszugraben oder auszureissen sowie die Brut der Vögel zu stören.
 
-<sup>5</sup> …[^art_7-4]
+<sup>5</sup> …[^art_7-3]
 
 <sup>6</sup> Die ordentliche landwirtschaftliche Nutzung bleibt vorbehalten.
 
 [^art_7-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-[^art_7-2]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
-[^art_7-3]: Fassung gemäss Änderung vom 24. Januar 1966, in Kraft seit dem 1. Februar 1966 (V XVII 12).
-[^art_7-4]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^art_7-2]: Fassung gemäss Änderung vom 24. Januar 1966, in Kraft seit dem 1. Februar 1966 (V XVII 12).
+[^art_7-3]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
 ### Ausnahmebewilligungen
 
+### schriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt
+
+### werden.
+
+### .
+
 #### § 8[^art_8-1] <a id="art-8"></a>
 
-<sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
+<sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvor-
 
-<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_8-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_8-3].
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_8-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_8-3]
 
 [^art_8-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_8-2]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -104,48 +113,49 @@ Unterhalt Die baulichen Anlagen müssen gut unterhalten werden. Ungenügend unte
 
 ## III. Verfahrensvorschriften
 
-### § 10[^art_10-1] <a id="art-10"></a>
+### ,
+
+### entscheidet die Dienststelle
+
+### 16
+
+#### § 10[^art_10-1] <a id="art-10"></a>
 
 Zuständigkeit
 
-<sup>1</sup> Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_10-2], b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+<sup>1</sup> Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_10-2] b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_10-3] entscheidet die Dienststelle Umwelt und Energie.
+<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_10-3] Landwirtschaft und Wald.
 
 [^art_10-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_10-2]: SRL Nr. 736
 [^art_10-3]: SR 451
 
-## §§ 11–16[^11_1615-1]
+## §§ 11–16 [^11_16_15-1]
 
-[^11_1615-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^11_16_15-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-## IV. Strafbestimmungen[^iv_strafbestimmungen16-1]
+## IV. Strafbestimmungen
 
-[^iv_strafbestimmungen16-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-### § 17[^art_17-1] <a id="art-17"></a>
+### § 17 [^art_17-1] <a id="art-17"></a>
 
 [^art_17-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
 ### 5
 
-#### § 18[^art_18-1] <a id="art-18"></a>
-
-[^art_18-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+#### § 18 <a id="art-18"></a>
 
 ## V. Übergangs- und Schlussbestimmungen
 
 ### § 19[^art_19-1] <a id="art-19"></a>
 
-Bestandesaufnahme Die Dienststelle Umwelt und Energie[^art_19-2] führt ein Verzeichnis der bewilligungspflichtigen Anlagen und nimmt den Bestand der geschützten Bäume und Gebüschgruppen und des Schilfgürtels mit den bestehenden Schneisen auf.
+Bestandesaufnahme Die Dienststelle Landwirtschaft und Wald führt ein Verzeichnis der bewilligungspflichtigen Anlagen und nimmt den Bestand der geschützten Bäume und Gebüschgruppen und des Schilfgürtels mit den bestehenden Schneisen auf.
 
 [^art_19-1]: Fassung gemäss Änderung vom 24. Januar 1966, in Kraft seit dem 1. Februar 1966 (V XVII 12).
-[^art_19-2]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
 
 ### § 20 <a id="art-20"></a>
 
-Ausserkraftsetzung von Vorschriften Mit dem Inkrafttreten dieser Verordnung werden die widersprechenden Bestimmungen des Bau- und Zonenreglementes der Gemeinde Ebikon[^art_20-1] aufgehoben.
+Ausserkraftsetzung von Vorschriften Mit dem Inkrafttreten dieser Verordnung werden die widersprechenden Bestimmungen des Bau- und Zonenreglementes der Gemeinde Ebikon[^art_20-1]  aufgehoben.
 
 [^art_20-1]: V XV 778
 
