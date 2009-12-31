@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.1](172.1%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20kantonalen%20Verwaltung%20%28OG%20RR%29.md) | Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung | OG RR | 2005-01-01 | 2007-09-01 |
-| [172.11](172.11%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20kantonalen%20Verwaltung%20%28VOG%20RR%29.md) | Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung | VOG RR | 2006-05-01 | 2008-10-01 |
+| [172.1](172.1%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20kantonalen%20Verwaltung%20%28OG%20RR%29.md) | Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung | OG RR | 2005-01-01 | 2010-01-01 |
+| [172.11](172.11%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20kantonalen%20Verwaltung%20%28VOG%20RR%29.md) | Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung | VOG RR | 2006-05-01 | 2010-01-01 |
 | [172.110.1](172.110.1%20Organisationsverordnung%20der%20Direktion%20der%20Justiz%20und%20des%20Innern%20%28JIOV%29.md) | Organisationsverordnung der Direktion der Justiz und des Innern | JIOV | 2009-11-01 | 2009-11-01 |
 | [172.15](172.15%20Verordnung%20%C3%BCber%20das%20Rekursverfahren%20vor%20dem%20Regierungsrat.md) | Verordnung über das Rekursverfahren vor dem Regierungsrat |  | 1999-10-01 | 2007-09-01 |
 | [172.16](172.16%20Rechtsetzungsverordnung%20%28RSV%29.md) | Rechtsetzungsverordnung | RSV | 2001-01-01 | 2001-01-01 |
