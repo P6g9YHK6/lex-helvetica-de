@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [120.6](120.6%20Verordnung%20%C3%BCber%20die%20finanziellen%20Leistungen%20an%20die%20Kantone%20zur%20Wahrung%E2%80%A6%20%28BWIS-Abgeltungsverordnung%29.md) | Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung) |  | 2000-01-01 | 2009-01-01 ([AS 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [120.71](120.71%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20sicherheitspolitischen%20F%C3%BChrung%20des%20Bundesrats.md) | Verordnung vom 24. Oktober 2007 über die Organisation der sicherheitspolitischen Führung des Bundesrats |  | 2007-12-01 | 2009-01-01 ([AS 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [120.72](120.72%20Verordnung%20%C3%BCber%20das%20Sicherheitswesen%20in%20Bundesverantwortung%20%28VSB%29%20%282001%29.md) | Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB) | VSB | 2001-08-01 | 2008-10-01 ([AS 2008 4295](https://fedlex.data.admin.ch/eli/oc/2008/606)) |
+| [121](121%20Bundesgesetz%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20im%20Bereich%20des%20zivilen%20Nachrichtendienstes%20%28ZNDG%29%20%282008%29.md) | Bundesgesetz vom 3. Oktober 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes (ZNDG) | ZNDG | 2010-01-01 | 2010-01-01 ([AS 2009 6565](https://fedlex.data.admin.ch/eli/oc/2009/809)) |
 | [122](122%20Verordnung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20%C2%ABAl-Qa%C3%AFda%C2%BB%20und%20verwandter%20Organisationen%20%282001%29.md) | Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen |  | 2001-11-08 | 2009-01-01 ([AS 2008 6271](https://fedlex.data.admin.ch/eli/oc/2008/855)) |
 | [124](124%20Verordnung%20%C3%BCber%20den%20Einsatz%20privater%20Sicherheitsfirmen%20durch%20den%20Bund%20%28Verordnung%20%C3%BCber%20den%20Einsatz%E2%80%A6%20%282007%29.md) | Verordnung vom 31. Oktober 2007 über den Einsatz privater Sicherheitsfirmen durch den Bund (Verordnung über den Einsatz privater Sicherheitsfirmen, VES) | VES | 2007-12-01 | 2007-12-01 ([AS 2007 5225](https://fedlex.data.admin.ch/eli/oc/2007/739)) |
 | [125](125%20Verordnung%20%C3%BCber%20das%20Tragen%20ausl%C3%A4ndischer%20Uniformen%20in%20der%20Schweiz%20und%20schweizerischer%E2%80%A6.md) | Verordnung vom 4. November 1970 über das Tragen ausländischer Uniformen in der Schweiz und schweizerischer Militäruniformen im Ausland |  | 1971-01-01 | 2001-10-01 ([AS 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
