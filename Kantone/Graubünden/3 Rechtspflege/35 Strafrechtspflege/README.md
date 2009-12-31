@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [350.395](350.395%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%E2%80%A6.md) | Beitritt des Kantons Graubünden zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004 |  | 2007-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.400](350.400%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004 |  | 1989-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.490](350.490%20Verordnung%20%C3%BCber%20das%20Verwaltungsstrafverfahren%20%28VStV%29.md) | Verordnung über das Verwaltungsstrafverfahren | VStV | 2000-04-01 | 2000-04-01 |
+| [350.500](350.500%20Gesetz%20%C3%BCber%20den%20Justizvollzug%20im%20Kanton%20Graub%C3%BCnden%20%28Justizvollzugsgesetz%2C%20JVG%29.md) | Gesetz über den Justizvollzug im Kanton Graubünden | Justizvollzugsgesetz, JVG | 2010-01-01 | 2010-01-01 |
