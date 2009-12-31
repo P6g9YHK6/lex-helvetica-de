@@ -3,7 +3,7 @@ canton: "LU"
 nr: "26a"
 title: "Informatikverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/26a"
-version_date: "2008-08-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2016-06-17"
 in_force_since: "2008-08-01"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 26a Informatikverordnung 
 
-## vom 1. Juli 2008* (Stand 1. August 2008)
+## vom 1. Juli 2008* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom 7. März 2005[^vom_1_juli_2008_stand_1_august_2008-1] sowie § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_1_juli_2008_stand_1_august_2008-2] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom 7. März 2005[^vom_1_juli_2008_stand_1_januar_2010-1] sowie § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_1_juli_2008_stand_1_januar_2010-2] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_1_juli_2008_stand_1_august_2008-1]: SRL Nr. 26
-[^vom_1_juli_2008_stand_1_august_2008-2]: SRL Nr. 38
+[^vom_1_juli_2008_stand_1_januar_2010-1]: SRL Nr. 26
+[^vom_1_juli_2008_stand_1_januar_2010-2]: SRL Nr. 38
 
 ## I. Anwendungsbereich
 
@@ -36,11 +36,13 @@ Zweck Diese Verordnung regelt die Informatikorganisation. Vorbehalten bleiben ei
 
 <sup>1</sup> Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte.
 
-<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die im 2
+<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Lu- 2
 
-Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen sowie die Universität.
+zerner Psychiatrie), die im Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen sowie die Universität.[^art_2-1]
 
 <sup>3</sup> Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
+
+[^art_2-1]: Fassung gemäss Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 309). 
 
 ## II. Allgemeines
 
@@ -126,7 +128,7 @@ Infrastruktur Die DIN ist für den Betrieb der Infrastruktur zuständig und rich
 
 ### § 16 <a id="art-16"></a>
 
-Kundenorientierung Die Informatik richtet sich nach den Bedürfnissen und Anforderungen der Leistungsbezüger aus. Dazu werden die Leistungen (Services) in Form von Produkten und Pro-duktegruppen angeboten.
+Kundenorientierung Die Informatik richtet sich nach den Bedürfnissen und Anforderungen der Leistungsbezüger aus. Dazu werden die Leistungen (Services) in Form von Produkten und Produktegruppen angeboten.
 
 ### § 17 Leistungserbringer <a id="art-17"></a>
 
