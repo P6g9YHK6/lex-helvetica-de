@@ -4,7 +4,7 @@ nr: "955"
 title: "Gewerbepolizeigesetz"
 short: "GPG"
 link: "https://srl.lu.ch/app/de/texts_of_law/955"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1995-01-23"
 in_force_since: "2005-04-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 955 Gewerbepolizeigesetz 
 
-## vom 23. Januar 1995* (Stand 1. Januar 2008)
+## vom 23. Januar 1995* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 18. März 1994[^vom_23_januar_1995_stand_1_januar_2008-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 18. März 1994[^vom_23_januar_1995_stand_1_januar_2010-1],
 
 beschliesst:
 
-[^vom_23_januar_1995_stand_1_januar_2008-1]: GR 1994 527
+[^vom_23_januar_1995_stand_1_januar_2010-1]: GR 1994 527
 
 ## I. Inhalt
 
@@ -163,10 +163,10 @@ Betrieb von Geldspielgeräten
 
 ### § 20 <a id="art-20"></a>
 
-Preisbekanntgabe[^art_20-1] Die Kantonspolizei[^art_20-2] vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
+Preisbekanntgabe[^art_20-1] Die Luzerner Polizei[^art_20-2] vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
 
 [^art_20-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
-[^art_20-2]: Gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 20, 23, 29, 29a, 31 und 33 die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt. 
+[^art_20-2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 20, 20a, 20b, 23, 29, 29a, 31 und 33 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
 ### § 20a[^art_20a-1] <a id="art-20a"></a>
 
@@ -176,7 +176,7 @@ Preisbekanntgabe[^art_20-1] Die Kantonspolizei[^art_20-2] vollzieht die bundesre
 
 ### § 20b[^art_20b-1] <a id="art-20b"></a>
 
-Gewerbe der Reisenden Die Kantonspolizei ist zuständig für den Vollzug der bundesrechtlichen Vorschriften über das Gewerbe der Reisenden.
+Gewerbe der Reisenden Die Luzerner Polizei ist zuständig für den Vollzug der bundesrechtlichen Vorschriften über das Gewerbe der Reisenden.
 
 [^art_20b-1]: Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
@@ -220,11 +220,11 @@ Sondersteuer
 
 Bewilligungspflicht
 
-<sup>1</sup> Wer ein Unterhaltungsgewerbe, gewerbsmässig ein Spiellokal oder ein Geschicklichkeitsspielgerät betreibt, bedarf einer Bewilligung der Kantonspolizei.[^art_23-1]
+<sup>1</sup> Wer ein Unterhaltungsgewerbe, gewerbsmässig ein Spiellokal oder ein Geschicklichkeitsspielgerät betreibt, bedarf einer Bewilligung der Luzerner Polizei.[^art_23-1]
 
 <sup>2</sup> Diese Bewilligung ist nicht erforderlich für a. Darbietungen und Schaustellungen mit überwiegend kulturellem, sportlichem, wissenschaftlichem oder erzieherischem Charakter, b. Darbietungen und Schaustellungen, wie Variétés und Vorträge in patentierten Wirtschaftsbetrieben, für die keine Zutrittsbeschränkungen gelten, c. ein Unterhaltungsgewerbe, für das eine spezielle Bewilligung mit entsprechenden Voraussetzungen erforderlich ist, und d. Kinos[^art_23-2].
 
-<sup>3</sup> Im Zweifel entscheidet die Kantonspolizei, ob eine Bewilligung erforderlich ist.
+<sup>3</sup> Im Zweifel entscheidet die Luzerner Polizei, ob eine Bewilligung erforderlich ist.
 
 [^art_23-1]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 [^art_23-2]: Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
@@ -288,13 +288,14 @@ d. bei der Ausübung der bewilligten Tätigkeit in schwerwiegender Weise gegen d
 
 Vollzug
 
-<sup>1</sup> Die Kantonspolizei vollzieht dieses Gesetz.
+<sup>1</sup> Die Luzerner Polizei vollzieht dieses Gesetz.
 
 <sup>2</sup> Sie ist jederzeit berechtigt, Kontrollen durchzuführen. Zu diesem Zweck ist ihr Zugang zu Räumlichkeiten zu verschaffen, Einsicht in Bücher, Unterlagen, Belege und Aufzeichnungen zu gewähren sowie Auskunft zu erteilen.
 
-<sup>3</sup> Sie kann für ihre Kontrolltätigkeit die Stadtpolizei beiziehen.[^art_29-1]
+<sup>3</sup> Sie kann für ihre Kontrolltätigkeit die Stadtpolizei[^art_29-1] beiziehen.[^art_29-2]
 
-[^art_29-1]: Fassung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331). 
+[^art_29-1]: Gemäss Vereinbarung vom 10. November 2009 wurden die Stadtpolizei und die Kantonspolizei Luzern per 1. Januar 2010 zur Luzerner Polizei zusammengelegt (RR Protokoll Nr. 1281). 
+[^art_29-2]: Fassung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331). 
 
 ## XI. Einziehen von Forderungen für Dritte[^xi_einziehen_von_forderungen_für_dritte3-1]
 
@@ -322,7 +323,7 @@ Rechtsmittel Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrech
 
 <sup>3</sup> Ist mit der Übertretung ein finanzieller Vorteil verbunden, wirkt dies in der Regel strafschärfend. Wird aus Gewinnsucht gehandelt, muss die Höhe der Busse mindestens dem erzielten Vorteil gleichkommen, wobei die Höchstansätze für Bussen nicht gelten.
 
-<sup>4</sup> In besonders leichten Fällen kann die Kantonspolizei eine Verwarnung aussprechen, anstatt die Strafverfolgung zu beantragen.
+<sup>4</sup> In besonders leichten Fällen kann die Luzerner Polizei eine Verwarnung aussprechen, anstatt die Strafverfolgung zu beantragen.
 
 <sup>5</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -340,7 +341,7 @@ Strafrechtliche Verantwortung
 
 #### § 33 <a id="art-33"></a>
 
-Meldepflicht Sämtliche Urteile, Strafentscheide und Einstellungsverfügungen aus dem Bereich dieses Gesetzes sind der Kantonspolizei in vollständiger Ausfertigung mitzuteilen.
+Meldepflicht Sämtliche Urteile, Strafentscheide und Einstellungsverfügungen aus dem Bereich dieses Gesetzes sind der Luzerner Polizei in vollständiger Ausfertigung mitzuteilen.
 
 ## XIV. Schlussbestimmungen
 
