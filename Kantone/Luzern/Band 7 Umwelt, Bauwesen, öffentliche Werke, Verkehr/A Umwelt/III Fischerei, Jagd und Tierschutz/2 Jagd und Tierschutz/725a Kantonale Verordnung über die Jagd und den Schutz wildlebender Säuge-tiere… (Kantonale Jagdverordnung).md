@@ -1,10 +1,10 @@
 ---
 canton: "LU"
 nr: "725a"
-title: "Kantonale Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
-short: "Kantonale Jagdverordnung, JV"
+title: "Kantonale Verordnung über die Jagd und den Schutz wildlebender Säuge-tiere und Vögel"
+short: "Kantonale Jagdverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/725a"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2018-01-23"
 in_force_since: "2004-04-01"
@@ -13,29 +13,30 @@ source_format: "pdf"
 
 # Nr. 725a Kantonale Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonale Jagdverordnung) 
 
-## vom 28. Juni 1990* (Stand 1. Januar 2008)
+## vom 28. Juni 1990* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 1, 8 Absatz 1, 18 Absatz 6, 20 Absatz 2, 21 Absätze 4 und 6, 23 Absatz 1, 24, 31 Absätze 1 und 2, 32 Absätze 1 und 2, 39 Absatz 2, 41, 47 Absatz 3, 48 Absatz 2, 49 Absatz 2d und 50 Absatz 1c des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^vom_28_juni_1990_stand_1_januar_2008-1],[^vom_28_juni_1990_stand_1_januar_2008-2] auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf die §§ 2 Absatz 1, 8 Absatz 1, 18 Absatz 6, 20 Absatz 2, 21 Absätze 4 und 6, 23 Absatz 1, 24, 31 Absätze 1 und 2, 32 Absätze 1 und 2, 39 Absatz 2, 41, 47 Absatz 3, 48 Absatz 2, 49 Absatz 2d und 50 Absatz 1c des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^vom_28_juni_1990_stand_1_januar_2010-1],[^vom_28_juni_1990_stand_1_januar_2010-2] auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_28_juni_1990_stand_1_januar_2008-1]: SRL Nr. 725
-[^vom_28_juni_1990_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208). 
+[^vom_28_juni_1990_stand_1_januar_2010-1]: SRL Nr. 725
+[^vom_28_juni_1990_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208). 
 
 ### 1. Allgemeine Bestimmungen[^1_allgemeine_bestimmungen3-1]
 
 [^1_allgemeine_bestimmungen3-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
 
-#### § 1[^art_1-1] Zuständige Behörden <a id="art-1"></a>
+#### § 1 Zuständige Behörden <a id="art-1"></a>
 
-<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Kantonalen Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz) vom 5. Dezember 1989[^art_1-2].
+<sup>4</sup>
+
+<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Kantonalen Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz) vom 5. Dezember 1989 .
+
+<sup>5</sup>
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald nimmt die im Kantonalen Jagdgesetz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr. 2
-
-[^art_1-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-[^art_1-2]: SRL Nr. 725. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 #### § 1a[^art_1a-1] <a id="art-1a"></a>
 
@@ -216,25 +217,27 @@ Zeitliche Jagdbeschränkungen Es gelten folgende Jagdzeiten: a. Rehbock: Vom 1. 
 
 [^art_19-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
 
-#### § 20[^art_20-1] Gems- und Rothirschjagd <a id="art-20"></a>
+#### § 20 Gems- und Rothirschjagd <a id="art-20"></a>
+
+<sup>23</sup>
 
 <sup>1</sup> Gemsen und Rothirsche dürfen nur mit der Kugel erlegt werden.
 
-<sup>2</sup> Die Erlegung von Gemsen und Rothirschen ist innert 24 Stunden nach dem Abschuss der Dienststelle Landwirtschaft und Wald schriftlich zu melden.[^art_20-2]
+<sup>2</sup> Die Erlegung von Gemsen und Rothirschen ist innert 24 Stunden nach dem Abschuss der Dienststelle Landwirtschaft und Wald schriftlich zu melden.[^art_20-1]
 
-[^art_20-1]: Fassung gemäss Änderung vom 30. Juni 2000, in Kraft seit dem 1. August 2000 (G 2000 254).
-[^art_20-2]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+[^art_20-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
 
-#### § 20a[^art_20a-1] Wildschweinjagd <a id="art-20a"></a>
+#### § 20a Wildschweinjagd <a id="art-20a"></a>
+
+<sup>25</sup>
 
 <sup>1</sup> Wildschweine dürfen nur mit der Kugel oder mit Flintenlaufgeschossen erlegt werden.
 
-<sup>2</sup> Die Erlegung von Wildschweinen während der Schonzeit (Art. 3<sup>bis</sup> Abs. 2 der eidgenössischen Jagdverordnung vom 29. Februar 1988[^art_20a-2] ist nur mit einer Bewilligung der Dienststelle Landwirtschaft und Wald erlaubt. Diese kann die Bewilligung mit Auflagen und Bedingungen verknüpfen.
+<sup>2</sup> Die Erlegung von Wildschweinen während der Schonzeit (Art. 3<sup>bis</sup> Abs. 2 der eidgenössischen Jagdverordnung vom 29. Februar 1988[^art_20a-1] ) ist nur mit einer Bewilligung der Dienststelle Landwirtschaft und Wald erlaubt. Diese kann die Bewilligung mit Auflagen und Bedingungen verknüpfen.
 
 <sup>3</sup> Die Erlegung von Wildschweinen ist innert 24 Stunden nach dem Abschuss der Dienststelle Landwirtschaft und Wald schriftlich zu melden.
 
-[^art_20a-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-[^art_20a-2]: SR 922.01
+[^art_20a-1]: SR 922.01
 
 #### § 21 Jagdwaffen und Hilfsmittel <a id="art-21"></a>
 
@@ -265,34 +268,35 @@ Zeitliche Jagdbeschränkungen Es gelten folgende Jagdzeiten: a. Rehbock: Vom 1. 
 
 [^art_22-1]: Aufgehoben durch Änderung vom 30. Juni 2000, in Kraft seit dem 1. August 2000 (G 2000 254).
 
-#### § 23[^art_23-1] <a id="art-23"></a>
+#### § 23 [^art_23-1] <a id="art-23"></a>
 
 Beizjagd Die Beizjagd (Falknerei) bedarf einer Bewilligung der Dienststelle Landwirtschaft und Wald. Diese legt die Auflagen und Bedingungen fest.
 
 [^art_23-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
 
-#### § 24 Jagdhunde <a id="art-24"></a>
+#### 30
+
+#### 34
+
+##### § 24 Jagdhunde <a id="art-24"></a>
 
 <sup>1</sup> Für die laute Jagd dürfen ausser Stöberer-Hunden und Laufhunden nur Jagdhunde mit einer Widerristhöhe bis 42 cm verwendet werden.[^art_24-1]
 
-<sup>2</sup> Für die Schweiss- und Vorsteharbeit dürfen grössere Hunde verwendet werden.[^art_24-2]
+<sup>2</sup> Für die Schweiss- und Vorsteharbeit dürfen grössere Hunde verwendet werden.
 
-<sup>3</sup> Für die Raubwildjagd ist der Einsatz geeigneter Jagdhunde gestattet.[^art_24-3]
+<sup>3</sup> Für die Raubwildjagd ist der Einsatz geeigneter Jagdhunde gestattet. [^art_24-2]
 
-<sup>4</sup> Für die Sommerbockjagd dürfen Hunde nur zu Schweissarbeit verwendet werden.[^art_24-4] 9
+<sup>4</sup> Für die Sommerbockjagd dürfen Hunde nur zu Schweissarbeit verwendet werden. 9
 
-<sup>5</sup> Jede Jagdgesellschaft muss jederzeit einen zur Nachsuche geeigneten, mit Prüfungsausweis versehenen Jagdhund anfordern können.[^art_24-5]
+<sup>5</sup> Jede Jagdgesellschaft muss jederzeit einen zur Nachsuche geeigneten, mit Prüfungsausweis versehenen Jagdhund anfordern können.[^art_24-3]
 
-<sup>6</sup> Der Regierungsrat ordnet die Prüfung von Schweisshunden in einem Reglement.[^art_24-6]
+<sup>6</sup> Der Regierungsrat ordnet die Prüfung von Schweisshunden in einem Reglement.
 
 [^art_24-1]: Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6. 
 [^art_24-2]: Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6. 
 [^art_24-3]: Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6. 
-[^art_24-4]: Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6. 
-[^art_24-5]: Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6. 
-[^art_24-6]: Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6. 
 
-#### § 25 <a id="art-25"></a>
+##### § 25 <a id="art-25"></a>
 
 Kontrollgänge im Jagdrevier Jagdpächter und Jagdaufseher dürfen auf ihren Kontrollgängen das Jagdrevier das ganze Jahr mit der Jagdwaffe begehen.
 
@@ -306,7 +310,7 @@ Kontrollgänge im Jagdrevier Jagdpächter und Jagdaufseher dürfen auf ihren Kon
 
 #### § 27[^art_27-1] <a id="art-27"></a>
 
-Haltung geschützter Tiere Die Dienststelle Landwirtschaft und Wald bewilligt das Halten geschützter Tiere (Art. 10 des eidgenössischen Jagdgesetzes vom 20. Juni 1986[^art_27-2].
+Haltung geschützter Tiere Die Dienststelle Landwirtschaft und Wald bewilligt das Halten geschützter Tiere (Art. 10 des eidgenössischen Jagdgesetzes vom 20. Juni 1986 [^art_27-2] ).
 
 [^art_27-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
 [^art_27-2]: SR 922.0
@@ -373,29 +377,28 @@ Entschädigung Eine allfällige Entschädigung der Mitglieder der Revierkommissi
 
 #### § 35a[^art_35a-1] Beitragsverfahren <a id="art-35a"></a>
 
-<sup>1</sup> Der Grundbesitzer, der Beiträge an die Kosten von Schutzvorkehren beansprucht, hat bei der zuständigen Gemeinde ein Beitragsgesuch einzureichen und einen Augenschein der Revierkommission zu beantragen. Das Gesuch ist jeweils bis spätestens Ende Februar einzureichen. Später eingereichte Gesuche sind im laufenden Kalenderjahr nicht mehr zu berücksichtigen.[^art_35a-2] 12
+<sup>1</sup> Der Grundbesitzer, der Beiträge an die Kosten von Schutzvorkehren beansprucht, hat bei der zuständigen Gemeinde ein Beitragsgesuch einzureichen und einen Augenschein der Revierkommission zu beantragen. Das Gesuch ist jeweils bis spätestens Ende Februar einzureichen. Später eingereichte Gesuche sind im laufenden Kalenderjahr nicht mehr zu berücksichtigen. 12
 
-<sup>2</sup> Die zuständige Gemeinde setzt die Revierkommission über das Gesuch des Grundbesitzers in Kenntnis.[^art_35a-3]
+<sup>2</sup> Die zuständige Gemeinde setzt die Revierkommission über das Gesuch des Grundbesitzers in Kenntnis.[^art_35a-2]
 
 <sup>3</sup> Die Revierkommission setzt rechtzeitig einen Augenschein mit dem Grundbesitzer an. Nach dem Augenschein gibt sie ihre Empfehlungen ab und beziffert die beitragsberechtigte Summe für die empfohlenen Schutzvorkehren, was in einem Protokoll festzuhalten ist.
 
-<sup>4</sup> Sind Wildschäden vorwiegend wegen übersetzter Wildbestände zu befürchten, beantragt die Revierkommission der Dienststelle Landwirtschaft und Wald die Anordnung eines vermehrten Abschusses.[^art_35a-4]
+<sup>4</sup> Sind Wildschäden vorwiegend wegen übersetzter Wildbestände zu befürchten, beantragt die Revierkommission der Dienststelle Landwirtschaft und Wald die Anordnung eines vermehrten Abschusses.[^art_35a-3]
 
-<sup>5</sup> Sind Schutzvorkehren empfohlen und ausgeführt worden, werden sie von der Revierkommission kontrolliert. Danach nimmt diese Stellung zum Beitragsgesuch und stellt der zuständigen Gemeinde einen Antrag.[^art_35a-5]
+<sup>5</sup> Sind Schutzvorkehren empfohlen und ausgeführt worden, werden sie von der Revierkommission kontrolliert. Danach nimmt diese Stellung zum Beitragsgesuch und stellt der zuständigen Gemeinde einen Antrag. [^art_35a-4]
 
-<sup>6</sup> Vor der Beitragsverfügung gewährt die zuständige Gemeinde dem Gesuchsteller das rechtliche Gehör.[^art_35a-6]
+<sup>6</sup> Vor der Beitragsverfügung gewährt die zuständige Gemeinde dem Gesuchsteller das rechtliche Gehör. [^art_35a-5]
 
-<sup>7</sup> Die zuständige Gemeinde lässt die Beitragsverfügung mit Abschriften des Gesuchs und der detaillierten und quittierten Kostenbelege der Dienststelle Landwirtschaft und Wald und der Jagdgesellschaft zukommen.[^art_35a-7]
+<sup>7</sup> Die zuständige Gemeinde lässt die Beitragsverfügung mit Abschriften des Gesuchs und der detaillierten und quittierten Kostenbelege der Dienststelle Landwirtschaft und Wald und der Jagdgesellschaft zukommen. [^art_35a-6]
 
 [^art_35a-1]: Eingefügt durch Änderung vom 12. Februar 1993, in Kraft seit dem 1. April 1993 (G 1993 157).
 [^art_35a-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-[^art_35a-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-[^art_35a-4]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+[^art_35a-3]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+[^art_35a-4]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 [^art_35a-5]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 [^art_35a-6]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-[^art_35a-7]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-#### § 36[^art_36-1] <a id="art-36"></a>
+#### § 36 [^art_36-1] <a id="art-36"></a>
 
 Beiträge an Schutzvorkehren für landwirtschaftliche Kulturen[^art_36-2]
 
@@ -411,7 +414,7 @@ Beiträge an Schutzvorkehren für landwirtschaftliche Kulturen[^art_36-2]
 
 #### § 36a[^art_36a-1] Beiträge an Schutzvorkehren für Erwerbsobstkulturen <a id="art-36a"></a>
 
-<sup>1</sup> Die Revierkommission zieht zur fachtechnischen Beratung die Dienststelle Landwirtschaft und Wald bei.[^art_36a-2]
+<sup>1</sup> Die Revierkommission zieht zur fachtechnischen Beratung die Dienststelle Landwirtschaft und Wald bei. [^art_36a-2]
 
 <sup>2</sup> An die Kosten für das Drahtgeflecht zum Schutz von Erwerbsobstkulturen leisten die Jagdgesellschaft 10, die Einwohnergemeinde 60 und die Jagdkasse 30 Prozent.
 
@@ -442,19 +445,19 @@ Nicht beitragsberechtigte Schutzvorkehren Vorkehren zum Schutz von Gemüse-, Bee
 
 <sup>2</sup> Während der Schonzeit sind Selbsthilfemassnahmen gegen Dachse, Füchse und Marder nicht erlaubt. Die Dienststelle Landwirtschaft und Wald kann, wenn diese Tiere erheblichen Schaden anrichten, Ausnahmen bewilligen.[^art_37-1]
 
-<sup>3</sup> Als geschützte Vögel, gegen die Selbsthilfemassnahmen zulässig sind, gelten Haussperlinge, Stare, Wacholderdrosseln und Amseln.[^art_37-2] 14
+<sup>3</sup> Als geschützte Vögel, gegen die Selbsthilfemassnahmen zulässig sind, gelten Haussperlinge, Stare, Wacholderdrosseln und Amseln. 14
 
-<sup>4</sup> Selbsthilfemassnahmen gegen Vögel sind nur ausserhalb der Brutzeit zulässig.[^art_37-3]
+<sup>4</sup> Selbsthilfemassnahmen gegen Vögel sind nur ausserhalb der Brutzeit zulässig.[^art_37-2]
 
-<sup>5</sup> Als Hilfsmittel dürfen die gemäss § 21 erlaubten Jagdwaffen und die Kastenfalle verwendet werden.[^art_37-4]
+<sup>5</sup> Als Hilfsmittel dürfen die gemäss § 21 erlaubten Jagdwaffen und die Kastenfalle verwendet werden. [^art_37-3]
 
-<sup>6</sup> Selbsthilfemassnahmen gegen jagdbare Tiere (Absatz 1) und geschützte Vögel (Absatz 2) sind auf nicht bewaldetem Grund und Boden in einem Umkreis der Wohn- und Ökonomiegebäude von 100 m gestattet.[^art_37-5]
+<sup>6</sup> Selbsthilfemassnahmen gegen jagdbare Tiere (Absatz 1) und geschützte Vögel (Absatz 2) sind auf nicht bewaldetem Grund und Boden in einem Umkreis der Wohn- und Ökonomiegebäude von 100 m gestattet. [^art_37-4]
 
-<sup>7</sup> Im Umkreis abgelegener Gebäude ist der Abschuss nur gestattet, wenn sie dauernd bewohnt oder mit Nutztieren besetzt sind.[^art_37-6]
+<sup>7</sup> Im Umkreis abgelegener Gebäude ist der Abschuss nur gestattet, wenn sie dauernd bewohnt oder mit Nutztieren besetzt sind. [^art_37-5]
 
-<sup>8</sup> Das Anlocken von Tieren ist verboten.[^art_37-7]
+<sup>8</sup> Das Anlocken von Tieren ist verboten. [^art_37-6]
 
-<sup>9</sup> Der Abschuss von Haarraubwild ist innert zweier Tage der Jagdgesellschaft zu melden.[^art_37-8]
+<sup>9</sup> Der Abschuss von Haarraubwild ist innert zweier Tage der Jagdgesellschaft zu melden. [^art_37-7]
 
 [^art_37-1]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9. 
 [^art_37-2]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9. 
@@ -463,7 +466,6 @@ Nicht beitragsberechtigte Schutzvorkehren Vorkehren zum Schutz von Gemüse-, Bee
 [^art_37-5]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9. 
 [^art_37-6]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9. 
 [^art_37-7]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9. 
-[^art_37-8]: Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9. 
 
 ### 9. Entschädigung von Wildschaden
 
@@ -475,11 +477,12 @@ Bagatellschaden Für Schäden unter Fr. 100.– pro Jahr, die von jagdbaren Tier
 
 <sup>1</sup> Gesuche um Entschädigung von Wildschaden nach den §§ 50 und 51 des Kantonalen Jagdgesetzes sind sofort nach Wahrnehmung des Schadens unter Angabe von Schadenort und Schadenhöhe bei der Dienststelle Landwirtschaft und Wald einzureichen.
 
-<sup>2</sup> Ist die Entschädigung aus Mitteln des Natur- und Heimatschutzes zu bezahlen, leitet die Dienststelle Landwirtschaft und Wald das Gesuch mit einer Stellungnahme der Dienststelle Umwelt und Energie weiter.
+<sup>2</sup> …[^art_39-2]
 
 <sup>3</sup> Tiere im Sinn von § 50 Absatz 1c des Kantonalen Jagdgesetzes sind Taggreifvögel. 15
 
 [^art_39-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+[^art_39-2]: Aufgehoben durch Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470). 
 
 #### § 40 Entschädigungspflicht der Jagdgesellschaft <a id="art-40"></a>
 
@@ -505,7 +508,7 @@ Bagatellschaden Für Schäden unter Fr. 100.– pro Jahr, die von jagdbaren Tier
 
 #### § 42[^art_42-1] <a id="art-42"></a>
 
-Übertretungen Übertretungen der §§ 17, 18, 19, 20, 20a, 21, 22, 26 Absatz 2 und § 37 werden mit Busse[^art_42-2] bestraft.
+Übertretungen Übertretungen der §§ 17, 18, 19, 20, 20a, 21, 22, 26 Absatz 2 und § 37 werden mit Busse [^art_42-2]  bestraft.
 
 [^art_42-1]: Fassung gemäss Änderung vom 30. Juni 2000, in Kraft seit dem 1. August 2000 (G 2000 254).
 [^art_42-2]: Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
@@ -514,7 +517,7 @@ Bagatellschaden Für Schäden unter Fr. 100.– pro Jahr, die von jagdbaren Tier
 
 #### § 43 <a id="art-43"></a>
 
-Aufhebung eines Erlasses Die Verordnung über Jagd und Vogelschutz vom 23. März 1961[^art_43-1] wird aufgehoben. 16
+Aufhebung eines Erlasses Die Verordnung über Jagd und Vogelschutz vom 23. März 1961[^art_43-1]  wird aufgehoben. 16
 
 [^art_43-1]: V XVI 171 (SRL Nr. 725a)
 
@@ -530,12 +533,13 @@ Luzern, 28. Juni 1990
 
 Im Namen des Regierungsrates Der Schultheiss: Muff Der Staatsschreiber: Baumeler 17
 
-Anhang [^art_44-1]
+Anhang[^art_44-1]
 
 Kantonale Jagdbanngebiete
 
-Jagdbanngebiete gemäss § 28 Absatz 1 sind: a. Jagdbanngebiet am oberen Ende des Sempachersees (Gemeinde Sempach), b. Jagdbannbezirk der Stadt Luzern (Gemeinde Luzern), c. Jagdbannbezirk Flusspartie der Reuss von der Einmündung der Emme aufwärts bis zur Reussinsel, soweit die Reuss in diesem Abschnitt in der Gemeinde Littau liegt.
+Jagdbanngebiete gemäss § 28 Absatz 1 sind: a. Jagdbanngebiet am oberen Ende des Sempachersees (Gemeinde Sempach), b. Jagdbannbezirk der Stadt Luzern (Gemeinde Luzern), c. Jagdbannbezirk Flusspartie der Reuss von der Einmündung der Emme aufwärts bis zur Reussinsel, soweit die Reuss in diesem Abschnitt im Ortsteil Littau der Gemeinde Luzern liegt[^art_44-2] .
 
 Die geografische Umschreibung der Jagdbanngebiete ergibt sich aus den entsprechenden Regierungsratsbeschlüssen.
 
 [^art_44-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+[^art_44-2]: Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
