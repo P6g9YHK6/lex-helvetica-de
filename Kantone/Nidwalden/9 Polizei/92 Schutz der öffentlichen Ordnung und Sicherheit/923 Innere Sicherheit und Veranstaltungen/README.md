@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [923.21](923.21%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit.md) | Einführungsverordnung zum Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit |  | 2008-06-01 | 2008-06-01 |
+| [923.1](923.1%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
