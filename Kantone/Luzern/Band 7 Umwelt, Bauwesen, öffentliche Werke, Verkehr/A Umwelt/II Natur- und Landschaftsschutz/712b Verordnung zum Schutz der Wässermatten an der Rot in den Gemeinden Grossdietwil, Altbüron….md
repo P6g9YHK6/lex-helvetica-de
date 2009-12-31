@@ -3,24 +3,24 @@ canton: "LU"
 nr: "712b"
 title: "Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau"
 link: "https://srl.lu.ch/app/de/texts_of_law/712b"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1996-06-11"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 712b Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau 
+## Nr. 712b Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau 
 
-## vom 11. Juni 1996* (Stand 1. Januar 2008)
+## vom 11. Juni 1996* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_11_juni_1996_stand_1_januar_2008-1], auf Antrag des Justizdepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_11_juni_1996_stand_1_januar_2010-1] , auf Antrag des Justizdepartementes,
 
 beschliesst:
 
-[^vom_11_juni_1996_stand_1_januar_2008-1]: SRL Nr. 709a
+[^vom_11_juni_1996_stand_1_januar_2010-1]: SRL Nr. 709a
 
 ## I. Allgemeine Bestimmungen
 
@@ -42,29 +42,21 @@ Bauten und Anlagen Bauten und Anlagen im Sinn der Verordnung sind: a. Hoch- und 
 
 ## II. Bestimmungen für bewässerte Parzellen
 
-### § 5 <a id="art-5"></a>
-
-Schutz und Nutzung der bewässerten Parzellen
-
-<sup>1</sup> Die bewässerten Parzellen sind, solange sie als Wässermatten genutzt werden, in ihrer herkömmlichen Ausgestaltung und mit ihren Bewässerungsanlagen und -einrichtungen zu erhalten. Ebenso sind wertvolle Lebensräume seltener Tier- und Pflanzenarten wie Tümpel, Riedflächen usw. zu erhalten.
-
-<sup>2</sup> Die bewässerten Parzellen sind als extensives Dauergrünland zu nutzen. Alle Vorkehrungen, die diesem Zweck zuwiderlaufen, sind untersagt. Im einzelnen richtet sich die Nutzung nach den Bestimmungen der Wässer- und Bewirtschaftungsverträge mit der Wässermatten-Stiftung.
-
-<sup>3</sup> In jedem Fall ist untersagt: a. eine Mistgabe von mehr als 15 t oder 20 m[^art_5-1] oder eine Kunstdüngergabe von mehr als 30 kg Stickstoff (N) und 40 kg Phosphor (P) pro Jahr und pro Hektare, b. das Ausbringen von Gülle und Klärschlamm, c. der Einsatz von Pflanzenschutzmitteln aller Art, mit Ausnahme der Einzelstockbehandlung, d. der Weidegang, mit Ausnahme der Herbstweide ab 15. September.
-
-[^art_5-1]: Gemäss Änderung vom 23. März 2004 der Verordnung zum Gesetz über den Natur- und Landschaftsschutz, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 6, 9, 11 und 12 die Bezeichnung «Amt für Natur- und Landschaftsschutz» bzw. «kantonales Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
-
 ### 3
+
+#### § 5 <a id="art-5"></a>
 
 #### § 6 <a id="art-6"></a>
 
+Betrieb und Unterhalt
+
+<sup>1</sup> Die Wässermatten-Stiftung ist zusammen mit den Bewirtschaftern zuständig für den Betrieb und den Unterhalt der Bewässerungsanlagen und -einrichtungen.
+
 <sup>2</sup> Die Stiftung schliesst im Rahmen ihrer finanziellen Möglichkeiten mit den Bewirtschaftern Wässer- und Bewirtschaftungsverträge ab, in denen insbesondere die Aufgaben der Bewirtschafter sowie die Höhe der von der Stiftung auszurichtenden Entschädigungen geregelt werden.
 
-<sup>3</sup> Ein aktuelles Verzeichnis der Parzellen, für welche Wässer- und Bewirtschaftungsverträge abgeschlossen wurden, liegt bei der Wässermatten-Stiftung sowie bei der Dienststelle Umwelt und Energie[^art_6-1] auf.
+<sup>3</sup> Ein aktuelles Verzeichnis der Parzellen, für welche Wässer- und Bewirtschaftungsverträge abgeschlossen wurden, liegt bei der Wässermatten-Stiftung sowie bei der Dienststelle Landwirtschaft und Wald auf.
 
 <sup>4</sup> Die Stiftung kontrolliert die Einhaltung der Verträge.
-
-[^art_6-1]: Gemäss Änderung vom 23. März 2004 der Verordnung zum Gesetz über den Natur- und Landschaftsschutz, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 6, 9, 11 und 12 die Bezeichnung «Amt für Natur- und Landschaftsschutz» bzw. «kantonales Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 
 
 ## III. Bestimmungen für nichtbewässerte Parzellen
 
@@ -90,24 +82,27 @@ Erstellung und Änderung von Bauten und Anlagen Die Erstellung und Änderung von
 
 Ausnahmen Ausnahmen von den Schutzvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist. Die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-### § 11 <a id="art-11"></a>
+### 9
+
+### , die Dienststelle Landwirtschaft und Wald.
+
+#### § 11 <a id="art-11"></a>
 
 Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_11-1] die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation[^art_11-2] gemäss § 58 der Planungs- und Bauverordnung vom
 
-- 27. November 2001[^art_11-3],[^art_11-4] b. für Baubewilligungen die Gemeinde,[^art_11-5] c. für andere Ausnahmebewilligungen, namentlich für Bewilligungsgesuche zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_11-6], die Dienststelle Umwelt und Energie.
+- 27. November 2001[^art_11-3],[^art_11-4] b. für Baubewilligungen die Gemeinde, c. für andere Ausnahmebewilligungen, namentlich für Bewilligungsgesuche zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966 [^art_11-5]
 
 [^art_11-1]: SR 700
 [^art_11-2]: Gemäss Änderung vom 23. März 2004 der Verordnung zum Gesetz über den Natur- und Landschaftsschutz, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt. 
 [^art_11-3]: SRL Nr. 736
 [^art_11-4]: Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385). 
-[^art_11-5]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-[^art_11-6]: SR 451
+[^art_11-5]: SR 451
 
-### § 12 <a id="art-12"></a>
+#### § 12 <a id="art-12"></a>
 
 Anhörung
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie ist bei sämtlichen Bewilligungsverfahren für Bauten und Anlagen anzuhören.
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald ist bei sämtlichen Bewilligungsverfahren für Bauten und Anlagen anzuhören.
 
 <sup>2</sup> Bei Bewilligungsverfahren, die Waldareal berühren, ist zusätzlich das zuständige Kreisforstamt anzuhören.
 
