@@ -3,26 +3,26 @@ canton: "LU"
 nr: "861"
 title: "Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven"
 link: "https://srl.lu.ch/app/de/texts_of_law/861"
-version_date: "2001-01-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1988-09-13"
 in_force_since: "2001-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 861 Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven 
+# Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven
 
-## vom 13. September 1988* (Stand 1. Januar 2001)
+vom 13.09.1988 (Stand 01.01.2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 3. November 1987[^vom_13_september_1988_stand_1_januar_200-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 3. November 1987[^preamble-1],
 
 beschliesst:
 
-[^vom_13_september_1988_stand_1_januar_200-1]: GR 1988 39
+[^preamble-1]: GR 1988 39
 
-## I. Grundsatz
+## 1 Grundsatz
 
 ### § 1 <a id="art-1"></a>
 
@@ -30,21 +30,21 @@ beschliesst:
 
 <sup>2</sup> Soweit dieses Gesetz nichts Abweichendes bestimmt, gelten die Bestimmungen des Bundesgesetzes sinngemäss.
 
-[^art_1-1]: SR 823.33
+[^art_1-1]: SR [823.33](https://db.clex.ch/link/Bund/823.33/de)
 
-## II. Bildung von Arbeitsbeschaffungsreserven
+## 2 Bildung von Arbeitsbeschaffungsreserven
 
-### § 2 <a id="art-2"></a>
+### § 2 Berechtigte Unternehmen <a id="art-2"></a>
 
-Berechtigte Unternehmen Zur Bildung von Arbeitsbeschaffungsreserven sind Unternehmen mit mindestens 10 Arbeitnehmern berechtigt. 2
+<sup>1</sup> Zur Bildung von Arbeitsbeschaffungsreserven sind Unternehmen mit mindestens 10 Arbeitnehmern berechtigt.
 
 ### § 3 Jährliche Einlage und Höchstbestand <a id="art-3"></a>
 
-<sup>1</sup> Die jährliche Einlage beträgt höchstens 15 Prozent der Berechnungsgrundlage nach Artikel 3 des Bundesgesetzes. Erreicht dieser Anteil nicht 10000 Franken, darf das Unternehmen die Einlage nicht vornehmen.
+<sup>1</sup> Die jährliche Einlage beträgt höchstens 15 Prozent der Berechnungsgrundlage nach Artikel 3 des Bundesgesetzes. Erreicht dieser Anteil nicht 10 000 Franken, darf das Unternehmen die Einlage nicht vornehmen.
 
-<sup>2</sup> Die Arbeitsbeschaffungsreserven dürfen 20 Prozent der massgebenden jährlichen Lohnsumme im Sinne der AHV-Gesetzgebung nicht übersteigen. Vorbehalten bleibt eine Erhöhung des Höchstbestandes nach Artikel 4 Absatz 2 Satz 2 des Bundesgesetzes.
+<sup>2</sup> Die Arbeitsbeschaffungsreserven dürfen 20 Prozent der massgebenden jährlichen Lohnsumme im Sinn der AHV-Gesetzgebung nicht übersteigen. Vorbehalten bleibt eine Erhöhung des Höchstbestandes nach Artikel 4 Absatz 2 Satz 2 des Bundesgesetzes.
 
-## III. Steuerliche Behandlung
+## 3 Steuerliche Behandlung
 
 ### § 4 Steuervergünstigungen <a id="art-4"></a>
 
@@ -54,32 +54,33 @@ Berechtigte Unternehmen Zur Bildung von Arbeitsbeschaffungsreserven sind Unterne
 
 ### § 5 Nachträgliche Besteuerung <a id="art-5"></a>
 
-<sup>1</sup> Der Staat Luzern und die Gemeinden besteuern die Arbeitsbeschaffungsreserven, wenn das Unternehmen a. den Nachweis der ordnungsgemässen Verwendung nicht erbringt, b. die Betriebstätigkeit einstellt, c. den Sitz oder eine Betriebsstätte ins Ausland verlegt.
+<sup>1</sup> Der Staat Luzern und die Gemeinden besteuern die Arbeitsbeschaffungsreserven, wenn das Unternehmen
 
-<sup>2</sup> Die Arbeitsbeschaffungsreserven unterliegen einer getrennt vom übrigen Einkommen oder Gewinn berechneten Jahressteuer zum Höchstsatz gemäss § 57 Absätze 1–3 beziehungsweise zum Steuersatz gemäss § 81 des Steuergesetzes[^art_5-1]. Die §§ 42 und 62 des Steuergesetzes werden nicht angewendet.[^art_5-2]
+- a. den Nachweis der ordnungsgemässen Verwendung nicht erbringt,
+- b. die Betriebstätigkeit einstellt,
+- c. den Sitz oder eine Betriebsstätte ins Ausland verlegt.
+
+<sup>2</sup> Die Arbeitsbeschaffungsreserven unterliegen einer getrennt vom übrigen Einkommen oder Gewinn berechneten Jahressteuer zum Höchstsatz gemäss § 57 Absätze 1–3 beziehungsweise zum Steuersatz gemäss § 81 des Steuergesetzes[^art_5-1]. Die §§ 42 und 62 des Steuergesetzes werden nicht angewendet.
 
 <sup>3</sup> Die Verrechnung mit Verlusten aus dem laufenden oder aus früheren Geschäftsjahren ist ausgeschlossen.
 
-[^art_5-1]: SRL Nr. 620. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^art_5-2]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+[^art_5-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de). Auf dieses Erlass wird im Folgenden nicht mehr hingewiesen.
 
-### § 6 <a id="art-6"></a>
+### § 6 Verfahren <a id="art-6"></a>
 
-Verfahren Die Festsetzung der Steuervergünstigung und das Verfahren zur nachträglichen Besteuerung der Arbeitsbeschaffungsreserven richten sich nach dem Steuergesetz. 3
+<sup>1</sup> Die Festsetzung der Steuervergünstigung und das Verfahren zur nachträglichen Besteuerung der Arbeitsbeschaffungsreserven richten sich nach dem Steuergesetz.
 
-### § 7[^art_7-1] Strafbestimmungen <a id="art-7"></a>
+### § 7 Strafbestimmungen <a id="art-7"></a>
 
 <sup>1</sup> Wird die Steuervergünstigung unrechtmässig in Anspruch genommen, werden die Bestimmungen des Steuergesetzes über die Nachsteuern und das Steuerstrafrecht angewendet.
 
 <sup>2</sup> Die Durchführung eines Strafverfahrens wegen Steuerhinterziehung schliesst eine Bestrafung wegen Steuerbetruges nach § 225 des Steuergesetzes nicht aus.
 
-[^art_7-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+## 4 Schluss- und Übergangsbestimmungen
 
-## IV. Schluss- und Übergangsbestimmungen
+### § 8 Vollzug <a id="art-8"></a>
 
-### § 8 <a id="art-8"></a>
-
-Vollzug Der Regierungsrat erlässt die Vorschriften zum Vollzug dieses Gesetzes und des Bundesgesetzes.
+<sup>1</sup> Der Regierungsrat erlässt die Vorschriften zum Vollzug dieses Gesetzes und des Bundesgesetzes.
 
 ### § 9 Verhältnis zum bisherigen Recht <a id="art-9"></a>
 
@@ -90,15 +91,30 @@ Vollzug Der Regierungsrat erlässt die Vorschriften zum Vollzug dieses Gesetzes 
 [^art_9-1]: SRL Nr. 862
 [^art_9-2]: SRL Nr. 862
 
+### § 9a Übergangsbestimmung der Änderung vom 9. März 2009 <a id="art-9a"></a>
+
+<sup>1</sup> Arbeitsbeschaffungsreserven nach diesem Gesetz können dem Bundesgesetz entsprechend bis zum 30. Juni 2008 gebildet werden.
+
+<sup>2</sup> Der Regierungsrat regelt die Auflösung der bestehenden Arbeitsbeschaffungsreserven analog zum Bundesrecht.
+
+<sup>3</sup> Er wird ermächtigt, nach deren Auflösung dieses Gesetz aufzuheben.
+
 ### § 10 Inkrafttreten <a id="art-10"></a>
 
 <sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^art_10-1].
 
 <sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum[^art_10-2].
 
-Luzern, 13. September 1988
+[^art_10-1]: Gemäss Beschluss des Regierungsrates vom 18. November 1988 tritt dieses Gesetz am 1. Dezember 1988 in Kraft.
+[^art_10-2]: Das Gesetz wurde am 17. September 1988 im Kantonsblatt veröffentlicht (K 1988 1210). Die Referendumsfrist lief am 16. November 1988 unbenützt ab.
 
-Im Namen des Grossen Rates Der Präsident: Erwin Bachmann Der Staatsschreiber: Viktor Baumeler
+K 1988 1210 | G 1988 196
 
-[^art_10-1]: Gemäss Beschluss des Regierungsrates vom 18. November 1988 tritt dieses Gesetz am 1. Dezember 1988 in Kraft. 
-[^art_10-2]: Das Gesetz wurde am 17. September 1988 im Kantonsblatt veröffentlicht (K 1988 1210). Die Referendumsfrist lief am 16. November 1988 unbenützt ab. 
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 13.09.1988 | 01.12.1988 | Erlass | Erstfassung | K 1988 1210 \| G 1988 196 |
+| 22.11.1999 | 01.01.2001 | § 5 Abs. 2 | geändert | unbekannt |
+| 22.11.1999 | 01.01.2001 | § 7 | geändert | unbekannt |
+| 09.03.2009 | 01.01.2010 | § 9a | eingefügt | G 2009 321 |
