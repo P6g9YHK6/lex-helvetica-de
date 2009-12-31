@@ -3,26 +3,26 @@ canton: "LU"
 nr: "6"
 title: "Vollziehungsverordnung zum Gesetz über die Niederlassung und den Aufenthalt"
 link: "https://srl.lu.ch/app/de/texts_of_law/6"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1954-12-23"
 in_force_since: "2003-10-01"
 source_format: "pdf"
 ---
 
-# Nr. 6 Vollziehungsverordnung zum Gesetz über das Niederlassungswesen vom 1. Dezember 1948 
+# Nr. 6 Vollziehungsverordnung zum Gesetz über die Niederlassung und den Aufenthalt 
 
-## vom 23. Dezember 1954* (Stand 1. Januar 2008)
+## vom 23. Dezember 1954* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 9 des Gesetzes über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948[^vom_23_dezember_1954_stand_1_januar_2008-1] und auf § 9 des Datenschutzgesetzes vom 2. Juli 1990[^vom_23_dezember_1954_stand_1_januar_2008-2],[^vom_23_dezember_1954_stand_1_januar_2008-3]
+gestützt auf die §§ 9, 13 und 17 des Gesetzes über die Niederlassung und den Aufenthalt vom 1. Dezember 1948[^vom_23_dezember_1954_stand_1_januar_2010-1] und auf § 9 des Datenschutzgesetzes vom 2. Juli 1990[^vom_23_dezember_1954_stand_1_januar_2010-2],[^vom_23_dezember_1954_stand_1_januar_2010-3]
 
 beschliesst:
 
-[^vom_23_dezember_1954_stand_1_januar_2008-1]: SRL Nr. 5. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_23_dezember_1954_stand_1_januar_2008-2]: SRL Nr. 38
-[^vom_23_dezember_1954_stand_1_januar_2008-3]: Fassung des Ingresses gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 293). 
+[^vom_23_dezember_1954_stand_1_januar_2010-1]: SRL Nr. 5. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_23_dezember_1954_stand_1_januar_2010-2]: SRL Nr. 38
+[^vom_23_dezember_1954_stand_1_januar_2010-3]: Fassung des Ingresses gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 428). 
 
 ### begrün-
 
@@ -53,45 +53,41 @@ beschliesst:
 
 <sup>2</sup> Sind die Voraussetzungen für die Ausstellung eines Interimsausweises dahingefallen, ist für die Niederlassungsbewilligung der Heimatschein einzulegen.
 
-### 7 aufgeführten Merkmale und Identifika-
-
-### 8 nicht als Grundlage für Verfügungen und Massnah-
+### aufgeführt sind, sind so zu führen, dass sie den eCH- 7
 
 #### § 4a[^art_4a-1] <a id="art-4a"></a>
 
-<sup>1</sup> Die Gemeinden können die in Artikel 30 Absatz 1 der Verordnung über die eidgenössische Volkszählung 2000 vom 13. Januar 1999 toren aus der Strukturerhebung der Schweiz in ihren Einwohnerregistern zur Nachführung, Korrektur und Harmonisierung der Einwohnerregister verwenden.
+Die in den Einwohnerregistern obligatorisch zu führenden Merkmale, die nicht im amtlichen Katalog gemäss Artikel 4 Absatz 4 des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz) vom 23. Juni 2006 Standards genügen.
 
-<sup>2</sup> Informationen, die sich aus der Nachführung und der Korrektur der Einwohnerregister ergeben, dürfen gemäss Artikel 4 Absatz 4 des Bundesgesetzes über die eidgenössische Volkszählung vom 26. Juni 1998 men zum Nachteil der betroffenen Personen verwendet werden.
-
-[^art_4a-1]: Eingefügt durch Änderung vom 19. Juni 2001, in Kraft seit dem 1. Juli 2001 (G 2001 166).
+[^art_4a-1]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 428).
 
 #### § 5 <a id="art-5"></a>
 
 Gemeinden, in denen die Führung der Kontrolle nach § 12 des Niederlassungsgesetzes besondern Abteilungen der Gemeindeverwaltung übertragen ist, sind von der Verwendung der vom Regierungsrate festgelegten, einheitlichen Formulare befreit, sofern ihre Register und Kontrollen zweckentsprechend angelegt sind.
 
-#### § 6 <a id="art-6"></a>
+#### § 6[^art_6-1] <a id="art-6"></a>
 
 3
 
-#### § 6a<sup>9</sup> <a id="art-6a"></a>
+d. Personennummer gemäss der Verordnung über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) vom 12. April 2006<sup>10</sup> , e. Hinterlegung güter- oder erbrechtlicher Dokumente bei der Teilungsbehörde, f. Mitgliedschaft im Urnenbüro.
 
-<sup>1</sup> Die Gemeinden können der Kantonspolizei mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für die Erfüllung ihrer Aufgaben erforderlichen Daten bei der Einwohnerkontrolle elektronisch abzurufen.
+[^art_6-1]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 428).
 
-<sup>2</sup> Es kann auf folgende Daten der Zugriff eingeräumt werden: a. Name, b. Vorname, c. Geschlecht, d. Beruf, e. Adresse, f. Zivilstand, g. Staatsangehörigkeit, h. Heimat- und Geburtsort, i. Angaben zum Zuzug und Wegzug (Datum, Ort), j. Geburtsdatum, k. zivilrechtliche Handlungsfähigkeit, l. Namen der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder,<sup>10</sup> m. Name des Arbeitgebers.
+#### § 6a<sup>11</sup> <a id="art-6a"></a>
 
-<sup>3</sup> Folgende Suchkriterien sind zulässig: a. Name, b. Name und Vorname, c. Name und Geburtsdatum, d. Adresse, e. Haushaltsübersicht, f. Suche nach Strassenzügen.
+<sup>1</sup> Die Gemeinden unterstützen die zentrale Statistikstelle des Kantons nach deren Weisungen bei der Erstellung und Aktualisierung der Liste der Kollektivhaushalte.
 
-<sup>4</sup> Die Abrufung von Daten ist unter Angabe des Zwecks zu protokollieren.
+<sup>2</sup> Leiter von Kollektivhaushalten melden der Gemeinde oder der von ihr bestimmten Stelle nach den Weisungen der zentralen Statistikstelle bis zum 15. Januar des Folgejahres nach dem Stichtag folgende Merkmale von Personen, die sich am 31. Dezember seit mindestens drei Monaten im Kollektivhaushalt aufhalten: a. AHV-Versichertennummer, b. amtlicher Name, c. Vorname, d. Geburtsdatum, e. Geschlecht, f. Zivilstand, g. Staatsangehörigkeit, h. Zuzugsdatum (Datum des Einzugs in den Kollektivhaushalt), i. Gemeinde des Hauptwohnsitzes (für Personen mit Nebenwohnsitz in der Gemeinde), j. Wohnadresse (Adresse des Gebäudes, in dem die Person wohnhaft/untergebracht ist).
 
-#### § 7<sup>11</sup> <a id="art-711"></a>
+#### § 7<sup>12</sup> <a id="art-712"></a>
 
 Die Einwohnerkontrollen haben den Gemeinde-Zweigstellen der kantonalen Ausgleichskasse alle An- und Abmeldungen in geeigneter Form innert acht Tagen zu melden.
 
-<sup>9</sup> <sup>Eingefügt durch Änderung vom 2. September 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 293).</sup>
+<sup>10</sup> <sup>SR 142.513</sup>
 
-<sup>10</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).</sup>
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 428).</sup>
 
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).</sup> 4
+<sup>12</sup> <sup>Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).</sup> 4
 
 #### § 8 <a id="art-8"></a>
 
