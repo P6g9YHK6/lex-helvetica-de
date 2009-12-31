@@ -11,9 +11,9 @@
 | [361.12](361.12%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20das%20Ausbildungszentrum%20f%C3%BCr%20das%20Strafvollzugspersonal.md) | Vereinbarung über Beiträge an das Ausbildungszentrum für das Strafvollzugspersonal |  | 1980-12-18 | 1980-12-18 |
 | [362](362%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28EG%20KVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | EG KVG | 2004-01-01 | 2008-01-01 |
 | [362.1](362.1%20Dekret%20%C3%BCber%20die%20Einkommensobergrenzen%20und%20den%20Prozentanteil%20in%20der%20Pr%C3%A4mienverbilligung.md) | Dekret über die Einkommensobergrenzen und den Prozentanteil in der Prämienverbilligung |  | 2003-01-01 | 2009-01-01 |
-| [362.12](362.12%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%E2%80%A6%20%28Pr%C3%A4mienverbilligungsverordnung%2C%20PVV%29.md) | Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung | Prämienverbilligungsverordnung, PVV | 2004-01-01 | 2008-09-01 |
-| [365](365%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 2007-01-01 |
-| [365.11](365.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Verordnung zum Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 2007-01-01 |
+| [362.12](362.12%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%E2%80%A6%20%28Pr%C3%A4mienverbilligungsverordnung%2C%20PVV%29.md) | Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung | Prämienverbilligungsverordnung, PVV | 2004-01-01 | 2010-01-01 |
+| [365](365%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 2010-01-01 |
+| [365.11](365.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Verordnung zum Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 2010-01-01 |
 | [365.21](365.21%20Verordnung%20%C3%BCber%20die%20Handschin-Stiftung.md) | Verordnung über die Handschin-Stiftung |  | 1999-09-07 | 1999-09-07 |
 | [365.31](365.31%20Reglement%20f%C3%BCr%20die%20Verwaltung%20der%20Wehrli-Stiftung%20des%20Birsecks.md) | Reglement für die Verwaltung der Wehrli-Stiftung des Birsecks |  | 1978-05-09 | 1978-05-09 |
 | [365.511](365.511%20Weisung%20%C3%BCber%20die%20Staatsbeitr%C3%A4ge%20an%20die%20Fortbildungskurse%20f%C3%BCr%20Lehrer%20an%20den%20basellandschaftlichen%E2%80%A6.md) | Weisung über die Staatsbeiträge an die Fortbildungskurse für Lehrer an den basellandschaftlichen Volksschulen und Kindergärten |  | 1987-02-10 | 1987-02-10 |
