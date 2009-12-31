@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [812.121.2](812.121.2%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel%20und%20psychotropen%20Stoffe%E2%80%A6.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 12. Dezember 1996 über die Betäubungsmittel und psychotropen Stoffe (Betäubungsmittelverordnung Swissmedic, BetmV-Swissmedic) | BetmV-Swissmedic | 1997-02-01 | 2006-01-01 ([AS 2005 4961](https://fedlex.data.admin.ch/eli/oc/2005/678)) |
 | [812.121.3](812.121.3%20Verordnung%20%C3%BCber%20die%20Vorl%C3%A4uferchemikalien%20und%20andere%20Chemikalien%E2%80%A6%20%28Vorl%C3%A4uferverordnung%2C%20VorlV%29.md) | Verordnung vom 29. Mai 1996 über die Vorläuferchemikalien und andere Chemikalien, die zur Herstellung von Betäubungsmitteln und psychotropen Stoffen verwendet werden (Vorläuferverordnung, VorlV) | VorlV | 1996-07-01 | 2007-05-01 ([AS 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [812.121.31](812.121.31%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20die%20Vorl%C3%A4uferchemikalien%20und%20andere%E2%80%A6.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 8. November 1996 über die Vorläuferchemikalien und andere Chemikalien, die zur Herstellung von Betäubungsmitteln und psychotropen Stoffen verwendet werden (Vorläuferverordnung Swissmedic, VorlV-Swissmedic) | VorlV-Swissmedic | 1997-02-01 | 2006-01-01 ([AS 2005 4839](https://fedlex.data.admin.ch/eli/oc/2005/653)) |
+| [812.121.6](812.121.6%20Verordnung%20%C3%BCber%20die%20%C3%A4rztliche%20Verschreibung%20von%20Heroin%20%281999%29.md) | Verordnung vom 8. März 1999 über die ärztliche Verschreibung von Heroin |  | 1999-04-01 | 2010-01-01 ([AS 2009 2641](https://fedlex.data.admin.ch/eli/oc/2009/353)) |
