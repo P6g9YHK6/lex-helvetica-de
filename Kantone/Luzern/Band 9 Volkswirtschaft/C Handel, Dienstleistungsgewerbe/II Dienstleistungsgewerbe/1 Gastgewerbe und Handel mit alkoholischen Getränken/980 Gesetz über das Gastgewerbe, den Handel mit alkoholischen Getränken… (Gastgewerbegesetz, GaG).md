@@ -4,7 +4,7 @@ nr: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbegesetz, GaG"
 link: "https://srl.lu.ch/app/de/texts_of_law/980"
-version_date: "2009-09-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1997-09-15"
 in_force_since: "2004-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 980 Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbegesetz) 
 
-## vom 15. September 1997* (Stand 1. September 2009)
+## vom 15. September 1997* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 3. September 1996[^vom_15_september_1997_stand_1_september_-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 3. September 1996[^vom_15_september_1997_stand_1_januar_201-1],
 
 beschliesst:
 
-[^vom_15_september_1997_stand_1_september_-1]: GR 1996 1280
+[^vom_15_september_1997_stand_1_januar_201-1]: GR 1996 1280
 
 ## I. Allgemeine Bestimmungen
 
@@ -87,7 +87,9 @@ Gegenstand Dieses Gesetz regelt a. das Gastgewerbe, b. den Handel mit alkoholisc
 
 <sup>1</sup> Wer um eine Bewilligung nachsucht, muss handlungsfähig sein und Gewähr für die einwandfreie Führung des Betriebs oder des Anlasses bieten.
 
-<sup>2</sup> Die Bewilligung kann verweigert werden, wenn der Gesuchsteller oder die Gesuchstellerin in den letzten fünf Jahren wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, der Fremdenpolizeigesetzgebung oder der Arbeitsgesetzgebung bestraft worden ist.
+<sup>2</sup> Die Bewilligung kann verweigert werden, wenn der Gesuchsteller oder die Gesuchstellerin in den letzten fünf Jahren wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, des Ausländerrechts oder der Arbeitsgesetzgebung bestraft worden ist.[^art_9-1]
+
+[^art_9-1]: Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 349). 
 
 ### § 10 Fachliche Voraussetzungen für Bewilligungen im Gastgewerbe <a id="art-10"></a>
 
@@ -95,7 +97,9 @@ Gegenstand Dieses Gesetz regelt a. das Gastgewerbe, b. den Handel mit alkoholisc
 
 <sup>2</sup> In begründeten Fällen, namentlich für die Durchführung von Einzelanlässen gemäss § 6 Absatz 1e und für den Betrieb von Verpflegungsständen gemäss § 6 Absatz 1d, kann auf Gesuch hin vom Nachweis ausreichender Kenntnisse gemäss Absatz 1 abgesehen werden.
 
-<sup>3</sup> Wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin stirbt oder die Betriebsführung aufgibt, können in Härtefällen Personen vom Nachweis ausreichender Kenntnisse gemäss Absatz 1 befreit werden, wenn sie längere Zeit im Betrieb gearbeitet haben, diesen Betrieb weiterführen wollen und fähig erscheinen, ihn einwandfrei zu führen. 5
+<sup>3</sup> Wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin stirbt oder die Betriebsführung aufgibt, können in Härtefällen Personen vom Nachweis ausreichender Kenntnisse gemäss Absatz 1 befreit werden, wenn sie längere Zeit im Betrieb gearbeitet 5
+
+haben, diesen Betrieb weiterführen wollen und fähig erscheinen, ihn einwandfrei zu führen.
 
 ### § 11 Nachweis der gastgewerblichen Kenntnisse <a id="art-11"></a>
 
@@ -125,9 +129,11 @@ Erlöschen Eine Bewilligung erlischt von Gesetzes wegen a. beim Verzicht oder To
 
 ### § 15 Entzug <a id="art-15"></a>
 
-<sup>1</sup> Eine Bewilligung kann ganz oder teilweise entzogen werden, a. wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind, b. wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, der Fremdenpolizeigesetzgebung oder der Arbeitsgesetzgebung bestraft worden ist, c. wenn der Betrieb wiederholt übermässigen Lärm oder eine andere Belästigung der Umgebung verursacht und der Bewilligungsinhaber oder die Bewilligungsinhaberin die Massnahmen, die für die Behebung dieser Immissionen angeordnet werden, nicht trifft, d. wenn die Bewilligungsabgaben trotz Mahnungen nicht fristgerecht entrichtet werden.
+<sup>1</sup> Eine Bewilligung kann ganz oder teilweise entzogen werden, a. wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind, b. wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin wegen vorsätzlicher oder fahrlässiger Widerhandlung gegen dieses Gesetz oder gegen Vorschriften der Lebensmittelpolizeigesetzgebung, der Betäubungsmittelgesetzgebung, des Ausländerrechts oder der Arbeitsgesetzgebung bestraft worden ist,[^art_15-1] c. wenn der Betrieb wiederholt übermässigen Lärm oder eine andere Belästigung der Umgebung verursacht und der Bewilligungsinhaber oder die Bewilligungsinhaberin die Massnahmen, die für die Behebung dieser Immissionen angeordnet werden, nicht trifft, d. wenn die Bewilligungsabgaben trotz Mahnungen nicht fristgerecht entrichtet werden.
 
 <sup>2</sup> In dringenden Fällen können vorsorgliche Massnahmen angeordnet werden.
+
+[^art_15-1]: Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 349). 
 
 ## V. Wirtschaftspolizeiliche Bestimmungen
 
@@ -145,9 +151,9 @@ Erlöschen Eine Bewilligung erlischt von Gesetzes wegen a. beim Verzicht oder To
 
 #### § 17 Jugendschutz <a id="art-17"></a>
 
-<sup>1</sup> Die Abgabe und der Ausschank von alkoholischen Getränken an Jugendliche unter 16 Jahren sind verboten.[^art_17-1]
+<sup>1</sup> Die Abgabe und der Ausschank von alkoholischen Getränken an Jugendliche unter 16 Jahren sind verboten.[^art_17-1] 7
 
-<sup>2</sup> An Jugendliche unter 18 Jahren sind die Abgabe und der Ausschank von gebrannten Wassern oder verdünnten alkoholhaltigen Getränken auf der Basis von gebrannten Wassern verboten. 7
+<sup>2</sup> An Jugendliche unter 18 Jahren sind die Abgabe und der Ausschank von gebrannten Wassern oder verdünnten alkoholhaltigen Getränken auf der Basis von gebrannten Wassern verboten.
 
 <sup>3</sup> Die zuständige Behörde kann Testkäufe vornehmen oder vornehmen lassen. Sie arbeitet dazu mit Fachstellen des Jugendschutzes zusammen. Die Kosten trägt der Kanton.[^art_17-2]
 
@@ -273,11 +279,11 @@ Abgabe für Realwirtschaften Wer eine Realwirtschaft führt, bezahlt für den an
 
 ### § 31 <a id="art-31"></a>
 
-<sup>1</sup> Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Kantonspolizei[^art_31-1] zuständig.
+<sup>1</sup> Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Luzerner Polizei[^art_31-1] zuständig.
 
 <sup>2</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die für das Gastgewerbewesen zuständige Stelle der Gemeinderat.[^art_31-2] 11
 
-[^art_31-1]: Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331). 
+[^art_31-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 31 und 32 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 [^art_31-2]: Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ## VIII. Strafbestimmungen
@@ -288,7 +294,7 @@ Abgabe für Realwirtschaften Wer eine Realwirtschaft führt, bezahlt für den an
 
 <sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Busse bis 10 000 Franken erkannt werden.[^art_32-3]
 
-<sup>3</sup> In leichten Fällen kann die Kantonspolizei eine Verwarnung aussprechen, anstatt die Strafverfolgung zu beantragen.[^art_32-4]
+<sup>3</sup> In leichten Fällen kann die Luzerner Polizei eine Verwarnung aussprechen, anstatt die Strafverfolgung zu beantragen.[^art_32-4]
 
 <sup>4</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
