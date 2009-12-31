@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2009-08-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -13,20 +13,20 @@ source_format: "pdf"
 
 # Nr. 544 Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern (Schulgeldverordnung) 
 
-## vom 11. Dezember 2007* (Stand 1. August 2009)
+## vom 11. Dezember 2007* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_11_dezember_2007_stand_1_august_2009-1], auf die §§ 7 und 60 des Gesetzes über die Volksschulbildung vom 22. März 1999 (VBG)[^vom_11_dezember_2007_stand_1_august_2009-2], auf die §§ 48 und 49 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_11_dezember_2007_stand_1_august_2009-3], auf die §§ 34 und 35 des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_11_dezember_2007_stand_1_august_2009-4], auf § 30 Absatz 4 des Universitätsgesetzes vom 17. Januar 2000[^vom_11_dezember_2007_stand_1_august_2009-5] sowie auf § 6 Absatz 4 des Gesetzes über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz vom 22. November 1999[^vom_11_dezember_2007_stand_1_august_2009-6], auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_11_dezember_2007_stand_1_januar_2010-1], auf die §§ 7 und 60 des Gesetzes über die Volksschulbildung vom 22. März 1999 (VBG)[^vom_11_dezember_2007_stand_1_januar_2010-2], auf die §§ 48 und 49 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_11_dezember_2007_stand_1_januar_2010-3], auf die §§ 34 und 35 des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_11_dezember_2007_stand_1_januar_2010-4], auf § 30 Absatz 4 des Universitätsgesetzes vom 17. Januar 2000[^vom_11_dezember_2007_stand_1_januar_2010-5] sowie auf § 6 Absatz 4 des Gesetzes über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz vom 22. November 1999[^vom_11_dezember_2007_stand_1_januar_2010-6], auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst: 2
 
-[^vom_11_dezember_2007_stand_1_august_2009-1]: SRL Nr. 680
-[^vom_11_dezember_2007_stand_1_august_2009-2]: SRL Nr. 400a
-[^vom_11_dezember_2007_stand_1_august_2009-3]: SRL Nr. 430
-[^vom_11_dezember_2007_stand_1_august_2009-4]: SRL Nr. 501
-[^vom_11_dezember_2007_stand_1_august_2009-5]: SRL Nr. 539
-[^vom_11_dezember_2007_stand_1_august_2009-6]: SRL Nr. 520a
+[^vom_11_dezember_2007_stand_1_januar_2010-1]: SRL Nr. 680
+[^vom_11_dezember_2007_stand_1_januar_2010-2]: SRL Nr. 400a
+[^vom_11_dezember_2007_stand_1_januar_2010-3]: SRL Nr. 430
+[^vom_11_dezember_2007_stand_1_januar_2010-4]: SRL Nr. 501
+[^vom_11_dezember_2007_stand_1_januar_2010-5]: SRL Nr. 539
+[^vom_11_dezember_2007_stand_1_januar_2010-6]: SRL Nr. 520a
 
 ## I. Schul- und Studiengelder sowie Gebühren
 
@@ -321,11 +321,19 @@ Gebühren für Validierungsverfahren:
 [^8_berufsfachschulen-4]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 197).
 [^8_berufsfachschulen-5]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 197).
 
-## 9. Sonderschulen
+## 9.[^9_19_sonderschulen-1] Sonderschulen
 
-Der Kostgeldbeitrag der Eltern an Lernende, die in kantonalen oder vom Kanton Luzern unterstützten privaten Sonderschulheimen wohnen, beträgt Fr. 16.– pro Tag, bei externen Lernenden Fr. 7.– pro Hauptmahlzeit. 10
+Der Kostgeld- und Betreuungsbeitrag der Eltern für Lernende, die in kantonalen, kommunalen oder vom Kanton unterstützten privaten Sonderschulen gefördert und betreut werden, beträgt: pro Monat
 
-## 10.[^10_19_weiterbildung-1] Weiterbildung
+| – | für Lernende ohne Hilflosenentschädigung | Fr.     130.– |
+|---|---|---|
+| – | für Lernende mit Hilflosenentschädigung | Fr.     180.– |
+
+im Tagesaufenthalt 10
+
+[^9_19_sonderschulen-1]: Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 475).
+
+## 10.[^10_20_weiterbildung-1] Weiterbildung
 
 Die Gebühren für Weiterbildungsveranstaltungen werden je nach Dauer und Umfang von der Schulleitung festgelegt, wobei weitgehende Kostendeckung zu erreichen ist. Es gelten folgende Rahmenvorgaben: höchstens
 
@@ -334,7 +342,7 @@ Die Gebühren für Weiterbildungsveranstaltungen werden je nach Dauer und Umfang
 | – | Kurse bis 100 Lektionen | Fr.   4000.– |
 | – | Bildungsgänge | Fr. 18000.– |
 
-[^10_19_weiterbildung-1]: Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 197).
+[^10_20_weiterbildung-1]: Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 197).
 
 ## II. Prüfungs-, Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren 
 
