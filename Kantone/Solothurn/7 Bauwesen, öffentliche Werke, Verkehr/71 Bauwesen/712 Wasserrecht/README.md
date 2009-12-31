@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -16,3 +16,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [712.14](712.14%20Verordnung%20%C3%BCber%20den%20Abwasser-%20und%20Altlastenfonds.md) | Verordnung über den Abwasser- und Altlastenfonds |  | 2001-01-01 | 2001-01-01 |
+| [712.16](712.16%20Verordnung%20%C3%BCber%20Wasser%2C%20Boden%20und%20Abfall%20%28VWBA%29.md) | Verordnung über Wasser, Boden und Abfall | VWBA | 2010-01-01 | 2010-01-01 |
