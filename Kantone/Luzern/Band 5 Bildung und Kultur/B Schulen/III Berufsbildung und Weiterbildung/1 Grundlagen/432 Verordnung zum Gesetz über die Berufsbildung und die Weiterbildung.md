@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2009-08-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,38 +12,38 @@ source_format: "pdf"
 
 # Nr. 432 Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung 
 
-## vom 6. Juni 2006* (Stand 1. August 2009)
+## vom 6. Juni 2006* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_6_juni_2006_stand_1_august_2009-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_6_juni_2006_stand_1_januar_2010-1] , auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_6_juni_2006_stand_1_august_2009-1]: SRL Nr. 430
+[^vom_6_juni_2006_stand_1_januar_2010-1]: SRL Nr. 430
 
 ## I. Allgemeines
 
-### § 1 <a id="art-1"></a>
+### 4.5
+
+#### § 1 <a id="art-1"></a>
 
 Zweck und Geltungsbereich
 
 <sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^art_1-1] und des kantonalen Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^art_1-2] .
 
-<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung ist die zuständige Dienststelle gemäss § 38 des Gesetzes über die Berufsbildung und die Weiterbildung [^art_1-3].[^art_1-4]
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung ist die zuständige Dienststelle gemäss § 38 des Gesetzes über die Berufsbildung und die Weiterbildung
 
 [^art_1-1]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: SRL Nr. 430
-[^art_1-3]: SRL Nr. 430
-[^art_1-4]: Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
 
-### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
 2
 
 <sup>2</sup> Mit den Organisationen, die für Ausbildung und Qualifikationsverfahren verantwortlich sind, pflegt der Kanton eine institutionalisierte Zusammenarbeit.
 
-### § 3 <a id="art-3"></a>
+#### § 3 <a id="art-3"></a>
 
 Zusammenarbeit
 
@@ -721,7 +721,7 @@ Nachholbildung
 
 <sup>4</sup> Sie arbeitet mit den Betrieben, den Organisationen der Arbeitswelt und mit den Bildungsinstitutionen aller Stufen zusammen.
 
-<sup>5</sup> Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden sowie anderen Institutionen im Bereich der beruflichen Integration ab.
+<sup>5</sup> Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden so- wie anderen Institutionen im Bereich der beruflichen Integration ab.
 
 ### § 71 <a id="art-71"></a>
 
@@ -783,6 +783,10 @@ Beiträge an private Anbieterinnen Beiträge an private Anbieterinnen können ge
 
 26
 
+<sup>3</sup> Private Anbieterinnen, welche die Qualitätsanforderungen nicht mehr erfüllen, meldet die Dienststelle Berufs- und Weiterbildung der zuständigen Ausländerbehörde.[^art_76-1]
+
+[^art_76-1]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 423).
+
 ### § 77 <a id="art-77"></a>
 
 Aufsicht
@@ -811,6 +815,8 @@ Grundsätze
 
 #### § 79 <a id="art-79"></a>
 
+<sup>2</sup> Gesuche um Investitionsbeiträge sind bei der Dienststelle Berufs- und Weiterbildung nach dessen Richtlinien einzureichen.
+
 ### Betriebsbeiträge an private Berufsfachschulen
 
 #### § 80 <a id="art-80"></a>
@@ -837,11 +843,13 @@ Der Kanton trägt höchstens 80 Prozent der Kosten der obligatorischen Kurse fü
 
 28
 
+c. für Angebote, deren Absolvierung gesetzlich vorgeschrieben ist. Die Beiträge decken höchstens 50 Prozent der Kosten.
+
 <sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten.
 
-#### § 84 <a id="art-84"></a>
+### Qualifikationsverfahren
 
-Qualifikationsverfahren
+#### § 84 <a id="art-84"></a>
 
 <sup>1</sup> Die Anbieter der Bildung in beruflicher Praxis übernehmen die Kosten für die Infrastrukturbenützung, das Werkzeug und das Material für die Qualifikationsverfahren. In begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen diese Kosten ganz oder teilweise erlassen.
 
@@ -849,36 +857,37 @@ Qualifikationsverfahren
 
 <sup>3</sup> Kandidatinnen und Kandidaten ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
 
-#### § 85 <a id="art-85"></a>
+### Beiträge an Projekte
 
-Beiträge an Projekte
+#### § 85 <a id="art-85"></a>
 
 <sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kann im Rahmen der verfügbaren Mittel Pilotprojekte und Lehrstellenförderungsprojekte unterstützen, wenn a. die Ziele des Projektes mittel- und langfristig der Berufsbildung oder der Weiterbildung dienen, b. das Projekt den inhaltlichen und formalen Anforderungen zur Erreichung der Projektziele genügt, c. es eine wirkungsorientierte Erfolgskontrolle aufweist.
 
 <sup>2</sup> Die Projektbeiträge an Dritte decken höchstens 60 Prozent der Kosten.
 
-#### § 86 <a id="art-86"></a>
+### 29
 
-Übergangsbestimmung Für Bildungsangebote, die vom Bund gestützt auf Artikel 73 des Bundesgesetzes über die Berufsbildung und die dazugehörigen Vollzugsbestimmungen finanziert werden, gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
+#### § 86 <a id="art-86"></a>
 
 ## 2. Gebühren und Schulgelder
 
-### 29
+### .
 
 #### § 87 <a id="art-87"></a>
 
+Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^art_87-1]
+
+[^art_87-1]: SRL Nr. 544
+
 ## X. Schlussbestimmungen
 
-### 70 , 71 .
+### 72 , . 73
 
 #### § 88 <a id="art-88"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982[^art_88-1] , b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 ,
-
-<sup>69</sup>
-
-c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982[^art_88-1] , b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 [^art_88-2] , c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994
 
 [^art_88-1]: G 1982 125 (SRL Nr. 425)
+[^art_88-2]: G 1983 175 (SRL Nr. 443)
 
 #### § 89 <a id="art-89"></a>
