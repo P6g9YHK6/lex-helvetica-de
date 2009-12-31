@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [76.1](76.1%20Gesetz%20%C3%BCber%20die%20Enteignung%20%28EntG%29.md) | Gesetz über die Enteignung | EntG | 1984-07-01 | 2009-01-01 ([FR 2008_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1265/pdf_file)) |
+| [76.1](76.1%20Gesetz%20%C3%BCber%20die%20Enteignung%20%28EntG%29.md) | Gesetz über die Enteignung | EntG | 1984-07-01 | 2010-01-01 ([FR 2008_154](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1337/pdf_file)) |
 | [76.16](76.16%20Tarif%20betreffend%20die%20Verfahrenskosten%20im%20Enteignungsverfahren.md) | Tarif betreffend die Verfahrenskosten im Enteignungsverfahren |  | 1984-07-01 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
 | [76.17](76.17%20Tarif%20betreffend%20die%20Parteikosten%20im%20Enteignungsverfahren.md) | Tarif betreffend die Parteikosten im Enteignungsverfahren |  | 1984-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [76.61](76.61%20Beschluss%20zur%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Enteignung.md) | Beschluss zur Ausführung des Bundesgesetzes vom 20. Juni 1930 über die Enteignung |  | 1931-08-29 | 1992-01-01 ([FR BL/AGS 1931 f 89 / d 89](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11345/pdf_file)) |
