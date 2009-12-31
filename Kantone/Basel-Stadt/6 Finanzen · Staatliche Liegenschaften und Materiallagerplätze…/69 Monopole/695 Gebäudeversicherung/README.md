@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [695.100](695.100%20Geb%C3%A4udeversicherungsgesetz.md) | Gebäudeversicherungsgesetz |  | 1976-04-22 | 2005-12-04 |
-| [695.110](695.110%20Verordnung%20zum%20Geb%C3%A4udeversicherungsgesetz.md) | Verordnung zum Gebäudeversicherungsgesetz |  | 2002-01-01 | 2006-12-14 |
+| [695.110](695.110%20Verordnung%20zum%20Geb%C3%A4udeversicherungsgesetz.md) | Verordnung zum Gebäudeversicherungsgesetz |  | 2002-01-01 | 2010-01-01 |
 | [695.300](695.300%20Schatzungs-%20und%20Abgrenzungsbestimmungen%20zum%20Geb%C3%A4udeversicherungsgesetz.md) | Schatzungs- und Abgrenzungsbestimmungen zum Gebäudeversicherungsgesetz |  | 2002-01-01 | 2006-12-14 |
 | [695.400](695.400%20Pr%C3%A4mienbestimmungen%20zum%20Geb%C3%A4udeversicherungsgesetz.md) | Prämienbestimmungen zum Gebäudeversicherungsgesetz |  | 1997-01-01 | 1997-01-01 |
 | [695.500](695.500%20Beitragsreglement%20der%20Geb%C3%A4udeversicherung.md) | Beitragsreglement der Gebäudeversicherung |  | 2002-01-01 | 2002-01-01 |
