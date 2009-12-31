@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [107.1](107.1%20Gesetz%20%C3%BCber%20die%20Information%20und%20die%20Medienf%C3%B6rderung%20%28IMG%29.md) | Gesetz über die Information und die Medienförderung | IMG | 1999-01-01 | 2008-01-01 |
-| [107.111](107.111%20Verordnung%20%C3%BCber%20die%20Information%20und%20die%20Medienf%C3%B6rderung%20%28IMV%29.md) | Verordnung über die Information und die Medienförderung | IMV | 2005-01-01 | 2009-01-01 |
+| [107.1](107.1%20Gesetz%20%C3%BCber%20die%20Information%20und%20die%20Medienf%C3%B6rderung%20%28IMG%29.md) | Gesetz über die Information und die Medienförderung | IMG | 1999-01-01 | 2010-01-01 |
+| [107.111](107.111%20Verordnung%20%C3%BCber%20die%20Information%20und%20die%20Medienf%C3%B6rderung%20%28IMV%29.md) | Verordnung über die Information und die Medienförderung | IMV | 2005-01-01 | 2010-01-01 |
