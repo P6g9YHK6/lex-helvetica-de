@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [510.62](510.62%20Bundesgesetz%20%C3%BCber%20Geoinformation%20%28Geoinformationsgesetz%2C%20GeoIG%29.md) | Bundesgesetz vom 5. Oktober 2007 über Geoinformation (Geoinformationsgesetz, GeoIG) | GeoIG | 2008-07-01 | 2009-10-01 ([AS 2009 4721](https://fedlex.data.admin.ch/eli/oc/2009/552)) |
 | [510.620](510.620%20Verordnung%20%C3%BCber%20Geoinformation%20%28Geoinformationsverordnung%2C%20GeoIV%29.md) | Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV) | GeoIV | 2008-07-01 | 2010-01-01 ([AS 2009 6189](https://fedlex.data.admin.ch/eli/oc/2009/759)) |
 | [510.620.1](510.620.1%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Landestopografie%20%C3%BCber%20Geoinformation%20%28GeoIV-swisstopo%29.md) | Verordnung des Bundesamtes für Landestopografie vom 26. Mai 2008 über Geoinformation (GeoIV-swisstopo) | GeoIV-swisstopo | 2008-07-01 | 2008-07-01 ([AS 2008 2845](https://fedlex.data.admin.ch/eli/oc/2008/390)) |
+| [510.620.2](510.620.2%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Landestopografie%20%28GebV-swisstopo%29%20%282009%29.md) | Verordnung des VBS vom 20. November 2009 über die Gebühren des Bundesamtes für Landestopografie (GebV-swisstopo) | GebV-swisstopo | 2010-01-01 | 2010-01-01 ([AS 2009 6195](https://fedlex.data.admin.ch/eli/oc/2009/760)) |
 | [510.622.4](510.622.4%20Verordnung%20%C3%BCber%20den%20Kataster%20der%20%C3%B6ffentlich-rechtlichen%20Eigentumsbeschr%C3%A4nkungen%20%28%C3%96REBKV%29.md) | Verordnung vom 2. September 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV) | ÖREBKV | 2009-10-01 | 2009-10-01 ([AS 2009 4723](https://fedlex.data.admin.ch/eli/oc/2009/553)) |
 | [510.624](510.624%20Verordnung%20%C3%BCber%20die%20Landesgeologie%20%28Landesgeologieverordnung%2C%20LGeolV%2C%20LGeoIV%29.md) | Verordnung vom 21. Mai 2008 über die Landesgeologie (Landesgeologieverordnung, LGeolV) | LGeoIV | 2008-07-01 | 2008-07-01 ([AS 2008 2849](https://fedlex.data.admin.ch/eli/oc/2008/391)) |
 | [510.624.1](510.624.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20geologische%20Fachkommission%20%28EGKV%29.md) | Verordnung des VBS vom 5. Juni 2008 über die Eidgenössische geologische Fachkommission (EGKV) | EGKV | 2008-07-01 | 2008-07-01 ([AS 2008 2857](https://fedlex.data.admin.ch/eli/oc/2008/392)) |
