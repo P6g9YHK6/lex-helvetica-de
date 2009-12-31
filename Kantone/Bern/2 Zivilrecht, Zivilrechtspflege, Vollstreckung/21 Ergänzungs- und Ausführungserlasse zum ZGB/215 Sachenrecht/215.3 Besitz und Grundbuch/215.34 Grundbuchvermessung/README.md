@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [215.341](215.341%20Kantonales%20Geoinformationsgesetz%20%28KGeoIG%29.md) | Kantonales Geoinformationsgesetz | KGeoIG | 1996-09-01 | 2009-01-01 |
-| [215.341.1](215.341.1%20Kantonale%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28KVAV%29.md) | Kantonale Verordnung über die amtliche Vermessung | KVAV | 2005-04-01 | 2009-01-01 |
-| [215.341.2](215.341.2%20Kantonale%20Geoinformationsverordnung%20%28KGeoIV%29.md) | Kantonale Geoinformationsverordnung | KGeoIV | 2005-07-01 | 2009-01-01 |
+| [215.341.1](215.341.1%20Kantonale%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28KVAV%29.md) | Kantonale Verordnung über die amtliche Vermessung | KVAV | 2005-04-01 | 2010-01-01 |
+| [215.341.2](215.341.2%20Kantonale%20Geoinformationsverordnung%20%28KGeoIV%29.md) | Kantonale Geoinformationsverordnung | KGeoIV | 2005-07-01 | 2010-01-01 |

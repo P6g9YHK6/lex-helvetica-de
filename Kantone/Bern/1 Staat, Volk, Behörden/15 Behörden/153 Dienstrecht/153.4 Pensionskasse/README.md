@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [153.41](153.41%20Gesetz%20%C3%BCber%20die%20kantonalen%20Pensionskassen%20%28PKG%29.md) | Gesetz über die kantonalen Pensionskassen | PKG | 2005-07-01 | 2008-01-01 |
-| [153.411.101](153.411.101%20Reglemente%20der%20Bernischen%20Pensionskasse%20%28BPK%29.md) | Reglemente der Bernischen Pensionskasse (BPK) |  | 2006-01-01 | 2009-01-01 |
+| [153.411.101](153.411.101%20Reglemente%20der%20Bernischen%20Pensionskasse%20%28BPK%29.md) | Reglemente der Bernischen Pensionskasse (BPK) |  | 2006-01-01 | 2010-01-01 |
 | [153.411.104](153.411.104%20Teilliquidationsreglement.md) | Teilliquidationsreglement |  | 2000-01-01 | 2000-01-01 |
 | [153.411.107](153.411.107%20Reglement%20Nr.%207%2C%20Hypothekardarlehen.md) | Reglement Nr. 7, Hypothekardarlehen |  | 1999-03-01 | 1999-03-01 |
 | [153.411.108](153.411.108%20Reglement%20Nr.%208%2C%20Einkauf.md) | Reglement Nr. 8, Einkauf |  | 1995-01-01 | 1995-01-01 |
