@@ -3,120 +3,232 @@ canton: "LU"
 nr: "775b"
 title: "Reglement für den Verkehrsverbund Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/775b"
-version_date: "2004-04-01"
+version_date: "2010-01-01"
 type: "Reglement"
 adopted: "2010-01-08"
 in_force_since: "2004-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 775b Verordnung über die Personenbeförderung 
+# Reglement für den Verkehrsverbund Luzern
 
-## vom 25. Februar 1997* (Stand 1. April 2004)
+vom 08.01.2010 (Stand 01.01.2010)
 
-Der Regierungsrat des Kantons Luzern,
+Der Verbundrat des Verkehrsverbundes Luzern,
 
-gestützt auf Artikel 36 der Verordnung über die Personenbeförderungskonzession (VPK) vom 25. November 1998[^vom_25_februar_1997_stand_1_april_2004-1],[^vom_25_februar_1997_stand_1_april_2004-2] auf Antrag des Baudepartementes,
+gestützt auf die §§ 10 Absatz 2a, 11 und 12 des Gesetzes über den öffentlichen Verkehr vom 22. Juni 2009[^preamble-1] sowie die §§ 12 ff. der Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009[^preamble-2],
 
 beschliesst:
 
-[^vom_25_februar_1997_stand_1_april_2004-1]: SR 744.11. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^vom_25_februar_1997_stand_1_april_2004-2]: Fassung des Ingresses gemäss Änderung vom 19. November 1999, in Kraft seit dem 1. Dezember 1999 (G 1999 321). 
+[^preamble-1]: SRL Nr. [775](https://srl.lu.ch/data/775/de)
+[^preamble-2]: SRL Nr. [775a](https://srl.lu.ch/data/775a/de)
 
-## I. Allgemeine Bestimmungen
+## 1 Verbundrat
 
-### § 1[^art_1-1] <a id="art-1"></a>
+### § 1 Konstituierung <a id="art-1"></a>
 
-Gegenstand Diese Verordnung regelt in Ergänzung zur Verordnung über die Personenbeförderungskonzession die kantonalen Bewilligungen für die regelmässige und gewerbsmässige Personenbeförderung mit Eisenbahnen und anderen spurgeführten Verkehrsmitteln sowie Trolleybussen, Automobilen und Schiffen.
+<sup>1</sup> Der Verbundrat konstituiert sich im Rahmen der Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009[^art_1-1] selber.
 
-[^art_1-1]: Fassung gemäss Änderung vom 19. November 1999, in Kraft seit dem 1. Dezember 1999 (G 1999 321). 
+<sup>2</sup> Er wählt einen Vizepräsidenten oder eine Vizepräsidentin. Er oder sie nimmt die Stellvertretung des Präsidenten oder der Präsidentin wahr.
 
-### § 2 <a id="art-2"></a>
+<sup>3</sup> Er bezeichnet einen Sekretär oder eine Sekretärin. Dieser oder diese muss nicht Mitglied des Verbundrates sein.
 
-2
+[^art_1-1]: SRL Nr. [775a](https://srl.lu.ch/data/775a/de)
 
-c. linienverkehrsähnliche Fahrten, wenn die Fahrten keine Erschliessungsfunktion nach Artikel 5 der Abgeltungsverordnung<sup>5</sup> haben, d. Schülertransporte, e. Arbeitnehmertransporte, f. Werkverkehr, g. Fahrten im Rahmen eines Hilfsbetriebs, h. Einwegfahrten, i. Pendelfahrten mit Unterbringung.<sup>6</sup>
+### § 2 Sitzungen <a id="art-2"></a>
 
-<sup>2</sup> Für Fahrten über Kantonsgrenzen hinweg ist die Bewilligung erforderlich, sofern sich der Ausgangspunkt im Kanton Luzern befindet.<sup>7</sup>
+<sup>1</sup> Der Verbundrat tagt, sooft es die Geschäfte erfordern, in der Regel zweimonatlich. Der Präsident oder die Präsidentin führt den Vorsitz.
 
-<sup>3</sup> In Zweifelsfällen entscheidet das Bundesamt für Verkehr, ob ein Transportdienst unter die kantonale Bewilligungspflicht fällt.
+<sup>2</sup> Die Sitzungen werden durch den Präsidenten oder die Präsidentin einberufen. Die Einladung hat, vorbehältlich ausserordentlicher Verhältnisse, mindestens eine Kalenderwoche im Voraus schriftlich und unter Angabe der Traktanden zu ergehen.
 
-## II. Bewilligungsverfahren
+<sup>3</sup> Jedes Mitglied des Verbundrates ist unter Angabe der Gründe berechtigt, die Einberufung einer Sitzung des Verbundrates zu verlangen.
 
-### 3
+### § 3 Beschlüsse <a id="art-3"></a>
 
-#### § 3 <a id="art-3"></a>
+<sup>1</sup> Der Verbundrat ist beschlussfähig, wenn die Mehrheit seiner Mitglieder anwesend ist.
 
-Gesuch
+<sup>2</sup> Er fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen. Ergibt eine erste Abstimmung Stimmengleichheit, wird die Abstimmung wiederholt. Ergibt auch die zweite Abstimmung Stimmengleichheit, steht dem Präsidenten oder der Präsidentin der Stichentscheid zu.
 
-<sup>1</sup> Das Gesuch um Erteilung, Erneuerung, Übertragung oder Änderung einer Bewilligung ist spätestens drei Monate vor dem Zeitpunkt, auf welchen die Fahrten aufgenommen werden sollen, in dreifacher Ausfertigung der Dienststelle Verkehr und Infrastruktur einzureichen.<sup>8</sup>
+<sup>3</sup> Der Präsident oder die Präsidentin kann anordnen, dass Beschlüsse zu einzelnen Geschäften des Verbundrates auf dem Zirkularweg gefasst werden, sofern nicht ein Mitglied die mündliche Beratung verlangt.
 
-<sup>2</sup> Das Gesuch hat zu enthalten: a. Name, Sitz und Adresse der Gesuchstellerin oder des Gesuchstellers, b. die Begründung des Bedürfnisses für die Verkehrsverbindung, c. die Fahrstrecke mit Bezeichnung der Haltestellen, d. Angaben, ob die Verbindung ganzjährig oder nur während einer bestimmten Zeit geführt wird, e. Angaben zu den Fahrzeugen und zum Fahrpersonal, f. den Zeitpunkt der Betriebsaufnahme, g. die Bewilligungsdauer, h. eine topographische Karte, auf der Strecke und Haltestellen eingezeichnet sind, i. den Fahrplan und den Tarif.
+<sup>4</sup> Beschlüsse des Verbundrates sind vom Sekretär oder von der Sekretärin zu protokollieren. Das Protokoll ist jedem Mitglied des Verbundrates zuzustellen.
 
-<sup>3</sup> Die Dienststelle Verkehr und Infrastruktur kann weitere Unterlagen verlangen, wenn es zur Prüfung des Gesuchs notwendig ist.<sup>9</sup>
+### § 4 Aufgaben, Befugnisse <a id="art-4"></a>
 
-<sup>5</sup> <sup>SR 742.101.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.</sup>
+<sup>1</sup> Der Verbundrat
 
-<sup>6</sup> <sup>Fassung gemäss Änderung vom 19. November 1999, in Kraft seit dem 1. Dezember 1999</sup> (G 1999 321).
+- 1. legt die strategischen Vorgaben fest,
+- 2. erlässt das Reglement für den Verkehrsverbund,
+- 3. wählt die Geschäftsleitung und legt im Rahmen der kantonalen Personalgesetzgebung deren Anstellungsbedingungen fest,
+- 4. ist für die Bewilligung von Ausgaben, die Übernahme von Verpflichtungen, die Vergabe von Arbeiten und Aufträgen im Zusammenhang mit der Betriebsführung des Verkehrsverbundes zuständig, sofern sie nicht mehr in die Kompetenz der Geschäftsleitung fallen,
+- 5. übt die Aufsicht aus und hat Richtlinien- und Weisungsbefugnis,
+- 6. schliesst mit dem Kanton die Leistungsvereinbarung ab,
+- 7. verabschiedet zuhanden des Regierungsrates die Entwürfe des Budget- und des öV-Berichtes,
+- 8. verabschiedet den Jahresbericht und die Jahresrechnung,
+- 9. stellt der Revisionsstelle alle erforderlichen Unterlagen zur Verfügung und erteilt die notwendigen Auskünfte,
+- 10. ordnet die Linien des öffentlichen Personenverkehrs den Angebotsstufen zu und setzt das Angebot für den öffentlichen Personenverkehr fest,
+- 11. entscheidet über die von den Gemeinden beantragten ergänzenden betrieblichen und baulichen Massnahmen sowie über die Zusatzkosten dafür,
+- 12. stimmt den Angebotsvereinbarungen mit den Transportunternehmen zu,
+- 13. beschliesst über die Ausschreibung von Verkehrsleistungen,
+- 14. schliesst die für die Durchführung von Tarifverbunden notwendigen Vereinbarungen mit den weiteren Bestellern und den Transportunternehmen ab,
+- 15. bestimmt in Absprache mit den weiteren Bestellern den Geltungsbereich des Tarifverbundes Luzern/Obwalden/Nidwalden, befindet über dessen Ausweitung und dessen Zusammenführung mit anderen Tarifverbunden,
+- 16. legt in Absprache mit den weiteren Bestellern die Tarifverbundstrategie fest,
+- 17. befindet in Absprache mit den weiteren Bestellern über die grundsätzlichen Vorgaben zum Zonensystem, zum Sortiment und zu den Preisen sowie zur Kosten- und Erlösentwicklung innerhalb des Tarifverbundgebietes,
+- 18. heisst die Beiträge an Tarifverbunde zur Abgeltung von Einnahmenausfällen gut,
+- 19. entscheidet über die Erteilung, Erneuerung, Änderung, Übertragung und Aufhebung von Personenbeförderungsbewilligungen sowie über deren Entzug und Widerruf, soweit dafür der Kanton zuständig ist,
+- 20. legt den jährlichen Kostenverteiler für die Gemeindebeiträge, die Höhe dieser Beiträge sowie den jährlichen Investitionskostenbeitrag der Gemeinden fest,
+- 21. entscheidet über die Kostentragung der Gemeinden für ergänzende betriebliche und bauliche Massnahmen,
+- 22. nimmt von den Verträgen über die finanziellen Leistungen Dritter für Massnahmen für den öffentlichen Personenverkehr Kenntnis,
+- 23. entscheidet, wo nötig, über die Kostenpflicht Dritter,
+- 24. befindet über die Übernahme von Aufgaben für Bund, Kantone, Gemeinden oder Dritte bei der Organisation und Durchführung des öffentlichen Personenverkehrs.
 
-<sup>7</sup> <sup>Fassung gemäss Änderung vom 19. November 1999, in Kraft seit dem 1. Dezember 1999</sup> (G 1999 321).
+### § 5 Zeichnungsberechtigung <a id="art-5"></a>
 
-<sup>8</sup> <sup>Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 242).</sup>
+<sup>1</sup> Bei Rechtsgeschäften und bei anfechtbaren Entscheiden des Verbundrates zeichnet der Präsident oder die Präsidentin zusammen mit einem weiteren Mitglied des Verbundrates.
 
-<sup>9</sup> <sup>Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 242).</sup>
+<sup>2</sup> Bei den übrigen Tätigkeiten des Verbundrates zeichnet der Präsident oder die Präsidentin allein.
 
-### Entscheid
+### § 6 Entschädigung <a id="art-6"></a>
 
-#### § 4[^art_4-1] <a id="art-4"></a>
+<sup>1</sup> Die jährliche Grundentschädigung der Mitglieder des Verbundrates beträgt 5000 Franken, jene des Präsidenten oder der Präsidentin 12 000 Franken.
 
-<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur gibt den interessierten Gemeinden und den betroffenen öffentlichen Transportunternehmungen Gelegenheit, zum Gesuch innert gesetzter Frist Stellung zu nehmen. Sie kann weitere Behörden und Organisationen anhören. Für Fahrten über Kantonsgrenzen hinweg sind die betroffenen Kantone anzuhören.[^art_4-2]
+<sup>2</sup> Für jede halbtägige Verbundratssitzung wird zudem ein Sitzungsgeld von 500 Franken, einschliesslich der Entschädigung von Spesen, ausgerichtet.
 
-<sup>2</sup> Die Dienststelle Verkehr und Infrastruktur entscheidet über das Gesuch, sobald die Stellungnahmen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist.[^art_4-3]
+<sup>3</sup> Es ist Sache des Gemeinwesens, dem ein Mitglied des Verbundrates angehört, die Abgeltung der Tätigkeit im Verbundrat zu regeln.
 
-<sup>3</sup> Eine Bewilligung wird erteilt oder erneuert, wenn a. kein bestehendes Angebot des öffentlichen Verkehrs in seinem Bestand gefährdet wird, b. kein von der öffentlichen Hand durch Betriebs- oder Investitionsbeiträge mitfinanziertes Verkehrsangebot wesentlich konkurrenziert wird, c. keine wesentlichen Interessen der Raumplanung und des Umweltschutzes entgegenstehen, und d. die Einhaltung der massgeblichen Bestimmungen gewährleistet ist.
+## 2 Geschäftsleitung
 
-<sup>4</sup> Der Entscheid ist der Gesuchstellerin oder dem Gesuchsteller, den interessierten Gemeinden, den betroffenen öffentlichen Transportunternehmungen, den angehörten Behörden, Organisationen und Kantonen sowie dem Bundesamt für Verkehr zuzustellen.
+### § 7 Leitung <a id="art-7"></a>
 
-[^art_4-1]: Fassung gemäss Änderung vom 19. November 1999, in Kraft seit dem 1. Dezember 1999 (G 1999 321). 
-[^art_4-2]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 242).
-[^art_4-3]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 242).
+<sup>1</sup> Der Geschäftsleiter oder die Geschäftsleiterin ist für die operative und betriebliche Leitung des Verkehrsverbundes verantwortlich und vertritt den Verkehrsverbund nach aussen.
 
-### Dauer
+<sup>2</sup> Er oder sie bestimmt einen Stellvertreter oder eine Stellvertreterin.
 
-#### § 5 <a id="art-5"></a>
+### § 8 Aufgaben, Befugnisse <a id="art-8"></a>
 
-Eine Bewilligung wird für höchstens zehn Jahre, bei Versuchsbetrieben in der Regel für drei Jahre erteilt oder erneuert.
+<sup>1</sup> Der Geschäftsleiter oder die Geschäftsleiterin
 
-#### § 6 <a id="art-6"></a>
+- 1. bereitet die strategischen Vorgaben zuhanden des Verbundrates vor,
+- 2. setzt die vom Verbundrat festgelegten strategischen Vorgaben mit den entsprechenden Ressourcen (Budget, Stellen, Investitionen) um,
+- 3. setzt die mit dem Kanton getroffene Leistungsvereinbarung um,
+- 4. stellt die Betriebsführung nach anerkannten betriebswirtschaftlichen Grundsätzen sicher,
+- 5. ist für die Bewilligung von Ausgaben, die Übernahme von Verpflichtungen, die Vergabe von Arbeiten und Aufträgen im Zusammenhang mit der Betriebsführung des Verkehrsverbundes zuständig, sofern damit der Betrag von 200 000 Franken im Einzelfall und von jährlich 20 000 Franken bei wiederkehrenden Kosten nicht überschritten wird,
+- 6. bereitet die Entwürfe des Budget- und des öV-Berichtes vor,
+- 7. erarbeitet den Jahresbericht und die Jahresrechnung,
+- 8. stellt ein umfassendes Qualitätsmanagement sicher,
+- 9. stellt der Revisionsstelle im Auftrag des Verbundrates alle erforderlichen Unterlagen zur Verfügung und erteilt die notwendigen Auskünfte,
+- 10. stellt die Zusammenarbeit mit den zuständigen Stellen des Bundes und der Kantone, mit den Gemeinden und mit den Transportunternehmen sicher und sorgt für die erforderliche Koordination unter den Beteiligten,
+- 11. plant das Angebot für den öffentlichen Personenverkehr und erarbeitet die Grundlagen zur Angebotsfestsetzung und zur Zuordnung der Linien des öffentlichen Personenverkehrs zu den Angebotsstufen durch den Verbundrat,
+- 12. bereitet die Entscheide des Verbundrates über die Zulässigkeit von ergänzenden betrieblichen und baulichen Massnahmen der Gemeinden vor,
+- 13. bereitet die Ausschreibung von Verkehrsleistungen vor und führt gemäss Beschluss des Verbundrates das Ausschreibungsverfahren durch,
+- 14. ist für die Durchführung des Bestellverfahrens und die Abwicklung des Fahrplanverfahrens innerhalb des Kantons verantwortlich,
+- 15. unterzeichnet die Angebotsvereinbarungen mit den Transportunternehmen,
+- 16. bereitet die für die Durchführung von Tarifverbunden notwendigen Vereinbarungen mit den weiteren Bestellern und den Transportunternehmen vor,
+- 17. bereitet die weiteren Beschlüsse des Verbundrates im Zusammenhang mit dem Tarifverbund Luzern / Obwalden / Nidwalden vor,
+- 18. vertritt den Verkehrsverbund im Tarifverbund Luzern / Obwalden / Nidwalden und sorgt für die Umsetzung der Vorgaben des Verbundrates,
+- 19. sorgt für die Führung der Verbundkasse des Tarifverbundes Luzern / Obwalden / Nidwalden,
+- 20. stellt die Grundlagen für die Infrastrukturplanung bereit,
+- 21. instruiert die Verfahren im Zusammenhang mit Personenbeförderungsbewilligungen,
+- 22. errechnet den jährlichen Kostenverteiler für die Gemeindebeiträge, die Höhe dieser Beiträge sowie den jährlichen Investitionskostenbeitrag der Gemeinden,
+- 23. bereitet den Entscheid des Verbundrates über die Kostentragung der Gemeinden für ergänzende betriebliche und bauliche Massnahmen vor,
+- 24. regelt die finanziellen Leistungen Dritter für Massnahmen für den öffentlichen Personenverkehr und bereitet, wo nötig, Entscheide des Verbundrates über die Kostenpflicht Dritter vor,
+- 25. beantragt dem Verbundrat die Übernahme von Aufgaben für Bund, Kantone, Gemeinden oder Dritte bei der Organisation und Durchführung des öffentlichen Personenverkehrs,
+- 26. wirkt bei der Gestaltung des Mobilitätsmanagements mit,
+- 27. ist für das Marketing verantwortlich,
+- 28. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 
-4
+### § 9 Zeichnungsberechtigung <a id="art-9"></a>
 
-#### § 7[^art_7-1] <a id="art-7"></a>
+<sup>1</sup> Der Geschäftsleiter oder die Geschäftsleiterin, im Verhinderungsfall der Stellvertreter oder die Stellvertreterin, zeichnet im Rahmen seiner oder ihrer Kompetenzen allein.
 
-Verzicht Die Bewilligungsinhaberin oder der Bewilligungsinhaber kann nach der Meldung an die Dienststelle Verkehr und Infrastruktur jederzeit auf die Bewilligung verzichten.
+## 3 Steuerung
 
-[^art_7-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 242).
+### § 10 Grundsatz <a id="art-10"></a>
 
-#### § 8 <a id="art-8"></a>
+<sup>1</sup> Die Entwicklung der Leistungen und Kosten im öffentlichen Personenverkehr steuert der Verkehrsverbund durch ein zweckmässiges Controlling. Dieses umfasst die Festlegung der Ziele, die Planung der Massnahmen, deren Umsetzung und die Überprüfung der Leistungen und Kosten.
 
-Widerruf Die Dienststelle Verkehr und Infrastruktur kann die Bewilligung widerrufen, wenn[^art_8-1] a. wesentliche öffentliche Interessen dies rechtfertigen, b. Bewilligungsvoraussetzungen nicht mehr erfüllt werden, c. Vorschriften, Auflagen oder Bedingungen schwer oder wiederholt verletzt werden.
+### § 11 öV-Bericht, Budgetbericht <a id="art-11"></a>
 
-[^art_8-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 242).
+<sup>1</sup> Mittel- und langfristig wird die Entwicklung der Leistungen und Kosten im öffentlichen Personenverkehr mit dem öV-Bericht gemäss § 13 des Gesetzes über den öffentlichen Verkehr vom 22. Juni 2009[^art_11-1] (öVG) gesteuert. Der Bericht hat namentlich die in § 2 öVG genannten Ziele und Grundsätze zu berücksichtigen.
 
-#### § 9 <a id="art-9"></a>
+<sup>2</sup> Für das Budgetjahr und die drei darauffolgenden Fahrplanjahre zeigt der Budgetbericht gemäss § 5 Unterabsatz b öVG die Entwicklung der Leistungen und Kosten im öffentlichen Personenverkehr auf.
 
-Rechtsmittel Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_9-1].
+[^art_11-1]: SRL Nr. [775](https://srl.lu.ch/data/775/de)
 
-[^art_9-1]: SRL Nr. 40
+### § 12 Jahresbericht <a id="art-12"></a>
 
-## III. Schlussbestimmungen
+<sup>1</sup> Für jedes Kalenderjahr wird ein Jahresbericht mit Jahresrechnung erstellt.
 
-### § 10[^art_10-1] Aufsicht, Verzeichnis <a id="art-10"></a>
+<sup>2</sup> Die Jahresrechnung umfasst mindestens die Bilanz samt Anlagebuchhaltung, die Erfolgs- sowie eine Kostenrechnung.
 
-<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur übt die Aufsicht aus. Sie hat insbesondere dafür zu sorgen, dass Bewilligungen eingeholt, deren Auflagen und Bedingungen nicht verletzt und die Vorschriften eingehalten werden.
+<sup>3</sup> Als Rechnungslegungsstandard gilt Swiss GAAP FER.
 
-<sup>2</sup> Sie führt das öffentliche Verzeichnis der kantonalen Bewilligungen.
+### § 13 Reporting <a id="art-13"></a>
 
-[^art_10-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 242).
+<sup>1</sup> Für die laufende Überprüfung der Entwicklung der Leistungen und Kosten im öffentlichen Personenverkehr hat der Geschäftsleiter oder die Geschäftsleiterin dem Verbundrat nach dessen Vorgaben Bericht zu erstatten.
 
-### § 11 <a id="art-11"></a>
+### § 14 Transportleistungen <a id="art-14"></a>
+
+<sup>1</sup> Die Einhaltung der in den Angebotsvereinbarungen mit den Transportunternehmen festgelegten Ziele und Bedingungen sowie die Qualitätssicherung sind in geeigneter Weise sicherzustellen.
+
+<sup>2</sup> Die Transportunternehmen haben die dazu erforderlichen Unterlagen bereitzustellen.
+
+## 4 Betriebs- und Rechnungsführung
+
+### § 15 Betrieb <a id="art-15"></a>
+
+<sup>1</sup> Der Geschäftsleiter oder die Geschäftsleiterin sorgt für eine Betriebsführung nach anerkannten betriebswirtschaftlichen Grundsätzen.
+
+<sup>2</sup> Er oder sie gliedert den Betrieb des Verkehrsverbundes in Geschäftsbereiche, namentlich in einen Geschäftsbereich Tarifverbund.
+
+<sup>3</sup> Die Planungs- und Rechnungslegungsprozesse im Verkehrsverbund sind auf jene der kantonalen Verwaltung abzustimmen.
+
+### § 16 Betriebseinrichtungen <a id="art-16"></a>
+
+<sup>1</sup> Der Verkehrsverbund erwirbt seine Betriebseinrichtungen zu Eigentum, es sei denn, die Übernahme zu Eigentum sei nicht möglich oder nicht sinnvoll.
+
+## 5 Marketing
+
+### § 17 <a id="art-17"></a>
+
+<sup>1</sup> Der Verkehrsverbund sorgt für ein umfassendes, kohärentes und auf die Benutzerinnen und Benutzer abgestimmtes Marketing im Bereich des Betriebes des öffentlichen Personenverkehrs.
+
+<sup>2</sup> Er kann den Transportunternehmen durch Auftrag einzelne Aufgaben übertragen.
+
+## 6 Dienstleistungen
+
+### § 18 Tarifverbunde <a id="art-18"></a>
+
+<sup>1</sup> Soweit sich der Verkehrsverbund an Tarifverbunden beteiligt, kann er für diese Tarifverbunde alle damit zusammenhängenden Aufgaben übernehmen.
+
+<sup>2</sup> Über diese Tätigkeiten ist im Jahresbericht zu informieren. Sie sind in der Jahresrechnung gesondert auszuweisen.
+
+<sup>3</sup> Die Einzelheiten sind in Verträgen zu regeln.
+
+### § 19 Kantone <a id="art-19"></a>
+
+<sup>1</sup> Der Verkehrsverbund kann für die Kantone im Auftragsverhältnis die anfallenden Aufgaben bei der Organisation und Durchführung des öffentlichen Personenverkehrs übernehmen.
+
+<sup>2</sup> Über diese Tätigkeiten ist im Jahresbericht zu informieren. Sie sind in der Jahresrechnung gesondert auszuweisen.
+
+<sup>3</sup> Die Einzelheiten sind in Verträgen zu regeln.
+
+## 7 Personal
+
+### § 20 <a id="art-20"></a>
+
+<sup>1</sup> Für die Angestellten des Verkehrsverbundes gilt das Gesetz über das öffentlich-rechtliche Arbeitsverhältnis vom 26. Juni 2001[^art_20-1].
+
+<sup>2</sup> Sie sind bei der Luzerner Pensionskasse versichert.
+
+[^art_20-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
+
+## 8 Schlussbestimmungen
+
+### § 21 Inkrafttreten <a id="art-21"></a>
+
+<sup>1</sup> Das Reglement tritt mit der Genehmigung des Regierungsrates rückwirkend am 1. Januar 2010 in Kraft[^art_21-1]. Es ist zu veröffentlichen.
+
+[^art_21-1]: Der Regierungsrat genehmigte das Reglement am 19. Januar 2010.
+
+G 2010 7
