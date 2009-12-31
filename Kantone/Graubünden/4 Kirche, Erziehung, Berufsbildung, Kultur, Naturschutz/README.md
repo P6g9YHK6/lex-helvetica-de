@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 102](https://img.shields.io/badge/Erlasse-102-A3261F)
+![Erlasse: 101](https://img.shields.io/badge/Erlasse-101-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [41](41%20Kirche/) | Kirche | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Kirche/410%20Aufsicht%20%C3%BCber%20Klosterverwaltungen/">410</a> Aufsicht über Klosterverwaltungen (1)</details> |
-| [42](42%20Erziehung/) | Erziehung | <details><summary>58 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Erziehung/420%20Allgemeine%20Bestimmungen/">420</a> Allgemeine Bestimmungen (10)<br>📂 <a href="42%20Erziehung/421%20Volksschule/">421</a> Volksschule (22)<br>📂 <a href="42%20Erziehung/425%20Mittelschule/">425</a> Mittelschule (15)<br>📂 <a href="42%20Erziehung/427%20Hochschulen/">427</a> Hochschulen (11)</details> |
+| [42](42%20Erziehung/) | Erziehung | <details><summary>57 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Erziehung/420%20Allgemeine%20Bestimmungen/">420</a> Allgemeine Bestimmungen (10)<br>📂 <a href="42%20Erziehung/421%20Volksschule/">421</a> Volksschule (21)<br>📂 <a href="42%20Erziehung/425%20Mittelschule/">425</a> Mittelschule (15)<br>📂 <a href="42%20Erziehung/427%20Hochschulen/">427</a> Hochschulen (11)</details> |
 | [43](43%20Berufsbildung/) | Berufsbildung | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Berufsbildung/430%20Allgemeine%20Berufsbildung/">430</a> Allgemeine Berufsbildung (12)<br>📂 <a href="43%20Berufsbildung/432%20Gesundheits-%20und%20Sozialwesen/">432</a> Gesundheits- und Sozialwesen (2)<br>📂 <a href="43%20Berufsbildung/433%20Fortbildung%20Jugendlicher%20und%20Erwachsener/">433</a> Fortbildung Jugendlicher und Erwachsener (3)</details> |
 | [44](44%20F%C3%B6rderung%20Behinderter/) | Förderung Behinderter | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="44%20F%C3%B6rderung%20Behinderter/440.000%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Kindern%20und%20Jugendlichen%20mit%20Behinderungen.md">440.000</a> Gesetz über die Förderung von Kindern und Jugendlichen mit Behinderungen<br>📄 <a href="44%20F%C3%B6rderung%20Behinderter/440.010%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Integration%20von%20erwachsenen%20Menschen%20mit%20Behinderungen.md">440.010</a> Verordnung über die Förderung der Integration von erwachsenen Menschen mit Behinderungen<br>📄 <a href="44%20F%C3%B6rderung%20Behinderter/440.020%20Verordnung%20%C3%BCber%20die%20Sonderschulung.md">440.020</a> Verordnung über die Sonderschulung</details> |
 | [45](45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/) | Hilfsinstitutionen für Schulung und Ausbildung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/450.200%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28Stipendiengesetz%2C%20StipG%29.md">450.200</a> Gesetz über Ausbildungsbeiträge<br>📄 <a href="45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/450.250%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28Stipendienverordnung%2C%20StipVO%29.md">450.250</a> Verordnung zum Gesetz über Ausbildungsbeiträge</details> |
