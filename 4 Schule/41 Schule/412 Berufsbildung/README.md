@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 111](https://img.shields.io/badge/Erlasse-111-A3261F)
+![Erlasse: 112](https://img.shields.io/badge/Erlasse-112-A3261F)
 
 ## Erlasse
 
@@ -110,6 +110,7 @@
 | [412.101.221.05](412.101.221.05%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Vergolderin-Einrahmerin-Vergolder-Einrahmer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 21. April 2009 über die berufliche Grundbildung Vergolderin-Einrahmerin/Vergolder-Einrahmer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2010-01-01 ([AS 2009 3443](https://fedlex.data.admin.ch/eli/oc/2009/421)) |
 | [412.101.221.06](412.101.221.06%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20K%C3%B6chin-Koch%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29%20%282009%29.md) | Verordnung des SBFI vom 5. Mai 2009 über die berufliche Grundbildung Köchin/Koch mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2010-01-01 ([AS 2009 3445](https://fedlex.data.admin.ch/eli/oc/2009/422)) |
 | [412.101.221.07](412.101.221.07%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Medizinische%20Praxisassistentin-Medizinischer%E2%80%A6%20%28EFZ%29%20%282009%29.md) | Verordnung des SBFI vom 8. Juli 2009 über die berufliche Grundbildung Medizinische Praxisassistentin/Medizinischer Praxisassistent mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2010-01-01 ([AS 2009 4545](https://fedlex.data.admin.ch/eli/oc/2009/535)) |
+| [412.101.221.08](412.101.221.08%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Goldschmiedin-Goldschmied%E2%80%A6%20%28EFZ%29%20%282009%29.md) | Verordnung des SBFI vom 8. Juli 2009 über die berufliche Grundbildung Goldschmiedin/Goldschmied mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2010-01-01 ([AS 2009 4779](https://fedlex.data.admin.ch/eli/oc/2009/566)) |
 | [412.101.221.09](412.101.221.09%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Tierpflegerin-Tierpfleger%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 8. Juli 2009 über die berufliche Grundbildung Tierpflegerin/Tierpfleger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2010-01-01 ([AS 2009 4717](https://fedlex.data.admin.ch/eli/oc/2009/550)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29%20%282005%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
