@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | [416.111](416.111%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28GBB%29.md) | Gesetz über die Berufsbildung | GBB | 1996-08-01 | 2009-01-01 ([SO GS 103, 122](https://bgs.so.ch/api/de/change_documents/file_dictionaries/583/pdf_file)) |
 | [416.112](416.112%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28VBB%29.md) | Verordnung über die Berufsbildung | VBB | 1997-08-01 | 2009-01-01 |
+| [416.112.1](416.112.1%20Gesch%C3%A4ftsreglement%20der%20Beschwerdekommission%20der%20Berufsbildung.md) | Geschäftsreglement der Beschwerdekommission der Berufsbildung |  | 2010-01-01 | 2010-01-01 |
 | [416.113](416.113%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung über die Berufsmaturität | Berufsmaturitätsverordnung | 2003-01-01 | 2009-01-01 |
 | [416.116](416.116%20Einf%C3%BChrung%20neuer%20Formen%20der%20Berufsbildung%20im%20Kanton%20Solothurn.md) | Einführung neuer Formen der Berufsbildung im Kanton Solothurn |  | 1997-07-02 | 1997-07-02 |
 | [416.118](416.118%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20in%20der%20beruflichen%E2%80%A6.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV); Beitritt des Kantons Solothurn | Berufsfachschulvereinbarung, BFSV | 2002-09-10 | 2007-08-01 ([SO GS 102, 192](https://bgs.so.ch/api/de/change_documents/file_dictionaries/514/pdf_file)) |
