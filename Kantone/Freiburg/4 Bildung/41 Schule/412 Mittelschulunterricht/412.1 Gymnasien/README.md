@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.1.11](412.1.11%20Reglement%20%C3%BCber%20die%20Gymnasialausbildung%20%28GAR%29.md) | Reglement über die Gymnasialausbildung | GAR | 1998-08-15 | 2004-01-01 ([FR 2004_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2163/pdf_file)) |
+| [412.1.11](412.1.11%20Reglement%20%C3%BCber%20die%20Gymnasialausbildung%20%28GAR%29.md) | Reglement über die Gymnasialausbildung | GAR | 1998-08-15 | 2010-01-01 ([FR 2009_134](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/683/pdf_file)) |
 | [412.1.13](412.1.13%20Reglement%20f%C3%BCr%20die%20Sch%C3%BCler%20der%20kantonalen%20Kollegien.md) | Reglement für die Schüler der kantonalen Kollegien |  | 2002-01-01 | 2002-01-01 |
 | [412.1.31](412.1.31%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20%28MPR%29.md) | Reglement über die Maturitätsprüfungen | MPR | 2001-09-01 | 2009-01-01 ([FR 2008_123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1275/pdf_file)) |
 | [412.1.74](412.1.74%20Sekretariatskurs%20am%20Kollegium%20Gambach.md) | Sekretariatskurs am Kollegium Gambach |  | 2006-05-11 | 2006-05-11 |
