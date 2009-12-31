@@ -2,21 +2,22 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [182.1](182.1%20Gesetz%20%C3%BCber%20das%20katholische%20Kirchenwesen.md) | Gesetz über das katholische Kirchenwesen |  | 2005-01-01 | 2007-05-01 |
+| [182.10](182.10%20Kirchenordnung%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich.md) | Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich |  | 2010-01-01 | 2010-01-01 |
 | [182.11](182.11%20Beschluss%20des%20Synodalrates%20%C3%BCber%20die%20Festlegung%20der%20Grenzen%20der%20r%C3%B6misch-katholischen%20Kirchgemeinden%E2%80%A6.md) | Beschluss des Synodalrates über die Festlegung der Grenzen der römisch-katholischen Kirchgemeinden im Gebiete der Stadt Zürich |  | 1984-01-01 | 1984-01-01 |
-| [182.12](182.12%20Kirchenordnung%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich.md) | Kirchenordnung der römisch-katholischen Körperschaft des Kantons Zürich |  | 2006-01-01 | 2007-01-01 |
+| [182.15](182.15%20Entsch%C3%A4digungsreglement%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%E2%80%A6%20%28Entsch%C3%A4digungsreglement%2C%20ER%29.md) | Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich | Entschädigungsreglement, ER | 2010-01-01 | 2010-01-01 |
 | [182.2](182.2%20Gesch%C3%A4ftsordnung%20der%20r%C3%B6misch-katholischen%20Zentralkommission.md) | Geschäftsordnung der römisch-katholischen Zentralkommission |  | 1990-12-10 | 1990-12-10 |
 | [182.22](182.22%20Reglement%20%C3%BCber%20die%20Wahl%20der%20Pfarrer%20und%20Pfarreibeauftragten%20%28RWPP%29.md) | Reglement über die Wahl der Pfarrer und Pfarreibeauftragten | RWPP | 1964-09-09 | 1964-09-09 |
-| [182.25](182.25%20Finanzordnung%20%C3%BCber%20den%20Finanzhaushalt%20und%20den%20Finanzausgleich%20der%20R%C3%B6misch-katholischen%E2%80%A6%20%28FO%29.md) | Finanzordnung über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (FO) |  | 1995-03-09 | 2007-01-01 |
+| [182.25](182.25%20Finanzordnung%20%C3%BCber%20den%20Finanzhaushalt%20und%20den%20Finanzausgleich%20der%20R%C3%B6misch-katholischen%E2%80%A6%20%28FO%29.md) | Finanzordnung über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (FO) |  | 1995-03-09 | 2010-01-01 |
 | [182.26](182.26%20Reglement%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%E2%80%A6%20%28Baubeitragsreglement%29.md) | Reglement der Römisch-katholischen Körperschaft des Kantons Zürich über Baukostenbeiträge an die römisch-katholischen Kirchgemeinden des Kantons Zürich | Baubeitragsreglement | 2007-01-01 | 2007-01-01 |
+| [182.31](182.31%20Gesch%C3%A4ftsordnung%20der%20Synode%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%20%28GOS%29.md) | Geschäftsordnung der Synode der Römisch-katholischen Körperschaft des Kantons Zürich | GOS | 2010-01-01 | 2010-01-01 |
 | [182.32](182.32%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Beh%C3%B6rden%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft.md) | Verordnung über die Entschädigung der Behörden der römisch-katholischen Körperschaft |  | 2002-01-01 | 2002-01-01 |
 | [182.33](182.33%20Verordnung%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6.md) | Verordnung der römisch-katholischen Körperschaft des Kantons Zürich über die Beiträge an die Finanzierung regionaler Jugendseelsorger |  | 1987-06-12 | 1987-06-12 |
 | [182.34](182.34%20Verordnung%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%20%C3%BCber%20die%20Finanzierung%E2%80%A6.md) | Verordnung der römisch-katholischen Körperschaft des Kantons Zürich über die Finanzierung der Migrantenseelsorge |  | 2006-01-01 | 2006-01-01 |
 | [182.41](182.41%20Anstellungsordnung%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich.md) | Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich |  | 2008-01-01 | 2008-01-01 |
-| [182.5](182.5%20Gesch%C3%A4ftsordnung%20der%20Synode%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich.md) | Geschäftsordnung der Synode der römisch-katholischen Körperschaft des Kantons Zürich |  | 2006-01-01 | 2006-01-01 |
+| [182.51](182.51%20Reglement%20%C3%BCber%20Organisation%20und%20Verfahren%20der%20Rekurskommission%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%E2%80%A6.md) | Reglement über Organisation und Verfahren der Rekurskommission der Römisch-katholischen Körperschaft des Kantons Zürich |  | 2010-01-01 | 2010-01-01 |

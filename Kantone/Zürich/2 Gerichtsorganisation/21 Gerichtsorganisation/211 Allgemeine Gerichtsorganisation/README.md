@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.1](211.1%20Gesetz%20%C3%BCber%20die%20Gerichts-%20und%20Beh%C3%B6rdenorganisation%20im%20Zivil-%20und%20Strafprozess%20%28GOG%29.md) | Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess | GOG | 2006-01-01 | 2008-05-26 |
+| [211.1](211.1%20Gesetz%20%C3%BCber%20die%20Gerichts-%20und%20Beh%C3%B6rdenorganisation%20im%20Zivil-%20und%20Strafprozess%20%28GOG%29.md) | Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess | GOG | 2006-01-01 | 2010-01-01 |
 | [211.11](211.11%20Geb%C3%BChrenverordnung%20des%20Obergerichts%20%28GebV%20OG%29.md) | Gebührenverordnung des Obergerichts | GebV OG | 1994-03-01 | 2008-01-01 |
 | [211.112](211.112%20Verordnung%20%C3%BCber%20das%20Inkasso%20von%20Geb%C3%BChren%20und%20Kosten.md) | Verordnung über das Inkasso von Gebühren und Kosten |  | 2003-08-01 | 2007-07-01 |
 | [211.12](211.12%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%E2%80%A6%20%28Entsch%C3%A4digungsverordnung%20der%20obersten%20Gerichte%29.md) | Verordnung der obersten kantonalen Gerichte über die Entschädigung der Zeugen und Zeuginnen, Auskunftspersonen und Sachverständigen | Entschädigungsverordnung der obersten Gerichte | 2002-07-01 | 2002-07-01 |
@@ -16,7 +16,7 @@
 | [211.14](211.14%20Verordnung%20des%20Obergerichts%20%C3%BCber%20das%20Rechnungswesen%20der%20Bezirksgerichte%20und%20des%20Obergerichts%20sowie%E2%80%A6.md) | Verordnung des Obergerichts über das Rechnungswesen der Bezirksgerichte und des Obergerichts sowie über das zentrale Inkasso |  | 2003-07-01 | 2003-07-01 |
 | [211.15](211.15%20Informations-%20und%20Akteneinsichtsverordnung%20der%20obersten%20kantonalen%20Gerichte%20%28IAV%29.md) | Informations- und Akteneinsichtsverordnung der obersten kantonalen Gerichte | IAV | 2003-08-01 | 2009-07-01 |
 | [211.16](211.16%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%E2%80%A6%20%28Archivverordnung%20der%20obersten%20Gerichte%29.md) | Verordnung der obersten kantonalen Gerichte über die Archivierung von Verfahrensakten | Archivverordnung der obersten Gerichte | 2003-08-01 | 2003-08-01 |
-| [211.17](211.17%20Sprachdienstleistungsverordnung%20%28SDV%29.md) | Sprachdienstleistungsverordnung | SDV | 2004-01-01 | 2004-01-01 |
+| [211.17](211.17%20Sprachdienstleistungsverordnung%20%28SDV%29.md) | Sprachdienstleistungsverordnung | SDV | 2004-01-01 | 2010-01-01 |
 | [211.21](211.21%20Vollzugsverordnung%20der%20obersten%20kantonalen%20Gerichte%20zum%20Personalgesetz.md) | Vollzugsverordnung der obersten kantonalen Gerichte zum Personalgesetz |  | 2003-08-01 | 2005-01-01 |
 | [211.22](211.22%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Nutzung%20von%20Internet%20und%20E-Mail.md) | Verordnung der obersten kantonalen Gerichte über die Nutzung von Internet und E-Mail |  | 2004-07-01 | 2004-07-01 |
 | [211.23](211.23%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Gerichtsauditoren%20und%20Gerichtsauditorinnen.md) | Verordnung der obersten kantonalen Gerichte über die Gerichtsauditoren und Gerichtsauditorinnen |  | 2003-08-01 | 2003-08-01 |
