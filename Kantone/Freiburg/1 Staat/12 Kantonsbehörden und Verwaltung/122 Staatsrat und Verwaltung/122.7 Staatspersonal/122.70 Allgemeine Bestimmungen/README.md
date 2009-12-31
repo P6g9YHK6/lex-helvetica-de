@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [122.70.1](122.70.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 2003-01-01 | 2010-01-01 ([FR 2009_097](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/597/pdf_file)) |
-| [122.70.11](122.70.11%20Reglement%20%C3%BCber%20das%20Staatspersonal%20%28StPR%29.md) | Reglement über das Staatspersonal | StPR | 2003-01-01 | 2009-01-01 ([FR 2008_155](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1341/pdf_file)) |
+| [122.70.11](122.70.11%20Reglement%20%C3%BCber%20das%20Staatspersonal%20%28StPR%29.md) | Reglement über das Staatspersonal | StPR | 2003-01-01 | 2010-01-01 ([FR 2009_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/697/pdf_file)) |
 | [122.70.12](122.70.12%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20des%20Staatspersonals.md) | Reglement über die Arbeitszeit des Staatspersonals |  | 2003-01-01 | 2010-01-01 ([FR 2009_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/425/pdf_file)) |
 | [122.70.17](122.70.17%20Verordnung%20%C3%BCber%20die%20%C3%9Cberwachung%20der%20Nutzung%20des%20Internets%20durch%20das%20Staatspersonal.md) | Verordnung über die Überwachung der Nutzung des Internets durch das Staatspersonal |  | 2002-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.70.18](122.70.18%20Verordnung%20%C3%BCber%20den%20Unterst%C3%BCtzungsbeitrag%20an%20die%20Personalverb%C3%A4nde.md) | Verordnung über den Unterstützungsbeitrag an die Personalverbände |  | 2007-01-01 | 2007-01-01 ([FR 2006_168](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2135/pdf_file)) |
