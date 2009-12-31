@@ -4,7 +4,7 @@ nr: "327"
 title: "Verordnung über den Justizvollzug"
 short: "JVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/327"
-version_date: "2007-07-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2016-03-24"
 in_force_since: "1975-05-01"
@@ -13,13 +13,13 @@ source_format: "pdf"
 
 # Nr. 327 Verordnung über den Justizvollzug 
 
-## vom 12. Dezember 2006* (Stand 1. Juli 2007)
+## vom 12. Dezember 2006* (Stand 1. Januar 2010)
 
-Der Regierungsrat des Kantons Luzern, gestützt auf die §§ 87, 287<sup>ter</sup>, 287<sup>quater</sup>, 287<sup>quinquies</sup> des Gesetzes über die Strafprozessordnung vom 3. Juni 1957[^vom_12_dezember_2006_stand_1_juli_2007-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+Der Regierungsrat des Kantons Luzern, gestützt auf die §§ 87, 287<sup>ter</sup>, 287<sup>quater</sup>, 287<sup>quinquies</sup> des Gesetzes über die Strafprozessordnung vom 3. Juni 1957[^vom_12_dezember_2006_stand_1_januar_2010-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2006_stand_1_juli_2007-1]: SRL Nr. 305
+[^vom_12_dezember_2006_stand_1_januar_2010-1]: SRL Nr. 305
 
 ## I. Allgemeines
 
@@ -92,9 +92,11 @@ Aufnahme in eine Einrichtung des Straf- und Massnahmenvollzuges Die Aufnahme in 
 
 ### § 10 <a id="art-10"></a>
 
-Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof Die Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof erfolgt aufgrund a. eines Haftbefehles nach § 81 StPO, b. eines Arrestationsrapportes der Kantons- oder der Stadtpolizei Luzern, 4
+Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof Die Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof erfolgt aufgrund a. eines Haftbefehles nach § 81 StPO, b. eines Arrestationsrapportes der Luzerner Polizei,[^art_10-1] 4
 
 c. einer Verfügung der Vollzugs- und Bewährungsdienste, einer Amtsstatthalterin oder eines Amtsstatthalters, einer Untersuchungsrichterin oder eines Untersuchungsrichters oder einer Regierungsstatthalterin oder eines Regierungsstatthalters, d. einer Verhaftungsverfügung einer militärischen Strafbehörde, e. einer Verfügung der zuständigen Behörde des Bundes oder eines andern Kantons.
+
+[^art_10-1]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 
 ### § 11 <a id="art-11"></a>
 
