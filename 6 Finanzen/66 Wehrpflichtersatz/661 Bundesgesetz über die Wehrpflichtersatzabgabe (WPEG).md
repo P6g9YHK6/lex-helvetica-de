@@ -3,8 +3,8 @@ sr: "661"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20071201/de"
-version_date: "2007-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20100101/de"
+version_date: "2010-01-01"
 type: "Bundesgesetz"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WPEG)[^wpeg_1-1]
 
-vom 12. Juni 1959 (Stand am 1. Dezember 2007)
+vom 12. Juni 1959 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -46,12 +46,12 @@ Ersatzpflichtige
 <sup>1</sup> Ersatzpflichtig sind die Wehrpflichtigen mit Wohnsitz im In- oder Ausland, die im Ersatzjahr, das dem Kalenderjahr entspricht:[^art_2-2]
 
 - a.[^art_2-3] während mehr als sechs Monaten nicht in einer Formation der Armee eingeteilt sind und nicht der Zivildienstpflicht unterstehen;
-- b. ...[^art_2-4]
+- b. …[^art_2-4]
 - c.[^art_2-5] als Dienstpflichtige ihren Militär- oder Zivildienst nicht leisten.
 
 <sup>2</sup> Nicht ersatzpflichtig ist, wer seine Dienstpflicht im Ersatzjahr tatsächlich erfüllt hat, obwohl er nicht während des ganzen Jahres als Dienstpflichtiger eingeteilt war.
 
-[^art_2-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).  
+[^art_2-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 [^art_2-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 [^art_2-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
 [^art_2-4]: Aufgehoben durch Ziff. 8 des Anhangs zum BG vom 22. Juni 1990 (AS 1990 1882; BBl 1989 II 1194). 
@@ -160,12 +160,9 @@ Militär- und Zivildienst[^art_7-1]
 
 Nicht geleisteter Militär- und Zivildienst[^art_8-2]
 
-<sup>1</sup> Ein Militärdienst gilt im Sinne dieses Gesetzes als nicht geleistet, wenn der Dienstpflichtige nicht mehr als die Hälfte des Militärdienstes leistet, den Dienstpflichtige gleicher Einteilung, gleichen Grades, gleicher Funktion und gleichen Alters leisten müssen.
+<sup>1</sup> Ein Militärdienst gilt im Sinne dieses Gesetzes als nicht geleistet, wenn der Dienstpflichtige nicht den Militärdienst leistet, den Dienstpflichtige gleicher Einteilung, gleichen Grades, gleicher Funktion und gleichen Alters leisten müssen.[^art_8-3]
 
-<sup>1bis</sup> Ein Zivildienst gilt als nicht geleistet, wenn der Dienstpflichtige:
-
-- a. nicht im Kalenderjahr, das dem Jahr der Gutheissung des Zulassungsgesuches folgt, einen Einsatz von mindestens 30 anrechenbaren Diensttagen Dauer leistet;
-- b. im Falle der Aufteilung der Einsätze nicht mindestens alle zwei Jahre einen Einsatz von wenigstens 30 anrechenbaren Diensttagen Dauer leistet und noch nicht die Gesamtdauer der zu leistenden Tage erreicht hat.[^art_8-3]
+<sup>1bis</sup> Ein Zivildienst gilt als nicht geleistet, wenn der Dienstpflichtige ab dem Jahr nach dem Kalenderjahr, in dem der Entscheid über die Zulassung zum Zivildienst rechtskräftig geworden ist, nicht jährlich einen Einsatz von mindestens 26 anrechenbaren Diensttagen leistet.[^art_8-4]
 
 <sup>2</sup> Konnte ein Dienstpflichtiger einen Dienst aus militärischen, seuchenpolizeilichen oder andern nicht in seiner Person liegenden Gründen nicht leisten, so schuldet er keine Ersatzabgabe.
 
@@ -173,7 +170,8 @@ Nicht geleisteter Militär- und Zivildienst[^art_8-2]
 
 [^art_8-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 [^art_8-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
-[^art_8-3]: Eingefügt durch Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_8-3]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
+[^art_8-4]: Eingefügt durch Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995 (SR 824.0). Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
 
 ### Art. 9 <a id="art-9"></a>
 
@@ -203,15 +201,16 @@ Abzüge
 
 <sup>1</sup> Vom Reineinkommen werden abgezogen:
 
-- a.[^art_12-2] 5500 Franken für Ersatzpflichtige, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Ersatzpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+- a. …[^art_12-2]
 - b. die Sozialabzüge nach den für das Ersatzjahr geltenden Bestimmungen für die direkte Bundessteuer;
 - c. die steuerbaren Leistungen, die der Ersatzpflichtige von der Militärversicherung, der Invalidenversicherung, der Schweizerischen Unfallversicherungsanstalt oder von einer andern öffentlichrechtlichen oder privatrechtlichen Unfall-, Kranken- oder Invalidenversicherung erhält;
-- d. die invaliditätsbedingten Kosten der Lebenshaltung, soweit der Ersatzpflichtige dafür von keiner öffentlichrechtlichen oder privatrechtlichen Versicherung Leistungen erhält.
+- d. …[^art_12-3].
 
 <sup>2</sup> Massgebend sind die Verhältnisse des Ersatzpflichtigen in der Veranlagungsperiode der Steuer, nach deren Grundlagen die Ersatzabgabe veranlagt wird. Wird die Ersatzabgabe aufgrund einer besonderen Ersatzabgabeerklärung veranlagt, so sind die Verhältnisse des Ersatzpflichtigen am Ende des Ersatzjahres massgebend.
 
 [^art_12-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
-[^art_12-2]: Fassung gemäss Art. 1 der V des EFD vom 14. Juli 2005 über die Anpassung des Abzugs für verheiratete und ihnen gleichgestellte Ersatzpflichtige bei der Wehrpflichtersatzabgabe, in Kraft seit 1. Jan. 2006 (AS 2005 3585). Sie ist erstmals anwendbar auf das Ersatzjahr 2006 (Art. 2 der genannten V). 
+[^art_12-2]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
+[^art_12-3]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
 
 ## Dritter Abschnitt: Berechnung der Ersatzabgabe
 
@@ -219,12 +218,12 @@ Abzüge
 
 Ansatz
 
-<sup>1</sup> Die Ersatzabgabe beträgt 3 Franken je 100 Franken des taxpflichtigen Einkommens, mindestens aber 200 Franken.[^art_13-2]
+<sup>1</sup> Die Ersatzabgabe beträgt 3 Franken je 100 Franken des taxpflichtigen Einkommens, mindestens aber 400 Franken.[^art_13-2]
 
 <sup>2</sup> Für ersatzpflichtige Behinderte, die nach Artikel 4 Absatz 1 Buchstabe a nicht von der Ersatzpflicht befreit sind, wird die Ersatzabgabe um die Hälfte herabgesetzt.
 
 [^art_13-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
-[^art_13-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_13-2]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
 
@@ -232,13 +231,13 @@ Ansatz
 
 ### Art. 15[^art_15-1] <a id="art-15"></a>
 
-Abstufung bei teilweiser Dienstleistung
+Ermässigung nach Diensttagen im Ersatzjahr
 
-<sup>1</sup> Wer im Ersatzjahr als Militärdienstpflichtiger nicht mehr als die Hälfte, mindestens aber drei Tage seines Militärdienstes geleistet hat, schuldet die halbe Ersatzabgabe.
+<sup>1</sup> Wer im Ersatzjahr als Militärdienstpflichtiger mehr als die Hälfte seines Militärdienstes geleistet hat, schuldet die halbe Ersatzabgabe.
 
-<sup>2</sup> Wer im Ersatzjahr als Zivildienstpflichtiger weniger als 30, mindestens aber fünf anrechenbare Diensttage geleistet hat, schuldet die halbe Ersatzabgabe.
+<sup>2</sup> Wer im Ersatzjahr als Zivildienstpflichtiger weniger als 26, mindestens aber 14 anrechenbare Diensttage geleistet hat, schuldet die halbe Ersatzabgabe.
 
-[^art_15-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_15-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
 
 ### Art. 16[^art_16-1] <a id="art-16"></a>
 
@@ -254,14 +253,15 @@ Abstufung bei teilweiser Dienstleistung
 
 ### Art. 19[^art_19-1] <a id="art-19"></a>
 
-Abstufung nach Diensttagen
+Ermässigung nach Gesamtzahl der Diensttage[^art_19-2]
 
 <sup>1</sup> Die Ersatzabgabe wird entsprechend der Gesamtzahl der Diensttage ermässigt, die der Ersatzpflichtige bis zum Ende des Ersatzjahres bestanden hat.
 
-<sup>2</sup> Die Ermässigung beträgt einen Zehntel für 50–99 Militärdiensttage (75–149 Zivildiensttage) und einen weiteren Zehntel für je 50 weitere Militärdiensttage (75 Zivildiensttage) oder Bruchteile davon.[^art_19-2]
+<sup>2</sup> Die Ermässigung beträgt einen Zehntel für 50–99 Militärdiensttage (75–149 Zivildiensttage) und einen weiteren Zehntel für je 50 weitere Militärdiensttage (75 Zivildiensttage) oder Bruchteile davon.[^art_19-3]
 
 [^art_19-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
-[^art_19-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_19-2]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
+[^art_19-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
 
 ### Art. 20[^art_20-1] <a id="art-20"></a>
 
@@ -327,25 +327,26 @@ Amtshilfepflicht[^art_24-1]
 - f. die Militärversicherung[^art_24-2];
 - g. die Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz vom 20. März 1981[^art_24-3] über die Unfallversicherung;
 - h. die Zivilschutzstellen der Gemeinden;
-- i. die kantonalen, regionalen und kommunalen Feuerwehrinstanzen;
-- j. die Betreibungs- und Konkursämter der Kantone.[^art_24-4]
+- i. …[^art_24-4]
+- j. die Betreibungs- und Konkursämter der Kantone.[^art_24-5]
 
-<sup>3</sup> Der Bundesrat kann weitere Amtsstellen zur Amtshilfe nach Absatz 2 verpflichten.[^art_24-5]
+<sup>3</sup> Der Bundesrat kann weitere Amtsstellen zur Amtshilfe nach Absatz 2 verpflichten.[^art_24-6]
 
-<sup>4</sup> Es sind alle Daten weiterzugeben, die zur Feststellung der Ersatzpflicht, zur Ersatzbefreiung, zur Erhebung, zum Bezug und zur Rückerstattung der Ersatzabgaben notwendig sind, namentlich Personalien, Angaben des militärischen und zivildienstlichen Kontrollwesens, Steuerfaktoren, Angaben für die Ersatzermässigung und Angaben über die Gesundheit.[^art_24-6]
+<sup>4</sup> Es sind alle Daten weiterzugeben, die zur Feststellung der Ersatzpflicht, zur Ersatzbefreiung, zur Erhebung, zum Bezug und zur Rückerstattung der Ersatzabgaben notwendig sind, namentlich Personalien, Angaben des militärischen und zivildienstlichen Kontrollwesens, Steuerfaktoren, Angaben für die Ersatzermässigung und Angaben über die Gesundheit.[^art_24-7]
 
-<sup>5</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt.[^art_24-7]
+<sup>5</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt.[^art_24-8]
 
-<sup>6</sup> Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.[^art_24-8]
+<sup>6</sup> Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.[^art_24-9]
 
 [^art_24-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 [^art_24-2]: Ausdruck gemäss Ziff. II Abs. 1 Bst. d des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881 2883; BBl 2004 2851). 
 [^art_24-3]: SR 832.20 
-[^art_24-4]: Fassung gemäss Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
-[^art_24-5]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
+[^art_24-4]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
+[^art_24-5]: Fassung gemäss Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 [^art_24-6]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 [^art_24-7]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 [^art_24-8]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
+[^art_24-9]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 
 ## Fünfter Abschnitt: Veranlagung und Rechtsmittel
 
@@ -403,8 +404,11 @@ Eröffnung der Veranlagungsverfügung[^art_28-1]
 
 <sup>2</sup> Ist der Aufenthalt eines Ersatzpflichtigen unbekannt oder befindet er sich im Ausland, ohne in der Schweiz einen Vertreter zu haben, so kann ihm eine Verfügung oder ein Entscheid rechtswirksam durch Publikation im kantonalen Amtsblatt eröffnet werden.[^art_28-2]
 
+<sup>3</sup> …[^art_28-3]
+
 [^art_28-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 [^art_28-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_28-3]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). 
 
 ### Art. 29 <a id="art-29"></a>
 
@@ -507,26 +511,25 @@ Verzugszins
 
 Mahnung
 
-<sup>1</sup> Wird die rechtskräftig festgesetzte Ersatzabgabe nach Eintritt der Fälligkeit nicht bezahlt, so wird der Ersatzpflichtige unter Ansetzung einer 15-tägigen Nachfrist gemahnt. Hält er die Nachfrist nicht ein, so erfolgt eine zweite Mahnung.
+Wird die rechtskräftig festgesetzte Ersatzabgabe nach Eintritt der Fälligkeit nicht bezahlt, so wird der Ersatzpflichtige unter Ansetzung einer 15-tägigen Nachfrist gemahnt.
 
-<sup>2</sup> Die Behörde für die Wehrpflichtersatzabgabe kann für die zweite Mahnung eine Gebühr erheben.
-
-[^art_33-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_33-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
 
 ### Art. 34[^art_34-1] <a id="art-34"></a>
 
 Zwangsvollstreckung
 
-<sup>1</sup> Wird eine rechtskräftig festgesetzte Ersatzabgabe auf die zweite Mahnung hin nicht bezahlt, so wird gegen den Zahlungspflichtigen die Betreibung eingeleitet.
+<sup>1</sup> Wird eine rechtskräftig festgesetzte Ersatzabgabe nach der Mahnung nicht bezahlt, so wird gegen den Zahlungspflichtigen die Betreibung eingeleitet.[^art_34-2]
 
 <sup>2</sup> Hat der Zahlungspflichtige keinen Wohnsitz in der Schweiz oder sind ihm gehörende Vermögenswerte mit Arrest belegt, so kann die Betreibung ohne vorherige Mahnung eingeleitet werden.
 
-<sup>3</sup> Rechtskräftige Veranlagungsverfügungen, Einspracheentscheide und Beschwerdeentscheide sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889[^art_34-2] über Schuldbetreibung und Konkurs gleichgestellt.
+<sup>3</sup> Rechtskräftige Veranlagungsverfügungen, Einspracheentscheide und Beschwerdeentscheide sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889[^art_34-3] über Schuldbetreibung und Konkurs gleichgestellt.
 
 <sup>4</sup> Eine Eingabe der Abgabeforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
 
 [^art_34-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
-[^art_34-2]: SR 281.1 
+[^art_34-2]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
+[^art_34-3]: SR 281.1 
 
 ### Art. 34a[^art_34a-1] <a id="art-34a"></a>
 
@@ -593,7 +596,8 @@ Verjährung[^art_38-1]
 
 <sup>3</sup> Die Verjährung wird unterbrochen:
 
-- a.[^art_38-2] durch Nachforschungen nach dem Ersatzpflichtigen, der die militärische oder zivildienstliche Meldepflicht verletzt hat; b. durch jede einem Zahlungspflichtigen zur Kenntnis gebrachte Amtshandlung, die auf Feststellung oder Geltendmachung des Abgabeanspruchs gerichtet ist;
+- a.[^art_38-2] durch Nachforschungen nach dem Ersatzpflichtigen, der die militärische oder zivildienstliche Meldepflicht verletzt hat;
+- b. durch jede einem Zahlungspflichtigen zur Kenntnis gebrachte Amtshandlung, die auf Feststellung oder Geltendmachung des Abgabeanspruchs gerichtet ist;
 - c. durch jede ausdrückliche Anerkennung der Abgabeforderung durch einen Zahlungspflichtigen.
 
 Mit der Unterbrechung beginnt die Frist von neuem.
@@ -607,9 +611,9 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 
 ### Art. 39 <a id="art-39"></a>
 
-<sup>1</sup> Wer den Militärdienst nachholt, den er im Ersatzjahr bei altersgemässer Einteilung hätte leisten müssen, hat Anspruch auf Rückerstattung der für das Ersatzjahr bezahlten Ersatzabgabe. Wer den Zivildienst nachholt, den er im Ersatzjahr hätte leisten müssen, hat ebenfalls Anspruch auf Rückerstattung der entsprechenden Ersatzabgabe, nachdem er sämtliche ordentlichen Einsätze geleistet hat.[^art_39-1]
+<sup>1</sup> Wer den Militär- oder den Zivildienst nachholt, hat Anspruch auf Rückerstattung der Ersatzabgabe, nachdem er seine Gesamtdienstleistungspflicht erfüllt hat.[^art_39-1]
 
-<sup>2</sup> Die Ersatzabgabe wegen verspätet geleisteter Rekrutenschule wird zurückerstattet, sobald die inzwischen aufgelaufene ordentliche Dienstleistungspflicht erfüllt ist.[^art_39-2]
+<sup>2</sup> …[^art_39-2]
 
 <sup>3</sup> Der Anspruch ist bei der Behörde für die Wehrpflichtersatzabgabe des Kantons geltend zu machen, für welchen die Ersatzabgabe erhoben wurde. Der Entscheid dieser Behörde kann nach den Artikeln 30 und 31 angefochten werden.[^art_39-3]
 
@@ -617,23 +621,21 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 
 <sup>5</sup> Auf Rückerstattungsbeträgen wird kein Zins vergütet.[^art_39-5]
 
-[^art_39-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
-[^art_39-2]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_39-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
+[^art_39-2]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
 [^art_39-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 [^art_39-4]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 [^art_39-5]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
-## Achter Abschnitt: Strafbestimmungen[^achter_abschnitt_strafbestimmungen111-1]
+## Achter Abschnitt: Strafbestimmungen
 
-[^achter_abschnitt_strafbestimmungen111-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
+### Art. 40[^art_40-1] <a id="art-40"></a>
 
-### Art. 40 <a id="art-40"></a>
+Abgabebetrug
 
-Abgabebetrug[^art_40-1]
+Wer eine Urkunde fälscht oder verfälscht oder eine inhaltlich unwahre Urkunde herstellt oder eine von einem andern hergestellte Urkunde dieser Art zur Täuschung gebraucht, um eine Ersatzabgabe zu hinterziehen oder sich oder einem andern sonst einen unrechtmässigen geldwerten Vorteil zu verschaffen, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-Wer eine Urkunde fälscht oder verfälscht oder eine inhaltlich unwahre Urkunde herstellt oder eine von einem andern hergestellte Urkunde dieser Art zur Täuschung gebraucht, um eine Ersatzabgabe hinterziehen oder sich oder einem andern sonst einen unrechtmässigen geldwerten Vorteil verschaffen zu können, wird mit Gefängnis oder mit Busse bestraft.
-
-[^art_40-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
+[^art_40-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
 
 ### Art. 41 <a id="art-41"></a>
 
@@ -645,9 +647,11 @@ Hinterziehung
 
 <sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>4</sup> Die Hinterziehung und die Strafe wegen Hinterziehung verjähren in fünf Jahren.
+<sup>4</sup> Die Hinterziehung und die Strafe wegen Hinterziehung verjähren in fünf Jahren.[^art_41-1]
 
 <sup>5</sup> Der Ersatzpflichtige hat die zu Unrecht nicht erhobene oder zu Unrecht zurückerstattete oder erlassene Ersatzabgabe ohne Rücksicht auf die Strafbarkeit einer bestimmten Person nachzubezahlen. Die Nachforderung wird durch Veranlagungsverfügung geltend gemacht, unter Vorbehalt von Einsprache und Beschwerde.
+
+[^art_41-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
 
 ### Art. 42[^art_42-1] <a id="art-42"></a>
 
@@ -705,12 +709,12 @@ Zuständigkeiten des Bundesrates[^art_47-1]
 
 <sup>2</sup> Der Bundesrat ist ermächtigt, diesem Gesetz im Inland wohnhafte Ausländer zu unterstellen, wenn ihr Heimatstaat Schweizer Bürger zur Leistung persönlichen Militär- oder Zivildienstes oder zu einer Ersatzabgabe heranzieht.[^art_47-3]
 
-<sup>3</sup> Der Bundesrat passt den Abzug für verheiratete Ersatzpflichtige nach Artikel 12 Absatz 1 Buchstabe a jeweils nach den für die direkte Bundessteuer geltenden Grundsätzen der Teuerung an.[^art_47-4]
+<sup>3</sup> …[^art_47-4]
 
 [^art_47-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 [^art_47-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 [^art_47-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
-[^art_47-4]: Eingefügt durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_47-4]: Eingefügt durch Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 1085 1087; BBl 2008 2707). 
 
 ### Art. 48 <a id="art-48"></a>
 
@@ -722,7 +726,8 @@ Aufhebung bisherigen Rechts
 
 - a. das Bundesgesetz vom 28. Juni 1878[^art_48-1] betreffend den Militärpflichtersatz;
 - b. das Bundesgesetz vom 29. März 1901[^art_48-2] betreffend die Ergänzung des Bundesgesetzes vom 28. Juni 1878 über den Militärpflichtersatz;
-- c. der Bundesbeschluss vom 4. April 1946[^art_48-3] über die Anrechnung von geleistetem Militärdienst bei der Bemessung des Militärpflichtersatzes; d. Artikel 166 der Militärorganisation vom 12. April 1907[^art_48-4].
+- c. der Bundesbeschluss vom 4. April 1946[^art_48-3] über die Anrechnung von geleistetem Militärdienst bei der Bemessung des Militärpflichtersatzes;
+- d. Artikel 166 der Militärorganisation vom 12. April 1907[^art_48-4].
 
 [^art_48-1]: [BS 5 157] 
 [^art_48-2]: [BS 5 162] 
