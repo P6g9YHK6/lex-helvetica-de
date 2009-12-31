@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20090701/de"
-version_date: "2009-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20100101/de"
+version_date: "2010-01-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Juli 2009)
+vom 18. Dezember 1987 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -291,8 +291,8 @@ Eine nach den Artikeln 25–27 anerkannte Entscheidung wird auf Begehren der int
 
 <sup>1</sup> Das Begehren auf Anerkennung oder Vollstreckung ist an die zuständige Behörde des Kantons zu richten, in dem die ausländische Entscheidung geltend gemacht wird. Dem Begehren sind beizulegen:
 
-- a. eine vollständige und beglaubigte Ausfertigung der Entscheidung;
-- b. eine Bestätigung, dass gegen die Entscheidung kein ordentliches Rechtsmittel mehr geltend gemacht werden kann oder dass sie endgültig ist, und c. im Falle eines Abwesenheitsurteils eine Urkunde, aus der hervorgeht, dass die unterlegene Partei gehörig und so rechtzeitig geladen worden ist, dass sie die Möglichkeit gehabt hatte, sich zu verteidigen.
+- a. eine vollständige und beglaubigte Ausfertigung der Entscheidung; b. eine Bestätigung, dass gegen die Entscheidung kein ordentliches Rechtsmittel mehr geltend gemacht werden kann oder dass sie endgültig ist, und
+- c. im Falle eines Abwesenheitsurteils eine Urkunde, aus der hervorgeht, dass die unterlegene Partei gehörig und so rechtzeitig geladen worden ist, dass sie die Möglichkeit gehabt hatte, sich zu verteidigen.
 
 <sup>2</sup> Im Anerkennungs- und Vollstreckungsverfahren ist die Partei, die sich dem Begehren widersetzt, anzuhören; sie kann ihre Beweismittel geltend machen.
 
@@ -1074,9 +1074,48 @@ Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeu
 
 <sup>2</sup> Ausländische Entscheidungen über dingliche Rechte an beweglichen Sachen werden in der Schweiz anerkannt:
 
-- a. wenn sie im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz hat;
-- b. wenn sie im Staat, in dem die Sache liegt, ergangen sind, sofern der Beklagte dort seinen gewöhnlichen Aufenthalt hatte, oder
-- c. wenn sie im Staat ergangen sind, in dem sich der vereinbarte Gerichtsstand befindet.
+- a. wenn sie im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz hat; oder
+- b. wenn sie im Staat, in dem die Sache liegt, ergangen sind, sofern der Beklagte dort seinen gewöhnlichen Aufenthalt hatte.
+- c. …[^art_108-1]
+
+[^art_108-1]: Aufgehoben durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, mit Wirkung seit 1. Jan. 2010 (AS 2009 6579 6581; BBl 2006 9315). 
+
+## 7a. Kapitel:[^7a_kapitel_22_intermediärverwahrte_wertp-1] Intermediärverwahrte Wertpapiere
+
+[^7a_kapitel_22_intermediärverwahrte_wertp-1]: Eingefügt durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, in Kraft seit 1. Jan. 2010 (AS 2009 6579 6581; BBl 2006 9315). 
+
+### I. Begriff
+
+#### Art. 108a <a id="art-108a"></a>
+
+Unter intermediärverwahrten Wertpapieren sind Wertpapiere zu verstehen, die bei einem Intermediär im Sinne des Haager Übereinkommens vom 5. Juli 2006[^art_108a-1] über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung verwahrt werden.
+
+[^art_108a-1]: SR 0.957.1; BBl 2006 9441 
+
+### II. Zuständigkeit
+
+#### Art. 108b <a id="art-108b"></a>
+
+<sup>1</sup> Für Klagen betreffend intermediärverwahrte Wertpapiere sind die schweizerischen Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt, diejenigen an seinem gewöhnlichen Aufenthalt zuständig.
+
+<sup>2</sup> Für Klagen betreffend intermediärverwahrte Wertpapiere aufgrund der Tätigkeit einer Niederlassung in der Schweiz sind überdies die Gerichte am Ort der Niederlassung zuständig.
+
+### III. Anwendbares Recht
+
+#### Art. 108c <a id="art-108c"></a>
+
+Für intermediärverwahrte Wertpapiere gilt das Haager Übereinkommen vom 5. Juli 2006[^art_108c-1] über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung.
+
+[^art_108c-1]: SR 0.957.1; BBl 2006 9441 
+
+### IV. Ausländische Entscheidungen
+
+#### Art. 108d <a id="art-108d"></a>
+
+Ausländische Entscheidungen über intermediärverwahrte Wertpapiere werden in der Schweiz anerkannt, wenn sie:
+
+- a. im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz oder seinen gewöhnlichen Aufenthalt hatte; oder
+- b. im Staat ergangen sind, in dem der Beklagte seine Niederlassung hatte, und sie Ansprüche aus dem Betrieb dieser Niederlassung betreffen.
 
 ## 8. Kapitel: Immaterialgüterrecht
 
@@ -1512,9 +1551,9 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 - e. wenn sie Ansprüche aus ungerechtfertigter Bereicherung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte, oder
 - f. wenn sie Ansprüche aus unerlaubter Handlung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
-## 9a. Kapitel:[^9a_kapitel_30_trusts-1] Trusts
+## 9a. Kapitel:[^9a_kapitel_34_trusts-1] Trusts
 
-[^9a_kapitel_30_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551). 
+[^9a_kapitel_34_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849 2853; BBl 2006 551). 
 
 ### I. Begriff
 
@@ -1737,9 +1776,8 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 ###### Art. 163b[^art_163b-1] <a id="art-163b"></a>
 
-<sup>1</sup> Eine ausländische Gesellschaft kann eine schweizerische Gesellschaft übernehmen (Emigrationsabsorption) oder sich mit ihr zu einer neuen ausländischen Gesellschaft zusammenschliessen (Emigrationskombination), wenn die schweizerische Gesellschaft nachweist, dass:
+<sup>1</sup> Eine ausländische Gesellschaft kann eine schweizerische Gesellschaft übernehmen (Emigrationsabsorption) oder sich mit ihr zu einer neuen ausländischen Gesellschaft zusammenschliessen (Emigrationskombination), wenn die schweizerische Gesellschaft nachweist, dass: a. mit der Fusion ihre Aktiven und Passiven auf die ausländische Gesellschaft übergehen; und
 
-- a. mit der Fusion ihre Aktiven und Passiven auf die ausländische Gesellschaft übergehen; und
 - b. die Anteils- oder Mitgliedschaftsrechte in der ausländischen Gesellschaft angemessen gewahrt bleiben.
 
 <sup>2</sup> Die schweizerische Gesellschaft hat alle Vorschriften des schweizerischen Rechts zu erfüllen, die für die übertragende Gesellschaft gelten.
@@ -2185,7 +2223,7 @@ Es werden aufgehoben:
 - d. Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^i_aufhebung_des_geltenden_bundesrechts-3];
 - e. Artikel 30 des Bundesgesetzes vom 26. September 1890[^i_aufhebung_des_geltenden_bundesrechts-4] betreffend den Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 - f. Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 1900[^i_aufhebung_des_geltenden_bundesrechts-5] betreffend die gewerblichen Muster und Modelle;
-- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>72</sup> über den Schutz von Pflanzenzüchtungen.
+- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>76</sup> über den Schutz von Pflanzenzüchtungen.
 
 [^i_aufhebung_des_geltenden_bundesrechts-1]: [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1] 
 [^i_aufhebung_des_geltenden_bundesrechts-2]: SR 220 
@@ -2237,15 +2275,15 @@ Art. 85 Bst. c
 
 [^1_bundesrechtspflegegesetz_vom_16_dezemb-1]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1] 
 
-#### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195474_betref-1] betreffend die Erfindungspatente
+#### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195478_betref-1] betreffend die Erfindungspatente
 
 Art. 75 Abs. 1 Bst. b
 
 …
 
-[^2_bundesgesetz_vom_25_juni_195474_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^2_bundesgesetz_vom_25_juni_195478_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
-#### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>75</sup>
+#### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>79</sup>
 
 Art. 2 Abs. 2
 
