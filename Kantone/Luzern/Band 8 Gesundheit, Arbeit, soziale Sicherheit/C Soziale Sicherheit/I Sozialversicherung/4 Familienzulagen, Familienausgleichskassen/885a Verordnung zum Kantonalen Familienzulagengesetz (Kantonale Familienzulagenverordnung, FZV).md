@@ -4,7 +4,7 @@ nr: "885a"
 title: "Verordnung zum Kantonalen Familienzulagengesetz"
 short: "Kantonale Familienzulagenverordnung, FZV"
 link: "https://srl.lu.ch/app/de/texts_of_law/885a"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2008-11-28"
 in_force_since: "1995-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 885a Verordnung zum Kantonalen Familienzulagengesetz (Kantonale Familienzulagenverordnung) 
 
-## vom 28. November 2008* (Stand 1. Januar 2009)
+## vom 28. November 2008* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 4, 3 Absatz 4 und 12 Absatz 2 des Kantonalen Familienzulagengesetzes vom 8. September 2008[^vom_28_november_2008_stand_1_januar_2009-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 2 Absatz 4, 3 Absatz 4 und 12 Absatz 2 des Kantonalen Familienzulagengesetzes vom 8. September 2008[^vom_28_november_2008_stand_1_januar_2010-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_november_2008_stand_1_januar_2009-1]: SRL Nr. 885
+[^vom_28_november_2008_stand_1_januar_2010-1]: SRL Nr. 885
 
 ## I. Allgemeine Bestimmungen
 
@@ -105,7 +105,9 @@ Ergänzendes Recht Soweit das Kantonale Familienzulagengesetz und diese Verordnu
 
 ### 5
 
-#### § 13 <a id="art-13"></a>
+#### § 13[^art_13-1] <a id="art-13"></a>
+
+[^art_13-1]: Fassung gemäss Änderung vom 25. August 2009, in Kraft seit dem 1. Januar 2010 (G 2009 270).
 
 ## V. Lastenausgleich
 
