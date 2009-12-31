@@ -1,10 +1,10 @@
 ---
 canton: "LU"
 nr: "260"
-title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren"
-short: "OGB"
+title: "Gesetz über die Gerichtsorganisation"
+short: "GOG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 260 Gesetz über die Gerichtsorganisation 
 
-## vom 28. Januar 1913* (Stand 1. Januar 2009)
+## vom 28. Januar 1913* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Vorschlag des Regierungsrates[^vom_28_januar_1913_stand_1_januar_2009-1]  und das Gutachten einer Kommission,
+auf den Vorschlag des Regierungsrates[^vom_28_januar_1913_stand_1_januar_2010-1]  und das Gutachten einer Kommission,
 
 beschliesst:
 
-[^vom_28_januar_1913_stand_1_januar_2009-1]: GR 1911 142 und GR 1912 6
+[^vom_28_januar_1913_stand_1_januar_2010-1]: GR 1911 142 und GR 1912 6
 
 ## A. Gerichtsorganisation
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Das Obergericht ist die oberste kantonale gerichtliche Behörde für bürgerliche Rechtsstreitigkeiten und für Strafsachen.
 
-<sup>2</sup> Es führt die Oberaufsicht über alle unteren Gerichtsbehörden und Gerichtsbeamten sowie über die Anwälte, die Notare und die Sachwalter.[^art_1-1]
+<sup>2</sup> Es führt die Oberaufsicht über alle unteren Gerichtsbehörden und Gerichtsbeamten so- wie über die Anwälte, die Notare und die Sachwalter.[^art_1-1]
 
 <sup>3</sup> Ihm steht die Aufsicht zu über das Betreibungs-, Konkurs-, Handänderungs-, Hypothekar- beziehungsweise Grundbuchwesen. 2
 
@@ -305,56 +305,59 @@ II. Der Gerichtsbezirk Luzern-Land umfasst folgende Friedensrichterkreise:
 
 <sup>1.</sup> Adligenswil, 2. Buchrain, bestehend aus den Gemeinden Buchrain und Dierikon, 3. Ebikon, 4. Meggen, 5. Meierskappel, 6. Root, bestehend aus den Gemeinden Root, Gisikon und Honau, 7. Udligenswil, 8. Greppen, 9. Vitznau, 10. Weggis, 10
 
-11\. Horw, 12. Kriens, 13. Littau, 14. Malters, 15. Schwarzenberg.
+11\. Horw, 12. Kriens, 13. Littau,[^art_30-1] 14. Malters, 15. Schwarzenberg.
 
 III. Der Gerichtsbezirk Hochdorf umfasst folgende Friedensrichterkreise:
 
-<sup>1.</sup> Ballwil, 2. Hochdorf, 3. Hohenrain, 4. Römerswil, bestehend aus den Gemeinden Römerswil und Retschwil,[^art_30-1],[^art_30-2] 5. Aesch, bestehend aus den Gemeinden Aesch und Mosen,[^art_30-3] 6. Ermensee,[^art_30-4] 7. Gelfingen, bestehend aus den Gemeinden Gelfingen und Sulz, [^art_30-5],[^art_30-6] 8. Hämikon, bestehend aus den Gemeinden Hämikon und Müswangen,[^art_30-7] 9. Hitzkirch, bestehend aus den Gemeinden Hitzkirch und Altwis,[^art_30-8] 10. ...[^art_30-9] 11. Schongau, 12. Emmen, 13. Eschenbach, 14. Inwil, 15. Rain, 16. Rothenburg.
+<sup>1.</sup> Ballwil, 2. Hochdorf, 3. Hohenrain, 4. Römerswil, bestehend aus den Gemeinden Römerswil und Retschwil,[^art_30-2],[^art_30-3] 5. Aesch, bestehend aus den Gemeinden Aesch und Mosen,[^art_30-4] 6. Ermensee,[^art_30-5] 7. Gelfingen, bestehend aus den Gemeinden Gelfingen und Sulz, [^art_30-6],[^art_30-7] 8. Hämikon, bestehend aus den Gemeinden Hämikon und Müswangen,[^art_30-8] 9. Hitzkirch, bestehend aus den Gemeinden Hitzkirch und Altwis,[^art_30-9] 10. ...[^art_30-10] 11. Schongau, 12. Emmen, 13. Eschenbach, 14. Inwil, 15. Rain, 16. Rothenburg.
 
 IV. Der Gerichtsbezirk Sursee umfasst folgende Friedensrichterkreise:
 
-<sup>1.</sup> Geuensee, 2. Knutwil, 3. Mauensee, 4. Oberkirch, 5. Schenkon, 6. Sursee, 7. Büron, 11
+<sup>1.</sup> Geuensee, 2. Knutwil, 3. Mauensee, 4. Oberkirch, 5. Schenkon, 6. Sursee, 11
 
-8\. ...[^art_30-10] 9. Schlierbach, 10. Triengen,[^art_30-11],[^art_30-12] 11. Winikon,[^art_30-13] 12. ...[^art_30-14] 13. Beromünster, 14. Neudorf, 15. Pfeffikon, 16. Rickenbach, 17. ...[^art_30-15] 18. Eich, 19. Hildisrieden, 20. Neuenkirch, 21. Nottwil, 22. Sempach, 23. Buttisholz, 24. Grosswangen, 25. Ruswil, 26. Wolhusen.
+7\. Büron, 8. ...[^art_30-11] 9. Schlierbach, 10. Triengen,[^art_30-12],[^art_30-13] 11. Winikon,[^art_30-14] 12. ...[^art_30-15] 13. Beromünster, 14. Neudorf, 15. Pfeffikon, 16. Rickenbach, 17. ...[^art_30-16] 18. Eich, 19. Hildisrieden, 20. Neuenkirch, 21. Nottwil, 22. Sempach, 23. Buttisholz, 24. Grosswangen, 25. Ruswil, 26. Wolhusen.
 
 V. Der Gerichtsbezirk Willisau umfasst folgende Friedensrichterkreise:
 
-<sup>1.</sup> Ettiswil,[^art_30-16] 2. Gettnau, bestehend aus den Gemeinden Alberswil, Gettnau und Ohmstal, 3. Hergiswil, 4. Menznau, 5. Willisau,[^art_30-17] 6. ...[^art_30-18] 12
+<sup>1.</sup> Ettiswil,[^art_30-17] 2. Gettnau, bestehend aus den Gemeinden Alberswil, Gettnau und Ohmstal, 3. Hergiswil, 4. Menznau, 5. Willisau,[^art_30-18] 6. ...[^art_30-19] 12
 
-7\. Altishofen, 8. Dagmersellen, 9. Ebersecken, 10. Egolzwil, bestehend aus den Gemeinden Egolzwil und Wauwil, 11. Nebikon, 12. Schötz, 13. ...[^art_30-19] 14. ...[^art_30-20] 15. Pfaffnau, 16. Reiden, 17. ...[^art_30-21] 18. Roggliswil, 19. Wikon, 20. Altbüron, 21. Fischbach, 22. Grossdietwil, 23. Luthern, 24. Ufhusen, 25. Zell.[^art_30-22]
+7\. Altishofen, 8. Dagmersellen, 9. Ebersecken, 10. Egolzwil, bestehend aus den Gemeinden Egolzwil und Wauwil, 11. Nebikon, 12. Schötz, 13. ...[^art_30-20] 14. ...[^art_30-21] 15. Pfaffnau, 16. Reiden, 17. ...[^art_30-22] 18. Roggliswil, 19. Wikon, 20. Altbüron, 21. Fischbach, 22. Grossdietwil, 23. Luthern, 24. Ufhusen, 25. Zell.[^art_30-23]
 
 VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
 
 <sup>1.</sup> Doppleschwand, 2. Entlebuch, 3. Hasle, 4. Romoos, 5. Werthenstein, 6. Flühli, 7. Schüpfheim, 8. Escholzmatt, 9. Marbach.
 
-<sup>2</sup> Der Kantonsrat kann auf Begehren der beteiligten Gemeinden durch Kantonsratsbeschluss Friedensrichterkreise, die aus mehreren Gemeinden bestehen, gemeindeweise aufteilen und mehrere Gemeinden zu einem gemeinsamen Friedensrichterkreis vereinigen.[^art_30-23] 13
+<sup>2</sup> Der Kantonsrat kann auf Begehren der beteiligten Gemeinden durch Kantonsratsbeschluss Friedensrichterkreise, die aus mehreren Gemeinden bestehen, gemeindeweise 13
 
-<sup>3</sup> Bei Vereinigungen oder Aufteilungen von Gemeinden regelt er nach Anhörung der betroffenen Gemeinden durch Kantonsratsbeschluss, welchem Gerichtsbezirk die Gemeinden zuzuteilen sind.[^art_30-24]
+aufteilen und mehrere Gemeinden zu einem gemeinsamen Friedensrichterkreis vereinigen.[^art_30-24]
 
-[^art_30-1]: Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben. 
-[^art_30-2]: Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Römerswil (G 2008 121 und 302).
-[^art_30-3]: Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Aesch (G 2008 121 und 302).
-[^art_30-4]: Gehört seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121).
-[^art_30-5]: Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225). 
-[^art_30-6]: Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).
+<sup>3</sup> Bei Vereinigungen oder Aufteilungen von Gemeinden regelt er nach Anhörung der betroffenen Gemeinden durch Kantonsratsbeschluss, welchem Gerichtsbezirk die Gemeinden zuzuteilen sind.[^art_30-25]
+
+[^art_30-1]: Gehört seit 1. Januar 2010 zum Friedensrichterkreis Luzern-Stadt (G 2009 460).
+[^art_30-2]: Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben. 
+[^art_30-3]: Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Römerswil (G 2008 121 und 302).
+[^art_30-4]: Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Aesch (G 2008 121 und 302).
+[^art_30-5]: Gehört seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121).
+[^art_30-6]: Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225). 
 [^art_30-7]: Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).
-[^art_30-8]: Umfasst seit 1. Juli 2008 die Gemeinden bzw. Ortsteile Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz (G 2008 121 und 302). 
-[^art_30-9]: Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben. 
-[^art_30-10]: Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst. 
+[^art_30-8]: Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).
+[^art_30-9]: Umfasst seit 1. Juli 2008 die Gemeinden bzw. Ortsteile Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz (G 2008 121 und 302). 
+[^art_30-10]: Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben. 
 [^art_30-11]: Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst. 
-[^art_30-12]: Umfasst seit 1. Januar 2009 auch das Gebiet der ehemaligen Gemeinde Winikon (G 2008 303).
-[^art_30-13]: Gehört seit 1. Januar 2009 zum Friedensrichterkreis Triengen (G 2008 303).
-[^art_30-14]: Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Gunzwil vom 3. Dezember 2007, in Kraft seit dem 1. Januar 2009 (G 2008 101). 
-[^art_30-15]: Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267). 
-[^art_30-16]: Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 200). 
-[^art_30-17]: Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und Ziffer 6 aufgehoben. 
+[^art_30-12]: Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst. 
+[^art_30-13]: Umfasst seit 1. Januar 2009 auch das Gebiet der ehemaligen Gemeinde Winikon (G 2008 303).
+[^art_30-14]: Gehört seit 1. Januar 2009 zum Friedensrichterkreis Triengen (G 2008 303).
+[^art_30-15]: Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Gunzwil vom 3. Dezember 2007, in Kraft seit dem 1. Januar 2009 (G 2008 101). 
+[^art_30-16]: Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267). 
+[^art_30-17]: Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 200). 
 [^art_30-18]: Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und Ziffer 6 aufgehoben. 
-[^art_30-19]: Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 197). 
-[^art_30-20]: Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84). 
+[^art_30-19]: Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und Ziffer 6 aufgehoben. 
+[^art_30-20]: Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 197). 
 [^art_30-21]: Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84). 
-[^art_30-22]: Ziffer V von Absatz 1 und Absatz 2 in der Fassung gemäss G vom 13. Mai 1958, in Kraft seit dem 1. Juli 1958 (G XV 414). 
-[^art_30-23]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt. 
+[^art_30-22]: Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84). 
+[^art_30-23]: Ziffer V von Absatz 1 und Absatz 2 in der Fassung gemäss G vom 13. Mai 1958, in Kraft seit dem 1. Juli 1958 (G XV 414). 
 [^art_30-24]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt. 
+[^art_30-25]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt. 
 
 ### § 31 B. Wahl <a id="art-31"></a>
 
@@ -418,17 +421,17 @@ VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
 [^art_35-1]: Der Zwischentitel sowie § 35 wurden durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40) aufgehoben. Sie wurden gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229), neugefasst wieder eingefügt. 
 [^art_35-2]: SRL Nr. 263
 
-### ...[^96-1]
+### ...[^97-1]
 
-[^96-1]: Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+[^97-1]: Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
 #### § 35<sup>bis</sup>[^art_35-3] <a id="art-35bis"></a>
 
 [^art_35-3]: Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
-## Achter Abschnitt: Arbeitsgericht[^achter_abschnitt_arbeitsgericht98-1]
+## Achter Abschnitt: Arbeitsgericht[^achter_abschnitt_arbeitsgericht99-1]
 
-[^achter_abschnitt_arbeitsgericht98-1]: Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977 (SRL Nr. 275). 
+[^achter_abschnitt_arbeitsgericht99-1]: Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977 (SRL Nr. 275). 
 
 ### § 36[^art_36-1] Arbeitsgericht <a id="art-36"></a>
 
@@ -450,9 +453,9 @@ VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
 [^art_37-2]: Fassung gemäss G vom 26. Januar 1970, in Kraft seit dem 1. Mai 1970 (G XVII 571).
 [^art_37-3]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 
-## Zehnter Abschnitt: Führung[^zehnter_abschnitt_führung103-1]
+## Zehnter Abschnitt: Führung[^zehnter_abschnitt_führung104-1]
 
-[^zehnter_abschnitt_führung103-1]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+[^zehnter_abschnitt_führung104-1]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
 ### § 37<sup>bis</sup>[^art_37-4] Leistungsauftrag <a id="art-37bis"></a>
 
@@ -523,9 +526,9 @@ Amtsdauer bei den Erneuerungswahlen in den Jahren 2008 und 2009 Die Mitglieder, 
 
 [^art_40-1]: Eingefügt durch Änderung vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106). 
 
-### ...[^115-1]
+### ...[^116-1]
 
-[^115-1]: Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben. 
+[^116-1]: Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben. 
 
 #### §§ 1–379[^art_1-2] <a id="art-1-2"></a>
 
