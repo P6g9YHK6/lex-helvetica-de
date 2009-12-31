@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [740.1](740.1%20Bundesgesetz%20zur%20Verlagerung%20von%20alpenquerendem%20G%C3%BCterschwerverkehr%20auf%E2%80%A6%20%28Verkehrsverlagerungsgesetz%29.md) | Bundesgesetz vom 8. Oktober 1999 zur Verlagerung von alpenquerendem Güterschwerverkehr auf die Schiene (Verkehrsverlagerungsgesetz) |  | 2001-01-01 | 2001-01-01 ([AS 2000 2864](https://fedlex.data.admin.ch/eli/oc/2000/495)) |
+| [740.1](740.1%20Bundesgesetz%20%C3%BCber%20die%20Verlagerung%20des%20alpenquerenden%E2%80%A6%20%28G%C3%BCterverkehrsverlagerungsgesetz%2C%20GVVG%29.md) | Bundesgesetz vom 19. Dezember 2008 über die Verlagerung des alpenquerenden Güterschwerverkehrs von der Strasse auf die Schiene (Güterverkehrsverlagerungsgesetz, GVVG) | GVVG | 2010-01-01 | 2010-01-01 ([AS 2009 5949](https://fedlex.data.admin.ch/eli/oc/2009/727)) |
