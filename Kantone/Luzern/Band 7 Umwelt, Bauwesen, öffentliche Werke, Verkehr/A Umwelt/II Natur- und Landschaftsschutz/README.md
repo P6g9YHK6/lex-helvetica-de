@@ -22,7 +22,7 @@
 | [713](713%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20Ostergau.md) | Verordnung zum Schutz der Weiherlandschaft Ostergau |  | 2004-04-01 | 2010-01-01 |
 | [714](714%20Verordnung%20zum%20Schutze%20des%20Eigentals.md) | Verordnung zum Schutze des Eigentals |  | 2004-04-01 | 2010-01-01 |
 | [715](715%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz.md) | Verordnung über den Pflanzenschutz |  | 2004-04-01 | 2010-01-01 |
-| [716](716%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Pilatusgebiet.md) | Verordnung über den Pflanzenschutz im Pilatusgebiet |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
+| [716](716%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Pilatusgebiet.md) | Verordnung über den Pflanzenschutz im Pilatusgebiet |  | 2004-04-01 | 2010-01-01 |
 | [717](717%20Verordnung%20zum%20Schutz%20der%20Hecken%2C%20Feldgeh%C3%B6lze%20und%20Uferbestockungen.md) | Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen |  | 2004-04-01 | 2008-01-01 ([LU 2007-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
 | [156a](156a%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Gemeinden%20Gelfingen%2C%20H%C3%A4mikon%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinigung der Gemeinden Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz |  | 2008-06-22 | 2008-06-22 |
 | [156b](156b%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Gemeinden%20Triengen%20und%20Winikon.md) | Kantonsratsbeschluss über die Genehmigung der Vereinigung der Gemeinden Triengen und Winikon |  | 2008-06-22 | 2008-06-22 |
