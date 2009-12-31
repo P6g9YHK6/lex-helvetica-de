@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [495.200](495.200%20Kulturgesetz%20%28KG%29.md) | Kulturgesetz | KG | 2010-01-01 | 2010-01-01 |
 | [495.221](495.221%20Gesch%C3%A4ftsreglement%20des%20Aargauer%20Kuratoriums.md) | Geschäftsreglement des Aargauer Kuratoriums |  | 2010-01-01 | 2010-01-01 |
 | [495.223](495.223%20Aargauer%20Kunsthaus%20Benutzungs-%20und%20Geb%C3%BChrenreglement.md) | Aargauer Kunsthaus Benutzungs- und Gebührenreglement |  | 2009-10-23 | 2009-10-23 |
 | [495.225](495.225%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Aargauer%20Kantonsbibliothek.md) | Benutzungs- und Gebührenreglement Aargauer Kantonsbibliothek |  | 2009-10-23 | 2010-01-01 |
