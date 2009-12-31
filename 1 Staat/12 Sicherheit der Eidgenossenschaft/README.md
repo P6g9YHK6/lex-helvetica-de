@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [120.31](120.31%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Datenfelder%20und%20Zugriffsberechtigungen%20ISIS.md) | Verordnung des EJPD vom 16. Januar 2007 über die Datenfelder und Zugriffsberechtigungen ISIS |  | 2007-02-15 | 2009-06-02 ([AS 2009 2433](https://fedlex.data.admin.ch/eli/oc/2009/298)) |
 | [120.32](120.32%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Datenfelder%20und%20Zugriffsberechtigungen%20ISIS.md) | Verordnung des VBS vom 20. Mai 2009 über die Datenfelder und Zugriffsberechtigungen ISIS |  | 2009-06-02 | 2009-06-02 ([AS 2009 2435](https://fedlex.data.admin.ch/eli/oc/2009/299)) |
 | [120.4](120.4%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV%29%20%282001%29.md) | Verordnung vom 19. Dezember 2001 über die Personensicherheitsprüfungen (PSPV) | PSPV | 2002-01-01 | 2009-01-01 ([AS 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
+| [120.52](120.52%20Verordnung%20%C3%BCber%20verwaltungspolizeiliche%20Massnahmen%20des%20Bundesamtes%20f%C3%BCr%20Polizei%E2%80%A6%20%28VVMH%29.md) | Verordnung vom 4. Dezember 2009 über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH) | VVMH | 2010-01-01 | 2010-01-01 ([AS 2009 6925](https://fedlex.data.admin.ch/eli/oc/2009/847)) |
 | [120.6](120.6%20Verordnung%20%C3%BCber%20die%20finanziellen%20Leistungen%20an%20die%20Kantone%20zur%20Wahrung%E2%80%A6%20%28BWIS-Abgeltungsverordnung%29.md) | Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung) |  | 2000-01-01 | 2009-01-01 ([AS 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [120.71](120.71%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20sicherheitspolitischen%20F%C3%BChrung%20des%20Bundesrats.md) | Verordnung vom 24. Oktober 2007 über die Organisation der sicherheitspolitischen Führung des Bundesrats |  | 2007-12-01 | 2009-01-01 ([AS 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [120.72](120.72%20Verordnung%20%C3%BCber%20das%20Sicherheitswesen%20in%20Bundesverantwortung%20%28VSB%29%20%282001%29.md) | Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB) | VSB | 2001-08-01 | 2008-10-01 ([AS 2008 4295](https://fedlex.data.admin.ch/eli/oc/2008/606)) |
