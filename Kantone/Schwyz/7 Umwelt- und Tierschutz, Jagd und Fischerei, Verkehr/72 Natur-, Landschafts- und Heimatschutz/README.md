@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [720.110](720.110%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20und%20die%20Erhaltung%20von%20Altert%C3%BCmern%20und%20Kunstdenkm%C3%A4lern%20%28KNHG%29.md) | Gesetz über den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern | KNHG | 1992-09-24 | 1992-09-24 |
-| [721.110](721.110%20Gesetz%20%C3%BCber%20den%20Landschafts-%20und%20Naturschutz%20%28Landschafts-%20und%20Naturschutzgesetz%2C%20LSG%29.md) | Gesetz über den Landschafts- und Naturschutz | Landschafts- und Naturschutzgesetz, LSG | 2002-01-01 | 2009-07-01 |
+| [721.110](721.110%20Gesetz%20%C3%BCber%20den%20Landschafts-%20und%20Naturschutz%20%28Landschafts-%20und%20Naturschutzgesetz%2C%20LSG%29.md) | Gesetz über den Landschafts- und Naturschutz | Landschafts- und Naturschutzgesetz, LSG | 2002-01-01 | 2010-01-01 |
 | [721.111](721.111%20Verordnung%20%C3%BCber%20Abgeltungen%20und%20Bewirtschaftungsbeitr%C3%A4ge%20%28Abgeltungsverordnung%29.md) | Verordnung über Abgeltungen und Bewirtschaftungsbeiträge | Abgeltungsverordnung | 2002-01-01 | 2009-07-01 |
 | [722.111](722.111%20Verordnung%20zum%20Schutze%20des%20Frauenwinkels.md) | Verordnung zum Schutze des Frauenwinkels |  | 2002-09-27 | 2008-07-01 |
 | [722.112](722.112%20Verordnung%20zum%20Schutze%20des%20Aahorns.md) | Verordnung zum Schutze des Aahorns |  | 1980-05-16 | 2009-02-27 |
@@ -19,5 +19,3 @@
 | [722.311](722.311%20Verordnung%20betreffend%20die%20Moorlandschaft%20Rothenthurm.md) | Verordnung betreffend die Moorlandschaft Rothenthurm |  | 1988-04-01 | 2007-09-01 |
 | [722.313](722.313%20Verordnung%20zum%20Schutze%20der%20Gebiete%20Schwantenau%2C%20Roblosen%2C%20Breitried%2C%20Sch%C3%BCtzenried%2C%20Oberer%20Sihlsee%E2%80%A6.md) | Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig |  | 1994-08-29 | 1994-08-29 |
 | [722.314](722.314%20Verordnung%20betreffend%20Nutzung%20und%20Schutz%20der%20Ibergeregg.md) | Verordnung betreffend Nutzung und Schutz der Ibergeregg |  | 2009-01-01 | 2009-01-01 |
-| [722.411](722.411%20Verordnung%20%C3%BCber%20den%20Schutz%20wildwachsender%20Pflanzen.md) | Verordnung über den Schutz wildwachsender Pflanzen |  | 1979-08-20 | 2009-09-01 |
-| [722.412](722.412%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20wildwachsenden%20Pilze.md) | Verordnung über den Schutz der wildwachsenden Pilze |  | 1979-08-20 | 1979-08-20 |
