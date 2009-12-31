@@ -13,5 +13,5 @@
 | [320.2](320.2%20Gesetz%20%C3%BCber%20den%20Spitalverbund%20%28GSV%29.md) | Gesetz über den Spitalverbund | GSV | 2006-01-01 | 2006-01-01 |
 | [320.20](320.20%20Grossratsbeschluss%20%C3%BCber%20die%20Schaffung%20von%20Spitalverbunden.md) | Grossratsbeschluss über die Schaffung von Spitalverbunden |  | 2003-01-01 | 2004-01-08 |
 | [320.21](320.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cberf%C3%BChrung%20des%20Spitals%20Flawil%20in%20die%20Spitalregion%20St.Gallen%20Rorschach.md) | Kantonsratsbeschluss über die Überführung des Spitals Flawil in die Spitalregion St.Gallen Rorschach |  | 2006-01-01 | 2006-01-01 |
-| [320.30](320.30%20Statut%20des%20Spitalverbundes%20%28SSV%29.md) | Statut des Spitalverbundes | SSV | 2006-01-01 | 2006-01-01 |
+| [320.30](320.30%20Statut%20des%20Spitalverbundes%20%28SSV%29.md) | Statut des Spitalverbundes | SSV | 2006-01-01 | 2010-01-01 |
 | [320.41](320.41%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Kader%C3%A4rztinnen%20und%20Kader%C3%A4rzte%20%28VBK%29.md) | Verordnung über die Besoldung der Kaderärztinnen und Kaderärzte | VBK | 2007-01-01 | 2007-01-01 |

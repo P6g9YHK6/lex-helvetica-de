@@ -2,14 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [734.11](734.11%20Wasserbaugesetz%20%282004%29.md) | Wasserbaugesetz |  | 2004-01-01 | 2008-01-01 |
-| [734.111](734.111%20Regierungsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20zust%C3%A4ndigen%20Stelle%20des%20Staates%20nach%20dem%20Wasserbaugesetz.md) | Regierungsbeschluss über die Bezeichnung der zuständigen Stelle des Staates nach dem Wasserbaugesetz |  | 1996-03-01 | 1996-03-01 |
 | [734.21](734.21%20Rheingesetz%20%28RhG%29.md) | Rheingesetz | RhG | 1988-01-01 | 1988-01-01 |
 | [734.211](734.211%20Verordnung%20%C3%BCber%20die%20Wasserwehr%20am%20Alpenrhein%20und%20Linthkanal.md) | Verordnung über die Wasserwehr am Alpenrhein und Linthkanal |  | 1994-01-01 | 1994-01-01 |
 | [734.31](734.31%20Linthgesetz.md) | Linthgesetz |  | 2004-01-01 | 2009-05-17 |

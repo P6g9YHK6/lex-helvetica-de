@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [451.1](451.1%20Polizeigesetz%20%28PG%29.md) | Polizeigesetz | PG | 2006-01-01 | 2009-01-01 |
+| [451.1](451.1%20Polizeigesetz%20%28PG%29.md) | Polizeigesetz | PG | 2006-01-01 | 2010-01-01 |
 | [451.11](451.11%20Polizeiverordnung%20%28PV%29.md) | Polizeiverordnung | PV | 2005-05-01 | 2008-01-01 |
 | [451.12](451.12%20Verordnung%20%C3%BCber%20die%20polizeilichen%20Datenverarbeitungssysteme.md) | Verordnung über die polizeilichen Datenverarbeitungssysteme |  | 1996-03-01 | 2006-07-01 |
 | [451.13](451.13%20Privatdetektivverordnung.md) | Privatdetektivverordnung |  | 1981-01-01 | 2007-10-30 |
@@ -20,4 +20,6 @@
 | [451.22](451.22%20Vollzugsverordnung%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Vollzugsverordnung zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 1996-03-01 | 2007-10-30 |
 | [451.3](451.3%20Grossratsbeschluss%20%C3%BCber%20die%20kantonale%20Notrufzentrale.md) | Grossratsbeschluss über die kantonale Notrufzentrale |  | 1994-04-07 | 1994-04-07 |
 | [451.4](451.4%20Grossratsbeschluss%20%C3%BCber%20die%20kantonale%20Melde-%20und%20Alarmstelle.md) | Grossratsbeschluss über die kantonale Melde- und Alarmstelle |  | 1996-04-11 | 1996-04-11 |
+| [451.5](451.5%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
 | [451.50](451.50%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20St.Gallen%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%E2%80%A6.md) | Regierungsbeschluss über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2008-01-08 | 2008-01-08 |
+| [451.51](451.51%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
