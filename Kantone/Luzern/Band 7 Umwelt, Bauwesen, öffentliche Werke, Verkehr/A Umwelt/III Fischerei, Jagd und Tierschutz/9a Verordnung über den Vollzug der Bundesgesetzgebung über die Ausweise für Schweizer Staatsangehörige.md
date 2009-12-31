@@ -3,7 +3,7 @@ canton: "LU"
 nr: "9a"
 title: "Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige"
 link: "https://www.lexfind.ch/fe/de/tol/10804"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -17,7 +17,7 @@ source_format: "pdf"
 | Inkrafttreten | 1. Januar 2003 |
 | Fundstelle | G 2002 537 |
 
-# Tabelle (18KB)
+# Tabelle (35KB)
 
 Änderungen
 
@@ -26,10 +26,11 @@ source_format: "pdf"
 
 Tabelle der Änderungen der Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige vom 22. November 2002 (G 2002 537)
 
-| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
-|---|---|---|---|
-| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
-| 1.  Änderung 11. 12. 07 | — | G 2007 445 §§ 2, 8, 9 | geändert |
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Änderung | 11. 12. 07 | — | G 2007 445 | §§ 2, 8, 9 | geändert |
+| 2.  Änderung | 10. 11. 09 | — | G 2009 369 | § 7 | geändert |
 
 ## SRL Nr. 9a
 
@@ -87,9 +88,11 @@ Jeder Verlust eines Ausweises ist durch die Inhaberin oder den Inhaber bei einer
 
 Der Entzug eines Ausweises wird durch das Passbüro des Kantons Luzern angeordnet.
 
-### § 7 Datenbearbeitung <a id="art-7"></a>
+### § 7[^art_7-1] Datenbearbeitung <a id="art-7"></a>
 
-Polizeistellen gemäss Artikel 12 Absatz 2d AwG sind die Kantonspolizei sowie die Stadtpolizei Luzern. 3
+Polizeistelle gemäss Artikel 12 Absatz 2d AwG ist die Luzerner Polizei. 3
+
+[^art_7-1]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 
 ## II. Gebühren und Auslagen
 
