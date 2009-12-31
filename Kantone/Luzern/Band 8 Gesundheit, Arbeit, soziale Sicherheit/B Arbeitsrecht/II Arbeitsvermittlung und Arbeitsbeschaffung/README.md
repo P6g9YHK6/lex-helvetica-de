@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [860](860%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20den%20Personalverleih.md) | Verordnung zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih |  | 1991-07-01 | 2004-04-01 |
-| [861](861%20Gesetz%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 2001-01-01 | 2001-01-01 ([LU 2000-1](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1652/pdf_file)) |
+| [861](861%20Gesetz%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 2001-01-01 | 2010-01-01 ([LU 2009-75](https://srl.lu.ch/api/de/change_documents/file_dictionaries/562/pdf_file)) |
 | [863](863%20Verordnung%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Verordnung über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 1988-12-01 | 2003-07-01 |
