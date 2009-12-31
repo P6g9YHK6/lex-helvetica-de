@@ -4,7 +4,7 @@ nr: "327"
 title: "Verordnung über den Justizvollzug"
 short: "JVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/327"
-version_date: "2007-07-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "2016-03-24"
 in_force_since: "1975-05-01"
@@ -13,13 +13,13 @@ source_format: "pdf"
 
 # Nr. 327 Verordnung über den Justizvollzug 
 
-## vom 12. Dezember 2006* (Stand 1. Juli 2007)
+## vom 12. Dezember 2006* (Stand 1. Januar 2010)
 
-Der Regierungsrat des Kantons Luzern, gestützt auf die §§ 87, 287<sup>ter</sup>, 287<sup>quater</sup>, 287<sup>quinquies</sup> des Gesetzes über die Strafprozessordnung vom 3. Juni 1957[^vom_12_dezember_2006_stand_1_juli_2007-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+Der Regierungsrat des Kantons Luzern, gestützt auf die §§ 87, 287<sup>ter</sup>, 287<sup>quater</sup>, 287<sup>quinquies</sup> des Gesetzes über die Strafprozessordnung vom 3. Juni 1957[^vom_12_dezember_2006_stand_1_januar_2010-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2006_stand_1_juli_2007-1]: SRL Nr. 305
+[^vom_12_dezember_2006_stand_1_januar_2010-1]: SRL Nr. 305
 
 ## I. Allgemeines
 
@@ -92,9 +92,11 @@ Aufnahme in eine Einrichtung des Straf- und Massnahmenvollzuges Die Aufnahme in 
 
 ### § 10 <a id="art-10"></a>
 
-Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof Die Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof erfolgt aufgrund a. eines Haftbefehles nach § 81 StPO, b. eines Arrestationsrapportes der Kantons- oder der Stadtpolizei Luzern, 4
+Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof Die Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof erfolgt aufgrund a. eines Haftbefehles nach § 81 StPO, b. eines Arrestationsrapportes der Luzerner Polizei,[^art_10-1] 4
 
 c. einer Verfügung der Vollzugs- und Bewährungsdienste, einer Amtsstatthalterin oder eines Amtsstatthalters, einer Untersuchungsrichterin oder eines Untersuchungsrichters oder einer Regierungsstatthalterin oder eines Regierungsstatthalters, d. einer Verhaftungsverfügung einer militärischen Strafbehörde, e. einer Verfügung der zuständigen Behörde des Bundes oder eines andern Kantons.
+
+[^art_10-1]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 
 ### § 11 <a id="art-11"></a>
 
@@ -766,23 +768,23 @@ Entscheid und Modalitäten für den Vollzug von Freiheitsstrafen in der Form der
 
 ### 2. Schlussbestimmungen
 
-#### 13
+#### 14
 
-#### 15
+#### 16
 
-#### 17
+#### 18
 
-#### 20
+#### 21
 
 ##### § 108 <a id="art-108"></a>
 
 Aufhebung von Erlassen Folgende Verordnungen werden aufgehoben: a. Kantonale Verordnung betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 24. August 2004[^art_108-1] , b. Verordnung betreffend die Anordnung von Untersuchungshaft und die Anklageerhebung in Strafverfahren vom 21. Dezember 2004 [^art_108-2] , c. Kantonale Verordnung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen vom 21. Januar 2005 [^art_108-3] , d. Beschluss über die Bekanntgabe von Wirtshausverboten vom 19. Juli 1971 , e. Verordnung über den Strafvollzug vom 6. September 1968 ,
 
-<sup>14</sup>
+<sup>15</sup>
 
 f. Verordnung über den Vollzug kurzfristiger Freiheitsstrafen vom 7. April 1975 , g. Verordnung über den Vollzug kurzer Freiheitsstrafen durch gemeinnützige Arbeit vom 24. September 1991 [^art_108-4] , h. Verordnung über den Strafvollzug in Halbfreiheit vom 5. Februar 1979 , i. Reglement für das Haft- und Untersuchungsgefängnis Grosshof in Kriens vom 8. November 1968 ,
 
-<sup>18</sup>
+<sup>19</sup>
 
 j. Beschluss über die Aufsichtskommission Haft- und Untersuchungsgefängnis Gross- , hof vom 18. Juni 1999 [^art_108-5] k. Verordnung über die Schutzaufsicht für Erwachsene vom 7. April 1975 .
 
