@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -24,8 +24,6 @@
 | [410.413](410.413%20Geb%C3%BChrenreglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren.md) | Gebührenreglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren |  | 2008-01-01 | 2008-01-01 |
 | [410.51](410.51%20Schulgesundheitsverordnung.md) | Schulgesundheitsverordnung |  | 2002-09-01 | 2002-09-01 |
 | [410.511](410.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Tarife%20und%20Taxen%20gem%C3%A4ss%20Schulgesundheitsverordnung.md) | Ausführungsbestimmungen über die Tarife und Taxen gemäss Schulgesundheitsverordnung |  | 2004-09-01 | 2007-09-01 |
-| [410.52](410.52%20Verordnung%20%C3%BCber%20den%20kantonalen%20Sprachheildienst.md) | Verordnung über den kantonalen Sprachheildienst |  | 2002-01-01 | 2007-08-01 |
-| [410.53](410.53%20Verordnung%20%C3%BCber%20den%20schulpsychologischen%20Dienst.md) | Verordnung über den schulpsychologischen Dienst |  | 1987-08-01 | 2007-08-01 |
 | [410.7](410.7%20Statut%20der%20Bildungsdirektoren-Konferenz%20Zentralschweiz%20%28BKZ-Statut%29.md) | Statut der Bildungsdirektoren-Konferenz Zentralschweiz | BKZ-Statut | 2000-07-01 | 2007-01-01 |
 | [410.8](410.8%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 ([OW OGS 2003, 039 - ABl 2003, 1237](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/623/pdf_file)) |
 | [410.81](410.81%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2003-10-23 | 2003-10-23 |
