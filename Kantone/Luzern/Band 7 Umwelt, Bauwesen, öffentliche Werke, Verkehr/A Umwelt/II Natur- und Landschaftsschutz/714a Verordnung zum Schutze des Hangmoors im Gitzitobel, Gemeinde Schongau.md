@@ -3,25 +3,25 @@ canton: "LU"
 nr: "714a"
 title: "Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau"
 link: "https://srl.lu.ch/app/de/texts_of_law/714a"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Verordnung"
 adopted: "1969-07-04"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Nr. 714a Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau 
+## Nr. 714a Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau 
 
-## vom 4. Juli 1969* (Stand 1. Januar 2008)
+## vom 4. Juli 1969* (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_4_juli_1969_stand_1_januar_2008-1],[^vom_4_juli_1969_stand_1_januar_2008-2]
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_4_juli_1969_stand_1_januar_2010-1],[^vom_4_juli_1969_stand_1_januar_2010-2]
 
 beschliesst:
 
-[^vom_4_juli_1969_stand_1_januar_2008-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_4_juli_1969_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
+[^vom_4_juli_1969_stand_1_januar_2010-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_4_juli_1969_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
 
 ## I. Geschütztes Gebiet
 
@@ -35,9 +35,10 @@ Zweck Das Hangmoor Bachtalen mit angrenzendem Wald im Gitzitobel wird zur Sicher
 
 2
 
-<sup>3</sup> Der Plan liegt in der Gemeinde Schongau und in der Dienststelle Umwelt und Energie zur Einsicht auf.[^art_2-1]
+<sup>3</sup> Der Plan liegt in der Gemeinde Schongau und in der Dienststelle Landwirtschaft und Wald[^art_2-1] zur Einsicht auf.[^art_2-2]
 
-[^art_2-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_2-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 5 und 5b die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
+[^art_2-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ## II. Schutzvorschriften
 
@@ -77,15 +78,17 @@ Ausnahmebewilligungen
 
 <sup>1</sup> Ausnahmen von den Schutzvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_5a-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_5a-3].
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_5a-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_5a-3] .
 
 [^art_5a-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_5a-2]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_5a-3]: SRL Nr. 735
 
-#### § 5b[^art_5b-1] <a id="art-5b"></a>
+### ,
 
-Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_5b-2], b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+#### § 5b [^art_5b-1] <a id="art-5b"></a>
+
+Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_5b-2] b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
 [^art_5b-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 [^art_5b-2]: SRL Nr. 736
@@ -96,17 +99,15 @@ Pflege Die Pflege des Schutzgebietes obliegt dem Verein Pro Natura Luzern.
 
 [^art_6-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-## III. Straf- und Schlussbestimmungen[^iii_straf_und_schlussbestimmungen15-1]
+## III. Straf- und Schlussbestimmungen[^iii_straf_und_schlussbestimmungen16-1]
 
-[^iii_straf_und_schlussbestimmungen15-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^iii_straf_und_schlussbestimmungen16-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
-### § 7[^art_7-1] <a id="art-7"></a>
+### § 7 <a id="art-7"></a>
 
 4
 
 <sup>2</sup> Wer gegen die Vorschriften in den §§ 3, 4 und 5 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
-
-[^art_7-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
 ### § 8 <a id="art-8"></a>
 
