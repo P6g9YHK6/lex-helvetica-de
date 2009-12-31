@@ -4,7 +4,7 @@ nr: "702"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "EGGSchG"
 link: "https://srl.lu.ch/app/de/texts_of_law/702"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1997-01-27"
 in_force_since: "2003-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 702 Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer 
 
-## vom 27. Januar 1997* (Stand 1. Januar 2008)
+## vom 27. Januar 1997* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_27_januar_1997_stand_1_januar_2008-1] , nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996 ,
+gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_27_januar_1997_stand_1_januar_2010-1] , nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996 ,
 
 beschliesst:
 
-[^vom_27_januar_1997_stand_1_januar_2008-1]: SR 814.20
+[^vom_27_januar_1997_stand_1_januar_2010-1]: SR 814.20
 
 ## I. Gegenstand
 
@@ -250,11 +250,13 @@ Berücksichtigung der Belastungsgrenzen von Gewässern Bei der Wasserversorgung 
 
 ### § 29 Alarmierung, Schadenbekämpfung <a id="art-29"></a>
 
-<sup>1</sup> Wer eine Gewässerverunreinigung verursacht oder einen Zustand schafft, der zu einer Gewässerverunreinigung führen könnte, hat unverzüglich der Kantonspolizei Meldung zu erstatten.
+<sup>1</sup> Wer eine Gewässerverunreinigung verursacht oder einen Zustand schafft, der zu einer Gewässerverunreinigung führen könnte, hat unverzüglich der Luzerner Polizei[^art_29-1]  Meldung zu erstatten. 10
 
-<sup>2</sup> Der Verursacher trifft die zur Vermeidung, Eindämmung und Behebung des Schadens erforderlichen Sofortmassnahmen. 10
+<sup>2</sup> Der Verursacher trifft die zur Vermeidung, Eindämmung und Behebung des Schadens erforderlichen Sofortmassnahmen.
 
 <sup>3</sup> Wenn nötig trifft die zuständige Behörde die erforderlichen Massnahmen. Die entstehenden Kosten hat der Verursacher zu tragen. Die Gewässerschutzverordnung regelt die Kostentragung, wenn der Verursacher unbekannt ist.
+
+[^art_29-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
 ### § 30 <a id="art-30"></a>
 
@@ -358,23 +360,20 @@ Abgeltungen nach dem bisherigen Recht Abgeltungen, die der Kanton gemäss dem Ei
 
 [^art_41-1]: G XVIII 455 (SRL Nr. 702 alt)
 
-### 28
+### 29
 
 #### § 42 <a id="art-42"></a>
 
 Änderung von Erlassen Folgende Gesetze werden gemäss Anhang[^art_42-1]  geändert: a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911 ,
 
-<sup>26</sup>
-
-b. Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom 6. März 1989 ,
-
 <sup>27</sup>
 
-c. Gesetz über die Nutzung des Grundwassers vom 14. September 1965 , d. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 [^art_42-2] , e. Wasserversorgungsgesetz vom 20. September 1971 [^art_42-3] .
+b. Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom 6. März 1989 [^art_42-2] , c. Gesetz über die Nutzung des Grundwassers vom 14. September 1965 , d. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 [^art_42-3] , e. Wasserversorgungsgesetz vom 20. September 1971 [^art_42-4] .
 
 [^art_42-1]: Die Erlassänderungen, die der Grosse Rat am 27. Januar 1997 zusammen mit dem Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer beschlossen hat, bilden gemäss § 42 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. Oktober 1997 in der Gesetzessammlung veröffentlicht wurde (G 1997 309). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
-[^art_42-2]: SRL Nr. 760
-[^art_42-3]: SRL Nr. 770
+[^art_42-2]: SRL Nr. 700a
+[^art_42-3]: SRL Nr. 760
+[^art_42-4]: SRL Nr. 770
 
 #### § 43 <a id="art-43"></a>
 
@@ -382,7 +381,7 @@ Aufhebung eines Erlasses Das Einführungsgesetz zum eidgenössischen Gewässersc
 
 [^art_43-1]: G XVIII 455 (SRL Nr. 702)
 
-### 33
+### 34
 
 #### § 44 Inkrafttreten <a id="art-44"></a>
 
