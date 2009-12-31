@@ -4,7 +4,7 @@ nr: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "VRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/40"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Gesetz"
 adopted: "1972-07-03"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 40 Gesetz über die Verwaltungsrechtspflege 
 
-## vom 3. Juli 1972* (Stand 1. Januar 2009)
+## vom 3. Juli 1972* (Stand 1. Januar 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971[^vom_3_juli_1972_stand_1_januar_2009-1],[^vom_3_juli_1972_stand_1_januar_2009-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971[^vom_3_juli_1972_stand_1_januar_2010-1],[^vom_3_juli_1972_stand_1_januar_2010-2]
 
 beschliesst:
 
-[^vom_3_juli_1972_stand_1_januar_2009-1]: GR 1972 179
-[^vom_3_juli_1972_stand_1_januar_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_3_juli_1972_stand_1_januar_2010-1]: GR 1972 179
+[^vom_3_juli_1972_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## Erster Abschnitt: Begriffsbestimmungen und Geltungsbereich 
 
@@ -612,14 +612,16 @@ Wenn die Behörde ein Aktenstück geheimhält, darf sie es als Beweismittel zum 
 
 - 5. Polizeiliche Zuführung
 
-<sup>1</sup> Die Behörde kann eine Partei durch die Kantonspolizei zuführen lassen, wenn die persönliche Anwesenheit der Partei notwendig ist und diese trotz gehöriger Vorladung und Androhung der polizeilichen Zuführung ohne genügende Entschuldigung nicht zur Verhandlung erscheint.[^art_52-1]
+<sup>1</sup> Die Behörde kann eine Partei durch die Luzerner Polizei[^art_52-1] zuführen lassen, wenn die persönliche Anwesenheit der Partei notwendig ist und diese trotz gehöriger Vorladung und Androhung der polizeilichen Zuführung ohne genügende Entschuldigung nicht zur Verhandlung erscheint.[^art_52-2]
 
-<sup>2</sup> … [^art_52-2]
+<sup>2</sup> … [^art_52-3]
 
-<sup>3</sup> Der Stadtrat von Luzern kann unter den Voraussetzungen von Absatz 1 die Stadtpolizei mit der Zuführung beauftragen.
+<sup>3</sup> Der Stadtrat von Luzern kann unter den Voraussetzungen von Absatz 1 die Stadtpolizei[^art_52-4]  mit der Zuführung beauftragen. 18
 
-[^art_52-1]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben. 
+[^art_52-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 [^art_52-2]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben. 
+[^art_52-3]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben. 
+[^art_52-4]: Gemäss Vereinbarung vom 10. November 2009 wurden die Stadtpolizei und die Kantonspolizei Luzern per 1. Januar 2010 zur Luzerner Polizei zusammengelegt (RR Protokoll Nr. 1281). 
 
 ### IV. Abklärung des Sachverhalts
 
@@ -629,7 +631,7 @@ Wenn die Behörde ein Aktenstück geheimhält, darf sie es als Beweismittel zum 
 
 - 1. Abklärung von Amtes wegen
 
-Die Behörde stellt den Sachverhalt von Amtes wegen fest. 18
+Die Behörde stellt den Sachverhalt von Amtes wegen fest.
 
 #### § 54 <a id="art-54"></a>
 
@@ -661,7 +663,7 @@ Die Behörde entscheidet nach pflichtgemässem Ermessen, ob und wieweit eine Tat
 
 <sup>1</sup> Die Departemente können im Rahmen ihrer Instruktionsaufgaben dem Regierungsstatthalter bestimmte Abklärungen übertragen.
 
-<sup>2</sup> Der Regierungsstatthalter besorgt Abklärungen auf Ersuchen von ausserkantonalen und ausländischen Verwaltungs- und Verwaltungsgerichtsbehörden. § 209 ist sinngemäss anwendbar.
+<sup>2</sup> Der Regierungsstatthalter besorgt Abklärungen auf Ersuchen von ausserkantonalen und ausländischen Verwaltungs- und Verwaltungsgerichtsbehörden. § 209 ist sinngemäss anwendbar. 19
 
 #### § 58 <a id="art-58"></a>
 
@@ -675,7 +677,7 @@ Die Behörde entscheidet nach pflichtgemässem Ermessen, ob und wieweit eine Tat
 
 - 7. Beweiswürdigung
 
-<sup>1</sup> Die Behörde würdigt die Beweisergebnisse nach pflichtgemässem Ermessen. 19
+<sup>1</sup> Die Behörde würdigt die Beweisergebnisse nach pflichtgemässem Ermessen.
 
 <sup>2</sup> Die Behörde berücksichtigt dabei auch das Verhalten der Parteien im Verfahren, namentlich das Nichtbefolgen von Vorladungen, unberechtigtes Verweigern von Aussagen und Vorenthalten angeforderter Beweismittel.
 
@@ -708,7 +710,7 @@ Die Parteien haben die Urkunden, die sie als Beweismittel anrufen und besitzen, 
 
 - 3. Editionspflicht
 
-<sup>1</sup> Parteien und Dritte sind, unter Vorbehalt von § 64, verpflichtet, in ihrem Besitz befindliche Urkunden der Behörde auf ihr Verlangen als Beweismittel einzureichen.
+<sup>1</sup> Parteien und Dritte sind, unter Vorbehalt von § 64, verpflichtet, in ihrem Besitz befindliche Urkunden der Behörde auf ihr Verlangen als Beweismittel einzureichen. 20
 
 <sup>2</sup> Die Behörden, welche diesem Gesetz unterstehen (§ 6), und die andern kantonalen Instanzen stellen sich gegenseitig ihre in § 48 genannten Urkunden als Beweismittel zur Verfügung.
 
@@ -716,7 +718,7 @@ Die Parteien haben die Urkunden, die sie als Beweismittel anrufen und besitzen, 
 
 - 4. Recht zur Editionsverweigerung
 
-<sup>1</sup> Parteien und Dritte können die Einreichung von Urkunden verweigern, soweit sich diese auf Tatsachen beziehen, worüber der Besitzer bei der Partei- bzw. Zeugeneinvernahme die Aussage verweigern könnte. 20
+<sup>1</sup> Parteien und Dritte können die Einreichung von Urkunden verweigern, soweit sich diese auf Tatsachen beziehen, worüber der Besitzer bei der Partei- bzw. Zeugeneinvernahme die Aussage verweigern könnte.
 
 <sup>2</sup> Ist die Verweigerung nur für Teile der Urkunde begründet, die sich durch geeignete Massnahmen der Einsicht entziehen lassen, besteht die Editionspflicht nur unter dem Vorbehalt entsprechender Anordnungen.
 
@@ -750,7 +752,7 @@ Bestehen begründete Zweifel, ob eine Urkunde echt ist, so erhebt die Behörde d
 
 - 9. Unberechtigte Editionsverweigerung
 
-Wenn Parteien oder Dritte sich unberechtigterweise weigern, eine angeforderte Urkunde einzureichen, oder wenn sie die Urkunde absichtlich beseitigen oder untauglich machen, kann die Behörde eine Ordnungsbusse verhängen (§ 51).
+Wenn Parteien oder Dritte sich unberechtigterweise weigern, eine angeforderte Urkunde einzureichen, oder wenn sie die Urkunde absichtlich beseitigen oder untauglich machen, kann die Behörde eine Ordnungsbusse verhängen (§ 51). 21
 
 ### C. Amtsberichte und Beweisauskünfte
 
@@ -760,7 +762,7 @@ Wenn Parteien oder Dritte sich unberechtigterweise weigern, eine angeforderte Ur
 
 <sup>1</sup> Die Behörde kann von andern Behörden und Personen, die amtliche Funktionen ausüben, schriftliche oder mündliche Amtsberichte zum Nachweis von Tatsachen einholen, über die sie auf Grund ihrer amtlichen Tätigkeit Auskunft erteilen können.[^art_70-1]
 
-<sup>2</sup> Mündlich erteilte Amtsberichte sind in einem Protokoll festzuhalten. 21
+<sup>2</sup> Mündlich erteilte Amtsberichte sind in einem Protokoll festzuhalten.
 
 [^art_70-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -791,7 +793,7 @@ Die Behörde befindet nach pflichtgemässem Ermessen, ob die erhaltenen Amtsberi
 
 <sup>1</sup> Die Behörde kann Zeugen einvernehmen. Sie kann diese Befugnis an Personen delegieren, welche über die notwendigen rechtlichen Kenntnisse verfügen.[^art_73-1]
 
-<sup>2</sup> Der Regierungsrat kann Personen ausserhalb der Verwaltung, die er mit Instruktionsaufgaben beauftragt, zu Zeugeneinvernahmen ermächtigen.
+<sup>2</sup> Der Regierungsrat kann Personen ausserhalb der Verwaltung, die er mit Instruktionsaufgaben beauftragt, zu Zeugeneinvernahmen ermächtigen. 22
 
 [^art_73-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -807,7 +809,7 @@ Die Behörde befindet nach pflichtgemässem Ermessen, ob die erhaltenen Amtsberi
 
 - 3. Zeugenpflicht
 
-Unter Vorbehalt der §§ 77–79 hat der Zeuge zur Einvernahme vor der Behörde zu erscheinen und die vorgelegten Fragen wahrheitsgetreu zu beantworten. 22
+Unter Vorbehalt der §§ 77–79 hat der Zeuge zur Einvernahme vor der Behörde zu erscheinen und die vorgelegten Fragen wahrheitsgetreu zu beantworten.
 
 #### § 76 <a id="art-76"></a>
 
@@ -830,7 +832,7 @@ Zeugen können die Aussagen verweigern, soweit sie glaubhaft machen, dass die Be
 
 <sup>1</sup> Behördenmitglieder, Beamte, Geistliche, Anwälte, Urkundspersonen, nach Obligationenrecht zur Verschwiegenheit verpflichtete Revisoren, Ärzte, Zahnärzte, Apotheker, Hebammen und ihre Hilfspersonen sind als Zeugen von der Aussagepflicht befreit, soweit sie nach dem Personalgesetz[^art_78-2] , nach den Artikeln 320 und 321 des Schweizerischen Strafgesetzbuches oder nach andern Gesetzen durch ihr Amts- oder Berufsgeheimnis gebunden sind.
 
-<sup>2</sup> Mediatoren sind berechtigt, über Tatsachen, die sie bei ihrer Tätigkeit nach § 41b wahrgenommen haben, das Zeugnis zu verweigern.[^art_78-3]
+<sup>2</sup> Mediatoren sind berechtigt, über Tatsachen, die sie bei ihrer Tätigkeit nach § 41b wahrgenommen haben, das Zeugnis zu verweigern.[^art_78-3] 23
 
 [^art_78-1]: Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
 [^art_78-2]: SRL Nr. 51
@@ -848,7 +850,7 @@ Zeugen können die Aussagen verweigern, soweit sie glaubhaft machen, dass die Be
 
 - 6. Anwesenheit der Parteien
 
-<sup>1</sup> Die Parteien sind, unter Vorbehalt von Absatz 2, berechtigt, den Zeugeneinvernahmen beizuwohnen. Die Behörde gibt ihnen Ort und Zeit der Einvernahme rechtzeitig bekannt. 23
+<sup>1</sup> Die Parteien sind, unter Vorbehalt von Absatz 2, berechtigt, den Zeugeneinvernahmen beizuwohnen. Die Behörde gibt ihnen Ort und Zeit der Einvernahme rechtzeitig bekannt.
 
 <sup>2</sup> Wenn die Abklärung des Sachverhaltes oder die Dringlichkeit des Verfahrens es erfordert, kann die Verwaltungsbehörde die Zeugen in Abwesenheit der Parteien einvernehmen.
 
@@ -871,7 +873,7 @@ Der Einvernehmende beginnt die Einvernahme, indem er a. die Personalien des Zeug
 
 - c. Konfrontation
 
-Der Einvernehmende kann Parteien und Zeugen, deren Aussagen sich widersprechen, einander gegenüberstellen.
+Der Einvernehmende kann Parteien und Zeugen, deren Aussagen sich widersprechen, einander gegenüberstellen. 24
 
 #### § 84 <a id="art-84"></a>
 
@@ -887,7 +889,7 @@ Der Einvernehmende oder ein Protokollführer führt über die Einvernahme ein Pr
 
 <sup>2</sup> Der Einvernehmende, der Protokollführer und der Zeuge bestätigen die Richtigkeit des Protokolls mit ihrer Unterschrift.
 
-<sup>3</sup> Wenn der Zeuge die Unterzeichnung verweigert, wird dies im Protokoll vermerkt. 24
+<sup>3</sup> Wenn der Zeuge die Unterzeichnung verweigert, wird dies im Protokoll vermerkt.
 
 #### § 86 <a id="art-86"></a>
 
@@ -917,7 +919,7 @@ Der Zeuge hat Anspruch auf die in den Kostenverordnungen vorgesehene Entschädig
 
 - 2. Beweisaussage
 
-<sup>1</sup> Wenn die Ergebnisse der Parteieinvernahme nicht genügen, kann die zu Zeugeneinvernahmen befugte Behörde (§ 73) die Partei zur Beweisaussage verhalten.
+<sup>1</sup> Wenn die Ergebnisse der Parteieinvernahme nicht genügen, kann die zu Zeugeneinvernahmen befugte Behörde (§ 73) die Partei zur Beweisaussage verhalten. 25
 
 <sup>2</sup> Falsche Beweisaussagen sind strafbar nach Artikeln 306 und 309 des Schweizerischen Strafgesetzbuches.
 
@@ -929,7 +931,7 @@ Der Zeuge hat Anspruch auf die in den Kostenverordnungen vorgesehene Entschädig
 
 <sup>1</sup> Eine gesetzlich vertretene Partei ist selber einzuvernehmen, wenn sie über eigene Wahrnehmungen aussagen soll und urteilsfähig ist. Andernfalls wird ihr gesetzlicher Vertreter einvernommen.
 
-<sup>2</sup> Ist die Partei eine juristische Person oder eine Kollektiv- oder Kommanditgesellschaft, so bestimmt die Behörde, wer von den Organmitgliedern, Geschäftsführern oder Gesellschaftern als Partei einzuvernehmen ist. 25
+<sup>2</sup> Ist die Partei eine juristische Person oder eine Kollektiv- oder Kommanditgesellschaft, so bestimmt die Behörde, wer von den Organmitgliedern, Geschäftsführern oder Gesellschaftern als Partei einzuvernehmen ist.
 
 #### § 91 <a id="art-91"></a>
 
@@ -955,7 +957,7 @@ Im übrigen sind die für Zeugeneinvernahmen geltenden Verfahrensvorschriften si
 
 <sup>2</sup> Soweit nicht bestimmte Sachverständige vorgeschrieben sind, gibt die Behörde den Parteien Gelegenheit, gegen die in Aussicht genommenen Sachverständigen Einwendungen zu erheben. Die Ausstandsbestimmungen der §§ 14–16 sind sinngemäss anwendbar.
 
-<sup>3</sup> Wenn es nach der Art der Begutachtung als zweckmässig erscheint, gibt die Behörde den Parteien Gelegenheit, Sachverständigenfragen zu stellen.
+<sup>3</sup> Wenn es nach der Art der Begutachtung als zweckmässig erscheint, gibt die Behörde den Parteien Gelegenheit, Sachverständigenfragen zu stellen. 26
 
 #### § 94 <a id="art-94"></a>
 
@@ -963,7 +965,7 @@ Im übrigen sind die für Zeugeneinvernahmen geltenden Verfahrensvorschriften si
 
 <sup>1</sup> Der Sachverständige beantwortet die Fragen, die ihm die Behörde vorlegt; diese kann ihn auch in anderer Weise bei der Abklärung des Sachverhalts mitwirken lassen.
 
-<sup>2</sup> Der Sachverständige hat seine Aufgabe nach bestem Wissen und Gewissen zu erfüllen und strenge Unparteilichkeit zu wahren. 26
+<sup>2</sup> Der Sachverständige hat seine Aufgabe nach bestem Wissen und Gewissen zu erfüllen und strenge Unparteilichkeit zu wahren.
 
 #### § 95[^art_95-1] <a id="art-95"></a>
 
@@ -997,7 +999,7 @@ Die Behörde belehrt den Sachverständigen über seine Pflichten und die Straffo
 
 <sup>2</sup> Die Partei hat den Sachverständigen sachdienliche Fragen zu beantworten, soweit sie nicht bei der Parteieinvernahme die Aussage verweigern dürfte.
 
-<sup>3</sup> Wenn die Partei unberechtigt sich der Begutachtung widersetzt oder Auskünfte verweigert, kann die Behörde nach § 86 vorgehen.
+<sup>3</sup> Wenn die Partei unberechtigt sich der Begutachtung widersetzt oder Auskünfte verweigert, kann die Behörde nach § 86 vorgehen. 27
 
 <sup>4</sup> Wenn besondere Gründe dies rechtfertigen, eröffnet die Behörde nur die Ergebnisse des Gutachtens im Wortlaut oder in zweckdienlicher Umschreibung.
 
@@ -1007,7 +1009,7 @@ Die Behörde belehrt den Sachverständigen über seine Pflichten und die Straffo
 
 - 7. Entschädigung
 
-Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen und ein angemessenes Honorar. 27
+Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen und ein angemessenes Honorar.
 
 ### G. Augenschein
 
@@ -1041,7 +1043,7 @@ Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen und ein angemes
 
 <sup>1</sup> Die Parteien sind, unter Vorbehalt von Absatz 2, berechtigt, am Augenschein teilzunehmen und Erläuterungen abzugeben. Die Behörde gibt ihnen Ort und Zeit rechtzeitig bekannt.[^art_103-1]
 
-<sup>2</sup> Die Behörde kann die Parteien von der Teilnahme ausschliessen, soweit die Wahrung berechtigter Interessen von Gegenparteien und Dritten oder die Art des Augenscheins es erfordert.
+<sup>2</sup> Die Behörde kann die Parteien von der Teilnahme ausschliessen, soweit die Wahrung berechtigter Interessen von Gegenparteien und Dritten oder die Art des Augenscheins es erfordert. 28
 
 <sup>3</sup> …[^art_103-2]
 
@@ -1052,7 +1054,7 @@ Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen und ein angemes
 
 - 5. Protokoll
 
-Die Behörde lässt die wesentlichen Beweisergebnisse des Augenscheins in einem Protokoll festhalten; sie kann hiefür bildliche Darstellungen verwenden. 28
+Die Behörde lässt die wesentlichen Beweisergebnisse des Augenscheins in einem Protokoll festhalten; sie kann hiefür bildliche Darstellungen verwenden.
 
 #### § 105 <a id="art-105"></a>
 
@@ -1078,7 +1080,7 @@ Die Behörde lässt die wesentlichen Beweisergebnisse des Augenscheins in einem 
 
 <sup>1</sup> Die Behörde prüft von Amtes wegen, ob die Voraussetzungen für einen Sachentscheid erfüllt sind. Sie kann das Verfahren und den Entscheid vorerst auf diese Fragen beschränken.
 
-<sup>2</sup> Ein Sachentscheid setzt namentlich voraus: a. Zuständigkeit der angerufenen Behörde; b. Partei- und Verfahrensfähigkeit der Parteien; c. Vertretungsbefugnis der Parteivertreter; d. Befugnis zur Rechtsvorkehr; e. frist- und formgerechte Rechtsvorkehr; f. dass in der gleichen Sache kein anderes Verfahren hängig ist; g. dass in der gleichen Sache kein rechtskräftiger Entscheid ergangen ist, dessen Änderung oder Aufhebung der angerufenen Behörde nicht zusteht.
+<sup>2</sup> Ein Sachentscheid setzt namentlich voraus: a. Zuständigkeit der angerufenen Behörde; b. Partei- und Verfahrensfähigkeit der Parteien; c. Vertretungsbefugnis der Parteivertreter; d. Befugnis zur Rechtsvorkehr; e. frist- und formgerechte Rechtsvorkehr; f. dass in der gleichen Sache kein anderes Verfahren hängig ist; g. dass in der gleichen Sache kein rechtskräftiger Entscheid ergangen ist, dessen Änderung oder Aufhebung der angerufenen Behörde nicht zusteht. 29
 
 <sup>3</sup> Fehlt eine Voraussetzung für den Sachentscheid, so tritt die Behörde auf die Sache der betreffenden Partei nicht ein.
 
@@ -1088,7 +1090,7 @@ Die Behörde lässt die wesentlichen Beweisergebnisse des Augenscheins in einem 
 
 <sup>1</sup> Wenn alle verfahrensrechtlichen Voraussetzungen erfüllt sind, entscheidet die Behörde über die Sache.
 
-<sup>2</sup> Durch den Rechtsspruch erledigt die Behörde alle Anträge der Parteien. 29
+<sup>2</sup> Durch den Rechtsspruch erledigt die Behörde alle Anträge der Parteien.
 
 #### § 109 <a id="art-109"></a>
 
@@ -1112,7 +1114,7 @@ Wenn im Verlaufe des Verfahrens das rechtserhebliche Interesse an einem Sachents
 
 - 6. Verzicht auf Begründung
 
-<sup>1</sup> Die Verwaltungsbehörden können, unter Vorbehalt abweichender Vorschriften des kantonalen oder eidgenössischen Rechts, ihre Entscheide ohne Begründung eröffnen: a. wenn den Anträgen der Parteien voll entsprochen wird; b. wenn gegen den Entscheid die Einsprache zulässig ist; c. in klaren Fällen[^art_111-1] .
+<sup>1</sup> Die Verwaltungsbehörden können, unter Vorbehalt abweichender Vorschriften des kantonalen oder eidgenössischen Rechts, ihre Entscheide ohne Begründung eröffnen: a. wenn den Anträgen der Parteien voll entsprochen wird; b. wenn gegen den Entscheid die Einsprache zulässig ist; c. in klaren Fällen[^art_111-1] . 30
 
 <sup>2</sup> In klaren Fällen ist den Parteien mitzuteilen, dass sie innert zehn Tagen seit Zustellung des Rechtsspruchs schriftlich eine Begründung verlangen können, ansonsten der Entscheid in Rechtskraft erwachse. Wird eine Begründung verlangt, beginnt die Rechtsmittelfrist erst mit Zustellung des begründeten Entscheids zu laufen.[^art_111-2]
 
@@ -1124,7 +1126,7 @@ Wenn im Verlaufe des Verfahrens das rechtserhebliche Interesse an einem Sachents
 - 7. Eröffnung
 - a. ordentliche
 
-<sup>1</sup> Die Behörde eröffnet den Parteien den Entscheid schriftlich durch Zustellung einer Ausfertigung. 30
+<sup>1</sup> Die Behörde eröffnet den Parteien den Entscheid schriftlich durch Zustellung einer Ausfertigung.
 
 <sup>2</sup> Den anwesenden Parteien kann die Behörde Zwischenentscheide mündlich eröffnen.
 
@@ -1154,7 +1156,7 @@ Aus einer mangelhaften Eröffnung darf den Parteien kein Rechtsnachteil erwachse
 
 - 9. Berichtigung
 
-Die Behörde kann Fehlschreibungen und Rechnungsfehler in der Ausfertigung eines Entscheides jederzeit berichtigen.
+Die Behörde kann Fehlschreibungen und Rechnungsfehler in der Ausfertigung eines Entscheides jederzeit berichtigen. 31
 
 #### § 116 <a id="art-116"></a>
 
@@ -1162,7 +1164,7 @@ Die Behörde kann Fehlschreibungen und Rechnungsfehler in der Ausfertigung eines
 
 <sup>1</sup> Die Verwaltungsbehörde kann aus wichtigen Gründen ihre Entscheide ausserhalb eines Revisionsverfahrens von Amtes wegen oder auf Gesuch hin ändern oder aufheben, soweit nicht besondere Vorschriften, der Grundsatz von Treu und Glauben oder andere allgemein anerkannte Rechtsgrundsätze dies ausschliessen oder einschränken.
 
-<sup>2</sup> Unter den gleichen Voraussetzungen kann die vorgesetzte Verwaltungsbehörde ausserhalb eines Rechtsmittelverfahrens die unterstellte Behörde von Amtes wegen oder auf Gesuch hin verhalten, einen Entscheid aufzuheben oder abzuändern. Im Weigerungsfall trifft die vorgesetzte Behörde die nötigen Anordnungen. 31
+<sup>2</sup> Unter den gleichen Voraussetzungen kann die vorgesetzte Verwaltungsbehörde ausserhalb eines Rechtsmittelverfahrens die unterstellte Behörde von Amtes wegen oder auf Gesuch hin verhalten, einen Entscheid aufzuheben oder abzuändern. Im Weigerungsfall trifft die vorgesetzte Behörde die nötigen Anordnungen.
 
 <sup>3</sup> Begehren um Aufhebung oder Änderung von Verwaltungsentscheiden, die nicht durch Rechtsmittel gestellt werden, braucht die angerufene Behörde nicht durch Entscheid zu erledigen.
 
@@ -1196,7 +1198,7 @@ Die Einsprache ist zulässig in den von der Rechtsordnung vorgesehenen Fällen. 
 
 <sup>1</sup> Die Einsprache ist schriftlich einzureichen. Die Vorschriften über die Rechtsmittelschrift (§§ 133–135) sind sinngemäss anwendbar.
 
-<sup>2</sup> Der Einspracheschrift sind die Beweisurkunden (§ 62) beizulegen.
+<sup>2</sup> Der Einspracheschrift sind die Beweisurkunden (§ 62) beizulegen. 32
 
 #### § 121 <a id="art-121"></a>
 
@@ -1208,7 +1210,7 @@ Wenn sich die Einsprache nicht sofort als unzulässig oder unbegründet erweist,
 
 - 6. Einspracheentscheid
 
-Die Einspracheinstanz ist an die Anträge der Parteien nicht gebunden. Sie kann den angefochtenen Entscheid zugunsten oder zuungunsten einer Partei ändern. 32
+Die Einspracheinstanz ist an die Anträge der Parteien nicht gebunden. Sie kann den angefochtenen Entscheid zugunsten oder zuungunsten einer Partei ändern.
 
 ### VII. Erläuterung und Ergänzung
 
@@ -1244,7 +1246,7 @@ Die Behörde erledigt das Erläuterungs- oder Ergänzungsgesuch durch einen Ents
 
 <sup>1</sup> Wird ein Entscheid erläutert oder ergänzt, beginnt eine allfällige Rechtsmittelfrist neu zu laufen.
 
-<sup>2</sup> Im übrigen ist gegen die Erledigung solcher Gesuche nur die Aufsichtsbeschwerde zulässig.
+<sup>2</sup> Im übrigen ist gegen die Erledigung solcher Gesuche nur die Aufsichtsbeschwerde zulässig. 33
 
 ## Dritter Abschnitt: Rechtsschutz
 
@@ -1254,7 +1256,7 @@ Die Behörde erledigt das Erläuterungs- oder Ergänzungsgesuch durch einen Ents
 
 - 1. Geltungsbereich
 
-Die Vorschriften über das Rechtsmittelverfahren sind anwendbar auf: a. die Verwaltungsbeschwerde (§§ 142–147); b. die Verwaltungsgerichtsbeschwerde (§§ 148–161); c. die Revision (§§ 174–179). 33
+Die Vorschriften über das Rechtsmittelverfahren sind anwendbar auf: a. die Verwaltungsbeschwerde (§§ 142–147); b. die Verwaltungsgerichtsbeschwerde (§§ 148–161); c. die Revision (§§ 174–179).
 
 #### § 128 <a id="art-128"></a>
 
@@ -1273,7 +1275,7 @@ Die Vorschriften über das Rechtsmittelverfahren sind anwendbar auf: a. die Verw
 
 #### § 128a[^art_128a-1] 3. Teilentscheide <a id="art-128a"></a>
 
-Das Rechtsmittel ist zulässig gegen einen Entscheid, welcher a. nur einen Teil der gestellten Begehren behandelt, wenn diese Begehren unabhängig von den anderen beurteilt werden können; b. das Verfahren nur für einen Teil der Beschwerdeführer abschliesst.
+Das Rechtsmittel ist zulässig gegen einen Entscheid, welcher a. nur einen Teil der gestellten Begehren behandelt, wenn diese Begehren unabhängig von den anderen beurteilt werden können; b. das Verfahren nur für einen Teil der Beschwerdeführer abschliesst. 34
 
 [^art_128a-1]: Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -1283,7 +1285,7 @@ Das Rechtsmittel ist zulässig gegen einen Entscheid, welcher a. nur einen Teil 
 
 <sup>1</sup> Zur Einreichung eines Rechtsmittels ist befugt, wer: a. vor der Vorinstanz am Verfahren teilgenommen hat oder keine Möglichkeit zur Teilnahme erhalten hat; b. durch den angefochtenen Entscheid oder Erlass besonders berührt ist und c. ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
 
-<sup>2</sup> Zur Einreichung eines Rechtsmittels sind auch andere Personen, Organisationen und Behörden befugt, welche die Rechtsordnung dazu ermächtigt. 34
+<sup>2</sup> Zur Einreichung eines Rechtsmittels sind auch andere Personen, Organisationen und Behörden befugt, welche die Rechtsordnung dazu ermächtigt.
 
 [^art_129-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -1320,7 +1322,7 @@ Soweit das kantonale oder eidgenössische Recht nichts anderes vorschreibt, betr
 
 <sup>1</sup> Die Rechtsmittelschrift muss einen bestimmten Antrag und dessen Begründung enthalten.
 
-<sup>2</sup> Die Partei oder ihr Vertreter hat die Rechtsmittelschrift zu unterzeichnen.
+<sup>2</sup> Die Partei oder ihr Vertreter hat die Rechtsmittelschrift zu unterzeichnen. 35
 
 #### § 134 <a id="art-134"></a>
 
@@ -1330,7 +1332,7 @@ Soweit das kantonale oder eidgenössische Recht nichts anderes vorschreibt, betr
 
 <sup>2</sup> Die Behörde lässt fehlende Ausfertigungen auf Kosten der Partei erstellen oder setzt ihr eine angemessene Frist zur Nachlieferung.
 
-<sup>3</sup> Die Behörde kann für das Erstellen von Ausfertigungen einen Kostenvorschuss verlangen. 35
+<sup>3</sup> Die Behörde kann für das Erstellen von Ausfertigungen einen Kostenvorschuss verlangen.
 
 #### § 135 <a id="art-135"></a>
 
@@ -1358,7 +1360,7 @@ Soweit das kantonale oder eidgenössische Recht nichts anderes vorschreibt, betr
 
 <sup>1</sup> Ist das Rechtsmittel nach den Akten verspätet oder offensichtlich unzulässig oder unbegründet, so kann die Behörde ohne Schriftenwechsel entscheiden.
 
-<sup>2</sup> Die Behörde kann zur Vermeidung unnötigen Aufwandes das Recht zur Antwort auf bestimmte Punkte beschränken.
+<sup>2</sup> Die Behörde kann zur Vermeidung unnötigen Aufwandes das Recht zur Antwort auf bestimmte Punkte beschränken. 36
 
 #### § 138 <a id="art-138"></a>
 
@@ -1366,7 +1368,7 @@ Soweit das kantonale oder eidgenössische Recht nichts anderes vorschreibt, betr
 
 <sup>1</sup> Die Vorinstanz kann den angefochtenen Entscheid bis zum Rechtsmittelentscheid ändern oder aufheben. Sie stellt ihren neuen Entscheid unverzüglich den Parteien und der Rechtsmittelinstanz zu.[^art_138-1]
 
-<sup>2</sup> Die Rechtsmittelinstanz setzt die Behandlung des Rechtsmittels fort, soweit es durch den neuen Entscheid nicht gegenstandslos geworden ist. Wenn die Wahrung ihrer Interessen dies erfordert, erhalten die Parteien Gelegenheit zur Vernehmlassung. 36
+<sup>2</sup> Die Rechtsmittelinstanz setzt die Behandlung des Rechtsmittels fort, soweit es durch den neuen Entscheid nicht gegenstandslos geworden ist. Wenn die Wahrung ihrer Interessen dies erfordert, erhalten die Parteien Gelegenheit zur Vernehmlassung.
 
 [^art_138-1]: Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 
@@ -1400,9 +1402,11 @@ Die Behörde legt für jedes Rechtsmittelverfahren ein Aktenheft an, in das alle
 
 - 1. Anfechtbare Entscheide, Beschwerdeinstanzen
 
-<sup>1</sup> Mit Verwaltungsbeschwerde können angefochten werden: a. …[^art_142-2] b. Entscheide von Verwaltungsinstanzen von Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen (§ 6 Abs. 1b–d) sowie von unteren Instanzen der kantonalen Verwaltung, ausgenommen die Departemente (§ 6 Abs. 1a): beim sachlich zuständigen Departement;[^art_142-3] c. Einsprachentscheide und erstinstanzliche Entscheide der Departemente: beim Regierungsrat.
+<sup>1</sup> Mit Verwaltungsbeschwerde können angefochten werden: a. …[^art_142-2] b. Entscheide von Verwaltungsinstanzen von Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen (§ 6 Abs. 1b–d) sowie von unteren Instanzen der kan- 37
 
-<sup>2</sup> Vorbehalten bleiben Vorschriften, die eine andere Behörde als Beschwerdeinstanz bezeichnen. 37
+tonalen Verwaltung, ausgenommen die Departemente (§ 6 Abs. 1a): beim sachlich zuständigen Departement;[^art_142-3] c. Einsprachentscheide und erstinstanzliche Entscheide der Departemente: beim Regierungsrat.
+
+<sup>2</sup> Vorbehalten bleiben Vorschriften, die eine andere Behörde als Beschwerdeinstanz bezeichnen.
 
 [^art_142-1]: Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 [^art_142-2]: Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Unterabsatz a aufgehoben und Unterabsatz b neu gefasst. 
@@ -1435,13 +1439,13 @@ Im Beschwerdeverfahren können die Parteien und die Vorinstanz neue Tatsachen ge
 
 - 5. Massgebende Verhältnisse
 
-Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die tatsächlichen und rechtlichen Verhältnisse im Zeitpunkt des Beschwerdeentscheides massgebend.
+Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die tatsächlichen und rechtlichen Verhältnisse im Zeitpunkt des Beschwerdeentscheides massgebend. 38
 
 #### § 147 <a id="art-147"></a>
 
 - 6. Keine Bindung an Parteianträge
 
-Die Beschwerdeinstanz ist an die Anträge der Parteien nicht gebunden. Sie kann den angefochtenen Entscheid zugunsten oder zuungunsten einer Partei ändern. 38
+Die Beschwerdeinstanz ist an die Anträge der Parteien nicht gebunden. Sie kann den angefochtenen Entscheid zugunsten oder zuungunsten einer Partei ändern.
 
 ### III. Verwaltungsgerichtsbeschwerde
 
@@ -1523,9 +1527,9 @@ Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die B
 
 In Streitsachen wegen Veranlagung oder Rückerstattung öffentlich-rechtlicher Abgaben steht dem Verwaltungsgericht auch die Ermessenskontrolle zu.
 
-### §§ 158 und 159[^158_und_15977-1]
+### §§ 158 und 159[^158_und_15979-1]
 
-[^158_und_15977-1]: Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 163). 
+[^158_und_15979-1]: Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 163). 
 
 #### § 160 <a id="art-160"></a>
 
@@ -1924,9 +1928,11 @@ Mehrere Parteien tragen die ihnen gemeinsam auferlegten Verfahrenskosten, sofern
 
 <sup>2</sup> Wenn die Art der Streitsache es rechtfertigt, weist die Behörde einer bedürftigen Partei auf begründetes Gesuch hin einen nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt zu.[^art_204-1]
 
-<sup>3</sup> Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zu Lasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse dafür Ersatz zu leisten.
+<sup>3</sup> Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse dafür Ersatz zu leisten. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel 30 Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007 [^art_204-2].[^art_204-3] 51
 
 [^art_204-1]: Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+[^art_204-2]: SR 312.5
+[^art_204-3]: Fassung gemäss EG zum Opferhilfegesetz des Bundes vom 14. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 362). 
 
 ### § 205 <a id="art-205"></a>
 
@@ -1934,7 +1940,7 @@ Mehrere Parteien tragen die ihnen gemeinsam auferlegten Verfahrenskosten, sofern
 
 <sup>1</sup> Die entscheidende Behörde kann einer bedürftigen Partei die ihr auferlegten amtlichen Kosten auf begründetes Gesuch ganz oder teilweise erlassen.
 
-<sup>2</sup> Die Behörde kann diese Befugnis an eine andere Instanz übertragen. 51
+<sup>2</sup> Die Behörde kann diese Befugnis an eine andere Instanz übertragen.
 
 ### § 205a[^art_205a-1] 11. Prozessführung des Kantons <a id="art-205a"></a>
 
@@ -1962,9 +1968,9 @@ Mehrere Parteien tragen die ihnen gemeinsam auferlegten Verfahrenskosten, sofern
 
 - 2. Schuldbetreibung
 
-<sup>1</sup> Die berechtigten Gemeinwesen und Privaten lassen Entscheide, die den Pflichtigen zu Zahlungen oder Sicherheitsleistungen verpflichten, durch Schuldbetreibung vollstrecken.
+<sup>1</sup> Die berechtigten Gemeinwesen und Privaten lassen Entscheide, die den Pflichtigen zu Zahlungen oder Sicherheitsleistungen verpflichten, durch Schuldbetreibung vollstrecken. 52
 
-<sup>2</sup> Rechtskräftige Entscheide nach den Vorschriften dieses Gesetzes sind vollstreckbaren gerichtlichen Urteilen nach Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_207-1]  gleichgestellt. 52
+<sup>2</sup> Rechtskräftige Entscheide nach den Vorschriften dieses Gesetzes sind vollstreckbaren gerichtlichen Urteilen nach Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_207-1]  gleichgestellt.
 
 [^art_207-1]: SR 281.1
 
@@ -2000,7 +2006,7 @@ Die Behörde verwendet die gesetzlichen Zwangsmittel, die den Umständen angemes
 
 <sup>2</sup> Vorbehalten bleiben andere Strafbestimmungen, welche die Widerhandlung gegen den Entscheid mit Strafe bedrohen.
 
-<sup>3</sup> Die Vollstreckungsbehörde stellt nötigenfalls Strafanzeige oder Strafklage.
+<sup>3</sup> Die Vollstreckungsbehörde stellt nötigenfalls Strafanzeige oder Strafklage. 53
 
 [^art_211-1]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
 
@@ -2009,7 +2015,7 @@ Die Behörde verwendet die gesetzlichen Zwangsmittel, die den Umständen angemes
 - 5. Ersatzvornahme, unmittelbarer Zwang
 - a. Zuständigkeit
 
-Soweit Ersatzvornahme oder unmittelbarer Zwang in Frage kommt, besorgt der Regierungsstatthalter auf Ersuchen der in § 209 bezeichneten Behörde oder eines berechtigten Privaten die Vollstreckung. Vorbehalten bleibt § 216. 53
+Soweit Ersatzvornahme oder unmittelbarer Zwang in Frage kommt, besorgt der Regierungsstatthalter auf Ersuchen der in § 209 bezeichneten Behörde oder eines berechtigten Privaten die Vollstreckung. Vorbehalten bleibt § 216.
 
 #### § 213 <a id="art-213"></a>
 
@@ -2045,7 +2051,9 @@ Der Regierungsstatthalter kann beim kantonalen Polizeikommando die erforderliche
 
 <sup>1</sup> Die Instanzen der kantonalen Verwaltung und der Stadtrat von Luzern können die Vollstreckung durch Ersatzvornahme und unmittelbaren Zwang selbst vornehmen. Die §§ 213–215 sind sinngemäss anwendbar.
 
-<sup>2</sup> Der Stadtrat von Luzern kann die Stadtpolizei beiziehen.
+<sup>2</sup> Der Stadtrat von Luzern kann die Stadtpolizei[^art_216-1]  beiziehen. 54
+
+[^art_216-1]: Gemäss Vereinbarung vom 10. November 2009 wurden die Stadtpolizei und die Kantonspolizei Luzern per 1. Januar 2010 zur Luzerner Polizei zusammengelegt (RR Protokoll Nr. 1281). 
 
 #### § 217 <a id="art-217"></a>
 
@@ -2053,7 +2061,7 @@ Der Regierungsstatthalter kann beim kantonalen Polizeikommando die erforderliche
 
 <sup>1</sup> Soweit Staatsverträge oder Konkordate nichts anderes vorsehen, erfordert die Vollstreckung von Entscheiden ausserkantonaler Verwaltungsbehörden und Verwaltungsgerichte, die zu einem Verhalten verpflichten, eine Bewilligung des zuständigen Departements.
 
-<sup>2</sup> Das Departement kann die Vollstreckung von einer Gegenrechtserklärung abhängig machen und einen angemessenen Kostenvorschuss verlangen. 54
+<sup>2</sup> Das Departement kann die Vollstreckung von einer Gegenrechtserklärung abhängig machen und einen angemessenen Kostenvorschuss verlangen.
 
 <sup>3</sup> Mit der Vollstreckung beauftragt das Departement den Regierungsstatthalter oder eine andere kantonale Verwaltungsinstanz.
 
@@ -2080,13 +2088,13 @@ Geltende Gesetze werden gemäss Anhang[^art_219-1] , der Bestandteil dieses Gese
 
 <sup>1</sup> Verfahren, die am 1. Juni 1973 bei einer Behörde hängig sind, die aufgehoben und durch das Verwaltungsgericht ersetzt werden, sind vom Verwaltungsgericht nach den Vorschriften dieses Gesetzes zu beenden.
 
-<sup>2</sup> Im übrigen beenden die Behörden die Verfahren, die am 1. Januar 1973 bei ihnen hängig sind, nach den bisher geltenden Vorschriften. Die Vorschriften dieses Gesetzes über die Ausfertigung und die Eröffnung (§§ 110–114) gelten jedoch auch für diese Entscheide.
+<sup>2</sup> Im übrigen beenden die Behörden die Verfahren, die am 1. Januar 1973 bei ihnen hängig sind, nach den bisher geltenden Vorschriften. Die Vorschriften dieses Gesetzes über die Ausfertigung und die Eröffnung (§§ 110–114) gelten jedoch auch für diese Entscheide. 55
 
 ### § 221 <a id="art-221"></a>
 
 - b. Frühere Entscheide
 
-Die Vorschriften dieses Gesetzes über die Revision gelten auch für Entscheide, die vor dessen Inkrafttreten eröffnet wurden. Im übrigen richtet sich die Anfechtung solcher Entscheide nach den zur Zeit ihrer Eröffnung geltenden Vorschriften. 55
+Die Vorschriften dieses Gesetzes über die Revision gelten auch für Entscheide, die vor dessen Inkrafttreten eröffnet wurden. Im übrigen richtet sich die Anfechtung solcher Entscheide nach den zur Zeit ihrer Eröffnung geltenden Vorschriften.
 
 ### § 222 <a id="art-222"></a>
 
