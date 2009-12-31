@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [613.140](613.140%20Verordnung%20%C3%BCber%20die%20Kosten%20f%C3%BCr%20Amtshandlungen%20und%20Dienstleistungen%E2%80%A6%20%28Polizeikostenverordnung%2C%20PolKostV%29.md) | Verordnung über die Kosten für Amtshandlungen und Dienstleistungen der Kantonspolizei | Polizeikostenverordnung, PolKostV | 2004-01-01 | 2008-01-01 |
 | [613.150](613.150%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md) | Beitritt des Kantons Graubünden zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 2005-11-01 | 2005-11-01 ([GR 2005-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1114/pdf_file)) |
 | [613.160](613.160%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit |  | 1977-12-01 | 1977-12-01 |
+| [613.170](613.170%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Beitritt des Kantons Graubünden zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 ([GR 2009-054](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2053/pdf_file)) |
