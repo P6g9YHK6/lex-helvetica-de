@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.784.195.141](0.784.195.141%20Vereinbarung%20mit%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6%20%28mit%20Prot.%29.md) | Vereinbarung vom 4. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Zusammenarbeit in regulatorischen Fragen des Fernmeldebereiches (mit Prot.) |  | 1999-04-01 | 1999-04-01 ([AS 2003 687](https://fedlex.data.admin.ch/eli/oc/2003/137)) |
+| [0.784.195.141](0.784.195.141%20Vereinbarung%20mit%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6%20%28mit%20Prot.%29.md) | Vereinbarung vom 4. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Zusammenarbeit in regulatorischen Fragen des Fernmeldebereiches (mit Prot.) |  | 1999-04-01 | 2010-01-18 ([AS 2010 4077](https://fedlex.data.admin.ch/eli/oc/2010/594)) |
