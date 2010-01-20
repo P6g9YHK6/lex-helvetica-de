@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [70](70%20Raumplanung/) | Raumplanung. Bauwesen. Feuerschutz | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Raumplanung/708%20Feuerschutz/">708</a> Feuerschutz. Feuerpolizei (9)<br>📄 <a href="70%20Raumplanung/700%20Planungs-%20und%20Baugesetz%20%28PBG%29.md">700</a> Planungs- und Baugesetz<br>📄 <a href="70%20Raumplanung/700.1%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20und%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28PBV%29.md">700.1</a> Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe</details> |
+| [70](70%20Raumplanung/) | Raumplanung. Bauwesen. Feuerschutz | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Raumplanung/708%20Feuerschutz/">708</a> Feuerschutz. Feuerpolizei (8)<br>📄 <a href="70%20Raumplanung/700%20Planungs-%20und%20Baugesetz%20%28PBG%29.md">700</a> Planungs- und Baugesetz<br>📄 <a href="70%20Raumplanung/700.1%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20und%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28PBV%29.md">700.1</a> Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe</details> |
 | [71](71%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="71%20Enteignung/710%20Gesetz%20%C3%BCber%20die%20Enteignung%20%28TG%20EntG%29.md">710</a> Gesetz über die Enteignung</details> |
 | [72](72%20Werke/) | Werke | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Werke/720%20Allgemein/">720</a> Allgemein. Submission (5)<br>📂 <a href="72%20Werke/721%20Wasserwirtschaft/">721</a> Wasserwirtschaft. Wasserbau. Gewässer (8)<br>📂 <a href="72%20Werke/725%20Strassenwesen/">725</a> Strassenwesen (7)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="73%20Energie/731.1%20Gesetz%20%C3%BCber%20die%20Energienutzung%20%28ENG%29.md">731.1</a> Gesetz über die Energienutzung<br>📄 <a href="73%20Energie/731.11%20Energienutzungsverordnung%20%28ENV%29.md">731.11</a> Energienutzungsverordnung<br>📄 <a href="73%20Energie/734.0%20Regierungsbeschluss%20betreffend%20die%20Bezeichnung%20der%20Lokalbeh%C3%B6rden%20gem%C3%A4ss%20Artikel%2044%E2%80%A6.md">734.0</a> Regierungsbeschluss betreffend die Bezeichnung der Lokalbehörden gemäss Artikel 44 des Bundesgesetzes über die elektrischen Schwach- und Starkstromanlagen</details> |
