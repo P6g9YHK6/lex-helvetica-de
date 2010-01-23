@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [780.100](780.100%20Umweltschutzgesetz%20Basel-Stadt%20%28USG%20BS%29.md) | Umweltschutzgesetz Basel-Stadt | USG BS | 2005-01-30 | 2005-01-30 |
+| [780.100](780.100%20Umweltschutzgesetz%20Basel-Stadt%20%28USG%20BS%29.md) | Umweltschutzgesetz Basel-Stadt | USG BS | 2005-01-30 | 2010-01-24 |
 | [780.200](780.200%20Verordnung%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20im%20Kanton%20Basel-Stadt%20%28UVPV%20BS%29.md) | Verordnung über die Umweltverträglichkeitsprüfung im Kanton Basel-Stadt | UVPV BS | 2001-01-01 | 2001-01-01 |
 | [780.400](780.400%20Gesetz%20betreffend%20den%20Schutz%20der%20Bev%C3%B6lkerung%20vor%20Atomkraftwerken.md) | Gesetz betreffend den Schutz der Bevölkerung vor Atomkraftwerken |  | 1988-08-01 | 1988-08-01 |
 | [780.500](780.500%20Verordnung%20betreffend%20die%20Einf%C3%BChrung%20des%20Kernenergiehaftpflichtgesetzes%20des%20Bundes.md) | Verordnung betreffend die Einführung des Kernenergiehaftpflichtgesetzes des Bundes |  | 1984-01-01 | 1984-01-01 |
