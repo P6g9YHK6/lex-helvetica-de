@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [732.43](732.43%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20einer%20Thurbr%C3%BCcke%20bei%20L%C3%BCtisburg%20samt%20Geh-%20und%20Radweg%20entlang%E2%80%A6.md) | Grossratsbeschluss über den Bau einer Thurbrücke bei Lütisburg samt Geh- und Radweg entlang der Toggenburger Strasse |  | 1994-04-07 | 1994-04-07 |
 | [732.44](732.44%20Grossratsbeschluss%20%C3%BCber%20den%20Neu-%20und%20Umbau%20des%20Autobahnpolizei-St%C3%BCtzpunktes%20Thal-Buriet.md) | Grossratsbeschluss über den Neu- und Umbau des Autobahnpolizei-Stützpunktes Thal-Buriet |  | 1996-04-11 | 1996-04-11 |
 | [732.45](732.45%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Bazenheid.md) | Grossratsbeschluss über den Bau der Umfahrungsstrasse Bazenheid |  | 1997-11-06 | 1997-11-06 |
+| [732.46](732.46%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Wattwil%20%282.%20Etappe%29.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Wattwil (2. Etappe) |  | 2010-01-26 | 2010-01-26 |
