@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2008-06-01 ([AS 2008 2269](https://fedlex.data.admin.ch/eli/oc/2008/328)) |
-| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2010-01-01 ([AS 2009 4255](https://fedlex.data.admin.ch/eli/oc/2009/522)) |
+| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2010-02-01 ([AS 2010 395](https://fedlex.data.admin.ch/eli/oc/2010/45)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahr%202009.md) | Verordnung des BVET vom 14. Januar 2009 über Impfungen gegen die Blauzungenkrankheit im Jahr 2009 |  | 2009-02-01 | 2009-02-01 ([AS 2009 3543](https://fedlex.data.admin.ch/eli/oc/2009/440)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahre%202008.md) | Verordnung des BVET vom 23. Mai 2008 über Impfungen gegen die Blauzungenkrankheit im Jahre 2008 |  | 2008-06-01 | 2008-06-01 ([AS 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
 | [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rdienst%20%282007%29.md) | Verordnung vom 24. Januar 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst |  | 2007-04-01 | 2007-04-01 ([AS 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
