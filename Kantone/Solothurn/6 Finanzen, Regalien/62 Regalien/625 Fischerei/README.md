@@ -15,4 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [625.11](625.11%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 1979-04-01 | 2009-01-01 ([SO GS 103, 116](https://bgs.so.ch/api/de/change_documents/file_dictionaries/581/pdf_file)) |
-| [625.12](625.12%20Fischereiverordnung%20%28FiVO%29.md) | Fischereiverordnung | FiVO | 1996-01-01 | 2009-01-01 ([SO 103, 63](https://bgs.so.ch/api/de/change_documents/file_dictionaries/569/pdf_file)) |
+| [625.12](625.12%20Fischereiverordnung%20%28FiVO%29.md) | Fischereiverordnung | FiVO | 1996-01-01 | 2010-02-01 ([SO GS 104, 145](https://bgs.so.ch/api/de/change_documents/file_dictionaries/660/pdf_file)) |
