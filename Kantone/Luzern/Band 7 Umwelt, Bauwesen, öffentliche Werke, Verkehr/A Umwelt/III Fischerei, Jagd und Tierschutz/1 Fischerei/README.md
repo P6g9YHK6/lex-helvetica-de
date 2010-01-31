@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -17,13 +17,11 @@
 | [722](722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md) | Konkordat betreffend den Fischfang im Hallwyler-See |  | 1904-05-29 | 1904-05-29 |
 | [723](723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [724](724%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
-| [809](809%20Reglement%20%C3%BCber%20die%20Ausbildung%20zur%20diplomierten%20Biomedizinischen%20Analytikerin%20HF%E2%80%A6.md) | Reglement über die Ausbildung zur diplomierten Biomedizinischen Analytikerin HF oder zum diplomierten Biomedizinischen Analytiker HF an der Höheren Fachschule Gesundheit Zentralschweiz |  | 2008-09-15 | 2008-09-15 |
 | [895](895%20Verordnung%20%C3%BCber%20die%20Anerkennung%20und%20finanzielle%20F%C3%B6rderung%20sozialp%C3%A4dagogischer%20Pflegefamilien%20%28HFGV%29.md) | Verordnung über die Anerkennung und finanzielle Förderung sozialpädagogischer Pflegefamilien | HFGV | 2001-01-01 | 2001-01-01 |
 | [628a](628a%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20allgemeinen%20Anpassung%20der%20Katasterwerte.md) | Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte |  | 1976-10-15 | 2009-03-01 |
 | [723a](723a%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee |  | 1996-06-01 | 1996-06-01 |
 | [724a](724a%20Vereinbarung%20%28gerichtlicher%20Vergleich%29%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Nidwalden%E2%80%A6.md) | Vereinbarung (gerichtlicher Vergleich) zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee |  | 1968-01-01 | 1968-01-01 |
 | [724b](724b%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2009-01-01 | 2009-01-01 |
-| [808c](808c%20Reglement%20%C3%BCber%20die%20Ausbildung%20zur%20diplomierten%20Pflegefachfrau%20HF%20oder%20zum%20diplomierten%E2%80%A6.md) | Reglement über die Ausbildung zur diplomierten Pflegefachfrau HF oder zum diplomierten Pflegefachmann HF an der Höheren Fachschule Gesundheit Zentralschweiz |  | 2005-10-01 | 2008-09-15 |
-| [865a](865a%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%E2%80%A6%20%28Kantonale%20Zulassungsverordnung%29%20%282005%29.md) | Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung im Kanton Luzern | Kantonale Zulassungsverordnung | 2005-07-04 | 2005-07-04 |
+| [865a](865a%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%E2%80%A6%20%28Kantonale%20Zulassungsverordnung%29%20%282005%29.md) | Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung im Kanton Luzern | Kantonale Zulassungsverordnung | 2005-07-04 | 2010-02-01 |
 | [865c](865c%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20--%20865a%20%282007%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung --> 865a |  | 2007-01-01 | 2007-01-01 |
 | [894c](894c%20Beschluss%20%C3%BCber%20die%20Beitragsans%C3%A4tze%20in%20sozialen%20Einrichtungen%20gem%C3%A4ss%20%C2%A7%202%E2%80%A6%20%28Beitragsbeschluss%29.md) | Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen | Beitragsbeschluss | 1996-11-01 | 2010-01-01 |
