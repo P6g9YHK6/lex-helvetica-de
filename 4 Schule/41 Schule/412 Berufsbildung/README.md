@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 129](https://img.shields.io/badge/Erlasse-129-A3261F)
+![Erlasse: 130](https://img.shields.io/badge/Erlasse-130-A3261F)
 
 ## Erlasse
 
@@ -29,6 +29,7 @@
 | [412.101.220.17](412.101.220.17%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Carrossierin%20Lackiererei-Carrossier%20Lackiererei%20%282005%29.md) | Verordnung des SBFI vom 31. März 2005 über die berufliche Grundbildung Carrossierin Lackiererei/Carrossier Lackiererei |  | 2006-01-01 | 2006-01-01 ([AS 2005 3353](https://fedlex.data.admin.ch/eli/oc/2005/488)) |
 | [412.101.220.18](412.101.220.18%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Industrielackiererin-Industrielackierer%20%282005%29.md) | Verordnung des SBFI vom 1. Dezember 2005 über die berufliche Grundbildung Industrielackiererin/Industrielackierer |  | 2006-01-01 | 2006-01-01 ([AS 2006 367](https://fedlex.data.admin.ch/eli/oc/2006/58)) |
 | [412.101.220.19](412.101.220.19%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Schreinerpraktikerin-Schreinerpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 1. Dezember 2005 über die berufliche Grundbildung Schreinerpraktikerin/Schreinerpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2006-01-01 | 2006-01-01 ([AS 2006 201](https://fedlex.data.admin.ch/eli/oc/2006/36)) |
+| [412.101.220.23](412.101.220.23%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Seilbahnerin-Seilbahner%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EBA%29%20%282009%29.md) | Verordnung des SBFI vom 18. Dezember 2009 über die berufliche Grundbildung Seilbahnerin/Seilbahner mit eidgenössischem Berufsattest (EBA) |  | 2010-02-01 | 2010-02-01 ([AS 2010 3383](https://fedlex.data.admin.ch/eli/oc/2010/462)) |
 | [412.101.220.26](412.101.220.26%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gestalterin-Gestalter%20Werbetechnik%E2%80%A6%20%282005%29.md) | Verordnung des SBFI vom 20. Dezember 2005 über die berufliche Grundbildung Gestalterin/Gestalter Werbetechnik mit eidgenössischem Fähigkeitszeugnis |  | 2006-01-01 | 2006-01-01 ([AS 2006 581](https://fedlex.data.admin.ch/eli/oc/2006/79)) |
 | [412.101.220.27](412.101.220.27%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%282005%29.md) | Verordnung des SBFI vom 20. Dezember 2005 über die berufliche Grundbildung Hauswirtschaftspraktikerin/Hauswirtschaftspraktiker mit eidgenössischem Berufsattest |  | 2006-01-01 | 2006-01-01 ([AS 2006 583](https://fedlex.data.admin.ch/eli/oc/2006/80)) |
 | [412.101.220.29](412.101.220.29%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Flexodruckerin-Flexodrucker%E2%80%A6%20%28EFZ%29%20%282006%29.md) | Verordnung des SBFI vom 1. November 2006 über die berufliche Grundbildung Flexodruckerin/Flexodrucker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2007-01-01 ([AS 2006 4879](https://fedlex.data.admin.ch/eli/oc/2006/758)) |
