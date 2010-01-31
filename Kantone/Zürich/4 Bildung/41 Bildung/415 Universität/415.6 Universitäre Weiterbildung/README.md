@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,6 @@
 | [415.617](415.617%20Verordnung%20%C3%BCber%20die%20postgraduale%20Weiterbildung%20%C2%ABNABB%C2%BB%20zum%20Master%20of%20Advanced%20Studies%20in%20Psychology%E2%80%A6.md) | Verordnung über die postgraduale Weiterbildung «NABB» zum Master of Advanced Studies in Psychology of Career Counseling and Human Resources Management (MASP-CC&HRM) an der Universität Zürich |  | 2007-05-01 | 2007-05-01 |
 | [415.618](415.618%20Verordnung%20%C3%BCber%20den%20Studiengang%20und%20die%20Organisation%20des%20Programms%20%C2%ABMaster%20of%20Advanced%20Studies%E2%80%A6.md) | Verordnung über den Studiengang und die Organisation des Programms «Master of Advanced Studies in Psychotraumatology» (MAS-Psychotraumatology) an der Medizinischen Fakultät der Universität Zürich |  | 2007-09-15 | 2007-09-15 |
 | [415.619](415.619%20Verordnung%20%C3%BCber%20den%20Studiengang%20und%20die%20Organisation%20des%20Programms%20%C2%ABDiploma%20of%20Advanced%20Studies%E2%80%A6.md) | Verordnung über den Studiengang und die Organisation des Programms «Diploma of Advanced Studies in Neuropsychology» (DASNP) und «Master of Advanced Studies in Neuropsychology» (MASNP) an der Philosophischen Fakultät der Universität Zürich |  | 2007-11-01 | 2007-11-01 |
+| [415.621](415.621%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20Diploma%20of%20Advanced%20Studies%20in%20Arts%20Administration%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge Diploma of Advanced Studies in Arts Administration und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-02-01 | 2010-02-01 |
+| [415.622](415.622%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Applied%20History%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Applied History an der Philosophischen Fakultät der Universität Zürich |  | 2010-02-01 | 2010-02-01 |
+| [415.623](415.623%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20Certificate%20of%20Advanced%20Studies%2C%20Diploma%20of%20Advanced%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge Certificate of Advanced Studies, Diploma of Advanced Studies sowie Master of Advanced Studies in Bibliotheks- und Informationswissenschaften an der Philosophischen Fakultät der Universität Zürich |  | 2010-02-01 | 2010-02-01 |
