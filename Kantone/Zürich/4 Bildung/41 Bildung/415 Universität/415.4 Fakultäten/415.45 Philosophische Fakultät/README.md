@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [415.455.1](415.455.1%20Rahmenordnung%20f%C3%BCr%20das%20Studium%20in%20den%20Bachelor-%20und%20Master-%20Studieng%C3%A4ngen%E2%80%A6%20%28RVO%20PhF%29.md) | Rahmenordnung für das Studium in den Bachelor- und Master- Studiengängen an der Philosophischen Fakultät der Universität Zürich | RVO PhF | 2006-09-01 | 2007-09-15 |
 | [415.455.51](415.455.51%20Verordnung%20%C3%BCber%20den%20universit%C3%A4ts%C3%BCbergreifenden%20Master-Studiengang%20%C2%ABFilmwissenschaft%C2%BB%E2%80%A6.md) | Verordnung über den universitätsübergreifenden Master-Studiengang «Filmwissenschaft» an der Philosophischen Fakultät der Universität Zürich |  | 2009-08-01 | 2009-08-01 |
 | [415.455.81](415.455.81%20Rahmenverordnung%20%C3%BCber%20den%20Joint%20Degree%20Master-Studiengang%20%C2%ABComparative%20and%20International%20Studies%C2%BB%20am%E2%80%A6.md) | Rahmenverordnung über den Joint Degree Master-Studiengang «Comparative and International Studies» am Departement Geistes-, Sozial- und Staatswissenschaften der ETH Zürich und an der Philosophischen Fakultät der Universität Zürich |  | 2009-08-01 | 2009-08-01 |
+| [415.456.1](415.456.1%20Verordnung%20%C3%BCber%20den%20Studiengang%20%C2%ABLehrdiplom%20f%C3%BCr%20Maturit%C3%A4tsschulen%C2%BB%20an%20der%20Philosophischen%E2%80%A6%20%28RVO%20LfM%29.md) | Verordnung über den Studiengang «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich | RVO LfM | 2010-02-01 | 2010-02-01 |
 | [415.458](415.458%20Habilitationsordnung%20der%20Philosophischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28HabilO%20PhF%29.md) | Habilitationsordnung der Philosophischen Fakultät der Universität Zürich | HabilO PhF | 2003-01-01 | 2003-01-01 |
