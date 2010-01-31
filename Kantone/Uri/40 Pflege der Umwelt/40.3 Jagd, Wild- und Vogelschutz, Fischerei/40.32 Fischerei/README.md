@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [40.3211](40.3211%20Verordnung%20%C3%BCber%20die%20Fischerei.md) | Verordnung über die Fischerei |  | 1999-03-01 | 1999-03-01 |
+| [40.3211](40.3211%20Verordnung%20%C3%BCber%20die%20Fischerei.md) | Verordnung über die Fischerei |  | 1999-03-01 | 2010-02-01 |
 | [40.3215](40.3215%20Fischereireglement.md) | Fischereireglement |  | 2001-01-01 | 2010-01-01 |
 | [40.3231](40.3231%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
 | [40.3233](40.3233%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2003-08-01 | 2009-01-01 |
