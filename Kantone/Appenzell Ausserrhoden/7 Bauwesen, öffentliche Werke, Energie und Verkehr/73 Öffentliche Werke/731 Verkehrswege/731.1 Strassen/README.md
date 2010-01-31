@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [731.11](731.11%20Gesetz%20%C3%BCber%20die%20Staatsstrassen%20%28StrG%29.md) | Gesetz über die Staatsstrassen | StrG | 1985-04-28 | 1985-04-28 |
+| [731.11](731.11%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 1985-04-28 | 2010-02-01 |
 | [731.111](731.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staatsstrassen%20%28StrV%29.md) | Verordnung zum Gesetz vom 30. April 1972 über die Staatsstrassen | StrV | 1973-02-26 | 1973-02-26 |
 | [731.111.2](731.111.2%20Verzeichnis%20der%20Staatsstrassen.md) | Verzeichnis der Staatsstrassen |  | 1993-08-17 | 1993-08-17 |
 | [731.112](731.112%20Geb%C3%BChrentarif%20zum%20Gesetz%20%C3%BCber%20die%20Staatsstrassen.md) | Gebührentarif zum Gesetz vom 30. April 1972 über die Staatsstrassen |  | 1997-01-01 | 1997-01-01 |
