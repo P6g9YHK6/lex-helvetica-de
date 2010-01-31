@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
 
 ## Erlasse
 
@@ -86,5 +86,6 @@
 | [790.480](790.480%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABKleinfegg%C2%BB%2C%20Pfeffingen.md) | Verordnung über das Naturschutzgebiet «Kleinfegg», Pfeffingen |  | 2010-01-01 | 2010-01-01 |
 | [790.481](790.481%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABEital-Summerholden%C2%BB%2C%20Tecknau%20und%20Wenslingen.md) | Verordnung über das Naturschutzgebiet «Eital-Summerholden», Tecknau und Wenslingen |  | 1997-03-01 | 2010-01-01 |
 | [790.482](790.482%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMartiswald%C2%BB%2C%20Roggenburg.md) | Verordnung über das Naturschutzgebiet «Martiswald», Roggenburg |  | 2010-01-01 | 2010-01-01 |
+| [790.483](790.483%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABStudenweid%C2%BB%2C%20Liedertswil.md) | Verordnung über das Naturschutzgebiet «Studenweid», Liedertswil |  | 2010-02-01 | 2010-02-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
