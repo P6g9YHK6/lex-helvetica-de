@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [946.231.12](946.231.12%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Republik%20Kongo.md) | Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo |  | 2005-06-23 | 2009-03-26 ([AS 2009 1177](https://fedlex.data.admin.ch/eli/oc/2009/193)) |
 | [946.231.127.6](946.231.127.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Volksrepublik%20Korea%20%282006%29.md) | Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea |  | 2006-10-26 | 2009-07-30 ([AS 2009 3857](https://fedlex.data.admin.ch/eli/oc/2009/479)) |
 | [946.231.13](946.231.13%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire |  | 2005-01-20 | 2007-01-30 ([AS 2007 233](https://fedlex.data.admin.ch/eli/oc/2007/47)) |
+| [946.231.132.9](946.231.132.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Eritrea.md) | Verordnung vom 3. Februar 2010 über Massnahmen gegenüber Eritrea |  | 2010-02-04 | 2010-02-04 ([AS 2010 559](https://fedlex.data.admin.ch/eli/oc/2010/79)) |
 | [946.231.138.1](946.231.138.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Guinea%20%282009%29.md) | Verordnung vom 16. Dezember 2009 über Massnahmen gegenüber Guinea |  | 2009-12-17 | 2009-12-17 ([AS 2009 6863](https://fedlex.data.admin.ch/eli/oc/2009/841)) |
 | [946.231.143.6](946.231.143.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Islamischen%20Republik%20Iran%20%282007%29.md) | Verordnung vom 14. Februar 2007 über Massnahmen gegenüber der Islamischen Republik Iran |  | 2007-02-15 | 2008-08-28 ([AS 2008 4101](https://fedlex.data.admin.ch/eli/oc/2008/574)) |
 | [946.231.148.9](946.231.148.9%20Verordnung%20%C3%BCber%20Massnahmen%20betreffend%20Libanon.md) | Verordnung vom 1. November 2006 über Massnahmen betreffend Libanon |  | 2006-11-02 | 2006-11-02 ([AS 2006 4299](https://fedlex.data.admin.ch/eli/oc/2006/659)) |
