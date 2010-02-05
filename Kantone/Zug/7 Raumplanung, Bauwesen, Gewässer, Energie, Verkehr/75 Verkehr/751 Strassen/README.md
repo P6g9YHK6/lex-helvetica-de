@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [751.312](751.312%20Einf%C3%BChrungsverordnung%20zur%20Verordnung%20des%20Bundes%20%C3%BCber%20die%20Personenbef%C3%B6rderung.md) | Einführungsverordnung zur Verordnung des Bundes über die Personenbeförderung |  | 1999-09-01 | 2010-01-01 ([ZG 30/103](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/671/pdf_file)) |
 | [751.314](751.314%20Kantonsratsbeschluss%20betreffend%20Festlegung%20der%20Bahnhaltestellen%20und%20der%20Knotenpunkte%E2%80%A6.md) | Kantonsratsbeschluss betreffend Festlegung der Bahnhaltestellen und der Knotenpunkte des öffentlichen Verkehrs |  | 2007-12-09 | 2008-08-15 |
 | [751.315](751.315%20Kantonsratsbeschluss%20betreffend%20Beteiligung%20des%20Kantons%20und%20der%20Gemeinden%20am%20Aktienkapital%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beteiligung des Kantons und der Gemeinden am Aktienkapital der Zugerland Verkehrsbetriebe AG |  | 1990-05-31 | 1990-05-31 |
+| [751.32](751.32%20Kantonsratsbeschluss%20betreffend%20die%20Vorfinanzierung%20von%20Bahnprojekten.md) | Kantonsratsbeschluss betreffend die Vorfinanzierung von Bahnprojekten |  | 2010-02-06 | 2010-02-06 |
