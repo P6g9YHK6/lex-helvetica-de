@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [153.2](153.2%20Verordnung%20betreffend%20die%20Organisation%20und%20die%20Zust%C3%A4ndigkeiten%E2%80%A6%20%28Organisationsverordnung%2C%20OV%29.md) | Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug | Organisationsverordnung, OV | 2006-01-01 | 2009-08-01 |
 | [153.21](153.21%20Regierungsratsbeschluss%20betreffend%20Direktionswechsel%20von%20Kommissionen%2C%20anderen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes |  | 1999-03-16 | 2010-01-23 ([ZG 30/93](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/563/pdf_file)) |
 | [153.3](153.3%20Delegationsverordnung%20%28DelV%29.md) | Delegationsverordnung | DelV | 2006-01-01 | 2009-07-01 |
-| [153.4](153.4%20Verordnung%20%C3%BCber%20die%20Schwerpunktgesch%C3%A4fte%20des%20Regierungsrates%20und%20%C3%BCber%20die%20Jahresziele%E2%80%A6.md) | Verordnung über die Schwerpunktgeschäfte des Regierungsrates und über die Jahresziele der Direktionen |  | 2006-01-07 | 2007-09-29 |
 | [153.5](153.5%20Kantonsratsbeschluss%20betreffend%20Textverarbeitung%20und%20B%C3%BCroautomation%20in%20der%20kantonalen%20Verwaltung.md) | Kantonsratsbeschluss betreffend Textverarbeitung und Büroautomation in der kantonalen Verwaltung |  | 1988-09-01 | 1988-09-01 ([ZG 23/63](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1959/pdf_file)) |
 | [153.53](153.53%20Informatikverordnung%20%28ITV%29.md) | Informatikverordnung | ITV | 2004-07-01 | 2004-07-01 |
 | [153.63](153.63%20Verordnung%20%C3%BCber%20die%20Erprobung%20der%20Verwaltungsf%C3%BChrung%20mit%20Leistungsauftrag%20und%20Globalbudget%20%C2%ABPragma%C2%BB.md) | Verordnung über die Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget «Pragma» |  | 2005-01-01 | 2009-05-09 |
