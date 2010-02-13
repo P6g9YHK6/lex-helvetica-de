@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [446.110](446.110%20Ordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20an%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Ordnung für die Bachelor- und Masterstudiengänge an der Theologischen Fakultät der Universität Basel |  | 2004-05-27 | 2009-08-01 |
+| [446.110](446.110%20Ordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20an%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Ordnung für die Bachelor- und Masterstudiengänge an der Theologischen Fakultät der Universität Basel |  | 2004-05-27 | 2010-02-14 |
 | [446.120](446.120%20Ordnung%20f%C3%BCr%20das%20Masterstudium%20Religion%20%E2%80%93%20Wirtschaft%20%E2%80%93%20Politik%20an%20der%20Theologischen%20Fakult%C3%A4t%E2%80%A6.md) | Ordnung für das Masterstudium Religion – Wirtschaft – Politik an der Theologischen Fakultät der Universität Basel |  | 2004-05-27 | 2009-08-01 |
 | [446.140](446.140%20Ordnung%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel%20f%C3%BCr%20ein%20sechssemestriges%E2%80%A6%20%28Peritia%20theologiae%29.md) | Ordnung der Theologischen Fakultät der Universität Basel für ein sechssemestriges Zertifikatsstudium der Theologie (Peritia theologiae) |  | 1995-10-01 | 1995-10-01 |
 | [446.160](446.160%20Ordnung%20der%20Theologischen%20Fakult%C3%A4t%20Basel%20%C3%BCber%20die%20Erwerbung%20des%20Doktorgrades.md) | Ordnung der Theologischen Fakultät Basel über die Erwerbung des Doktorgrades |  | 1995-01-01 | 1995-01-01 |
