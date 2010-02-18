@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [351.115](351.115%20Heilmittel-%20und%20Bet%C3%A4ubungsmittelverordnung%20%28HBV%29.md) | Heilmittel- und Betäubungsmittelverordnung | HBV | 2010-01-01 | 2010-01-01 |
+| [351.115](351.115%20Heilmittel-%20und%20Bet%C3%A4ubungsmittelverordnung%20%28HBV%29.md) | Heilmittel- und Betäubungsmittelverordnung | HBV | 2010-01-01 | 2010-02-19 |
