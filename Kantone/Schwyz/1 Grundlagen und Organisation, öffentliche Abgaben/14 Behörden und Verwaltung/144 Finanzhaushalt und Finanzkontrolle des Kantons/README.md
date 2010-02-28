@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [144.110](144.110%20Gesetz%20%C3%BCber%20den%20kantonalen%20Finanzhaushalt%20%28FHG%29.md) | Gesetz über den kantonalen Finanzhaushalt | FHG | 2004-06-16 | 2004-06-16 |
-| [144.111](144.111%20Verordnung%20%C3%BCber%20den%20kantonalen%20Finanzhaushalt%20%28FHV%29.md) | Verordnung über den kantonalen Finanzhaushalt | FHV | 1987-01-01 | 2007-07-01 |
+| [144.111](144.111%20Verordnung%20%C3%BCber%20den%20kantonalen%20Finanzhaushalt%20%28FHV%29.md) | Verordnung über den kantonalen Finanzhaushalt | FHV | 1987-01-01 | 2010-03-01 |
