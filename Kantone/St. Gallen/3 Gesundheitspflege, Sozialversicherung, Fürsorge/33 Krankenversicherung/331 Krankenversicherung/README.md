@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 72](https://img.shields.io/badge/Erlasse-72-A3261F)
+![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
 
 ## Erlasse
 
@@ -80,3 +80,4 @@
 | [331.564](331.564%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20betreffend%20Impfungen%20von%20Schulkindern.md) | Regierungsbeschluss über den Vertrag betreffend Impfungen von Schulkindern |  | 2009-01-01 | 2009-01-01 |
 | [331.565](331.565%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20mit%20der%20Assura%20betreffend%20Impfungen%20von%20Schulkindern.md) | Regierungsbeschluss über den Vertrag mit der Assura betreffend Impfungen von Schulkindern |  | 2009-11-03 | 2009-11-03 |
 | [331.566](331.566%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20zwischen%20der%20Klinik%20Marienfried%2C%20Niederuzwil%2C%20und%20sant%C3%A9suisse%20%E2%80%A6.md) | Regierungsbeschluss über den Vertrag zwischen der Klinik Marienfried, Niederuzwil, und santésuisse - Die Schweizer Krankenversicherer betreffend stationäre Behandlungen auf der allgemeinen Abteilung |  | 2009-01-01 | 2009-01-01 |
+| [331.567](331.567%20Regierungsbeschluss%20%C3%BCber%20den%20Tarifvertrag%20zwischen%20der%20Krebsliga%20St.Gallen-Appenzell%20und%20sant%C3%A9suisse%E2%80%A6.md) | Regierungsbeschluss über den Tarifvertrag zwischen der Krebsliga St.Gallen-Appenzell und santésuisse - Die Schweizer Krankenversicherer betreffend Vergütungspauschale im Rahmen des Mammografie-Screening-Programms |  | 2010-03-01 | 2010-03-01 |
