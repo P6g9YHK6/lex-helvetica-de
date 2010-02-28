@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [221.100](221.100%20Zivilrechtspflegegesetz%20%28Zivilprozessordnung%2C%20ZPO%29.md) | Zivilrechtspflegegesetz | Zivilprozessordnung, ZPO | 2006-01-01 | 2009-01-01 |
+| [221.100](221.100%20Zivilrechtspflegegesetz%20%28Zivilprozessordnung%2C%20ZPO%29.md) | Zivilrechtspflegegesetz | Zivilprozessordnung, ZPO | 2006-01-01 | 2010-03-01 |
 | [221.113](221.113%20%C3%9Cbergangsverordnung%20%C3%BCber%20die%20Umsetzung%20des%20Bundesgesetzes%20%C3%BCber%20internationale%20Kindesentf%C3%BChrung%E2%80%A6.md) | Übergangsverordnung über die Umsetzung des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen |  | 2009-07-01 | 2009-07-01 |
 | [221.115](221.115%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20Aufhebung%20der%20Sicherungsbeschlagnahme%20von%20Luftfahrzeugen.md) | Verordnung über das Verfahren zur Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen |  | 1988-01-01 | 1988-01-01 |
 | [221.121](221.121%20Reglement%20%C3%BCber%20die%20Abwesenheit%20der%20Anw%C3%A4lte.md) | Reglement über die Abwesenheit der Anwälte |  | 1988-01-01 | 1988-01-01 |
