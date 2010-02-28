@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [812.213.6](812.213.6%20Verordnung%20betreffend%20die%20Liste%20der%20verschreibungspflichtigen%20Medizinprodukte%20%28VLvM%29.md) | Verordnung vom 22. Juni 2006 betreffend die Liste der verschreibungspflichtigen Medizinprodukte (VLvM) | VLvM | 2006-10-01 | 2006-10-01 ([AS 2006 3679](https://fedlex.data.admin.ch/eli/oc/2006/560)) |
 | [812.214.11](812.214.11%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20den%20Erlass%20der%20Pharmakop%C3%B6e%E2%80%A6.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern |  | 2002-01-01 | 2010-01-01 ([AS 2009 4563](https://fedlex.data.admin.ch/eli/oc/2009/539)) |
 | [812.214.2](812.214.2%20Verordnung%20%C3%BCber%20klinische%20Versuche%20mit%20Heilmitteln%20%28VKlin%29.md) | Verordnung vom 17. Oktober 2001 über klinische Versuche mit Heilmitteln (VKlin) | VKlin | 2002-01-01 | 2008-01-01 ([AS 2007 5651](https://fedlex.data.admin.ch/eli/oc/2007/778)) |
-| [812.214.5](812.214.5%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Schweizerischen%20Heilmittelinstituts%20%28Heilmittel-Geb%C3%BChrenverordnung%29%20%282006%29.md) | Verordnung vom 22. Juni 2006 über die Gebühren des Schweizerischen Heilmittelinstituts (Heilmittel-Gebührenverordnung) |  | 2006-10-01 | 2007-07-01 ([AS 2007 2041](https://fedlex.data.admin.ch/eli/oc/2007/285)) |
+| [812.214.5](812.214.5%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Schweizerischen%20Heilmittelinstituts%20%28Heilmittel-Geb%C3%BChrenverordnung%29%20%282006%29.md) | Verordnung vom 22. Juni 2006 über die Gebühren des Schweizerischen Heilmittelinstituts (Heilmittel-Gebührenverordnung) |  | 2006-10-01 | 2010-03-01 ([AS 2010 459](https://fedlex.data.admin.ch/eli/oc/2010/61)) |
 | [812.215.4](812.215.4%20Verordnung%20%C3%BCber%20das%20Personal%20des%20Schweizerischen%20Heilmittelinstituts%20%282001%29.md) | Verordnung vom 28. September 2001 über das Personal des Schweizerischen Heilmittelinstituts |  | 2002-01-01 | 2008-07-01 ([AS 2008 1919](https://fedlex.data.admin.ch/eli/oc/2008/283)) |
 | [812.216](812.216%20Organisationsverordnung%20f%C3%BCr%20das%20Schweizerische%20Heilmittelinstitut.md) | Organisationsverordnung vom 28. September 2001 für das Schweizerische Heilmittelinstitut |  | 2002-01-01 | 2002-01-01 ([AS 2001 3025](https://fedlex.data.admin.ch/eli/oc/2001/445)) |
+| [812.216.2](812.216.2%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20die%20vereinfachte%E2%80%A6%20%28Allergenverordnung%2C%20AllergV%29.md) | Verordnung vom 11. Dezember 2009 des Schweizerischen Heilmittelinstituts über die vereinfachte Zulassung von Allergenpräparaten (Allergenverordnung, AllergV) | AllergV | 2010-03-01 | 2010-03-01 ([AS 2010 459](https://fedlex.data.admin.ch/eli/oc/2010/61)) |
