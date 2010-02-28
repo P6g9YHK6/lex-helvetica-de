@@ -18,4 +18,4 @@
 | [142.400](142.400%20Ausf%C3%BChrungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Zwangsmassnahmen%E2%80%A6%20%28VEGBGZ%29.md) | Ausführungsverordnung zum Einführungsgesetz zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht | VEGBGZ | 1997-07-15 | 1997-07-15 |
 | [143.100](143.100%20Reglement%20betreffend%20die%20Ausfertigung%20von%20Heimatscheinen.md) | Reglement betreffend die Ausfertigung von Heimatscheinen |  | 1996-03-06 | 1996-03-06 |
 | [143.102](143.102%20Beschluss%20betreffend%20den%20Ausweis%20zum%20Bezug%20von%20Einheimischbilletten.md) | Beschluss betreffend den Ausweis zum Bezug von Einheimischbilletten |  | 1994-12-01 | 1994-12-01 |
-| [143.300](143.300%20Anwendungsverordnung%20%C3%BCber%20die%20Ausweisschriften.md) | Anwendungsverordnung über die Ausweisschriften |  | 2003-01-01 | 2003-01-01 |
+| [143.300](143.300%20Anwendungsverordnung%20%C3%BCber%20die%20Ausweisschriften.md) | Anwendungsverordnung über die Ausweisschriften |  | 2003-01-01 | 2010-03-01 |
