@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [113.111](113.111%20Kantonale%20Ausweisverordnung%20%28KAV%29.md) | Kantonale Ausweisverordnung | KAV | 2004-01-01 | 2008-07-01 |
+| [113.111](113.111%20Kantonale%20Ausweisverordnung%20%28KAV%29.md) | Kantonale Ausweisverordnung | KAV | 2004-01-01 | 2010-03-01 |
