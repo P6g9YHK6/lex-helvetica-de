@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [165.100](165.100%20Gesetz%20%C3%BCber%20die%20Grundz%C3%BCge%20des%20Personalrechts%20%28Personalgesetz%2C%20PersG%29.md) | Gesetz über die Grundzüge des Personalrechts | Personalgesetz, PersG | 2005-08-01 | 2009-01-01 |
+| [165.100](165.100%20Gesetz%20%C3%BCber%20die%20Grundz%C3%BCge%20des%20Personalrechts%20%28Personalgesetz%2C%20PersG%29.md) | Gesetz über die Grundzüge des Personalrechts | Personalgesetz, PersG | 2005-08-01 | 2010-03-01 ([AG 2010 Seiten 12-19](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/345/pdf_file)) |
 | [165.111](165.111%20Personal-%20und%20Lohnverordnung%20%28PLV%29.md) | Personal- und Lohnverordnung | PLV | 2006-01-01 | 2009-09-01 |
 | [165.130](165.130%20Dekret%20%C3%BCber%20die%20L%C3%B6hne%20des%20kantonalen%20Personals%20%28Lohndekret%29.md) | Dekret über die Löhne des kantonalen Personals | Lohndekret | 2005-08-01 | 2009-07-01 |
 | [165.131](165.131%20Verordnung%20zum%20Einreihungsplan.md) | Verordnung zum Einreihungsplan |  | 2006-01-01 | 2008-01-01 |
