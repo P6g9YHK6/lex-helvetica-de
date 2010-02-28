@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Erlasse
 
@@ -45,6 +45,7 @@
 | [268d](268d%20Grossratsbeschluss%20%C3%BCber%20die%20Organisation%20des%20Amtsgerichts%20Willisau.md) | Grossratsbeschluss über die Organisation des Amtsgerichts Willisau |  | 2000-07-01 | 2000-07-01 |
 | [268e](268e%20Grossratsbeschluss%20%C3%BCber%20die%20Organisation%20des%20Amtsgerichts%20Entlebuch.md) | Grossratsbeschluss über die Organisation des Amtsgerichts Entlebuch |  | 2000-07-01 | 2000-07-01 |
 | [268f](268f%20Grossratsbeschluss%20%C3%BCber%20den%20Beginn%20der%20Amtsdauer%20an%20den%20Amtsgerichten.md) | Grossratsbeschluss über den Beginn der Amtsdauer an den Amtsgerichten |  | 1997-07-01 | 1997-07-01 |
+| [26c](26c%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20Informatikmitteln%20am%20Arbeitsplatz.md) | Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz |  | 2010-03-01 | 2010-03-01 |
 | [270a](270a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Pfaffnau%20und%20Roggliswil%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Pfaffnau und Roggliswil zu einem Friedensrichterkreis |  | 2000-07-01 | 2000-07-01 |
 | [271a](271a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Rickenbach%20und%20Pfeffikon%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Rickenbach und Pfeffikon zu einem Friedensrichterkreis |  | 2004-07-01 | 2004-07-01 |
 | [271d](271d%20Kantonsratsbeschluss%20%C3%BCber%20die%20Aufteilung%20der%20Friedensrichterkreise%20Aesch%20und%20R%C3%B6merswil%E2%80%A6.md) | Kantonsratsbeschluss über die Aufteilung der Friedensrichterkreise Aesch und Römerswil und über die Vereinigung der Gemeinden Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum Friedensrichterkreis Hitzkirch |  | 2004-07-01 | 2008-07-01 |
