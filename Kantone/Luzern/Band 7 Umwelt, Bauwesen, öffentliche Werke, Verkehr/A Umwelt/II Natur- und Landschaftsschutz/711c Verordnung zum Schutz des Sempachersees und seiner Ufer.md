@@ -3,24 +3,24 @@ canton: "LU"
 nr: "711c"
 title: "Verordnung zum Schutz des Sempachersees und seiner Ufer"
 link: "https://srl.lu.ch/app/de/texts_of_law/711c"
-version_date: "2010-01-01"
+version_date: "2010-03-01"
 type: "Verordnung"
 adopted: "2003-02-14"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Nr. 711c Verordnung zum Schutz des Sempachersees und seiner Ufer 
+## Nr. 711c Verordnung zum Schutz des Sempachersees und seiner Ufer 
 
-## vom 14. Februar 2003* (Stand 1. Januar 2010)
+## vom 14. Februar 2003* (Stand 1. März 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_14_februar_2003_stand_1_januar_2010-1], auf Antrag des Wirtschaftsdepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_14_februar_2003_stand_1_märz_2010-1] , auf Antrag des Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_14_februar_2003_stand_1_januar_2010-1]: SRL Nr. 709a
+[^vom_14_februar_2003_stand_1_märz_2010-1]: SRL Nr. 709a
 
 ## I. Allgemeine Bestimmungen
 
@@ -32,20 +32,24 @@ Zweck Die Verordnung bezweckt a. die See- und Uferlandschaft des Sempachersees a
 
 2
 
-f. Landschaftsschutzzone und g. Erholungszone.
+g. Erholungszone.
 
-### § 3 <a id="art-3"></a>
+### [^zur_einsicht-1] zur Einsicht
+
+[^zur_einsicht-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 3, 4, 14, 15, 17, 18 und 20 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
+
+#### § 3 <a id="art-3"></a>
 
 Pläne
 
-<sup>1</sup> Die Zonen sind in den Schutzplänen Nord und Süd 1:5000 vom 14. Februar 2003 eingezeichnet. Die Schutzpläne sind Bestandteil dieser Verordnung.
+<sup>1</sup> Die Zonen sind im Schutzplan Nord 1:5000 vom 14. Februar 2003, mit Planänderung 1:2000 im Bereich Seehäusern vom 23. Februar 2010, und im Schutzplan Süd 1:5000 vom 14. Februar 2003 eingezeichnet. Die Schutzpläne sind Bestandteil dieser Verordnung.[^art_3-1]
 
-<sup>2</sup> Die Pläne liegen in den Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon, Sempach und Sursee und in der Dienststelle Landwirtschaft und Wald[^art_3-1] zur Einsicht auf.[^art_3-2]
+<sup>2</sup> Die Pläne liegen in den Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon, Sempach und Sursee und in der Dienststelle Landwirtschaft und Wald auf.[^art_3-2]
 
-[^art_3-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 3, 4, 14, 15, 17, 18 und 20 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
+[^art_3-1]: Fassung gemäss Änderung vom 23. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 37).
 [^art_3-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-### § 4 <a id="art-4"></a>
+#### § 4 <a id="art-4"></a>
 
 Markierung Die Ruhezonen für Wasservögel und die Reservatzone werden durch die Dienststelle Landwirtschaft und Wald markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei nicht behindert wird.
 
@@ -59,7 +63,7 @@ Wasserzone
 
 <sup>1</sup> Die Wasserzone umfasst die gesamte Wasserfläche des Sees.
 
-<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 30. Januar 1979[^art_5-1].
+<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 30. Januar 1979[^art_5-1] .
 
 <sup>3</sup> Es ist verboten, Gebiete mit Wasservegetation, wie Schilf, Binsen und Seerosen, zu befahren, diese Vegetation zu entfernen oder sonst wie zu zerstören.
 
@@ -129,17 +133,17 @@ Landschaftsschutzzone
 
 <sup>1</sup> Die Landschaftsschutzzone umfasst einen bis maximal 500 m breiten Grüngürtel um den See.
 
-<sup>2</sup> In der Landschaftsschutzzone ist der Gesamtcharakter der Seelandschaft zu wahren. Die ortstypischen Landschaftselemente wie Wiesen, Gräben, Hecken, Einzelbäume, Obstgärten, Bach- und Feldgehölze sollen in ihrer natürlichen Eigenart so weit wie möglich erhalten und gefördert werden. Die übrigen Funktionen der Landwirtschaftszone nach Artikel 16 des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979<sup>5</sup> bleiben erhalten.
+<sup>2</sup> In der Landschaftsschutzzone ist der Gesamtcharakter der Seelandschaft zu wahren. Die ortstypischen Landschaftselemente wie Wiesen, Gräben, Hecken, Einzelbäume, Obstgärten, Bach- und Feldgehölze sollen in ihrer natürlichen Eigenart so weit wie möglich erhalten und gefördert werden. Die übrigen Funktionen der Landwirtschaftszone nach Artikel 16 des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979<sup>6</sup> bleiben erhalten.
 
-<sup>3</sup> Zulässig sind zonenkonforme Bauten und Anlagen im Sinn von Artikel 16a Absätze 1 und 2 RPG. Innere Aufstockungen im Bereich der Tierhaltung gemäss Artikel 36 der Raumplanungsverordnung vom 28. Juni 2000<sup>6</sup> sind nur zulässig, wenn die Bewirtschaftungsvorschriften der Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft vom 24. September 2002<sup>7</sup> eingehalten sind.
+<sup>3</sup> Zulässig sind zonenkonforme Bauten und Anlagen im Sinn von Artikel 16a Absätze 1 und 2 RPG. Innere Aufstockungen im Bereich der Tierhaltung gemäss Artikel 36 der Raumplanungsverordnung vom 28. Juni 2000 <sup>7</sup> sind nur zulässig, wenn die Bewirtschaftungsvorschriften der Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft vom 24. September 2002<sup>8</sup>  eingehalten sind.
 
 <sup>4</sup> Bauten und Anlagen haben sich gut in die bauliche und landschaftliche Umgebung einzugliedern. Sie sind verboten, wenn sie durch ihre Grösse, Proportion, Gestaltung, Form oder Farbe die See- oder Kulturlandschaft beeinträchtigen oder wenn sie erhebliche ökologische Störungen verursachen. Der Mindestabstand von Bauten und Anlagen zur Wasserzone beträgt 50 m, gemessen ab Grenze gemäss Grundbuchplan.
 
-<sup>5</sup> <sup>SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
+<sup>6</sup> <sup>SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
 
-<sup>6</sup> <sup>SR 700.1</sup>
+<sup>7</sup> <sup>SR 700.1</sup>
 
-<sup>7</sup> <sup>SRL Nr. 703a</sup>
+<sup>8</sup> <sup>SRL Nr. 703a</sup>
 
 #### § 13 <a id="art-13"></a>
 
@@ -203,7 +207,7 @@ x: in der entsprechenden Zone verboten
 
 \* Für bestehende Bauten und Anlagen gelten neben dieser Verordnung die bundesrechtlichen Bestimmungen zur Bestandesgarantie (Art. 24c Raumplanungsgesetz, SR 700; Art. 41–43 Raumplanungsverordnung, SR 700.1). Wenn Bauten und Anlagen den Sempachersee in Anspruch nehmen, ist zudem das kantonale Wasserbaugesetz (SRL Nr. 760) zu beachten. 1)<sup>Zulässig sind Einrichtungen für den Privatgebrauch ausserhalb des Uferbereichs (§ 11 Absatz 4).</sup> 2)<sup>Erlaubt sind Ausnahmen für Pflegearbeiten und für die Aufsicht sowie das Betreten entlang des</sup> Zällmoosweges bei gefrorenem Boden oder Schnee. 3)<sup>Seeanstösserinnen und Seeanstössern ist der Zugang zu den eigenen Bauten und Anlagen jederzeit</sup> gestattet. 4)<sup>Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Landwirtschaft und Wald.</sup> 5)<sup>zulässig ausserhalb des unmittelbaren Uferbereichs</sup>
 
-[^art_14-1]: Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt die Dienststelle Landwirtschaft und Wald. Im Wald ist die Revierförsterin oder der Revierförster zuständig9. 
+[^art_14-1]: Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt die Dienststelle Landwirtschaft und Wald. Im Wald ist die Revierförsterin oder der Revierförster zuständig . 
 [^art_14-2]: Für Ufergehölze oder andere Pflanzungen sind einheimische, standortgerechte Baum- und Straucharten zu verwenden. 
 
 #### § 15 <a id="art-15"></a>
