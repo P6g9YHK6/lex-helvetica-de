@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [29](29%20Gesetz%20%C3%BCber%20die%20Geoinformation%20und%20die%20amtliche%20Vermessung%20%28Geoinformationsgesetz%2C%20GIG%29.md) | Gesetz über die Geoinformation und die amtliche Vermessung | Geoinformationsgesetz, GIG | 2006-07-01 | 2008-01-01 ([LU 2007-22](https://srl.lu.ch/api/de/change_documents/file_dictionaries/797/pdf_file)) |
 | [25a](25a%20Verordnung%20zum%20Registergesetz%20%28Registerverordnung%29.md) | Verordnung zum Registergesetz | Registerverordnung | 2010-01-01 | 2010-01-01 ([LU 2009-96](https://srl.lu.ch/api/de/change_documents/file_dictionaries/583/pdf_file)) |
 | [26a](26a%20Informatikverordnung.md) | Informatikverordnung |  | 2008-08-01 | 2010-01-01 ([LU 2009-73](https://srl.lu.ch/api/de/change_documents/file_dictionaries/560/pdf_file)) |
+| [26b](26b%20Verordnung%20%C3%BCber%20die%20Informatiksicherheit%20und%20%C3%BCber%20die%20Nutzung%E2%80%A6%20%28Informatiksicherheitsverordnung%29.md) | Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln | Informatiksicherheitsverordnung | 2010-03-01 | 2010-03-01 ([LU 2010-7](https://srl.lu.ch/api/de/change_documents/file_dictionaries/398/pdf_file)) |
 | [28a](28a%20Statistikgesetz.md) | Statistikgesetz |  | 2006-07-01 | 2009-08-01 ([LU 2009-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/547/pdf_file)) |
 | [28b](28b%20Statistikverordnung.md) | Statistikverordnung |  | 2008-01-01 | 2010-01-01 ([LU 2009-73](https://srl.lu.ch/api/de/change_documents/file_dictionaries/560/pdf_file)) |
 | [28c](28c%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20individuelle%20statistische%20Dienstleistungen%E2%80%A6%20%28Geb%C3%BChrenverordnung%20Lustat%29.md) | Verordnung über die Gebühren für individuelle statistische Dienstleistungen von Lustat Statistik Luzern | Gebührenverordnung Lustat | 2008-01-01 | 2008-01-01 ([LU 2007-90](https://srl.lu.ch/api/de/change_documents/file_dictionaries/863/pdf_file)) |
