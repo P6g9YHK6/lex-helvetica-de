@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [141.100](141.100%20B%C3%BCrgerrechtsgesetz.md) | Bürgerrechtsgesetz |  | 2004-09-01 | 2007-01-01 |
-| [141.111](141.111%20Verordnung%20zum%20B%C3%BCrgerrechtsgesetz.md) | Verordnung zum Bürgerrechtsgesetz |  | 2005-07-01 | 2007-01-01 |
+| [141.111](141.111%20Verordnung%20zum%20B%C3%BCrgerrechtsgesetz.md) | Verordnung zum Bürgerrechtsgesetz |  | 2005-07-01 | 2010-03-01 |
