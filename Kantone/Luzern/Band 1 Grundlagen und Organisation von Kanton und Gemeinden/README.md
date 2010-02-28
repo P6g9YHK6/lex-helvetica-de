@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
+![Erlasse: 92](https://img.shields.io/badge/Erlasse-92-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [A](A%20Kantonsverfassung/) | Kantonsverfassung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="A%20Kantonsverfassung/1%20Verfassung%20des%20Kantons%20Luzern%20%28KV%29.md">1</a> Verfassung des Kantons Luzern</details> |
-| [B](B%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/) | Bürgerrecht, Niederlassung, Aufenthalt | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="B%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/I%20B%C3%BCrgerrecht/">I</a> Bürgerrecht (2)<br>📂 <a href="B%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/II%20Niederlassung%20und%20Aufenthalt/">II</a> Niederlassung und Aufenthalt (4)</details> |
+| [B](B%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/) | Bürgerrecht, Niederlassung, Aufenthalt | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="B%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/I%20B%C3%BCrgerrecht/">I</a> Bürgerrecht (2)<br>📂 <a href="B%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/II%20Niederlassung%20und%20Aufenthalt/">II</a> Niederlassung und Aufenthalt (5)</details> |
 | [C](C%20Volksrechte/) | Volksrechte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="C%20Volksrechte/I%20Wahlen%20und%20Abstimmungen%2C%20Volksbegehren/">I</a> Wahlen und Abstimmungen, Volksbegehren (2)</details> |
 | [D](D%20Zusammenarbeit%20mit%20anderen%20Kantonen/) | Zusammenarbeit mit anderen Kantonen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="D%20Zusammenarbeit%20mit%20anderen%20Kantonen/15%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%20%28Rahmenvereinbarung%2C%20IRV%29.md">15</a> Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich</details> |
 | [E](E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/) | Kantonale Behörden, Verwaltung und Verwaltungsrechtspflege | <details><summary>63 Erlasse, Inhalt anzeigen</summary>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/I%20Allgemeines/">I</a> Allgemeines (20)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/II%20Kantonsrat/">II</a> Kantonsrat (2)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/III%20Regierungsrat%20und%20Verwaltung/">III</a> Regierungsrat und Verwaltung (6)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/IV%20Verwaltungsrechtspflege/">IV</a> Verwaltungsrechtspflege (1)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/V%20Arbeitsverh%C3%A4ltnis/">V</a> Arbeitsverhältnis (10)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/VI%20Besoldungen%20und%20Entsch%C3%A4digungen/">VI</a> Besoldungen und Entschädigungen (11)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/VII%20Pensionsordnungen%20und%20Versicherungen/">VII</a> Pensionsordnungen und Versicherungen (13)</details> |
