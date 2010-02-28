@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [154.21](154.21%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Kantonsverwaltung%20%28Geb%C3%BChrenverordnung%3B%20GebV%29.md) | Verordnung über die Gebühren der Kantonsverwaltung | Gebührenverordnung; GebV | 2006-11-01 | 2010-01-01 |
+| [154.21](154.21%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Kantonsverwaltung%20%28Geb%C3%BChrenverordnung%3B%20GebV%29.md) | Verordnung über die Gebühren der Kantonsverwaltung | Gebührenverordnung; GebV | 2006-11-01 | 2010-03-01 |
 | [154.216](154.216%20Verordnung%20%282%29%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Justiz-%2C%20Gemeinde-%20und%20Kirchendirektion%20%28Zust%C3%A4ndigkeitsbereich%E2%80%A6.md) | Verordnung (2) über die Gebühren der Justiz-, Gemeinde- und Kirchendirektion (Zuständigkeitsbereich der vormaligen Kirchendirektion) |  | 1994-01-01 | 1994-01-01 |
