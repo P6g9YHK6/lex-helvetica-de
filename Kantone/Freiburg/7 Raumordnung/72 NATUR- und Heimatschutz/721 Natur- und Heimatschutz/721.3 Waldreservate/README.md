@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [721.3.11](721.3.11%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Iles%20de%20Villeneuve%20auf%20dem%20Gebiet%20der%20Gemeinde%20Villeneuve%20%E2%80%A6.md) | Verordnung über das Waldreservat Iles de Villeneuve auf dem Gebiet der Gemeinde Villeneuve --> 721.3.20 |  | 2010-03-02 | 2010-03-02 |
 | [721.3.12](721.3.12%20Beschluss%20%C3%BCber%20das%20Waldreservat%20Vanil%20du%20Paradis%20und%20Vanil%20de%20la%20Fay%C3%A8re%20auf%20dem%20Gebiet%20der%20Gemeinde%E2%80%A6.md) | Beschluss über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens |  | 1996-07-01 | 2005-07-01 ([FR 2005_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2027/pdf_file)) |
 | [721.3.12](721.3.12%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Le%20Lap%C3%A9%20auf%20dem%20Gebiet%20der%20Gemeinde%20Charmey%20--%20721.3.21%20%282005%29.md) | Verordnung über das Waldreservat Le Lapé auf dem Gebiet der Gemeinde Charmey --> 721.3.21 |  | 2005-07-01 | 2005-07-01 |
 | [721.3.13](721.3.13%20Verordnung%20%C3%BCber%20das%20Waldreservat%20La%20Souche%20auf%20dem%20Gebiet%20der%20Gemeinde%20Arconciel.md) | Verordnung über das Waldreservat La Souche auf dem Gebiet der Gemeinde Arconciel |  | 2002-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
