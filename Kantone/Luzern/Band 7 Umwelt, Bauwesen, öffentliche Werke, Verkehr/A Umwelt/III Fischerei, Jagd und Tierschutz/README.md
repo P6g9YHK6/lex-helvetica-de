@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -19,7 +19,6 @@
 | [207](207%20Verordnung%20%C3%BCber%20die%20f%C3%BCrsorgerische%20Freiheitsentziehung%20%28VoFFE%29.md) | Verordnung über die fürsorgerische Freiheitsentziehung | VoFFE | 2004-01-01 | 2005-01-01 |
 | [209](209%20Gesetz%20%C3%BCber%20die%20Betreuung%20Erwachsener%20%28BetrG%29.md) | Gesetz über die Betreuung Erwachsener | BetrG | 2002-01-01 | 2008-01-01 |
 | [746](746%20Kaminfegertarif.md) | Kaminfegertarif |  | 1996-03-01 | 2009-03-01 |
-| [38c](38c%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20Informatikmitteln%20am%20Arbeitsplatz%20--%2026c.md) | Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz --> 26c |  | 2003-01-01 | 2003-01-01 |
 | [740b](740b%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20Dienstb%C3%BCchleins%20f%C3%BCr%20die%20Feuerwehren%20des%20Kantons%20Luzern.md) | Beschluss über die Einführung eines Dienstbüchleins für die Feuerwehren des Kantons Luzern |  | 1946-05-26 | 1946-05-26 |
 | [740c](740c%20Verordnung%20%C3%BCber%20die%20Einteilung%20der%20Kaminfegerkreise.md) | Verordnung über die Einteilung der Kaminfegerkreise |  | 2005-01-01 | 2010-01-01 |
 | [742a](742a%20Verordnung%20%C3%BCber%20feuerpolizeiliche%20Kontrollen%20in%20Hotels%2C%20Gasth%C3%A4usern%20und%20Pensionen.md) | Verordnung über feuerpolizeiliche Kontrollen in Hotels, Gasthäusern und Pensionen |  | 1978-01-01 | 2003-07-01 |
