@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -44,3 +44,4 @@
 | [0.362.380.028](0.362.380.028%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20des%20Beschlusses%202010-69-EU%E2%80%A6%20%282010%29.md) | Notenaustausch vom 10. März 2010 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Beschlusses 2010/69/EU zur Änderung der Entscheidung 2008/456/EG mit Durchführungsbestimmungen zum Aussengrenzenfonds (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-03-10 | 2010-03-10 ([AS 2010 1247](https://fedlex.data.admin.ch/eli/oc/2010/176)) |
 | [0.362.380.033](0.362.380.033%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%E2%80%A6%20%282008%29.md) | Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Entscheidung 2007/599/EG hinsichtlich der Annahme strategischer Leitlinien für den Aussengrenzenfonds (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-02-09 | 2010-03-20 ([AS 2010 3019](https://fedlex.data.admin.ch/eli/oc/2010/402)) |
 | [0.362.380.034](0.362.380.034%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%E2%80%A6%20%282008%29.md) | Notenaustausch vom 8. Juli 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Entscheidung 2008/456/EG mit Durchführungsbestimmungen zum Aussengrenzenfonds (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-02-09 | 2010-03-20 ([AS 2010 3021](https://fedlex.data.admin.ch/eli/oc/2010/403)) |
+| [0.362.380.035](0.362.380.035%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%E2%80%A6%20%282009%29.md) | Notenaustausch vom 19. August 2009 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Entscheidung der Kommission 2009/538/EG vom 10. Juli 2009 zur Änderung der Entscheidung 2008/456/EG zur Einrichtung des Aussengrenzenfonds (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-02-09 | 2010-03-20 ([AS 2010 3023](https://fedlex.data.admin.ch/eli/oc/2010/404)) |
