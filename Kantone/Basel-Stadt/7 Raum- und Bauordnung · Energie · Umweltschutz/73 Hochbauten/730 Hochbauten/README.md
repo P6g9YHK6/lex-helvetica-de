@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [730.100](730.100%20Bau-%20und%20Planungsgesetz%20%28BPG%29.md) | Bau- und Planungsgesetz | BPG | 2005-03-09 | 2009-03-01 |
+| [730.100](730.100%20Bau-%20und%20Planungsgesetz%20%28BPG%29.md) | Bau- und Planungsgesetz | BPG | 2005-03-09 | 2010-03-21 |
 | [730.110](730.110%20Bau-%20und%20Planungsverordnung%20%28BPV%29.md) | Bau- und Planungsverordnung | BPV | 2005-07-01 | 2009-09-01 |
 | [730.115](730.115%20Ausf%C3%BChrungsbestimmungen%20zur%20Bau-%20und%20Planungsverordnung%20%5B1%5D%20%28ABPV%29.md) | Ausführungsbestimmungen zur Bau- und Planungsverordnung [1] | ABPV | 2004-01-01 | 2009-05-01 |
 | [730.120](730.120%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Baubewilligungsbeh%C3%B6rden%20%28Baugeb%C3%BChrenverordnung%3B%20BauGebV%29.md) | Verordnung über die Gebühren der Baubewilligungsbehörden | Baugebührenverordnung; BauGebV | 2003-01-01 | 2006-12-14 |
