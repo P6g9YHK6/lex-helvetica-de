@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [RiE 750.100](RiE%20750.100%20Ordnung%20betreffend%20Strassen-%20und%20Kanalisationsbeitr%C3%A4ge%20sowie%E2%80%A6%20%28Strassen-%20und%20Kanalisationsordnung%29.md) | Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser | Strassen- und Kanalisationsordnung | 2009-01-01 | 2009-01-01 |
+| [RiE 750.110](RiE%20750.110%20Reglement%20betreffend%20Strassen-%20und%20Kanalisationsbeitr%C3%A4ge%20sowie%E2%80%A6%20%28Strassen-%20und%20Kanalisationsreglement%29.md) | Reglement betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser | Strassen- und Kanalisationsreglement | 2010-03-25 | 2010-03-25 |
