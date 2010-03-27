@@ -4,7 +4,7 @@ nr: "282"
 title: "Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen"
 short: "APV, AnwPV"
 link: "https://srl.lu.ch/app/de/texts_of_law/282"
-version_date: "2007-07-01"
+version_date: "2010-03-28"
 type: "Verordnung"
 adopted: "2002-05-16"
 in_force_since: "2002-06-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 282 Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen 
 
-## vom 16. Mai 2002* (Stand 1. Juli 2007)
+## vom 16. Mai 2002 * (Stand 28. März 2010)
 
 Das Obergericht des Kantons Luzern,
 
-gestützt auf die §§ 3 Absatz 4, 4, 19 und 20 des Gesetzes über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002[^vom_16_mai_2002_stand_1_juli_2007-1] ,
+gestützt auf die §§ 3 Absatz 4, 4, 19 und 20 des Gesetzes über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002[^vom_16_mai_2002_stand_28_märz_2010-1],
 
 beschliesst:
 
-[^vom_16_mai_2002_stand_1_juli_2007-1]: SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_16_mai_2002_stand_28_märz_2010-1]: SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Geltungsbereich und allgemeine Bestimmungen
 
@@ -31,15 +31,15 @@ Geltungsbereich Die Verordnung regelt a. das Anwaltspraktikum, b. die Anwaltspr�
 
 ### § 2 Zuständige Behörden <a id="art-2"></a>
 
-<sup>1</sup> Das Obergericht entscheidet über Gesuche um Zulassung zum Anwaltspraktikum, zur Anwaltsprüfung, zur Eignungsprüfung und zum Prüfungsgespräch.
+<sup>1</sup> Das Obergericht entscheidet über Gesuche um Zulassung zum Anwaltspraktikum, zur Anwaltsprüfung, zur Eignungsprüfung und zum Prüfungsgespräch. 2
 
-<sup>2</sup> Die Prüfungskommission führt die Anwaltsprüfung, die Eignungsprüfung und das Prüfungsgespräch durch. 2
+<sup>2</sup> Die Prüfungskommission führt die Anwaltsprüfung, die Eignungsprüfung und das Prüfungsgespräch durch.
 
 <sup>3</sup> Sie erteilt das Anwaltspatent.
 
 ### § 3 <a id="art-3"></a>
 
-Allgemeine Verfahrensvorschriften Soweit diese Verordnung oder übergeordnetes Recht keine besonderen Vorschriften enthält, findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_3-1]  sinngemäss Anwendung.
+Allgemeine Verfahrensvorschriften Soweit diese Verordnung oder übergeordnetes Recht keine besonderen Vorschriften enthält, findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_3-1] sinngemäss Anwendung.
 
 [^art_3-1]: SRL Nr. 40
 
@@ -79,7 +79,7 @@ Meldepflicht Die Praktikantinnen und Praktikanten haben dem Obergericht den Begi
 
 ### § 9 Praktikumsvertrag <a id="art-9"></a>
 
-<sup>1</sup> Für die bei Gerichten und anderen staatlichen Behörden auszubildenden Praktikantinnen und Praktikanten schliesst die Dienststelle Personal[^art_9-1]  schriftliche Verträge ab. In den Verträgen sind insbesondere die Arbeitszeit, die Probezeit, der Lohnanspruch, die Sozialzulagen, die Ferien, die Lohnfortzahlung und die Versicherungen zu regeln.
+<sup>1</sup> Für die bei Gerichten und anderen staatlichen Behörden auszubildenden Praktikantinnen und Praktikanten schliesst die Dienststelle Personal[^art_9-1] schriftliche Verträge ab. In den Verträgen sind insbesondere die Arbeitszeit, die Probezeit, der Lohnanspruch, die Sozialzulagen, die Ferien, die Lohnfortzahlung und die Versicherungen zu regeln.
 
 <sup>2</sup> Über die Höhe der Entschädigung und bei Bedarf über andere Bereiche des Praktikums erlässt das Obergericht separate Richtlinien.
 
@@ -113,19 +113,22 @@ Aktuariat Die Aktuarin oder der Aktuar übernehmen die Aufgaben, die das Präsid
 
 ### § 14 Prüfungstermine, Zulassung <a id="art-14"></a>
 
-<sup>1</sup> Die Anwaltsprüfung wird in der Regel zweimal pro Jahr durchgeführt. Die ordentlichen Termine sind im Frühling und im Herbst; sie werden im Luzerner Kantonsblatt publiziert.
+<sup>1</sup> Die Anwaltsprüfung wird in der Regel dreimal pro Jahr durchgeführt. Die Termine werden im Luzerner Kantonsblatt publiziert.[^art_14-1]
 
-<sup>2</sup> Gesuche um Zulassung zur Anwaltsprüfung sind dem Obergericht bis 1. Februar beziehungsweise 1. August einzureichen.
+<sup>2</sup> Gesuche um Zulassung zur Anwaltsprüfung sind dem Obergericht in der Regel bis Ende November, Ende März oder Ende Juli einzureichen. Vorbehalten bleiben andere, im Kantonsblatt bekannt gegebene Termine.[^art_14-2]
 
 <sup>3</sup> Dem Gesuch sind beizulegen: a. die Ausweise über das Anwaltspraktikum, b. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
+
+[^art_14-1]: Fassung gemäss Änderung vom 23. März 2010, in Kraft seit dem 28. März 2010 (G 2010 59).
+[^art_14-2]: Fassung gemäss Änderung vom 23. März 2010, in Kraft seit dem 28. März 2010 (G 2010 59).
 
 ### § 15 Prüfungsteile <a id="art-15"></a>
 
 <sup>1</sup> Die Prüfung umfasst einen schriftlichen und einen mündlichen Teil.
 
-<sup>2</sup> Die Kandidatin oder der Kandidat ist erfolgreich, wenn sie oder er sowohl den schriftlichen wie auch den mündlichen Teil bestanden hat.
+<sup>2</sup> Die Kandidatin oder der Kandidat ist erfolgreich, wenn sie oder er sowohl den schriftlichen wie auch den mündlichen Teil bestanden hat. 5
 
-<sup>3</sup> Zum mündlichen Teil wird nur zugelassen, wer den schriftlichen Teil bestanden hat. 5
+<sup>3</sup> Zum mündlichen Teil wird nur zugelassen, wer den schriftlichen Teil bestanden hat.
 
 ### § 16 Anforderungen <a id="art-16"></a>
 
@@ -155,7 +158,9 @@ Aktuariat Die Aktuarin oder der Aktuar übernehmen die Aufgaben, die das Präsid
 
 <sup>1</sup> Die einzelnen Prüfungen des schriftlichen Teils und des mündlichen Teils werden von der Prüfungskommission als bestanden oder als nicht bestanden erklärt. Noten werden nicht erteilt.
 
-<sup>2</sup> Die Prüfungskommission bescheinigt den erfolgreichen Kandidatinnen und Kandidaten gestützt auf eine Gesamtbewertung, ob sie die Prüfung mit Erfolg, mit gutem Erfolg oder mit sehr gutem Erfolg bestanden haben.
+<sup>2</sup> Die Prüfungskommission qualifiziert aufgrund einer Gesamtbewertung überdurchschnittliche Prüfungsergebnisse mit dem Prädikat «mit gutem Erfolg» oder dem Prädikat «mit sehr gutem Erfolg».[^art_20-1]
+
+[^art_20-1]: Fassung gemäss Änderung vom 23. März 2010, in Kraft seit dem 28. März 2010 (G 2010 59).
 
 ### § 21 Schriftlicher Teil <a id="art-21"></a>
 
@@ -209,7 +214,7 @@ Aktuariat Die Aktuarin oder der Aktuar übernehmen die Aufgaben, die das Präsid
 
 ### § 28 <a id="art-28"></a>
 
-Bundesgesetz Die Zulassung zur Eignungsprüfung und ihr Gegenstand richten sich nach Artikel 31 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000[^art_28-1] . 8
+Bundesgesetz Die Zulassung zur Eignungsprüfung und ihr Gegenstand richten sich nach Artikel 31 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000[^art_28-1]. 8
 
 [^art_28-1]: SR 935.61. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -299,7 +304,7 @@ Weitere Gebühren und Kosten Für die übrigen in Anwendung dieser Verordnung er
 
 <sup>1</sup> Die Verordnung tritt am 1. Juni 2002 in Kraft. Sie ist zu veröffentlichen.
 
-<sup>2</sup> Die Verordnung über die Prüfung der Rechtsanwälte vom 17. Juni 1982[^art_40-1] und das Reglement für die Anwaltsprüfungen im Kanton Luzern vom 5. August 1983[^art_40-2]  werden aufgehoben. Vorbehalten bleibt § 39.
+<sup>2</sup> Die Verordnung über die Prüfung der Rechtsanwälte vom 17. Juni 1982[^art_40-1] und das Reglement für die Anwaltsprüfungen im Kanton Luzern vom 5. August 1983[^art_40-2] werden aufgehoben. Vorbehalten bleibt § 39.
 
 Luzern, 16. Mai 2002
 
