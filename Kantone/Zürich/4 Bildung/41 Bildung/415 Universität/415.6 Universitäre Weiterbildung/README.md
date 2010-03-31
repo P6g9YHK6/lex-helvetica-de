@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,6 @@
 | [415.621](415.621%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20Diploma%20of%20Advanced%20Studies%20in%20Arts%20Administration%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge Diploma of Advanced Studies in Arts Administration und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-02-01 | 2010-02-01 |
 | [415.622](415.622%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Applied%20History%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Applied History an der Philosophischen Fakultät der Universität Zürich |  | 2010-02-01 | 2010-02-01 |
 | [415.623](415.623%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20Certificate%20of%20Advanced%20Studies%2C%20Diploma%20of%20Advanced%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge Certificate of Advanced Studies, Diploma of Advanced Studies sowie Master of Advanced Studies in Bibliotheks- und Informationswissenschaften an der Philosophischen Fakultät der Universität Zürich |  | 2010-02-01 | 2010-02-01 |
+| [415.624](415.624%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Spiritualit%C3%A4t%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Spiritualität an der Theologischen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
+| [415.625](415.625%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Bibelwissenschaften%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Bibelwissenschaften an der Theologischen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
+| [415.626](415.626%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20%C2%ABMaster%20of%20Advanced%20Studies%20in%20Real%20Estate%C2%BB%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang «Master of Advanced Studies in Real Estate» an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
