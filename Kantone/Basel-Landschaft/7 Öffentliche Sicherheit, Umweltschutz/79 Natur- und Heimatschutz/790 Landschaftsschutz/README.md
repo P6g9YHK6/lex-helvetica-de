@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
+![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
 
 ## Erlasse
 
@@ -52,6 +52,7 @@
 | [790.445](790.445%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMuniloch-Aletenfluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
 | [790.446](790.446%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABDeigsberg%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Deigsberg», Lauwil |  | 2007-01-01 | 2007-01-01 |
 | [790.447](790.447%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%BCrtenfluh-Arifluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Bürtenfluh-Arifluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
+| [790.448](790.448%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWischberg%C2%BB%2C%20Ormalingen%20und%20Rothenfluh.md) | Verordnung über das Naturschutzgebiet «Wischberg», Ormalingen und Rothenfluh |  | 2010-04-01 | 2010-04-01 |
 | [790.449](790.449%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABZangenweidli%C2%BB%2C%20Gelterkinden.md) | Verordnung über das Naturschutzgebiet «Zangenweidli», Gelterkinden |  | 2007-01-01 | 2007-01-01 |
 | [790.450](790.450%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABH%C3%A4xenbl%C3%A4tz-Brangboden%C2%BB%2C%20Bretzwil.md) | Verordnung über das Naturschutzgebiet «Häxenblätz-Brangboden», Bretzwil |  | 2007-01-01 | 2007-01-01 |
 | [790.451](790.451%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBinzenberg-Ch%C3%BCeweid%C2%BB%2C%20Bretzwil%20und%20Reigoldswil.md) | Verordnung über das Naturschutzgebiet «Binzenberg-Chüeweid», Bretzwil und Reigoldswil |  | 2007-01-01 | 2007-01-01 ([BL 2014.114](https://bl.clex.ch/api/de/change_documents/file_dictionaries/123/pdf_file)) |
