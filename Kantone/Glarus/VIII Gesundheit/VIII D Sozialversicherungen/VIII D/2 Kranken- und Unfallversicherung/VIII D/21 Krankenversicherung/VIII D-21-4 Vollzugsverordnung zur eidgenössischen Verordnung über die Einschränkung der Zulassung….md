@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/21/4"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 link: "https://www.lexfind.ch/fe/de/tol/7347"
-version_date: "2006-05-07"
+version_date: "2010-04-01"
 type: "Verordnung"
 in_force_since: "2002-07-04"
 source_format: "pdf"
@@ -15,32 +15,72 @@ Kanton Glarus
 
 2003
 
-## Vollzugsverordnung zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
+## Vollzugsverordnung zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungs - erbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
 
 (Vom 22. Oktober 2002)
 
-## Der Regierungsrat, gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^der_regierungsrat-1] und die eid-
+Der Regierungsrat,
 
-[^der_regierungsrat-1]: GS I A/1/1 7.5.2006–30/31
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^vollzugsverordnung_zur_eidgenössischen_v-1] und die eidgenössische Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung,
 
-## genössische Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung, beschliesst:
+beschliesst:
 
-### Art. 1 Anwendungsbereich <a id="art-1"></a>
+[^vollzugsverordnung_zur_eidgenössischen_v-1]: GS I A/1/1 1.7. 2010–35
 
-### 1 Die Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (Zulassungsstopp) gilt für alle Ärztinnen und Ärzte, unbesehen ihrer Spezialisierung oder der Fachausrichtung ihrer Leistungserbringung.
+### Art. 1* <a id="art-1"></a>
 
-### 2 Für die übrigen in der eidgenössischen Verordnung aufgeführten Kategorien von Leistungserbringern gilt der Zulassungsstopp nicht. Die Angehörigen dieser Berufsgruppen benötigen zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung keine persönliche Bewilligung.
+Anwendungsbereich
 
-#### Art. 2 Grundsatz Während der Geltungsdauer der Verordnung werden keine neuen Ärztinnen und Ärzte als Leistungserbringer zu Lasten der obligatorischen Krankenpflegeversicherung zugelassen. <a id="art-2"></a>
+<sup>1</sup> Die Beschränkung gemäss Artikel 1 Absatz 1 der eidgenössischen Verordnung gilt für alle selbstständig und unselbstständig tätigen Ärztinnen und Ärzte gemäss Artikel 36 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) sowie für Ärztinnen und Ärzte in Einrichtungen gemäss Artikel 36a KVG unbesehen ihrer Spezialisierung oder der Fachausrichtung ihrer Leistungserbringung. Von der Beschränkung ausgenommen sind Personen mit den Weiterbildungstiteln nach Artikel 55a Absatz 1 Buchstaben a–d KVG. Weiter ausgenommen sind Leistungserbringer gemäss diesem Absatz 1, die unselbstständig tätig sind und deren Anstellung weniger als ein Jahr dauert.
 
-#### Art. 3 Kantonswechsel Der Zulassungsstopp gilt auch gegenüber Personen, welche in einem anderen Kanton zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zugelassen sind. <a id="art-3"></a>
+<sup>2</sup> Für die übrigen in der eidgenössischen Verordnung aufgeführten Kategorien von Leistungserbringern gilt die Beschränkung nicht. Die Angehörigen dieser Berufsgruppen sind zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung mit der gesundheitspolizeilichen Bewilligung zugelassen.
+
+### Art. 2* <a id="art-2"></a>
+
+Grundsatz
+
+Während der Geltungsdauer der Verordnung werden grundsätzlich keine neuen Leistungserbringer gemäss Artikel 1 Absatz 1 zu Lasten der obligatorischen Krankenpflegeversicherung zugelassen.
 
 ## VIII D/21/4
 
-Einschränkung Zulassung Leistungserbringer – VV
+### Art. 3 <a id="art-3"></a>
 
-### Art. 4 Praxisübernahmen Bei Übernahme einer Praxis, deren bisherige Inhaberin oder deren bisheriger Inhaber zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zugelassen war, wird der Nachfolgerin oder dem Nachfolger durch das Departement für Finanzen und Gesundheit (Departement) eine solche Zulassung erteilt, wenn a. die bisherige Inhaberin oder der bisherige Inhaber verstorben ist oder auf die Zulassung zu Gunsten der Nachfolgerin oder des Nachfolgers schriftlich verzichtet wird; b. die Praxis in den letzten zwölf Monaten vor Übernahme an mindestens fünf Halbtagen pro Woche tatsächlich betrieben wurde; c. die Nachfolgerin oder der Nachfolger sich verpflichtet, die Praxis in ihrer bisherigen fachlichen Ausrichtung zu führen und d. die Nachfolgerin oder der Nachfolger alle übrigen Bewilligungsvoraussetzungen des Bundes- und des kantonalen Rechts erfüllt. <a id="art-4"></a>
+Kantonswechsel
 
-### Art. 5 Ausnahmen Das Departement kann eine Ärztin oder einen Arzt ausnahmsweise zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zulassen, wenn a. eine neue Bewilligung für den Betrieb des Kantonsspitals Glarus oder der Höhenklinik Braunwald notwendig ist; eine solche Ausnahmebewilligung gilt nur für die Zeit, in der die Ärztin oder der Arzt tatsächlich an einem dieser Spitäler tätig ist; b. ein unter Berücksichtigung der lokalen oder regionalen Versorgungslage ausgewiesener Bedarf an Ärztinnen und Ärzten eines spezifischen Fachbereichs besteht oder c. die Ärztin oder der Arzt eine HMO-Praxis eröffnen und betreiben möchte; eine solche Ausnahmebewilligung gilt nur für die Zeit, in der sie oder er tatsächlich eine HMO-Praxis betreibt. <a id="art-5"></a>
+Der Zulassungsstopp gilt auch gegenüber Personen, welche in einem anderen Kanton zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zugelassen sind.
 
-### Art. 6 Inkrafttreten Diese Verordnung tritt rückwirkend auf den 4. Juli 2002 in Kraft. <a id="art-6"></a>
+### Art. 4* <a id="art-4"></a>
+
+Praxisübernahmen
+
+Bei Übernahme einer Praxis, deren bisherige Inhaberin oder deren bisheriger Inhaber zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zugelassen war, wird der Nachfolgerin oder dem Nachfolger durch das Departement Finanzen und Gesundheit (Departement) eine solche Zulassung erteilt, wenn a. die bisherige Inhaberin oder der bisherige Inhaber verstorben ist oder auf die Zulassung zu Gunsten der Nachfolgerin oder des Nachfolgers schriftlich verzichtet wird; b. die Praxis in den letzten zwölf Monaten vor Übernahme an mindestens fünf Halbtagen pro Woche tatsächlich betrieben wurde; c. die Nachfolgerin oder der Nachfolger sich verpflichtet, die Praxis in ihrer bisherigen fachlichen Ausrichtung zu führen und d. die Nachfolgerin oder der Nachfolger alle übrigen Bewilligungsvoraussetzungen des Bundes- und des kantonalen Rechts erfüllt.
+
+### Art. 5* <a id="art-5"></a>
+
+Ausnahmen
+
+Das Departement kann einen Leistungserbringer nach Artikel 1 Absatz 1 ausnahmsweise zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zulassen, wenn ein unter Berücksichtigung der lokalen oder regionalen Versorgungslage ausgewiesener Bedarf in einem spezifischen Fachbereich besteht.
+
+### Art. 5<sup>a</sup> <a id="art-5a"></a>
+
+Verfall der Zulassung
+
+<sup>1</sup> Die Zulassung verfällt, wenn der mit Bewilligung zugelassene Leistungs - erbringer nicht innert sechs Monaten nach ihrer Erteilung von ihr Gebrauch macht, indem er zu Lasten der obligatorischen Krankenpflegeversicherung tätig wird (Art. 3a eidg. Verordnung).
+
+<sup>2</sup> Das Departement ist befugt, im Einzelfall auf Antrag die Frist gemäss Absatz 1 aus wichtigen Gründen angemessen zu verlängern.
+
+## VIII D/21/4
+
+### Art. 5<sup>b</sup> <a id="art-5b"></a>
+
+Auskunftserteilung und Meldepflicht
+
+<sup>1</sup> Die Zulassung ist an die Bedingung geknüpft, dass der Leistungserbringer das Departement ermächtigt, Auskünfte bei der Branchenorganisation der Krankenversicherer santésuisse über die Aufnahme der Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung auf dem Kantonsgebiet einzuholen.
+
+<sup>2</sup> Für Leistungserbringer gemäss Artikel 1 Absatz 1 dritter Satz gilt die Bestimmung von Artikel 25 Absatz 3 des Gesetzes vom 6. Mai 2007 über das Gesundheitswesen sinngemäss.
+
+### Art. 6 <a id="art-6"></a>
+
+Inkrafttreten
+
+Diese Verordnung tritt rückwirkend auf den 4. Juli 2002 in Kraft.
