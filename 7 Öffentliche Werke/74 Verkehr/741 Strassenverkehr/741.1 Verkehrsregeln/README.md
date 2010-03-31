@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.11](741.11%20Verkehrsregelnverordnung%20%28VRV%29.md) | Verkehrsregelnverordnung vom 13. November 1962 (VRV) | VRV | 1963-01-01 | 2010-01-01 ([AS 2009 5959](https://fedlex.data.admin.ch/eli/oc/2009/729)) |
+| [741.11](741.11%20Verkehrsregelnverordnung%20%28VRV%29.md) | Verkehrsregelnverordnung vom 13. November 1962 (VRV) | VRV | 1963-01-01 | 2010-04-01 ([AS 2009 5701](https://fedlex.data.admin.ch/eli/oc/2009/695)) |
 | [741.13](741.13%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20Blutalkoholgrenzwerte%20im%20Strassenverkehr%20%282003%29.md) | Verordnung der Bundesversammlung vom 21. März 2003 über Blutalkoholgrenzwerte im Strassenverkehr |  | 2005-01-01 | 2005-01-01 ([AS 2004 3523](https://fedlex.data.admin.ch/eli/oc/2004/472)) |
