@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 |  | 1995-01-01 | 2009-12-01 ([AS 2009 1269](https://fedlex.data.admin.ch/eli/oc/2009/200)) |
+| [747.224.111](747.224.111%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 |  | 1995-01-01 | 2010-04-01 ([AS 2010 587](https://fedlex.data.admin.ch/eli/oc/2010/87)) |
 | [747.224.111.1](747.224.111.1%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20Rheinschifffahrtspolizeiverordnung.md) | Verordnung vom 10. Juni 1994 über die Inkraftsetzung der Rheinschifffahrtspolizeiverordnung |  | 1995-01-01 | 2008-01-01 ([AS 2007 7069](https://fedlex.data.admin.ch/eli/oc/2007/924)) |
 | [747.224.111.2](747.224.111.2%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung |  | 1995-10-01 | 2007-01-01 ([AS 2006 3043](https://fedlex.data.admin.ch/eli/oc/2006/472)) |
 | [747.224.121](747.224.121%20Verordnung%20%C3%BCber%20die%20Patente%20f%C3%BCr%20die%20Schifffahrt%20auf%20dem%20Rhein%20%28Patentverordnung%20Rhein%29%20%282007%29.md) | Verordnung vom 31. Mai 2007 über die Patente für die Schifffahrt auf dem Rhein (Patentverordnung Rhein) |  | 2008-04-01 | 2009-10-01 ([AS 2009 3561](https://fedlex.data.admin.ch/eli/oc/2009/446)) |
