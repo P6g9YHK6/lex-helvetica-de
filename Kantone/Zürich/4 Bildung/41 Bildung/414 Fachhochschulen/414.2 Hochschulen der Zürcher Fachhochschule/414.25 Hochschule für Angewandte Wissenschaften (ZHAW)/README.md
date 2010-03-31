@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,8 @@
 |---|---|---|---|---|
 | [414.251](414.251%20Hochschulordnung%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%20Wissenschaften.md) | Hochschulordnung der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-04-01 | 2008-04-01 |
 | [414.252.3](414.252.3%20Rahmenpr%C3%BCfungsordnung%20f%C3%BCr%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6%20%28RPO%20ZHAW%29.md) | Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften | RPO ZHAW | 2008-03-01 | 2008-03-01 |
+| [414.253.111](414.253.111%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20Architektur%20und%20Bauingenieurwesen%20an%20der%20Z%C3%BCrcher%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-04-01 | 2010-04-01 |
+| [414.253.115](414.253.115%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Architektur%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang Architektur an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-04-01 | 2010-04-01 |
 | [414.253.211](414.253.211%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20Ergotherapie%2C%20Physiotherapie%2C%20Hebammen%20und%20Pflege%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und Pflege an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-10-01 | 2008-10-01 |
 | [414.253.311](414.253.311%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20Biotechnologie%2C%20Chemie%2C%20Lebensmitteltechnologie%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-03-01 | 2010-03-01 |
 | [414.253.315](414.253.315%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20in%20Life%20Sciences%20des%20Departements%20Life%20Sciences%E2%80%A6.md) | Studienordnung für den Masterstudiengang in Life Sciences des Departements Life Sciences und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2009-08-01 | 2009-08-01 |
