@@ -3,7 +3,7 @@ canton: "LU"
 nr: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/950"
-version_date: "2010-01-01"
+version_date: "2010-04-01"
 type: "Verordnung"
 adopted: "2001-12-11"
 in_force_since: "2004-07-01"
@@ -12,18 +12,18 @@ source_format: "pdf"
 
 # Nr. 950 Verordnung zum Bundesgesetz über das Messwesen 
 
-## vom 11. Dezember 2001* (Stand 1. Januar 2010)
+## vom 11. Dezember 2001* (Stand 1. April 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^vom_11_dezember_2001_stand_1_januar_2010-1], auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006[^vom_11_dezember_2001_stand_1_januar_2010-2] und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005 [^vom_11_dezember_2001_stand_1_januar_2010-3],[^vom_11_dezember_2001_stand_1_januar_2010-4] auf Antrag des Sicherheitsdepartementes,
+gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^vom_11_dezember_2001_stand_1_april_2010-1], auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006[^vom_11_dezember_2001_stand_1_april_2010-2] und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005 [^vom_11_dezember_2001_stand_1_april_2010-3],[^vom_11_dezember_2001_stand_1_april_2010-4] auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2001_stand_1_januar_2010-1]: SR 941.20
-[^vom_11_dezember_2001_stand_1_januar_2010-2]: SR 941.292
-[^vom_11_dezember_2001_stand_1_januar_2010-3]: SR 941.298.1
-[^vom_11_dezember_2001_stand_1_januar_2010-4]: Fassung des Ingresses gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472). 
+[^vom_11_dezember_2001_stand_1_april_2010-1]: SR 941.20
+[^vom_11_dezember_2001_stand_1_april_2010-2]: SR 941.292
+[^vom_11_dezember_2001_stand_1_april_2010-3]: SR 941.298.1
+[^vom_11_dezember_2001_stand_1_april_2010-4]: Fassung des Ingresses gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472). 
 
 ## I. Organisation
 
@@ -75,35 +75,7 @@ Benützungsgebühren
 
 ## III. Auslagenentschädigungen
 
-### Fr. 15.–
-
-### Fr. 30.–
-
-### Fr. 20.–
-
-### Fr. 40.–
-
-### Fr. 70.–
-
-### Fr. 400.–
-
-### Fr. 300.–
-
-### Fr. 150.–
-
-### Fr. 500.–
-
-### Fr. 300.–
-
-### Fr. 50.–
-
-### Fr. 20.–
-
-### Fr. 50.–
-
-### Fr. 30.–
-
-#### § 7[^art_7-1] <a id="art-7"></a>
+### § 7[^art_7-1] <a id="art-7"></a>
 
 3
 
@@ -119,18 +91,18 @@ a. Transport der Messmittel zur Eichung von Wiegegeräten
 | über | 1000 kg | bis | 1500 kg | Fr. | 62.– |
 | über | 1500 kg | bis | 3000 kg | Fr. | 85.– |
 | b. | Eichlastenzug |
-| bis | 3000 kg | Fr. | 90.– |
-| über | 3000 kg | bis | 5000 kg | Fr. | 120.– |
-| über | 5000 kg | bis | 7500 kg | Fr. | 160.– |
-| über | 7500 kg | bis | 10000 kg | Fr. | 200.– |
-| über | 10000 kg | bis | 15000 kg | Fr. | 260.– |
-| über | 15000 kg | bis | 20000 kg | Fr. | 320.– |
-| über | 20000 kg | bis | 25000 kg | Fr. | 370.– |
-| über | 25000 kg | bis | 30000 kg | Fr. | 400.– |
-| über | 30000 kg | bis | 40000 kg | Fr. | 440.– |
-| über | 40000 kg | bis | 50000 kg | Fr. | 510.– |
-| über | 50000 kg | bis | 60000 kg | Fr. | 580.– |
-| zusätzlich Eichmeister-Fahrspesen pro Kunde | Fr. | 35.– |
+| bis | 3000 kg | Fr. | 110.– |
+| über | 3000 kg | bis | 5000 kg | Fr. | 145.– |
+| über | 5000 kg | bis | 7500 kg | Fr. | 190.– |
+| über | 7500 kg | bis | 10000 kg | Fr. | 240.– |
+| über | 10000 kg | bis | 15000 kg | Fr. | 310.– |
+| über | 15000 kg | bis | 20000 kg | Fr. | 380.– |
+| über | 20000 kg | bis | 25000 kg | Fr. | 440.– |
+| über | 25000 kg | bis | 30000 kg | Fr. | 480.– |
+| über | 30000 kg | bis | 40000 kg | Fr. | 525.– |
+| über | 40000 kg | bis | 50000 kg | Fr. | 600.– |
+| über | 50000 kg | bis | 60000 kg | Fr. | 680.– |
+| zusätzlich Eichmeister-Fahrspesen pro Kunde | Fr. | 35.–10 |
 | c. | Eichung von Durchlaufzählern bei Tanksäulen |
 | – Transport der Messmittel | Fr. | 35.– |
 | – Messmittel pro Hahn | Fr. | 5.– |
@@ -151,29 +123,38 @@ a. Transport der Messmittel zur Eichung von Wiegegeräten
 | – Prüfgase | Fr. | 40.– |
 | – Graufiltermessgerät | Fr. | 40.– |
 | g. | Messmittelbenützung zur Eichung von Kehrichtwaagen | Fr. | 100.– |
-| h. | Eichungen nach Aufwand |
+
+<sup>10</sup> <sup>Fassung gemäss Änderung vom 30. März 2010, in Kraft seit dem 1. April 2010 (G 2010 63).</sup> 4
+
+h. Eichungen nach Aufwand
+
 | – Einsatz von Motorfahrzeugen, pro km | Fr. | 2.– |
+|---|---|---|
 | – Einsatz von Fahrzeugen und Anhänger, pro km | Fr. | 2.50 |
 | – Zeitaufwand, pro Stunde | Fr. | 112.– |
+| i. | Eichbestätigungen an Drittkantone | Fr. | 15.– |
+| j. | Eich- und Prüfzertifikate, je Seite | Fr. | 30.– |
+| k. | Erledigung von Mängeln ohne Nachkontrolle | Fr. | 20.– |
+| l. | Fremdvermietung von Messmitteln |
+| – Eichgefäss 40 l, je Zähler | Fr. | 40.– |
+| – Eichgefäss 500 l, je Zähler | Fr. | 70.– |
+| – Eichgefäss 500 l, pro Tag | Fr. | 400.– |
+| – Eichgefäss 500 l, jeder weitere Tag | Fr. | 300.– |
+| – Eichgefäss 1500 l, je Zähler | Fr. | 150.– |
+| – Eichgefäss 1500 l, pro Tag | Fr. | 500.– |
+| – Eichgefäss 1500 l, jeder weitere Tag | Fr. | 300.– |
 
-4
-
-i. Eichbestätigungen an Drittkantone j. Eich- und Prüfzertifikate, je Seite k. Erledigung von Mängeln ohne Nachkontrolle l. Fremdvermietung von Messmitteln
-
-- Eichgefäss 40 l, je Zähler
-- Eichgefäss 500 l, je Zähler
-- Eichgefäss 500 l, pro Tag
-- Eichgefäss 500 l, jeder weitere Tag
-- Eichgefäss 1500 l, je Zähler
-- Eichgefäss 1500 l, pro Tag
-- Eichgefäss 1500 l, jeder weitere Tag
 - Gewichtstücke
-- je Auftrag bis 100 kg
-- je weitere 100 kg zusätzlich
-- 500-kg-Gewichtstücke, pro Stück
+
+| – je Auftrag bis 100 kg | Fr. | 50.– |
+|---|---|---|
+| – je weitere 100 kg zusätzlich | Fr. | 20.– |
+| – 500-kg-Gewichtstücke, pro Stück | Fr. | 50.– |
+
 - Lieferung von Messmitteln nach Aufwand gemässAbsatz 1h
 
-m. Messvorschriften für Lebensmittelzähler
+| m. | Messvorschriften für Lebensmittelzähler | Fr. | 30.– |
+|---|---|---|---|
 
 <sup>2</sup> Mit Messmittelherstellern, bei denen Ersteichungen gemacht werden und die regelmässig die Eichmeisterinnen und -meister in Anspruch nehmen, kann eine Pauschale für die Auslagenentschädigungen nach Absatz 1h vereinbart werden.
 
@@ -183,15 +164,19 @@ m. Messvorschriften für Lebensmittelzähler
 
 ### § 8 <a id="art-8"></a>
 
-Aufhebung bisherigen Rechts Die Verordnung zum Bundesgesetz über das Messwesen vom 4. Dezember 1987[^art_8-1] wird aufgehoben.
+Aufhebung bisherigen Rechts Die Verordnung zum Bundesgesetz über das Messwesen vom 4. Dezember 1987<sup>11</sup> wird aufgehoben.
 
-[^art_8-1]: G 1987 304 (SRL Nr. 950)
+<sup>11</sup> <sup>G 1987 304 (SRL Nr. 950)</sup> 5
 
 ### § 9 <a id="art-9"></a>
 
-5
+Inkrafttreten Die Verordnung tritt am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
 
-Anhang<sup>11</sup>
+Luzern, 11. Dezember 2001
+
+Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler 6
+
+Anhang<sup>12</sup>
 
 Die vier Eichkreise umfassen folgende Gebiete:
 
@@ -205,18 +190,18 @@ Amt Sursee: ohne die Gemeinden Buttisholz, Grosswangen, Mauensee, Neuenkirch, No
 
 Eichung der Durchlaufzähler für Lebensmittel im ganzen Kanton
 
-Eichkreis LU+3:<sup>12</sup>
+Eichkreis LU+3:<sup>13</sup>
 
 Amt Entlebuch: alle Gemeinden Amt Luzern: Gemeinden Horw, Kriens, Malters und Schwarzenberg sowie Ortsteil Littau der Gemeinde Luzern Amt Hochdorf: Gemeinde Emmen
 
-Eichkreis LU+4:<sup>13</sup>
+Eichkreis LU+4:<sup>14</sup>
 
 Amt Hochdorf: ohne die Gemeinde Emmen Amt Luzern: ohne die Gemeinden Horw, Kriens, Malters und Schwarzenberg und ohne den Ortsteil Littau der Gemeinde Luzern
 
 Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
 
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).</sup>
-
-<sup>12</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).</sup>
+<sup>12</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).</sup>
 
 <sup>13</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).</sup>
+
+<sup>14</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).</sup>
