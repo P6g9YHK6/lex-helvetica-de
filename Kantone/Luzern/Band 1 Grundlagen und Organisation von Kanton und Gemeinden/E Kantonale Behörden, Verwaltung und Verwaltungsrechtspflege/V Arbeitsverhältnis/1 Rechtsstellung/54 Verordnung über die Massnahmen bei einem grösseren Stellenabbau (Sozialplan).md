@@ -4,7 +4,7 @@ nr: "54"
 title: "Verordnung über die Massnahmen bei einem grösseren Stellenabbau"
 short: "Sozialplan"
 link: "https://srl.lu.ch/app/de/texts_of_law/54"
-version_date: "2008-01-01"
+version_date: "2010-04-01"
 type: "Verordnung"
 adopted: "2004-02-10"
 in_force_since: "2004-03-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 54 Verordnung über die Massnahmen bei einem grösseren Stellenabbau (Sozialplan) 
 
-## vom 10. Februar 2004* (Stand 1. Januar 2008)
+## vom 10. Februar 2004* (Stand 1. April 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 und 26 des Personalgesetzes vom 26. Juni 2001 [^vom_10_februar_2004_stand_1_januar_2008-1] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 25 und 26 des Personalgesetzes vom 26. Juni 2001 [^vom_10_februar_2004_stand_1_april_2010-1] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_10_februar_2004_stand_1_januar_2008-1]: SRL Nr. 51
+[^vom_10_februar_2004_stand_1_april_2010-1]: SRL Nr. 51
 
 ## I. Allgemeine Bestimmungen
 
@@ -107,30 +107,35 @@ Qualifizierungsmassnahmen
 
 ### .
 
+### 10
+
 #### § 13 <a id="art-13"></a>
 
 Abfindung
 
 <sup>1</sup> Voraussetzung, Anspruch und Höhe der Abfindungsleistungen richten sich nach § 25 des Personalgesetzes vom 26. Juni 2001 [^art_13-1] sowie nach § 32 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_13-2]
 
-<sup>2</sup> Angestellte, die im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 62. Altersjahr vollendet haben, haben keinen Anspruch auf eine Abfindung.
+<sup>2</sup> Angestellte, die im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 63. Altersjahr vollendet haben, haben keinen Anspruch auf eine Abfindung.
 
 [^art_13-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_13-2]: SRL Nr. 73a
 
-### 11 . Diese soll die
+### [^diese_soll_die-1]. Diese soll die
 
-#### § 14[^art_14-1] <a id="art-14"></a>
+[^diese_soll_die-1]: SRL Nr. 131. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+#### § 14 [^art_14-1] <a id="art-14"></a>
 
 Vorzeitige Pensionierung
 
-<sup>1</sup> Für Angestellte, die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses das 58. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss § 45 Absatz 2 der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen, welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er oder sie bis zum 62. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung darf die Summe von zwölf Monatslöhnen nicht übersteigen. Auf Wunsch der oder des Angestellten kann diese Leistung auch als Abfindung gemäss § 13 ausgerichtet werden.
+<sup>1</sup> Für Angestellte, die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses das 58. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss § 45 Absatz 5 der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen, welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er oder sie bis zum 63. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung darf die Summe von zwölf Monatslöhnen nicht übersteigen. Auf Wunsch der oder des Angestellten kann diese Leistung auch als Abfindung gemäss § 13 ausgerichtet werden. [^art_14-2]
 
 <sup>2</sup> Personen gemäss Absatz 1 erhalten neben ihrer Altersrente ab dem 62. Altersjahr die AHV-Ersatzrente gemäss § 26 der Verordnung über die Luzerner Pensionskasse. § 5 Absatz 1 findet keine Anwendung.
 
 <sup>3</sup> Die Absätze 1 und 2 gelten sinngemäss auch bei einer Teilpensionierung, welche der Überbrückung des sukzessiven Abbaus des Arbeitspensums dient.
 
 [^art_14-1]: Fassung gemäss Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
+[^art_14-2]: Fassung gemäss Änderung vom 9. März 2010, in Kraft seit dem 1. April 2010 (G 2010 55).
 
 #### § 15 <a id="art-15"></a>
 
