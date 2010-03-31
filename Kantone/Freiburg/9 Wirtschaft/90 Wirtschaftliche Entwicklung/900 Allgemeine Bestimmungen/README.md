@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [900.62](900.62%20Ausf%C3%BChrungsreglement%20zum%20kantonalen%20Plan%20zur%20St%C3%BCtzung%20der%20Wirtschaft%20und%20zur%20Krisenbew%C3%A4ltigung%E2%80%A6.md) | Ausführungsreglement zum kantonalen Plan zur Stützung der Wirtschaft und zur Krisenbewältigung im Kanton Freiburg (Erwerbsausfallversicherung für Stellensuchende) |  | 2009-08-01 | 2009-08-01 |
 | [900.63](900.63%20Ausf%C3%BChrungsreglement%20zum%20kantonalen%20Plan%20zur%20St%C3%BCtzung%20der%20Wirtschaft%20und%20zur%20Krisenbew%C3%A4ltigung%E2%80%A6.md) | Ausführungsreglement zum kantonalen Plan zur Stützung der Wirtschaft und zur Krisenbewältigung im Kanton Freiburg (Weiterbildung in Betrieben mit Kurzarbeitsentschädigung) |  | 2009-08-01 | 2009-08-01 |
 | [900.64](900.64%20Ausf%C3%BChrungsreglement%20zum%20kantonalen%20Plan%20zur%20St%C3%BCtzung%20der%20Wirtschaft%20und%20zur%20Krisenbew%C3%A4ltigung%E2%80%A6.md) | Ausführungsreglement zum kantonalen Plan zur Stützung der Wirtschaft und zur Krisenbewältigung im Kanton Freiburg (berufliche Eingliederung von Jugendlichen nach der Ausbildung) |  | 2009-08-01 | 2009-08-01 |
+| [900.65](900.65%20Reglement%20%C3%BCber%20die%20Struktur%20f%C3%BCr%20Seed%20Capital.md) | Reglement über die Struktur für Seed Capital |  | 2010-04-01 | 2010-04-01 |
