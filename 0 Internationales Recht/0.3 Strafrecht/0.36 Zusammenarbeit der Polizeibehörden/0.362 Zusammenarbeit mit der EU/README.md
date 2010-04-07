@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Erlasse
 
@@ -52,3 +52,4 @@
 | [0.362.380.035](0.362.380.035%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%E2%80%A6%20%282009%29.md) | Notenaustausch vom 19. August 2009 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Entscheidung der Kommission 2009/538/EG vom 10. Juli 2009 zur Änderung der Entscheidung 2008/456/EG zur Einrichtung des Aussengrenzenfonds (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-02-09 | 2010-03-20 ([AS 2010 3023](https://fedlex.data.admin.ch/eli/oc/2010/404)) |
 | [0.362.380.036](0.362.380.036%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282009%29.md) | Notenaustausch vom 18. Februar 2009 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 81/2009 des Europäischen Parlaments und des Rates vom 14. Januar 2009 zur Änderung der Verordnung (EG) Nr. 562/2006 in Bezug auf die Nutzung des Visa-Informationssystems (VIS) im Rahmen des Schengener Grenzkodex (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-04-08 | 2010-04-08 ([AS 2010 3025](https://fedlex.data.admin.ch/eli/oc/2010/405)) |
 | [0.362.380.037](0.362.380.037%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%20Nr.%E2%80%A6%20%282008%29.md) | Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Entscheidung Nr. 574/2007/EG zur Einrichtung des Aussengrenzenfonds für den Zeitraum 2007-2013 (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-02-09 | 2010-03-20 ([AS 2010 3027](https://fedlex.data.admin.ch/eli/oc/2010/406)) |
+| [0.362.380.038](0.362.380.038%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%20K%282009%298542%E2%80%A6%20%282009%29.md) | Notenaustausch vom 17. Dezember 2009 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Entscheidung K(2009)8542 endgültig der Kommission vom 30. November 2009 zur Bestimmung der ersten Regionen, in denen das Visa-Informationssystem (VIS) in Betrieb genommen wird (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-04-08 | 2010-04-08 ([AS 2010 3029](https://fedlex.data.admin.ch/eli/oc/2010/407)) |
