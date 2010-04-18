@@ -4,7 +4,7 @@ nr: "542"
 title: "Reglement der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 short: "Fakultätsreglement KSF"
 link: "https://srl.lu.ch/app/de/texts_of_law/542"
-version_date: "2007-09-01"
+version_date: "2010-04-19"
 type: "Reglement"
 adopted: "2024-06-26"
 in_force_since: "2002-11-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 542 Reglement der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (Fakultätsreglement) 
 
-## vom 19. März 2007* (Stand 1. September 2007)
+## vom 19. März 2007* (Stand 19. April 2010)
 
-Die Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern[^vom_19_märz_2007_stand_1_september_2007-1],
+Die Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern[^vom_19_märz_2007_stand_19_april_2010-1],
 
-gestützt auf § 18 Absatz 2a des Statuts der Universität Luzern vom 12. Dezember 2001[^vom_19_märz_2007_stand_1_september_2007-2],
+gestützt auf § 18 Absatz 2a des Statuts der Universität Luzern vom 12. Dezember 2001[^vom_19_märz_2007_stand_19_april_2010-2],
 
 beschliesst:
 
-[^vom_19_märz_2007_stand_1_september_2007-1]: Der Universitätsrat beschloss am 9. Mai 2007, die bisherige Fakultät II für Geisteswissenschaften in Fakultät II für Kultur- und Sozialwissenschaften umzubenennen. 
-[^vom_19_märz_2007_stand_1_september_2007-2]: SRL Nr. 539c
+[^vom_19_märz_2007_stand_19_april_2010-1]: Der Universitätsrat beschloss am 9. Mai 2007, die bisherige Fakultät II für Geisteswissenschaften in Fakultät II für Kultur- und Sozialwissenschaften umzubenennen. 
+[^vom_19_märz_2007_stand_19_april_2010-2]: SRL Nr. 539c
 
 ## I. Allgemeines
 
@@ -76,7 +76,7 @@ Angehörige Der Fakultät gehören an: a. deren Professorinnen und Professoren, 
 
 #### § 6 <a id="art-6"></a>
 
-b. ständige Gastprofessorinnen und Gastprofessoren, Assistenzprofessorinnen und Assistenzprofessoren sowie SNF-Förderprofessorinnen und -professoren, c. Assistierende und Oberassistierende, d. die Studierenden der Fakultät, welche in der studentischen Körperschaft organisiert sind, e. administratives und technisches Personal.
+c. Assistierende und Oberassistierende, d. die Studierenden der Fakultät, welche in der studentischen Körperschaft organisiert sind, e. administratives und technisches Personal.
 
 <sup>2</sup> Eine Doppelmitgliedschaft in den genannten Gruppierungen ist ausgeschlossen.
 
@@ -135,9 +135,7 @@ Schlichtung
 - Durchführung von Promotions- und Habilitationsverfahren,
 - Verleihung von Ehrendoktoraten.
 
-### 5
-
-#### § 11 <a id="art-11"></a>
+### § 11 <a id="art-11"></a>
 
 Sitzungen
 
@@ -147,21 +145,21 @@ Sitzungen
 
 <sup>3</sup> Einladung und Traktandenliste für die Fakultätsversammlung sind in der Regel sieben Tage vor dem Sitzungsdatum zu versenden.
 
-<sup>4</sup> Die Sitzungen werden protokolliert. Das Protokoll enthält Angaben zur Anwesenheit, zu den behandelten Traktanden, den Beschlüssen und Empfehlungen sowie den Abstimmungsergebnissen und gegebenenfalls Sondervoten. Die Protokolle werden den Mitgliedern der Fakultätsversammlung zugesandt.
+<sup>4</sup> Die Sitzungen werden protokolliert. Das Protokoll enthält Angaben zur Anwesenheit, zu den behandelten Traktanden, den Beschlüssen und Empfehlungen sowie den Abstimmungsergebnissen und gegebenenfalls Sondervoten. Die Protokolle werden den Mitgliedern der Fakultätsversammlung zugesandt. 5
 
-### Zusammensetzung
+### § 12 <a id="art-12"></a>
 
-#### § 12 <a id="art-12"></a>
+Zusammensetzung
 
 <sup>1</sup> Die Fakultätsversammlung setzt sich aus allen Inhaberinnen und Inhabern von Professuren der Fakultät sowie aus von den Gruppierungen gewählten Vertreterinnen und Vertretern zusammen.
 
 <sup>2</sup> Die Teilnahme an der Fakultätsversammlung ist für die Mitglieder Dienstpflicht.
 
-### Stimmrechte
+### § 13 <a id="art-13"></a>
 
-#### § 13 <a id="art-13"></a>
+Stimmrechte
 
-<sup>1</sup> In der Fakultätsversammlung sind folgende Gruppierungen und Vertretungen stimmberechtigt: a. alle hauptamtlichen, das heisst ordentlichen und ausserordentlichen Professorinnen und Professoren, b. vier Vertreterinnen oder Vertreter der Assistenzprofessorinnen und -professoren sowie der SNF-Förderprofessorinnen und -professoren, c. eine Vertreterin oder ein Vertreter der Assistierenden und der Oberassistierenden, d. eine Vertreterin oder ein Vertreter der Studierenden, e. eine Vertreterin oder ein Vertreter des administrativen und des technischen Personals.
+<sup>1</sup> In der Fakultätsversammlung sind folgende Gruppierungen und Vertretungen stimmberechtigt: a. alle hauptamtlichen, das heisst ordentlichen und ausserordentlichen Professorinnen und Professoren, b. vier Vertreterinnen oder Vertreter der Assistenzprofessorinnen und -professoren sowie der SNF-Förderprofessorinnen und -professoren, c. zwei Vertreterinnen oder Vertreter der Assistierenden und Oberassistierenden,<sup>4</sup> d. zwei Vertreterinnen oder Vertreter der Studierenden,<sup>5</sup> e. eine Vertreterin oder ein Vertreter des administrativen und des technischen Personals.
 
 <sup>2</sup> Die Stimmen der in Absatz 1c bis e genannten Gruppierungen sowie weiterer Stimmberechtigter gemäss Absatz 6 dürfen die Stimmen der in Absatz 1a und b genannten Gruppierung nicht übersteigen.
 
@@ -175,9 +173,15 @@ Sitzungen
 
 <sup>7</sup> Die Fakultätsversammlung kann weitere Personen zu den Sitzungen oder zu einzelnen Traktanden beiziehen. Diese geniessen kein Stimmrecht.
 
-#### § 14 <a id="art-14"></a>
+<sup>4</sup> <sup>Fassung gemäss Änderung vom 19. April 2010, in Kraft seit dem 19. April 2010 (G 2010 123).</sup>
 
-6
+<sup>5</sup> <sup>Fassung gemäss Änderung vom 19. April 2010, in Kraft seit dem 19. April 2010 (G 2010 123).</sup> 6
+
+### § 14 <a id="art-14"></a>
+
+Beschlussfassung
+
+<sup>1</sup> Die Fakultätsversammlung ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder an der Sitzung anwesend ist. § 13 Absatz 2 gilt analog.
 
 <sup>2</sup> Die Fakultätsversammlung beschliesst mit einfacher Mehrheit der abgegebenen Stimmen. Enthaltungen werden nicht mitgezählt.
 
@@ -191,7 +195,7 @@ Sitzungen
 
 <sup>7</sup> Bei Stimmengleichheit hat die Dekanin oder der Dekan den Stichentscheid.
 
-#### § 15 <a id="art-15"></a>
+### § 15 <a id="art-15"></a>
 
 Wahlen
 
@@ -205,15 +209,13 @@ Wahlen
 
 ### § 16 <a id="art-16"></a>
 
-Zusammensetzung
-
-<sup>1</sup> Die Dekanin oder der Dekan, die Prodekaninnen und Prodekane, die Fakultätsmanagerin oder der Fakultätsmanager, die Dekanatsassistentin oder der Dekanatsassistent sowie das Dekanatssekretariat bilden das Dekanat.
-
-<sup>2</sup> Die Dekanin oder der Dekan leitet das Dekanat.
+7
 
 ### § 17 <a id="art-17"></a>
 
-7
+Dekanin oder Dekan
+
+<sup>1</sup> Die Dekanin oder der Dekan führt die Geschäfte der Fakultät und vertritt sie nach aussen. Sie oder er ist der Fakultätsversammlung rechenschaftspflichtig.
 
 <sup>2</sup> In zeitlich dringenden Fällen ist die Dekanin oder der Dekan berechtigt, Geschäfte der Fakultätsversammlung zu erledigen – vorbehältlich deren nachträglicher Zustimmung.
 
@@ -229,11 +231,11 @@ Zusammensetzung
 
 Prodekaninnen und Prodekane
 
-<sup>1</sup> Die Fakultätsversammlung wählt auf Vorschlag der Dekanin oder des Dekans aus der Gruppe der ordentlichen und ausserordentlichen Professorinnen und Professoren Prodekaninnen und Prodekane. Die Amtsperiode beträgt in der Regel zwei Jahre. Wiederwahl ist möglich. Die Gesamtamtsdauer beträgt maximal sechs Jahre.
+<sup>1</sup> Die Fakultätsversammlung wählt auf Vorschlag der Dekanin oder des Dekans aus der Gruppe der ordentlichen und ausserordentlichen Professorinnen und Professoren Prodekaninnen und Prodekane. Die Amtsperiode beträgt in der Regel zwei Jahre. Wiederwahl ist möglich. Die Gesamtamtsdauer beträgt maximal sechs Jahre. 8
 
 <sup>2</sup> Prodekaninnen oder Prodekane können die Dekanin oder den Dekan im Falle einer Verhinderung oder in ihrem oder seinem Auftrag in allen Angelegenheiten vertreten.
 
-<sup>3</sup> Den Prodekanninen und Prodekanen können spezifische Zuständigkeiten zugewiesen werden. 8
+<sup>3</sup> Den Prodekaninnen und Prodekanen können spezifische Zuständigkeiten zugewiesen werden.
 
 ### § 19 <a id="art-19"></a>
 
