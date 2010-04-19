@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [331.11](331.11%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung%20%28EG-KVG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung | EG-KVG | 1996-01-01 | 2008-10-01 |
+| [331.11](331.11%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung%20%28EG-KVG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung | EG-KVG | 1996-01-01 | 2010-04-20 |
 | [331.111](331.111%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung.md) | Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung |  | 2006-01-01 | 2010-01-01 |
 | [331.112](331.112%20Regierungsbeschluss%20zur%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%E2%80%A6%20%282005%29.md) | Regierungsbeschluss zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung |  | 2005-07-04 | 2005-07-04 |
 | [331.30](331.30%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20%C3%B6ffentlichen%20Krankenkassen%20durch%20private%20Krankenkassen.md) | Grossratsbeschluss über die Übernahme der öffentlichen Krankenkassen durch private Krankenkassen |  | 1989-01-01 | 1989-01-01 |
