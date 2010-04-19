@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [BeE 610.100](BeE%20610.100%20Finanzreglement%20%C3%BCber%20das%20Rechnungswesen%20der%20Einwohnergemeinde%20Bettingen.md) | Finanzreglement über das Rechnungswesen der Einwohnergemeinde Bettingen | Finanzreglement | 2002-01-01 | 2002-01-01 |
 | [BeE 640.100](BeE%20640.100%20Steuerordnung%20der%20Gemeinde%20Bettingen.md) | Steuerordnung der Gemeinde Bettingen |  | 2008-01-01 | 2008-01-01 |
+| [BeE 660.100](BeE%20660.100%20Reglement%20Vorfinanzierung-Fonds%20Landerwerbe%20in%20Zone%20N%C3%96I%20%28Nutzung%20im%20%C3%96ffentlichen%20Interesse%29.md) | Reglement Vorfinanzierung / Fonds Landerwerbe in Zone NÖI (Nutzung im Öffentlichen Interesse) |  | 2010-04-20 | 2010-04-20 |
