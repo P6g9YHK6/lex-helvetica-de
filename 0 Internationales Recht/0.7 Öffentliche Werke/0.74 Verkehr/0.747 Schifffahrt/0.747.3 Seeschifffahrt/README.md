@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.747.305.11](0.747.305.11%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20das%20K%C3%BCstenmeer%20und%20die%20Anschlusszone%20%281958%29.md) | Internationales Übereinkommen vom 29. April 1958 über das Küstenmeer und die Anschlusszone |  | 1966-06-17 | 2004-04-26 ([AS 2004 3619](https://fedlex.data.admin.ch/eli/oc/2004/492)) |
+| [0.747.305.11](0.747.305.11%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20das%20K%C3%BCstenmeer%20und%20die%20Anschlusszone%20%281958%29.md) | Internationales Übereinkommen vom 29. April 1958 über das Küstenmeer und die Anschlusszone |  | 1966-06-17 | 2010-04-21 ([AS 2010 2147](https://fedlex.data.admin.ch/eli/oc/2010/286)) |
 | [0.747.305.12](0.747.305.12%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Hohe%20See%20%281958%29.md) | Internationales Übereinkommen vom 29. April 1958 über die Hohe See (mit Anlagen) |  | 1966-06-17 | 2010-04-14 ([RO 1974 682](https://fedlex.data.admin.ch/eli/oc/1974/_682_)) |
 | [0.747.305.13](0.747.305.13%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Festlandsockel%20%281958%29.md) | Internationales Übereinkommen vom 29. April 1958 über den Festlandsockel |  | 1966-06-17 | 2007-08-29 ([AS 2007 4453](https://fedlex.data.admin.ch/eli/oc/2007/621)) |
 | [0.747.305.14](0.747.305.14%20Fakultatives%20Unterzeichnungsprotokoll%20%C3%BCber%20die%20obligatorische%20Beilegung%20von%20Streitigkeiten%20%281958%29.md) | Fakultatives Unterzeichnungsprotokoll vom 29. April 1958 über die obligatorische Beilegung von Streitigkeiten |  | 1966-06-17 | 2010-04-15 ([AS 2010 1711](https://fedlex.data.admin.ch/eli/oc/2010/255)) |
