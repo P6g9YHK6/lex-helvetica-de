@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,5 +25,4 @@
 | [642.132](642.132%20Verordnung%20%C3%BCber%20besondere%20Untersuchungsmassnahmen%20der%20Eidgen%C3%B6ssischen%20Steuerverwaltung.md) | Verordnung vom 31. August 1992 über besondere Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung |  | 1995-01-01 | 1995-01-01 ([AS 1992 1799](https://fedlex.data.admin.ch/eli/oc/1992/1799_1799_1799)) |
 | [642.14](642.14%20Bundesgesetz%20%C3%BCber%20die%20Harmonisierung%20der%20direkten%20Steuern%E2%80%A6%20%28Steuerharmonisierungsgesetz%2C%20StHG%29.md) | Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) | StHG | 1993-01-01 | 2010-01-01 ([AS 2008 4453](https://fedlex.data.admin.ch/eli/oc/2008/618)) |
 | [642.141](642.141%20Verordnung%20%C3%BCber%20die%20Anwendung%20des%20Steuerharmonisierungsgesetzes%20im%20interkantonalen%20Verh%C3%A4ltnis.md) | Verordnung vom 9. März 2001 über die Anwendung des Steuerharmonisierungsgesetzes im interkantonalen Verhältnis |  | 2001-01-01 | 2001-01-01 ([AS 2001 1058](https://fedlex.data.admin.ch/eli/oc/2001/158)) |
-| [642.15](642.15%20Bundesgesetz%20%C3%BCber%20die%20Risikokapitalgesellschaften.md) | Bundesgesetz vom 8. Oktober 1999 über die Risikokapitalgesellschaften |  | 2000-05-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [642.151](642.151%20Verordnung%20%C3%BCber%20die%20Risikokapital-Gesellschaften%20%28VRKG%29.md) | Verordnung vom 5. April 2000 über die Risikokapital-Gesellschaften (VRKG) | VRKG | 2000-05-01 | 2000-05-01 ([AS 2000 1023](https://fedlex.data.admin.ch/eli/oc/2000/158)) |
