@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -28,3 +28,4 @@
 | [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 23. April 2008 (TSchV) | TSchV | 2008-09-01 | 2009-03-01 ([AS 2009 565](https://fedlex.data.admin.ch/eli/oc/2009/99)) |
 | [455.109.1](455.109.1%20Verordnung%20des%20EDI%20%C3%BCber%20Ausbildungen%20in%20der%20Tierhaltung%E2%80%A6%20%28Tierschutz-Ausbildungsverordnung%2C%20TSchAV%29.md) | Verordnung des EDI vom 5. September 2008 über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (Tierschutz-Ausbildungsverordnung, TSchAV) | TSchAV | 2008-10-01 | 2008-10-01 ([AS 2008 4303](https://fedlex.data.admin.ch/eli/oc/2008/609)) |
 | [455.110.1](455.110.1%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Haltung%20von%20Nutztieren%20und%20Haustieren%20%28Nutz-%20und%20Haustierverordnung%29.md) | Verordnung des BLV vom 27. August 2008 über die Haltung von Nutztieren und Haustieren (Nutz- und Haustierverordnung) |  | 2008-10-01 | 2008-10-01 ([AS 2008 4325](https://fedlex.data.admin.ch/eli/oc/2008/610)) |
+| [455.163](455.163%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Haltung%20von%20Versuchstieren%20und%20die%20Erzeugung%E2%80%A6%20%28Tierversuchsverordnung%29.md) | Verordnung des BLV vom 12. April 2010 über die Haltung von Versuchstieren und die Erzeugung gentechnisch veränderter Tiere sowie über die Verfahren bei Tierversuchen (Tierversuchsverordnung) |  | 2010-05-01 | 2010-05-01 ([AS 2010 1479](https://fedlex.data.admin.ch/eli/oc/2010/207)) |
