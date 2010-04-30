@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [511.514](511.514%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
 | [511.514.1](511.514.1%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
 | [511.515](511.515%20Interkantonale%20Vereinbarung%20%28bzw.%20Konkordat%29%20%C3%BCber%20die%20computergest%C3%BCtzte%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) | ViCLAS-Konkordat | 2010-05-01 | 2010-05-01 ([SO GS 104, 147](https://bgs.so.ch/api/de/change_documents/file_dictionaries/662/pdf_file)) |
+| [511.515.1](511.515.1%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20computergest%C3%BCtzte%20Zusammenarbeit%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Beitritt zur interkantonalen Vereinbarung vom 2. April 2009 über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) |  | 2010-05-01 | 2010-05-01 ([SO GS 104, 146](https://bgs.so.ch/api/de/change_documents/file_dictionaries/661/pdf_file)) |
 | [511.516](511.516%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-09-01 | 2004-09-01 |
 | [511.541](511.541%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-11-18 | 1996-11-18 |
 | [511.541.1](511.541.1%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Beitritt zum Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-11-18 | 1996-11-18 |
