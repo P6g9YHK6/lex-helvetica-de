@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611.1](611.1%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20%C3%B6ffentliche%20Baurecht%20%28Baugesetz%29.md) | Gesetz über die Raumplanung und das öffentliche Baurecht | Baugesetz | 2004-07-01 | 2009-08-01 |
-| [611.11](611.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20%C3%B6ffentliche%20Baurecht%20%28Bauverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht | Bauverordnung | 2002-01-01 | 2002-01-01 |
+| [611.1](611.1%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20%C3%B6ffentliche%20Baurecht%20%28Baugesetz%29.md) | Gesetz über die Raumplanung und das öffentliche Baurecht | Baugesetz | 2004-07-01 | 2010-05-01 |
+| [611.11](611.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20%C3%B6ffentliche%20Baurecht%20%28Bauverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht | Bauverordnung | 2002-01-01 | 2010-05-01 |
 | [611.12](611.12%20Verordnung%20%C3%BCber%20die%20Aussen-%20und%20Strassenreklame%20%28Reklameverordnung%29.md) | Verordnung über die Aussen- und Strassenreklame | Reklameverordnung | 2006-01-01 | 2009-01-01 |
 | [611.19](611.19%20Richtplan%20des%20Kantons%20Nidwalden.md) | Richtplan des Kantons Nidwalden |  | 2002-04-17 | 2009-04-01 |
 | [611.191](611.191%20Abbaukonzept.md) | Abbaukonzept |  | 1990-11-13 | 1990-11-13 |
