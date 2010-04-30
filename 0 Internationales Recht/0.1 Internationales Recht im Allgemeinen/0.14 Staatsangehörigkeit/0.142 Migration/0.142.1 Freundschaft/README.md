@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 177](https://img.shields.io/badge/Erlasse-177-A3261F)
+![Erlasse: 178](https://img.shields.io/badge/Erlasse-178-A3261F)
 
 ## Bereiche
 
@@ -165,6 +165,7 @@
 | [0.142.116.637](0.142.116.637%20Abkommen%20mit%20der%20Regierung%20von%20Rum%C3%A4nien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281999%29.md) | Abkommen vom 25. November 1999 zwischen dem Schweizerischen Bundesrat und der Regierung von Rumänien über den Austausch von Stagiaires |  | 2000-07-25 | 2000-07-25 ([AS 2004 571](https://fedlex.data.admin.ch/eli/oc/2004/41)) |
 | [0.142.116.639](0.142.116.639%20Abkommen%20mit%20der%20Regierung%20von%20Rum%C3%A4nien%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%E2%80%A6%20%28mit%20Durchf%C3%BChrungsprotokoll%29.md) | Abkommen vom 13. Juni 2008 zwischen dem Schweizerischen Bundesrat und der Regierung von Rumänien über die Rückübernahme von Personen (mit Durchführungsprotokoll) |  | 2009-01-18 | 2009-01-18 ([AS 2009 1771](https://fedlex.data.admin.ch/eli/oc/2009/264)) |
 | [0.142.116.657](0.142.116.657%20Abkommen%20mit%20der%20Regierung%20der%20Russischen%20F%C3%B6deration%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281993%29.md) | Abkommen vom 2. September 1993 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Russischen Föderation über den Austausch von Stagiaires |  | 1993-09-02 | 1993-09-02 ([AS 1993 2900](https://fedlex.data.admin.ch/eli/oc/1993/2900_2900_2900)) |
+| [0.142.116.829](0.142.116.829%20Abkommen%20mit%20der%20Republik%20Serbien%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%E2%80%A6%20%28mit%20Durchf%C3%BChrungsprot.%20und%20Anh%C3%A4ngen%29.md) | Abkommen vom 30. Juni 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Durchführungsprot. und Anhängen) |  | 2010-05-01 | 2010-05-01 ([AS 2010 1685](https://fedlex.data.admin.ch/eli/oc/2010/254)) |
 | [0.142.116.859](0.142.116.859%20Protokoll%20des%20Migrationstreffens%20zwischen%20Vertretern%20der%20Schweiz%20und%20Sierra%20Leones%20in%20Freetown%20%282004%29.md) | Protokoll vom 28. Oktober 2004 des Migrationstreffens zwischen Vertretern der Schweiz und Sierra Leones vom 26.-28. Oktober 2004 in Freetown |  | 2004-10-28 | 2004-10-28 ([AS 2006 1153](https://fedlex.data.admin.ch/eli/oc/2006/207)) |
 | [0.142.116.902](0.142.116.902%20Abkommen%20mit%20der%20Regierung%20der%20Slowakischen%20Republik%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281998%29.md) | Abkommen vom 2. Juni 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Slowakischen Republik über die gegenseitige Aufhebung der Visumpflicht |  | 1998-07-02 | 1998-07-02 ([AS 2002 1146](https://fedlex.data.admin.ch/eli/oc/2002/189)) |
 | [0.142.116.907](0.142.116.907%20Abkommen%20mit%20der%20Regierung%20der%20Slowakischen%20Republik%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281995%29.md) | Abkommen vom 8. Dezember 1995 zwischen dem Schweizerischen Bundesrat und der Regierung der Slowakischen Republik über den Austausch von Stagiaires |  | 1996-02-06 | 2000-09-18 ([AS 2004 665](https://fedlex.data.admin.ch/eli/oc/2004/62)) |
