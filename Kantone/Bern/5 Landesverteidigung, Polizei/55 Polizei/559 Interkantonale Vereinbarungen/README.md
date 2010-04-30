@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [559.12](559.12%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt zum Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2005-01-01 | 2005-01-01 |
 | [559.13](559.13%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%E2%80%A6%20%28IKAPOL%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) |  | 2006-08-01 | 2006-08-01 |
 | [559.14](559.14%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
+| [559.15](559.15%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) |  | 2010-05-01 | 2010-05-01 |
 | [559.11-1](559.11-1%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1999-04-01 | 1999-04-01 |
 | [559.12-1](559.12-1%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2005-01-01 | 2005-01-01 |
 | [559.13-1](559.13-1%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2006-08-01 | 2006-08-01 |
