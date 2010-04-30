@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [216.1](216.1%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Obligationenrecht%20%28EG%20OR%29.md) | Einführungsgesetz zum Schweizerischen Obligationenrecht | EG OR | 2004-01-01 | 2009-01-01 |
-| [216.12](216.12%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Obligationenrecht.md) | Verordnung zum Einführungsgesetz zum Schweizerischen Obligationenrecht |  | 2004-01-01 | 2004-01-01 |
+| [216.12](216.12%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Obligationenrecht.md) | Verordnung zum Einführungsgesetz zum Schweizerischen Obligationenrecht |  | 2004-01-01 | 2010-05-01 ([ZG 30/113](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/582/pdf_file)) |
 | [216.3](216.3%20Einf%C3%BChrungsgesetz%20%C3%BCber%20die%20Beh%C3%B6rden%20und%20das%20Verfahren%20in%20Mietsachen.md) | Einführungsgesetz über die Behörden und das Verfahren in Mietsachen |  | 2001-04-07 | 2001-04-07 |
 | [216.5](216.5%20Verordnung%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann.md) | Verordnung betreffend Einführung des Bundesgesetzes über die Gleichstellung von Frau und Mann |  | 2001-01-01 | 2001-01-01 |
 | [216.51](216.51%20Kantonsratsbeschluss%20betreffend%20Bildung%20einer%20Kommission%20f%C3%BCr%20die%20Gleichstellung%20von%20Frau%20und%20Mann.md) | Kantonsratsbeschluss betreffend Bildung einer Kommission für die Gleichstellung von Frau und Mann |  | 2003-03-08 | 2006-12-08 |
