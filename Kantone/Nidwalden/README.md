@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 515](https://img.shields.io/badge/Erlasse-515-A3261F)
+![Erlasse: 516](https://img.shields.io/badge/Erlasse-516-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [6](6%20Bau/) | Bau - Strassen - Wasser - Energie - Verkehr | <details><summary>74 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Bau/61%20Planung%20und%20Bau/">61</a> Planung und Bau (19)<br>📂 <a href="6%20Bau/62%20Strassen/">62</a> Strassen (6)<br>📂 <a href="6%20Bau/63%20Wasserrecht/">63</a> Wasserrecht (7)<br>📂 <a href="6%20Bau/64%20Energie/">64</a> Energie (23)<br>📂 <a href="6%20Bau/65%20Verkehr/">65</a> Verkehr (19)</details> |
 | [7](7%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>80 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Gesundheit/71%20Gesundheit/">71</a> Gesundheit (33)<br>📂 <a href="7%20Gesundheit/72%20Umweltschutz/">72</a> Umweltschutz (10)<br>📂 <a href="7%20Gesundheit/73%20Arbeit/">73</a> Arbeit (4)<br>📂 <a href="7%20Gesundheit/74%20Sozialversicherung/">74</a> Sozialversicherung (20)<br>📂 <a href="7%20Gesundheit/75%20Wohnverh%C3%A4ltnisse/">75</a> Wohnverhältnisse (2)<br>📂 <a href="7%20Gesundheit/76%20F%C3%BCrsorge/">76</a> Fürsorge (11)</details> |
 | [8](8%20Wirtschaft/) | Wirtschaft | <details><summary>71 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Wirtschaft/81%20Wirtschaftliche%20Entwicklung/">81</a> Wirtschaftliche Entwicklung (2)<br>📂 <a href="8%20Wirtschaft/82%20Landwirtschaft/">82</a> Landwirtschaft (21)<br>📂 <a href="8%20Wirtschaft/83%20Forstwesen/">83</a> Forstwesen (3)<br>📂 <a href="8%20Wirtschaft/84%20Jagd%20und%20Fischerei/">84</a> Jagd und Fischerei (23)<br>📂 <a href="8%20Wirtschaft/85%20Industrie%20und%20Gewerbe/">85</a> Industrie und Gewerbe (6)<br>📂 <a href="8%20Wirtschaft/86%20Handel/">86</a> Handel (16)</details> |
-| [9](9%20Polizei/) | Polizei | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Polizei/91%20Organisation/">91</a> Organisation (11)<br>📂 <a href="9%20Polizei/92%20Schutz%20der%20%C3%B6ffentlichen%20Ordnung%20und%20Sicherheit/">92</a> Schutz der öffentlichen Ordnung und Sicherheit (4)<br>📂 <a href="9%20Polizei/93%20Gewerbepolizei/">93</a> Gewerbepolizei (8)</details> |
+| [9](9%20Polizei/) | Polizei | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Polizei/91%20Organisation/">91</a> Organisation (12)<br>📂 <a href="9%20Polizei/92%20Schutz%20der%20%C3%B6ffentlichen%20Ordnung%20und%20Sicherheit/">92</a> Schutz der öffentlichen Ordnung und Sicherheit (4)<br>📂 <a href="9%20Polizei/93%20Gewerbepolizei/">93</a> Gewerbepolizei (8)</details> |
