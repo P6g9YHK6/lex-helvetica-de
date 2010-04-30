@@ -3,24 +3,49 @@ canton: "BL"
 nr: "540"
 title: "Gastgewerbegesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/540"
-version_date: "2007-01-01"
+version_date: "2010-05-01"
 type: "Gesetz"
 adopted: "2003-06-05"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
+# Erlasstitel Gastgewerbegesetz
+
+SGS-Nr.
+
+GS-Nr. 34.1331
+
+Erlassdatum 5. Juni 2003 (LRV 2003-037)
+
+In Kraft seit 1. Januar 2004
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 17.05.2009 | 36.1163 | 01.05.2010 | Gesetzesinitiative (LRV 2008-179); in |
+
+der Volksabstimmung vom 17. Mai 2009 angenommen.
+
+| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
+|---|---|---|---|
+
 1
 
-# Gastgewerbegesetz
+## Gastgewerbegesetz
 
-Vom 5. Juni 2003[^preamble-1]
+Vom 5. Juni 2003[^gastgewerbegesetz-1]
 
 GS 34.1331
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1 und 125 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
-[^preamble-1]: In der Volksabstimmung vom 30. November 2003 angenommen.
+[^gastgewerbegesetz-1]: In der Volksabstimmung vom 30. November 2003 angenommen.
 
 ## A. Geltungsbereich
 
@@ -40,9 +65,9 @@ Die entgeltliche Abgabe von Speisen und Getränken zum Genuss an Ort und Stelle 
 
 ### § 3 Ausnahmen <a id="art-3"></a>
 
-Von der Bewilligungspflicht nach § 2 sind ausgenommen: a. Spitäler, Heil- und Pflegeanstalten sowie vom Bund, Kanton oder von der Gemeinde betriebene oder anerkannte Anstalten, Schulen und Heime in Bezug auf Patientinnen und Patienten, Schülerinnen und Schüler, Insassinnen und Insassen, Bewohnerinnen und Bewohner, Tagesaufenthalterinnen und Tagesaufenthalter, deren Besucherinnen und Besucher sowie das Personal;
+Von der Bewilligungspflicht nach § 2 sind ausgenommen:
 
-b. das Beherbergen von Gästen in Ferienwohnungen und -häusern sowie auf Campingplätzen;
+a. Spitäler, Heil- und Pflegeanstalten sowie vom Bund, Kanton oder von der Gemeinde betriebene oder anerkannte Anstalten, Schulen und Heime in Bezug auf Patientinnen und Patienten, Schülerinnen und Schüler, Insassinnen und Insassen, Bewohnerinnen und Bewohner, Tagesaufenthalterinnen und Tagesaufenthalter, deren Besucherinnen und Besucher sowie das Personal; b. das Beherbergen von Gästen in Ferienwohnungen und -häusern sowie auf Campingplätzen;
 
 c. Alkoholfreie Gastwirtschaftsbetriebe mit maximal 10 Plätzen sowie Privatpensionen mit maximal 5 Plätzen.
 
@@ -74,7 +99,7 @@ c. Anlässe (Gelegenheitswirtschaften).
 
 <sup>2</sup> Diese Gewähr ist in der Regel insbesondere dann nicht gegeben, wenn die Gesuchstellerin bzw. der Gesuchsteller:
 
-a. persönlich oder mit einer durch sie bzw. ihn geführten Firma im Gastwirtschaftsbereich aus betrieblichen Gründen in Konkurs geraten ist oder gerät oder entsprechende Verlustscheine vorliegen, oder 3
+a. persönlich oder mit einer durch sie bzw. ihn geführten Firma im Gastwirtschaftsbereich aus betrieblichen Gründen in Konkurs geraten ist oder gerät oder entsprechende Verlustscheine vorliegen, oder
 
 b. Verstösse gegen straf- oder verwaltungsrechtliche Bestimmungen aufweist, welche für die Betriebsführung relevant sind.
 
@@ -82,7 +107,7 @@ b. Verstösse gegen straf- oder verwaltungsrechtliche Bestimmungen aufweist, wel
 
 <sup>1</sup> Die Erteilung einer Bewilligung nach § 4 Absatz 1 Buchstabe a setzt das Bestehen einer Fachprüfung voraus (Fähigkeitsausweis).
 
-<sup>2</sup> Die Prüfungsbedingungen, die Prüfungsfächer und die Organisation der Prüfungen werden in der Verordnung geregelt. Der Regierungsrat erlässt die Verordnung nach Anhören der Organisationen des Gastwirtschaftsgewerbes.
+Die Prüfungsbedingungen, die Prüfungsfächer und die Organisation der Prüfungen werden in der Verordnung geregelt. Der Regierungsrat erlässt die Verordnung nach Anhören der Organisationen des Gastwirtschaftsgewerbes.
 
 <sup>3</sup> Auswärtige Fachprüfungen mit Fähigkeitsausweis werden ganz oder teilweise anerkannt, wenn ihre Bedingungen denjenigen des Kantons Basel-Landschaft gleichwertig sind.
 
@@ -108,15 +133,15 @@ g. Inhaberinnen und Inhaber von Betrieben gemäss der altrechtlichen Patentart "
 
 <sup>1</sup> Die Bewilligung wird erteilt, wenn aufgrund der konkreten Verhältnisse bezüglich Standort, Betriebscharakter und baulicher Gegebenheiten keine übermässige Beeinträchtigung der Wohnqualität und keine unzumutbare Störung der öffentlichen Ruhe, Ordnung oder Sicherheit zu erwarten sind.
 
-Jeder Betrieb oder Anlass muss die für einwandfreie Hygiene und Immissions- 4
+<sup>2</sup> Jeder Betrieb oder Anlass muss die für einwandfreie Hygiene und Immissionsschutz erforderlichen Einrichtungen aufweisen.
 
-schutz erforderlichen Einrichtungen aufweisen.
+<sup>3</sup> Die für die Bewilligung zuständige Behörde nimmt die erforderlichen Erhebungen vor und kann die Erteilung der Bewilligung an Bedingungen knüpfen und/oder mit Auflagen versehen. 4
 
-<sup>3</sup> Die für die Bewilligung zuständige Behörde nimmt die erforderlichen Erhebungen vor und kann die Erteilung der Bewilligung an Bedingungen knüpfen und/oder mit Auflagen versehen.
+### § 10[^art_10-1] Rauchverbot in Innenräumen <a id="art-10"></a>
 
-### § 10 Nichtraucherbereiche <a id="art-10"></a>
+In öffentlich zugänglichen Räumen ist das Rauchen verboten. Zum Zweck des Rauchens eigens abgetrennte, unbediente und mit eigener Lüftung versehene Räume (sog. Fumoirs) sind vom Rauchverbot ausgenommen. Auf Rauchverbote ist deutlich hinzuweisen.
 
-In Betrieben nach § 4 Absatz 1 Buchstabe a sind entsprechend dem Bedarf und den räumlichen Möglichkeiten Nichtrauchertische oder -abteile bereitzustellen.
+[^art_10-1]: Fassung vom 17. Mai 2009 (GS 36.1163), in Kraft seit 1. Mai 2010 (Gesetzesinitiative).
 
 ## II. Ausübung des Gewerbes
 
@@ -142,13 +167,11 @@ In Betrieben nach § 4 Absatz 1 Buchstabe a sind entsprechend dem Bedarf und den
 
 ### § 14 Besondere Öffnungszeiten <a id="art-14"></a>
 
-<sup>1</sup> Die gemäss § 19 zuständige Behörde kann auf Antrag oder von Amtes wegen für einzelne Betriebe, generell oder an bestimmten Tagen, oder für Anlässe längere oder kürzere Öffnungszeiten festlegen, sofern die Voraussetzungen der 5
+<sup>1</sup> Die gemäss § 19 zuständige Behörde kann auf Antrag oder von Amtes wegen für einzelne Betriebe, generell oder an bestimmten Tagen, oder für Anlässe längere oder kürzere Öffnungszeiten festlegen, sofern die Voraussetzungen der §§ 9 und 11 erfüllt sind.
 
-§§ 9 und 11 erfüllt sind.
+<sup>2</sup> Der Regierungsrat kann bei Feiertagen und die Justiz-, Polizei- und Militärdirektion bei besonderen Ereignissen abweichende Öffnungszeiten für alle Betriebe oder Anlässe festlegen. 5
 
-<sup>2</sup> Der Regierungsrat kann bei Feiertagen und die Justiz-, Polizei- und Militärdirektion bei besonderen Ereignissen abweichende Öffnungszeiten für alle Betriebe oder Anlässe festlegen.
-
-<sup>3</sup> Bei besonderen, auf die Gemeinde bezogenen Ereignissen kann der Gemeinderat längere Öffnungszeiten für alle Betriebe in der Gemeinde bewilligen. Die Justiz-, Polizei- und Militärdirektion ist umgehend zu orientieren.
+Bei besonderen, auf die Gemeinde bezogenen Ereignissen kann der Gemeinderat längere Öffnungszeiten für alle Betriebe in der Gemeinde bewilligen. Die Justiz-, Polizei- und Militärdirektion ist umgehend zu orientieren.
 
 ### § 15 Alkoholabgabe (Ausschank und Verkauf) <a id="art-15"></a>
 
@@ -179,15 +202,15 @@ Bei Betrieben oder Anlässen mit Alkoholabgabe müssen mindestens 2 alkoholfreie
 
 <sup>1</sup> Die Beherbergungsbetriebe sind verpflichtet, von jedem der bei ihnen logierenden Gäste einen Meldeschein ausfüllen zu lassen und diesen innert 24 Stunden der Polizei Basel-Landschaft zuzuleiten.
 
-<sup>2</sup> Die Gäste sind verpflichtet, die Meldescheine vollständig und wahrheitsgetreu auszufüllen. 6
+<sup>2</sup> Die Gäste sind verpflichtet, die Meldescheine vollständig und wahrheitsgetreu auszufüllen.
 
 ## C. Kleinhandel mit gebrannten Wassern
 
 ### § 18 Gebrannte Wasser <a id="art-18"></a>
 
-<sup>1</sup> Der Kleinhandel mit gebrannten Wassern untersteht den Bestimmungen des Bundesrechts und ist nach dessen Massgabe bewilligungspflichtig.
+<sup>1</sup> Der Kleinhandel mit gebrannten Wassern untersteht den Bestimmungen des Bundesrechts und ist nach dessen Massgabe bewilligungspflichtig. 6
 
-<sup>2</sup> Die Bewilligung bezeichnet einen bestimmten Betrieb und eine bestimmte, für die Betriebsführung verantwortliche natürliche und handlungsfähige Person. Die übrigen im Betrieb arbeitenden Personen sind nach Massgabe ihres Aufgabenbereichs ebenfalls für die Einhaltung der Vorschriften verantwortlich.
+Die Bewilligung bezeichnet einen bestimmten Betrieb und eine bestimmte, für die Betriebsführung verantwortliche natürliche und handlungsfähige Person. Die übrigen im Betrieb arbeitenden Personen sind nach Massgabe ihres Aufgabenbereichs ebenfalls für die Einhaltung der Vorschriften verantwortlich.
 
 <sup>3</sup> Inhaberinnen und Inhaber einer Bewilligung nach § 4 benötigen für die Abgabe gebrannter Wasser keine zusätzliche Bewilligung.
 
@@ -215,9 +238,9 @@ b. für Anlässe nach § 4 Absatz 1 Buchstabe c von der Gemeinde, in welcher der
 
 ### § 21 Mitwirkung der Gemeinden <a id="art-21"></a>
 
-<sup>1</sup> Vor Erteilung oder Abänderung einer Bewilligung nach den §§ 4 Absatz 1 Buchstaben a und b sowie 14 Absatz 1 erhält die Gemeinde, in welcher sich der Betrieb befindet, Gelegenheit zur Stellungnahme innert 10 Tagen. 7
+<sup>1</sup> Vor Erteilung oder Abänderung einer Bewilligung nach den §§ 4 Absatz 1 Buchstaben a und b sowie 14 Absatz 1 erhält die Gemeinde, in welcher sich der Betrieb befindet, Gelegenheit zur Stellungnahme innert 10 Tagen.
 
-Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde beim Regierungsrat erheben.
+<sup>2</sup> Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde beim Regierungsrat erheben. 7
 
 ## E. Gebühren
 
@@ -253,11 +276,9 @@ Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde beim Regi
 
 <sup>2</sup> Wo die Gemeinde für die Bewilligungserteilung zuständig ist, teilt sie ihre Entscheide auch den mitbefassten kantonalen Behörden mit und ist für den Vollzug besorgt.
 
-<sup>3</sup> Kontrollen in den Betrieben können jederzeit und ohne Vorankündigung erfolgen. Die Betriebsinhaberinnen bzw. Betriebsinhaber sind verpflichtet, den zu- 8
+<sup>3</sup> Kontrollen in den Betrieben können jederzeit und ohne Vorankündigung erfolgen. Die Betriebsinhaberinnen bzw. Betriebsinhaber sind verpflichtet, den zuständigen Behörden jederzeit Zutritt zu allen Räumlichkeiten des Betriebs zu gewähren.
 
-ständigen Behörden jederzeit Zutritt zu allen Räumlichkeiten des Betriebs zu gewähren.
-
-<sup>4</sup> Die zuständigen Behörden können verdeckte Testkäufe vornehmen. Nach deren Durchführung werden die Betriebe über das Ergebnis informiert.
+<sup>4</sup> Die zuständigen Behörden können verdeckte Testkäufe vornehmen. Nach deren Durchführung werden die Betriebe über das Ergebnis informiert. 8
 
 ### § 27 Information <a id="art-27"></a>
 
@@ -289,13 +310,13 @@ d. Entzug der Bewilligung sowie die vorübergehende oder dauernde Schliessung de
 
 a. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im Besitz der entsprechenden Bewilligung zu sein;
 
-b. die Verpflichtungen nach diesem Gesetz nicht erfüllt; 9
+b. die Verpflichtungen nach diesem Gesetz nicht erfüllt;
 
 c. die in einer Bewilligung eingeräumten Rechte überschreitet;
 
 d. die gestützt auf § 26 Absatz 3 oder § 28 dieses Gesetzes getroffenen Anordnungen missachtet;
 
-e. den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer gültigen Freinachtbewilligung zu sein;
+e. den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer gültigen Freinachtbewilligung zu sein; 9
 
 f. sich den Anordnungen der Betriebsinhaberin bzw. des Betriebsinhabers oder der Polizei widersetzt oder andere Gäste belästigt und dadurch die Aufrechterhaltung der Ordnung in der Gaststätte erschwert.
 
@@ -326,7 +347,9 @@ Das Gesetz vom 26. Februar 1959 über das Gastgewerbe und den Klein- und Mittelh
 
 #### § 33 Inkrafttreten <a id="art-33"></a>
 
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes . 10
+
+www.bl.ch/lex
 
 <sup>2</sup> GS 29.276, SGS 100
 
