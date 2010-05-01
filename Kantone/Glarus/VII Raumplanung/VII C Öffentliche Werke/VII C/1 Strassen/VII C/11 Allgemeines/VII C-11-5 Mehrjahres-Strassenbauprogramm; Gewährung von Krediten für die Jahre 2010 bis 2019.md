@@ -3,36 +3,48 @@ canton: "GL"
 nr: "VII C/11/5"
 title: "Mehrjahres-Strassenbauprogramm; Gewährung von Krediten für die Jahre 2010 bis 2019"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.5"
-version_date: "1999-05-02"
+version_date: "2010-05-02"
 type: "Anderes"
 adopted: "2010-05-02"
 in_force_since: "1999-05-02"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# VII C/11/5
+# Mehrjahres-Strassenbauprogramm; Gewährung von Krediten für die Jahre 2010 bis 2019
 
-## Beschluss über den Ausbau der Kantonsstrassen; Gewährung von Krediten für die Jahre 2000–2004
+Vom 02.05.2010 (Stand 02.05.2010)
 
-(Erlassen von der Landsgemeinde am 2. Mai 1999)
+(Erlassen von der Landsgemeinde am 2. Mai 2010)
 
-1\. Die Landsgemeinde gewährt für die Fortsetzung der Korrektionen und die teilweise Neuerstellung der Kantonsstrassen folgende Kredite für die Jahre 2000–2004: 1.1 A 17 Urnerboden–Linthal – für neue Bauvorhaben Fr. 25 380 000 1.2 A 17 Linthal–Näfels
+## Ziff. 1
 
-| – für neue Bauvorhaben | Fr. | 3 930 000 |
-|---|---|---|
+<sup>1</sup> Die Landsgemeinde gewährt für Sanierungen und Neuanlagen von Kantonsstrassen folgende Kredite für die Jahre 2010 bis 2019:
 
-1.3 übrige Kantonsstrassen
+- a. Bestehende Kantonsstrassen · Fr.
+  - 1. Schmittenkehre–Pfaffenrank an der Klausenstrasse · 9'500'000
+  - 2. Ergänzung Steinschlagschutz an der Sernftalstrasse · 860'000
+  - 3. Linthbrücke Mitlödi · 4'200'000
+  - 4. Kantonsstr. Glarus: Rückbau, Umgestaltung Zentrum · 1'000'000
+  - 5. Linthbrücke Näfels–Mollis · 5'600'000
+  - 6. Steinschlagschutz an der Kerenzerbergstrasse · 4'300'000
+- b. Neue Kantonsstrassen
+  - 1. Verbindung Leimen–Holenstein · 3'940'000
+  - 2. Querspange Netstal Nord · 17'100'000
+  - 3. Stichstrasse Näfels–Mollis · 19'200'000
+- c. Total Bruttokredit (Preisbasis Oktober 2008) · 65'700'000
 
-| – für den Abschluss laufender Arbeiten | Fr. | 586 000 |
-|---|---|---|
-| – für neue Bauvorhaben | Fr. | 7 000 000 |
-| Total Bruttokredit (Preisbasis November 1998) | Fr. 36 896 000 |
-| 2. | Die Durchführung der Korrektionen und die Freigabe der entsprechen- |
+## Ziff. 2
 
-den Kredite hat nach jährlichen Bauprogrammen zu erfolgen, die vom Regierungsrat dem Landrat zu unterbreiten sind; es sind hierbei die jeweiligen finanziellen Möglichkeiten des Staatshaushaltes und die Dringlichkeit der Projekte zu berücksichtigen. Der Landrat ist berechtigt, innerhalb der einzelnen unter Ziffer 1 angeführten drei Kreditpositionen für neue Bauvorhaben Verschiebungen vorzunehmen.
+<sup>1</sup> Die Durchführung der Sanierungen und Neuanlagen und die Freigabe der entsprechenden Kredite hat nach jährlichen Bauprogrammen zu erfolgen, die vom Regierungsrat dem Landrat zu unterbreiten sind. Es sind hierbei die finanziellen Möglichkeiten des Staatshaushaltes und die Dringlichkeit der Projekte zu berücksichtigen.
 
-3\. Die Finanzierung und Tilgung erfolgt nach Artikel 88 des Strassengesetzes[^beschluss_über_den_ausbau_der_kantonsstr-1].
+## Ziff. 3
 
-4\. Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>1</sup> Die Finanzierung und Tilgung erfolgt nach Artikel 88 des Strassengesetzes[^ziff_3-1].
 
-[^beschluss_über_den_ausbau_der_kantonsstr-1]: GS VII C/11/1 1.7.1999–24
+[^ziff_3-1]: GS [VII C/11/1](https://gesetze.gl.ch/data/VII-C.11.1/de)
+
+## Ziff. 4
+
+<sup>1</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+SBE XI/5 325
