@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [419.100](419.100%20Schulgeldverordnung.md) | Schulgeldverordnung |  | 2000-07-01 | 2010-01-01 |
 | [419.300](419.300%20Verordnung%20%C3%BCber%20Studien-%2C%20Kurs-%20und%20Verwaltungsgeb%C3%BChren%E2%80%A6%20%28Geb%C3%BChrenverordnung%20Berufsbildung%29.md) | Verordnung über Studien-, Kurs- und Verwaltungsgebühren in der kantonalen Berufsbildung | Gebührenverordnung Berufsbildung | 2001-08-13 | 2008-08-11 |
+| [419.500](419.500%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen.md) | Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2010-05-02 | 2010-05-02 |
 | [419.510](419.510%20Beschluss%20des%20Regierungsrates%20betreffend%20Beitritt%E2%80%A6%20%28Landwirtschaftliche%20Schulgeldvereinbarung%29.md) | Beschluss des Regierungsrates betreffend Beitritt zur interkantonalen Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 2001-09-01 | 2001-09-01 |
 | [419.550](419.550%20Regierungsratsbeschluss%20betreffend%20Genehmigung%20des%20Regionalen%20Schulabkommens%20%C3%BCber%20die%20Finanzierung%E2%80%A6.md) | Regierungsratsbeschluss betreffend Genehmigung des Regionalen Schulabkommens über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe |  | 2001-01-01 | 2005-07-01 |
 | [419.600](419.600%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule%20%28HarmoS%29.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS | 2009-08-01 | 2009-08-01 |
