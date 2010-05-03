@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [215.352](215.352%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20Kantonsschule%20Ausserschwyz%20durch%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%20aus%E2%80%A6.md) | Vereinbarung über den Besuch der Kantonsschule Ausserschwyz durch Schülerinnen und Schüler aus dem Kanton St.Gallen |  | 1989-05-02 | 1989-05-02 |
 | [215.353](215.353%20Vereinbarung%20betreffend%20%C3%9Cbernahme%20der%20st%C3%A4dtischen%20Mittelschule%20Talhof%20durch%20den%20Staat.md) | Vereinbarung betreffend Übernahme der städtischen Mittelschule Talhof durch den Staat |  | 1992-01-01 | 1992-01-01 |
 | [215.354](215.354%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%20Thurgau%20an%20der%20Kantonsschule%20Wil.md) | Vereinbarung über die Beteiligung des Kantons Thurgau an der Kantonsschule Wil |  | 2000-09-24 | 2000-09-24 |
+| [215.355](215.355%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Appenzell%20Ausserrhoden%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Appenzell Ausserrhoden über die gegenseitige Aufnahme von Mittelschülerinnen und Mittelschülern |  | 2010-05-04 | 2010-05-04 |
 | [215.394.1](215.394.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20den%20Turnanlagen%20der%20Kantonsschule%20St.Gallen.md) | Grossratsbeschluss über bauliche Massnahmen an den Turnanlagen der Kantonsschule St.Gallen |  | 1994-06-16 | 1994-06-16 |
 | [215.395.1](215.395.1%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Kantonsschule%20Wil.md) | Grossratsbeschluss über den Neubau der Kantonsschule Wil |  | 2000-09-25 | 2000-09-25 |
 | [215.395.10](215.395.10%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtragskredit%20nach%20Ziff.%203%20des%20Grossratsbeschlusses%E2%80%A6.md) | Kantonsratsbeschluss über einen Nachtragskredit nach Ziff. 3 des Grossratsbeschlusses über den Neubau der Kantonsschule Wil |  | 2003-04-03 | 2003-04-03 |
