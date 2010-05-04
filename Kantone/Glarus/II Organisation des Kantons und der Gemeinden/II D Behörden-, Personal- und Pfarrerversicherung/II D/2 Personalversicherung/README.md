@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [II D/2/1](II%20D-2-1%20Stiftungsurkunde%20f%C3%BCr%20die%20Glarner%20Pensionskasse.md) | Stiftungsurkunde für die Glarner Pensionskasse |  | 2001-01-01 | 2005-07-01 |
+| [II D/2/1](II%20D-2-1%20Stiftungsurkunde%20f%C3%BCr%20die%20Glarner%20Pensionskasse.md) | Stiftungsurkunde für die Glarner Pensionskasse |  | 2001-01-01 | 2010-05-05 |
 | [II D/2/2](II%20D-2-2%20Verordnung%20%C3%BCber%20die%20Teuerungszulagen%20f%C3%BCr%20die%20Rentner%20und%20Sparmitglieder%20der%20Pensionskasse.md) | Verordnung über die Teuerungszulagen für die Rentner und Sparmitglieder der Pensionskasse |  | 2001-01-01 | 2001-01-01 |
