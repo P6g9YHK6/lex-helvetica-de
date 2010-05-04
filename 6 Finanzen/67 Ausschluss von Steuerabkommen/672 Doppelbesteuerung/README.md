@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [672.911.81](672.911.81%20Verordnung%20zum%20schweizerisch-s%C3%BCdafrikanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 14. November 2007 zum schweizerisch-südafrikanischen Doppelbesteuerungsabkommen |  | 2009-01-27 | 2009-01-27 ([AS 2009 867](https://fedlex.data.admin.ch/eli/oc/2009/146)) |
 | [672.913.610](672.913.610%20Verordnung%20zum%20schweizerisch-deutschen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 30. April 2003 zum schweizerisch-deutschen Doppelbesteuerungsabkommen |  | 2003-07-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.916.31](672.916.31%20Verordnung%20zum%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20zur%20Vermeidung%E2%80%A6%20%28Besteuerung%20von%20Grenzg%C3%A4ngern%29.md) | Verordnung vom 18. Dezember 1974 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Besteuerung von Grenzgängern) |  | 1975-01-01 | 1975-01-01 ([AS 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
+| [672.924.51](672.924.51%20Verordnung%20zum%20schweizerisch-chilenischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 29. Oktober 2008 zum schweizerisch-chilenischen Doppelbesteuerungsabkommen |  | 2010-05-05 | 2010-05-05 ([AS 2010 2213](https://fedlex.data.admin.ch/eli/oc/2010/314)) |
 | [672.931.41](672.931.41%20Verordnung%20zum%20schweizerisch-d%C3%A4nischen%20Doppelbesteuerungsabkommen%20%28Einkommens-%20und%20Verm%C3%B6genssteuern%29.md) | Verordnung vom 18. Dezember 1974 zum schweizerisch-dänischen Doppelbesteuerungsabkommen (Einkommens- und Vermögenssteuern) |  | 1975-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.933.21](672.933.21%20Verordnung%20zum%20schweizerisch-spanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 6. September 2006 zum schweizerisch-spanischen Doppelbesteuerungsabkommen |  | 2007-06-01 | 2007-06-01 ([AS 2007 2075](https://fedlex.data.admin.ch/eli/oc/2007/295)) |
 | [672.933.61](672.933.61%20Verordnung%20zum%20schweizerisch-amerikanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 15. Juni 1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 1996 |  | 1998-02-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
