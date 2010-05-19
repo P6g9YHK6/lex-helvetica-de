@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.100](411.100%20Verordnung%20%C3%BCber%20die%20Schulsynode%20des%20Kantons%20Basel-Stadt.md) | Verordnung über die Schulsynode des Kantons Basel-Stadt |  | 1989-02-05 | 1989-02-05 |
+| [411.100](411.100%20Verordnung%20%C3%BCber%20die%20Staatliche%20Schulsynode%20des%20Kantons%20Basel-Stadt.md) | Verordnung über die Staatliche Schulsynode des Kantons Basel-Stadt |  | 1989-02-05 | 2010-05-20 |
 | [411.150](411.150%20Verordnung%20betreffend%20die%20T%C3%A4tigkeit%20der%20Schulr%C3%A4te%20der%20Volksschulen.md) | Verordnung betreffend die Tätigkeit der Schulräte der Volksschulen |  | 2009-08-10 | 2009-08-10 |
 | [411.200](411.200%20Ordnung%20f%C3%BCr%20die%20T%C3%A4tigkeit%20der%20Schulinspektionen.md) | Ordnung für die Tätigkeit der Schulinspektionen |  | 2001-07-01 | 2001-07-01 |
 | [411.300](411.300%20Ordnung%20f%C3%BCr%20die%20Volksschulleitung.md) | Ordnung für die Volksschulleitung |  | 2009-08-10 | 2009-08-10 |
