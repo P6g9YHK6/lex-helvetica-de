@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [721.3.18](721.3.18%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Galm%20S%C3%BCd%2C%20auf%20dem%20Gebiet%20der%20Gemeinden%20Gurmels%2C%20Jeuss%E2%80%A6.md) | Verordnung über das Waldreservat Galm Süd, auf dem Gebiet der Gemeinden Gurmels, Jeuss und des Staatswalds Galm |  | 2003-12-16 | 2003-12-16 ([FR 2003_189](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3063/pdf_file)) |
 | [721.3.19](721.3.19%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Tannholz%E2%80%93Remlitswilholz%20auf%20dem%20Gebiet%20der%20Gemeinde%20St.%20Ursen.md) | Verordnung über das Waldreservat Tannholz–Remlitswilholz auf dem Gebiet der Gemeinde St. Ursen |  | 2008-02-11 | 2008-02-11 ([FR 2008_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/561/pdf_file)) |
 | [721.3.20](721.3.20%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Iles%20de%20Villeneuve%20auf%20dem%20Gebiet%20der%20Gemeinde%20Villeneuve.md) | Verordnung über das Waldreservat Iles de Villeneuve auf dem Gebiet der Gemeinde Villeneuve |  | 2010-03-02 | 2010-03-02 ([FR 2010_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/137/pdf_file)) |
+| [721.3.21](721.3.21%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Le%20Lap%C3%A9%20auf%20dem%20Gebiet%20der%20Gemeinde%20Charmey.md) | Verordnung über das Waldreservat Le Lapé auf dem Gebiet der Gemeinde Charmey |  | 2010-05-26 | 2010-05-26 ([FR 2010_063](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/317/pdf_file)) |
