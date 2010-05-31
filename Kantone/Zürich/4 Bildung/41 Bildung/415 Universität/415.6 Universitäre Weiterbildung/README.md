@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,8 @@
 | [415.624](415.624%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Spiritualit%C3%A4t%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Spiritualität an der Theologischen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
 | [415.625](415.625%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Bibelwissenschaften%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Bibelwissenschaften an der Theologischen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
 | [415.626](415.626%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Real%20Estate%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Real Estate an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
+| [415.627](415.627%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Angewandter%20Liturgik%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Angewandter Liturgik an der Theologischen Fakultät der Universität Zürich |  | 2010-06-01 | 2010-06-01 |
+| [415.628](415.628%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Informatik%20an%20Gymnasien%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Informatik an Gymnasien an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-06-01 | 2010-06-01 |
+| [415.629](415.629%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Parodontologie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Parodontologie an der Medizinischen Fakultät der Universität Zürich |  | 2010-06-01 | 2010-06-01 |
+| [415.631](415.631%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Postvention%20nach%20H%C3%A4uslicher%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Postvention nach Häuslicher Gewalt an der Theologischen Fakultät der Universität Zürich |  | 2010-06-01 | 2010-06-01 |
+| [415.632](415.632%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Kirchen-%20und%20Gemeindeentwicklung%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Kirchen- und Gemeindeentwicklung unter urbanen Bedingungen an der Theologischen Fakultät der Universität Zürich |  | 2010-06-01 | 2010-06-01 |
