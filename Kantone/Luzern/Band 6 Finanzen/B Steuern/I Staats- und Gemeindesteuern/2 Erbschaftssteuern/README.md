@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [815](815%20Konkordat%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Solothurn%20betreffend%20die%20Errichtung%E2%80%A6.md) | Konkordat zwischen dem Kanton Luzern und dem Kanton Solothurn betreffend die Errichtung und den Betrieb einer Schule für Wochenpflege, Säuglings- und Kinderkrankenpflege am Kinderspital Luzern |  | 1970-07-16 | 1970-07-16 |
 | [933](933%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1967-09-18 | 1967-09-19 |
 | [726a](726a%20Reglement%20%C3%BCber%20die%20Zulassung%20und%20den%20Einsatz%20von%20Jagdhunden.md) | Reglement über die Zulassung und den Einsatz von Jagdhunden |  | 1993-07-01 | 2004-04-01 |
-| [728a](728a%20Kantonale%20Tierschutzverordnung.md) | Kantonale Tierschutzverordnung |  | 1993-12-01 | 2008-01-01 |
 | [808a](808a%20Reglement%20%C3%BCber%20Ausbildung%2C%20Pr%C3%BCfungen%20und%20Promotion%20an%20den%20Schulen%20in%20Luzern%20f%C3%BCr%20Gesundheits%E2%80%A6.md) | Reglement über Ausbildung, Prüfungen und Promotion an den Schulen in Luzern für Gesundheits- und Krankenpflege Diplomniveau II E und II K am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2006-10-01 | 2009-03-01 |
 | [808b](808b%20Reglement%20%C3%BCber%20Ausbildung%2C%20Pr%C3%BCfungen%20und%20Promotion%20an%20der%20Schule%20in%20Sursee%20f%C3%BCr%20Gesundheits%E2%80%A6.md) | Reglement über Ausbildung, Prüfungen und Promotion an der Schule in Sursee für Gesundheits- und Krankenpflege Diplomniveau II am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2006-10-01 | 2009-03-01 |
 | [809b](809b%20Reglement%20%C3%BCber%20Ausbildung%20und%20Diplomierung%20an%20der%20Schule%20f%C3%BCr%20Physiotherapie%20am%20Ausbildungszentrum%E2%80%A6.md) | Reglement über Ausbildung und Diplomierung an der Schule für Physiotherapie am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2006-04-15 | 2009-03-01 |
