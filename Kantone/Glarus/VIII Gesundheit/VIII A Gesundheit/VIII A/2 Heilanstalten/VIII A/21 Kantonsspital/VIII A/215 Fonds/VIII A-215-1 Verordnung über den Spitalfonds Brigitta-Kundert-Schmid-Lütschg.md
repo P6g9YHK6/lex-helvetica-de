@@ -3,31 +3,29 @@ canton: "GL"
 nr: "VIII A/215/1"
 title: "Verordnung über den Spitalfonds Brigitta-Kundert/ Schmid-Lütschg"
 link: "https://www.lexfind.ch/fe/de/tol/6980"
-version_date: "1998-04-28"
+version_date: "2010-06-01"
 type: "Verordnung"
 in_force_since: "1998-04-28"
 source_format: "pdf"
 ---
 
-Kanton Glarus
-
 # VIII A/215/1
-
-1998
 
 ## Reglement über den Spitalfonds Brigitta-Kundert/ Schmid-Lütschg
 
+Vom 28. April 1998 (Stand 1. Juni 2010)
+
 (Erlassen vom Regierungsrat am 28. April 1998)
 
-### Art. 1 <a id="art-1"></a>
+### Art.
 
-Grundlage
+1 Grundlage
 
-Unter der Bezeichnung Spitalfonds Brigitta-Kundert/Schmid-Lütschg besteht beim Kantonsspital Glarus ein Fonds, der auf die Zusammenlegung des von Frau Major Susanna Trümpy gestifteten  «Fonds für Freibetten», des «Simon’schen Freibettenfonds», des von Brigitta Kundert, Glarus, gestifteten «Brigitta-Kundert-Fonds», des Fonds von J. Schmid-Lütschg für Freibetten, des Apparatefonds sowie weiterer Vergabungen zurückgeht.
+<sup>1</sup> Unter der Bezeichnung Spitalfonds Brigitta-Kundert/Schmid-Lütschg besteht beim Kantonsspital Glarus ein Fonds, der auf die Zusammenlegung des von Frau Major Susanna Trümpy gestifteten «Fonds für Freibetten», des «Simon’schen Freibettenfonds», des von Brigitta Kundert, Glarus, gestifteten «Brigitta-Kundert-Fonds», des Fonds von J. Schmid-Lütschg für Freibetten, des Apparatefonds sowie weiterer Vergabungen zurückgeht.
 
-### Art. 2 <a id="art-2"></a>
+### Art.
 
-Zweck
+2 Zweck
 
 <sup>1</sup> Der Fonds gewährt Beiträge zum Wohl der Patienten.
 
@@ -35,46 +33,88 @@ Zweck
 
 <sup>3</sup> Der Fonds deckt Zusatzkosten für Patienten, die aus ausserordentlichen betrieblichen Gründen anfallen.
 
-<sup>4</sup> Der Fonds erlaubt kleinere ausserordentliche Ersatz- und Neuanschaffungen medizinischer Geräte.
+<sup>4</sup> Der Fonds erlaubt nach Massgabe von Absatz 6 Ersatz- und Neuanschaffungen medizinischer Geräte. *
 
-<sup>5</sup> Der Fonds kann gesundheitspolitische Veranstaltungen (Oeffentlichkeitsarbeit) unterstützen.
+<sup>5</sup> Der Fonds kann gesundheitspolitische Veranstaltungen (Öffentlichkeitsarbeit) unterstützen.
 
-### Art. 3 <a id="art-3"></a>
+<sup>6</sup> Der Fonds kann für Ersatz- und Neuanschaffungen, welche für das Leistungsangebot des Kantonsspitals für die Glarner Bevölkerung nützlich sind, als Vorfinanzierung verwendet werden. *
 
-Verfügbare Mittel
+### Art.
 
-<sup>1</sup> Der jährliche Zinsertrag kann vollständig verwendet werden.
+3 Verwendung *
 
-<sup>2</sup> Der Fonds wird zum Spar-Zinssatz der Glarner Kantonalbank verzinst.
+<sup>1</sup> Das Kapital des Fonds darf verwendet werden. *
 
-<sup>3</sup> Bei dringendem Bedarf kann auf das Kapital gegriffen werden; dieses darf jedoch in keinem Fall 1,5 Millionen Franken unterschreiten.
+<sup>2</sup> Für Vorfinanzierungen darf der Mindestfondsbestand von 500 000 Franken nicht länger als fünf Jahre in der Folge unterschritten werden. *
 
-<sup>4</sup> Allfällige Zuwendungen sind je nach Bedürfnis zu den verfügbaren Mitteln oder zum Kapital zu schlagen.
+<sup>3</sup> Der Fonds wird zum Spar-Zinssatz der Glarner Kantonalbank verzinst. *
+
+<sup>4</sup> Das Kantonsspital ist bei Vorfinanzierung pro Projekt (Investitionsvorhaben) zu einer Investitionsrechnung, einer Verzinsung sowie einer Amortisation innerhalb der vorgesehenen Nutzungsdauer der Investition zu verpflichten. *
 
 ## VIII A/215/1
 
-Spitalfonds Brigitta Kundert/Schmid-Lütschg – R
+<sup>5</sup> Vorfinanzierungen im Sinne der vorstehenden Absätze bedürfen der Genehmigung durch den Regierungsrat. *
 
-### Art. 4 <a id="art-4"></a>
+### Art.
 
-Verfügung, Verwaltung und Revision
+4 Verfügung, Verwaltung und Revision
 
-<sup>1</sup> Die Spitalleitung verfügt über den Fonds.
+<sup>1</sup> Die Geschäftsleitung des Kantonsspitals verfügt über den Fonds. *
 
-<sup>2</sup> Die Verwaltung obliegt der Spitalleitung.
+<sup>2</sup> Die Verwaltung obliegt der Administration des Kantonsspitals. *
 
 <sup>3</sup> Die Finanzkontrolle führt jährlich eine Revision durch.
 
-### Art. 5 <a id="art-5"></a>
+### Art.
 
-Gesuche
+5 * Gesuche
 
-Gesuche um Beitragsleistungen sind an die Spitalleitung des Kantonsspitals Glarus zu richten.
+<sup>1</sup> Gesuche um Beitragsleistungen sind schriftlich an die Geschäftsleitung des Kantonsspitals Glarus zu richten. Sie erfüllen folgende Minimalanforderungen: a. Verwendungszweck, b. Begründung, c. Begünstigte (namentliche Nennung von Personen, Institutionen).
 
-### Art. 6 <a id="art-6"></a>
+### Art.
 
-Inkrafttreten
+6 Inkrafttreten
 
 <sup>1</sup> Dieses Reglement tritt sofort in Kraft.
 
 <sup>2</sup> Das Reglement vom 5. November 1991 über den Brigitta-Kundert-Freibettenfonds und das Reglement vom 5. November 1991 über den Apparatefonds des Kantonsspitals werden damit aufgehoben.
+
+## VIII A/215/1
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 25.05.2010 | 01.06.2010 | Art. 2 Abs. 4 | geändert | SBE XI/6 436 |
+| 25.05.2010 | 01.06.2010 | Art. 2 Abs. 6 | eingefügt | SBE XI/6 436 |
+| 25.05.2010 | 01.06.2010 | Art. 3 | Sachüberschrift geänd. | SBE XI/6 436 |
+| 25.05.2010 | 01.06.2010 | Art. 3 Abs. 1 | geändert | SBE XI/6 436 |
+| 25.05.2010 | 01.06.2010 | Art. 3 Abs. 2 | geändert | SBE XI/6 436 |
+| 25.05.2010 | 01.06.2010 | Art. 3 Abs. 3 | geändert | SBE XI/6 436 |
+| 25.05.2010 | 01.06.2010 | Art. 3 Abs. 4 | geändert | SBE XI/6 436 |
+| 25.05.2010 | 01.06.2010 | Art. 3 Abs. 5 | eingefügt | SBE XI/6 436 |
+| 25.05.2010 | 01.06.2010 | Art. 4 Abs. 1 | geändert | SBE XI/6 436 |
+| 25.05.2010 | 01.06.2010 | Art. 4 Abs. 2 | geändert | SBE XI/6 436 |
+| 25.05.2010 | 01.06.2010 | Art. 5 | totalrevidiert | SBE XI/6 436 |
+
+## VIII A/215/1
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Art. 2 Abs. 4 | 25.05.2010 | 01.06.2010 | geändert | SBE XI/6 436 |
+| Art. 2 Abs. 6 | 25.05.2010 | 01.06.2010 | eingefügt | SBE XI/6 436 |
+
+### Art. 3 <sup>25.05.2010</sup> <sup>01.06.2010</sup> <sup>Sachüberschrift geänd.</sup> <sup>SBE XI/6 436</sup> <a id="art-3"></a>
+
+| Art. 3 Abs. 1 | 25.05.2010 | 01.06.2010 | geändert | SBE XI/6 436 |
+|---|---|---|---|---|
+| Art. 3 Abs. 2 | 25.05.2010 | 01.06.2010 | geändert | SBE XI/6 436 |
+| Art. 3 Abs. 3 | 25.05.2010 | 01.06.2010 | geändert | SBE XI/6 436 |
+| Art. 3 Abs. 4 | 25.05.2010 | 01.06.2010 | geändert | SBE XI/6 436 |
+| Art. 3 Abs. 5 | 25.05.2010 | 01.06.2010 | eingefügt | SBE XI/6 436 |
+| Art. 4 Abs. 1 | 25.05.2010 | 01.06.2010 | geändert | SBE XI/6 436 |
+| Art. 4 Abs. 2 | 25.05.2010 | 01.06.2010 | geändert | SBE XI/6 436 |
+
+### Art. 5 <sup>25.05.2010</sup> <sup>01.06.2010</sup> <sup>totalrevidiert</sup> <sup>SBE XI/6 436</sup> <a id="art-5"></a>
