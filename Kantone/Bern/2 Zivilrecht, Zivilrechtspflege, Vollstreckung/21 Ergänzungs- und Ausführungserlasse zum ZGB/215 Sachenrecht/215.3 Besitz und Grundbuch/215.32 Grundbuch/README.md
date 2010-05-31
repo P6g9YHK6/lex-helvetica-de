@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [215.321.2](215.321.2%20Verordnung%20betreffend%20das%20kantonale%20Grundbuch%20und%20die%20Einf%C3%BChrung%20des%20schweizerischen%20Grundbuches.md) | Verordnung betreffend das kantonale Grundbuch und die Einführung des schweizerischen Grundbuches |  | 1994-01-01 | 2010-01-01 |
 | [215.321.3](215.321.3%20Direktionsverordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Grundbuches%20mit%20elektronischer%20Datenverarbeitung%20%28EDVGB%20DV%29.md) | Direktionsverordnung über die Führung des Grundbuches mit elektronischer Datenverarbeitung | EDVGB DV | 2005-07-01 | 2010-01-01 |
-| [215.321.5](215.321.5%20Verordnung%20%C3%BCber%20das%20Grundst%C3%BCckdateninformationssystem%20%28GRUDIS-Verordnung%29.md) | Verordnung über das Grundstückdateninformationssystem | GRUDIS-Verordnung | 2005-04-01 | 2010-01-01 |
+| [215.321.5](215.321.5%20Verordnung%20%C3%BCber%20das%20Grundst%C3%BCckdateninformationssystem%20%28GRUDIS-Verordnung%29.md) | Verordnung über das Grundstückdateninformationssystem | GRUDIS-Verordnung | 2005-04-01 | 2010-06-01 |
 | [215.326.2](215.326.2%20Hand%C3%A4nderungssteuergesetz%20%28HStG%29.md) | Handänderungssteuergesetz | HStG | 2006-07-01 | 2010-01-01 |
