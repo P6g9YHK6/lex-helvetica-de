@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 178](https://img.shields.io/badge/Erlasse-178-A3261F)
+![Erlasse: 179](https://img.shields.io/badge/Erlasse-179-A3261F)
 
 ## Bereiche
 
@@ -115,6 +115,7 @@
 | [0.142.114.631](0.142.114.631%20Niederlassungs-%20und%20Handelsvertrag%20mit%20Japan%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungs- und Handelsvertrag vom 21. Juni 1911 zwischen der Schweiz und Japan (mit Unterzeichnungsprotokoll) |  | 1911-12-21 | 1911-12-21 ([AS 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.637](0.142.114.637%20Vereinbarung%20mit%20der%20Regierung%20von%20Japan%20%C3%BCber%20den%20Austausch%20von%20jungen%20Berufst%C3%A4tigen%20%282009%29.md) | Vereinbarung vom 1. September 2009 zwischen dem Schweizerischen Bundesrat und der Regierung von Japan über den Austausch von jungen Berufstätigen |  | 2009-09-01 | 2009-09-01 ([AS 2021 123](https://fedlex.data.admin.ch/eli/oc/2021/123)) |
 | [0.142.114.749](0.142.114.749%20Abkommen%20mit%20der%20Regierung%20der%20Kirgisischen%20Republik%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%282002%29.md) | Abkommen vom 23. Oktober 2002 zwischen dem Schweizerischen Bundesrat und der Regierung der Kirgisischen Republik über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Anhang) |  | 2003-08-15 | 2003-08-15 ([AS 2004 1117](https://fedlex.data.admin.ch/eli/oc/2004/127)) |
+| [0.142.114.759](0.142.114.759%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kosovo%E2%80%A6%20%28mit%20Durchf%C3%BChrungsprotokoll%20und%20Anh%C3%A4ngen%29.md) | Abkommen vom 3. Februar 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kosovo über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Durchführungsprotokoll und Anhängen) |  | 2010-06-01 | 2010-06-01 ([AS 2010 2107](https://fedlex.data.admin.ch/eli/oc/2010/280)) |
 | [0.142.114.872](0.142.114.872%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Lettland%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281997%29.md) | Vereinbarung vom 23. Dezember 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Lettland über die gegenseitige Aufhebung der Visumspflicht |  | 1998-01-22 | 2002-07-01 ([AS 2003 2679](https://fedlex.data.admin.ch/eli/oc/2003/413)) |
 | [0.142.114.879](0.142.114.879%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Lettland%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 23. Dezember 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Lettland über die Rückübernahme von Personen mit unbefugtem Aufenthalt (Rückübernahmeabkommen) (mit Prot.) |  | 1998-01-22 | 1998-01-22 ([AS 2001 406](https://fedlex.data.admin.ch/eli/oc/2001/79)) |
 | [0.142.114.891](0.142.114.891%20Notenaustausch%20betreffend%20die%20Anerkennung%20Libanons%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Libanons |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
