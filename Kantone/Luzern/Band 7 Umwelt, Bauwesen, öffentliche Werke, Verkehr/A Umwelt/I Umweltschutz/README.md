@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [28](28%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20den%20Regierungsrat%E2%80%A6%20%28Informationsrichtlinien%29.md) | Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 2004-01-01 | 2009-01-01 |
+| [28](28%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20den%20Regierungsrat%E2%80%A6%20%28Informationsrichtlinien%29.md) | Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 2004-01-01 | 2010-06-01 |
 | [154](154%20Verordnung%20%C3%BCber%20die%20finanzielle%20Unterst%C3%BCtzung%20von%20Gemeindeentwicklungsprojekten.md) | Verordnung über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten |  | 2002-10-01 | 2008-01-01 |
 | [263](263%20Gesetz%20%C3%BCber%20die%20Schlichtungsbeh%C3%B6rde%20f%C3%BCr%20Miete%20und%20Pacht%20%28GSMP%29%20%282003%29.md) | Gesetz über die Schlichtungsbehörde für Miete und Pacht | GSMP | 2003-10-01 | - |
 | [264](264%20Gesetz%20%C3%BCber%20die%20Kosten%20im%20Verfahren%20vor%20Gerichtsbeh%C3%B6rden%20%28Gerichtskostengesetz%2C%20KoG%29.md) | Gesetz über die Kosten im Verfahren vor Gerichtsbehörden | Gerichtskostengesetz, KoG | 2006-01-01 | 2006-01-01 |
