@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [510.101](510.101%20Kantonale%20Milit%C3%A4rverordnung.md) | Kantonale Militärverordnung |  | 2005-01-01 | 2005-01-01 |
+| [510.101](510.101%20Kantonale%20Milit%C3%A4rverordnung.md) | Kantonale Militärverordnung |  | 2005-01-01 | 2010-06-01 |
 | [514.521](514.521%20Kantonale%20Waffenverordnung%20%28WafV%29.md) | Kantonale Waffenverordnung | WafV | 2001-01-01 | 2008-12-01 |
