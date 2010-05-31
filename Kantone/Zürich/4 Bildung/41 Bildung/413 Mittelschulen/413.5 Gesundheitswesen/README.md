@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [413.51](413.51%20Verordnung%20%C3%BCber%20die%20Schulen%20im%20Gesundheitswesen.md) | Verordnung über die Schulen im Gesundheitswesen |  | 2005-03-01 | 2005-03-01 |
-| [413.521](413.521%20Reglement%20%C3%BCber%20die%20Eignungsabkl%C3%A4rung%20f%C3%BCr%20die%20Zulassung%20zu%20den%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Gesundheit.md) | Reglement über die Eignungsabklärung für die Zulassung zu den höheren Fachschulen für Gesundheit |  | 2005-08-01 | 2005-08-01 |
+| [413.521](413.521%20Reglement%20%C3%BCber%20die%20Eignungsabkl%C3%A4rung%20f%C3%BCr%20die%20Zulassung%20zu%20den%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Gesundheit.md) | Reglement über die Eignungsabklärung für die Zulassung zu den höheren Fachschulen für Gesundheit |  | 2005-08-01 | 2010-06-01 |
 | [413.53](413.53%20Schulordnung%20f%C3%BCr%20das%20Zentrum%20f%C3%BCr%20Ausbildung%20im%20Gesundheitswesen%20Kanton%20Z%C3%BCrich.md) | Schulordnung für das Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich |  | 2005-08-22 | 2005-08-22 |
 | [413.533](413.533%20Reglement%20%C3%BCber%20das%20Absenzenwesen%20und%20die%20Disziplinarordnung%20am%20Zentrum%E2%80%A6%20%28Disziplinarreglement%29.md) | Reglement über das Absenzenwesen und die Disziplinarordnung am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich | Disziplinarreglement | 2005-08-22 | 2005-08-22 |
 | [413.541](413.541%20Promotionsordnung%20f%C3%BCr%20die%20Diplomausbildung%20zur%20Pflegefachfrau%20HF%20oder%20zum%20Pflegefachmann%20HF%20am%E2%80%A6.md) | Promotionsordnung für die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich |  | 2005-08-22 | 2008-03-01 |
