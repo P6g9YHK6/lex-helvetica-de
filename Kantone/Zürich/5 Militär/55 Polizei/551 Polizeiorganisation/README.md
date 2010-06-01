@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -18,7 +18,6 @@
 | [551.12](551.12%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Beförderungen bei der Kantonspolizei |  | 2006-05-01 | 2009-01-01 |
 | [551.131](551.131%20Reglement%20%C3%BCber%20die%20Zulagen%20und%20Entsch%C3%A4digungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei |  | 2006-05-01 | 2009-01-01 |
 | [551.137](551.137%20Verordnung%20%C3%BCber%20die%20Kostentragung%20bei%20Krankheit%20und%20Unfall%20von%20Angeh%C3%B6rigen%E2%80%A6%20%28Heilungskostenverordnung%29.md) | Verordnung über die Kostentragung bei Krankheit und Unfall von Angehörigen der Kantonspolizei | Heilungskostenverordnung | 2006-05-01 | 2007-01-01 |
-| [551.15](551.15%20Verordnung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantons-%20und%20der%20Gemeindepolizei%20zur%20Aufrechterhaltung%E2%80%A6.md) | Verordnung über die Zusammenarbeit der Kantons- und der Gemeindepolizei zur Aufrechterhaltung von Ruhe und Ordnung |  | 2006-05-01 | 2006-05-01 |
 | [551.151](551.151%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%20und%20dem%20Stadtrat%20von%20Winterthur%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zürich und dem Stadtrat von Winterthur über die Ausübung der Kriminalpolizei und der politischen Polizei auf dem Gebiet der Stadt Winterthur |  | 1943-12-30 | 1943-12-30 |
 | [551.171](551.171%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Schwyz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%20der%20N%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und Schwyz über die Ausübung der Autobahnpolizei auf der N 3 von der Kantonsgrenze Zürich–Schwyz beim Mühlebachtobel bis zur Kantonsgrenze Schwyz–St. Gallen beim Wildbachkanal |  | 1968-11-25 | 1968-11-25 |
 | [551.172](551.172%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und Zürich über die Ausübung der Autobahnpolizei auf der N 1 und der N 7 |  | 1976-08-10 | 1976-08-10 |
