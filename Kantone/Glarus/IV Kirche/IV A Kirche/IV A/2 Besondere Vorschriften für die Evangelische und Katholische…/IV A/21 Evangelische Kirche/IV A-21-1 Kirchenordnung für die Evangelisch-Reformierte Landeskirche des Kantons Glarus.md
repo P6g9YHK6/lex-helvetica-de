@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.1"
-version_date: "2008-11-13"
+version_date: "2010-06-03"
 type: "Anderes"
 adopted: "1991-01-24"
 in_force_since: "2002-05-30"
@@ -220,11 +220,11 @@ Kanton Glarus
 
 ### Ort und Gebührenerhebung
 
-#### Art. 41 1 Die Trauung ist in der Regel innerhalb der kirchlichen Gebäude vorzunehmen. Diese sind wenn immer möglich zur Verfügung zu stellen. <a id="art-41"></a>
+#### Art. 41* 1 Die Trauung ist in der Regel innerhalb der kirchlichen Gebäude vorzunehmen. Diese sind wenn immer möglich zur Verfügung zu stellen. <a id="art-41"></a>
 
 ## IV A/21/1
 
-## 2 Bei auswärts wohnhaften Hochzeitspaaren kann die Kirchgemeinde eine Gebühr erheben.
+## 2 . . . . . .**
 
 ### Verpflichtung des Pfarrers oder der Pfarrerin
 
@@ -246,13 +246,11 @@ Kanton Glarus
 
 #### Art. 46 1 Die Form der Trauung ist grundsätzlich frei. Anlehnung an die «Liturgie der evangelisch-reformierten Kirchen der deutschsprachigen Schweiz» wird empfohlen. 2 Bei der Trauung wird eine Bibel mit persönlichem Eintrag überreicht. <a id="art-46"></a>
 
-### Besondere Fälle
-
-#### Art. 47 1 Eine kirchliche Trauung ist nur nach erfolgter Ziviltrauung gesetzlich gestattet. Sofern keine Ziviltrauung vorliegt, kann in <a id="art-47"></a>
-
 ## IV A/21/1
 
-## besonderen Fällen auf persönlichen Wunsch eine Segnung in privatem Rahmen geschehen.
+### Besondere Fälle
+
+#### Art. 47 1 Eine kirchliche Trauung ist nur nach erfolgter Ziviltrauung gesetzlich gestattet. Sofern keine Ziviltrauung vorliegt, kann in besonderen Fällen auf persönlichen Wunsch eine Segnung in privatem Rahmen geschehen. <a id="art-47"></a>
 
 ### Trauregister
 
@@ -276,15 +274,15 @@ Kanton Glarus
 
 #### Art. 52 1 Die kirchliche Bestattung auf dem Friedhof und die Abdankung in der Kirche sind bestimmt durch die örtliche Sitte. 2 Änderungen derselben stehen dem Kirchenrat in Absprache mit dem Pfarramt zu. Auf Antrag entscheidet die Kirchgemeinde. 3 Die Änderungen sollen der Friedhofordnung nicht widersprechen. <a id="art-52"></a>
 
+## IV A/21/1
+
 ### Anmeldung
 
 #### Art. 53 Der Zeitpunkt der Bestattung ist mit dem Pfarramt in Verbindung mit dem Zivilstandsamt zu vereinbaren. <a id="art-53"></a>
 
-## IV A/21/1
-
 ### Besondere Fälle
 
-#### Art. 54 1 Dem Kirchenrat steht es frei, die Kirche a. für Abdankungen ohne Pfarrer oder Pfarrerin, b. für die Abdankung von Personen, die nicht der Landeskirche angehört haben, zur Verfügung zu stellen. 2 Er ist berechtigt, bei der Abdankung von Personen, die nicht der Landeskirche angehört haben, eine Gebühr zu erheben. <a id="art-54"></a>
+#### Art. 54* 1 Dem Kirchenrat steht es frei, die Kirche a. für Abdankungen ohne Pfarrer oder Pfarrerin, b. für die Abdankung von Personen, die nicht der Landeskirche angehört haben, zur Verfügung zu stellen. 2 . . . . . .** <a id="art-54"></a>
 
 ### Ort
 
@@ -302,13 +300,13 @@ Kanton Glarus
 
 #### Art. 58 1 Abkündigung und Eintrag ins kirchliche Bestattungsregister geschehen in der Gemeinde, in der die Abdankung stattgefunden hat. 2 Abdankungen im Krematorium werden in der Wohngemeinde des bzw. der Verstorbenen eingetragen. <a id="art-58"></a>
 
+## IV A/21/1
+
 ## e. Andere kirchliche Handlungen
 
 ### Hinweis
 
 #### Art. 59 Die kirchliche Handlung der Konfirmation wird in Zusammenhang mit dem kirchlichen Unterricht, diejenige der Ordination und der Installation bei den Ausführungen über die entsprechenden Amtsträger und Amtsträgerinnen abgehandelt. <a id="art-59"></a>
-
-## IV A/21/1
 
 ### Neue Formen
 
@@ -334,17 +332,15 @@ Kanton Glarus
 
 #### Art. 64 Pfarrer, Pfarrerin und andere Unterrichtende fördern das Gespräch mit den Eltern durch Elternabende und Hausbesuche. <a id="art-64"></a>
 
+## IV A/21/1
+
 ### Wohnortswechsel
 
 #### Art. 65 Unterrichtspflichtige Kinder haben beim Wechsel des Unterrichtsortes Anspruch auf einen Ausweis über den Besuch des bisherigen Unterrichts. <a id="art-65"></a>
 
 ### Disziplinschwierigkeiten
 
-#### Art. 66 Disziplinschwierigkeiten besprechen die Unterrichtenden mit dem Kind und dessen Eltern. Bleibt dies ohne nachhaltigen <a id="art-66"></a>
-
-## IV A/21/1
-
-## Erfolg, kann der örtliche Kirchenrat auf Antrag der Unterrichtenden geeignete Massnahmen ergreifen.
+#### Art. 66 Disziplinschwierigkeiten besprechen die Unterrichtenden mit dem Kind und dessen Eltern. Bleibt dies ohne nachhaltigen Erfolg, kann der örtliche Kirchenrat auf Antrag der Unterrichtenden geeignete Massnahmen ergreifen. <a id="art-66"></a>
 
 ### Visitation
 
@@ -362,13 +358,15 @@ Kanton Glarus
 
 ### Organisation
 
-#### Art. 70 1 Der Unterricht umfasst pro Unterrichtsjahr insgesamt 40 Lektionen. Er soll wenn möglich innerhalb des Stundenplanes der Schule erteilt werden. 2 Der Unterricht wird von einem Pfarrer, einer Pfarrerin oder einer anderen, speziell ausgebildeten Person erteilt. 3 Der Unterrichtsstoff wird in einem Lehrplan festgelegt. 4 Kirchgemeinden, die Teile des Unterrichtspensums in anderer Form und ausserhalb des schulischen Rahmens erfüllen wollen, haben dem kantonalen Kirchenrat vorgängig ein Konzept zur Genehmigung vorzulegen. Die Kriterien, denen dieses Konzept zu genügen hat, werden in einem Reglement festgelegt. <a id="art-70"></a>
+#### Art. 70 1 Der Unterricht umfasst pro Unterrichtsjahr insgesamt 40 Lektionen. Er soll wenn möglich innerhalb des Stundenplanes der Schule erteilt werden. 2 Der Unterricht wird von einem Pfarrer, einer Pfarrerin oder einer anderen, speziell ausgebildeten Person erteilt. 3 Der Unterrichtsstoff wird in einem Lehrplan festgelegt. 4 Kirchgemeinden, die Teile des Unterrichtspensums in anderer Form und ausserhalb des schulischen Rahmens erfüllen wollen, <a id="art-70"></a>
+
+## IV A/21/1
+
+## haben dem kantonalen Kirchenrat vorgängig ein Konzept zur Genehmigung vorzulegen. Die Kriterien, denen dieses Konzept zu genügen hat, werden in einem Reglement festgelegt.
 
 ### Fachliche Begleitung
 
 #### Art. 71 Der kantonale Kirchenrat beauftragt eine fachlich ausgewiesene Person mit der Beratung und Begleitung der Kirchgemeinden im Umgang mit neuen Organisations- und Gestaltungsformen sowie mit den Fragen der Koordination. <a id="art-71"></a>
-
-## IV A/21/1
 
 ## C. Konfirmandenunterricht und Konfirmation a. Konfirmandenunterricht
 
@@ -392,13 +390,13 @@ Kanton Glarus
 
 #### Art. 76* Die Konfirmandinnen und Konfirmanden besuchen den Gottesdienst und weitere Veranstaltungen der Kirchgemeinde. Nach Möglichkeit sind diese Anlässe mit dem Unterricht in Beziehung zu setzen. <a id="art-76"></a>
 
+## IV A/21/1
+
 ## b. Konfirmation
 
 ### Sinn
 
 #### Art. 77 1 Die Konfirmation ist Aufruf zur verantwortlichen Mitarbeit in Gemeinde und Gesellschaft, Einladung in die Nachfolge Christi und zum eigenen Glauben sowie Ausdruck des Eintritts in die kirchliche Mündigkeit. 2 Sie berechtigt zum Patenamt. <a id="art-77"></a>
-
-## IV A/21/1
 
 ### Zeitpunkt
 
@@ -422,11 +420,11 @@ Kanton Glarus
 
 #### Art. 82 Die Kirchgemeinde schafft für die Kinder und Jugendlichen die Gelegenheit zu erlebnismässigem, sozialem Lernen auch ausserhalb des gottesdienstlichen und schulischen Rahmens. Dabei werden Gelegenheiten für gemeinsame Erlebnisse angeboten und soziale Fähigkeiten gefördert. <a id="art-82"></a>
 
+## IV A/21/1
+
 ### Formen
 
 #### Art. 83 1 Formen des praktischen, sozialen Lernens können in Sonntagschullagern, Konfirmandenlagern, Kinder- und Jugendgruppen, sozialen Projekten, Projekten im Umweltbereich usw. verwirklicht werden. 2 Gemeinden können sich zur Erfüllung dieser Aufgabe zusammenschliessen. <a id="art-83"></a>
-
-## IV A/21/1
 
 ## E. Erwachsenenbildung
 
@@ -448,13 +446,15 @@ Kanton Glarus
 
 ### Praktisches Handeln
 
-#### Art. 87 1 Die Kirchgemeinde ist aufgerufen, die christliche Botschaft von der Liebe Gottes auch durch praktisches Handeln zu verkündigen. 2 Die Verantwortung, die daraus erwächst, trägt jedes Mitglied der Gemeinde mit. <a id="art-87"></a>
+#### Art. 87 1 Die Kirchgemeinde ist aufgerufen, die christliche Botschaft von der Liebe Gottes auch durch praktisches Handeln zu verkündigen. <a id="art-87"></a>
+
+## IV A/21/1
+
+## 2 Die Verantwortung, die daraus erwächst, trägt jedes Mitglied der Gemeinde mit.
 
 ### Seelsorge und Diakonie
 
 #### Art. 88 Kirchliche Seelsorge und Diakonie an Menschen in seelischer, materieller oder sozialer Not gehören zu den Aufgaben der christlichen Gemeinde. <a id="art-88"></a>
-
-## IV A/21/1
 
 ### Soziale Netze
 
@@ -476,13 +476,13 @@ Kanton Glarus
 
 #### Art. 93 Die im Auftrag der Kirchgemeinde in Seelsorge und Diakonie tätigen Personen sind zur Verschwiegenheit verpflichtet. <a id="art-93"></a>
 
+## IV A/21/1
+
 ## B. Gemeinschaftsförderung
 
 ### Innerkirchliche Gruppen
 
 #### Art. 94 1 Die Kirchgemeinde fördert das Bewusstsein der Zusammengehörigkeit ihrer Mitglieder. 2 Dies kann durch die Bildung und Unterstützung neuer oder bestehender Gruppen geschehen wie z. B. Jugend- und Altersgruppen, Frauen- und Männergruppen, Gruppen für neues Bibelverständnis, Hauskreise, Mitarbeiter- und Mitarbeiterinnenkreise, Missionsgruppen, kirchliche Chöre und Gruppen für Flüchtlingsbetreuung. <a id="art-94"></a>
-
-## IV A/21/1
 
 ### Jugendarbeit
 
@@ -502,6 +502,8 @@ Kanton Glarus
 
 #### Art. 98 1 Die Kirchgemeinde beteiligt sich an der Entwicklungs- und Missionszusammenarbeit. 2 Sie stellt den Aufbauwerken finanzielle Mittel zur Verfügung, die aus Sammlungen und Steuererträgen bestritten werden können. 3 Sie ermuntert die Gemeindeglieder zu aktiver Mitarbeit in Entwicklungszusammenarbeit und Mission. <a id="art-98"></a>
 
+## IV A/21/1
+
 ### Einsatz für Recht und Gerechtigkeit
 
 #### Art. 99 1 Die Kirchgemeinde setzt sich auch mit sozialen und politischen Fragen auseinander. 2 Sie setzt sich dort ein, wo Recht und Gerechtigkeit gefährdet sind oder missachtet werden. 3 Sie unterstützt und fördert die Bildung von Institutionen, die sich benachteiligter Menschen annehmen. <a id="art-99"></a>
@@ -509,8 +511,6 @@ Kanton Glarus
 ### Ökumene
 
 #### Art. 100 1 Die Kirchgemeinde und ihre Mitglieder bemühen sich um die Einheit der Christen und Christinnen verschiedener Konfessionen in Glauben und Handeln. 2 Sie fördert die Beziehungen zu Kirchen anderer Länder.  <a id="art-100"></a>
-
-## IV A/21/1
 
 ## 4. Organisation
 
@@ -522,7 +522,11 @@ Kanton Glarus
 
 ### Bestandes- und Namensänderungen
 
-#### Art. 102 1 Veränderungen in Bestand und Umfang der Kirchgemeinden bedürfen der Zustimmung der betreffenden Kirchgemeindeversammlungen und der Genehmigung durch die Synode. 2 Namensänderungen beschliesst die Kirchgemeindeversammlung. Sie müssen durch die Synode genehmigt werden. <a id="art-102"></a>
+#### Art. 102 1 Veränderungen in Bestand und Umfang der Kirchgemeinden bedürfen der Zustimmung der betreffenden Kirchgemeindeversammlungen und der Genehmigung durch die Synode. <a id="art-102"></a>
+
+## IV A/21/1
+
+## 2 Namensänderungen beschliesst die Kirchgemeindeversammlung. Sie müssen durch die Synode genehmigt werden.
 
 ### Anschluss an eine Nachbargemeinde
 
@@ -530,11 +534,7 @@ Kanton Glarus
 
 ### Evangelische in Grenzgemeinden
 
-#### Art. 104 1 Für die Zugehörigkeit von Evangelisch-Reformierten in Grenzgemeinden beidseits der Kantonsgrenze zu einer Kirchgemeinde des jeweils anderen Kantons gelten die bisherigen Verträge oder das bisherige Gewohnheitsrecht. <a id="art-104"></a>
-
-## IV A/21/1
-
-## 2 Neue Verträge kann der örtliche Kirchenrat unter Vorbehalt der Genehmigung durch die Synode abschliessen. 3 Die Zugehörigen sind unter Vorbehalt anderslautender Verträge in den Rechten und Pflichten den übrigen Mitgliedern der Kirchgemeinde gleichgestellt.
+#### Art. 104 1 Für die Zugehörigkeit von Evangelisch-Reformierten in Grenzgemeinden beidseits der Kantonsgrenze zu einer Kirchgemeinde des jeweils anderen Kantons gelten die bisherigen Verträge oder das bisherige Gewohnheitsrecht. 2 Neue Verträge kann der örtliche Kirchenrat unter Vorbehalt der Genehmigung durch die Synode abschliessen. 3 Die Zugehörigen sind unter Vorbehalt anderslautender Verträge in den Rechten und Pflichten den übrigen Mitgliedern der Kirchgemeinde gleichgestellt. <a id="art-104"></a>
 
 ## B. Schaffung neuer und Zusammenlegung bestehender Kirchgemeinden
 
@@ -546,6 +546,8 @@ Kanton Glarus
 
 #### Art. 106 1 Wenn die evangelisch-reformierte Einwohnerschaft eines Gebietes die Bildung einer eigenen Kirchgemeinde anstrebt, nehmen die entsprechenden Kirchenräte die nötigen Abklärungen vor. 2 Wenn sich die Mehrheit der Stimmberechtigten dieses Gebietes mit Namensunterschrift für die Gründung einer neuen Kirchgemeinde ausgesprochen hat, leiten die betreffenden Kirchenräte die Angelegenheit mit ihren Empfehlungen an die betroffenen Kirchgemeinden zur Beschlussfassung weiter. 3 Wird der Gründung einer neuen Kirchgemeinde zugestimmt, so bedarf dieser Entscheid der Genehmigung durch die Synode. 4 Können sich die bestehenden Kirchgemeinden nicht einigen, entscheidet die Synode in letzter Instanz. <a id="art-106"></a>
 
+## IV A/21/1
+
 ### Zusammenlegung von Kirchgemeinden
 
 #### Art. 107 1 Wenn zwei oder mehrere Kirchgemeinden die Zusammenlegung anstreben, nehmen die entsprechenden Kirchenräte die nötigen Abklärungen vor. 2 Über die Zusammenlegung entscheiden die beteiligten Kirchgemeinden. 3 Wird der Zusammenlegung zugestimmt, so bedarf dieser Entscheid der Genehmigung durch die Synode. <a id="art-107"></a>
@@ -553,8 +555,6 @@ Kanton Glarus
 ### Wahlen
 
 #### Art. 108 Hat die Synode der Gründung neuer oder der Zusammenlegung bestehender Kirchgemeinden zugestimmt, berufen die entsprechenden Kirchenräte eine Kirchgemeindeversammlung ein zur Durchführung der Konstituierung. <a id="art-108"></a>
-
-## IV A/21/1
 
 ## C. Zusammenarbeit von Kirchgemeinden
 
@@ -576,7 +576,11 @@ Kanton Glarus
 
 ### Beitritt zu einem bestehenden Zweckverband
 
-#### Art. 112 1 Eine Kirchgemeinde kann einem bereits bestehenden Zweckverband mit dessen Zustimmung beitreten. 2 Der Beitritt setzt die Annahme der Vereinbarung des Zweckverbandes durch die beitrittswillige Kirchgemeinde voraus. 3 Diese wird mit der Genehmigung der entsprechend geänderten Vereinbarung durch die Synode rechtsgültig. <a id="art-112"></a>
+#### Art. 112 1 Eine Kirchgemeinde kann einem bereits bestehenden Zweckverband mit dessen Zustimmung beitreten. 2 Der Beitritt setzt die Annahme der Vereinbarung des Zweckverbandes durch die beitrittswillige Kirchgemeinde voraus. <a id="art-112"></a>
+
+## IV A/21/1
+
+## 3 Diese wird mit der Genehmigung der entsprechend geänderten Vereinbarung durch die Synode rechtsgültig.
 
 ### Austritt aus dem Zweckverband
 
@@ -586,11 +590,7 @@ Kanton Glarus
 
 ### Neu- und Wiedereintritt
 
-#### Art. 114 1 Wer nicht der Evangelisch-Reformierten Landeskirche angehört und ihr beitreten möchte, wendet sich zu einem vorbereitenden Gespräch an das Pfarramt seiner Wohngemeinde. <a id="art-114"></a>
-
-## IV A/21/1
-
-## 2 Dasselbe gilt für Wiedereintretende. 3 Über die Aufnahme entscheidet der Kirchenrat. 4 Die Aufnahme kann in einer gottesdienstlichen Feier erfolgen.
+#### Art. 114* 1 Wer nicht der Evangelisch-Reformierten Landeskirche angehört und ihr beitreten möchte, wendet sich zu einem vorbereitenden Gespräch an das Pfarramt seiner Wohngemeinde. 2 Dasselbe gilt für Wiedereintretende. 3 Über die Aufnahme entscheidet der Kirchenrat. 4 Die Aufnahme kann in einer gottesdienstlichen Feier erfolgen. 5 Jugendliche ohne Mitgliedschaft, die konfirmiert worden sind, werden mit 16 Jahren, nach Erlangen ihrer religiösen Mündigkeit, Mitglied der Evangelisch-Reformierten Landeskirche des Kantons Glarus. <a id="art-114"></a>
 
 ### Austritt
 
@@ -602,7 +602,11 @@ Kanton Glarus
 
 ### Handlungsfähigkeit für Ein- und Austrittserklärungen
 
-#### Art. 117 1 Eintritts- und Austrittserklärungen setzen die Vollendung des 16. Altersjahres voraus. 2 Für Kinder unter 16 Jahren können sie von den Eltern abgegeben werden. 3 Sind die Eltern gestorben oder ist ihnen die elterliche Gewalt entzogen worden, entscheidet die zuständige Vormundschaftsbehörde. 4 Urteilsfähige, bevormundete Personen im Alter von mehr als 16 Jahren können ebenfalls in die Evangelisch-Reformierte Landeskirche eintreten oder aus ihr austreten. <a id="art-117"></a>
+#### Art. 117 1 Eintritts- und Austrittserklärungen setzen die Vollendung des 16. Altersjahres voraus. 2 Für Kinder unter 16 Jahren können sie von den Eltern abgegeben werden. <a id="art-117"></a>
+
+## IV A/21/1
+
+## 3 Sind die Eltern gestorben oder ist ihnen die elterliche Gewalt entzogen worden, entscheidet die zuständige Vormundschaftsbehörde. 4 Urteilsfähige, bevormundete Personen im Alter von mehr als 16 Jahren können ebenfalls in die Evangelisch-Reformierte Landeskirche eintreten oder aus ihr austreten.
 
 ## 5. Kirchengut
 
@@ -612,9 +616,7 @@ Kanton Glarus
 
 #### Art. 118 1 Zur Deckung ihrer finanziellen Bedürfnisse erheben die Kirchgemeinden Steuern gemäss der Steuergesetzgebung des Kantons Glarus[^art_118-1]. <a id="art-118"></a>
 
-[^art_118-1]: GS VI C 7.5.2006–30/31
-
-## IV A/21/1
+[^art_118-1]: GS VI C ** Aufgehoben, Synode 11. November 2004
 
 ### Steuerpflicht
 
@@ -634,6 +636,8 @@ Kanton Glarus
 
 #### Art. 123 Die Kirchgemeindeversammlung beschliesst die Höhe der Finanzkompetenz des Kirchenrates. <a id="art-123"></a>
 
+## IV A/21/1
+
 ### Jahresrechnung und Budget
 
 #### Art. 124 1 Der Kirchenrat legt alljährlich der Kirchgemeindeversammlung Jahresrechnung und Budget zur Genehmigung vor. 2 Die Kirchgemeinden sind gehalten, auch Steuerbeträge für Werke der inneren und äusseren Mission und für die Entwicklungszusammenarbeit zur Verfügung zu stellen. <a id="art-124"></a>
@@ -647,8 +651,6 @@ Kanton Glarus
 ### Verantwortung
 
 #### Art. 126 1 Der Kirchenrat ist für den Zustand aller Gebäude und Liegenschaften der Kirchgemeinde verantwortlich. <a id="art-126"></a>
-
-## IV A/21/1
 
 ### Unterhalt
 
@@ -670,6 +672,8 @@ Kanton Glarus
 
 #### Art. 131 Der Kirchenrat entscheidet über die Benützung der kirchlichen Gebäude zu anderen Zwecken. <a id="art-131"></a>
 
+## IV A/21/1
+
 ## C. Erhebung und Verwaltung der Sammlungen und Kollekten
 
 ### Kollekten, Zweckbestimmung
@@ -679,8 +683,6 @@ Kanton Glarus
 ### Gebäude
 
 #### Art. 133 Der kantonale Kirchenrat erstellt alljährlich eine Liste mit Terminen für verbindliche und empfohlene Sammlungen und Kollekten. <a id="art-133"></a>
-
-## IV A/21/1
 
 ### Verantwortliche
 
@@ -692,15 +694,19 @@ Kanton Glarus
 
 ### Verwaltung
 
-#### Art. 136 1 Der Kirchenrat regelt die ordnungsgemässe Verwaltung der eingegangenen Spendengelder. 2 Die eingegangenen Beträge werden möglichst bald ihrer Zweckbestimmung zugeführt. <a id="art-136"></a>
+#### Art. 136* 1 Der Kirchenrat regelt die ordnungsgemässe Verwaltung der eingegangenen Spendengelder. 2 Die eingegangenen Beträge werden möglichst bald ihrer Zweckbestimmung zugeführt. 3 Er leitet die genehmigte Jahresabrechnung über die Kollekten und Sammlungen dem kantonalen Kirchenrat weiter. <a id="art-136"></a>
+
+## IV A/21/1
+
+## D. Erhebung von Beiträgen für kirchliche Handlungen und kirchliche Dienste
+
+### Art. 136<sup>a</sup> Die Kirchgemeinde erhebt für kirchliche Handlungen und kirchliche Dienste, welche für Mitglieder erbracht werden, die nicht in der betreffenden Kirchgemeinde wohnen, sowie für Nichtmitglieder Beiträge. Die Synode erlässt eine Verordnung. <a id="art-136a"></a>
 
 ## 6. Organe der Kirchgemeinde
 
 ## A. Übersicht
 
-### Organe
-
-#### Art. 137 Die Organe der Kirchgemeinde sind: a. die Kirchgemeindeversammlung; b. der Kirchenrat; c. die Beauftragten für die Rechnungsrevision. <a id="art-137"></a>
+### Art. 137 Die Organe der Kirchgemeinde sind: a. die Kirchgemeindeversammlung; b. der Kirchenrat; c. die Beauftragten für die Rechnungsrevision. <a id="art-137"></a>
 
 ## B. Kirchgemeindeversammlung
 
@@ -710,11 +716,9 @@ Kanton Glarus
 
 ### Aufgaben
 
-#### Art. 139 Neben den in Artikel 16 der Kirchenverfassung aufgeführten Geschäften ist die Kirchgemeindeversammlung zuständig für: a. die Festsetzung der gottesdienstlichen Formen, soweit diese weder gesamtkirchlich geordnet noch dem Kirchenrat übertragen sind; <a id="art-139"></a>
+#### Art. 139 Neben den in Artikel 16 der Kirchenverfassung aufgeführten Geschäften ist die Kirchgemeindeversammlung zuständig für: a. die Festsetzung der gottesdienstlichen Formen, soweit diese weder gesamtkirchlich geordnet noch dem Kirchenrat übertragen sind; b. den allfälligen Erlass einer örtlichen Kirchenordnung; c. die Beschlussfassung über die Ergreifung des fakultativen Referendums gemäss Artikel 35 der Kirchenverfassung; d. die Beschlussfassung über die Ergreifung eines Initiativbegehrens gemäss Artikel 36 der Kirchenverfassung; e. die Ermächtigung des Kirchenrates zur Prozessführung namens der Kirchgemeinde; f. die Festsetzung der Höhe der Finanzkompetenz des Kirchenrates; g. die Bestätigung einer durch den Kirchenrat als Provisor oder Provisorin eingesetzten Person. <a id="art-139"></a>
 
 ## IV A/21/1
-
-## b. den allfälligen Erlass einer örtlichen Kirchenordnung; c. die Beschlussfassung über die Ergreifung des fakultativen Referendums gemäss Artikel 35 der Kirchenverfassung; d. die Beschlussfassung über die Ergreifung eines Initiativbegehrens gemäss Artikel 36 der Kirchenverfassung; e. die Ermächtigung des Kirchenrates zur Prozessführung namens der Kirchgemeinde; f. die Festsetzung der Höhe der Finanzkompetenz des Kirchenrates; g. die Bestätigung einer durch den Kirchenrat als Provisor oder Provisorin eingesetzten Person.
 
 ### Antragsrecht
 
@@ -728,7 +732,7 @@ Kanton Glarus
 
 #### Art. 142 Soweit weder die Kirchenverfassung noch die Kirchenordnung Bestimmungen über die Durchführung der Kirchgemeindeversammlung enthalten, gelten die entsprechenden Bestimmungen des Gemeindegesetzes[^art_142-1]. Anwendbar sind insbesondere <a id="art-142"></a>
 
-[^art_142-1]: GS II E/2 1.7.1991–16
+[^art_142-1]: GS II E/2
 
 ## dessen Vorschriften über die Einberufung, das Abstimmungsverfahren und den Ausstand.
 
@@ -736,21 +740,23 @@ Kanton Glarus
 
 ### Stellung
 
-#### Art. 143 1 Der Kirchenrat ist die leitende, vollziehende und verwaltende Behörde der Kirchgemeinde. <a id="art-143"></a>
+#### Art. 143* 1 Der Kirchenrat ist die leitende, vollziehende und verwaltende Behörde der Kirchgemeinde. 2 Der Kirchenrat unterstützt die Verkündigung des Evangeliums und ist gemeinsam mit den ordinierten Amtspersonen verantwortlich für das Leben in der Kirchgemeinde. <a id="art-143"></a>
+
+### Behördenweiterbildung
+
+#### Art. 143<sup>a</sup> 1 Mitglieder kirchlicher Behörden eignen sich laufend die zur Erfüllung ihrer Aufgaben erforderlichen Fähigkeiten und Kenntnisse an und bilden sich entsprechend ihrer Aufgabe in der Behörde weiter. 2 Der kantonale Kirchenrat unterstützt und fördert die Weiterbildung der Behördenmitglieder. <a id="art-143a"></a>
 
 ## IV A/21/1
 
 ### Aufgaben
 
-#### Art. 144 1 Der Kirchenrat erledigt alle Geschäfte, die nicht einem anderen Organ übertragen sind. 2 Dem Kirchenrat obliegt es insbesondere: a. für die würdige Abhaltung der Gottesdienste und ihre zeitliche Festsetzung zu sorgen; b. beim Abendmahl mitzuwirken; c. den Gemeindeaufbau, die Seelsorge und die Diakonie zu fördern; d. Mission, Entwicklungszusammenarbeit und Oekumene zu fördern; e. die Traktanden der Kirchgemeindeversammlung vorzubereiten; f. die Beschlüsse der Kirchgemeindeversammlung und der kantonalen Kirchenorgane zu vollziehen; g. die Pfarrer und Pfarrerinnen, die weiteren Amtsinhaber und Amtsinhaberinnen sowie die Angestellten der Kirchgemeinde in der Erfüllung ihrer Aufgaben zu unterstützen und ihre Amtsführung zu überwachen; h. einen Provisor oder eine Provisorin einzusetzen, wobei die Bestätigung durch die Kirchgemeindeversammlung vorbehalten bleibt; i. den kirchlichen Unterricht zu beaufsichtigen und die kirchliche Kinder- und Jugendarbeit sowie die Erwachsenenbildung zu fördern; k. die Zusammenarbeit zwischen benachbarten Kirchgemeinden zu fördern; l. für den Unterhalt der gemeindeeigenen Gebäude und Liegenschaften zu sorgen; m. für eine angemessene Orientierung der Öffentlichkeit über das kirchliche Leben besorgt zu sein; n. Katecheten oder Katechetinnen, einen Sekretär oder eine Sekretärin, Raumpflegepersonal sowie weitere stundenweise Beschäftigte anzustellen. <a id="art-144"></a>
-
-### Wahlvorschriften und Konstituierung
-
-#### Art. 145 1 Für die Wahl der Kirchenräte und Kirchenrätinnen gelten die Bestimmungen des staatlichen Rechts. 2 Der Präsident oder die Präsidentin sowie der Verwalter oder die Verwalterin werden direkt in ihre Ämter gewählt. 3 Im Übrigen konstituiert sich der Kirchenrat selber, wobei der Verwalter oder die Verwalterin nicht gleichzeitig als Vizepräsident oder Vizepräsidentin bezeichnet werden kann. <a id="art-145"></a>
+#### Art. 144* 1 Der Kirchenrat erledigt alle Geschäfte, die nicht einem anderen Organ übertragen sind. 2 Dem Kirchenrat obliegt es insbesondere: a. für die würdige Abhaltung der Gottesdienste und ihre zeitliche Festsetzung zu sorgen; b. beim Abendmahl mitzuwirken; c. den Gemeindeaufbau, die Seelsorge und die Diakonie zu fördern; d. Mission, Entwicklungszusammenarbeit und Oekumene zu fördern; e. die Traktanden der Kirchgemeindeversammlung vorzubereiten; f. die Beschlüsse der Kirchgemeindeversammlung und der kantonalen Kirchenorgane zu vollziehen; g. die Pfarrpersonen, die weiteren Amtsinhaber und Amtsinhaberinnen sowie die Angestellten der Kirchgemeinde in der Erfüllung ihrer Aufgaben zu unterstützen und ihre Amtsführung zu überwachen; bei Verdacht auf Widerhandlungen gegen die «Verhaltensgrundsätze zum Schutz der persönlichen Integrität im Bereich der kirchlichen Tätigkeit» oder bei Verdacht auf strafbares Verhalten sowie erheblichen Spannungen und Konflikten muss das Präsidium des kantonalen Kirchenrates umgehend informiert werden; h. einen Provisor oder eine Provisorin einzusetzen, wobei die Bestätigung durch die Kirchgemeindeversammlung vorbehalten bleibt; i. den kirchlichen Unterricht zu beaufsichtigen und die kirchliche Kinder- und Jugendarbeit sowie die Erwachsenenbildung zu fördern; k. die Zusammenarbeit zwischen benachbarten Kirchgemeinden zu fördern; l. für den Unterhalt der gemeindeeigenen Gebäude und Liegenschaften zu sorgen; m. für eine angemessene Orientierung der Öffentlichkeit über das kirchliche Leben besorgt zu sein; n. Katecheten oder Katechetinnen, einen Sekretär oder eine Sekretärin, Raumpflegepersonal sowie weitere stundenweise Beschäftigte anzustellen; o. das Archiv der Kirchgemeinde zu führen und die Amtsübergaben von Kirchenratsmitgliedern, Pfarrpersonen und Angestellten zu vollziehen. Der kantonale Kirchenrat erlässt dazu ein Reglement; p. die Kirchenrätetagungen zur Besprechung der Synodegeschäfte in Absprache mit den übrigen Kirchgemeinden zu organisieren und durchzuführen. <a id="art-144"></a>
 
 ## IV A/21/1
 
-## 4 Der Kirchenrat kann ein Nichtmitglied für die Protokollführung bezeichnen.
+### Wahlvorschriften und Konstituierung
+
+#### Art. 145 1 Für die Wahl der Kirchenräte und Kirchenrätinnen gelten die Bestimmungen des staatlichen Rechts. 2 Der Präsident oder die Präsidentin sowie der Verwalter oder die Verwalterin werden direkt in ihre Ämter gewählt. 3 Im Übrigen konstituiert sich der Kirchenrat selber, wobei der Verwalter oder die Verwalterin nicht gleichzeitig als Vizepräsident oder Vizepräsidentin bezeichnet werden kann. 4 Der Kirchenrat kann ein Nichtmitglied für die Protokollführung bezeichnen. <a id="art-145"></a>
 
 ### Protokoll
 
@@ -774,6 +780,8 @@ Kanton Glarus
 
 #### Art. 150 Die Beauftragten sind vom Kirchenrat unabhängig und nur der Kirchgemeindeversammlung verantwortlich. <a id="art-150"></a>
 
+## IV A/21/1
+
 ## 7. Angestellte und Beauftragte der Kirchgemeinde
 
 ## A. Allgemeine Bestimmungen
@@ -781,8 +789,6 @@ Kanton Glarus
 ### Angestellte
 
 #### Art. 151 Angestellte der Kirchgemeinde sind insbesondere: a. Pfarrer und Pfarrerin; b. Gemeindehelfer und Gemeindehelferin; c. Diakon und Diakonin; d. Katechet und Katechetin; e. Sozialarbeiter und Sozialarbeiterin; f. Organist und Organistin; g. Sigrist und Sigristin. <a id="art-151"></a>
-
-## IV A/21/1
 
 ### Stellenteilung
 
@@ -796,25 +802,25 @@ Kanton Glarus
 
 #### Art. 154 1 Pfarrer und Pfarrerin können ihren Rücktritt auf Ende eines Monats, unter Einhaltung einer Kündigungsfrist von sechs Monaten einreichen. 2 Weitere Angestellte, die durch die Kirchgemeindeversammlung gewählt worden sind, können ihren Rücktritt auf Ende eines Monats, unter Einhaltung einer Kündigungsfrist von drei Monaten einreichen. 3 Bei Personen, die durch den Kirchenrat eingestellt worden sind, kann während einer Probezeit von drei Monaten das Dienstverhältnis beidseitig auf das Ende der Woche, welche der Kündigung folgt, aufgelöst werden. Nach Ablauf der Probezeit kann das Dienstverhältnis beidseitig auf das Ende des dritten der Kündigung folgenden Monats aufgelöst werden. Die Abkürzung der Kündigungsfrist im gegenseitigen Einvernehmen bleibt vorbehalten. <a id="art-154"></a>
 
+## IV A/21/1
+
 ### Verletzung von Amts- und Berufspflichten
 
-#### Art. 155 Angestellte der Kirchgemeinde, die ihre Amts- und Berufspflichten vorsätzlich oder fahrlässig vernachlässigen oder verletzen, werden disziplinarisch bestraft. <a id="art-155"></a>
+#### Art. 155* Angestellte der Kirchgemeinde, die ihre Amts- und Berufspflichten vorsätzlich oder fahrlässig vernachlässigen oder verletzen oder gegen die Verhaltensgrundsätze zum Schutz der persönlichen Integrität im Bereich der kirchlichen Tätigkeit verstossen, werden disziplinarisch bestraft. <a id="art-155"></a>
 
 ### Disziplinarmassnahmen
 
-#### Art. 156 1 Als Disziplinarmassnahmen kommen in Betracht: a. mündlicher oder schriftlicher Verweis; b. Verweigerung einer Besoldungserhöhung; c. vorübergehende Einstellung im Amt bis zu drei Monaten; d. fristlose Entlassung. <a id="art-156"></a>
-
-## IV A/21/1
-
-## 2 Die zu ergreifende Disziplinarmassnahme richtet sich nach der Schwere der Amts- und Berufspflichtverletzung, nach der dadurch bewirkten Beeinträchtigung des Ansehens der Kirche, nach dem bisherigen Verhalten der angestellten Person sowie nach der Schwere ihres Verschuldens. 3 Eine fristlose Entlassung darf nur erfolgen, wenn die Amts- und Berufspflichtverletzung derart schwer wiegt, dass ein Verweilen im Amt bis zum Ablauf der Amtsdauer mit dem Ansehen der Kirche unvereinbar erscheint. 4 Einzelne Disziplinarmassnahmen können miteinander verbunden werden.
+#### Art. 156 1 Als Disziplinarmassnahmen kommen in Betracht: a. mündlicher oder schriftlicher Verweis; b. Verweigerung einer Besoldungserhöhung; c. vorübergehende Einstellung im Amt bis zu drei Monaten; d. fristlose Entlassung. 2 Die zu ergreifende Disziplinarmassnahme richtet sich nach der Schwere der Amts- und Berufspflichtverletzung, nach der dadurch bewirkten Beeinträchtigung des Ansehens der Kirche, nach dem bisherigen Verhalten der angestellten Person sowie nach der Schwere ihres Verschuldens. 3 Eine fristlose Entlassung darf nur erfolgen, wenn die Amts- und Berufspflichtverletzung derart schwer wiegt, dass ein Verweilen im Amt bis zum Ablauf der Amtsdauer mit dem Ansehen der Kirche unvereinbar erscheint. 4 Einzelne Disziplinarmassnahmen können miteinander verbunden werden. <a id="art-156"></a>
 
 ### Disziplinarbehörde
 
-#### Art. 157 1 Disziplinarbehörde ist der örtliche Kirchenrat. 2 Soll eine angestellte Person, die durch die Kirchgemeindeversammlung gewählt worden ist, fristlos entlassen werden, kann sie der Kirchenrat nur im Amt einstellen. Der Entscheid über die fristlose Entlassung obliegt der Kirchgemeindeversammlung, die innerhalb dreier Monate seit der Einstellung im Amt zu entscheiden hat. 3 Bis zum Entscheid der Kirchgemeindeversammlung ist das Gehalt der angestellten Person weiterhin auszurichten. <a id="art-157"></a>
+#### Art. 157* 1 Disziplinarbehörde ist der örtliche Kirchenrat, beziehungsweise das gemäss Statuten zustehende Organ bei Zweckverbänden gemäss Artikel 12 der Kirchenverfassung. 2 Die Disziplinarbehörde muss das Präsidium des kantonalen Kirchenrates umgehend informieren: – bei erheblichen Spannungen und Konflikten, – bei Verdacht strafbaren Verhaltens, – bei Verdacht des Verstosses gegen die Verhaltensgrundsätze zum Schutz der persönlichen Integrität. Das Präsidium des kantonalen Kirchenrates entscheidet, ob die Disziplinarbehörde für die Untersuchung Fachpersonen beizuziehen hat. Im Übrigen bleiben Zuständigkeiten der Disziplinarbehörde unberührt. 3 Bis zum Entscheid der Disziplinarbehörde ist das Gehalt der angestellten Person weiterhin auszurichten.  <a id="art-157"></a>
+
+## IV A/21/1
 
 ### Beschwerde
 
-#### Art. 158 Gegen Beschlüsse und Entscheide der Kirchgemeindeversammlung und des Kirchenrates in Disziplinarsachen kann jede Person, die ein eigenes schutzwürdiges Interesse geltend macht, gemäss Artikel 17 und 20 der Kirchenverfassung beim kantonalen Kirchenrat Beschwerde erheben. <a id="art-158"></a>
+#### Art. 158* Gegen Beschlüsse und Entscheide der Disziplinarbehörde kann gemäss Artikel 20 der Kirchenverfassung beim kantonalen Kirchenrat Beschwerde erhoben werden. Das Präsidium hat in den Ausstand zu treten, sofern es gestützt auf Artikel 157 Absatz 2 Kirchenordnung am Verfahren beteiligt war. <a id="art-158"></a>
 
 ### Ferienanspruch
 
@@ -822,11 +828,7 @@ Kanton Glarus
 
 ### Entschädigung bei Krankheit oder Unfall
 
-#### Art. 160 1 Können Angestellte wegen Krankheit oder Unfall ihr Amt nicht ausüben, haben sie Anrecht auf das volle Gehalt für die Dauer eines Jahres. <a id="art-160"></a>
-
-## IV A/21/1
-
-## 2 Eventuelle Leistungen aus Versicherungsansprüchen, deren Prämien die Angestellten nicht selber bezahlt haben, fallen der Kirchgemeinde zu.
+#### Art. 160 1 Können Angestellte wegen Krankheit oder Unfall ihr Amt nicht ausüben, haben sie Anrecht auf das volle Gehalt für die Dauer eines Jahres. 2 Eventuelle Leistungen aus Versicherungsansprüchen, deren Prämien die Angestellten nicht selber bezahlt haben, fallen der Kirchgemeinde zu. <a id="art-160"></a>
 
 ## B. Pfarrer und Pfarrerin
 
@@ -836,9 +838,11 @@ Kanton Glarus
 
 ### Verantwortung in der Gemeinde
 
-#### Art. 162 1 Dem Gemeindepfarrer oder der Gemeindepfarrerin obliegt die Verantwortung für die folgenden Aufgabenbereiche: a. Gottesdienst und kirchliche Handlungen. Zusätzlich zur eigenen Verkündigungstätigkeit sollen auch andere Gemeindeglieder zur Mitgestaltung gottesdienstlicher Feiern eingeladen und angeleitet werden. Die Gestaltung des Jugendgottesdienstes und die Vorbereitung der Sonntagsschule gehören mit in diesen Aufgabenbereich. b. Seelsorge und Diakonie. Diese gehören zur Aufgabe der ganzen Gemeinde. Als speziell ausgebildete Fachperson ist der Pfarrer oder die Pfarrerin angehalten, über die eigenen Tätigkeiten hinaus Gemeindeglieder und Gruppen in diese Dienste einzuführen und sie in ihrer Arbeit zu begleiten. c. Gemeindeaufbau. Durch das Engagement in Jugendarbeit und Erwachsenenbildung, durch die Betreuung der Mitarbeiterinnen und Mitarbeiter sowie die Animation von Gruppen und Projekten trägt der Pfarrer oder die Pfarrerin zum Aufbau einer mündigen Kirchgemeinde bei. d. Unterweisung. Der Konfirmandenunterricht wird üblicherweise vom Pfarrer oder von der Pfarrerin erteilt. Für die Gestaltung dieses Unterrichts wie auch für die weitere kirchliche Unterweisung können andere Personen zugezogen werden. 2 Zu den administrativen Aufgaben des Gemeindepfarrers oder der Gemeindepfarrerin gehört insbesondere auch die Führung der Kirchenbücher und des pfarramtlichen Archivs. <a id="art-162"></a>
+#### Art. 162* 1 Dem Gemeindepfarrer oder der Gemeindepfarrerin obliegt die Verantwortung für die folgenden Aufgabenbereiche: a. Gottesdienst und kirchliche Handlungen. Zusätzlich zur eigenen Verkündigungstätigkeit sollen auch andere Gemeindeglieder zur Mitgestaltung gottesdienstlicher Feiern eingeladen und angeleitet werden. Die Gestaltung des Jugendgottesdienstes und die Vorbereitung der Sonntagsschule gehören mit in diesen Aufgabenbereich. <a id="art-162"></a>
 
 ## IV A/21/1
+
+## b. Seelsorge und Diakonie. Diese gehören zur Aufgabe der ganzen Gemeinde. Als speziell ausgebildete Fachperson ist der Pfarrer oder die Pfarrerin angehalten, über die eigenen Tätigkeiten hinaus Gemeindeglieder und Gruppen in diese Dienste einzuführen und sie in ihrer Arbeit zu begleiten. c. Gemeindeaufbau. Durch das Engagement in Jugendarbeit und Erwachsenenbildung, durch die Betreuung der Mitarbeiterinnen und Mitarbeiter sowie die Animation von Gruppen und Projekten trägt der Pfarrer oder die Pfarrerin zum Aufbau einer mündigen Kirchgemeinde bei. d. Unterweisung. Der Konfirmandenunterricht wird üblicherweise vom Pfarrer oder von der Pfarrerin erteilt. Für die Gestaltung dieses Unterrichts wie auch für die weitere kirchliche Unterweisung können andere Personen zugezogen werden. 2 Zu den administrativen Aufgaben des Gemeindepfarrers oder der Gemeindepfarrerin gehört insbesondere auch die Führung der Kirchenbücher und des pfarramtlichen Archivs. Der kantonale Kirchenrat erlässt dazu ein Reglement.
 
 ### Verantwortung innerhalb der Landeskirche
 
@@ -848,17 +852,15 @@ Kanton Glarus
 
 #### Art. 164 1 Pfarrer und Pfarrerinnen sind verpflichtet, ihre Zeit und Kraft gewissenhaft ihrem Amt zu widmen und sich aller Nebenbeschäftigungen zu enthalten, soweit diese sie in der Erfüllung ihrer Hauptaufgaben beeinträchtigen. Es gehört jedoch zu ihrem Auftrag, sich über die kirchlichen Amtspflichten hinaus um die Aufgaben der Fürsorge und der Schule sowie um kulturelle und gemeinnützige Bestrebungen zu kümmern. 2 Vor der Übernahme von Ämtern oder zeitraubenden Aufgaben sowie für besoldete Nebenbeschäftigungen haben Pfarrer und Pfarrerinnen die Bewilligung ihres Kirchenrates einzuholen. <a id="art-164"></a>
 
+## IV A/21/1
+
 ### Erfüllung der Aufgaben, Freisonntage, Kanzeltausch
 
 #### Art. 165 1 Gemeindepfarrer und Gemeindepfarrerinnen fördern in Zusammenarbeit mit dem örtlichen Kirchenrat die aktive und selbstständige Mitarbeit von Gemeindegliedern. 2 Sie können in ihren Aufgaben durch speziell geeignete Gemeindeglieder entlastet werden. 3 Sie haben über ihre Ferienwochen hinaus Anrecht auf vier freie Sonntage pro Jahr, wobei die Entschädigung für die Stellvertretung von der Kirchgemeinde übernommen wird. 4 In einer Gemeinde mit nur einer Pfarrstelle hat der Pfarrer oder die Pfarrerin Anspruch auf einen monatlichen Kanzeltausch. <a id="art-165"></a>
 
 ### Zuständigkeit
 
-#### Art. 166 1 Gemeindepfarrer und Gemeindepfarrerinnen sind zuständig und verantwortlich für die Gottesdienste und Amtshandlungen in ihrer Gemeinde und für Mitglieder ihrer Gemeinde. 2 In einer anderen Kirchgemeinde dürfen Pfarrer und Pfarrerinnen nur mit dem Einverständnis des zuständigen Gemeindepfarrers, der zuständigen Gemeindepfarrerin oder des entsprechenden Kirchenrates Amtshandlungen übernehmen. <a id="art-166"></a>
-
-## IV A/21/1
-
-## 3 Wendet sich ein Mitglied einer anderen Kirchgemeinde an sie, so ist eine allfällige Amtshandlung in der eigenen Gemeinde dem Pfarramt jener Kirchgemeinde mitzuteilen. 4 Pfarrer und Pfarrerinnen dürfen ohne Einwilligung ihres Kirchenrates Kinder und Jugendliche, die nicht in ihrer Gemeinde wohnen, nicht in den Religionsunterricht aufnehmen oder konfirmieren.
+#### Art. 166 1 Gemeindepfarrer und Gemeindepfarrerinnen sind zuständig und verantwortlich für die Gottesdienste und Amtshandlungen in ihrer Gemeinde und für Mitglieder ihrer Gemeinde. 2 In einer anderen Kirchgemeinde dürfen Pfarrer und Pfarrerinnen nur mit dem Einverständnis des zuständigen Gemeindepfarrers, der zuständigen Gemeindepfarrerin oder des entsprechenden Kirchenrates Amtshandlungen übernehmen. 3 Wendet sich ein Mitglied einer anderen Kirchgemeinde an sie, so ist eine allfällige Amtshandlung in der eigenen Gemeinde dem Pfarramt jener Kirchgemeinde mitzuteilen. 4 Pfarrer und Pfarrerinnen dürfen ohne Einwilligung ihres Kirchenrates Kinder und Jugendliche, die nicht in ihrer Gemeinde wohnen, nicht in den Religionsunterricht aufnehmen oder konfirmieren. <a id="art-166"></a>
 
 ### Weigerungsrecht
 
@@ -868,6 +870,8 @@ Kanton Glarus
 
 #### Art. 168 1 Pfarrer oder Pfarrerinnen sowie ihre Hilfspersonen sind zur Wahrung des Berufsgeheimnisses gemäss Artikel 321 des Strafgesetzbuches verpflichtet. 2 Der kantonale Kirchenrat kann die gemäss diesem Artikel zur Wahrung des Berufsgeheimnisses verpflichteten Personen auf deren Gesuch hin von der Geheimhaltungspflicht entbinden, wenn ein höheres Interesse es gebietet. <a id="art-168"></a>
 
+## IV A/21/1
+
 ### Vermittlung in Konflikten
 
 #### Art. 169 1 Spannungen zwischen Pfarrer oder Pfarrerin und Kirchgemeinde soll der Kirchenrat durch ein offenes Gespräch zu lösen versuchen. Kommt es auf diese Weise zu keiner Verständigung, ist das Dekanat zur Vermittlung heranzuziehen. Gelingt kein Ausgleich, unterbreitet der örtliche Kirchenrat die Angelegenheit dem kantonalen Kirchenrat. 2 Der kantonale Kirchenrat kann zur Abklärung von Streitigkeiten und zur Konfliktregelung eine unabhängige Person oder eine Kommission beauftragen. <a id="art-169"></a>
@@ -875,8 +879,6 @@ Kanton Glarus
 ### Ordination
 
 #### Art. 170 1 Die Ordination ist die einmalige kirchliche Beauftragung zur Verkündigung des Evangeliums. Sie ist die Voraussetzung zur selbständigen Führung eines Pfarramtes. 2 Sie wird vom kantonalen Kirchenrat angeordnet und durch eines seiner ordinierten Mitglieder in einem öffentlichen Gottesdienst vollzogen. <a id="art-170"></a>
-
-## IV A/21/1
 
 ### Wahl und Pfarrinstallation
 
@@ -886,15 +888,15 @@ Kanton Glarus
 
 #### Art. 172 Die Anstellung von Lernvikaren oder Lernvikarinnen ist vom kantonalen Kirchenrat zu genehmigen. Hinsichtlich Ausbildung und Besoldung sind die Regelungen der Konkordatskonferenz massgebend. <a id="art-172"></a>
 
+## IV A/21/1
+
 ### Besoldung, Sozialversicherung Abzug für Amtswohnung, Spesen, Anstellungsvertrag
 
 ### Pensionskasse
 
 ### Wohnsitz
 
-#### Art. 173* 1 Die Synode regelt auf dem Verordnungsweg die Besoldung sowie die Sozialversicherung der Pfarrerinnen und Pfarrer. 2 Der kantonale Kirchenrat regelt: a. den Abzug für die Amtswohnung, b. die Spesenentschädigung sowie c. die Anstellungsbedingungen der Pfarrerinnen und Pfarrer. Der kantonale Kirchenrat erstellt einen Musteranstellungsvertrag, der unter Vorbehalt abweichender Vertragsbestimmungen für die Kirchgemeinden verbindlich ist. 3 Grundlage des Vorsorgeschutzes bilden die Statuten und das Reglement der Pensionskasse PERKOS und die ergänzenden Verordnungen der Synode. 4 Gemeindepfarrer und Gemeindepfarrerinnen sind verpflichtet, in der von der Gemeinde zur Verfügung gestellten Amtswohnung Wohnsitz zu nehmen. <a id="art-173"></a>
-
-## IV A/21/1
+#### Art. 173* 1 Die Synode regelt auf dem Verordnungsweg die Besoldung sowie die Sozialversicherung der Pfarrerinnen und Pfarrer. 2 Der kantonale Kirchenrat regelt: a. den Abzug für die Amtswohnung, b. die Spesenentschädigung sowie c. die Anstellungsbedingungen der Pfarrerinnen und Pfarrer. Der kantonale Kirchenrat erstellt einen Musteranstellungsvertrag und ein Pflichtenheft, welche unter Vorbehalt abweichender Vertragsbestimmungen für die Kirchgemeinden verbindlich sind. Der Entwurf des Anstellungsvertrags ist dem kantonalen Kirchenrat zur Stellungnahme zuzustellen. 3 Grundlage des Vorsorgeschutzes bilden die Statuten und das Reglement der Pensionskasse PERKOS und die ergänzenden Verordnungen der Synode. 4 Gemeindepfarrer und Gemeindepfarrerinnen sind verpflichtet, in der von der Gemeinde zur Verfügung gestellten Amtswohnung Wohnsitz zu nehmen. <a id="art-173"></a>
 
 ### Rücktritt
 
@@ -904,23 +906,27 @@ Kanton Glarus
 
 #### Art. 175* 1 Pfarrerinnen und Pfarrer sind verpflichtet, sich regelmässig weiterzubilden. Sie haben Anrecht auf so genannte kurze Weiterbildung im Umfang von einer Woche bzw. fünf ganzen oder zehn halben Tagen pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage. 2 In den ersten fünf Amtsjahren sind Amtseinsteigerinnen und Amtseinsteiger zur Weiterbildung gemäss der Ordnung des Konkordats für Weiterbildung in den ersten fünf Amtsjahren (WEA) verpflichtet. 3 Einzelheiten regelt der kantonale Kirchenrat in einem Reglement. <a id="art-175"></a>
 
-### Vertiefte Weiterbildung und Langzeitweiterbildung
-
-#### Art. 176* 1 Für die Berechnung des Anrechts auf vertiefte Weiterbildung oder Langzeitweiterbildung wird die Anstellungszeit von Pfarrerinnen und Pfarrern in einen Zehn-Jahres-Zyklus eingeteilt. Der Zyklus beginnt nach einer allfälligen fünfjährigen WEA-Zeit. Ein erneuter Zehn-Jahres-Zyklus beginnt erst nach Beendigung der vertieften Weiterbildung oder der Langzeitweiterbildung. 2 Mit Beginn des zehnten Jahres im Dienst der Glarner Kirche besteht die einmalige Möglichkeit für eine vertiefte Weiterbildung. Diese umfasst maximal vier Monate oder 17 Wochen. Wird eine vertiefte Weiterbildung bezogen, kann kein Anrecht auf zusätzliche kurze Weiterbildung geltend gemacht werden. 3 Ein Teil oder der ganze Anspruch auf vertiefte Weiterbildung kann mit Beginn des achten Jahres als Langzeitweiterbildung bezogen werden. In einem weiteren Zehn-Jahres-Zyklus besteht nur die Möglichkeit zur Langzeitweiterbildung. Wird eine vertiefte Weiterbildung oder Langzeitweiterbildung bezogen, kann kein Anrecht auf zusätzliche kurze Weiterbildung geltend gemacht werden. <a id="art-176"></a>
-
 ## IV A/21/1
 
-## 4 Anrecht auf eine vertiefte Weiterbildung oder Langzeitweiterbildung hat, wer in den vorangehenden zehn Jahren mindestens fünf Wochen ausgewiesene Weiterbildung belegt hat. 5 Pfarrerinnen und Pfarrer können in einem Zehn-Jahres-Zyklus bei normaler Besoldung insgesamt höchstens 26 Wochen Weiterbildung beziehen. 6 Pfarrerinnen und Pfarrer, die als Amtseinsteigerinnen und Amtseinsteiger in eine Glarner Kirchgemeinde gewählt werden, haben erst nach Ablauf der WEA-Jahre Anrecht auf weitere Weiterbildung. 7 Die obere Altersgrenze für vertiefte Weiterbildung oder Langzeitweiterbildung beträgt 60 Jahre. 8 Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
+### Vertiefte Weiterbildung und Langzeitweiterbildung
+
+#### Art. 176* 1 Für die Berechnung des Anrechts auf vertiefte Weiterbildung oder Langzeitweiterbildung wird die Anstellungszeit von Pfarrerinnen und Pfarrern in einen Zehn-Jahres-Zyklus eingeteilt. Der Zyklus beginnt nach einer allfälligen fünfjährigen WEA-Zeit. Ein erneuter Zehn-Jahres-Zyklus beginnt erst nach Beendigung der vertieften Weiterbildung oder der Langzeitweiterbildung. 2 Mit Beginn des zehnten Jahres im Dienst der Glarner Kirche besteht die einmalige Möglichkeit für eine vertiefte Weiterbildung. Diese umfasst maximal vier Monate oder 17 Wochen. Wird eine vertiefte Weiterbildung bezogen, kann kein Anrecht auf zusätzliche kurze Weiterbildung geltend gemacht werden. 3 Ein Teil oder der ganze Anspruch auf vertiefte Weiterbildung kann mit Beginn des achten Jahres als Langzeitweiterbildung bezogen werden. In einem weiteren Zehn-Jahres-Zyklus besteht nur die Möglichkeit zur Langzeitweiterbildung. Wird eine vertiefte Weiterbildung oder Langzeitweiterbildung bezogen, kann kein Anrecht auf zusätzliche kurze Weiterbildung geltend gemacht werden. 4 Anrecht auf eine vertiefte Weiterbildung oder Langzeitweiterbildung hat, wer in den vorangehenden zehn Jahren mindestens fünf Wochen ausgewiesene Weiterbildung belegt hat. 5 Pfarrerinnen und Pfarrer können in einem Zehn-Jahres-Zyklus bei normaler Besoldung insgesamt höchstens 26 Wochen Weiterbildung beziehen. 6 Pfarrerinnen und Pfarrer, die als Amtseinsteigerinnen und Amtseinsteiger in eine Glarner Kirchgemeinde gewählt werden, haben erst nach Ablauf der WEA-Jahre Anrecht auf weitere Weiterbildung. 7 Die obere Altersgrenze für vertiefte Weiterbildung oder Langzeitweiterbildung beträgt 60 Jahre. 8 Einzelheiten regelt der kantonale Kirchenrat in einem Reglement. <a id="art-176"></a>
 
 ## C. Pfarrdiakonat
 
 ### Art. 177–181** . . . . . . <a id="art-177"></a>
+
+## IV A/21/1
 
 ## D. Diakone und Diakoninnen, Gemeindehelfer und Gemeindehelferinnen, Sozialarbeiter und Sozialarbeiterinnen, Katecheten und Katechetinnen
 
 ### Voll- oder teilamtliche Angestellte
 
 #### Art. 182 1 Wo die Aufgaben in der Gemeinde es erfordern, sollen die Kirchgemeinden vollamtliche oder teilamtliche Mitarbeiter oder Mitarbeiterinnen anstellen und zwar je nach Aufgabenbereich und Angebot Diakone und Diakoninnen, Gemeindehelfer und Gemeindehelferinnen, Sozialarbeiter und Sozialarbeiterinnen oder Katecheten und Katechetinnen. <a id="art-182"></a>
+
+### Ausbildung
+
+#### Art. 182 <sup>a</sup> 1 Die Ausbildung von Sozialdiakonen und Sozialdiakoninnen hat der «Übereinkunft Sozial-diakonische Dienste» der «Diakonatskonferenz der Evangelisch-Reformierten Kirchen der deutschsprachigen Schweiz» zu entsprechen. 2 Sich bewerbende Personen können als Sozialdiakone oder Sozialdiakoninnen angestellt werden, wenn der kantonale Kirchenrat ihre Ausbildungsabschlüsse überprüft und die Zulassung zur Anstellung erteilt hat. <a id="art-182"></a>
 
 ### Einsetzung
 
@@ -930,11 +936,13 @@ Kanton Glarus
 
 #### Art. 184 1 Diese Angestellten unterstehen der Aufsicht des örtlichen Kirchenrates. Er sorgt im Bedarfsfall für ihre berufsbegleitende Ausbildung und regelt eine allfällige Rückzahlungspflicht. 2 . . . . . .** 3 Sie üben ihre Tätigkeit in enger Zusammenarbeit mit dem Pfarramt aus. <a id="art-184"></a>
 
-## IV A/21/1
-
 ### Weiterbildung
 
-#### Art. 184 <sup>a</sup> 1 Sozial-diakonische Mitarbeiterinnen und Mitarbeiter sowie Katechetinnen und Katecheten sind verpflichtet, sich regelmässig weiterzubilden. Sie haben Anrecht auf so genannte kurze Weiterbildung. Bei einem 100-Prozent-Pensum beträgt diese eine Woche bzw. fünf ganze oder zehn halbe Tage pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage. 2 Auf Gesuch hin können der Arbeitgeber und der kantonale Kirchenrat über den Besuch vertiefter Weiterbildung oder Langzeitweiterbildung befinden. 3 Einzelheiten regelt der kantonale Kirchenrat in einem Reglement. <a id="art-184"></a>
+#### Art. 184 <sup>a</sup> 1 Sozial-diakonische Mitarbeiterinnen und Mitarbeiter sowie Katechetinnen und Katecheten sind verpflichtet, sich regelmässig weiterzubilden. Sie haben Anrecht auf so genannte kurze Weiterbildung. Bei einem 100-Prozent-Pensum beträgt diese eine Woche bzw. fünf ganze oder zehn halbe Tage pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage. <a id="art-184"></a>
+
+## IV A/21/1
+
+## 2 Auf Gesuch hin können der Arbeitgeber und der kantonale Kirchenrat über den Besuch vertiefter Weiterbildung oder Langzeitweiterbildung befinden. 3 Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
 
 ### Besoldung
 
@@ -958,11 +966,11 @@ Kanton Glarus
 
 #### Art. 189 Die Kirchgemeinden können zur Betreuung kirchenmusikalischer Aufgaben ein Amt für die Chorleitung oder die Kantorei schaffen und es allenfalls mit dem Amt des Organisten verbinden. <a id="art-189"></a>
 
-## IV A/21/1
-
 ### Weiterbildung
 
 #### Art. 189 <sup>a</sup> 1 Organistinnen und Organisten wird empfohlen, sich regelmässig weiterzubilden. Sie haben Anrecht auf so genannte kurze Weiterbildung. Bei einem 100-Prozent-Pensum beträgt diese eine Woche bzw. fünf ganze oder zehn halbe Tage pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage. 2 Einzelheiten regelt der örtliche Kirchenrat im Arbeitsvertrag. <a id="art-189"></a>
+
+## IV A/21/1
 
 ## F. Sigristendienst
 
@@ -987,8 +995,6 @@ Kanton Glarus
 ### Freiwillige Mitarbeiterinnen und Mitarbeiter
 
 #### Art. 194 Neben den besoldeten Angestellten ist jede Kirchgemeinde auf freiwillige Mitarbeiter und Mitarbeiterinnen angewiesen. Der Kirchenrat ist zusammen mit dem Pfarramt dafür besorgt, dass diese Beauftragten gefördert und für ihre Dienste aus- und weitergebildet werden. <a id="art-194"></a>
-
-## IV A/21/1
 
 ### Weiterbildung
 
@@ -1118,15 +1124,15 @@ Kanton Glarus
 
 ### Wahlkompetenz
 
-#### Art. 216* Aufgrund der in Artikel 50 der Kirchenverfassung genannten Aufgaben ist der kantonale Kirchenrat insbesondere für folgende Wahlen zuständig: a. Wahl der Inhaber und Inhaberinnen der regionalen Dienste und der hauptamtlichen Sekretariatsleitung; b. Wahl der Mitglieder folgender Kommissionen: Sonntagschul-, Unterrichts- und Jugendkommission, Medienkommission, Kommission für Ökumene, Mission und Entwicklungszusammenarbeit, Prüfungskommission; c. Wahl der evangelisch-reformierten Mitglieder folgender Kommissionen: Kommission für kirchliche Schulung, Kommission für Flüchtlingsfragen; d. Wahl des oder der Abgeordneten in die Theologische Konkordatsprüfungsbehörde; e. Wahl des Arbeitgebervertreters oder der Arbeitgebervertreterin und eines Stellvertreters oder einer Stellvertreterin in den Stiftungsrat der Pensionskasse PERKOS; f. Wahl der Stiftungsräte, soweit dies in den Stiftungsurkunden vorgesehen ist; g. Wahl der Angestellten auf dem Sekretariat. <a id="art-216"></a>
+#### Art. 216* Aufgrund der in Artikel 50 der Kirchenverfassung genannten Aufgaben ist der kantonale Kirchenrat insbesondere für folgende Wahlen zuständig: a. Wahl der Inhaber und Inhaberinnen der regionalen Dienste und der hauptamtlichen Sekretariatsleitung; b. Wahl der Mitglieder folgender Kommissionen: Sonntagschul-, Unterrichts- und Jugendkommission, Medienkommission, Kommission für Ökumene, Mission und Entwicklungszusammenarbeit, Prüfungskommission; c. Wahl der evangelisch-reformierten Mitglieder folgender Kommissionen: Kommission für kirchliche Schulung, Kommission für Flüchtlingsfragen; d. Wahl des oder der Abgeordneten in die Theologische Konkordatsprüfungsbehörde; e. Wahl des Arbeitgebervertreters oder der Arbeitgebervertreterin und eines Stellvertreters oder einer Stellvertreterin in den Stiftungsrat der Pensionskasse PERKOS; f. Wahl der Stiftungsräte, soweit dies in den Stiftungsurkunden vorgesehen ist; g. Wahl der Angestellten auf dem Sekretariat; h. Wahl von Vertrauenspersonen für den Bereich zum Schutz der persönlichen Integrität.  <a id="art-216"></a>
 
 ### Pflichten und Befugnisse
 
-#### Art. 217* 1 Der kantonale Kirchenrat ist die leitende und vollziehende Behörde der Evangelisch-Reformierten Landeskirche. 2 Er führt die Verwaltung der Landeskirche. Zu seinen Aufgaben gehört es, das kirchliche Handeln zu planen und zu koordinieren, Initiativen zu ergreifen sowie die Landeskirche nach innen und aussen zu vertreten. 3 Dem kantonalen Kirchenrat obliegen insbesondere: a. Vorbereitung der Geschäfte der Synode und Vollzug ihrer Beschlüsse; b. Vermögens- und Liegenschaftsverwaltung; c. Aufstellung von Anstellungsverträgen, Stellenbeschreibungen und Pflichtenheften für die von ihm gewählten Amtsinhaber und Amtsinhaberinnen; d. Anordnung und Empfehlung von Kollekten; e. . . . . . .** f. periodische Besuche von Kirchgemeinden; g. Empfehlung der Studierenden der Theologie an die Kirchlich-Theologische Schule und an die Theologische Konkordatsprüfungsbehörde; <a id="art-217"></a>
+#### Art. 217* 1 Der kantonale Kirchenrat ist die leitende und vollziehende Behörde der Evangelisch-Reformierten Landeskirche. 2 Er führt die Verwaltung der Landeskirche. Zu seinen Aufgaben gehört es, das kirchliche Handeln zu planen und zu koordinieren, Initiativen zu ergreifen sowie die Landeskirche nach innen und aussen zu vertreten. 3 Dem kantonalen Kirchenrat obliegen insbesondere: a. Vorbereitung der Geschäfte der Synode und Vollzug ihrer Beschlüsse; b. Vermögens- und Liegenschaftsverwaltung; c. Aufstellung von Anstellungsverträgen, Stellenbeschreibungen und Pflichtenheften für die von ihm gewählten Amtsinhaber und Amtsinhaberinnen; d. Anordnung und Empfehlung von Kollekten; e. . . . . . .** f. periodische Besuche von Kirchgemeinden; <a id="art-217"></a>
 
 ## IV A/21/1
 
-## h. Beauftragung von Pfarrerinnen und Pfarrern als Mentor/ Mentorin für die Ausbildungszeit von Studierenden gemäss den Richtlinien des Konkordats; i. Beschlussfassung über die Zulassung von Pfarramtskandidaten und -kandidatinnen, die die Konkordatsprüfung abgelegt haben, und Zuteilung eines Lernvikariats; k. Prüfung der Wahlfähigkeitszeugnisse der zur Wahl in den Kirchendienst vorgeschlagenen Pfarrer und Pfarrerinnen; l. Vollzug von Ordinationen; m. Prüfung und Bewilligung von Gesuchen um Weiterbildung; n. Durchführung von Kirchenrätetagungen; o. Behandlung von Beschwerden gemäss Artikel 17 und 20 der Kirchenverfassung.
+## g. Empfehlung der Studierenden der Theologie an die Kirchlich-Theologische Schule und an die Theologische Konkordatsprüfungsbehörde; h. Beauftragung von Pfarrerinnen und Pfarrern als Mentor/ Mentorin für die Ausbildungszeit von Studierenden gemäss den Richtlinien des Konkordats; i. Beschlussfassung über die Zulassung von Pfarramtskandidaten und -kandidatinnen, die die Konkordatsprüfung abgelegt haben, und Zuteilung eines Lernvikariats; k. Prüfung der Wahlfähigkeitszeugnisse der zur Wahl in den Kirchendienst vorgeschlagenen Pfarrer und Pfarrerinnen; l. Vollzug von Ordinationen; m. Prüfung und Bewilligung von Gesuchen um Weiterbildung; n. Prüfung der Ausbildungsabschlüsse der für den Kirchendienst vorgesehenen Sozialdiakone und Sozialdiakoninnen; Erteilen der Zulassung zur Anstellung; o. Behandlung von Beschwerden gemäss Artikel 17 und 20 der Kirchenverfassung.
 
 ### Ausgabenkompetenz
 
@@ -1136,13 +1142,17 @@ Kanton Glarus
 
 #### Art. 218 <sup>a</sup> Der kantonale Kirchenrat erlässt ein Reglement, das weitere Bestimmungen über die Weiterbildung enthält, insbesondere über: a. die Ziele und Inhalte, denen Weiterbildungsangebote zu genügen haben; b. die Berichterstattung nach Abschluss der Weiterbildung; c. die Rückerstattungspflicht im Falle vorzeitigen Verlassens der Stelle; d. die Regelung der Stellvertretung während Weiterbildungsveranstaltungen sowie die Anforderungen an die Stellvertreterinnen und Stellvertreter; e. die Regelung der Kostenteilung zwischen Kirchgemeinde und Landeskirche sowie der Kostenbeteiligung der Weiterbildungsberechtigten; f. Supervision und Coaching; g. Weiterbildung bei Teilzeitanstellungen. <a id="art-218"></a>
 
+## IV A/21/1
+
+### Verhaltensgrundsätze
+
+#### Art. 218 <sup>b</sup> Der kantonale Kirchenrat erlässt «Verhaltensgrundsätze zum Schutz der persönlichen Integrität im Bereich der kirchlichen Tätigkeit». <a id="art-218"></a>
+
 ## D. Dekanat
 
 ### Hinweis
 
 #### Art. 219 Für die Wahl in das Dekanat und für seinen Aufgabenbereich gelten die Artikel 27 und 28 der Kirchenverfassung. <a id="art-219"></a>
-
-## IV A/21/1
 
 ## E. Pfarrkonvent
 
@@ -1162,15 +1172,17 @@ Kanton Glarus
 
 ### Wahl und Aufgaben
 
-#### Art. 223 1 Die Stiftungsräte mit ihren Verwaltern oder Verwalterinnen werden nach dem Willen der Stifter vom kantonalen Kirchenrat gewählt. 2 Die Stiftungsräte sind für die Erfüllung der Stiftungszwecke verantwortlich. 3 Die Beauftragung betreffend Rechnungsrevision erfolgt durch die Stiftungsräte. 4 Die Jahresrechnungen der Stiftungen werden im Anhang zur Jahresrechnung der Landeskirche veröffentlicht. <a id="art-223"></a>
+#### Art. 223 1 Die Stiftungsräte mit ihren Verwaltern oder Verwalterinnen werden nach dem Willen der Stifter vom kantonalen Kirchenrat gewählt. 2 Die Stiftungsräte sind für die Erfüllung der Stiftungszwecke verantwortlich. <a id="art-223"></a>
+
+## IV A/21/1
+
+## 3 Die Beauftragung betreffend Rechnungsrevision erfolgt durch die Stiftungsräte. 4 Die Jahresrechnungen der Stiftungen werden im Anhang zur Jahresrechnung der Landeskirche veröffentlicht.
 
 ## G. Geschäftsprüfungskommission (GPK)
 
 ### Hinweis
 
 #### Art. 224 Die Wahl und die Tätigkeit der GPK vollziehen sich gemäss Kirchenverfassung Artikel 54 und 55. Es ist ihr von seiten der Exekutive jede Erleichterung zu gewähren, vor allem ein frühzeitiger Einblick in die zu prüfenden Unterlagen. <a id="art-224"></a>
-
-## IV A/21/1
 
 ## 3. Beauftragte der Landeskirche
 
@@ -1196,6 +1208,8 @@ Kanton Glarus
 
 #### Art. 229** . . . . . . <a id="art-229"></a>
 
+## IV A/21/1
+
 ### Beschreibung
 
 #### Art. 230* Den Aufgabenbereich, den Umfang und die Finanzierung der regionalen Dienste bestimmt die Synode. Die organisatorischen und rechtlichen Fragen werden in einer Verordnung geregelt. <a id="art-230"></a>
@@ -1205,8 +1219,6 @@ Kanton Glarus
 ### Grundsatz
 
 #### Art. 231 In Form eines ständigen Auftrags geschehen notwendige Dienste, die nicht im Rahmen eines regionalen Dienstes geregelt sind. <a id="art-231"></a>
-
-## IV A/21/1
 
 ### Beschreibung
 
@@ -1228,9 +1240,9 @@ Kanton Glarus
 
 ## E. Sekretariat
 
-### Sitz
+### Art. 236* Die Landeskirche führt ein Sekretariat. <a id="art-236"></a>
 
-#### Art. 236* Die Landeskirche führt ein Sekretariat. <a id="art-236"></a>
+## IV A/21/1
 
 ### Zuständigkeit
 
@@ -1240,10 +1252,22 @@ Kanton Glarus
 
 #### Art. 238* 1 Die Bestellung des Sekretariats fällt innerhalb des von der Synode bestimmten Umfanges in die Kompetenz des kantonalen Kirchenrates. 2 Die Wahl des Sekretariatsleiters oder der Sekretariatsleiterin im Hauptamt erfolgt durch den kantonalen Kirchenrat. <a id="art-238"></a>
 
-## IV A/21/1
-
 ## Schlussbestimmung
 
 ### Inkrafttreten
 
 #### Art. 239 Diese Kirchenordnung tritt mit der Genehmigung durch die Synode und nach unbenütztem Ablauf der Referendumsfrist, beziehungsweise nach Gutheissung durch die Aktivbürgerschaft, in Kraft. Sie ersetzt die Kirchenordnung von 1950. Mit ihrem Inkrafttreten werden alle dazu in Widerspruch stehenden kirchlichen Erlasse aufgehoben. <a id="art-239"></a>
+
+## IV A/21/1
+
+Synode, Art. 209 Abs. 1 in Kraft ab sofort 31. Mai 2007
+
+Synode, (Art. 4 Abs. 1) in Kraft ab sofort 29. Mai 2008
+
+Synode, Art. 4 Abs. 1, 12 in Kraft ab sofort 13. Nov. 2008
+
+Synode, Art. 41 Abs. 2 (+), 54 Abs. 2 (+), 114 Abs. 5 (n), 136 Abs. 3 (n), Titel D (n), Art. 136<sup>a</sup> (n), 143 Abs. 2, 12. Nov. 2009 143<sup>a</sup> (n), 144 Abs. 2 Bst. o (n) und p (n), 162 Abs. 2, 173 Abs. 2 Bst. c in Kraft ab sofort
+
+### Art. 144 Abs. 2 Bst. g, 155, 157, 158, 182<sup>a</sup> (n), <a id="art-144"></a>
+
+Synode, 216 Bst. h (n), 217 Bst. n, 218<sup>b</sup> (n) in Kraft ab sofort 3. Juni 2010
