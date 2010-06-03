@@ -12,7 +12,7 @@
 | [721.110](721.110%20Gesetz%20%C3%BCber%20den%20Landschafts-%20und%20Naturschutz%20%28Landschafts-%20und%20Naturschutzgesetz%2C%20LSG%29.md) | Gesetz über den Landschafts- und Naturschutz | Landschafts- und Naturschutzgesetz, LSG | 2002-01-01 | 2010-01-01 |
 | [721.111](721.111%20Verordnung%20%C3%BCber%20Abgeltungen%20und%20Bewirtschaftungsbeitr%C3%A4ge%20%28Abgeltungsverordnung%29.md) | Verordnung über Abgeltungen und Bewirtschaftungsbeiträge | Abgeltungsverordnung | 2002-01-01 | 2009-07-01 |
 | [722.111](722.111%20Verordnung%20zum%20Schutze%20des%20Frauenwinkels.md) | Verordnung zum Schutze des Frauenwinkels |  | 2002-09-27 | 2008-07-01 |
-| [722.112](722.112%20Verordnung%20zum%20Schutze%20des%20Aahorns.md) | Verordnung zum Schutze des Aahorns |  | 1980-05-16 | 2009-02-27 |
+| [722.112](722.112%20Verordnung%20zum%20Schutze%20des%20Aahorns.md) | Verordnung zum Schutze des Aahorns |  | 1980-05-16 | 2010-06-04 |
 | [722.113](722.113%20Verordnung%20zum%20Schutze%20des%20Nuoler%20Riedes.md) | Verordnung zum Schutze des Nuoler Riedes |  | 1980-05-16 | 1980-05-16 |
 | [722.114](722.114%20Verordnung%20zum%20Schutze%20der%20B%C3%A4tzimatt.md) | Verordnung zum Schutze der Bätzimatt |  | 1983-11-11 | 1983-11-11 |
 | [722.211](722.211%20Verordnung%20zum%20Schutze%20der%20Gebiete%20S%C3%A4gel%20und%20Schutt%20sowie%20des%20Lauerzersees.md) | Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees |  | 1987-01-01 | 1987-01-01 |
