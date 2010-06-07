@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [131.216.2](131.216.2%20Verfassung%20des%20Kantons%20Nidwalden.md) | Verfassung des Kantons Nidwalden, vom 10. Oktober 1965 |  | 1965-10-10 | 2001-12-11 ([fga/1965/3_619_631_611](https://fedlex.data.admin.ch/eli/fga/1965/3_619_631_611)) |
 | [131.217](131.217%20Verfassung%20des%20Kantons%20Glarus.md) | Verfassung des Kantons Glarus, vom 1. Mai 1988 |  | 1988-05-01 | 2009-05-28 |
 | [131.218](131.218%20Verfassung%20des%20Kantons%20Zug.md) | Verfassung des Kantons Zug, vom 31. Januar 1894 |  | 1894-07-28 | 2008-03-06 |
+| [131.219](131.219%20Verfassung%20des%20Kantons%20Freiburg.md) | Verfassung des Kantons Freiburg, vom 16. Mai 2004 |  | 2005-01-01 | 2010-06-08 ([fga/2005/51](https://fedlex.data.admin.ch/eli/fga/2005/51)) |
 | [131.221](131.221%20Verfassung%20des%20Kantons%20Solothurn.md) | Verfassung des Kantons Solothurn, vom 8. Juni 1986 |  | 1988-01-01 | 2006-06-12 |
 | [131.222.1](131.222.1%20Verfassung%20des%20Kantons%20Basel-Stadt.md) | Verfassung des Kantons Basel-Stadt, vom 23. März 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
 | [131.222.2](131.222.2%20Verfassung%20des%20Kantons%20Basel-Landschaft.md) | Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984 |  | 1987-01-01 | 2008-03-06 |
