@@ -31,5 +31,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [800.000](800.000%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2005-04-25 | 2007-01-01 |
-| [800.010](800.010%20Verordnung%20zum%20Gesundheitsgesetz%20%28V%20GesG%29.md) | Verordnung zum Gesundheitsgesetz | V GesG | 2004-10-25 | 2004-10-25 |
+| [800.010](800.010%20Verordnung%20zum%20Gesundheitsgesetz%20%28V%20GesG%29.md) | Verordnung zum Gesundheitsgesetz | V GesG | 2004-10-25 | 2010-06-14 |
 | [800.011](800.011%20Standeskommissionsbeschluss%20betreffend%20vorl%C3%A4ufige%20Umsetzung%20der%20Bundesgesetzgebung%E2%80%A6%20%282010%29.md) | Standeskommissionsbeschluss betreffend vorläufige Umsetzung der Bundesgesetzgebung zum Passivraucherschutz |  | 2010-05-01 | 2010-05-01 |
