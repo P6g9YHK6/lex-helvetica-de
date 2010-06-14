@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [914.1](914.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 2003-07-01 | 2003-07-01 |
+| [914.1](914.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 2003-07-01 | 2010-06-15 |
 | [914.11](914.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%E2%80%A6.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 2005-12-20 | 2005-12-20 |
 | [914.12](914.12%20Verordnung%20%C3%BCber%20die%20EDV-Grundbuchf%C3%BChrung.md) | Verordnung über die EDV-Grundbuchführung |  | 1998-11-17 | 2008-01-01 |
 | [914.31](914.31%20Grundbuchbereinigungsverordnung%20%28GBBV%29.md) | Grundbuchbereinigungsverordnung | GBBV | 1978-11-01 | 2007-10-30 |
