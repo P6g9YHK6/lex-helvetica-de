@@ -21,4 +21,4 @@
 | [841.111_Anhang](841.111_Anhang%20Jagdbetriebsvorschriften%202011%20%28Anhang%29.md) | Jagdbetriebsvorschriften 2011 (Anhang) |  | 2008-06-25 | 2009-05-26 |
 | [841.11_Anhang_1](841.11_Anhang_1%20Vollzugsverordnung%E2%80%A6%20%28Anhang%201%20-%20Ordnungsbussen%20und%20Wertersatz%2C%20Kantonale%20Jagdverordnung%2C%20kJSV%29.md) | Vollzugsverordnung zum kantonalen Jagdgesetz (Anhang 1: Ordnungsbussen und Wertersatz) | Kantonale Jagdverordnung, kJSV | 2008-06-15 | 2008-06-15 |
 | [841.11_Anhang_2](841.11_Anhang_2%20Vollzugsverordnung%20zum%20kantonalen%20Jagdgesetz%20%28Anhang%202%20-%20Wertersatz%2C%20Kantonale%20Jagdverordnung%2C%20kJSV%29.md) | Vollzugsverordnung zum kantonalen Jagdgesetz (Anhang 2: Wertersatz) | Kantonale Jagdverordnung, kJSV | 2008-06-15 | 2008-06-15 |
-| [841.15_Anhang](841.15_Anhang%20Verordnung%20%C3%BCber%20die%20Wildruhegebiete%20%28Anhang%29.md) | Verordnung über die Wildruhegebiete (Anhang) |  | 2009-07-07 | 2009-07-07 |
+| [841.15_Anhang](841.15_Anhang%20Verordnung%20%C3%BCber%20die%20Wildruhegebiete%20%28Anhang%29.md) | Verordnung über die Wildruhegebiete (Anhang) |  | 2009-07-07 | 2010-06-29 |
