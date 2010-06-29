@@ -4,7 +4,7 @@ nr: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 short: "Lohnverordnung, LohnV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-C.1.1"
-version_date: "2008-01-01"
+version_date: "2010-06-30"
 type: "Dekret"
 adopted: "2017-06-28"
 in_force_since: "2001-01-01"
@@ -58,7 +58,7 @@ Lohnbandminimum <sup>Lohnbandmaximum</sup>
 
 ### Art. 7 Sitzungsgeld des Landrates 1 Die Ratsmitglieder erhalten für jede Sitzung des Landrates, des Büros und der Kommissionen ein Sitzungsgeld von 150 Franken. 2 Das Landratspräsidium und die Kommissionspräsidien erhalten für die von ihnen geleiteten Sitzungen das doppelte Sitzungsgeld. <a id="art-7"></a>
 
-### Art. 8 Entschädigung des Landratspräsidiums Dem Landratspräsidium steht für das Amtsjahr eine Entschädigung von 5 Prozent des Lohnmaximums in Lohnband 16 zu. <a id="art-8"></a>
+### Art. 8* Entschädigung des Landratspräsidiums und der Kommissionspräsidien Dem Landratspräsidium steht für das Amtsjahr eine Entschädigung von 5 Prozent des Lohnmaximums in Lohnband 16 zu, den Präsidien der ständigen Kommissionen im Landrat eine Entschädigung von 3 Prozent. <a id="art-8"></a>
 
 ### Art. 9 Ausserordentliche Entschädigung Das Büro kann Präsidien oder Mitgliedern von Kommissionen eine ausserordentliche Aufwand- und Spesenentschädigung zusprechen, wenn sie durch eine Aufgabe ungewöhnlich beansprucht wurden. <a id="art-9"></a>
 
@@ -84,11 +84,11 @@ Lohnbandminimum <sup>Lohnbandmaximum</sup>
 
 ## 3. Abschnitt: Entlöhnung des Staats- und Lehrpersonals
 
-### Art. 18 Lohnfindung bei Neuanstellungen 1 Die Anstellungsinstanz legt das Anfangsgehalt im Einvernehmen mit dem zuständigen Personaldienst fest. <a id="art-18"></a>
+### Art. 18 Lohnfindung bei Neuanstellungen 1 Die Anstellungsinstanz legt das Anfangsgehalt im Einvernehmen mit dem zuständigen Personaldienst fest. 2 Das Anfangsgehalt hängt von der Funktion und der nutzbaren Erfahrung ab. Ergänzend werden interne Lohnvergleiche und die Lage auf dem <a id="art-18"></a>
 
 ### II C/1/1
 
-### 2 Das Anfangsgehalt hängt von der Funktion und der nutzbaren Erfahrung ab. Ergänzend werden interne Lohnvergleiche und die Lage auf dem Arbeitsmarkt berücksichtigt. Für besondere Berufsgruppen kann die zuständige Instanz Richtlinien erlassen. 3 Das Anfangsgehalt kann unter dem für eine Funktion vorgesehenen Lohnband liegen, wenn noch nicht alle nötigen Voraussetzungen erfüllt werden. Der Lohn wird in diesem Fall innerhalb von drei Jahren schrittweise angehoben. 4 Es kann befristet ein festes Gehalt vereinbart werden.
+### Arbeitsmarkt berücksichtigt. Für besondere Berufsgruppen kann die zuständige Instanz Richtlinien erlassen. 3 Das Anfangsgehalt kann unter dem für eine Funktion vorgesehenen Lohnband liegen, wenn noch nicht alle nötigen Voraussetzungen erfüllt werden. Der Lohn wird in diesem Fall innerhalb von drei Jahren schrittweise angehoben. 4 Es kann befristet ein festes Gehalt vereinbart werden.
 
 #### Art. 19 Lohnfestsetzung 1 Individuelle Lohnerhöhungen sowie Lohnkürzungen sind vom Ergebnis der Gesamtbeurteilung (Leistung, Verhalten, Zielerreichung) sowie von der Bandposition abhängig. 2 Die Lohnvorschläge werden aufgrund der Budgetvorgaben innerhalb der vom Regierungsrat bestimmten Abrechnungskreise rechnerisch ermittelt. In begründeten Fällen kann die Anstellungsinstanz im Einvernehmen mit dem Personaldienst von den berechneten Lohnvorschlägen abweichen. Dabei ist die den betreffenden Abrechnungskreisen zur Verfügung stehende Lohnsumme einzuhalten. 3 Erfolgt der Eintritt oder die Festlegung eines neuen Lohnes nach dem 1. August, so tritt die erste individuelle Lohnanpassung in der Regel auf Beginn des übernächsten Kalenderjahres ein. 4 Auf eine Lohnerhöhung kann verzichtet werden, wenn die Abwesenheit einer Mitarbeiterin oder eines Mitarbeiters vom Arbeitsplatz sechs Monate übersteigt oder wenn aus anderen Gründen eine Leistungsbeurteilung nicht sinnvoll ist. 5 In gekündigten Arbeitsverhältnissen wird keine Lohnerhöhung gewährt.  <a id="art-19"></a>
 
