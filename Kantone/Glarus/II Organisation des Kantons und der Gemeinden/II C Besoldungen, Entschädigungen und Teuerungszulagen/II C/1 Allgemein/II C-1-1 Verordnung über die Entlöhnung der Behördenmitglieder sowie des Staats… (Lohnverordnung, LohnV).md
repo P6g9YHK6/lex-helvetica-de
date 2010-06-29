@@ -4,7 +4,7 @@ nr: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 short: "Lohnverordnung, LohnV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-C.1.1"
-version_date: "2008-01-01"
+version_date: "2010-06-30"
 type: "Dekret"
 adopted: "2017-06-28"
 in_force_since: "2001-01-01"
@@ -90,9 +90,9 @@ Lohnbandminimum <sup>Lohnbandmaximum</sup>
 
 ### 2 Das Landratspräsidium und die Kommissionspräsidien erhalten für die von ihnen geleiteten Sitzungen das doppelte Sitzungsgeld.
 
-#### Art. 8 Entschädigung des Landratspräsidiums Dem Landratspräsidium steht für das Amtsjahr eine Entschädigung von  <a id="art-8"></a>
+#### Art. 8* Entschädigung des Landratspräsidiums und der Kommissionspräsidien Dem Landratspräsidium steht für das Amtsjahr eine Entschädigung von  <a id="art-8"></a>
 
-### 5 Prozent des Lohnmaximums in Lohnband 16 zu.
+### 5 Prozent des Lohnmaximums in Lohnband 16 zu, den Präsidien der ständigen Kommissionen im Landrat eine Entschädigung von 3 Prozent.
 
 #### Art. 9 Ausserordentliche Entschädigung Das Büro kann Präsidien oder Mitgliedern von Kommissionen eine ausserordentliche Aufwand- und Spesenentschädigung zusprechen, wenn sie durch eine Aufgabe ungewöhnlich beansprucht wurden. <a id="art-9"></a>
 
@@ -162,9 +162,11 @@ Lohnbandminimum <sup>Lohnbandmaximum</sup>
 
 ### 1 Die Anstellungsinstanz legt das Anfangsgehalt im Einvernehmen mit dem zuständigen Personaldienst fest.
 
+### 2 Das Anfangsgehalt hängt von der Funktion und der nutzbaren Erfahrung ab. Ergänzend werden interne Lohnvergleiche und die Lage auf dem
+
 ### II C/1/1
 
-#### 2 Das Anfangsgehalt hängt von der Funktion und der nutzbaren Erfahrung ab. Ergänzend werden interne Lohnvergleiche und die Lage auf dem Arbeitsmarkt berücksichtigt. Für besondere Berufsgruppen kann die zuständige Instanz Richtlinien erlassen.
+### Arbeitsmarkt berücksichtigt. Für besondere Berufsgruppen kann die zuständige Instanz Richtlinien erlassen.
 
 #### 3 Das Anfangsgehalt kann unter dem für eine Funktion vorgesehenen Lohnband liegen, wenn noch nicht alle nötigen Voraussetzungen erfüllt werden. Der Lohn wird in diesem Fall innerhalb von drei Jahren schrittweise angehoben.
 
