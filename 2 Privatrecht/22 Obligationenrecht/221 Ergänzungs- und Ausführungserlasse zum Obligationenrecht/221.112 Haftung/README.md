@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [221.112.944](221.112.944%20Bundesgesetz%20%C3%BCber%20die%20Produktehaftpflicht%20%28Produktehaftpflichtgesetz%2C%20PrHG%29.md) | Bundesgesetz vom 18. Juni 1993 über die Produktehaftpflicht (Produktehaftpflichtgesetz, PrHG) | PrHG | 1994-01-01 | 2007-07-01 ([AS 2007 1935](https://fedlex.data.admin.ch/eli/oc/2007/279)) |
+| [221.112.944](221.112.944%20Bundesgesetz%20%C3%BCber%20die%20Produktehaftpflicht%20%28Produktehaftpflichtgesetz%2C%20PrHG%29.md) | Bundesgesetz vom 18. Juni 1993 über die Produktehaftpflicht (Produktehaftpflichtgesetz, PrHG) | PrHG | 1994-01-01 | 2010-07-01 ([AS 2010 2573](https://fedlex.data.admin.ch/eli/oc/2010/347)) |
