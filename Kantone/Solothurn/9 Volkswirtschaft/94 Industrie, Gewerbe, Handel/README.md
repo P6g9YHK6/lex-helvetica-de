@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -18,3 +18,4 @@
 | [941.21](941.21%20Energiegesetz.md) | Energiegesetz |  | 1992-07-01 | 2005-07-01 ([SO GS 99, 298](https://bgs.so.ch/api/de/change_documents/file_dictionaries/290/pdf_file)) |
 | [941.22](941.22%20Verordnung%20zum%20Energiegesetz%20%28EnVSO%29.md) | Verordnung zum Energiegesetz | EnVSO | 1994-08-01 | 2006-07-01 ([SO GS 101, 45](https://bgs.so.ch/api/de/change_documents/file_dictionaries/399/pdf_file)) |
 | [941.24](941.24%20Verordnung%20zum%20Energiegesetz%20%C3%BCber%20Staatsbeitr%C3%A4ge%20%28EnGVB%29.md) | Verordnung zum Energiegesetz über Staatsbeiträge | EnGVB | 1993-07-01 | 1993-07-01 |
+| [941.25](941.25%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Stromversorgung%20%28StromVG%29.md) | Einführungsverordnung zum Bundesgesetz über die Stromversorgung | StromVG | 2010-07-01 | 2010-07-01 ([SO GS 105, 8](https://bgs.so.ch/api/de/change_documents/file_dictionaries/683/pdf_file)) |
