@@ -12,8 +12,8 @@
 | [551.101](551.101%20Verordnung%20%C3%BCber%20die%20kriminalpolizeiliche%20Aufgabenteilung.md) | Verordnung über die kriminalpolizeiliche Aufgabenteilung |  | 2006-01-01 | 2006-01-01 |
 | [551.102](551.102%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20gemeindepolizeiliche%20Aufgaben%20%28VEGPA%29.md) | Verordnung über die Entschädigung für gemeindepolizeiliche Aufgaben | VEGPA | 2006-01-01 | 2006-01-01 |
 | [551.103](551.103%20Verordnung%20%C3%BCber%20das%20Polizei-Informationssystem%20POLIS%20%28POLIS-Verordnung%29.md) | Verordnung über das Polizei-Informationssystem POLIS | POLIS-Verordnung | 2006-05-01 | 2008-10-01 |
-| [551.11](551.11%20Kantonspolizeiverordnung%20%28KapoV%29.md) | Kantonspolizeiverordnung | KapoV | 2001-01-01 | 2009-01-01 |
-| [551.111](551.111%20Dienstreglement%20f%C3%BCr%20das%20kantonale%20Polizeikorps.md) | Dienstreglement für das kantonale Polizeikorps |  | 2006-05-01 | 2006-05-01 |
+| [551.11](551.11%20Kantonspolizeiverordnung%20%28KapoV%29.md) | Kantonspolizeiverordnung | KapoV | 2001-01-01 | 2010-07-01 |
+| [551.111](551.111%20Dienstreglement%20f%C3%BCr%20das%20kantonale%20Polizeikorps.md) | Dienstreglement für das kantonale Polizeikorps |  | 2006-05-01 | 2010-07-01 |
 | [551.112](551.112%20Verordnung%20%C3%BCber%20die%20erkennungsdienstliche%20Behandlung%20von%20Personen.md) | Verordnung über die erkennungsdienstliche Behandlung von Personen |  | 2006-01-01 | 2006-01-01 |
 | [551.12](551.12%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Beförderungen bei der Kantonspolizei |  | 2006-05-01 | 2009-01-01 |
 | [551.131](551.131%20Reglement%20%C3%BCber%20die%20Zulagen%20und%20Entsch%C3%A4digungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei |  | 2006-05-01 | 2009-01-01 |
@@ -28,4 +28,4 @@
 | [551.19](551.19%20Gesetz%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Gesetz über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2007-06-01 | 2010-01-01 |
 | [551.191](551.191%20Verordnung%20zum%20Vollzug%20der%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Verordnung zum Vollzug der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
 | [551.4](551.4%20Gesetz%20f%C3%BCr%20ein%20Polizei-%20und%20Justizzentrum%20Z%C3%BCrich.md) | Gesetz für ein Polizei- und Justizzentrum Zürich |  | 2004-04-01 | 2004-04-01 |
-| [551.5](551.5%20Verordnung%20%C3%BCber%20die%20kantonalen%20Polizeigef%C3%A4ngnisse.md) | Verordnung über die kantonalen Polizeigefängnisse |  | 2006-05-01 | 2006-05-01 |
+| [551.5](551.5%20Verordnung%20%C3%BCber%20die%20kantonalen%20Polizeigef%C3%A4ngnisse.md) | Verordnung über die kantonalen Polizeigefängnisse |  | 2006-05-01 | 2010-07-01 |

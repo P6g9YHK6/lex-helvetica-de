@@ -11,6 +11,6 @@
 | [855.1](855.1%20Pflegegesetz.md) | Pflegegesetz |  | 1993-01-01 | 2008-01-01 |
 | [855.11](855.11%20Verordnung%20%C3%BCber%20die%20Staatsbeitr%C3%A4ge%20f%C3%BCr%20Altersheime%20%282006%29.md) | Verordnung über die Staatsbeiträge für Altersheime |  | 2006-05-01 | 2008-01-01 |
 | [855.2](855.2%20Gesetz%20%C3%BCber%20den%20Transport%20von%20mobilit%C3%A4tsbehinderten%20Personen%20%28TMG%29.md) | Gesetz über den Transport von mobilitätsbehinderten Personen | TMG | 2008-01-01 | 2008-01-01 |
-| [855.21](855.21%20Verordnung%20%C3%BCber%20den%20Transport%20von%20mobilit%C3%A4tsbehinderten%20Personen%20%28TMV%29.md) | Verordnung über den Transport von mobilitätsbehinderten Personen | TMV | 2008-01-01 | 2008-01-01 |
+| [855.21](855.21%20Verordnung%20%C3%BCber%20den%20Transport%20von%20mobilit%C3%A4tsbehinderten%20Personen%20%28TMV%29.md) | Verordnung über den Transport von mobilitätsbehinderten Personen | TMV | 2008-01-01 | 2010-07-01 |
 | [857.5](857.5%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Verordnung zur Bundesgesetzgebung über die Schwangerschaftsberatungsstellen |  | 1985-01-01 | 1985-01-01 |
 | [857.6](857.6%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20genetische%20Untersuchungen%20beim%20Menschen.md) | Verordnung zum Bundesgesetz über genetische Untersuchungen beim Menschen |  | 2007-04-01 | 2007-04-01 |

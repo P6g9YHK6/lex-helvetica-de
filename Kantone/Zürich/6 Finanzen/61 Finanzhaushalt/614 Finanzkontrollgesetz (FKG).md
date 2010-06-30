@@ -4,16 +4,17 @@ nr: "614"
 title: "Finanzkontrollgesetz"
 short: "FKG"
 link: "https://www.lexfind.ch/fe/de/tol/22023"
-version_date: "2009-01-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
 ---
 
-# Finanzkontrollgesetz
+# Finanzkontrollgesetz (FKG)[^finanzkontrollgesetz_fkg_11-1]
 
 (vom 30. Oktober 2000)[^preamble-1][^preamble-2]
 
+[^finanzkontrollgesetz_fkg_11-1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^preamble-1]: OS 56, 465.
 [^preamble-2]: In Kraft seit 1. Juli 2001 (OS 56, 500).
 
@@ -29,9 +30,11 @@ a. den Kantonsrat bei der Ausübung der Oberaufsicht über Verwaltung und Rechts
 
 b. den Regierungsrat, seine Direktionen, die Staatskanzlei, die obersten kantonalen Gerichte und die selbstständigen öffentlichrechtlichen Anstalten bei der Ausübung der Dienstaufsicht über die Verwaltung.
 
-<sup>2</sup> Die Finanzkontrolle ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.
+<sup>2</sup> Die Finanzkontrolle ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet. Gegen Anordnungen der Leiterin oder des Leiters der Finanzkontrolle in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.[^art_1-1]
 
 <sup>3</sup> Die Finanzkontrolle ist fachlich unabhängig und selbstständig. Sie ist in ihrer Prüfungstätigkeit Verfassung und Gesetz sowie allgemein anerkannten Grundsätzen der Revision verpflichtet. Sie legt jährlich ein Revisionsprogramm fest und bringt dieses der Geschäftsleitung und der Finanzkommission des Kantonsrates, dem Regierungsrat, den obersten kantonalen Gerichten und den obersten Organen der selbstständigen öffentlichrechtlichen Anstalten zur Kenntnis.
+
+[^art_1-1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 
 ### Aufsichtsbereich
 
@@ -116,7 +119,7 @@ e. zwei von den übrigen Mitgliedern gewählten Fachpersonen.
 
 #### § 6. <a id="art-6"></a>
 
-<sup>1</sup> Das Personalrecht des Kantons findet auf die Leiterin oder den Leiter sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die Bestimmungen dieses Gesetzes und vom Kantonsrat erlassene abweichende Regelungen auf Grund der besonderen Stellung der Finanzkontrolle.
+<sup>1</sup> Das Personalrecht des Kantons findet auf die Leiterin oder den Leiter sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die Bestimmungen dieses Gesetzes und vom Kantonsrat erlassene abweichende Regelungen aufgrund der besonderen Stellung der Finanzkontrolle.
 
 <sup>2</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist für die Einstellungen und Beförderungen des Personals der Finanzkontrolle im Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Sie oder er hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.[^art_6-1]
 
@@ -204,6 +207,8 @@ e. Prüfungen im Auftrage des Bundes,
 
 f. Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches Interesse besteht.
 
+<sup>2</sup> Die Finanzkontrolle wird bei der Erarbeitung von Vorschriften über den Zahlungsdienst, die Haushalts- und Inventarführung und bei der Entwicklung und Abnahme von Systemen des Rechnungswesens beigezogen.
+
 [^art_15-1]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 
 ### Besondere Aufträge und Beratung
@@ -216,7 +221,7 @@ f. Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches I
 
 <sup>3</sup> Gegen die Ablehnung kann die auftragerteilende Stelle innert zehn Tagen beim Begleitenden Ausschuss Beschwerde erheben. Der Begleitende Ausschuss entscheidet endgültig.
 
-## IV. Berichterstattung und Beanstandungen
+## V. Berichterstattung und Beanstandungen
 
 ### Berichterstattung
 
