@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [451.1](451.1%20Polizeigesetz%20%28PG%29.md) | Polizeigesetz | PG | 2006-01-01 | 2010-01-01 |
-| [451.11](451.11%20Polizeiverordnung%20%28PV%29.md) | Polizeiverordnung | PV | 2005-05-01 | 2008-01-01 |
+| [451.11](451.11%20Polizeiverordnung%20%28PV%29.md) | Polizeiverordnung | PV | 2005-05-01 | 2010-07-01 |
 | [451.12](451.12%20Verordnung%20%C3%BCber%20die%20polizeilichen%20Datenverarbeitungssysteme.md) | Verordnung über die polizeilichen Datenverarbeitungssysteme |  | 1996-03-01 | 2006-07-01 |
 | [451.13](451.13%20Privatdetektivverordnung.md) | Privatdetektivverordnung |  | 1981-01-01 | 2007-10-30 |
 | [451.14](451.14%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20von%20Bewachungs-%2C%20Ordnungs-%20und%20Sicherheitsaufgaben.md) | Verordnung über die Ausübung von Bewachungs-, Ordnungs- und Sicherheitsaufgaben |  | 2005-01-01 | 2005-01-01 |

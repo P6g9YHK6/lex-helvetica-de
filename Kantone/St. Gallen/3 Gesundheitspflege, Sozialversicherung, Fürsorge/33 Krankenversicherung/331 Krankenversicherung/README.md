@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
+![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
 
 ## Erlasse
 
@@ -49,6 +49,7 @@
 | [331.536.3](331.536.3%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20zwischen%20dem%20Verein%20Betagtenheim%20Halden%2C%20St.Gallen%E2%80%A6.md) | Regierungsbeschluss über den Vertrag zwischen dem Verein Betagtenheim Halden, St.Gallen, und santésuisse - Die Schweizer Krankenversicherer betreffend Spitex-Pflichtleistungen in den betreuten Wohnungen |  | 2009-01-01 | 2009-01-01 |
 | [331.536.4](331.536.4%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20zwischen%20der%20Spirig%20%5Bamp%20%5D%20Partner%20Privatpflege%20GmbH%E2%80%A6.md) | Regierungsbeschluss über den Vertrag zwischen der Spirig [amp ] Partner Privatpflege GmbH, Walzenhausen, und santésuisse - Die Schweizer Krankenversicherer betreffend Spitex-Pflichtleistungen |  | 2009-01-01 | 2009-01-01 |
 | [331.536.5](331.536.5%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20zwischen%20der%20Stiftung%20MARAI%2C%20Widnau%2C%20f%C3%BCr%20das%20Zentrum%20Wiitsicht%E2%80%A6.md) | Regierungsbeschluss über den Vertrag zwischen der Stiftung MARAI, Widnau, für das Zentrum Wiitsicht, Grabs, und santésuisse betreffend Spitex-Pflichtleistungen im Zentrum Wiitsicht |  | 2009-04-01 | 2009-04-01 |
+| [331.536.6](331.536.6%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20zwischen%20dem%20Verein%20PB%20Ostschweiz%20Pflege-%20und%20Betreuungsdienst%E2%80%A6.md) | Regierungsbeschluss über den Vertrag zwischen dem Verein PB Ostschweiz Pflege- und Betreuungsdienst, Rorschach, und santésuisse - Die Schweizer Krankenversicherer betreffend Spitex-Pflichtleistungen |  | 2010-07-01 | 2010-07-01 |
 | [331.537](331.537%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20den%20Taxpunktwert%20f%C3%BCr%20Verg%C3%BCtungen%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über den Taxpunktwert für Vergütungen der Krankenversicherer für Diabetes- und Ernährungsberatung |  | 2002-01-01 | 2002-01-01 |
 | [331.538](331.538%20Regierungsbeschluss%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%202026%20f%C3%BCr%20Personen%20im%20Kanton%20St.Gallen.md) | Regierungsbeschluss über die Prämienverbilligung 2026 für Personen im Kanton St.Gallen |  | 2006-01-01 | 2010-01-01 |
 | [331.538.1](331.538.1%20Regierungsbeschluss%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%202026%20f%C3%BCr%20in%20der%20Schweiz%20obligatorisch%20versicherte%E2%80%A6.md) | Regierungsbeschluss über die Prämienverbilligung 2026 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat, in Island, Norwegen und im Vereinigten Königreich |  | 2006-01-01 | 2010-01-01 |
