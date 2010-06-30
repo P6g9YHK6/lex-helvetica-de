@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.100](412.100%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2006-08-21 | 2009-04-01 |
+| [412.100](412.100%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2006-08-21 | 2010-07-01 |
 | [412.100.1](412.100.1%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Inkraftsetzung%20des%20Volksschulgesetzes.md) | Beschluss des Regierungsrates über die Inkraftsetzung des Volksschulgesetzes |  | 2006-06-20 | 2006-06-20 |
 | [412.100.2](412.100.2%20%C3%9Cbergangsordnung%20zum%20Volksschulgesetz.md) | Übergangsordnung zum Volksschulgesetz |  | 2006-08-21 | 2006-08-21 |
 | [412.101](412.101%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 2006-08-21 | 2009-01-01 |
