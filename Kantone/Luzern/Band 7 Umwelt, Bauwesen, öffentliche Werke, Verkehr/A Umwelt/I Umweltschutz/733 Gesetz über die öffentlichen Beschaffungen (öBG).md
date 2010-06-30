@@ -4,54 +4,24 @@ nr: "733"
 title: "Gesetz über die öffentlichen Beschaffungen"
 short: "öBG"
 link: "https://www.lexfind.ch/fe/de/tol/11398"
-version_date: "2009-01-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 in_force_since: "2005-08-01"
 source_format: "pdf"
 ---
 
-SRL-Nummer 733
+# Nr. 733 Gesetz über die öffentlichen Beschaffungen 
 
-Titel Gesetz über die öffentlichen Beschaffungen
-
-Abkürzung öBG
-
-Datum 19. Oktober 1998
-
-Inkrafttreten 1. Januar 1999
-
-Fundstelle K 1998 2610 und G 1998 535
-
-# Tabelle (18KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (142KB) |
-|---|---|---|
-
-Tabelle der Änderungen des Gesetzes über die öffentlichen Beschaffungen vom 19. Oktober 1998 (G 1998 535)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Änderung | 2. 5. 05 | K 2005 1102 | G 2005 203 | § 5 | geändert |
-| 2.  Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
-| 3.  Änderung | 16. 6. 08 | K 2008 1660 | G 2008 333 | § 33 | geändert |
-
-## SRL Nr. 733
-
-## Gesetz über die öffentlichen Beschaffungen 
-
-## vom 19. Oktober 1998*
+## vom 19. Oktober 1998* (Stand 1. Juli 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 13. Februar 1998[^vom_19_oktober_1998-1],[^vom_19_oktober_1998-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 13. Februar 1998[^vom_19_oktober_1998_stand_1_juli_2010-1],[^vom_19_oktober_1998_stand_1_juli_2010-2]
 
 beschliesst:
 
-[^vom_19_oktober_1998-1]: GR 1998 290
-[^vom_19_oktober_1998-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_19_oktober_1998_stand_1_juli_2010-1]: GR 1998 290
+[^vom_19_oktober_1998_stand_1_juli_2010-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -65,9 +35,9 @@ beschliesst:
 
 <sup>3</sup> Öffentliche Beschaffungen nach diesem Gesetz sind Lieferungen, Dienstleistungen und Bauten. Der Regierungsrat kann diese durch Verordnung näher umschreiben. Er kann Bestimmungen dieses Gesetzes für weitere Beschaffungen oder Beschaffungsstellen als anwendbar erklären, wenn übergeordnetes Recht dies vorschreibt. 2
 
-#### § 2 Ausnahmen <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
-Beschaffungen müssen nicht nach diesem Gesetz erfolgen, wenn a. dadurch die Sittlichkeit oder die öffentliche Ordnung oder Sicherheit gefährdet sind, b. der Schutz des Lebens und der Gesundheit von Mensch, Tier und Pflanze es erfordert, c. dadurch bestehende Schutzrechte des geistigen Eigentums verletzt würden, d. Aufträge an Behinderteninstitutionen, Wohltätigkeitseinrichtungen und Strafanstalten vergeben werden.
+Ausnahmen Beschaffungen müssen nicht nach diesem Gesetz erfolgen, wenn a. dadurch die Sittlichkeit oder die öffentliche Ordnung oder Sicherheit gefährdet sind, b. der Schutz des Lebens und der Gesundheit von Mensch, Tier und Pflanze es erfordert, c. dadurch bestehende Schutzrechte des geistigen Eigentums verletzt würden, d. Aufträge an Behinderteninstitutionen, Wohltätigkeitseinrichtungen und Strafanstalten vergeben werden.
 
 ### 2. Grundsätze
 
@@ -79,17 +49,15 @@ Beschaffungen müssen nicht nach diesem Gesetz erfolgen, wenn a. dadurch die Sit
 
 <sup>3</sup> Die Auftraggeberinnen beachten bei öffentlichen Beschaffungen wirtschaftsethische Grundsätze und gewährleisten ein faires Verfahren.
 
-#### § 4 Vergabegrundsatz <a id="art-4"></a>
+#### § 4 <a id="art-4"></a>
 
-Aufträge werden nur an Anbieterinnen vergeben, die gewährleisten, a. dass sie allen öffentlich-rechtlichen Verpflichtungen, insbesondere der Bezahlung von Abgaben, Steuern und Sozialleistungen, nachkommen, b. dass sie die massgebenden schweizerischen Arbeitsschutzbestimmungen und Arbeitsbedingungen für die Arbeitnehmerinnen und Arbeitnehmer sowie die einschlägigen Bedingungen der Gesamtarbeitsverträge einhalten, c. dass sie für jene Arbeitnehmerinnen und Arbeitnehmer, die Leistungen in der Schweiz erbringen, die Gleichbehandlung von Frau und Mann einhalten.
+Vergabegrundsatz Aufträge werden nur an Anbieterinnen vergeben, die gewährleisten, a. dass sie allen öffentlich-rechtlichen Verpflichtungen, insbesondere der Bezahlung von Abgaben, Steuern und Sozialleistungen, nachkommen, b. dass sie die massgebenden schweizerischen Arbeitsschutzbestimmungen und Arbeitsbedingungen für die Arbeitnehmerinnen und Arbeitnehmer sowie die einschlägigen Bedingungen der Gesamtarbeitsverträge einhalten, c. dass sie für jene Arbeitnehmerinnen und Arbeitnehmer, die Leistungen in der Schweiz erbringen, die Gleichbehandlung von Frau und Mann einhalten.
 
 #### § 5 Vergabekriterien <a id="art-5"></a>
 
-<sup>1</sup> Aufträge werden an die Anbieterin mit dem wirtschaftlich günstigsten Angebot vergeben.
+<sup>1</sup> Aufträge werden an die Anbieterin mit dem wirtschaftlich günstigsten Angebot vergeben. 3
 
-<sup>2</sup> Das wirtschaftlich günstigste Angebot ergibt sich aus dem besten Preis-Leistungs- Verhältnis, wobei insbesondere folgende Kriterien berücksichtigt oder besonders gewichtet werden können: Qualität, Preis, Termin, Garantie- und Unterhaltsleistungen, 3
-
-Kundendienst, Infrastruktur, Lehrlingsausbildung, Erfahrung, Bonität, Betriebskosten, Folgekosten, technischer Wert, Zweckmässigkeit, Dauerhaftigkeit, Ökologie und Umweltverträglichkeit, Ästhetik, Kreativität.[^art_5-1]
+<sup>2</sup> Das wirtschaftlich günstigste Angebot ergibt sich aus dem besten Preis-Leistungs- Verhältnis, wobei insbesondere folgende Kriterien berücksichtigt oder besonders gewichtet werden können: Qualität, Preis, Termin, Garantie- und Unterhaltsleistungen, Kundendienst, Infrastruktur, Lehrlingsausbildung, Erfahrung, Bonität, Betriebskosten, Folgekosten, technischer Wert, Zweckmässigkeit, Dauerhaftigkeit, Ökologie und Umweltverträglichkeit, Ästhetik, Kreativität.[^art_5-1]
 
 <sup>3</sup> Für weitgehend standardisierte Güter kann sich die Vergabe ausschliesslich nach dem Kriterium des Preises richten.
 
@@ -102,29 +70,29 @@ Kundendienst, Infrastruktur, Lehrlingsausbildung, Erfahrung, Bonität, Betriebsk
 
 ### 1. Verfahrensarten und Wahl des Verfahrens
 
-#### § 6 Verfahrensarten <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
-Eine öffentliche Beschaffung erfolgt a. im offenen Verfahren, b. im selektiven Verfahren, c. im Einladungsverfahren, d. durch freihändige Vergabe.
+Verfahrensarten Eine öffentliche Beschaffung erfolgt a. im offenen Verfahren, b. im selektiven Verfahren, c. im Einladungsverfahren, d. durch freihändige Vergabe.
 
-#### § 7 Offenes und selektives Verfahren <a id="art-7"></a>
+#### § 7 <a id="art-7"></a>
 
-Eine öffentliche Beschaffung erfolgt im offenen oder im selektiven Verfahren, falls ausnahmsweise nicht auch das Einladungsverfahren oder die freihändige Vergabe zulässig sind.
+Offenes und selektives Verfahren Eine öffentliche Beschaffung erfolgt im offenen oder im selektiven Verfahren, falls ausnahmsweise nicht auch das Einladungsverfahren oder die freihändige Vergabe zulässig sind.
 
-#### § 8 Einladungsverfahren <a id="art-8"></a>
+#### § 8 <a id="art-8"></a>
 
-Eine öffentliche Beschaffung kann im Einladungsverfahren erfolgen: a. wenn der geschätzte Wert den vom Regierungsrat festzusetzenden Betrag nicht überschreitet; dieser Betrag richtet sich nach dem Durchschnitt der in andern Kantonen geltenden Werte, b. wenn ein offenes oder selektives Verfahren nicht zeitgerecht durchgeführt werden kann, c. bei besonderen Anforderungen an die Qualität der Leistung oder die Eignung der Anbieterinnen, d. bei technischen oder künstlerischen Besonderheiten der Leistung, 4
+Einladungsverfahren Eine öffentliche Beschaffung kann im Einladungsverfahren erfolgen: a. wenn der geschätzte Wert den vom Regierungsrat festzusetzenden Betrag nicht überschreitet; dieser Betrag richtet sich nach dem Durchschnitt der in andern Kantonen geltenden Werte, b. wenn ein offenes oder selektives Verfahren nicht zeitgerecht durchgeführt werden kann, 4
 
-e. aus andern wichtigen Gründen.
+c. bei besonderen Anforderungen an die Qualität der Leistung oder die Eignung der Anbieterinnen, d. bei technischen oder künstlerischen Besonderheiten der Leistung, e. aus andern wichtigen Gründen.
 
-#### § 9 Freihändige Vergabe <a id="art-9"></a>
+#### § 9 <a id="art-9"></a>
 
-Eine öffentliche Beschaffung kann unter folgenden Voraussetzungen freihändig erfolgen: a. Der geschätzte Wert überschreitet den vom Regierungsrat festzusetzenden Betrag nicht. Dieser Betrag richtet sich nach dem Durchschnitt der in andern Kantonen geltenden Werte. b. Eine Leistung weist Besonderheiten in Bezug auf Art, Umfang oder Zeit ihrer Beschaffung oder im Zusammenhang mit andern Beschaffungen oder Beschaffungsverfahren auf. Der Regierungsrat regelt die Einzelheiten.
+Freihändige Vergabe Eine öffentliche Beschaffung kann unter folgenden Voraussetzungen freihändig erfolgen: a. Der geschätzte Wert überschreitet den vom Regierungsrat festzusetzenden Betrag nicht. Dieser Betrag richtet sich nach dem Durchschnitt der in andern Kantonen geltenden Werte. b. Eine Leistung weist Besonderheiten in Bezug auf Art, Umfang oder Zeit ihrer Beschaffung oder im Zusammenhang mit andern Beschaffungen oder Beschaffungsverfahren auf. Der Regierungsrat regelt die Einzelheiten.
 
 ### 2. Ausschreibung und Angebot
 
-#### § 10 Offenes Verfahren <a id="art-10"></a>
+#### § 10 <a id="art-10"></a>
 
-Im offenen Verfahren können alle Anbieterinnen auf eine öffentliche Ausschreibung hin Angebote einreichen.
+Offenes Verfahren Im offenen Verfahren können alle Anbieterinnen auf eine öffentliche Ausschreibung hin Angebote einreichen.
 
 #### § 11 Selektives Verfahren <a id="art-11"></a>
 
@@ -132,13 +100,15 @@ Im offenen Verfahren können alle Anbieterinnen auf eine öffentliche Ausschreib
 
 <sup>2</sup> Die Auftraggeberin bestimmt je nach Eignung diejenigen Anbieterinnen, die ein Angebot einreichen können. Sie kann die Zahl der zur Angebotsabgabe einzuladenden Anbieterinnen bis auf wenigstens drei beschränken, wenn die Vergabe sonst nicht schnell genug abgewickelt werden kann. In diesem Fall sorgt die Auftraggeberin bei späteren Vergaben für Abwechslung unter den Anbieterinnen.
 
-#### § 12 Einladungsverfahren <a id="art-12"></a>
+#### § 12 <a id="art-12"></a>
 
-Im Einladungsverfahren werden Anbieterinnen von der Auftraggeberin ohne öffentliche Ausschreibung direkt eingeladen, Angebote einzureichen. In der Regel sind mindestens drei Angebote einzuholen. Die Auftraggeberin sorgt bei späteren Vergaben für Abwechslung unter den Anbieterinnen.
+Einladungsverfahren Im Einladungsverfahren werden Anbieterinnen von der Auftraggeberin ohne öffentliche Ausschreibung direkt eingeladen, Angebote einzureichen. In der Regel sind mindestens drei Angebote einzuholen. Die Auftraggeberin sorgt bei späteren Vergaben für Abwechslung unter den Anbieterinnen. 5
 
-#### § 13 Freihändige Vergabe <a id="art-13"></a>
+#### § 13[^art_13-1] <a id="art-13"></a>
 
-Im freihändigen Verfahren lädt die Auftraggeberin eine Anbieterin direkt zur Angebotsabgabe ein. Die Auftraggeberin sorgt bei späteren Vergaben für Abwechslung unter den Anbieterinnen. 5
+Freihändige Vergabe Im freihändigen Verfahren vergibt die Auftraggeberin einen Auftrag direkt durch den Abschluss eines Vertrags über die Beschaffung. Sie kann dazu mehrere Angebote einholen. Die Auftraggeberin sorgt bei späteren Vergaben für Abwechslung unter den Anbieterinnen.
+
+[^art_13-1]: Fassung gemäss Änderung vom 15. März 2010, in Kraft seit dem 1. Juli 2010 (G 2010 70).
 
 ### 3. Öffnung, Prüfung und Zuschlag
 
@@ -160,15 +130,13 @@ Im freihändigen Verfahren lädt die Auftraggeberin eine Anbieterin direkt zur A
 
 <sup>1</sup> Anbieterinnen können aus wichtigen Gründen vom Verfahren ausgeschlossen werden.
 
-<sup>2</sup> Wichtige Gründe liegen namentlich vor, wenn eine Anbieterin a. ein Angebot mit wesentlichen Fehlern einreicht, b. die geforderten Eignungskriterien nicht oder nicht mehr erfüllt, c. falsche Auskünfte erteilt, d. die Einhaltung der Verpflichtungen gemäss § 4 nicht gewährleistet, e. Absprachen getroffen hat, die den wirksamen Wettbewerb beseitigen oder erheblich beeinträchtigen, f. sich in einem Konkurs- oder Nachlassverfahren befindet.
+<sup>2</sup> Wichtige Gründe liegen namentlich vor, wenn eine Anbieterin a. ein Angebot mit wesentlichen Fehlern einreicht, b. die geforderten Eignungskriterien nicht oder nicht mehr erfüllt, c. falsche Auskünfte erteilt, d. die Einhaltung der Verpflichtungen gemäss § 4 nicht gewährleistet, e. Absprachen getroffen hat, die den wirksamen Wettbewerb beseitigen oder erheblich beeinträchtigen, f. sich in einem Konkurs- oder Nachlassverfahren befindet. 6
 
 <sup>3</sup> Anbieterinnen sind bei klaren oder schweren Verstössen gegen Bestimmungen dieses Gesetzes vom Verfahren auszuschliessen.
 
-#### § 17 Zuschlagsverfügung <a id="art-17"></a>
+#### § 17 <a id="art-17"></a>
 
-Die Zuschlagsverfügung hat mindestens folgende Angaben zu enthalten: a. Name und Adresse der Auftraggeberin, b. Gegenstand und Umfang der Beschaffung, c. Art des angewandten Vergabeverfahrens, d. Datum des Zuschlags, 6
-
-e. Name und Adresse der berücksichtigten Anbieterin, f. Preis des berücksichtigten Angebots, g. kurze Begründung, warum das berücksichtigte Angebot das wirtschaftlich günstigste ist, h. Rechtsmittelbelehrung.
+Zuschlagsverfügung Die Zuschlagsverfügung hat mindestens folgende Angaben zu enthalten: a. Name und Adresse der Auftraggeberin, b. Gegenstand und Umfang der Beschaffung, c. Art des angewandten Vergabeverfahrens, d. Datum des Zuschlags, e. Name und Adresse der berücksichtigten Anbieterin, f. Preis des berücksichtigten Angebots, g. kurze Begründung, warum das berücksichtigte Angebot das wirtschaftlich günstigste ist, h. Rechtsmittelbelehrung.
 
 #### § 18 Abbruch, Wiederholung und Neudurchführung des Verfahrens <a id="art-18"></a>
 
@@ -178,19 +146,19 @@ e. Name und Adresse der berücksichtigten Anbieterin, f. Preis des berücksichti
 
 <sup>3</sup> Sie kann ein neues Vergabeverfahren durchführen, wenn sie die verlangte Leistung wesentlich ändert.
 
-#### § 19 Wirkung des Zuschlags <a id="art-19"></a>
+#### § 19 <a id="art-19"></a>
 
-Mit dem Zuschlag gibt die Auftraggeberin bekannt, mit wem sie einen Vertrag über die Beschaffung abschliessen will. Der Zuschlag verpflichtet sie jedoch nicht, einen Vertrag abzuschliessen.
+Wirkung des Zuschlags Mit dem Zuschlag gibt die Auftraggeberin bekannt, mit wem sie einen Vertrag über die Beschaffung abschliessen will. Der Zuschlag verpflichtet sie jedoch nicht, einen Vertrag abzuschliessen.
 
 ## III. Vergabeverfahren nach internationalem und interkantonalem Recht 
 
 ### § 20 Anwendungsbereich <a id="art-20"></a>
 
-<sup>1</sup> Die Bestimmungen dieses Teils III des Gesetzes gelten zusätzlich zu oder abweichend von den übrigen Bestimmungen des Gesetzes.
+<sup>1</sup> Die Bestimmungen dieses Teils III des Gesetzes gelten zusätzlich zu oder abweichend von den übrigen Bestimmungen des Gesetzes. 7
 
 <sup>2</sup> Die Gemeinden, die Gemeindeverbände und andere Trägerinnen und Träger kommunaler Aufgaben sind davon ausgenommen, soweit sie nicht zwingend internationalem und interkantonalem Recht unterstellt sind.
 
-<sup>3</sup> Der Regierungsrat regelt durch Verordnung, welche Auftraggeberinnen und welche Beschaffungen aufgrund des internationalen und des interkantonalen Rechts den Bestimmungen unterstellt sind. 7
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung, welche Auftraggeberinnen und welche Beschaffungen aufgrund des internationalen und des interkantonalen Rechts den Bestimmungen unterstellt sind.
 
 ### § 21 Gleichbehandlung und Nichtdiskriminierung <a id="art-21"></a>
 
@@ -198,13 +166,13 @@ Mit dem Zuschlag gibt die Auftraggeberin bekannt, mit wem sie einen Vertrag übe
 
 <sup>2</sup> Der Regierungsrat gibt periodisch die Staaten bekannt, mit denen die Schweiz vertragliche Abmachungen im Bereich des öffentlichen Beschaffungswesens eingegangen ist.
 
-### § 22 Arten des Vergabeverfahrens <a id="art-22"></a>
+### § 22 <a id="art-22"></a>
 
-Eine öffentliche Beschaffung erfolgt a. im offenen Verfahren, b. im selektiven Verfahren, c. im Einladungsverfahren, sofern die freihändige Vergabe zulässig ist, d. durch freihändige Vergabe.
+Arten des Vergabeverfahrens Eine öffentliche Beschaffung erfolgt a. im offenen Verfahren, b. im selektiven Verfahren, c. im Einladungsverfahren, sofern die freihändige Vergabe zulässig ist, d. durch freihändige Vergabe.
 
-### § 23 Verbot von Verhandlungen <a id="art-23"></a>
+### § 23 <a id="art-23"></a>
 
-Verhandlungen mit allen oder mit einzelnen Anbieterinnen über Preise, Preisnachlässe oder damit zusammenhängende Änderungen des Leistungsinhalts sind unzulässig.
+Verbot von Verhandlungen Verhandlungen mit allen oder mit einzelnen Anbieterinnen über Preise, Preisnachlässe oder damit zusammenhängende Änderungen des Leistungsinhalts sind unzulässig.
 
 ## IV. Verfahren und Rechtsschutz
 
@@ -216,15 +184,13 @@ Verhandlungen mit allen oder mit einzelnen Anbieterinnen über Preise, Preisnach
 
 ### § 25 Akteneinsicht und rechtliches Gehör <a id="art-25"></a>
 
-<sup>1</sup> Anbieterinnen sind berechtigt, in alle Akten, die ihr Angebot oder ihre Stellung als Anbieterin im Verfahren betreffen, Einsicht zu nehmen. Konkurrenzangebote können nicht eingesehen werden. Im Beschwerdefall kann die Richterin oder der Richter die Einsicht in Aktenstücke verweigern, wenn überwiegende private oder öffentliche Interessen entgegenstehen.
+<sup>1</sup> Anbieterinnen sind berechtigt, in alle Akten, die ihr Angebot oder ihre Stellung als Anbieterin im Verfahren betreffen, Einsicht zu nehmen. Konkurrenzangebote können nicht eingesehen werden. Im Beschwerdefall kann die Richterin oder der Richter die Einsicht in Aktenstücke verweigern, wenn überwiegende private oder öffentliche Interessen entgegenstehen. 8
 
 <sup>2</sup> Anbieterinnen können im Umfang des Akteneinsichtsrechts erhebliche Beweise beibringen oder entsprechende Anträge stellen und sich zur Sache und zu Beweisergebnissen äussern.
 
 ### § 26 Abklärung des Sachverhalts durch die Auftraggeberin <a id="art-26"></a>
 
-<sup>1</sup> Von den Angaben einer Anbieterin wird vermutet, dass sie richtig sind. Hat die Auftraggeberin aber Anhaltspunkte, dass dies nicht zutrifft, prüft sie die Angaben vor dem 8
-
-Zuschlag oder gibt diese Prüfung in Auftrag. Die Anbieterin hat dabei auf Verlangen den Nachweis für die Richtigkeit ihrer Angaben zu leisten. Wer den Nachweis nicht leistet, trägt die Folgen der Beweislosigkeit.
+<sup>1</sup> Von den Angaben einer Anbieterin wird vermutet, dass sie richtig sind. Hat die Auftraggeberin aber Anhaltspunkte, dass dies nicht zutrifft, prüft sie die Angaben vor dem Zuschlag oder gibt diese Prüfung in Auftrag. Die Anbieterin hat dabei auf Verlangen den Nachweis für die Richtigkeit ihrer Angaben zu leisten. Wer den Nachweis nicht leistet, trägt die Folgen der Beweislosigkeit.
 
 <sup>2</sup> Anbieterinnen, die ihre Mitwirkung bei der Sachverhaltsabklärung trotz Androhung der Folgen verweigern oder verzögern, brauchen bei der Vergabe nicht berücksichtigt zu werden.
 
@@ -244,13 +210,13 @@ Zuschlag oder gibt diese Prüfung in Auftrag. Die Anbieterin hat dabei auf Verla
 
 ### § 29 Beschwerdebefugnis <a id="art-29"></a>
 
-<sup>1</sup> Zur Beschwerde ist befugt, wer an einem Vergabeverfahren teilnimmt oder zu Unrecht nicht teilnehmen kann und an der Änderung oder Aufhebung des Anfechtungsgegenstands ein schutzwürdiges Interesse hat.
+<sup>1</sup> Zur Beschwerde ist befugt, wer an einem Vergabeverfahren teilnimmt oder zu Unrecht nicht teilnehmen kann und an der Änderung oder Aufhebung des Anfechtungsgegenstands ein schutzwürdiges Interesse hat. 9
 
 <sup>2</sup> Paritätische Kommissionen sind im Rahmen ihrer Zweckbestimmung zur Beschwerde befugt.
 
 ### § 30 Beschwerdegründe <a id="art-30"></a>
 
-<sup>1</sup> Mit der Beschwerde können gerügt werden: a. unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts, b. Rechtsverletzungen, einschliesslich Überschreitung und Missbrauch des Ermessens. 9
+<sup>1</sup> Mit der Beschwerde können gerügt werden: a. unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts, b. Rechtsverletzungen, einschliesslich Überschreitung und Missbrauch des Ermessens.
 
 <sup>2</sup> Unangemessenheit kann nicht geltend gemacht werden.
 
@@ -264,9 +230,9 @@ Zuschlag oder gibt diese Prüfung in Auftrag. Die Anbieterin hat dabei auf Verla
 
 <sup>4</sup> Die Beschwerdeführerin und der Beschwerdeführer sind verpflichtet, den Schaden, der aus der aufschiebenden Wirkung entstanden ist, zu ersetzen, wenn sie absichtlich oder grobfahrlässig gehandelt haben.
 
-### § 32 Massgebende Verhältnisse <a id="art-32"></a>
+### § 32 <a id="art-32"></a>
 
-Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die Beurteilung der Beschwerde die tatsächlichen und die rechtlichen Verhältnisse zum Zeitpunkt der angefochtenen Ausschreibung oder Verfügung massgebend.
+Massgebende Verhältnisse Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die Beurteilung der Beschwerde die tatsächlichen und die rechtlichen Verhältnisse zum Zeitpunkt der angefochtenen Ausschreibung oder Verfügung massgebend.
 
 ### § 33 Entscheid <a id="art-33"></a>
 
@@ -278,17 +244,17 @@ Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die B
 
 ### § 34 Schadenersatz <a id="art-34"></a>
 
-<sup>1</sup> Eine Auftraggeberin haftet einer Anbieterin nach den Artikeln 41 ff. des Schweizerischen Obligationenrechts[^art_34-1] auf dem Zivilweg.
+<sup>1</sup> Eine Auftraggeberin haftet einer Anbieterin nach den Artikeln 41 ff. des Schweizerischen Obligationenrechts[^art_34-1]  auf dem Zivilweg. 10
 
-<sup>2</sup> Diese Haftung ist auf die Aufwendungen begrenzt, die der Anbieterin unmittelbar im Zusammenhang mit dem Vergabe- und dem Rechtsmittelverfahren erwachsen sind. 10
+<sup>2</sup> Diese Haftung ist auf die Aufwendungen begrenzt, die der Anbieterin unmittelbar im Zusammenhang mit dem Vergabe- und dem Rechtsmittelverfahren erwachsen sind.
 
 [^art_34-1]: SR 220
 
 ### § 35 Ergänzende Geltung des Verwaltungsrechtspflegegesetzes <a id="art-35"></a>
 
-<sup>1</sup> Das Verwaltungsrechtspflegegesetz[^art_35-1] ist auf das Vergabeverfahren der Auftraggeberin nicht anwendbar, mit Ausnahme seiner folgenden, ergänzend zu diesem Gesetz anwendbaren Bestimmungen über a. den Ausstand (§§ 14–16), b. die Instruktion (§§ 39 und 40), c. die Beweismittel (§§ 54, 60–105), d. die Eröffnung von Entscheiden (§§ 112 Abs. 1, 113 Abs. 1 und 3).
+<sup>1</sup> Das Verwaltungsrechtspflegegesetz[^art_35-1]  ist auf das Vergabeverfahren der Auftraggeberin nicht anwendbar, mit Ausnahme seiner folgenden, ergänzend zu diesem Gesetz anwendbaren Bestimmungen über a. den Ausstand (§§ 14–16), b. die Instruktion (§§ 39 und 40), c. die Beweismittel (§§ 54, 60–105), d. die Eröffnung von Entscheiden (§§ 112 Abs. 1, 113 Abs. 1 und 3).
 
-<sup>2</sup> Soweit dieses Gesetz keine anders lautenden formellen oder materiellen Bestimmungen enthält, ist auf das Beschwerdeverfahren das Verwaltungsrechtspflegegesetz[^art_35-2] mit Ausnahme von dessen §§ 36, 46 und 50 anwendbar.
+<sup>2</sup> Soweit dieses Gesetz keine anders lautenden formellen oder materiellen Bestimmungen enthält, ist auf das Beschwerdeverfahren das Verwaltungsrechtspflegegesetz[^art_35-2]  mit Ausnahme von dessen §§ 36, 46 und 50 anwendbar.
 
 [^art_35-1]: SRL Nr. 40
 [^art_35-2]: SRL Nr. 40
@@ -303,15 +269,13 @@ Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die B
 
 ### § 37 <a id="art-37"></a>
 
-Aufhebung bisherigen Rechts Das Submissionsgesetz vom 10. April 1973[^art_37-1] wird aufgehoben.
+Aufhebung bisherigen Rechts Das Submissionsgesetz vom 10. April 1973[^art_37-1]  wird aufgehoben. 11
 
 [^art_37-1]: G XVIII 335 (SRL Nr. 733)
 
 ### § 38 Übergangsbestimmung <a id="art-38"></a>
 
-<sup>1</sup> Dieses Gesetz wird angewendet auf a. Beschaffungen, die nach dessen Inkrafttreten öffentlich ausgeschrieben werden, 11
-
-b. Beschaffungen, für welche die Aufträge ohne Ausschreibung vergeben werden, wenn vor dessen Inkrafttreten noch keine Einladung zur Angebotsabgabe ergangen ist.
+<sup>1</sup> Dieses Gesetz wird angewendet auf a. Beschaffungen, die nach dessen Inkrafttreten öffentlich ausgeschrieben werden, b. Beschaffungen, für welche die Aufträge ohne Ausschreibung vergeben werden, wenn vor dessen Inkrafttreten noch keine Einladung zur Angebotsabgabe ergangen ist.
 
 <sup>2</sup> Die übrigen Beschaffungen richten sich nach bisherigem Recht.
 
@@ -319,7 +283,7 @@ b. Beschaffungen, für welche die Aufträge ohne Ausschreibung vergeben werden, 
 
 <sup>1</sup> Das Gesetz tritt am 1. Januar 1999 in Kraft.
 
-<sup>2</sup> Es unterliegt dem fakultativen Referendum[^art_39-1].
+<sup>2</sup> Es unterliegt dem fakultativen Referendum[^art_39-1] .
 
 Luzern, 19. Oktober 1998
 
