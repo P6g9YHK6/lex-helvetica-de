@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [812](812%20Umweltschutz/) | Umweltschutz | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Umweltschutz/812.4%20Schutz%20vor%20Luftverunreinigung/">812.4</a> Schutz vor Luftverunreinigung (2)<br>📂 <a href="812%20Umweltschutz/812.5%20Umweltgef%C3%A4hrdende%20Stoffe/">812.5</a> Umweltgefährdende Stoffe (3)<br>📂 <a href="812%20Umweltschutz/812.6%20L%C3%A4rmschutz/">812.6</a> Lärmschutz (1)<br>📂 <a href="812%20Umweltschutz/812.7%20Strahlenschutz/">812.7</a> Strahlenschutz (1)</details> |
 | [813](813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/) | Heilmittel, Betäubungsmittel, Gifte | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/813.1%20Heilmittel/">813.1</a> Heilmittel (3)</details> |
 | [815](815%20%C3%96ffentliche%20Gesundheitspflege%20und%20Lebensmittelpolizei/) | Öffentliche Gesundheitspflege und Lebensmittelpolizei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="815%20%C3%96ffentliche%20Gesundheitspflege%20und%20Lebensmittelpolizei/815.1%20%C3%96ffentliche%20Gesundheitspflege/">815.1</a> Öffentliche Gesundheitspflege (2)<br>📂 <a href="815%20%C3%96ffentliche%20Gesundheitspflege%20und%20Lebensmittelpolizei/815.2%20Lebensmittelpolizei/">815.2</a> Lebensmittelpolizei (2)</details> |
-| [817](817%20Spitalwesen/) | Spitalwesen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="817%20Spitalwesen/817.1%20Kantonales%20Spital/">817.1</a> Kantonales Spital (4)<br>📂 <a href="817%20Spitalwesen/817.2%20Interkantonale%20Vertr%C3%A4ge%20%C3%BCber%20Spitalleistungen/">817.2</a> Interkantonale Verträge über Spitalleistungen (3)</details> |
+| [817](817%20Spitalwesen/) | Spitalwesen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="817%20Spitalwesen/817.1%20Kantonales%20Spital/">817.1</a> Kantonales Spital (3)<br>📂 <a href="817%20Spitalwesen/817.2%20Interkantonale%20Vertr%C3%A4ge%20%C3%BCber%20Spitalleistungen/">817.2</a> Interkantonale Verträge über Spitalleistungen (3)</details> |
