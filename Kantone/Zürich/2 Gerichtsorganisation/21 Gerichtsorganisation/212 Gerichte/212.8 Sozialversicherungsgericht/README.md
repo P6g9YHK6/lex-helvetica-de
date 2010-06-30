@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [212.81](212.81%20Gesetz%20%C3%BCber%20das%20Sozialversicherungsgericht%20%28GSVGer%29.md) | Gesetz über das Sozialversicherungsgericht | GSVGer | 2005-01-01 | 2009-07-01 |
+| [212.81](212.81%20Gesetz%20%C3%BCber%20das%20Sozialversicherungsgericht%20%28GSVGer%29.md) | Gesetz über das Sozialversicherungsgericht | GSVGer | 2005-01-01 | 2010-07-01 |
 | [212.811](212.811%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20den%20Gesch%C3%A4ftsgang%20des%20Sozialversicherungsgerichts%20%28OrgV%20SVGer%29.md) | Verordnung über die Organisation und den Geschäftsgang des Sozialversicherungsgerichts | OrgV SVGer | 2005-04-01 | 2005-04-01 |
 | [212.812](212.812%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%2C%20Kosten%20und%20Entsch%C3%A4digungen%20vor%E2%80%A6%20%28GebV%20SVGer%29.md) | Verordnung über die Gebühren, Kosten und Entschädigungen vor dem Sozialversicherungsgericht | GebV SVGer | 2005-04-01 | 2005-04-01 |
 | [212.814](212.814%20Verordnung%20%C3%BCber%20das%20Schiedsgericht%20in%20Sozialversicherungsstreitigkeiten%20%28SGVo%29.md) | Verordnung über das Schiedsgericht in Sozialversicherungsstreitigkeiten | SGVo | 2005-04-01 | 2005-04-01 |
