@@ -4,16 +4,16 @@ nr: "733a"
 title: "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen"
 short: "IVöB"
 link: "https://srl.lu.ch/app/de/texts_of_law/733a"
-version_date: "2004-11-30"
+version_date: "2010-07-01"
 type: "Interkantonale Vereinbarung"
 adopted: "1994-11-25"
 in_force_since: "2004-11-30"
 source_format: "pdf"
 ---
 
-## Nr. 733a Interkantonale Vereinbarung über das öffentliche Beschaffungswesen 
+# Nr. 733a Interkantonale Vereinbarung über das öffentliche Beschaffungswesen 
 
-## vom 25. November 1994/15. März 2001* (Stand 30. November 2004) 
+## vom 25. November 1994/15. März 2001* (Stand 1. Juli 2010) 
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -199,7 +199,7 @@ Beschwerdegründe
 
 #### Art. 17 <a id="art-17"></a>
 
-verpflichtet werden. Wird die Sicherheit nicht fristgerecht geleistet, wird der Entscheid über die aufschiebende Wirkung hinfällig.
+<sup>3</sup> Wird die aufschiebende Wirkung auf Gesuch der Beschwerdeführerin oder des Beschwerdeführers angeordnet und kann sie zu einem bedeutenden Nachteil führen, kann die Beschwerdeführerin oder der Beschwerdeführer innerhalb nützlicher Frist zur Leistung von Sicherheiten für die Verfahrenskosten und mögliche Parteientschädigungen verpflichtet werden. Wird die Sicherheit nicht fristgerecht geleistet, wird der Entscheid über die aufschiebende Wirkung hinfällig.
 
 <sup>4</sup> Die Beschwerdeführerin oder der Beschwerdeführer sind verpflichtet, den Schaden zu ersetzen, der aus der aufschiebenden Wirkung entstanden ist, wenn sie absichtlich oder grob fahrlässig gehandelt haben.
 
@@ -237,7 +237,7 @@ Inkrafttreten
 
 <sup>3</sup> Im Verhältnis zu den Kantonen, welche die vorliegend geänderten Bestimmungen vom 15. März 2001 nicht übernommen haben, gilt weiterhin die unveränderte Vereinbarung vom 25. November 1994<sup>18</sup> .
 
-### 13 Beitritt
+### Beitritt
 
 #### Art. 22 <a id="art-22"></a>
 
@@ -261,6 +261,8 @@ Anhang 1
 
 ### Schwellenwerte im Staatsvertragsbereich
 
+<sup>20</sup>
+
 a. Government Procurement Agreement GPA (WTO-Übereinkommen über das öffentliche Beschaffungswesen)
 
 Auftraggeberin <sup>Auftragswert CHF</sup> (Auftragswert SZR) Auftraggeber
@@ -270,10 +272,10 @@ Auftraggeberin <sup>Auftragswert CHF</sup> (Auftragswert SZR) Auftraggeber
 
 (Gesamtwert)
 
-| Kantone | 9 575 000 | 383 000 | 383 000 |
+| Kantone | 8 700 000 | 350 000 | 350 000 |
 |---|---|---|---|
 | (5 000 000) | (200 000) | (200 000) |
-| Behörden und öffentliche Unterneh- | 9 575 000 | 766 000 | 766 000 |
+| Behörden und öffentliche Unterneh- | 8 700 000 | 700 000 | 700 000 |
 | men in den Sektoren Wasser, Energie, | (5 000 000) | (400 000) | (400 000) |
 
 Verkehr und Telekommunikation
@@ -287,25 +289,36 @@ Auftraggeberin <sup>Auftragswert CHF</sup> (Auftragswert EURO) Auftraggeber
 
 (Gesamtwert)
 
-| Gemeinden/Bezirke | 9 575 000 | 383 000 | 383 000 |
+| Gemeinden/Bezirke | 8 700 000 | 350 000 | 350 000 |
 |---|---|---|---|
 | (6 000 000) | (240 000) | (240 000) |
-| Private Unternehmen mit ausschliessli- | 9 575 000 | 766 000 | 766 000 |
-| chen oder besonderen Rechten in den | (6 000 000) | (480 000) | (480 000) |
+| Private Unternehmen mit ausschliess- | 8 700 000 | 700 000 | 700 000 |
+| lichen oder besonderen Rechten in den | (6 000 000) | (480 000) | (480 000) |
 
 Sektoren Wasser, Energie und Verkehr (inkl. Drahtseilbahnen und Skiliftanlagen)
 
-| Öffentliche sowie aufgrund eines be- | 8 000 000 | 640 000 | 640 000 |
+| Öffentliche sowie aufgrund eines | 8 000 000 | 640 000 | 640 000 |
 |---|---|---|---|
-| sonderen oder ausschliesslichen Rechts | (5 000 000) | (400 000) | (400 000) |
+| besonderen oder ausschliesslichen | (5 000 000) | (400 000) | (400 000) |
 
-tätige private Unternehmen im Bereich des Schienenverkehrs und der Gas- und Wärmeversorgung
+Rechts tätige private Unternehmen im Bereich des Schienenverkehrs und der Gas- und Wärmeversorgung
 
-| Öffentliche sowie aufgrund eines be- | 8 000 000 | 960 000 | 960 000 |
+<sup>20</sup> <sup>Fassung gemäss Beschluss des InöB vom 15. Juni 2010, in Kraft seit dem 1. Juli 2010.</sup> 12
+
+Auftraggeberin Auftragswert CHF (Auftragswert EURO) Auftraggeber
+
+| Bauarbeiten | Lieferungen | Dienstleistungen |
+|---|---|---|
+
+(Gesamtwert)
+
+| Öffentliche sowie aufgrund eines | 8 000 000 | 960 000 | 960 000 |
 |---|---|---|---|
-| sonderen oder ausschliesslichen Rechts | (5 000 000) | (600 000) | (600 000) |
+| besonderen oder ausschliesslichen | (5 000 000) | (600 000) | (600 000) |
 
-tätige private Unternehmen im Bereich der Telekommunikation 12
+Rechts tätige private Unternehmen im Bereich der Telekommunikation<sup>21</sup>
+
+<sup>21</sup> <sup>Dieser Bereich ist ausgeklinkt (Verordnung des Uvek über die Nichtunterstellung unter das öffentliche</sup> Beschaffungsrecht, insbesondere Anhang – SR 172.056.111). 13
 
 Anhang 2
 
@@ -313,25 +326,25 @@ Anhang 2
 
 | Verfahrensarten | Lieferungen | Dienstleistungen | Bauarbeiten |
 |---|---|---|---|
-| (Auftragswert CHF) | (Auftragswert CHF) | (Auftragswert CHF) |
+| (Auftragswert CHF)  (Auftragswert CHF) | (Auftragswert CHF) |
 | Bauneben- | Bauhaupt- |
 | gewerbe | gewerbe |
 | Freihändige Vergabe | unter 100 000 | unter 150 000 | unter 150 000 | unter 300 000 |
 | Einladungsverfahren | unter 250 000 | unter 250 000 | unter 250 000 | unter 500 000 |
 | Offenes/selektives | ab 250 000 | ab 250 000 | ab 250 000 | ab 500 000 |
 
-Verfahren
+Verfahren 14
 
 ### Dekret über den Beitritt zur geänderten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001 
 
 ### vom 14. Juni 2004<sup>*</sup>
 
-14
+15
 
-4\. Die geänderte Interkantonale Vereinbarung ist für den Kanton Luzern mit der Veröffentlichung seines Beitritts in der Amtlichen Sammlung des Bundesrechts anwendbar.<sup>23</sup>
+4\. Die geänderte Interkantonale Vereinbarung ist für den Kanton Luzern mit der Veröffentlichung seines Beitritts in der Amtlichen Sammlung des Bundesrechts anwendbar.<sup>25</sup>
 
 Luzern, 14. Juni 2004
 
 Im Namen des Grossen Rates Der Präsident: Hans Lustenberger Der Staatsschreiber: Viktor Baumeler
 
-<sup>23</sup> <sup>Der Beitritt des Kantons Luzern zur geänderten Interkantonalen Vereinbarung wurde am 30. Novem-</sup> ber 2004 in der Amtlichen Sammlung des Bundesrechts (AS 2004 4665) veröffentlicht. Die geänderte Vereinbarung trat somit für den Kanton Luzern mit diesem Datum in Kraft (K 2004 3042).
+<sup>25</sup> <sup>Der Beitritt des Kantons Luzern zur geänderten Interkantonalen Vereinbarung wurde am 30. Novem-</sup> ber 2004 in der Amtlichen Sammlung des Bundesrechts (AS 2004 4665) veröffentlicht. Die geänderte Vereinbarung trat somit für den Kanton Luzern mit diesem Datum in Kraft (K 2004 3042).
