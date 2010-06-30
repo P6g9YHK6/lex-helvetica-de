@@ -4,7 +4,7 @@ nr: "23"
 title: "Haftungsgesetz"
 short: "HG"
 link: "https://srl.lu.ch/app/de/texts_of_law/23"
-version_date: "2003-01-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 adopted: "1988-09-13"
 in_force_since: "2003-01-01"
@@ -13,32 +13,39 @@ source_format: "pdf"
 
 # Nr. 23 Haftungsgesetz 
 
-## vom 13. September 1988* (Stand 1. Januar 2003)
+## vom 13. September 1988* (Stand 1. Juli 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 11. Juli 1986[^vom_13_september_1988_stand_1_januar_200-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 11. Juli 1986[^vom_13_september_1988_stand_1_juli_2010-1] ,
 
 beschliesst:
 
-[^vom_13_september_1988_stand_1_januar_200-1]: GR 1986 682
+[^vom_13_september_1988_stand_1_juli_2010-1]: GR 1986 682
 
 ## I. Allgemeine Bestimmungen
 
-### § 1 Zweck und Geltungsbereich <a id="art-1"></a>
+### § 1[^art_1-1] Zweck und Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Das Gesetz regelt die Haftung für Schäden, die Angestellte (eingeschlossen die Lehrpersonen und die Fachpersonen der schulischen Dienste) im öffentlich-rechtlichen Arbeitsverhältnis in Ausübung amtlicher Verrichtungen verursachen.[^art_1-1]
+<sup>1</sup> Das Gesetz regelt die Haftung für Schäden, die Angestellte des Gemeinwesens (eingeschlossen die Lehrpersonen und die Fachpersonen der schulischen Dienste) im öffentlich-rechtlichen oder privatrechtlichen Arbeitsverhältnis in Ausübung amtlicher Verrichtungen verursachen.
 
-<sup>2</sup> Soweit das Gesetz keine besonderen Vorschriften enthält, gelten die Bestimmungen über die Angestellten auch für a. privatrechtlich Angestellte des Gemeinwesens, b. Mitglieder der gesetzgebenden, vollziehenden und richterlichen Behörden sowie der Kommissionen, c. weitere Personen und Organisationen, soweit sie mit amtlichen Verrichtungen betraut sind, und deren Angestellte.[^art_1-2]
+<sup>2</sup> Soweit das Gesetz keine besonderen Vorschriften enthält, gelten die Bestimmungen über die Angestellten auch für Mitglieder der gesetzgebenden, der vollziehenden und der richterlichen Behörden sowie der Kommissionen.
 
-<sup>3</sup> Besondere Bestimmungen des kantonalen und des Bundesrechts bleiben vorbehalten.
+<sup>3</sup> Das Gesetz findet auf Private keine Anwendung. Vorbehalten bleibt § 5a.
 
-[^art_1-1]: Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
-[^art_1-2]: Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
+<sup>4</sup> Besondere Bestimmungen des kantonalen und des Bundesrechts bleiben vorbehalten.
+
+[^art_1-1]: Fassung gemäss Änderung vom 2. November 2009, in Kraft seit dem 1. Juli 2010 (G 2010 1).
 
 ### § 2 <a id="art-2"></a>
 
 Gemeinwesen Gemeinwesen sind der Kanton, die Gemeinden, die Gemeindeverbände und die Landeskirchen sowie deren rechtsfähige Anstalten. 2
+
+### § 2a[^art_2a-1] <a id="art-2a"></a>
+
+Private Private sind Personen und Organisationen ausserhalb des Geltungsbereiches von § 1 Absätze 1 und 2 sowie deren Angestellte.
+
+[^art_2a-1]: Eingefügt durch Änderung vom 2. November 2009, in Kraft seit dem 1. Juli 2010 (G 2010 1).
 
 ### § 3 <a id="art-3"></a>
 
@@ -66,11 +73,23 @@ Ergänzendes Recht Soweit das Gesetz keine eigenen Regelungen enthält, gelten d
 
 <sup>2</sup> In besonderen Fällen, namentlich bei einer Schädigung infolge eines rechtmässigen Polizeieinsatzes, kann das Gemeinwesen nach Billigkeit Ersatz leisten.
 
+### § 5a[^art_5a-1] Haftung für Private <a id="art-5a"></a>
+
+<sup>1</sup> Werden Private mit amtlichen Verrichtungen betraut, haftet das Gemeinwesen an deren Stelle nach den Bestimmungen des Zivilrechts für den Schaden, der bei der Ausübung 3
+
+dieser Verrichtungen durch rechtswidriges Handeln entsteht, soweit die Privaten nicht belangt werden können oder die geschuldete Entschädigung nicht zu leisten vermögen.
+
+<sup>2</sup> Das Gemeinwesen verpflichtet Private bei der Übertragung amtlicher Verrichtungen, sich gegen Haftungsfolgen entsprechend der Art und des Umfangs der Risiken zu versichern.
+
+[^art_5a-1]: Eingefügt durch Änderung vom 2. November 2009, in Kraft seit dem 1. Juli 2010 (G 2010 1).
+
 ### § 6 Haftpflichtige Gemeinwesen <a id="art-6"></a>
 
-<sup>1</sup> Haftpflichtig ist das Gemeinwesen, welches den Angestellten gewählt oder weitere Personen und Organisationen im Sinne des § 1 Absatz 2c mit amtlichen Verrichtungen betraut hat.
+<sup>1</sup> Haftpflichtig ist das Gemeinwesen, welches den Angestellten gewählt oder Private mit amtlichen Verrichtungen betraut hat.[^art_6-1]
 
-<sup>2</sup> Mehrere Gemeinwesen haften solidarisch. 3
+<sup>2</sup> Mehrere Gemeinwesen haften solidarisch.
+
+[^art_6-1]: Fassung gemäss Änderung vom 2. November 2009, in Kraft seit dem 1. Juli 2010 (G 2010 1).
 
 ### § 7 <a id="art-7"></a>
 
@@ -88,9 +107,11 @@ Zuständigkeit und Verfahren Für die Zuständigkeit und das Verfahren gelten di
 
 <sup>1</sup> Hat ein Gemeinwesen in Erfüllung seiner Haftpflicht Schadenersatz geleistet, kann es auf andere Gemeinwesen zurückgreifen, wenn sie ebenfalls haftpflichtig sind oder wenn der Angestellte in ihren Interessen gehandelt hat.
 
-<sup>2</sup> Das Verwaltungsgericht bestimmt die Höhe des Anspruchs nach freiem Ermessen. § 15 Absatz 2 und § 16 Absatz 2 sind anwendbar.
+<sup>2</sup> Das Verwaltungsgericht bestimmt die Höhe des Anspruchs nach freiem Ermessen. § 15 Absatz 2 und § 16 Absatz 2 sind anwendbar. 4
 
-## III. Haftung der Angestellten
+## III. Haftung für Schädigung des Gemeinwesens[^iii_haftung_für_schädigung_des_gemeinwes-1]
+
+[^iii_haftung_für_schädigung_des_gemeinwes-1]: Fassung gemäss Änderung vom 2. November 2009, in Kraft seit dem 1. Juli 2010 (G 2010 1).
 
 ### § 10 <a id="art-10"></a>
 
@@ -102,17 +123,13 @@ Rückgriff bei widerrechtlicher Schädigung Dritter Hat das Gemeinwesen in Erfü
 
 ### § 12 <a id="art-12"></a>
 
-Gemeinsame Schadenverursachung Haben mehrere Angestellte den Schaden gemeinsam verursacht, haften sie anteilmässig nach der Grösse des Verschuldens. 4
+Gemeinsame Schadenverursachung Haben mehrere Angestellte den Schaden gemeinsam verursacht, haften sie anteilmässig nach der Grösse des Verschuldens.
 
-### § 13 <a id="art-13"></a>
+### § 13[^art_13-1] <a id="art-13"></a>
 
-Haftung weiterer Personen und Organisationen für Schaden aus amtlichen Verrichtungen
+Schädigung durch Private Hat das Gemeinwesen an Stelle eines Privaten einem geschädigten Dritten für Schaden aus amtlichen Verrichtungen Ersatz leisten müssen, steht ihm gegen den Privaten in gleichem Umfang ein Ersatzanspruch zu.
 
-<sup>1</sup> Weitere Personen und Organisationen im Sinne von § 1 Absatz 2c haften dem Gemeinwesen nach Zivilrecht, sofern keine besonderen Regelungen bestehen.
-
-<sup>2</sup> Ihre Angestellten haften dem Gemeinwesen gemäss den §§ 10 bis 12.
-
-<sup>3</sup> Haften Personen oder Organisationen gemeinsam mit ihren Angestellten, ist die Haftung solidarisch.
+[^art_13-1]: Fassung gemäss Änderung vom 2. November 2009, in Kraft seit dem 1. Juli 2010 (G 2010 1).
 
 ### § 14 <a id="art-14"></a>
 
@@ -122,7 +139,7 @@ Verzicht auf die Ersatzforderung Das Gemeinwesen kann auf die Ersatzforderung ga
 
 <sup>1</sup> Die Ersatzforderung wird durch die oberste Verwaltungsbehörde des Gemeinwesens geltend gemacht. Richtet sich die Ersatzforderung gegen Mitglieder der obersten Verwaltungsbehörde, ist deren Aufsichtsbehörde zuständig.
 
-<sup>2</sup> Die Ersatzforderung wird im Klageverfahren gemäss Verwaltungsrechtspflegegesetz[^art_15-1] geltend gemacht.
+<sup>2</sup> Die Ersatzforderung wird im Klageverfahren gemäss Verwaltungsrechtspflegegesetz[^art_15-1] geltend gemacht. 5
 
 [^art_15-1]: SRL Nr. 40
 
@@ -132,42 +149,21 @@ Verzicht auf die Ersatzforderung Das Gemeinwesen kann auf die Ersatzforderung ga
 
 <sup>2</sup> Die Rückgriffsforderung erlischt, wenn die Klage nicht innert Jahresfrist seit der Anerkennung des Schadenersatzanspruchs des Dritten durch das Gemeinwesen oder seit der rechtskräftigen Feststellung des Schadenersatzanspruchs eingereicht wird.
 
-<sup>3</sup> Diese Vorschriften werden auf Ersatzforderungen gegen weitere Personen und Organisationen im Sinne von § 1 Absatz 2c nicht angewendet. 5
+<sup>3</sup> Diese Vorschriften werden auf Ersatzforderungen gegen Private nicht angewendet.[^art_16-1]
+
+[^art_16-1]: Fassung gemäss Änderung vom 2. November 2009, in Kraft seit dem 1. Juli 2010 (G 2010 1).
 
 ## IV. Übergangs- und Schlussbestimmungen
 
-### § 17 <a id="art-17"></a>
+### § 17[^art_17-1] <a id="art-17"></a>
 
-Änderung von Erlassen Folgende Erlasse werden geändert:
+Übergangsbestimmung zur Änderung vom 2. November 2009 Private, die vor Inkrafttreten dieser Änderung mit amtlichen Verrichtungen betraut worden sind, haben sich nachträglich gegen Haftungsfolgen aus dieser Tätigkeit entsprechend der Art und des Umfangs der Risiken zu versichern, soweit noch keine Versicherung besteht. Die Gemeinwesen passen Leistungsaufträge mit Privaten auf den nächstmöglichen Zeitpunkt an, spätestens aber innert fünf Jahren seit Inkrafttreten dieser Änderung.
 
-a. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970[^art_17-1] §§ 10 und 11 werden aufgehoben.
-
-b. Gesetz über die Kantonspolizei vom 1. Dezember 1969[^art_17-2] § 17 Absatz 1 wird aufgehoben.
-
-c. Gesetz über die Luzerner Kantonalbank (Kantonalbankgesetz) vom 19. Oktober 1982[^art_17-3] § 29 Absatz 1
-
-<sup>1</sup> Die Mitglieder des Bankrates und des Bankausschusses haften der Kantonalbank und dem Kanton nach dem Haftungsgesetz.
-
-d. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 10. Mai 1949[^art_17-4] § 1 Absätze 2 und 3
-
-<sup>2</sup> Die Kassenorgane und die Kassenfunktionäre haften dem Kanton nach dem Haftungsgesetz.
-
-<sup>3</sup> Die Haftung des Kantons richtet sich ausschliesslich nach diesem Gesetz.
-
-§ 2 Absätze 2 und 3
-
-<sup>2</sup> Die Zweigstellenleiter und die Zweigstellenfunktionäre haften den Einwohnergemeinden nach dem Haftungsgesetz.
-
-<sup>3</sup> Die Haftung der Einwohnergemeinden richtet sich ausschliesslich nach diesem Gesetz.
-
-[^art_17-1]: SRL Nr. 50
-[^art_17-2]: SRL Nr. 350
-[^art_17-3]: SRL Nr. 690
-[^art_17-4]: SRL Nr. 880
+[^art_17-1]: Fassung gemäss Änderung vom 2. November 2009, in Kraft seit dem 1. Juli 2010 (G 2010 1).
 
 ### § 18 <a id="art-18"></a>
 
-Hängige Verfahren Auf Verfahren, die beim Inkrafttreten dieses Gesetzes hängig sind, wird das bisherige Recht angewendet. 6
+Hängige Verfahren Auf Verfahren, die beim Inkrafttreten dieses Gesetzes hängig sind, wird das bisherige Recht angewendet.
 
 ### § 19 <a id="art-19"></a>
 
