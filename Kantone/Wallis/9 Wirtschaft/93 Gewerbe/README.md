@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [935.500](935.500%20Vollziehungsreglement%20zum%20Gesetz%20zur%20Vollziehung%20des%20Bundesgesetzes%20betreffend%20die%20Lotterien%E2%80%A6.md) | Vollziehungsreglement zum Gesetz zur Vollziehung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1990-08-22 | 1990-08-22 |
 | [935.501](935.501%20Beschluss%20betreffend%20Organisation%20und%20Betrieb%20der%20Lotterien.md) | Beschluss betreffend Organisation und Betrieb der Lotterien |  | 1937-10-01 | 1937-10-01 |
 | [935.505](935.505%20Verordnung%20betreffend%20der%20Verteilung%20der%20Gewinne%20aus%20Lotterien%20%28VGL%29.md) | Verordnung betreffend der Verteilung der Gewinne aus Lotterien | VGL | 2001-07-01 | 2001-07-01 |
+| [935.506](935.506%20Reglement%20betreffend%20die%20j%C3%A4hrliche%20Verteilung%20der%20dem%20Hilfsfonds%20des%20Staatsrates%20zugeteilten%20Gewinne%E2%80%A6.md) | Reglement betreffend die jährliche Verteilung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande |  | 2010-07-01 | 2010-07-01 |
 | [935.51](935.51%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20die%20Ertragsverwendung%E2%80%A6.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und die Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2006-07-01 | 2006-07-01 |
 | [935.52](935.52%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Gl%C3%BCcksspiele%20und%20Spielbanken%20%28AGSBG%29.md) | Ausführungsgesetz zum Bundesgesetz über Glücksspiele und Spielbanken | AGSBG | 2001-04-01 | 2001-04-01 |
 | [935.520](935.520%20Verordnung%20betreffend%20die%20Verteilung%20des%20Anteils%20der%20Spielertr%C3%A4ge%20aus%20dem%20Betrieb%20von%20Spielbanken.md) | Verordnung betreffend die Verteilung des Anteils der Spielerträge aus dem Betrieb von Spielbanken |  | 2003-05-01 | 2003-05-01 |
