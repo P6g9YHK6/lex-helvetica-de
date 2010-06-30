@@ -4,7 +4,7 @@ nr: "733a"
 title: "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen"
 short: "IVöB"
 link: "https://srl.lu.ch/app/de/texts_of_law/733a"
-version_date: "2004-11-30"
+version_date: "2010-07-01"
 type: "Interkantonale Vereinbarung"
 adopted: "1994-11-25"
 in_force_since: "2004-11-30"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 # Nr. 733a Interkantonale Vereinbarung über das öffentliche Beschaffungswesen 
 
-## vom 25. November 1994/15. März 2001* (Stand 30. November 2004) 
+## vom 25. November 1994/15. März 2001* (Stand 1. Juli 2010) 
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -23,7 +23,7 @@ Zweck
 
 <sup>1</sup> Diese Vereinbarung bezweckt die Öffnung des Marktes der öffentlichen Beschaffungen der Kantone, Gemeinden und anderer Träger kantonaler oder kommunaler Aufgaben. Sie bezieht dabei auch Dritte ein, soweit diese durch internationale Verträge verpflichtet werden.
 
-<sup>2</sup> Sie will die Vergaberegeln durch gemeinsam bestimmte Grundsätze harmonisieren so- wie die Verpflichtungen insbesondere aus dem Government Procurement Agreement (GPA) und dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens ins kantonale Recht umsetzen.
+<sup>2</sup> Sie will die Vergaberegeln durch gemeinsam bestimmte Grundsätze harmonisieren sowie die Verpflichtungen insbesondere aus dem Government Procurement Agreement (GPA) und dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens ins kantonale Recht umsetzen.
 
 <sup>3</sup> Ihre Ziele sind insbesondere: a. Förderung des wirksamen Wettbewerbs unter den Anbieterinnen und Anbietern; b. Gewährleistung der Gleichbehandlung aller Anbieterinnen und Anbieter sowie einer unparteiischen Vergabe; c. Sicherstellung der Transparenz der Vergabeverfahren; d. wirtschaftliche Verwendung öffentlicher Mittel. 2
 
@@ -205,11 +205,9 @@ Beschwerderecht und Frist
 
 <sup>1</sup> Die Beschwerde hat keine aufschiebende Wirkung.
 
-<sup>2</sup> Die Beschwerdeinstanz kann auf Gesuch oder von Amtes wegen die aufschiebende Wirkung erteilen, wenn die Beschwerde als ausreichend begründet erscheint und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+<sup>2</sup> Die Beschwerdeinstanz kann auf Gesuch oder von Amtes wegen die aufschiebende Wirkung erteilen, wenn die Beschwerde als ausreichend begründet erscheint und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen. 9
 
-<sup>3</sup> Wird die aufschiebende Wirkung auf Gesuch der Beschwerdeführerin oder des Beschwerdeführers angeordnet und kann sie zu einem bedeutenden Nachteil führen, kann die Beschwerdeführerin oder der Beschwerdeführer innerhalb nützlicher Frist zur Leistung von Sicherheiten für die Verfahrenskosten und mögliche Parteientschädigungen 9
-
-verpflichtet werden. Wird die Sicherheit nicht fristgerecht geleistet, wird der Entscheid über die aufschiebende Wirkung hinfällig.
+<sup>3</sup> Wird die aufschiebende Wirkung auf Gesuch der Beschwerdeführerin oder des Beschwerdeführers angeordnet und kann sie zu einem bedeutenden Nachteil führen, kann die Beschwerdeführerin oder der Beschwerdeführer innerhalb nützlicher Frist zur Leistung von Sicherheiten für die Verfahrenskosten und mögliche Parteientschädigungen verpflichtet werden. Wird die Sicherheit nicht fristgerecht geleistet, wird der Entscheid über die aufschiebende Wirkung hinfällig.
 
 <sup>4</sup> Die Beschwerdeführerin oder der Beschwerdeführer sind verpflichtet, den Schaden zu ersetzen, der aus der aufschiebenden Wirkung entstanden ist, wenn sie absichtlich oder grob fahrlässig gehandelt haben.
 
@@ -250,6 +248,8 @@ verpflichtet werden. Wird die Sicherheit nicht fristgerecht geleistet, wird der 
 
 ### Dienstleistungen
 
+### Dienstleistungen
+
 ### Bauhauptgewerbe
 
 #### Art. 22 Übergangsrecht <a id="art-22"></a>
@@ -266,16 +266,16 @@ Anhang 1
 
 [^art_22-1]: Eingefügt gemäss Beschluss des InöB vom 15. März 2001.
 
-### Schwellenwerte im Staatsvertragsbereich
+### Schwellenwerte im Staatsvertragsbereich[^schwellenwerte_im_staatsvertragsbereich2-1]
 
 a. Government Procurement Agreement GPA (WTO-Übereinkommen über das öffentliche Beschaffungswesen)
 
 Auftraggeberin <sup>Auftragswert CHF</sup> (Auftragswert SZR) Auftraggeber Bauarbeiten <sup>Lieferungen</sup> (Gesamtwert)
 
-| Kantone | 9 575 000 | 383 000 | 383 000 |
+| Kantone | 8 700 000 | 350 000 | 350 000 |
 |---|---|---|---|
 | (5 000 000) | (200 000) | (200 000) |
-| Behörden und öffentliche Unterneh- | 9 575 000 | 766 000 | 766 000 |
+| Behörden und öffentliche Unterneh- | 8 700 000 | 700 000 | 700 000 |
 | men in den Sektoren Wasser, Energie, | (5 000 000) | (400 000) | (400 000) |
 
 Verkehr und Telekommunikation
@@ -284,33 +284,38 @@ b. Gemäss Bilateralem Abkommen zwischen der Europäischen Gemeinschaft und der 
 
 Auftraggeberin <sup>Auftragswert CHF</sup> (Auftragswert EURO) Auftraggeber Bauarbeiten <sup>Lieferungen</sup> (Gesamtwert)
 
-| Gemeinden/Bezirke | 9 575 000 | 383 000 | 383 000 |
+| Gemeinden/Bezirke | 8 700 000 | 350 000 | 350 000 |
 |---|---|---|---|
 | (6 000 000) | (240 000) | (240 000) |
-| Private Unternehmen mit ausschliessli- | 9 575 000 | 766 000 | 766 000 |
-| chen oder besonderen Rechten in den | (6 000 000) | (480 000) | (480 000) |
+| Private Unternehmen mit ausschliess- | 8 700 000 | 700 000 | 700 000 |
+| lichen oder besonderen Rechten in den | (6 000 000) | (480 000) | (480 000) |
 
 Sektoren Wasser, Energie und Verkehr (inkl. Drahtseilbahnen und Skiliftanlagen)
 
-| Öffentliche sowie aufgrund eines be- | 8 000 000 | 640 000 | 640 000 |
+| Öffentliche sowie aufgrund eines | 8 000 000 | 640 000 | 640 000 |
 |---|---|---|---|
-| sonderen oder ausschliesslichen Rechts | (5 000 000) | (400 000) | (400 000) |
+| besonderen oder ausschliesslichen | (5 000 000) | (400 000) | (400 000) |
 
-tätige private Unternehmen im Bereich des Schienenverkehrs und der Gas- und Wärmeversorgung
+Rechts tätige private Unternehmen im Bereich des Schienenverkehrs und der Gas- und Wärmeversorgung 12
 
-| Öffentliche sowie aufgrund eines be- | 8 000 000 | 960 000 | 960 000 |
+Auftraggeberin Auftragswert CHF (Auftragswert EURO) Auftraggeber Bauarbeiten <sup>Lieferungen</sup> (Gesamtwert)
+
+| Öffentliche sowie aufgrund eines | 8 000 000 | 960 000 | 960 000 |
 |---|---|---|---|
-| sonderen oder ausschliesslichen Rechts | (5 000 000) | (600 000) | (600 000) |
+| besonderen oder ausschliesslichen | (5 000 000) | (600 000) | (600 000) |
 
-tätige private Unternehmen im Bereich der Telekommunikation 12
+Rechts tätige private Unternehmen im Bereich der Telekommunikation[^schwellenwerte_im_staatsvertragsbereich2-2] 13
 
 Anhang 2
+
+[^schwellenwerte_im_staatsvertragsbereich2-1]: Fassung gemäss Beschluss des InöB vom 15. Juni 2010, in Kraft seit dem 1. Juli 2010.
+[^schwellenwerte_im_staatsvertragsbereich2-2]: Dieser Bereich ist ausgeklinkt (Verordnung des Uvek über die Nichtunterstellung unter das öffentliche Beschaffungsrecht, insbesondere Anhang – SR 172.056.111). 
 
 ### Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten Bereich 
 
 | Verfahrensarten | Lieferungen | Dienstleistungen | Bauarbeiten |
 |---|---|---|---|
-| (Auftragswert CHF) | (Auftragswert CHF) | (Auftragswert CHF) |
+| (Auftragswert CHF)  (Auftragswert CHF) | (Auftragswert CHF) |
 
 Baunebengewerbe
 
@@ -319,7 +324,7 @@ Baunebengewerbe
 | Einladungsverfahren | unter 250 000 | unter 250 000 | unter 250 000 | unter 500 000 |
 | Offenes/selektives | ab 250 000 | ab 250 000 | ab 250 000 | ab 500 000 |
 
-Verfahren 13
+Verfahren 14
 
 Beitritt
 
@@ -333,7 +338,7 @@ gestützt auf § 50 der Staatsverfassung[^vom_14_juni_2004-1] , nach Einsicht in
 
 beschliesst:
 
-1\. Der Kanton Luzern tritt der geänderten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001 bei. 2. Der Regierungsrat kann Änderungen dieser Interkantonalen Vereinbarung, soweit sie formeller oder redaktioneller Natur sind oder welche die zwingende Übernahme übergeordneten Rechts betreffen, in eigener Kompetenz zustimmen. 3. Das Dekret ist mit der geänderten Interkantonalen Vereinbarung zu veröffentlichen. Es unterliegt dem fakultativen Referendum.[^vom_14_juni_2004-3] 14
+1\. Der Kanton Luzern tritt der geänderten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001 bei. 2. Der Regierungsrat kann Änderungen dieser Interkantonalen Vereinbarung, soweit sie formeller oder redaktioneller Natur sind oder welche die zwingende Übernahme übergeordneten Rechts betreffen, in eigener Kompetenz zustimmen. 3. Das Dekret ist mit der geänderten Interkantonalen Vereinbarung zu veröffentlichen. Es unterliegt dem fakultativen Referendum.[^vom_14_juni_2004-3] 15
 
 4\. Die geänderte Interkantonale Vereinbarung ist für den Kanton Luzern mit der Veröffentlichung seines Beitritts in der Amtlichen Sammlung des Bundesrechts anwendbar.[^vom_14_juni_2004-4]
 
