@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2009-03-01"
+version_date: "2010-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 52 Verordnung zum Personalgesetz (Personalverordnung) 
 
-## vom 24. September 2002* (Stand 1. März 2009)
+## vom 24. September 2002* (Stand 1. Juli 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_märz_2009-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_märz_2009-2],[^vom_24_september_2002_stand_1_märz_2009-3] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_juli_2010-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_juli_2010-2],[^vom_24_september_2002_stand_1_juli_2010-3] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_märz_2009-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_märz_2009-2]: SRL Nr. 38
-[^vom_24_september_2002_stand_1_märz_2009-3]: Fassung des Ingresses gemäss Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318). 
+[^vom_24_september_2002_stand_1_juli_2010-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_juli_2010-2]: SRL Nr. 38
+[^vom_24_september_2002_stand_1_juli_2010-3]: Fassung des Ingresses gemäss Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -503,7 +503,15 @@ Bewilligungspflichtige Nebenbeschäftigungen
 
 Befristung der Bewilligung Die Bewilligung zur Ausübung einer Nebenbeschäftigung wird für die Dauer von maximal vier Jahren erteilt. Wird sie zur Ausübung eines öffentlichen Amtes erteilt, ist sie auf die entsprechende Amtsdauer zu befristen. Bei Umgestaltung eines Arbeitsverhältnisses ist die den Angestellten im bisherigen Arbeitsverhältnis erteilte Bewilligung neu zu beurteilen.
 
-## IX. Schutz der Persönlichkeit
+## IX. Entbindung von der Geheimhaltungspflicht[^ix_entbindung_von_der_geheimhaltungspfli-1]
+
+[^ix_entbindung_von_der_geheimhaltungspfli-1]: Eingefügt durch Änderung vom 4. Mai 2010, in Kraft seit dem 1. Juli 2010 (G 2010 83).
+
+### 19
+
+#### § 50a <a id="art-50a"></a>
+
+## X. Schutz der Persönlichkeit
 
 ### .
 
@@ -521,39 +529,37 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 
 <sup>2</sup> Die Dienststelle Personal und die Stellen gemäss § 61 beraten und unterstützen Angestellte, vorgesetzte Personen und andere Betroffene. Sie vermitteln Hilfeleistungen, welche die Betroffenen bei der Wahrnehmung ihrer Rechte unterstützen.
 
-## X. Personalhilfsfonds
+## XI. Personalhilfsfonds
 
-### 19
+### § 53 <a id="art-53"></a>
 
-#### § 53 <a id="art-53"></a>
+Führung des Personalhilfsfonds
+
+<sup>1</sup> Der Personalhilfsfonds wird durch Einlagen im Rahmen des Staatsvoranschlags geäufnet.
 
 <sup>2</sup> Der Regierungsrat wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je einer Vertretung der Dienststelle Personal und der Personalorganisationen sowie einer Vertretung der zuständigen Behörde. Die Personalorganisationen haben für die Wahl ihrer Vertretung ein Vorschlagsrecht.
 
 <sup>3</sup> Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche um Leistungen bis 30000 Franken entscheidet die Dienststelle Personal, bis 100000 Franken das Finanzdepartement und über höhere Leistungen der Regierungsrat. Die Entscheide werden von der Dienststelle Personal vollzogen.
 
-#### § 54 <a id="art-54"></a>
-
-Leistungen des Personalhilfsfonds
-
-<sup>1</sup> Unter den Voraussetzungen des § 43 des Personalgesetzes können den Angestellten oder den Bezügerinnen und Bezügern einer Alters- oder Invalidenrente der Luzerner Pensionskasse zinslose Darlehen gewährt oder Geldleistungen ausgerichtet werden. Die Kombination beider Leistungsarten ist möglich.
-
-<sup>2</sup> Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs, nach der wirtschaftlichen Lage der Gesuchstellerin oder des Gesuchstellers, nach den persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach den zukünftigen Erwerbsmöglichkeiten.
-
-## XI. Dienststelle Personal
-
-### § 55 <a id="art-55"></a>
+### § 54 <a id="art-54"></a>
 
 20
 
-h. die Lohnverwaltung und -auszahlung, i. die Organisation und Durchführung der beruflichen Aus- und Weiterbildung, j. die Unterstützung und Begleitung der Beurteilungs- und Fördergespräche, k. die Öffentlichkeitsarbeit, l. den Vollzug von Anordnungen vertrauensärztlicher Untersuchungen, m. die Stellungnahme zu Beschwerden gegen personalrechtliche Entscheide, n. die Berechnung der jährlichen Soll-Arbeitszeit.
+<sup>2</sup> Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs, nach der wirtschaftlichen Lage der Gesuchstellerin oder des Gesuchstellers, nach den persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach den zukünftigen Erwerbsmöglichkeiten.
+
+## XII. Dienststelle Personal
+
+### § 55 <a id="art-55"></a>
+
+Aufgaben
+
+<sup>1</sup> Die Dienststelle Personal betreut als Stabsstelle das Personalwesen des Kantons. Sie wirkt auf den rechtsgleichen und wirtschaftlichen Vollzug des Personalrechts hin und nimmt insbesondere folgende Aufgaben wahr, soweit diese nicht in die Zuständigkeit einer anderen Stelle fallen: a. die Vorbereitung der rechtsetzenden Erlasse und Weisungen auf dem Gebiet des Personalwesens, b. den Erlass von Wegleitungen zum Vollzug des Personalrechts, insbesondere von Mustern für die Anstellungen gemäss den §§ 4 und 5 ff., c. die Unterstützung der mit der Personalführung betrauten Stellen durch Information und Beratung sowie durch Mithilfe beim Erlass und beim Vollzug der personalrechtlichen Entscheide, d. die Überwachung des rechtsgleichen und wirtschaftlichen Vollzugs des Personalrechts, e. die Beratung der Angestellten, f. die Zusammenarbeit mit den Personalorganisationen, g. das Erfassen, Auswerten und Speichern der Daten, die das Arbeitsverhältnis der Angestellten betreffen sowie den Datenschutz, h. die Lohnverwaltung und -auszahlung, i. die Organisation und Durchführung der beruflichen Aus- und Weiterbildung, j. die Unterstützung und Begleitung der Beurteilungs- und Fördergespräche, k. die Öffentlichkeitsarbeit, l. den Vollzug von Anordnungen vertrauensärztlicher Untersuchungen, m. die Stellungnahme zu Beschwerden gegen personalrechtliche Entscheide, n. die Berechnung der jährlichen Soll-Arbeitszeit.
 
 <sup>2</sup> Weitere Aufgaben können sich aus dem vom Regierungsrat genehmigtem Leistungsauftrag der Dienststelle Personal ergeben.
 
-### Chancengleichheit von Frau und Mann
+### 21
 
 #### § 56 <a id="art-56"></a>
-
-Die Dienststelle Personal fördert und sichert die berufliche Chancengleichheit von Frau und Mann und die Vereinbarkeit von Beruf und Familie. Sie bereitet entsprechende Erlasse vor und trifft die erforderlichen Massnahmen. Sie berät die mit der Personalführung betrauten Stellen und die Angestellten in diesen Fragen.
 
 ### Informationsanspruch der Dienststelle Personal
 
@@ -571,21 +577,19 @@ Die Dienststelle Personal fördert und sichert die berufliche Chancengleichheit 
 
 <sup>2</sup> Sie führt die öffentlichen Ausschreibungen durch, begleitet in der Regel die Anstellungsgespräche und bereitet die Wahlurkunden und die öffentlich-rechtlichen Verträge vor.
 
-### 21
+### Stellungnahme der Dienststelle Personal vor personalrechtlichen Entscheiden
 
 #### § 59 <a id="art-59"></a>
 
-d. besoldeter Urlaub ohne Rechtsanspruch von mehr als zehn Arbeitstagen, e. Lohnfestlegung infolge einer Funktionsänderung, f. unbesoldeter Urlaub von mehr als 30 Kalendertagen.
+<sup>1</sup> Die zuständige Behörde holt vor dem Erlass der folgenden Entscheide die Stellungnahme der Dienststelle Personal ein: a. Wahl, einschliesslich Festlegung der wesentlichen Bestandteile des Arbeitsverhältnisses gemäss § 12 Absatz 2 des Personalgesetzes, b. Beendigung eines Arbeitsverhältnisses durch Entscheid sowie Umgestaltung eines Arbeitsverhältnisses, sofern diese nicht in beidseitigem Einvernehmen erfolgen, c. Verpflichtung zu einem bestimmten Wohnsitz, d. besoldeter Urlaub ohne Rechtsanspruch von mehr als zehn Arbeitstagen, e. Lohnfestlegung infolge einer Funktionsänderung, f. unbesoldeter Urlaub von mehr als 30 Kalendertagen.
 
 <sup>2</sup> Dienststellen und erstinstanzliche Zivil- und Strafgerichte können von der Stellungnahme zu den Entscheiden gemäss Absatz 1a, b und e nur mit Zustimmung des zuständigen Departements oder der Staatskanzlei beziehungsweise des obersten Gerichtes abweichen.
 
 <sup>3</sup> Die zuständige Behörde holt vor der Begründung einer Anstellung durch öffentlichrechtlichen Vertrag die Stellungnahme der Dienststelle Personal ein.
 
-### Lehrverhältnisse
-
 #### § 60 <a id="art-60"></a>
 
-Die Dienststelle Personal schliesst die Lehrverträge mit den Auszubildenden ab.
+22
 
 ### Dezentrale Aufgabenerfüllung
 
@@ -599,29 +603,34 @@ Die Dienststelle Personal schliesst die Lehrverträge mit den Auszubildenden ab.
 
 [^art_61-1]: Aufgehoben durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
-#### § 61a[^art_61a-1] <a id="art-61a"></a>
+### Auslagerung von Informatikdienstleistungen
 
-22
+### a. Zulässigkeit
 
-i. Beizug von Dritten, j. Archivierung.
+#### eingehalten werden. Die finanzrechtlichen Vorschriften bleiben vorbehalten.
+
+##### § 61a[^art_61a-1] <a id="art-61a"></a>
+
+<sup>1</sup> Die Auslagerung von Informatikdienstleistungen, welche das Personalinformationssystem betreffen, ist zulässig, sofern die Vorschriften über den Datenschutz sowie die Bestimmungen dieser Verordnung und der Informatikverordnung vom 10. Dezember 2002 [^art_61a-2]
+
+<sup>2</sup> Die Auslagerung setzt eine schriftliche Vereinbarung voraus, die mindestens folgende Punkte regelt: a. Inhalt der Dienstleistung, b. Wahrung des Amtsgeheimnisses sowie besonderer Geheimhaltungspflichten, c. Verantwortlichkeiten, d. verwendete Techniken, einschliesslich Entwicklung und Wartung, e. Zugriffs- und Zutrittsrechte, f. Sicherheitskonzept, g. Standorte der Hardware und der Datenbearbeitung, h. Kontrollrechte, i. Beizug von Dritten, j. Archivierung.
 
 <sup>3</sup> Die Dienststelle Personal stellt durch organisatorische oder technische Massnahmen sowie vertraglich sicher, dass die staatliche Aufgabenerfüllung auch dann ohne wesentliche Beeinträchtigung gewährleistet ist, wenn der Auftragnehmer Abmachungen nicht einhält oder die Geschäftstätigkeit einstellt.
 
 <sup>4</sup> Die Auslagerung bedarf der Genehmigung des Regierungsrates.
 
 [^art_61a-1]: Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
+[^art_61a-2]: SRL Nr. 39
 
-#### § 61b[^art_61b-1] <a id="art-61b"></a>
+#### 23
 
-- b. Pflichten des Auftragnehmers
-
-<sup>1</sup> Dem Auftragnehmer einschliesslich dessen Mitarbeitenden und Hilfspersonen sind die Amts-, Berufs- und besonderen Geheimhaltungspflichten sowie die Pflichten zum Datenschutz und zur Informatiksicherheit zu übertragen, an welche die Dienststelle Personal gebunden ist.
+##### § 61b[^art_61b-1] <a id="art-61b"></a>
 
 <sup>2</sup> Die Dienststelle Personal hat dafür zu sorgen, dass ihr und den von ihr beauftragten Personen, dem Beauftragten für den Datenschutz sowie der Finanzkontrolle Zutritt zu den Räumen und Anlagen, die erforderlichen Zugriffsrechte auf die entsprechenden Daten sowie eine angemessene Unterstützung gewährt werden.
 
 [^art_61b-1]: Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
 
-#### § 61c[^art_61c-1] <a id="art-61c"></a>
+##### § 61c[^art_61c-1] <a id="art-61c"></a>
 
 - c. Kontrollrechte der betroffenen Person
 
@@ -631,55 +640,76 @@ i. Beizug von Dritten, j. Archivierung.
 
 [^art_61c-1]: Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
 
-## XII. Beurteilungs- und Fördergespräch
+## XIII. Beurteilungs- und Fördergespräch
 
-### 23
+### § 62 <a id="art-62"></a>
 
-#### § 62 <a id="art-62"></a>
+Durchführung des Gesprächs
+
+<sup>1</sup> Die vorgesetzte Person führt jährlich sowie vor Ablauf der Probezeit mit der oder dem Angestellten ein Beurteilungs- und Fördergespräch durch. Gestützt auf dieses Gespräch legt sie einen Beurteilungswert gemäss § 10 der Besoldungsverordnung für das Staatspersonal fest.
+
+<sup>2</sup> Sie bespricht die Beurteilung mit der oder dem Angestellten und händigt sie ihnen zur Einsichtnahme aus. Die Angestellten bestätigen die Einsichtnahme durch Unterschrift. Allfällige Stellungnahmen werden der Beurteilung beigefügt.
 
 <sup>3</sup> In der Regel vereinbart die vorgesetzte Person mit den Angestellten gestützt auf die Beurteilung die Jahresziele für das folgende Jahr.
 
-### Weiterleitung und Verwendung der Beurteilung
+### § 63 <a id="art-63"></a>
 
-#### § 63 <a id="art-63"></a>
+Weiterleitung und Verwendung der Beurteilung
 
 <sup>1</sup> Die vorgesetzte Person teilt der zuständigen Behörde den Beurteilungswert mit. Die zuständige Behörde kann Einsicht in die Unterlagen der Beurteilung nehmen.
 
 <sup>2</sup> Entscheide über den Bestand und Inhalt des Arbeitsverhältnisses, die Zusprechung ausserordentlicher Zulagen sowie die Festlegung der individuellen Lohnanpassung sind unter Berücksichtigung der Beurteilungs- und Fördergespräche zu treffen.
 
-### Rechtsschutz gegen die Beurteilung
-
-#### § 64 <a id="art-64"></a>
-
-<sup>1</sup> Die Angestellten können eine Unterredung mit der Vorsteherin oder dem Vorsteher der Dienststelle oder mit dem vom Gericht bezeichneten Organ verlangen, wenn sie mit der Beurteilung durch die vorgesetzte Person nicht einverstanden sind. Hat die Vorsteherin oder der Vorsteher der Dienststelle die Beurteilung selber erstellt, können sich die Angestellten an die Vorsteherin oder den Vorsteher des Departements wenden.
-
-<sup>2</sup> Die Beurteilung kann nicht selbständig angefochten werden. Sie wird von der Rechtsmittelinstanz geprüft, wenn der Entscheid angefochten wird, dem die Beurteilung zugrunde liegt.
-
-#### § 65 <a id="art-65"></a>
+### § 64 <a id="art-64"></a>
 
 24
 
-## XIII. Zuständigkeit und Verfahren
+oder der Vorsteher der Dienststelle die Beurteilung selber erstellt, können sich die Angestellten an die Vorsteherin oder den Vorsteher des Departements wenden.
 
-### intern 30
+<sup>2</sup> Die Beurteilung kann nicht selbständig angefochten werden. Sie wird von der Rechtsmittelinstanz geprüft, wenn der Entscheid angefochten wird, dem die Beurteilung zugrunde liegt.
 
-#### § 66 <a id="art-66"></a>
+### § 65 <a id="art-65"></a>
 
-Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung
+Vorgesetztenbeurteilung
 
-<sup>1</sup> Der Regierungsrat ist im Sinn von § 66 Unterabsatz a des Personalgesetzes für die Wahl, die Beendigung und die Umgestaltung der Arbeitsverhältnisse der Angestellten der Funktionsgruppe I zuständig.
+<sup>1</sup> Die Vorgesetztenbeurteilung ist ein Instrument der Führungsentwicklung und soll der vorgesetzten Person helfen, ihre Führungsarbeit zu verbessern.
 
-<sup>2</sup> Zuständige Behörden für die Lehrpersonen und die Fachpersonen der schulischen Dienste der kantonalen Schulen sind: a. die Vorsteherin oder der Vorsteher der Dienststelle für die Schulleitungen, b. die Schulkommissionen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der Kantonsschulen, c. die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der heilpädagogischen Zentren, der Berufsfachschulen, der Fachmittelschulen, der Wirtschaftsmittelschulen, der höheren Fachschulen und der Fachhochschulen.[^art_66-1]
+<sup>2</sup> Die Dienststelle Personal berät und unterstützt die Departemente, die Dienststellen und die Gerichte bei der Erarbeitung und Einführung von Instrumenten, die es den Angestellten erlauben, das Führungsverhalten der ihnen direkt vorgesetzten Personen periodisch zu beurteilen.
 
-<sup>3</sup> Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den Vorschriften der Organisationsverordnung vom 22. August 1995 regeln oder übertragen.
+<sup>3</sup> Bei der Auswertung der Beurteilung sowie bei der Planung und Durchführung von Verbesserungsmassnahmen wirkt die Dienststelle Personal beratend mit.
 
-[^art_66-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
+<sup>4</sup> Die Vorsteherinnen und Vorsteher von Departementen und Dienststellen sowie die Gerichte können die Vorgesetztenbeurteilung nach einer Einführungsphase für obligatorisch erklären.
+
+## XIV. Zuständigkeit und Verfahren
 
 ### 25
 
+### intern
+
+#### § 66 <a id="art-66"></a>
+
+<sup>3</sup> Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den Vorschriften der Organisationsverordnung vom 22. August 1995[^art_66-1] regeln oder übertragen.
+
+[^art_66-1]: SRL Nr. 36
+
+### sind auf den
+
 #### § 67 <a id="art-67"></a>
 
-## XIV. Schlichtungsstelle
+Form der personalrechtlichen Entscheide
+
+<sup>1</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_67-1] Erlass, die Ausfertigung und die Eröffnung der personalrechtlichen Entscheide anzuwenden.
+
+<sup>2</sup> Personalrechtliche Entscheide sind nach § 110 des Gesetzes über die Verwaltungsrechtspflege auszufertigen. Entscheide über die Beendigung oder die Umgestaltung eines Arbeitsverhältnisses von Amtes wegen sind sachlich hinreichend zu begründen.
+
+<sup>3</sup> Die zuständige Behörde kann auf die schriftliche Ausfertigung des personalrechtlichen Entscheids verzichten, wenn sie der oder dem Angestellten von Amtes wegen oder auf Gesuch eine Leistung zuspricht oder wenn der Entscheid zugunsten der oder des Angestellten lautet.
+
+<sup>4</sup> Ist die oder der Angestellte mit dem Entscheid nicht einverstanden, kann sie oder er innert zehn Tagen seit Kenntnis von der zuständigen Behörde eine schriftliche Ausfertigung im Sinn von § 110 des Gesetzes über die Verwaltungsrechtspflege verlangen und den Entscheid gemäss Rechtsmittelbelehrung anfechten.[^art_67-2]
+
+[^art_67-1]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_67-2]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
+
+## XV. Schlichtungsstelle
 
 ### § 68 <a id="art-68"></a>
 
@@ -687,11 +717,11 @@ Zuständigkeit Die Schlichtungsstelle kann bei Streitigkeiten aus einem öffentl
 
 ### § 69 <a id="art-69"></a>
 
-Aufgaben Die Schlichtungsstelle berät die Angestellten wie auch die zuständige Behörde. Sie versucht eine Einigung herbeizuführen.
+26
 
-### § 70 <a id="art-70"></a>
+### Zusammensetzung, Wahl und Verfahrensleitung
 
-Zusammensetzung, Wahl und Verfahrensleitung
+#### § 70 <a id="art-70"></a>
 
 <sup>1</sup> Der Regierungsrat wählt für das Präsidium zwei Mitglieder sowie aus dem Kreis der Angestellten sechs Mitglieder der Schlichtungsstelle. Drei Mitglieder aus dem Kreis der Angestellten werden auf Vorschlag der Personalorganisationen gewählt. Die Amtsdauer beträgt vier Jahre.
 
@@ -701,9 +731,9 @@ Zusammensetzung, Wahl und Verfahrensleitung
 
 <sup>4</sup> Die Dienststelle Personal führt das Sekretariat der Schlichtungsstelle. Dieses nimmt mit beratender Stimme an den Verhandlungen der Schlichtungsstelle teil.
 
-### § 71 <a id="art-71"></a>
+### Einleitung des Verfahrens
 
-Einleitung des Verfahrens
+#### § 71 <a id="art-71"></a>
 
 <sup>1</sup> Das Schlichtungsverfahren ist freiwillig.
 
@@ -711,19 +741,11 @@ Einleitung des Verfahrens
 
 <sup>3</sup> Die Schlichtungsstelle muss vor Ablauf einer allfälligen Beschwerdefrist oder vor Einreichung einer Klage angerufen werden.
 
-### § 72 <a id="art-72"></a>
+### 27
 
-26
+#### § 72 <a id="art-72"></a>
 
-<sup>2</sup> Die Vorgeladenen haben persönlich zur Verhandlung zu erscheinen, Verbeiständung ist zulässig. Die Schlichtungsstelle kann eine Vertretung zulassen, wenn wichtige Gründe vorliegen.
-
-<sup>3</sup> Die Schlichtungsstelle stellt den Sachverhalt fest. Sie würdigt allenfalls eingereichte Urkunden und kann insbesondere Amtsberichte und Beweisauskünfte einholen wie auch einen Augenschein durchführen.
-
-<sup>4</sup> Über die Verhandlung wird in sinngemässer Anwendung von § 193 des Gesetzes über die Zivilprozessordnung[^art_72-1]  ein Protokoll geführt.
-
-[^art_72-1]: SRL Nr. 260a
-
-### § 73 <a id="art-73"></a>
+#### § 73 <a id="art-73"></a>
 
 Abschluss des Verfahrens
 
@@ -733,29 +755,29 @@ Abschluss des Verfahrens
 
 <sup>3</sup> Bleiben die Vorgeladenen, welche die Schlichtungsstelle angerufen haben, der Schlichtungsverhandlung ohne genügende Entschuldigung fern, gilt das Begehren um Durchführung des Schlichtungsverfahrens als zurückgezogen.
 
-### § 74 <a id="art-74"></a>
+#### § 74 <a id="art-74"></a>
 
 Kosten Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteikosten werden nicht vergütet.
 
-## XV. Sonderbestimmungen
+## XVI. Sonderbestimmungen
 
 ### 1. Sonderbestimmungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste 
 
 #### § 75 <a id="art-75"></a>
 
-27
-
-<sup>2</sup> Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste keine Anwendung: a. § 11 Absätze 1–3 Grundsatz zur Arbeitszeit, b. § 12 Besondere Regelung der Arbeitszeit, c. § 13 Allgemeine tägliche Arbeitszeit, d. § 14 Arbeitszeitsaldo, e. § 15 Ausgleich des Arbeitszeitsaldos, f. § 16 Abwesenheiten, g. § 17 Überstunden, h. § 18 Absatz 2 Arbeitsfreie Tage, i. § 19 Arbeitszeitkontrolle, j. § 34 Ordentlicher Ferienanspruch, k. § 35 Anteilsmässiger Ferienanspruch.
+28
 
 <sup>3</sup> Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste sinngemäss Anwendung: a. § 36 Ferienbezug, b. § 37 Krankheit oder Unfall während der Ferien, c. § 38 Nicht bezogene Ferien, d. § 41 Absatz 2 Rechtsanspruch auf Urlaub, sofern das Ereignis in die Unterrichtszeit fällt, e. §§ 62–65 Beurteilungs- und Fördergespräch (wobei die Beurteilung nicht lohnwirksam ist).
 
 <sup>4</sup> Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
 
-#### § 76<sup>35</sup> <a id="art-7635"></a>
+#### § 76<sup>38</sup> <a id="art-7638"></a>
 
 Berechnung der Soll-Arbeitszeit Für die Festsetzung der Besoldung der Lehrpersonen und der Fachpersonen der schulischen Dienste, die nicht ein volles Schuljahr im Einsatz stehen, errechnet die Dienststelle Personal unter Berücksichtigung der wöchentlichen Unterrichtsverpflichtung der entsprechenden Lehrpersonenkategorie, des Ferienanspruchs und der arbeitsfreien Tage eine jährliche Soll-Arbeitszeit.
 
-#### § 77 <a id="art-77"></a>
+#### 29
+
+##### § 77 <a id="art-77"></a>
 
 Arbeitszeit und Unterrichtsverpflichtung
 
@@ -763,15 +785,19 @@ Arbeitszeit und Unterrichtsverpflichtung
 
 <sup>2</sup> Die Jahresarbeitszeit einer Lehrperson im Vollamt entspricht der von der Dienststelle Personal errechneten jährlichen Soll-Arbeitszeit.
 
-<sup>35</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 28
+<sup>3</sup> Im Anhang 1 zu dieser Verordnung wird der Rahmen der ordentlichen wöchentlichen Zahl der Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu leisten sind, pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärstufe kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen, die auf diesen Vorgaben basieren.<sup>39</sup>
 
-<sup>3</sup> Im Anhang 1 zu dieser Verordnung wird der Rahmen der ordentlichen wöchentlichen Zahl der Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu leisten sind, pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärstufe kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen, die auf diesen Vorgaben basieren.<sup>36</sup>
+<sup>4</sup> Für die Aufteilung der Arbeitszeit der Lehrpersonen der Volksschulen und der kantonalen Schulen der Sekundarstufen I und II in die einzelnen Aufgabenbereiche des Berufsauftrags werden vom Bildungs- und Kulturdepartement Richtwerte festgelegt. <sup>40</sup>
 
-<sup>4</sup> Für die Aufteilung der Arbeitszeit der Lehrpersonen der Volksschulen und der kantonalen Schulen der Sekundarstufen I und II in die einzelnen Aufgabenbereiche des Berufsauftrags werden vom Bildungs- und Kulturdepartement Richtwerte festgelegt. <sup>37</sup>
+<sup>38</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
 
-#### § 78 <a id="art-78"></a>
+<sup>39</sup> <sup>Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen</sup> der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
 
-Mehrlektionen
+<sup>40</sup> <sup>Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
+
+#### Mehrlektionen
+
+##### § 78 <a id="art-78"></a>
 
 <sup>1</sup> Als Mehrlektionen gelten jene Lektionen, die auf Anordnung der Schulleitung während eines ganzen Schuljahrs über die persönliche Unterrichtsverpflichtung hinaus geleistet werden. Lektionen, die bei Einsätzen an verschiedenen Schulen insgesamt über die ordentliche Unterrichtsverpflichtung gemäss Anhang 1 hinaus geleistet werden, gelten ebenfalls als Mehrlektionen.
 
@@ -779,42 +805,34 @@ Mehrlektionen
 
 <sup>3</sup> Sie werden nur bei einem Austritt der Lehrperson aus dem Schuldienst des bisherigen Gemeinwesens vergütet.
 
-#### 29
+#### Überstunden
+
+#### 42
+
+#### [^darf-1], darf
+
+[^darf-1]: SRL Nr. 74
 
 ##### § 79 <a id="art-79"></a>
 
-Überstunden
-
 <sup>1</sup> Als Überstunden gilt die Arbeitszeit, die auf Anordnung der Schulleitung über die persönliche Arbeitsverpflichtung hinaus für eine beschränkte Zeit geleistet wird. Die Lehrperson ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
 
-<sup>2</sup> Die Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald es betrieblich möglich ist. Überstunden, die aus betrieblichen Gründen nicht innerhalb von zwei Schuljahren ausgeglichen werden können, werden vergütet. Vorbehalten bleiben die Absätze 3 und 4.<sup>38</sup>
+<sup>2</sup> Die Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald es betrieblich möglich ist. Überstunden, die aus betrieblichen Gründen nicht innerhalb von zwei Schuljahren ausgeglichen werden können, werden vergütet. Vorbehalten bleiben die Absätze 3 und 4.[^art_79-1]
 
-<sup>3</sup> Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. <sup>39</sup>
+<sup>3</sup> Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden.
 
-<sup>36</sup> <sup>Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen</sup> der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
+<sup>4</sup> Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai  2005 die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss.[^art_79-2]
 
-<sup>37</sup> <sup>Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
-
-<sup>38</sup> <sup>Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde</sup> Absatz 2 neu gefasst und die Absätze 3 und 4 wurden eingefügt.
-
-<sup>39</sup> <sup>Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde</sup> Absatz 2 neu gefasst und die Absätze 3 und 4 wurden eingefügt.
-
-<sup>4</sup> Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai  2005[^art_79-1], darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss.[^art_79-2]
-
-[^art_79-1]: SRL Nr. 74
+[^art_79-1]: Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3 und 4 wurden eingefügt. 
 [^art_79-2]: Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
-
-#### Entlastungen
 
 ##### § 80 <a id="art-80"></a>
 
-<sup>1</sup> Lehrpersonen, die neben ihrer Unterrichtstätigkeit zusätzlich zum Berufsauftrag gemäss § 77 Absatz 1 Aufgaben im Dienst der Schule übernehmen, können durch Verfügung der zuständigen Behörde in ihrer wöchentlichen Unterrichtszeit entsprechend entlastet werden.
-
-<sup>2</sup> Die generellen Entlastungen werden im Anhang 2 zu dieser Verordnung geregelt.
-
-#### Altersentlastung
+30
 
 ##### § 81 <a id="art-81"></a>
+
+Altersentlastung
 
 <sup>1</sup> Für Lehrpersonen, die mit Stichtag 31. Juli das 55. Altersjahr erfüllt haben, vermindert sich die Unterrichtsverpflichtung ohne Reduktion der Besoldung um 5 Prozent, für Lehrpersonen, die mit Stichtag 31. Juli das 60. Altersjahr erfüllt haben, um 10 Prozent.
 
@@ -822,9 +840,9 @@ Mehrlektionen
 
 <sup>3</sup> Eine nicht beanspruchte Altersentlastung wird nicht vergütet.
 
-#### Ferien
-
 ##### § 82 <a id="art-82"></a>
+
+Ferien
 
 <sup>1</sup> Lehrpersonen haben Anspruch auf 20 Arbeitstage Ferien pro Schuljahr.
 
@@ -834,21 +852,25 @@ Mehrlektionen
 
 ##### § 83 <a id="art-83"></a>
 
-30
+Berufliche Weiterbildung und Berufseinführung der Lehrpersonen
+
+<sup>1</sup> Für die Lehrpersonen der Volksschulen sowie der Berufs- und der Mittelschulen findet die Verordnung über die berufliche Weiterbildung und die Berufseinführung der Lehrpersonen vom 22. Juni 2001[^art_83-1]  Anwendung.
+
+<sup>2</sup> Absatz 1 findet für die Lehrpersonen der übrigen Schulen sinngemäss Anwendung.
+
+[^art_83-1]: SRL Nr. 497
 
 ### 2. Sonderbestimmungen für die Angestellten in landwirtschaftlichen Betrieben und Haushalten 
 
-#### § 84 <a id="art-84"></a>
+#### 31
 
-Die Arbeitszeit der Angestellten in landwirtschaftlichen Betrieben oder Haushalten richtet sich nach dem kantonalen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis vom 5. Mai 2000[^art_84-1] .
+##### § 84 <a id="art-84"></a>
 
-[^art_84-1]: SRL Nr. 854a
-
-## XVI. Schlussbestimmungen
+## XVII. Schlussbestimmungen
 
 ### ,
 
-### 45 .
+### 48 .
 
 #### § 85 <a id="art-85"></a>
 
@@ -869,7 +891,7 @@ Lehrverträge und Praktikantinnen- und Praktikantenverträge Für Lehrverträge 
 
 #### § 88 <a id="art-88"></a>
 
-31
+32
 
 #### § 89 <a id="art-89"></a>
 
@@ -877,9 +899,9 @@ Inkrafttreten Die Verordnung tritt für das Staatspersonal am 1. Januar 2003, f�
 
 Luzern, 24. September 2002
 
-Im Namen des Regierungsrates Der Schultheiss: Ulrich Fässler Der Staatsschreiber: Viktor Baumeler 32
+Im Namen des Regierungsrates Der Schultheiss: Ulrich Fässler Der Staatsschreiber: Viktor Baumeler 33
 
-Anhang 1 <sup>48</sup>
+Anhang 1 <sup>51</sup>
 
 ## Unterrichtsverpflichtungen (§ 77 Absatz 3)
 
@@ -891,8 +913,8 @@ Die wöchentliche Unterrichtsverpflichtung beträgt für
 - Lehrpersonen für die Primarstufe (inkl. Lehrper- 29 Lektionen zu 45 Minuten sonen für die Kleinklassen und Sonderschulen)
 - Lehrpersonen für die Sekundarstufe I (inkl. Lehr- 28 Lektionen zu 45 Minuten personen für die Werk- und Sonderschulen)
 - Lehrpersonen für das Fach Sport 29 Lektionen zu 45 Minuten
-- Lehrpersonen in Halbklassenunterricht für die 29 Lektionen zu 45 Minuten<sup>49</sup> Fächer Technisches Gestalten und Hauswirtschaft
-- Lehrpersonen in Gruppen- und Einzelunterricht 29 Lektionen zu 45 Minuten<sup>50</sup>
+- Lehrpersonen in Halbklassenunterricht für die 29 Lektionen zu 45 Minuten<sup>52</sup> Fächer Technisches Gestalten und Hauswirtschaft
+- Lehrpersonen in Gruppen- und Einzelunterricht 29 Lektionen zu 45 Minuten<sup>53</sup>
 - Lehrpersonen für Integrative Förderung auf 29 Lektionen zu 45 Minuten Primar- und Kindergartenstufe und auf Sekundarstufe I
 - Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.
 
@@ -900,13 +922,13 @@ Entlastung für Klassenlehrpersonen 1 Lektion pro Woche
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-<sup>48</sup> <sup>Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen</sup> der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
+<sup>51</sup> <sup>Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen</sup> der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
 
-<sup>49</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).</sup>
+<sup>52</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).</sup>
 
-<sup>50</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).</sup> 33
+<sup>53</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).</sup> 34
 
-## B. Kantonale Schulen der Sekundarstufe I<sup>51</sup>
+## B. Kantonale Schulen der Sekundarstufe I<sup>54</sup>
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -922,7 +944,7 @@ Entlastung für
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-## C. Brückenangebote<sup>52</sup>
+## C. Brückenangebote<sup>55</sup>
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -936,17 +958,17 @@ Entlastung für
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-<sup>51</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
+<sup>54</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
 
-<sup>52</sup> <sup>Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 34
+<sup>55</sup> <sup>Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 35
 
-## D. Kantonale Schulen der Sekundarstufe II<sup>53</sup>
+## D. Kantonale Schulen der Sekundarstufe II<sup>56</sup>
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
-- Lehrpersonen in den Fächern Instrumentalunter- 33 Lektionen zu 45 Minuten richt und Sologesang an Gymnasien
-- Lehrpersonen in den Fächern Instrumentalunter- 31 Lektionen zu 45 Minuten richt und Sologesang an Gymnasien mit Schwerpunkt-, Ergänzungs- oder Grundlagenfach Musik im Hinblick auf die Musikmatura
-- Lehrpersonen für das Fach Sport an Gymnasien, 25 Lektionen zu 45 Minuten Fachmittelschulen und Berufsfachschulen
+- Lehrpersonen in den Fächern Instrumental- 33 Lektionen zu 45 Minuten unterricht und Sologesang an Gymnasien
+- Lehrpersonen in den Fächern Instrumental- 31 Lektionen zu 45 Minuten unterricht und Sologesang an Gymnasien mit Schwerpunkt-, Ergänzungs- oder Grundlagenfach Musik im Hinblick auf die Musikmatura
+- Lehrpersonen für das Fach Sport an Gymna- 25 Lektionen zu 45 Minuten sien, Fachmittelschulen und Berufsfachschulen
 - Lehrpersonen an Berufsfachschulen 24 Lektionen zu 45 Minuten
 - Lehrpersonen an Berufsmittelschulen 23 Lektionen zu 45 Minuten
 - Lehrpersonen an Fachmittelschulen 23 Lektionen zu 45 Minuten
@@ -964,7 +986,7 @@ Entlastung für
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-<sup>53</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 35
+<sup>56</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 36
 
 ## E. Kantonale Schulen der Tertiärstufe
 
@@ -974,13 +996,13 @@ Fachhochschulen Der Leistungsauftrag der Dozierenden umfasst die Elemente Lehre,
 
 Pädagogische Hochschule Zentralschweiz Dozierende in den Fächern Instrumentalunterricht und 31 Lektionen zu 45 Minuten Sologesang
 
-Universität Luzern Der Leistungsauftrag der Professorinnen und Professoren umfasst die Elemente Lehre und Forschung, Betreuung der Studierenden, Dienstleistungen sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung wird im Rahmen von 6–8 Semesterwochenstunden festgelegt. 36
+Universität Luzern Der Leistungsauftrag der Professorinnen und Professoren umfasst die Elemente Lehre und Forschung, Betreuung der Studierenden, Dienstleistungen sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung wird im Rahmen von 6–8 Semesterwochenstunden festgelegt. 37
 
 Anhang 2
 
 ## Entlastungen an kantonalen Schulen (§ 80)
 
-## A. Kantonsschulen<sup>54</sup>
+## A. Kantonsschulen<sup>57</sup>
 
 Schulleitungen an Kantonsschulen:
 
@@ -1023,7 +1045,7 @@ Abteilungsleiterinnen und -leiter, Fachvorstände:
 
 Die Entlastung wird im Einzelfall von der Schulleitung festgelegt.
 
-<sup>54</sup> <sup>Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der</sup> Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 37
+<sup>57</sup> <sup>Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der</sup> Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 38
 
 ## B. Berufsschulen
 
@@ -1053,17 +1075,17 @@ Die Schulleitung ist für die Verwendung des Entlastungspools verantwortlich.
 
 Schulleitung
 
-- pro Klasse 1<sup>3</sup>⁄<sup>8</sup> Lektionen<sup>55</sup>
+- pro Klasse 1<sup>3</sup>⁄<sup>8</sup> Lektionen<sup>58</sup>
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen.
 
-Sonderfunktionen (Schulpool) <sup>56</sup>
+Sonderfunktionen (Schulpool) <sup>59</sup>
 
 | – pro Klasse | 3/4 | Lektion |
 |---|---|---|
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
 
-<sup>55</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173).</sup>
+<sup>58</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173).</sup>
 
-<sup>56</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
+<sup>59</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
