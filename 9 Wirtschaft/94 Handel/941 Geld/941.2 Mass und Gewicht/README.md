@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [941.242](941.242%20Verordnung%20des%20EJPD%20%C3%BCber%20Abgasmessmittel%20f%C3%BCr%20Verbrennungsmotoren%20%28VAMV%29.md) | Verordnung des EJPD vom 19. März 2006 über Abgasmessmittel für Verbrennungsmotoren (VAMV) | VAMV | 2006-10-30 | 2006-10-30 ([AS 2006 1599](https://fedlex.data.admin.ch/eli/oc/2006/251)) |
 | [941.251](941.251%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20f%C3%BCr%20elektrische%20Energie%20und%20Leistung%20%282006%29.md) | Verordnung des EJPD vom 19. März 2006 über Messmittel für elektrische Energie und Leistung |  | 2006-10-30 | 2006-10-30 ([AS 2006 1613](https://fedlex.data.admin.ch/eli/oc/2006/252)) |
 | [941.261](941.261%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%E2%80%A6%20%28Geschwindigkeitsmessmittel-Verordnung%29.md) | Verordnung des EJPD vom 28. November 2008 über Messmittel für Geschwindigkeitskontrollen und Rotlichtüberwachungen im Strassenverkehr (Geschwindigkeitsmessmittel-Verordnung) |  | 2009-03-31 | 2009-03-31 ([AS 2009 183](https://fedlex.data.admin.ch/eli/oc/2009/29)) |
+| [941.281](941.281%20Verordnung%20%C3%BCber%20das%20Abmessen%20und%20die%20Mengendeklaration%20von%20Waren%20in%20Handel%E2%80%A6%20%28Deklarationsverordnung%29.md) | Verordnung vom 8. Juni 1998 über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr (Deklarationsverordnung) |  | 1998-07-01 | 2010-07-01 ([AS 2010 2631](https://fedlex.data.admin.ch/eli/oc/2010/350)) |
 | [941.281.1](941.281.1%20Verordnung%20%C3%BCber%20die%20technischen%20Vorschriften%20betreffend%20die%20Mengenangaben%20auf%20industriellen%E2%80%A6.md) | Verordnung vom 12. Juni 1998 über die technischen Vorschriften betreffend die Mengenangaben auf industriellen Fertigpackungen |  | 1998-07-01 | 2003-08-03 ([AS 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.291.4](941.291.4%20Verordnung%20des%20EVD%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Akkreditierungskommission.md) | Verordnung des EVD vom 27. Februar 1992 über die eidgenössische Akkreditierungskommission |  | 1992-03-01 | 2006-04-01 ([AS 2006 1089](https://fedlex.data.admin.ch/eli/oc/2006/194)) |
 | [941.292](941.292%20Verordnung%20%C3%BCber%20die%20Aufgaben%20und%20Befugnisse%20der%20Kantone%20im%20Messwesen.md) | Verordnung vom 15. Februar 2006 über die Aufgaben und Befugnisse der Kantone im Messwesen |  | 2006-10-30 | 2006-10-30 ([AS 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
