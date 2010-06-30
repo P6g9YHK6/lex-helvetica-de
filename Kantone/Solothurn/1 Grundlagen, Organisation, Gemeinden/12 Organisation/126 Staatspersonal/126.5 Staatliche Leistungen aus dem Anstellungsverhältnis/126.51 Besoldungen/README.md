@@ -16,6 +16,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [126.51.1](126.51.1%20Verordnung%20%C3%BCber%20die%20Besoldungen%20und%20die%20Arbeitszeit%20des%20Staatspersonals%20und%20der%20Lehrkr%C3%A4fte%E2%80%A6.md) | Verordnung über die Besoldungen und die Arbeitszeit des Staatspersonals und der Lehrkräfte an kantonalen Schulen |  | 1997-02-01 | 2002-01-01 ([SO GS 97, 46](https://bgs.so.ch/api/de/change_documents/file_dictionaries/9/pdf_file)) |
+| [126.51.1](126.51.1%20Verordnung%20%C3%BCber%20die%20Besoldungen%20und%20die%20Arbeitszeit%20des%20Staatspersonals%20und%20der%20Lehrkr%C3%A4fte%E2%80%A6.md) | Verordnung über die Besoldungen und die Arbeitszeit des Staatspersonals und der Lehrkräfte an kantonalen Schulen |  | 1997-02-01 | 2010-07-01 ([SO GS 105, 18](https://bgs.so.ch/api/de/change_documents/file_dictionaries/688/pdf_file)) |
 | [126.51.2](126.51.2%20Verordnung%20%C3%BCber%20die%20Besoldungen%20und%20die%20Arbeitszeit%20des%20Spitalpersonals.md) | Verordnung über die Besoldungen und die Arbeitszeit des Spitalpersonals |  | 2001-07-01 | 2001-07-01 |
 | [126.51.3](126.51.3%20Vollzugsverordnung%20zur%20Verordnung%20des%20Kantonsrates%20%C3%BCber%20die%20Besoldungen%20des%20Staatspersonals%E2%80%A6.md) | Vollzugsverordnung zur Verordnung des Kantonsrates über die Besoldungen des Staatspersonals, der Lehrkräfte an kantonalen Schulen und der Ärzte, der Ärztinnen und des Pflegepersonals |  | 2004-01-01 | 2004-01-01 |
