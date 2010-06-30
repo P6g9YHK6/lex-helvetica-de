@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [511.52](511.52%20Beschluss%20%C3%BCber%20die%20Zuweisung%20der%20Kompetenzen%20f%C3%BCr%20milit%C3%A4rische%20Disziplinarstrafen.md) | Beschluss über die Zuweisung der Kompetenzen für militärische Disziplinarstrafen |  | 1996-07-01 | 2003-01-01 ([FR 2003_029](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2741/pdf_file)) |
+| [511.52](511.52%20Beschluss%20%C3%BCber%20die%20Zuweisung%20der%20Kompetenzen%20f%C3%BCr%20milit%C3%A4rische%20Disziplinarstrafen.md) | Beschluss über die Zuweisung der Kompetenzen für militärische Disziplinarstrafen |  | 1996-07-01 | 2010-07-01 ([FR 2010_075](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/341/pdf_file)) |
