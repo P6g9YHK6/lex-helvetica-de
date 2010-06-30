@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [930.1](930.1%20Produktesicherheit/) | Produktesicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="930.1%20Produktesicherheit/930.11%20Bundesgesetz%20%C3%BCber%20die%20Produktesicherheit%20%28PrSG%29.md">930.11</a> Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit (PrSG)<br>📄 <a href="930.1%20Produktesicherheit/930.111%20Verordnung%20%C3%BCber%20die%20Produktesicherheit%20%28PrSV%29.md">930.111</a> Verordnung vom 19. Mai 2010 über die Produktesicherheit (PrSV)</details> |
+| [930.1](930.1%20Produktesicherheit/) | Produktesicherheit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="930.1%20Produktesicherheit/930.11%20Bundesgesetz%20%C3%BCber%20die%20Produktesicherheit%20%28PrSG%29.md">930.11</a> Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit (PrSG)<br>📄 <a href="930.1%20Produktesicherheit/930.111%20Verordnung%20%C3%BCber%20die%20Produktesicherheit%20%28PrSV%29.md">930.111</a> Verordnung vom 19. Mai 2010 über die Produktesicherheit (PrSV)<br>📄 <a href="930.1%20Produktesicherheit/930.111.5%20Verordnung%20des%20WBF%20%C3%BCber%20den%20Vollzug%20der%20Markt%C3%BCberwachung%20nach%20dem%205.%20Abschnitt%E2%80%A6%20%28ZustV-PrSV%29.md">930.111.5</a> Verordnung des WBF vom 18. Juni 2010 über den Vollzug der Marktüberwachung nach dem 5. Abschnitt der Verordnung über die Produktesicherheit (ZustV-PrSV)</details> |
