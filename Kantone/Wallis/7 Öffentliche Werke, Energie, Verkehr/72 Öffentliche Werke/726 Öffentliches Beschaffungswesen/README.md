@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [726.1](726.1%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Wallis%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28kGIV%C3%B6B%29.md) | Gesetz über den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 | kGIVöB | 2003-06-01 | 2010-07-01 |
 | [726.100](726.100%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28kV%C3%B6B%29.md) | Verordnung über das öffentliche Beschaffungswesen | kVöB | 2005-08-01 | 2008-01-01 |
 | [726.101](726.101%20Verordnung%20betreffend%20die%20F%C3%BChrung%20st%C3%A4ndiger%20Listen%20%28VVTE%29.md) | Verordnung betreffend die Führung ständiger Listen | VVTE | 2003-06-01 | 2003-06-01 |
+| [726.1-1](726.1-1%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2010-07-01 | 2010-07-01 |
