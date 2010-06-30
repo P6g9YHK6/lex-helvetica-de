@@ -4,7 +4,7 @@ nr: "734"
 title: "Verordnung zum Gesetz über die öffentlichen Beschaffungen"
 short: "öBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/734"
-version_date: "2008-01-01"
+version_date: "2010-07-01"
 type: "Verordnung"
 adopted: "2022-11-22"
 in_force_since: "2004-11-30"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 734 Verordnung zum Gesetz über die öffentlichen Beschaffungen 
 
-## vom 7. Dezember 1998* (Stand 1. Januar 2008)
+## vom 7. Dezember 1998* (Stand 1. Juli 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3 und 36 Absatz 2 des Gesetzes über die öffentlichen Beschaffungen vom 19. Oktober 1998[^vom_7_dezember_1998_stand_1_januar_2008-1] (öBG), auf Antrag des Baudepartementes,
+gestützt auf die §§ 1 Absatz 3 und 36 Absatz 2 des Gesetzes über die öffentlichen Beschaffungen vom 19. Oktober 1998[^vom_7_dezember_1998_stand_1_juli_2010-1] (öBG), auf Antrag des Baudepartementes,
 
 beschliesst:
 
-[^vom_7_dezember_1998_stand_1_januar_2008-1]: SRL Nr. 733
+[^vom_7_dezember_1998_stand_1_juli_2010-1]: SRL Nr. 733
 
 ## I. Allgemeine Bestimmungen
 
@@ -352,8 +352,6 @@ Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung zum Sub
 
 ### Dienstleistungen
 
-### Dienstleistungen
-
 #### § 41 <a id="art-41"></a>
 
 Inkrafttreten Die Verordnung tritt mit dem Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998[^art_41-1] in Kraft. Sie ist zu veröffentlichen.
@@ -389,49 +387,41 @@ Die Ausschreibung von Wettbewerben dient dazu, interessierte Anbieterinnen zur B
 
 Anhang 3[^art_41-4] Schwellenwerte im Staatsvertragsbereich
 
-a. GATT/WTO-Übereinkommen über das öffentliche Beschaffungswesen (Government Procurement Agreement) vom 15. April 1994 [^art_41-5] Auftraggeberinnen <sup>Auftragswert CHF</sup> (Auftragswert SZR*)
+Auftraggeberinnen <sup>Auftragswert</sup> CHF
 
 Bauarbeiten <sup>Lieferungen</sup> (Gesamtwert)
 
-| Kantone | 9 575 000 | 383 000 | 383 000 |
+| Kantone | 8700000 | 350000 | 350000 |
 |---|---|---|---|
-| (5 000 000) | (200 000) | (200 000) |
-| Behörden und öffentliche Unterneh- | 9 575 000 | 766 000 | 766 000 |
-| men in den Sektoren Wasser, Energie, | (5 000 000) | (400 000) | (400 000) |
+| Gemeinden/Bezirke | 8700000 | 350000 | 350000 |
+| Behörden und öffentliche Unternehmen | 8700000 | 700000 | 700000 |
 
-Verkehr und Telekommunikation * Sonderziehungsrechte
+in den Sektoren Wasser, Energie, Verkehr und Telekommunikation
 
-b. Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens vom
-
-- 21. Juni 1999 [^art_41-6]
-
-Auftraggeberinnen <sup>Auftragswert CHF</sup> (Auftragswert EURO)
-
-Bauarbeiten <sup>Lieferungen</sup> (Gesamtwert)
-
-| Gemeinden/Bezirke | 9 575 000 | 383 000 | 383 000 |
+| Private Unternehmen mit ausschliessli- | 8700000 | 700000 | 700000 |
 |---|---|---|---|
-| (6 000 000) | (240 000) | (240 000) |
-| Private Unternehmen mit ausschliess- | 9 575 000 | 766 000 | 766 000 |
-| lichen oder besonderen Rechten in den | (6 000 000) | (480 000) | (480 000) |
 
-Sektoren Wasser, Energie und Verkehr (inkl. Drahtseilbahnen und Skiliftanlagen)
+chen oder besonderen Rechten in den Sektoren Wasser, Energie und Verkehr
 
-| Öffentliche sowie aufgrund eines be- | 8 000 000 | 640 000 | 640 000 |
+| Öffentliche sowie aufgrund eines beson- | 8000000 | 640000 | 640000 |
 |---|---|---|---|
-| sonderen oder ausschliesslichen Rechts | (5 000 000) | (400 000) | (400 000) |
 
-tätige private Unternehmen im Bereich des Schienenverkehrs und der Gas- und Wärmeversorgung
+deren oder ausschliesslichen Rechts tätige private Unternehmen im Bereich des Schienenverkehrs und der Gas- und Wärmeversorgung
 
-| Öffentliche sowie aufgrund eines be- | 8 000 000 | 960 000 | 960 000 |
+| Öffentliche sowie aufgrund eines beson- | 8000000 | 960000 | 960000 |
 |---|---|---|---|
-| sonderen oder ausschliesslichen Rechts | (5 000 000) | (600 000) | (600 000) |
 
-tätige private Unternehmen im Bereich der Telekommunikation
+deren oder ausschliesslichen Rechts tätige private Unternehmen im Bereich der Telekommunikation<sup>*</sup>
 
 [^art_41-1]: K 1998 2610. Das Gesetz über die öffentlichen Beschaffungen (SRL Nr. 733) trat nach unbenütztem Ablauf der Referendumsfrist am 23. Dezember 1998 am 1. Januar 1999 in Kraft. 
 [^art_41-2]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 498). 
 [^art_41-3]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 498). 
-[^art_41-4]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 30. November 2004 (G 2004 498). 
-[^art_41-5]: SR 0.632.231.422
-[^art_41-6]: SR 0.172.052.68
+[^art_41-4]: Fassung gemäss Änderung vom 15. Juni 2010, in Kraft seit dem 1. Juli 2010 (G 2010 108).
+
+\* Dieser Bereich ist gemäss dem Anhang zur Verordnung des Uvek über die Nichtunterstellung unter das
+
+öffentliche Beschaffungsrecht vom 18. Juli 2002 36 auf dem Gebiet der Schweizerischen Eidgenossenschaft
+
+von der Unterstellung unter das öffentliche Beschaffungsrecht befreit.
+
+<sup>36</sup> SR 172.056.111
