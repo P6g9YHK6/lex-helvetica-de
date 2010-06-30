@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [944.11](944.11%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28EV%20KKG%29.md) | Einführungsverordnung zum Bundesgesetz über den Konsumkredit | EV KKG | 2004-01-01 | 2004-01-01 |
+| [944.11](944.11%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28EV%20KKG%29.md) | Einführungsverordnung zum Bundesgesetz über den Konsumkredit | EV KKG | 2004-01-01 | 2010-07-01 |
