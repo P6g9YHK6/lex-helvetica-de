@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
+![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
 
 ## Erlasse
 
@@ -89,5 +89,6 @@
 | [790.482](790.482%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMartiswald%C2%BB%2C%20Roggenburg.md) | Verordnung über das Naturschutzgebiet «Martiswald», Roggenburg |  | 2010-01-01 | 2010-01-01 |
 | [790.483](790.483%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABStudenweid%C2%BB%2C%20Liedertswil.md) | Verordnung über das Naturschutzgebiet «Studenweid», Liedertswil |  | 2010-02-01 | 2010-02-01 |
 | [790.484](790.484%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABLandschachen-Huppergruben%C2%BB%2C%20Bubendorf%20und%20Lausen.md) | Verordnung über das Naturschutzgebiet «Landschachen-Huppergruben», Bubendorf und Lausen |  | 2010-07-01 | 2010-07-01 |
+| [790.485](790.485%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABGipsgrube%20Zeglingen%C2%BB%2C%20Zeglingen.md) | Verordnung über das Naturschutzgebiet «Gipsgrube Zeglingen», Zeglingen |  | 2010-07-01 | 2010-07-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
