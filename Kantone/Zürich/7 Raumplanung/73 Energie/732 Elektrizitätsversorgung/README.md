@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [732.1](732.1%20Gesetz%20betreffend%20die%20Elektrizit%C3%A4tswerke%20des%20Kantons%20Z%C3%BCrich%20%28EKZ-Gesetz%29.md) | Gesetz betreffend die Elektrizitätswerke des Kantons Zürich | EKZ-Gesetz | 1992-07-26 | 2007-05-20 |
+| [732.1](732.1%20Gesetz%20betreffend%20die%20Elektrizit%C3%A4tswerke%20des%20Kantons%20Z%C3%BCrich%20%28EKZ-Gesetz%29.md) | Gesetz betreffend die Elektrizitätswerke des Kantons Zürich | EKZ-Gesetz | 1992-07-26 | 2010-07-01 |
 | [732.11](732.11%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Verwaltung%20der%20Elektrizit%C3%A4tswerke%20des%20Kantons%E2%80%A6%20%28EKZ-Verordnung%29.md) | Verordnung über die Organisation und Verwaltung der Elektrizitätswerke des Kantons Zürich | EKZ-Verordnung | 1985-10-01 | 1985-10-01 |
 | [732.15](732.15%20Allgemeine%20Bedingungen%20der%20Elektrizit%C3%A4tswerke%20des%20Kantons%20Z%C3%BCrich%20%28EKZ%29%20f%C3%BCr%20Endverbraucher%E2%80%A6.md) | Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für Endverbraucher und Produzenten |  | 2006-10-01 | 2010-01-01 |
 | [732.16](732.16%20Allgemeine%20Bedingungen%20der%20Elektrizit%C3%A4tswerke%20des%20Kantons%20Z%C3%BCrich%20%28EKZ%29%20f%C3%BCr%20freie%20Endverbraucher%E2%80%A6.md) | Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für freie Endverbraucher und Produzenten |  | 2009-01-01 | 2010-01-01 |

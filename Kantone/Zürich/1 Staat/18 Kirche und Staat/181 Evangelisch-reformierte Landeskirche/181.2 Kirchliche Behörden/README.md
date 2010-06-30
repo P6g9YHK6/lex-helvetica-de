@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [181.20](181.20%20Verordnung%20%C3%BCber%20die%20Wahl%20der%20Kirchensynode%20%28Synodalwahlverordnung%29.md) | Verordnung über die Wahl der Kirchensynode | Synodalwahlverordnung | 2010-07-01 | 2010-07-01 |
 | [181.21](181.21%20Gesch%C3%A4ftsordnung%20der%20Evangelisch-reformierten%20Kirchensynode%20des%20Kantons%20Z%C3%BCrich.md) | Geschäftsordnung der Evangelisch-reformierten Kirchensynode des Kantons Zürich |  | 2006-03-01 | 2006-03-01 |
 | [181.212](181.212%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Festsetzung%20der%20Mitgliederzahlen%20der%20Bezirkskirchenpflegen.md) | Beschluss des Regierungsrates über die Festsetzung der Mitgliederzahlen der Bezirkskirchenpflegen |  | 1971-02-18 | 1971-02-18 |
 | [181.22](181.22%20Gesch%C3%A4ftsordnung%20des%20Kirchenrates%20%28GO%20KR%29.md) | Geschäftsordnung des Kirchenrates | GO KR | 1983-09-21 | 1983-09-21 |
