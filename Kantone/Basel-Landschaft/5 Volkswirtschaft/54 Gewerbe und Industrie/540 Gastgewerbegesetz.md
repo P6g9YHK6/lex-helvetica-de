@@ -3,45 +3,24 @@ canton: "BL"
 nr: "540"
 title: "Gastgewerbegesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/540"
-version_date: "2010-05-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 adopted: "2003-06-05"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-# Erlasstitel Gastgewerbegesetz
-
-SGS-Nr.
-
-GS-Nr. 34.1331
-
-Erlassdatum 5. Juni 2003 (LRV 2003-037)
-
-In Kraft seit 1. Januar 2004
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 17.05.2009 | 36.1163 | 01.05.2010 | Gesetzesinitiative (LRV 2008-179); in der Volksabstimmung vom 17. Mai 2009 angenommen. |
-| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
-
 1
 
-## Gastgewerbegesetz
+# Gastgewerbegesetz
 
-Vom 5. Juni 2003[^gastgewerbegesetz-1]
+Vom 5. Juni 2003[^preamble-1]
 
-GS 34.1331
+GS 34.1331 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1 und 125 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
-[^gastgewerbegesetz-1]: In der Volksabstimmung vom 30. November 2003 angenommen.
+[^preamble-1]: In der Volksabstimmung vom 30. November 2003 angenommen.
 
 ## A. Geltungsbereich
 
@@ -131,7 +110,7 @@ g. Inhaberinnen und Inhaber von Betrieben gemäss der altrechtlichen Patentart "
 
 <sup>2</sup> Jeder Betrieb oder Anlass muss die für einwandfreie Hygiene und Immissionsschutz erforderlichen Einrichtungen aufweisen.
 
-<sup>3</sup> Die für die Bewilligung zuständige Behörde nimmt die erforderlichen Erhebungen vor und kann die Erteilung der Bewilligung an Bedingungen knüpfen und/oder mit Auflagen versehen. 4
+<sup>3</sup> Die für die Bewilligung zuständige Behörde nimmt die erforderlichen Erhebungen vor und kann die Erteilung der Bewilligung an Bedingungen knüpfen und/oder mit Auflagen versehen.
 
 ### § 10[^art_10-1] Rauchverbot in Innenräumen <a id="art-10"></a>
 
@@ -169,26 +148,9 @@ In öffentlich zugänglichen Räumen ist das Rauchen verboten. Zum Zweck des Rau
 
 Bei besonderen, auf die Gemeinde bezogenen Ereignissen kann der Gemeinderat längere Öffnungszeiten für alle Betriebe in der Gemeinde bewilligen. Die Justiz-, Polizei- und Militärdirektion ist umgehend zu orientieren.
 
-### § 15 Alkoholabgabe (Ausschank und Verkauf) <a id="art-15"></a>
+### § 15[^art_15-1] <a id="art-15"></a>
 
-<sup>1</sup> Die Alkoholabgabe ist untersagt:
-
-a. an Betrunkene;
-
-b. mittels Automaten;
-
-c. auf der Strasse, ausgenommen im Rahmen von Anlässen nach § 4 Absatz 1 Buchstabe c;
-
-d. in Jugendclubwirtschaften;
-
-e. in öffentlichen Badeanlagen, ausgenommen im Rahmen von Anlässen nach § 4 Absatz 1 Buchstabe c und unter Wahrung der erforderlichen Sicherheitsvorkehren.
-
-<sup>2</sup> Gemäss Bundesrecht dürfen gebrannte Wasser nicht an Personen unter 18 Jahren[^art_15-1] und gegorene Getränke nicht an Personen unter 16 Jahren[^art_15-2] abgegeben werden. In Zweifelsfällen haben sich die verantwortliche Person und ihre Mitarbeiterinnen und Mitarbeiter über das Alter zu vergewissern.
-
-<sup>3</sup> Die Bestimmungen dieses Paragraphen gelten auch für Betriebe mit Alkoholverkauf ohne Ausschank.
-
-[^art_15-1]: Art. 41 Absatz 1 Buchstabe i des Bundesgesetzes über die gebrannten Wasser (SR 680).
-[^art_15-2]: Art. 37a der Lebensmittelverordnung (SR 817.02).
+[^art_15-1]: Aufgehoben am 9. Dezember 2009 (GS 37.116), mit Wirkung ab 1. Juli 2010.
 
 ### § 16 Preise alkoholfreier Getränke <a id="art-16"></a>
 
@@ -200,17 +162,48 @@ Bei Betrieben oder Anlässen mit Alkoholabgabe müssen mindestens 2 alkoholfreie
 
 <sup>2</sup> Die Gäste sind verpflichtet, die Meldescheine vollständig und wahrheitsgetreu auszufüllen.
 
-## C. Kleinhandel mit gebrannten Wassern
+## Abgabe alkoholischer Getränke[^abgabe_alkoholischer_getränke2-1]
 
-### § 18 Gebrannte Wasser <a id="art-18"></a>
+[^abgabe_alkoholischer_getränke2-1]: Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
 
-<sup>1</sup> Der Kleinhandel mit gebrannten Wassern untersteht den Bestimmungen des Bundesrechts und ist nach dessen Massgabe bewilligungspflichtig. 6
+## C.
 
-Die Bewilligung bezeichnet einen bestimmten Betrieb und eine bestimmte, für die Betriebsführung verantwortliche natürliche und handlungsfähige Person. Die übrigen im Betrieb arbeitenden Personen sind nach Massgabe ihres Aufgabenbereichs ebenfalls für die Einhaltung der Vorschriften verantwortlich.
+## Bewilligungspflicht[^bewilligungspflicht3-1]
 
-<sup>3</sup> Inhaberinnen und Inhaber einer Bewilligung nach § 4 benötigen für die Abgabe gebrannter Wasser keine zusätzliche Bewilligung.
+[^bewilligungspflicht3-1]: Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
+
+### § 18 <a id="art-18"></a>
+
+<sup>1</sup> Die gewerbsmässige Abgabe von alkoholischen Getränken ist bewilligungspflichtig.[^art_18-1]
+
+<sup>2</sup> Die Bewilligung bezeichnet einen bestimmten Betrieb und eine bestimmte, für die Betriebsführung verantwortliche natürliche und handlungsfähige Person. Die übrigen im Betrieb arbeitenden Personen sind nach Massgabe ihres Aufgabenbereichs ebenfalls für die Einhaltung der Vorschriften verantwortlich.
+
+<sup>3</sup> Inhaberinnen und Inhaber einer Bewilligung nach § 4 benötigen für die Abgabe alkoholischer Getränke keine zusätzliche Bewilligung.[^art_18-2]
 
 <sup>4</sup> An Kiosken und Tankstellen ist die Abgabe (Ausschank und Verkauf) gebrannter Wasser untersagt.
+
+[^art_18-1]: Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
+[^art_18-2]: Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
+
+### § 18a[^art_18a-1] Verbotene Alkoholabgabe (Ausschank und Verkauf) <a id="art-18a"></a>
+
+<sup>1</sup> Die Alkoholabgabe ist untersagt: 6
+
+a. an Betrunkene;
+
+b. mittels Automaten;
+
+c. auf der Strasse, ausgenommen im Rahmen von Anlässen nach § 4 Absatz 1 Buchstabe c;
+
+d. in Jugendclubwirtschaften;
+
+e. in öffentlichen Badeanlagen, ausgenommen im Rahmen von Anlässen nach § 4 Absatz 1 Buchstabe c und unter Wahrung der erforderlichen Sicherheitsvorkehren.
+
+<sup>2</sup> Gemäss Bundesrecht dürfen gebrannte Wasser nicht an Personen unter 18 Jahren und gegorene Getränke nicht an Personen unter 16 Jahren abgegeben werden. In Zweifelsfällen haben sich die verantwortliche Person beziehungsweise ihre Mitarbeiterinnen und Mitarbeiter anhand eines amtlichen Ausweises über das Alter zu vergewissern.
+
+<sup>3</sup> Die Bestimmungen dieses Paragraphen gelten auch für Betriebe mit Alkoholverkauf ohne Ausschank.
+
+[^art_18a-1]: Ergänzung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
 
 ## D. Verfahren
 
@@ -234,9 +227,9 @@ b. für Anlässe nach § 4 Absatz 1 Buchstabe c von der Gemeinde, in welcher der
 
 ### § 21 Mitwirkung der Gemeinden <a id="art-21"></a>
 
-<sup>1</sup> Vor Erteilung oder Abänderung einer Bewilligung nach den §§ 4 Absatz 1 Buchstaben a und b sowie 14 Absatz 1 erhält die Gemeinde, in welcher sich der Betrieb befindet, Gelegenheit zur Stellungnahme innert 10 Tagen.
+<sup>1</sup> Vor Erteilung oder Abänderung einer Bewilligung nach den §§ 4 Absatz 1 Buchstaben a und b sowie 14 Absatz 1 erhält die Gemeinde, in welcher sich der Betrieb befindet, Gelegenheit zur Stellungnahme innert 10 Tagen. 7
 
-<sup>2</sup> Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde beim Regierungsrat erheben. 7
+Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde beim Regierungsrat erheben.
 
 ## E. Gebühren
 
@@ -272,9 +265,9 @@ b. für Anlässe nach § 4 Absatz 1 Buchstabe c von der Gemeinde, in welcher der
 
 <sup>2</sup> Wo die Gemeinde für die Bewilligungserteilung zuständig ist, teilt sie ihre Entscheide auch den mitbefassten kantonalen Behörden mit und ist für den Vollzug besorgt.
 
-<sup>3</sup> Kontrollen in den Betrieben können jederzeit und ohne Vorankündigung erfolgen. Die Betriebsinhaberinnen bzw. Betriebsinhaber sind verpflichtet, den zuständigen Behörden jederzeit Zutritt zu allen Räumlichkeiten des Betriebs zu gewähren.
+<sup>3</sup> Kontrollen in den Betrieben können jederzeit und ohne Vorankündigung erfolgen. Die Betriebsinhaberinnen bzw. Betriebsinhaber sind verpflichtet, den zuständigen Behörden jederzeit Zutritt zu allen Räumlichkeiten des Betriebs zu gewähren. 8
 
-Die zuständigen Behörden können verdeckte Testkäufe vornehmen. Nach deren Durchführung werden die Betriebe über das Ergebnis informiert. 8
+Die zuständigen Behörden können verdeckte Testkäufe vornehmen. Nach deren Durchführung werden die Betriebe über das Ergebnis informiert.
 
 ### § 27 Information <a id="art-27"></a>
 
@@ -294,11 +287,13 @@ a. persönliche oder betriebliche Auflagen;
 
 b. zeitliche oder andere Einschränkungen;
 
-c. Beschlagnahme der im Betrieb befindlichen alkoholischen Getränke;
+c.[^art_28-1] Einzug und Vernichtung der im Betrieb vorhandenen oder im Besitz von Jugendlichen befindlichen alkoholischen Getränke;
 
 d. Entzug der Bewilligung sowie die vorübergehende oder dauernde Schliessung des Betriebs.
 
 <sup>2</sup> Die Bewilligungsbehörden können in ihren Verfügungen nach Absatz 1 allfälligen Beschwerden vorsorglich die aufschiebende Wirkung entziehen, wenn ein erhebliches öffentliches Interesse am sofortigen Vollzug besteht, namentlich bei schwerwiegender Störung der öffentlichen Ruhe, Ordnung oder Sicherheit oder wenn dies zum Schutz der Jugend unabdingbar ist.
+
+[^art_28-1]: Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
 
 ### § 29 Strafen <a id="art-29"></a>
 
@@ -308,11 +303,11 @@ a. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im Be
 
 b. die Verpflichtungen nach diesem Gesetz nicht erfüllt;
 
-c. die in einer Bewilligung eingeräumten Rechte überschreitet;
+c. die in einer Bewilligung eingeräumten Rechte überschreitet; 9
 
 d. die gestützt auf § 26 Absatz 3 oder § 28 dieses Gesetzes getroffenen Anordnungen missachtet;
 
-e. den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer gültigen Freinachtbewilligung zu sein; 9
+e. den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer gültigen Freinachtbewilligung zu sein;
 
 f. sich den Anordnungen der Betriebsinhaberin bzw. des Betriebsinhabers oder der Polizei widersetzt oder andere Gäste belästigt und dadurch die Aufrechterhaltung der Ordnung in der Gaststätte erschwert.
 
@@ -345,7 +340,29 @@ Das Gesetz vom 26. Februar 1959 über das Gastgewerbe und den Klein- und Mittelh
 
 Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes . 10
 
-www.bl.ch/lex
+## Vademekum
+
+## Erlasstitel Gastgewerbegesetz
+
+SGS-Nr. 540
+
+GS-Nr. 34.1331
+
+Erlassdatum 5. Juni 2003 (LRV 2003-037)
+
+In Kraft seit 1. Januar 2004
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 09.12.2009 | 37.0116 | 01.07.2010 | Verbesserung Jugendschutz |
+| 17.05.2009 | 36.1163 | 01.05.2010 | Gesetzesinitiative (LRV 2008-179); in der Volksabstimmung vom 17. Mai 2009 angenommen. |
+| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
 
 <sup>2</sup> GS 29.276, SGS 100
 
