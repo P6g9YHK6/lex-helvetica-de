@@ -4,195 +4,241 @@ nr: "VI E/31/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Fischerei"
 short: "Kantonales Fischereigesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.1"
-version_date: "2010-01-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 adopted: "1997-05-04"
 in_force_since: "1998-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Einführungsgesetz zum Bundesgesetz über die Fischerei
 
-# VI E/31/1
+(Kantonales Fischereigesetz)
 
-1998
-
-## Einführungsgesetz zum Bundesgesetz über die Fischerei
-
-## (Kantonales Fischereigesetz)
+Vom 04.05.1997 (Stand 01.07.2010)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1997)
 
-(Genehmigt vom Eidgenössischen Departement des Innern am 31. Juli 1997)[^kantonales_fischereigesetz-1]
+(Genehmigt vom Eidgenössischen Departement des Innern am 31. Juli 1997)[^preamble-1]
 
-[^kantonales_fischereigesetz-1]: Die Genehmigung bezieht sich auf: Art. 2 Abs. 2, 4 Abs. 1 und 2 Bst. a und b, 5 Abs. 1 Bst. a–d, Abs. 2 und 3, 6 Bst. a, 9, 11–16, 18–20, 29.
+[^preamble-1]: Die Genehmigung bezieht sich auf: Art. 2 Abs. 2, 4 Abs. 1 und 2 Bst. a und b, 5 Abs. 1 Bst. a–d, Abs. 2 und 3, 6 Bst. a, 9, 11–16, 18–20, 29.
 
-## I. Allgemeine Bestimmungen
+## 1. Allgemeine Bestimmungen
 
-### Art. 1 Zweck Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Fischerei und der dazugehörenden Verordnung und bezweckt: a. die natürliche Artenvielfalt und den Bestand einheimischer Fische, Krebse und Fischnährtiere sowie deren Lebensräume zu erhalten, zu verbessern oder nach Möglichkeit wiederherzustellen; b. bedrohte Arten und Rassen von Fischen und Krebsen zu schützen; c. eine nachhaltige Nutzung der Fisch- und Krebsbestände zu gewährleisten; d. die Fischereiforschung zu fördern; e. die Bewirtschaftung der kantonalen Fischgewässer zu regeln. <a id="art-1"></a>
+### Art. 1 Zweck <a id="art-1"></a>
 
-### Art. 2* Rechtsgrundlagen <a id="art-2"></a>
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Fischerei und der dazugehörenden Verordnung und bezweckt:
 
-### 1 Die Fischerei im Kanton Glarus ist ein Regal des Staates.
+- a. die natürliche Artenvielfalt und den Bestand einheimischer Fische, Krebse und Fischnährtiere sowie deren Lebensräume zu erhalten, zu verbessern oder nach Möglichkeit wiederherzustellen;
+- b. bedrohte Arten und Rassen von Fischen und Krebsen zu schützen;
+- c. eine nachhaltige Nutzung der Fisch- und Krebsbestände zu gewährleisten;
+- d. die Fischereiforschung zu fördern;
+- e. die Bewirtschaftung der kantonalen Fischgewässer zu regeln.
 
-### 2 Dieses Gesetz gilt für öffentliche und private Gewässer.
+### Art. 2 Rechtsgrundlagen <a id="art-2"></a>
 
-### 3 Für die Ausübung der Fischerei gelten im Weiteren: a. die vom Landrat erlassene Verordnung[^3_für_die_ausübung_der_fischerei_gelten_-1];
+<sup>1</sup> Die Fischerei im Kanton Glarus ist ein Regal des Staates.
 
-[^3_für_die_ausübung_der_fischerei_gelten_-1]: GS VI E/31/2
+<sup>2</sup> Dieses Gesetz gilt für öffentliche und private Gewässer.
 
-## b. die vom Regierungsrat erlassenen Vorschriften[^b_die_vom_regierungsrat_erlassenen_vorsc-1]; Beschlüsse und Verfü-
+<sup>3</sup> Für die Ausübung der Fischerei gelten im Weiteren:
 
-[^b_die_vom_regierungsrat_erlassenen_vorsc-1]: GS VI E/31/3 7.5.2006–30/31
+- a. die vom Landrat erlassene Verordnung[^art_2-1]
+- b. die vom Regierungsrat erlassenen Vorschriften[^art_2-2]; Beschlüsse und Verfügungen;
+- c. Übereinkünfte, Vereinbarungen und Verträge im Sinne dieses Gesetzes.
 
-## gungen; c. Übereinkünfte, Vereinbarungen und Verträge im Sinne dieses Gesetzes.
+[^art_2-1]: GS [VI E/31/2](https://gesetze.gl.ch/data/VI-E.31.2/de)
+[^art_2-2]: GS [VI E/31/3](https://gesetze.gl.ch/data/VI-E.31.3/de)
 
-### Art. 3 Funktionsbezeichnung Die in diesem Gesetz sowie den nachfolgenden Erlassen genannten Funktionen beziehen sich stets auf beide Geschlechter. <a id="art-3"></a>
+### Art. 3 Funktionsbezeichnung <a id="art-3"></a>
 
-## VI E/31/1
+<sup>1</sup> Die in diesem Gesetz sowie den nachfolgenden Erlassen genannten Funktionen beziehen sich stets auf beide Geschlechter.
 
-### Art. 4* Zuständigkeit des Landrates <a id="art-4"></a>
+### Art. 4 Zuständigkeit des Landrates <a id="art-4"></a>
 
-### 1 Der Landrat erlässt eine Verordnung zu diesem Gesetz.
+<sup>1</sup> Der Landrat erlässt eine Verordnung zu diesem Gesetz.
 
-### 2 Er regelt insbesondere: a. Patenttaxen und Patentarten sowie deren Gültigkeit, Dauer und Bezug; b. die Voraussetzungen für die Erteilung, die Verweigerung und den Entzug der Patente; c. die Fischereiausbildung.
+<sup>2</sup> Er regelt insbesondere:
 
-#### Art. 5* Zuständigkeit des Regierungsrates <a id="art-5"></a>
+- a. Patenttaxen und Patentarten sowie deren Gültigkeit, Dauer und Bezug;
+- b. die Voraussetzungen für die Erteilung, die Verweigerung und den Entzug der Patente;
+- c. die Fischereiausbildung.
 
-### 1 Der Regierungsrat bezeichnet die zuständigen Vollzugsorgane.
+### Art. 5 Zuständigkeit des Regierungsrates <a id="art-5"></a>
 
-### 2 Er regelt zudem insbesondere: a. die erlaubten Fanggeräte und Hilfsgeräte sowie ihre Verwendung; b. den Fang von Köderfischen und Fischnährtieren sowie ihre Verwendung; c. die Dauer der Schonzeiten sowie Fangzeiten und Schontage; d. die Fangmindestmasse, die höchstzulässigen Fangzahlen und Fangverbote für Fische und Krebse; e. die Statistikpflicht.
+<sup>1</sup> Der Regierungsrat bezeichnet die zuständigen Vollzugsorgane.
 
-### 3 Der Regierungsrat kann im Interesse von bedrohten Arten, der Fischerei, des Gewässerschutzes, des Naturschutzes und der Gesundheit von Mensch und Tier weitere einschränkende Bestimmungen oder Verfügungen erlassen.
+<sup>2</sup> Er regelt zudem insbesondere:
 
-### 4 Der Regierungsrat kann Massnahmen zur Erhaltung der Lebensräume von Fischen, Krebsen und Fischnährtieren, zur Verbesserung der Lebensbedingungen der Wassertiere sowie zur Wiederherstellung zerstörter Lebensräume treffen. Er ist nach Anhören der Fischereikommission ermächtigt, Schongebiete aufzuheben oder neu zu schaffen.
+- a. die erlaubten Fanggeräte und Hilfsgeräte sowie ihre Verwendung;
+- b. den Fang von Köderfischen und Fischnährtieren sowie ihre Verwendung;
+- c. die Dauer der Schonzeiten sowie Fangzeiten und Schontage;
+- d. die Fangmindestmasse, die höchstzulässigen Fangzahlen und Fangverbote für Fische und Krebse;
+- e. die Statistikpflicht.
 
-#### Art. 6* Aufgaben des zuständigen Departements Dem zuständigen Departement obliegt insbesondere: a. die Aufsicht über den Vollzug der Fischereigesetzgebung; b. die Ernennung von gutbeleumdeten, zuverlässigen Fischern zu freiwilligen Fischereiaufsehern auf Vorschlag der Fischereikommission und der Erlass der nötigen Bestimmungen über deren Aufgaben und Rechte; c. die Anordnung von speziellen Massnahmen, insbesondere nach Fischsterben, Hochwasserkatastrophen oder Abtrocknung; d. die Anordnung zur Grundlagenbeschaffung über die Zusammensetzung der Fisch- und Krebsbestände. <a id="art-6"></a>
+<sup>3</sup> Der Regierungsrat kann im Interesse von bedrohten Arten, der Fischerei, des Gewässerschutzes, des Naturschutzes und der Gesundheit von Mensch und Tier weitere einschränkende Bestimmungen oder Verfügungen erlassen.
 
-#### Art. 6<sup>a</sup> Kantonale Fischereibehörde Der vom Regierungsrat bezeichneten kantonalen Fischereibehörde obliegt insbesondere: <a id="art-6a"></a>
+<sup>4</sup> Der Regierungsrat kann Massnahmen zur Erhaltung der Lebensräume von Fischen, Krebsen und Fischnährtieren, zur Verbesserung der Lebensbedingungen der Wassertiere sowie zur Wiederherstellung zerstörter Lebensräume treffen. Er ist nach Anhören der Fischereikommission ermächtigt, Schongebiete aufzuheben oder neu zu schaffen.
 
-## VI E/31/1
+### Art. 6 Aufgaben des zuständigen Departements <a id="art-6"></a>
 
-## a. die Prüfung von Vorhaben und die Erteilung von Bewilligungen für technische Eingriffe im Sinne von Artikel 8 des Bundesgesetzes; b. die Anordnung von Massnahmen für technische Anlagen im Sinne der
+<sup>1</sup> Dem zuständigen Departement obliegt insbesondere:
 
-### Artikel 9 und 10 des Bundesgesetzes; c. die Information der Bevölkerung über Pflanzen- und Tierwelt in Gewässern. <a id="art-9"></a>
+- a. die Aufsicht über den Vollzug der Fischereigesetzgebung;
+- b. die Ernennung von gutbeleumdeten, zuverlässigen Fischern zu freiwilligen Fischereiaufsehern auf Vorschlag der Fischereikommission und der Erlass der nötigen Bestimmungen über deren Aufgaben und Rechte;
+- c. die Anordnung von speziellen Massnahmen, insbesondere nach Fischsterben, Hochwasserkatastrophen oder Abtrocknung;
+- d. die Anordnung zur Grundlagenbeschaffung über die Zusammensetzung der Fisch- und Krebsbestände.
 
-### Art. 7 Zuständigkeit des Gemeinderates Dem Gemeinderat obliegt der Vollzug von baulichen Auflagen gemäss <a id="art-7"></a>
+### Art. 6a Kantonale Fischereibehörde <a id="art-6a"></a>
 
-### Artikel 22 Absatz 2. <a id="art-22"></a>
+<sup>1</sup> Der vom Regierungsrat bezeichneten kantonalen Fischereibehörde obliegt insbesondere:
 
-### Art. 8* Fischereikommission Zur Begutachtung und Vorberatung wählt der Regierungsrat für eine Amtsdauer eine Fischereikommission. Diese besteht aus dem Vorsteher des zuständigen Departements, dem Leiter der kantonalen Fischereibehörde, einem kantonalen Fischereiaufseher, einem Vertreter des Kantonalen Fischereiverbandes und je einem Sachverständigen aus dem Unterland, Mittelland und Hinterland. <a id="art-8"></a>
+- a. die Prüfung von Vorhaben und die Erteilung von Bewilligungen für technische Eingriffe im Sinne von Artikel 8 des Bundesgesetzes;
+- b. die Anordnung von Massnahmen für technische Anlagen im Sinne der Artikel 9 und 10 des Bundesgesetzes;
+- c. die Information der Bevölkerung über Pflanzen- und Tierwelt in Gewässern.
+
+### Art. 7 Zuständigkeit des Gemeinderates <a id="art-7"></a>
+
+<sup>1</sup> Dem Gemeinderat obliegt der Vollzug von baulichen Auflagen gemäss Artikel 22 Absatz 2.
+
+### Art. 8 Fischereikommission <a id="art-8"></a>
+
+<sup>1</sup> Zur Begutachtung und Vorberatung wählt der Regierungsrat für eine Amtsdauer eine Fischereikommission. Diese besteht aus dem Vorsteher des zuständigen Departements, dem Leiter der kantonalen Fischereibehörde, einem kantonalen Fischereiaufseher, einem Vertreter des Kantonalen Fischereiverbandes und je einem Sachverständigen aus dem Unterland, Mittelland und Hinterland.
 
 ### Art. 9 Interkantonale Vereinbarungen <a id="art-9"></a>
 
-### 1 Der Regierungsrat ist ermächtigt, mit anderen Kantonen Vereinbarungen über die Fischerei in interkantonalen Gewässern abzuschliessen.
+<sup>1</sup> Der Regierungsrat ist ermächtigt, mit anderen Kantonen Vereinbarungen über die Fischerei in interkantonalen Gewässern abzuschliessen.
 
-### 2 Soweit in solchen Vereinbarungen nichts anderes bestimmt ist, gelten dieses Gesetz und die sich darauf stützenden Vorschriften auch für die interkantonalen Gewässer.
+<sup>2</sup> Soweit in solchen Vereinbarungen nichts anderes bestimmt ist, gelten dieses Gesetz und die sich darauf stützenden Vorschriften auch für die interkantonalen Gewässer.
 
-#### Art. 10* Fischereiaufsicht Organe der Fischereiaufsicht sind: a. der Leiter der kantonalen Fischereibehörde und die kantonalen Fischereiaufseher; b. die Wildhüter; c. die Polizei; d. die freiwilligen Fischereiaufseher. <a id="art-10"></a>
+### Art. 10 Fischereiaufsicht <a id="art-10"></a>
 
-## II. Fischereiausübung
+<sup>1</sup> Organe der Fischereiaufsicht sind:
 
-### Art. 11 Freiangelrecht Im Walensee und im Klöntalersee darf jedermann den Fischfang vom Ufer aus ohne Patent im Rahmen der gesetzlichen Bestimmungen betreiben. <a id="art-11"></a>
+- a. der Leiter der kantonalen Fischereibehörde und die kantonalen Fischereiaufseher;
+- b. die Wildhüter;
+- c. die Polizei;
+- d. die freiwilligen Fischereiaufseher.
 
-## VI E/31/1
+## 2. Fischereiausübung
 
-### Art. 12* Patentpflicht Das Recht zur Ausübung der Fischerei in allen übrigen öffentlichen Gewässern wird mit dem Bezug eines Fischereipatentes erworben. Die landrätliche Verordnung über die Fischerei legt die Voraussetzungen fest. <a id="art-12"></a>
+### Art. 11 Freiangelrecht <a id="art-11"></a>
 
-### Art. 13* Uferbegehungsrecht <a id="art-13"></a>
+<sup>1</sup> Im Walensee und im Klöntalersee darf jedermann den Fischfang vom Ufer aus ohne Patent im Rahmen der gesetzlichen Bestimmungen betreiben.
 
-### 1 Die Grundeigentümer haben die Begehung durch die Fischereiberechtigten zu dulden, soweit dies für die Ausübung der Fischerei notwendig ist; sie sind indessen berechtigt, von den Fischern für daraus entstehende nennenswerte Schäden Ersatz zu fordern.
+### Art. 12 Patentpflicht <a id="art-12"></a>
 
-### 2 Hofräume und eingefriedete Gärten dürfen nur mit Einwilligung des Grundeigentümers betreten werden.
+<sup>1</sup> Das Recht zur Ausübung der Fischerei in allen übrigen öffentlichen Gewässern wird mit dem Bezug eines Fischereipatentes erworben. Die landrätliche Verordnung über die Fischerei legt die Voraussetzungen fest.
 
-### 3 Das zuständige Departement kann zudem auf begründetes Gesuch hin in besonderen Fällen dauernde oder zeitlich beschränkte Uferbegehungsverbote erlassen.
+### Art. 13 Uferbegehungsrecht <a id="art-13"></a>
 
-#### Art. 14 Schilfgebiete Das Betreten und Befischen von Schilfgebieten in stehenden Gewässern ist untersagt. <a id="art-14"></a>
+<sup>1</sup> Die Grundeigentümer haben die Begehung durch die Fischereiberechtigten zu dulden, soweit dies für die Ausübung der Fischerei notwendig ist; sie sind indessen berechtigt, von den Fischern für daraus entstehende nennenswerte Schäden Ersatz zu fordern.
 
-## III. Schutz und Nutzung der Fische und Krebse sowie deren Lebensräume
+<sup>2</sup> Hofräume und eingefriedete Gärten dürfen nur mit Einwilligung des Grundeigentümers betreten werden.
 
-### Art. 15 Bewirtschaftung Die Bewirtschaftung der Fischgewässer ist auf einen nachhaltigen Ertrag unter Berücksichtigung von Tierschutz und ökologischen Interessen auszurichten. <a id="art-15"></a>
+<sup>3</sup> Das zuständige Departement kann zudem auf begründetes Gesuch hin in besonderen Fällen dauernde oder zeitlich beschränkte Uferbegehungsverbote erlassen.
 
-### Art. 16 Freilaufende Enten und Gänse Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern ist jeweils vom 1. Oktober bis 31. März verboten. Ausgenommen hievon sind Gehege, die von der Fischereiverwaltung als zweckmässig beurteilt und entsprechend bewilligt wurden. <a id="art-16"></a>
+### Art. 14 Schilfgebiete <a id="art-14"></a>
 
-### Art. 17* Grundlagenbeschaffung <a id="art-17"></a>
+<sup>1</sup> Das Betreten und Befischen von Schilfgebieten in stehenden Gewässern ist untersagt.
 
-### 1 Wer den Fisch- oder Krebsfang ausübt, hat seine Fangergebnisse nach den Angaben der Fischereiverwaltung festzuhalten; ausgenommen hievon ist lediglich die Freiangelfischerei.
+## 3. Schutz und Nutzung der Fische und Krebse sowie deren Lebensräume
 
-## VI E/31/1
+### Art. 15 Bewirtschaftung <a id="art-15"></a>
 
-### 2 Das zuständige Departement kann das Markieren von Fischen und Krebsen anordnen oder bewilligen.
+<sup>1</sup> Die Bewirtschaftung der Fischgewässer ist auf einen nachhaltigen Ertrag unter Berücksichtigung von Tierschutz und ökologischen Interessen auszurichten.
 
-### 3 Der Fang markierter Fische und Krebse ist der Fischereiverwaltung umgehend zu melden.
+### Art. 16 Freilaufende Enten und Gänse <a id="art-16"></a>
 
-#### Art. 18* Fischzucht <a id="art-18"></a>
+<sup>1</sup> Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern ist jeweils vom 1. Oktober bis 31. März verboten. Ausgenommen hievon sind Gehege, die von der Fischereiverwaltung als zweckmässig beurteilt und entsprechend bewilligt wurden.
 
-### 1 Zur Erhaltung und Förderung eines ausgewogenen und artenvielfältigen Fisch- und Krebsbestandes sorgt der Kanton für die dazu nötigen Fischbrut- und Aufzuchtanlagen.
+### Art. 17 Grundlagenbeschaffung <a id="art-17"></a>
 
-### 2 Der Betrieb privater Fischbrut- und Aufzuchtanlagen an öffentlichen Gewässern kann auf Gesuch hin durch das zuständige Departement unter Berücksichtigung entsprechender Auflagen bewilligt werden.
+<sup>1</sup> Wer den Fisch- oder Krebsfang ausübt, hat seine Fangergebnisse nach den Angaben der Fischereiverwaltung festzuhalten; ausgenommen hievon ist lediglich die Freiangelfischerei.
 
-#### Art. 19 Besatzmassnahmen <a id="art-19"></a>
+<sup>2</sup> Das zuständige Departement kann das Markieren von Fischen und Krebsen anordnen oder bewilligen.
 
-### 1 Besatzmassnahmen dürfen im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere nur mit der Einwilligung der Fischereiverwaltung vorgenommen werden. Vorbehalten bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse.
+<sup>3</sup> Der Fang markierter Fische und Krebse ist der Fischereiverwaltung umgehend zu melden.
 
-### 2 Standortfremde Fisch- und Krebsarten und -rassen dürfen nicht lebend mitgeführt oder in die Gewässer eingesetzt werden.
+### Art. 18 Fischzucht <a id="art-18"></a>
 
-#### Art. 20* Sonderfänge <a id="art-20"></a>
+<sup>1</sup> Zur Erhaltung und Förderung eines ausgewogenen und artenvielfältigen Fisch- und Krebsbestandes sorgt der Kanton für die dazu nötigen Fischbrut- und Aufzuchtanlagen.
 
-### 1 Die kantonale Fischereibehörde ist ermächtigt, Sonderfänge in öffentlichen Gewässern auch ohne Einhaltung von Schonbestimmungen anzuordnen oder zu bewilligen, insbesondere für die Laichgewinnung zur Förderung der künstlichen Fischzucht, zum Abfischen von Aufzuchtsgewässern, zum Abfischen vor technischen Eingriffen, zur Bestandesregulierung, zur Bekämpfung von Krankheiten, zur Grundlagenbeschaffung, für fischereibiologische Untersuchungen und Expertisen sowie für Ausbildungs- oder für wissenschaftliche Zwecke.
+<sup>2</sup> Der Betrieb privater Fischbrut- und Aufzuchtanlagen an öffentlichen Gewässern kann auf Gesuch hin durch das zuständige Departement unter Berücksichtigung entsprechender Auflagen bewilligt werden.
 
-### 2 Sie bestimmt die im einzelnen Falle geeigneten Fanggeräte.
+### Art. 19 Besatzmassnahmen <a id="art-19"></a>
 
-#### Art. 21* Technische Eingriffe <a id="art-21"></a>
+<sup>1</sup> Besatzmassnahmen dürfen im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere nur mit der Einwilligung der Fischereiverwaltung vorgenommen werden. Vorbehalten bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse.
 
-### 1 Die Bewilligungspflicht für technische Eingriffe richtet sich nach den Artikeln 8, 9 und 10 des Bundesgesetzes.
+<sup>2</sup> Standortfremde Fisch- und Krebsarten und -rassen dürfen nicht lebend mitgeführt oder in die Gewässer eingesetzt werden.
 
-## VI E/31/1
+### Art. 20 Sonderfänge <a id="art-20"></a>
 
-### 2 Manuelle und maschinelle Arbeiten in und an Fischgewässern bedürfen einer Bewilligung der kantonalen Fischereibehörde. Ihr Beginn ist der kantonalen Fischereibehörde mindestens 14 Tage im Voraus anzuzeigen.
+<sup>1</sup> Die kantonale Fischereibehörde ist ermächtigt, Sonderfänge in öffentlichen Gewässern auch ohne Einhaltung von Schonbestimmungen anzuordnen oder zu bewilligen, insbesondere für die Laichgewinnung zur Förderung der künstlichen Fischzucht, zum Abfischen von Aufzuchtsgewässern, zum Abfischen vor technischen Eingriffen, zur Bestandesregulierung, zur Bekämpfung von Krankheiten, zur Grundlagenbeschaffung, für fischereibiologische Untersuchungen und Expertisen sowie für Ausbildungs- oder für wissenschaftliche Zwecke.
 
-### 3 Fischgewässer mit Lebensraumdefiziten sind nach Möglichkeit zu verbessern und wieder herzustellen (Revitalisierungspflicht).
+<sup>2</sup> Sie bestimmt die im einzelnen Falle geeigneten Fanggeräte.
 
-#### Art. 22* Verfahrenskoordination Die Verfahrenskoordination beim Erlass raumwirksamer Verfügungen richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung. <a id="art-22"></a>
+### Art. 21 Technische Eingriffe <a id="art-21"></a>
 
-## IV. Vollzug
+<sup>1</sup> Die Bewilligungspflicht für technische Eingriffe richtet sich nach den Artikeln 8, 9 und 10 des Bundesgesetzes.
+
+<sup>2</sup> Manuelle und maschinelle Arbeiten in und an Fischgewässern bedürfen einer Bewilligung der kantonalen Fischereibehörde. Ihr Beginn ist der kantonalen Fischereibehörde mindestens 14 Tage im Voraus anzuzeigen.
+
+<sup>3</sup> Fischgewässer mit Lebensraumdefiziten sind nach Möglichkeit zu verbessern und wieder herzustellen (Revitalisierungspflicht).
+
+### Art. 22 Verfahrenskoordination <a id="art-22"></a>
+
+<sup>1</sup> Die Verfahrenskoordination beim Erlass raumwirksamer Verfügungen richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung.
+
+## 4. Vollzug
 
 ### Art. 23 Behördliches Zutritts- und Untersuchungsrecht <a id="art-23"></a>
 
-### 1 Die Vollzugsorgane und die von ihnen beigezogenen Sachverständigen verfügen über das für den Vollzug der Fischereigesetzgebung notwendige Zutrittsrecht zu allen Grundstücken und Anlagen.
+<sup>1</sup> Die Vollzugsorgane und die von ihnen beigezogenen Sachverständigen verfügen über das für den Vollzug der Fischereigesetzgebung notwendige Zutrittsrecht zu allen Grundstücken und Anlagen.
 
-### 2 Sie dürfen, soweit es zur Erfüllung ihrer Aufgabe notwendig ist, Untersuchungen in allen Gewässern vornehmen oder anordnen.
+<sup>2</sup> Sie dürfen, soweit es zur Erfüllung ihrer Aufgabe notwendig ist, Untersuchungen in allen Gewässern vornehmen oder anordnen.
 
-#### Art. 24 Auskunfts- und Vorzeigepflicht Den Aufsichtsorganen sind alle für die Fischereiaufsicht sachdienlichen Auskünfte zu erteilen sowie die notwendigen Ausweise, Behältnisse und Gerätschaften auf Verlangen vorzuweisen. <a id="art-24"></a>
+### Art. 24 Auskunfts- und Vorzeigepflicht <a id="art-24"></a>
 
-#### Art. 25 Haftpflichtrechtliche Bestimmungen <a id="art-25"></a>
+<sup>1</sup> Den Aufsichtsorganen sind alle für die Fischereiaufsicht sachdienlichen Auskünfte zu erteilen sowie die notwendigen Ausweise, Behältnisse und Gerätschaften auf Verlangen vorzuweisen.
 
-### 1 Wer den Fisch-, Krebs- oder Fischnährtierbestand schädigt oder das Fischertragsvermögen eines Gewässers schmälert, hat Schadenersatz zu leisten. Zu ersetzen sind insbesondere: a. die Kosten des notwendigen neuen Besatzes; b. der Ausfall des Fischertrages; c. die aus der Feststellung und Bearbeitung des Schadens erwachsenden Kosten.
+### Art. 25 Haftpflichtrechtliche Bestimmungen <a id="art-25"></a>
 
-### 2 Im Übrigen sind die haftpflichtrechtlichen Bestimmungen der Bundesgesetzgebung anwendbar.
+<sup>1</sup> Wer den Fisch-, Krebs- oder Fischnährtierbestand schädigt oder das Fischertragsvermögen eines Gewässers schmälert, hat Schadenersatz zu leisten. Zu ersetzen sind insbesondere:
 
-## VI E/31/1
+- a. die Kosten des notwendigen neuen Besatzes;
+- b. der Ausfall des Fischertrages;
+- c. die aus der Feststellung und Bearbeitung des Schadens erwachsenden Kosten.
+
+<sup>2</sup> Im Übrigen sind die haftpflichtrechtlichen Bestimmungen der Bundesgesetzgebung anwendbar.
 
 ### Art. 26 Strafbestimmungen <a id="art-26"></a>
 
-### 1 Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Verordnung, Vorschriften, Beschlüsse und Verfügungen werden, soweit nicht die Strafbestimmungen des Bundes zur Anwendung kommen, mit Haft oder Busse bestraft.
+<sup>1</sup> Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Verordnung, Vorschriften, Beschlüsse und Verfügungen werden, soweit nicht die Strafbestimmungen des Bundes zur Anwendung kommen, mit Haft oder Busse bestraft.
 
-### 2 Jede Verurteilung wegen Verletzung fischereirechtlicher Vorschriften ist der Fischereiverwaltung zu melden.
+<sup>2</sup> Jede Verurteilung wegen Verletzung fischereirechtlicher Vorschriften ist der Fischereiverwaltung zu melden.
 
-#### Art. 27* Rechtsschutz Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_27-1] und bei Verfügungen, die in koordinierten Verfahren zu erlassen <a id="art-27"></a>
+### Art. 27 Rechtsschutz <a id="art-27"></a>
 
-[^art_27-1]: GS III G/1
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_27-1] und bei Verfügungen, die in koordinierten Verfahren zu erlassen sind, nach dem Raumentwicklungs- und Baugesetz[^art_27-2].
 
-## sind, nach dem Raumentwicklungs- und Baugesetz[^sind_nach_dem_raumentwicklungs_und_bauge-1].
+[^art_27-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+[^art_27-2]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de)
 
-[^sind_nach_dem_raumentwicklungs_und_bauge-1]: GS VII B/1/1
+## 5. Schlussbestimmungen
 
-## V. Schlussbestimmungen
+### Art. 28 Aufhebung bisherigen Rechts <a id="art-28"></a>
 
-### Art. 28 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere das Vollziehungsgesetz vom 1. Mai 1977 zum Bundesgesetz über die Fischerei (Kantonales Fischereigesetz). <a id="art-28"></a>
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere das Vollziehungsgesetz vom 1. Mai 1977 zum Bundesgesetz über die Fischerei (Kantonales Fischereigesetz).
 
-### Art. 29 Inkrafttreten Der Regierungsrat bestimmt nach der Genehmigung des Bundes das Inkrafttreten dieses Gesetzes. <a id="art-29"></a>
+### Art. 29 Inkrafttreten <a id="art-29"></a>
 
-## Datum des Inkrafttretens: 1. April 1998[^datum_des_inkrafttretens_1_april_19983-1]
+<sup>1</sup> Der Regierungsrat bestimmt nach der Genehmigung des Bundes das Inkrafttreten dieses Gesetzes.
 
-[^datum_des_inkrafttretens_1_april_19983-1]: B des RR vom 24. Februar 1998 1.7. 2010–35
+Datum des Inkrafttretens: 1. April 1998[^footer-1]
+
+(Art. 1, 12, 13 Abs. 3, 20 Abs. 1 genehm. Bundeskanzlei 3. November 2006)
+
+SBE VI/5 422
+
+[^footer-1]: B des RR vom 24. Februar 1998
