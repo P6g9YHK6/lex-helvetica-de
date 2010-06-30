@@ -4,7 +4,7 @@ nr: "VII E/1/1"
 title: "Energiegesetz"
 short: "EnG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.1"
-version_date: "2010-01-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2001-01-01"
@@ -31,7 +31,7 @@ Kanton Glarus
 
 ### 3 Insbesondere Bauten und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüstungen sind so zu planen, auszuführen und zu betreiben, dass die Energie sparsam und rationell genutzt wird.
 
-#### Art. 1<sup>a</sup> Kantonale Energieplanung <a id="art-1a"></a>
+#### Art. 2 Kantonale Energieplanung <a id="art-2"></a>
 
 ### 1 Der Regierungsrat erstellt eine kantonale Energieplanung unter Berücksichtigung der Zuständigkeiten der Gemeinden.
 
@@ -39,9 +39,9 @@ Kanton Glarus
 
 ### 3 Das Verfahren richtet sich nach Artikel 6 Raumplanungs- und Baugesetz.
 
-#### Art. 1<sup>b</sup> Energieplanung der Gemeinden Die Gemeinden erarbeiten innert zehn Jahren eigene Energieplanungen, welche den Inhalt der kantonalen Energieplanung berücksichtigen und vom Regierungsrat genehmigt werden müssen. <a id="art-1b"></a>
+#### Art. 3 Energieplanung der Gemeinden Die Gemeinden erarbeiten innert zehn Jahren eigene Energieplanungen, welche den Inhalt der kantonalen Energieplanung berücksichtigen und vom Regierungsrat genehmigt werden müssen. <a id="art-3"></a>
 
-#### Art. 2* Zusammenarbeit und Subsidiarität <a id="art-2"></a>
+#### Art. 4* Zusammenarbeit und Subsidiarität <a id="art-4"></a>
 
 ### 1 Kanton und Gemeinden arbeiten für den Vollzug dieses Gesetzes mit den Organisationen der Wirtschaft zusammen.
 
@@ -53,7 +53,7 @@ Kanton Glarus
 
 ## II. Energieversorgung
 
-### Art. 3* Anlagen zur Energiegewinnung <a id="art-3"></a>
+### Art. 5* Anlagen zur Energiegewinnung <a id="art-5"></a>
 
 ### 1 Die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von elektrischer Energie oder die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von Energie mit einer thermischen Leistung von mehr als
 
@@ -71,7 +71,7 @@ Kanton Glarus
 
 ## gen höchstens 50 Franken pro kW.
 
-### Art. 4 Abgabepflicht <a id="art-4"></a>
+### Art. 6 Abgabepflicht <a id="art-6"></a>
 
 ### 1 Für gewonnene Energie aus Anlagen mit einer installierten Leistung von mehr als 1 MW Bruttoleistung ist neben den ordentlichen Staats- und Gemeindesteuern eine jährliche Abgabe an den Kanton zu entrichten. Der Regierungsrat kann Alternativenergie von dieser Abgabe ganz oder teilweise befreien; diese Befreiung kann befristet werden.
 
@@ -81,7 +81,7 @@ Kanton Glarus
 
 ## VII E/1/1
 
-### Art. 5* Höhe der jährlichen Abgabe <a id="art-5"></a>
+### Art. 7* Höhe der jährlichen Abgabe <a id="art-7"></a>
 
 ### 1 Die jährliche Abgabe (Wasserwerksteuer) beträgt 55 Prozent des jeweiligen bundesrechtlichen Wasserzinsmaximums.
 
@@ -93,7 +93,7 @@ Kanton Glarus
 
 ### 5 Die Einzelheiten der Besteuerung werden in der landrätlichen Verordnung geregelt.
 
-#### Art. 6* Elektrizitätserzeugung mit fossilen Brennstoffen, Biomasse oder Biogas <a id="art-6"></a>
+#### Art. 8* Elektrizitätserzeugung mit fossilen Brennstoffen, Biomasse oder Biogas <a id="art-8"></a>
 
 ### 1 Zuständige Behörde nach Artikel 6 des Bundesgesetzes für den Entscheid über den Bau oder die Änderung von Elektrizitätserzeugungsanlagen mit fossilen Brennstoffen, Biomasse oder Biogas ist grundsätzlich der Regierungsrat. 
 
@@ -101,7 +101,7 @@ Kanton Glarus
 
 ### 3 Der Landrat erlässt die weiteren Bestimmungen. Er kann zusätzliche Ausnahmen vorsehen.
 
-#### Art. 7* Wärmenutzung bei Elektrizitätserzeugungsanlagen <a id="art-7"></a>
+#### Art. 9* Wärmenutzung bei Elektrizitätserzeugungsanlagen <a id="art-9"></a>
 
 ### 1 Die Erstellung von Elektrizitätserzeugungsanlagen zur Notstromerzeugung sowie deren Betrieb für Probeläufe von höchstens 50 Stunden pro Jahr ist ohne Nutzung der im Betrieb entstehenden Wärme zulässig.
 
@@ -115,9 +115,9 @@ Kanton Glarus
 
 ### 5 Die Einzelheiten werden in der landrätlichen Verordnung geregelt.
 
-#### Art. 8* Besondere Beschwerdeinstanz <a id="art-8"></a>
+#### Art. 10* Besondere Beschwerdeinstanz <a id="art-10"></a>
 
-### 1 Verfügungen nach Artikel 7 unterliegen der Beschwerde an eine verwaltungsunabhängige Rekurskommission.
+### 1 Verfügungen nach Kapitel VI. unterliegen der Beschwerde an eine verwaltungsunabhängige Rekurskommission.
 
 ### 2 Die Rekurskommission besteht aus einem Vorsitzenden und zwei Mitgliedern, die auf Vorschlag des Regierungsrates vom Landrat auf eine ordentliche Amtsdauer gewählt werden. In gleicher Weise werden für den Vorsitzenden sowie die beiden Mitglieder Ersatzleute bezeichnet. Es können auch Personen gewählt werden, die im Kanton nicht stimmberechtigt sind.
 
@@ -127,13 +127,13 @@ Kanton Glarus
 
 ## scheides kann in jedem Fall geltend gemacht werden.
 
-### Art. 9* Anlagen zur Verteilung und Übertragung von Energie  <a id="art-9"></a>
+### Art. 11* Anlagen zur Verteilung und Übertragung von Energie  <a id="art-11"></a>
 
 ### 1 Bei der Neuerstellung oder Erweiterung von Anlagen zur Verteilung und Übertragung von leitungsgebundener Energie oder von Energieträgern, die sich über ein einzelnes Gemeindegebiet hinaus erstrecken, sind die Interessen der beteiligten Gemeinden aufeinander abzustimmen.
 
 ### 2 Falls sich die Parteien bzw. die Gemeinden nicht einigen können, entscheidet das zuständige Departement.
 
-#### Art. 10 Beteiligung an gemischtwirtschaftlichen Unternehmungen <a id="art-10"></a>
+#### Art. 12 Beteiligung an gemischtwirtschaftlichen Unternehmungen <a id="art-12"></a>
 
 ### 1 Der Kanton kann sich an gemischtwirtschaftlichen Unternehmungen, deren Haupttätigkeit die Gewinnung von Energie sowie die Verteilung von Energie oder leitungsgebundener Energieträger umfasst, beteiligen.
 
@@ -145,17 +145,15 @@ Kanton Glarus
 
 ### 4 Beteiligungen bis zu 2 500 000 Franken bedürfen der Genehmigung durch den Landrat, solche über 2 500 000 Franken der Genehmigung durch die Landsgemeinde.
 
-#### Art. 11 Eigene Anlagen <a id="art-11"></a>
+#### Art. 13 Eigene Anlagen <a id="art-13"></a>
 
 ### 1 Der Kanton kann selber Anlagen zur Erzeugung, Weiterleitung und Verteilung von Energie oder leitungsgebundener Energieträger erstellen, erwerben und betreiben.
 
 ### 2 Die Finanzkompetenzen gemäss Artikel 10 Absatz 4 dieses Gesetzes gelten auch für die Erstellung und den Erwerb von eigenen Anlagen.
 
-#### Art. 12** . . . . . . <a id="art-12"></a>
-
 ## III. Grundanforderungen an Bauten und Anlagen
 
-### Art. 13 Grundsatz <a id="art-13"></a>
+### Art. 14 Grundsatz <a id="art-14"></a>
 
 ### 1 Neue Bauten und Anlagen, die Energie verbrauchen, insbesondere geheizt oder gekühlt werden, sind so zu erstellen, dass der Energiebedarf entsprechend dem Stand der Technik möglichst gering ist.
 
@@ -163,19 +161,17 @@ Kanton Glarus
 
 ### 3 Bei gewerblichen und industriellen Anlagen und Bauten kann von einzelnen Energiesparvorschriften abgewichen werden, sofern mit einem geeigneten Energiekonzept nachgewiesen wird, dass die Ziele dieses Gesetzes in gleicher Weise erreicht werden. Die Abweichungen sind in einer vertraglichen Vereinbarung zwischen Bauherrschaft und Baubewilligungsbehörde festzuhalten.
 
-#### Art. 13<sup>a</sup> Höchstanteil an nichterneuerbaren Energien <a id="art-13a"></a>
+#### Art. 15 Höchstanteil an nichterneuerbaren Energien <a id="art-15"></a>
 
-### 1 Neubauten und wesentliche Umbauten müssen so ausgerüstet sein, dass höchstens 80 Prozent des zulässigen Energiebedarfs für Heizung und
-
-## VII E/1/1
-
-## Warmwasser mit nicht erneuerbaren Energien gedeckt sind. Die restlichen
+### 1 Neubauten und wesentliche Umbauten müssen so ausgerüstet sein, dass höchstens 80 Prozent des zulässigen Energiebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien gedeckt sind. Die restlichen
 
 ### 20 Prozent sind mit erneuerbaren Energien oder mit besserer Wärmedämmung zu erzielen. 
 
 ### 2 Ausnahmen werden in der Verordnung geregelt.
 
-#### Art. 14* Ausnahmen <a id="art-14"></a>
+## VII E/1/1
+
+### Art. 16* Ausnahmen <a id="art-16"></a>
 
 ### 1 Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der Bestimmungen des Gesetzes oder seiner Ausführungsbestimmungen eine unverhältnismässige Härte, so kann die für eine energierechtliche Bewilligung zuständige Behörde bzw. die Baubewilligungsbehörde Ausnahmen von einzelnen Vorschriften gewähren, wenn dadurch keine öffentlichen Interessen verletzt werden.
 
@@ -185,27 +181,27 @@ Kanton Glarus
 
 ### 4 Das Gesuch um Erteilung einer Ausnahmebewilligung hat den Kriterien gemäss Absatz 1 zu entsprechen. Vom Gesuchsteller kann namentlich die Einreichung spezieller Nachweise (Denkmalpflege, Bauphysik usw.) verlangt werden.
 
-#### Art. 15 Ausführungsbestimmungen Der Regierungsrat erlässt die erforderlichen Bestimmungen und passt diese dem Stand der Technik an. Er kann Normen und Empfehlungen anerkannter Fachorganisationen verbindlich erklären. <a id="art-15"></a>
+#### Art. 17 Ausführungsbestimmungen Der Regierungsrat erlässt die erforderlichen Bestimmungen und passt diese dem Stand der Technik an. Er kann Normen und Empfehlungen anerkannter Fachorganisationen verbindlich erklären. <a id="art-17"></a>
 
-#### Art. 16* Ausrüstungspflicht bei Neubauten <a id="art-16"></a>
+#### Art. 18* Ausrüstungspflicht bei Neubauten <a id="art-18"></a>
 
 ### 1 Neue Bauten und Gebäudegruppen mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
 
 ### 2 Bei Flächenheizungen ist für den Bauteil zwischen der Wärmeabgabe und der angrenzenden Nutzeinheit ein U-Wert von maximal 0,7 W/m<sup>2</sup>K einzuhalten.
 
-#### Art. 16<sup>a</sup> Ausrüstungspflicht bei wesentlichen Erneuerungen <a id="art-16a"></a>
+#### Art. 19 Ausrüstungspflicht bei wesentlichen Erneuerungen <a id="art-19"></a>
 
-### 1 Bestehende Gebäude mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- und/oder
+### 1 Bestehende Gebäude mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- und/oder des Warmwassersystems mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten. 
+
+### 2 Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit Geräten zur Erfassung des Wärmeverbrauchs für Heizung pro Gebäude
 
 ## VII E/1/1
 
-## des Warmwassersystems mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten. 
+## auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle zu über 75 Prozent saniert wird. 
 
-### 2 Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit Geräten zur Erfassung des Wärmeverbrauchs für Heizung pro Gebäude auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle zu über 75 Prozent saniert wird. 
+### Art. 20 Ausrüstungspflicht in bestehenden Bauten Zentral beheizte Gebäude und Gebäudegruppen mit fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des Wärmeverbrauchs für die Heizung auszurüsten und mit Einrichtungen zu versehen, die es ermöglichen, die Raumlufttemperatur individuell einzustellen und selbstständig zu regeln, soweit dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist. <a id="art-20"></a>
 
-#### Art. 16<sup>b</sup> Ausrüstungspflicht in bestehenden Bauten Zentral beheizte Gebäude und Gebäudegruppen mit fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des Wärmeverbrauchs für die Heizung auszurüsten und mit Einrichtungen zu versehen, die es ermöglichen, die Raumlufttemperatur individuell einzustellen und selbstständig zu regeln, soweit dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist. <a id="art-16b"></a>
-
-#### Art. 16<sup>c</sup> Ortsfeste elektrische Widerstandsheizungen <a id="art-16c"></a>
+### Art. 21 Ortsfeste elektrische Widerstandsheizungen <a id="art-21"></a>
 
 ### 1 Die Neuinstallation und der Ersatz ortsfester elektrischer Widerstandsheizungen ab 2,5 kW pro Bezüger zur Gebäudebeheizung, falls der spezifische Heizleistungsbedarf mehr als 28 Watt/m<sup>2</sup> Energiebezungsfläche beträgt, sind nur mit einer Ausnahmebewilligung zulässig. 
 
@@ -217,19 +213,17 @@ Kanton Glarus
 
 ### 5 Notheizungen bei handbeschickten Holzheizungen und bei Wärmepumpen sind bis zu einer Leistung von 50 Prozent des Leistungsbedarfs zulässig. 
 
-#### Art. 17* Klima- und Lüftungsanlagen <a id="art-17"></a>
+#### Art. 22* Klima- und Lüftungsanlagen <a id="art-22"></a>
 
 ### 1 Für den Einbau und die Erneuerung von Klimaanlagen mit einer Kälteleistung von mehr als 20 kW sowie für Lüftungsanlagen ist eine Bewilligung der zuständigen kantonalen Verwaltungsbehörde erforderlich.
 
-### 2 Die Bewilligung wird erteilt, wenn: a. das Gebäude, oder einzelne Teile davon, von deren Konzept, seinem Verwendungszweck oder seinem Standort her einer solchen Anlage bedarf (Bedarfsnachweis) und
+### 2 Die Bewilligung wird erteilt, wenn: a. das Gebäude, oder einzelne Teile davon, von deren Konzept, seinem Verwendungszweck oder seinem Standort her einer solchen Anlage bedarf (Bedarfsnachweis) und b. die Anlage dem Stand der Technik entspricht und, sofern verhältnismässig, mit einer Wärmerückgewinnung versehen ist.
 
 ## VII E/1/1
 
-## b. die Anlage dem Stand der Technik entspricht und, sofern verhältnismässig, mit einer Wärmerückgewinnung versehen ist.
+### Art. 23* Aussenheizungen, beheizte Freiluftbäder und Hallenbäder Der Bau neuer sowie der Ersatz oder die Änderung bestehender Aussenheizungen und Freiluftbadheizungen bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde. Die Standortgemeinde ist zur Stellungnahme einzuladen. <a id="art-23"></a>
 
-### Art. 18* Aussenheizungen, beheizte Freiluftbäder und Hallenbäder Der Bau neuer sowie der Ersatz oder die Änderung bestehender Aussenheizungen und Freiluftbadheizungen bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde. Die Standortgemeinde ist zur Stellungnahme einzuladen. <a id="art-18"></a>
-
-### Art. 18<sup>a</sup> Heizungen im Freien <a id="art-18a"></a>
+### Art. 24 Heizungen im Freien <a id="art-24"></a>
 
 ### 1 Der Bau neuer und der Ersatz oder die Änderung bestehender Aussenheizungen (Terrassen, Rampen, Rinnen, Sitzplätze usw.) bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
 
@@ -237,29 +231,27 @@ Kanton Glarus
 
 ### 3 Mit nicht erneuerbarer Energie betriebene Aussenheizungen werden bewilligt, wenn – die Sicherheit von Personen und Sachen oder der Schutz technischer Einrichtungen es erfordert; – bauliche und betriebliche Massnahmen nicht ausführbar oder unverhältnismässig sind; – sie mit einer temperatur- und feuchteabhängigen Regelung ausgerüstet sind.
 
-#### Art. 18<sup>b</sup> Beheizte Freiluftbäder <a id="art-18b"></a>
+#### Art. 25 Beheizte Freiluftbäder <a id="art-25"></a>
 
 ### 1 Der Bau neuer oder die Änderung und die Erneuerung bestehender beheizter Freiluftbäder mit einem Inhalt von über 8 m<sup>3</sup> bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde. Sie werden nur bewilligt, wenn sie ausschliesslich mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden.
 
 ### 2 Die Beheizung mit elektrischer Wärmepumpe ist zulässig, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
 
-#### Art. 19* Kunsteisbahnen und Anlagen zur Erzeugung von künstlichem Schnee <a id="art-19"></a>
+#### Art. 26* Kunsteisbahnen und Anlagen zur Erzeugung von künstlichem Schnee <a id="art-26"></a>
 
-### 1 Kunsteisbahnen und Anlagen zur Erzeugung von künstlichem Schnee bedürfen einer Bewilligung des zuständigen Departements. Diese kann nur
+### 1 Kunsteisbahnen und Anlagen zur Erzeugung von künstlichem Schnee bedürfen einer Bewilligung des zuständigen Departements. Diese kann nur erteilt werden, wenn im öffentlichen Interesse ein ausgewiesenes Bedürfnis besteht.
 
 ## VII E/1/1
-
-## erteilt werden, wenn im öffentlichen Interesse ein ausgewiesenes Bedürfnis besteht.
 
 ### 2 Kunsteisbahnen müssen mit Einrichtungen zur Nutzung der Abwärme ausgestattet sein.
 
 ### 3 Vor der Erteilung der Bewilligung ist die Stellungnahme der Standortgemeinde einzuholen.
 
-#### Art. 20 Heizzentralen Der Gemeinderat kann für Neuüberbauungen, insbesondere im Rahmen von Bebauungsplänen und Arealbebauungen, soweit wirtschaftlich zumutbar, gemeinsame Heizzentralen vorschreiben. Wenn sich die Grundeigentümer nicht einigen, kann er die Anschlusspflicht für die einzelnen Liegenschaften festlegen. <a id="art-20"></a>
+#### Art. 27 Heizzentralen Der Gemeinderat kann für Neuüberbauungen, insbesondere im Rahmen von Bebauungsplänen und Arealbebauungen, soweit wirtschaftlich zumutbar, gemeinsame Heizzentralen vorschreiben. Wenn sich die Grundeigentümer nicht einigen, kann er die Anschlusspflicht für die einzelnen Liegenschaften festlegen. <a id="art-27"></a>
 
-#### Art. 21 Nutzung von Abwärme Abwärme ist, soweit zumutbar, nach dem Stande der Technik zu nutzen und allenfalls Dritten gegen angemessene Entschädigung zur Verfügung zu stellen. <a id="art-21"></a>
+#### Art. 28 Nutzung von Abwärme Abwärme ist, soweit zumutbar, nach dem Stande der Technik zu nutzen und allenfalls Dritten gegen angemessene Entschädigung zur Verfügung zu stellen. <a id="art-28"></a>
 
-#### Art. 21<sup>a</sup> Grossverbraucher <a id="art-21a"></a>
+#### Art. 29 Grossverbraucher <a id="art-29"></a>
 
 ### 1 Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als
 
@@ -267,7 +259,7 @@ Kanton Glarus
 
 ### 2 Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe von der zuständigen Behörde vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Überdies kann sie die zuständige Behörde von der Einhaltung näher zu bezeichnender energietechnischer Vorschriften entbinden. 
 
-#### Art. 21<sup>b</sup> Ausführungsbestätigung <a id="art-21b"></a>
+#### Art. 30 Ausführungsbestätigung <a id="art-30"></a>
 
 ### 1 Nach Abschluss der Arbeiten und vor dem Bezug bzw. der Inbetriebnahme des Objektes hat der Bauherr gegenüber der zuständigen Behörde zu bestätigen, dass gemäss bewilligtem Projektnachweis gebaut wurde.
 
@@ -275,19 +267,19 @@ Kanton Glarus
 
 ## VII E/1/1
 
-### Art. 21<sup>c</sup> Gebäudeenergieausweis der Kantone Der Kanton führt den «Gebäudeenergieausweis der Kantone» durch die Gebäudeeigentümer auf freiwilliger Basis ein. <a id="art-21c"></a>
+### Art. 31 Gebäudeenergieausweis der Kantone Der Kanton führt den «Gebäudeenergieausweis der Kantone» durch die Gebäudeeigentümer auf freiwilliger Basis ein. <a id="art-31"></a>
 
 ## IV. Förderungsmassnahmen
 
-### Art. 22* Information, Beratung <a id="art-22"></a>
+### Art. 32* Information, Beratung <a id="art-32"></a>
 
 ### 1 Der Kanton informiert und berät die Bevölkerung über den sparsamen, rationellen und umweltschonenden Einsatz von Energie sowie die Nutzung erneuerbarer Energien. Er kann diese Aufgabe an Private übertragen. Er arbeitet mit den Gemeinden zusammen und kann entsprechende Bemühungen privater Organisationen fördern.
 
 ### 2 Der Kanton führt eine Energiefachstelle.
 
-#### Art. 23 Aus- und Weiterbildung Der Kanton fördert und unterstützt die Aus- und Weiterbildung in Energiefragen, insbesondere von Fachleuten für Information, Beratung und Marketing. Er kann entsprechende Bemühungen privater Organisationen unterstützen. <a id="art-23"></a>
+#### Art. 33 Aus- und Weiterbildung Der Kanton fördert und unterstützt die Aus- und Weiterbildung in Energiefragen, insbesondere von Fachleuten für Information, Beratung und Marketing. Er kann entsprechende Bemühungen privater Organisationen unterstützen. <a id="art-33"></a>
 
-#### Art. 24* Förderungsprogramme <a id="art-24"></a>
+#### Art. 34* Förderungsprogramme <a id="art-34"></a>
 
 ### 1 Der Kanton kann Vorhaben zur sparsamen und rationellen Energienutzung, zur Nutzung erneuerbarer Energien sowie der Abwärme fördern und unterstützen.
 
@@ -297,17 +289,83 @@ Kanton Glarus
 
 ### 4 Nicht verwendete finanzielle Mittel des Bundes nach Artikel 15 des Bundesgesetzes können in einen Fonds eingelegt und zugunsten des im Folgejahr durchzuführenden Programms verwendet werden. Vorbehalten bleibt die Zustimmung des Bundesamtes.
 
+### 5 Zum Ausgleich der kantonalen Fördermittel dient der Energiefonds (Kapitel V.).
+
 ## VII E/1/1
 
-## V. Ausführungsgesetzgebung Stromversorgungsgesetz
+## V. Energiefonds
 
-### Art. 24<sup>a</sup> Netzgebiete <a id="art-24a"></a>
+### Art. 35 Zweck  <a id="art-35"></a>
+
+### 1 Zur finanziellen Förderung von Vorhaben zur rationellen Energieanwendung, zur Nutzung erneuerbarer Energien und zum Klimaschutz wird ein Energiefonds geschaffen.
+
+### 2 Als förderungswürdig gelten: a. rationelle und umweltschonende Energieanwendung; b. Energiegewinnung aus erneuerbaren Energiequellen; c. Anwendung neuer, zukunftsgerichteter Technologien zur umweltschonenden Energiegewinnung oder -anwendung; d. Forschung, energiebezogene Beratung, Ausbildung und Information; e. Massnahmen im Rahmen des Klimaschutzes.
+
+### 3 Der Landrat bestimmt in den einzelnen Förderbereichen die zu fördernden Massnahmen.
+
+### 4 Der Landrat kann für Gebäudesanierungen in einzelnen Regionen einen Beitragssatz vorsehen, der maximal doppelt so hoch ist wie im übrigen Kantonsgebiet.
+
+#### Art. 36 Finanzierung  <a id="art-36"></a>
+
+### 1 Der Energiefonds wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt [^1_der_energiefonds_wird_als_spezialfinan-1] geführt.
+
+[^1_der_energiefonds_wird_als_spezialfinan-1]: GS VI A/1/2
+
+### 2 Der Energiefonds wird mit einer Entnahme aus den Steuerreserven von
+
+### 9 Millionen Franken dotiert.
+
+### 3 Der Landrat dotiert den Fonds jährlich mit einem Beitrag.
+
+### 4 Sämtliche in diesem Zusammenhang stehenden Einnahmen und Ausgaben werden über die Erfolgsrechnung abgewickelt. Der Energiefonds gleicht den Nettoaufwand aus.
+
+### 5 Das Kapital des Fonds wird gemäss den Vorgaben der Verordnung zum Finanzhaushaltgesetz[^5_das_kapital_des_fonds_wird_gemäss_den_-1] verzinst. 
+
+[^5_das_kapital_des_fonds_wird_gemäss_den_-1]: GS VI A/1/2/1 1.7. 2010–35
+
+#### Art. 37 Fondsverwaltung Der Landrat bezeichnet die Energiefondsverwaltung und legt ihre Kompetenzen fest. <a id="art-37"></a>
+
+## VII E/1/1
+
+### Art. 38 Voraussetzungen <a id="art-38"></a>
+
+### 1 Es besteht kein Rechtsanspruch auf Beiträge aus dem Energiefonds.
+
+### 2 Bei knappen Mitteln entscheidet die Fondsverwaltung über die Priorität der zu fördernden Projekte. Gegebenenfalls können bei der Zusicherung Beiträge gekürzt werden.
+
+### 3 Es werden nur Vorhaben gefördert, die auf dem Gebiet des Kantons Glarus realisiert werden oder für den Kanton Glarus von besonderer Bedeutung sind.
+
+### 4 Mit der Realisierung darf erst nach dem Entscheid über einen Beitrag begonnen werden.
+
+#### Art. 39 Beiträge  <a id="art-39"></a>
+
+### 1 Die Förderung der Massnahmen erfolgt in der Regel über einmalige Beiträge.
+
+### 2 Der Landrat kann pro Massnahmenbereich Maximalbeiträge festlegen. Die Beitragshöhe beträgt in der Regel maximal 40 Prozent der anfallenden Kosten.
+
+### 3 Beiträge werden in Form von Pauschalbeiträgen, Darlehen oder in anderer Form ausgerichtet.
+
+### 4 Die Beiträge aus diesem Fonds sind mit Beiträgen von Dritten kumulierbar. Im Beitragsgesuch sind Leistungen Dritter offen zu legen.
+
+#### Art. 40 Rückerstattung von Beiträgen Beiträge, die unrechtmässig erwirkt wurden, sind von den Empfängern und Empfängerinnen mit Zinsen zurückzuerstatten. <a id="art-40"></a>
+
+#### Art. 41 Verjährung <a id="art-41"></a>
+
+### 1 Der Auszahlungsanspruch verjährt zwei Jahre nachdem die entsprechende Beitragsverfügung in Rechtskraft erwachsen ist.
+
+### 2 Die Rückforderung von Beiträgen verjährt zwei Jahre, nachdem die Fondsverwaltung vom Grund der Rückforderung Kenntnis erhalten hat, in jedem Fall aber fünf Jahre, nachdem der Beitrag ausbezahlt wurde.
+
+## VII E/1/1
+
+## VI. Ausführungsgesetzgebung Stromversorgungsgesetz
+
+### Art. 42 Netzgebiete <a id="art-42"></a>
 
 ### 1 Das Kantonsgebiet ist flächendeckend mit Netzgebieten abzudecken.
 
 ### 2 Die Netzgebiete betreffen alle Netzebenen. Sofern an einer höheren Netzebene (Netzebene 2–6) keine Endverbraucher angeschlossen sind, kann auf die Bezeichnung des Netzgebietes verzichtet werden.
 
-#### Art. 24<sup>b</sup> Leistungsauftrag <a id="art-24b"></a>
+#### Art. 43 Leistungsauftrag <a id="art-43"></a>
 
 ### 1 Die Bezeichnung der Netzgebiete kann mit einem Leistungsauftrag an die Netzbetreiber verbunden werden. Insbesondere für a. die Sicherstellung der Grundversorgung; b. die Sicherstellung der Versorgungssicherheit im Netzbereich, insbesondere von Massnahmen zur Bewältigung ausserordentlicher Lagen.
 
@@ -315,53 +373,53 @@ Kanton Glarus
 
 ### 3 Die Gemeinden können den von ihnen beherrschten Netzbetreibern auch einen Leistungsauftrag erteilen.
 
-#### Art. 24<sup>c</sup> Zuständigkeit und Zuteilungskriterien Der Regierungsrat bezeichnet die Netzgebiete nach vorheriger Anhörung der Gemeinden, Netzbetreiber und Netzeigentümer. Allenfalls verwaiste Netzgebiete teilt er nach Anhören der Betroffenen einem Netzbetreiber zu. <a id="art-24c"></a>
+#### Art. 44 Zuständigkeit und Zuteilungskriterien Der Regierungsrat bezeichnet die Netzgebiete nach vorheriger Anhörung der Gemeinden, Netzbetreiber und Netzeigentümer. Allenfalls verwaiste Netzgebiete teilt er nach Anhören der Betroffenen einem Netzbetreiber zu. <a id="art-44"></a>
 
-#### Art. 24<sup>d</sup> Überprüfung <a id="art-24d"></a>
+#### Art. 45 Überprüfung <a id="art-45"></a>
 
 ### 1 Die Erfüllung der Leistungsaufträge wird durch das zuständige Departement von Amtes wegen oder auf Antrag hin überprüft. Dem Netzbetreiber wird die Möglichkeit zur Stellungnahme eingeräumt.
 
-### 2 Liegt eine Verletzung des Leistungsauftrages vor, wird dem Netzbetreiber unter Strafandrohung (Art. 34) angemessene Frist zur Herstellung des rechtmässigen Zustandes gesetzt.
+### 2 Liegt eine Verletzung des Leistungsauftrages vor, wird dem Netzbetreiber unter Strafandrohung (Art. 61) angemessene Frist zur Herstellung des rechtmässigen Zustandes gesetzt.
 
-#### Art. 24<sup>e</sup> Verpflichtung Innerhalb des ihm zugeteilten Netzgebietes ist ausschliesslich der bezeichnete Netzbetreiber für die Gewährleistung des Netzanschlusses verpflichtet. Vorbehalten bleiben abweichende Verfügungen gemäss Artikel 10. <a id="art-24e"></a>
+#### Art. 46 Verpflichtung Innerhalb des ihm zugeteilten Netzgebietes ist ausschliesslich der bezeichnete Netzbetreiber für die Gewährleistung des Netzanschlusses verpflichtet. Vorbehalten bleiben abweichende Verfügungen gemäss Artikel 47. <a id="art-46"></a>
 
 ## VII E/1/1
 
-### Art. 24<sup>f</sup> Ausserhalb des Netzgebietes <a id="art-24f"></a>
+### Art. 47 Ausserhalb des Netzgebietes <a id="art-47"></a>
 
 ### 1 Der Regierungsrat kann aufgrund einer Gesamtinteressenabwägung Netzbetreiber dazu verpflichten, Endverbraucher und Elektrizitätserzeuger auch ausserhalb ihres Netzgebietes an das Netz anzuschliessen.
 
 ### 2 Wird ein Endverbraucher oder ein Elektrizitätserzeuger von einem Netzbetreiber ausserhalb des bezeichneten Netzgebietes an das Netz angeschlossen, wird der Netzbetreiber des bezeichneten Netzgebietes von seiner Anschlusspflicht befreit.
 
-#### Art. 24 <sup>g</sup> Ausserhalb der Bauzone <a id="art-24"></a>
+#### Art. 48 Ausserhalb der Bauzone <a id="art-48"></a>
 
 ### 1 Endverbraucher ausserhalb der Bauzone, die nicht von Bundesrechts wegen anzuschliessen sind, sind vom Netzbetreiber dann an das Elektrizitätsnetz anzuschliessen, wenn: a. dem Endverbraucher eine Selbstversorgung technisch und wirtschaftlich nicht zugemutet werden kann; b. der Anschluss für den Netzbetreiber technisch möglich, wirtschaftlich vertretbar und insgesamt verhältnismässig ist.
 
 ### 2 Die Kosten für den Netzanschluss von Endverbrauchern oder Elektrizitätserzeuger ausserhalb der Bauzone für Erstellung und Ersatz der Anschlussleitung ab bestehendem Elektrizitätsnetz und allfällig erforderliche Netzverstärkung sind grundsätzlich vom angeschlossenen Endverbraucher und Elektrizitätserzeuger zu tragen. Bei Vorliegen sachlicher Gründe können die Kosten auch zwischen Netzbetreiber und Endverbraucher aufgeteilt werden.
 
-#### Art. 24<sup>h</sup> Streitigkeiten Die Beurteilung von Streitigkeiten im Zusammenhang mit der Anschlusspflicht obliegt dem zuständigen Departement. <a id="art-24h"></a>
+#### Art. 49 Streitigkeiten Die Beurteilung von Streitigkeiten im Zusammenhang mit der Anschlusspflicht obliegt dem zuständigen Departement. <a id="art-49"></a>
 
-#### Art. 24<sup>i</sup> Netznutzungstarife Für den Erlass von Massnahmen im Sinne von Artikel 14 Absatz 4 erster Satz Stromversorgungsgesetz ist der Regierungsrat zuständig. Er hört vorgängig die betroffenen Kreise an. <a id="art-24i"></a>
+#### Art. 50 Netznutzungstarife Für den Erlass von Massnahmen im Sinne von Artikel 14 Absatz 4 erster Satz Stromversorgungsgesetz ist der Regierungsrat zuständig. Er hört vorgängig die betroffenen Kreise an. <a id="art-50"></a>
 
 ## VII E/1/1
 
-## VI. Weitere Bestimmungen*
+## VII. Weitere Bestimmungen*
 
 ## 1. Abschnitt: Ausführungsgesetzgebung, Organisation und Vollzug
 
-### Art. 25* Landrat Der Landrat erlässt die näheren Bestimmungen zu diesem Gesetz. Er kann im Rahmen der Delegationsvoraussetzungen seine Regelungsbefugnisse dem Regierungsrat übertragen. <a id="art-25"></a>
+### Art. 51* Landrat Der Landrat erlässt die näheren Bestimmungen zu diesem Gesetz. Er kann im Rahmen der Delegationsvoraussetzungen seine Regelungsbefugnisse dem Regierungsrat übertragen. <a id="art-51"></a>
 
-### Art. 26* Regierungsrat Der Regierungsrat erlässt im Rahmen des vorliegenden Gesetzes sowie der landrätlichen Verordnung die weiteren erforderlichen Bestimmungen. Er regelt namentlich die Zuständigkeiten. <a id="art-26"></a>
+### Art. 52* Regierungsrat Der Regierungsrat erlässt im Rahmen des vorliegenden Gesetzes sowie der landrätlichen Verordnung die weiteren erforderlichen Bestimmungen. Er regelt namentlich die Zuständigkeiten. <a id="art-52"></a>
 
-### Art. 27* Zuständiges Departement Das zuständige Departement übt die unmittelbare Aufsicht über den Vollzug der Energiegesetzgebung aus. <a id="art-27"></a>
+### Art. 53* Zuständiges Departement Das zuständige Departement übt die unmittelbare Aufsicht über den Vollzug der Energiegesetzgebung aus. <a id="art-53"></a>
 
-### Art. 28* Vollzug durch die Gemeinden <a id="art-28"></a>
+### Art. 54* Vollzug durch die Gemeinden <a id="art-54"></a>
 
 ### 1 Der Vollzug der Massnahmen bei Gebäuden und Anlagen ist Sache der Gemeinden und erfolgt soweit möglich im Rahmen des Baubewilligungsverfahrens.
 
 ### 2 Soweit nicht die Gemeinden zuständig erklärt werden, vollzieht der Kanton das Bundesgesetz über die Stromversorgung und das Bundesgesetz über die Energie in denjenigen Bereichen, die gemäss Bundesgesetz den Kantonen zum Vollzug zugewiesen werden.
 
-#### Art. 28 <sup>a</sup> Übertragung von Vollzugsaufgaben; interkantonale Vereinbarungen <a id="art-28"></a>
+#### Art. 55 Übertragung von Vollzugsaufgaben; interkantonale Vereinbarungen <a id="art-55"></a>
 
 ### 1 Die Vollzugsbehörden von Kanton und Gemeinden können für die Prüfung der Erfüllung von energierechtlichen Anforderungen an Vorhaben und für die Kontrolle der Einhaltung energierechtlicher Vorgaben Private beiziehen. Der Beizug von Privaten, deren Aufgabenerfüllung direkten Kontakt mit Gesuchstellern oder Inhabern von Gebäuden oder Anlagen bedingt, ist angemessen bekannt zu machen.
 
@@ -369,51 +427,51 @@ Kanton Glarus
 
 ### VII E/1/1
 
-#### Art. 29 Verfahrenskoordination <a id="art-29"></a>
+#### Art. 56* Verfahrenskoordination Die Verfahrenskoordination beim Erlass raumwirksamer Verfügungen richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung. <a id="art-56"></a>
 
-#### 1 Energierechtliche Bewilligungen sollen soweit möglich mit anderen notwendigen Bewilligungen koordiniert werden.
+#### Art. 57 Vollstreckung Rechtskräftige Verfügungen und Entscheide der Rekurskommission gemäss <a id="art-57"></a>
 
-#### 2 Der Landrat erlässt die für die Koordination der Verfahren notwendigen Bestimmungen.
-
-##### Art. 30 Vollstreckung Rechtskräftige Verfügungen und Entscheide der Rekurskommission gemäss <a id="art-30"></a>
-
-##### Artikel 8 dieses Gesetzes sowie von Verwaltungsbehörden, die gestützt auf dieses Gesetz ergehen und zu Geldzahlungen oder Sicherheitsleistung verpflichten, stehen im Sinne von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs vollstreckbaren gerichtlichen Urteilen gleich. <a id="art-8"></a>
+#### Artikel 10 dieses Gesetzes sowie von Verwaltungsbehörden, die gestützt auf dieses Gesetz ergehen und zu Geldzahlungen oder Sicherheitsleistung verpflichten, stehen im Sinne von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs vollstreckbaren gerichtlichen Urteilen gleich. <a id="art-10"></a>
 
 ## 2. Abschnitt: Rechtsschutz
 
-### Art. 31* <a id="art-31"></a>
+### Art. 58* <a id="art-58"></a>
 
-### 1 Der Rechtsschutz richtet sich unter Vorbehalt von Artikel 8 und der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz.
+### 1 Der Rechtsschutz richtet sich unter Vorbehalt von Artikel 10 und der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz.
 
-### 2 Gesuche um Bewilligungen gemäss Artikel 3 werden im Amtsblatt veröffentlicht und von da an während 30 Tagen beim zuständigen Departement zur Einsichtnahme aufgelegt.
+### 2 Gesuche um Bewilligungen gemäss Artikel 5 werden während 30 Tagen öffentlich aufgelegt; die Auflage wird im Amtsblatt ausgeschrieben. 
 
 ### 3 Wer ein schutzwürdiges Interesse hat, kann binnen 30 Tagen seit der Veröffentlichung im Amtsblatt bei der Bewilligungsbehörde schriftlich Einsprache wegen Verletzung öffentlich-rechtlicher Bestimmungen einreichen. Die Einsprache ist zu begründen. Sie wird dem Gesuchsteller unverzüglich mitgeteilt und ihm eine Frist von 30 Tagen zur Stellungnahme angesetzt.
 
-### 4 Bewilligungen gemäss Artikel 3 werden im Amtsblatt publiziert.
+### 4 Bewilligungen gemäss Artikel 5 werden im Amtsblatt ausgeschrieben.
 
-### 5 Die Frist zur Beschwerdeerhebung gegen Verfügungen der Gemeinden, des zuständigen Departements oder der zuständigen kantonalen Verwaltungsbehörde beträgt 14 Tage.
+### 5 Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz[^5_die_beschwerdeinstanz_gegenüber_verfüg-1].
 
-### 6 Gegen Entscheide über Förderungsmassnahmen ist die Beschwerde an das Verwaltungsgericht nicht zulässig; vorbehalten bleiben Entscheide betreffend die Rückforderung gewährter Zuwendungen.
+[^5_die_beschwerdeinstanz_gegenüber_verfüg-1]: GS VII B/1/1
 
-## 3. Abschnitt: Weitere Bestimmungen
-
-### Art. 32 Auskunftspflicht <a id="art-32"></a>
-
-### 1 Der Kanton und die Gemeinden sind befugt, Erhebungen über den Energieverbrauch anzustellen.
+### 6 Gegen Entscheide über Förderungsmassnahmen ist die Beschwerde an das Verwaltungsgericht nicht zulässig; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen des Regierungsrates mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens sowie Verfügungen betreffend die Rückforderung gewährter Zuwendungen.
 
 ### VII E/1/1
 
-#### 2 Jede Person ist verpflichtet, den Behörden die für den Vollzug der Energiegesetzgebung nötigen Auskünfte zu erteilen und Unterlagen zur Verfügung zu stellen. Den Behörden ist während der üblichen Arbeitszeit der Zutritt zu Bauten und Anlagen zu ermöglichen.
+## 3. Abschnitt: Weitere Bestimmungen
 
-##### Art. 33 Gebühren <a id="art-33"></a>
+### Art. 59* Auskunftspflicht <a id="art-59"></a>
 
-#### 1 Kanton und Gemeinden können Gebühren erheben für die Erteilung von Bewilligungen, die Vornahme von Prüfungen und Kontrollen sowie für die Erbringung von besonderen Dienstleistungen.
+### 1 Der Kanton und die Gemeinden sind befugt, Erhebungen über den Energieverbrauch anzustellen.
 
-#### 2 Der Regierungsrat erlässt einen Gebührentarif.
+### 2 Jede Person ist verpflichtet, den Behörden die für den Vollzug der Energiegesetzgebung nötigen Auskünfte zu erteilen und Unterlagen zur Verfügung zu stellen. Den Behörden ist während der üblichen Arbeitszeit der Zutritt zu Bauten und Anlagen zu ermöglichen.
+
+### 3 Die Energiefondsverwaltung (Art. 37) stellt der kantonalen Steuerverwaltung jährlich eine Liste über die Empfänger von Fördermitteln aus dem Energiefonds zu.
+
+#### Art. 60 Gebühren <a id="art-60"></a>
+
+### 1 Kanton und Gemeinden können Gebühren erheben für die Erteilung von Bewilligungen, die Vornahme von Prüfungen und Kontrollen sowie für die Erbringung von besonderen Dienstleistungen.
+
+### 2 Der Regierungsrat erlässt einen Gebührentarif.
 
 ## 4. Abschnitt: Straf- und Schlussbestimmungen
 
-### Art. 34* Strafbestimmungen <a id="art-34"></a>
+### Art. 61* Strafbestimmungen <a id="art-61"></a>
 
 ### 1 Wer gegen dieses Gesetz oder die Vollzugsbestimmungen verstösst, wird mit Haft oder Busse bis zu 40 000 Franken bestraft, sofern nicht Strafbestimmungen des Bundesrechts Anwendung finden.
 
@@ -423,26 +481,50 @@ Kanton Glarus
 
 ### 4 Vorbehalten bleiben in jedem Fall Massnahmen des Verwaltungszwanges.
 
-#### Art. 35 Übergangsbestimmung Die Verpflichtung zur Erstellung von verbrauchsabhängigen Heizkostenabrechnungen und von verbrauchsabhängigen Warmwasserkostenabrechnungen nach Artikel 16 dieses Gesetzes gilt für Bauvorhaben, für welche das Baugesuch nach Inkrafttreten dieses Gesetzes eingereicht wird. <a id="art-35"></a>
-
-#### Art. 36 Gründungsvertrag NOK <a id="art-36"></a>
-
-### 1 Der Regierungsrat ist ermächtigt, über Änderungen des Vertrags über die Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG (NOK) endgültig zu entscheiden, wenn diese folgende Gegenstände betreffen: a. Änderungen der Vertragsparteien und der Beteiligungsverhältnisse; b. Zusammensetzung des Verwaltungsrates; c. Veräusserungsmöglichkeiten von Aktien; d. Verpflichtung zur Lieferung oder zum Bezug elektrischer Energie;
+#### Art. 62 Übergangsbestimmung Die Verpflichtung zur Erstellung von verbrauchsabhängigen Heizkostenabrechnungen und von verbrauchsabhängigen Warmwasserkostenabrechnungen nach Artikel 18 dieses Gesetzes gilt für Bauvorhaben, für welche das Baugesuch nach Inkrafttreten dieses Gesetzes eingereicht wird. <a id="art-62"></a>
 
 ### VII E/1/1
 
-### e. Vorzugsrecht der NOK zum Erwerb von Konzessionen; f. Änderungen von untergeordneter Bedeutung.
+#### Art. 63 Gründungsvertrag NOK <a id="art-63"></a>
+
+#### 1 Der Regierungsrat ist ermächtigt, über Änderungen des Vertrags über die Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG (NOK) endgültig zu entscheiden, wenn diese folgende Gegenstände betreffen: a. Änderungen der Vertragsparteien und der Beteiligungsverhältnisse; b. Zusammensetzung des Verwaltungsrates; c. Veräusserungsmöglichkeiten von Aktien; d. Verpflichtung zur Lieferung oder zum Bezug elektrischer Energie; e. Vorzugsrecht der NOK zum Erwerb von Konzessionen; f. Änderungen von untergeordneter Bedeutung.
 
 #### 2 Für übrige Änderungen ist der Landrat endgültig zuständig, insbesondere auch für eine allfällige Aufhebung des NOK-Gründungsvertrages.
 
-##### Art. 37 Aufhebung bisherigen Rechts <a id="art-37"></a>
+##### Art. 64 Aufhebung bisherigen Rechts <a id="art-64"></a>
 
 #### 1 Das Energiegesetz vom 3. Mai 1987 wird aufgehoben. Die gestützt darauf erlassenen Bestimmungen bleiben in Kraft, soweit sie dem Bundesrecht und dem vorliegenden Gesetz nicht widersprechen.
 
 #### 2 Sämtliche Bestimmungen die bei Inkrafttreten im Widerspruch zu diesem oder zum Stromversorgungsgesetz stehen, gelten als aufgehoben.
 
-##### Art. 38 Inkrafttreten Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. <a id="art-38"></a>
+##### Art. 65 Inkrafttreten Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. <a id="art-65"></a>
 
 ### Datum des Inkrafttretens: 1. Januar 2001[^datum_des_inkrafttretens_1_januar_20011-1]
 
 [^datum_des_inkrafttretens_1_januar_20011-1]: B des RR vom 21. November 2000
+
+### VII E/1/1
+
+LG 3. Mai 2009 (SBE 11. Bd. Heft 2 S. 172; Gesetz per 1. Juli 2010 neu nummeriert)
+
+#### Art. 1 Sachüberschrift, Abs. 1 und 3 (n), 1<sup>a</sup> (n), 1<sup>b</sup> (n), 2 Abs. 3 (n), <a id="art-1"></a>
+
+3 Abs. 1 und 2, 5, 6 Sachüberschrift, Abs. 1 und 2 Bst. b (+), 7, (12 [+]), 13<sup>a</sup> (n), 14, 16, 16<sup>a</sup> (n), 16<sup>b</sup> (n), 16<sup>c</sup> (n), 18, 18<sup>a</sup> (n), 18<sup>b</sup> (n), 21<sup>a</sup>(n), 21<sup>b</sup> (n), 21<sup>c</sup> (n), Titel V. (n), 24<sup>a</sup> (n), 24<sup>b</sup> (n), 24<sup>c</sup> (n), 24<sup>d</sup> (n), 24<sup>e</sup> (n), 24<sup>f</sup> (n), 24<sup>g</sup> (n), 24<sup>h</sup> (n), 24<sup>i</sup> (n), Titel V. bisher zu VI., 28 Abs. 2 (n), 34 Abs. 1, 3 (n), Abs. 3 zu Abs. 4, 37 Abs. 2 (n) in Kraft ab 1. Januar 2010<sup>1)</sup>
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 328)
+
+#### Art. 24 Abs. 5 (n), 32 Abs. 3 (n); Gesetz neu nummeriert; Art. 1<sup>a</sup> und <a id="art-24"></a>
+
+1<sup>b</sup> zu 2 und 3, 2–11 zu 4–13, 13 zu 14, 13<sup>a</sup> zu 15, 14–16 zu 16–18, 16<sup>a</sup>–16<sup>c</sup> zu 19–21, 17 und 18 zu 22 und 23, 18<sup>a</sup> und 18<sup>b</sup> zu 24 und 25, 19–21 zu 26–28, 21<sup>a</sup>–21<sup>c</sup> zu 29–31, 22–24 zu 32–34, 34 Abs. 5 (n), Kapitel V. (n), Art. 35 (n), 36 (n), 37 (n), 38 (n), 39 (n), 40 (n), 41 (n), Kapitel V. und VI. zu VI. und VII., Art 24<sup>a</sup>–24<sup>i</sup> zu 42–50, 25–28 zu 51–54, 28<sup>a</sup> zu 55, 29–32 zu 56–59, 33–38 zu 60–65 in Kraft ab
+
+- 1. Juli 2010
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 380)
+
+#### Art. 56, 58 Abs. 2, 4, 5 und 6 in Kraft ab 1. Januar 2011 (Raument- <a id="art-56"></a>
+
+wicklungs- und Baugesetz)
+
+1\) B des RR vom 17. November 2009
+
+1.7. 2010–35
