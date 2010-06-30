@@ -4,7 +4,7 @@ nr: "331"
 title: "Straf- und Justizvollzugsgesetz"
 short: "StJVG"
 link: "https://www.lexfind.ch/fe/de/tol/22445"
-version_date: "2007-01-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -325,9 +325,11 @@ Der verurteilten Person zustehende Versicherungsleistungen für Behandlungen wer
 
 <sup>1</sup> Die Vollzugsanordnungen der Gerichte sind mit Rekurs gemäss Strafprozessordnung[^art_29-1] anfechtbar.
 
-<sup>2</sup> Die Anordnungen der Verwaltungsbehörden sind an die vorgesetzte Behörde weiterziehbar. Der Rekursentscheid ist endgültig, sofern nicht der Weiterzug an eine richterliche Behörde offen steht.
+<sup>2</sup> Anordnungen der Verwaltungsbehörden können gemäss dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^art_29-2] angefochten werden.[^art_29-3]
 
 [^art_29-1]: LS 321.
+[^art_29-2]: LS 175.2.
+[^art_29-3]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 
 ##### Aufsichtsbeschwerde
 
@@ -398,12 +400,14 @@ Wo das Bundesrecht den Vollzugsentscheid einer urteilenden Behörde verlangt, is
 
 <sup>1</sup> Entscheide im Vollzugsverfahren, die sich auf das Jugendstrafgesetz stützen, sind mit Rekurs gemäss Strafprozessordnung[^art_35-1] anfechtbar.
 
-<sup>2</sup> Andere Entscheide sind an die vorgesetzte Behörde weiterziehbar. Der Rekursentscheid ist endgültig, sofern nicht der Weiterzug an eine richterliche Behörde offen steht.
+<sup>2</sup> Andere Entscheide können gemäss dem Verwaltungsrechtspflegegesetz[^art_35-2] angefochten werden.[^art_35-3]
 
-<sup>3</sup> Gegen Entscheide der Jugendanwältin oder des Jugendanwaltes als urteilende Behörde ist die Einsprache nach § 384 Abs. 5 StPO[^art_35-2] zulässig.
+<sup>3</sup> Gegen Entscheide der Jugendanwältin oder des Jugendanwaltes als urteilende Behörde ist die Einsprache nach § 384 Abs. 5 StPO[^art_35-4] zulässig.
 
 [^art_35-1]: LS 321.
-[^art_35-2]: LS 321.
+[^art_35-2]: LS 175.2.
+[^art_35-3]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^art_35-4]: LS 321.
 
 ##### Strafvollzugskosten
 
@@ -415,7 +419,7 @@ Die Direktion entscheidet auf Antrag der Jugendanwaltschaft über den Beitrag vo
 
 ###### § 37. <a id="art-37"></a>
 
-Die Direktion erhebt auf Grund der Abklärungen und des Antrages der Jugendanwaltschaft von Verurteilten und ihren Eltern angemessene Ersatzleistungen. Versicherungsleistungen und Schulbeiträge, auf welche Verurteilte einen Rechtsanspruch haben, werden zur Kostendeckung verwendet.
+Die Direktion erhebt aufgrund der Abklärungen und des Antrages der Jugendanwaltschaft von Verurteilten und ihren Eltern angemessene Ersatzleistungen. Versicherungsleistungen und Schulbeiträge, auf welche Verurteilte einen Rechtsanspruch haben, werden zur Kostendeckung verwendet.
 
 ##### Vollzugsverordnung
 

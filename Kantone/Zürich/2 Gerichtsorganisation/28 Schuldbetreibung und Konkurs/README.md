@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [281](281%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG SchKG | 1999-07-01 | 1999-07-01 |
-| [281.1](281.1%20Verordnung%20%C3%BCber%20die%20Betreibungs-%20und%20Gemeindeammann%C3%A4mter%20%28VBG%29.md) | Verordnung über die Betreibungs- und Gemeindeammannämter | VBG | 1999-01-01 | 1999-01-01 |
+| [281](281%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG SchKG | 1999-07-01 | 2010-07-01 |
+| [281.1](281.1%20Verordnung%20%C3%BCber%20die%20Betreibungs-%20und%20Gemeindeammann%C3%A4mter%20%28VBG%29.md) | Verordnung über die Betreibungs- und Gemeindeammannämter | VBG | 1999-01-01 | 2010-07-01 |
 | [281.2](281.2%20Verordnung%20des%20Obergerichtes%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20der%20Konkurs%C3%A4mter%20%28Kantonale%20Konkursverordnung%29.md) | Verordnung des Obergerichtes über die Geschäftsführung der Konkursämter | Kantonale Konkursverordnung | 2004-07-01 | 2004-07-01 |
 | [281.41](281.41%20Stadtammannamts-%20und%20Betreibungskreise%20Winterthur%20%28Neueinteilung%29.md) | Stadtammannamts- und Betreibungskreise Winterthur (Neueinteilung) |  | 2006-07-01 | 2006-07-01 |
 | [281.51](281.51%20Verordnung%20des%20Obergerichts%20%C3%BCber%20den%20Wahlf%C3%A4higkeitsausweis%20f%C3%BCr%20Betreibungsbeamtinnen%E2%80%A6.md) | Verordnung des Obergerichts über den Wahlfähigkeitsausweis für Betreibungsbeamtinnen und Betreibungsbeamte |  | 2009-01-01 | 2009-01-01 |

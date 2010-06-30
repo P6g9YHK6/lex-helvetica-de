@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [922.1](922.1%20Kantonales%20Jagdgesetz%20%28JG%29.md) | Kantonales Jagdgesetz | JG | 2005-04-01 | 2007-01-01 |
+| [922.1](922.1%20Kantonales%20Jagdgesetz%20%28JG%29.md) | Kantonales Jagdgesetz | JG | 2005-04-01 | 2010-07-01 |
 | [922.11](922.11%20Kantonale%20Jagdverordnung%20%28JV%29.md) | Kantonale Jagdverordnung | JV | 2005-08-01 | 2006-05-15 |
 | [922.12](922.12%20Verf%C3%BCgung%20%C3%BCber%20die%20Jagd.md) | Verfügung über die Jagd |  | 2005-06-01 | 2005-06-01 |
 | [922.3](922.3%20Verordnung%20%C3%BCber%20die%20J%C3%A4gerpr%C3%BCfung.md) | Verordnung über die Jägerprüfung |  | 2003-10-01 | 2006-05-15 |

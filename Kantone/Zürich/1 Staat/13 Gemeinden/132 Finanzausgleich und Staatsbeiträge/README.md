@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [132.1](132.1%20Finanzausgleichsgesetz%20%28FAG%29.md) | Finanzausgleichsgesetz | FAG | 2005-01-01 | 2009-01-01 |
 | [132.11](132.11%20Finanzausgleichsverordnung%20%28FAV%29.md) | Finanzausgleichsverordnung | FAV | 2003-04-02 | 2003-04-02 |
-| [132.2](132.2%20Staatsbeitragsgesetz.md) | Staatsbeitragsgesetz |  | 2006-01-01 | 2009-08-17 |
+| [132.2](132.2%20Staatsbeitragsgesetz.md) | Staatsbeitragsgesetz |  | 2006-01-01 | 2010-07-01 |
 | [132.21](132.21%20Staatsbeitragsverordnung%20%28StBV%29.md) | Staatsbeitragsverordnung | StBV | 2006-01-01 | 2006-01-01 |

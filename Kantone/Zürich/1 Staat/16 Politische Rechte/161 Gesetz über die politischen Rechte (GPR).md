@@ -4,13 +4,13 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2010-01-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
 ---
 
-# Gesetz über die politischen Rechte
+# Gesetz über die politischen Rechte (GPR)<sup>23</sup>
 
 (vom 1. September 2003)[^preamble-1][^preamble-2]
 
@@ -1322,7 +1322,7 @@ c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
 <sup>2</sup> Die Direktion legt für jeden Wahlkreis einen Wahlkreis-Divisor und für jede Listengruppe einen Listengruppen-Divisor so fest, dass bei einem Vorgehen nach Abs. 1
 
-a. jeder Wahlkreis die ihm vom Kantonsrat zugewiesene Zahl von Sitzen erhält,
+a. jeder Wahlkreis die ihm vom Kantonsrat* zugewiesene Zahl von Sitzen erhält,
 
 b. jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl von Sitzen erhält.
 
@@ -1448,7 +1448,7 @@ Die kantonalen kirchlichen Körperschaften regeln die Unvereinbarkeit und die vo
 
 <sup>1</sup> Die Kirchenpflege ordnet die Bestätigungswahl an der Urne an, wenn
 
-a. sie beschlossen hat, den Stimmberechtigten die Nichtbestätigung von Pfarrerinnen und Pfarrern zu beantragen;
+a. sie beschlossen hat, den Stimmberechtigten die Nichtbestätigung von Pfarrerinnen und Pfarrern zu beantragen,
 
 b. Stimmberechtigte ein Begehren gemäss § 117 Abs. 3 gestellt haben, oder
 
@@ -1909,81 +1909,15 @@ Ist das Referendum nicht ergriffen worden oder nicht zustande gekommen, stellt d
 
 #### § 146. <a id="art-146"></a>
 
-<sup>1</sup> Der Schutz der politischen Rechte des kantonalen und kommunalen Rechts richtet sich nach den nachfolgenden Bestimmungen, ergänzend nach dem Verwaltungsrechtspflegegesetz[^art_146-1].
+<sup>1</sup> Der Schutz der politischen Rechte des kantonalen und kommunalen Rechts richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^art_146-1].<sup>23</sup>
 
-<sup>2</sup> Der Schutz der politischen Rechte des Bundes richtet sich nach Bundesrecht.
+<sup>2</sup> Der Schutz der politischen Rechte des Bundes richtet sich nach Bundesrecht. §§ 147–152.<sup>24</sup>
 
 [^art_146-1]: LS 175.2.
 
-### Stimmrechtsrekurs
+### Strafbestimmungen
 
-### a. Rekursgründe, Anfechtungsobjekt
-
-#### § 147. <a id="art-147"></a>
-
-<sup>1</sup> Mit Stimmrechtsrekurs kann die Verletzung der politischen Rechte oder von Vorschriften über ihre Ausübung gerügt werden.
-
-<sup>2</sup> Anfechtbar sind alle Handlungen und Unterlassungen von staatlichen Organen.
-
-### b. Legitimation
-
-#### § 148. <a id="art-148"></a>
-
-Zum Rekurs berechtigt sind
-
-a. die Stimmberechtigten des betreffenden Wahl- oder Abstimmungskreises und die Kandidierenden,
-
-b. Organisationen zur Wahrung ihrer eigenen Interessen oder, im Rahmen ihrer Zweckbestimmung, der Rechte ihrer Mitglieder,
-
-c. betroffene Gemeindebehörden.
-
-### c. Rechtsmittelzug
-
-#### § 149.<sup>18</sup> <a id="art-149"></a>
-
-<sup>1</sup> Bei Wahlen und Abstimmungen in der Gemeinde beziehungsweise der Kirchgemeinde ist der Bezirksrat beziehungsweise die nach der Kirchenordnung zuständige Stelle erste Rekursinstanz.
-
-<sup>2</sup> Bei Wahlen und Abstimmungen im Bezirk und im Kanton entscheidet
-
-a. der Kantonsrat gestützt auf einen Bericht und Antrag des Regierungsrates, wenn es um die Wahl des Kantonsrates geht,
-
-b. der Regierungsrat in den übrigen Fällen.
-
-### d. Frist
-
-#### § 150. <a id="art-150"></a>
-
-<sup>1</sup> Die Rekursfrist beträgt fünf Tage.
-
-<sup>2</sup> Der Fristenlauf beginnt am Tag nach der schriftlichen Mitteilung der Anordnung, ohne solche am Tag nach ihrer amtlichen Veröffentlichung und ohne solche am Tag nach der Kenntnisnahme der angefochtenen Handlung oder Unterlassung.
-
-<sup>3</sup> Der Fristenlauf beginnt in jedem Fall spätestens am Tag nach der Veröffentlichung des Ergebnisses einer Wahl oder Abstimmung.
-
-### e. Anordnungen der Rekursinstanz
-
-#### § 151. <a id="art-151"></a>
-
-<sup>1</sup> Die Rekursinstanz trifft die erforderlichen Anordnungen.
-
-<sup>2</sup> Bezieht sich der Rekurs auf eine Wahl oder Abstimmung und wird er vor dem Wahl- oder Abstimmungstag eingereicht, kommt ihm aufschiebende Wirkung nur dann zu, wenn dies von der Rekursinstanz auf Antrag oder von Amtes wegen so angeordnet wird.
-
-<sup>3</sup> Die Rekursinstanz kann Nachzählungen vornehmen oder vornehmen lassen.
-
-<sup>4</sup> Die Wiederholung einer Wahl oder Abstimmung wird nur dann angeordnet, wenn Gründe dafür bestehen, dass die Unregelmässigkeit den Ausgang der Wahl oder Abstimmung mit einer gewissen Wahrscheinlichkeit beeinflusst hat.
-
-### f. Kosten
-
-#### § 152. <a id="art-152"></a>
-
-<sup>1</sup> Es werden keine Verfahrenskosten erhoben. Ausgenommen sind rechtsmissbräuchlich erhobene Rekurse.
-
-<sup>2</sup> Die Entschädigung richtet sich nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^art_152-1].
-
-[^art_152-1]: LS 175.2.
-
-#### Strafbestimmungen
-
-##### § 153. <a id="art-153"></a>
+#### § 153. <a id="art-153"></a>
 
 Mit Busse bis zu 500 Franken wird bestraft,
 
@@ -2081,3 +2015,11 @@ g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .[^c_das_gesetz_betre
 <sup>21</sup> Fassung gemäss G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 
 <sup>22</sup> Aufgehoben durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+
+<sup>23</sup> Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+
+- 2010.
+
+<sup>24</sup> Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+
+- 2010.

@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.11](415.11%20Universit%C3%A4tsgesetz%20%28UniG%29.md) | Universitätsgesetz | UniG | 2006-01-01 | 2007-08-01 |
+| [415.11](415.11%20Universit%C3%A4tsgesetz%20%28UniG%29.md) | Universitätsgesetz | UniG | 2006-01-01 | 2010-07-01 |
 | [415.111](415.111%20Universit%C3%A4tsordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28UniO%29.md) | Universitätsordnung der Universität Zürich | UniO | 2006-01-01 | 2010-02-01 |
 | [415.111.1](415.111.1%20Organisationsreglement%20des%20Universit%C3%A4tsrats.md) | Organisationsreglement des Universitätsrats |  | 1998-10-19 | 1998-10-19 |
 | [415.111.41](415.111.41%20Reglement%20%C3%BCber%20die%20Benutzung%20von%20R%C3%A4umen%20und%20Aussenfl%C3%A4chen%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die Benutzung von Räumen und Aussenflächen der Universität Zürich |  | 2010-01-01 | 2010-01-01 |

@@ -4,7 +4,7 @@ nr: "522"
 title: "Zivilschutzgesetz"
 short: "ZSG"
 link: "https://www.lexfind.ch/fe/de/tol/22261"
-version_date: "2007-08-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 in_force_since: "1998-08-01"
 source_format: "pdf"
@@ -145,7 +145,7 @@ a. bei Katastrophen und in Notlagen,
 
 b. für Instandstellungsarbeiten,
 
-c. für Einsätze zu Gunsten der Gemeinschaft.
+c. für Einsätze zugunsten der Gemeinschaft.
 
 ### Zuteilung der Schutzdienstpflichtigen
 
@@ -285,7 +285,7 @@ g. den Unterhalt ihrer geschützten Anlagen sowie der öffentlichen Schutzräume
 
 <sup>2</sup> Der Kanton kann sich an den von den Gemeinden zu tragenden Kosten beteiligen.
 
-<sup>3</sup> Kanton und Gemeinden können für Instandstellungsarbeiten und Einsätze zu Gunsten der Gemeinschaft die Kosten dem Veranstalter bzw. dem Nutzniesser ganz oder teilweise auferlegen.
+<sup>3</sup> Kanton und Gemeinden können für Instandstellungsarbeiten und Einsätze zugunsten der Gemeinschaft die Kosten dem Veranstalter bzw. dem Nutzniesser ganz oder teilweise auferlegen.
 
 ### Gebühren
 
@@ -293,15 +293,18 @@ g. den Unterhalt ihrer geschützten Anlagen sowie der öffentlichen Schutzräume
 
 Der Kanton kann für Dienstleistungen und Kontrollen im Bereich des baulichen Zivilschutzes Gebühren erheben.
 
-## G. Schadenersatzansprüche und Strafverfolgung
+## G. Schadenersatz- und Rückgriffsansprüche; Strafverfolgung[^g_schadenersatz_und_rückgriffsansprüche_-1]
 
-### Schadenersatzansprüche
+[^g_schadenersatz_und_rückgriffsansprüche_-1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 
-#### § 23. <a id="art-23"></a>
+### Schadenersatz und Rückgriff
 
-Der Regierungsrat behandelt Schadenersatzansprüche im Sinne von Art. 60 ff. und Art. 66 f. BZG[^art_23-1].
+#### § 23.[^art_23-1] <a id="art-23"></a>
 
-[^art_23-1]: SR 520.1.
+Der Regierungsrat behandelt Schadenersatzansprüche und Rückgriffsforderungen im Sinne von Art. 67 Abs. 1 BZG[^art_23-2].
+
+[^art_23-1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^art_23-2]: SR 520.1.
 
 ### Strafverfolgung
 
