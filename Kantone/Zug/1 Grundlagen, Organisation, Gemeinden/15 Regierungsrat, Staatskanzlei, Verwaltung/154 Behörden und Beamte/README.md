@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -35,6 +35,7 @@
 | [154.26](154.26%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ausrichtung%20einer%20Teuerungszulage%20an%20das%20Staatspersonal.md) | Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal |  | 2006-01-01 | 2009-01-01 ([ZG 29/219](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/461/pdf_file)) |
 | [154.261](154.261%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ausrichtung%20einer%20Teuerungszulage%20an%20das%20Staatspersonal.md) | Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal |  | 2010-01-01 | 2010-01-01 |
 | [154.28](154.28%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20elektronischen%20Ger%C3%A4ten%20und%20elektronischen%20Kommunikationsmitteln%E2%80%A6.md) | Verordnung über die Benutzung von elektronischen Geräten und elektronischen Kommunikationsmitteln im Arbeitsverhältnis |  | 2003-05-24 | 2010-07-01 ([ZG 30/125](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/594/pdf_file)) |
+| [154.29](154.29%20Verordnung%20%C3%BCber%20die%20Nutzung%20von%20Mobil-%20und%20Festnetztelefonen%20%28Telefonnutzungsverordnung%2C%20TNV%29.md) | Verordnung über die Nutzung von Mobil- und Festnetztelefonen | Telefonnutzungsverordnung, TNV | 2010-07-01 | 2010-07-01 ([ZG 30/128](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/597/pdf_file)) |
 | [154.31](154.31%20Gesetz%20%C3%BCber%20die%20Zuger%20Pensionskasse%20%28Pensionskassengesetz%2C%20PKG%29.md) | Gesetz über die Zuger Pensionskasse | Pensionskassengesetz, PKG | 1998-04-01 | 2008-12-12 ([ZG 30/30](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/500/pdf_file)) |
 | [154.311](154.311%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Zuger%20Pensionskasse%20%28Pensionskassenverordnung%29.md) | Verordnung zum Gesetz über die Zuger Pensionskasse | Pensionskassenverordnung | 2008-01-01 | 2008-01-01 |
 | [154.51](154.51%20Kantonsratsbeschluss%20betreffend%20Gew%C3%A4hrleistung%20der%20Sicherheit%20der%20kantonalen%20Beh%C3%B6rden%E2%80%A6.md) | Kantonsratsbeschluss betreffend Gewährleistung der Sicherheit der kantonalen Behörden, der kantonalen Verwaltung und der Gerichte |  | 2003-06-28 | 2007-09-08 ([ZG 29/61](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/303/pdf_file)) |
