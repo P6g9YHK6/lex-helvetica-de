@@ -29,4 +29,4 @@
 | [487](487%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%2C%20Basel-Landschaft%20und%20Aargau%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau in Rheinschiffahrts- und Hafenangelegenheiten |  | 1997-01-01 | 1997-01-01 |
 | [487.11](487.11%20Verordnung%20%C3%BCber%20die%20Kleinschifffahrt.md) | Verordnung über die Kleinschifffahrt |  | 2005-04-01 | 2005-04-01 |
 | [487.2](487.2%20Verordnung%20%C3%BCber%20das%20Wasserskifahren%20unterhalb%20Rheinfelden.md) | Verordnung über das Wasserskifahren unterhalb Rheinfelden |  | 1977-10-01 | 1977-10-01 |
-| [489.11](489.11%20Verordnung%20%C3%BCber%20den%20Leitungskataster%20%28LKV%29.md) | Verordnung über den Leitungskataster | LKV | 1993-05-15 | 1993-05-15 |
+| [489.11](489.11%20Verordnung%20%C3%BCber%20den%20Leitungskataster%20%28LKV%29.md) | Verordnung über den Leitungskataster | LKV | 1993-05-15 | 2010-07-01 |
