@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [860.1](860.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2006-01-01 | 2010-01-01 |
 | [860.111](860.111%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2006-01-01 | 2010-01-01 |
 | [860.113](860.113%20Verordnung%20%C3%BCber%20die%20Angebote%20zur%20sozialen%20Integration%20%28ASIV%29.md) | Verordnung über die Angebote zur sozialen Integration | ASIV | 2005-08-01 | 2010-01-01 |
+| [860.611.1](860.611.1%20Direktionsverordnung%20%C3%BCber%20die%20Bemessung%20der%20Sozialhilfeleistungen%20f%C3%BCr%20Personen%20des%20Asylbereichs.md) | Direktionsverordnung über die Bemessung der Sozialhilfeleistungen für Personen des Asylbereichs |  | 2010-07-01 | 2010-07-01 |
