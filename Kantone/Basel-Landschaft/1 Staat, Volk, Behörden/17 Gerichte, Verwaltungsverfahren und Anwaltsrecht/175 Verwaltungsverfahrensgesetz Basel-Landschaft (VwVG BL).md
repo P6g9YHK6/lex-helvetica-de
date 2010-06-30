@@ -4,56 +4,25 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2008-08-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-# Erlasstitel Verwaltungsverfahrensgesetz (VwVG BL)
-
-SGS-Nr. 175
-
-GS-Nr. 29.677
-
-Erlassdatum 13. Juni 1988 (LRV 1986-119)
-
-In Kraft seit 1. Januar 1989
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 24.01.2008 | 36.682 | 01.08.2008 | LRV 2007-129 |
-| 16.11.2006 | 36.203 | 01.08.2007 | LRV 2005-052 |
-| 02.11.2006 | 36.5 | 01.01.2007 | LRV 2006-163 |
-| 10.06.2004 | 35.295 | 01.01.2005 | LRV 2004-001 |
-| 19.06.2003 | 34.1224 | 01.01.2004 | LRV 2003-084 |
-| 06.06.2002 | 34.666 | 01.08.2003 | LRV 2001-105 |
-| 07.02.2002 | 34.511 | 01.01.2003 | LRV 1999-182 |
-| 22.02.2001 | 34.186 | 01.04.2002 | LRV 2000-090 |
-| 08.01.1998 | 33.331 | 01.01.1999 | LRV 1993-308 |
-| 27.11.1997 | 33.96 | 01.07.1998 | LRV 1997-089 |
-| 12.06.1995 | 32.266 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
-| 16.12.1993 | 31.868 | 01.01.1995 | Landratsprotokoll nicht elektronisch |
-
 1
 
-## Verwaltungsverfahrensgesetz Basel-Landschaft (VwVG BL)[^verwaltungsverfahrensgesetz_basel_landsc-1]
+# Verwaltungsverfahrensgesetz Basel-Landschaft (VwVG BL)[^preamble-1]
 
-Vom 13. Juni 1988[^verwaltungsverfahrensgesetz_basel_landsc-2]
+Vom 13. Juni 1988[^preamble-2]
 
-GS 29.677
+GS 29.677 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 81 Absatz 1 Buchstabe c der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
-[^verwaltungsverfahrensgesetz_basel_landsc-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
-[^verwaltungsverfahrensgesetz_basel_landsc-2]: In der Volksabstimmung vom 25. September 1988 angenommen.
+[^preamble-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
+[^preamble-2]: In der Volksabstimmung vom 25. September 1988 angenommen.
 
 ## A. Geltungsbereich
 
@@ -217,9 +186,7 @@ e. Gutachten.
 
 <sup>1</sup> Die Behörden sind im Rahmen der Datenschutzvorschriften zur gegenseitigen Rechtshilfe (Herausgabe von Akten, Auskunfterteilung) verpflichtet.
 
-<sup>2</sup> In Verfahren betreffend Diskriminierungsstreitigkeiten dürfen der verfahrens- 5
-
-leitenden Behörde Personendaten von nicht am Verfahren beteiligten Arbeitnehmerinnen und Arbeitnehmern bekanntgegeben werden, soweit dies zum Beweis der Diskriminierung oder Nichtdiskriminierung erforderlich ist.[^art_10-1]
+<sup>2</sup> In Verfahren betreffend Diskriminierungsstreitigkeiten dürfen der verfahrensleitenden Behörde Personendaten von nicht am Verfahren beteiligten Arbeitnehmerinnen und Arbeitnehmern bekanntgegeben werden, soweit dies zum Beweis der Diskriminierung oder Nichtdiskriminierung erforderlich ist.[^art_10-1]
 
 [^art_10-1]: Fassung vom 27. November 1997 (GS 33.96), in Kraft seit 1. Juli 1998.
 
@@ -323,17 +290,19 @@ c. wenn sie in einem Verfahren mit zwei oder mehr Parteien, welches vor allem de
 
 <sup>5</sup> Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 dieses Gesetzes kostenlos bei:
 
-a. Beschwerden gegen Verfügungen der Sozialhilfebehörden gemäss § 39a des Gesetzes vom 21. Juni 2001[^art_20a-2] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG);
+a.[^art_20a-2] Beschwerden gegen Einspracheentscheide der Sozialhilfebehörden;
 
 b.[^art_20a-3] Beschwerden gegen Verfügungen der Anstellungsbehörden gemäss § 71 des Gesetzes vom 25. September 1997[^art_20a-4] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz);
 
 c. Beschwerden wegen Verletzung des Stimmrechts;
 
-d. Beschwerden gegen Erlasse und Entscheide der Gemeindeversammlung und des Einwohnerrates; 8
+d. Beschwerden gegen Erlasse und Entscheide der Gemeindeversammlung und des Einwohnerrates;
 
 e. Einsprachen gegen kommunale und kantonale Nutzungspläne gemäss §§ 13 Absatz 5 und 31 Absatz 3 des Raumplanungs- und Baugesetzes vom
 
 - 8. Januar 1998[^art_20a-5] (RBG);
+
+8
 
 f. Beschwerden gegen den Umlegungsperimeter gemäss § 59 Absatz 3 des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_20a-6] (RBG);
 
@@ -346,7 +315,7 @@ i. Beschwerden gegen Einsprachen gemäss § 29a Absatz 5 des Landwirtschaftsgese
 <sup>6</sup> Wenn nichts anderes bestimmt wird, haben mehrere Personen die ihnen gemeinsam auferlegten Verfahrenskosten zu gleichen Teilen und in solidarischer Haftung zu tragen.[^art_20a-10]
 
 [^art_20a-1]: Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
-[^art_20a-2]: GS 34.143, SGS 850
+[^art_20a-2]: Fassung vom 26. November 2009 (GS 37.64), in Kraft seit 1. Juli 2010.
 [^art_20a-3]: Berichtigung vom 16. November 2004 (GS 35.313), in Kraft seit 1. Januar 2005.
 [^art_20a-4]: GS 32.1008, SGS 150
 [^art_20a-5]: GS 33.289, SGS 400
@@ -376,13 +345,11 @@ a. die ganz oder teilweise obsiegende Beschwerde führende bzw. Einsprache erheb
 
 b. andere Parteien, die mit ihrem Anliegen ganz oder teilweise durchdringen.
 
-<sup>3</sup> Der Kanton hat in keinem Fall Anspruch auf eine Parteientschädigung. Gemeinden und andere Träger öffentlicher Aufgaben haben Anspruch auf eine 9
+<sup>3</sup> Der Kanton hat in keinem Fall Anspruch auf eine Parteientschädigung. Gemeinden und andere Träger öffentlicher Aufgaben haben Anspruch auf eine Parteientschädigung, sofern der Beizug einer Anwältin bzw. eines Anwalts gerechtfertigt war.
 
-Parteientschädigung, sofern der Beizug einer Anwältin bzw. eines Anwalts gerechtfertigt war.
+<sup>4</sup> Parteientschädigungen werden nur für den Beizug einer Anwältin oder eines Anwalts zugesprochen. 9
 
-<sup>4</sup> Parteientschädigungen werden nur für den Beizug einer Anwältin oder eines Anwalts zugesprochen.
-
-<sup>5</sup> Der Anspruch auf Parteientschädigung entfällt, wenn die Partei die Fehlerhaftigkeit der angefochtenen Verfügung durch eine Verletzung ihrer gesetzlichen Mitwirkungspflicht mitverursacht hat oder der Beizug einer Anwältin oder eines Anwalts offensichtlich unbegründet war.
+Der Anspruch auf Parteientschädigung entfällt, wenn die Partei die Fehlerhaftigkeit der angefochtenen Verfügung durch eine Verletzung ihrer gesetzlichen Mitwirkungspflicht mitverursacht hat oder der Beizug einer Anwältin oder eines Anwalts offensichtlich unbegründet war.
 
 <sup>6</sup> Die Parteientschädigung geht zu Lasten des Gemeinwesens, dem die Vorinstanz angehört. Sie kann ganz oder teilweise der unterliegenden Gegenpartei auferlegt werden, sofern diese das Verfahren durch eigene Begehren eingeleitet oder darin selbständige Begehren gestellt hat.
 
@@ -816,11 +783,13 @@ Das kantonale Einführungsgesetz vom 9. Oktober 1952[^art_54-1] zum Bundesgesetz
 
 ### § 56 Änderung des Fischereigesetzes <a id="art-56"></a>
 
-<sup>13</sup> Das Fischereigesetz vom 24. Juni 1981 wird wie folgt geändert: ...[^art_56-1] 19
+<sup>13</sup> Das Fischereigesetz vom 24. Juni 1981 wird wie folgt geändert: ...[^art_56-1]
 
 [^art_56-1]: GS 29.696
 
 ### § 57 Änderung des Schulgesetzes <a id="art-57"></a>
+
+19
 
 Das Schulgesetz vom 26. April 1979[^art_57-1] wird wie folgt geändert: ...[^art_57-2]
 
@@ -871,16 +840,14 @@ Das Gesetz vom 21. Mai 1953[^art_63-1] über die Beitragsleistung an einfache Wo
 
 ### § 64 Änderung des Gesetzes über Wohnbausanierungen <a id="art-64"></a>
 
-Das Gesetz vom 21. Mai 1953[^art_64-1] über die Beitragsleistungen an Umbauten und Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und 20
-
-Sanierungsaktion) wird wie folgt geändert: ...[^art_64-2]
+Das Gesetz vom 21. Mai 1953[^art_64-1] über die Beitragsleistungen an Umbauten und Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und Sanierungsaktion) wird wie folgt geändert: ...[^art_64-2] 20
 
 [^art_64-1]: GS 20.620, SGS 843
 [^art_64-2]: GS 29.700
 
 ### § 65 Änderung des Gesetzes über Mietzinsbeiträge <a id="art-65"></a>
 
-<sup>2</sup> Das Gesetz vom 9. Dezember 1963 über die Ausrichtung von Mietzinsbeiträgen an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen wird wie folgt geändert: ...[^art_65-1]
+<sup>1</sup> Das Gesetz vom 9. Dezember 1963 über die Ausrichtung von Mietzinsbeiträgen an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen wird wie folgt geändert: ...[^art_65-1]
 
 [^art_65-1]: GS 29.700
 
@@ -907,9 +874,10 @@ Das Gesetz vom 6. September 1982[^art_68-1] über die Viehversicherung und die T
 
 ### § 69 Änderung des kantonalen Berufsbildungsgesetzes <a id="art-69"></a>
 
-<sup>10</sup> Das Gesetz vom 10. Juni 1985 über die Berufsbildung wird wie folgt geändert: ...[^art_69-1]
+Das Gesetz vom 10. Juni 1985[^art_69-1] über die Berufsbildung wird wie folgt geändert: ...[^art_69-2]
 
-[^art_69-1]: GS 29.701
+[^art_69-1]: GS 29.124, SGS 681
+[^art_69-2]: GS 29.701
 
 ### § 70 Änderung des Abwasserbeseitigungsgesetzes <a id="art-70"></a>
 
@@ -920,12 +888,14 @@ Das Gesetz vom 22. April 1971[^art_70-1] über die Abwasserbeseitigung wird wie 
 
 ### § 71 Änderung des Abfallgesetzes <a id="art-71"></a>
 
-Das Gesetz vom 5. Dezember 1974[^art_71-1] über die Verwertung und Beseitigung von Abfällen (Abfallgesetz) wird wie folgt geändert: ...[^art_71-2] 21
+Das Gesetz vom 5. Dezember 1974[^art_71-1] über die Verwertung und Beseitigung von Abfällen (Abfallgesetz) wird wie folgt geändert: ...[^art_71-2]
 
 [^art_71-1]: GS 25.771, SGS 784
 [^art_71-2]: GS 29.701
 
 ### § 72 Änderung des Ladenschlussgesetzes <a id="art-72"></a>
+
+21
 
 Das Ladenschlussgesetz vom 6. September 1976[^art_72-1] wird wie folgt geändert: ...[^art_72-2]
 
@@ -947,9 +917,43 @@ Das Gesetz vom 28. April 1958[^art_74-1] über das Verwaltungsverfahren wird auf
 
 ### § 75 Inkrafttreten <a id="art-75"></a>
 
-Der Regierungsrat beschliesst das Inkrafttreten[^art_75-1] dieses Gesetzes.
+Der Regierungsrat beschliesst das Inkrafttreten[^art_75-1] dieses Gesetzes. 22
 
 [^art_75-1]: Vom Regierungsrat am 4. Oktober 1988 auf den 1. Januar 1989 in Kraft gesetzt.
+
+## Vademekum
+
+## Erlasstitel Verwaltungsverfahrensgesetz (VwVG BL)
+
+SGS-Nr. 175
+
+GS-Nr. 29.677
+
+Erlassdatum 13. Juni 1988 (LRV 1986-119)
+
+In Kraft seit 1. Januar 1989
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 26.11.2009 | 37.62 | 01.07.2010 | mit Sozialhilfegesetz |
+| 24.01.2008 | 36.682 | 01.08.2008 | LRV 2007-129 |
+| 16.11.2006 | 36.203 | 01.08.2007 | LRV 2005-052 |
+| 02.11.2006 | 36.5 | 01.01.2007 | LRV 2006-163 |
+| 10.06.2004 | 35.295 | 01.01.2005 | LRV 2004-001 |
+| 19.06.2003 | 34.1224 | 01.01.2004 | LRV 2003-084 |
+| 06.06.2002 | 34.666 | 01.08.2003 | LRV 2001-105 |
+| 07.02.2002 | 34.511 | 01.01.2003 | LRV 1999-182 |
+| 22.02.2001 | 34.186 | 01.04.2002 | LRV 2000-090 |
+| 08.01.1998 | 33.331 | 01.01.1999 | LRV 1993-308 |
+| 27.11.1997 | 33.96 | 01.07.1998 | LRV 1997-089 |
+| 12.06.1995 | 32.266 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
+| 16.12.1993 | 31.868 | 01.01.1995 | Landratsprotokoll nicht elektronisch |
 
 <sup>3</sup> GS 29.276, SGS 100
 
@@ -959,6 +963,4 @@ Der Regierungsrat beschliesst das Inkrafttreten[^art_75-1] dieses Gesetzes.
 
 <sup>13</sup> GS 27.753, SGS 530
 
-<sup>2</sup> GS 22.627, SGS 844
-
-<sup>10</sup> GS 29.124, SGS 681
+<sup>1</sup> GS 22.627, SGS 844

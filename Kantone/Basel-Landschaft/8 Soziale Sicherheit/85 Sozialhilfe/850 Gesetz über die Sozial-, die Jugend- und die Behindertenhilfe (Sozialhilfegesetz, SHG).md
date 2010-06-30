@@ -4,48 +4,18 @@ nr: "850"
 title: "Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe"
 short: "Sozialhilfegesetz, SHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/850"
-version_date: "2010-01-01"
+version_date: "2010-07-01"
 type: "Gesetz"
 adopted: "2001-06-21"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Erlasstitel Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG)
-
-SGS-Nr. 850
-
-GS-Nr. 34.143
-
-Erlassdatum 21. Juni 2001 (LRV 2000-092)
-
-In Kraft seit 1. Januar 2002
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 25.06.2009 | 36.1180 | 01.01.2010 | Mit Finanzhaushaltsgesetz |
-| 21.02.2008 | 36.690 | 01.09.2008 | LRV 2007-274 |
-| 21.06.2007 | 36.271 | 01.01.2008 | LRV 2007-021 |
-| 02.11.2006 | 36.9 | 01.01.2007 | LRV 2006-163 |
-| 22.06.2006 | 35.969 | 01.01.2007 |
-| 26.01.2006 | 35.1013 | 01.01.2007 |
-| 23.06.2005 | 35.688 | 01.01.2006 | LRV 2005-076 |
-| 10.06.2004 | 35.304 | 01.01.2005 | LRV 2004-001 |
-| 05.06.2003 | 34.1130 | 01.08.2003 | LRV 2002-223 |
-
-1
-
-## Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG)
+# Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG)
 
 Vom 21. Juni 2001
 
-GS 34.0143
+GS 34.0143 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, § 105 und § 107 Absatz 2 der Kantonsverfassung vom 17. Mai 1984 , beschliesst:
 
@@ -63,11 +33,13 @@ a. die Beratung, die materielle Unterstützung und die Eingliederung bedürftige
 
 b. die Unterstützung von alkohol- oder drogenkranken Personen bei Therapien;
 
-c. die Bevorschussung und das Inkasso von Unterhaltsbeiträgen;
+c.[^art_1-1] die Bevorschussung und die Vollstreckungshilfe für Unterhaltsbeiträge;
 
 d. die Aufsicht über Heime;
 
 e. die Hilfe an Kinder und Jugendliche sowie an behinderte Erwachsene.
+
+[^art_1-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 #### § 2 Aufgaben <a id="art-2"></a>
 
@@ -89,6 +61,16 @@ e. die Hilfe an Kinder und Jugendliche sowie an behinderte Erwachsene.
 
 [^art_3-1]: GS 24.293, SGS 180
 
+### 3
+
+#### § 3a[^art_3a-1] Definitionen <a id="art-3a"></a>
+
+<sup>1</sup> Die Niederlassung richtet sich nach dem Registerharmonisierungsgesetz .
+
+<sup>2</sup> Weilen im Sinne dieses Gesetzes ist die aktuelle Anwesenheit.
+
+[^art_3a-1]: Ergänzung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+
 ## B. Unterstützung bedürftiger Personen
 
 ### § 4 Anspruch auf Hilfe <a id="art-4"></a>
@@ -106,6 +88,10 @@ I. Materielle Unterstützungen
 <sup>1</sup> Unterstützungen werden gewährt, wenn die zumutbare Selbsthilfe, die Leistungen der Unterhalts- und Unterstützungspflichtigen sowie die gesetzlichen, vertraglichen und sonstigen Leistungen Dritter nicht ausreichen oder nicht rechtzeitig erhältlich sind.
 
 <sup>2</sup> Die Unterstützungspflicht der Verwandten wird bei Verwandten in auf- und absteigender Linie berücksichtigt, die sich in günstigen Verhältnissen befinden und für die die Unterstützung nicht unbillig ist.
+
+<sup>3</sup> Als sonstige Leistung Dritter gilt insbesondere der Beistand der anderen Person in einer gefestigten Lebensgemeinschaft. Eine Lebensgemeinschaft gilt dann als gefestigt, wenn sie seit mindestens zwei Jahren besteht oder wenn ihr eines oder mehrere Kinder entsprungen sind.[^art_5-1] 3
+
+[^art_5-1]: Ergänzung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 6 Umfang <a id="art-6"></a>
 
@@ -125,11 +111,13 @@ I. Materielle Unterstützungen
 
 <sup>3</sup> Der Regierungsrat legt freie Einkünfte sowie freie Vermögensbeträge fest.
 
-### § 8 Entgelte bei Lebens- und Wohngemeinschaften <a id="art-8"></a>
+### § 8[^art_8-1] Entgelte bei Gemeinschaften <a id="art-8"></a>
 
-Werden Personen unterstützt, die mit nicht-unterstützten Personen in faktischer Lebensgemeinschaft oder in Wohngemeinschaft leben und für diese Haushalts- und Betreuungsarbeit leisten, wird für diese Arbeit ein angemessenes Entgelt angerechnet.[^art_8-1]
+<sup>1</sup> Werden Personen unterstützt, die mit nicht-unterstützten Personen in nichtgefestigter Lebensgemeinschaft oder in Wohngemeinschaft leben und für diese Haushalts- oder Betreuungsarbeit leisten, wird für diese Arbeit ein angemessenes Entgelt angerechnet.
 
-[^art_8-1]: Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
+<sup>2</sup> Bei den Lebensgemeinschaften gemäss Absatz 1 besteht die Vermutung, dass die unterstützte Person Haushalts- oder Betreuungsarbeit leistet.
+
+[^art_8-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 9 Ausrichtung <a id="art-9"></a>
 
@@ -141,7 +129,7 @@ Werden Personen unterstützt, die mit nicht-unterstützten Personen in faktische
 
 <sup>1</sup> Unterstützungen dürfen weder abgetreten, verpfändet, gepfändet, noch mit Steuer- oder anderen Forderungen der Gemeinwesen verrechnet werden.
 
-<sup>2</sup> Jede Abtretung oder Verpfändung ist nichtig.
+<sup>2</sup> Jede Abtretung oder Verpfändung ist nichtig. 4
 
 ### § 11 Pflichten der unterstützten Person <a id="art-11"></a>
 
@@ -155,7 +143,9 @@ b. alle ihr möglicherweise zustehenden gesetzlichen oder vertraglichen Ansprüc
 
 c. Forderungen bis zum Umfang der Unterstützung dem unterstützenden Gemeinwesen abzutreten oder im Falle unabtretbarer Forderungen die Schuldnerin oder den Schuldner zur Auszahlung an dieses zu ermächtigen;
 
-d. sich um den Erhalt der Arbeitsstelle zu bemühen; e. sich um eine Erwerbstätigkeit zu bemühen sowie eine angebotene Arbeitsstelle anzu-nehmen, sofern nicht schwerwiegende Gründe entgegenstehen;
+d. sich um den Erhalt der Arbeitsstelle zu bemühen;
+
+e. sich um eine Erwerbstätigkeit zu bemühen sowie eine angebotene Arbeitsstelle anzu-nehmen, sofern nicht schwerwiegende Gründe entgegenstehen;
 
 f. ihre Einkünfte sowie die ausgerichtete Unterstützung bestimmungsgemäss zu verwenden;
 
@@ -175,7 +165,7 @@ II. Rückerstattung
 
 <sup>1</sup> Die unterstützte Person ist verpflichtet, bezogene Unterstützungen in dem Umfang zurückzuerstatten, als es ihre wirtschaftlichen Verhältnisse insbesondere aufgrund von Erbschaft, Schenkung oder erheblichen Einkünften erlauben und die Rückerstattung nicht unbillig ist.
 
-<sup>2</sup> Unterstützungen an Kinder bis zum vollendeten 20. Altersjahr, die diese aufgrund eigenen Rechts erhalten haben, unterliegen der Rückerstattungspflicht gemäss Absatz 1 nicht.
+<sup>2</sup> Unterstützungen an Kinder bis zum vollendeten 20. Altersjahr, die diese aufgrund eigenen Rechts erhalten haben, unterliegen der Rückerstattungspflicht gemäss Absatz 1 nicht. 5
 
 ### § 14 Rückerstattungsschuld <a id="art-14"></a>
 
@@ -189,9 +179,9 @@ III. Überbrückungshilfen
 
 ### § 15 Gewährung von Überbrückungshilfen <a id="art-15"></a>
 
-<sup>1</sup> An Personen, die sich in einer finanziellen Notlage befinden, können rückzahlungspflichtige Überbrückungshilfen gewährt werden, sofern innerhalb eines Jahres das Ende der Notlage sowie die Rückzahlung absehbar sind. 5
+<sup>1</sup> An Personen, die sich in einer finanziellen Notlage befinden, können rückzahlungspflichtige Überbrückungshilfen gewährt werden, sofern innerhalb eines Jahres das Ende der Notlage sowie die Rückzahlung absehbar sind.
 
-Erweist sich das Ende der Notlage und die Rückzahlung nicht als absehbar wie angenommen, ist die Überbrückungshilfe in eine Unterstützung umzuwandeln.
+<sup>2</sup> Erweist sich das Ende der Notlage und die Rückzahlung nicht als absehbar wie angenommen, ist die Überbrückungshilfe in eine Unterstützung umzuwandeln.
 
 ## C. Eingliederung unterstützungsberechtigter Personen
 
@@ -213,7 +203,9 @@ Erweist sich das Ende der Notlage und die Rückzahlung nicht als absehbar wie an
 
 ### § 18 Vertrag <a id="art-18"></a>
 
-<sup>1</sup> Über die Nutzung eines Angebots schliessen die Gemeinde und die unterstützungsberechtigte Person einen öffentlich-rechtlichen Vertrag. Dieser umschreibt Leistung, Gegenleistung und Dauer.
+<sup>1</sup> Über die Nutzung eines Angebots schliessen die Gemeinde und die unterstüt- 6
+
+zungsberechtigte Person einen öffentlich-rechtlichen Vertrag. Dieser umschreibt Leistung, Gegenleistung und Dauer.
 
 <sup>2</sup> Bei schwerer Vertragsverletzung sowie aus wichtigen Gründen kann der Vertrag mit sofortiger Wirkung gekündigt werden.
 
@@ -223,7 +215,7 @@ Erweist sich das Ende der Notlage und die Rückzahlung nicht als absehbar wie an
 
 <sup>2</sup> Die Höhe des Lohnkostenbeitrags darf marktwirtschaftlich nicht übermässig verzerrend und muss sozialpartnerschaftlich verträglich sein. Vor Ausrichtung eines Lohnkostenbeitrags ist die Stellungnahme der Sozialpartner einzuholen.
 
-<sup>3</sup> Der Lohnkostenbeitrag ist mindestens einmal jährlich zu überprüfen und gegebenenfalls anzupassen. 6
+<sup>3</sup> Der Lohnkostenbeitrag ist mindestens einmal jährlich zu überprüfen und gegebenenfalls anzupassen.
 
 [^art_19-1]: Fassung vom 22. Juni 2006 (GS 35.969), in Kraft seit 1. Januar 2007.
 
@@ -239,31 +231,40 @@ Erweist sich das Ende der Notlage und die Rückzahlung nicht als absehbar wie an
 
 Der Kanton gewährt bedürftigen Personen materielle Unterstützungen für stationäre, freiwillige oder vormundschaftsrechtlich angeordnete Drogentherapien. Die Therapien müssen die Abstinenz und die Rehabilitation zum Ziel haben.
 
-## E. Bevorschussung und Inkasso von Unterhaltsbeiträgen
+## E.[^e_2_bevorschussung_und_vollstreckungshil-1] Bevorschussung und Vollstreckungshilfe für Unterhaltsbeiträge
 
 I. Bevorschussung
+
+[^e_2_bevorschussung_und_vollstreckungshil-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 22 Unterhaltsbeiträge für Kinder <a id="art-22"></a>
 
 <sup>1</sup> Der Kanton bevorschusst Kindern die vormundschaftlich genehmigten oder gerichtlich verfügten Unterhaltsbeiträge, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.
 
-<sup>2</sup> Die Bevorschussung gilt für die im Kanton niedergelassenen Kinder. Sie gilt nicht für die niedergelassenen Kinder ausländischer Staatsangehörigkeit, deren Unterhaltspflichtige sich im Ausland befinden.
+<sup>2</sup> Die Bevorschussung gilt für die im Kanton niedergelassenen Kinder. Sie gilt 7
+
+nicht für dieniedergelassenen Kinder ausländischer Staatsangehörigkeit, deren Unterhaltspflichtige sich im Ausland befinden oder unbekannten Aufenthalts sind.[^art_22-1]
 
 <sup>3</sup> Sie erfolgt längstens bis zum vollendeten 20. Altersjahr.
+
+[^art_22-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 23 Einschränkungen <a id="art-23"></a>
 
 <sup>1</sup> Die Unterhaltsbeiträge werden nur bis zur Höhe der maximalen vollständigen AHV-Waisen-rente bevorschusst.
 
-<sup>2</sup> Erzielt das Kind Einkünfte oder hat es erhebliches Vermögen, wird die Bevorschussung entsprechend herabgesetzt.
+<sup>2</sup> Erzielt das Kind Einkünfte, wird die Bevorschussung entsprechend herabgesetzt.[^art_23-1]
 
-<sup>3</sup> [^art_23-1] Keine Bevorschussung von Unterhaltsbeiträgen für Kinder erfolgt, wenn sich der nicht-unterhaltspflichtige Elternteil in guten wirtschaftlichen Verhältnissen befindet. Der Regierungsrat legt die Abgrenzung fest und berücksichtigt dabei:
+<sup>3</sup> [^art_23-2] Keine Bevorschussung von Unterhaltsbeiträgen für Kinder erfolgt, wenn sich der nicht-unterhaltspflichtige Elternteil in guten wirtschaftlichen Verhältnissen befindet. Der Regierungsrat legt die Abgrenzungen fest und stuft sie ab nach:
 
-a. im Falle einer Ehe oder einer eingetragenen Partnerschaft die Beistandspflicht des Ehegatten bzw. des Partners oder der Partnerin gegenüber dem nicht-unterhaltspflichtigen Elternteil für dessen Kinder,
+a. ungetrennter Ehe, ungetrennter eingetragener Partnerschaft und gefestigter Lebensgemeinschaft;
 
-b. im Falle einer faktischen Lebensgemeinschaft ein angemessenes Entgelt an den nicht-unterhaltspflichtigen Elternteil für dessen Haushalts- und Betreuungsarbeit. 7
+b. nicht-gefestigter Lebensgemeinschaft mit Haushalts- oder Betreuungsarbeit gemäss § 8;
 
-[^art_23-1]: Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
+c. alleinstehender Person.
+
+[^art_23-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^art_23-2]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 24 Nachträglichkeit, Gebührenersatz <a id="art-24"></a>
 
@@ -271,25 +272,37 @@ b. im Falle einer faktischen Lebensgemeinschaft ein angemessenes Entgelt an den 
 
 <sup>2</sup> Die Unterhaltspflichtigen sind für die Vollstreckungsgebühren ersatzpflichtig.
 
-II. Inkasso
+II.[^art_24-1] Vollstreckungshilfe
+
+[^art_24-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 25 Unterhaltsansprüche von Kindern, Ehegatten, eingetragenen Partnern und Partnerinnen[^art_25-1] <a id="art-25"></a>
 
-<sup>1</sup> Der Kanton hilft Kindern mit zivilrechtlichem Wohnsitz im Kanton bei der Vollstreckung der vormundschaftlich genehmigten oder gerichtlich verfügten Unterhaltsbeiträge, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.
+<sup>1</sup> Der Kanton hilft Kindern mit Niederlassung[^art_25-2] im Kanton bei der Vollstreckung der vormundschaftlich genehmigten oder gerichtlich verfügten Unterhaltsbeiträge, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.
 
-<sup>2</sup> Er hilft geschiedenen oder getrennten Ehegatten mit zivilrechtlichem Wohnsitz im Kanton bei der Vollstreckung der gerichtlich verfügten Unterhaltsansprüche, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.
+<sup>2</sup> Er hilft geschiedenen oder getrennten Ehegatten mit Niederlassung[^art_25-3] im Kanton bei der Vollstreckung der gerichtlich verfügten Unterhaltsansprüche, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.
 
-<sup>2bis</sup> Absatz 2 gilt auch für Personen in aufgelöster eingetragener Partnerschaft sowie für Partner und Partnerinnen in eingetragener Partnerschaft, deren Getrenntleben gerichtlich geregelt ist.[^art_25-2]
+<sup>2bis</sup> Absatz 2 gilt auch für Personen in aufgelöster eingetragener Partnerschaft sowie für Partner und Partnerinnen in eingetragener Partnerschaft, deren Ge- 8
 
-<sup>3</sup> Die Unterhaltspflichtigen sowie die unterhaltsberechtigten Ehegatten oder Partner oder Partnerinnen in guten wirtschaftlichen Verhältnissen sind für die Vollstreckungsgebühren ersatzpflichtig.[^art_25-3]
+trenntleben gerichtlich geregelt ist.[^art_25-4]
 
-<sup>4</sup> Unterhaltsberechtigte Ehegatten und Partner und Partnerinnen in guten wirtschaftlichen Verhältnissen entrichten im Falle einer erfolgreichen Vollstreckung eine Gebühr für die kantonale Hilfe bei der Vollstreckung ihrer Unterhaltsansprüche (kurz: Inkassogebühr[^art_25-4]. Die Inkassogebühr beträgt höchstens 1'000 Fr.[^art_25-5]
+<sup>3</sup> Die Unterhaltspflichtigen sowie die unterhaltsberechtigten Ehegatten oder Partner oder Partnerinnen in guten wirtschaftlichen Verhältnissen sind für die Vollstreckungsgebühren ersatzpflichtig.[^art_25-5]
+
+<sup>4</sup> Unterhaltsberechtigte Ehegatten und Partner und Partnerinnen in guten wirtschaftlichen Verhältnissen entrichten im Falle einer erfolgreichen Vollstreckung eine Gebühr für die kantonale Hilfe bei der Vollstreckung ihrer Unterhaltsansprüche (kurz: Inkassogebühr[^art_25-6]. Die Inkassogebühr beträgt höchstens 1'000 Fr.[^art_25-7]
 
 [^art_25-1]: Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
-[^art_25-2]: Ergänzung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
-[^art_25-3]: Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
-[^art_25-4]: Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
-[^art_25-5]: Ergänzung vom 23. Juni 2005 (GS 35.688), in Kraft seit 1. Januar 2006.
+[^art_25-2]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^art_25-3]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^art_25-4]: Ergänzung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
+[^art_25-5]: Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
+[^art_25-6]: Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
+[^art_25-7]: Ergänzung vom 23. Juni 2005 (GS 35.688), in Kraft seit 1. Januar 2006.
+
+### § 25a[^art_25a-1] Beschränkung bei der Inkassohilfe <a id="art-25a"></a>
+
+Für fällig gewordene Unterhaltsbeiträge wird die Inkassohilfe nur gewährt, wenn sich die Unterhaltsberechtigten oder deren Vertretung bereits ernsthaft um die Zahlung bemüht haben oder ihnen dies nicht zumutbar gewesen ist.
+
+[^art_25a-1]: Ergänzung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ## F. Heime
 
@@ -299,9 +312,9 @@ II. Inkasso
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn das Heim die fachlichen, betrieblichen und baulichen Anforderungen erfüllt.
 
-<sup>3</sup> Als bewilligungspflichtiges Heim für Kinder oder Jugendliche gilt jede Institution oder Abteilung davon, die regelmässig Minderjährigen Erziehung, Pflege oder Betreuung tags- oder nachtsüber gewährt. 8
+<sup>3</sup> Als bewilligungspflichtiges Heim für Kinder oder Jugendliche gilt jede Institution oder Abteilung davon, die regelmässig Minderjährigen Erziehung, Pflege oder Betreuung tags- oder nachtsüber gewährt.
 
-Als bewilligungspflichtiges Heim für Erwachsene gilt jede privatrechtliche Institution oder Abteilung davon, die regelmässig Erwachsenen Pflege oder Betreuung tags- oder nachtsüber gewährt.
+<sup>4</sup> Als bewilligungspflichtiges Heim für Erwachsene gilt jede privatrechtliche Institution oder Abteilung davon, die regelmässig Erwachsenen Pflege oder Betreuung tags- oder nachtsüber gewährt.
 
 <sup>5</sup> Für die Alters- und Pflegeheime gelten die speziellen Regelungen.
 
@@ -313,7 +326,9 @@ Heime, Pflegefamilien und Einrichtungen[^g_jugend_und_behindertenhilfe-1] I.
 
 ### § 27 Kinder und Jugendliche, behinderte Erwachsene <a id="art-27"></a>
 
-<sup>1</sup> Der Kanton sorgt dafür, dass die nötigen Wohnheime für Kinder und Jugendliche zur Verfügung stehen.
+<sup>1</sup> Der Kanton sorgt dafür, dass die nötigen Wohnheime für Kinder und Jugendli- 9
+
+che zur Verfügung stehen.
 
 <sup>1bis</sup> Er bietet bei der Aufnahme von Kindern und Jugendlichen in Pflegefamilien Beratung sowie Aus- und Weiterbildung an. Er kann diese Aufgabe Privaten übertragen sowie Beiträge an Einrichtungen für Pflegefamilien ausrichten.[^art_27-1]
 
@@ -336,21 +351,27 @@ b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in aner
 
 <sup>2</sup> Beiträge werden gewährt, wenn die Unterbringung fachlich indiziert oder jugendstrafrechtlich oder vormundschaftsrechtlich angeordnet ist und das Kind oder der Jugendliche zivilrechtlichen Wohnsitz im Kanton hat.
 
-<sup>3</sup> Beiträge werden bis zur Erreichung der Mündigkeit gewährt. Bei wichtigen Gründen können sie darüber hinaus gewährt werden, sofern der Aufenthalt während der Unmündigkeit begonnen hat. 9
+<sup>3</sup> Beiträge werden bis zur Erreichung der Mündigkeit gewährt. Bei wichtigen Gründen können sie darüber hinaus gewährt werden, sofern der Aufenthalt während der Unmündigkeit begonnen hat.
 
 [^art_28-1]: Fassung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1. Januar 2007.
 
 ### § 28a[^art_28a-1] Kostenbeteiligung <a id="art-28a"></a>
 
-<sup>1</sup> Die Unterhaltspflichtigen sowie die mündigen Jugendlichen haben sich nach Massgabe ihrer finanziellen Leistungskraft sowie mit zweckgerichteten Sozialversicherungsleistungen an den Beiträgen gemäss § 28 zu beteiligen.
+<sup>1</sup> Die Unterhaltspflichtigen haben sich nach Massgabe ihrer finanziellen Leistungskraft sowie mit zweckgerichteten Sozialversicherungsleistungen an den Beiträgen gemäss § 28 zu beteiligen.[^art_28a-2]
+
+<sup>1bis</sup> Die Beteiligungspflicht gemäss Absatz 1 gilt auch für unmündige Jugendliche, die ein eigenes Einkommen erzielen oder die Unterhaltsbeiträge oder Verwandtenunterstützung erhalten, sowie für mündige Jugendliche.[^art_28a-3]
 
 <sup>2</sup> Der Regierungsrat legt eine obere Beteiligungsgrenze fest.
 
 [^art_28a-1]: Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1. Januar 2007.
+[^art_28a-2]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^art_28a-3]: Ergänzung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 29 Behindertenhilfe <a id="art-29"></a>
 
-<sup>1</sup> Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und Betreuungskosten in anerkannten Heimen, sofern sie keine oder reduzierte Ergänzungsleistungen erhalten und ihre finanzielle Leistungskraft nicht ausreicht.[^art_29-1]
+10
+
+Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und Betreuungskosten in anerkannten Heimen, sofern sie keine oder reduzierte Ergänzungsleistungen erhalten und ihre finanzielle Leistungskraft nicht ausreicht.[^art_29-1]
 
 <sup>1</sup> <sup>bis</sup>  Er kann die Beiträge, die er wegen eines Einkünfte- oder Vermögenswerteverzichts auszurichten hat, bei den Begünstigten zurückfordern. Der zulässige Umfang der Rückforderung nimmt in demjenigen Mass ab, wie die Bundesgesetzgebung über die Ergänzungsleistungen die Abnahme der Anrechnung von verzichteten Einkünften und Vermögenswerten regelt.[^art_29-2]
 
@@ -360,9 +381,9 @@ b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in aner
 [^art_29-2]: Ergänzung vom 21. Juni 2007 (GS 36.371), in Kraft seit 1. Januar 2008.
 [^art_29-3]: Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
 
-## Anerkennung im Bereich der Jugendhilfe[^anerkennung_im_bereich_der_jugendhilfe5-1]
+## Anerkennung im Bereich der Jugendhilfe[^anerkennung_im_bereich_der_jugendhilfe4-1]
 
-[^anerkennung_im_bereich_der_jugendhilfe5-1]: Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
+[^anerkennung_im_bereich_der_jugendhilfe4-1]: Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
 
 ### § 30 <a id="art-30"></a>
 
@@ -377,7 +398,7 @@ b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in aner
 
 <sup>1</sup> Die Anerkennung von Werkstätten, Wohnheimen und Tagesstätten für behinderte Erwachsene richtet sich nach der Bundesgesetzgebung über die Institutionen zur Förderung der Eingliederung von invaliden Personen.
 
-<sup>2</sup> Die Anerkennung anderer Einrichtungen für behinderte Erwachsene richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit. 10
+<sup>2</sup> Die Anerkennung anderer Einrichtungen für behinderte Erwachsene richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit.
 
 [^art_30a-1]: Ergänzung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
 
@@ -385,23 +406,23 @@ b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in aner
 
 ### § 31 Im Bereich der Unterstützung bedürftiger Personen <a id="art-31"></a>
 
-<sup>1</sup> Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger Personen. Vorbehalten bleibt § 33.
+<sup>1</sup> Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger Personen. Vorbehalten bleibt § 33. 11
 
-<sup>2</sup> Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen, wenn diese Personen in der Gemeinde Unterstützungswohnsitz haben.
+Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen, die in ihr Niederlassung haben und im Kanton weilen. Vorbehalten bleibt die Wei-
 
-<sup>3</sup> Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen, wenn diese Personen
+<sup>1</sup> [^art_31-1] terbelastung der Kosten aufgrund des Zuständigkeitsgesetzes .
 
-a. sich im Kanton aufhalten und keinen Unterstützungswohnsitz im Kanton haben;
+<sup>3</sup> [^art_31-2] Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen,
 
-bis [^art_31-1] a . sich ausserhalb des Kantons aufhalten und aufgrund des Zuständigkeitsgesetzes[^art_31-2] Unterstützungswohnsitz im Kanton haben;
+a. die im Kanton weilen und in keiner Gemeinde Niederlassung haben;
 
-b. Kantonsbürgerinnen oder Kantonsbürger sind, die sich ausserhalb des Kantons aufhalten, und der Kanton für sie aufgrund des Zuständigkeitsgesetzes[^art_31-3] vergütungspflichtig ist.
+b. für die der Kanton aufgrund des Zuständigkeitsgesetzes vergütungspflichtig ist.
 
-<sup>4</sup> Die Definition des Unterstützungswohnsitzes richtet sich nach den Bestimmungen des Zuständigkeitsgesetzes.
+<sup>4</sup> …[^art_31-3]
 
-[^art_31-1]: Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1. Januar 2007.
-[^art_31-2]: SR 851.1
-[^art_31-3]: SR 851.1
+[^art_31-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^art_31-2]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^art_31-3]: Aufgehoben am 26. November 2009 (GS 37.62), mit Wirkung ab 1. Juli 2010.
 
 ### § 32 Im Bereich der Unterstützung Asylsuchender <a id="art-32"></a>
 
@@ -421,25 +442,32 @@ d. kann Erstaufnahmeheime führen.
 
 ### § 33 Im Bereich der Rückerstattung und der Verwandtenunterstützung <a id="art-33"></a>
 
-<sup>1</sup> Die Gemeinde des Unterstützungswohnsitzes vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund Leistungen Dritter.
+<sup>1</sup> [^art_33-1] Die Niederlassungsgemeinde vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund Leistungen Dritter.
 
-<sup>2</sup> Der Kanton vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund wirtschaftlicher Verhältnisse sowie die Bestimmungen über die Verwandtenunterstützung. 11
+<sup>2</sup> Der Kanton vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund wirtschaftlicher Verhältnisse sowie die Bestimmungen über die Verwandtenunterstützung.
 
-Er richtet die vereinnahmten Beträge nach Einbehalt einer Aufwandspauschale der Gemeinde des Unterstützungswohnsitzes aus. Die Aufwandspauschale für eine Rückerstattung aufgrund wirtschaftlicher Verhältnisse beträgt höchstens 5'000 Fr., diejenige für eine Verwandtenunterstützung höchstens 2'000 Fr.[^art_33-1]
+<sup>3</sup> Er richtet die vereinnahmten Beträge nach Einbehalt einer Aufwandspauschale
 
-[^art_33-1]: Fassung vom 23. Juni 2005 (GS 35.688), in Kraft seit 1. Januar 2006.
+<sup>6</sup> der Niederlassungsgemeinde aus. Die Aufwandspauschale für eine Rückerstattung aufgrund wirtschaftlicher Verhältnisse beträgt höchstens 5'000 Fr., diejenige für eine Verwandtenunterstützung höchstens 2'000 Fr.[^art_33-2] 12
+
+[^art_33-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^art_33-2]: Fassung vom 23. Juni 2005 (GS 35.688), in Kraft seit 1. Januar 2006.
 
 ### § 34 Im Bereich der Eingliederung unterstützungsberechtigter Personen <a id="art-34"></a>
 
 <sup>1</sup> Die Gemeinden vollziehen die Bestimmungen über die Eingliederung unterstützungsberechtigter Personen und tragen die damit zusammenhängenden Kosten.
 
-<sup>2</sup> Der Kanton vergütet der Gemeinde des Unterstützungswohnsitzes die Hälfte der angefallenen Kosten.
+<sup>2</sup> Der Kanton vergütet der Niederlassungsgemeinde[^art_34-1] die Hälfte der angefallenen Kosten.
+
+[^art_34-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 35 Im Bereich der Unterstützungen für stationäre Drogentherapien <a id="art-35"></a>
 
 <sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Unterstützungen für stationäre Drogentherapien und trägt die damit zusammenhängenden Kosten. Vorbehalten bleibt Absatz 2.
 
-<sup>2</sup> Die Gemeinde des Unterstützungswohnsitzes vergütet dem Kanton einen Viertel seiner Kosten für die Unterstützungen für eine stationäre Drogentherapie.
+<sup>2</sup> Die Niederlassungsgemeinde[^art_35-1] vergütet dem Kanton einen Viertel seiner Kosten für die Unterstützungen für eine stationäre Drogentherapie.
+
+[^art_35-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 36 Im Bereich der Jugendhilfe <a id="art-36"></a>
 
@@ -459,13 +487,13 @@ Er richtet die vereinnahmten Beträge nach Einbehalt einer Aufwandspauschale der
 
 <sup>1</sup> Die Gemeinden bestellen eine besondere Behörde für den Vollzug der Gemeindeaufgaben dieses Gesetzes (kurz: Sozialhilfebehörde).
 
-<sup>2</sup> Die Gemeindeordnung bestimmt die Zahl der Mitglieder der Sozialhilfebehörde. Ein Mitglied muss dem Gemeinderat angehören.
+<sup>2</sup> Die Gemeindeordnung bestimmt das Wahlorgan der Sozialhilfebehörde sowie die Zahl derer Mitglieder. Sie kann vorsehen, dass ein Mitglied dem Gemeinderat angehört.[^art_37-1]
+
+[^art_37-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 38 Schweigepflicht <a id="art-38"></a>
 
-Private, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen betraut sind, unterstehen gegenüber Dritten derselben Schweigepflicht wie 12
-
-die Behördemitglieder und die Mitarbeiterinnen und Mitarbeiter von Kanton und Gemeinden.
+Private, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen betraut sind, unterstehen gegenüber Dritten derselben Schweigepflicht wie die Behördemitglieder und die Mitarbeiterinnen und Mitarbeiter von Kanton und Gemeinden. 13
 
 ### § 39 Verfügungen und Einsprache <a id="art-39"></a>
 
@@ -481,7 +509,7 @@ die Behördemitglieder und die Mitarbeiterinnen und Mitarbeiter von Kanton und G
 
 <sup>1</sup> Das Einspracheverfahren ist kostenlos.
 
-<sup>2</sup> Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^rechtspflege-1] kostenlos.
+<sup>2</sup> Das dem Einspracheverfahren nachfolgende Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 1988[^rechtspflege-1] kostenlos.[^rechtspflege-2]
 
 <sup>3</sup> Die Kosten der unentgeltlichen Rechtspflege gehen
 
@@ -490,6 +518,7 @@ a. für das Einspracheverfahren zu Lasten der Gemeinde,
 b. für das Beschwerdeverfahren zu Lasten des Kantons.
 
 [^rechtspflege-1]: GS 29.677, SGS 175
+[^rechtspflege-2]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 40 Rückzahlung <a id="art-40"></a>
 
@@ -509,7 +538,7 @@ Die Gemeinden können privaten Sozialinstitutionen Beiträge ausrichten.
 
 <sup>2</sup> Er sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem Vollzug dieses Gesetzes betraut sind.
 
-<sup>3</sup> Kanton und Gemeinden bekämpfen den Missbrauch von Sozialhilfe. 13
+<sup>3</sup> Kanton und Gemeinden bekämpfen den Missbrauch von Sozialhilfe. 14
 
 ### § 43[^art_43-1] <a id="art-43"></a>
 
@@ -561,7 +590,7 @@ Das Gesetz vom 7. Februar 1974[^art_49-1] über die Staats- und Gemeindesteuern 
 
 ### § 50 Aufhebung bisherigen Rechts <a id="art-50"></a>
 
-Es werden aufgehoben: 14
+Es werden aufgehoben: 15
 
 a. das Gesetz vom 24. September 1951[^art_50-1] über die Kinder- und Erziehungsheime;
 
@@ -604,12 +633,47 @@ Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes . Er kann ein gesta
 
 <sup>2</sup> Der Kanton prüft während der Geltungsdauer die Wirksamkeit dieser Bestimmungen.
 
-<sup>3</sup> Der Regierungsrat regelt die Methode der Wirksamkeitsprüfung und legt die Indikatoren der Zielerreichung fest.[^art_52-2]
+<sup>3</sup> Der Regierungsrat regelt die Methode der Wirksamkeitsprüfung und legt die Indikatoren der Zielerreichung fest.[^art_52-2] 16
 
 [^art_52-1]: Fassung vom 22. Juni 2006 (GS 35.969), in Kraft seit 1. Januar 2007.
 [^art_52-2]: Ergänzung vom 22. Juni 2006 (GS 35.969), in Kraft seit 1. Januar 2007.
 
+## Vademekum
+
+## Erlasstitel Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG)
+
+SGS-Nr. 850
+
+GS-Nr. 34.143
+
+Erlassdatum 21. Juni 2001 (LRV 2000-092)
+
+In Kraft seit 1. Januar 2002
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 26.11.2009 | 37.62 | 01.07.2010 |
+| 25.06.2009 | 36.1180 | 01.01.2010 | Mit Finanzhaushaltsgesetz |
+| 21.02.2008 | 36.690 | 01.09.2008 | LRV 2007-274 |
+| 21.06.2007 | 36.271 | 01.01.2008 | LRV 2007-021 |
+| 02.11.2006 | 36.9 | 01.01.2007 | LRV 2006-163 |
+| 22.06.2006 | 35.969 | 01.01.2007 |
+| 26.01.2006 | 35.1013 | 01.01.2007 |
+| 23.06.2005 | 35.688 | 01.01.2006 | LRV 2005-076 |
+| 10.06.2004 | 35.304 | 01.01.2005 | LRV 2004-001 |
+| 05.06.2003 | 34.1130 | 01.08.2003 | LRV 2002-223 |
+
 <sup>1</sup> GS 29.276, SGS 100
+
+<sup>3</sup> SR 431.02
+
+<sup>1</sup> SR 851.1
 
 <sup>3</sup> GS 23.183, SGS 852.1
 
