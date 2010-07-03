@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [RiB 111](RiB%20111%20Gemeindeordnung/) | Gemeindeordnung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiB%20111%20Gemeindeordnung/RiB%20111.100%20Gemeindeordnung%20der%20B%C3%BCrgergemeinde%20Riehen.md">RiB 111.100</a> Gemeindeordnung der Bürgergemeinde Riehen</details> |
 | [RiB 121](RiB%20121%20B%C3%BCrgerrecht/) | Bürgerrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiB%20121%20B%C3%BCrgerrecht/RiB%20121.150%20Reglement%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20im%20Einb%C3%BCrgerungsverfahren.md">RiB 121.150</a> Reglement über die Erhebung von Gebühren im Einbürgerungsverfahren</details> |
 | [RiB 152](RiB%20152%20B%C3%BCrgerrat/) | Bürgerrat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiB%20152%20B%C3%BCrgerrat/RiB%20152.100%20Gesch%C3%A4ftsordnung%20der%20B%C3%BCrgerversammlung%20Riehen.md">RiB 152.100</a> Geschäftsordnung der Bürgerversammlung Riehen</details> |
