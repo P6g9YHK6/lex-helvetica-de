@@ -1,0 +1,11 @@
+# 📂 BS RiB 111: Gemeindeordnung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [RiB 111.100](RiB%20111.100%20Gemeindeordnung%20der%20B%C3%BCrgergemeinde%20Riehen.md) | Gemeindeordnung der Bürgergemeinde Riehen |  | 2010-07-04 | 2010-07-04 |
