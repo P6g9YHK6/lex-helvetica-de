@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 181](https://img.shields.io/badge/Erlasse-181-A3261F)
+![Erlasse: 182](https://img.shields.io/badge/Erlasse-182-A3261F)
 
 ## Bereiche
 
@@ -75,6 +75,7 @@
 | [0.142.113.141.1](0.142.113.141.1%20Briefwechsel%20mit%20D%C3%A4nemark%20%C3%BCber%20die%20fremdenpolizeiliche%20Behandlung%20der%20beiderseitigen%E2%80%A6%20%281962%29.md) | Briefwechsel vom 6. September 1962 zwischen der Schweiz und Dänemark über die fremdenpolizeiliche Behandlung der beiderseitigen Staatsangehörigen |  | 1962-09-06 | 1962-09-06 ([AS 1983 1083](https://fedlex.data.admin.ch/eli/oc/1983/1083_1083_1083)) |
 | [0.142.113.147](0.142.113.147%20Vereinbarung%20mit%20D%C3%A4nemark%20%C3%BCber%20die%20Zulassung%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 21. Februar 1948 zwischen der Schweiz und Dänemark über die Zulassung von Stagiaires |  | 1948-02-21 | 1948-02-21 ([AS 1985 1233](https://fedlex.data.admin.ch/eli/oc/1985/1233_1233_1233)) |
 | [0.142.113.211](0.142.113.211%20Freundschaftsvertrag%20mit%20%C3%84gypten%20%281934%29.md) | Freundschaftsvertrag vom 7. Juni 1934 zwischen der Schweiz und Ägypten |  | 1935-03-10 | 1935-03-10 ([AS 51 243](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
+| [0.142.113.252](0.142.113.252%20Memorandum%20of%20Understanding%20mit%20der%20Regierung%20der%20Vereinigten%20Arabischen%20Emirate%E2%80%A6%20%282010%29.md) | Memorandum of Understanding vom 6. Juni 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Vereinigten Arabischen Emirate über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten- oder Sonder-/Dienstpasses |  | 2010-07-15 | 2010-07-15 ([AS 2010 3115](https://fedlex.data.admin.ch/eli/oc/2010/416)) |
 | [0.142.113.271](0.142.113.271%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Ecuador%20%281888%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 22. Juni 1888 zwischen der Schweiz und der Republik Ecuador |  | 1889-10-21 | 1889-10-21 ([AS 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Niederlassungsvertrag%20mit%20Spanien%20%281879%29.md) | Niederlassungsvertrag vom 14. November 1879 zwischen der Schweiz und Spanien |  | 1880-05-25 | 1880-05-25 ([AS 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.327](0.142.113.327%20Vereinbarung%20mit%20Spanien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 17. Juni 1948 zwischen der Schweiz und Spanien über den Austausch von Stagiaires |  | 1948-06-17 | 1948-06-17 ([AS 1985 1236](https://fedlex.data.admin.ch/eli/oc/1985/1236_1236_1236)) |
