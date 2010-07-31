@@ -4,7 +4,7 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2010-07-01"
+version_date: "2010-08-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
@@ -717,9 +717,21 @@ d. der Einleitung einer Strafverfolgung.
 
 [^art_46a-1]: Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
+### § 46b[^art_46b-1] Zentrale Bewirtschaftung von Verlustscheinen der kantonalen <a id="art-46b"></a>
+
+[^art_46b-1]: Ergänzung vom 11. Februar 2010 (GS 37.172), in Kraft seit 1. August 2010.
+
+## Verwaltung
+
+<sup>1</sup> Die Steuerverwaltung führt die zentrale Bewirtschaftung von Verlustscheinen, die bei der kantonalen Verwaltung, der Strafverfolgungsbehörden sowie den Gerichten vorhanden sind, durch. Die einzelnen Dienststellen und Gerichte stellen ihr die dafür notwendigen Unterlagen zur Verfügung.
+
+<sup>2</sup> Die Steuerverwaltung kann die Bewirtschaftung von Verlustscheinen von öffentlich-rechtlichen Anstalten und Körperschaften des Kantons übernehmen.
+
+<sup>3</sup> Die Steuerverwaltung kann bei privaten Anbietern Informationen über die Bonität der Schuldner einholen. Es ist sicherzustellen, dass die Anbieter die Anfragen der Steuerverwaltung nicht für eigene Zwecke verwenden.
+
 ### § 47[^art_47-1] Übergangsbestimmung <a id="art-47"></a>
 
-Für die bei Inkrafttreten dieser Gesetzesänderung vom 10. Juni 2004 hängigen Verfahren gelten die bisherigen Bestimmungen.
+Für die bei Inkrafttreten dieser Gesetzesänderung vom 10. Juni 2004 hängigen Verfahren gelten die bisherigen Bestimmungen. 18
 
 [^art_47-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
@@ -734,9 +746,7 @@ Das Gesetz vom 28. Mai 1970[^art_48-1] über die Organisation und die Verwaltung
 
 ### § 49 Änderung des Steuer- und Finanzgesetzes <a id="art-49"></a>
 
-Das Gesetz vom 7. Februar 1974[^art_49-1] über die Staats- und Gemeindesteuern und 18
-
-den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_49-2]
+Das Gesetz vom 7. Februar 1974[^art_49-1] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_49-2]
 
 [^art_49-1]: GS 25.427, SGS 331
 [^art_49-2]: GS 29.694
@@ -748,9 +758,9 @@ Das Gesetz vom 12. Januar 1981[^art_50-1] über die Versicherung von Gebäuden, 
 [^art_50-1]: GS 27.690, SGS 350
 [^art_50-2]: GS 29.694
 
-## ...[^4-1]
+## ...[^7-1]
 
-[^4-1]: Aufgehoben am 8. Januar 1998 (GS 33.331), mit Wirkung ab 1. Januar 1999.
+[^7-1]: Aufgehoben am 8. Januar 1998 (GS 33.331), mit Wirkung ab 1. Januar 1999.
 
 ### § 51 <a id="art-51"></a>
 
@@ -770,26 +780,26 @@ Das Gesetz vom 8. Mai 1958[^art_53-1] betreffend die Einführung des Bundesgeset
 
 ### § 54 Änderung des Einführungsgesetzes zum bäuerlichen Grundbesitz <a id="art-54"></a>
 
-Das kantonale Einführungsgesetz vom 9. Oktober 1952[^art_54-1] zum Bundesgesetz vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes wird wie folgt geändert: ...[^art_54-2]
+Das kantonale Einführungsgesetz vom 9. Oktober 1952[^art_54-1] zum Bundesgesetz vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes wird wie folgt geändert: ...[^art_54-2] 19
 
 [^art_54-1]: GS 20.507, SGS 512
 [^art_54-2]: GS 29.696
 
 ### § 55 Änderung des Jagdgesetzes <a id="art-55"></a>
 
-<sup>11</sup> Das Jagdgesetz vom 14. September 1967 wird wie folgt geändert: ...[^art_55-1]
+Das Jagdgesetz vom 14. September 1967[^art_55-1] wird wie folgt geändert: ...[^art_55-2]
 
-[^art_55-1]: GS 29.696
+[^art_55-1]: GS 23.527, SGS 520
+[^art_55-2]: GS 29.696
 
 ### § 56 Änderung des Fischereigesetzes <a id="art-56"></a>
 
-<sup>13</sup> Das Fischereigesetz vom 24. Juni 1981 wird wie folgt geändert: ...[^art_56-1]
+Das Fischereigesetz vom 24. Juni 1981[^art_56-1] wird wie folgt geändert: ...[^art_56-2]
 
-[^art_56-1]: GS 29.696
+[^art_56-1]: GS 27.753, SGS 530
+[^art_56-2]: GS 29.696
 
 ### § 57 Änderung des Schulgesetzes <a id="art-57"></a>
-
-19
 
 Das Schulgesetz vom 26. April 1979[^art_57-1] wird wie folgt geändert: ...[^art_57-2]
 
@@ -826,7 +836,7 @@ Das Fürsorgegesetz vom 6. Mai 1974[^art_61-1] wird wie folgt geändert: ...[^ar
 
 ### § 62 Änderung des Alkoholfürsorgegesetzes <a id="art-62"></a>
 
-Das Gesetz vom 29. April 1965[^art_62-1] betreffend das Fürsorgewesen für Alkoholgefährdete wird wie folgt geändert: ...[^art_62-2]
+Das Gesetz vom 29. April 1965[^art_62-1] betreffend das Fürsorgewesen für Alkoholgefährdete wird wie folgt geändert: ...[^art_62-2] 20
 
 [^art_62-1]: GS 23.164, SGS 852
 [^art_62-2]: GS 29.699
@@ -840,14 +850,14 @@ Das Gesetz vom 21. Mai 1953[^art_63-1] über die Beitragsleistung an einfache Wo
 
 ### § 64 Änderung des Gesetzes über Wohnbausanierungen <a id="art-64"></a>
 
-Das Gesetz vom 21. Mai 1953[^art_64-1] über die Beitragsleistungen an Umbauten und Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und Sanierungsaktion) wird wie folgt geändert: ...[^art_64-2] 20
+Das Gesetz vom 21. Mai 1953[^art_64-1] über die Beitragsleistungen an Umbauten und Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und Sanierungsaktion) wird wie folgt geändert: ...[^art_64-2]
 
 [^art_64-1]: GS 20.620, SGS 843
 [^art_64-2]: GS 29.700
 
 ### § 65 Änderung des Gesetzes über Mietzinsbeiträge <a id="art-65"></a>
 
-<sup>1</sup> Das Gesetz vom 9. Dezember 1963 über die Ausrichtung von Mietzinsbeiträgen an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen wird wie folgt geändert: ...[^art_65-1]
+<sup>5</sup> Das Gesetz vom 9. Dezember 1963 über die Ausrichtung von Mietzinsbeiträgen an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen wird wie folgt geändert: ...[^art_65-1]
 
 [^art_65-1]: GS 29.700
 
@@ -874,10 +884,9 @@ Das Gesetz vom 6. September 1982[^art_68-1] über die Viehversicherung und die T
 
 ### § 69 Änderung des kantonalen Berufsbildungsgesetzes <a id="art-69"></a>
 
-Das Gesetz vom 10. Juni 1985[^art_69-1] über die Berufsbildung wird wie folgt geändert: ...[^art_69-2]
+<sup>13</sup> Das Gesetz vom 10. Juni 1985 über die Berufsbildung wird wie folgt geändert: ...[^art_69-1] 21
 
-[^art_69-1]: GS 29.124, SGS 681
-[^art_69-2]: GS 29.701
+[^art_69-1]: GS 29.701
 
 ### § 70 Änderung des Abwasserbeseitigungsgesetzes <a id="art-70"></a>
 
@@ -894,8 +903,6 @@ Das Gesetz vom 5. Dezember 1974[^art_71-1] über die Verwertung und Beseitigung 
 [^art_71-2]: GS 29.701
 
 ### § 72 Änderung des Ladenschlussgesetzes <a id="art-72"></a>
-
-21
 
 Das Ladenschlussgesetz vom 6. September 1976[^art_72-1] wird wie folgt geändert: ...[^art_72-2]
 
@@ -941,6 +948,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 11.02.2010 | 37.172 | 01.08.2010 | wg. Verlustscheinbewirtschaftung |
 | 26.11.2009 | 37.62 | 01.07.2010 | mit Sozialhilfegesetz |
 | 24.01.2008 | 36.682 | 01.08.2008 | LRV 2007-129 |
 | 16.11.2006 | 36.203 | 01.08.2007 | LRV 2005-052 |
@@ -959,8 +967,6 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 <sup>1</sup> SGS 170
 
-<sup>11</sup> GS 23.527, SGS 520
+<sup>5</sup> GS 22.627, SGS 844
 
-<sup>13</sup> GS 27.753, SGS 530
-
-<sup>1</sup> GS 22.627, SGS 844
+<sup>13</sup> GS 29.124, SGS 681
