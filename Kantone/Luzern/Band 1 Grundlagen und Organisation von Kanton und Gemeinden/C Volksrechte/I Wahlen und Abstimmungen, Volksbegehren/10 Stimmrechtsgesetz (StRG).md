@@ -4,7 +4,7 @@ nr: "10"
 title: "Stimmrechtsgesetz"
 short: "StRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/10"
-version_date: "2009-01-01"
+version_date: "2010-08-01"
 type: "Gesetz"
 adopted: "1988-10-25"
 in_force_since: "2005-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 10 Stimmrechtsgesetz 
 
-## vom 25. Oktober 1988* (Stand 1. Januar 2009)
+## vom 25. Oktober 1988* (Stand 1. August 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1985[^vom_25_oktober_1988_stand_1_januar_2009-1],[^vom_25_oktober_1988_stand_1_januar_2009-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1985[^vom_25_oktober_1988_stand_1_august_2010-1],[^vom_25_oktober_1988_stand_1_august_2010-2]
 
 beschliesst:
 
-[^vom_25_oktober_1988_stand_1_januar_2009-1]: GR 1985 312
-[^vom_25_oktober_1988_stand_1_januar_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_25_oktober_1988_stand_1_august_2010-1]: GR 1985 312
+[^vom_25_oktober_1988_stand_1_august_2010-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines[^i_allgemeines3-1]
 
@@ -531,39 +531,31 @@ Um einen gemeinsamen Versand der eidgenössischen, der kantonalen und der kommun
 
 a. Urnenkreise und Urnenbüros
 
-#### 17
+#### § 42 <a id="art-42"></a>
 
-##### § 42 <a id="art-42"></a>
+17
 
-#### 78
+#### § 43 <a id="art-43"></a>
 
-##### § 43 <a id="art-43"></a>
-
-Aufgaben und Organisation der Urnenbüros[^art_43-1]
+Aufgaben und Organisation der Urnenbüros<sup>76</sup>
 
 <sup>1</sup> Ein Urnenbüro leitet in jedem Urnenkreis die Stimmabgabe und ermittelt die Wahl- und Abstimmungsergebnisse.
 
-<sup>2</sup> Das amtierende Urnenbüro besteht bei der Ermittlung der Ergebnisse aus einem Präsidenten und mindestens zwei Mitgliedern, die jeweils von der Gemeinde aufgeboten werden. Personen, die als Kandidaten an einer Wahl beteiligt sind, dürfen bei der Ermittlung der Ergebnisse nicht mitwirken.[^art_43-2]
+<sup>2</sup> Das amtierende Urnenbüro besteht bei der Ermittlung der Ergebnisse aus einem Präsidenten und mindestens zwei Mitgliedern, die jeweils von der Gemeinde aufgeboten werden. Personen, die als Kandidaten an einer Wahl beteiligt sind, dürfen bei der Ermittlung der Ergebnisse nicht mitwirken.<sup>77</sup>
 
-<sup>3</sup> Die Gemeinde kann für die Ermittlung der Wahl- und Abstimmungsergebnisse zusätzliches Personal einsetzen, das dem Urnenbüro nicht angehört.
+<sup>3</sup> Die Gemeinde kann für die Ermittlung der Wahl- und Abstimmungsergebnisse zusätzliches Personal einsetzen, das dem Urnenbüro nicht angehört. <sup>78</sup>
 
 <sup>4</sup> Den politischen Parteien ist in den amtierenden Urnenbüros, soweit möglich, eine angemessene Vertretung einzuräumen.
 
-<sup>5</sup> …[^art_43-3]
+<sup>5</sup> ...<sup>79</sup>
 
-[^art_43-1]: Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurden die Sachüberschrift und die Absätze 2 und 3 neu gefasst und Absatz 5 aufgehoben. 
-[^art_43-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-[^art_43-3]: Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurden die Sachüberschrift und die Absätze 2 und 3 neu gefasst und Absatz 5 aufgehoben. 
-
-#### 81
-
-##### § 44 <a id="art-44"></a>
+#### § 44 <a id="art-44"></a>
 
 Bestellung der Urnenbüros
 
 <sup>80</sup>
 
-<sup>1</sup> Die Gemeinde bestimmt die Zahl der Urnenbüropräsidenten und der Urnenbüromitglieder. Sie ernennt die Urnenbüropräsidenten aus den Urnenbüromitgliedern und regelt den Amtsantritt des Urnenbüros.
+<sup>1</sup> Die Gemeinde bestimmt die Zahl der Urnenbüropräsidenten und der Urnenbüromitglieder. Sie ernennt die Urnenbüropräsidenten aus den Urnenbüromitgliedern und regelt den Amtsantritt des Urnenbüros. <sup>81</sup>
 
 <sup>2</sup> Der Stimmregisterführer ist von Amtes wegen Urnenbüromitglied der Einwohnergemeinde.
 
@@ -573,48 +565,69 @@ Bestellung der Urnenbüros
 
 <sup>5</sup> Den politischen Parteien ist bei der Bestellung der Urnenbüros eine angemessene Vertretung einzuräumen.
 
-§§ 45 und 46[^art_44-1] 18
+<sup>76</sup> <sup>Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurden die</sup> Sachüberschrift und die Absätze 2 und 3 neu gefasst und Absatz 5 aufgehoben.
+
+<sup>77</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+
+<sup>78</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+
+<sup>79</sup> <sup>Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurden die</sup> Sachüberschrift und die Absätze 2 und 3 neu gefasst und Absatz 5 aufgehoben.
+
+<sup>80</sup> <sup>Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).</sup>
+
+<sup>81</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup> 18
+
+§§ 45 und 46[^art_44-1]
 
 b. Urnenzeiten
 
 [^art_44-1]: Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
-#### 84
+#### § 47[^art_47-1] <a id="art-47"></a>
 
-#### 86
-
-##### § 47[^art_47-1] <a id="art-47"></a>
-
-<sup>1</sup> Die Gemeinden bestimmen die Urnenöffnungszeiten und machen sie öffentlich bekannt.
+<sup>1</sup> Die Gemeinden bestimmen die Urnenöffnungszeiten und machen sie öffentlich bekannt. [^art_47-2]
 
 <sup>2</sup> Die Urnenöffnungszeiten sind so festzulegen, dass sie den Gewohnheiten der Stimmberechtigten entgegenkommen.
 
 <sup>3</sup> Am Abstimmungstag ist die Urne während mindestens einer halben Stunde zu öffnen, spätestens um 12.00 Uhr ist sie zu schliessen.
 
-<sup>4</sup> Die Gemeinden haben zusätzlich zum Abstimmungstag eine vorzeitige Stimmabgabe an mindestens zwei der vier letzten Tage vor dem Abstimmungstag zu ermöglichen, entweder an einer Vorurne oder brieflich bei der von der Gemeinde bezeichneten Stelle.[^art_47-2]
+<sup>4</sup> Die Gemeinden haben zusätzlich zum Abstimmungstag eine vorzeitige Stimmabgabe an mindestens zwei der vier letzten Tage vor dem Abstimmungstag zu ermöglichen, entweder an einer Vorurne oder brieflich bei der von der Gemeinde bezeichneten Stelle.[^art_47-3]
 
 [^art_47-1]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 [^art_47-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_47-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-## §§ 48–50
+## §§ 48–50 [^48_50_86-1]
 
 c. Ausfüllen der Stimm- und Wahlzettel
 
-### Stimmzettel
+[^48_50_86-1]: Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
-#### § 51 <a id="art-51"></a>
+### § 51 <a id="art-51"></a>
 
-Bei Abstimmungen dürfen die Stimmenden nur die amtlichen Stimmzettel benützen. Sie haben die Abstimmungsfragen handschriftlich zu beantworten.
+Stimmzettel
+
+<sup>1</sup> Bei Abstimmungen dürfen die Stimmenden nur die amtlichen Stimmzettel benützen. Sie haben die Abstimmungsfragen handschriftlich zu beantworten.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen über die elektronische Stimmabgabe.[^art_51-1]
+
+[^art_51-1]: Eingefügt durch Änderung vom 10. Mai 2010, in Kraft seit dem 1. August 2010 (G 2010 193).
 
 ### 19
 
 #### § 52 <a id="art-52"></a>
 
+<sup>3</sup> Der Wahlzettel soll mindestens einen und höchstens so viele Kandidaten, als zu wählen sind, eindeutig angeben.
+
+<sup>4</sup> Vorbehalten bleiben die Bestimmungen über die elektronische Stimmabgabe.[^art_52-1]
+
 d. Stimmabgabe im Urnenlokal
+
+[^art_52-1]: Eingefügt durch Änderung vom 10. Mai 2010, in Kraft seit dem 1. August 2010 (G 2010 193).
 
 ### Wahrung der Ordnung
 
-### 88 89
+### 90 91
 
 #### § 53 <a id="art-53"></a>
 
@@ -632,23 +645,21 @@ d. Stimmabgabe im Urnenlokal
 
 Im Urnenlokal darf sich nur aufhalten, wer dort amtliche Aufgaben erfüllt oder das Stimmrecht ausübt.
 
-### Kontrollen und Sicherheitsmassnahmen
-
 #### § 55 <a id="art-55"></a>
 
-<sup>1</sup> Zu Beginn der ersten Urnenzeit hat das Urnenbüro die leere Urne durch Versiegeln, versiegeltes Verwahren des Schlüssels oder andere geeignete Vorkehren so zu verschliessen, dass jedes unkontrollierte Öffnen ausgeschlossen ist.
-
-<sup>2</sup> Nach Schluss jeder Urnenzeit hat das Urnenbüro die Urne so zu verschliessen, dass jedes unkontrollierte Öffnen und Einwerfen von Material ausgeschlossen ist.
-
-<sup>3</sup> Zu Beginn der folgenden Urnenzeit hat sich das Urnenbüro zu vergewissern, dass der Verschluss von Urneneinwurf und Urne noch uneröffnet ist.
-
-<sup>4</sup> Ausserhalb der Urnenzeiten verwahrt der Stimmregisterführer das Stimmregister und die Kontrollstempel so, dass jede missbräuchliche Verwendung ausgeschlossen ist.[^art_55-1]
-
-[^art_55-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
-
-#### § 56 <a id="art-56"></a>
-
 20
+
+### Stimmrechtskontrolle
+
+### 94
+
+#### § 56[^art_56-1] <a id="art-56"></a>
+
+<sup>1</sup> Der Stimmende übergibt dem Urnenbüro seinen Stimmrechtsausweis, den er von der Gemeinde erhalten hat.
+
+<sup>2</sup> Kann der Stimmende seinen Stimmrechtsausweis nicht vorweisen, erhält er vom Urnenbüro eine entsprechende Erklärung zur Unterzeichnung.
+
+[^art_56-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
 
 ### Auflage des Stimm- und Wahlmaterials im Urnenlokal[^auflage_des_stimm_und_wahlmaterials_im_u-1]
 
@@ -662,7 +673,7 @@ Bei Wahlen und Abstimmungen sind im Urnenlokal folgende Stimm- und Wahlzettel so
 
 ### Stimmabgabe
 
-### 96
+### 98
 
 #### § 58[^art_58-1] <a id="art-58"></a>
 
@@ -678,17 +689,17 @@ Bei Wahlen und Abstimmungen sind im Urnenlokal folgende Stimm- und Wahlzettel so
 
 [^art_58-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
 
-### Mithilfe des Urnenbüros
+### 21
 
 #### § 59 <a id="art-59"></a>
 
-<sup>1</sup> Ist der Stimmende ausserstande, die Stimmabgabe persönlich zu vollziehen, hat an seiner Stelle ein Mitglied des Urnenbüros nach seinen Weisungen zu handeln. Andern Personen ist die Mitwirkung bei der Stimmabgabe untersagt.
-
 <sup>2</sup> Das zur Hilfeleistung zugezogene Mitglied des Urnenbüros hat über den Inhalt der Stimmabgabe zu schweigen.
 
-### 21
+### Schluss der Stimmabgabe
 
 #### § 60 <a id="art-60"></a>
+
+Stimmberechtigte, die sich vor Ablauf der Urnenzeit im Urnenlokal einfinden, können noch stimmen. Unter Vorbehalt dieser Ausnahme darf nach Ablauf der Urnenzeit niemand mehr zur Stimmabgabe zugelassen werden.
 
 e. Briefliche Stimmabgabe
 
@@ -703,76 +714,80 @@ e. Briefliche Stimmabgabe
 [^art_61-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
 [^art_61-2]: Eingefügt durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
-### Beschaffung der Kuverts für die briefliche Stimmabgabe
-
-### 100
-
-### 102
-
-#### § 62 [^art_62-1] <a id="art-62"></a>
-
-<sup>1</sup> Die Gemeinde macht die Stimmberechtigten in geeigneter Form auf das Verfahren der brieflichen Stimmabgabe aufmerksam.
-
-<sup>2</sup> Sie beschafft die Rücksendekuverts für alle Wahlen und Abstimmungen auf eigene Kosten.
-
-<sup>3</sup> Die Rücksendekuverts sind so zu gestalten, dass die Anonymität der Stimmenden bei der brieflichen Stimmabgabe gewahrt bleibt.[^art_62-2]
-
-<sup>4</sup> Für eidgenössische und kantonale Wahlen und Abstimmungen sowie für gleichzeitig stattfindende Wahlen und Abstimmungen der Gemeinden liefert das Justiz- und Sicherheitsdepartement den Gemeinden auf Kosten des Kantons die benötigte Anzahl amtlicher Stimm- und Wahlkuverts.
-
-[^art_62-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
-[^art_62-2]: Gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 73), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4. 
-
-### 105
-
-### 106
-
-#### § 63 <a id="art-63"></a>
+#### § 62 <a id="art-62"></a>
 
 22
 
-<sup>4</sup> Das Rücksendekuvert kann dem Stimmregisterführer überbracht, per Post an die von der Gemeinde bestimmte Einreichungsstelle gesandt oder dem Urnenbüro übergeben werden.[^art_63-1]
+### Vorgehen des Stimmenden
+
+### 107
+
+### 108
+
+#### § 63[^art_63-1] <a id="art-63"></a>
+
+<sup>1</sup> Wer brieflich stimmen will, legt die Stimm- und Wahlzettel in das amtliche Stimm- und Wahlkuvert und klebt es zu.
+
+<sup>2</sup> Das amtliche Stimm- und Wahlkuvert darf keine Kennzeichnungen aufweisen.
+
+<sup>3</sup> Es ist zusammen mit dem unterzeichneten Stimmrechtsausweis in das Rücksendekuvert zu legen.
+
+<sup>4</sup> Das Rücksendekuvert kann dem Stimmregisterführer überbracht, per Post an die von der Gemeinde bestimmte Einreichungsstelle gesandt oder dem Urnenbüro übergeben werden.[^art_63-2]
 
 <sup>5</sup> Das Rücksendekuvert muss vor Ende der letzten Urnenzeit bei der Einreichungsstelle oder beim Urnenbüro eintreffen.
 
-[^art_63-1]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+[^art_63-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
+[^art_63-2]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
 ## §§ 64–67
 
-### Vorgehen der Einreichungsstelle und des Stimmregisterführers
+### § 68 <a id="art-68"></a>
 
-### 109
+23
 
-### 110
+### § 69<sup>113</sup> <a id="art-69113"></a>
 
-#### § 68 [^art_68-1] <a id="art-68"></a>
+Vorgehen des Urnenbüros
 
-<sup>1</sup> Die Einreichungsstelle übergibt die eingetroffenen Rücksendekuverts sofort und ungeöffnet dem Stimmregisterführer.
+<sup>1</sup> Der Stimmregisterführer bestätigt dem Urnenbüro die Korrektheit der Vorbereitungsarbeiten gemäss § 68. <sup>114</sup>
 
-<sup>2</sup> Unter der Aufsicht des Stimmregisterführers werden die Rücksendekuverts in Anwesenheit von mindestens zwei Urnenbüromitgliedern geöffnet.[^art_68-2]
+<sup>2</sup> Es legt die Stimmrechtsausweise und die Rücksendekuverts zum übrigen gebrauchten Material und prüft die Gültigkeit der brieflichen Stimmabgabe.
 
-<sup>3</sup> Fehlt die Unterschrift auf dem Stimmrechtsausweis, wird dem Stimmenden in geeigneter Form die Möglichkeit gegeben, den Mangel zu beheben, sofern die Zeit dazu noch ausreicht.
+<sup>3</sup> ...<sup>115</sup>
 
-<sup>4</sup> Der Stimmregisterführer übergibt die ungeöffneten amtlichen Stimm- und Wahlkuverts zusammen mit den Rücksendekuverts und den Stimmrechtsausweisen für die Ermittlung der Ergebnisse dem Urnenbüro. Bis zu diesem Zeitpunkt sind die Unterlagen der brieflichen Stimmabgaben unter Wahrung des Stimmgeheimnisses sicher und getrennt von den persönlichen Stimmabgaben aufzubewahren.
+<sup>4</sup> Erklärt das Urnenbüro eine briefliche Stimmabgabe als ungültig, vermerkt es seinen Entscheid auf dem amtlichen Stimm- und Wahlkuvert. <sup>116</sup>
 
-[^art_68-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
-[^art_68-2]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+<sup>5</sup> … <sup>117</sup>
 
-### 23
+f. Elektronische Stimmabgabe  <sup>118</sup>
 
-### 116
+### § 69a <sup>119</sup> <a id="art-69a"></a>
 
-#### § 69 <a id="art-69"></a>
+<sup>1</sup> Der Regierungsrat ist befugt, versuchsweise die elektronische Stimmabgabe für Wahlen und Abstimmungen einzuführen, wenn die technischen und organisatorischen Voraussetzungen für deren ordnungsgemässe Durchführung erfüllt sind.
 
-<sup>4</sup> Erklärt das Urnenbüro eine briefliche Stimmabgabe als ungültig, vermerkt es seinen Entscheid auf dem amtlichen Stimm- und Wahlkuvert.[^art_69-1]
+<sup>2</sup> Die Kontrolle der Stimmberechtigung, das Stimmgeheimnis und die Erfassung aller Stimmen müssen gewährleistet und Missbräuche ausgeschlossen sein. Der Wille der Stimmberechtigten muss eindeutig festgestellt werden können.
 
-<sup>5</sup> … [^art_69-2]
+<sup>3</sup> Der Regierungsrat kann die Ausübung der elektronischen Stimmabgabe örtlich, zeitlich und sachlich eingrenzen. Er erlässt die notwendigen Ausführungsbestimmungen für deren Ausübung und kann für die Durchführung von Versuchen von den Bestimmungen des Gesetzes abweichen.
 
-f. Leere und ungültige Stimmen
+<sup>113</sup> <sup>Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).</sup>
 
-[^art_69-1]: Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurden die Absätze 1 und 4 neu gefasst und die Absätze 3 und 5 aufgehoben. 
-[^art_69-2]: Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurden die Absätze 1 und 4 neu gefasst und die Absätze 3 und 5 aufgehoben. 
+<sup>114</sup> <sup>Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurden die</sup> Absätze 1 und 4 neu gefasst und die Absätze 3 und 5 aufgehoben.
 
-### 117
+<sup>115</sup> <sup>Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurden die</sup> Absätze 1 und 4 neu gefasst und die Absätze 3 und 5 aufgehoben.
+
+<sup>116</sup> <sup>Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurden die</sup> Absätze 1 und 4 neu gefasst und die Absätze 3 und 5 aufgehoben.
+
+<sup>117</sup> <sup>Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurden die</sup> Absätze 1 und 4 neu gefasst und die Absätze 3 und 5 aufgehoben.
+
+<sup>118</sup> <sup>Eingefügt durch Änderung vom 10. Mai 2010, in Kraft seit dem 1. August 2010 (G 2010 193).</sup>
+
+<sup>119</sup> <sup>Eingefügt durch Änderung vom 10. Mai 2010, in Kraft seit dem 1. August 2010 (G 2010 193).</sup> 24
+
+g. Leere und ungültige Stimmen[^art_69a-1]
+
+[^art_69a-1]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+
+### 121
 
 #### § 70 <a id="art-70"></a>
 
@@ -786,61 +801,61 @@ f. Leere und ungültige Stimmen
 
 [^art_71-1]: Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
+### 25
+
 #### § 72 <a id="art-72"></a>
 
-24
+### Ungültige Stimmen bei brieflicher Stimmabgabe[^ungültige_stimmen_bei_brieflicher_stimma-1]
 
-<sup>2</sup> Wahlzettel sind überdies ungültig, wenn von den eingetragenen Kandidaten niemand wählbar ist.
+[^ungültige_stimmen_bei_brieflicher_stimma-1]: Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurde die Sachüberschrift neu gefasst, Absatz 2 aufgehoben und die Absätze 1f und g wurden eingefügt. 
 
-#### § 73<sup>123</sup> <a id="art-73123"></a>
+### 132 .
 
-Ungültige Stimmen bei brieflicher Stimmabgabe<sup>124</sup>
+#### § 73[^art_73-1] <a id="art-73"></a>
 
-<sup>1</sup> Bei der brieflichen Stimmabgabe ist die Stimme überdies ungültig, wenn a. zusammen mit dem Stimmrechtsausweis mehr als ein amtliches Stimm- und Wahlkuvert eingesandt wurde, b. die briefliche Stimmabgabe ohne Beilage des Stimmrechtsausweises erfolgte oder der Stimmrechtsausweis nicht vom Stimmenden unterschrieben ist, c. für die gleiche Abstimmung oder Wahl mehrere nicht gleichlautende Stimm- oder Wahlzettel im amtlichen Stimm- und Wahlkuvert sind, d. das amtliche Stimm- und Wahlkuvert mit Angaben versehen ist, die das Stimmgeheimnis aufheben, e. ein Dritter sich nachweisbar unbefugterweise in die Stimmabgabe eingemischt hat, f. die Stimm- und Wahlzettel sich im Rücksendekuvert, jedoch nicht im amtlichen Stimm- und Wahlkuvert befinden,<sup>125</sup> g. die Stimm- und Wahlzettel erst nach Schluss der letzten Urnenzeit bei der Einreichungsstelle oder beim Urnenbüro eintreffen <sup>126</sup> .
+<sup>1</sup> Bei der brieflichen Stimmabgabe ist die Stimme überdies ungültig, wenn a. zusammen mit dem Stimmrechtsausweis mehr als ein amtliches Stimm- und Wahlkuvert eingesandt wurde, b. die briefliche Stimmabgabe ohne Beilage des Stimmrechtsausweises erfolgte oder der Stimmrechtsausweis nicht vom Stimmenden unterschrieben ist, c. für die gleiche Abstimmung oder Wahl mehrere nicht gleichlautende Stimm- oder Wahlzettel im amtlichen Stimm- und Wahlkuvert sind, d. das amtliche Stimm- und Wahlkuvert mit Angaben versehen ist, die das Stimmgeheimnis aufheben, e. ein Dritter sich nachweisbar unbefugterweise in die Stimmabgabe eingemischt hat, f. die Stimm- und Wahlzettel sich im Rücksendekuvert, jedoch nicht im amtlichen Stimm- und Wahlkuvert befinden,[^art_73-2] g. die Stimm- und Wahlzettel erst nach Schluss der letzten Urnenzeit bei der Einreichungsstelle oder beim Urnenbüro eintreffen
 
-<sup>2</sup> ... <sup>127</sup>
+<sup>2</sup> ... [^art_73-3]
 
-### 25
+[^art_73-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
+[^art_73-2]: Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurde die Sachüberschrift neu gefasst, Absatz 2 aufgehoben und die Absätze 1f und g wurden eingefügt. 
+[^art_73-3]: Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurde die Sachüberschrift neu gefasst, Absatz 2 aufgehoben und die Absätze 1f und g wurden eingefügt. 
+
+### Mehrfache Stimmabgabe
+
+#### § 73a [^art_73a-1] <a id="art-73a"></a>
+
+Wird eine Stimme sowohl im Urnenlokal als auch brieflich oder elektronisch abgegeben, gilt die im Urnenbüro zuerst eingetroffene Stimmabgabe. Alle weiteren Stimmabgaben bleiben unberücksichtigt.
+
+[^art_73a-1]: Fassung gemäss Änderung vom 10. Mai 2010, in Kraft seit dem 1. August 2010 (G 2010 193).
 
 #### § 74 <a id="art-74"></a>
 
-Ungültige Kandidatenstimmen
+26
 
-<sup>1</sup> Als Kandidatenstimmen des Wahlzettels sind ungültig a. Namen nicht wählbarer Kandidaten, b. unleserliche oder ungenügende Kandidatenbezeichnungen, c. bei Mehrheitswahlen Wiederholungen des gleichen Kandidatennamens.
-
-<sup>2</sup> Enthält ein Wahlzettel mehr gültige Kandidatenstimmen, als Sitze zu vergeben sind, werden die überzähligen nach der vom Justiz- und Sicherheitsdepartement festzulegenden Reihenfolge gestrichen.
-
-<sup>123</sup> <sup>Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).</sup>
-
-<sup>124</sup> <sup>Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurde die</sup> Sachüberschrift neu gefasst, Absatz 2 aufgehoben und die Absätze 1f und g wurden eingefügt.
-
-<sup>125</sup> <sup>Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurde die</sup> Sachüberschrift neu gefasst, Absatz 2 aufgehoben und die Absätze 1f und g wurden eingefügt.
-
-<sup>126</sup> <sup>Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurde die</sup> Sachüberschrift neu gefasst, Absatz 2 aufgehoben und die Absätze 1f und g wurden eingefügt.
-
-<sup>127</sup> <sup>Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurde die</sup> Sachüberschrift neu gefasst, Absatz 2 aufgehoben und die Absätze 1f und g wurden eingefügt. g. Erwahrung der Ergebnisse
+h. Erwahrung der Ergebnisse
 
 ### Zeit der Erwahrung
 
-### 129
+### 136
 
 #### § 75 <a id="art-75"></a>
 
 <sup>1</sup> Sofort nach Schluss der letzten Urnenzeit erwahrt das Urnenbüro die Wahl- und Abstimmungsergebnisse des Urnenkreises.
 
-<sup>2</sup> Mit der Ermittlung der Wahl- und Abstimmungsergebnisse der Vorurnen und der brieflichen Stimmabgaben darf frühestens am Abstimmungstag begonnen werden. Teilergebnisse sind geheim zu halten.[^art_75-1]
+<sup>2</sup> Mit der Ermittlung der Wahl- und Abstimmungsergebnisse der Vorurnen und der brieflichen sowie der elektronischen Stimmabgaben darf frühestens am Abstimmungstag begonnen werden. Teilergebnisse sind geheim zu halten.[^art_75-1]
 
 <sup>3</sup> Wer mit der Ermittlung der Wahl- und Abstimmungsergebnisse früher beginnen will, bedarf einer Bewilligung des Justiz- und Sicherheitsdepartementes.
 
-[^art_75-1]: Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt. 
+[^art_75-1]: Fassung gemäss Änderung vom 10. Mai 2010, in Kraft seit dem 1. August 2010 (G 2010 193).
 
 ### Ermittlung der Ergebnisse
 
 #### § 76 [^art_76-1] <a id="art-76"></a>
 
-Das Urnenbüro ermittelt das Ergebnis der brieflichen Stimmabgaben gesondert vom Ergebnis der persönlichen Stimmabgaben.
+Das Urnenbüro ermittelt das Ergebnis gesondert nach persönlichen, brieflichen und elektronischen Stimmabgaben.
 
-[^art_76-1]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+[^art_76-1]: Fassung gemäss Änderung vom 10. Mai 2010, in Kraft seit dem 1. August 2010 (G 2010 193).
 
 #### § 77[^art_77-1] <a id="art-77"></a>
 
@@ -848,19 +863,21 @@ Das Urnenbüro ermittelt das Ergebnis der brieflichen Stimmabgaben gesondert vom
 
 ### Entscheide und Ermittlungen
 
+### . 140
+
 #### § 78 <a id="art-78"></a>
 
 <sup>1</sup> Das Urnenbüro entscheidet über die Gültigkeit der Stimm- und Wahlzettel (§§ 72 und 73) und der Kandidatenstimmen (§ 74).
 
-<sup>2</sup> Das Urnenbüro ermittelt a. die Zahl der in die Urne eingelegten leeren, ungültigen und gültigen Stimm- und Wahlzettel, b. die Zahl der brieflichen Stimmabgaben, c. den erheblichen Inhalt der Stimm- und Wahlzettel.[^art_78-1]
+<sup>2</sup> Das Urnenbüro ermittelt a. die Zahl der in die Urne eingelegten leeren, ungültigen und gültigen Stimm- und Wahlzettel, b. die Zahl der brieflichen Stimmabgaben, c. die Zahl der elektronischen Stimmabgaben,[^art_78-1] d. den erheblichen Inhalt der Stimm- und Wahlzettel
 
 <sup>3</sup> Die leeren und ungültigen Stimm- und Wahlzettel sind zu bezeichnen und gesondert zum gebrauchten Stimm- und Wahlmaterial zu legen.
 
-[^art_78-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
+[^art_78-1]: Eingefügt durch Änderung vom 10. Mai 2010, in Kraft seit dem 1. August 2010 (G 2010 193). Der bisherige Unterabsatz c wurde zu Unterabsatz d. 
+
+### 27
 
 #### § 79 <a id="art-79"></a>
-
-26
 
 <sup>2</sup> Bei Abstimmungen ist die Vorlage angenommen, wenn die Zahl der Ja-Stimmen grösser ist als die Zahl der Nein-Stimmen.
 
@@ -891,57 +908,57 @@ Das Urnenbüro ermittelt das Ergebnis der brieflichen Stimmabgaben gesondert vom
 
 #### § 82 <a id="art-82"></a>
 
-27
+28
 
-<sup>3</sup> Bei kantonalen Abstimmungen und wichtigen kantonalen Wahlen gibt es möglichst rasch die provisorischen Abstimmungs- und Wahlergebnisse bekannt. Die Gemeinden erstatten ihm die dafür verlangten Meldungen.<sup>136</sup>
+<sup>3</sup> Bei kantonalen Abstimmungen und wichtigen kantonalen Wahlen gibt es möglichst rasch die provisorischen Abstimmungs- und Wahlergebnisse bekannt. Die Gemeinden erstatten ihm die dafür verlangten Meldungen.<sup>144</sup>
 
-<sup>4</sup> Die Ergebnisse der Wahlen und Abstimmungen eines Gemeindeverbandes werden von der Verbandsleitung veröffentlicht. <sup>137</sup>
+<sup>4</sup> Die Ergebnisse der Wahlen und Abstimmungen eines Gemeindeverbandes werden von der Verbandsleitung veröffentlicht. <sup>145</sup>
 
 #### § 82a <a id="art-82a"></a>
 
 Statistische Erhebungen
 
-<sup>138</sup>
+<sup>146</sup>
 
-<sup>1</sup> Der Regierungsrat und die Gemeinden können statistische Erhebungen über Wahlen und Abstimmungen anordnen. <sup>139</sup>
+<sup>1</sup> Der Regierungsrat und die Gemeinden können statistische Erhebungen über Wahlen und Abstimmungen anordnen. <sup>147</sup>
 
-<sup>2</sup> Der Regierungsrat kann nach Anhören der Gemeinden in ausgewählten Gemeinden die Trennung der Stimmabgabe nach Geschlecht und Altersgruppen vorsehen. <sup>140</sup>
+<sup>2</sup> Der Regierungsrat kann nach Anhören der Gemeinden in ausgewählten Gemeinden die Trennung der Stimmabgabe nach Geschlecht und Altersgruppen vorsehen. <sup>148</sup>
 
 <sup>3</sup> Das Stimmgeheimnis darf nicht beeinträchtigt werden.
 
 <sup>4</sup> Für eidgenössische Wahlen und Abstimmungen bleibt Artikel 87 des Bundesgesetzes über die politischen Rechte vorbehalten.
 
-### 145
+### 29
+
+### 153
 
 #### § 83 <a id="art-83"></a>
 
 Versand und Aufbewahrung der Akten
 
-<sup>1</sup> Das Urnenbüro verpackt sofort nach der Erwahrung der Ergebnisse die eingelegten Stimm- und Wahlzettel der persönlichen Stimmabgaben, gesondert von denjenigen der brieflichen Stimmabgaben, sowie die Stimmrechtsausweise und amtlichen Stimm- und Wahlkuverts, versiegelt oder plombiert die Pakete und vermerkt darauf den Inhalt.<sup>141</sup>
+<sup>1</sup> Das Urnenbüro verpackt sofort nach der Erwahrung der Ergebnisse die eingelegten Stimm- und Wahlzettel der persönlichen Stimmabgaben, gesondert von denjenigen der brieflichen und dem Datenträger mit den elektronischen Stimmabgaben, sowie die Stimmrechtsausweise und amtlichen Stimm- und Wahlkuverts, versiegelt und plombiert die Pakete und vermerkt darauf den Inhalt.<sup>149</sup>
 
 <sup>2</sup> Bei allen kantonalen Wahlen und Abstimmungen und bei Gemeindewahlen, die der Genehmigung des Regierungsrates oder des Justiz- und Sicherheitsdepartementes bedürfen, schickt das Urnenbüro das Verbal an das Justiz- und Sicherheitsdepartement.
 
-<sup>3</sup> Das Verbal und das Wahlmaterial der Kantonsratswahlen<sup>142</sup> sind dem für den Wahlkreis zuständigen Regierungsstatthalter, im Wahlkreis Luzern-Stadt dem Stadtschreiber zuzustellen und von diesen an das Justiz- und Sicherheitsdepartement zu senden.<sup>143</sup>
+<sup>3</sup> Das Verbal und das Wahlmaterial der Kantonsratswahlen<sup>150</sup> sind dem für den Wahlkreis zuständigen Regierungsstatthalter, im Wahlkreis Luzern-Stadt dem Stadtschreiber zuzustellen und von diesen an das Justiz- und Sicherheitsdepartement zu senden.<sup>151</sup>
 
 <sup>4</sup> Im Übrigen hat die Gemeinde die Verbale sowie die eingelegten Stimm- und Wahlzettel bis zur rechtsverbindlichen Feststellung des Wahl- oder Abstimmungsergebnisses, mindestens aber während zweier Monate, aufzubewahren, soweit nicht der Regierungs-
 
-<sup>136</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+<sup>144</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-<sup>137</sup> <sup>Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).</sup>
+<sup>145</sup> <sup>Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).</sup>
 
-<sup>138</sup> <sup>Eingefügt durch Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).</sup>
+<sup>146</sup> <sup>Eingefügt durch Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).</sup>
 
-<sup>139</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+<sup>147</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-<sup>140</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+<sup>148</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-<sup>141</sup> <sup>Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).</sup>
+<sup>149</sup> <sup>Fassung gemäss Änderung vom 10. Mai 2010, in Kraft seit dem 1. August 2010 (G 2010 193).</sup>
 
-<sup>142</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in</sup> den §§ 83, 95, 97 und 98 die Bezeichnung «Grossratswahlen» durch «Kantonsratswahlen» ersetzt.
+<sup>150</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in</sup> den §§ 83, 95, 97 und 98 die Bezeichnung «Grossratswahlen» durch «Kantonsratswahlen» ersetzt.
 
-<sup>143</sup> <sup>Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).</sup> 28
-
-rat oder das Justiz- und Sicherheitsdepartement die Weiterleitung oder die Verlängerung der Aufbewahrungsfrist anordnet.[^art_83-1]
+<sup>151</sup> <sup>Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).</sup> rat oder das Justiz- und Sicherheitsdepartement die Weiterleitung oder die Verlängerung der Aufbewahrungsfrist anordnet.[^art_83-1]
 
 [^art_83-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
@@ -957,7 +974,7 @@ Stimmberechtigung
 
 [^art_83a-1]: Eingefügt durch Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
 
-#### 148
+#### 156
 
 ##### § 83b[^art_83b-1] Aufgaben des Justiz- und Sicherheitsdepartementes <a id="art-83b"></a>
 
@@ -971,15 +988,15 @@ Stimmberechtigung
 
 ### 4. Besondere Vorschriften für Abstimmungen
 
-#### 29
+#### § 84 <a id="art-84"></a>
 
-##### § 84 <a id="art-84"></a>
+30
 
-##### § 85 <a id="art-85"></a>
+#### § 85 <a id="art-85"></a>
 
 Bedingte Abstimmungsvorlage Eine Abstimmungsvorlage kann die Bedingung enthalten, dass sie auch im Fall der Annahme nur in Kraft tritt, wenn eine andere mit ihr zusammenhängende Vorlage angenommen wird oder eine andere Bedingung sich erfüllt.
 
-##### § 86 <a id="art-86"></a>
+#### § 86 <a id="art-86"></a>
 
 Doppelabstimmung
 
@@ -989,9 +1006,9 @@ Doppelabstimmung
 
 ### 5. Besondere Vorschriften für Mehrheitswahlen
 
-#### § 87 <a id="art-87"></a>
+#### 31
 
-30
+##### § 87 <a id="art-87"></a>
 
 <sup>3</sup> Die Einreichungsstelle (§ 29) stellt das Zustandekommen der stillen Wahl in einem Protokoll fest und macht das Ergebnis öffentlich bekannt. Werden alle Sitze durch stille Wahl besetzt, gibt sie ferner bekannt, dass der erste Wahlgang nicht stattfindet.
 
@@ -1017,9 +1034,9 @@ Doppelabstimmung
 
 Hat im ersten Wahlgang niemand oder haben nicht so viele Kandidaten, als zu wählen sind, das absolute Mehr erreicht, ist das Wahlverfahren nach den §§ 90 und 91 fortzusetzen, was sofort nach Ermittlung der endgültigen Ergebnisse in geeigneter Form öffentlich bekanntgemacht wird.
 
-#### 31
-
 ##### § 90 <a id="art-90"></a>
+
+32
 
 <sup>3</sup> Das Ergebnis einer stillen Nachwahl wird sofort öffentlich bekanntgemacht. Sind alle Sitze besetzt, wird der zweite Wahlgang abgesagt.
 
@@ -1059,20 +1076,19 @@ Zweiter Wahlgang
 
 ### 6. Besondere Vorschriften für Verhältniswahlen
 
+#### 33
+
 #### .
 
 ##### § 94 <a id="art-94"></a>
 
-32
+b. in den Gemeinden das Gemeindeparlament (Grosser Stadtrat, Einwohnerrat usw.), c. der Gemeinderat, sofern die Gemeinde sich für die Verhältniswahl entschieden hat[^art_94-1]
 
-a. der Kantonsrat,[^art_94-1] b. in den Gemeinden das Gemeindeparlament (Grosser Stadtrat, Einwohnerrat usw.), c. der Gemeinderat, sofern die Gemeinde sich für die Verhältniswahl entschieden hat[^art_94-2]
+[^art_94-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 
-[^art_94-1]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
-[^art_94-2]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+#### 166
 
 #### Wahlkreise der Kantonsratswahlen
-
-#### 158
 
 ##### § 95 <a id="art-95"></a>
 
@@ -1093,7 +1109,7 @@ Für die Kantonsratswahlen bildet jeder Amtsgerichtsbezirk einen Wahlkreis.
 
 #### Vorschlagsverfahren
 
-#### 163
+#### 171
 
 ##### § 97 <a id="art-97"></a>
 
@@ -1106,9 +1122,9 @@ Für die Kantonsratswahlen bildet jeder Amtsgerichtsbezirk einen Wahlkreis.
 [^art_97-1]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 [^art_97-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-#### 33
-
 ##### § 98 <a id="art-98"></a>
+
+34
 
 <sup>2</sup> Die Regierungsstatthalter und der Stadtschreiber unterstützen die Gemeinden bei der Vorbereitung und Durchführung der Wahlen und stellen das Ergebnis des Wahlkreises aufgrund der Verbale der Gemeinden fest.
 
@@ -1140,9 +1156,9 @@ Protokollführer Die Beschlüsse und Rechtsgeschäfte der Gemeindeversammlung si
 
 [^art_101-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-#### § 102 <a id="art-102"></a>
+#### 35
 
-34
+##### § 102 <a id="art-102"></a>
 
 ### 2. Allgemeine Verfahrensordnung
 
@@ -1178,9 +1194,9 @@ Ordnungsanträge
 
 <sup>2</sup> Ordnungsanträge sind sofort vor allen andern Anträgen zu beraten und zur Abstimmung zu bringen.
 
-#### 35
+#### § 106 <a id="art-106"></a>
 
-##### § 106 <a id="art-106"></a>
+36
 
 <sup>2</sup> Der Präsident erteilt den Teilnehmern grundsätzlich das Wort in der Reihenfolge, in der sie sich melden. Zu einem Ordnungsantrag wird das Wort sofort erteilt.
 
@@ -1218,9 +1234,9 @@ Der Präsident kann mitstimmen; seine Stimme gibt aber bei Stimmengleichheit nic
 
 <sup>4</sup> Einwendungen gegen die Abzählergebnisse sind sofort vorzubringen. Nötigenfalls lässt der Präsident Mehr und Gegenmehr nochmals feststellen.
 
-##### § 111 <a id="art-111"></a>
+#### 37
 
-36
+##### § 111 <a id="art-111"></a>
 
 ##### § 112[^art_112-1] <a id="art-112"></a>
 
@@ -1230,11 +1246,11 @@ Veröffentlichung der Abstimmungsergebnisse Der Präsident (§ 100) und der Prot
 
 ### 3. Protokoll
 
-#### 37
+#### § 113 <a id="art-113"></a>
 
-##### § 113 <a id="art-113"></a>
+38
 
-##### § 114 <a id="art-114"></a>
+#### § 114 <a id="art-114"></a>
 
 Genehmigung
 
@@ -1244,7 +1260,7 @@ Genehmigung
 
 <sup>3</sup> Mitglieder, die das Protokoll beanstanden, haben es innert 10 Tagen seit Vorlage durch Stimmrechtsbeschwerde beim Regierungsrat anzufechten; nach unbenutztem Ablauf der Beschwerdefrist gelten ihre Beanstandungen als gegenstandslos.
 
-##### § 115 <a id="art-115"></a>
+#### § 115 <a id="art-115"></a>
 
 Anfechtung, Einsichtnahme
 
@@ -1268,9 +1284,9 @@ Information
 
 <sup>3</sup> Zur Erläuterung von Fragen, die besondere Fachkenntnisse erfordern, können die Gemeindeversammlung oder die Gemeindebehörde auch Sachverständige beiziehen, die in der Gemeinde nicht stimmberechtigt sind.
 
-#### § 117 <a id="art-117"></a>
+#### 39
 
-38
+##### § 117 <a id="art-117"></a>
 
 #### Einzelberatung
 
@@ -1308,13 +1324,13 @@ Information
 
 <sup>2</sup> Ein Fünftel der Teilnehmer kann verlangen, dass die Schlussabstimmung an der Gemeindeversammlung nach den folgenden Vorschriften geheim durchgeführt wird: a. Jeder Teilnehmer erhält vom Versammlungsbüro einen Stimmzettel, der mit einem Amtsstempel gekennzeichnet und handschriftlich auszufüllen ist. b. Die Stimmenzähler sammeln die ausgefüllten Stimmzettel ein und ermitteln sofort während der Versammlung das Ergebnis. c. Im übrigen gelten die Vorschriften über das Urnenverfahren sinngemäss.
 
-#### 39
+#### 178
 
-#### 170
-
-#### 171
+#### 179
 
 ##### § 122 <a id="art-122"></a>
+
+40
 
 <sup>2</sup> Kommt ein solches Begehren zustande, ist die Einzelberatung gleichwohl durchzuführen.
 
@@ -1328,7 +1344,7 @@ Information
 
 ### 5. Wahlen
 
-#### 173
+#### 181
 
 ##### § 123 <a id="art-123"></a>
 
@@ -1346,7 +1362,7 @@ Wahlvorschläge
 
 ##### § 124 <a id="art-124"></a>
 
-40
+41
 
 <sup>3</sup> Massgebend für die Reihenfolge der Abstimmungen sind der Eingang der Wahlvorschläge und innerhalb der schriftlichen Wahlvorschläge die Reihenfolge ihrer Kandidaten.
 
@@ -1354,9 +1370,7 @@ Wahlvorschläge
 
 ##### § 125 <a id="art-125"></a>
 
-Geheime Wahl Ein Fünftel der Teilnehmer kann verlangen, dass bestimmte Wahlgänge an der Gemeindeversammlung nach folgenden Vorschriften geheim durchgeführt werden: a. Jeder Teilnehmer erhält vom Versammlungsbüro für jeden Wahlgang einen Wahlzettel, der mit einem Amtsstempel gekennzeichnet ist. b. Über alle Kandidaten, die für den Wahlgang vorgeschlagen sind, wird mit dem gleichen Wahlzettel abgestimmt. c. Wer für den Wahlgang nicht vorgeschlagen wurde, ist nicht wählbar. d. Kandidaten, die vor der Gemeindeversammlung bei der Gemeinde vorgeschlagen wurden, sind auf dem Wahlzettel aufgeführt.<sup>174</sup> e. Der Stimmende kann Kandidaten streichen und handschriftlich andere Kandidaten eintragen. f. Der ausgefüllte Wahlzettel darf höchstens so viele Namen enthalten, als Kandidaten zu wählen sind, sonst ist er ungültig. g. Die Stimmenzähler sammeln die ausgefüllten Wahlzettel ein und ermitteln sofort während der Versammlung das Ergebnis. h. Im übrigen gelten die Vorschriften über das Urnenverfahren sinngemäss.
-
-#### 41
+Geheime Wahl Ein Fünftel der Teilnehmer kann verlangen, dass bestimmte Wahlgänge an der Gemeindeversammlung nach folgenden Vorschriften geheim durchgeführt werden: a. Jeder Teilnehmer erhält vom Versammlungsbüro für jeden Wahlgang einen Wahlzettel, der mit einem Amtsstempel gekennzeichnet ist. b. Über alle Kandidaten, die für den Wahlgang vorgeschlagen sind, wird mit dem gleichen Wahlzettel abgestimmt. c. Wer für den Wahlgang nicht vorgeschlagen wurde, ist nicht wählbar. d. Kandidaten, die vor der Gemeindeversammlung bei der Gemeinde vorgeschlagen wurden, sind auf dem Wahlzettel aufgeführt.<sup>182</sup> e. Der Stimmende kann Kandidaten streichen und handschriftlich andere Kandidaten eintragen. f. Der ausgefüllte Wahlzettel darf höchstens so viele Namen enthalten, als Kandidaten zu wählen sind, sonst ist er ungültig. g. Die Stimmenzähler sammeln die ausgefüllten Wahlzettel ein und ermitteln sofort während der Versammlung das Ergebnis. h. Im übrigen gelten die Vorschriften über das Urnenverfahren sinngemäss.
 
 ##### § 126 <a id="art-126"></a>
 
@@ -1368,15 +1382,15 @@ Wahlgänge
 
 <sup>3</sup> Wird auch im zweiten Wahlgang kein Kandidat gewählt, wird sofort ein dritter Wahlgang durchgeführt, bei dem die grössere Stimmenzahl (relatives Mehr) entscheidet.
 
-<sup>4</sup> Im offenen Verfahren wird der dritte Wahlgang nur durchgeführt, wenn mehr Kandidaten vorgeschlagen werden, als zu wählen sind. Andernfalls sind die Vorgeschlagenen still gewählt.<sup>175</sup>
+<sup>4</sup> Im offenen Verfahren wird der dritte Wahlgang nur durchgeführt, wenn mehr Kandidaten vorgeschlagen werden, als zu wählen sind. Andernfalls sind die Vorgeschlagenen still gewählt.<sup>183</sup>
 
-<sup>5</sup> Vor jedem Wahlgang können die Stimmberechtigten neue Vorschläge machen. <sup>176</sup>
+<sup>5</sup> Vor jedem Wahlgang können die Stimmberechtigten neue Vorschläge machen. <sup>184</sup>
 
-<sup>174</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
+<sup>182</sup> <sup>Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).</sup>
 
-<sup>175</sup> <sup>Gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189), wurde</sup> Absatz 4 neu gefasst und die Absätze 5 und 6 wurden eingefügt.
+<sup>183</sup> <sup>Gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189), wurde Ab-</sup> satz 4 neu gefasst und die Absätze 5 und 6 wurden eingefügt.
 
-<sup>176</sup> <sup>Gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189), wurde</sup> Absatz 4 neu gefasst und die Absätze 5 und 6 wurden eingefügt.
+<sup>184</sup> <sup>Gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189), wurde Ab-</sup> satz 4 neu gefasst und die Absätze 5 und 6 wurden eingefügt. 42
 
 <sup>6</sup> Im übrigen gilt § 117 sinngemäss.[^art_126-1]
 
@@ -1396,9 +1410,9 @@ Wahl von Kollegialbehörden
 
 ### 1. Form und Inhalt
 
-#### § 128 <a id="art-128"></a>
+#### 43
 
-42
+##### § 128 <a id="art-128"></a>
 
 f. den Text der Stimmrechtsbescheinigung «Diese Unterschriftenliste enthält ... (in Worten: ...) gültige Unterschriften von Stimmberechtigten der angegebenen Gemeinde. Der Stimmregisterführer», g. die Namen und Adressen von mindestens drei Mitgliedern des Initiativ- oder Referendumskomitees, h. den Hinweis auf das gesetzliche Rückzugsrecht und die Angabe, wem das Rückzugsrecht zusteht (§ 146 Absatz 2).
 
@@ -1422,17 +1436,17 @@ f. den Text der Stimmrechtsbescheinigung «Diese Unterschriftenliste enthält ..
 
 Beim fakultativen Volksreferendum sind im Begehren der amtliche Titel und das Datum der Vorlage anzugeben, für welche die Volksabstimmung verlangt wird.
 
-#### 43
-
 ##### § 131 <a id="art-131"></a>
+
+44
 
 <sup>4</sup> Die formulierte Initiative enthält den ausgearbeiteten Text der verlangten Vorlage.
 
-#### 187 darf
+#### 195 darf we-
 
 ##### § 131a[^art_131a-1] Volksinitiative auf Einleitung der Totalrevision der Kantonsverfassung[^art_131a-2] <a id="art-131a"></a>
 
-Die Volksinitiative auf Einleitung der Totalrevision der Kantonsverfassung weder Richtlinien noch einen ausformulierten Entwurf enthalten.
+Die Volksinitiative auf Einleitung der Totalrevision der Kantonsverfassung der Richtlinien noch einen ausformulierten Entwurf enthalten.
 
 [^art_131a-1]: Eingefügt durch Änderung vom 29. Juni 1993, in Kraft seit dem 1. Januar 1994 (G 1993 353).
 [^art_131a-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt. 
@@ -1453,13 +1467,13 @@ Initiativen: Einheit der Materie Zwischen den einzelnen Teilen eines Initiativbe
 
 ### 2. Unterschriftensammlung
 
-#### § 134 <a id="art-134"></a>
+#### 45
 
-44
+##### § 134 <a id="art-134"></a>
 
 #### Vorprüfung, Datierung, Veröffentlichung
 
-#### 193
+#### 201
 
 ##### § 135 <a id="art-135"></a>
 
@@ -1477,7 +1491,7 @@ Initiativen: Einheit der Materie Zwischen den einzelnen Teilen eines Initiativbe
 
 #### Sammlungsfristen
 
-#### 194
+#### 202
 
 #### – Verfassungsinitiativen (§ 22 Absatz 1 in Verbindung mit § 20 der Kantonsverfassung), – Gesetzesinitiativen (§ 22 Absatz 1 in Verbindung mit § 21 der Kantonsverfassung), – Volksinitiativen auf Einleitung der Totalrevision der Kantonsverfassung (§ 22 Absatz 1 in Verbindung mit § 20 der Kantonsverfassung). – fakultativen Volksreferenden im Kanton (§ 25 Absatz 2 in Verbindung mit § 24 der Kantonsverfassung), in den Gemeinden (§ 13 Absatz 2 des Gemeindegesetzes) und in den Gemeindeverbänden (§ 51 Absatz 3 des Gemeindegesetzes).
 
@@ -1491,25 +1505,27 @@ c. 60 Tage seit der Veröffentlichung bei Gemeinde- oder Verbandsinitiativen (§
 
 ##### § 137 <a id="art-137"></a>
 
-45
+46
 
-<sup>2</sup> Schreibunfähige Stimmberechtigte können die Unterzeichnung nach Absatz 1 durch einen Stimmberechtigten ihrer Wahl vornehmen lassen. Dieser setzt seine eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über den Inhalt der empfangenen Anweisungen Stillschweigen.<sup>196</sup>
+<sup>2</sup> Schreibunfähige Stimmberechtigte können die Unterzeichnung nach Absatz 1 durch einen Stimmberechtigten ihrer Wahl vornehmen lassen. Dieser setzt seine eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über den Inhalt der empfangenen Anweisungen Stillschweigen.<sup>204</sup>
 
-<sup>3</sup> Der Unterzeichner darf das gleiche Volksbegehren nur einmal unterzeichnen. <sup>197</sup>
+<sup>3</sup> Der Unterzeichner darf das gleiche Volksbegehren nur einmal unterzeichnen. <sup>205</sup>
 
-<sup>4</sup> Eine Unterschriftenliste darf nur von Stimmberechtigten jener Gemeinde unterzeichnet werden, die auf der Unterschriftenliste angegeben ist. <sup>198</sup>
+<sup>4</sup> Eine Unterschriftenliste darf nur von Stimmberechtigten jener Gemeinde unterzeichnet werden, die auf der Unterschriftenliste angegeben ist. <sup>206</sup>
 
 ##### § 138 <a id="art-138"></a>
 
 Stimmrechtsbescheinigung
 
-<sup>1</sup> Das Initiativ- oder Referendumskomitee hat die Unterschriftenlisten so frühzeitig vor Ablauf der Sammlungsfrist dem zuständigen Stimmregisterführer zuzustellen, dass die Stimmrechtsbescheinigung noch während der Sammlungsfrist erfolgen kann.<sup>199</sup>
+<sup>1</sup> Das Initiativ- oder Referendumskomitee hat die Unterschriftenlisten so frühzeitig vor Ablauf der Sammlungsfrist dem zuständigen Stimmregisterführer zuzustellen, dass die Stimmrechtsbescheinigung noch während der Sammlungsfrist erfolgen kann.<sup>207</sup>
 
 <sup>2</sup> Der Stimmregisterführer bescheinigt, dass die Unterzeichner in der auf der Unterschriftenliste angegebenen Gemeinde für den Gegenstand des Volksbegehrens stimmberechtigt sind, und gibt die Listen unverzüglich dem Komitee zurück.
 
 <sup>3</sup> Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben; sie ist zu datieren, vom Stimmregisterführer zu unterzeichnen und mit dem Amtsstempel zu versehen.
 
 <sup>4</sup> Das Stimmrecht der Unterzeichner kann für mehrere Unterschriftenlisten gesamthaft bescheinigt werden.
+
+#### 47
 
 ##### § 139 <a id="art-139"></a>
 
@@ -1521,19 +1537,19 @@ Verweigerung der Stimmrechtsbescheinigung
 
 <sup>3</sup> Der Verweigerungsgrund ist auf der Unterschriftenliste mit einem Stichwort anzugeben.
 
-<sup>196</sup> <sup>Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).</sup>
+<sup>204</sup> <sup>Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).</sup>
 
-<sup>197</sup> <sup>Gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189), wurde</sup> Absatz 2 neu gefasst, Absatz 3 eingefügt, und der bisherige Absatz 3 wurde zu Absatz 4.
+<sup>205</sup> <sup>Gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189), wurde Ab-</sup> satz 2 neu gefasst, Absatz 3 eingefügt, und der bisherige Absatz 3 wurde zu Absatz 4.
 
-<sup>198</sup> <sup>Gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189), wurde</sup> Absatz 2 neu gefasst, Absatz 3 eingefügt, und der bisherige Absatz 3 wurde zu Absatz 4.
+<sup>206</sup> <sup>Gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189), wurde Ab-</sup> satz 2 neu gefasst, Absatz 3 eingefügt, und der bisherige Absatz 3 wurde zu Absatz 4.
 
-<sup>199</sup> <sup>Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).</sup> 46
+<sup>207</sup> <sup>Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).</sup>
 
 <sup>4</sup> Bei Verweigerung einer Stimmrechtsbescheinigung kann das Initiativ- oder Referendumskomitee innert 10 Tagen seit Rücksendung der Unterschriftenliste bei der Gemeindebehörde einen Entscheid verlangen. Vorbehalten bleibt Artikel 77 Absatz 2 des Bundesgesetzes über die politischen Rechte.[^art_139-1]
 
 [^art_139-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
 
-#### . 203
+#### . 211
 
 ##### § 140 <a id="art-140"></a>
 
@@ -1551,9 +1567,9 @@ Einreichung der Unterschriftenlisten
 
 ### 3. Erwahrung und Rückzug
 
-#### 47
+#### § 141[^art_141-1] <a id="art-141"></a>
 
-##### § 141[^art_141-1] <a id="art-141"></a>
+48
 
 <sup>3</sup> Der Erwahrungsentscheid ist öffentlich bekannt zu machen, wobei die Zahl der gültigen und ungültigen Unterschriften anzugeben ist, bei Volksbegehren im Kanton und in Gemeindeverbänden aufgeteilt nach Gemeinden.[^art_141-2]
 
@@ -1580,9 +1596,9 @@ Ein Volksbegehren kommt zustande, wenn innert der Sammlungsfrist Unterschriftenl
 
 Die Erwahrungsbehörde lässt fehlerhafte Stimmrechtsbescheinigungen durch den Stimmregisterführer berichtigen, soweit das Zustandekommen des Volksbegehrens davon abhängt.
 
-##### § 145 <a id="art-145"></a>
+#### 49
 
-48
+##### § 145 <a id="art-145"></a>
 
 ##### § 146 <a id="art-146"></a>
 
@@ -1598,25 +1614,25 @@ Rückzug von Volksbegehren
 
 [^art_146-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247).
 
-## VII. Referendum der Gemeinden[^vii_referendum_der_gemeinden210-1]
+## VII. Referendum der Gemeinden[^vii_referendum_der_gemeinden218-1]
 
-[^vii_referendum_der_gemeinden210-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247).
+[^vii_referendum_der_gemeinden218-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247).
 
 ### § 146a <a id="art-146a"></a>
 
 Grundsatz
 
-<sup>211</sup>
+<sup>219</sup>
 
 Die Gemeinden können durch übereinstimmende Begehren eine Abstimmung über ein Gesetz oder einen anderen Beschluss des Kantonsrates verlangen, welcher dem fakultativen Referendum unterliegt (§ 25 Absatz 1 in Verbindung mit § 24 der Kantonsverfassung).
 
-### 49
+### § 146b[^art_146b-1] Begehren der Gemeinde <a id="art-146b"></a>
 
-#### § 146b[^art_146b-1] Begehren der Gemeinde <a id="art-146b"></a>
+50
 
 [^art_146b-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247).
 
-#### § 146c[^art_146c-1] Einreichung und Erwahrung <a id="art-146c"></a>
+### § 146c[^art_146c-1] Einreichung und Erwahrung <a id="art-146c"></a>
 
 <sup>1</sup> Das Begehren der Gemeinde ist beim Justiz- und Sicherheitsdepartement einzureichen.
 
@@ -1626,7 +1642,7 @@ Die Gemeinden können durch übereinstimmende Begehren eine Abstimmung über ein
 
 [^art_146c-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247).
 
-#### § 146d[^art_146d-1] Zustandekommen <a id="art-146d"></a>
+### § 146d[^art_146d-1] Zustandekommen <a id="art-146d"></a>
 
 <sup>1</sup> Das Referendum der Gemeinden kommt zustande, wenn die gemäss Verfassung erforderliche Anzahl von Gemeinden innert der Einreichungsfrist ein Begehren gemäss § 146b stellt.
 
@@ -1644,9 +1660,9 @@ Die Gemeinden können durch übereinstimmende Begehren eine Abstimmung über ein
 
 Aufsichtsbehörden Aufsichtsbehörden sind der Regierungsrat und das Justiz- und Sicherheitsdepartement.
 
-#### § 148 <a id="art-148"></a>
+#### 51
 
-50
+##### § 148 <a id="art-148"></a>
 
 #### Massnahmen
 
@@ -1676,9 +1692,9 @@ Aufsichtsbehörden Aufsichtsbehörden sind der Regierungsrat und das Justiz- und
 
 <sup>2</sup> Sprechen nicht besondere Gründe dagegen, werden die bisherigen Amtsinhaber als ausserordentliche Stellvertreter ernannt.
 
-#### 51
-
 ##### § 152 <a id="art-152"></a>
+
+52
 
 ### 2. Wahlgenehmigung und Entlassung
 
@@ -1714,9 +1730,9 @@ Wahlgenehmigung: Erfordernis, Zuständigkeit
 [^art_154-2]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 [^art_154-3]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
-##### § 155 <a id="art-155"></a>
+#### 53
 
-52
+##### § 155 <a id="art-155"></a>
 
 <sup>2</sup> Die Genehmigungsinstanz berichtigt Rechnungsfehler.
 
@@ -1746,9 +1762,9 @@ Rücktritt
 
 ### 3. Stimmrechtsbeschwerde
 
-#### 53
+#### § 158 <a id="art-158"></a>
 
-##### § 158 <a id="art-158"></a>
+54
 
 #### Stimmrechtsbeschwerde bei der Stimmregisterbereinigung
 
@@ -1782,29 +1798,27 @@ Rücktritt
 
 ##### § 161 <a id="art-161"></a>
 
-54
-
-#### 55
+55
 
 ##### § 162 <a id="art-162"></a>
 
-Stimmrechtsbeschwerde bei Volksbegehren und Referenden der Gemeinden<sup>225</sup>
+Stimmrechtsbeschwerde bei Volksbegehren und Referenden der Gemeinden<sup>233</sup>
 
-<sup>1</sup> Bei Volksbegehren ist die Stimmrechtsbeschwerde zulässig a. gegen Beschlüsse von Behörden der Gemeinden oder Gemeindeverbände, die ein Geschäft der Volksabstimmung oder dem fakultativen Referendum nicht unterstellen, b. gegen die Ungültigerklärung oder Änderung einer Unterschriftenliste bei ihrer Vorprüfung (§ 135), c. gegen die Verweigerung einer Stimmrechtsbescheinigung durch den Gemeinderat (§ 139), d. gegen Entscheide und Beschlüsse der Behörden von Gemeinden und Gemeindeverbänden, die das Nichtzustandekommen (§ 141), die Ungültigkeit (§ 141; §§ 39 und 43 des Gemeindegesetzes) oder den Rückzug eines Volksbegehrens (§ 146) feststellen,<sup>226</sup> e. wegen andern Unregelmässigkeiten bei der Behandlung von Volksbegehren.
+<sup>1</sup> Bei Volksbegehren ist die Stimmrechtsbeschwerde zulässig a. gegen Beschlüsse von Behörden der Gemeinden oder Gemeindeverbände, die ein Geschäft der Volksabstimmung oder dem fakultativen Referendum nicht unterstellen, b. gegen die Ungültigerklärung oder Änderung einer Unterschriftenliste bei ihrer Vorprüfung (§ 135), c. gegen die Verweigerung einer Stimmrechtsbescheinigung durch den Gemeinderat (§ 139), d. gegen Entscheide und Beschlüsse der Behörden von Gemeinden und Gemeindeverbänden, die das Nichtzustandekommen (§ 141), die Ungültigkeit (§ 141; §§ 39 und 43 des Gemeindegesetzes) oder den Rückzug eines Volksbegehrens (§ 146) feststellen,<sup>234</sup> e. wegen andern Unregelmässigkeiten bei der Behandlung von Volksbegehren.
 
-<sup>2</sup> Bei Referenden der Gemeinden ist die Stimmrechtsbeschwerde zulässig a. gegen den Entscheid des Regierungsrates, der das Nichtzustandekommen des Referendums feststellt (§ 146d), b. wegen anderen Unregelmässigkeiten bei der Behandlung des Referendums.<sup>227</sup>
+<sup>2</sup> Bei Referenden der Gemeinden ist die Stimmrechtsbeschwerde zulässig a. gegen den Entscheid des Regierungsrates, der das Nichtzustandekommen des Referendums feststellt (§ 146d), b. wegen anderen Unregelmässigkeiten bei der Behandlung des Referendums.<sup>235</sup>
 
-<sup>3</sup> Die Beschwerdefrist beträgt in den Fällen der Absätze 1a und b 10 Tage und im übrigen 20 Tage. <sup>228</sup>
+<sup>3</sup> Die Beschwerdefrist beträgt in den Fällen der Absätze 1a und b 10 Tage und im übrigen 20 Tage. <sup>236</sup>
 
 <sup>4</sup> Zur Stimmrechtsbeschwerde sind berechtigt a. wegen Ausschluss der Volksabstimmung oder des fakultativen Referendums jeder Stimmberechtigte der Gemeinde oder des Gemeindeverbandes, b. wegen Ungültigerklärung oder Änderung einer Unterschriftenliste bei der Vorprüfung das Initiativ- oder Referendumskomitee, c. wegen Verweigerung der Stimmrechtsbescheinigung der Betroffene und das Initiativ- oder Referendumskomitee, d. wegen Feststellung des Nichtzustandekommens, der Ungültigkeit oder des Rückzugs eines Volksbegehrens das Initiativ- oder Referendumskomitee und jeder Unterzeichner, e. wegen Unregelmässigkeiten bei der Behandlung des Referendums der Gemeinden die betroffenen Gemeinden.[^art_162-1]
 
-<sup>225</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die</sup> Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
+<sup>233</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die</sup> Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
 
-<sup>226</sup> <sup>Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).</sup>
+<sup>234</sup> <sup>Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).</sup>
 
-<sup>227</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die</sup> Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
+<sup>235</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die</sup> Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
 
-<sup>228</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die</sup> Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
+<sup>236</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die</sup> Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. 56
 
 [^art_162-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. 
 
@@ -1836,15 +1850,15 @@ Stimmrechtsbeschwerde bei Volksbegehren und Referenden der Gemeinden<sup>225</su
 
 <sup>3</sup> Bei Aufhebung einer Wahl oder Abstimmung trifft der Regierungsrat die nötigen Anordnungen.
 
-##### § 166 <a id="art-166"></a>
+#### 57
 
-56
+##### § 166 <a id="art-166"></a>
 
 <sup>3</sup> Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen gegen Massnahmen des Regierungsrates, welche mit Einsprache gemäss § 161 anfechtbar sind.[^art_166-1]
 
 [^art_166-1]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt. 
 
-#### 235 .
+#### 243 .
 
 ##### § 167 <a id="art-167"></a>
 
@@ -1853,9 +1867,9 @@ Stimmrechtsbeschwerden bei der Neuwahl des Kantonsrates und des Regierungsrates 
 [^art_167-1]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 [^art_167-2]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
-## IX. Kosten[^ix_kosten236-1]
+## IX. Kosten[^ix_kosten244-1]
 
-[^ix_kosten236-1]: Eingefügt durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+[^ix_kosten244-1]: Eingefügt durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
 ### § 167a [^art_167a-1] <a id="art-167a"></a>
 
@@ -1869,36 +1883,32 @@ Stimmrechtsbeschwerden bei der Neuwahl des Kantonsrates und des Regierungsrates 
 
 ### § 168 <a id="art-168"></a>
 
-57
+58
 
-c. Gesetz betreffend Abänderung der Bestimmungen des Organisationsgesetzes vom Jahre 1899 über die Verfassungsinitiative und das Gesetzesreferendum vom
+c. Gesetz betreffend Abänderung der Bestimmungen des Organisationsgesetzes vom Jahre 1899 über die Verfassungsinitiative und das Gesetzesreferendum vom 29. Januar 1908<sup>248</sup> , d. Gesetz über die unmittelbare Ausübung des Gesetzgebungsrechtes durch das Volk vom 29. Januar 1908 <sup>249</sup> .
 
-- 29. Januar 1908<sup>240</sup> ,
+<sup>2</sup> Gemäss Anhang <sup>250</sup> , der einen Bestandteil dieses Gesetzes bildet, werden geändert: a. Gesetz über die Organisation und Geschäftsführung des Grossen Rates (Grossratsgesetz) vom 28. Juni 1976 <sup>251</sup> , b. Gemeindegesetz vom 9. Oktober 1962 <sup>252</sup> .
 
-d. Gesetz über die unmittelbare Ausübung des Gesetzgebungsrechtes durch das Volk vom 29. Januar 1908 <sup>241</sup> .
-
-<sup>2</sup> Gemäss Anhang <sup>242</sup> , der einen Bestandteil dieses Gesetzes bildet, werden geändert: a. Gesetz über die Organisation und Geschäftsführung des Grossen Rates (Grossratsgesetz) vom 28. Juni 1976 <sup>243</sup> , b. Gemeindegesetz vom 9. Oktober 1962 <sup>244</sup> .
-
-## §§ 169 und 169a <sup>245</sup>
+## §§ 169 und 169a <sup>253</sup>
 
 ### § 170 <a id="art-170"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 1989 in Kraft. Es unterliegt dem fakultativen Volksreferendum<sup>246</sup> .
+Inkrafttreten Das Gesetz tritt am 1. Januar 1989 in Kraft. Es unterliegt dem fakultativen Volksreferendum<sup>254</sup> .
 
 Luzern, 25. Oktober 1988
 
 Im Namen des Grossen Rates Der Präsident: Erwin Bachmann Der Staatsschreiber: Viktor Baumeler
 
-<sup>240</sup> <sup>G IX 45 (SRL Nr. 15)</sup>
+<sup>248</sup> <sup>G IX 45 (SRL Nr. 15)</sup>
 
-<sup>241</sup> <sup>G IX 41 (SRL Nr. 16)</sup>
+<sup>249</sup> <sup>G IX 41 (SRL Nr. 16)</sup>
 
-<sup>242</sup> <sup>Die Änderungen des Grossratsgesetzes und des Gemeindegesetzes, die der Grosse Rat am</sup> 25. Oktober 1988 zusammen mit dem Stimmrechtsgesetz beschlossen hat, bilden gemäss § 168 Absatz 2 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Dezember 1988 in der Gesetzessammlung veröffentlicht wurde (G 1988 251). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
+<sup>250</sup> <sup>Die Änderungen des Grossratsgesetzes und des Gemeindegesetzes, die der Grosse Rat am</sup> 25. Oktober 1988 zusammen mit dem Stimmrechtsgesetz beschlossen hat, bilden gemäss § 168 Absatz 2 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Dezember 1988 in der Gesetzessammlung veröffentlicht wurde (G 1988 251). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
 
-<sup>243</sup> <sup>SRL Nr. 30</sup>
+<sup>251</sup> <sup>SRL Nr. 30</sup>
 
-<sup>244</sup> <sup>SRL Nr. 150</sup>
+<sup>252</sup> <sup>SRL Nr. 150</sup>
 
-<sup>245</sup> <sup>Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).</sup>
+<sup>253</sup> <sup>Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).</sup>
 
-<sup>246</sup> <sup>Die Referendumsfrist lief am 28. Dezember 1988 unbenützt ab (K 1988 1831).</sup>
+<sup>254</sup> <sup>Die Referendumsfrist lief am 28. Dezember 1988 unbenützt ab (K 1988 1831).</sup>
