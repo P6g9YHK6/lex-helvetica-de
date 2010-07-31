@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2010-07-01"
+version_date: "2010-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 52 Verordnung zum Personalgesetz (Personalverordnung) 
 
-## vom 24. September 2002* (Stand 1. Juli 2010)
+## vom 24. September 2002* (Stand 1. August 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_juli_2010-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_juli_2010-2],[^vom_24_september_2002_stand_1_juli_2010-3] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_august_201-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_august_201-2],[^vom_24_september_2002_stand_1_august_201-3] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_juli_2010-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_juli_2010-2]: SRL Nr. 38
-[^vom_24_september_2002_stand_1_juli_2010-3]: Fassung des Ingresses gemäss Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318). 
+[^vom_24_september_2002_stand_1_august_201-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_august_201-2]: SRL Nr. 38
+[^vom_24_september_2002_stand_1_august_201-3]: Fassung des Ingresses gemäss Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -915,8 +915,10 @@ Die wöchentliche Unterrichtsverpflichtung beträgt für
 - Lehrpersonen für das Fach Sport 29 Lektionen zu 45 Minuten
 - Lehrpersonen in Halbklassenunterricht für die 29 Lektionen zu 45 Minuten<sup>52</sup> Fächer Technisches Gestalten und Hauswirtschaft
 - Lehrpersonen in Gruppen- und Einzelunterricht 29 Lektionen zu 45 Minuten<sup>53</sup>
-- Lehrpersonen für Integrative Förderung auf 29 Lektionen zu 45 Minuten Primar- und Kindergartenstufe und auf Sekundarstufe I
-- Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.
+- Lehrpersonen für Integrative Förderung auf 29 Lektionen zu 45 Minuten<sup>54</sup> Primar- und Kindergartenstufe
+- Lehrpersonen für Integrative Förderung auf 28 Lektionen zu 45 Minuten<sup>55</sup> Sekundarstufe I
+- Lehrpersonen für die Musikschule 28 Lektionen zu 60 Minuten<sup>56</sup>
+- Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.<sup>57</sup>
 
 Entlastung für Klassenlehrpersonen 1 Lektion pro Woche
 
@@ -926,9 +928,17 @@ Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhal
 
 <sup>52</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).</sup>
 
-<sup>53</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).</sup> 34
+<sup>53</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).</sup>
 
-## B. Kantonale Schulen der Sekundarstufe I<sup>54</sup>
+<sup>54</sup> <sup>Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
+
+<sup>55</sup> <sup>Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
+
+<sup>56</sup> <sup>Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
+
+<sup>57</sup> <sup>Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bis-</sup> herige 8. Strich zum 10. Strich. 34
+
+## B. Kantonale Schulen der Sekundarstufe I<sup>58</sup>
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -944,7 +954,7 @@ Entlastung für
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-## C. Brückenangebote<sup>55</sup>
+## C. Brückenangebote<sup>59</sup>
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -958,11 +968,11 @@ Entlastung für
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-<sup>54</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
+<sup>58</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
 
-<sup>55</sup> <sup>Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 35
+<sup>59</sup> <sup>Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 35
 
-## D. Kantonale Schulen der Sekundarstufe II<sup>56</sup>
+## D. Kantonale Schulen der Sekundarstufe II<sup>60</sup>
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -986,7 +996,7 @@ Entlastung für
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-<sup>56</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 36
+<sup>60</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 36
 
 ## E. Kantonale Schulen der Tertiärstufe
 
@@ -1002,7 +1012,7 @@ Anhang 2
 
 ## Entlastungen an kantonalen Schulen (§ 80)
 
-## A. Kantonsschulen<sup>57</sup>
+## A. Kantonsschulen<sup>61</sup>
 
 Schulleitungen an Kantonsschulen:
 
@@ -1045,7 +1055,7 @@ Abteilungsleiterinnen und -leiter, Fachvorstände:
 
 Die Entlastung wird im Einzelfall von der Schulleitung festgelegt.
 
-<sup>57</sup> <sup>Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der</sup> Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 38
+<sup>61</sup> <sup>Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der</sup> Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 38
 
 ## B. Berufsschulen
 
@@ -1075,17 +1085,17 @@ Die Schulleitung ist für die Verwendung des Entlastungspools verantwortlich.
 
 Schulleitung
 
-- pro Klasse 1<sup>3</sup>⁄<sup>8</sup> Lektionen<sup>58</sup>
+- pro Klasse 1<sup>3</sup>⁄<sup>8</sup> Lektionen
 
-Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen.
+Integrative Förderung, integrative Sonderschulung, Tagesstrukturen, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung erlässt Richtlinien.<sup>62</sup>
 
-Sonderfunktionen (Schulpool) <sup>59</sup>
+Sonderfunktionen (Schulpool) <sup>63</sup>
 
 | – pro Klasse | 3/4 | Lektion |
 |---|---|---|
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
 
-<sup>58</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173).</sup>
+<sup>62</sup> <sup>Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
 
-<sup>59</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
+<sup>63</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
