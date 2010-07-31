@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.1](410.1%20Bildungsgesetz%20%28BiG%29.md) | Bildungsgesetz | BiG | 2005-08-01 | 2009-01-01 |
+| [410.1](410.1%20Bildungsgesetz%20%28BiG%29.md) | Bildungsgesetz | BiG | 2005-08-01 | 2010-08-01 |
 | [410.11](410.11%20Bildungsverordnung%20%28BiV%29.md) | Bildungsverordnung | BiV | 2006-08-01 | 2009-01-01 |
 | [410.12](410.12%20Verordnung%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20der%20Lehrpersonen%20%28Lehrpersonenverordnung%2C%20LPV%29.md) | Verordnung über das Anstellungsverhältnis der Lehrpersonen | Lehrpersonenverordnung, LPV | 2008-08-01 | 2009-01-01 |
 | [410.131](410.131%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Schuldienste.md) | Ausführungsbestimmungen über die Schuldienste |  | 2010-01-01 | 2010-01-01 ([OW OGS 2009, 060 - ABl 2009, 2209](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1213/pdf_file)) |
@@ -16,7 +16,7 @@
 | [410.21](410.21%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über die Schulkoordination |  | 1971-01-22 | 1971-01-22 |
 | [410.3](410.3%20Regionales%20Schulabkommen%20Zentralschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Zentralschweiz | RSZ | 2003-08-01 | 2003-08-01 |
 | [410.31](410.31%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Regionalen%20Schulabkommen%20Innerschweiz.md) | Kantonsratsbeschluss über den Beitritt zum Regionalen Schulabkommen Innerschweiz |  | 1993-10-15 | 1993-10-15 |
-| [410.311](410.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20gem%C3%A4ss%20Regionalem%20Schulabkommen%20Zentralschweiz%20anerkannten%E2%80%A6.md) | Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Zentralschweiz anerkannten Vertragsschulen |  | 2005-08-01 | 2009-08-01 |
+| [410.311](410.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20gem%C3%A4ss%20Regionalem%20Schulabkommen%20Zentralschweiz%20anerkannten%E2%80%A6.md) | Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Zentralschweiz anerkannten Vertragsschulen |  | 2005-08-01 | 2010-08-01 |
 | [410.4](410.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-01-01 | 2008-01-01 ([OW OGS 2006, 021 - ABl 2006, 439](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/859/pdf_file)) |
 | [410.41](410.41%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-10-20 | 2006-03-16 |
 | [410.411](410.411%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Reglement über die Anerkennung von Ausbildungsabschlüssen |  | 2003-08-26 | 2009-10-29 |
