@@ -3,24 +3,24 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2010-01-01"
+version_date: "2010-08-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
 source_format: "pdf"
 ---
 
-# Nr. 432 Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung 
+## Nr. 432 Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung 
 
-## vom 6. Juni 2006* (Stand 1. Januar 2010)
+## vom 6. Juni 2006 * (Stand 1. August 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_6_juni_2006_stand_1_januar_2010-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_6_juni_2006_stand_1_august_2010-1] , auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_6_juni_2006_stand_1_januar_2010-1]: SRL Nr. 430
+[^vom_6_juni_2006_stand_1_august_2010-1]: SRL Nr. 430
 
 ## I. Allgemeines
 
@@ -219,9 +219,9 @@ b. Brückenangebote
 
 [^art_16-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
-#### Aufnahme
-
 #### 22
+
+#### Aufnahme
 
 ##### § 17 <a id="art-17"></a>
 
@@ -483,19 +483,17 @@ Fachkundige individuelle Begleitung
 
 digen, gegen die Schul- oder Hausordnung und ähnliche Bestimmungen oder gegen Anordnungen der zuständigen Organe oder der Lehrpersonen verstossen.
 
-#### § 44 <a id="art-44"></a>
+#### § 44[^art_44-1] <a id="art-44"></a>
 
 Disziplinarmassnahmen
 
-<sup>1</sup> Gegen Lernende, die in einem Lehrverhältnis stehen, können folgende Disziplinarmassnahmen verfügt werden: a. Verweis (mündlich oder schriftlich), b. Wegweisung von der Unterrichtsstunde, c. Nachholen von Unterrichtseinheiten in der Freizeit, d. Orientierung des Anbieters der Bildung in beruflicher Praxis und der Erziehungsberechtigten, e. Wegweisung vom Unterricht für mehrere Tage oder Wochen, f. Androhung, bei der Dienststelle Berufs- und Weiterbildung eine Auflösung des Lehrverhältnisses zu beantragen (Ultimatum), g. Antrag bei der Dienststelle Berufs- und Weiterbildung auf Auflösung des Lehrverhältnisses.
+<sup>1</sup> Gegen Lernende können folgende Disziplinarmassnahmen verfügt werden: a. Verweis (mündlich oder schriftlich), b. Wegweisung von der Unterrichtsstunde, c. Nachholen von Unterrichtseinheiten in der Freizeit, d. Orientierung der Erziehungsberechtigten und gegebenenfalls des Anbieters der Bildung in beruflicher Praxis, e. Wegweisung vom Unterricht für mehrere Tage oder Wochen, f. Androhung des Ausschlusses aus der Schule (Ultimatum), g. Ausschluss aus der Schule mit oder ohne Eintrag im Zeugnis, h. Androhung, bei der Dienststelle Berufs- und Weiterbildung eine Auflösung des Lehrverhältnisses zu beantragen (Ultimatum), i. Antrag bei der Dienststelle Berufs- und Weiterbildung auf Auflösung des Lehrverhältnisses.
 
-<sup>2</sup> Gegen Lernende an Berufsmittelschulen und solche ohne Lehrverhältnis, welche eine Vollzeitschule besuchen, können folgende Disziplinarmassnahmen verfügt werden: a. Verweis (mündlich oder schriftlich), b. Wegweisung von der Unterrichtstunde, c. Wegweisung vom Unterricht für mehrere Tage oder Wochen, d. Androhung des Ausschlusses aus der Schule (Ultimatum), e. Ausschluss aus der Schule mit oder ohne Eintrag im Zeugnis.
+<sup>2</sup> Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren. Bei Disziplinarmassnahmen gemäss Absatz 1e–i sind die Erziehungsberechtigten und gegebenenfalls der Anbieter der Bildung in beruflicher Praxis anzuhören.
 
-<sup>3</sup> Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren. Bei Disziplinarmassnahmen gemäss Absatz 1e–g und Absatz 2c–e sind die Erziehungsberechtigten unmündiger Lernender und, sofern vorhanden, der Anbieter der Bildung in beruflicher Praxis ebenfalls anzuhören.
+[^art_44-1]: Fassung gemäss Änderung vom 15. Juni 2010, in Kraft seit dem 1. August 2010 (G 2010 103).
 
-#### 17
-
-##### § 45 <a id="art-45"></a>
+#### § 45 <a id="art-45"></a>
 
 Disziplinarkompetenzen
 
@@ -505,19 +503,15 @@ Disziplinarkompetenzen
 
 ## III. Ausbildung der Berufsbildnerinnen und Berufsbildner 
 
-### § 46 <a id="art-46"></a>
+### 17
 
-Kurse für Berufsbildnerinnen und Berufsbildner
-
-<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung sorgt für ein ausreichendes Angebot an Kursen für Berufsbildnerinnen und Berufsbildner.
-
-<sup>2</sup> Die Berufsbildnerinnen und Berufsbildner haben die Kurse gemäss den Vorgaben des Bundes zu besuchen.
+#### § 46 <a id="art-46"></a>
 
 <sup>3</sup> Über Gesuche um vollständige oder teilweise Befreiung vom Kursbesuch entscheidet die Dienststelle Berufs- und Weiterbildung.
 
-### § 47 <a id="art-47"></a>
+### Übertragung an Dritte
 
-Übertragung an Dritte
+#### § 47 <a id="art-47"></a>
 
 <sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kann die Durchführung von Kursen Dritten übertragen.
 
@@ -525,29 +519,31 @@ Kurse für Berufsbildnerinnen und Berufsbildner
 
 <sup>3</sup> Die Dritten haben die nach Abzug der Bundes- und Kantonsbeiträge und der Beiträge der Teilnehmerinnen und Teilnehmer verbleibenden Kosten zu tragen.
 
-### § 48 <a id="art-48"></a>
+### Bewilligung von Kursen Dritter
 
-Bewilligung von Kursen Dritter
+#### § 48 <a id="art-48"></a>
 
 <sup>1</sup> Kurse für Berufsbildnerinnen und Berufsbildner von Dritten können von der Dienststelle Berufs- und Weiterbildung bewilligt werden, wenn sie den Mindestvorschriften des Bundes genügen.
 
 <sup>2</sup> Die Dienststelle Berufs- und Weiterbildung kann bewilligte Kurse durch Kontrollbesuche und Befragungen der Teilnehmerinnen und Teilnehmer überprüfen und Einblick in die Kursunterlagen verlangen.
 
-### § 49 <a id="art-49"></a>
+### Kursausweis
 
-Kursausweis Den Teilnehmerinnen und Teilnehmern von kantonalen oder in kantonalem Auftrag durchgeführten Kursen für Berufsbildnerinnen und Berufsbildner stellt die Dienststelle Berufs- und Weiterbildung einen Kursausweis aus.
+#### § 49 <a id="art-49"></a>
 
-### § 50 <a id="art-50"></a>
+Den Teilnehmerinnen und Teilnehmern von kantonalen oder in kantonalem Auftrag durchgeführten Kursen für Berufsbildnerinnen und Berufsbildner stellt die Dienststelle Berufs- und Weiterbildung einen Kursausweis aus.
+
+### Weiterbildungskurse
+
+#### § 50 <a id="art-50"></a>
+
+<sup>1</sup> Freiwillige Weiterbildungskurse für Berufsbildnerinnen und Berufsbildner können von der Dienststelle Berufs- und Weiterbildung oder von Dritten durchgeführt werden.
+
+<sup>2</sup> Angebote Dritter können vom Kanton unterstützt werden.
+
+#### § 51 <a id="art-51"></a>
 
 18
-
-### § 51 <a id="art-51"></a>
-
-Kursgebühren
-
-<sup>1</sup> Die Teilnehmerinnen und Teilnehmer haben die Kursgebühren und die Kursunterlagen zu bezahlen.
-
-<sup>2</sup> Die Kursgebühren werden von der durchführenden Institution je nach Dauer und Umfang des Angebots festgelegt, wobei unter Berücksichtigung der Bundes- und Kantonsbeiträge weitgehende Kostendeckung zu erreichen ist.
 
 ## IV. Höhere Berufsbildung
 
@@ -578,8 +574,6 @@ Anerkennung und Controlling
 
 ##### § 54 <a id="art-54"></a>
 
-<sup>2</sup> Der Kanton fördert die Vorbereitungsangebote durch Information, Koordination und Beiträge im Rahmen der verfügbaren Mittel.
-
 ## V. Weiterbildung
 
 ### 1. Berufsorientierte Weiterbildung
@@ -598,7 +592,11 @@ Anerkennung und Controlling
 
 #### § 56 <a id="art-56"></a>
 
-20
+<sup>1</sup> Der Kanton fördert die allgemeine Weiterbildung durch Information und Beiträge im Rahmen der verfügbaren Mittel.
+
+<sup>2</sup> Er arbeitet mit den Anbieterinnen und Anbietern und deren Dachorganisationen zusammen.
+
+<sup>3</sup> Er kann sich an Weiterbildungsprojekten beteiligen.
 
 ## VI. Qualifikationsverfahren
 
@@ -606,36 +604,47 @@ Anerkennung und Controlling
 
 #### § 57 <a id="art-57"></a>
 
-Kompetenzzentrum
+20
 
-<sup>1</sup> Zur Durchführung von Qualifikationsverfahren in der beruflichen Grundbildung führt der Kanton ein Kompetenzzentrum mit folgenden Aufgaben: a. Durchführung der Qualifikationsverfahren in der beruflichen Grundbildung, b. Durchführung von Zwischenqualifizierungen in der beruflichen Grundbildung, c. Durchführung von besonderen Qualifikationsverfahren nach Anordnung der Dienststelle Berufs- und Weiterbildung, d. Antragstellung für die Ernennung von Chefexpertinnen und -experten sowie Expertinnen und Experten zuhanden der kantonalen Kommission für Qualifikationsverfahren, e. Sicherstellung der Qualifikation der Expertinnen und Experten, f. Vorbereitung der Geschäfte der kantonalen Kommission für Qualifikationsverfahren.[^art_57-1]
+b. Durchführung von Zwischenqualifizierungen in der beruflichen Grundbildung, c. Durchführung von besonderen Qualifikationsverfahren nach Anordnung der Dienststelle Berufs- und Weiterbildung, d. Antragstellung für die Ernennung von Chefexpertinnen und -experten sowie Expertinnen und Experten zuhanden der kantonalen Kommission für Qualifikationsverfahren, e. Sicherstellung der Qualifikation der Expertinnen und Experten, f. Vorbereitung der Geschäfte der kantonalen Kommission für Qualifikationsverfahren.<sup>51</sup>
 
 <sup>2</sup> Der Regierungsrat kann die Führung des Kompetenzzentrums privaten Organisationen übertragen.
 
-<sup>3</sup> Das Kompetenzzentrum wird durch die Prüfungsleitung geführt. Diese ist zusammen mit dem Prüfungssekretariat für alle operativen Fragen der Qualifikationsverfahren zuständig.[^art_57-2]
+<sup>3</sup> Das Kompetenzzentrum wird durch die Prüfungsleitung geführt. Diese ist zusammen mit dem Prüfungssekretariat für alle operativen Fragen der Qualifikationsverfahren zuständig.<sup>52</sup>
 
-[^art_57-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
-[^art_57-2]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
+#### § 58 <a id="art-58"></a>
 
-#### 21
+Kantonale Kommission für Qualifikationsverfahren
 
-##### § 58 <a id="art-58"></a>
+<sup>1</sup> Für die Aufsicht über die Qualifikationsverfahren wählt der Regierungsrat eine kantonale Kommission für Qualifikationsverfahren mit maximal 17 Mitgliedern. In der Kommission sind die Organisationen der Arbeitswelt, das Kompetenzzentrum, die Berufsfachschulen und die Dienststelle Berufs- und Weiterbildung vertreten. Der Regierungsrat bestimmt den Präsidenten oder die Präsidentin.
+
+<sup>2</sup> Die kantonale Kommission für Qualifikationsverfahren a. ernennt die Chefexpertinnen und -experten sowie die Expertinnen und Experten,<sup>53</sup> b. überwacht den ordnungsgemässen Prüfungsablauf, c. erlässt die notwendigen Anordnungen und Weisungen, d. erstattet dem Bildungs- und Kulturdepartement jährlich Bericht über Ablauf und Ergebnis der Qualifikationsverfahren, e. genehmigt jährlich das Prüfungsprogramm<sup>54</sup> .
 
 <sup>3</sup> Die Kommission für Qualifikationsverfahren wählt aus ihrer Mitte einen Vizepräsidenten oder eine Vizepräsidentin. Sie gibt sich eine Geschäftsordnung, die der Genehmigung der Dienststelle Berufs- und Weiterbildung bedarf.
 
-#### Ausschuss
+#### 21
 
-##### § 59[^art_59-1] <a id="art-59"></a>
+##### § 59<sup>55</sup> <a id="art-5955"></a>
 
-<sup>1</sup> Die Kommission für Qualifikationsverfahren bildet aus ihrer Mitte einen Ausschuss mit fünf Mitgliedern. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder die Kommissionspräsidentin. Die Dienststelle Berufs- und Weiterbildung und das Kompetenzzentrum sind im Ausschuss vertreten.
+Ausschuss
+
+<sup>1</sup> Die Kommission für Qualifikationsverfahren bildet aus ihrer Mitte einen Ausschuss mit fünf Mitgliedern. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder
+
+<sup>51</sup> <sup>Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup>
+
+<sup>52</sup> <sup>Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup>
+
+<sup>53</sup> <sup>Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup>
+
+<sup>54</sup> <sup>Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup>
+
+<sup>55</sup> <sup>Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup> die Kommissionspräsidentin. Die Dienststelle Berufs- und Weiterbildung und das Kompetenzzentrum sind im Ausschuss vertreten.
 
 <sup>2</sup> Der Ausschuss a. entscheidet über das Bestehen der Qualifikationsverfahren, b. behandelt Einsprachen, c. erfüllt weitere ihm von der Kommission übertragene Aufgaben.
 
-[^art_59-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
-
-#### Dienststelle Berufs- und Weiterbildung
-
 ##### § 60[^art_60-1] <a id="art-60"></a>
+
+Dienststelle Berufs- und Weiterbildung
 
 <sup>1</sup> Die Dienststelle Berufs- und Weiterbildung überwacht den Vollzug der gesetzlichen Bestimmungen sowie die Einhaltung der Anordnungen und Weisungen der Kommission für Qualifikationsverfahren. Selber erlässt sie Anordnungen und Weisungen für das Qualifikationsverfahren in Allgemeinbildung in der beruflichen Grundbildung. Sie vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und den anderen Kantonen.
 
@@ -643,23 +652,19 @@ Kompetenzzentrum
 
 [^art_60-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
-#### Benutzung der Infrastruktur
-
 ##### § 61 <a id="art-61"></a>
 
-Bei Bedarf sind die Räume und Einrichtungen von überbetrieblichen Kursen und Berufsfachschulen gegen entsprechende Abgeltung auch für Qualifikationsverfahren zur Verfügung zu stellen.
+Benutzung der Infrastruktur Bei Bedarf sind die Räume und Einrichtungen von überbetrieblichen Kursen und Berufsfachschulen gegen entsprechende Abgeltung auch für Qualifikationsverfahren zur Verfügung zu stellen.
 
 ##### § 62 <a id="art-62"></a>
 
-22
+Übrige Qualifikationsverfahren Die Qualifikationsverfahren an Berufsmittelschulen und Fachmittelschulen sowie an höheren Fachschulen richten sich nach den entsprechenden eidgenössischen und kantonalen Bestimmungen. Die Bestimmungen der §§ 57–69 kommen sinngemäss zur Anwendung, soweit sie dem übergeordneten Recht nicht widersprechen.
 
 ### 2. Rechte und Pflichten der Lernenden
 
 #### § 63 <a id="art-63"></a>
 
-Verhinderung
-
-<sup>1</sup> Wer ein Qualifikationsverfahren oder Teile davon aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Prüfungsleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Die Dienststelle Berufs- und Weiterbildung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+22
 
 <sup>2</sup> Bei unbegründeter Absenz hat die angemeldete Person die verursachten Kosten zu tragen. Die verpassten Teile des Qualifikationsverfahrens gelten als nicht bestanden.
 
@@ -677,23 +682,31 @@ Verwendung der Prüfungsstücke Über die Verwendung der Prüfungsstücke bei Qu
 
 Der Kanton nimmt seine Aufgaben bei den Qualifikationsverfahren in enger Zusammenarbeit mit den Organisationen der Arbeitswelt und den andern Kantonen wahr.
 
-#### 23
+#### § 67 <a id="art-67"></a>
 
-##### § 67 <a id="art-67"></a>
+Übertragung der Qualifikationsverfahren
+
+<sup>1</sup> Der Regierungsrat kann auf Antrag hin und nach Anhören der kantonalen Kommission für Qualifikationsverfahren Organisationen der Arbeitswelt mittels Leistungsauftrag die Durchführung der Qualifikationsverfahren in einem oder mehreren Berufen übertragen.
+
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung nimmt in dem für die Qualifikationsverfahren zuständigen Organ der beauftragten Organisationen Einsitz.
+
+<sup>3</sup> Die Bestimmungen der §§ 57–65 gelten sinngemäss.
 
 ### 4. Anrechnung von Lernleistungen und Nachholbildung
 
-#### § 68 <a id="art-68"></a>
+#### 23
 
-Anrechnung von Lernleistungen
+#### .
 
-<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung entscheidet in Zusammenarbeit mit den betroffenen Organisationen der Arbeitswelt über die Anerkennung nicht formal erworbener Bildung und die Zulassung zu Qualifikationsverfahren.
+##### § 68 <a id="art-68"></a>
 
-<sup>2</sup> Sie stellt einen Ausweis für die nicht formal erworbene Bildung aus (Validierung), wenn a. die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche Praxiserfahrung erworben worden sind, zusammengestellt und dokumentiert sind (Selbstevaluation) und b. diese Kompetenzen durch die zuständige Validierungsbehörde institutionell überprüft und anerkannt worden sind (Fremdevaluation)[^art_68-1] .
+<sup>2</sup> Sie stellt einen Ausweis für die nicht formal erworbene Bildung aus (Validierung), wenn a. die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche Praxiserfahrung erworben worden sind, zusammengestellt und dokumentiert sind (Selbstevaluation) und b. diese Kompetenzen durch die zuständige Validierungsbehörde institutionell überprüft und anerkannt worden sind (Fremdevaluation)[^art_68-1]
 
 [^art_68-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
-#### § 69 <a id="art-69"></a>
+#### 60
+
+##### § 69 <a id="art-69"></a>
 
 Nachholbildung
 
@@ -707,21 +720,13 @@ Nachholbildung
 
 ## VII. Beratungsangebote
 
-<sup>58</sup>
+<sup>59</sup>
 
-### 1. Berufs-, Studien- und Laufbahnberatung [^1_berufs_studien_und_laufbahnberatung_59-1]
-
-[^1_berufs_studien_und_laufbahnberatung_59-1]: Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
+### 1. Berufs-, Studien- und Laufbahnberatung
 
 #### § 70 <a id="art-70"></a>
 
 24
-
-<sup>3</sup> Sie hilft Jugendlichen und Erwachsenen bei der Zusammenstellung von Lernleistungen und Kompetenznachweisen.
-
-<sup>4</sup> Sie arbeitet mit den Betrieben, den Organisationen der Arbeitswelt und mit den Bildungsinstitutionen aller Stufen zusammen.
-
-<sup>5</sup> Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden so- wie anderen Institutionen im Bereich der beruflichen Integration ab.
 
 #### § 71 <a id="art-71"></a>
 
@@ -737,7 +742,7 @@ Fachpersonen
 
 [^art_72-1]: SRL Nr. 38
 
-#### 62
+#### 63
 
 ##### § 73 <a id="art-73"></a>
 
@@ -751,23 +756,23 @@ Kosten
 
 ### 2. Schulberatung (schulpsychologische Dienste)
 
-#### 25
+#### § 73a [^art_73a-1] <a id="art-73a"></a>
 
-##### § 73a <a id="art-73a"></a>
+Aufgaben Die Schulberatung (schulpsychologische Dienste) berät und unterstützt Jugendliche und Erziehende, Lehrpersonen, Schulleitungen, Berufsbildnerinnen und Berufsbildner in psychologischen und pädagogischen Fragen.
+
+[^art_73a-1]: Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
 ## VIII. Private Anbieterinnen
 
-### § 74 <a id="art-74"></a>
+### 25
 
-Anerkennung
-
-<sup>1</sup> Abschlüsse privater Anbieterinnen können anerkannt werden, wenn diese die gesetzlichen Vorgaben und die erforderlichen Qualitätsstandards erfüllen.
+#### § 74 <a id="art-74"></a>
 
 <sup>2</sup> Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der Dienststelle Berufs- und Weiterbildung. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
 
-### § 74a[^art_74a-1] <a id="art-74a"></a>
+### Zulassung zu Qualifikationsverfahren
 
-Zulassung zu Qualifikationsverfahren
+#### § 74a[^art_74a-1] <a id="art-74a"></a>
 
 <sup>1</sup> Private Anbieterinnen, die ihren Lernenden den Zugang zu den Qualifikationsverfahren gemäss § 57 gewährleisten wollen, haben bei der Dienststelle Berufs- und Weiterbildung um eine Bildungsbewilligung nachzusuchen.
 
@@ -775,23 +780,31 @@ Zulassung zu Qualifikationsverfahren
 
 [^art_74a-1]: Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
 
-### § 75 <a id="art-75"></a>
+### Beiträge an private Anbieterinnen
 
-Beiträge an private Anbieterinnen Beiträge an private Anbieterinnen können gewährt werden, wenn a. die Angebote einem öffentlichen Bedürfnis entsprechen, b. die Angebote allgemein offen stehen, c. die privaten Anbieterinnen während mindestens vier Jahren erfolgreich als Bildungsinstitution tätig waren.
+#### § 75 <a id="art-75"></a>
 
-### § 76 <a id="art-76"></a>
+Beiträge an private Anbieterinnen können gewährt werden, wenn a. die Angebote einem öffentlichen Bedürfnis entsprechen, b. die Angebote allgemein offen stehen, c. die privaten Anbieterinnen während mindestens vier Jahren erfolgreich als Bildungsinstitution tätig waren.
 
-26
+### Ausländische Studierende
 
-<sup>3</sup> Private Anbieterinnen, welche die Qualitätsanforderungen nicht mehr erfüllen, meldet die Dienststelle Berufs- und Weiterbildung der zuständigen Ausländerbehörde.[^art_76-1]
+### 67
+
+### 68
+
+#### § 76 <a id="art-76"></a>
+
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kontrolliert, ob die Qualität der Angebote von privaten Anbieterinnen, welche ausländische Studierende aufnehmen, die einer Aufenthaltsbewilligung bedürfen, den ausländerrechtlichen Anforderungen genügt.[^art_76-1]
+
+<sup>2</sup> Verfügen die privaten Anbieterinnen für die einzelnen Angebote über ein Qualitätssicherungssystem, das von der Dienststelle Berufs- und Weiterbildung gestützt auf die Vorgaben oder Empfehlungen des Bundes als angemessen beurteilt wird, gelten die Anforderungen in der Regel als erfüllt. Bei neu tätig werdenden Anbieterinnen sowie in anderen begründeten Fällen kann der Nachweis genügender Qualität für höchstens zwei Jahre auf andere Weise erbracht werden.
+
+<sup>3</sup> Private Anbieterinnen, welche die Qualitätsanforderungen nicht mehr erfüllen, meldet die Dienststelle Berufs- und Weiterbildung der zuständigen Ausländerbehörde.
 
 [^art_76-1]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 423).
 
-### § 77 <a id="art-77"></a>
+#### § 77 <a id="art-77"></a>
 
-Aufsicht
-
-<sup>1</sup> Das Bildungs- und Kulturdepartement kann die Dienststelle Berufs- und Weiterbildung oder Dritte mit der Aufsicht über private Anbieterinnen beauftragen. Die privaten Anbieterinnen werden darüber in Kenntnis gesetzt.
+26
 
 <sup>2</sup> Die Dienststelle Berufs- und Weiterbildung oder die mit der Aufsicht beauftragten Dritten erstatten dem Bildungs- und Kulturdepartement Bericht und stellen Antrag für zu ergreifende Massnahmen.
 
@@ -811,17 +824,17 @@ Grundsätze
 
 <sup>2</sup> Die übrigen Beiträge werden in der Regel als Pauschalen ausgerichtet, und zwar a. bei schulischen Angeboten und Kursen nach der Anzahl der Teilnehmerinnen und Teilnehmer, b. bei Informations- und Beratungsangeboten als Kostenbeitrag an die erbrachten Leistungen.
 
-#### 27
+#### § 79 <a id="art-79"></a>
 
-##### § 79 <a id="art-79"></a>
+Investitionsbeiträge
+
+<sup>1</sup> Für Investitionen in Gebäude und Mobiliar von Organisationen der Arbeitswelt und privaten Anbieterinnen, welche im Auftrag des Kantons Leistungen in der beruflichen Grundbildung und der höheren Berufsbildung erbringen, leistet der Kanton Investitionsbeiträge. Diese decken höchstens 50 Prozent der Kosten.
 
 <sup>2</sup> Gesuche um Investitionsbeiträge sind bei der Dienststelle Berufs- und Weiterbildung nach dessen Richtlinien einzureichen.
 
-#### Betriebsbeiträge an private Berufsfachschulen
+#### 27
 
 ##### § 80 <a id="art-80"></a>
-
-Bei privaten Berufsfachschulen richtet sich die Gewährung von Betriebsbeiträgen nach der mit dem Träger abgeschlossenen Leistungsvereinbarung. Die vom Kanton ausgerichteten Pauschalen decken höchstens 90 Prozent der Kosten. Mindestens 10 Prozent der Kosten sind vom privaten Träger zu übernehmen.
 
 #### Betriebsbeiträge an überbetriebliche Kurse
 
@@ -839,35 +852,39 @@ Bei privaten Berufsfachschulen richtet sich die Gewährung von Betriebsbeiträge
 
 Der Kanton trägt höchstens 80 Prozent der Kosten der obligatorischen Kurse für Berufsbildnerinnen und Berufsbildner gemäss Artikel 45 des Bundesgesetzes über die Berufsbildung.
 
+#### Betriebsbeiträge an die höhere Berufsbildung und die Weiterbildung
+
 ##### § 83 <a id="art-83"></a>
 
-28
+<sup>1</sup> Vorbereitungskurse auf eidgenössische Berufsprüfungen und höhere Fachprüfungen, die von privaten Trägern bereitgestellt werden, sowie Bildungsgänge an höheren Fachschulen mit privater Trägerschaft können mit Betriebsbeiträgen unterstützt werden. Diese berücksichtigen die interkantonal vereinbarten Ansätze und decken in der Regel höchstens 50 Prozent der Kosten eines Bildungsganges. Die Beiträge sind zugunsten der Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Kanton Luzern einzusetzen.[^art_83-1]
 
-c. für Angebote, deren Absolvierung gesetzlich vorgeschrieben ist. Die Beiträge decken höchstens 50 Prozent der Kosten.
+<sup>2</sup> Betriebsbeiträge an die berufsorientierte Weiterbildung werden ausgerichtet a. für Angebote zugunsten benachteiligter Zielgruppen oder Regionen, b. an die Entwicklungs- und Initialisierungskosten von besonders innovativen Angeboten (Anschubfinanzierung), c. für Angebote, deren Absolvierung gesetzlich vorgeschrieben ist. Die Beiträge decken höchstens 50 Prozent der Kosten.
 
 <sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten.
 
-#### Qualifikationsverfahren
+[^art_83-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
 ##### § 84 <a id="art-84"></a>
 
-<sup>1</sup> Die Anbieter der Bildung in beruflicher Praxis übernehmen die Kosten für die Infrastrukturbenützung, das Werkzeug und das Material für die Qualifikationsverfahren. In begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen diese Kosten ganz oder teilweise erlassen.
+28
+
+begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen diese Kosten ganz oder teilweise erlassen.
 
 <sup>2</sup> Die Entschädigung der Kommission für Qualifikationsverfahren und der Prüfungsexpertinnen und -experten wird vom Regierungsrat festgelegt.
 
 <sup>3</sup> Kandidatinnen und Kandidaten ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
 
-#### Beiträge an Projekte
-
 ##### § 85 <a id="art-85"></a>
+
+Beiträge an Projekte
 
 <sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kann im Rahmen der verfügbaren Mittel Pilotprojekte und Lehrstellenförderungsprojekte unterstützen, wenn a. die Ziele des Projektes mittel- und langfristig der Berufsbildung oder der Weiterbildung dienen, b. das Projekt den inhaltlichen und formalen Anforderungen zur Erreichung der Projektziele genügt, c. es eine wirkungsorientierte Erfolgskontrolle aufweist.
 
 <sup>2</sup> Die Projektbeiträge an Dritte decken höchstens 60 Prozent der Kosten.
 
-#### 29
-
 ##### § 86 <a id="art-86"></a>
+
+Übergangsbestimmung Für Bildungsangebote, die vom Bund gestützt auf Artikel 73 des Bundesgesetzes über die Berufsbildung und die dazugehörigen Vollzugsbestimmungen finanziert werden, gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
 
 ### 2. Gebühren und Schulgelder
 
@@ -881,13 +898,26 @@ Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Sch
 
 ## X. Schlussbestimmungen
 
-### 72 , . 73
+### § 88 <a id="art-88"></a>
 
-#### § 88 <a id="art-88"></a>
+29
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982[^art_88-1] , b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 [^art_88-2] , c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994
+a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982<sup>71</sup> , b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 <sup>72</sup> , c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 <sup>73</sup> , d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994 .
 
-[^art_88-1]: G 1982 125 (SRL Nr. 425)
-[^art_88-2]: G 1983 175 (SRL Nr. 443)
+<sup>74</sup>
 
-#### § 89 <a id="art-89"></a>
+### § 89 <a id="art-89"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 6. Juni 2006
+
+Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler
+
+<sup>71</sup> <sup>G 1982 125 (SRL Nr. 425)</sup>
+
+<sup>72</sup> <sup>G 1983 175 (SRL Nr. 443)</sup>
+
+<sup>73</sup> <sup>G 1998 62 (SRL Nr. 411)</sup>
+
+<sup>74</sup> <sup>G 1994 69 (SRL Nr. 450)</sup>
