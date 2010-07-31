@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.212.1](172.212.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Departement%20des%20Innern%20%28OV-EDI%29.md) | Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI) | OV-EDI | 2000-08-01 | 2010-01-01 ([AS 2009 5327](https://fedlex.data.admin.ch/eli/oc/2009/634)) |
+| [172.212.1](172.212.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Departement%20des%20Innern%20%28OV-EDI%29.md) | Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI) | OV-EDI | 2000-08-01 | 2010-08-01 ([AS 2010 3175](https://fedlex.data.admin.ch/eli/oc/2010/427)) |
