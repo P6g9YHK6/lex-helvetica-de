@@ -4,28 +4,28 @@ nr: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 short: "GymBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/502"
-version_date: "2008-08-01"
+version_date: "2010-08-01"
 type: "Verordnung"
 adopted: "2001-06-19"
 in_force_since: "2005-10-01"
 source_format: "pdf"
 ---
 
-# Nr. 502 Verordnung zum Gesetz über die Gymnasialbildung 
+## Nr. 502 Verordnung zum Gesetz über die Gymnasialbildung 
 
-## vom 19. Juni 2001* (Stand 1. August 2008)
+## vom 19. Juni 2001 * (Stand 1. August 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_19_juni_2001_stand_1_august_2008-1] , auf Antrag des Bildungsdepartementes,
+gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_19_juni_2001_stand_1_august_2010-1] , auf Antrag des Bildungsdepartementes,
 
 beschliesst:
 
-[^vom_19_juni_2001_stand_1_august_2008-1]: SRL Nr. 501
+[^vom_19_juni_2001_stand_1_august_2010-1]: SRL Nr. 501
 
 ## I. Schulorganisatorische Bestimmungen
 
-### 5
+### 4
 
 #### § 1 <a id="art-1"></a>
 
@@ -41,15 +41,14 @@ beschliesst:
 
 ### Ausbildungsgänge
 
-### .
-
 #### § 2 <a id="art-2"></a>
 
 <sup>1</sup> Langzeitgymnasium, Kurzzeitgymnasium und Maturitätsschule führen zur schweizerisch anerkannten Maturität.
 
-<sup>2</sup> Die Maturitätsprüfungen richten sich nach dem Reglement über die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^art_2-1]
+<sup>2</sup> Die Maturitätsprüfungen richten sich nach dem Reglement über die Maturitätsprüfungen im Kanton Luzern vom 15. April 2008[^art_2-1].[^art_2-2]
 
-[^art_2-1]: SRL Nr. 506
+[^art_2-1]: SRL Nr. 506. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^art_2-2]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
 ### Wochenstundentafel und Lehrplan
 
@@ -109,7 +108,9 @@ beschliesst:
 
 <sup>3</sup> Der Instrumental- oder der Gesangsunterricht kann an den Gymnasien des Kantons Luzern, an den kommunalen Musikschulen oder an der Musikhochschule der Fachhochschule Zentralschweiz belegt werden.
 
-<sup>4</sup> Die Lektionen im Einzelunterricht an den Gymnasien dauern in der Regel 40 Minuten, mindestens aber 30 Minuten.
+<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten.[^art_8-1]
+
+[^art_8-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
 #### § 9 <a id="art-9"></a>
 
@@ -121,11 +122,11 @@ Klassenbestände
 
 ## II. Organe
 
-### 1. Dienststelle Gymnasialbildung[^1_dienststelle_gymnasialbildung10-1]
+### 1. Dienststelle Gymnasialbildung[^1_dienststelle_gymnasialbildung12-1]
 
-[^1_dienststelle_gymnasialbildung10-1]: Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+[^1_dienststelle_gymnasialbildung12-1]: Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-#### . 12
+#### 14 .
 
 ##### § 9a [^art_9a-1] <a id="art-9a"></a>
 
@@ -143,7 +144,7 @@ Die Dienststelle Gymnasialbildung ist die zuständige Dienststelle gemäss § 26
 
 [^art_10-1]: Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-#### 15
+#### 17
 
 #### Aufgaben
 
@@ -203,7 +204,7 @@ Klassenkonferenz
 
 #### Übertritt aus der Volksschule
 
-#### 20 .
+#### 22 .
 
 ##### § 18[^art_18-1] <a id="art-18"></a>
 
@@ -239,7 +240,9 @@ Gäste
 
 <sup>3</sup> Über die Aufnahme und eine allfällige Wegweisung von Gästen entscheidet die Schulleitung.
 
-<sup>4</sup> Die Schulleitung kann Gäste als ordentliche Lernende aufnehmen, sofern sie die Bedingungen für eine definitive Promotion gemäss § 35 erfüllen.
+<sup>4</sup> Die Schulleitung kann Gäste als ordentliche Lernende aufnehmen, sofern sie die Promotionsbedingungen gemäss § 33 oder § 33a erfüllen.[^art_21-1]
+
+[^art_21-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
 ##### § 22 <a id="art-22"></a>
 
@@ -271,17 +274,28 @@ Eintritt ohne Vorkurs
 
 ## IV. Zeugnisse und Notengebung
 
-### § 26 <a id="art-26"></a>
+### 30
+
+#### § 26 <a id="art-26"></a>
 
 Zeugnisse der Langzeit- und Kurzzeitgymnasien
 
-<sup>1</sup> Am Schluss jedes Semesters erhalten die Lernenden ein Zeugnis.
+<sup>1</sup> Die Lernenden erhalten am Ende jeden Semesters ein Zeugnis.[^art_26-1]
 
 <sup>2</sup> Das Zeugnis enthält Leistungsnoten, allfällige Lernberichte, die Beurteilung des Arbeitsverhaltens und des Verhaltens in der Gemeinschaft, Absenzen sowie Beschlüsse und allfällige Bemerkungen der Klassenkonferenz.
 
-### § 27 <a id="art-27"></a>
+<sup>3</sup> Massgebend für die Promotion ist das Zeugnis am Ende jedes Schuljahres. Das Zeugnis am Ende des ersten Semesters jedes Schuljahres hat nur informativen Charakter.[^art_26-2]
+
+<sup>4</sup> In den Promotionsfächern gelten die Noten im Jahreszeugnis als Jahresnoten, unabhängig davon, ob sie ein Semester oder ein Jahr unterrichtet wurden.
+
+[^art_26-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
+[^art_26-2]: Fassung gemäss Änderung vom 19. Januar 2010, in Kraft seit dem 1. August 2010 (G 2010 15).
+
+#### § 27 <a id="art-27"></a>
 
 10
+
+<sup>3</sup> Am Ende des ersten, des dritten und des fünften Semesters wird von den Lernenden und von den Lehrpersonen ein Zwischenbericht erstellt.
 
 ### Leistungsbeurteilung
 
@@ -307,21 +321,15 @@ Zeugnisse der Langzeit- und Kurzzeitgymnasien
 
 Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit den folgenden ganzen Noten beurteilt: I = gut
 
-### Festlegung der Noten
+### 11
 
 #### § 30 <a id="art-30"></a>
 
-<sup>1</sup> Die Zeugnisnoten werden von den Fachlehrpersonen gestützt auf die Lernkontrollen erteilt.
+#### § 31[^art_31-1] <a id="art-31"></a>
 
-<sup>2</sup> Die Zeugnisnoten an Langzeit- und Kurzzeitgymnasien setzen sich aus der Bewertung von mindestens zwei schriftlichen oder gleichwertig dokumentierten Arbeiten je Semester zusammen.
+Zwischenberichte Sofern die Promotion von Lernenden eines Langzeit- oder Kurzzeitgymnasiums gefährdet oder deren Verhalten ungenügend ist, kann die Schule während des Schuljahres mündliche oder schriftliche Zwischenberichte abgeben.
 
-<sup>3</sup> Die Zeugnisnoten an der Maturitätsschule für Erwachsene setzen sich aus mindestens vier Einzelnoten, im Vorkurs aus mindestens zwei Einzelnoten, zusammen.
-
-<sup>4</sup> Liegen wichtige Gründe wie Krankheit, Unfall oder begründete Ortsabwesenheit über längere Zeit vor, kann die Schulleitung auf die Notengebung ganz oder teilweise verzichten.
-
-### 11
-
-#### § 31 <a id="art-31"></a>
+[^art_31-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
 ## V. Promotion
 
@@ -329,17 +337,29 @@ Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit den folgen
 
 Promotionsfächer Promotionsfächer sind: a. die in der Wochenstundentafel aufgeführten Grundlagenfächer sowie das Schwerpunkt- und das Ergänzungsfach, b. alle Zusatzfächer mit Ausnahme der Klassenstunde.
 
-### § 33 <a id="art-33"></a>
+### § 33[^art_33-1] <a id="art-33"></a>
 
-Promotion
+Promotion an Langzeit- und Kurzzeitgymnasien
 
-<sup>1</sup> Die Klassenkonferenz entscheidet an Langzeit- und Kurzzeitgymnasien am Ende jedes Semesters über die Promotion der Lernenden ins nächste Semester.
+<sup>1</sup> An den Langzeit- und Kurzzeitgymnasien entscheidet die Klassenkonferenz am Ende des Schuljahres über die Promotion der Lernenden in das nächste Schuljahr.
 
-<sup>2</sup> Die Klassenkonferenz entscheidet an der Maturitätsschule für Erwachsene am Ende des zweiten und des vierten Semesters über die Promotion der Lernenden ins nächste Schuljahr.
+<sup>2</sup> Bei schuljahrübergreifenden Auszeiten entscheidet die Klassenkonferenz über die Promotion nach der Rückkehr der Lernenden auf der Basis der Noten aus den beiden Teil-Schuljahren.
+
+<sup>3</sup> Lernende werden promoviert, wenn ihr Jahreszeugnis. a. einen Durchschnitt gemäss § 34 Absatz 1 von mindestens 4,00 und in den Promotionsfächern gemäss § 34 Absatz 2 höchstens eineinhalb Mangelpunkte oder b. einen Durchschnitt von mindestens 4,30 und höchstens zwei Mangelpunkte aufweist.
+
+<sup>4</sup> Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
+
+[^art_33-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
+
+### § 33a[^art_33a-1] <a id="art-33a"></a>
+
+12
 
 <sup>3</sup> Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
 
-<sup>4</sup> Die Promotion kann Lernenden an der Maturitätsschule für Erwachsene verweigert werden, wenn sie mehr als einen Sechstel der erteilten Unterrichtsstunden nicht besucht haben.
+<sup>4</sup> Die Promotion kann Lernenden verweigert werden, wenn sie mehr als einen Sechstel der erteilten Unterrichtsstunden nicht besucht haben.
+
+[^art_33a-1]: Eingefügt durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
 ### § 34 <a id="art-34"></a>
 
@@ -349,43 +369,27 @@ Notendurchschnitt und Mangelpunkte
 
 <sup>2</sup> Für die Berechnung der Mangelpunkte zählen sämtliche Promotionsfächer gemäss § 32 mit Ausnahme von Tastaturschreiben, Technischem Gestalten und Hauswirtschaft.
 
-### § 35 <a id="art-35"></a>
+## §§ 35–37[^35_3735-1]
 
-12
+[^35_3735-1]: Aufgehoben durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
-### § 36 <a id="art-36"></a>
-
-Bedingte Promotion
-
-<sup>1</sup> Wer die Anforderungen für die definitive Promotion an Langzeit- und Kurzzeitgymnasien nicht erfüllt, wird bedingt promoviert.
-
-<sup>2</sup> Bedingt promovierten Lernenden wird eine Probezeit bis zum Ende des nächsten Semesters auferlegt.
-
-<sup>3</sup> Die Probezeit ist beendet, wenn im nächsten Semesterzeugnis die Bedingungen für die definitive Promotion erfüllt werden.
-
-### § 37 <a id="art-37"></a>
-
-Rückversetzung
-
-<sup>1</sup> Lernende an Langzeit- und Kurzzeitgymnasien werden in die nächsttiefere Klasse zurückversetzt, wenn sie in zwei aufeinanderfolgenden Semestern die Bedingungen für die definitive Promotion nicht erfüllen. § 38 bleibt vorbehalten.
-
-<sup>2</sup> Das erste Semester nach einer Rückversetzung gilt als Probezeit.
-
-### § 38 <a id="art-38"></a>
+### § 38 [^art_38-1] <a id="art-38"></a>
 
 Wiederholung von Schuljahren
 
-<sup>1</sup> Lernende dürfen in der Regel nur einmal ein Schuljahr wiederholen. Eine zweite Wiederholung ist nur möglich, wenn dafür eine schulpsychologische Empfehlung vorliegt.[^art_38-1]
+<sup>1</sup> Lernende, welche die Promotionsbedingungen nicht erfüllen, haben das Schuljahr zu wiederholen.
 
-<sup>2</sup> Eine Wiederholung des ersten Schuljahres an Langzeit- und Kurzzeitgymnasien ist in der Regel nicht möglich.
+<sup>2</sup> Lernende dürfen in der Regel nur einmal ein Schuljahr wiederholen. Eine zweite Wiederholung ist nur möglich, wenn dafür eine schulpsychologische Empfehlung vorliegt.
 
-<sup>3</sup> Das gleiche Schuljahr kann nur einmal wiederholt werden.
+<sup>3</sup> Eine Wiederholung des ersten Schuljahres an Langzeit- und Kurzzeitgymnasien ist in der Regel nicht möglich.
 
-<sup>4</sup> Für Lernende, welche die Maturitätsprüfung nicht bestanden haben, gelten die Absätze 1 bis 3 nicht.
+<sup>4</sup> Das gleiche Schuljahr kann nur einmal wiederholt werden.
 
-<sup>5</sup> An der Maturitätsschule für Erwachsene können der Vorkurs sowie ein weiteres Schuljahr wiederholt werden.
+<sup>5</sup> Für Lernende, welche die Maturitätsprüfung nicht bestanden haben, gelten die Absätze 2 und 4 nicht.
 
-[^art_38-1]: Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+<sup>6</sup> An der Maturitätsschule für Erwachsene können der Vorkurs sowie ein weiteres Schuljahr wiederholt werden.
+
+[^art_38-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
 ## VI. Betriebliche Bestimmungen
 
@@ -433,15 +437,29 @@ Wiederholung von Schuljahren
 
 <sup>2</sup> Lernende, die dem Unterricht unbegründet fernbleiben, können disziplinarisch bestraft werden.
 
+<sup>3</sup> Die Absenzen an Langzeit- und Kurzzeitgymnasien werden jeweils Ende Semester abgerechnet und im Jahreszeugnis semesterweise ausgewiesen.[^art_44-1]
+
+[^art_44-1]: Eingefügt durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
+
+### 38
+
+### Ausschluss aus der Maturitätsschule für Erwachsene
+
+#### § 44a <a id="art-44a"></a>
+
+Lernende, welche ihren Zahlungspflichten trotz Mahnung nicht nachkommen, können von der Maturitätsschule für Erwachsene ausgeschlossen werden.
+
 #### § 45 <a id="art-45"></a>
 
 14
 
+<sup>2</sup> Lernende, die während der obligatorischen Schulpflicht austreten oder austreten müssen, haben ihre Schulpflicht in einer anderen Schule zu erfüllen.
+
 #### § 45a[^art_45a-1] <a id="art-45a"></a>
 
-Sicherheit beim Schwimmen und Baden Bei den Langzeit- und den Kurzzeitgymnasien muss das Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, von mindestens einer erwachsenen Person überwacht werden, die über das Brevet I (Rettungsschwimmen) der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt.
+Sicherheit beim Schwimmen und Baden Bei den Langzeit- und den Kurzzeitgymnasien muss das Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, von mindestens einer erwachsenen Person überwacht werden, die über das Brevet I (Rettungsschwimmen) der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.
 
-[^art_45a-1]: Eingefügt durch Änderung vom 20. September 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 295). 
+[^art_45a-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
 #### § 45b[^art_45b-1] <a id="art-45b"></a>
 
@@ -542,7 +560,7 @@ Angebote zur Begabungsförderung
 
 ### 3. Schuldienste
 
-#### 29 .
+#### 44 .
 
 ##### § 56[^art_56-1] <a id="art-56"></a>
 
@@ -567,7 +585,7 @@ Rechtsmittel
 
 19
 
-### § 58a<sup>37</sup> <a id="art-58a"></a>
+### § 58a<sup>52</sup> <a id="art-58a"></a>
 
 ### § 59 <a id="art-59"></a>
 
@@ -577,4 +595,4 @@ Luzern, 19. Juni 2001
 
 Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler
 
-<sup>37</sup> <sup>Aufgehoben durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).</sup>
+<sup>52</sup> <sup>Aufgehoben durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).</sup>
