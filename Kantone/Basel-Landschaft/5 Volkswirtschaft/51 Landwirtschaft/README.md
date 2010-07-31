@@ -18,5 +18,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [513.11](513.11%20Verordnung%20%C3%BCber%20die%20landwirtschaftliche%20Pacht.md) | Verordnung über die landwirtschaftliche Pacht |  | 1998-07-01 | 1998-07-01 |
-| [514.11](514.11%20Verordnung%20%C3%BCber%20die%20Investitionshilfen%20in%20der%20Landwirtschaft.md) | Verordnung über die Investitionshilfen in der Landwirtschaft |  | 2006-01-01 | 2006-01-01 |
+| [514.11](514.11%20Verordnung%20%C3%BCber%20die%20Investitionshilfen%20in%20der%20Landwirtschaft.md) | Verordnung über die Investitionshilfen in der Landwirtschaft |  | 2006-01-01 | 2010-08-01 |
 | [517](517%20Gesetz%20%C3%BCber%20den%20Anbau%20und%20die%20Abgabe%20von%20Hanf%20und%20Hanfprodukten.md) | Gesetz über den Anbau und die Abgabe von Hanf und Hanfprodukten |  | 2006-01-01 | 2006-01-01 |
