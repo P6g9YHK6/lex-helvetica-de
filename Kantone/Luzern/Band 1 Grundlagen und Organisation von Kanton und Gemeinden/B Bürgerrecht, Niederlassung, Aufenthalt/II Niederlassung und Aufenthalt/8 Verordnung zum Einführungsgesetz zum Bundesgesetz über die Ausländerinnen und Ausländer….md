@@ -3,7 +3,7 @@ canton: "LU"
 nr: "8"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/8"
-version_date: "2010-01-01"
+version_date: "2010-08-01"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "1972-01-04"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 8 Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz 
 
-## vom 27. November 2009* (Stand 1. Januar 2010)
+## vom 27. November 2009* (Stand 1. August 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 1 Absatz 2 des Organisationsgesetzes vom 13. Mai 1995[^vom_27_november_2009_stand_1_januar_2010-1], § 27 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer vom 14. September 2009[^vom_27_november_2009_stand_1_januar_2010-2] sowie auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_27_november_2009_stand_1_januar_2010-3] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf § 1 Absatz 2 des Organisationsgesetzes vom 13. Mai 1995[^vom_27_november_2009_stand_1_august_2010-1], § 27 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer vom 14. September 2009[^vom_27_november_2009_stand_1_august_2010-2] sowie auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_27_november_2009_stand_1_august_2010-3] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_27_november_2009_stand_1_januar_2010-1]: SRL Nr. 20
-[^vom_27_november_2009_stand_1_januar_2010-2]: SRL Nr. 7 (G 2009 349)
-[^vom_27_november_2009_stand_1_januar_2010-3]: SRL Nr. 680
+[^vom_27_november_2009_stand_1_august_2010-1]: SRL Nr. 20
+[^vom_27_november_2009_stand_1_august_2010-2]: SRL Nr. 7 (G 2009 349)
+[^vom_27_november_2009_stand_1_august_2010-3]: SRL Nr. 680
 
 ## I. Zuständige Behörden
 
@@ -36,6 +36,13 @@ Justiz- und Sicherheitsdepartement Das Justiz- und Sicherheitsdepartement übt u
 ### § 2 <a id="art-2"></a>
 
 Amt für Migration Das Amt für Migration ist die zuständige kantonale Behörde gemäss AuG und AsylG sowie gemäss deren Ausführungserlassen, soweit nicht ausdrücklich eine andere Behörde als zuständig bezeichnet ist.
+
+### § 2a[^art_2a-1] <a id="art-2a"></a>
+
+Ansprechstelle für Integrationsfragen Kantonale Ansprechstelle für Integrationsfragen gemäss Artikel 57 Absatz 3 AuG und § 5 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer vom 14. September 2009[^art_2a-2]  ist die Fachstelle Gesellschaftsfragen der Dienststelle Soziales und Gesellschaft.
+
+[^art_2a-1]: Eingefügt durch Änderung vom 6. Juli 2010, in Kraft seit dem 1. August 2010 (G 2010 125).
+[^art_2a-2]: SRL Nr. 7
 
 ### § 3 <a id="art-3"></a>
 
@@ -53,11 +60,11 @@ Einreichung der Gesuche Gesuche für eine Anwesenheitsbewilligung sind dem Amt f
 
 ### § 6 <a id="art-6"></a>
 
-Wirtschaftliche Begutachtung Bei der Behandlung von Gesuchen ist dem gesamten volkswirtschaftlichen Interesse sowie den wirtschaftlichen Besonderheiten und Bedürfnissen innerhalb der einzelnen Erwerbszweige und Regionen Rechnung zu tragen.
+Wirtschaftliche Begutachtung Bei der Behandlung von Gesuchen ist dem gesamten volkswirtschaftlichen Interesse sowie den wirtschaftlichen Besonderheiten und Bedürfnissen innerhalb der einzelnen Erwerbszweige und Regionen Rechnung zu tragen. 3
 
 ### § 7 <a id="art-7"></a>
 
-Rechtsverweis Im Asylbereich richtet sich das Verfahren nach der Asylgesetzgebung. 3
+Rechtsverweis Im Asylbereich richtet sich das Verfahren nach der Asylgesetzgebung.
 
 ## III. Härtefallkommission
 
@@ -77,14 +84,14 @@ Rechtsverweis Im Asylbereich richtet sich das Verfahren nach der Asylgesetzgebun
 
 <sup>1</sup> Die Erhebung der Gebühren richtet sich nach der Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG) vom 24. Oktober 2007[^art_9-1] und dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_9-2] .
 
-<sup>2</sup> Die Gebühren für ein kantonales Verfahren dürfen die Höchstansätze von Artikel 8 der Gebührenverordnung AuG nicht übersteigen.
+<sup>2</sup> Die Gebühren für ein kantonales Verfahren dürfen die Höchstansätze von Artikel 8 der Gebührenverordnung AuG nicht übersteigen. 4
 
 [^art_9-1]: SR 142.209. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 [^art_9-2]: SRL Nr. 681
 
 ### § 10 Höhe <a id="art-10"></a>
 
-<sup>1</sup> Das Amt für Migration und die Gemeinden beziehen die Höchstgebühren nach der Gebührenverordnung AuG. 4
+<sup>1</sup> Das Amt für Migration und die Gemeinden beziehen die Höchstgebühren nach der Gebührenverordnung AuG.
 
 <sup>2</sup> Sie beziehen zudem für
 
@@ -106,17 +113,17 @@ chem Aufwand, wenn der Anfrager oder die Anfragerin ein wirtschaftliches Interes
 | h. | die Erledigterklärung infolge Rückzugs des Gesuchs | Fr.   50.– |
 |---|---|---|
 
-<sup>3</sup> Die Gemeinde bezieht zudem für weitere Tätigkeiten die Gebühren nach der Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 2003[^art_10-1] .
+<sup>3</sup> Die Gemeinde bezieht zudem für weitere Tätigkeiten die Gebühren nach der Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010[^art_10-1] .
 
 <sup>4</sup> Für Verfügungen und Dienstleistungen, die auf Ersuchen hin dringlich oder ausserhalb der normalen Arbeitszeit erlassen oder verrichtet werden, sowie für Verfahren und Dienstleistungen von aussergewöhnlichem Umfang oder besonderer Schwierigkeit können Zuschläge bis zu 50 Prozent der Gebühr erhoben werden.
 
-[^art_10-1]: SRL Nr. 687
+[^art_10-1]: SRL Nr. 687 (G 2010 296)
 
 ## V. Schlussbestimmungen
 
 ### § 11 <a id="art-11"></a>
 
-Aufhebung eines Erlasses Die Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer und zum Asylgesetz vom 12. Dezember 2000[^art_11-1]  wird aufgehoben.
+Aufhebung eines Erlasses Die Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer und zum Asylgesetz vom 12. Dezember 2000[^art_11-1]  wird aufgehoben. 5
 
 [^art_11-1]: G 2000 425 (SRL Nr. 7)
 
