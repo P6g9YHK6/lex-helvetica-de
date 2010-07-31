@@ -20,4 +20,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [631.1](631.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2010-07-01 |
-| [631.11](631.11%20Verordnung%20zum%20Steuergesetz%20%28StV%29.md) | Verordnung zum Steuergesetz | StV | 2001-01-01 | 2001-01-01 |
+| [631.11](631.11%20Verordnung%20zum%20Steuergesetz%20%28StV%29.md) | Verordnung zum Steuergesetz | StV | 2001-01-01 | 2010-08-01 |
