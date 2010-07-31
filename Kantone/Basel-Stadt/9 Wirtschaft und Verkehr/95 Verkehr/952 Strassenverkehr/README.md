@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [952.200](952.200%20Verordnung%20%C3%BCber%20den%20Strassenverkehr%20%28Strassenverkehrsverordnung%2C%20StVO%29.md) | Verordnung über den Strassenverkehr | Strassenverkehrsverordnung, StVO | 2005-01-01 | 2010-04-09 |
 | [952.250](952.250%20Reglement%20%C3%BCber%20die%20Versteigerung%20von%20Kontrollschildern%20im%20Internet.md) | Reglement über die Versteigerung von Kontrollschildern im Internet |  | 2007-07-01 | 2007-07-01 |
+| [952.260](952.260%20Reglement%20%C3%BCber%20Wunschkontrollschilder.md) | Reglement über Wunschkontrollschilder |  | 2010-08-01 | 2010-08-01 |
 | [952.560](952.560%20Verordnung%20%C3%BCber%20die%20Parkraumbewirtschaftung%20%28Parkraumbewirtschaftungsverordnung%2C%20PRBV%29.md) | Verordnung über die Parkraumbewirtschaftung | Parkraumbewirtschaftungsverordnung, PRBV | 1994-03-20 | 2009-01-01 |
 | [952.600](952.600%20Verordnung%20%C3%BCber%20den%20Betrieb%20der%20Parkgaragen%20Elisabethen%2C%20Steinen%2C%20City%E2%80%A6%20%28Parkgaragenverordnung%29.md) | Verordnung über den Betrieb der Parkgaragen Elisabethen, Steinen, City, Storchen und St. Jakob sowie des Parkplatzes St. Jakob | Parkgaragenverordnung | 2001-04-01 | 2007-07-01 |
 | [952.601](952.601%20Vorschriften%20%C3%BCber%20die%20Benutzung%20der%20Parkh%C3%A4user%20City%2C%20Elisabethen%2C%20Steinen%20und%20Storchen%E2%80%A6%20%28Hausordnung%29.md) | Vorschriften über die Benutzung der Parkhäuser City, Elisabethen, Steinen und Storchen sowie St. Jakob mit Aussenparkfläche | Hausordnung | 2001-04-01 | 2007-07-01 |
