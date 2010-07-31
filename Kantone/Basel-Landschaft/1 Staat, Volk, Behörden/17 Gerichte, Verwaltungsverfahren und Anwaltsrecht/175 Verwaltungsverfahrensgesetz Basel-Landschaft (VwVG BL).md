@@ -4,7 +4,7 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2010-07-01"
+version_date: "2010-08-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
@@ -629,242 +629,243 @@ durch die Justiz-, Polizei- und Militärdirektion herstellen.
 
 85 - 1.9.2010 17 18
 
-den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...<sup>1</sup>
+### § 46a Verjährung öffentlich-rechtlicher Geldforderungen des Kantons G. Schlussbestimmungen <a id="art-46a"></a>
 
-### § 46a Verjährung öffentlich-rechtlicher Geldforderungen des Kantons <a id="art-46a"></a>
+<sup>1</sup> Öffentlich-rechtliche Geldforderungen des Kantons können spätestens 5 Jahre,
 
-<sup>1</sup> Öffentlich-rechtliche Geldforderungen des Kantons können spätestens 5 Jahre, bei Stillstand oder Unterbrechung der Verjährung spätestens 15 Jahre nach
-
-### § 50 Änderung des Sachversicherungsgesetzes <a id="art-50"></a>
+| bei Stillstand oder Unterbrechung der Verjährung spätestens 15 Jahre nach | § 48 | Änderung des Gemeindegesetzes |
+|---|---|---|
 
 Erfüllung des Forderungstatbestands festgesetzt werden.
 
-<sup>2</sup> Das Gesetz vom 12. Januar 1981 über die Versicherung von Gebäuden, Grund-
+<sup>1</sup> Das Gesetz vom 28. Mai 1970 über die Organisation und die Verwaltung der
 
-<sup>2</sup> Öffentlich-rechtliche Geldforderungen des Kantons verjähren 5 Jahre, nachdem stücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...<sup>3</sup> sie rechtskräftig festgesetzt worden sind, bei Stillstand oder Unterbrechung der Verjährung, jedoch spätestens 10 Jahre nach Ablauf des Jahres, in dem sie
-
-## ...<sup>4</sup>
-
-### § 51 <a id="art-51"></a>
-
-rechtskräftig festgesetzt worden sind.
-
-<sup>3</sup> Die Verjährung beginnt nicht oder steht still
-
-### § 52 Änderung des Wasserversorgungsgesetzes <a id="art-52"></a>
-
-a. während eines Einsprache-, Beschwerde- oder Revisionsverfahrens;
-
-<sup>5</sup> Das Gesetz vom 3. April 1967 über die Wasserversorgung der basellandschaftb. solange die öffentlich-rechtliche Geldforderung sichergestellt oder gestundet lichen Gemeinden (Wasserversorgungsgesetz) wird wie folgt geändert: ...<sup>6</sup> ist;
-
-c. solange weder die pflichtige noch die mithaftende Person in der Schweiz
-
-### § 53 Änderung des Einführungsgesetzes zum <a id="art-53"></a>
-
-Wohnsitz oder Aufenthalt haben.
-
-## Landwirtschaftsgesetz
-
-<sup>4</sup> Die Verjährung beginnt neu mit
-
-<sup>7</sup> Das Gesetz vom 8. Mai 1958 betreffend die Einführung des Bundesgesetzes a. jeder auf Feststellung oder Geltendmachung der öffentlich-rechtlichen Geldüber die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes forderung gerichteten Amtshandlung, die einer pflichtigen oder mithaftenden (LG) wird wie folgt geändert: ...<sup>8</sup> Person zur Kenntnis gebracht wird;
-
-b. jeder ausdrücklichen Anerkennung der öffentlich-rechtlichen Geldforderung
-
-### 9
-
-#### § 54 Änderung des Einführungsgesetzes zum bäuerlichen <a id="art-54"></a>
-
-durch die pflichtige oder mithaftende Person;
-
-## Grundbesitz
-
-c. der Einreichung eines Erlassgesuches; Das kantonale Einführungsgesetz vom 9. Oktober 1952 zum Bundesgesetz vom d. der Einleitung einer Strafverfolgung. 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes wird wie folgt
-
-<sup>4</sup> Abweichende Bestimmungen in anderen Erlassen bleiben vorbehalten. geändert: ...<sup>10</sup>
-
-<sup>2</sup>
-
-### § 47 Übergangsbestimmung <a id="art-47"></a>
-
-### 12
-
-#### § 55 Änderung des Jagdgesetzes <a id="art-55"></a>
-
-Für die bei Inkrafttreten dieser Gesetzesänderung vom 10. Juni 2004 hängigen <sup>11</sup> Das Jagdgesetz vom 14. September 1967 wird wie folgt geändert: ... Verfahren gelten die bisherigen Bestimmungen.
-
-### 14
-
-#### § 56 Änderung des Fischereigesetzes <a id="art-56"></a>
-
-<sup>13</sup> Das Fischereigesetz vom 24. Juni 1981 wird wie folgt geändert: ...
-
-## G. Schlussbestimmungen
-
-### § 57 Änderung des Schulgesetzes <a id="art-57"></a>
-
-### § 48 Änderung des Gemeindegesetzes <a id="art-48"></a>
-
-<sup>3</sup> Das Gesetz vom 28. Mai 1970 über die Organisation und die Verwaltung der
-
-<sup>1</sup> <sup>GS 29.694</sup>
-
-| Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...4 | 2 | GS 27.690, SGS 350 |
-|---|---|---|
-| 3 | GS 29.694 |
-| 4 | Aufgehoben am 8. Januar 1998 (GS 33.331), mit Wirkung ab 1. Januar 1999. |
-| 5 | GS 23.434, SGS 455 |
+<sup>2</sup> Öffentlich-rechtliche Geldforderungen des Kantons verjähren 5 Jahre, nachdem Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...<sup>2</sup> sie rechtskräftig festgesetzt worden sind, bei Stillstand oder Unterbrechung der Verjährung, jedoch spätestens 10 Jahre nach Ablauf des Jahres, in dem sie
 
 ### § 49 Änderung des Steuer- und Finanzgesetzes <a id="art-49"></a>
 
-<sup>6</sup> <sup>GS 29.695</sup>
+rechtskräftig festgesetzt worden sind.
 
-<sup>7</sup> <sup>GS 21.323, SGS 510</sup>
+<sup>3</sup> Das Gesetz vom 7. Februar 1974 über die Staats- und Gemeindesteuern und
 
-<sup>5</sup> Das Gesetz vom 7. Februar 1974 über die Staats- und Gemeindesteuern und
+<sup>3</sup> Die Verjährung beginnt nicht oder steht still den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...<sup>4</sup> a. während eines Einsprache-, Beschwerde- oder Revisionsverfahrens;
 
-<sup>8</sup> <sup>GS 29.696</sup>
+b. solange die öffentlich-rechtliche Geldforderung sichergestellt oder gestundet
 
-<sup>9</sup> <sup>GS 20.507, SGS 512</sup>
+### § 50 Änderung des Sachversicherungsgesetzes <a id="art-50"></a>
 
-| 1 | Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | 10 GS 29.696 |
-|---|---|---|
-| 2 | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | 11 GS 23.527, SGS 520 |
-| 3 | GS 24.293, SGS 180 | 12 GS 29.696 |
-| GS 29.690 | 13 GS 27.753, SGS 530 |
-| GS 25.427, SGS 331 | 14 GS 29.696 |
+ist;
 
-85 - 1.9.2010 19 20
+<sup>5</sup> Das Gesetz vom 12. Januar 1981 über die Versicherung von Gebäuden, Grundc. solange weder die pflichtige noch die mithaftende Person in der Schweiz stücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...<sup>6</sup> Wohnsitz oder Aufenthalt haben.
 
-| Das Schulgesetz vom 26. April 1979 wird wie folgt geändert: ... | § 65 | Änderung des Gesetzes über Mietzinsbeiträge |
-|---|---|---|
+<sup>4</sup> Die Verjährung beginnt neu mit
 
-<sup>1</sup> Das Gesetz vom 9. Dezember 1963 über die Ausrichtung von Mietzinsbeiträgen an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen
+## ...<sup>7</sup>
 
-### § 58 Änderung des Stipendiengesetzes <a id="art-58"></a>
+### § 51 <a id="art-51"></a>
 
-wird wie folgt geändert: ...<sup>2</sup>
+a. jeder auf Feststellung oder Geltendmachung der öffentlich-rechtlichen Geldforderung gerichteten Amtshandlung, die einer pflichtigen oder mithaftenden
 
-<sup>3</sup> Das Gesetz vom 21. Dezember 1964 über die Staatsstipendien und Studiendarlehen wird wie folgt geändert: ...<sup>4</sup>
+### § 52 Änderung des Wasserversorgungsgesetzes <a id="art-52"></a>
 
-### § 66 Änderung des Feuerschutzgesetzes <a id="art-66"></a>
+Person zur Kenntnis gebracht wird; Das Gesetz vom 3. April 1967 über die Wasserversorgung der basellandschaft-
 
-Das Gesetz vom 12. Januar 1981 über den Feuerschutz wird wie folgt geändert:
+<sup>8</sup> b. jeder ausdrücklichen Anerkennung der öffentlich-rechtlichen Geldforderung lichen Gemeinden (Wasserversorgungsgesetz) wird wie folgt geändert: ...<sup>9</sup> durch die pflichtige oder mithaftende Person;
+
+c. der Einreichung eines Erlassgesuches;
+
+### § 53 Änderung des Einführungsgesetzes zum <a id="art-53"></a>
+
+d. der Einleitung einer Strafverfolgung.
+
+## Landwirtschaftsgesetz
+
+<sup>4</sup> Abweichende Bestimmungen in anderen Erlassen bleiben vorbehalten.
+
+<sup>10</sup> Das Gesetz vom 8. Mai 1958 betreffend die Einführung des Bundesgesetzes über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes
+
+<sup>2</sup>
+
+### § 46b Zentrale Bewirtschaftung von Verlustscheinen der kantonalen (LG) wird wie folgt geändert: ...<sup>11</sup> Verwaltung <a id="art-46b"></a>
+
+<sup>1</sup> Die Steuerverwaltung führt die zentrale Bewirtschaftung von Verlustscheinen,
+
+### 12
+
+#### § 54 Änderung des Einführungsgesetzes zum bäuerlichen <a id="art-54"></a>
+
+die bei der kantonalen Verwaltung, der Strafverfolgungsbehörden sowie den
+
+## Grundbesitz
+
+Gerichten vorhanden sind, durch. Die einzelnen Dienststellen und Gerichte Das kantonale Einführungsgesetz vom 9. Oktober 1952 zum Bundesgesetz stellen ihr die dafür notwendigen Unterlagen zur Verfügung. vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes wird wie
+
+<sup>2</sup> Die Steuerverwaltung kann die Bewirtschaftung von Verlustscheinen von folgt geändert: ...<sup>13</sup> öffentlich-rechtlichen Anstalten und Körperschaften des Kantons übernehmen.
+
+<sup>3</sup> Die Steuerverwaltung kann bei privaten Anbietern Informationen über die Bonität der Schuldner einholen. Es ist sicherzustellen, dass die Anbieter die
+
+<sup>1</sup> <sup>GS 24.293, SGS 180</sup> Anfragen der Steuerverwaltung nicht für eigene Zwecke verwenden.
+
+<sup>2</sup> <sup>GS 29.690</sup>
+
+<sup>3</sup> <sup>GS 25.427, SGS 331</sup>
+
+<sup>4</sup> <sup>GS 29.694</sup>
 
 <sup>3</sup>
 
-### § 59 Änderung des Gesundheitsgesetzes <a id="art-59"></a>
+### § 47 Übergangsbestimmung <sup>5</sup> <sup>GS 27.690, SGS 350</sup> <a id="art-47"></a>
 
-...<sup>4</sup>
+<sup>6</sup> <sup>GS 29.694</sup> Für die bei Inkrafttreten dieser Gesetzesänderung vom 10. Juni 2004 hängigen
 
-<sup>5</sup> <sup>6</sup> Das Gesundheitsgesetz vom 10. Dezember 1973 wird wie folgt geändert: ...
+<sup>7</sup> <sup>Aufgehoben am 8. Januar 1998 (GS 33.331), mit Wirkung ab 1. Januar 1999.</sup>
 
-### § 67 Änderung des Verkehrsabgabegesetzes <a id="art-67"></a>
+<sup>8</sup> <sup>GS 23.434, SGS 455</sup> Verfahren gelten die bisherigen Bestimmungen.
 
-### § 60 Änderung des Verwaltungs- und Sozialversicherungs- <a id="art-60"></a>
+<sup>9</sup> <sup>GS 29.695</sup>
 
-Das Gesetz vom 25. Juni 1981 über die Verkehrsabgaben wird wie folgt geän-
+<sup>10</sup> <sup>GS 21.323, SGS 510</sup>
 
-<sup>5</sup>
+| 1 | Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | 11 GS 29.696 |
+|---|---|---|
+| Ergänzung vom 11. Februar 2010 (GS 37.172), in Kraft seit 1. August 2010. | 12 GS 20.507, SGS 512 |
+| Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | 13 GS 29.696 |
 
-## rechtspflegegesetzes
+85 - 1.9.2010 19 20
 
-dert: ...<sup>6</sup> Das Gesetz vom 22. Juni 1959 über die Rechtspflege in Verwaltungs- und
+### § 55 Änderung des Jagdgesetzes § 63 Änderung des Gesetzes über Wohnbaubeiträge <a id="art-55"></a>
 
-<sup>7</sup>
+| 1 | 2 | 1 |
+|---|---|---|
+| Das Jagdgesetz vom 14. September 1967 wird wie folgt geändert: ... | Das Gesetz vom 21. Mai 1953 über die Beitragsleistung an einfache Wohnbau- |
 
-Sozialversicherungssachen wird wie folgt geändert: ...<sup>8</sup>
+ten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen wird wie folgt geändert: ...<sup>2</sup>
 
-### § 68 Änderung des Viehversicherungsgesetzes <a id="art-68"></a>
+### § 56 Änderung des Fischereigesetzes <a id="art-56"></a>
 
-Das Gesetz vom 6. September 1982 über die Viehversicherung und die Tier-
-
-<sup>7</sup>
-
-### § 61 Änderung des Fürsorgegesetzes <a id="art-61"></a>
-
-seuchenkasse wird wie folgt geändert: ...<sup>8</sup>
-
-<sup>9</sup> <sup>10</sup> Das Fürsorgegesetz vom 6. Mai 1974 wird wie folgt geändert: ...
-
-### § 69 Änderung des kantonalen Berufsbildungsgesetzes <a id="art-69"></a>
-
-### § 62 Änderung des Alkoholfürsorgegesetzes <a id="art-62"></a>
-
-<sup>9</sup> Das Gesetz vom 10. Juni 1985 über die Berufsbildung wird wie folgt geändert:
-
-<sup>11</sup> Das Gesetz vom 29. April 1965 betreffend das Fürsorgewesen für Alkoholge- ...<sup>10</sup> fährdete wird wie folgt geändert: ...<sup>12</sup>
-
-### § 70 Änderung des Abwasserbeseitigungsgesetzes <a id="art-70"></a>
-
-### § 63 Änderung des Gesetzes über Wohnbaubeiträge <a id="art-63"></a>
-
-Das Gesetz vom 22. April 1971 über die Abwasserbeseitigung wird wie folgt
-
-<sup>11</sup>
-
-<sup>13</sup> Das Gesetz vom 21. Mai 1953 über die Beitragsleistung an einfache Wohnbaugeändert: ...<sup>12</sup> ten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen wird wie folgt geändert: ...<sup>14</sup>
-
-### § 71 Änderung des Abfallgesetzes <a id="art-71"></a>
-
-<sup>13</sup> Das Gesetz vom 5. Dezember 1974 über die Verwertung und Beseitigung von
+<sup>3</sup> <sup>4</sup> Das Fischereigesetz vom 24. Juni 1981 wird wie folgt geändert: ...
 
 ### § 64 Änderung des Gesetzes über Wohnbausanierungen <a id="art-64"></a>
 
-Abfällen (Abfallgesetz) wird wie folgt geändert: ...<sup>14</sup> Das Gesetz vom 21. Mai 1953 über die Beitragsleistungen an Umbauten und
+Das Gesetz vom 21. Mai 1953 über die Beitragsleistungen an Umbauten und
 
-<sup>15</sup>
+<sup>3</sup>
 
-Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und
+### § 57 Änderung des Schulgesetzes <a id="art-57"></a>
 
-| Sanierungsaktion) wird wie folgt geändert: ...16 | § 72 | Änderung des Ladenschlussgesetzes |
-|---|---|---|
-| 1 | GS 27.169, SGS 640 |
-| 2 | GS 29.697 |
-| 3 | GS 23.62, SGS 365 | 1 | GS 22.627, SGS 844 |
-| 4 | GS 29.697 | 2 | GS 29.700 |
-| 5 | GS 25.379, SGS 901 | 3 | GS 27.704, SGS 761 |
+Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und Das Schulgesetz vom 26. April 1979 wird wie folgt geändert: ...
+
+<sup>5</sup> <sup>6</sup> Sanierungsaktion) wird wie folgt geändert: ...<sup>4</sup>
+
+### § 58 Änderung des Stipendiengesetzes <a id="art-58"></a>
+
+### § 65 Änderung des Gesetzes über Mietzinsbeiträge <a id="art-65"></a>
+
+<sup>7</sup> Das Gesetz vom 21. Dezember 1964 über die Staatsstipendien und Studien-
+
+<sup>5</sup> Das Gesetz vom 9. Dezember 1963 über die Ausrichtung von Mietzinsbeiträgen darlehen wird wie folgt geändert: ...<sup>8</sup> an kinderreiche Familien und Betagte in bescheidenen finanziellen Verhältnissen wird wie folgt geändert: ...<sup>6</sup>
+
+### § 59 Änderung des Gesundheitsgesetzes <a id="art-59"></a>
+
+<sup>9</sup> <sup>10</sup> Das Gesundheitsgesetz vom 10. Dezember 1973 wird wie folgt geändert: ...
+
+### § 66 Änderung des Feuerschutzgesetzes <a id="art-66"></a>
+
+<sup>7</sup> Das Gesetz vom 12. Januar 1981 über den Feuerschutz wird wie folgt geändert:
+
+### § 60 Änderung des Verwaltungs- und Sozialversicherungs- ...<sup>8</sup> rechtspflegegesetzes <a id="art-60"></a>
+
+<sup>11</sup> Das Gesetz vom 22. Juni 1959 über die Rechtspflege in Verwaltungs- und
+
+### § 67 Änderung des Verkehrsabgabegesetzes <a id="art-67"></a>
+
+Sozialversicherungssachen wird wie folgt geändert: ...<sup>12</sup>
+
+<sup>9</sup> Das Gesetz vom 25. Juni 1981 über die Verkehrsabgaben wird wie folgt geändert: ...<sup>10</sup>
+
+### § 61 Änderung des Fürsorgegesetzes <a id="art-61"></a>
+
+<sup>13</sup> <sup>14</sup> Das Fürsorgegesetz vom 6. Mai 1974 wird wie folgt geändert: ...
+
+### § 68 Änderung des Viehversicherungsgesetzes <a id="art-68"></a>
+
+<sup>11</sup> Das Gesetz vom 6. September 1982 über die Viehversicherung und die Tier-
+
+### § 62 <a id="art-62"></a>
+
+Änderung des Alkoholfürsorgegesetzes seuchenkasse wird wie folgt geändert: ...<sup>12</sup>
+
+<sup>15</sup> Das Gesetz vom 29. April 1965 betreffend das Fürsorgewesen für Alkoholgefährdete wird wie folgt geändert: ...<sup>16</sup>
+
+### § 69 Änderung des kantonalen Berufsbildungsgesetzes <a id="art-69"></a>
+
+<sup>13</sup> Das Gesetz vom 10. Juni 1985 über die Berufsbildung wird wie folgt geändert: ...<sup>14</sup>
+
+<sup>1</sup> <sup>GS 23.527, SGS 520</sup>
+
+<sup>2</sup> <sup>GS 29.696</sup>
+
+| 3 | GS 27.753, SGS 530 | 1 | GS 20.609, SGS 842 |
+|---|---|---|---|
+| 4 | GS 29.696 | 2 | GS 29.699 |
+| 5 | GS 27.169, SGS 640 | 3 | GS 20.620, SGS 843 |
 | 6 | GS 29.697 | 4 | GS 29.700 |
-| 7 | GS 21.470, SGS 271 | 5 | GS 27.762, SGS 341 |
-| 8 | GS 29.698 | 6 | GS 29.700 |
-| 9 | GS 25.568, SGS 851 | 7 | GS 28.245, SGS 355 |
-| 10 GS 29.699 | 8 | GS 29.700 |
-| 11 GS 23.164, SGS 852 | 9 | GS 29.124, SGS 681 |
-| 12 GS 29.699 | 10 GS 29.701 |
-| 13 GS 20.609, SGS 842 | 11 GS 24.577, SGS 782 |
-| 14 GS 29.699 | 12 GS 29.701 |
-| 15 GS 20.620, SGS 843 | 13 GS 25.771, SGS 784 |
-| 16 GS 29.700 | 14 GS 29.701 |
+| 7 | GS 23.62, SGS 365 | 5 | GS 22.627, SGS 844 |
+| 8 | GS 29.697 | 6 | GS 29.700 |
+| 9 | GS 25.379, SGS 901 | 7 | GS 27.704, SGS 761 |
+| 10 GS 29.697 | 8 | GS 29.700 |
+| 11 GS 21.470, SGS 271 | 9 | GS 27.762, SGS 341 |
+| 12 GS 29.698 | 10 GS 29.700 |
+| 13 GS 25.568, SGS 851 | 11 GS 28.245, SGS 355 |
+| 14 GS 29.699 | 12 GS 29.700 |
+| 15 GS 23.164, SGS 852 | 13 GS 29.124, SGS 681 |
+| 16 GS 29.699 | 14 GS 29.701 |
 
 85 - 1.9.2010 21 22
 
-Das Ladenschlussgesetz vom 6. September 1976 wird wie folgt geändert: ... Vademekum
+### § 70 Änderung des Abwasserbeseitigungsgesetzes Vademekum <a id="art-70"></a>
 
-### § 73 Änderung des Einführungsgesetzes zum StGB Erlasstitel Verwaltungsverfahrensgesetz (VwVG BL) <a id="art-73"></a>
+<sup>1</sup> Das Gesetz vom 22. April 1971 über die Abwasserbeseitigung wird wie folgt geändert: ...<sup>2</sup>
 
-<sup>3</sup> Das Gesetz vom 30. Oktober 1941 betreffend die Einführung des Schweizeri- SGS-Nr. 175 schen Strafgesetzbuches wird wie folgt geändert: ...<sup>4</sup>
+## Erlasstitel Verwaltungsverfahrensgesetz (VwVG BL)
 
-GS-Nr. 29.677
+SGS-Nr. 175
+
+### § 71 Änderung des Abfallgesetzes <a id="art-71"></a>
+
+<sup>3</sup>
+
+| Das Gesetz vom 5. Dezember 1974 über die Verwertung und Beseitigung von | GS-Nr. | 29.677 |
+|---|---|---|
+
+Abfällen (Abfallgesetz) wird wie folgt geändert: ...<sup>4</sup> Erlassdatum 13. Juni 1988 (LRV 1986-119)
+
+In Kraft seit 1. Januar 1989
+
+### § 72 Änderung des Ladenschlussgesetzes <a id="art-72"></a>
+
+<sup>5</sup> <sup>6</sup> Das Ladenschlussgesetz vom 6. September 1976 wird wie folgt geändert: ... > Übersicht Systematische Gesetzessammlung des Kantons BL
+
+### § 73 Änderung des Einführungsgesetzes zum StGB <a id="art-73"></a>
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+
+<sup>7</sup> Das Gesetz vom 30. Oktober 1941 betreffend die Einführung des Schweizeriwoselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommisschen Strafgesetzbuches wird wie folgt geändert: ...<sup>8</sup> sionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 
 ### § 74 Aufhebung bisherigen Rechts <a id="art-74"></a>
 
-Erlassdatum 13. Juni 1988 (LRV 1986-119)
-
-<sup>5</sup> Das Gesetz vom 28. April 1958 über das Verwaltungsverfahren wird aufgeho- In Kraft seit 1. Januar 1989 ben.
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-### § 75 Inkrafttreten <a id="art-75"></a>
-
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.
-
-<sup>6</sup> Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+<sup>9</sup> Das Gesetz vom 28. April 1958 über das Verwaltungsverfahren wird aufgeho- Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend) ben.
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
-| 26.11.2009 | 37.62 | 01.07.2010 | mit Sozialhilfegesetz |
+| 11.02.2010 | 37.172 | 01.08.2010 | wg. Verlustscheinbewirtschaftung |
+
+### § 75 Inkrafttreten <a id="art-75"></a>
+
+<sup>10</sup>
+
+| Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes. | 26.11.2009 | 37.62 | 01.07.2010 | mit Sozialhilfegesetz |
+|---|---|---|---|---|
 | 24.01.2008 | 36.682 | 01.08.2008 | LRV 2007-129 |
 | 16.11.2006 | 36.203 | 01.08.2007 | LRV 2005-052 |
 | 02.11.2006 | 36.5 | 01.01.2007 | LRV 2006-163 |
@@ -875,13 +876,18 @@ Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.
 | 22.02.2001 | 34.186 | 01.04.2002 | LRV 2000-090 |
 | 08.01.1998 | 33.331 | 01.01.1999 | LRV 1993-308 |
 | 27.11.1997 | 33.96 | 01.07.1998 | LRV 1997-089 |
-| 12.06.1995 | 32.266 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
+| 1 | GS 24.577, SGS 782 |
+| 2 | GS 29.701 |
+| 3 | GS 25.771, SGS 784 | 12.06.1995 | 32.266 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
+| 4 | GS 29.701 |
+| 5 | GS 26.235, SGS 541 |
 | 16.12.1993 | 31.868 | 01.01.1995 | Landratsprotokoll nicht elektronisch |
-| 1 | GS 26.235, SGS 541 |
-| 2 | GS 29.702 |
-| 3 | GS 18.592, SGS 241 |
-| 4 | GS 29.702 |
+| 6 | GS 29.702 |
+| 7 | GS 18.592, SGS 241 |
+| 8 | GS 29.702 |
 
-GS 21.303 Vom Regierungsrat am 4. Oktober 1988 auf den 1. Januar 1989 in Kraft gesetzt.
+GS 21.303
+
+<sup>10</sup> <sup>Vom Regierungsrat am 4. Oktober 1988 auf den 1. Januar 1989 in Kraft gesetzt.</sup>
 
 85 - 1.9.2010
