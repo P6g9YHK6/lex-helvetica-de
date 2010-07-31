@@ -3,7 +3,7 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2008-08-01"
+version_date: "2010-08-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
@@ -12,15 +12,16 @@ source_format: "pdf"
 
 # Nr. 409 Verordnung über die Sonderschulung 
 
-## vom 11. Dezember 2007* (Stand 1. August 2008)
+## vom 11. Dezember 2007* (Stand 1. August 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 7 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_august_2008-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_august_2010-1],[^vom_11_dezember_2007_stand_1_august_2010-2] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_august_2008-1]: SRL Nr. 400a
+[^vom_11_dezember_2007_stand_1_august_2010-1]: SRL Nr. 400a
+[^vom_11_dezember_2007_stand_1_august_2010-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -271,9 +272,11 @@ Grundsatz Die Kosten der Sonderschulung werden zur Hälfte vom Kanton und zu je 
 
 <sup>2</sup> Die Dienststelle Volksschulbildung passt diese Pauschale in den Leistungsvereinbarungen mit den Sonderschulinstitutionen im Rahmen der Vorgaben des Leistungsauftrags und unter Berücksichtigung der Betriebskostenrechnung jährlich an.
 
-### § 31 <a id="art-31"></a>
+### § 31[^art_31-1] <a id="art-31"></a>
 
-Abgeltung für die Sonderschulung in Privatschulen Für Lernende in Regelklassen von Privatschulen gemäss § 17 Absatz 3 zahlen Kanton und Gemeinden je einen Beitrag von 30 Franken pro Schultag. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
+Abgeltung für die Sonderschulung in Privatschulen Für Lernende in Regelklassen von Privatschulen gemäss § 17 Absatz 3 zahlen Kanton und Gemeinden je hälftig die von der Dienststelle Volksschulbildung anerkannten Kosten der Sonderschulung. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
+
+[^art_31-1]: Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81).
 
 ### § 32 <a id="art-32"></a>
 
