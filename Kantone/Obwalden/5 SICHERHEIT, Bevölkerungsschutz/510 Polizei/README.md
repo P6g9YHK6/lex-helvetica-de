@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [510.511](510.511%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Ausführungsbestimmungen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2008-10-23 | 2008-10-23 |
 | [510.512](510.512%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Ausführungsbestimmungen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen --> 510.511 |  | 2010-01-01 | 2010-01-01 |
 | [510.7](510.7%20Interkantonale%20Vereinbarung%20%28bzw.%20Konkordat%29%20%C3%BCber%20die%20computergest%C3%BCtzte%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten | ViCLAS-Konkordat | 2010-08-01 | 2010-08-01 ([OW OGS 2010, 044 - ABl 2010, 1406](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/538/pdf_file)) |
+| [510.71](510.71%20Regierungsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%28bzw.%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Regierungsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) |  | 2010-08-01 | 2010-08-01 |
 | [510.711](510.711%20Ausf%C3%BChrungsbestimmungen%20zur%20interkantonalen%20Vereinbarung%20%28bzw.%20Konkordat%29%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Ausführungsbestimmungen zur interkantonalen Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) |  | 2010-08-01 | 2010-08-01 ([OW OGS 2010, 046 - ABl 2010, 1415](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/540/pdf_file)) |
 | [510.711](510.711%20Verwaltungsvereinbarung%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Polizeiaufgaben%20im%20Gebiet%20der%20Luftseilbahn%E2%80%A6%20%281994%29.md) | Verwaltungsvereinbarung über die Übernahme der Polizeiaufgaben im Gebiet der Luftseilbahn Sörenberg–Brienzer Rothorn AG |  | 1994-03-01 | 1994-03-01 |
 | [510.712](510.712%20Vereinbarung%20betreffend%20die%20%C3%9Cbernahme%20der%20Seepolizeikontrollen%20auf%20dem%20Alpnachersee%20--%20510.115.md) | Vereinbarung betreffend die Übernahme der Seepolizeikontrollen auf dem Alpnachersee --> 510.115 |  | 2002-01-01 | 2002-01-01 |
