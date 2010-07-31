@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2009-07-01"
+version_date: "2010-08-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 51 Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) 
 
-## vom 26. Juni 2001* (Stand 1. Juli 2009)
+## vom 26. Juni 2001* (Stand 1. August 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000[^vom_26_juni_2001_stand_1_juli_2009-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000[^vom_26_juni_2001_stand_1_august_2010-1] ,
 
 beschliesst:
 
-[^vom_26_juni_2001_stand_1_juli_2009-1]: GR 2001 429
+[^vom_26_juni_2001_stand_1_august_2010-1]: GR 2001 429
 
 ## I. Allgemeine Bestimmungen
 
@@ -33,14 +33,15 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat kann durch Verordnung die Dienstverhältnisse für besondere Funktionen, insbesondere für Mitglieder von Kommissionen, für Angestellte im Nebenamt und für Arbeitsverhältnisse mit Ausbildungscharakter, abweichend von diesem Gesetz regeln. 2
 
-<sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen und die Fachpersonen der schulischen Dienste, sie gilt jedoch für die an den Zusatzangeboten der Volksschulen tätigen Angestellten. Die §§ 65, 68, 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden.
+<sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen und die Fachpersonen der schulischen Dienste; sie gilt jedoch für die an den Musikschulen tätigen Angestellten unter Vorbehalt der anstellungsrechtlichen Minimalbestimmungen zur Lohneinreihung und zur Arbeitszeit. Die §§ 65, 68 und 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden.[^art_1-1]
 
-<sup>5</sup> Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss anzuwenden. § 22 gilt nicht für die Mitglieder der obersten Verwaltungsbehörden der übrigen Gemeinwesen und der ihnen gleichgestellten Behörden und Kommissionen.[^art_1-1]
+<sup>5</sup> Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss anzuwenden. § 22 gilt nicht für die Mitglieder der obersten Verwaltungsbehörden der übrigen Gemeinwesen und der ihnen gleichgestellten Behörden und Kommissionen.[^art_1-2]
 
-<sup>6</sup> Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Spitalrechts und des Bildungsrechts, bleiben vorbehalten.[^art_1-2]
+<sup>6</sup> Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Spitalrechts und des Bildungsrechts, bleiben vorbehalten.[^art_1-3]
 
-[^art_1-1]: Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. Juli 2009 (G 2009 167).
-[^art_1-2]: Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
+[^art_1-1]: Fassung gemäss Änderung vom 26. Januar 2009, in Kraft seit dem 1. August 2010 (G 2010 65).
+[^art_1-2]: Fassung gemäss Änderung vom 6. April 2009, in Kraft seit dem 1. Juli 2009 (G 2009 167).
+[^art_1-3]: Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
 
 ### § 2 <a id="art-2"></a>
 
@@ -449,9 +450,9 @@ Vertrauensärztliche Untersuchung Die Angestellten können verpflichtet werden, 
 
 Personalförderung Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwicklung und die Weiterbildung der Angestellten.
 
-### 2. Dienststelle Personal[^2_dienststelle_personal8-1]
+### 2. Dienststelle Personal[^2_dienststelle_personal9-1]
 
-[^2_dienststelle_personal8-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
+[^2_dienststelle_personal9-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
 
 #### § 59 Aufgaben <a id="art-59"></a>
 
@@ -463,7 +464,7 @@ Personalförderung Die oberste Verwaltungsbehörde des Gemeinwesens fördert die
 
 <sup>4</sup> Sie unterstützt die Dienststellen durch Beratung und weitere Dienstleistungen.
 
-<sup>5</sup> Der Regierungsrat regelt das Nähere. 18
+<sup>5</sup> Der Regierungsrat regelt das Nähere.
 
 [^art_59-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
 
@@ -471,7 +472,9 @@ Personalförderung Die oberste Verwaltungsbehörde des Gemeinwesens fördert die
 
 #### § 60 Rechtsnatur und Inhalt <a id="art-60"></a>
 
-<sup>1</sup> Die Ziele des Beurteilungs- und Fördergesprächs sind: a. die Fähigkeiten der Angestellten zu erkennen und zu entwickeln, b. die Leistungen der Angestellten festzustellen und zu fördern, c. die Angestellten ihren Fähigkeiten gemäss einzusetzen, d. die guten Leistungen anzuerkennen.
+<sup>1</sup> Die Ziele des Beurteilungs- und Fördergesprächs sind: a. die Fähigkeiten der Angestellten zu erkennen und zu entwickeln, 18
+
+b. die Leistungen der Angestellten festzustellen und zu fördern, c. die Angestellten ihren Fähigkeiten gemäss einzusetzen, d. die guten Leistungen anzuerkennen.
 
 <sup>2</sup> Die vorgesetzte Person beurteilt in der Regel jährlich die Leistungen und das Verhalten jeder Angestellten und jedes Angestellten und bespricht das Ergebnis mit den Betreffenden.
 
