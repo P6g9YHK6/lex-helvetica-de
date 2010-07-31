@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.327](416.327%20F%C3%BChrung%20eines%20Lehrateliers%20f%C3%BCr%20Damenschneiderinnen%20im%20Neubau%20des%20Berufsbildungszentrums%20Olten.md) | Führung eines Lehrateliers für Damenschneiderinnen im Neubau des Berufsbildungszentrums Olten |  | 1980-04-01 | 1980-04-01 |
-| [416.353.13](416.353.13%20Absenzen-%20und%20Disziplinarordnung%20der%20kantonalen%20Berufsfachschulen.md) | Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen |  | 2009-08-01 | 2009-08-01 ([SO GS 104, 103](https://bgs.so.ch/api/de/change_documents/file_dictionaries/637/pdf_file)) |
+| [416.353.13](416.353.13%20Absenzen-%20und%20Disziplinarordnung%20der%20kantonalen%20Berufsfachschulen.md) | Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen |  | 2009-08-01 | 2010-08-01 ([SO GS 105, 105](https://bgs.so.ch/api/de/change_documents/file_dictionaries/708/pdf_file)) |
 | [416.353.34](416.353.34%20Dienstauftrag%20f%C3%BCr%20Lehrkr%C3%A4fte%20an%20den%20Berufsschulen.md) | Dienstauftrag für Lehrkräfte an den Berufsschulen |  | 1995-02-01 | 1995-02-01 |
 | [416.353.451](416.353.451%20Vereinbarung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20gewerblich-industriellen%20Lehrabschlusspr%C3%BCfungen.md) | Vereinbarung über die Durchführung der gewerblich-industriellen Lehrabschlussprüfungen |  | 1990-01-01 | 1990-01-01 |
 | [416.353.452](416.353.452%20Reglement%20%C3%BCber%20die%20gewerblich-industriellen%20Lehrabschlusspr%C3%BCfungen.md) | Reglement über die gewerblich-industriellen Lehrabschlussprüfungen |  | 1999-01-01 | 1999-01-01 |
