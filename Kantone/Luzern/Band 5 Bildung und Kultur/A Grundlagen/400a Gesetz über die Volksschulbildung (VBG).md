@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2009-01-01"
+version_date: "2010-08-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 400a Gesetz über die Volksschulbildung 
 
-## vom 22. März 1999* (Stand 1. Januar 2009)
+## vom 22. März 1999* (Stand 1. August 2010)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_januar_2009-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_august_2010-1] ,
 
 beschliesst:
 
-[^vom_22_märz_1999_stand_1_januar_2009-1]: GR 1997 1383
+[^vom_22_märz_1999_stand_1_august_2010-1]: GR 1997 1383
 
 ## I. Allgemeines
 
@@ -33,7 +33,7 @@ Geltungsbereich Dieses Gesetz regelt die Kindergartenstufe, die Primarstufe, die
 
 Einbettung der Volksschulbildung Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet:[^art_2-1] 2
 
-[^art_2-1]: Fassung der Grafik gemäss Beschluss über die Änderung des Gesetzes über die Gymnasialbildung so- wie des Gesetzes über die Berufsbildung und die Weiterbildung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3). 
+[^art_2-1]: Fassung der Grafik gemäss Beschluss über die Änderung des Gesetzes über die Gymnasialbildung sowie des Gesetzes über die Berufsbildung und die Weiterbildung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3). 
 
 ### § 3 <a id="art-3"></a>
 
@@ -460,7 +460,7 @@ i. sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde auf
 
 <sup>2</sup> Die Schulleitung a. plant und gestaltet die Angebote der Schule und fördert deren Entwicklung, b. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit, c. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen, d. ist verantwortlich für die Beurteilung der Lehrpersonen, e. vertritt die Schule gegen aussen und sucht die Zusammenarbeit mit Institutionen ausserhalb der Schule und mit den Erziehungsberechtigten, f. nimmt weitere von der Schulpflege übertragene Aufgaben wahr, g. bildet sich aus und weiter.[^art_48-2]
 
-<sup>3</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen geregelt.[^art_48-3] 18
+<sup>3</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen geregelt.[^art_48-3]
 
 [^art_48-1]: Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3. 
 [^art_48-2]: Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3. 
@@ -468,9 +468,9 @@ i. sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde auf
 
 ## X. Zusammenarbeit zwischen Kanton und Gemeinden 
 
-### § 49 <a id="art-49"></a>
+### § 49 Mitwirkung Die Gemeinden 18 <a id="art-49"></a>
 
-Mitwirkung Die Gemeinden a. wirken bei der Planung und der Vorbereitung aller wichtigen Entscheidungen nach diesem Gesetz mit finanziellen und organisatorischen Auswirkungen auf die Gemeinden mit, b. unterbreiten Vorschläge für die Schulkreiseinteilung und die Schulorte bei regionalen Volksschulangeboten.
+a. wirken bei der Planung und der Vorbereitung aller wichtigen Entscheidungen nach diesem Gesetz mit finanziellen und organisatorischen Auswirkungen auf die Gemeinden mit, b. unterbreiten Vorschläge für die Schulkreiseinteilung und die Schulorte bei regionalen Volksschulangeboten.
 
 ### § 49a[^art_49a-1] Lehrmittel und Schulmaterial <a id="art-49a"></a>
 
@@ -496,11 +496,11 @@ Begriff Private Anbieterinnen sind Schulen und Institutionen mit einer privaten 
 
 ### § 52 Grundsätze <a id="art-52"></a>
 
-<sup>1</sup> Die Volksschule kann auch bei einer privaten Anbieterin besucht werden. 19
+<sup>1</sup> Die Volksschule kann auch bei einer privaten Anbieterin besucht werden.
 
 <sup>2</sup> Förderangebote und schulische Dienste können auch von privaten Anbieterinnen erbracht werden.
 
-<sup>3</sup> Die Bildungsziele der Volksschule sind für die privaten Anbieterinnen verbindlich.
+<sup>3</sup> Die Bildungsziele der Volksschule sind für die privaten Anbieterinnen verbindlich. 19
 
 <sup>4</sup> Der Kanton unterstützt im Rahmen der verfügbaren Mittel private Anbieterinnen, kann sich an privaten Trägerschaften beteiligen oder privaten Anbieterinnen Aufgaben übertragen.
 
@@ -522,13 +522,19 @@ Betriebsbewilligung Das zuständige Departement regelt in der Betriebsbewilligun
 
 Förderung der Zusatzangebote Der Kanton kann Zusatzangebote zur Volksschule, die dem Erreichen der Bildungsziele dienen, fördern.
 
-### § 56 Musikschule <a id="art-56"></a>
+### § 56[^art_56-1] Musikschulen <a id="art-56"></a>
 
-<sup>1</sup> Die Musikschule unterstützt und ergänzt die Erziehung zur und durch Musik sowie die musikalische Bildung der Lernenden.
+<sup>1</sup> Die Gemeinden bieten den Lernenden während der obligatorischen Schulzeit Zugang zu einer Musikschule.
 
-<sup>2</sup> Der Kanton kann Beiträge an die Musikschulen der Gemeinden leisten.
+<sup>2</sup> Die Gemeinden führen die Musikschulen selber oder zusammen mit anderen Gemeinden. Sie können das Angebot öffentlich-rechtlichen Dritten oder privatrechtlichen Leistungserbringern übertragen.
 
-<sup>3</sup> Der Regierungsrat regelt die Musikschule und die Beitragsleistung an die Gemeinden in einer Verordnung. 20
+<sup>3</sup> Der Kanton leistet jenen Musikschulen, welche seine Qualitätsvorgaben einhalten, einen durchschnittlichen Pro-Kopf-Beitrag von 350 Franken. Der Regierungsrat passt den Beitrag nach Bedarf im Rahmen der verfügbaren Mittel an die Kostenentwicklung an. 20
+
+<sup>4</sup> Die Lehrpersonen an den Musikschulen verfügen in der Regel über eine fachgemässe Ausbildung.
+
+<sup>5</sup> Der Regierungsrat regelt das Nähere durch Verordnung.
+
+[^art_56-1]: Fassung gemäss Änderung vom 26. Januar 2009, in Kraft seit dem 1. August 2010 (G 2010 65).
 
 ### § 57 Ausserschulischer Jugendsport <a id="art-57"></a>
 
@@ -558,11 +564,9 @@ Förderung der Zusatzangebote Der Kanton kann Zusatzangebote zur Volksschule, di
 
 <sup>1</sup> Der Unterricht an den öffentlichen Volksschulen sowie die Lehrmittel und das allgemeine Schulmaterial, die zum Erreichen der Lernziele gemäss den Lehrplänen notwendig sind, sind unentgeltlich.
 
-<sup>2</sup> Die Benützung der schulischen Dienste ist grundsätzlich unentgeltlich.
+<sup>2</sup> Die Benützung der schulischen Dienste ist grundsätzlich unentgeltlich. 21
 
-<sup>3</sup> Die Gemeinden legen die Kostenbeteiligung der Erziehungsberechtigten für die schul- und familienergänzenden Tagesstrukturen, die weiteren fakultativen Schulangebote, die Materialien und für besondere Schulveranstaltungen und Dienstleistungen sowie für die Benützung von Infrastrukturen fest. Bei der Beteiligung an den eigentlichen Betreu- 21
-
-ungskosten der schul- und familienergänzenden Tagesstrukturen sind die finanziellen Verhältnisse der Erziehungsberechtigten zu berücksichtigen.[^art_60-1]
+<sup>3</sup> Die Gemeinden legen die Kostenbeteiligung der Erziehungsberechtigten für die schul- und familienergänzenden Tagesstrukturen, die weiteren fakultativen Schulangebote, die Materialien und für besondere Schulveranstaltungen und Dienstleistungen sowie für die Benützung von Infrastrukturen fest. Bei der Beteiligung an den eigentlichen Betreuungskosten der schul- und familienergänzenden Tagesstrukturen sind die finanziellen Verhältnisse der Erziehungsberechtigten zu berücksichtigen.[^art_60-1]
 
 <sup>4</sup> Der Regierungsrat und die Gemeinderäte erlassen die Gebührentarife in ihren Zuständigkeitsbereichen.[^art_60-2]
 
@@ -584,9 +588,9 @@ ungskosten der schul- und familienergänzenden Tagesstrukturen sind die finanzie
 
 ### § 62[^art_62-1] Kantonsbeiträge <a id="art-62"></a>
 
-<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 22,5 Pro-zent der gesamten im Kanton entstehenden Betriebskosten.[^art_62-2]
+<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 22,5 Prozent der gesamten im Kanton entstehenden Betriebskosten.[^art_62-2] 22
 
-<sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in der Form von pauschalen Pro- Kopf-Beiträgen für Lernende der Kindergartenstufe, der Primarstufe und der Sekundarstufe I sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen.[^art_62-3] 22
+<sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in der Form von pauschalen Pro- Kopf-Beiträgen für Lernende der Kindergartenstufe, der Primarstufe und der Sekundarstufe I sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen.[^art_62-3]
 
 <sup>3</sup> An die Kosten des Sonderschulangebots gemäss § 7 entrichtet der Kanton Staatsbeiträge an die Betriebskosten im Umfang von 50 Prozent. Den Trägerinnen von kommunalen und privaten Sonderschulen richtet er seinen Anteil in Form von Beiträgen pro Lernende oder Lernenden und pro Schultag aus.[^art_62-4]
 
@@ -614,7 +618,9 @@ ungskosten der schul- und familienergänzenden Tagesstrukturen sind die finanzie
 
 ### § 64 Rechtsmittel <a id="art-64"></a>
 
-<sup>1</sup> Gegen Entscheide der Lehrpersonen und der Fachpersonen der schulischen Dienste, der Schulleitung, der Leitung von Förderangeboten, der Leitung schulischer Dienste, der Schulpflege und der zuständigen Dienststelle kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden.[^art_64-1] 23
+<sup>1</sup> Gegen Entscheide der Lehrpersonen und der Fachpersonen der schulischen Dienste, der Schulleitung, der Leitung von Förderangeboten, der Leitung schulischer Dienste, der 23
+
+Schulpflege und der zuständigen Dienststelle kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden.[^art_64-1]
 
 <sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege[^art_64-2]  nicht ausschliesst.
 
@@ -654,9 +660,9 @@ ungskosten der schul- und familienergänzenden Tagesstrukturen sind die finanzie
 
 <sup>1</sup> Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den Bestimmungen des Gesetzes über die Volksschulbildung.
 
-<sup>2</sup> Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes[^art_66-2]  alle vier Jahre, zusammen mit den übrigen Gemeindebehörden.
+<sup>2</sup> Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes[^art_66-2]  alle vier Jahre, zusammen mit den übrigen Gemeindebehörden. 24
 
-<sup>3</sup> Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen an. 24
+<sup>3</sup> Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen an.
 
 [^art_66-1]: SRL Nr. 150
 [^art_66-2]: SRL Nr. 10
