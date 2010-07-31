@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [413.108](413.108%20Reglement%20%C3%BCber%20die%20Fachmittelschulen.md) | Reglement über die Fachmittelschulen |  | 2002-01-30 | 2008-09-01 |
 | [413.109](413.109%20Reglement%20der%20Schule%20f%C3%BCr%20Berufsvorbereitung%20des%20Kantons%20Wallis.md) | Reglement der Schule für Berufsvorbereitung des Kantons Wallis |  | 2006-08-21 | 2007-09-01 |
 | [413.110](413.110%20Reglement%20%C3%BCber%20die%20Schulzeit%20am%20Gymnasium%20und%20die%20Maturit%C3%A4tspr%C3%BCfungen.md) | Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen |  | 2001-08-01 | 2008-08-01 |
+| [413.111](413.111%20Reglement%20%C3%BCber%20die%20Fachmaturit%C3%A4t%20im%20Berufsfeld%20Soziale%20Arbeit%20des%20Kantons%20Wallis%20%28RFMSA%29.md) | Reglement über die Fachmaturität im Berufsfeld "Soziale Arbeit" des Kantons Wallis | RFMSA | 2010-08-01 | 2010-08-01 |
 | [413.114](413.114%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Einschreibegeb%C3%BChren%20f%C3%BCr%20die%20Diplom-%20und%20Maturit%C3%A4tspr%C3%BCfungen.md) | Beschluss über die Festsetzung der Einschreibegebühren für die Diplom- und Maturitätsprüfungen |  | 1991-07-12 | 1991-07-12 |
 | [413.21](413.21%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1996-06-01 | 1996-06-01 |
 | [413.210](413.210%20Verordnung%20%C3%BCber%20die%20Titel%20und%20Diplome%20f%C3%BCr%20den%20Unterricht%20in%20den%20Schulen%20der%20Sekundarstufe%E2%80%A6%20%28VTUS%29.md) | Verordnung über die Titel und Diplome für den Unterricht in den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II | VTUS | 2008-03-01 | 2008-03-01 |
