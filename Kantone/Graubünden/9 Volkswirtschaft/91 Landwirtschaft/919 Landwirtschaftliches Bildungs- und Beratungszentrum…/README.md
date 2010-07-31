@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [919.100](919.100%20Reglement%20der%20Kommission%20f%C3%BCr%20Bildung%20und%20Beratung%20des%20Plantahofs.md) | Reglement der Kommission für Bildung und Beratung des Plantahofs |  | 2001-01-01 | 2001-01-01 |
 | [919.200](919.200%20Schulordnung%20f%C3%BCr%20den%20Plantahof%20%28LBBZ%29.md) | Schulordnung für den Plantahof | LBBZ | 2001-11-01 | 2009-01-01 |
-| [919.300](919.300%20Reglement%20%C3%BCber%20die%20Kosten%20f%C3%BCr%20Unterkunft%20und%20Verpflegung%20sowie%20%C3%BCber%20die%20Kursgeb%C3%BChren%20am%20Plantahof.md) | Reglement über die Kosten für Unterkunft und Verpflegung sowie über die Kursgebühren am Plantahof |  | 2003-04-15 | 2007-01-01 ([GR 2010-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2155/pdf_file)) |
+| [919.300](919.300%20Reglement%20%C3%BCber%20die%20Kosten%20f%C3%BCr%20Unterkunft%20und%20Verpflegung%20sowie%20%C3%BCber%20die%20Kursgeb%C3%BChren%20am%20Plantahof.md) | Reglement über die Kosten für Unterkunft und Verpflegung sowie über die Kursgebühren am Plantahof |  | 2003-04-15 | 2010-08-01 |
