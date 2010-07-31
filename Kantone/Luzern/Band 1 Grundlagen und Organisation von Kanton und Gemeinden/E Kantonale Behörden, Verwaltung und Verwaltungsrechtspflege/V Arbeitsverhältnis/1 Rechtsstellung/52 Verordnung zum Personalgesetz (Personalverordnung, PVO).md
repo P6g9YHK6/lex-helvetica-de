@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2010-07-01"
+version_date: "2010-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 52 Verordnung zum Personalgesetz (Personalverordnung) 
 
-## vom 24. September 2002* (Stand 1. Juli 2010)
+## vom 24. September 2002* (Stand 1. August 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_juli_2010-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_juli_2010-2],[^vom_24_september_2002_stand_1_juli_2010-3] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_august_201-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_august_201-2],[^vom_24_september_2002_stand_1_august_201-3] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_juli_2010-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_juli_2010-2]: SRL Nr. 38
-[^vom_24_september_2002_stand_1_juli_2010-3]: Fassung des Ingresses gemäss Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318). 
+[^vom_24_september_2002_stand_1_august_201-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_august_201-2]: SRL Nr. 38
+[^vom_24_september_2002_stand_1_august_201-3]: Fassung des Ingresses gemäss Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -854,8 +854,10 @@ Die wöchentliche Unterrichtsverpflichtung beträgt für
 - Lehrpersonen für das Fach Sport 29 Lektionen zu 45 Minuten
 - Lehrpersonen in Halbklassenunterricht für die 29 Lektionen zu 45 Minuten[^a_volksschulen-1] Fächer Technisches Gestalten und Hauswirtschaft
 - Lehrpersonen in Gruppen- und Einzelunterricht 29 Lektionen zu 45 Minuten[^a_volksschulen-2]
-- Lehrpersonen für Integrative Förderung auf 29 Lektionen zu 45 Minuten Primar- und Kindergartenstufe und auf Sekundarstufe I
-- Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.
+- Lehrpersonen für Integrative Förderung auf 29 Lektionen zu 45 Minuten[^a_volksschulen-3] Primar- und Kindergartenstufe
+- Lehrpersonen für Integrative Förderung auf 28 Lektionen zu 45 Minuten[^a_volksschulen-4] Sekundarstufe I
+- Lehrpersonen für die Musikschule 28 Lektionen zu 60 Minuten[^a_volksschulen-5]
+- Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.[^a_volksschulen-6]
 
 Entlastung für Klassenlehrpersonen 1 Lektion pro Woche
 
@@ -863,6 +865,10 @@ Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhal
 
 [^a_volksschulen-1]: Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
 [^a_volksschulen-2]: Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
+[^a_volksschulen-3]: Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+[^a_volksschulen-4]: Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+[^a_volksschulen-5]: Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+[^a_volksschulen-6]: Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bisherige 8. Strich zum 10. Strich. 
 
 ## B. Kantonale Schulen der Sekundarstufe I[^b_kantonale_schulen_der_sekundarstufe_i_-1]
 
@@ -882,7 +888,7 @@ Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhal
 
 [^b_kantonale_schulen_der_sekundarstufe_i_-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
-## C. Brückenangebote[^c_brückenangebote_55-1]
+## C. Brückenangebote[^c_brückenangebote_59-1]
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -896,7 +902,7 @@ Entlastung für
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest. 35
 
-[^c_brückenangebote_55-1]: Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
+[^c_brückenangebote_59-1]: Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
 ## D. Kantonale Schulen der Sekundarstufe II[^d_kantonale_schulen_der_sekundarstufe_ii-1]
 
@@ -938,7 +944,7 @@ Anhang 2
 
 ## Entlastungen an kantonalen Schulen (§ 80)
 
-## A. Kantonsschulen[^a_kantonsschulen_57-1]
+## A. Kantonsschulen[^a_kantonsschulen_61-1]
 
 Schulleitungen an Kantonsschulen:
 
@@ -981,7 +987,7 @@ Abteilungsleiterinnen und -leiter, Fachvorstände:
 
 Die Entlastung wird im Einzelfall von der Schulleitung festgelegt. 38
 
-[^a_kantonsschulen_57-1]: Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 
+[^a_kantonsschulen_61-1]: Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 
 
 ## B. Berufsschulen
 
@@ -1011,9 +1017,9 @@ Die Schulleitung ist für die Verwendung des Entlastungspools verantwortlich.
 
 Schulleitung
 
-- pro Klasse 1<sup>3</sup>⁄<sup>8</sup> Lektionen[^entlastungen_an_volksschulen_80-1]
+- pro Klasse 1<sup>3</sup>⁄<sup>8</sup> Lektionen
 
-Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen.
+Integrative Förderung, integrative Sonderschulung, Tagesstrukturen, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung erlässt Richtlinien.[^entlastungen_an_volksschulen_80-1]
 
 Sonderfunktionen (Schulpool) [^entlastungen_an_volksschulen_80-2]
 
@@ -1022,5 +1028,5 @@ Sonderfunktionen (Schulpool) [^entlastungen_an_volksschulen_80-2]
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
 
-[^entlastungen_an_volksschulen_80-1]: Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173).
+[^entlastungen_an_volksschulen_80-1]: Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
 [^entlastungen_an_volksschulen_80-2]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
