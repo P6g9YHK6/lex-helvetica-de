@@ -4,7 +4,7 @@ nr: "517b"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 short: "PHZ-Prüfungsreglement"
 link: "https://www.lexfind.ch/fe/de/tol/9993"
-version_date: "2009-01-01"
+version_date: "2010-08-01"
 type: "Interkantonale Vereinbarung"
 in_force_since: "2006-08-01"
 source_format: "pdf"
@@ -17,31 +17,24 @@ source_format: "pdf"
 | Datum | 3. Juli 2006 |
 | Inkrafttreten | 1. August 2006 |
 | Fundstelle | G 2006 231 |
-
-# Tabelle (26KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (143KB) |
-|---|---|---|
+| Änderungen | Tabelle (48KB) |
+| Rechtstext | HTML PDF (148KB) |
 
 Tabelle der Änderungen des Studien- und Prüfungsreglements der Pädagogischen Hochschule Zentralschweiz (PHZ-Prüfungsreglement) vom 3. Juli 2006 (G 2006 231)
 
-| Nr. der Ändernder Erlass | Datum Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|
-| Änderung | Jahrgang Seite ― | Jahrgang Seite |  | Änderung |
-| 1.  Änderung | 4. 7. 07 | G 2007 255 | Titel vor Art. 14 Erlasstitel, Art. 1, 2, 6, 13, 19, 20, 22 | aufgehoben geändert |
-
-### Art. 27<sup>bis</sup> <a id="art-27bis"></a>
-
-eingefügt
-
-―
-
-| 2. | Änderung | 18. 12. 08 | G 2009 35 | Art. 9–11, 27 | geändert |
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1. Änderung | 4. 7. 07 | ― | G 2007 255 | Titel vor Art. 14 Erlasstitel, Art. 1, 2, 6, 13, 19, 20, 22 | aufgehoben geändert |
 
-## SRL Nr. 517b
+## Art. 27<sup>bis</sup> <a id="art-27bis"></a>
+
+|  |  |  |  |  | eingefügt |
+|---|---|---|---|---|---|
+| 2. Änderung | 18. 12. 08 | ― | G 2009 35 | Art. 9–11, 27 | geändert |
+| 3. Änderung | 2. 7. 10 | ― | G 2010 209 | Art. 1, 9, 13–15, 27 Titel nach Art. 22, Art. 22<sup>bis</sup> | geändert eingefügt |
+
+# SRL Nr. 517b
 
 ## Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz (PHZ-Prüfungsreglement) 
 
@@ -62,9 +55,9 @@ beschliesst:
 
 <sup>1</sup> Das Reglement regelt die Voraussetzungen für den Abschluss der Ausbildungen an der Pädagogischen Hochschule Zentralschweiz (PHZ), die Zuständigkeiten für Studienentscheide sowie die Modalitäten von Promotions- und Prüfungsverfahren.
 
-<sup>2</sup> Das Reglement gilt für die folgenden Ausbildungsgänge: a. Ausbildung zur Lehrperson für den Kindergarten und die Unterstufe der Primarschule, b. Ausbildung zur Lehrperson für die Primarschule, c. Ausbildung zur Lehrperson für die Sekundarstufe I, d. Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik.[^art_1-1] 2
+<sup>2</sup> Das Reglement gilt für die folgenden Ausbildungsgänge: a. Ausbildung zur Lehrperson für den Kindergarten und die Unterstufe der Primarschule, b. Ausbildung zur Lehrperson der Primarschule, c. Ausbildung zur Lehrperson der Sekundarstufe I, d. Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik, e. Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik.[^art_1-1] 2
 
-[^art_1-1]: Fassung gemäss Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
+[^art_1-1]: Fassung gemäss Änderung vom 2. Juli 2010, in Kraft seit dem 1. August 2010 (G 2010 209).
 
 ### Art. 2 Anerkennung von Studienleistungen <a id="art-2"></a>
 
@@ -123,11 +116,11 @@ Die verantwortliche Dozentin oder der verantwortliche Dozent eines Moduls ist f�
 
 ### Art. 9 Prüfungskommission <a id="art-9"></a>
 
-<sup>1</sup> Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus vier bis sechs Mitgliedern besteht und sich aus der Rektorin oder dem Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche sowie mindestens einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt.[^art_9-1]
+<sup>1</sup> Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus vier bis acht Mitgliedern besteht und sich aus der Rektorin oder dem Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche sowie mindestens einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt.[^art_9-1]
 
 <sup>2</sup> Sie entscheidet a. am Ende des Grundstudiums über die Zulassung zum Hauptstudium, b. bei der Ausbildung zur Lehrperson der Sekundarstufe I am Ende des dritten Studienjahrs über das Bestehen der Bachelorprüfung gemäss den Art. 16 und 17 und die Zulassung zur Masterausbildung und c. am Ende des Studiums über das Bestehen der Bachelor- oder Masterprüfung und das Erteilen des entsprechenden Lehrdiploms.
 
-[^art_9-1]: Fassung gemäss Änderung vom 18. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2009 35).
+[^art_9-1]: Fassung gemäss Änderung vom 2. Juli 2010, in Kraft seit dem 1. August 2010 (G 2010 209).
 
 ### Art. 10 Examinierende <a id="art-10"></a>
 
@@ -157,28 +150,32 @@ Die verantwortliche Dozentin oder der verantwortliche Dozent eines Moduls ist f�
 
 <sup>3</sup> Die Studierenden führen eine Lern- und Leistungsdokumentation.
 
-#### Art. 13[^art_13-1] Schlussprüfungen <a id="art-13"></a>
-
-Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe werden mit der Bachelorprüfung, die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik mit der Masterprüfung abgeschlossen.
-
-…[^art_13-2]
-
-[^art_13-1]: Fassung gemäss Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
-[^art_13-2]: Der Zwischentitel «2. Grundstudium» wurde durch Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007, aufgehoben. 
-
-#### Art. 14 Grundsatz <a id="art-14"></a>
+#### Art. 13[^art_13-1] Grundstudium <a id="art-13"></a>
 
 Im Rahmen des stufenübergreifenden Grundstudiums wird a. die berufsspezifische Eignung für das Studium und für den Beruf abgeklärt (Eignungsabklärung) und b. im Rahmen der Akzessmodule die richtige Stufen- und Fachwahl bezüglich des Hauptstudiums sichergestellt.
 
-#### Art. 15 Bestehen von Modulen und Eignungsabklärung <a id="art-15"></a>
+…[^art_13-2]
+
+[^art_13-1]: Fassung gemäss Änderung vom 2. Juli 2010, in Kraft seit dem 1. August 2010 (G 2010 209).
+[^art_13-2]: Der Zwischentitel «2. Grundstudium» wurde durch Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007, aufgehoben. 
+
+#### Art. 14[^art_14-1] Bestehen von Modulen und Eignungsabklärung <a id="art-14"></a>
 
 <sup>1</sup> Module und Eignungsabklärung sind bestanden, wenn die für die einzelnen Module und die Eignungsabklärung festgelegten Anforderungen erfüllt sind.
 
 <sup>2</sup> Die Direktionskonferenz erlässt Richtlinien betreffend die Wiederholung nicht bestandener Module, die vom Konkordatsrat zu genehmigen sind. Die Prüfungskommission legt auf der Grundlage der Richtlinien die Wiederholungsauflagen für jede Studierende und jeden Studierenden fest.
 
-<sup>3</sup> Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des Grundjahrs wiederholt werden. 6
+<sup>3</sup> Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des Grundjahrs wiederholt werden.
 
-### 3. Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I 
+[^art_14-1]: Fassung gemäss Änderung vom 2. Juli 2010, in Kraft seit dem 1. August 2010 (G 2010 209).
+
+#### Art. 15[^art_15-1] Schlussprüfungen der Studiengänge <a id="art-15"></a>
+
+Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe werden mit der Bachelorprüfung, die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik mit der Masterprüfung abgeschlossen. 6
+
+[^art_15-1]: Fassung gemäss Änderung vom 2. Juli 2010, in Kraft seit dem 1. August 2010 (G 2010 209).
+
+### 2. Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I 
 
 #### Art. 16 Grundsatz <a id="art-16"></a>
 
@@ -190,7 +187,7 @@ Im Rahmen des stufenübergreifenden Grundstudiums wird a. die berufsspezifische 
 
 Die Bachelorprüfung in der Ausbildung zum Lehrdiplom für die Sekundarstufe I ist bestanden, wenn sämtliche Prüfungen mindestens mit dem Leistungswert E gemäss der ECTS-Skala bewertet werden. In Zweifelsfällen können bei der Bewertung die Leistungen in den einzelnen Modulen während der Ausbildung berücksichtigt werden.
 
-### 4. Bachelor- und Masterprüfung bei Studienabschluss
+### 3. Bachelor- und Masterprüfung bei Studienabschluss
 
 #### Art. 18 Zulassung zur Bachelor- oder Masterprüfung <a id="art-18"></a>
 
@@ -237,6 +234,20 @@ rektorin oder dem Direktor der PHZ und von der Rektorin oder dem Rektor der Teil
 [^art_22-2]: Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziffer 4.3.2.3. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 (Ziffer 4.3.2.4. Erlasssammlung der EDK). 
 [^art_22-3]: Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK). 
 
+### 4. Studienprogramm Sekundarstufe II[^4_studienprogramm_sekundarstufe_ii21-1]
+
+[^4_studienprogramm_sekundarstufe_ii21-1]: Eingefügt durch Änderung vom 2. Juli 2010, in Kraft seit dem 1. August 2010 (G 2010 209).
+
+#### Art. 22<sup>bis</sup>[^art_22-4] <a id="art-22bis"></a>
+
+<sup>1</sup> Im Rahmen des Studienprogramms Sekundarstufe II führt die PHZ auf der Basis einer Vereinbarung für Hochschulen, welche Ausbildungen von Lehrpersonen für die Sekundarstufe II anbieten, bestimmte pädagogisch-didaktische Teilmodule zuhanden der Gesamtausbildung durch.
+
+<sup>2</sup> Die übertragenen Module werden von der PHZ in eigener Verantwortung und gestützt auf das für die PHZ geltende Ausbildungsrecht durchgeführt und bewertet.
+
+<sup>3</sup> Das Studienprogramm Sekundarstufe II ist organisatorisch der Leitung des Studiengangs Sekundarstufe I zugeordnet. 9
+
+[^art_22-4]: Eingefügt durch Änderung vom 2. Juli 2010, in Kraft seit dem 1. August 2010 (G 2010 209).
+
 ## IV. Schlussbestimmungen
 
 ### Art. 23 Wiederholung <a id="art-23"></a>
@@ -253,9 +264,7 @@ rektorin oder dem Direktor der PHZ und von der Rektorin oder dem Rektor der Teil
 
 ### Art. 25 Unredlichkeiten <a id="art-25"></a>
 
-Bei Unredlichkeiten, insbesondere bei Gebrauch unerlaubter Hilfsmittel bei Qualifikationsschritten, Bachelor- oder Masterarbeiten sowie Bachelor- oder Masterprüfungen 9
-
-können Qualifikationsschritte, Prüfungen und Arbeiten ganz oder teilweise für «nicht bestanden» erklärt werden.
+Bei Unredlichkeiten, insbesondere bei Gebrauch unerlaubter Hilfsmittel bei Qualifikationsschritten, Bachelor- oder Masterarbeiten sowie Bachelor- oder Masterprüfungen können Qualifikationsschritte, Prüfungen und Arbeiten ganz oder teilweise für «nicht bestanden» erklärt werden.
 
 ### Art. 26 Verhinderung <a id="art-26"></a>
 
@@ -265,20 +274,23 @@ können Qualifikationsschritte, Prüfungen und Arbeiten ganz oder teilweise für
 
 ### Art. 27 Rechtsmittel <a id="art-27"></a>
 
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_27-1] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_27-1] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden. 10
 
-<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.[^art_27-2]
+<sup>2</sup> Die Rechtsmittelbefugnis gegen Entscheide in Modulen, die gestützt auf Artikel 22<sup>bis</sup> für die Universität Luzern durchgeführt werden, richtet sich nach § 24 der Studien- und Prüfungsordnung (SPO) der Universität Luzern für den Studiengang Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre)[^art_27-2].[^art_27-3]
+
+<sup>3</sup> Die Beschwerdefrist beträgt 30 Tage.
 
 [^art_27-1]: SRL Nr. 40
-[^art_27-2]: Fassung gemäss Änderung vom 18. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2009 35).
+[^art_27-2]: SRL Nr. 542i
+[^art_27-3]: Eingefügt durch Änderung vom 2. Juli 2010, in Kraft seit dem 1. August 2010 (G 2010 209). Der bisherige Absatz zwei wurde zu Absatz 3. 
 
-### Art. 27<sup>bis</sup>[^art_27-3] <a id="art-27bis-2"></a>
+### Art. 27<sup>bis</sup>[^art_27-4] <a id="art-27bis-2"></a>
 
 Übergangsregelung
 
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt bis und mit denjenigen Ausbildungen, die im Studienjahr 2007/2008 beginnen, kantonal luzernisches Recht.
 
-[^art_27-3]: Eingefügt durch Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
+[^art_27-4]: Eingefügt durch Änderung vom 4. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 255).
 
 ### Art. 28 Inkrafttreten <a id="art-28"></a>
 
