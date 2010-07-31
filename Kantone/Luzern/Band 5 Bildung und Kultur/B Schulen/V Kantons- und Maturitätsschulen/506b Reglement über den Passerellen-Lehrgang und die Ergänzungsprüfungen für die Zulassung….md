@@ -3,25 +3,25 @@ canton: "LU"
 nr: "506b"
 title: "Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen"
 link: "https://srl.lu.ch/app/de/texts_of_law/506b"
-version_date: "2004-08-01"
+version_date: "2010-08-01"
 type: "Reglement"
 adopted: "2004-11-16"
 in_force_since: "2004-08-01"
 source_format: "pdf"
 ---
 
-# Nr. 506b Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern einer Berufsmaturität zu den universitären Hochschulen 
+## Nr. 506b Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern einer Berufsmaturität zu den universitären Hochschulen 
 
-## vom 16. November 2004* (Stand 1. August 2004)
+## vom 16. November 2004 * (Stand 1. August 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Absatz 1 des Erziehungsgesetzes vom 28. Oktober 1953[^vom_16_november_2004_stand_1_august_2004-1] und § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_16_november_2004_stand_1_august_2004-2] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 36 Absatz 1 des Erziehungsgesetzes vom 28. Oktober 1953[^vom_16_november_2004_stand_1_august_2010-1] und § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_16_november_2004_stand_1_august_2010-2] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_16_november_2004_stand_1_august_2004-1]: SRL Nr. 400
-[^vom_16_november_2004_stand_1_august_2004-2]: SRL Nr. 501
+[^vom_16_november_2004_stand_1_august_2010-1]: SRL Nr. 400
+[^vom_16_november_2004_stand_1_august_2010-2]: SRL Nr. 501
 
 ## I. Allgemeine Bestimmungen
 
@@ -43,19 +43,18 @@ Organisation und Durchführung
 
 ## II. Organe
 
-### koordiniert und beaufsichtigt die
-
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
 Maturitätskommission
 
-<sup>1</sup> Die kantonale Maturitätskommission gemäss § 3 des Reglementes über die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^art_3-1] Ergänzungsprüfungen.
+<sup>1</sup> Die kantonale Maturitätskommission gemäss § 3 des Reglementes über die Maturitätsprüfungen im Kanton Luzern vom 15. April 2008[^art_3-1] koordiniert und beaufsichtigt die Ergänzungsprüfungen.[^art_3-2]
 
 <sup>2</sup> Die Maturitätskommission überprüft insbesondere die schriftlichen Prüfungen und steht mit einem oder einer Delegierten der Prüfungskonferenz vor.
 
 [^art_3-1]: SRL Nr. 506
+[^art_3-2]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
-#### § 4 <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
 Prüfungskonferenz
 
@@ -105,7 +104,7 @@ Wiederholung Wer die Ergänzungsprüfungen nicht besteht, kann den Lehrgang in a
 
 ### § 12 <a id="art-12"></a>
 
-Kosten Die Studien- und Prüfungsgebühren richten sich nach der Schulgeldverordnung des . Die Studierenden haben daneben für Lehrmittel und Schulmaterial Kantons Luzern[^art_12-1] aufzukommen.
+Kosten Die Studien- und Prüfungsgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^art_12-1] . Die Studierenden haben daneben für Lehrmittel und Schulmaterial aufzukommen.
 
 [^art_12-1]: SRL Nr. 544
 
