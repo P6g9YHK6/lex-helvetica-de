@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [149.5](149.5%20Vereinbarung%20%C3%BCber%20die%20Organisation%20und%20die%20F%C3%BChrung%20der%20Regionalplanung%20beider%20Basel.md) | Vereinbarung über die Organisation und die Führung der Regionalplanung beider Basel |  | 2004-07-01 | 2004-07-01 |
 | [149.61](149.61%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantone%20Basel-Stadt%20und%20Basel-Landschaft%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit der Kantone Basel-Stadt und Basel-Landschaft in der projektorientierten Kunst- und Kulturförderung |  | 2008-08-01 | 2008-08-01 |
 | [149.71](149.71%20Reglement%20der%20Umweltschutzkommission%20Nordwestschweiz.md) | Reglement der Umweltschutzkommission Nordwestschweiz |  | 1991-06-14 | 1991-06-14 |
+| [149.72](149.72%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2010-08-02 | 2010-08-02 |
 | [149.81](149.81%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20betreffend%20MESSE%20BASEL.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft betreffend MESSE BASEL |  | 1998-07-01 | 2000-12-19 |
 | [149.91](149.91%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%20%28Rahmenvereinbarung%2C%20IRV%29.md) | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich | Rahmenvereinbarung, IRV | 2007-05-11 | 2007-05-11 |
