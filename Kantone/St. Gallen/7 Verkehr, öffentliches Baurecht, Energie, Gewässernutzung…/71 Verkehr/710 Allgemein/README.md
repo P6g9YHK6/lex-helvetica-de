@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [710.5](710.5%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr%20%28G%C3%B6V%29.md) | Gesetz über den öffentlichen Verkehr | GöV | 1999-01-01 | 2008-01-01 |
+| [710.5](710.5%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr%20%28G%C3%B6V%29.md) | Gesetz über den öffentlichen Verkehr | GöV | 1999-01-01 | 2010-08-03 |
 | [710.71](710.71%20Grossratsbeschluss%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20die%20Erschliessung%20der%20G%C3%BCterdienstleistungszentren%E2%80%A6.md) | Grossratsbeschluss über Staatsbeiträge an die Erschliessung der Güterdienstleistungszentren in St.Margrethen und Buchs |  | 1992-06-19 | 1992-06-19 |
