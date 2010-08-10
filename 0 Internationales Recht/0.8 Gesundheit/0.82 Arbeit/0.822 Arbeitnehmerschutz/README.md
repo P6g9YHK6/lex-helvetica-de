@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.822.15](0.822.15%20Internationales%20%C3%9Cbereinkommen%20betreffend%20das%20Verbot%20der%20Verwendung%20von%20weissem%20%28gelbem%29%20Phosphor%E2%80%A6%20%281906%29.md) | Internationales Übereinkommen vom 26. September 1906 betreffend das Verbot der Verwendung von weissem (gelbem) Phosphor in der Zündholzindustrie |  | 1912-01-01 | 2010-08-11 ([AS 2010 3809](https://fedlex.data.admin.ch/eli/oc/2010/536)) |
 | [0.822.711.6](0.822.711.6%20%C3%9Cbereinkommen%20Nr.%206%20betreffend%20die%20gewerbliche%20Nachtarbeit%20der%20Jugendlichen%20%281919%29.md) | Übereinkommen Nr. 6 vom 28. November 1919 betreffend die gewerbliche Nachtarbeit der Jugendlichen |  | 1923-10-01 | 2005-04-29 ([AS 2005 2241](https://fedlex.data.admin.ch/eli/oc/2005/377)) |
 | [0.822.712.1](0.822.712.1%20%C3%9Cbereinkommen%20Nr.%2011%20%C3%BCber%20das%20Vereinigungs-%20und%20Koalitionsrecht%20der%20landwirtschaftlichen%E2%80%A6%20%281921%29.md) | Übereinkommen Nr. 11 vom 12. November 1921 über das Vereinigungs- und Koalitionsrecht der landwirtschaftlichen Arbeitnehmer |  | 1940-05-23 | 2010-05-21 ([AS 2010 3257](https://fedlex.data.admin.ch/eli/oc/2010/439)) |
 | [0.822.712.4](0.822.712.4%20%C3%9Cbereinkommen%20Nr.%2014%20%C3%BCber%20den%20w%C3%B6chentlichen%20Ruhetag%20in%20gewerblichen%20Betrieben%20%281921%29.md) | Übereinkommen Nr. 14 vom 17. November 1921 über den wöchentlichen Ruhetag in gewerblichen Betrieben |  | 1935-01-16 | 2010-05-21 ([AS 2010 3259](https://fedlex.data.admin.ch/eli/oc/2010/440)) |
