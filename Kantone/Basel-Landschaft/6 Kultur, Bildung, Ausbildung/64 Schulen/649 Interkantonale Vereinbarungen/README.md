@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [649.611](649.611%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [649.7](649.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen | Diplomanerkennungsvereinbarung | 1995-01-01 | 2008-01-01 |
 | [649.71](649.71%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) |  | 2009-05-14 | 2009-05-14 |
+| [649.711](649.711%20Anerkennungsreglemente%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29.md) | Anerkennungsreglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) |  | 2010-08-13 | 2010-08-13 |
 | [649.712](649.712%20Reglement%20%C3%BCber%20die%20Anerkennung%20ausl%C3%A4ndischer%20Ausbildungsabschl%C3%BCsse.md) | Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse |  | 2008-01-01 | 2008-01-01 |
 | [649.713](649.713%20Reglement%20%C3%BCber%20die%20Rekurskommission%20der%20EDK%20und%20der%20GDK.md) | Reglement über die Rekurskommission der EDK und der GDK |  | 2008-01-01 | 2008-01-01 |
 | [649.714](649.714%20Geb%C3%BChrenreglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren.md) | Gebührenreglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren |  | 2008-01-01 | 2008-01-01 |
