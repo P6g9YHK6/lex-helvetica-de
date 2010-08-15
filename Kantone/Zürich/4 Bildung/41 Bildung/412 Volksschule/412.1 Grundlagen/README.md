@@ -18,7 +18,7 @@
 | [412.105](412.105%20Finanzverordnung%20zum%20Volksschulgesetz.md) | Finanzverordnung zum Volksschulgesetz |  | 2008-01-01 | 2008-08-16 |
 | [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Sonderschulung%20%28VFiSo%29.md) | Verordnung über die Finanzierung der Sonderschulung | VFiSo | 2008-01-01 | 2010-01-01 |
 | [412.106.1](412.106.1%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Sonderschulung.md) | Verordnung über die Aufsicht über die Sonderschulung |  | 2009-08-17 | 2009-08-17 |
-| [412.121.31](412.121.31%20Reglement%20%C3%BCber%20die%20Ausstellung%20der%20Schulzeugnisse%20%28Zeugnisreglement%29.md) | Reglement über die Ausstellung der Schulzeugnisse | Zeugnisreglement | 2005-08-15 | 2009-06-01 |
+| [412.121.31](412.121.31%20Reglement%20%C3%BCber%20die%20Ausstellung%20der%20Schulzeugnisse%20%28Zeugnisreglement%29.md) | Reglement über die Ausstellung der Schulzeugnisse | Zeugnisreglement | 2005-08-15 | 2010-08-16 |
 | [412.13](412.13%20Reglement%20%C3%BCber%20die%20Sonderklassen%2C%20die%20Sonderschulung%20und%20St%C3%BCtz%E2%80%A6%20%28Sonderklassenreglement%29.md) | Reglement über die Sonderklassen, die Sonderschulung und Stütz- und Fördermassnahmen | Sonderklassenreglement | 1986-09-02 | 1986-09-02 |
 | [412.138.1](412.138.1%20Reglement%20%C3%BCber%20den%20Abschluss%20Sekundarstufe%20I%20f%C3%BCr%20Erwachsene.md) | Reglement über den Abschluss Sekundarstufe I für Erwachsene |  | 2004-01-01 | 2007-08-01 |
 | [412.14](412.14%20Lehrmittelverordnung%20f%C3%BCr%20die%20Volksschule.md) | Lehrmittelverordnung für die Volksschule |  | 2003-08-18 | 2003-08-18 |
