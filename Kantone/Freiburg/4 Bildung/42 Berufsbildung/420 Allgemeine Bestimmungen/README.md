@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [420.6](420.6%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Anerkennung von Ausbildungsabschlüssen |  | 2006-05-11 | 2006-05-11 |
 | [420.71](420.71%20Verkehrserziehung%20in%20der%20Schule.md) | Verkehrserziehung in der Schule |  | 2006-05-12 | 2006-05-12 |
 | [420.8](420.8%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung --> 427.1 | Berufsfachschulvereinbarung, BFSV | 2002-08-01 | 2007-08-01 |
+| [420.81](420.81%20Statuten%20der%20Vereinigung%20des%20Kantonalen%20Berufsbildungszentrums%20%28VKBZ%29.md) | Statuten der Vereinigung des Kantonalen Berufsbildungszentrums (VKBZ) |  | 2010-08-17 | 2010-08-17 ([FR 2010_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/359/pdf_file)) |
 | [420.9](420.9%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20--%20427.2%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen --> 427.2 | HFSV | 2004-06-01 | 2004-06-01 |
