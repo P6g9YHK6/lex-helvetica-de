@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.192.110.01](0.192.110.01%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Sicherheit%20von%20Personal%20der%20Vereinten%20Nationen%20und%20beigeordnetem%20Personal%20%281994%29.md) | Übereinkommen vom 9. Dezember 1994 über die Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal |  | 2007-12-09 | 2009-05-18 ([AS 2009 3189](https://fedlex.data.admin.ch/eli/oc/2009/408)) |
+| [0.192.110.011](0.192.110.011%20Fakultativprotokoll%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Sicherheit%20von%20Personal%20der%20Vereinten%20Nationen%E2%80%A6%20%282005%29.md) | Fakultativprotokoll vom 8. Dezember 2005 zum Übereinkommen über die Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal |  | 2010-08-19 | 2010-08-19 ([AS 2010 3449](https://fedlex.data.admin.ch/eli/oc/2010/484)) |
 | [0.192.110.127.32](0.192.110.127.32%20Vereinbarung%20%C3%BCber%20die%20Privilegien%20und%20Immunit%C3%A4ten%20der%20Internationalen%20Atomenergie-Agentur%20%281959%29.md) | Vereinbarung vom 1. Juli 1959 über die Privilegien und Immunitäten der Internationalen Atomenergie-Agentur |  | 1969-09-16 | 2007-06-06 ([AS 2007 4391](https://fedlex.data.admin.ch/eli/oc/2007/598)) |
 | [0.192.110.3](0.192.110.3%20Allgemeines%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20des%20Europarates%20%281949%29.md) | Allgemeines Abkommen vom 2. September 1949 über die Vorrechte und Immunitäten des Europarates |  | 1965-11-29 | 2006-06-22 ([AS 2006 3253](https://fedlex.data.admin.ch/eli/oc/2006/494)) |
 | [0.192.110.31](0.192.110.31%20Zusatzprotokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20des%20Europarates%20%281952%29.md) | Zusatzprotokoll vom 6. November 1952 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates |  | 1965-11-29 | 2006-06-22 ([AS 1966 777](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
