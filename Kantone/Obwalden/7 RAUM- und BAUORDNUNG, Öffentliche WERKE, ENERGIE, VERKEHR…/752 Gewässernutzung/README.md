@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [752.54](752.54%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Arnibachs%2C%20Tal%20der%20Waldemme%2C%20Gemeinde%20Giswil.md) | Konzession zur Ausnützung der Wasserkraft des Arnibachs, Tal der Waldemme, Gemeinde Giswil |  | 2008-01-01 | 2008-01-01 ([OW OGS 2008, 032 - ABl 2008, 408](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1060/pdf_file)) |
 | [752.55](752.55%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Kleinen%20Melchaa%20im%20Gebiet%20Rischh%C3%BCtte%2C%20Gemeinde%20Lungern.md) | Konzession zur Ausnützung der Wasserkraft der Kleinen Melchaa im Gebiet Rischhütte, Gemeinde Lungern |  | 2008-12-11 | 2008-12-11 ([OW OGS 2008, 118 - ABl 2008, 2154](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1146/pdf_file)) |
 | [752.56](752.56%20Konzession%20zur%20Ausn%C3%BCtzung%20des%20Auslaufs%20der%20Abwasserreini-gungsanlage%20%28ARA%29%20Engelberg%E2%80%A6.md) | Konzession zur Ausnützung des Auslaufs der Abwasserreini-gungsanlage (ARA) Engelberg zur Stromerzeugung, Gemeinde Engelberg |  | 2010-08-18 | 2010-08-18 ([OW OGS 2010, 050 - ABl 2010, 1651](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/544/pdf_file)) |
+| [752.57](752.57%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Gerisbaches%2C%20Gemeinde%20Sarnen.md) | Konzession zur Ausnützung der Wasserkraft des Gerisbaches, Gemeinde Sarnen |  | 2010-08-20 | 2010-08-20 ([OW OGS 2010, 049 - ABl 2010, 1651](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/543/pdf_file)) |
 | [752.6](752.6%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20T%C3%A4tschbaches%20in%20Engelberg%20--%20752.53.md) | Konzession zur Ausnützung der Wasserkraft des Tätschbaches in Engelberg --> 752.53 |  | 2007-07-17 | 2007-07-17 |
 | [752.7](752.7%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Arnibachs%2C%20Tal%20der%20Waldemme%2C%20Gemeinde%20Giswil%20--%20752.54.md) | Konzession zur Ausnützung der Wasserkraft des Arnibachs, Tal der Waldemme, Gemeinde Giswil --> 752.54 |  | 2008-01-01 | 2008-01-01 |
 | [752.8](752.8%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Kleinen%20Melchaa%20im%20Gebiet%20Rischh%C3%BCtte%2C%20Gemeinde%20Lungern%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkraft der Kleinen Melchaa im Gebiet Rischhütte, Gemeinde Lungern --> 752.55 |  | 2008-12-11 | 2008-12-11 |
