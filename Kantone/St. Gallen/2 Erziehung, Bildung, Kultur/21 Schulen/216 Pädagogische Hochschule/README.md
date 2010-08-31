@@ -12,7 +12,7 @@
 | [216.11](216.11%20Personalverordnung%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Personalverordnung der Pädagogischen Hochschule St.Gallen |  | 2003-08-01 | 2007-09-01 |
 | [216.12](216.12%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Bewerberinnen%20und%20Bewerbern%20ohne%20eine%20gymnasiale%20Maturit%C3%A4t%E2%80%A6.md) | Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne eine gymnasiale Maturität zum Studium an der Pädagogischen Hochschule St.Gallen |  | 2002-08-01 | 2009-09-01 |
 | [216.13](216.13%20Geb%C3%BChrentarif%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Gebührentarif der Pädagogischen Hochschule St.Gallen |  | 2003-05-01 | 2007-09-01 |
-| [216.14](216.14%20Studienordnung%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Studienordnung der Pädagogischen Hochschule St.Gallen |  | 2007-09-01 | 2007-09-01 |
+| [216.14](216.14%20Studienordnung%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Studienordnung der Pädagogischen Hochschule St.Gallen |  | 2007-09-01 | 2010-09-01 |
 | [216.15](216.15%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Statut der Pädagogischen Hochschule St.Gallen |  | 2003-10-01 | 2007-09-01 |
 | [216.21](216.21%20Aufnahmereglement%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Aufnahmereglement der Pädagogischen Hochschule St.Gallen |  | 2007-09-01 | 2007-09-01 |
 | [216.22](216.22%20Reglement%20%C3%BCber%20die%20Aufnahmepr%C3%BCfung%20zu%20Studieng%C3%A4ngen%20Kindergarten%20und%20Primarschule%20der%20P%C3%A4dagogischen%E2%80%A6.md) | Reglement über die Aufnahmeprüfung zu Studiengängen Kindergarten und Primarschule der Pädagogischen Hochschule des Kantons St.Gallen |  | 2008-05-01 | 2008-05-01 |
