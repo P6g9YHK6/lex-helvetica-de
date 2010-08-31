@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [412.1](412.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EGBBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EGBBG | 1996-05-01 | 2008-09-01 |
-| [412.100](412.100%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20des%20Bundesgesetzes%20%C3%BCber%20die%20Berufsbildung%20%28VOEGBBG%29.md) | Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung | VOEGBBG | 1996-07-01 | 1996-07-01 |
+| [412.100](412.100%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20des%20Bundesgesetzes%20%C3%BCber%20die%20Berufsbildung%20%28VOEGBBG%29.md) | Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung | VOEGBBG | 1996-07-01 | 2010-09-01 |
 | [412.101](412.101%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20und%20die%20Besoldung%20der%20Berufsschullehrer%20der%20%C3%BCberbetrieblichen%E2%80%A6.md) | Verordnung über das Dienstverhältnis und die Besoldung der Berufsschullehrer der überbetrieblichen Kurse, die in den kantonalen Berufsfachschulen organisiert werden |  | 2005-08-01 | 2005-08-01 |
 | [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Berufsmaturit%C3%A4t%20%28VOBM%29.md) | Verordnung über die Organisation der Berufsmaturität | VOBM | 2001-05-01 | 2001-05-01 |
 | [412.107](412.107%20Reglement%20%C3%BCber%20die%20kaufm%C3%A4nnische%20Berufsmatura%20in%20den%20Handelsmittelschulen%20%281999%29.md) | Reglement über die kaufmännische Berufsmatura in den Handelsmittelschulen |  | 1999-09-01 | 1999-09-01 |
