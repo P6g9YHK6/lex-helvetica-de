@@ -3,7 +3,7 @@ canton: "LU"
 nr: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/521"
-version_date: "2009-01-01"
+version_date: "2010-09-01"
 type: "Anderes"
 adopted: "2014-06-13"
 in_force_since: "2005-10-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 521 Aufnahme- und Prüfungsordnung für das Studium an der Hochschule Luzern (FH Zentralschweiz) 
 
-## vom 24. Juni 2005* (Stand 1. Januar 2009)
+## vom 24. Juni 2005 * (Stand 1. September 2010)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf Artikel 11 Unterabsatz e des Zentralschweizer Fachhochschul-Konkordats (FHZ-Konkordat) vom 2. Juli 1999[^vom_24_juni_2005_stand_1_januar_2009-1],
+gestützt auf Artikel 11 Unterabsatz e des Zentralschweizer Fachhochschul-Konkordats (FHZ-Konkordat) vom 2. Juli 1999[^vom_24_juni_2005_stand_1_september_2010-1],
 
 beschliesst:
 
-[^vom_24_juni_2005_stand_1_januar_2009-1]: SRL Nr. 520
+[^vom_24_juni_2005_stand_1_september_2010-1]: SRL Nr. 520
 
 ## I. Allgemeine Bestimmungen
 
@@ -122,7 +122,9 @@ Studienleistungen sind die während des Studiums in verschiedenen Bereichen zu e
 
 <sup>3</sup> Sind die Studienleistungen als nicht genügend beurteilt und mit der ECTS-Bewertung F bewertet worden, muss das entsprechende Modul wiederholt werden.
 
-<sup>4</sup> Studierende, deren Studienleistungen als nicht genügend beurteilt und mit der ECTS- Bewertung F bewertet werden, können bei der Studiengangleitung Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen. Besteht Uneinigkeit bezüglich der Bewertung, können die Studierenden innert einer Frist von 10 Tagen bei der Leitung Diplomausbildung beziehungsweise bei der Studiengangleitung oder einer anderen schulintern bezeichneten Stelle den Erlass einer anfechtbaren Verfügung verlangen.
+<sup>4</sup> Studierende, deren Studienleistungen als nicht genügend beurteilt und mit der ECTS- Bewertung F bewertet werden, können bei Nichtbestehen des entsprechenden Moduls bei der Studiengangleitung Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen. Besteht Uneinigkeit bezüglich der Bewertung, können die Studierenden innert einer Frist von 10 Tagen bei der Leitung Diplomausbildung beziehungsweise bei der Studiengangleitung oder einer anderen schulintern bezeichneten Stelle den Erlass einer anfechtbaren Verfügung verlangen.[^art_13-1]
+
+[^art_13-1]: Wer an einer anderen Fachhochschule in einem gleichartigen Bachelor-Studiengang wegen Nichterbringens von Leistungsnachweisen oder wegen Nichteinhaltens von Prüfungsreglementen endgültig abgewiesen worden ist, wird in der Regel nicht zum Bachelor-Studium zugelassen. 
 
 #### Art. 14 <a id="art-14"></a>
 
@@ -130,7 +132,11 @@ Wiederholung von Modulen
 
 <sup>1</sup> Nicht bestandene Module können einmal wiederholt werden, sofern sie weiterhin im Lernangebot sind. Es besteht kein Anrecht auf die unmittelbare Wiederholung des Moduls.
 
-<sup>2</sup> Ist ein Modul bestanden, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren ECTS-Credits erworben werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren solcher Module eine bessere Bewertung zu erreichen.
+<sup>2</sup> Studierende, die ein Pflichtmodul auch im Rahmen der Wiederholung nicht bestehen, können das Studium nicht weiterführen.[^art_14-1]
+
+<sup>3</sup> Ist ein Modul bestanden, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren ECTS-Credits erworben werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren solcher Module eine bessere Bewertung zu erreichen.
+
+[^art_14-1]: Die Teilschulen können im Studienreglement Artikel 13 Absatz 4 bezüglich des Aufnahmeentscheids als analog anwendbar erklären. 
 
 ### 7
 
@@ -140,15 +146,17 @@ Diplomurkunde, Diplomzeugnis und Diplomzusatz
 
 <sup>1</sup> Erfolgreiche Absolventinnen und Absolventen des Bachelor- oder des Master- Studiums erhalten folgende Dokumente: a. Diplomurkunde, b. Diplomzeugnis und c. Diplomzusatz.
 
-<sup>2</sup> Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder Master- Studium und wird vom Fachhochschulrat ausgestellt sowie von der Rektorin oder dem Rektor der zuständigen Teilschule der Hochschule Luzern und gegebenenfalls weiteren in den Studienreglementen bezeichneten Personen mit unterzeichnet. Bei Kooperations- Masterstudiengängen besteht die Möglichkeit, dass die beteiligten Hochschulen gemeinsame Diplomurkunden ausstellen. Der mit der Diplomurkunde verliehene Titel richtet sich nach der Fachhochschulverordnung des Bundes[^art_15-1].
+<sup>2</sup> Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder Master- Studium und wird vom Fachhochschulrat ausgestellt sowie von der Rektorin oder dem Rektor der zuständigen Teilschule der Hochschule Luzern und gegebenenfalls weiteren in den Studienreglementen bezeichneten Personen mit unterzeichnet. Bei Kooperations- Masterstudiengängen besteht die Möglichkeit, dass die beteiligten Hochschulen gemein-
+
+<sup>2</sup> <sup>Fassung gemäss Änderung vom 7. September 2010, in Kraft seit dem 1. September 2010</sup> (G 2010 212).
+
+<sup>3</sup> <sup>Eingefügt durch Änderung vom 7. September 2010, in Kraft seit dem 1. September 2010</sup> (G 2010 212). Der bisherige Absatz 2 wurde zu Absatz 3. same Diplomurkunden ausstellen. Der mit der Diplomurkunde verliehene Titel richtet sich nach der Fachhochschulverordnung des Bundes[^art_15-1].
 
 <sup>3</sup> Das Diplomzeugnis enthält die Ergebnisse sämtlicher für das Bachelor- oder das Master-Diplom anrechenbaren Module. Ferner werden mit entsprechender Kennzeichnung alle an der Hochschule Luzern bestandenen, aber nicht für das Bachelor- oder das Master-Diplom angerechneten Module ausgewiesen.
 
-<sup>2</sup> <sup>SR 414.711</sup>
-
 <sup>4</sup> Der Diplomzusatz gibt in standardisierter Form Auskunft über Studieninhalte und über akademische und berufliche Qualifikationen.
 
-[^art_15-1]: Der Ausschluss ist mündlich zu eröffnen und zu begründen und als Entscheid schriftlich zu bestätigen. 
+[^art_15-1]: SR 414.711
 
 ## B. Bachelor-Studium
 
@@ -164,13 +172,7 @@ Studium
 
 ### Art. 17 <a id="art-17"></a>
 
-Zulassung zum Studium
-
-<sup>1</sup> Die Voraussetzungen für die Aufnahme in ein Bachelor-Studium an einer Teilschule der Hochschule Luzern sind in den Anhängen zur vorliegenden Aufnahme- und Prüfungsordnung geregelt.
-
-<sup>2</sup> Wer an einer anderen Fachhochschule in einem gleichartigen Bachelor-Studiengang wegen Nichterbringens von Leistungsnachweisen oder wegen Nichteinhaltens von Prüfungsreglementen endgültig abgewiesen worden ist, wird in der Regel nicht zum Bachelor-Studium zugelassen.
-
-<sup>3</sup> Die Teilschulen können im Studienreglement Artikel 13 Absatz 4 bezüglich des Aufnahmeentscheids als analog anwendbar erklären.
+8
 
 ### Art. 18 <a id="art-18"></a>
 
@@ -182,9 +184,7 @@ Studienabschluss
 
 ### Art. 18<sup>bis</sup> <a id="art-18bis"></a>
 
-8
-
-b. «Bachelor of Arts Hochschule Luzern in [Bezeichnung der Richtung]» (Abkürzung: BA Hochschule Luzern).
+Titel Die verliehenen Titel lauten a. «Bachelor of Science Hochschule Luzern in [Bezeichnung der Richtung]» (Abkürzung: BSc Hochschule Luzern), oder b. «Bachelor of Arts Hochschule Luzern in [Bezeichnung der Richtung]» (Abkürzung: BA Hochschule Luzern).
 
 ## C. Master-Studium
 
@@ -198,21 +198,13 @@ Studium
 
 <sup>3</sup> Master-Studiengänge, die in Zusammenarbeit mit einer oder mehreren anderen Hochschulen durchgeführt werden (Kooperations-Masterstudiengänge), werden in separaten Studienreglementen geregelt.
 
-### Art. 18<sup>quater</sup> <a id="art-18quater"></a>
-
-Zulassung
-
-<sup>1</sup> Voraussetzung für die Zulassung zum Master-Studium an der Hochschule Luzern sind ein Bachelor-Diplom oder ein gleichwertiger Hochschulabschluss.
-
-<sup>2</sup> Die Teilschulen können in den Studienreglementen zusätzliche Aufnahmekriterien wie zum Beispiel eine Aufnahmeprüfung oder eine Eignungsabklärung festlegen.
-
-### Art. 18<sup>quinquies</sup> <a id="art-18quinquies"></a>
-
-Studienabschluss Ein Master-Studium ist abgeschlossen, wenn a. die hierfür erforderlichen ECTS-Punkte erfolgreich erworben, b. die erforderlichen Pflichtmodule erfolgreich absolviert und c. die Master-Thesis angenommen beziehungsweise mindestens mit dem Grade E bewertet worden sind.
-
 ### 9
 
+#### Art. 18<sup>quater</sup> <a id="art-18quater"></a>
+
 #### Art. 18<sup>sexies</sup> <a id="art-18sexies"></a>
+
+Titel Die verliehenen Titel lauten a. «Master of Science Hochschule Luzern in [Bezeichnung der Richtung]» (Abkürzung: MSc Hochschule Luzern), oder b. «Master of Arts Hochschule Luzern in [Bezeichnung der Richtung]» (Abkürzung: MA Hochschule Luzern).
 
 ## IV. Schlussbestimmungen
 
@@ -226,21 +218,30 @@ Unredlichkeiten
 
 ### Art. 20 <a id="art-20"></a>
 
-Verhinderung und Abmeldung Wer zu einem Leistungsnachweis aus wichtigen Gründen nicht antreten oder ihn nicht vollenden kann, hat die für den Leistungsnachweis verantwortliche Person umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Nähere regeln die Studienreglemente der Teilschulen.
+Verhinderung und Abmeldung, Termine und Fristen[^art_20-1]
+
+<sup>1</sup> Wer zu einem Leistungsnachweis aus wichtigen Gründen nicht antreten oder ihn nicht vollenden kann, hat die für den Leistungsnachweis verantwortliche Person umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Nähere regeln die Studienreglemente der Teilschulen.
+
+<sup>2</sup> Von der Leitung Diplomausbildung beziehungsweise der Studiengangleitung sowie von Dozierenden gesetzte Termine und Fristen im Zusammenhang mit der gesamten Ausbildung oder Teilen davon sind verbindlich. Das Nähere, insbesondere die Zuständigkeiten und die Folgen der Nichteinhaltung von Terminen und Fristen, ist in den Studienreglementen der Teilschulen geregelt.[^art_20-2]
+
+[^art_20-1]: Fassung gemäss Änderung vom 7. September 2010, in Kraft seit dem 1. September 2010 (G 2010 212). 
+[^art_20-2]: Eingefügt durch Änderung vom 7. September 2010, in Kraft seit dem 1. September 2010 (G 2010 212). 
 
 ### Art. 21 <a id="art-21"></a>
 
-Abbruch des Studiums
-
-<sup>1</sup> Das Studium kann vorzeitig abgebrochen werden.
+10
 
 <sup>2</sup> Die Studierenden müssen einen Studienabbruch so bald wie möglich der Leitung Diplomausbildung oder der Studiengangleitung mitteilen.
 
 <sup>3</sup> Für nicht vollständig absolvierte Semester sind die vollen Semestergebühren geschuldet.
 
-### Art. 22 <a id="art-22"></a>
+### Ausschluss
 
-10
+#### Art. 22 <a id="art-22"></a>
+
+<sup>1</sup> Die Rektorin oder der Rektor einer Teilschule kann Studierende, bei denen sich im Rahmen des Studiums oder in der Praxisausbildung herausstellt, dass die persönliche Eignung für das Studium oder für die Berufsausübung offensichtlich nicht genügt, aus dem Bachelor- oder Master-Studium ausschliessen.
+
+<sup>2</sup> Der Ausschluss ist mündlich zu eröffnen und zu begründen und als Entscheid schriftlich zu bestätigen.
 
 ### Verwaltungsbeschwerde
 
@@ -263,6 +264,12 @@ Die für die Teilschulen massgebenden Übergangsbestimmungen für das Diplom- St
 
 11
 
+<sup>3</sup> Die Aufnahme- und Prüfungsordnung der Hochschule für Soziale Arbeit Luzern vom 2. November 2001<sup>11</sup> wird aufgehoben, soweit sie nicht die Nachdiplomstudien und Nachdiplomkurse betrifft. Für die bisherigen Diplomstudiengänge gilt sie unter Vorbehalt der Übergangsregelung in Anhang 3 bis zu deren Abschluss weiter.
+
+<sup>4</sup> Die Aufnahme- und Prüfungsordnung der Hochschule für Gestaltung und Kunst Luzern vom 26. Mai 2003<sup>12</sup> wird aufgehoben, soweit sie nicht die Nachdiplomstudien und Nachdiplomkurse betrifft. Für die bisherigen Diplomstudiengänge gilt sie unter Vorbehalt der Übergangsregelung in Anhang 4 bis zu deren Abschluss weiter.
+
+<sup>5</sup> Die Aufnahme- und Prüfungsordnung der Hochschule für Musik Luzern vom 2. November 2001<sup>13</sup> wird aufgehoben, soweit sie nicht die Nachdiplomstudien und Nachdiplomkurse betrifft.
+
 ### Anhang 1
 
 ### 13 Anhang 2
@@ -279,7 +286,13 @@ Inkrafttreten Die Aufnahme- und Prüfungsordnung tritt am 1. Juli 2005 in Kraft.
 
 Luzern, 24. Juni 2005
 
-Im Namen des Fachhochschulrates Der Präsident: Dr. Andreas Lauterburg Der Sekretär: lic. phil. Joseph Baumann 12
+Im Namen des Fachhochschulrates Der Präsident: Dr. Andreas Lauterburg Der Sekretär: lic. phil. Joseph Baumann
+
+<sup>11</sup> <sup>SRL Nr. 526</sup>
+
+<sup>12</sup> <sup>SRL Nr. 527</sup>
+
+<sup>13</sup> <sup>SRL Nr. 528</sup> 12
 
 ## Aufnahme- und Prüfungsordnung für das Bachelor- Studium an der Hochschule Luzern – Technik & Architektur: Zulassungsvoraussetzungen und Übergangsbestimmungen 
 
