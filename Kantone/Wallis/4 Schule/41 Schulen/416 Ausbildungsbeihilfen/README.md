@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.1](416.1%20Gesetz%20%C3%BCber%20Stipendien%20und%20Studiendarlehen%20%28GSSD%29.md) | Gesetz über Stipendien und Studiendarlehen | GSSD | 1996-05-01 | 1996-05-01 |
-| [416.100](416.100%20Verordnung%20%C3%BCber%20Stipendien%20und%20Studiendarlehen%20%28VSSD%29.md) | Verordnung über Stipendien und Studiendarlehen | VSSD | 2005-09-01 | 2009-09-01 |
+| [416.100](416.100%20Verordnung%20%C3%BCber%20Stipendien%20und%20Studiendarlehen%20%28VSSD%29.md) | Verordnung über Stipendien und Studiendarlehen | VSSD | 2005-09-01 | 2010-09-01 |
