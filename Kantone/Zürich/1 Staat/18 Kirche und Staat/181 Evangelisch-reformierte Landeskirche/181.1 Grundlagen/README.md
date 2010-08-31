@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [181.10](181.10%20Kirchenordnung%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 2010-01-01 | 2010-01-01 |
+| [181.10](181.10%20Kirchenordnung%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 2010-01-01 | 2010-09-01 |
 | [181.111](181.111%20Statuten%20der%20evangelisch-reformierten%20franz%C3%B6sischen%20Kirchgemeinschaft%20Z%C3%BCrich.md) | Statuten der evangelisch-reformierten französischen Kirchgemeinschaft Zürich |  | 1968-02-25 | 1968-02-25 |
 | [181.112](181.112%20Statuten%20der%20evangelisch-reformierten%20franz%C3%B6sischen%20Kirchgemeinschaft%20Winterthur.md) | Statuten der evangelisch-reformierten französischen Kirchgemeinschaft Winterthur |  | 1968-03-24 | 1968-03-24 |
 | [181.113](181.113%20Verordnung%20%C3%BCber%20die%20Regelung%20des%20Synodalwahlverfahrens%20der%20franz%C3%B6sischen%20Kirchgemeinschaften%20Z%C3%BCrich%E2%80%A6.md) | Verordnung über die Regelung des Synodalwahlverfahrens der französischen Kirchgemeinschaften Zürich und Winterthur |  | 1985-01-01 | 1985-01-01 |
