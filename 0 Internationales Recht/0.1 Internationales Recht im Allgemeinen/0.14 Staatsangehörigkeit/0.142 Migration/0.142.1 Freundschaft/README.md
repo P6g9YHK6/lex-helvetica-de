@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 183](https://img.shields.io/badge/Erlasse-183-A3261F)
+![Erlasse: 184](https://img.shields.io/badge/Erlasse-184-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 | [0.142.103](0.142.103%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Regelung%20des%20Personenverkehrs%20zwischen%20den%20Mitgliedstaaten%E2%80%A6%20%281957%29.md) | Europäisches Übereinkommen vom 13. Dezember 1957 über die Regelung des Personenverkehrs zwischen den Mitgliedstaaten des Europarates (mit Anlage) |  | 1967-01-01 | 2007-12-20 ([AS 2008 651](https://fedlex.data.admin.ch/eli/oc/2008/156)) |
 | [0.142.104](0.142.104%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Reiseverkehr%20von%20Jugendlichen%20mit%20Kollektivpass%E2%80%A6%20%28mit%20Muster%29.md) | Europäisches Übereinkommen vom 16. Dezember 1961 über den Reiseverkehr von Jugendlichen mit Kollektivpass zwischen den Mitgliedstaaten des Europarates (mit Muster) |  | 1967-01-21 | 2004-07-19 ([AS 1967 805](https://fedlex.data.admin.ch/eli/oc/1967/805_845_839)) |
 | [0.142.111.141](0.142.111.141%20Abkommen%20mit%20Afghanistan%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 17. Februar 1928 zwischen der Schweiz und Afghanistan (mit Schlussprotokoll) |  | 1928-04-20 | 1928-04-20 ([AS 44 232](https://fedlex.data.admin.ch/eli/oc/44/232_236_232)) |
+| [0.142.111.182](0.142.111.182%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20S%C3%BCdafrika%20%C3%BCber%20die%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282010%29.md) | Abkommen vom 3. Juni 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Südafrika über die Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines gültigen Diplomaten- oder Dienstpasses |  | 2010-09-01 | 2010-09-01 ([AS 2010 3519](https://fedlex.data.admin.ch/eli/oc/2010/498)) |
 | [0.142.111.187](0.142.111.187%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20S%C3%BCdafrika%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281998%29.md) | Abkommen vom 15. Juni 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Südafrika über den Austausch von Stagiaires |  | 1998-06-15 | 1998-06-15 ([AS 2001 24](https://fedlex.data.admin.ch/eli/oc/2001/7)) |
 | [0.142.111.231](0.142.111.231%20Niederlassungs-%20und%20Handelsabkommen%20mit%20Albanien%20%28mit%20Schlussprotokoll%29.md) | Niederlassungs- und Handelsabkommen vom 10. Juni 1929 zwischen der Schweiz und Albanien (mit Schlussprotokoll) |  | 1930-03-03 | 1930-03-03 ([AS 46 82](https://fedlex.data.admin.ch/eli/oc/46/82_82_88)) |
 | [0.142.111.232](0.142.111.232%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Albanien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%282004%29.md) | Abkommen vom 19. März 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Albanien über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomatenpasses |  | 2004-07-01 | 2004-07-01 ([AS 2004 3945](https://fedlex.data.admin.ch/eli/oc/2004/562)) |
