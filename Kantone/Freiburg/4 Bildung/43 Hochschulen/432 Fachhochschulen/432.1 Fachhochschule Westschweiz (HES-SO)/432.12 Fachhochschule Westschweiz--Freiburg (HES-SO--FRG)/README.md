@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [432.12.5](432.12.5%20Gesetz%20%C3%BCber%20die%20Fachhochschule%20Freiburg%20f%C3%BCr%20Technik%20und%20Wirtschaft%20%28FHF-TWG%29.md) | Gesetz über die Fachhochschule Freiburg für Technik und Wirtschaft | FHF-TWG | 2009-01-01 | 2009-01-01 |
 | [432.12.51](432.12.51%20Verordnung%20%C3%BCber%20die%20Gliederung%20der%20Hochschule%20f%C3%BCr%20Technik%20und%20Architektur%20Freiburg%20in%20Abteilungen%E2%80%A6.md) | Verordnung über die Gliederung der Hochschule für Technik und Architektur Freiburg in Abteilungen und Studiengänge |  | 2003-09-01 | 2003-09-01 |
+| [432.12.52](432.12.52%20Verordnung%20%C3%BCber%20die%20Einschreibe-%20und%20Studiengeb%C3%BChren%20und%20weitere%20Beitr%C3%A4ge%20zulasten%E2%80%A6.md) | Verordnung über die Einschreibe- und Studiengebühren und weitere Beiträge zulasten der immatrikulierten Studierenden der Hochschule für Technik und Architektur Freiburg |  | 2010-09-01 | 2010-09-01 |
 | [432.12.53](432.12.53%20Reglement%20f%C3%BCr%20die%20Hochschule%20f%C3%BCr%20Wirtschaft%20Freiburg.md) | Reglement für die Hochschule für Wirtschaft Freiburg |  | 2009-01-01 | 2009-01-01 |
 | [432.12.54](432.12.54%20Reglement%20%C3%BCber%20Zulassungsbedingungen%2C%20Promotion%20und%20Pr%C3%BCfungen%20an%20der%20Hochschule%20f%C3%BCr%20Wirtschaft%E2%80%A6.md) | Reglement über Zulassungsbedingungen, Promotion und Prüfungen an der Hochschule für Wirtschaft Freiburg |  | 2003-01-01 | 2003-01-01 |
 | [432.12.55](432.12.55%20Reglement%20%C3%BCber%20die%20Verwendung%20des%20Fonds%20f%C3%BCr%20anwendungsorientierte%20Forschung%20und%20Entwicklung%E2%80%A6.md) | Reglement über die Verwendung des Fonds für anwendungsorientierte Forschung und Entwicklung der Fachhochschule Freiburg für Technik und Wirtschaft |  | 2009-01-01 | 2009-01-01 |
