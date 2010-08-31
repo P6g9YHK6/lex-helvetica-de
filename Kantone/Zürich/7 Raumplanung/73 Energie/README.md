@@ -14,6 +14,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [730.1](730.1%20Energiegesetz.md) | Energiegesetz | EnerG | 2005-04-01 | 2010-07-01 |
+| [730.1](730.1%20Energiegesetz.md) | Energiegesetz | EnerG | 2005-04-01 | 2010-09-01 |
 | [730.11](730.11%20Energieverordnung%20%28EnerV%29.md) | Energieverordnung | EnerV | 2003-10-01 | 2003-10-01 |
 | [730.22](730.22%20Energiegesetz%20des%20Bundes%20%28Vollzugsregelung%29.md) | Energiegesetz des Bundes (Vollzugsregelung) |  | 1999-02-03 | 1999-02-03 |
