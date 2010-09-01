@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,5 @@
 | [710.211](710.211%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28%C3%9Cbergangsrechtliche%20Schutzmassnahmen%29.md) | Ausführungsbestimmungen zum Bundesgesetz über die Raumplanung (Übergangsrechtliche Schutzmassnahmen) |  | 1994-09-01 | 2007-01-01 |
 | [710.212](710.212%20Richtlinien%20%C3%BCber%20das%20Bauen%20ausserhalb%20der%20Bauzonen.md) | Richtlinien über das Bauen ausserhalb der Bauzonen |  | 2007-09-01 | 2007-09-01 |
 | [710.221](710.221%20Regierungsratsbeschluss%20%C3%BCber%20eine%20Planungszone%20zur%20Sicherung%20der%20Gew%C3%A4sserr%C3%A4ume.md) | Regierungsratsbeschluss über eine Planungszone zur Sicherung der Gewässerräume |  | 2005-09-20 | 2005-09-20 |
-| [710.222](710.222%20Regierungsratsbeschluss%20%C3%BCber%20die%20Reduktion%20der%20Planungszone%20zur%20Sicherung%20des%20Hochwasserschutzes%E2%80%A6.md) | Regierungsratsbeschluss über die Reduktion der Planungszone zur Sicherung des Hochwasserschutzes und der Gewässerräume bei Sofortmassnahmen nach der Hochwasserkatastrophe 2005 |  | 2005-12-06 | 2005-12-06 |
 | [710.223](710.223%20Regierungsratsbeschluss%20%C3%BCber%20die%20Planungszone%20zur%20Sicherung%20der%20Wildruhegebiete.md) | Regierungsratsbeschluss über die Planungszone zur Sicherung der Wildruhegebiete |  | 2006-12-12 | 2006-12-12 |
 | [710.41](710.41%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20kantonalen%20Richtplanung.md) | Kantonsratsbeschluss über die Genehmigung der kantonalen Richtplanung |  | 2001-01-16 | 2007-03-15 ([OW OGS 2008, 021 - ABl 2008, 362](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1049/pdf_file)) |
