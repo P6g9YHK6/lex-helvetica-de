@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [710.221](710.221%20Regierungsratsbeschluss%20%C3%BCber%20eine%20Planungszone%20zur%20Sicherung%20der%20Gew%C3%A4sserr%C3%A4ume.md) | Regierungsratsbeschluss über eine Planungszone zur Sicherung der Gewässerräume |  | 2005-09-20 | 2010-09-02 ([OW OGS 2010, 051 - ABl 2010, 1652](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/545/pdf_file)) |
 | [710.223](710.223%20Regierungsratsbeschluss%20%C3%BCber%20die%20Planungszone%20zur%20Sicherung%20der%20Wildruhegebiete.md) | Regierungsratsbeschluss über die Planungszone zur Sicherung der Wildruhegebiete |  | 2006-12-12 | 2006-12-12 |
 | [710.41](710.41%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20kantonalen%20Richtplanung.md) | Kantonsratsbeschluss über die Genehmigung der kantonalen Richtplanung |  | 2001-01-16 | 2007-03-15 ([OW OGS 2008, 021 - ABl 2008, 362](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1049/pdf_file)) |
+| [710.51](710.51%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Nutzungsplan%20Deponie%20Underhus%2C%20Gemeinde%20Kerns.md) | Regierungsratsbeschluss über den kantonalen Nutzungsplan Deponie Underhus, Gemeinde Kerns |  | 2010-09-17 | 2010-09-17 |
