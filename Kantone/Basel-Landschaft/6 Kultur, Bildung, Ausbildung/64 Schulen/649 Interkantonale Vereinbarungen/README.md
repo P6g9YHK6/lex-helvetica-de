@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [649.1](649.1%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20%28Schulkonkordat%29.md) | Konkordat über die Schulkoordination | Schulkonkordat | 1970-12-14 | 1970-12-14 |
+| [649.11](649.11%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule%20%28HarmoS-Konkordat%29.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS-Konkordat | 2010-09-26 | 2010-09-26 |
 | [649.2](649.2%20Regionales%20Schulabkommen%20%C3%BCber%20die%20gegenseitige%20Aufnahme%20von%20Auszubildenden%20und%20Ausrichtung%E2%80%A6%20%28RSA%202009%29.md) | Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen | RSA 2009 | 2006-08-01 | 2009-08-01 |
 | [649.211](649.211%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Neukonzeption%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Neukonzeption von Brückenangeboten |  | 2000-08-14 | 2000-08-14 |
 | [649.212](649.212%20Vertrag%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20des%20Kantons%20Aargau%20an%20basellandschaftlichen%E2%80%A6.md) | Vertrag über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien |  | 1997-08-01 | 1997-08-01 |
