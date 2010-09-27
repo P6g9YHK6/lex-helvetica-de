@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [430.261.11](430.261.11%20Reglemente%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK%29.md) | Reglemente der Bernischen Lehrerversicherungskasse (BLVK) |  | 2006-01-01 | 2010-08-01 |
 | [430.261.12](430.261.12%20Anschlussreglement%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK%29.md) | Anschlussreglement der Bernischen Lehrerversicherungskasse (BLVK) |  | 2005-06-01 | 2005-06-01 |
 | [430.261.13](430.261.13%20Lebensbescheinigungsreglement%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK-LBR%29.md) | Lebensbescheinigungsreglement der Bernischen Lehrerversicherungskasse | BLVK-LBR | 2006-10-01 | 2006-10-01 |
+| [430.261.14](430.261.14%20Teilliquidationsreglement%20der%20Bernischen%20Lehrerversicherungskasse.md) | Teilliquidationsreglement der Bernischen Lehrerversicherungskasse |  | 2010-09-28 | 2010-09-28 |
