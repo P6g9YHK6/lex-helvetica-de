@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [814.0](814.0%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Bundesgesetze%E2%80%A6%20%28Umwelt-%20und%20Gew%C3%A4sserschutzgesetz%3B%20UGsG%29.md) | Gesetz über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer | Umwelt- und Gewässerschutzgesetz; UGsG | 2005-10-01 | 2009-01-01 |
-| [814.01](814.01%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%E2%80%A6%20%28Umwelt-%20und%20Gew%C3%A4sserschutzverordnung%3B%20UGsV%29.md) | Verordnung zum Gesetz über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer | Umwelt- und Gewässerschutzverordnung; UGsV | 2005-10-01 | 2005-10-01 |
+| [814.01](814.01%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%E2%80%A6%20%28Umwelt-%20und%20Gew%C3%A4sserschutzverordnung%3B%20UGsV%29.md) | Verordnung zum Gesetz über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer | Umwelt- und Gewässerschutzverordnung; UGsV | 2005-10-01 | 2010-10-01 |
 | [814.01.1](814.01.1%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Feuerungskontrolle.md) | Gebührentarif für die Feuerungskontrolle |  | 2005-10-01 | 2005-10-01 |
 | [814.01.2](814.01.2%20Verordnung%20%C3%BCber%20die%20Schadenwehr%20%28Schadenwehrverordnung%29.md) | Verordnung über die Schadenwehr | Schadenwehrverordnung | 1995-01-01 | 2005-10-01 |
 | [814.01.3](814.01.3%20Verordnung%20%C3%BCber%20den%20Umgang%20mit%20invasiven%20gebietsfremden%20Organismen%20%28GOV%29.md) | Verordnung über den Umgang mit invasiven gebietsfremden Organismen | GOV | 2010-09-01 | 2010-09-01 |
