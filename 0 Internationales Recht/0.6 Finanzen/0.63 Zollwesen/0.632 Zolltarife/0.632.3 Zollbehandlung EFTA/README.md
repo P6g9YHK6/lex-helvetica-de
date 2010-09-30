@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
@@ -39,6 +39,7 @@
 | [0.632.316.251](0.632.316.251%20Interimsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20PLO%20handelnd%20zu%20Gunsten%20der%20Pal%C3%A4stinensischen%E2%80%A6%20%281998%29.md) | Interimsabkommen vom 30. November 1998 zwischen den EFTA-Staaten und der PLO handelnd zu Gunsten der Palästinensischen Behörde (mit Prot., Verständigungsprotokoll und Anhängen) |  | 1999-07-01 | 1999-07-01 ([AS 2004 3731](https://fedlex.data.admin.ch/eli/oc/2004/525)) |
 | [0.632.316.251.1](0.632.316.251.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20Pal%C3%A4stinensischen%20Beh%C3%B6rde%20%C3%BCber%20Abmachungen%E2%80%A6%20%281998%29.md) | Vereinbarung in Form eines Briefwechsels vom 30. November 1998 zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen Behörde über Abmachungen im Agrarbereich (mit Anhängen) |  | 1999-07-01 | 1999-07-01 ([AS 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
 | [0.632.316.821](0.632.316.821%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Republik%20Serbien%20Erkl.%29%20%282009%29.md) | Freihandelsabkommen vom 17. Dezember 2009 zwischen den EFTA-Staaten und der Republik Serbien (mit Anhängen, Prot. und Erkl.) |  | 2010-10-01 | 2010-10-01 ([AS 2010 4137](https://fedlex.data.admin.ch/eli/oc/2010/605)) |
+| [0.632.316.821.1](0.632.316.821.1%20Landwirtschaftsabkommen%20mit%20der%20Republik%20Serbien%20%282009%29.md) | Landwirtschaftsabkommen vom 17. Dezember 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien (mit Anhängen) |  | 2010-10-01 | 2010-10-01 ([AS 2010 4159](https://fedlex.data.admin.ch/eli/oc/2010/606)) |
 | [0.632.316.891.1](0.632.316.891.1%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%E2%80%A6%20%28mit%20Verst%C3%A4ndigungsprotokoll%20und%20Anh%C3%A4ngen%29.md) | Freihandelsabkommen vom 26. Juni 2002 zwischen den EFTA-Staaten und der Republik Singapur (mit Verständigungsprotokoll und Anhängen) |  | 2003-01-01 | 2003-01-01 ([AS 2003 2019](https://fedlex.data.admin.ch/eli/oc/2003/308)) |
 | [0.632.316.891.11](0.632.316.891.11%20Landwirtschaftsabkommen%20mit%20der%20Republik%20Singapur%20%282002%29.md) | Landwirtschaftsabkommen vom 26. Juni 2002 zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur (mit Anhängen) |  | 2003-01-01 | 2003-01-01 ([AS 2003 2018](https://fedlex.data.admin.ch/eli/oc/2003/307)) |
 | [0.632.317.581](0.632.317.581%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Tunesischen%20Republik%20%28mit%20Prot.%20und%20Anh%C3%A4ngen%29.md) | Freihandelsabkommen vom 17. Dezember 2004 zwischen den EFTA-Staaten und der Tunesischen Republik (mit Prot. und Anhängen) |  | 2005-06-01 | 2005-06-01 ([AS 2005 5387](https://fedlex.data.admin.ch/eli/oc/2005/737)) |
