@@ -21,7 +21,7 @@
 | [772.420](772.420%20Verordnung%20betreffend%20Netznutzungsentgelte.md) | Verordnung betreffend Netznutzungsentgelte |  | 2007-01-01 | 2010-01-01 |
 | [772.430](772.430%20Verordnung%20betreffend%20Tarife%20der%20elektrischen%20Energie.md) | Verordnung betreffend Tarife der elektrischen Energie |  | 2004-02-22 | 2009-01-01 |
 | [772.500](772.500%20Verordnung%20betreffend%20die%20Abgabe%20von%20Gas.md) | Verordnung betreffend die Abgabe von Gas |  | 1994-10-27 | 2010-01-01 |
-| [772.530](772.530%20Verordnung%20betreffend%20Gastarife.md) | Verordnung betreffend Gastarife |  | 2005-10-01 | 2010-01-01 |
+| [772.530](772.530%20Geb%C3%BChrentarif%20der%20IWB%20IndustrielleWerke%20Basel%20betreffend%20Gas.md) | Gebührentarif der IWB IndustrielleWerke Basel betreffend Gas |  | 2005-10-01 | 2010-10-01 |
 | [772.580](772.580%20Verordnung%20betreffend%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Rohrleitungsanlagen.md) | Verordnung betreffend Ausführung des Bundesgesetzes über Rohrleitungsanlagen |  | 2005-01-23 | 2009-01-01 |
 | [772.600](772.600%20Verordnung%20betreffend%20die%20Abgabe%20von%20Fernw%C3%A4rme.md) | Verordnung betreffend die Abgabe von Fernwärme |  | 1996-01-01 | 2010-01-01 |
 | [772.630](772.630%20Verordnung%20betreffend%20Fernw%C3%A4rmetarife.md) | Verordnung betreffend Fernwärmetarife |  | 2005-10-01 | 2010-01-01 |
