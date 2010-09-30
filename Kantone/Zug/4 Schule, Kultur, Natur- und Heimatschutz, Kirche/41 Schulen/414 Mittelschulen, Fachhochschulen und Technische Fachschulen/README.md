@@ -29,7 +29,7 @@
 | [414.184](414.184%20Verordnung%20%C3%BCber%20das%20Integrations-Br%C3%BCcken-Angebot.md) | Verordnung über das Integrations-Brücken-Angebot |  | 2008-08-01 | 2008-08-01 |
 | [414.185](414.185%20Reglement%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Reglement über die Brückenangebote |  | 2010-05-01 | 2010-05-01 |
 | [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2009-08-22 |
-| [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2008-08-01 |
+| [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2010-10-01 |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2010-08-01 ([ZG 30/158](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/627/pdf_file)) |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2007-10-27 |
 | [414.24](414.24%20Absenzenordnung%20f%C3%BCr%20die%20Fachmittelschule%20Zug.md) | Absenzenordnung für die Fachmittelschule Zug |  | 2009-08-01 | 2009-08-01 |
