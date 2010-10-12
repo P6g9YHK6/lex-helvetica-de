@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Erlasse
 
@@ -57,3 +57,4 @@
 | [0.362.380.039](0.362.380.039%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Entscheidung%202009-876-EG%E2%80%A6%20%282009%29.md) | Notenaustausch vom 17. Dezember 2009 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Entscheidung 2009/876/EG der Kommission vom 30. November 2009 zur Annahme von technischen Umsetzungsmassnahmen zum Visa-Informationssystem (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-04-08 | 2010-04-08 ([AS 2010 3121](https://fedlex.data.admin.ch/eli/oc/2010/418)) |
 | [0.362.380.040](0.362.380.040%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20des%20Beschlusses%202010-252-EU%E2%80%A6%20%282010%29.md) | Notenaustausch vom 26. Mai 2010 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Beschlusses 2010/252/EU zur Ergänzung des Schengener Grenzkodex hinsichtlich der Überwachung der Seeaussengrenzen im Rahmen der von FRONTEX koordinierten operativen Zusammenarbeit (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-05-26 | 2010-05-26 ([AS 2010 3123](https://fedlex.data.admin.ch/eli/oc/2010/419)) |
 | [0.362.380.041](0.362.380.041%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20des%20Rahmenbeschlusses%E2%80%A6%20%282009%29.md) | Notenaustausch vom 14. Januar 2009 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Rahmenbeschlusses 2008/977/JI vom 27. November 2008 über den Schutz personenbezogener Daten, die im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen verarbeitet werden (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-07-22 | 2010-07-22 ([AS 2010 3417](https://fedlex.data.admin.ch/eli/oc/2010/473)) |
+| [0.362.380.042](0.362.380.042%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Richtlinie%E2%80%A6%20%282009%29.md) | Notenaustausch vom 30. Januar 2009 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Richtlinie 2008/115/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über gemeinsame Normen und Verfahren in den Mitgliedstaaten zur Rückführung illegal aufhältiger Drittstaatsangehöriger (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-10-13 | 2010-10-13 ([AS 2010 5925](https://fedlex.data.admin.ch/eli/oc/2010/848)) |
