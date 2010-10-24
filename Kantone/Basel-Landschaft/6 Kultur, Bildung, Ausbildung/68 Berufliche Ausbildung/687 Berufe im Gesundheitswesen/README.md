@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,3 @@
 | [687.20](687.20%20Regionales%20Schulabkommen%20%C3%BCber%20die%20Finanzierung%20der%20Aus-%20und%20Weiterbildung%20f%C3%BCr%20Gesundheitsberufe.md) | Regionales Schulabkommen über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe |  | 2001-01-01 | 2001-01-01 |
 | [687.7](687.7%20Leistungsvereinbarung%20%C3%BCber%20den%20Berufsfachschulunterricht%20im%20Lehrberuf%20Medizinische%E2%80%A6.md) | Leistungsvereinbarung über den Berufsfachschulunterricht im Lehrberuf Medizinische Praxisassistentin / Medizinischer Praxisassistent EFZ |  | 1996-01-01 | 2010-08-01 |
 | [687.8](687.8%20Leistungsvereinbarung%20%C3%BCber%20den%20Berufsfachschulunterricht%20im%20Lehrberuf%E2%80%A6.md) | Leistungsvereinbarung über den Berufsfachschulunterricht im Lehrberuf Dentalassistentin / Dentalassistent EFZ |  | 2010-08-01 | 2010-08-01 |
-| [687.80](687.80%20Verordnung%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome%20im%20Gesundheitswesen.md) | Verordnung über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen |  | 2001-06-01 | 2001-06-01 |
