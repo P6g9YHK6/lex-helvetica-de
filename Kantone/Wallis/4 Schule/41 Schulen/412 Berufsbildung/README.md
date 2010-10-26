@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [412.310](412.310%20Verordnung%20betreffend%20die%20Organisation%20und%20die%20Direktionen%20der%20kantonalen%20Berufsfachschulen%E2%80%A6%20%28VODKBS%29.md) | Verordnung betreffend die Organisation und die Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II | VODKBS | 2000-09-01 | 2008-09-01 |
 | [412.5](412.5%20Gesetz%20%C3%BCber%20den%20kantonalen%20Berufsbildungsfonds%20%28GBBF%29.md) | Gesetz über den kantonalen Berufsbildungsfonds | GBBF | 2006-01-01 | 2006-01-01 |
 | [412.500](412.500%20Vollzugsreglement%20zum%20Gesetz%20%C3%BCber%20den%20kantonalen%20Berufsbildungsfonds.md) | Vollzugsreglement zum Gesetz über den kantonalen Berufsbildungsfonds |  | 2006-01-01 | 2006-01-01 |
+| [412.550](412.550%20Reglement%20%C3%BCber%20den%20Spezialfinanzierungsfonds%20Berufsbildung.md) | Reglement über den Spezialfinanzierungsfonds "Berufsbildung" |  | 2010-10-27 | 2010-10-27 |
 | [412.6](412.6%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2007-09-01 | 2007-09-01 |
