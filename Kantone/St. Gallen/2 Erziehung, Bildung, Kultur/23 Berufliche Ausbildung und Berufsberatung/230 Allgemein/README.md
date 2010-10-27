@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [230.329](230.329%20Reglement%20%C3%BCber%20die%20Anerkennung%20ausl%C3%A4ndischer%20Ausbildungsabschl%C3%BCsse.md) | Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse |  | 2007-05-11 | 2007-05-11 |
 | [230.330](230.330%20Richtlinien%20f%C3%BCr%20den%20Vollzug%20des%20Reglements%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Richtlinien für den Vollzug des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-01-22 | 2004-01-22 |
 | [230.332](230.332%20Richtlinien%20f%C3%BCr%20den%20Vollzug%20des%20Reglements%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20im%20Bereich%E2%80%A6.md) | Richtlinien für den Vollzug des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) |  | 2008-09-11 | 2008-09-11 |
+| [230.333](230.333%20Richtlinien%20f%C3%BCr%20die%20Anerkennung%20von%20Lehrbef%C3%A4higungen%20f%C3%BCr%20zus%C3%A4tzliche%20F%C3%A4cher%20und%20zus%C3%A4tzliche%E2%80%A6.md) | Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie für zusätzliche Fächer der Sekundarstufe I |  | 2010-10-28 | 2010-10-28 |
