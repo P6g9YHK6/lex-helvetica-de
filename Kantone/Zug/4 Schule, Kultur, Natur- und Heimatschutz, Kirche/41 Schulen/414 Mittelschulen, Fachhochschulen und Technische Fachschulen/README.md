@@ -9,8 +9,8 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2008-01-01 ([ZG 29/75](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/317/pdf_file)) |
-| [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Zug.md) | Verordnung über die Kantonsschule Zug |  | 2005-05-28 | 2009-08-22 |
-| [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2009-08-22 |
+| [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Zug.md) | Verordnung über die Kantonsschule Zug |  | 2005-05-28 | 2010-10-30 |
+| [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2010-10-30 |
 | [414.13](414.13%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20der%20Kantonsschule%20Zug.md) | Promotionsordnung für das Gymnasium der Kantonsschule Zug |  | 2005-01-21 | 2010-08-01 |
 | [414.130.1](414.130.1%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20der%20Kantonsschule%20Zug.md) | Promotionsordnung für das Gymnasium der Kantonsschule Zug |  | 2009-08-01 | 2009-08-01 |
 | [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Zug%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug | PO LZG KSZ | 2004-08-01 | 2009-01-01 |
@@ -28,7 +28,7 @@
 | [414.182](414.182%20Disziplinarordnung%20f%C3%BCr%20das%20Schulische%20Br%C3%BCckenangebot%20des%20Kantons%20Zug.md) | Disziplinarordnung für das Schulische Brückenangebot des Kantons Zug |  | 2007-10-01 | 2007-10-01 |
 | [414.184](414.184%20Verordnung%20%C3%BCber%20das%20Integrations-Br%C3%BCcken-Angebot.md) | Verordnung über das Integrations-Brücken-Angebot |  | 2008-08-01 | 2008-08-01 |
 | [414.185](414.185%20Reglement%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Reglement über die Brückenangebote |  | 2010-05-01 | 2010-05-01 |
-| [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2009-08-22 |
+| [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2010-10-30 |
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2010-10-01 |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2010-08-01 ([ZG 30/158](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/627/pdf_file)) |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2007-10-27 |
