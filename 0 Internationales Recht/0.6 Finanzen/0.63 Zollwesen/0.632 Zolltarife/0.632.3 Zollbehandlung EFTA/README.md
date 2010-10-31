@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.632.31](0.632.31%20%C3%9Cbereinkommen%20zur%20Errichtung%20der%20Europ%C3%A4ischen%20Freihandelsassoziation%20%28EFTA%29%20e%20und%20Erkl.%29%20%281960%29.md) | Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (mit Anhängen, Schlussakte und Erkl.) |  | 1960-05-03 | 2010-09-20 ([AS 2011 1551](https://fedlex.data.admin.ch/eli/oc/2011/224)) |
 | [0.632.311.181](0.632.311.181%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20den%20SACU-Staaten%20%282006%29.md) | Freihandelsabkommen vom 7. August 2006 zwischen den EFTA-Staaten und den SACU-Staaten (mit Anhängen) |  | 2008-05-01 | 2008-05-01 ([AS 2008 2309](https://fedlex.data.admin.ch/eli/oc/2008/336)) |
 | [0.632.311.181.1](0.632.311.181.1%20Landwirtschaftsabkommen%20mit%20den%20SACU-Staaten%20%282006%29.md) | Landwirtschaftsabkommen vom 7. August 2006 zwischen der Schweiz und den SACU-Staaten (mit Anhängen) |  | 2008-05-01 | 2008-05-01 ([AS 2008 2333](https://fedlex.data.admin.ch/eli/oc/2008/338)) |
+| [0.632.311.231](0.632.311.231%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Republik%20Albanien%20%282009%29.md) | Freihandelsabkommen vom 17. Dezember 2009 zwischen den EFTA-Staaten und der Republik Albanien (mit Anhängen und Prot.) |  | 2010-11-01 | 2010-11-01 ([AS 2010 4805](https://fedlex.data.admin.ch/eli/oc/2010/685)) |
 | [0.632.312.32](0.632.312.32%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Kanada%20%28mit%20Verst%C3%A4ndigungsprotokoll%20und%20Anh%C3%A4ngen%29.md) | Freihandelsabkommen vom 26. Januar 2008 zwischen den EFTA-Staaten und Kanada (mit Verständigungsprotokoll und Anhängen) |  | 2009-07-01 | 2009-07-01 ([AS 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
 | [0.632.312.321](0.632.312.321%20Landwirtschaftsabkommen%20mit%20Kanada%20%282008%29.md) | Landwirtschaftsabkommen vom 26. Januar 2008 zwischen der Schweiz und Kanada (mit Anhängen) |  | 2009-07-01 | 2009-07-01 ([AS 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
 | [0.632.312.451](0.632.312.451%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Republik%20Chile%20%282003%29.md) | Freihandelsabkommen vom 26. Juni 2003 zwischen den EFTA-Staaten und der Republik Chile (mit Anhängen) |  | 2004-12-01 | 2010-10-01 ([AS 2011 2231](https://fedlex.data.admin.ch/eli/oc/2011/301)) |
