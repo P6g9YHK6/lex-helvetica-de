@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [706.111](706.111%20Planungsfinanzierungsverordnung%20%28PFV%29.md) | Planungsfinanzierungsverordnung | PFV | 2006-01-01 | 2009-09-01 |
+| [706.111](706.111%20Planungsfinanzierungsverordnung%20%28PFV%29.md) | Planungsfinanzierungsverordnung | PFV | 2006-01-01 | 2010-11-01 |
