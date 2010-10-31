@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [913.1](913.1%20Gesetz%20%C3%BCber%20das%20Verfahren%20bei%20Boden-%20und%20Waldverbesserungen%20%28VBWG%29.md) | Gesetz über das Verfahren bei Boden- und Waldverbesserungen | VBWG | 1998-01-01 | 2009-01-01 |
-| [913.111](913.111%20Verordnung%20%C3%BCber%20das%20Verfahren%20bei%20Boden-%20und%20Waldverbesserungen%20%28VBWV%29.md) | Verordnung über das Verfahren bei Boden- und Waldverbesserungen | VBWV | 2006-01-01 | 2007-01-01 |
+| [913.111](913.111%20Verordnung%20%C3%BCber%20das%20Verfahren%20bei%20Boden-%20und%20Waldverbesserungen%20%28VBWV%29.md) | Verordnung über das Verfahren bei Boden- und Waldverbesserungen | VBWV | 2006-01-01 | 2010-11-01 |
