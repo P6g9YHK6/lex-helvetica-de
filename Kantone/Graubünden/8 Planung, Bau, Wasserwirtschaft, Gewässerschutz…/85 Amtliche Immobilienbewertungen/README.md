@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [850.100](850.100%20Gesetz%20%C3%BCber%20die%20amtlichen%20Immobilienbewertungen%20%28IBG%29.md) | Gesetz über die amtlichen Immobilienbewertungen | IBG | 2004-01-01 | 2007-01-01 |
-| [850.110](850.110%20Verordnung%20%C3%BCber%20die%20amtlichen%20Immobilienbewertungen%20%28VAIB%29.md) | Verordnung über die amtlichen Immobilienbewertungen | VAIB | 2004-07-01 | 2009-07-01 |
+| [850.110](850.110%20Verordnung%20%C3%BCber%20die%20amtlichen%20Immobilienbewertungen%20%28VAIB%29.md) | Verordnung über die amtlichen Immobilienbewertungen | VAIB | 2004-07-01 | 2010-11-01 ([GR 2010-024](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2203/pdf_file)) |
