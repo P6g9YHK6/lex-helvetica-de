@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,6 @@
 | [257.140](257.140%20Verordnung%20%C3%BCber%20das%20Informatiksystem%20der%20Staatsanwaltschaft.md) | Verordnung über das Informatiksystem der Staatsanwaltschaft |  | 2005-12-22 | 2006-12-10 |
 | [257.500](257.500%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Schweizerischen%20Jugendstrafprozessordnung%20%28EG%20JStPO%29.md) | Gesetz über die Einführung der Schweizerischen Jugendstrafprozessordnung | EG JStPO | 1999-10-01 | 2007-01-01 |
 | [257.800](257.800%20Grossratsbeschluss%20betreffend%20Beitritt%20des%20Kantons%20Basel-Stadt%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%E2%80%A6.md) | Grossratsbeschluss betreffend Beitritt des Kantons Basel-Stadt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1993-11-28 | 1993-11-28 |
+| [257.815](257.815%20Verordnung%20betreffend%20die%20Einf%C3%BChrung%20der%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28ViCLAS-Verordnung%29.md) | Verordnung betreffend die Einführung der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten | ViCLAS-Verordnung | 2010-11-08 | 2010-11-08 |
 | [257.900](257.900%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28EG%20OHG%29.md) | Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten | EG OHG | 1993-01-01 | 2009-06-07 |
 | [257.920](257.920%20Vertrag%20%C3%BCber%20die%20Opferberatungsstellen%20beider%20Basel.md) | Vertrag über die Opferberatungsstellen beider Basel |  | 1999-01-01 | 2009-01-01 |
