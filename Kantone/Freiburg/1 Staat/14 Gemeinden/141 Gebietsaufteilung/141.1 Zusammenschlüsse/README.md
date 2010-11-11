@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
+![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [141.1.17](141.1.17%20Dekret%20betreffend%20die%20Zusammenlegung%20der%20Gemeinden%20Pont-en-Ogoz%20und%20Villars-d%27Avry.md) | Dekret betreffend die Zusammenlegung der Gemeinden Pont-en-Ogoz und Villars-d'Avry |  | 1996-07-01 | 1996-07-01 |
 | [141.1.18](141.1.18%20Dekret%20betreffend%20die%20Zusammenlegung%20der%20Gemeinden%20Plasselb%20und%20Neuhaus.md) | Dekret betreffend die Zusammenlegung der Gemeinden Plasselb und Neuhaus |  | 1996-07-01 | 1996-07-01 |
 | [141.1.19](141.1.19%20Dekret%20betreffend%20die%20Zusammenlegung%20der%20Gemeinden%20Rossens%20und%20Illens.md) | Dekret betreffend die Zusammenlegung der Gemeinden Rossens und Illens |  | 1996-07-01 | 1996-07-01 |
+| [141.1.2](141.1.2%20Chronologisches%20Verzeichnis%20der%20Gemeindezusammenschl%C3%BCsse%2C%20-aufteilungen%20und%20-namens%C3%A4nderungen.md) | Chronologisches Verzeichnis der Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen |  | 2010-11-12 | 2010-11-12 |
 | [141.1.20](141.1.20%20Dekret%20betreffend%20die%20Zusammenlegung%20der%20Gemeinden%20Villarimboud%20und%20Macconnens.md) | Dekret betreffend die Zusammenlegung der Gemeinden Villarimboud und Macconnens |  | 1996-07-01 | 1996-07-01 |
 | [141.1.21](141.1.21%20Dekret%20betreffend%20die%20Zusammenlegung%20der%20Gemeinden%20Courlevon%20und%20Coussiberl%C3%A9.md) | Dekret betreffend die Zusammenlegung der Gemeinden Courlevon und Coussiberlé |  | 1996-07-01 | 1996-07-01 |
 | [141.1.22](141.1.22%20Dekret%20betreffend%20die%20Zusammenlegung%20der%20Gemeinden%20Burg%20und%20Murten.md) | Dekret betreffend die Zusammenlegung der Gemeinden Burg und Murten |  | 1996-07-01 | 1996-07-01 |
