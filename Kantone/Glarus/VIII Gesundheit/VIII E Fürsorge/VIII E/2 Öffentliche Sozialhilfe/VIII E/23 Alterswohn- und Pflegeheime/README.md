@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VIII E/23/2](VIII%20E-23-2%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Bauten%20und%20Betriebseinrichtungen%20f%C3%BCr%20Behinderte.md) | Verordnung über Beiträge an Bauten und Betriebseinrichtungen für Behinderte |  | 2001-01-01 | 2008-01-01 |
+| [VIII E/23/2](VIII%20E-23-2%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Bauten%20und%20Betriebseinrichtungen%20f%C3%BCr%20Behinderte.md) | Verordnung über Beiträge an Bauten und Betriebseinrichtungen für Behinderte |  | 2001-01-01 | 2010-11-16 |
