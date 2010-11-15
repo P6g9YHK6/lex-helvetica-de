@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [451.51](451.51%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
 | [451.6](451.6%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten |  | 2010-11-16 | 2010-11-16 |
 | [451.60](451.60%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20St.Gallen%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten |  | 2010-11-16 | 2010-11-16 |
+| [451.61](451.61%20Interkantonale%20Vereinbarung%20%28bzw.%20Konkordat%29%20%C3%BCber%20die%20computergest%C3%BCtzte%20Zusammenarbeit%20der%20Kantone%E2%80%A6.md) | Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten |  | 2010-11-16 | 2010-11-16 |
