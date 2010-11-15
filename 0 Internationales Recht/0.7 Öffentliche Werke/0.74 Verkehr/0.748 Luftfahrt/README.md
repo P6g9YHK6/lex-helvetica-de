@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 169](https://img.shields.io/badge/Erlasse-169-A3261F)
+![Erlasse: 170](https://img.shields.io/badge/Erlasse-170-A3261F)
 
 ## Erlasse
 
@@ -68,6 +68,7 @@
 | [0.748.127.193.45](0.748.127.193.45%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20Finnland%20%281959%29.md) | Abkommen vom 7. Januar 1959 über den Luftverkehr zwischen der Schweiz und Finnland |  | 1961-09-13 | 1979-11-19 ([AS 1961 885](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.193.54](0.748.127.193.54%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Gabun%20%C3%BCber%20den%20Luftverkehr%20%282005%29.md) | Abkommen vom 21. Februar 2005 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Gabun über den Luftverkehr (mit Anhang) |  | 2005-02-21 | 2005-02-21 ([AS 2006 3279](https://fedlex.data.admin.ch/eli/oc/2006/505)) |
 | [0.748.127.193.58](0.748.127.193.58%20Abkommen%20mit%20der%20Republik%20Gambia%20%C3%BCber%20den%20Luftlinienverkehr%20%281994%29.md) | Abkommen vom 26. Januar 1994 zwischen der Schweizerischen Eidgenossenschaft und der Republik Gambia über den Luftlinienverkehr (mit Anhang) |  | 2009-10-26 | 2009-10-26 ([AS 2007 1347](https://fedlex.data.admin.ch/eli/oc/2007/225)) |
+| [0.748.127.193.60](0.748.127.193.60%20Abkommen%20mit%20der%20Regierung%20von%20Georgien%20%C3%BCber%20den%20Luftlinienverkehr%20%282008%29.md) | Abkommen vom 22. Juli 2008 zwischen dem Schweizerischen Bundesrat und der Regierung von Georgien über den Luftlinienverkehr (mit Anhang) |  | 2010-11-16 | 2010-11-16 ([AS 2010 5699](https://fedlex.data.admin.ch/eli/oc/2010/808)) |
 | [0.748.127.193.63](0.748.127.193.63%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Ghana%20%C3%BCber%20den%20Luftlinienverkehr%20%282010%29.md) | Abkommen vom 30. August 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Ghana über den Luftlinienverkehr (mit Anhang) |  | 2010-08-30 | 2010-08-30 ([AS 2011 3619](https://fedlex.data.admin.ch/eli/oc/2011/502)) |
 | [0.748.127.193.72](0.748.127.193.72%20Provisorische%20Vereinbarung%20mit%20Griechenland%20betreffend%20Luftverkehrslinien%20%281948%29.md) | Provisorische Vereinbarung vom 26. Mai 1948 zwischen der Schweiz und Griechenland betreffend Luftverkehrslinien |  | 1948-05-26 | 1948-05-26 ([AS 1949 521](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
 | [0.748.127.193.76](0.748.127.193.76%20Abkommen%20mit%20der%20Republik%20Guatemala%20%C3%BCber%20den%20regelm%C3%A4ssigen%20internationalen%20Luftverkehr%20%281974%29.md) | Abkommen vom 27. Februar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Guatemala über den regelmässigen internationalen Luftverkehr |  | 1975-04-08 | 1975-04-08 ([AS 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
