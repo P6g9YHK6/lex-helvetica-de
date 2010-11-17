@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 185](https://img.shields.io/badge/Erlasse-185-A3261F)
+![Erlasse: 186](https://img.shields.io/badge/Erlasse-186-A3261F)
 
 ## Bereiche
 
@@ -149,6 +149,7 @@
 | [0.142.115.987](0.142.115.987%20Vereinbarung%20mit%20Norwegen%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281986%29.md) | Vereinbarung vom 14. August 1986 zwischen der Schweiz und Norwegen über den Austausch von Stagiaires |  | 1986-08-14 | 1986-08-14 ([AS 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.115.989](0.142.115.989%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Norwegen%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 16. Juni 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Prot.) |  | 2005-09-22 | 2005-09-22 ([AS 2006 601](https://fedlex.data.admin.ch/eli/oc/2006/86)) |
 | [0.142.116.147](0.142.116.147%20Vereinbarung%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20mit%20Neuseeland%20%281984%29.md) | Vereinbarung vom 28. Juni 1984 über den Austausch von Stagiaires zwischen der Schweiz und Neuseeland |  | 1984-05-01 | 1984-05-01 ([AS 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
+| [0.142.116.162](0.142.116.162%20Abkommen%20mit%20der%20Regierung%20des%20Sultanats%20Oman%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282010%29.md) | Abkommen vom 6. August 2010 zwischen dem Schweizerischen Bundesrat und der Regierung des Sultanats Oman über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 2010-11-18 | 2010-11-18 ([AS 2010 5031](https://fedlex.data.admin.ch/eli/oc/2010/717)) |
 | [0.142.116.211](0.142.116.211%20Notenaustausch%20mit%20der%20Regierung%20der%20Republik%20Usbekistan%20%C3%BCber%20die%20Reisefreiheit%20%281996%29.md) | Notenaustausch vom 31. Oktober 1996 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Usbekistan über die Reisefreiheit |  | 1996-12-14 | 1996-12-14 ([AS 1997 925](https://fedlex.data.admin.ch/eli/oc/1997/925_925_925)) |
 | [0.142.116.361](0.142.116.361%20Freundschafts-%2C%20Handels-%20und%20Niederlassungsvertrag%20mit%20dem%20K%C3%B6nigreich%E2%80%A6%20%28mit%20Zusatzprotokoll%29.md) | Freundschafts-, Handels- und Niederlassungsvertrag vom 19. August 1875 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande (mit Zusatzprotokoll) |  | 1878-10-01 | 1997-01-10 ([AS 1998 2316](https://fedlex.data.admin.ch/eli/oc/1998/2316_2316_2316)) |
 | [0.142.116.361.1](0.142.116.361.1%20Notenaustausch%20%C3%BCber%20die%20%C3%84nderung%20des%20Freundschafts-%2C%20Handels-%20und%20Niederlassungsvertrages%E2%80%A6%20%281996%29.md) | Notenaustausch vom 13. und 24. Juni 1996 über die Änderung des Freundschafts-, Handels- und Niederlassungsvertrages zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande |  | 1997-01-10 | 1997-01-10 ([AS 1998 2316](https://fedlex.data.admin.ch/eli/oc/1998/2316_2316_2316)) |
