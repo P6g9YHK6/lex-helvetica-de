@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [71](71%20Raumplanung/) | Raumplanung – Bauwesen | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Raumplanung/713%20Raumentwicklung/">713</a> Raumentwicklung – Bauwesen (8)</details> |
+| [71](71%20Raumplanung/) | Raumplanung – Bauwesen | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Raumplanung/713%20Raumentwicklung/">713</a> Raumentwicklung – Bauwesen (9)</details> |
 | [72](72%20Grundbuch/) | Grundbuch | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Grundbuch/720%20Allgemeines/">720</a> Allgemeines (1)<br>📂 <a href="72%20Grundbuch/721%20Organisatorisches/">721</a> Organisatorisches (1)<br>📂 <a href="72%20Grundbuch/723%20Vermessung/">723</a> Vermessung (6)<br>📂 <a href="72%20Grundbuch/725%20Abgaben%20und%20Geb%C3%BChren/">725</a> Abgaben und Gebühren (3)</details> |
 | [73](73%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Enteignung/730%20Allgemeines/">730</a> Allgemeines (1)</details> |
 | [75](75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/) | Strassen: Bau, Benützung, Unterhalt | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/750%20Internationale%20und%20interkantonale%20Vereinbarungen/">750</a> Internationale und interkantonale Vereinbarungen (1)<br>📂 <a href="75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/751%20National-%20und%20Kantonsstrassen/">751</a> National- und Kantonsstrassen (4)<br>📂 <a href="75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/755%20Steuern/">755</a> Steuern – Abgaben – Gebühren (3)<br>📂 <a href="75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/759%20Fuss-%20und%20Wanderwege/">759</a> Fuss- und Wanderwege (1)</details> |
