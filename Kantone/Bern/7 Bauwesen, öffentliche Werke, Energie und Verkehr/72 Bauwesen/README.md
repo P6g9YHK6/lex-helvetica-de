@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [725.1](725.1%20Dekret%20%C3%BCber%20das%20Baubewilligungsverfahren%20%28Baubewilligungsdekret%2C%20BewD%29.md) | Dekret über das Baubewilligungsverfahren | Baubewilligungsdekret, BewD | 2005-08-01 | 2010-01-01 |
 | [725.211](725.211%20Verordnung%20%C3%BCber%20die%20kantonale%20Kommission%20zur%20Wahrung%20der%20Interessen%20der%20Behinderten%20im%20Bauwesen%20%28BBKV%29.md) | Verordnung über die kantonale Kommission zur Wahrung der Interessen der Behinderten im Bauwesen | BBKV | 1995-11-01 | 1995-11-01 |
 | [728.1](728.1%20Dekret%20%C3%BCber%20die%20Umlegung%20von%20Baugebiet%2C%20die%20Grenzregulierung%E2%80%A6%20%28Baulandumlegungsdekret-BUD%29.md) | Dekret über die Umlegung von Baugebiet, die Grenzregulierung und die Ablösung oder Verlegung von Dienstbarkeiten | Baulandumlegungsdekret/BUD | 1998-01-01 | 2010-01-01 |
+| [721.2-1](721.2-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2010-11-26 | 2010-11-26 |
