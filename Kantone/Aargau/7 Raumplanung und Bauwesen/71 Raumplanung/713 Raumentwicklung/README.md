@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [713.010](713.010%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) | IVHB | 2010-11-26 | 2010-11-26 ([AG 2011/1-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/264/pdf_file)) |
 | [713.100](713.100%20Gesetz%20%C3%BCber%20Raumentwicklung%20und%20Bauwesen%20%28Baugesetz%2C%20BauG%29.md) | Gesetz über Raumentwicklung und Bauwesen | Baugesetz, BauG | 2002-12-01 | 2010-01-01 |
 | [713.111](713.111%20Allgemeine%20Verordnung%20zum%20Baugesetz%20%28ABauV%29.md) | Allgemeine Verordnung zum Baugesetz | ABauV | 2005-09-01 | 2010-01-01 |
 | [713.112](713.112%20Verordnung%20%C3%BCber%20Landumlegung%2C%20Grenzbereinigung%20und%20Enteignung%20%28LEV%29.md) | Verordnung über Landumlegung, Grenzbereinigung und Enteignung | LEV | 2005-09-01 | 2005-09-01 |
