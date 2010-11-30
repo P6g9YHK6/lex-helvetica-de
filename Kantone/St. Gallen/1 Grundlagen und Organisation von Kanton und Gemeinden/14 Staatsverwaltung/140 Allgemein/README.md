@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [140.1](140.1%20Staatsverwaltungsgesetz%20%28StVG%29.md) | Staatsverwaltungsgesetz | StVG | 2003-01-01 | 2009-01-01 |
+| [140.1](140.1%20Staatsverwaltungsgesetz%20%28StVG%29.md) | Staatsverwaltungsgesetz | StVG | 2003-01-01 | 2010-12-01 |
