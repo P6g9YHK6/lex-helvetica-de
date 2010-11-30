@@ -3,49 +3,24 @@ canton: "LU"
 nr: "523"
 title: "Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern"
 link: "https://www.lexfind.ch/fe/de/tol/9937"
-version_date: "2009-03-01"
+version_date: "2010-12-01"
 type: "Verordnung"
 in_force_since: "2004-10-01"
 source_format: "pdf"
 ---
 
-| SRL-Nummer | 523 Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für |
-|---|---|
-| Titel | Wirtschaft Luzern |
-| Abkürzung |  |
-| Datum | 17. September 2002 |
-| Inkrafttreten | 1. Oktober 2002 |
-| Fundstelle | G 2002 247 |
+# Nr. 523 Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern 
 
-# Tabelle (18KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (128KB) |
-|---|---|---|
-
-Tabelle der Änderungen der Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern vom 17. September 2002 (G 2002 247)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Änderung | 6. 4. 04 | — | G 2004 301 | §§ 14, 16, 17, 19–21, 23 | geändert |
-| 2.  Änderung | 21. 9. 04 | — | G 2004 433 | §§ 16, 19–21 | geändert |
-| 3.  Änderung | 13. 2. 09 | — | G 2009 55 | § 28 | geändert |
-
-## SRL Nr. 523
-
-## Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern 
-
-## vom 17. September 2002*
+## vom 17. September 2002 * (Stand 1. Dezember 2010)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 4 Unterabsatz a des Gesetzes über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz vom 22. November 1999[^vom_17_september_2002-1], auf Antrag des Bildungsdepartementes,
+gestützt auf § 34 Absatz 1 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_17_september_2002_stand_1_dezember_2-1],[^vom_17_september_2002_stand_1_dezember_2-2] auf Antrag des Bildungsdepartementes,
 
 beschliesst:
 
-[^vom_17_september_2002-1]: SRL Nr. 520a
+[^vom_17_september_2002_stand_1_dezember_2-1]: SRL Nr. 430
+[^vom_17_september_2002_stand_1_dezember_2-2]: Fassung des Ingresses gemäss Änderung vom 5. November 2010, in Kraft seit dem 1. Dezember 2010 (G 2010 284). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -61,13 +36,13 @@ beschliesst:
 
 <sup>2</sup> Die Schule wird berufsbegleitend geführt. 2
 
-### § 3 Diplom <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
-Die erfolgreichen Absolventinnen und Absolventen erhalten ein Diplom mit dem Titel «Tourismusfachfrau HF» oder «Tourismusfachmann HF».
+Diplom Die erfolgreichen Absolventinnen und Absolventen erhalten ein Diplom mit dem Titel «Tourismusfachfrau HF» oder «Tourismusfachmann HF».
 
-### § 4 Studiengebühren <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
-Die Studiengebühren richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen und Berufsschulen[^art_4-1].
+Studiengebühren Die Studiengebühren richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen und Berufsschulen[^art_4-1] .
 
 [^art_4-1]: SRL Nr. 544
 
@@ -79,9 +54,9 @@ Die Studiengebühren richten sich nach der Verordnung über die Schul- und Studi
 
 ## II. Organe
 
-### § 6 Rektorat der Hochschule für Wirtschaft <a id="art-6"></a>
+### § 6 <a id="art-6"></a>
 
-Das Rektorat der Hochschule für Wirtschaft a. ist verantwortlich für die Erfüllung des Leistungsauftrags, b. überprüft im Auftrag des Bildungs- und Kulturdepartementes[^art_6-1] die Tätigkeit der Leitung, die Qualität der Aufgabenerfüllung und die Zusammenarbeit an der Schule, c. erstattet dem Bildungs- und Kulturdepartement[^art_6-2] periodisch Bericht.
+Rektorat der Hochschule für Wirtschaft Das Rektorat der Hochschule für Wirtschaft a. ist verantwortlich für die Erfüllung des Leistungsauftrags, b. überprüft im Auftrag des Bildungs- und Kulturdepartementes[^art_6-1]  die Tätigkeit der Leitung, die Qualität der Aufgabenerfüllung und die Zusammenarbeit an der Schule, c. erstattet dem Bildungs- und Kulturdepartement[^art_6-2]  periodisch Bericht.
 
 [^art_6-1]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
 [^art_6-2]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
@@ -90,7 +65,10 @@ Das Rektorat der Hochschule für Wirtschaft a. ist verantwortlich für die Erfü
 
 <sup>1</sup> Die Leitung der Höheren Fachschule für Tourismus ist für sämtliche Belange der Ausbildung zuständig, soweit diese Verordnung keine anderen Zuständigkeiten vorsieht. 3
 
-<sup>2</sup> Insbesondere a. entscheidet sie über die Aufnahme von Studierenden, b. ernennt sie die Expertinnen und Experten.
+<sup>2</sup> Insbesondere a. entscheidet sie über die Aufnahme von Studierenden, b. ernennt sie die Expertinnen und Experten, c. entscheidet sie über das Bestehen der Vordiplom- und der Diplomprüfungen, die entsprechenden Gesamtnoten und die Diplomierung,[^art_7-1] d. bestimmt sie Zeitpunkt und Umfang von Prüfungswiederholungen[^art_7-2] .
+
+[^art_7-1]: Eingefügt durch Änderung vom 5. November 2010, in Kraft seit dem 1. Dezember 2010 (G 2010 284). 
+[^art_7-2]: Eingefügt durch Änderung vom 5. November 2010, in Kraft seit dem 1. Dezember 2010 (G 2010 284). 
 
 ### § 8 Dozentinnen und Dozenten <a id="art-8"></a>
 
@@ -106,9 +84,12 @@ Das Rektorat der Hochschule für Wirtschaft a. ist verantwortlich für die Erfü
 
 <sup>1</sup> Die Dozentinnen- und Dozentenkonferenz besteht aus der Leitung der HFT und den Dozentinnen und Dozenten des Studiengangs.
 
-<sup>2</sup> Die Dozentinnen- und Dozentenkonferenz a. nimmt Stellung zu allen wichtigen Fragen des Studiums, b. entscheidet über das Bestehen der Vordiplom- und der Diplomprüfungen, die entsprechenden Gesamtnoten und die Diplomierung und c. bestimmt Zeitpunkt und Umfang von Prüfungswiederholungen.
+<sup>2</sup> Die Dozentinnen- und Dozentenkonferenz nimmt Stellung zu allen wichtigen Fragen des Studiums.[^art_9-1]
 
-<sup>3</sup> In Prüfungssitzungen sind nur jene Dozentinnen und Dozenten stimmberechtigt, welche die betroffenen Studierenden unterrichtet oder geprüft haben.
+<sup>3</sup> …[^art_9-2]
+
+[^art_9-1]: Fassung gemäss Änderung vom 5. November 2010, in Kraft seit dem 1. Dezember 2010 (G 2010 284). 
+[^art_9-2]: Aufgehoben durch Änderung vom 5. November 2010, in Kraft seit dem 1. Dezember 2010 (G 2010 284). 
 
 ### § 10 Examinierende <a id="art-10"></a>
 
@@ -118,9 +99,9 @@ Das Rektorat der Hochschule für Wirtschaft a. ist verantwortlich für die Erfü
 
 ### § 11 Expertinnen und Experten <a id="art-11"></a>
 
-<sup>1</sup> Die Expertinnen und Experten überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen und bewerten die Diplomarbeiten.
+<sup>1</sup> Die Expertinnen und Experten überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen und bewerten die Diplomarbeiten. 4
 
-<sup>2</sup> Sie überprüfen ungenügende schriftliche Prüfungen. 4
+<sup>2</sup> Sie überprüfen ungenügende schriftliche Prüfungen.
 
 ## III. Aufnahme
 
@@ -128,7 +109,7 @@ Das Rektorat der Hochschule für Wirtschaft a. ist verantwortlich für die Erfü
 
 <sup>1</sup> Der Eintritt in die Höhere Fachschule für Tourismus setzt einen der folgenden Ausbildungsabschlüsse voraus: a. Fähigkeitszeugnis der kaufmännischen Lehrabschlussprüfung, b. Berufsmaturität, c. Diplom einer vom Bundesamt für Berufsbildung und Technologie (BBT) anerkannten Handelsmittelschule, d. Diplom einer Verkehrsschule und Fähigkeitszeugnis einer daran anschliessenden Lehre, e. Maturitätszeugnis oder Diplom eines Lehrerseminars, f. Fähigkeitszeugnis über eine mindestens dreijährige gewerbliche Lehre.
 
-<sup>2</sup> Ausserdem muss die Bewerberin oder der Bewerber in einer kaufmännischen Funktion in einem touristischen Unternehmen (Transportbetrieb, Hotel, Reisebüro, Tour- Operating, kooperative Tourismusorganisation, Tourismusbüro) oder in einer tourismusverwandten Branche (Skischule, Bergführerbüro, Sportschule, Sport- /Freizeitzentrum, touristisches Planungsbüro oder Ähnliches) tätig sein und die vorgeschriebenen Aufnahmeprüfungen bestanden haben.
+<sup>2</sup> Ausserdem muss die Bewerberin oder der Bewerber in einer kaufmännischen Funktion in einem touristischen Unternehmen (Transportbetrieb, Hotel, Reisebüro, Tour- Operating, kooperative Tourismusorganisation, Tourismusbüro) oder in einer tourismusverwandten Branche (Skischule, Bergführerbüro, Sportschule, Sport- / Freizeitzentrum, touristisches Planungsbüro oder Ähnliches) tätig sein und die vorgeschriebenen Aufnahmeprüfungen bestanden haben.
 
 ### § 13 Aufnahmeprüfungen <a id="art-13"></a>
 
@@ -136,55 +117,55 @@ Das Rektorat der Hochschule für Wirtschaft a. ist verantwortlich für die Erfü
 
 <sup>2</sup> Bewerberinnen und Bewerber ohne staatlich anerkannten Prüfungsausweis im Fach Englisch haben eine schriftliche und mündliche Aufnahmeprüfung in Englisch zu bestehen. Als staatlich anerkannter Prüfungsausweis gilt ein Cambridge First Certificate in Englisch (Grad A oder B) oder eine als mindestens gleichwertig anerkannte Sprachprüfung.
 
-### § 14[^art_14-1] Tätigkeit während des Studiums <a id="art-14"></a>
+### § 14[^art_14-1] <a id="art-14"></a>
 
-Die Studierenden müssen während des ganzen Studiums in der Regel zu 60 Prozent in einer kaufmännischen Funktion in einem touristischen Unternehmen tätig sein. 5
+Tätigkeit während des Studiums Die Studierenden müssen während des ganzen Studiums in der Regel zu 60 Prozent in einer kaufmännischen Funktion in einem touristischen Unternehmen tätig sein. 5
 
 [^art_14-1]: Fassung gemäss Änderung vom 6. April 2004, in Kraft seit dem 1. Mai 2004 (G 2004 301).
 
 ## IV. Vorprüfung
 
-### § 15 Zweck <a id="art-15"></a>
+### § 15 <a id="art-15"></a>
 
-Die Vorprüfung ist eine Selektionsprüfung und entscheidet über den Übertritt in das zweite Studienjahr. In den Fächern gemäss § 21 Absatz 1 gilt die Vorprüfung als Diplomprüfung.
+Zweck Die Vorprüfung ist eine Selektionsprüfung und entscheidet über den Übertritt in das zweite Studienjahr. In den Fächern gemäss § 21 Absatz 1 gilt die Vorprüfung als Diplomprüfung.
 
-### § 16[^art_16-1] Fächer <a id="art-16"></a>
+### § 16[^art_16-1] <a id="art-16"></a>
 
-Die Vorprüfung umfasst folgende Fächer: a. Betriebswirtschaftslehre, b. Marketing, c. Finanz- und Kostenmanagement, d. Tourismuslehre, e. Tourismuspolitik,[^art_16-2] f. Rechtslehre,[^art_16-3] g. Volkswirtschaftslehre, h. Geografie und Ökologie, i. Kommunikation Deutsch I, j. English Communication.
+Fächer Die Vorprüfung umfasst folgende Fächer: a. Betriebswirtschaftslehre, b. Marketing, c. Finanz- und Kostenmanagement, d. Tourismuslehre, e. Tourismuspolitik,[^art_16-2] f. Rechtslehre,[^art_16-3] g. Volkswirtschaftslehre, h. Geografie und Ökologie, i. Kommunikation Deutsch I, j. English Communication.
 
 [^art_16-1]: Fassung gemäss Änderung vom 6. April 2004, in Kraft seit dem 1. Mai 2004 (G 2004 301).
 [^art_16-2]: Fassung gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
 [^art_16-3]: Fassung gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
 
-### § 17[^art_17-1] Bestehen der Vorprüfung <a id="art-17"></a>
+### § 17[^art_17-1] <a id="art-17"></a>
 
-Die Vorprüfung ist bestanden, wenn a. eine Durchschnittsnote von mindestens 4 und höchstens zwei ungenügende Fachnoten unter 4 erreicht wurden, wobei nur eine dieser beiden Noten unter 3,5 liegen darf, b. keine Fachnote unter 3 liegt und c. mindestens in einem der beiden Fächer Betriebswirtschaftslehre und Marketing die Note 4 erreicht wird.
+Bestehen der Vorprüfung Die Vorprüfung ist bestanden, wenn a. eine Durchschnittsnote von mindestens 4 und höchstens zwei ungenügende Fachnoten unter 4 erreicht wurden, wobei nur eine dieser beiden Noten unter 3,5 liegen darf, b. keine Fachnote unter 3 liegt und c. mindestens in einem der beiden Fächer Betriebswirtschaftslehre und Marketing die Note 4 erreicht wird.
 
 [^art_17-1]: Fassung gemäss Änderung vom 6. April 2004, in Kraft seit dem 1. Mai 2004 (G 2004 301).
 
-### § 18 Wiederholung <a id="art-18"></a>
+### § 18 <a id="art-18"></a>
 
-Falls die Prüfung gemäss § 17 nicht bestanden wird, muss sie in allen Fächern wiederholt werden, in welchen nicht mindestens die Note 4 erreicht wurde. Die Prüfung kann einmal wiederholt werden. 6
+Wiederholung Falls die Prüfung gemäss § 17 nicht bestanden wird, muss sie in allen Fächern wiederholt werden, in welchen nicht mindestens die Note 4 erreicht wurde. Die Prüfung kann einmal wiederholt werden. 6
 
 ## V. Diplomierung
 
-### § 19[^art_19-1] Fächer <a id="art-19"></a>
+### § 19[^art_19-1] <a id="art-19"></a>
 
-Die Diplomierung umfasst folgende Fächer: a. Betriebswirtschaftslehre, b. Marketing, c. Finanz- und Kostenmanagement, d. Personalführung, e. Unternehmungsführung, f. Businessplan, g. Tourismuslehre, h. …[^art_19-2] i. Destinationsmanagement, j. Tourismuspolitik, k. …[^art_19-3] l. …[^art_19-4] m. Hotellerie, n. Volkswirtschaftslehre, o. Geografie und Ökologie, p. Rechtslehre, q. Kommunikation Deutsch, r. English Communication, s. …[^art_19-5] t. Diplomarbeit, u. Wahlpflichtfach 1,[^art_19-6] v. Wahlpflichtfach 2[^art_19-7].
+Fächer Die Diplomierung umfasst folgende Fächer: a. Betriebswirtschaftslehre, b. Marketing, c. Finanz- und Kostenmanagement, d. Personalführung, e. Unternehmungsführung, f. Businessplan, g. Tourismuslehre, h. ...[^art_19-2] i. Destinationsmanagement, j. Tourismuspolitik, k. ...[^art_19-3] l. ...[^art_19-4] m. Hotellerie, n. Volkswirtschaftslehre, o. Geografie und Ökologie, p. Rechtslehre, q. Kommunikation Deutsch, r. English Communication, s. ...[^art_19-5] t. Diplomarbeit, u. Wahlpflichtfach 1,[^art_19-6] v. Wahlpflichtfach 2[^art_19-7] .
 
 [^art_19-1]: Fassung gemäss Änderung vom 6. April 2004, in Kraft seit dem 1. Mai 2004 (G 2004 301).
-[^art_19-2]: Gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433), wurden die Unterabsätze h, k, l und s aufgehoben und die Unterabsätze u und v eingefügt. 
-[^art_19-3]: Gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433), wurden die Unterabsätze h, k, l und s aufgehoben und die Unterabsätze u und v eingefügt. 
-[^art_19-4]: Gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433), wurden die Unterabsätze h, k, l und s aufgehoben und die Unterabsätze u und v eingefügt. 
-[^art_19-5]: Gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433), wurden die Unterabsätze h, k, l und s aufgehoben und die Unterabsätze u und v eingefügt. 
-[^art_19-6]: Gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433), wurden die Unterabsätze h, k, l und s aufgehoben und die Unterabsätze u und v eingefügt. 
-[^art_19-7]: Gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433), wurden die Unterabsätze h, k, l und s aufgehoben und die Unterabsätze u und v eingefügt. 
+[^art_19-2]: Aufgehoben durch Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
+[^art_19-3]: Aufgehoben durch Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
+[^art_19-4]: Aufgehoben durch Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
+[^art_19-5]: Aufgehoben durch Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
+[^art_19-6]: Eingefügt durch Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
+[^art_19-7]: Eingefügt durch Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
 
-### § 20 Bestehen der Diplomprüfung <a id="art-20"></a>
+### § 20 <a id="art-20"></a>
 
-Die Diplomprüfung ist bestanden, wenn a. eine Durchschnittsnote von mindestens 4 erreicht wird, 7
+Bestehen der Diplomprüfung Die Diplomprüfung ist bestanden, wenn a. eine Durchschnittsnote von mindestens 4 erreicht wird, 7
 
-b. die Note der Diplomarbeit mindestens 4 beträgt,[^art_20-1] c. …[^art_20-2] d. nicht mehr als drei Noten unter 4 liegen und e. keine Note unter 3 liegt, f. alle erforderlichen Testate vorliegen und g. die Projektarbeiten der Intensivseminare mit dem Prädikat «erfüllt» bewertet wurden.
+b. die Note der Diplomarbeit mindestens 4 beträgt,[^art_20-1] c. ...[^art_20-2] d. nicht mehr als drei Noten unter 4 liegen und e. keine Note unter 3 liegt, f. alle erforderlichen Testate vorliegen und g. die Projektarbeiten der Intensivseminare mit dem Prädikat «erfüllt» bewertet wurden.
 
 [^art_20-1]: Fassung gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
 [^art_20-2]: Aufgehoben durch Änderung vom 6. April 2004, in Kraft seit dem 1. Mai 2004 (G 2004 301).
@@ -205,9 +186,9 @@ b. die Note der Diplomarbeit mindestens 4 beträgt,[^art_20-1] c. …[^art_20-2]
 [^art_21-2]: Fassung gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
 [^art_21-3]: Fassung gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 433). 
 
-### § 22 Wiederholung <a id="art-22"></a>
+### § 22 <a id="art-22"></a>
 
-Falls die Prüfung gemäss § 20 nicht bestanden wird, muss sie in allen Fächern, in denen nicht mindestens die Note 4 erreicht worden ist, wiederholt werden. Die Prüfung kann einmal wiederholt werden.
+Wiederholung Falls die Prüfung gemäss § 20 nicht bestanden wird, muss sie in allen Fächern, in denen nicht mindestens die Note 4 erreicht worden ist, wiederholt werden. Die Prüfung kann einmal wiederholt werden.
 
 ### § 23 Testatfächer <a id="art-23"></a>
 
@@ -226,9 +207,9 @@ Falls die Prüfung gemäss § 20 nicht bestanden wird, muss sie in allen Fächer
 
 ## VI. Disziplinar- und Hausordnung
 
-### § 24 Hausordnung <a id="art-24"></a>
+### § 24 <a id="art-24"></a>
 
-Die Studierenden haben sich an die Hausordnung zu halten.
+Hausordnung Die Studierenden haben sich an die Hausordnung zu halten.
 
 ### § 25 Disziplinartatbestand <a id="art-25"></a>
 
@@ -250,23 +231,23 @@ Die Studierenden haben sich an die Hausordnung zu halten.
 
 ## VII. Schlussbestimmungen
 
-### § 28[^art_28-1] Rechtsmittel <a id="art-28"></a>
+### § 28[^art_28-1] <a id="art-28"></a>
 
-Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Berufsbildung und die Weiterbildung[^art_28-2] sowie des Gesetzes über die Verwaltungsrechtspflege[^art_28-3] schriftlich und begründet Beschwerde geführt werden.
+Rechtsmittel Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Berufsbildung und die Weiterbildung [^art_28-2] sowie des Gesetzes über die Verwaltungsrechtspflege[^art_28-3]  schriftlich und begründet Beschwerde geführt werden.
 
 [^art_28-1]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
 [^art_28-2]: SRL Nr. 430
 [^art_28-3]: SRL Nr. 40
 
-### § 29 Aufhebung von Erlassen <a id="art-29"></a>
+### § 29 <a id="art-29"></a>
 
-Das Aufnahme- und Prüfungsreglement für die Höhere Fachschule für Tourismus (HFT) an der Hochschule für Wirtschaft Luzern vom 26. September 2000[^art_29-1] wird aufgehoben.
+Aufhebung von Erlassen Das Aufnahme- und Prüfungsreglement für die Höhere Fachschule für Tourismus (HFT) an der Hochschule für Wirtschaft Luzern vom 26. September 2000[^art_29-1]  wird aufgehoben.
 
 [^art_29-1]: G 2000 311 (SRL Nr. 523c)
 
-### § 30 Inkrafttreten <a id="art-30"></a>
+### § 30 <a id="art-30"></a>
 
-Die Verordnung tritt am 1. Oktober 2002 in Kraft. Sie ist zu veröffentlichen.
+Inkrafttreten Die Verordnung tritt am 1. Oktober 2002 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 17. September 2002
 
