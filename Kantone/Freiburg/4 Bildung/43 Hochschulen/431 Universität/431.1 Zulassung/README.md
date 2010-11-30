@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [431.1.111](431.1.111%20Reglement%20%C3%BCber%20die%20Zulassung%20an%20die%20Universit%C3%A4t%20Freiburg.md) | Reglement über die Zulassung an die Universität Freiburg |  | 2006-05-23 | 2006-05-23 |
 | [431.1.13](431.1.13%20Verordnung%20%C3%BCber%20die%20Aufnahmekapazit%C3%A4t%20und%20den%20Eignungstest%20f%C3%BCr%20den%20Bachelor%20of%20Medicine%20%28BMed%29%E2%80%A6.md) | Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2026/27 |  | 2010-03-09 | 2010-03-09 ([FR 2010_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/145/pdf_file)) |
+| [431.1.14](431.1.14%20Verordnung%20%C3%BCber%20die%20Zulassung%20ausl%C3%A4ndischer%20Kandidatinnen%20und%20Kandidaten%20zum%20Medizinstudium%E2%80%A6.md) | Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2027/28 |  | 2010-12-01 | 2010-12-01 ([FR 2010_125](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/507/pdf_file)) |
 | [431.1.16](431.1.16%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkungen%20zum%20Master%20of%20Medicine%20%28MMed%29%20der%20Universit%C3%A4t%20Freiburg%E2%80%A6.md) | Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2027/28 |  | 2010-03-15 | 2010-03-15 ([FR 2010_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/383/pdf_file)) |
 | [431.131](431.131%20Reglement%20%C3%BCber%20die%20Zulassung%20an%20die%20Universit%C3%A4t%20Freiburg%20--%20431.1.111.md) | Reglement über die Zulassung an die Universität Freiburg --> 431.1.111 |  | 2004-02-01 | 2006-05-23 |
