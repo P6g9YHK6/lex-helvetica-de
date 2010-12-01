@@ -17,5 +17,5 @@
 | [941.13](941.13%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Richterinnen%20und%20Richter%20ohne%20feste%E2%80%A6%20%28Entsch%C3%A4digungsverordnung%29.md) | Verordnung über die Entschädigung der Richterinnen und Richter ohne feste Anstellung sowie der Mitglieder der Schlichtungsbehörden (Entschädigungsverordnung) |  | 2003-07-01 | 2009-06-01 |
 | [941.21](941.21%20Gerichtsordnung%20%28GO%29.md) | Gerichtsordnung | GO | 2003-07-01 | 2009-06-01 |
 | [941.22](941.22%20Reglement%20%C3%BCber%20die%20Organisation%20und%20den%20Gesch%C3%A4ftsgang%20des%20Verwaltungsgerichtes.md) | Reglement über die Organisation und den Geschäftsgang des Verwaltungsgerichtes |  | 1988-04-27 | 1988-04-27 |
-| [941.223](941.223%20Reglement%20%C3%BCber%20den%20Gesch%C3%A4ftsgang%20der%20Verwaltungsrekurskommission.md) | Reglement über den Geschäftsgang der Verwaltungsrekurskommission |  | 2001-03-01 | 2001-03-01 |
+| [941.223](941.223%20Reglement%20%C3%BCber%20den%20Gesch%C3%A4ftsgang%20der%20Verwaltungsrekurskommission.md) | Reglement über den Geschäftsgang der Verwaltungsrekurskommission |  | 2001-03-01 | 2010-12-02 |
 | [941.224](941.224%20Reglement%20%C3%BCber%20den%20Gesch%C3%A4ftsgang%20des%20Versicherungsgerichtes.md) | Reglement über den Geschäftsgang des Versicherungsgerichtes |  | 2004-11-01 | 2004-11-01 |
