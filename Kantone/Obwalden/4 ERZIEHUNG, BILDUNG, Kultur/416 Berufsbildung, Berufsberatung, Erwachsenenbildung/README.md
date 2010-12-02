@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -27,8 +27,6 @@
 | [416.781](416.781%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Biel |  | 1997-12-18 | 1997-12-18 |
 | [416.79](416.79%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%E2%80%A6.md) | Kantonsratsbeschlussüber den Beitritt zur Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen |  | 1998-11-03 | 1998-11-03 |
 | [416.791](416.791%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen |  | 1999-01-01 | 1999-01-01 |
-| [416.85](416.85%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2006-01-01 | 2006-01-01 |
-| [416.851](416.851%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20interkantonalen%20Konkordat%20betreffend%20Erstellung%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend Erstellung und Betrieb eines landwirtschaftlichen Technikums |  | 2001-06-22 | 2002-08-12 |
 | [416.87](416.87%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%E2%80%A6%20%28Landwirtschaftliche%20Schulgeldvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 2001-09-01 | 2001-09-01 |
 | [416.871](416.871%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20landwirtschaftlichen%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen landwirtschaftlichen Schulgeldvereinbarung |  | 1997-09-11 | 1997-09-11 |
 | [416.88](416.88%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |  | 1993-01-01 | 1993-01-01 ([OW OGS 1991, 071 - LB XXI, 231](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1721/pdf_file)) |
