@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [963.70](963.70%20Anwaltsgesetz%20%28AnwG%29.md) | Anwaltsgesetz | AnwG | 2003-07-01 | 2009-06-01 |
 | [963.73](963.73%20Pr%C3%BCfungs-%20und%20Bewilligungsreglement%20f%C3%BCr%20Rechtsanw%C3%A4ltinnen%20und%20Rechtsanw%C3%A4lte%20sowie%E2%80%A6%20%28PBR%29.md) | Prüfungs- und Bewilligungsreglement für Rechtsanwältinnen und Rechtsanwälte sowie Rechtsagentinnen und Rechtsagenten | PBR | 2005-01-01 | 2010-11-18 |
-| [963.75](963.75%20Honorarordnung.md) | Honorarordnung | HonO | 2003-07-01 | 2007-07-01 |
+| [963.75](963.75%20Honorarordnung.md) | Honorarordnung | HonO | 2003-07-01 | 2010-12-09 |
