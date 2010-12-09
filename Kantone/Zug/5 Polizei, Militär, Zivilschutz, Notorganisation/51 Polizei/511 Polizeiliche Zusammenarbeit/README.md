@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [511.1](511.1%20Konkordat%20%C3%BCber%20die%20Grundlagen%20der%20Polizei-Zusammenarbeit%E2%80%A6%20%28Polizeikonkordat%20Zentralschweiz%29.md) | Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz | Polizeikonkordat Zentralschweiz | 1980-02-27 | 1980-02-27 |
-| [511.11](511.11%20Regierungsratsbeschluss%20betreffend%20die%20zust%C3%A4ndige%20Beh%C3%B6rde%20gem%C3%A4ss%20Konkordat%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md) | Regierungsratsbeschluss betreffend die zuständige Behörde gemäss Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1982-05-25 | 1982-05-25 |
 | [511.115](511.115%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20kantonalen%20Polizeikorps%20im%20Bereich%20Logistik.md) | Interkantonale Vereinbarung über die Zusammenarbeit der kantonalen Polizeikorps im Bereich Logistik |  | 2010-10-01 | 2010-10-01 |
 | [511.13](511.13%20Vor%C3%BCbergehende%20Weitergeltung%20des%20Konkordats%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%E2%80%A6.md) | Vorübergehende Weitergeltung des Konkordats vom 25. August 1978 über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1980-02-27 | 1980-02-27 |
 | [511.3](511.3%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 ([ZG 29/215](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/457/pdf_file)) |
