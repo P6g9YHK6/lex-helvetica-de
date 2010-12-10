@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [414.2](414.2%20Gesetz%20%C3%BCber%20die%20terti%C3%A4re%20Bildung%20%28Terti%C3%A4rbildungsgesetz%29.md) | Gesetz über die tertiäre Bildung | Tertiärbildungsgesetz | 2002-03-01 | 2009-01-01 |
 | [414.21](414.21%20Reglement%20%C3%BCber%20die%20Studieng%C3%A4nge%20Primarstufe%20Schuljahre%201%20bis%205%20und%20Primarstufe%20Schuljahre%203%20bis%208%E2%80%A6.md) | Reglement über die Studiengänge Primarstufe Schuljahre 1 bis 5 und Primarstufe Schuljahre 3 bis 8 der Pädagogischen Hochschule Thurgau |  | 2003-08-23 | 2009-11-14 |
 | [414.24](414.24%20Geb%C3%BChrenreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Gebührenreglement der Pädagogischen Hochschule Thurgau |  | 2003-09-13 | 2010-05-08 |
+| [414.243](414.243%20Disziplinarordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Disziplinarordnung der Pädagogischen Hochschule Thurgau |  | 2010-12-11 | 2010-12-11 |
 | [414.25](414.25%20Reglement%20%C3%BCber%20den%20Studiengang%20Sekundarstufe%20II%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau |  | 2007-09-21 | 2010-11-13 |
 | [414.27](414.27%20Personalreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Personalreglement der Pädagogischen Hochschule Thurgau |  | 2004-09-25 | 2010-05-08 |
 | [414.28](414.28%20Gesch%C3%A4ftsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Geschäftsreglement der Pädagogischen Hochschule Thurgau |  | 2004-09-25 | 2004-09-25 |
