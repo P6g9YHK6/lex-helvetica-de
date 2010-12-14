@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
 
 ## Erlasse
 
@@ -59,3 +59,4 @@
 | [0.362.380.041](0.362.380.041%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20des%20Rahmenbeschlusses%E2%80%A6%20%282009%29.md) | Notenaustausch vom 14. Januar 2009 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Rahmenbeschlusses 2008/977/JI vom 27. November 2008 über den Schutz personenbezogener Daten, die im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen verarbeitet werden (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-07-22 | 2010-07-22 ([AS 2010 3417](https://fedlex.data.admin.ch/eli/oc/2010/473)) |
 | [0.362.380.042](0.362.380.042%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Richtlinie%E2%80%A6%20%282009%29.md) | Notenaustausch vom 30. Januar 2009 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Richtlinie 2008/115/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über gemeinsame Normen und Verfahren in den Mitgliedstaaten zur Rückführung illegal aufhältiger Drittstaatsangehöriger (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-10-13 | 2010-10-13 ([AS 2010 5925](https://fedlex.data.admin.ch/eli/oc/2010/848)) |
 | [0.362.380.043](0.362.380.043%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282008%29.md) | Notenaustausch vom 30. Juni 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 380/2008 zur Änderung der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatenangehörige (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-10-13 | 2010-10-13 ([AS 2011 175](https://fedlex.data.admin.ch/eli/oc/2011/25)) |
+| [0.362.380.046](0.362.380.046%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282010%29.md) | Notenaustausch vom 15. Dezember 2010 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 1091/2010 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-12-15 | 2010-12-15 ([AS 2011 337](https://fedlex.data.admin.ch/eli/oc/2011/51)) |
