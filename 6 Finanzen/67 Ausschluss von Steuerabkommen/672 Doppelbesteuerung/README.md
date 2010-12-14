@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [672.933.61](672.933.61%20Verordnung%20zum%20schweizerisch-amerikanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 15. Juni 1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 1996 |  | 1998-02-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.934.51](672.934.51%20Verordnung%20zum%20schweizerisch-finnischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 23. August 2006 zum schweizerisch-finnischen Doppelbesteuerungsabkommen |  | 2007-01-01 | 2007-01-01 ([AS 2006 3931](https://fedlex.data.admin.ch/eli/oc/2006/590)) |
 | [672.934.9](672.934.9%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Zusatzabkommens%20zum%20Doppelbesteuerungsabkommen%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Zusatzabkommens zum Doppelbesteuerungsabkommen zwischen der Schweiz und Frankreich |  | 2010-11-04 | 2010-11-04 ([AS 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
+| [672.936.7](672.936.7%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland |  | 2010-12-15 | 2010-12-15 ([AS 2011 51](https://fedlex.data.admin.ch/eli/oc/2011/11)) |
 | [672.936.71](672.936.71%20Verordnung%20zum%20schweizerisch-britischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 15. Oktober 2008 zum schweizerisch-britischen Doppelbesteuerungsabkommen |  | 2008-12-22 | 2008-12-22 ([AS 2009 831](https://fedlex.data.admin.ch/eli/oc/2009/137)) |
 | [672.951.8](672.951.8%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Zusatzabkommens%20zur%20%C3%84nderung%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Zusatzabkommens zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Luxemburg |  | 2010-11-19 | 2010-11-19 ([AS 2010 5691](https://fedlex.data.admin.ch/eli/oc/2010/806)) |
 | [672.959.81](672.959.81%20Verordnung%20zum%20schweizerisch-norwegischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 19. Oktober 2005 zum schweizerisch-norwegischen Doppelbesteuerungsabkommen |  | 2006-01-01 | 2007-01-01 ([AS 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
