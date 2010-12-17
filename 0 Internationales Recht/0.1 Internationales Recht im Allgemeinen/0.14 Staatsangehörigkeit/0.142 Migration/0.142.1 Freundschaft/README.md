@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 187](https://img.shields.io/badge/Erlasse-187-A3261F)
+![Erlasse: 188](https://img.shields.io/badge/Erlasse-188-A3261F)
 
 ## Bereiche
 
@@ -62,6 +62,7 @@
 | [0.142.112.149](0.142.112.149%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%E2%80%A6%20%28mit%20Durchf%C3%BChrungsprotokoll%29.md) | Abkommen vom 21. November 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Durchführungsprotokoll) |  | 2009-03-29 | 2009-03-29 ([AS 2009 2469](https://fedlex.data.admin.ch/eli/oc/2009/306)) |
 | [0.142.112.327](0.142.112.327%20Vereinbarung%20zwischen%20dem%20Schweizerischen%20Bundesrat%20einerseits%20und%20dem%20Ministerium%E2%80%A6%20%282007%29.md) | Vereinbarung vom 6. Februar 2007 zwischen dem Schweizerischen Bundesrat einerseits und dem Ministerium für auswärtige Angelegenheiten und internationalen Handel von Kanada andererseits über den Austausch junger Leute |  | 2007-02-06 | 2007-02-06 ([AS 2007 705](https://fedlex.data.admin.ch/eli/oc/2007/140)) |
 | [0.142.112.452](0.142.112.452%20Briefwechsel%20mit%20Chile%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281948%29.md) | Briefwechsel vom 17. November 1948 zwischen der Schweiz und Chile über die gegenseitige Aufhebung der Visumpflicht |  | 1949-01-01 | 1990-07-01 ([AS 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
+| [0.142.112.457](0.142.112.457%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%282008%29.md) | Abkommen vom 22. Dezember 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Chile über den Austausch von Stagiaires |  | 2010-12-18 | 2010-12-18 ([AS 2010 5907](https://fedlex.data.admin.ch/eli/oc/2010/844)) |
 | [0.142.112.491](0.142.112.491%20Freundschaftsvertrag%20mit%20der%20Republik%20China%20%281918%29.md) | Freundschaftsvertrag vom 13. Juni 1918 zwischen der Schweiz und der Republik China |  | 1919-10-08 | 1919-10-08 ([AS 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20Notenaustausch%20%C3%BCber%20den%20Verzicht%20auf%20die%20Exterritorialit%C3%A4t%20in%20China%20%281946%29.md) | Notenaustausch vom 13. März 1946 über den Verzicht auf die Exterritorialität in China |  | 1946-03-13 | 1946-03-13 ([AS 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
 | [0.142.112.631](0.142.112.631%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Kolumbien%20%281908%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 14. März 1908 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1909-10-02 | 1909-10-02 ([AS 25 565](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
