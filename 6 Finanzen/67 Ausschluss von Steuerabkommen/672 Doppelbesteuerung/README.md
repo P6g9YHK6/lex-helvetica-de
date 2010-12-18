@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [672.931.41](672.931.41%20Verordnung%20zum%20schweizerisch-d%C3%A4nischen%20Doppelbesteuerungsabkommen%20%28Einkommens-%20und%20Verm%C3%B6genssteuern%29.md) | Verordnung vom 18. Dezember 1974 zum schweizerisch-dänischen Doppelbesteuerungsabkommen (Einkommens- und Vermögenssteuern) |  | 1975-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.933.21](672.933.21%20Verordnung%20zum%20schweizerisch-spanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 6. September 2006 zum schweizerisch-spanischen Doppelbesteuerungsabkommen |  | 2007-06-01 | 2007-06-01 ([AS 2007 2075](https://fedlex.data.admin.ch/eli/oc/2007/295)) |
 | [672.933.61](672.933.61%20Verordnung%20zum%20schweizerisch-amerikanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 15. Juni 1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 1996 |  | 1998-02-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
+| [672.934.5](672.934.5%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Finnland |  | 2010-12-19 | 2010-12-19 ([AS 2010 5949](https://fedlex.data.admin.ch/eli/oc/2010/852)) |
 | [672.934.51](672.934.51%20Verordnung%20zum%20schweizerisch-finnischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 23. August 2006 zum schweizerisch-finnischen Doppelbesteuerungsabkommen |  | 2007-01-01 | 2007-01-01 ([AS 2006 3931](https://fedlex.data.admin.ch/eli/oc/2006/590)) |
 | [672.934.9](672.934.9%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Zusatzabkommens%20zum%20Doppelbesteuerungsabkommen%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Zusatzabkommens zum Doppelbesteuerungsabkommen zwischen der Schweiz und Frankreich |  | 2010-11-04 | 2010-11-04 ([AS 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
 | [672.936.7](672.936.7%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland |  | 2010-12-15 | 2010-12-15 ([AS 2011 51](https://fedlex.data.admin.ch/eli/oc/2011/11)) |
