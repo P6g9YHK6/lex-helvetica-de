@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [721.3.19](721.3.19%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Tannholz%E2%80%93Remlitswilholz%20auf%20dem%20Gebiet%20der%20Gemeinde%20St.%20Ursen.md) | Verordnung über das Waldreservat Tannholz–Remlitswilholz auf dem Gebiet der Gemeinde St. Ursen |  | 2008-02-11 | 2008-02-11 ([FR 2008_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/561/pdf_file)) |
 | [721.3.20](721.3.20%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Iles%20de%20Villeneuve%20auf%20dem%20Gebiet%20der%20Gemeinde%20Villeneuve.md) | Verordnung über das Waldreservat Iles de Villeneuve auf dem Gebiet der Gemeinde Villeneuve |  | 2010-03-02 | 2010-03-02 ([FR 2010_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/137/pdf_file)) |
 | [721.3.21](721.3.21%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Le%20Lap%C3%A9%20auf%20dem%20Gebiet%20der%20Gemeinde%20Charmey.md) | Verordnung über das Waldreservat Le Lapé auf dem Gebiet der Gemeinde Charmey |  | 2010-05-26 | 2010-05-26 ([FR 2010_063](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/317/pdf_file)) |
+| [721.3.22](721.3.22%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Les%20Preises%E2%80%93Le%20Barlattey%E2%80%93%20Goille-au-Cerf%2C%20Gemeinde%E2%80%A6.md) | Verordnung über das Waldreservat Les Preises–Le Barlattey– Goille-au-Cerf, Gemeinde Châtel-Saint-Denis |  | 2010-12-21 | 2010-12-21 ([FR 2010_157](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1163/pdf_file)) |
