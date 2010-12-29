@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [772.300](772.300%20Gesetz%20%C3%BCber%20die%20Industriellen%20Werke%20Basel%20%28IWB-Gesetz%29.md) | Gesetz über die Industriellen Werke Basel | IWB-Gesetz | 1999-04-01 | 2010-01-01 |
 | [772.301](772.301%20Verordnung%20zur%20Einf%C3%BChrung%20des%20neuen%20IWB-Gesetzes.md) | Verordnung zur Einführung des neuen IWB-Gesetzes |  | 2010-01-01 | 2010-01-01 |
 | [772.310](772.310%20Verordnung%20betreffend%20Organisation%20der%20Energie-%20und%20Trinkwasserversorgung.md) | Verordnung betreffend Organisation der Energie- und Trinkwasserversorgung |  | 1996-03-21 | 2010-01-01 |
+| [772.350](772.350%20Verordnung%20betreffend%20die%20von%20den%20IWB%20Industrielle%20Werke%20Basel%20zu%20entrichtende%20Konzessionsgeb%C3%BChr.md) | Verordnung betreffend die von den IWB Industrielle Werke Basel zu entrichtende Konzessionsgebühr |  | 2010-12-30 | 2010-12-30 |
 | [772.400](772.400%20Verordnung%20betreffend%20die%20Abgabe%20von%20Elektrizit%C3%A4t.md) | Verordnung betreffend die Abgabe von Elektrizität |  | 2001-11-01 | 2010-01-01 |
 | [772.420](772.420%20Verordnung%20betreffend%20Netznutzungsentgelte.md) | Verordnung betreffend Netznutzungsentgelte |  | 2007-01-01 | 2010-01-01 |
 | [772.430](772.430%20Verordnung%20betreffend%20Tarife%20der%20elektrischen%20Energie.md) | Verordnung betreffend Tarife der elektrischen Energie |  | 2004-02-22 | 2009-01-01 |
