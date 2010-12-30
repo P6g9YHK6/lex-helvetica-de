@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/12/1"
 title: "Verordnung über familienergänzende Betreuungsangebote"
 link: "https://www.lexfind.ch/fe/de/tol/6822"
-version_date: "2006-05-07"
+version_date: "2010-12-31"
 type: "Verordnung"
 in_force_since: "2002-08-01"
 source_format: "pdf"
@@ -17,11 +17,11 @@ Kanton Glarus
 
 ## Verordnung über familienergänzende Betreuungsangebote
 
-(Erlassen vom Regierungsrat am 14. Mai 2002)
+(Vom 14. Mai 2002; in Kraft bis 31. Juli 2011)
 
 ## Der Regierungsrat, gestützt auf Artikel 54 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz),[^der_regierungsrat-1]
 
-[^der_regierungsrat-1]: GS IV B/1/3 7.5.2006–30/31
+[^der_regierungsrat-1]: GS IV B/1/3 1.7. 2010–35
 
 ## verordnet:
 
@@ -93,7 +93,7 @@ Kanton Glarus
 
 ### 3 Allfällige Transporte sind Sache der Erziehungsberechtigten.
 
-#### Art. 10 Beiträge des Kantons Der Kanton leistet Beiträge von 50 Prozent an die Besoldungskosten des diplomierten Fachpersonals gemäss Artikel 13 Absatz 1, inklusive Beiträge an die Sozialversicherungen. <a id="art-10"></a>
+#### Art. 10** . . . . . . <a id="art-10"></a>
 
 #### Art. 11 Kostentragung Die nach Abzug allfälliger Beiträge des Kantons verbleibenden Kosten sind durch die Erziehungsberechtigten, allfällige Beiträge Dritter und die Schulgemeinde oder – bei Übertragung des Betriebes – durch die private Organisation zu tragen. Der Kanton übernimmt keine Defizitgarantie. <a id="art-11"></a>
 
@@ -141,7 +141,7 @@ Kanton Glarus
 
 ### 1 Die Besoldung des ausgebildeten Betreuungspersonals richtet sich nach der Besoldung für Lehrpersonen des Kindergartens[^1_die_besoldung_des_ausgebildeten_betreu-1].
 
-[^1_die_besoldung_des_ausgebildeten_betreu-1]: GS II C/4/1 7.5.2006–30/31
+[^1_die_besoldung_des_ausgebildeten_betreu-1]: GS II C/4/1 1.7. 2010–35
 
 ### 2 Die Lohnfortzahlung richtet sich nach Artikel 75 des Bildungsgesetzes.
 
@@ -151,8 +151,14 @@ Kanton Glarus
 
 ### Art. 20 Inkrafttreten Diese Verordnung tritt auf den 1. August 2002 in Kraft. <a id="art-20"></a>
 
-Änderung der Verordnung:
+** Aufgehoben RR 15. Juni 2010 per 31. Dezember 2010
+
+Änderungen der Verordnung:
 
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 
 (GS II A/3/2): Art. 2 Abs. 2, 4 Abs. 3, 6 Abs. 3, 14 in Kraft ab LG 2006
+
+Art. 10 (+) in Kraft ab 31. Dezember 2010 (Rest der Verordnung auf-
+
+gehoben per 31. Juli 2011)
