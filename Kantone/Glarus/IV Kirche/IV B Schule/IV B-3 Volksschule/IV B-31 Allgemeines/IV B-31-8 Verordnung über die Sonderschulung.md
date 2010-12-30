@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/31/8"
 title: "Verordnung über die Sonderschulung"
 link: "https://www.lexfind.ch/fe/de/tol/7127"
-version_date: "2006-05-07"
+version_date: "2010-12-31"
 type: "Dekret"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -17,13 +17,13 @@ Kanton Glarus
 
 ## Verordnung über die Sonderschulung
 
-(Vom 25. Juni 2003)
+(Vom 25. Juni 2003; in Kraft bis 31. Juli 2011)
 
 ## Der Landrat, gestützt auf die Artikel 8, 12, 25, 36 und 115 Absatz 2 des Gesetzes vom
 
 ### 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^6_mai_2001_über_schule_und_bildung_bildu-1],
 
-[^6_mai_2001_über_schule_und_bildung_bildu-1]: GS IV B/1/3 1.7. 2003–28
+[^6_mai_2001_über_schule_und_bildung_bildu-1]: GS IV B/1/3 1.7. 2010–35
 
 ## verordnet:
 
@@ -131,55 +131,15 @@ Kanton Glarus
 
 ### Art. 17 Interkantonale Vereinbarungen Der Regierungsrat ist ermächtigt, mit andern Kantonen oder mit ausserkantonalen Einrichtungen Vereinbarungen betreffend Benutzung von Sonderschulen und deren finanzielle Abgeltung abzuschliessen. <a id="art-17"></a>
 
-## IV. Zugang, Begleitung und Änderung
+## Titel IV., Art. 18–22**
 
-### Art. 18 Anmeldung beim Schulpsychologischen Dienst <a id="art-18"></a>
-
-### 1 Die Lehrpersonen sind verpflichtet, Kinder, bei denen eine Sonderschulmassnahme in Betracht fällt, nach Rücksprache mit den Erziehungsberechtigten beim Schulpsychologischen Dienst zur Abklärung anzumelden.
+## . . . . . .
 
 ## IV B/31/8
 
-### 2 Bei Kindern, die bereits vor Beginn der Kindergarten-, bzw. Schulpflicht eine Sonderschule besuchen, erfolgt die Anmeldung durch die betreffende Sonderschule.
+## Titel V. und Art. 23**
 
-### 3 Vorbehalten bleibt das Anmeldeverfahren gemäss Artikel 4 Absatz 2.
-
-#### Art. 19 Vorbereitung des Entscheides <a id="art-19"></a>
-
-### 1 Nach erfolgter schulpsychologischer Untersuchung orientiert die Schulbehörde die Erziehungsberechtigten über den Befund und die geeigneten Massnahmen.
-
-### 2 Besondere Kostengutsprache des Kantons ist beim Departement für Bildung und Kultur (Departement) einzuholen für: a. externe Betreuung des Besuches einer Klasse des ordentlichen Volksschulangebotes in besonderen Fällen (Art. 5 Bst. c) und b. besondere heilpädagogische bzw. pädagogisch-therapeutische Massnahmen (Art. 5 Bst. d).
-
-### 3 Das Departement entscheidet über Kostengutsprachen gemäss Absatz 2 auf Antrag des Schulpsychologischen Dienstes.
-
-#### Art. 20 Zuweisung; Information <a id="art-20"></a>
-
-### 1 Die Schulbehörde weist die Lernenden auf Antrag des Schulpsychologischen Dienstes mit klarem Auftrag und klarer Zielformulierung der Sonderschulmassnahme zu.
-
-### 2 Die abgebenden und die aufnehmenden Lehrpersonen haben sich gegenseitig zu informieren.
-
-### 3 Vorbehalten bleiben Zuweisungen gemäss Artikel 4 Absatz 2.
-
-#### Art. 21 Begleitung der Sonderschulung <a id="art-21"></a>
-
-### 1 Die administrative Zuständigkeit für Lernende, die in Sonderschulen unterrichtet werden, bleibt bei der Schulbehörde des Wohnortes. Sie entscheidet über die Änderung der Sonderschulung und deren Verlängerung über die Schulpflicht hinaus (Art. 6 Abs. 2) sowie über die Versetzung in die Regelklasse.
-
-### 2 Der Schulpsychologische Dienst begleitet nach Bedarf und im Rahmen seiner personellen Möglichkeiten den Prozess der Sonderschulung.
-
-### 3 Er orientiert die Erziehungsberechtigten, die Lehrpersonen, die Schulleitung und die Schulbehörde über den Befund von Zwischenuntersuchungen. 
-
-## IV B/31/8
-
-### Art. 22 Änderung der Sonderschulung, Verlängerung und Versetzung Für das Entscheidverfahren betreffend Überweisung in eine andere Sonderschule, Wechsel der Sonderschulmassnahme, Verlängerung der Sonderschulung über die Schulpflicht hinaus oder Versetzung in eine Klasse des ordentlichen Volksschulangebotes gelten die Artikel 18–20 sinngemäss. <a id="art-22"></a>
-
-## V. Finanzielle Bestimmungen
-
-### Art. 23 <a id="art-23"></a>
-
-### 1 Kanton und Schulgemeinden leisten je zur Hälfte einen vom Regierungsrat festzulegenden pauschalen Schulgeldbeitrag pro Aufenthaltstag des oder der Lernenden.
-
-### 2 Der Regierungsrat regelt den von den Erziehungsberechtigten zu tragenden Betreuungskostenanteil pro Aufenthaltstag.
-
-### 3 Der Regierungsrat regelt die Tragung der restlichen Schulungskosten durch den Ausgleichsfonds für Schulgemeinden und/oder die Laufende Rechnung. Die Berechnung der Restkosten richtet sich nach dem betreffenden Leistungsauftrag (Art. 13), der betreffenden Einzelvereinbarung (Art. 14) oder der betreffenden interkantonalen Vereinbarung (Art. 17).
+## . . . . . .
 
 ## VI. Rechtsschutz- und Schlussbestimmungen
 
@@ -197,8 +157,6 @@ Kanton Glarus
 
 ### 1987 über die Sonderschulen aufgehoben.
 
-## IV B/31/8
+#### Art. 26 Vollzug Der Regierungsrat wird mit dem Vollzug beauftragt. <a id="art-26"></a>
 
-### Art. 26 Vollzug Der Regierungsrat wird mit dem Vollzug beauftragt. <a id="art-26"></a>
-
-### Art. 27 Inkrafttreten Diese Verordnung tritt auf den 1. August 2003 in Kraft. <a id="art-27"></a>
+#### Art. 27 Inkrafttreten Diese Verordnung tritt auf den 1. August 2003 in Kraft. <a id="art-27"></a>
