@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2010-06-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 800 Gesundheitsgesetz 
 
-## vom 13. September 2005* (Stand 1. Juni 2010)
+## vom 13. September 2005* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004[^vom_13_september_2005_stand_1_juni_2010-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004[^vom_13_september_2005_stand_1_januar_201-1],
 
 beschliesst:
 
-[^vom_13_september_2005_stand_1_juni_2010-1]: GR 2005 1069
+[^vom_13_september_2005_stand_1_januar_201-1]: GR 2005 1069
 
 ## I. Geltungsbereich, Ziel und Zweck
 
@@ -377,9 +377,11 @@ Organentnahme
 
 #### § 44 <a id="art-44"></a>
 
-<sup>3</sup> Die Gemeinden regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere nicht durch Vergütungen der betreuten Personen und der Versicherer gedeckt sind.[^art_44-1]
+<sup>3</sup> Die Gemeinden regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere nicht durch Vergütungen der betreuten Personen und der Versicherer gedeckt sind. Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a des Bundesgesetzes über die Krankenversicherung[^art_44-1] gilt das Pflegefinanzierungsgesetz vom 13. September 2010[^art_44-2].[^art_44-3]
 
-[^art_44-1]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 1 neu gefasst sowie Absatz 3 eingefügt. 
+[^art_44-1]: SR 832.10
+[^art_44-2]: SRL Nr. 867 (G 2010 276)
+[^art_44-3]: Fassung gemäss Pflegefinanzierungsgesetz vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 276). 
 
 ## V. Prävention und Gesundheitsförderung
 
@@ -393,24 +395,13 @@ Zweck
 
 ### § 46 <a id="art-46"></a>
 
-Grundsätze
-
-<sup>1</sup> Der Kanton und die Gemeinden betreiben Prävention und Gesundheitsförderung insbesondere in den Bereichen Bewegung, Ernährung und Sucht.
-
-<sup>2</sup> Der Kanton kann im Rahmen der Voranschlagskredite an Institutionen, die sich auf dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten.[^art_46-1]
-
-<sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes vom 24. Oktober 1989[^art_46-2].[^art_46-3]
-
-<sup>4</sup> Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen.[^art_46-4]
-
-[^art_46-1]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4. 
-[^art_46-2]: SRL Nr. 892
-[^art_46-3]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4. 
-[^art_46-4]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4. 
-
-### § 47 <a id="art-47"></a>
-
 14
+
+### Rauchverbot
+
+#### § 47 <a id="art-47"></a>
+
+Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgebäuden und Spitälern. Die Betreiber können Ausnahmebewilligungen für speziell bestimmte Zonen oder Räume erteilen.
 
 ### Verkauf von Tabakwaren
 
@@ -438,23 +429,15 @@ Grundsätze
 
 <sup>3</sup> Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches über das Berufsgeheimnis.
 
-### Schulärztlicher Dienst
+### 15
 
 #### § 51 <a id="art-51"></a>
 
-<sup>1</sup> Die Gemeinden sorgen für die regelmässige schulärztliche Untersuchung aller Kinder in der Kindergartenstufe und im primar- und sekundarschulpflichtigen Alter.
-
-<sup>2</sup> Der Untersuch ist obligatorisch. Die gesetzliche Vertreterin oder der gesetzliche Vertreter des Kindes kann den Untersuch durch die Schulärztin oder den Schularzt oder auf eigene Kosten durch eine andere Ärztin oder einen anderen Arzt durchführen lassen.
-
-<sup>3</sup> Die von der Schulärztin oder vom Schularzt vorgeschlagenen Massnahmen sind für die Betroffenen freiwillig. Nötigenfalls kann der Regierungsrat sie für obligatorisch erklären.
-
-<sup>4</sup> Die Gemeinden tragen die Kosten der Untersuchung der Kinder durch die Schulärztin oder den Schularzt.
-
-<sup>5</sup> In den Kantonsschulen, den Privatschulen sowie den kantonalen Sonderschulen oder Sonderschulheimen sorgt der Kanton für die notwendige schulärztliche Betreuung der vorschulpflichtigen und der schulpflichtigen Kinder.
-
-### 15
-
 #### § 52 <a id="art-52"></a>
+
+Schulzahnpflege
+
+<sup>1</sup> Die Gemeinden sorgen für die regelmässige zahnmedizinische Prophylaxe und Untersuchung sowie für die Möglichkeit der Behandlung aller Kinder in der Kindergartenstufe sowie im primar- und sekundarschulpflichtigen Alter.
 
 <sup>2</sup> Die zahnmedizinische Prophylaxe und der Untersuch sind obligatorisch. Die gesetzliche Vertreterin oder der gesetzliche Vertreter des Kindes kann den Untersuch durch die Schulzahnärztin oder den Schulzahnarzt oder auf eigene Kosten durch eine andere Zahnärztin oder einen andern Zahnarzt durchführen lassen. Die Behandlung ist freiwillig. Sie kann von der Schulzahnärztin beziehungsweise vom Schulzahnarzt oder von einer andern Zahnärztin oder einem andern Zahnarzt durchgeführt werden.
 
@@ -470,13 +453,15 @@ Grundsätze
 
 [^vi_kantonales_krebsregister_und_e_health-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
-## 1. Krebsregister[^1_krebsregister18-1]
+## 1. Krebsregister[^1_krebsregister20-1]
 
-[^1_krebsregister18-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+[^1_krebsregister20-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
 ### § 53a[^art_53a-1] <a id="art-53a"></a>
 
 16
+
+Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqualität.
 
 [^art_53a-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
@@ -505,15 +490,15 @@ Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthäl
 
 17
 
-<sup>2</sup> Zur Sicherung der Qualität der im kantonalen Krebsregister gesammelten Personendaten kann der Betreiber diese mit folgenden nicht anonymisierten Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009<sup>24</sup> abgleichen: a. Name und Vorname, b. Geburtsdatum, c. Adresse, d. Adressmutation (Neuzuzüger und Abmeldungen), e. BFS-Gemeindenummer, f. Geschlecht, g. AHV-Versichertennummer, h. Vitalstatus.
+<sup>2</sup> Zur Sicherung der Qualität der im kantonalen Krebsregister gesammelten Personendaten kann der Betreiber diese mit folgenden nicht anonymisierten Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009<sup>26</sup> abgleichen: a. Name und Vorname, b. Geburtsdatum, c. Adresse, d. Adressmutation (Neuzuzüger und Abmeldungen), e. BFS-Gemeindenummer, f. Geschlecht, g. AHV-Versichertennummer, h. Vitalstatus.
 
 [^art_53d-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
-#### § 53e<sup>25</sup> <a id="art-53e"></a>
+#### § 53e<sup>27</sup> <a id="art-53e"></a>
 
 Datenübermittlung an das kantonale Krebsregister Ärztinnen und Ärzte, Spitalärztinnen und Spitalärzte sowie deren Hilfspersonen, Institute der Pathologie und medizinische Laboratorien, die nach der Bewilligung gemäss Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches berechtigt sind, dem kantonalen Krebsregister nicht anonymisierte Daten weiterzugeben, haben die betroffenen Patientinnen und Patienten vor der Weitergabe der Daten über ihr Recht, die Weitergabe an das kantonale Krebsregister zu untersagen, aufzuklären. Untersagen diese die Weitergabe nicht, dürfen jene die Daten nach § 53d Absatz 1 dem kantonalen Krebsregister weitergeben.
 
-#### § 53f<sup>26</sup> <a id="art-53f"></a>
+#### § 53f<sup>28</sup> <a id="art-53f"></a>
 
 Datenweitergabe und Publikationen
 
@@ -521,15 +506,15 @@ Datenweitergabe und Publikationen
 
 <sup>2</sup> Er hat sicherzustellen, dass in den auf den gesammelten Personendaten basierenden Publikationen keine Identifizierung der betroffenen Personen möglich ist.
 
-<sup>3</sup> Die Weitergabe von anonymisierten Personendaten an öffentliche Statistikstellen und Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 2006<sup>27</sup>.
+<sup>3</sup> Die Weitergabe von anonymisierten Personendaten an öffentliche Statistikstellen und Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 2006<sup>29</sup>.
 
-<sup>24</sup> <sup>SRL Nr. 25</sup>
+<sup>26</sup> <sup>SRL Nr. 25</sup>
 
-<sup>25</sup> <sup>Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).</sup>
+<sup>27</sup> <sup>Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).</sup>
 
-<sup>26</sup> <sup>Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).</sup>
+<sup>28</sup> <sup>Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).</sup>
 
-<sup>27</sup> <sup>SRL Nr. 28a</sup> 18
+<sup>29</sup> <sup>SRL Nr. 28a</sup> 18
 
 #### § 53g[^art_53g-1] <a id="art-53g"></a>
 
@@ -541,9 +526,9 @@ Datensicherheit
 
 [^art_53g-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
-## 2. E-Health-Modellversuche[^2_e_health_modellversuche29-1]
+## 2. E-Health-Modellversuche[^2_e_health_modellversuche31-1]
 
-[^2_e_health_modellversuche29-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+[^2_e_health_modellversuche31-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
 ### 19
 
@@ -625,21 +610,21 @@ Strafbestimmungen Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31
 
 Änderung von Erlassen Folgende Erlasse werden geändert:
 
-a. Gesetz über die Strafprozessordnung vom 3. Juni 1957<sup>38</sup> § 323 wird aufgehoben.
+a. Gesetz über die Strafprozessordnung vom 3. Juni 1957<sup>40</sup> § 323 wird aufgehoben.
 
-b. Erziehungsgesetz vom 28. Oktober 1953<sup>39</sup> § 142 wird aufgehoben.
+b. Erziehungsgesetz vom 28. Oktober 1953<sup>41</sup> § 142 wird aufgehoben.
 
-c. Gesetz über die Volksschulbildung vom 22. März 1999<sup>40</sup> § 9 Absatz 2
+c. Gesetz über die Volksschulbildung vom 22. März 1999<sup>42</sup> § 9 Absatz 2
 
-<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005<sup>41</sup>. Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
+<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005<sup>43</sup>. Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
 
-d. Gesetz über die Gymnasialbildung vom 12. Februar 2001<sup>42</sup> § 7 Absätze 1b und 2
+d. Gesetz über die Gymnasialbildung vom 12. Februar 2001<sup>44</sup> § 7 Absätze 1b und 2
 
 <sup>1</sup> Die folgenden schulischen Dienste stehen den Lernenden bei Bedarf zur Verfügung:
 
 - b. schulärztliche und schulzahnärztliche Dienste (mit Prophylaxe),
 
-<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005<sup>43</sup>. Der Regierungsrat regelt soweit nötig die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
+<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005<sup>45</sup>. Der Regierungsrat regelt soweit nötig die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
 
 ### § 64 <a id="art-64"></a>
 
@@ -649,30 +634,30 @@ d. Gesetz über die Gymnasialbildung vom 12. Februar 2001<sup>42</sup> § 7 Abs�
 
 <sup>2</sup> Ist er nach wie vor bewilligungspflichtig, bleibt die vor dem Inkrafttreten dieses Gesetzes erteilte Bewilligung gültig.
 
-<sup>38</sup> <sup>SRL Nr. 305</sup>
+<sup>40</sup> <sup>SRL Nr. 305</sup>
 
-<sup>39</sup> <sup>SRL Nr. 400</sup>
+<sup>41</sup> <sup>SRL Nr. 400</sup>
 
-<sup>40</sup> <sup>SRL Nr. 400a</sup>
+<sup>42</sup> <sup>SRL Nr. 400a</sup>
 
-<sup>41</sup> <sup>G 2005 445</sup>
+<sup>43</sup> <sup>G 2005 445</sup>
 
-<sup>42</sup> <sup>SRL Nr. 501</sup>
+<sup>44</sup> <sup>SRL Nr. 501</sup>
 
-<sup>43</sup> <sup>G 2005 445</sup> 23
+<sup>45</sup> <sup>G 2005 445</sup> 23
 
 ### § 65 <a id="art-65"></a>
 
 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>44</sup>
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>46</sup>
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.<sup>45</sup>
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.<sup>47</sup>
 
 Luzern, 13. September 2005
 
 Im Namen des Grossen Rates Die Präsidentin: Bernadette Schaller-Kurmann Der Staatsschreiber: Viktor Baumeler
 
-<sup>44</sup> <sup>Der Regierungsrat setzte das Gesundheitsgesetz mit Beschluss vom 13. Dezember 2005 auf den</sup> 1. Januar 2006 in Kraft. Davon ausgenommen sind die §§ 13, 48 Absatz 2, 51, 52, 62 Absatz 1b sowie 63 Unterabsätze b bis d. Diese treten am 1. Januar 2008 in Kraft. Ebenfalls am 1. Januar 2008 tritt die Aufhebung von § 13 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 in Kraft (K 2005 3109).
+<sup>46</sup> <sup>Der Regierungsrat setzte das Gesundheitsgesetz mit Beschluss vom 13. Dezember 2005 auf den</sup> 1. Januar 2006 in Kraft. Davon ausgenommen sind die §§ 13, 48 Absatz 2, 51, 52, 62 Absatz 1b sowie 63 Unterabsätze b bis d. Diese treten am 1. Januar 2008 in Kraft. Ebenfalls am 1. Januar 2008 tritt die Aufhebung von § 13 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 in Kraft (K 2005 3109).
 
-<sup>45</sup> <sup>Die Referendumsfrist lief am 16. November 2005 unbenützt ab (K 2005 2833).</sup>
+<sup>47</sup> <sup>Die Referendumsfrist lief am 16. November 2005 unbenützt ab (K 2005 2833).</sup>
