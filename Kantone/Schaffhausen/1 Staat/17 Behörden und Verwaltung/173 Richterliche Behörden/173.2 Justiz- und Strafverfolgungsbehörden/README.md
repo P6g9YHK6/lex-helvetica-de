@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [173.201](173.201%20Weisung%20des%20Obergerichts%20des%20Kantons%20Schaffhausen%20an%20die%20Friedensrichter%C3%A4mter%20betreffend%20die%20F%C3%BChrung%E2%80%A6.md) | Weisung des Obergerichts des Kantons Schaffhausen an die Friedensrichterämter betreffend die Führung der Geschäftsverzeichnisse und Protokollbücher sowie den Einzug der Friedensrichtergebühren |  | 2000-07-28 | 2000-07-28 |
+| [173.200](173.200%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2011-01-01 | 2011-01-01 |
+| [173.201](173.201%20Verordnung%20%C3%BCber%20die%20Friedensrichterkreise.md) | Verordnung über die Friedensrichterkreise |  | 2000-07-28 | 2011-01-01 |
