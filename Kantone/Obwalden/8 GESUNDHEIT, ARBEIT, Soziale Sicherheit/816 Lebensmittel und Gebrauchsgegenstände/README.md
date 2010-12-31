@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [816.11](816.11%20Vollziehungsverordnung%20zum%20Lebensmittelgesetz.md) | Vollziehungsverordnung zum Lebensmittelgesetz |  | 2004-01-01 | 2011-01-01 ([OW OGS 2010, 076 - ABl 2010, 2319](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/570/pdf_file)) |
-| [816.111](816.111%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelkontrolle.md) | Vereinbarung über den Vollzug der Lebensmittelkontrolle |  | 1998-01-01 | 1998-01-01 |
 | [816.2](816.2%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2009-01-01 ([OW OGS 2008, 083 - ABl 2008, 1790](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1111/pdf_file)) |
 | [816.21](816.21%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2004-01-01 |
 | [816.22](816.22%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtrag%20zum%20Konkordat%20betreffend%20das%20Laboratorium%E2%80%A6%20%28Veterin%C3%A4rdienst%29.md) | Kantonsratsbeschluss über einen Nachtrag zum Konkordat betreffend das Laboratorium der Urkantone (Veterinärdienst) |  | 2003-11-27 | 2003-11-27 |
@@ -20,5 +19,5 @@
 | [816.264](816.264%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Inspektion%20bei%20der%20Milchproduktion%20und%20der%20Milchverarbeitung.md) | Vereinbarung über den Vollzug der Inspektion bei der Milchproduktion und der Milchverarbeitung |  | 2007-01-01 | 2007-01-01 |
 | [816.27](816.27%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Ausführungsbestimmungen zum Konkordat betreffend das Laboratorium der Urkantone |  | 2010-01-01 | 2010-01-01 ([OW OGS 2010, 023 - ABl 2010, 845](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/517/pdf_file)) |
 | [816.271](816.271%20Geb%C3%BChren%20f%C3%BCr%20hoheitliche%20T%C3%A4tigkeiten%20des%20Kantonschemikers%20der%20Urkantone.md) | Gebühren für hoheitliche Tätigkeiten des Kantonschemikers der Urkantone |  | 2005-01-01 | 2011-01-01 ([OW OGS 2010, 067 - ABl 2010, 2163](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/561/pdf_file)) |
-| [816.272](816.272%20Geb%C3%BChren%20f%C3%BCr%20die%20Kunden%20des%20Veterin%C3%A4ramtes%20der%20Urkantone.md) | Gebühren für die Kunden des Veterinäramtes der Urkantone |  | 2009-01-01 | 2009-01-01 |
+| [816.272](816.272%20Geb%C3%BChren%20f%C3%BCr%20die%20Kunden%20des%20Veterin%C3%A4ramtes%20der%20Urkantone.md) | Gebühren für die Kunden des Veterinäramtes der Urkantone |  | 2009-01-01 | 2011-01-01 |
 | [816.273](816.273%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20nebenamtlichen%20Mitarbeiter%20des%20Veterin%C3%A4ramtes%20der%20Urkantone.md) | Entschädigungen für die nebenamtlichen Mitarbeiter des Veterinäramtes der Urkantone |  | 2007-11-01 | 2011-01-01 ([OW OGS 2010, 067 - ABl 2010, 2163](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/561/pdf_file)) |
