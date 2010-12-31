@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [410.11](410.11%20Bildungsverordnung%20%28BiV%29.md) | Bildungsverordnung | BiV | 2006-08-01 | 2009-01-01 |
 | [410.12](410.12%20Verordnung%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20der%20Lehrpersonen%20%28Lehrpersonenverordnung%29.md) | Verordnung über das Anstellungsverhältnis der Lehrpersonen | Lehrpersonenverordnung | 2008-08-01 | 2009-01-01 |
 | [410.131](410.131%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Schuldienste.md) | Ausführungsbestimmungen über die Schuldienste |  | 2010-01-01 | 2010-01-01 ([OW OGS 2009, 060 - ABl 2009, 2209](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1213/pdf_file)) |
+| [410.133](410.133%20Ausf%C3%BChrungsbestimmungen%20zur%20Verordnung%20%C3%BCber%20Leistungsangebote%20in%20den%20Bereichen%20Sozialp%C3%A4dagogik%E2%80%A6.md) | Ausführungsbestimmungen zur Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung |  | 2011-01-01 | 2011-01-01 ([OW OGS 2010, 082 - ABl 2010, 2367](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/576/pdf_file)) |
 | [410.2](410.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 ([OW OGS 1971, 099 - LB XII, 280](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3209/pdf_file)) |
 | [410.21](410.21%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über die Schulkoordination |  | 1971-01-22 | 1971-01-22 |
 | [410.3](410.3%20Regionales%20Schulabkommen%20Innerschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Innerschweiz | RSZ | 2003-08-01 | 2003-08-01 |
