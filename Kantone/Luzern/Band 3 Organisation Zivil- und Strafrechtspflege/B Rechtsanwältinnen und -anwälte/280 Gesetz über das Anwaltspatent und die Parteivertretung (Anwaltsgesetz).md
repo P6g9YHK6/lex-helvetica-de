@@ -2,9 +2,9 @@
 canton: "LU"
 nr: "280"
 title: "Gesetz über das Anwaltspatent und die Parteivertretung"
-short: "Anwaltsgesetz, AnwG"
+short: "Anwaltsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/280"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2002-03-04"
 in_force_since: "2002-06-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 280 Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) 
 
-## vom 4. März 2002 * (Stand 1. August 2008)
+## vom 4. März 2002 * (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 18. September 2001[^vom_4_märz_2002_stand_1_august_2008-1],[^vom_4_märz_2002_stand_1_august_2008-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 18. September 2001[^vom_4_märz_2002_stand_1_januar_2011-1],[^vom_4_märz_2002_stand_1_januar_2011-2]
 
 beschliesst:
 
-[^vom_4_märz_2002_stand_1_august_2008-1]: GR 2002 272
-[^vom_4_märz_2002_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_4_märz_2002_stand_1_januar_2011-1]: GR 2002 272
+[^vom_4_märz_2002_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Anwaltspatent
 
@@ -40,7 +40,7 @@ Erteilung des Anwaltspatents Das Anwaltspatent wird Bewerberinnen und Bewerbern 
 
 <sup>1</sup> Bewerberinnen und Bewerber, welche die Voraussetzungen der Artikel 7 Absatz 1a und 8 Absatz 1a–c BGFA erfüllen, haben vor der Zulassung zur Anwaltsprüfung ein Anwaltspraktikum von mindestens einem Jahr zu absolvieren. 2
 
-<sup>2</sup> Das Obergericht bestimmt, welche Dienststellen und Gerichte neben den im kantonalen Anwaltsregister eingetragenen Anwältinnen und Anwälte Anwaltspraktikantinnen und - praktikanten ausbilden dürfen. Wer Anwaltspraktikantinnen oder -praktikanten beschäftigt, übernimmt die Verpflichtung, sie in die berufliche Tätigkeit einzuführen.
+<sup>2</sup> Das Obergericht bestimmt, welche Dienststellen und Gerichte neben den im kantonalen Anwaltsregister eingetragenen Anwältinnen und Anwälte Anwaltspraktikantinnen und -praktikanten ausbilden dürfen. Wer Anwaltspraktikantinnen oder -praktikanten beschäftigt, übernimmt die Verpflichtung, sie in die berufliche Tätigkeit einzuführen.
 
 <sup>3</sup> Anwaltspraktikantinnen und -praktikanten, welche bei Anwältinnen und Anwälten tätig sind, können deren Klientschaft vor den in § 6 genannten Behörden vertreten. Sie unterstehen der Aufsicht der Aufsichtsbehörde über die Anwältinnen und Anwälte.
 
@@ -70,9 +70,11 @@ Erteilung des Anwaltspatents Das Anwaltspatent wird Bewerberinnen und Bewerbern 
 
 ## II. Parteivertretung
 
-### § 6 <a id="art-6"></a>
+### § 6[^art_6-1] <a id="art-6"></a>
 
-Zulassung Soweit die Rechtsordnung nichts anderes vorsieht, ist zur Parteivertretung vor den Gerichtsbehörden, den Strafverfolgungs- und Anklagebehörden sowie den Aufsichtsbehörden über Schuldbetreibung und Konkurs nur zugelassen, wer im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach dem BGFA geniesst.
+Zulassung Soweit die Rechtsordnung nichts anderes vorsieht, ist zur Parteivertretung vor den Gerichtsbehörden, den Strafverfolgungsbehörden sowie den Aufsichtsbehörden über Schuldbetreibung und Konkurs nur zugelassen, wer im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach dem BGFA geniesst.
+
+[^art_6-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ### § 7 Anwaltsregister und öffentliche Liste <a id="art-7"></a>
 
@@ -84,21 +86,29 @@ Zulassung Soweit die Rechtsordnung nichts anderes vorsieht, ist zur Parteivertre
 
 [^art_7-1]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+### § 7a[^art_7a-1] Amtliche Verteidigung <a id="art-7a"></a>
+
+<sup>1</sup> Der Regierungsrat wählt aus den zugelassenen Anwältinnen und Anwälten mehrere amtliche Verteidigerinnen und Verteidiger.
+
+<sup>2</sup> Die amtlichen Verteidigerinnen und Verteidiger werden auf vier Jahre gewählt. Die Neuwahlen finden im gleichen Jahr wie die Neuwahlen der erstinstanzlichen Richterinnen und Richter statt.
+
+[^art_7a-1]: Eingefügt durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+
 ## III. Aufsichts- und Disziplinarwesen
 
 ### § 8 Aufsicht <a id="art-8"></a>
 
 <sup>1</sup> Die Anwältinnen und Anwälte unterstehen der Aufsicht der Aufsichtsbehörde über die Anwältinnen und Anwälte.
 
-<sup>2</sup> Auf die nicht zur Parteivertretung zugelassenen Anwältinnen und Anwälte sind als kantonales Recht Artikel 12 BGFA über die Berufsregeln, Artikel 13 BGFA über das Berufsgeheimnis sowie die Artikel 14–20 BGFA über das Disziplinarwesen sinngemäss anwendbar.
+<sup>2</sup> Auf die nicht zur Parteivertretung zugelassenen Anwältinnen und Anwälte sind als kantonales Recht Artikel 12 BGFA über die Berufsregeln, Artikel 13 BGFA über das 4
+
+Berufsgeheimnis sowie die Artikel 14–20 BGFA über das Disziplinarwesen sinngemäss anwendbar.
 
 ### § 9 Aufsichtsbehörde <a id="art-9"></a>
 
 <sup>1</sup> Aufsichtsbehörde ist eine vom Obergericht für eine Amtsdauer von vier Jahren gewählte Kommission. Sie besteht aus fünf Mitgliedern, darunter wenigstens zwei Anwältinnen oder Anwälte und je ein Mitglied des Obergerichts und des Verwaltungsgerichts, sowie Ersatzmitgliedern. Den Vorsitz führt ein vom Obergericht bezeichnetes Mitglied.
 
-<sup>2</sup> Als Mitglieder der Aufsichtsbehörde können Anwältinnen und Anwälte nur gewählt werden, wenn sie im kantonalen Anwaltsregister eingetragen sind. Dem Luzernischen 4
-
-Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorschlagsrecht zu.
+<sup>2</sup> Als Mitglieder der Aufsichtsbehörde können Anwältinnen und Anwälte nur gewählt werden, wenn sie im kantonalen Anwaltsregister eingetragen sind. Dem Luzernischen Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorschlagsrecht zu.
 
 <sup>3</sup> Das Obergericht bezeichnet aus der Mitte seiner Gerichtsschreiberinnen und Gerichtsschreiber die Aktuarin oder den Aktuar der Aufsichtsbehörde.
 
@@ -122,11 +132,11 @@ Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorsch
 
 <sup>2</sup> Zur Beschwerde ist berechtigt, wer durch das berufliche Verhalten einer Anwältin oder eines Anwalts betroffen ist.
 
-<sup>3</sup> Behörden sind zur Anzeige verpflichtet, wenn sie von Vorfällen Kenntnis erhalten, welche die Berufsregeln verletzen könnten.
+<sup>3</sup> Behörden sind zur Anzeige verpflichtet, wenn sie von Vorfällen Kenntnis erhalten, welche die Berufsregeln verletzen könnten. 5
 
 <sup>4</sup> Wer sich auf eine blosse Anzeige beschränkt, ist am Verfahren nicht als Partei beteiligt. Auf Verlangen kann ihm oder ihr mitgeteilt werden, wie das Verfahren erledigt wurde.
 
-<sup>5</sup> Das Verfahren richtet sich nach den Artikeln 15 ff. BGFA. Im Übrigen gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege. 5
+<sup>5</sup> Das Verfahren richtet sich nach den Artikeln 15 ff. BGFA. Im Übrigen gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 
 ## IV. Rechtsschutz
 
@@ -136,22 +146,13 @@ Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorsch
 
 <sup>2</sup> Soweit das Bundesrecht keine besonderen Vorschriften enthält, richtet sich das Verfahren nach den Bestimmungen über die Verwaltungsgerichtsbeschwerde des Gesetzes über die Verwaltungsrechtspflege (§§ 148 ff.).
 
-## V. Kosten
+## ...[^10-1]
 
-### § 14 Kostenbemessung <a id="art-14"></a>
+[^10-1]: Der Zwischentitel «V. Kosten» wurde aufgehoben durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-<sup>1</sup> Die Behörden erheben Kosten für die Amtshandlungen, die sie aufgrund dieses Gesetzes vornehmen. Die Kosten bestehen aus den Gebühren für die amtliche Tätigkeit, allfälligen Beweiskosten und anderen Barauslagen.
+### §§ 14 und 15[^art_14-1] <a id="art-14"></a> <a id="art-15"></a>
 
-<sup>2</sup> Das Obergericht legt die Höhe der Gebühren für die einzelnen Amtshandlungen in der Kostenverordnung fest.
-
-### § 15 Kostentragung <a id="art-15"></a>
-
-<sup>1</sup> Wer Anlass zu einem Verfahren gibt, trägt in der Regel die Kosten.
-
-<sup>2</sup> In Disziplinarverfahren finden die Bestimmungen des Gesetzes über die Strafprozessordnung[^art_15-1] über die Kostentragung (§§ 270 ff.) und des Gerichtskostengesetzes[^art_15-2]  sinngemäss Anwendung.
-
-[^art_15-1]: SRL Nr. 305
-[^art_15-2]: SRL Nr. 264
+[^art_14-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ## VI. Weitere Vorschriften
 
@@ -215,7 +216,7 @@ a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_22-2] , b. Ges
 
 <sup>2</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Disziplinarverfahren werden nach dem bisherigen Recht behandelt. Sofern für Betroffene die Bestimmungen dieses Gesetzes günstiger sind, sind diese anwendbar.
 
-<sup>3</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes vor der Aufsichtsbehörde als Schiedsgericht oder dem Obergericht als Rechtsmittelinstanz hängigen zivilrechtlichen Streitigkeiten zwischen Anwältinnen und Anwälten und ihren Auftraggeberinnen und - gebern werden nach bisherigem Recht zu Ende geführt.
+<sup>3</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes vor der Aufsichtsbehörde als Schiedsgericht oder dem Obergericht als Rechtsmittelinstanz hängigen zivilrechtlichen Streitigkeiten zwischen Anwältinnen und Anwälten und ihren Auftraggeberinnen und -gebern werden nach bisherigem Recht zu Ende geführt.
 
 <sup>4</sup> Die im Zeitpunkt des Inkrafttretens mit Geschäftsadresse im Kanton Luzern zur Berufsausübung zugelassenen Anwältinnen und Anwälte werden in einem vereinfachten Verfahren kostenlos in das Register aufgenommen. 8
 
