@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2009-02-08"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 150 Gemeindegesetz 
 
-## vom 4. Mai 2004* (Stand 8. Februar 2009)
+## vom 4. Mai 2004* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003[^vom_4_mai_2004_stand_8_februar_2009-1],[^vom_4_mai_2004_stand_8_februar_2009-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003[^vom_4_mai_2004_stand_1_januar_2011-1],[^vom_4_mai_2004_stand_1_januar_2011-2]
 
 beschliesst:
 
-[^vom_4_mai_2004_stand_8_februar_2009-1]: GR 2004 403
-[^vom_4_mai_2004_stand_8_februar_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_4_mai_2004_stand_1_januar_2011-1]: GR 2004 403
+[^vom_4_mai_2004_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -149,9 +149,7 @@ c. Gemeinde mit Gemeindeparlament
 
 <sup>1</sup> Den Stimmberechtigten müssen folgende Befugnisse vorbehalten bleiben: a. Wahl des Gemeinderates und des Gemeindeparlaments, b. Beschluss der Gemeindeordnung, c. Beschluss über Veränderungen im Gemeindebestand und im Gemeindegebiet.
 
-<sup>2</sup> Folgende Geschäfte unterstehen mindestens dem fakultativen Referendum: a. Beschluss von Reglementen und Genehmigungen gemäss § 10 Unterabsatz b Ziffer 3, b. Beschlüsse über den Voranschlag, den Steuerfuss und die für die Deckung des Finanzbedarfs notwendige Mittelaufnahme, c. Beschlüsse über Nachtrags-, Sonder- und Zusatzkredite, sofern deren Wert die Limiten gemäss den §§ 83–85 oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt, 6
-
-d. Genehmigung folgender Finanzgeschäfte, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt:
+<sup>2</sup> Folgende Geschäfte unterstehen mindestens dem fakultativen Referendum: a. Beschluss von Reglementen und Genehmigungen gemäss § 10 Unterabsatz b Ziffer 3, b. Beschlüsse über den Voranschlag, den Steuerfuss und die für die Deckung des Finanzbedarfs notwendige Mittelaufnahme, c. Beschlüsse über Nachtrags-, Sonder- und Zusatzkredite, sofern deren Wert die Limiten gemäss den §§ 83–85 oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt, d. Genehmigung folgender Finanzgeschäfte, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt: 6
 
 - Erwerb, Veräusserung und Belastung von Grundstücken,
 - Leistung von Eventualverpflichtungen,
@@ -176,11 +174,11 @@ d. Genehmigung folgender Finanzgeschäfte, sofern der Wert den Ertrag einer Zehn
 
 <sup>3</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Organisation des Gemeinderates und legt insbesondere fest: a. die Aufgaben der einzelnen Ämter des Gemeinderates, b. die Geschäfte oder Geschäftsbereiche, für die der Gemeinderat einzelnen Mitgliedern, Ausschüssen des Gemeinderates oder Verwaltungseinheiten der Gemeindeverwaltung selbständige Entscheidungsbefugnisse übertragen kann, c. die Amtsträgerinnen und Amtsträger, die berechtigt sind, in dringenden Fällen die erforderlichen Anordnungen zu erlassen; diese haben dem Gemeinderat umgehend Bericht zu erstatten.
 
-<sup>4</sup> Die Sitzungen des Gemeinderates sind nicht öffentlich. 7
+<sup>4</sup> Die Sitzungen des Gemeinderates sind nicht öffentlich.
 
 #### § 16 Wahl <a id="art-16"></a>
 
-<sup>1</sup> Die Stimmberechtigten wählen den Gemeinderat nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre. Der neu gewählte Gemeinderat tritt sein Amt am 1. September nach der Wahl an. Vorbehalten bleibt § 63.
+<sup>1</sup> Die Stimmberechtigten wählen den Gemeinderat nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre. Der neu gewählte Gemeinderat tritt sein Amt am 1. September nach der Wahl an. Vorbehalten bleibt § 63. 7
 
 <sup>2</sup> Die Gemeinde kann in der Gemeindeordnung eine Amtszeitbeschränkung und das Verhältniswahlverfahren vorsehen.
 
@@ -216,7 +214,7 @@ Finanz- und Aufgabenplan Der Gemeinderat erstellt jährlich einen Finanz- und Au
 
 <sup>2</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Mitgliederzahl der Schulpflege.
 
-[^art_21-1]: SRL Nr. 400a
+[^art_21-1]: SRL Nr. 400a 
 
 #### § 22 Wahl <a id="art-22"></a>
 
@@ -300,7 +298,7 @@ b. Gemeindeschreiber oder -schreiberin
 
 <sup>2</sup> Als Gemeindeschreiber oder -schreiberin ist wählbar, wer das Fähigkeitszeugnis als Gemeindeschreiber oder -schreiberin des Kantons Luzern erworben oder eine vergleichbare Ausbildung abgeschlossen hat.
 
-<sup>3</sup> Der Regierungsrat regelt das Nähere zur Ausbildung als Gemeindeschreiber oder -schreiberin und zur Erteilung des Fähigkeitszeugnisses.
+<sup>3</sup> Der Regierungsrat regelt das Nähere zur Ausbildung als Gemeindeschreiber oder - schreiberin und zur Erteilung des Fähigkeitszeugnisses.
 
 c. Gemeindearchiv
 
@@ -406,9 +404,9 @@ Erstreckung der Fristen Ist es dem Gemeinderat nicht möglich, eine Gemeindeinit
 
 ### § 43 <a id="art-43"></a>
 
-Vorgehen in Gemeinden mit Gemeindeparlament In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976[^art_43-1] . 15
+Vorgehen in Gemeinden mit Gemeindeparlament In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Kantonsratsgesetzes vom 28. Juni 1976[^art_43-1] . 15
 
-[^art_43-1]: SRL Nr. 30
+[^art_43-1]: SRL Nr. 30. Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt. 
 
 ## IV. Übertragung von Aufgaben, Zusammenarbeit
 
@@ -562,9 +560,11 @@ Einleitung des Verfahrens Die Stimmberechtigten oder die Gemeinderäte der betei
 
 <sup>1</sup> Die Amtsdauer der Gemeindeorgane endet mit der Vereinigung oder der Teilung der Gemeinden.
 
-<sup>2</sup> Die Stimmberechtigten können frühestens mit der Zustimmung zur Vereinigung oder Teilung der Gemeinden die Amtsdauer der von ihnen gewählten Organe bis zum Zeitpunkt der Vereinigung oder Teilung verlängern. Über eine Verlängerung der Amtsdauer des Gemeinderates, des Friedensrichters oder der Friedensrichterin und eines allfälligen Gemeindeparlaments ist bis spätestens 30. Juni des Vorwahljahres zu beschliessen.
+<sup>2</sup> Die Stimmberechtigten können frühestens mit der Zustimmung zur Vereinigung oder Teilung der Gemeinden die Amtsdauer der von ihnen gewählten Organe bis zum Zeitpunkt der Vereinigung oder Teilung verlängern. Über eine Verlängerung der Amtsdauer des Gemeinderates und eines allfälligen Gemeindeparlaments ist bis spätestens 30. Juni des Vorwahljahres zu beschliessen.[^art_63-1]
 
 <sup>3</sup> Soweit der Gemeinderat für die Wahl von Organen zuständig ist, kann er deren Amtsdauer bis zum Zeitpunkt der Vereinigung oder Teilung verlängern. 21
+
+[^art_63-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 #### § 64 Wahl der neuen Gemeindeorgane <a id="art-64"></a>
 
@@ -954,9 +954,9 @@ Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin
 
 <sup>2</sup> Kommt eine Gemeinde dieser Verpflichtung nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen und Regelungen. Der Gemeinderat ist vor entsprechenden Anordnungen anzuhören. Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist unzulässig.
 
-<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962[^art_110-1] . Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschul- 35
+<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962[^art_110-1] . Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung 35
 
-bildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
+gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
 
 [^art_110-1]: G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 

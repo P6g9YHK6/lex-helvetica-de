@@ -3,7 +3,7 @@ canton: "LU"
 nr: "7"
 title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 link: "https://srl.lu.ch/app/de/texts_of_law/7"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2009-09-14"
 in_force_since: "2005-05-01"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Nr. 7 Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer 
 
-## vom 14. September 2009* (Stand 1. Januar 2010)
+## vom 14. September 2009* (Stand 1. Januar 2011)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -46,11 +46,13 @@ Amt für Migration Das Amt für Migration erfüllt als kantonale Ausländer- und
 
 [^art_3-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 3, 9, 12 und 21 der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
-### § 4 Richterliche Behörde <a id="art-4"></a>
+### § 4[^art_4-1] Richterliche Behörde <a id="art-4"></a>
 
-<sup>1</sup> Kantonale richterliche Behörde bei Zwangsmassnahmen gemäss den Artikeln 73 ff. AuG ist ein Einzelrichter oder eine Einzelrichterin des Verwaltungsgerichtes.
+<sup>1</sup> Richterliche Behörden bei Zwangsmassnahmen nach den Artikeln 73 und 75–78 AuG sind der Einzelrichter oder die Einzelrichterin des Zwangsmassnahmengerichtes, bei Zwangsmassnahmen nach Artikel 74 AuG der Einzelrichter oder die Einzelrichterin des Verwaltungsgerichtes.
 
-<sup>2</sup> Diese ist auch für die Anordnung der Durchsuchung von Wohnungen und Räumen nach einem erstinstanzlichen Entscheid zuständig (Art. 70 Abs. 2 AuG).
+<sup>2</sup> Der Einzelrichter oder die Einzelrichterin des Verwaltungsgerichtes ist für die Anordnung der Durchsuchung von Wohnungen und Räumen nach einem erstinstanzlichen Entscheid zuständig (Art. 70 Abs. 2 AuG).
+
+[^art_4-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ## III. Integration
 
@@ -64,19 +66,19 @@ Amt für Migration Das Amt für Migration erfüllt als kantonale Ausländer- und
 
 ### § 6 <a id="art-6"></a>
 
-Information Kanton und Gemeinden sorgen für eine angemessene Information der ausländischen und der inländischen Bevölkerung gemäss Artikel 56 AuG und im Rahmen des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts.[^art_6-1]
+Information Kanton und Gemeinden sorgen für eine angemessene Information der ausländischen und der inländischen Bevölkerung gemäss Artikel 56 AuG und im Rahmen des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts.[^art_6-1] 3
 
-[^art_6-1]: Dieses Gesetz trat nicht in Kraft; vgl. Fussnote 4.
+[^art_6-1]: Dieses Gesetz trat nicht in Kraft; vgl. Fussnote 5.
 
 ### § 7 <a id="art-7"></a>
 
-Integrationsförderung Kanton und Gemeinden fördern die Integration der Ausländerinnen und Ausländer gemäss Artikel 53 AuG und im Rahmen des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts.[^art_7-1] 3
+Integrationsförderung Kanton und Gemeinden fördern die Integration der Ausländerinnen und Ausländer gemäss Artikel 53 AuG und im Rahmen des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts.[^art_7-1]
 
-[^art_7-1]: Dieses Gesetz trat nicht in Kraft; vgl. Fussnote 4.
+[^art_7-1]: Dieses Gesetz trat nicht in Kraft; vgl. Fussnote 5.
 
 ### § 8 <a id="art-8"></a>
 
-Integrationsverpflichtung Ausländerinnen und Ausländer sind verpflichtet, sich die für die Arbeit und Bildung sowie für Kontakte mit Gesellschaft und Behörden notwendigen Deutschkenntnisse anzueignen und sich mit den gesellschaftlichen Verhältnissen und Lebensbedingungen in der Schweiz vertraut zu machen. Die Einzelheiten werden in der Integrationsvereinbarung geregelt werden.
+Integrationsverpflichtung Ausländerinnen und Ausländer sind verpflichtet, sich die für die Arbeit und Bildung so- wie für Kontakte mit Gesellschaft und Behörden notwendigen Deutschkenntnisse anzueignen und sich mit den gesellschaftlichen Verhältnissen und Lebensbedingungen in der Schweiz vertraut zu machen. Die Einzelheiten werden in der Integrationsvereinbarung geregelt werden.
 
 ## IV. Zwangsmassnahmen
 
@@ -88,11 +90,11 @@ Integrationsverpflichtung Ausländerinnen und Ausländer sind verpflichtet, sich
 
 <sup>2</sup> Das Amt für Migration hat die inhaftierte Person, sofern erforderlich unter Beizug einer Übersetzerin oder eines Übersetzers, a. über den Haftgrund zu orientieren, b. zum Haftgrund anzuhören, c. über die ihr zustehenden Rechte aufzuklären, insbesondere über die Bedingungen der unentgeltlichen Verbeiständung und über die Befugnis, einen Rechtsbeistand beizuziehen, d. über die richterliche Haftüberprüfung zu informieren, e. zu fragen, welche Person oder Organisation in der Schweiz über die Inhaftierung benachrichtigt werden soll, f. über die persönlichen und familiären Verhältnisse zu befragen, g. über die Art, die Dauer und den Ort des Haftvollzugs zu orientieren.
 
-<sup>3</sup> Das Amt für Migration führt über die Orientierung und Befragung ein Protokoll und erlässt die Haftverfügung. Das Protokoll wird der inhaftierten Person, sofern erforderlich, durch den Übersetzer oder die Übersetzerin übersetzt.
+<sup>3</sup> Das Amt für Migration führt über die Orientierung und Befragung ein Protokoll und erlässt die Haftverfügung. Das Protokoll wird der inhaftierten Person, sofern erforderlich, durch den Übersetzer oder die Übersetzerin übersetzt. 4
 
 <sup>4</sup> Das Amt für Migration benachrichtigt die vom Inhaftierten bezeichnete Person oder Organisation.
 
-<sup>5</sup> Es informiert die inhaftierte Person über Rechte und Pflichten im Verfahren und im Haftvollzug. Sofern erforderlich zieht es dafür einen Übersetzer oder eine Übersetzerin bei. 4
+<sup>5</sup> Es informiert die inhaftierte Person über Rechte und Pflichten im Verfahren und im Haftvollzug. Sofern erforderlich zieht es dafür einen Übersetzer oder eine Übersetzerin bei.
 
 #### § 10 <a id="art-10"></a>
 
@@ -124,13 +126,13 @@ Mündliche Verhandlung Die inhaftierte Person und ein Vertreter oder eine Vertre
 
 <sup>3</sup> Der Entscheid wird in der Regel mündlich eröffnet und nachträglich schriftlich und begründet zugestellt.
 
-<sup>4</sup> Im Entscheid wird auf das Recht, ein Haftentlassungsgesuch zu stellen, aufmerksam gemacht.
+<sup>4</sup> Im Entscheid wird auf das Recht, ein Haftentlassungsgesuch zu stellen, aufmerksam gemacht. 5
 
 #### § 15 Haftverlängerung oder -umwandlung <a id="art-15"></a>
 
 <sup>1</sup> Beabsichtigt das Amt für Migration, die Haft zu verlängern oder in eine andere Haftart umzuwandeln, hört es die inhaftierte Person an und erstellt ein Protokoll analog § 9. Der Antrag auf Bestätigung der Haftverlängerung oder -umwandlung ist samt Anhörungsprotokoll spätestens 96 Stunden vor Ablauf der bereits bewilligten Haft bei der richterlichen Behörde einzureichen.
 
-<sup>2</sup> Die §§ 11–14 sind sinngemäss anwendbar. 5
+<sup>2</sup> Die §§ 11–14 sind sinngemäss anwendbar.
 
 #### § 16 Haftvollzug <a id="art-16"></a>
 
@@ -154,13 +156,13 @@ Mündliche Verhandlung Die inhaftierte Person und ein Vertreter oder eine Vertre
 
 <sup>3</sup> Im Übrigen finden die §§ 11–14 sinngemäss Anwendung.
 
-<sup>4</sup> Wird das Haftentlassungsgesuch abgewiesen, ist die inhaftierte Person auf die Möglichkeit eines weiteren Haftentlassungsgesuches aufmerksam zu machen.
+<sup>4</sup> Wird das Haftentlassungsgesuch abgewiesen, ist die inhaftierte Person auf die Möglichkeit eines weiteren Haftentlassungsgesuches aufmerksam zu machen. 6
 
 ### 2. Ein- und Ausgrenzung
 
 #### § 18 Verfahren <a id="art-18"></a>
 
-<sup>1</sup> Das Amt für Migration kann Ausländerinnen und Ausländern das Verlassen eines zugewiesenen Gebietes oder das Betreten eines bestimmten Gebietes verbieten. Die betroffene Person ist vorgängig anzuhören. Die Bestimmungen von § 9 sind sinngemäss anzuwenden. 6
+<sup>1</sup> Das Amt für Migration kann Ausländerinnen und Ausländern das Verlassen eines zugewiesenen Gebietes oder das Betreten eines bestimmten Gebietes verbieten. Die betroffene Person ist vorgängig anzuhören. Die Bestimmungen von § 9 sind sinngemäss anzuwenden.
 
 <sup>2</sup> Eine Beschwerde gegen diese Verfügung ist innert 30 Tagen seit Zustellung beim Amt für Migration einzureichen.
 
@@ -186,11 +188,10 @@ Durchsuchung von Personen und Sachen Das Amt für Migration ordnet die Durchsuch
 
 <sup>2</sup> Die Luzerner Polizei nimmt die Durchsuchung vor.
 
-<sup>3</sup> Die Vorschriften der §§ 120–122 des Gesetzes über die Strafprozessordnung vom sind sinngemäss anwendbar.
+<sup>3</sup> Die Vorschriften der Artikel 241–245 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^art_21-1] sind sinngemäss anwendbar.[^art_21-2] 7
 
-<sup>3.</sup> Juni 1957[^art_21-1] 7
-
-[^art_21-1]: SRL Nr. 305
+[^art_21-1]: SR 312.0 
+[^art_21-2]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ### 4. Ergänzende Verfahrens- und Strafbestimmungen
 
@@ -208,32 +209,37 @@ Strafbestimmung Widerhandlungen nach den Artikeln 115 ff. AuG werden durch die S
 
 Verfahren Soweit das Bundesrecht und dieses Gesetz nichts Abweichendes regeln, richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege.
 
-### § 25 <a id="art-25"></a>
+### § 25[^art_25-1] Rechtsmittel <a id="art-25"></a>
 
-Rechtsmittel Verfügungen des Amtes für Migration können, mit Ausnahme der Verfügungen betreffend Zwangsmassnahmen gemäss den Artikeln 73 ff. AuG, mit Verwaltungsbeschwerde beim Justiz- und Sicherheitsdepartement angefochten werden. Gegen den Beschwerdeentscheid ist die Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht zulässig.
+<sup>1</sup> Das Zwangsmassnahmengericht überprüft die Rechtmässigkeit und die Angemessenheit einer kurzfristigen Festhaltung nach Artikel 73 AuG, einer Vorbereitungshaft nach Artikel 75 AuG, einer Ausschaffungshaft nach den Artikeln 76 und 77 AuG und einer Durchsetzungshaft nach Artikel 78 AuG.
+
+<sup>2</sup> Gegen Verfügungen des Amtes für Migration zur Ein- oder Ausgrenzung nach Artikel 74 AuG sowie gegen die Entscheide des Zwangsmassnahmengerichtes ist die Beschwerde an den Einzelrichter oder die Einzelrichterin des Verwaltungsgerichtes zulässig.
+
+<sup>3</sup> Die übrigen Verfügungen des Amtes für Migration können mit Verwaltungsbeschwerde beim Justiz- und Sicherheitsdepartement angefochten werden. Gegen den Beschwerdeentscheid ist die Verwaltungsgerichtsbeschwerde zulässig.
+
+[^art_25-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ### § 26 <a id="art-26"></a>
 
-Aufsicht Die Aufsicht auf dem Gebiet des Ausländerrechts ist Sache des Justiz- und Sicherheitsdepartementes.
+Aufsicht Die Aufsicht auf dem Gebiet des Ausländerrechts ist Sache des Justiz- und Sicherheitsdepartementes. 8
 
 ### § 27 Vollzug <a id="art-27"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
 
-<sup>2</sup> Er setzt im Rahmen der bundesrechtlichen Vorschriften die Gebühren fest. 8
+<sup>2</sup> Er setzt im Rahmen der bundesrechtlichen Vorschriften die Gebühren fest.
 
 ## VI. Schlussbestimmungen
 
 ### § 28 <a id="art-28"></a>
 
-Änderung von Erlassen Die folgenden Erlasse werden gemäss Anhang[^art_28-1]  geändert: a. Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948[^art_28-2] , b. Gesetz über die Kantonspolizei vom 27. Januar 1998[^art_28-3] , c. Steuergesetz vom 22. November 1999[^art_28-4] , d. Gastgewerbegesetz vom 15. September 1997[^art_28-5] , e. Registergesetz vom 25. Mai 2009[^art_28-6] .
+Änderung von Erlassen Die folgenden Erlasse werden gemäss Anhang geändert: a. Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948[^art_28-1] , b. Gesetz über die Kantonspolizei vom 27. Januar 1998[^art_28-2] , c. Steuergesetz vom 22. November 1999[^art_28-3] , d. Gastgewerbegesetz vom 15. September 1997[^art_28-4] , e. Registergesetz vom 25. Mai 2009[^art_28-5] .
 
-[^art_28-1]: Die Erlassänderungen, die der Kantonsrat am 14. September 2009 zusammen mit dem Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer beschlossen hat, bilden gemäss § 28 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Dezember 2009 in der Gesetzessammlung veröffentlicht wurde (G 2009 357). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.  
-[^art_28-2]: SRL Nr. 5
-[^art_28-3]: SRL Nr. 350
-[^art_28-4]: SRL Nr. 620
-[^art_28-5]: SRL Nr. 980
-[^art_28-6]: SRL Nr. 25
+[^art_28-1]: SRL Nr. 5
+[^art_28-2]: SRL Nr. 350
+[^art_28-3]: SRL Nr. 620
+[^art_28-4]: SRL Nr. 980
+[^art_28-5]: SRL Nr. 25
 
 ### § 29 <a id="art-29"></a>
 
