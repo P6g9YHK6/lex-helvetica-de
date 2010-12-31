@@ -3,7 +3,7 @@ canton: "LU"
 nr: "687"
 title: "Verordnung über den Gebührenbezug der Gemeinden"
 link: "https://srl.lu.ch/app/de/texts_of_law/687"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2010-11-23"
 in_force_since: "2005-01-01"
@@ -12,171 +12,182 @@ source_format: "pdf"
 
 # Nr. 687 Verordnung über den Gebührenbezug der Gemeinden 
 
-## vom 16. Dezember 2003* (Stand 1. August 2008)
+## vom 23. November 2010* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_16_dezember_2003_stand_1_august_2008-1] und § 194 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_16_dezember_2003_stand_1_august_2008-2] , auf Antrag des Finanzdepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_23_november_2010_stand_1_januar_2011-1] und § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_23_november_2010_stand_1_januar_2011-2], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_16_dezember_2003_stand_1_august_2008-1]: SRL Nr. 680
-[^vom_16_dezember_2003_stand_1_august_2008-2]: SRL Nr. 40
+[^vom_23_november_2010_stand_1_januar_2011-1]: SRL Nr. 680
+[^vom_23_november_2010_stand_1_januar_2011-2]: SRL Nr. 40
 
 ## I. Allgemeine Bestimmungen
 
-### § 1[^art_1-1] <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
-Inhalt Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Einwohner-, Korporations- und Kirchgemeinden. Sonderregelungen bleiben vorbehalten.
-
-[^art_1-1]: Fassung gemäss Änderung vom 19. August 2008, in Kraft seit dem 1. August 2008 (G 2008 356).
+Inhalt Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Einwohner-, der Korporations- und der Kirchgemeinden. Sonderregelungen bleiben vorbehalten.
 
 ### § 2 <a id="art-2"></a>
 
-Bezugsberechtigung Die Berechtigung zum Bezug von Gebühren steht den Gemeinden zu. Alle Gebühren und der Ersatz von Auslagen fallen in die Gemeindekasse. 2
+Bezugsberechtigung Die Berechtigung zum Bezug von Gebühren steht den Gemeinden zu. Alle Gebühren und der Ersatz von Auslagen fallen in die Gemeindekasse.
+
+### § 3 <a id="art-3"></a>
+
+Gebühr nach Zeitaufwand Bemisst sich die Gebühr nach dem Zeitaufwand, kommt grundsätzlich ein Stundenansatz von 60 bis 175 Franken zur Anwendung. Dieser ist von der Qualifikation und der Erfahrung der eingesetzten Mitarbeiterinnen und Mitarbeiter abhängig. 2
 
 ## II. Gebühren
 
-### § 3 Allgemeine Gebühren und Auslagen <a id="art-3"></a>
+### § 4 Allgemeine Gebühren und Auslagen <a id="art-4"></a>
 
-- 1. Bemisst sich die Gebühr nach Zeitaufwand, so kommt ein Stundenansatz von 55 bis 165 Franken zur Anwendung.
-
-| 2. | Erlass eines Entscheids, Spruchgebühr | Fr. 200.– | bis | Fr. | 15 000.– |
+| 1. | Erlass eines Entscheids, Spruchgebühr | Fr. 200.– | bis | Fr. | 15 000.– |
 |---|---|---|---|---|---|
 | wenn grosse wirtschaftliche Interessen | bis | Fr. | 25 000.– |
 
 auf dem Spiel stehen
 
-| 3. | Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, je nach Aufwand und wirtschaftlicher Bedeutung des Geschäfts, sofern ein Privater gebührenpflichtig ist | Fr. 110.– | bis | Fr. | 3 250.– |
+| 2. | Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, je nach Aufwand und wirtschaftlicher Bedeutung des Geschäfts, sofern ein Privater gebührenpflichtig ist | Fr. 120.– | bis | Fr. | 3 450.– |
 |---|---|---|---|---|---|
-| 4. | Ausfertigung, inbegriffen Zustellung |
-| a. Entscheid (Beschluss, Verfügung usw.), für die Seite |  | Fr. | 22.– |
-| b. Brief, Anfrage, Meldung, Eingabe, Einladung usw., sofern adressiert: – bei Verwendung eines Formulars oder einer Vervielfältigung, für das Stück – im andern Fall für das Stück oder die Seite |  | Fr. Fr. | 11.– 22.– |
-| c. für das erstmalige Kopieren des Originals, je Seite für die weiteren Kopien, je Seite |  | Fr. Fr. | 2.20 –.35 |
-| d. Vervielfältigungen, unadressiert, nach Zeitaufwand, pro Stunde |  | Fr. | 55.– |
-| 5.  Erstellen einer Abschrift oder eines Auszugs, inklusive amtliche Bescheinigung derselben, für die Seite |  | Fr. | 22.– |
-| 6.  Zuschlag für Nachnahme |  | Fr. | 5.50 |
-| 7.  Ausstellung eines Leumunds- oder Handlungsfähigkeitszeugnisses Ausstellung eines anderen Zeugnisses |  | Fr. Fr. | 22.– 11.– |
-| 8.  Publikation (Zeitung oder Anschlag) Original für die Seite |  | Fr. | 22.– |
-| 9.  Teilnahme an einer Sitzung, Augenschein, Einvernahme, Inventarisation, Dienstreise und dergleichen Bei Dienstreisen werden zusätzlich die Fahrtauslagen und übrigen Spesen verrechnet. | nach | Zeitaufwand |  |
-|  |  |  | 3 |
-| 10.  Aktenstudium, Vorbereitung von Sitzungen oder Beschlüssen, Entwurf von Entscheiden oder Vernehmlassungen, Nachschlagen in Protokollen und Registern, Auskunfterteilung an Private, Ausfertigung von Aktennotizen und Protokollen usw. | nach | Zeitaufwand |  |
-| 11.  Einlegen der Akten eines erledigten Falles in das Archiv, inbegriffen Registrierung usw. | nach | Zeitaufwand |  |
-| 12.  Versenden eines Telefax, je Seite Dazu kommt die Übertragungsgebühr |  | Fr. | 2.20 |
-| 13.  Entgegennahme von Geld und Wertsachen zur Hinterlegung, inbegriffen mindestens Quittung und Kontrolle vom hinterlegten Vermögenswert |  | Fr. | 1‰ 55.–[^art_3-1] |
+| 3.  Ausfertigung (inkl. Zustellung) von Schriftstücken wie Entscheiden, Beschlüssen, Eingaben, Inventaren, Pro-tokollen, Briefen, Meldungen u. Ä., pro Seite bei Verwendung von Formularen pro Stück |  | Fr. Fr. | 23.– 12.– |
+| 4.  Kopien pro Stück Farbkopien pro Stück |  | Fr. Fr. | –.50 –.70 |
+| 5.  Erstellen einer Abschrift oder eines Auszugs, inklusive amtlicher Bescheinigung derselben, für die Seite |  | Fr. | 23.– |
+| 6.  Ausstellung eines Leumunds- oder Handlungsfähigkeitszeugnisses Ausstellung von anderen Zeugnissen, Bestätigungen oder Bescheinigungen |  | Fr. Fr. | 23.– 12.– |
+| 7.  Erstellung Publikation (für Zeitung, Anschlag, Internet), pro Seite |  | Fr. | 23.– |
+| 8.  Teilnahme an einer Sitzung, Augenschein, Einvernahme, Inventarisation, Dienstreise und dergleichen, wenn keine Gebühr für ein Rechtsgeschäft erhoben wird, Bei Dienstreisen werden zusätzlich die Fahrtauslagen und übrigen Spesen verrechnet. | nach | Zeitaufwand |  |
+| 9.  Aktenstudium, Vorbereitung von Sitzungen oder Beschlüssen, Entwurf von Entscheiden oder Vernehmlassungen, Nachschlagen in Protokollen und Registern usw., wenn keine Gebühr für ein Rechtsgeschäft erhoben wird, | nach Zeitaufwand |  |  |
 
-[^art_3-1]: Eingefügt durch Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608).
+3
 
-### § 4 Gebühren im Niederlassungswesen <a id="art-4"></a>
+| 10. | Einlegen der Akten eines erledigten Falles in das | nach Zeitaufwand |
+|---|---|---|
 
-| 1.  Entgegennahme der Ausweisschriften, Kontrolle, Schriftenempfangsschein, Rückgabe der Ausweisschriften, inbegriffen Kontrolle der militärischen An- und Abmeldung, für eine Familie oder Einzelperson |  | Fr. | 33.– |
+Archiv, Scanning externer Dokumente, inbegriffen Registrierung usw.
+
+| 11. | Versenden eines Telefax (inkl. Übertragungsgebühr), je Seite | Fr. | 2.50 | |
+|---|---|---|---|---|
+| 12. | Entgegennahme von Geld und Wertsachen zur Hinterlegung, inbegriffen Quittung und Kontrolle des hinterlegten Vermögenswertes | mindestens | Fr. | 1‰ 60.– |
+
+### § 5 Gebühren im Niederlassungswesen <a id="art-5"></a>
+
+| 1.  Anmeldung bei der Einwohnerkontrolle, für lie oder Einzelperson Die Abmeldung ist unentgeltlich. 2.  Aufforderung zur Abgabe, Erneuerung oder | Fami-Vor- | Fr. Fr. | 35.– 23.– |
 |---|---|---|---|
-| 2.  Verlängerung der Aufenthaltsbewilligung, Gebühr für die Arbeit | nach | Zeitaufwand |  |
-| 3.  Versenden nicht abgeholter Ausweisschriften an den Inhaber oder die Inhaberin |  | Fr. | 22.– |
-| 4.  Ausstellung eines Heimatscheins, inbegriffen Kontrolle |  | Fr. | 22.– |
-| 5.  Ausstellung eines Interimsausweises, inbegriffen Kontrolle |  | Fr. | 22.– |
-| 6.  Erneuerung des Interimsausweises, inbegriffen Kontrolle |  | Fr. | 11.– |
-| 7.  Mitteilung an die andere Heimatgemeinde über die Ausstellung eines Heimatscheins |  | Fr. | 11.– |
-| 8.  Ausstellung eines Einheimischenausweises a. für Erwachsene b. für Kinder bis zum vollendeten 15. Altersjahr |  | Fr. Fr. | 22.– 11.– |
 
-### § 5 Gebühren im Zivilstandswesen <a id="art-5"></a>
+weisung von Schriften, zur Anmeldung oder zur Meldung eines Adresswechsels, je
+
+| 3. | Ausstellung eines Interimsausweises, inbegriffen | Fr. | 23.– |
+|---|---|---|---|
+
+Kontrolle
+
+| Erneuerung Interimsausweis |  | Fr. | 12.– |
+|---|---|---|---|
+| 4.  Ausstellung einer Wohnsitzbestätigung |  | Fr. | 12.– |
+| 5.  Versenden nicht abgeholter Ausweisschriften den Inhaber oder die Inhaberin | an | Fr. | 23.– |
+
+### § 6 Gebühren im Zivilstandswesen <a id="art-6"></a>
 
 | Bestattungsbewilligung / Kremationsbewilligung | Fr. | 25.– |
 |---|---|---|
 
-4
-
-### § 6 Gebühren und Auslagen der Vormundschaftsbehörde <a id="art-6"></a>
+### § 7 Gebühren und Auslagen der Vormundschaftsbehörde <a id="art-7"></a>
 
 - 1. Prüfung und Genehmigung der Rechnung und des Berichts eines Vormundes oder einer Vormundin, eines Beirates oder einer Beirätin oder eines Beistandes oder einer Beiständin:
 
-| Die Gebühr beträgt generell | 1,5‰ mindestens Fr. 55.– höchstens Fr. 2 170.– |
-|---|---|
-| Massgebend ist das Reinvermögen. |  |
-| 2.  Ausfertigung Kopien Telefax | gemäss § 3 Ziffer 4a gemäss § 3 Ziffer 4c gemäss § 3 Ziffer 12 |
-
-### § 7 Gebühren und Auslagen der Teilungsbehörde <a id="art-7"></a>
-
-- 1. Verfügung von Todes wegen:
-
-| Einlage und Kontrolle | Fr. | 55.– | |
+| Die Gebühr beträgt generell | mindestens | Fr. | 1,5‰ 100.– |
 |---|---|---|---|
-| Herausgabe | Fr. | 33.– |
-| 2.  Erbschaftskontrolle und Meldung an den Regierungsstatthalter oder die Regierungsstatthalterin | Fr. | 55.– |
-| 3. | Aufnahme des Sicherungsinventars | nach Zeitaufwand |
-| Ausfertigung des Sicherungsinventars | gemäss § 3 Ziffer 4a |
-| Kopien des Sicherungsinventars | gemäss § 3 Ziffer 4c |
-| 4.  Entgegennahme und Aufbewahrung von Erbschaftsguthaben, davon | mindestens höchstens | Fr. Fr. | 1‰ 55.– 550.– |
-| 5.  Erbenverzeichnis, für die Nummer | mindestens | Fr. Fr. | 7.60 55.– |
-| 6.  Mitteilung an die Erben betreffend Eröffnung des Verfahrens, für das Stück |  | Fr. | 22.– |
-| 7. | Erbverhandlung | nach Zeitaufwand |
-| Ausfertigung des Protokolls | gemäss § 3 Ziffer 4a |
-| Kopien des Protokolls | gemäss § 3 Ziffer 4c |
-| 8. | Eröffnung von Testamenten |
-| Grundgebühr | Fr. 55.– bis | Fr. | 220.– |
-| Mitteilung an die Erben | gemäss § 3 Ziffer 4b |
-| Kopien des Testamentes oder der Mitteilung | gemäss § 3 Ziffer 4c |
-| 9. | Steuerinventar, öffentliches Inventar, Prü- |
-| fung der Eingaben usw. | nach Zeitaufwand |
+| höchstens | Fr. | 2 300.– |
+| Massgebend ist das Reinvermögen. | . |
+| In besonders umfangreichen und zeitraubenden Fällen kann die generelle Gebühr bis zum anderthalbfachen Betrag erhöht werden | mindestens höchstens | 150.– 3 450.– |
 
-5
+4
 
-Ausfertigung Kopien gemäss § 3 Ziffer 4c
-
-| 10. | Teilungsplan | nach Zeitaufwand |
-|---|---|---|
-| Ausfertigung | gemäss § 3 Ziffer 4a |
-| Kopien | gemäss § 3 Ziffer 4c |
-| 11. | Zeitaufwand bei Auflage des Teilungsplans | nach Zeitaufwand |
-| 12.  Schuldenzahlung, inbegriffen Quittung und Kontrolle, für den Posten |  | Fr. 11.– |
-| 13.  Zustimmung zum Teilungsplan, pro Erbe |  | Fr. 5.50 |
-| 14.  Aushändigung von Erbteilen oder Vermächtnissen: je zuzüglich Auslagen |  | Fr. 16.50 |
-| 15.  Anstelle der Gebühren gemäss den Ziffern 10–14 kann bei Teilungen eine Gebühr von 1 bis 4% der Netto-Nachlass-Aktiven erhoben werden. Die Höhe richtet sich nach dem Zeitaufwand und der Höhe des Nachlasses. |  |  |
-| 16.  Erbgangsbescheinigung gemäss Artikel 559 des Schweizerischen Zivilgesetzbuches[^art_7-1] : Grundgebühr | Fr. 55.– bis | Fr. 760.– |
-| Ausfertigung | gemäss § 3 Ziffer 4a |
-| Kopien | gemäss § 3 Ziffer 4c |
-| 17. | Abschlussbericht der Teilungsbehörde | nach Zeitaufwand |
-| 18. | Ordnen der Erbschaftsakten, Erstellen eines Aktenverzeichnisses, Versenden an den Regierungsstatthalter oder die Regierungsstatthalterin | nach Zeitaufwand |
-| 19. | Archivierung der Erbschaftsakten | nach Zeitaufwand |
-
-[^art_7-1]: SR 210
-
-### § 8[^art_8-1] <a id="art-8"></a>
-
-[^art_8-1]: Aufgehoben durch Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608). 
-
-### § 9 Gebühren der Steigerungsbehörde <a id="art-9"></a>
-
-| 1.  Bekanntmachung einer Steigerung in den Zeitungen Ausfertigung Kopien | nach Zeitaufwand gemäss § 3 Ziffer 4a gemäss § 3 Ziffer 4c |
+| Ausfertigung | gemäss § 4 Ziffer 3 |
 |---|---|
+| Kopien | gemäss § 4 Ziffer 4 |
+| 2.  Übrige Verrichtungen der Vormundschaftsbehörde | gemäss § 4 |
+
+### § 8 Gebühren und Auslagen der Teilungsbehörde <a id="art-8"></a>
+
+| 1. | Aufbewahrung Verfügungen von Todes wegen (inkl. Registereintrag und Herausgabe), einmalige Gebühr | Fr. | 95.– |
+|---|---|---|---|
+| 2. | Aufnahme, Prüfung und Auflage von Sicherungsinventar, Steuerinventar und öffentlichem Inventar Ausfertigung Kopien | nach Zeitaufwand gemäss § 4 Ziffer 3 gemäss § 4 Ziffer 4 |
+| 3.  Entgegennahme und Aufbewahrung von Erbschaftsguthaben, davon | mindestens höchstens | Fr. Fr. | 1‰ 60.– 600.– |
+| 4. | Erbenverzeichnis | nach Zeitaufwand |
+| Ausfertigung | gemäss § 4 Ziffer 3 |
+| Kopien | gemäss § 4 Ziffer 4 |
+| 5. | Anzeigen, Mitteilungen an die Erben, | Fr. | 23.– |
+
+Vermächtnisnehmer, für das Stück Kopien der Mitteilung gemäss § 4 Ziffer 4
+
+| 6. | Erbverhandlung | nach Zeitaufwand | |
+|---|---|---|---|
+| Ausfertigung des Protokolls | gemäss § 4 Ziffer 3 |
+| Kopien des Protokolls | gemäss § 4 Ziffer 4 |
+| 7. | Eröffnung von Testamenten |
+| Gebührenrahmen | Fr. 60.– bis | Fr. | 230.– |
+| Ausfertigung | gemäss § 4 Ziffer 3 |
+| Kopien | gemäss § 4 Ziffer 4 |
+| 8. | Erstellung und Auflage Teilungsplan | nach Zeitaufwand |
+| Ausfertigung | gemäss § 4 Ziffer 3 |
+| Kopien | gemäss § 4 Ziffer 4 |
+| 9.  Schuldenzahlung, inbegriffen Quittung und Kontrolle, für den Posten | Fr. | 12.– |
+| 10.  Zustimmung zum Teilungsplan, pro Erbe | Fr. | 12.– |
+| 11.  Aushändigung von Erbteilen oder Vermächtnissen: je zuzüglich Auslagen | Fr. | 18.– |
+|  | 5 |
+| 12.  Anstelle der Gebühren gemäss den Ziffern 8–11 kann bei Teilungen eine Gebühr von 1 bis 4 Prozent des teilbaren Nachlassvermögens erhoben werden. Die Höhe richtet sich nach dem Zeitaufwand und der Höhe des Nachlasses. |  |
+| 13.  Erbgangsbescheinigung gemäss Artikel 559 des Schweizerischen Zivilgesetzbuches[^art_8-1]: Gebührenrahmen Ausfertigung Kopien | Fr. 60.– bis Fr. 800.– gemäss § 4 Ziffer 3 gemäss § 4 Ziffer 4 |
+| 14.  Führen des Verfahrensprotokolls | nach Zeitaufwand |
+| 15.  Archivierung der Erbschaftsakten | nach Zeitaufwand |
+
+[^art_8-1]: SR 210
+
+### § 9 Gebühren und Auslagen der Steigerungsbehörde <a id="art-9"></a>
+
+| 1.  Bekanntmachung einer Steigerung in den Zeitungen Ausfertigung Kopien | nach Zeitaufwand gemäss § 4 Ziffer 3 gemäss § 4 Ziffer 4 |  | |
+|---|---|---|---|
+| 2.  Ausfertigung des Gantrodels, inbegriffen Zusammenstellung der Ausstände Kopien | gemäss § 4 Ziffer 3 gemäss § 4 Ziffer 4 |  |
+| 3.  Mitwirkung an einer Versteigerung | nach Zeitaufwand |  |
+| 4.  Ausfertigung Steigerungsverzeichnis und Steigerungsprotokoll Kopien | gemäss § 4 Ziffer 3 gemäss § 4 Ziffer 4 |  |
+| 5.  Anstelle der Gebühren gemäss den Ziffern 1–4 kann eine prozentuale Gebühr erhoben werden, bei Liegenschaftssteigerungen 2 Prozent des Zuschlagspreises, mindestens jedoch Fr. 5300. –, und bei Fahrnissteigerungen 10 Prozent des Zuschlagspreises, mindestens jedoch Fr. 106. –, höchstens Fr. 2120. –. |  |  |
+| 6.  Inkassogebühren: a. bei Fahrnissteigerung: bis Fr. 50 000.– von Fr. 50 001.– bis Fr. 100 000.– ab Fr. 100 001.– |  | 1% 0,6% 0,4% |
+| b. bei Liegenschafts- und Werttitelsteigerungen | 1‰ |
+| In allen Fällen | mindestens | Fr. | 120.– |
 
 6
 
-- 2. Ausfertigung des Gantrodels, inbegriffen Zusammenstellung der Ausstände
-
-| Kopien | gemäss § 3 Ziffer 4c |  |
-|---|---|---|
-| 3.  Mitwirkung an einer Versteigerung | nach Zeitaufwand |  |
-| 4.  Steigerungsverzeichnis und Steigerungsprotokoll, Ausfertigung Kopien | gemäss § 3 Ziffer 4a gemäss § 3 Ziffer 4c |  |
-| 5.  Anstelle der Gebühren gemäss den Ziffern 1–4 kann eine prozentuale Gebühr erhoben werden, bei Liegenschaftssteigerungen 2 Prozent des Zuschlagspreises, mindestens jedoch Fr. 5300.–, und bei Fahrnissteigerungen 10 Prozent des Zuschlagspreises, mindestens jedoch Fr. 106.–, höchstens Fr. 2 120.–. |  |  |
-| 6.  Inkassogebühren: a. bei Fahrnissteigerung: bis Fr. 50 000.– von Fr. 50 001.– bis Fr. 100 000.– ab Fr. 100 001.– b. bei Liegenschafts- und Werttitelsteigerungen In allen Fällen mindestens | Fr. | 1% 0,6% 0,4% 1‰ 110.– |
-
-### § 10[^art_10-1] <a id="art-10"></a>
-
-[^art_10-1]: Aufgehoben durch Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608). 
-
 ## III. Schlussbestimmungen
+
+### § 10 <a id="art-10"></a>
+
+Aufhebung eines Erlasses Die Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 2003[^art_10-1] wird aufgehoben.
+
+[^art_10-1]: G 2003 430 (SRL Nr. 687)
 
 ### § 11 <a id="art-11"></a>
 
-Aufhebung eines Erlasses Die Verordnung über den Gebührenbezug der Gemeinden vom 17. Juni 1994[^art_11-1]  wird aufgehoben. 7
+Änderung eines Erlasses Die Verordnung über das Vormundschaftswesen vom 25. September 2001[^art_11-1] wird wie folgt geändert: § 27 Absatz 1
 
-[^art_11-1]: G 1994 121 (SRL Nr. 687)
+<sup>1</sup> Für ihre Verrichtungen erhebt die Vormundschaftsbehörde Gebühren nach den §§ 4 und 7 der Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010.
+
+[^art_11-1]: SRL Nr. 206
 
 ### § 12 <a id="art-12"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. Januar 2004 in Kraft. Sie ist zu veröffentlichen.
+Änderung weiterer Erlasse In den folgenden Erlassen werden die Verweise auf diese Verordnung angepasst (Beschlussdatum):
 
-Luzern, 16. Dezember 2003
+- Verordnung zum Bürgerrechtsgesetz vom 9. Mai 1995[^art_12-1],
+- Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz vom 27. November 2009[^art_12-2],
+- Verordnung über die Gebühren im Schatzungswesen vom 24. Juni 1983[^art_12-3].
 
-Im Namen des Regierungsrates Der Schultheiss: Markus Dürr Der Staatsschreiber: Viktor Baumeler
+[^art_12-1]: SRL Nr. 3
+[^art_12-2]: SRL Nr. 8
+[^art_12-3]: SRL Nr. 686
+
+### § 13 <a id="art-13"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 23. November 2010
+
+Im Namen des Regierungsrates Der Präsident: Anton Schwinggruber Der Staatsschreiber: Markus Hodel
