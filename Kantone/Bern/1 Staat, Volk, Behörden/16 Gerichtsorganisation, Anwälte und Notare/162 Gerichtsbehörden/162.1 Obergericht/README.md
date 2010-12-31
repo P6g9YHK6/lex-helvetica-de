@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [162.112](162.112%20Grossratsbeschluss%20betreffend%20die%20Verl%C3%A4ngerung%20der%20Amtsdauer%20der%20Mitglieder%20und%20Ersatzmitglieder%E2%80%A6.md) | Grossratsbeschluss betreffend die Verlängerung der Amtsdauer der Mitglieder und Ersatzmitglieder des Obergerichts |  | 1999-01-01 | 1999-01-01 |
 | [162.12](162.12%20Aufsichtsreglement%20des%20Obergerichts%20%28AufsR%20OG%29.md) | Aufsichtsreglement des Obergerichts | AufsR OG | 2011-01-01 | 2011-01-01 |
 | [162.121](162.121%20Gesch%C3%A4ftsreglement%20des%20kantonalen%20Zwangsmassnahmengerichts%20%28GeschR%20kZGM%29.md) | Geschäftsreglement des kantonalen Zwangsmassnahmengerichts | GeschR kZGM | 2011-01-01 | 2011-01-01 |
+| [162.122](162.122%20Gesch%C3%A4ftsreglement%20des%20Wirtschaftsstrafgerichts%20%28GeschR%20WSG%29.md) | Geschäftsreglement des Wirtschaftsstrafgerichts | GeschR WSG | 2011-01-01 | 2011-01-01 |
 | [162.13](162.13%20Informationsreglement%20der%20Zivil-%2C%20Straf-%20und%20Jugendgerichtsbeh%C3%B6rden%20%28IR%20ZSJ%29.md) | Informationsreglement der Zivil-, Straf- und Jugendgerichtsbehörden | IR ZSJ | 1997-02-24 | 2011-01-01 |
 | [162.15](162.15%20Reglement%20%C3%BCber%20die%20Zuweisung%20der%20Laienrichterinnen%20und%20Laienrichter%20und%20der%20Fachrichterinnen%E2%80%A6%20%28ZuwR%20OG%29.md) | Reglement über die Zuweisung der Laienrichterinnen und Laienrichter und der Fachrichterinnen und Fachrichter auf die Regionalgerichte und die regionalen Schlichtungsbehörden | ZuwR OG | 2011-01-01 | 2011-01-01 |
