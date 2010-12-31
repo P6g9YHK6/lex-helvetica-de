@@ -4,7 +4,7 @@ nr: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 short: "EStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/630"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1908-05-27"
 in_force_since: "2002-01-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 630 Gesetz betreffend die Erbschaftssteuern 
 
-## vom 27. Mai 1908* (Stand 1. Januar 2008)
+## vom 27. Mai 1908* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-in teilweiser Abänderung des Finanzgesetzes vom 9. März 1859[^vom_27_mai_1908_stand_1_januar_2008-1], des Armengesetzes vom 21. November 1889[^vom_27_mai_1908_stand_1_januar_2008-2] und der Erziehungsgesetze vom 26. September 1879 und 29. November 1898[^vom_27_mai_1908_stand_1_januar_2008-3] ,
+in teilweiser Abänderung des Finanzgesetzes vom 9. März 1859[^vom_27_mai_1908_stand_1_januar_2011-1], des Armengesetzes vom 21. November 1889[^vom_27_mai_1908_stand_1_januar_2011-2] und der Erziehungsgesetze vom 26. September 1879 und 29. November 1898[^vom_27_mai_1908_stand_1_januar_2011-3] ,
 
 beschliesst:
 
-[^vom_27_mai_1908_stand_1_januar_2008-1]: G III 231 und Z II 341
-[^vom_27_mai_1908_stand_1_januar_2008-2]: G VII 102
-[^vom_27_mai_1908_stand_1_januar_2008-3]: G VI 314. Änderung: G VIII 26.
+[^vom_27_mai_1908_stand_1_januar_2011-1]: G III 231 und Z II 341
+[^vom_27_mai_1908_stand_1_januar_2011-2]: G VII 102
+[^vom_27_mai_1908_stand_1_januar_2011-3]: G VI 314. Änderung: G VIII 26.
 
 ### § 1 <a id="art-1"></a>
 
@@ -111,10 +111,11 @@ Der Erbschaftssteuer unterliegen auch Fideikommisse, Familienstiftungen und ähn
 
 <sup>1</sup> Von der Entrichtung der Erbschaftssteuer sind befreit: a. Vermächtnisse und Schenkungen zu öffentlichen, gemeinnützigen, kirchlichen und Armenzwecken; b. Vermächtnisse, Schenkungen, Nutzniessungen und Leibrenten von Dienstherrschaften zugunsten ihrer Dienstboten und von Arbeitgebern zugunsten ihrer Arbeitnehmer, soweit sie den Kapitalwert von Fr. 2000.– nicht übersteigen. Der diese Summe übersteigende Betrag ist mit 6% erbschaftssteuerpflichtig; c. Vermächtnisse und Schenkungen an Unfall-, Kranken- und Pensionskassen; d. Erbteile, Vermächtnisse und Schenkungen, welche den Betrag von Fr. 1000.– nicht übersteigen, sofern der Bedachte nicht ein Vermögen von über Fr. 10 000.– oder einen Erwerb von über Fr. 4000.– versteuert, e. Erbteile, Vermächtnisse und Schenkungen an den Ehegatten sowie an den eingetragenen Partner[^art_11-2] .
 
-<sup>2</sup> Vermächtnisse und Schenkungen seitens eines Vaters an sein uneheliches Kind, das ihm gegenüber kein gesetzliches Erbrecht besitzt, sowie Vermächtnisse und Schenkungen der Grosseltern an einen unehelichen Enkel, welcher ihnen gegenüber kein Erbrecht besitzt, unterliegen, soweit sie Fr. 1000.– übersteigen, einer Erbschaftssteuer von 2%.
+<sup>2</sup> …[^art_11-3]
 
 [^art_11-1]: Fassung gemäss § 35 des G betreffend die teilweise Abänderung des Steuergesetzes vom 30. November 1892, vom 28. Juli 1919 (G X 266). 
 [^art_11-2]: Eingefügt durch Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9). 
+[^art_11-3]: Aufgehoben durch Änderung des Steuergesetzes vom 9. März 2009, in Kraft seit dem 1. Januar 2011 (G 2009 321). 
 
 ### § 12 <a id="art-12"></a>
 
@@ -142,7 +143,7 @@ Jede Umgehung der Erbschaftssteuerpflicht hat den doppelten Bezug des entfallene
 
 <sup>4</sup> Gegen die Veranlagung der Gemeinde ist die Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
 
-<sup>5</sup> Die Gemeinde hat die Veranlagungs- und die Einspracheentscheide auch der Dienst- und dem Regierungsstatthalter zuzustellen. Diese sind zur stelle Steuern des Kantons[^art_15-2] Einsprache und zur Verwaltungsgerichtsbeschwerde befugt.
+<sup>5</sup> Die Gemeinde hat die Veranlagungs- und die Einspracheentscheide auch der Dienststelle Steuern des Kantons[^art_15-2]  und dem Regierungsstatthalter zuzustellen. Diese sind zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt.
 
 <sup>6</sup> Die Rechtsmittelfristen betragen 30 Tage.
 
