@@ -4,13 +4,13 @@ nr: "681"
 title: "Verordnung über die Gebühren der Gemeindebehörden"
 short: "VOGG"
 link: "https://www.lexfind.ch/fe/de/tol/22146"
-version_date: "2008-10-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung über die Gebühren der Gemeindebehörden
+# Verordnung über die Gebühren der Gemeindebehörden (VOGG)<sup>15</sup>
 
 (vom 8. Dezember 1966)[^preamble-1]
 
@@ -22,7 +22,7 @@ verordnet:
 
 [^preamble-1]: OS 42, 570 und GS IV, 485.
 [^preamble-2]: LS 131.1.
-[^preamble-3]: LS 175.2.
+[^preamble-3]: LS 175.2. Heute: Verwaltungsrechtspflegegesetz (VRG).
 
 ## § 1. <a id="art-1"></a>
 
@@ -34,23 +34,23 @@ Die Verwaltungsgebühren für die Amtstätigkeit der Gemeindebehörden werden, s
 
 2\. Für Begutachtungen zuhanden der Aufsichtsbehörden oder anderer Behörden 15 –   300
 
-Für Erteilung von Bewilligungen und Konzessionen, 3. eine einmalige oder sich wiederholende Gebühr 15 – 3750
+3\. Für Erteilung von Bewilligungen und Konzessionen, eine einmalige oder sich wiederholende Gebühr 15 – 3750
 
-4\. Für die Ausübung behördlicher Aufsichts- und Kontrollfunktionen 25 – 1500
+Für die Ausübung behördlicher Aufsichts- und 4. Kontrollfunktionen 25 – 1500
 
 Ist der behördliche Aufwand im Einzelfall geringfügig, können niedrigere Ansätze angewendet werden. 5.<sup>12</sup> Für die Bearbeitung von Informationszugangsgesuchen gemäss § 20 Abs. 1 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^a_allgemeine_verwaltung8_fr-1] 100 – 1000
 
-Für alle Anordnungen von Gemeindebehörden 6. und Amtsstellen in Verwaltungssachen 10 – 3750
+6\. Für alle Anordnungen von Gemeindebehörden und Amtsstellen in Verwaltungssachen 10 – 3750
 
-Für besondere Bemühungen im Interesse von Privaten oder Parteien darf in sämtlichen Verwaltungsbereichen eine den Gesichtspunkten von § 5 Abs. 1 entsprechende Gebühr bezogen werden.<sup>9</sup> 7. Für Beschlüsse und Verfügungen, mit denen eine Sache ohne materiellen Entscheid erledigt wird, können die in den Ziff. 4 und 5 aufgestellten Ansätze bis auf einen Fünftel herabgesetzt werden.
+Für besondere Bemühungen im Interesse von Privaten oder Parteien darf in sämtlichen Verwaltungsbereichen eine den Gesichtspunkten von § 5 Abs. 1 entsprechende Gebühr bezogen werden.<sup>9</sup> Fr. 7. Für Beschlüsse und Verfügungen, mit denen eine Sache ohne materiellen Entscheid erledigt wird, können die in den Ziff. 4 und 5 aufgestellten Ansätze bis auf einen Fünftel herabgesetzt werden. 8.<sup>14</sup> Für die zweite und jede weitere schriftliche Mahnung nach Ablauf der Zahlungsfrist 20
 
 [^a_allgemeine_verwaltung8_fr-1]: LS 170.4.
 
 ## B.<sup>11</sup>
 
-## C. Finanzverwaltung<sup>8</sup> Fr.
+## C. Finanzverwaltung<sup>8</sup>
 
-1\. Aufbewahrung von Kautionen der Ausländer ohne anerkannte und gültige Ausweisschriften
+Aufbewahrung von Kautionen der Ausländer 1. ohne anerkannte und gültige Ausweisschriften
 
 jährlich pro Fr. 1000 5
 
@@ -58,7 +58,7 @@ jährlich unter Fr. 1000 5
 
 oder pauschal, höchstens aber 20
 
-2\. Aufbewahrung von Wertschriften im privaten Interesse (vormundschaftliche Vermögensverwahrung ausgenommen)
+Aufbewahrung von Wertschriften im privaten 2. Interesse (vormundschaftliche Vermögensverwahrung ausgenommen)
 
 jährlich pro Fr. 1000 5
 
@@ -74,20 +74,22 @@ Fremdenpolizeiliche Gebühren sind zusätzlich geschuldet.
 
 1\. Anmeldung zur Niederlassung, einschliesslich Bestätigung, Schriftenaufbewahrung und -rückgabe sowie Adresswechsel in der Gemeinde 20
 
-2\. Anmeldung zum Aufenthalt, einschliesslich Bestätigung, Schriftenaufbewahrung und -rückgabe 60
+Anmeldung zum Aufenthalt, einschliesslich 2. Bestätigung, Schriftenaufbewahrung und -rückgabe 60
 
 Wiederholung der Anmeldung gemäss § 34 Gemeindegesetz[^d_einwohnerkontrolle9-1] 60
 
-3\. Auszüge aus dem Einwohnerregister 30
+| 3. | Auszüge aus dem Einwohnerregister | 30 |
+|---|---|---|
 
-4\. Aufforderung zur Abgabe, Erneuerung oder Vorweisung von Schriften oder zur Anmeldung oder Meldung eines Adresswechsels 20 5.<sup>13</sup> Auskünfte aus dem Einwohnerregister gemäss Fr. Gemeindegesetz[^d_einwohnerkontrolle9-2]:
+Fr. 4. Aufforderung zur Abgabe, Erneuerung oder Vorweisung von Schriften oder zur Anmeldung oder Meldung eines Adresswechsels 20 5.<sup>13</sup> Auskünfte aus dem Einwohnerregister gemäss Gemeindegesetz[^d_einwohnerkontrolle9-2]:
 
 | – | Voraussetzungslose Auskünfte (§ 39 Abs. 1 GG[^d_einwohnerkontrolle9-3]) | 10 |
 |---|---|---|
 | – | Auskunft, wenn berechtigtes Interesse |
 | vorausgesetzt wird (§ 39 Abs. 2 GG[^d_einwohnerkontrolle9-4]) | 20 |
+| 6.10 | Gesuch für den erstmaligen Lernfahrausweis sowie |
 
-Gesuch für den erstmaligen Lernfahrausweis sowie 6.<sup>10</sup> Umtausch des ausländischen Führerausweises und die damit verbundene Identitätskontrolle 20
+Umtausch des ausländischen Führerausweises und die damit verbundene Identitätskontrolle 20
 
 [^d_einwohnerkontrolle9-1]: LS 131.1.
 [^d_einwohnerkontrolle9-2]: LS 131.1.
@@ -96,7 +98,7 @@ Gesuch für den erstmaligen Lernfahrausweis sowie 6.<sup>10</sup> Umtausch des a
 
 ## E. Bauwesen<sup>9</sup>
 
-- a. Prüfung von Baugesuchen und Entscheid 1. über das Vorhaben (ohne Insertionskosten) 100 – 20 000
+1\. a. Prüfung von Baugesuchen und Entscheid über das Vorhaben (ohne Insertionskosten) 100 – 20 000
 
 Sind mehrere Gebäude Gegenstand des Baugesuches, kann die Gebühr für jedes einzelne Gebäude erhoben werden.
 
@@ -111,8 +113,9 @@ Bei Bauverweigerung erfolgt eine entsprechende Herabsetzung dieser Gebühren.
 | 2. | a. Gerüstkontrolle (Gebühr pro Gerüst) | 100 –      800 |
 |---|---|---|
 | b. Kontrolle von Baukranen | 100 –   2 500 |
+| 3. | Betriebskontrollen für technische Anlagen |
 
-Betriebskontrollen für technische Anlagen 3. sowie sonstige Kontrollen ausserhalb eines Baubewilligungsverfahrens 100 – 10 000
+sowie sonstige Kontrollen ausserhalb eines Baubewilligungsverfahrens 100 – 10 000
 
 4\. Behördliche Anordnungen ausserhalb eines Baubewilligungsverfahrens 100 –   5 000
 
@@ -324,7 +327,7 @@ Für die Auferlegung von Gebühren an zürcherische Amtsstellen, die Aufteilung 
 
 § 8.<sup>5</sup>
 
-[^art_7-1]: LS 175.2.
+[^art_7-1]: LS 175.2. Heute: Verwaltungsrechtspflegegesetz (VRG).
 
 ### § 9.<sup>6</sup> <a id="art-9"></a>
 
@@ -332,7 +335,7 @@ Die Gemeinden setzen die Anschluss- und Benutzungsgebühren für ihre Dienstleis
 
 ### § 10. <a id="art-10"></a>
 
-Diese Verordnung tritt auf den 1. Januar 1967 in Kraft. Sie ersetzt die Verordnung über die Gebühren der Gemeindebehörden vom 22. Februar 1951.
+Diese Verordnung tritt auf den 1. Januar 1967 in Kraft. Sie ersetzt die Verordnung über die Gebühren der Gemeindebehörden vom 22. Februar 1951.
 
 <sup>5</sup> Aufgehoben durch RRB vom 21. September 1983 (OS 48, 779). In Kraft seit 1. Januar 1984.
 
@@ -351,3 +354,7 @@ Diese Verordnung tritt auf den 1. Januar 1967 in Kraft. Sie ersetzt die Verordnu
 <sup>12</sup> Eingefügt durch RRB vom 28. Mai 2008 (OS 63, 338; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
 
 <sup>13</sup> Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 338; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
+
+<sup>14</sup> Eingefügt durch RRB vom 24. November 2010 (OS 65, 1013; ABl 2010, 2666). In Kraft seit 1. Januar 2011.
+
+<sup>15</sup> Fassung gemäss RRB vom 24. November 2010 (OS 65, 1013; ABl 2010, 2666). In Kraft seit 1. Januar 2011.

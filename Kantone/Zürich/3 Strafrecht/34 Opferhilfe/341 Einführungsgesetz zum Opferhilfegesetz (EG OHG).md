@@ -4,7 +4,7 @@ nr: "341"
 title: "Einführungsgesetz zum Opferhilfegesetz"
 short: "EG OHG"
 link: "https://www.lexfind.ch/fe/de/tol/22570"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "1996-01-01"
 source_format: "pdf"
@@ -39,17 +39,17 @@ Der Regierungsrat anerkennt Beratungsstellen der Gemeinden und privater Organisa
 
 <sup>1</sup> Der Staat leistet den anerkannten Beratungsstellen angemessene Kostenanteile an die für die Erfüllung ihrer Aufgaben gemäss Opferhilfegesetz notwendigen Aufwendungen jeweils nach Genehmigung der Jahresrechnung und des Tätigkeitsberichts.
 
-<sup>2</sup> Die zuständige Direktion setzt die Höhe der Kostenanteile im einzelnen fest. Sie kann Kostenvorschüsse gewähren, erstmals nach Genehmigung der ersten Jahresrechnung.
+<sup>2</sup> Die zuständige Direktion setzt die Höhe der Kostenanteile im Einzelnen fest. Sie kann Kostenvorschüsse gewähren, erstmals nach Genehmigung der ersten Jahresrechnung.
 
 ### Aufsicht
-
-### Zuständigkeit für die Hilfeleistung
 
 #### § 4. <a id="art-4"></a>
 
 <sup>1</sup> Die anerkannten Beratungsstellen unterstehen der Aufsicht der zuständigen Direktion. Sie erteilen ihr die für eine sachgerechte Aufsicht erforderlichen Auskünfte.
 
 <sup>2</sup> Sind die Voraussetzungen für eine Anerkennung nicht mehr gegeben, wird diese entzogen.
+
+### Zuständigkeit für die Hilfeleistung
 
 #### § 5. <a id="art-5"></a>
 
@@ -63,7 +63,9 @@ Der Regierungsrat anerkennt Beratungsstellen der Gemeinden und privater Organisa
 
 #### § 6. <a id="art-6"></a>
 
-Polizei, Strafuntersuchungsbehörden und Gerichte gewähren den anerkannten Beratungsstellen Einsicht in die Akten des Verfahrens, in dem das Opfer einer Straftat, das ihre Hilfe in Anspruch nimmt, als geschädigte Person auftritt. Das Akteneinsichtsrecht darf nur insoweit verweigert werden, als dies gemäss Strafprozessordnung auch gegenüber der geschädigten Person selbst zulässig wäre.
+Polizei, Strafuntersuchungsbehörden und Gerichte gewähren den anerkannten Beratungsstellen Einsicht in die Akten des Verfahrens, in dem das Opfer einer Straftat, das ihre Hilfe in Anspruch nimmt, als geschädigte Person auftritt. Das Akteneinsichtsrecht darf nur insoweit verweigert werden, als dies gemäss Strafprozessordnung[^art_6-1] auch gegenüber der geschädigten Person selbst zulässig wäre.
+
+[^art_6-1]: SR 312.0.
 
 ### Ausbildung des Personals der Beratungsstellen
 
@@ -81,11 +83,12 @@ Der Regierungsrat kann die Anforderungen an die Ausbildung des Personals, welche
 
 <sup>2</sup> Die Opferhilfestelle setzt auf Gesuch des Opfers einer Straftat die Höhe von Entschädigung und Genugtuung im Sinne des Opferhilfegesetzes fest und richtet diese aus. Sie richtet sich dabei nach der Gerichtspraxis.
 
-<sup>3</sup> Das Personal der kantonalen Opferhilfestelle unterliegt nicht der Anzeigepflicht gemäss § 21 StPO[^art_8-1].
+<sup>3</sup> Das Personal der kantonalen Opferhilfestelle unterliegt nicht der Anzeigepflicht gemäss § 167 GOG[^art_8-1].[^art_8-2]
 
 <sup>4</sup> Der Regierungsrat erlässt eine Verordnung über Unterstellung und Verfahren der Opferhilfestelle.
 
-[^art_8-1]: LS 321.
+[^art_8-1]: LS 211.1.
+[^art_8-2]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ### Verfahren
 
@@ -101,8 +104,6 @@ Benötigt das Opfer sofortige finanzielle Hilfe oder können die Folgen der Stra
 
 ### Berechnung der Entschädigung
 
-### Verzicht auf Begründung
-
 #### § 11.[^art_11-1] <a id="art-11"></a>
 
 <sup>1</sup> Die Entschädigung richtet sich nach dem Schaden und den wirtschaftlichen Verhältnissen des Opfers.
@@ -110,6 +111,8 @@ Benötigt das Opfer sofortige finanzielle Hilfe oder können die Folgen der Stra
 <sup>2</sup> Bei der Bestimmung der anrechenbaren Einnahmen des Opfers werden Einkommen und Vermögen der Person, welche die Straftat begangen hat, nicht berücksichtigt, wenn diese und das Opfer verheiratet oder verwandt sind, eine eingetragene Partnerschaft bilden oder in Hausgemeinschaft leben.
 
 [^art_11-1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+
+### Verzicht auf Begründung
 
 #### § 12. <a id="art-12"></a>
 
@@ -129,11 +132,11 @@ b. für Opfer, die zur Zeit der Straftat mit der Täterin oder dem Täter in Hau
 
 ### Zustelladresse
 
-### Ansprüche gegenüber der Täterin oder dem Täter
-
 #### § 14. <a id="art-14"></a>
 
 Hat die gesuchstellende Person weder Wohnsitz noch eine Vertretung in der Schweiz, hat sie eine Zustelladresse im Kanton zu bezeichnen. Kommt sie dieser Aufforderung nicht nach, kann die Zustellung durch Veröffentlichung erfolgen oder mit der gleichen Wirkung unterbleiben.
+
+### Ansprüche gegenüber der Täterin oder dem Täter
 
 #### § 15. <a id="art-15"></a>
 
@@ -151,9 +154,7 @@ Das Opfer kann gegen den Entscheid der kantonalen Opferhilfestelle über Entsch�
 
 ## D. Änderung bisherigen Rechts
 
-### Vorläufige Anpassung Übergangsbestimmungen
-
-#### § 17. <a id="art-17"></a>
+### § 17. <a id="art-17"></a>
 
 Die nachstehenden Gesetze werden wie folgt geändert: . . .[^art_17-1]
 
@@ -161,15 +162,15 @@ Die nachstehenden Gesetze werden wie folgt geändert: . . .[^art_17-1]
 
 ## E. Schlussbestimmungen
 
-### § 18. <a id="art-18"></a>
+### Vorläufige Anpassung Übergangsbestimmungen
+
+#### § 18. <a id="art-18"></a>
 
 Der Regierungsrat ist berechtigt, das Gesetz durch Verordnung an übergeordnetes Recht vorläufig anzupassen.
 
-### § 19. <a id="art-19"></a>
+#### § 19. <a id="art-19"></a>
 
-Die Bestimmungen über die Beschwerde an das Sozialversicherungsgericht (§ 16) sowie über den Rekurs an eine gerichtliche Instanz bei Einstellung oder Nichtanhandnahme von Strafuntersuchungen (§ 402 StPO)[^art_19-1] finden auch auf Rechtsmittelverfahren Anwendung, die bei Inkrafttreten bereits hängig sind.
-
-[^art_19-1]: LS 321.
+Die Bestimmungen über die Beschwerde an das Sozialversicherungsgericht (§ 16) sowie über den Rekurs an eine gerichtliche Instanz bei Einstellung oder Nichtanhandnahme von Strafuntersuchungen (§ 402 StPO) finden auch auf Rechtsmittelverfahren Anwendung, die bei Inkrafttreten bereits hängig sind.
 
 ### Inkrafttreten
 
