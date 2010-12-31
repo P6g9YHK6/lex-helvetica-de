@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [20.2216](20.2216%20Reglement%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Bundesgesetzgebung%20%C3%BCber%20die%20Unfallversicherung.md) | Reglement über die Einführung der Bundesgesetzgebung über die Unfallversicherung |  | 1984-01-01 | 1984-01-01 |
 | [20.2221](20.2221%20Verordnung%20%C3%BCber%20die%20Rechtspflege%20in%20der%20Unfallversicherung.md) | Verordnung über die Rechtspflege in der Unfallversicherung |  | 1995-06-01 | 1995-06-01 |
 | [20.2231](20.2231%20Gesetz%20%C3%BCber%20die%20Langzeitpflege.md) | Gesetz über die Langzeitpflege |  | 2011-01-01 | 2011-01-01 |
+| [20.2235](20.2235%20Verordnung%20%C3%BCber%20die%20Akut-%20und%20%C3%9Cbergangspflege.md) | Verordnung über die Akut- und Übergangspflege |  | 2011-01-01 | 2011-01-01 |
