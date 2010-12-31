@@ -4,7 +4,7 @@ nr: "351"
 title: "Gewaltschutzgesetz"
 short: "GSG"
 link: "https://www.lexfind.ch/fe/de/tol/23422"
-version_date: "2010-07-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "2007-04-01"
 source_format: "pdf"
@@ -173,7 +173,9 @@ a. die Gefährdung gemäss § 2 Abs. 1 schwer wiegend und unmittelbar ist und n
 
 b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
-<sup>2</sup> Die Polizei darf eine Person nicht länger als notwendig, längstens aber 24 Stunden in Gewahrsam behalten.
+<sup>2</sup> Die Polizei darf eine Person nicht länger als notwendig, längstens aber 24 Stunden in Gewahrsam behalten. Die Rechtmässigkeit des Gewahrsams wird auf Gesuch der betroffenen Person durch das zuständige Gericht überprüft. Dem Begehren kommt keine aufschiebende Wirkung zu.[^art_13-1]
+
+[^art_13-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ### Verlängerung
 
@@ -181,12 +183,13 @@ b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
 <sup>1</sup> Ist ein Gewahrsam von mehr als 24 Stunden notwendig, so stellt die Polizei innert 24 Stunden ab Beginn des Gewahrsams dem zuständigen Gericht gemäss § 8 Abs. 2 einen begründeten Antrag auf Verlängerung.
 
-<sup>2</sup> Das Gericht hört die gefährdende Person an und entscheidet innert zwei Arbeitstagen ab Antragseingang. Die Verlängerung erfolgt für längstens vier Tage. Die §§ 60 ff. StPO[^art_14-1] sind sinngemäss anzuwenden.
+<sup>2</sup> Das Gericht hört die gefährdende Person an und entscheidet innert zweier Arbeitstage ab Antragseingang. Die Verlängerung erfolgt für längstens vier Tage. Art. 224 ff. StPO[^art_14-1] sind sinngemäss anzuwenden.[^art_14-2]
 
-<sup>3</sup> Der Entscheid ist mit Beschwerde beim Verwaltungsgericht anfechtbar. § 11 a gilt sinngemäss.[^art_14-2]
+<sup>3</sup> Der Entscheid ist mit Beschwerde beim Verwaltungsgericht anfechtbar. § 11 a gilt sinngemäss.[^art_14-3]
 
-[^art_14-1]: LS 321.
-[^art_14-2]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^art_14-1]: SR 312.0.
+[^art_14-2]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^art_14-3]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 
 ## E. Flankierende Massnahmen
 
@@ -236,5 +239,3 @@ Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^art_19-1] wird wie folgt geänd
 
 [^art_19-1]: LS 211.1.
 [^art_19-2]: Text siehe OS 61, 445.
-
-<sup>6</sup> SR 312.
