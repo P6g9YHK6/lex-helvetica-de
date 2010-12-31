@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [816.11](816.11%20Vollziehungsverordnung%20zum%20Lebensmittelgesetz.md) | Vollziehungsverordnung zum Lebensmittelgesetz |  | 2004-01-01 | 2007-08-01 |
+| [816.11](816.11%20Vollziehungsverordnung%20zum%20Lebensmittelgesetz.md) | Vollziehungsverordnung zum Lebensmittelgesetz |  | 2004-01-01 | 2011-01-01 ([OW OGS 2010, 076 - ABl 2010, 2319](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/570/pdf_file)) |
 | [816.111](816.111%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelkontrolle.md) | Vereinbarung über den Vollzug der Lebensmittelkontrolle |  | 1998-01-01 | 1998-01-01 |
 | [816.2](816.2%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2009-01-01 ([OW OGS 2008, 083 - ABl 2008, 1790](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1111/pdf_file)) |
 | [816.21](816.21%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2004-01-01 |
