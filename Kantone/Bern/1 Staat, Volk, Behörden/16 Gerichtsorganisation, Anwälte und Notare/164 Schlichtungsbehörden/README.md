@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [164.211](164.211%20Gesch%C3%A4ftsreglement%20der%20regionalen%20Schlichtungsbeh%C3%B6rde%20Berner%20Jura-Seeland%20%28GeschR%20SB%20BJS%29.md) | Geschäftsreglement der regionalen Schlichtungsbehörde Berner Jura-Seeland | GeschR SB BJS | 2011-01-01 | 2011-01-01 |
 | [164.212](164.212%20Gesch%C3%A4ftsreglement%20der%20regionalen%20Schlichtungsbeh%C3%B6rde%20Emmental-Oberaargau%20%28GeschR%20SB%20EO%29.md) | Geschäftsreglement der regionalen Schlichtungsbehörde Emmental-Oberaargau | GeschR SB EO | 2011-01-01 | 2011-01-01 |
 | [164.213](164.213%20Gesch%C3%A4ftsreglement%20der%20regionalen%20Schlichtungsbeh%C3%B6rde%20Bern-Mittelland%20%28GeschR%20SB%20BM%29.md) | Geschäftsreglement der regionalen Schlichtungsbehörde Bern-Mittelland | GeschR SB BM | 2011-01-01 | 2011-01-01 |
+| [164.214](164.214%20Gesch%C3%A4ftsreglement%20der%20regionalen%20Schlichtungsbeh%C3%B6rde%20Oberland%20%28GeschR%20SB%20BO%29.md) | Geschäftsreglement der regionalen Schlichtungsbehörde Oberland | GeschR SB BO | 2011-01-01 | 2011-01-01 |
