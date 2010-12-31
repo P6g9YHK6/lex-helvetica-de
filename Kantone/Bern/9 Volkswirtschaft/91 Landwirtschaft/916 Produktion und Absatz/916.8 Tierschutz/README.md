@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.812](916.812%20Kantonale%20Tierschutzverordnung%20%28KTSchV%29.md) | Kantonale Tierschutzverordnung | KTSchV | 1997-01-01 | 2009-04-01 |
+| [916.812](916.812%20Kantonale%20Tierschutzverordnung%20%28KTSchV%29.md) | Kantonale Tierschutzverordnung | KTSchV | 1997-01-01 | 2011-01-01 |
