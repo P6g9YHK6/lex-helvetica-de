@@ -4,84 +4,30 @@ nr: "225"
 title: "Grundbuch-Gesetz"
 short: "GBG"
 link: "https://www.lexfind.ch/fe/de/tol/10528"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-SRL-Nummer 225
+# Nr. 225 Grundbuch-Gesetz 
 
-Titel Grundbuch-Gesetz
+## vom 14. Juli 1930* (Stand 1. Januar 2011)
 
-Abkürzung GBG
+Der Grosse Rat des Kantons Luzern,
 
-Datum 14. Juli 1930
-
-Inkrafttreten 13. Oktober 1930
-
-Fundstelle G XI 218
-
-# Tabelle (23KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (114KB) |
-|---|---|---|
-
-Tabelle der Änderungen des Grundbuch-Gesetzes vom 14. Juli 1930 (G XI 218)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Band/Jahrgang Seite |  | Änderung |
-| 1.  G über die öffentlichen Beurkundungen | 8. 5. 44 | K 1944 513 | G XIII 107 | § 27 | geändert |
-| 2.  G über die Abänderung des Grundbuch- Gesetzes vom 14. Juli 1930 | 26. 7. 49 | K 1949 609 | G XIV 154 | § 29 | geändert |
-| 3.  G über die Abänderung des Grundbuch- Gesetzes | 25. 1. 65 | K 1965 134 | G XVI 617 | § 7 § 9 | aufgehoben geändert |
-| 4.  G über die Abänderung des G über die Gerichtsorganisation und die Zivilprozessordnung | 15. 4. 69 | K 1969 562 | G XVII 502 | § 33 | aufgehoben |
-| 5.  G über die Abänderung des G über die Stempelabgaben (Stempelgesetz) | 10. 4. 72 | K 1972 560 | G XVIII 162 | § 30 | aufgehoben |
-| 6.  G über die öffentlichen Beurkundungen (Beurkundungsgesetz) | 18. 9.73 | K 1973 1182 | G XVIII 361 | § 26 | aufgehoben |
-| 7.  G über die Handänderungssteuer | 28. 6. 83 | K 1983 836 | G 1983 151 | § 29 | geändert |
-| 8.  Änderung | 2. 12. 91 | K 1991 2800 | G 1992 34 | § 23 | geändert |
-| 9.  Änderung | 22. 11. 93 | K 1993 2899 | G 1994 135 | § 2 | geändert |
-| 10.  Änderung | 17. 9. 96 | K 1996 2554 | G 1996 287 | § 21 | geändert |
-| 11.  Änderung | 14. 6. 99 | K 1999 1537 | G 1999 245 | §§ 29, 32 | aufgehoben |
-| §§ 2, 23 | geändert |
-
-### § 23a <a id="art-23a"></a>
-
-eingefügt
-
-| 12. | Personalgesetz | 26. 6. 01 | K 2001 1707 | G 2002 305 | § 2 | geändert |
-|---|---|---|---|---|---|---|
-| 13. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 23 | geändert |
-| 14. | Änderung | 19. 3. 07 | K 2007 740 | G 2007 108 | §§ 20, 28 | geändert |
-| 15. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
-| 16. | Änderung | 28. 4. 08 | K 2008 1164 | G 2008 274 | § 22 | aufgehoben |
-
-### § 31 <a id="art-31"></a>
-
-geändert
-
-### § 32 <a id="art-32"></a>
-
-eingefügt
-
-## SRL Nr. 225
-
-## Grundbuch-Gesetz
-
-## vom 14. Juli 1930*
-
-Der Grosse Rat des Kantons Luzern, auf den Vorschlag des Regierungsrates[^vom_14_juli_1930-1] und das Gutachten einer Kommission,[^vom_14_juli_1930-2]
+auf den Vorschlag des Regierungsrates[^vom_14_juli_1930_stand_1_januar_2011-1] und das Gutachten einer Kommission,[^vom_14_juli_1930_stand_1_januar_2011-2]
 
 beschliesst:
 
-[^vom_14_juli_1930-1]: GR 1930 48
-[^vom_14_juli_1930-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_14_juli_1930_stand_1_januar_2011-1]: GR 1930 48
+[^vom_14_juli_1930_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
-### § 1 <a id="art-1"></a>
+### § 1[^art_1-1] <a id="art-1"></a>
 
-Jeder der sechs Amtsgerichtsbezirke des Kantons bildet einen Grundbuchkreis.
+Es bestehen folgende Grundbuchkreise: a. Grundbuchkreis Luzern West, bestehend aus den Gemeinden des Gerichtsbezirkes Willisau mit Standort im Raum Entlebuch, b. Grundbuchkreis Luzern Ost, bestehend aus den Gemeinden der Gerichtsbezirke Luzern, Kriens und Hochdorf mit Standort im Raum Luzern.
+
+[^art_1-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ### § 2 <a id="art-2"></a>
 
@@ -96,9 +42,9 @@ Jeder der sechs Amtsgerichtsbezirke des Kantons bildet einen Grundbuchkreis.
 
 ### § 3 <a id="art-3"></a>
 
-<sup>1</sup> Das Obergericht bezeichnet für jeden Grundbuchverwalter einen Stellvertreter.
+<sup>1</sup> Das Obergericht bezeichnet für jeden Grundbuchverwalter einen Stellvertreter. 2
 
-<sup>2</sup> Der Stellvertreter tritt in Tätigkeit, wenn der Grundbuchverwalter sich im Ausstande befindet, in der Ausübung seines Amtes verhindert oder eingestellt ist oder wenn infolge Ablebens eine Stelle unbesetzt ist. 2
+<sup>2</sup> Der Stellvertreter tritt in Tätigkeit, wenn der Grundbuchverwalter sich im Ausstande befindet, in der Ausübung seines Amtes verhindert oder eingestellt ist oder wenn infolge Ablebens eine Stelle unbesetzt ist.
 
 ### § 4 <a id="art-4"></a>
 
@@ -112,13 +58,11 @@ Der Regierungsrat erlässt auf den Vorschlag des Obergerichtes die Vorschriften 
 
 <sup>3</sup> Ausnahmsweise kann das Obergericht einem Bewerber um die Stelle des Grundbuchverwalters die Prüfung erlassen, wenn er sich sonstwie über seine Fähigkeit zur Grundbuchführung hinreichend ausweisen kann.
 
-### § 6 <a id="art-6"></a>
+### § 6[^art_6-1] <a id="art-6"></a>
 
-Das Grundbuchamt befindet sich in der Regel am Sitze des Amtsgerichtes. In Ausnahmefällen kann der Kantonsrat[^art_6-1] einen andern Sitz des Grundbuchverwalters bestimmen.
+[^art_6-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-[^art_6-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
-
-### § 7 [^art_7-1] <a id="art-7"></a>
+### § 7[^art_7-1] <a id="art-7"></a>
 
 [^art_7-1]: Aufgehoben durch Änderung vom 25. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 617).
 
@@ -132,11 +76,9 @@ Die Bereinigung der bestehenden Eintragungen und die Anlage des Grundbuches erfo
 
 <sup>2</sup> Wenn die Verhältnisse es rechtfertigen, kann das Obergericht das Grundbuch für Teilgebiete der Einwohnergemeinde in Kraft setzen und in solchen Fällen die Weiterführung des Handänderungs- und Hypothekarprotokolls für das übrige Gemeindegebiet dem Grundbuchamt übertragen.
 
-<sup>3</sup> Das Obergericht macht diese Beschlüsse öffentlich bekannt.
+<sup>3</sup> Das Obergericht macht diese Beschlüsse öffentlich bekannt. 3
 
-<sup>4</sup> Dingliche Rechte, die noch nicht eingetragen, aber eintragspflichtig sind, erlöschen, wenn sie nicht binnen zweier Jahre zur Eintragung angemeldet werden. Das Obergericht 3
-
-hat in seiner Bekanntmachung den Zeitpunkt anzugeben, von dem an diese Verwirkungsfrist zu laufen beginnt, und die Folge ihrer Nichtbeachtung anzudrohen.
+<sup>4</sup> Dingliche Rechte, die noch nicht eingetragen, aber eintragspflichtig sind, erlöschen, wenn sie nicht binnen zweier Jahre zur Eintragung angemeldet werden. Das Obergericht hat in seiner Bekanntmachung den Zeitpunkt anzugeben, von dem an diese Verwirkungsfrist zu laufen beginnt, und die Folge ihrer Nichtbeachtung anzudrohen.
 
 [^art_9-1]: Fassung gemäss Änderung vom 25. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 617).
 
@@ -164,11 +106,11 @@ Unter der alten Rechtsordnung entstandene dingliche Rechte, die nach Grundbuchre
 
 <sup>1</sup> Die Einzinsereien und die überlangenden Pfandrechte sind während des Bereinigungsverfahrens abzulösen.
 
-<sup>2</sup> Das Nähere über die Ablösung und die Mitwirkung der Einzinserkasse regelt ein Dekret des Grossen Rates.
+<sup>2</sup> Das Nähere über die Ablösung und die Mitwirkung der Einzinserkasse regelt ein Dekret des Grossen Rates. 4
 
 ### § 15 <a id="art-15"></a>
 
-<sup>1</sup> Der Bereinigungsbeamte kann die Umwandlung bestehender Pfandtitel des alten Rechtes in Pfandtitel des Zivilgesetzbuches verfügen, wenn die Verhältnisse es erfordern. 4
+<sup>1</sup> Der Bereinigungsbeamte kann die Umwandlung bestehender Pfandtitel des alten Rechtes in Pfandtitel des Zivilgesetzbuches verfügen, wenn die Verhältnisse es erfordern.
 
 <sup>2</sup> Ebenso ist er berechtigt, eine Neuausfertigung bestehender Pfandtitel des Zivilgesetzbuches zu verfügen, wenn die Titel mit den grundbuchlichen Eintragungen nicht mehr übereinstimmen und eine Berichtigung im Titel selbst nicht möglich ist.
 
@@ -194,9 +136,9 @@ Der Staat und die Gemeinden leisten an die Kosten, die bei der Ablösung der Ein
 
 ### § 20 <a id="art-20"></a>
 
-<sup>1</sup> Die Kosten der Bereinigung der dinglichen Rechte und der Einführung des Grundbuches sind, soweit damit die Grundeigentümer belastet werden, von der Gemeinde, spätestens nachdem das Grundbuch für die Gemeinde in Kraft gesetzt ist, einzuziehen.[^art_20-1]
+<sup>1</sup> Die Kosten der Bereinigung der dinglichen Rechte und der Einführung des Grundbuches sind, soweit damit die Grundeigentümer belastet werden, von der Gemeinde, spätestens nachdem das Grundbuch für die Gemeinde in Kraft gesetzt ist, einzuziehen.[^art_20-1] 5
 
-<sup>2</sup> Für die Betreffnisse der Grundeigentümer besteht zugunsten der Gemeinde ein gesetzliches Grundpfandrecht ohne Eintragung auf die Dauer von zwei Jahren seit Verfall. 5
+<sup>2</sup> Für die Betreffnisse der Grundeigentümer besteht zugunsten der Gemeinde ein gesetzliches Grundpfandrecht ohne Eintragung auf die Dauer von zwei Jahren seit Verfall.
 
 [^art_20-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
@@ -204,7 +146,7 @@ Der Staat und die Gemeinden leisten an die Kosten, die bei der Ablösung der Ein
 
 Das Obergericht erlässt durch Verordnung nähere Vorschriften über a. das Verfahren für die Einführung des Grundbuchs, die Bereinigung der dinglichen Rechte sowie die Gebühren des Einführungsverfahrens und die Einführungskosten, b. die Organisation, das System und die technischen Einzelheiten der Grundbuchführung, namentlich über die Führung des Grundbuchs mit elektronischer Datenverarbeitung (EDV), c. Art und Umfang des Zugriffs von Behörden und Urkundspersonen auf die Daten des mit EDV geführten Grundbuchs.
 
-[^art_21-1]: Fassung gemäss Änderung vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 287). Vom Bund genehmigt am 2. Juni 1998. 
+[^art_21-1]: Fassung gemäss Änderung vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 287). 
 
 ### § 22[^art_22-1] <a id="art-22"></a>
 
@@ -222,18 +164,18 @@ Das Obergericht erlässt durch Verordnung nähere Vorschriften über a. das Verf
 
 <sup>5</sup> Für die Eintragung einer Wasserrechtskonzession oder eines Bergwerks beträgt die Gebühr 100 bis 10000 Franken.
 
-<sup>6</sup> Für die übrigen Verrichtungen setzt der Regierungsrat unter Würdigung der rechtlichen und wirtschaftlichen Bedeutung des Vorgangs die Gebühren in einer Verordnung fest.
+<sup>6</sup> Für die übrigen Verrichtungen setzt der Regierungsrat unter Würdigung der rechtlichen und wirtschaftlichen Bedeutung des Vorgangs die Gebühren in einer Verordnung fest. 6
 
 <sup>7</sup> Das Grundbuchamt ist berechtigt, vor der Eintragung Bezahlung oder Sicherstellung der Gebühren und Auslagen zu verlangen.[^art_23-3]
 
-<sup>8</sup> Für die Gebühren und Auslagen haften die Parteien solidarisch.[^art_23-4] 6
+<sup>8</sup> Für die Gebühren und Auslagen haften die Parteien solidarisch.[^art_23-4]
 
 [^art_23-1]: Fassung gemäss Änderung vom 2. Dezember 1991, in Kraft seit dem 1. April 1992 (G 1992 34).
 [^art_23-2]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316). 
 [^art_23-3]: Gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245), wurde Absatz 7 neu gefasst und Absatz 8 eingefügt. 
 [^art_23-4]: Gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245), wurde Absatz 7 neu gefasst und Absatz 8 eingefügt. 
 
-### § 23a[^art_23a-1] <a id="art-23a-2"></a>
+### § 23a[^art_23a-1] <a id="art-23a"></a>
 
 <sup>1</sup> Für die Gebühren und Auslagen besteht ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht für die Dauer von zwei Jahren seit Fälligkeit.
 
@@ -245,13 +187,9 @@ Das Obergericht erlässt durch Verordnung nähere Vorschriften über a. das Verf
 
 Die Grundbuchverwalter haben dem Staate Sicherheit im Betrage von 10000 bis 20000 Franken zu leisten, die im einzelnen Falle durch das Obergericht festzusetzen ist.
 
-### § 25 <a id="art-25"></a>
+### § 25[^art_25-1] <a id="art-25"></a>
 
-<sup>1</sup> Die Amtsgerichtspräsidenten haben im Sinne von Art. 857 Abs. 2 des Zivilgesetzbuches[^art_25-1] neben dem Grundbuchverwalter die Gülten und Schuldbriefe zu unterzeichnen.
-
-<sup>2</sup> Das Obergericht kann die vorübergehende oder dauernde Übertragung dieser Obliegenheit an ein anderes Mitglied des Amtsgerichtes verfügen.
-
-[^art_25-1]: SR 210
+[^art_25-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ### § 26[^art_26-1] <a id="art-26"></a>
 
@@ -281,7 +219,7 @@ Die Grundbuchverwalter haben dem Staate Sicherheit im Betrage von 10000 bis 2000
 
 [^art_30-1]: Aufgehoben durch G über die Abänderung des G über die Stempelabgaben (Stempelgesetz) vom 10. April 1972, in Kraft seit dem 1. Juli 1972 (G XVIII 162). 
 
-### § 31 <a id="art-31-2"></a>
+### § 31 <a id="art-31"></a>
 
 <sup>1</sup> Das Obergericht ist die kantonale Aufsichtsbehörde für die Grundbuchämter, den Grundbuchinspektor und die Tätigkeit der öffentlichen Urkundspersonen im Grundstückverkehr.
 
@@ -292,7 +230,7 @@ Die Grundbuchverwalter haben dem Staate Sicherheit im Betrage von 10000 bis 2000
 [^art_31-1]: SR 210
 [^art_31-2]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 274).
 
-### § 32[^art_32-1] <a id="art-32-2"></a>
+### § 32[^art_32-1] <a id="art-32"></a>
 
 <sup>1</sup> Die Grundbuchverwalter und der Grundbuchinspektor haben vor dem Obergericht den Eid oder das Gelübde abzulegen.
 
@@ -325,4 +263,4 @@ Namens des Grossen Rates Der Präsident: J. Wismer Die Sekretäre: Jos. Theiler,
 
 [^art_35-1]: Dieses Gesetz wurde am 18. Juli 1930 im Kantonsblatt veröffentlicht (K 1930 740). Die Referendumsfrist lief am 27. August 1930 unbenützt ab (K 1930 1125). 
 
-\* G XI 218. Vom Bundesrat am 29. September 1930 genehmigt.
+\* G XI 218; Abkürzung GBG. Vom Bundesrat am 29. September 1930 genehmigt.

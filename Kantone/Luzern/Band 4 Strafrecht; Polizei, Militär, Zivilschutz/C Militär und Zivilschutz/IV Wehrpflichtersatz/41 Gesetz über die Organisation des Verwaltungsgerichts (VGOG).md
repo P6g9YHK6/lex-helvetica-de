@@ -4,85 +4,24 @@ nr: "41"
 title: "Gesetz über die Organisation des Verwaltungsgerichts"
 short: "VGOG"
 link: "https://www.lexfind.ch/fe/de/tol/10121"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-SRL-Nummer 41
+# Nr. 41 Gesetz über die Organisation des Verwaltungsgerichts 
 
-Titel Gesetz über die Organisation des Verwaltungsgerichts
-
-Abkürzung VGOG
-
-Datum 3. Juli 1972
-
-Inkrafttreten 1. Juni 1973
-
-Fundstelle G XVIII 189
-
-# Tabelle (21KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (118KB) |
-|---|---|---|
-
-Tabelle der Änderungen des Gesetzes über die Organisation des Verwaltungsgerichts vom 3. Juli 1972 (G XVIII 189)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1. | G über die Betreu- 10. 3. 81 | K 1981 262 | G 1981 53 | §§ 2, 3, 7 | geändert |
-
-ung Erwachsener und die fürsorgerische Freiheitsentziehung
-
-| 2. | G über das Nieder- 22. 5. 89 | K 1989 946 | G 1989 305 | § 7 | geändert |
-|---|---|---|---|---|---|
-
-lassungswesen, Änderung
-
-| 3. | Änderung | 17. 6. 91 | K 1991 1480 | G 1991 245 | §§ 7, 8 | geändert |
-|---|---|---|---|---|---|---|
-| 4. | G über die Ge- | 25. 6. 96 | K 1996 1780 | G 1996 173 | Ingress; §§ 2, 4, 5, 7, 10 | geändert |
-| richtsorganisation, | §§ 8a, 9a | eingefügt |
-
-Änderung
-
-| 5. | Änderung | 12. 2. 01 | K 2001 349 | G 2001 97 | §§ 1, 4, 7, 10 | geändert |
-|---|---|---|---|---|---|---|
-
-### § 6a <a id="art-6a"></a>
-
-|  |  |  |  |  | eingefügt |
-|---|---|---|---|---|---|
-| 6.  Organisationsgesetz, Änderung | 26. 3. 01 | K 2001 817 | G 2001 125 | §§ 5, 9a | geändert |
-| 7.  G über die Ge- | 20. 1. 03 | K 2003 175 | G 2003 35 | § 2 | geändert |
-
-richtsorganisation, Änderung
-
-| 8. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 2, 9a | geändert |
-|---|---|---|---|---|---|---|
-| §§ 4a, 9b–9d | eingefügt |
-| 9. | Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
-| 10. | Änderung | 28. 4. 08 | K 2008 1156 | G 2008 268 | §§ 4, 4a | geändert |
-| 11. | Änderung | 16. 6. 08 | K 2008 1660 | G 2008 333 | § 8a | geändert |
-
-## SRL Nr. 41
-
-## Gesetz über die Organisation des Verwaltungsgerichts 
-
-## vom 3. Juli 1972*
+## vom 3. Juli 1972* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971[^vom_3_juli_1972-1],[^vom_3_juli_1972-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971[^vom_3_juli_1972_stand_1_januar_2011-1],[^vom_3_juli_1972_stand_1_januar_2011-2]
 
 beschliesst:
 
-[^vom_3_juli_1972-1]: GR 1972 179
-[^vom_3_juli_1972-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_3_juli_1972_stand_1_januar_2011-1]: GR 1972 179
+[^vom_3_juli_1972_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ### § 1 Zuständigkeit[^art_1-1] <a id="art-1"></a>
 
@@ -110,11 +49,12 @@ beschliesst:
 
 ### § 3 Wählbarkeit <a id="art-3"></a>
 
-<sup>1</sup> Wählbar als Mitglieder und Ersatzrichter des Verwaltungsgerichts sind die in kantonalen Angelegenheiten stimmberechtigten Bürger.
+<sup>1</sup> Wählbar als Richter und als Ersatzrichter des Verwaltungsgerichts ist, wer über eine abgeschlossene juristische Ausbildung (Master oder Lizentiat) und das Anwaltspatent oder eine gleichwertige Ausbildung verfügt.[^art_3-1]
 
-<sup>2</sup> Die Fachrichter müssen aufgrund ihrer beruflichen Ausbildung und Erfahrung fähig sein, in Streitsachen mit Fragen aus einem bestimmten Sachgebiet wie Medizin, Bauwesen, Landwirtschaft, Buchhaltung oder Schatzungswesen sachkundig mitzuurteilen.[^art_3-1]
+<sup>2</sup> Die Fachrichter müssen aufgrund ihrer beruflichen Ausbildung und Erfahrung fähig sein, in Streitsachen mit Fragen aus einem bestimmten Sachgebiet wie Medizin, Bauwesen, Landwirtschaft, Buchhaltung oder Schatzungswesen sachkundig mitzuurteilen.[^art_3-2]
 
-[^art_3-1]: Fassung gemäss Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981, in Kraft seit dem 1. Juni 1981 (G 1981 53). 
+[^art_3-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^art_3-2]: Fassung gemäss Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981, in Kraft seit dem 1. Juni 1981 (G 1981 53). 
 
 ### § 4[^art_4-1] Wahl <a id="art-4"></a>
 
@@ -143,25 +83,42 @@ beschliesst:
 
 <sup>1</sup> Die Verwaltungsrichter dürfen keine andere Erwerbstätigkeit ausüben und weder der kantonalen noch einer kommunalen Legislative oder Exekutive angehören.
 
-<sup>2</sup> Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission[^art_5-2] des Kantonsrates durch Zustellung sämtlicher Entscheide.
-
-<sup>3</sup> Durch die Nebenerwerbstätigkeit dürfen die Unabhängigkeit und die Vertrauenswürdigkeit des Verwaltungsrichters nicht beeinträchtigt werden. Ausgeschlossen ist insbesondere die Tätigkeit als Anwalt, Sachwalter, Treuhänder, Notar oder ähnliches sowie als Mitarbeiter in der kantonalen Verwaltung.
-
-<sup>4</sup> Im übrigen gelten die Unvereinbarkeitsgründe nach den §§ 3–5 des Gesetzes über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970[^art_5-3].
-
-<sup>5</sup> Das Verwaltungsgericht erlässt ein Reglement über die weiteren Voraussetzungen für die Bewilligung einer Nebenerwerbstätigkeit.
+2–5 ...[^art_5-2]
 
 [^art_5-1]: Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173). 
-[^art_5-2]: Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde in den §§ 5 und 9a die Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkommission» ersetzt. 
-[^art_5-3]: SRL Nr. 50
+[^art_5-2]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-### § 6 Geschäftsordnung <a id="art-6"></a>
+### § 5a[^art_5a-1] Nebenbeschäftigungen <a id="art-5a"></a>
 
-Das Verwaltungsgericht ordnet im Rahmen der Gesetzgebung seine Organisation und den Geschäftsgang durch eine Geschäftsordnung, die der Genehmigung des Kantonsrates bedarf.
+<sup>1</sup> Nebenbeschäftigungen von Richtern sind nicht zulässig, wenn sie die uneingeschränkte Erfüllung der Amtspflicht beeinträchtigen oder mit der Unabhängigkeit und dem Ansehen des Gerichts nicht vereinbar sein könnten.
 
-### § 6a[^art_6a-1] Gesamtbehörde <a id="art-6a-2"></a>
+<sup>2</sup> Will ein Richter eine Nebenbeschäftigung ausüben, hat er eine Bewilligung des Verwaltungsgerichts einzuholen. Nicht bewilligungspflichtig sind Tätigkeiten in Vereinen, Stiftungen oder anderen Organisationen ohne Erwerbszweck.
 
-Die Geschäftsordnung bezeichnet die Angelegenheiten, die das Verwaltungsgericht als Gesamtbehörde unter Mitwirkung der Verwaltungsrichter erledigt. 4
+<sup>3</sup> Für vollamtliche und hauptamtliche Richter sind anwaltliche, notarielle, sachwalterische und treuhänderische Tätigkeiten sowie die Anstellung bei der kantonalen Verwaltung ausgeschlossen.
+
+<sup>4</sup> Das Verwaltungsgericht kann in einer Verordnung die Ausübung von Nebenbeschäftigungen näher regeln.
+
+[^art_5a-1]: Eingefügt durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+
+### § 5b[^art_5b-1] Offenlegung von Interessenbindungen <a id="art-5b"></a>
+
+<sup>1</sup> Beim Amtsantritt unterrichtet jeder Richter das Gericht unter Vorbehalt des Berufsgeheimnisses schriftlich über a. berufliche Haupt- und Nebenbeschäftigungen, b. die Tätigkeit in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten und Stiftungen des privaten und öffentlichen Rechts, 4
+
+c. dauernde Leitungs- und Beratungsfunktionen von Interessengruppen im In- und Ausland, d. die Mitwirkung in Kommissionen und anderen Organen des Bundes, des Kantons und der Gemeinden.
+
+<sup>2</sup> Das Verwaltungsgericht erstellt ein öffentliches Register mit den Angaben der Richter. Es sorgt für die Einhaltung der Offenlegungspflichten.
+
+<sup>3</sup> Änderungen sind dem Verwaltungsgericht auf Beginn des Kalenderjahres zu melden.
+
+[^art_5b-1]: Eingefügt durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+
+### § 6 <a id="art-6"></a>
+
+Geschäftsordnung Das Verwaltungsgericht ordnet im Rahmen der Gesetzgebung seine Organisation und den Geschäftsgang durch eine Geschäftsordnung, die der Genehmigung des Kantonsrates bedarf.
+
+### § 6a[^art_6a-1] <a id="art-6a"></a>
+
+Gesamtbehörde Die Geschäftsordnung bezeichnet die Angelegenheiten, die das Verwaltungsgericht als Gesamtbehörde unter Mitwirkung der Verwaltungsrichter erledigt.
 
 [^art_6a-1]: Eingefügt durch Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 97).
 
@@ -175,7 +132,7 @@ Die Geschäftsordnung bezeichnet die Angelegenheiten, die das Verwaltungsgericht
 
 <sup>4</sup> Wenn die Art der Streitsache es erfordert, kann der Vorsitzende in der Dreier- oder Fünferbesetzung anstelle von Verwaltungsrichtern einen oder mehrere Fachrichter mit der für die Streitsache erforderlichen Sachkunde mitwirken lassen.[^art_7-5]
 
-<sup>5</sup> Die Geschäftsordnung kann für Streitsachen bis zu einem Streitwert von 20000 Franken, für Führerausweisentzüge und andere genau bezeichnete Streitsachen die Zuständigkeit des Einzelrichters vorsehen.[^art_7-6]
+<sup>5</sup> Die Geschäftsordnung kann für Streitsachen bis zu einem Streitwert von 20000 Franken, für Führerausweisentzüge und andere genau bezeichnete Streitsachen die Zuständigkeit des Einzelrichters vorsehen.[^art_7-6] 5
 
 [^art_7-1]: Gemäss Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 97), wurden die Sachüberschrift und Absatz 2 neu gefasst und Absatz 1 aufgehoben. 
 [^art_7-2]: Gemäss Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 97), wurden die Sachüberschrift und Absatz 2 neu gefasst und Absatz 1 aufgehoben. 
@@ -200,9 +157,7 @@ Die Geschäftsordnung bezeichnet die Angelegenheiten, die das Verwaltungsgericht
 
 <sup>1</sup> Der Richter kann Urteile und Entscheide ohne Begründung zustellen.
 
-<sup>2</sup> Den Parteien, den Vorinstanzen und allfälligen beschwerdeberechtigten Instanzen ist mitzuteilen, dass sie innert 30 Tagen seit Zustellung des Rechtsspruchs schriftlich eine 5
-
-Begründung verlangen können, ansonsten das Urteil oder der Entscheid in Rechtskraft erwachse.
+<sup>2</sup> Den Parteien, den Vorinstanzen und allfälligen beschwerdeberechtigten Instanzen ist mitzuteilen, dass sie innert 30 Tagen seit Zustellung des Rechtsspruchs schriftlich eine Begründung verlangen können, ansonsten das Urteil oder der Entscheid in Rechtskraft erwachse.
 
 [^art_8a-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -210,13 +165,15 @@ Begründung verlangen können, ansonsten das Urteil oder der Entscheid in Rechts
 
 <sup>1</sup> In seiner Rechtsprechung ist das Verwaltungsgericht unabhängig und nur an das geltende Recht gebunden.
 
-<sup>2</sup> Nicht anzuwenden hat das Verwaltungsgericht: a. kantonale Erlasse, die gegen das Bundesrecht verstossen; b. dem Referendum nicht unterstehende kantonale Erlasse, die gegen die Staatsverfassung, Staatsverträge oder kantonale Gesetze verstossen.
+<sup>2</sup> Nicht anzuwenden hat das Verwaltungsgericht: a. kantonale Erlasse, die gegen das Bundesrecht verstossen; b. dem Referendum nicht unterstehende kantonale Erlasse, die gegen die Kantonsverfassung[^art_9-1] , Staatsverträge oder kantonale Gesetze verstossen.
+
+[^art_9-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008, wurde die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt (G 2008 256). 
 
 ### § 9a[^art_9a-1] Leistungsauftrag <a id="art-9a"></a>
 
 <sup>1</sup> Das Verwaltungsgericht und die ihm unterstellten Schätzungskommissionen geben sich jährlich je einen Leistungsauftrag. Die Leistungsaufträge der Schätzungskommissionen sind vom Verwaltungsgericht zu genehmigen.
 
-<sup>2</sup> Die Leistungsaufträge umfassen insbesondere a. die zu erbringenden Leistungen, b. die bei jeder Leistung zu erreichenden Ziele und Leistungszahlen, c. das zur Verfügung stehende Globalbudget, d. die allgemeinen Rahmenbedingungen.
+<sup>2</sup> Die Leistungsaufträge umfassen insbesondere a. die zu erbringenden Leistungen, b. die bei jeder Leistung zu erreichenden Ziele und Leistungszahlen, c. das zur Verfügung stehende Globalbudget, d. die allgemeinen Rahmenbedingungen. 6
 
 <sup>3</sup> Die Leistungsaufträge haben gegenüber dem Kantonsrat informativen Charakter, ausgenommen die Globalbudgets, die der Kantonsrat beschliesst.
 
@@ -230,15 +187,15 @@ Begründung verlangen können, ansonsten das Urteil oder der Entscheid in Rechts
 
 [^art_9b-1]: Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
-### § 9c[^art_9c-1] Globalbudget <a id="art-9c"></a>
+### § 9c[^art_9c-1] <a id="art-9c"></a>
 
-Das Verwaltungsgericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Kantonsrates ein oder mehrere Globalbudgets für sich und die ihm unterstellten Schätzungskommissionen. 6
+Globalbudget Das Verwaltungsgericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Kantonsrates ein oder mehrere Globalbudgets für sich und die ihm unterstellten Schätzungskommissionen.
 
 [^art_9c-1]: Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
-### § 9d[^art_9d-1] Controlling <a id="art-9d"></a>
+### § 9d[^art_9d-1] <a id="art-9d"></a>
 
-Das Verwaltungsgericht und die ihm unterstellten Schätzungskommissionen nehmen das Controlling eigenständig wahr.
+Controlling Das Verwaltungsgericht und die ihm unterstellten Schätzungskommissionen nehmen das Controlling eigenständig wahr.
 
 [^art_9d-1]: Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 
@@ -254,14 +211,16 @@ Das Verwaltungsgericht und die ihm unterstellten Schätzungskommissionen nehmen 
 
 <sup>1</sup> Das Verwaltungsgericht steht unter der Oberaufsicht des Kantonsrates.
 
-<sup>2</sup> Über seine Geschäftsführung erstattet das Verwaltungsgericht dem Kantonsrat alle zwei Jahre und auf dessen Verlangen auch in der Zwischenzeit Bericht.
+<sup>2</sup> Über seine Geschäftsführung erstattet das Verwaltungsgericht dem Kantonsrat alle zwei Jahre und auf dessen Verlangen auch in der Zwischenzeit Bericht. 7
 
-### § 12 Inkrafttreten <a id="art-12"></a>
+### § 12 <a id="art-12"></a>
 
-Das Gesetz tritt gleichzeitig mit den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege, die das Verwaltungsgericht betreffen, am 1. Juni 1973 in Kraft.[^art_12-1]
+Inkrafttreten Das Gesetz tritt gleichzeitig mit den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege, die das Verwaltungsgericht betreffen, am 1. Juni 1973 in Kraft.[^art_12-1]
 
 Luzern, 3. Juli 1972
 
 Im Namen des Grossen Rates Der Präsident: Dr. Hans Frei Die Sekretäre: Peter Emmenegger, Kurt Stalder
 
 [^art_12-1]: Das Gesetz wurde am 22. Juli 1972 im Kantonsblatt veröffentlicht (K 1972 1111). Die Referendumsfrist lief am 20. September 1972 unbenützt ab (K 1972 1592). 
+
+\* G XVIII 189; Abkürzung VGOG
