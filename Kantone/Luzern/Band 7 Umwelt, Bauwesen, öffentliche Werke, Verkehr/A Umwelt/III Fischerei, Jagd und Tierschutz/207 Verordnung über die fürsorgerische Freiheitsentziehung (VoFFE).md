@@ -4,27 +4,28 @@ nr: "207"
 title: "Verordnung über die fürsorgerische Freiheitsentziehung"
 short: "VoFFE"
 link: "https://www.lexfind.ch/fe/de/tol/10558"
-version_date: "2005-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-# SRL- 207 Nummer
+SRL-Nummer 207
 
-## Verordnung über die fürsorgerische Freiheitsentziehung Titel
+Titel Verordnung über die fürsorgerische Freiheitsentziehung
 
-## Abkürzung
+Abkürzung
 
-## Datum 25. September 2001
+Datum 25. September 2001
 
-## Inkrafttreten 1. Januar 2002
+Inkrafttreten 1. Januar 2002
 
-## Fundstelle
+Fundstelle G 2001 461
 
-## Tabelle (23KB) Änderungen
+Änderungen Tabelle (76KB)
 
-## Rechtstext HTML PDF (96KB)
+| Rechtstext | HTML | PDF (138KB) |
+|---|---|---|
 
 Tabelle der Änderungen der Verordnung über die fürsorgerische Freiheitsentziehung vom 25. September 2001 (G 2001 461)
 
@@ -33,8 +34,9 @@ Tabelle der Änderungen der Verordnung über die fürsorgerische Freiheitsentzie
 | Änderung | Jahrgang | Jahrgang | Änderung |
 | Seite | Seite |
 | 1. | Änderung | 14. 12. 04 | — | G 2004 608 | § 3 | geändert |
+| 2. | Änderung | 14. 12. 10 | — | G 2010 358 | § 5 | geändert |
 
-## SRL Nr. 207
+# SRL Nr. 207
 
 ## Verordnung über die fürsorgerische Freiheitsentziehung 
 
@@ -100,7 +102,9 @@ Weiterführung der Massnahme
 
 ### § 7 <a id="art-7"></a>
 
-Aufhebung eines Erlasses Die Verordnung über die fürsorgerische Freiheitsentziehung vom 28. August 2001[^art_7-1] wird aufgehoben.
+Aufhebung eines Erlasses
+
+Die Verordnung über die fürsorgerische Freiheitsentziehung vom 28. August 2001[^art_7-1] wird aufgehoben.
 
 [^art_7-1]: G 2001 268 (SRL Nr. 209a)
 
