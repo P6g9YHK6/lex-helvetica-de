@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [161.111.2](161.111.2%20Reglement%20%C3%BCber%20Steuerung%20von%20Finanzen%20und%20Leistungen%20der%20Justiz%20%28JFinR%29.md) | Reglement über Steuerung von Finanzen und Leistungen der Justiz | JFinR | 2011-01-01 | 2011-01-01 |
 | [161.12](161.12%20Dekret%20betreffend%20die%20Verfahrenskosten%20und%20die%20Verwaltungsgeb%C3%BChren%E2%80%A6%20%28Verfahrenskostendekret%2C%20VKD%29.md) | Dekret betreffend die Verfahrenskosten und die Verwaltungsgebühren der Gerichtsbehörden und der Staatsanwaltschaft | Verfahrenskostendekret, VKD | 2011-01-01 | 2011-01-01 |
 | [161.13](161.13%20Dekret%20%C3%BCber%20die%20Gerichtssprachen%20%28GSD%29.md) | Dekret über die Gerichtssprachen | GSD | 2011-01-01 | 2011-01-01 |
+| [161.16](161.16%20Personalreglement%20der%20Gerichtsbeh%C3%B6rden%20und%20der%20Staatsanwaltschaft%20%28JPersR%29.md) | Personalreglement der Gerichtsbehörden und der Staatsanwaltschaft | JPersR | 2011-01-01 | 2011-01-01 |
